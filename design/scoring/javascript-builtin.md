@@ -1,0 +1,35 @@
+# Scoring: javascript-builtin (Name a JavaScript built-in)
+
+310 answers (Bit Flip and Works on my machine left out); 67 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 36 (12%) | 10 | 0 |
+| npe | 130 (42%) | 68 | 0 |
+| leak | 15 (5%) | 103 | 0 |
+| race | 5 (2%) | 80 | 0 |
+| heisenbug | 124 (40%) | 49 | 0 |
+
+Same tier as today: 99/310 (32%).
+
+## Off-by-one (36)
+
+Array 6.1 [0c 416718q 0f 0s 0p], Math 6.1 [108401c 0q 1f 0s 0p], Object 5.8 [0c 65115q 0f 0s 0p], Math.random 5.8 [8014c 0q 1f 0s 0p], parseInt 5.7 [0c 778q 0f 0s 0p], String 5.6 [847c 184470q 2f 0s 0p], Math.round 5.5 [0c 25q 2f 0s 0p], Date 5.5 [0c 76783q 0f 0s 0p], Map 5.4 [13414c 9525q 2f 0s 0p], Promise 5.3 [886c 0q 0f 0s 0p], Math.floor 5.2 [1292c 0q 0f 0s 0p], Math.max 5.2 [0c 0q 0f 0s 0p], Math.abs 5.2 [0c 0q 0f 0s 0p], JSON 5.2 [37716c 361184q 5f 0s 0p], Math.sqrt 5.1 [13513c 414q 0f 0s 0p], Number 5.0 [33050c 12189q 0f 0s 0p], undefined 5.0* [0c 57q 0f 0s 0p], Error 4.9 [8460c 0q 1f 0s 0p], JSON.parse 4.8 [0c 0q 0f 0s 0p], filter 4.8 [0c 0q 1f 0s 0p], push 4.8 [0c 0q 1f 0s 0p], parseFloat 4.8 [0c 224q 0f 0s 0p], pop 4.8 [0c 0q 0f 0s 0p], Boolean 4.8 [3461c 11758q 0f 0s 0p], JSON.stringify 4.7 [0c 724q 0f 0s 0p], slice 4.7 [0c 0q 0f 0s 0p], replace 4.7 [0c 0q 3f 0s 0p], forEach 4.7 [3591c 25753q 0f 0s 0p], RegExp 4.6 [27926c 266008q 1f 0s 0p], indexOf 4.6 [0c 1984q 0f 0s 0p], sort 4.6 [0c 0q 0f 0s 0p], Function 4.6 [0c 111218q 0f 0s 0p], eval 4.5 [452c 5010q 1f 0s 0p], split 4.5 [0c 0q 1f 0s 0p], isNaN 4.4 [0c 27q 0f 0s 0p], NaN 4.4 [4648c 0q 0f 0s 0p]
+
+## Null pointer exception (130)
+
+join 4.3 [0c 0q 0f 0s 0p], trim 4.2 [0c 0q 1f 0s 0p], Set 4.2 [0c 12102q 2f 0s 0p], reduce 4.0 [0c 0q 0f 0s 0p], length 4.0* [4203c 0q 0f 0s 0p], Promise.all 4.0* [0c 102q 0f 0s 0p], toString 4.0* [0c 2547q 0f 0s 0p], toISOString 4.0* [0c 30q 0f 0s 0p], Infinity 3.0* [17482c 0q 0f 0s 0p], Symbol 3.0* [12590c 0q 0f 0s 0p], Math.atan2 3.0* [11672c 152q 0f 0s 0p], match 3.0* [9659c 0q 3f 0s 0p], Math.ceil 3.0* [8389c 0q 0f 0s 0p], TypeError 3.0* [8222c 7782q 0f 0s 0p], Math.sin 3.0* [7083c 0q 0f 0s 0p], concat 3.0* [3696c 12141q 3f 0s 0p], BigInt 3.0* [1885c 734q 3f 0s 0p], size 3.0* [1884c 0q 0f 0s 0p], keys 3.0* [0c 9631q 1f 0s 0p], find 3.0* [0c 0q 0f 0s 0p], includes 3.0* [0c 9796q 0f 0s 0p], reverse 3.0* [0c 0q 0f 0s 0p], splice 3.0* [0c 0q 0f 0s 0p], substring 3.0* [0c 9651q 0f 0s 0p], toLowerCase 3.0* [0c 0q 0f 0s 0p], toUpperCase 3.0* [0c 0q 0f 0s 0p], getFullYear 3.0* [0c 0q 0f 0s 0p], getTime 3.0* [0c 142q 0f 0s 0p], Object.assign 3.0* [0c 0q 0f 0s 0p], Object.create 3.0* [0c 71q 0f 0s 0p], Object.freeze 3.0 [0c 0q 0f 0s 0p], Math.PI 3.0* [0c 0q 0f 0s 0p], Math.min 3.0* [0c 0q 0f 0s 0p], Promise.resolve 3.0* [0c 0q 1f 0s 0p], Array.from 3.0* [0c 0q 0f 0s 0p], Array.isArray 3.0* [0c 0q 0f 0s 0p], encodeURIComponent 3.0* [0c 175q 0f 0s 0p], charAt 3.0* [0c 293q 0f 0s 0p], delete 3.0* [0c 0q 0f 0s 0p], Math.cos 3.0* [0c 0q 0f 0s 0p], Math.log 3.0* [0c 0q 0f 0s 0p], endsWith 3.0 [0c 134q 0f 0s 0p], Math.sign 2.9 [5973c 0q 2f 0s 0p], entries 2.9 [0c 0q 0f 0s 0p], repeat 2.9 [0c 0q 1f 0s 0p], padStart 2.9 [0c 0q 0f 0s 0p], search 2.8 [0c 0q 1f 0s 0p], replaceAll 2.8 [0c 782q 0f 0s 0p], fill 2.8 [0c 0q 0f 0s 0p], Promise.race 2.8 [0c 0q 3f 0s 0p], RangeError 2.7 [0c 0q 0f 0s 0p], getUTCHours 2.7 [0c 0q 0f 0s 0p], Object.defineProperty 2.7 [0c 162q 0f 0s 0p], Proxy 2.7 [0c 0q 3f 0s 0p], Math.trunc 2.7 [0c 0q 0f 0s 0p], values 2.7 [6818c 0q 0f 0s 0p], getMinutes 2.7 [0c 0q 0f 0s 0p], setTime 2.6 [0c 0q 0f 0s 0p], Object.fromEntries 2.6 [0c 0q 0f 0s 0p], toJSON 2.6 [0c 109q 0f 0s 0p] ...
+
+## Memory leak (15)
+
+Intl.NumberFormat 2.0 [0c 2864q 0f 0s 0p], substr 2.0 [0c 1438q 0f 0s 0p], Intl 1.8 [516c 456q 0f 0s 0p], DataView 1.8 [0c 728q 0f 0s 0p], Math.log1p 1.5 [18442c 0q 0f 0s 0p], WeakRef 1.5 [321c 1145q 0f 0s 0p], subarray 1.5 [0c 440q 0f 0s 0p], Object.groupBy 1.3 [0c 27942q 0f 0s 0p], SharedArrayBuffer 1.2 [0c 84q 0f 0s 0p], Math.LN2 1.0* [9171c 0q 0f 0s 0p], fontsize 0.9 [0c 2821q 0f 0s 0p], Math.expm1 0.8 [17162c 0q 0f 0s 0p], italics 0.6 [5341c 0q 0f 0s 0p], anchor 0.6 [6240c 0q 4f 0s 0p], Atomics.xor 0.5 [10299c 0q 0f 0s 0p]
+
+## Race condition (5)
+
+normalize 1.1 [0c 0q 25f 0s 0p], Math.log10 1.0* [3167c 0q 0f 0s 0p], Math.log2 1.0* [1575c 0q 0f 0s 0p], union 0.8 [0c 0q 21f 0s 0p], symmetricDifference 0.7 [0c 26q 0f 0s 0p]
+
+## Heisenbug (124)
+
+getUTCMinutes 2.0 [0c 0q 0f 0s 0p], getUTCSeconds 2.0 [0c 0q 0f 0s 0p], Object.getOwnPropertyDescriptor 2.0 [0c 0q 0f 0s 0p], globalThis 2.0 [0c 0q 0f 0s 0p], reduceRight 2.0 [0c 0q 0f 0s 0p], setUTCMonth 1.9 [0c 0q 0f 0s 0p], getTimezoneOffset 1.9 [0c 0q 0f 0s 0p], setUTCSeconds 1.9 [0c 0q 0f 0s 0p], toLocaleLowerCase 1.9 [0c 0q 0f 0s 0p], Math.cbrt 1.9 [0c 0q 0f 0s 0p], Object.setPrototypeOf 1.9 [0c 0q 0f 0s 0p], setUTCFullYear 1.9 [0c 0q 0f 0s 0p], toUTCString 1.8 [0c 0q 0f 0s 0p], setUTCDate 1.8 [0c 0q 0f 0s 0p], Object.seal 1.7 [0c 0q 0f 0s 0p], toLocaleUpperCase 1.7 [0c 0q 0f 0s 0p], getUTCMilliseconds 1.7 [0c 0q 0f 0s 0p], URIError 1.7 [0c 0q 0f 0s 0p], Math.LN10 1.7 [0c 0q 0f 0s 0p], matchAll 1.7 [0c 0q 0f 0s 0p], EvalError 1.7 [0c 0q 0f 0s 0p], WeakSet 1.7 [0c 0q 0f 0s 0p], Math.hypot 1.6 [433c 0q 0f 0s 0p], at 1.6 [0c 0q 0f 0s 0p], setUTCMilliseconds 1.6 [0c 0q 0f 0s 0p], Object.isFrozen 1.6 [0c 0q 0f 0s 0p], toTimeString 1.6 [0c 0q 0f 0s 0p], Object.getOwnPropertySymbols 1.6 [0c 0q 0f 0s 0p], codePointAt 1.6 [0c 0q 0f 0s 0p], Reflect.get 1.5 [0c 0q 0f 0s 0p], byteLength 1.5 [0c 0q 0f 0s 0p], Reflect.getPrototypeOf 1.5 [0c 0q 0f 0s 0p], buffer 1.5 [0c 0q 15f 0s 0p], findLastIndex 1.5 [0c 0q 0f 0s 0p], Object.isSealed 1.5 [0c 0q 0f 0s 0p], Math.SQRT2 1.5 [0c 0q 0f 0s 0p], Object.preventExtensions 1.4 [0c 0q 0f 0s 0p], findLast 1.4 [0c 0q 0f 0s 0p], Math.cosh 1.4 [0c 0q 2f 0s 0p], Temporal 1.4 [0c 0q 3f 0s 0p], toSorted 1.4 [0c 0q 0f 0s 0p], Reflect.has 1.3 [0c 0q 0f 0s 0p], Object.isExtensible 1.3 [0c 0q 0f 0s 0p], Math.LOG2E 1.3 [0c 0q 0f 0s 0p], getYear 1.3 [0c 0q 0f 0s 0p], Math.sinh 1.3 [0c 0q 0f 0s 0p], AggregateError 1.3 [0c 3q 0f 0s 0p], Reflect.ownKeys 1.3 [0c 0q 0f 0s 0p], Promise.withResolvers 1.2 [0c 0q 0f 0s 0p], Intl.RelativeTimeFormat 1.2 [0c 0q 0f 0s 0p], Reflect.defineProperty 1.2 [0c 0q 0f 0s 0p], Reflect.setPrototypeOf 1.2 [0c 0q 0f 0s 0p], Symbol.species 1.2 [0c 0q 0f 0s 0p], toReversed 1.2 [0c 0q 0f 0s 0p], Symbol.toStringTag 1.2 [0c 0q 0f 0s 0p], Math.acosh 1.1 [0c 0q 0f 0s 0p], Atomics 1.1 [0c 0q 0f 0s 0p], GeneratorFunction 1.1 [0c 0q 0f 0s 0p], Intl.Collator 1.1 [651c 0q 0f 0s 0p], Math.fround 1.1 [0c 0q 0f 0s 0p] ...
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

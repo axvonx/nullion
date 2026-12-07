@@ -1,0 +1,128 @@
+[
+ {
+  "name": "5K",
+  "aliases": [
+   "5K resolution"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HVGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SXGA",
+  "aliases": [
+   "Super XGA",
+   "Super Extended Graphics Array"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "576p",
+  "aliases": [
+   "EDTV PAL"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "XGA+",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "FWXGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "480p",
+  "aliases": [
+   "EDTV",
+   "Enhanced Definition"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "QUXGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WQXGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DVGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WQVGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "WSXGA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UWQHD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "4K",
+  "aliases": [
+   "4K UHD",
+   "UHD",
+   "Ultra HD",
+   "2160p",
+   "Ultra-high-definition television",
+   "4K resolution",
+   "Ultra High Definition",
+   "UHD-1"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "DUHD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "1080i",
+  "aliases": [
+   "1080 interlaced"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "576i",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hercules",
+  "aliases": [
+   "Hercules Graphics Card"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DFHD",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "VGA",
+  "aliases": [
+   "Video Graphics Array",
+   "standard vga"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

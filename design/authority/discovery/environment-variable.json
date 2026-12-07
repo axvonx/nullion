@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://pubs.opengroup.org/onlinepubs/9799919799/basedefs/V1_chap08.html",
+   "why": "POSIX Base Definitions chapter 8, Environment Variables (Issue 8). Lists the standard variables and the locale ones: HOME, PATH, TZ, TMPDIR, TERM, LOGNAME, COLUMNS, LINES, PWD, SHELL, LANG, LC_ALL, LC_*, NLSPATH and others."
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/environ.7.html",
+   "why": "Linux environ(7) man page. Lists the common variables used by the shell and C library: USER, LOGNAME, HOME, LANG, LC_*, PATH, PWD, SHELL, TERM, PAGER, EDITOR, VISUAL, BROWSER, TMPDIR, POSIXLY_CORRECT and others. This URL is from memory; the search didn't return it."
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man8/ld.so.8.html",
+   "why": "ld.so(8) man page. Its ENVIRONMENT section lists every dynamic-linker variable: LD_PRELOAD, LD_LIBRARY_PATH, LD_BIND_NOW, LD_AUDIT, LD_DEBUG, LD_ASSUME_KERNEL, LD_SHOW_AUXV and others."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Environment_variable",
+   "why": "Wikipedia article with sections on Unix and DOS/Windows variables. Lists the standard Windows %VARS% (APPDATA, LOCALAPPDATA, PROGRAMFILES, SYSTEMROOT, USERPROFILE, COMSPEC, PATHEXT, TEMP, WINDIR and others) as well as Unix ones."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-au/windows/deployment/usmt/usmt-recognized-environment-variables",
+   "why": "Microsoft's official tables of the Windows folder and system variables it recognizes (APPDATA, ALLUSERSPROFILE, PROGRAMDATA, SYSTEMROOT, USERPROFILE, WINDIR and others), including the CSIDL mappings and the user-only variables. This is the USMT (User State Migration Tool) version of the list, so it isn't the full Windows set."
+  },
+  {
+   "url": "https://gcc.gnu.org/onlinedocs/gcc/Environment-Variables.html",
+   "why": "Official GCC manual page listing the toolchain variables GCC reads: CC-related TMPDIR, GCC_EXEC_PREFIX, COMPILER_PATH, LIBRARY_PATH, CPATH, C_INCLUDE_PATH, CPLUS_INCLUDE_PATH, DEPENDENCIES_OUTPUT, SOURCE_DATE_EPOCH and others. This URL is from memory; the search didn't return it."
+  }
+ ]
+}

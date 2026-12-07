@@ -1,0 +1,121 @@
+--- gemini call, 18s, exit 0, prompt 1788 chars, stdout 4575 chars
+  {"guess": "Apple Macintosh 128K and other compact models", "member": false, "name": "Apple Macintosh 128K and other compact models", "tier": null, "why": "A group description rather than a single named computer."},
+  {"guess": "Applied Computer Techniques", "member": false, "name": "Applied Computer Techniques", "tier": null, "why": "A computer manufacturer's name, not a home computer."},
+  {"guess": "Applied Computer Techniques Apricot Review of Portable", "member": false, "name": "Applied Computer Techniques Apricot Review of Portable", "tier": null, "why": "A review page title rather than a computer name."},
+  {"guess": "Apricot Computers/Applied Computer Technology", "member": false, "name": "Apricot Computers/Applied Computer Technology", "tier": null, "why": "Company names rather than a home computer."},
+  {"guess": "Apricot Review of Portable", "member": false, "name": "Apricot Review of Portable", "tier": null, "why": "A review page title rather than a computer name."},
+  {"guess": "Aquarius", "member": true, "name": "Mattel Aquarius", "tier": "race", "why": "A home computer released by Mattel Electronics in 1983."},
+  {"guess": "Aquarius Review of Aquarius", "member": false, "name": "Aquarius Review of Aquarius", "tier": null, "why": "A review page title rather than a computer name."},
+  {"guess": "Archimedes Review of Archimedes", "member": false, "name": "Archimedes Review of Archimedes", "tier": null, "why": "A review page title rather than a computer name."}
+]
+
+
+--- gemini call, 21s, exit 0, prompt 1756 chars, stdout 6051 chars
+s": "Dragon 32 Review of Dragon",
+    "member": false,
+    "name": "Dragon 32 Review of Dragon",
+    "tier": "heisenbug",
+    "why": "This is a scraped webpage heading with review text appended rather than a computer name."
+  },
+  {
+    "guess": "Dragon Data Dragon 32 Review of Dragon",
+    "member": false,
+    "name": "Dragon Data Dragon 32 Review of Dragon",
+    "tier": "heisenbug",
+    "why": "This is a scraped webpage heading with review text appended rather than a computer name."
+  },
+  {
+    "guess": "EACA Genie Mk1 Colour Genie Review of Genie",
+    "member": false,
+    "name": "EACA Genie Mk1 Colour Genie Review of Genie",
+    "tier": "heisenbug",
+    "why": "This is a scraped webpage heading with review text appended rather than a computer name."
+  },
+  {
+    "guess": "ECHO IV",
+    "member": false,
+    "name": "ECHO IV",
+    "tier": "heisenbug",
+    "why": "The ECHO IV was an experimental 1966 prototype computer, not a 1980s home computer."
+  },
+  {
+    "guess": "Educ-8 non-microprocessor kit computer",
+    "member": false,
+    "name": "Educ-8 non-microprocessor kit computer",
+    "tier": "heisenbug",
+    "why": "The Educ-8 was a 1974 non-microprocessor kit computer, not a 1980s home microcomputer."
+  },
+  {
+    "guess": "Einstein Electron Enterprise » Review",
+    "member": false,
+    "name": "Einstein Electron Enterprise » Review",
+    "tier": "heisenbug",
+    "why": "This is a scraped webpage navigation/review string combining multiple computer names."
+  }
+]
+```
+
+
+--- gemini call, 3s, exit 3, prompt 1792 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"cc92b9ce-ab98-47b1-988f-cf07b55a7f31-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"cc92b9ce-ab98-47b1-988f-cf07b55a7f31-1-2008"}
+--- haiku call, 17s, exit 0, prompt 2135 chars, stdout 4935 chars
+ntosh 128K", "tier": "npe", "why": "A 1984 compact personal computer from Apple; the trailing phrase is extra and the named instance is valid."},{"guess": "Applied Computer Techniques", "member": false, "unsure": false, "name": "Applied Computer Techniques", "tier": "", "why": "A company name, not a computer."},{"guess": "Applied Computer Techniques Apricot Review of Portable", "member": false, "unsure": false, "name": "Applied Computer Techniques Apricot Review of Portable", "tier": "", "why": "Company name plus page text ('Review of')."},{"guess": "Apricot Computers/Applied Computer Technology", "member": false, "unsure": false, "name": "Apricot Computers/Applied Computer Technology", "tier": "", "why": "Company names, not a computer."},{"guess": "Apricot Review of Portable", "member": false, "unsure": false, "name": "Apricot Review of Portable", "tier": "", "why": "Contains page text ('Review of'); the underlying Apricot Portable is a business machine."},{"guess": "Aquarius", "member": true, "unsure": false, "name": "Mattel Aquarius", "tier": "race", "why": "A 1983 home computer from Mattel."},{"guess": "Aquarius Review of Aquarius", "member": false, "unsure": false, "name": "Aquarius Review of Aquarius", "tier": "", "why": "Page text ('Review of') rather than a computer name."},{"guess": "Archimedes Review of Archimedes", "member": false, "unsure": false, "name": "Archimedes Review of Archimedes", "tier": "", "why": "Page text ('Review of') rather than a computer name."}]
+stderr: usage: 2597 in, 4181 out
+!!! attempt 1 rejected: ValueError: 'Amstrad CPC 464 Sinclair PC200': tier must be one of ['off-by-one', 'womm', 'npe', 'leak', 'race', 'heisenbug']
+--- haiku call, 23s, exit 0, prompt 2350 chars, stdout 4890 chars
+rue, "name": "Apple Macintosh 128K", "tier": "race", "why": "A real 1984 personal computer, but unclear whether it counts as marketed for home use."}, {"guess": "Applied Computer Techniques", "member": false, "unsure": false, "name": "Applied Computer Techniques", "tier": "off-by-one", "why": "A company name, not a computer."}, {"guess": "Applied Computer Techniques Apricot Review of Portable", "member": false, "unsure": false, "name": "Applied Computer Techniques Apricot Review of Portable", "tier": "off-by-one", "why": "Page text mixing a company name with a heading."}, {"guess": "Apricot Computers/Applied Computer Technology", "member": false, "unsure": false, "name": "Apricot Computers/Applied Computer Technology", "tier": "off-by-one", "why": "A company name, not a computer."}, {"guess": "Apricot Review of Portable", "member": false, "unsure": false, "name": "Apricot Review of Portable", "tier": "off-by-one", "why": "Page heading text, and the Apricot Portable was business-oriented."}, {"guess": "Aquarius", "member": true, "unsure": false, "name": "Mattel Aquarius", "tier": "race", "why": "The Mattel Aquarius was a 1983 home computer."}, {"guess": "Aquarius Review of Aquarius", "member": false, "unsure": false, "name": "Aquarius Review of Aquarius", "tier": "off-by-one", "why": "Page heading text."}, {"guess": "Archimedes Review of Archimedes", "member": false, "unsure": false, "name": "Archimedes Review of Archimedes", "tier": "off-by-one", "why": "Page heading text."}]
+stderr: usage: 2708 in, 5562 out
+--- haiku call, 20s, exit 0, prompt 2103 chars, stdout 4857 chars
+ug", "why": "The DAI Personal Computer was a home computer released around 1982."},{"guess": "Desktop page", "member": false, "unsure": false, "name": "Desktop page", "tier": null, "why": "This is page text, not a computer."},{"guess": "Dick Smith Super-80 Computer", "member": true, "unsure": false, "name": "Dick Smith Super-80", "tier": "race", "why": "An Australian Z80 home computer released in 1980 or 1981."},{"guess": "Dragon 32 Review of Dragon", "member": true, "unsure": false, "name": "Dragon 32", "tier": "leak", "why": "A UK home computer released in 1982."},{"guess": "Dragon Data Dragon 32 Review of Dragon", "member": true, "unsure": false, "name": "Dragon 32", "tier": "leak", "why": "A UK home computer released in 1982, made by Dragon Data."},{"guess": "EACA Genie Mk1 Colour Genie Review of Genie", "member": true, "unsure": false, "name": "Colour Genie", "tier": "race", "why": "An EACA home computer released in 1983."},{"guess": "ECHO IV", "member": false, "unsure": false, "name": "ECHO IV", "tier": null, "why": "ECHO IV was a 1960s household computer, not a 1980s home computer."},{"guess": "Educ-8 non-microprocessor kit computer", "member": false, "unsure": false, "name": "Educ-8", "tier": null, "why": "This is a non-microprocessor educational kit from before the 1980s home computer era."},{"guess": "Einstein Electron Enterprise » Review", "member": true, "unsure": false, "name": "Tatung Einstein", "tier": "race", "why": "A Tatung home computer released in 1984."}]
+stderr: usage: 2605 in, 4800 out
+--- haiku call, 23s, exit 0, prompt 2139 chars, stdout 4987 chars
+HX 20", "tier": "", "why": "Several separate handheld and portable devices run together, not one home computer."}, {"guess": "Heath ET-100 8088 trainer", "member": false, "unsure": true, "name": "Heath ET-100", "tier": "heisenbug", "why": "An 8088 educational trainer, and I cannot confirm it was marketed for home use."}, {"guess": "Heathkit H8 and relations", "member": false, "unsure": false, "name": "Heathkit H8 and relations", "tier": "", "why": "The H8 was a hobbyist kit from 1979, and the phrase is not a single computer."}, {"guess": "Hewlett Packard Integral PC", "member": false, "unsure": true, "name": "HP Integral PC", "tier": "race", "why": "The Integral PC is real, but I cannot confirm it was marketed for home use."}, {"guess": "History of computer hardware in Eastern Bloc countries", "member": false, "unsure": false, "name": "History of computer hardware in Eastern Bloc countries", "tier": "", "why": "An article topic, not a computer."}, {"guess": "Home computer hardware companies", "member": false, "unsure": false, "name": "Home computer hardware companies", "tier": "", "why": "A category, not a computer."}, {"guess": "Home computer peripherals", "member": false, "unsure": false, "name": "Home computer peripherals", "tier": "", "why": "A category, not a computer."}, {"guess": "Home computers by instruction set architecture", "member": false, "unsure": false, "name": "Home computers by instruction set architecture", "tier": "", "why": "A category, not a computer."}]
+stderr: usage: 2605 in, 5633 out
+--- haiku call, 31s, exit 0, prompt 2206 chars, stdout 5038 chars
+sages", "member": false, "unsure": false, "name": "Learn how and when to remove these messages", "tier": null, "why": "Wikipedia maintenance page text, not a computer."}, {"guess": "Learn how and when to remove this message", "member": false, "unsure": false, "name": "Learn how and when to remove this message", "tier": null, "why": "Wikipedia maintenance page text, not a computer."}, {"guess": "List of Compact Cassette tape data storage formats", "member": false, "unsure": false, "name": "List of Compact Cassette tape data storage formats", "tier": null, "why": "A list page title, not a computer."}, {"guess": "List of Sinclair QL clones", "member": false, "unsure": false, "name": "List of Sinclair QL clones", "tier": null, "why": "A list page title, not a computer."}, {"guess": "List of Soviet computer systems", "member": false, "unsure": false, "name": "List of Soviet computer systems", "tier": null, "why": "A list page title, not a computer."}, {"guess": "List of ZX Spectrum clones", "member": false, "unsure": false, "name": "List of ZX Spectrum clones", "tier": null, "why": "A list page title, not a computer."}, {"guess": "List of computer hardware palettes", "member": false, "unsure": false, "name": "List of computer hardware palettes", "tier": null, "why": "A list page title, not a computer."}, {"guess": "List of computers running CP/M", "member": false, "unsure": false, "name": "List of computers running CP/M", "tier": null, "why": "A list page title, not a computer."}]
+stderr: usage: 2621 in, 7255 out
+--- haiku call, 30s, exit 0, prompt 2169 chars, stdout 4520 chars
+mber":true,"unsure":false,"name":"SAM Coupé","tier":"race","why":"The SAM Coupé was a 1989 British home computer."},{"guess":"NASCOM 1 NASCOM 2","member":false,"unsure":false,"name":"NASCOM 1 NASCOM 2","tier":null,"why":"The NASCOM 1 and 2 date from 1978–1979, before the 1980s."},{"guess":"NASCOM 1 NASCOM 3 » Review Newbrain","member":true,"unsure":false,"name":"Grundy NewBrain","tier":"race","why":"The Grundy NewBrain was a 1981 UK home computer."},{"guess":"NASCOM NASCOM-1 Review of NASCOMs","member":false,"unsure":false,"name":"NASCOM NASCOM-1 Review of NASCOMs","tier":null,"why":"The NASCOM-1 dates from 1978, before the 1980s."},{"guess":"NASCOM-1","member":false,"unsure":false,"name":"NASCOM-1","tier":null,"why":"The NASCOM-1 dates from 1978, before the 1980s."},{"guess":"NASCOM-1 Review of NASCOMs","member":false,"unsure":false,"name":"NASCOM-1 Review of NASCOMs","tier":null,"why":"The NASCOM-1 dates from 1978, before the 1980s."},{"guess":"NEC PC-100","member":false,"unsure":true,"name":"NEC PC-100","tier":"heisenbug","why":"I cannot confirm whether this 1983 NEC machine was marketed for home use."},{"guess":"NEC PC-6001 MKII","member":true,"unsure":false,"name":"NEC PC-6001mkII","tier":"race","why":"The NEC PC-6001mkII was a 1983 Japanese home computer."},{"guess":"OPD Oric 1 Organiser Osborne 1 Osborne Executive","member":true,"unsure":false,"name":"Oric-1","tier":"leak","why":"The Oric-1 was a 1983 UK home computer; the other terms are noise or non-home machines."}]
+stderr: usage: 2653 in, 7430 out
+--- haiku call, 22s, exit 0, prompt 2150 chars, stdout 5006 chars
+"},{"guess": "Semigraphical characters", "member": false, "unsure": false, "name": "Semigraphical characters", "tier": null, "why": "A display technique for characters, not a computer."},{"guess": "Semigraphics", "member": false, "unsure": false, "name": "Semigraphics", "tier": null, "why": "A display technique, not a computer."},{"guess": "Sharp MZ 80K PC 1500 MZ 700 Review of MZ 700", "member": true, "unsure": false, "name": "Sharp MZ-700", "tier": "race", "why": "The MZ-700 (1982) was a Sharp home computer, and the guess names it."},{"guess": "Sinclair Spectrum +2 and +3", "member": true, "unsure": false, "name": "Sinclair ZX Spectrum +2", "tier": "npe", "why": "The ZX Spectrum +2 (1986) and +3 (1987) were 1980s home computers."},{"guess": "Sinclair computers and derivatives", "member": false, "unsure": false, "name": "Sinclair computers and derivatives", "tier": null, "why": "A category of machines, not a named instance."},{"guess": "Sord Computer Corporation", "member": false, "unsure": false, "name": "Sord Computer Corporation", "tier": null, "why": "A company name, not a specific computer."},{"guess": "Southwestern Technical Products SWTPC 6800", "member": false, "unsure": false, "name": "SWTPC 6800", "tier": null, "why": "A 1970s kit computer, not a 1980s home machine."},{"guess": "Spectravideo SV 318 & SV 328", "member": true, "unsure": false, "name": "Spectravideo SV-328", "tier": "race", "why": "The SV-318 and SV-328 (1983) were home computers from Spectravideo."}]
+stderr: usage: 2622 in, 5455 out
+--- haiku call, 22s, exit 0, prompt 2117 chars, stdout 4850 chars
+ true, "unsure": false, "name": "Timex Sinclair 1000", "tier": "leak", "why": "The TS1000, released in 1982, was a home computer."}, {"guess": "Triumph Adler Alphatronic PC", "member": false, "unsure": true, "name": "Triumph-Adler Alphatronic PC", "tier": "race", "why": "A real 1980s microcomputer, but I cannot confirm it was marketed for home use rather than business."}, {"guess": "Triumph Adler Alphatronic Review of Alphatronic PC", "member": false, "unsure": true, "name": "Triumph-Adler Alphatronic PC", "tier": "race", "why": "A real 1980s microcomputer, but I cannot confirm it was marketed for home use rather than business."}, {"guess": "VTech Laser 200/ Texet TX8000", "member": true, "unsure": false, "name": "VTech Laser 200", "tier": "race", "why": "The Laser 200, a 1984 home computer sold by VTech."}, {"guess": "Video Display Controller", "member": false, "unsure": false, "name": "Video Display Controller", "tier": "", "why": "A display chip, not a computer."}, {"guess": "VideoBrain", "member": true, "unsure": false, "name": "VideoBrain Family Computer", "tier": "race", "why": "The VideoBrain Family Computer, a 1982 home computer."}, {"guess": "VideoBrain Family Computer", "member": true, "unsure": false, "name": "VideoBrain Family Computer", "tier": "race", "why": "The VideoBrain Family Computer, a 1982 home computer."}, {"guess": "Videotext", "member": false, "unsure": false, "name": "Videotext", "tier": "", "why": "A broadcast information service, not a computer."}]
+stderr: usage: 2622 in, 5585 out
+--- haiku call, 9s, exit 0, prompt 1850 chars, stdout 4096 chars
+mbols", "member": false, "unsure": false, "name": "card symbols", "tier": null, "why": "Playing-card symbols, not a computer."},
+{"guess": "cassette tape", "member": false, "unsure": false, "name": "cassette tape", "tier": null, "why": "A storage medium, not a computer."},
+{"guess": "category", "member": false, "unsure": false, "name": "category", "tier": null, "why": "A generic word, not a computer."},
+{"guess": "citation needed", "member": false, "unsure": false, "name": "citation needed", "tier": null, "why": "A Wikipedia editing tag, not a computer."},
+{"guess": "clarification needed", "member": false, "unsure": false, "name": "clarification needed", "tier": null, "why": "A generic phrase, not a computer."},
+{"guess": "cleanup", "member": false, "unsure": false, "name": "cleanup", "tier": null, "why": "A generic word, not a computer."},
+{"guess": "composite video", "member": false, "unsure": false, "name": "composite video", "tier": null, "why": "A video signal type, not a computer."},
+{"guess": "composite video monitor", "member": false, "unsure": false, "name": "composite video monitor", "tier": null, "why": "A display device, not a computer."},
+{"guess": "consumer product", "member": false, "unsure": false, "name": "consumer product", "tier": null, "why": "A generic category, not a named computer."},
+{"guess": "desktop computers", "member": false, "unsure": false, "name": "desktop computers", "tier": null, "why": "A category of machines, not a single named instance."}]
+stderr: usage: 2428 in, 2196 out
+--- haiku call, 9s, exit 0, prompt 1736 chars, stdout 3682 chars
+ll, "why": "Wiki page text, not a computer."},
+{"guess": "improve this article", "member": false, "unsure": false, "name": "improve this article", "tier": null, "why": "Wiki page text, not a computer."},
+{"guess": "interleaving time slots", "member": false, "unsure": false, "name": "interleaving time slots", "tier": null, "why": "A scheduling concept, not a computer."},
+{"guess": "kit", "member": false, "unsure": false, "name": "kit", "tier": null, "why": "A generic term, not a named computer."},
+{"guess": "laptop computers", "member": false, "unsure": false, "name": "laptop computers", "tier": null, "why": "A generic category, not a named 1980s home computer."},
+{"guess": "light pen", "member": false, "unsure": false, "name": "light pen", "tier": null, "why": "An input device, not a computer."},
+{"guess": "line drawing", "member": false, "unsure": false, "name": "line drawing", "tier": null, "why": "Not a computer."},
+{"guess": "list", "member": false, "unsure": false, "name": "list", "tier": null, "why": "A data structure, not a computer."},
+{"guess": "machine language", "member": false, "unsure": false, "name": "machine language", "tier": null, "why": "A programming concept, not a computer."},
+{"guess": "mass-marketed", "member": false, "unsure": false, "name": "mass-marketed", "tier": null, "why": "A description, not a named computer."},
+{"guess": "microprocessor", "member": false, "unsure": false, "name": "microprocessor", "tier": null, "why": "A chip, not a computer."}]
+stderr: usage: 2384 in, 2259 out
+--- haiku call, 8s, exit 0, prompt 1825 chars, stdout 3811 chars
+r."}, {"guess": "scrolling", "member": false, "unsure": false, "name": "scrolling", "tier": null, "why": "A display behaviour, not a computer."}, {"guess": "second-sourced", "member": false, "unsure": false, "name": "second-sourced", "tier": null, "why": "A manufacturing term, not a computer."}, {"guess": "semi graphical characters", "member": false, "unsure": false, "name": "semi graphical characters", "tier": null, "why": "A text-display technique, not a computer."}, {"guess": "smartphones", "member": false, "unsure": false, "name": "smartphones", "tier": null, "why": "A device category, not a 1980s home computer."}, {"guess": "sprite", "member": false, "unsure": false, "name": "sprite", "tier": null, "why": "A graphics object, not a computer."}, {"guess": "status register", "member": false, "unsure": false, "name": "status register", "tier": null, "why": "A CPU register, not a computer."}, {"guess": "sync", "member": false, "unsure": false, "name": "sync", "tier": null, "why": "A signal or operation, not a computer."}, {"guess": "talk page", "member": false, "unsure": false, "name": "talk page", "tier": null, "why": "A wiki discussion page, not a computer."}, {"guess": "television color subcarrier signal", "member": false, "unsure": false, "name": "television color subcarrier signal", "tier": null, "why": "A video signal, not a computer."}, {"guess": "text mode", "member": false, "unsure": false, "name": "text mode", "tier": null, "why": "A display mode, not a computer."}]
+stderr: usage: 2408 in, 2072 out
+--- haiku call, 5s, exit 0, prompt 1476 chars, stdout 1350 chars
+[{"guess": "text modes", "member": false, "unsure": false, "name": "text modes", "tier": "", "why": "Refers to a display mode concept, not a computer."}, {"guess": "tile engine", "member": false, "unsure": false, "name": "tile engine", "tier": "", "why": "A graphics technique or software component, not a computer."}, {"guess": "translate to", "member": false, "unsure": false, "name": "translate to", "tier": "", "why": "A phrase, not a computer."}, {"guess": "upper case", "member": false, "unsure": false, "name": "upper case", "tier": "", "why": "A text-casing term, not a computer."}, {"guess": "vertical", "member": false, "unsure": false, "name": "vertical", "tier": "", "why": "A general adjective, not a computer."}, {"guess": "video display controller", "member": false, "unsure": false, "name": "video display controller", "tier": "", "why": "A generic chip category, not a home computer."}, {"guess": "video game", "member": false, "unsure": false, "name": "video game", "tier": "", "why": "A software product type, not a computer."}, {"guess": "video signal", "member": false, "unsure": false, "name": "video signal", "tier": "", "why": "An electrical signal concept, not a computer."}, {"guess": "x86", "member": false, "unsure": false, "name": "x86", "tier": "", "why": "An instruction set architecture family, not a home computer."}]
+stderr: usage: 2275 in, 908 out

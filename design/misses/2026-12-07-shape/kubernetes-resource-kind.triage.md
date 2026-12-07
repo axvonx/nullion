@@ -1,0 +1,706 @@
+# Missed-guess triage: kubernetes-resource-kind.md (2026-12-07)
+
+## kubernetes-resource-kind · Name a Kubernetes resource kind
+
+- LocalSubjectAccessReview (×1): already in the bank
+- SelfSubjectAccessReview (×1): already in the bank
+- SelfSubjectReview (×1): already in the bank
+- SelfSubjectRulesReview (×1): already in the bank
+- SubjectAccessReview (×1): already in the bank
+- TokenReview (×1): already in the bank
+- Volume Snapshot Classes (×1): **in the Inbox only: still rejected in play until promoted**
+- Volume Snapshots (×1): **in the Inbox only: still rejected in play until promoted**
+- --api-group string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --as string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --as-group strings (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --as-uid string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --as-user-extra strings (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --cached (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --categories strings (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --certificate-authority string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --client-certificate string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --client-key string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --cluster string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --context string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --disable-compression (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --insecure-skip-tls-verify (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --kubeconfig string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --kuberc string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --match-server-version (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --namespaced Default (×1): not an answer: A kubectl flag with a value, not a resource kind served by the API.
+- --no-headers (×1): not an answer: A kubectl output flag, not a resource kind served by the API.
+- --password string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --proxy-url string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --show-managed-fields (×1): not an answer: A kubectl output flag, not a resource kind served by the API.
+- --sort-by string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --storage-driver-secure (×1): not an answer: A command-line flag, not a resource kind served by the API.
+- --tls-server-name string (×1): not an answer: A kubectl flag, not a resource kind served by the API.
+- --token string (×1): not an answer: A kubectl flag, not a resource kind.
+- --user string (×1): not an answer: A kubectl flag, not a resource kind.
+- --username string (×1): not an answer: A kubectl flag, not a resource kind.
+- --verbs strings (×1): not an answer: A kubectl flag, not a resource kind.
+- --version version[=true] (×1): not an answer: A kubectl flag, not a resource kind.
+- --warnings-as-errors (×1): not an answer: A kubectl flag, not a resource kind.
+- -h (×1): not an answer: A kubectl flag, not a resource kind.
+- -n (×1): not an answer: A kubectl flag, not a resource kind.
+- -o (×1): not an answer: A kubectl flag, not a resource kind.
+- -s (×1): not an answer: A kubectl flag, not a resource kind.
+- AI (×1): not an answer: Not a Kubernetes resource kind.
+- API Access Control (×1): not an answer: A documentation section title, not a resource kind.
+- API-initiated Eviction (×1): not an answer: A documentation topic; eviction is a pods subresource, not a listed kind.
+- APIGroup (×1): not an answer: A discovery type in meta/v1 that is not served as a resource and not listed by kubectl api-resources.
+- APIGroup array (×1): not an answer: Not a kind name; a type description.
+- APIResource (×1): not an answer: A discovery type in meta/v1 that is not served as a resource and not listed by kubectl api-resources.
+- APIResource array (×1): not an answer: Not a kind name; a type description.
+- APIVersions (×1): not an answer: A discovery type in meta/v1 that is not served as a resource and not listed by kubectl api-resources.
+- About Deepak Sood (×1): not an answer: A page title about a person, not a resource kind.
+- About Me (×1): not an answer: Page text, not a resource kind.
+- Accessing Clusters (×1): not an answer: A documentation topic, not a resource kind.
+- Administer a Cluster (×1): not an answer: A documentation topic, not a resource kind.
+- Admission Control (×1): not an answer: A concept, not a resource kind.
+- Advanced contributing (×1): not an answer: A documentation page title, not a resource kind.
+- Apps ControllerRevision (×1): the model's name 'ControllerRevision' is already in the bank: A kind in the apps/v1 group, listed by kubectl api-resources.
+- Assign Pods to Nodes (×1): not an answer: This is a documentation page title about scheduling, not an API resource kind.
+- Assigning Pods to Nodes (×1): not an answer: This is a documentation page title about scheduling, not an API resource kind.
+- Audit Annotations (×1): not an answer: This is a documentation concept about audit logging, not an API resource kind.
+- Autoscaling Workloads (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Bahasa Indonesia (×1): not an answer: This is a language name and is not related to Kubernetes resource kinds.
+- BasicDevice (×1): not an answer: This is a struct type inside the resource.k8s.io DRA API, not a kind served by the API.
+- Blog article mirroring (×1): not an answer: This is page text describing a blog activity, not a resource kind.
+- Book Summaries (×1): not an answer: This is a generic phrase and not a Kubernetes resource kind.
+- CC BY 4.0 (×1): not an answer: This is a Creative Commons license identifier, not a resource kind.
+- CSI Volume Cloning (×1): not an answer: This is a documented storage feature, not an API resource kind.
+- Click here to print (×1): not an answer: This is web page UI text, not a resource kind.
+- Client Authentication (×1): not an answer: This is a documentation section about authentication, not an API resource kind.
+- Client Libraries (×1): not an answer: This is a documentation section about client libraries, not an API resource kind.
+- Cloud (×1): not an answer: This is a generic term and not a Kubernetes resource kind.
+- Cloud Native Security (×1): not an answer: This is a documentation topic, not an API resource kind.
+- Cluster Administration (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Cluster Architecture (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Cluster Management (×1): not an answer: This is a generic documentation topic, not an API resource kind.
+- Cluster Networking (×1): not an answer: This is a documentation topic, not an API resource kind.
+- Command line tool (×1): not an answer: This describes a category of software such as kubectl, not an API resource kind.
+- Community (×1): not an answer: This is a documentation section about the project community, not a resource kind.
+- CompositePodGroup API (×1): the model's name 'CompositePodGroup' is already in the bank: I do not recognise this as a resource kind in kubectl api-resources, so it needs reviewer confirmation.
+- Computer Science (×1): not an answer: This is an academic field and not a Kubernetes resource kind.
+- Condition (×1): not an answer: This is a status field type inside objects, not a kind served by the API.
+- Configuration APIs (×1): not an answer: This is a documentation section title, not an API resource kind.
+- Configure Liveness (×1): not an answer: A Kubernetes docs task title, not a kind served by the API.
+- Container Environment (×1): not an answer: A concept about container env vars, not an API kind.
+- Container Runtimes (×1): not an answer: A docs page on container runtimes, not an API kind.
+- Containers Images (×1): not an answer: A docs topic about images, not an API kind.
+- Content organization (×1): not an answer: A Hugo documentation section title, not a Kubernetes kind.
+- Coordination Lease (×1): the model's name 'Lease' is already in the bank: Lease is a kind in the coordination.k8s.io API group, listed by kubectl api-resources.
+- Core ComponentStatus (×1): the model's name 'ComponentStatus' is already in the bank: ComponentStatus is a deprecated kind in the core v1 group, still listed by kubectl api-resources.
+- Create a Cluster (×1): not an answer: A how-to task title, not a kind.
+- Create static Pods (×1): not an answer: A how-to task title, not a kind.
+- Custom Hugo Shortcodes (×1): not an answer: A Hugo documentation feature, not a Kubernetes kind.
+- Custom Resources (×1): not an answer: A general concept; the kind is CustomResourceDefinition, not this phrase.
+- Customizing DNS Service (×1): not an answer: A docs task title, not a kind.
+- Data Structures (×1): not an answer: A general computing term, not a Kubernetes kind.
+- Data Warehouses (×1): not an answer: A general data-systems term, not a Kubernetes kind.
+- Debug Init Containers (×1): not an answer: A docs task title, not a kind.
+- Debug Running Pods (×1): not an answer: A docs task title, not a kind.
+- Debug a StatefulSet (×1): not an answer: A docs task title; StatefulSet alone would be the kind.
+- Declare Network Policy (×1): not an answer: A docs task title, not a kind.
+- Deep Notes (×1): not an answer: Not a Kubernetes kind or recognised term.
+- Delete a StatefulSet (×1): not an answer: A docs task title; StatefulSet alone would be the kind.
+- DeleteOptions (×1): not an answer: A request-body type in meta/v1, not listed by kubectl api-resources.
+- DevOps (×1): not an answer: A general practice term, not a Kubernetes kind.
+- DeviceCounterConsumption array (×1): not an answer: A nested field type in resource.k8s.io, not a served kind.
+- DeviceTaint array (×1): not an answer: A nested field type in resource.k8s.io, not a served kind.
+- Discovery EndpointSlice (×1): the model's name 'EndpointSlice' is already in the bank: EndpointSlice is a kind in the discovery.k8s.io group, listed by kubectl api-resources.
+- Docs smoke test page (×1): not an answer: Page text from the docs, not a Kubernetes kind.
+- Documentation (×1): not an answer: Navigation or page text, not a Kubernetes kind.
+- Economics & Finance (×1): not an answer: Not a Kubernetes kind or any computing term.
+- Edit this page (×1): not an answer: Docs site UI text, not a Kubernetes kind.
+- English 中文 (×1): not an answer: Language selector text from the docs site.
+- Ephemeral Containers (×1): not an answer: A field of Pod served as the pods/ephemeralcontainers subresource, not a listed kind.
+- Ephemeral Volumes (×1): not an answer: A volume type concept, not an API kind.
+- EventSource (×1): not an answer: Not a kind in the core Kubernetes API groups listed by kubectl api-resources.
+- Eviction (×1): **to the Inbox** (judge unsure) as Eviction (leak): Eviction is a real policy/v1 API type, but it is served only as the pods/eviction subresource and is not listed by api-resources, so the reviewer should decide.
+- Explore Your App (×1): not an answer: Docs tutorial title, not a Kubernetes kind.
+- Extend Kubernetes (×1): not an answer: Docs section title, not a kind.
+- Extending Kubernetes (×1): not an answer: Docs section title, not a kind.
+- Extension Points (×1): not an answer: Docs concept heading, not a kind.
+- FieldSelectorAttributes (×1): not an answer: A nested struct in the authorization API, not a served resource kind.
+- FieldSelectorRequirement (×1): not an answer: A nested meta/v1 type, not a served resource kind.
+- FieldSelectorRequirement array (×1): not an answer: An array of a nested type, not a kind.
+- FieldsV1 (×1): not an answer: A meta/v1 type used in managedFields, not a served kind.
+- Flowcontrol FlowSchema (×1): the model's name 'FlowSchema' is already in the bank: FlowSchema is a served kind in the flowcontrol.apiserver.k8s.io group, listed by api-resources.
+- Français (×1): not an answer: Language selector text from the docs site.
+- Garbage Collection (×1): not an answer: A concept name, not a served kind.
+- GitHub (×1): not an answer: A website or service, not a Kubernetes kind.
+- GitHub Repository (×1): not an answer: A website or service, not a Kubernetes kind.
+- GroupResource (×1): not an answer: A meta/v1 helper type, not a served resource kind.
+- GroupVersionForDiscovery (×1): not an answer: A discovery helper type in meta/v1, not a served kind.
+- GroupVersionForDiscovery array (×1): not an answer: An array of a discovery helper type, not a kind.
+- Helm (×1): not an answer: Helm is a package manager, not a resource kind served by the Kubernetes API.
+- IPv4/IPv6 dual-stack (×1): not an answer: This is a networking feature, not a resource kind.
+- Ideas (×1): not an answer: This is not a Kubernetes resource kind.
+- Image Policy API (×1): not an answer: This is a documentation page title for an API; the kind it defines, ImageReview, is not what was typed.
+- Implementation details (×1): not an answer: This is a documentation section title, not a resource kind.
+- Ingress Controllers (×1): not an answer: Ingress controllers are software that implements Ingress; the Ingress kind is a different thing.
+- Installing Addons (×1): not an answer: This is a documentation page title, not a resource kind.
+- Installing kubeadm (×1): not an answer: This is a documentation page title, not a resource kind.
+- Introduction to KEDA (×1): not an answer: This is a documentation page title; KEDA is a project, not a kind.
+- Introduction to kubectl (×1): not an answer: This is a documentation page title, not a resource kind.
+- Italiano (×1): not an answer: This is a language name, not a resource kind.
+- JSONPath Support (×1): not an answer: This is a documentation section title about a feature, not a resource kind.
+- Jobs and Cronjobs (×1): **to the Inbox** (judge unsure) as Job, CronJob (off-by-one): It names two real kinds, Job and CronJob, in a documentation title, so a reviewer should decide whether it counts.
+- Kubelet Checkpoint API (×1): not an answer: This is a kubelet endpoint, not a resource kind served by the API server.
+- Kubelet Configuration (×1): not an answer: KubeletConfiguration is a config file type that is not served by the API server or listed by kubectl api-resources.
+- Kubelet Pods API (×1): not an answer: This is a kubelet endpoint, not a resource kind.
+- Kubelet Summary API (×1): not an answer: This is a kubelet endpoint, not a resource kind.
+- Kubelet Sync Loop (×1): not an answer: This is a kubelet internal process, not a resource kind.
+- Kubernetes API Concepts (×1): not an answer: This is a documentation page title, not a resource kind.
+- Kubernetes Blog (×1): not an answer: This is a website name, not a resource kind.
+- Kubernetes Components (×1): not an answer: This is a documentation page title, not a resource kind.
+- Kubernetes Metrics (×1): not an answer: This is a documentation page title, not a resource kind.
+- Kubernetes Scheduler (×1): not an answer: The scheduler is a control plane component, not a resource kind.
+- Kubernetes Self-Healing (×1): not an answer: This is a concept, not a resource kind.
+- Kubernetes Services (×1): the model's name 'Service' is already in the bank: Service is a real core resource kind, and this is its plural form.
+- Kubernetes z-pages (×1): not an answer: Z-pages are debugging HTTP endpoints, not an API resource kind.
+- LLM Notes (×1): not an answer: Not a Kubernetes term or resource kind.
+- LabelSelector (×1): not an answer: A shared schema type in meta/v1, not a served resource kind.
+- LabelSelectorAttributes (×1): not an answer: A field type in authorization requests, not a served resource kind.
+- LabelSelectorRequirement (×1): not an answer: A sub-type of LabelSelector, not a served resource kind.
+- LabelSelectorRequirement array (×1): not an answer: An array of a non-resource type, not a resource kind.
+- Labels and Selectors (×1): not an answer: A documentation page topic, not a resource kind.
+- Learn Kubernetes Basics (×1): not an answer: A tutorial title, not a resource kind.
+- Learning environment (×1): not an answer: Not a resource kind.
+- Lifecycle Eviction (×1): not an answer: A concept from the docs, not a resource kind.
+- ListMeta (×1): not an answer: A metadata type used in list responses, not a served resource kind.
+- Local ephemeral storage (×1): not an answer: A storage concept, not a resource kind.
+- LocalObjectReference (×1): not an answer: A reference type embedded in other objects, not a served resource kind.
+- Logging Architecture (×1): not an answer: A documentation page title, not a resource kind.
+- Logging in Kubernetes (×1): not an answer: A documentation page title, not a resource kind.
+- Manage Cluster Daemons (×1): not an answer: A documentation task title, not a resource kind.
+- Manage HugePages (×1): not an answer: A documentation task title, not a resource kind.
+- ManagedFieldsEntry (×1): not an answer: A metadata sub-type, not a served resource kind.
+- ManagedFieldsEntry array (×1): not an answer: An array of a non-resource type, not a resource kind.
+- Managing Secrets (×1): not an answer: A documentation task title, not a resource kind.
+- Managing Workloads (×1): not an answer: A documentation section title, not a resource kind.
+- MatchCondition (×1): not an answer: A nested rule type in admissionregistration, not a served resource kind.
+- MatchResources (×1): not an answer: A nested rule type in admissionregistration, not a served resource kind.
+- MicroTime (×1): not an answer: A timestamp type in meta/v1, not a served resource kind.
+- Mixed Version Proxy (×1): not an answer: A feature name from the docs, not a resource kind.
+- Monitor Node Health (×1): not an answer: This is a documentation page title, not a resource kind.
+- NamedRuleWithOperations (×1): not an answer: It is a schema type used inside admissionregistration webhook rules, not a kind listed by kubectl api-resources.
+- NamedRuleWithOperations array (×1): not an answer: It is an array of a schema type, not a resource kind.
+- Namespaces Walkthrough (×1): not an answer: This is a tutorial title, not a resource kind.
+- Native Histograms (×1): not an answer: This is a Prometheus feature, not a Kubernetes resource kind.
+- Network Policies (×1): the model's name 'NetworkPolicy' is already in the bank: NetworkPolicy is a built-in kind in the networking.k8s.io/v1 API group.
+- Networking IPAddress (×1): the model's name 'IPAddress' is already in the bank: IPAddress is a kind served in the networking.k8s.io group, available in recent Kubernetes versions.
+- Networking Reference (×1): not an answer: This is a documentation section name, not a resource kind.
+- Networking on Windows (×1): not an answer: This is a documentation page title, not a resource kind.
+- NoSQL Databases (×1): not an answer: This is a general database category, not a Kubernetes resource kind.
+- Node Autoscaling (×1): not an answer: This is a concept, not a resource kind.
+- Node Declared Features (×1): not an answer: This is a Node status field, not a resource kind.
+- Node RuntimeClass (×1): the model's name 'RuntimeClass' is already in the bank: RuntimeClass is a kind served in the node.k8s.io API group.
+- Node metrics data (×1): not an answer: This is a descriptive phrase rather than a kind name.
+- Node-pressure Eviction (×1): not an answer: This is a concept, not a resource kind.
+- NodeSelector (×1): not an answer: It is a schema type used in pod specs, not a kind served by the API.
+- NodeSelectorRequirement array (×1): not an answer: It is an array of a schema type, not a resource kind.
+- NodeSelectorTerm (×1): not an answer: It is a schema type, not a resource kind.
+- NodeSelectorTerm array (×1): not an answer: It is an array of a schema type, not a resource kind.
+- NonResourceAttributes (×1): not an answer: It is a schema type inside authorization requests, not a resource kind.
+- NonResourceRule (×1): not an answer: It is a schema type inside RBAC rules, not a resource kind.
+- NonResourceRule array (×1): not an answer: It is an array of a schema type, not a resource kind.
+- Object Names and IDs (×1): not an answer: This is a documentation page title, not a resource kind.
+- ObjectMeta (×1): not an answer: It is a shared metadata type, not a kind served by the API.
+- ObjectReference (×1): not an answer: It is a reference type embedded in other objects, not a served kind.
+- Objects In Kubernetes (×1): not an answer: Documentation page title, not a resource kind.
+- Opening a pull request (×1): not an answer: Contributor guide text, not a resource kind.
+- Operator pattern (×1): not an answer: A design pattern, not an API resource kind.
+- Outline (×1): not an answer: Generic page text, not a resource kind.
+- OwnerReference (×1): not an answer: A field type in object metadata, not a served resource kind.
+- OwnerReference array (×1): not an answer: A field type in object metadata, not a served resource kind.
+- Owners and Dependents (×1): not an answer: Documentation section title, not a resource kind.
+- Page content types (×1): not an answer: Website page text, not a resource kind.
+- ParamKind (×1): not an answer: A struct inside ValidatingAdmissionPolicy, not a served resource kind.
+- ParamRef (×1): not an answer: A struct inside ValidatingAdmissionPolicyBinding, not a served resource kind.
+- Partners (×1): not an answer: Website page text, not a resource kind.
+- Persistent Volumes (×1): the model's name 'PersistentVolume' is already in the bank: Served core v1 kind listed by kubectl api-resources.
+- Pod Security Admission (×1): not an answer: A built-in admission controller feature, not a resource kind.
+- Pod Security Policies (×1): not an answer: PodSecurityPolicy was removed in Kubernetes 1.25 and is no longer served.
+- Pod Security Standards (×1): not an answer: A set of security profiles, not a resource kind.
+- PodGroup Lifecycle (×1): not an answer: Phrase containing a documentation topic, not a bare resource kind name.
+- PodGroup Scheduling (×1): not an answer: Phrase combining a topic with a scheduling concept, not a bare resource kind name.
+- Pods (×1): the model's name 'Pod' is already in the bank: Core v1 kind, the most basic Kubernetes resource.
+- Policies Limit Ranges (×1): not an answer: Documentation page text, not a resource kind.
+- PolicyRule (×1): not an answer: A rule struct inside RBAC roles, not a served resource kind.
+- Ports and Protocols (×1): not an answer: Documentation section title, not a resource kind.
+- Português (×1): not an answer: A language name, not a resource kind.
+- Preconditions (×1): not an answer: A field type in delete options, not a served resource kind.
+- Previewing locally (×1): not an answer: Documentation page text, not a resource kind.
+- Print entire section (×1): not an answer: Website UI text, not a resource kind.
+- Production environment (×1): not an answer: A documentation page title, not a Kubernetes kind.
+- Projected Volumes (×1): not an answer: A volume source inside a pod spec, not a served API kind.
+- Protocols for Services (×1): not an answer: A documentation page title, not a kind.
+- Proxies in Kubernetes (×1): not an answer: A documentation page title, not a kind.
+- Python (×1): not an answer: A programming language, not a Kubernetes kind.
+- Quantity (×1): not an answer: A Go API-machinery type for resource amounts, not a served kind.
+- Rbac ClusterRole (×1): the model's name 'ClusterRole' is already in the bank: ClusterRole is a served kind in the rbac.authorization.k8s.io group.
+- Recommended Labels (×1): not an answer: A documentation page title about labels, not a kind.
+- Reference Glossary (×1): not an answer: A documentation section name, not a kind.
+- Release Information (×1): not an answer: A documentation page title, not a kind.
+- Release generation (×1): not an answer: A documentation phrase, not a kind.
+- Resource Bin Packing (×1): not an answer: A scheduling concept from the docs, not a served kind.
+- Resource DeviceClass (×1): the model's name 'DeviceClass' is already in the bank: DeviceClass is a served kind in the resource.k8s.io group (Dynamic Resource Allocation).
+- Resource Management (×1): not an answer: A general concept, not a kind.
+- Resource Types (×1): not an answer: A generic phrase, not a specific kind.
+- Resource managers (×1): not an answer: A generic concept, not a kind.
+- Resource type (×1): not an answer: A generic phrase, not a specific kind.
+- ResourceAttributes (×1): not an answer: A struct used in access review specs, not a served kind.
+- ResourceRule (×1): not an answer: A struct in rule review status, not a served kind.
+- ResourceRule array (×1): not an answer: A type description, not a served kind.
+- Return to the regular view of this page (×1): not an answer: Page UI text, not a kind.
+- Reviewing changes (×1): not an answer: A documentation page title, not a kind.
+- Reviewing pull requests (×1): not an answer: A documentation page title, not a kind.
+- Roles (×1): the model's name 'Role' is already in the bank: Role is a served kind in rbac.authorization.k8s.io; the plural form refers to it.
+- RuleWithOperations (×1): not an answer: A struct in admissionregistration webhook rules, not a served kind.
+- Run Applications (×1): not an answer: Docs task page title, not a resource kind.
+- Running ZooKeeper (×1): not an answer: Docs tutorial title, not a resource kind.
+- SQL Databases (×1): not an answer: Generic phrase, not a served API kind.
+- Safely Drain a Node (×1): not an answer: Docs task title, not a resource kind.
+- Scale a StatefulSet (×1): not an answer: Docs task title, not a resource kind.
+- ScaleSpec (×1): not an answer: A field struct of the Scale type, not a served kind.
+- ScaleStatus (×1): not an answer: A field struct of the Scale type, not a served kind.
+- Scheduler Configuration (×1): not an answer: A config file concept, not a kind served by the API.
+- Scheduling Framework (×1): not an answer: Scheduler architecture concept, not a resource kind.
+- Scheduling Group (×1): **to the Inbox** (judge unsure) as Scheduling Group (race): May relate to newer scheduling API types I cannot verify.
+- Scheduling Policies (×1): not an answer: Concept/docs topic, not a resource kind.
+- Seccomp and Kubernetes (×1): not an answer: Docs topic title, not a resource kind.
+- Securing a Cluster (×1): not an answer: Docs task title, not a resource kind.
+- Security Checklist (×1): not an answer: Docs page title, not a resource kind.
+- SelfSubjectAccessReviewSpec (×1): not an answer: A spec struct; the kind is SelfSubjectAccessReview.
+- SelfSubjectReviewStatus (×1): not an answer: A status struct, not a served kind.
+- SelfSubjectRulesReviewSpec (×1): not an answer: A spec struct; the kind is SelfSubjectRulesReview.
+- Server-Side Apply (×1): not an answer: A feature of the API, not a resource kind.
+- ServerAddressByClientCIDR (×1): not an answer: A metav1 helper struct, not a served kind.
+- ServerAddressByClientCIDR array (×1): not an answer: An array of a helper struct, not a kind.
+- Service Accounts (×1): the model's name 'ServiceAccount' is already in the bank: Plural form of the served ServiceAccount kind in core v1.
+- ServiceReference (×1): not an answer: A reference struct used in other specs, not a served kind.
+- Set Up DRA in a Cluster (×1): not an answer: Docs task title, not a resource kind.
+- ShardInfo (×1): not an answer: Not a kind served by the Kubernetes API.
+- Sidecar Containers (×1): not an answer: A pattern/concept, not a resource kind.
+- Skip to main content (×1): not an answer: Website navigation text, not a resource kind.
+- Stateful Applications (×1): not an answer: Docs page title, not a served kind.
+- StatefulSet Basics (×1): not an answer: Tutorial title; the kind is StatefulSet, which is not what was typed.
+- Stateless Applications (×1): not an answer: Docs page title, not a served kind.
+- StatusCause (×1): not an answer: A nested type in meta/v1 used inside Status, not a served resource kind.
+- StatusCause array (×1): not an answer: A type description with an extra word, not a served kind.
+- StatusDetails (×1): not an answer: A nested type in meta/v1, not a served resource kind.
+- Storage CSIDriver (×1): the model's name 'CSIDriver' is already in the bank: CSIDriver is a served kind in the storage.k8s.io API group; the word Storage is an extra prefix.
+- Storage Capacity (×1): not an answer: Docs page title; the served kind is CSIStorageCapacity, not this phrase.
+- Storage Reference (×1): not an answer: Docs page title, not a served kind.
+- Storage Versions (×1): not an answer: Docs page title; the kind is StorageVersion, and this phrase is not it.
+- SubjectAccessReviewSpec (×1): not an answer: A spec sub-type of SubjectAccessReview, not a served kind.
+- SubjectAccessReviewStatus (×1): not an answer: A status sub-type, not a served kind.
+- SubjectRulesReviewStatus (×1): not an answer: A status sub-type, not a served kind.
+- Swap memory management (×1): not an answer: Docs page title, not a resource kind.
+- TLS (×1): not an answer: An acronym for a protocol, not a resource kind.
+- TLS bootstrapping (×1): not an answer: A concept name, not a resource kind.
+- Taints and Tolerations (×1): not an answer: Docs page title; the fields are not served kinds.
+- Termination of Pods (×1): not an answer: Docs page title, not a resource kind.
+- Terms of Service (×1): not an answer: Website legal page, not a resource kind.
+- The Kubernetes API (×1): not an answer: Docs page title, not a resource kind.
+- Tiếng Việt (×1): not an answer: A language selector label, not a resource kind.
+- TokenReviewSpec (×1): not an answer: A spec sub-type of TokenReview, not a served kind.
+- TokenReviewStatus (×1): not an answer: A status sub-type of TokenReview, not a served kind.
+- Toleration (×1): not an answer: A pod-spec field type, not a served resource kind.
+- Topology Aware Routing (×1): not an answer: This is a documentation page about a feature, not a kind listed by kubectl api-resources.
+- Training (×1): not an answer: This is a training-resources page, not a Kubernetes API kind.
+- Troubleshooting kubeadm (×1): not an answer: This is a documentation page, not an API kind.
+- Troubleshooting kubectl (×1): not an answer: This is a documentation page, not an API kind.
+- Turnkey Cloud Solutions (×1): not an answer: This is a documentation page listing vendors, not an API kind.
+- TypedLocalObjectReference (×1): not an answer: This is a struct type used inside API objects, not a served resource kind.
+- Upgrade A Cluster (×1): not an answer: This is a documentation page, not an API kind.
+- Upgrading Linux nodes (×1): not an answer: This is a documentation page, not an API kind.
+- Upgrading Windows nodes (×1): not an answer: This is a documentation page, not an API kind.
+- Use Custom Resources (×1): not an answer: This is a documentation page, not an API kind.
+- User Impersonation (×1): not an answer: This is a documentation concept page, not an API kind.
+- UserInfo (×1): not an answer: This is a struct type in the authentication API, not a served resource kind.
+- Validate node setup (×1): not an answer: This is a documentation page, not an API kind.
+- Variable (×1): not an answer: No Kubernetes API kind has this name.
+- Versions (×1): not an answer: This is a documentation page, not an API kind.
+- Versions Release Information (×1): not an answer: This is a documentation page, not an API kind.
+- Viewing Pods and Nodes (×1): not an answer: This is a documentation page, not an API kind.
+- Viewing Site Analytics (×1): not an answer: This is a documentation page, not an API kind.
+- VolumeHealthCondition (×1): not an answer: This is a status-related type, not a served resource kind.
+- WatchEvent (×1): not an answer: This is a wire-format type for watch streams, not a served resource kind.
+- WebhookClientConfig (×1): not an answer: This is a struct type inside admission webhook configs, not a served resource kind.
+- Well-Known Labels (×1): not an answer: This is a documentation page about labels, not an API kind.
+- Windows debugging tips (×1): not an answer: This is a documentation page, not an API kind.
+- Windows in Kubernetes (×1): not an answer: This is a documentation page, not an API kind.
+- Workload Management (×1): not an answer: This is a documentation section title, not an API kind.
+- Writing a new topic (×1): not an answer: Phrase from documentation or page text, not a Kubernetes kind.
+- admissionregistration.k8s.io (×1): not an answer: API group name, not a resource kind.
+- aggregation layer (×1): not an answer: Architectural concept, not a resource kind.
+- allNodes boolean (×1): not an answer: Field name with type, not a resource kind.
+- allowMultipleAllocations boolean (×1): not an answer: Field name with type, not a resource kind.
+- allowed * boolean (×1): not an answer: Status field of SubjectAccessReview, not a resource kind.
+- annotations object (×1): not an answer: Metadata field with type, not a resource kind.
+- apiGroup string (×1): not an answer: RBAC field with type, not a resource kind.
+- apiGroups string array (×1): not an answer: RBAC field with type, not a resource kind.
+- apiVersion * string (×1): not an answer: Common object field, not a resource kind.
+- apiVersion string (×1): not an answer: Common object field, not a resource kind.
+- apiVersions string array (×1): not an answer: Field with type, not a resource kind.
+- apiextensions.k8s.io (×1): not an answer: API group name, not a resource kind.
+- apiregistration.k8s.io (×1): not an answer: API group name, not a resource kind.
+- application/json (×1): not an answer: MIME type, not a Kubernetes resource kind.
+- apps (×1): not an answer: API group name, not a resource kind.
+- attributes object (×1): not an answer: Field with type, not a resource kind.
+- audiences string array (×1): not an answer: TokenReview field with type, not a resource kind.
+- authenticated boolean (×1): not an answer: Status field with type, not a resource kind.
+- authentication.k8s.io (×1): not an answer: API group name, not a resource kind.
+- authorization.k8s.io (×1): not an answer: API group name, not a resource kind.
+- autoscaling (×1): not an answer: API group name, not a resource kind.
+- batch (×1): not an answer: API group name, not a resource kind.
+- bindingConditions string array (×1): not an answer: Device field with type, not a resource kind.
+- bindingFailureConditions string array (×1): not an answer: Device field with type, not a resource kind.
+- bindsToNode boolean (×1): not an answer: A field name with a type, not a resource kind in kubectl api-resources.
+- blockOwnerDeletion boolean (×1): not an answer: A field of ownerReferences, not a resource kind.
+- caBundle string (×1): not an answer: A field name in webhook and CSR configuration, not a resource kind.
+- capacity object (×1): not an answer: A field such as node or volume capacity, not a resource kind.
+- categories string array (×1): not an answer: A field in API resource metadata, not a resource kind.
+- causes StatusCause array (×1): not an answer: A field of the Status type, not a resource kind.
+- certificates.k8s.io (×1): not an answer: An API group name, not a kind.
+- cicd (×1): not an answer: A general practice term, not a Kubernetes kind.
+- client libraries (×1): not an answer: Documentation page text, not a kind.
+- clientCIDR * string (×1): not an answer: A field with a type annotation, not a resource kind.
+- cls-1{fill:#fff}.cls-2{fill:#326ce5} Kubernetes (×1): not an answer: Pasted SVG logo markup, not a kind.
+- code integer (×1): not an answer: A field of the Status type, not a resource kind.
+- component string (×1): not an answer: A field name, not a resource kind.
+- consumesCounters DeviceCounterConsumption array (×1): not an answer: A field of a DRA device type, not a resource kind.
+- continue string (×1): not an answer: A list metadata field, not a resource kind.
+- control plane (×1): not an answer: A concept, not a resource kind.
+- controller boolean (×1): not an answer: A field of ownerReferences, not a resource kind.
+- coordination.k8s.io (×1): not an answer: An API group name, not a kind.
+- core (×1): not an answer: The legacy API group name, not a kind.
+- creationTimestamp Time (×1): not an answer: A metadata field, not a resource kind.
+- deleteOptions DeleteOptions (×1): not an answer: DeleteOptions is a request-body type and is not listed by kubectl api-resources.
+- deletionGracePeriodSeconds integer (×1): not an answer: A metadata field, not a resource kind.
+- deletionTimestamp Time (×1): not an answer: A metadata field, not a resource kind.
+- denied boolean (×1): not an answer: A field or condition flag, not a resource kind.
+- details StatusDetails (×1): not an answer: A field of the Status type, not a resource kind.
+- discovery document (×1): not an answer: A discovery document is an API endpoint response (/api, /apis), not a kind served by the API.
+- discovery.k8s.io (×1): not an answer: This is an API group, not a kind name.
+- dryRun string array (×1): not an answer: This is a field name with a type, not a kind.
+- effect string (×1): not an answer: This is a field of the Taint type, not a kind.
+- enabled or disabled (×1): not an answer: This is a state description, not a Kubernetes kind.
+- error string (×1): not an answer: This is a field name with a type, not a kind.
+- etcd (×1): not an answer: etcd is the cluster's backing datastore and is not served as an API kind.
+- evaluationError string (×1): not an answer: This is a field name with a type, not a kind.
+- events (×1): the model's name 'Event' is already in the bank: Event is a core/v1 kind, listed by kubectl api-resources under the resource name events.
+- events.k8s.io (×1): not an answer: This is an API group, not a kind name.
+- excludeResourceRules NamedRuleWithOperations array (×1): not an answer: This is a field name with a type, not a kind.
+- expression * string (×1): not an answer: This is a field name with a type, not a kind.
+- extra object (×1): not an answer: This is a generic field description, not a kind.
+- field string (×1): not an answer: This is a generic field description, not a kind.
+- fieldPath string (×1): not an answer: This is a field of ObjectReference, not a kind.
+- fieldSelector FieldSelectorAttributes (×1): not an answer: FieldSelectorAttributes is a nested type, not a served kind.
+- fieldsType string (×1): not an answer: This is a field name with a type, not a kind.
+- fieldsV1 FieldsV1 (×1): not an answer: FieldsV1 is a nested type in managed fields, not a served kind.
+- finalizers string array patch strategy (×1): not an answer: This is a field description with annotations, not a kind.
+- flowcontrol.apiserver.k8s.io (×1): not an answer: This is an API group, not a kind name.
+- generateName string (×1): not an answer: This is a field name with a type, not a kind.
+- generation integer (×1): not an answer: This is a field name with a type, not a kind.
+- gracePeriodSeconds integer (×1): not an answer: This is a field name with a type, not a kind.
+- group * string (×1): not an answer: This is a field name with a type, not a kind.
+- group string (×1): not an answer: This is a field name with a type, not a kind.
+- groupVersion * string (×1): not an answer: A field name and type annotation, not a kind served by the API.
+- groups * APIGroup array (×1): not an answer: A field description, not a kind.
+- groups string array (×1): not an answer: A field type description, not a kind.
+- host string (×1): not an answer: A field type description, not a kind.
+- https://lfprojects.org/policies/ (×1): not an answer: A URL, not a kind.
+- ignoreStoreReadErrorWithClusterBreakingPotential boolean (×1): not an answer: A kube-apiserver flag name with a type, not a kind.
+- incomplete * boolean (×1): not an answer: A field name and type annotation, not a kind.
+- internal.apiserver.k8s.io (×1): not an answer: An API group name, not a kind.
+- jobs (×1): the model's name 'Job' is already in the bank: The plural resource name in kubectl api-resources for the kind Job, which most players would mean.
+- k8s.io/client-go/openapi3 (×1): not an answer: A Go package path, not a kind.
+- key * string (×1): not an answer: A field name and type annotation, not a kind.
+- key string (×1): not an answer: A field name and type, not a kind.
+- kind * string (×1): not an answer: A field name and type annotation, not a kind name.
+- kind string (×1): not an answer: A field name and type, not a kind name.
+- kube-apiserver (×1): not an answer: A control-plane component, not an API kind.
+- kube-controller-manager (×1): not an answer: A control-plane component, not an API kind.
+- kube-proxy (×1): not an answer: A node component, not a kind served by the API.
+- kube-scheduler (×1): not an answer: A control-plane component, not an API kind.
+- kubeadm (×1): not an answer: A command-line tool, not an API kind.
+- kubeadm Configuration (×1): not an answer: The kubeadm config types are not served by the Kubernetes API and are not listed by kubectl api-resources.
+- kubeadm alpha (×1): not an answer: A kubeadm subcommand group, not an API kind.
+- kubeadm certs (×1): not an answer: A kubeadm subcommand, not an API kind.
+- kubeadm config (×1): not an answer: A kubeadm subcommand, not an API kind.
+- kubeadm init (×1): not an answer: A kubeadm subcommand, not an API kind.
+- kubeadm init phase (×1): not an answer: A kubeadm subcommand, not an API kind.
+- kubeadm join (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeadm join phase (×1): not an answer: A kubeadm subcommand phase, not a resource kind served by the Kubernetes API.
+- kubeadm kubeconfig (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeadm reset (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeadm reset phase (×1): not an answer: A kubeadm subcommand phase, not a resource kind served by the Kubernetes API.
+- kubeadm token (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeadm upgrade (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeadm upgrade phases (×1): not an answer: A kubeadm subcommand group, not a resource kind served by the Kubernetes API.
+- kubeadm version (×1): not an answer: A kubeadm subcommand, not a resource kind served by the Kubernetes API.
+- kubeconfig (×1): not an answer: A configuration file format used by clients, not an API resource kind.
+- kubectl (×1): not an answer: The command-line client, not a resource kind served by the API.
+- kubectl Commands (×1): not an answer: A documentation section heading, not an API resource kind.
+- kubectl Quick Reference (×1): not an answer: A documentation page title, not an API resource kind.
+- kubectl alpha (×1): not an answer: A kubectl command group, not an API resource kind.
+- kubectl alpha kubectl alpha kuberc (×1): not an answer: A garbled repeated command string, not an API resource kind.
+- kubectl alpha kuberc (×1): not an answer: A kubectl command, not an API resource kind.
+- kubectl alpha kuberc set (×1): not an answer: A kubectl subcommand, not an API resource kind.
+- kubectl alpha kuberc view (×1): not an answer: A kubectl subcommand, not an API resource kind.
+- kubectl annotate (×1): not an answer: A kubectl command, not an API resource kind.
+- kubectl api-resources (×1): not an answer: A kubectl command that lists resource kinds, not a kind itself.
+- kubectl api-versions (×1): not an answer: A kubectl command that lists API versions, not a resource kind.
+- kubectl apply (×1): not an answer: A kubectl command, not an API resource kind.
+- kubectl apply edit-last-applied (×1): not an answer: A kubectl subcommand invocation, not an API resource kind.
+- kubectl apply kubectl apply edit-last-applied (×1): not an answer: A garbled repeated command string, not an API resource kind.
+- kubectl apply set-last-applied (×1): not an answer: A kubectl subcommand invocation, not an API resource kind.
+- kubectl apply view-last-applied (×1): not an answer: This is a kubectl apply subcommand, not a resource kind returned by kubectl api-resources.
+- kubectl attach (×1): not an answer: This is a kubectl command for attaching to containers, not a resource kind.
+- kubectl auth (×1): not an answer: This is a kubectl command group, not a resource kind.
+- kubectl auth can-i (×1): not an answer: This is a kubectl auth subcommand, not a resource kind.
+- kubectl auth kubectl auth can-i (×1): not an answer: This is a duplicated kubectl command string, not a resource kind.
+- kubectl auth reconcile (×1): not an answer: This is a kubectl auth subcommand, not a resource kind.
+- kubectl auth whoami (×1): not an answer: This is a kubectl auth subcommand, not a resource kind.
+- kubectl autoscale (×1): not an answer: This is a kubectl command that creates an autoscaler, not a resource kind (the resource is HorizontalPodAutoscaler).
+- kubectl certificate (×1): not an answer: This is a kubectl command group, not a built-in resource kind (the built-in kind is CertificateSigningRequest).
+- kubectl certificate approve (×1): not an answer: This is a kubectl subcommand, not a resource kind.
+- kubectl certificate deny (×1): not an answer: This is a kubectl subcommand, not a resource kind.
+- kubectl certificate kubectl certificate approve (×1): not an answer: This is a duplicated kubectl command string, not a resource kind.
+- kubectl cluster-info (×1): not an answer: This is a kubectl command for displaying cluster info, not a resource kind.
+- kubectl cluster-info dump (×1): not an answer: This is a kubectl subcommand, not a resource kind.
+- kubectl cluster-info kubectl cluster-info dump (×1): not an answer: This is a duplicated kubectl command string, not a resource kind.
+- kubectl completion (×1): not an answer: This is a kubectl command for shell completion scripts, not a resource kind.
+- kubectl config (×1): not an answer: This is a kubectl command group, not a resource kind.
+- kubectl config current-context (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config delete-cluster (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config delete-context (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config delete-user (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config get-clusters (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config get-contexts (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config get-users (×1): not an answer: This is a kubectl config subcommand, not a resource kind.
+- kubectl config kubectl config current-context (×1): not an answer: This is a duplicated kubectl command string, not a resource kind.
+- kubectl config rename-context (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config set (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config set-cluster (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config set-context (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config set-credentials (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config unset (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config use-context (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl config view (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl cordon (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl cp (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl create (×1): not an answer: This is a kubectl subcommand, not a resource kind served by the API.
+- kubectl create clusterrole (×1): not an answer: This is a kubectl command, not a resource kind; the kind is ClusterRole.
+- kubectl create clusterrolebinding (×1): not an answer: This is a kubectl command, not a resource kind; the kind is ClusterRoleBinding.
+- kubectl create configmap (×1): not an answer: This is a kubectl command, not a resource kind; the kind is ConfigMap.
+- kubectl create cronjob (×1): not an answer: This is a kubectl command, not a resource kind; the kind is CronJob.
+- kubectl create deployment (×1): not an answer: This is a kubectl command, not a resource kind; the kind is Deployment.
+- kubectl create ingress (×1): not an answer: This is a kubectl command, not a resource kind; the kind is Ingress.
+- kubectl create job (×1): not an answer: This is a kubectl command, not a resource kind; the kind is Job.
+- kubectl create kubectl create clusterrole (×1): not an answer: This is a malformed repeated kubectl command, not a resource kind.
+- kubectl create namespace (×1): not an answer: This is a kubectl command, not a resource kind; the kind is Namespace.
+- kubectl create poddisruptionbudget (×1): not an answer: This is a kubectl command, not a resource kind; the kind is PodDisruptionBudget.
+- kubectl create priorityclass (×1): not an answer: This is a kubectl command, not a resource kind; the kind is PriorityClass.
+- kubectl create quota (×1): not an answer: This is a kubectl command, not a resource kind; the kind is ResourceQuota.
+- kubectl create role (×1): not an answer: This is a kubectl command, not a resource kind; the kind is Role.
+- kubectl create rolebinding (×1): not an answer: This is a kubectl command, not a resource kind; the kind is RoleBinding.
+- kubectl create secret (×1): not an answer: This is a kubectl command invocation, not a resource kind name.
+- kubectl create secret docker-registry (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create secret generic (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create secret tls (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create service (×1): not an answer: This is a kubectl command invocation, not a resource kind name.
+- kubectl create service clusterip (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create service externalname (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create service loadbalancer (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create service nodeport (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create serviceaccount (×1): not an answer: This is a kubectl subcommand invocation, not a resource kind name.
+- kubectl create token (×1): not an answer: This is a kubectl subcommand invocation; the underlying TokenRequest is a subresource, not a kind.
+- kubectl debug (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl delete (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl describe (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl diff (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl drain (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl edit (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl events (×1): not an answer: This is a kubectl command; the related kind is Event, but the typed string is not that kind name.
+- kubectl exec (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl explain (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl expose (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl get (×1): not an answer: This is a kubectl command, not a resource kind name.
+- kubectl kuberc (×1): not an answer: Kuberc is a kubectl client configuration file and feature, not an API resource kind.
+- kubectl kuberc kubectl kuberc set (×1): not an answer: This is a kubectl command invocation for client configuration, not a resource kind name.
+- kubectl kuberc set (×1): not an answer: This is a kubectl subcommand invocation for client configuration, not a resource kind name.
+- kubectl kuberc view (×1): not an answer: This is a kubectl subcommand for viewing client preferences, not a resource kind served by the API.
+- kubectl kustomize (×1): not an answer: This is a kubectl subcommand that builds Kustomize output, not an API resource kind.
+- kubectl label (×1): not an answer: This is a kubectl subcommand for editing labels, not an API resource kind.
+- kubectl logs (×1): not an answer: This is a kubectl subcommand for fetching container logs, not an API resource kind.
+- kubectl options (×1): not an answer: This is a kubectl subcommand that lists global flags, not an API resource kind.
+- kubectl patch (×1): not an answer: This is a kubectl subcommand for patching objects, not an API resource kind.
+- kubectl plugin (×1): not an answer: This is a kubectl subcommand for managing plugins, not an API resource kind.
+- kubectl plugin kubectl plugin list (×1): not an answer: This is a repeated kubectl subcommand invocation, not an API resource kind.
+- kubectl plugin list (×1): not an answer: This is a kubectl subcommand for listing plugins, not an API resource kind.
+- kubectl port-forward (×1): not an answer: This is a kubectl subcommand for forwarding ports, not an API resource kind.
+- kubectl proxy (×1): not an answer: This is a kubectl subcommand for running an API proxy, not an API resource kind.
+- kubectl reference (×1): not an answer: This is not a kubectl subcommand or API resource kind; the name matches no resource in api-resources.
+- kubectl reference kubectl (×1): not an answer: This is not a resource kind, and the repeated kubectl phrasing is page text rather than a kind name.
+- kubectl replace (×1): not an answer: This is a kubectl subcommand for replacing objects, not an API resource kind.
+- kubectl rollout (×1): not an answer: This is a kubectl subcommand for managing rollouts, not an API resource kind.
+- kubectl rollout history (×1): not an answer: This is a kubectl subcommand for viewing rollout history, not an API resource kind.
+- kubectl rollout kubectl rollout history (×1): not an answer: This is a repeated kubectl subcommand invocation, not an API resource kind.
+- kubectl rollout pause (×1): not an answer: This is a kubectl subcommand for pausing rollouts, not an API resource kind.
+- kubectl rollout restart (×1): not an answer: This is a kubectl subcommand for restarting rollouts, not an API resource kind.
+- kubectl rollout resume (×1): not an answer: This is a kubectl subcommand for resuming rollouts, not an API resource kind.
+- kubectl rollout status (×1): not an answer: This is a kubectl subcommand for watching rollout status, not an API resource kind.
+- kubectl rollout undo (×1): not an answer: This is a kubectl subcommand for rolling back rollouts, not an API resource kind.
+- kubectl run (×1): not an answer: This is a kubectl subcommand for running images, not an API resource kind.
+- kubectl scale (×1): not an answer: This is a kubectl subcommand for scaling workloads, not an API resource kind.
+- kubectl set (×1): not an answer: This is a kubectl subcommand for setting object fields, not an API resource kind.
+- kubectl set env (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl set image (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl set kubectl set env (×1): not an answer: Garbled repeated text, not a resource kind.
+- kubectl set resources (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl set selector (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl set serviceaccount (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl set subject (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl taint (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl top (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl top kubectl top node (×1): not an answer: Garbled repeated text, not a resource kind.
+- kubectl top node (×1): not an answer: A kubectl command, not a resource kind served by the API.
+- kubectl top pod (×1): not an answer: A kubectl command, not a resource kind served by the API.
+- kubectl uncordon (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl version (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubectl wait (×1): not an answer: A kubectl subcommand, not a resource kind served by the API.
+- kubelet (×1): not an answer: A node agent component, not an API resource kind.
+- kuberc (×1): not an answer: A kubectl preferences file, not an API resource kind.
+- labelSelector LabelSelectorAttributes (×1): not an answer: A field name and type reference, not a served resource kind.
+- labels object (×1): not an answer: A metadata field description, not a resource kind.
+- lastTransitionTime * Time (×1): not an answer: A status field with a type, not a resource kind.
+- latest version (×1): not an answer: Not a resource kind; a generic phrase.
+- lifecycle.k8s.io (×1): not an answer: No such standard API group; lifecycle is a pod spec field.
+- managedFields ManagedFieldsEntry array (×1): not an answer: A metadata field with a type, not a resource kind.
+- manager string (×1): not an answer: A field of managedFields, not a resource kind.
+- matchExpressions LabelSelectorRequirement array (×1): not an answer: A selector field with a type, not a resource kind.
+- matchExpressions NodeSelectorRequirement array (×1): not an answer: A field of NodeSelectorTerm, not a served kind.
+- matchFields NodeSelectorRequirement array (×1): not an answer: A field of NodeSelectorTerm, not a served kind.
+- matchLabels object (×1): not an answer: A LabelSelector field, not a kind.
+- matchPolicy string (×1): not an answer: A field of admissionregistration webhooks, not a kind.
+- message * string (×1): not an answer: A field name, not a kind.
+- message string (×1): not an answer: A field name, not a kind.
+- metadata ListMeta (×1): not an answer: A type name and field, not a served kind.
+- metadata ObjectMeta (×1): not an answer: A type name and field, not a served kind.
+- name * string (×1): not an answer: A field name, not a kind.
+- name string (×1): not an answer: A field name, not a kind.
+- namespace * string (×1): not an answer: A field name, not a kind.
+- namespace string (×1): not an answer: A field name, not a kind.
+- namespaceSelector LabelSelector (×1): not an answer: A field of admission webhooks, not a kind.
+- namespaced * boolean (×1): not an answer: A field of APIResource, not a kind.
+- networking.k8s.io (×1): not an answer: An API group name, not a kind.
+- node.k8s.io (×1): not an answer: An API group name, not a kind.
+- nodeAllocatableResources object (×1): not an answer: A field name, not a served kind.
+- nodeName string (×1): not an answer: A field name, not a kind.
+- nodeSelector NodeSelector (×1): not an answer: A field of pod spec, not a served kind.
+- nodeSelectorTerms * NodeSelectorTerm array (×1): not an answer: A field of NodeSelector, not a served kind.
+- nodes (×1): the model's name 'Node' is already in the bank: Plural resource name listed by kubectl api-resources for the kind Node.
+- nonResourceAttributes NonResourceAttributes (×1): not an answer: A type and field in SubjectAccessReview, not a served kind.
+- nonResourceRules * NonResourceRule array (×1): not an answer: A status field in SelfSubjectRulesReview, not a kind.
+- nonResourceURLs string array (×1): not an answer: A field of ResourceRule, not a kind.
+- object * (×1): not an answer: A generic field name, not a kind.
+- objectSelector LabelSelector (×1): not an answer: A field name in a webhook configuration, not a kind served by the API.
+- observedGeneration integer (×1): not an answer: A status field name, not a kind.
+- operation string (×1): not an answer: A field name in admission rules, not a kind.
+- operations string array (×1): not an answer: A field name in admission rules, not a kind.
+- operator * string (×1): not an answer: A field name with markup, not a kind.
+- operator string (×1): not an answer: A field name in selector requirements, not a kind.
+- orphanDependents boolean (×1): not an answer: A field of DeleteOptions, not a kind.
+- parameterNotFoundAction string (×1): not an answer: A field of a validating admission policy binding, not a kind.
+- path string (×1): not an answer: A field name, not a kind.
+- pods (×1): the model's name 'Pod' is already in the bank: The plural resource name of the Pod kind, listed by kubectl api-resources.
+- policy (×1): not an answer: An API group name (policy/v1), not a kind.
+- port integer (×1): not an answer: A field name, not a kind.
+- preconditions Preconditions (×1): not an answer: A field of DeleteOptions; the Preconditions type is not a served resource kind.
+- preferredVersion GroupVersionForDiscovery (×1): not an answer: A field of discovery types, not a kind.
+- propagationPolicy string (×1): not an answer: A field of DeleteOptions, not a kind.
+- rawSelector string (×1): not an answer: A field name, not a kind.
+- rbac.authorization.k8s.io (×1): not an answer: An API group name, not a kind.
+- reason * string (×1): not an answer: A field name with markup, not a kind.
+- reason string (×1): not an answer: A field name, not a kind.
+- remainingItemCount integer (×1): not an answer: A field of ListMeta, not a kind.
+- replicas * integer (×1): not an answer: A field name with markup, not a kind.
+- replicas integer (×1): not an answer: A field name, not a kind.
+- report a problem (×1): not an answer: Page text, not a kind.
+- requirements FieldSelectorRequirement array (×1): not an answer: A field name with a type, not a kind.
+- requirements LabelSelectorRequirement array (×1): not an answer: A field name with a type, not a kind.
+- resource * string (×1): not an answer: A schema field description, not a kind served by the API.
+- resource string (×1): not an answer: A schema field description, not a kind served by the API.
+- resource.k8s.io (×1): not an answer: An API group name, not a kind.
+- resourceAttributes ResourceAttributes (×1): not an answer: A field of SelfSubjectAccessReview, not a kind.
+- resourceNames string array (×1): not an answer: A field in RBAC rules, not a kind.
+- resourceRules * ResourceRule array (×1): not an answer: A status field of SelfSubjectRulesReview, not a kind.
+- resourceRules NamedRuleWithOperations array (×1): not an answer: A field type in admission registration, not a kind.
+- resourceVersion string (×1): not an answer: A metadata field, not a kind.
+- resources * APIResource array (×1): not an answer: A field of APIResourceList, not a kind.
+- resources string array (×1): not an answer: A field description, not a kind.
+- retryAfterSeconds integer (×1): not an answer: A field of the Status details, not a kind.
+- roles (×1): not an answer: The plural resource name of the RBAC kind Role, not a kind name.
+- scheduling.k8s.io (×1): not an answer: An API group name, not a kind.
+- scope string (×1): not an answer: A field description, not a kind.
+- secrets (×1): not an answer: The plural resource name of the kind Secret, not a kind name.
+- selector * string (×1): not an answer: A field description, not a kind.
+- selector LabelSelector (×1): not an answer: A field of a selector type, not a kind.
+- selector string (×1): not an answer: A field description, not a kind.
+- selfLink string (×1): not an answer: A metadata field, not a kind.
+- serverAddress * string (×1): not an answer: A field description, not a kind.
+- serverAddressByClientCIDRs * ServerAddressByClientCIDR array (×1): not an answer: A field of the discovery API, not a kind.
+- serverAddressByClientCIDRs ServerAddressByClientCIDR array (×1): not an answer: A field of the discovery API, not a kind.
+- service ServiceReference (×1): not an answer: A field of APIService, not a kind.
+- shardInfo ShardInfo (×1): not an answer: A field type, not a kind served by the API.
+- shortNames string array (×1): not an answer: A field of APIResource, not a kind.
+- singularName * string (×1): not an answer: This is a schema field name with a type, not a Kubernetes resource kind.
+- spec * SelfSubjectAccessReviewSpec (×1): not an answer: This names a field's type (a spec schema), not a resource kind served by the API.
+- spec * SelfSubjectRulesReviewSpec (×1): not an answer: This names a field's type (a spec schema), not a resource kind served by the API.
+- spec * SubjectAccessReviewSpec (×1): not an answer: This names a field's type (a spec schema), not a resource kind served by the API.
+- spec * TokenReviewSpec (×1): not an answer: This names a field's type (a spec schema), not a resource kind served by the API.
+- spec ScaleSpec (×1): not an answer: This names a field's type (a spec schema), not a resource kind; the kind itself is Scale.
+- status * string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- status ScaleStatus (×1): not an answer: This names a field's type (a status schema), not a resource kind.
+- status SelfSubjectReviewStatus (×1): not an answer: This names a field's type (a status schema), not a resource kind.
+- status SubjectAccessReviewStatus (×1): not an answer: This names a field's type (a status schema), not a resource kind.
+- status SubjectRulesReviewStatus (×1): not an answer: This names a field's type (a status schema), not a resource kind.
+- status TokenReviewStatus (×1): not an answer: This names a field's type (a status schema), not a resource kind.
+- status string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- storage.k8s.io (×1): not an answer: This is an API group name, not a resource kind.
+- storageVersionHash string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- storagemigration.k8s.io (×1): not an answer: This is an API group name, not a resource kind.
+- subresource string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- suggest an improvement (×1): not an answer: This is a joke or off-topic phrase, not a Kubernetes kind.
+- taints DeviceTaint array (×1): not an answer: This is a schema field with a array type, not a resource kind.
+- target * ObjectReference (×1): not an answer: This names a field's type, not a resource kind.
+- time Time (×1): not an answer: This is a schema field with a type, not a resource kind.
+- token * string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- tolerationSeconds integer (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- type * string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- uid * string (×1): not an answer: This is a schema field with a primitive type, not a resource kind.
+- uid string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- url string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- user UserInfo (×1): not an answer: A field of type UserInfo, not a kind; UserInfo itself is not listed by kubectl api-resources.
+- user string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- userInfo UserInfo (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- username string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- v1.33 (×1): not an answer: A Kubernetes version number, not a resource kind.
+- v1.34 (×1): not an answer: A Kubernetes version number, not a resource kind.
+- v1.35 (×1): not an answer: A Kubernetes version number, not a resource kind.
+- v1.36 (×1): not an answer: A Kubernetes version number, not a resource kind.
+- v1.37 (×1): not an answer: A Kubernetes version number, not a resource kind.
+- value string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- values string array (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- verb string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- verbs * string array (×1): not an answer: A field-and-type pair from API docs, not a kind served by the API.
+- version * string (×1): not an answer: A field-and-type pair from API docs, not a kind served by the API.
+- version string (×1): not an answer: A field-and-type pair, not a kind served by the API.
+- versions * GroupVersionForDiscovery array (×1): not an answer: A field of a discovery type, not a kind served by the API.
+- versions * string array (×1): not an answer: A field-and-type pair from API docs, not a kind served by the API.

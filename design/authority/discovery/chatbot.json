@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "why": "Main Wikipedia list of notable chatbots. It has a table of classic bots (ELIZA, PARRY, Racter, Dr. Sbaitso, Mark V Shaney) and modern LLM chatbots, with developer, release and discontinuation dates, platform and technology columns. The technology column gives underlying model names you can use as aliases."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "why": "Wikipedia article whose 'Comparison of notable assistants' table lists voice and virtual assistants such as Siri, Alexa, Google Assistant, Cortana and Bixby, with developer and platform. Every entry needs its own Wikipedia article."
+  },
+  {
+   "url": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "why": "German Wikipedia's separately maintained list of chatbots. It may include historical and regional bots missing from the English list."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "why": "Wikipedia category of chatbot articles, which can catch members missing from the list page (for example SmarterChild and other IM bots). This URL follows Wikipedia's standard naming and did not come up in search."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "why": "Wikipedia category of virtual and voice assistant products. This URL follows Wikipedia's standard naming and did not come up in search."
+  },
+  {
+   "url": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "why": "MediaWiki list of open-source and closed-source voice assistants, including Google Assistant, Cortana and Bixby. It is marked as incomplete."
+  }
+ ]
+}

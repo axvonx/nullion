@@ -93,3 +93,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): ZIM, Quadruple D, EGG, Binary II, PMA.
+- Folded into an existing answer as an alias (4): tar.zst -> tar.gz, V7 tar -> tar, cpio odc -> cpio, cpio newc -> cpio.
+- Rejected to design/inbox-rejected/archive-file-format.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

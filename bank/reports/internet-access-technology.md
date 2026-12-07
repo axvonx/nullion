@@ -203,3 +203,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): PHS (Personal Handy-phone System is a Japanese cellular telephony standard listed under mobile telecom/telephony categories, not internet access. It did offer data (PHS data/AirH), but the evidence doesn't show it as an access technology.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): long-range Wi-Fi, V.92, DOCSIS 3.1, DOCSIS 3.0, DOCSIS 4.0, LMDS, MMDS, CDMA2000 1xRTT, HSUPA.
+- Folded into an existing answer as an alias (4): Geostationary satellite internet -> satellite, LEO satellite internet -> satellite, Mobile WiMAX -> WiMAX, LTE-Advanced -> 4G.
+- Rejected to design/inbox-rejected/internet-access-technology.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

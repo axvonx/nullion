@@ -1,0 +1,108 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## fictional-hacker · Name a fictional hacker or programmer
+- A · ×1
+- Altiera "Alt" Cunningham · ×1
+- Altiera 'Alt' Cunningham · ×1
+- Anonymous · ×1
+- Antitrust · ×1
+- Assassins · ×1
+- Battle Programmer Shirase · ×1
+- Blackhat · ×1
+- Buffy the Vampire Slayer · ×1
+- CSEC · ×1
+- CSI · ×1
+- Category:Fictional computer scientists · ×1
+- Clara Oswald / Oswin Oswald · ×1
+- Coagula · ×1
+- Continuum · ×1
+- Copyright/DMCA · ×1
+- Cryptonomicon · ×1
+- Cube 2 · ×1
+- Cyborg · ×1
+- D3F4ULT · ×1
+- DVDs/Blu-Ray · ×1
+- Danganronpa · ×1
+- Deus Ex · ×1
+- Dev/Null · ×1
+- Directors · ×1
+- Discworld · ×1
+- Donatello · ×1
+- Elfangor-Sirinial-Shamtul · ×1
+- Explore Content Lists Reviews Pictures Update feed · ×1
+- FIGJAM Thatcher in The Trusted and The Tao Deception · ×1
+- Fastjack · ×1
+- Fictional software engineers · ×1
+- GoldenEye · ×1
+- Hobgoblin · ×1
+- Invisigoth · ×1
+- JSTOR · ×1
+- Jaunita gains some of the skills attributed to Enki · ×1
+- Learn how and when to remove this message · ×1
+- Legion · ×1
+- Level 9 · ×1
+- Leverage · ×1
+- List of fictional hackers · ×1
+- M1K3Y · ×1
+- MacGyver · ×1
+- Millennium · ×1
+- Morpheus · ×1
+- NCIS · ×1
+- Neuromancer · ×1
+- Next » · ×1
+- Overwatch · ×1
+- Pictures · ×1
+- Ping Wu · ×1
+- Prankster · ×1
+- Prime_Eight · ×1
+- Red Scorpion in The Tao Deception · ×1
+- Reginald · ×1
+- Rinaldo aka Lucas "Luke" Reynard · ×1
+- Serenity · ×1
+- Shadowrun · ×1
+- Shantorian · ×1
+- Smallville · ×1
+- Sneakers · ×1
+- Spider-Man · ×1
+- Swordfish · ×1
+- T-Mobile · ×1
+- Tali'Zorah · ×1
+- The Girl with the Dragon Tattoo · ×1
+- The Net · ×1
+- This list may not reflect recent changes · ×1
+- Torchwood · ×1
+- Undergrads · ×1
+- Unknown/Saeran/Ray · ×1
+- V · ×1
+- Vanderwood · ×1
+- WarGames · ×1
+- Warewolf · ×1
+- Woodstock · ×1
+- XXX · ×1
+- adding citations to reliable sources · ×1
+- books · ×1
+- category · ×1
+- computer · ×1
+- computer network · ×1
+- computer software · ×1
+- crimes · ×1
+- cybercriminals · ×1
+- cybersecurity experts · ×1
+- ezine · ×1
+- hackers · ×1
+- heroes · ×1
+- improve this article · ×1
+- justice · ×1
+- law enforcement · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- programmer · ×1
+- removed · ×1
+- scholar · ×1
+- software engineers · ×1
+- various Batman-related comics · ×1
+- 🎮 Games · ×1
+- 🎵 Music · ×1
+- 📚 Books · ×1
+

@@ -1,0 +1,364 @@
+{
+ "concurrency-control-protocol": {
+  "ACID": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ACID"
+   }
+  ],
+  "Banker's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Banker's algorithm"
+   }
+  ],
+  "Barrier": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Barrier"
+   }
+  ],
+  "Busy waiting": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Busy waiting"
+   }
+  ],
+  "Compare-and-swap": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compare-and-swap"
+   }
+  ],
+  "Date": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Date"
+   }
+  ],
+  "Dekker's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dekker's algorithm"
+   }
+  ],
+  "E-LOTOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E-LOTOS"
+   }
+  ],
+  "Ease": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ease"
+   }
+  ],
+  "Event": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event"
+   }
+  ],
+  "Fetch-and-add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fetch-and-add"
+   }
+  ],
+  "Funnel": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Funnel"
+   }
+  ],
+  "Futex": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Futex"
+   }
+  ],
+  "Giant lock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Giant lock"
+   }
+  ],
+  "Index locking": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index locking"
+   }
+  ],
+  "Lease": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lease"
+   }
+  ],
+  "Linearizability": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linearizability"
+   }
+  ],
+  "Load-link/store-conditional": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Load-link/store-conditional"
+   }
+  ],
+  "Lock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lock"
+   }
+  ],
+  "Lock convoy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lock convoy"
+   }
+  ],
+  "Maekawa's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maekawa's algorithm"
+   }
+  ],
+  "Monitor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Monitor"
+   }
+  ],
+  "Mutex": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mutex"
+   }
+  ],
+  "Naimi–Trehel algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Naimi–Trehel algorithm"
+   }
+  ],
+  "Non-blocking algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Non-blocking algorithm"
+   }
+  ],
+  "Overlapped I/O": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overlapped I/O"
+   }
+  ],
+  "Path expression": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Path expression"
+   }
+  ],
+  "Peterson's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Peterson's algorithm"
+   }
+  ],
+  "Raymond's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raymond's algorithm"
+   }
+  ],
+  "Read-copy-update": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read-copy-update"
+   }
+  ],
+  "Read–modify–write": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read–modify–write"
+   }
+  ],
+  "Record locking": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Record locking"
+   }
+  ],
+  "Reentrant mutex": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reentrant mutex"
+   }
+  ],
+  "Safe semantics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Safe semantics"
+   }
+  ],
+  "Semaphore": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Semaphore"
+   }
+  ],
+  "Seqlock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Seqlock"
+   }
+  ],
+  "Spinlock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spinlock"
+   }
+  ],
+  "Stride scheduling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stride scheduling"
+   }
+  ],
+  "Szymański's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Szymański's algorithm"
+   }
+  ],
+  "Test-and-set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Test-and-set"
+   }
+  ],
+  "Ticket lock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control_algorithms",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ticket lock"
+   }
+  ],
+  "Timestamping": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Timestamping"
+   }
+  ],
+  "Volatile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Volatile"
+   }
+  ],
+  "Wait-for graph": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wait-for graph"
+   }
+  ],
+  "category": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Concurrency_control",
+    "via": "authority-finds.py (concurrency-control-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "category"
+   }
+  ]
+ }
+}

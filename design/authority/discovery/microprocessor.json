@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_microprocessors",
+   "why": "Wikipedia's main list of microprocessors, grouped by manufacturer (Intel, AMD, Motorola, Zilog, MOS, TI and others). It names chips directly and links to per-family sub-lists."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Microprocessor_chronology",
+   "why": "Tables of commercial microprocessors by year, from the 4004 to recent chips, with designer, bit width and clock speed for each."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_processors",
+   "why": "A list by generation that tries to name every Intel processor, from the 4004 in 1971 to current Core, Xeon and Atom chips."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_AMD_processors",
+   "why": "A list of AMD processors by generation and release year, from early Am-series chips through the K5/K6, Athlon, Phenom, FX and Ryzen families."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/List_of_processor_families",
+   "why": "WikiChip's alphabetical list of microprocessor families by company, covering many vendors. Each entry links to model pages."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/Category:all_microprocessor_families",
+   "why": "WikiChip's category of all microprocessor families, a page index a script can crawl to collect chip names."
+  }
+ ]
+}

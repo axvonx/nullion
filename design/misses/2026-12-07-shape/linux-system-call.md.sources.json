@@ -1,0 +1,808 @@
+{
+ "linux-system-call": {
+  "/listing/core/man-pages/": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/listing/core/man-pages/"
+   }
+  ],
+  "ARM_breakpoint": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_breakpoint"
+   }
+  ],
+  "ARM_cacheflush": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_cacheflush"
+   }
+  ],
+  "ARM_get_tls": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_get_tls"
+   }
+  ],
+  "ARM_set_tls": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_set_tls"
+   }
+  ],
+  "ARM_usr26": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_usr26"
+   }
+  ],
+  "ARM_usr32": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM_usr32"
+   }
+  ],
+  "AUR": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AUR"
+   }
+  ],
+  "AVR32": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AVR32"
+   }
+  ],
+  "About Manpages": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Manpages"
+   }
+  ],
+  "Arch Linux": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arch Linux"
+   }
+  ],
+  "Arch Linux Home": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arch Linux Home"
+   }
+  ],
+  "Architecture-specific details": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Architecture-specific details"
+   }
+  ],
+  "BSD License": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BSD License"
+   }
+  ],
+  "Blackfin": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blackfin"
+   }
+  ],
+  "COLOPHON": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COLOPHON"
+   }
+  ],
+  "Calling Conventions": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Calling Conventions"
+   }
+  ],
+  "Chromium": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chromium"
+   }
+  ],
+  "Chromium Blog": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chromium Blog"
+   }
+  ],
+  "ChromiumOS": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ChromiumOS"
+   }
+  ],
+  "ChromiumOS > Reference": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ChromiumOS > Reference"
+   }
+  ],
+  "Converted to HTML:": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Converted to HTML:"
+   }
+  ],
+  "Creative Commons Attribution 2.5 license": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creative Commons Attribution 2.5 license"
+   }
+  ],
+  "Cross-arch Numbers": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cross-arch Numbers"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "Deutsch": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deutsch"
+   }
+  ],
+  "Discuss": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discuss"
+   }
+  ],
+  "English": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "English"
+   }
+  ],
+  "Forums": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forums"
+   }
+  ],
+  "GPL-3.0": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL-3.0"
+   }
+  ],
+  "GitLab": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitLab"
+   }
+  ],
+  "Gitiles": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   }
+  ],
+  "Google Chrome Extensions": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Chrome Extensions"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   },
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "Kernel Implementations": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel Implementations"
+   }
+  ],
+  "Linux 5.4.0 headers": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux 5.4.0 headers"
+   }
+  ],
+  "Linux/UNIX system programming training": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux/UNIX system programming training"
+   }
+  ],
+  "MANPAGES": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES"
+   }
+  ],
+  "MANPAGES Skip Quicknav Index": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES Skip Quicknav Index"
+   }
+  ],
+  "Metag": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metag"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metag"
+   }
+  ],
+  "Michael Kerrisk": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Kerrisk"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   },
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "NAME | SYNOPSIS | DESCRIPTION | NOTES | SEE ALSO | COLOPHON": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME | SYNOPSIS | DESCRIPTION | NOTES | SEE ALSO | COLOPHON"
+   }
+  ],
+  "NOTES": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   },
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   }
+  ],
+  "NR": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NR"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   },
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Random Names": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Random Names"
+   }
+  ],
+  "Report bugs": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Report bugs"
+   }
+  ],
+  "SYNOPSIS": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   }
+  ],
+  "Scroll to navigation": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll to navigation"
+   }
+  ],
+  "Service Information": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Service Information"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Source file:": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source file:"
+   }
+  ],
+  "Source last updated:": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source last updated:"
+   }
+  ],
+  "Syscall Availability": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Syscall Availability"
+   }
+  ],
+  "System call": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System call"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System call"
+   }
+  ],
+  "System call list": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System call list"
+   }
+  ],
+  "System calls and library wrapper functions": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System calls and library wrapper functions"
+   }
+  ],
+  "System calls on removed ports": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System calls on removed ports"
+   }
+  ],
+  "Tables": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tables"
+   }
+  ],
+  "Tables x86_64": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tables x86_64"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "The Chromium Projects": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Chromium Projects"
+   }
+  ],
+  "The Linux Programming Interface": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Programming Interface"
+   }
+  ],
+  "The seccomp filter forces ENOSYS for the syscall": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The seccomp filter forces ENOSYS for the syscall"
+   }
+  ],
+  "Tile": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tile"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tile"
+   }
+  ],
+  "Wiki": [
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wiki"
+   }
+  ],
+  "android": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "android"
+   }
+  ],
+  "arch": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arch"
+   }
+  ],
+  "arm": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arm"
+   }
+  ],
+  "common": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "common"
+   }
+  ],
+  "fdd64084e4055": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fdd64084e4055"
+   }
+  ],
+  "file": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file"
+   }
+  ],
+  "https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/"
+   }
+  ],
+  "https://www.kernel.org/doc/man-pages/": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.kernel.org/doc/man-pages/"
+   },
+   {
+    "source": "https://man.archlinux.org/man/syscalls.2.en",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.kernel.org/doc/man-pages/"
+   }
+  ],
+  "jambit GmbH": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jambit GmbH"
+   }
+  ],
+  "json": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "json"
+   }
+  ],
+  "kernel": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel"
+   }
+  ],
+  "language-indep link": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "language-indep link"
+   }
+  ],
+  "man7.org > Linux > man-pages": [
+   {
+    "source": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org > Linux > man-pages"
+   }
+  ],
+  "manpages-dev 6.9.1-1": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "manpages-dev 6.9.1-1"
+   }
+  ],
+  "package tracker": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "package tracker"
+   }
+  ],
+  "raw man page": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw man page"
+   }
+  ],
+  "sched_rr_get_interval_time64": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_rr_get_interval_time64"
+   }
+  ],
+  "syscall name": [
+   {
+    "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "syscall name"
+   }
+  ],
+  "testing 6.20-2": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "testing 6.20-2"
+   }
+  ],
+  "tools": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tools"
+   }
+  ],
+  "trixie 6.9.1-1": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trixie 6.9.1-1"
+   }
+  ],
+  "txt": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/fdd64084e4055/arch/arm/tools/syscall.tbl",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   }
+  ],
+  "unstable 6.20-2": [
+   {
+    "source": "https://manpages.debian.org/trixie/manpages-dev/syscalls.2.en.html",
+    "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable 6.20-2"
+   }
+  ]
+ }
+}

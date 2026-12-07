@@ -1,0 +1,354 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## removable-storage · Name an optical disc or removable storage format
+- 3M · ×1
+- 9121D/S Disc Memory Operator's Manual · ×1
+- AACS · ×1
+- ACT Sirius 1 · ×1
+- ADF · ×1
+- ANSI escape code · ×1
+- APIW · ×1
+- Acorn Archimedes · ×1
+- Acorn Computers · ×1
+- Acorn Electron · ×1
+- Advanced Content · ×1
+- Advanced Disk Filing System · ×1
+- Advanced Intelligent Tape · ×1
+- Amdek · ×1
+- Amiga · ×1
+- Amiga 1200 · ×1
+- Amiga 2000 · ×1
+- Amiga 3000 · ×1
+- Amiga 4000 · ×1
+- Amiga Disk File · ×1
+- AmigaOS · ×1
+- Amstrad · ×1
+- Analog audio jack · ×1
+- Apple II · ×1
+- Apple Lisa · ×1
+- Application · ×1
+- Archived · ×1
+- Atari 8-bit · ×1
+- Atari 8-bit computers · ×1
+- Atari ST · ×1
+- BASIC · ×1
+- BBC Master · ×1
+- BBC Micro · ×1
+- BD+ · ×1
+- BD-Java · ×1
+- BD-R XL · ×1
+- BD-RE XL · ×1
+- BIOS · ×1
+- Blu-ray Disc Association · ×1
+- Blu-ray players · ×1
+- Bubble · ×1
+- Burroughs MD122 · ×1
+- C# · ×1
+- C++/CLI · ×1
+- CD File System · ×1
+- CE-140F · ×1
+- CP/M · ×1
+- CP/M-80 · ×1
+- CPC · ×1
+- CRAM · ×1
+- Caleb UHD144 · ×1
+- Canon · ×1
+- Central processing unit · ×1
+- Central processing unit Microprocessor · ×1
+- China High-definition DVD Industry Association · ×1
+- Cinavia · ×1
+- Clik! · ×1
+- Coercivity · ×1
+- Coleco ADAM · ×1
+- Commodore · ×1
+- Commodore 128 · ×1
+- Commodore 64 · ×1
+- Commodore 900 · ×1
+- Commodore DOS · ×1
+- Common Language Infrastructure · ×1
+- Comparison of high-definition optical disc formats · ×1
+- Compute! · ×1
+- Computer Concepts · ×1
+- Computer Hope · ×1
+- Computer case · ×1
+- Copy prevention · ×1
+- CrossDOS · ×1
+- Cumana · ×1
+- Current · ×1
+- D-VHS · ×1
+- DD · ×1
+- DDS · ×1
+- DLT · ×1
+- DVI · ×1
+- Dart · ×1
+- Data storage · ×1
+- Data storage HDD · ×1
+- DemiDiskette · ×1
+- Disc Filing System · ×1
+- Discontinued · ×1
+- Disk · ×1
+- Disk Operating Systems · ×1
+- Disk image · ×1
+- Disk pack · ×1
+- Disk storage · ×1
+- DiskMasher · ×1
+- DisplayPort · ×1
+- Don't Copy That Floppy · ×1
+- Drum · ×1
+- Dysan · ×1
+- E4X · ×1
+- ECMA-35 · ×1
+- ECMAScript · ×1
+- Ecma International · ×1
+- Eiffel · ×1
+- Ethernet · ×1
+- Expansion card · ×1
+- Extended · ×1
+- FAT · ×1
+- FAT12 · ×1
+- FAT16 · ×1
+- FAT16B · ×1
+- FD · ×1
+- FDD and FDD-3000 disk drives · ×1
+- Famicom Disk System · ×1
+- Famicom Disk Systems · ×1
+- Fax modem · ×1
+- Ferrite core · ×1
+- File systems · ×1
+- FileCore · ×1
+- FileWare · ×1
+- FireWire · ×1
+- Flash memory · ×1
+- Flash memory Memory card · ×1
+- Floppy Disk Formats · ×1
+- Floppy Disk Formats at the Museum of Obsolete Media · ×1
+- Floppy disk controller · ×1
+- Floppy disk drives and media technical information · ×1
+- Floppy disk format · ×1
+- Floppy disk hardware emulator · ×1
+- Floppy disk variants · ×1
+- Format E · ×1
+- Full BASIC · ×1
+- GCR · ×1
+- GEOS · ×1
+- GEOS operating system · ×1
+- GPU · ×1
+- Game controller · ×1
+- Game port · ×1
+- Graphics · ×1
+- Graphics card · ×1
+- Graphics card GPU · ×1
+- Graphics tablet · ×1
+- Group Coded Recording · ×1
+- Group coded recording · ×1
+- HD DVD Promotion Group · ×1
+- HD DVD players · ×1
+- HDCP · ×1
+- HDD · ×1
+- HDMI · ×1
+- HVD Forum · ×1
+- Hard disk · ×1
+- Hi-Vision LD · ×1
+- History of computing hardware · ×1
+- History of the floppy disk · ×1
+- Hitachi · ×1
+- HowStuffWorks · ×1
+- IBM · ×1
+- IBM PC compatible · ×1
+- IBM Rochester · ×1
+- ISBN · ×1
+- Image scanner · ×1
+- Individual Computers Catweasel · ×1
+- Input devices · ×1
+- Interchangeable Preservation Format · ×1
+- Interfaces · ×1
+- Iomega · ×1
+- JSON · ×1
+- JSTOR · ×1
+- Jack Tramiel · ×1
+- JavaScript · ×1
+- Keyboard · ×1
+- L · ×1
+- LT-1 · ×1
+- Laser turntable · ×1
+- Learn how and when to remove this message · ×1
+- Light pen · ×1
+- Linear Tape-Open · ×1
+- List of Ecma standards · ×1
+- List of floppy disk formats · ×1
+- List of pioneers in computer science · ×1
+- Lotus Turbo Challenge 2 · ×1
+- M · ×1
+- MB · ×1
+- MFM · ×1
+- MGT · ×1
+- MGT SAM Coupé · ×1
+- MICR · ×1
+- MIL-CD · ×1
+- MOSFET · ×1
+- MOSFET Power MOSFET · ×1
+- MRAM · ×1
+- MS-DOS · ×1
+- Macintosh · ×1
+- Macintosh XL · ×1
+- Magnetic storage · ×1
+- Marcell Jánosi · ×1
+- Matsushita · ×1
+- Mavica · ×1
+- Media formats · ×1
+- Memorex 650 · ×1
+- Memorex 651 · ×1
+- Memory · ×1
+- Memory RAM · ×1
+- Memory card · ×1
+- Microform · ×1
+- Microphone · ×1
+- Micropolis · ×1
+- Microprocessor · ×1
+- Minimal BASIC · ×1
+- Mitsumi · ×1
+- Modified Frequency Modulation · ×1
+- Monitor · ×1
+- Monitor Screen · ×1
+- Motherboard · ×1
+- Mouse · ×1
+- Mouse Optical · ×1
+- NCITS · ×1
+- NEC · ×1
+- NFC · ×1
+- NTSC · ×1
+- NVMe · ×1
+- Network interface controller · ×1
+- Nintendo · ×1
+- Obsolete · ×1
+- Office Open XML · ×1
+- OpenXPS · ×1
+- Optical · ×1
+- Optical Assist · ×1
+- Optical disc · ×1
+- Optical disc CD · ×1
+- Optical storage · ×1
+- Optical tape · ×1
+- Optical trackpad · ×1
+- Oric · ×1
+- Original Chip Set · ×1
+- Osborne 1 · ×1
+- Other · ×1
+- Output devices · ×1
+- PAL · ×1
+- PC-98 · ×1
+- PCW · ×1
+- PDD · ×1
+- PET/CBM · ×1
+- PL/I · ×1
+- PS/2 port · ×1
+- Parallel port · ×1
+- Paula · ×1
+- Platform · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- Plotter · ×1
+- Pointing devices · ×1
+- Pointing stick · ×1
+- Ports · ×1
+- Power MOSFET · ×1
+- Power supply · ×1
+- Power supply SMPS · ×1
+- Printer · ×1
+- Printer Plotter · ×1
+- ProData · ×1
+- Programming Floppy Disk Controllers · ×1
+- Programming languages · ×1
+- Quad [ NB 13 ] · ×1
+- RAM · ×1
+- ROM Mark · ×1
+- RPM · ×1
+- Racetrack · ×1
+- Radio link · ×1
+- Recordable formats · ×1
+- Refreshable braille display · ×1
+- Related · ×1
+- Removable data storage · ×1
+- SAM Coupé · ×1
+- SATA · ×1
+- SC-3000 · ×1
+- SHARP · ×1
+- SMPS · ×1
+- SOGWAP · ×1
+- SSD · ×1
+- SSHD · ×1
+- Screen · ×1
+- Seequa Chameleon 325 · ×1
+- Sega · ×1
+- Sega SF-7000 · ×1
+- Serial port · ×1
+- Sharp · ×1
+- Sharp CE-1600F · ×1
+- Sinclair ZX Spectrum +3 · ×1
+- Smith Corona · ×1
+- Sneakernet · ×1
+- Softcam · ×1
+- Sony · ×1
+- Sony BDP-S1 · ×1
+- Sound card · ×1
+- Sound card Sound chip · ×1
+- Sound chip · ×1
+- Speakers · ×1
+- Spectrum · ×1
+- Stripe card · ×1
+- Super DLT · ×1
+- TRS-80 · ×1
+- TRS-80 Color Computer · ×1
+- Tandy TRS-80 · ×1
+- Tape · ×1
+- Tatung Einstein · ×1
+- The Disk II · ×1
+- Thin film · ×1
+- Thunderbolt · ×1
+- TotalMedia Theatre · ×1
+- Touchpad · ×1
+- Touchscreen · ×1
+- Trackball · ×1
+- Triple [ 7 ] · ×1
+- Twistor · ×1
+- UDF · ×1
+- UDO · ×1
+- USB · ×1
+- USB flash drive · ×1
+- UWB · ×1
+- Ultra HD Blu-ray players · ×1
+- Universal 3D · ×1
+- VGA · ×1
+- VIC-20 · ×1
+- VMD · ×1
+- VRM · ×1
+- VXA · ×1
+- Victor 9000 · ×1
+- W-VHS · ×1
+- WORM · ×1
+- War of the Microdisks · ×1
+- Webcam · ×1
+- Webcam Softcam · ×1
+- Wire · ×1
+- X68000 · ×1
+- Xbox 360 HD DVD Drive · ×1
+- Xbox One · ×1
+- Xbox One S · ×1
+- Xbox One X · ×1
+- Xbox Series X · ×1
+- Yamaha · ×1
+- Z80 · ×1
+- ZCAV · ×1
+- ZX Spectrum · ×1
+- Zenith MinisPORT · ×1
+- Zip drive · ×1
+- citation needed · ×1
+- combo IO · ×1
+- composite video · ×1
+- copy protection · ×1
+- eSATA · ×1
+- floppy disks · ×1
+- head crashes · ×1
+- more citations · ×1
+- wrote off · ×1

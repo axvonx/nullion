@@ -176,3 +176,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Rocq -> Rocq prover.
 - Rejected to design/inbox-rejected/programming-language.md: 1.
 - Left for you in the Inbox: 13 (7 unsure, 6 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): ALAN, RPL/2, SPITBOL, UniComal, Visual Basic, WinBatch.
+- Folded into an existing answer as an alias (1): ooRexx -> REXX.
+- Rejected to design/inbox-rejected/programming-language.md: 0.
+- Left for you in the Inbox: 15 (9 unsure, 6 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Grasshopper, LLL, LIFE, Bigwig, Elf, cT.
+- Folded into an existing answer as an alias (1): Flexus COBOL -> COBOL.
+- Rejected to design/inbox-rejected/programming-language.md: 1.
+- Left for you in the Inbox: 15 (9 unsure, 6 titles to name, 0 clash with a tiered name).

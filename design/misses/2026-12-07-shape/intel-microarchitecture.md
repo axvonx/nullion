@@ -1,0 +1,195 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## intel-microarchitecture · Name an Intel microarchitecture
+- 10th gen · ×1
+- 11th gen · ×1
+- 12th gen · ×1
+- 13th gen · ×1
+- 14th gen · ×1
+- 1st gen · ×1
+- 2nd Generation Intel Xeon Scalable Processors · ×1
+- 2nd gen · ×1
+- 3rd gen · ×1
+- 4th gen · ×1
+- 5th gen · ×1
+- 6th gen · ×1
+- 7th gen · ×1
+- 8th gen · ×1
+- 9th gen · ×1
+- A100/A110 · ×1
+- About · ×1
+- Atom CE · ×1
+- Bold names are microarchitectures · ×1
+- Bonnell Saltwell · ×1
+- Celeron Examples · ×1
+- Clearwater Forest · ×1
+- Coffee Lake Refresh · ×1
+- Core 2 · ×1
+- Core Ultra 1st gen · ×1
+- Core i3 · ×1
+- Core i5 · ×1
+- Core i7 · ×1
+- Core i7-49xx Extreme · ×1
+- Current products · ×1
+- Cypress Cove [ 47 ] [ 48 ] · ×1
+- DEBSOURCES · ×1
+- Documentation · ×1
+- Efficient Performance · ×1
+- Enhanced Pentium M · ×1
+- Fabri ­ cation process · ×1
+- GNU AGPLv3+ · ×1
+- Gemini Lake Refresh · ×1
+- Git · ×1
+- Golden Cove Raptor Cove · ×1
+- Goldmont Plus [ 66 ] · ×1
+- Gracemont Crestmont · ×1
+- Haswell Broadwell · ×1
+- Home · ×1
+- IBM Personal Computer · ×1
+- Intel 18A and/or TSMC N2P · ×1
+- Intel 3 · ×1
+- Intel 4 · ×1
+- Intel 4 + TSMC N6 · ×1
+- Intel 7 · ×1
+- Intel 7 "}},"i":0}}]}'> [ c ] · ×1
+- Intel Automated Relational Knowledgebase · ×1
+- Intel Core microarchitecture · ×1
+- Intel Nehalem microarchitecture · ×1
+- Intel Sandy Bridge microarchitecture · ×1
+- Intel Xeon Scalable Processors · ×1
+- Intel processors · ×1
+- Intels nächste Server-Chipsätze mit SAS-6G-RAID-Adaptern · ×1
+- Italic names are future processors · ×1
+- Ivy Bridge-based · ×1
+- LGA 1150 · ×1
+- LGA 1151 · ×1
+- LGA 1155 · ×1
+- LGA 1567 · ×1
+- LGA 2011 · ×1
+- LGA 2011-3 · ×1
+- LGA 3647 · ×1
+- LGA1356 · ×1
+- LGA2011 · ×1
+- List of AMD CPU microarchitectures · ×1
+- List of Intel CPU microarchitectures · ×1
+- List of Intel processors · ×1
+- Marvell Technology Group XScale microarchitecture · ×1
+- Microarchitecture · ×1
+- Microarchitectures · ×1
+- National Semiconductor · ×1
+- Nehalem Westmere · ×1
+- PTS · ×1
+- Pentium Examples · ×1
+- Pentium III Xeon · ×1
+- Pentium Original i586 · ×1
+- Physical Address Extension · ×1
+- Process–architecture–optimization model · ×1
+- Sandy Bridge Ivy Bridge · ×1
+- Sandy Bridge-based · ×1
+- Sapphire Rapids-HBM · ×1
+- Sapphire Rapids-SP · ×1
+- Sapphire Rapids-WS · ×1
+- Search · ×1
+- Silvermont Airmont · ×1
+- Skip Quicknav · ×1
+- Skylake Cannon Lake · ×1
+- Stats · ×1
+- Strike-through indicates cancelled processors · ×1
+- Sunny Cove Cypress Cove · ×1
+- Sunny Cove [ 49 ] · ×1
+- TSMC N3B · ×1
+- Template:Intel processor roadmap · ×1
+- The Debsources developers · ×1
+- Transient execution CPU vulnerability · ×1
+- VCS · ×1
+- X e · ×1
+- Xeon Nehalem-based · ×1
+- adding missing information · ×1
+- arch · ×1
+- area · ×1
+- asm · ×1
+- bfloat16 · ×1
+- by page · ×1
+- chip select · ×1
+- code name · ×1
+- copyright and licenses · ×1
+- download · ×1
+- duplicates · ×1
+- embedded · ×1
+- executable-space protection · ×1
+- file content · ×1
+- i3-6xxx · ×1
+- i3-7xxx · ×1
+- i3-8xxx · ×1
+- i386 SX · ×1
+- i486 SX · ×1
+- i5-6xxx · ×1
+- i5-7xxx · ×1
+- i5-8xxx · ×1
+- i7-67xx · ×1
+- i7-6xxx · ×1
+- i7-7xxx · ×1
+- i7-87xx · ×1
+- i7-8xxx · ×1
+- i9-8xxx · ×1
+- in suites · ×1
+- include · ×1
+- lib- · ×1
+- lib1 · ×1
+- lib2 · ×1
+- lib3 · ×1
+- lib6 · ×1
+- liba · ×1
+- libb · ×1
+- libc · ×1
+- libd · ×1
+- libe · ×1
+- libf · ×1
+- libg · ×1
+- libh · ×1
+- libi · ×1
+- libj · ×1
+- libk · ×1
+- libl · ×1
+- libm · ×1
+- libn · ×1
+- libo · ×1
+- libp · ×1
+- libq · ×1
+- libr · ×1
+- libs · ×1
+- libt · ×1
+- libu · ×1
+- libv · ×1
+- libw · ×1
+- libx · ×1
+- liby · ×1
+- libz · ×1
+- links · ×1
+- linux · ×1
+- lockstep · ×1
+- macro-op fusion · ×1
+- micro-op fusion · ×1
+- microarchitectures · ×1
+- multi-core · ×1
+- new micro-architecture · ×1
+- out-of-order execution · ×1
+- parent folder · ×1
+- pipeline · ×1
+- process technology · ×1
+- process–architecture–optimization model · ×1
+- protected mode · ×1
+- qa-debsources@lists.alioth.debian.org · ×1
+- shadow register architecture · ×1
+- size · ×1
+- sources · ×1
+- speed step · ×1
+- super-scalar · ×1
+- tick-tock schedule · ×1
+- tick/tock · ×1
+- tick/tock or Process/Architecture/Optimization · ×1
+- tick–tock model · ×1
+- view license information · ×1
+- x86 · ×1
+- x86 ULV · ×1
+

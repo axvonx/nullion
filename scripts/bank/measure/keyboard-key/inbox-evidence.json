@@ -1,0 +1,332 @@
+{
+ "Aspect Ratio": [
+  {
+   "source": "batch-01.txt line 1253",
+   "text": "XF86AspectRatio",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 29",
+   "text": "ASPECT_RATIO",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Brightness Adjust": [
+  {
+   "source": "batch-01.txt line 1288",
+   "text": "XF86BrightnessAdjust",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Caps Shift": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cycle Angle": [
+  {
+   "source": "batch-01.txt line 1321",
+   "text": "XF86CycleAngle",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F25": [
+  {
+   "source": "batch-01.txt line 437",
+   "text": "F25",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F26": [
+  {
+   "source": "batch-01.txt line 438",
+   "text": "F26",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F27": [
+  {
+   "source": "batch-01.txt line 439",
+   "text": "F27",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F28": [
+  {
+   "source": "batch-01.txt line 440",
+   "text": "F28",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F29": [
+  {
+   "source": "batch-01.txt line 441",
+   "text": "F29",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F30": [
+  {
+   "source": "batch-01.txt line 443",
+   "text": "F30",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F31": [
+  {
+   "source": "batch-01.txt line 444",
+   "text": "F31",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F32": [
+  {
+   "source": "batch-01.txt line 445",
+   "text": "F32",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F33": [
+  {
+   "source": "batch-01.txt line 446",
+   "text": "F33",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F34": [
+  {
+   "source": "batch-01.txt line 447",
+   "text": "F34",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "F35": [
+  {
+   "source": "batch-01.txt line 448",
+   "text": "F35",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hangul Jamo": [
+  {
+   "source": "batch-01.txt line 638",
+   "text": "Hangul_Jamo",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jump": [
+  {
+   "source": "batch-01.txt line 21",
+   "text": "3270_Jump",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kana Switch": [
+  {
+   "source": "batch-02.txt line 922",
+   "text": "kana_switch",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Keypad Clear": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Launch key": [
+  {
+   "source": "batch-02.txt line 4",
+   "text": "XF86Launch5",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 9",
+   "text": "XF86LaunchA",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "New": [
+  {
+   "source": "batch-02.txt line 100",
+   "text": "XF86New",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 348",
+   "text": "NEW",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "On-Screen Keyboard": [
+  {
+   "source": "batch-02.txt line 127",
+   "text": "XF86OnScreenKeyboard",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 376",
+   "text": "ONSCREEN_KEYBOARD",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Presentation": [
+  {
+   "source": "batch-02.txt line 139",
+   "text": "XF86Presentation",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 396",
+   "text": "PRESENTATION",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Program function key": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rotate Windows": [
+  {
+   "source": "batch-02.txt line 157",
+   "text": "XF86RotateWindows",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rubout": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Subtitle": [
+  {
+   "source": "batch-02.txt line 185",
+   "text": "XF86Subtitle",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 471",
+   "text": "SUBTITLE",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Symbol Shift": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "To Do List": [
+  {
+   "source": "batch-02.txt line 204",
+   "text": "XF86ToDoList",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Voice Command": [
+  {
+   "source": "batch-02.txt line 224",
+   "text": "XF86VoiceCommand",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 506",
+   "text": "VOICECOMMAND",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xfer": [
+  {
+   "source": "batch-02.txt line 234",
+   "text": "XF86Xfer",
+   "under": "src/libxkbcommon/include/xkbcommon/xkbcommon-keysyms.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 519",
+   "text": "XFER",
+   "under": "src/linux/include/uapi/linux/input-event-codes.h (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

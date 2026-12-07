@@ -1,0 +1,188 @@
+# Missed-guess triage: portable-media-player.md (2026-12-06)
+
+## portable-media-player · Name a portable media player
+
+- A released bootloader; (×1): not an answer: A generic phrase about firmware, not a named portable media player line.
+- Aakash 2 (×1): not an answer: An Indian low-cost tablet, not a pocket-sized media player line.
+- Acer CloudMobile S500 (×1): not an answer: An individual Acer smartphone model, not a media player.
+- Acer Liquid A1 (×1): not an answer: An individual Acer smartphone model, not a media player.
+- Acer Liquid Metal (×1): not an answer: An individual Acer smartphone model, not a media player.
+- Amazon Fire (×1): not an answer: Amazon's tablet and streaming-device line, not built mainly as a portable music or video player.
+- Apacer (×1): not an answer: A memory manufacturer's company name, not a named player product line.
+- Archos 43 (×1): not an answer: An individual Archos smartphone model, not a media player.
+- Archos 70 (×1): not an answer: An individual Archos tablet model, not a media player.
+- Archos FM Recorder (×1): not an answer: An individual Archos model, which the prompt excludes.
+- Archos Ondio FM (×1): not an answer: An individual model within the Ondio line, which the prompt excludes.
+- Archos Ondio SP (×1): not an answer: An individual model within the Ondio line, which the prompt excludes.
+- Archos Player/Studio (×1): not an answer: An individual Archos model name, not a product line.
+- Archos Recorder v1 (×1): not an answer: A specific version of an Archos recorder, which is an individual model.
+- Archos Recorder v2 (×1): not an answer: A specific version of an Archos recorder, which is an individual model.
+- BenQ (×1): not an answer: A manufacturer's company name, not a named player product line.
+- BeoSound 2 (×1): not an answer: A B&O home audio system, not a portable media player.
+- BlackBerry Torch (×1): not an answer: A smartphone line, not a media player.
+- BlackBerry Torch 9800 (×1): not an answer: An individual smartphone model, not a media player.
+- Boombox (×1): not an answer: A generic term for a stereo, not a named product line.
+- Cassette adapter (×1): not an answer: An accessory, which the prompt excludes.
+- Cowon A2 page (×1): not an answer: Not a real named product; it appends a stray word to an individual Cowon model.
+- Cowon D2 (×1): not an answer: An individual model within the Cowon iAudio line, which the prompt excludes.
+- Creative ZEN Mozaic (×1): not an answer: An individual model within the Creative ZEN line, which the prompt excludes.
+- Creative ZEN X-Fi 2 (×1): not an answer: An individual model within the Creative ZEN line, which the prompt excludes.
+- Creative ZEN X-Fi 3 (×1): not an answer: An individual model, not a product line.
+- Creative ZVM (×1): not an answer: Refers to a single model (Zen Vision:M), not a product line.
+- Digital audio players (×1): not an answer: A generic category, not a named product line.
+- Empeg Car (×1): not an answer: A car-mounted unit, not a pocket-sized player.
+- EnTourage eDGe (×1): not an answer: Mainly an e-book reader rather than a music or video player.
+- FiiO M3K (×1): not an answer: An individual model, not a product line.
+- Fire HD (×1): not an answer: An Amazon tablet line, not a media player.
+- Fire HDX (×1): not an answer: An Amazon tablet line, not a media player.
+- GCC port project (×1): not an answer: Not a named player or player firmware.
+- Gigabeat T page (×1): not an answer: Refers to an individual model (Gigabeat T) and a wiki page, not a product line.
+- Gigabeat V page (×1): not an answer: Refers to an individual model (Gigabeat V) and a wiki page, not a product line.
+- GoGear 3100 page (×1): not an answer: Refers to an individual model (GoGear 3100) and a wiki page, not a product line.
+- HTC Dream (×1): not an answer: A smartphone (G1), not a media player.
+- HTC TyTN (×1): not an answer: A Windows Mobile smartphone, not a media player.
+- HTC TyTN II (×1): not an answer: A Windows Mobile smartphone, not a media player.
+- HTC Wizard (×1): not an answer: A smartphone, not a media player.
+- Handxom (×1): not an answer: Not a recognized portable media player.
+- Helio Ocean (×1): not an answer: A smartphone, not a media player.
+- HiBy R3 Pro II (×1): not an answer: An individual model, not a product line.
+- HiFiMan HM-60x (×1): not an answer: An individual model, not a product line.
+- HiFiMan HM-801 (×1): not an answer: An individual model, not a product line.
+- Hidizs AP80 PRO MAX (×1): not an answer: An individual model, not a product line.
+- HipZip (×1): **to the Inbox** as HipZip (race): A pocket flash-based MP3 player product line from SmartDisk, though obscure.
+- IBall (×1): not an answer: A general electronics brand, not a named media player line.
+- IBasso DX50/DX90 (×1): not an answer: Refers to individual models, not a product line.
+- IPad 2 (×1): not an answer: An individual iPad tablet model, not a portable media player product line.
+- IPad Air (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Air 2 (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Mini (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Mini 2 (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Mini 3 (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Mini 4 (×1): not an answer: A tablet model, not a portable media player product line.
+- IPad Pro (×1): not an answer: A tablet product line, not built mainly as a portable media player.
+- IPhone (×1): not an answer: A phone, which the prompt excludes.
+- Kobo Arc (×1): not an answer: An Android tablet, not a portable media player.
+- Kyocera Zio (×1): not an answer: A phone, which the prompt excludes.
+- LG Voyager (×1): not an answer: A phone, which the prompt excludes.
+- LG enV Touch (×1): not an answer: A phone, which the prompt excludes.
+- Lasonic (×1): **to the Inbox** as Lasonic (race): A brand whose product line (i-Beat) was pocket MP3 and video players.
+- LeapFrog Epic (×1): not an answer: A children's tablet, not a portable media player.
+- Login (×1): not an answer: Not a media player; it is a generic computing term.
+- M3Po (×1): not an answer: Not a recognised portable media player.
+- Main (×1): not an answer: Not a media player; it is a generic computing term.
+- Meizu (×1): **to the Inbox** as Meizu (leak): A manufacturer whose early product line included MP3 players (M-series).
+- Meizu M6 (×1): not an answer: An individual Meizu model, and the M6 was a phone.
+- Microsoft PixelSense (×1): not an answer: A tabletop computing platform, not a portable media player.
+- Motorola i1 (×1): not an answer: A phone, which the prompt excludes.
+- Motorola i860 (×1): not an answer: A phone, which the prompt excludes.
+- Nexus 7 (×1): not an answer: A tablet, not a portable media player.
+- Nexus One (×1): not an answer: A phone, which the prompt excludes.
+- Nintendo 3DS (×1): not an answer: It is a handheld game console, which the prompt excludes.
+- Nokia 5230 (×1): not an answer: It is an individual phone model, not a product line.
+- Nokia 5250 (×1): not an answer: It is an individual phone model, not a product line.
+- Nokia 5800 XpressMusic (×1): not an answer: It is an individual phone model, and phones are excluded.
+- Nokia C5-00 (×1): not an answer: It is an individual phone model, and phones are excluded.
+- Nokia C5-03 (×1): not an answer: It is an individual phone model, and phones are excluded.
+- Nokia N1 (×1): not an answer: It is an Android tablet, not a media player.
+- Nook HD (×1): not an answer: It is an e-reader tablet, not a pocket media player line.
+- Nook Tablet (×1): not an answer: It is an e-reader tablet, not a pocket media player line.
+- Oakley THUMP (×1): not an answer: It is an MP3 player built into sunglasses, not a pocket-sized device, so it is unclear.
+- Olympus M-Robe 100 (×1): not an answer: It is an individual model of the M:Robe line, and models are excluded.
+- Olympus M:Robe 500 (×1): not an answer: It is an individual model of the M:Robe line, and models are excluded.
+- Onda VX747 (×1): not an answer: It is an individual model, and models are excluded.
+- Onda VX757 (×1): not an answer: It is an individual model, and models are excluded.
+- Onda VX767 (×1): not an answer: It is an individual model, and models are excluded.
+- OpenNeo (×1): not an answer: I cannot confirm it as a named portable media player or firmware.
+- Oscar (×1): not an answer: I cannot identify it as a named portable media player.
+- Packard Bell Vibe 500 (×1): not an answer: It is a PC model, not a portable media player.
+- Palm (×1): not an answer: It is a company and PDA brand, not a media player product line.
+- Personal FM transmitter (×1): not an answer: It is a generic accessory, which is excluded.
+- Philips (×1): not an answer: It is a company name, not a product line.
+- Philips GoGear HDD16x0 (×1): not an answer: It names a model series, not the GoGear product line itself.
+- Philips GoGear HDD63x0 (×1): not an answer: It names a model series, not the GoGear product line itself.
+- Philips GoGear SA9200 (×1): not an answer: It is an individual model, and models are excluded.
+- Pocket eDGe (×1): not an answer: I cannot identify it as a named portable media player.
+- Portable media player (×1): not an answer: A generic category, not a named product line or firmware.
+- Portable media players (×1): not an answer: A generic category, not a named product line or firmware.
+- Rio Receiver (×1): not an answer: The Rio Receiver was a stationary home audio receiver, not a portable player.
+- Rockbox Privacy Policy (×1): not an answer: A policy document, not player firmware.
+- Rockbox Utility (×1): not an answer: A desktop installer tool, not player firmware.
+- Rockchip rk27xx (×1): not an answer: A system-on-chip family, not a player product line or firmware.
+- Samsung M800 Instinct (×1): not an answer: A mobile phone, and an individual model.
+- Samsung P2 (×1): not an answer: An individual model name, not a product line.
+- Samsung YH-820 (×1): not an answer: An individual model, not a product line.
+- Samsung YH-920 (×1): not an answer: An individual model, not a product line.
+- Samsung YH-925 (×1): not an answer: An individual model, not a product line.
+- SanDisk Sansa Clip (×1): **to the Inbox** as SanDisk Sansa Clip (npe): Sansa Clip is a named pocket-sized music player product line.
+- SanDisk Sansa Clip Zip (×1): not an answer: An individual model within the Clip line, not the line itself.
+- SanDisk Sansa Clip+ (×1): not an answer: An individual model within the Clip line, not the line itself.
+- SanDisk Sansa Fuze (×1): **to the Inbox** as SanDisk Sansa Fuze (leak): Sansa Fuze is a named pocket-sized media player product line.
+- SanDisk Sansa c200 (×1): not an answer: A model designation, not a product line.
+- SanDisk Sansa e200 (×1): not an answer: A model designation, not a product line.
+- SanDisk Sansa e200R (×1): not an answer: An individual model, not a product line.
+- SanDisk Sansa e200v2 (×1): not an answer: An individual model, not a product line.
+- Sandisk (×1): not an answer: A company name, not a product line.
+- Sansa Connect (×1): not an answer: A single Wi-Fi player model rather than a product line.
+- Sansa m200v4 (×1): not an answer: An individual model, not a product line.
+- Sanyo (×1): not an answer: A company name, not a product line.
+- Screenless digital audio players (×1): not an answer: A generic category, not a named product line.
+- Search (×1): not an answer: Not a media player of any kind.
+- Shanling Q1 (×1): not an answer: Q1 is a single individual model, and the prompt excludes individual models.
+- ShoqBox (×1): not an answer: I can't identify a real portable media player product line by this name.
+- Shuffle play (×1): not an answer: It is a playback mode feature, not a product line.
+- SoC (×1): not an answer: System on a chip is a hardware category, not a media player.
+- Sony (×1): not an answer: Sony is a company, not a named product line of portable media players.
+- Sony NW-A80x page (×1): not an answer: This is a web page, not a player product.
+- Sony NWZ-E360 (×1): not an answer: It is an individual Walkman model, and the prompt excludes individual models.
+- Sony NWZ-E370 (×1): not an answer: It is an individual Walkman model, and the prompt excludes individual models.
+- Sony NWZ-E380 (×1): not an answer: It is an individual Walkman model, and the prompt excludes individual models.
+- Sony Xperia Tablet Z (×1): not an answer: It is a tablet, not a portable media player.
+- Sony Xperia X (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia X Performance (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia XA (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z1 Compact (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z2 (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z2 tablet (×1): not an answer: It is a tablet, not a portable media player.
+- Sony Xperia Z3 (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z3 Compact (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z3 Tablet Compact (×1): not an answer: It is a tablet, not a portable media player.
+- Sony Xperia Z4 Tablet (×1): not an answer: It is a tablet, not a portable media player.
+- Sony Xperia Z5 (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z5 Compact (×1): not an answer: It is a phone, not a portable media player.
+- Sony Xperia Z5 Premium (×1): not an answer: It is a phone, not a portable media player.
+- Surfans F28 (×1): not an answer: It is an individual model, and the prompt excludes individual models.
+- Tablet computers (×1): not an answer: A generic device category, not a named product line.
+- Talkboy (×1): not an answer: A voice recorder toy, not a music or video player.
+- Target (×1): not an answer: A retail store, not a media player.
+- Tekpix (×1): not an answer: Unable to confirm it as a named portable media player product line.
+- Telechips SOC (×1): not an answer: A system-on-chip component, not a player device or product line.
+- Tesco Hudl (×1): not an answer: A tablet computer, not a pocket media player.
+- Tesco Hudl 2 (×1): not an answer: A tablet computer model, not a pocket media player.
+- The Pacemaker (×1): not an answer: Unable to confirm it as a named portable media player.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer, not a player.
+- Toshiba Gigabeat F & X (×1): not an answer: Specific individual models, which the prompt excludes.
+- Toshiba Gigabeat S (×1): not an answer: A specific individual model, which the prompt excludes.
+- Waterproof audio player (×1): not an answer: A generic description, not a named product line.
+- Wiki (×1): not an answer: A website type, not a media player.
+- Windows Mobile devices (×1): not an answer: A platform for phones and PDAs, not a media player product line.
+- XDuoo X20 (×1): not an answer: A specific individual model, which the prompt excludes.
+- XDuoo X3 (×1): not an answer: A specific individual model, which the prompt excludes.
+- XDuoo X3ii (×1): not an answer: A specific individual model, which the prompt excludes.
+- Zii EGG (×1): not an answer: A specific individual model, which the prompt excludes.
+- iAudio M3 (×1): not an answer: A specific individual model, though the iAudio line itself qualifies.
+- iAudio M5 (×1): not an answer: A specific individual model, though the iAudio line itself qualifies.
+- iAudio X5 (×1): not an answer: A specific individual model, though the iAudio line itself qualifies.
+- iPod 1st and 2nd Gen (×1): not an answer: Individual generations of a product line, which the prompt excludes.
+- iPod 3rd Gen (×1): not an answer: An individual generation of a product line, which the prompt excludes.
+- iPod 4th Gen Grayscale (×1): not an answer: An individual model variant, which the prompt excludes.
+- iPod Color/Photo (×1): not an answer: Individual model variants, which the prompt excludes.
+- iPod Nano 1st Gen (×1): not an answer: This names a single generation of one model line, which the prompt excludes; the iPod line itself is the accepted product.
+- iPod Nano 2nd Gen (×1): not an answer: This names a single generation of one model line, which the prompt excludes; the iPod line itself is the accepted product.
+- iPod Nano 3rd Gen (×1): not an answer: This names a single generation of one model line, which the prompt excludes; the iPod line itself is the accepted product.
+- iPod Nano 4th Gen (×1): not an answer: This names a single generation of one model line, which the prompt excludes; the iPod line itself is the accepted product.
+- iriver H10 20GB (×1): not an answer: This is a specific capacity variant of one model, which the prompt excludes.
+- iriver H10 5GB (×1): not an answer: This is a specific capacity variant of one model, which the prompt excludes.
+- iriver H100/115 (×1): not an answer: These are individual model numbers, which the prompt excludes.
+- iriver H120/140 (×1): not an answer: These are individual model numbers, which the prompt excludes.
+- iriver H320/340 (×1): not an answer: These are individual model numbers, which the prompt excludes.

@@ -1,0 +1,190 @@
+# Missed-guess triage: computational-model.md (2026-12-07)
+
+## computational-model · Name a computational model
+
+- 2-category (×1): not an answer: A 2-category is a mathematical structure in higher category theory, not a formal model of computation.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: This is just the English alphabet, not a formal model of computation.
+- Accessibility (×1): not an answer: Accessibility is a design and usability property, not a computational model.
+- Algebra (×1): not an answer: Algebra is a broad branch of mathematics rather than a named model of computation.
+- Algorithms (×1): not an answer: Algorithms are step-by-step procedures, not a specific formal model of computation.
+- Alphabet (×1): not an answer: An alphabet is a finite set of symbols used by formal languages and automata, not a model of computation itself.
+- Analysis (×1): not an answer: Analysis is a branch of mathematics or general evaluation, not a computational model.
+- Animation (×1): not an answer: Animation is a visual medium, not a formal model of computation.
+- Automaton (×1): not an answer: Automaton is a generic category of abstract machines rather than a specific named computational model.
+- Bioinformatics (×1): not an answer: Bioinformatics is an interdisciplinary scientific field, not a formal model of computation.
+- Biology (×1): not an answer: Biology is a natural science, not a computational model.
+- Bosonic (×1): not an answer: Bosonic is an adjective from physics, not a named formal model of computation.
+- Bug (×1): not an answer: A bug is a software defect, not a model of computation.
+- CIP-Tool (×1): not an answer: CIP-Tool is a software engineering tool for reactive systems, not a formal model of computation.
+- Category (×1): not an answer: A category is an algebraic structure in category theory, not a computational model.
+- Chemistry (×1): not an answer: Chemistry is a natural science, not a formal model of computation.
+- Classical (×1): not an answer: Classical is a modifier rather than a named model of computation.
+- Clock (×1): not an answer: A clock is a timing mechanism in hardware or distributed systems, not a formal model of computation.
+- Combinatorics (×1): not an answer: Combinatorics is a branch of mathematics, not a computational model.
+- Compiler (×1): not an answer: A compiler is a program that translates source code, not a formal model of computation.
+- Computation (×1): not an answer: Computation is the general concept of calculating or processing, not a specific formal model.
+- Computational (×1): not an answer: Computational is an adjective, not a named model of computation.
+- Concurrency (×1): not an answer: Concurrency is a property of systems with overlapping execution, not a specific formal model of computation.
+- Conformal (×1): not an answer: Conformal is a mathematical adjective, not a formal model of computation.
+- Context-free (×1): not an answer: Context-free is an adjective describing grammars or languages, not a complete named model of computation.
+- Context-sensitive (×1): **to the Inbox** as Context-sensitive grammar (leak): Context-sensitive grammars are a formal rewriting system in the Chomsky hierarchy equivalent to linear bounded automata.
+- Conway (×1): not an answer: A surname alone is ambiguous and not a named formal model of computation.
+- Counter-free (×1): **to the Inbox** as Counter-free automaton (heisenbug): Counter-free automata are a formal class of finite automata characterizing star-free languages.
+- Cross-validation (×1): not an answer: A statistical resampling technique, not a formal model of computation.
+- Cryptography (×1): not an answer: A field of study rather than a formal model of computation.
+- Cyberwarfare (×1): not an answer: A security domain, not a model of computation.
+- Database (×1): not an answer: A data storage system, not a formal model of computation.
+- Debugging (×1): not an answer: A software development activity, not a model of computation.
+- Decidable (×1): not an answer: A property of formal languages or problems, not a model of computation.
+- Decider (×1): **to the Inbox** as Decider (leak): A decider (total Turing machine) is a standard formal model in computability theory for machines that halt on all inputs.
+- Dependability (×1): not an answer: A systems engineering property, not a model of computation.
+- Discrete (×1): not an answer: An adjective rather than a named formal model of computation.
+- Distributed (×1): not an answer: A computing paradigm adjective, not a specific named formal model.
+- Distributions (×1): not an answer: Mathematical or statistical objects, not a model of computation.
+- E-commerce (×1): not an answer: A commercial domain, not a model of computation.
+- Effective (×1): not an answer: An adjective (as in effective method), not a named model of computation.
+- Exterior (×1): not an answer: Not a formal model of computation.
+- FAST (×1): not an answer: Not a recognized formal model of computation.
+- Finite (×1): not an answer: An adjective alone, too incomplete to name a specific model such as a finite automaton.
+- Form (×1): not an answer: Not a formal model of computation.
+- France (×1): not an answer: A country, not a model of computation.
+- GND (×1): not an answer: An electrical ground reference, not a model of computation.
+- Gamification (×1): not an answer: A design technique, not a model of computation.
+- Gauge (×1): not an answer: Not a formal model of computation.
+- Geometric (×1): not an answer: An adjective, not a named formal model of computation.
+- Glossaries (×1): not an answer: Glossaries are reference lists of terms, not a formal model of computation.
+- Grammars (×1): not an answer: Too generic; it is a plural noun rather than a specific named computational model.
+- Graphics (×1): not an answer: Graphics refers to visual rendering, not a formal model of computation.
+- Greek (×1): not an answer: Greek is a language and nationality, not a model of computation.
+- Hamiltonian (×1): not an answer: Hamiltonian refers to concepts in physics and graph theory, not a computational model.
+- Hardware (×1): not an answer: Hardware refers to physical computing components, not a formal model of computation.
+- Hopcroft (×1): not an answer: John Hopcroft is a computer scientist, not a model of computation.
+- ISBN (×1): not an answer: ISBN is a book identifier standard, not a model of computation.
+- Indexed (×1): not an answer: Incomplete; 'Indexed' alone is an adjective, not a named model of computation.
+- Input/output (×1): not an answer: Input/output is a general computing concept rather than a named formal model of computation.
+- International (×1): not an answer: Not a model of computation.
+- Internet (×1): not an answer: The Internet is a global network, not a formal model of computation.
+- Interpreter (×1): not an answer: An interpreter is a program that executes code, not a formal model of computation.
+- Israel (×1): not an answer: Israel is a country, not a model of computation.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a model of computation.
+- Japan (×1): not an answer: Japan is a country, not a model of computation.
+- Lagrangian (×1): not an answer: Lagrangian refers to a mathematical/physics formulation, not a computational model.
+- Latvia (×1): not an answer: Latvia is a country, not a model of computation.
+- Lean (×1): not an answer: Lean is a theorem prover and programming language, not a formal model of computation.
+- Linear-bounded (×1): not an answer: Incomplete; 'Linear-bounded' alone is an adjective rather than the full model name (linear-bounded automaton).
+- MR (×1): not an answer: Ambiguous abbreviation, not a standard named model of computation.
+- Malware (×1): not an answer: Malware is malicious software, not a model of computation.
+- Mathematics (×1): not an answer: Mathematics is a broad academic discipline, not a formal model of computation.
+- Microarchitecture (×1): not an answer: Microarchitecture is hardware organization, not a formal model of computation.
+- Middleware (×1): not an answer: Middleware is a software layer, not a formal model of computation.
+- Minimization (×1): not an answer: Minimization is an optimization or automaton-reduction process rather than a formal model of computation.
+- Monoids (×1): not an answer: Monoids are algebraic structures, not a formal model of computation.
+- Motwani (×1): not an answer: Rajeev Motwani was a computer scientist, not a computational model.
+- Multi-task (×1): not an answer: Multi-tasking is an operating system scheduling concept rather than a formal model of computation.
+- Multiprocessing (×1): not an answer: Multiprocessing is a hardware and OS execution paradigm, not a named formal model of computation.
+- Multithreading (×1): not an answer: Multithreading is a concurrent programming mechanism rather than a formal model of computation.
+- National (×1): not an answer: Not a computational model.
+- Networks (×1): not an answer: Too vague; 'Networks' alone is not a specific named formal model of computation.
+- Neuroinformatics (×1): not an answer: Neuroinformatics is an interdisciplinary research field, not a computational model.
+- NoSQL (×1): not an answer: NoSQL refers to non-relational database systems, not a formal model of computation.
+- Non-recursive (×1): not an answer: Non-recursive is a property of functions or sets rather than a named model of computation.
+- Optimization (×1): not an answer: Optimization is a mathematical problem class and technique, not a computational model.
+- Organizations (×1): not an answer: Not a computational model.
+- Other (×1): not an answer: Not a computational model.
+- Outline (×1): not an answer: Not a computational model.
+- PTIME (×1): not an answer: PTIME (P) is a computational complexity class, not a model of computation.
+- Peripheral (×1): not an answer: A peripheral is a hardware device, not a formal model of computation.
+- Processor (×1): not an answer: A processor is a hardware component, not a named formal model of computation.
+- Production (×1): not an answer: Too ambiguous on its own; production systems or Post production systems are models, but 'Production' alone is not.
+- Psychology (×1): not an answer: Psychology is a scientific discipline, not a computational model.
+- P′′ (×1): **to the Inbox** as P′′ (heisenbug): P′′ is a formal Turing-complete programming language and model of computation introduced by Corrado Böhm in 1964.
+- Quantum (×1): not an answer: Too vague on its own; it does not name a specific model such as a quantum Turing machine or quantum circuit.
+- Regular (×1): not an answer: Regular refers to a class of formal languages or expressions, not a model of computation.
+- Reinforcement (×1): not an answer: Reinforcement learning is a machine learning paradigm rather than a formal model of computation.
+- Related (×1): not an answer: Not a computational model.
+- Rendering (×1): not an answer: Rendering is a computer graphics process, not a formal model of computation.
+- Robotics (×1): not an answer: Robotics is an engineering and computer science field, not a formal model of computation.
+- SXM (×1): the model's name 'Stream X-Machine' is already in the bank: Stream X-Machine (SXM) is a formal state-machine model of computation introduced by Laycock and Holcombe.
+- Salomaa (×1): not an answer: Arto Salomaa is a formal language theorist, not a named model of computation.
+- Savage (×1): not an answer: John E. Savage is a computer scientist and author on models of computation, not a model himself.
+- Security (×1): not an answer: Security is a broad computing domain and property, not a formal model of computation.
+- Semantics (×1): not an answer: Semantics is the study of program meaning, not a specific formal model of computation.
+- Sipser (×1): not an answer: Michael Sipser is a complexity theorist and textbook author, not a named model of computation.
+- Size (×1): not an answer: Size is a complexity measure rather than a formal model of computation.
+- Sociology (×1): not an answer: Sociology is a social science discipline, not a formal model of computation.
+- Solvers (×1): not an answer: Solvers are software tools for finding solutions to constraints, not a formal model of computation.
+- Star-free (×1): not an answer: Star-free refers to a class of formal languages rather than a computational model.
+- Statistical (×1): not an answer: Statistical is a general adjective, not a named formal model of computation.
+- Statistics (×1): not an answer: Statistics is a mathematical discipline, not a formal model of computation.
+- Stochastic (×1): not an answer: Stochastic is a modifier rather than a specific named formal model of computation.
+- Superalgebra (×1): not an answer: Superalgebra is an algebraic structure, not a formal model of computation.
+- Supersymmetry (×1): not an answer: Supersymmetry is a theoretical physics concept, not a formal model of computation.
+- Supervised (×1): not an answer: Supervised refers to a machine learning paradigm, not a formal model of computation.
+- Syntax (×1): not an answer: Syntax is the grammatical structure of a language, not a formal model of computation.
+- Tensor (×1): not an answer: A tensor is a mathematical object, not a formal model of computation.
+- Topological (×1): not an answer: Topological is a general mathematical adjective, not a named formal model of computation.
+- Tree (×1): not an answer: A tree is a data structure or graph, not a formal model of computation.
+- Tree-adjoining (×1): **to the Inbox** as Tree-adjoining grammar (race): Tree-adjoining grammar (TAG) is a formal tree-rewriting system introduced by Aravind Joshi.
+- Type-0 (×1): **to the Inbox** as Type-0 grammar (leak): Type-0 (unrestricted) grammar is a formal rewriting system at the top of the Chomsky hierarchy.
+- Type-1 (×1): **to the Inbox** as Type-1 grammar (leak): Type-1 (context-sensitive) grammar is a formal rewriting system in the Chomsky hierarchy.
+- Type-2 (×1): not an answer: Incomplete label from the Chomsky hierarchy rather than a named computational model on its own.
+- Type-3 (×1): not an answer: Incomplete label from the Chomsky hierarchy rather than a named computational model on its own.
+- Ullman (×1): not an answer: Refers to computer scientist Jeffrey Ullman, not a computational model.
+- Unrestricted (×1): not an answer: An adjective (e.g., for unrestricted grammars), not a named computational model.
+- Unsupervised (×1): not an answer: Refers to a machine learning paradigm rather than a formal model of computation.
+- Vector (×1): not an answer: A general mathematical and computing term, not a named computational model.
+- Visualization (×1): not an answer: A general field of computer science, not a formal model of computation.
+- Zbl (×1): not an answer: An abbreviation for the Zentralblatt MATH bibliographic database, not a computational model.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editorial maintenance text, not a computational model.
+- algorithm (×1): not an answer: A general concept for a step-by-step procedure rather than a named formal model of computation.
+- alphabet (×1): not an answer: A finite set of symbols used by formal languages and automata, not a computational model itself.
+- analysis (×1): not an answer: A general mathematical and computing term, not a computational model.
+- arguments (×1): not an answer: A general programming and mathematical term, not a computational model.
+- augmented (×1): not an answer: An adjective rather than a named computational model.
+- automata (×1): not an answer: A broad class of abstract machines rather than a specific named computational model.
+- automaton (×1): not an answer: A generic term for an abstract machine rather than a specific named computational model.
+- books (×1): not an answer: A common noun, not a computational model.
+- categories (×1): not an answer: A general mathematical term, not a computational model.
+- category (×1): not an answer: A general mathematical term, not a computational model.
+- colimits (×1): not an answer: A concept from category theory, not a formal model of computation.
+- computational complexity (×1): not an answer: A subfield of theoretical computer science, not a computational model.
+- computational complexity theory (×1): not an answer: A subfield of theoretical computer science, not a computational model.
+- computing (×1): not an answer: A general activity and field, not a formal model of computation.
+- concurrent systems (×1): not an answer: A broad class of systems rather than a specific named formal model of computation.
+- countable (×1): not an answer: A mathematical property of sets, not a computational model.
+- design (×1): not an answer: A generic term, not a named formal model of computation.
+- deterministic (×1): not an answer: A property or modifier of computational models rather than a model itself.
+- discrete time (×1): not an answer: A time domain or property, not a named formal model of computation.
+- dk.brics.automaton (×1): not an answer: A Java library implementing finite-state automata, not a formal model of computation.
+- finite-state machines (×1): the model's name 'Finite-state machine' is already in the bank: A foundational formal model of computation with a finite number of states, covered in standard theory literature like Sipser.
+- groupoid (×1): not an answer: An algebraic structure in mathematics and category theory, not a formal model of computation.
+- implementations (×1): not an answer: A generic term, not a named formal model of computation.
+- libfa (×1): not an answer: A C library for finite automata, not a formal model of computation.
+- limits (×1): not an answer: A generic mathematical term, not a formal model of computation.
+- machines (×1): not an answer: Too generic to identify a specific named formal model of computation.
+- news (×1): not an answer: A generic word, not a formal model of computation.
+- newspapers (×1): not an answer: A generic word, not a formal model of computation.
+- nondeterministic (×1): not an answer: A property or modifier of computational models rather than a model itself.
+- outline (×1): not an answer: A generic word, not a formal model of computation.
+- paradigm (×1): not an answer: A generic term, not a formal model of computation.
+- parsing (×1): not an answer: A computational process or problem, not a formal model of computation.
+- probability (×1): not an answer: A mathematical concept, not a formal model of computation.
+- q 0 ∈ Q (×1): not an answer: Mathematical notation for an automaton's start state, not a model of computation.
+- queue (×1): not an answer: A data structure rather than a formal model of computation.
+- quintuple (×1): not an answer: A 5-tuple used in formal definitions, not a computational model itself.
+- removed (×1): not an answer: A generic word, not a formal model of computation.
+- scholar (×1): not an answer: A generic word, not a formal model of computation.
+- semigroup (×1): not an answer: An algebraic structure, not a formal model of computation.
+- single source (×1): not an answer: Not a named formal model of computation.
+- stack (×1): not an answer: A data structure rather than a formal model of computation.
+- states (×1): not an answer: States are a component of an automaton or state machine, not a computational model itself.
+- string (×1): not an answer: A string is a sequence of symbols used as input or output, not a computational model.
+- symbols (×1): not an answer: Symbols are elements of an alphabet, not a formal model of computation.
+- system (×1): not an answer: Too generic; it does not name a specific formal model of computation.
+- tag machines (×1): the model's name 'Tag system' is already in the bank: Post's tag system (often called a tag machine) is a classic Turing-complete rewriting model of computation.
+- theoretical computer science (×1): not an answer: It is an academic field of study rather than a formal model of computation.
+- tools (×1): not an answer: A generic term, not a named formal model of computation.
+- transitions (×1): not an answer: Transitions are rules or edges within a state machine, not a computational model.
+- virtual (×1): not an answer: An adjective, not a named formal model of computation.
+- ω-automata (×1): **to the Inbox** as ω-automaton (race): An ω-automaton is a formal finite-state model of computation that operates on infinite words.
+- ω-words (×1): not an answer: ω-words are infinite sequences of symbols (inputs to ω-automata), not a computational model.

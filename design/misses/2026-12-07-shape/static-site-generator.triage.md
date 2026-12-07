@@ -1,0 +1,409 @@
+# Missed-guess triage: static-site-generator.md (2026-12-07)
+
+## static-site-generator · Name a static site generator
+
+- 1,057 Commits (×1): not an answer: GitHub page text about a commit count, not a tool.
+- 2013+ Benjamin Lupton (×1): not an answer: Copyright-style page text; Benjamin Lupton is a person, not a generator.
+- Abhishek Choudhary (×1): not an answer: A person's name, not a static site generator.
+- Abuse (×1): not an answer: A video game, not a static site generator.
+- Actions CI/CD and automation (×1): not an answer: Feature description text, not a tool.
+- Activity (×1): not an answer: Generic page navigation text, not a tool.
+- Adam Bien (×1): not an answer: A person's name, not a static site generator.
+- Adrian Emil Grigore (×1): not an answer: A person's name, not a static site generator.
+- Adrien Revel (×1): not an answer: A person's name, not a static site generator.
+- Ale Muñoz (×1): not an answer: A person's name, not a static site generator.
+- Alex Hoyau (×1): not an answer: A person's name, not a static site generator.
+- Alex Lin (×1): not an answer: A person's name, not a static site generator.
+- Alex Thompson (×1): not an answer: A person's name, not a static site generator.
+- Alexander (×1): not an answer: A first name only, not a static site generator.
+- Alexander Elias (×1): not an answer: A person's name, not a static site generator.
+- Alexandre Chopin (×1): not an answer: A person's name, not a static site generator.
+- Alexandre Grison (×1): not an answer: A person's name, not a static site generator.
+- Alexey Kinev (×1): not an answer: A person's name, not a static site generator.
+- All Features (×1): not an answer: Generic page navigation text, not a tool.
+- Andrew Murray (×1): not an answer: A person's name, not a static site generator.
+- Andrew Nesbitt (×1): not an answer: A person's name, not a static site generator.
+- Andrew_Mallis (×1): not an answer: A username, not a static site generator.
+- Andy Miller (×1): not an answer: A person's name, not a static site generator.
+- Ankush Gupta (×1): not an answer: A person's name, not a static site generator.
+- Anthonny Quérouil (×1): not an answer: A person's name, not a static site generator.
+- Anton Iarchuk (×1): not an answer: A person's name, not a named static site generator.
+- Arjun Aditya (×1): not an answer: A person's name, not a named static site generator.
+- Armen Mkrtchian (×1): not an answer: A person's name, not a named static site generator.
+- Arnaud Ligny (×1): not an answer: A person's name, not a named static site generator.
+- Artem Krylysov (×1): not an answer: A person's name, not a named static site generator.
+- Austin Lee (×1): not an answer: A person's name, not a named static site generator.
+- Barry Clark (×1): not an answer: A person's name, not a named static site generator.
+- Basil Peace (×1): not an answer: A person's name, not a named static site generator.
+- Bastian Venthur (×1): not an answer: A person's name, not a named static site generator.
+- Benjamin Henrion (×1): not an answer: A person's name, not a named static site generator.
+- Benjamin Lupton (×1): not an answer: A person's name, not a tool; he created DocPad, but the guess is the author, not the tool.
+- Bill Humphries (×1): not an answer: A person's name, not a named static site generator.
+- Bosco Ho (×1): not an answer: A person's name, not a named static site generator.
+- Branches (×1): not an answer: A generic word from page text, not a tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text describing a product category, not a named tool.
+- Build Build with Copilot (×1): not an answer: Page text from a GitHub UI, not a named tool.
+- Build with Copilot (×1): not an answer: Page text from a GitHub UI, not a named tool.
+- Business insights (×1): not an answer: Page text, not a named tool.
+- Businesses By Stage Enterprises (×1): not an answer: Page text from a navigation menu, not a named tool.
+- By Industry Healthcare (×1): not an answer: Page text, not a named tool.
+- C Brown (×1): not an answer: A person's name, not a named static site generator.
+- CC0-1.0 license (×1): not an answer: A software license, not a static site generator.
+- CONTRIBUTING.md (×1): not an answer: A repository file name, not a static site generator.
+- Canonical (×1): not an answer: A company (Ubuntu's publisher), not a static site generator.
+- Casey Brooks (×1): not an answer: A person's name, not a named static site generator.
+- Certifications (×1): not an answer: A GitHub page heading, not a static site generator.
+- Changelog (×1): not an answer: A generic term for a release log, not a site generator.
+- Chris Dawson (×1): not an answer: A person's name, not a tool.
+- Chris Warrick (×1): not an answer: A person's name, not a tool; he is a Nikola contributor, not Nikola itself.
+- Cindy Donohoe (×1): not an answer: A person's name, not a tool.
+- Code Quality Quality analysis (×1): not an answer: A GitHub feature page text, not a static site generator.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub feature page text, not a static site generator.
+- Code of Conduct (×1): not an answer: A governance document, not a tool.
+- Code on GitHub (×1): not an answer: Page text, not a tool name.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub cloud dev environment product, not a site generator.
+- Cody Scott (×1): not an answer: A person's name, not a tool.
+- Colin Chan (×1): not an answer: A person's name, not a tool.
+- Community (×1): not an answer: A generic word, not a site generator.
+- Community Forum (×1): not an answer: Generic page text, not a tool.
+- Community Survey (×1): not an answer: Generic page text, not a tool.
+- Company About (×1): not an answer: Website navigation text, not a tool.
+- Complete API Documentation (×1): not an answer: Generic description, not a tool.
+- Contributing (×1): not an answer: A generic term or doc file, not a tool.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub AI product, not a site generator.
+- Copyright © 2013 Jasper Van der Jeugt (×1): not an answer: Copyright page text; the author's tool Hakyll is not named here.
+- Copyright © 2013+ Benjamin Lupton (×1): not an answer: Copyright page text; the author's tool DocPad is not named here.
+- Craig Davison (×1): not an answer: A person's name, not a tool.
+- Cthulhux (×1): **to the Inbox** (judge unsure) as Cthulhux (heisenbug): Not a name I recognise as a static site generator; it may be a joke or an obscure project.
+- Custom properties (×1): not an answer: A CSS feature, not a site generator.
+- Customer Stories (×1): not an answer: GitHub page text, not a tool.
+- Customer support (×1): not an answer: Generic phrase for a support service, not a static site generator.
+- Customize Copilot (×1): not an answer: Reads as a UI instruction, not a static site generator.
+- D. Bohdan (×1): not an answer: A person's name, not a static site generator.
+- Dario Castañé (×1): not an answer: A person's name, not a static site generator.
+- Dave Glick (×1): not an answer: A person's name, not a static site generator.
+- Dave Snider (×1): not an answer: A person's name, not a static site generator.
+- David Caldwell (×1): not an answer: A person's name, not a static site generator.
+- David Eads (×1): not an answer: A person's name, not a static site generator.
+- David Herron (×1): not an answer: A person's name, not a static site generator.
+- David Pennington (×1): not an answer: A person's name, not a static site generator.
+- David Siaw (×1): not an answer: A person's name, not a static site generator.
+- Declan Chidlow (×1): not an answer: A person's name, not a static site generator.
+- Denis Bernard (×1): not an answer: A person's name, not a static site generator.
+- Denis Defreyne (×1): not an answer: A person's name; he authored Nanoc, but the answer must name the tool itself.
+- Deploy to Netlify (×1): not an answer: A deployment instruction or page text, not a tool name.
+- Developer articles (×1): not an answer: Generic page text, not a static site generator.
+- Developers Learn Documentation (×1): not an answer: Page text, not a static site generator.
+- Discover how to contribute via the CONTRIBUTING.md file (×1): not an answer: A sentence of page text, not a tool.
+- Divinci ™ (×1): **to the Inbox** (judge unsure) as Divinci ™ (heisenbug): I do not recognise this as a static site generator, so a reviewer should check where it was found.
+- Do not share my personal information (×1): not an answer: A privacy notice or page text, not a tool.
+- Documentation (×1): not an answer: A generic word, not a named static site generator.
+- Doug Bell (×1): not an answer: A person's name, not a static site generator.
+- Doug Donohoe (×1): not an answer: A person's name, not a static site generator.
+- Edit the listing (×1): not an answer: A UI instruction, not a tool name.
+- Edit the source listing (×1): not an answer: A UI instruction, not a tool name.
+- Elliott Ditman (×1): not an answer: A person's name, not a static site generator.
+- Emerging Trends in the Jamstack Community (×1): not an answer: An article or page title, not a tool.
+- Enterprises (×1): not an answer: A generic word, not a tool.
+- Eric Alli (×1): not an answer: A person's name, not a tool.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub marketing page text, not a tool.
+- Evan Mattson (×1): not an answer: A person's name, not a tool.
+- Evan Sonderegger (×1): not an answer: A person's name, not a tool.
+- Events & webinars (×1): not an answer: Website navigation text, not a tool.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a tool.
+- F. Malina (×1): not an answer: A person's name, not a tool.
+- Financial services (×1): not an answer: An industry category, not a tool.
+- Fork 0 (×1): not an answer: A GitHub UI counter, not a tool.
+- Fork 202 (×1): not an answer: A GitHub UI counter, not a tool.
+- Fork 285 (×1): not an answer: A GitHub UI counter, not a tool.
+- Fork the project and clone your fork (×1): not an answer: An instruction phrase, not a tool.
+- Francisco Presencia (×1): **to the Inbox** (judge unsure) as Francisco Presencia (heisenbug): A person's name I cannot place as a static site generator.
+- Frontend Masters (×1): not an answer: An online training company, not a tool.
+- GDPR/CCPA (×1): not an answer: Privacy regulations, not a tool.
+- Gabi Nagy (×1): **to the Inbox** (judge unsure) as Gabi Nagy (heisenbug): A person's name I cannot place as a static site generator.
+- Gemfile.lock (×1): not an answer: A Ruby dependency lock file, not a tool.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub marketing text for a product, not a static site generator.
+- GitHub Repository hosting (×1): not an answer: A service category description, not a static site generator.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a static site generator.
+- GitHub Status (×1): not an answer: GitHub's service status page, not a static site generator.
+- Glossary (×1): not an answer: A generic word for a term list, not a tool.
+- Government (×1): not an answer: A common word for a political institution, not a static site generator.
+- Guido Flohr (×1): not an answer: A person's name, not a tool.
+- HISTORY.md (×1): not an answer: A changelog file name, not a tool.
+- Hasnain Lakhani (×1): not an answer: A person's name, not a tool.
+- Headless CMS (×1): not an answer: A category of content management system, not a named static site generator.
+- Healthcare (×1): not an answer: A general industry term, not a tool.
+- Home (×1): not an answer: A generic web page label, not a tool.
+- How are we building? (×1): not an answer: A phrase, not a tool.
+- Hugh Brown (×1): not an answer: A person's name, not a tool.
+- Hunter Beast (×1): not an answer: A person's name, not a tool.
+- Ian Sullivan (×1): not an answer: A person's name, not a tool.
+- Insights (×1): not an answer: A generic word for analytics, not a tool.
+- Install Node.js (×1): not an answer: A setup instruction, not a tool.
+- Install local dependencies (×1): not an answer: A setup instruction, not a tool.
+- Integrations (×1): not an answer: A generic page label, not a tool.
+- Issues 12 (×1): not an answer: A page label with a count, not a tool.
+- Ivan Melnikov (×1): not an answer: A person's name, not a tool.
+- Iván Ávalos (×1): not an answer: A person's name, not a tool.
+- Jack Hill (×1): not an answer: A person's name, not a tool.
+- Jakub Neander (×1): not an answer: A person's name, not a tool.
+- Jamstack (×1): not an answer: An architecture term for static-site-based stacks, not a named tool.
+- Jamstack Generators (×1): not an answer: A category label, not a single named tool.
+- Jamstack TV (×1): not an answer: A video show about Jamstack, not a generator.
+- Jamstack on Netlify (×1): not an answer: A Netlify page or service, not a static site generator.
+- Jan Pecha (×1): not an answer: A person's name, not a tool.
+- Jasper Van der Jeugt (×1): not an answer: A person's name, not a tool; he is associated with Hakyll, but the guess itself is not a static site generator.
+- Jean-Luc Geering (×1): not an answer: A person's name, not a static site generator.
+- Jeffrey Hicks (×1): not an answer: A person's name, not a static site generator.
+- Jeremy Weinstein (×1): not an answer: A person's name, not a static site generator.
+- Jim Campbell (×1): not an answer: A person's name, not a static site generator.
+- Johannes Boyne (×1): not an answer: A person's name, not a static site generator.
+- John SJ Anderson (×1): not an answer: A person's name, not a static site generator.
+- John Tait (×1): not an answer: A person's name, not a static site generator.
+- Jon Schlinkert (×1): not an answer: A person's name; he is a prolific developer but not a static site generator.
+- Jonathan Bullock (×1): not an answer: A person's name, not a static site generator.
+- Jonathan Foucher (×1): not an answer: A person's name, not a static site generator.
+- Jorge Epuñan (×1): not an answer: A person's name, not a static site generator.
+- Joshua Lloyd (×1): not an answer: A person's name, not a static site generator.
+- Juho Vepsäläinen (×1): not an answer: A person's name, not a static site generator.
+- Julian.io (×1): **to the Inbox** (judge unsure) as Julian.io (heisenbug): Appears to be a personal domain or website rather than a named tool, and I do not recognise it as a static site generator.
+- Kai Hendry (×1): not an answer: A person's name, not a static site generator.
+- Karl Voit (×1): not an answer: A person's name, not a static site generator.
+- Kevin Renskers (×1): not an answer: A person's name, not a static site generator.
+- Klaus Mueller (×1): not an answer: A person's name, not a static site generator.
+- Klaus Purer (×1): not an answer: A person's name, not a static site generator.
+- Koen Bok (×1): not an answer: A person's name; he created Framer, which is not a static site generator.
+- Konstantin Tarkus (×1): not an answer: A person's name, not a static site generator.
+- Kushal Das (×1): not an answer: A person's name, not a static site generator.
+- LICENSE (×1): not an answer: A license file name, not a tool.
+- LICENSE.md (×1): not an answer: A license file name, not a tool.
+- Lance R. Vick (×1): not an answer: A person's name, not a static site generator.
+- Lee Driscoll (×1): not an answer: A person's name, not a static site generator.
+- Leo Lamprecht (×1): not an answer: A person's name, not a static site generator.
+- Leon Stafford (×1): not an answer: A person's name, not a static site generator.
+- Let’s talk about the Future of Jamstack (×1): not an answer: A talk title, not a tool.
+- Lomig Lavnek (×1): not an answer: A person's name, not a static site generator.
+- Lukas Epple (×1): not an answer: A person's name, not a static site generator.
+- Lutz Roeder (×1): not an answer: A person's name, not a static site generator.
+- M G Berberich (×1): not an answer: A person's name, not a static site generator.
+- MIT license (×1): not an answer: A software license, not a static site generator.
+- Magnar Sveen (×1): not an answer: A person's name, not a static site generator.
+- Manage cookies (×1): not an answer: Website UI text, not a tool.
+- Manu Zhang (×1): not an answer: A person's name, not a static site generator.
+- Manufacturing (×1): not an answer: A general industry word, not a tool.
+- Manvel Saroyan (×1): not an answer: A person's name, not a static site generator.
+- Mark Benson (×1): not an answer: A person's name, not a static site generator.
+- Mark Moffat (×1): not an answer: A person's name, not a static site generator.
+- Markus Fisch (×1): not an answer: A person's name, not a static site generator.
+- Martin Angers (×1): not an answer: A person's name, not a static site generator.
+- Masayuki Matsuki (×1): not an answer: A person's name, not a static site generator.
+- Mathias Wulff (×1): not an answer: A person's name, not a static site generator.
+- Matt Buck (×1): not an answer: A person's name, not a static site generator.
+- Matt Layman (×1): not an answer: A person's name, not a static site generator.
+- Matthias Bethke (×1): not an answer: A person's name, not a static site generator.
+- Matthieu Vion (×1): not an answer: A person's name, not a static site generator.
+- Matthäus G. Chajdas (×1): not an answer: A person's name, not a static site generator.
+- Max T (×1): **to the Inbox** (judge unsure) as Max T (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Michael Bleigh (×1): not an answer: A developer's name (known for OmniAuth), not a static site generator.
+- Michael Duane Mooring (×1): **to the Inbox** (judge unsure) as Michael Duane Mooring (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Michael F. Lamb (×1): **to the Inbox** (judge unsure) as Michael F. Lamb (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Michael Harry Scepaniak (×1): **to the Inbox** (judge unsure) as Michael Harry Scepaniak (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Michał Ordon (×1): **to the Inbox** (judge unsure) as Michał Ordon (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Mike Kreuzer (×1): **to the Inbox** (judge unsure) as Mike Kreuzer (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Mike Mitterer (×1): **to the Inbox** (judge unsure) as Mike Mitterer (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Mikito Takada (×1): **to the Inbox** (judge unsure) as Mikito Takada (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- MinchinWeb (×1): **to the Inbox** (judge unsure) as MinchinWeb (heisenbug): Not recognised; it could be a project or handle, so a reviewer should check.
+- Mr. Henry (×1): not an answer: A person's name or a joke, not a static site generator.
+- My pick (×1): not an answer: Player text, not a tool.
+- Netlify Support (×1): not an answer: Page text; Netlify is a hosting service and this is its support label, not an SSG.
+- Niels de Hoog (×1): **to the Inbox** (judge unsure) as Niels de Hoog (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Nonprofits (×1): not an answer: Page text, not a tool.
+- Notifications (×1): not an answer: UI text, not a tool.
+- Oben Sonne (×1): **to the Inbox** (judge unsure) as Oben Sonne (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Olivier DOSSMANN (×1): **to the Inbox** (judge unsure) as Olivier DOSSMANN (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Oz Tiram (×1): **to the Inbox** (judge unsure) as Oz Tiram (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Partners (×1): not an answer: Page text, not a tool.
+- Patrick Braune (×1): **to the Inbox** (judge unsure) as Patrick Braune (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Paulo Henrique Rodrigues Pinheiro (×1): **to the Inbox** (judge unsure) as Paulo Henrique Rodrigues Pinheiro (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Pawan Dubey (×1): **to the Inbox** (judge unsure) as Pawan Dubey (heisenbug): Not recognised as an SSG; it looks like a person's name, so a reviewer should check.
+- Philippe Bruhat (×1): not an answer: A Perl developer's name, not a static site generator.
+- Pierre-Yves Ritschard (×1): not an answer: A person's name, not a static site generator.
+- Poonacha Medappa (×1): not an answer: A person's name, not a static site generator.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not a tool.
+- Previous list (×1): not an answer: Pagination UI text, not a tool.
+- Privacy (×1): not an answer: Website navigation text, not a tool.
+- Projects (×1): not an answer: Website navigation text, not a tool.
+- Pull requests (×1): not an answer: GitHub interface text, not a tool.
+- Pull requests 7 (×1): not an answer: GitHub tab text with a count, not a tool.
+- README (×1): not an answer: A documentation file, not a static site generator.
+- README.md (×1): not an answer: A documentation file, not a static site generator.
+- Rafael G. Martins (×1): not an answer: A person's name, not a static site generator.
+- Rakefile (×1): not an answer: A Ruby build script file, not a static site generator.
+- Ramiro Gómez (×1): not an answer: A person's name, not a static site generator.
+- RawEntry type (×1): not an answer: A code type name, not a static site generator.
+- Report repository (×1): not an answer: GitHub interface text, not a tool.
+- Resource center (×1): not an answer: Website navigation text, not a tool.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a tool.
+- Revoltech (×1): not an answer: A toy company, not a static site generator.
+- Rhio Kim (×1): not an answer: A person's name, not a static site generator.
+- Rob Loach (×1): not an answer: A person's name, not a static site generator.
+- Robert de Forest (×1): not an answer: A person's name, not a static site generator.
+- Roboflow (×1): not an answer: A computer vision platform, not a static site generator.
+- Romain Guerin (×1): not an answer: A person's name, not a static site generator.
+- Roman Atachiants (×1): not an answer: A person's name, not a static site generator.
+- Rudy Affandi (×1): not an answer: A person's name, not a static site generator.
+- Rui Wang (×1): not an answer: A personal name, not a static site generator.
+- Running the tests (×1): not an answer: A phrase about testing, not a tool that builds sites.
+- Ryan Govostes (×1): not an answer: A personal name, not a static site generator.
+- Ryan Zimmerman (×1): not an answer: A personal name, not a static site generator.
+- SECURITY.md (×1): not an answer: A repository policy file, not a generator.
+- Sam Wilson (×1): not an answer: A personal name, not a static site generator.
+- Samantha Geitz (×1): not an answer: A personal name, not a static site generator.
+- Samuel Dodson (×1): not an answer: A personal name, not a static site generator.
+- Scott Kempson (×1): not an answer: A personal name, not a static site generator.
+- Sebastian Aigner (×1): not an answer: A personal name, not a static site generator.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Page text about secret scanning, not a generator.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Page text about vulnerability scanning, not a generator.
+- Security (×1): not an answer: A general term, not a static site generator.
+- Security and quality (×1): not an answer: Page text about code quality, not a generator.
+- Security policy (×1): not an answer: A repository policy concept, not a generator.
+- See all industries (×1): not an answer: Page navigation text, not a generator.
+- Sergey Bronnikov (×1): not an answer: A personal name, not a static site generator.
+- Seyi Ogunyemi (×1): not an answer: A personal name, not a static site generator.
+- Shlomi Fish (×1): not an answer: A personal name, not a static site generator.
+- Sign up (×1): not an answer: Page UI text, not a generator.
+- Simon Dann (×1): not an answer: A personal name, not a static site generator.
+- Site Generators (×1): not an answer: A category heading, not a named tool.
+- Skip to content (×1): not an answer: Page UI text, not a generator.
+- Skunk Team (×1): **to the Inbox** (judge unsure) as Skunk Team (heisenbug): I do not recognise this as a static site generator and it reads like a team name.
+- Small and medium teams (×1): not an answer: Page text about company size, not a generator.
+- StackBlitz (×1): not an answer: StackBlitz is an online IDE for web projects, not a static site generator.
+- Star 0 (×1): not an answer: This is a GitHub star count, not the name of a tool.
+- Star 229 (×1): not an answer: This is a GitHub star count, not the name of a tool.
+- Star 3.8k (×1): not an answer: This is a GitHub star count, not the name of a tool.
+- Startups (×1): not an answer: This is a generic word for companies, not a static site generator.
+- StaticGen.com (×1): not an answer: StaticGen.com is a directory that lists generators; it does not build sites itself.
+- Stefan Göbel (×1): not an answer: This is a person's name, not a static site generator.
+- Stefan Henzen (×1): not an answer: This is a person's name, not a static site generator.
+- Stefan Marsiske (×1): not an answer: This is a person's name, not a static site generator.
+- Steve Jamesson (×1): not an answer: This is a person's name, not a static site generator.
+- Steve Moyer (×1): not an answer: This is a person's name, not a static site generator.
+- Steve Purves (×1): not an answer: This is a person's name, not a static site generator.
+- Stéphane Goetz (×1): not an answer: This is a person's name, not a static site generator.
+- Stéphane Klein (×1): not an answer: This is a person's name, not a static site generator.
+- Subhash Chandran (×1): not an answer: This is a person's name, not a static site generator.
+- Sunaina Pai (×1): not an answer: This is a person's name, not a static site generator.
+- Support Customer support (×1): not an answer: This is a generic phrase about customer service, not a static site generator.
+- Suraj Shukla (×1): not an answer: This is a person's name, not a static site generator.
+- Suriyaa Sundararuban (×1): not an answer: This is a person's name, not a static site generator.
+- Sven Luijten (×1): not an answer: This is a person's name, not a static site generator.
+- Tanky Woo (×1): not an answer: This is a person's name, not a static site generator.
+- Taufik Nurrohman (×1): not an answer: This is a person's name, not a static site generator.
+- Thane Thomson (×1): not an answer: This is a person's name, not a static site generator.
+- The Unlicense (×1): not an answer: The Unlicense is a software license, not a static site generator.
+- Thibault Charbonnier (×1): not an answer: This is a person's name, not a static site generator.
+- Thomas Ingram (×1): not an answer: A personal name, not a named static site generator.
+- Thomas Vaillant (×1): not an answer: A personal name, not a named static site generator.
+- Tim Hartmann (×1): not an answer: A personal name, not a named static site generator.
+- Tobias Reich (×1): not an answer: A personal name, not a named static site generator.
+- Todd Lucas (×1): not an answer: A personal name, not a named static site generator.
+- Tom Adler (×1): not an answer: A personal name, not a named static site generator.
+- Tom Link (×1): not an answer: A personal name, not a named static site generator.
+- Toshiki Iga (×1): not an answer: A personal name, not a named static site generator.
+- Training (×1): not an answer: Generic word, not a static site generator.
+- Trending repos (×1): not an answer: Page text, not a static site generator.
+- Trevor Caira (×1): not an answer: A personal name, not a named static site generator.
+- Trust Center (×1): not an answer: Page text, not a static site generator.
+- Unlicense (×1): not an answer: A software license, not a static site generator.
+- Unlicense license (×1): not an answer: A software license, not a static site generator.
+- Verhoeckx (×1): not an answer: A surname, not a named static site generator.
+- View all files (×1): not an answer: Page text, not a static site generator.
+- View the last version (×1): not an answer: Page text, not a static site generator.
+- View the listing (×1): not an answer: Page text, not a static site generator.
+- View the raw JSON listing (×1): not an answer: Page text, not a static site generator.
+- View the rendered JSON listing (×1): not an answer: Page text, not a static site generator.
+- View the source listing (×1): not an answer: Page text, not a static site generator.
+- View the source listing | Edit the source listing (×1): not an answer: Page text, not a static site generator.
+- View the website (×1): not an answer: Page text, not a static site generator.
+- View the website source (×1): not an answer: Page text, not a static site generator.
+- Viktor Varland (×1): not an answer: A personal name, not a named static site generator.
+- W. Caleb McDaniel (×1): not an answer: A person's name, not a static site generator.
+- Want to keep it going? Fork it before 1 November 2027 (×1): not an answer: Page text, not a tool name.
+- What is the Jamstack Community building? (×1): not an answer: Page text, not a tool name.
+- Who’s doing the building? (×1): not an answer: Page text, not a tool name.
+- Why GitHub (×1): not an answer: A phrase, not a static site generator.
+- WriterJohnBuck (×1): not an answer: A username, not a static site generator.
+- Yangshun Tay (×1): not an answer: A person's name, not a static site generator.
+- Yavuz Ege Özcan (×1): not an answer: A person's name, not a static site generator.
+- Yo! Symfony (×1): not an answer: A Symfony-related name, not a static site generator.
+- Yoshiya Hinosawa (×1): not an answer: A person's name, not a static site generator.
+- Zsolt Udvari (×1): not an answer: A person's name, not a static site generator.
+- ahorn42 (×1): not an answer: A username, not a static site generator.
+- anton (×1): not an answer: A first name, not a static site generator.
+- awesome-list (×1): not an answer: A generic term for curated lists, not a generator.
+- awesome-static-generators (×1): not an answer: A curated list of generators, not a generator itself.
+- bevry (×1): not an answer: An organisation name, not a static site generator.
+- bevry / staticsitegenerators (×1): not an answer: A repository listing, not a generator itself.
+- bhuztez (×1): not an answer: A username, not a static site generator.
+- cadars (×1): not an answer: A username, not a static site generator.
+- caixw (×1): not an answer: A username, not a static site generator.
+- config.rb (×1): not an answer: A configuration file name, not a generator.
+- description (×1): not an answer: A generic word, not a generator.
+- dr.dimitru (×1): not an answer: A username, not a static site generator.
+- editorconfig (×1): not an answer: An editor configuration standard, not a generator.
+- entroniq (×1): not an answer: A username, not a static site generator.
+- eslint.config.js (×1): not an answer: A JavaScript linter config file, not a static site generator.
+- farvardin (×1): **to the Inbox** (judge unsure) as Farvardin (race): I don't recognise this as a static site generator, so it goes to review.
+- feinstaub (×1): **to the Inbox** (judge unsure) as Feinstaub (heisenbug): German for fine dust; I don't recognise a static site generator by this name, so it goes to review.
+- fiatjaf (×1): not an answer: A developer's username, not a static site generator.
+- gitattributes (×1): not an answer: A Git configuration file, not a static site generator.
+- github (×1): not an answer: A code hosting platform, not a static site generator.
+- gitignore (×1): not an answer: A Git configuration file, not a static site generator.
+- guide (×1): not an answer: A generic word, not a static site generator.
+- hydrated.json.d.ts (×1): not an answer: A TypeScript declaration filename, not a static site generator.
+- ipavl (×1): **to the Inbox** (judge unsure) as ipavl (heisenbug): I don't recognise this as a static site generator, so it goes to review.
+- isnowfy (×1): **to the Inbox** (judge unsure) as isnowfy (heisenbug): I don't clearly recognise this as a static site generator, so it goes to review.
+- jandecaluwe (×1): not an answer: A person's name (Jan Decaluwe, the MyHDL author), not a static site generator.
+- kangulardev (×1): **to the Inbox** (judge unsure) as kangulardev (heisenbug): I don't recognise this as a static site generator, so it goes to review.
+- koutsie (×1): **to the Inbox** (judge unsure) as koutsie (heisenbug): I don't recognise this as a static site generator, so it goes to review.
+- lecnim (×1): **to the Inbox** (judge unsure) as lecnim (heisenbug): I don't recognise this as a static site generator, so it goes to review.
+- license types (×1): not an answer: Software license categories, not a static site generator.
+- list.yaml (×1): not an answer: A YAML data filename, not a static site generator.
+- mattn (×1): not an answer: A developer's GitHub username, not a static site generator.
+- myles (×1): not an answer: A first name or username, not a static site generator.
+- myles.github.io/awesome-static-generators/ (×1): not an answer: A URL to a curated list of generators, not a generator itself.
+- name (×1): not an answer: A generic word, not a static site generator.
+- netlify / staticgen (×1): not an answer: Netlify is a hosting service and staticgen is a directory of generators; neither is a generator.
+- nodiscc (×1): not an answer: A developer's username, not a static site generator.
+- npmignore (×1): not an answer: An npm packaging configuration file, not a static site generator.
+- opening a pull request (×1): not an answer: A Git workflow action, not a static site generator.
+- package-lock.json (×1): not an answer: It is a npm dependency lock file, not a static site generator.
+- package.json (×1): not an answer: It is a Node.js project manifest file, not a static site generator.
+- packetrhino (×1): **to the Inbox** (judge unsure) as packetrhino (heisenbug): I do not recognise this as a named static site generator.
+- partageit (×1): **to the Inbox** (judge unsure) as partageit (heisenbug): I do not recognise this as a named static site generator.
+- prettierignore (×1): not an answer: It is a Prettier ignore-list config file, not a static site generator.
+- raw.json.d.ts (×1): not an answer: It is a TypeScript declaration filename, not a static site generator.
+- shapeshed (×1): **to the Inbox** (judge unsure) as shapeshed (heisenbug): I cannot tell whether this names a static site generator or a personal site or project.
+- source (×1): not an answer: It is a generic word, not a named static site generator.
+- source/list.ts file (×1): not an answer: It is a file path, not a static site generator.
+- static-site-generation (×1): not an answer: It names the general practice, not a specific tool.
+- static-site-generator (×1): not an answer: It is the generic category itself, not a named tool.
+- static-site-generator-comparison (×1): not an answer: It describes a comparison resource, not a static site generator.
+- staticgen (×1): not an answer: It is a directory website that lists generators, not a generator itself.
+- staticsitegenerators (×1): not an answer: It is a directory website that lists generators, not a generator itself.
+- staticsitegenerators Public Sponsor (×1): not an answer: It is page text, not a static site generator.
+- staticsitegenerators.bevry.me (×1): not an answer: It is a website listing generators, not a generator itself.
+- thierrybgentile (×1): not an answer: It looks like a person's username, not a static site generator.
+- travis.yml (×1): not an answer: It is a CI configuration filename, not a static site generator.
+- tsconfig.json (×1): not an answer: It is a TypeScript configuration file, not a static site generator.
+- vg (×1): **to the Inbox** (judge unsure) as vg (heisenbug): I cannot tell whether this abbreviation names a static site generator.
+- view contributions (×1): not an answer: It is GitHub page text, not a static site generator.
+- website (×1): not an answer: It is a generic word for the output, not a named tool.
+- wifiextender (×1): not an answer: It is a networking device term, not a static site generator.
+- www.staticgen.com (×1): not an answer: It is a directory website that lists generators, not a generator itself.
+- xorpd (×1): **to the Inbox** (judge unsure) as xorpd (heisenbug): I do not recognise this as a named static site generator.
+- xvweirong (×1): not an answer: Random letter string that matches no known static site generator.
+- Álex González (×1): not an answer: A person's name, not a static site generator.
+- Ángel González (×1): not an answer: A person's name, not a static site generator.
+- Átila Camurça Alves (×1): not an answer: A person's name, not a static site generator.
+- Óscar Otero (×1): not an answer: A person's name, not a static site generator.

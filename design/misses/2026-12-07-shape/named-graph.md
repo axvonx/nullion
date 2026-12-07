@@ -1,0 +1,311 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## named-graph · Name a named graph or graph family
+- 1-Trees · ×1
+- 120-cell · ×1
+- 2-Trees · ×1
+- 3-Trees · ×1
+- 4-Trees · ×1
+- Abelian Group Graphs · ×1
+- Accordion Graphs · ×1
+- Algebra · ×1
+- Algorithms · ×1
+- Almost Controllable Graphs · ×1
+- Almost Hamiltonian Graphs · ×1
+- Almost Hypohamiltonian Graphs · ×1
+- Almost Planar Graphs · ×1
+- Alphabetical Index · ×1
+- Alternating Group Cayley Graphs · ×1
+- Alternating Group Graphs · ×1
+- Andrasfai Graphs · ×1
+- Antipodal Graphs · ×1
+- Antiprism Graphs · ×1
+- Apollonian Graphs · ×1
+- Applied Mathematics · ×1
+- Arc-Transitive Graphs · ×1
+- Archimedean Dual Graphs · ×1
+- Archimedean Graphs · ×1
+- Arrangement Graphs · ×1
+- Backends · ×1
+- Banana Tree Graphs · ×1
+- Bi-Cayley Graphs · ×1
+- Bicirculant Graphs · ×1
+- Bicolorable Graphs · ×1
+- Biconnected Graphs · ×1
+- Bipartite Graphs · ×1
+- Bipartite Kneser Graphs · ×1
+- Black Bishop Graphs · ×1
+- Braced Polygon Graphs · ×1
+- Bridgeless Graphs · ×1
+- Calculus and Analysis · ×1
+- Caterpillar Graphs · ×1
+- Centipede Graphs · ×1
+- Chordless Graphs · ×1
+- Chromatically Nonunique Graphs · ×1
+- Chromatically Unique Graphs · ×1
+- Circulant Graphs · ×1
+- Claw-Free Graphs · ×1
+- Cocktail Party Graphs · ×1
+- Cographs · ×1
+- Cographs References · ×1
+- Community · ×1
+- Comparability Graphs · ×1
+- Complete Bipartite Graphs · ×1
+- Complete Tree Graphs · ×1
+- Complete Tripartite Graphs · ×1
+- Complete Tripartite Minus Perfect Matching Graphs · ×1
+- Complete k-Partite Graphs · ×1
+- Completely Regular Graphs · ×1
+- Conference Graphs · ×1
+- Conformally Rigid Graphs · ×1
+- Connected Graphs · ×1
+- Contribute · ×1
+- Controllable Graphs · ×1
+- Converting to and from other data formats · ×1
+- Cossidente-Penttila Graphs · ×1
+- Critical Nonplanar Graphs · ×1
+- Crossed Prism Graphs · ×1
+- Cube · ×1
+- Cube-Connected Cycle Graphs · ×1
+- Cycle Complement Graphs · ×1
+- Cyclic Group Graphs · ×1
+- Cyclotomic Graphs · ×1
+- Determined By Resistance Graphs · ×1
+- Determined by Spectrum Graphs · ×1
+- Developer · ×1
+- Diagonal Intersection Graphs · ×1
+- Dihedral Group Graphs · ×1
+- Dipyramid Graphs · ×1
+- Directed · ×1
+- Disconnected Graphs · ×1
+- Discrete Mathematics · ×1
+- Distance Hereditary Graphs · ×1
+- Distance-Regular Graphs · ×1
+- Distance-Transitive Graphs · ×1
+- Dominating Nonunique Graphs · ×1
+- Dominating Unique Graphs · ×1
+- Dorogovtsev-Goltsev-Mendes Graphs · ×1
+- Double Cone Graphs · ×1
+- Double Toroidal Graphs · ×1
+- Doublecross Graphs · ×1
+- Duplication Divergence · ×1
+- Dutch Windmill Graphs · ×1
+- Edge-Transitive Graphs · ×1
+- Erected Polygon Graphs · ×1
+- Exceptions · ×1
+- Expanders · ×1
+- Fibonacci Cube Graphs · ×1
+- Firecracker Graphs · ×1
+- Fiveleaper Graphs · ×1
+- Folded Cube Graphs · ×1
+- Foundations of Mathematics · ×1
+- Fullerene Graphs · ×1
+- Fully Forested Graphs · ×1
+- Fully Reconstructible C1 Graphs · ×1
+- Fully Reconstructible C2 Graphs · ×1
+- Fully Reconstructible C3 Graphs · ×1
+- Functions · ×1
+- Generalized Keller Graphs · ×1
+- Generalized Petersen Graphs · ×1
+- Generalized Polygon Graphs · ×1
+- Geometric · ×1
+- Geometric Graphs · ×1
+- Geometry · ×1
+- Glossary · ×1
+- Goethals Seidel Block Design Graphs · ×1
+- Graph generators · ×1
+- Graph generators graph_atlas · ×1
+- Grassmann Graphs · ×1
+- H Star Connected Graphs · ×1
+- Half-Arc-Transitive Graphs · ×1
+- Halved Cube Graphs · ×1
+- Hamilton Decomposable Graphs · ×1
+- Hamilton-Connected Graphs · ×1
+- Hamilton-Laceable Graphs · ×1
+- Hamiltonian Graphs · ×1
+- Harary Graph References · ×1
+- Hexagonal Grid Graphs · ×1
+- Highly Irregular Graphs · ×1
+- History and Terminology · ×1
+- Honeycomb Toroidal Graphs · ×1
+- Hypercube Graphs · ×1
+- Hypohamiltonian Graphs · ×1
+- Hypotraceable Graphs · ×1
+- Imperfect Graphs · ×1
+- Incidence Graphs · ×1
+- Intersection · ×1
+- Intrinsically Linked Graphs · ×1
+- Introduction · ×1
+- Irregular Graphs · ×1
+- Johnson Skeleton Graphs · ×1
+- Joint Degree Sequence · ×1
+- Kayak Paddle Graphs · ×1
+- Kempe Counterexample Graphs · ×1
+- Kuratowski Graphs · ×1
+- LCF_graph · ×1
+- LFR_benchmark_graph · ×1
+- Ladder Rung Graphs · ×1
+- Lindgren Sousselier Graphs · ×1
+- Linklessly Embeddable Graphs · ×1
+- Locally Petersen Graphs · ×1
+- Lucas Cube Graphs · ×1
+- Matchstick Graphs · ×1
+- MathWorld Classroom · ×1
+- Maximally Nonhamiltonian Graphs · ×1
+- Menger Sponge Graphs · ×1
+- Middle Layer Graphs · ×1
+- Minimally Curvy Graphs · ×1
+- Moebius Ladder Graphs · ×1
+- Mongolian Tent Graphs · ×1
+- Multigraphic Graphs · ×1
+- Mycielski · ×1
+- Mycielski Graphs · ×1
+- New in MathWorld · ×1
+- No Perfect Matching Graphs · ×1
+- Non Isomorphic Trees · ×1
+- Nonabelian Group Graphs · ×1
+- Noncayley Graphs · ×1
+- Noneulerian Graphs · ×1
+- Nongeometric Graphs · ×1
+- Nonhamiltonian Graphs · ×1
+- Nonperfect Group Graphs · ×1
+- Nonplanar Graphs · ×1
+- Nonsimple Group Graphs · ×1
+- Nonsolvable Group Graphs · ×1
+- Not Determined By Resistance Graphs · ×1
+- Not Determined by Spectrum Graphs · ×1
+- Not Uniquely Embeddable Graphs · ×1
+- Nuciferous Graphs · ×1
+- Outer-Cylindrical Forbidden Minor Graphs · ×1
+- Outer-Cylindrical Graphs · ×1
+- Outerplanar Graphs · ×1
+- Pancyclic Graphs · ×1
+- Pasechnik Graphs · ×1
+- Path Complement Graphs · ×1
+- Pathwidth 1 Forbidden Minor Graphs · ×1
+- Pathwidth 2 Forbidden Minor Graphs · ×1
+- Perfect Group Graphs · ×1
+- Perfect Matching Graphs · ×1
+- Perfectly Hamiltonian Graphs · ×1
+- Perihamiltonian Graphs · ×1
+- Permutation Star Graphs · ×1
+- Petersen Colorable Graphs · ×1
+- Petersen Family Graphs · ×1
+- Petersen Uncolorable Graphs · ×1
+- Pineapple Graphs · ×1
+- Plummer Toft Graphs · ×1
+- Polyhedral Graphs · ×1
+- Polyiamond Graphs · ×1
+- Polyomino Graphs · ×1
+- Probability and Statistics · ×1
+- Projective Planar Forbidden Topological Minor Graphs · ×1
+- Projective Planar Graphs · ×1
+- Pseudoforest Graphs · ×1
+- Pseudotree Graphs · ×1
+- Ptolemaic Graphs · ×1
+- PyData Sphinx Theme · ×1
+- Quadratically Embeddable Graphs · ×1
+- Quasi-Regular Graphs · ×1
+- Random Clustered · ×1
+- Random Graph Models · ×1
+- Randomness · ×1
+- Reading and writing graphs · ×1
+- Reconstructible Graphs · ×1
+- Recreational Mathematics · ×1
+- Reference · ×1
+- Regular Polychoron Graphs · ×1
+- Relabeling nodes · ×1
+- Releases · ×1
+- Rook Complement Graphs · ×1
+- Schrijver Graphs · ×1
+- Self-Complementary Graphs · ×1
+- Self-Dual Graphs · ×1
+- Semisymmetric Graphs · ×1
+- Series Reduced Graphs · ×1
+- Series-Reduced Trees · ×1
+- Sierpinski Carpet Graphs · ×1
+- Sierpinski Gasket Graphs · ×1
+- Sierpinski Tetrahedron Graphs · ×1
+- Simple Group Graphs · ×1
+- Singlecross Graphs · ×1
+- Skip to main content · ×1
+- Small World Graphs · ×1
+- Smallest Cubic Crossing Graphs · ×1
+- Smallest Fully Forested Graphs · ×1
+- Smallest Quartic Crossing Graphs · ×1
+- Snarks · ×1
+- Solvable Group Graphs · ×1
+- Spectral · ×1
+- Sporadic Group Graphs · ×1
+- Square-Free Graphs · ×1
+- Stacked Book Graphs · ×1
+- Stacked Prism Graphs · ×1
+- Stochastic · ×1
+- Strongly Perfect Graphs · ×1
+- Strongly Regular Graphs · ×1
+- Subhamiltonian Graphs · ×1
+- Sudoku References · ×1
+- Switchable Graphs · ×1
+- Symmetric Graphs · ×1
+- Symmetric Group Graphs · ×1
+- Tetrahedral Graphs · ×1
+- Tetrahedron-Free Graphs · ×1
+- Topological Graphs · ×1
+- Topology · ×1
+- Torus Grid Graphs · ×1
+- Torus Triangulation Graphs · ×1
+- Traceable Graphs · ×1
+- Transmission-Minimal Cubic Graphs · ×1
+- Transmission-Minimal Quartic Graphs · ×1
+- Transmission-Regular Graphs · ×1
+- Transposition Graphs · ×1
+- Trapezohedron Graphs · ×1
+- Triangle-Free Graphs · ×1
+- Triangular Graphs · ×1
+- Triangular Grid Graphs · ×1
+- Triangular Honeycomb Acute Knight Graphs · ×1
+- Triangular Honeycomb Bishop Graphs · ×1
+- Triangular Honeycomb King Graphs · ×1
+- Triangular Honeycomb Obtuse Knight Graphs · ×1
+- Triangular Honeycomb Queen Graphs · ×1
+- Triangular Honeycomb Rook Graphs · ×1
+- Triangular Snake Graphs · ×1
+- Triangular Tiling · ×1
+- Triangulated Graphs · ×1
+- Truncated Square Lattice Graphs · ×1
+- Tutorial · ×1
+- Twisted Isaacs Graphs · ×1
+- Two-Regular Graphs · ×1
+- Ungraceful Graphs · ×1
+- Unicyclic Graphs · ×1
+- Uniform Skeleton Graphs · ×1
+- Unigraphic Graphs · ×1
+- Uniquely Colorable Graphs · ×1
+- Uniquely Embeddable Graphs · ×1
+- Uniquely Graceful Graphs · ×1
+- Uniquely Hamiltonian Graphs · ×1
+- Uniquely Pancyclic Graphs · ×1
+- Unit-Distance Forbidden Subgraphs · ×1
+- Unit-Distance Graphs · ×1
+- Unswitchable Graphs · ×1
+- Untraceable Graphs · ×1
+- Utilities · ×1
+- Vertex-Transitive Graphs · ×1
+- Weakly Perfect Graphs · ×1
+- Weakly Regular Graphs · ×1
+- Well Covered Graphs · ×1
+- Wheel Complement Graphs · ×1
+- White Bishop Graphs · ×1
+- Wolfram for Education · ×1
+- Zero Symmetric Graphs · ×1
+- chromatic index · ×1
+- diameter · ×1
+- graph theory · ×1
+- graphs · ×1
+- k-Partite Graphs · ×1
+- k-Trees · ×1
+- regular tilings of the plane · ×1
+- wolfram.com · ×1
+- ©1999– Wolfram Research · ×1
+- ©1999–2026 Wolfram Research · ×1
+

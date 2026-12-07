@@ -1,0 +1,318 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## neural-network-architecture · Name a neural network architecture
+- A Logical Calculus of the Ideas Immanent in Nervous Activity · ×1
+- ALOPEX · ×1
+- ALU · ×1
+- Ablation · ×1
+- Activation function · ×1
+- AlterEgo · ×1
+- Artificial Intelligence System · ×1
+- Artificial life · ×1
+- Artificial neural network § Stochastic neural network · ×1
+- Artificial neural networks · ×1
+- Artificial neuron · ×1
+- Artisto · ×1
+- Attention Is All You Need · ×1
+- Autoassociative memory · ×1
+- BCPNN · ×1
+- Backpropagation · ×1
+- Backpropagation through structure · ×1
+- Backpropagation through time · ×1
+- Bayesian · ×1
+- Bayesian models · ×1
+- Bayesian network · ×1
+- Bayesian networks · ×1
+- Biologically inspired computing · ×1
+- Blue brain · ×1
+- Brain.js · ×1
+- BrainChip · ×1
+- COTSBot · ×1
+- CPU · ×1
+- Capsule Neural Networks · ×1
+- Catastrophic interference · ×1
+- Category:Neural network software · ×1
+- Circuit · ×1
+- Class activation mapping · ×1
+- CoDi · ×1
+- Committee machine · ×1
+- Committee of Machines · ×1
+- Competitive learning · ×1
+- Computational cybernetics · ×1
+- Computational neurogenetic modeling · ×1
+- Confabulation · ×1
+- Connectionist expert system · ×1
+- Connectionist temporal classification · ×1
+- Contrastive Hebbian learning · ×1
+- Contrastive language–image pre-training · ×1
+- Convolutional layer · ×1
+- Convolutional neural networks · ×1
+- Cover's theorem · ×1
+- Decision tree · ×1
+- Deep lambertian networks · ×1
+- Deep learning · ×1
+- DeepDream · ×1
+- DeepNude · ×1
+- DeepSeek · ×1
+- Dehaene–Changeux model · ×1
+- Delta rule · ×1
+- DexNet · ×1
+- Differentiable neural computers · ×1
+- Early stopping · ×1
+- Electricity price forecasting · ×1
+- Embedding · ×1
+- European Neural Network Society · ×1
+- Evolutionary algorithms and artificial neuronal networks · ×1
+- Expert system · ×1
+- Extension neural network · ×1
+- FaceNet · ×1
+- Features · ×1
+- Feed forward · ×1
+- Feedforward neural networks · ×1
+- Frequency principle/spectral bias · ×1
+- Gating mechanism · ×1
+- Gaussian functions · ×1
+- Generalized Hebbian algorithm · ×1
+- Generative AI · ×1
+- Generative pre-trained transformer · ×1
+- Generative topographic map · ×1
+- Genetic algorithm · ×1
+- Google Neural Machine Translation · ×1
+- Growing self-organizing map · ×1
+- HMM · ×1
+- Hard sigmoid · ×1
+- Hebbian learning · ×1
+- Hierarchical Bayesian · ×1
+- History of artificial neural networks · ×1
+- Holographic associative memory · ×1
+- Hybrid Kohonen self-organizing map · ×1
+- Hybrid neural network · ×1
+- Hyperdimensional computing · ×1
+- IBM Granite · ×1
+- IPO underpricing algorithm · ×1
+- In Situ Adaptive Tabulation · ×1
+- Infomax · ×1
+- Instantaneously trained neural networks · ×1
+- JEL classification codes · ×1
+- Jpred · ×1
+- K-means clustering · ×1
+- K-nearest neighbor · ×1
+- Kernel Fisher discriminant analysis · ×1
+- Kolmogorov–Gabor polynomials · ×1
+- LSTM forget gates [ 79 ] · ×1
+- Large Language Model · ×1
+- Large memory storage and retrieval neural networks · ×1
+- Large width limits of neural networks · ×1
+- Layer · ×1
+- Leabra · ×1
+- Learning rule · ×1
+- Learning to transduce with unbounded memory [ 82 ] · ×1
+- Lernmatrix · ×1
+- Linde–Buzo–Gray algorithm · ×1
+- Linear discriminant analysis · ×1
+- LipNet · ×1
+- Liquid neural network · ×1
+- Liquid-state machines · ×1
+- LoRA · ×1
+- Logistic regression · ×1
+- Markov chain · ×1
+- Mathematics of neural networks in machine learning · ×1
+- McCulloch–Pitts neurons · ×1
+- Memtransistor · ×1
+- Multi-surface method · ×1
+- Multimodal learning · ×1
+- NETtalk · ×1
+- NVDLA · ×1
+- Neural Networks · ×1
+- Neural cryptography · ×1
+- Neural field · ×1
+- Neural network · ×1
+- Neural network Gaussian process · ×1
+- Neural network architectures · ×1
+- Neural network data exchange formats · ×1
+- Neural network software · ×1
+- Neural scaling law · ×1
+- Neuro-fuzzy · ×1
+- Neuro-fuzzy systems · ×1
+- NeuroEvolution of Augmented Topologies · ×1
+- Neuroevolution · ×1
+- Ni1000 · ×1
+- Ni1000 chip · ×1
+- Oja's rule · ×1
+- Open weights · ×1
+- Optical neural network · ×1
+- Outstar · ×1
+- Particle swarm optimization · ×1
+- Parzen window · ×1
+- Physical neural network · ×1
+- Polysemanticity · ×1
+- Pooling layer · ×1
+- Positional encoding · ×1
+- Predictive analytics · ×1
+- Principal components analysis · ×1
+- Products of Experts · ×1
+- Promoter based genetic algorithm · ×1
+- Pruning · ×1
+- Pulse-coupled networks · ×1
+- Quantum neural network · ×1
+- Quickprop · ×1
+- Radial basis function · ×1
+- Real-Time Recurrent Learning · ×1
+- Rectified linear unit · ×1
+- Recurrent neural networks · ×1
+- Reservoir computing · ×1
+- Rprop · ×1
+- Semantic neural network · ×1
+- Sentence embedding · ×1
+- Seq2seq · ×1
+- Sigmoid function · ×1
+- Simulated annealing · ×1
+- Softmax function · ×1
+- Softplus · ×1
+- Spatial neural network · ×1
+- Spiking neural networks · ×1
+- Stochastic Neural Analog Reinforcement Calculator · ×1
+- Swish function · ×1
+- Synaptic transistor · ×1
+- Synaptic weight · ×1
+- Systolic array · ×1
+- Teacher forcing · ×1
+- The Emotion Machine · ×1
+- The number of neurons in the hidden layer · ×1
+- The radius · ×1
+- This list may not reflect recent changes · ×1
+- Time-aware long short-term memory · ×1
+- Transformers · ×1
+- Triplet loss · ×1
+- Turing machine · ×1
+- Types of artificial neural networks · ×1
+- U-matrix · ×1
+- Universal approximation theorem · ×1
+- Vanishing gradient problem · ×1
+- Weight initialization · ×1
+- Weight-space programming · ×1
+- Winner-take-all · ×1
+- Word embedding · ×1
+- Word2Vec · ×1
+- accuracy · ×1
+- activation · ×1
+- activation functions · ×1
+- algorithm · ×1
+- algorithmic · ×1
+- artificial neural network · ×1
+- associative · ×1
+- attention · ×1
+- backpropagation · ×1
+- backpropagation through time · ×1
+- bilinear mapping · ×1
+- biomimetic · ×1
+- bursting · ×1
+- categorical variables · ×1
+- clarification needed · ×1
+- classification · ×1
+- closed-form solution · ×1
+- cognitive science · ×1
+- composition · ×1
+- computer architecture · ×1
+- conditional model · ×1
+- content-addressable memory · ×1
+- convex optimization problem · ×1
+- convolution · ×1
+- convolutional · ×1
+- convolutional network · ×1
+- convolutional neural networks · ×1
+- covariance · ×1
+- cross validation · ×1
+- datasets · ×1
+- decoders · ×1
+- deep Boltzmann machines · ×1
+- deep stacking network · ×1
+- defuzzification · ×1
+- degree of freedom · ×1
+- denoising autoencoders · ×1
+- differentiable · ×1
+- difficulty with similarity · ×1
+- dimensionaliity · ×1
+- dimensionality reduction · ×1
+- discriminative tasks · ×1
+- dynamical system · ×1
+- efficient codings · ×1
+- evolutionary computation · ×1
+- features · ×1
+- fitness function · ×1
+- fuzzification · ×1
+- generative model · ×1
+- generative models · ×1
+- geo-spatial datasets · ×1
+- gradient descent · ×1
+- hierarchical Dirichlet process · ×1
+- homeostatic plasticity · ×1
+- hyper-parameter · ×1
+- image and video recognition · ×1
+- inference · ×1
+- inference system · ×1
+- integral neural operators · ×1
+- interquartile · ×1
+- iteratively re-weighted least squares · ×1
+- joint distribution · ×1
+- k-nearest neighbors · ×1
+- kernel principal component analysis · ×1
+- latent variables · ×1
+- log-probability · ×1
+- logistic sigmoid · ×1
+- long-term memory · ×1
+- machine learning · ×1
+- machine translation · ×1
+- mathematical equations · ×1
+- memristor · ×1
+- modular neural networks · ×1
+- multilayer perceptrons · ×1
+- mutual information · ×1
+- natural language processing · ×1
+- nearest neighbour · ×1
+- negative feedback · ×1
+- neocortex · ×1
+- non-convex problem · ×1
+- non-linear relations · ×1
+- non-parametric method · ×1
+- optical components · ×1
+- optical neural network · ×1
+- overfitting · ×1
+- pattern recognition · ×1
+- pointers · ×1
+- predictive · ×1
+- preprocessing · ×1
+- principal component · ×1
+- probability distribution · ×1
+- question answering · ×1
+- random-access memory · ×1
+- recommender systems · ×1
+- registers · ×1
+- regression · ×1
+- regression analysis · ×1
+- regression model · ×1
+- regularization · ×1
+- reinforcement learning · ×1
+- reliability · ×1
+- ridge regression · ×1
+- robot navigation · ×1
+- selective attention · ×1
+- shrinkage · ×1
+- sigmoid function · ×1
+- sigmoid functions · ×1
+- sigmoidal · ×1
+- sparse distributed memory · ×1
+- stacked generalization · ×1
+- statistics · ×1
+- structured · ×1
+- supervised · ×1
+- supervised learning · ×1
+- supervised strategy · ×1
+- support vector machines · ×1
+- topology · ×1
+- unsupervised · ×1
+- unsupervised learning · ×1
+- use a similar experience to form a local model · ×1
+- utility function · ×1
+- vanishing gradient problem · ×1
+- wireless sensor networks · ×1

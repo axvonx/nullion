@@ -1,0 +1,667 @@
+[
+ {
+  "name": "Blender",
+  "aliases": [
+   "Blender 3D"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "Maya",
+  "aliases": [
+   "Autodesk Maya"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "3ds Max",
+  "aliases": [
+   "3D Studio Max",
+   "3dsmax",
+   "Autodesk 3ds Max",
+   "3D Studio MAX"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "Cinema 4D",
+  "aliases": [
+   "C4D",
+   "Maxon Cinema 4D"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "LightWave",
+  "aliases": [
+   "LightWave 3D",
+   "Lightwave"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "Softimage",
+  "aliases": [
+   "Autodesk Softimage",
+   "Softimage XSI",
+   "XSI"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "modo",
+  "aliases": [
+   "Luxology modo",
+   "Foundry modo"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "common"
+ },
+ {
+  "name": "Carrara",
+  "aliases": [
+   "DAZ Carrara",
+   "Eovia Carrara"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Bryce",
+  "aliases": [
+   "Bryce 3D",
+   "DAZ Bryce"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Cheetah3D",
+  "aliases": [
+   "Cheetah 3D"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Anim8or",
+  "aliases": [
+   "Anim8tor"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Art of Illusion",
+  "aliases": [
+   "AoI"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "K-3D",
+  "aliases": [
+   "K3D"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Strata 3D",
+  "aliases": [
+   "Strata Design 3D",
+   "Strata StudioPro",
+   "StudioPro"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Shade 3D",
+  "aliases": [
+   "Shade",
+   "Shade3D"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "mid"
+ },
+ {
+  "name": "Bforartists",
+  "aliases": [
+   "BforArtists"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Maya LT",
+  "aliases": [
+   "Autodesk Maya LT"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Gmax",
+  "aliases": [
+   "gmax",
+   "Discreet gmax"
+  ],
+  "sub_kind": "general-purpose 3D suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Houdini",
+  "aliases": [
+   "SideFX Houdini",
+   "Houdini FX",
+   "Houdini Apprentice"
+  ],
+  "sub_kind": "procedural and effects-oriented animation suites",
+  "depth": "common"
+ },
+ {
+  "name": "RealFlow",
+  "aliases": [
+   "Real Flow",
+   "Next Limit RealFlow"
+  ],
+  "sub_kind": "procedural and effects-oriented animation suites",
+  "depth": "mid"
+ },
+ {
+  "name": "PRISMS",
+  "aliases": [
+   "Side Effects PRISMS",
+   "Side Effects Software PRISMS"
+  ],
+  "sub_kind": "procedural and effects-oriented animation suites",
+  "depth": "deep"
+ },
+ {
+  "name": "Wings 3D",
+  "aliases": [
+   "Wings3D",
+   "Wings"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "common"
+ },
+ {
+  "name": "SketchUp",
+  "aliases": [
+   "Google SketchUp",
+   "Trimble SketchUp",
+   "Sketch Up"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "common"
+ },
+ {
+  "name": "Silo",
+  "aliases": [
+   "Nevercenter Silo",
+   "Silo 3D"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "Hexagon",
+  "aliases": [
+   "DAZ Hexagon",
+   "Daz 3D Hexagon"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "Nendo",
+  "aliases": [
+   "Izware Nendo"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "MilkShape 3D",
+  "aliases": [
+   "Milkshape",
+   "MilkShape3D"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "Blockbench",
+  "aliases": [
+   "Block Bench"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "MagicaVoxel",
+  "aliases": [
+   "Magica Voxel"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "mid"
+ },
+ {
+  "name": "Goxel",
+  "aliases": [
+   "Goxel voxel editor"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "deep"
+ },
+ {
+  "name": "Metasequoia",
+  "aliases": [
+   "Metasequoia 4",
+   "Metaseq"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "deep"
+ },
+ {
+  "name": "ZModeler",
+  "aliases": [
+   "Z-Modeler",
+   "ZModeler 2"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "deep"
+ },
+ {
+  "name": "Amapi",
+  "aliases": [
+   "Amapi 3D",
+   "Eovia Amapi"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "deep"
+ },
+ {
+  "name": "Misfit Model 3D",
+  "aliases": [
+   "Misfit Model",
+   "MM3D"
+  ],
+  "sub_kind": "polygon and subdivision modelers",
+  "depth": "deep"
+ },
+ {
+  "name": "ZBrush",
+  "aliases": [
+   "Pixologic ZBrush",
+   "Maxon ZBrush",
+   "Z Brush"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "common"
+ },
+ {
+  "name": "Mudbox",
+  "aliases": [
+   "Autodesk Mudbox"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "common"
+ },
+ {
+  "name": "Sculptris",
+  "aliases": [
+   "Pixologic Sculptris"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "common"
+ },
+ {
+  "name": "3D-Coat",
+  "aliases": [
+   "3D Coat",
+   "3DCoat"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "common"
+ },
+ {
+  "name": "Nomad Sculpt",
+  "aliases": [
+   "Nomad"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "mid"
+ },
+ {
+  "name": "ZBrushCore",
+  "aliases": [
+   "ZBrush Core"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Adobe Substance 3D Modeler",
+  "aliases": [
+   "Substance 3D Modeler",
+   "Adobe Modeler"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Oculus Medium",
+  "aliases": [
+   "Adobe Medium",
+   "Medium VR"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Gravity Sketch",
+  "aliases": [
+   "GravitySketch"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Geomagic Freeform",
+  "aliases": [
+   "Freeform",
+   "SensAble FreeForm",
+   "FreeForm Modeling"
+  ],
+  "sub_kind": "digital sculpting tools",
+  "depth": "deep"
+ },
+ {
+  "name": "MotionBuilder",
+  "aliases": [
+   "Autodesk MotionBuilder",
+   "Motion Builder"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "common"
+ },
+ {
+  "name": "Poser",
+  "aliases": [
+   "Poser Pro",
+   "Smith Micro Poser"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "common"
+ },
+ {
+  "name": "Daz Studio",
+  "aliases": [
+   "DAZ Studio",
+   "DAZ 3D",
+   "Daz 3D"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "common"
+ },
+ {
+  "name": "iClone",
+  "aliases": [
+   "Reallusion iClone",
+   "i Clone"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "common"
+ },
+ {
+  "name": "Animation:Master",
+  "aliases": [
+   "Animation Master",
+   "Hash Animation Master",
+   "A:M"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Cascadeur",
+  "aliases": [
+   "Cascadeur physics animation"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Character Creator",
+  "aliases": [
+   "Reallusion Character Creator"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "MikuMikuDance",
+  "aliases": [
+   "Miku Miku Dance",
+   "MMD"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "VRoid Studio",
+  "aliases": [
+   "VRoid"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "MakeHuman",
+  "aliases": [
+   "Make Human"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "mid"
+ },
+ {
+  "name": "Endorphin",
+  "aliases": [
+   "NaturalMotion Endorphin"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Massive",
+  "aliases": [
+   "Massive Software",
+   "Massive Prime"
+  ],
+  "sub_kind": "character and keyframe animation tools",
+  "depth": "deep"
+ },
+ {
+  "name": "trueSpace",
+  "aliases": [
+   "Caligari trueSpace",
+   "true Space",
+   "TrueSpace"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "common"
+ },
+ {
+  "name": "Wavefront Advanced Visualizer",
+  "aliases": [
+   "Advanced Visualizer",
+   "Wavefront Visualizer"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Alias PowerAnimator",
+  "aliases": [
+   "PowerAnimator",
+   "Alias Power Animator"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "TDI Explore",
+  "aliases": [
+   "Thomson Digital Image Explore",
+   "Explore 3D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Electric Image Animation System",
+  "aliases": [
+   "Electric Image",
+   "EIAS",
+   "Electric Image Universe"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Softimage 3D",
+  "aliases": [
+   "Softimage Creative Environment",
+   "SOFTIMAGE 3D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "3D Studio DOS",
+  "aliases": [
+   "3D Studio",
+   "Autodesk 3D Studio",
+   "3DS DOS"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Videoscape 3D",
+  "aliases": [
+   "Videoscape",
+   "Aegis Videoscape"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Sculpt 3D",
+  "aliases": [
+   "Sculpt-Animate 4D",
+   "Sculpt 4D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Turbo Silver",
+  "aliases": [
+   "Silver",
+   "Impulse Turbo Silver"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Imagine",
+  "aliases": [
+   "Imagine 3D",
+   "Impulse Imagine"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Real 3D",
+  "aliases": [
+   "Real3D",
+   "Realsoft 3D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Aladdin4D",
+  "aliases": [
+   "Aladdin 4D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Ray Dream Studio",
+  "aliases": [
+   "Ray Dream Designer",
+   "RayDream"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Infini-D",
+  "aliases": [
+   "Infini D",
+   "Specular Infini-D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Extreme 3D",
+  "aliases": [
+   "Macromedia Extreme 3D",
+   "Extreme3D"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Mirai",
+  "aliases": [
+   "Nichimen Mirai",
+   "Izware Mirai"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Alias Sketch",
+  "aliases": [
+   "Alias Sketch!",
+   "Sketch!"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ },
+ {
+  "name": "Symbolics S-Geometry",
+  "aliases": [
+   "S-Geometry",
+   "S-Render"
+  ],
+  "sub_kind": "historical 3D packages",
+  "depth": "deep"
+ }
+]

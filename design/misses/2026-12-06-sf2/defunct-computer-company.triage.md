@@ -1,0 +1,1061 @@
+# Missed-guess triage: defunct-computer-company.md (2026-12-06)
+
+## defunct-computer-company · Name a computer hardware company that no longer exists
+
+- 1.3-inch HDDs (×1): not an answer: A drive form factor, not a company.
+- 1.8-inch HDDs (×1): not an answer: A drive form factor, not a company.
+- 2.5-inch HDDs (×1): not an answer: A drive form factor, not a company.
+- 2Wire (×1): **to the Inbox** as 2Wire (race): Maker of home gateways, acquired by Pace in 2006 and no longer independent.
+- 2d3 (×1): not an answer: Visualisation software firm that still operates, not a defunct hardware maker.
+- 3.5-inch HDDs (×1): not an answer: A drive form factor, not a company.
+- 3R Computers (×1): not an answer: Unable to verify as a named hardware company.
+- 5.25-inch HDD (×1): not an answer: A drive form factor, not a company.
+- 5.25-inch HDDs (×1): not an answer: A drive form factor, not a company.
+- A4Tech (×1): not an answer: Still operates as an independent peripherals maker.
+- ACC Micro (×1): not an answer: Status and identity as a hardware maker not verifiable.
+- ACFA (×1): not an answer: Unable to verify as a named hardware company.
+- ACube Systems (×1): not an answer: Italian firm not verified as a defunct hardware maker.
+- ACube Systems Srl (×1): not an answer: Italian firm not verified as a defunct hardware maker.
+- ADAC Laboratories (×1): not an answer: Defunct, but known for medical imaging equipment rather than computer hardware.
+- ADATA (×1): not an answer: Still operates as a memory and storage maker.
+- ADLINK (×1): not an answer: Still operates as an embedded computing maker.
+- AG Neovo (×1): not an answer: Still operates as a monitor maker.
+- AKG Acoustics (×1): not an answer: Audio equipment brand still operating under Harman, not computer hardware.
+- AM Jacquard Systems (×1): not an answer: Unable to verify as a named hardware company.
+- AMD (×1): not an answer: Still operates as a chip maker.
+- AOC Monitors (×1): not an answer: Still operates as a monitor brand.
+- AOpen (×1): not an answer: Still operates as a motherboard and PC maker.
+- ARM Holdings (×1): not an answer: Still operates as a chip architecture company.
+- ARX (×1): not an answer: Unable to verify as a named hardware company.
+- ASIX (×1): not an answer: ASIX Electronics is a Taiwanese chip maker that still operates.
+- ASRock (×1): not an answer: ASRock is a motherboard maker that still operates.
+- ASUS (×1): not an answer: ASUS is a hardware maker that still operates.
+- AT&T Computer Systems (×1): **to the Inbox** as AT&T Computer Systems (race): AT&T's computer division made 3B and PC 6300 machines and was absorbed into NCR when AT&T's computer business was spun off.
+- AT&T Corporation (×1): not an answer: AT&T Corporation is primarily a telecom company and its legal entity still persists.
+- AT&T Information Systems (×1): **to the Inbox** as AT&T Information Systems (heisenbug): AT&T's 1980s business unit made computers and telecom gear and was reorganized out of existence in the 1990s.
+- ATP Electronics (×1): not an answer: ATP Electronics is a memory and storage maker that still operates.
+- ATTO Technology (×1): not an answer: ATTO Technology is a storage interface hardware maker that still operates.
+- AVM GmbH (×1): not an answer: AVM is a German router maker that still operates.
+- AVerMedia (×1): not an answer: AVerMedia is a video capture hardware maker that still operates.
+- Accordent Technologies (×1): not an answer: Accordent was a software company, not a hardware maker.
+- Acemagic (×1): not an answer: Acemagic is a mini PC maker that still operates.
+- Acer (×1): not an answer: Acer is a computer hardware maker that still operates.
+- Acer Inc (×1): not an answer: Acer Inc is the same company as Acer, which still operates.
+- Action Computer Enterprise (×1): not an answer: No well-documented computer hardware company by this name is known.
+- Actix Systems (×1): not an answer: No well-documented computer hardware company by this name is known.
+- AdStar (×1): not an answer: AdStar is not a clearly documented independent computer hardware maker.
+- Adage (×1): **to the Inbox** as Adage (race): Adage Inc. was a Massachusetts minicomputer and graphics hardware maker that failed in the 1980s.
+- Adaptec [ 3 ] (×1): the model's name 'Adaptec' is already in the bank: Adaptec made SCSI and RAID controllers and was absorbed into Microsemi, then Microchip.
+- Adesto Technologies (×1): **to the Inbox** as Adesto Technologies (heisenbug): Adesto made memory chips and was acquired by Dialog Semiconductor in 2020.
+- Advanced Battlestations (×1): not an answer: No well-documented computer hardware company by this name is known.
+- Advanced Digital Corporation (×1): not an answer: No well-documented computer hardware company by this name is known.
+- Advanced Micro Devices (×1): not an answer: AMD is a chip maker that still operates.
+- Advertising technology (×1): not an answer: This is a general field, not a company.
+- Aeluros (×1): not an answer: No well-documented computer hardware company by this name is known.
+- Aerial lift (×1): not an answer: Not a company.
+- Aerohive Networks (×1): **to the Inbox** as Aerohive Networks (race): Networking hardware maker acquired by Extreme Networks in 2019 and no longer operates independently.
+- Afara Websystems (×1): **to the Inbox** as Afara Websystems (heisenbug): SPARC server chip startup acquired by Sun Microsystems in 2002.
+- Agile Software Corporation (×1): not an answer: Software company, not a hardware maker.
+- Aigo (×1): not an answer: Unsure of its current status.
+- AirMagnet (×1): not an answer: Primarily a software Wi-Fi analysis product maker, not a hardware company.
+- Aircraft (×1): not an answer: Not a company.
+- Airespace (×1): **to the Inbox** as Airespace (heisenbug): Wireless LAN controller maker acquired by Cisco in 2005.
+- Airis Computer (×1): not an answer: Unsure of this company's existence or history.
+- Airlines (×1): not an answer: Not a computer hardware company.
+- Airlines charter (×1): not an answer: Not a computer hardware company.
+- Alaris (×1): not an answer: Medical device maker, not computer hardware.
+- Albatron (×1): not an answer: Motherboard and graphics card maker that still operates.
+- Alcatel (×1): not an answer: Telecom equipment maker, not computer hardware.
+- Aldon Inc (×1): not an answer: Software company, not hardware.
+- Alienware (×1): **to the Inbox** as Alienware (leak): Gaming PC maker acquired by Dell in 2006 and absorbed into it.
+- Allen-Babcock (×1): not an answer: Unsure of this company's history.
+- Alliance Semiconductor (×1): not an answer: Semiconductor company, not clearly a hardware maker that ceased to exist.
+- Allume Systems (×1): not an answer: Software company, not hardware.
+- Allwinner (×1): not an answer: Allwinner Technology still operates.
+- AlphaSmart (×1): **to the Inbox** as AlphaSmart (race): Portable keyboard computer maker acquired by Renaissance Learning and later absorbed.
+- Alphabet Inc (×1): not an answer: Still exists.
+- Alps (×1): **to the Inbox** as Alps Electric (race): Keyboard and component maker that merged into Alps Alpine in 2019 and no longer exists under its name.
+- Alps Electric (×1): already added to the Inbox earlier in this run: Keyboard and component maker that merged into Alps Alpine in 2019 and no longer exists under its name.
+- Altec Lansing (×1): **to the Inbox** as Altec Lansing (leak): Computer speaker maker that went through Chapter 11 bankruptcy in 2009 and was sold off.
+- Amazon (×1): not an answer: Amazon is still operating and is not a computer hardware maker.
+- Amcodyne (×1): not an answer: Not confidently identified as a hardware maker that no longer exists.
+- American Computer and Peripheral (×1): not an answer: Not confidently identified as a known hardware maker that no longer exists.
+- American Micro Technology (×1): not an answer: Not confidently identified as a known hardware maker that no longer exists.
+- American Video Entertainment (×1): not an answer: Was a video and entertainment company, not a computer hardware maker.
+- Amicima (×1): not an answer: Not a recognised computer hardware company.
+- Amkette (×1): not an answer: Indian peripheral maker that still operates.
+- Amlogic (×1): not an answer: Chip designer that still operates.
+- Ampere (×1): not an answer: Ampere Computing still operates as a chip maker.
+- Ampex (×1): not an answer: Tape and storage maker whose current status is uncertain, so not confirmed as defunct.
+- Amstrad (×1): **to the Inbox** as Amstrad (npe): UK computer maker absorbed by BSkyB in 2007 and no longer independent.
+- Analog Devices (×1): not an answer: Semiconductor company that still operates.
+- Animation (×1): not an answer: Not a company name.
+- Animation anime (×1): not an answer: Not a company name.
+- Answer Underground (×1): not an answer: Not a recognised computer hardware company.
+- Antec (×1): not an answer: PC case and power supply maker that still operates.
+- AnyBus Technologies (×1): not an answer: Industrial networking product line that still operates.
+- Aopen (×1): not an answer: Hardware maker that still operates.
+- Aorus (×1): not an answer: Gigabyte gaming sub-brand that still operates.
+- Apacer (×1): not an answer: Memory and storage maker that still operates.
+- AppSense (×1): not an answer: Software company, not hardware.
+- Apparat (×1): not an answer: Not a recognised computer hardware company.
+- Apparel (×1): not an answer: Not a computer hardware company.
+- Apple (×1): not an answer: Apple still operates.
+- Apple Computer (×1): not an answer: Renamed Apple Inc. in 2007 and still operates.
+- Apple Inc (×1): not an answer: Apple still operates as an independent company.
+- Apteligent (×1): not an answer: It was an app performance monitoring software company, not a hardware maker.
+- Aquantia Corporation (×1): the model's name 'Aquantia' is already in the bank: This Ethernet chip maker was acquired by Marvell in 2020 and no longer operates independently.
+- ArcSight (×1): not an answer: ArcSight was a security software company, not a hardware maker.
+- Arcada Software (×1): not an answer: Arcada was a backup software company, not a hardware maker.
+- Arctic GmbH (×1): not an answer: Arctic still operates as a cooling hardware brand.
+- Areca Technology (×1): not an answer: Areca still operates as a RAID controller maker.
+- Areca Technology [ 3 ] (×1): not an answer: This is a citation marker appended to a company that still exists, not a valid name.
+- Arkeia Software (×1): not an answer: Arkeia was a backup software company, not a hardware maker.
+- Arma Engineering Company (×1): not an answer: No computer hardware company by this name is known.
+- Arris Group (×1): **to the Inbox** as ARRIS Group (race): ARRIS, a networking and cable hardware maker, was acquired by CommScope in 2019 and no longer operates independently.
+- Artesian Builds (×1): not an answer: No real computer hardware company by this name is known.
+- Artificial intelligence (×1): not an answer: This is a field of study, not a company.
+- Aruba Networks (×1): **to the Inbox** as Aruba Networks (leak): Aruba, a networking hardware maker, was acquired by Hewlett Packard Enterprise in 2015 and no longer operates independently.
+- Arçelik (×1): not an answer: Arçelik still operates as an appliance maker.
+- Asanté Technologies (×1): not an answer: I am not certain of its current status, so I cannot confirm it as a defunct company.
+- Asetek (×1): not an answer: Asetek still operates as a liquid cooling maker.
+- Asrock (×1): not an answer: ASRock still operates as a motherboard maker.
+- Asset management (×1): not an answer: This is a business practice, not a company.
+- Astronomical instruments (×1): not an answer: This describes equipment, not a company.
+- Asus (×1): not an answer: ASUS still operates as a hardware maker.
+- Atego (×1): not an answer: Atego was a modelling software company, not a hardware maker.
+- Athena Computer & Electronic Systems (×1): not an answer: No known computer hardware company by this name is recognised.
+- Atos (×1): not an answer: Atos still operates as an IT services company.
+- Audience (×1): **to the Inbox** as Audience Inc. (heisenbug): Audience Inc., an audio processor chip maker, was acquired by Knowles in 2017 and no longer operates independently.
+- Audio-Technica (×1): not an answer: Audio equipment maker that still operates independently.
+- Aura Associates (×1): not an answer: Unable to verify as a known computer hardware company.
+- Automobile (×1): not an answer: Not a company.
+- Auzentech (×1): **to the Inbox** as Auzentech (leak): Taiwanese sound card maker that ceased operations around 2011.
+- Avatar Systems (×1): not an answer: Unable to verify as a known computer hardware company.
+- Avenda Systems (×1): not an answer: Software company, not a hardware maker.
+- Averatec (×1): **to the Inbox** as Averatec (leak): Laptop maker that went bankrupt in 2008.
+- Avi Networks (×1): not an answer: Software company, not a hardware maker.
+- Avid Audio (×1): not an answer: Unable to verify as a defunct computer hardware company; Avid Technology is still active.
+- Award Software (×1): not an answer: BIOS software developer, not a hardware maker.
+- Axwave (×1): not an answer: Audio recognition software company, not a hardware maker.
+- BEA Systems (×1): not an answer: Software company, not a hardware maker.
+- BIOVIA (×1): not an answer: Scientific software brand, not a hardware maker.
+- BSkyB (×1): not an answer: Broadcaster, not a computer hardware company.
+- Badgeville (×1): not an answer: Software company, not a hardware maker.
+- Banks (×1): not an answer: Not a company.
+- Banks international (×1): not an answer: Not a recognised computer hardware company.
+- Barrington International (×1): not an answer: Unable to verify as a known computer hardware company.
+- Base CRM (×1): not an answer: Software company, not a hardware maker.
+- Beagle Bros (×1): not an answer: Apple II software publisher, not a hardware maker.
+- Beatnik (×1): not an answer: Audio software company, not a hardware maker.
+- Beats Electronics (×1): not an answer: Consumer audio maker absorbed by Apple, but not a computer hardware company.
+- Beer and breweries (×1): not an answer: Joke answer, not a company.
+- Behavior Tech Computer (×1): not an answer: Taiwanese peripherals maker that still operates independently.
+- Behringer (×1): not an answer: Music equipment maker that still operates.
+- Belkin (×1): not an answer: Belkin still operates as an independent computer accessories maker.
+- Belkin International (×1): not an answer: Belkin International still operates, so it does not meet the no-longer-exists requirement.
+- Bell & Howell (×1): not an answer: Bell & Howell is not a computer hardware company.
+- BenQ (×1): not an answer: BenQ still operates as an electronics maker.
+- Bendix Corporation (×1): **to the Inbox** as Bendix Computer Corporation (leak): Bendix's computer division made machines like the G-15 and was sold to Control Data in 1963.
+- Berkeley Softworks (×1): not an answer: Berkeley Softworks was a software company, not a hardware maker.
+- Beyerdynamic (×1): not an answer: Beyerdynamic still operates as an audio equipment maker.
+- BeyondTrust (×1): not an answer: BeyondTrust is a security software company that still operates.
+- Bicycles (×1): not an answer: Bicycles is a product type, not a company.
+- Billings Computer (×1): not an answer: I am unsure this is a real named computer hardware company.
+- Biostar (×1): not an answer: Biostar still operates as a motherboard maker.
+- Biotechnology (×1): not an answer: Biotechnology is a field, not a company.
+- Blade Network Technologies (×1): **to the Inbox** as Blade Network Technologies (race): Blade made networking hardware and was acquired by IBM in 2010, so it no longer operates independently.
+- Blaxxun (×1): not an answer: Blaxxun was a 3D and VRML software company, not hardware.
+- Blue Chip Electronics (×1): not an answer: I am unsure this is a real named computer hardware company.
+- Blue Martini Software (×1): not an answer: Blue Martini Software was an e-commerce software company, not hardware.
+- BlueTalon (×1): not an answer: BlueTalon is a data security software company, not hardware.
+- Bluebeam Software (×1): not an answer: Bluebeam is a software company that still operates, and it is not hardware.
+- Book clubs (×1): not an answer: Book clubs are not computer hardware companies.
+- Bookstores (×1): not an answer: Bookstores are not computer hardware companies.
+- Bookstores chains (×1): not an answer: Bookstore chains are not computer hardware companies.
+- Borland (×1): not an answer: Borland was a software company, not hardware.
+- Bose Corporation (×1): not an answer: Bose still operates as an audio equipment maker.
+- Brand Technologies (×1): not an answer: I am unsure this is a real named computer hardware company.
+- Breakthrough Software (×1): not an answer: Breakthrough Software is a software name, not a hardware maker.
+- Bright Computing (×1): not an answer: It was a cluster-management software company, not a hardware maker.
+- Brightmail (×1): not an answer: It was an email-filtering product, not a hardware company.
+- Britton Lee (×1): **to the Inbox** as Britton Lee (heisenbug): Britton Lee made database machine hardware and was absorbed by Sybase.
+- Broadcom (×1): not an answer: Broadcom still operates as an independent company.
+- Broadcom Inc (×1): not an answer: Broadcom Inc still operates as an independent company.
+- Bromium (×1): not an answer: It was a security software company, not a hardware maker.
+- Brother (×1): not an answer: Brother still operates as an independent company.
+- Brother Industries (×1): not an answer: Brother Industries still operates as an independent company.
+- Bryant Computer Products (×1): not an answer: Unsure whether this was a real hardware maker.
+- Buffalo Technology (×1): not an answer: The Buffalo group still operates, so it does not clearly qualify as defunct.
+- Bull Peripheral (×1): not an answer: No known real company by this name.
+- Bunchball (×1): not an answer: It was a gamification software company, not a hardware maker.
+- Bus (×1): not an answer: A bus is a hardware component, not a company.
+- Bush (×1): not an answer: Bush is a consumer electronics brand, not a computer hardware company.
+- Byte Shop (×1): not an answer: The Byte Shop was a computer retailer, not a hardware maker.
+- ByteDance (×1): not an answer: ByteDance is a large active internet company, not a hardware maker.
+- C Level Design (×1): not an answer: No known real hardware company by this name.
+- C-COR (×1): **to the Inbox** as C-COR (race): C-COR made cable and broadband hardware and was absorbed by Arris in 2007.
+- C-Media (×1): not an answer: C-Media is an audio chip maker that still operates.
+- CADO Systems (×1): not an answer: No known real hardware company by this name.
+- CAIS Software (×1): not an answer: No known real hardware company by this name.
+- CIGS (×1): not an answer: CIGS is a solar cell material, not a company.
+- CII (×1): **to the Inbox** as CII (leak): Compagnie Internationale pour l'Informatique was a French computer maker merged into Honeywell Bull in 1976.
+- CMS Enhancements (×1): not an answer: Unsure whether this was a real hardware maker.
+- CMX Systems (×1): not an answer: Unsure whether this was a real hardware maker.
+- CNet (×1): not an answer: CNET is a technology media website, not a hardware maker.
+- CPU (×1): not an answer: A CPU is a component, not a company.
+- Cable television (×1): not an answer: A broadcast service, not a hardware company.
+- Caelus Memories (×1): not an answer: Not confidently identified as a real hardware maker.
+- California Pacific Computer Company (×1): not an answer: Not confidently identified as a real hardware maker.
+- Calimetrics (×1): not an answer: Known as an imaging company, not a computer hardware maker.
+- Callan Data Systems (×1): not an answer: Not confidently identified as a real hardware maker.
+- CallidusCloud (×1): not an answer: A cloud software company, not a hardware maker.
+- Calluna Technology (×1): not an answer: Not confidently identified as a real hardware maker.
+- Calma (×1): **to the Inbox** as Calma (leak): CAD and graphics hardware maker, acquired by GE and later absorbed into other companies.
+- Canon (×1): not an answer: Canon still operates independently.
+- Canon Computer Systems (×1): **to the Inbox** as Canon Computer Systems (race): Canon's computer subsidiary, maker of the Canon Cat, later folded into Canon USA.
+- Canon Inc (×1): not an answer: Canon Inc. still operates independently.
+- Cape Clear Software (×1): not an answer: A software company, not a hardware maker.
+- Cardiff Peripherals (×1): not an answer: Not confidently identified as a real hardware maker.
+- CaseLabs (×1): not an answer: Not confidently established as a defunct hardware maker.
+- Casinos (×1): not an answer: A category of gambling venues, not a company.
+- Castlewood Systems (×1): **to the Inbox** as Castlewood Systems (race): Maker of the ORB removable drive, which ceased operating as an independent company.
+- Casual dining (×1): not an answer: A restaurant category, not a company.
+- Causata (×1): not an answer: A customer-data software company, not a hardware maker.
+- Cemex (×1): not an answer: A cement company, not a computer hardware maker.
+- Centaur Technology (×1): not an answer: Still operates, as a VIA subsidiary designing x86 processors.
+- Centurion Computer Corporation (×1): not an answer: Not confidently identified as a real hardware maker.
+- Cerent Corporation (×1): **to the Inbox** as Cerent Corporation (race): Optical networking hardware maker, acquired by Cisco in 1999.
+- Ceridian (×1): not an answer: An HR and payroll services company, not a hardware maker.
+- Cerwin-Vega (×1): not an answer: Loudspeaker maker, not a computer hardware company, and still operating.
+- Chaintech (×1): not an answer: Motherboard maker whose current status I cannot confirm, so I cannot count it.
+- Champagne houses (×1): not an answer: Wine producers, not a computer hardware company.
+- Chapter 11 bankruptcy (×1): not an answer: A legal procedure, not a company.
+- Chassis Plans (×1): not an answer: Obscure case maker whose status I cannot verify.
+- Cheesemakers (×1): not an answer: Dairy producers, not a computer hardware company.
+- Chelsio Communications (×1): not an answer: Network adapter maker that still operates independently.
+- Chemical (×1): not an answer: Not a company name.
+- Cherry (×1): not an answer: Keyboard maker Cherry GmbH still operates.
+- Chicony Electronics (×1): not an answer: Keyboard and webcam maker that still operates.
+- Children's book publishers (×1): not an answer: Publishers, not a computer hardware company.
+- Chip PC Technologies (×1): not an answer: Status and identity cannot be verified, so it is not counted.
+- Chocolate (×1): not an answer: A food, not a company.
+- Chomp (×1): not an answer: App and software company, not hardware.
+- Cinemaware (×1): not an answer: Defunct video game developer, not a hardware maker.
+- Cisco (×1): not an answer: Networking hardware company that still operates.
+- Cisco Systems (×1): not an answer: Same company as Cisco, which still operates.
+- Citrix Online (×1): not an answer: Remote access software, not hardware.
+- Claria Corporation (×1): not an answer: Adware software company, not hardware.
+- ClearCube (×1): not an answer: Thin-client hardware maker whose current status I cannot confirm.
+- ClearSlide (×1): not an answer: Sales software company, not hardware.
+- Clevo (×1): not an answer: Laptop maker that still operates.
+- Clickability (×1): not an answer: Web content software company, not hardware.
+- Clinkle (×1): not an answer: Fintech app company, not hardware.
+- Clixtr (×1): not an answer: Unrecognised name, so it cannot be counted.
+- Clover Network (×1): **to the Inbox** as Clover Network (heisenbug): Clover made point-of-sale terminal hardware and was acquired by First Data (now Fiserv) in 2012, so it no longer operates independently.
+- Coffee (×1): not an answer: Joke answer, not a company.
+- Coffeehouses (×1): not an answer: Not a computer hardware company.
+- Cofio Software (×1): not an answer: A software company, not a hardware maker.
+- Cogito Systems (×1): not an answer: Not a recognised hardware maker I can cite.
+- Colorful (×1): not an answer: Colorful is a GPU maker that still operates.
+- Comp-Sultants (×1): not an answer: Not a recognised hardware maker I can cite.
+- Compagnie Internationale d'Informatique (×1): **to the Inbox** as Compagnie Internationale pour l'Informatique (race): French computer maker CII, merged into Honeywell Bull in 1975 and no longer independent.
+- Compagnie Internationale pour l'Informatique (×1): already added to the Inbox earlier in this run: French computer maker CII, merged into Honeywell Bull in 1975 and no longer independent.
+- Compagnie internationale pour l'informatique (×1): already added to the Inbox earlier in this run: French computer maker CII, merged into Honeywell Bull in 1975 and no longer independent.
+- Compal Electronics (×1): not an answer: Compal still operates as an independent maker.
+- Companies by industry (×1): not an answer: A category heading, not a company.
+- Companies by industry Apparel Fitness wear (×1): not an answer: A category heading, not a company.
+- Comport (×1): not an answer: Not a recognised hardware maker I can cite.
+- CompuPro (×1): **to the Inbox** as CompuPro (race): S-100 bus microcomputer maker from the 1970s–80s that closed and is no longer operating.
+- CompuSource (×1): not an answer: Not a recognised hardware maker I can cite.
+- Computer & Communications Technology (×1): not an answer: Not a recognised hardware maker I can cite.
+- Computer Devices (×1): not an answer: Not a recognised hardware maker I can cite with confidence.
+- Computer Memories (×1): not an answer: Not a recognised hardware maker I can cite with confidence.
+- Computer Memory Devices (×1): not an answer: Not a recognised hardware maker I can cite with confidence.
+- Computer Research Corporation (×1): not an answer: Not a recognised hardware maker I can cite with confidence.
+- Computer Sciences Corporation (×1): not an answer: An IT services and software firm, not a hardware maker.
+- Computer Transceiver Systems (×1): not an answer: Not a recognised hardware maker I can cite.
+- Computer hardware (×1): not an answer: A generic category, not a company.
+- Computer systems (×1): not an answer: A generic category, not a company.
+- Computer systems company § Inactive (×1): not an answer: Wikipedia-style heading fragment, not a company name.
+- Computer systems laptops (×1): not an answer: Product category, not a company.
+- ComputerLand (×1): not an answer: A computer retail franchise, not a hardware maker.
+- ComputerWare (×1): not an answer: No known computer hardware company by this name.
+- Computing for All (×1): not an answer: Not a known hardware company.
+- Conexant (×1): not an answer: Semiconductor company that still operates as a private firm.
+- Connectix (×1): **to the Inbox** as Connectix (race): Made QuickCam webcam hardware before its line passed to Logitech and the company was dissolved.
+- Conrad (×1): not an answer: Conrad Electronic is still in operation.
+- Consumer electronics (×1): not an answer: Product category, not a company.
+- Continuous Computing (×1): not an answer: Unable to confirm its status as a defunct hardware maker.
+- Convair (×1): not an answer: Aircraft maker, not computer hardware.
+- Convenience (×1): not an answer: Not a company name.
+- Cooler Master (×1): not an answer: Still operating.
+- Cooliris (×1): not an answer: Software company, not hardware.
+- Coolpad (×1): not an answer: Phone maker still operating under the Coolpad name.
+- Cooperatives (×1): not an answer: Business structure, not a company.
+- Coradiant (×1): not an answer: Software company, not hardware.
+- Cornice (×1): not an answer: Architectural term, not a computer company.
+- Corona Data Systems (×1): not an answer: Unable to confirm as a known hardware maker.
+- Corona Labs Inc (×1): not an answer: Software developer (Corona SDK), not hardware.
+- Corsair (×1): not an answer: Still operating.
+- Corsair "H-Series (×1): not an answer: Product line name, not a company.
+- Corsair Gaming (×1): not an answer: Still operating.
+- Cosmi Corporation (×1): not an answer: Software publisher, not hardware.
+- Covad (×1): not an answer: Telecom DSL service provider, not a hardware maker.
+- Coverity (×1): not an answer: Coverity is a static-analysis software company, not a hardware maker, and was acquired by Synopsys rather than defunct.
+- Creative Technology (×1): not an answer: Creative Technology still operates as an independent Singapore company that makes Sound Blaster audio hardware.
+- Crescendo Networks (×1): not an answer: Unsure of its exact fate, so it is not confirmed as a defunct hardware maker.
+- Crocus Technology (×1): not an answer: Crocus Technology is an MRAM chip developer that still operates.
+- CrowdOptic (×1): not an answer: CrowdOptic is a software and analytics company, not a known defunct hardware maker.
+- Crucial (×1): not an answer: Crucial is a memory brand of Micron, not an independent company that no longer exists, and its status is ambiguous.
+- Crucial Technology (×1): **to the Inbox** as Crucial Technology (npe): Crucial Technology was a memory and storage maker that was absorbed into Micron Technology.
+- Cruise lines (×1): not an answer: Cruise lines are travel companies, not computer hardware makers.
+- Cumulus Computer Corporation (×1): not an answer: No reliable record of this as a named computer hardware maker.
+- Cumulus Corporation (×1): not an answer: No reliable record of this as a named computer hardware maker.
+- Current (×1): not an answer: The word alone does not name a specific computer hardware company.
+- CyberPowerPC (×1): not an answer: CyberPowerPC is a PC builder that still operates.
+- Cycling (×1): not an answer: Cycling is a sport, not a computer hardware company.
+- Cymbals (×1): not an answer: Cymbals are musical instruments, not a computer hardware company.
+- D-Link (×1): not an answer: D-Link is a networking hardware maker that still operates.
+- DFI (×1): not an answer: DFI is a Taiwanese motherboard maker that still operates.
+- DISCover (×1): not an answer: No reliable record of this as a named computer hardware maker.
+- DMA Systems (×1): not an answer: No reliable record of this as a named computer hardware maker.
+- DRAM (×1): not an answer: DRAM is a memory technology, not a company.
+- Daewoo (×1): **to the Inbox** as Daewoo (leak): Daewoo Electronics made computers and monitors before its collapse and dissolution in 2000.
+- Daintree Networks (×1): not an answer: Unsure of its fate, so it is not confirmed as a defunct hardware maker.
+- Danger (×1): **to the Inbox** as Danger (race): Danger Inc. made the Sidekick mobile devices and was absorbed by Microsoft in 2008.
+- Das Keyboard (×1): not an answer: Das Keyboard still operates as a keyboard maker.
+- Data 100 (×1): not an answer: Unsure of this company's fate, so it is not confirmed as defunct.
+- Data Disc (×1): not an answer: Unsure of this company's identity and fate, so it is not confirmed as defunct.
+- Data Recording Instrument (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Data-Tech Memories (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Datacopy (×1): **to the Inbox** as Datacopy (race): Datacopy made document scanner hardware for computers and was no longer independent after its business was absorbed.
+- Dataindustrier AB (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Datamost (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Dataram (×1): not an answer: Dataram still operates as a company under the Dataram name, so it does not meet the no-longer-exists requirement.
+- Datavue (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Datera (×1): not an answer: Datera is a storage software company, not a hardware maker.
+- Dauphin Technology (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Dayna Communications (×1): **to the Inbox** as Dayna Communications (race): Dayna made Ethernet and SCSI hardware and was later absorbed into another company.
+- Decillionix (×1): not an answer: No known real computer hardware company by this name.
+- DeepMap (×1): not an answer: DeepMap was an autonomous driving mapping software company, not hardware.
+- DeepScale (×1): not an answer: DeepScale was an AI perception software company, not hardware.
+- Deepcool (×1): not an answer: Deepcool still operates as a computer cooling hardware maker.
+- Deepcool "v series (×1): not an answer: This is a product line, not a company.
+- Defunct (×1): not an answer: This is a word, not a company.
+- Defunct video game companies based in California (×1): not an answer: This is a category, not a single company, and is not hardware.
+- Dell (×1): not an answer: Dell still operates as a computer hardware company.
+- Deloitte Consulting (×1): not an answer: Deloitte is a consulting firm, not a hardware maker.
+- Delta Computer (×1): not an answer: Could not confirm this as a named computer hardware company, so it is treated as unsure.
+- Delta Electronics (×1): not an answer: Delta Electronics still operates as an electronics and hardware maker.
+- Deltagold (×1): not an answer: No known computer hardware company by this name.
+- Democrasoft (×1): not an answer: No known computer hardware company by this name.
+- Department (×1): not an answer: This is a generic word, not a company.
+- DeskStation Technology (×1): **to the Inbox** as DeskStation Technology (heisenbug): DeskStation made PC-compatible computers in the late 1980s and no longer operates.
+- Diablo Systems (×1): **to the Inbox** as Diablo Systems (leak): Diablo Systems was a Xerox-owned maker of daisy-wheel printers and computer peripherals, later discontinued.
+- Digico (×1): not an answer: DiGiCo is a UK maker of digital audio mixing consoles and still operates independently.
+- Digital Fuel (×1): not an answer: No known computer hardware company by this name.
+- Digital Insight (×1): not an answer: Digital Insight was an online banking software company, not a hardware maker.
+- Digital Pictures (×1): not an answer: Digital Pictures was a video game developer, not a hardware maker.
+- Digital Research (×1): not an answer: Digital Research was a software company (CP/M, DR DOS), not a hardware maker.
+- Digital Storm (×1): not an answer: Digital Storm is a PC builder that still operates.
+- DigitalThink (×1): not an answer: DigitalThink was an e-learning software company, not a hardware maker.
+- Disc Tech One (×1): not an answer: No known computer hardware company by this name.
+- Disc golf (×1): not an answer: Disc golf is a sport, not a company.
+- Disctron (×1): **to the Inbox** as Disctron (race): Disctron was a 1980s maker of floppy disk drives that is no longer in business.
+- DisplayLink (×1): not an answer: DisplayLink makes display adapter chips and remains an operating company.
+- Drop (×1): not an answer: Drop (formerly Massdrop) is a keyboard and accessories company that still operates.
+- Dump trucks (×1): not an answer: Dump trucks are vehicles, not a company.
+- Durango Systems (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Durango Systems Corporation (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Dynabook Inc (×1): not an answer: Dynabook (formerly Toshiba Client Solutions) is a renamed laptop maker that still operates.
+- Dynalogic (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Dynasty Computer (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Dynatech (×1): not an answer: Dynatech was mainly an electronics test equipment maker, not clearly a computer hardware maker.
+- Dynex (×1): not an answer: Dynex is a Best Buy house brand of electronics, not a defunct hardware maker.
+- EASIC (×1): not an answer: Unsure whether this was a computer hardware maker.
+- ECD Corporation (×1): not an answer: Unsure whether this was a computer hardware maker.
+- ECS (×1): not an answer: ECS (Elitegroup Computer Systems) is a motherboard maker that still operates.
+- EKWB (×1): not an answer: EK Water Blocks is a PC cooling company that still operates.
+- ELSA Technology (×1): **to the Inbox** as ELSA (race): German graphics card maker ELSA went insolvent in the early 2000s and no longer operates independently.
+- EMS Technologies (×1): not an answer: Satellite communications and defence electronics firm, not a computer hardware maker.
+- EMachines (×1): **to the Inbox** as eMachines (npe): Budget PC maker absorbed by Gateway in 2004 and later folded into Acer.
+- EPoX (×1): **to the Inbox** as EPoX (heisenbug): Taiwanese motherboard maker that ceased operations in the 2010s.
+- EPods (×1): not an answer: Not a recognised computer hardware company.
+- ESS Technology (×1): not an answer: Audio chip maker that still operates as a company.
+- EVGA Corporation (×1): not an answer: Still operating, though it stopped making graphics cards in 2022.
+- EVoice (×1): not an answer: Voice software, not hardware.
+- Ebm-papst (×1): not an answer: Fan and motor maker that still operates independently.
+- Echelon Corporation (×1): not an answer: Industrial networking firm, not clearly computer hardware, and its status is uncertain.
+- Edifier (×1): not an answer: Speaker maker that still operates.
+- Edu-Ware (×1): not an answer: Educational software publisher, not hardware.
+- EduQuest (×1): not an answer: Educational software, not hardware.
+- Eizo (×1): not an answer: Monitor maker that still operates.
+- Electrada (×1): not an answer: Not a recognised computer hardware company.
+- Electric Cloud (×1): not an answer: Software company, not hardware.
+- Electric vehicle batteries (×1): not an answer: A product category, not a company.
+- ElectroData Corporation (×1): **to the Inbox** as ElectroData (heisenbug): Early computer maker (Datatron machines) absorbed into Burroughs in 1956.
+- Electronic Arrays (×1): not an answer: Status and history not reliably known, so not confirmed.
+- Electronic Memories & Magnetics (×1): **to the Inbox** as Electronic Memories & Magnetics (heisenbug): Computer memory maker that was acquired and ceased independent operation.
+- Electronic design automation (×1): not an answer: A field of software tools, not a company.
+- Elitegroup Computer Systems (×1): not an answer: ECS motherboard maker that still operates.
+- Elpida Memory (×1): **to the Inbox** as Elpida Memory (leak): DRAM maker that went bankrupt in 2012 and was acquired by Micron.
+- Emerson Electric (×1): not an answer: Still operating and not primarily a computer hardware company.
+- Energy (×1): not an answer: Not a company or computer hardware maker.
+- Engagio (×1): not an answer: Marketing software company, not a hardware maker.
+- English Electric LEO Company (×1): **to the Inbox** as English Electric LEO Marconi (leak): British computer maker LEO, later merged into ICL and absorbed by Fujitsu.
+- Engrade (×1): not an answer: Education software company, not a hardware maker.
+- Envivio (×1): not an answer: Video processing software company, not clearly a hardware maker.
+- Epiphany (×1): not an answer: Web browser software, not a hardware company.
+- Epson (×1): not an answer: Still operates independently as a hardware maker.
+- Espert (×1): not an answer: Unable to confirm a named computer hardware company by this name.
+- Essential Products (×1): not an answer: Unable to confirm its status as a computer hardware company.
+- Eurocom Corporation (×1): not an answer: Unable to confirm it ceased operating as an independent hardware maker.
+- Evans & Sutherland (×1): not an answer: Graphics hardware company that still operates.
+- Everysight (×1): not an answer: Unable to confirm it ceased independent operation as a hardware maker.
+- Evesham Technology (×1): **to the Inbox** as Evesham Technology (race): UK PC maker that collapsed into administration in the late 2000s.
+- ExcelStor Technology (×1): **to the Inbox** as ExcelStor Technology (heisenbug): Hard drive maker that went out of business in the early 2000s.
+- ExoPC (×1): not an answer: Unable to confirm it ceased operating as an independent hardware company.
+- Exodus Communications (×1): not an answer: Internet hosting company, not a hardware maker.
+- Exxon Enterprises (×1): **to the Inbox** as Exxon Enterprises (race): Exxon's 1980s computing arm, which owned Zilog and Vydec, later dissolved.
+- Exxon Office Systems (×1): **to the Inbox** as Exxon Office Systems (heisenbug): Exxon's office word-processing hardware unit, which no longer operates independently.
+- EyeTV (×1): not an answer: Product name for a TV tuner, not a company.
+- FSP Group (×1): not an answer: Power supply maker that still operates.
+- Fabless manufacturing (×1): not an answer: A business model, not a company.
+- FaceVsion (×1): not an answer: Unable to identify a named computer hardware company by this name.
+- Falcon Northwest (×1): not an answer: Custom PC builder that still operates.
+- Fast food (×1): not an answer: A food category, not a company.
+- Fellowes (×1): not an answer: Office supplies company that still operates.
+- Ferry (×1): not an answer: Not a computer hardware company.
+- Film production (×1): not an answer: Not a computer hardware company.
+- Finance (×1): not an answer: Not a computer hardware company.
+- First Class Peripherals (×1): not an answer: Unsure whether this is a real hardware maker.
+- First Class Systems (×1): not an answer: Unsure whether this is a real hardware maker.
+- First International Computer (×1): not an answer: The Taiwanese motherboard maker still operates, so it does not qualify.
+- Fiserv (×1): not an answer: A financial technology firm, not a hardware maker, and still operating.
+- Fitness wear (×1): not an answer: Not a company.
+- Flash memory controllers (×1): not an answer: A product category, not a company.
+- Flextronics (×1): not an answer: Renamed Flex and still operating, so it was not dissolved or absorbed.
+- Focusrite (×1): not an answer: Audio interface maker that still operates.
+- Food (×1): not an answer: Not a company.
+- Food and beverages (×1): not an answer: Not a company.
+- Ford Motor Company (×1): not an answer: Automaker, not a computer hardware company.
+- Formosa Plastics Group (×1): not an answer: Petrochemical conglomerate, not a computer hardware company.
+- Fostex (×1): not an answer: Audio equipment brand, not computer hardware, and still operating under Foster.
+- Founder Technology (×1): not an answer: Chinese PCB maker that still operates.
+- Foxconn (×1): not an answer: Still operating as a major electronics manufacturer.
+- Fractal Design (×1): not an answer: PC case maker that still operates.
+- Framework Computer (×1): not an answer: Laptop maker that still operates.
+- Franklin Computer Corporation (×1): **to the Inbox** as Franklin Computer Corporation (leak): Maker of the Franklin Ace PCs, which ceased operating in the late 1980s.
+- Franklin Electronic Publishers (×1): not an answer: Still operating, and it makes electronic reference devices rather than computers.
+- Freecom (×1): not an answer: Unsure of its current status.
+- Friden (×1): **to the Inbox** as Friden (heisenbug): Calculator and office computing maker absorbed by Singer in 1963.
+- Fujhin Electronic Computer Co (×1): not an answer: Not a recognised company name.
+- Fuji Electric (×1): not an answer: Still operating as a major electrical equipment maker.
+- Fujitsu (×1): not an answer: Fujitsu still operates as an independent company.
+- Fujitsu Technology Solutions (×1): not an answer: Unsure whether it is defunct; it reads as a renamed Fujitsu subsidiary rather than a clearly ended company.
+- Fujitsu [ 1 ] (×1): not an answer: Fujitsu still operates as an independent company; the bracketed footnote is not part of the name.
+- Fujitsu–Siemens (×1): the model's name 'Fujitsu Siemens Computers' is already in the bank: The joint venture was absorbed fully into Fujitsu in 2009 and no longer operates independently.
+- G-Technology (×1): **to the Inbox** as G-Technology (race): The storage maker was acquired by Hitachi's HGST, which later merged into Western Digital, so it no longer operates independently.
+- G.Skill (×1): not an answer: G.Skill still operates as an independent memory maker.
+- GELID Solutions (×1): not an answer: GELID Solutions still operates as a cooling-hardware maker.
+- GO Corporation (×1): **to the Inbox** as GO Corporation (race): The pen-computing company was acquired by AT&T in 1994 and no longer operates independently.
+- GS Magicstor (×1): not an answer: Unsure this is a real computer hardware company.
+- Gainward (×1): not an answer: Gainward still operates as a graphics card brand under Palit.
+- Galaxy Microsystems (×1): not an answer: Unsure this is a real computer hardware company.
+- Games (×1): not an answer: Not the name of a computer hardware company.
+- Gateway (×1): **to the Inbox** as Gateway (npe): Gateway, Inc. was acquired by Acer in 2007 and no longer operates as an independent company.
+- GeIL (×1): not an answer: GeIL (Golden Empire) still operates as a memory maker.
+- General Computer Corporation (×1): not an answer: Unsure this is a real computer hardware company.
+- General Dynamics (×1): not an answer: General Dynamics still operates and is a defense contractor, not a computer hardware maker.
+- General Electric (×1): not an answer: General Electric still operates; its computer division was sold to Honeywell in 1970.
+- Gericom (×1): **to the Inbox** as Gericom (race): The German laptop maker went insolvent and no longer operates independently.
+- Getronics (×1): not an answer: Unsure whether this counts as a hardware maker that is now defunct.
+- Gigabyte Technology (×1): not an answer: Gigabyte Technology still operates as an independent hardware maker.
+- Gimix (×1): not an answer: Unsure this is a real computer hardware company.
+- Gnat Computers (×1): not an answer: Unsure this is a real computer hardware company.
+- Golf (×1): not an answer: Not the name of a computer hardware company.
+- Google (×1): not an answer: Google still operates independently and is not a hardware company of this kind.
+- Gould Electronics (×1): **to the Inbox** as Gould Electronics (heisenbug): Gould's computer systems business was sold to Encore Computer in 1989, and the Gould computer maker no longer operates independently.
+- Gradiente (×1): not an answer: Brazilian electronics brand that is unclear as a computer maker and its status as an independent company is uncertain.
+- Grado Labs (×1): not an answer: Still-operating headphone and cartridge maker, not a defunct computer hardware company.
+- Graphics chips and cards (×1): not an answer: A product category, not a company.
+- Gremlin Industries (×1): not an answer: A video game company, not a computer hardware maker.
+- Grid Defence Systems (×1): not an answer: A defence firm rather than a computer hardware maker; the defunct hardware company was GRiD Systems.
+- Groupe Bull (×1): **to the Inbox** as Bull (leak): French computer maker Groupe Bull was absorbed into Atos in 2014 and no longer operates independently.
+- Grundig (×1): not an answer: Consumer electronics brand that still operates under Beko, and it was not mainly a computer maker.
+- Grupo Positivo (×1): not an answer: Brazilian education and computer company that still operates.
+- Gumstix (×1): not an answer: Single-board computer maker that still operates.
+- HCLTech (×1): not an answer: IT services company that still operates.
+- HIS (×1): not an answer: Graphics card maker Hightech Information Systems that still operates.
+- HP Inc (×1): not an answer: The PC and printer company spun off from Hewlett-Packard, and it still operates.
+- HT Omega (×1): not an answer: Unable to confirm it as a real, named computer hardware company.
+- HTC (×1): not an answer: Taiwanese phone and VR maker that still operates.
+- Hama Photo (×1): not an answer: Accessories brand Hama, which still operates and is not a defunct computer maker.
+- HannStar (×1): not an answer: Taiwanese LCD panel maker that still operates.
+- Happy Hacking Keyboard (×1): not an answer: A keyboard product line, not a company.
+- Hard disk drive (×1): not an answer: A device type, not a company.
+- Hard disk drives (×1): not an answer: A device type, not a company.
+- Harman Kardon (×1): not an answer: Audio brand owned by Samsung that still operates and is not a computer hardware maker.
+- Harris Corporation (×1): not an answer: Mainly a defence and communications firm that merged into L3Harris; its computer division is the defunct hardware part, so this is uncertain.
+- Hasbro (×1): not an answer: Toy company that still operates.
+- Hasee (×1): not an answer: Chinese laptop maker that still operates.
+- Health club (×1): not an answer: Not a computer hardware company.
+- Healthcare (×1): not an answer: Not a computer hardware company.
+- Heathkit computers (×1): the model's name 'Heath Company' is already in the bank: Heath Company, which made the Heathkit H8 and H89 computers, dissolved in the 1990s after its parent Schlumberger ended the business.
+- Hedge funds (×1): not an answer: Investment funds, not a computer hardware company.
+- Hewlett Packard Enterprise (×1): not an answer: Still operates as an independent company.
+- Hewlett-Packard (×1): not an answer: The company still operates as HP Inc. and HPE.
+- HiFiMan (×1): not an answer: Audio equipment maker that still operates.
+- HiFive Unleashed (×1): not an answer: A development board, not a company.
+- HiSilicon (×1): not an answer: Still operates as a Huawei semiconductor subsidiary and was never an independent company.
+- Hisense (×1): not an answer: Still operates as an electronics maker.
+- History of hard disk drives (×1): not an answer: An article title, not a company.
+- History of hard disk drives IBM magnetic disk drives (×1): not an answer: An article section, not a company.
+- History of hard disk drives § Manufacturing history (×1): not an answer: An article section, not a company.
+- Hitachi (×1): not an answer: Still operates.
+- Hitachi-LG Data Storage (×1): not an answer: Unsure of its current corporate status, so marked false.
+- Hokushin Electric Works (×1): not an answer: Unsure whether it made computer hardware, so marked false.
+- Home video (×1): not an answer: A media format, not a company.
+- Honeywell (×1): not an answer: The company still operates.
+- Honeywell computers (×1): **to the Inbox** as Honeywell Information Systems (leak): Honeywell's computer business was sold to Groupe Bull in the 1980s and no longer operates independently.
+- Horns (×1): not an answer: Not a computer hardware company.
+- Hotels (×1): not an answer: Not a computer hardware company.
+- Huawei (×1): not an answer: Still operates.
+- Hyosung (×1): not an answer: Still operates.
+- HyperX (×1): not an answer: Gaming peripheral brand that still operates under HP.
+- Hypermarkets (×1): not an answer: Retail stores, not a computer hardware company.
+- Hyundai (×1): not an answer: Still operates.
+- Hyundai Group (×1): not an answer: Still operates.
+- Hyundai Technology (×1): not an answer: Unsure whether this names a distinct hardware company; Hyundai's electronics arm became Hynix, but I can't confirm this name.
+- IBM (×1): not an answer: IBM still operates independently.
+- IBM AdStar (×1): **to the Inbox** as IBM AdStar (race): IBM's AdStar disk-storage unit was folded into IBM and no longer operates separately.
+- IBM Personal Computer Company (×1): **to the Inbox** as IBM Personal Computer Company (npe): IBM sold this PC business to Lenovo in 2005, so it no longer exists.
+- IBM Personal Systems Group (×1): **to the Inbox** as IBM Personal Systems Group (race): IBM's PS/2-era PC division was reorganized and no longer exists as a separate unit.
+- IBM magnetic disk drives (×1): not an answer: This is a product line, not a company.
+- IBall (×1): not an answer: IBall is a still-active computer accessories brand.
+- IGB Eletrônica (×1): not an answer: Unsure whether this is a real, defunct hardware maker.
+- IGEL Technology (×1): not an answer: IGEL still operates as a thin-client maker.
+- IHome (×1): not an answer: IHome is still an active audio and electronics brand.
+- IMS Associates (×1): not an answer: Unsure whether this is a real hardware company.
+- IP core (×1): not an answer: An IP core is a chip design block, not a company.
+- Ice cream parlors (×1): not an answer: A joke answer, not a hardware company.
+- Iiyama (×1): not an answer: Iiyama still operates as a monitor maker.
+- Imation (×1): **to the Inbox** as Imation (race): Former 3M storage spin-off that sold its business and became GlassBridge, so Imation no longer operates.
+- Imprimis (×1): **to the Inbox** as Imprimis (heisenbug): Disk-drive maker Imprimis was absorbed by Seagate in 1989.
+- In Win Development (×1): not an answer: In Win still makes PC cases.
+- Inacom (×1): **to the Inbox** as Inacom (race): Computer products reseller Inacom went bankrupt in 2000.
+- Infineon (×1): not an answer: Infineon Technologies still operates independently.
+- Infineon Technologies (×1): not an answer: Infineon Technologies still operates independently.
+- Information Storage Systems (×1): not an answer: Unsure whether this is a real, defunct hardware maker.
+- Ingenic Semiconductor (×1): not an answer: Ingenic still operates as a chip designer.
+- Innovation Computer (×1): not an answer: Unsure whether this is a real hardware company.
+- Inotera (×1): **to the Inbox** as Inotera (heisenbug): Taiwanese DRAM maker Inotera was merged into Micron and no longer operates independently.
+- Intel (×1): not an answer: Intel still operates independently.
+- Intel 1103 (×1): not an answer: Intel 1103 is a DRAM chip model, not a company.
+- Intel [ 3 ] (×1): not an answer: Not a recognisable company name.
+- Intelligence Technology Corporation (×1): not an answer: Unable to confirm it as a real computer hardware maker.
+- Intelligent Systems (×1): not an answer: Intelligent Systems Corp still operates as an independent company.
+- Intergraph (×1): **to the Inbox** as Intergraph (npe): Workstation maker whose hardware business was sold to Intel and whose remainder was acquired by Hexagon.
+- International Memories (×1): **to the Inbox** as International Memories (heisenbug): Memory chip maker that was later absorbed and no longer operates independently.
+- Intex (×1): not an answer: Intex Technologies is an Indian electronics company that still operates.
+- Inventec (×1): not an answer: Inventec is a Taiwanese hardware manufacturer that still operates.
+- Inventors of the HDD (×1): not an answer: A joke, not a company name.
+- Iomec (×1): not an answer: Unable to confirm it as a real computer hardware maker.
+- IronKey (×1): **to the Inbox** as IronKey (race): Secure USB drive maker that was acquired and no longer operates independently.
+- Iskra Delta (×1): **to the Inbox** as Iskra Delta (heisenbug): Slovenian computer maker that was absorbed and no longer operates independently.
+- Itautec (×1): not an answer: Itautec still operates as a Brazilian company.
+- Itaúsa (×1): not an answer: Itaúsa is a holding company, not a hardware maker, and still operates.
+- Itel Corporation (×1): not an answer: Unsure whether it counts as a computer hardware maker.
+- Ithaca InterSystems (×1): not an answer: Unable to confirm it as a real computer hardware maker.
+- JBL (×1): not an answer: JBL is an audio brand that still operates within Harman.
+- JCG (×1): not an answer: Unable to identify a known computer hardware company by this name.
+- JLab Audio (×1): not an answer: JLab Audio is an audio accessory brand that still operates.
+- JT Storage (×1): not an answer: Unable to confirm it as a real computer hardware maker.
+- JVC (×1): not an answer: JVC is an electronics company that still operates.
+- JVCKenwood (×1): not an answer: JVCKenwood is an electronics company that still operates.
+- Jeotex (×1): not an answer: Unable to identify a known computer hardware company by this name.
+- Jetta International (×1): not an answer: Unable to identify a known computer hardware company by this name.
+- Jingjia Micro (×1): not an answer: Jingjia Micro is a Chinese GPU maker that still operates.
+- Jonos (×1): not an answer: Not a computer hardware maker I can confirm, so treated as unsure.
+- Josephine County Technology (×1): not an answer: No known computer hardware maker by this name.
+- Jostens (×1): not an answer: Known for class rings and yearbooks, not computer hardware.
+- Joystick (×1): not an answer: A generic input device, not a company.
+- KWorld (×1): not an answer: Taiwanese TV tuner and video card brand that I believe still operates.
+- Kalok (×1): not an answer: Possibly a defunct Taiwanese motherboard maker, but not confident enough to accept.
+- Kenbak Corporation (×1): **to the Inbox** as Kenbak Corporation (leak): US maker of the Kenbak-1, an early personal computer, which dissolved in the early 1970s.
+- Kennedy (×1): not an answer: Too ambiguous to identify a specific hardware company.
+- Kennedy Company (×1): not an answer: Possibly a defunct tape drive maker, but not confident enough to accept.
+- Key Tronic (×1): not an answer: Keyboard maker that still operates.
+- Kingston Technology (×1): not an answer: Memory maker that still operates.
+- Kioxia (×1): not an answer: Flash memory maker that still operates.
+- Klipsch (×1): not an answer: Audio equipment maker that still operates.
+- Kodak (×1): not an answer: Still operates and is not a computer hardware maker.
+- Kohjinsha (×1): not an answer: Japanese laptop maker that still operates.
+- Konami (×1): not an answer: Video game company that still operates, not a hardware maker.
+- Kontron (×1): not an answer: Embedded computer maker that still operates.
+- Korea Data Systems (×1): not an answer: Possibly a defunct Korean PC maker, but not confident enough to accept.
+- Korg (×1): not an answer: Music synthesizer maker that still operates.
+- Koss Corporation (×1): not an answer: Headphone maker that still operates.
+- Kyocera (×1): not an answer: Still operates as a major electronics company.
+- LG (×1): not an answer: Still operates.
+- LG Corporation (×1): not an answer: Still operates as a conglomerate.
+- LG Electronics (×1): not an answer: Still operates.
+- LGBT (×1): not an answer: An acronym for a community, not a company.
+- LSI Corporation (×1): **to the Inbox** as LSI Corporation (leak): Storage and chip maker acquired by Broadcom in 2014 and no longer operates independently.
+- LaCie (×1): not an answer: Still sold as a Seagate-owned brand, so it is not clearly defunct or absorbed.
+- LaPine Technologies (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Labtec (×1): **to the Inbox** as Labtec (race): Peripherals maker that was merged into and absorbed by Logitech in the early 2000s.
+- Lanix (×1): not an answer: Mexican PC maker that still operates independently.
+- Lanner Electronics (×1): not an answer: Taiwanese embedded computing company that still operates.
+- Lanner Inc (×1): not an answer: Same company as Lanner Electronics, which still operates.
+- Lap Power (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Law firms (×1): not an answer: A joke answer, not a hardware maker.
+- Leading Technology (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Leadtek (×1): not an answer: Taiwanese graphics card maker that still operates.
+- Lenovo (×1): not an answer: Major hardware maker that still operates independently.
+- Lexar (×1): **to the Inbox** as Lexar (race): Memory maker whose parent Lexar Media was acquired by Micron in 2006, with the brand later sold to Longsys.
+- Lexicon (×1): not an answer: Audio equipment brand, not a computer hardware maker, and it still operates under Harman.
+- Lexmark (×1): not an answer: Printer maker that was sold to Ninestar in 2016 but still operates.
+- Lian-Li (×1): not an answer: PC case maker that still operates.
+- Librex Computer Systems (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Life Tech Industries (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Lingerie (×1): not an answer: Not a computer hardware maker.
+- Linksys (×1): **to the Inbox** as Linksys (npe): Networking hardware brand absorbed by Cisco in 2003 and later sold to Foxconn, so it no longer operates independently.
+- Linus Technologies (×1): not an answer: Not a company I can confirm as a real computer hardware maker.
+- Lisp Machines (×1): **to the Inbox** as Lisp Machines (leak): Lisp Machines Inc. was a computer maker that went out of business in the late 1980s.
+- List of computer hardware manufacturers (×1): not an answer: A list, not a single company.
+- List of laptop brands and manufacturers (×1): not an answer: A list, not a single company.
+- List of manufacturers (×1): not an answer: A generic list, not a specific company.
+- List of solid-state drive manufacturers (×1): not an answer: A list page, not a named company.
+- List of touch-solution manufacturers (×1): not an answer: A list page, not a named company.
+- Lite-On (×1): not an answer: Lite-On Technology still operates independently.
+- Litton Industries (×1): **to the Inbox** as Litton Industries (race): Its computer and calculator businesses (including Monroe) were absorbed into Northrop Grumman in 2001.
+- Locomotive (×1): not an answer: Locomotive Software was a software firm, not a hardware maker.
+- Logic (×1): not an answer: Too vague to name a specific company.
+- Logical Machine Corporation (×1): not an answer: No known computer hardware company by this name.
+- Logitech (×1): not an answer: Logitech still operates independently.
+- Loongson (×1): not an answer: Loongson still operates as a Chinese chip designer.
+- Loral Space & Communications (×1): not an answer: A satellite operator, not a computer hardware maker.
+- Léanord (×1): not an answer: Unsure this is a real computer hardware company.
+- M-Audio (×1): not an answer: Audio gear brand still active under inMusic; not primarily computer hardware.
+- M/A-COM (×1): not an answer: Continues as MACOM Technology Solutions; RF and microwave components, not computer hardware.
+- MCST (×1): not an answer: Moscow Center of SPARC Technologies still operates.
+- MIPS Technologies (×1): **to the Inbox** as MIPS Technologies (leak): Processor-architecture firm acquired by Imagination Technologies in 2013 and no longer operates independently.
+- MOTU (×1): not an answer: Mark of the Unicorn still operates.
+- MSI (×1): not an answer: Micro-Star International still operates.
+- Mac OS X (×1): not an answer: An operating system, not a company.
+- Mad Catz (×1): not an answer: Unsure of its current corporate status and whether it counts as computer hardware.
+- Mad Computers (×1): not an answer: No known computer hardware company by this name.
+- Magic Leap (×1): not an answer: Magic Leap still operates.
+- Magnavox (×1): not an answer: Brand still active in TVs and not a primary computer hardware maker.
+- Magnetic Peripherals (×1): **to the Inbox** as Magnetic Peripherals (race): Control Data disk-drive subsidiary later absorbed into Hyundai's storage operations and no longer independent.
+- Maingear (×1): not an answer: Maingear still operates.
+- Management consulting (×1): not an answer: A business service, not a company.
+- Manufacturing (×1): not an answer: Not a company name.
+- Maplin (×1): not an answer: Maplin was an electronics retailer rather than a computer hardware maker.
+- Market share of personal computer vendors (×1): not an answer: A phrase about market data, not a company.
+- Marketing research (×1): not an answer: A business activity, not a company.
+- Marshall Laboratories (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Martin Research (×1): not an answer: Unsure whether this was a computer hardware maker.
+- MartinLogan (×1): not an answer: A speaker manufacturer that still operates.
+- Marvell (×1): not an answer: Marvell Technology still operates.
+- Matrox (×1): not an answer: Matrox still operates as a graphics and display hardware company.
+- Matsushita (×1): not an answer: Renamed Panasonic, which still operates, and was not primarily a computer hardware maker.
+- Maxdata (×1): **to the Inbox** as Maxdata (leak): German PC maker that failed in the early 2000s and whose business was taken over by other companies.
+- Maxell (×1): not an answer: Maxell still operates, mainly in batteries and storage media.
+- Maxsun (×1): not an answer: Maxsun still operates as a graphics card and motherboard maker.
+- McDonnell Douglas (×1): not an answer: An aerospace company merged into Boeing, not a computer hardware maker.
+- Media and entertainment (×1): not an answer: An industry category, not a company.
+- MediaTek (×1): not an answer: MediaTek still operates.
+- Medion (×1): **to the Inbox** as Medion (race): PC maker acquired by Lenovo in 2011 and now operates only as a Lenovo subsidiary brand.
+- Meebox (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Memorex (×1): **to the Inbox** as Memorex (leak): Memorex Telex, a computer peripheral maker, went bankrupt in 1996.
+- Mesh Computers (×1): not an answer: Unsure whether this company has ceased operating.
+- Meta Platforms (×1): not an answer: Meta Platforms still operates.
+- Meze Headphones (×1): not an answer: A headphone maker that still operates, and not a computer hardware maker.
+- MiTAC (×1): not an answer: MiTAC still operates.
+- Micro Center (×1): not an answer: Micro Center is a retailer that still operates.
+- Micro Craft (×1): not an answer: Unsure whether this was a computer hardware maker.
+- Micro-Star International (×1): not an answer: MSI is still an active hardware maker.
+- MicroOffice (×1): not an answer: Not a recognised computer hardware company.
+- Microcom (×1): **to the Inbox** as Microcom (race): Microcom was a modem and networking hardware maker later absorbed into Hayes.
+- Microcomputer Memories (×1): not an answer: Not a recognised computer hardware company.
+- Microlab (×1): not an answer: Not a recognised computer hardware company.
+- Micromation (×1): not an answer: Not a recognised computer hardware company.
+- Micron (×1): not an answer: Usually refers to Micron Technology, which still operates.
+- Micron Technology (×1): not an answer: Micron Technology is still an active company.
+- Micronics Computers (×1): **to the Inbox** as Micronics Computers (race): Micronics was a motherboard maker that ceased operating in the 2000s.
+- Microphone (×1): not an answer: A device, not a company.
+- Micros Systems (×1): **to the Inbox** as MICROS Systems (race): MICROS made point-of-sale hardware and was acquired by Oracle in 2014.
+- Microscience International (×1): not an answer: Not confidently recognised as a defunct hardware company.
+- Microsoft (×1): not an answer: Microsoft is still active and is not a hardware maker of this kind.
+- Microtek (×1): not an answer: Not confidently known to have ceased operating.
+- Midwest Scientific (×1): not an answer: Not a recognised computer hardware company.
+- Midwest Scientific Instruments (×1): not an answer: Not a recognised computer hardware company.
+- Minebea (×1): not an answer: Minebea is still an active company.
+- MiniStor Peripherals (×1): **to the Inbox** as MiniStor Peripherals (race): MiniStor was a disk drive maker that went bankrupt in the mid-1990s.
+- Mitsubishi (×1): not an answer: Mitsubishi still operates as a large conglomerate.
+- Mitsubishi Electric (×1): not an answer: Mitsubishi Electric is still active.
+- Mitsubishi Group (×1): not an answer: The Mitsubishi group still operates.
+- Mitsumi (×1): **to the Inbox** as Mitsumi (leak): Mitsumi was a floppy and optical drive maker absorbed into Minebea in 2008.
+- Mitsumi Electric (×1): **to the Inbox** as Mitsumi Electric (leak): Mitsumi Electric was a drive maker absorbed into Minebea in 2008.
+- Modern armament (×1): not an answer: A joke or non-company phrase, not a hardware maker.
+- Mohawk Data Sciences Corporation (×1): the model's name 'Mohawk Data Sciences' is already in the bank: Mohawk Data Sciences was a terminal maker later renamed Qantel and dissolved.
+- Monorail Inc (×1): not an answer: Unsure whether this 1980s PC maker is a confirmed defunct computer hardware company.
+- Monster Cable (×1): not an answer: Audio cable maker, not a computer hardware company, and still operating.
+- Moore Threads (×1): not an answer: Chinese GPU company that still operates.
+- Morgan Stanley (×1): not an answer: Financial services firm, not a computer hardware maker.
+- Mosel Vitelic Inc (×1): not an answer: Taiwanese memory chip company that still operates.
+- Motorcycles (×1): not an answer: Not a company name.
+- Motorola (×1): not an answer: Motorola brand and company continue operating through Motorola Solutions.
+- Motorola Mobility (×1): not an answer: Phone maker still operating as a Lenovo-owned brand, not clearly a computer hardware company.
+- Mountaineering (×1): not an answer: Not a company or computer hardware maker.
+- Mouse Computer (×1): not an answer: Japanese PC maker that still operates.
+- Mycron (×1): not an answer: Unsure of any real, confirmed computer hardware company by this name.
+- NAND flash devices (×1): not an answer: A type of component, not a company.
+- NCR Corporation (×1): not an answer: Still operates as an independent company, under the NCR name or its successor brands.
+- NComputing (×1): not an answer: Unsure whether this thin-client maker has ceased operations.
+- NEC (×1): not an answer: NEC still operates as an independent company.
+- NUC (×1): not an answer: Intel's product line, not a company, and it was sold to ASUS rather than being a defunct maker.
+- NZXT (×1): not an answer: PC hardware company that still operates.
+- NZXT "Kraken Series (×1): not an answer: A product line, not a company, and not a defunct one.
+- Name (×1): not an answer: Not a company name.
+- Nanya Technology (×1): not an answer: Taiwanese DRAM maker that still operates.
+- NeoMagic (×1): **to the Inbox** as NeoMagic (race): Former graphics chip maker that faded out and is no longer an active independent company.
+- Netac (×1): not an answer: Chinese storage maker that still operates.
+- Netgear (×1): not an answer: Networking hardware company that still operates.
+- Netlist (×1): not an answer: Memory module company that still operates.
+- Netopia (×1): **to the Inbox** as Netopia (race): DSL router and networking hardware maker acquired by Zhone Technologies in 2007.
+- New World Computing (×1): not an answer: It was a software game developer, not a computer hardware maker.
+- Newbury Data (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Newegg (×1): not an answer: It is an online retailer that still operates.
+- Nidec (×1): not an answer: It is a motor and component maker that still operates.
+- Nippon Electric Industry (×1): not an answer: It is an older name for NEC, which still operates.
+- Nippon Peripherals (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Nippon Steel Corporation (×1): not an answer: It is a steel company, not computer hardware, and it still operates.
+- Noctua (×1): not an answer: It is a cooling hardware maker that still operates.
+- Nokia (×1): not an answer: It still operates as a company, even though its phone business was sold.
+- Nomaï (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Non-Linear Systems (×1): **to the Inbox** as Non-Linear Systems (race): It was the original name of Kaypro, a computer maker that went bankrupt in 1990.
+- Northrop Grumman (×1): not an answer: It is a defense contractor that still operates.
+- Northwest Microcomputer Systems (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Noval (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Nvidia (×1): not an answer: It is a GPU maker that still operates.
+- Oil and gas (×1): not an answer: It is an industry, not a computer hardware company.
+- Oil exploration and production (×1): not an answer: It is an industry, not a computer hardware company.
+- Oilfield service (×1): not an answer: It is an industry, not a computer hardware company.
+- Okidata (×1): not an answer: Its parent, Oki, still operates, so it was not dissolved or absorbed.
+- Olidata (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Olivetti (×1): not an answer: Olivetti S.p.A. still operates.
+- Olivetti OPE (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- Omnidata (×1): not an answer: I cannot confirm it as a named computer hardware company.
+- One Laptop per Child (×1): not an answer: It is a nonprofit initiative that still operates, not a defunct hardware company.
+- Optiarc (×1): **to the Inbox** as Optiarc (race): It was an optical drive maker, a Sony and NEC joint venture later absorbed into Sony.
+- Oracle Corporation (×1): not an answer: Oracle is a software company that still operates today.
+- Orca Technology (×1): not an answer: Unsure whether this is a real computer hardware maker that no longer exists.
+- Origin PC (×1): not an answer: Origin PC is a custom PC builder that still operates.
+- Otari (×1): not an answer: Otari makes audio tape equipment, not computer hardware.
+- Outbound Systems (×1): not an answer: Unsure whether this is a real computer hardware maker.
+- PC Partner (×1): not an answer: PC Partner is a graphics card maker that still operates.
+- PC Power and Cooling (×1): not an answer: Unsure of its current status, so not counted.
+- PNY (×1): not an answer: PNY is a graphics and memory maker that still operates.
+- PNY Technologies (×1): not an answer: PNY Technologies is a graphics and memory maker that still operates.
+- Pacific Cyber/Metrix (×1): not an answer: Unsure whether this is a real computer hardware maker.
+- Packard Bell (×1): **to the Inbox** as Packard Bell (npe): US PC maker that went bankrupt and was absorbed into Acer in 2008.
+- Packard Bell Computer Corporation (×1): the model's name 'Packard Bell' is **in the Inbox only: still rejected in play**: US PC maker that went bankrupt and was absorbed into Acer in 2008.
+- Packard Bell Corporation (×1): the model's name 'Packard Bell' is **in the Inbox only: still rejected in play**: US PC maker that went bankrupt and was absorbed into Acer in 2008.
+- Palit Microsystems (×1): not an answer: Palit is a graphics card maker that still operates.
+- Palm (×1): **to the Inbox** as Palm (npe): Palm made PDAs and handhelds; Palm, Inc. was absorbed into HP and then its brand was split and sold off.
+- Panasonic (×1): not an answer: Panasonic still operates today.
+- Panda Project (×1): not an answer: Unsure whether this is a real computer hardware maker.
+- Pandigital (×1): not an answer: Pandigital still operates, making digital frames and readers.
+- Parametric Technology Corporation (×1): not an answer: PTC is a software company that still operates.
+- Parasitic Engineering (×1): not an answer: Unsure whether this is a real computer hardware maker.
+- Pegatron (×1): not an answer: Pegatron still operates as an electronics manufacturer.
+- Peripheral Technology (×1): not an answer: Unsure whether this is a real computer hardware maker.
+- Perkin-Elmer (×1): not an answer: Perkin-Elmer is a scientific instrument company, not computer hardware, and it still operates as PerkinElmer.
+- Phanteks (×1): not an answer: Phanteks still makes PC cases and cooling.
+- Pharmaceutical (×1): not an answer: This is a category of product, not a company.
+- Pharmacies (×1): not an answer: Not a computer hardware company.
+- Philco (×1): **to the Inbox** as Philco (leak): Radio and TV maker that built computers, absorbed by Ford in 1961 and later sold off.
+- Philips (×1): not an answer: Philips still operates independently.
+- Photovoltaics (×1): not an answer: A technology, not a company.
+- Pimax (×1): not an answer: VR headset maker that still operates.
+- Pine64 (×1): not an answer: Still operating as a single-board computer maker.
+- Pioneer (×1): not an answer: Pioneer Corporation still operates independently.
+- Pizza (×1): not an answer: Food, not a hardware company.
+- Planar Systems (×1): **to the Inbox** as Planar Systems (race): Display maker absorbed by Leyard in 2015 and no longer independent.
+- Plantronics (×1): **to the Inbox** as Plantronics (race): PC headset and peripheral maker merged into Poly, which HP acquired in 2022.
+- Plantronics Gamecom (×1): not an answer: A Plantronics headset product line, not a separate company.
+- Plextor (×1): **to the Inbox** as Plextor (race): Optical drive and SSD maker that exited the market and discontinued the brand around 2019.
+- Plustek (×1): not an answer: Scanner maker that still operates.
+- Point of View (×1): **to the Inbox** as Point of View (race): Graphics card maker that went out of business.
+- Poqet Computer Corporation (×1): **to the Inbox** as Poqet Computer (heisenbug): Palmtop computer maker that ceased operating in the early 1990s.
+- Pornography (×1): not an answer: Not a hardware company.
+- Positivo Tecnologia (×1): not an answer: Brazilian computer maker that still operates.
+- Potter Instrument (×1): not an answer: Unsure of its corporate history, so not confirmed.
+- PowerColor (×1): not an answer: Graphics card maker that still operates.
+- PowerVR (×1): not an answer: GPU brand still licensed by Imagination Technologies.
+- Powerchip Semiconductor (×1): not an answer: Taiwanese chipmaker that still operates.
+- Powercolor (×1): not an answer: Same company as PowerColor, which still operates.
+- PreSonus (×1): not an answer: Audio interface maker that still operates.
+- Prima International (×1): not an answer: Unsure of this company's existence or history.
+- Printers (×1): not an answer: A generic device category, not a company.
+- Private equity (×1): not an answer: Investment structure, not a computer hardware maker.
+- Pronto Computers (×1): not an answer: Not a company I can confidently identify.
+- Proxim (×1): **to the Inbox** as Proxim (leak): Proxim made wireless networking hardware and was bankrupted and wound down.
+- Public utilities (×1): not an answer: A category of service providers, not a hardware company.
+- Puget Systems (×1): not an answer: Still operates as a custom PC builder.
+- Q1 Corporation (×1): not an answer: Not a company I can confidently identify.
+- Qualcomm (×1): not an answer: Still operates independently as a chipmaker.
+- Quanta Computer (×1): not an answer: Still operates independently as a hardware manufacturer.
+- Quantum (×1): not an answer: Quantum Corporation still operates; the bare name is ambiguous.
+- Quantum Corporation (×1): not an answer: Still operates independently as a storage hardware company.
+- Quasar Data Products (×1): not an answer: Not a company I can confidently identify.
+- RGS Electronics (×1): not an answer: Not a company I can confidently identify.
+- RISC-V (×1): not an answer: An instruction set architecture, not a company, and still active.
+- ROLM (×1): **to the Inbox** as ROLM (race): ROLM made computers and telephone systems and was absorbed by IBM, then Siemens.
+- Radio Shack (×1): **to the Inbox** as RadioShack (npe): RadioShack sold TRS-80 computers and went bankrupt in 2015.
+- Radio-controlled model aircraft kits (×1): not an answer: A product category, not a company.
+- Railway (×1): not an answer: A transport system, not a computer hardware company.
+- Rambus (×1): not an answer: Still operates independently as a chip and IP company.
+- Ramtron International (×1): **to the Inbox** as Ramtron International (heisenbug): Ramtron made memory chips and was acquired by Cypress Semiconductor in 2012.
+- Raspberry Pi (×1): not an answer: Still operates independently as a computer maker.
+- Raspberry Pi Holdings (×1): not an answer: The parent of Raspberry Pi, still operating.
+- Raytheon Company (×1): not an answer: A defense contractor, not a computer hardware maker.
+- Raza Microelectronics (×1): not an answer: Not confident of its corporate fate.
+- Razer (×1): not an answer: Still operates independently as a gaming hardware maker.
+- Razer Inc (×1): not an answer: Still operates independently as a gaming hardware maker.
+- Reality Labs (×1): not an answer: Meta's hardware division is still operating, so it has not ceased to exist.
+- Realtek (×1): not an answer: Realtek is an active chipmaker.
+- Record labels (×1): not an answer: This is a category of business, not a named company.
+- Redpine Signals (×1): **to the Inbox** as Redpine Signals (race): This wireless chip maker was acquired by Silicon Labs in 2016 and no longer operates independently.
+- Renesas Technology (×1): **to the Inbox** as Renesas Technology (leak): It merged with NEC Electronics in 2010 to form Renesas Electronics, so the name no longer operates independently.
+- Reply Corporation (×1): not an answer: Reply is an active Italian IT consultancy and not a hardware maker.
+- Research Machines (×1): not an answer: RM plc still operates as RM, so it has not ceased to exist.
+- Restaurant chains (×1): not an answer: This is a category of business, not a named computer hardware company.
+- Retail (×1): not an answer: This is a generic sector, not a named company.
+- Revolving (×1): not an answer: This is an ordinary adjective, not a company.
+- Ricoh (×1): not an answer: Ricoh is an active company.
+- Ritek (×1): not an answer: Unsure whether Ritek has ceased to operate, so it is marked false.
+- Roccat (×1): **to the Inbox** as Roccat (race): This gaming peripherals brand was acquired by Turtle Beach in 2019 and no longer operates independently.
+- Rockchip (×1): not an answer: Rockchip is an active chipmaker.
+- Roland (×1): not an answer: Roland is an active company.
+- Rolling stock (×1): not an answer: This refers to railway vehicles, not a company.
+- Rosewill (×1): not an answer: Rosewill is still active as a computer components brand.
+- Rotating Memory Systems (×1): not an answer: Unable to confirm this as a real named company, so it is marked false.
+- Réalisation d'Études Électroniques (×1): not an answer: Unsure of its corporate history, so it is marked false.
+- SIMIV (×1): not an answer: Unsure of its corporate history, so it is marked false.
+- SK Group (×1): not an answer: SK Group is an active conglomerate.
+- SK Hynix (×1): not an answer: SK hynix is an active chipmaker.
+- SK hynix (×1): not an answer: SK hynix is an active chipmaker.
+- SMS Audio (×1): not an answer: It is an audio headphone brand rather than a computer hardware maker.
+- SPARKLE (×1): not an answer: Unsure whether Sparkle has ceased to operate, so it is marked false.
+- SRAM (×1): not an answer: A memory type, not a company (and SRAM also names an existing bicycle component maker).
+- STM Systems (×1): not an answer: Unable to identify a computer hardware maker by this name.
+- Saint-Gobain (×1): not an answer: Still operates; a materials company, not a computer hardware maker.
+- Saitek (×1): **to the Inbox** as Saitek (leak): Computer peripheral maker absorbed into Mad Catz in 2008, with no independent operation since.
+- Samsung (×1): not an answer: Still operates independently.
+- Samsung Electronics (×1): not an answer: Still operates independently.
+- Samsung Semiconductor (×1): not an answer: A division of Samsung Electronics, which still operates.
+- Sanders Associates (×1): not an answer: Defense electronics firm absorbed by Lockheed Martin, but not clearly a computer hardware maker.
+- Sandisk (×1): not an answer: Re-spun off from Western Digital in 2025 and operates independently again.
+- Sanyo (×1): **to the Inbox** as Sanyo (leak): Made MSX and other computers; absorbed into Panasonic in 2011 and no longer operates independently.
+- Sapphire Technology (×1): not an answer: Graphics card maker that still operates.
+- Satellite television (×1): not an answer: A technology, not a company.
+- Scientific Atlanta (×1): **to the Inbox** as Scientific-Atlanta (race): Networking and set-top hardware maker acquired by Cisco in 2005 and no longer independent.
+- Scooters (×1): not an answer: Not a company or computer hardware maker.
+- Sea Sonic (×1): not an answer: A misspelling of Seasonic, which still operates.
+- Seagate (×1): not an answer: Still operates independently.
+- Seagate Technology (×1): not an answer: Still operates independently.
+- Seasonic (×1): not an answer: Power supply maker that still operates.
+- Sega (×1): not an answer: Still operates as Sega Sammy.
+- Seiko Epson (×1): not an answer: Still operates independently.
+- Semiconductor (×1): not an answer: A generic term, not a company.
+- Semiconductor IP core (×1): not an answer: A design component, not a company.
+- Sennheiser (×1): not an answer: Audio company that still operates.
+- Sequel (×1): not an answer: Unable to identify a computer hardware maker by this name.
+- ServerWorks (×1): **to the Inbox** as ServerWorks (heisenbug): Server chipset maker acquired by Broadcom in 2000 and no longer independent.
+- Services (×1): not an answer: Not a computer hardware company.
+- Seventeam (×1): not an answer: Unsure whether it is a real hardware maker that no longer operates.
+- Sharp (×1): not an answer: Sharp Corporation still operates.
+- Sharp Corporation (×1): not an answer: Sharp Corporation still operates.
+- Ship (×1): not an answer: Not a computer hardware company.
+- Ship automobile (×1): not an answer: Not a computer hardware company.
+- Showa Denko (×1): not an answer: Still operates and is a chemical company, not a hardware maker.
+- Shure (×1): not an answer: Audio equipment maker that still operates.
+- Shuttle (×1): not an answer: Shuttle Inc. still operates as a PC maker.
+- Shuttle Inc (×1): not an answer: Shuttle Inc. still operates as a PC maker.
+- SiFive (×1): not an answer: RISC-V chip company that still operates.
+- Siemens (×1): not an answer: Siemens still operates.
+- Siemens Nixdorf Informationssysteme (×1): **to the Inbox** as Siemens Nixdorf Informationssysteme (leak): German computer maker formed in 1990, absorbed into Fujitsu Siemens and no longer independent.
+- Siemens Nixdorf Informationssysteme AG (×1): **to the Inbox** as Siemens Nixdorf Informationssysteme AG (leak): German computer maker formed in 1990, absorbed into Fujitsu Siemens and no longer independent.
+- Silicon (×1): not an answer: Not a company name.
+- Silicon Graphics International (×1): **to the Inbox** as Silicon Graphics International (npe): Former SGI successor absorbed by Hewlett Packard Enterprise in 2016, no longer independent.
+- Silicon Power (×1): not an answer: Memory and storage brand that still operates.
+- Simmtronics (×1): not an answer: Unsure whether it is a real hardware maker that no longer operates.
+- Singapore Technology (×1): not an answer: Not a computer hardware maker, and the group still operates.
+- Singer Corporation (×1): not an answer: Sewing machine brand, not a computer hardware company.
+- Skateboarding (×1): not an answer: Not a company.
+- Skiing (×1): not an answer: Not a company.
+- Skullcandy (×1): not an answer: Headphone maker that still operates.
+- Smoke Signal Broadcasting (×1): not an answer: Not a computer hardware company.
+- Snap Inc (×1): not an answer: Snap Inc. still operates and is not a hardware maker.
+- Société d'Electronique et d'Automatisme (×1): **to the Inbox** as Société d'Electronique et d'Automatisme (heisenbug): Defunct French minicomputer maker (SEA) that was absorbed into a larger French computing group.
+- Société européenne de mini-informatique et systèmes (×1): **to the Inbox** as Société européenne de mini-informatique et systèmes (heisenbug): Defunct French minicomputer company (SEMS) that was absorbed into a larger group.
+- Socks (×1): not an answer: Clothing, not a computer hardware company.
+- Soft drinks (×1): not an answer: Beverages, not a computer hardware company.
+- Solar thermal power (×1): not an answer: An energy technology, not a company.
+- Solid-state drives (×1): not an answer: A storage technology, not a company.
+- Sonodyne (×1): not an answer: Not a company I can confidently identify as a computer hardware maker.
+- Sony (×1): not an answer: Still operates independently.
+- Sony Corporation (×1): not an answer: Still operates independently, now as Sony Group Corporation.
+- Sord Computer Corporation (×1): **to the Inbox** as Sord Computer Corporation (leak): Japanese maker of the Sord M5 home computer that ceased independent operation and was absorbed into another company.
+- Southwest Technical Products Corporation (×1): **to the Inbox** as Southwest Technical Products Corporation (race): Texas maker of the SWTPC 6800 computers that is no longer operating.
+- Soyo Group Inc (×1): **to the Inbox** as Soyo Group Inc (race): Motherboard and PC hardware maker that went bankrupt in 2009.
+- Sperry Univac (×1): **to the Inbox** as Sperry Univac (leak): Sperry's computer division, which ceased to exist when Sperry merged with Burroughs to form Unisys in 1986.
+- Sporting goods (×1): not an answer: Products, not a computer hardware company.
+- Sports (×1): not an answer: A category of activity, not a company.
+- StarTech.com (×1): not an answer: Still operates independently.
+- Stax Earspeakers (×1): not an answer: Audio headphone maker, not computer hardware, and still operating.
+- Steel (×1): not an answer: A material, not a company.
+- SteelSeries (×1): not an answer: Still operates independently.
+- Stellar Computer (×1): **to the Inbox** as Stellar Computer (heisenbug): Early 1980s supercomputer maker that merged into Stardent Computer, which itself dissolved in 1990.
+- Stock exchanges (×1): not an answer: Financial institutions, not computer hardware companies.
+- Stratus Technologies (×1): not an answer: Still operates independently as a fault-tolerant server maker.
+- Streaming television (×1): not an answer: A media format, not a company.
+- Strontium Technology (×1): not an answer: Not a company I can confidently identify as a computer hardware maker.
+- Stuffed toys (×1): not an answer: Toys, not a computer hardware company.
+- Super Flower (×1): not an answer: Taiwanese power supply maker that still operates.
+- Supermarkets (×1): not an answer: Not a computer hardware company.
+- Supermicro (×1): not an answer: Super Micro Computer still operates independently.
+- Superstores (×1): not an answer: Not a computer hardware company.
+- Swimming (×1): not an answer: Not a company.
+- Swimwear (×1): not an answer: Not a computer hardware company.
+- Symbiotic Systems (×1): not an answer: No known computer hardware maker by this name.
+- System76 (×1): not an answer: Still operates independently as a Linux PC maker.
+- Systemax (×1): not an answer: Renamed Global Industrial rather than dissolved, and mainly a reseller; unclear fit.
+- Síragon (×1): not an answer: Not confidently identified as a defunct hardware maker.
+- T-Platforms (×1): not an answer: Russian supercomputer maker; current status unclear, not confirmed defunct.
+- TEAC (×1): not an answer: TEAC Corporation still operates.
+- TP-Link (×1): not an answer: Still operates independently.
+- TRW Inc (×1): not an answer: Aerospace and automotive firm absorbed by Northrop Grumman, not a computer hardware maker.
+- TV tuner card (×1): not an answer: A product type, not a company.
+- TVS Electronics (×1): not an answer: Indian company that still operates.
+- TabletKiosk (×1): **to the Inbox** as TabletKiosk (race): Tablet PC maker that went out of business in the late 2000s/2010s.
+- Targus (×1): not an answer: Accessories brand that still operates.
+- Tata Group (×1): not an answer: Conglomerate that still operates.
+- Tatung Company (×1): not an answer: Taiwanese company that still operates.
+- Tava Corporation (×1): not an answer: No known computer hardware maker by this name.
+- Tea (×1): not an answer: Not a company.
+- Technics (×1): not an answer: Panasonic audio brand that is still active.
+- Technology (×1): not an answer: Not a company.
+- Telecommunications (×1): not an answer: Not a company.
+- Teleram (×1): not an answer: No known computer hardware company by this name.
+- Television networks (×1): not an answer: A category of broadcasters, not a computer hardware company.
+- Television production (×1): not an answer: A type of activity, not a computer hardware company.
+- Telxon Corporation (×1): **to the Inbox** as Telxon (race): Maker of handheld computers and scanners, absorbed by Symbol Technologies in 2000.
+- TerraTec (×1): not an answer: German sound card maker whose current status is uncertain.
+- Teufel Audio (×1): not an answer: Audio speaker maker that still operates.
+- Texas Instruments (×1): not an answer: Still operates as an independent company.
+- The Authorship Resource (×1): not an answer: Not a computer hardware company.
+- The Dynamics of the HDD Industry Development in Singapore (×1): not an answer: A paper title, not a company.
+- The Tetris Company (×1): not an answer: Licensing company that still operates; not a hardware maker.
+- Thermalright (×1): not an answer: Still operates as a cooling hardware maker.
+- Thermaltake (×1): not an answer: Still operates as a PC hardware maker.
+- Thinksound (×1): not an answer: Audio product brand that still operates.
+- This list may not reflect recent changes (×1): not an answer: A phrase, not a company.
+- Thrustmaster (×1): not an answer: Still operates as a gaming peripheral maker.
+- ThunderX3 (×1): not an answer: Gaming chair and peripheral brand that still operates.
+- Time Group (×1): not an answer: No known computer hardware company by this name.
+- Tiny Computers (×1): not an answer: No known notable computer hardware company by this name.
+- Titan Systems (×1): not an answer: No known notable computer hardware company by this name.
+- Tokico (×1): not an answer: Japanese brake and shock absorber maker, not computer hardware.
+- Tomen Electronics (×1): not an answer: Status and hardware record are too uncertain to confirm.
+- Toshiba (×1): not an answer: The company still operates, though its PC business was sold off.
+- Touch input (×1): not an answer: A technology, not a company.
+- Traction motors (×1): not an answer: A component type, not a company.
+- Tractors (×1): not an answer: A vehicle type, not a company.
+- Tram (×1): not an answer: Not a computer hardware company.
+- Transcend (×1): not an answer: Transcend Information is still operating.
+- Transcend Information (×1): not an answer: Still operating as a Taiwanese memory and storage maker.
+- Transportation (×1): not an answer: Not a company.
+- TrekStor (×1): not an answer: Unsure whether it has ceased operating.
+- Triumph-Adler (×1): not an answer: Mainly office and typewriter equipment, and unsure it counts as computer hardware.
+- Trust (×1): not an answer: Trust Technology is still operating, and the word is generic.
+- Tulin (×1): not an answer: Unsure whether it has ceased operating.
+- Turtle Beach (×1): not an answer: Still operating as a gaming headset maker.
+- Turtle Beach Systems (×1): not an answer: Still operating under the Turtle Beach name.
+- Tuxedo Computers (×1): not an answer: Still operating as a German Linux laptop maker.
+- Tyan (×1): **to the Inbox** as Tyan (leak): Tyan Computer was acquired by MiTAC and no longer operates independently.
+- Télémécanique (×1): not an answer: Industrial automation, not computer hardware, and absorbed into Schneider Electric.
+- USB flash drive (×1): not an answer: A device type, not a company.
+- Ultrasone (×1): not an answer: Still operating as a headphone maker.
+- Umax (×1): not an answer: Unsure of its current status.
+- Umtech (×1): not an answer: Not a recognised computer hardware company.
+- Unicomp (×1): not an answer: Still operating as a keyboard maker.
+- Unisys (×1): not an answer: Still operating as an IT and hardware company.
+- Universal Abit (×1): **to the Inbox** as Abit (leak): Abit Computer, the Taiwanese motherboard maker, went bankrupt around 2010.
+- V-Moda (×1): not an answer: Still operating as a headphone maker.
+- V3 Gaming PC (×1): not an answer: Not a recognised computer hardware company.
+- VIA Technologies (×1): not an answer: Still operating as a chipset maker.
+- VIP Group (×1): not an answer: Not a recognised computer hardware company.
+- VTech (×1): not an answer: Still operating as an electronics maker.
+- Vaio (×1): not an answer: VAIO Corporation still operates as an independent PC maker.
+- Valve Corporation (×1): not an answer: Valve is a game developer and still exists, so it is not a defunct hardware maker.
+- Velocity Micro (×1): not an answer: Velocity Micro is a PC builder that still operates.
+- Venture capital (×1): not an answer: This is a financing concept, not a company.
+- Verbatim (×1): not an answer: The Verbatim storage-media brand still operates, under the Mitsubishi Chemical group.
+- Verbatim Corporation (×1): not an answer: The Verbatim storage-media brand still operates, under the Mitsubishi Chemical group.
+- Vertex Peripherals (×1): not an answer: I cannot confirm this as a real, named hardware company.
+- Vestel (×1): not an answer: Vestel is a Turkish electronics maker that still operates.
+- Via (×1): not an answer: Via Technologies still operates as a chipset maker.
+- Viasyn (×1): not an answer: I cannot confirm this as a real, named computer hardware company.
+- Video games (×1): not an answer: This is a product category, not a company.
+- ViewSonic (×1): not an answer: ViewSonic still operates as a display maker.
+- Viglen (×1): **to the Inbox** as Viglen (leak): UK PC maker that was absorbed into a larger group and no longer operates independently.
+- Vigor Gaming (×1): not an answer: I cannot confirm this as a real, named computer hardware company.
+- Vineyards and wineries (×1): not an answer: This is a category of businesses, not a computer hardware company.
+- Virtium (×1): not an answer: Virtium is a memory module maker that still operates.
+- VisiOn (×1): not an answer: VisiOn was a software GUI product, not a hardware company.
+- Visioneer (×1): **to the Inbox** as Visioneer (leak): Scanner maker acquired by Xerox in 1999, so it no longer operates independently.
+- Vizio (×1): not an answer: Vizio makes TVs and audio products rather than computer hardware.
+- VoIP (×1): not an answer: VoIP is a communication technology, not a company.
+- Vuzix (×1): not an answer: Vuzix still operates as a smart-glasses maker.
+- Walton Group (×1): not an answer: Walton Group is a conglomerate that still operates.
+- Wave Computing (×1): **to the Inbox** as Wave Computing (race): AI hardware company that filed for Chapter 11 bankruptcy in 2021 and no longer operates.
+- Western Digital (×1): not an answer: Western Digital still operates as a storage maker.
+- Wilk Elektronik (×1): not an answer: I cannot confirm this as a real, named computer hardware company.
+- Winbond (×1): not an answer: Winbond Electronics still operates as a memory chip maker.
+- Wind turbines (×1): not an answer: Wind turbines are not a computer hardware company.
+- Wipro (×1): not an answer: Wipro still operates as an IT services company.
+- Wistron (×1): not an answer: Wistron still operates as a Taiwanese electronics manufacturer.
+- Wooting (×1): not an answer: Wooting still operates as a keyboard maker.
+- Wortmann (×1): not an answer: Wortmann AG, the German PC maker behind Terra, still operates.
+- XEROX (×1): not an answer: Xerox Corporation still operates independently.
+- XFX (×1): not an answer: XFX still operates as a graphics card brand.
+- XPG (×1): not an answer: XPG is still an active ADATA gaming hardware brand.
+- Xebec (×1): **to the Inbox** as Xebec Systems (race): Xebec Systems was a 1980s disk controller maker that is no longer operating.
+- Xerox (×1): not an answer: Xerox Corporation still operates independently.
+- Xerox computers (×1): not an answer: It names no specific company, and Xerox itself still operates.
+- Xiaomi (×1): not an answer: Xiaomi still operates independently.
+- Xilence (×1): not an answer: Xilence still operates as a PC component maker.
+- YE-Data (×1): not an answer: YE-Data is not known to have ceased operating.
+- YMTC (×1): not an answer: Yangtze Memory Technologies still operates.
+- Yamaha (×1): not an answer: Yamaha still operates independently.
+- ZOTAC (×1): not an answer: ZOTAC still operates as a graphics card brand.
+- Zebra Technologies (×1): not an answer: Zebra Technologies still operates independently.
+- Zenith Electronics (×1): **to the Inbox** as Zenith Electronics (npe): Zenith, a US computer and TV maker, was absorbed by LG in 1999 and no longer operates independently.
+- Zhaoxin (×1): not an answer: Zhaoxin still operates as a Chinese CPU maker.
+- Zhone Technologies (×1): not an answer: It is networking hardware, and the company continues as DZS.
+- Zoom (×1): not an answer: Zoom still operates and is a software company, not hardware.
+- Zoom Telephonics (×1): not an answer: Zoom Telephonics is not known to have ceased operating.
+- Zoostorm (×1): not an answer: Not confident it ceased operating.
+- Zotac (×1): not an answer: Zotac, the graphics card maker, still operates independently.
+- ZyXEL (×1): not an answer: ZyXEL, the networking hardware company, still operates.
+- eDRAM (×1): not an answer: eDRAM is a memory technology, not a company.
+- eMachines (×1): already added to the Inbox earlier in this run: eMachines was a budget PC maker acquired by Gateway in 2004, and its brand was retired by Acer around 2013.
+- invented the HDD (×1): not an answer: This is a phrase, not the name of a company.
+- zSpace (×1): not an answer: zSpace, the AR/VR education display company, still operates.
+- ИЗОТ [ ru ] (×1): not an answer: ИЗОТ is a Soviet-era computer series, and I am unsure it is a company that no longer exists.

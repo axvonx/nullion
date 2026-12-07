@@ -1,0 +1,12 @@
+# Authority discovery: integer-sequence (Name an integer sequence)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_integer_sequences: head 41/52, bank 100/258, 368 list items. Wikipedia's curated list of notable named integer sequences (Fibonacci, Catalan, Recamán, Thue–Morse, etc.), grouped in tables with each sequence's name, short 
+  - new to the bank (examples): Index to OEIS, Arithmetic progression, Geometric progression, Harmonic progression, Cubic number, Powers of three, Complete sequence, Triangular number array, Cauchy sequence, Monotonic function, Periodic sequence, Alternating, Convergent, Divergent, Telescoping, Absolute, Conditional, Binomial, Infinite arithmetic series, Geometric
+- ★ candidate https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999: head 37/52, bank 62/258, 1151 list items. One sub-page of the OEIS name table above (A000000 to A000999); the older A-numbers include most of the classic named sequences
+- ★ candidate https://en.wikipedia.org/wiki/Category:Integer_sequences: head 27/52, bank 139/258, 213 list items. Wikipedia category holding every article about a named integer sequence, plus subcategories such as figurate numbers, prime-number classes and recurrence sequen
+  - new to the bank (examples): Binary sequences, On-Line Encyclopedia of Integer Sequences, Recurrence relations, Triangles of numbers, Integer sequence, Journal of Integer Sequences, List of integer sequences, Amicable triple, Arithmetico-geometric sequence, Baire space, Ban number, Bernoulli number, Binomial coefficient, Boustrophedon transform, Calkin–Wilf tree, Collatz conjecture, Complete sequence, Constant-recursive sequence, Coordination sequence, Derangement
+- · https://oeis.org/wiki/Template:Sequence/list/names: head 9/52, bank 9/258, 634 list items. OEIS Wiki table pairing each sequence ID with a short name. It includes many unnamed, purely descriptive entries, so it needs filtering
+- · https://oeis.org/wiki/Category:Integer_sequences: head 2/52, bank 2/258, 33 list items. OEIS Wiki category with 26 subcategories and member pages covering integer-sequence topics
+- · https://reference.wolfram.com/language/ref/entity/IntegerSequence.html: head 2/52, bank 1/258, 222 list items. Wolfram Language's IntegerSequence entity type, a curated registry of notable named integer sequences

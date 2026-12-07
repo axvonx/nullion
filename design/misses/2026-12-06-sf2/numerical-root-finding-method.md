@@ -1,0 +1,190 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## numerical-root-finding-method · Name a numerical root-finding method
+- Abel-Ruffini theorem · ×1
+- Algorithms and algorithmic paradigms · ×1
+- Alkiviadis G. Akritas · ×1
+- Alpha max plus beta min algorithm · ×1
+- Alphabetical Index · ×1
+- Applied Mathematics · ×1
+- Ars Magna · ×1
+- Arthur Cayley · ×1
+- Associative array · ×1
+- Backtracking · ×1
+- Bailey's method · ×1
+- Binary search · ×1
+- Binary search tree · ×1
+- Bracketing · ×1
+- Brahmagupta · ×1
+- Breadth-first search · ×1
+- Brute-force search · ×1
+- Budan's theorem · ×1
+- Calculus and Analysis · ×1
+- Catalan numbers · ×1
+- Chebyshev polynomials · ×1
+- Cryptographically secure pseudorandom number generator · ×1
+- Dandelin–Gräffe method · ×1
+- Data structures · ×1
+- De analysi per aequationes numero terminorum infinitas · ×1
+- Depth-first search · ×1
+- Descartes' rule of signs · ×1
+- Descartes's rule of signs · ×1
+- Discrete Mathematics · ×1
+- Divide and conquer · ×1
+- Dynamic programming · ×1
+- Eisenstein series · ×1
+- Fast inverse square root · ×1
+- Fenwick tree · ×1
+- Fixed-point computation · ×1
+- Francis Bashforth · ×1
+- François Budan de Boislaurent · ×1
+- François Viète · ×1
+- G. E. Collins · ×1
+- GNU Scientific Library · ×1
+- Galois theory · ×1
+- Gerolamo Cardano · ×1
+- Graph traversal · ×1
+- Hash function · ×1
+- Hash table · ×1
+- Henry Briggs · ×1
+- Heron of Alexandria · ×1
+- History and Terminology · ×1
+- Horner's method · ×1
+- Householder · ×1
+- Householder's methods · ×1
+- Hybrid methods · ×1
+- Integer square root · ×1
+- J. A. De Segner · ×1
+- J. V. Uspensky · ×1
+- Jack Rowning · ×1
+- Jamshīd al-Kāshī · ×1
+- Joseph Raphson · ×1
+- Kantorovich theorem · ×1
+- Kronecker · ×1
+- Kung-Traub Conjecture · ×1
+- Kung-Traub conjecture · ×1
+- Lagrange · ×1
+- Leonardo Torres Quevedo · ×1
+- Lill's method · ×1
+- Linked list · ×1
+- List of algorithms · ×1
+- List of data structures · ×1
+- List of data structures List of algorithms · ×1
+- List of root finding algorithms · ×1
+- Lobachevsky · ×1
+- Lodovico Ferrari · ×1
+- Lord Kelvin · ×1
+- MathWorld Classroom · ×1
+- Mathematica · ×1
+- Methods of successive approximation · ×1
+- Multiplicity · ×1
+- New in MathWorld · ×1
+- Niccolò Tartaglia · ×1
+- Niels Henrik Abel · ×1
+- Numerical Methods · ×1
+- Other methods · ×1
+- Poincaré–Miranda theorem · ×1
+- Polynomial factorization algorithms · ×1
+- Polynomial methods · ×1
+- Polynomial root-finding · ×1
+- Properties of polynomial roots · ×1
+- QR algorithm · ×1
+- Quasi-Newton methods · ×1
+- Rafael Bombelli · ×1
+- Randomized · ×1
+- Rate of Convergence · ×1
+- Rational root theorem · ×1
+- Real-root isolation · ×1
+- Recursion · ×1
+- René Descartes · ×1
+- Root of a function · ×1
+- Root-finding · ×1
+- Root-finding algorithm · ×1
+- Root-finding algorithms · ×1
+- Ruffini's rule · ×1
+- SageMath · ×1
+- Schur–Cohn test · ×1
+- Scipione del Ferro · ×1
+- Segment tree · ×1
+- Solving an equation · ×1
+- Square root algorithms · ×1
+- Square-free factorization · ×1
+- Streaming · ×1
+- Sturm's theorem · ×1
+- Sweep line · ×1
+- System of polynomial equations · ×1
+- This list may not reflect recent changes · ×1
+- Topological sorting · ×1
+- Vincent's theorem · ×1
+- Vincent's theorems · ×1
+- Viète's formulas · ×1
+- Wilkinson's polynomial · ×1
+- Wolfram for Education · ×1
+- Yun's algorithm · ×1
+- algorithmic paradigms · ×1
+- bisect · ×1
+- brenth · ×1
+- brentq · ×1
+- closed form · ×1
+- companion matrix · ×1
+- complex functions · ×1
+- complex numbers · ×1
+- computer algebra · ×1
+- continued fractions · ×1
+- continuous function · ×1
+- cubic convergence · ×1
+- eigenvalue algorithm · ×1
+- error bounds · ×1
+- fast Fourier transform · ×1
+- finite difference · ×1
+- fixed point · ×1
+- formal power series · ×1
+- golden ratio · ×1
+- greatest common divisor · ×1
+- half-open interval · ×1
+- halley · ×1
+- harmonic analyzer · ×1
+- intermediate value theorem · ×1
+- inverse power method · ×1
+- iterative methods · ×1
+- linear approximation · ×1
+- method · ×1
+- multidimensional Newton's method · ×1
+- n th root algorithm · ×1
+- newton · ×1
+- numerical analysis · ×1
+- numerical instability · ×1
+- order of convergence · ×1
+- page needed · ×1
+- quadratic function · ×1
+- rate of convergence · ×1
+- rational numbers · ×1
+- real functions · ×1
+- real-root isolation · ×1
+- ridder · ×1
+- root · ×1
+- root_scalar · ×1
+- scipy · ×1
+- scipy.cluster · ×1
+- scipy.constants · ×1
+- scipy.datasets · ×1
+- scipy.fft · ×1
+- scipy.fftpack · ×1
+- scipy.integrate · ×1
+- scipy.io · ×1
+- scipy.linalg · ×1
+- scipy.ndimage · ×1
+- scipy.odr · ×1
+- scipy.optimize · ×1
+- scipy.signal · ×1
+- scipy.sparse · ×1
+- scipy.spatial · ×1
+- scipy.special · ×1
+- scipy.stats · ×1
+- several machines · ×1
+- show_options · ×1
+- the roots of polynomials · ×1
+- theory of iterations · ×1
+- topological degree · ×1
+- x -intercept · ×1
+- ©1999– Wolfram Research · ×1

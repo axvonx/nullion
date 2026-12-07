@@ -179,3 +179,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:04 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Minus (Not sure it exists as a cloud storage service; Minus (minus.com) was an image and file sharing site, closer to a sharing host, and the only Wikipedia match is the namesake Plus and minus signs.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Gladinet, Stingle Photos, Aliyun Drive, Cloud Mail.ru, Zoho WorkDrive, Strato HiDrive, MagentaCLOUD, Dracoon, OpenDrive, Digi Storage, 115 Netdisk, Amazon Photos, Huawei Mobile Cloud, Xiaomi Cloud, HeyTap Cloud, Unison, Cozy Cloud, Syncany, FileRun, Peergos, hubiC, Everbox, Cx.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cloud-storage.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

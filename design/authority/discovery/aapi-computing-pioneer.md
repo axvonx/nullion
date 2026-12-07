@@ -1,0 +1,11 @@
+# Authority discovery: aapi-computing-pioneer (Name an Asian American or Pacific Islander computing pioneer)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_Asian_Americans: head 26/49, bank 25/119, 2015 list items. Wikipedia's main 'List of' page for Asian Americans, sorted by field. Its academia, science and business sections include computer scientists and tech founders 
+  - new to the bank (examples): Raj Chetty, Conrado Gempesaw, Sumiko Hennessy, Jaegwon Kim, Eswar Prasad, Raghuram Rajan, Amartya Sen, Jim Toy, Astrid S. Tuminez, Ocean Vuong, Thomas Zacharia, David D. Ho, June Huh, Michio Kaku, Yuan T. Lee, Syukuro Manabe, Shuji Nakamura, Yoichiro Nambu, Lam M. Nguyen, Charles J. Pedersen
+- · https://en.wikipedia.org/wiki/List_of_Chinese_Americans: head 19/49, bank 22/119, 1884 list items. Wikipedia list of Chinese Americans with science and tech sections that name computing figures (An Wang, Andrew Yao, Fei-Fei Li, Jerry Yang).
+- · https://en.wikipedia.org/wiki/List_of_Taiwanese_Americans: head 12/49, bank 9/119, 978 list items. Wikipedia list of Taiwanese Americans with science, tech and business sections that include computing pioneers and tech founders.
+- · https://www.computerscience.org/resources/most-influential-asians-pacific-islanders-computer-science: head 8/49, bank 7/119, 47 list items. A curated list of influential Asians and Pacific Islanders in computer science (e.g. Andrew Yao, Jerry Yang). Not Wikipedia, so only useful for cross-checking.
+- · https://en.wikipedia.org/wiki/Asian_Americans_in_science_and_technology: head 3/49, bank 2/119, 196 list items. Wikipedia overview of Asian American scientists and technologists, with a section on computing and IT people (e.g. An Wang, Raj Reddy, Jerry Yang). Closest matc
+- · https://en.wikipedia.org/wiki/Category:American_scientists_of_Asian_descent: head 0/49, bank 1/119, 107 list items. Wikipedia category of American scientists of Asian descent (search showed about 74 pages, plus subcategories). The members can be read by a script through the c

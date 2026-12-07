@@ -1,12 +1,12 @@
 {
  "sources": [
   {
-   "name": "aws/aws-sdk-go-v2",
-   "url": "https://github.com/aws/aws-sdk-go-v2"
-  },
-  {
    "name": "boto/botocore",
    "url": "https://github.com/boto/botocore"
+  },
+  {
+   "name": "aws/aws-sdk-go-v2",
+   "url": "https://github.com/aws/aws-sdk-go-v2"
   },
   {
    "name": "aws/aws-cdk",

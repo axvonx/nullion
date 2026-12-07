@@ -1,0 +1,831 @@
+# nullion missed guesses (Opus source finding, every fetched page's new items)
+
+## memory-technology · Name a computer memory technology
+- 1T-SRAM · ×1
+- 3D optical data storage · ×1
+- 3D optical data storage Optical disc · ×1
+- 5D optical data storage · ×1
+- AIM Multiuser Benchmark · ×1
+- ALU · ×1
+- API · ×1
+- ARM · ×1
+- Adjusted Peak Performance · ×1
+- Amdahl's law · ×1
+- An Wang · ×1
+- AnTuTu · ×1
+- Analog audio jack · ×1
+- Analog recording · ×1
+- Apache JMeter · ×1
+- Aperture · ×1
+- Architectures · ×1
+- Areal density · ×1
+- Average CPU power · ×1
+- Average memory access time · ×1
+- BD-R · ×1
+- BD-RE · ×1
+- BIOS · ×1
+- BRL-CAD · ×1
+- BSS Random Access benchmark · ×1
+- BTDi · ×1
+- Backup · ×1
+- Bank switching · ×1
+- Barcode · ×1
+- Base address · ×1
+- Betamax · ×1
+- Big data · ×1
+- Block · ×1
+- Block-level storage · ×1
+- Blu-ray · ×1
+- BnF data · ×1
+- BogoMips · ×1
+- Bonnie++ · ×1
+- Boot ROM · ×1
+- Boot loader · ×1
+- Boot sector · ×1
+- BreakingPoint Systems · ×1
+- Browser speed test · ×1
+- Bubble · ×1
+- Buffer overflow · ×1
+- Burst mode · ×1
+- Bus error · ×1
+- CAS latency · ×1
+- CBRAM · ×1
+- CD · ×1
+- CD Video · ×1
+- CD-R · ×1
+- CD-RW · ×1
+- CD-i · ×1
+- CMOS · ×1
+- CPU power dissipation · ×1
+- CPUs · ×1
+- CRAM · ×1
+- Cache coherence · ×1
+- Cache hierarchy · ×1
+- Cache on a stick · ×1
+- Cache pollution · ×1
+- Cache-only memory architecture · ×1
+- Capability Hardware Enhanced RISC Instructions · ×1
+- Cassette tape · ×1
+- Category:Computer data storage · ×1
+- Central processing unit · ×1
+- Central processing unit Microprocessor · ×1
+- Chipkill · ×1
+- Circular buffer · ×1
+- Cloud computing · ×1
+- Cloud storage · ×1
+- Clustered file system · ×1
+- Command Data Buffer · ×1
+- Command-line interface · ×1
+- Commercial Processing Workload · ×1
+- Compact Disc Digital Audio · ×1
+- Comparison · ×1
+- Components · ×1
+- Computational Intensive Workload · ×1
+- Computational RAM · ×1
+- Computer bus · ×1
+- Computer case · ×1
+- Computer data storage · ×1
+- Computer file · ×1
+- Computer memory · ×1
+- Computer memory and data storage types · ×1
+- Computer memory companies · ×1
+- Computer memory form factor · ×1
+- Computer network · ×1
+- Computer storage devices</span>"}]]}'> United States · ×1
+- Computer system · ×1
+- Concepts · ×1
+- Consistency models · ×1
+- Content-addressable memory · ×1
+- Content-addressable parallel processor · ×1
+- Context switch · ×1
+- Continuous availability · ×1
+- Control block · ×1
+- Cooperative · ×1
+- Copy protection · ×1
+- Core dump · ×1
+- Core rope memory · ×1
+- CoreMark · ×1
+- Coremark · ×1
+- Crocus · ×1
+- Crocus Technology · ×1
+- Cryptography · ×1
+- Curl-loader · ×1
+- Current · ×1
+- Cycles per byte · ×1
+- Czech Republic · ×1
+- D-VHS · ×1
+- DEISA Benchmark Suite · ×1
+- DNA digital data storage · ×1
+- DRAM eDRAM · ×1
+- DV · ×1
+- DVD card · ×1
+- DVD+R · ×1
+- DVD+RW · ×1
+- DVD-R · ×1
+- DVD-RAM · ×1
+- DVD-RW · ×1
+- DVD-Video · ×1
+- DVI · ×1
+- Data · ×1
+- Data bank · ×1
+- Data buffer · ×1
+- Data center infrastructure efficiency · ×1
+- Data cleansing · ×1
+- Data cluster · ×1
+- Data communication · ×1
+- Data compression · ×1
+- Data corruption · ×1
+- Data deduplication · ×1
+- Data degradation · ×1
+- Data integrity · ×1
+- Data recovery · ×1
+- Data redundancy · ×1
+- Data security · ×1
+- Data storage · ×1
+- Data storage HDD · ×1
+- Data store · ×1
+- Data structure · ×1
+- Data unit · ×1
+- Data validation · ×1
+- Data validation and reconciliation · ×1
+- Database · ×1
+- Database transactions · ×1
+- Defragmentation · ×1
+- Dekatron · ×1
+- Delay-line memory · ×1
+- Deterministic memory · ×1
+- Device driver · ×1
+- Device file · ×1
+- Dew computing · ×1
+- Dhrystone · ×1
+- Digital Data Storage · ×1
+- Digital registers · ×1
+- Digital rights management · ×1
+- Digital signal processor · ×1
+- Dimond ring · ×1
+- Diode matrix · ×1
+- Direct memory access · ×1
+- Direct-attached storage · ×1
+- Directory · ×1
+- Disk · ×1
+- Disk aggregation · ×1
+- Disk array · ×1
+- Disk image · ×1
+- Disk mirroring · ×1
+- Disk pack · ×1
+- Disk partitioning · ×1
+- Diskspd · ×1
+- DisplayPort · ×1
+- Distributed · ×1
+- Distributed data store · ×1
+- Distributed database · ×1
+- Distributed file system · ×1
+- Distributed file system for cloud · ×1
+- Domain-wall memory · ×1
+- Dov Frohman · ×1
+- Drum · ×1
+- Dual-ported RAM · ×1
+- Dual-ported RAM Video RAM · ×1
+- EAROM · ×1
+- ECRAM · ×1
+- EDO DRAM · ×1
+- EEMBC · ×1
+- ENIAC · ×1
+- EOS memory · ×1
+- Early-stage NVRAM FeRAM ReRAM FeFET memory · ×1
+- Edge computing · ×1
+- Electrochemical RAM · ×1
+- Electronic quantum holography · ×1
+- Electrotechnical Laboratory · ×1
+- Embedded · ×1
+- Endianness · ×1
+- Energy consumption · ×1
+- Ethernet · ×1
+- Everspin Technologies · ×1
+- Exokernel · ×1
+- Expansion card · ×1
+- Experimental · ×1
+- External memory interface · ×1
+- FLOPS · ×1
+- Fairchild Semiconductor · ×1
+- False sharing · ×1
+- Far pointer · ×1
+- Fax modem · ×1
+- FeFET memory · ×1
+- Federico Faggin · ×1
+- Ferrite core · ×1
+- Fhourstones · ×1
+- File attribute · ×1
+- File copying · ×1
+- File deletion · ×1
+- File server · ×1
+- File sharing · ×1
+- File system · ×1
+- File system Virtual · ×1
+- File systems · ×1
+- Filesystems · ×1
+- Filesystems and storage · ×1
+- FireWire · ×1
+- Fixed-priority preemptive · ×1
+- Flash Core Module · ×1
+- Flash file system · ×1
+- Flash memory Memory card · ×1
+- Flash memory controller · ×1
+- Flat memory model · ×1
+- Flip-flop · ×1
+- Floating-point unit · ×1
+- Flying-spot store · ×1
+- Fog computing · ×1
+- Forensic engineering · ×1
+- Framebuffer · ×1
+- France · ×1
+- Free software · ×1
+- Fujio Masuoka · ×1
+- Fully Buffered DIMM · ×1
+- Future · ×1
+- Futuremark · ×1
+- GB · ×1
+- GD-ROM · ×1
+- GND · ×1
+- GPU · ×1
+- GUID Partition Table · ×1
+- Game controller · ×1
+- Game port · ×1
+- General · ×1
+- General protection fault · ×1
+- Giga-updates per second · ×1
+- Graphics card · ×1
+- Graphics card GPU · ×1
+- Graphics processing unit · ×1
+- Graphics tablet · ×1
+- Grid computing · ×1
+- Guard byte · ×1
+- HAL · ×1
+- HD Tach · ×1
+- HDMI · ×1
+- HPC Challenge Benchmark · ×1
+- HPC Challenge Random Memory Access · ×1
+- Hard disk drives · ×1
+- Hardware cache · ×1
+- Hardware cache CPU cache · ×1
+- Hauptspeicher</span>"}]]}'> GND · ×1
+- Hex dump · ×1
+- Hi-MD · ×1
+- Hierarchical INTegration · ×1
+- Historical · ×1
+- History of computing hardware · ×1
+- Hobbyist · ×1
+- Holographic Versatile Disc · ×1
+- Holographic data storage · ×1
+- Holographic data storage Electronic quantum holography · ×1
+- Hybrid · ×1
+- Hybrid Memory Cube · ×1
+- Hynix · ×1
+- Hyper CD-ROM · ×1
+- HyperCloud Memory · ×1
+- IAS computer · ×1
+- IBM · ×1
+- IBM 2361 Large Capacity Storage · ×1
+- IBM 2365 Processor Storage · ×1
+- IBM 2395 Processor Storage · ×1
+- IBM FlashSystem · ×1
+- IBM Millipede · ×1
+- IBM Thomas J. Watson Research Center · ×1
+- IOzone · ×1
+- Image scanner · ×1
+- In-memory database · ×1
+- In-memory processing · ×1
+- Index card · ×1
+- Information repository · ×1
+- Information transfer · ×1
+- Inode · ×1
+- Input devices · ×1
+- Input/output · ×1
+- Integer · ×1
+- Intel · ×1
+- Intel 1103 · ×1
+- Intel Turbo Memory · ×1
+- Inter-process communication · ×1
+- Interleaved memory · ×1
+- Interleaving · ×1
+- Internal RAM · ×1
+- International · ×1
+- Interrupt · ×1
+- Ioblazer · ×1
+- Iometer · ×1
+- Israel · ×1
+- J. Presper Eckert · ×1
+- Jan A. Rajchman · ×1
+- Java · ×1
+- JavaScript · ×1
+- JavaScript engine · ×1
+- Jay Forrester · ×1
+- Journal · ×1
+- Just enough · ×1
+- Karlqvist gap · ×1
+- Kernel · ×1
+- Kernel same-page merging · ×1
+- Keyboard · ×1
+- Keyboard buffer · ×1
+- Knowledge base · ×1
+- Kryder's law · ×1
+- LAPACK · ×1
+- LINPACK · ×1
+- LWN.net · ×1
+- Laser turntable · ×1
+- LaserDisc · ×1
+- Learn how and when to remove this message · ×1
+- Light pen · ×1
+- Linear Tape-Open · ×1
+- Linux · ×1
+- List · ×1
+- List of DRAM manufacturers · ×1
+- List of pioneers in computer science · ×1
+- Live CD · ×1
+- Live USB · ×1
+- Livermore loops · ×1
+- Loadable kernel module · ×1
+- Locality of reference · ×1
+- Logic families · ×1
+- Logical disk · ×1
+- MAI Systems Corp. v. Peak Computer · ×1
+- MCDRAM · ×1
+- MICR · ×1
+- MIL-CD · ×1
+- MOS · ×1
+- MOS integrated circuit · ×1
+- MOS memory · ×1
+- MOS memory floating-gate · ×1
+- MOS transistors · ×1
+- MOSFET · ×1
+- MOSFET Power MOSFET · ×1
+- MROM · ×1
+- Magnetic recording · ×1
+- Magnetic recording Magnetic storage · ×1
+- Magnetic storage · ×1
+- Magnetic-tape data storage · ×1
+- Management · ×1
+- Mask ROMs · ×1
+- Master boot record · ×1
+- Mellon optical memory · ×1
+- MemTest86 · ×1
+- Memistor · ×1
+- Memory · ×1
+- Memory ProteXion · ×1
+- Memory RAM · ×1
+- Memory Stick · ×1
+- Memory access pattern · ×1
+- Memory address · ×1
+- Memory architecture · ×1
+- Memory bandwidth · ×1
+- Memory bank · ×1
+- Memory barrier · ×1
+- Memory card · ×1
+- Memory card Memory Stick · ×1
+- Memory cell · ×1
+- Memory coherence · ×1
+- Memory controller · ×1
+- Memory corruption · ×1
+- Memory expansion · ×1
+- Memory geometry · ×1
+- Memory hierarchy · ×1
+- Memory latency · ×1
+- Memory management · ×1
+- Memory map · ×1
+- Memory model · ×1
+- Memory module · ×1
+- Memory ordering · ×1
+- Memory organisation · ×1
+- Memory organization · ×1
+- Memory paging · ×1
+- Memory protection · ×1
+- Memory rank · ×1
+- Memory refresh · ×1
+- Memory scrubbing · ×1
+- Memory segmentation · ×1
+- Memory tester · ×1
+- Memory timings · ×1
+- Memory-bound function · ×1
+- Memory-disk synchronization · ×1
+- Memory-mapped file · ×1
+- Metadata · ×1
+- MicroMV · ×1
+- MicroP2 · ×1
+- Microkernel · ×1
+- Microphone · ×1
+- Microprocessor · ×1
+- Millipede memory · ×1
+- Mini CD · ×1
+- MiniDV · ×1
+- MiniDVD · ×1
+- Mobile · ×1
+- Modern · ×1
+- Molecular memory · ×1
+- Monitor · ×1
+- Monitor Screen · ×1
+- Monolithic · ×1
+- Moore's law · ×1
+- Motherboard · ×1
+- Motorola 68k · ×1
+- Mouse · ×1
+- Mouse Optical · ×1
+- Multi-channel memory architecture · ×1
+- Multi-level cell · ×1
+- MultiMediaCard · ×1
+- Multikernel · ×1
+- Multilevel feedback queue · ×1
+- Multitasking · ×1
+- Multitasking Cooperative · ×1
+- Multiuser · ×1
+- Multiuser system · ×1
+- NAS Parallel Benchmarks · ×1
+- NBench · ×1
+- NMOS · ×1
+- NOR flash replacement · ×1
+- NRAM · ×1
+- NVDIMM · ×1
+- NVMe · ×1
+- Nano-RAM · ×1
+- National · ×1
+- Network · ×1
+- Network interface controller · ×1
+- Network storage · ×1
+- Network-attached storage · ×1
+- Network-attached storage Storage area network · ×1
+- Nintendo optical discs · ×1
+- NoSQL · ×1
+- Non-RAID drive architectures · ×1
+- Non-uniform memory access · ×1
+- Non-volatile · ×1
+- Non-volatile random-access memory · ×1
+- Novabench · ×1
+- Object file · ×1
+- Object storage · ×1
+- Object-oriented · ×1
+- Obsolete · ×1
+- Open NAND Flash Interface Working Group · ×1
+- OpenFabrics Alliance · ×1
+- OpenSTA · ×1
+- Operating systems · ×1
+- Optical · ×1
+- Optical Assist · ×1
+- Optical disc · ×1
+- Optical disc CD · ×1
+- Optical discs · ×1
+- Optical storage · ×1
+- Optical storage media · ×1
+- Optical tape · ×1
+- Optical trackpad · ×1
+- Ordinateurs -- Mémoires</span>"}]]}'> BnF data · ×1
+- Ordinateurs -- Mémoires</span>"}]]}'> France · ×1
+- Organic electronics · ×1
+- Organizations · ×1
+- Other · ×1
+- Out-of-bounds read · ×1
+- Output devices · ×1
+- PC Card · ×1
+- PDD · ×1
+- PEEK and POKE · ×1
+- PROM EPROM · ×1
+- PROM programmer · ×1
+- PS/2 port · ×1
+- Page address register · ×1
+- Page cache · ×1
+- Page table · ×1
+- Paging · ×1
+- Paper · ×1
+- Paper data storage · ×1
+- Parallel computing · ×1
+- Parallel port · ×1
+- Partition · ×1
+- Patterned media · ×1
+- Performance Rating · ×1
+- Performance per watt · ×1
+- Peripherals · ×1
+- Persistence · ×1
+- Persistent data structure · ×1
+- Phonograph cylinder · ×1
+- Phonograph record · ×1
+- Phoronix Test Suite · ×1
+- Physical address · ×1
+- Plated-wire memory · ×1
+- Platform specific · ×1
+- Plotter · ×1
+- Plugboard · ×1
+- Pointing devices · ×1
+- Pointing stick · ×1
+- Polyfuse · ×1
+- Ports · ×1
+- Power MOSFET · ×1
+- Power law of cache misses · ×1
+- Power supply · ×1
+- Power supply SMPS · ×1
+- Preboot Execution Environment · ×1
+- Preemptive · ×1
+- Primary computer data storage · ×1
+- Prime95 · ×1
+- Princeton Application Repository for Shared-Memory Computers · ×1
+- Printer · ×1
+- Printer Plotter · ×1
+- ProData · ×1
+- Process · ×1
+- Processor · ×1
+- Processor registers · ×1
+- Programmable metallization cell · ×1
+- Proprietary software · ×1
+- Protection · ×1
+- Protection ring · ×1
+- Punched card · ×1
+- Punched tape · ×1
+- QDR · ×1
+- QDRSRAM · ×1
+- QRAM · ×1
+- Quad data rate SRAM · ×1
+- Quad-channel architecture · ×1
+- Quadruplex videotape · ×1
+- Quantum memory · ×1
+- RAID · ×1
+- RAM limit · ×1
+- RAM parity · ×1
+- RDRAM · ×1
+- REPROM · ×1
+- ROM cartridge · ×1
+- ROM image · ×1
+- Racetrack memory · ×1
+- Random access · ×1
+- Read-mostly memory · ×1
+- Read–write memory · ×1
+- Real-time · ×1
+- Recovery Toolbox · ×1
+- Recursion · ×1
+- Recursion performance · ×1
+- Redundant array of independent memory · ×1
+- Reflective memory · ×1
+- Refreshable braille display · ×1
+- Regenerative capacitor memory · ×1
+- Registered memory · ×1
+- Related · ×1
+- Remote direct memory access · ×1
+- Removable data storage · ×1
+- Replay Protected Memory Block · ×1
+- Replication · ×1
+- Resistive random-access memory · ×1
+- Robert H. Dennard · ×1
+- Rod memory · ×1
+- Round-robin · ×1
+- Row hammer · ×1
+- Royal Radar Establishment · ×1
+- Rump kernel · ×1
+- S-VHS · ×1
+- SATA · ×1
+- SDET · ×1
+- SGRAM · ×1
+- SIM card · ×1
+- SMPS · ×1
+- SONOS · ×1
+- SPECfp · ×1
+- SPECint · ×1
+- SPECpower · ×1
+- SPECvirt · ×1
+- SRAM 1T-SRAM · ×1
+- SSHD · ×1
+- STT-RAM · ×1
+- SUPS · ×1
+- Samsung · ×1
+- Scheduling · ×1
+- Scratchpad memory · ×1
+- Screen · ×1
+- Secondary storage · ×1
+- Segmentation fault · ×1
+- Selectron tube · ×1
+- Semiconductor memory · ×1
+- Sequential access · ×1
+- Sequential access memory · ×1
+- Serial Port Memory Technology · ×1
+- Serial port · ×1
+- Serial presence detect · ×1
+- Server Efficiency Rating Tool · ×1
+- Shadow RAM · ×1
+- Shared resource · ×1
+- Shell · ×1
+- Shell Command-line interface · ×1
+- Shift register · ×1
+- Shift register lookup table · ×1
+- Shortest job next · ×1
+- Sideways address space · ×1
+- Silicon Disk System · ×1
+- Simon Sze · ×1
+- Single-instance storage · ×1
+- SmartMedia · ×1
+- Soft error · ×1
+- Softcam · ×1
+- Software · ×1
+- Software entropy · ×1
+- Software rot · ×1
+- Solid-state hybrid drive · ×1
+- Solid-state storage · ×1
+- Sound card · ×1
+- Sound card Sound chip · ×1
+- Sound chip · ×1
+- Speakers · ×1
+- Spin-transfer torque · ×1
+- Spin-transfer torque magnetic RAM · ×1
+- Standard Performance Evaluation Corporation · ×1
+- Storage · ×1
+- Storage area network · ×1
+- Storage record · ×1
+- Storage violation · ×1
+- Storage virtualization · ×1
+- Stripe card · ×1
+- Structured data · ×1
+- Stub Series Terminated Logic · ×1
+- Super DLT · ×1
+- Super PI · ×1
+- Super Video CD · ×1
+- SuperPrime · ×1
+- Supercomputer · ×1
+- Supporting filesystems in persistent memory · ×1
+- SxS · ×1
+- Synchronous dynamic random-access memory · ×1
+- SysSpeed · ×1
+- Sysinfo · ×1
+- Sysinfo & SysSpeed · ×1
+- System resource · ×1
+- System/360 Model 95 · ×1
+- T-RAM · ×1
+- TATP Benchmark · ×1
+- TPC-C · ×1
+- TPC-W · ×1
+- Tak · ×1
+- Tape library · ×1
+- Temporary file · ×1
+- Texas Instruments · ×1
+- Texture memory · ×1
+- Thermal-assisted switching · ×1
+- Thin film · ×1
+- Thin-film memory · ×1
+- Thinfilm · ×1
+- This list may not reflect recent changes · ×1
+- Thread · ×1
+- Thread Control block · ×1
+- Thunderbolt · ×1
+- Time crystal · ×1
+- Time-sharing · ×1
+- Timeline · ×1
+- Toshiba · ×1
+- Touchpad · ×1
+- Touchscreen · ×1
+- Trackball · ×1
+- Transaction Processing Performance Council · ×1
+- Transaction Processing over XML · ×1
+- Transactional memory · ×1
+- Translation lookaside buffer · ×1
+- Tsung · ×1
+- Twistor memory · ×1
+- U-matic · ×1
+- U61000 · ×1
+- UDO · ×1
+- UMD · ×1
+- USB · ×1
+- Ultra HD Blu-ray · ×1
+- UltraRAM · ×1
+- Uncacheable speculative write combining · ×1
+- Uniform memory access · ×1
+- Unikernel · ×1
+- United States · ×1
+- United States Air Force · ×1
+- Universal Flash Storage · ×1
+- Universal memory · ×1
+- Unstructured data · ×1
+- Usage share · ×1
+- User features comparison · ×1
+- User interface · ×1
+- User space and kernel space · ×1
+- VGA · ×1
+- VHS · ×1
+- VHS-C · ×1
+- VMmark · ×1
+- VRM · ×1
+- Variable-length buffer · ×1
+- Variants · ×1
+- Vault Corp. v. Quaid Software Ltd · ×1
+- Video CD · ×1
+- Videotape · ×1
+- Virtual · ×1
+- Virtual machine · ×1
+- Virtual memory · ×1
+- Virtual tape library · ×1
+- Vision Electronic Recording Apparatus · ×1
+- Volatile · ×1
+- Volatile memory · ×1
+- Volatility · ×1
+- Volume · ×1
+- Volume boot record · ×1
+- WORM · ×1
+- Wear leveling · ×1
+- Web server benchmarking · ×1
+- Webcam · ×1
+- Webcam Softcam · ×1
+- Wen Tsing Chow · ×1
+- Whetstone · ×1
+- Whirlwind I · ×1
+- Williams–Kilburn tube · ×1
+- Wire · ×1
+- Word addressing · ×1
+- WorldBench · ×1
+- Write buffer · ×1
+- Write combining · ×1
+- Write-only memory · ×1
+- Writing · ×1
+- X86 memory models · ×1
+- XDR DRAM · ×1
+- XQD card · ×1
+- YCSB · ×1
+- Yale LUX · ×1
+- Z-RAM · ×1
+- adding citations to reliable sources · ×1
+- applications engineer · ×1
+- battery-backed RAM · ×1
+- bipolar transistors · ×1
+- bits of information · ×1
+- buffer overflow · ×1
+- cache hierarchy · ×1
+- cathode ray tubes · ×1
+- chalcogenide glass · ×1
+- commonly uses six transistors per bit · ×1
+- computer data storage · ×1
+- computer memory · ×1
+- crystalline state · ×1
+- data storage · ×1
+- delay-line memory · ×1
+- delay-line storage · ×1
+- digital computer · ×1
+- discrete devices · ×1
+- disk packs · ×1
+- disk storage · ×1
+- domain wall · ×1
+- eDRAM · ×1
+- eSATA · ×1
+- electronic calculator · ×1
+- embedded system · ×1
+- embedded systems · ×1
+- ferroelectric capacitor · ×1
+- ferroelectric memory · ×1
+- ferroelectric polymers · ×1
+- flash memory storage · ×1
+- floating gate · ×1
+- floating-gate MOSFETs · ×1
+- floppy disks · ×1
+- hard disk drives · ×1
+- hard disks · ×1
+- holographic memory · ×1
+- iCOMP · ×1
+- improve this section · ×1
+- integrated circuit · ×1
+- macOS · ×1
+- main memory · ×1
+- mass storage · ×1
+- mass storage cache · ×1
+- memory cell · ×1
+- memory cells · ×1
+- memory chips · ×1
+- memory leak · ×1
+- memory management unit · ×1
+- microSDHC · ×1
+- millipede memory · ×1
+- more citations · ×1
+- multi-level cell · ×1
+- nuclear weapon · ×1
+- nvSRAM · ×1
+- one-time programmable · ×1
+- operating systems · ×1
+- optical discs · ×1
+- optical jukebox · ×1
+- paper tape · ×1
+- paragraph citation needed · ×1
+- physical memory · ×1
+- power devices · ×1
+- power supply · ×1
+- primary storage · ×1
+- programmable metallization cell · ×1
+- punched cards · ×1
+- punched tape · ×1
+- racetrack memory · ×1
+- random-access computer memory · ×1
+- recording head · ×1
+- resistive random-access memory · ×1
+- secondary storage · ×1
+- security vulnerabilities · ×1
+- segmentation fault · ×1
+- semiconductor device · ×1
+- semiconductor memory · ×1
+- sequential access · ×1
+- solid-state drives · ×1
+- vacuum tubes · ×1
+- virtual memory · ×1
+- volatile memory · ×1
+- word length · ×1
+- write buffer · ×1
+- { { Computer bus } } · ×1
+- { { Optical disc } } · ×1
+

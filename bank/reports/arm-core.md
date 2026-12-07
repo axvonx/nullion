@@ -199,3 +199,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/arm-core.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:10 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Blizzard, Cortex-A17, ARM7EJ-S, ARM966E-S, ARM968E-S, ARM996HS, Avalanche, Cortex-A12, Cortex-A34, Cortex-M52, Cortex-R52+, Cortex-R82, Denver 2, FA626, FA626TE, FA726TE, FMP626TE, Falkor, FA606TE, Hurricane, K12, Krait, Lightning, Marvell PJ4, Qualcomm Oryon, Scorpion.
+- Folded into an existing answer as an alias (5): ARM Cortex-A15 -> Cortex-A15, ARM Cortex-A5 -> Cortex-A5, ARM Cortex-A7 -> Cortex-A7, ARM Cortex-A8 -> Cortex-A8, ARM Cortex-A9 -> Cortex-A9.
+- Rejected to design/inbox-rejected/arm-core.md: 7.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Mongoose (Bare 'Mongoose' is ambiguous and no source ties it to an ARM core; Samsung's core is 'Exynos M1' (codename Mongoose), so it is at best an alias of the Exynos M entries.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): A64FX, ARM Cortex-A12, ARM Cortex-A17, ARM600, ARM610, ARM710, ARM710T, ARM8, Arm C1, Marvell Sheeva, Qualcomm Krait, X-Gene, Broadcom Brahma-B15, HiSilicon TaiShan v110, Qualcomm Scorpion, Exynos M1, Exynos M3.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/arm-core.md: 0.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).

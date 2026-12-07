@@ -13,6 +13,13 @@ A website or app whose main business is selling goods to people online, current 
 - first-party digital storefronts: Steam, GOG, Epic Games Store, App Store, Google Play
 - defunct online shops: Webvan, Pets.com, eToys, Boo.com, Kozmo.com
 
+## Main sources
+- Defunct websites: lists shut-down websites including retail sites (706 names new to the bank)
+- Online retailers of the United States: covers general online retailers that sell via marketplace models (644 names new to the bank)
+- Discount stores of the United States: discount chains with online storefronts (233 names new to the bank)
+- Online marketplaces of the United States: lists US online marketplaces directly (204 names new to the bank)
+- Superstores in the United States: big-box chains with online stores (155 names new to the bank)
+
 ## In
 - Online storefronts of big retail chains (Walmart, Target, Best Buy), accepted by brand name. Each has a notable online store, so none falls under "no notable online store".
 - Specialty and tech retailers selling to consumers or hobbyists (Newegg, Digi-Key, Mouser, B&H, Chewy).

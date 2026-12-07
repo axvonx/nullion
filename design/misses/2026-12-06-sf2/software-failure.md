@@ -1,0 +1,131 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## software-failure · Name a software failure
+- About AdChoices · ×1
+- About Us · ×1
+- Airbus A350 · ×1
+- Ariane 4 · ×1
+- Ariane flight V88 · ×1
+- Artificial Intelligence · ×1
+- Augmented Reality · ×1
+- Bank of Queensland · ×1
+- Becton Dickinson · ×1
+- Beresheet · ×1
+- Black Monday of 1987 · ×1
+- Boeing 737 Next Generation · ×1
+- Boeing 787 Dreamliner · ×1
+- Bombardier CRJ-200 · ×1
+- British Post Office scandal · ×1
+- Bubble Bobble Revolution · ×1
+- Buyer’s Guides · ×1
+- CIO · ×1
+- CSO · ×1
+- Canada Revenue Agency · ×1
+- CareFusion · ×1
+- Category:Computer security exploits · ×1
+- Cloud Computing · ×1
+- Collaboration Software · ×1
+- Collins Aerospace · ×1
+- Commercial Content · ×1
+- Computer Weekly · ×1
+- Cookie Policy · ×1
+- Copyright Notice · ×1
+- Corrupted Blood incident · ×1
+- CryoSat-1 · ×1
+- Data Center · ×1
+- Dharan barracks · ×1
+- Editorial Ethics Policy · ×1
+- Edwards Air Force Base · ×1
+- Emerging Technology · ×1
+- Enterprise Applications · ×1
+- European Space Agency · ×1
+- Eve Online · ×1
+- F-22 Raptors · ×1
+- Foundry Careers · ×1
+- Gemini 4 · ×1
+- Gemini 5 · ×1
+- Generative AI · ×1
+- Google News · ×1
+- Guitar Hero II · ×1
+- Hickam AFB · ×1
+- House of Lords · ×1
+- Hybrid and Remote Work · ×1
+- IT Leadership · ×1
+- IT Management · ×1
+- IT Operations · ×1
+- International Date Line · ×1
+- Iraqi Al-Husayn missile · ×1
+- Jet Set Willy · ×1
+- Kadena Air Base · ×1
+- Knight Capital Group · ×1
+- Lockheed YF-22 · ×1
+- London Ambulance Service § Innovation · ×1
+- Manual of Style for standalone lists · ×1
+- Mars Global Surveyor · ×1
+- Mars Pathfinder · ×1
+- Matt Lake · ×1
+- Medtronic · ×1
+- Member Preferences · ×1
+- Minus World · ×1
+- MissingNo · ×1
+- Moth in the machine · ×1
+- Multidata Systems International · ×1
+- Network World · ×1
+- New Zealand · ×1
+- Nintendo DS · ×1
+- Office Suites · ×1
+- Open Source · ×1
+- Operating Systems · ×1
+- Phobos program · ×1
+- PlayStation 2 · ×1
+- PlayStation Underground · ×1
+- Pokémon Red and Blue · ×1
+- Privacy Settings · ×1
+- Productivity Software · ×1
+- Read full bio · ×1
+- RuneScape · ×1
+- Russian Space Research Institute · ×1
+- Schiaparelli Mars lander · ×1
+- Smart ship USS Yorktown · ×1
+- Sony BMG · ×1
+- Sony BMG copy protection rootkit scandal · ×1
+- Spanair crash of 2008 · ×1
+- SpringBoard · ×1
+- Super Mario Bros · ×1
+- Terms of Service · ×1
+- Time formatting and storage bugs · ×1
+- Toyota's electronic throttle control system · ×1
+- Trinity patch · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Valgrind · ×1
+- Van Zant · ×1
+- Vancouver Stock Exchange · ×1
+- Vendors and Providers · ×1
+- Viewtiful Joe 2 · ×1
+- World of Warcraft · ×1
+- Xbox 360 · ×1
+- ZX Spectrum · ×1
+- Zenit-3SL · ×1
+- became unresponsive · ×1
+- cascading failure · ×1
+- concurrent software · ×1
+- crashed into the Mull of Kintyre · ×1
+- editing the page · ×1
+- electric scooters · ×1
+- engine control computer · ×1
+- guitar controllers · ×1
+- he alerted Intel · ×1
+- impossible to complete · ×1
+- improve this article · ×1
+- integer overflow · ×1
+- path concatenation · ×1
+- priority inversion · ×1
+- radiation therapy · ×1
+- red ring of death · ×1
+- reliable sources · ×1
+- software error of a MIM-104 Patriot · ×1
+- stop working altogether · ×1
+- the Earth's rotation relative to the fixed stars · ×1
+- the empty string · ×1
+- © 2026 FoundryCo · ×1

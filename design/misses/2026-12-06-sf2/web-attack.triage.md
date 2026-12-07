@@ -1,0 +1,139 @@
+# Missed-guess triage: web-attack.md (2026-12-06)
+
+## web-attack · Name a web attack
+
+- ABOUT (×1): not an answer: A website navigation label, not an attack.
+- Abuse of Functionality (×1): **to the Inbox** as Abuse of Functionality (race): A named attack class in web security threat classifications, covering misuse of legitimate application features.
+- Abuse of Functionality by Colin Watson (×1): the model's name 'Abuse of Functionality' is **in the Inbox only: still rejected in play**: Same named attack class; the author credit does not change the entry.
+- Arbitrary code execution (×1): not an answer: A generic impact of many vulnerabilities, not a named class or technique.
+- Become a corporate supporter (×1): not an answer: A website call to action, not an attack.
+- Binary Planting (×1): not an answer: A local DLL/search-path technique, not an attack on web applications or HTTP services.
+- Blind XPath Injection (×1): **to the Inbox** as Blind XPath Injection (leak): A real injection technique against XPath queries in web applications, documented by OWASP.
+- Bredolab botnet (×1): not an answer: A botnet, not an attack technique.
+- Broker injection (×1): not an answer: Not a recognised named web attack; unsure.
+- Browser hijacking (×1): not an answer: Malware that alters a user's browser settings, not an attack on web applications or HTTP services.
+- Browser security (×1): not an answer: A general field, not an attack.
+- Brute Force Attack (×1): **to the Inbox** as Brute force attack (off-by-one): A standard technique for guessing credentials against web logins and HTTP services.
+- Buffer Overflow Attack (×1): **to the Inbox** as Buffer overflow (off-by-one): A named memory-corruption attack class that is used against HTTP services and web servers.
+- Buffer Overflow via Environment Variables (×1): not an answer: A local setuid exploitation technique, not specific to web applications or HTTP services.
+- CONTACT (×1): not an answer: A website page label, not an attack.
+- CORS OriginHeaderScrutiny (×1): not an answer: Not confidently a recognised named web attack; unsure.
+- CORS RequestPreflightScrutiny (×1): not an answer: Not confidently a recognised named web attack; unsure.
+- CORS RequestPreflightScrutiny by Dominique RIGHETTO (×1): not an answer: Not confidently a recognised named web attack; unsure.
+- CSV Injection by Timo Goosen (×1): the model's name 'CSV injection' is already in the bank: A real attack, also called formula injection, that abuses spreadsheet exports from web applications.
+- Cache Poisoning by Weilin Zhong (×1): the model's name 'Cache poisoning' is already in the bank: A real web attack that abuses HTTP caches to serve malicious responses.
+- Cache timing attack (×1): not an answer: A general CPU side-channel attack, not specific to web applications or HTTP services.
+- Cash Overflow (×1): not an answer: Not a recognised named web attack.
+- Cash Overflow by psiinon (×1): not an answer: Not a recognised named web attack.
+- Clickjacking by Gustav Rydstedt (×1): the model's name 'Clickjacking' is already in the bank: A well-known UI redress attack on web pages, with the author credit ignored.
+- Client-side web security exploits (×1): not an answer: A broad category rather than a named class or technique.
+- Code Injection by Weilin Zhong (×1): the model's name 'Code Injection' is already in the bank: A standard web attack class (WASC) where attacker-supplied code is executed by the application.
+- Command Injection by Weilin Zhong (×1): the model's name 'Command Injection' is already in the bank: A well-known web attack class where attacker input is passed to a system shell.
+- Comment Injection Attack (×1): not an answer: Not a recognised named web attack class or technique; unsure.
+- Comment Injection Attack by Weilin Zhong (×1): not an answer: Not a recognised named web attack class or technique; unsure.
+- Community (×1): not an answer: Not an attack; a group of people or a term unrelated to web attacks.
+- Content Security Policy (×1): not an answer: A browser defence mechanism, not an attack.
+- Content Spoofing (×1): **to the Inbox** as Content Spoofing (leak): A named WASC web attack class where attackers inject misleading content into a page.
+- Content Spoofing by Andrew Smith (×1): the model's name 'Content Spoofing' is **in the Inbox only: still rejected in play**: A named WASC web attack class where attackers inject misleading content into a page.
+- Controls (×1): not an answer: Generic term, not a named web attack.
+- Cookiemonster attack (×1): not an answer: Unsure whether this is a recognised named cookie attack.
+- Credential stuffing by Neal Mueller (×1): the model's name 'Credential Stuffing' is already in the bank: A widely documented web attack reusing leaked username and password pairs against login forms.
+- Cross Frame Scripting (×1): **to the Inbox** as Cross-Frame Scripting (leak): A named web attack exploiting frames to act across origins (XFS).
+- Cross Frame Scripting by Rezos (×1): the model's name 'Cross-Frame Scripting' is **in the Inbox only: still rejected in play**: A named web attack exploiting frames to act across origins (XFS).
+- Cross Site History Manipulation (×1): **to the Inbox** as Cross-Site History Manipulation (race): A named browser history abuse attack (CSHM) against web applications.
+- Cross Site Tracing (×1): **to the Inbox** as Cross-Site Tracing (leak): A named HTTP attack abusing the TRACE method (XST).
+- Cross-User Defacement (×1): **to the Inbox** as Cross-User Defacement (race): A named WASC web attack class where one user's view of a page is defaced by another.
+- Cross-site cooking (×1): **to the Inbox** as Cross-Site Cooking (race): A named cookie-manipulation web attack from cross-site sources.
+- Cross-site tracing (×1): already added to the Inbox earlier in this run: A named HTTP attack abusing the TRACE method (XST).
+- Cryptanalysis (×1): not an answer: A general cryptographic practice, not a named web attack.
+- Custom Special Character Injection (×1): not an answer: Not a recognised named web attack class or technique; unsure.
+- Custom Special Character Injection by Rezos (×1): not an answer: Not a recognised named web attack class or technique; unsure.
+- Denial of Service (×1): **to the Inbox** as Denial of Service (off-by-one): A standard class of attack that makes a service unavailable, including web services.
+- Denial of Service by Nsrav (×1): the model's name 'Denial of Service' is **in the Inbox only: still rejected in play**: A standard class of attack that makes a service unavailable, including web services.
+- Direct Dynamic Code Evaluation (×1): **to the Inbox** as Direct Dynamic Code Evaluation (leak): A named CWE/WASC class (eval injection) where attacker input is evaluated as code.
+- Double encoding (×1): **to the Inbox** as Double Encoding (leak): A named evasion technique that encodes input twice to bypass web filters.
+- Downgrade attack (×1): **to the Inbox** as Downgrade attack (leak): Forces a client and server to fall back to weaker protocol versions or ciphers, such as in TLS/HTTPS.
+- EVENTS (×1): not an answer: Not an attack class; it is a generic word or a DOM/event-related term.
+- Edit on GitHub (×1): not an answer: A documentation UI link, not an attack.
+- Email injection (×1): **to the Inbox** as Email injection (leak): Injects extra mail headers or recipients through web forms that build email messages.
+- Embedding Null Code (×1): not an answer: Not a recognised named attack; it does not match a known technique.
+- Embedding Null Code by Nsrav (×1): not an answer: Not a recognised named attack; the attribution does not match any known technique.
+- Evil twin (×1): not an answer: A Wi-Fi access point impersonation attack, not a web attack.
+- Execution After Redirect (×1): **to the Inbox** as Execution After Redirect (race): A web vulnerability where code keeps running after a redirect response is sent, exposing protected content.
+- FREAK (×1): **to the Inbox** as FREAK (race): A TLS downgrade attack that forces export-grade RSA keys, affecting HTTPS services.
+- Forced browsing (×1): **to the Inbox** as Forced browsing (leak): Guesses URLs to reach unlinked or restricted web content directly.
+- Form action hijacking (×1): **to the Inbox** as Form action hijacking (race): Injected markup changes a form's action URL so submitted data goes to an attacker.
+- Form action hijacking by Robert Gilbert (×1): the model's name 'Form action hijacking' is **in the Inbox only: still rejected in play**: Names the same form action hijacking technique; the attribution is not part of the name.
+- Form grabbing (×1): **to the Inbox** as Form grabbing (race): Browser-side theft of data typed into web forms, often by malware or injected scripts.
+- Format string attack (×1): not an answer: A real attack class, but it targets printf-style code in general rather than web applications or HTTP services specifically.
+- Frame injection (×1): **to the Inbox** as Frame injection (leak): Injects a hostile iframe or frame into a web page to load or overlay untrusted content.
+- Full Path Disclosure (×1): **to the Inbox** as Full Path Disclosure (race): A web information disclosure flaw where error messages reveal server file system paths.
+- Function Injection (×1): not an answer: Not a recognised named web attack; it is too generic and not an established term.
+- General Disclaimer (×1): not an answer: A legal notice, not an attack.
+- HITL Dialog Forging (×1): not an answer: Not a recognised named attack; the term is not an established web attack class.
+- HOME (×1): not an answer: A common word or environment variable, not an attack.
+- HTTP header injection (×1): **to the Inbox** as HTTP header injection (leak): Injects CR/LF or extra headers into HTTP responses through unsanitised input.
+- HTTP/2 Reset Attack (×1): **to the Inbox** as HTTP/2 Rapid Reset attack (race): A denial-of-service attack abusing HTTP/2 stream cancellation, known as Rapid Reset (CVE-2023-44487).
+- HTTP/2 Reset Attack by Vaibhav Malik (×1): the model's name 'HTTP/2 Rapid Reset attack' is **in the Inbox only: still rejected in play**: Names the same HTTP/2 Rapid Reset attack; the attribution is not part of the name.
+- History sniffing (×1): **to the Inbox** as History sniffing (race): Infers a user's visited sites by detecting styled visited links in the browser.
+- IDN homograph attack (×1): **to the Inbox** as IDN homograph attack (leak): Uses visually identical internationalised domain names to impersonate legitimate websites.
+- IP Spoofing via HTTP Headers (×1): **to the Inbox** as IP spoofing via HTTP headers (leak): Forging client IP via headers like X-Forwarded-For is a documented technique against web apps.
+- IP Spoofing via HTTP Headers by Ahmadreza Parsizadeh (×1): the model's name 'IP spoofing via HTTP headers' is **in the Inbox only: still rejected in play**: Same documented technique; the author credit is not part of the name.
+- Injection exploits (×1): **to the Inbox** as Injection (off-by-one): Injection is the broad named class of web attacks (OWASP A03).
+- Inter-protocol exploitation (×1): not an answer: Not a clearly established named web attack class.
+- Internet security (×1): not an answer: A general field, not a named attack.
+- Log Injection (×1): **to the Inbox** as Log injection (leak): Named injection class (CWE-117) that abuses logging of web input.
+- MCP Tool Poisoning (×1): **to the Inbox** as MCP tool poisoning (heisenbug): Named attack on HTTP-based Model Context Protocol servers via malicious tool metadata.
+- MCP Tool Poisoning by kOaDT (×1): the model's name 'MCP tool poisoning' is **in the Inbox only: still rejected in play**: Named attack on HTTP-based Model Context Protocol servers; the author credit is not part of the name.
+- Man-in-the-browser attack (×1): **to the Inbox** as Man-in-the-browser attack (leak): Named browser-side attack that manipulates web sessions.
+- Manipulator-in-the-Middle attack (×1): not an answer: Playful substitution of Man-in-the-middle, not a real named attack.
+- Mass assignment vulnerability (×1): the model's name 'Mass assignment' is already in the bank: Named web vulnerability class (OWASP API6) where request fields bind to model attributes.
+- Microsoft Support Diagnostic Tool (×1): not an answer: A Microsoft diagnostic utility, not an attack.
+- Mobile code invoking untrusted mobile code (×1): not an answer: A CERT Java coding guideline title, not a named attack.
+- Mobile code non-final public field (×1): not an answer: A CERT Java coding guideline title, not a named attack.
+- Mobile code object hijack (×1): not an answer: A CERT Java coding guideline title, not a named attack.
+- Open Redirect by Dmytro Knivets (×1): the model's name 'Open redirect' is already in the bank: Named web vulnerability class where apps redirect users to attacker-chosen URLs; the author credit is not part of the name.
+- PRIVACY (×1): not an answer: A general concept, not an attack.
+- Parameter Delimiter (×1): not an answer: Not a recognised named attack.
+- Password Spraying Attack (×1): the model's name 'Password spraying' is already in the bank: Named credential attack against web login and HTTP authentication services.
+- Password Spraying Attack by Rishu Ranjan (×1): the model's name 'Password spraying' is already in the bank: Named credential attack against web login and HTTP authentication services; the author credit is not part of the name.
+- Path traversal attack (×1): the model's name 'Path traversal' is already in the bank: Common named web attack (directory traversal) reading files outside the web root.
+- Prompt injection (×1): **to the Inbox** as Prompt injection (npe): Named attack class on LLM-integrated web applications (OWASP LLM01).
+- Qrljacking (×1): **to the Inbox** as QRLJacking (heisenbug): Named attack hijacking web-based sessions by abusing QR-code login flows.
+- RSQL Injection (×1): **to the Inbox** as RSQL injection (heisenbug): Named injection attack against RSQL query parsing in web APIs.
+- RSQL Injection by David Utón (×1): the model's name 'RSQL injection' is **in the Inbox only: still rejected in play**: Named injection attack against RSQL query parsing in web APIs; the author credit is not part of the name.
+- Reflected DOM Injection (×1): **to the Inbox** as Reflected DOM injection (race): A named DOM-based injection class from Amit Klein's DOM XSS research, known mainly to specialists.
+- Regular expression Denial of Service (×1): **to the Inbox** as Regular expression denial of service (leak): ReDoS is a named technique that abuses backtracking in web input validation, fairly well known to security-minded players.
+- Repudiation Attack (×1): not an answer: Repudiation is a STRIDE threat category rather than a named web attack technique.
+- Resource Injection (×1): **to the Inbox** as Resource injection (race): CAPEC-240 defines Resource Injection, where attackers control resource identifiers used by an application.
+- SITEMAP (×1): not an answer: SITEMAP is an HTTP/WebDAV method or file name, not an attack.
+- Self-XSS (×1): **to the Inbox** as Self-XSS (leak): Self-XSS is a named social-engineering variant of cross-site scripting, fairly familiar to web security players.
+- Server Side Request Forgery by Eoftedal (×1): the model's name 'Server-Side Request Forgery' is already in the bank: SSRF is a common, named web attack; the attribution does not change the attack's identity.
+- Server-Side Includes (×1): **to the Inbox** as Server-Side Includes (leak): Server-Side Includes injection is a named web attack class, known to many but not most players.
+- Session Prediction (×1): **to the Inbox** as Session prediction (race): Named in the WASC Threat Classification as attacking predictable session identifiers.
+- Session fixation by mwood (×1): the model's name 'Session fixation' is already in the bank: Session fixation is a named web attack; the attribution does not change its identity.
+- Session poisoning (×1): not an answer: Not a recognised standard name for a web attack; unsure.
+- Setting Manipulation (×1): not an answer: Unsure whether this is an established named web attack class.
+- Snarfing (×1): not an answer: Snarfing refers to Bluetooth data theft, not a web application attack.
+- Special Element Injection (×1): not an answer: Not an established named web attack; unsure.
+- Spoofed URL (×1): not an answer: A generic description, not a named attack class.
+- This list may not reflect recent changes (×1): not an answer: A stray sentence, not an attack.
+- Traffic flood (×1): not an answer: A generic description of denial of service, not a named class.
+- Trojan Horse (×1): not an answer: Trojan Horse is a type of malware, not a web attack.
+- Trojan Source (×1): not an answer: Trojan Source targets source code rendering via Unicode bidi characters, not web applications.
+- Unicode Encoding (×1): not an answer: A broad, generic topic rather than a named attack class.
+- Vulnerabilities (×1): not an answer: A general term for weaknesses, not an attack.
+- Web Parameter Tampering (×1): **to the Inbox** as Web parameter tampering (race): A named class in the WASC Threat Classification, covering manipulation of request parameters.
+- Web Service Amplification Attack (×1): not an answer: Not an established named attack; unsure.
+- Web Service Amplification Attack by Thomas Vissers (×1): not an answer: Not an established named attack; unsure.
+- Web security exploits (×1): not an answer: A generic phrase, not a named attack class.
+- Web shell (×1): **to the Inbox** as Web shell (leak): A web shell is a named backdoor technique where an attacker uploads a script to a web server to run commands remotely.
+- Web shells (×1): the model's name 'Web shell' is **in the Inbox only: still rejected in play**: Plural of the named web shell backdoor technique.
+- Web skimming (×1): **to the Inbox** as Web skimming (race): A named attack that injects malicious JavaScript into checkout pages to steal payment data, also called Magecart or formjacking.
+- Web threat (×1): not an answer: A generic term for any threat to the web, not a named class or technique of attack.
+- Windows ::DATA Alternate Data Stream (×1): not an answer: An NTFS file-storage feature, not a web attack.
+- XML external entity attack (×1): **to the Inbox** as XML external entity (XXE) attack (leak): A named class of attack that abuses XML parsers to read local files or make server-side requests.
+- XSS in Converting File Content to Text (×1): not an answer: A specific vulnerability instance, not a named class or technique of attack.
+- XSS in subtitle (×1): not an answer: A specific vulnerability instance, not a named class or technique of attack.
+- XSS in subtitle by Mohammad MortazaviZade (×1): not an answer: A specific vulnerability report, not a named class or technique of attack.
+- instructions how to enable JavaScript in your web browser (×1): not an answer: Not an attack; it is a joke or off-topic answer.

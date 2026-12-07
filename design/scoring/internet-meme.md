@@ -1,0 +1,35 @@
+# Scoring: internet-meme (Name an internet meme)
+
+222 answers (Bit Flip and Works on my machine left out); 136 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 30 (14%) | 6 | 0 |
+| npe | 138 (62%) | 32 | 0 |
+| leak | 10 (5%) | 54 | 0 |
+| race | 14 (6%) | 103 | 0 |
+| heisenbug | 30 (14%) | 27 | 0 |
+
+Same tier as today: 51/222 (23%).
+
+## Off-by-one (30)
+
+Grumpy Cat 6.0* [12005c 0q 0f 0s 0p], Distracted Boyfriend 6.0* [6058c 0q 0f 0s 0p], Rickroll 5.9 [28885c 0q 0f 0s 0p], Press F to pay respects 5.5 [7021c 0q 5f 0s 0p], Doge 5.5 [13730c 0q 2f 0s 0p], It works on my machine 5.3 [0c 0q 0f 0s 0p], Drake Hotline Bling 5.3 [0c 0q 0f 0s 0p], One does not simply walk into Mordor 5.3 [0c 0q 0f 0s 0p], The cake is a lie 5.2 [4669c 0q 0f 0s 0p], This Is Fine 5.2 [0c 0q 0f 0s 0p], Surprised Pikachu 5.1 [0c 0q 0f 0s 0p], Expanding Brain 5.1 [0c 0q 0f 0s 0p], On the Internet, nobody knows you're a dog 5.0 [4825c 0q 0f 0s 0p], Rule 34 5.0* [320248c 0q 0f 0s 0p], Harambe 5.0* [85441c 0q 0f 0s 0p], Success Kid 5.0* [9807c 0q 0f 0s 0p], Ice Bucket Challenge 5.0* [6714c 0q 0f 0s 0p], I use Arch btw 5.0* [0c 0q 1f 1065s 0p], Can it run Crysis 5.0* [0c 0q 0f 0s 0p], Pepe the Frog 4.9 [27742c 0q 1f 0s 0p], It's Over 9000! 4.9 [4264c 0q 0f 0s 0p], Our princess is in another castle! 4.8 [1575c 0q 0f 0s 0p], Amogus 4.8 [40656c 0q 0f 0s 0p], Arrow in the knee 4.7 [3430c 0q 0f 0s 0p], No Nut November 4.7 [28125c 0q 0f 0s 0p], All your base are belong to us 4.7 [14410c 0q 0f 0s 0p], Nyan Cat 4.5 [13626c 0q 19f 0s 0p], How to exit Vim 4.5 [0c 0q 0f 0s 0p], Trollface 4.5 [22853c 0q 0f 0s 0p], Leeroy Jenkins 4.4 [13868c 0q 1f 0s 0p]
+
+## Null pointer exception (138)
+
+Woman yelling at a cat 4.4 [14982c 0q 0f 0s 0p], Lolcat 4.3 [10844c 0q 0f 0s 0p], O RLY? 4.3 [1197c 0q 0f 0s 0p], NPC 4.2 [8248c 0q 0f 0s 0p], Wojak 4.2 [30570c 0q 0f 0s 0p], The Backrooms 4.0* [257084c 0q 0f 0s 0p], 6-7 4.0* [184990c 0q 0f 0s 0p], Morbius Sweep 4.0* [38609c 0q 0f 0s 0p], Gangnam Style 4.0* [28677c 0q 0f 0s 0p], Gigachad 4.0* [23858c 0q 0f 0s 0p], The Most Interesting Man in the World 4.0* [22237c 0q 0f 0s 0p], Florida Man 4.0* [15193c 0q 0f 0s 0p], Hawk Tuah Girl 4.0* [12868c 0q 0f 0s 0p], Storm Area 51 4.0* [11074c 0q 0f 0s 0p], Sandstorm 4.0* [8918c 0q 0f 0s 0p], Harlem Shake 4.0* [7816c 0q 0f 0s 0p], Bad Luck Brian 4.0* [7387c 0q 0f 0s 0p], Keyboard Cat 4.0* [5780c 0q 0f 0s 0p], Charlie Bit My Finger 4.0* [5446c 0q 0f 0s 0p], Rage comic 4.0* [5225c 0q 0f 0s 0p], Chuck Norris facts 4.0* [4511c 0q 0f 0s 0p], DVD screensaver 4.0* [4487c 0q 0f 0s 0p], OK boomer 4.0* [4383c 0q 0f 0s 0p], PC Master Race 4.0* [1484c 0q 0f 0s 0p], Baby Yoda 4.0* [0c 0q 0f 0s 0p], Polandball 3.1 [18233c 0q 0f 0s 0p], The dress 3.0* [89746c 0q 0f 0s 0p], Slender Man 3.0* [48644c 0q 0f 0s 0p], Overly Attached Girlfriend 3.0* [24182c 0q 0f 0s 0p], Goatse.cx 3.0* [20566c 2q 0f 0s 0p], Spooky, Scary Skeletons 3.0* [16157c 0q 0f 0s 0p], Darth Plagueis 3.0* [14374c 0q 0f 0s 0p], Techno Viking 3.0* [14315c 0q 0f 0s 0p], Leave Britney Alone! 3.0* [13288c 0q 0f 0s 0p], Disaster Girl 3.0* [11350c 0q 0f 0s 0p], Yanny or Laurel 3.0* [10343c 0q 2f 0s 0p], Dab 3.0* [8713c 0q 0f 0s 0p], Chuck Testa 3.0* [8642c 0q 0f 0s 0p], Burger King foot lettuce 3.0* [8455c 0q 0f 0s 0p], Nuclear Gandhi 3.0* [7535c 0q 0f 0s 0p], Ligma joke 3.0* [6756c 0q 0f 0s 0p], Flex Tape 3.0* [5810c 0q 0f 0s 0p], PPAP 3.0* [5152c 0q 0f 0s 0p], Diet Coke and Mentos 3.0* [4950c 0q 0f 0s 0p], Planking 3.0* [4712c 0q 0f 0s 0p], Dancing Banana 3.0* [4591c 0q 0f 0s 0p], Tide Pod Challenge 3.0* [4551c 0q 0f 0s 0p], Ohio 3.0* [4183c 0q 0f 0s 0p], Three Wolf Moon 3.0* [3738c 0q 0f 0s 0p], Instagram egg 3.0* [3196c 0q 0f 0s 0p], Johnny Johnny Yes Papa 3.0* [3182c 0q 0f 0s 0p], Live, Laugh, Love 3.0* [2886c 0q 0f 0s 0p], Bottle flipping 3.0* [2779c 0q 0f 0s 0p], I don't know her 3.0* [2570c 0q 0f 0s 0p], It's dangerous to go alone! 3.0* [2498c 0q 0f 0s 0p], Twitch Plays Pokémon 3.0* [2487c 0q 0f 0s 0p], Scumbag Steve 3.0* [2343c 0q 0f 0s 0p], Zoom Cat Lawyer 3.0* [1898c 0q 0f 0s 0p], And they were roommates 3.0* [1723c 0q 0f 0s 0p], First World problem 3.0* [1373c 0q 0f 0s 0p] ...
+
+## Memory leak (10)
+
+The Hands Resist Him 1.9 [7275c 0q 0f 0s 0p], Charlie Charlie challenge 1.9 [10687c 0q 0f 0s 0p], Skibidi Toilet 1.8 [29170c 0q 0f 0s 0p], Engrish 1.8 [5039c 0q 0f 0s 0p], Listenbourg 1.6 [7543c 0q 0f 0s 0p], Omni-Man 1.3 [14343c 0q 0f 0s 0p], Italian brainrot 1.2 [64982c 0q 0f 0s 0p], Wood Sitting on a Bed 1.0* [8278c 0q 0f 0s 0p], Montgomery Brawl 1.0* [6971c 0q 0f 0s 0p], Liz Truss lettuce 0.9 [19542c 0q 0f 0s 0p]
+
+## Race condition (14)
+
+Milk crate challenge 1.8 [1755c 0q 0f 0s 0p], Joseph Ducreux 1.7 [3344c 0q 0f 0s 0p], Dubidubidu 1.6 [1632c 0q 0f 0s 0p], Van Darkholme 1.6 [3163c 0q 0f 0s 0p], Derpy Hooves 1.4 [4189c 0q 0f 0s 0p], Loab 1.2 [4208c 0q 0f 0s 0p], Grass Mud Horse 1.1 [3848c 0q 0f 0s 0p], Stoned Fox 1.0* [4544c 0q 0f 0s 0p], Faz o L 1.0* [3927c 0q 0f 0s 0p], Looking for a Man in Finance 1.0* [2394c 0q 0f 0s 0p], I am Error 1.0* [2310c 0q 0f 0s 0p], Saint Javelin 1.0* [2023c 0q 0f 0s 0p], Throwback Thursday 1.0* [1664c 0q 0f 0s 0p], Lion of Gripsholm Castle 0.8 [3754c 0q 0f 0s 0p]
+
+## Heisenbug (30)
+
+Chug Jug With You 1.8 [962c 0q 0f 0s 0p], Preved 1.6 [569c 0q 0f 0s 0p], Prancercise 1.6 [0c 0q 0f 0s 0p], Bikini bridge 1.6 [552c 0q 0f 0s 0p], You are not immune to propaganda 1.5 [0c 0q 0f 0s 0p], Suntukan sa Ace Hardware 1.1 [394c 0q 0f 0s 0p], Photobombing 1.0* [1160c 0q 0f 0s 0p], Edgar's fall 1.0* [1006c 0q 0f 0s 0p], Never Say No to Panda 1.0* [926c 0q 0f 0s 0p], Nek minnit 1.0* [880c 0q 0f 0s 0p], Pants on the Ground 1.0* [808c 0q 0f 0s 0p], Crungus 1.0* [808c 0q 0f 0s 0p], Real Ultimate Power 1.0* [709c 0q 0f 0s 0p], Ate my balls 1.0* [640c 0q 0f 0s 0p], Pirates versus Ninjas 1.0* [602c 0q 0f 0s 0p], Little Fatty 1.0* [532c 0q 0f 0s 0p], Helicopter Shark 1.0* [499c 0q 0f 0s 0p], Bavovna 1.0* [449c 0q 0f 0s 0p], Mutant Giant Spider Dog 1.0* [223c 0q 0f 0s 0p], No zuo no die 1.0* [220c 0q 0f 0s 0p], Intelligent falling 1.0* [213c 0q 0f 0s 0p], Julio Iglesias meme 1.0* [126c 0q 0f 0s 0p], Pasaron cosas 1.0* [59c 0q 0f 0s 0p], Get Out of My Car 1.0* [0c 0q 0f 0s 0p], The Undertaker vs. Mankind 1.0* [0c 0q 0f 0s 0p], Where's that damn fourth Chaos Emerald? 1.0* [0c 0q 0f 0s 0p], Here lies andy peperony and chease 1.0* [0c 0q 0f 0s 0p], Oolong 1.0* [0c 0q 1f 0s 0p], Garfield Kart 0.8 [998c 0q 0f 0s 0p], Kung Fu Bear 0.0* [186c 0q 0f 0s 0p]
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

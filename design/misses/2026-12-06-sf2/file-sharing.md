@@ -1,0 +1,308 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## file-sharing · Name a file-sharing network or program
+- #507 Ipv6 · ×1
+- #ICanHazPDF · ×1
+- 123Movies · ×1
+- API · ×1
+- Abandonware · ×1
+- Adware · ×1
+- Android · ×1
+- Anna's Archive · ×1
+- Anonymous P2P · ×1
+- Apollon · ×1
+- Archived · ×1
+- Archived copy · ×1
+- Ashwin Navin · ×1
+- BCDC++ · ×1
+- BSD · ×1
+- BSD-3-Clause · ×1
+- BTDigg · ×1
+- BTJunkie · ×1
+- Backup · ×1
+- Beta · ×1
+- BiglyBT · ×1
+- BitComet Wiki · ×1
+- BitLord · ×1
+- BitTorrent 5 · ×1
+- BitchX · ×1
+- Bitcoin · ×1
+- Bitlord · ×1
+- Bram Cohen · ×1
+- Brave · ×1
+- Broad-catching · ×1
+- Broadcatching · ×1
+- Butter Project · ×1
+- C++ · ×1
+- CHANGELOG.md · ×1
+- CLI · ×1
+- Cache · ×1
+- Canada · ×1
+- Category · ×1
+- Centralized · ×1
+- Clients · ×1
+- CocoGnut · ×1
+- Colloquy · ×1
+- Commons · ×1
+- Companies · ×1
+- Concepts · ×1
+- Cross-platform · ×1
+- CuteMX · ×1
+- DAT · ×1
+- DHT · ×1
+- DHT protocol · ×1
+- DNA · ×1
+- Daemon · ×1
+- Darknet · ×1
+- Darkweb · ×1
+- Decentralized · ×1
+- Defunct sites · ×1
+- Demonoid · ×1
+- Disk sharing · ×1
+- Download · ×1
+- ECRS · ×1
+- EZTV · ×1
+- Encryption · ×1
+- Engine · ×1
+- Eric Klinker · ×1
+- Ethereum · ×1
+- ExtraTorrent · ×1
+- Fast extensions · ×1
+- File sharing · ×1
+- Filetopia · ×1
+- FitGirl Repacks · ×1
+- FlashGet · ×1
+- Flashget · ×1
+- Fopnu · ×1
+- Fork · ×1
+- Free software · ×1
+- FreeBSD · ×1
+- Freesite · ×1
+- GNU · ×1
+- GNU LGPL v2.1+ · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GPL-3.0-only · ×1
+- GUI · ×1
+- General · ×1
+- Genre · ×1
+- GetRight · ×1
+- Getright · ×1
+- GitHub · ×1
+- Glossary · ×1
+- Gnotella · ×1
+- Go!Zilla · ×1
+- Gui · ×1
+- Haiku · ×1
+- HexChat · ×1
+- Historic · ×1
+- Hyperlinks · ×1
+- I2P · ×1
+- I2Phex · ×1
+- IPv6 · ×1
+- IRC · ×1
+- Image sharing · ×1
+- JSTOR · ×1
+- Japan · ×1
+- Java · ×1
+- Jumpshare · ×1
+- KCeasy · ×1
+- KDE · ×1
+- KGet · ×1
+- KTorrent 4.0 · ×1
+- KVIrc · ×1
+- Kazaa Lite · ×1
+- KickassTorrents · ×1
+- Kodi · ×1
+- Konversation · ×1
+- LBRY · ×1
+- Latest release · ×1
+- Legal aspects · ×1
+- Legality · ×1
+- Lftp · ×1
+- Libp2p · ×1
+- Library Genesis · ×1
+- License · ×1
+- Linux · ×1
+- LinuxDC++ · ×1
+- LokiTorrent · ×1
+- Lphant · ×1
+- MIT · ×1
+- MLDonkey · ×1
+- MLdonkey · ×1
+- Macintosh · ×1
+- Mactella · ×1
+- Magnet · ×1
+- Magnet Links · ×1
+- Magnet URI · ×1
+- Malware · ×1
+- Manolito · ×1
+- Merkle tree · ×1
+- Metalink · ×1
+- Mininova · ×1
+- Miro · ×1
+- MonoTorrent · ×1
+- MorphOS · ×1
+- Music sharing · ×1
+- Mutella · ×1
+- NAT traversal · ×1
+- Name · ×1
+- Network · ×1
+- Networks · ×1
+- News Releases · ×1
+- Newtella · ×1
+- Nicotine · ×1
+- Nyaa Torrents · ×1
+- OCaml · ×1
+- OS/2 · ×1
+- Objective-C · ×1
+- OnionShare · ×1
+- OpenBitTorrent · ×1
+- OpenFT · ×1
+- OpenWrt · ×1
+- Opera · ×1
+- Opera 12 · ×1
+- Opera Software · ×1
+- Ouroboros · ×1
+- PEERanha · ×1
+- PMS · ×1
+- Pando · ×1
+- Peer exchange · ×1
+- Peer to peer · ×1
+- PeerTracker · ×1
+- PeerTube · ×1
+- Peercasting · ×1
+- People · ×1
+- Pidgin · ×1
+- Pioneers · ×1
+- Platform · ×1
+- Privacy · ×1
+- Private · ×1
+- Private P2P · ×1
+- Program · ×1
+- Proprietary · ×1
+- Protocol · ×1
+- Proxy server · ×1
+- Putlocker · ×1
+- Python · ×1
+- Qtella · ×1
+- RARBG · ×1
+- RIAA · ×1
+- RSS · ×1
+- RSSDler · ×1
+- RShare · ×1
+- Rainberry · ×1
+- Related topics · ×1
+- Release 3.0.2 · ×1
+- Release 3.2.1 · ×1
+- Release 4.1.4 · ×1
+- Release 4.9.3 · ×1
+- Release 6.0 · ×1
+- Review · ×1
+- Robert · ×1
+- Ross Cohen · ×1
+- Router · ×1
+- SCGI · ×1
+- SHA-1 · ×1
+- SHA-2 · ×1
+- SOCKS · ×1
+- SOCKS4-4a-5 · ×1
+- SWT · ×1
+- Sci-Hub · ×1
+- Scour Exchange · ×1
+- Search engine · ×1
+- Search engines · ×1
+- Seedbox · ×1
+- Seedboxes · ×1
+- Shadow library · ×1
+- Share · ×1
+- Singapore · ×1
+- Slashdot · ×1
+- Slyck.com · ×1
+- Software · ×1
+- Solaris · ×1
+- Super-seeding · ×1
+- Suprnova.org · ×1
+- SwapNut · ×1
+- Swapper · ×1
+- TCP · ×1
+- TamilRockers · ×1
+- Technology · ×1
+- Terminology · ×1
+- The Pirate Bay · ×1
+- Ticket #3688 · ×1
+- Timeline · ×1
+- Tixati · ×1
+- Tixati News · ×1
+- Tixati.com · ×1
+- ToadNode · ×1
+- Tonido · ×1
+- Tor · ×1
+- Torrent Project · ×1
+- Torrent file · ×1
+- TorrentFreak · ×1
+- TorrentSpy · ×1
+- Torrents-Time · ×1
+- Torrentz · ×1
+- Tox · ×1
+- Tracker · ×1
+- UDP · ×1
+- UDP tracker · ×1
+- UK · ×1
+- UPnP · ×1
+- USA · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Usenet · ×1
+- Uses · ×1
+- VPN · ×1
+- Version · ×1
+- Vuze 4.6.0.0 · ×1
+- Vuze [ j ] · ×1
+- Wayback Machine · ×1
+- Web API · ×1
+- Web hosting · ×1
+- Web interface · ×1
+- Web seeding · ×1
+- WebRTC · ×1
+- Website · ×1
+- WeeChat · ×1
+- Weekly · ×1
+- What.CD · ×1
+- Windows · ×1
+- WireShare · ×1
+- XDCC · ×1
+- XNap · ×1
+- XoloX · ×1
+- Xunlei · ×1
+- YIFY · ×1
+- YouTorrent · ×1
+- YourBittorrent · ×1
+- Z-Library · ×1
+- aXXo · ×1
+- anonymous · ×1
+- back-end · ×1
+- decentralized · ×1
+- external · ×1
+- hijackware · ×1
+- iOS · ×1
+- isoHunt · ×1
+- libTorrent · ×1
+- libtorrent · ×1
+- mIRC · ×1
+- macOS · ×1
+- metalink · ×1
+- modifications · ×1
+- newspapers · ×1
+- obfuscation · ×1
+- peer-to-peer · ×1
+- protocols · ×1
+- ruTracker.org · ×1
+- synthesis · ×1
+- trackers · ×1
+- uTorrent Pro · ×1
+- verifying · ×1
+- z/OS · ×1
+- µTP · ×1
+- μTP · ×1
+- ↑ "Tixati.com · ×1

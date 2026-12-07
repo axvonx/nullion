@@ -1,0 +1,30 @@
+# Rejected from the javascript-engine Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Mocha (suggested: race) — Mocha is a test framework, not an engine (the original Mocha was Netscape's engine, but this line is the framework).
+- ActionScript (suggested: leak) — ActionScript is a language, not an engine.
+- Bun (suggested: leak) — Bun is a runtime built on JavaScriptCore; runtimes are out of scope.
+- J2V8 (suggested: race) — J2V8 is Java bindings for V8, not an engine itself.
+- Jaxer (suggested: race) — Jaxer is a server-side platform built on SpiderMonkey, not an engine.
+- JaegerMonkey | JägerMonkey (suggested: race) — JaegerMonkey was a SpiderMonkey JIT compiler, an engine internal part.
+- Nitro (suggested: race) — Nitro is the name of JavaScriptCore's JIT, an internal part.
+- Spiderfire (suggested: heisenbug) — Spiderfire is a runtime built on SpiderMonkey, not an engine.
+- StarlingMonkey (suggested: race) — StarlingMonkey is a WebAssembly component runtime built on SpiderMonkey.
+- TraceMonkey (suggested: heisenbug) — TraceMonkey was a SpiderMonkey tracing JIT, an engine internal part.
+- LLRT (suggested: leak) — LLRT is an AWS Lambda runtime built on QuickJS, not an engine.
+- txiki.js (suggested: leak) — txiki.js is a runtime built on QuickJS, not an engine.
+- WinterJS | wasmer/winterjs (suggested: race) — WinterJS is a server runtime built on SpiderMonkey, not an engine.
+- workerd (suggested: leak) — workerd is Cloudflare's runtime built on V8, not an engine.
+
+## 2026-12-07
+
+- akakist (suggested: heisenbug) — GitHub user handle, not an engine name.
+- bga (suggested: heisenbug) — Author handle, not an engine.
+- bkil (suggested: heisenbug) — Author handle, not an engine.
+- J2V8 | https://github.com/eclipsesource/J2V8 (suggested: heisenbug) — J2V8 is Java bindings for V8, not an engine itself.
+- https://github.com/ferus-web/bali (suggested: heisenbug) — A URL, not a typeable name; the engine would be Bali.
+- https://github.com/vercel-labs/scriptc (suggested: heisenbug) — A URL, not a typeable engine name.
+- zoo.js.org (suggested: heisenbug) — A website domain, not an engine.

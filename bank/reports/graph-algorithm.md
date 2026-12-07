@@ -80,3 +80,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): Warshall's algorithm -> Floyd-Warshall algorithm, Uniform-cost search -> Dijkstra's algorithm, Kuhn's algorithm -> Hungarian algorithm.
 - Rejected to design/inbox-rejected/graph-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): PBFS (Parallel BFS is a variant/implementation of breadth-first search, and 'PBFS' is an abbreviation alias of a generic parallel variant rather than a distinct well-known named algorithm; treat as alias of breadth-first search.))
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Best-first search, Biconnected components, Bridges, Chaitin's algorithm, Color-coding, Greedy coloring, K-core decomposition, Euler tour technique, Fluid Communities, GYO algorithm, Gale–Shapley algorithm, Hubs and authorities, Hyperlink-Induced Topic Search, K shortest path routing, Label propagation, Malhotra-Kumar-Maheshwari blocking flow algorithm, MaxCliqueDyn, Recursive Largest First algorithm, Schorr-Waite algorithm, Stable marriage algorithm, Transit node routing, Critical path method, Yen's k-shortest paths, SimRank, B*.
+- Folded into an existing answer as an alias (2): Munkres algorithm -> Hungarian algorithm, Planarity testing -> Hopcroft-Tarjan planarity testing.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 77.
+- Left for you in the Inbox: 45 (45 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:20 UTC (Sonnet; precision check 7/10, second sample 5/6; flagged (stayed in the Inbox): Deutsch–Schorr–Waite algorithm (DSW is a graph marking/pointer-reversal traversal used in garbage collection; it is a graph traversal algorithm on the heap graph, but it computes marking rather than a graph property/path/tree/flow/matching; borderline, rejected as a GC technique.); Bipartite matching (Generic problem name, not a named algorithm; Hopcroft-Karp and the Hungarian algorithm are the named ones.); Matula–Beck smallest-last coloring (Graph colouring heuristic; the scope excludes graph colouring problems, and the listed source line is a NetworkX strategy function name (strategy_smallest_last), not a graph property/path/tree/flow/matching algorithm.); PANTHER (PANTHER is a path-sampling similarity measure; the NetworkX listing is the function panther_similarity, not a named algorithm for a graph property or path. Borderline, but it's a function binding, and the Wikipedia PANTHER article is a namesake.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): PBFS -> breadth-first search, Maximum weight matching -> Edmonds' blossom algorithm, Minimum weight matching -> Edmonds' blossom algorithm, Euler cycle -> Hierholzer's algorithm, Eulerian path -> Hierholzer's algorithm.
+- Rejected to design/inbox-rejected/graph-algorithm.md: 111.
+- Left for you in the Inbox: 114 (108 unsure, 6 titles to name, 0 clash with a tiered name).

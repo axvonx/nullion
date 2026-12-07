@@ -1,0 +1,120 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## collision-detection-algorithm · Name a collision detection algorithm
+- Actions per minute · ×1
+- Advance and secure · ×1
+- Artificial Intelligence · ×1
+- Axis-Align Bounding Boxes · ×1
+- Bentley–Ottmann algorithm · ×1
+- Boolean operations on polygons · ×1
+- Bounding boxes and their usage · ×1
+- Capture the flag · ×1
+- Capture the flag Advance and secure · ×1
+- Carrier-sense multiple access with collision detection · ×1
+- Centroidal Voronoi tessellation · ×1
+- Character class Healer · ×1
+- Character creation · ×1
+- Chazelle polyhedron · ×1
+- Cheating Wallhacking · ×1
+- Closest pair of points problem · ×1
+- Collision detection · ×1
+- Collision detection in CSS animations · ×1
+- Collision response · ×1
+- Computer graphics algorithms · ×1
+- Damage over time · ×1
+- Damage per second · ×1
+- Deathmatch Gun Game · ×1
+- Delaunay tessellation field estimator · ×1
+- Destructible environment · ×1
+- Difficulty level · ×1
+- Dynamic difficulty · ×1
+- Experience point · ×1
+- Fixed-radius near neighbors · ×1
+- Geographic information systems · ×1
+- Gilbert-Johnson-Keerthi distance algorithm · ×1
+- Gilbert–Johnson–Keerthi distance algorithm · ×1
+- Gilbert–Pollak conjecture · ×1
+- Godot Physics Collision · ×1
+- Gradient pattern analysis · ×1
+- Greedy geometric spanner · ×1
+- How to Avoid a Collision · ×1
+- Instance dungeon · ×1
+- Katchalski-Katzir algorithm · ×1
+- King of the hill · ×1
+- Kingmaker scenario · ×1
+- Kiting Crowd control · ×1
+- Last man standing · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Line-cylinder intersection · ×1
+- Line–sphere intersection · ×1
+- List of numerical computational geometry topics · ×1
+- Lubachevsky–Stillinger algorithm · ×1
+- Midpoint circle algorithm · ×1
+- Mini-map Automap · ×1
+- Minimum bounding box algorithms · ×1
+- Minimum bounding rectangle · ×1
+- Minimum-diameter spanning tree · ×1
+- Monster infighting · ×1
+- Multiplayer Hotseat · ×1
+- Multiple line segment intersection · ×1
+- Möller–Trumbore intersection algorithm · ×1
+- Non-player character · ×1
+- Non-player character Artificial Intelligence · ×1
+- Nonlinear gameplay · ×1
+- Open Dynamics Engine · ×1
+- Oriented Bounding Boxes · ×1
+- Persistent world · ×1
+- Planar straight-line graph · ×1
+- Plane–plane intersection · ×1
+- Player character · ×1
+- Point of no return · ×1
+- Probability of kill · ×1
+- Progressive-iterative approximation method · ×1
+- Q_COLLIDE · ×1
+- Quick time event · ×1
+- Ramer–Douglas–Peucker algorithm · ×1
+- Random encounter · ×1
+- Rectilinear Steiner tree · ×1
+- Researchers in geometric algorithms · ×1
+- SODA'98 · ×1
+- Saved game Quicksaving · ×1
+- Sequence breaking · ×1
+- Six degrees of freedom · ×1
+- Spawning Spawn point · ×1
+- Strafing bunny hop · ×1
+- Surface-to-surface intersection problem · ×1
+- This list may not reflect recent changes · ×1
+- Time trial Time attack · ×1
+- Timekeeping Real-time · ×1
+- Tool-assisted speedrun · ×1
+- Unity 3D Collision · ×1
+- Vertex enumeration problem · ×1
+- Virtual economy Gold sink · ×1
+- Visvalingam–Whyatt algorithm · ×1
+- Warp Fast travel · ×1
+- Weighted Voronoi diagram · ×1
+- Wolfram Demonstrations Project · ×1
+- a posteriori · ×1
+- a priori · ×1
+- adding citations to reliable sources · ×1
+- axis-aligned bounding boxes · ×1
+- bottomless pit · ×1
+- bounding volume · ×1
+- bunny hop · ×1
+- citation needed · ×1
+- data structure · ×1
+- fighting game · ×1
+- game design · ×1
+- game mechanics · ×1
+- game studies · ×1
+- guide to writing better articles · ×1
+- help improve it · ×1
+- improve it · ×1
+- make it understandable to non-experts · ×1
+- roll back · ×1
+- root finder · ×1
+- scene graph · ×1
+- separating planes theorem · ×1
+- talk page · ×1
+- video games · ×1

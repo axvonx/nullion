@@ -1,0 +1,1816 @@
+# Missed-guess triage: typeface.md (2026-12-07)
+
+## typeface · Name a font or typeface
+
+- Lao UI (×1): already in the bank
+- MV Boli (×1): already in the bank
+- Academy Engraved LET Plain:1.0 16.0d1e1 (×1): not an answer: Plain is a style of the family Academy Engraved LET, not a family name.
+- Accessories (×1): not an answer: A generic word and a macOS folder name, not a typeface.
+- Adelle Sans Devanagari Bold 20.0d1e3 (×1): not an answer: Bold is a weight of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Extrabold 20.0d1e3 (×1): not an answer: Extrabold is a weight of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Heavy 20.0d1e3 (×1): not an answer: Heavy is a weight of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Light 20.0d1e3 (×1): not an answer: Light is a weight of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Regular 20.0d1e3 (×1): not an answer: Regular is a style of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Semibold 20.0d1e3 (×1): not an answer: Semibold is a weight of the family Adelle Sans Devanagari, not a family name.
+- Adelle Sans Devanagari Thin 20.0d1e3 (×1): not an answer: Thin is a weight of the family Adelle Sans Devanagari, not a family name.
+- Advanced Typography with Mac OS X Tiger (×1): not an answer: A book title, not a typeface.
+- AirPods (×1): not an answer: An Apple product, not a typeface.
+- AkayaKanadaka 20.0d1e2 (×1): the model's name 'Akaya Kanadaka' is already in the bank: A real Google Font family with a Kannada-script design.
+- AkayaTelivigala 20.0d1e2 (×1): the model's name 'Akaya Telivigala' is already in the bank: A real Google Font family with a Telugu-script design.
+- Al Bayan Bold 18.0d1e1 (×1): not an answer: Bold is a weight of the family Al Bayan, not a family name.
+- Al Bayan Plain 18.0d1e1 (×1): not an answer: Plain is a style of the family Al Bayan, not a family name.
+- Al Firat Regular 13.0d2e10 (×1): not an answer: Regular is a style of the family Al Firat, not a family name.
+- Al Khalil Bold 13.0d2e3 (×1): not an answer: Bold is a weight of the family Al Khalil, not a family name.
+- Al Khalil Regular 13.0d2e3 (×1): not an answer: Regular is a style of the family Al Khalil, not a family name.
+- Al Nile 13.0d2e2 (×1): **to the Inbox** as Al Nile (race): A real Apple Arabic font family.
+- Al Nile Bold 13.0d2e2 (×1): not an answer: Bold is a weight of the family Al Nile, not a family name.
+- Al Rafidain Al Fanni 18.0d1e1 (×1): **to the Inbox** (judge unsure) as Al Rafidain Al Fanni 18.0d1e1 (race): Probably a stylistic face of the family Al Rafidain, and I am not certain it is a separate family.
+- Al Rafidain Regular 13.0d2e1 (×1): not an answer: Regular is a style of the family Al Rafidain, not a family name.
+- Al Tarikh Regular 13.0d2e1 (×1): not an answer: Regular is a style of the family Al Tarikh, not a family name.
+- Alan Wood's list of common Mac OS X fonts (×1): not an answer: A web page title, not a typeface.
+- Algiers Regular 18.0d1e1 (×1): not an answer: Regular is a style of the family Algiers, not a family name.
+- American Typewriter 16.0d2e4 (×1): the model's name 'American Typewriter' is already in the bank: A macOS system typeface; the trailing version string is not part of the name.
+- American Typewriter Bold 16.0d2e4 (×1): not an answer: Bold is a weight of the American Typewriter family, and weights and styles are not accepted.
+- American Typewriter Condensed 16.0d2e4 (×1): not an answer: Condensed is a width style of the American Typewriter family, and styles are not accepted.
+- American Typewriter Condensed Bold 16.0d2e4 (×1): not an answer: Condensed Bold is a combined width and weight style of the American Typewriter family, and styles are not accepted.
+- American Typewriter Condensed Light 16.0d2e4 (×1): not an answer: Condensed Light is a width and weight style of the American Typewriter family, and styles are not accepted.
+- American Typewriter Light 16.0d2e4 (×1): not an answer: Light is a weight of the American Typewriter family, and weights are not accepted.
+- American Typewriter Semibold 16.0d2e4 (×1): not an answer: Semibold is a weight of the American Typewriter family, and weights are not accepted.
+- Andale Mono Version 2.00x (×1): the model's name 'Andale Mono' is already in the bank: A Monotype monospaced typeface shipped with macOS; the version string is not part of the name.
+- Annai MN Regular 20.0d1e2 (×1): not an answer: Regular is a weight of the Annai MN family, and weights are not accepted.
+- Apple (×1): not an answer: Apple is a company name, not a typeface; it would need a font name such as Apple Chancery or Apple Braille.
+- Apple Braille 13.0d2e27 (×1): the model's name 'Apple Braille' is already in the bank: A macOS braille typeface; the trailing version string is not part of the name.
+- Apple Braille Outline 6 Dot 13.0d2e27 (×1): **to the Inbox** as Apple Braille Outline 6 Dot (heisenbug): A distinct macOS braille typeface family in the Apple Braille set; the version string is not part of the name.
+- Apple Braille Outline 8 Dot 13.0d2e27 (×1): **to the Inbox** as Apple Braille Outline 8 Dot (heisenbug): A distinct macOS braille typeface family in the Apple Braille set; the version string is not part of the name.
+- Apple Braille Pinpoint 6 Dot 13.0d2e27 (×1): **to the Inbox** as Apple Braille Pinpoint 6 Dot (heisenbug): A distinct macOS braille typeface family in the Apple Braille set; the version string is not part of the name.
+- Apple Braille Pinpoint 8 Dot 13.0d2e27 (×1): **to the Inbox** as Apple Braille Pinpoint 8 Dot (heisenbug): A distinct macOS braille typeface family in the Apple Braille set; the version string is not part of the name.
+- Apple Chancery 13.0d1e5 (×1): the model's name 'Apple Chancery' is already in the bank: A macOS script typeface; the version string is not part of the name.
+- Apple Color Emoji 20.4d5e1 (×1): the model's name 'Apple Color Emoji' is already in the bank: Apple's colour emoji typeface; the version string is not part of the name.
+- Apple LiGothic Medium 13.0d2e6 (×1): not an answer: Medium is a weight of the Apple LiGothic family, and weights are not accepted.
+- Apple LiSung Light 16.0d1e1 (×1): not an answer: Light is a weight of the Apple LiSung family, and weights are not accepted.
+- Apple SD Gothic Neo Bold 21.0d1e6 (×1): not an answer: Bold is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo ExtraBold 21.0d1e6 (×1): not an answer: ExtraBold is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo Heavy 21.0d1e6 (×1): not an answer: Heavy is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo Light 21.0d1e6 (×1): not an answer: Light is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo Medium 21.0d1e6 (×1): not an answer: Medium is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo Regular 21.0d1e6 (×1): not an answer: Regular is a weight of the Apple SD Gothic Neo family, and weights are not accepted.
+- Apple SD Gothic Neo SemiBold 21.0d1e6 (×1): **to the Inbox** as Apple SD Gothic Neo (leak): Real macOS Korean-Latin family; SemiBold is a weight, so the family is credited.
+- Apple SD Gothic Neo Thin 21.0d1e6 (×1): the model's name 'Apple SD Gothic Neo' is **in the Inbox only: still rejected in play**: Real macOS family; Thin is a weight, so the family is credited.
+- Apple SD Gothic Neo UltraLight 21.0d1e6 (×1): the model's name 'Apple SD Gothic Neo' is **in the Inbox only: still rejected in play**: Real macOS family; UltraLight is a weight, so the family is credited.
+- Apple Symbols 17.0d1e2 (×1): the model's name 'Apple Symbols' is already in the bank: Real macOS symbol typeface shipped with the OS.
+- Apple's font list for 10.12 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.13 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.14 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.3 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.4 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.5 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.6 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.7 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.8 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 10.9 (×1): not an answer: A documentation page or list reference, not a typeface.
+- Apple's font list for 11 (×1): not an answer: A documentation page or list reference, not a typeface.
+- AppleGothic Regular 13.0d1e3 (×1): the model's name 'AppleGothic' is already in the bank: Real macOS Korean font family; Regular is a style, so the family is credited.
+- AppleMyungjo Regular 13.0d1e6 (×1): the model's name 'AppleMyungjo' is already in the bank: Real macOS Korean serif font family; Regular is a style, so the family is credited.
+- Arabic Typesetting [ 6 ] (×1): the model's name 'Arabic Typesetting' is already in the bank: Real Windows Arabic-script font family; the bracketed number is a stray marker.
+- Arial Black Version 5.00.1x (×1): the model's name 'Arial Black' is already in the bank: Real Microsoft font family; the version string is not part of the name.
+- Arial Bold Italic Version 5.00.2x (×1): the model's name 'Arial' is already in the bank: Arial family; Bold Italic is a style, so the family is credited.
+- Arial Bold Version 5.01.2x (×1): the model's name 'Arial' is already in the bank: Arial family; Bold is a weight, so the family is credited.
+- Arial Hebrew 13.0d1e1 (×1): the model's name 'Arial Hebrew' is already in the bank: Real macOS Hebrew font family shipped with the OS.
+- Arial Hebrew Bold 13.0d1e1 (×1): the model's name 'Arial Hebrew' is already in the bank: Arial Hebrew family; Bold is a weight, so the family is credited.
+- Arial Hebrew Light 13.0d1e1 (×1): the model's name 'Arial Hebrew' is already in the bank: Arial Hebrew family; Light is a weight, so the family is credited.
+- Arial Hebrew Scholar 13.0d1e1 (×1): the model's name 'Arial Hebrew' is already in the bank: Arial Hebrew family; Scholar is a style variant, so the family is credited.
+- Arial Hebrew Scholar Bold 13.0d1e1 (×1): **to the Inbox** as Arial Hebrew Scholar (heisenbug): A real macOS Hebrew font family; the weight suffix is ignored and the family is credited.
+- Arial Hebrew Scholar Light 13.0d1e1 (×1): the model's name 'Arial Hebrew Scholar' is **in the Inbox only: still rejected in play**: A real macOS Hebrew font family; the weight suffix is ignored and the family is credited.
+- Arial Italic Version 5.00.2x (×1): the model's name 'Arial' is already in the bank: The Arial family itself; the italic style and version string are ignored.
+- Arial Narrow Bold Italic Version 2.38.1x (×1): **to the Inbox** as Arial Narrow (npe): A real Arial-derived condensed family; the style and version are ignored.
+- Arial Narrow Bold Version 2.38.1x (×1): the model's name 'Arial Narrow' is **in the Inbox only: still rejected in play**: A real Arial-derived condensed family; the style and version are ignored.
+- Arial Narrow Italic Version 2.38.1x (×1): the model's name 'Arial Narrow' is **in the Inbox only: still rejected in play**: A real Arial-derived condensed family; the style and version are ignored.
+- Arial Narrow Version 2.38.1x (×1): the model's name 'Arial Narrow' is **in the Inbox only: still rejected in play**: A real Arial-derived condensed family; the version string is ignored.
+- Arial Rounded MT Bold Version 1.51x (×1): **to the Inbox** as Arial Rounded MT Bold (leak): A real Monotype font shipped with Microsoft Office and Windows.
+- Arial Unicode MS Version 1.01x (×1): the model's name 'Arial Unicode MS' is already in the bank: A real Microsoft Unicode font distributed with Office and macOS.
+- Arial Version 5.01.2x (×1): the model's name 'Arial' is already in the bank: The Arial typeface; the version string is ignored.
+- Arima Koshi 20.0d1e4 (×1): **to the Inbox** as Arima Koshi (race): A real Google Fonts Japanese-Latin display family.
+- Arima Koshi Black 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi Bold 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi ExtraBold 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi ExtraLight 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi Light 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi Medium 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Koshi Thin 20.0d1e4 (×1): the model's name 'Arima Koshi' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai 20.0d1e3 (×1): **to the Inbox** as Arima Madurai (race): A real Google Fonts display family.
+- Arima Madurai Black 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai Bold 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai ExtraLight 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai Light 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai Medium 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai Semi Bold 20.0d1e3 (×1): the model's name 'Arima Madurai' is **in the Inbox only: still rejected in play**: A real Google Fonts family; the weight is ignored and the family is credited.
+- Arima Madurai Thin 20.0d1e3 (×1): not an answer: Arima Madurai is a real family, but 'Thin' names one weight, which the rules exclude.
+- Asphalt Medium 13.1d1e1 (×1): **to the Inbox** (judge unsure) as Asphalt Medium 13.1d1e1 (heisenbug): I don't recognise Asphalt as a known typeface family, and 'Medium' is a weight in any case.
+- Athelas Bold 13.0d1e3 (×1): not an answer: Athelas is a real Apple family, but this names one weight of it, which the rules exclude.
+- Athelas Bold Italic 13.0d1e3 (×1): not an answer: Athelas is a real family, but this names a weight and style of it, which the rules exclude.
+- Athelas Italic 13.0d1e3 (×1): not an answer: Athelas is a real family, but this names a style of it, which the rules exclude.
+- Athelas Regular 13.0d1e3 (×1): not an answer: Athelas is a real family, but this names a style of it, which the rules exclude.
+- Avenir Black 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Black Oblique 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Book 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Book Oblique 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Heavy 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Heavy Oblique 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Light 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Light Oblique 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Medium 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Medium Oblique 13.0d3e1 (×1): not an answer: Avenir is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Next Bold 13.0d1e10 (×1): not an answer: Avenir Next is a real family, but this names one weight of it, which the rules exclude.
+- Avenir Next Bold Italic 13.0d1e10 (×1): not an answer: Avenir Next is a real family, but this names a weight and style of it, which the rules exclude.
+- Avenir Next Condensed Bold 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight of it, which the rules exclude.
+- Avenir Next Condensed Bold Italic 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight and style of it, which the rules exclude.
+- Avenir Next Condensed Demi Bold 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight of it, which the rules exclude.
+- Avenir Next Condensed Demi Bold Italic 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight and style of it, which the rules exclude.
+- Avenir Next Condensed Heavy 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight of it, which the rules exclude.
+- Avenir Next Condensed Heavy Italic 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a weight and style of it, which the rules exclude.
+- Avenir Next Condensed Italic 13.0d1e10 (×1): not an answer: Avenir Next Condensed is a real width of the family, but this names a style of it, which the rules exclude.
+- Avenir Next Condensed Medium 13.0d1e10 (×1): not an answer: Names a weight and width of the Avenir Next family, which the prompt excludes.
+- Avenir Next Condensed Medium Italic 13.0d1e10 (×1): not an answer: Names a weight, width and style of Avenir Next, which the prompt excludes.
+- Avenir Next Condensed Regular 13.0d1e10 (×1): not an answer: Names a width and style of Avenir Next, which the prompt excludes.
+- Avenir Next Condensed Ultra Light 13.0d1e10 (×1): not an answer: Names a weight and width of Avenir Next, which the prompt excludes.
+- Avenir Next Condensed Ultra Light Italic 13.0d1e10 (×1): not an answer: Names a weight, width and style of Avenir Next, which the prompt excludes.
+- Avenir Next Demi Bold 13.0d1e10 (×1): not an answer: Names an individual weight of Avenir Next, which the prompt excludes.
+- Avenir Next Demi Bold Italic 13.0d1e10 (×1): not an answer: Names a weight and style of Avenir Next, which the prompt excludes.
+- Avenir Next Heavy 13.0d1e10 (×1): not an answer: Names an individual weight of Avenir Next, which the prompt excludes.
+- Avenir Next Heavy Italic 13.0d1e10 (×1): not an answer: Names a weight and style of Avenir Next, which the prompt excludes.
+- Avenir Next Italic 13.0d1e10 (×1): not an answer: Names a style of Avenir Next, which the prompt excludes.
+- Avenir Next Medium 13.0d1e10 (×1): not an answer: Names an individual weight of Avenir Next, which the prompt excludes.
+- Avenir Next Medium Italic 13.0d1e10 (×1): not an answer: Names a weight and style of Avenir Next, which the prompt excludes.
+- Avenir Next Regular 13.0d1e10 (×1): not an answer: Names an individual style of Avenir Next, which the prompt excludes.
+- Avenir Next Ultra Light 13.0d1e10 (×1): not an answer: Names an individual weight of Avenir Next, which the prompt excludes.
+- Avenir Next Ultra Light Italic 13.0d1e10 (×1): not an answer: Names a weight and style of Avenir Next, which the prompt excludes.
+- Avenir Oblique 13.0d3e1 (×1): not an answer: Names a style of Avenir, which the prompt excludes.
+- Avenir Roman 13.0d3e1 (×1): not an answer: Names a style of Avenir, which the prompt excludes.
+- Ayuthaya 13.0d1e7 (×1): the model's name 'Ayuthaya' is already in the bank: Ayuthaya is a real Thai typeface bundled with macOS.
+- BIZ UDGothic 18.0d1e2 (×1): the model's name 'BIZ UDGothic' is already in the bank: BIZ UDGothic is a real Morisawa typeface designed for legibility and bundled with Windows.
+- BIZ UDGothic Bold 18.0d1e2 (×1): not an answer: Names a weight of BIZ UDGothic, which the prompt excludes.
+- BIZ UDMincho 18.0d1e2 (×1): the model's name 'BIZ UDMincho' is already in the bank: BIZ UDMincho is a real Morisawa serif typeface from the BIZ UD family.
+- BM DoHyeon OTF 14.0d1e6 (×1): **to the Inbox** as BM DoHyeon (heisenbug): BM DoHyeon is a real Korean display typeface by Binary Mohip; OTF is only the file format.
+- BM HANNA 11yrs old OTF 18.0d1e6 (×1): **to the Inbox** as BM HANNA 11yrs old (heisenbug): BM HANNA 11yrs old is a real Korean typeface by Binary Mohip; OTF is only the file format.
+- BM HANNA Air OTF 18.0d1e6 (×1): **to the Inbox** as BM HANNA Air (heisenbug): BM HANNA Air is a real Korean typeface by Binary Mohip; OTF is only the file format.
+- BM HANNA Pro OTF 18.0d1e6 (×1): **to the Inbox** as BM HANNA Pro (heisenbug): BM HANNA Pro is a real Korean typeface by Binary Mohip; OTF is only the file format.
+- BM JUA OTF 18.0d1e6 (×1): **to the Inbox** as BM JUA (race): Korean Baemin font family; the OTF and version suffix are not part of the name.
+- BM KIRANGHAERANG OTF 14.0d1e3 (×1): **to the Inbox** as BM KIRANGHAERANG (heisenbug): Korean Baemin font family; the OTF and version suffix are not part of the name.
+- BM YEONSUNG OTF 14.0d1e3 (×1): **to the Inbox** as BM YEONSUNG (heisenbug): Korean Baemin font family; the OTF and version suffix are not part of the name.
+- Baghdad Regular 13.0d1e5 (×1): not an answer: Baghdad is a real font family, but this names its Regular style with a version, which is excluded.
+- Bai Jamjuree Bold Italic Version 1.000 (×1): not an answer: Names a specific weight and style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Bold Version 1.000 (×1): not an answer: Names a specific weight of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree ExtraLight Italic Version 1.000 (×1): not an answer: Names a specific weight and style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree ExtraLight Version 1.000 (×1): not an answer: Names a specific weight of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Italic Version 1.000 (×1): not an answer: Names a specific style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Light Italic Version 1.000 (×1): not an answer: Names a specific weight and style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Light Version 1.000 (×1): not an answer: Names a specific weight of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Medium Italic Version 1.000 (×1): not an answer: Names a specific weight and style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Medium Version 1.000 (×1): not an answer: Names a specific weight of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree Regular Version 1.000 (×1): not an answer: Names a specific style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree SemiBold Italic Version 1.000 (×1): not an answer: Names a specific weight and style of the Bai Jamjuree family, which is excluded.
+- Bai Jamjuree SemiBold Version 1.000 (×1): not an answer: Names a specific weight of the Bai Jamjuree family, which is excluded.
+- Balega Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Balega (heisenbug): I cannot confirm Balega as a known font family, so it goes to review.
+- Baloo 2 Bold 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo 2 family, which is excluded.
+- Baloo 2 ExtraBold 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo 2 family, which is excluded.
+- Baloo 2 Medium 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo 2 family, which is excluded.
+- Baloo 2 Regular 20.0d1e2 (×1): not an answer: Names a specific style of the Baloo 2 family, which is excluded.
+- Baloo 2 SemiBold 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo 2 family, which is excluded.
+- Baloo Bhai 2 Bold 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo Bhai 2 family, which is excluded.
+- Baloo Bhai 2 ExtraBold 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo Bhai 2 family, which is excluded.
+- Baloo Bhai 2 Medium 20.0d1e2 (×1): not an answer: Names a specific weight of the Baloo Bhai 2 family, which is excluded.
+- Baloo Bhai 2 Regular 20.0d1e2 (×1): the model's name 'Baloo Bhai 2' is already in the bank: Real Baloo Bhai 2 family by Ek Type on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Bhai 2 SemiBold 20.0d1e2 (×1): the model's name 'Baloo Bhai 2' is already in the bank: Real Baloo Bhai 2 family by Ek Type on Google Fonts; the SemiBold style and trailing number are not part of the family name.
+- Baloo Bhaijaan Regular 20.0d1e2 (×1): **to the Inbox** as Baloo Bhaijaan (heisenbug): Real original Baloo Bhaijaan family by Ek Type on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Bhaina 2 Bold 20.0d1e3 (×1): the model's name 'Baloo Bhaina 2' is already in the bank: Real Baloo Bhaina 2 Devanagari-based family on Google Fonts; the Bold style and trailing number are not part of the family name.
+- Baloo Bhaina 2 ExtraBold 20.0d1e3 (×1): the model's name 'Baloo Bhaina 2' is already in the bank: Real Baloo Bhaina 2 Devanagari-based family on Google Fonts; the ExtraBold style and trailing number are not part of the family name.
+- Baloo Bhaina 2 Medium 20.0d1e3 (×1): the model's name 'Baloo Bhaina 2' is already in the bank: Real Baloo Bhaina 2 Devanagari-based family on Google Fonts; the Medium style and trailing number are not part of the family name.
+- Baloo Bhaina 2 Regular 20.0d1e3 (×1): the model's name 'Baloo Bhaina 2' is already in the bank: Real Baloo Bhaina 2 Devanagari-based family on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Bhaina 2 SemiBold 20.0d1e3 (×1): the model's name 'Baloo Bhaina 2' is already in the bank: Real Baloo Bhaina 2 Devanagari-based family on Google Fonts; the SemiBold style and trailing number are not part of the family name.
+- Baloo Chettan 2 Bold 20.0d1e2 (×1): the model's name 'Baloo Chettan 2' is already in the bank: Real Baloo Chettan 2 Malayalam-script family on Google Fonts; the Bold style and trailing number are not part of the family name.
+- Baloo Chettan 2 ExtraBold 20.0d1e2 (×1): the model's name 'Baloo Chettan 2' is already in the bank: Real Baloo Chettan 2 Malayalam-script family on Google Fonts; the ExtraBold style and trailing number are not part of the family name.
+- Baloo Chettan 2 Medium 20.0d1e2 (×1): the model's name 'Baloo Chettan 2' is already in the bank: Real Baloo Chettan 2 Malayalam-script family on Google Fonts; the Medium style and trailing number are not part of the family name.
+- Baloo Chettan 2 Regular 20.0d1e2 (×1): the model's name 'Baloo Chettan 2' is already in the bank: Real Baloo Chettan 2 Malayalam-script family on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Chettan 2 SemiBold 20.0d1e2 (×1): the model's name 'Baloo Chettan 2' is already in the bank: Real Baloo Chettan 2 Malayalam-script family on Google Fonts; the SemiBold style and trailing number are not part of the family name.
+- Baloo Da 2 Bold 20.0d1e2 (×1): the model's name 'Baloo Da 2' is already in the bank: Real Baloo Da 2 Bengali-script family on Google Fonts; the Bold style and trailing number are not part of the family name.
+- Baloo Da 2 ExtraBold 20.0d1e2 (×1): the model's name 'Baloo Da 2' is already in the bank: Real Baloo Da 2 Bengali-script family on Google Fonts; the ExtraBold style and trailing number are not part of the family name.
+- Baloo Da 2 Medium 20.0d1e2 (×1): the model's name 'Baloo Da 2' is already in the bank: Real Baloo Da 2 Bengali-script family on Google Fonts; the Medium style and trailing number are not part of the family name.
+- Baloo Da 2 Regular 20.0d1e2 (×1): the model's name 'Baloo Da 2' is already in the bank: Real Baloo Da 2 Bengali-script family on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Da 2 SemiBold 20.0d1e2 (×1): the model's name 'Baloo Da 2' is already in the bank: Real Baloo Da 2 Bengali-script family on Google Fonts; the SemiBold style and trailing number are not part of the family name.
+- Baloo Paaji 2 Bold 20.0d1e3 (×1): the model's name 'Baloo Paaji 2' is already in the bank: Real Baloo Paaji 2 Gurmukhi-script family on Google Fonts; the Bold style and trailing number are not part of the family name.
+- Baloo Paaji 2 ExtraBold 20.0d1e3 (×1): the model's name 'Baloo Paaji 2' is already in the bank: Real Baloo Paaji 2 Gurmukhi-script family on Google Fonts; the ExtraBold style and trailing number are not part of the family name.
+- Baloo Paaji 2 Medium 20.0d1e3 (×1): the model's name 'Baloo Paaji 2' is already in the bank: Real Baloo Paaji 2 Gurmukhi-script family on Google Fonts; the Medium style and trailing number are not part of the family name.
+- Baloo Paaji 2 Regular 20.0d1e3 (×1): the model's name 'Baloo Paaji 2' is already in the bank: Real Baloo Paaji 2 Gurmukhi-script family on Google Fonts; the Regular style and trailing number are not part of the family name.
+- Baloo Paaji 2 SemiBold 20.0d1e3 (×1): the model's name 'Baloo Paaji 2' is already in the bank: Real Baloo Paaji 2 Gurmukhi-script family on Google Fonts; the SemiBold style and trailing number are not part of the family name.
+- Baloo Tamma 2 Bold 20.0d1e3 (×1): the model's name 'Baloo Tamma 2' is already in the bank: Real Baloo Tamma 2 Kannada-script family on Google Fonts; the Bold style and trailing number are not part of the family name.
+- Baloo Tamma 2 ExtraBold 20.0d1e3 (×1): the model's name 'Baloo Tamma 2' is already in the bank: Real Baloo Tamma 2 Kannada-script family on Google Fonts; the ExtraBold style and trailing number are not part of the family name.
+- Baloo Tamma 2 Medium 20.0d1e3 (×1): not an answer: The Baloo Tamma 2 family is real, but this names a single weight and adds a version string.
+- Baloo Tamma 2 Regular 20.0d1e3 (×1): not an answer: The Baloo Tamma 2 family is real, but this names a single style and adds a version string.
+- Baloo Tamma 2 SemiBold 20.0d1e3 (×1): not an answer: The Baloo Tamma 2 family is real, but this names a single weight and adds a version string.
+- Baloo Tammudu 2 Bold 20.0d1e2 (×1): not an answer: The Baloo Tammudu 2 family is real, but this names a single weight and adds a version string.
+- Baloo Tammudu 2 ExtraBold 20.0d1e2 (×1): not an answer: The Baloo Tammudu 2 family is real, but this names a single weight and adds a version string.
+- Baloo Tammudu 2 Medium 20.0d1e2 (×1): not an answer: The Baloo Tammudu 2 family is real, but this names a single weight and adds a version string.
+- Baloo Tammudu 2 Regular 20.0d1e2 (×1): not an answer: The Baloo Tammudu 2 family is real, but this names a single style and adds a version string.
+- Baloo Tammudu 2 SemiBold 20.0d1e2 (×1): not an answer: The Baloo Tammudu 2 family is real, but this names a single weight and adds a version string.
+- Baloo Thambi 2 Bold 20.0d1e2 (×1): not an answer: The Baloo Thambi 2 family is real, but this names a single weight and adds a version string.
+- Baloo Thambi 2 ExtraBold 20.0d1e2 (×1): not an answer: The Baloo Thambi 2 family is real, but this names a single weight and adds a version string.
+- Baloo Thambi 2 Medium 20.0d1e2 (×1): not an answer: The Baloo Thambi 2 family is real, but this names a single weight and adds a version string.
+- Baloo Thambi 2 Regular 20.0d1e2 (×1): not an answer: The Baloo Thambi 2 family is real, but this names a single style and adds a version string.
+- Baloo Thambi 2 SemiBold 20.0d1e2 (×1): not an answer: The Baloo Thambi 2 family is real, but this names a single weight and adds a version string.
+- Bangla MN 20.0d1e2 (×1): **to the Inbox** as Bangla MN (leak): A real macOS Bengali-script font family; the trailing version string is ignored.
+- Bangla MN Bold 20.0d1e2 (×1): not an answer: The Bangla MN family is real, but this names a single weight.
+- Bangla Sangam MN 20.0d1e2 (×1): **to the Inbox** as Bangla Sangam MN (race): A real macOS Bengali-script font family; the trailing version string is ignored.
+- Bangla Sangam MN Bold 20.0d1e2 (×1): not an answer: The Bangla Sangam MN family is real, but this names a single weight.
+- Bank Gothic Light 13.0d1e3 (×1): not an answer: Bank Gothic is a real typeface, but this names a single weight.
+- Bank Gothic Medium 13.0d1e3 (×1): not an answer: Bank Gothic is a real typeface, but this names a single weight.
+- Baoli SC Regular 17.0d1e1 (×1): not an answer: Baoli SC is a real macOS font family, but this names a single style.
+- Baoli TC Regular 17.0d1e1 (×1): not an answer: Baoli TC is a real macOS font family, but this names a single style.
+- Baskerville 13.0d1e10 (×1): the model's name 'Baskerville' is already in the bank: A real, widely documented serif typeface family; the trailing version string is ignored.
+- Baskerville Bold 13.0d1e10 (×1): not an answer: The Baskerville family is real, but this names a single weight.
+- Baskerville Bold Italic 13.0d1e10 (×1): not an answer: The Baskerville family is real, but this names a single weight and style.
+- Baskerville Italic 13.0d1e10 (×1): not an answer: The Baskerville family is real, but this names a single style.
+- Baskerville SemiBold 13.0d1e10 (×1): the model's name 'Baskerville' is already in the bank: Baskerville is a real, widely documented typeface; SemiBold is only a weight, and the suffix looks like a font-list artifact.
+- Baskerville SemiBold Italic 13.0d1e10 (×1): the model's name 'Baskerville' is already in the bank: Baskerville is a real, widely documented typeface; SemiBold Italic is only a weight and style of it.
+- Basra Bold 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Basra (race): Possibly a real Arabic-script font in system font lists, but I cannot confirm it.
+- Basra Regular 13.0d1e3 (×1): the model's name 'Basra' is **in the Inbox only: still rejected in play**: Possibly a real Arabic-script font in system font lists, but I cannot confirm it.
+- Bebas Neue 13.0d1e1 (×1): the model's name 'Bebas Neue' is already in the bank: Bebas Neue is a real, popular open-source display sans-serif from Google Fonts.
+- Beirut Regular 13.0d1e6 (×1): **to the Inbox** (judge unsure) as Beirut (race): Possibly a real Arabic-script system font, but I cannot confirm it.
+- BiauKaiHK Regular 14.0d1 (×1): **to the Inbox** as BiauKaiHK (race): BiauKai is a real Traditional Chinese kai-style font family with a Hong Kong variant shipped in system font lists.
+- BiauKaiTC Regular 14.0d1 (×1): **to the Inbox** as BiauKaiTC (race): BiauKai is a real Traditional Chinese kai-style font family with a Taiwan variant shipped in system font lists.
+- Big Caslon Medium 13.0d1e11 (×1): the model's name 'Big Caslon' is already in the bank: Big Caslon is a real display serif shipped with macOS and documented in font references.
+- Bitstream Vera Sans Mono [ 2 ] (×1): the model's name 'Bitstream Vera Sans Mono' is already in the bank: Bitstream Vera Sans Mono is a real, widely distributed monospace font; the bracketed suffix is an artifact.
+- Blackmoor LET Plain:2.0 16.0d1e2 (×1): **to the Inbox** as Blackmoor LET (heisenbug): Blackmoor LET is a real Letraset font bundled with Microsoft Office and Mac font sets; the suffix is an artifact.
+- BlairMdITC TT Medium 13.0d1e2 (×1): **to the Inbox** as BlairMdITC TT (heisenbug): BlairMdITC TT is a real ITC Blair font shipped with Microsoft Office; Medium is only a weight.
+- Bodoni 72 Bold 13.0d2e1 (×1): the model's name 'Bodoni 72' is already in the bank: Bodoni 72 is a real Bodoni family shipped with macOS and documented by Monotype; Bold is only a weight.
+- Bodoni 72 Book 13.0d2e1 (×1): the model's name 'Bodoni 72' is already in the bank: Bodoni 72 is a real Bodoni family shipped with macOS and documented by Monotype; Book is only a weight.
+- Bodoni 72 Book Italic 13.0d2e1 (×1): the model's name 'Bodoni 72' is already in the bank: Bodoni 72 is a real Bodoni family shipped with macOS and documented by Monotype; Book Italic is only a weight and style.
+- Bodoni 72 Oldstyle Bold 13.0d2e1 (×1): **to the Inbox** as Bodoni 72 Oldstyle (race): Bodoni 72 Oldstyle is a real optical-size variant family shipped with macOS; Bold is only a weight.
+- Bodoni 72 Oldstyle Book 13.0d2e1 (×1): the model's name 'Bodoni 72 Oldstyle' is **in the Inbox only: still rejected in play**: Bodoni 72 Oldstyle is a real optical-size variant family shipped with macOS; Book is only a weight.
+- Bodoni 72 Oldstyle Book Italic 13.0d2e1 (×1): the model's name 'Bodoni 72 Oldstyle' is **in the Inbox only: still rejected in play**: Bodoni 72 Oldstyle is a real optical-size variant family shipped with macOS; Book Italic is only a weight and style.
+- Bodoni 72 Smallcaps Book 13.0d2e1 (×1): **to the Inbox** as Bodoni 72 Smallcaps (race): Bodoni 72 Smallcaps is a real small-caps variant family shipped with macOS; Book is only a weight.
+- Bodoni Ornaments 13.0d2e1 (×1): **to the Inbox** as Bodoni Ornaments (heisenbug): Bodoni Ornaments is a real decorative font shipped with macOS.
+- Book Antiqua 13.0d1e2 (×1): the model's name 'Book Antiqua' is already in the bank: Book Antiqua is a real serif font shipped with Microsoft Office and Windows.
+- Book Antiqua Bold 13.0d1e2 (×1): the model's name 'Book Antiqua' is already in the bank: Book Antiqua is a real serif font shipped with Microsoft Office and Windows; Bold is only a weight.
+- Book Antiqua Bold Italic 13.0d1e2 (×1): the model's name 'Book Antiqua' is already in the bank: Book Antiqua is a real serif font shipped with Microsoft Office and Windows; Bold Italic is only a weight and style.
+- Book Antiqua Italic 13.0d1e2 (×1): the model's name 'Book Antiqua' is already in the bank: Book Antiqua is a real serif font shipped with Microsoft Office and Windows; Italic is only a style.
+- Bookman Old Style 13.0d1e3 (×1): **to the Inbox** as Bookman Old Style (leak): Bookman Old Style is a real serif font shipped with Microsoft Office and Windows.
+- Bookman Old Style Bold 13.0d1e3 (×1): the model's name 'Bookman Old Style' is **in the Inbox only: still rejected in play**: Bookman Old Style is a real Monotype family; the weight and version suffix are not part of the family name.
+- Bookman Old Style Bold Italic 13.0d1e3 (×1): the model's name 'Bookman Old Style' is **in the Inbox only: still rejected in play**: Bookman Old Style is a real Monotype family; the bold italic style and version suffix are not part of the family name.
+- Bookman Old Style Italic 13.0d1e3 (×1): the model's name 'Bookman Old Style' is **in the Inbox only: still rejected in play**: Bookman Old Style is a real Monotype family; the italic style and version suffix are not part of the family name.
+- Bordeaux Roman Bold LET Plain 13.0d3e2 (×1): **to the Inbox** as Bordeaux Roman LET (heisenbug): Bordeaux Roman LET is a real Letraset/Linotype family shipped with Mac font collections; the weight and version suffix are not part of the name.
+- Bradley Hand Bold 14.0d0e1 (×1): **to the Inbox** as Bradley Hand (race): Bradley Hand is a real handwriting-style typeface shipped with Microsoft Office; Bold is a style, not the family name.
+- Braganza 13.0d1e3 (×1): **to the Inbox** as Braganza (heisenbug): Braganza is a real Monotype script typeface family.
+- Brill Italic Bold Italic 20.1d1e1 (×1): **to the Inbox** as Brill (heisenbug): Brill is a real typeface family; the italic and bold style words are not part of the family name.
+- Brill Italic Italic 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the italic style word is not part of the family name.
+- Brill Italic Medium Italic 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the italic and medium style words are not part of the family name.
+- Brill Italic Semibold Italic 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the italic and semibold style words are not part of the family name.
+- Brill Roman Bold 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the roman and bold style words are not part of the family name.
+- Brill Roman Medium 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the roman and medium style words are not part of the family name.
+- Brill Roman Regular 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the roman and regular style words are not part of the family name.
+- Brill Roman Semibold 20.1d1e1 (×1): the model's name 'Brill' is **in the Inbox only: still rejected in play**: Brill is a real typeface family; the roman and semibold style words are not part of the family name.
+- Brush Script MT Italic Version 1.52x-1 (×1): the model's name 'Brush Script MT' is already in the bank: Brush Script MT is a real Monotype script typeface; the italic style and version string are not part of the family name.
+- CJK (×1): not an answer: CJK is a script grouping (Chinese, Japanese, Korean), not a named typeface or font family.
+- Cambay Devanagari Bold 20.0d1e2 (×1): **to the Inbox** as Cambay Devanagari (heisenbug): Cambay Devanagari is a real font family; Bold is a weight, not part of the family name.
+- Cambay Devanagari Bold Oblique 20.0d1e2 (×1): the model's name 'Cambay Devanagari' is **in the Inbox only: still rejected in play**: Cambay Devanagari is a real font family; the bold and oblique styles are not part of the family name.
+- Cambay Devanagari Oblique 20.0d1e2 (×1): the model's name 'Cambay Devanagari' is **in the Inbox only: still rejected in play**: Cambay Devanagari is a real font family; Oblique is a style, not part of the family name.
+- Cambay Devanagari Regular 20.0d1e2 (×1): the model's name 'Cambay Devanagari' is **in the Inbox only: still rejected in play**: Cambay Devanagari is a real font family; Regular is a style, not part of the family name.
+- Canela Bold 15.0d1e14 (×1): the model's name 'Canela' is already in the bank: Canela is a real commercial typeface family from Commercial Type; Bold is a weight, not part of the family name.
+- Canela Bold Italic 15.0d1e14 (×1): the model's name 'Canela' is already in the bank: Canela is a real commercial typeface family from Commercial Type; the bold italic style is not part of the family name.
+- Canela Deck Bold 15.0d1e4 (×1): **to the Inbox** as Canela Deck (heisenbug): Canela Deck is a real display-optical family within the Canela typeface; Bold is a weight, not part of the name.
+- Canela Deck Bold Italic 15.0d1e4 (×1): the model's name 'Canela Deck' is **in the Inbox only: still rejected in play**: Canela Deck is a real display-optical family within the Canela typeface; the bold italic style is not part of the name.
+- Canela Deck Medium 15.0d1e4 (×1): the model's name 'Canela Deck' is **in the Inbox only: still rejected in play**: Canela Deck is a real display-optical family within the Canela typeface; Medium is a weight, not part of the name.
+- Canela Deck Medium Italic 15.0d1e4 (×1): not an answer: Names a single weight and style of the Canela Deck family, which the prompt excludes.
+- Canela Deck Regular 15.0d1e4 (×1): not an answer: Names a single style of the Canela Deck family with a build string, which the prompt excludes.
+- Canela Deck Regular Italic 15.0d1e4 (×1): not an answer: Names a single style of the Canela Deck family with a build string, which the prompt excludes.
+- Canela Regular 15.0d1e14 (×1): not an answer: Names a single style of the Canela family with a build string, which the prompt excludes.
+- Canela Regular Italic 15.0d1e14 (×1): not an answer: Names a single style of the Canela family with a build string, which the prompt excludes.
+- Canela Text Bold 15.0d1e5 (×1): not an answer: Names a single weight of the Canela Text family with a build string, which the prompt excludes.
+- Canela Text Bold Italic 15.0d1e5 (×1): not an answer: Names a single style of the Canela Text family with a build string, which the prompt excludes.
+- Canela Text Medium 15.0d1e5 (×1): not an answer: Names a single weight of the Canela Text family with a build string, which the prompt excludes.
+- Canela Text Medium Italic 15.0d1e5 (×1): not an answer: Names a single style of the Canela Text family with a build string, which the prompt excludes.
+- Canela Text Regular 15.0d1e5 (×1): not an answer: Names a single style of the Canela Text family with a build string, which the prompt excludes.
+- Canela Text Regular Italic 15.0d1e5 (×1): not an answer: Names a single style of the Canela Text family with a build string, which the prompt excludes.
+- Capitals 13.0d1e2 (×1): **to the Inbox** (judge unsure) as Capitals 13.0d1e2 (heisenbug): Not recognised as a typeface, and the build-style suffix suggests system output rather than a font name.
+- Carlito Bold Italic Version 1.103 (×1): not an answer: Names a single bold italic style with a version string, which the prompt excludes.
+- Carlito Bold Version 1.103 (×1): not an answer: Names a single weight with a version string, which the prompt excludes.
+- Carlito Italic Version 1.103 (×1): not an answer: Names a single style with a version string, which the prompt excludes.
+- Carlito Version 1.103 (×1): the model's name 'Carlito' is already in the bank: Carlito is a real open-source font family, metric-compatible with Calibri; the version suffix is metadata.
+- Catamaran Black Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran Bold Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran ExtraBold Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran ExtraLight Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran Light Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran Medium Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran Regular Version 1.100 (×1): not an answer: Names a single style of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran SemiBold Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Catamaran Thin Version 1.100 (×1): not an answer: Names a single weight of the Catamaran family with a version string, which the prompt excludes.
+- Century Gothic 13.0d1e4 (×1): the model's name 'Century Gothic' is already in the bank: Monotype geometric sans family shipped with Microsoft Office and Windows.
+- Century Gothic Bold 13.0d1e4 (×1): not an answer: Bold is a weight of the Century Gothic family, not a separate typeface.
+- Century Gothic Bold Italic 13.0d1e4 (×1): not an answer: Bold Italic is a style of the Century Gothic family, not a separate typeface.
+- Century Gothic Italic 13.0d1e4 (×1): not an answer: Italic is a style of the Century Gothic family, not a separate typeface.
+- Century Schoolbook 13.0d1e2 (×1): the model's name 'Century Schoolbook' is already in the bank: New Century Schoolbook family, a serif face shipped with Windows and Office.
+- Century Schoolbook Bold 13.0d1e2 (×1): not an answer: Bold is a weight of the Century Schoolbook family, not a separate typeface.
+- Century Schoolbook Bold Italic 13.0d1e2 (×1): not an answer: Bold Italic is a style of the Century Schoolbook family, not a separate typeface.
+- Century Schoolbook Italic 13.0d1e2 (×1): not an answer: Italic is a style of the Century Schoolbook family, not a separate typeface.
+- Century Schoolbook Monospace (×1): **to the Inbox** (judge unsure) as Century Schoolbook Monospace (heisenbug): Not recognised as a distinct named font; could not confirm it exists.
+- Chakra Petch Bold Italic Version 1.000 (×1): not an answer: Bold Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Bold Version 1.000 (×1): not an answer: Bold is a weight of the Chakra Petch family, not a separate typeface.
+- Chakra Petch ExtraLight Italic Version 1.000 (×1): not an answer: ExtraLight Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch ExtraLight Version 1.000 (×1): not an answer: ExtraLight is a weight of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Italic Version 1.000 (×1): not an answer: Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Light Italic Version 1.000 (×1): not an answer: Light Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Light Version 1.000 (×1): not an answer: Light is a weight of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Medium Italic Version 1.000 (×1): not an answer: Medium Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Medium Version 1.000 (×1): not an answer: Medium is a weight of the Chakra Petch family, not a separate typeface.
+- Chakra Petch Regular Version 1.000 (×1): not an answer: Regular is a weight of the Chakra Petch family, not a separate typeface.
+- Chakra Petch SemiBold Italic Version 1.000 (×1): not an answer: SemiBold Italic is a style of the Chakra Petch family, not a separate typeface.
+- Chakra Petch SemiBold Version 1.000 (×1): not an answer: SemiBold is a weight of the Chakra Petch family, not a separate typeface.
+- Chalkboard 13.0d1e2 (×1): the model's name 'Chalkboard' is already in the bank: Apple casual handwriting-style font shipped with macOS and iOS.
+- Chalkboard Bold 13.0d1e2 (×1): not an answer: Bold is a weight of the Chalkboard family, not a separate typeface.
+- Chalkboard SE Bold 13.0d1e2 (×1): not an answer: Bold is a weight of the Chalkboard SE family, not a separate typeface.
+- Chalkboard SE Light 13.0d1e2 (×1): not an answer: Light is a weight of the Chalkboard SE family, not a separate typeface.
+- Chalkboard SE Regular 13.0d1e2 (×1): **to the Inbox** as Chalkboard SE (race): Chalkboard SE is a bundled Apple typeface; the version and Regular style suffix are stripped.
+- Chalkduster 13.0d2e1 (×1): the model's name 'Chalkduster' is already in the bank: Chalkduster is a bundled Apple display typeface; the version number is stripped.
+- Charcoal CY 13.0d1e2 (×1): the model's name 'Charcoal CY' is already in the bank: Charcoal CY is the Cyrillic variant of Apple's classic Charcoal system font.
+- Charm Bold Version 1.002 (×1): the model's name 'Charm' is already in the bank: Charm is a Google Fonts Thai-Latin family; weight and version are stripped.
+- Charm Regular Version 1.002 (×1): the model's name 'Charm' is already in the bank: Charm is a Google Fonts Thai-Latin family; the Regular style and version are stripped.
+- Charmonman Bold Version 1.000 (×1): the model's name 'Charmonman' is already in the bank: Charmonman is a Google Fonts Thai family; weight and version are stripped.
+- Charmonman Regular Version 1.000 (×1): the model's name 'Charmonman' is already in the bank: Charmonman is a Google Fonts Thai family; the Regular style and version are stripped.
+- Charter Black 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the weight and version are stripped.
+- Charter Black Italic 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the weight and style are stripped.
+- Charter Bold 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the weight and version are stripped.
+- Charter Bold Italic 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the weight and style are stripped.
+- Charter Italic 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the style and version are stripped.
+- Charter Roman 14.0d2e1 (×1): the model's name 'Charter' is already in the bank: Charter is Matthew Carter's serif typeface bundled with macOS; the Roman style and version are stripped.
+- Cochin 13.0d2e1 (×1): the model's name 'Cochin' is already in the bank: Cochin is a Didone-style serif typeface bundled with macOS; the version number is stripped.
+- Cochin Bold 13.0d2e1 (×1): the model's name 'Cochin' is already in the bank: Cochin is a Didone-style serif typeface bundled with macOS; the weight and version are stripped.
+- Cochin Bold Italic 13.0d2e1 (×1): the model's name 'Cochin' is already in the bank: Cochin is a Didone-style serif typeface bundled with macOS; the weight, style, and version are stripped.
+- Cochin Italic 13.0d2e1 (×1): the model's name 'Cochin' is already in the bank: Cochin is a Didone-style serif typeface bundled with macOS; the style and version are stripped.
+- Comic Sans MS Bold Version 5.00x (×1): the model's name 'Comic Sans MS' is already in the bank: Comic Sans MS is Microsoft's widely known casual typeface; weight and version are stripped.
+- Comic Sans MS Version 5.00x (×1): the model's name 'Comic Sans MS' is already in the bank: Comic Sans MS is Microsoft's widely known casual typeface; the version is stripped.
+- Computer Modern Mono/Typewriter [ 4 ] (×1): **to the Inbox** as Computer Modern Typewriter (race): Computer Modern Typewriter is the TeX monospace font family; the alternate name and footnote marker are stripped.
+- Copperplate 13.0d1e2 (×1): the model's name 'Copperplate' is already in the bank: Copperplate is a classic engraved-style typeface shipped with macOS; the version is stripped.
+- Copperplate Bold 13.0d1e2 (×1): the model's name 'Copperplate' is already in the bank: Copperplate is a classic engraved-style typeface shipped with macOS; the weight and version are stripped.
+- Copperplate Gothic [ 2 ] (×1): the model's name 'Copperplate Gothic' is already in the bank: Copperplate Gothic is a real Windows and Mac typeface family; the footnote marker is stripped.
+- Copperplate Light 13.0d1e2 (×1): the model's name 'Copperplate' is already in the bank: Copperplate is a classic engraved-style typeface shipped with macOS; the weight and version are stripped.
+- Corsiva Hebrew 19.0d1e1 (×1): the model's name 'Corsiva Hebrew' is already in the bank: Corsiva Hebrew is a Hebrew-script typeface bundled with macOS; the version number is stripped.
+- Corsiva Hebrew Bold 19.0d1e1 (×1): not an answer: Bold is a style of the real Corsiva Hebrew family, and styles are not accepted.
+- Courier 19.0d1e1 (×1): the model's name 'Courier' is already in the bank: Courier is a classic monospace typeface; the version string is metadata.
+- Courier Bold 19.0d1e1 (×1): not an answer: Bold is a style of Courier, and styles are not accepted.
+- Courier Bold Oblique 19.0d1e1 (×1): not an answer: Bold Oblique is a style of Courier, and styles are not accepted.
+- Courier New Bold Italic Version 5.00x (×1): not an answer: Bold Italic is a style of Courier New, and styles are not accepted.
+- Courier New Bold Version 5.00.2x (×1): not an answer: Bold is a style of Courier New, and styles are not accepted.
+- Courier New Italic Version 5.00.1x (×1): not an answer: Italic is a style of Courier New, and styles are not accepted.
+- Courier New Version 5.00.2x (×1): the model's name 'Courier New' is already in the bank: Courier New is a real Monotype family; the version string is metadata.
+- Courier Oblique 19.0d1e1 (×1): not an answer: Oblique is a style of Courier, and styles are not accepted.
+- DIN (×1): **to the Inbox** as DIN (npe): DIN is a well-known German standard typeface family.
+- DIN Alternate Bold 13.0d3e2 (×1): not an answer: Bold is a style of the DIN Alternate family, and styles are not accepted.
+- DIN Condensed Bold 14.0d1e1 (×1): not an answer: Bold is a style of the DIN Condensed family, and styles are not accepted.
+- Damascus Bold 20.0d1e2 (×1): not an answer: Bold is a weight of the real Damascus family, and weights are not accepted.
+- Damascus Light 20.0d1e2 (×1): not an answer: Light is a weight of the real Damascus family, and weights are not accepted.
+- Damascus Medium 20.0d1e2 (×1): not an answer: Medium is a weight of the real Damascus family, and weights are not accepted.
+- Damascus Regular 20.0d1e2 (×1): not an answer: Regular is a style of the real Damascus family, and styles are not accepted.
+- Damascus Semi Bold 20.0d1e2 (×1): not an answer: Semi Bold is a weight of the real Damascus family, and weights are not accepted.
+- Dash Practice 20.0d3e1 (×1): **to the Inbox** (judge unsure) as Dash Practice (heisenbug): I cannot confirm this name as a known typeface family.
+- Dash Regular 20.0d3e1 (×1): not an answer: Regular is a style, and styles are not accepted.
+- Dear Joe Four 13.0d2e4 (×1): **to the Inbox** (judge unsure) as Dear Joe Four (heisenbug): I do not recognise this as a documented typeface family.
+- Dear Joe Four Small 13.0d2e4 (×1): **to the Inbox** (judge unsure) as Dear Joe Four Small (heisenbug): I do not recognise this as a documented typeface family.
+- Dear Joe Four Small Semibold 13.0d2e4 (×1): not an answer: Semibold is a weight, and weights are not accepted.
+- DecoType Naskh Regular 14.0d0e1 (×1): not an answer: Regular is a style of the real DecoType Naskh family, and styles are not accepted.
+- Devanagari MT 20.0d1e2 (×1): **to the Inbox** as Devanagari MT (race): Devanagari MT is a real Monotype font family shipped with Windows and macOS.
+- Devanagari MT Bold 20.0d1e2 (×1): not an answer: Bold is a style of Devanagari MT, and styles are not accepted.
+- Devanagari Sangam MN 20.0d1e2 (×1): **to the Inbox** as Devanagari Sangam MN (leak): A macOS Devanagari family distinct from Sangam MN, named without a weight or style suffix.
+- Devanagari Sangam MN Bold 20.0d1e2 (×1): not an answer: Bold is a weight of the Devanagari Sangam MN family, not a separate typeface.
+- Didot 13.0d1e3 (×1): the model's name 'Didot' is already in the bank: A well-known Didone serif typeface.
+- Didot Bold 13.0d1e3 (×1): not an answer: Bold is a weight of Didot, not a separate typeface.
+- Didot Italic 13.0d1e3 (×1): not an answer: Italic is a style of Didot, not a separate typeface.
+- Dijla Regular 13.0d2e1 (×1): not an answer: Regular is a style of the Dijla family, not a separate typeface.
+- Diwan Kufi Regular 13.0d2e1 (×1): not an answer: Regular is a style of the Diwan Kufi family, not a separate typeface.
+- Diwan Thuluth Regular 13.0d1e5 (×1): not an answer: Regular is a style of the Diwan Thuluth family, not a separate typeface.
+- Document-support fonts (×1): not an answer: A generic category of fonts, not a named typeface.
+- Domaine Display 14.0d1e3 (×1): **to the Inbox** as Domaine Display (race): A display serif family from the Domaine type family, named without a weight or style.
+- Domaine Display Bold 14.0d1e3 (×1): not an answer: Bold is a weight of Domaine Display, not a separate typeface.
+- Domaine Display Bold Italic 14.0d1e3 (×1): not an answer: Bold Italic is a style of Domaine Display, not a separate typeface.
+- Domaine Display Italic 14.0d1e3 (×1): not an answer: Italic is a style of Domaine Display, not a separate typeface.
+- Domaine Display Medium 14.0d1e3 (×1): not an answer: Medium is a weight of Domaine Display, not a separate typeface.
+- Domaine Display Medium Italic 14.0d1e3 (×1): not an answer: Medium Italic is a style of Domaine Display, not a separate typeface.
+- Druk Bold 15.0d4e1 (×1): not an answer: Bold is a weight of the Druk family, not a separate typeface.
+- Druk Bold Italic 15.0d4e1 (×1): not an answer: Bold Italic is a style of the Druk family, not a separate typeface.
+- Druk Heavy 15.0d4e1 (×1): not an answer: Heavy is a weight of the Druk family, not a separate typeface.
+- Druk Heavy Italic 15.0d4e1 (×1): not an answer: Heavy Italic is a style of the Druk family, not a separate typeface.
+- Druk Medium 15.0d4e1 (×1): not an answer: Medium is a weight of the Druk family, not a separate typeface.
+- Druk Medium Italic 15.0d4e1 (×1): not an answer: Medium Italic is a style of the Druk family, not a separate typeface.
+- Druk Super 15.0d4e1 (×1): not an answer: Super is a weight of the Druk family, not a separate typeface.
+- Druk Super Italic 15.0d4e1 (×1): not an answer: Super Italic is a style of the Druk family, not a separate typeface.
+- Druk Text Bold 15.0d4e1 (×1): not an answer: Bold is a weight of the Druk Text family, not a separate typeface.
+- Druk Wide Bold 15.0d4e1 (×1): not an answer: Bold is a weight of the Druk Wide family, not a separate typeface.
+- Druk Wide Bold Italic 15.0d4e1 (×1): **to the Inbox** as Druk Wide (race): Druk Wide is a named display typeface family; the bold italic and version tag are style and build metadata.
+- Druk Wide Medium 15.0d4e1 (×1): the model's name 'Druk Wide' is **in the Inbox only: still rejected in play**: Druk Wide is a named display typeface family; medium is only a weight.
+- Druk Wide Medium Italic 15.0d4e1 (×1): the model's name 'Druk Wide' is **in the Inbox only: still rejected in play**: Druk Wide is a named display typeface family; medium italic is only a style.
+- East Asian Gothic typefaces (×1): not an answer: This is a category of fonts, not a named typeface.
+- Entertainment (×1): not an answer: A common word, not a named typeface I know of.
+- Euphemia UCAS 18.0d1e1 (×1): the model's name 'Euphemia UCAS' is already in the bank: Euphemia UCAS is a named Microsoft typeface family shipped with Windows.
+- Euphemia UCAS Bold 18.0d1e1 (×1): the model's name 'Euphemia UCAS' is already in the bank: Euphemia UCAS is a named Microsoft typeface family; bold is only a weight.
+- Euphemia UCAS Italic 18.0d1e1 (×1): the model's name 'Euphemia UCAS' is already in the bank: Euphemia UCAS is a named Microsoft typeface family; italic is only a style.
+- Fahkwang Bold Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; bold italic and version are style and metadata.
+- Fahkwang Bold Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; bold is only a weight.
+- Fahkwang ExtraLight Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; extralight italic is only a weight and style.
+- Fahkwang ExtraLight Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; extralight is only a weight.
+- Fahkwang Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; italic is only a style.
+- Fahkwang Light Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; light italic is only a weight and style.
+- Fahkwang Light Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; light is only a weight.
+- Fahkwang Medium Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; medium italic is only a weight and style.
+- Fahkwang Medium Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; medium is only a weight.
+- Fahkwang Regular Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; regular is only a style.
+- Fahkwang SemiBold Italic Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; semibold italic is only a weight and style.
+- Fahkwang SemiBold Version 1.000 (×1): the model's name 'Fahkwang' is already in the bank: Fahkwang is a named Thai typeface family; semibold is only a weight.
+- Fakt Slab Stencil Pro Medium 13.0d3e7 (×1): **to the Inbox** (judge unsure) as Fakt Slab Stencil Pro (heisenbug): Fakt is a Storm Type family, but I cannot confirm this Slab Stencil Pro variant exists.
+- Farah Regular 13.0d2e3 (×1): **to the Inbox** (judge unsure) as Farah (heisenbug): I do not recognise Farah as a named typeface with confidence.
+- Farisi Regular 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Farisi (heisenbug): I do not recognise Farisi as a named typeface with confidence, though it may be a Persian script font.
+- Fonts included with macOS Tahoe (×1): not an answer: This describes a collection of fonts, not a single named typeface.
+- Forgotten Futurist Bold 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Forgotten Futurist (heisenbug): I do not recognise Forgotten Futurist with confidence, though it may be a free display font.
+- Forgotten Futurist Bold Italic 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Forgotten Futurist Bold Italic 13.0d1e3 (heisenbug): Unrecognised font, and a bold italic style is not accepted even if the family is real.
+- Forgotten Futurist Italic 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Forgotten Futurist Italic 13.0d1e3 (heisenbug): Unrecognised font, and an italic style is not accepted even if the family is real.
+- Forgotten Futurist Regular 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Forgotten Futurist Regular 13.0d1e3 (heisenbug): Unrecognised font, and a regular style is not accepted even if the family is real.
+- Forgotten Futurist Shadow 13.0d1e3 (×1): **to the Inbox** (judge unsure) as Forgotten Futurist Shadow 13.0d1e3 (heisenbug): Unrecognised font, and a shadow style is not accepted even if the family is real.
+- Founders Grotesk 15.0d1e4 (×1): the model's name 'Founders Grotesk' is already in the bank: Real grotesque typeface family from Klim Type Foundry.
+- Founders Grotesk Bold 15.0d1e4 (×1): not an answer: Bold weight of Founders Grotesk; individual weights are not accepted.
+- Founders Grotesk Bold Italic 15.0d1e4 (×1): not an answer: Bold italic style of Founders Grotesk; individual styles are not accepted.
+- Founders Grotesk Condensed 15.0d1e3 (×1): not an answer: Condensed width cut of Founders Grotesk, not a separate family.
+- Founders Grotesk Condensed Bold 15.0d1e3 (×1): not an answer: Weight of a condensed cut, not an accepted family name.
+- Founders Grotesk Condensed Semibold 15.0d1e3 (×1): not an answer: Weight of a condensed cut, not an accepted family name.
+- Founders Grotesk Light 15.0d1e4 (×1): not an answer: Light weight of Founders Grotesk; individual weights are not accepted.
+- Founders Grotesk Light Italic 15.0d1e4 (×1): not an answer: Light italic style of Founders Grotesk; individual styles are not accepted.
+- Founders Grotesk Medium 15.0d1e4 (×1): not an answer: Medium weight of Founders Grotesk; individual weights are not accepted.
+- Founders Grotesk Medium Italic 15.0d1e4 (×1): not an answer: Medium italic style of Founders Grotesk; individual styles are not accepted.
+- Founders Grotesk Regular Italic 15.0d1e4 (×1): not an answer: Italic style of Founders Grotesk; individual styles are not accepted.
+- Founders Grotesk Semibold 15.0d1e4 (×1): not an answer: Semibold weight of Founders Grotesk; individual weights are not accepted.
+- Founders Grotesk Semibold Italic 15.0d1e4 (×1): not an answer: Semibold italic style of Founders Grotesk; individual styles are not accepted.
+- Founders Grotesk Text 15.0d1e2 (×1): not an answer: Text optical cut of Founders Grotesk, not a separate family.
+- Founders Grotesk Text Bold 15.0d1e2 (×1): not an answer: Bold weight of a text cut, not an accepted family name.
+- Founders Grotesk Text Bold Italic 15.0d1e2 (×1): not an answer: Bold italic style of a text cut, not an accepted family name.
+- Founders Grotesk Text Regular Italic 15.0d1e2 (×1): not an answer: Italic style of a text cut, not an accepted family name.
+- Futura Bold 16.0d2e1 (×1): not an answer: Bold weight of Futura; individual weights are not accepted.
+- Futura Condensed ExtraBold 16.0d2e1 (×1): not an answer: Condensed extra-bold cut of Futura; width and weight variants are not accepted.
+- Futura Condensed Medium 16.0d2e1 (×1): not an answer: Condensed medium cut of Futura; width and weight variants are not accepted.
+- Futura Medium 16.0d2e1 (×1): not an answer: Medium weight of Futura; individual weights are not accepted.
+- Futura Medium Italic 16.0d2e1 (×1): not an answer: Futura is a real typeface, but this names a single weight and style plus a size/version string, which are not accepted.
+- GB18030 Bitmap 18.0d1e1 (×1): **to the Inbox** as GB18030 Bitmap (heisenbug): A bitmap font shipped with Windows for Chinese text, named after the GB18030 encoding; the trailing version string is ignored.
+- Galvji 14.0d1e3 (×1): **to the Inbox** (judge unsure) as Galvji 14.0d1e3 (race): I don't recognise Galvji as a typeface, so it goes to review; the size string is not part of a name.
+- Galvji Bold 14.0d1e3 (×1): not an answer: A weight of Galvji, which is an individual weight rather than a typeface name.
+- Galvji Bold Oblique 14.0d1e3 (×1): not an answer: A weight and style combination, which is not accepted.
+- Galvji Oblique 14.0d1e3 (×1): not an answer: A style of Galvji, which is not accepted.
+- Garamond 13.0d1e2 (×1): the model's name 'Garamond' is already in the bank: A long-established serif typeface family that most players would name.
+- Garamond Bold 13.0d1e2 (×1): not an answer: A weight of Garamond, which is not accepted.
+- Garamond Bold Italic 13.0d1e2 (×1): not an answer: A weight and style of Garamond, which is not accepted.
+- Garamond Italic 13.0d1e2 (×1): not an answer: A style of Garamond, which is not accepted.
+- Geeza Pro Bold 20.2d1e1 (×1): not an answer: A weight of the Geeza Pro family, which is not accepted.
+- Geeza Pro Regular 20.2d1e1 (×1): not an answer: A regular weight of the Geeza Pro family, which is not accepted.
+- Geneva 17.0d2e1 (×1): the model's name 'Geneva' is already in the bank: A classic Apple Macintosh system typeface, known to players of computing history but not universal.
+- Geneva CY 13.0d1e1 (×1): **to the Inbox** as Geneva CY (heisenbug): The Cyrillic-script variant of Apple's Geneva typeface, documented in Mac font references.
+- Georgia Bold Italic Version 5.00x-4 (×1): not an answer: A weight and style of Georgia with a file version string, which is not accepted.
+- Georgia Bold Version 5.00x-4 (×1): not an answer: A weight of Georgia with a file version string, which is not accepted.
+- Georgia Italic Version 5.00x-4 (×1): not an answer: A style of Georgia with a file version string, which is not accepted.
+- Georgia Version 5.00x-4 (×1): not an answer: Font-file version metadata attached to Georgia, not a typeface name.
+- Gill Sans 16.0d1e1 (×1): the model's name 'Gill Sans' is already in the bank: A well-known British humanist sans-serif typeface family.
+- Gill Sans Bold 16.0d1e1 (×1): not an answer: A weight of Gill Sans, which is not accepted.
+- Gill Sans Bold Italic 16.0d1e1 (×1): not an answer: A weight and style of Gill Sans, which is not accepted.
+- Gill Sans Italic 16.0d1e1 (×1): not an answer: A style of Gill Sans, which is not accepted.
+- Gill Sans Light 16.0d1e1 (×1): not an answer: A weight of Gill Sans, which is not accepted.
+- Gill Sans Light Italic 16.0d1e1 (×1): not an answer: A weight and style of Gill Sans, which is not accepted.
+- Gill Sans SemiBold 16.0d1e1 (×1): not an answer: A weight of Gill Sans, which is not accepted.
+- Gill Sans SemiBold Italic 16.0d1e1 (×1): the model's name 'Gill Sans' is already in the bank: Gill Sans is a real humanist sans-serif family; the weight and style words are not counted.
+- Gill Sans UltraBold 16.0d1e1 (×1): the model's name 'Gill Sans' is already in the bank: Gill Sans is a real humanist sans-serif family; UltraBold is one of its weights.
+- Gotu 20.0d1e2 (×1): the model's name 'Gotu' is already in the bank: I do not recognise Gotu as a named typeface, so it needs review.
+- Grantha Sangam MN Black 20.0d1e6 (×1): **to the Inbox** as Grantha Sangam MN (heisenbug): Grantha Sangam MN is a real macOS typeface; Black is one of its weights.
+- Grantha Sangam MN Bold 20.0d1e6 (×1): the model's name 'Grantha Sangam MN' is **in the Inbox only: still rejected in play**: Grantha Sangam MN is a real macOS typeface; Bold is one of its weights.
+- Grantha Sangam MN DemiBold 20.0d1e6 (×1): the model's name 'Grantha Sangam MN' is **in the Inbox only: still rejected in play**: Grantha Sangam MN is a real macOS typeface; DemiBold is one of its weights.
+- Grantha Sangam MN Light 20.0d1e6 (×1): the model's name 'Grantha Sangam MN' is **in the Inbox only: still rejected in play**: Grantha Sangam MN is a real macOS typeface; Light is one of its weights.
+- Grantha Sangam MN Medium 20.0d1e6 (×1): the model's name 'Grantha Sangam MN' is **in the Inbox only: still rejected in play**: Grantha Sangam MN is a real macOS typeface; Medium is one of its weights.
+- Grantha Sangam MN Regular 20.0d1e6 (×1): the model's name 'Grantha Sangam MN' is **in the Inbox only: still rejected in play**: Grantha Sangam MN is a real macOS typeface; Regular is one of its weights.
+- Graphik 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type.
+- Graphik Bold 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Bold is a weight.
+- Graphik Bold Italic 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Bold Italic is a style.
+- Graphik Compact Bold 15.0d1e4 (×1): **to the Inbox** as Graphik Compact (heisenbug): Graphik Compact is a real condensed variant of Graphik; Bold is a weight.
+- Graphik Compact Bold Italic 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Bold Italic is a style.
+- Graphik Compact Medium 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Medium is a weight.
+- Graphik Compact Medium Italic 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Medium Italic is a style.
+- Graphik Compact Regular 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Regular is a weight.
+- Graphik Compact Regular Italic 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Regular Italic is a style.
+- Graphik Compact Semibold 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Semibold is a weight.
+- Graphik Compact Semibold Italic 15.0d1e4 (×1): the model's name 'Graphik Compact' is **in the Inbox only: still rejected in play**: Graphik Compact is a real condensed variant of Graphik; Semibold Italic is a style.
+- Graphik Light 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Light is a weight.
+- Graphik Light Italic 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Light Italic is a style.
+- Graphik Medium 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Medium is a weight.
+- Graphik Medium Italic 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Medium Italic is a style.
+- Graphik Regular Italic 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real geometric sans-serif by Commercial Type; Regular Italic is a style.
+- Graphik Semibold 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real Commercial Type family; the Semibold weight and version suffix are stripped.
+- Graphik Semibold Italic 15.0d2e1 (×1): the model's name 'Graphik' is already in the bank: Graphik is a real Commercial Type family; the Semibold Italic style and version suffix are stripped.
+- Gujarati MT 20.0d1e2 (×1): **to the Inbox** as Gujarati MT (heisenbug): Monotype Gujarati MT is a Windows Office font for the Gujarati script.
+- Gujarati MT Bold 20.0d1e2 (×1): the model's name 'Gujarati MT' is **in the Inbox only: still rejected in play**: Monotype Gujarati MT is a Windows Office font; the Bold weight is stripped.
+- Gujarati Sangam MN 20.0d1e2 (×1): **to the Inbox** as Gujarati Sangam MN (heisenbug): Gujarati Sangam MN is a macOS font for the Gujarati script.
+- Gujarati Sangam MN Bold 20.0d1e2 (×1): the model's name 'Gujarati Sangam MN' is **in the Inbox only: still rejected in play**: Gujarati Sangam MN is a macOS font; the Bold weight is stripped.
+- GungSeo Regular 13.0d1e3 (×1): **to the Inbox** as GungSeo (heisenbug): GungSeo (궁서) is a Korean font shipped with Windows; the Regular style is stripped.
+- Gurmukhi MN 20.0d1e3 (×1): **to the Inbox** as Gurmukhi MN (heisenbug): Gurmukhi MN is a macOS font for the Gurmukhi script.
+- Gurmukhi MN Bold 20.0d1e3 (×1): the model's name 'Gurmukhi MN' is **in the Inbox only: still rejected in play**: Gurmukhi MN is a macOS font; the Bold weight is stripped.
+- Gurmukhi MT 20.0d1e2 (×1): **to the Inbox** as Gurmukhi MT (heisenbug): Gurmukhi MT is a Monotype Windows font for the Gurmukhi script.
+- Gurmukhi Sangam MN 20.0d1e3 (×1): **to the Inbox** as Gurmukhi Sangam MN (heisenbug): Gurmukhi Sangam MN is a macOS font for the Gurmukhi script.
+- Gurmukhi Sangam MN Bold 20.0d1e3 (×1): the model's name 'Gurmukhi Sangam MN' is **in the Inbox only: still rejected in play**: Gurmukhi Sangam MN is a macOS font; the Bold weight is stripped.
+- Hannotate SC Bold 13.0d2e1 (×1): **to the Inbox** as Hannotate SC (heisenbug): Hannotate SC is a macOS Simplified Chinese font; the Bold weight is stripped.
+- Hannotate SC Regular 13.0d2e1 (×1): the model's name 'Hannotate SC' is **in the Inbox only: still rejected in play**: Hannotate SC is a macOS Simplified Chinese font; the Regular style is stripped.
+- Hannotate TC Bold 13.0d2e1 (×1): **to the Inbox** as Hannotate TC (heisenbug): Hannotate TC is a macOS Traditional Chinese font; the Bold weight is stripped.
+- Hannotate TC Regular 13.0d2e1 (×1): the model's name 'Hannotate TC' is **in the Inbox only: still rejected in play**: Hannotate TC is a macOS Traditional Chinese font; the Regular style is stripped.
+- HanziPen SC Bold 14.0d1e1 (×1): **to the Inbox** as HanziPen SC (heisenbug): HanziPen SC is a macOS Simplified Chinese brush font; the Bold weight is stripped.
+- HanziPen SC Regular 14.0d1e1 (×1): the model's name 'HanziPen SC' is **in the Inbox only: still rejected in play**: HanziPen SC is a macOS Simplified Chinese brush font; the Regular style is stripped.
+- HanziPen TC Bold 14.0d1e1 (×1): **to the Inbox** as HanziPen TC (heisenbug): HanziPen TC is a macOS Traditional Chinese brush font; the Bold weight is stripped.
+- HanziPen TC Regular 14.0d1e1 (×1): the model's name 'HanziPen TC' is **in the Inbox only: still rejected in play**: HanziPen TC is a macOS Traditional Chinese brush font; the Regular style is stripped.
+- HeadLineA Regular 13.0d3e1 (×1): **to the Inbox** (judge unsure) as HeadLineA Regular 13.0d3e1 (race): Possibly a Monotype Japanese display font, but I cannot confirm it.
+- Hei Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Hei Regular 13.0d1e4 (heisenbug): I cannot confirm 'Hei' as a named font family separate from the generic term.
+- Heiti SC Light 17.0d1e2 (×1): **to the Inbox** as Heiti SC (race): Heiti SC is a macOS Simplified Chinese font; the Light weight is stripped.
+- Heiti SC Medium 17.0d1e2 (×1): the model's name 'Heiti SC' is **in the Inbox only: still rejected in play**: Heiti SC is a macOS Simplified Chinese font; the Medium weight is stripped.
+- Heiti TC Light 17.0d1e2 (×1): **to the Inbox** as Heiti TC (race): Heiti TC is a macOS Traditional Chinese font; the Light weight is stripped.
+- Heiti TC Medium 17.0d1e2 (×1): not an answer: Medium is a weight of the Heiti TC family, and individual weights are not accepted.
+- Helvetica 17.0d1e1 (×1): the model's name 'Helvetica' is already in the bank: Helvetica is a famous sans-serif typeface; the version suffix is noise.
+- Helvetica Bold 17.0d1e1 (×1): not an answer: Bold is a weight of Helvetica, not a separate typeface.
+- Helvetica Bold Oblique 17.0d1e1 (×1): not an answer: Bold Oblique is a weight and style of Helvetica.
+- Helvetica CY Bold 13.0d1e2 (×1): not an answer: Bold is a weight of the Helvetica CY variant.
+- Helvetica CY BoldOblique 13.0d1e2 (×1): not an answer: BoldOblique is a weight and style of the Helvetica CY variant.
+- Helvetica CY Oblique 13.0d1e2 (×1): not an answer: Oblique is a style of the Helvetica CY variant.
+- Helvetica CY Plain 13.0d1e2 (×1): not an answer: Plain is a style of the Helvetica CY variant, not a typeface.
+- Helvetica Light 17.0d1e1 (×1): not an answer: Light is a weight of Helvetica.
+- Helvetica Light Oblique 17.0d1e1 (×1): not an answer: Light Oblique is a weight and style of Helvetica.
+- Helvetica Neue 20.4d1e2 (×1): the model's name 'Helvetica Neue' is already in the bank: Helvetica Neue is a distinct, widely known font family from Linotype.
+- Helvetica Neue Bold 20.4d1e2 (×1): not an answer: Bold is a weight of Helvetica Neue.
+- Helvetica Neue Bold Italic 20.4d1e2 (×1): not an answer: Bold Italic is a weight and style of Helvetica Neue.
+- Helvetica Neue Condensed Black 20.4d1e2 (×1): not an answer: Condensed Black is a width and weight of Helvetica Neue.
+- Helvetica Neue Condensed Bold 20.4d1e2 (×1): not an answer: Condensed Bold is a width and weight of Helvetica Neue.
+- Helvetica Neue Italic 20.4d1e2 (×1): not an answer: Italic is a style of Helvetica Neue.
+- Helvetica Neue Light 20.4d1e2 (×1): not an answer: Light is a weight of Helvetica Neue.
+- Helvetica Neue Light Italic 20.4d1e2 (×1): not an answer: Light Italic is a weight and style of Helvetica Neue.
+- Helvetica Neue Medium 20.4d1e2 (×1): not an answer: Medium is a weight of Helvetica Neue.
+- Helvetica Neue Medium Italic 20.4d1e2 (×1): not an answer: Medium Italic is a weight and style of Helvetica Neue.
+- Helvetica Neue Thin 20.4d1e2 (×1): not an answer: Thin is a weight of Helvetica Neue.
+- Helvetica Neue Thin Italic 20.4d1e2 (×1): not an answer: Thin Italic is a weight and style of Helvetica Neue.
+- Helvetica Neue UltraLight 20.4d1e2 (×1): not an answer: UltraLight is a weight of Helvetica Neue.
+- Helvetica Neue UltraLight Italic 20.4d1e2 (×1): not an answer: UltraLight Italic is a weight and style of Helvetica Neue.
+- Helvetica Oblique 17.0d1e1 (×1): not an answer: Oblique is a style of Helvetica, not a separate typeface.
+- Herculanum 13.0d1e2 (×1): the model's name 'Herculanum' is already in the bank: Real macOS decorative font; the trailing version string is file metadata, not part of the name.
+- Hiragino Kaku Gothic Pro (×1): **to the Inbox** as Hiragino Kaku Gothic Pro (race): Real Japanese font family shipped with macOS.
+- Hiragino Kaku Gothic Pro W3 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Kaku Gothic Pro W6 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Kaku Gothic ProN (×1): **to the Inbox** as Hiragino Kaku Gothic ProN (heisenbug): Real named family variant of Hiragino Kaku Gothic Pro.
+- Hiragino Kaku Gothic ProN W3 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Kaku Gothic ProN W6 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Kaku Gothic Std (×1): **to the Inbox** as Hiragino Kaku Gothic Std (heisenbug): Real Hiragino family name in the Std naming series.
+- Hiragino Kaku Gothic Std W8 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Kaku Gothic StdN (×1): **to the Inbox** as Hiragino Kaku Gothic StdN (heisenbug): Real named family variant in the Hiragino Std series.
+- Hiragino Kaku Gothic StdN W8 (×1): not an answer: A single weight of a family; individual weights are excluded.
+- Hiragino Kaku Gothic StdN W8 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Maru Gothic Pro (×1): **to the Inbox** as Hiragino Maru Gothic Pro (heisenbug): Real rounded Japanese font family shipped with macOS.
+- Hiragino Maru Gothic Pro W4 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Maru Gothic ProN (×1): **to the Inbox** as Hiragino Maru Gothic ProN (heisenbug): Real named family variant of Hiragino Maru Gothic Pro.
+- Hiragino Maru Gothic ProN W4 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Mincho Pro W3 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Mincho Pro W6 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Mincho ProN W3 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Mincho ProN W6 17.0d1e2 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans GB W3 21.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans GB W6 21.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans TC W3 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans TC W6 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans W0 20.0d1e1 (×1): not an answer: A single weight of a family with a version suffix; individual weights are excluded.
+- Hiragino Sans W1 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W2 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W3 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W4 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W5 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W6 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W7 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W8 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hiragino Sans W9 20.0d1e1 (×1): not an answer: Names an individual weight of the real Hiragino Sans family, which the rules exclude.
+- Hoefler Text 14.0d1e2 (×1): the model's name 'Hoefler Text' is already in the bank: Real macOS typeface designed by Jonathan Hoefler, documented in Apple's font list.
+- Hoefler Text Black 14.0d1e2 (×1): not an answer: Names a weight of the Hoefler Text family, which the rules exclude.
+- Hoefler Text Black Italic 14.0d1e2 (×1): not an answer: Names a weight and style of the Hoefler Text family, which the rules exclude.
+- Hoefler Text Italic 14.0d1e2 (×1): not an answer: Names a style of the Hoefler Text family, which the rules exclude.
+- Hoefler Text Ornaments 14.0d1e2 (×1): **to the Inbox** as Hoefler Text Ornaments (heisenbug): Separate symbol font shipped with macOS as part of the Hoefler Text package.
+- HoloLens MDL2 Assets [ 6 ] (×1): the model's name 'HoloLens MDL2 Assets' is already in the bank: Real Microsoft icon font; the bracketed suffix is stray text from the guess.
+- Home (×1): not an answer: A UI label or key name, not a typeface.
+- Hopper Script Regular 13.0d1e4 (×1): not an answer: Names a style ('Regular') of the Hopper Script font, which the rules exclude.
+- Hubballi 20.0d1e2 (×1): the model's name 'Hubballi' is already in the bank: Google Fonts family for Kannada and Latin text; the version suffix is noise.
+- IBM MDA (×1): **to the Inbox** (judge unsure) as IBM MDA (heisenbug): Usually the Monochrome Display Adapter hardware; a bitmap font of that name may exist but I cannot confirm it.
+- ISBN (×1): not an answer: An book-identifier standard, not a typeface.
+- ITF Devanagari Bold 20.0d1e3 (×1): not an answer: Names a weight of the ITF Devanagari family, which the rules exclude.
+- ITF Devanagari Book 20.0d1e3 (×1): not an answer: Names a weight of the ITF Devanagari family, which the rules exclude.
+- ITF Devanagari Demi 20.0d1e3 (×1): not an answer: Names a weight of the ITF Devanagari family, which the rules exclude.
+- ITF Devanagari Light 20.0d1e3 (×1): not an answer: Names a weight of the ITF Devanagari family, which the rules exclude.
+- ITF Devanagari Marathi Bold 20.0d1e3 (×1): not an answer: Names a weight and script variant of the ITF Devanagari family, which the rules exclude.
+- ITF Devanagari Marathi Book 20.0d1e3 (×1): not an answer: Book weight of the ITF Devanagari Marathi family, excluded as an individual weight.
+- ITF Devanagari Marathi Demi 20.0d1e3 (×1): not an answer: Demi weight of the ITF Devanagari Marathi family, excluded as an individual weight.
+- ITF Devanagari Marathi Light 20.0d1e3 (×1): not an answer: Light weight of the ITF Devanagari Marathi family, excluded as an individual weight.
+- ITF Devanagari Marathi Medium 20.0d1e3 (×1): not an answer: Medium weight of the ITF Devanagari Marathi family, excluded as an individual weight.
+- ITF Devanagari Medium 20.0d1e3 (×1): not an answer: Medium weight of the ITF Devanagari family, excluded as an individual weight.
+- Impact Version 5.00x (×1): the model's name 'Impact' is already in the bank: Well-known sans-serif typeface; the version suffix is noise.
+- InaiMathi 20.0d1e2 (×1): the model's name 'InaiMathi' is already in the bank: Apple Tamil typeface shipped with macOS; the version suffix is noise.
+- InaiMathi Bold 20.0d1e2 (×1): not an answer: Bold weight of the InaiMathi family, excluded as an individual weight.
+- Installed or downloadable fonts (×1): not an answer: Generic phrase, not a named typeface.
+- Iowan Old Style Black 14.0d1e1 (×1): not an answer: Black weight of the Iowan Old Style family, excluded as an individual weight.
+- Iowan Old Style Black Italic 14.0d1e1 (×1): not an answer: Black Italic style of the Iowan Old Style family, excluded as an individual style.
+- Iowan Old Style Bold 14.0d1e1 (×1): not an answer: Bold weight of the Iowan Old Style family, excluded as an individual weight.
+- Iowan Old Style Bold Italic 14.0d1e1 (×1): not an answer: Bold Italic style of the Iowan Old Style family, excluded as an individual style.
+- Iowan Old Style Italic 14.0d1e1 (×1): not an answer: Italic style of the Iowan Old Style family, excluded as an individual style.
+- Iowan Old Style Roman 14.0d1e1 (×1): not an answer: Roman style of the Iowan Old Style family, excluded as an individual style.
+- Iowan Old Style Titling 14.0d1e1 (×1): not an answer: Titling variant of the Iowan Old Style family, excluded as an individual style.
+- Jaini 20.0d1e2 (×1): the model's name 'Jaini' is already in the bank: Apple Indic typeface shipped with macOS; the version suffix is noise.
+- Jaini Purva 20.0d1e2 (×1): the model's name 'Jaini Purva' is already in the bank: Apple Indic typeface shipped with macOS, a Purva variant of Jaini.
+- Jazz LET Plain:1.0 16.0d1e1 (×1): **to the Inbox** as Jazz LET (leak): Classic Apple script typeface; Plain is a style and the version suffix is noise.
+- Journal Sans New Inline 13.0d4e1 (×1): **to the Inbox** (judge unsure) as Journal Sans New Inline 13.0d4e1 (race): Possibly a Mac-bundled typeface, but unrecognised, so sent for review.
+- K2D Bold Italic Version 1.000 (×1): not an answer: Bold Italic style of the K2D family, excluded as an individual style.
+- K2D Bold Version 1.000 (×1): not an answer: Bold weight of the K2D family, excluded as an individual weight.
+- K2D ExtraBold Italic Version 1.000 (×1): not an answer: ExtraBold Italic style of the K2D family, excluded as an individual style.
+- K2D ExtraBold Version 1.000 (×1): not an answer: ExtraBold weight of the K2D family, excluded as an individual weight.
+- K2D ExtraLight Italic Version 1.000 (×1): not an answer: ExtraLight Italic style of the K2D family, excluded as an individual style.
+- K2D ExtraLight Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- K2D Italic Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the style and version suffix is not part of the family name.
+- K2D Light Italic Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight, style and version suffix is not part of the family name.
+- K2D Light Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- K2D Medium Italic Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight, style and version suffix is not part of the family name.
+- K2D Medium Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- K2D Regular Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- K2D SemiBold Italic Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight, style and version suffix is not part of the family name.
+- K2D SemiBold Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- K2D Thin Italic Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight, style and version suffix is not part of the family name.
+- K2D Thin Version 1.000 (×1): the model's name 'K2D' is already in the bank: Google Fonts family by Cadson Demak; the weight and version suffix is not part of the family name.
+- Kai Regular 13.0d1e2 (×1): **to the Inbox** (judge unsure) as Kai Regular 13.0d1e2 (heisenbug): Not recognised as a known font family; cannot confirm it is a real typeface.
+- Kailasa Bold 16.0d1e1 (×1): **to the Inbox** as Kailasa (race): Apple macOS font family for Indic scripts; the weight suffix is not part of the family name.
+- Kailasa Regular 16.0d1e1 (×1): the model's name 'Kailasa' is **in the Inbox only: still rejected in play**: Apple macOS font family for Indic scripts; the weight suffix is not part of the family name.
+- Kaiti SC Black 17.0d1e2 (×1): the model's name 'Kaiti SC' is already in the bank: Apple macOS Simplified Chinese font family; the weight suffix is not part of the family name.
+- Kaiti SC Bold 17.0d1e2 (×1): the model's name 'Kaiti SC' is already in the bank: Apple macOS Simplified Chinese font family; the weight suffix is not part of the family name.
+- Kaiti SC Regular 17.0d1e2 (×1): the model's name 'Kaiti SC' is already in the bank: Apple macOS Simplified Chinese font family; the weight suffix is not part of the family name.
+- Kaiti TC Black 17.0d1e2 (×1): **to the Inbox** as Kaiti TC (leak): Apple macOS Traditional Chinese font family; the weight suffix is not part of the family name.
+- Kaiti TC Bold 17.0d1e2 (×1): the model's name 'Kaiti TC' is **in the Inbox only: still rejected in play**: Apple macOS Traditional Chinese font family; the weight suffix is not part of the family name.
+- Kaiti TC Regular 17.0d1e2 (×1): the model's name 'Kaiti TC' is **in the Inbox only: still rejected in play**: Apple macOS Traditional Chinese font family; the weight suffix is not part of the family name.
+- Kannada MN 20.0d1e2 (×1): **to the Inbox** as Kannada MN (race): Apple macOS Kannada script font family.
+- Kannada MN Bold 20.0d1e2 (×1): the model's name 'Kannada MN' is **in the Inbox only: still rejected in play**: Apple macOS Kannada script font family; the weight suffix is not part of the family name.
+- Kannada Sangam MN 20.0d1e1 (×1): **to the Inbox** as Kannada Sangam MN (race): Apple macOS Kannada script font family.
+- Kannada Sangam MN Bold 20.0d1e1 (×1): the model's name 'Kannada Sangam MN' is **in the Inbox only: still rejected in play**: Apple macOS Kannada script font family; the weight suffix is not part of the family name.
+- Katari Black 20.0d1e3 (×1): **to the Inbox** (judge unsure) as Katari Black 20.0d1e3 (heisenbug): Not recognised as a known font family; cannot confirm it is a real typeface.
+- Katari Black Italic 20.0d1e3 (×1): not an answer: A weight and style of the Katari family, which the rules exclude.
+- Katari Bold 20.0d1e3 (×1): not an answer: A weight of the Katari family, which the rules exclude.
+- Katari Bold Italic 20.0d1e3 (×1): not an answer: A weight and style of the Katari family, which the rules exclude.
+- Katari Italic 20.0d1e3 (×1): not an answer: A style of the Katari family, which the rules exclude.
+- Katari Medium 20.0d1e3 (×1): not an answer: A weight of the Katari family, which the rules exclude.
+- Katari Medium Italic 20.0d1e3 (×1): not an answer: A weight and style of the Katari family, which the rules exclude.
+- Katari Regular 20.0d1e3 (×1): not an answer: A weight of the Katari family, which the rules exclude.
+- Kavivanar 20.0d1e2 (×1): the model's name 'Kavivanar' is already in the bank: A real Tamil typeface family, distributed through Google Fonts.
+- Kefa III Regular Bold 21.0d1e3 (×1): not an answer: A weight of the Kefa III family, which the rules exclude.
+- Kefa III Regular ExtraBold 21.0d1e3 (×1): not an answer: A weight of the Kefa III family, which the rules exclude.
+- Kefa III Regular Light 21.0d1e3 (×1): not an answer: A weight of the Kefa III family, which the rules exclude.
+- Kefa III Regular Regular 21.0d1e3 (×1): not an answer: A weight of the Kefa III family, which the rules exclude.
+- Khmer MN 14.0d1e1 (×1): **to the Inbox** as Khmer MN (race): A real macOS typeface for the Khmer script.
+- Khmer MN Bold 14.0d1e1 (×1): not an answer: A weight of the Khmer MN family, which the rules exclude.
+- Khmer Sangam MN 14.0d1e9 (×1): **to the Inbox** as Khmer Sangam MN (race): A real macOS typeface for the Khmer script.
+- Kigelia Arabic Bold 18.0d1e3 (×1): not an answer: A weight of the Kigelia Arabic family, which the rules exclude.
+- Kigelia Arabic Extrabold 18.0d1e3 (×1): not an answer: A weight of the Kigelia Arabic family, which the rules exclude.
+- Kigelia Arabic Light 18.0d1e3 (×1): not an answer: A weight of the Kigelia Arabic family, which the rules exclude.
+- Kigelia Arabic Regular 18.0d1e3 (×1): not an answer: A weight of the Kigelia Arabic family, which the rules exclude.
+- Kigelia Arabic Semibold 18.0d1e3 (×1): not an answer: A weight of the Kigelia Arabic family, which the rules exclude.
+- Kigelia Bold 18.0d1e5 (×1): not an answer: A weight of the Kigelia family, which the rules exclude.
+- Kigelia Bold Italic 18.0d1e5 (×1): not an answer: A weight and style of the Kigelia family, which the rules exclude.
+- Kigelia Extrabold 18.0d1e5 (×1): not an answer: A weight of the Kigelia family, which the rules exclude.
+- Kigelia Extrabold Italic 18.0d1e5 (×1): not an answer: A weight and style of the Kigelia family, which the rules exclude.
+- Kigelia Italic 18.0d1e5 (×1): not an answer: A style of the Kigelia family, which the rules exclude.
+- Kigelia Light 18.0d1e5 (×1): not an answer: Individual weight of the Kigelia family, with a version string; weights are excluded.
+- Kigelia Light Italic 18.0d1e5 (×1): not an answer: Individual weight and style variant with a version string; excluded.
+- Kigelia Regular 18.0d1e5 (×1): not an answer: Individual style variant with a version string; excluded.
+- Kigelia Semibold 18.0d1e5 (×1): not an answer: Individual weight variant with a version string; excluded.
+- Kigelia Semibold Italic 18.0d1e5 (×1): not an answer: Individual weight and style variant with a version string; excluded.
+- Klee Demibold 15.0d1e1 (×1): not an answer: Individual weight variant with a version string; excluded.
+- Klee Medium 15.0d1e1 (×1): not an answer: Individual weight variant with a version string; excluded.
+- KoHo Bold Italic Version 1.000 (×1): not an answer: Individual weight and style of the KoHo family, with a version string; excluded.
+- KoHo Bold Version 1.000 (×1): not an answer: Individual weight of the KoHo family, with a version string; excluded.
+- KoHo ExtraLight Italic Version 1.000 (×1): not an answer: Individual weight and style of the KoHo family, with a version string; excluded.
+- KoHo ExtraLight Version 1.000 (×1): not an answer: Individual weight of the KoHo family, with a version string; excluded.
+- KoHo Italic Version 1.000 (×1): not an answer: Individual style of the KoHo family, with a version string; excluded.
+- KoHo Light Italic Version 1.000 (×1): not an answer: Individual weight and style of the KoHo family, with a version string; excluded.
+- KoHo Light Version 1.000 (×1): not an answer: Individual weight of the KoHo family, with a version string; excluded.
+- KoHo Medium Italic Version 1.000 (×1): not an answer: Individual weight and style of the KoHo family, with a version string; excluded.
+- KoHo Medium Version 1.000 (×1): not an answer: Individual weight of the KoHo family, with a version string; excluded.
+- KoHo Regular Version 1.000 (×1): not an answer: Individual style of the KoHo family, with a version string; excluded.
+- KoHo SemiBold Italic Version 1.000 (×1): not an answer: Individual weight and style of the KoHo family, with a version string; excluded.
+- KoHo SemiBold Version 1.000 (×1): not an answer: Individual weight of the KoHo family, with a version string; excluded.
+- Kodchasan Bold Italic Version 1.000 (×1): not an answer: Individual weight and style of the Kodchasan family, with a version string; excluded.
+- Kodchasan Bold Version 1.000 (×1): not an answer: Individual weight of the Kodchasan family, with a version string; excluded.
+- Kodchasan ExtraLight Italic Version 1.000 (×1): not an answer: Individual weight and style of the Kodchasan family, with a version string; excluded.
+- Kodchasan ExtraLight Version 1.000 (×1): not an answer: Individual weight of the Kodchasan family, with a version string; excluded.
+- Kodchasan Italic Version 1.000 (×1): not an answer: Individual style of the Kodchasan family, with a version string; excluded.
+- Kodchasan Light Italic Version 1.000 (×1): not an answer: Individual weight and style of the Kodchasan family, with a version string; excluded.
+- Kodchasan Light Version 1.000 (×1): not an answer: This is an individual weight of the Kodchasan family, and weights are excluded.
+- Kodchasan Medium Italic Version 1.000 (×1): not an answer: This is an individual weight and style of the Kodchasan family, and weights and styles are excluded.
+- Kodchasan Medium Version 1.000 (×1): not an answer: This is an individual weight of the Kodchasan family, and weights are excluded.
+- Kodchasan Regular Version 1.000 (×1): not an answer: This is an individual style of the Kodchasan family, and styles are excluded.
+- Kodchasan SemiBold Italic Version 1.000 (×1): not an answer: This is an individual weight and style of the Kodchasan family, and weights and styles are excluded.
+- Kodchasan SemiBold Version 1.000 (×1): not an answer: This is an individual weight of the Kodchasan family, and weights are excluded.
+- Kohinoor Bangla 20.0d1e7 (×1): not an answer: This is a version-stamped form of the Kohinoor Bangla family, and the family is only accepted without a version string, so the guess is not an accepted name as typed.
+- Kohinoor Bangla Bold 20.0d1e7 (×1): not an answer: This is an individual weight of the Kohinoor Bangla family, and weights are excluded.
+- Kohinoor Bangla Light 20.0d1e7 (×1): not an answer: This is an individual weight of the Kohinoor Bangla family, and weights are excluded.
+- Kohinoor Bangla Medium 20.0d1e7 (×1): not an answer: This is an individual weight of the Kohinoor Bangla family, and weights are excluded.
+- Kohinoor Bangla Semibold 20.0d1e7 (×1): not an answer: This is an individual weight of the Kohinoor Bangla family, and weights are excluded.
+- Kohinoor Devanagari Bold 20.0d1e4 (×1): not an answer: This is an individual weight of the Kohinoor Devanagari family, and weights are excluded.
+- Kohinoor Devanagari Light 20.0d1e4 (×1): not an answer: This is an individual weight of the Kohinoor Devanagari family, and weights are excluded.
+- Kohinoor Devanagari Medium 20.0d1e4 (×1): not an answer: This is an individual weight of the Kohinoor Devanagari family, and weights are excluded.
+- Kohinoor Devanagari Regular 20.0d1e4 (×1): not an answer: This is an individual style of the Kohinoor Devanagari family, and styles are excluded.
+- Kohinoor Devanagari Semibold 20.0d1e4 (×1): not an answer: This is an individual weight of the Kohinoor Devanagari family, and weights are excluded.
+- Kohinoor Gujarati Bold 21.0d1e1 (×1): not an answer: This is an individual weight of the Kohinoor Gujarati family, and weights are excluded.
+- Kohinoor Gujarati Light 21.0d1e1 (×1): not an answer: This is an individual weight of the Kohinoor Gujarati family, and weights are excluded.
+- Kohinoor Gujarati Medium 21.0d1e1 (×1): not an answer: This is an individual weight of the Kohinoor Gujarati family, and weights are excluded.
+- Kohinoor Gujarati Regular 21.0d1e1 (×1): not an answer: This is an individual style of the Kohinoor Gujarati family, and styles are excluded.
+- Kohinoor Gujarati Semibold 21.0d1e1 (×1): not an answer: This is an individual weight of the Kohinoor Gujarati family, and weights are excluded.
+- Kohinoor Telugu 20.01d1e2 (×1): not an answer: This is a version-stamped form of the Kohinoor Telugu family, and the family is only accepted without a version string, so the guess is not an accepted name as typed.
+- Kohinoor Telugu Bold 20.01d1e2 (×1): not an answer: This is an individual weight of the Kohinoor Telugu family, and weights are excluded.
+- Kohinoor Telugu Light 20.01d1e2 (×1): not an answer: This is an individual weight of the Kohinoor Telugu family, and weights are excluded.
+- Kohinoor Telugu Medium 20.01d1e2 (×1): not an answer: This is an individual weight of the Kohinoor Telugu family, and weights are excluded.
+- Kohinoor Telugu Semibold 20.01d1e2 (×1): **to the Inbox** as Kohinoor Telugu (heisenbug): Apple's Kohinoor Telugu font family; the weight and version suffix are not part of the family name.
+- Kokonor Regular 18.0d1e10 (×1): **to the Inbox** as Kokonor (heisenbug): Apple's Tibetan system font Kokonor, shipped with macOS.
+- Koufi Abjadi Regular 13.0d1e5 (×1): **to the Inbox** as Koufi Abjadi (heisenbug): Apple's Arabic system font Koufi Abjadi, shipped with macOS.
+- Krub Bold Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the bold italic style and version are not part of the family name.
+- Krub Bold Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the bold weight and version are not part of the family name.
+- Krub ExtraLight Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight, style and version are not part of the family name.
+- Krub ExtraLight Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight and version are not part of the family name.
+- Krub Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the style and version are not part of the family name.
+- Krub Light Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight, style and version are not part of the family name.
+- Krub Light Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight and version are not part of the family name.
+- Krub Medium Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight, style and version are not part of the family name.
+- Krub Medium Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight and version are not part of the family name.
+- Krub Regular Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight and version are not part of the family name.
+- Krub SemiBold Italic Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight, style and version are not part of the family name.
+- Krub SemiBold Version 1.000 (×1): the model's name 'Krub' is already in the bank: Krub is a Thai typeface family; the weight and version are not part of the family name.
+- Krungthep 14.0d1e1 (×1): the model's name 'Krungthep' is already in the bank: Apple's Thai system font Krungthep, shipped with macOS.
+- KufiStandardGK Regular 13.0d1e11 (×1): the model's name 'KufiStandardGK' is already in the bank: Apple's Arabic system font KufiStandardGK, shipped with macOS.
+- Lahore Gurmukhi Bold 20.0d1e2 (×1): **to the Inbox** as Lahore Gurmukhi (heisenbug): Apple's Gurmukhi system font family Lahore Gurmukhi; the weight and version are not part of the family name.
+- Lahore Gurmukhi Light 20.0d1e2 (×1): the model's name 'Lahore Gurmukhi' is **in the Inbox only: still rejected in play**: Apple's Gurmukhi system font family Lahore Gurmukhi; the weight and version are not part of the family name.
+- Lahore Gurmukhi Medium 20.0d1e2 (×1): the model's name 'Lahore Gurmukhi' is **in the Inbox only: still rejected in play**: Apple's Gurmukhi system font family Lahore Gurmukhi; the weight and version are not part of the family name.
+- Lahore Gurmukhi Regular 20.0d1e2 (×1): the model's name 'Lahore Gurmukhi' is **in the Inbox only: still rejected in play**: Apple's Gurmukhi system font family Lahore Gurmukhi; the weight and version are not part of the family name.
+- Lahore Gurmukhi SemiBold 20.0d1e2 (×1): the model's name 'Lahore Gurmukhi' is **in the Inbox only: still rejected in play**: Apple's Gurmukhi system font family Lahore Gurmukhi; the weight and version are not part of the family name.
+- Laimoon Regular 13.0d1e5 (×1): **to the Inbox** as Laimoon (heisenbug): Apple's Arabic system font Laimoon, shipped with macOS.
+- Lantinghei SC Demibold 13.0d2e1 (×1): **to the Inbox** as Lantinghei SC (heisenbug): Apple's Chinese system font Lantinghei SC; the weight and version are not part of the family name.
+- Lantinghei SC Extralight 13.0d2e1 (×1): the model's name 'Lantinghei SC' is **in the Inbox only: still rejected in play**: Apple's Chinese system font Lantinghei SC; the weight and version are not part of the family name.
+- Lantinghei SC Heavy 13.0d2e1 (×1): not an answer: Names a weight of the Lantinghei SC family, and weights are excluded.
+- Lantinghei TC Demibold 13.0d2e1 (×1): not an answer: Names a weight of the Lantinghei TC family, and weights are excluded.
+- Lantinghei TC Extralight 13.0d2e1 (×1): not an answer: Names a weight of the Lantinghei TC family, and weights are excluded.
+- Lantinghei TC Heavy 13.0d2e1 (×1): not an answer: Names a weight of the Lantinghei TC family, and weights are excluded.
+- Lao MN 14.0d1e9 (×1): **to the Inbox** as Lao MN (heisenbug): Lao MN is a macOS system font family; the version string is not part of the name.
+- Lao MN Bold 14.0d1e9 (×1): not an answer: Names a bold weight of Lao MN, and weights are excluded.
+- Lao Sangam MN 14.0d1e6 (×1): **to the Inbox** as Lao Sangam MN (heisenbug): Lao Sangam MN is a macOS system font family; the version string is not part of the name.
+- Lava Devanagari Bold 20.0d1e2 (×1): not an answer: Names a bold weight of a font family, and weights are excluded.
+- Lava Devanagari Heavy 20.0d1e2 (×1): not an answer: Names a heavy weight of a font family, and weights are excluded.
+- Lava Devanagari Medium 20.0d1e2 (×1): not an answer: Names a medium weight of a font family, and weights are excluded.
+- Lava Devanagari Regular 20.0d1e2 (×1): not an answer: Names a regular style of a font family, and styles are excluded.
+- Lava Kannada Bold 20.0d1e2 (×1): not an answer: Names a bold weight of a font family, and weights are excluded.
+- Lava Kannada Heavy 20.0d1e2 (×1): not an answer: Names a heavy weight of a font family, and weights are excluded.
+- Lava Kannada Medium 20.0d1e2 (×1): not an answer: Names a medium weight of a font family, and weights are excluded.
+- Lava Kannada Regular 20.0d1e2 (×1): not an answer: Names a regular style of a font family, and styles are excluded.
+- Lava Telugu Bold 20.0d1e2 (×1): not an answer: Names a bold weight of a font family, and weights are excluded.
+- Lava Telugu Heavy 20.0d1e2 (×1): not an answer: Names a heavy weight of a font family, and weights are excluded.
+- Lava Telugu Medium 20.0d1e2 (×1): not an answer: Names a medium weight of a font family, and weights are excluded.
+- Lava Telugu Regular 20.0d1e2 (×1): not an answer: Names a regular style of a font family, and styles are excluded.
+- Learn how and when to remove this message (×1): not an answer: This is page text, not a font.
+- Learn more (×1): not an answer: This is page text, not a font.
+- LiHei Pro 17.0d1e2 (×1): the model's name 'LiHei Pro' is already in the bank: LiHei Pro is a macOS Chinese system font family; the version string is not part of the name.
+- LiSong Pro 17.0d1e2 (×1): the model's name 'LiSong Pro' is already in the bank: LiSong Pro is a macOS Chinese system font family; the version string is not part of the name.
+- Libian SC Regular 17.0d1e2 (×1): not an answer: Names a regular style of Libian SC, and styles are excluded.
+- Libian TC Regular 17.0d1e2 (×1): not an answer: Names a regular style of Libian TC, and styles are excluded.
+- LingWai SC Medium 13.0d1e3 (×1): **to the Inbox** as LingWai SC (heisenbug): LingWai SC is a Simplified Chinese family shipped with macOS; the weight and version are not part of the name.
+- LingWai TC Medium 13.0d1e2 (×1): **to the Inbox** as LingWai TC (heisenbug): LingWai TC is a Traditional Chinese family shipped with macOS; the weight and version are not part of the name.
+- List of display typefaces (×1): not an answer: This is a Wikipedia page title, not a single typeface.
+- List of sans serif typefaces (×1): not an answer: This is a Wikipedia page title, not a single typeface.
+- List of script typefaces (×1): not an answer: This is a Wikipedia page title, not a single typeface.
+- List of typefaces included with Microsoft Windows (×1): not an answer: This is a Wikipedia page title, not a single typeface.
+- List of typefaces included with macOS (×1): not an answer: This is a Wikipedia page title, not a single typeface.
+- Lucida Grande 15.0d1e1 (×1): the model's name 'Lucida Grande' is already in the bank: Lucida Grande is a long-standing macOS interface typeface; the version number is not part of the name.
+- Lucida Grande Bold 15.0d1e1 (×1): the model's name 'Lucida Grande' is already in the bank: Bold is a weight of the Lucida Grande family, so it resolves to that family; the version number is ignored.
+- Lucida Handwriting [ 2 ] (×1): the model's name 'Lucida Handwriting' is already in the bank: Lucida Handwriting is a real script typeface bundled with Microsoft Office and Windows; the bracketed footnote is page text.
+- Lucida Sans Unicode [ 6 ] (×1): the model's name 'Lucida Sans Unicode' is already in the bank: Lucida Sans Unicode is a real typeface shipped with Windows; the bracketed footnote is page text.
+- Luminari 13.0d1e2 (×1): the model's name 'Luminari' is already in the bank: Luminari is a decorative typeface shipped with macOS; the version number is not part of the name.
+- Mac (×1): not an answer: Mac names a computer platform, not a typeface.
+- Maku Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Maku (heisenbug): I do not recognise Maku as a typeface with confidence, so it goes to a reviewer.
+- Maku Regular 20.0d1e2 (×1): the model's name 'Maku' is **in the Inbox only: still rejected in play**: I do not recognise Maku as a typeface with confidence, so it goes to a reviewer.
+- Malayalam MN 20.0d1e2 (×1): **to the Inbox** as Malayalam MN (race): Malayalam MN is a Malayalam-script font shipped with macOS; the version number is not part of the name.
+- Malayalam MN Bold 20.0d1e2 (×1): the model's name 'Malayalam MN' is **in the Inbox only: still rejected in play**: Bold is a weight of the Malayalam MN family, so it resolves to that family; the version number is ignored.
+- Malayalam Sangam MN 20.0d1e2 (×1): **to the Inbox** as Malayalam Sangam MN (race): Malayalam Sangam MN is a Malayalam-script font shipped with macOS; the version number is not part of the name.
+- Malayalam Sangam MN Bold 20.0d1e2 (×1): the model's name 'Malayalam Sangam MN' is **in the Inbox only: still rejected in play**: Bold is a weight of the Malayalam Sangam MN family, so it resolves to that family; the version number is ignored.
+- Mali Bold Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; bold italic is a style of it and the version is ignored.
+- Mali Bold Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; bold is a weight of it and the version is ignored.
+- Mali ExtraLight Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; extralight italic is a style of it and the version is ignored.
+- Mali ExtraLight Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; extralight is a weight of it and the version is ignored.
+- Mali Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; italic is a style of it and the version is ignored.
+- Mali Light Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a Google Fonts Thai-and-Latin family; light italic is a style of it and the version is ignored.
+- Mali Light Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the weight and version are extra text.
+- Mali Medium Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the style and version are extra text.
+- Mali Medium Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the weight and version are extra text.
+- Mali Regular Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the style and version are extra text.
+- Mali SemiBold Italic Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the weight, style and version are extra text.
+- Mali SemiBold Version 1.010 (×1): the model's name 'Mali' is already in the bank: Mali is a real Google Fonts family; the weight and version are extra text.
+- Marion Bold 13.0d1e2 (×1): **to the Inbox** as Marion (heisenbug): Marion is a real serif family shipped with Mac OS X; the weight and build number are extra text.
+- Marion Italic 13.0d1e2 (×1): the model's name 'Marion' is **in the Inbox only: still rejected in play**: Marion is a real serif family shipped with Mac OS X; the style and build number are extra text.
+- Marion Regular 13.0d1e2 (×1): the model's name 'Marion' is **in the Inbox only: still rejected in play**: Marion is a real serif family shipped with Mac OS X; the style and build number are extra text.
+- Marker Felt Thin 13.0d1e11 (×1): the model's name 'Marker Felt' is already in the bank: Marker Felt is a real Apple font family; the weight and build number are extra text.
+- Marker Felt Wide 13.0d1e11 (×1): the model's name 'Marker Felt' is already in the bank: Marker Felt is a real Apple font family; the width variant and build number are extra text.
+- Menlo Bold 17.0d1e1 (×1): the model's name 'Menlo' is already in the bank: Menlo is a real Apple monospace family; the weight and build number are extra text.
+- Menlo Bold Italic 17.0d1e1 (×1): the model's name 'Menlo' is already in the bank: Menlo is a real Apple monospace family; the style and build number are extra text.
+- Menlo Italic 17.0d1e1 (×1): the model's name 'Menlo' is already in the bank: Menlo is a real Apple monospace family; the style and build number are extra text.
+- Menlo Regular 17.0d1e1 (×1): the model's name 'Menlo' is already in the bank: Menlo is a real Apple monospace family; the style and build number are extra text.
+- Microsoft Himalaya [ 6 ] (×1): the model's name 'Microsoft Himalaya' is already in the bank: Microsoft Himalaya is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft JhengHei UI [ 6 ] (×1): **to the Inbox** as Microsoft JhengHei UI (race): Microsoft JhengHei UI is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft JhengHei [ 6 ] (×1): the model's name 'Microsoft JhengHei' is already in the bank: Microsoft JhengHei is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft New Tai Lue [ 6 ] (×1): the model's name 'Microsoft New Tai Lue' is already in the bank: Microsoft New Tai Lue is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft Sans Serif Version 5.00.1x (×1): the model's name 'Microsoft Sans Serif' is already in the bank: Microsoft Sans Serif is a real Windows font; the file version is extra text.
+- Microsoft Sans Serif [ 6 ] (×1): the model's name 'Microsoft Sans Serif' is already in the bank: Microsoft Sans Serif is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft Windows typefaces (×1): not an answer: This names a category of fonts, not a single typeface or family.
+- Microsoft YaHei UI [ 6 ] (×1): **to the Inbox** as Microsoft YaHei UI (race): Microsoft YaHei UI is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft Yi Baiti [ 6 ] (×1): the model's name 'Microsoft Yi Baiti' is already in the bank: Microsoft Yi Baiti is a real Windows font; the bracketed footnote marker is page text.
+- Microsoft's list of Mac OS X installed fonts (×1): not an answer: This is a reference to a document listing fonts, not a typeface itself.
+- MingLiU_HKSCS-ExtB [ 6 ] (×1): **to the Inbox** as MingLiU_HKSCS-ExtB (heisenbug): A named Windows CJK font family variant, included in Microsoft's font set.
+- Mishafi Gold Regular 13.0d2e1 (×1): **to the Inbox** as Mishafi Gold (heisenbug): A named Windows Arabic-script font family; Regular is its default style, so the family is the answer.
+- Mishafi Regular 13.0d2e1 (×1): **to the Inbox** as Mishafi (heisenbug): A named Windows Arabic-script font family; Regular is its default style, so the family is the answer.
+- Modak 20.0d1e2 (×1): the model's name 'Modak' is already in the bank: A named Google Fonts Devanagari display typeface.
+- Mona Lisa Solid ITC TT 13.0d3e2 (×1): **to the Inbox** as Mona Lisa Solid ITC TT (heisenbug): A named decorative Windows typeface from the ITC library.
+- Monaco 17.0d1e5 (×1): the model's name 'Monaco' is already in the bank: A named classic Apple monospace typeface.
+- Monotype Twentieth Century (×1): **to the Inbox** as Monotype Twentieth Century (race): A named typeface family from Monotype, based on the Twentieth Century design.
+- Mshtakan 14.0d1e1 (×1): the model's name 'Mshtakan' is already in the bank: A named Windows Armenian-script font family.
+- Mshtakan Bold 14.0d1e1 (×1): not an answer: Bold is a weight of the Mshtakan family, not a separate typeface.
+- Mshtakan BoldOblique 14.0d1e1 (×1): not an answer: BoldOblique is a combined weight and style of the Mshtakan family, not a separate typeface.
+- Mshtakan Oblique 14.0d1e1 (×1): not an answer: Oblique is a style of the Mshtakan family, not a separate typeface.
+- Mukta Bold 20.0d1e2 (×1): not an answer: Bold is a weight of the Mukta family, not a separate typeface.
+- Mukta ExtraBold 20.0d1e2 (×1): not an answer: ExtraBold is a weight of the Mukta family, not a separate typeface.
+- Mukta ExtraLight 20.0d1e2 (×1): not an answer: ExtraLight is a weight of the Mukta family, not a separate typeface.
+- Mukta Light 20.0d1e2 (×1): not an answer: Light is a weight of the Mukta family, not a separate typeface.
+- Mukta Malar Bold 20.0d1e2 (×1): not an answer: Bold is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Malar ExtraBold 20.0d1e2 (×1): not an answer: ExtraBold is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Malar ExtraLight 20.0d1e2 (×1): not an answer: ExtraLight is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Malar Light 20.0d1e2 (×1): not an answer: Light is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Malar Medium 20.0d1e2 (×1): not an answer: Medium is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Malar Regular 20.0d1e2 (×1): the model's name 'Mukta Malar' is already in the bank: A named Google Fonts family; Regular is its default style, so the family is the answer.
+- Mukta Malar SemiBold 20.0d1e2 (×1): not an answer: SemiBold is a weight of the Mukta Malar family, not a separate typeface.
+- Mukta Medium 20.0d1e2 (×1): not an answer: Medium is a weight of the Mukta family, not a separate typeface.
+- Mukta Regular 20.0d1e2 (×1): the model's name 'Mukta' is already in the bank: A named Google Fonts Devanagari and Latin family; Regular is its default style, so the family is the answer.
+- Mukta SemiBold 20.0d1e2 (×1): not an answer: SemiBold is a weight of the Mukta family, not a separate typeface.
+- Mukta Vaani Bold 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani ExtraBold 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani ExtraLight 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani Light 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani Medium 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani Regular 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- Mukta Vaani SemiBold 20.0d1e2 (×1): not an answer: Mukta Vaani is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee Bold 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee ExtraBold 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee ExtraLight 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee Light 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee Medium 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee Regular 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- MuktaMahee SemiBold 20.2d1e1 (×1): not an answer: MuktaMahee is a real font family, but this names one weight of it, which is excluded.
+- Muna Black 13.0d1e4 (×1): not an answer: Names one weight of the Muna family, which is excluded.
+- Muna Bold 13.0d1e4 (×1): not an answer: Names one weight of the Muna family, which is excluded.
+- Muna Regular 13.0d1e4 (×1): not an answer: Names one weight of the Muna family, which is excluded.
+- Myanmar MN 14.0d1e2 (×1): **to the Inbox** as Myanmar MN (race): Myanmar MN is a macOS system font family for Burmese script.
+- Myanmar MN Bold 14.0d1e2 (×1): not an answer: Names a bold style of Myanmar MN, which is excluded.
+- Myanmar Sangam MN 14.0d1e8 (×1): **to the Inbox** as Myanmar Sangam MN (heisenbug): Myanmar Sangam MN is a macOS system font family for Burmese script.
+- Myanmar Sangam MN Bold 14.0d1e8 (×1): not an answer: Names a bold style of Myanmar Sangam MN, which is excluded.
+- Myriad Arabic 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Myriad Arabic is an Adobe font family for Arabic script.
+- Myriad Arabic Black 20.0d1e2 (×1): not an answer: Names a black weight of Myriad Arabic, which is excluded.
+- Myriad Arabic Black Italic 20.0d1e2 (×1): not an answer: Names a weight and style of Myriad Arabic, which is excluded.
+- Myriad Arabic Bold 20.0d1e2 (×1): not an answer: Names a bold weight of Myriad Arabic, which is excluded.
+- Myriad Arabic Bold Italic 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- Myriad Arabic Italic 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- Myriad Arabic Light 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- Myriad Arabic Light Italic 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- Myriad Arabic Semibold 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- Myriad Arabic Semibold Italic 20.0d1e2 (×1): the model's name 'Myriad Arabic' is already in the bank: Real Adobe Arabic-script family; the style and version suffix is ignored.
+- NISC GB18030 (×1): **to the Inbox** (judge unsure) as NISC GB18030 (heisenbug): Possibly a Chinese bitmap font name from Linux font packages, but the exact name is unverified.
+- Nadeem Regular 18.0d1e1 (×1): the model's name 'Nadeem' is already in the bank: Arabic typeface shipped with Windows; the style and version suffix is ignored.
+- Nanum Brush Script 13.0d1e3 (×1): the model's name 'Nanum Brush Script' is already in the bank: Real Korean Google Font family by Naver; the version suffix is ignored.
+- Nanum Pen Script 13.0d1e3 (×1): the model's name 'Nanum Pen Script' is already in the bank: Real Korean Google Font family by Naver; the version suffix is ignored.
+- NanumGothic 13.0d1e3 (×1): the model's name 'NanumGothic' is already in the bank: Widely used Korean sans-serif family by Naver; the version suffix is ignored.
+- NanumGothic Bold 13.0d1e3 (×1): the model's name 'NanumGothic' is already in the bank: Widely used Korean sans-serif family; the weight suffix is ignored.
+- NanumGothic ExtraBold 13.0d1e3 (×1): the model's name 'NanumGothic' is already in the bank: Widely used Korean sans-serif family; the weight suffix is ignored.
+- NanumMyeongjo 13.0d1e3 (×1): the model's name 'NanumMyeongjo' is already in the bank: Real Korean serif family by Naver; the version suffix is ignored.
+- NanumMyeongjo Bold 13.0d1e3 (×1): the model's name 'NanumMyeongjo' is already in the bank: Real Korean serif family by Naver; the weight suffix is ignored.
+- NanumMyeongjo ExtraBold 13.0d1e3 (×1): the model's name 'NanumMyeongjo' is already in the bank: Real Korean serif family by Naver; the weight suffix is ignored.
+- Neue Haas Grotesk Text Pro (×1): **to the Inbox** as Neue Haas Grotesk Text Pro (race): Real commercial Monotype/Linotype sans-serif family.
+- New Peninim MT 13.0d1e4 (×1): **to the Inbox** as New Peninim MT (heisenbug): Real Monotype typeface bundled with Microsoft Office; the version suffix is ignored.
+- New Peninim MT Bold 13.0d1e4 (×1): the model's name 'New Peninim MT' is **in the Inbox only: still rejected in play**: Real Monotype typeface bundled with Microsoft Office; the weight suffix is ignored.
+- New Peninim MT Bold Inclined 13.0d1e4 (×1): the model's name 'New Peninim MT' is **in the Inbox only: still rejected in play**: Real Monotype typeface bundled with Microsoft Office; the style suffix is ignored.
+- New Peninim MT Inclined 13.0d1e4 (×1): the model's name 'New Peninim MT' is **in the Inbox only: still rejected in play**: Real Monotype typeface bundled with Microsoft Office; the style suffix is ignored.
+- Niramit Bold Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Real Thai and Latin Google Font family; the style and version suffix is ignored.
+- Niramit Bold Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Real Thai and Latin Google Font family; the weight and version suffix is ignored.
+- Niramit ExtraLight Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Real Thai and Latin Google Font family; the style and version suffix is ignored.
+- Niramit ExtraLight Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Real Thai and Latin Google Font family; the weight and version suffix is ignored.
+- Niramit Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Thai/Latin Google Fonts family; this names one of its italic styles.
+- Niramit Light Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names one of its light italic styles.
+- Niramit Light Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its light style.
+- Niramit Medium Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its medium italic style.
+- Niramit Medium Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its medium style.
+- Niramit Regular Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its regular style.
+- Niramit SemiBold Italic Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its semibold italic style.
+- Niramit SemiBold Version 1.001 (×1): the model's name 'Niramit' is already in the bank: Niramit is a real Google Fonts family; this names its semibold style.
+- Nisan Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Nisan Regular 13.0d1e4 (heisenbug): I do not recognise a typeface called Nisan with confidence, so it goes to review.
+- Nom Na Tong 21.0d1e1 (×1): **to the Inbox** as Nom Na Tong (heisenbug): Nom Na Tong is a real Thai display font family in Google Fonts.
+- Noteworthy Bold 17.0d1e1 (×1): the model's name 'Noteworthy' is already in the bank: Noteworthy is a real handwriting-style font shipped with Apple systems; this names its bold style.
+- Noteworthy Light 17.0d1e1 (×1): the model's name 'Noteworthy' is already in the bank: Noteworthy is a real handwriting-style font shipped with Apple systems; this names its light style.
+- Noto Nastaliq Urdu 20.0d1e3 (×1): the model's name 'Noto Nastaliq Urdu' is already in the bank: Noto Nastaliq Urdu is a real Google Noto font family for Nastaliq script.
+- Noto Nastaliq Urdu Bold 20.0d1e3 (×1): the model's name 'Noto Nastaliq Urdu' is already in the bank: Noto Nastaliq Urdu is a real Google Noto font family; this names its bold style.
+- Noto Sans Adlam Regular Version 3.000 (×1): the model's name 'Noto Sans Adlam' is already in the bank: Noto Sans Adlam is a real Google Noto font family for the Adlam script.
+- Noto Sans Armenian Black 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its black style.
+- Noto Sans Armenian Bold 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its bold style.
+- Noto Sans Armenian ExtraBold 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its extrabold style.
+- Noto Sans Armenian ExtraLight 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its extralight style.
+- Noto Sans Armenian Light 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its light style.
+- Noto Sans Armenian Medium 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its medium style.
+- Noto Sans Armenian Regular 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its regular style.
+- Noto Sans Armenian SemiBold 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its semibold style.
+- Noto Sans Armenian Thin 15.0d1e2 (×1): the model's name 'Noto Sans Armenian' is already in the bank: Noto Sans Armenian is a real Google Noto font family; this names its thin style.
+- Noto Sans Avestan Regular Version 2.000 (×1): the model's name 'Noto Sans Avestan' is already in the bank: Noto Sans Avestan is a real Google Noto font family for the Avestan script.
+- Noto Sans Bamum Regular Version 2.000 (×1): the model's name 'Noto Sans Bamum' is already in the bank: Google's Noto Sans family includes a Bamum-script font family; the style and version suffix are not part of the name.
+- Noto Sans Bassa Vah Regular Version 2.000 (×1): the model's name 'Noto Sans Bassa Vah' is already in the bank: Noto Sans family member covering the Bassa Vah script; the style and version suffix are not part of the name.
+- Noto Sans Batak Regular Version 2.002 (×1): the model's name 'Noto Sans Batak' is already in the bank: Noto Sans family member covering the Batak script; the style and version suffix are not part of the name.
+- Noto Sans Bhaiksuki Regular Version 2.000 (×1): the model's name 'Noto Sans Bhaiksuki' is already in the bank: Noto Sans family member covering the Bhaiksuki script; the style and version suffix are not part of the name.
+- Noto Sans Brahmi Regular Version 2.000 (×1): the model's name 'Noto Sans Brahmi' is already in the bank: Noto Sans family member covering the ancient Brahmi script; the style and version suffix are not part of the name.
+- Noto Sans Buginese Regular Version 2.000 (×1): the model's name 'Noto Sans Buginese' is already in the bank: Noto Sans family member covering the Buginese script; the style and version suffix are not part of the name.
+- Noto Sans Buhid Regular Version 2.000 (×1): the model's name 'Noto Sans Buhid' is already in the bank: Noto Sans family member covering the Buhid script; the style and version suffix are not part of the name.
+- Noto Sans Canadian Aboriginal Regular Version 2.001 (×1): the model's name 'Noto Sans Canadian Aboriginal' is already in the bank: Noto Sans family member covering Canadian Aboriginal Syllabics; the style and version suffix are not part of the name.
+- Noto Sans Carian Regular Version 2.000 (×1): the model's name 'Noto Sans Carian' is already in the bank: Noto Sans family member covering the ancient Carian script; the style and version suffix are not part of the name.
+- Noto Sans Caucasian Albanian Regular Version 2.001 (×1): the model's name 'Noto Sans Caucasian Albanian' is already in the bank: Noto Sans family member covering the Caucasian Albanian script; the style and version suffix are not part of the name.
+- Noto Sans Chakma Regular Version 2.001 (×1): the model's name 'Noto Sans Chakma' is already in the bank: Noto Sans family member covering the Chakma script; the style and version suffix are not part of the name.
+- Noto Sans Cham Regular Version 2.000 (×1): the model's name 'Noto Sans Cham' is already in the bank: Noto Sans family member covering the Cham script; the style and version suffix are not part of the name.
+- Noto Sans Coptic Regular Version 2.000 (×1): the model's name 'Noto Sans Coptic' is already in the bank: Noto Sans family member covering the Coptic script; the style and version suffix are not part of the name.
+- Noto Sans Cuneiform Regular Version 2.000 (×1): the model's name 'Noto Sans Cuneiform' is already in the bank: Noto Sans family member covering the Cuneiform script; the style and version suffix are not part of the name.
+- Noto Sans Cypriot Regular Version 2.000 (×1): the model's name 'Noto Sans Cypriot' is already in the bank: Noto Sans family member covering the Cypriot syllabary; the style and version suffix are not part of the name.
+- Noto Sans Duployan Regular Version 2.000 (×1): the model's name 'Noto Sans Duployan' is already in the bank: Noto Sans family member covering Duployan shorthand; the style and version suffix are not part of the name.
+- Noto Sans Egyptian Hieroglyphs Regular Version 2.000 (×1): the model's name 'Noto Sans Egyptian Hieroglyphs' is already in the bank: Noto Sans family member covering Egyptian Hieroglyphs; the style and version suffix are not part of the name.
+- Noto Sans Elbasan Regular Version 2.000 (×1): the model's name 'Noto Sans Elbasan' is already in the bank: Noto Sans family member covering the Elbasan script; the style and version suffix are not part of the name.
+- Noto Sans Glagolitic Regular Version 2.000 (×1): the model's name 'Noto Sans Glagolitic' is already in the bank: Noto Sans family member covering the Glagolitic script; the style and version suffix are not part of the name.
+- Noto Sans Gothic Regular Version 2.000 (×1): the model's name 'Noto Sans Gothic' is already in the bank: Noto Sans family member covering the Gothic script; the style and version suffix are not part of the name.
+- Noto Sans Gunjala Gondi Regular Version 1.002 (×1): the model's name 'Noto Sans Gunjala Gondi' is already in the bank: Noto Sans family member covering the Gunjala Gondi script; the style and version suffix are not part of the name.
+- Noto Sans Hanifi Rohingya Regular Version 2.002 (×1): the model's name 'Noto Sans Hanifi Rohingya' is already in the bank: Noto Sans family member covering the Hanifi Rohingya script; the style and version suffix are not part of the name.
+- Noto Sans Hanunoo Regular Version 2.000 (×1): the model's name 'Noto Sans Hanunoo' is already in the bank: Noto Sans family member covering the Hanunoo script; the style and version suffix are not part of the name.
+- Noto Sans Hatran Regular Version 2.000 (×1): the model's name 'Noto Sans Hatran' is already in the bank: Noto Sans family member covering the ancient Hatran script; the style and version suffix are not part of the name.
+- Noto Sans Imperial Aramaic Regular Version 2.000 (×1): the model's name 'Noto Sans Imperial Aramaic' is already in the bank: Noto Sans family member covering the Imperial Aramaic script; the style and version suffix are not part of the name.
+- Noto Sans Inscriptional Pahlavi Regular Version 2.000 (×1): the model's name 'Noto Sans Inscriptional Pahlavi' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Inscriptional Parthian Regular Version 2.000 (×1): the model's name 'Noto Sans Inscriptional Parthian' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Javanese Regular Version 2.000 (×1): the model's name 'Noto Sans Javanese' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Kaithi Regular Version 2.000 (×1): the model's name 'Noto Sans Kaithi' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Kannada Black 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Black is a weight suffix on that family.
+- Noto Sans Kannada Bold 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Bold is a weight suffix on that family.
+- Noto Sans Kannada ExtraBold 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; ExtraBold is a weight suffix on that family.
+- Noto Sans Kannada ExtraLight 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; ExtraLight is a weight suffix on that family.
+- Noto Sans Kannada Light 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Light is a weight suffix on that family.
+- Noto Sans Kannada Medium 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Medium is a weight suffix on that family.
+- Noto Sans Kannada Regular 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Regular is a style suffix on that family.
+- Noto Sans Kannada SemiBold 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; SemiBold is a weight suffix on that family.
+- Noto Sans Kannada Thin 20.0d1e2 (×1): the model's name 'Noto Sans Kannada' is already in the bank: A real Google Noto script family; Thin is a weight suffix on that family.
+- Noto Sans Kayah Li Regular Version 2.000 (×1): the model's name 'Noto Sans Kayah Li' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Kharoshthi Regular Version 2.000 (×1): the model's name 'Noto Sans Kharoshthi' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Khojki Regular Version 2.001 (×1): the model's name 'Noto Sans Khojki' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Khudawadi Regular Version 2.000 (×1): the model's name 'Noto Sans Khudawadi' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Lepcha Regular Version 2.000 (×1): the model's name 'Noto Sans Lepcha' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Limbu Regular Version 2.000 (×1): the model's name 'Noto Sans Limbu' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Linear A Regular Version 2.000 (×1): the model's name 'Noto Sans Linear A' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Linear B Regular Version 2.000 (×1): the model's name 'Noto Sans Linear B' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Lisu Regular Version 2.000 (×1): the model's name 'Noto Sans Lisu' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Lycian Regular Version 2.000 (×1): the model's name 'Noto Sans Lycian' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Lydian Regular Version 2.000 (×1): the model's name 'Noto Sans Lydian' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Mahajani Regular Version 2.000 (×1): the model's name 'Noto Sans Mahajani' is already in the bank: A real Google Noto script family; the style and version suffix do not change the family.
+- Noto Sans Mandaic Regular Version 2.000 (×1): the model's name 'Noto Sans Mandaic' is already in the bank: A real Noto family for the Mandaic script; the weight and version are extra detail.
+- Noto Sans Manichaean Regular Version 2.000 (×1): the model's name 'Noto Sans Manichaean' is already in the bank: A real Noto family for the Manichaean script; the weight and version are extra detail.
+- Noto Sans Marchen Regular Version 2.000 (×1): the model's name 'Noto Sans Marchen' is already in the bank: A real Noto family for the Marchen script; the weight and version are extra detail.
+- Noto Sans Masaram Gondi Regular Version 1.003 (×1): the model's name 'Noto Sans Masaram Gondi' is already in the bank: A real Noto family for the Masaram Gondi script; the weight and version are extra detail.
+- Noto Sans Meetei Mayek Regular Version 2.000 (×1): the model's name 'Noto Sans Meetei Mayek' is already in the bank: A real Noto family for the Meetei Mayek script; the weight and version are extra detail.
+- Noto Sans Mende Kikakui Regular Version 2.000 (×1): the model's name 'Noto Sans Mende Kikakui' is already in the bank: A real Noto family for the Mende Kikakui script; the weight and version are extra detail.
+- Noto Sans Meroitic Regular Version 2.000 (×1): the model's name 'Noto Sans Meroitic' is already in the bank: A real Noto family for the Meroitic script; the weight and version are extra detail.
+- Noto Sans Miao Regular Version 2.001 (×1): the model's name 'Noto Sans Miao' is already in the bank: A real Noto family for the Miao script; the weight and version are extra detail.
+- Noto Sans Modi Regular Version 2.000 (×1): the model's name 'Noto Sans Modi' is already in the bank: A real Noto family for the Modi script; the weight and version are extra detail.
+- Noto Sans Mongolian Regular Version 3.002 (×1): the model's name 'Noto Sans Mongolian' is already in the bank: A real Noto family for the Mongolian script; the weight and version are extra detail.
+- Noto Sans Mro Regular Version 2.000 (×1): the model's name 'Noto Sans Mro' is already in the bank: A real Noto family for the Mro script; the weight and version are extra detail.
+- Noto Sans Multani Regular Version 2.000 (×1): the model's name 'Noto Sans Multani' is already in the bank: A real Noto family for the Multani script; the weight and version are extra detail.
+- Noto Sans Myanmar Black 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Black weight is extra detail.
+- Noto Sans Myanmar Bold 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Bold weight is extra detail.
+- Noto Sans Myanmar ExtraBold 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the ExtraBold weight is extra detail.
+- Noto Sans Myanmar ExtraLight 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the ExtraLight weight is extra detail.
+- Noto Sans Myanmar Light 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Light weight is extra detail.
+- Noto Sans Myanmar Medium 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Medium weight is extra detail.
+- Noto Sans Myanmar Regular 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Regular weight is extra detail.
+- Noto Sans Myanmar SemiBold 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the SemiBold weight is extra detail.
+- Noto Sans Myanmar Thin 17.0d1e2 (×1): the model's name 'Noto Sans Myanmar' is already in the bank: A real Noto family for the Myanmar script; the Thin weight is extra detail.
+- Noto Sans NKo Regular Version 2.004 (×1): the model's name 'Noto Sans NKo' is already in the bank: A real Noto family for the N'Ko script; the weight and version are extra detail.
+- Noto Sans Nabataean Regular Version 2.000 (×1): the model's name 'Noto Sans Nabataean' is already in the bank: A real Noto family for the Nabataean script; the weight and version are extra detail.
+- Noto Sans Nag Mundari Regular Bold Version 1.001 (×1): the model's name 'Noto Sans Nag Mundari' is already in the bank: A real Noto family for the Nag Mundari script; the weight and version are extra detail.
+- Noto Sans Nag Mundari Regular Medium Version 1.001 (×1): the model's name 'Noto Sans Nag Mundari' is already in the bank: A real Noto family for the Nag Mundari script; the weight and version are extra detail.
+- Noto Sans Nag Mundari Regular Regular Version 1.001 (×1): the model's name 'Noto Sans Nag Mundari' is already in the bank: Noto family for the Nag Mundari script; the style and version text is not part of the family name.
+- Noto Sans Nag Mundari Regular SemiBold Version 1.001 (×1): the model's name 'Noto Sans Nag Mundari' is already in the bank: Same Noto Nag Mundari family; SemiBold is a weight of it, so the family is the answer.
+- Noto Sans New Tai Lue Regular Version 2.000 (×1): the model's name 'Noto Sans New Tai Lue' is already in the bank: Noto family for the New Tai Lue script; version text stripped.
+- Noto Sans Newa Regular Version 2.002 (×1): the model's name 'Noto Sans Newa' is already in the bank: Noto family for the Newa script; version text stripped.
+- Noto Sans Ol Chiki Regular Version 2.000 (×1): the model's name 'Noto Sans Ol Chiki' is already in the bank: Noto family for the Ol Chiki script; version text stripped.
+- Noto Sans Old Hungarian Regular Version 2.001 (×1): the model's name 'Noto Sans Old Hungarian' is already in the bank: Noto family for the Old Hungarian script; version text stripped.
+- Noto Sans Old Italic Regular Version 2.002 (×1): the model's name 'Noto Sans Old Italic' is already in the bank: Noto family for the Old Italic script; version text stripped.
+- Noto Sans Old North Arabian Regular Version 2.000 (×1): the model's name 'Noto Sans Old North Arabian' is already in the bank: Noto family for the Old North Arabian script; version text stripped.
+- Noto Sans Old Permic Regular Version 2.000 (×1): the model's name 'Noto Sans Old Permic' is already in the bank: Noto family for the Old Permic script; version text stripped.
+- Noto Sans Old Persian Regular Version 2.000 (×1): the model's name 'Noto Sans Old Persian' is already in the bank: Noto family for the Old Persian script; version text stripped.
+- Noto Sans Old South Arabian Regular Version 2.000 (×1): the model's name 'Noto Sans Old South Arabian' is already in the bank: Noto family for the Old South Arabian script; version text stripped.
+- Noto Sans Old Turkic Regular Version 2.000 (×1): the model's name 'Noto Sans Old Turkic' is already in the bank: Noto family for the Old Turkic script; version text stripped.
+- Noto Sans Oriya 20.0d1e2 (×1): the model's name 'Noto Sans Oriya' is already in the bank: Noto family for the Oriya script; the build string is not part of the family name.
+- Noto Sans Oriya Bold 20.0d1e2 (×1): the model's name 'Noto Sans Oriya' is already in the bank: Same Noto Oriya family; Bold is a weight of it, so the family is the answer.
+- Noto Sans Osage Regular Version 2.000 (×1): the model's name 'Noto Sans Osage' is already in the bank: Noto family for the Osage script; version text stripped.
+- Noto Sans Osmanya Regular Version 2.000 (×1): the model's name 'Noto Sans Osmanya' is already in the bank: Noto family for the Osmanya script; version text stripped.
+- Noto Sans Pahawh Hmong Regular Version 2.000 (×1): the model's name 'Noto Sans Pahawh Hmong' is already in the bank: Noto family for the Pahawh Hmong script; version text stripped.
+- Noto Sans Palmyrene Regular Version 2.000 (×1): the model's name 'Noto Sans Palmyrene' is already in the bank: Noto family for the Palmyrene script; version text stripped.
+- Noto Sans Pau Cin Hau Regular Version 2.000 (×1): the model's name 'Noto Sans Pau Cin Hau' is already in the bank: Noto family for the Pau Cin Hau script; version text stripped.
+- Noto Sans PhagsPa Regular Version 2.000 (×1): the model's name 'Noto Sans PhagsPa' is already in the bank: Noto family for the PhagsPa script; version text stripped.
+- Noto Sans Phoenician Regular Version 2.000 (×1): the model's name 'Noto Sans Phoenician' is already in the bank: Noto family for the Phoenician script; version text stripped.
+- Noto Sans Psalter Pahlavi Regular Version 2.000 (×1): the model's name 'Noto Sans Psalter Pahlavi' is already in the bank: Noto family for the Psalter Pahlavi script; version text stripped.
+- Noto Sans Rejang Regular Version 2.000 (×1): the model's name 'Noto Sans Rejang' is already in the bank: Noto family for the Rejang script; version text stripped.
+- Noto Sans Samaritan Regular Version 2.000 (×1): the model's name 'Noto Sans Samaritan' is already in the bank: Noto family for the Samaritan script; version text stripped.
+- Noto Sans Saurashtra Regular Version 2.000 (×1): the model's name 'Noto Sans Saurashtra' is already in the bank: Noto family for the Saurashtra script; version text stripped.
+- Noto Sans Sharada Regular Version 2.001 (×1): the model's name 'Noto Sans Sharada' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Siddham Regular Version 2.001 (×1): the model's name 'Noto Sans Siddham' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Sora Sompeng Regular Version 2.000 (×1): the model's name 'Noto Sans Sora Sompeng' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Sundanese Regular Version 2.000 (×1): the model's name 'Noto Sans Sundanese' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Syloti Nagri Regular Version 2.001 (×1): the model's name 'Noto Sans Syloti Nagri' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Syriac Regular Black Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Black" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular Bold Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Bold" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular ExtraBold Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "ExtraBold" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular ExtraLight Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "ExtraLight" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular Light Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Light" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular Medium Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Medium" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular Regular Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Regular" is a style, so the family is the accepted answer.
+- Noto Sans Syriac Regular SemiBold Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "SemiBold" is a weight, so the family is the accepted answer.
+- Noto Sans Syriac Regular Thin Version 3.000 (×1): the model's name 'Noto Sans Syriac' is already in the bank: Real Google Noto script font family; "Thin" is a weight, so the family is the accepted answer.
+- Noto Sans Tagalog Regular Version 2.002 (×1): the model's name 'Noto Sans Tagalog' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Tagbanwa Regular Version 2.000 (×1): the model's name 'Noto Sans Tagbanwa' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Tai Le Regular Version 2.000 (×1): the model's name 'Noto Sans Tai Le' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Tai Tham Version 1.04 uh (×1): the model's name 'Noto Sans Tai Tham' is already in the bank: Real Google Noto script font family; the version and filler text is not part of the family name.
+- Noto Sans Tai Viet Regular Version 2.000 (×1): the model's name 'Noto Sans Tai Viet' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Takri Regular Version 2.001 (×1): the model's name 'Noto Sans Takri' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Thaana Regular Version 2.000 (×1): the model's name 'Noto Sans Thaana' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Tifinagh Regular Version 2.006 (×1): the model's name 'Noto Sans Tifinagh' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Tirhuta Regular Version 2.001 (×1): the model's name 'Noto Sans Tirhuta' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Ugaritic Regular Version 2.000 (×1): the model's name 'Noto Sans Ugaritic' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Vai Regular Version 2.000 (×1): the model's name 'Noto Sans Vai' is already in the bank: Real Google Noto script font family; the version and style text is not part of the family name.
+- Noto Sans Wancho Regular Version 2.000 (×1): the model's name 'Noto Sans Wancho' is already in the bank: Real Noto family for the Wancho script; weight and version suffix dropped.
+- Noto Sans Warang Citi Regular Version 3.000 (×1): the model's name 'Noto Sans Warang Citi' is already in the bank: Real Noto family for the Warang Citi script; weight and version suffix dropped.
+- Noto Sans Yi Regular Version 2.000 (×1): the model's name 'Noto Sans Yi' is already in the bank: Real Noto family for the Yi script; weight and version suffix dropped.
+- Noto Sans Zawgyi Black 17.0d1e2 (×1): **to the Inbox** (judge unsure) as Noto Sans Zawgyi (race): Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi Bold 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi ExtraBold 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi ExtraLight 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi Light 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi Medium 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi Regular 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi SemiBold 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Sans Zawgyi Thin 17.0d1e2 (×1): the model's name 'Noto Sans Zawgyi' is **in the Inbox only: still rejected in play**: Cannot confirm Noto Sans Zawgyi as a family; the weight and version are styles, not a typeface.
+- Noto Serif Ahom Regular Version 2.003 (×1): the model's name 'Noto Serif Ahom' is already in the bank: Real Noto family for the Ahom script; weight and version suffix dropped.
+- Noto Serif Balinese Regular Version 2.000 (×1): the model's name 'Noto Serif Balinese' is already in the bank: Real Noto family for the Balinese script; weight and version suffix dropped.
+- Noto Serif Hmong Nyiakeng Regular Version 1.000 (×1): **to the Inbox** as Noto Serif Hmong Nyiakeng (heisenbug): Real Noto family for the Hmong Nyiakeng script; weight and version suffix dropped.
+- Noto Serif Kannada Black 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada Bold 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada ExtraBold 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada ExtraLight 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada Light 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada Medium 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada Regular 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada SemiBold 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Kannada Thin 20.0d1e2 (×1): the model's name 'Noto Serif Kannada' is already in the bank: Real Noto family for Kannada script; weight and version suffix dropped.
+- Noto Serif Myanmar Black 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Real Noto family for Myanmar script; weight and version suffix dropped.
+- Noto Serif Myanmar Bold 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the Bold weight and version string are only variant details.
+- Noto Serif Myanmar ExtraBold 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the ExtraBold weight and version string are only variant details.
+- Noto Serif Myanmar ExtraLight 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the ExtraLight weight and version string are only variant details.
+- Noto Serif Myanmar Light 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the Light weight and version string are only variant details.
+- Noto Serif Myanmar Medium 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the Medium weight and version string are only variant details.
+- Noto Serif Myanmar Regular 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the Regular style and version string are only variant details.
+- Noto Serif Myanmar SemiBold 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the SemiBold weight and version string are only variant details.
+- Noto Serif Myanmar Thin 14.0d1e5 (×1): the model's name 'Noto Serif Myanmar' is already in the bank: Noto Serif Myanmar is a real Google Noto family, and the Thin weight and version string are only variant details.
+- Noto Serif Yezidi Regular Version 1.000 (×1): the model's name 'Noto Serif Yezidi' is already in the bank: Noto Serif Yezidi is a real Google Noto family, and the Regular style and version string are only variant details.
+- November Bangla Traditional Regular Black 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Black 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Bold 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Bold 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Compressed Bold 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Compressed Bold 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Compressed Thin 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Compressed Thin 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Condensed Black 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Condensed Black 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Condensed Bold 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Condensed Bold 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Condensed Heavy 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Condensed Heavy 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Condensed Light 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Condensed Light 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Condensed Thin 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Condensed Thin 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Extralight 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Extralight 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Hairline 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Hairline 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Heavy 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Heavy 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Light 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Light 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Medium 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Medium 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Regular 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Regular 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- November Bangla Traditional Regular Thin 20.0d1e7 (×1): **to the Inbox** (judge unsure) as November Bangla Traditional Regular Thin 20.0d1e7 (heisenbug): I do not recognise this font family, so I cannot confirm it exists.
+- October Compressed Devanagari Black 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Black 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Bold 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Bold 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari ExtraLight 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari ExtraLight 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Hairline 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Hairline 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Heavy 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Heavy 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Light 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Light 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Medium 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Medium 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Devanagari Regular 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Regular 15.0d1e4 (heisenbug): Family name not recognised; style and version suffix are not typeface names.
+- October Compressed Devanagari Thin 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Compressed Devanagari Thin 15.0d1e4 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Black 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Bold 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati ExtraLight 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Hairline 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Heavy 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Light 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Medium 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gujarati Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Regular 18.0d1e2 (heisenbug): Family name not recognised; style and version suffix are not typeface names.
+- October Compressed Gujarati Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gujarati Thin 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Black 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Bold 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi ExtraLight 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Hairline 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Heavy 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Light 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Gurmukhi Medium 18.0d1e2 (heisenbug): Family name not recognised; weight and version suffix are not typeface names.
+- October Compressed Gurmukhi Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed (heisenbug): I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Gurmukhi Thin 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Black 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Bold 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada ExtraLight 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Hairline 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Heavy 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Light 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Medium 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Regular 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Kannada Thin 18.0d1e2 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Meetei Mayek Black 18.0d1e3 (×1): the model's name 'October Compressed' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script, weight and version suffix suggest a specific build, so a reviewer should check the source.
+- October Compressed Meetei Mayek Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Bold 18.0d1e3 (heisenbug): Unrecognised family; the Bold weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek ExtraLight 18.0d1e3 (heisenbug): Unrecognised family; the ExtraLight weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Hairline 18.0d1e3 (heisenbug): Unrecognised family; the Hairline weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Heavy 18.0d1e3 (heisenbug): Unrecognised family; the Heavy weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Light 18.0d1e3 (heisenbug): Unrecognised family; the Light weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Medium 18.0d1e3 (heisenbug): Unrecognised family; the Medium weight and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Regular 18.0d1e3 (heisenbug): Unrecognised family; the Regular style and version suffix are not accepted, so it goes to review.
+- October Compressed Meetei Mayek Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Meetei Mayek Thin 18.0d1e3 (heisenbug): Unrecognised family; the Thin weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Black 18.0d1e3 (heisenbug): Unrecognised family; the Black weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Bold 18.0d1e3 (heisenbug): Unrecognised family; the Bold weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia ExtraLight 18.0d1e3 (heisenbug): Unrecognised family; the ExtraLight weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Hairline 18.0d1e3 (heisenbug): Unrecognised family; the Hairline weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Heavy 18.0d1e3 (heisenbug): Unrecognised family; the Heavy weight and version suffix are not accepted, so it goes to review.
+- October Compressed Odia Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Light 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Odia Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Medium 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Odia Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Regular 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Odia Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Odia Thin 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Black 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Bold 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki ExtraLight 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Hairline 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Heavy 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Light 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Medium 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Regular 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Ol Chiki Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Compressed Ol Chiki Thin 18.0d1e3 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Black 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Black 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Bold 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Bold 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil ExtraLight 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil ExtraLight 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Hairline 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Hairline 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Heavy 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Heavy 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Light 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Light 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Medium 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Medium 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Regular 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Regular 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Tamil Thin 15.0d1e6 (×1): **to the Inbox** (judge unsure) as October Compressed Tamil Thin 15.0d1e6 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Telugu Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Telugu Black 18.0d1e2 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Telugu Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Telugu Bold 18.0d1e2 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Telugu ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Compressed Telugu ExtraLight 18.0d1e2 (heisenbug): Unrecognised family; the weight and version suffix suggest a style or build string, not a family name.
+- October Compressed Telugu Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October (heisenbug): I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Compressed Telugu Heavy 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Compressed Telugu Light 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Compressed Telugu Medium 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Compressed Telugu Regular 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Compressed Telugu Thin 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Black 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Bold 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari ExtraLight 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Hairline 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Heavy 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Light 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Medium 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Regular 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Devanagari Thin 15.0d1e5 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Black 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Bold 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati ExtraLight 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Hairline 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Heavy 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Light 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Medium 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Regular 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gujarati Thin 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gurmukhi Black 18.0d1e2 (×1): the model's name 'October' is **in the Inbox only: still rejected in play**: I don't recognise this family, and the script and weight suffixes may not be valid for a typeface name.
+- October Condensed Gurmukhi Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Bold (heisenbug): Unrecognised family; the trailing version string and script-plus-weight form look like a build label, and weights are excluded anyway.
+- October Condensed Gurmukhi ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi ExtraLight (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Gurmukhi Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Hairline (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Gurmukhi Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Heavy (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Gurmukhi Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Light (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Gurmukhi Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Medium (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Gurmukhi Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Regular (heisenbug): Unrecognised family; the style name and version string suggest a build label, and styles are excluded.
+- October Condensed Gurmukhi Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Gurmukhi Thin (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Black (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Bold (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada ExtraLight (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Hairline (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Heavy (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Light (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Medium (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Kannada Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Regular (heisenbug): Unrecognised family; the style name and version string suggest a build label, and styles are excluded.
+- October Condensed Kannada Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Kannada Thin (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Black (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Bold (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek ExtraLight (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Hairline (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Heavy (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Light (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Medium (heisenbug): Unrecognised family; the weight name and version string suggest a build label, and weights are excluded.
+- October Condensed Meetei Mayek Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Regular (heisenbug): Unrecognised family; the style name and version string suggest a build label, and styles are excluded.
+- October Condensed Meetei Mayek Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Meetei Mayek Thin 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Black 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Bold 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia ExtraLight 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Hairline 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Heavy 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Light 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Medium 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Regular 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Odia Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Odia Thin 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Black 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Bold 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki ExtraLight 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Hairline 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Heavy 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Light 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Medium 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Regular 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Ol Chiki Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Condensed Ol Chiki Thin 18.0d1e3 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Black 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Black 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Bold 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Bold 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil ExtraLight 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil ExtraLight 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Hairline 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Hairline 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Heavy 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Heavy 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Light 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Light 15.0d1e4 (heisenbug): Unrecognised family name; the script and weight suffixes and version string are not font names, so a reviewer should check.
+- October Condensed Tamil Medium 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Medium 15.0d1e4 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Tamil Regular 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Regular 15.0d1e4 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Tamil Thin 15.0d1e4 (×1): **to the Inbox** (judge unsure) as October Condensed Tamil Thin 15.0d1e4 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Black 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Bold 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu ExtraLight 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Hairline 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Heavy 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Light 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Medium 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Regular 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Condensed Telugu Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Condensed Telugu Thin 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Black 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Black 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Bold 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Bold 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari ExtraLight 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari ExtraLight 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Hairline 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Hairline 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Heavy 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Heavy 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Light 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Light 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Medium 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Medium 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Regular 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Regular 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Devanagari Thin 15.0d1e5 (×1): **to the Inbox** (judge unsure) as October Devanagari Thin 15.0d1e5 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Gujarati Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Black 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Gujarati Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Bold 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Gujarati ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati ExtraLight 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Gujarati Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Hairline 18.0d1e2 (heisenbug): I don't recognise this family, and the version string suggests a font file's metadata rather than a documented typeface name.
+- October Gujarati Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Heavy 18.0d1e2 (heisenbug): I don't recognise an 'October Gujarati' family, and the weight and version suffix would not count even if it exists.
+- October Gujarati Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Light 18.0d1e2 (heisenbug): I don't recognise an 'October Gujarati' family, and the weight and version suffix would not count even if it exists.
+- October Gujarati Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Medium 18.0d1e2 (heisenbug): I don't recognise an 'October Gujarati' family, and the weight and version suffix would not count even if it exists.
+- October Gujarati Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Regular 18.0d1e2 (heisenbug): I don't recognise an 'October Gujarati' family, and the style and version suffix would not count even if it exists.
+- October Gujarati Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gujarati Thin 18.0d1e2 (heisenbug): I don't recognise an 'October Gujarati' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Black 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Bold 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the style and version suffix would not count even if it exists.
+- October Gurmukhi ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi ExtraLight 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Hairline 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Heavy 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Light 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Medium 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Gurmukhi Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Regular 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the style and version suffix would not count even if it exists.
+- October Gurmukhi Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Gurmukhi Thin 18.0d1e2 (heisenbug): I don't recognise an 'October Gurmukhi' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Black 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Black 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Bold 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Bold 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the style and version suffix would not count even if it exists.
+- October Kannada ExtraLight 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada ExtraLight 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Hairline 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Hairline 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Heavy 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Heavy 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Light 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Light 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Medium 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Medium 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Kannada Regular 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Regular 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the style and version suffix would not count even if it exists.
+- October Kannada Thin 18.0d1e2 (×1): **to the Inbox** (judge unsure) as October Kannada Thin 18.0d1e2 (heisenbug): I don't recognise an 'October Kannada' family, and the weight and version suffix would not count even if it exists.
+- October Meetei Mayek Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Black 18.0d1e3 (heisenbug): I don't recognise an 'October Meetei Mayek' family, and the weight and version suffix would not count even if it exists.
+- October Meetei Mayek Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Bold 18.0d1e3 (heisenbug): I don't recognise an 'October Meetei Mayek' family, and the style and version suffix would not count even if it exists.
+- October Meetei Mayek ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek ExtraLight 18.0d1e3 (heisenbug): I don't recognise this family, and the ExtraLight and version suffixes are weight and version markers, not a typeface name.
+- October Meetei Mayek Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Hairline 18.0d1e3 (heisenbug): I don't recognise this family, and the Hairline and version suffixes are weight and version markers, not a typeface name.
+- October Meetei Mayek Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Heavy 18.0d1e3 (heisenbug): I don't recognise this family, and the Heavy and version suffixes are weight and version markers, not a typeface name.
+- October Meetei Mayek Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Light 18.0d1e3 (heisenbug): I don't recognise this family, and the Light and version suffixes are weight and version markers, not a typeface name.
+- October Meetei Mayek Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Medium 18.0d1e3 (heisenbug): I don't recognise this family, and the Medium and version suffixes are weight and version markers, not a typeface name.
+- October Meetei Mayek Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Regular 18.0d1e3 (heisenbug): I don't recognise this family, and the Regular and version suffixes are style and version markers, not a typeface name.
+- October Meetei Mayek Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Meetei Mayek Thin 18.0d1e3 (heisenbug): I don't recognise this family, and the Thin and version suffixes are weight and version markers, not a typeface name.
+- October Odia Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Black 18.0d1e3 (heisenbug): I don't recognise this family, and the Black and version suffixes are weight and version markers, not a typeface name.
+- October Odia Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Bold 18.0d1e3 (heisenbug): I don't recognise this family, and the Bold and version suffixes are weight and version markers, not a typeface name.
+- October Odia ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia ExtraLight 18.0d1e3 (heisenbug): I don't recognise this family, and the ExtraLight and version suffixes are weight and version markers, not a typeface name.
+- October Odia Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Hairline 18.0d1e3 (heisenbug): I don't recognise this family, and the Hairline and version suffixes are weight and version markers, not a typeface name.
+- October Odia Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Heavy 18.0d1e3 (heisenbug): I don't recognise this family, and the Heavy and version suffixes are weight and version markers, not a typeface name.
+- October Odia Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Light 18.0d1e3 (heisenbug): I don't recognise this family, and the Light and version suffixes are weight and version markers, not a typeface name.
+- October Odia Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Medium 18.0d1e3 (heisenbug): I don't recognise this family, and the Medium and version suffixes are weight and version markers, not a typeface name.
+- October Odia Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Regular 18.0d1e3 (heisenbug): I don't recognise this family, and the Regular and version suffixes are style and version markers, not a typeface name.
+- October Odia Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Odia Thin 18.0d1e3 (heisenbug): I don't recognise this family, and the Thin and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Black 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Black 18.0d1e3 (heisenbug): I don't recognise this family, and the Black and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Bold 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Bold 18.0d1e3 (heisenbug): I don't recognise this family, and the Bold and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki ExtraLight 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki ExtraLight 18.0d1e3 (heisenbug): I don't recognise this family, and the ExtraLight and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Hairline 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Hairline 18.0d1e3 (heisenbug): I don't recognise this family, and the Hairline and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Heavy 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Heavy 18.0d1e3 (heisenbug): I don't recognise this family, and the Heavy and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Light 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Light 18.0d1e3 (heisenbug): I don't recognise this family, and the Light and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Medium 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Medium 18.0d1e3 (heisenbug): I don't recognise this family, and the Medium and version suffixes are weight and version markers, not a typeface name.
+- October Ol Chiki Regular 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Regular 18.0d1e3 (heisenbug): I don't recognise this family, and the Regular and version suffixes are style and version markers, not a typeface name.
+- October Ol Chiki Thin 18.0d1e3 (×1): **to the Inbox** (judge unsure) as October Ol Chiki Thin 18.0d1e3 (heisenbug): I don't recognise this family, and the Thin and version suffixes are weight and version markers, not a typeface name.
+- October Tamil Black 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Bold 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil ExtraLight 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Hairline 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Heavy 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Light 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Medium 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Regular 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Tamil Thin 15.0d1e7 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Black 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Bold 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu ExtraLight 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Hairline 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Heavy 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Light 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Medium 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Regular 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- October Telugu Thin 18.0d1e2 (×1): not an answer: A weight variant of a family, and weights are excluded whatever the family's status.
+- Optima Bold 13.0d1e2 (×1): not an answer: Optima is a real typeface, but Bold is a weight of it, which is excluded.
+- Optima Bold Italic 13.0d1e2 (×1): not an answer: Optima is a real typeface, but Bold Italic is a weight and style of it, which is excluded.
+- Optima ExtraBlack 13.0d1e2 (×1): not an answer: Optima is a real typeface, but ExtraBlack is a weight of it, which is excluded.
+- Optima Italic 13.0d1e2 (×1): not an answer: Optima is a real typeface, but Italic is a style of it, which is excluded.
+- Optima Regular 13.0d1e2 (×1): not an answer: Optima is a real typeface, but Regular is a style of it, which is excluded.
+- Oriya MN 20.0d1e3 (×1): **to the Inbox** as Oriya MN (heisenbug): A macOS system font family for the Oriya script, documented by Apple.
+- Oriya MN Bold 20.0d1e3 (×1): not an answer: Oriya MN is a real family, but Bold is a weight of it, which is excluded.
+- Oriya Sangam MN 20.0d1e4 (×1): **to the Inbox** as Oriya Sangam MN (race): macOS Oriya font family; the version suffix is ignored.
+- Oriya Sangam MN Bold 20.0d1e4 (×1): not an answer: Bold is a weight of the Oriya Sangam MN family, not a separate font.
+- Osaka 16.0d1e2 (×1): the model's name 'Osaka' is already in the bank: Classic Apple Japanese font family shipped with Mac OS.
+- Osaka-Mono 16.0d1e2 (×1): **to the Inbox** as Osaka-Mono (race): Monospaced companion to Osaka, shipped with Mac OS.
+- PCMyungjo Regular 13.0d2e1 (×1): not an answer: Regular is a style of the PCMyungjo family, not a separate font.
+- PSL Ornanong Pro 14.0d1e4 (×1): **to the Inbox** as PSL Ornanong Pro (heisenbug): Thai font family distributed with Apple systems.
+- PSL Ornanong Pro Bold 14.0d1e4 (×1): not an answer: Bold is a weight of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Bold Italic 14.0d1e4 (×1): not an answer: Bold Italic is a style of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Demibold 14.0d1e4 (×1): not an answer: Demibold is a weight of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Demibold Italic 14.0d1e4 (×1): not an answer: Demibold Italic is a style of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Italic 14.0d1e4 (×1): not an answer: Italic is a style of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Light 14.0d1e4 (×1): not an answer: Light is a weight of the PSL Ornanong Pro family.
+- PSL Ornanong Pro Light Italic 14.0d1e4 (×1): not an answer: Light Italic is a style of the PSL Ornanong Pro family.
+- PT Mono 13.0d2e4 (×1): the model's name 'PT Mono' is already in the bank: ParaType monospaced font family.
+- PT Mono Bold 13.0d2e4 (×1): not an answer: Bold is a weight of the PT Mono family.
+- PT Sans 13.0d3e2 (×1): the model's name 'PT Sans' is already in the bank: ParaType sans-serif font family.
+- PT Sans Bold 13.0d3e2 (×1): not an answer: Bold is a weight of the PT Sans family.
+- PT Sans Bold Italic 13.0d3e2 (×1): not an answer: Bold Italic is a style of the PT Sans family.
+- PT Sans Caption 13.0d3e2 (×1): the model's name 'PT Sans Caption' is already in the bank: ParaType caption-optical-size family listed as its own family name.
+- PT Sans Caption Bold 13.0d3e2 (×1): not an answer: Bold is a weight of the PT Sans Caption family.
+- PT Sans Italic 13.0d3e2 (×1): not an answer: Italic is a style of the PT Sans family.
+- PT Sans Narrow 13.0d3e2 (×1): the model's name 'PT Sans Narrow' is already in the bank: ParaType condensed font family listed as its own family name.
+- PT Sans Narrow Bold 13.0d3e2 (×1): not an answer: Bold is a weight of the PT Sans Narrow family.
+- PT Serif 13.0d2e1 (×1): the model's name 'PT Serif' is already in the bank: ParaType serif font family.
+- PT Serif Bold 13.0d2e1 (×1): not an answer: Bold is a weight of the PT Serif family.
+- PT Serif Bold Italic 13.0d2e1 (×1): not an answer: Bold Italic is a style of PT Serif, not a separate family.
+- PT Serif Caption 13.0d2e1 (×1): the model's name 'PT Serif Caption' is already in the bank: Paratype's PT Serif Caption is a distinct, separately named family.
+- PT Serif Caption Italic 13.0d2e1 (×1): not an answer: Italic is a style variant, not a family.
+- PT Serif Italic 13.0d2e1 (×1): not an answer: Italic is a style of PT Serif, not a family.
+- Padyakke Expanded One 20.0d1e2 (×1): the model's name 'Padyakke Expanded One' is already in the bank: I cannot confirm this family exists.
+- Palatino 18.0d1e19 (×1): the model's name 'Palatino' is already in the bank: Classic serif family designed by Hermann Zapf.
+- Palatino Bold 18.0d1e19 (×1): not an answer: Bold is a weight of Palatino, not a family.
+- Palatino Bold Italic 18.0d1e19 (×1): not an answer: Bold Italic is a style of Palatino, not a family.
+- Palatino Italic 18.0d1e19 (×1): not an answer: Italic is a style of Palatino, not a family.
+- Papyrus 13.0d1e2 (×1): the model's name 'Papyrus' is already in the bank: Monotype display typeface bundled with macOS.
+- Papyrus Condensed 13.0d1e2 (×1): **to the Inbox** as Papyrus Condensed (race): Separately named condensed family shipped with macOS.
+- Party LET Plain 16.0d1e2 (×1): **to the Inbox** (judge unsure) as Party LET (heisenbug): Unfamiliar display face; I cannot confirm the name.
+- Phosphate Inline 13.0d1e2 (×1): **to the Inbox** as Phosphate Inline (race): Inline variant of the Phosphate family bundled with macOS.
+- Phosphate Solid 13.0d1e2 (×1): **to the Inbox** as Phosphate Solid (race): Solid variant of the Phosphate family bundled with macOS.
+- PilGi Regular 13.0d2e6 (×1): **to the Inbox** (judge unsure) as PilGi (heisenbug): Unfamiliar Korean-style font; I cannot confirm it.
+- PingFang HK Light 21.0d1e1 (×1): not an answer: Light is a weight, not a family.
+- PingFang HK Medium 21.0d1e1 (×1): not an answer: Medium is a weight, not a family.
+- PingFang HK Regular 21.0d1e1 (×1): not an answer: Regular is a weight, not a family.
+- PingFang HK Semibold 21.0d1e1 (×1): not an answer: Semibold is a weight, not a family.
+- PingFang HK Thin 21.0d1e1 (×1): not an answer: Thin is a weight, not a family.
+- PingFang HK Ultralight 21.0d1e1 (×1): not an answer: Ultralight is a weight, not a family.
+- PingFang MO Light 21.0d1e1 (×1): not an answer: Light is a weight, not a family.
+- PingFang MO Medium 21.0d1e1 (×1): not an answer: Medium is a weight, not a family.
+- PingFang MO Regular 21.0d1e1 (×1): not an answer: Regular is a weight, not a family.
+- PingFang MO Semibold 21.0d1e1 (×1): not an answer: Semibold is a weight, not a family.
+- PingFang MO Thin 21.0d1e1 (×1): not an answer: Thin is an individual weight of the PingFang family, which the prompt excludes.
+- PingFang MO Ultralight 21.0d1e1 (×1): not an answer: Ultralight is an individual weight of the PingFang family, which the prompt excludes.
+- PingFang SC Light 21.0d1e1 (×1): not an answer: Light is an individual weight of the PingFang SC family, which the prompt excludes.
+- PingFang SC Medium 21.0d1e1 (×1): not an answer: Medium is an individual weight of the PingFang SC family, which the prompt excludes.
+- PingFang SC Regular 21.0d1e1 (×1): not an answer: Regular is an individual style of the PingFang SC family, which the prompt excludes.
+- PingFang SC Semibold 21.0d1e1 (×1): not an answer: Semibold is an individual weight of the PingFang SC family, which the prompt excludes.
+- PingFang SC Thin 21.0d1e1 (×1): not an answer: Thin is an individual weight of the PingFang SC family, which the prompt excludes.
+- PingFang SC Ultralight 21.0d1e1 (×1): not an answer: Ultralight is an individual weight of the PingFang SC family, which the prompt excludes.
+- PingFang TC Light 21.0d1e1 (×1): not an answer: Light is an individual weight of the PingFang TC family, which the prompt excludes.
+- PingFang TC Medium 21.0d1e1 (×1): not an answer: Medium is an individual weight of the PingFang TC family, which the prompt excludes.
+- PingFang TC Regular 21.0d1e1 (×1): not an answer: Regular is an individual style of the PingFang TC family, which the prompt excludes.
+- PingFang TC Semibold 21.0d1e1 (×1): not an answer: Semibold is an individual weight of the PingFang TC family, which the prompt excludes.
+- PingFang TC Thin 21.0d1e1 (×1): not an answer: Thin is an individual weight of the PingFang TC family, which the prompt excludes.
+- PingFang TC Ultralight 21.0d1e1 (×1): not an answer: Ultralight is an individual weight of the PingFang TC family, which the prompt excludes.
+- Plantagenet Cherokee 13.0d1e3 (×1): the model's name 'Plantagenet Cherokee' is already in the bank: A real macOS typeface for Cherokee script; the trailing version string is noise.
+- Plantagenet Cherokee [ 6 ] (×1): the model's name 'Plantagenet Cherokee' is already in the bank: A real macOS typeface for Cherokee script; the bracketed number is noise.
+- PortagoITC TT 13.0d1e4 (×1): **to the Inbox** as PortagoITC TT (heisenbug): A real ITC Portago TrueType font shipped with Apple and Microsoft font sets; the version string is noise.
+- Princetown LET 13.0d1e2 (×1): **to the Inbox** as Princetown LET (heisenbug): A real Letraset display typeface bundled with macOS and Office; the version string is noise.
+- Produkt Extralight 15.0d1e7 (×1): not an answer: Extralight is an individual weight of the Produkt family, which the prompt excludes.
+- Produkt Extralight Italic 15.0d1e7 (×1): not an answer: Extralight Italic is an individual weight and style of the Produkt family, which the prompt excludes.
+- Produkt Light 15.0d1e7 (×1): not an answer: Light is an individual weight of the Produkt family, which the prompt excludes.
+- Produkt Light Italic 15.0d1e7 (×1): not an answer: Light Italic is an individual weight and style of the Produkt family, which the prompt excludes.
+- Produkt Medium 15.0d1e7 (×1): not an answer: Medium is an individual weight of the Produkt family, which the prompt excludes.
+- Produkt Medium Italic 15.0d1e7 (×1): not an answer: Medium Italic is an individual weight and style of the Produkt family, which the prompt excludes.
+- Produkt Regular 15.0d1e7 (×1): not an answer: Regular is an individual style of the Produkt family, which the prompt excludes.
+- Produkt Regular Italic 15.0d1e7 (×1): not an answer: Produkt is a real typeface family, but 'Regular Italic' names a style, which the rules exclude.
+- Proxima Nova 15.0d2e3 (×1): the model's name 'Proxima Nova' is already in the bank: Proxima Nova is a real, widely used sans-serif family; the version suffix is noise.
+- Proxima Nova Bold 15.0d2e3 (×1): not an answer: Names an individual weight of Proxima Nova, which the rules exclude.
+- Proxima Nova Bold It 15.0d2e3 (×1): not an answer: Names an individual weight and style of Proxima Nova, which the rules exclude.
+- Proxima Nova Extrabold 15.0d2e3 (×1): not an answer: Names an individual weight of Proxima Nova, which the rules exclude.
+- Proxima Nova Extrabold It 15.0d2e3 (×1): not an answer: Names an individual weight and style of Proxima Nova, which the rules exclude.
+- Proxima Nova It 15.0d2e3 (×1): not an answer: Names an individual style of Proxima Nova, which the rules exclude.
+- Proxima Nova Light 15.0d2e3 (×1): not an answer: Names an individual weight of Proxima Nova, which the rules exclude.
+- Proxima Nova Light It 15.0d2e3 (×1): not an answer: Names an individual weight and style of Proxima Nova, which the rules exclude.
+- Proxima Nova Medium 15.0d2e3 (×1): not an answer: Names an individual weight of Proxima Nova, which the rules exclude.
+- Proxima Nova Medium It 15.0d2e3 (×1): not an answer: Names an individual weight and style of Proxima Nova, which the rules exclude.
+- Proxima Nova Semibold 15.0d2e3 (×1): not an answer: Names an individual weight of Proxima Nova, which the rules exclude.
+- Proxima Nova Semibold It 15.0d2e3 (×1): not an answer: Names an individual weight and style of Proxima Nova, which the rules exclude.
+- Publico Headline Black 15.0d1e6 (×1): not an answer: Names an individual weight of the Publico Headline family, which the rules exclude.
+- Publico Headline Black Italic 15.0d1e6 (×1): not an answer: Names an individual weight and style of Publico Headline, which the rules exclude.
+- Publico Headline Bold 15.0d1e6 (×1): not an answer: Names an individual weight of Publico Headline, which the rules exclude.
+- Publico Headline Bold Italic 15.0d1e6 (×1): not an answer: Names an individual weight and style of Publico Headline, which the rules exclude.
+- Publico Headline Italic 15.0d1e6 (×1): not an answer: Names an individual style of Publico Headline, which the rules exclude.
+- Publico Headline Roman 15.0d1e6 (×1): not an answer: Names an individual style of Publico Headline, which the rules exclude.
+- Publico Text Bold 15.0d1e2 (×1): not an answer: Names an individual weight of Publico Text, which the rules exclude.
+- Publico Text Bold Italic 15.0d1e2 (×1): not an answer: Names an individual weight and style of Publico Text, which the rules exclude.
+- Publico Text Italic 15.0d1e2 (×1): not an answer: Names an individual style of Publico Text, which the rules exclude.
+- Publico Text Roman 15.0d1e2 (×1): not an answer: Names an individual style of Publico Text, which the rules exclude.
+- Publico Text Semibold 15.0d1e2 (×1): not an answer: Names an individual weight of Publico Text, which the rules exclude.
+- Publico Text Semibold Italic 15.0d1e2 (×1): not an answer: Names an individual weight and style of Publico Text, which the rules exclude.
+- Quotes Caps Regular 15.0d1e2 (×1): **to the Inbox** (judge unsure) as Quotes Caps (heisenbug): Unrecognised font family name with a version string; needs reviewer check.
+- Quotes Script Regular 15.0d1e3 (×1): **to the Inbox** (judge unsure) as Quotes Script (heisenbug): Unrecognised font family name with a version string; needs reviewer check.
+- Raanana 14.0d1e14 (×1): **to the Inbox** as Raanana (race): Hebrew typeface shipped with macOS and Windows.
+- Raanana Bold 14.0d1e14 (×1): not an answer: Names a single weight of Raanana, which is not accepted.
+- Raya Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Raya (heisenbug): Possibly a Hebrew macOS typeface, but not confidently recognised; needs reviewer check.
+- Rockwell 13.0d2e1 (×1): the model's name 'Rockwell' is already in the bank: Well-known slab serif typeface family.
+- Rockwell Bold 13.0d2e1 (×1): not an answer: Names a single weight of Rockwell, which is not accepted.
+- Rockwell Bold Italic 13.0d2e1 (×1): not an answer: Names a single style of Rockwell, which is not accepted.
+- Rockwell Italic 13.0d2e1 (×1): not an answer: Names a single style of Rockwell, which is not accepted.
+- SST * (×1): the model's name 'SST' is already in the bank: Possibly a sans typeface called SST, but not confidently recognised; the asterisk is junk.
+- STFangsong 17.0d1e4 (×1): the model's name 'STFangsong' is already in the bank: Chinese Fangsong typeface shipped with macOS.
+- STHeiti 17.0d1e1 (×1): the model's name 'STHeiti' is already in the bank: Chinese Heiti typeface shipped with macOS.
+- STIX Two Math Regular Version 2.13 b171 (×1): the model's name 'STIX Two Math' is already in the bank: Real STIX Two Math family; the Regular face is the family itself.
+- STIX Two Text Bold Version 2.13 b171 (×1): not an answer: Names a single weight of STIX Two Text, which is not accepted.
+- STIX Two Text Italic Bold Italic Version 2.13 b171 (×1): not an answer: Names a single style of STIX Two Text, which is not accepted.
+- STIX Two Text Italic Italic Version 2.13 b171 (×1): not an answer: Names a single style of STIX Two Text, which is not accepted.
+- STIX Two Text Italic Medium Italic Version 2.13 b171 (×1): not an answer: Names a single style of STIX Two Text, which is not accepted.
+- STIX Two Text Italic SemiBold Italic Version 2.13 b171 (×1): not an answer: Names a single style of STIX Two Text, which is not accepted.
+- STIX Two Text Medium Version 2.13 b171 (×1): not an answer: Names a single weight of STIX Two Text, which is not accepted.
+- STIX Two Text Regular Version 2.13 b171 (×1): the model's name 'STIX Two Text' is already in the bank: Real STIX Two Text family; the Regular face is the family itself.
+- STIX Two Text SemiBold Version 2.13 b171 (×1): not an answer: Names a single weight of STIX Two Text, which is not accepted.
+- STIXGeneral-Bold Version 1.1.0 (×1): not an answer: Names a single weight of STIXGeneral, which is not accepted.
+- STIXGeneral-BoldItalic Version 1.1.0 (×1): not an answer: Names a single style of STIXGeneral, which is not accepted.
+- STIXGeneral-Italic Version 1.1.0 (×1): not an answer: Names a single style of STIXGeneral, which is not accepted.
+- STIXGeneral-Regular Version 1.1.0 (×1): **to the Inbox** as STIXGeneral (heisenbug): Real STIXGeneral family; the Regular face is the family itself.
+- STIXIntegralsD-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Integrals D (heisenbug): A real STIX Fonts 1.1.0 math symbol family; the Bold style suffix is ignored.
+- STIXIntegralsD-Regular Version 1.1.0 (×1): the model's name 'STIX Integrals D' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math symbol family; the Regular style suffix is ignored.
+- STIXIntegralsSm-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Integrals Sm (heisenbug): A real STIX Fonts 1.1.0 math symbol family; the Bold style suffix is ignored.
+- STIXIntegralsSm-Regular Version 1.1.0 (×1): the model's name 'STIX Integrals Sm' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math symbol family; the Regular style suffix is ignored.
+- STIXIntegralsUp-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Integrals Up (heisenbug): A real STIX Fonts 1.1.0 math symbol family; the Bold style suffix is ignored.
+- STIXIntegralsUp-Regular Version 1.1.0 (×1): the model's name 'STIX Integrals Up' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math symbol family; the Regular style suffix is ignored.
+- STIXIntegralsUpD-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Integrals UpD (heisenbug): A real STIX Fonts 1.1.0 math symbol family; the Bold style suffix is ignored.
+- STIXIntegralsUpD-Regular Version 1.1.0 (×1): the model's name 'STIX Integrals UpD' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math symbol family; the Regular style suffix is ignored.
+- STIXIntegralsUpSm-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Integrals UpSm (heisenbug): A real STIX Fonts 1.1.0 math symbol family; the Bold style suffix is ignored.
+- STIXIntegralsUpSm-Regular Version 1.1.0 (×1): the model's name 'STIX Integrals UpSm' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math symbol family; the Regular style suffix is ignored.
+- STIXNonUnicode-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Non-Unicode (race): A real STIX Fonts 1.1.0 text family; the Bold style suffix is ignored.
+- STIXNonUnicode-BoldItalic Version 1.1.0 (×1): the model's name 'STIX Non-Unicode' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 text family; the BoldItalic style suffix is ignored.
+- STIXNonUnicode-Italic Version 1.1.0 (×1): the model's name 'STIX Non-Unicode' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 text family; the Italic style suffix is ignored.
+- STIXNonUnicode-Regular Version 1.1.0 (×1): the model's name 'STIX Non-Unicode' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 text family; the Regular style suffix is ignored.
+- STIXSizeFiveSym-Regular Version 1.1.0 (×1): **to the Inbox** as STIX Size Five Sym (heisenbug): A real STIX Fonts 1.1.0 math size-variant family; the Regular style suffix is ignored.
+- STIXSizeFourSym-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Size Four Sym (heisenbug): A real STIX Fonts 1.1.0 math size-variant family; the Bold style suffix is ignored.
+- STIXSizeFourSym-Regular Version 1.1.0 (×1): the model's name 'STIX Size Four Sym' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math size-variant family; the Regular style suffix is ignored.
+- STIXSizeOneSym-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Size One Sym (heisenbug): A real STIX Fonts 1.1.0 math size-variant family; the Bold style suffix is ignored.
+- STIXSizeOneSym-Regular Version 1.1.0 (×1): the model's name 'STIX Size One Sym' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math size-variant family; the Regular style suffix is ignored.
+- STIXSizeThreeSym-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Size Three Sym (heisenbug): A real STIX Fonts 1.1.0 math size-variant family; the Bold style suffix is ignored.
+- STIXSizeThreeSym-Regular Version 1.1.0 (×1): the model's name 'STIX Size Three Sym' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math size-variant family; the Regular style suffix is ignored.
+- STIXSizeTwoSym-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Size Two Sym (heisenbug): A real STIX Fonts 1.1.0 math size-variant family; the Bold style suffix is ignored.
+- STIXSizeTwoSym-Regular Version 1.1.0 (×1): the model's name 'STIX Size Two Sym' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math size-variant family; the Regular style suffix is ignored.
+- STIXVariants-Bold Version 1.1.0 (×1): **to the Inbox** as STIX Variants (heisenbug): A real STIX Fonts 1.1.0 math variants family; the Bold style suffix is ignored.
+- STIXVariants-Regular Version 1.1.0 (×1): the model's name 'STIX Variants' is **in the Inbox only: still rejected in play**: A real STIX Fonts 1.1.0 math variants family; the Regular style suffix is ignored.
+- STKaiti 17.0d1e2 (×1): the model's name 'STKaiti' is already in the bank: A macOS Chinese font family; the version string is not part of the name.
+- STSong 17.0d2e3 (×1): the model's name 'STSong' is already in the bank: A macOS Chinese font family; the version string is not part of the name.
+- STXihei 17.0d1e2 (×1): **to the Inbox** as STXihei (race): A macOS Chinese font family; the version string is not part of the name.
+- Sales and Refunds (×1): not an answer: A phrase of ordinary text, not a typeface.
+- Sama Devanagari Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Devanagari (heisenbug): I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Devanagari Book 20.0d1e2 (×1): the model's name 'Sama Devanagari' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Devanagari ExtraBold 20.0d1e2 (×1): the model's name 'Sama Devanagari' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Devanagari Medium 20.0d1e2 (×1): the model's name 'Sama Devanagari' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Devanagari Regular 20.0d1e2 (×1): the model's name 'Sama Devanagari' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Devanagari SemiBold 20.0d1e2 (×1): the model's name 'Sama Devanagari' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Gujarati (heisenbug): I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati Book 20.0d1e2 (×1): the model's name 'Sama Gujarati' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati ExtraBold 20.0d1e2 (×1): the model's name 'Sama Gujarati' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati Medium 20.0d1e2 (×1): the model's name 'Sama Gujarati' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati Regular 20.0d1e2 (×1): the model's name 'Sama Gujarati' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gujarati SemiBold 20.0d1e2 (×1): the model's name 'Sama Gujarati' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Gurmukhi (heisenbug): I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi Book 20.0d1e2 (×1): the model's name 'Sama Gurmukhi' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi ExtraBold 20.0d1e2 (×1): the model's name 'Sama Gurmukhi' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi Medium 20.0d1e2 (×1): the model's name 'Sama Gurmukhi' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi Regular 20.0d1e2 (×1): the model's name 'Sama Gurmukhi' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Gurmukhi SemiBold 20.0d1e2 (×1): the model's name 'Sama Gurmukhi' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Kannada Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Kannada (heisenbug): I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Kannada Book 20.0d1e2 (×1): the model's name 'Sama Kannada' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Kannada ExtraBold 20.0d1e2 (×1): the model's name 'Sama Kannada' is **in the Inbox only: still rejected in play**: I don't recognise this family; the weight and version suffix are not accepted as a separate font.
+- Sama Kannada Medium 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Kannada Medium 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Kannada Regular 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Kannada Regular 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Kannada SemiBold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Kannada SemiBold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam Bold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam Book 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam Book 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam ExtraBold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam ExtraBold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam Medium 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam Medium 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam Regular 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam Regular 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Malayalam SemiBold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Malayalam SemiBold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil Bold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil Bold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil Book 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil Book 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil ExtraBold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil ExtraBold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil Medium 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil Medium 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil Regular 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil Regular 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- Sama Tamil SemiBold 20.0d1e2 (×1): **to the Inbox** (judge unsure) as Sama Tamil SemiBold 20.0d1e2 (heisenbug): Unfamiliar Indic family; I can't confirm it exists, and the weight and version suffixes would need stripping.
+- San Francisco UI / Display / Text (×1): the model's name 'San Francisco' is already in the bank: Apple's system typeface family, with UI, Display and Text as its optical variants.
+- Sana Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Sana Regular 13.0d1e4 (heisenbug): I don't recognise this family; it may be a real font, but I can't confirm it.
+- Santa Fe LET Plain:1.0 13.0d1e3 (×1): **to the Inbox** as Santa Fe LET (race): Calligraphic typeface shipped with Microsoft Office; the Plain and version suffix are metadata.
+- Sarabun Bold Italic Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun Bold Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun ExtraBold Italic Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun ExtraBold Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun ExtraLight Italic Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun ExtraLight Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun Italic Version 1.000 (×1): the model's name 'Sarabun' is already in the bank: Thai typeface family by Cadson Demak; the weight, style and version are not part of the family name.
+- Sarabun Light Italic Version 1.000 (×1): not an answer: A specific weight and style of the Sarabun family with a version string, not a typeface family.
+- Sarabun Light Version 1.000 (×1): not an answer: A specific weight of the Sarabun family with a version string, not a typeface family.
+- Sarabun Medium Italic Version 1.000 (×1): not an answer: A specific weight and style of the Sarabun family with a version string, not a typeface family.
+- Sarabun Medium Version 1.000 (×1): not an answer: A specific weight of the Sarabun family with a version string, not a typeface family.
+- Sarabun Regular Version 1.000 (×1): not an answer: The Regular style of the Sarabun family with a version string, not a typeface family.
+- Sarabun SemiBold Italic Version 1.000 (×1): not an answer: A specific weight and style of the Sarabun family with a version string, not a typeface family.
+- Sarabun SemiBold Version 1.000 (×1): not an answer: A specific weight of the Sarabun family with a version string, not a typeface family.
+- Sarabun Thin Italic Version 1.000 (×1): not an answer: A specific weight and style of the Sarabun family with a version string, not a typeface family.
+- Sarabun Thin Version 1.000 (×1): not an answer: A specific weight of the Sarabun family with a version string, not a typeface family.
+- Sathu 14.0d1e1 (×1): **to the Inbox** (judge unsure) as Sathu (race): Possibly a Thai typeface family; the version suffix is metadata, but I cannot confirm the family from memory.
+- Sauber Script 15.0d1e3 (×1): **to the Inbox** (judge unsure) as Sauber Script (heisenbug): Possibly a real script typeface; the version suffix is metadata, but I cannot confirm it from memory.
+- Savoye LET Plain:1.0 13.0d2e4 (×1): the model's name 'Savoye LET' is already in the bank: Savoye LET is a real script typeface family; the Plain style and version strings are metadata.
+- Scheme-Bold 13.0d3e1 (×1): not an answer: A bold weight name with a version string, not a typeface family.
+- SchoolHouse Cursive B 13.0d1e1 (×1): **to the Inbox** (judge unsure) as SchoolHouse Cursive B (heisenbug): Possibly a real handwriting typeface, but I cannot confirm the exact name or whether it is a family or a style.
+- SchoolHouse Printed A 13.0d1e1 (×1): **to the Inbox** (judge unsure) as SchoolHouse Printed A (heisenbug): Possibly a real handwriting typeface, but I cannot confirm the exact name or whether it is a family or a style.
+- Seravek 13.0d3e2 (×1): the model's name 'Seravek' is already in the bank: Seravek is a real sans-serif typeface family; the version string is metadata.
+- Seravek Bold 13.0d3e2 (×1): not an answer: A specific weight of the Seravek family with a version string, not a typeface family.
+- Seravek Bold Italic 13.0d3e2 (×1): not an answer: A specific weight and style of the Seravek family with a version string, not a typeface family.
+- Seravek ExtraLight 13.0d3e2 (×1): not an answer: A specific weight of the Seravek family with a version string, not a typeface family.
+- Seravek ExtraLight Italic 13.0d3e2 (×1): not an answer: A specific weight and style of the Seravek family with a version string, not a typeface family.
+- Seravek Italic 13.0d3e2 (×1): not an answer: A specific style of the Seravek family with a version string, not a typeface family.
+- Seravek Light 13.0d3e2 (×1): not an answer: A specific weight of the Seravek family with a version string, not a typeface family.
+- Seravek Light Italic 13.0d3e2 (×1): not an answer: A specific weight and style of the Seravek family with a version string, not a typeface family.
+- Seravek Medium 13.0d3e2 (×1): not an answer: A specific weight of the Seravek family with a version string, not a typeface family.
+- Seravek Medium Italic 13.0d3e2 (×1): not an answer: A specific weight and style of the Seravek family with a version string, not a typeface family.
+- Shobhika Bold 20.0d1e2 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- Shobhika Regular 20.0d1e2 (×1): not an answer: A single style of a font family, which the rules exclude.
+- Shree Devanagari 714 20.0d1e2 (×1): the model's name 'Shree Devanagari 714' is already in the bank: A real Devanagari font family from Monotype, shipped with Windows and macOS.
+- Shree Devanagari 714 Bold 20.0d1e2 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- Shree Devanagari 714 Bold Italic 20.0d1e2 (×1): not an answer: A single weight and style of a font family, which the rules exclude.
+- Shree Devanagari 714 Italic 20.0d1e2 (×1): not an answer: A single style of a font family, which the rules exclude.
+- SignPainter-HouseScript 14.0d1e1 (×1): **to the Inbox** as SignPainter-HouseScript (race): A real script typeface from Monotype's SignPainter family, shipped with macOS.
+- SignPainter-HouseScript Semibold 14.0d1e1 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- Silom 14.0d1e1 (×1): the model's name 'Silom' is already in the bank: A real Thai typeface bundled with macOS.
+- SimSong Bold 16.0d3e1 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- SimSong Regular 16.0d3e1 (×1): not an answer: A single style of a font family, which the rules exclude.
+- Sinhala MN 14.0d1e1 (×1): **to the Inbox** as Sinhala MN (heisenbug): A real Sinhala typeface bundled with macOS.
+- Sinhala MN Bold 14.0d1e1 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- Sinhala Sangam MN 14.0d1e2 (×1): **to the Inbox** as Sinhala Sangam MN (heisenbug): A real Sinhala typeface bundled with macOS.
+- Sinhala Sangam MN Bold 14.0d1e2 (×1): not an answer: A single weight of a font family, which the rules exclude.
+- Site Map (×1): not an answer: This is website navigation text, not a typeface.
+- Skia Black 13.0d1e54 (×1): not an answer: A single weight of the Skia family, which the rules exclude.
+- Skia Black Condensed 13.0d1e54 (×1): not an answer: A single weight and width of the Skia family, which the rules exclude.
+- Skia Black Extended 13.0d1e54 (×1): not an answer: A single weight and width of the Skia family, which the rules exclude.
+- Skia Bold 13.0d1e54 (×1): not an answer: A single weight of the Skia family, which the rules exclude.
+- Skia Condensed 13.0d1e54 (×1): not an answer: A single width of the Skia family, which the rules exclude.
+- Skia Extended 13.0d1e54 (×1): not an answer: A single width of the Skia family, which the rules exclude.
+- Skia Light 13.0d1e54 (×1): not an answer: A single weight of the Skia family, which the rules exclude.
+- Skia Light Condensed 13.0d1e54 (×1): not an answer: A single weight and width of the Skia family, which the rules exclude.
+- Skia Light Extended 13.0d1e54 (×1): not an answer: A single weight and width of the Skia family, which the rules exclude.
+- Skia Regular 13.0d1e54 (×1): **to the Inbox** (judge unsure) as Skia Regular 13.0d1e54 (heisenbug): Style-suffixed name with a version hash; I can't confirm a Skia typeface exists, and Skia is better known as a rendering library, which is excluded.
+- Snell Roundhand 15.0d1e1 (×1): the model's name 'Snell Roundhand' is already in the bank: Real script typeface shipped with Microsoft and Apple systems.
+- Snell Roundhand Black 15.0d1e1 (×1): not an answer: A weight of Snell Roundhand, and individual weights are excluded.
+- Snell Roundhand Bold 15.0d1e1 (×1): not an answer: A weight of Snell Roundhand, and individual weights are excluded.
+- Somer Regular 13.0d1e4 (×1): **to the Inbox** (judge unsure) as Somer Regular 13.0d1e4 (heisenbug): Style-suffixed name with a version hash; I don't recognise a Somer typeface to confirm the family.
+- Songti SC Black 17.0d2e3 (×1): not an answer: A weight of the real Songti SC family, and individual weights are excluded.
+- Songti SC Bold 17.0d2e3 (×1): not an answer: A weight of the real Songti SC family, and individual weights are excluded.
+- Songti SC Light 17.0d2e3 (×1): not an answer: A weight of the real Songti SC family, and individual weights are excluded.
+- Songti SC Regular 17.0d2e3 (×1): not an answer: A style of the real Songti SC family, and individual styles are excluded.
+- Songti TC Bold 17.0d2e3 (×1): not an answer: A weight of the real Songti TC family, and individual weights are excluded.
+- Songti TC Light 17.0d2e3 (×1): not an answer: A weight of the real Songti TC family, and individual weights are excluded.
+- Songti TC Regular 17.0d2e3 (×1): not an answer: A style of the real Songti TC family, and individual styles are excluded.
+- Spot Mono Bold 16.0d2e2 (×1): **to the Inbox** (judge unsure) as Spot Mono Bold 16.0d2e2 (heisenbug): Weight-suffixed name with a version hash; I don't recognise a Spot Mono family to confirm it.
+- Spot Mono Medium 16.0d2e2 (×1): **to the Inbox** (judge unsure) as Spot Mono Medium 16.0d2e2 (heisenbug): Weight-suffixed name with a version hash; I don't recognise a Spot Mono family to confirm it.
+- Spot Mono Regular 16.0d2e2 (×1): **to the Inbox** (judge unsure) as Spot Mono Regular 16.0d2e2 (heisenbug): Style-suffixed name with a version hash; I don't recognise a Spot Mono family to confirm it.
+- Srisakdi Bold Version 1.000 (×1): not an answer: A weight of the real Srisakdi family with a version string, and individual weights are excluded.
+- Srisakdi Regular Version 1.000 (×1): not an answer: A style of the real Srisakdi family with a version string, and individual styles are excluded.
+- Stone Sans ITC TT Bold 16.0d1e1 (×1): not an answer: A weight of the real Stone Sans family, and individual weights are excluded.
+- Stone Sans Sem ITC TT Semi 16.0d1e1 (×1): not an answer: A semibold weight of the real Stone Sans family, and individual weights are excluded.
+- Stone Sans Sem ITC TT SemiIta 16.0d1e1 (×1): not an answer: A semibold italic style of the real Stone Sans family, and individual styles are excluded.
+- Store (×1): not an answer: An ordinary word, not a typeface.
+- Sukhumvit Set Bold 17.0d1e2 (×1): not an answer: A weight of the real Sukhumvit Set family, and individual weights are excluded.
+- Sukhumvit Set Light 17.0d1e2 (×1): not an answer: A weight of the real Sukhumvit Set family, and individual weights are excluded.
+- Sukhumvit Set Medium 17.0d1e2 (×1): not an answer: A weight of the real Sukhumvit Set family, and individual weights are excluded.
+- Sukhumvit Set Semi Bold 17.0d1e2 (×1): not an answer: A weight of the real Sukhumvit Set family, and individual weights are excluded.
+- Sukhumvit Set Text 17.0d1e2 (×1): **to the Inbox** as Sukhumvit Set (race): Sukhumvit Set is a real Thai typeface family by NECTEC; 'Text' is a style of it, and the family is accepted.
+- Sukhumvit Set Thin 17.0d1e2 (×1): the model's name 'Sukhumvit Set' is **in the Inbox only: still rejected in play**: Sukhumvit Set is a real Thai typeface family by NECTEC; 'Thin' is a weight of it, and the family is accepted.
+- Superclarendon Black 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Black' is a weight of it.
+- Superclarendon Black Italic 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Black Italic' is a style of it.
+- Superclarendon Bold 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Bold' is a weight of it.
+- Superclarendon Bold Italic 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Bold Italic' is a style of it.
+- Superclarendon Italic 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Italic' is a style of it.
+- Superclarendon Light 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Light' is a weight of it.
+- Superclarendon Light Italic 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Light Italic' is a style of it.
+- Superclarendon Regular 13.0d1e4 (×1): the model's name 'Superclarendon' is already in the bank: Superclarendon is a real Apple-shipped Clarendon-style typeface family; 'Regular' is a style of it.
+- Support (×1): not an answer: 'Support' is an ordinary word, not a font or typeface name.
+- Symbol 13.0d2e2 (×1): the model's name 'Symbol' is already in the bank: Symbol is a real symbol/special-character typeface shipped with Mac and Windows systems.
+- Synchro LET 13.0d4e1 (×1): **to the Inbox** as Synchro LET (race): Synchro LET is a real script-style typeface listed among macOS system fonts.
+- Tahoma Bold Version 5.01.1x (×1): the model's name 'Tahoma' is already in the bank: Tahoma is a real Microsoft sans-serif typeface family; 'Bold' is a weight of it.
+- Tahoma Version 5.01.2x (×1): the model's name 'Tahoma' is already in the bank: Tahoma is a real Microsoft sans-serif typeface family.
+- Tai Le (×1): **to the Inbox** as Tai Le (leak): Tai Le is a real Microsoft typeface for the Tai Le script, shipped with Windows.
+- Tamil MN 20.0d1e2 (×1): **to the Inbox** as Tamil MN (heisenbug): Tamil MN is a real macOS system typeface for Tamil script.
+- Tamil MN Bold 20.0d1e2 (×1): the model's name 'Tamil MN' is **in the Inbox only: still rejected in play**: Tamil MN is a real macOS system typeface for Tamil script; 'Bold' is a weight of it.
+- Tamil Sangam MN 20.0d1e6 (×1): **to the Inbox** as Tamil Sangam MN (heisenbug): Tamil Sangam MN is a real macOS system typeface for Tamil script.
+- Tamil Sangam MN Black 20.0d1e6 (×1): the model's name 'Tamil Sangam MN' is **in the Inbox only: still rejected in play**: Tamil Sangam MN is a real macOS system typeface for Tamil script; 'Black' is a weight of it.
+- Tamil Sangam MN Bold 20.0d1e6 (×1): the model's name 'Tamil Sangam MN' is **in the Inbox only: still rejected in play**: Tamil Sangam MN is a real macOS system typeface for Tamil script; 'Bold' is a weight of it.
+- Tamil Sangam MN Demibold 20.0d1e6 (×1): the model's name 'Tamil Sangam MN' is **in the Inbox only: still rejected in play**: Tamil Sangam MN is a real macOS system typeface for Tamil script; 'Demibold' is a weight of it.
+- Tamil Sangam MN Light 20.0d1e6 (×1): the model's name 'Tamil Sangam MN' is **in the Inbox only: still rejected in play**: Tamil Sangam MN is a real macOS system typeface for Tamil script; 'Light' is a weight of it.
+- Tamil Sangam MN Medium 20.0d1e6 (×1): the model's name 'Tamil Sangam MN' is **in the Inbox only: still rejected in play**: Tamil Sangam MN is a real macOS system typeface for Tamil script; 'Medium' is a weight of it.
+- Telugu MN 20.0d1e2 (×1): **to the Inbox** as Telugu MN (heisenbug): Telugu MN is a real macOS system typeface for Telugu script.
+- Telugu MN Bold 20.0d1e2 (×1): the model's name 'Telugu MN' is **in the Inbox only: still rejected in play**: Telugu MN is a macOS typeface; the weight and version in the guess are not part of the family name.
+- Telugu Sangam MN 20.0d1e2 (×1): **to the Inbox** as Telugu Sangam MN (race): Telugu Sangam MN is a macOS typeface family.
+- Telugu Sangam MN Bold 20.0d1e2 (×1): the model's name 'Telugu Sangam MN' is **in the Inbox only: still rejected in play**: Telugu Sangam MN is a macOS typeface family; Bold and the version are not part of the family name.
+- Terms of Use (×1): not an answer: This is page text, not a typeface name.
+- The Hand Serif Semibold 13.1d1e1 (×1): **to the Inbox** as The Hand Serif (heisenbug): The Hand Serif is a macOS font family; Semibold and the version are not part of the family name.
+- These images compare Roman fonts only (×1): not an answer: This is a sentence, not a typeface name.
+- Thonburi 18.0d1e1 (×1): the model's name 'Thonburi' is already in the bank: Thonburi is a macOS Thai typeface family.
+- Thonburi Bold 18.0d1e1 (×1): the model's name 'Thonburi' is already in the bank: Thonburi is a macOS Thai typeface family; Bold is a weight, not a separate family.
+- Thonburi Light 18.0d1e1 (×1): the model's name 'Thonburi' is already in the bank: Thonburi is a macOS Thai typeface family; Light is a weight, not a separate family.
+- Times Bold 17.0d1e1 (×1): the model's name 'Times' is already in the bank: Times is a widely known serif typeface; Bold is a weight.
+- Times Bold Italic 17.0d1e1 (×1): the model's name 'Times' is already in the bank: Times is a widely known serif typeface; Bold Italic is a style.
+- Times Italic 17.0d1e1 (×1): the model's name 'Times' is already in the bank: Times is a widely known serif typeface; Italic is a style.
+- Times New Roman Bold Italic Version 5.00.3x (×1): the model's name 'Times New Roman' is already in the bank: Times New Roman is a widely known typeface; the style and version are not part of the family name.
+- Times New Roman Bold Version 5.01.4x (×1): the model's name 'Times New Roman' is already in the bank: Times New Roman is a widely known typeface; the weight and version are not part of the family name.
+- Times New Roman Italic Version 5.00.3x (×1): the model's name 'Times New Roman' is already in the bank: Times New Roman is a widely known typeface; the style and version are not part of the family name.
+- Times New Roman Version 5.01.4x (×1): the model's name 'Times New Roman' is already in the bank: Times New Roman is a widely known typeface; the version is not part of the family name.
+- Times Roman 17.0d1e1 (×1): the model's name 'Times' is already in the bank: Times Roman is the standard Times family's roman style, so the family is Times.
+- Tiro Bangla 20.0d1e2 (×1): the model's name 'Tiro Bangla' is already in the bank: Tiro Bangla is a named Bengali-script serif typeface.
+- Tiro Bangla Italic 20.0d1e2 (×1): the model's name 'Tiro Bangla' is already in the bank: Tiro Bangla is a named Bengali-script serif typeface; Italic is a style.
+- Tiro Devanagari Hindi 20.0d1e2 (×1): the model's name 'Tiro Devanagari Hindi' is already in the bank: Tiro Devanagari Hindi is a named Devanagari-script serif typeface.
+- Tiro Devanagari Hindi Italic 20.0d1e2 (×1): the model's name 'Tiro Devanagari Hindi' is already in the bank: Tiro Devanagari Hindi is a named typeface; Italic is a style.
+- Tiro Devanagari Marathi 20.0d1e2 (×1): the model's name 'Tiro Devanagari Marathi' is already in the bank: Tiro Devanagari Marathi is a named Devanagari-script serif typeface.
+- Tiro Devanagari Marathi Italic 20.0d1e2 (×1): the model's name 'Tiro Devanagari Marathi' is already in the bank: Tiro Devanagari Marathi is a named typeface; Italic is a style.
+- Tiro Devanagari Sanskrit 20.0d1e2 (×1): the model's name 'Tiro Devanagari Sanskrit' is already in the bank: Tiro Devanagari Sanskrit is a named Devanagari-script serif typeface.
+- Tiro Devanagari Sanskrit Italic 20.0d1e2 (×1): the model's name 'Tiro Devanagari Sanskrit' is already in the bank: Tiro Devanagari Sanskrit is a named typeface; Italic is a style.
+- Tiro Gurmukhi 20.0d1e2 (×1): the model's name 'Tiro Gurmukhi' is already in the bank: Tiro Gurmukhi is a named Indic family; the version string is metadata.
+- Tiro Gurmukhi Italic 20.0d1e2 (×1): not an answer: Italic is a style of a family, which is excluded.
+- Tiro Kannada 20.0d1e2 (×1): the model's name 'Tiro Kannada' is already in the bank: Tiro Kannada is a named Indic family; the version string is metadata.
+- Tiro Kannada Italic 20.0d1e2 (×1): not an answer: Italic is a style of a family, which is excluded.
+- Tiro Tamil 20.0d1e2 (×1): the model's name 'Tiro Tamil' is already in the bank: Tiro Tamil is a named Indic family; the version string is metadata.
+- Tiro Tamil Italic 20.0d1e2 (×1): not an answer: Italic is a style of a family, which is excluded.
+- Tiro Telugu 20.0d1e2 (×1): the model's name 'Tiro Telugu' is already in the bank: Tiro Telugu is a named Indic family; the version string is metadata.
+- Tiro Telugu Italic 20.0d1e2 (×1): not an answer: Italic is a style of a family, which is excluded.
+- Toppan Bunkyu Gothic Demibold 17.0d1e1 (×1): not an answer: Demibold is a weight of a family, which is excluded.
+- Toppan Bunkyu Gothic Pr6N Regular / Demibold (×1): not an answer: Regular and Demibold are weights of a family, which are excluded.
+- Toppan Bunkyu Gothic Regular 17.0d1e1 (×1): not an answer: Regular is a weight of a family, which is excluded.
+- Toppan Bunkyu Midashi Gothic Extrabold 17.0d1e1 (×1): not an answer: Extrabold is a weight of a family, which is excluded.
+- Toppan Bunkyu Midashi Gothic StdN Extrabold (×1): not an answer: Extrabold is a weight of a family, which is excluded.
+- Toppan Bunkyu Midashi Mincho Extrabold 17.0d1e1 (×1): not an answer: Extrabold is a weight of a family, which is excluded.
+- Toppan Bunkyu Midashi Mincho StdN ExtraBold (×1): not an answer: ExtraBold is a weight of a family, which is excluded.
+- Toppan Bunkyu Mincho Pr6N Regular (×1): not an answer: Regular is a weight of a family, which is excluded.
+- Toppan Bunkyu Mincho Regular 17.0d1e1 (×1): not an answer: Regular is a weight of a family, which is excluded.
+- Traditional Arabic [ 6 ] (×1): the model's name 'Traditional Arabic' is already in the bank: Traditional Arabic is a real Windows Arabic font; the bracketed note is page text.
+- Trattatello 13.0d2e2 (×1): the model's name 'Trattatello' is already in the bank: Trattatello is a real decorative typeface shipped with Apple systems; the version string is metadata.
+- Trebuchet MS Bold Italic Version 5.00x (×1): not an answer: Bold Italic is a style of a family, which is excluded.
+- Trebuchet MS Bold Version 5.00x (×1): not an answer: Bold is a weight of a family, which is excluded.
+- Trebuchet MS Italic Version 5.00x (×1): not an answer: Italic is a style of a family, which is excluded.
+- Trebuchet MS Version 5.00x (×1): the model's name 'Trebuchet MS' is already in the bank: Trebuchet MS is a well-known Microsoft family; the version string is metadata.
+- Tsukushi A Round Gothic Bold 15.0d1e1 (×1): not an answer: Bold is a weight of a family, which is excluded.
+- Tsukushi A Round Gothic Regular 15.0d1e1 (×1): not an answer: Regular is a weight of a family, which is excluded.
+- Tsukushi B Round Gothic Bold 15.0d1e2 (×1): not an answer: Bold is a weight of the Tsukushi B Round Gothic family, which the prompt excludes as a separate answer.
+- Tsukushi B Round Gothic Regular 15.0d1e2 (×1): not an answer: Regular is a style of the Tsukushi B Round Gothic family, which the prompt excludes as a separate answer.
+- Tw Cen MT 13.0d1e2 (×1): **to the Inbox** as Tw Cen MT (race): Tw Cen MT is a real Monotype sans-serif family shipped with Microsoft Office; the version suffix is build noise.
+- Tw Cen MT Bold 13.0d1e2 (×1): not an answer: Bold is a weight of the Tw Cen MT family, which the prompt excludes as a separate answer.
+- Tw Cen MT Bold Italic 13.0d1e2 (×1): not an answer: Bold Italic is a weight and style of the Tw Cen MT family, which the prompt excludes as a separate answer.
+- Tw Cen MT Italic 13.0d1e2 (×1): not an answer: Italic is a style of the Tw Cen MT family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho N-B [ 6 ] (×1): not an answer: The -B suffix is a bold weight of the UD Digi Kyokasho N family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho N-R [ 6 ] (×1): not an answer: The -R suffix is a regular weight of the UD Digi Kyokasho N family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho NK-B [ 6 ] (×1): not an answer: The -B suffix is a bold weight of the UD Digi Kyokasho NK family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho NK-R [ 6 ] (×1): not an answer: The -R suffix is a regular weight of the UD Digi Kyokasho NK family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho NP-B [ 6 ] (×1): not an answer: The -B suffix is a bold weight of the UD Digi Kyokasho NP family, which the prompt excludes as a separate answer.
+- UD Digi Kyokasho NP-R [ 6 ] (×1): not an answer: The -R suffix is a regular weight of the UD Digi Kyokasho NP family, which the prompt excludes as a separate answer.
+- Unified Canadian Aboriginal Syllabics (×1): not an answer: This is a Unicode block name, not a typeface.
+- United States (×1): not an answer: This is a country name, not a typeface.
+- Verdana Bold Italic Version 5.01x (×1): not an answer: Bold Italic is a weight and style of the Verdana family, which the prompt excludes as a separate answer.
+- Verdana Bold Version 5.01x (×1): not an answer: Bold is a weight of the Verdana family, which the prompt excludes as a separate answer.
+- Verdana Italic Version 5.01x (×1): not an answer: Italic is a style of the Verdana family, which the prompt excludes as a separate answer.
+- Verdana Version 5.01x (×1): the model's name 'Verdana' is already in the bank: Verdana is a well-known Microsoft sans-serif family; the version suffix is build noise.
+- Vision (×1): not an answer: This is a generic word, not a recognised typeface.
+- Waseem Light 13.0d1e2 (×1): not an answer: Light is a weight of the Waseem family, which the prompt excludes as a separate answer.
+- Waseem Regular 13.0d1e2 (×1): not an answer: Regular is a style of the Waseem family, which the prompt excludes as a separate answer.
+- Watch (×1): not an answer: This is a generic word, not a typeface.
+- Wawati SC Regular 13.0d1e2 (×1): not an answer: Regular is a style of the Wawati SC family, which the prompt excludes as a separate answer.
+- Wawati TC Regular 15.0d1e3 (×1): not an answer: Regular is a style of the Wawati TC family, which the prompt excludes as a separate answer.
+- Webdings Version 5.00x (×1): the model's name 'Webdings' is already in the bank: Webdings is a real Microsoft symbol font, the sibling of Wingdings; the version suffix is build noise.
+- Weibei SC Bold 13.0d2e2 (×1): **to the Inbox** as Weibei SC (race): A macOS Simplified Chinese brush-style font family; the weight and version suffix are not part of the name.
+- Weibei TC Bold 13.0d2e2 (×1): **to the Inbox** as Weibei TC (race): The Traditional Chinese counterpart of the macOS Weibei family; the weight and version suffix are not part of the name.
+- Wingdings 2 Version 1.55x (×1): the model's name 'Wingdings 2' is already in the bank: A Microsoft symbol font in the Wingdings family; the version suffix is not part of the name.
+- Wingdings 3 Version 1.55x (×1): the model's name 'Wingdings 3' is already in the bank: A Microsoft symbol font in the Wingdings family; the version suffix is not part of the name.
+- Wingdings Version 5.00x (×1): the model's name 'Wingdings' is already in the bank: The well-known Microsoft symbol font; the version suffix is not part of the name.
+- Xingkai SC Bold 17.0d1e3 (×1): **to the Inbox** as Xingkai SC (race): A macOS Simplified Chinese calligraphic font family; the weight and version suffix are not part of the name.
+- Xingkai SC Light 17.0d1e3 (×1): the model's name 'Xingkai SC' is **in the Inbox only: still rejected in play**: A macOS Simplified Chinese calligraphic font family; the weight and version suffix are not part of the name.
+- Xingkai TC Bold 17.0d1e3 (×1): **to the Inbox** as Xingkai TC (race): The Traditional Chinese counterpart of the macOS Xingkai family; the weight and version suffix are not part of the name.
+- Xingkai TC Light 17.0d1e3 (×1): the model's name 'Xingkai TC' is **in the Inbox only: still rejected in play**: The Traditional Chinese counterpart of the macOS Xingkai family; the weight and version suffix are not part of the name.
+- Yaziji Regular 13.0d1e4 (×1): **to the Inbox** as Yaziji (heisenbug): A macOS Chinese font family; the style and version suffix are not part of the name.
+- YuGothic Bold 17.0d1e1 (×1): the model's name 'Yu Gothic' is already in the bank: The Japanese Windows sans-serif font family; the weight and version suffix are not part of the name.
+- YuGothic Medium 17.0d1e1 (×1): the model's name 'Yu Gothic' is already in the bank: The Japanese Windows sans-serif font family; the weight and version suffix are not part of the name.
+- YuKyokasho Bold 17.0d1e1 (×1): **to the Inbox** as Yu Kyokasho (heisenbug): A Japanese textbook-style Windows font family; the weight and version suffix are not part of the name.
+- YuKyokasho Medium 17.0d1e1 (×1): the model's name 'Yu Kyokasho' is **in the Inbox only: still rejected in play**: A Japanese textbook-style Windows font family; the weight and version suffix are not part of the name.
+- YuKyokasho Yoko Bold 17.0d1e1 (×1): **to the Inbox** as Yu Kyokasho Yoko (heisenbug): A horizontal-writing variant family of Yu Kyokasho; the weight and version suffix are not part of the name.
+- YuKyokasho Yoko Medium 17.0d1e1 (×1): the model's name 'Yu Kyokasho Yoko' is **in the Inbox only: still rejected in play**: A horizontal-writing variant family of Yu Kyokasho; the weight and version suffix are not part of the name.
+- YuMincho +36p Kana Demibold 17.0d1e1 (×1): **to the Inbox** as Yu Mincho +36p Kana (heisenbug): A Japanese Windows serif font family variant; the weight and version suffix are not part of the name.
+- YuMincho +36p Kana Extrabold 17.0d1e1 (×1): the model's name 'Yu Mincho +36p Kana' is **in the Inbox only: still rejected in play**: A Japanese Windows serif font family variant; the weight and version suffix are not part of the name.
+- YuMincho +36p Kana Medium 17.0d1e1 (×1): the model's name 'Yu Mincho +36p Kana' is **in the Inbox only: still rejected in play**: A Japanese Windows serif font family variant; the weight and version suffix are not part of the name.
+- YuMincho Demibold 17.0d1e1 (×1): the model's name 'Yu Mincho' is already in the bank: The Japanese Windows serif font family; the weight and version suffix are not part of the name.
+- YuMincho Extrabold 17.0d1e1 (×1): the model's name 'Yu Mincho' is already in the bank: The Japanese Windows serif font family; the weight and version suffix are not part of the name.
+- YuMincho Medium 17.0d1e1 (×1): the model's name 'Yu Mincho' is already in the bank: The Japanese Windows serif font family; the weight and version suffix are not part of the name.
+- Yuanti SC Bold 17.0d1e4 (×1): **to the Inbox** as Yuanti SC (heisenbug): A macOS Simplified Chinese rounded font family; the weight and version suffix are not part of the name.
+- Yuanti SC Light 17.0d1e4 (×1): the model's name 'Yuanti SC' is **in the Inbox only: still rejected in play**: A macOS Simplified Chinese rounded font family; the weight and version suffix are not part of the name.
+- Yuanti SC Regular 17.0d1e4 (×1): the model's name 'Yuanti SC' is **in the Inbox only: still rejected in play**: A macOS Simplified Chinese rounded font family; the weight and version suffix are not part of the name.
+- Yuanti TC Bold 17.0d1e4 (×1): not an answer: A bold weight of a real family with a version string appended; individual weights are not accepted.
+- Yuanti TC Light 17.0d1e4 (×1): not an answer: A light weight of a real family with a version string appended; individual weights are not accepted.
+- Yuanti TC Regular 17.0d1e4 (×1): not an answer: A regular style of a real family with a version string appended; individual styles are not accepted.
+- Yuppy SC Regular 13.0d1e1 (×1): not an answer: A regular style of a real family with a version string appended; individual styles are not accepted.
+- Yuppy TC Regular 13.0d1e1 (×1): not an answer: A regular style of a real family with a version string appended; individual styles are not accepted.
+- Zapf Dingbats 13.0d1e2 (×1): the model's name 'Zapf Dingbats' is already in the bank: A standard PostScript symbol font, with a trailing version string ignored.
+- Zapfino 18.0d1e2 (×1): the model's name 'Zapfino' is already in the bank: A well-known Apple calligraphic font, with a trailing version string ignored.
+- Zawra Bold 13.0d1e5 (×1): **to the Inbox** (judge unsure) as Zawra Bold (race): Not recognised as a font family; the bold weight is also excluded even if the family is real.
+- Zawra Heavy 13.0d1e5 (×1): **to the Inbox** (judge unsure) as Zawra Heavy (race): Not recognised as a font family; the heavy weight is also excluded even if the family is real.
+- bitmapped glyphs (×1): not an answer: A generic description of glyph rendering, not a named typeface.
+- bytes (×1): not an answer: A unit of data, not a typeface.
+- changing directories (×1): not an answer: A shell operation, not a typeface.
+- character repertoire (×1): not an answer: A character-set concept, not a typeface.
+- characters (×1): not an answer: A generic term, not a typeface.
+- code points (×1): not an answer: A character-encoding concept, not a typeface.
+- codepoint (×1): not an answer: A character-encoding concept, not a typeface.
+- computer (×1): not an answer: A generic machine, not a typeface.
+- computer font (×1): not an answer: A generic category, not a named typeface.
+- display (×1): not an answer: A generic term, not a typeface.
+- distributed (×1): not an answer: A generic term, not a typeface.
+- dynamic list (×1): not an answer: A data structure, not a typeface.
+- editing the page (×1): not an answer: An activity, not a typeface.
+- fat face (×1): not an answer: A style classification of Didone-type faces, not a named font family.
+- first edition of Windows (×1): not an answer: An operating-system release, not a typeface.
+- font family (×1): not an answer: A general concept, not a named typeface.
+- free/open source (×1): not an answer: A software licensing category, not a typeface.
+- freeware (×1): not an answer: A software distribution category, not a typeface.
+- general references (×1): not an answer: Wikipedia page text, not a typeface.
+- glyphs (×1): not an answer: A general typographic concept, not a named typeface.
+- iPad (×1): not an answer: An Apple device, not a typeface.
+- iPhone (×1): not an answer: An Apple device, not a typeface.
+- improve this article (×1): not an answer: Wikipedia page text, not a typeface.
+- inline citations (×1): not an answer: Wikipedia page text, not a typeface.
+- install and remove fonts (×1): not an answer: An action, not a typeface name.
+- introducing (×1): not an answer: An ordinary word, not a typeface.
+- kerning pairs (×1): not an answer: A typographic concept, not a named typeface.
+- link removed (×1): not an answer: Wikipedia page text, not a typeface.
+- list (×1): not an answer: An ordinary word or data structure, not a typeface.
+- minus sign (×1): not an answer: A single character, not a named typeface.
+- modular (×1): not an answer: An ordinary adjective, not a named typeface.
+- monospaced (×1): not an answer: A font category, not a named typeface.
+- monospaced fonts (×1): not an answer: A font category, not a named typeface.
+- printing (×1): not an answer: An activity, not a typeface.
+- reliable sources (×1): not an answer: Wikipedia page text, not a typeface.
+- reverse-contrast (×1): not an answer: A style description, not a named typeface.
+- runt (×1): not an answer: A typesetting term for a short line, not a typeface.
+- sans-serif (×1): not an answer: A generic font category, not a specific named typeface.
+- script (×1): not an answer: A generic font category, not a specific named typeface.
+- shareware (×1): not an answer: A software distribution category, not a typeface.
+- signing in (×1): not an answer: An action, not a typeface.
+- slab serif (×1): not an answer: A style category of typeface, not a named font family.
+- text figures (×1): not an answer: A typographic feature (old-style numerals), not a font.
+- traditional point-size names (×1): not an answer: A historical naming system for type sizes, not a typeface.
+- typefaces (×1): not an answer: A generic term for the category, not a named font.
+- typesetting (×1): not an answer: The process of arranging type, not a font.
+- unicode-5.1 (×1): not an answer: A Unicode version identifier, not a font.
+- variable font (×1): not an answer: A font technology or format, not a named font family.
+- writing system (×1): not an answer: A script or language system, not a font.
+- x-height (×1): not an answer: A typographic metric, not a font.
+-  Apple (×1): not an answer: The Apple logo private-use character plus a company name, not a named typeface.

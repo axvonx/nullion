@@ -1,0 +1,145 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-perf-event · Name a Linux perf event
+- ACCESS RESTRICTIONS · ×1
+- ARBITRARY PMUS · ×1
+- Additional Resources · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- All development-process docs · ×1
+- Arguments · ×1
+- BUGS · ×1
+- Boot-time tracing · ×1
+- Build system · ×1
+- COLOPHON · ×1
+- CONFORMING TO · ×1
+- CPU architectures · ×1
+- Code of conduct · ×1
+- Core API · ×1
+- Core Tracing Frameworks · ×1
+- DESCRIPTION · ×1
+- Development process · ×1
+- Development tools · ×1
+- Driver APIs · ×1
+- ERRORS · ×1
+- EVENT GROUPS · ×1
+- EVENT MODIFIERS · ×1
+- EVENT QUALIFIERS · ×1
+- EXAMPLE · ×1
+- Event Histograms · ×1
+- Event Tracing · ×1
+- Event Tracing and Analysis · ×1
+- Event Tracing and Analysis Event Tracing · ×1
+- Fault injection · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- Gitiles · ×1
+- Hacking guide · ×1
+- Hardware and Performance Tracing · ×1
+- Histogram Design Notes · ×1
+- INTEL AUTO COUNTER RELOAD SUPPORT · ×1
+- Introduction to Tracing · ×1
+- LEADER SAMPLING · ×1
+- Licensing rules · ×1
+- Linux/UNIX system programming training · ×1
+- Livepatching · ×1
+- Locking · ×1
+- MMAP layout · ×1
+- MSR Trace Events · ×1
+- Maintainer handbook · ×1
+- Michael Kerrisk · ×1
+- NAME · ×1
+- NMI Trace Events · ×1
+- NOTES · ×1
+- OPTIONS · ×1
+- Overflow handling · ×1
+- PARAMETERIZED EVENTS · ×1
+- PER SOCKET PMUS · ×1
+- Page source · ×1
+- Privacy · ×1
+- RATIO-TO-PREV EVENT TERM · ×1
+- RAW HARDWARE EVENT DESCRIPTOR · ×1
+- RETURN VALUE · ×1
+- Reading results · ×1
+- Reporting issues · ×1
+- Return to Main Contents · ×1
+- Rust · ×1
+- SYNOPSIS · ×1
+- Show Source · ×1
+- Sphinx 5.3.0 · ×1
+- Submitting patches · ×1
+- Subsystem Trace Points · ×1
+- Subsystems · ×1
+- TOOL/HWMON EVENTS · ×1
+- TRACING · ×1
+- Terms · ×1
+- Testing guide · ×1
+- The Linux Kernel · ×1
+- The Linux Programming Interface · ×1
+- Tracing · ×1
+- Tracing Introduction to Tracing · ×1
+- Translations · ×1
+- Unsorted documentation · ×1
+- User-Space Tracing · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- Using prctl · ×1
+- Using the Linux Kernel Tracepoints · ×1
+- VERSION · ×1
+- Writing documentation · ×1
+- X · ×1
+- android · ×1
+- asm/unistd.h · ×1
+- common · ×1
+- dynamically creating kprobe and kretprobe event definitions · ×1
+- dynamically creating synthetic event definitions · ×1
+- e113eb454e92 · ×1
+- epoll · ×1
+- exec · ×1
+- execve · ×1
+- fcntl · ×1
+- file · ×1
+- fork · ×1
+- ftrace · ×1
+- here · ×1
+- http://www.intel.com/sdm/ · ×1
+- https://bugzilla.kernel.org/show_bug.cgi?id=206537 · ×1
+- https://perf.wiki.kernel.org/index.php/Main_Page · ×1
+- include · ×1
+- ioctl · ×1
+- jambit GmbH · ×1
+- json · ×1
+- kernel · ×1
+- linux · ×1
+- linux/hw_breakpoint.h · ×1
+- linux/perf_event.h · ×1
+- man-pages · ×1
+- man2html · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- mlock · ×1
+- mmap · ×1
+- open · ×1
+- perf · ×1
+- perf-evlist · ×1
+- perf-record · ×1
+- perf-stat · ×1
+- perf-top · ×1
+- perf_event ioctl calls · ×1
+- perf_event related configuration files · ×1
+- poll · ×1
+- prctl · ×1
+- printf · ×1
+- rdpmc instruction · ×1
+- select · ×1
+- stdio.h · ×1
+- stdlib.h · ×1
+- string.h · ×1
+- sys/ioctl.h · ×1
+- syscall · ×1
+- the low-level “dynevent_cmd” API · ×1
+- tracing synthetic events from in-kernel code · ×1
+- txt · ×1
+- uapi · ×1
+- unistd.h · ×1
+

@@ -1,0 +1,74 @@
+{
+ "bitflip": {
+  "name": "__debug__",
+  "why": "oddity: __debug__ is the only non-keyword name that is a SyntaxError to assign to, and running Python with -O sets it to False and compiles away `if __debug__:` blocks and asserts."
+ },
+ "womm": [],
+ "womm_none": "the sceptic dropped every proposed pick (below)",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Ellipsis",
+    "why": "first: Ellipsis and extended slicing were added to Python at the request of the Numeric (NumPy's predecessor) community for multidimensional array slicing such as a[..., 0]."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Ellipsis",
+    "kind": "insider",
+    "why": "Some insiders name the ... literal to show they know it is a singleton object, but few players have a reputation for doing so."
+   },
+   {
+    "name": "memoryview",
+    "kind": "insider",
+    "why": "Experts bring up the buffer protocol to signal low-level knowledge, but it is too mainstream to be a clear in-joke."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A built-in constant in the builtins module, listed in scope sub-kind constants and documented on the Built-in Constants page.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "__debug__ is True unless Python runs with -O, the compiler removes `if __debug__:` blocks and assert statements under -O, and assigning to it is a SyntaxError even though it is not a keyword.",
+   "why": "Strongest case against: it is a dunder name, so it may look like a magic attribute rather than a built-in, and assert-savvy players may know it. But the scope explicitly includes it, it is a documented constant, and almost no player types a dunder when asked for a built-in."
+  },
+  "contenders": [
+   {
+    "name": "__debug__",
+    "member": true,
+    "member_why": "A built-in constant documented on the Built-in Constants page.",
+    "kind": "oddity",
+    "famous_for": "__debug__ is the only non-keyword name that is a SyntaxError to assign to, and running Python with -O sets it to False and compiles away `if __debug__:` blocks and asserts.",
+    "why": "It is a dunder that hides behind assert, so players almost never think of it as a built-in."
+   },
+   {
+    "name": "Ellipsis",
+    "member": true,
+    "member_why": "A built-in constant, the singleton written as the literal `...`.",
+    "kind": "first",
+    "famous_for": "Ellipsis and extended slicing were added to Python at the request of the Numeric (NumPy's predecessor) community for multidimensional array slicing such as a[..., 0].",
+    "why": "Players write `...` as a placeholder but rarely know its name, Ellipsis."
+   },
+   {
+    "name": "NotImplemented",
+    "member": true,
+    "member_why": "A built-in constant returned by binary special methods to signal an unsupported operand.",
+    "kind": "cautionary",
+    "famous_for": "NotImplemented is often confused with NotImplementedError, and because it was truthy, Python 3.9 deprecated using it in a boolean context and Python 3.14 made that a TypeError.",
+    "why": "Players who know it usually type NotImplementedError; the constant itself is seldom named."
+   }
+  ],
+  "recommended": "__debug__",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "NotImplemented",
+   "kind": "insider",
+   "why": "Show-offs type it to flag they know the NotImplemented versus NotImplementedError gotcha from operator overloading, which textbooks rarely cover.",
+   "sceptic": "Strongest case against: it is a mid-depth built-in constant that Python players who know operator overloading type sincerely, and the NotImplemented vs NotImplementedError mix-up is a known gotcha rather than a widely recognised in-joke or shibboleth, so it has no nameable reputation as THE clever answer; the case held."
+  }
+ ]
+}

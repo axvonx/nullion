@@ -1,0 +1,392 @@
+# Missed-guess triage: streaming-device.md (2026-12-06)
+
+## streaming-device · Name a TV streaming box or media player device
+
+- 4K resolution (×1): not an answer: A display resolution, not a device.
+- ARM architecture (×1): not an answer: A processor architecture, not a set-top box or stick.
+- AT&T U-verse (×1): not an answer: A TV service brand rather than a named line of set-top boxes or sticks.
+- ATI Theater Cards (×1): not an answer: PC add-in TV tuner cards, not set-top boxes or sticks.
+- AV receiver (×1): not an answer: A generic hardware category, not a named product line.
+- Amarok (×1): not an answer: A music player application, not a device.
+- Amazon (×1): not an answer: A company name, not a named device line.
+- Amazon UK (×1): not an answer: A regional storefront of a company, not a device.
+- Amazon Video (×1): not an answer: A streaming service, not a device.
+- Amazon.com (×1): not an answer: A website and company, not a device.
+- Android (×1): not an answer: A mobile operating system, not a set-top box.
+- Android TV (×1): not an answer: A smart-TV operating system, which is excluded.
+- Apple (×1): not an answer: A company name, not a named device line.
+- Apple Pippin (×1): not an answer: A game console and multimedia platform, which is excluded.
+- ArcSoft (×1): not an answer: A software company, not a device.
+- ArcSoft TotalMedia Theatre (×1): not an answer: PC media software, not a device.
+- Archived (×1): not an answer: Not a device name.
+- Arctic (×1): not an answer: A hardware cooling brand, not a media device.
+- Arris (×1): not an answer: A company name, not a named device line.
+- Asus (×1): not an answer: A company name, not a named device line.
+- Asus Cube (×1): not an answer: Unsure whether this is a media streamer, so it is not accepted.
+- Audacious (×1): not an answer: An audio player application, not a device.
+- Audio players (×1): not an answer: A generic category, not a named device.
+- AudioFi Reviews of wireless players (×1): not an answer: A review website, not a device.
+- BCE Inc (×1): not an answer: A telecom holding company, not a device.
+- BT Group (×1): not an answer: A UK telecom company, not a named line of set-top boxes or sticks.
+- Baudline (×1): not an answer: Signal-analysis software, not a media player device.
+- BeoutQ (×1): not an answer: A pirate IPTV service, not a named line of set-top boxes.
+- Beyond TV (×1): not an answer: PC DVR software from SnapStream, not a set-top box or stick.
+- Bloomberg (×1): not an answer: A media and financial data company, not a streaming device.
+- Blu-ray (×1): not an answer: An optical disc format, not a named line of streaming or playback boxes.
+- Blu-ray disc (×1): not an answer: An optical disc, not a device.
+- Blue Ridge (×1): not an answer: A mountain range, not a computing device.
+- Bluetooth (×1): not an answer: A wireless protocol standard, not a media player device.
+- Broadband (×1): not an answer: A general class of internet connection, not a device.
+- CD Player (×1): not an answer: A generic device category, not a named line, and it is a portable or audio player rather than a TV box.
+- CDs (×1): not an answer: An optical disc medium, not a device.
+- CNET Editors' Best Network Music Players (×1): not an answer: A CNET article title, not a named device.
+- Canadian copyright law (×1): not an answer: A legal framework, not a device.
+- Canal Digital (×1): not an answer: A Nordic pay-TV operator, a company rather than a named line of boxes.
+- Category:Media players (×1): not an answer: A wiki category label, not a device.
+- Category:Video storage players (×1): not an answer: A wiki category label, not a device.
+- Charter Spectrum (×1): not an answer: A cable ISP and service brand, not a named line of boxes.
+- Chumby (×1): not an answer: A networked bedside widget device, not a TV set-top box or stick.
+- Cisco Systems (×1): not an answer: A networking company; the guess names the company, not a named box line.
+- Clementine (×1): not an answer: A music player application, not a hardware device.
+- Cogeco (×1): not an answer: A Canadian cable company, not a named device line.
+- Cogeco [ 28 ] (×1): not an answer: A citation artifact attached to a company name, not a device.
+- Comcast Xfinity (×1): **to the Inbox** as Xfinity X1 (leak): Xfinity X1 and Xfinity Flex are named Comcast lines of cable set-top boxes with streaming, though fairly few players would name them.
+- Commercial (×1): not an answer: A generic word, not a device.
+- Commercial skipping (×1): not an answer: A TV-recording practice, not a named device.
+- Comparison of USB TV tuner sticks (×1): not an answer: A Wikipedia comparison article, not a single named device.
+- Comparison of audio player software (×1): not an answer: A comparison article about software, not a device.
+- Comparison of digital media players (×1): not an answer: A comparison list article, not a named device.
+- Comparison of streaming media software (×1): not an answer: A comparison article about software, not a device.
+- Comparison of video player software (×1): not an answer: A comparison article about software, not a device.
+- Connect Player (×1): not an answer: Unsure of any TV-connected device by this name.
+- Connected media player (×1): not an answer: A generic category, not a named product line.
+- Copyright (×1): not an answer: A legal concept, not a device.
+- Cord-cutting (×1): not an answer: A consumer trend of dropping cable, not a device.
+- Core Pocket Media Player (×1): not an answer: Unsure whether this is a TV-connected box or stick.
+- Crackle (×1): not an answer: A streaming video service, not a device.
+- Cross-platform (×1): not an answer: A general software term, not a device.
+- DBox2 (×1): **to the Inbox** as dBox2 (leak): A Linux-based DVB set-top box for TVs, sold mainly in Germany.
+- DVB Dream (×1): not an answer: DVB software for PCs, not a set-top box.
+- DVBViewer (×1): not an answer: PC software for watching DVB TV, not a device.
+- DVD Player (×1): not an answer: A generic device category, not a named product line.
+- DVD players (×1): not an answer: A generic device category, not a named product line.
+- Dazzle (×1): not an answer: Unsure of any Dazzle TV streaming box or stick.
+- DeaDBeeF (×1): not an answer: An audio player for desktop Linux, not a TV device.
+- Dell MediaDirect (×1): not an answer: Unsure whether this is a real Dell TV media device.
+- Digital Living Network Alliance (×1): not an answer: A standards organization, not a device.
+- Digital audio receiver (×1): not an answer: A generic device category, not a named product line.
+- Digital media adapter (×1): not an answer: A generic device category, not a named product line.
+- Digital media connect (×1): not an answer: Unsure of any named device by this name.
+- Digital media extender (×1): not an answer: Generic device category, not a named product line.
+- Digital media hub (×1): not an answer: Generic device category, not a named product line.
+- Digital media player (×1): not an answer: Generic device category, not a named product line.
+- Digital media players (×1): not an answer: Generic device category, not a named product line.
+- Digital media receiver (×1): not an answer: Generic device category, not a named product line.
+- Digital media renderer (×1): not an answer: Generic UPnP/DLNA term, not a named product line.
+- Digital media streamer (×1): not an answer: Generic device category, not a named product line.
+- Digital video receiver (×1): not an answer: Generic device category, not a named product line.
+- Digital video recorder (×1): not an answer: Generic term for the DVR category, not a named product line.
+- Digital video recorders (×1): not an answer: Generic term for the DVR category, not a named product line.
+- Digital video streamer (×1): not an answer: Generic device category, not a named product line.
+- DirecTV (×1): not an answer: Satellite TV service brand rather than a named box line.
+- Dish Network (×1): not an answer: Satellite TV service brand rather than a named box line.
+- Disney Channel (×1): not an answer: A TV channel, not a device.
+- DivX Player (×1): not an answer: Software media player, not a set-top box or stick line.
+- Dolby Atmos (×1): not an answer: Audio format, not a device.
+- Dolby Vision (×1): not an answer: Video format, not a device.
+- Edge (×1): not an answer: Web browser, not a media device.
+- Electric Jukebox (×1): not an answer: Not a streaming or TV media device.
+- Elgato (×1): not an answer: Hardware maker known for capture devices, not a named TV streaming box line.
+- Emby (×1): not an answer: Media server software, not a set-top box or stick line.
+- Encore Play (×1): not an answer: Unable to identify a known TV streaming box by this name.
+- Energy Star (×1): not an answer: Efficiency certification program, not a device.
+- Ethernet (×1): not an answer: Networking standard, not a media device.
+- European Court of Justice (×1): not an answer: A court, not a device.
+- Exaile (×1): not an answer: Music player software, not a set-top box or stick.
+- EyeTV (×1): **to the Inbox** as Elgato EyeTV (leak): EyeTV Netstream is a network TV tuner and streamer line, and EyeTV hardware works as a DVR.
+- FX Now (×1): not an answer: A streaming app from FX Networks, not a device.
+- Fast Ethernet (×1): not an answer: A networking standard, not a media device.
+- Federal Communications Commission (×1): not an answer: A US regulatory agency.
+- Federal Court of Appeal (×1): not an answer: A court, not a device.
+- Federation Against Copyright Theft (×1): not an answer: An anti-piracy organisation, not a device.
+- Firefox OS (×1): not an answer: A mobile and smart-TV operating system, which the prompt excludes.
+- Flixster (×1): not an answer: A movie social app and website, not a device.
+- Fox Now (×1): not an answer: A streaming app from Fox, not a device.
+- Free software (×1): not an answer: A general software concept, not a device.
+- Free software audio players (×1): not an answer: A software category, not a device.
+- Freebox (×1): **to the Inbox** as Freebox (race): Free's French ISP set-top box line streams TV and includes DVR models.
+- Freesat+ (×1): **to the Inbox** as Freesat+ (race): A UK satellite set-top box line with built-in DVR recording.
+- Freeware (×1): not an answer: A software licensing category, not a device.
+- Front Row (×1): not an answer: Apple's media centre software, not a box or stick.
+- GNOME Videos (×1): not an answer: Desktop video player software (Totem), not a device.
+- GOM Player (×1): not an answer: Desktop media player software, not a device.
+- GeeXboX (×1): not an answer: A media-centre Linux distribution, which is software rather than a named device line.
+- Google (×1): not an answer: A company, not a device.
+- Google Assistant (×1): not an answer: A voice assistant, not a device.
+- Google Chromecast /Nexus Player (×1): **to the Inbox** as Google Chromecast / Nexus Player (off-by-one): Chromecast is a streaming stick and Nexus Player is a streaming set-top box, both named Google media devices.
+- Google Play (×1): not an answer: An app and content store, not a device.
+- Google TV (×1): not an answer: The platform name, which the prompt treats as a smart-TV OS and therefore excludes; unsure, so false.
+- Google TV 2010–2014 (×1): not an answer: Names a platform era rather than a specific device line; unsure, so false.
+- Grande (×1): not an answer: No known set-top box or stick by this name; it is most likely an ISP or unrelated term.
+- Grande [ 26 ] (×1): not an answer: Contains a citation artifact and does not name a device.
+- Groove Music (×1): not an answer: A desktop music software app, not a set-top box or stick.
+- Guayadeque (×1): not an answer: A desktop music player program, not a TV device.
+- HBO GO (×1): not an answer: A streaming service app, not a hardware device.
+- HBO Max (×1): not an answer: A streaming service, not a hardware device.
+- HD Media Player (×1): not an answer: A generic description rather than a named product line.
+- HDD media player (×1): not an answer: A generic description rather than a named product line.
+- HDHomeRun (×1): **to the Inbox** as HDHomeRun (race): SiliconDust's network TV tuner line, used to stream and record TV, often with DVR software.
+- HarmonyOS (×1): not an answer: An operating system, and smart-TV operating systems are excluded.
+- Hauppauge Computer Works WinTV PVR Cards (×1): not an answer: These are PC expansion cards for recording TV, not set-top boxes or sticks.
+- Helix (×1): not an answer: RealNetworks' server and player software, not a TV device.
+- HiFi (×1): not an answer: A generic audio term, not a named TV media device.
+- High Court of Justice (×1): not an answer: A legal body, not a device.
+- History Channel (×1): not an answer: A television channel, not a media player device.
+- Home cinema (×1): not an answer: A generic concept, not a named device.
+- Home theater PC (×1): not an answer: A generic category of computer, not a named product line.
+- HomeRF (×1): not an answer: A wireless networking standard, not a media device.
+- Hopper (×1): **to the Inbox** as Hopper (leak): DISH's Hopper is a named line of satellite DVR set-top boxes.
+- Hours (×1): not an answer: Not a recognized device name.
+- Hours HD (×1): not an answer: Not a recognized device name.
+- Hours HD/SD (×1): not an answer: Not a recognized device name.
+- Hughes (×1): not an answer: A company name without a specific named line of TV boxes or sticks.
+- Hulu (×1): not an answer: A streaming service, not a hardware device.
+- Humax (×1): **to the Inbox** as Humax (race): Humax is a manufacturer with named set-top box and PVR/DVR lines.
+- Hybrid Broadcast Broadband TV (×1): not an answer: HbbTV is a broadcasting standard, not a named line of set-top boxes or sticks.
+- IEEE 802.11a (×1): not an answer: This is a Wi-Fi radio standard, not a media device.
+- ISO images (×1): not an answer: ISO images are disc image files, not devices.
+- IceTV (×1): **to the Inbox** as IceTV (leak): IceTV sold named Australian set-top DVR recorders alongside its guide service.
+- InstantTV (×1): not an answer: I am unsure of a named set-top box or stick by this name.
+- Intel Developer Forum (×1): not an answer: This was a conference, not a device.
+- InterActual Player (×1): not an answer: This was desktop DVD playback software, not a set-top box or stick.
+- JRiver Media Center (×1): not an answer: This is media software for computers, not a set-top box or stick.
+- Jellyfin (×1): not an answer: Jellyfin is media server software, not a set-top box or stick.
+- JuK (×1): not an answer: JuK is a KDE music player application, not a device.
+- KMPlayer (×1): not an answer: KMPlayer is desktop video player software, not a device.
+- Kaffeine (×1): not an answer: Kaffeine is desktop media player software, not a device.
+- Kodi (×1): not an answer: Kodi is media player software, though it runs on set-top boxes; it is not a device line itself.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia maintenance boilerplate, not an answer.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not an answer.
+- LibreELEC (×1): not an answer: LibreELEC is an operating system for media boxes, not a device line.
+- Lifetime (×1): not an answer: Lifetime is a TV channel, not a device.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a device line.
+- LinuxMCE (×1): not an answer: LinuxMCE is home automation software, not a device line.
+- List of microconsoles (×1): not an answer: This is a Wikipedia list title, not a device.
+- List of smart TV platforms (×1): not an answer: This is a Wikipedia list title and smart-TV platforms are excluded.
+- Lists (×1): not an answer: This is a generic word, not a device.
+- Little Smart Box (×1): not an answer: I am unsure of a named set-top box or stick by this name.
+- Livestreamed news (×1): not an answer: This is a type of content, not a device.
+- Logitech (×1): not an answer: Logitech is a manufacturer, not a named line of set-top boxes or sticks.
+- M-Card (×1): not an answer: Not a recognized named TV streaming box or media player line.
+- MPEG-4 Part 2 (×1): not an answer: A video codec standard, not a device.
+- MPSoC (×1): not an answer: A multiprocessor system-on-chip architecture, not a media device.
+- MPlayer (×1): not an answer: A software media player, not a set-top box or stick.
+- MPlayer / mpv (×1): not an answer: Software media players, not set-top boxes or sticks.
+- Mac Mini (×1): not an answer: A desktop computer, not a dedicated TV streaming box.
+- Maker (×1): not an answer: Not a named media device.
+- Manbang (×1): not an answer: Not a recognized named TV box line.
+- Manufacturer (×1): not an answer: A generic role, not a named device.
+- Media Extender (×1): not an answer: A generic device category, not a named product line.
+- Media Go (×1): not an answer: Sony PSP media management software, not a TV device.
+- Media Player Classic (×1): not an answer: A Windows software media player, not a device.
+- Media Regulator (×1): not an answer: Not a recognized device; regulators are organizations.
+- Media center applications (×1): not an answer: A generic software category, not a named device.
+- Media player software (×1): not an answer: A generic software category, not a device.
+- Media server (×1): not an answer: A generic role or category, not a named device.
+- MediaMonkey (×1): not an answer: A music management software application, not a device.
+- MediaPortal (×1): not an answer: A software home theater frontend, not a device.
+- Mediaroom (×1): **to the Inbox** as Mediaroom (leak): Microsoft's IPTV platform with set-top boxes deployed by operators.
+- Microsoft (×1): not an answer: A company name, not a named device.
+- Microsoft Movies & TV (×1): not an answer: A software app, not a device.
+- Microsoft Xbox (×1): not an answer: A game console, which the prompt excludes.
+- Miro (×1): not an answer: A software video player, not a device.
+- MoCA (×1): not an answer: A networking standard, not a media device.
+- Mobile (×1): not an answer: A generic word, not a named device.
+- Mod4Win (×1): not an answer: A Windows window-manager utility, not a TV box or media player.
+- Model (×1): not an answer: Generic word, not a named device line.
+- Monsoon HAVA (×1): not an answer: A video capture card, not a set-top box or stick, and unsure it is a media player.
+- Motion JPEG (×1): not an answer: A video codec, not a device.
+- Motorola (×1): not an answer: A manufacturer, not a named product line.
+- Movies Anywhere (×1): not an answer: A digital movie locker service, not a device.
+- Mpg123 (×1): not an answer: An MP3 decoder software library, not a device.
+- Muine (×1): not an answer: A GNOME music player application, not a device.
+- Music (×1): not an answer: Generic word, not a named device line.
+- Music Player Daemon (×1): not an answer: A music server software, not a device.
+- Music on Console (×1): not an answer: Unclear as a named device line, so treated as not a member.
+- MusicBee (×1): not an answer: A Windows music player application, not a device.
+- Musicolet (×1): not an answer: An Android music player app, not a device.
+- MusikCube (×1): not an answer: A music player application, not a device.
+- MythTV (×1): not an answer: Open-source DVR software, not a named set-top box or stick.
+- Mythbuntu (×1): not an answer: An Ubuntu-based operating system flavour for MythTV, not a device.
+- NAND Flash (×1): not an answer: A memory technology, not a device.
+- Nano-ITX (×1): not an answer: A motherboard form factor, not a media player.
+- NanoTech Nuvola (×1): not an answer: Not a recognised TV box or media player; unsure.
+- Netflix (×1): not an answer: A streaming service, not a device.
+- Network media player (×1): not an answer: Generic category, not a named product.
+- Network video recorder (×1): not an answer: Generic category for IP camera recorders, not a named product.
+- Network-connected media player (×1): not an answer: Generic category, not a named product.
+- Networked Digital Video Disc (×1): not an answer: Not a real named device; a joke or misreading.
+- Networked entertainment gateway (×1): not an answer: Generic description, not a named product.
+- NextPVR (×1): not an answer: It is PC-based DVR software, not a named set-top box or stick line.
+- Nintendo (×1): not an answer: A company name; its devices are game consoles, which are excluded.
+- Noise (×1): not an answer: Not a media device.
+- Nvidia (×1): not an answer: A GPU company; its SHIELD TV line would qualify, but the bare company name does not name one.
+- OEMs (×1): not an answer: A generic term for manufacturers, not a named device.
+- OTT player (×1): not an answer: A generic category, not a named product line.
+- Ogg (×1): not an answer: A container file format, not a device.
+- Ogle DVD Player (×1): not an answer: Software DVD player, not a set-top box or stick.
+- OpenELEC (×1): not an answer: A media-centre operating system, not a named box or stick line.
+- Over The Top (×1): not an answer: A generic delivery term, not a device.
+- Over-the-Top player (×1): not an answer: A generic category, not a named product line.
+- PC Magazine Media Hub & Receiver Finder (×1): not an answer: A magazine article or buying guide, not a device.
+- PC World's Future Gear (×1): not an answer: A magazine column, not a device.
+- Pandora (×1): not an answer: A music streaming service, not a TV media player device.
+- Parole (×1): not an answer: Xfce desktop media player software, not a TV device.
+- Peel (×1): not an answer: A remote-control and TV guide app, not a streaming box or stick.
+- Personal video recorders (×1): not an answer: A generic device category, not a named product line.
+- Philips (×1): not an answer: A company name, not a named streaming box or stick line.
+- Photos (×1): not an answer: The Apple Photos app, not a media player device.
+- Pioneer (×1): not an answer: A company name, not a named streaming box or stick line.
+- Plasma Bigscreen (×1): not an answer: A display technology type, not a set-top device.
+- Play video games (×1): not an answer: An activity, not a device.
+- PlayStation (×1): not an answer: A game console line, which is excluded.
+- PlayStation 3 (×1): not an answer: A game console, which is excluded even though it plays media.
+- PlayStation 4 (×1): not an answer: A game console, which is excluded even though it plays media.
+- PlayStation 5 (×1): not an answer: It is a game console, which the prompt excludes.
+- Plex (×1): not an answer: Plex is media server software, not a set-top box or stick.
+- Portable media player (×1): not an answer: It is a generic category, not a named product, and portable players are excluded.
+- Portable media players (×1): not an answer: It is a generic category, not a named product, and portable players are excluded.
+- PotPlayer (×1): not an answer: It is desktop media player software, not a device.
+- PowerDVD (×1): not an answer: It is DVD playback software, not a device.
+- PowerPC (×1): not an answer: It is a CPU architecture, not a media device.
+- Premier League (×1): not an answer: It is a football league, not a computing device.
+- Qatar diplomatic crisis (×1): not an answer: It is a political event, not a computing device.
+- QuickTime (×1): not an answer: It is Apple media software, not a set-top box or stick.
+- Quiet PC (×1): not an answer: It is a generic term for quiet computers, not a media player.
+- Quod Libet (×1): not an answer: It is desktop music player software, not a device.
+- ROXi (×1): not an answer: I am unsure of a media device by this name, so I mark it false.
+- RealPlayer (×1): not an answer: It is media player software, not a device.
+- Related articles (×1): not an answer: It is a web page heading, not a device.
+- Related hardware (×1): not an answer: It is a generic phrase, not a named product.
+- Rhythmbox (×1): not an answer: It is Linux music player software, not a device.
+- Rio Receiver (×1): not an answer: It was a music receiver for home stereos, not a TV streaming device.
+- Roamio (×1): the model's name 'TiVo Roamio' is already in the bank: It is a TiVo DVR line, which the prompt accepts.
+- Roamio Plus (×1): **to the Inbox** as TiVo Roamio Plus (race): It is a TiVo Roamio DVR variant, which the prompt accepts.
+- Roamio Pro (×1): **to the Inbox** as TiVo Roamio Pro (race): It is a TiVo Roamio DVR variant, which the prompt accepts.
+- Rogers Communications (×1): not an answer: It is a telecom company, not a device line.
+- Roku OS (×1): not an answer: It is an operating system, not a named device line.
+- Roku Streaming Player (×1): **to the Inbox** as Roku Streaming Player (npe): It is a named Roku streaming box line, which the prompt accepts.
+- S-video (×1): not an answer: It is a video connector standard, not a device.
+- SHIELD Console (×1): the model's name 'NVIDIA SHIELD TV' is already in the bank: The SHIELD TV line is an Android streaming box, though the name's "Console" part points to its gaming role.
+- SMPlayer (×1): not an answer: SMPlayer is desktop media player software, not a TV set-top box or stick.
+- SageTV (×1): not an answer: SageTV is primarily PC-based DVR software, and I am unsure it counts as a set-top box line.
+- Samsung (×1): not an answer: Samsung is a manufacturer, not a named device line.
+- Second screen (×1): not an answer: A second screen is a concept, not a device.
+- Serviio (×1): not an answer: Serviio is media server software, not a set-top box or stick.
+- Set-top boxes (×1): not an answer: This is a generic category, not a named instance.
+- Set-top boxes / digital media players (×1): not an answer: This is a generic category, not a named instance.
+- Showtime (×1): not an answer: Showtime is a TV network and streaming service, not a device.
+- Siri Remote (×1): not an answer: The Siri Remote is a controller accessory, not a streaming box.
+- Sky plc (×1): not an answer: Sky plc is a company, not a device line.
+- Sky+ (×1): **to the Inbox** as Sky+ (leak): Sky+ is a named UK satellite set-top box DVR line.
+- SliMP3 (×1): not an answer: SLIMP3 is a network audio player, not a TV streaming box.
+- Sling TV (×1): not an answer: Sling TV is a streaming service, not a device.
+- Smart TV (×1): not an answer: Smart TVs are excluded by the prompt.
+- Smart Television media player (×1): not an answer: This is a generic category, not a named instance.
+- Smart Television player (×1): not an answer: This is a generic category, not a named instance.
+- SnapStream (×1): not an answer: SnapStream is PC DVR software (Beyond TV), not a set-top box.
+- SoC (×1): not an answer: SoC is a chip type, not a device.
+- Songbird (×1): not an answer: Songbird is music player software, not a TV device.
+- Sony (×1): not an answer: Sony is a manufacturer, not a named device line.
+- Sony PlayStation (×1): not an answer: PlayStation is a game console, which the prompt excludes.
+- Sony SVR-2000 (×1): not an answer: I am unsure this Sony model is a recognised DVR or streaming box.
+- Spotify (×1): not an answer: Spotify is a music streaming service, not a device.
+- Starz Play (×1): not an answer: Starz Play is a streaming service, not a device.
+- Stick PC (×1): not an answer: A generic form-factor term, not a named product line.
+- Streaming media (×1): not an answer: A generic concept, not a named device.
+- Streaming media box (×1): not an answer: A generic category description, not a named product line.
+- Streaming media player (×1): not an answer: A generic category description, not a named product line.
+- Streaming television (×1): not an answer: A generic concept, not a named device.
+- Streaming video player (×1): not an answer: A generic category description, not a named product line.
+- Streamium (×1): **to the Inbox** as Streamium (leak): Streamium was a named line of networked media players sold for streaming to a home stereo or TV.
+- SyFy (×1): not an answer: A TV channel, not a device.
+- System on a chip (×1): not an answer: A generic hardware term, not a named device.
+- TV Guide Plus (×1): not an answer: A program-guide service or software, not clearly a named set-top box line.
+- TV gateway (×1): not an answer: A generic term, not a named device.
+- TV-Anytime (×1): not an answer: A metadata standards body, not a device.
+- TalkTalk (×1): not an answer: Names an ISP company rather than a specific box line, so unclear.
+- Tekpix (×1): not an answer: Not a recognised named device.
+- Televisa (×1): not an answer: A media company, not a device.
+- Television portal (×1): not an answer: A generic term, not a named device.
+- Telly (×1): not an answer: Not a recognised named device; the word is a generic nickname for television.
+- This list may not reflect recent changes (×1): not an answer: A joke or meta-comment, not an answer.
+- Thomson (×1): not an answer: A manufacturer name, not a specific named product line.
+- Thomson DTI 6300-16 (×1): **to the Inbox** as Thomson DTI 6300-16 (heisenbug): A specific Thomson DTI digital set-top receiver model.
+- TivoWeb (×1): not an answer: A third-party web interface for TiVo, not a device.
+- Tivoization (×1): not an answer: A term for locked-down hardware, not a device.
+- Tizen (×1): not an answer: A smart-TV operating system, which the prompt excludes.
+- Toshiba (×1): not an answer: A manufacturer name, not a specific named product line.
+- Turtle Beach AudioTron (×1): not an answer: A real networked media player, but it fed audio to a stereo rather than playing media on a TV.
+- Tvheadend (×1): not an answer: It is TV server software, not a set-top box or stick.
+- Type (×1): not an answer: It is not a device or product name.
+- UPnP (×1): not an answer: It is a networking protocol, not a device.
+- USB 2.0 (×1): not an answer: It is a USB standard, not a media device.
+- USB 3.0 (×1): not an answer: It is a USB standard, not a media device.
+- USB drives (×1): not an answer: It is a generic storage category, not a named set-top box or stick.
+- Ubuntu TV (×1): not an answer: It is a smart-TV software interface, which is excluded.
+- Unibox (×1): not an answer: I cannot identify a known set-top box by this name.
+- Universal Media Server (×1): not an answer: It is media server software, not a set-top box or stick.
+- Universal remote codes (×1): not an answer: It is a remote-control concept, not a device.
+- VBox Home TV Gateway (×1): not an answer: I am not confident this is a real, named set-top box line.
+- Verizon FiOS (×1): not an answer: It is a service brand, not a named set-top box or stick line.
+- Vevo (×1): not an answer: It is a music video streaming service, not a device.
+- Video Disk Recorder (×1): not an answer: VDR is recording software, not a set-top box or stick.
+- Video conference (×1): not an answer: It is a generic activity, not a device.
+- Video players (×1): not an answer: It is a generic category, not a named product line.
+- Videotron (×1): not an answer: It is a cable company, not a set-top box line.
+- View digital pictures (×1): not an answer: It is a function description, not a device.
+- Vimeo (×1): not an answer: It is a video hosting website, not a device.
+- Virgin Media (×1): not an answer: It is an ISP and service provider, not a named device line.
+- Vizio (×1): not an answer: It is primarily a TV manufacturer, not a named set-top box or stick line.
+- Vizio OS (×1): not an answer: It is a smart-TV operating system, which is excluded.
+- Vu+ (×1): **to the Inbox** as Vu+ (race): Vu+ made Linux satellite and DVB set-top boxes with DVR functions, such as the Duo and Ultimo.
+- Vudu (×1): **to the Inbox** as Vudu (leak): The Vudu Box was a named set-top box for streaming media to a TV.
+- WWE Network (×1): not an answer: It is a streaming service, not a device.
+- Watch ABC (×1): not an answer: It is a streaming app and channel, not a set-top box or stick.
+- Watch ESPN (×1): not an answer: It is a streaming app and channel, not a set-top box or stick.
+- Wayback Machine (×1): not an answer: It is a web archive service, not a media device.
+- Western Digital (×1): not an answer: It is a company name, not a named device line.
+- Western Digital WD TV (×1): the model's name 'WD TV' is **in the Inbox only: still rejected in play**: The WD TV is a Western Digital line of network media players that stream to a TV.
+- Wi-Fi (×1): not an answer: It is a wireless networking standard, not a device.
+- WiFi (×1): not an answer: It is a wireless networking standard, not a device.
+- Wii U (×1): not an answer: It is a game console, which is excluded.
+- WinDVD (×1): not an answer: It is PC playback software, not a set-top device.
+- Winamp (×1): not an answer: It is PC audio player software, not a set-top device.
+- Windows (×1): not an answer: It is a desktop operating system, not a media device.
+- Windows Media Center (×1): not an answer: It is PC software, not a set-top box or stick.
+- Windows Media Center Extender (×1): not an answer: It names a device class and program rather than a specific named product line.
+- Windows Media Player (×1): not an answer: It is software, not a set-top device.
+- Windows Media Player Legacy (×1): not an answer: It is software, not a set-top device.
+- Wireless Media Adapter (×1): not an answer: It is a generic product description with no clearly identified named line.
+- Xbox (×1): not an answer: It is a game console, which is excluded.
+- Xbox 360 (×1): not an answer: It is a game console, which is excluded.
+- Xbox One (×1): not an answer: It is a game console, which is excluded.
+- Xbox Series X/S (×1): not an answer: It is a game console, which is excluded.
+- Xine (×1): not an answer: It is a software media player, not a set-top device.
+- Xtreamer (×1): **to the Inbox** as Xtreamer (race): Xtreamer is a real line of Android-based media player boxes that connect to a TV.
+- YouTube (×1): not an answer: It is a video service, not a device.
+- YouTube Player Support (×1): not an answer: It is not a device and does not name a product line.
+- Zune (×1): not an answer: The Zune was a portable media player, which is excluded.
+- beIN Sports (×1): not an answer: It is a sports TV channel and streaming service, not a set-top box or stick.
+- doubleTwist (×1): not an answer: It is media-sync desktop and mobile software, not a TV streaming device.
+- eBay (×1): not an answer: It is an online marketplace, not a media device.
+- home theater PC (×1): not an answer: It is a generic category of computer, not a named product line.
+- iOS (×1): not an answer: It is a mobile operating system, not a device line.
+- iOS devices (×1): not an answer: It is a broad category of phones and tablets, not a TV streaming box.
+- iTunes (×1): not an answer: It is media management software, and I am not certain it names a TV box line.
+- iTunes Store (×1): not an answer: It is a digital media storefront, not a device.
+- jetAudio (×1): not an answer: It is desktop audio player software, not a TV device.
+- macOS (×1): not an answer: It is a desktop operating system, not a TV device.
+- smart TVs (×1): not an answer: Smart TVs are excluded, and this is a broad category rather than a named line.
+- tvOS (×1): not an answer: It is the operating system for Apple TV, not a device line itself.
+- webOS (×1): not an answer: It is a smart-TV operating system, which the prompt excludes.

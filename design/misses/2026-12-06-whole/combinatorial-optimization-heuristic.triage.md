@@ -1,0 +1,175 @@
+# Missed-guess triage: combinatorial-optimization-heuristic.md (2026-12-06)
+
+## combinatorial-optimization-heuristic · Name a combinatorial optimization heuristic
+
+- A History of Metaheuristics (×1): not an answer: This is a book/chapter title about metaheuristics, not a named heuristic.
+- Across Neighborhood Search (×1): not an answer: I am not confident this is an established named heuristic, so it is judged non-member.
+- Adaptive Dimensional Search (×1): not an answer: I am not confident this is an established named heuristic for combinatorial problems.
+- African Buffalo Optimization (×1): **to the Inbox** as African Buffalo Optimization (heisenbug): A real nature-inspired metaheuristic (Odili and Kahar, 2015) applied to combinatorial problems such as TSP.
+- Alienated Ant Algorithm (×1): not an answer: I know of no such named heuristic; it appears to be invented.
+- Animal Migration Optimization (×1): **to the Inbox** as Animal Migration Optimization (race): A real nature-inspired metaheuristic (Li et al., 2014) used on optimization problems.
+- Ant Lion Optimizer (×1): **to the Inbox** as Ant Lion Optimizer (leak): A real named metaheuristic (Mirjalili, 2015).
+- Ant colony optimization algorithms (×1): the model's name 'Ant Colony Optimization' is already in the bank: Ant Colony Optimization (Dorigo et al.) is a well-known metaheuristic for NP-hard problems such as TSP.
+- Artificial Algae Algorithm (×1): **to the Inbox** as Artificial Algae Algorithm (heisenbug): A real named metaheuristic (Uymaz et al., 2015).
+- Artificial Fish Swarm Algorithm (×1): **to the Inbox** as Artificial Fish Swarm Algorithm (race): A real named swarm metaheuristic (Li et al., 2002).
+- Artificial Root Foraging Algorithm (×1): not an answer: I am not confident this is an established named algorithm.
+- Artificial bee colony algorithm (×1): **to the Inbox** as Artificial Bee Colony Algorithm (npe): A well-known named swarm metaheuristic (Karaboga, 2005).
+- Backtracking Search Algorithm (×1): **to the Inbox** as Backtracking Search Algorithm (race): A real named evolutionary metaheuristic (Civicioglu, 2013).
+- Bacterial Colony Optimization (×1): **to the Inbox** as Bacterial Colony Optimization (heisenbug): A real bacteria-inspired metaheuristic (Niu et al., 2007).
+- Bat Algorithm (×1): **to the Inbox** as Bat Algorithm (leak): A real named metaheuristic (Yang, 2010).
+- Bat algorithm (×1): already added to the Inbox earlier in this run: A real named metaheuristic (Yang, 2010).
+- Biogeography Based Optimization (×1): **to the Inbox** as Biogeography-Based Optimization (race): A real named metaheuristic (Simon, 2008).
+- Bitterling Colony Optimization (×1): not an answer: I know of no such established named heuristic.
+- Black Hole Algorithm (×1): **to the Inbox** as Black Hole Algorithm (leak): A real named metaheuristic (Hatamlou, 2013).
+- Bottlenose Dolphin Optimization (×1): not an answer: I know of no established algorithm by this name.
+- Bumble Bees Mating Optimization (×1): **to the Inbox** as Bumblebees Mating Optimization (heisenbug): A real bee-inspired metaheuristic (Comellas and Martinez-Munoz, 2009).
+- Central Force Optimization (×1): **to the Inbox** as Central Force Optimization (race): A real named metaheuristic (Formato, 2007).
+- Charged System Search (×1): **to the Inbox** as Charged System Search (heisenbug): A real physics-inspired metaheuristic (Kaveh and Talatahari, 2010).
+- Chicken Swarm Optimization (×1): **to the Inbox** as Chicken Swarm Optimization (race): A real named swarm metaheuristic (Meng et al., 2014).
+- Clonal Selection Algorithm (×1): **to the Inbox** as Clonal Selection Algorithm (leak): A real immune-inspired algorithm (de Castro and Von Zuben) used for optimization.
+- Colliding Bodies Optimization (×1): **to the Inbox** as Colliding Bodies Optimization (heisenbug): A real physics-inspired metaheuristic proposed by Kaveh and Mahdavi in 2014.
+- Color Harmony Algorithm (×1): **to the Inbox** as Color Harmony Algorithm (heisenbug): A real art-inspired metaheuristic proposed by Sadollah and colleagues.
+- Conceptual metaphor (×1): not an answer: A cognitive-linguistics term, not an optimization heuristic.
+- Coral Reefs Optimization Algorithm (×1): **to the Inbox** as Coral Reefs Optimization Algorithm (race): A real metaheuristic by Salcedo-Sanz et al., applied to combinatorial problems.
+- Coyote Optimization Algorithm (×1): **to the Inbox** as Coyote Optimization Algorithm (heisenbug): A real metaheuristic proposed by Pierezan and Coelho in 2018.
+- Cricket Algorithm (×1): not an answer: Unsure whether a specific, well-documented metaheuristic by this name exists.
+- Crow Search Algorithm (×1): **to the Inbox** as Crow Search Algorithm (leak): A real metaheuristic proposed by Askarzadeh in 2016.
+- Cuckoo Optimization Algorithm (×1): **to the Inbox** as Cuckoo Optimization Algorithm (race): A real metaheuristic proposed by Rajabioun in 2011.
+- Cuckoo Search (×1): **to the Inbox** as Cuckoo Search (leak): A real metaheuristic by Yang and Deb from 2009.
+- Cultural Algorithm (×1): **to the Inbox** as Cultural Algorithm (race): A real evolutionary-based metaheuristic introduced by Reynolds in 1994.
+- Dhole Optimization Algorithm (×1): **to the Inbox** as Dhole Optimization Algorithm (heisenbug): A real metaheuristic proposed by Peng and colleagues in 2022.
+- Differential Evolution (×1): **to the Inbox** as Differential Evolution (npe): A real, widely used evolutionary metaheuristic by Storn and Price, applicable to combinatorial problems.
+- Divine Religions Algorithm (×1): **to the Inbox** as Divine Religions Algorithm (heisenbug): A real metaheuristic inspired by religious belief dynamics, proposed around 2021.
+- Dolphin Echolocation (×1): **to the Inbox** as Dolphin Echolocation Algorithm (heisenbug): A real metaheuristic proposed by Kaveh and Farhoudi in 2013.
+- Dujiangyan Irrigation System (×1): not an answer: Unsure whether a documented metaheuristic by this name exists; it is primarily an ancient irrigation project.
+- Eagle Strategy (×1): **to the Inbox** as Eagle Strategy (race): A real two-stage metaheuristic proposed by Yang and Deb in 2010.
+- Electromagnetic Field Optimization (×1): **to the Inbox** as Electromagnetic Field Optimization (heisenbug): A real physics-inspired metaheuristic proposed by Abedinpourshotorban and colleagues in 2016.
+- Elephant Search Algorithm (×1): **to the Inbox** as Elephant Search Algorithm (heisenbug): A real metaheuristic proposed by Deb and colleagues in 2015.
+- Emperor Penguin Optimizer (×1): **to the Inbox** as Emperor Penguin Optimizer (heisenbug): A real metaheuristic proposed by Dhiman and Kumar in 2018.
+- Emperor Penguins Colony (×1): **to the Inbox** as Emperor Penguins Colony (heisenbug): A real metaheuristic proposed by Harifi and colleagues in 2019.
+- Energy Valley Optimizer (×1): **to the Inbox** as Energy Valley Optimizer (heisenbug): A real physics-inspired metaheuristic proposed by Azizi in 2021.
+- Evolutionary Algorithm (×1): **to the Inbox** as Evolutionary Algorithm (npe): A named family of metaheuristics, including genetic algorithms, widely applied to NP-hard problems.
+- Evolutionary Computation Bestiary (×1): not an answer: A critical catalogue or website about metaheuristics, not a heuristic itself.
+- Evolutionary Computation journal (×1): not an answer: A publication venue, not an optimization heuristic.
+- Fire Hawk Optimizer (×1): **to the Inbox** as Fire Hawk Optimizer (heisenbug): A real nature-inspired metaheuristic proposed by Azizi in 2021.
+- Fireworks Algorithm (×1): **to the Inbox** as Fireworks Algorithm (leak): Tan and Zhu's 2010 swarm-inspired metaheuristic for global optimization.
+- Flower Pollination Algorithm (×1): **to the Inbox** as Flower Pollination Algorithm (leak): Yang's 2012 nature-inspired metaheuristic based on flower pollination.
+- Flying Fox Optimization Algorithm (×1): **to the Inbox** as Flying Fox Optimization Algorithm (race): A bio-inspired metaheuristic based on flying fox behaviour, published in the 2020s.
+- Fruit Fly Optimization (×1): **to the Inbox** as Fruit Fly Optimization Algorithm (leak): Pan's 2012 swarm-intelligence method based on fruit fly foraging.
+- Future Search Algorithm (×1): **to the Inbox** as Future Search Algorithm (race): Elsisi's 2019 population-based metaheuristic for optimization problems.
+- Giza Pyramids Construction (×1): **to the Inbox** as Giza Pyramids Construction Algorithm (heisenbug): A human-behaviour metaheuristic modelled on pyramid construction, proposed around 2021.
+- Glowworm Swarm Optimization (×1): **to the Inbox** as Glowworm Swarm Optimization (leak): Krishnanand and Ghose's 2005 swarm metaheuristic based on glowworm luciferin signalling.
+- Graph Coarsening Algorithm (×1): not an answer: Coarsening is a generic multilevel technique, not a named heuristic.
+- Great Wall Construction Algorithm (×1): **to the Inbox** as Great Wall Construction Algorithm (heisenbug): Guo et al.'s 2016 metaheuristic inspired by Great Wall construction.
+- Grey Wolf Optimizer (×1): **to the Inbox** as Grey Wolf Optimizer (leak): Mirjalili's 2014 metaheuristic modelled on grey wolf leadership and hunting.
+- Group Search Optimizer (×1): **to the Inbox** as Group Search Optimizer (race): He, Wu and Huang's animal-group-search metaheuristic from the mid-2000s.
+- Hannibal Barca Optimizer (×1): not an answer: Unsure whether this is an established named heuristic, so treated as not a member.
+- Harmony Search (×1): **to the Inbox** as Harmony Search (npe): Geem's 2001 music-inspired metaheuristic, widely known in optimization.
+- Harris Hawks Optimization (×1): **to the Inbox** as Harris Hawks Optimization (leak): Heidari et al.'s 2019 metaheuristic based on hawk hunting behaviour.
+- Heap-Based Optimizer (×1): **to the Inbox** as Heap-Based Optimizer (race): Askari et al.'s 2020 metaheuristic based on corporate rank hierarchy.
+- Hunting Search (×1): **to the Inbox** as Hunting Search (race): Oftadeh et al.'s 2010 metaheuristic inspired by group hunting.
+- Imperialistic Competitive Algorithm (×1): **to the Inbox** as Imperialistic Competitive Algorithm (leak): Atashpaz-Gargari and Lucas's 2007 socio-political metaheuristic.
+- Intelligent Water Drops (×1): **to the Inbox** as Intelligent Water Drops (race): Shah-Hosseini's 2007 swarm-based metaheuristic inspired by river water drops.
+- Invasive Weed Optimization (×1): **to the Inbox** as Invasive Weed Optimization (leak): Mehrabian and Lucas's 2006 metaheuristic based on weed colonization.
+- Iterative Local Search (×1): **to the Inbox** as Iterative Local Search (npe): A standard local-search metaheuristic for NP-hard combinatorial problems, as in Lourenço, Martin and Stützle.
+- Jaguar Algorithm (×1): **to the Inbox** as Jaguar Algorithm (race): A bio-inspired metaheuristic based on jaguar hunting, proposed around 2022.
+- Joint Operations Algorithm (×1): not an answer: Unsure whether this is an established named heuristic, so treated as not a member.
+- Kentucky Derby (×1): not an answer: A horse race, not an optimization heuristic.
+- Keshtel Algorithm (×1): **to the Inbox** as Keshtel Algorithm (race): Hajiabadi et al.'s 2020 metaheuristic based on the keshtel bird's mating behaviour.
+- Key Cutting Algorithm (×1): not an answer: Unsure whether this is an established named heuristic, so treated as not a member.
+- Krill Herd Algorithm (×1): **to the Inbox** as Krill Herd Algorithm (leak): A named nature-inspired metaheuristic by Gandomi and Alavi (2012), applied to hard optimization problems.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia maintenance boilerplate, not a heuristic.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a heuristic.
+- Lightning Search Algorithm (×1): **to the Inbox** as Lightning Search Algorithm (race): A named metaheuristic by Shareef et al. (2015) for optimization problems.
+- Lion Optimization Algorithm (×1): **to the Inbox** as Lion Optimization Algorithm (race): A named nature-inspired metaheuristic by Yazdani and Jolai (2016).
+- List of metaphor-based metaheuristics (×1): not an answer: This is a Wikipedia list title, not a single heuristic.
+- Locust Swarm Algorithm (×1): not an answer: I am unsure this is a recognized named heuristic, so I cannot confirm it.
+- Marco Dorigo (×1): not an answer: This is a person, the researcher behind Ant Colony Optimization, not a heuristic.
+- Mayfly Optimization Algorithm (×1): **to the Inbox** as Mayfly Optimization Algorithm (race): A named swarm-based metaheuristic by Zervoudakis and Tsafarakis (2020).
+- Migrating Birds Optimization (×1): **to the Inbox** as Migrating Birds Optimization (race): A named metaheuristic by Duman et al. (2012), applied to the quadratic assignment problem.
+- Monkey Algorithm (×1): **to the Inbox** as Monkey Algorithm (race): A named nature-inspired metaheuristic, also known as Monkey Search, by Mucherino and Seref (2007).
+- Moth-Flame Optimization (×1): **to the Inbox** as Moth-Flame Optimization (leak): A named nature-inspired metaheuristic by Mirjalili (2015).
+- Nature-inspired Swarm-based (×1): not an answer: This is a broad category, not a named heuristic.
+- Nature-inspired metaheuristics (×1): not an answer: This is a broad category, not a named heuristic.
+- Newtonian physics (×1): not an answer: This is a physics theory, not an optimization heuristic.
+- Octopus Optimization Algorithm (×1): not an answer: I am unsure this is an established named heuristic, so I cannot confirm it.
+- Owl Search Algorithm (×1): **to the Inbox** as Owl Search Algorithm (race): A named nature-inspired metaheuristic by Jain et al. (2018).
+- Parallel metaheuristic (×1): not an answer: This is a generic class of implementation, not a named heuristic.
+- Phototropic Optimization Algorithm (×1): not an answer: I am unsure this is an established named heuristic, so I cannot confirm it.
+- Political Optimizer (×1): **to the Inbox** as Political Optimizer (race): A named metaheuristic by Askari et al. (2020) for optimization problems.
+- Puma Optimizer (×1): **to the Inbox** as Puma Optimizer (heisenbug): A named metaheuristic by Abdollahzadeh et al. (2024) for optimization problems.
+- Radial Movement Optimization (×1): **to the Inbox** as Radial Movement Optimization (heisenbug): A named metaheuristic by Rahmani and Yusof (2014).
+- Red Deer Algorithm (×1): **to the Inbox** as Red Deer Algorithm (race): A named nature-inspired metaheuristic by Fathollahi-Fard et al. (2018).
+- SDA Optimization Algorithm (×1): not an answer: I cannot identify this as an established named heuristic.
+- Schrödinger Optimizer (×1): not an answer: I am unsure this is an established named heuristic, so I cannot confirm it.
+- Scientific community metaphor (×1): **to the Inbox** as Scientific Community Metaphor (leak): A named population-based metaheuristic that appears in the optimization literature.
+- Search-based software engineering (×1): not an answer: A research field that applies search techniques, not a named heuristic.
+- Seeker Optimization Algorithm (×1): **to the Inbox** as Seeker Optimization Algorithm (race): A named population-based metaheuristic proposed by Dai et al. in 2007.
+- Sine Cosine Algorithm (×1): **to the Inbox** as Sine Cosine Algorithm (leak): A named population-based metaheuristic proposed by Mirjalili in 2016.
+- Snow Ablation Optimizer (×1): **to the Inbox** as Snow Ablation Optimizer (heisenbug): A named metaheuristic inspired by snow melting, published around 2023.
+- Soccer League Competition (×1): **to the Inbox** as Soccer League Competition (heisenbug): A named sports-inspired metaheuristic (SLC) from the mid-2010s literature.
+- Social Engineering Optimizer (×1): **to the Inbox** as Social Engineering Optimizer (heisenbug): A named human-behaviour-inspired metaheuristic (SEO) from the literature.
+- Socio Evolution and Learning Optimization (×1): **to the Inbox** as Socio Evolution and Learning Optimization (heisenbug): A named metaheuristic (SELO) from the optimization literature.
+- Special Forces Algorithm (×1): not an answer: Unsure whether this is an established named metaheuristic.
+- Spider Monkey Optimization (×1): **to the Inbox** as Spider Monkey Optimization (race): A named swarm-intelligence metaheuristic proposed by Bansal et al. in 2014.
+- Spider Wasp Optimization (×1): **to the Inbox** as Spider Wasp Optimizer (heisenbug): A named bio-inspired metaheuristic (SWO) from around 2023-2024.
+- Spiral optimization algorithm (×1): **to the Inbox** as Spiral Optimization Algorithm (heisenbug): A named metaheuristic (SPO) proposed by Tamura and Yasuda in 2011.
+- Squid Game Optimizer (×1): **to the Inbox** as Squid Game Optimizer (heisenbug): A named metaheuristic (SGO) inspired by the game, published around 2023.
+- Squirrel Search Algorithm (×1): **to the Inbox** as Squirrel Search Algorithm (race): A named nature-inspired metaheuristic proposed by Jain et al. in 2019.
+- Star Death (×1): not an answer: Not a named optimization heuristic.
+- Stellar Oscillation Optimizer (×1): not an answer: Unsure whether this is an established named metaheuristic.
+- Stochastic Diffusion Search (×1): **to the Inbox** as Stochastic Diffusion Search (race): A named swarm-based search algorithm introduced by Bishop in 1989.
+- Stochastic Fractal Search (×1): **to the Inbox** as Stochastic Fractal Search (race): A named metaheuristic (SFS) proposed by Salimi in 2015.
+- Stochastic Paint Optimizer (×1): **to the Inbox** as Stochastic Paint Optimizer (heisenbug): A named metaheuristic (SPO) inspired by painting, from the mid-2010s literature.
+- Table of metaheuristics (×1): not an answer: A reference list, not a heuristic.
+- Teaching-Learning-Based Optimization (×1): **to the Inbox** as Teaching-Learning-Based Optimization (race): A named population-based metaheuristic (TLBO) proposed by Rao in 2011.
+- The Science Matrix's List of Metaheuristic (×1): not an answer: A reference list, not a heuristic.
+- The Science Matrix's List of Metaheuristic [ dead link ] (×1): not an answer: A reference list with a dead-link annotation, not a heuristic.
+- Thermal Exchange Optimization (×1): **to the Inbox** as Thermal Exchange Optimization (heisenbug): A named physics-inspired metaheuristic (TEO) proposed by Kaveh and Dadras in 2017.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer, not a heuristic.
+- Tianji’s Horse Racing Optimization (×1): **to the Inbox** as Tianji's Horse Racing Optimization (heisenbug): A recent nature-inspired metaheuristic from the optimization literature, applicable to combinatorial problems.
+- Unanimous A.I (×1): not an answer: A company and swarm-intelligence platform, not a named heuristic.
+- Virus Colony Search (×1): **to the Inbox** as Virus Colony Search (heisenbug): A named metaheuristic proposed in 2016 by Li et al.
+- Vortex Search Algorithm (×1): **to the Inbox** as Vortex Search Algorithm (heisenbug): A named metaheuristic proposed by Doğan and Ölmez in 2015.
+- Walrus Optimizer (×1): **to the Inbox** as Walrus Optimizer (heisenbug): A recent named metaheuristic from the optimization literature.
+- Water Cycle Algorithm (×1): **to the Inbox** as Water Cycle Algorithm (race): A named nature-inspired metaheuristic proposed by Eskandar et al. in 2012.
+- Water Wave Optimization (×1): **to the Inbox** as Water Wave Optimization (race): A named metaheuristic proposed by Zheng in 2015.
+- Waterwheel Plant Algorithm (×1): **to the Inbox** as Waterwheel Plant Algorithm (heisenbug): A recent named metaheuristic from the optimization literature.
+- Whale Optimization Algorithm (×1): **to the Inbox** as Whale Optimization Algorithm (race): A named metaheuristic proposed by Mirjalili and Lewis in 2016.
+- adding missing items (×1): not an answer: A Wikipedia editing phrase, not an algorithm.
+- biological evolution (×1): not an answer: A natural process, not a named heuristic.
+- candidate solution (×1): not an answer: A generic term for any solution, not a heuristic.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a heuristic.
+- clarification needed (×1): not an answer: A Wikipedia maintenance tag, not a heuristic.
+- cost function (×1): not an answer: The objective being optimized, not a heuristic.
+- dead link (×1): not an answer: A Wikipedia maintenance concept, not a heuristic.
+- editing the article (×1): not an answer: A Wikipedia editing activity, not a heuristic.
+- encyclopedic tone (×1): not an answer: A Wikipedia writing style guideline, not a heuristic.
+- evolution strategies (×1): **to the Inbox** as Evolution strategies (npe): A named family of evolutionary metaheuristics developed by Rechenberg and Schwefel.
+- example needed (×1): not an answer: A Wikipedia maintenance tag, not a heuristic.
+- feature selection (×1): not an answer: A problem type in machine learning, not a heuristic.
+- fish school (×1): not an answer: A fragment that does not name a specific algorithm.
+- gradient descent (×1): not an answer: A continuous optimization method, not a heuristic for combinatorial problems.
+- honey bees (×1): not an answer: A fragment that does not name a specific algorithm.
+- imperialist societies (×1): not an answer: A paraphrase that does not give the algorithm's name, which is Imperialist Competitive Algorithm.
+- improve it (×1): not an answer: A generic phrase, not a named heuristic.
+- improve this article (×1): not an answer: A Wikipedia editing phrase, not an optimization heuristic.
+- intelligent water drops (×1): already added to the Inbox earlier in this run: IWD is a published swarm-based metaheuristic (Shah-Hosseini, 2007) applied to TSP-type problems.
+- isolated system (×1): not an answer: A thermodynamics term, not a heuristic.
+- law of gravity (×1): not an answer: A physics law; the related Gravitational Search Algorithm is not named this.
+- layout guidelines (×1): not an answer: A generic design phrase, not a named heuristic.
+- logarithmic spiral (×1): not an answer: A geometric curve, not a named optimization heuristic.
+- mathematical formulae (×1): not an answer: A generic phrase, not a heuristic.
+- more citations (×1): not an answer: A Wikipedia editing phrase, not a heuristic.
+- probabilistic algorithm (×1): not an answer: Too generic to be a named instance.
+- probabilistic selection (×1): not an answer: A generic genetic-algorithm operator category, not a named heuristic.
+- river formation (×1): **to the Inbox** as River Formation Dynamics (heisenbug): RFD is a published metaheuristic (Rabanal et al., 2007) for combinatorial problems such as the TSP.
+- search algorithm (×1): not an answer: Too generic to be a named instance.
+- search space (×1): not an answer: A concept, not a heuristic.
+- see the situation (×1): not an answer: Not a recognised term.
+- social behaviour (×1): not an answer: Too generic; not a named heuristic.
+- social evolution (×1): not an answer: Not a named heuristic.
+- swarm intelligence (×1): not an answer: A field of study, not a specific named heuristic.
+- talk page (×1): not an answer: A Wikipedia term, not a heuristic.
+- waggle dance (×1): not an answer: The bee behaviour is not a named heuristic; I am unsure of a standard algorithm by this name.
+- weasel words (×1): not an answer: A writing term; the Weasel program is an evolutionary demo, not a heuristic.

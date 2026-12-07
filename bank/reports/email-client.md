@@ -227,3 +227,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:57 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): Insight, Opera Mail, Mimestream, IncrediMail, DreamMail, notmuch, Sup, Z-Mail, Cone, Himalaya, Mail.ru, Rediffmail, RainLoop, SnappyMail, OpenWebMail, Lycos Mail, Juno, BlueMail, Edison Mail, Samsung Email, Newton Mail, Aqua Mail, Boxer, Nine, cc:Mail, BeyondMail, rmail, mu4e, VM, Wanderlust, MH-E, Mew.
+- Folded into an existing answer as an alias (1): Icedove -> Thunderbird.
+- Rejected to design/inbox-rejected/email-client.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

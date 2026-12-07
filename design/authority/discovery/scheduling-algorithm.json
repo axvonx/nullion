@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Scheduling_algorithms",
+   "why": "Wikipedia category of scheduling algorithms: one page per algorithm, with subcategories for disk scheduling (about 9 pages), network scheduling (about 26) and optimal scheduling (about 23)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Processor_scheduling_algorithms",
+   "why": "Wikipedia subcategory of CPU/process scheduling algorithms, such as heuristics for assigning tasks (jobs) to processors (machines)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Scheduling_(computing)",
+   "why": "Parent Wikipedia category on how OS kernels schedule tasks, disk operations and network messages, including kernel schedulers"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+   "why": "Main Wikipedia article on scheduling; names algorithms such as round-robin, fair queuing, proportional-fair and maximum throughput (the old 'scheduling algorithm' article was merged into it)"
+  },
+  {
+   "url": "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/8/html/configuring_and_managing_networking/linux-traffic-control_configuring-and-managing-networking",
+   "why": "Red Hat table of available Linux qdiscs (packet schedulers), including ATM, CBQ, CoDel, DRR, ETS, FQ, fq_codel, GRED, HHF, HTB, MQPRIO, NETEM, PIE, QFQ, RED, SFB, SFQ, TBF and TEQL"
+  },
+  {
+   "url": "https://wiki.ubuntu.com/Kernel/Reference/IOSchedulers",
+   "why": "Ubuntu kernel reference listing the Linux block I/O schedulers: none, mq-deadline, kyber and bfq"
+  }
+ ]
+}

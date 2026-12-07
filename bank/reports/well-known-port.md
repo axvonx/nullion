@@ -1096,3 +1096,14 @@ Bit Flip:
 | precision | done | 13 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): 901, 126.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/well-known-port.md: 1.
+- Left for you in the Inbox: 23 (19 unsure, 4 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,369 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## macos-version · Name a macOS or classic Mac OS version
+- 32-bit · ×1
+- 6.0.8L · ×1
+- 64-bit · ×1
+- 68k · ×1
+- 68k to Power Macintosh transition · ×1
+- A/ROSE · ×1
+- A/UX · ×1
+- AASP · ×1
+- ACCESSORIES · ×1
+- AI · ×1
+- AIM alliance Kaleida Labs · ×1
+- AIRPODS · ×1
+- AIX for Apple Network Servers · ×1
+- API · ×1
+- ARM · ×1
+- ATSUI · ×1
+- App Store antitrust case · ×1
+- Apple Account Sign in with Apple · ×1
+- Apple Human Interface Guidelines · ×1
+- Apple Macintosh before System 7 · ×1
+- Apple Public Source License · ×1
+- Apple Push Notification service · ×1
+- Apple Real-time Operating System Environment · ×1
+- Apple smart glasses · ×1
+- At Ease · ×1
+- BIOS · ×1
+- BSD · ×1
+- BYTE Magazine September 1986 · ×1
+- Best Mac Antivirus · ×1
+- C++ · ×1
+- CUPS · ×1
+- Carnegie Mellon University · ×1
+- Click on General · ×1
+- Click on Software Update · ×1
+- Comparison of operating systems · ×1
+- Copyright Notice · ×1
+- Creator Studio Final Cut Pro Compressor · ×1
+- Criticism iOS app approvals · ×1
+- DR-DOS · ×1
+- Digital Magazine · ×1
+- DiskImageMounter · ×1
+- Editorial Ethics Policy · ×1
+- Enterprise Objects Framework · ×1
+- Epic Games Supreme Court case · ×1
+- European Privacy Settings · ×1
+- External links [ edit ] Official website · ×1
+- Find My · ×1
+- Fixed-priority preemptive · ×1
+- Fixes for Macs that won’t update · ×1
+- Forks from iOS with TV Software 4 · ×1
+- Forks from tvOS with audioOS 13.4 · ×1
+- GND · ×1
+- GS/OS · ×1
+- GUI · ×1
+- General protection fault · ×1
+- HAL · ×1
+- HFS · ×1
+- HFS+ · ×1
+- HOMEPOD · ×1
+- HP · ×1
+- HP-UX · ×1
+- Hierarchical File System · ×1
+- History Architecture Built-in apps Server Software · ×1
+- History Marketing Outline · ×1
+- History of the graphical user interface · ×1
+- How Ventura and Monterey compare · ×1
+- How long do Macs and MacBooks last? · ×1
+- How to update macOS · ×1
+- IBM · ×1
+- III · ×1
+- IMAC · ×1
+- IOS · ×1
+- IPAD · ×1
+- IPHONE · ×1
+- Inter-process communication · ×1
+- JSTOR · ×1
+- Java programming language · ×1
+- LC · ×1
+- LC II · ×1
+- LLM · ×1
+- Learn how and when to remove this message · ×1
+- Legal issues / labor relations · ×1
+- Licensing & Eprints · ×1
+- Lisa OS · ×1
+- List of Apple II application software · ×1
+- List of Apple operating systems · ×1
+- List of Classic Mac OS software · ×1
+- List of built-in macOS apps · ×1
+- List of compatible games · ×1
+- List of compatible software · ×1
+- List of macOS components § Classic · ×1
+- Litigation 2024 US antitrust case · ×1
+- Live CD · ×1
+- MAC · ×1
+- MAC PRO · ×1
+- MACBOOK · ×1
+- MACOS · ×1
+- MACWORLD PODCAST · ×1
+- MAE · ×1
+- MAGAZINE · ×1
+- MLS · ×1
+- MMU · ×1
+- MS-DOS · ×1
+- Mac OS · ×1
+- Mac OS X 10.0 "Cheetah · ×1
+- Mac OS X 10.1 "Puma · ×1
+- Mac OS X 10.2 "Jaguar · ×1
+- Mac OS X 10.3 "Panther · ×1
+- Mac OS X 10.4 " Tiger · ×1
+- Mac OS X 10.5 " Leopard · ×1
+- Mac OS X 10.6 " Snow Leopard · ×1
+- Mac OS X 10.7 " Lion · ×1
+- Mac OS X Server version history · ×1
+- Macintosh Application Environment · ×1
+- Macintosh Programmer's Workshop · ×1
+- Macintosh System 1 in your browser · ×1
+- Macintosh System 7 in your browser · ×1
+- Macintosh System Software · ×1
+- Macintosh operating systems · ×1
+- Multilevel feedback queue · ×1
+- Multiprocessing Services · ×1
+- Multitasking Cooperative · ×1
+- NEWSLETTER · ×1
+- OPENSTEP · ×1
+- OS X · ×1
+- OS X 10.10 " Yosemite · ×1
+- OS X 10.11 " El Capitan · ×1
+- OS X 10.8 " Mountain Lion · ×1
+- OS X 10.9 " Mavericks · ×1
+- OS X OS X 10.8 Mountain Lion · ×1
+- OS/2 · ×1
+- Open System Settings · ×1
+- PA-RISC · ×1
+- PCI · ×1
+- PICT · ×1
+- PMMU · ×1
+- POSIX · ×1
+- Pixelmator Pro Photomator · ×1
+- Portable Document Format · ×1
+- Power Mac G4 Quicksilver · ×1
+- Preboot Execution Environment · ×1
+- Privacy Settings · ×1
+- Privacy and Cookie Settings · ×1
+- QEMU · ×1
+- RAM · ×1
+- ROM · ×1
+- Reader Preferences · ×1
+- SCSI · ×1
+- SE · ×1
+- SECURITY · ×1
+- SIM · ×1
+- SOFTWARE · ×1
+- SOS · ×1
+- SPARC · ×1
+- Shazam Entertainment Limited · ×1
+- Shell Command-line interface · ×1
+- Show external content from podigee.com · ×1
+- Single UNIX Specification · ×1
+- Siri AI · ×1
+- Skip to main content · ×1
+- System 6 § Version history · ×1
+- System 7.5.3 Revision 2.1 · ×1
+- System Integrity Protection · ×1
+- System Software Release [ 5 ] · ×1
+- TCP/IP · ×1
+- TV · ×1
+- TV streaming service MLS · ×1
+- Terms of Service · ×1
+- The BenQ Mac Monitor Buying Guide · ×1
+- The MacPaw Moonlock Guide to Mac Security · ×1
+- The OWC Guide to Thunderbolt 5 Docks & Hubs · ×1
+- The Real History of the GUI · ×1
+- Theme Light Dark High Contrast Font Size 20 Reset · ×1
+- Timeline of Mac operating systems v t e · ×1
+- Transition to Apple silicon · ×1
+- Transition to Intel processors · ×1
+- Transition to PowerPC processors · ×1
+- UMAX · ×1
+- UNIX · ×1
+- USB · ×1
+- Up Next · ×1
+- User features comparison · ×1
+- User space and kernel space · ×1
+- VIAF · ×1
+- WWDC · ×1
+- World Wide Developer's Conference · ×1
+- Worldwide Developers Conference · ×1
+- X11 · ×1
+- XNU · ×1
+- a compatibility layer · ×1
+- a history that is largely independent · ×1
+- a proliferation of Macintosh models · ×1
+- access controls · ×1
+- adding citations to reliable sources · ×1
+- aliases · ×1
+- anecdotes · ×1
+- anti-aliasing · ×1
+- applications · ×1
+- assembly language · ×1
+- big cats · ×1
+- books · ×1
+- carte blanche · ×1
+- citation needed · ×1
+- clone program · ×1
+- co-operative multitasking · ×1
+- code named · ×1
+- code segments · ×1
+- code signing · ×1
+- codebase · ×1
+- command-line interface · ×1
+- compatibility layer · ×1
+- computer networking · ×1
+- control panels · ×1
+- cooperative multitasking · ×1
+- data file · ×1
+- data files · ×1
+- derived · ×1
+- design collection · ×1
+- desk accessories · ×1
+- desktop · ×1
+- desktop accessories · ×1
+- desktop metaphor · ×1
+- digital signal processor · ×1
+- direct manipulation · ×1
+- directories · ×1
+- directory · ×1
+- drag and drop · ×1
+- drivers · ×1
+- early system software · ×1
+- editorial independence · ×1
+- embedded operating system · ×1
+- emulator · ×1
+- emulators · ×1
+- every version of iOS · ×1
+- executable file · ×1
+- executives · ×1
+- extensions · ×1
+- file encryption · ×1
+- file format · ×1
+- file management · ×1
+- file system · ×1
+- files · ×1
+- flags · ×1
+- folders · ×1
+- fork · ×1
+- framework · ×1
+- full list of which Macs run which versions of macOS here · ×1
+- funeral · ×1
+- graphical user interface · ×1
+- grassroots · ×1
+- how Sequoia compares to Sonoma · ×1
+- how Sonoma compares to Ventura · ×1
+- how long Apple supports iPhones for · ×1
+- how macOS 26 Tahoe compares to macOS 15 Sequoia · ×1
+- how macOS 27 Golden Gate compares to macOS 26 Tahoe · ×1
+- how to update your Mac here · ×1
+- http://docs.info.apple.com/article.html?artnum=75186 · ×1
+- https://earlymacintosh.org/cd.html · ×1
+- https://www.podigee.com/en/about/privacy · ×1
+- hypervisor · ×1
+- iOS / iPadOS iOS history · ×1
+- iOS 4 · ×1
+- iOS 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 26 27 · ×1
+- iTunes Store Books Store · ×1
+- icns · ×1
+- icons · ×1
+- improve this article · ×1
+- install a beta version of macOS · ×1
+- instant messaging · ×1
+- interoperability · ×1
+- joining Apple’s beta program · ×1
+- kernel · ×1
+- kernel panics · ×1
+- launchd · ×1
+- loophole · ×1
+- macOS 10.12 " Sierra · ×1
+- macOS 10.13 " High Sierra · ×1
+- macOS 10.14 " Mojave · ×1
+- macOS 10.15 " Catalina · ×1
+- macOS 11 " Big Sur · ×1
+- macOS 12 " Monterey · ×1
+- macOS 13 " Ventura · ×1
+- macOS 14 " Sonoma · ×1
+- macOS 27 Golden Gate · ×1
+- macOS 27 Golden Gate Guide · ×1
+- macOS macOS 10.12 Sierra · ×1
+- marketing · ×1
+- memory addressing · ×1
+- memory management · ×1
+- memory management unit · ×1
+- memory protection · ×1
+- model years · ×1
+- monolithic · ×1
+- more citations · ×1
+- multi-tasking · ×1
+- multi-threaded · ×1
+- multi-touch · ×1
+- multimedia · ×1
+- multitasking · ×1
+- multithreading · ×1
+- multiuser access · ×1
+- named references · ×1
+- nanokernel · ×1
+- news · ×1
+- newspapers · ×1
+- object-oriented · ×1
+- object-oriented operating system · ×1
+- one mouse/keyboard across Mac and iPad · ×1
+- open source · ×1
+- open-sourced · ×1
+- operating system · ×1
+- operating systems · ×1
+- optical disc · ×1
+- optical disc drive · ×1
+- original Macintosh System Software · ×1
+- originals · ×1
+- outline font · ×1
+- podigee.com · ×1
+- portmanteau · ×1
+- power-on self-test · ×1
+- pre-emptive multitasking · ×1
+- preemptive multitasking · ×1
+- printer drivers · ×1
+- project death march · ×1
+- proprietary software · ×1
+- protected memory · ×1
+- removed · ×1
+- resource fork · ×1
+- retronymically · ×1
+- scholar · ×1
+- scripting language · ×1
+- server computing · ×1
+- shadows · ×1
+- shares · ×1
+- shortcuts · ×1
+- skeuomorphism · ×1
+- splash screen · ×1
+- streaming service · ×1
+- symbolic links · ×1
+- systems on a chip · ×1
+- the surfing location · ×1
+- tvOS 9 · ×1
+- tvOS 9 10 11 12 13 14 15 16 17 18 26 27 · ×1
+- user interface · ×1
+- user-friendly · ×1
+- using an iPhone as a webcam · ×1
+- v t e · ×1
+- version 10.0 · ×1
+- version 10.1 · ×1
+- version 10.2 · ×1
+- version numbers · ×1
+- videoconferencing · ×1
+- virtual machine · ×1
+- virtual memory · ×1
+- virtual reality · ×1
+- visionOS version history · ×1
+- visionOS version history Italics denote upcoming products · ×1
+- vkernel · ×1
+- windows · ×1
+- wireless networking · ×1
+- word processor · ×1
+- workstation · ×1
+- x86 · ×1
+- © 2026 FoundryCo · ×1
+- © 2026 Sharpened Productions · ×1
+

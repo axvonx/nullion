@@ -1,0 +1,79 @@
+[
+ {
+  "name": "NE-Z80",
+  "a": {
+   "name": "NE-Z80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NE-Z80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Patinho Feio",
+  "a": {
+   "name": "Patinho Feio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patinho Feio (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Arduboy",
+  "a": null,
+  "b": {
+   "name": "Arduboy",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Arduboy (Wikipedia Category:Single-board computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gumstix",
+  "a": null,
+  "b": {
+   "name": "Gumstix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gumstix (Wikipedia Category:Single-board computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OpenPicus",
+  "a": null,
+  "b": {
+   "name": "OpenPicus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "OpenPicus (Wikipedia Category:Single-board computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "HiFive Unleashed",
+  "a": null,
+  "b": {
+   "name": "HiFive Unleashed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "HiFive Unleashed (Wikipedia Category:Single-board computers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COSMAC VIP",
+  "a": null,
+  "b": {
+   "name": "COSMAC VIP",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "COSMAC VIP (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

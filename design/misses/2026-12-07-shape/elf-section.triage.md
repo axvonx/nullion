@@ -1,0 +1,75 @@
+# Missed-guess triage: elf-section.md (2026-12-07)
+
+## elf-section · Name an ELF section
+
+- Note Section (×1): already in the bank
+- SUNW_ancillary (×1): already in the bank
+- SUNW_cap (×1): already in the bank
+- SUNW_syminfo (×1): already in the bank
+- Anubis (×1): not an answer: Anubis is an Egyptian deity, not an ELF section name.
+- CELPHASE (×1): not an answer: Not an ELF section name in any spec or known extension.
+- Don't click me (×1): not an answer: A joke, not a section name.
+- Dynamic Section (×1): the model's name '.dynamic' is already in the bank: The gABI's SHT_DYNAMIC section is named .dynamic.
+- Hash Table (×1): the model's name '.hash' is already in the bank: The gABI's SHT_HASH symbol hash table section is named .hash.
+- Initialization and Termination Routines (×1): not an answer: A descriptive phrase for .init and .fini, not a section name.
+- Move Section (×1): **to the Inbox** (judge unsure) as Move Section (heisenbug): I don't recognise a standard ELF section by this name, so it goes to review.
+- Name (×1): not an answer: Refers to the sh_name field, not a section name.
+- Next (×1): not an answer: Not an ELF section name.
+- Previous (×1): not an answer: Not an ELF section name.
+- Program Header (×1): not an answer: The program header table is a structure, not a section.
+- Program Header Name Section (×1): not an answer: No standard ELF section has this name.
+- Relocation (×1): not an answer: A section type description; the actual names are .rel.* and .rela.*, and the bare word is not a name.
+- SHF_ALLOC (×1): not an answer: A section flag constant, not a section name.
+- SHF_EXECINSTR (×1): not an answer: A section flag constant, not a section name.
+- SHF_MASKOS (×1): not an answer: A section flag mask constant, not a section name.
+- SHF_MASKPROC (×1): not an answer: A section flag mask constant, not a section name.
+- SHF_WRITE (×1): not an answer: A section flag constant, not a section name.
+- SHN_ABS (×1): not an answer: A special section index constant, not a section name.
+- SHN_COMMON (×1): not an answer: A special section index constant, not a section name.
+- SHN_HIOS (×1): not an answer: A special section index constant, not a section name.
+- SHN_HIPROC (×1): not an answer: A special section index constant, not a section name.
+- SHN_HIRESERVE (×1): not an answer: A special section index constant, not a section name.
+- SHN_LOOS (×1): not an answer: A special section index constant, not a section name.
+- SHN_LOPROC (×1): not an answer: A special section index constant, not a section name.
+- SHN_LORESERVE (×1): not an answer: A section header index constant, not a section name.
+- SHN_UNDEF (×1): not an answer: A special section index constant, not a section name.
+- SHT_DYNAMIC (×1): not an answer: A section type constant; the section itself is named .dynamic.
+- SHT_DYNSYM (×1): not an answer: A section type constant; the section itself is named .dynsym.
+- SHT_HASH (×1): not an answer: A section type constant; the section itself is named .hash.
+- SHT_HIOS (×1): not an answer: A section type range bound, not a section name.
+- SHT_HIPROC (×1): not an answer: A section type range bound, not a section name.
+- SHT_HIUSER (×1): not an answer: A section type range bound, not a section name.
+- SHT_LOOS (×1): not an answer: A section type range bound, not a section name.
+- SHT_LOPROC (×1): not an answer: A section type range bound, not a section name.
+- SHT_LOUSER (×1): not an answer: A section type range bound, not a section name.
+- SHT_NOBITS (×1): not an answer: A section type constant; the section itself is named .bss.
+- SHT_NOTE (×1): not an answer: A section type constant, not a section name.
+- SHT_NULL (×1): not an answer: A section type constant, not a section name.
+- SHT_PROGBITS (×1): not an answer: A section type constant, not a section name.
+- SHT_REL (×1): not an answer: A section type constant, not a section name.
+- SHT_REL SHT_RELA (×1): not an answer: Two section type constants combined, not a section name.
+- SHT_RELA (×1): not an answer: A section type constant, not a section name.
+- SHT_SHLIB (×1): not an answer: A reserved section type constant, not a section name.
+- SHT_STRTAB (×1): not an answer: A section type constant; the section itself is named .strtab.
+- SHT_SYMTAB (×1): not an answer: A section type constant; the section itself is named .symtab.
+- SHT_SYMTAB SHT_DYNSYM (×1): not an answer: Two section type constants combined, not a section name.
+- SUNW_ancillary_strtab (×1): **to the Inbox** (judge unsure) as SUNW_ancillary_strtab (race): I do not recognise this as a Solaris section name, so it goes to review.
+- SUNW_bss (×1): **to the Inbox** as .SUNW_bss (heisenbug): A Solaris ld extension section name used for the bss area.
+- SUNW_capchain (×1): **to the Inbox** as .SUNW_capchain (heisenbug): A Solaris capability-chain extension section name.
+- SUNW_capinfo (×1): **to the Inbox** as .SUNW_capinfo (heisenbug): Solaris/illumos ELF section for capability info (SHT_SUNW_CAPINFO).
+- SUNW_ctf (×1): **to the Inbox** as .SUNW_ctf (race): Solaris section holding Compact C Type Format debug type data.
+- SUNW_dynsymnsort (×1): **to the Inbox** as .SUNW_dynsymnsort (heisenbug): Solaris/illumos sorted dynamic symbol table section variant.
+- SUNW_dynsymsort (×1): **to the Inbox** as .SUNW_dynsymsort (heisenbug): Solaris/illumos sorted dynamic symbol table section (SHT_SUNW_dynsymsort).
+- SUNW_dyntlssort (×1): **to the Inbox** as .SUNW_dyntlssort (heisenbug): Solaris/illumos sorted dynamic TLS symbol section (SHT_SUNW_dyntlssort).
+- SUNW_heap (×1): **to the Inbox** (judge unsure) as SUNW_heap (heisenbug): Not recognised as a standard Solaris ELF section name; needs reviewer check.
+- SUNW_ldynsym (×1): **to the Inbox** as .SUNW_ldynsym (race): Solaris section holding the large dynamic symbol table (SHT_SUNW_ldynsym).
+- SUNW_move (×1): **to the Inbox** as .SUNW_move (race): Solaris section for partially initialized data entries (SHT_SUNW_move).
+- SUNW_phname (×1): **to the Inbox** (judge unsure) as SUNW_phname (heisenbug): Possibly a Solaris program-header name section, but not confidently recognised; needs reviewer check.
+- SUNW_reloc (×1): **to the Inbox** (judge unsure) as SUNW_reloc (heisenbug): Possibly a Solaris relocation section, but not confidently recognised; needs reviewer check.
+- SUNW_symtabnsort (×1): **to the Inbox** as .SUNW_symtabnsort (heisenbug): Solaris/illumos sorted static symbol table section variant.
+- SUNW_symtabsort (×1): **to the Inbox** as .SUNW_symtabsort (heisenbug): Solaris/illumos sorted static symbol table section (SHT_SUNW_symtabsort).
+- SUNW_symtlssort (×1): **to the Inbox** as .SUNW_symtlssort (heisenbug): Solaris/illumos sorted static TLS symbol section (SHT_SUNW_symtlssort).
+- SUNW_version (×1): **to the Inbox** (judge unsure) as SUNW_version (heisenbug): Possibly a legacy Solaris version section, but not confidently recognised; needs reviewer check.
+- Techaro (×1): not an answer: Company name, not an ELF section.
+- rel name (×1): not an answer: Placeholder pattern, not a named ELF section; the .rel prefix is only a naming convention.
+- rela name (×1): not an answer: Placeholder pattern, not a named ELF section; the .rela prefix is only a naming convention.

@@ -1,0 +1,346 @@
+# Missed-guess triage: floating-point-format.md (2026-12-06)
+
+## floating-point-format · Name a floating-point format
+
+- 128-bit (×1): not an answer: A generic size, not a named floating-point format.
+- 256-bit (×1): not an answer: A generic size, not a named floating-point format.
+- 2Sum (×1): not an answer: An error-free summation algorithm, not a number format.
+- 32-bit (×1): not an answer: A generic size; the named format would be binary32.
+- 4a (×1): not an answer: Not a recognised floating-point format.
+- 4b (×1): not an answer: Not a recognised floating-point format.
+- 4c (×1): not an answer: Not a recognised floating-point format.
+- 4d (×1): not an answer: Not a recognised floating-point format.
+- 4e (×1): not an answer: Not a recognised floating-point format.
+- 4f (×1): not an answer: Not a recognised floating-point format.
+- 4g (×1): not an answer: Not a recognised floating-point format.
+- 4z (×1): not an answer: Not a recognised floating-point format.
+- 64-bit (×1): not an answer: A generic size, not a named floating-point format.
+- 80x87 (×1): **to the Inbox** as x87 80-bit extended precision (leak): Refers to the Intel x87 family's vendor-specific 80-bit extended-precision format, though it is named by processor family rather than format.
+- ACM Computing Surveys (×1): not an answer: A journal, not a number format.
+- ACM Transactions on Programming Languages and Systems (×1): not an answer: A journal, not a number format.
+- ANSI/IEEE Std 754-2019 (×1): not an answer: A standard that defines formats, not a format itself.
+- Abstract data type (×1): not an answer: A programming concept, not a number format.
+- Address (×1): not an answer: A memory concept, not a number format.
+- Address physical (×1): not an answer: A memory concept, not a number format.
+- Algebraic data type (×1): not an answer: A type-system concept, not a number format.
+- Algebraic data type generalized (×1): not an answer: A type-system concept, not a number format.
+- Alternative Number Formats (×1): not an answer: A general category, not a single named format.
+- Alternatives (×1): not an answer: Not a named floating-point format.
+- Any type (×1): not an answer: A type-system concept, not a number format.
+- Application (×1): not an answer: A generic word for a program, not a floating-point format.
+- Arbitrary precision (×1): not an answer: A general concept of arithmetic, not a named format.
+- Arbitrary-precision or bignum (×1): not an answer: Refers to a category of arithmetic, not a specific format.
+- Archived (×1): not an answer: Not a floating-point format.
+- Array (×1): not an answer: A data structure, not a floating-point format.
+- Associative array (×1): not an answer: A data structure, not a floating-point format.
+- Binade (×1): not an answer: The interval between consecutive powers of two in floating point, a concept rather than a format.
+- Binary floating-point (×1): not an answer: A general category of formats, not a specific named one.
+- Binary floating-point precision (×1): not an answer: Describes a property of formats, not a named format.
+- Birkhäuser (×1): not an answer: A publisher, not a floating-point format.
+- Bit (×1): not an answer: The basic unit of information, not a floating-point format.
+- Bit array (×1): not an answer: A data structure, not a floating-point format.
+- Block floating point (×1): not an answer: A number-representation technique rather than a single named format, so unclear; treated as non-member.
+- Bluetooth (×1): not an answer: A wireless protocol, not a floating-point format.
+- Boolean (×1): not an answer: A data type for true/false values, not a floating-point format.
+- Bottom type (×1): not an answer: A type-theory concept, not a floating-point format.
+- Boxing (×1): not an answer: Wrapping a primitive in an object, not a floating-point format.
+- Byte (×1): not an answer: A unit of eight bits, not a floating-point format.
+- C mathematical functions (×1): not an answer: A standard library component, not a floating-point format.
+- Category (×1): not an answer: Not a floating-point format.
+- Character (×1): not an answer: A text unit, not a floating-point format.
+- Class (×1): not an answer: An object-oriented construct, not a floating-point format.
+- Cleve Moler on Floating Point numbers (×1): not an answer: An article or essay about floating point, not a format.
+- Collection (×1): not an answer: A generic data structure term, not a floating-point format.
+- Comparing binary floats (×1): not an answer: Describes an operation on floats, not a named format.
+- Comparisons and total ordering [ 28 ] [ 29 ] (×1): not an answer: A topic from the IEEE 754 standard, not a named format.
+- Complex (×1): not an answer: A general data type category, not a named floating-point format.
+- Composite (×1): not an answer: Not a floating-point format.
+- Computer architecture (×1): not an answer: A broad field, not a floating-point format.
+- Computer architecture bit widths (×1): not an answer: A general concept, not a named floating-point format.
+- Computer architecture bit widths Bit 1 (×1): not an answer: A general concept, not a named floating-point format.
+- Conversions to and from integer [ 21 ] [ 22 ] (×1): not an answer: An operation topic from IEEE 754, not a format.
+- Coprocessor (×1): not an answer: A hardware category, not a floating-point format.
+- Copying and manipulating the sign (×1): not an answer: An operation topic, not a format.
+- Cowlishaw (×1): not an answer: Mike Cowlishaw is a person associated with decimal arithmetic, not a format name.
+- Cray (×1): not an answer: A vendor name; Cray's floating-point formats are not known by this name.
+- Current (×1): not an answer: Not a floating-point format.
+- Data structure (×1): not an answer: Not a floating-point format.
+- Data types (×1): not an answer: A general category, not a named floating-point format.
+- Decimal (×1): not an answer: Too generic to name a specific format such as decimal32 or decimal64.
+- Decimal floating-point (×1): not an answer: A category of formats, not a single named format.
+- Decimal floating-point precision (×1): not an answer: A property of decimal formats, not a named format.
+- Dependent (×1): not an answer: Not a floating-point format.
+- Division (×1): not an answer: An arithmetic operation, not a format.
+- E is the length of the exponent field (×1): not an answer: A definition of a parameter, not a named format.
+- Empty type (×1): not an answer: A type-theory concept, not a floating-point format.
+- Enumerated type (×1): not an answer: A type-system concept, not a floating-point format.
+- Equality (×1): not an answer: A comparison concept, not a format.
+- Ethernet (×1): not an answer: A networking standard, not a floating-point format.
+- Exception (×1): not an answer: A general concept; IEEE exception flags are not a format.
+- Extended precision (×1): **to the Inbox** as Extended precision (npe): The x87 80-bit extended-precision format is a named vendor-specific binary floating-point format.
+- Extended precision Long double (×1): **to the Inbox** as Extended precision (long double) (leak): The C long double type is usually the x87 80-bit extended-precision format on x86.
+- F107 and F161 High-Precision Floating-Point Data Types (×1): not an answer: I am unsure these are a recognized named floating-point formats.
+- Fixed point (×1): not an answer: Fixed-point is a different number representation, not a floating-point format.
+- Fixed-point arithmetic (×1): not an answer: Fixed-point arithmetic is not a floating-point format.
+- Floating point (×1): not an answer: This is the general concept, not a named format.
+- Floating point Reduced precision Minifloat (×1): **to the Inbox** as Minifloat (race): Minifloat is a named family of reduced-precision binary floating-point formats, such as FP8.
+- Floating-point (×1): not an answer: This is the general concept, not a named format.
+- Floating-point arithmetic (×1): not an answer: This names a field of computation, not a format.
+- Floating-point arithmetic § Exception handling (×1): not an answer: This is a section of an article on arithmetic, not a format.
+- Floating-point formats (×1): not an answer: This is a generic plural, not a specific named format.
+- Function type (×1): not an answer: This is a type-system concept, not a floating-point format.
+- G.711 8-bit floats (×1): not an answer: G.711 is a companding telephony codec, not a floating-point format, and I am unsure of the claim.
+- G.711 A-Law (×1): not an answer: A-law is a logarithmic companding scheme for audio, not a floating-point format.
+- Generic (×1): not an answer: This is not a named floating-point format.
+- Handbook of Floating-Point Arithmetic (×1): not an answer: This is a book, not a format.
+- Hecker (×1): not an answer: This is a surname, not a floating-point format.
+- Hewlett-Packard (×1): not an answer: This is a company, not a floating-point format.
+- IEEE 754 Reference Material (×1): not an answer: This names documentation for the standard, not a format.
+- IEEE 754 double-precision (×1): **to the Inbox** as IEEE 754 double-precision (binary64) (off-by-one): Double precision is the standard 64-bit binary floating-point format defined by IEEE 754.
+- IEEE 754 single-precision (×1): **to the Inbox** as IEEE 754 single-precision (binary32) (off-by-one): Single precision is the standard 32-bit binary floating-point format defined by IEEE 754.
+- IEEE 754-2008 decimal128 (×1): the model's name 'decimal128' is already in the bank: Decimal128 is a decimal floating-point format defined in IEEE 754-2008.
+- Inductive (×1): not an answer: This is not a floating-point format.
+- Infinity (×1): not an answer: This is a special value, not a format.
+- Institute of Electrical and Electronics Engineers (×1): not an answer: This is an organization, not a floating-point format.
+- Integer (×1): not an answer: An integer type, not a floating-point format.
+- Integer signedness (×1): not an answer: A property of integers, not a floating-point format.
+- Interface (×1): not an answer: A generic term, not a floating-point format.
+- International Electrotechnical Commission (×1): not an answer: A standards organization, not a format; it publishes related standards.
+- Intersection (×1): not an answer: A set or interval operation, not a floating-point format.
+- Interval (×1): not an answer: Interval arithmetic is a technique, not a floating-point format.
+- Java programming language (×1): not an answer: A programming language, not a floating-point format.
+- JavaScript (×1): not an answer: A programming language, not a floating-point format.
+- Kahan on creating IEEE Standard Floating Point (×1): not an answer: A reference to a paper or talk, not a named format.
+- Kahan summation algorithm (×1): not an answer: A summation algorithm, not a floating-point format.
+- Kind (×1): not an answer: A generic term, not a floating-point format.
+- Kind metaclass (×1): not an answer: A Haskell type-system concept, not a floating-point format.
+- Let's Get To The (×1): not an answer: Not a computing term.
+- Level-index arithmetic (×1): not an answer: A number representation scheme, not a named floating-point format.
+- List (×1): not an answer: A data structure, not a floating-point format.
+- Logarithmic number system (×1): not an answer: A distinct number system that is not a named floating-point format.
+- Long double (×1): **to the Inbox** as long double (npe): A vendor-specific extended-precision floating-point type, such as the x87 80-bit format.
+- LuaJIT (×1): not an answer: A Lua compiler, not a floating-point format.
+- M is the length of the mantissa (×1): not an answer: A definition fragment, not a format name.
+- MXFP4 and NVFP4 (×1): the model's name 'MXFP4' is already in the bank: MXFP4 is a standard microscaling FP4 format; NVFP4 is NVIDIA's FP4 format.
+- Machine learning (×1): not an answer: A field of study, not a floating-point format.
+- Minifloat (×1): already added to the Inbox earlier in this run: A family of small floating-point formats, so it names a real class of format.
+- Minifloats (×1): the model's name 'Minifloat' is **in the Inbox only: still rejected in play**: Plural of the minifloat family of small floating-point formats.
+- Mode (×1): not an answer: A generic term, not a floating-point format; rounding modes are not formats.
+- Multiplication (×1): not an answer: An arithmetic operation, not a floating-point format.
+- NaN (×1): not an answer: NaN is a special value, not a format.
+- NaNs (×1): not an answer: NaNs are special values, not a format.
+- Name (×1): not an answer: A generic word, not a format.
+- Negative zero is treated as smaller than positive zero (×1): not an answer: This is a statement about zero comparison, not a format.
+- Numeric (×1): not an answer: A generic category, not a named format.
+- Object (×1): not an answer: A general programming concept, not a format.
+- Object metaobject (×1): not an answer: A programming concept, not a format.
+- Octuple (×1): the model's name 'Octuple precision' is already in the bank: Octuple precision (binary256) is a named IEEE 754 floating-point format, though rarely recalled.
+- One can refer to a format using 16 bits or less as a (×1): not an answer: An unfinished sentence fragment, not a format name.
+- Opaque data type (×1): not an answer: A general type concept, not a floating-point format.
+- Option type (×1): not an answer: A type-system concept, not a floating-point format.
+- Other (×1): not an answer: A generic word, not a format.
+- PMBus Linear-11 (×1): **to the Inbox** as PMBus Linear-11 (heisenbug): LINEAR11 is a named floating-point-style data format defined in the PMBus specification.
+- Parametric polymorphism (×1): not an answer: A type-theory concept, not a format.
+- Pointer (×1): not an answer: A memory reference concept, not a floating-point format.
+- Previous and next consecutive values [ 21 ] (×1): not an answer: A citation-marked fragment about adjacent floats, not a format name.
+- Primitive data type (×1): not an answer: A general type concept, not a floating-point format.
+- Product (×1): not an answer: A generic word, not a format.
+- Proposed (×1): not an answer: A generic word, not a format.
+- Qat (×1): not an answer: Not a recognized floating-point format.
+- Qav (×1): not an answer: Not a recognized floating-point format.
+- Qay (×1): not an answer: Not a recognized floating-point format.
+- Qaz (×1): not an answer: Not a recognized floating-point format.
+- Qbb (×1): not an answer: Not a recognized floating-point format.
+- Quadruple (×1): **to the Inbox** as Quadruple precision (leak): Quadruple precision (binary128) is a standard IEEE 754 floating-point format, fairly well known.
+- Quadruple precision (×1): already added to the Inbox earlier in this run: Common name for the IEEE 754 binary128 format.
+- Radeon R300 (×1): not an answer: A GPU chip, not a floating-point format (its FP24 format is not named here).
+- Rational (×1): not an answer: Rational numbers are not a floating-point format.
+- Record or Struct (×1): not an answer: A data-structure concept, not a number format.
+- Recursive data type (×1): not an answer: A type-theory concept, not a number format.
+- Reference (×1): not an answer: A general programming concept, not a number format.
+- Refinement (×1): not an answer: A type-theory concept, not a number format.
+- Related (×1): not an answer: Not a named format.
+- Related topics (×1): not an answer: Not a named format.
+- Revision (×1): not an answer: Not a named format.
+- Revol (×1): not an answer: Not a known floating-point format.
+- Round to nearest (×1): not an answer: A rounding mode, not a format.
+- S is the length of the sign field (×1): not an answer: A description of a field, not a format name.
+- Semaphore (×1): not an answer: A concurrency primitive, not a number format.
+- Set (×1): not an answer: A general mathematical concept, not a number format.
+- Sign (×1): not an answer: Refers to the sign bit, not a format.
+- Springer International Publishing AG (×1): not an answer: A publisher, not a number format.
+- Standard Apple Numerics Environment (×1): **to the Inbox** as Standard Apple Numerics Environment (race): SANE is Apple's named vendor floating-point environment, defining its 80-bit extended format.
+- Stream (×1): not an answer: A data-flow concept, not a number format.
+- String (×1): not an answer: A text data type, not a number format.
+- String null-terminated (×1): not an answer: A string representation, not a number format.
+- Strongly typed identifier (×1): not an answer: A type-system concept, not a number format.
+- Subnormal numbers (×1): not an answer: A feature of floats, not a named format.
+- Subtraction (×1): not an answer: An arithmetic operation, not a format.
+- Subtyping (×1): not an answer: A type-theory concept, not a number format.
+- Superseded (×1): not an answer: A status term, not a floating-point format.
+- Supplementary readings for IEEE 754 (×1): not an answer: A reading list title, not a format.
+- Survey of Floating-Point Formats (×1): not an answer: A paper title, not a format.
+- Table-maker's dilemma (×1): not an answer: A rounding problem, not a format.
+- Tapered floating point (×1): not an answer: A general class of formats rather than a specific named format, so unsure.
+- Testing and setting status flags [ 31 ] (×1): not an answer: A section heading from the standard, not a format.
+- Text (×1): not an answer: A generic word, not a floating-point format.
+- The IEEE Standard 754 (×1): not an answer: The standard that defines formats, not a format itself.
+- The pitfalls of verifying floating-point computations (×1): not an answer: A paper title, not a format.
+- Trit (×1): not an answer: A ternary digit unit, not a floating-point format.
+- Tryte (×1): not an answer: A ternary data unit, not a floating-point format.
+- Type class (×1): not an answer: A type-system concept, not a floating-point format.
+- Type constructor (×1): not an answer: A type-system concept, not a floating-point format.
+- Type conversion (×1): not an answer: A programming operation, not a floating-point format.
+- Type system (×1): not an answer: A programming language concept, not a floating-point format.
+- Type theory (×1): not an answer: A field of logic and computing, not a floating-point format.
+- Uninterpreted (×1): not an answer: An adjective, not a floating-point format.
+- Union (×1): not an answer: A data type construct, not a floating-point format.
+- Union tagged (×1): not an answer: A data type construct, not a floating-point format.
+- Unit type (×1): not an answer: A type-system concept, not a floating-point format.
+- Value (×1): not an answer: A generic term, not a floating-point format.
+- Variable (×1): not an answer: A programming concept, not a floating-point format.
+- Void (×1): not an answer: A type or keyword, not a floating-point format.
+- Wi-Fi (×1): not an answer: A wireless networking standard, not a floating-point format.
+- WiGig (×1): not an answer: A wireless networking standard, not a floating-point format.
+- Word (×1): not an answer: A word is a machine data-width unit, not a floating-point format.
+- Year (×1): not an answer: A unit of time, not a floating-point format.
+- Zigbee (×1): not an answer: A wireless protocol, not a floating-point format.
+- __hip_fp4_e2m1 (×1): **to the Inbox** as __hip_fp4_e2m1 (heisenbug): AMD HIP's vendor-specific FP4 E2M1 type, a microscaling float format.
+- __hip_fp6_e2m3 (×1): **to the Inbox** as __hip_fp6_e2m3 (heisenbug): AMD HIP's vendor-specific FP6 E2M3 type, a microscaling float format.
+- __hip_fp6_e3m2 (×1): **to the Inbox** as __hip_fp6_e3m2 (heisenbug): AMD HIP's vendor-specific FP6 E3M2 type, a microscaling float format.
+- __hip_fp8_e4m3 (×1): **to the Inbox** as __hip_fp8_e4m3 (race): AMD HIP's vendor-specific FP8 E4M3 type, matching the standard OCP FP8 format.
+- __hip_fp8_e5m2 (×1): **to the Inbox** as __hip_fp8_e5m2 (race): AMD HIP's vendor-specific FP8 E5M2 type, matching the standard OCP FP8 format.
+- aa (×1): not an answer: Not a recognised floating-point format name.
+- ab (×1): not an answer: Not a recognised floating-point format name.
+- ac (×1): not an answer: Not a recognised floating-point format name.
+- ad (×1): not an answer: Not a recognised floating-point format name.
+- ae (×1): not an answer: Not a recognised floating-point format name.
+- af (×1): not an answer: Not a recognised floating-point format name.
+- ag (×1): not an answer: Not a recognised floating-point format name.
+- ah (×1): not an answer: Not a recognised floating-point format name.
+- ai (×1): not an answer: Not a recognised floating-point format name.
+- aj (×1): not an answer: Not a recognised floating-point format name.
+- ak (×1): not an answer: Not a recognised floating-point format name.
+- an (×1): not an answer: Not a recognised floating-point format name.
+- aq (×1): not an answer: Not a recognised floating-point format name.
+- arXiv (×1): not an answer: A preprint repository, not a floating-point format.
+- at (×1): not an answer: Not a recognised floating-point format name.
+- au (×1): not an answer: Not a recognised floating-point format name.
+- av (×1): not an answer: Not a recognised floating-point format name.
+- ax (×1): not an answer: Not a floating-point format.
+- ay (×1): not an answer: Not a floating-point format.
+- az (×1): not an answer: Not a floating-point format.
+- ba (×1): not an answer: Not a floating-point format.
+- backpropagation (×1): not an answer: A neural-network training algorithm, not a number format.
+- bb (×1): not an answer: Not a floating-point format.
+- bc (×1): not an answer: Not a floating-point format.
+- bd (×1): not an answer: Not a floating-point format.
+- be (×1): not an answer: Not a floating-point format.
+- bf (×1): not an answer: Too ambiguous to name a specific format, though it may abbreviate bfloat16.
+- bh (×1): not an answer: Not a floating-point format.
+- bi (×1): not an answer: Not a floating-point format.
+- bias (×1): not an answer: A exponent offset used within formats, not a format itself.
+- binary (×1): not an answer: A numeral base, not a named floating-point format.
+- bits (×1): not an answer: A unit of storage, not a floating-point format.
+- bk (×1): not an answer: Not a floating-point format.
+- block floating-point (×1): **to the Inbox** as block floating-point (race): A named shared-exponent representation (BFP) used in DSP and ML hardware, though it is a format family rather than one fixed layout.
+- bn (×1): not an answer: Not a floating-point format.
+- bt (×1): not an answer: Not a floating-point format.
+- bu (×1): not an answer: Not a floating-point format.
+- by (×1): not an answer: Not a floating-point format.
+- bz (×1): not an answer: Not a floating-point format.
+- ca (×1): not an answer: Not a floating-point format.
+- calculation (×1): not an answer: A generic activity, not a number format.
+- cb (×1): not an answer: Not a floating-point format.
+- cc (×1): not an answer: Two-letter token that names no floating-point format.
+- cd (×1): not an answer: Two-letter token that names no floating-point format.
+- ce (×1): not an answer: Two-letter token that names no floating-point format.
+- cfloat16 (×1): not an answer: I can't verify a named cfloat16 format, and <cfloat> is only a C header for limits.
+- cfloat32 (×1): not an answer: I can't verify a named cfloat32 format, and <cfloat> is only a C header for limits.
+- cfloat64 (×1): not an answer: I can't verify a named cfloat64 format, and <cfloat> is only a C header for limits.
+- cg (×1): not an answer: Two-letter token that names no floating-point format.
+- ch (×1): not an answer: Two-letter token that names no floating-point format.
+- ck (×1): not an answer: Two-letter token that names no floating-point format.
+- cl.exe (×1): not an answer: It is Microsoft's C/C++ compiler executable, not a number format.
+- cm (×1): not an answer: Two-letter token that names no floating-point format.
+- cn (×1): not an answer: Two-letter token that names no floating-point format.
+- computing (×1): not an answer: A general word, not a named floating-point format.
+- cp (×1): not an answer: Two-letter token that names no floating-point format.
+- cq (×1): not an answer: Two-letter token that names no floating-point format.
+- cr (×1): not an answer: Two-letter token that names no floating-point format.
+- cs (×1): not an answer: Two-letter token that names no floating-point format.
+- cs/0701192 (×1): not an answer: It looks like an arXiv-style identifier, not a number format.
+- ct (×1): not an answer: Two-letter token that names no floating-point format.
+- cu (×1): not an answer: Two-letter token that names no floating-point format.
+- cv (×1): not an answer: Two-letter token that names no floating-point format.
+- cw (×1): not an answer: Two-letter token that names no floating-point format.
+- cx (×1): not an answer: Two-letter token that names no floating-point format.
+- cy (×1): not an answer: Two-letter token that names no floating-point format.
+- cz (×1): not an answer: Two-letter token that names no floating-point format.
+- da (×1): not an answer: Not a floating-point format name.
+- db (×1): not an answer: Not a floating-point format name.
+- dd (×1): not an answer: Not a floating-point format name.
+- de (×1): not an answer: Not a floating-point format name.
+- decimal (×1): not an answer: Refers to the decimal category, not a specific named format.
+- df (×1): not an answer: Not a floating-point format name.
+- doi (×1): not an answer: Not a floating-point format name.
+- exception (×1): not an answer: A floating-point exception concept, not a format.
+- extended (×1): **to the Inbox** as x87 extended precision (race): Short for the x87 80-bit extended-precision format, a named IEEE 754 format.
+- extended real number line (×1): not an answer: A mathematical concept, not a number format.
+- fixed-point arithmetic (×1): not an answer: Fixed-point, not floating-point.
+- float (×1): **to the Inbox** as float (off-by-one): C/C++ name for the IEEE 754 binary32 single-precision format.
+- float16 (×1): **to the Inbox** as float16 (npe): IEEE 754 binary16 half-precision format.
+- float32 (×1): **to the Inbox** as float32 (off-by-one): IEEE 754 binary32 single-precision format.
+- float4 (×1): **to the Inbox** as FP4 (race): 4-bit floating-point format (E2M1) in the OCP microscaling specification.
+- float6 (×1): **to the Inbox** as FP6 (heisenbug): 6-bit floating-point format in the OCP microscaling specification.
+- float64 (×1): **to the Inbox** as float64 (off-by-one): IEEE 754 binary64 double-precision format.
+- float8 (×1): the model's name 'FP8' is already in the bank: 8-bit floating-point formats (E4M3, E5M2) used in machine learning hardware.
+- floating-point (×1): not an answer: The general concept, not a specific named format.
+- floating-point arithmetic (×1): not an answer: The general concept, not a specific named format.
+- formats (×1): not an answer: Plural generic word, not a named format.
+- functions with a discontinuity (×1): not an answer: A mathematical concept, not a number format.
+- generalized (×1): not an answer: Not a named floating-point format.
+- here is an example implementation (×1): not an answer: Not a format name.
+- hexadecimal floating-point format (×1): the model's name 'IBM hexadecimal floating-point' is already in the bank: IBM base-16 floating-point format (HFP) used in System/360 and successors.
+- in GDScript (×1): not an answer: A phrase about a language, not a floating-point format.
+- in Python (×1): not an answer: A phrase about a language, not a floating-point format.
+- increasingly large language models (×1): not an answer: A phrase about AI models, not a floating-point format.
+- infinities (×1): not an answer: A value concept in floating-point, not a named format.
+- infinity (×1): not an answer: A value concept in floating-point, not a named format.
+- int16 (×1): not an answer: A fixed-point integer type, not a floating-point format.
+- int16_t (×1): not an answer: A C integer typedef, not a floating-point format.
+- int32 (×1): not an answer: A fixed-point integer type, not a floating-point format.
+- int32_t (×1): not an answer: A C integer typedef, not a floating-point format.
+- int64 (×1): not an answer: A fixed-point integer type, not a floating-point format.
+- int64_t (×1): not an answer: A C integer typedef, not a floating-point format.
+- int8 (×1): not an answer: A fixed-point integer type, not a floating-point format.
+- int8_t (×1): not an answer: A C integer typedef, not a floating-point format.
+- interpreting (×1): not an answer: A verb, not a floating-point format.
+- libhipcxx (×1): not an answer: A C++ standard library project, not a floating-point format.
+- library_types.h (×1): not an answer: A header file name, not a floating-point format.
+- link (×1): not an answer: A general computing term, not a floating-point format.
+- loss of an Ariane 5 (×1): not an answer: A reference to the 1996 failure, not a floating-point format.
+- metaclass (×1): not an answer: An OOP concept, not a floating-point format.
+- metaobject (×1): not an answer: An OOP concept, not a floating-point format.
+- n (×1): not an answer: A single letter, not a floating-point format.
+- null-terminated (×1): not an answer: A string storage convention, not a floating-point format.
+- pdf (×1): not an answer: A document file format, not a floating-point format.
+- physical (×1): not an answer: An adjective, not a floating-point format.
+- placement of the NaN signaling bit (×1): not an answer: A detail of IEEE 754 NaN encoding, not a named format.
+- portably (×1): not an answer: An adverb, not a named floating-point format.
+- precision (×1): not an answer: A general property of number formats, not a named format.
+- reciprocal (×1): not an answer: A mathematical operation, not a floating-point format.
+- rocminfo (×1): not an answer: A diagnostic tool for AMD ROCm, not a number format.
+- rst (×1): not an answer: A markup format for documentation, unrelated to floating point.
+- sign-magnitude (×1): not an answer: A general integer and number encoding scheme, not a named floating-point format.
+- signedness (×1): not an answer: A property of integer types, not a floating-point format.
+- significand (×1): not an answer: A component of a floating-point number, not a format.
+- special numbers specified in the IEEE 754 standard (×1): not an answer: A description of concepts such as NaN and infinity, not a named format.
+- strictfp (×1): not an answer: A Java keyword controlling floating-point semantics, not a number format.
+- subnormal numbers (×1): not an answer: A category of values within floating-point formats, not a named format.
+- tagged (×1): not an answer: An adjective with no floating-point meaning as a format name.
+- underflow (×1): not an answer: A floating-point exception condition, not a format.
+- virtual (×1): not an answer: A general computing adjective, not a floating-point format.
+- xor (×1): not an answer: A bitwise logic operation, not a floating-point format.
+- § Alternate exception handling (×1): not an answer: A section heading, not a floating-point format.
+- § Comparison predicates (×1): not an answer: A section heading about comparisons, not a floating-point format.

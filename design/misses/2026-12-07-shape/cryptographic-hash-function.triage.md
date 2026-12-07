@@ -1,0 +1,200 @@
+# Missed-guess triage: cryptographic-hash-function.md (2026-12-07)
+
+## cryptographic-hash-function · Name a cryptographic hash function
+
+- About CSRC Expand or Collapse (×1): not an answer: Website navigation UI text, not a cryptographic hash function.
+- Accessibility (×1): not an answer: A general topic and website link, not a cryptographic hash function.
+- Activities & Products (×1): not an answer: Website navigation label, not a cryptographic hash function.
+- All Public Drafts (×1): not an answer: Website navigation label, not a cryptographic hash function.
+- Applications (×1): not an answer: A generic term and website section, not a cryptographic hash function.
+- Applied Cybersecurity Division (×1): not an answer: An organizational division at NIST, not a cryptographic hash function.
+- Approved Algorithms (×1): not an answer: A generic category label, not a specific cryptographic hash function.
+- Authenticated encryption (×1): not an answer: A class of cryptographic schemes, not a cryptographic hash function.
+- Authenticated encryption modes (×1): not an answer: A category of cipher modes, not a cryptographic hash function.
+- Back to Top (×1): not an answer: Website UI button text, not a cryptographic hash function.
+- Bart Preneel (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- Bernstein 's hash djb2 [ 2 ] (×1): not an answer: djb2 is a non-cryptographic hash function, not a cryptographic one.
+- Birthday attack (×1): not an answer: A cryptanalytic attack, not a cryptographic hash function.
+- Block cipher (×1): not an answer: A class of symmetric-key primitives, not a cryptographic hash function.
+- Books (×1): not an answer: A generic category label, not a cryptographic hash function.
+- CSRC MENU (×1): not an answer: Website UI menu label, not a cryptographic hash function.
+- ChaCha20-Poly1305 (×1): not an answer: An authenticated encryption (AEAD) construction, not a cryptographic hash function.
+- Chaining values (×1): not an answer: Internal state values used in hash constructions, not a hash function.
+- Commerce.gov (×1): not an answer: A government website domain, not a cryptographic hash function.
+- Comparison of cryptographic hash functions (×1): not an answer: A reference article title, not a cryptographic hash function.
+- Computer Security Division (×1): not an answer: An organizational division at NIST, not a cryptographic hash function.
+- Computer Security Resource Center (×1): not an answer: A NIST resource center, not a cryptographic hash function.
+- Conference Papers (×1): not an answer: A publication category, not a cryptographic hash function.
+- Copyrights (×1): not an answer: A legal/website footer term, not a cryptographic hash function.
+- Cryptographic Algorithm Validation Program (×1): not an answer: A NIST validation program, not a cryptographic hash function.
+- Cryptographic Standards and Guidelines (×1): not an answer: A general standards category rather than a named cryptographic hash function.
+- Cryptographic Technology (×1): not an answer: A broad technical area rather than a cryptographic hash function.
+- Cryptographic hash function (×1): not an answer: This is the category itself, not a named instance.
+- Cryptographic hash functions (×1): not an answer: This is the plural of the category, not a named instance.
+- Cryptographic protocol Authentication protocol (×1): not an answer: Refers to protocol types rather than a cryptographic hash function.
+- Cryptographically secure pseudorandom number generator (×1): not an answer: A CSPRNG is a different cryptographic primitive, not a hash function.
+- Cybersecurity and Privacy Applications (×1): not an answer: A general topic or program area, not a cryptographic hash function.
+- Digital Signatures (×1): not an answer: A cryptographic scheme/application rather than a hash function.
+- Drafts for Public Comment (×1): not an answer: A publication status section, not a cryptographic hash function.
+- ECRYPT Benchmarking of Cryptographic Hashes (×1): not an answer: A benchmarking project (eBASH) for hash functions, not a hash function itself.
+- Eli Biham (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- Environmental Policy (×1): not an answer: Unrelated to cryptographic hash functions.
+- Events (×1): not an answer: A generic navigation label, not a cryptographic hash function.
+- Example with Intermediate Values (×1): not an answer: A documentation section title, not a cryptographic hash function.
+- FIPS 180-4 (×1): not an answer: A NIST standard document specifying multiple SHA functions rather than a single named hash function.
+- Final Pubs (×1): not an answer: A publication status label, not a cryptographic hash function.
+- Fowler–Noll–Vo hash function (×1): not an answer: FNV is a non-cryptographic hash function.
+- GNU AWK (×1): not an answer: A text-processing language and utility, not a cryptographic hash function.
+- Garlic routing (×1): not an answer: An anonymous network routing technique, not a hash function.
+- General purpose key derivation functions (×1): not an answer: A class of key derivation primitives, not a named hash function.
+- Glossary (×1): not an answer: A reference section, not a cryptographic hash function.
+- Hans Dobbertin (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- Hardware Security Group (×1): not an answer: An organization/working group, not a cryptographic hash function.
+- Harvest now (×1): not an answer: Part of the 'harvest now, decrypt later' threat model, not a hash function.
+- Hash collision (×1): not an answer: A property or attack on hash functions, not a hash function itself.
+- Hash function (×1): not an answer: Generic term for a class of functions, not a named cryptographic hash function.
+- Hash function Cryptographic hash function (×1): not an answer: Generic concept and navigation text rather than a named hash function.
+- Hash function security summary (×1): not an answer: A section heading rather than a named cryptographic hash function.
+- ITL Bulletins (×1): not an answer: NIST Information Technology Laboratory publications, not a hash function.
+- Information Quality Standards (×1): not an answer: An organizational policy topic, not a cryptographic hash function.
+- Information Technology Laboratory (×1): not an answer: A NIST research laboratory, not a cryptographic hash function.
+- Information-theoretic security (×1): not an answer: A security property/model, not a cryptographic hash function.
+- Joan Daemen (×1): not an answer: A cryptographer (co-designer of Keccak/SHA-3), not a hash function.
+- Josef Pieprzyk (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- Journal Articles (×1): not an answer: A publication category, not a cryptographic hash function.
+- Key derivation functions (×1): not an answer: A class of cryptographic primitives, not a named hash function.
+- Key exchange (×1): not an answer: A cryptographic protocol category, not a hash function.
+- Key generator (×1): not an answer: A generic tool or concept, not a cryptographic hash function.
+- Key schedule (×1): not an answer: A sub-algorithm within a cipher, not a cryptographic hash function.
+- Key stretching (×1): not an answer: A password-hardening technique, not a named cryptographic hash function.
+- Known attacks (×1): not an answer: A generic section heading, not a cryptographic hash function.
+- LM hash (×1): **to the Inbox** as LM hash (race): The LAN Manager hash is a named legacy Microsoft Windows cryptographic hash function.
+- LSH [ 25 ] (×1): the model's name 'LSH' is already in the bank: LSH is a South Korean standardized cryptographic hash function (KS X 3262).
+- Laws & Regulations (×1): not an answer: A general legal/navigation heading, not a cryptographic hash function.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a cryptographic hash function.
+- List Comparison Known attacks (×1): not an answer: Wikipedia navigation/section text, not a cryptographic hash function.
+- MAC functions (×1): not an answer: A class of authentication primitives, not a named cryptographic hash function.
+- Merkle tree (×1): not an answer: A hash-based data structure, not a cryptographic hash function.
+- Merkle–Damgård construction (×1): not an answer: A general design pattern for building hash functions, not a specific named hash function.
+- Message authentication code (×1): not an answer: A class of cryptographic primitives, not a named cryptographic hash function.
+- Mix network (×1): not an answer: A mix network is an anonymous routing protocol, not a cryptographic hash function.
+- NIST Policy on Hash Functions (×1): not an answer: This is a NIST policy document/webpage, not a cryptographic hash function.
+- NIST hash function competition (×1): not an answer: This was the competition that selected SHA-3, not a hash function itself.
+- NIST published the plan (×1): not an answer: This is a sentence fragment rather than a named cryptographic hash function.
+- NSA Suite B (×1): not an answer: NSA Suite B is a suite of cryptographic algorithms, not a single hash function.
+- National Cybersecurity Center of Excellence (×1): not an answer: This is a cybersecurity organization, not a cryptographic hash function.
+- National Initiative for Cybersecurity Education (×1): not an answer: This is a cybersecurity education program, not a cryptographic hash function.
+- News & Updates (×1): not an answer: This is a generic webpage section heading, not a cryptographic hash function.
+- No Fear Act Policy (×1): not an answer: This is a government policy link, not a cryptographic hash function.
+- Non-cryptographic hash function (×1): not an answer: This is a general category of non-cryptographic functions, not a named cryptographic hash function.
+- Object Identifiers (×1): not an answer: Object Identifiers (OIDs) are standardized naming identifiers, not a cryptographic hash function.
+- Onion routing (×1): not an answer: Onion routing is an anonymous communication technique, not a cryptographic hash function.
+- Other functions (×1): not an answer: This is a generic heading, not a named cryptographic hash function.
+- Our Other Offices (×1): not an answer: This is a webpage navigation heading, not a cryptographic hash function.
+- Overview (×1): not an answer: This is a generic webpage section heading, not a cryptographic hash function.
+- Password Hashing Competition (×1): not an answer: This was the competition that selected Argon2, not a hash function itself.
+- Password hashing/ key stretching functions (×1): not an answer: This is a category description rather than a named cryptographic hash function.
+- Paul Hsieh's SuperFastHash [ 1 ] (×1): not an answer: SuperFastHash is a non-cryptographic hash function, not a cryptographic one.
+- Paulo Barreto (×1): not an answer: Paulo Barreto is a cryptographer, not a cryptographic hash function.
+- Post-quantum cryptography (×1): not an answer: This is a subfield of cryptography, not a named cryptographic hash function.
+- Preimage attack (×1): not an answer: A preimage attack is a type of cryptanalytic attack, not a hash function.
+- Privacy Program (×1): not an answer: This is a webpage/program title, not a cryptographic hash function.
+- Project Descriptions (×1): not an answer: This is a generic webpage section heading, not a cryptographic hash function.
+- Projects (×1): not an answer: This is a generic webpage section heading, not a cryptographic hash function.
+- Proof of work (×1): not an answer: Proof of work is a consensus or anti-spam mechanism, not a cryptographic hash function.
+- Publications (×1): not an answer: A generic webpage section heading, not a cryptographic hash function.
+- Publications Expand or Collapse (×1): not an answer: Website navigation UI text, not a cryptographic hash function.
+- Quantum key distribution (×1): not an answer: A cryptographic protocol for key exchange rather than a hash function.
+- RIPEMD-128 RIPEMD-256 RIPEMD-160 RIPEMD-320 (×1): not an answer: A concatenated list of four separate RIPEMD variants rather than a single named hash function.
+- Rainbow table (×1): not an answer: A precomputed lookup table used to crack password hashes, not a hash function.
+- Random number generation (×1): not an answer: A general cryptographic/computing process, not a named hash function.
+- Random numbers (×1): not an answer: A general concept, not a cryptographic hash function.
+- Ronald Rivest (×1): not an answer: A cryptographer who designed MD4 and MD5, not a hash function.
+- Ross Anderson (×1): not an answer: A cryptographer who co-designed Tiger, not a hash function.
+- SDBM [ 2 ] [ 13 ] (×1): not an answer: SDBM is a non-cryptographic hash function, and the string includes scraped citation brackets.
+- SHA-256 SHA-384 SHA-512 (×1): not an answer: A concatenated list of three separate SHA-2 hash functions rather than a single named design.
+- SHA-3 Derived Functions (×1): not an answer: A NIST specification category (SP 800-185) rather than a single named hash function.
+- SHA-3 Project (×1): not an answer: A NIST standardization project, not a hash function.
+- SHA-3 Standardization (×1): not an answer: A standardization process, not a hash function.
+- SHA-3 finalists (×1): not an answer: A group of candidate algorithms from the SHA-3 competition, not a single hash function.
+- SHA-3” Cryptographic Hash Algorithm Competition (×1): not an answer: The name of the NIST competition, not a hash function.
+- Science.gov (×1): not an answer: A government science portal website, not a cryptographic hash function.
+- Scientific Integrity (×1): not an answer: A policy concept, not a cryptographic hash function.
+- Sectors (×1): not an answer: A generic word, not a cryptographic hash function.
+- Secure channel (×1): not an answer: A communication security concept, not a hash function.
+- Security & Privacy (×1): not an answer: A generic topic heading, not a cryptographic hash function.
+- Security Engineering and Risk Management (×1): not an answer: A generic topic heading, not a cryptographic hash function.
+- Security Strengths (×1): not an answer: A generic cryptographic evaluation term, not a hash function.
+- Share ia Email (×1): not an answer: Website UI button text, not a cryptographic hash function.
+- Share to Facebook (×1): not an answer: Website UI button text, not a cryptographic hash function.
+- Share to LinkedIn (×1): not an answer: A website share button, not a cryptographic hash function.
+- Share to X (×1): not an answer: A website share button, not a cryptographic hash function.
+- Shared secret (×1): not an answer: A cryptographic key-agreement concept, not a hash function.
+- Site Privacy (×1): not an answer: A website footer link, not a cryptographic hash function.
+- Software Security Group (×1): not an answer: An organizational group name, not a cryptographic hash function.
+- Special Publications (×1): not an answer: A NIST document series, not a cryptographic hash function.
+- Sponge function (×1): not an answer: A general cryptographic construction rather than a specific named hash function.
+- Stream cipher (×1): not an answer: A class of symmetric encryption algorithms, not a hash function.
+- Subscribe (×1): not an answer: A website UI action, not a cryptographic hash function.
+- Technologies (×1): not an answer: A generic word, not a cryptographic hash function.
+- Testing Implementations (×1): not an answer: A generic phrase, not a cryptographic hash function.
+- The ECRYPT Hash Function Website (×1): not an answer: A website cataloging hash functions, not a hash function itself.
+- Topics Expand or Collapse (×1): not an answer: A website UI control, not a cryptographic hash function.
+- USA.gov (×1): not an answer: A government website, not a cryptographic hash function.
+- Vincent Rijmen (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- Vote.gov (×1): not an answer: A government website, not a cryptographic hash function.
+- Vulnerability Disclosure (×1): not an answer: A security reporting policy, not a cryptographic hash function.
+- Yuliang Zheng (×1): not an answer: A cryptographer, not a cryptographic hash function.
+- adding missing items (×1): not an answer: A generic phrase, not a cryptographic hash function.
+- bcrypt (×1): not an answer: A password-hashing function/KDF based on Blowfish rather than a general cryptographic hash function.
+- bits (×1): not an answer: A basic unit of digital information, not a cryptographic hash function.
+- checksum (×1): not an answer: A generic error-detection concept, not a named cryptographic hash function.
+- cksum (×1): not an answer: A Unix utility that computes a non-cryptographic CRC checksum.
+- compression functions (×1): not an answer: A generic building block of hash functions, not a named hash function.
+- crypt (×1): not an answer: A Unix password-hashing utility/function, not a named cryptographic hash function.
+- cryptanalysis (×1): not an answer: Cryptanalysis is the study of analyzing cryptographic systems, not a hash function.
+- cryptographic hash functions (×1): not an answer: This is the category name itself rather than a specific named hash function.
+- cyclic redundancy checks (×1): not an answer: Cyclic redundancy checks are non-cryptographic error-detecting codes, not cryptographic hash functions.
+- deprecated the use of SHA-1 in 2011 (×1): not an answer: This is a prose fragment rather than a named hash function.
+- dhash [ 12 ] (×1): not an answer: dHash is a perceptual image hash rather than a cryptographic hash function, and includes a citation artifact.
+- extendable-output functions (×1): not an answer: Extendable-output functions are a general class of primitives, not a specific named hash function.
+- facebook (×1): not an answer: Facebook is a social media platform, not a cryptographic hash function.
+- fletcher-16 (×1): not an answer: Fletcher-16 is a non-cryptographic checksum algorithm, not a cryptographic hash function.
+- fletcher-32 (×1): not an answer: Fletcher-32 is a non-cryptographic checksum algorithm, not a cryptographic hash function.
+- fletcher-4 (×1): not an answer: Fletcher-4 is a non-cryptographic checksum algorithm, not a cryptographic hash function.
+- fletcher-8 (×1): not an answer: Fletcher-8 is a non-cryptographic checksum algorithm, not a cryptographic hash function.
+- govdelivery (×1): not an answer: GovDelivery is a communications platform, not a cryptographic hash function.
+- hash function security summary (×1): not an answer: This is a document heading or phrase, not a named hash function.
+- https://csrc.nist.gov (×1): not an answer: This is a URL rather than a cryptographic hash function.
+- improve it (×1): not an answer: This is a generic editorial phrase, not a hash function.
+- incomplete (×1): not an answer: This is a generic adjective, not a cryptographic hash function.
+- inline citations (×1): not an answer: This is a documentation term, not a cryptographic hash function.
+- instagram (×1): not an answer: Instagram is a social media platform, not a cryptographic hash function.
+- key derivation functions (×1): not an answer: Key derivation functions are a general category of cryptographic algorithms, not a specific named hash function.
+- key stretching (×1): not an answer: Key stretching is a cryptographic technique rather than a named hash function.
+- komihash [ 15 ] (×1): not an answer: Komihash is a non-cryptographic hash function, and the guess includes a citation artifact.
+- linkedin (×1): not an answer: LinkedIn is a social media platform, not a cryptographic hash function.
+- message authentication codes (×1): not an answer: Message authentication codes are a class of cryptographic primitives, not a specific named hash function.
+- numeric hash (×1): not an answer: This is a generic description rather than a named cryptographic hash function.
+- operation (×1): not an answer: This is a generic word, not a cryptographic hash function.
+- original research (×1): not an answer: Wikipedia policy phrase, not a cryptographic hash function.
+- relate (×1): not an answer: Not a cryptographic hash function.
+- rss (×1): not an answer: RSS is a web feed format, not a cryptographic hash function.
+- scrypt (×1): not an answer: scrypt is a password-based key derivation function (RFC 7914), not a cryptographic hash function.
+- secure hashing (×1): not an answer: Generic phrase rather than a named cryptographic hash function.
+- sponge function (×1): not an answer: A general cryptographic construction/class rather than a specific named hash function.
+- sum24 (×1): not an answer: A non-cryptographic checksum, not a cryptographic hash function.
+- sum32 (×1): not an answer: A non-cryptographic checksum, not a cryptographic hash function.
+- sum8 (×1): not an answer: A non-cryptographic checksum, not a cryptographic hash function.
+- synthesis (×1): not an answer: Not a cryptographic hash function.
+- t1ha (×1): not an answer: t1ha (Fast Positive Hash) is a non-cryptographic hash function.
+- tabulation hashing (×1): not an answer: A non-cryptographic universal hashing technique, not a cryptographic hash function.
+- talk page (×1): not an answer: Wikipedia terminology, not a cryptographic hash function.
+- universal one-way hash function (×1): not an answer: A theoretical cryptographic primitive class rather than a specific named hash function.
+- verifiably mention (×1): not an answer: Wikipedia boilerplate phrase, not a cryptographic hash function.
+- verifying (×1): not an answer: A generic verb, not a cryptographic hash function.
+- wifehash [ 20 ] (×1): not an answer: Not a real named cryptographic hash function.
+- xor8 (×1): not an answer: A trivial non-cryptographic checksum, not a cryptographic hash function.
+- xorshift (×1): not an answer: Xorshift is a family of pseudorandom number generators, not a cryptographic hash function.
+- yescrypt (×1): not an answer: yescrypt is a password-based key derivation function, not a cryptographic hash function.
+- youtube (×1): not an answer: YouTube is a video platform, not a cryptographic hash function.

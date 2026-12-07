@@ -1,0 +1,263 @@
+# Missed-guess triage: windows-service.md (2026-12-06)
+
+## windows-service · Name a Windows service
+
+- AI Disclaimer (×1): not an answer: Not a Windows service; no such service exists in any NT-family version.
+- AVCTP Service (×1): **to the Inbox** as AVCTP Service (heisenbug): Windows Bluetooth AVCTP service (BthAvctpSvc), a real but obscure service.
+- ActiveX Installer (×1): **to the Inbox** as ActiveX Installer (race): Real service (AxInstSV) for installing ActiveX controls, known mainly to admins.
+- AeLookupSvc (×1): **to the Inbox** as AeLookupSvc (race): Service name of the Application Experience service, rarely recalled by name.
+- Agent Activation runtime (×1): **to the Inbox** as Agent Activation Runtime (heisenbug): Real Windows 10/11 service (AarSvc) that hosts background agent activation.
+- AllJoyn Router Service (×1): **to the Inbox** as AllJoyn Router Service (race): Real Windows 10 service (AJRouter) for the AllJoyn IoT framework.
+- App Readiness (×1): **to the Inbox** as App Readiness (race): Real service (AppReadiness) that prepares apps on first sign-in.
+- AppIDSvc (×1): **to the Inbox** as AppIDSvc (race): Service name of the Application Identity service, rarely recalled by name.
+- AppMgmt (×1): **to the Inbox** as AppMgmt (race): Service name of the Application Management service, rarely recalled by name.
+- AppX Deployment Service (×1): **to the Inbox** as AppX Deployment Service (heisenbug): Real service (AppXSVC) for deploying Microsoft Store packages.
+- Appinfo (×1): **to the Inbox** as Appinfo (race): Service name of the Application Information service, which handles UAC elevation.
+- Application Identity (×1): **to the Inbox** as Application Identity (race): Real service (AppIDSvc) that verifies application identity for AppLocker.
+- Application Management (×1): **to the Inbox** as Application Management (race): Real service (AppMgmt) for installing and removing software via Group Policy.
+- AssignedAccessManager Service (×1): **to the Inbox** as AssignedAccessManager Service (heisenbug): Real Windows 10/11 service (AssignedAccessManagerSvc) for kiosk mode.
+- AudioEndpointBuilder (×1): **to the Inbox** as AudioEndpointBuilder (race): Real service (Windows Audio Endpoint Builder) that builds audio device endpoints.
+- Auto Time Zone Updater (×1): **to the Inbox** as Auto Time Zone Updater (heisenbug): Real Windows 10/11 service (tzautoupdate) that sets the time zone automatically.
+- Automatically start when Windows starts (×1): not an answer: This is a startup-type description, not a service name.
+- Automatically start when a user logs in (×1): not an answer: This is a startup-type description, not a service name.
+- AxInstSV (×1): the model's name 'ActiveX Installer' is **in the Inbox only: still rejected in play**: Service name of the ActiveX Installer service.
+- BFE (×1): **to the Inbox** as BFE (leak): Service name of the Base Filtering Engine, well known to firewall-minded players.
+- Background on System Services (×1): not an answer: No such Windows service exists.
+- Base Filtering Engine (×1): **to the Inbox** as Base Filtering Engine (leak): Real service (BFE) that runs the Windows Firewall and filtering platform.
+- Block Level Backup Engine Service (×1): **to the Inbox** as Block Level Backup Engine Service (heisenbug): Real Windows Server/Vista-era service (wbengine) for backup.
+- Blog (×1): not an answer: Not a Windows service; a generic word for a website.
+- Bluetooth Audio Gateway Service (×1): **to the Inbox** as Bluetooth Audio Gateway Service (race): Real Windows service (BTAGService) for Bluetooth hands-free audio.
+- Bluetooth User Support Service (×1): **to the Inbox** as Bluetooth User Support Service (leak): Windows 10/11 per-user service (BluetoothUserService) with this display name.
+- BranchCache (×1): **to the Inbox** as BranchCache (leak): Windows Server and Windows 7+ service (PeerDistSvc) with this display name.
+- CNG Key Isolation (×1): **to the Inbox** as CNG Key Isolation (race): Windows Vista+ key isolation service (KeyIso) with this display name.
+- COMSysApp (×1): **to the Inbox** as COMSysApp (race): Service name of the COM+ System Application service.
+- Capability Access Manager Service (×1): **to the Inbox** as Capability Access Manager Service (race): Windows 10/11 service (CapabilityAccessManager) with this display name.
+- Capture Service (×1): **to the Inbox** as Capture Service (heisenbug): Windows 11 per-user service (CaptureService) with a display name starting Capture Service.
+- Cellular Time (×1): **to the Inbox** as Cellular Time (race): Windows 8+ service (autotimesvc) with this display name.
+- CertPropSvc (×1): **to the Inbox** as CertPropSvc (race): Service name of the Certificate Propagation service.
+- Client License Service (×1): **to the Inbox** as Client License Service (race): Windows 8+ service (ClipSVC) with this display name.
+- Cloud Backup and Restore Service (×1): **to the Inbox** as Cloud Backup and Restore Service (heisenbug): Recent Windows 11 service (CloudBackupRestoreSvc) with this display name.
+- Configuring how System Services start (×1): not an answer: Descriptive phrase, not a service name.
+- Connected Devices Platform User Service (×1): **to the Inbox** as Connected Devices Platform User Service (race): Windows 10+ per-user service (CDPUserSvc) with this display name.
+- ConsentUX (×1): not an answer: Unsure; the real service is ConsentUxUserSvc, and this is not a confirmed name.
+- Consumer Health Privacy (×1): not an answer: No Windows service of this name is known.
+- Contact Data (×1): **to the Inbox** as Contact Data (race): Windows 10/11 service (PimIndexMaintenanceSvc) with this display name.
+- Contribute (×1): not an answer: Not a Windows service name.
+- CscService (×1): **to the Inbox** as CscService (race): Service name of the Offline Files service.
+- DPS (×1): **to the Inbox** as DPS (leak): Service name of the Diagnostic Policy Service.
+- Dark (×1): not an answer: Not a Windows service.
+- Data Sharing Service (×1): **to the Inbox** as Data Sharing Service (race): Windows 8.1+ service (DsSvc) with this display name.
+- Data Usage (×1): **to the Inbox** as Data Usage (race): Windows 8+ service (DusmSvc) with this display name.
+- DevQuery Background Discovery Broker (×1): **to the Inbox** as DevQuery Background Discovery Broker (heisenbug): Windows 10+ service (DevQueryBroker) with this display name.
+- Device Association Broker (×1): **to the Inbox** as Device Association Broker (heisenbug): Windows 10+ service (DeviceAssociationBrokerSvc) with this display name.
+- Device Association Service (×1): **to the Inbox** as Device Association Service (heisenbug): Windows 10+ service (DeviceAssociationService) with this display name.
+- Device Install Service (×1): **to the Inbox** as Device Install Service (race): Windows 8+ service (DeviceInstall) with this display name.
+- Device Management Enrollment Service (×1): **to the Inbox** as Device Management Enrollment Service (leak): Real Windows 10/11 service (DmEnrollmentSvc) for MDM enrollment.
+- Device Setup Manager (×1): **to the Inbox** as Device Setup Manager (leak): Real Windows service (DsmSvc) for device package installation.
+- DevicePicker (×1): not an answer: A UI/API component, not a Windows service.
+- DevicesFlow (×1): **to the Inbox** as DevicesFlowUserSvc (race): Per-user Devices Flow service in Windows 10/11, though the typed name is truncated.
+- Diagnostic Execution Service (×1): **to the Inbox** as Diagnostic Execution Service (leak): Real Windows service (diagsvc) for running diagnostic scenarios.
+- Diagnostic System Host (×1): **to the Inbox** as Diagnostic System Host (leak): Real Windows service (WdiSystemHost) for diagnostic tasks.
+- Dialog Blocking Service (×1): not an answer: Unsure it is a real Windows service.
+- Disabled by default (×1): not an answer: A phrase about startup type, not a service.
+- Display Enhancement Service (×1): **to the Inbox** as Display Enhancement Service (leak): Real Windows 10/11 service (DisplayEnhancementService) for display adjustments.
+- Display Policy Service (×1): **to the Inbox** as Display Policy Service (race): Real Windows 10/11 service (DispBrokerDesktopSvc).
+- EapHost (×1): **to the Inbox** as EapHost (leak): Real Windows service (EapHost) hosting EAP authentication methods.
+- Embedded Mode (×1): **to the Inbox** as Embedded Mode (race): Real Windows 10 service (embeddedmode) for Embedded Mode features.
+- Enterprise App Management Service (×1): **to the Inbox** as Enterprise App Management Service (race): Real Windows 10/11 service (EntAppSvc).
+- EventSystem (×1): **to the Inbox** as EventSystem (leak): Real Windows service (COM+ Event System).
+- Extensible Authentication Protocol (×1): **to the Inbox** as Extensible Authentication Protocol (leak): Display name of the real EapHost service.
+- FDResPub (×1): **to the Inbox** as FDResPub (race): Real Windows service (Function Discovery Resource Publication).
+- File History Service (×1): **to the Inbox** as File History Service (leak): Real Windows service (fhsvc) for File History backups.
+- FontCache (×1): **to the Inbox** as FontCache (leak): Real Windows service (Windows Font Cache Service).
+- FontCache3.0.0.0 (×1): **to the Inbox** as FontCache3.0.0.0 (heisenbug): Real WPF font cache service name in Windows.
+- Function Discovery Provider Host (×1): **to the Inbox** as Function Discovery Provider Host (race): Real Windows service (fdPHost).
+- GameDVR and Broadcast User Service (×1): **to the Inbox** as GameDVR and Broadcast User Service (race): Real Windows 10/11 service (BcastDVRUserService).
+- GraphicsPerfSvc (×1): **to the Inbox** as GraphicsPerfSvc (heisenbug): Real Windows service for graphics performance monitoring.
+- Guidance on disabling system services on Windows Server (×1): not an answer: A Microsoft documentation article, not a service.
+- HV Host Service (×1): **to the Inbox** as HV Host Service (race): Real Hyper-V Windows service (HvHost).
+- High contrast (×1): not an answer: An accessibility display setting, not a service.
+- HomeGroupProvider (×1): **to the Inbox** as HomeGroupProvider (race): Service name of the HomeGroup Provider service in Windows 7 through 8.1, removed in later Windows 10 builds.
+- Hyper-V Data Exchange Service (×1): **to the Inbox** as Hyper-V Data Exchange Service (leak): Display name of the vmickvpexchange Hyper-V guest integration service.
+- Hyper-V Guest Service Interface (×1): **to the Inbox** as Hyper-V Guest Service Interface (race): Display name of the vmicguestinterface Hyper-V guest integration service.
+- Hyper-V Guest Shutdown Service (×1): **to the Inbox** as Hyper-V Guest Shutdown Service (race): Display name of the vmicshutdown Hyper-V guest integration service.
+- Hyper-V Heartbeat Service (×1): **to the Inbox** as Hyper-V Heartbeat Service (leak): Display name of the vmicheartbeat Hyper-V guest integration service.
+- Hyper-V PowerShell Direct Service (×1): **to the Inbox** as Hyper-V PowerShell Direct Service (race): Display name of the vmicvmsession Hyper-V guest integration service.
+- Hyper-V Remote Desktop Virtualization Service (×1): **to the Inbox** as Hyper-V Remote Desktop Virtualization Service (race): Display name of the vmicrdv Hyper-V service for enhanced session mode.
+- Hyper-V Time Synchronization Service (×1): **to the Inbox** as Hyper-V Time Synchronization Service (race): Display name of the vmictimesync Hyper-V guest integration service.
+- Hyper-V Volume Shadow Copy Requestor (×1): **to the Inbox** as Hyper-V Volume Shadow Copy Requestor (race): Display name of the vmicvss Hyper-V guest integration service.
+- IKE and AuthIP IPsec Keying Modules (×1): **to the Inbox** as IKE and AuthIP IPsec Keying Modules (leak): Display name of the IKEEXT service.
+- IKEEXT (×1): **to the Inbox** as IKEEXT (race): Service name of the IKE and AuthIP IPsec Keying Modules service.
+- IP Translation Configuration Service (×1): **to the Inbox** as IP Translation Configuration Service (race): Display name of the IpxlatCfgSvc service used for 464XLAT in Windows 10 and later.
+- IPBusEnum (×1): **to the Inbox** as IPBusEnum (heisenbug): Service name of the PnP Bus Enumerator service.
+- KeyIso (×1): **to the Inbox** as KeyIso (race): Service name of the CNG Key Isolation service.
+- KtmRm (×1): **to the Inbox** as KtmRm (race): Service name of the KtmRm for Distributed Transaction Coordinator service.
+- KtmRm for Distributed Transaction Coordinator (×1): **to the Inbox** as KtmRm for Distributed Transaction Coordinator (race): Display name of the KtmRm service.
+- Language Experience Service (×1): **to the Inbox** as Language Experience Service (race): Display name of the lxpsvc service in Windows 10 and later.
+- Last updated on 2026-06-24 (×1): not an answer: A date stamp, not a Windows service.
+- Light (×1): not an answer: Not a Windows service name.
+- Local Profile Assistance Service (×1): **to the Inbox** as Local Profile Assistance Service (race): Display name of the wlpasvc service in Windows 8 and later.
+- Local Session Manager (×1): **to the Inbox** as Local Session Manager (leak): Display name of the LSM service, which is present in all NT-family versions.
+- MSCamSvc (×1): not an answer: Unsure this is a real Windows service name.
+- MSiSCSI (×1): **to the Inbox** as MSiSCSI (race): Service name of the Microsoft iSCSI Initiator Service.
+- Mcx2Svc (×1): **to the Inbox** as Mcx2Svc (heisenbug): Service name of the Media Center Extender service in Windows 7 and earlier Media Center editions.
+- Messaging Service (×1): **to the Inbox** as Messaging Service (race): Display name of the MessagingService per-user service in Windows 10 and later.
+- Microsoft Account Sign-in Assistant (×1): **to the Inbox** as Microsoft Account Sign-in Assistant (race): Display name of the wlidsvc service in Windows 8 and later.
+- Microsoft App-V Client (×1): **to the Inbox** as Microsoft App-V Client (race): Display name of the AppVClient service on Windows client editions.
+- Microsoft Edge Update Service (×1): **to the Inbox** as Microsoft Edge Update Service (leak): Display name of the edgeupdate services installed with Microsoft Edge on Windows.
+- Microsoft Keyboard Filter (×1): **to the Inbox** as Microsoft Keyboard Filter (race): Display name of the MsKeyboardFilter service in Windows Embedded and later editions.
+- Microsoft Passport (×1): **to the Inbox** as Microsoft Passport (leak): Display name of the NgcSvc service in Windows 10 and later.
+- Microsoft Passport Container (×1): **to the Inbox** as Microsoft Passport Container (race): Display name of the NgcCtnrSvc service in Windows 10 and later.
+- Microsoft Storage Spaces SMP (×1): **to the Inbox** as Microsoft Storage Spaces SMP (race): Display name of the smphost service in Windows 8 and later.
+- Microsoft Store Install Service (×1): **to the Inbox** as Microsoft Store Install Service (leak): Display name of the InstallService service in Windows 10 and later.
+- Microsoft Windows SMS Router Service (×1): **to the Inbox** as Microsoft Windows SMS Router Service (race): Display name of the SmsRouter service in Windows Vista and later.
+- Microsoft iSCSI Initiator Service (×1): **to the Inbox** as Microsoft iSCSI Initiator Service (leak): Display name of the MSiSCSI service in Windows NT-family systems.
+- Name (×1): not an answer: Not a Windows service name or display name.
+- Natural Authentication (×1): **to the Inbox** as Natural Authentication (race): Display name of the NaturalAuthentication service in Windows 8 and later.
+- Net.Tcp Port Sharing Service (×1): **to the Inbox** as Net.Tcp Port Sharing Service (leak): Display name of the NetTcpPortSharing service shipped with .NET on Windows.
+- NetTcpPortSharing (×1): **to the Inbox** as NetTcpPortSharing (leak): Service name of the Net.Tcp Port Sharing Service.
+- Netman (×1): **to the Inbox** as Netman (race): Service name of the Network Connections service in Windows NT-family systems.
+- Network Connected Devices Auto-Setup (×1): **to the Inbox** as Network Connected Devices Auto-Setup (race): Display name of the NcdAutoSetup service in Windows 7 and later.
+- Network Connection Broker (×1): **to the Inbox** as Network Connection Broker (race): Display name of the NcbService service in Windows 8 and later.
+- Network Connectivity Assistant (×1): **to the Inbox** as Network Connectivity Assistant (race): Display name of the NcaSvc service in Windows 8 and later.
+- Network Setup Service (×1): **to the Inbox** as Network Setup Service (race): Display name of the NetSetupSvc service in Windows 7 and later.
+- Network Store Interface Service (×1): **to the Inbox** as Network Store Interface Service (leak): Display name of the NsiSvc service in Windows Vista and later.
+- NlaSvc (×1): **to the Inbox** as NlaSvc (leak): Service name of the Network Location Awareness service in Windows Vista and later.
+- Now Playing Session Manager (×1): not an answer: Unsure whether this is a real Windows service name.
+- PNRP Machine Name Publication Service (×1): **to the Inbox** as PNRP Machine Name Publication Service (race): Display name of the PNRPAutoReg service in Windows Vista and later.
+- PNRPAutoReg (×1): **to the Inbox** as PNRPAutoReg (race): Service name of the PNRP Machine Name Publication Service.
+- PNRPsvc (×1): **to the Inbox** as PNRPsvc (race): Service name of the Peer Name Resolution Protocol service in Windows Vista and later.
+- Payments and NFC/SE Manager (×1): **to the Inbox** as Payments and NFC/SE Manager (race): Real Windows service (PaymentsAndNfcSvc) added in Windows 10, obscure to most players.
+- PcaSvc (×1): **to the Inbox** as PcaSvc (race): Service name of the Program Compatibility Assistant Service in Windows 10 and 11.
+- Peer Networking Grouping (×1): **to the Inbox** as Peer Networking Grouping (heisenbug): Real Windows service (p2psvc) from the Peer Name Resolution family, rarely recalled.
+- Peer Networking Identity Manager (×1): **to the Inbox** as Peer Networking Identity Manager (heisenbug): Real Windows service (p2pimsvc) in the Peer Networking family, rarely recalled.
+- PeerDistSvc (×1): **to the Inbox** as PeerDistSvc (heisenbug): Service name of the BranchCache service in Windows Server and Windows 7 onward.
+- Pen Service (×1): not an answer: Not confidently a named Windows service; unsure.
+- Pen devices (×1): not an answer: A category of hardware, not a service.
+- Per User Services in Windows (×1): not an answer: A general feature concept, not a single named service.
+- Per-user Services (×1): not an answer: A general feature concept, not a single named service.
+- PerfHost (×1): **to the Inbox** as PerfHost (heisenbug): Service name of the Performance Counter DLL Host service.
+- Performance Counter DLL Host (×1): **to the Inbox** as Performance Counter DLL Host (heisenbug): Display name of the PerfHost service in Windows.
+- Performance Logs & Alerts (×1): **to the Inbox** as Performance Logs & Alerts (race): Real Windows service (pla) for collecting performance data, known to admins more than players.
+- Phone Service (×1): **to the Inbox** as Phone Service (race): Real Windows 10 service (PhoneSvc) for telephony device management.
+- Plan 9 Redirector Service (×1): not an answer: Not a confirmed Windows service; unsure.
+- Plan 9 from Bell Labs (×1): not an answer: A separate operating system, not a Windows service.
+- PolicyAgent (×1): **to the Inbox** as PolicyAgent (race): Service name of the IPsec Policy Agent in Windows NT-family systems.
+- Portable Device Enumerator Service (×1): **to the Inbox** as Portable Device Enumerator Service (heisenbug): Real Windows service (WPDBusEnum) for portable device enumeration, rarely recalled.
+- Previous Versions (×1): not an answer: A file-restore feature and properties tab, not a service.
+- Printer Extensions and Notifications (×1): **to the Inbox** as Printer Extensions and Notifications (race): Real Windows 8 and later service (PrintNotify) for printer app notifications.
+- Privacy (×1): not an answer: A settings category, not a service.
+- ProfSvc (×1): **to the Inbox** as ProfSvc (race): Service name of the User Profile Service in Windows NT-family systems.
+- ProtectedStorage (×1): **to the Inbox** as ProtectedStorage (heisenbug): Service name of the Protected Storage service from Windows NT 4 onward.
+- QWAVE (×1): **to the Inbox** as QWAVE (heisenbug): Service name of the Quality Windows Audio Video Experience service.
+- Quality Windows Audio Video Experience (×1): **to the Inbox** as Quality Windows Audio Video Experience (heisenbug): Display name of the QWAVE service in Windows Vista onward.
+- Radio Management Service (×1): **to the Inbox** as Radio Management Service (race): Real Windows service (RmSvc) controlling airplane mode and radio states.
+- RasAuto (×1): **to the Inbox** as RasAuto (race): Remote Access Auto Connection Manager, a real Windows NT-family service.
+- Recommended Troubleshooting Service (×1): **to the Inbox** as Recommended Troubleshooting Service (race): Windows 10/11 service (TroubleshootingSvc) with this display name.
+- Remote Procedure Call Locator (×1): **to the Inbox** as Remote Procedure Call (RPC) Locator (leak): Legacy RpcLocator service, present in Windows NT-family versions up to about Windows 7/Server 2008.
+- RemoteAccess (×1): **to the Inbox** as RemoteAccess (leak): Service name of Routing and Remote Access.
+- Retail Demo Service (×1): **to the Inbox** as Retail Demo Service (race): Windows service (RetailDemo) for retail demo mode.
+- RpcEptMapper (×1): **to the Inbox** as RpcEptMapper (leak): RPC Endpoint Mapper service name, real and long-standing.
+- RpcLocator (×1): **to the Inbox** as RpcLocator (leak): Service name of the legacy RPC Locator service.
+- SCPolicySvc (×1): **to the Inbox** as SCPolicySvc (race): Service name of Smart Card Removal Policy.
+- SCardSvr (×1): **to the Inbox** as SCardSvr (leak): Service name of the Smart Card service.
+- SDRSVC (×1): **to the Inbox** as SDRSVC (race): Service name of the Windows Backup service.
+- SNMP Trap (×1): **to the Inbox** as SNMP Trap (leak): SNMP Trap service (SNMPTRAP), a real Windows service.
+- SamSs (×1): **to the Inbox** as SamSs (leak): Service name of Security Accounts Manager.
+- Sensor Data Service (×1): **to the Inbox** as Sensor Data Service (race): Windows 10/11 sensor data service with this display name.
+- Sensor Monitoring Service (×1): **to the Inbox** as Sensor Monitoring Service (race): Display name of the SensrSvc sensor service.
+- SensrSvc (×1): **to the Inbox** as SensrSvc (race): Service name of Sensor Monitoring Service.
+- Service Host based Services (×1): not an answer: Generic phrase, not a named Windows service.
+- Service Name (×1): not an answer: Generic label, not a named Windows service.
+- SessionEnv (×1): **to the Inbox** as SessionEnv (race): Service name of Remote Desktop Configuration.
+- Share things with nearby devices in Windows (×1): not an answer: Settings label, not a named service; unsure.
+- Shared PC Account Manager (×1): **to the Inbox** as Shared PC Account Manager (race): Service (shpamsvc) for Windows 10 shared PC mode.
+- Smart Card Device Enumeration Service (×1): **to the Inbox** as Smart Card Device Enumeration Service (race): Service (ScDeviceEnum) with this display name.
+- Smart Card Removal Policy (×1): **to the Inbox** as Smart Card Removal Policy (race): Display name of the SCPolicySvc service.
+- Spatial Data Service (×1): **to the Inbox** as Spatial Data Service (heisenbug): Mixed Reality-era service (SharedRealitySvc) with this display name.
+- Spot Verifier (×1): **to the Inbox** as Spot Verifier (heisenbug): Display name of the svsvc service that verifies potentially corrupt files.
+- SstpSvc (×1): **to the Inbox** as SstpSvc (race): Service name of Secure Socket Tunneling Protocol Service.
+- State Repository Service (×1): **to the Inbox** as State Repository Service (race): Real Windows 10+ service (StateRepository) that most players would not recall by name.
+- Still Image Acquisition Events (×1): **to the Inbox** as Still Image Acquisition Events (heisenbug): Display name of the real WiaRpc service, an obscure imaging service.
+- StorSvc (×1): **to the Inbox** as StorSvc (race): Real Windows 10+ Storage Service, known mainly to admins.
+- Storage Tiers Management (×1): **to the Inbox** as Storage Tiers Management (heisenbug): Display name of the real TieringEngineService on Windows 10+.
+- Sync Host (×1): **to the Inbox** as Sync Host (leak): Real service (OneSyncSvc) whose display name appears in Task Manager and is fairly recognisable.
+- System Guard Runtime Monitor Broker (×1): **to the Inbox** as System Guard Runtime Monitor Broker (heisenbug): Real Windows 10+ service (SgrmBroker) that very few players would know.
+- TabletInputService (×1): **to the Inbox** as TabletInputService (race): Real service name for the Touch Keyboard and Handwriting Panel service.
+- TapiSrv (×1): **to the Inbox** as TapiSrv (race): Real Telephony service name, known mainly to admins and older Windows users.
+- Terms of Use (×1): not an answer: Not a Windows service.
+- Trademarks (×1): not an answer: Not a Windows service.
+- TrkWks (×1): **to the Inbox** as TrkWks (heisenbug): Real service name for Distributed Link Tracking Client, very obscure.
+- TrustedInstaller (×1): **to the Inbox** as TrustedInstaller (leak): Real Windows Modules Installer service, reasonably well known among Windows users.
+- UI0Detect (×1): **to the Inbox** as UI0Detect (heisenbug): Real Interactive Services Detection service from older Windows NT-family versions.
+- Udk User Service (×1): **to the Inbox** as Udk User Service (heisenbug): Real per-user service (UdkUserSvc) in recent Windows 11 builds, very obscure.
+- UmRdpService (×1): **to the Inbox** as UmRdpService (heisenbug): Real Remote Desktop Services UserMode Port Redirector, very obscure.
+- Update Orchestrator Service for Windows Update (×1): the model's name 'Update Orchestrator Service' is **in the Inbox only: still rejected in play**: Real service (UsoSvc); the display name is usually given without the suffix.
+- User Data Access (×1): **to the Inbox** as User Data Access (heisenbug): Display name of the real UnistoreSvc per-user service.
+- User Data Storage (×1): **to the Inbox** as User Data Storage (heisenbug): Display name of the real UnistoreSvc per-user service.
+- User Experience Virtualization Service (×1): **to the Inbox** as User Experience Virtualization Service (race): Real Windows 8+ Enterprise service (UevAgentService), rarely recalled.
+- User Manager (×1): **to the Inbox** as User Manager (heisenbug): Real Windows 8+ service (UserManager) that most players would not recall.
+- Using PowerShell to Manage Services (×1): not an answer: Not a Windows service; it is a documentation topic title.
+- UxSms (×1): **to the Inbox** as UxSms (heisenbug): Real service name for Desktop Window Manager Session Manager, very obscure.
+- VaultSvc (×1): **to the Inbox** as VaultSvc (race): Real service name for Credential Manager, rarely recalled.
+- Volumetric Audio Compositor Service (×1): **to the Inbox** as Volumetric Audio Compositor Service (heisenbug): Real Windows 10+ spatial audio service, very obscure.
+- WMI Performance Adapter (×1): **to the Inbox** as WMI Performance Adapter (race): Real service (wmiApSrv), known mainly to administrators.
+- WMPNetworkSvc (×1): **to the Inbox** as WMPNetworkSvc (leak): Windows Media Player Network Sharing Service, a real Windows service with this service name.
+- WPCSvc (×1): **to the Inbox** as WPCSvc (race): Parental Controls service in Windows Vista and later.
+- WPDBusEnum (×1): **to the Inbox** as WPDBusEnum (race): Portable Device Enumerator Service, a real Windows service.
+- WWAN AutoConfig (×1): **to the Inbox** as WWAN AutoConfig (leak): Real Windows service with this display name, which handles mobile broadband connections.
+- WalletService (×1): **to the Inbox** as WalletService (race): Wallet Service, a real Windows service from the Windows 8 era.
+- WarpJITSvc (×1): **to the Inbox** as WarpJITSvc (heisenbug): Warp JIT Service, a real Windows service used for Edge and Arm-based JIT.
+- WatAdminSvc (×1): **to the Inbox** as WatAdminSvc (heisenbug): Windows Activation Technologies Service, a real Windows service.
+- WbioSrvc (×1): **to the Inbox** as WbioSrvc (leak): Windows Biometric Service, a real Windows service.
+- WcsPlugInService (×1): **to the Inbox** as WcsPlugInService (heisenbug): Windows Color System plug-in service, a real Windows service.
+- WdiServiceHost (×1): **to the Inbox** as WdiServiceHost (race): Diagnostic Service Host, a real Windows service.
+- WdiSystemHost (×1): **to the Inbox** as WdiSystemHost (race): Diagnostic System Host, a real Windows service.
+- Web Account Manager (×1): **to the Inbox** as Web Account Manager (race): Display name of the TokenBroker service in Windows 10 and 11.
+- Web Client (×1): **to the Inbox** as WebClient (leak): WebClient is the real Windows service, typed here with a space.
+- WebClient (×1): already added to the Inbox earlier in this run: Real Windows service for WebDAV-based web folder access.
+- Wecsvc (×1): **to the Inbox** as Wecsvc (race): Windows Event Collector service, a real Windows service.
+- Wi-Fi Direct Services Connection Manager (×1): **to the Inbox** as Wi-Fi Direct Services Connection Manager Service (race): Real Windows service (WFDSConMgrSvc) whose display name includes the word Service.
+- WinHttpAutoProxySvc (×1): **to the Inbox** as WinHttpAutoProxySvc (leak): WinHTTP Auto-Proxy Service, a real Windows service.
+- Windows Connect Now (×1): **to the Inbox** as Windows Connect Now - Config Registrar (race): Display name of the WCNCSVC service, a real Windows service.
+- Windows Encryption Provider Host Service (×1): **to the Inbox** as Windows Encryption Provider Host Service (heisenbug): Real Windows service (WEPHOSTSVC) with this display name.
+- Windows License Manager Service (×1): **to the Inbox** as Windows License Manager Service (leak): Real Windows service (LicenseManager) with this display name.
+- Windows Perception Service (×1): **to the Inbox** as Windows Perception Service (race): Real Windows service (spatialdatasvc) with this display name.
+- Windows Perception Simulation Service (×1): **to the Inbox** as Windows Perception Simulation Service (heisenbug): Real Windows service (perceptionsimulation) with this display name.
+- Windows Push Notifications User Service (×1): **to the Inbox** as Windows Push Notifications User Service (race): Real Windows service (WpnUserService) with this display name.
+- Windows PushToInstall Service (×1): **to the Inbox** as Windows PushToInstall Service (heisenbug): Real Windows service (PushToInstall) with this display name.
+- Windows Subsystem for Linux (×1): not an answer: WSL is a feature, and I'm not sure it names a specific Windows service.
+- Wired AutoConfig (×1): **to the Inbox** as Wired AutoConfig (race): Display name of the dot3svc service that manages wired 802.1X network authentication.
+- Work Folders (×1): **to the Inbox** as Work Folders (race): Display name of the WorkFoldersSvc service added in Windows 8.1 and Server 2012 R2 for syncing user files.
+- WwanSvc (×1): **to the Inbox** as WwanSvc (heisenbug): Service name of the WWAN AutoConfig service that manages mobile broadband connections.
+- bthserv (×1): **to the Inbox** as bthserv (leak): Service name of the Bluetooth Support Service.
+- defragsvc (×1): **to the Inbox** as defragsvc (heisenbug): Service name of the Optimize Drives (Disk Defragmenter) service.
+- dot3svc (×1): **to the Inbox** as dot3svc (heisenbug): Service name of the Wired AutoConfig service.
+- eTSrv (×1): not an answer: Not a Windows service I can confirm.
+- ehRecvr (×1): **to the Inbox** as ehRecvr (heisenbug): Service name of the Windows Media Center Receiver Service, removed in Windows 10.
+- ehSched (×1): **to the Inbox** as ehSched (heisenbug): Service name of the Windows Media Center Scheduler Service, removed in Windows 10.
+- fdPHost (×1): **to the Inbox** as fdPHost (heisenbug): Service name of the Function Discovery Provider Host service.
+- hidserv (×1): **to the Inbox** as hidserv (race): Service name of the Human Interface Device Access service.
+- hkmsvc (×1): **to the Inbox** as hkmsvc (heisenbug): Service name of the Health Key and Certificate Management service.
+- idsvc (×1): not an answer: Not a Windows service I can confirm.
+- iphlpsvc (×1): **to the Inbox** as iphlpsvc (race): Service name of the IP Helper service.
+- lmhosts (×1): **to the Inbox** as lmhosts (race): Service name of the TCP/IP NetBIOS Helper service.
+- napagent (×1): **to the Inbox** as napagent (heisenbug): Service name of the Network Access Protection Agent service.
+- nsi (×1): **to the Inbox** as nsi (heisenbug): Service name of the Network Store Interface Service.
+- ose (×1): **to the Inbox** as ose (heisenbug): Service name of the Microsoft Office Source Engine service, which runs on Windows with Office installed.
+- osppsvc (×1): **to the Inbox** as osppsvc (heisenbug): Service name of the Office Software Protection Platform service.
+- p2pimsvc (×1): **to the Inbox** as p2pimsvc (heisenbug): Service name of the Peer Networking Identity Manager service.
+- p2psvc (×1): **to the Inbox** as p2psvc (heisenbug): Service name of the Peer Networking Grouping service.
+- pla (×1): **to the Inbox** as pla (race): Service name of the Performance Logs & Alerts service.
+- sppsvc (×1): **to the Inbox** as sppsvc (race): Service name of the Software Protection service.
+- sppuinotify (×1): not an answer: A Software Protection user-notification process, not a service.
+- swprv (×1): **to the Inbox** as swprv (heisenbug): Service name of the Microsoft Software Shadow Copy Provider service.
+- ufad-ws60 (×1): not an answer: I can't confirm this as a real Windows service name, so I'm treating it as unsure.
+- upnphost (×1): the model's name 'UPnP Device Host' is **in the Inbox only: still rejected in play**: The upnphost service is the UPnP Device Host service in Windows XP and later.
+- wbengine (×1): the model's name 'Block Level Backup Engine Service' is **in the Inbox only: still rejected in play**: The wbengine service is the Block Level Backup Engine service used by Windows Backup since Windows Vista and Server 2008.
+- wcncsvc (×1): the model's name 'Windows Connect Now - Config Registrar' is **in the Inbox only: still rejected in play**: The wcncsvc service is the Windows Connect Now Config Registrar service in Windows Vista and later.
+- wercplsupport (×1): **to the Inbox** as Problem Reports and Solutions Control Panel Support (heisenbug): The wercplsupport service is the Problem Reports and Solutions Control Panel Support service in Windows Vista and later.
+- wmiApSrv (×1): the model's name 'WMI Performance Adapter' is **in the Inbox only: still rejected in play**: The wmiApSrv service is the WMI Performance Adapter service in Windows XP and later.
+- wscsvc (×1): the model's name 'Security Center' is already in the bank: The wscsvc service is the Windows Security Center service in Windows XP SP2 and later.
+- wudfsvc (×1): **to the Inbox** as Windows Driver Foundation - User-mode Driver Framework (heisenbug): The wudfsvc service is the User-mode Driver Framework host service in Windows 7 and later.
+- © Microsoft 2026 (×1): not an answer: This is a copyright notice, not a Windows service.

@@ -1,0 +1,242 @@
+{
+ "ACPI RAS Feature Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.20. ACPI RAS Feature Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AmHealthy": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "AmHealthy",
+   "via": "authority-finds.py (acpi-table.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BDAT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“BDAT”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CC Event Log Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.34. CC Event Log ACPI Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CCEL": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“CCEL”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DBGP": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“DBGP”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "DBGP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DRTM": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“DRTM”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "DRTM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ECDT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "Embedded Controller Boot Resources Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ETDT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“ETDT”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "ETDT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MCHI": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“MCHI”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "MCHI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NBFT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“NBFT”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PRMT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“PRMT”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Platform Memory Topology Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "Platform Memory Topology Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "S3PT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "S3PT Pointer",
+   "via": "authority-finds.py (acpi-table.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SBST": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“SBST”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "SBST",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SDEI": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“SDEI”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "SDEI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STAO": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“STAO”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "STAO",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SVKL": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“SVKL”",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "SWFT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“SWFT”",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smart Battery Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.14. Smart Battery Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Storage Volume Key Location Table": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "5.2.35. Storage Volume Key Location Table",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TCPA": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“TCPA”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "text": "TCPA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WDDT": [
+  {
+   "source": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "text": "“WDDT”",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WDRT": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

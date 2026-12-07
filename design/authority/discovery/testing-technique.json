@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Software_testing",
+   "why": "Wikipedia category with about 225 pages and 9 subcategories, mostly named testing techniques and types (A/B, mutation, smoke, stress, fuzz testing and more). It is the broadest list a script can harvest."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Template:Software_testing",
+   "why": "Wikipedia navbox that sorts named testing techniques under black-box, white-box and grey-box headings, plus methods such as fuzz testing and model-based testing. Its link list is compact and well structured."
+  },
+  {
+   "url": "https://glossary.istqb.org",
+   "why": "The official ISTQB glossary. Each technique entry is tagged as a 'test technique' (black-box, white-box and experience-based, including boundary value analysis, decision table testing and state transition testing), so it is the authoritative source for the literature's technique names."
+  },
+  {
+   "url": "https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee29119-4{ed2.0}en.pdf",
+   "why": "Free preview of ISO/IEC/IEEE 29119-4:2021 (Test techniques). The table of contents lists every technique the standard defines, grouped as specification-based, structure-based and experience-based, with their coverage measures."
+  },
+  {
+   "url": "https://astqb.org/assets/documents/Glossary-of-Software-Testing-Terms-v3.pdf",
+   "why": "PDF of the ISTQB glossary (v3) that can be parsed offline. It defines many named testing techniques and types."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_testing_tactics",
+   "why": "Wikipedia article that lists and describes many named testing approaches and tactics (white-box, black-box, grey-box, visual, automated testing and more)."
+  }
+ ]
+}

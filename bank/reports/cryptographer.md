@@ -438,3 +438,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): David Shulman, Richard Leibler, Margaret Crosby, Alec Naylor Dakin, Frank W. Lewis, Consuelo Milner, Betty Webb, Karl Stein, Gottfried Köthe, Wolfgang Franz, Georg Aumann, Jean-Philippe Aumasson, Craig Gentry, Mavis Batey, Adam Back, Wei Dai, Trevor Perrin, Nicolas van Saberhagen, Lester S. Hill.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographer.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,175 @@
+# Missed-guess triage: map-software.md (2026-12-07)
+
+## map-software · Name a map app or GIS program
+
+- 3D mode (×1): not an answer: A map feature or display mode, not a named program.
+- Age of satellite imagery (×1): not an answer: A data attribute, not a named program.
+- Application integration (×1): not an answer: A generic concept, not a named program.
+- ArcGIS Editor for OSM (×1): **to the Inbox** as ArcGIS Editor for OpenStreetMap (leak): A named Esri GIS editing project for OpenStreetMap data, documented by Esri.
+- Backend providers (×1): not an answer: A generic category, not a named program.
+- Badan Informasi Geospasial (×1): not an answer: An Indonesian government agency, not a program.
+- Bahasa Indonesia (×1): not an answer: A language, not a program.
+- Bicycle directions (×1): not an answer: A map feature, not a named program.
+- Business advertising (×1): not an answer: A business model, not a named program.
+- Category:GIS software (×1): not an answer: A Wikipedia category page, not a program.
+- Cell-based location (×1): not an answer: A location technique, not a named program.
+- Collaboration / embedding (×1): not an answer: Generic features, not a named program.
+- Collection of online maps (×1): not an answer: A generic description, not a named program.
+- Comparison of web map services (×1): not an answer: A Wikipedia article title, not a program.
+- Contact integration (×1): not an answer: A generic feature, not a named program.
+- Create hyperlink (×1): not an answer: A generic action, not a named program.
+- Degrees of motion (×1): not an answer: A generic phrase, not a named program.
+- Direct mouse interface (×1): not an answer: A generic interface type, not a named program.
+- Directory data providers (×1): not an answer: A generic category, not a named program.
+- Directory listings (×1): not an answer: A data type, not a named program.
+- Dynamic search results based on dragging on the map (×1): not an answer: A UI behaviour description, not a named program.
+- Embed HTML Iframe link (×1): not an answer: An HTML technique, not a named program.
+- Full extra functionality (×1): not an answer: A generic phrase, not a named program.
+- Geographic information system software (×1): not an answer: A generic category, not a named program.
+- Historic traffic (×1): not an answer: A map feature, not a named program.
+- IBM Db2 (×1): not an answer: A relational database system, not a map, navigation, GIS or mapping program.
+- ISO/IEC JTC 1/SC 24 (×1): not an answer: A standards subcommittee for computer graphics and imaging, not a program or project.
+- In other languages (×1): not an answer: Wikipedia page text, not a program.
+- Interactive maps (×1): not an answer: A generic category of map, not a named program.
+- Keyboard shortcuts (×1): not an answer: Page text, not a program.
+- Land Information New Zealand (×1): not an answer: A government agency (LINZ), not a program.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance template text, not a program.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a program.
+- Levels of filtering (×1): not an answer: Generic phrase, not a program.
+- Limited extra functionality (×1): not an answer: Page text, not a program.
+- List of online map services (×1): not an answer: A Wikipedia list article, not a program.
+- Live traffic information (×1): not an answer: A generic feature description, not a program.
+- Map data providers (×1): not an answer: A generic category, not a named program.
+- MapWindow GIS [6] (×1): the model's name 'MapWindow GIS' is already in the bank: MapWindow GIS is a real open-source desktop GIS program; the [6] is a citation marker.
+- Mobile-specific application (×1): not an answer: A generic phrase, not a named program.
+- Mobile-specific website (×1): not an answer: A generic phrase, not a named program.
+- Mouse scroll wheel map zoom (×1): not an answer: A UI feature, not a program.
+- Multiple destinations (×1): not an answer: A generic navigation feature, not a program.
+- National Authority for Remote Sensing and Space Sciences (×1): not an answer: An Egyptian government agency (NARSS), not a program.
+- National Mapping and Resource Information Authority (×1): not an answer: A Philippine government agency (NAMRIA), not a program.
+- National Remote Sensing Centre (×1): not an answer: An Indian government agency (NRSC), not a program.
+- Officially supported interface languages (×1): not an answer: Page text, not a program.
+- Officially supported web browsers (×1): not an answer: Page text, not a program.
+- One Navi by KT corporation (×1): **to the Inbox** (judge unsure) as One Navi (race): Possibly a KT Corporation navigation app, but I cannot confirm it from memory.
+- Online virtual globes (×1): not an answer: A generic category of software, not a named program.
+- Open Source Geospatial Foundation (×1): not an answer: This is a foundation that hosts GIS projects, not a map or GIS program itself.
+- OpenStreetMap Foundation (×1): not an answer: This is the nonprofit that supports OpenStreetMap, not a mapping program.
+- OpenStreetMap Nominatim (×1): the model's name 'Nominatim' is already in the bank: Nominatim is a real open-source geocoding project built on OpenStreetMap data.
+- Pictometry International (×1): not an answer: This is an aerial imagery company, not a named mapping program.
+- Pitney Bowes MapInfo Pro (×1): the model's name 'MapInfo Professional' is already in the bank: MapInfo Professional is a real desktop GIS program from Pitney Bowes.
+- Public transport integration (×1): not an answer: This describes a feature, not a named program.
+- QGIS#OpenStreetMap in QGIS (×1): not an answer: This is a documentation section anchor for QGIS, not a distinct named program.
+- Readily available overlays (×1): not an answer: This describes a feature, not a named program.
+- Retains overlays? (×1): not an answer: This is a question about a feature, not a program name.
+- Reverse directions (×1): not an answer: This describes a feature, not a named program.
+- SITPA-IDEAS (×1): **to the Inbox** (judge unsure) as SITPA-IDEAS (race): I do not recognise this name as a known mapping or GIS program, so it needs review.
+- Scientific and Technological Research Council of Turkey (×1): not an answer: This is a government research organisation, not a program.
+- Send hyperlink to email (×1): not an answer: This describes a feature, not a named program.
+- Set home location (×1): not an answer: This describes a feature, not a named program.
+- Singapore Land Authority (×1): not an answer: This is a government agency, not a mapping program.
+- State Bureau of Surveying and Mapping (×1): not an answer: This is a government agency, not a mapping program.
+- Supported languages (×1): not an answer: This describes a feature, not a named program.
+- The Australian National Map (×1): **to the Inbox** as The Australian National Map (race): The Australian National Map is a real online mapping application run by Geoscience Australia.
+- The National Map by the United States Geological Survey (×1): the model's name 'The National Map' is already in the bank: The National Map is a real USGS mapping service and viewer.
+- Traffic Message Channel (×1): not an answer: This is a traffic information protocol standard, not a mapping program.
+- Turn-by-turn navigation (×1): not an answer: This describes a feature, not a named program.
+- United States Geological Survey (×1): not an answer: This is an agency, not a program.
+- Viewing interface (×1): not an answer: This is a generic description, not a named program.
+- Voice integration (×1): not an answer: This describes a feature, not a named program.
+- Walking directions (×1): not an answer: This describes a feature, not a named program.
+- Wheelchair directions (×1): not an answer: A feature description, not a named map or GIS program.
+- Wikipedia about "GIS applications (×1): not an answer: Fragment of Wikipedia page text, not a program.
+- Yandex.Directory (×1): **to the Inbox** (judge unsure) as Yandex Directory (race): A business-listing service tied to Yandex Maps; unclear whether it counts as a mapping program or is just a directory.
+- Yandex.Navigator (×1): **to the Inbox** as Yandex Navigator (race): Yandex's turn-by-turn navigation app, a named navigation program.
+- analyze (×1): not an answer: A verb, not a program.
+- application programming interface (×1): not an answer: A generic concept, not a named project.
+- application programming interfaces (×1): not an answer: A generic concept, not a named project.
+- asturianu (×1): not an answer: The Asturian language, not a program.
+- azərbaycanca (×1): not an answer: The Azerbaijani language, not a program.
+- bosanski (×1): not an answer: The Bosnian language, not a program.
+- brezhoneg (×1): not an answer: The Breton language, not a program.
+- cartographic design (×1): not an answer: A field of study, not a program.
+- choropleth maps (×1): not an answer: A type of map, not a program.
+- citation needed (×1): not an answer: Wikipedia page text, not a program.
+- classes (×1): not an answer: A generic programming term, not a named program.
+- cloud computing (×1): not an answer: A general concept, not a named program.
+- cloud-based (×1): not an answer: An adjective, not a program.
+- commercial (×1): not an answer: An ordinary word, not a program.
+- component libraries (×1): not an answer: A generic category, not a named project.
+- convert map data between formats (×1): not an answer: A task description, not a named program.
+- coordinate systems (×1): not an answer: A concept, not a program.
+- datastore.brussels (×1): not an answer: An open-data portal for datasets, which the prompt excludes.
+- discuss (×1): not an answer: A verb, not a program.
+- dubious (×1): not an answer: An ordinary word, not a program.
+- exploration (×1): not an answer: An ordinary word, not a program.
+- factual accuracy (×1): not an answer: A phrase about correctness, not a map or GIS program.
+- français (×1): not an answer: The French word for French, not a software project.
+- general references (×1): not an answer: Generic wording, not a named mapping program.
+- geo.be (×1): **to the Inbox** (judge unsure) as geo.be (race): Possibly a Belgian geoportal, but unclear whether it counts as a named geodata program or project.
+- geocoding (×1): not an answer: A technique for converting addresses to coordinates, not a named program.
+- geographic data (×1): not an answer: Data files are excluded by the prompt.
+- geographic information system (×1): not an answer: The generic category itself, not a named instance.
+- gepower.com (×1): **to the Inbox** (judge unsure) as gepower.com (heisenbug): Unrecognised domain that does not obviously correspond to a named mapping or GIS project.
+- hrvatski (×1): not an answer: The Croatian word for Croatian, not a program.
+- human resources (×1): not an answer: A business function, not a map or GIS program.
+- improve it (×1): not an answer: Page text, not a program name.
+- improve this article (×1): not an answer: Wikipedia page text, not a program name.
+- information systems (×1): not an answer: A academic field and general concept, not a named map or GIS program.
+- information technology (×1): not an answer: A broad field of study, not a named map or GIS program.
+- inline citations (×1): not an answer: A writing convention, not a named map or GIS program.
+- interlingua (×1): not an answer: The name of a constructed language, not a map or GIS program.
+- introducing (×1): not an answer: An ordinary English word, not a named map or GIS program.
+- italiano (×1): not an answer: The Italian word for Italian, not a map or GIS program.
+- kréyòl gwadloupéyen (×1): not an answer: The name of a language (Guadeloupean Creole), not a map or GIS program.
+- latviešu (×1): not an answer: The Latvian word for the Latvian language, not a map or GIS program.
+- lietuvių (×1): not an answer: The Lithuanian word for the Lithuanian language, not a map or GIS program.
+- maps (×1): not an answer: A generic word for a category of software, not a specific named program.
+- namaa (×1): **to the Inbox** (judge unsure) as Namaa (heisenbug): I do not recognise this as a named map or GIS program, so it goes to review.
+- natural resource (×1): not an answer: A general economic and environmental concept, not a named map or GIS program.
+- network analysis (×1): not an answer: A general analytical technique, not a named map or GIS program.
+- norsk nynorsk (×1): not an answer: Norwegian language variety, not a program.
+- object-oriented programming (×1): not an answer: Programming paradigm, not a map or GIS program.
+- object-relational database (×1): not an answer: Database concept, not a map or GIS program.
+- open-source (×1): not an answer: Licensing or development model, not a program.
+- original research (×1): not an answer: Academic concept, not a program.
+- orthophoto (×1): not an answer: Aerial image product, which is a data kind rather than a program.
+- others (×1): not an answer: Not a program name.
+- personal computers (×1): not an answer: Hardware category, not a program.
+- photogrammetry (×1): not an answer: Measurement technique, not a program.
+- planet files (×1): not an answer: OpenStreetMap data dumps are data files, which are excluded.
+- plus code (×1): the model's name 'Plus Codes' is already in the bank: Open Location Code is a location-encoding standard with libraries, and it is unclear whether it counts as a mapping project.
+- português (×1): not an answer: Language, not a program.
+- public domain (×1): not an answer: Copyright status, not a program.
+- pycsw (×1): **to the Inbox** as pycsw (heisenbug): Python OGC CSW catalogue server for geospatial metadata, from the geopython project.
+- quantitative revolution (×1): not an answer: Historical geography movement, not a program.
+- raster (×1): not an answer: Data model, not a program.
+- raster and vector models (×1): not an answer: Data models, not a program.
+- relate (×1): **to the Inbox** (judge unsure) as Relate (heisenbug): Not recognised as a named map or GIS program.
+- search.ch (×1): not an answer: Swiss directory website; its map is a feature, not the main product.
+- search.ch/map by search.ch (×1): **to the Inbox** as search.ch/map (race): Swiss online map application run by search.ch.
+- server (×1): not an answer: Generic term, not a program.
+- slovenčina (×1): not an answer: Language, not a program.
+- slovenščina (×1): not an answer: Language, not a program.
+- smartphones (×1): not an answer: Device category, not a program.
+- software as a service (×1): not an answer: Software delivery model, not a program.
+- software component (×1): not an answer: A generic term for a software unit, not a named map or GIS program.
+- software development kit (×1): not an answer: A generic category of tooling, not a named program.
+- software ecosystem (×1): not an answer: A general concept, not a named program.
+- spatial analysis (×1): not an answer: A general analytical concept, not a named program.
+- spatial extensions (×1): not an answer: A generic phrase, not a specific named program.
+- synthesis (×1): not an answer: A general concept, not a named program.
+- talk page (×1): not an answer: A Wikipedia page type, not a mapping program.
+- topological vector (×1): not an answer: A data-model term, not a named program.
+- udig [7] (×1): the model's name 'uDig' is already in the bank: uDig (User-friendly Desktop Internet GIS) is a named Eclipse-based GIS desktop application; the [7] is a footnote artifact.
+- vector overlay (×1): not an answer: A GIS operation, not a named program.
+- verifiably mention (×1): not an answer: Page text or a phrase, not a program.
+- verifying (×1): not an answer: A generic verb, not a program.
+- visualize (×1): not an answer: A generic verb, not a program.
+- w:Comparison of geographic information systems software (×1): not an answer: A Wikipedia article title, not a single named program.
+- w:List of geographic information systems software (×1): not an answer: A Wikipedia article title, not a single named program.
+- web mapping (×1): not an answer: A general category, not a named program.
+- well-known text (×1): not an answer: A geometry data format, not a program or project.
+- workstations (×1): not an answer: A generic hardware term, not a program.
+- xeokit (×1): not an answer: A WebGL viewer SDK for BIM and 3D models, not a map, GIS, or mapping library.
+- íslenska (×1): not an answer: The Icelandic language, not a program.
+- српски / srpski (×1): not an answer: The Serbian language, not a program.

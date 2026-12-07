@@ -1,0 +1,603 @@
+# Missed-guess triage: character-encoding.md (2026-12-07)
+
+## character-encoding · Name a character encoding
+
+- 7-bit (×1): not an answer: A bit width, not a named scheme; ASCII is a 7-bit code but the guess doesn't name it.
+- 8-bit (×1): not an answer: A bit width, not a named scheme.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A list of letters, not a character encoding.
+- ANSI (×1): **to the Inbox** (judge unsure) as ANSI (npe): Often used loosely for the Windows ANSI code pages such as Windows-1252, but it is not clearly one named scheme.
+- ARPA Registry (×1): not an answer: A DNS registry, not a character encoding.
+- ASCII byte (×1): not an answer: A unit of data, not a named encoding; the scheme itself is ASCII.
+- ASCII case-insensitive (×1): not an answer: A comparison concept from the WHATWG spec, not a scheme.
+- ASCII code point (×1): not an answer: An individual code point, which the rules exclude.
+- ASCII lowercased (×1): not an answer: A case-mapping operation, not a scheme.
+- ASCII whitespace (×1): not an answer: A set of characters defined by a spec, not a named encoding.
+- ASCII-lowercasing (×1): not an answer: A case-mapping operation, not a scheme.
+- About Us (×1): not an answer: Website navigation text, not an encoding.
+- Abuse Information (×1): not an answer: Page text from a registrar or website, not an encoding.
+- Adobe PS (×1): not an answer: Refers to Adobe PostScript, which is not a character encoding.
+- Aivosto (×1): not an answer: A software company name, not an encoding.
+- Aivosto Oy (×1): not an answer: A software company name, not an encoding.
+- Alexander Uskov (×1): not an answer: A person's name, not an encoding.
+- Alexei Veremeev (×1): not an answer: A person's name, not an encoding.
+- Alexey.Veremeev&oracle.com (×1): not an answer: An email address fragment, not an encoding.
+- AllowSharedBufferSource (×1): not an answer: A Web IDL type name, not an encoding.
+- Anne van Kesteren (×1): not an answer: A person's name, not an encoding.
+- Appendix H Code Pages (×1): not an answer: A document section heading, not a specific named encoding.
+- Apple (×1): not an answer: A company name, not a named encoding on its own.
+- Articles (×1): not an answer: Website navigation text, not an encoding.
+- Availability (×1): not an answer: A generic word or page heading, not an encoding.
+- BOM (×1): not an answer: Byte order mark is a signature character (U+FEFF), not a character encoding scheme.
+- BOM seen (×1): not an answer: Phrase, not a named encoding.
+- BOM sniff (×1): not an answer: Detection step, not an encoding.
+- BOM sniffing (×1): not an answer: Detection process, not an encoding.
+- BOM_BE (×1): not an answer: Identifier-style label for a byte order mark, not an encoding.
+- BOM_LE (×1): not an answer: Identifier-style label for a byte order mark, not an encoding.
+- BOM_UTF16 (×1): not an answer: Byte order mark constant, not a named encoding scheme.
+- BOM_UTF16_BE (×1): not an answer: Byte order mark constant, not a named encoding scheme.
+- BOM_UTF16_LE (×1): not an answer: Byte order mark constant, not a named encoding scheme.
+- BSD 3-Clause License (×1): not an answer: Software license, not a character encoding.
+- Big5 decoder (×1): not an answer: A software component; the encoding itself is Big5.
+- Big5 encoder (×1): not an answer: A software component; the encoding itself is Big5.
+- Big5 leading (×1): not an answer: Refers to a lead byte within Big5, not the encoding itself.
+- Binary Data Services (×1): not an answer: Not a character encoding.
+- Binary Data Services » (×1): not an answer: Page text fragment, not a character encoding.
+- Binary Transforms (×1): not an answer: Generic term, not a named character encoding.
+- Borgendale (×1): **to the Inbox** (judge unsure) as Borgendale (heisenbug): I do not recognise this as a character encoding; needs review.
+- Browser UI (×1): not an answer: Software interface, not a character encoding.
+- CCITT (×1): not an answer: Standards body, not a character encoding scheme.
+- Category:Encodings (×1): not an answer: Wikipedia category page text, not an encoding.
+- Character sets (×1): not an answer: Generic term, not a named encoding.
+- Chat on Matrix (×1): not an answer: Messaging service, not a character encoding.
+- Chris Wendt (×1): not an answer: Person's name, not a character encoding.
+- Code Pages (×1): not an answer: Generic plural term, not a specific named encoding.
+- Code page identifiers (×1): not an answer: Generic term for numbering schemes, not a named encoding.
+- Codec (×1): not an answer: A generic term for an encoder/decoder pair, not a named character encoding.
+- Codec Base Classes (×1): not an answer: A section heading in Python's codecs documentation, not an encoding.
+- Codec Interface (×1): not an answer: An API concept for codecs, not a named character encoding.
+- CodecInfo (×1): not an answer: A Python class in the codecs module, not an encoding.
+- Coded character set identifiers (×1): not an answer: A general concept or page title, not a named scheme.
+- Copyright (×1): not an answer: A legal term, unrelated to character encodings.
+- Creative Commons Attribution 4.0 International License (×1): not an answer: A licence, not a character encoding.
+- DEC (×1): not an answer: Refers to the company Digital Equipment Corporation or a family of codes, not one specific named encoding.
+- Data Types (×1): not an answer: A generic programming concept, not a character encoding.
+- Domain Names (×1): not an answer: A DNS concept, not a character encoding.
+- ECMA (×1): not an answer: The name of a standards body, not a specific encoding.
+- ECMAScript Language Specification (×1): not an answer: A JavaScript language standard, not a character encoding.
+- EUC-JP decoder (×1): not an answer: Names a decoder component for EUC-JP, not the encoding itself.
+- EUC-JP encoder (×1): not an answer: Names an encoder component for EUC-JP, not the encoding itself.
+- EUC-JP jis0212 (×1): not an answer: Refers to a JIS X 0212 extension within EUC-JP, not a standalone encoding.
+- EUC-JP leading (×1): not an answer: Refers to a byte-structure detail of EUC-JP, not an encoding name.
+- EUC-KR decoder (×1): not an answer: Names a decoder component for EUC-KR, not the encoding itself.
+- EUC-KR encoder (×1): not an answer: Names an encoder component for EUC-KR, not the encoding itself.
+- EUC-KR leading (×1): not an answer: Refers to a byte-structure detail of EUC-KR, not an encoding name.
+- Encodings and Unicode (×1): not an answer: A documentation page title, not a named encoding.
+- Error Handlers (×1): not an answer: A codec error-handling concept, not a character encoding.
+- Expert Review (×1): not an answer: An IANA registration process term, not a character encoding.
+- Extensible Markup Language (×1): not an answer: XML is a markup language, not a character encoding scheme.
+- Florian Weimer (×1): not an answer: A person's name, not a character encoding.
+- Font X (×1): not an answer: A font, which the prompt excludes.
+- For each (×1): not an answer: A phrase from prose, not a character encoding.
+- Found a bug (×1): not an answer: A phrase from page text, not a character encoding.
+- GBK decoder (×1): the model's name 'GBK' is already in the bank: Names the GBK character encoding, specifically its decoder side, as defined in the WHATWG Encoding Standard.
+- GBK encoder (×1): the model's name 'GBK' is already in the bank: Names the GBK character encoding, specifically its encoder side, as defined in the WHATWG Encoding Standard.
+- GOST (×1): **to the Inbox** (judge unsure) as GOST (heisenbug): Could be GOST 19768-74, a registered Cyrillic encoding, but GOST is more commonly known as a cipher standard, which is excluded.
+- GenericTransformStream (×1): not an answer: A streams API construct, not a character encoding.
+- GitHub whatwg/encoding (×1): not an answer: A code repository, not a character encoding.
+- GitHub whatwg/encoding/commits (×1): not an answer: A commit history page, not a character encoding.
+- HP (×1): not an answer: A company name; the related HP-Roman8 is not what was typed.
+- HTML Standard (×1): not an answer: A web specification, not a character encoding.
+- Hank Nussbacher (×1): not an answer: A person's name, not a character encoding.
+- History and License (×1): not an answer: A section heading from page text, not a character encoding.
+- Hybrix (×1): not an answer: Not a character encoding I can identify.
+- I/O queue (×1): not an answer: An operating-system concept, not a character encoding.
+- I/O queues (×1): not an answer: An operating-system concept, not a character encoding.
+- IANA Character Sets registry (×1): not an answer: A registry of encodings, not a single encoding scheme.
+- IANA-CHARSET-MIB (×1): not an answer: An SNMP MIB module, not a character encoding.
+- IBM (×1): not an answer: A company name, not a specific encoding scheme.
+- IBM i Globalization (×1): not an answer: A documentation topic, not a character encoding.
+- IDL Index (×1): not an answer: A documentation index, not a character encoding.
+- IDN Repository (×1): not an answer: Relates to internationalised domain names, not a character encoding.
+- INT Registry (×1): not an answer: A registry, not a character encoding.
+- ISO registry (×1): not an answer: A registry, not a single character encoding.
+- ISO-2022-JP decoder (×1): the model's name 'ISO-2022-JP' is already in the bank: Names the ISO-2022-JP character encoding, specifically its decoder, as defined in the WHATWG Encoding Standard.
+- ISO-2022-JP decoder ASCII (×1): the model's name 'ISO-2022-JP' is already in the bank: Names the ISO-2022-JP character encoding, whose ASCII state is part of its decoder definition.
+- ISO-2022-JP decoder Roman (×1): not an answer: Internal decoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder escape (×1): not an answer: Internal decoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder escape start (×1): not an answer: Internal decoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder katakana (×1): not an answer: Internal decoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder leading byte (×1): not an answer: Internal decoder variable from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder output state (×1): not an answer: Internal decoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder state (×1): not an answer: Internal decoder variable from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP decoder trailing byte (×1): not an answer: Internal decoder variable from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP encoder (×1): not an answer: Encoder algorithm for ISO-2022-JP, a component of the scheme rather than a distinct named scheme.
+- ISO-2022-JP encoder ASCII (×1): not an answer: Internal encoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP encoder Roman (×1): not an answer: Internal encoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP encoder jis0208 (×1): not an answer: Internal encoder state from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP encoder state (×1): not an answer: Internal encoder variable from the WHATWG spec's ISO-2022-JP section, not a separate encoding.
+- ISO-2022-JP leading (×1): not an answer: Fragment of spec text about ISO-2022-JP internals, not a named scheme.
+- ISO-2022-JP output (×1): not an answer: Fragment of spec text about ISO-2022-JP internals; the bare scheme name is not what was typed.
+- Implementation considerations (×1): not an answer: Section heading from a specification page, not an encoding.
+- Improve this page (×1): not an answer: Website UI text, not an encoding.
+- Incremental Encoding and Decoding (×1): not an answer: Section heading from Python codec documentation, not a character encoding.
+- Incremental Encoding and Decoding IncrementalEncoder Objects (×1): not an answer: Documentation heading fragment from Python codecs, not a character encoding.
+- IncrementalDecoder (×1): not an answer: Python codecs API class, not a character encoding scheme.
+- IncrementalDecoder Objects (×1): not an answer: Python codecs documentation heading, not a character encoding scheme.
+- IncrementalEncoder (×1): not an answer: Python codecs API class, not a character encoding scheme.
+- IncrementalEncoder Objects (×1): not an answer: Python codecs documentation heading, not a character encoding scheme.
+- Index gb18030 (×1): not an answer: Lookup table used internally by GB18030 in the WHATWG spec, not a separate encoding.
+- Index gb18030 ranges (×1): not an answer: Lookup table data used internally by GB18030 in the WHATWG spec, not a separate encoding.
+- Index single-byte (×1): **to the Inbox** (judge unsure) as Index single-byte (race): Looks like a documentation heading or index label, not a named encoding I can confirm.
+- IndexError (×1): not an answer: Python exception class, not a character encoding.
+- Infra Standard (×1): not an answer: WHATWG specification, not a character encoding.
+- Intellectual property rights (×1): not an answer: Legal concept, not a character encoding.
+- Internet Assigned Numbers Authority (×1): not an answer: Organisation that maintains the charset registry, not an encoding.
+- Jun Murai (×1): not an answer: Person's name, not a character encoding.
+- Katya Lazhintseva (×1): not an answer: Person's name, not a character encoding.
+- Keld Simonsen (×1): not an answer: Person associated with ISO 8859 work, not an encoding itself.
+- Keld.Simonsen&rap.dk (×1): not an answer: Email-style address, not a character encoding.
+- Kreative (×1): **to the Inbox** (judge unsure) as Kreative (heisenbug): I do not recognise this as a named encoding.
+- Kuppuswamy Kalyanasundaram (×1): not an answer: Person's name, not a character encoding.
+- Legacy miscellaneous encodings (×1): not an answer: Category of encodings, not a single named scheme.
+- Legacy multi-byte Chinese (×1): not an answer: Category of encodings, not a single named scheme.
+- Legacy multi-byte Japanese encodings (×1): not an answer: Category of encodings, not a single named scheme.
+- Legacy multi-byte Korean encodings (×1): not an answer: Category of encodings, not a single named scheme.
+- Legacy single-byte encodings (×1): not an answer: Category of encodings, not a single named scheme.
+- Lib/codecs.py (×1): not an answer: Source file path in CPython, not an encoding.
+- Licensing Terms (×1): not an answer: Legal text, not a character encoding.
+- Lietuvybė (×1): not an answer: Lithuanian word meaning Lithuanianness, not an encoding.
+- Likit (×1): **to the Inbox** (judge unsure) as Likit (heisenbug): I do not recognise this as a named encoding.
+- Living Standard Review Draft (×1): not an answer: WHATWG document status, not a character encoding.
+- LookupError (×1): not an answer: Python exception class, not a character encoding.
+- Mac OS (×1): not an answer: Operating system, not a character encoding; the encoding is MacRoman.
+- Mailing list interface (×1): not an answer: Software interface, not a character encoding.
+- Maltese/Esperanto (×1): the model's name 'ISO-8859-3' is already in the bank: Descriptive alias for ISO-8859-3 (Latin-3), which covers Maltese and Esperanto.
+- Mark Davis (×1): not an answer: A person (Unicode co-author), not a character encoding.
+- Markus Scherer (×1): not an answer: A person (ICU and Unicode contributor), not a character encoding.
+- Martin Dürst (×1): not an answer: A person (W3C and Unicode contributor), not a character encoding.
+- Masataka Ohta (×1): not an answer: A person (IETF contributor), not a character encoding.
+- Nicky Yick (×1): not an answer: A personal name, not a character encoding.
+- Non-Normative References (×1): not an answer: Section heading from a specification, not an encoding.
+- Normative References (×1): not an answer: Section heading from a specification, not an encoding.
+- Number Registries (×1): not an answer: Page text about registries, not an encoding.
+- Number Resources (×1): not an answer: Page text about IP number resources, not an encoding.
+- PCL 5 Comparison Guide (×1): not an answer: A printer-language document title, not an encoding.
+- PDF (×1): not an answer: A document file format, not a character encoding.
+- PEP 383 (×1): not an answer: A Python proposal (surrogateescape error handler), not an encoding.
+- PEP 393 (×1): not an answer: A Python proposal (flexible string representation), not an encoding.
+- Plain text version (×1): not an answer: Page text, not an encoding.
+- Please donate (×1): not an answer: Page text, not an encoding.
+- Preferred MIME Name (×1): not an answer: A field label from the IANA charset registry, not an encoding.
+- Process a queue (×1): not an answer: A computing phrase, not an encoding.
+- Protocol Registries (×1): not an answer: Page text about IANA registries, not an encoding.
+- Public Technical Identifiers (×1): not an answer: Page text about IANA identifiers, not an encoding.
+- Python (×1): not an answer: A programming language, not a character encoding.
+- Python Specific Encodings (×1): not an answer: A documentation section heading, not a single named encoding.
+- Python Specific Encodings Text Encodings (×1): not an answer: A documentation breadcrumb, not a single named encoding.
+- Python » (×1): not an answer: Navigation breadcrumb text, not an encoding.
+- RFC 1489 (×1): not an answer: An RFC document registering a Cyrillic charset, not an encoding itself.
+- RFC 2319 (×1): not an answer: An RFC document registering a Ukrainian charset, not an encoding itself.
+- RFC 3490 (×1): not an answer: IDNA 2003 protocol specification, not a character encoding scheme.
+- RFC 3491 (×1): not an answer: Nameprep stringprep profile for normalizing internationalized names, not an encoding.
+- RFC 3492 (×1): the model's name 'Punycode' is already in the bank: Bootstring-based encoding that maps Unicode strings to ASCII, specified in RFC 3492.
+- RFC 5891 (×1): not an answer: IDNA2008 protocol specification, not a character encoding scheme.
+- RFC 5895 (×1): not an answer: Guidance on mapping characters for IDNA 2008, not an encoding scheme.
+- RIR Allocation Data (×1): not an answer: Internet number allocation data files, not a character encoding.
+- Range (×1): not an answer: Generic term, not a named character encoding.
+- RedTitan (×1): **to the Inbox** (judge unsure) as RedTitan (heisenbug): Not recognised as a character encoding; needs reviewer check against the source where it was found.
+- Report a bug (×1): not an answer: Interface text, not a character encoding.
+- Reuel Robrigado (×1): not an answer: Personal name, not a character encoding.
+- Rick Pond (×1): not an answer: Personal name, not a character encoding.
+- Root Zone Registry (×1): not an answer: IANA DNS root zone database, not a character encoding.
+- Sairan M. Kikkarin (×1): not an answer: Personal name, not a character encoding.
+- Samuel Thibault (×1): not an answer: Personal name, not a character encoding.
+- Sanders (×1): not an answer: Surname, not a character encoding.
+- Section 5.1.3 of RFC 3501 (×1): the model's name 'Modified UTF-7' is already in the bank: IMAP mailbox-name encoding defined in RFC 3501 section 5.1.3, a variant of UTF-7.
+- Set up (×1): not an answer: Generic phrase, not a character encoding.
+- Set up a text decoder stream (×1): not an answer: Spec step wording, not a named encoding.
+- Shawn Steele (×1): not an answer: Personal name, not a character encoding.
+- Shawn.Steele&microsoft.com (×1): not an answer: Email-style address, not a character encoding.
+- Shift_JIS decoder (×1): not an answer: Spec algorithm name for a component, not a distinct encoding scheme.
+- Shift_JIS encoder (×1): not an answer: Spec algorithm name for a component, not a distinct encoding scheme.
+- Shift_JIS leading (×1): not an answer: Spec page text about a byte position, not an encoding.
+- Shift_JIS visualization (×1): not an answer: Page text about display, not a named encoding.
+- Show source (×1): not an answer: Interface text, not a character encoding.
+- Single-byte encodings (×1): not an answer: A category of encodings, not a named scheme.
+- Site map (×1): not an answer: A web navigation document, not an encoding.
+- Snapshot as of this commit (×1): not an answer: Page text from a documentation site, not an encoding.
+- Sphinx (×1): not an answer: A documentation generator, not a character encoding.
+- Standalone Codec Functions (×1): not an answer: A section heading in Python's codecs documentation, not a scheme.
+- Standard Encodings (×1): not an answer: A section heading in Python's codecs documentation, not a named scheme.
+- Stateless Encoding and Decoding (×1): not an answer: A section heading in Python's codecs documentation, not a scheme.
+- Stream Encoding and Decoding (×1): not an answer: A section heading in Python's codecs documentation, not a scheme.
+- Stream Encoding and Decoding StreamWriter Objects (×1): not an answer: A section heading in Python's codecs documentation, not a scheme.
+- StreamReader (×1): not an answer: A Python codecs class, not a character encoding.
+- StreamReader Objects (×1): not an answer: A documentation section heading, not an encoding.
+- StreamReaderWriter (×1): not an answer: A Python codecs class, not a character encoding.
+- StreamReaderWriter Objects (×1): not an answer: A documentation section heading, not an encoding.
+- StreamRecoder (×1): not an answer: A Python codecs class, not a character encoding.
+- StreamRecoder Objects (×1): not an answer: A documentation section heading, not an encoding.
+- StreamWriter (×1): not an answer: A Python codecs class, not a character encoding.
+- StreamWriter Objects (×1): not an answer: A documentation section heading, not an encoding.
+- Streams Standard (×1): not an answer: The WHATWG Streams Standard, an API spec, not an encoding.
+- Table of Contents (×1): not an answer: Page text, not an encoding.
+- Tachyon (×1): not an answer: Not a known character encoding.
+- Tamer Mahdi (×1): not an answer: A person's name, not an encoding.
+- Terms defined by reference (×1): not an answer: A specification section heading, not an encoding.
+- Terms defined by this specification (×1): not an answer: A specification section heading, not an encoding.
+- Terms of Service (×1): not an answer: Legal page text, not an encoding.
+- Text Encodings (×1): not an answer: A generic category name, not a specific scheme.
+- Text Transforms (×1): not an answer: A generic phrase about text processing, not a named character encoding.
+- TextDecodeOptions (×1): not an answer: A Web API dictionary type for decoding options, not an encoding scheme.
+- TextDecoderCommon (×1): not an answer: A WebIDL interface name in the Encoding Standard, not an encoding scheme.
+- TextDecoderOptions (×1): not an answer: A Web API options type for TextDecoder, not an encoding scheme.
+- TextDecoderStream (×1): not an answer: A Web API stream class, not an encoding scheme.
+- TextEncoderCommon (×1): not an answer: A WebIDL interface name in the Encoding Standard, not an encoding scheme.
+- TextEncoderEncodeIntoResult (×1): not an answer: A Web API dictionary type for encodeInto results, not an encoding scheme.
+- TextEncoderStream (×1): not an answer: A Web API stream class, not an encoding scheme.
+- The Encoding (×1): not an answer: The title of the WHATWG Encoding Standard document, not a scheme.
+- The Organization (×1): not an answer: Generic phrase, not a named character encoding.
+- The Python standard library (×1): not an answer: A documentation section name, not a character encoding.
+- The Python standard library » (×1): not an answer: Breadcrumb page text, not a character encoding.
+- The Unicode Standard (×1): not an answer: A book title and specification, not a named encoding scheme.
+- Theme Auto Light Dark | (×1): not an answer: Website UI text for a theme switcher, not a character encoding.
+- Time Zone Database (×1): not an answer: The tz database of time zone data, not a character encoding.
+- Toby Phipps (×1): not an answer: A person's name, not a character encoding.
+- Trin Tantsetthi (×1): not an answer: A person's name, not a character encoding.
+- TypeError (×1): not an answer: A JavaScript error type, not a character encoding.
+- U-00000000 … U-0000007F (×1): not an answer: A range of Unicode code points, which the prompt excludes.
+- U-00000080 … U-000007FF (×1): not an answer: A range of Unicode code points, which the prompt excludes.
+- U-00000800 … U-0000FFFF (×1): not an answer: A range of Unicode code points, which the prompt excludes.
+- U-00010000 … U-0010FFFF (×1): not an answer: A range of Unicode code points, which the prompt excludes.
+- URL Standard (×1): not an answer: A WHATWG specification for URLs, not a character encoding.
+- UTF-16 leading byte (×1): not an answer: A part of the UTF-16 encoding, not a named scheme itself.
+- UTF-16 leading surrogate (×1): not an answer: An individual code unit range within UTF-16, not a named scheme.
+- UTF-16BE decoder (×1): not an answer: Names a decoding tool for UTF-16BE rather than the scheme itself.
+- UTF-16LE decoder (×1): not an answer: Names a decoding tool for UTF-16LE rather than the scheme itself.
+- UTF-8 bytes needed (×1): not an answer: Describes a byte-count concept, not a named encoding.
+- UTF-8 bytes seen (×1): not an answer: Describes a decoder state or byte-count concept, not a named encoding.
+- UTF-8 code point (×1): not an answer: Refers to an individual code point, which the prompt excludes.
+- UTF-8 decode (×1): not an answer: Describes an operation, not a named encoding.
+- UTF-8 decode without BOM (×1): not an answer: Describes a decoding behaviour, not a named encoding.
+- UTF-8 decode without BOM or fail (×1): not an answer: Describes a decoding behaviour, not a named encoding.
+- UTF-8 decoder (×1): not an answer: Names a decoding tool for UTF-8 rather than the scheme itself.
+- UTF-8 encode (×1): not an answer: Describes an operation, not a named encoding.
+- UTF-8 encoder (×1): not an answer: Names an encoding tool for UTF-8 rather than the scheme itself.
+- UTF-8 lower boundary (×1): not an answer: Refers to a code point range boundary, not a named encoding.
+- UTF-8 upper boundary (×1): not an answer: Refers to a code point range boundary, not a named encoding.
+- UnicodeDecodeError (×1): not an answer: A Python exception class, not a character encoding.
+- UnicodeEncodeError (×1): not an answer: A Python exception class, not a character encoding.
+- UnicodeError (×1): not an answer: A Python exception base class, not a character encoding.
+- UnicodeTranslateError (×1): not an answer: A Python exception class, not a character encoding.
+- VT100 (×1): not an answer: A DEC terminal model, not a character encoding.
+- Value (×1): not an answer: A generic word, not a character encoding.
+- ValueError (×1): not an answer: A Python exception class, not a character encoding.
+- Ventura (×1): not an answer: A macOS release name, not a character encoding.
+- Vladas Tumasonis (×1): not an answer: A person's name, not a character encoding.
+- Web IDL Standard (×1): not an answer: A W3C interface definition spec, not a character encoding.
+- Wikipedia (×1): not an answer: A website, not a character encoding.
+- Woohyong Choi (×1): not an answer: A person's name, not a character encoding.
+- Yui Naruse (×1): not an answer: A person's name, not a character encoding.
+- a number of code pages (×1): not an answer: Filler phrase with no specific named scheme.
+- according to whom? (×1): not an answer: A question or page text, not a scheme name.
+- adding missing items (×1): not an answer: Page text, not a scheme name.
+- an IBM EBCDIC code page (×1): the model's name 'EBCDIC' is already in the bank: Refers to the named EBCDIC family of IBM code pages (e.g. CP037).
+- an IBM PC code page (×1): the model's name 'Code page 437' is already in the bank: Refers to the named IBM PC code page family, e.g. CP437 and CP850.
+- an ISO 8859 codeset (×1): the model's name 'ISO 8859' is already in the bank: ISO/IEC 8859 is a named family of single-byte character sets.
+- annevk@annevk.nl (×1): not an answer: An email address, not a scheme.
+- apocryphal (×1): not an answer: An ordinary adjective, not a scheme.
+- attribute for TextDecoderCommon (×1): not an answer: A WebIDL spec term, not a character encoding.
+- attribute for TextEncoderCommon (×1): not an answer: A WebIDL spec term, not a character encoding.
+- auskov&idc.kz (×1): not an answer: A domain or contact string, not a scheme.
+- background (×1): not an answer: An ordinary word, not a scheme.
+- backslashreplace (×1): not an answer: A Python codec error handler, not a character encoding.
+- backslashreplace_errors (×1): not an answer: A Python codec error handler function, not a character encoding.
+- base64.decodebytes (×1): not an answer: A Python function, not a named scheme.
+- base64.encodebytes (×1): not an answer: A Python function, not a named scheme.
+- base64_codec [ 1 ] (×1): not an answer: Python docs footnote text; base64 is a bytes-to-bytes transform, not a text encoding.
+- big-endian (×1): not an answer: A byte order, not a named scheme.
+- binascii.a2b_hex (×1): not an answer: A Python function, not a character encoding.
+- binascii.b2a_hex (×1): not an answer: A Python function, not a character encoding.
+- buffer-compatible object (×1): not an answer: A generic concept, not a scheme.
+- byte length (×1): not an answer: A generic concept, not a scheme.
+- byte sequence (×1): not an answer: A generic concept, not a scheme.
+- bytes-like object (×1): not an answer: A generic concept, not a scheme.
+- bytes-like objects (×1): not an answer: A generic Python term for binary buffers, not a named character encoding.
+- category (×1): not an answer: A generic word, not a named character encoding.
+- character encoding (×1): not an answer: The generic concept itself, not a named scheme.
+- character encodings (×1): not an answer: Plural of the generic concept, not a named scheme.
+- characters (×1): not an answer: A generic term for text units, not a named encoding.
+- christw&microsoft.com (×1): not an answer: An email address, not an encoding.
+- clarification needed (×1): not an answer: A phrase of page text, not an encoding.
+- cliac&itsd.gcn.gov.hk (×1): not an answer: An email address, not an encoding.
+- code pages (×1): not an answer: A generic concept; no specific named code page is given.
+- code point (×1): not an answer: Explicitly excluded: an individual code point is not an encoding.
+- code unit (×1): not an answer: A generic unit concept, not a named encoding.
+- code units (×1): not an answer: Plural of a generic unit concept, not a named encoding.
+- codecs.CodecInfo (×1): not an answer: A Python class describing a codec, not a character encoding itself.
+- computer science (×1): not an answer: A field of study, not an encoding.
+- computing (×1): not an answer: A broad field, not an encoding.
+- constructor for TextDecoder (×1): not an answer: A WHATWG API method description, not an encoding.
+- constructor for TextDecoderStream (×1): not an answer: A WHATWG API method description, not an encoding.
+- constructor for TextEncoder (×1): not an answer: A WHATWG API method description, not an encoding.
+- constructor for TextEncoderStream (×1): not an answer: A WHATWG API method description, not an encoding.
+- convert code unit to scalar value (×1): not an answer: An algorithm step description, not an encoding.
+- copy of (×1): not an answer: Page text, not an encoding.
+- create a Uint8Array object (×1): not an answer: A JavaScript operation description, not an encoding.
+- creating a Uint8Array object (×1): not an answer: A JavaScript operation description, not an encoding.
+- decode and enqueue a chunk (×1): not an answer: A WHATWG spec algorithm step, not an encoding.
+- definition of (×1): not an answer: Page text, not an encoding.
+- dfn for I/O queue (×1): not an answer: A WHATWG Streams spec term, not a character encoding.
+- dfn for TextDecoderCommon (×1): not an answer: A WHATWG Encoding API definition, not a character encoding.
+- dfn for TextEncoderStream (×1): not an answer: A WHATWG API class reference, not a character encoding.
+- dfn for from I/O queue (×1): not an answer: A WHATWG Streams spec term, not a character encoding.
+- dfn for to I/O queue (×1): not an answer: A WHATWG Streams spec term, not a character encoding.
+- dict-member for TextDecoderOptions (×1): not an answer: A WHATWG API dictionary member, not a character encoding.
+- dict-member for TextEncoderEncodeIntoResult (×1): not an answer: A WHATWG API dictionary member, not a character encoding.
+- do not flush (×1): not an answer: A spec phrase about stream behaviour, not a character encoding.
+- encode and enqueue a chunk (×1): not an answer: A spec algorithm step, not a character encoding.
+- encode and flush (×1): not an answer: A spec algorithm step, not a character encoding.
+- encode or fail (×1): not an answer: An error-handling concept, not a character encoding.
+- encodings.utf_8_sig (×1): the model's name 'UTF-8-SIG' is already in the bank: Python's codec for UTF-8 with a leading byte-order mark, a named text-to-bytes scheme.
+- error mode (×1): not an answer: A decoder setting in the WHATWG Encoding spec, not a character encoding.
+- escape start (×1): not an answer: A generic term, not a named character encoding.
+- euro (×1): not an answer: A single currency character, which is an individual code point rather than a scheme.
+- event loop (×1): not an answer: A runtime concurrency concept, not a character encoding.
+- flush and enqueue (×1): not an answer: A spec algorithm step, not a character encoding.
+- fw&deneb.enyo.de (×1): not an answer: A website domain, not a character encoding.
+- gb18030 decoder (×1): not an answer: A decoding algorithm for GB18030, not a separate encoding.
+- gb18030 encoder (×1): not an answer: An encoding algorithm for GB18030, not a separate encoding.
+- gb18030 first (×1): not an answer: A byte-range term within GB18030, not a separate encoding.
+- gb18030 second (×1): not an answer: A byte-range term within GB18030, not a separate encoding.
+- gb18030 third (×1): not an answer: A byte-range term within GB18030, not a separate encoding.
+- get an encoder (×1): not an answer: A spec algorithm name, not a character encoding.
+- get an encoding (×1): not an answer: A WHATWG Encoding spec algorithm, not a character encoding.
+- get an output encoding (×1): not an answer: A method-style phrase, not a named character encoding.
+- getting an encoder (×1): not an answer: A method-style phrase, not a named character encoding.
+- getting an encoding (×1): not an answer: A method-style phrase, not a named character encoding.
+- hank&vm.tau.ac.il (×1): not an answer: An email address, not a character encoding.
+- http://www.amiga.ultranet.ru/Amiga-1251.html (×1): **to the Inbox** as Amiga-1251 (race): A Cyrillic character encoding for AmigaOS, named in the URL.
+- http://www.unicode.org/notes/tn6/ (×1): the model's name 'BOCU-1' is already in the bank: Unicode Technical Note #6 defines BOCU-1, a byte-oriented Unicode encoding.
+- http://www.unicode.org/unicode/reports/tr19/ (×1): the model's name 'UTF-32' is already in the bank: Unicode Technical Report #19 is the UTF-32 specification.
+- http://www.unicode.org/unicode/reports/tr26 (×1): the model's name 'CESU-8' is already in the bank: Unicode Technical Report #26 specifies CESU-8, a UTF-16-based 8-bit encoding.
+- https://html.spec.whatwg.org/multipage/ (×1): not an answer: A link to the HTML standard, not a named encoding.
+- https://infra.spec.whatwg.org/ (×1): not an answer: A link to the WHATWG Infra standard, not a named encoding.
+- https://streams.spec.whatwg.org/ (×1): not an answer: A link to the WHATWG Streams standard, not a named encoding.
+- https://tc39.es/ecma262/multipage/ (×1): not an answer: A link to the ECMAScript specification, not a named encoding.
+- https://url.spec.whatwg.org/ (×1): not an answer: A link to the WHATWG URL standard, not a named encoding.
+- https://webidl.spec.whatwg.org/ (×1): not an answer: A link to the WebIDL standard, not a named encoding.
+- https://www.iana.org/assignments/charset-reg/BRF (×1): the model's name 'BRF' is already in the bank: An IANA charset registry entry I cannot confidently identify as a character encoding.
+- https://www.iana.org/assignments/charset-reg/Big5-HKSCS (×1): the model's name 'Big5-HKSCS' is already in the bank: A Traditional Chinese encoding extending Big5 with Hong Kong characters, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/CP50220 (×1): **to the Inbox** as CP50220 (race): Microsoft's code page 50220, a Japanese ISO-2022 encoding registered with IANA.
+- https://www.iana.org/assignments/charset-reg/CP51932 (×1): **to the Inbox** as CP51932 (race): Microsoft's code page 51932, a Japanese EUC-based encoding registered with IANA.
+- https://www.iana.org/assignments/charset-reg/GB18030 (×1): the model's name 'GB18030' is already in the bank: The mandatory Chinese national character encoding standard.
+- https://www.iana.org/assignments/charset-reg/GBK (×1): the model's name 'GBK' is already in the bank: A Simplified Chinese double-byte encoding extending GB2312.
+- https://www.iana.org/assignments/charset-reg/IBM00858 (×1): the model's name 'CP858' is already in the bank: IBM code page 858, a Latin-1 variant with the euro sign, registered with IANA as IBM00858.
+- https://www.iana.org/assignments/charset-reg/IBM00924 (×1): **to the Inbox** as IBM00924 (race): An EBCDIC code page (CCSID 924) with Latin-9 characters, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01140 (×1): **to the Inbox** as IBM01140 (race): CP1140, an EBCDIC code page with the euro sign, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01141 (×1): **to the Inbox** as IBM01141 (heisenbug): CP1141, the German EBCDIC code page with the euro sign, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01142 (×1): **to the Inbox** as IBM01142 (heisenbug): CP1142, the Danish/Norwegian EBCDIC code page with the euro sign, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01143 (×1): **to the Inbox** as IBM01143 (heisenbug): IBM EBCDIC code page 1143, the Euro-enabled variant of CP037, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01144 (×1): **to the Inbox** as IBM01144 (heisenbug): IBM EBCDIC code page 1144, the Euro-enabled Italian variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01145 (×1): **to the Inbox** as IBM01145 (heisenbug): IBM EBCDIC code page 1145, the Euro-enabled Spanish variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01146 (×1): **to the Inbox** as IBM01146 (heisenbug): IBM EBCDIC code page 1146, the Euro-enabled UK variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01147 (×1): **to the Inbox** as IBM01147 (heisenbug): IBM EBCDIC code page 1147, the Euro-enabled French variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01148 (×1): **to the Inbox** as IBM01148 (heisenbug): IBM EBCDIC code page 1148, the Euro-enabled international variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/IBM01149 (×1): **to the Inbox** as IBM01149 (heisenbug): IBM EBCDIC code page 1149, the Euro-enabled Icelandic variant, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/ISO-11548-1 (×1): the model's name 'ISO-11548-1' is already in the bank: ISO 11548-1 is a registered 8-bit character set for Braille communication aids, listed with IANA.
+- https://www.iana.org/assignments/charset-reg/ISO-8859-13 (×1): the model's name 'ISO-8859-13' is already in the bank: ISO/IEC 8859-13, also called Latin-7 or Baltic Rim, is a standard 8-bit character set.
+- https://www.iana.org/assignments/charset-reg/ISO-8859-14 (×1): the model's name 'ISO-8859-14' is already in the bank: ISO/IEC 8859-14, also called Latin-8 or Celtic, is a standard 8-bit character set.
+- https://www.iana.org/assignments/charset-reg/ISO-8859-15 (×1): the model's name 'ISO-8859-15' is already in the bank: ISO/IEC 8859-15, also called Latin-9, is the standard 8-bit set that adds the Euro sign to Latin-1.
+- https://www.iana.org/assignments/charset-reg/KOI7-switched (×1): **to the Inbox** as KOI7-switched (heisenbug): KOI7-switched is a 7-bit Cyrillic encoding that uses shift codes, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/KZ-1048 (×1): the model's name 'KZ-1048' is already in the bank: KZ-1048, also called STRK1048, is a Kazakh Cyrillic character set registered with IANA.
+- https://www.iana.org/assignments/charset-reg/PTCP154 (×1): the model's name 'PTCP154' is already in the bank: PTCP154, also called PT154, is a Cyrillic encoding for Central Asian languages, registered with IANA.
+- https://www.iana.org/assignments/charset-reg/SCSU (×1): the model's name 'SCSU' is already in the bank: SCSU, the Standard Compression Scheme for Unicode, maps Unicode text to bytes and is listed in UTS #6.
+- https://www.iana.org/assignments/charset-reg/TSCII (×1): the model's name 'TSCII' is already in the bank: TSCII, the Tamil Standard Code for Information Interchange, is a registered 8-bit Tamil encoding.
+- https://www.iana.org/assignments/charset-reg/windows-1250 (×1): the model's name 'Windows-1250' is already in the bank: Windows-1250 is the Microsoft code page for Central and Eastern European Latin scripts.
+- https://www.iana.org/assignments/charset-reg/windows-1251 (×1): the model's name 'Windows-1251' is already in the bank: Windows-1251 is the Microsoft code page for Cyrillic scripts.
+- https://www.iana.org/assignments/charset-reg/windows-1252 (×1): the model's name 'Windows-1252' is already in the bank: Windows-1252 is the Microsoft Western European code page, named in the prompt's own examples.
+- https://www.iana.org/assignments/charset-reg/windows-1253 (×1): the model's name 'Windows-1253' is already in the bank: Windows-1253 is the Microsoft code page for Greek.
+- https://www.iana.org/assignments/charset-reg/windows-1254 (×1): the model's name 'Windows-1254' is already in the bank: Windows-1254 is the Microsoft code page for Turkish.
+- https://www.iana.org/assignments/charset-reg/windows-1255 (×1): the model's name 'Windows-1255' is already in the bank: Windows-1255 is the Microsoft code page for Hebrew.
+- https://www.iana.org/assignments/charset-reg/windows-1256 (×1): the model's name 'Windows-1256' is already in the bank: Windows-1256 is the Microsoft code page for Arabic.
+- https://www.iana.org/assignments/charset-reg/windows-1257 (×1): the model's name 'Windows-1257' is already in the bank: Windows-1257 is the Microsoft code page for Baltic languages.
+- https://www.iana.org/assignments/charset-reg/windows-1258 (×1): the model's name 'Windows-1258' is already in the bank: Windows-1258 is the Microsoft code page for Vietnamese.
+- https://www.iana.org/assignments/charset-reg/windows-874 (×1): the model's name 'Windows-874' is already in the bank: IANA-registered code page for Thai text, a named character encoding.
+- https://www.iso.org/standard/28245.html (×1): **to the Inbox** (judge unsure) as https://www.iso.org/standard/28245.html (heisenbug): I do not recognise this ISO standard number, so I cannot confirm whether it names a character encoding.
+- https://www.iso.org/standard/4777.html (×1): **to the Inbox** (judge unsure) as https://www.iso.org/standard/4777.html (heisenbug): I cannot confirm from memory whether this ISO standard names a character encoding.
+- https://www.unicode.org/versions/latest/ (×1): not an answer: A URL to a Unicode versions page, not a named encoding scheme.
+- https://www.w3.org/TR/xml/ (×1): not an answer: A URL to the XML specification, which is a markup standard rather than a character encoding.
+- iana&iana.org (×1): not an answer: Not a recognisable scheme name; it is a malformed string.
+- ignore BOM (×1): not an answer: An instruction about byte order marks, not a named encoding.
+- in parallel (×1): not an answer: A phrase with no connection to character encodings.
+- incomplete (×1): not an answer: A word with no connection to character encodings.
+- index Big5 (×1): not an answer: Refers to a WHATWG index table for Big5, not the encoding name itself.
+- index Big5 BMP coverage (×1): not an answer: Describes a coverage analysis of a Big5 index table, not an encoding name.
+- index Big5 pointer (×1): not an answer: Refers to a pointer in a Big5 index table, not an encoding name.
+- index Big5 visualization (×1): not an answer: Describes a visualization of a Big5 index table, not an encoding name.
+- index EUC-KR (×1): not an answer: Refers to an EUC-KR index table, not the encoding name itself.
+- index EUC-KR BMP coverage (×1): not an answer: Describes a coverage analysis of an EUC-KR index table, not an encoding name.
+- index EUC-KR visualization (×1): not an answer: Describes a visualization of an EUC-KR index table, not an encoding name.
+- index IBM866 BMP coverage (×1): not an answer: Describes a coverage analysis of an IBM866 index table, not an encoding name.
+- index IBM866 visualization (×1): not an answer: Describes a visualization of an IBM866 index table, not an encoding name.
+- index ISO-2022-JP katakana (×1): not an answer: Refers to a katakana portion of an ISO-2022-JP index table, not an encoding name.
+- index ISO-8859-10 BMP coverage (×1): not an answer: Describes a coverage analysis of an ISO-8859-10 index table, not an encoding name.
+- index ISO-8859-10 visualization (×1): not an answer: Describes a visualization of an ISO-8859-10 index table, not an encoding name.
+- index ISO-8859-13 BMP coverage (×1): not an answer: Describes a coverage analysis of an ISO-8859-13 index table, not an encoding name.
+- index ISO-8859-13 visualization (×1): not an answer: Describes a visualization of an ISO-8859-13 index table, not an encoding name.
+- index ISO-8859-14 BMP coverage (×1): not an answer: Describes a coverage analysis of an ISO-8859-14 index table, not an encoding name.
+- index ISO-8859-14 visualization (×1): not an answer: Describes a visualization of an ISO-8859-14 index table, not an encoding name.
+- index ISO-8859-15 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-15 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-16 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-16 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-2 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-2 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-3 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-3 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-4 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-4 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-5 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-5 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-6 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-6 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-7 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-7 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-8 BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index ISO-8859-8 visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index KOI8-R BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index KOI8-R visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index KOI8-U BMP coverage (×1): not an answer: Page heading text, not the name of an encoding.
+- index KOI8-U visualization (×1): not an answer: Page heading text, not the name of an encoding.
+- index Shift_JIS pointer (×1): not an answer: Index-table wording around an encoding, not a name for one.
+- index code point (×1): not an answer: Code points are explicitly excluded, and this is page text.
+- index gb18030 (×1): **to the Inbox** (judge unsure) as index gb18030 (race): Probably GB18030 with a stray index prefix, so a reviewer should decide.
+- index gb18030 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index gb18030 ranges (×1): not an answer: Reads as a table or file label ('index ... ranges'), not a bare encoding name.
+- index gb18030 ranges code point (×1): not an answer: Reads as a table or file label containing 'code point', not a bare encoding name.
+- index gb18030 ranges pointer (×1): not an answer: Reads as a table or file label containing 'pointer', not a bare encoding name.
+- index gb18030 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index jis0208 (×1): not an answer: Reads as a table or file label; JIS X 0208 is a character set and the 'index' prefix is not part of any name.
+- index jis0208 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index jis0208 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index jis0212 (×1): not an answer: Reads as a table or file label; JIS X 0212 is a character set and the 'index' prefix is not part of any name.
+- index jis0212 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index jis0212 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index macintosh BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index macintosh visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index pointer (×1): not an answer: Reads as a table or file label, not a character encoding name.
+- index single-byte (×1): not an answer: Reads as a table or file label, not a character encoding name.
+- index windows-1250 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index windows-1250 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index windows-1251 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index windows-1251 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index windows-1252 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index windows-1252 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index windows-1253 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index windows-1253 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index windows-1254 BMP coverage (×1): not an answer: Reads as a page or file label with a 'BMP coverage' suffix, not a bare encoding name.
+- index windows-1254 visualization (×1): not an answer: Reads as a page or file label with a 'visualization' suffix, not a bare encoding name.
+- index windows-1255 BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is Windows-1255.
+- index windows-1255 visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is Windows-1255.
+- index windows-1256 BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is Windows-1256.
+- index windows-1256 visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is Windows-1256.
+- index windows-1257 BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is Windows-1257.
+- index windows-1257 visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is Windows-1257.
+- index windows-1258 BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is Windows-1258.
+- index windows-1258 visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is Windows-1258.
+- index windows-874 BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is Windows-874.
+- index windows-874 visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is Windows-874.
+- index x-mac-cyrillic BMP coverage (×1): not an answer: Coverage-report phrase naming no scheme; the underlying encoding is x-mac-cyrillic.
+- index x-mac-cyrillic visualization (×1): not an answer: Visualization label, not an encoding name; the underlying encoding is x-mac-cyrillic.
+- index-euc-kr.txt (×1): the model's name 'EUC-KR' is already in the bank: WHATWG Encoding Standard index table file for the real EUC-KR encoding.
+- index-gb18030-ranges.txt (×1): the model's name 'GB18030' is already in the bank: WHATWG Encoding Standard range table file for the real GB18030 encoding.
+- index-gb18030.txt (×1): the model's name 'GB18030' is already in the bank: WHATWG Encoding Standard index table file for the real GB18030 encoding.
+- index-ibm866.txt (×1): the model's name 'IBM866' is already in the bank: WHATWG Encoding Standard index table file for the real IBM866 (CP866) encoding.
+- index-iso-2022-jp-katakana.txt (×1): not an answer: Katakana mapping table used inside ISO-2022-JP, not a standalone encoding.
+- index-iso-8859-10.txt (×1): the model's name 'ISO-8859-10' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-10 (Latin-6) encoding.
+- index-iso-8859-13.txt (×1): the model's name 'ISO-8859-13' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-13 (Latin-7) encoding.
+- index-iso-8859-14.txt (×1): the model's name 'ISO-8859-14' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-14 (Latin-8) encoding.
+- index-iso-8859-15.txt (×1): the model's name 'ISO-8859-15' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-15 (Latin-9) encoding.
+- index-iso-8859-16.txt (×1): the model's name 'ISO-8859-16' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-16 (Latin-10) encoding.
+- index-iso-8859-2.txt (×1): the model's name 'ISO-8859-2' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-2 (Latin-2) encoding.
+- index-iso-8859-3.txt (×1): the model's name 'ISO-8859-3' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-3 (Latin-3) encoding.
+- index-iso-8859-4.txt (×1): the model's name 'ISO-8859-4' is already in the bank: WHATWG Encoding Standard index table file for the real ISO-8859-4 (Latin-4) encoding.
+- index-iso-8859-5.txt (×1): **to the Inbox** (judge unsure) as index-iso-8859-5.txt (race): A filename that points to ISO-8859-5, but it is unclear whether a filename counts as a scheme name.
+- index-iso-8859-6.txt (×1): **to the Inbox** (judge unsure) as index-iso-8859-6.txt (race): A filename that points to ISO-8859-6, but it is unclear whether a filename counts as a scheme name.
+- index-iso-8859-7.txt (×1): **to the Inbox** (judge unsure) as index-iso-8859-7.txt (race): A filename that points to ISO-8859-7, but it is unclear whether a filename counts as a scheme name.
+- index-iso-8859-8.txt (×1): **to the Inbox** (judge unsure) as index-iso-8859-8.txt (race): A filename that points to ISO-8859-8, but it is unclear whether a filename counts as a scheme name.
+- index-jis0208.txt (×1): **to the Inbox** (judge unsure) as index-jis0208.txt (race): A filename that points to JIS X 0208, but it is unclear whether a filename counts as a scheme name.
+- index-jis0212.txt (×1): **to the Inbox** (judge unsure) as index-jis0212.txt (heisenbug): A filename that points to JIS X 0212, but it is unclear whether a filename counts as a scheme name.
+- index-koi8-r.txt (×1): **to the Inbox** (judge unsure) as index-koi8-r.txt (leak): A filename that points to KOI8-R, but it is unclear whether a filename counts as a scheme name.
+- index-koi8-u.txt (×1): **to the Inbox** (judge unsure) as index-koi8-u.txt (leak): A filename that points to KOI8-U, but it is unclear whether a filename counts as a scheme name.
+- index-macintosh.txt (×1): **to the Inbox** (judge unsure) as index-macintosh.txt (leak): A filename that points to the Macintosh (Mac Roman) encoding, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1250.txt (×1): **to the Inbox** (judge unsure) as index-windows-1250.txt (race): A filename that points to Windows-1250, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1251.txt (×1): **to the Inbox** (judge unsure) as index-windows-1251.txt (race): A filename that points to Windows-1251, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1252.txt (×1): **to the Inbox** (judge unsure) as index-windows-1252.txt (npe): A filename that points to Windows-1252, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1253.txt (×1): **to the Inbox** (judge unsure) as index-windows-1253.txt (race): A filename that points to Windows-1253, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1254.txt (×1): **to the Inbox** (judge unsure) as index-windows-1254.txt (race): A filename that points to Windows-1254, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1255.txt (×1): **to the Inbox** (judge unsure) as index-windows-1255.txt (race): A filename that points to Windows-1255, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1256.txt (×1): **to the Inbox** (judge unsure) as index-windows-1256.txt (race): A filename that points to Windows-1256, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1257.txt (×1): **to the Inbox** (judge unsure) as index-windows-1257.txt (race): A filename that points to Windows-1257, but it is unclear whether a filename counts as a scheme name.
+- index-windows-1258.txt (×1): **to the Inbox** (judge unsure) as index-windows-1258.txt (race): A filename that points to Windows-1258, but it is unclear whether a filename counts as a scheme name.
+- index-windows-874.txt (×1): **to the Inbox** (judge unsure) as index-windows-874.txt (race): A filename that points to Windows-874, but it is unclear whether a filename counts as a scheme name.
+- index-x-mac-cyrillic.txt (×1): **to the Inbox** (judge unsure) as index-x-mac-cyrillic.txt (heisenbug): A filename that points to x-mac-cyrillic, but it is unclear whether a filename counts as a scheme name.
+- is GBK (×1): the model's name 'GBK' is already in the bank: Names the real Chinese encoding GBK, with a leading 'is' phrasing.
+- is UTF-16BE decoder (×1): **to the Inbox** (judge unsure) as is UTF-16BE decoder (leak): Names UTF-16BE but as a decoder, which may be an implementation rather than a scheme.
+- is empty (×1): not an answer: A sentence fragment, not a character encoding.
+- is not empty (×1): not an answer: A sentence fragment, not a character encoding.
+- isomorphic decoding (×1): not an answer: A generic phrase, not a named character encoding.
+- jun&wide.ad.jp (×1): not an answer: An email address, not a character encoding.
+- kalyan.geo&yahoo.com (×1): not an answer: An email address, not a character encoding.
+- katyal&microsoft.com (×1): not an answer: An email address, not a character encoding.
+- leading byte (×1): not an answer: A byte-level concept, not a named encoding scheme.
+- leading surrogate (×1): not an answer: A UTF-16 concept (a code unit), not a named encoding scheme.
+- little-endian (×1): not an answer: A byte order, not a named character encoding.
+- mailto:ietf-charsets-join@iana.org (×1): not an answer: A mailing-list address, not a character encoding.
+- mainframe computers (×1): not an answer: Hardware, not a character encoding.
+- mark&unicode.org (×1): not an answer: An email address, not a character encoding.
+- markus.scherer&jtcsv.com (×1): not an answer: An email address, not a character encoding.
+- modules | (×1): not an answer: Page text from a UI menu, not a character encoding.
+- mohta&cc.titech.ac.jp (×1): not an answer: An email address, not a character encoding.
+- namereplace_errors (×1): not an answer: A Python codec error-handler name, not a character encoding.
+- naruse&airemix.jp (×1): not an answer: An email address, not a character encoding.
+- new issue (×1): not an answer: Page text from an issue tracker, not a character encoding.
+- next page (×1): not an answer: Page navigation text, not a character encoding.
+- next | (×1): not an answer: Page navigation text, not a character encoding.
+- non-printable (×1): not an answer: A descriptive term, not a named encoding scheme.
+- normalize_encoding (×1): not an answer: A function name, not a character encoding.
+- ongoing work (×1): not an answer: Page text, not a character encoding.
+- open issues (×1): not an answer: Page text from an issue tracker, not a character encoding.
+- original equipment manufacturers (×1): not an answer: Expansion of the acronym OEM, not a character encoding.
+- previous | (×1): not an answer: Page navigation text, not a character encoding.
+- process a queue (×1): not an answer: A programming task description, not a character encoding.
+- process an item (×1): not an answer: A programming task description, not a character encoding.
+- processing a queue (×1): not an answer: A generic phrase about queues, not a character encoding.
+- processing an item (×1): not an answer: A generic phrase, not a character encoding.
+- raw_unicode_escape (×1): **to the Inbox** as raw_unicode_escape (race): A named Python text codec that maps characters to bytes using \uXXXX escapes for non-Latin-1 code points.
+- readable stream (×1): not an answer: A streams concept, not a character encoding.
+- relevant realm (×1): not an answer: A JavaScript spec term for an execution realm, not a character encoding.
+- replacement decoder (×1): **to the Inbox** (judge unsure) as replacement decoder (race): The WHATWG 'replacement' encoding is real but is a decoder-only error stub, and this phrase is not its name.
+- replacement error returned (×1): not an answer: A phrase from specification text describing an error result, not an encoding.
+- reuelr&ca.ibm.com (×1): not an answer: An email address, not a character encoding.
+- rickpond&vnet.ibm.com (×1): not an answer: An email address, not a character encoding.
+- sairan&sci.kz (×1): not an answer: An email address, not a character encoding.
+- samuel.thibault&ens-lyon.org (×1): not an answer: An email address, not a character encoding.
+- scalar value (×1): not an answer: A Unicode concept for code points excluding surrogates, not a named encoding.
+- scalar value from surrogates (×1): not an answer: A phrase from specification text, not a character encoding.
+- scalar value string (×1): not an answer: A Unicode concept, not a character encoding.
+- scalar values (×1): not an answer: A Unicode concept, not a character encoding.
+- section 1.4 of Unicode Technical Standard #22 (×1): not an answer: A document section reference, not a character encoding.
+- section 3.1 of RFC 3490 (×1): not an answer: A document section reference, not a character encoding.
+- serialize I/O queue (×1): not an answer: A generic I/O phrase, not a character encoding.
+- set up a text decoder stream (×1): not an answer: An action phrase, not a character encoding.
+- sets (×1): not an answer: A generic word, not a character encoding.
+- shared UTF-16 decoder (×1): not an answer: Describes a decoder object rather than naming an encoding scheme.
+- single-byte decoder (×1): not an answer: A generic category of decoder, not a named encoding.
+- single-byte encoder (×1): not an answer: A generic category of encoder, not a named encoding.
+- single-byte encoding (×1): not an answer: A generic category, not a specific named encoding.
+- single-byte encodings (×1): not an answer: A generic category, not a specific named encoding.
+- starts with (×1): not an answer: A generic English phrase, not a named character encoding.
+- surrogateescape (×1): not an answer: A Python error handler name, not an encoding.
+- tamer&ca.ibm.com (×1): not an answer: An email address, not an encoding.
+- terminate-and-stay-resident (×1): not an answer: A DOS program concept (TSR), not a character encoding.
+- text encoding (×1): not an answer: A generic term for the category, not a named scheme.
+- text encodings (×1): not an answer: A generic plural term, not a named scheme.
+- the range (×1): not an answer: Not a character encoding.
+- tphipps&peoplesoft.com (×1): not an answer: An email address, not an encoding.
+- trademark symbol (×1): not an answer: A single character or glyph, not a named encoding.
+- trailing byte (×1): not an answer: A concept from multibyte encodings, not a named scheme.
+- trailing surrogate (×1): not an answer: A UTF-16 code unit concept, not a named scheme.
+- transformAlgorithm (×1): not an answer: A Streams API spec internal, not an encoding.
+- trin&mozart.inet.co.th (×1): not an answer: An email address, not an encoding.
+- unsigned long long (×1): not an answer: A C integer type, not a character encoding.
+- vladas.tumasonis&maf.vu.lt (×1): not an answer: An email address, not an encoding.
+- warning for SharedArrayBuffer objects (×1): not an answer: Spec text, not an encoding.
+- web-platform-tests encoding/ (×1): not an answer: A test directory path, not an encoding.
+- whatwg/infra issue #319 (×1): not an answer: An issue reference, not an encoding.
+- whchoi&cosmos.kaist.ac.kr (×1): not an answer: An email address, not an encoding.
+- writable stream (×1): not an answer: A Streams API concept, not an encoding.
+- x-user-defined decoder (×1): **to the Inbox** as x-user-defined (heisenbug): x-user-defined is a named legacy encoding in the WHATWG Encoding Standard, mapping bytes 0x80-0xFF into the private use area.
+- x-user-defined encoder (×1): the model's name 'x-user-defined' is **in the Inbox only: still rejected in play**: x-user-defined is a named legacy encoding in the WHATWG Encoding Standard, mapping bytes 0x80-0xFF into the private use area.
+- xmlcharrefreplace (×1): not an answer: A Python error handler name, not an encoding.
+- xmlcharrefreplace_errors (×1): not an answer: A Python error handler name, not an encoding.

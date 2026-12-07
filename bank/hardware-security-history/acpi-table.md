@@ -14,6 +14,20 @@ id: acpi-table · domain: hardware-security-history · status: approved
 
 ## Memory leak
 - UEFI (auto)
+- BDAT (auto)
+- DBGP (auto)
+- PRMT (auto)
+
+## Race condition
+- CCEL (auto)
+- DRTM (auto)
+- MCHI (auto)
+- SBST (auto)
+- SDEI (auto)
+- STAO (auto)
+- TCPA (auto)
+- WDDT (auto)
+- ACPI RAS Feature Table | 5.2.20. ACPI RAS Feature Table (auto)
 
 ## Heisenbug
 - ERST | record serialization table | Error Record Serialization Table (auto)
@@ -54,7 +68,7 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - PPTT | properties topology table | Processor Properties Topology Table (auto)
 - IVRS | I/O Virtualization Reporting Structure (auto)
 - FACS | Firmware ACPI Control Structure (auto)
-- ECDT (auto)
+- ECDT | Embedded Controller Boot Resources Table | 5.2.15. Embedded Controller Boot Resources Table (auto)
 - NFIT | NVDIMM Firmware Interface Table (auto)
 - HEST | error source table | Hardware Error Source Table (auto)
 - GTDT | timer description table | Generic Timer Description Table (auto)
@@ -69,10 +83,20 @@ id: acpi-table · domain: hardware-security-history · status: approved
 - TPM2 | TPM 2.0 table | Trusted Platform Module 2.0 table (auto)
 - BERT | error record table (auto)
 - PMTT | memory topology table (auto)
+- WDRT (auto)
+- ETDT (auto)
+- NBFT (auto)
+- Smart Battery Table | 5.2.14. Smart Battery Table (auto)
+- Platform Memory Topology Table | 5.2.22.12. Platform Memory Topology Table (auto)
+- CC Event Log Table | 5.2.34. CC Event Log ACPI Table (auto)
+- SVKL (auto)
 
 ## Bit Flip
 - WPBT
   note: The Windows Platform Binary Table lets firmware hand Windows an executable to run at every boot; Lenovo used it in 2015 (Lenovo Service Engine) to reinstall its software even after a clean Windows install, and Eclypsium showed in 2021 that Windows would accept WPBT binaries signed with revoked or expired certificates.
 
 ## Inbox
-- WDRT (suggested: heisenbug)
+- Storage Volume Key Location Table | 5.2.35. Storage Volume Key Location Table (suggested: heisenbug)
+- SWFT (suggested: heisenbug)
+- AmHealthy (suggested: heisenbug)
+- S3PT | S3PT Pointer (suggested: leak)

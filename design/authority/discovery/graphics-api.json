@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_rendering_APIs",
+   "why": "Wikipedia list of low-level rendering APIs that sit close to the GPU (OpenGL, Vulkan, Direct3D, Metal, Glide, etc.), separated from higher-level libraries and engines"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_3D_graphics_libraries",
+   "why": "Wikipedia list of 3D graphics libraries. It includes historical and defunct APIs (Glide, LibGCM, etc.) and console-specific entries, plus higher-level libraries that the script must filter out"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Graphics_libraries",
+   "why": "Wikipedia category tree (about 95 pages and 12 subcategories) of graphics libraries and APIs. Good for harvesting page titles"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Rendering_APIs_available_on_Linux",
+   "why": "Wikipedia category of rendering APIs available on Linux. A complementary source of names"
+  },
+  {
+   "url": "https://tvtropes.org/pmwiki/pmwiki.php/MediaNotes/GraphicsAPI",
+   "why": "Overview of graphics APIs by vendor and platform, covering historical PC APIs and console APIs (GCM, GNM, GX, NVN, etc.)"
+  },
+  {
+   "url": "https://wikipedia.com/wiki/Comparison_of_OpenGL_and_Direct3D",
+   "why": "Comparison article whose tables and text name related and competing APIs. A secondary source to fill gaps"
+  }
+ ]
+}

@@ -1,0 +1,341 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## logging-library · Name a logging library
+- + C · ×1
+- + C++ · ×1
+- + Go · ×1
+- + Java · ×1
+- + JavaScript · ×1
+- + Objective-C · ×1
+- + PHP · ×1
+- + Python · ×1
+- + Ruby · ×1
+- + TypeScript · ×1
+- A note from our sponsor · ×1
+- AGPL-3 · ×1
+- API · ×1
+- API 4 · ×1
+- APM Monitoring 33 · ×1
+- AWS · ×1
+- About · ×1
+- Add a project · ×1
+- Advisories · ×1
+- All projects · ×1
+- All services · ×1
+- Archives · ×1
+- Artifactory · ×1
+- Awesome · ×1
+- Awesome Go · ×1
+- Awesome Python · ×1
+- Become a sponsor · ×1
+- Become a sponsor → · ×1
+- Blog · ×1
+- CC BY-SA 4.0 · ×1
+- CMS Platforms · ×1
+- CSS Frameworks · ×1
+- Categories · ×1
+- Certifications 4 · ×1
+- Cloud Security Standards 5 · ×1
+- CocoaLumberjack · ×1
+- Commits · ×1
+- Contact · ×1
+- Container Tools 14 · ×1
+- Contributing · ×1
+- DC Monitoring 20 · ×1
+- Dashboards · ×1
+- Databases · ×1
+- Dependabot · ×1
+- Dependency Parser · ×1
+- Dependency Resolver · ×1
+- Developer Surveys · ×1
+- Diff · ×1
+- Digest · ×1
+- Distributed Tracing 12 · ×1
+- Docker · ×1
+- Ecosyste.ms · ×1
+- Edit details · ×1
+- Errors logging 4 · ×1
+- Examples 8 · ×1
+- Featured on SaaSHub · ×1
+- Feedback · ×1
+- Find alternatives · ×1
+- Framework · ×1
+- Funds · ×1
+- GitHub · ×1
+- Home · ×1
+- Issues · ×1
+- JS Frameworks · ×1
+- JSON Representation · ×1
+- JSON in production · ×1
+- Java logging framework · ×1
+- Javolution · ×1
+- Key-value entries · ×1
+- Kubernetes Operators 8 · ×1
+- Last updated · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Learn more → · ×1
+- Learning 35 · ×1
+- License Parser · ×1
+- Loggifier · ×1
+- Logging 2 · ×1
+- Logging guide · ×1
+- Logstash · ×1
+- Metrics 10 · ×1
+- Misc 4 · ×1
+- Monitoring · ×1
+- Nagios Monitoring 153 · ×1
+- OST · ×1
+- Observability · ×1
+- One ready-made logger with little setup · ×1
+- Open Collective · ×1
+- Open Source Logging Tools in Java · ×1
+- POCO · ×1
+- Packages · ×1
+- Papers · ×1
+- Popularity Index · ×1
+- Privacy · ×1
+- Projects 51 · ×1
+- Protomatter · ×1
+- Public Cloud Governance 5 · ×1
+- Python-developer-roadmap 62 · ×1
+- RSS · ×1
+- Repositories · ×1
+- Resources 51 · ×1
+- Row number · ×1
+- Ruby · ×1
+- SBOM Parser · ×1
+- Scalatra · ×1
+- Self-hosting that platform takes an Enterprise plan · ×1
+- Shorebird · ×1
+- Site Generators · ×1
+- Sitemap · ×1
+- Skip to content · ×1
+- SonarQube · ×1
+- Spin the Wheel of Names · ×1
+- Sponsors · ×1
+- Sponsorship · ×1
+- Status · ×1
+- Summary · ×1
+- Support · ×1
+- TRIAD setup 2 projects | dev.to | 4 Dec 2026 · ×1
+- Terms · ×1
+- Timeline · ×1
+- Tracing 19 · ×1
+- What would a defender see? 2 projects | dev.to | 5 Dec 2026 · ×1
+- When to Meet · ×1
+- Wikipedia · ×1
+- adding citations to reliable sources · ×1
+- agent-observability · ×1
+- ai-observability · ×1
+- all Python modules can participate in logging · ×1
+- apm-instrumentation · ×1
+- append to a database table · ×1
+- application-logging · ×1
+- approximate-statistics · ×1
+- attach its handler to logging · ×1
+- awesome-beam-monitoring 38 · ×1
+- awesome-cloud-security 156 · ×1
+- awesome-go community · ×1
+- awesome-monitoring 237 · ×1
+- boilerplate-template · ×1
+- bug-tracking-tool · ×1
+- caarlos0/log · ×1
+- calculate-statistics · ×1
+- calls structlog.configure · ×1
+- can export to any OpenTelemetry backend · ×1
+- com.sun.some · ×1
+- com.sun.some.UsefulClass · ×1
+- command-line-tool · ×1
+- computer data logging · ×1
+- context programming · ×1
+- correlationcontext · ×1
+- crash-reporting-tool · ×1
+- data-constraints · ×1
+- dependency-injection · ×1
+- developer-experience · ×1
+- developer-productivity · ×1
+- discard to the "bit-bucket · ×1
+- display on the console · ×1
+- distribute via Java Messaging Services · ×1
+- distributed-systems · ×1
+- distributed-tracing · ×1
+- docker-container · ×1
+- ecosyste.ms All services Data Packages · ×1
+- efficient-logging · ×1
+- encryption-decryption · ×1
+- error-monitoring · ×1
+- error-stack-trace · ×1
+- exception · ×1
+- fluent-bit · ×1
+- flutter-boilerplate · ×1
+- flutter-state-management · ×1
+- forward entries to logging · ×1
+- functional-programming · ×1
+- generic-functions · ×1
+- golang-framework · ×1
+- high-performance · ×1
+- https://en.wikipedia.org/wiki/Logging_ · ×1
+- https://github.com/CocoaDebug/CocoaDebug · ×1
+- https://github.com/CocoaLumberjack/CocoaLumberjack · ×1
+- https://github.com/DataDog/datadog-agent · ×1
+- https://github.com/DaveWoodCom/XCGLogger · ×1
+- https://github.com/Delgan/loguru · ×1
+- https://github.com/Graylog2/graylog2-server · ×1
+- https://github.com/GreptimeTeam/greptimedb · ×1
+- https://github.com/MicroUtils/kotlin-logging · ×1
+- https://github.com/NLog/NLog · ×1
+- https://github.com/PlatformLab/NanoLog · ×1
+- https://github.com/Seldaek/monolog · ×1
+- https://github.com/SergiusTheBest/plog · ×1
+- https://github.com/SigmaHQ/sigma · ×1
+- https://github.com/Sirupsen/logrus · ×1
+- https://github.com/SwanHubX/SwanLab · ×1
+- https://github.com/SwiftOnSecurity/sysmon-config · ×1
+- https://github.com/SwiftyBeaver/SwiftyBeaver · ×1
+- https://github.com/abseil/abseil-py · ×1
+- https://github.com/abumq/easyloggingpp · ×1
+- https://github.com/amir20/dozzle · ×1
+- https://github.com/antonioribeiro/tracker · ×1
+- https://github.com/apache/logging-log4j2 · ×1
+- https://github.com/apache/skywalking · ×1
+- https://github.com/apple/swift-log · ×1
+- https://github.com/armink/EasyLogger · ×1
+- https://github.com/armink/easylogger · ×1
+- https://github.com/charmbracelet/log · ×1
+- https://github.com/cocoadebug/cocoadebug · ×1
+- https://github.com/cocoalumberjack/cocoalumberjack · ×1
+- https://github.com/cool-RR/PySnooper · ×1
+- https://github.com/cool-rr/pysnooper · ×1
+- https://github.com/datadog/datadog-agent · ×1
+- https://github.com/davewoodcom/xcglogger · ×1
+- https://github.com/debug-js/debug · ×1
+- https://github.com/delgan/loguru · ×1
+- https://github.com/dfeneyrou/palanteer · ×1
+- https://github.com/elastic/logstash · ×1
+- https://github.com/exceptionless/Exceptionless · ×1
+- https://github.com/exceptionless/exceptionless · ×1
+- https://github.com/fluent/fluent-bit · ×1
+- https://github.com/fluent/fluentd · ×1
+- https://github.com/gabime/spdlog · ×1
+- https://github.com/gaogaotiantian/viztracer · ×1
+- https://github.com/gofr-dev/gofr · ×1
+- https://github.com/gogf/gf · ×1
+- https://github.com/grafana/loki · ×1
+- https://github.com/graylog2/graylog2-server · ×1
+- https://github.com/grepTimeTeam/greptimedb · ×1
+- https://github.com/grpc-ecosystem/go-grpc-middleware · ×1
+- https://github.com/hynek/structlog · ×1
+- https://github.com/itsgoingd/clockwork · ×1
+- https://github.com/kean/Pulse · ×1
+- https://github.com/kean/pulse · ×1
+- https://github.com/logdyhq/logdy-core · ×1
+- https://github.com/mendhak/gpslogger · ×1
+- https://github.com/microsoft/FASTER · ×1
+- https://github.com/microsoft/faster · ×1
+- https://github.com/niieani/bash-oo-framework · ×1
+- https://github.com/nlog/NLog · ×1
+- https://github.com/nlog/nlog · ×1
+- https://github.com/odygrd/quill · ×1
+- https://github.com/oklog/oklog · ×1
+- https://github.com/opcodesio/log-viewer · ×1
+- https://github.com/open-telemetry/opentelemetry-dotnet · ×1
+- https://github.com/open-telemetry/opentelemetry-go · ×1
+- https://github.com/open-telemetry/opentelemetry-python · ×1
+- https://github.com/open-telemetry/opentelemetry-rust · ×1
+- https://github.com/oshai/kotlin-logging · ×1
+- https://github.com/owen-it/laravel-auditing · ×1
+- https://github.com/p6spy/p6spy · ×1
+- https://github.com/pamburus/hl · ×1
+- https://github.com/pimterry/loglevel · ×1
+- https://github.com/platformlab/nanolog · ×1
+- https://github.com/pmusolino/Wormholy · ×1
+- https://github.com/pmusolino/wormholy · ×1
+- https://github.com/pocoproject/poco · ×1
+- https://github.com/pydantic/logfire · ×1
+- https://github.com/rcoh/angle-grinder · ×1
+- https://github.com/riemann/riemann · ×1
+- https://github.com/rs/zerolog · ×1
+- https://github.com/rsyslog/rsyslog · ×1
+- https://github.com/rust-lang/log · ×1
+- https://github.com/seldaek/monolog · ×1
+- https://github.com/sergiusthebest/plog · ×1
+- https://github.com/sigmahq/sigma · ×1
+- https://github.com/sirupsen/logrus · ×1
+- https://github.com/stern/stern · ×1
+- https://github.com/swanhubx/swanlab · ×1
+- https://github.com/swiftonsecurity/sysmon-config · ×1
+- https://github.com/swiftybeaver/swiftybeaver · ×1
+- https://github.com/symfony/monolog-bundle · ×1
+- https://github.com/syslog-ng/syslog-ng · ×1
+- https://github.com/tokio-rs/tracing · ×1
+- https://github.com/topics/logging · ×1
+- https://github.com/tstack/lnav · ×1
+- https://github.com/uber-Go/zap · ×1
+- https://github.com/uber-go/zap · ×1
+- https://github.com/victoriametrics/victorialogs · ×1
+- https://github.com/visionmedia/debug · ×1
+- https://github.com/whylabs/whylogs · ×1
+- https://github.com/zubairehman/flutter_boilerplate_project · ×1
+- improve it · ×1
+- improve this article · ×1
+- inline citations · ×1
+- instrumentation-libraries · ×1
+- llm-observability · ×1
+- log with Logfire directly · ×1
+- log-visualization · ×1
+- logfire Logging 17,116,678 4,580 2026-12-05 Logging DevOps · ×1
+- logging Logging Stdlib 78,026 2026-12-06 Logging DevOps · ×1
+- logging-and-metrics · ×1
+- logging-framework · ×1
+- logging.getLogger · ×1
+- logrusly · ×1
+- loguru Logging 91,154,322 24,182 2026-12-06 Logging DevOps · ×1
+- machine-learning · ×1
+- microservice-framework · ×1
+- mobile-detection · ×1
+- model-performance · ×1
+- model-versioning · ×1
+- more citations · ×1
+- network-analysis · ×1
+- network-monitoring · ×1
+- never calls add · ×1
+- news.ycombinator.com · ×1
+- newspapers · ×1
+- original research · ×1
+- performance-analysis · ×1
+- phuslu/log · ×1
+- protocol-buffers · ×1
+- real-time-processing · ×1
+- send via email · ×1
+- server-side-swift · ×1
+- skywalking · ×1
+- slog-datadog · ×1
+- slog-logrus · ×1
+- slog-loki · ×1
+- slog-multi · ×1
+- slog-sentry · ×1
+- slog-slack · ×1
+- slog-zap · ×1
+- slog-zerolog · ×1
+- standard-library · ×1
+- state-management · ×1
+- statistical-properties · ×1
+- stream-processing · ×1
+- structured-logging · ×1
+- swift-package-manager · ×1
+- swiftybeaver-platform · ×1
+- talk page · ×1
+- the 5th most popular programming language · ×1
+- translates-json-logs · ×1
+- unhandled-exceptions · ×1
+- use a logger named after your package and add no handlers · ×1
+- user-notifications · ×1
+- verifying · ×1
+- write to a file or syslog · ×1
+- write to a socket · ×1
+- www.saashub.com · ×1
+- zkits-logger · ×1
+- |Java Logging Framework by the Object Guy · ×1
+- ← All categories · ×1
+

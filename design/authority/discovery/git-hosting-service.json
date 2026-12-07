@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities",
+   "why": "A Wikipedia table of hosted forges (GitHub, GitLab, Bitbucket, SourceForge, Codeberg, Launchpad, Savannah and others). It also has sections for discontinued hosts such as Google Code, CodePlex and Gna!, and for hosts that serve one narrow community."
+  },
+  {
+   "url": "https://git.wiki.kernel.org/index.php/GitHosting",
+   "why": "The official Git wiki's GitHosting page, which the Git book links to. It lists many free and paid git hosting providers, including older and niche ones like Assembla, Beanstalk and Unfuddle. It is an old snapshot, so some entries may be out of date."
+  },
+  {
+   "url": "https://github.com/00-kat/awesome-github-alternatives",
+   "why": "A curated list of GitHub alternatives, covering both hosted services and self-hosted forge software (Gitea, Forgejo, Gogs, sourcehut, Pagure and others)."
+  },
+  {
+   "url": "https://en.wikibooks.org/wiki/Git/Hosting",
+   "why": "A Wikibooks chapter listing git hosting options, grouped by whether they host any project or only free/open-source ones (NotABug, GNU Savannah, GitHub, GitLab, Bitbucket and others)."
+  },
+  {
+   "url": "https://t4d-gmbh.github.io/git-and-its-remotes/slides/content/remote_services/list.html",
+   "why": "A list of git remote hosting services from a course; its own title says it is not exhaustive."
+  },
+  {
+   "url": "https://alternativeto.net/category/developer-tools/code-hosting",
+   "why": "A user-maintained directory of code hosting services and self-hosted platforms."
+  }
+ ]
+}

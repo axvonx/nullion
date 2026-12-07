@@ -1,0 +1,1507 @@
+# Missed-guess triage: linux-kernel-config-option.md (2026-12-07)
+
+## linux-kernel-config-option · Name a Linux kernel config option
+
+- 0-9 index (×1): not an answer: Page navigation text, not a kernel config symbol.
+- A index (×1): not an answer: Page navigation text, not a kernel config symbol.
+- About (×1): not an answer: Web page navigation text, not a kernel config symbol.
+- Actions (×1): not an answer: GitHub UI text, not a kernel config symbol.
+- Actions CI/CD and automation (×1): not an answer: GitHub page text, not a kernel config symbol.
+- Activity (×1): not an answer: GitHub UI text, not a kernel config symbol.
+- All Features (×1): not an answer: Web page text, not a kernel config symbol.
+- B index (×1): not an answer: Page navigation text, not a kernel config symbol.
+- Blog (×1): not an answer: Web page text, not a kernel config symbol.
+- Branches (×1): not an answer: GitHub UI text, not a kernel config symbol.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub page text, not a kernel config symbol.
+- Build Build with Copilot (×1): not an answer: GitHub page text, not a kernel config symbol.
+- Build with Copilot (×1): not an answer: GitHub page text, not a kernel config symbol.
+- Business insights (×1): not an answer: Web page text, not a kernel config symbol.
+- Businesses By Stage Enterprises (×1): not an answer: Web page text, not a kernel config symbol.
+- By Industry Healthcare (×1): not an answer: Web page text, not a kernel config symbol.
+- C index (×1): not an answer: Page navigation text, not a kernel config symbol.
+- CONFIG_060_WRITETHROUGH (×1): **to the Inbox** as CONFIG_060_WRITETHROUGH (heisenbug): Defined in arch/m68k/Kconfig for 68060 write-through caching.
+- CONFIG_104_QUAD_8 (×1): **to the Inbox** as CONFIG_104_QUAD_8 (heisenbug): Defined in drivers/counter/Kconfig for the ACCES 104-QUAD-8 counter driver.
+- CONFIG_16KB_2LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_16KB_2LEVEL (heisenbug): Unfamiliar name; I cannot confirm it appears in a Kconfig file.
+- CONFIG_16KB_3LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_16KB_3LEVEL (heisenbug): Unfamiliar name; I cannot confirm it appears in a Kconfig file.
+- CONFIG_16KSTACKS (×1): **to the Inbox** (judge unsure) as CONFIG_16KSTACKS (heisenbug): Plausibly a sibling of CONFIG_4KSTACKS, but I cannot confirm its Kconfig location.
+- CONFIG_21285_WATCHDOG (×1): **to the Inbox** as CONFIG_21285_WATCHDOG (heisenbug): Defined in drivers/watchdog/Kconfig for the 21285 (footbridge) watchdog.
+- CONFIG_29BIT (×1): **to the Inbox** as CONFIG_29BIT (heisenbug): Defined in arch/sh/Kconfig for 29-bit physical address support on SuperH.
+- CONFIG_2BUFF_MODE (×1): **to the Inbox** (judge unsure) as CONFIG_2BUFF_MODE (heisenbug): Unfamiliar name; I cannot confirm it appears in a Kconfig file.
+- CONFIG_32BIT (×1): **to the Inbox** as CONFIG_32BIT (npe): Defined in arch/riscv/Kconfig for RV32 builds.
+- CONFIG_32BIT_REDUCED (×1): **to the Inbox** (judge unsure) as CONFIG_32BIT_REDUCED (leak): I don't recognise this symbol in any Kconfig file.
+- CONFIG_32BIT_STANDARD (×1): **to the Inbox** (judge unsure) as CONFIG_32BIT_STANDARD (leak): I don't recognise this symbol in any Kconfig file.
+- CONFIG_3C359 (×1): **to the Inbox** as CONFIG_3C359 (heisenbug): Token Ring driver for the 3Com/IBM Olympic chipset in drivers/net/tokenring/Kconfig.
+- CONFIG_3C515 (×1): **to the Inbox** as CONFIG_3C515 (heisenbug): ISA Fast EtherLink driver in drivers/net/ethernet/3com/Kconfig.
+- CONFIG_3_LEVEL_PGTABLES (×1): **to the Inbox** (judge unsure) as CONFIG_3_LEVEL_PGTABLES (race): I believe a 3-level page-table option existed in some arch Kconfig, but I can't confirm it.
+- CONFIG_403GCX (×1): **to the Inbox** as CONFIG_403GCX (heisenbug): AMCC 403GCX CPU option in arch/powerpc/platforms/40x/Kconfig.
+- CONFIG_405EP (×1): **to the Inbox** as CONFIG_405EP (heisenbug): AMCC 405EP CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405EX (×1): **to the Inbox** as CONFIG_405EX (heisenbug): AMCC 405EX CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405EZ (×1): **to the Inbox** as CONFIG_405EZ (heisenbug): AMCC 405EZ CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405GP (×1): **to the Inbox** as CONFIG_405GP (heisenbug): AMCC 405GP CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405GPR (×1): **to the Inbox** as CONFIG_405GPR (heisenbug): AMCC 405GPr CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405LP (×1): **to the Inbox** as CONFIG_405LP (heisenbug): AMCC 405LP CPU option in the PowerPC 40x Kconfig.
+- CONFIG_405_DMA (×1): **to the Inbox** (judge unsure) as CONFIG_405_DMA (heisenbug): I'm not sure a 405 DMA symbol exists in the PowerPC Kconfig files.
+- CONFIG_40x (×1): **to the Inbox** as CONFIG_40x (leak): PowerPC 40x CPU family option in the powerpc Kconfig.
+- CONFIG_440 (×1): **to the Inbox** (judge unsure) as CONFIG_440 (leak): I can't confirm a bare 440 symbol; the 44x family option is named differently.
+- CONFIG_440A (×1): **to the Inbox** as CONFIG_440A (heisenbug): PowerPC 440A core option in the powerpc cputype Kconfig.
+- CONFIG_440EP (×1): **to the Inbox** as CONFIG_440EP (heisenbug): AMCC 440EP option in the PowerPC 44x Kconfig.
+- CONFIG_440EPX (×1): **to the Inbox** as CONFIG_440EPX (heisenbug): AMCC 440EPx option in the PowerPC 44x Kconfig.
+- CONFIG_440GP (×1): **to the Inbox** as CONFIG_440GP (heisenbug): AMCC 440GP option in the PowerPC 44x Kconfig.
+- CONFIG_440GRX (×1): **to the Inbox** as CONFIG_440GRX (heisenbug): AMCC 440GRx option in the PowerPC 44x Kconfig.
+- CONFIG_440GX (×1): **to the Inbox** as CONFIG_440GX (heisenbug): AMCC 440GX option in the PowerPC 44x Kconfig.
+- CONFIG_440SP (×1): **to the Inbox** as CONFIG_440SP (heisenbug): AMCC 440SP option in the PowerPC 44x Kconfig.
+- CONFIG_440SPE (×1): **to the Inbox** as CONFIG_440SPE (heisenbug): AMCC 440SPE option in the PowerPC 44x Kconfig.
+- CONFIG_440SPe (×1): not an answer: Only the all-caps CONFIG_440SPE symbol is defined; this spelling is a case variant.
+- CONFIG_440_CPU (×1): **to the Inbox** (judge unsure) as CONFIG_440_CPU (heisenbug): I can't confirm a Kconfig symbol by this name in the PowerPC 44x option sets.
+- CONFIG_44x (×1): **to the Inbox** as CONFIG_44x (race): PowerPC processor-family selector for the AMCC 44x cores in arch/powerpc Kconfig.
+- CONFIG_460EX (×1): **to the Inbox** (judge unsure) as CONFIG_460EX (heisenbug): I can't confirm a Kconfig symbol by this name; the 460EX chip is real but its option name is uncertain.
+- CONFIG_460SX (×1): **to the Inbox** (judge unsure) as CONFIG_460SX (heisenbug): I can't confirm a Kconfig symbol by this name; the 460SX chip is real but its option name is uncertain.
+- CONFIG_464_CPU (×1): **to the Inbox** (judge unsure) as CONFIG_464_CPU (heisenbug): I can't confirm a Kconfig symbol by this name in the PowerPC option sets.
+- CONFIG_476FPE (×1): **to the Inbox** (judge unsure) as CONFIG_476FPE (heisenbug): The 476FPE core is real, but I can't confirm this exact Kconfig symbol.
+- CONFIG_476FPE_ERR46 (×1): **to the Inbox** (judge unsure) as CONFIG_476FPE_ERR46 (heisenbug): Plausibly an erratum workaround option for the 476FPE, but I can't confirm it exists in Kconfig.
+- CONFIG_476_CPU (×1): **to the Inbox** (judge unsure) as CONFIG_476_CPU (heisenbug): I can't confirm a Kconfig symbol by this name in the PowerPC option sets.
+- CONFIG_4KB_2LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_4KB_2LEVEL (heisenbug): Page-table-level style name, but I can't confirm it is a Kconfig symbol.
+- CONFIG_4KB_3LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_4KB_3LEVEL (heisenbug): Page-table-level style name, but I can't confirm it is a Kconfig symbol.
+- CONFIG_4KB_4LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_4KB_4LEVEL (heisenbug): Page-table-level style name, but I can't confirm it is a Kconfig symbol.
+- CONFIG_4KSTACKS (×1): **to the Inbox** as CONFIG_4KSTACKS (race): Historical x86 Kconfig option for 4 KB kernel stacks instead of 8 KB.
+- CONFIG_4xx (×1): **to the Inbox** (judge unsure) as CONFIG_4xx (heisenbug): The 4xx family is real, but I can't confirm this exact Kconfig symbol.
+- CONFIG_4xx_SOC (×1): **to the Inbox** (judge unsure) as CONFIG_4xx_SOC (heisenbug): I can't confirm a Kconfig symbol by this name.
+- CONFIG_53C700_BE_BUS (×1): **to the Inbox** as CONFIG_53C700_BE_BUS (heisenbug): Option of the 53c700 SCSI driver in drivers/scsi Kconfig for big-endian bus support.
+- CONFIG_53C700_IO_MAPPED (×1): **to the Inbox** as CONFIG_53C700_IO_MAPPED (heisenbug): Option of the 53c700 SCSI driver in drivers/scsi Kconfig selecting I/O-mapped access.
+- CONFIG_53C700_LE_ON_BE (×1): **to the Inbox** as CONFIG_53C700_LE_ON_BE (heisenbug): Option of the 53c700 SCSI driver in drivers/scsi Kconfig for little-endian chip on big-endian host.
+- CONFIG_53C700_MEM_MAPPED (×1): **to the Inbox** as CONFIG_53C700_MEM_MAPPED (heisenbug): Option of the 53c700 SCSI driver in drivers/scsi Kconfig selecting memory-mapped access.
+- CONFIG_53C700_USE_CONSISTENT (×1): **to the Inbox** as CONFIG_53C700_USE_CONSISTENT (heisenbug): Option of the 53c700 SCSI driver in drivers/scsi Kconfig for consistent DMA memory.
+- CONFIG_60XX_WDT (×1): **to the Inbox** as CONFIG_60XX_WDT (heisenbug): SBC-60XX single-board-computer watchdog driver option in drivers/watchdog Kconfig.
+- CONFIG_64BIT (×1): **to the Inbox** as CONFIG_64BIT (npe): Long-standing Kconfig symbol selecting a 64-bit kernel on architectures such as x86 and arm64.
+- CONFIG_64BIT_CONTEXT (×1): **to the Inbox** (judge unsure) as CONFIG_64BIT_CONTEXT (heisenbug): I can't confirm a Kconfig symbol by this name.
+- CONFIG_64BIT_PHYS_ADDR (×1): **to the Inbox** (judge unsure) as CONFIG_64BIT_PHYS_ADDR (heisenbug): A 64-bit physical address option may exist in some architecture Kconfig, but I can't confirm this name.
+- CONFIG_64BIT_TIME (×1): **to the Inbox** (judge unsure) as CONFIG_64BIT_TIME (heisenbug): I can't confirm a Kconfig symbol by this name; related time options use different names.
+- CONFIG_64KB_2LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_64KB_2LEVEL (heisenbug): Page-table-level style name, but I can't confirm it is a Kconfig symbol.
+- CONFIG_64KB_3LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_64KB_3LEVEL (heisenbug): I can't place this symbol in any Kconfig file, so it goes to review.
+- CONFIG_64_BIT (×1): not an answer: The kernel symbol is CONFIG_64BIT, with no underscore, and this spelling is not defined.
+- CONFIG_68360_ENET (×1): **to the Inbox** as CONFIG_68360_ENET (heisenbug): Defined in the Freescale fs_enet Kconfig for the 68360 Ethernet controller.
+- CONFIG_68360_SERIAL (×1): **to the Inbox** as CONFIG_68360_SERIAL (heisenbug): Defined in the serial driver Kconfig for the 68360 QUICC serial port.
+- CONFIG_6LOWPAN (×1): **to the Inbox** as CONFIG_6LOWPAN (race): Defined in net/6lowpan/Kconfig as the main 6LoWPAN support option.
+- CONFIG_6LOWPAN_DEBUGFS (×1): **to the Inbox** as CONFIG_6LOWPAN_DEBUGFS (heisenbug): Defined in net/6lowpan/Kconfig for 6LoWPAN debugfs support.
+- CONFIG_6LOWPAN_GHC_EXT_HDR_DEST (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_EXT_HDR_DEST (heisenbug): A Generic Header Compression destination-options symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_GHC_EXT_HDR_FRAG (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_EXT_HDR_FRAG (heisenbug): A Generic Header Compression fragment-header symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_GHC_EXT_HDR_HOP (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_EXT_HDR_HOP (heisenbug): A Generic Header Compression hop-by-hop symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_GHC_EXT_HDR_ROUTE (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_EXT_HDR_ROUTE (heisenbug): A Generic Header Compression routing-header symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_GHC_ICMPV6 (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_ICMPV6 (heisenbug): A Generic Header Compression ICMPv6 symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_GHC_UDP (×1): **to the Inbox** as CONFIG_6LOWPAN_GHC_UDP (heisenbug): A Generic Header Compression UDP symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_IPHC (×1): **to the Inbox** as CONFIG_6LOWPAN_IPHC (race): Defined in net/6lowpan/Kconfig for IPv6 header compression.
+- CONFIG_6LOWPAN_NHC (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC (race): Defined in net/6lowpan/Kconfig for next-header compression.
+- CONFIG_6LOWPAN_NHC_DEST (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_DEST (heisenbug): A next-header compression destination-options symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_FRAGMENT (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_FRAGMENT (heisenbug): A next-header compression fragment symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_HOP (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_HOP (heisenbug): A next-header compression hop-by-hop symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_IPV6 (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_IPV6 (heisenbug): A next-header compression IPv6 symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_MOBILITY (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_MOBILITY (heisenbug): A next-header compression mobility-header symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_ROUTING (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_ROUTING (heisenbug): A next-header compression routing-header symbol in net/6lowpan/Kconfig.
+- CONFIG_6LOWPAN_NHC_UDP (×1): **to the Inbox** as CONFIG_6LOWPAN_NHC_UDP (heisenbug): A next-header compression UDP symbol in net/6lowpan/Kconfig.
+- CONFIG_6PACK (×1): **to the Inbox** as CONFIG_6PACK (heisenbug): Defined in drivers/net/hamradio/Kconfig for the 6pack AX.25 serial driver.
+- CONFIG_6xx (×1): not an answer: 6xx is a PowerPC CPU family name, not a defined CONFIG symbol.
+- CONFIG_8139CP (×1): **to the Inbox** as CONFIG_8139CP (race): Defined in drivers/net/ethernet/realtek/Kconfig for the RealTek 8139C+ driver.
+- CONFIG_8139TOO (×1): **to the Inbox** as CONFIG_8139TOO (race): Defined in drivers/net/ethernet/realtek/Kconfig for the 8139too RealTek driver.
+- CONFIG_8139TOO_8129 (×1): **to the Inbox** as CONFIG_8139TOO_8129 (race): Real option in drivers/net/ethernet/realtek/Kconfig for older RTL-8129/8130 boards.
+- CONFIG_8139TOO_PIO (×1): **to the Inbox** as CONFIG_8139TOO_PIO (race): Real option in drivers/net/ethernet/realtek/Kconfig that selects port I/O instead of MMIO for the 8139too driver.
+- CONFIG_8139TOO_TUNE_TWISTER (×1): **to the Inbox** as CONFIG_8139TOO_TUNE_TWISTER (heisenbug): Real option in drivers/net/ethernet/realtek/Kconfig enabling the twister-tuning code in the 8139too driver.
+- CONFIG_8139_OLD_RX_RESET (×1): **to the Inbox** as CONFIG_8139_OLD_RX_RESET (heisenbug): Real option in drivers/net/ethernet/realtek/Kconfig restoring the old RX reset behaviour in the 8139 driver.
+- CONFIG_8139_RXBUF_IDX (×1): **to the Inbox** (judge unsure) as CONFIG_8139_RXBUF_IDX (heisenbug): I do not recognise this symbol in the 8139 Kconfig, so it goes to review.
+- CONFIG_8260 (×1): **to the Inbox** as CONFIG_8260 (race): Real powerpc CPU-family option for the Freescale MPC8260 in arch/powerpc Kconfig.
+- CONFIG_8260_PCI9 (×1): **to the Inbox** as CONFIG_8260_PCI9 (heisenbug): Real powerpc option for the MPC8260 PCI9 erratum workaround.
+- CONFIG_8260_PCI9_IDMA1 (×1): **to the Inbox** (judge unsure) as CONFIG_8260_PCI9_IDMA1 (heisenbug): Plausibly part of the MPC8260 PCI9 IDMA options, but not certain, so it goes to review.
+- CONFIG_8260_PCI9_IDMA2 (×1): **to the Inbox** (judge unsure) as CONFIG_8260_PCI9_IDMA2 (heisenbug): Plausibly part of the MPC8260 PCI9 IDMA options, but not certain, so it goes to review.
+- CONFIG_8260_PCI9_IDMA3 (×1): **to the Inbox** (judge unsure) as CONFIG_8260_PCI9_IDMA3 (heisenbug): Plausibly part of the MPC8260 PCI9 IDMA options, but not certain, so it goes to review.
+- CONFIG_8260_PCI9_IDMA4 (×1): **to the Inbox** (judge unsure) as CONFIG_8260_PCI9_IDMA4 (heisenbug): Plausibly part of the MPC8260 PCI9 IDMA options, but not certain, so it goes to review.
+- CONFIG_8272 (×1): **to the Inbox** (judge unsure) as CONFIG_8272 (heisenbug): I cannot confirm this symbol, so it goes to review.
+- CONFIG_83xx (×1): **to the Inbox** as CONFIG_83xx (race): Real powerpc platform option for Freescale 83xx parts in arch/powerpc Kconfig.
+- CONFIG_83xx_WDT (×1): **to the Inbox** (judge unsure) as CONFIG_83xx_WDT (heisenbug): I cannot confirm this watchdog symbol, so it goes to review.
+- CONFIG_842_COMPRESS (×1): **to the Inbox** as CONFIG_842_COMPRESS (race): Real option in the 842 compression library Kconfig (lib/842).
+- CONFIG_842_DECOMPRESS (×1): **to the Inbox** as CONFIG_842_DECOMPRESS (race): Real option in the 842 compression library Kconfig (lib/842).
+- CONFIG_842_DECOMPRESS_KUNIT_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_842_DECOMPRESS_KUNIT_TEST (heisenbug): I cannot confirm a KUnit test symbol with this name, so it goes to review.
+- CONFIG_85xx (×1): **to the Inbox** as CONFIG_85xx (race): Real powerpc platform option for Freescale 85xx parts in arch/powerpc Kconfig.
+- CONFIG_85xx_PCI2 (×1): **to the Inbox** (judge unsure) as CONFIG_85xx_PCI2 (heisenbug): I cannot confirm this symbol, so it goes to review.
+- CONFIG_860_CPU (×1): **to the Inbox** (judge unsure) as CONFIG_860_CPU (heisenbug): I cannot confirm this symbol, so it goes to review.
+- CONFIG_8723AU_AP_MODE (×1): **to the Inbox** as CONFIG_8723AU_AP_MODE (heisenbug): Real option in drivers/staging/rtl8723au/Kconfig for access point mode.
+- CONFIG_8723AU_BT_COEXIST (×1): **to the Inbox** as CONFIG_8723AU_BT_COEXIST (heisenbug): Real option in drivers/staging/rtl8723au/Kconfig for Bluetooth coexistence.
+- CONFIG_8723AU_P2P (×1): **to the Inbox** as CONFIG_8723AU_P2P (heisenbug): Real option in drivers/staging/rtl8723au/Kconfig for Wi-Fi Direct support.
+- CONFIG_88EU_AP_MODE (×1): **to the Inbox** as CONFIG_88EU_AP_MODE (heisenbug): Real option in drivers/staging/r8188eu/Kconfig for access point mode.
+- CONFIG_88EU_P2P (×1): **to the Inbox** as CONFIG_88EU_P2P (heisenbug): Real option in drivers/staging/r8188eu/Kconfig for Wi-Fi Direct support.
+- CONFIG_88PM886_GPADC (×1): **to the Inbox** (judge unsure) as CONFIG_88PM886_GPADC (heisenbug): Possibly a Marvell 88PM886 PMIC GPADC option added recently, but I cannot confirm it in the Kconfig tree.
+- CONFIG_8XX_MINIMAL_FPEMU (×1): **to the Inbox** as CONFIG_8XX_MINIMAL_FPEMU (heisenbug): A PowerPC 8xx Kconfig option for minimal floating-point emulation.
+- CONFIG_8xx (×1): not an answer: The PowerPC 8xx symbol is PPC_8xx, and no bare 8xx config symbol is defined.
+- CONFIG_8xx_COPYBACK (×1): **to the Inbox** as CONFIG_8xx_COPYBACK (heisenbug): A PowerPC 8xx option selecting copy-back data cache mode.
+- CONFIG_8xx_CPU15 (×1): **to the Inbox** as CONFIG_8xx_CPU15 (heisenbug): A PowerPC 8xx option for the CPU15 erratum workaround.
+- CONFIG_8xx_CPU6 (×1): **to the Inbox** as CONFIG_8xx_CPU6 (heisenbug): A PowerPC 8xx option for the CPU6 erratum workaround.
+- CONFIG_8xx_GPIO (×1): **to the Inbox** as CONFIG_8xx_GPIO (heisenbug): A PowerPC 8xx option for GPIO support on the MPC8xx.
+- CONFIG_8xx_WDT (×1): **to the Inbox** as CONFIG_8xx_WDT (heisenbug): A PowerPC 8xx watchdog timer option.
+- CONFIG_8xxx_WDT (×1): not an answer: A misspelling of CONFIG_8xx_WDT with an extra x.
+- CONFIG_977_WATCHDOG (×1): **to the Inbox** as CONFIG_977_WATCHDOG (heisenbug): A watchdog driver option for the National Semiconductor/Winbond 977 Super I/O chips.
+- CONFIG_9P_FS (×1): **to the Inbox** as CONFIG_9P_FS (race): The option enabling the 9P (Plan 9 Filesystem Protocol) client filesystem.
+- CONFIG_9P_FSCACHE (×1): **to the Inbox** as CONFIG_9P_FSCACHE (race): The option enabling FS-Cache support for the 9P filesystem.
+- CONFIG_9P_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_9P_FS_POSIX_ACL (race): The option enabling POSIX access control lists on 9P.
+- CONFIG_9P_FS_SECURITY (×1): **to the Inbox** as CONFIG_9P_FS_SECURITY (race): The option enabling security labels on the 9P filesystem.
+- CONFIG_E (×1): not an answer: A single-letter fragment that is not a defined kernel config symbol.
+- CONFIG_E1 (×1): not an answer: A truncated fragment that is not a defined kernel config symbol.
+- CONFIG_E100 (×1): **to the Inbox** as CONFIG_E100 (leak): The Intel PRO/100 Ethernet driver option in drivers/net/ethernet/intel.
+- CONFIG_E1000 (×1): **to the Inbox** as CONFIG_E1000 (leak): The Intel PRO/1000 Gigabit Ethernet driver option.
+- CONFIG_E1000E (×1): **to the Inbox** as CONFIG_E1000E (leak): The Intel PRO/1000 PCIe Ethernet driver option.
+- CONFIG_E1000E_ENABLED (×1): not an answer: I know of no such symbol; the e1000e option is CONFIG_E1000E.
+- CONFIG_E1000E_HWTS (×1): **to the Inbox** (judge unsure) as CONFIG_E1000E_HWTS (heisenbug): It may be an e1000e hardware timestamping option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_E1000_DISABLE_PACKET_SPLIT (×1): **to the Inbox** (judge unsure) as CONFIG_E1000_DISABLE_PACKET_SPLIT (heisenbug): It may be a legacy e1000 option, but I cannot confirm it in the current Kconfig tree.
+- CONFIG_E1000_NAPI (×1): **to the Inbox** (judge unsure) as CONFIG_E1000_NAPI (heisenbug): It was a legacy e1000 NAPI option, but I cannot confirm it still exists in the current tree.
+- CONFIG_E100_NAPI (×1): **to the Inbox** (judge unsure) as CONFIG_E100_NAPI (heisenbug): It was a legacy e100 NAPI option, but I cannot confirm it still exists in the current tree.
+- CONFIG_E1355_FB_BASE (×1): **to the Inbox** (judge unsure) as CONFIG_E1355_FB_BASE (heisenbug): I do not recognise this framebuffer symbol and cannot confirm it in the Kconfig tree.
+- CONFIG_E1355_REG_BASE (×1): **to the Inbox** (judge unsure) as CONFIG_E1355_REG_BASE (heisenbug): I can't confirm this symbol exists in any Kconfig file.
+- CONFIG_E2 (×1): **to the Inbox** (judge unsure) as CONFIG_E2 (heisenbug): I can't confirm this symbol exists in any Kconfig file.
+- CONFIG_E200 (×1): **to the Inbox** (judge unsure) as CONFIG_E200 (heisenbug): I can't confirm this symbol exists in any Kconfig file.
+- CONFIG_E2100 (×1): **to the Inbox** as CONFIG_E2100 (heisenbug): Defined in drivers/net/ethernet/8390/Kconfig for the Cabletron E21xx Ethernet driver.
+- CONFIG_E300C2_CPU (×1): **to the Inbox** as CONFIG_E300C2_CPU (heisenbug): PowerPC CPU-type option in arch/powerpc/platforms/Kconfig.cputype.
+- CONFIG_E300C3_CPU (×1): **to the Inbox** as CONFIG_E300C3_CPU (heisenbug): PowerPC CPU-type option in arch/powerpc/platforms/Kconfig.cputype.
+- CONFIG_E500 (×1): **to the Inbox** as CONFIG_E500 (race): PowerPC e500 core option in the powerpc Kconfig files.
+- CONFIG_E500MC_CPU (×1): **to the Inbox** as CONFIG_E500MC_CPU (heisenbug): PowerPC e500mc CPU-type option in arch/powerpc/platforms/Kconfig.cputype.
+- CONFIG_E500_CPU (×1): **to the Inbox** (judge unsure) as CONFIG_E500_CPU (heisenbug): I'm not certain this exact symbol exists, as opposed to the similar CONFIG_E500 or CONFIG_E500MC_CPU.
+- CONFIG_E5500_CPU (×1): **to the Inbox** as CONFIG_E5500_CPU (heisenbug): PowerPC e5500 CPU-type option in arch/powerpc/platforms/Kconfig.cputype.
+- CONFIG_E6500_CPU (×1): **to the Inbox** as CONFIG_E6500_CPU (heisenbug): PowerPC e6500 CPU-type option in arch/powerpc/platforms/Kconfig.cputype.
+- CONFIG_EADM_SCH (×1): **to the Inbox** (judge unsure) as CONFIG_EADM_SCH (heisenbug): I believe it is an Intel platform option but can't confirm it in a Kconfig file.
+- CONFIG_EARLYFB (×1): **to the Inbox** (judge unsure) as CONFIG_EARLYFB (heisenbug): I can't confirm the exact symbol or which Kconfig file defines it.
+- CONFIG_EARLY_PRINTK (×1): **to the Inbox** as CONFIG_EARLY_PRINTK (leak): x86 early console option in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_8250 (×1): **to the Inbox** (judge unsure) as CONFIG_EARLY_PRINTK_8250 (heisenbug): I can't confirm this symbol; the x86 early-printk options I recall don't include it.
+- CONFIG_EARLY_PRINTK_DBGP (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_DBGP (heisenbug): x86 early console option for USB debug port in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_EFI (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_EFI (heisenbug): x86 early console option using EFI output in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_INTEL_MID (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_INTEL_MID (heisenbug): x86 early console option for Intel MID platforms in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_MRST (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_MRST (heisenbug): x86 early console option for Moorestown, in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_USB (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_USB (heisenbug): x86 early console option over USB in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_PRINTK_USB_XDBC (×1): **to the Inbox** as CONFIG_EARLY_PRINTK_USB_XDBC (heisenbug): x86 early console option over xHCI debug capability in arch/x86/Kconfig.debug.
+- CONFIG_EARLY_SCIF_CONSOLE (×1): **to the Inbox** as CONFIG_EARLY_SCIF_CONSOLE (heisenbug): SuperH early serial console option in arch/sh/Kconfig.debug.
+- CONFIG_EARLY_SCIF_CONSOLE_PORT (×1): **to the Inbox** as CONFIG_EARLY_SCIF_CONSOLE_PORT (heisenbug): Companion port-selection symbol for the SuperH early SCIF console.
+- CONFIG_EASYCAP (×1): **to the Inbox** as CONFIG_EASYCAP (heisenbug): Video-capture driver in drivers/staging/easycap.
+- CONFIG_EASYCAP_DEBUG (×1): **to the Inbox** as CONFIG_EASYCAP_DEBUG (heisenbug): Debug option for the easycap staging driver.
+- CONFIG_EASYCAP_OSS (×1): **to the Inbox** (judge unsure) as CONFIG_EASYCAP_OSS (heisenbug): Obscure staging EasyCAP driver option; I can't confirm it is defined in a Kconfig file.
+- CONFIG_EASYCAP_SND (×1): **to the Inbox** (judge unsure) as CONFIG_EASYCAP_SND (heisenbug): Obscure staging EasyCAP driver option; I can't confirm it is defined in a Kconfig file.
+- CONFIG_EBC_C384_WDT (×1): **to the Inbox** as CONFIG_EBC_C384_WDT (heisenbug): Watchdog driver option for the EBC-C384 board, defined in drivers/watchdog/Kconfig.
+- CONFIG_EBIU_FCTLVAL (×1): **to the Inbox** as CONFIG_EBIU_FCTLVAL (heisenbug): Blackfin EBIU register-value option defined in the arch/blackfin Kconfig files.
+- CONFIG_EBIU_MBSCTLVAL (×1): **to the Inbox** as CONFIG_EBIU_MBSCTLVAL (heisenbug): Blackfin EBIU register-value option defined in the arch/blackfin Kconfig files.
+- CONFIG_EBIU_MODEVAL (×1): **to the Inbox** as CONFIG_EBIU_MODEVAL (heisenbug): Blackfin EBIU register-value option defined in the arch/blackfin Kconfig files.
+- CONFIG_EBONY (×1): **to the Inbox** as CONFIG_EBONY (heisenbug): Board option for the IBM/AMCC Ebony 440GP platform in arch/powerpc/platforms/44x/Kconfig.
+- CONFIG_ECHO (×1): not an answer: No such Kconfig symbol; the Echo audio option is named with an SND_ECHO prefix instead.
+- CONFIG_ECONET (×1): **to the Inbox** as CONFIG_ECONET (heisenbug): Econet protocol family option defined in net/econet/Kconfig.
+- CONFIG_ECONET_AUNUDP (×1): **to the Inbox** as CONFIG_ECONET_AUNUDP (heisenbug): Option for Econet AUN-over-UDP support defined in net/econet/Kconfig.
+- CONFIG_ECONET_EN751221_INTC (×1): **to the Inbox** as CONFIG_ECONET_EN751221_INTC (heisenbug): Interrupt controller option for the EcoNet EN751221 MIPS SoC, in the irqchip Kconfig.
+- CONFIG_ECONET_EN751221_TIMER (×1): **to the Inbox** as CONFIG_ECONET_EN751221_TIMER (heisenbug): Timer option for the EcoNet EN751221 MIPS SoC, in the clocksource Kconfig.
+- CONFIG_ECONET_NATIVE (×1): **to the Inbox** (judge unsure) as CONFIG_ECONET_NATIVE (heisenbug): I don't recognise this EcoNet option and cannot confirm it exists in a Kconfig file.
+- CONFIG_ECRYPT_FS (×1): **to the Inbox** as CONFIG_ECRYPT_FS (leak): Enables the eCryptfs stacked encrypted filesystem, defined in fs/ecryptfs/Kconfig.
+- CONFIG_ECRYPT_FS_MESSAGING (×1): **to the Inbox** as CONFIG_ECRYPT_FS_MESSAGING (heisenbug): Userspace messaging option for eCryptfs, defined in fs/ecryptfs/Kconfig.
+- CONFIG_EC_ACER_ASPIRE1 (×1): **to the Inbox** (judge unsure) as CONFIG_EC_ACER_ASPIRE1 (heisenbug): Recent embedded-controller platform driver option I cannot confirm from memory.
+- CONFIG_EC_ASUS_GLYMUR (×1): **to the Inbox** (judge unsure) as CONFIG_EC_ASUS_GLYMUR (heisenbug): Recent embedded-controller platform driver option I cannot confirm from memory.
+- CONFIG_EC_HUAWEI_GAOKUN (×1): **to the Inbox** as CONFIG_EC_HUAWEI_GAOKUN (heisenbug): Embedded-controller driver option for the Huawei Gaokun laptop platform in drivers/platform/arm64.
+- CONFIG_EC_LENOVO_THINKPAD_T14S (×1): **to the Inbox** (judge unsure) as CONFIG_EC_LENOVO_THINKPAD_T14S (heisenbug): Recent Lenovo embedded-controller driver option I cannot confirm from memory.
+- CONFIG_EC_LENOVO_YOGA_C630 (×1): **to the Inbox** as CONFIG_EC_LENOVO_YOGA_C630 (heisenbug): Embedded-controller driver option for the Lenovo Yoga C630 in drivers/platform/arm64.
+- CONFIG_EC_LENOVO_YOGA_SLIM7X_GEN11 (×1): **to the Inbox** (judge unsure) as CONFIG_EC_LENOVO_YOGA_SLIM7X_GEN11 (heisenbug): Recent Lenovo embedded-controller driver option I cannot confirm from memory.
+- CONFIG_EC_QCOM_HAMOA (×1): **to the Inbox** (judge unsure) as CONFIG_EC_QCOM_HAMOA (heisenbug): Qualcomm Hamoa embedded-controller option I cannot confirm from memory.
+- CONFIG_EDAC (×1): **to the Inbox** as CONFIG_EDAC (race): Error Detection and Correction framework option defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA (×1): **to the Inbox** as CONFIG_EDAC_ALTERA (heisenbug): Altera SoC EDAC option defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_DMA (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_DMA (heisenbug): Altera EDAC DMA sub-option defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_ETHERNET (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_ETHERNET (heisenbug): Altera EDAC Ethernet ECC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_L2C (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_L2C (heisenbug): Altera L2 cache EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_MC (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_MC (race): Altera memory controller EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_NAND (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_NAND (heisenbug): Altera NAND ECC EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_OCRAM (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_OCRAM (heisenbug): Altera on-chip RAM EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_QSPI (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_ALTERA_QSPI (heisenbug): Unable to confirm a QSPI EDAC option in the Altera Kconfig entries.
+- CONFIG_EDAC_ALTERA_SDMMC (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_SDMMC (heisenbug): Altera SD/MMC ECC EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_SDRAM (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_SDRAM (race): Altera SDRAM controller EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_ALTERA_USB (×1): **to the Inbox** as CONFIG_EDAC_ALTERA_USB (heisenbug): Altera USB ECC EDAC option in drivers/edac/Kconfig.
+- CONFIG_EDAC_AL_MC (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_AL_MC (heisenbug): Not recognised as a named EDAC Kconfig symbol; needs reviewer check.
+- CONFIG_EDAC_AMD64 (×1): **to the Inbox** as CONFIG_EDAC_AMD64 (leak): AMD64 memory controller EDAC driver option in drivers/edac/Kconfig.
+- CONFIG_EDAC_AMD64_ERROR_INJECTION (×1): **to the Inbox** as CONFIG_EDAC_AMD64_ERROR_INJECTION (heisenbug): Error-injection debug option of the AMD64 EDAC driver.
+- CONFIG_EDAC_AMD76X (×1): **to the Inbox** as CONFIG_EDAC_AMD76X (heisenbug): AMD 762 chipset EDAC driver option (amd76x.c).
+- CONFIG_EDAC_AMD8111 (×1): **to the Inbox** as CONFIG_EDAC_AMD8111 (heisenbug): AMD 8111 chipset EDAC driver option (amd8111_edac.c).
+- CONFIG_EDAC_AMD8131 (×1): **to the Inbox** as CONFIG_EDAC_AMD8131 (heisenbug): AMD 8131 PCI-X bridge EDAC driver option.
+- CONFIG_EDAC_ARMADA_XP (×1): **to the Inbox** as CONFIG_EDAC_ARMADA_XP (heisenbug): Marvell Armada XP EDAC driver option.
+- CONFIG_EDAC_ASPEED (×1): **to the Inbox** as CONFIG_EDAC_ASPEED (heisenbug): ASPEED SoC memory controller EDAC driver option.
+- CONFIG_EDAC_ATOMIC_SCRUB (×1): **to the Inbox** as CONFIG_EDAC_ATOMIC_SCRUB (race): Internal EDAC option enabling atomic scrub support, selected by drivers.
+- CONFIG_EDAC_BLUEFIELD (×1): **to the Inbox** as CONFIG_EDAC_BLUEFIELD (heisenbug): NVIDIA/Mellanox BlueField EDAC driver option.
+- CONFIG_EDAC_CELL (×1): **to the Inbox** as CONFIG_EDAC_CELL (heisenbug): Cell Broadband Engine EDAC driver option (cell_edac).
+- CONFIG_EDAC_CORTEX_A72 (×1): **to the Inbox** as CONFIG_EDAC_CORTEX_A72 (heisenbug): ARM Cortex-A72 L1/L2 cache EDAC driver option.
+- CONFIG_EDAC_CPC925 (×1): **to the Inbox** as CONFIG_EDAC_CPC925 (heisenbug): IBM CPC925 memory controller EDAC driver option.
+- CONFIG_EDAC_DEBUG (×1): **to the Inbox** as CONFIG_EDAC_DEBUG (leak): Generic EDAC debug option in drivers/edac/Kconfig.
+- CONFIG_EDAC_DEBUG_VERBOSE (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_DEBUG_VERBOSE (heisenbug): Unable to confirm this symbol exists in the EDAC Kconfig.
+- CONFIG_EDAC_DECODE_MCE (×1): **to the Inbox** as CONFIG_EDAC_DECODE_MCE (heisenbug): Option to decode machine check errors via EDAC in drivers/edac/Kconfig.
+- CONFIG_EDAC_DMC520 (×1): **to the Inbox** as CONFIG_EDAC_DMC520 (heisenbug): Arm DMC-520 memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_DUMMY (×1): **to the Inbox** as CONFIG_EDAC_DUMMY (race): Dummy EDAC driver for testing, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_E752X (×1): **to the Inbox** as CONFIG_EDAC_E752X (heisenbug): Intel E752x chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_E7XXX (×1): **to the Inbox** as CONFIG_EDAC_E7XXX (heisenbug): Intel E7xxx chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_ECS (×1): **to the Inbox** as CONFIG_EDAC_ECS (heisenbug): Error Check Scrub EDAC support, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_GHES (×1): **to the Inbox** as CONFIG_EDAC_GHES (leak): EDAC reporting via firmware GHES error sources, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_HIGHBANK_L2 (×1): **to the Inbox** as CONFIG_EDAC_HIGHBANK_L2 (heisenbug): Calxeda Highbank L2 cache EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_HIGHBANK_MC (×1): **to the Inbox** as CONFIG_EDAC_HIGHBANK_MC (heisenbug): Calxeda Highbank memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I10NM (×1): **to the Inbox** as CONFIG_EDAC_I10NM (heisenbug): Intel 10nm server memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I3000 (×1): **to the Inbox** as CONFIG_EDAC_I3000 (race): Intel 3000 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I3200 (×1): **to the Inbox** as CONFIG_EDAC_I3200 (heisenbug): Intel 3200 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I5000 (×1): **to the Inbox** as CONFIG_EDAC_I5000 (race): Intel 5000 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I5100 (×1): **to the Inbox** as CONFIG_EDAC_I5100 (heisenbug): Intel 5100 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I5400 (×1): **to the Inbox** as CONFIG_EDAC_I5400 (heisenbug): Intel 5400 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I7300 (×1): **to the Inbox** as CONFIG_EDAC_I7300 (heisenbug): Intel 7300 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I7CORE (×1): **to the Inbox** as CONFIG_EDAC_I7CORE (race): Intel Core i7 integrated memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I82443BXGX (×1): **to the Inbox** as CONFIG_EDAC_I82443BXGX (heisenbug): Intel 82443BX/GX chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I82860 (×1): **to the Inbox** as CONFIG_EDAC_I82860 (heisenbug): Intel 82860 chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I82875P (×1): **to the Inbox** as CONFIG_EDAC_I82875P (heisenbug): Intel 82875P chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_I82975X (×1): **to the Inbox** as CONFIG_EDAC_I82975X (heisenbug): Intel 82975X chipset EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_IE31200 (×1): **to the Inbox** as CONFIG_EDAC_IE31200 (heisenbug): Intel E3-1200 series memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_IGEN6 (×1): **to the Inbox** as CONFIG_EDAC_IGEN6 (heisenbug): Intel Gen6 integrated memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_IMH (×1): **to the Inbox** as CONFIG_EDAC_IMH (heisenbug): Intel IMH memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_INTEL_BFF_RESET (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_INTEL_BFF_RESET (heisenbug): Not recognised as a named EDAC Kconfig symbol; needs reviewer check against drivers/edac/Kconfig.
+- CONFIG_EDAC_LAYERSCAPE (×1): **to the Inbox** as CONFIG_EDAC_LAYERSCAPE (race): Freescale/NXP Layerscape memory controller EDAC driver, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_LEGACY_SYSFS (×1): **to the Inbox** as CONFIG_EDAC_LEGACY_SYSFS (leak): Defined in drivers/edac/Kconfig for the legacy EDAC sysfs layout.
+- CONFIG_EDAC_LOONGSON (×1): **to the Inbox** as CONFIG_EDAC_LOONGSON (heisenbug): Defined in drivers/edac/Kconfig for the Loongson memory controller driver.
+- CONFIG_EDAC_MCE (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_MCE (race): Unsure whether this symbol exists in drivers/edac/Kconfig; the MCE-related names I recall are EDAC_DECODE_MCE and EDAC_MCE_INJ.
+- CONFIG_EDAC_MCE_INJ (×1): **to the Inbox** as CONFIG_EDAC_MCE_INJ (heisenbug): Defined in drivers/edac/Kconfig for MCE error injection via debugfs.
+- CONFIG_EDAC_MEM_REPAIR (×1): **to the Inbox** as CONFIG_EDAC_MEM_REPAIR (heisenbug): Defined in drivers/edac/Kconfig for memory repair support added to EDAC.
+- CONFIG_EDAC_MM_EDAC (×1): **to the Inbox** as CONFIG_EDAC_MM_EDAC (leak): Defined in drivers/edac/Kconfig as the top-level main memory EDAC option.
+- CONFIG_EDAC_MPC85XX (×1): **to the Inbox** as CONFIG_EDAC_MPC85XX (heisenbug): Defined in drivers/edac/Kconfig for Freescale MPC85xx memory controllers.
+- CONFIG_EDAC_MV64X60 (×1): **to the Inbox** as CONFIG_EDAC_MV64X60 (heisenbug): Defined in drivers/edac/Kconfig for the Marvell MV64x60 driver.
+- CONFIG_EDAC_NPCM (×1): **to the Inbox** as CONFIG_EDAC_NPCM (heisenbug): Defined in drivers/edac/Kconfig for the Nuvoton NPCM memory controller.
+- CONFIG_EDAC_OCTEON_L2C (×1): **to the Inbox** as CONFIG_EDAC_OCTEON_L2C (heisenbug): Defined in drivers/edac/Kconfig for Cavium Octeon L2 cache EDAC.
+- CONFIG_EDAC_OCTEON_LMC (×1): **to the Inbox** as CONFIG_EDAC_OCTEON_LMC (heisenbug): Defined in drivers/edac/Kconfig for Cavium Octeon LMC memory EDAC.
+- CONFIG_EDAC_OCTEON_PC (×1): **to the Inbox** as CONFIG_EDAC_OCTEON_PC (heisenbug): Defined in drivers/edac/Kconfig for Cavium Octeon core EDAC.
+- CONFIG_EDAC_OCTEON_PCI (×1): **to the Inbox** as CONFIG_EDAC_OCTEON_PCI (heisenbug): Defined in drivers/edac/Kconfig for Cavium Octeon PCI EDAC.
+- CONFIG_EDAC_PASEMI (×1): **to the Inbox** as CONFIG_EDAC_PASEMI (heisenbug): Defined in drivers/edac/Kconfig for PA Semi PWRficient memory EDAC.
+- CONFIG_EDAC_PND2 (×1): **to the Inbox** as CONFIG_EDAC_PND2 (heisenbug): Defined in drivers/edac/Kconfig for Intel Pondicherry2 memory controllers.
+- CONFIG_EDAC_POLL (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_POLL (race): Unsure whether this symbol is defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_PPC4XX (×1): **to the Inbox** as CONFIG_EDAC_PPC4XX (heisenbug): Defined in drivers/edac/Kconfig for PowerPC 4xx memory controllers.
+- CONFIG_EDAC_QCOM (×1): **to the Inbox** as CONFIG_EDAC_QCOM (race): Defined in drivers/edac/Kconfig for Qualcomm memory controllers.
+- CONFIG_EDAC_R82600 (×1): **to the Inbox** as CONFIG_EDAC_R82600 (heisenbug): Defined in drivers/edac/Kconfig for the Radisys 82600 chipset.
+- CONFIG_EDAC_SBRIDGE (×1): **to the Inbox** as CONFIG_EDAC_SBRIDGE (heisenbug): Defined in drivers/edac/Kconfig for Intel Sandy Bridge memory controllers.
+- CONFIG_EDAC_SCRUB (×1): **to the Inbox** as CONFIG_EDAC_SCRUB (heisenbug): Defined in drivers/edac/Kconfig for generic memory scrub control.
+- CONFIG_EDAC_SIFIVE (×1): **to the Inbox** as CONFIG_EDAC_SIFIVE (heisenbug): Defined in drivers/edac/Kconfig for the SiFive memory controller.
+- CONFIG_EDAC_SKX (×1): **to the Inbox** as CONFIG_EDAC_SKX (heisenbug): Defined in drivers/edac/Kconfig for Intel Skylake-X memory controllers.
+- CONFIG_EDAC_SUPPORT (×1): **to the Inbox** as CONFIG_EDAC_SUPPORT (leak): Defined in drivers/edac/Kconfig as the bool that drivers select to enable EDAC support.
+- CONFIG_EDAC_SYNOPSYS (×1): **to the Inbox** as CONFIG_EDAC_SYNOPSYS (heisenbug): Defined in drivers/edac/Kconfig for the Synopsys DDR memory controller.
+- CONFIG_EDAC_THUNDERX (×1): **to the Inbox** as CONFIG_EDAC_THUNDERX (race): EDAC driver option for Cavium ThunderX memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_TI (×1): **to the Inbox** as CONFIG_EDAC_TI (heisenbug): EDAC option for Texas Instruments DDR controllers (ti_edac), defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_TILE (×1): **to the Inbox** (judge unsure) as CONFIG_EDAC_TILE (heisenbug): EDAC option for Tilera Tile architecture, but the arch was removed and I cannot confirm the symbol survives in the current tree.
+- CONFIG_EDAC_VERSAL (×1): **to the Inbox** as CONFIG_EDAC_VERSAL (heisenbug): EDAC option for AMD/Xilinx Versal memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_VERSALNET (×1): **to the Inbox** as CONFIG_EDAC_VERSALNET (heisenbug): EDAC option for AMD/Xilinx Versal NET memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_X38 (×1): **to the Inbox** as CONFIG_EDAC_X38 (heisenbug): EDAC option for Intel X38 chipset memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_XGENE (×1): **to the Inbox** as CONFIG_EDAC_XGENE (heisenbug): EDAC option for APM X-Gene memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDAC_ZYNQMP (×1): **to the Inbox** as CONFIG_EDAC_ZYNQMP (race): EDAC option for Xilinx ZynqMP memory controllers, defined in drivers/edac/Kconfig.
+- CONFIG_EDD (×1): **to the Inbox** as CONFIG_EDD (leak): BIOS Enhanced Disk Drive support option, defined in drivers/firmware/Kconfig.
+- CONFIG_EDD_OFF (×1): **to the Inbox** as CONFIG_EDD_OFF (heisenbug): Option to disable EDD by default at boot, defined in drivers/firmware/Kconfig.
+- CONFIG_EEEPC_LAPTOP (×1): **to the Inbox** as CONFIG_EEEPC_LAPTOP (leak): ASUS Eee PC laptop extras driver option, defined in drivers/platform/x86/Kconfig.
+- CONFIG_EEEPC_WMI (×1): **to the Inbox** as CONFIG_EEEPC_WMI (heisenbug): ASUS Eee PC WMI driver option, defined in drivers/platform/x86/Kconfig.
+- CONFIG_EEH (×1): **to the Inbox** as CONFIG_EEH (heisenbug): PowerPC Enhanced Error Handling option, defined in arch/powerpc/platforms/Kconfig.
+- CONFIG_EEPRO100 (×1): **to the Inbox** (judge unsure) as CONFIG_EEPRO100 (leak): Old Intel EtherExpress Pro/100 driver option, but I cannot confirm it still exists in the current tree.
+- CONFIG_EEPRO100_PIO (×1): **to the Inbox** (judge unsure) as CONFIG_EEPRO100_PIO (heisenbug): Sub-option of the old EEPRO100 driver, but I cannot confirm it still exists in the current tree.
+- CONFIG_EEPROM_93CX6 (×1): **to the Inbox** as CONFIG_EEPROM_93CX6 (heisenbug): Driver option for 93CX6 serial EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_93XX46 (×1): **to the Inbox** as CONFIG_EEPROM_93XX46 (heisenbug): Driver option for 93XX46 serial EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_AT24 (×1): **to the Inbox** as CONFIG_EEPROM_AT24 (race): Driver option for Atmel AT24 I2C EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_AT25 (×1): **to the Inbox** as CONFIG_EEPROM_AT25 (heisenbug): Driver option for Atmel AT25 SPI EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_DIGSY_MTC_CFG (×1): **to the Inbox** as CONFIG_EEPROM_DIGSY_MTC_CFG (heisenbug): Driver option for the DigsyMTC board EEPROM config, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_EE1004 (×1): **to the Inbox** as CONFIG_EEPROM_EE1004 (heisenbug): Driver option for DDR4 SPD EEPROMs (EE1004), defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_IDT_89HPESX (×1): **to the Inbox** as CONFIG_EEPROM_IDT_89HPESX (heisenbug): Driver option for IDT 89HPESx PCIe switch EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_LEGACY (×1): **to the Inbox** (judge unsure) as CONFIG_EEPROM_LEGACY (heisenbug): Legacy EEPROM driver option, but I cannot confirm its location or that it is still in the tree.
+- CONFIG_EEPROM_M24LR (×1): **to the Inbox** as CONFIG_EEPROM_M24LR (heisenbug): Driver option for M24LR NFC/I2C EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_MAX6875 (×1): **to the Inbox** as CONFIG_EEPROM_MAX6875 (heisenbug): Driver option for Maxim MAX6875 EEPROMs, defined in drivers/misc/eeprom/Kconfig.
+- CONFIG_EEPROM_SUNXI_SID (×1): **to the Inbox** as CONFIG_EEPROM_SUNXI_SID (heisenbug): Real Kconfig symbol for the Allwinner SUNXI SID EEPROM driver in drivers/misc/eeprom.
+- CONFIG_EEXPRESS (×1): **to the Inbox** (judge unsure) as CONFIG_EEXPRESS (heisenbug): Possibly an old Intel EtherExpress Kconfig symbol, but I cannot confirm it exists in current trees.
+- CONFIG_EEXPRESS_PRO (×1): **to the Inbox** (judge unsure) as CONFIG_EEXPRESS_PRO (heisenbug): Possibly an old Intel EtherExpressPro Kconfig symbol, but I cannot confirm it exists in current trees.
+- CONFIG_EFI (×1): **to the Inbox** as CONFIG_EFI (npe): Core Kconfig symbol enabling EFI runtime support, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFIVAR_FS (×1): **to the Inbox** as CONFIG_EFIVAR_FS (leak): Real symbol for the efivarfs filesystem, defined in fs/efivarfs/Kconfig.
+- CONFIG_EFI_ARMSTUB (×1): **to the Inbox** as CONFIG_EFI_ARMSTUB (heisenbug): Real symbol for the ARM EFI stub, defined in drivers/firmware/efi/libstub/Kconfig.
+- CONFIG_EFI_ARMSTUB_DTB_LOADER (×1): **to the Inbox** as CONFIG_EFI_ARMSTUB_DTB_LOADER (heisenbug): Real EFI stub option for loading a DTB, defined in the EFI libstub Kconfig.
+- CONFIG_EFI_BOOTLOADER_CONTROL (×1): **to the Inbox** as CONFIG_EFI_BOOTLOADER_CONTROL (heisenbug): Real symbol for the EFI bootloader control driver, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFI_CAPSULE_LOADER (×1): **to the Inbox** as CONFIG_EFI_CAPSULE_LOADER (race): Real symbol for the EFI capsule update loader, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFI_CAPSULE_QUIRK_QUARK_CSH (×1): **to the Inbox** as CONFIG_EFI_CAPSULE_QUIRK_QUARK_CSH (heisenbug): Real capsule quirk option for Intel Quark CSH, defined in the EFI Kconfig.
+- CONFIG_EFI_COCO_SECRET (×1): **to the Inbox** as CONFIG_EFI_COCO_SECRET (heisenbug): Real EFI confidential-computing secret option, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFI_CUSTOM_SSDT_OVERLAYS (×1): **to the Inbox** as CONFIG_EFI_CUSTOM_SSDT_OVERLAYS (heisenbug): Real EFI option for custom ACPI SSDT overlays, defined in the EFI Kconfig.
+- CONFIG_EFI_DEV_PATH_PARSER (×1): **to the Inbox** as CONFIG_EFI_DEV_PATH_PARSER (heisenbug): Real EFI device path parser option, defined in the kernel's EFI Kconfig.
+- CONFIG_EFI_DISABLE_PCI_DMA (×1): **to the Inbox** as CONFIG_EFI_DISABLE_PCI_DMA (heisenbug): Real EFI option to disable PCI DMA during boot services, defined in the EFI Kconfig.
+- CONFIG_EFI_DISABLE_RUNTIME (×1): **to the Inbox** (judge unsure) as CONFIG_EFI_DISABLE_RUNTIME (heisenbug): Plausibly an EFI runtime-disable option, but I cannot confirm the exact symbol exists.
+- CONFIG_EFI_DXE_MEM_ATTRIBUTES (×1): **to the Inbox** as CONFIG_EFI_DXE_MEM_ATTRIBUTES (heisenbug): Real x86 EFI option for DXE memory attributes, defined in the EFI Kconfig.
+- CONFIG_EFI_EARLYCON (×1): **to the Inbox** as CONFIG_EFI_EARLYCON (heisenbug): Real EFI earlycon option for early console output, defined in the kernel's Kconfig.
+- CONFIG_EFI_EMBEDDED_FIRMWARE (×1): **to the Inbox** as CONFIG_EFI_EMBEDDED_FIRMWARE (heisenbug): Real symbol for embedded firmware support, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFI_ESRT (×1): **to the Inbox** as CONFIG_EFI_ESRT (heisenbug): Real symbol for EFI System Resource Table support, defined in drivers/firmware/efi/Kconfig.
+- CONFIG_EFI_FAKE_MEMMAP (×1): **to the Inbox** as CONFIG_EFI_FAKE_MEMMAP (heisenbug): Real EFI fake memory map option, defined in the kernel's EFI Kconfig.
+- CONFIG_EFI_GENERIC_STUB (×1): **to the Inbox** as CONFIG_EFI_GENERIC_STUB (heisenbug): Real generic EFI stub symbol, defined in drivers/firmware/efi/libstub/Kconfig.
+- CONFIG_EFI_GENERIC_STUB_INITRD_CMDLINE_LOADER (×1): **to the Inbox** as CONFIG_EFI_GENERIC_STUB_INITRD_CMDLINE_LOADER (heisenbug): Real EFI stub option for initrd and command-line loading, defined in the libstub Kconfig.
+- CONFIG_EFI_HANDOVER_PROTOCOL (×1): **to the Inbox** as CONFIG_EFI_HANDOVER_PROTOCOL (heisenbug): Real x86 EFI handover protocol option, defined in the kernel's Kconfig.
+- CONFIG_EFI_MAX_FAKE_MEM (×1): **to the Inbox** as CONFIG_EFI_MAX_FAKE_MEM (heisenbug): Real EFI fake-memory limit option, defined alongside EFI_FAKE_MEMMAP.
+- CONFIG_EFI_MIXED (×1): **to the Inbox** as CONFIG_EFI_MIXED (heisenbug): Real x86 option for mixed-mode EFI (32-bit firmware on 64-bit kernel), defined in arch/x86/Kconfig.
+- CONFIG_EFI_PARAMS_FROM_FDT (×1): **to the Inbox** as CONFIG_EFI_PARAMS_FROM_FDT (heisenbug): Defined in the kernel's EFI Kconfig for taking boot parameters from the device tree.
+- CONFIG_EFI_PARTITION (×1): **to the Inbox** as CONFIG_EFI_PARTITION (leak): Defined in fs/partitions/Kconfig for GUID Partition Table support.
+- CONFIG_EFI_PCDP (×1): **to the Inbox** (judge unsure) as CONFIG_EFI_PCDP (heisenbug): I recall an EFI PCDP option, but I cannot confirm it exists in current Kconfig files.
+- CONFIG_EFI_PGT_DUMP (×1): **to the Inbox** as CONFIG_EFI_PGT_DUMP (heisenbug): Defined in arch/x86/Kconfig to dump the EFI page tables.
+- CONFIG_EFI_RCI2_TABLE (×1): **to the Inbox** (judge unsure) as CONFIG_EFI_RCI2_TABLE (heisenbug): I believe an RCI2 table option existed for Dell EFI, but I cannot confirm it in current Kconfig.
+- CONFIG_EFI_RTC (×1): **to the Inbox** (judge unsure) as CONFIG_EFI_RTC (heisenbug): I do not recognise an EFI_RTC Kconfig symbol and cannot confirm it.
+- CONFIG_EFI_RUNTIME_MAP (×1): **to the Inbox** as CONFIG_EFI_RUNTIME_MAP (heisenbug): Defined in drivers/firmware/efi/Kconfig to export EFI runtime memory maps to sysfs.
+- CONFIG_EFI_RUNTIME_WRAPPERS (×1): **to the Inbox** (judge unsure) as CONFIG_EFI_RUNTIME_WRAPPERS (heisenbug): I recall runtime wrapper code for EFI but cannot confirm a Kconfig symbol with this name.
+- CONFIG_EFI_SBAT (×1): **to the Inbox** as CONFIG_EFI_SBAT (heisenbug): Defined in the EFI Kconfig for SBAT (Secure Boot Advanced Targeting) support.
+- CONFIG_EFI_SBAT_FILE (×1): **to the Inbox** as CONFIG_EFI_SBAT_FILE (heisenbug): Defined in the EFI stub Kconfig to set the path of the SBAT data file.
+- CONFIG_EFI_SECRET (×1): **to the Inbox** as CONFIG_EFI_SECRET (heisenbug): Defined in drivers/firmware/efi/Kconfig for the EFI secret area module.
+- CONFIG_EFI_SOFT_RESERVE (×1): **to the Inbox** as CONFIG_EFI_SOFT_RESERVE (race): Defined in drivers/firmware/efi/Kconfig for soft-reserved memory support.
+- CONFIG_EFI_STUB (×1): **to the Inbox** as CONFIG_EFI_STUB (leak): Defined in the EFI Kconfig to let the kernel boot as an EFI application.
+- CONFIG_EFI_TEST (×1): **to the Inbox** as CONFIG_EFI_TEST (race): Defined in drivers/firmware/efi/test/Kconfig as the EFI runtime services test module.
+- CONFIG_EFI_VARS (×1): **to the Inbox** as CONFIG_EFI_VARS (leak): Defined in drivers/firmware/Kconfig for the legacy efivars sysfs interface.
+- CONFIG_EFI_VARS_PSTORE (×1): **to the Inbox** as CONFIG_EFI_VARS_PSTORE (race): Defined in the EFI Kconfig to store kernel crash logs in EFI variables via pstore.
+- CONFIG_EFI_VARS_PSTORE_DEFAULT_DISABLE (×1): **to the Inbox** as CONFIG_EFI_VARS_PSTORE_DEFAULT_DISABLE (heisenbug): Defined alongside EFI_VARS_PSTORE to set its default to disabled.
+- CONFIG_EFI_ZBOOT (×1): **to the Inbox** as CONFIG_EFI_ZBOOT (heisenbug): Defined in the EFI stub Kconfig to build a compressed EFI boot image (zboot).
+- CONFIG_EFS_FS (×1): **to the Inbox** as CONFIG_EFS_FS (race): Defined in fs/efs/Kconfig for SGI EFS filesystem support.
+- CONFIG_EHEA (×1): **to the Inbox** as CONFIG_EHEA (heisenbug): Defined in drivers/net/ethernet/ibm/ehea/Kconfig for IBM eHEA Ethernet support.
+- CONFIG_EIGER (×1): **to the Inbox** (judge unsure) as CONFIG_EIGER (heisenbug): I do not recognise this symbol and cannot confirm it exists in any Kconfig.
+- CONFIG_EINT_MTK (×1): **to the Inbox** (judge unsure) as CONFIG_EINT_MTK (heisenbug): I vaguely associate it with MediaTek external interrupts but cannot confirm a Kconfig definition.
+- CONFIG_EISA (×1): **to the Inbox** as CONFIG_EISA (race): Defined in drivers/eisa/Kconfig for EISA bus support.
+- CONFIG_EISA_NAMES (×1): **to the Inbox** as CONFIG_EISA_NAMES (heisenbug): Defined in drivers/eisa/Kconfig to include EISA device name tables.
+- CONFIG_EISA_PCI_EISA (×1): **to the Inbox** as CONFIG_EISA_PCI_EISA (heisenbug): Defined in drivers/eisa/Kconfig for the PCI-to-EISA bridge driver.
+- CONFIG_EISA_VIRTUAL_ROOT (×1): **to the Inbox** as CONFIG_EISA_VIRTUAL_ROOT (leak): Defined in drivers/eisa/Kconfig for EISA virtual root support.
+- CONFIG_EISA_VLB_PRIMING (×1): **to the Inbox** as CONFIG_EISA_VLB_PRIMING (race): Defined in drivers/eisa/Kconfig for VLB bus priming on EISA systems.
+- CONFIG_EL1 (×1): not an answer: EL1 is an ARM exception level name, not a kernel Kconfig symbol.
+- CONFIG_EL16 (×1): not an answer: No such kernel Kconfig symbol; it appears to be a misspelling or invention.
+- CONFIG_EL2 (×1): not an answer: EL2 is an ARM exception level name, not a kernel Kconfig symbol.
+- CONFIG_EL3 (×1): not an answer: EL3 is an ARM exception level name, not a kernel Kconfig symbol.
+- CONFIG_ELAN_CPUFREQ (×1): **to the Inbox** as CONFIG_ELAN_CPUFREQ (race): Defined in drivers/cpufreq/Kconfig.x86 for AMD Elan SC400 frequency scaling.
+- CONFIG_ELECTRA_CF (×1): **to the Inbox** as CONFIG_ELECTRA_CF (heisenbug): Historically defined for the PowerPC Electra CompactFlash interface in the kernel tree.
+- CONFIG_ELECTRA_IDE (×1): **to the Inbox** as CONFIG_ELECTRA_IDE (heisenbug): Historically defined for the PowerPC Electra IDE interface in the kernel tree.
+- CONFIG_ELFCORE (×1): **to the Inbox** (judge unsure) as CONFIG_ELFCORE (leak): Near-miss of CONFIG_ELF_CORE; I cannot confirm a separate symbol with this spelling.
+- CONFIG_ELF_CORE (×1): already added to the Inbox earlier in this run: Defined in fs/Kconfig.binfmt to enable ELF core dump support.
+- CONFIG_ELF_KERNEL (×1): **to the Inbox** (judge unsure) as CONFIG_ELF_KERNEL (leak): I do not recognise this symbol in any Kconfig file.
+- CONFIG_ELITE (×1): **to the Inbox** (judge unsure) as CONFIG_ELITE (heisenbug): I do not recognise this symbol in any Kconfig file.
+- CONFIG_ELMC (×1): **to the Inbox** as CONFIG_ELMC (heisenbug): Defined for the 3Com EtherLink/MC (MCA) Ethernet driver in the Ethernet Kconfig files.
+- CONFIG_ELMC_II (×1): **to the Inbox** as CONFIG_ELMC_II (heisenbug): Defined for the MCA Intel 82586/82596 EtherLink/MC II driver in the Ethernet Kconfig files.
+- CONFIG_ELPLUS (×1): **to the Inbox** as CONFIG_ELPLUS (heisenbug): Defined for the 3Com 3c505 EtherLink Plus driver in the Ethernet Kconfig files.
+- CONFIG_EMAC_INC (×1): not an answer: No such kernel Kconfig symbol; it appears to be invented.
+- CONFIG_EMAC_ROCKCHIP (×1): **to the Inbox** as CONFIG_EMAC_ROCKCHIP (race): Defined for the Rockchip EMAC Ethernet driver in drivers/net/ethernet/rockchip.
+- CONFIG_EMBEDDED (×1): **to the Inbox** as CONFIG_EMBEDDED (leak): Defined in init/Kconfig as the embedded-systems option that enables expert configuration.
+- CONFIG_EMBEDDED6xx (×1): **to the Inbox** as CONFIG_EMBEDDED6xx (heisenbug): Defined in arch/powerpc/platforms/embedded6xx/Kconfig for embedded 6xx PowerPC boards.
+- CONFIG_EMBEDDEDBOOT (×1): **to the Inbox** (judge unsure) as CONFIG_EMBEDDEDBOOT (heisenbug): I cannot confirm this symbol in any Kconfig file.
+- CONFIG_EMBEDDED_RAMDISK (×1): **to the Inbox** (judge unsure) as CONFIG_EMBEDDED_RAMDISK (race): I cannot confirm this symbol in any Kconfig file.
+- CONFIG_EMBEDDED_RAMDISK_IMAGE (×1): **to the Inbox** (judge unsure) as CONFIG_EMBEDDED_RAMDISK_IMAGE (heisenbug): I cannot confirm this symbol in any Kconfig file.
+- CONFIG_EMMA2RH (×1): **to the Inbox** as CONFIG_EMMA2RH (heisenbug): Defined in arch/mips/Kconfig for the NEC EMMA2RH MIPS platform.
+- CONFIG_EMULATED_CMPXCHG (×1): **to the Inbox** (judge unsure) as CONFIG_EMULATED_CMPXCHG (heisenbug): I cannot confirm this symbol in any Kconfig file.
+- CONFIG_EMU_SIZE (×1): **to the Inbox** (judge unsure) as CONFIG_EMU_SIZE (heisenbug): I don't recognise this symbol in any Kconfig file, so it needs review.
+- CONFIG_EM_TIMER_STI (×1): **to the Inbox** as CONFIG_EM_TIMER_STI (heisenbug): Option for the Emma Mobile STI clocksource driver (drivers/clocksource/em_sti.c).
+- CONFIG_ENABLE_DEFAULT_TRACERS (×1): **to the Inbox** as CONFIG_ENABLE_DEFAULT_TRACERS (leak): Defined in kernel/trace/Kconfig for enabling the default tracers.
+- CONFIG_ENABLE_MUST_CHECK (×1): **to the Inbox** as CONFIG_ENABLE_MUST_CHECK (leak): Debug option in lib/Kconfig.debug that enables __must_check warnings.
+- CONFIG_ENABLE_WARN_DEPRECATED (×1): **to the Inbox** as CONFIG_ENABLE_WARN_DEPRECATED (leak): Debug option in lib/Kconfig.debug that enables warnings for deprecated interfaces.
+- CONFIG_ENA_ETHERNET (×1): **to the Inbox** as CONFIG_ENA_ETHERNET (race): Option for the Amazon Elastic Network Adapter driver family under drivers/net/ethernet/amazon.
+- CONFIG_ENC28J60 (×1): **to the Inbox** as CONFIG_ENC28J60 (race): Option for the Microchip ENC28J60 SPI Ethernet driver.
+- CONFIG_ENC28J60_WRITEVERIFY (×1): **to the Inbox** as CONFIG_ENC28J60_WRITEVERIFY (heisenbug): Sub-option of the ENC28J60 driver that verifies register writes.
+- CONFIG_ENCLOSURE_SERVICES (×1): **to the Inbox** as CONFIG_ENCLOSURE_SERVICES (race): Option for the SCSI enclosure services driver.
+- CONFIG_ENCRYPTED_KEYS (×1): **to the Inbox** as CONFIG_ENCRYPTED_KEYS (leak): Option for the encrypted key type in security/keys/encrypted-keys.
+- CONFIG_ENCX24J600 (×1): **to the Inbox** as CONFIG_ENCX24J600 (heisenbug): Option for the Microchip ENCX24J600 Ethernet driver.
+- CONFIG_ENERGY_MODEL (×1): **to the Inbox** as CONFIG_ENERGY_MODEL (race): Option for the energy model framework in kernel/power/energy_model.c.
+- CONFIG_ENET_BIG_BUFFERS (×1): **to the Inbox** (judge unsure) as CONFIG_ENET_BIG_BUFFERS (heisenbug): I can't place this symbol in a Kconfig file, so it needs review.
+- CONFIG_ENET_FLASH_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ENET_FLASH_PIN (heisenbug): I can't place this symbol in a Kconfig file, so it needs review.
+- CONFIG_ENIC (×1): **to the Inbox** as CONFIG_ENIC (heisenbug): Option for the Cisco enic Ethernet driver.
+- CONFIG_ENP2611_MSF_NET (×1): **to the Inbox** (judge unsure) as CONFIG_ENP2611_MSF_NET (heisenbug): I recall an IXP2000-era driver with this name, but I'm unsure it is still in the current tree.
+- CONFIG_ENS160 (×1): **to the Inbox** as CONFIG_ENS160 (heisenbug): Option for the ScioSense ENS160 air-quality sensor IIO driver.
+- CONFIG_ENS160_I2C (×1): **to the Inbox** as CONFIG_ENS160_I2C (heisenbug): I2C bus sub-option of the ENS160 IIO driver.
+- CONFIG_ENS160_SPI (×1): **to the Inbox** as CONFIG_ENS160_SPI (heisenbug): SPI bus sub-option of the ENS160 IIO driver.
+- CONFIG_ENS210 (×1): **to the Inbox** as CONFIG_ENS210 (heisenbug): Option for the ENS210 humidity and temperature sensor IIO driver.
+- CONFIG_ENTRY_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_ENTRY_ADDRESS (heisenbug): I can't place this symbol in a Kconfig file, so it needs review.
+- CONFIG_ENTRY_OFFSET (×1): **to the Inbox** (judge unsure) as CONFIG_ENTRY_OFFSET (heisenbug): I can't place this symbol in a Kconfig file, so it needs review.
+- CONFIG_ENVCTRL (×1): **to the Inbox** as CONFIG_ENVCTRL (heisenbug): Option for the Sun/SPARC environmental control driver (envctrl).
+- CONFIG_ENVELOPE_DETECTOR (×1): **to the Inbox** as CONFIG_ENVELOPE_DETECTOR (heisenbug): Option for the IIO envelope detector ADC driver.
+- CONFIG_EP405 (×1): **to the Inbox** as CONFIG_EP405 (heisenbug): Board option for the PowerPC 40x EP405 platform.
+- CONFIG_EP405PC (×1): **to the Inbox** as CONFIG_EP405PC (heisenbug): Embedded Planet EP405PC board option in the PowerPC 40x Kconfig.
+- CONFIG_EP7211_DONGLE (×1): **to the Inbox** (judge unsure) as CONFIG_EP7211_DONGLE (heisenbug): I cannot confirm this symbol exists in any Kconfig file.
+- CONFIG_EP7211_IR (×1): **to the Inbox** (judge unsure) as CONFIG_EP7211_IR (heisenbug): I cannot confirm this symbol exists in any Kconfig file.
+- CONFIG_EP72XX_ROM_BOOT (×1): **to the Inbox** as CONFIG_EP72XX_ROM_BOOT (heisenbug): Boot-from-ROM option for the Cirrus EP72XX platform in the clps711x Kconfig.
+- CONFIG_EP8248E (×1): **to the Inbox** as CONFIG_EP8248E (heisenbug): Embedded Planet EP8248E board option in the PowerPC 82xx Kconfig.
+- CONFIG_EP93XX_ADC (×1): **to the Inbox** as CONFIG_EP93XX_ADC (heisenbug): Cirrus EP93xx ADC driver option in the IIO ADC Kconfig.
+- CONFIG_EP93XX_DMA (×1): **to the Inbox** as CONFIG_EP93XX_DMA (heisenbug): EP93xx DMA support option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_EARLY_UART1 (×1): **to the Inbox** as CONFIG_EP93XX_EARLY_UART1 (heisenbug): EP93xx early debug UART1 option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_EARLY_UART2 (×1): **to the Inbox** as CONFIG_EP93XX_EARLY_UART2 (heisenbug): EP93xx early debug UART2 option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_EARLY_UART3 (×1): **to the Inbox** as CONFIG_EP93XX_EARLY_UART3 (heisenbug): EP93xx early debug UART3 option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_ETH (×1): **to the Inbox** as CONFIG_EP93XX_ETH (race): Ethernet driver option for the EP93xx MAC in the Cirrus net Kconfig.
+- CONFIG_EP93XX_PWM (×1): **to the Inbox** as CONFIG_EP93XX_PWM (heisenbug): EP93xx PWM driver option in the pwm Kconfig.
+- CONFIG_EP93XX_SDCE0_PHYS_OFFSET (×1): **to the Inbox** as CONFIG_EP93XX_SDCE0_PHYS_OFFSET (heisenbug): EP93xx SDRAM bank 0 physical offset option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SDCE1_PHYS_OFFSET (×1): **to the Inbox** as CONFIG_EP93XX_SDCE1_PHYS_OFFSET (heisenbug): EP93xx SDRAM bank 1 physical offset option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SDCE2_PHYS_OFFSET (×1): **to the Inbox** as CONFIG_EP93XX_SDCE2_PHYS_OFFSET (heisenbug): EP93xx SDRAM bank 2 physical offset option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SDCE3_ASYNC_PHYS_OFFSET (×1): **to the Inbox** as CONFIG_EP93XX_SDCE3_ASYNC_PHYS_OFFSET (heisenbug): EP93xx SDCE3 async physical offset option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SDCE3_SYNC_PHYS_OFFSET (×1): **to the Inbox** as CONFIG_EP93XX_SDCE3_SYNC_PHYS_OFFSET (heisenbug): EP93xx SDCE3 sync physical offset option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SOC (×1): **to the Inbox** as CONFIG_EP93XX_SOC (race): EP93xx SoC platform option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_SOC_COMMON (×1): **to the Inbox** as CONFIG_EP93XX_SOC_COMMON (heisenbug): Common EP93xx SoC support option in the mach-ep93xx Kconfig.
+- CONFIG_EP93XX_TIMER (×1): **to the Inbox** (judge unsure) as CONFIG_EP93XX_TIMER (heisenbug): I cannot confirm this symbol exists in any Kconfig file.
+- CONFIG_EP93XX_WATCHDOG (×1): **to the Inbox** as CONFIG_EP93XX_WATCHDOG (race): EP93xx watchdog driver option in the watchdog Kconfig.
+- CONFIG_EPAPR_BOOT (×1): **to the Inbox** as CONFIG_EPAPR_BOOT (race): ePAPR boot option in the PowerPC Kconfig.
+- CONFIG_EPAPR_PARAVIRT (×1): **to the Inbox** as CONFIG_EPAPR_PARAVIRT (race): ePAPR paravirtualization option in the PowerPC Kconfig.
+- CONFIG_EPIC100 (×1): **to the Inbox** as CONFIG_EPIC100 (race): SMC EPIC/100 Ethernet driver option in the smsc net Kconfig.
+- CONFIG_EPIC_SERIAL_MODE (×1): **to the Inbox** (judge unsure) as CONFIG_EPIC_SERIAL_MODE (heisenbug): I cannot confirm this symbol exists in any Kconfig file.
+- CONFIG_EPL (×1): not an answer: No CONFIG_EPL symbol exists in the kernel's Kconfig files.
+- CONFIG_EPOLL (×1): **to the Inbox** as CONFIG_EPOLL (npe): Long-standing option enabling epoll (eventpoll) support, defined in init/Kconfig.
+- CONFIG_EPROBE_EVENTS (×1): **to the Inbox** as CONFIG_EPROBE_EVENTS (heisenbug): Tracing option for event probes, defined in kernel/trace/Kconfig.
+- CONFIG_EQUALIZER (×1): **to the Inbox** as CONFIG_EQUALIZER (heisenbug): Enables the EQL serial line load-balancing driver, defined in drivers/net/Kconfig.
+- CONFIG_EROFS_FAULT_INJECTION (×1): **to the Inbox** as CONFIG_EROFS_FAULT_INJECTION (heisenbug): EROFS fault-injection debugging option in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS (×1): **to the Inbox** as CONFIG_EROFS_FS (race): Main option for the Enhanced Read-Only File System, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_BACKED_BY_FILE (×1): **to the Inbox** as CONFIG_EROFS_FS_BACKED_BY_FILE (heisenbug): EROFS sub-option for file-backed mounts, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_CLUSTER_PAGE_LIMIT (×1): **to the Inbox** as CONFIG_EROFS_FS_CLUSTER_PAGE_LIMIT (heisenbug): EROFS sub-option setting the cluster page limit, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_DEBUG (×1): **to the Inbox** as CONFIG_EROFS_FS_DEBUG (heisenbug): EROFS debugging sub-option in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_IO_MAX_RETRIES (×1): **to the Inbox** as CONFIG_EROFS_FS_IO_MAX_RETRIES (heisenbug): EROFS sub-option setting the I/O retry limit, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ONDEMAND (×1): **to the Inbox** as CONFIG_EROFS_FS_ONDEMAND (heisenbug): EROFS sub-option for on-demand (fscache) loading, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_PAGE_CACHE_SHARE (×1): **to the Inbox** as CONFIG_EROFS_FS_PAGE_CACHE_SHARE (heisenbug): EROFS sub-option for sharing page cache, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_PCPU_KTHREAD (×1): **to the Inbox** as CONFIG_EROFS_FS_PCPU_KTHREAD (heisenbug): EROFS sub-option for per-CPU decompression kthreads, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_PCPU_KTHREAD_HIPRI (×1): **to the Inbox** as CONFIG_EROFS_FS_PCPU_KTHREAD_HIPRI (heisenbug): EROFS sub-option making the per-CPU kthreads high priority, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_EROFS_FS_POSIX_ACL (heisenbug): EROFS sub-option for POSIX ACL support, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_SECURITY (×1): **to the Inbox** as CONFIG_EROFS_FS_SECURITY (heisenbug): EROFS sub-option for security xattrs, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_USE_VM_MAP_RAM (×1): **to the Inbox** as CONFIG_EROFS_FS_USE_VM_MAP_RAM (heisenbug): EROFS sub-option using vm_map_ram for decompression buffers, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_XATTR (×1): **to the Inbox** as CONFIG_EROFS_FS_XATTR (heisenbug): EROFS sub-option for extended attributes, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP (heisenbug): EROFS sub-option enabling compressed data support, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_ACCEL (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_ACCEL (heisenbug): EROFS sub-option for hardware decompression acceleration, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_CACHE_BIPOLAR (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_CACHE_BIPOLAR (heisenbug): EROFS sub-option for bipolar compressed-data caching, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_CACHE_UNIPOLAR (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_CACHE_UNIPOLAR (heisenbug): EROFS sub-option for unipolar compressed-data caching, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_DEFLATE (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_DEFLATE (heisenbug): EROFS sub-option enabling DEFLATE decompression, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_LZMA (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_LZMA (heisenbug): EROFS sub-option enabling LZMA decompression, in fs/erofs/Kconfig.
+- CONFIG_EROFS_FS_ZIP_LZMA_DEFAULT_MAX_STREAMS (×1): **to the Inbox** (judge unsure) as CONFIG_EROFS_FS_ZIP_LZMA_DEFAULT_MAX_STREAMS (heisenbug): Plausible EROFS LZMA tuning symbol, but I cannot confirm it exists in Kconfig.
+- CONFIG_EROFS_FS_ZIP_NO_CACHE (×1): **to the Inbox** (judge unsure) as CONFIG_EROFS_FS_ZIP_NO_CACHE (heisenbug): Plausible EROFS zip-cache option name, but I cannot confirm it exists in Kconfig.
+- CONFIG_EROFS_FS_ZIP_ZSTD (×1): **to the Inbox** as CONFIG_EROFS_FS_ZIP_ZSTD (heisenbug): EROFS Kconfig option enabling zstd decompression support for compressed images.
+- CONFIG_ERRATA_ANDES (×1): **to the Inbox** as CONFIG_ERRATA_ANDES (heisenbug): Top-level RISC-V Andes CPU errata option under arch/riscv/errata/andes.
+- CONFIG_ERRATA_ANDES_CMO (×1): **to the Inbox** as CONFIG_ERRATA_ANDES_CMO (heisenbug): RISC-V Andes cache-management-operation errata workaround option.
+- CONFIG_ERRATA_MIPS (×1): **to the Inbox** (judge unsure) as CONFIG_ERRATA_MIPS (heisenbug): A MIPS errata umbrella option may exist, but I cannot confirm it in the tree.
+- CONFIG_ERRATA_MIPS_P8700_PAUSE_OPCODE (×1): **to the Inbox** (judge unsure) as CONFIG_ERRATA_MIPS_P8700_PAUSE_OPCODE (heisenbug): Looks like a MIPS P8700 errata option, but I cannot confirm it exists in Kconfig.
+- CONFIG_ERRATA_MIPS_P8700_WFI (×1): **to the Inbox** (judge unsure) as CONFIG_ERRATA_MIPS_P8700_WFI (heisenbug): Looks like a MIPS P8700 errata option, but I cannot confirm it exists in Kconfig.
+- CONFIG_ERRATA_SIFIVE (×1): **to the Inbox** as CONFIG_ERRATA_SIFIVE (heisenbug): Top-level SiFive errata option under arch/riscv/errata/sifive.
+- CONFIG_ERRATA_SIFIVE_CIP_1200 (×1): **to the Inbox** as CONFIG_ERRATA_SIFIVE_CIP_1200 (heisenbug): SiFive CIP-1200 errata workaround option in the RISC-V errata Kconfig.
+- CONFIG_ERRATA_SIFIVE_CIP_453 (×1): **to the Inbox** as CONFIG_ERRATA_SIFIVE_CIP_453 (heisenbug): SiFive CIP-453 errata workaround option in the RISC-V errata Kconfig.
+- CONFIG_ERRATA_SIFIVE_MAL_9092 (×1): **to the Inbox** (judge unsure) as CONFIG_ERRATA_SIFIVE_MAL_9092 (heisenbug): Follows the SiFive errata naming pattern, but I cannot confirm this symbol exists.
+- CONFIG_ERRATA_STARFIVE_JH7100 (×1): **to the Inbox** as CONFIG_ERRATA_STARFIVE_JH7100 (heisenbug): StarFive JH7100 errata workaround option under arch/riscv/errata/starfive.
+- CONFIG_ERRATA_THEAD (×1): **to the Inbox** as CONFIG_ERRATA_THEAD (heisenbug): Top-level T-Head RISC-V errata option under arch/riscv/errata/thead.
+- CONFIG_ERRATA_THEAD_CMO (×1): **to the Inbox** as CONFIG_ERRATA_THEAD_CMO (heisenbug): T-Head cache-management-operation errata workaround option.
+- CONFIG_ERRATA_THEAD_GHOSTWRITE (×1): **to the Inbox** as CONFIG_ERRATA_THEAD_GHOSTWRITE (heisenbug): T-Head GHOSTWRITE errata workaround option in the RISC-V errata Kconfig.
+- CONFIG_ERRATA_THEAD_MAE (×1): **to the Inbox** as CONFIG_ERRATA_THEAD_MAE (heisenbug): T-Head memory attribute extension errata workaround option.
+- CONFIG_ERRATA_THEAD_PBMT (×1): **to the Inbox** as CONFIG_ERRATA_THEAD_PBMT (heisenbug): T-Head page-based memory types errata workaround option.
+- CONFIG_ERRATA_THEAD_PMU (×1): **to the Inbox** as CONFIG_ERRATA_THEAD_PMU (heisenbug): T-Head performance monitoring unit errata workaround option.
+- CONFIG_ERRATUM_NEED_TO_RELOAD_MMUCTR (×1): **to the Inbox** (judge unsure) as CONFIG_ERRATUM_NEED_TO_RELOAD_MMUCTR (heisenbug): The ERRATUM naming and MMUCTR reference are unfamiliar, so I cannot confirm it exists.
+- CONFIG_ERRSEQ_KUNIT_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_ERRSEQ_KUNIT_TEST (heisenbug): A KUnit test for the errseq library is plausible, but I cannot confirm this symbol.
+- CONFIG_ES3210 (×1): **to the Inbox** (judge unsure) as CONFIG_ES3210 (heisenbug): I do not recognise this name as a kernel option and cannot confirm it.
+- CONFIG_ES7000_CLUSTERED_APIC (×1): **to the Inbox** (judge unsure) as CONFIG_ES7000_CLUSTERED_APIC (heisenbug): Refers to Unisys ES7000 x86 support that may have existed, but I cannot confirm it is still in the tree.
+- CONFIG_ESI_DONGLE (×1): **to the Inbox** as CONFIG_ESI_DONGLE (heisenbug): IrDA driver option for the ESI infrared dongle in the networking Kconfig.
+- CONFIG_ESI_DONGLE_OLD (×1): **to the Inbox** (judge unsure) as CONFIG_ESI_DONGLE_OLD (heisenbug): May relate to the IrDA ESI dongle option, but I cannot confirm this exact symbol.
+- CONFIG_ESPSERIAL (×1): **to the Inbox** (judge unsure) as CONFIG_ESPSERIAL (heisenbug): Possibly a legacy serial driver option, but I cannot confirm it exists.
+- CONFIG_EST8260 (×1): **to the Inbox** as CONFIG_EST8260 (heisenbug): EST8260 is an embedded board option for the PowerPC 82xx platform in the kernel's Kconfig files.
+- CONFIG_ET131X (×1): **to the Inbox** as CONFIG_ET131X (leak): Enables the Agere ET1310 Gigabit Ethernet driver in drivers/net/ethernet/agere/Kconfig.
+- CONFIG_ET131X_DEBUG (×1): **to the Inbox** (judge unsure) as CONFIG_ET131X_DEBUG (heisenbug): I can't confirm a debug sub-option for the ET131X driver in the current Kconfig.
+- CONFIG_ETEXT_SHIFT (×1): not an answer: No such CONFIG_ symbol exists in the kernel's Kconfig files.
+- CONFIG_ETEXT_SHIFT_BOOL (×1): not an answer: No such CONFIG_ symbol exists in the kernel's Kconfig files.
+- CONFIG_ETH16I (×1): **to the Inbox** as CONFIG_ETH16I (heisenbug): Enables support for the ICL EtherTeam 16i ISA network card driver (eth16i.c).
+- CONFIG_ETHERNET (×1): **to the Inbox** as CONFIG_ETHERNET (npe): Top-level menu option for Ethernet driver support in drivers/net/ethernet/Kconfig.
+- CONFIG_ETHERNET_IRQ_LEVEL (×1): not an answer: No such CONFIG_ symbol exists in the kernel's Kconfig files.
+- CONFIG_ETHERTAP (×1): **to the Inbox** (judge unsure) as CONFIG_ETHERTAP (leak): Ethertap was a historical network option, but I can't confirm it remains in the current tree.
+- CONFIG_ETHOC (×1): **to the Inbox** as CONFIG_ETHOC (heisenbug): Enables the OpenCores 10/100 Ethernet MAC driver (ethoc.c).
+- CONFIG_ETHTOOL_NETLINK (×1): **to the Inbox** as CONFIG_ETHTOOL_NETLINK (race): Enables the netlink-based ethtool interface, defined in net/ethtool/Kconfig since 5.6.
+- CONFIG_ETM4X_IMPDEF_FEATURE (×1): **to the Inbox** as CONFIG_ETM4X_IMPDEF_FEATURE (heisenbug): Coresight option for implementation-defined ETMv4 features in drivers/hwtracing/coresight/Kconfig.
+- CONFIG_ETRAX100LX (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX100LX (race): A CRIS (ETRAX) architecture option, but I can't confirm the CRIS port is still in the current tree.
+- CONFIG_ETRAX100LX_V2 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX100LX_V2 (heisenbug): A CRIS (ETRAX) variant option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX200LX (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX200LX (heisenbug): A CRIS (ETRAX) variant option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAXFS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAXFS (heisenbug): A CRIS (ETRAX FS) option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAXFS_SERIAL (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAXFS_SERIAL (heisenbug): A CRIS (ETRAX FS) serial option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_ARCH_V10 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ARCH_V10 (heisenbug): A CRIS architecture-version option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_ARCH_V32 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ARCH_V32 (heisenbug): A CRIS architecture-version option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_AXISFLASHMAP (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_AXISFLASHMAP (heisenbug): A CRIS flash-mapping option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_AXISFLASHMAP_MTD0WHOLE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_AXISFLASHMAP_MTD0WHOLE (heisenbug): A CRIS flash-mapping sub-option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_CARDBUS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_CARDBUS (heisenbug): A CRIS CardBus option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_CMDLINE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_CMDLINE (heisenbug): A CRIS command-line option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_CSP0_LEDS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_CSP0_LEDS (heisenbug): A CRIS LED option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_DDR (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_DDR (heisenbug): A CRIS DDR option, but I can't confirm it is still in the current tree.
+- CONFIG_ETRAX_DDR2_CONFIG (×1): **to the Inbox** as CONFIG_ETRAX_DDR2_CONFIG (heisenbug): A CRIS/ETRAX architecture Kconfig symbol for DDR2 memory configuration in the Linux kernel tree.
+- CONFIG_ETRAX_DDR2_LATENCY (×1): **to the Inbox** as CONFIG_ETRAX_DDR2_LATENCY (heisenbug): A CRIS/ETRAX architecture Kconfig symbol for DDR2 latency settings in the Linux kernel tree.
+- CONFIG_ETRAX_DDR2_MRS (×1): **to the Inbox** as CONFIG_ETRAX_DDR2_MRS (heisenbug): A CRIS/ETRAX architecture Kconfig symbol for the DDR2 mode register set in the Linux kernel tree.
+- CONFIG_ETRAX_DDR2_TIMING (×1): **to the Inbox** as CONFIG_ETRAX_DDR2_TIMING (heisenbug): A CRIS/ETRAX architecture Kconfig symbol for DDR2 timing settings in the Linux kernel tree.
+- CONFIG_ETRAX_DEBUG_PORT0 (×1): **to the Inbox** as CONFIG_ETRAX_DEBUG_PORT0 (heisenbug): A CRIS/ETRAX debug serial port choice symbol in the Linux kernel's arch/cris Kconfig.
+- CONFIG_ETRAX_DEBUG_PORT1 (×1): **to the Inbox** as CONFIG_ETRAX_DEBUG_PORT1 (heisenbug): A CRIS/ETRAX debug serial port choice symbol in the Linux kernel's arch/cris Kconfig.
+- CONFIG_ETRAX_DEBUG_PORT2 (×1): **to the Inbox** as CONFIG_ETRAX_DEBUG_PORT2 (heisenbug): A CRIS/ETRAX debug serial port choice symbol in the Linux kernel's arch/cris Kconfig.
+- CONFIG_ETRAX_DEBUG_PORT3 (×1): **to the Inbox** as CONFIG_ETRAX_DEBUG_PORT3 (heisenbug): A CRIS/ETRAX debug serial port choice symbol in the Linux kernel's arch/cris Kconfig.
+- CONFIG_ETRAX_DEBUG_PORT_NULL (×1): **to the Inbox** as CONFIG_ETRAX_DEBUG_PORT_NULL (heisenbug): A CRIS/ETRAX debug port choice symbol for no debug output in the Linux kernel's arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PA_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PA_OE (heisenbug): A CRIS/ETRAX default GIO port PA output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PA_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PA_OUT (heisenbug): A CRIS/ETRAX default GIO port PA output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PB_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PB_OE (heisenbug): A CRIS/ETRAX default GIO port PB output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PB_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PB_OUT (heisenbug): A CRIS/ETRAX default GIO port PB output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PC_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PC_OE (heisenbug): A CRIS/ETRAX default GIO port PC output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PC_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PC_OUT (heisenbug): A CRIS/ETRAX default GIO port PC output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PD_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PD_OE (heisenbug): A CRIS/ETRAX default GIO port PD output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PD_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PD_OUT (heisenbug): A CRIS/ETRAX default GIO port PD output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PE_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PE_OE (heisenbug): A CRIS/ETRAX default GIO port PE output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PE_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PE_OUT (heisenbug): A CRIS/ETRAX default GIO port PE output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PV_OE (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PV_OE (heisenbug): A CRIS/ETRAX default GIO port PV output-enable setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_GIO_PV_OUT (×1): **to the Inbox** as CONFIG_ETRAX_DEF_GIO_PV_OUT (heisenbug): A CRIS/ETRAX default GIO port PV output value setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_R_BUS_CONFIG (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_BUS_CONFIG (heisenbug): A CRIS/ETRAX default bus configuration register setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_R_DRAM_CONFIG (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_DRAM_CONFIG (heisenbug): A CRIS/ETRAX default DRAM configuration register setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_R_DRAM_TIMING (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_DRAM_TIMING (heisenbug): A CRIS/ETRAX default DRAM timing register setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_R_PORT_PA_DATA (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_PORT_PA_DATA (heisenbug): A CRIS/ETRAX default port PA data register setting in the Linux kernel Kconfig.
+- CONFIG_ETRAX_DEF_R_PORT_PA_DIR (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_PORT_PA_DIR (heisenbug): Default-register option for the Axis ETRAX CRIS port's PA direction register, defined in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_PORT_PB_CONFIG (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_PORT_PB_CONFIG (heisenbug): Default-register option for the ETRAX CRIS port B config register in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_PORT_PB_DATA (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_PORT_PB_DATA (heisenbug): Default-register option for the ETRAX CRIS port B data register in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_PORT_PB_DIR (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_PORT_PB_DIR (heisenbug): Default-register option for the ETRAX CRIS port B direction register in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_SDRAM_CONFIG (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_SDRAM_CONFIG (heisenbug): Default-register option for the ETRAX CRIS SDRAM config register in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_SDRAM_TIMING (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_SDRAM_TIMING (heisenbug): Default-register option for the ETRAX CRIS SDRAM timing register in arch/cris Kconfig.
+- CONFIG_ETRAX_DEF_R_WAITSTATES (×1): **to the Inbox** as CONFIG_ETRAX_DEF_R_WAITSTATES (heisenbug): Default-register option for the ETRAX CRIS waitstates register in arch/cris Kconfig.
+- CONFIG_ETRAX_DRAM_SIZE (×1): **to the Inbox** as CONFIG_ETRAX_DRAM_SIZE (race): Integer option for DRAM size on the Axis ETRAX CRIS platform in arch/cris Kconfig.
+- CONFIG_ETRAX_DRAM_VIRTUAL_BASE (×1): **to the Inbox** as CONFIG_ETRAX_DRAM_VIRTUAL_BASE (heisenbug): Option for the virtual base address of ETRAX DRAM in arch/cris Kconfig.
+- CONFIG_ETRAX_DS1302 (×1): **to the Inbox** as CONFIG_ETRAX_DS1302 (race): Enables the DS1302 real-time clock driver on ETRAX CRIS boards.
+- CONFIG_ETRAX_DS1302_RSTBIT (×1): **to the Inbox** as CONFIG_ETRAX_DS1302_RSTBIT (heisenbug): Sets the GPIO bit used for the DS1302 reset line on ETRAX CRIS.
+- CONFIG_ETRAX_DS1302_RST_ON_GENERIC_PORT (×1): **to the Inbox** as CONFIG_ETRAX_DS1302_RST_ON_GENERIC_PORT (heisenbug): Selects the generic port for the DS1302 reset line on ETRAX CRIS.
+- CONFIG_ETRAX_DS1302_SCLBIT (×1): **to the Inbox** as CONFIG_ETRAX_DS1302_SCLBIT (heisenbug): Sets the GPIO bit used for the DS1302 clock line on ETRAX CRIS.
+- CONFIG_ETRAX_DS1302_SDABIT (×1): **to the Inbox** as CONFIG_ETRAX_DS1302_SDABIT (heisenbug): Sets the GPIO bit used for the DS1302 data line on ETRAX CRIS.
+- CONFIG_ETRAX_DS1302_TRICKLE_CHARGE (×1): **to the Inbox** as CONFIG_ETRAX_DS1302_TRICKLE_CHARGE (heisenbug): Sets the trickle-charge value for the DS1302 on ETRAX CRIS.
+- CONFIG_ETRAX_ETH0_USE_LEDGRP0 (×1): **to the Inbox** as CONFIG_ETRAX_ETH0_USE_LEDGRP0 (heisenbug): LED group selection for eth0 on ETRAX CRIS, in the arch/cris driver Kconfig.
+- CONFIG_ETRAX_ETH0_USE_LEDGRP1 (×1): **to the Inbox** as CONFIG_ETRAX_ETH0_USE_LEDGRP1 (heisenbug): LED group selection for eth0 on ETRAX CRIS, in the arch/cris driver Kconfig.
+- CONFIG_ETRAX_ETH0_USE_LEDGRPNULL (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETH0_USE_LEDGRPNULL (heisenbug): Likely an eth0 LED group choice on ETRAX CRIS, but I cannot confirm this exact symbol.
+- CONFIG_ETRAX_ETH1_USE_LEDGRP0 (×1): **to the Inbox** as CONFIG_ETRAX_ETH1_USE_LEDGRP0 (heisenbug): LED group selection for eth1 on ETRAX CRIS, in the arch/cris driver Kconfig.
+- CONFIG_ETRAX_ETH1_USE_LEDGRP1 (×1): **to the Inbox** as CONFIG_ETRAX_ETH1_USE_LEDGRP1 (heisenbug): LED group selection for eth1 on ETRAX CRIS, in the arch/cris driver Kconfig.
+- CONFIG_ETRAX_ETH1_USE_LEDGRPNULL (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETH1_USE_LEDGRPNULL (heisenbug): Likely an eth1 LED group choice on ETRAX CRIS, but I cannot confirm this exact symbol.
+- CONFIG_ETRAX_ETHERNET (×1): **to the Inbox** as CONFIG_ETRAX_ETHERNET (leak): Enables Ethernet support on the Axis ETRAX CRIS platform in arch/cris Kconfig.
+- CONFIG_ETRAX_ETHERNET_GBIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_GBIT (heisenbug): Plausibly a gigabit option for ETRAX Ethernet, but I cannot confirm it is defined.
+- CONFIG_ETRAX_ETHERNET_HW_CSUM (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_HW_CSUM (heisenbug): Plausibly a hardware checksum option for ETRAX Ethernet, but I cannot confirm it is defined.
+- CONFIG_ETRAX_ETHERNET_IFACE0 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_IFACE0 (heisenbug): Plausibly an interface selection for ETRAX Ethernet, but I cannot confirm it is defined.
+- CONFIG_ETRAX_ETHERNET_IFACE1 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_IFACE1 (heisenbug): Likely an arch/cris (Axis ETRAX) Ethernet option, but I cannot confirm the exact symbol name.
+- CONFIG_ETRAX_ETHERNET_LPSLAVE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_LPSLAVE (heisenbug): Possibly an arch/cris ETRAX Ethernet option, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_ETRAX_ETHERNET_LPSLAVE_HAS_LEDS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_ETHERNET_LPSLAVE_HAS_LEDS (heisenbug): Possibly an arch/cris ETRAX Ethernet option, but I cannot confirm the exact name.
+- CONFIG_ETRAX_FAST_TIMER (×1): **to the Inbox** as CONFIG_ETRAX_FAST_TIMER (race): Defined in the arch/cris Kconfig of kernels before CRIS removal in 4.17.
+- CONFIG_ETRAX_FLASH1_SIZE (×1): **to the Inbox** as CONFIG_ETRAX_FLASH1_SIZE (heisenbug): A flash-size option in the arch/cris Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_FLASH_BUSWIDTH (×1): **to the Inbox** as CONFIG_ETRAX_FLASH_BUSWIDTH (heisenbug): A flash bus-width option in the arch/cris Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_GPIO (×1): **to the Inbox** as CONFIG_ETRAX_GPIO (leak): GPIO driver option in the arch/cris Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C (×1): **to the Inbox** as CONFIG_ETRAX_I2C (race): I2C driver option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_CLK_PORT (×1): **to the Inbox** as CONFIG_ETRAX_I2C_CLK_PORT (heisenbug): I2C clock-port option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_DATA_PORT (×1): **to the Inbox** as CONFIG_ETRAX_I2C_DATA_PORT (heisenbug): I2C data-port option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_EEPROM (×1): **to the Inbox** as CONFIG_ETRAX_I2C_EEPROM (race): EEPROM option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_EEPROM_16KB (×1): **to the Inbox** as CONFIG_ETRAX_I2C_EEPROM_16KB (heisenbug): EEPROM size option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_EEPROM_2KB (×1): **to the Inbox** as CONFIG_ETRAX_I2C_EEPROM_2KB (heisenbug): EEPROM size option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_EEPROM_8KB (×1): **to the Inbox** as CONFIG_ETRAX_I2C_EEPROM_8KB (heisenbug): EEPROM size option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_EEPROM_PROBE (×1): **to the Inbox** as CONFIG_ETRAX_I2C_EEPROM_PROBE (heisenbug): EEPROM probe option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_I2C_USES_PB_NOT_PB_I2C (×1): **to the Inbox** as CONFIG_ETRAX_I2C_USES_PB_NOT_PB_I2C (heisenbug): I2C port-selection option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE (×1): **to the Inbox** as CONFIG_ETRAX_IDE (race): IDE driver option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE_CSE1_16_RESET (×1): **to the Inbox** as CONFIG_ETRAX_IDE_CSE1_16_RESET (heisenbug): IDE reset option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE_CSP0_8_RESET (×1): **to the Inbox** as CONFIG_ETRAX_IDE_CSP0_8_RESET (heisenbug): IDE reset option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE_DELAY (×1): **to the Inbox** as CONFIG_ETRAX_IDE_DELAY (heisenbug): IDE timing option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE_G27_RESET (×1): **to the Inbox** as CONFIG_ETRAX_IDE_G27_RESET (heisenbug): IDE reset option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IDE_PB7_RESET (×1): **to the Inbox** as CONFIG_ETRAX_IDE_PB7_RESET (heisenbug): IDE reset option in the arch/cris ETRAX drivers Kconfig, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_IOP_FW_LOAD (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_IOP_FW_LOAD (heisenbug): Possibly an ETRAX IOP firmware option, but I cannot confirm the exact symbol in a Kconfig file.
+- CONFIG_ETRAX_KGDB (×1): **to the Inbox** as CONFIG_ETRAX_KGDB (race): KGDB debug option in the arch/cris Kconfig.debug, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_KGDB_PORT0 (×1): **to the Inbox** as CONFIG_ETRAX_KGDB_PORT0 (heisenbug): KGDB serial-port option in the arch/cris Kconfig.debug, present before CRIS was removed in 4.17.
+- CONFIG_ETRAX_KGDB_PORT1 (×1): **to the Inbox** as CONFIG_ETRAX_KGDB_PORT1 (heisenbug): Defined in the CRIS (ETRAX) architecture Kconfig for selecting the KGDB serial port.
+- CONFIG_ETRAX_KGDB_PORT2 (×1): **to the Inbox** as CONFIG_ETRAX_KGDB_PORT2 (heisenbug): Defined in the CRIS (ETRAX) architecture Kconfig for selecting the KGDB serial port.
+- CONFIG_ETRAX_KGDB_PORT3 (×1): **to the Inbox** as CONFIG_ETRAX_KGDB_PORT3 (heisenbug): Defined in the CRIS (ETRAX) architecture Kconfig for selecting the KGDB serial port.
+- CONFIG_ETRAX_KGDB_PORT4 (×1): **to the Inbox** as CONFIG_ETRAX_KGDB_PORT4 (heisenbug): Defined in the CRIS (ETRAX) architecture Kconfig for selecting the KGDB serial port.
+- CONFIG_ETRAX_KMALLOCED_MODULES (×1): **to the Inbox** as CONFIG_ETRAX_KMALLOCED_MODULES (heisenbug): CRIS architecture option controlling whether modules are allocated from kmalloc memory.
+- CONFIG_ETRAX_L2CACHE (×1): **to the Inbox** as CONFIG_ETRAX_L2CACHE (race): CRIS (ETRAX) architecture option enabling the L2 cache.
+- CONFIG_ETRAX_LED10Y (×1): **to the Inbox** as CONFIG_ETRAX_LED10Y (heisenbug): CRIS (ETRAX) board option for a yellow LED.
+- CONFIG_ETRAX_LED11Y (×1): **to the Inbox** as CONFIG_ETRAX_LED11Y (heisenbug): CRIS (ETRAX) board option for a yellow LED.
+- CONFIG_ETRAX_LED12R (×1): **to the Inbox** as CONFIG_ETRAX_LED12R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED1G (×1): **to the Inbox** as CONFIG_ETRAX_LED1G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED1R (×1): **to the Inbox** as CONFIG_ETRAX_LED1R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED2G (×1): **to the Inbox** as CONFIG_ETRAX_LED2G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED2R (×1): **to the Inbox** as CONFIG_ETRAX_LED2R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED3G (×1): **to the Inbox** as CONFIG_ETRAX_LED3G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED3R (×1): **to the Inbox** as CONFIG_ETRAX_LED3R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED4G (×1): **to the Inbox** as CONFIG_ETRAX_LED4G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED4R (×1): **to the Inbox** as CONFIG_ETRAX_LED4R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED5G (×1): **to the Inbox** as CONFIG_ETRAX_LED5G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED5R (×1): **to the Inbox** as CONFIG_ETRAX_LED5R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED6G (×1): **to the Inbox** as CONFIG_ETRAX_LED6G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED6R (×1): **to the Inbox** as CONFIG_ETRAX_LED6R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED7G (×1): **to the Inbox** as CONFIG_ETRAX_LED7G (heisenbug): CRIS (ETRAX) board option for a green LED.
+- CONFIG_ETRAX_LED7R (×1): **to the Inbox** as CONFIG_ETRAX_LED7R (heisenbug): CRIS (ETRAX) board option for a red LED.
+- CONFIG_ETRAX_LED8Y (×1): **to the Inbox** as CONFIG_ETRAX_LED8Y (heisenbug): CRIS (ETRAX) board option for a yellow LED.
+- CONFIG_ETRAX_LED9Y (×1): **to the Inbox** as CONFIG_ETRAX_LED9Y (heisenbug): CRIS (ETRAX) board option for a yellow LED.
+- CONFIG_ETRAX_LED_G_NET0 (×1): **to the Inbox** as CONFIG_ETRAX_LED_G_NET0 (heisenbug): A CRIS/ETRAX architecture LED option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_LED_G_NET1 (×1): **to the Inbox** as CONFIG_ETRAX_LED_G_NET1 (heisenbug): A CRIS/ETRAX architecture LED option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_LED_R_NET0 (×1): **to the Inbox** as CONFIG_ETRAX_LED_R_NET0 (heisenbug): A CRIS/ETRAX architecture LED option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_LED_R_NET1 (×1): **to the Inbox** as CONFIG_ETRAX_LED_R_NET1 (heisenbug): A CRIS/ETRAX architecture LED option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_MEM_GRP1_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_MEM_GRP1_CONFIG (heisenbug): Likely a CRIS/ETRAX memory-group option, but I cannot confirm its exact Kconfig definition.
+- CONFIG_ETRAX_MEM_GRP2_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_MEM_GRP2_CONFIG (heisenbug): Likely a CRIS/ETRAX memory-group option, but I cannot confirm its exact Kconfig definition.
+- CONFIG_ETRAX_MEM_GRP3_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_MEM_GRP3_CONFIG (heisenbug): Likely a CRIS/ETRAX memory-group option, but I cannot confirm its exact Kconfig definition.
+- CONFIG_ETRAX_MEM_GRP4_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_MEM_GRP4_CONFIG (heisenbug): Likely a CRIS/ETRAX memory-group option, but I cannot confirm its exact Kconfig definition.
+- CONFIG_ETRAX_MMC_IOP (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_MMC_IOP (heisenbug): Possibly a CRIS/ETRAX MMC option, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_ETRAX_NANDBOOT (×1): **to the Inbox** as CONFIG_ETRAX_NANDBOOT (heisenbug): A CRIS/ETRAX NAND flash boot option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_NANDFLASH (×1): **to the Inbox** as CONFIG_ETRAX_NANDFLASH (heisenbug): A CRIS/ETRAX NAND flash option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_NANDFLASH_BUSWIDTH (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_NANDFLASH_BUSWIDTH (heisenbug): Possibly a CRIS/ETRAX NAND flash bus-width option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_NBR_LED_GRP_ONE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_NBR_LED_GRP_ONE (heisenbug): Possibly a CRIS/ETRAX LED group option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_NBR_LED_GRP_TWO (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_NBR_LED_GRP_TWO (heisenbug): Possibly a CRIS/ETRAX LED group option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_NBR_LED_GRP_ZERO (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_NBR_LED_GRP_ZERO (heisenbug): Possibly a CRIS/ETRAX LED group option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_NETWORK_LED_ON_WHEN_ACTIVITY (×1): **to the Inbox** as CONFIG_ETRAX_NETWORK_LED_ON_WHEN_ACTIVITY (heisenbug): A CRIS/ETRAX network LED choice in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_NETWORK_LED_ON_WHEN_LINK (×1): **to the Inbox** as CONFIG_ETRAX_NETWORK_LED_ON_WHEN_LINK (heisenbug): A CRIS/ETRAX network LED choice in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_NO_LEDS (×1): **to the Inbox** as CONFIG_ETRAX_NO_LEDS (heisenbug): A CRIS/ETRAX option disabling LEDs in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_NO_PHY (×1): **to the Inbox** as CONFIG_ETRAX_NO_PHY (heisenbug): A CRIS/ETRAX Ethernet PHY option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_PARALLEL_PORT0 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PARALLEL_PORT0 (heisenbug): Possibly a CRIS/ETRAX parallel port option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_PARALLEL_PORT1 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PARALLEL_PORT1 (heisenbug): Possibly a CRIS/ETRAX parallel port option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_PARPORT (×1): **to the Inbox** as CONFIG_ETRAX_PARPORT (heisenbug): A CRIS/ETRAX parallel port option in the kernel's arch/cris Kconfig files.
+- CONFIG_ETRAX_PA_BUTTON_BITMASK (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PA_BUTTON_BITMASK (heisenbug): Possibly a CRIS/ETRAX PA port option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_PA_CHANGEABLE_BITS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PA_CHANGEABLE_BITS (heisenbug): Possibly a CRIS/ETRAX PA port option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_PA_CHANGEABLE_DIR (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PA_CHANGEABLE_DIR (heisenbug): Possibly a CRIS/ETRAX PA port option, but I cannot confirm its Kconfig definition.
+- CONFIG_ETRAX_PA_LEDS (×1): **to the Inbox** as CONFIG_ETRAX_PA_LEDS (heisenbug): Kconfig option for the PA LEDs on the Axis ETRAX CRIS port (arch/cris).
+- CONFIG_ETRAX_PB_CHANGEABLE_BITS (×1): **to the Inbox** as CONFIG_ETRAX_PB_CHANGEABLE_BITS (heisenbug): Port B changeable-bits option in the ETRAX CRIS port's Kconfig, following the PIO port pattern.
+- CONFIG_ETRAX_PB_CHANGEABLE_DIR (×1): **to the Inbox** as CONFIG_ETRAX_PB_CHANGEABLE_DIR (heisenbug): Port B changeable-direction option in the ETRAX CRIS port's Kconfig, paired with the bits option.
+- CONFIG_ETRAX_PB_LEDS (×1): **to the Inbox** as CONFIG_ETRAX_PB_LEDS (heisenbug): Kconfig option for the PB LEDs on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_PCF8563 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PCF8563 (heisenbug): Possibly an RTC option in the ETRAX CRIS port, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_ETRAX_PC_CHANGEABLE_BITS (×1): **to the Inbox** as CONFIG_ETRAX_PC_CHANGEABLE_BITS (heisenbug): Port C changeable-bits option in the ETRAX CRIS port's Kconfig, following the PIO port pattern.
+- CONFIG_ETRAX_PC_CHANGEABLE_DIR (×1): **to the Inbox** as CONFIG_ETRAX_PC_CHANGEABLE_DIR (heisenbug): Port C changeable-direction option in the ETRAX CRIS port's Kconfig, paired with the bits option.
+- CONFIG_ETRAX_PD_CHANGEABLE_BITS (×1): **to the Inbox** as CONFIG_ETRAX_PD_CHANGEABLE_BITS (heisenbug): Port D changeable-bits option in the ETRAX CRIS port's Kconfig, following the PIO port pattern.
+- CONFIG_ETRAX_PD_CHANGEABLE_DIR (×1): **to the Inbox** as CONFIG_ETRAX_PD_CHANGEABLE_DIR (heisenbug): Port D changeable-direction option in the ETRAX CRIS port's Kconfig, paired with the bits option.
+- CONFIG_ETRAX_PE_CHANGEABLE_BITS (×1): **to the Inbox** as CONFIG_ETRAX_PE_CHANGEABLE_BITS (heisenbug): Port E changeable-bits option in the ETRAX CRIS port's Kconfig, following the PIO port pattern.
+- CONFIG_ETRAX_PE_CHANGEABLE_DIR (×1): **to the Inbox** as CONFIG_ETRAX_PE_CHANGEABLE_DIR (heisenbug): Port E changeable-direction option in the ETRAX CRIS port's Kconfig, paired with the bits option.
+- CONFIG_ETRAX_PIO_CE0_CFG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PIO_CE0_CFG (heisenbug): Possibly a chip-select configuration option in the ETRAX CRIS port, but I cannot confirm it is in a Kconfig file.
+- CONFIG_ETRAX_PIO_CE1_CFG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PIO_CE1_CFG (heisenbug): Possibly a chip-select configuration option in the ETRAX CRIS port, but I cannot confirm it is in a Kconfig file.
+- CONFIG_ETRAX_PIO_CE2_CFG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_PIO_CE2_CFG (heisenbug): Possibly a chip-select configuration option in the ETRAX CRIS port, but I cannot confirm it is in a Kconfig file.
+- CONFIG_ETRAX_POWERBUTTON_BIT (×1): **to the Inbox** as CONFIG_ETRAX_POWERBUTTON_BIT (heisenbug): Kconfig option selecting the power-button bit on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_PTABLE_SECTOR (×1): **to the Inbox** as CONFIG_ETRAX_PTABLE_SECTOR (heisenbug): Kconfig option for the flash partition table sector on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_PV_CHANGEABLE_BITS (×1): **to the Inbox** as CONFIG_ETRAX_PV_CHANGEABLE_BITS (heisenbug): Port V changeable-bits option in the ETRAX CRIS port's Kconfig, following the PIO port pattern.
+- CONFIG_ETRAX_PV_CHANGEABLE_DIR (×1): **to the Inbox** as CONFIG_ETRAX_PV_CHANGEABLE_DIR (heisenbug): Port V changeable-direction option in the ETRAX CRIS port's Kconfig, paired with the bits option.
+- CONFIG_ETRAX_RESCUE_SER0 (×1): **to the Inbox** as CONFIG_ETRAX_RESCUE_SER0 (heisenbug): Kconfig option selecting rescue serial port 0 on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_RESCUE_SER1 (×1): **to the Inbox** as CONFIG_ETRAX_RESCUE_SER1 (heisenbug): Kconfig option selecting rescue serial port 1 on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_RESCUE_SER2 (×1): **to the Inbox** as CONFIG_ETRAX_RESCUE_SER2 (heisenbug): Kconfig option selecting rescue serial port 2 on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_RESCUE_SER3 (×1): **to the Inbox** as CONFIG_ETRAX_RESCUE_SER3 (heisenbug): Kconfig option selecting rescue serial port 3 on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_ROOT_DEVICE (×1): **to the Inbox** as CONFIG_ETRAX_ROOT_DEVICE (race): Kconfig option for the root device on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_RS485 (×1): **to the Inbox** as CONFIG_ETRAX_RS485 (race): Kconfig option enabling RS-485 support on the Axis ETRAX CRIS serial driver.
+- CONFIG_ETRAX_RS485_DISABLE_RECEIVER (×1): **to the Inbox** as CONFIG_ETRAX_RS485_DISABLE_RECEIVER (race): Kconfig option disabling the receiver during RS-485 transmit on the Axis ETRAX CRIS port.
+- CONFIG_ETRAX_RS485_ON_PA (×1): **to the Inbox** as CONFIG_ETRAX_RS485_ON_PA (heisenbug): ETRAX (CRIS) serial pin-selection option in the arch/cris Kconfig files.
+- CONFIG_ETRAX_RS485_ON_PA_BIT (×1): **to the Inbox** as CONFIG_ETRAX_RS485_ON_PA_BIT (heisenbug): Companion bit-number option for the ETRAX RS485 PA pin in the CRIS Kconfig.
+- CONFIG_ETRAX_RTC (×1): **to the Inbox** as CONFIG_ETRAX_RTC (heisenbug): ETRAX real-time clock option in the CRIS architecture Kconfig.
+- CONFIG_ETRAX_SDRAM (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SDRAM (heisenbug): Not sure whether this symbol is a Kconfig entry or only a header macro in the CRIS tree.
+- CONFIG_ETRAX_SDRAM_COMMAND (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SDRAM_COMMAND (heisenbug): Unrecognised; could be a CRIS SDRAM setting or a register name rather than a Kconfig symbol.
+- CONFIG_ETRAX_SDRAM_GRP0_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SDRAM_GRP0_CONFIG (heisenbug): Unrecognised; may be a CRIS SDRAM group register setting, not a Kconfig symbol.
+- CONFIG_ETRAX_SDRAM_GRP1_CONFIG (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SDRAM_GRP1_CONFIG (heisenbug): Unrecognised; may be a CRIS SDRAM group register setting, not a Kconfig symbol.
+- CONFIG_ETRAX_SDRAM_TIMING (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SDRAM_TIMING (heisenbug): Unrecognised; may be a CRIS SDRAM timing setting, not a Kconfig symbol.
+- CONFIG_ETRAX_SER0_CD_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_CD_BIT (heisenbug): ETRAX serial port 0 carrier-detect bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_CD_ON_PA_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_CD_ON_PA_BIT (heisenbug): ETRAX serial port 0 carrier-detect on port A bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_CD_ON_PB_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_CD_ON_PB_BIT (heisenbug): ETRAX serial port 0 carrier-detect on port B bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DSR_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DSR_BIT (heisenbug): ETRAX serial port 0 DSR bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DSR_ON_PA_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DSR_ON_PA_BIT (heisenbug): ETRAX serial port 0 DSR on port A bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DSR_ON_PB_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DSR_ON_PB_BIT (heisenbug): ETRAX serial port 0 DSR on port B bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_BIT (heisenbug): ETRAX serial port 0 DTR bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_ON_PA_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_ON_PA_BIT (heisenbug): ETRAX serial port 0 DTR on port A bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_ON_PB_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_ON_PB_BIT (heisenbug): ETRAX serial port 0 DTR on port B bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_MIXED (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_MIXED (heisenbug): Choice value for the ETRAX serial port 0 DTR/RI/DSR/CD pin mapping in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_NONE (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_NONE (heisenbug): Choice value for the ETRAX serial port 0 DTR/RI/DSR/CD pin mapping in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PA (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PA (heisenbug): Choice value for the ETRAX serial port 0 DTR/RI/DSR/CD pin mapping in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PB (×1): **to the Inbox** as CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PB (heisenbug): Choice value for the ETRAX serial port 0 DTR/RI/DSR/CD pin mapping in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_RI_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_RI_BIT (heisenbug): ETRAX serial port 0 RI bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_RI_ON_PA_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_RI_ON_PA_BIT (heisenbug): ETRAX serial port 0 RI on port A bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER0_RI_ON_PB_BIT (×1): **to the Inbox** as CONFIG_ETRAX_SER0_RI_ON_PB_BIT (heisenbug): ETRAX serial port 0 RI on port B bit option in the CRIS Kconfig.
+- CONFIG_ETRAX_SER1_CD_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_CD_BIT (heisenbug): Likely parallels the ser0 options, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_ETRAX_SER1_CD_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_CD_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_CD_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_CD_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DSR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DSR_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DSR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DSR_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DSR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DSR_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_MIXED (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_MIXED (heisenbug): Looks like an ETRAX/CRIS serial choice option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_NONE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_NONE (heisenbug): Looks like an ETRAX/CRIS serial choice option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PA (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PA (heisenbug): Looks like an ETRAX/CRIS serial choice option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PB (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PB (heisenbug): Looks like an ETRAX/CRIS serial choice option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_RI_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_RI_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_RI_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_RI_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER1_RI_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER1_RI_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_CD_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_CD_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_CD_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_CD_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_CD_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_CD_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DSR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DSR_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DSR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DSR_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DSR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DSR_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DTR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DTR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_ON_PA_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DTR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_ON_PB_BIT (heisenbug): Looks like an ETRAX/CRIS serial bit option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_MIXED (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_MIXED (heisenbug): Looks like an ETRAX/CRIS serial choice option, but I can't confirm it exists in any Kconfig tree.
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_NONE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_NONE (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PA (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PA (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PB (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PB (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER2_RI_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_RI_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER2_RI_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_RI_ON_PA_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER2_RI_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER2_RI_ON_PB_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_CD_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_CD_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_CD_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_CD_ON_PA_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_CD_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_CD_ON_PB_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DSR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DSR_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DSR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DSR_ON_PA_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DSR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DSR_ON_PB_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_ON_PA_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_ON_PB_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_MIXED (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_MIXED (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_NONE (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_NONE (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PA (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PA (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PB (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PB (heisenbug): Fits the obscure ETRAX (CRIS) serial pin-mapping options, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_RI_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_RI_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_RI_ON_PA_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_RI_ON_PA_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER3_RI_ON_PB_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER3_RI_ON_PB_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER4_CD_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER4_CD_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER4_DSR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER4_DSR_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER4_DTR_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER4_DTR_BIT (heisenbug): Fits the obscure ETRAX (CRIS) serial bit-assignment naming, but I can't confirm this exact symbol is in a Kconfig file.
+- CONFIG_ETRAX_SER4_RI_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SER4_RI_BIT (heisenbug): I don't recognise this symbol; it may be a ring-indicator option in the old CRIS/ETRAX serial Kconfig, but I can't verify it.
+- CONFIG_ETRAX_SERIAL (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL (leak): Top-level ETRAX serial driver option in the CRIS architecture Kconfig, which was removed in Linux 4.17.
+- CONFIG_ETRAX_SERIAL_FAST_TIMER (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_FAST_TIMER (heisenbug): Fast-timer option of the ETRAX serial driver in the CRIS architecture Kconfig.
+- CONFIG_ETRAX_SERIAL_FLUSH_DMA_FAST (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_FLUSH_DMA_FAST (heisenbug): DMA flush option of the ETRAX serial driver in the CRIS architecture Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0 (race): Enables serial port 0 in the ETRAX serial driver's CRIS architecture Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA0_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_DMA0_OUT (heisenbug): DMA channel choice for serial port 0 output in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA1_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_DMA1_IN (heisenbug): DMA channel choice for serial port 0 input in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA6_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_DMA6_OUT (heisenbug): DMA channel choice for serial port 0 output in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA7_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_DMA7_IN (heisenbug): DMA channel choice for serial port 0 input in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_IN (heisenbug): Non-DMA input choice for serial port 0 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_OUT (heisenbug): Non-DMA output choice for serial port 0 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_232 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_TYPE_232 (heisenbug): RS-232 interface type choice for serial port 0 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_485FD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_TYPE_485FD (heisenbug): RS-485 full-duplex interface type choice for serial port 0 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_485HD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT0_TYPE_485HD (heisenbug): RS-485 half-duplex interface type choice for serial port 0 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1 (race): Enables serial port 1 in the ETRAX serial driver's CRIS architecture Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA4_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_DMA4_OUT (heisenbug): DMA channel choice for serial port 1 output in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA5_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_DMA5_IN (heisenbug): DMA channel choice for serial port 1 input in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA8_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_DMA8_OUT (heisenbug): DMA channel choice for serial port 1 output in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA9_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_DMA9_IN (heisenbug): DMA channel choice for serial port 1 input in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_IN (heisenbug): Non-DMA input choice for serial port 1 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_OUT (heisenbug): Non-DMA output choice for serial port 1 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_232 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_TYPE_232 (heisenbug): RS-232 interface type choice for serial port 1 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_485FD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_TYPE_485FD (heisenbug): RS-485 full-duplex interface type choice for serial port 1 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_485HD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT1_TYPE_485HD (heisenbug): RS-485 half-duplex interface type choice for serial port 1 in the ETRAX CRIS Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT2 (heisenbug): I can't confirm a PORT2 symbol in the ETRAX Kconfig files, so it goes to review.
+- CONFIG_ETRAX_SERIAL_PORT2_DMA2_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_DMA2_OUT (heisenbug): Serial port 2 DMA channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_DMA3_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_DMA3_IN (heisenbug): Serial port 2 DMA input channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_DMA6_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_DMA6_OUT (heisenbug): Serial port 2 DMA output channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_DMA7_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_DMA7_IN (heisenbug): Serial port 2 DMA input channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_IN (heisenbug): Serial port 2 no-DMA input option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_OUT (heisenbug): Serial port 2 no-DMA output option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_232 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_TYPE_232 (heisenbug): Serial port 2 RS-232 type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_485FD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_TYPE_485FD (heisenbug): Serial port 2 RS-485 full-duplex type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_485HD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT2_TYPE_485HD (heisenbug): Serial port 2 RS-485 half-duplex type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3 (heisenbug): Serial port 3 enable option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA2_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA2_OUT (heisenbug): Serial port 3 DMA output channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA3_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA3_IN (heisenbug): Serial port 3 DMA input channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA4_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA4_OUT (heisenbug): Serial port 3 DMA output channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA5_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA5_IN (heisenbug): Serial port 3 DMA input channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA8_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA8_OUT (heisenbug): Serial port 3 DMA output channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_DMA9_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_DMA9_IN (heisenbug): Serial port 3 DMA input channel option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_IN (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_IN (heisenbug): Serial port 3 no-DMA input option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_OUT (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_OUT (heisenbug): Serial port 3 no-DMA output option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_232 (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_TYPE_232 (heisenbug): Serial port 3 RS-232 type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_485FD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_TYPE_485FD (heisenbug): Serial port 3 RS-485 full-duplex type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_485HD (×1): **to the Inbox** as CONFIG_ETRAX_SERIAL_PORT3_TYPE_485HD (heisenbug): Serial port 3 RS-485 half-duplex type option in the CRIS ETRAX drivers Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT4 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4 (heisenbug): Possibly a CRIS ETRAX serial option, but I cannot confirm port 4 exists in the Kconfig.
+- CONFIG_ETRAX_SERIAL_PORT4_DMA9_IN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4_DMA9_IN (heisenbug): Possibly a CRIS ETRAX serial port 4 DMA option, but I cannot confirm it.
+- CONFIG_ETRAX_SERIAL_PORT4_NO_DMA_IN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4_NO_DMA_IN (heisenbug): Possibly a CRIS ETRAX serial port 4 no-DMA option, but I cannot confirm it.
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_232 (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4_TYPE_232 (heisenbug): Possibly a CRIS ETRAX serial port 4 RS-232 option, but I cannot confirm it.
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_485FD (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4_TYPE_485FD (heisenbug): CRIS/ETRAX-specific serial port option; I cannot confirm this exact symbol in the Kconfig tree.
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_485HD (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORT4_TYPE_485HD (heisenbug): CRIS/ETRAX-specific serial port option; I cannot confirm this exact symbol in the Kconfig tree.
+- CONFIG_ETRAX_SERIAL_PORTS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_PORTS (heisenbug): Plausible CRIS/ETRAX serial option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_ETRAX_SERIAL_RX_TIMEOUT_TICKS (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SERIAL_RX_TIMEOUT_TICKS (heisenbug): Plausible CRIS/ETRAX serial tuning option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_ETRAX_SHUTDOWN_BIT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SHUTDOWN_BIT (heisenbug): Plausible CRIS/ETRAX shutdown option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_ETRAX_SOFT_SHUTDOWN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SOFT_SHUTDOWN (heisenbug): Plausible CRIS/ETRAX shutdown option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_ETRAX_SPI_CLK_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_CLK_PIN (heisenbug): Part of the CRIS/ETRAX SPI pin family; I cannot confirm this exact symbol.
+- CONFIG_ETRAX_SPI_CS_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_CS_PIN (heisenbug): Part of the CRIS/ETRAX SPI pin family; I cannot confirm this exact symbol.
+- CONFIG_ETRAX_SPI_DATAIN_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_DATAIN_PIN (heisenbug): Part of the CRIS/ETRAX SPI pin family; I cannot confirm this exact symbol.
+- CONFIG_ETRAX_SPI_DATAOUT_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_DATAOUT_PIN (heisenbug): Part of the CRIS/ETRAX SPI pin family; I cannot confirm this exact symbol.
+- CONFIG_ETRAX_SPI_GPIO (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_GPIO (heisenbug): Plausible CRIS/ETRAX SPI option, but I cannot confirm it in the Kconfig tree.
+- CONFIG_ETRAX_SPI_MMC (×1): **to the Inbox** as CONFIG_ETRAX_SPI_MMC (heisenbug): Believed to be an MMC-over-SPI option in the CRIS/ETRAX Kconfig files, though I cannot cite the exact line.
+- CONFIG_ETRAX_SPI_MMC_BOARD (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_BOARD (heisenbug): Plausible board-selection option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_CD_GPIO_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_CD_GPIO_PIN (heisenbug): Plausible card-detect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_CD_SSER0_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_CD_SSER0_PIN (heisenbug): Plausible card-detect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_CD_SSER1_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_CD_SSER1_PIN (heisenbug): Plausible card-detect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_WP_GPIO_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_WP_GPIO_PIN (heisenbug): Plausible write-protect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_WP_SSER0_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_WP_SSER0_PIN (heisenbug): Plausible write-protect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_MMC_WP_SSER1_PIN (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_MMC_WP_SSER1_PIN (heisenbug): Plausible write-protect pin option in the CRIS/ETRAX SPI MMC family; I cannot confirm it.
+- CONFIG_ETRAX_SPI_SSER0 (×1): **to the Inbox** as CONFIG_ETRAX_SPI_SSER0 (heisenbug): Believed to enable SPI on the SSER0 synchronous serial port in the CRIS/ETRAX Kconfig, though I cannot cite the exact line.
+- CONFIG_ETRAX_SPI_SSER0_DMA (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_SSER0_DMA (heisenbug): Plausible DMA variant of the SSER0 SPI option; I cannot confirm it.
+- CONFIG_ETRAX_SPI_SSER1 (×1): **to the Inbox** as CONFIG_ETRAX_SPI_SSER1 (heisenbug): Believed to enable SPI on the SSER1 synchronous serial port in the CRIS/ETRAX Kconfig, though I cannot cite the exact line.
+- CONFIG_ETRAX_SPI_SSER1_DMA (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_SPI_SSER1_DMA (heisenbug): Plausible DMA variant of the SSER1 SPI option; I cannot confirm it.
+- CONFIG_ETRAX_STREAMCOPROC (×1): **to the Inbox** as CONFIG_ETRAX_STREAMCOPROC (heisenbug): Believed to be the stream coprocessor option in the CRIS/ETRAX Kconfig, though I cannot cite the exact line.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL (×1): **to the Inbox** as CONFIG_ETRAX_SYNCHRONOUS_SERIAL (heisenbug): Believed to be the synchronous serial option in the CRIS/ETRAX Kconfig, though I cannot cite the exact line.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL0_DMA (×1): **to the Inbox** as CONFIG_ETRAX_SYNCHRONOUS_SERIAL0_DMA (heisenbug): Axis ETRAX (CRIS arch) synchronous serial port 0 DMA option in arch/cris Kconfig.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL1_DMA (×1): **to the Inbox** as CONFIG_ETRAX_SYNCHRONOUS_SERIAL1_DMA (heisenbug): Axis ETRAX (CRIS arch) synchronous serial port 1 DMA option in arch/cris Kconfig.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT0 (×1): **to the Inbox** as CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT0 (heisenbug): Axis ETRAX (CRIS arch) synchronous serial port 0 option in arch/cris Kconfig.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT1 (×1): **to the Inbox** as CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT1 (heisenbug): Axis ETRAX (CRIS arch) synchronous serial port 1 option in arch/cris Kconfig.
+- CONFIG_ETRAX_USB_HOST (×1): **to the Inbox** as CONFIG_ETRAX_USB_HOST (race): Axis ETRAX (CRIS arch) USB host controller option in arch/cris Kconfig.
+- CONFIG_ETRAX_USB_HOST_PORT1 (×1): **to the Inbox** as CONFIG_ETRAX_USB_HOST_PORT1 (heisenbug): Axis ETRAX (CRIS arch) USB host port 1 option in arch/cris Kconfig.
+- CONFIG_ETRAX_USB_HOST_PORT2 (×1): **to the Inbox** as CONFIG_ETRAX_USB_HOST_PORT2 (heisenbug): Axis ETRAX (CRIS arch) USB host port 2 option in arch/cris Kconfig.
+- CONFIG_ETRAX_V32_I2C_CLK_PORT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_I2C_CLK_PORT (heisenbug): Plausibly an ETRAX v32 I2C pin option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_V32_I2C_DATA_PORT (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_I2C_DATA_PORT (heisenbug): Plausibly an ETRAX v32 I2C pin option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_V32_LED2G (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_LED2G (heisenbug): Plausibly an ETRAX v32 board LED option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_V32_LED2R (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_LED2R (heisenbug): Plausibly an ETRAX v32 board LED option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_V32_LED3G (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_LED3G (heisenbug): Plausibly an ETRAX v32 board LED option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_V32_LED3R (×1): **to the Inbox** (judge unsure) as CONFIG_ETRAX_V32_LED3R (heisenbug): Plausibly an ETRAX v32 board LED option, but I cannot confirm the exact symbol.
+- CONFIG_ETRAX_VCS_SIM (×1): **to the Inbox** as CONFIG_ETRAX_VCS_SIM (heisenbug): Axis ETRAX (CRIS arch) simulation option in arch/cris Kconfig.
+- CONFIG_ETRAX_VIRTUAL_GPIO (×1): **to the Inbox** as CONFIG_ETRAX_VIRTUAL_GPIO (heisenbug): Axis ETRAX (CRIS arch) virtual GPIO option in arch/cris Kconfig.
+- CONFIG_ETRAX_VIRTUAL_GPIO_INTERRUPT_PA_PIN (×1): **to the Inbox** as CONFIG_ETRAX_VIRTUAL_GPIO_INTERRUPT_PA_PIN (heisenbug): Axis ETRAX (CRIS arch) virtual GPIO interrupt pin option in arch/cris Kconfig.
+- CONFIG_ETRAX_VMEM_SIZE (×1): **to the Inbox** as CONFIG_ETRAX_VMEM_SIZE (heisenbug): Axis ETRAX (CRIS arch) virtual memory size option in arch/cris Kconfig.
+- CONFIG_ETRAX_WATCHDOG (×1): **to the Inbox** as CONFIG_ETRAX_WATCHDOG (race): Axis ETRAX (CRIS arch) watchdog driver option.
+- CONFIG_ETRAX_WATCHDOG_NICE_DOGGY (×1): **to the Inbox** as CONFIG_ETRAX_WATCHDOG_NICE_DOGGY (heisenbug): Real ETRAX watchdog option ("nice doggy" mode) in the CRIS watchdog Kconfig.
+- CONFIG_EUROTECH_WDT (×1): **to the Inbox** as CONFIG_EUROTECH_WDT (heisenbug): Eurotech CPU-1220/1410 watchdog driver option in drivers/watchdog Kconfig.
+- CONFIG_EV64260 (×1): **to the Inbox** as CONFIG_EV64260 (heisenbug): Marvell EV-64260 evaluation board option in the Kconfig tree.
+- CONFIG_EV64360 (×1): **to the Inbox** as CONFIG_EV64360 (heisenbug): Marvell EV-64360 evaluation board option in the Kconfig tree.
+- CONFIG_EVA (×1): **to the Inbox** as CONFIG_EVA (race): MIPS Enhanced Virtual Addressing option in arch/mips Kconfig.
+- CONFIG_EVB_PCI1 (×1): **to the Inbox** (judge unsure) as CONFIG_EVB_PCI1 (heisenbug): Possibly an evaluation-board PCI option, but I do not recognise this symbol.
+- CONFIG_EVENTFD (×1): **to the Inbox** as CONFIG_EVENTFD (leak): Enables the eventfd() system call, defined in init/Kconfig.
+- CONFIG_EVENT_POWER_TRACING_DEPRECATED (×1): **to the Inbox** as CONFIG_EVENT_POWER_TRACING_DEPRECATED (heisenbug): Defined in kernel/trace/Kconfig as a deprecated power event tracing option.
+- CONFIG_EVENT_PROFILE (×1): **to the Inbox** (judge unsure) as CONFIG_EVENT_PROFILE (race): Possibly a historical trace event profiling symbol, but I cannot confirm it exists in the current tree.
+- CONFIG_EVENT_TRACER (×1): **to the Inbox** (judge unsure) as CONFIG_EVENT_TRACER (race): Possibly an older trace event symbol, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_EVENT_TRACE_STARTUP_TEST (×1): **to the Inbox** as CONFIG_EVENT_TRACE_STARTUP_TEST (heisenbug): Defined in kernel/trace/Kconfig to run a selftest on trace events at boot.
+- CONFIG_EVENT_TRACE_TEST_SYSCALLS (×1): **to the Inbox** as CONFIG_EVENT_TRACE_TEST_SYSCALLS (heisenbug): Defined in kernel/trace/Kconfig to run a selftest on syscall trace events.
+- CONFIG_EVENT_TRACING (×1): **to the Inbox** as CONFIG_EVENT_TRACING (leak): Core kernel tracing option in kernel/trace/Kconfig, selected by many other trace options.
+- CONFIG_EVENT_TRACING_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_EVENT_TRACING_TEST (race): I do not recognise this symbol and cannot confirm it is defined in a Kconfig file.
+- CONFIG_EVM (×1): **to the Inbox** as CONFIG_EVM (race): Enables the Extended Verification Module in security/integrity/evm/Kconfig.
+- CONFIG_EVM_ADD_XATTRS (×1): **to the Inbox** as CONFIG_EVM_ADD_XATTRS (heisenbug): EVM option in security/integrity/evm/Kconfig controlling extended attribute handling.
+- CONFIG_EVM_ATTR_FSUUID (×1): **to the Inbox** as CONFIG_EVM_ATTR_FSUUID (heisenbug): EVM option in security/integrity/evm/Kconfig that includes the filesystem UUID in the HMAC.
+- CONFIG_EVM_EXTRA_SMACK_XATTRS (×1): **to the Inbox** as CONFIG_EVM_EXTRA_SMACK_XATTRS (heisenbug): EVM option in security/integrity/evm/Kconfig for additional Smack xattrs.
+- CONFIG_EVM_HMAC_VERSION (×1): **to the Inbox** (judge unsure) as CONFIG_EVM_HMAC_VERSION (race): I cannot confirm this EVM symbol exists in the current Kconfig files.
+- CONFIG_EVM_LOAD_X509 (×1): **to the Inbox** as CONFIG_EVM_LOAD_X509 (heisenbug): EVM option in security/integrity/evm/Kconfig for loading an X.509 certificate.
+- CONFIG_EVM_X509_PATH (×1): **to the Inbox** as CONFIG_EVM_X509_PATH (heisenbug): EVM string option in security/integrity/evm/Kconfig giving the X.509 certificate path.
+- CONFIG_EWRK3 (×1): **to the Inbox** as CONFIG_EWRK3 (heisenbug): Driver option for the DEC EtherWORKS 3 network cards.
+- CONFIG_EXACT_HWERR (×1): **to the Inbox** (judge unsure) as CONFIG_EXACT_HWERR (heisenbug): I do not recognise this symbol and cannot confirm it is defined in a Kconfig file.
+- CONFIG_EXAR_WDT (×1): **to the Inbox** as CONFIG_EXAR_WDT (heisenbug): Watchdog driver option for Exar timers in drivers/watchdog/Kconfig.
+- CONFIG_EXCEPTION_L1_SCRATCH (×1): **to the Inbox** (judge unsure) as CONFIG_EXCEPTION_L1_SCRATCH (heisenbug): Possibly a Blackfin-era symbol, but I cannot confirm it is in the current tree.
+- CONFIG_EXCLUSIVE_SYSTEM_RAM (×1): **to the Inbox** as CONFIG_EXCLUSIVE_SYSTEM_RAM (race): Kernel option for exclusive system RAM access used in the resource and memory code.
+- CONFIG_EXCPT_IRQ_SYSC_L1 (×1): **to the Inbox** (judge unsure) as CONFIG_EXCPT_IRQ_SYSC_L1 (heisenbug): Possibly a Blackfin L1 memory placement symbol, but I cannot confirm it is in the current tree.
+- CONFIG_EXECMEM (×1): **to the Inbox** as CONFIG_EXECMEM (race): Option for the executable memory allocator added to the memory management Kconfig.
+- CONFIG_EXEC_KUNIT_TEST (×1): **to the Inbox** as CONFIG_EXEC_KUNIT_TEST (heisenbug): KUnit test option for the exec code path in the kernel tree.
+- CONFIG_EXFAT_DEBUG_MSG (×1): **to the Inbox** as CONFIG_EXFAT_DEBUG_MSG (heisenbug): Debug message option in fs/exfat/Kconfig.
+- CONFIG_EXFAT_DEFAULT_CODEPAGE (×1): **to the Inbox** as CONFIG_EXFAT_DEFAULT_CODEPAGE (heisenbug): Default codepage option in fs/exfat/Kconfig, defaulting to 437.
+- CONFIG_EXFAT_DEFAULT_IOCHARSET (×1): **to the Inbox** as CONFIG_EXFAT_DEFAULT_IOCHARSET (heisenbug): Default I/O charset option in fs/exfat/Kconfig, defaulting to utf8.
+- CONFIG_EXFAT_DELAYED_SYNC (×1): **to the Inbox** (judge unsure) as CONFIG_EXFAT_DELAYED_SYNC (heisenbug): Unsure whether this exFAT option exists in the current Kconfig tree.
+- CONFIG_EXFAT_DISCARD (×1): **to the Inbox** as CONFIG_EXFAT_DISCARD (race): Enables discard (TRIM) support in the exFAT driver's Kconfig entry.
+- CONFIG_EXFAT_DONT_MOUNT_VFAT (×1): **to the Inbox** (judge unsure) as CONFIG_EXFAT_DONT_MOUNT_VFAT (heisenbug): Cannot confirm this is a Kconfig symbol rather than a module parameter.
+- CONFIG_EXFAT_FS (×1): **to the Inbox** as CONFIG_EXFAT_FS (leak): Enables the exFAT filesystem driver in fs/exfat/Kconfig.
+- CONFIG_EXFAT_KERNEL_DEBUG (×1): **to the Inbox** (judge unsure) as CONFIG_EXFAT_KERNEL_DEBUG (heisenbug): Cannot confirm a Kconfig symbol by this name in the exFAT sources.
+- CONFIG_EXOFS_DEBUG (×1): **to the Inbox** as CONFIG_EXOFS_DEBUG (heisenbug): Debug option for the exofs object-based filesystem's Kconfig.
+- CONFIG_EXOFS_FS (×1): **to the Inbox** as CONFIG_EXOFS_FS (heisenbug): Enables the exofs object-based filesystem in fs/exofs/Kconfig.
+- CONFIG_EXPERIMENTAL (×1): **to the Inbox** (judge unsure) as CONFIG_EXPERIMENTAL (leak): Historically an init prompt option, but unsure whether it still exists in the current tree.
+- CONFIG_EXPERT (×1): **to the Inbox** as CONFIG_EXPERT (leak): Long-standing option in init/Kconfig that unlocks expert configuration choices.
+- CONFIG_EXPOLINE (×1): **to the Inbox** as CONFIG_EXPOLINE (heisenbug): s390 Spectre v2 mitigation (expoline) option in arch/s390/Kconfig.
+- CONFIG_EXPOLINE_AUTO (×1): **to the Inbox** as CONFIG_EXPOLINE_AUTO (heisenbug): s390 expoline mode choice in arch/s390/Kconfig.
+- CONFIG_EXPOLINE_EXTERN (×1): **to the Inbox** as CONFIG_EXPOLINE_EXTERN (heisenbug): s390 expoline mode choice in arch/s390/Kconfig.
+- CONFIG_EXPOLINE_FULL (×1): **to the Inbox** as CONFIG_EXPOLINE_FULL (heisenbug): s390 expoline mode choice in arch/s390/Kconfig.
+- CONFIG_EXPOLINE_MEDIUM (×1): **to the Inbox** (judge unsure) as CONFIG_EXPOLINE_MEDIUM (heisenbug): Unsure whether a MEDIUM expoline mode exists among the s390 choices.
+- CONFIG_EXPOLINE_OFF (×1): **to the Inbox** as CONFIG_EXPOLINE_OFF (heisenbug): s390 expoline mode choice in arch/s390/Kconfig.
+- CONFIG_EXPORTFS (×1): **to the Inbox** as CONFIG_EXPORTFS (race): Export support for filesystems, defined in fs/Kconfig.
+- CONFIG_EXPORTFS_BLOCK_OPS (×1): **to the Inbox** as CONFIG_EXPORTFS_BLOCK_OPS (heisenbug): Block-layout export operations option (for pNFS) in fs/Kconfig.
+- CONFIG_EXPORT_UASM (×1): **to the Inbox** (judge unsure) as CONFIG_EXPORT_UASM (heisenbug): Unsure whether this MIPS-related symbol is defined in a Kconfig file.
+- CONFIG_EXT2_FS (×1): **to the Inbox** as CONFIG_EXT2_FS (leak): Enables the ext2 filesystem in fs/ext2/Kconfig.
+- CONFIG_EXT2_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_EXT2_FS_POSIX_ACL (race): POSIX ACL support option in fs/ext2/Kconfig.
+- CONFIG_EXT2_FS_SECURITY (×1): **to the Inbox** as CONFIG_EXT2_FS_SECURITY (race): Extended security attributes option in fs/ext2/Kconfig.
+- CONFIG_EXT2_FS_XATTR (×1): **to the Inbox** as CONFIG_EXT2_FS_XATTR (race): Extended attributes option in fs/ext2/Kconfig.
+- CONFIG_EXT2_FS_XIP (×1): **to the Inbox** as CONFIG_EXT2_FS_XIP (heisenbug): Execute-in-place option in fs/ext2/Kconfig.
+- CONFIG_EXT3_DEFAULTS_TO_ORDERED (×1): **to the Inbox** as CONFIG_EXT3_DEFAULTS_TO_ORDERED (heisenbug): Ext3 default journaling mode option in its Kconfig entry.
+- CONFIG_EXT3_FS (×1): **to the Inbox** as CONFIG_EXT3_FS (leak): Enables the ext3 filesystem option in fs/ext3 or ext4 Kconfig.
+- CONFIG_EXT3_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_EXT3_FS_POSIX_ACL (race): Defined in fs/ext3/Kconfig in pre-4.x kernels, before ext3 was folded into the ext4 driver.
+- CONFIG_EXT3_FS_SECURITY (×1): **to the Inbox** as CONFIG_EXT3_FS_SECURITY (race): Defined in fs/ext3/Kconfig in pre-4.x kernels for ext3 security xattr support.
+- CONFIG_EXT3_FS_XATTR (×1): **to the Inbox** as CONFIG_EXT3_FS_XATTR (race): Defined in fs/ext3/Kconfig in pre-4.x kernels for ext3 extended attributes.
+- CONFIG_EXT4DEV_COMPAT (×1): **to the Inbox** as CONFIG_EXT4DEV_COMPAT (heisenbug): Existed in the short-lived ext4dev-era fs Kconfig around kernel 2.6.29 to 2.6.31.
+- CONFIG_EXT4DEV_FS (×1): **to the Inbox** as CONFIG_EXT4DEV_FS (heisenbug): The original ext4dev option, defined in fs/Kconfig during the 2.6.29-era development period.
+- CONFIG_EXT4DEV_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_EXT4DEV_FS_POSIX_ACL (heisenbug): POSIX ACL option under the ext4dev-era Kconfig, before the rename to EXT4_FS.
+- CONFIG_EXT4DEV_FS_SECURITY (×1): **to the Inbox** as CONFIG_EXT4DEV_FS_SECURITY (heisenbug): Security xattr option under the ext4dev-era Kconfig, before the rename to EXT4_FS.
+- CONFIG_EXT4DEV_FS_XATTR (×1): **to the Inbox** as CONFIG_EXT4DEV_FS_XATTR (heisenbug): Extended attributes option under the ext4dev-era Kconfig, before the rename to EXT4_FS.
+- CONFIG_EXT4_DEBUG (×1): **to the Inbox** as CONFIG_EXT4_DEBUG (race): Defined in fs/ext4/Kconfig as the ext4 debugging support option.
+- CONFIG_EXT4_ENCRYPTION (×1): **to the Inbox** as CONFIG_EXT4_ENCRYPTION (race): Defined in fs/ext4/Kconfig for ext4 file-based encryption in the 4.x series, before its rename.
+- CONFIG_EXT4_FS (×1): **to the Inbox** as CONFIG_EXT4_FS (npe): The main ext4 filesystem option, defined in fs/ext4/Kconfig and widely known.
+- CONFIG_EXT4_FS_ENCRYPTION (×1): **to the Inbox** as CONFIG_EXT4_FS_ENCRYPTION (race): Defined in fs/ext4/Kconfig as the ext4 encryption option name used in the 4.x series.
+- CONFIG_EXT4_FS_POSIX_ACL (×1): **to the Inbox** as CONFIG_EXT4_FS_POSIX_ACL (race): POSIX ACL option defined in fs/ext4/Kconfig.
+- CONFIG_EXT4_FS_SECURITY (×1): **to the Inbox** as CONFIG_EXT4_FS_SECURITY (race): Security xattr option defined in fs/ext4/Kconfig.
+- CONFIG_EXT4_FS_XATTR (×1): **to the Inbox** as CONFIG_EXT4_FS_XATTR (leak): Extended attributes option defined in fs/ext4/Kconfig, though not often recalled by name.
+- CONFIG_EXT4_KUNIT_TESTS (×1): **to the Inbox** as CONFIG_EXT4_KUNIT_TESTS (heisenbug): KUnit test option defined in fs/ext4/Kconfig in newer kernels.
+- CONFIG_EXT4_USE_FOR_EXT2 (×1): **to the Inbox** as CONFIG_EXT4_USE_FOR_EXT2 (race): Defined in fs/ext4/Kconfig to let the ext4 driver handle ext2 mounts.
+- CONFIG_EXT4_USE_FOR_EXT23 (×1): **to the Inbox** as CONFIG_EXT4_USE_FOR_EXT23 (heisenbug): Older Kconfig option letting the ext4 driver handle ext2 and ext3, defined in fs/ext4/Kconfig.
+- CONFIG_EXTCON (×1): **to the Inbox** as CONFIG_EXTCON (race): Top-level external connector class option defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_ADC_JACK (×1): **to the Inbox** as CONFIG_EXTCON_ADC_JACK (heisenbug): ADC-based jack detection driver option defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_ARIZONA (×1): **to the Inbox** as CONFIG_EXTCON_ARIZONA (heisenbug): Extcon driver for Wolfson/Cirrus Arizona codecs, defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_AXP288 (×1): **to the Inbox** as CONFIG_EXTCON_AXP288 (heisenbug): AXP288 PMIC extcon driver defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_FSA9480 (×1): **to the Inbox** as CONFIG_EXTCON_FSA9480 (heisenbug): FSA9480 USB switch extcon driver defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_GPIO (×1): **to the Inbox** as CONFIG_EXTCON_GPIO (heisenbug): GPIO-based extcon driver defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_INTEL_CHT_WC (×1): **to the Inbox** as CONFIG_EXTCON_INTEL_CHT_WC (heisenbug): Intel Cherry Trail Whiskey Cove extcon driver defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_INTEL_INT3496 (×1): **to the Inbox** as CONFIG_EXTCON_INTEL_INT3496 (heisenbug): Real extcon driver option for the Intel INT3496 ACPI device, defined in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_INTEL_MRFLD (×1): **to the Inbox** as CONFIG_EXTCON_INTEL_MRFLD (heisenbug): Real extcon option for the Intel Merrifield USB PMIC driver in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_LC824206XA (×1): **to the Inbox** as CONFIG_EXTCON_LC824206XA (heisenbug): Real extcon option for the ON Semiconductor LC824206XA USB/charger controller in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX14526 (×1): **to the Inbox** as CONFIG_EXTCON_MAX14526 (heisenbug): Real extcon option for the Maxim MAX14526 USB/charger detector in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX14577 (×1): **to the Inbox** as CONFIG_EXTCON_MAX14577 (heisenbug): Real extcon option for the Maxim MAX14577 MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX3355 (×1): **to the Inbox** as CONFIG_EXTCON_MAX3355 (heisenbug): Real extcon option for the Maxim MAX3355 USB transceiver in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX77693 (×1): **to the Inbox** as CONFIG_EXTCON_MAX77693 (heisenbug): Real extcon option for the Maxim MAX77693 charger/MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX77843 (×1): **to the Inbox** as CONFIG_EXTCON_MAX77843 (heisenbug): Real extcon option for the Maxim MAX77843 MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_MAX8997 (×1): **to the Inbox** as CONFIG_EXTCON_MAX8997 (heisenbug): Real extcon option for the Maxim MAX8997 MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_PALMAS (×1): **to the Inbox** as CONFIG_EXTCON_PALMAS (heisenbug): Real extcon option for the TI Palmas PMIC USB detection in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_PTN5150 (×1): **to the Inbox** as CONFIG_EXTCON_PTN5150 (heisenbug): Real extcon option for the NXP PTN5150 USB Type-C controller in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_QCOM_SPMI_MISC (×1): **to the Inbox** as CONFIG_EXTCON_QCOM_SPMI_MISC (heisenbug): Real extcon option for the Qualcomm SPMI PMIC misc USB driver in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_RT8973A (×1): **to the Inbox** as CONFIG_EXTCON_RT8973A (heisenbug): Real extcon option for the Richtek RT8973A MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_RTK_TYPE_C (×1): **to the Inbox** (judge unsure) as CONFIG_EXTCON_RTK_TYPE_C (heisenbug): Possibly a recent Realtek Type-C extcon driver, but I cannot confirm it is defined in the kernel tree.
+- CONFIG_EXTCON_SM5502 (×1): **to the Inbox** as CONFIG_EXTCON_SM5502 (heisenbug): Real extcon option for the Silicon Mitus SM5502 MUIC in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_USBC_CROS_EC (×1): **to the Inbox** as CONFIG_EXTCON_USBC_CROS_EC (heisenbug): Real extcon option for the ChromeOS EC USB-C driver in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_USBC_TUSB320 (×1): **to the Inbox** as CONFIG_EXTCON_USBC_TUSB320 (heisenbug): Real extcon option for the TI TUSB320 USB Type-C controller in drivers/extcon/Kconfig.
+- CONFIG_EXTCON_USB_GPIO (×1): **to the Inbox** as CONFIG_EXTCON_USB_GPIO (race): Real generic GPIO-based USB extcon option in drivers/extcon/Kconfig.
+- CONFIG_EXTENDED_MODVERSIONS (×1): **to the Inbox** as CONFIG_EXTENDED_MODVERSIONS (race): Real option for extended module versioning in init/Kconfig.
+- CONFIG_EXTRA_FIRMWARE (×1): **to the Inbox** as CONFIG_EXTRA_FIRMWARE (leak): Real option for embedding extra firmware blobs in drivers/base/Kconfig.
+- CONFIG_EXTRA_FIRMWARE_DIR (×1): **to the Inbox** as CONFIG_EXTRA_FIRMWARE_DIR (heisenbug): Real option giving the directory for built-in extra firmware in drivers/base/Kconfig.
+- CONFIG_EXTRA_TARGETS (×1): not an answer: EXTRA_TARGETS is a Kbuild Makefile variable, not a Kconfig symbol.
+- CONFIG_EXT_GROUP_SCHED (×1): **to the Inbox** as CONFIG_EXT_GROUP_SCHED (heisenbug): Real sched_ext option for cgroup-based group scheduling in kernel/sched/Kconfig.
+- CONFIG_EXT_SERIAL_IRQ_LEVEL (×1): **to the Inbox** (judge unsure) as CONFIG_EXT_SERIAL_IRQ_LEVEL (heisenbug): I do not recognise this symbol and cannot confirm it exists in any Kconfig file.
+- CONFIG_EXT_SUB_SCHED (×1): **to the Inbox** (judge unsure) as CONFIG_EXT_SUB_SCHED (heisenbug): Possibly a recent sched_ext sub-scheduler option, but I cannot confirm it is in the tree.
+- CONFIG_EXYNOS4_DEV_AHCI (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_AHCI (heisenbug): Board-support option for Samsung Exynos4 AHCI device registration in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_DEV_DMA (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_DMA (heisenbug): Board-support option for Samsung Exynos4 DMA device registration in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_DEV_DWMCI (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_DWMCI (heisenbug): Board-support option for the Exynos4 DesignWare MMC controller device in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_DEV_PD (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_PD (heisenbug): Board-support option for Exynos4 power-domain device registration in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_DEV_SYSMMU (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_SYSMMU (heisenbug): Board-support option for the Exynos4 System MMU device in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_DEV_USB_OHCI (×1): **to the Inbox** as CONFIG_EXYNOS4_DEV_USB_OHCI (heisenbug): Board-support option for the Exynos4 USB OHCI device in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_MCT (×1): **to the Inbox** as CONFIG_EXYNOS4_MCT (heisenbug): Exynos4 Multi-Core Timer option in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS4_SDHCI_CH0_8BIT (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS4_SDHCI_CH0_8BIT (heisenbug): I recall an 8-bit bus option for SDHCI channel 0 on Exynos4 but cannot confirm the exact symbol.
+- CONFIG_EXYNOS4_SDHCI_CH2_8BIT (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS4_SDHCI_CH2_8BIT (heisenbug): I recall an 8-bit bus option for SDHCI channel 2 on Exynos4 but cannot confirm the exact symbol.
+- CONFIG_EXYNOS4_SETUP_FIMC (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_FIMC (heisenbug): Exynos4 camera (FIMC) setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_FIMD0 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_FIMD0 (heisenbug): Exynos4 display controller (FIMD0) setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C1 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C1 (heisenbug): Exynos4 I2C channel 1 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C2 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C2 (heisenbug): Exynos4 I2C channel 2 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C3 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C3 (heisenbug): Exynos4 I2C channel 3 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C4 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C4 (heisenbug): Exynos4 I2C channel 4 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C5 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C5 (heisenbug): Exynos4 I2C channel 5 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C6 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C6 (heisenbug): Exynos4 I2C channel 6 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_I2C7 (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_I2C7 (heisenbug): Exynos4 I2C channel 7 setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_KEYPAD (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_KEYPAD (heisenbug): Exynos4 keypad setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_SDHCI (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_SDHCI (heisenbug): Exynos4 SDHCI setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_SDHCI_GPIO (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_SDHCI_GPIO (heisenbug): Exynos4 SDHCI GPIO setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_SPI (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_SPI (heisenbug): Exynos4 SPI setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS4_SETUP_USB_PHY (×1): **to the Inbox** as CONFIG_EXYNOS4_SETUP_USB_PHY (heisenbug): Exynos4 USB PHY setup option in the Samsung platform Kconfig.
+- CONFIG_EXYNOS5420_MCPM (×1): **to the Inbox** as CONFIG_EXYNOS5420_MCPM (heisenbug): Exynos5420 multi-cluster power management option in the ARM mach-exynos Kconfig.
+- CONFIG_EXYNOS5422_DMC (×1): **to the Inbox** as CONFIG_EXYNOS5422_DMC (heisenbug): Exynos5422 dynamic memory controller devfreq option in the kernel's devfreq Kconfig.
+- CONFIG_EXYNOS_3250_COMMON_CLK (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_3250_COMMON_CLK (heisenbug): I cannot confirm this symbol exists in the Samsung clock Kconfig files.
+- CONFIG_EXYNOS_4_COMMON_CLK (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_4_COMMON_CLK (heisenbug): I cannot confirm this symbol exists in the Samsung clock Kconfig files.
+- CONFIG_EXYNOS_5250_COMMON_CLK (×1): **to the Inbox** as CONFIG_EXYNOS_5250_COMMON_CLK (heisenbug): Exynos5250 common clock option in drivers/clk/samsung Kconfig.
+- CONFIG_EXYNOS_5260_COMMON_CLK (×1): **to the Inbox** as CONFIG_EXYNOS_5260_COMMON_CLK (heisenbug): Exynos5260 common clock option in drivers/clk/samsung Kconfig.
+- CONFIG_EXYNOS_5410_COMMON_CLK (×1): **to the Inbox** as CONFIG_EXYNOS_5410_COMMON_CLK (heisenbug): Exynos5410 common clock option in drivers/clk/samsung Kconfig.
+- CONFIG_EXYNOS_5420_COMMON_CLK (×1): **to the Inbox** as CONFIG_EXYNOS_5420_COMMON_CLK (heisenbug): Exynos5420 common clock option in drivers/clk/samsung Kconfig.
+- CONFIG_EXYNOS_ACPM_CLK (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_ACPM_CLK (heisenbug): I cannot confirm this ACPM clock symbol exists in the kernel tree.
+- CONFIG_EXYNOS_ACPM_PROTOCOL (×1): **to the Inbox** as CONFIG_EXYNOS_ACPM_PROTOCOL (heisenbug): Exynos ACPM protocol driver option under drivers/firmware/samsung.
+- CONFIG_EXYNOS_ACPM_THERMAL (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_ACPM_THERMAL (heisenbug): I cannot confirm this ACPM thermal symbol exists in the kernel tree.
+- CONFIG_EXYNOS_ADC (×1): **to the Inbox** as CONFIG_EXYNOS_ADC (race): Exynos ADC driver option in drivers/iio/adc Kconfig.
+- CONFIG_EXYNOS_ARM64_COMMON_CLK (×1): **to the Inbox** as CONFIG_EXYNOS_ARM64_COMMON_CLK (heisenbug): Exynos ARM64 common clock option in drivers/clk/samsung Kconfig.
+- CONFIG_EXYNOS_ASV (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_ASV (heisenbug): I cannot confirm this adaptive-supply symbol exists in the kernel tree.
+- CONFIG_EXYNOS_ASV_ARM (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_ASV_ARM (heisenbug): I cannot confirm this adaptive-supply symbol exists in the kernel tree.
+- CONFIG_EXYNOS_ATAGS (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_ATAGS (heisenbug): I cannot confirm this ATAGS symbol exists in the kernel tree.
+- CONFIG_EXYNOS_AUDSS_CLK_CON (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_AUDSS_CLK_CON (heisenbug): I cannot confirm this audio subsystem clock symbol exists in the kernel tree.
+- CONFIG_EXYNOS_CHIPID (×1): **to the Inbox** as CONFIG_EXYNOS_CHIPID (heisenbug): Exynos chip ID driver option in drivers/soc/samsung Kconfig.
+- CONFIG_EXYNOS_CLKOUT (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_CLKOUT (heisenbug): I cannot confirm this clock output symbol exists in the kernel tree.
+- CONFIG_EXYNOS_CPU_SUSPEND (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_CPU_SUSPEND (heisenbug): I cannot confirm this CPU suspend symbol exists in the kernel tree.
+- CONFIG_EXYNOS_DEV_DMA (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_DEV_DMA (heisenbug): I cannot confirm this device-support symbol exists in the kernel tree.
+- CONFIG_EXYNOS_DEV_DRM (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_DEV_DRM (heisenbug): I cannot confirm this device-support symbol exists in the kernel tree.
+- CONFIG_EXYNOS_DEV_SYSMMU (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_DEV_SYSMMU (heisenbug): I cannot confirm this device-support symbol exists in the kernel tree.
+- CONFIG_EXYNOS_DP (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_DP (heisenbug): I cannot confirm this DisplayPort symbol exists in the kernel tree.
+- CONFIG_EXYNOS_IOMMU (×1): **to the Inbox** as CONFIG_EXYNOS_IOMMU (leak): Exynos System MMU IOMMU driver option in drivers/iommu Kconfig.
+- CONFIG_EXYNOS_IOMMU_DEBUG (×1): **to the Inbox** as CONFIG_EXYNOS_IOMMU_DEBUG (heisenbug): Debug option for the Exynos IOMMU driver in drivers/iommu Kconfig.
+- CONFIG_EXYNOS_IRQ_COMBINER (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_IRQ_COMBINER (heisenbug): I cannot confirm this interrupt combiner symbol exists in the kernel tree.
+- CONFIG_EXYNOS_LCD_S6E8AX0 (×1): **to the Inbox** as CONFIG_EXYNOS_LCD_S6E8AX0 (heisenbug): Kconfig symbol for the Samsung S6E8AX0 LCD panel driver in the Exynos display code, though it may have been removed from recent trees.
+- CONFIG_EXYNOS_MBOX (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_MBOX (heisenbug): I cannot confirm this Exynos mailbox symbol exists in the kernel tree.
+- CONFIG_EXYNOS_MCPM (×1): **to the Inbox** as CONFIG_EXYNOS_MCPM (heisenbug): Kconfig option enabling multi-cluster power management support for Exynos ARM platforms.
+- CONFIG_EXYNOS_MIPI_DSI (×1): **to the Inbox** as CONFIG_EXYNOS_MIPI_DSI (leak): Kconfig option for the Exynos MIPI DSI display interface driver.
+- CONFIG_EXYNOS_PMU (×1): **to the Inbox** as CONFIG_EXYNOS_PMU (race): Kconfig option for the Exynos Power Management Unit support.
+- CONFIG_EXYNOS_PMU_ARM_DRIVERS (×1): **to the Inbox** as CONFIG_EXYNOS_PMU_ARM_DRIVERS (heisenbug): Kconfig option enabling ARM-side drivers that use the Exynos PMU.
+- CONFIG_EXYNOS_PM_DOMAINS (×1): **to the Inbox** as CONFIG_EXYNOS_PM_DOMAINS (race): Kconfig option for Exynos power domain support in the generic PM domain framework.
+- CONFIG_EXYNOS_REGULATOR_COUPLER (×1): **to the Inbox** as CONFIG_EXYNOS_REGULATOR_COUPLER (heisenbug): Kconfig option for the Exynos regulator coupler driver.
+- CONFIG_EXYNOS_SETUP_SPI (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_SETUP_SPI (heisenbug): I cannot confirm this Exynos SPI setup symbol exists in the kernel tree.
+- CONFIG_EXYNOS_SROM (×1): **to the Inbox** as CONFIG_EXYNOS_SROM (heisenbug): Kconfig option for the Exynos static memory (SROM) controller driver.
+- CONFIG_EXYNOS_THERMAL (×1): **to the Inbox** as CONFIG_EXYNOS_THERMAL (race): Kconfig option for the Exynos thermal management driver.
+- CONFIG_EXYNOS_THERMAL_CORE (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_THERMAL_CORE (heisenbug): I cannot confirm this Exynos thermal core symbol exists in the kernel tree.
+- CONFIG_EXYNOS_THERMAL_EMUL (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_THERMAL_EMUL (heisenbug): I cannot confirm this Exynos thermal emulation symbol exists in the kernel tree.
+- CONFIG_EXYNOS_USI (×1): **to the Inbox** as CONFIG_EXYNOS_USI (race): Kconfig option for the Exynos Universal Serial Interface (USI) driver.
+- CONFIG_EXYNOS_VIDEO (×1): **to the Inbox** (judge unsure) as CONFIG_EXYNOS_VIDEO (heisenbug): I cannot confirm this Exynos video symbol exists in the kernel tree.
+- CONFIG_EYEQ (×1): **to the Inbox** as CONFIG_EYEQ (heisenbug): Kconfig option for the Mobileye EyeQ interrupt controller support.
+- CONFIG_EZCHIP_NPS_MANAGEMENT_ENET (×1): **to the Inbox** as CONFIG_EZCHIP_NPS_MANAGEMENT_ENET (heisenbug): Kconfig option for the EZchip NPS management Ethernet driver.
+- CONFIG_EZNPS_GIC (×1): **to the Inbox** as CONFIG_EZNPS_GIC (heisenbug): Kconfig option for the interrupt controller on the EZchip NPS platform.
+- CONFIG_EZNPS_MEM_ERROR_ALIGN (×1): **to the Inbox** (judge unsure) as CONFIG_EZNPS_MEM_ERROR_ALIGN (heisenbug): I cannot confirm this EZchip NPS memory symbol exists in the kernel tree.
+- CONFIG_EZNPS_MTM_EXT (×1): **to the Inbox** as CONFIG_EZNPS_MTM_EXT (heisenbug): Kconfig option for the EZchip NPS multi-threading memory extension.
+- CONFIG_EZNPS_SHARED_AUX_REGS (×1): **to the Inbox** as CONFIG_EZNPS_SHARED_AUX_REGS (heisenbug): Kconfig option for shared auxiliary registers on the EZchip NPS platform.
+- CONFIG_EZX_PCAP (×1): **to the Inbox** as CONFIG_EZX_PCAP (heisenbug): Kconfig option for the Motorola EZX PCAP power management IC driver.
+- CONFIG_K210_SYSCTL (×1): **to the Inbox** as CONFIG_K210_SYSCTL (race): Kconfig option for the Kendryte K210 system controller driver.
+- CONFIG_K3_RTI_WATCHDOG (×1): **to the Inbox** as CONFIG_K3_RTI_WATCHDOG (heisenbug): Kconfig option for the TI K3 real-time interrupt watchdog driver.
+- CONFIG_K3_THERMAL (×1): **to the Inbox** (judge unsure) as CONFIG_K3_THERMAL (heisenbug): I cannot confirm this TI K3 thermal symbol exists in the kernel tree.
+- CONFIG_KALLSYMS_ABSOLUTE_PERCPU (×1): **to the Inbox** as CONFIG_KALLSYMS_ABSOLUTE_PERCPU (heisenbug): Real kallsyms option in init/Kconfig for absolute per-CPU symbol addresses.
+- CONFIG_KALLSYMS_ALL (×1): **to the Inbox** as CONFIG_KALLSYMS_ALL (race): Real option in init/Kconfig that includes all symbols in kallsyms.
+- CONFIG_KALLSYMS_BASE_RELATIVE (×1): **to the Inbox** as CONFIG_KALLSYMS_BASE_RELATIVE (heisenbug): Real init/Kconfig option that stores kallsyms addresses relative to a base.
+- CONFIG_KALLSYMS_EXTRA_PASS (×1): **to the Inbox** as CONFIG_KALLSYMS_EXTRA_PASS (heisenbug): Real init/Kconfig debugging option that adds an extra kallsyms generation pass.
+- CONFIG_KALLSYMS_SELFTEST (×1): **to the Inbox** as CONFIG_KALLSYMS_SELFTEST (heisenbug): Real kernel option that enables the kallsyms self-test.
+- CONFIG_KARMA_PARTITION (×1): not an answer: No such kernel symbol is known; it appears to be invented.
+- CONFIG_KASAN_EXTRA (×1): **to the Inbox** (judge unsure) as CONFIG_KASAN_EXTRA (heisenbug): Unclear whether a bare KASAN_EXTRA symbol exists; KASAN_EXTRA_INFO does.
+- CONFIG_KASAN_EXTRA_INFO (×1): **to the Inbox** as CONFIG_KASAN_EXTRA_INFO (heisenbug): Real lib/Kconfig.kasan option that adds extra allocation and free info to KASAN reports.
+- CONFIG_KASAN_GENERIC (×1): **to the Inbox** as CONFIG_KASAN_GENERIC (race): Real lib/Kconfig.kasan option selecting the generic KASAN mode.
+- CONFIG_KASAN_HW_TAGS (×1): **to the Inbox** as CONFIG_KASAN_HW_TAGS (race): Real lib/Kconfig.kasan option for hardware tag-based KASAN.
+- CONFIG_KASAN_INLINE (×1): **to the Inbox** as CONFIG_KASAN_INLINE (race): Real lib/Kconfig.kasan option for inline instrumentation mode.
+- CONFIG_KASAN_KUNIT_TEST (×1): **to the Inbox** as CONFIG_KASAN_KUNIT_TEST (heisenbug): Real lib/Kconfig.kasan option for KASAN's KUnit test suite.
+- CONFIG_KASAN_MODULE_TEST (×1): **to the Inbox** as CONFIG_KASAN_MODULE_TEST (heisenbug): Real lib/Kconfig.kasan option for the KASAN module test.
+- CONFIG_KASAN_OUTLINE (×1): **to the Inbox** as CONFIG_KASAN_OUTLINE (race): Real lib/Kconfig.kasan option for outline instrumentation mode.
+- CONFIG_KASAN_S390_4_LEVEL_PAGING (×1): **to the Inbox** as CONFIG_KASAN_S390_4_LEVEL_PAGING (heisenbug): Real lib/Kconfig.kasan option for KASAN on s390 with 4-level paging.
+- CONFIG_KASAN_SHADOW_OFFSET (×1): **to the Inbox** as CONFIG_KASAN_SHADOW_OFFSET (heisenbug): Real lib/Kconfig.kasan symbol for the KASAN shadow memory offset.
+- CONFIG_KASAN_STACK (×1): **to the Inbox** as CONFIG_KASAN_STACK (race): Real lib/Kconfig.kasan option for stack instrumentation.
+- CONFIG_KASAN_STACK_ENABLE (×1): **to the Inbox** (judge unsure) as CONFIG_KASAN_STACK_ENABLE (heisenbug): Unclear whether this is a Kconfig symbol; it may be a Makefile variable.
+- CONFIG_KASAN_SW_TAGS (×1): **to the Inbox** as CONFIG_KASAN_SW_TAGS (race): Real lib/Kconfig.kasan option for software tag-based KASAN.
+- CONFIG_KASAN_SW_TAGS_IDENTIFY (×1): **to the Inbox** as CONFIG_KASAN_SW_TAGS_IDENTIFY (heisenbug): Real lib/Kconfig.kasan option for identifying memory corruption in SW_TAGS mode.
+- CONFIG_KASAN_TAGS_IDENTIFY (×1): **to the Inbox** (judge unsure) as CONFIG_KASAN_TAGS_IDENTIFY (heisenbug): Unclear whether this older name exists; KASAN_SW_TAGS_IDENTIFY is the known symbol.
+- CONFIG_KASAN_VMALLOC (×1): **to the Inbox** as CONFIG_KASAN_VMALLOC (race): Real lib/Kconfig.kasan option enabling KASAN checks for vmalloc memory.
+- CONFIG_KCORE_AOUT (×1): **to the Inbox** (judge unsure) as CONFIG_KCORE_AOUT (heisenbug): Unclear whether this symbol exists in the current kernel tree.
+- CONFIG_KCORE_ELF (×1): **to the Inbox** (judge unsure) as CONFIG_KCORE_ELF (heisenbug): Unclear whether this symbol exists in the current kernel tree.
+- CONFIG_KCOV_ENABLE_COMPARISONS (×1): **to the Inbox** as CONFIG_KCOV_ENABLE_COMPARISONS (heisenbug): Real kernel Kconfig option enabling comparison tracing for KCOV.
+- CONFIG_KCOV_INSTRUMENT_ALL (×1): **to the Inbox** as CONFIG_KCOV_INSTRUMENT_ALL (race): Kernel KCOV option controlling instrumentation of all code, defined in the kernel's Kconfig files.
+- CONFIG_KCOV_IRQ_AREA_SIZE (×1): **to the Inbox** as CONFIG_KCOV_IRQ_AREA_SIZE (heisenbug): Kernel KCOV option setting the per-CPU interrupt coverage buffer size, defined in Kconfig.
+- CONFIG_KCOV_SELFTEST (×1): **to the Inbox** (judge unsure) as CONFIG_KCOV_SELFTEST (heisenbug): I am not certain this KCOV selftest symbol exists in the kernel's Kconfig files.
+- CONFIG_KCSAN_ASSUME_PLAIN_WRITES_ATOMIC (×1): **to the Inbox** as CONFIG_KCSAN_ASSUME_PLAIN_WRITES_ATOMIC (heisenbug): KCSAN option treating plain writes as atomic, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_DEBUG (×1): **to the Inbox** as CONFIG_KCSAN_DEBUG (race): KCSAN option enabling debug output, defined in the kernel's KCSAN Kconfig.
+- CONFIG_KCSAN_DELAY_RANDOMIZE (×1): **to the Inbox** as CONFIG_KCSAN_DELAY_RANDOMIZE (heisenbug): KCSAN option randomizing watchpoint delay, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_EARLY_ENABLE (×1): **to the Inbox** as CONFIG_KCSAN_EARLY_ENABLE (race): KCSAN option enabling the sanitizer early during boot, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_IGNORE_ATOMICS (×1): **to the Inbox** as CONFIG_KCSAN_IGNORE_ATOMICS (heisenbug): KCSAN option to ignore atomic accesses when checking for races, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_INTERRUPT_WATCHER (×1): **to the Inbox** as CONFIG_KCSAN_INTERRUPT_WATCHER (heisenbug): KCSAN option enabling watchpoints in interrupts, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_KCOV_BROKEN (×1): **to the Inbox** as CONFIG_KCSAN_KCOV_BROKEN (heisenbug): KCSAN workaround symbol for its incompatibility with KCOV, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_KUNIT_TEST (×1): **to the Inbox** as CONFIG_KCSAN_KUNIT_TEST (heisenbug): KCSAN option building its KUnit test suite, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_NUM_WATCHPOINTS (×1): **to the Inbox** as CONFIG_KCSAN_NUM_WATCHPOINTS (race): KCSAN option setting the number of watchpoints, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_PERMISSIVE (×1): **to the Inbox** as CONFIG_KCSAN_PERMISSIVE (heisenbug): KCSAN option relaxing race reporting rules, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_REPORT_ONCE_IN_MS (×1): **to the Inbox** as CONFIG_KCSAN_REPORT_ONCE_IN_MS (heisenbug): KCSAN option rate-limiting race reports, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_REPORT_RACE_UNKNOWN_ORIGIN (×1): **to the Inbox** as CONFIG_KCSAN_REPORT_RACE_UNKNOWN_ORIGIN (heisenbug): KCSAN option controlling reports of races with unknown origin, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_REPORT_VALUE_CHANGE_ONLY (×1): **to the Inbox** as CONFIG_KCSAN_REPORT_VALUE_CHANGE_ONLY (heisenbug): KCSAN option reporting races only when a value changes, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_SELFTEST (×1): **to the Inbox** (judge unsure) as CONFIG_KCSAN_SELFTEST (heisenbug): I am not certain this KCSAN selftest symbol exists in the kernel's Kconfig files.
+- CONFIG_KCSAN_SKIP_WATCH (×1): **to the Inbox** as CONFIG_KCSAN_SKIP_WATCH (race): KCSAN option setting the watchpoint skip interval, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_SKIP_WATCH_RANDOMIZE (×1): **to the Inbox** as CONFIG_KCSAN_SKIP_WATCH_RANDOMIZE (heisenbug): KCSAN option randomizing the watchpoint skip interval, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_STRICT (×1): **to the Inbox** as CONFIG_KCSAN_STRICT (race): KCSAN option enabling strict race detection rules, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_KCSAN_TEST (heisenbug): I am not certain this KCSAN test symbol exists in the kernel's Kconfig files.
+- CONFIG_KCSAN_UDELAY_INTERRUPT (×1): **to the Inbox** as CONFIG_KCSAN_UDELAY_INTERRUPT (heisenbug): KCSAN option setting the delay for interrupt contexts, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_UDELAY_TASK (×1): **to the Inbox** as CONFIG_KCSAN_UDELAY_TASK (heisenbug): KCSAN option setting the delay for task contexts, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_VERBOSE (×1): **to the Inbox** as CONFIG_KCSAN_VERBOSE (race): KCSAN option enabling verbose reporting, defined in lib/Kconfig.kcsan.
+- CONFIG_KCSAN_WEAK_MEMORY (×1): **to the Inbox** as CONFIG_KCSAN_WEAK_MEMORY (heisenbug): KCSAN option enabling weak memory model checking, defined in lib/Kconfig.kcsan.
+- CONFIG_KDB_CONTINUE_CATASTROPHIC (×1): **to the Inbox** as CONFIG_KDB_CONTINUE_CATASTROPHIC (heisenbug): Defined in kernel/debug/kdb/Kconfig as a kdb integer option.
+- CONFIG_KDB_DEFAULT_ENABLE (×1): **to the Inbox** as CONFIG_KDB_DEFAULT_ENABLE (heisenbug): Defined in kernel/debug/kdb/Kconfig for the kdb default enable mask.
+- CONFIG_KDB_KEYBOARD (×1): **to the Inbox** as CONFIG_KDB_KEYBOARD (race): Defined in kernel/debug/kdb/Kconfig to enable keyboard input for kdb.
+- CONFIG_KEBA_CP500 (×1): **to the Inbox** (judge unsure) as CONFIG_KEBA_CP500 (heisenbug): Keba driver name that I believe exists but cannot confirm in the Kconfig tree.
+- CONFIG_KEBA_LAN9252 (×1): **to the Inbox** (judge unsure) as CONFIG_KEBA_LAN9252 (heisenbug): Keba driver name I do not recognise well enough to confirm in the Kconfig tree.
+- CONFIG_KEEMBAY_WATCHDOG (×1): **to the Inbox** as CONFIG_KEEMBAY_WATCHDOG (heisenbug): Intel Keem Bay SoC watchdog driver option in drivers/watchdog/Kconfig.
+- CONFIG_KEMPLD_WDT (×1): **to the Inbox** as CONFIG_KEMPLD_WDT (heisenbug): Kontron PLD watchdog driver option in drivers/watchdog/Kconfig.
+- CONFIG_KERNELBASE (×1): not an answer: Not a Kconfig symbol in the kernel tree; it resembles a Windows DLL name.
+- CONFIG_KERNELVERSION (×1): not an answer: KERNELVERSION is a Makefile variable, not a Kconfig symbol.
+- CONFIG_KERNEL_4M_PAGES (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_4M_PAGES (heisenbug): Page-size style name I cannot confirm exists in any Kconfig file.
+- CONFIG_KERNEL_ABI_CALL0 (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_ABI_CALL0 (heisenbug): Resembles Xtensa call0 ABI options, but I cannot confirm this exact symbol.
+- CONFIG_KERNEL_ABI_DEFAULT (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_ABI_DEFAULT (heisenbug): Plausible ABI option name that I cannot confirm in any Kconfig file.
+- CONFIG_KERNEL_BASE_ADDR (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_BASE_ADDR (race): Possibly an architecture-specific load address option; I cannot confirm it.
+- CONFIG_KERNEL_BZIP2 (×1): **to the Inbox** as CONFIG_KERNEL_BZIP2 (race): Kernel compression option in init/Kconfig for bzip2 images.
+- CONFIG_KERNEL_COMMAND (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_COMMAND (heisenbug): The usual option is CMDLINE; I cannot confirm a KERNEL_COMMAND symbol.
+- CONFIG_KERNEL_DEBUGGER (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_DEBUGGER (heisenbug): Plausible debugger option name that I cannot confirm in Kconfig.
+- CONFIG_KERNEL_ELF (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_ELF (heisenbug): Possibly an ELF-related option; I cannot confirm this symbol.
+- CONFIG_KERNEL_GZIP (×1): **to the Inbox** as CONFIG_KERNEL_GZIP (npe): Kernel compression option in init/Kconfig for gzip images, the default choice.
+- CONFIG_KERNEL_HALF_GIGS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_HALF_GIGS (heisenbug): Unusual name I do not recognise and cannot confirm.
+- CONFIG_KERNEL_HEADER_TEST (×1): **to the Inbox** as CONFIG_KERNEL_HEADER_TEST (heisenbug): Option in lib/Kconfig.debug or init/Kconfig enabling header compile tests.
+- CONFIG_KERNEL_IMAGE_BASE (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_IMAGE_BASE (heisenbug): Plausible load-address option name that I cannot confirm in Kconfig.
+- CONFIG_KERNEL_LOAD_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_LOAD_ADDRESS (race): Possibly an architecture-specific load address option; I cannot confirm it.
+- CONFIG_KERNEL_LZ4 (×1): **to the Inbox** as CONFIG_KERNEL_LZ4 (race): Kernel compression option in init/Kconfig for LZ4 images.
+- CONFIG_KERNEL_LZMA (×1): **to the Inbox** as CONFIG_KERNEL_LZMA (race): Kernel compression option in init/Kconfig for LZMA images.
+- CONFIG_KERNEL_LZO (×1): **to the Inbox** as CONFIG_KERNEL_LZO (race): Kernel compression option in init/Kconfig for LZO images.
+- CONFIG_KERNEL_MODE_NEON (×1): **to the Inbox** as CONFIG_KERNEL_MODE_NEON (race): Defined in arch/arm64/Kconfig as a bool option enabling NEON use in kernel mode.
+- CONFIG_KERNEL_NOBP (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_NOBP (heisenbug): I do not recognise this symbol in the kernel Kconfig files.
+- CONFIG_KERNEL_PAD (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_PAD (heisenbug): I do not recognise this symbol in the kernel Kconfig files.
+- CONFIG_KERNEL_PL (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_PL (heisenbug): I do not recognise this symbol in the kernel Kconfig files.
+- CONFIG_KERNEL_RAM_BASE_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_RAM_BASE_ADDRESS (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_STACK_ORDER (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_STACK_ORDER (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_START (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_START (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_START_BOOL (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_START_BOOL (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_TEXT_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_TEXT_ADDRESS (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_UNCOMPRESSED (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_UNCOMPRESSED (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_VIRTUAL_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_VIRTUAL_ADDRESS (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_XZ (×1): **to the Inbox** as CONFIG_KERNEL_XZ (npe): Defined in init/Kconfig as the XZ compression choice for the kernel image.
+- CONFIG_KERNEL_ZIMAGE_BASE_ADDRESS (×1): **to the Inbox** (judge unsure) as CONFIG_KERNEL_ZIMAGE_BASE_ADDRESS (heisenbug): I cannot confirm this symbol exists in the kernel Kconfig files.
+- CONFIG_KERNEL_ZSTD (×1): **to the Inbox** as CONFIG_KERNEL_ZSTD (leak): Defined in init/Kconfig as the Zstandard compression choice for the kernel image.
+- CONFIG_KEXEC_BZIMAGE_VERIFY_SIG (×1): **to the Inbox** as CONFIG_KEXEC_BZIMAGE_VERIFY_SIG (heisenbug): Defined in arch/x86/Kconfig for signature verification of bzImage kexec loads.
+- CONFIG_KEXEC_CORE (×1): **to the Inbox** as CONFIG_KEXEC_CORE (leak): Defined in kernel/Kconfig.kexec as the core kexec support option.
+- CONFIG_KEXEC_ELF (×1): **to the Inbox** as CONFIG_KEXEC_ELF (heisenbug): Defined in kernel/Kconfig.kexec as support for loading ELF kexec images.
+- CONFIG_KEXEC_FILE (×1): **to the Inbox** as CONFIG_KEXEC_FILE (leak): Defined in kernel/Kconfig.kexec as the file-based kexec_file_load option.
+- CONFIG_KEXEC_HANDOVER (×1): **to the Inbox** as CONFIG_KEXEC_HANDOVER (race): Defined in kernel/Kconfig.kexec as the Kexec Handover feature option.
+- CONFIG_KEXEC_HANDOVER_DEBUG (×1): **to the Inbox** as CONFIG_KEXEC_HANDOVER_DEBUG (heisenbug): Debug option that accompanies the Kexec Handover feature in the kernel Kconfig.
+- CONFIG_KEXEC_HANDOVER_DEBUGFS (×1): **to the Inbox** as CONFIG_KEXEC_HANDOVER_DEBUGFS (heisenbug): DebugFS companion option for the Kexec Handover feature in the kernel Kconfig.
+- CONFIG_KEXEC_HANDOVER_ENABLE_DEFAULT (×1): **to the Inbox** (judge unsure) as CONFIG_KEXEC_HANDOVER_ENABLE_DEFAULT (heisenbug): I cannot confirm this exact symbol, though it resembles the Kexec Handover options.
+- CONFIG_KEXEC_IMAGE_VERIFY_SIG (×1): **to the Inbox** as CONFIG_KEXEC_IMAGE_VERIFY_SIG (heisenbug): Defined in the arch Kconfig files as signature verification for kexec image loads.
+- CONFIG_KEXEC_JUMP (×1): **to the Inbox** as CONFIG_KEXEC_JUMP (heisenbug): Defined in kernel/Kconfig.kexec as the kexec jump option for returning to the original kernel.
+- CONFIG_KEXEC_SIG (×1): **to the Inbox** as CONFIG_KEXEC_SIG (race): Defined in the arch Kconfig files as signature verification for kexec loaded kernels.
+- CONFIG_KEXEC_SIG_FORCE (×1): **to the Inbox** as CONFIG_KEXEC_SIG_FORCE (race): Defined in kernel/Kconfig.kexec to force signature verification for kexec images.
+- CONFIG_KEXEC_VERIFY_SIG (×1): **to the Inbox** as CONFIG_KEXEC_VERIFY_SIG (leak): Defined in kernel/Kconfig.kexec to enable signature verification for kexec images.
+- CONFIG_KEYBOARD_98KBD (×1): **to the Inbox** as CONFIG_KEYBOARD_98KBD (heisenbug): Defined in drivers/input/keyboard/Kconfig for the NEC PC-98 keyboard driver.
+- CONFIG_KEYBOARD_AAED2000 (×1): **to the Inbox** as CONFIG_KEYBOARD_AAED2000 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the AAED-2000 keypad driver.
+- CONFIG_KEYBOARD_ADC (×1): **to the Inbox** as CONFIG_KEYBOARD_ADC (race): Defined in drivers/input/keyboard/Kconfig for ADC-connected keypads.
+- CONFIG_KEYBOARD_ADP5520 (×1): **to the Inbox** as CONFIG_KEYBOARD_ADP5520 (race): Defined in drivers/input/keyboard/Kconfig for the ADP5520 keypad driver.
+- CONFIG_KEYBOARD_ADP5585 (×1): **to the Inbox** as CONFIG_KEYBOARD_ADP5585 (race): Defined in drivers/input/keyboard/Kconfig for the ADP5585 keypad driver.
+- CONFIG_KEYBOARD_ADP5588 (×1): **to the Inbox** as CONFIG_KEYBOARD_ADP5588 (race): Defined in drivers/input/keyboard/Kconfig for the ADP5588 keypad driver.
+- CONFIG_KEYBOARD_ADP5589 (×1): **to the Inbox** as CONFIG_KEYBOARD_ADP5589 (race): Defined in drivers/input/keyboard/Kconfig for the ADP5589 keypad driver.
+- CONFIG_KEYBOARD_AMIGA (×1): **to the Inbox** as CONFIG_KEYBOARD_AMIGA (race): Defined in drivers/input/keyboard/Kconfig for the Amiga keyboard driver.
+- CONFIG_KEYBOARD_APPLESPI (×1): **to the Inbox** as CONFIG_KEYBOARD_APPLESPI (race): Defined in drivers/input/keyboard/Kconfig for the Apple SPI keyboard driver.
+- CONFIG_KEYBOARD_ATARI (×1): **to the Inbox** as CONFIG_KEYBOARD_ATARI (race): Defined in drivers/input/keyboard/Kconfig for the Atari keyboard driver.
+- CONFIG_KEYBOARD_ATKBD (×1): **to the Inbox** as CONFIG_KEYBOARD_ATKBD (leak): Defined in drivers/input/keyboard/Kconfig for the AT/PS2 keyboard driver.
+- CONFIG_KEYBOARD_ATKBD_HP_KEYCODES (×1): **to the Inbox** as CONFIG_KEYBOARD_ATKBD_HP_KEYCODES (heisenbug): Defined in drivers/input/keyboard/Kconfig as a keycode-map option for the atkbd driver.
+- CONFIG_KEYBOARD_ATKBD_RDI_KEYCODES (×1): **to the Inbox** as CONFIG_KEYBOARD_ATKBD_RDI_KEYCODES (heisenbug): Defined in drivers/input/keyboard/Kconfig as a keycode-map option for the atkbd driver.
+- CONFIG_KEYBOARD_BCM (×1): **to the Inbox** as CONFIG_KEYBOARD_BCM (race): Defined in drivers/input/keyboard/Kconfig for the Broadcom keypad driver.
+- CONFIG_KEYBOARD_BFIN (×1): **to the Inbox** as CONFIG_KEYBOARD_BFIN (race): Defined in drivers/input/keyboard/Kconfig for the Blackfin keypad driver.
+- CONFIG_KEYBOARD_CAP1106 (×1): **to the Inbox** as CONFIG_KEYBOARD_CAP1106 (race): Defined in drivers/input/keyboard/Kconfig for the CAP1106 capacitive keypad driver.
+- CONFIG_KEYBOARD_CAP11XX (×1): **to the Inbox** as CONFIG_KEYBOARD_CAP11XX (race): Defined in drivers/input/keyboard/Kconfig for the CAP11xx capacitive keypad driver.
+- CONFIG_KEYBOARD_CHARLIEPLEX (×1): **to the Inbox** as CONFIG_KEYBOARD_CHARLIEPLEX (race): Defined in drivers/input/keyboard/Kconfig for the Charlieplexed keypad driver.
+- CONFIG_KEYBOARD_CLPS711X (×1): **to the Inbox** as CONFIG_KEYBOARD_CLPS711X (race): Defined in drivers/input/keyboard/Kconfig for the CLPS711X keypad driver.
+- CONFIG_KEYBOARD_CORGI (×1): **to the Inbox** as CONFIG_KEYBOARD_CORGI (race): Defined in drivers/input/keyboard/Kconfig for the Sharp Corgi keyboard driver.
+- CONFIG_KEYBOARD_CROS_EC (×1): **to the Inbox** as CONFIG_KEYBOARD_CROS_EC (race): Defined in drivers/input/keyboard/Kconfig for the ChromeOS EC keyboard driver.
+- CONFIG_KEYBOARD_CYPRESS_SF (×1): **to the Inbox** as CONFIG_KEYBOARD_CYPRESS_SF (race): Defined in drivers/input/keyboard/Kconfig for the Cypress Samsung-factory keyboard driver.
+- CONFIG_KEYBOARD_DAVINCI (×1): **to the Inbox** as CONFIG_KEYBOARD_DAVINCI (race): Defined in drivers/input/keyboard/Kconfig for the TI DaVinci keypad driver.
+- CONFIG_KEYBOARD_DLINK_DIR685 (×1): **to the Inbox** as CONFIG_KEYBOARD_DLINK_DIR685 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the D-Link DIR-685 touch keys driver.
+- CONFIG_KEYBOARD_EP93XX (×1): **to the Inbox** as CONFIG_KEYBOARD_EP93XX (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Cirrus Logic EP93xx keypad driver.
+- CONFIG_KEYBOARD_GOLDFISH_EVENTS (×1): **to the Inbox** as CONFIG_KEYBOARD_GOLDFISH_EVENTS (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Android Goldfish emulator event keyboard.
+- CONFIG_KEYBOARD_GPIO (×1): **to the Inbox** as CONFIG_KEYBOARD_GPIO (npe): Defined in drivers/input/keyboard/Kconfig for the GPIO-based keyboard driver.
+- CONFIG_KEYBOARD_GPIO_POLLED (×1): **to the Inbox** as CONFIG_KEYBOARD_GPIO_POLLED (race): Defined in drivers/input/keyboard/Kconfig for the polled GPIO keyboard driver.
+- CONFIG_KEYBOARD_HIL (×1): **to the Inbox** as CONFIG_KEYBOARD_HIL (race): Defined in drivers/input/keyboard/Kconfig for the HP HIL keyboard driver.
+- CONFIG_KEYBOARD_HIL_OLD (×1): **to the Inbox** as CONFIG_KEYBOARD_HIL_OLD (heisenbug): Defined in drivers/input/keyboard/Kconfig as the legacy HP HIL keyboard driver option.
+- CONFIG_KEYBOARD_HP6XX (×1): **to the Inbox** as CONFIG_KEYBOARD_HP6XX (heisenbug): Defined in drivers/input/keyboard/Kconfig for the HP Jornada 6xx keyboard driver.
+- CONFIG_KEYBOARD_HP7XX (×1): **to the Inbox** as CONFIG_KEYBOARD_HP7XX (heisenbug): Defined in drivers/input/keyboard/Kconfig for the HP Jornada 7xx keyboard driver.
+- CONFIG_KEYBOARD_IMX (×1): **to the Inbox** as CONFIG_KEYBOARD_IMX (race): Defined in drivers/input/keyboard/Kconfig for the i.MX keypad driver.
+- CONFIG_KEYBOARD_IMX_BBM_SCMI (×1): **to the Inbox** as CONFIG_KEYBOARD_IMX_BBM_SCMI (heisenbug): Defined in drivers/input/keyboard/Kconfig for the i.MX battery-backed-module SCMI key driver.
+- CONFIG_KEYBOARD_IMX_SC_KEY (×1): **to the Inbox** as CONFIG_KEYBOARD_IMX_SC_KEY (heisenbug): Defined in drivers/input/keyboard/Kconfig for the i.MX system controller key driver.
+- CONFIG_KEYBOARD_IPAQ_MICRO (×1): **to the Inbox** as CONFIG_KEYBOARD_IPAQ_MICRO (heisenbug): Defined in drivers/input/keyboard/Kconfig for the iPAQ h3100/h3600 micro keypad driver.
+- CONFIG_KEYBOARD_IQS62X (×1): **to the Inbox** as CONFIG_KEYBOARD_IQS62X (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Azoteq IQS620A/621/622/624/625 keys driver.
+- CONFIG_KEYBOARD_LKKBD (×1): **to the Inbox** as CONFIG_KEYBOARD_LKKBD (heisenbug): Defined in drivers/input/keyboard/Kconfig for the DEC LK201/LK401 keyboard driver.
+- CONFIG_KEYBOARD_LM8323 (×1): **to the Inbox** as CONFIG_KEYBOARD_LM8323 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the National Semiconductor LM8323 keypad driver.
+- CONFIG_KEYBOARD_LM8333 (×1): **to the Inbox** as CONFIG_KEYBOARD_LM8333 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the National Semiconductor LM8333 keypad driver.
+- CONFIG_KEYBOARD_LOCOMO (×1): **to the Inbox** as CONFIG_KEYBOARD_LOCOMO (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Sharp LoCoMo keyboard driver.
+- CONFIG_KEYBOARD_LPC32XX (×1): **to the Inbox** as CONFIG_KEYBOARD_LPC32XX (heisenbug): Defined in drivers/input/keyboard/Kconfig for the NXP LPC32xx matrix keypad driver.
+- CONFIG_KEYBOARD_MAPLE (×1): **to the Inbox** as CONFIG_KEYBOARD_MAPLE (race): Defined in drivers/input/keyboard/Kconfig for the Sega Dreamcast Maple keyboard driver.
+- CONFIG_KEYBOARD_MATRIX (×1): **to the Inbox** as CONFIG_KEYBOARD_MATRIX (leak): Defined in drivers/input/keyboard/Kconfig for the generic GPIO matrix keypad driver.
+- CONFIG_KEYBOARD_MAX7359 (×1): **to the Inbox** as CONFIG_KEYBOARD_MAX7359 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Maxim MAX7359 key switch controller driver.
+- CONFIG_KEYBOARD_MAX7360 (×1): **to the Inbox** as CONFIG_KEYBOARD_MAX7360 (heisenbug): Defined in drivers/input/keyboard/Kconfig for the Maxim MAX7360 keypad driver.
+- CONFIG_KEYBOARD_MCS (×1): **to the Inbox** as CONFIG_KEYBOARD_MCS (heisenbug): Defined in drivers/input/keyboard/Kconfig for the MCS keypad driver.
+- CONFIG_KEYBOARD_MPR121 (×1): **to the Inbox** as CONFIG_KEYBOARD_MPR121 (race): Defined in drivers/input/keyboard/Kconfig for the Freescale MPR121 capacitive touch keypad driver.
+- CONFIG_KEYBOARD_MT6779 (×1): **to the Inbox** (judge unsure) as CONFIG_KEYBOARD_MT6779 (heisenbug): I can't confirm this MediaTek MT6779 keypad symbol exists in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_MTK_PMIC (×1): **to the Inbox** as CONFIG_KEYBOARD_MTK_PMIC (race): MediaTek PMIC keys driver (mtk-pmic-keys) in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_NEWTON (×1): **to the Inbox** as CONFIG_KEYBOARD_NEWTON (race): Apple Newton keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_NOMADIK (×1): **to the Inbox** as CONFIG_KEYBOARD_NOMADIK (heisenbug): ST-Ericsson Nomadik keypad (nomadik-ske-keys) option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_NSPIRE (×1): **to the Inbox** as CONFIG_KEYBOARD_NSPIRE (heisenbug): TI-Nspire keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_NVEC (×1): **to the Inbox** as CONFIG_KEYBOARD_NVEC (heisenbug): NVIDIA NVEC keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_OMAP (×1): **to the Inbox** as CONFIG_KEYBOARD_OMAP (leak): TI OMAP matrix keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_OMAP4 (×1): **to the Inbox** as CONFIG_KEYBOARD_OMAP4 (race): OMAP4 keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_OPENCORES (×1): **to the Inbox** as CONFIG_KEYBOARD_OPENCORES (race): OpenCores keyboard controller driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_PINEPHONE (×1): **to the Inbox** as CONFIG_KEYBOARD_PINEPHONE (race): PinePhone keyboard case driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_PMIC8XXX (×1): **to the Inbox** as CONFIG_KEYBOARD_PMIC8XXX (heisenbug): Qualcomm PMIC8XXX keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_PXA27x (×1): **to the Inbox** as CONFIG_KEYBOARD_PXA27x (heisenbug): PXA27x keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_PXA930_ROTARY (×1): **to the Inbox** as CONFIG_KEYBOARD_PXA930_ROTARY (heisenbug): PXA930 rotary encoder driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_QT1050 (×1): **to the Inbox** as CONFIG_KEYBOARD_QT1050 (heisenbug): Atmel QT1050 capacitive keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_QT1070 (×1): **to the Inbox** as CONFIG_KEYBOARD_QT1070 (heisenbug): Atmel QT1070 capacitive keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_QT2160 (×1): **to the Inbox** as CONFIG_KEYBOARD_QT2160 (heisenbug): Atmel QT2160 capacitive keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SAMSUNG (×1): **to the Inbox** as CONFIG_KEYBOARD_SAMSUNG (leak): Samsung keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SH_KEYSC (×1): **to the Inbox** as CONFIG_KEYBOARD_SH_KEYSC (heisenbug): SuperH KEYSC keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SNVS_PWRKEY (×1): **to the Inbox** as CONFIG_KEYBOARD_SNVS_PWRKEY (heisenbug): i.MX SNVS power key driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SPEAR (×1): **to the Inbox** as CONFIG_KEYBOARD_SPEAR (heisenbug): SPEAr keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SPITZ (×1): **to the Inbox** as CONFIG_KEYBOARD_SPITZ (heisenbug): Sharp Spitz keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_STMPE (×1): **to the Inbox** as CONFIG_KEYBOARD_STMPE (heisenbug): STMPE keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_STOWAWAY (×1): **to the Inbox** as CONFIG_KEYBOARD_STOWAWAY (race): Stowaway portable keyboard driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_ST_KEYSCAN (×1): **to the Inbox** as CONFIG_KEYBOARD_ST_KEYSCAN (heisenbug): STMicroelectronics keyscan driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SUN4I_LRADC (×1): **to the Inbox** as CONFIG_KEYBOARD_SUN4I_LRADC (heisenbug): Allwinner sun4i LRADC keypad driver option in drivers/input/keyboard/Kconfig.
+- CONFIG_KEYBOARD_SUNKBD (×1): **to the Inbox** as CONFIG_KEYBOARD_SUNKBD (heisenbug): Kconfig symbol for the Sun Type 4/5 keyboard driver (drivers/input/keyboard/sunkbd.c).
+- CONFIG_KEYBOARD_TC3589X (×1): **to the Inbox** as CONFIG_KEYBOARD_TC3589X (heisenbug): Kconfig symbol for the TC3589X keypad driver.
+- CONFIG_KEYBOARD_TCA6416 (×1): **to the Inbox** as CONFIG_KEYBOARD_TCA6416 (heisenbug): Kconfig symbol for the TCA6416 keypad driver.
+- CONFIG_KEYBOARD_TCA8418 (×1): **to the Inbox** as CONFIG_KEYBOARD_TCA8418 (heisenbug): Kconfig symbol for the TCA8418 keypad driver.
+- CONFIG_KEYBOARD_TEGRA (×1): **to the Inbox** as CONFIG_KEYBOARD_TEGRA (race): Kconfig symbol for the NVIDIA Tegra matrix keyboard controller driver.
+- CONFIG_KEYBOARD_TM2_TOUCHKEY (×1): **to the Inbox** as CONFIG_KEYBOARD_TM2_TOUCHKEY (heisenbug): Kconfig symbol for the Samsung TM2 touchkey driver.
+- CONFIG_KEYBOARD_TNETV107X (×1): **to the Inbox** as CONFIG_KEYBOARD_TNETV107X (heisenbug): Kconfig symbol for the TNETV107X keypad driver.
+- CONFIG_KEYBOARD_TOSA (×1): **to the Inbox** as CONFIG_KEYBOARD_TOSA (heisenbug): Kconfig symbol for the Sharp Zaurus (Tosa) keyboard driver.
+- CONFIG_KEYBOARD_TOSA_USE_EXT_KEYCODES (×1): **to the Inbox** as CONFIG_KEYBOARD_TOSA_USE_EXT_KEYCODES (heisenbug): Sub-option of KEYBOARD_TOSA selecting extended keycodes in tosakbd.c.
+- CONFIG_KEYBOARD_TWL4030 (×1): **to the Inbox** as CONFIG_KEYBOARD_TWL4030 (race): Kconfig symbol for the TWL4030 keypad driver.
+- CONFIG_KEYBOARD_W90P910 (×1): **to the Inbox** as CONFIG_KEYBOARD_W90P910 (heisenbug): Kconfig symbol for the Nuvoton W90P910 keypad driver.
+- CONFIG_KEYBOARD_XTKBD (×1): **to the Inbox** as CONFIG_KEYBOARD_XTKBD (heisenbug): Kconfig symbol for the XT keyboard driver (xtkbd.c).
+- CONFIG_KEYSTONE_IRQ (×1): **to the Inbox** as CONFIG_KEYSTONE_IRQ (race): Kconfig symbol for the Keystone 2 IRQ controller in drivers/irqchip.
+- CONFIG_KEYSTONE_NAVIGATOR_DMA (×1): **to the Inbox** as CONFIG_KEYSTONE_NAVIGATOR_DMA (heisenbug): Kconfig symbol for Keystone Navigator DMA support in drivers/soc/ti.
+- CONFIG_KEYSTONE_NAVIGATOR_QMSS (×1): **to the Inbox** as CONFIG_KEYSTONE_NAVIGATOR_QMSS (heisenbug): Kconfig symbol for Keystone Navigator QMSS support in drivers/soc/ti.
+- CONFIG_KEYSTONE_REMOTEPROC (×1): **to the Inbox** as CONFIG_KEYSTONE_REMOTEPROC (heisenbug): Kconfig symbol for the Keystone DSP remoteproc driver.
+- CONFIG_KEYSTONE_TIMER (×1): **to the Inbox** as CONFIG_KEYSTONE_TIMER (race): Kconfig symbol for the Keystone timer clocksource driver (timer-keystone.c).
+- CONFIG_KEYSTONE_USB_PHY (×1): **to the Inbox** (judge unsure) as CONFIG_KEYSTONE_USB_PHY (heisenbug): Not confident this Kconfig symbol exists in the kernel tree; sent for review.
+- CONFIG_KEYS_COMPAT (×1): **to the Inbox** as CONFIG_KEYS_COMPAT (race): Kconfig symbol in security/keys/Kconfig for 32-bit compatibility of the keys syscalls.
+- CONFIG_KEYS_DEBUG_PROC_KEYS (×1): **to the Inbox** as CONFIG_KEYS_DEBUG_PROC_KEYS (heisenbug): Kconfig symbol in security/keys/Kconfig enabling /proc/keys debugging.
+- CONFIG_KEYS_REQUEST_CACHE (×1): **to the Inbox** as CONFIG_KEYS_REQUEST_CACHE (race): Kconfig symbol in security/keys/Kconfig enabling the request_key() cache.
+- CONFIG_KEY_DH_OPERATIONS (×1): **to the Inbox** as CONFIG_KEY_DH_OPERATIONS (race): Kconfig symbol in security/keys/Kconfig enabling Diffie-Hellman operations on keys.
+- CONFIG_KEY_NOTIFICATIONS (×1): **to the Inbox** as CONFIG_KEY_NOTIFICATIONS (race): Kconfig symbol in security/keys/Kconfig enabling key and keyring change notifications.
+- CONFIG_KFENCE_DEFERRABLE (×1): **to the Inbox** as CONFIG_KFENCE_DEFERRABLE (heisenbug): Kconfig symbol in mm/kfence/Kconfig selecting a deferrable timer for KFENCE.
+- CONFIG_KFENCE_KUNIT_TEST (×1): **to the Inbox** as CONFIG_KFENCE_KUNIT_TEST (heisenbug): Kconfig symbol in mm/kfence/Kconfig for KUnit tests of KFENCE.
+- CONFIG_KFENCE_NUM_OBJECTS (×1): **to the Inbox** as CONFIG_KFENCE_NUM_OBJECTS (leak): Defined in mm/kfence/Kconfig as the number of KFENCE guarded objects.
+- CONFIG_KFENCE_SAMPLE_INTERVAL (×1): **to the Inbox** as CONFIG_KFENCE_SAMPLE_INTERVAL (race): Defined in mm/kfence/Kconfig as the KFENCE sampling interval.
+- CONFIG_KFENCE_STATIC_KEYS (×1): **to the Inbox** as CONFIG_KFENCE_STATIC_KEYS (heisenbug): Defined in mm/kfence/Kconfig to control static-key use in KFENCE.
+- CONFIG_KFENCE_STRESS_TEST_FAULTS (×1): **to the Inbox** as CONFIG_KFENCE_STRESS_TEST_FAULTS (heisenbug): Defined in mm/kfence/Kconfig as a KFENCE fault stress-test option.
+- CONFIG_KFIFO_KUNIT_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_KFIFO_KUNIT_TEST (heisenbug): I cannot confirm this KUnit test symbol exists in a Kconfig file in the kernel tree.
+- CONFIG_KGDB_CONSOLE (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_CONSOLE (heisenbug): I cannot confirm this symbol is defined in any kernel Kconfig file.
+- CONFIG_KGDB_DEFBAUD (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFBAUD (heisenbug): I cannot confirm this KGDB default-baud symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFBITS_7 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFBITS_7 (heisenbug): I cannot confirm this KGDB default-bits symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFBITS_8 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFBITS_8 (heisenbug): I cannot confirm this KGDB default-bits symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFPARITY_E (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFPARITY_E (heisenbug): I cannot confirm this KGDB default-parity symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFPARITY_N (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFPARITY_N (heisenbug): I cannot confirm this KGDB default-parity symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFPARITY_O (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFPARITY_O (heisenbug): I cannot confirm this KGDB default-parity symbol is defined in a Kconfig file.
+- CONFIG_KGDB_DEFPORT (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_DEFPORT (heisenbug): I cannot confirm this KGDB default-port symbol is defined in a Kconfig file.
+- CONFIG_KGDB_HONOUR_BLOCKLIST (×1): **to the Inbox** as CONFIG_KGDB_HONOUR_BLOCKLIST (heisenbug): Defined in kernel/debug/Kconfig to make KGDB respect the kernel's blocklist.
+- CONFIG_KGDB_KERNEL_ASSERTS (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_KERNEL_ASSERTS (heisenbug): I cannot confirm this KGDB assertion symbol is defined in a Kconfig file.
+- CONFIG_KGDB_LOW_LEVEL_TRAP (×1): **to the Inbox** as CONFIG_KGDB_LOW_LEVEL_TRAP (heisenbug): Defined in kernel/debug/Kconfig to enable KGDB low-level trap handling.
+- CONFIG_KGDB_SERIAL_CONSOLE (×1): **to the Inbox** as CONFIG_KGDB_SERIAL_CONSOLE (npe): Defined in kernel/debug/Kconfig to make KGDB use a serial console for debugging.
+- CONFIG_KGDB_SYSRQ (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_SYSRQ (heisenbug): I cannot confirm this KGDB sysrq symbol is defined in a Kconfig file.
+- CONFIG_KGDB_TESTS (×1): **to the Inbox** as CONFIG_KGDB_TESTS (race): Defined in kernel/debug/Kconfig to build the KGDB self-test module.
+- CONFIG_KGDB_TESTS_BOOT_STRING (×1): **to the Inbox** as CONFIG_KGDB_TESTS_BOOT_STRING (heisenbug): Defined in kernel/debug/Kconfig to set the boot string for KGDB tests.
+- CONFIG_KGDB_TESTS_ON_BOOT (×1): **to the Inbox** as CONFIG_KGDB_TESTS_ON_BOOT (race): Defined in kernel/debug/Kconfig to run KGDB tests at boot.
+- CONFIG_KGDB_THREAD (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_THREAD (heisenbug): I cannot confirm this KGDB thread symbol is defined in a Kconfig file.
+- CONFIG_KGDB_TTYS0 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_TTYS0 (heisenbug): I cannot confirm this KGDB tty symbol is defined in a Kconfig file.
+- CONFIG_KGDB_TTYS1 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_TTYS1 (heisenbug): I cannot confirm this KGDB tty symbol is defined in a Kconfig file.
+- CONFIG_KGDB_TTYS2 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_TTYS2 (heisenbug): I cannot confirm this KGDB tty symbol is defined in a Kconfig file.
+- CONFIG_KGDB_TTYS3 (×1): **to the Inbox** (judge unsure) as CONFIG_KGDB_TTYS3 (heisenbug): I cannot confirm a KGDB_TTYS3 symbol in current Kconfig files.
+- CONFIG_KHADAS_MCU_FAN_THERMAL (×1): **to the Inbox** as CONFIG_KHADAS_MCU_FAN_THERMAL (race): Defined for the Khadas MCU fan thermal driver in drivers/thermal.
+- CONFIG_KINGSUN_DONGLE (×1): **to the Inbox** as CONFIG_KINGSUN_DONGLE (heisenbug): Selects the Kingsun IrDA dongle driver in drivers/net/irda.
+- CONFIG_KIRKWOOD_CLK (×1): **to the Inbox** (judge unsure) as CONFIG_KIRKWOOD_CLK (race): I cannot confirm a Kirkwood clock Kconfig symbol under this name.
+- CONFIG_KIRKWOOD_LEGACY (×1): **to the Inbox** (judge unsure) as CONFIG_KIRKWOOD_LEGACY (race): I cannot confirm a Kirkwood legacy Kconfig symbol under this name.
+- CONFIG_KIRKWOOD_THERMAL (×1): **to the Inbox** (judge unsure) as CONFIG_KIRKWOOD_THERMAL (race): I cannot confirm a Kirkwood thermal Kconfig symbol under this name.
+- CONFIG_KLP_BUILD (×1): **to the Inbox** (judge unsure) as CONFIG_KLP_BUILD (heisenbug): I cannot confirm a KLP_BUILD symbol in the livepatch Kconfig files.
+- CONFIG_KMALLOC_PARTITION_CACHES (×1): not an answer: The partitioned kmalloc cache symbol is PARTITION_KMALLOC_CACHES, not this name.
+- CONFIG_KMALLOC_PARTITION_RANDOM (×1): not an answer: The randomised kmalloc cache symbol is RANDOM_KMALLOC_CACHES, not this name.
+- CONFIG_KMALLOC_PARTITION_TYPED (×1): not an answer: No kernel symbol of this name matches the kmalloc partition options.
+- CONFIG_KMAP_LOCAL (×1): **to the Inbox** as CONFIG_KMAP_LOCAL (race): Defined in mm/Kconfig for the kmap_local temporary mapping API.
+- CONFIG_KMAP_LOCAL_NON_LINEAR_PTE_ARRAY (×1): **to the Inbox** as CONFIG_KMAP_LOCAL_NON_LINEAR_PTE_ARRAY (heisenbug): Defined in mm/Kconfig for kmap_local with a non-linear PTE array.
+- CONFIG_KMEMCHECK (×1): **to the Inbox** as CONFIG_KMEMCHECK (race): The kmemcheck uninitialised-memory checker had this option until its removal in 4.15.
+- CONFIG_KMEMCHECK_BITOPS_OK (×1): **to the Inbox** as CONFIG_KMEMCHECK_BITOPS_OK (heisenbug): A kmemcheck sub-option for bit operations, removed along with kmemcheck.
+- CONFIG_KMEMCHECK_DISABLED_BY_DEFAULT (×1): **to the Inbox** as CONFIG_KMEMCHECK_DISABLED_BY_DEFAULT (heisenbug): A kmemcheck sub-option controlling its default state, removed with kmemcheck.
+- CONFIG_KMEMCHECK_ENABLED_BY_DEFAULT (×1): **to the Inbox** as CONFIG_KMEMCHECK_ENABLED_BY_DEFAULT (heisenbug): A kmemcheck sub-option controlling its default state, removed with kmemcheck.
+- CONFIG_KMEMCHECK_ONESHOT_BY_DEFAULT (×1): **to the Inbox** as CONFIG_KMEMCHECK_ONESHOT_BY_DEFAULT (heisenbug): A kmemcheck sub-option for one-shot mode, removed with kmemcheck.
+- CONFIG_KMEMCHECK_PARTIAL_OK (×1): **to the Inbox** as CONFIG_KMEMCHECK_PARTIAL_OK (heisenbug): A kmemcheck sub-option for partially initialised memory, removed with kmemcheck.
+- CONFIG_KMEMCHECK_QUEUE_SIZE (×1): **to the Inbox** as CONFIG_KMEMCHECK_QUEUE_SIZE (heisenbug): A kmemcheck sub-option setting the queue size, removed with kmemcheck.
+- CONFIG_KMEMCHECK_SHADOW_COPY_SHIFT (×1): **to the Inbox** as CONFIG_KMEMCHECK_SHADOW_COPY_SHIFT (heisenbug): A kmemcheck sub-option for shadow copy shift, removed with kmemcheck.
+- CONFIG_KMEMTRACE (×1): **to the Inbox** (judge unsure) as CONFIG_KMEMTRACE (race): I cannot confirm whether a KMEMTRACE Kconfig symbol ever existed.
+- CONFIG_KMSAN_CHECK_PARAM_RETVAL (×1): **to the Inbox** as CONFIG_KMSAN_CHECK_PARAM_RETVAL (heisenbug): Defined in lib/Kconfig.kmsan for checking KMSAN parameters and return values.
+- CONFIG_KMSAN_KUNIT_TEST (×1): **to the Inbox** as CONFIG_KMSAN_KUNIT_TEST (heisenbug): Defined in lib/Kconfig.kmsan for the KMSAN KUnit tests.
+- CONFIG_KOBJECT_UEVENT (×1): **to the Inbox** as CONFIG_KOBJECT_UEVENT (race): Kernel option controlling kobject uevent generation.
+- CONFIG_KPC2000_CORE (×1): **to the Inbox** as CONFIG_KPC2000_CORE (heisenbug): Defined in drivers/misc/kpc2000 for the KPC2000 core driver.
+- CONFIG_KPC2000_DMA (×1): **to the Inbox** as CONFIG_KPC2000_DMA (heisenbug): Kconfig symbol for the Conduant KPC2000 DMA driver in the kernel tree.
+- CONFIG_KPC2000_I2C (×1): **to the Inbox** as CONFIG_KPC2000_I2C (heisenbug): Kconfig symbol for the KPC2000 I2C driver in the kernel tree.
+- CONFIG_KPC2000_SPI (×1): **to the Inbox** as CONFIG_KPC2000_SPI (heisenbug): Kconfig symbol for the KPC2000 SPI driver in the kernel tree.
+- CONFIG_KPROBES_ON_FTRACE (×1): **to the Inbox** as CONFIG_KPROBES_ON_FTRACE (heisenbug): Kconfig symbol in arch/Kconfig that lets kprobes use ftrace for probing.
+- CONFIG_KPROBES_SANITY_TEST (×1): **to the Inbox** as CONFIG_KPROBES_SANITY_TEST (heisenbug): Kconfig symbol in lib/Kconfig.debug enabling kprobes self-tests.
+- CONFIG_KPROBE_EVENT (×1): not an answer: Misspelling of the real symbol CONFIG_KPROBE_EVENTS, which is plural.
+- CONFIG_KPROBE_EVENTS (×1): **to the Inbox** as CONFIG_KPROBE_EVENTS (race): Kconfig symbol in kernel/trace/Kconfig for kprobe-based trace events.
+- CONFIG_KPROBE_EVENTS_ON_NOTRACE (×1): **to the Inbox** as CONFIG_KPROBE_EVENTS_ON_NOTRACE (heisenbug): Kconfig symbol in kernel/trace/Kconfig allowing kprobe events on notrace functions.
+- CONFIG_KPROBE_EVENT_GEN_TEST (×1): **to the Inbox** as CONFIG_KPROBE_EVENT_GEN_TEST (heisenbug): Kconfig symbol in kernel/trace/Kconfig for the kprobe event generation test module.
+- CONFIG_KRAIT_CLOCKS (×1): **to the Inbox** as CONFIG_KRAIT_CLOCKS (heisenbug): Kconfig symbol in drivers/clk/qcom for Qualcomm Krait CPU clocks.
+- CONFIG_KRAIT_L2_ACCESSORS (×1): **to the Inbox** as CONFIG_KRAIT_L2_ACCESSORS (heisenbug): Kconfig symbol in drivers/soc/qcom for Krait L2 cache accessor helpers.
+- CONFIG_KRETPROBES (×1): **to the Inbox** as CONFIG_KRETPROBES (race): Kconfig symbol enabling return probes (kretprobes) in the kernel.
+- CONFIG_KRETPROBE_ON_RETHOOK (×1): **to the Inbox** (judge unsure) as CONFIG_KRETPROBE_ON_RETHOOK (heisenbug): Possibly a real rethook-related symbol, but I cannot confirm the exact name.
+- CONFIG_KS0108_DELAY (×1): **to the Inbox** as CONFIG_KS0108_DELAY (heisenbug): Kconfig symbol in drivers/auxdisplay for KS0108 LCD controller timing.
+- CONFIG_KS0108_PORT (×1): **to the Inbox** as CONFIG_KS0108_PORT (heisenbug): Kconfig symbol in drivers/auxdisplay selecting the KS0108 LCD parallel port.
+- CONFIG_KS8695_WATCHDOG (×1): **to the Inbox** (judge unsure) as CONFIG_KS8695_WATCHDOG (heisenbug): Plausibly a watchdog symbol for the KS8695 SoC, but I cannot confirm it exists.
+- CONFIG_KS8851_MLL (×1): **to the Inbox** as CONFIG_KS8851_MLL (heisenbug): Kconfig symbol in drivers/net/ethernet/micrel for the KS8851 MLL Ethernet driver.
+- CONFIG_KS959_DONGLE (×1): **to the Inbox** as CONFIG_KS959_DONGLE (heisenbug): Kconfig symbol in drivers/net/irda for the KS959 IrDA dongle driver.
+- CONFIG_KSDAZZLE_DONGLE (×1): **to the Inbox** as CONFIG_KSDAZZLE_DONGLE (heisenbug): Kconfig symbol in drivers/net/irda for the Kingsun/Dazzle IrDA dongle driver.
+- CONFIG_KSEG_PADDR (×1): **to the Inbox** (judge unsure) as CONFIG_KSEG_PADDR (heisenbug): I do not recognise this symbol and cannot confirm it in the kernel tree.
+- CONFIG_KSTACK_ERASE (×1): **to the Inbox** (judge unsure) as CONFIG_KSTACK_ERASE (heisenbug): Possibly a recent stack-erasure hardening symbol, but I cannot confirm it.
+- CONFIG_KSTACK_ERASE_METRICS (×1): **to the Inbox** (judge unsure) as CONFIG_KSTACK_ERASE_METRICS (heisenbug): Possibly a recent stack-erasure metrics symbol, but I cannot confirm it.
+- CONFIG_KSTACK_ERASE_RUNTIME_DISABLE (×1): **to the Inbox** (judge unsure) as CONFIG_KSTACK_ERASE_RUNTIME_DISABLE (heisenbug): Possibly a recent stack-erasure runtime-disable symbol, but I cannot confirm it.
+- CONFIG_KSTACK_ERASE_TRACK_MIN_SIZE (×1): **to the Inbox** (judge unsure) as CONFIG_KSTACK_ERASE_TRACK_MIN_SIZE (heisenbug): Possibly a recent stack-erasure tracking symbol, but I cannot confirm it.
+- CONFIG_KSYM_TRACER (×1): **to the Inbox** as CONFIG_KSYM_TRACER (race): Kconfig symbol in kernel/trace/Kconfig for the kernel symbol (ksym) tracer.
+- CONFIG_KSZ884X_PCI (×1): **to the Inbox** as CONFIG_KSZ884X_PCI (heisenbug): Kconfig symbol for the Micrel KSZ8841/8842 PCI Ethernet driver in drivers/net/ethernet/micrel.
+- CONFIG_KTIME_SCALAR (×1): **to the Inbox** as CONFIG_KTIME_SCALAR (race): Kconfig symbol selecting the scalar ktime_t representation in the kernel time code.
+- CONFIG_KUNIT_ALL_TESTS (×1): **to the Inbox** as CONFIG_KUNIT_ALL_TESTS (race): KUnit Kconfig option that enables all KUnit tests in lib/kunit/Kconfig.
+- CONFIG_KUNIT_AUTORUN_ENABLED (×1): **to the Inbox** as CONFIG_KUNIT_AUTORUN_ENABLED (heisenbug): KUnit option controlling whether tests autorun, defined in lib/kunit/Kconfig.
+- CONFIG_KUNIT_DEBUGFS (×1): **to the Inbox** as CONFIG_KUNIT_DEBUGFS (race): KUnit Kconfig option enabling debugfs support for test results in lib/kunit/Kconfig.
+- CONFIG_KUNIT_DEFAULT_ENABLED (×1): **to the Inbox** as CONFIG_KUNIT_DEFAULT_ENABLED (heisenbug): KUnit Kconfig option setting the default enablement of tests in lib/kunit/Kconfig.
+- CONFIG_KUNIT_DEFAULT_FILTER (×1): **to the Inbox** (judge unsure) as CONFIG_KUNIT_DEFAULT_FILTER (heisenbug): Could be a recent KUnit filter option, but I cannot confirm it exists.
+- CONFIG_KUNIT_DEFAULT_FILTER_ACTION (×1): **to the Inbox** (judge unsure) as CONFIG_KUNIT_DEFAULT_FILTER_ACTION (heisenbug): Could be a recent KUnit filter-action option, but I cannot confirm it exists.
+- CONFIG_KUNIT_DEFAULT_FILTER_GLOB (×1): **to the Inbox** (judge unsure) as CONFIG_KUNIT_DEFAULT_FILTER_GLOB (heisenbug): Could be a recent KUnit filter-glob option, but I cannot confirm it exists.
+- CONFIG_KUNIT_DEFAULT_TIMEOUT (×1): **to the Inbox** as CONFIG_KUNIT_DEFAULT_TIMEOUT (heisenbug): KUnit Kconfig option setting the default test timeout in lib/kunit/Kconfig.
+- CONFIG_KUNIT_DRIVER_PE_TEST (×1): **to the Inbox** (judge unsure) as CONFIG_KUNIT_DRIVER_PE_TEST (heisenbug): Possibly a KUnit test option for PE handling, but I cannot confirm it.
+- CONFIG_KUNIT_EXAMPLE_TEST (×1): **to the Inbox** as CONFIG_KUNIT_EXAMPLE_TEST (race): KUnit Kconfig option enabling the example test module in lib/kunit/Kconfig.
+- CONFIG_KUNIT_FAULT_TEST (×1): **to the Inbox** as CONFIG_KUNIT_FAULT_TEST (race): KUnit Kconfig option for the fault-injection test suite in lib/kunit/Kconfig.
+- CONFIG_KUNIT_TEST (×1): **to the Inbox** as CONFIG_KUNIT_TEST (leak): The KUnit self-test Kconfig option in lib/kunit/Kconfig.
+- CONFIG_KUNIT_UML_PCI (×1): **to the Inbox** (judge unsure) as CONFIG_KUNIT_UML_PCI (heisenbug): Possibly a UML PCI KUnit option, but I cannot confirm it.
+- CONFIG_KUNPENG_HCCS (×1): **to the Inbox** as CONFIG_KUNPENG_HCCS (heisenbug): Kconfig symbol for the Huawei Kunpeng HCCS driver in drivers/soc/hisilicon.
+- CONFIG_KUSER_HELPERS (×1): **to the Inbox** as CONFIG_KUSER_HELPERS (race): ARM Kconfig option enabling the kuser helper page in arch/arm/Kconfig.
+- CONFIG_KVFREE_RCU_BATCHED (×1): **to the Inbox** as CONFIG_KVFREE_RCU_BATCHED (heisenbug): RCU Kconfig option for batched kvfree_rcu handling in kernel/rcu/Kconfig.
+- CONFIG_KVM_AMD_SEV (×1): **to the Inbox** as CONFIG_KVM_AMD_SEV (leak): KVM Kconfig option enabling AMD Secure Encrypted Virtualization in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_APIC_ARCHITECTURE (×1): **to the Inbox** as CONFIG_KVM_APIC_ARCHITECTURE (heisenbug): KVM Kconfig option for APIC architecture selection in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_ARM_HOST (×1): **to the Inbox** as CONFIG_KVM_ARM_HOST (race): arm64 KVM Kconfig option enabling the host-side support in arch/arm64/kvm/Kconfig.
+- CONFIG_KVM_ARM_MAX_VCPUS (×1): **to the Inbox** as CONFIG_KVM_ARM_MAX_VCPUS (race): arm64 KVM Kconfig option setting the maximum vCPU count in arch/arm64/kvm/Kconfig.
+- CONFIG_KVM_ARM_PMU (×1): **to the Inbox** as CONFIG_KVM_ARM_PMU (race): arm64 KVM Kconfig option enabling the virtual PMU in arch/arm64/kvm/Kconfig.
+- CONFIG_KVM_ARM_TIMER (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_ARM_TIMER (heisenbug): Possibly an arm64 KVM timer option, but I cannot confirm it exists.
+- CONFIG_KVM_ARM_VGIC (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_ARM_VGIC (heisenbug): Possibly an arm64 KVM GIC option, but I cannot confirm the exact symbol.
+- CONFIG_KVM_ARM_VGIC_V3 (×1): **to the Inbox** as CONFIG_KVM_ARM_VGIC_V3 (race): Arm64 KVM option for the GICv3 virtual interrupt controller.
+- CONFIG_KVM_ARM_VGIC_V3_ITS (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_ARM_VGIC_V3_ITS (heisenbug): Possibly a GICv3 ITS-related option, but I cannot confirm it is defined in a Kconfig file.
+- CONFIG_KVM_ASYNC_PF (×1): **to the Inbox** as CONFIG_KVM_ASYNC_PF (leak): Defined in virt/kvm/Kconfig for asynchronous page faults in KVM guests.
+- CONFIG_KVM_ASYNC_PF_SYNC (×1): **to the Inbox** as CONFIG_KVM_ASYNC_PF_SYNC (heisenbug): Synchronous-mode companion option for KVM async page faults.
+- CONFIG_KVM_BOOK3S_32 (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_32 (race): PowerPC KVM option for Book3S 32-bit hosts.
+- CONFIG_KVM_BOOK3S_32_HANDLER (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_32_HANDLER (heisenbug): PowerPC Book3S 32-bit KVM exit handler option in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_BOOK3S_64 (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_64 (race): PowerPC KVM option for Book3S 64-bit hosts.
+- CONFIG_KVM_BOOK3S_64_HANDLER (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_64_HANDLER (heisenbug): PowerPC Book3S 64-bit KVM exit handler option.
+- CONFIG_KVM_BOOK3S_64_HV (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_64_HV (race): PowerPC KVM hypervisor-mode option for Book3S 64-bit.
+- CONFIG_KVM_BOOK3S_64_PR (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_64_PR (race): PowerPC KVM problem-state (PR) option for Book3S 64-bit.
+- CONFIG_KVM_BOOK3S_HANDLER (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_BOOK3S_HANDLER (heisenbug): Possibly a PowerPC Book3S KVM handler option, but I cannot confirm it exists.
+- CONFIG_KVM_BOOK3S_HV_EXIT_TIMING (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_HV_EXIT_TIMING (heisenbug): PowerPC KVM debugging option that times guest exits.
+- CONFIG_KVM_BOOK3S_HV_NESTED_PMU_WORKAROUND (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_HV_NESTED_PMU_WORKAROUND (heisenbug): PowerPC KVM workaround option for nested PMU handling.
+- CONFIG_KVM_BOOK3S_HV_P8_TIMING (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_HV_P8_TIMING (heisenbug): PowerPC KVM timing-instrumentation option for POWER8.
+- CONFIG_KVM_BOOK3S_HV_P9_TIMING (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_HV_P9_TIMING (heisenbug): PowerPC KVM timing-instrumentation option for POWER9.
+- CONFIG_KVM_BOOK3S_HV_PMU (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_BOOK3S_HV_PMU (heisenbug): Possibly a PowerPC KVM PMU option, but I cannot confirm it is defined in Kconfig.
+- CONFIG_KVM_BOOK3S_HV_POSSIBLE (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_HV_POSSIBLE (heisenbug): PowerPC Kconfig symbol recording that Book3S HV KVM can be built.
+- CONFIG_KVM_BOOK3S_PR (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_BOOK3S_PR (race): Possibly a PowerPC Book3S PR option, but I cannot confirm the exact symbol.
+- CONFIG_KVM_BOOK3S_PR_POSSIBLE (×1): **to the Inbox** as CONFIG_KVM_BOOK3S_PR_POSSIBLE (heisenbug): PowerPC Kconfig symbol recording that Book3S PR KVM can be built.
+- CONFIG_KVM_BOOKE_HOST (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_BOOKE_HOST (heisenbug): Possibly a PowerPC BookE host option, but I cannot confirm it exists.
+- CONFIG_KVM_BOOKE_HV (×1): **to the Inbox** as CONFIG_KVM_BOOKE_HV (heisenbug): PowerPC KVM hypervisor option for BookE cores.
+- CONFIG_KVM_CLOCK (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_CLOCK (race): kvmclock is real, but I cannot confirm it is a Kconfig symbol rather than a guard under CONFIG_KVM_GUEST.
+- CONFIG_KVM_COMMON (×1): **to the Inbox** as CONFIG_KVM_COMMON (race): Common KVM bool option defined in virt/kvm/Kconfig.
+- CONFIG_KVM_COMPAT (×1): **to the Inbox** as CONFIG_KVM_COMPAT (race): KVM option for 32-bit compatibility ioctls, defined in the Kconfig files.
+- CONFIG_KVM_DEBUG_FS (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_DEBUG_FS (leak): KVM exposes debugfs statistics, but I cannot confirm this exact symbol is defined in Kconfig.
+- CONFIG_KVM_DEVICE_ASSIGNMENT (×1): **to the Inbox** as CONFIG_KVM_DEVICE_ASSIGNMENT (leak): Defined in virt/kvm/Kconfig for legacy KVM device assignment, though it may have been removed from recent trees.
+- CONFIG_KVM_E500MC (×1): **to the Inbox** as CONFIG_KVM_E500MC (heisenbug): PowerPC KVM option for the e500mc core in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_E500V2 (×1): **to the Inbox** as CONFIG_KVM_E500V2 (heisenbug): PowerPC KVM option for the e500v2 core in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_ELIDE_TLB_FLUSH_IF_YOUNG (×1): **to the Inbox** as CONFIG_KVM_ELIDE_TLB_FLUSH_IF_YOUNG (heisenbug): Generic KVM option in virt/kvm/Kconfig for eliding TLB flushes on aging.
+- CONFIG_KVM_EXIT_TIMING (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_EXIT_TIMING (heisenbug): I do not recognise this symbol as defined in any Kconfig file.
+- CONFIG_KVM_EXTERNAL_WRITE_TRACKING (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_EXTERNAL_WRITE_TRACKING (heisenbug): I am not certain this symbol exists in a Kconfig file in the tree.
+- CONFIG_KVM_GENERIC_DIRTYLOG_READ_PROTECT (×1): **to the Inbox** as CONFIG_KVM_GENERIC_DIRTYLOG_READ_PROTECT (race): Generic KVM option in virt/kvm/Kconfig for dirty log read protection.
+- CONFIG_KVM_GENERIC_HARDWARE_ENABLING (×1): **to the Inbox** as CONFIG_KVM_GENERIC_HARDWARE_ENABLING (race): Generic KVM option in virt/kvm/Kconfig for hardware enabling.
+- CONFIG_KVM_GENERIC_PRE_FAULT_MEMORY (×1): **to the Inbox** as CONFIG_KVM_GENERIC_PRE_FAULT_MEMORY (race): Generic KVM option in virt/kvm/Kconfig for pre-faulting guest memory.
+- CONFIG_KVM_GUEST (×1): **to the Inbox** as CONFIG_KVM_GUEST (leak): x86 option for running as a KVM guest, defined in arch/x86/Kconfig.
+- CONFIG_KVM_GUEST_MEMFD (×1): **to the Inbox** as CONFIG_KVM_GUEST_MEMFD (race): Generic KVM option in virt/kvm/Kconfig for guest_memfd support.
+- CONFIG_KVM_GUEST_TIMER_FREQ (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_GUEST_TIMER_FREQ (heisenbug): I do not recognise this symbol as defined in any Kconfig file.
+- CONFIG_KVM_HOST_FREQ (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_HOST_FREQ (heisenbug): I do not recognise this symbol as defined in any Kconfig file.
+- CONFIG_KVM_HYPERV (×1): **to the Inbox** as CONFIG_KVM_HYPERV (leak): x86 option enabling Hyper-V emulation in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_INDIRECT_VECTORS (×1): **to the Inbox** as CONFIG_KVM_INDIRECT_VECTORS (heisenbug): arm64 option for indirect vectors in KVM hyp mode, defined in arch/arm64/Kconfig.
+- CONFIG_KVM_INTEL (×1): **to the Inbox** as CONFIG_KVM_INTEL (leak): x86 option for Intel VMX support in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_INTEL_PROVE_VE (×1): **to the Inbox** as CONFIG_KVM_INTEL_PROVE_VE (heisenbug): x86 Intel KVM debug option for proving virtualization exceptions in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_INTEL_TDX (×1): **to the Inbox** as CONFIG_KVM_INTEL_TDX (race): x86 option for Intel TDX host support in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_IOAPIC (×1): **to the Inbox** as CONFIG_KVM_IOAPIC (race): x86 option for in-kernel IOAPIC emulation in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_MAX_NR_VCPUS (×1): **to the Inbox** as CONFIG_KVM_MAX_NR_VCPUS (race): x86 option setting the maximum vCPU count in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_MIPS_DEBUG_COP0_COUNTERS (×1): **to the Inbox** as CONFIG_KVM_MIPS_DEBUG_COP0_COUNTERS (heisenbug): MIPS KVM debug option in arch/mips/kvm/Kconfig.
+- CONFIG_KVM_MIPS_DYN_TRANS (×1): **to the Inbox** as CONFIG_KVM_MIPS_DYN_TRANS (heisenbug): MIPS KVM option for dynamic binary translation in arch/mips/kvm/Kconfig.
+- CONFIG_KVM_MIPS_TE (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_MIPS_TE (heisenbug): I am not certain this MIPS KVM symbol is defined in a Kconfig file.
+- CONFIG_KVM_MIPS_VZ (×1): **to the Inbox** as CONFIG_KVM_MIPS_VZ (heisenbug): MIPS KVM option for the VZ hardware virtualization extension in arch/mips/kvm/Kconfig.
+- CONFIG_KVM_MMU_AUDIT (×1): **to the Inbox** as CONFIG_KVM_MMU_AUDIT (heisenbug): x86 KVM debug option for MMU auditing in arch/x86/kvm/Kconfig, present in older trees.
+- CONFIG_KVM_MMU_LOCKLESS_AGING (×1): **to the Inbox** as CONFIG_KVM_MMU_LOCKLESS_AGING (heisenbug): Defined in arch/x86/kvm/Kconfig to support lockless MMU aging for KVM.
+- CONFIG_KVM_NEW_VGIC (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_NEW_VGIC (heisenbug): Not recognised as a kernel Kconfig symbol.
+- CONFIG_KVM_PRIVATE_MEMATTR_VM (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_PRIVATE_MEMATTR_VM (heisenbug): Not recognised as a kernel Kconfig symbol.
+- CONFIG_KVM_PROVE_MMU (×1): **to the Inbox** as CONFIG_KVM_PROVE_MMU (heisenbug): Defined in arch/x86/kvm/Kconfig to enable runtime MMU sanity checks.
+- CONFIG_KVM_S390_UCONTROL (×1): **to the Inbox** as CONFIG_KVM_S390_UCONTROL (heisenbug): Defined in arch/s390/kvm/Kconfig for user-controlled virtual machines.
+- CONFIG_KVM_SW_PROTECTED_VM (×1): **to the Inbox** as CONFIG_KVM_SW_PROTECTED_VM (race): Defined in virt/kvm/Kconfig to enable software-protected KVM VMs.
+- CONFIG_KVM_TRACE (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_TRACE (heisenbug): Not recognised with confidence as a current kernel Kconfig symbol.
+- CONFIG_KVM_VM_MEMORY_ATTRIBUTES (×1): **to the Inbox** as CONFIG_KVM_VM_MEMORY_ATTRIBUTES (heisenbug): Defined in virt/kvm/Kconfig for per-VM memory attributes, used with guest_memfd.
+- CONFIG_KVM_WERROR (×1): **to the Inbox** as CONFIG_KVM_WERROR (race): Defined in arch/x86/kvm/Kconfig to build KVM with -Werror.
+- CONFIG_KVM_XFER_TO_GUEST_WORK (×1): **to the Inbox** (judge unsure) as CONFIG_KVM_XFER_TO_GUEST_WORK (heisenbug): Not recognised as a kernel Kconfig symbol; the name resembles a function.
+- CONFIG_KXCJK1013 (×1): **to the Inbox** as CONFIG_KXCJK1013 (heisenbug): Defined in drivers/iio/accel/Kconfig for the Kionix KXCJK-1013 accelerometer.
+- CONFIG_KXSD9_I2C (×1): **to the Inbox** as CONFIG_KXSD9_I2C (heisenbug): Defined in drivers/iio/accel/Kconfig for the KXSD9 I2C interface.
+- CONFIG_KXSD9_SPI (×1): **to the Inbox** as CONFIG_KXSD9_SPI (heisenbug): Defined in drivers/iio/accel/Kconfig for the KXSD9 SPI interface.
+- CONFIG_eLIA (×1): **to the Inbox** (judge unsure) as CONFIG_eLIA (heisenbug): Not recognised as a kernel Kconfig symbol.
+- CONTRIBUTING.md (×1): not an answer: A repository file name, not a CONFIG_ symbol.
+- COPYING (×1): not an answer: A licence file name, not a CONFIG_ symbol.
+- Certifications (×1): not an answer: GitHub page text, not a kernel config option.
+- Changelog (×1): not an answer: Generic page text, not a kernel config option.
+- Code (×1): not an answer: GitHub page text, not a kernel config option.
+- Code Quality Quality analysis (×1): not an answer: GitHub feature text, not a kernel config option.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub feature text, not a kernel config option.
+- Code of conduct (×1): not an answer: Page text, not a kernel config option.
+- Codespaces Cloud development environments (×1): not an answer: GitHub feature text, not a kernel config option.
+- Common CLI compression tools (×1): not an answer: Page text, not a kernel config option.
+- Community (×1): not an answer: Page text, not a kernel config option.
+- Community Forum (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Company About (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Contact (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Contributing (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing page text, not a CONFIG_ symbol in any Kconfig file.
+- Custom properties (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Customer Stories (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Customer support (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Customize Copilot (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- D index (×1): not an answer: Alphabetical index heading from a web page, not a CONFIG_ symbol.
+- Developer articles (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Do not share my personal information (×1): not an answer: Privacy-setting page text, not a CONFIG_ symbol in any Kconfig file.
+- Docs (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Documentation (×1): not an answer: Generic word, not a CONFIG_ symbol in any Kconfig file.
+- E index (×1): not an answer: Alphabetical index heading from a web page, not a CONFIG_ symbol.
+- Enterprises (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Events & webinars (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- F index (×1): not an answer: Alphabetical index heading from a web page, not a CONFIG_ symbol.
+- Financial services (×1): not an answer: Website navigation text, not a CONFIG_ symbol in any Kconfig file.
+- Fork 8 (×1): not an answer: GitHub repository button text with a count, not a CONFIG_ symbol.
+- G index (×1): not an answer: Alphabetical index heading from a web page, not a CONFIG_ symbol.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing page text, not a CONFIG_ symbol in any Kconfig file.
+- GitHub Repository hosting (×1): not an answer: A generic hosting service description, not a CONFIG_ symbol in the kernel Kconfig files.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a kernel CONFIG_ symbol.
+- GitHub Status (×1): not an answer: A GitHub status page, not a kernel CONFIG_ symbol.
+- Government (×1): not an answer: A general word for a government, not a kernel CONFIG_ symbol.
+- H index (×1): not an answer: A bibliometric measure, not a kernel CONFIG_ symbol.
+- Healthcare (×1): not an answer: A general industry term, not a kernel CONFIG_ symbol.
+- I index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- Insights (×1): not an answer: A generic word or GitHub page, not a kernel CONFIG_ symbol.
+- Integrations (×1): not an answer: A generic word or GitHub page, not a kernel CONFIG_ symbol.
+- Issues 1 (×1): not an answer: Page text from a GitHub issues tab, not a kernel CONFIG_ symbol.
+- J index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- K index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- L index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- LICENSE.txt (×1): not an answer: A file in the source tree, not a CONFIG_ symbol.
+- LKDDb sources (×1): not an answer: A source data set for driver information, not a CONFIG_ symbol.
+- License (×1): not an answer: A general term; the kernel uses MODULE_LICENSE, not a CONFIG_ symbol.
+- Linux Kernel Driver DataBase (×1): not an answer: A driver reference database, not a kernel CONFIG_ symbol.
+- Linux packaging tools (×1): not an answer: A category of software tools, not a kernel CONFIG_ symbol.
+- M index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- Makefile (×1): not an answer: A build file in the source tree, not a CONFIG_ symbol.
+- Manage cookies (×1): not an answer: Browser UI text, not a kernel CONFIG_ symbol.
+- Manufacturing (×1): not an answer: A general industry term, not a kernel CONFIG_ symbol.
+- N index (×1): not an answer: Not a kernel CONFIG_ symbol or any recognised computing term.
+- Name (×1): not an answer: A generic word or form label, not a kernel CONFIG_ symbol.
+- Nonprofits (×1): not an answer: A general category of organisations, not a kernel CONFIG_ symbol.
+- Notifications (×1): not an answer: GitHub navigation text, not a kernel config symbol.
+- O index (×1): not an answer: Alphabetical index heading, not a config option.
+- P index (×1): not an answer: Alphabetical index heading, not a config option.
+- Packages file (×1): not an answer: A package-repository file, not a kernel Kconfig symbol.
+- Partners (×1): not an answer: Website navigation text, not a config option.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not a config option.
+- Pricing (×1): not an answer: Website navigation text, not a config option.
+- Privacy (×1): not an answer: Website navigation text, not a config option.
+- Projects (×1): not an answer: Website navigation text, not a config option.
+- Pull requests 4 (×1): not an answer: GitHub tab label with a count, not a config option.
+- Q index (×1): not an answer: Alphabetical index heading, not a config option.
+- R index (×1): not an answer: Alphabetical index heading, not a config option.
+- README (×1): not an answer: A documentation file in the kernel tree, not a Kconfig symbol.
+- README.md (×1): not an answer: A documentation file, not a Kconfig symbol.
+- Readme (×1): not an answer: A documentation file name, not a Kconfig symbol.
+- Release file (×1): not an answer: A repository metadata file, not a kernel config option.
+- Reload (×1): not an answer: A page or browser action, not a config option.
+- Report repository (×1): not an answer: GitHub menu text, not a config option.
+- Resource center (×1): not an answer: Website navigation text, not a config option.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a config option.
+- S index (×1): not an answer: Alphabetical index heading, not a config option.
+- SECURITY.md (×1): not an answer: A repository policy file, not a Kconfig symbol.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing page text, not a config option.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a config option.
+- Security (×1): not an answer: GitHub navigation text; the bare word is not a named CONFIG_ symbol.
+- Security and quality (×1): not an answer: Page heading text, not a CONFIG_ symbol.
+- Security policy (×1): not an answer: Repository link text, not a CONFIG_ symbol.
+- See all industries (×1): not an answer: Website navigation text, not a kernel config option.
+- Sign up (×1): not an answer: Website button text, not a kernel config option.
+- Skip to content (×1): not an answer: Accessibility link text on web pages, not a kernel config option.
+- Small and medium teams (×1): not an answer: Marketing page text, not a kernel config option.
+- Sqlite database (×1): not an answer: A database product, not a CONFIG_ symbol in Kconfig.
+- Star 42 (×1): not an answer: GitHub star-button text, not a kernel config option.
+- Startups (×1): not an answer: Marketing page text, not a kernel config option.
+- Status (×1): not an answer: Website navigation text, not a kernel config option.
+- Support Customer support (×1): not an answer: Footer page text, not a kernel config option.
+- T index (×1): not an answer: Alphabetical index navigation text, not a kernel config option.
+- THIRD_PARTY_LICENSES.txt (×1): not an answer: A license file name, not a CONFIG_ symbol.
+- Tags (×1): not an answer: Website navigation text, not a kernel config option.
+- Terms (×1): not an answer: Footer link text, not a kernel config option.
+- The individual packages are GPG signed (×1): not an answer: A sentence of page text, not a kernel config option.
+- The make command (×1): not an answer: A build tool command, not a CONFIG_ symbol.
+- The uv command (×1): not an answer: A Python tool command, not a CONFIG_ symbol.
+- Training (×1): not an answer: Website navigation text, not a kernel config option.
+- Trending repos (×1): not an answer: GitHub navigation text, not a kernel config option.
+- Trust Center (×1): not an answer: Website footer text, not a kernel config option.
+- U index (×1): not an answer: Alphabetical index navigation text, not a kernel config option.
+- V index (×1): not an answer: Alphabetical index navigation text, not a kernel config option.
+- View all files (×1): not an answer: GitHub UI text, not a kernel config option.
+- W index (×1): not an answer: Alphabetical index navigation text, not a kernel config option.
+- Why GitHub (×1): not an answer: A phrase or question, not a CONFIG_ symbol in any Kconfig file.
+- X index (×1): not an answer: Not a CONFIG_ symbol; it reads like a placeholder or a page label.
+- Y index (×1): not an answer: Not a CONFIG_ symbol; it reads like a placeholder or a page label.
+- Z index (×1): not an answer: Not a CONFIG_ symbol; it reads like a placeholder or a page label.
+- config.ini (×1): not an answer: A generic config file name, not a Kconfig symbol.
+- download a tarball (×1): not an answer: An instruction phrase, not a CONFIG_ symbol.
+- gh-pages branch on Github (×1): not an answer: A GitHub branch reference, not a kernel config option.
+- github (×1): not an answer: A hosting service name, not a CONFIG_ symbol.
+- gitignore (×1): not an answer: A git file name, not a Kconfig symbol.
+- gpg-keys (×1): not an answer: A generic term for GPG key files, not a CONFIG_ symbol.
+- index.html (×1): not an answer: A web page file name, not a Kconfig symbol.
+- kconfigs (×1): not an answer: The name of a project repository, not a CONFIG_ symbol.
+- linux (×1): not an answer: The kernel's name, not a CONFIG_ symbol.
+- linux-kernel (×1): not an answer: The kernel's name, not a CONFIG_ symbol.
+- oracle (×1): not an answer: A company name, not a CONFIG_ symbol.
+- oracle.github.io/kconfigs/ (×1): not an answer: A website URL, not a CONFIG_ symbol.
+- oracle/template-repo (×1): not an answer: A repository path, not a CONFIG_ symbol.
+- our webpage (×1): not an answer: Page text, not a CONFIG_ symbol.
+- pre-commit-config.yaml (×1): not an answer: A tooling config file name, not a Kconfig symbol.
+- pyproject.toml (×1): not an answer: A Python project file name, not a Kconfig symbol.
+- review our contribution guide (×1): not an answer: An instruction phrase, not a CONFIG_ symbol.
+- security guide (×1): not an answer: A document title, not a CONFIG_ symbol.
+- tests (×1): not an answer: A generic word, not a CONFIG_ symbol defined in Kconfig.
+- tux-sm.png (×1): not an answer: An image file name, not a Kconfig symbol.
+- uv.lock (×1): not an answer: A Python lock file name, not a Kconfig symbol.
+- web LKDDb index (×1): not an answer: LKDDb is a web database that catalogues kernel options, and this is a page on that site, not a CONFIG_ symbol.
+- web interface (×1): not an answer: A generic phrase for a UI, not a CONFIG_ symbol defined in any Kconfig file.
+- web page (×1): not an answer: A generic term for a document, not a CONFIG_ symbol defined in any Kconfig file.

@@ -269,3 +269,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Dnepr, ES-1060, Kiev, Promin, Mikrosha, Apogey BK-01, Partner 01.01, Poly-Computer 880, Tesla Ondra, Odra, Elwro 800 Junior, Mazovia, Tesla PMD 80, SAPI-1, K-202, Primo, Pravetz 8M, TIM-S, HT-1080Z, Scorpion ZS-256.
+- Folded into an existing answer as an alias (1): Robotron KC 85/4 -> KC 85.
+- Rejected to design/inbox-rejected/soviet-computer.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,1115 @@
+# Rejected from the linux-kernel-config-option Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- CONFIG_KILAUEA (suggested: heisenbug) — Single board support, not a feature.
+- CONFIG_KMX61 (suggested: heisenbug) — Individual sensor driver.
+- CONFIG_KORINA (suggested: heisenbug) — Single board support.
+- CONFIG_KPC2000 (suggested: heisenbug) — Individual staging device driver.
+- CONFIG_KPSS_XCC (suggested: heisenbug) — Individual clock controller driver.
+- CONFIG_KRAITCC (suggested: heisenbug) — Individual clock controller driver.
+- CONFIG_KS0108 (suggested: heisenbug) — Individual LCD controller driver.
+- CONFIG_KS7010 (suggested: heisenbug) — Individual wifi device driver.
+- CONFIG_KS8842 (suggested: heisenbug) — Individual Ethernet device driver.
+- CONFIG_KS8851 (suggested: heisenbug) — Individual Ethernet device driver.
+- CONFIG_KVM_440 (suggested: heisenbug) — Hardware-specific (PowerPC 440) KVM backend, not a named feature.
+- CONFIG_KVM_MMIO (suggested: heisenbug) — Internal KVM helper symbol, not a feature.
+- CONFIG_KVM_MPIC (suggested: heisenbug) — Interrupt controller emulation detail.
+- CONFIG_KVM_X86 (suggested: leak) — Internal architecture symbol, not a feature.
+- CONFIG_KVM_XICS (suggested: heisenbug) — Interrupt controller emulation detail.
+- CONFIG_KVM_XIVE (suggested: heisenbug) — Interrupt controller emulation detail.
+- CONFIG_KXSD9 (suggested: heisenbug) — Individual accelerometer driver.
+
+## 2026-12-07
+
+- CONFIG_060_WRITETHROUGH (suggested: heisenbug) — m68k 060 cache mode option, not a named feature; symbol form.
+- CONFIG_104_QUAD_8 (suggested: heisenbug) — Individual device driver, symbol form.
+- CONFIG_16KB_2LEVEL (suggested: heisenbug) — Page table layout build option, symbol form.
+- CONFIG_16KB_3LEVEL (suggested: heisenbug) — Page table layout build option, symbol form.
+- CONFIG_16KSTACKS (suggested: heisenbug) — Stack size build option, symbol form.
+- CONFIG_21285_WATCHDOG (suggested: heisenbug) — Individual watchdog device driver, symbol form.
+- CONFIG_29BIT (suggested: heisenbug) — Architecture mode flag, symbol form.
+- CONFIG_2BUFF_MODE (suggested: heisenbug) — Individual driver mode option, symbol form.
+- CONFIG_32BIT (suggested: npe) — Architecture flag, not a feature; symbol form.
+- CONFIG_32BIT_REDUCED (suggested: leak) — Architecture variant flag, symbol form.
+- CONFIG_32BIT_STANDARD (suggested: leak) — Architecture variant flag, symbol form.
+- CONFIG_3C359 (suggested: heisenbug) — Individual NIC driver, symbol form.
+- CONFIG_3C515 (suggested: heisenbug) — Individual NIC driver, symbol form.
+- CONFIG_3_LEVEL_PGTABLES (suggested: race) — Page table build option, symbol form.
+- CONFIG_403GCX (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405EP (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405EX (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405EZ (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405GP (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405GPR (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405LP (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_405_DMA (suggested: heisenbug) — Hardware-specific DMA option, symbol form.
+- CONFIG_40x (suggested: leak) — CPU family flag, symbol form.
+- CONFIG_440 (suggested: leak) — CPU family flag, symbol form.
+- CONFIG_440A (suggested: heisenbug) — CPU family flag, symbol form.
+- CONFIG_440EP (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_440EPX (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_440GP (suggested: heisenbug) — Specific CPU model, symbol form.
+- CONFIG_440GRX (suggested: heisenbug) — SoC variant build option, not a feature
+- CONFIG_440GX (suggested: heisenbug) — SoC variant build option, not a feature
+- CONFIG_440SP (suggested: heisenbug) — SoC variant build option, not a feature
+- CONFIG_440SPE (suggested: heisenbug) — SoC variant build option, not a feature
+- CONFIG_440_CPU (suggested: heisenbug) — CPU core selection build option
+- CONFIG_44x (suggested: race) — PowerPC platform/CPU selection, not a feature
+- CONFIG_460EX (suggested: heisenbug) — SoC variant build option
+- CONFIG_460SX (suggested: heisenbug) — SoC variant build option
+- CONFIG_464_CPU (suggested: heisenbug) — CPU core selection build option
+- CONFIG_476FPE (suggested: heisenbug) — CPU erratum workaround option
+- CONFIG_476FPE_ERR46 (suggested: heisenbug) — CPU erratum workaround option
+- CONFIG_476_CPU (suggested: heisenbug) — CPU core selection build option
+- CONFIG_4KB_2LEVEL (suggested: heisenbug) — Page table layout build option
+- CONFIG_4KB_3LEVEL (suggested: heisenbug) — Page table layout build option
+- CONFIG_4KB_4LEVEL (suggested: heisenbug) — Page table layout build option
+- CONFIG_4xx (suggested: heisenbug) — Platform family selection, not a feature
+- CONFIG_4xx_SOC (suggested: heisenbug) — Platform SoC selection, not a feature
+- CONFIG_53C700_BE_BUS (suggested: heisenbug) — Driver sub-option for one device
+- CONFIG_53C700_IO_MAPPED (suggested: heisenbug) — Driver sub-option for one device
+- CONFIG_53C700_LE_ON_BE (suggested: heisenbug) — Driver sub-option for one device
+- CONFIG_53C700_MEM_MAPPED (suggested: heisenbug) — Driver sub-option for one device
+- CONFIG_53C700_USE_CONSISTENT (suggested: heisenbug) — Driver sub-option for one device
+- CONFIG_60XX_WDT (suggested: heisenbug) — Individual watchdog driver
+- CONFIG_64BIT_CONTEXT (suggested: heisenbug) — Internal build option, not a feature
+- CONFIG_64BIT_PHYS_ADDR (suggested: heisenbug) — Internal build option, not a feature
+- CONFIG_64BIT_TIME (suggested: heisenbug) — Internal build option, not a feature
+- CONFIG_64KB_2LEVEL (suggested: heisenbug) — Page table layout build option
+- CONFIG_64KB_3LEVEL (suggested: heisenbug) — Page table layout build option
+- CONFIG_68360_ENET (suggested: heisenbug) — Individual device driver
+- CONFIG_68360_SERIAL (suggested: heisenbug) — Individual device driver
+- CONFIG_6LOWPAN_DEBUGFS (suggested: heisenbug) — Sub-option of 6LoWPAN, debugfs knob
+- CONFIG_6LOWPAN_GHC_EXT_HDR_DEST (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_6LOWPAN_GHC_EXT_HDR_FRAG (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_6LOWPAN_GHC_EXT_HDR_HOP (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_6LOWPAN_GHC_EXT_HDR_ROUTE (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_6LOWPAN_GHC_ICMPV6 (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_6LOWPAN_GHC_UDP (suggested: heisenbug) — 6LoWPAN sub-option, not a named feature
+- CONFIG_8139CP (suggested: race) — Individual Realtek device driver, out of scope.
+- CONFIG_8139TOO (suggested: race) — Individual RTL8139 device driver, out of scope.
+- CONFIG_8139TOO_8129 (suggested: race) — Sub-option of a single device driver.
+- CONFIG_8139TOO_PIO (suggested: race) — Sub-option of a single device driver.
+- CONFIG_8139TOO_TUNE_TWISTER (suggested: heisenbug) — Tuning sub-option of a single device driver.
+- CONFIG_8139_OLD_RX_RESET (suggested: heisenbug) — Workaround sub-option of a single device driver.
+- CONFIG_8139_RXBUF_IDX (suggested: heisenbug) — Buffer size parameter of a single device driver.
+- CONFIG_8260 (suggested: race) — PowerPC board/CPU symbol, not a feature.
+- CONFIG_8260_PCI9 (suggested: heisenbug) — Board-specific errata option.
+- CONFIG_8260_PCI9_IDMA1 (suggested: heisenbug) — Board-specific hardware option.
+- CONFIG_8260_PCI9_IDMA2 (suggested: heisenbug) — Board-specific hardware option.
+- CONFIG_8260_PCI9_IDMA3 (suggested: heisenbug) — Board-specific hardware option.
+- CONFIG_8260_PCI9_IDMA4 (suggested: heisenbug) — Board-specific hardware option.
+- CONFIG_8272 (suggested: heisenbug) — Floppy controller chip option, not a feature.
+- CONFIG_83xx (suggested: race) — PowerPC platform symbol, not a feature.
+- CONFIG_83xx_WDT (suggested: heisenbug) — Device-specific watchdog driver.
+- CONFIG_842_DECOMPRESS_KUNIT_TEST (suggested: heisenbug) — KUnit test option, not a feature.
+- CONFIG_85xx (suggested: race) — PowerPC platform symbol, not a feature.
+- CONFIG_85xx_PCI2 (suggested: heisenbug) — Board-specific errata option.
+- CONFIG_860_CPU (suggested: heisenbug) — CPU model selection symbol, not a feature.
+- CONFIG_8723AU_AP_MODE (suggested: heisenbug) — Staging single-device driver sub-option.
+- CONFIG_8723AU_BT_COEXIST (suggested: heisenbug) — Staging single-device driver sub-option.
+- CONFIG_8723AU_P2P (suggested: heisenbug) — Staging single-device driver sub-option.
+- CONFIG_88EU_AP_MODE (suggested: heisenbug) — Staging single-device driver sub-option.
+- CONFIG_88EU_P2P (suggested: heisenbug) — Staging single-device driver sub-option.
+- CONFIG_88PM886_GPADC (suggested: heisenbug) — Individual PMIC ADC device driver.
+- CONFIG_8XX_MINIMAL_FPEMU (suggested: heisenbug) — Platform-specific FP emulation sub-option.
+- CONFIG_8xx_COPYBACK (suggested: heisenbug) — Platform-specific cache mode option.
+- CONFIG_8xx_CPU15 (suggested: heisenbug) — CPU erratum workaround build option, not a feature
+- CONFIG_8xx_CPU6 (suggested: heisenbug) — CPU erratum workaround build option, not a feature
+- CONFIG_8xx_GPIO (suggested: heisenbug) — Individual board GPIO driver, not a named feature
+- CONFIG_8xx_WDT (suggested: heisenbug) — Individual board watchdog driver
+- CONFIG_977_WATCHDOG (suggested: heisenbug) — Individual device driver (Netwinder 977 watchdog)
+- CONFIG_E100 (suggested: leak) — Individual NIC driver (e100)
+- CONFIG_E1000 (suggested: leak) — Individual NIC driver (e1000)
+- CONFIG_E1000E (suggested: leak) — Individual NIC driver; e1000e explicitly out of scope
+- CONFIG_E1000E_HWTS (suggested: heisenbug) — Sub-option of a single NIC driver
+- CONFIG_E1000_DISABLE_PACKET_SPLIT (suggested: heisenbug) — Sub-option of a single NIC driver
+- CONFIG_E1000_NAPI (suggested: heisenbug) — Sub-option of a single NIC driver
+- CONFIG_E100_NAPI (suggested: heisenbug) — Sub-option of a single NIC driver
+- CONFIG_E1355_FB_BASE (suggested: heisenbug) — Board-specific base address value
+- CONFIG_E1355_REG_BASE (suggested: heisenbug) — Board-specific base address value
+- CONFIG_E2 (suggested: heisenbug) — Hardware CPU model option, not a feature
+- CONFIG_E200 (suggested: heisenbug) — CPU core selection option, not a feature
+- CONFIG_E2100 (suggested: heisenbug) — Individual network card driver (E2100)
+- CONFIG_E300C2_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_E300C3_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_E500 (suggested: race) — CPU core selection option
+- CONFIG_E500MC_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_E500_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_E5500_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_E6500_CPU (suggested: heisenbug) — CPU core selection option
+- CONFIG_EADM_SCH (suggested: heisenbug) — Individual s390 device driver
+- CONFIG_EARLYFB (suggested: heisenbug) — Individual early framebuffer driver, not a family
+- CONFIG_EARLY_PRINTK_INTEL_MID (suggested: heisenbug) — Platform-specific early printk sub-option
+- CONFIG_EARLY_PRINTK_MRST (suggested: heisenbug) — Platform-specific early printk sub-option
+- CONFIG_EARLY_SCIF_CONSOLE (suggested: heisenbug) — Board-specific early console option
+- CONFIG_EARLY_SCIF_CONSOLE_PORT (suggested: heisenbug) — Board-specific port number option
+- CONFIG_EASYCAP (suggested: heisenbug) — Single USB capture device driver, out of scope
+- CONFIG_EASYCAP_DEBUG (suggested: heisenbug) — Debug sub-option of one device driver
+- CONFIG_EASYCAP_OSS (suggested: heisenbug) — Sub-option of one device driver
+- CONFIG_EASYCAP_SND (suggested: heisenbug) — Sub-option of one device driver
+- CONFIG_EBC_C384_WDT (suggested: heisenbug) — Individual watchdog device driver
+- CONFIG_EBIU_FCTLVAL (suggested: heisenbug) — Blackfin hardware register value, not a feature
+- CONFIG_EBIU_MBSCTLVAL (suggested: heisenbug) — Blackfin hardware register value, not a feature
+- CONFIG_EBIU_MODEVAL (suggested: heisenbug) — Blackfin hardware register value, not a feature
+- CONFIG_EBONY (suggested: heisenbug) — Individual board option
+- CONFIG_ECONET_AUNUDP (suggested: heisenbug) — Sub-option of Econet, not a standalone feature
+- CONFIG_ECONET_EN751221_INTC (suggested: heisenbug) — Individual SoC interrupt controller driver
+- CONFIG_ECONET_EN751221_TIMER (suggested: heisenbug) — Individual SoC timer driver
+- CONFIG_ECONET_NATIVE (suggested: heisenbug) — Sub-option of Econet
+- CONFIG_ECRYPT_FS_MESSAGING (suggested: heisenbug) — Sub-option of eCryptfs
+- CONFIG_EC_ACER_ASPIRE1 (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_ASUS_GLYMUR (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_HUAWEI_GAOKUN (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_LENOVO_THINKPAD_T14S (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_LENOVO_YOGA_C630 (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_LENOVO_YOGA_SLIM7X_GEN11 (suggested: heisenbug) — Individual laptop EC driver
+- CONFIG_EC_QCOM_HAMOA (suggested: heisenbug) — Individual platform EC driver
+- CONFIG_EDAC_ALTERA (suggested: heisenbug) — Vendor-specific EDAC driver sub-option
+- CONFIG_EDAC_ALTERA_DMA (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_ETHERNET (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_L2C (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_MC (suggested: race) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_NAND (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_OCRAM (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_QSPI (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_SDMMC (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_SDRAM (suggested: race) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_ALTERA_USB (suggested: heisenbug) — Sub-option of Altera EDAC driver
+- CONFIG_EDAC_AL_MC (suggested: heisenbug) — Individual memory controller EDAC driver
+- CONFIG_EDAC_AMD64 (suggested: leak) — Individual chipset EDAC driver
+- CONFIG_EDAC_AMD64_ERROR_INJECTION (suggested: heisenbug) — Sub-option of one EDAC driver
+- CONFIG_EDAC_AMD76X (suggested: heisenbug) — Individual chipset EDAC driver
+- CONFIG_EDAC_AMD8111 (suggested: heisenbug) — Individual chipset EDAC driver
+- CONFIG_EDAC_AMD8131 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol rather than a feature name.
+- CONFIG_EDAC_ARMADA_XP (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_ASPEED (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_BLUEFIELD (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_CELL (suggested: heisenbug) — Individual platform driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_CORTEX_A72 (suggested: heisenbug) — Individual CPU driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_CPC925 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_DMC520 (suggested: heisenbug) — Individual memory controller driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_E752X (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_E7XXX (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_HIGHBANK_L2 (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_HIGHBANK_MC (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I10NM (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I3000 (suggested: race) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I3200 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I5000 (suggested: race) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I5100 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I5400 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I7300 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I7CORE (suggested: race) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I82443BXGX (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I82860 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I82875P (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_I82975X (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_IE31200 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_IGEN6 (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_IMH (suggested: heisenbug) — Individual chipset driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_LAYERSCAPE (suggested: race) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_LOONGSON (suggested: heisenbug) — Individual SoC driver, and a CONFIG_ symbol.
+- CONFIG_EDAC_MPC85XX (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_MV64X60 (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_NPCM (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_OCTEON_L2C (suggested: heisenbug) — Individual SoC device driver, out of scope.
+- CONFIG_EDAC_OCTEON_LMC (suggested: heisenbug) — Individual SoC device driver, out of scope.
+- CONFIG_EDAC_OCTEON_PC (suggested: heisenbug) — Individual SoC device driver, out of scope.
+- CONFIG_EDAC_OCTEON_PCI (suggested: heisenbug) — Individual SoC device driver, out of scope.
+- CONFIG_EDAC_PASEMI (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_PND2 (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_POLL (suggested: race) — Internal helper symbol, not a named feature.
+- CONFIG_EDAC_PPC4XX (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_QCOM (suggested: race) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_R82600 (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_SBRIDGE (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_SIFIVE (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_SKX (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_SUPPORT (suggested: leak) — Hidden internal support symbol, not a feature.
+- CONFIG_EDAC_SYNOPSYS (suggested: heisenbug) — Individual controller driver, out of scope.
+- CONFIG_EDAC_THUNDERX (suggested: race) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_TI (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_TILE (suggested: heisenbug) — Individual arch driver, out of scope.
+- CONFIG_EDAC_VERSAL (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_VERSALNET (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_X38 (suggested: heisenbug) — Individual chipset driver, out of scope.
+- CONFIG_EDAC_XGENE (suggested: heisenbug) — Individual SoC driver, out of scope.
+- CONFIG_EDAC_ZYNQMP (suggested: race) — Individual SoC driver, out of scope.
+- CONFIG_EDD_OFF (suggested: heisenbug) — Choice setting to disable EDD, not a feature.
+- CONFIG_EEEPC_LAPTOP (suggested: leak) — Single laptop model driver, out of scope.
+- CONFIG_EEEPC_WMI (suggested: heisenbug) — Single laptop model driver, out of scope.
+- CONFIG_EEPRO100 (suggested: leak) — Individual NIC driver, out of scope.
+- CONFIG_EEPRO100_PIO (suggested: heisenbug) — Sub-option of an individual NIC driver.
+- CONFIG_EEPROM_93CX6 (suggested: heisenbug) — Individual EEPROM chip driver, out of scope.
+- CONFIG_EEPROM_93XX46 (suggested: heisenbug) — Individual EEPROM chip driver, out of scope.
+- CONFIG_EEPROM_AT24 (suggested: race) — Individual EEPROM chip driver, out of scope.
+- CONFIG_EEPROM_AT25 (suggested: heisenbug) — Individual EEPROM chip driver, out of scope.
+- CONFIG_EEPROM_DIGSY_MTC_CFG (suggested: heisenbug) — Individual device driver option, not a feature family.
+- CONFIG_EEPROM_EE1004 (suggested: heisenbug) — Single EEPROM device driver.
+- CONFIG_EEPROM_IDT_89HPESX (suggested: heisenbug) — Single device driver (IDT 89HPESx).
+- CONFIG_EEPROM_LEGACY (suggested: heisenbug) — Legacy single driver option; also a raw CONFIG_ symbol.
+- CONFIG_EEPROM_M24LR (suggested: heisenbug) — Single device driver (M24LR).
+- CONFIG_EEPROM_MAX6875 (suggested: heisenbug) — Single device driver (MAX6875).
+- CONFIG_EEPROM_SUNXI_SID (suggested: heisenbug) — SoC-specific SID driver, individual device.
+- CONFIG_EEXPRESS (suggested: heisenbug) — Single NIC driver (EtherExpress).
+- CONFIG_EEXPRESS_PRO (suggested: heisenbug) — Single NIC driver (EtherExpress Pro).
+- CONFIG_EFI_ARMSTUB (suggested: heisenbug) — Build/boot stub detail, not a named feature.
+- CONFIG_EFI_ARMSTUB_DTB_LOADER (suggested: heisenbug) — Narrow sub-option of the EFI stub.
+- CONFIG_EFI_BOOTLOADER_CONTROL (suggested: heisenbug) — Narrow sub-option, not a named feature.
+- CONFIG_EFI_CAPSULE_QUIRK_QUARK_CSH (suggested: heisenbug) — Board-specific quirk option.
+- CONFIG_EFI_COCO_SECRET (suggested: heisenbug) — Narrow sub-option (confidential computing secret area).
+- CONFIG_EFI_CUSTOM_SSDT_OVERLAYS (suggested: heisenbug) — Narrow tuning option.
+- CONFIG_EFI_DEV_PATH_PARSER (suggested: heisenbug) — Internal helper option, not a named feature.
+- CONFIG_EFI_DISABLE_PCI_DMA (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_DISABLE_RUNTIME (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_DXE_MEM_ATTRIBUTES (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_EMBEDDED_FIRMWARE (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_ESRT (suggested: heisenbug) — Narrow table support option.
+- CONFIG_EFI_FAKE_MEMMAP (suggested: heisenbug) — Debug/test sub-option.
+- CONFIG_EFI_GENERIC_STUB_INITRD_CMDLINE_LOADER (suggested: heisenbug) — Narrow sub-option of EFI stub.
+- CONFIG_EFI_HANDOVER_PROTOCOL (suggested: heisenbug) — Narrow boot protocol sub-option.
+- CONFIG_EFI_MAX_FAKE_MEM (suggested: heisenbug) — Numeric tuning value option.
+- CONFIG_EFI_PARAMS_FROM_FDT (suggested: heisenbug) — Internal helper option.
+- CONFIG_EFI_PCDP (suggested: heisenbug) — Narrow table support option.
+- CONFIG_EFI_PGT_DUMP (suggested: heisenbug) — Debug sub-option.
+- CONFIG_EFI_RCI2_TABLE (suggested: heisenbug) — Narrow vendor table option.
+- CONFIG_EFI_RTC (suggested: heisenbug) — Narrow RTC driver option.
+- CONFIG_EFI_RUNTIME_MAP (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_RUNTIME_WRAPPERS (suggested: heisenbug) — Internal helper option.
+- CONFIG_EFI_SBAT (suggested: heisenbug) — Narrow sub-option.
+- CONFIG_EFI_SBAT_FILE (suggested: heisenbug) — Build-time file path string, not a feature
+- CONFIG_EFI_VARS_PSTORE_DEFAULT_DISABLE (suggested: heisenbug) — Default-value sub-option, not a feature
+- CONFIG_EHEA (suggested: heisenbug) — Individual IBM device driver
+- CONFIG_EIGER (suggested: heisenbug) — Board/platform option
+- CONFIG_EINT_MTK (suggested: heisenbug) — Individual SoC pinctrl helper driver
+- CONFIG_EISA_NAMES (suggested: heisenbug) — Sub-option for device name database
+- CONFIG_EISA_PCI_EISA (suggested: heisenbug) — Sub-option of EISA, not a feature
+- CONFIG_EISA_VIRTUAL_ROOT (suggested: leak) — Sub-option of EISA
+- CONFIG_EISA_VLB_PRIMING (suggested: race) — Sub-option of EISA
+- CONFIG_ELECTRA_CF (suggested: heisenbug) — Individual board device driver
+- CONFIG_ELECTRA_IDE (suggested: heisenbug) — Individual board device driver
+- CONFIG_ELF_KERNEL (suggested: leak) — Architecture boot format option
+- CONFIG_ELITE (suggested: heisenbug) — Individual network device driver
+- CONFIG_ELMC (suggested: heisenbug) — Individual network card driver
+- CONFIG_ELMC_II (suggested: heisenbug) — Individual network card driver
+- CONFIG_ELPLUS (suggested: heisenbug) — Individual network card driver
+- CONFIG_EMAC_ROCKCHIP (suggested: race) — Individual SoC ethernet driver
+- CONFIG_EMBEDDED6xx (suggested: heisenbug) — Platform/CPU selection option
+- CONFIG_EMBEDDEDBOOT (suggested: heisenbug) — Board bootloader option
+- CONFIG_EMBEDDED_RAMDISK (suggested: race) — Build-time ramdisk option
+- CONFIG_EMBEDDED_RAMDISK_IMAGE (suggested: heisenbug) — Build-time path string
+- CONFIG_EMMA2RH (suggested: heisenbug) — Board/platform option
+- CONFIG_EMULATED_CMPXCHG (suggested: heisenbug) — Internal arch helper symbol
+- CONFIG_EMU_SIZE (suggested: heisenbug) — Numeric size value option
+- CONFIG_EM_TIMER_STI (suggested: heisenbug) — Individual timer driver
+- CONFIG_ENABLE_MUST_CHECK (suggested: leak) — Compiler warning attribute option
+- CONFIG_ENABLE_WARN_DEPRECATED (suggested: leak) — Build warning option, not a feature
+- CONFIG_ENA_ETHERNET (suggested: race) — Single NIC driver (Amazon ENA), not a feature or family; CONFIG_ symbol form
+- CONFIG_ENC28J60 (suggested: race) — Individual Ethernet chip driver
+- CONFIG_ENC28J60_WRITEVERIFY (suggested: heisenbug) — Sub-option of one device driver
+- CONFIG_ENCX24J600 (suggested: heisenbug) — Individual Ethernet chip driver
+- CONFIG_ENET_BIG_BUFFERS (suggested: heisenbug) — Tuning option of one driver
+- CONFIG_ENET_FLASH_PIN (suggested: heisenbug) — Board/driver pin option
+- CONFIG_ENIC (suggested: heisenbug) — Individual Cisco NIC driver
+- CONFIG_ENP2611_MSF_NET (suggested: heisenbug) — Individual board network driver
+- CONFIG_ENS160 (suggested: heisenbug) — Individual sensor device driver
+- CONFIG_ENS160_I2C (suggested: heisenbug) — Bus-specific part of a single device driver
+- CONFIG_ENS160_SPI (suggested: heisenbug) — Bus-specific part of a single device driver
+- CONFIG_ENS210 (suggested: heisenbug) — Individual sensor device driver
+- CONFIG_ENTRY_ADDRESS (suggested: heisenbug) — Build/address parameter, not a feature
+- CONFIG_ENTRY_OFFSET (suggested: heisenbug) — Build/address parameter, not a feature
+- CONFIG_ENVCTRL (suggested: heisenbug) — Single Sun environmental control driver
+- CONFIG_ENVELOPE_DETECTOR (suggested: heisenbug) — Individual IIO device driver
+- CONFIG_EP405 (suggested: heisenbug) — Individual board option
+- CONFIG_EP405PC (suggested: heisenbug) — Individual board option
+- CONFIG_EP7211_DONGLE (suggested: heisenbug) — Individual IrDA dongle driver
+- CONFIG_EP7211_IR (suggested: heisenbug) — Individual board IR driver
+- CONFIG_EP72XX_ROM_BOOT (suggested: heisenbug) — Board boot option
+- CONFIG_EP8248E (suggested: heisenbug) — Individual board option
+- CONFIG_EP93XX_ADC (suggested: heisenbug) — Individual ADC driver
+- CONFIG_EP93XX_DMA (suggested: heisenbug) — Individual SoC DMA driver
+- CONFIG_EP93XX_EARLY_UART1 (suggested: heisenbug) — Board debug UART setting
+- CONFIG_EP93XX_EARLY_UART2 (suggested: heisenbug) — Board debug UART setting
+- CONFIG_EP93XX_EARLY_UART3 (suggested: heisenbug) — Board debug UART setting
+- CONFIG_EP93XX_ETH (suggested: race) — Individual Ethernet driver
+- CONFIG_EP93XX_PWM (suggested: heisenbug) — Individual PWM driver
+- CONFIG_EP93XX_SDCE0_PHYS_OFFSET (suggested: heisenbug) — Memory offset value, not a feature
+- CONFIG_EP93XX_SDCE1_PHYS_OFFSET (suggested: heisenbug) — Memory offset value, not a feature
+- CONFIG_EP93XX_SDCE2_PHYS_OFFSET (suggested: heisenbug) — Memory offset value, not a feature
+- CONFIG_EP93XX_SDCE3_ASYNC_PHYS_OFFSET (suggested: heisenbug) — Memory offset value, not a feature
+- CONFIG_EP93XX_SDCE3_SYNC_PHYS_OFFSET (suggested: heisenbug) — Memory offset value, not a feature
+- CONFIG_EP93XX_SOC (suggested: race) — Individual SoC platform symbol
+- CONFIG_EP93XX_SOC_COMMON (suggested: heisenbug) — Internal common-code symbol
+- CONFIG_EP93XX_TIMER (suggested: heisenbug) — Individual SoC timer driver
+- CONFIG_EP93XX_WATCHDOG (suggested: race) — Individual device watchdog driver, out of scope.
+- CONFIG_EPIC100 (suggested: race) — Single NIC driver (SMC EPIC/100), an individual device.
+- CONFIG_EPIC_SERIAL_MODE (suggested: heisenbug) — Hardware-specific tuning toggle, not a feature.
+- CONFIG_EROFS_FS_CLUSTER_PAGE_LIMIT (suggested: heisenbug) — Numeric tuning parameter, not a feature.
+- CONFIG_EROFS_FS_DEBUG (suggested: heisenbug) — Debug toggle of a filesystem, not a standalone feature.
+- CONFIG_EROFS_FS_IO_MAX_RETRIES (suggested: heisenbug) — Numeric tuning parameter, not a feature.
+- CONFIG_EROFS_FS_PCPU_KTHREAD_HIPRI (suggested: heisenbug) — Priority tweak of a sub-option, not a feature.
+- CONFIG_EROFS_FS_USE_VM_MAP_RAM (suggested: heisenbug) — Implementation tweak (vm_map_ram), not a feature.
+- CONFIG_EROFS_FS_ZIP_ACCEL (suggested: heisenbug) — Hardware acceleration sub-option, not a named feature.
+- CONFIG_EROFS_FS_ZIP_CACHE_BIPOLAR (suggested: heisenbug) — Cache policy choice value, not a feature.
+- CONFIG_EROFS_FS_ZIP_CACHE_UNIPOLAR (suggested: heisenbug) — Cache policy choice value, not a feature.
+- CONFIG_EROFS_FS_ZIP_LZMA_DEFAULT_MAX_STREAMS (suggested: heisenbug) — Numeric tuning parameter, not a feature.
+- CONFIG_EROFS_FS_ZIP_NO_CACHE (suggested: heisenbug) — Cache policy choice value, not a feature.
+- CONFIG_ERRATA_ANDES_CMO (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ERRATA_MIPS_P8700_PAUSE_OPCODE (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ERRATA_MIPS_P8700_WFI (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ERRATA_SIFIVE_CIP_1200 (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ERRATA_SIFIVE_CIP_453 (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ERRATA_SIFIVE_MAL_9092 (suggested: heisenbug) — Specific hardware erratum workaround, not a feature.
+- CONFIG_ES3210 (suggested: heisenbug) — Individual NIC driver (ES3210).
+- CONFIG_ESI_DONGLE (suggested: heisenbug) — Individual IrDA dongle driver.
+- CONFIG_ESI_DONGLE_OLD (suggested: heisenbug) — Individual IrDA dongle driver, old variant.
+- CONFIG_ESPSERIAL (suggested: heisenbug) — Individual serial card driver.
+- CONFIG_EST8260 (suggested: heisenbug) — Specific board, not a feature.
+- CONFIG_ET131X (suggested: leak) — Individual NIC driver.
+- CONFIG_ET131X_DEBUG (suggested: heisenbug) — Debug toggle for a single device driver.
+- CONFIG_ETH16I (suggested: heisenbug) — Individual NIC driver.
+- CONFIG_ETHOC (suggested: heisenbug) — Individual MAC driver (OpenCores).
+- CONFIG_ETRAX100LX (suggested: race) — CPU/board variant selection.
+- CONFIG_ETRAX100LX_V2 (suggested: heisenbug) — CPU variant selection.
+- CONFIG_ETRAX200LX (suggested: heisenbug) — CPU variant selection.
+- CONFIG_ETRAXFS (suggested: heisenbug) — SoC variant selection.
+- CONFIG_ETRAXFS_SERIAL (suggested: heisenbug) — Individual SoC serial driver.
+- CONFIG_ETRAX_ARCH_V10 (suggested: heisenbug) — Architecture version selection.
+- CONFIG_ETRAX_ARCH_V32 (suggested: heisenbug) — Architecture version selection.
+- CONFIG_ETRAX_AXISFLASHMAP (suggested: heisenbug) — Board-specific flash map.
+- CONFIG_ETRAX_AXISFLASHMAP_MTD0WHOLE (suggested: heisenbug) — Board-specific flash map setting.
+- CONFIG_ETRAX_CARDBUS (suggested: heisenbug) — Board-specific hardware option.
+- CONFIG_ETRAX_CMDLINE (suggested: heisenbug) — Platform command-line setting.
+- CONFIG_ETRAX_CSP0_LEDS (suggested: heisenbug) — Board-specific LED option.
+- CONFIG_ETRAX_DDR (suggested: heisenbug) — Board memory configuration.
+- CONFIG_ETRAX_DDR2_CONFIG (suggested: heisenbug) — Board memory configuration value.
+- CONFIG_ETRAX_DDR2_LATENCY (suggested: heisenbug) — Board memory timing setting.
+- CONFIG_ETRAX_DDR2_MRS (suggested: heisenbug) — Board memory register setting.
+- CONFIG_ETRAX_DDR2_TIMING (suggested: heisenbug) — Board memory timing setting.
+- CONFIG_ETRAX_DEBUG_PORT0 (suggested: heisenbug) — ETRAX debug port selection value, not a named feature
+- CONFIG_ETRAX_DEBUG_PORT1 (suggested: heisenbug) — ETRAX debug port selection value, not a named feature
+- CONFIG_ETRAX_DEBUG_PORT2 (suggested: heisenbug) — ETRAX debug port selection value, not a named feature
+- CONFIG_ETRAX_DEBUG_PORT3 (suggested: heisenbug) — ETRAX debug port selection value, not a named feature
+- CONFIG_ETRAX_DEBUG_PORT_NULL (suggested: heisenbug) — ETRAX debug port selection value, not a named feature
+- CONFIG_ETRAX_DEF_GIO_PA_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PA_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PB_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PB_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PC_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PC_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PD_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PD_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PE_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PE_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PV_OE (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_GIO_PV_OUT (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_BUS_CONFIG (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_DRAM_CONFIG (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_DRAM_TIMING (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_PORT_PA_DATA (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_PORT_PA_DIR (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_PORT_PB_CONFIG (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_PORT_PB_DATA (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_PORT_PB_DIR (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_SDRAM_CONFIG (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_SDRAM_TIMING (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DEF_R_WAITSTATES (suggested: heisenbug) — Hardware register default parameter, not a feature
+- CONFIG_ETRAX_DRAM_SIZE (suggested: race) — Board memory size parameter, not a feature
+- CONFIG_ETRAX_DRAM_VIRTUAL_BASE (suggested: heisenbug) — Memory address parameter, not a feature
+- CONFIG_ETRAX_DS1302 (suggested: race) — Single RTC chip driver, individual device driver
+- CONFIG_ETRAX_DS1302_RSTBIT (suggested: heisenbug) — Pin assignment parameter for one chip, not a feature
+- CONFIG_ETRAX_DS1302_RST_ON_GENERIC_PORT (suggested: heisenbug) — Pin assignment parameter for one chip, not a feature
+- CONFIG_ETRAX_DS1302_SCLBIT (suggested: heisenbug) — Pin assignment parameter for one chip, not a feature
+- CONFIG_ETRAX_DS1302_SDABIT (suggested: heisenbug) — Pin assignment parameter for one chip, not a feature
+- CONFIG_ETRAX_DS1302_TRICKLE_CHARGE (suggested: heisenbug) — Sub-setting of one RTC chip driver, not a feature
+- CONFIG_ETRAX_ETH0_USE_LEDGRP0 (suggested: heisenbug) — LED group selection value, not a feature
+- CONFIG_ETRAX_ETH0_USE_LEDGRP1 (suggested: heisenbug) — LED group selection value, not a feature
+- CONFIG_ETRAX_ETH0_USE_LEDGRPNULL (suggested: heisenbug) — LED group selection value, not a feature
+- CONFIG_ETRAX_ETH1_USE_LEDGRP0 (suggested: heisenbug) — LED group selection value, not a feature
+- CONFIG_ETRAX_ETH1_USE_LEDGRP1 (suggested: heisenbug) — Per-board LED group parameter, not a feature.
+- CONFIG_ETRAX_ETH1_USE_LEDGRPNULL (suggested: heisenbug) — Per-board LED group parameter, not a feature.
+- CONFIG_ETRAX_ETHERNET_HW_CSUM (suggested: heisenbug) — Hardware checksum sub-option, not a feature name.
+- CONFIG_ETRAX_ETHERNET_IFACE0 (suggested: heisenbug) — Interface selection parameter.
+- CONFIG_ETRAX_ETHERNET_IFACE1 (suggested: heisenbug) — Interface selection parameter.
+- CONFIG_ETRAX_ETHERNET_LPSLAVE_HAS_LEDS (suggested: heisenbug) — Board LED sub-option.
+- CONFIG_ETRAX_FLASH1_SIZE (suggested: heisenbug) — Flash size parameter.
+- CONFIG_ETRAX_FLASH_BUSWIDTH (suggested: heisenbug) — Flash bus width parameter.
+- CONFIG_ETRAX_I2C_CLK_PORT (suggested: heisenbug) — Port assignment parameter.
+- CONFIG_ETRAX_I2C_DATA_PORT (suggested: heisenbug) — Port assignment parameter.
+- CONFIG_ETRAX_I2C_EEPROM_16KB (suggested: heisenbug) — EEPROM size choice, not a feature.
+- CONFIG_ETRAX_I2C_EEPROM_2KB (suggested: heisenbug) — EEPROM size choice, not a feature.
+- CONFIG_ETRAX_I2C_EEPROM_8KB (suggested: heisenbug) — EEPROM size choice, not a feature.
+- CONFIG_ETRAX_I2C_EEPROM_PROBE (suggested: heisenbug) — Probe sub-option, not a feature.
+- CONFIG_ETRAX_I2C_USES_PB_NOT_PB_I2C (suggested: heisenbug) — Pin wiring parameter.
+- CONFIG_ETRAX_IDE_CSE1_16_RESET (suggested: heisenbug) — IDE reset pin parameter.
+- CONFIG_ETRAX_IDE_CSP0_8_RESET (suggested: heisenbug) — IDE reset pin parameter.
+- CONFIG_ETRAX_IDE_DELAY (suggested: heisenbug) — IDE delay tuning parameter.
+- CONFIG_ETRAX_IDE_G27_RESET (suggested: heisenbug) — IDE reset pin parameter.
+- CONFIG_ETRAX_IDE_PB7_RESET (suggested: heisenbug) — IDE reset pin parameter.
+- CONFIG_ETRAX_KGDB_PORT0 (suggested: heisenbug) — KGDB port choice.
+- CONFIG_ETRAX_KGDB_PORT1 (suggested: heisenbug) — KGDB port choice.
+- CONFIG_ETRAX_KGDB_PORT2 (suggested: heisenbug) — KGDB port choice.
+- CONFIG_ETRAX_KGDB_PORT3 (suggested: heisenbug) — KGDB port choice.
+- CONFIG_ETRAX_KGDB_PORT4 (suggested: heisenbug) — KGDB port choice.
+- CONFIG_ETRAX_KMALLOCED_MODULES (suggested: heisenbug) — Module allocation tweak, not a feature.
+- CONFIG_ETRAX_LED10Y (suggested: heisenbug) — Board LED setting.
+- CONFIG_ETRAX_LED11Y (suggested: heisenbug) — Board LED setting.
+- CONFIG_ETRAX_LED12R (suggested: heisenbug) — Board LED setting.
+- CONFIG_ETRAX_LED1G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED1R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED2G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED2R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED3G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED3R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED4G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED4R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED5G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED5R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED6G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED6R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED7G (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED7R (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED8Y (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED9Y (suggested: heisenbug) — Board-specific LED assignment setting, not a feature; symbol form.
+- CONFIG_ETRAX_LED_G_NET0 (suggested: heisenbug) — Board-specific network LED pin setting, not a feature.
+- CONFIG_ETRAX_LED_G_NET1 (suggested: heisenbug) — Board-specific network LED pin setting, not a feature.
+- CONFIG_ETRAX_LED_R_NET0 (suggested: heisenbug) — Board-specific network LED pin setting, not a feature.
+- CONFIG_ETRAX_LED_R_NET1 (suggested: heisenbug) — Board-specific network LED pin setting, not a feature.
+- CONFIG_ETRAX_MEM_GRP1_CONFIG (suggested: heisenbug) — Memory group register value for a board; build parameter.
+- CONFIG_ETRAX_MEM_GRP2_CONFIG (suggested: heisenbug) — Memory group register value for a board; build parameter.
+- CONFIG_ETRAX_MEM_GRP3_CONFIG (suggested: heisenbug) — Memory group register value for a board; build parameter.
+- CONFIG_ETRAX_MEM_GRP4_CONFIG (suggested: heisenbug) — Memory group register value for a board; build parameter.
+- CONFIG_ETRAX_NANDBOOT (suggested: heisenbug) — Board boot setting, not a named feature.
+- CONFIG_ETRAX_NANDFLASH_BUSWIDTH (suggested: heisenbug) — Bus width value parameter, not a feature.
+- CONFIG_ETRAX_NBR_LED_GRP_ONE (suggested: heisenbug) — LED group count parameter, not a feature.
+- CONFIG_ETRAX_NBR_LED_GRP_TWO (suggested: heisenbug) — LED group count parameter, not a feature.
+- CONFIG_ETRAX_NBR_LED_GRP_ZERO (suggested: heisenbug) — LED group count parameter, not a feature.
+- CONFIG_ETRAX_NETWORK_LED_ON_WHEN_ACTIVITY (suggested: heisenbug) — LED behaviour choice value, not a feature.
+- CONFIG_ETRAX_NETWORK_LED_ON_WHEN_LINK (suggested: heisenbug) — LED behaviour choice value, not a feature.
+- CONFIG_ETRAX_NO_LEDS (suggested: heisenbug) — Choice value meaning no LEDs; config state.
+- CONFIG_ETRAX_NO_PHY (suggested: heisenbug) — Board-specific PHY setting, not a feature.
+- CONFIG_ETRAX_PARALLEL_PORT0 (suggested: heisenbug) — Per-port enable on specific hardware; device-level setting.
+- CONFIG_ETRAX_PARALLEL_PORT1 (suggested: heisenbug) — Per-port enable on specific hardware; device-level setting.
+- CONFIG_ETRAX_PA_BUTTON_BITMASK (suggested: heisenbug) — Bitmask parameter value, not a feature.
+- CONFIG_ETRAX_PA_CHANGEABLE_BITS (suggested: heisenbug) — Bitmask parameter value, not a feature.
+- CONFIG_ETRAX_PA_CHANGEABLE_DIR (suggested: heisenbug) — Pin direction parameter for ETRAX port, not a feature
+- CONFIG_ETRAX_PA_LEDS (suggested: heisenbug) — LED pin mask setting, not a feature
+- CONFIG_ETRAX_PB_CHANGEABLE_BITS (suggested: heisenbug) — Port bit mask parameter, not a feature
+- CONFIG_ETRAX_PB_CHANGEABLE_DIR (suggested: heisenbug) — Port direction parameter, not a feature
+- CONFIG_ETRAX_PB_LEDS (suggested: heisenbug) — LED pin mask setting, not a feature
+- CONFIG_ETRAX_PCF8563 (suggested: heisenbug) — Individual RTC chip driver option, not a driver family
+- CONFIG_ETRAX_PC_CHANGEABLE_BITS (suggested: heisenbug) — Port bit mask parameter, not a feature
+- CONFIG_ETRAX_PC_CHANGEABLE_DIR (suggested: heisenbug) — Port direction parameter, not a feature
+- CONFIG_ETRAX_PD_CHANGEABLE_BITS (suggested: heisenbug) — Port bit mask parameter, not a feature
+- CONFIG_ETRAX_PD_CHANGEABLE_DIR (suggested: heisenbug) — Port direction parameter, not a feature
+- CONFIG_ETRAX_PE_CHANGEABLE_BITS (suggested: heisenbug) — Port bit mask parameter, not a feature
+- CONFIG_ETRAX_PE_CHANGEABLE_DIR (suggested: heisenbug) — Port direction parameter, not a feature
+- CONFIG_ETRAX_PIO_CE0_CFG (suggested: heisenbug) — Chip-select register value, not a feature
+- CONFIG_ETRAX_PIO_CE1_CFG (suggested: heisenbug) — Chip-select register value, not a feature
+- CONFIG_ETRAX_PIO_CE2_CFG (suggested: heisenbug) — Chip-select register value, not a feature
+- CONFIG_ETRAX_POWERBUTTON_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_PTABLE_SECTOR (suggested: heisenbug) — Flash sector number parameter, not a feature
+- CONFIG_ETRAX_PV_CHANGEABLE_BITS (suggested: heisenbug) — Port bit mask parameter, not a feature
+- CONFIG_ETRAX_PV_CHANGEABLE_DIR (suggested: heisenbug) — Port direction parameter, not a feature
+- CONFIG_ETRAX_RESCUE_SER0 (suggested: heisenbug) — Rescue serial port selection, a build option
+- CONFIG_ETRAX_RESCUE_SER1 (suggested: heisenbug) — Rescue serial port selection, a build option
+- CONFIG_ETRAX_RESCUE_SER2 (suggested: heisenbug) — Rescue serial port selection, a build option
+- CONFIG_ETRAX_RESCUE_SER3 (suggested: heisenbug) — Rescue serial port selection, a build option
+- CONFIG_ETRAX_ROOT_DEVICE (suggested: race) — Root device string parameter, not a feature
+- CONFIG_ETRAX_RS485_DISABLE_RECEIVER (suggested: race) — Sub-setting of RS485, not a feature
+- CONFIG_ETRAX_RS485_ON_PA (suggested: heisenbug) — Pin placement setting, not a feature
+- CONFIG_ETRAX_RS485_ON_PA_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SDRAM (suggested: heisenbug) — SDRAM configuration toggle, not a feature
+- CONFIG_ETRAX_SDRAM_COMMAND (suggested: heisenbug) — SDRAM register value, not a feature
+- CONFIG_ETRAX_SDRAM_GRP0_CONFIG (suggested: heisenbug) — SDRAM register value, not a feature
+- CONFIG_ETRAX_SDRAM_GRP1_CONFIG (suggested: heisenbug) — SDRAM register value, not a feature
+- CONFIG_ETRAX_SDRAM_TIMING (suggested: heisenbug) — SDRAM timing register value, not a feature
+- CONFIG_ETRAX_SER0_CD_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_CD_ON_PA_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_CD_ON_PB_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_DSR_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_DSR_ON_PA_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_DSR_ON_PB_BIT (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SER0_DTR_BIT (suggested: heisenbug) — Raw CONFIG_ symbol for a per-pin serial setting, not a feature name
+- CONFIG_ETRAX_SER0_DTR_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER0_DTR_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_MIXED (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_NONE (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PA (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER0_DTR_RI_DSR_CD_ON_PB (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER0_RI_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER0_RI_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER0_RI_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_CD_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_CD_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_CD_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DSR_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DSR_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DSR_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DTR_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DTR_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DTR_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_MIXED (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_NONE (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PA (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER1_DTR_RI_DSR_CD_ON_PB (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER1_RI_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_RI_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER1_RI_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_CD_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_CD_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_CD_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DSR_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DSR_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DSR_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DTR_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DTR_ON_PA_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DTR_ON_PB_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_MIXED (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_NONE (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PA (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER2_DTR_RI_DSR_CD_ON_PB (suggested: heisenbug) — Raw CONFIG_ symbol; pin-mapping choice, not a feature
+- CONFIG_ETRAX_SER2_RI_BIT (suggested: heisenbug) — Raw CONFIG_ symbol; per-pin port setting, not a feature
+- CONFIG_ETRAX_SER2_RI_ON_PA_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER2_RI_ON_PB_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_CD_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_CD_ON_PA_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_CD_ON_PB_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DSR_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DSR_ON_PA_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DSR_ON_PB_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DTR_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DTR_ON_PA_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DTR_ON_PB_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_MIXED (suggested: heisenbug) — Pin-assignment choice value, not a feature.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_NONE (suggested: heisenbug) — Pin-assignment choice value, not a feature.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PA (suggested: heisenbug) — Pin-assignment choice value, not a feature.
+- CONFIG_ETRAX_SER3_DTR_RI_DSR_CD_ON_PB (suggested: heisenbug) — Pin-assignment choice value, not a feature.
+- CONFIG_ETRAX_SER3_RI_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_RI_ON_PA_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER3_RI_ON_PB_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER4_CD_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER4_DSR_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER4_DTR_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SER4_RI_BIT (suggested: heisenbug) — Individual pin-bit setting, not a named feature.
+- CONFIG_ETRAX_SERIAL_FLUSH_DMA_FAST (suggested: heisenbug) — DMA flush tuning option, not a named feature.
+- CONFIG_ETRAX_SERIAL_PORT0 (suggested: race) — Per-port enable toggle, not a named feature.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA0_OUT (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA1_IN (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA6_OUT (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT0_DMA7_IN (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_IN (suggested: heisenbug) — DMA channel choice value, not a feature.
+- CONFIG_ETRAX_SERIAL_PORT0_NO_DMA_OUT (suggested: heisenbug) — DMA channel choice value, not a feature.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_232 (suggested: heisenbug) — Port type choice value, not a feature.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_485FD (suggested: heisenbug) — Port type choice value, not a feature.
+- CONFIG_ETRAX_SERIAL_PORT0_TYPE_485HD (suggested: heisenbug) — Port type choice value, not a feature.
+- CONFIG_ETRAX_SERIAL_PORT1 (suggested: race) — Per-port enable toggle, not a named feature.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA4_OUT (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA5_IN (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA8_OUT (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT1_DMA9_IN (suggested: heisenbug) — DMA channel assignment, build parameter.
+- CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_IN (suggested: heisenbug) — Per-port DMA tuning knob, not a feature; CONFIG_ symbol form
+- CONFIG_ETRAX_SERIAL_PORT1_NO_DMA_OUT (suggested: heisenbug) — Per-port DMA tuning knob, not a feature; CONFIG_ symbol form
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_232 (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_485FD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT1_TYPE_485HD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2 (suggested: heisenbug) — Per-port enable toggle on ETRAX hardware, not a named feature
+- CONFIG_ETRAX_SERIAL_PORT2_DMA2_OUT (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_DMA3_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_DMA6_OUT (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_DMA7_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_IN (suggested: heisenbug) — Per-port DMA tuning knob, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_NO_DMA_OUT (suggested: heisenbug) — Per-port DMA tuning knob, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_232 (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_485FD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT2_TYPE_485HD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3 (suggested: heisenbug) — Per-port enable toggle on ETRAX hardware, not a named feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA2_OUT (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA3_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA4_OUT (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA5_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA8_OUT (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_DMA9_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_IN (suggested: heisenbug) — Per-port DMA tuning knob, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_NO_DMA_OUT (suggested: heisenbug) — Per-port DMA tuning knob, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_232 (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_485FD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT3_TYPE_485HD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT4 (suggested: heisenbug) — Per-port enable toggle on ETRAX hardware, not a named feature
+- CONFIG_ETRAX_SERIAL_PORT4_DMA9_IN (suggested: heisenbug) — Per-port DMA channel assignment, not a feature
+- CONFIG_ETRAX_SERIAL_PORT4_NO_DMA_IN (suggested: heisenbug) — Per-port DMA tuning knob, not a feature
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_232 (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_485FD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORT4_TYPE_485HD (suggested: heisenbug) — Per-port electrical type setting, not a feature
+- CONFIG_ETRAX_SERIAL_PORTS (suggested: heisenbug) — Numeric port-count setting, not a feature
+- CONFIG_ETRAX_SERIAL_RX_TIMEOUT_TICKS (suggested: heisenbug) — Numeric timeout parameter, not a feature
+- CONFIG_ETRAX_SHUTDOWN_BIT (suggested: heisenbug) — Hardware GPIO bit number setting, not a feature
+- CONFIG_ETRAX_SOFT_SHUTDOWN (suggested: heisenbug) — Board-specific shutdown toggle, not a named feature
+- CONFIG_ETRAX_SPI_CLK_PIN (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SPI_CS_PIN (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SPI_DATAIN_PIN (suggested: heisenbug) — Pin number setting, not a feature
+- CONFIG_ETRAX_SPI_DATAOUT_PIN (suggested: heisenbug) — A pin setting, not a feature.
+- CONFIG_ETRAX_SPI_MMC_BOARD (suggested: heisenbug) — Board selection option, not a feature.
+- CONFIG_ETRAX_SPI_MMC_CD_GPIO_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_MMC_CD_SSER0_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_MMC_CD_SSER1_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_MMC_WP_GPIO_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_MMC_WP_SSER0_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_MMC_WP_SSER1_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_SPI_SSER0 (suggested: heisenbug) — Port-specific sub-option of a board driver.
+- CONFIG_ETRAX_SPI_SSER0_DMA (suggested: heisenbug) — DMA toggle for one port.
+- CONFIG_ETRAX_SPI_SSER1 (suggested: heisenbug) — Port-specific sub-option of a board driver.
+- CONFIG_ETRAX_SPI_SSER1_DMA (suggested: heisenbug) — DMA toggle for one port.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL0_DMA (suggested: heisenbug) — DMA toggle for one port.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL1_DMA (suggested: heisenbug) — DMA toggle for one port.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT0 (suggested: heisenbug) — Per-port enable setting.
+- CONFIG_ETRAX_SYNCHRONOUS_SERIAL_PORT1 (suggested: heisenbug) — Per-port enable setting.
+- CONFIG_ETRAX_USB_HOST_PORT1 (suggested: heisenbug) — Per-port setting.
+- CONFIG_ETRAX_USB_HOST_PORT2 (suggested: heisenbug) — Per-port setting.
+- CONFIG_ETRAX_V32_I2C_CLK_PORT (suggested: heisenbug) — Pin/port assignment.
+- CONFIG_ETRAX_V32_I2C_DATA_PORT (suggested: heisenbug) — Pin/port assignment.
+- CONFIG_ETRAX_V32_LED2G (suggested: heisenbug) — Individual LED setting.
+- CONFIG_ETRAX_V32_LED2R (suggested: heisenbug) — Individual LED setting.
+- CONFIG_ETRAX_V32_LED3G (suggested: heisenbug) — Individual LED setting.
+- CONFIG_ETRAX_V32_LED3R (suggested: heisenbug) — Individual LED setting.
+- CONFIG_ETRAX_VCS_SIM (suggested: heisenbug) — Simulator build option, not a feature.
+- CONFIG_ETRAX_VIRTUAL_GPIO_INTERRUPT_PA_PIN (suggested: heisenbug) — Pin assignment setting.
+- CONFIG_ETRAX_VMEM_SIZE (suggested: heisenbug) — Memory size value, not a feature.
+- CONFIG_ETRAX_WATCHDOG_NICE_DOGGY (suggested: heisenbug) — Watchdog behaviour sub-option.
+- CONFIG_EUROTECH_WDT (suggested: heisenbug) — Individual device watchdog driver.
+- CONFIG_EV64260 (suggested: heisenbug) — Individual board.
+- CONFIG_EV64360 (suggested: heisenbug) — Individual board.
+- CONFIG_EVB_PCI1 (suggested: heisenbug) — Individual board.
+- CONFIG_EVENT_POWER_TRACING_DEPRECATED (suggested: heisenbug) — Deprecated tracing compatibility switch, not a named feature.
+- CONFIG_EVENT_PROFILE (suggested: race) — Obsolete internal tracing symbol, not a named feature.
+- CONFIG_EVENT_TRACER (suggested: race) — Internal tracing helper symbol, not a feature.
+- CONFIG_EVENT_TRACE_STARTUP_TEST (suggested: heisenbug) — Startup self-test option, not a feature.
+- CONFIG_EVENT_TRACE_TEST_SYSCALLS (suggested: heisenbug) — Test sub-option, not a feature.
+- CONFIG_EVENT_TRACING (suggested: leak) — Internal tracing infrastructure symbol, not a named feature.
+- CONFIG_EVENT_TRACING_TEST (suggested: race) — Test option, not a feature.
+- CONFIG_EVM_ADD_XATTRS (suggested: heisenbug) — EVM sub-option, not a feature.
+- CONFIG_EVM_ATTR_FSUUID (suggested: heisenbug) — EVM sub-option, not a feature.
+- CONFIG_EVM_EXTRA_SMACK_XATTRS (suggested: heisenbug) — EVM sub-option, not a feature.
+- CONFIG_EVM_HMAC_VERSION (suggested: race) — EVM sub-option, not a feature.
+- CONFIG_EVM_LOAD_X509 (suggested: heisenbug) — EVM sub-option, not a feature.
+- CONFIG_EVM_X509_PATH (suggested: heisenbug) — EVM path setting, not a feature.
+- CONFIG_EWRK3 (suggested: heisenbug) — Individual network card driver, out of scope.
+- CONFIG_EXACT_HWERR (suggested: heisenbug) — Architecture-specific tweak, not a named feature.
+- CONFIG_EXAR_WDT (suggested: heisenbug) — Individual watchdog device driver, out of scope.
+- CONFIG_EXCEPTION_L1_SCRATCH (suggested: heisenbug) — Blackfin build placement option, not a feature.
+- CONFIG_EXCLUSIVE_SYSTEM_RAM (suggested: race) — Internal helper symbol, not a feature.
+- CONFIG_EXCPT_IRQ_SYSC_L1 (suggested: heisenbug) — Blackfin placement option, not a feature.
+- CONFIG_EXECMEM (suggested: race) — Internal memory allocation helper, not a named feature.
+- CONFIG_EXEC_KUNIT_TEST (suggested: heisenbug) — KUnit test option, not a feature.
+- CONFIG_EXFAT_DEBUG_MSG (suggested: heisenbug) — Debug message option, not a feature.
+- CONFIG_EXFAT_DEFAULT_CODEPAGE (suggested: heisenbug) — Setting value, not a feature.
+- CONFIG_EXFAT_DEFAULT_IOCHARSET (suggested: heisenbug) — Setting value, not a feature.
+- CONFIG_EXFAT_DELAYED_SYNC (suggested: heisenbug) — exFAT sub-option, not a feature.
+- CONFIG_EXFAT_DISCARD (suggested: race) — exFAT sub-option, not a feature.
+- CONFIG_EXFAT_DONT_MOUNT_VFAT (suggested: heisenbug) — exFAT sub-option, not a feature.
+- CONFIG_EXFAT_KERNEL_DEBUG (suggested: heisenbug) — Debug sub-option, not a feature.
+- CONFIG_EXOFS_DEBUG (suggested: heisenbug) — Debug sub-option, not a feature.
+- CONFIG_EXPERIMENTAL (suggested: leak) — Obsolete menu gate, not a feature.
+- CONFIG_EXPERT (suggested: leak) — Menu gate for expert options, not a feature.
+- CONFIG_EXPOLINE_AUTO (suggested: heisenbug) — Expoline mode choice, not a feature.
+- CONFIG_EXPOLINE_EXTERN (suggested: heisenbug) — Expoline mode choice, not a feature.
+- CONFIG_EXPOLINE_FULL (suggested: heisenbug) — Expoline mode choice, not a feature.
+- CONFIG_EXPOLINE_MEDIUM (suggested: heisenbug) — Expoline mode choice, not a feature.
+- CONFIG_EXPOLINE_OFF (suggested: heisenbug) — Config state/choice value of s390 expoline, not a feature name
+- CONFIG_EXPORT_UASM (suggested: heisenbug) — Internal MIPS assembler export helper, not a feature
+- CONFIG_EXT3_DEFAULTS_TO_ORDERED (suggested: heisenbug) — Default-mode setting for ext3, a config value not a feature
+- CONFIG_EXT4DEV_COMPAT (suggested: heisenbug) — Compatibility switch for the old ext4dev name, not a feature
+- CONFIG_EXT4_DEBUG (suggested: race) — Debug build toggle for ext4, not a distinct feature
+- CONFIG_EXT4_KUNIT_TESTS (suggested: heisenbug) — KUnit test build option, not a feature
+- CONFIG_EXTCON_ADC_JACK (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_ARIZONA (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_AXP288 (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_FSA9480 (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_GPIO (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_INTEL_CHT_WC (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_INTEL_INT3496 (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_INTEL_MRFLD (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_LC824206XA (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_MAX14526 (suggested: heisenbug) — Individual extcon device driver
+- CONFIG_EXTCON_MAX14577 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_MAX3355 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_MAX77693 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_MAX77843 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_MAX8997 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_PALMAS (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_PTN5150 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_QCOM_SPMI_MISC (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_RT8973A (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_RTK_TYPE_C (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_SM5502 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_USBC_CROS_EC (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_USBC_TUSB320 (suggested: heisenbug) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTCON_USB_GPIO (suggested: race) — Single device driver, given as a CONFIG_ symbol
+- CONFIG_EXTRA_FIRMWARE_DIR (suggested: heisenbug) — String-valued build path setting, not a feature
+- CONFIG_EXT_SERIAL_IRQ_LEVEL (suggested: heisenbug) — Obscure serial IRQ setting, given as a CONFIG_ symbol
+- CONFIG_EXYNOS4_DEV_AHCI (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_DEV_DMA (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_DEV_DWMCI (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_DEV_PD (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_DEV_SYSMMU (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_DEV_USB_OHCI (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_MCT (suggested: heisenbug) — Single SoC timer driver, given as a CONFIG_ symbol
+- CONFIG_EXYNOS4_SDHCI_CH0_8BIT (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SDHCI_CH2_8BIT (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_FIMC (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_FIMD0 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C1 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C2 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C3 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C4 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C5 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C6 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_I2C7 (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_KEYPAD (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_SDHCI (suggested: heisenbug) — Board-specific Exynos4 setup symbol, not a named feature
+- CONFIG_EXYNOS4_SETUP_SDHCI_GPIO (suggested: heisenbug) — SoC-specific GPIO setup helper, not a named feature
+- CONFIG_EXYNOS4_SETUP_SPI (suggested: heisenbug) — SoC-specific SPI setup helper, not a feature
+- CONFIG_EXYNOS4_SETUP_USB_PHY (suggested: heisenbug) — SoC-specific USB PHY setup helper, not a feature
+- CONFIG_EXYNOS5420_MCPM (suggested: heisenbug) — SoC-specific cluster power management, board-level
+- CONFIG_EXYNOS5422_DMC (suggested: heisenbug) — Individual SoC memory controller driver
+- CONFIG_EXYNOS_3250_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_4_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_5250_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_5260_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_5410_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_5420_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_ACPM_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_ACPM_PROTOCOL (suggested: heisenbug) — Individual SoC firmware protocol driver
+- CONFIG_EXYNOS_ACPM_THERMAL (suggested: heisenbug) — Individual SoC thermal driver
+- CONFIG_EXYNOS_ADC (suggested: race) — Individual device driver (ADC)
+- CONFIG_EXYNOS_ARM64_COMMON_CLK (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_ASV (suggested: heisenbug) — SoC-specific voltage scaling helper
+- CONFIG_EXYNOS_ASV_ARM (suggested: heisenbug) — SoC-specific voltage scaling helper
+- CONFIG_EXYNOS_ATAGS (suggested: heisenbug) — Board-level ATAGS support, not a named feature
+- CONFIG_EXYNOS_AUDSS_CLK_CON (suggested: heisenbug) — Individual SoC clock driver
+- CONFIG_EXYNOS_CHIPID (suggested: heisenbug) — Individual SoC chip ID driver
+- CONFIG_EXYNOS_CLKOUT (suggested: heisenbug) — Individual SoC clock output driver
+- CONFIG_EXYNOS_CPU_SUSPEND (suggested: heisenbug) — SoC-specific suspend helper
+- CONFIG_EXYNOS_DEV_DMA (suggested: heisenbug) — SoC-specific platform device helper
+- CONFIG_EXYNOS_DEV_DRM (suggested: heisenbug) — SoC-specific platform device helper
+- CONFIG_EXYNOS_DEV_SYSMMU (suggested: heisenbug) — SoC-specific platform device helper
+- CONFIG_EXYNOS_DP (suggested: heisenbug) — Individual SoC display driver
+- CONFIG_EXYNOS_IOMMU_DEBUG (suggested: heisenbug) — Debug toggle for a single driver
+- CONFIG_EXYNOS_IRQ_COMBINER (suggested: heisenbug) — Individual SoC IRQ driver
+- CONFIG_EXYNOS_LCD_S6E8AX0 (suggested: heisenbug) — Individual panel driver
+- CONFIG_EXYNOS_MBOX (suggested: heisenbug) — Individual SoC mailbox driver
+- CONFIG_EXYNOS_MCPM (suggested: heisenbug) — SoC-specific cluster power management
+- CONFIG_EXYNOS_PMU (suggested: race) — Individual SoC power management unit driver
+- CONFIG_EXYNOS_PMU_ARM_DRIVERS (suggested: heisenbug) — SoC-specific PMU helper
+- CONFIG_EXYNOS_PM_DOMAINS (suggested: race) — Individual SoC power domain driver
+- CONFIG_EXYNOS_REGULATOR_COUPLER (suggested: heisenbug) — Individual SoC regulator coupler
+- CONFIG_EXYNOS_SETUP_SPI (suggested: heisenbug) — SoC-specific SPI setup helper
+- CONFIG_EXYNOS_SROM (suggested: heisenbug) — Individual SoC SROM controller driver
+- CONFIG_EXYNOS_THERMAL_CORE (suggested: heisenbug) — Internal sub-option of Exynos thermal driver.
+- CONFIG_EXYNOS_THERMAL_EMUL (suggested: heisenbug) — Thermal emulation sub-option of a device driver.
+- CONFIG_EXYNOS_USI (suggested: race) — Individual SoC driver, not a feature.
+- CONFIG_EXYNOS_VIDEO (suggested: heisenbug) — Individual SoC driver option.
+- CONFIG_EYEQ (suggested: heisenbug) — Single SoC platform option.
+- CONFIG_EZCHIP_NPS_MANAGEMENT_ENET (suggested: heisenbug) — Individual board-specific Ethernet driver.
+- CONFIG_EZNPS_GIC (suggested: heisenbug) — Individual interrupt controller driver for one SoC.
+- CONFIG_EZNPS_MEM_ERROR_ALIGN (suggested: heisenbug) — Platform-specific tuning option, not a feature.
+- CONFIG_EZNPS_MTM_EXT (suggested: heisenbug) — Platform-specific architecture extension option.
+- CONFIG_EZNPS_SHARED_AUX_REGS (suggested: heisenbug) — Platform-specific internal option.
+- CONFIG_EZX_PCAP (suggested: heisenbug) — Individual device driver.
+- CONFIG_K210_SYSCTL (suggested: race) — Single SoC sysctl driver, not the runtime sysctl feature.
+- CONFIG_K3_RTI_WATCHDOG (suggested: heisenbug) — Individual watchdog device driver.
+- CONFIG_K3_THERMAL (suggested: heisenbug) — Individual SoC thermal driver.
+- CONFIG_KALLSYMS_ABSOLUTE_PERCPU (suggested: heisenbug) — Build detail sub-option of kallsyms.
+- CONFIG_KALLSYMS_BASE_RELATIVE (suggested: heisenbug) — Build encoding detail, not a feature.
+- CONFIG_KALLSYMS_EXTRA_PASS (suggested: heisenbug) — Build option for an extra link pass.
+- CONFIG_KASAN_EXTRA (suggested: heisenbug) — Obsolete KASAN sub-option, not a named feature.
+- CONFIG_KASAN_EXTRA_INFO (suggested: heisenbug) — KASAN sub-option for report info.
+- CONFIG_KASAN_INLINE (suggested: race) — Instrumentation build choice.
+- CONFIG_KASAN_KUNIT_TEST (suggested: heisenbug) — KASAN test suite option.
+- CONFIG_KASAN_MODULE_TEST (suggested: heisenbug) — KASAN test module option.
+- CONFIG_KASAN_OUTLINE (suggested: race) — Instrumentation build choice.
+- CONFIG_KASAN_S390_4_LEVEL_PAGING (suggested: heisenbug) — Architecture-specific KASAN detail.
+- CONFIG_KASAN_SHADOW_OFFSET (suggested: heisenbug) — Numeric build parameter.
+- CONFIG_KASAN_STACK (suggested: race) — KASAN sub-option for stack instrumentation.
+- CONFIG_KASAN_STACK_ENABLE (suggested: heisenbug) — KASAN sub-option for stack instrumentation.
+- CONFIG_KASAN_SW_TAGS_IDENTIFY (suggested: heisenbug) — KASAN sub-option for tag identification.
+- CONFIG_KASAN_TAGS_IDENTIFY (suggested: heisenbug) — KASAN sub-option for tag identification.
+- CONFIG_KASAN_VMALLOC (suggested: race) — KASAN sub-option for vmalloc support.
+- CONFIG_KCORE_AOUT (suggested: heisenbug) — Core file format choice, not a feature.
+- CONFIG_KCORE_ELF (suggested: heisenbug) — Core file format choice, not a feature.
+- CONFIG_KCOV_ENABLE_COMPARISONS (suggested: heisenbug) — KCOV sub-option for comparison tracing.
+- CONFIG_KCOV_INSTRUMENT_ALL (suggested: race) — KCOV sub-option for instrumenting all code.
+- CONFIG_KCOV_IRQ_AREA_SIZE (suggested: heisenbug) — Tuning knob of KCOV, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCOV_SELFTEST (suggested: heisenbug) — Selftest option, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_ASSUME_PLAIN_WRITES_ATOMIC (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_DEBUG (suggested: race) — KCSAN debug knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_DELAY_RANDOMIZE (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_EARLY_ENABLE (suggested: race) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_IGNORE_ATOMICS (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_INTERRUPT_WATCHER (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_KCOV_BROKEN (suggested: heisenbug) — Internal KCSAN dependency symbol, not a feature.
+- CONFIG_KCSAN_KUNIT_TEST (suggested: heisenbug) — KCSAN test option, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_NUM_WATCHPOINTS (suggested: race) — KCSAN numeric tuning knob, not a feature.
+- CONFIG_KCSAN_PERMISSIVE (suggested: heisenbug) — KCSAN mode knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_REPORT_ONCE_IN_MS (suggested: heisenbug) — KCSAN numeric tuning knob, not a feature.
+- CONFIG_KCSAN_REPORT_RACE_UNKNOWN_ORIGIN (suggested: heisenbug) — KCSAN report knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_REPORT_VALUE_CHANGE_ONLY (suggested: heisenbug) — KCSAN report knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_SELFTEST (suggested: heisenbug) — KCSAN selftest option, not a feature.
+- CONFIG_KCSAN_SKIP_WATCH (suggested: race) — KCSAN numeric tuning knob, not a feature.
+- CONFIG_KCSAN_SKIP_WATCH_RANDOMIZE (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_STRICT (suggested: race) — KCSAN mode knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_TEST (suggested: heisenbug) — KCSAN test option, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_UDELAY_INTERRUPT (suggested: heisenbug) — KCSAN numeric tuning knob, not a feature.
+- CONFIG_KCSAN_UDELAY_TASK (suggested: heisenbug) — KCSAN numeric tuning knob, not a feature.
+- CONFIG_KCSAN_VERBOSE (suggested: race) — KCSAN verbosity knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KCSAN_WEAK_MEMORY (suggested: heisenbug) — KCSAN tuning knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KDB_CONTINUE_CATASTROPHIC (suggested: heisenbug) — KDB behavior knob, not a feature; raw CONFIG_ symbol.
+- CONFIG_KDB_DEFAULT_ENABLE (suggested: heisenbug) — KDB default-enable knob, not a feature.
+- CONFIG_KEBA_CP500 (suggested: heisenbug) — Individual board/device driver, out of scope.
+- CONFIG_KEBA_LAN9252 (suggested: heisenbug) — Individual device driver, out of scope.
+- CONFIG_KEEMBAY_WATCHDOG (suggested: heisenbug) — Individual watchdog device driver, out of scope.
+- CONFIG_KEMPLD_WDT (suggested: heisenbug) — Individual watchdog device driver, out of scope.
+- CONFIG_KERNEL_ABI_CALL0 (suggested: heisenbug) — Xtensa ABI selection, a build option, not a feature.
+- CONFIG_KERNEL_ABI_DEFAULT (suggested: heisenbug) — Xtensa ABI selection, a build option, not a feature.
+- CONFIG_KERNEL_BASE_ADDR (suggested: race) — Address/value setting, not a feature.
+- CONFIG_KERNEL_COMMAND (suggested: heisenbug) — Built-in command line setting, not a named feature.
+- CONFIG_KERNEL_HALF_GIGS (suggested: heisenbug) — Memory-size build parameter, not a feature.
+- CONFIG_KERNEL_HEADER_TEST (suggested: heisenbug) — Build test option, not a feature.
+- CONFIG_KERNEL_IMAGE_BASE (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_LOAD_ADDRESS (suggested: race) — Address build parameter.
+- CONFIG_KERNEL_PAD (suggested: heisenbug) — Padding build parameter.
+- CONFIG_KERNEL_PL (suggested: heisenbug) — Obscure build parameter, not a feature.
+- CONFIG_KERNEL_RAM_BASE_ADDRESS (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_STACK_ORDER (suggested: heisenbug) — Stack size build parameter.
+- CONFIG_KERNEL_START (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_START_BOOL (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_TEXT_ADDRESS (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_VIRTUAL_ADDRESS (suggested: heisenbug) — Address build parameter.
+- CONFIG_KERNEL_ZIMAGE_BASE_ADDRESS (suggested: heisenbug) — Address build parameter.
+- CONFIG_KEXEC_ELF (suggested: heisenbug) — ELF loader sub-option, not a named feature.
+- CONFIG_KEXEC_HANDOVER_DEBUG (suggested: heisenbug) — Debug sub-option of kexec handover.
+- CONFIG_KEXEC_HANDOVER_DEBUGFS (suggested: heisenbug) — Debugfs sub-option of kexec handover.
+- CONFIG_KEXEC_HANDOVER_ENABLE_DEFAULT (suggested: heisenbug) — Default-value sub-option.
+- CONFIG_KEXEC_SIG_FORCE (suggested: race) — Force-enforcement sub-option.
+- CONFIG_KEYBOARD_98KBD (suggested: heisenbug) — Individual keyboard driver.
+- CONFIG_KEYBOARD_AAED2000 (suggested: heisenbug) — Individual keyboard driver.
+- CONFIG_KEYBOARD_ADC (suggested: race) — Individual keyboard driver.
+- CONFIG_KEYBOARD_ADP5520 (suggested: race) — Individual keyboard driver.
+- CONFIG_KEYBOARD_ADP5585 (suggested: race) — Individual keyboard driver.
+- CONFIG_KEYBOARD_ADP5588 (suggested: race) — Individual keyboard driver.
+- CONFIG_KEYBOARD_ADP5589 (suggested: race) — Individual chip keyboard driver, and given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_AMIGA (suggested: race) — Single-platform keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_APPLESPI (suggested: race) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_ATARI (suggested: race) — Single-platform keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_ATKBD_HP_KEYCODES (suggested: heisenbug) — Sub-option of the AT keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_ATKBD_RDI_KEYCODES (suggested: heisenbug) — Sub-option of the AT keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_BCM (suggested: race) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_BFIN (suggested: race) — Individual board keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CAP1106 (suggested: race) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CAP11XX (suggested: race) — Individual chip family driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CHARLIEPLEX (suggested: race) — Individual keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CLPS711X (suggested: race) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CORGI (suggested: race) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CROS_EC (suggested: race) — Individual device driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_CYPRESS_SF (suggested: race) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_DAVINCI (suggested: race) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_DLINK_DIR685 (suggested: heisenbug) — Single-device driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_EP93XX (suggested: heisenbug) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_GOLDFISH_EVENTS (suggested: heisenbug) — Individual emulator device driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_GPIO_POLLED (suggested: race) — Individual driver variant, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_HIL (suggested: race) — Individual HP keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_HIL_OLD (suggested: heisenbug) — Individual legacy driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_HP6XX (suggested: heisenbug) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_HP7XX (suggested: heisenbug) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_IMX (suggested: race) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_IMX_BBM_SCMI (suggested: heisenbug) — Individual driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_IMX_SC_KEY (suggested: heisenbug) — Individual driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_IPAQ_MICRO (suggested: heisenbug) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_IQS62X (suggested: heisenbug) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_LKKBD (suggested: heisenbug) — Individual DEC keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_LM8323 (suggested: heisenbug) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_LM8333 (suggested: heisenbug) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_LOCOMO (suggested: heisenbug) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_LPC32XX (suggested: heisenbug) — Individual SoC keypad driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_MAPLE (suggested: race) — Single-device keyboard driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_MAX7359 (suggested: heisenbug) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_MAX7360 (suggested: heisenbug) — Individual chip driver, given as a CONFIG_ symbol.
+- CONFIG_KEYBOARD_MCS (suggested: heisenbug) — Individual keyboard device driver, not a feature or driver family.
+- CONFIG_KEYBOARD_MPR121 (suggested: race) — Individual keyboard controller driver; out of scope.
+- CONFIG_KEYBOARD_MT6779 (suggested: heisenbug) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_MTK_PMIC (suggested: race) — Individual PMIC keys driver; out of scope.
+- CONFIG_KEYBOARD_NEWTON (suggested: race) — Individual device keyboard driver; out of scope.
+- CONFIG_KEYBOARD_NOMADIK (suggested: heisenbug) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_NSPIRE (suggested: heisenbug) — Individual calculator keypad driver; out of scope.
+- CONFIG_KEYBOARD_NVEC (suggested: heisenbug) — Individual embedded controller keyboard driver; out of scope.
+- CONFIG_KEYBOARD_OMAP (suggested: leak) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_OMAP4 (suggested: race) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_OPENCORES (suggested: race) — Individual IP-core keyboard driver; out of scope.
+- CONFIG_KEYBOARD_PINEPHONE (suggested: race) — Individual device keyboard driver; out of scope.
+- CONFIG_KEYBOARD_PMIC8XXX (suggested: heisenbug) — Individual PMIC keypad driver; out of scope.
+- CONFIG_KEYBOARD_PXA27x (suggested: heisenbug) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_PXA930_ROTARY (suggested: heisenbug) — Individual rotary encoder driver; out of scope.
+- CONFIG_KEYBOARD_QT1050 (suggested: heisenbug) — Individual touch key chip driver; out of scope.
+- CONFIG_KEYBOARD_QT1070 (suggested: heisenbug) — Individual touch key chip driver; out of scope.
+- CONFIG_KEYBOARD_QT2160 (suggested: heisenbug) — Individual touch key chip driver; out of scope.
+- CONFIG_KEYBOARD_SAMSUNG (suggested: leak) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_SH_KEYSC (suggested: heisenbug) — Individual SoC key scan driver; out of scope.
+- CONFIG_KEYBOARD_SNVS_PWRKEY (suggested: heisenbug) — Individual power key driver; out of scope.
+- CONFIG_KEYBOARD_SPEAR (suggested: heisenbug) — Individual SoC keyboard driver; out of scope.
+- CONFIG_KEYBOARD_SPITZ (suggested: heisenbug) — Individual board keyboard driver; out of scope.
+- CONFIG_KEYBOARD_STMPE (suggested: heisenbug) — Individual chip keypad driver; out of scope.
+- CONFIG_KEYBOARD_STOWAWAY (suggested: race) — Individual device keyboard driver; out of scope.
+- CONFIG_KEYBOARD_ST_KEYSCAN (suggested: heisenbug) — Individual SoC key scan driver; out of scope.
+- CONFIG_KEYBOARD_SUN4I_LRADC (suggested: heisenbug) — Individual SoC LRADC keys driver; out of scope.
+- CONFIG_KEYBOARD_SUNKBD (suggested: heisenbug) — Individual Sun keyboard driver; out of scope.
+- CONFIG_KEYBOARD_TC3589X (suggested: heisenbug) — Individual chip keypad driver; out of scope.
+- CONFIG_KEYBOARD_TCA6416 (suggested: heisenbug) — Individual GPIO expander keys driver; out of scope.
+- CONFIG_KEYBOARD_TCA8418 (suggested: heisenbug) — Individual keypad controller driver; out of scope.
+- CONFIG_KEYBOARD_TEGRA (suggested: race) — Individual SoC keyboard driver; out of scope.
+- CONFIG_KEYBOARD_TM2_TOUCHKEY (suggested: heisenbug) — Individual touchkey driver; out of scope.
+- CONFIG_KEYBOARD_TNETV107X (suggested: heisenbug) — Individual SoC keypad driver; out of scope.
+- CONFIG_KEYBOARD_TOSA (suggested: heisenbug) — Individual board keyboard driver; out of scope.
+- CONFIG_KEYBOARD_TOSA_USE_EXT_KEYCODES (suggested: heisenbug) — Sub-option of a board keyboard driver; not a feature family.
+- CONFIG_KEYBOARD_TWL4030 (suggested: race) — Individual PMIC keypad driver; out of scope.
+- CONFIG_KEYBOARD_W90P910 (suggested: heisenbug) — Individual SoC keyboard driver; out of scope.
+- CONFIG_KEYBOARD_XTKBD (suggested: heisenbug) — Individual XT keyboard driver; out of scope.
+- CONFIG_KEYSTONE_IRQ (suggested: race) — Individual interrupt controller driver; out of scope.
+- CONFIG_KEYSTONE_REMOTEPROC (suggested: heisenbug) — Single SoC remoteproc driver, not a feature or family
+- CONFIG_KEYSTONE_TIMER (suggested: race) — Single SoC timer driver
+- CONFIG_KEYSTONE_USB_PHY (suggested: heisenbug) — Single SoC USB PHY driver
+- CONFIG_KEYS_COMPAT (suggested: race) — Compat sub-option of keys, not a named feature
+- CONFIG_KEYS_DEBUG_PROC_KEYS (suggested: heisenbug) — Debug sub-option for /proc/keys, not a feature
+- CONFIG_KEYS_REQUEST_CACHE (suggested: race) — Internal cache sub-option of keys
+- CONFIG_KFENCE_DEFERRABLE (suggested: heisenbug) — KFENCE sub-option, not a feature
+- CONFIG_KFENCE_KUNIT_TEST (suggested: heisenbug) — KUnit test option
+- CONFIG_KFENCE_NUM_OBJECTS (suggested: leak) — Numeric tuning value for KFENCE
+- CONFIG_KFENCE_SAMPLE_INTERVAL (suggested: race) — Numeric tuning value for KFENCE
+- CONFIG_KFENCE_STATIC_KEYS (suggested: heisenbug) — KFENCE implementation sub-option
+- CONFIG_KFENCE_STRESS_TEST_FAULTS (suggested: heisenbug) — KFENCE test sub-option
+- CONFIG_KFIFO_KUNIT_TEST (suggested: heisenbug) — KUnit test option
+- CONFIG_KGDB_CONSOLE (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_DEFBAUD (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFBITS_7 (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFBITS_8 (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFPARITY_E (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFPARITY_N (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFPARITY_O (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_DEFPORT (suggested: heisenbug) — KGDB default value setting
+- CONFIG_KGDB_HONOUR_BLOCKLIST (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_KERNEL_ASSERTS (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_LOW_LEVEL_TRAP (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_SYSRQ (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_TESTS (suggested: race) — KGDB self-test option
+- CONFIG_KGDB_TESTS_BOOT_STRING (suggested: heisenbug) — KGDB test setting
+- CONFIG_KGDB_TESTS_ON_BOOT (suggested: race) — KGDB test setting
+- CONFIG_KGDB_THREAD (suggested: heisenbug) — KGDB sub-option
+- CONFIG_KGDB_TTYS0 (suggested: heisenbug) — KGDB port choice value
+- CONFIG_KGDB_TTYS1 (suggested: heisenbug) — KGDB port choice value
+- CONFIG_KGDB_TTYS2 (suggested: heisenbug) — KGDB port choice value
+- CONFIG_KGDB_TTYS3 (suggested: heisenbug) — KGDB port choice value
+- CONFIG_KHADAS_MCU_FAN_THERMAL (suggested: race) — Individual device driver
+- CONFIG_KINGSUN_DONGLE (suggested: heisenbug) — Individual device driver
+- CONFIG_KIRKWOOD_THERMAL (suggested: race) — Single SoC thermal sensor driver
+- CONFIG_KMAP_LOCAL (suggested: race) — Internal helper symbol, not a named feature
+- CONFIG_KMAP_LOCAL_NON_LINEAR_PTE_ARRAY (suggested: heisenbug) — Internal arch helper symbol
+- CONFIG_KMEMCHECK_BITOPS_OK (suggested: heisenbug) — kmemcheck tuning sub-option
+- CONFIG_KMEMCHECK_DISABLED_BY_DEFAULT (suggested: heisenbug) — kmemcheck default-mode choice
+- CONFIG_KMEMCHECK_ENABLED_BY_DEFAULT (suggested: heisenbug) — kmemcheck default-mode choice
+- CONFIG_KMEMCHECK_ONESHOT_BY_DEFAULT (suggested: heisenbug) — kmemcheck default-mode choice
+- CONFIG_KMEMCHECK_PARTIAL_OK (suggested: heisenbug) — kmemcheck tuning sub-option
+- CONFIG_KMEMCHECK_QUEUE_SIZE (suggested: heisenbug) — kmemcheck numeric parameter
+- CONFIG_KMEMCHECK_SHADOW_COPY_SHIFT (suggested: heisenbug) — kmemcheck numeric parameter
+- CONFIG_KMSAN_CHECK_PARAM_RETVAL (suggested: heisenbug) — KMSAN compiler sub-option
+- CONFIG_KMSAN_KUNIT_TEST (suggested: heisenbug) — KMSAN test option, not a feature
+- CONFIG_KPC2000_DMA (suggested: heisenbug) — Sub-driver of KPC2000 device
+- CONFIG_KPC2000_I2C (suggested: heisenbug) — Sub-driver of KPC2000 device
+- CONFIG_KPC2000_SPI (suggested: heisenbug) — Sub-driver of KPC2000 device
+- CONFIG_KPROBES_ON_FTRACE (suggested: heisenbug) — Kprobes sub-option
+- CONFIG_KPROBES_SANITY_TEST (suggested: heisenbug) — Self-test option
+- CONFIG_KPROBE_EVENTS_ON_NOTRACE (suggested: heisenbug) — Kprobe events sub-option
+- CONFIG_KPROBE_EVENT_GEN_TEST (suggested: heisenbug) — Test module option
+- CONFIG_KRAIT_CLOCKS (suggested: heisenbug) — Single SoC clock driver
+- CONFIG_KRAIT_L2_ACCESSORS (suggested: heisenbug) — Internal Krait accessor helper
+- CONFIG_KRETPROBE_ON_RETHOOK (suggested: heisenbug) — Internal implementation selector
+- CONFIG_KS0108_DELAY (suggested: heisenbug) — Single LCD controller driver parameter
+- CONFIG_KS0108_PORT (suggested: heisenbug) — Single LCD controller driver parameter
+- CONFIG_KS8695_WATCHDOG (suggested: heisenbug) — Individual watchdog device driver
+- CONFIG_KS8851_MLL (suggested: heisenbug) — Individual Ethernet device driver
+- CONFIG_KS959_DONGLE (suggested: heisenbug) — Individual IrDA dongle driver
+- CONFIG_KSDAZZLE_DONGLE (suggested: heisenbug) — Individual IrDA dongle driver
+- CONFIG_KSEG_PADDR (suggested: heisenbug) — Arch address parameter, not a feature
+- CONFIG_KSTACK_ERASE_METRICS (suggested: heisenbug) — Metrics sub-option of stack erase
+- CONFIG_KSTACK_ERASE_RUNTIME_DISABLE (suggested: heisenbug) — Runtime-disable toggle for stack erasing, not a named feature.
+- CONFIG_KSTACK_ERASE_TRACK_MIN_SIZE (suggested: heisenbug) — Numeric tuning knob, not a feature.
+- CONFIG_KSZ884X_PCI (suggested: heisenbug) — Individual Micrel NIC driver.
+- CONFIG_KTIME_SCALAR (suggested: race) — Internal ktime implementation symbol, not a feature.
+- CONFIG_KUNIT_ALL_TESTS (suggested: race) — KUnit test-suite aggregator knob, not a feature.
+- CONFIG_KUNIT_AUTORUN_ENABLED (suggested: heisenbug) — KUnit autorun knob.
+- CONFIG_KUNIT_DEBUGFS (suggested: race) — KUnit debugfs sub-knob.
+- CONFIG_KUNIT_DEFAULT_ENABLED (suggested: heisenbug) — KUnit default-enable knob.
+- CONFIG_KUNIT_DEFAULT_FILTER (suggested: heisenbug) — KUnit filter string knob.
+- CONFIG_KUNIT_DEFAULT_FILTER_ACTION (suggested: heisenbug) — KUnit filter action knob.
+- CONFIG_KUNIT_DEFAULT_FILTER_GLOB (suggested: heisenbug) — KUnit filter glob knob.
+- CONFIG_KUNIT_DEFAULT_TIMEOUT (suggested: heisenbug) — KUnit timeout numeric knob.
+- CONFIG_KUNIT_DRIVER_PE_TEST (suggested: heisenbug) — Individual KUnit test module.
+- CONFIG_KUNIT_EXAMPLE_TEST (suggested: race) — KUnit example test, not a feature.
+- CONFIG_KUNIT_FAULT_TEST (suggested: race) — KUnit fault test module.
+- CONFIG_KUNIT_TEST (suggested: leak) — Self-test of KUnit, not a feature.
+- CONFIG_KUNIT_UML_PCI (suggested: heisenbug) — KUnit UML PCI test helper.
+- CONFIG_KVFREE_RCU_BATCHED (suggested: heisenbug) — Internal RCU batching implementation symbol.
+- CONFIG_KVM_APIC_ARCHITECTURE (suggested: heisenbug) — Internal architecture helper symbol.
+- CONFIG_KVM_ARM_MAX_VCPUS (suggested: race) — Numeric vCPU limit knob.
+- CONFIG_KVM_ARM_TIMER (suggested: heisenbug) — Internal ARM timer helper symbol.
+- CONFIG_KVM_ARM_VGIC (suggested: heisenbug) — Internal VGIC helper symbol.
+- CONFIG_KVM_ARM_VGIC_V3 (suggested: race) — Internal VGICv3 helper symbol.
+- CONFIG_KVM_ARM_VGIC_V3_ITS (suggested: heisenbug) — Internal VGIC ITS helper symbol.
+- CONFIG_KVM_ASYNC_PF (suggested: leak) — Internal async page fault helper symbol.
+- CONFIG_KVM_ASYNC_PF_SYNC (suggested: heisenbug) — Internal async page fault sync helper.
+- CONFIG_KVM_BOOK3S_32_HANDLER (suggested: heisenbug) — Internal handler symbol.
+- CONFIG_KVM_BOOK3S_64_HANDLER (suggested: heisenbug) — Internal handler symbol.
+- CONFIG_KVM_BOOK3S_HANDLER (suggested: heisenbug) — Internal handler symbol.
+- CONFIG_KVM_BOOK3S_HV_EXIT_TIMING (suggested: heisenbug) — Debug timing statistics knob.
+- CONFIG_KVM_BOOK3S_HV_NESTED_PMU_WORKAROUND (suggested: heisenbug) — Raw CONFIG_ symbol for a workaround sub-knob; not a named feature.
+- CONFIG_KVM_BOOK3S_HV_P8_TIMING (suggested: heisenbug) — Raw CONFIG_ symbol for a timing debug sub-option.
+- CONFIG_KVM_BOOK3S_HV_P9_TIMING (suggested: heisenbug) — Raw CONFIG_ symbol for a timing debug sub-option.
+- CONFIG_KVM_BOOK3S_HV_PMU (suggested: heisenbug) — Raw CONFIG_ symbol for a PowerPC KVM sub-option, not a standalone feature name.
+- CONFIG_KVM_BOOK3S_HV_POSSIBLE (suggested: heisenbug) — Hidden internal symbol, no prompt; raw CONFIG_ form.
+- CONFIG_KVM_BOOK3S_PR_POSSIBLE (suggested: heisenbug) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_BOOKE_HOST (suggested: heisenbug) — Internal PowerPC BookE host symbol; raw CONFIG_ form.
+- CONFIG_KVM_BOOKE_HV (suggested: heisenbug) — Internal PowerPC BookE hypervisor symbol; raw CONFIG_ form.
+- CONFIG_KVM_COMMON (suggested: race) — Hidden internal common symbol, no prompt.
+- CONFIG_KVM_COMPAT (suggested: race) — Hidden internal compat symbol.
+- CONFIG_KVM_DEBUG_FS (suggested: leak) — Debugfs stats sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_DEVICE_ASSIGNMENT (suggested: leak) — Legacy internal symbol, raw CONFIG_ form.
+- CONFIG_KVM_E500MC (suggested: heisenbug) — Specific PowerPC core variant, device-model-like; raw symbol.
+- CONFIG_KVM_E500V2 (suggested: heisenbug) — Specific PowerPC core variant, device-model-like; raw symbol.
+- CONFIG_KVM_ELIDE_TLB_FLUSH_IF_YOUNG (suggested: heisenbug) — Hidden internal tuning symbol.
+- CONFIG_KVM_EXIT_TIMING (suggested: heisenbug) — Debug timing sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_EXTERNAL_WRITE_TRACKING (suggested: heisenbug) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_GENERIC_DIRTYLOG_READ_PROTECT (suggested: race) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_GENERIC_HARDWARE_ENABLING (suggested: race) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_GENERIC_PRE_FAULT_MEMORY (suggested: race) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_GUEST_TIMER_FREQ (suggested: heisenbug) — Numeric tuning value, not a feature.
+- CONFIG_KVM_HOST_FREQ (suggested: heisenbug) — Numeric tuning value, not a feature.
+- CONFIG_KVM_INDIRECT_VECTORS (suggested: heisenbug) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_INTEL_PROVE_VE (suggested: heisenbug) — Debug proving sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_IOAPIC (suggested: race) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_MAX_NR_VCPUS (suggested: race) — Numeric tuning value, not a feature.
+- CONFIG_KVM_MIPS_DEBUG_COP0_COUNTERS (suggested: heisenbug) — Debug counter sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_MIPS_DYN_TRANS (suggested: heisenbug) — Internal MIPS sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_MIPS_TE (suggested: heisenbug) — Internal MIPS mode sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_MIPS_VZ (suggested: heisenbug) — Internal MIPS mode sub-option; raw CONFIG_ symbol.
+- CONFIG_KVM_MMU_LOCKLESS_AGING (suggested: heisenbug) — Hidden internal symbol, no prompt.
+- CONFIG_KVM_NEW_VGIC (suggested: heisenbug) — Hidden internal ARM VGIC symbol.
+- CONFIG_KVM_PRIVATE_MEMATTR_VM (suggested: heisenbug) — Internal hidden KVM helper symbol, not a named feature.
+- CONFIG_KVM_VM_MEMORY_ATTRIBUTES (suggested: heisenbug) — Internal KVM memory attributes symbol, not a named feature.
+- CONFIG_KVM_WERROR (suggested: race) — Build option (-Werror), not a feature.
+- CONFIG_KVM_XFER_TO_GUEST_WORK (suggested: heisenbug) — Internal helper symbol, not a user-facing feature.
+- CONFIG_KXCJK1013 (suggested: heisenbug) — Individual accelerometer device driver.
+- CONFIG_KXSD9_I2C (suggested: heisenbug) — Individual device driver (KXSD9 I2C interface).
+- CONFIG_KXSD9_SPI (suggested: heisenbug) — Individual device driver (KXSD9 SPI interface).
+- CONFIG_eLIA (suggested: heisenbug) — Individual device driver symbol, not a feature.

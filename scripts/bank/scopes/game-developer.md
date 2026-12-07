@@ -11,6 +11,13 @@ A real person credited with designing, programming or directing a specific video
 - early pioneers with credited games: Nolan Bushnell (Computer Space and Pong, as designer and co-creator), Ralph Baer (Pong-era Magnavox Odyssey games), William Higinbotham (Tennis for Two)
 - aliases and handles: Notch (Markus Persson), ConcernedApe (Eric Barone)
 
+## Main sources
+- Video game developers: developer category where handles appear (335 names new to the bank)
+- Indie game developers: indie developer category (123 names new to the bank)
+- Video game designers: direct designer category (91 names new to the bank)
+- Japanese video game directors: Japanese director subcategory (84 names new to the bank)
+- Early history of video games: early game history articles and people (44 names new to the bank)
+
 ## In
 - Yuji Naka: programmer of Sonic the Hedgehog; the proposal turned him away, but he is a credited game programmer.
 - Steve Russell: programmed Spacewar!, a notable game; pioneers count.

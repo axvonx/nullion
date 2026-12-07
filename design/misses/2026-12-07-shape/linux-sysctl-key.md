@@ -1,0 +1,229 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-sysctl-key · Name a Linux sysctl key
+- %<NUL> · ×1
+- %<OTHER> · ×1
+- %C · ×1
+- %E · ×1
+- %F · ×1
+- %I · ×1
+- %P · ×1
+- -1 if accept_ra_rtr_pref is disabled · ×1
+- /proc/sys/crypto/ · ×1
+- /proc/sys/debug/ · ×1
+- /proc/sys/xen/ · ×1
+- 0x0001 · ×1
+- 0x0002 · ×1
+- 0x0004 · ×1
+- 0x0008 · ×1
+- 0x0010 · ×1
+- 0x0020 · ×1
+- 0x0040 · ×1
+- 0x0080 · ×1
+- 0x01 · ×1
+- 0x0100 · ×1
+- 0x0200 · ×1
+- 0x0400 · ×1
+- 0x0800 · ×1
+- 0x1 · ×1
+- 0x2 · ×1
+- 0x200 · ×1
+- 0x4 · ×1
+- 0x400 · ×1
+- <$ARCH> · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- All development-process docs · ×1
+- Andi Kleen ak @ muc . de · ×1
+- Block-layer and filesystem administration · ×1
+- Bodo Bauer < bb @ ricochet . net > · ×1
+- Boot-time tracing · ×1
+- Booting the kernel · ×1
+- Build system · ×1
+- CPU Isolation · ×1
+- CPU architectures · ×1
+- Cisco and Allied Telesyn call it Private VLAN · ×1
+- Code of conduct · ×1
+- Core API · ×1
+- Core subsystems · ×1
+- Core-kernel subsystems · ×1
+- Delay accounting · ×1
+- Development process · ×1
+- Development tools · ×1
+- Device-specific guides · ×1
+- Directory · ×1
+- Documentation for /proc/sys · ×1
+- Documentation for /proc/sys/abi/ · ×1
+- Documentation for /proc/sys/fs/ · ×1
+- Documentation for /proc/sys/kernel/ · ×1
+- Documentation for /proc/sys/net/ · ×1
+- Documentation for /proc/sys/sunrpc/ · ×1
+- Documentation for /proc/sys/user/ · ×1
+- Documentation for /proc/sys/vm/ · ×1
+- Documentation/admin-guide/sysctl/kernel.rst · ×1
+- Driver APIs · ×1
+- Ericsson call it MAC-Forced Forwarding · ×1
+- Everything else · ×1
+- FALSE · ×1
+- Fallback mechanisms · ×1
+- Fault injection · ×1
+- Feature status on all architectures · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- General guides to kernel administration · ×1
+- Hacking guide · ×1
+- Hardware vulnerabilities · ×1
+- How CPU topology info is exported via sysfs · ×1
+- HugeTLB Pages · ×1
+- Human interfaces · ×1
+- IP Sysctl · ×1
+- If accept_redirects is TRUE · ×1
+- In RFC 3069 it is called VLAN Aggregation · ×1
+- InfiniBand · ×1
+- IsRouter flag is not set in Neighbour Advertisements · ×1
+- IsRouter flag is set in Neighbour Advertisements · ×1
+- Jorge Nerin < comandante @ zaralinux . com > · ×1
+- Licensing rules · ×1
+- Linux ABI description · ×1
+- Linux Magic System Request Key Hacks · ×1
+- Linux Security Module Usage · ×1
+- Linux allocated devices · ×1
+- Linux kernel release 6.x <http://kernel.org/> · ×1
+- Livepatching · ×1
+- Locking · ×1
+- MHI · ×1
+- Maintainer handbook · ×1
+- Max · ×1
+- Memory Hot · ×1
+- Min · ×1
+- NetLabel · ×1
+- Networking · ×1
+- Networking interfaces · ×1
+- Networking interfaces Networking · ×1
+- Nicolas Delon delon . nicolas @ wanadoo . fr · ×1
+- No-MMU memory mapping support · ×1
+- On ARM · ×1
+- Other subsystems · ×1
+- Overcommit Accounting · ×1
+- Page source · ×1
+- Perf · ×1
+- Perf events and tool security · ×1
+- Portuguese · ×1
+- RACK · ×1
+- Redirects are ignored · ×1
+- Reporting issues · ×1
+- Router Advertisements are ignored unless accept_ra is 2 · ×1
+- Router Solicitations are not sent unless accept_ra is 2 · ×1
+- Rules on how to access information in sysfs · ×1
+- Rust · ×1
+- Seccomp BPF · ×1
+- Shen Feng < shen @ cn . fujitsu . com > · ×1
+- Show Source · ×1
+- Sphinx 5.3.0 · ×1
+- Storage interfaces · ×1
+- Submitting patches · ×1
+- Subsystems · ×1
+- Subsystems Core subsystems · ×1
+- TRUE · ×1
+- Tainted kernels · ×1
+- Terrehon Bowden < terrehon @ pacbell . net > · ×1
+- Testing guide · ×1
+- The Devpts Filesystem · ×1
+- The Linux Kernel · ×1
+- The Linux/x86 Boot Protocol · ×1
+- The kernel’s command-line parameters · ×1
+- Thin-streams and TCP · ×1
+- Tracing · ×1
+- Tracking down and identifying problems · ×1
+- Translations · ×1
+- Unsorted documentation · ×1
+- Userfaultfd · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- Value · ×1
+- Video issues with S3 resume · ×1
+- Workload analysis · ×1
+- Writing documentation · ×1
+- a running Linux system · ×1
+- abi/ · ×1
+- aio-nr & aio-max-nr · ×1
+- ak @ muc . de · ×1
+- appletalk · ×1
+- arc · ×1
+- arm32 · ×1
+- arm64 · ×1
+- bb @ ricochet . net · ×1
+- bit 0 · ×1
+- bit 1 · ×1
+- bit 2 · ×1
+- bit 3 · ×1
+- bit 4 · ×1
+- bit 5 · ×1
+- bit 6 · ×1
+- bit 7 · ×1
+- bridge · ×1
+- comandante @ zaralinux . com · ×1
+- common sense · ×1
+- core · ×1
+- crypto/ · ×1
+- debug/ · ×1
+- delon . nicolas @ wanadoo . fr · ×1
+- dev/ · ×1
+- disabled if accept_ra is disabled · ×1
+- disabled if accept_ra_pinfo is disabled · ×1
+- disabled if local forwarding is enabled · ×1
+- domainname & hostname · ×1
+- enabled if accept_ra is enabled · ×1
+- enabled if accept_ra_pinfo is enabled · ×1
+- enabled if local forwarding is disabled · ×1
+- ethernet · ×1
+- file-max & file-nr · ×1
+- fs/ · ×1
+- https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=/tmp · ×1
+- https://doi.org/10.1145/3544216.3544226 · ×1
+- if negative · ×1
+- if zero · ×1
+- inode-nr & inode-state · ×1
+- ipv4 · ×1
+- ipv6 · ×1
+- it’s free · ×1
+- kernel/ · ×1
+- knowledge of what all those values mean · ×1
+- kuznet @ ms2 . inr . ac . ru · ×1
+- loongarch64 · ×1
+- max · ×1
+- max length 127 characters · ×1
+- mips · ×1
+- mips64 · ×1
+- net/ · ×1
+- none · ×1
+- nr_open · ×1
+- numa_balancing_promote_rate_limit_MBps · ×1
+- out-of-window acknowledgment number · ×1
+- out-of-window sequence number, · ×1
+- overflowgid & overflowuid · ×1
+- pekkas @ netcore . fi · ×1
+- pmorreale @ novell . com · ×1
+- ppc32 · ×1
+- ppc64 · ×1
+- proc/ · ×1
+- riel @ nl . linux . org · ×1
+- riscv32 · ×1
+- riscv64 · ×1
+- root access · ×1
+- s390x · ×1
+- sha256 · ×1
+- shen @ cn . fujitsu . com · ×1
+- softlockup_sys_info & hardlockup_sys_info · ×1
+- sparc · ×1
+- sparc64 · ×1
+- sunrpc/ · ×1
+- terrehon @ pacbell . net · ×1
+- user/ · ×1
+- vm/ · ×1
+- x86_32 · ×1
+- x86_64 · ×1
+- xen/ · ×1
+- yoshfuji @ linux-ipv6 . org · ×1
+- you get what you pay for · ×1
+

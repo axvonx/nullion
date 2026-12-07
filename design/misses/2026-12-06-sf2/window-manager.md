@@ -1,0 +1,344 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## window-manager · Name a window manager
+- 2bwm · ×1
+- 5dwm: · ×1
+- Archived · ×1
+- B4step: · ×1
+- BSD licenses · ×1
+- BSD-2-clause · ×1
+- BSD-3-clause · ×1
+- BadWM: · ×1
+- Berry · ×1
+- Budgie · ×1
+- Budgie-wm · ×1
+- C++ · ×1
+- CDE · ×1
+- COSMIC · ×1
+- Cagebreak · ×1
+- Cinnamon · ×1
+- Clementine: · ×1
+- Clipboard · ×1
+- Common Lisp · ×1
+- Comparisons · ×1
+- Compositing · ×1
+- Compositing manager · ×1
+- Contact · ×1
+- Cursor themes · ×1
+- Deepin DE · ×1
+- Desktop environments · ×1
+- Desktop metaphor · ×1
+- Display server · ×1
+- Dynamic · ×1
+- EPIwm: · ×1
+- EWMH · ×1
+- EXWM · ×1
+- Eclipse: · ×1
+- Electron · ×1
+- Emacs Lisp · ×1
+- Enable/start · ×1
+- Enlightenment 16 [ 14 ] · ×1
+- FLTK · ×1
+- Framer: · ×1
+- FrankenWM · ×1
+- Free X window managers · ×1
+- GNOME · ×1
+- GNOME Shell · ×1
+- GNOME#Starting · ×1
+- GPE · ×1
+- GPL · ×1
+- GPU driver · ×1
+- GTK · ×1
+- GTK -based · ×1
+- GUI · ×1
+- GUI widget · ×1
+- GWM: · ×1
+- Go · ×1
+- Golem: · ×1
+- Graphical shells · ×1
+- Greetd#Greeters · ×1
+- HaZe: · ×1
+- Haskell · ×1
+- Heliwm: · ×1
+- Home · ×1
+- Hotkeys · ×1
+- Hybrid graphics · ×1
+- ICCCM · ×1
+- ISC · ×1
+- Icons · ×1
+- Integrity: · ×1
+- Intro · ×1
+- Java · ×1
+- Java Desktop System · ×1
+- JetBrains IDEs · ×1
+- KDE · ×1
+- KDE KWin · ×1
+- KDE Plasma · ×1
+- KDE Plasma 4 · ×1
+- KDesktop · ×1
+- Kahakai: · ×1
+- Karmen: · ×1
+- LGPL · ×1
+- LGPL-2.0-only · ×1
+- LGPL-2.1-only · ×1
+- LXDE · ×1
+- LXQt · ×1
+- Language · ×1
+- LeftWM · ×1
+- License · ×1
+- LightDM · ×1
+- Links · ×1
+- Lisp · ×1
+- Lomiri · ×1
+- Looking Glass · ×1
+- Lua · ×1
+- Lumina · ×1
+- MATE · ×1
+- MIT · ×1
+- MIT-open-group · ×1
+- MIT/X · ×1
+- MIWM: · ×1
+- Maewm: · ×1
+- MangoWM · ×1
+- Mavosxwm: · ×1
+- Maynard · ×1
+- Mir · ×1
+- Moody · ×1
+- Motif · ×1
+- Motif -based · ×1
+- Name · ×1
+- Nim · ×1
+- Niri · ×1
+- Notes · ×1
+- Nouveau · ×1
+- NovaWM: · ×1
+- OLIT · ×1
+- OpenGL · ×1
+- OpenVMS · ×1
+- OpenWindows · ×1
+- Other · ×1
+- Others · ×1
+- PAWM: · ×1
+- PLWM: · ×1
+- PWM: · ×1
+- Painter's algorithm · ×1
+- Pantheon · ×1
+- Perlwm: · ×1
+- Phluid: · ×1
+- Phosh · ×1
+- Plasma · ×1
+- Plasma Bigscreen · ×1
+- Plasma Mobile · ×1
+- PlayWM · ×1
+- Puppet: · ×1
+- PyWM: · ×1
+- Python · ×1
+- QLWM: · ×1
+- Qt · ×1
+- Qt -based · ×1
+- QuarkWM: · ×1
+- ROX Desktop · ×1
+- Ragnar · ×1
+- Razor-qt · ×1
+- Related · ×1
+- Resolution independence · ×1
+- Rust · ×1
+- Shell · ×1
+- SithWM · ×1
+- SithWM: · ×1
+- Stacking · ×1
+- Stacking window manager · ×1
+- Sugar · ×1
+- SwayFx · ×1
+- Tabbed windows · ×1
+- Talk:Wayland · ×1
+- Tiling · ×1
+- Treewm: · ×1
+- Trinity · ×1
+- TrsWM: · ×1
+- UDE · ×1
+- UKUI · ×1
+- Unity · ×1
+- Version · ×1
+- Virtual desktop · ×1
+- Voting · ×1
+- Vulkan · ×1
+- WIMP · ×1
+- WLToolkit · ×1
+- WMFS · ×1
+- WTFPL · ×1
+- WWM: · ×1
+- Waimea: · ×1
+- Wakefield · ×1
+- Wayback · ×1
+- Wayback Machine · ×1
+- Wayland · ×1
+- Wayland compositors · ×1
+- Wayland support · ×1
+- Weston · ×1
+- Whim: · ×1
+- Widget toolkit · ×1
+- Window manager · ×1
+- Windowing system · ×1
+- X Window System · ×1
+- X window manager · ×1
+- X window managers · ×1
+- X.desktop · ×1
+- X2x · ×1
+- XCB · ×1
+- XFce · ×1
+- XView · ×1
+- XWEM: · ×1
+- Xdg-menu · ×1
+- Xfce · ×1
+- Xlib · ×1
+- Xorg · ×1
+- Xwayland · ×1
+- ZWM: · ×1
+- aewm · ×1
+- aewm++ · ×1
+- aewm++: · ×1
+- aewm: · ×1
+- atrium · ×1
+- atrium AUR · ×1
+- berry · ×1
+- cage · ×1
+- cagebreak · ×1
+- canoe · ×1
+- comparison · ×1
+- compiz-core · ×1
+- compositors · ×1
+- crossmacro · ×1
+- cwc · ×1
+- dk · ×1
+- dkwm · ×1
+- dockapps · ×1
+- dwl · ×1
+- echinus · ×1
+- eggwm · ×1
+- eggwm-qt5 · ×1
+- emacs-exwm · ×1
+- emptty · ×1
+- emwm · ×1
+- extramaus · ×1
+- fltk · ×1
+- frankenwm · ×1
+- gentoo.org · ×1
+- glfw · ×1
+- gnome-kiosk · ×1
+- goomwwm · ×1
+- greetd · ×1
+- gtk3 · ×1
+- gtk4 · ×1
+- hikari · ×1
+- http://plhk.ru · ×1
+- http://www.vtwm.org/ · ×1
+- https://awesomewm.org/ · ×1
+- https://berrywm.org/ · ×1
+- https://i3wm.org/ · ×1
+- https://ice-wm.org/ · ×1
+- https://leftwm.org · ×1
+- https://notionwm.net/ · ×1
+- https://openbox.org/ · ×1
+- https://www.ctwm.org/ · ×1
+- https://www.fvwm.org/ · ×1
+- https://www.pekwm.se/ · ×1
+- https://xmonad.org/ · ×1
+- install · ×1
+- ionwl-git · ×1
+- japokwm-git · ×1
+- jay · ×1
+- jbwm · ×1
+- karmen · ×1
+- keyboard · ×1
+- krfb · ×1
+- leftwm · ×1
+- lemurs · ×1
+- libdecor · ×1
+- lidm · ×1
+- lidm AUR · ×1
+- ly · ×1
+- m_swm: · ×1
+- mangowm · ×1
+- matwm2 · ×1
+- miracle-wm · ×1
+- mouse · ×1
+- musca · ×1
+- niri · ×1
+- openmotif · ×1
+- oroborus · ×1
+- ourico · ×1
+- piewm: · ×1
+- pila-git · ×1
+- pinnacle-comp · ×1
+- progman · ×1
+- python-keyboard · ×1
+- python-mouse · ×1
+- qt5-wayland · ×1
+- relate · ×1
+- river-classic · ×1
+- rootless · ×1
+- rtl: · ×1
+- sdl2 · ×1
+- sdl2-compat · ×1
+- selectwm · ×1
+- sithwm · ×1
+- sowm · ×1
+- steamcompmgr · ×1
+- stumpwm-contrib · ×1
+- subtle: · ×1
+- swayfx · ×1
+- sxhkd · ×1
+- sxwm · ×1
+- synthesis · ×1
+- systemd · ×1
+- taskbar · ×1
+- tbsm · ×1
+- tbsm AUR · ×1
+- tekwm: · ×1
+- tinywm · ×1
+- titlebar · ×1
+- treewm · ×1
+- ude · ×1
+- umbriel-git · ×1
+- use Nouveau , · ×1
+- uwsm · ×1
+- velox-git · ×1
+- verifying · ×1
+- w9wm: · ×1
+- wayback-x11 · ×1
+- wayback-x11-git · ×1
+- waybox · ×1
+- wayland-utils · ×1
+- waypipe · ×1
+- wayvnc · ×1
+- weston · ×1
+- wev · ×1
+- windows · ×1
+- wingo-git · ×1
+- wio-wl · ×1
+- wl-clip-persist · ×1
+- wlopm · ×1
+- wlr-randr · ×1
+- wlrctl · ×1
+- wlroots0.18 · ×1
+- wlroots0.19 · ×1
+- wm2/wmx · ×1
+- wm: · ×1
+- wmfs · ×1
+- wmx · ×1
+- woodland · ×1
+- worm · ×1
+- wtype · ×1
+- xev · ×1
+- xinit · ×1
+- xmonad-contrib · ×1
+- xorg-twm · ×1
+- xorg-xeyes · ×1
+- xorg-xlsclients · ×1
+- xorg-xwayland · ×1
+- xorg-xwininfo · ×1
+- xpra · ×1
+- xwm: · ×1
+- ydotool · ×1
+- zwm-git · ×1

@@ -10,13 +10,20 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 ## Null pointer exception
 - decisional Diffie-Hellman | Decisional Diffie–Hellman assumption | DDH (auto)
 - discrete logarithm | discrete logarithm assumption | DLP | discrete log | discrete logarithm problem (auto)
-- Diffie-Hellman problem | Computational Diffie–Hellman assumption | CDH | Computational Diffie-Hellman assumption | DH problem | computational Diffie-Hellman | DHP (auto)
+- Diffie-Hellman problem | Computational Diffie–Hellman assumption | CDH | Computational Diffie-Hellman assumption | DH problem | computational Diffie-Hellman | DHP | Computational Diffie–Hellman problem | CDH problem (auto)
 - RSA problem | RSA assumption | RSA inversion (auto)
 - ECDLP | elliptic curve discrete log | elliptic curve discrete logarithm problem | EC discrete log (auto)
 - elliptic curve Diffie-Hellman problem | ECDH problem | ECDHP (auto)
+- Decisional Diffie–Hellman problem | DDH problem (auto)
+
+## Memory leak
+- Decisional linear assumption | Decision linear (auto)
+- NTRU (auto)
 
 ## Race condition
 - subset sum problem (auto)
+- Planted clique (auto)
+- XDH (auto)
 
 ## Heisenbug
 - decisional composite residuosity | Decisional composite residuosity assumption | DCR (auto)
@@ -73,6 +80,7 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 - quadratic residuosity problem | quadratic residuosity (auto)
 - square root modulo n problem (SQROOT) | Square roots modulo a composite (auto)
 - sub-group hiding | subgroup decision assumption | subgroup hiding assumption (auto)
+- co-DDH (auto)
 
 ## Bit Flip
 - computational supersingular isogeny problem | CSSI
@@ -80,11 +88,5 @@ id: cryptographic-hardness-assumption · domain: data-graphics-algorithms · sta
 
 ## Inbox
 - Knapsack problem (suggested: race)
-- Decisional linear assumption | Decision linear (suggested: leak)
 - Diffie–Hellman assumption | Diffie-Hellman (suggested: off-by-one)
-- Planted clique (suggested: race)
-- RSA (suggested: off-by-one)
-- Unique Games Conjecture (suggested: race)
-- XDH (suggested: race)
-- All-Pairs Shortest Path hypothesis (suggested: heisenbug)
-- co-DDH (suggested: heisenbug)
+- One-way functions (suggested: npe)

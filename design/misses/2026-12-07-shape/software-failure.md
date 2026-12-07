@@ -1,0 +1,260 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## software-failure · Name a software failure
+- $60 million in long-distance charges · ×1
+- 1980s · ×1
+- 32-bit · ×1
+- A2LL · ×1
+- AT&T · ×1
+- Add Computerworld as a Preferred Source in Google Search · ×1
+- Advertise · ×1
+- Agile software development · ×1
+- Air Traffic Control · ×1
+- Air force · ×1
+- An Airbus A320 crashes at an air show. Story · ×1
+- Analytics · ×1
+- Android · ×1
+- Apple · ×1
+- Armed Forces · ×1
+- Association of World Citizens · ×1
+- Australia · ×1
+- Australian Stock Exchange · ×1
+- Barack Obama · ×1
+- Blogs · ×1
+- Boeing 737 MAX · ×1
+- BrandPosts · ×1
+- CD · ×1
+- Calendrical Calculations · ×1
+- Canada · ×1
+- Careers · ×1
+- Central government · ×1
+- Centre for Study of Insurance Operations · ×1
+- Chinook · ×1
+- Computer-aided dispatch · ×1
+- Computers and Peripherals · ×1
+- Cover Oregon · ×1
+- Customer Account Data Engine · ×1
+- Debian · ×1
+- Denmark · ×1
+- Digital Media Initiative · ×1
+- Director-General of the BBC · ×1
+- Electronic Reporting to Government · ×1
+- Electronic care records · ×1
+- Electronic health record · ×1
+- Enterprise Buyer’s Guides · ×1
+- Enterprise Resource Planning · ×1
+- Ether · ×1
+- Events · ×1
+- Excel actually calculated the correct answer · ×1
+- Expeditionary Combat Support System · ×1
+- Facebook · ×1
+- Features · ×1
+- Federal Aviation Administration · ×1
+- Federal government · ×1
+- Germany · ×1
+- Google · ×1
+- Government waste · ×1
+- Gripen fighter jets · ×1
+- HealthCare.gov · ×1
+- Healthcare exchange · ×1
+- Hitomi · ×1
+- Home · ×1
+- How-To · ×1
+- IBM · ×1
+- IEEE · ×1
+- INCIS · ×1
+- INTEL processor bugs galore. List Pentium discussion · ×1
+- India · ×1
+- Individual Master File · ×1
+- Industry · ×1
+- InfoWorld · ×1
+- Integrated computer services · ×1
+- Internal Revenue Service · ×1
+- Internet Risks Forum NewsGroup · ×1
+- It took only 40 seconds to blow up · ×1
+- Kennedy Administration · ×1
+- Korea · ×1
+- Korean Air Lines Flight 007 · ×1
+- LASCAD · ×1
+- Latest · ×1
+- Lime · ×1
+- LinkedIn · ×1
+- London · ×1
+- Lots more · ×1
+- Members of Parliament · ×1
+- Mobile · ×1
+- My Home Page · ×1
+- NASA · ×1
+- NHS Connecting for Health · ×1
+- NTSB final report · ×1
+- NZD · ×1
+- Netherlands · ×1
+- Networking · ×1
+- New Zealand · ×1
+- New Zealand Police · ×1
+- News · ×1
+- Newsletters · ×1
+- Northrop Grumman · ×1
+- Ontario · ×1
+- OpenSSL · ×1
+- Opinion · ×1
+- Outsourced · ×1
+- Pac-Man · ×1
+- Patent and Registration Office · ×1
+- Podcasts · ×1
+- Pokémon · ×1
+- Poland · ×1
+- Police · ×1
+- Police Force · ×1
+- Polsag · ×1
+- Public service broadcaster · ×1
+- Queensland Health Payroll System · ×1
+- RISP · ×1
+- Reconfiguring CSIO · ×1
+- Report · ×1
+- Reprints · ×1
+- Resources · ×1
+- Risk Factor · ×1
+- Rokot · ×1
+- Roundup of US government Y2K bugs · ×1
+- S/MIME · ×1
+- SSH · ×1
+- SSL · ×1
+- Scope creep · ×1
+- Search · ×1
+- Security · ×1
+- Show external content from podigee.com · ×1
+- Shuttle simulator bug. Story · ×1
+- Social Insurance Agency · ×1
+- Software crisis · ×1
+- Software error causes patients to be declared dead. Story · ×1
+- Soldiers killed. Story · ×1
+- Soviet early-warning system’s faulty reports · ×1
+- Spain · ×1
+- Spirit · ×1
+- Sputnik · ×1
+- Standard Business Reporting · ×1
+- Started · ×1
+- State government · ×1
+- Statutory authority · ×1
+- Steam · ×1
+- Stock exchange · ×1
+- Story · ×1
+- Submit a Story! · ×1
+- Summary · ×1
+- Surrey · ×1
+- Sweden · ×1
+- TAURUS · ×1
+- TLS · ×1
+- The DAO · ×1
+- The Pathfinder reset problem. Story More · ×1
+- The Risks Digest · ×1
+- The Sendmail security bug. Story · ×1
+- The Surrey Integrated Reporting Enterprise Network · ×1
+- Tor · ×1
+- UK Border Agency · ×1
+- Unicode · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Universal Credit · ×1
+- Unix · ×1
+- Valve · ×1
+- Vaporware · ×1
+- Verification Course · ×1
+- Videos · ×1
+- Welfare · ×1
+- Wessex · ×1
+- Wessex Health Authority · ×1
+- Windows · ×1
+- Windows Genuine Advantage · ×1
+- XBRL · ×1
+- YouTube · ×1
+- Your California Privacy Rights · ×1
+- a bug · ×1
+- as of? · ×1
+- beta radiation · ×1
+- boot.ini · ×1
+- boss · ×1
+- bug-filled preproduction software · ×1
+- carrier rocket · ×1
+- characters · ×1
+- citation needed · ×1
+- commercial off the shelf · ×1
+- compounded by a computer software anomaly. · ×1
+- computer resets · ×1
+- contract · ×1
+- copy protection · ×1
+- corrupted · ×1
+- cost overrun · ×1
+- cost overruns · ×1
+- crash · ×1
+- custom software · ×1
+- da · ×1
+- debuff · ×1
+- divide by zero · ×1
+- dynamic list · ×1
+- dynamic lists · ×1
+- e-Borders · ×1
+- eHealth Ontario · ×1
+- editing the page · ×1
+- emergency ambulances · ×1
+- factory reset · ×1
+- failure mode · ×1
+- flash memory · ×1
+- flight management computer · ×1
+- found piracy everywhere · ×1
+- freeze · ×1
+- goto fail · ×1
+- https://www.podigee.com/en/about/privacy · ×1
+- iPhone · ×1
+- integer · ×1
+- kept rebooting in sequence · ×1
+- kill and loot other characters · ×1
+- kill screen · ×1
+- knocked a third off its regular long-distance rates · ×1
+- lag · ×1
+- legacy system · ×1
+- level · ×1
+- lives · ×1
+- longitude · ×1
+- make it backfire · ×1
+- matt_lake · ×1
+- memory cards · ×1
+- missed approach · ×1
+- old · ×1
+- overdosed more than two-dozen patients · ×1
+- pilot-induced oscillation · ×1
+- player-versus-player · ×1
+- podigee.com · ×1
+- possible to crash · ×1
+- precise inclusion criteria · ×1
+- race condition · ×1
+- raid · ×1
+- reliable sources · ×1
+- reports of the incident · ×1
+- requirements · ×1
+- resets · ×1
+- root directory · ×1
+- rootkit · ×1
+- runs out of · ×1
+- saved data · ×1
+- share · ×1
+- shellscript · ×1
+- signed · ×1
+- six documented cases · ×1
+- smoothing function · ×1
+- software bug · ×1
+- software bugs · ×1
+- software error · ×1
+- solar day · ×1
+- sudden unintended acceleration · ×1
+- superscript bar · ×1
+- symlink · ×1
+- talk page · ×1
+- tankers · ×1
+- training · ×1
+- trojan horse · ×1
+- truncated · ×1
+- warp zone · ×1
+- website · ×1
+

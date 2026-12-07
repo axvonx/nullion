@@ -1,0 +1,135 @@
+# Missed-guess triage: numerical-root-finding-method.md (2026-12-07)
+
+## numerical-root-finding-method · Name a numerical root-finding method
+
+- 18,342 Entries (×1): not an answer: Page text, not a method.
+- API reference (×1): not an answer: Generic documentation heading, not a method.
+- About MathWorld (×1): not an answer: Website page text, not a method.
+- Algebra (×1): not an answer: A broad field, not a named root-finding method.
+- Are (×1): not an answer: English word, not a method.
+- Array (×1): not an answer: Data structure, not a root-finding method.
+- Brāhmasphuṭasiddhānta (×1): not an answer: A historical astronomical treatise, not a root-finding method.
+- Budan's (×1): not an answer: Budan's theorem counts polynomial roots in intervals; it is not an iterative root-finding method.
+- Building from source (×1): not an answer: Installation instructions, not a method.
+- CORDIC (×1): not an answer: An iterative algorithm mainly for trig and hyperbolic functions, not a named scalar root-finder.
+- Calculus (×1): not an answer: A broad field, not a named root-finding method.
+- Contribute (×1): not an answer: Website navigation text, not a method.
+- Dark (×1): not an answer: Not a method; likely a UI theme label.
+- Development (×1): not an answer: Generic word, not a method.
+- FFT (×1): not an answer: Fast Fourier Transform, not a root-finding method.
+- Fold (×1): not an answer: Functional programming operation, not a root-finding method.
+- Foundations of Mathematics (×1): not an answer: A field or book title, not a method.
+- Geometry (×1): not an answer: A branch of mathematics, not a method.
+- GitHub (×1): not an answer: A code hosting platform, not a method.
+- Graph (×1): not an answer: Data structure, not a root-finding method.
+- Greedy (×1): not an answer: An algorithm paradigm, not a root-finding method.
+- Heap (×1): not an answer: Data structure, not a root-finding method.
+- Installing (×1): not an answer: Installation instructions, not a method.
+- Iterative Methods for the Solution of Equations (×1): not an answer: A book title, not a named method.
+- Last Updated (×1): not an answer: Page text, not a method.
+- Light (×1): not an answer: Not a root-finding method; a generic word.
+- Limits (×1): not an answer: A calculus concept, not a named root-finding method.
+- MPSolve (×1): **to the Inbox** as MPSolve (heisenbug): Named multiprecision polynomial root-finder (Bini and Fiorentino) using the iterative Aberth-Ehrlich method.
+- Maple (×1): not an answer: A computer algebra system, not a root-finding method.
+- MathWorld (×1): not an answer: A reference website, not a method.
+- MathWorld Book (×1): not an answer: Not a root-finding method; a reference-site label.
+- Minimax (×1): not an answer: An optimization and approximation principle, not a root-finding iteration.
+- Number Theory (×1): not an answer: A branch of mathematics, not a root-finding method.
+- Online (×1): not an answer: Page text, not a method.
+- Optimization and root finding (×1): not an answer: A section heading, not a named method.
+- PARI/GP (×1): not an answer: A number theory software system, not a root-finding method.
+- Probability and Statistics (×1): not an answer: A field of mathematics, not a root-finding method.
+- PyData Sphinx Theme (×1): not an answer: A documentation theme, not a method.
+- Queue (×1): not an answer: A data structure, not a root-finding method.
+- Random Entry (×1): not an answer: Page text, not a method.
+- Recreational Mathematics (×1): not an answer: A field of mathematics, not a root-finding method.
+- Release notes (×1): not an answer: Page text, not a method.
+- Root (×1): not an answer: A generic term, not a named method.
+- Root-Finding (×1): not an answer: The general problem, not a named method.
+- RootResults (×1): not an answer: A SciPy result container class, not a method.
+- SciPy (×1): not an answer: A library, not a root-finding method.
+- SciPy API (×1): not an answer: Page text, not a method.
+- Scientific Python Forum (×1): not an answer: A community forum, not a method.
+- Skip to main content (×1): not an answer: Web page navigation text, not a method.
+- Sorting (×1): not an answer: A class of algorithms, not a root-finding method.
+- Sphinx (×1): not an answer: Sphinx is a documentation generator, not a root-finding method.
+- Stack (×1): not an answer: A stack is a data structure, not a numerical method.
+- String (×1): not an answer: A string is a data type, not a root-finding method.
+- String-searching (×1): not an answer: String searching is a text-matching task, not root-finding.
+- System Settings (×1): not an answer: System Settings is an operating-system configuration panel.
+- Terms of Use (×1): not an answer: Terms of Use is legal page text, not a method.
+- Topology (×1): not an answer: Topology is a branch of mathematics, not a root-finding method.
+- Tree (×1): not an answer: A tree is a data structure, not a numerical method.
+- Trie (×1): not an answer: A trie is a data structure, not a root-finding method.
+- User Guide (×1): not an answer: A user guide is documentation, not a method.
+- Weisstein (×1): not an answer: Weisstein is the surname of the MathWorld author, not a method.
+- algorithm (×1): not an answer: The word algorithm is generic and names no specific root-finding method.
+- algorithms (×1): not an answer: The plural is generic and names no specific root-finding method.
+- approximate zero (×1): not an answer: An approximate zero is a concept in Smale's theory, not a named iterative method.
+- arbitrary-precision arithmetic (×1): not an answer: This is a number representation technique, not a root-finding method.
+- bit (×1): not an answer: A bit is a unit of information, not a root-finding method.
+- category (×1): not an answer: Category is a generic word, not a root-finding method.
+- circle with area 30cm^2 (×1): not an answer: This is a joke and not a method.
+- citation needed (×1): not an answer: This is Wikipedia page text, not a method.
+- complex number (×1): not an answer: A complex number is a mathematical object, not a method.
+- complex numbers (×1): not an answer: Complex numbers are a mathematical object, not a method.
+- computational complexity (×1): not an answer: Computational complexity is a theory of resource use, not a root-finding method.
+- computer algebra systems (×1): not an answer: Computer algebra systems are software categories, not root-finding methods.
+- continuous (×1): not an answer: Continuous is an adjective and names no root-finding method.
+- cubic (×1): not an answer: Cubic describes a type of polynomial, and the cubic formula is not an iterative method.
+- cubic equations (×1): not an answer: A class of equations, not a named root-finding method.
+- derivative (×1): not an answer: A calculus concept, not a named method.
+- derivatives (×1): not an answer: A calculus concept, not a named method.
+- differentiable (×1): not an answer: A property of functions, not a named method.
+- eigenvalues (×1): not an answer: A matrix concept; eigenvalue algorithms are named, but the bare term is not.
+- equation (×1): not an answer: Generic term, not a named method.
+- evaluation with preprocessing (×1): **to the Inbox** (judge unsure) as evaluation with preprocessing (heisenbug): Descriptive phrase I cannot match to a specific named root-finding method.
+- fields (×1): not an answer: An algebra structure, not a root-finding method.
+- first example of such method (×1): not an answer: Non-answer phrase, not a method name.
+- floating-point (×1): not an answer: A number representation, not a method.
+- free software (×1): not an answer: A licensing concept, not a method.
+- function (×1): not an answer: Generic term, not a named method.
+- fundamental theorem of algebra (×1): not an answer: A theorem about polynomial roots, not a root-finding method.
+- golden ratio (×1): not an answer: A constant; the related golden section search is for optimization, not root-finding.
+- groups (×1): not an answer: An algebra structure, not a method.
+- https://arxiv.org/abs/2610.40660 (×1): not an answer: A raw URL, not a method name.
+- https://doi.org/10.1090/S0025-5718-1973-0329236-7 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1090/S0025-5718-1973-0329236-7 (heisenbug): A DOI link to a 1973 Mathematics of Computation paper; I cannot tell which method, if any, it names.
+- https://doi.org/10.1145/321850.321860 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/321850.321860 (heisenbug): A DOI link to an ACM paper; I cannot tell which method, if any, it names.
+- https://doi.org/10.1145/363067.363115 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/363067.363115 (heisenbug): A DOI link to an ACM paper; I cannot tell which method, if any, it names.
+- https://mathworld.wolfram.com/Root-FindingAlgorithm.html (×1): not an answer: A generic reference page on root-finding, not a named method.
+- insolvability of quintic equations (×1): not an answer: The Abel-Ruffini result, a theorem rather than a root-finding method.
+- integers (×1): not an answer: A number set, not a method.
+- interpolation (×1): not an answer: Generic technique; only specific named interpolation-based methods would count.
+- inverse (×1): not an answer: Too generic; only a named method like inverse quadratic interpolation would count.
+- irrational (×1): not an answer: A number property, not a method.
+- iteration (×1): not an answer: A general concept, not a named root-finding method.
+- iterative (×1): not an answer: An adjective describing a class of methods, not a named method.
+- limit (×1): not an answer: A calculus concept, not a root-finding method.
+- next brentq (×1): not an answer: Contains the name brentq (Brent's method), but the stray word 'next' makes the entry not a clean name; a reviewer may credit it.
+- numerical analysis (×1): not an answer: The broad field, not a specific method.
+- polynomial (×1): not an answer: A type of expression, not a method.
+- polynomial transformations (×1): not an answer: A general technique family, not a named root-finding method.
+- polynomials (×1): not an answer: A type of expression, not a method.
+- power method (×1): not an answer: A named iterative method, but for eigenvalues rather than roots of scalar equations or polynomials.
+- previous curve_fit (×1): not an answer: curve_fit is a least-squares fitting routine, not root-finding, and 'previous' is stray text.
+- quadratic (×1): not an answer: The quadratic formula is closed-form, not an iterative method.
+- quartic (×1): not an answer: A polynomial degree, not a method.
+- rate of convergence (×1): not an answer: A property of iterative methods, not a method.
+- real (×1): not an answer: An adjective, not a method.
+- real number (×1): not an answer: A mathematical object, not a method.
+- rings (×1): not an answer: An algebraic structure, not a root-finding method.
+- root (×1): not an answer: The thing being sought, not a method.
+- root-finding algorithm (×1): not an answer: A generic category with no specific named method.
+- root-finding algorithms (×1): not an answer: A generic category with no specific named method.
+- roots (×1): not an answer: The thing being sought, not a method.
+- scipy.differentiate (×1): not an answer: A SciPy module for derivatives, not root-finding.
+- scipy.interpolate (×1): not an answer: A SciPy module for interpolation, not root-finding.
+- sequence (×1): not an answer: A general mathematical object, not a method.
+- simple root (×1): not an answer: A term for a root of multiplicity one, not a method.
+- square-free factorization (×1): not an answer: A polynomial preprocessing step, not a named root-finding method.
+- tangent line (×1): not an answer: Describes the idea behind Newton's method rather than naming a distinct iterative root-finding method.
+- the roots of polynomials (×1): not an answer: A restatement of the problem, not a named method.
+- themselves (×1): not an answer: A pronoun, not a method.
+- wolfram.com (×1): not an answer: A website address, not a method.
+- zeros (×1): not an answer: A generic term for the values sought, not a named method.
+- ©1999–2026 Wolfram Research (×1): not an answer: Copyright page text, not a method.

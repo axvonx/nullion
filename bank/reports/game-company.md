@@ -1543,3 +1543,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:52 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (68): Cyan Engineering, Circoloco, Fun4All, Animoca Brands, Avalon Hill, Céidot Game Studios, Vision Software, Kongzhong, Star Union, Alchemist, Antic Software, Aristocrat, Astra Logical, Beach Bum Ltd., Black Legend, Blue Ribbon, C&E, Canal+ Multimedia, ChessBase, CM Games, CTW Inc., DarXabre, Data Becker, DROsoft, Emerald Software, ESA, FASA, Froggo, Giga, Home Entertainment Suppliers, Lock 'n Load Publishing, MediaWorks, Media Factory, Micro Genius, Panesian Taiwan, Pentavision, Piranha Software, Polyhedra Games, Programma International, Red Shift, StickyLock, Storm Impact, SystemSoft, Tokuma Shoten, Universal Entertainment Corporation, VEB Polytechnik, VisiCorp, Walnut Creek CDROM, Gainax, Gizmondo, Ancient, 989 Studios, Microsoft Casual Games, Moon Studios, Wizet, Behaviour Santiago, Don Bluth Entertainment, Linden Lab, Trapdoor, 42 Entertainment, Best Way, Jupiter, NAPS team, Magnavox, Kabam, Troika Games, Zachtronics, Hopoo Games.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-company.md: 1.
+- Left for you in the Inbox: 37 (37 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,192 @@
+# Missed-guess triage: disassembler.md (2026-12-06)
+
+## disassembler · Name a disassembler or decompiler
+
+- API Monitor (×1): not an answer: It is a Windows API call monitoring tool, not a disassembler or decompiler.
+- APKtool (×1): **to the Inbox** as Apktool (leak): It disassembles Android APK and DEX bytecode into smali, a common reverse-engineering step.
+- About (×1): not an answer: It is a generic word, not a named program.
+- Access Denied (×1): not an answer: It is an error message, not a program.
+- Actions (×1): not an answer: It is a generic word, not a named program.
+- Activity (×1): not an answer: It is a generic word or an Android component, not a disassembler.
+- All Features (×1): not an answer: It is a generic phrase, not a program.
+- Android (×1): not an answer: It is an operating system, not a disassembler.
+- Android Studio (×1): not an answer: It is an IDE for app development, not a disassembler.
+- AppEncryptor (×1): not an answer: It is an app-protection tool, not a disassembler or decompiler.
+- Autoruns (×1): not an answer: It is a Sysinternals startup-entries viewer, not a disassembler.
+- BAP (×1): **to the Inbox** as BAP (heisenbug): The Binary Analysis Platform from CMU includes a disassembler and lifter for binaries.
+- BinPro (×1): not an answer: I am unsure of a well-known disassembler or decompiler by this name.
+- BinSkim (×1): not an answer: It is a Microsoft static security checker for binaries, not a disassembler.
+- Binary Analysis (×1): not an answer: It is a generic field name, not a named program.
+- Binary Format (×1): not an answer: It is a generic concept, not a named program.
+- Blog (×1): not an answer: It is a generic word, not a program.
+- Books (×1): not an answer: It is a generic word, not a program.
+- Branches (×1): not an answer: It is a generic word or version-control term, not a disassembler.
+- Bytecode Viewer (×1): **to the Inbox** as Bytecode Viewer (heisenbug): It is a Java decompiler and bytecode viewer that bundles several decompilers.
+- CFF Explorer (×1): not an answer: It is a PE file editor, not a disassembler or decompiler.
+- CVE Search (×1): not an answer: It is a vulnerability database lookup, not a disassembler.
+- Certifications (×1): not an answer: It is a generic word, not a program.
+- Changelog (×1): not an answer: It is a generic word for a document, not a program.
+- Cheatsheet (×1): not an answer: It is a generic word for a document, not a program.
+- Class-Dump (×1): not an answer: Extracts Objective-C class headers from binaries but does not disassemble or decompile machine code.
+- Coda (×1): not an answer: A web editor and IDE, not a disassembler or decompiler.
+- Code (×1): not an answer: Too generic to name a specific tool.
+- Code of conduct (×1): not an answer: A community policy document, not a tool.
+- Community (×1): not an answer: Not a tool.
+- Community Forum (×1): not an answer: Not a tool.
+- Company About (×1): not an answer: A website page, not a tool.
+- Compilers (×1): not an answer: A category of tools, not a named instance, and compilers do the opposite of decompiling.
+- Contact (×1): not an answer: Not a tool.
+- Contagio (×1): not an answer: A malware-sample collection site, not a disassembler or decompiler.
+- Courses (×1): not an answer: Not a tool.
+- Crackmes.de (×1): not an answer: A site hosting crackme challenges, not a disassembler or decompiler.
+- Cuckoo (×1): not an answer: Cuckoo Sandbox is a malware analysis sandbox, not a disassembler or decompiler.
+- Curlie (×1): not an answer: A web directory, not a tool for machine code.
+- DIRE (×1): not an answer: A neural tool for renaming variables in decompiler output, not a decompiler itself, and I am unsure.
+- DIVINE (×1): not an answer: A model checker for LLVM-based C and C++ programs, not a disassembler.
+- Debin (×1): not an answer: A research system that predicts debug information for stripped binaries, not a disassembler or decompiler.
+- Debug (×1): not an answer: A generic term, not a named tool.
+- Debugging (×1): not an answer: A generic activity, not a named tool.
+- Detect It Easy (×1): not an answer: A file identifier for packers and compilers, not primarily a disassembler or decompiler.
+- Disassemblers (×1): not an answer: A category of tools, not a named instance.
+- Docs (×1): not an answer: Not a tool.
+- Documentation (×1): not an answer: Not a tool.
+- Dumpit (×1): not an answer: A Windows memory dump tool, not a disassembler or decompiler.
+- ESET Challenges (×1): not an answer: A set of security challenges, not a tool.
+- ESIL (×1): not an answer: ESIL is radare2's intermediate language for emulation, not a disassembler or decompiler program.
+- Echo (×1): not an answer: Not a disassembler or decompiler.
+- Enterprises (×1): not an answer: Not a disassembler or decompiler.
+- Fakenet (×1): not an answer: FakeNet-NG simulates network services for malware analysis; it does not disassemble or decompile.
+- Fdiff (×1): not an answer: No known disassembler or decompiler by this name.
+- Fork 1.2k (×1): not an answer: A GitHub repository fork count, not a program.
+- Fork 8 (×1): not an answer: A GitHub repository fork count, not a program.
+- General (×1): not an answer: Not a disassembler or decompiler.
+- GitHub Sponsors (×1): not an answer: A GitHub feature, not a disassembler or decompiler.
+- GitHub Status (×1): not an answer: A GitHub service status page, not a disassembler or decompiler.
+- Government (×1): not an answer: Not a disassembler or decompiler.
+- Hacking (×1): not an answer: A general activity, not a named program.
+- Healthcare (×1): not an answer: Not a disassembler or decompiler.
+- Hex Editors (×1): not an answer: A category of tools, not a single named program.
+- Hex Workshop (×1): not an answer: A hex editor whose main purpose is not disassembly or decompilation.
+- HexFiend (×1): not an answer: A hex editor for macOS, not a disassembler or decompiler.
+- Hiew (×1): **to the Inbox** as Hiew (heisenbug): Hiew (Hacker's View) is a hex editor that includes a disassembler mode.
+- HxD (×1): not an answer: A hex editor without core disassembly or decompilation features.
+- IDA Python Src (×1): not an answer: Not a named disassembler or decompiler; it names source code for IDA's Python scripting.
+- ImpRec (×1): not an answer: An import table reconstruction tool, not a disassembler or decompiler.
+- Insights (×1): not an answer: Not a disassembler or decompiler.
+- Integrations (×1): not an answer: Not a disassembler or decompiler.
+- Issues 1 (×1): not an answer: A GitHub issue count, not a program.
+- Issues 20 (×1): not an answer: A GitHub issue count, not a program.
+- Jakstab (×1): **to the Inbox** as Jakstab (heisenbug): Jakstab is an abstract-interpretation-based disassembler from academic research.
+- LLIL (×1): not an answer: LLIL is an intermediate language used inside Binary Ninja, not a named disassembler or decompiler program.
+- LLVM (×1): not an answer: LLVM is a compiler infrastructure project, not primarily a named disassembler or decompiler.
+- LiME (×1): not an answer: LiME is a Linux memory acquisition tool for forensics, not a disassembler.
+- List of assembly software and tools (×1): not an answer: This is a list article title, not a single named program.
+- Lite PE Insider (×1): not an answer: It is a PE file viewer and editor, not a recognised disassembler or decompiler.
+- LordPE (×1): not an answer: LordPE is a PE editor and dumper, not a disassembler or decompiler.
+- MIT license (×1): not an answer: This is a software license, not a program.
+- Mac Decrypt (×1): not an answer: Not a recognised disassembler or decompiler.
+- MachoView (×1): not an answer: MachoView is a Mach-O file viewer, and I am unsure it is recognised as a disassembler.
+- Malshare (×1): not an answer: Malshare is a malware sample sharing service, not a disassembler.
+- Manage cookies (×1): not an answer: This is a web browser settings option, not a program.
+- Manufacturing (×1): not an answer: This is not a computing tool.
+- Misc (×1): not an answer: This is a generic category label, not a program.
+- N-Bref (×1): not an answer: Not a recognised disassembler or decompiler.
+- Name (×1): not an answer: This is a generic word, not a program.
+- Neutron (×1): not an answer: Not a recognised disassembler or decompiler.
+- Nonprofits (×1): not an answer: This is not a computing tool.
+- Noriben (×1): not an answer: Noriben is a sandbox tool for malware analysis, not a disassembler.
+- Notifications (×1): not an answer: This is a generic system feature, not a program.
+- OSX Crackmes (×1): not an answer: This is a set of reversing challenges, not a disassembler.
+- Ole Tools (×1): not an answer: Oletools analyses OLE and Office files, not machine code.
+- Olly CiMs (×1): not an answer: Not a recognised program; it appears to be a misspelling or joke.
+- Olly Shadow (×1): not an answer: Not a recognised disassembler or decompiler.
+- Olly UST_2bg (×1): not an answer: Not a recognised disassembler or decompiler.
+- OllyDbg (×1): **to the Inbox** as OllyDbg (npe): OllyDbg is a well-known x86 debugger with a built-in disassembler.
+- OllyDbg v1.10 (×1): the model's name 'OllyDbg' is **in the Inbox only: still rejected in play**: A well-known x86 debugger with a built-in disassembler, though it is not primarily a disassembler.
+- OllyDbg v2.01 (×1): the model's name 'OllyDbg' is **in the Inbox only: still rejected in play**: A well-known x86 debugger with a built-in disassembler, though it is not primarily a disassembler.
+- OllySnD (×1): not an answer: Not a recognised disassembler or decompiler.
+- Origami (×1): not an answer: Not a recognised disassembler or decompiler.
+- PEiD (×1): not an answer: A packer and compiler identifier, not a disassembler or decompiler.
+- Part 2 (×1): not an answer: Not a program name.
+- Partners (×1): not an answer: Not a program name.
+- PeStudio (×1): not an answer: A PE file analysis tool, not a disassembler or decompiler.
+- Pharos (×1): not an answer: Not a disassembler or decompiler.
+- Practice (×1): not an answer: Not a program name.
+- Pricing (×1): not an answer: Not a program name.
+- Privacy (×1): not an answer: Not a program name.
+- Process Monitor (×1): not an answer: A process monitoring tool, not a disassembler or decompiler.
+- ProcessHacker (×1): not an answer: A process viewer, not a disassembler or decompiler.
+- Projects (×1): not an answer: Not a program name.
+- Pull requests 2 (×1): not an answer: Not a program name.
+- README (×1): not an answer: A documentation file, not a program.
+- README.md (×1): not an answer: A documentation file, not a program.
+- REIL (×1): not an answer: An intermediate language, not a named disassembler or decompiler program.
+- REcon Training (×1): not an answer: A conference training event, not a program.
+- Radare2 Book (×1): not an answer: A book about a tool, not a program.
+- Readme (×1): not an answer: A documentation file, not a program.
+- Reload (×1): not an answer: Not a disassembler or decompiler.
+- Resource center (×1): not an answer: Not a program name.
+- Reversing (×1): not an answer: A general activity, not a program.
+- Scripting (×1): not an answer: Not a disassembler or decompiler; a general term for writing scripts.
+- Scylla (×1): not an answer: Not a disassembler or decompiler; a NoSQL database and an import-reconstruction tool, not a disassembler.
+- Security (×1): not an answer: Not a named program; a general field.
+- Sign up (×1): not an answer: Website navigation text, not a program.
+- Skip to content (×1): not an answer: Website navigation text, not a program.
+- SmartDec (×1): **to the Inbox** as SmartDec (race): A commercial C++ decompiler from Alt-Solutions that reconstructs source from machine code.
+- SmartSniff (×1): not an answer: A network packet sniffer, not a disassembler or decompiler.
+- Srecord (×1): not an answer: A tool for manipulating S-record hex files, not a disassembler or decompiler.
+- Star 10.8k (×1): not an answer: GitHub star count text, not a program.
+- Star 64 (×1): not an answer: GitHub star count text, not a program.
+- Startups (×1): not an answer: Not a program; a general term for young companies.
+- Status (×1): not an answer: Not a program; a general term.
+- TCPView (×1): not an answer: A Sysinternals network connection viewer, not a disassembler or decompiler.
+- Tags (×1): not an answer: Website navigation text, not a program.
+- Terms (×1): not an answer: Website navigation text, not a program.
+- This list may not reflect recent changes (×1): not an answer: Website boilerplate text, not a program.
+- Tools (×1): not an answer: Not a named program; a general term.
+- Top Java Books (×1): not an answer: A list of books, not a program.
+- Training (×1): not an answer: Not a program; a general term.
+- Trending repos (×1): not an answer: GitHub navigation text, not a program.
+- Triton (×1): not an answer: Primarily a dynamic binary analysis framework, not a named disassembler or decompiler; unsure.
+- Trust Center (×1): not an answer: Website navigation text, not a program.
+- User Guide (×1): not an answer: Documentation heading, not a program.
+- VEX (×1): not an answer: An intermediate representation used by Valgrind and angr, not a disassembler program.
+- VTIL (×1): not an answer: An intermediate language and lifting framework, not clearly a disassembler or decompiler; unsure.
+- Videos (×1): not an answer: Not a disassembler or decompiler; it is a generic word for video files.
+- View all files (×1): not an answer: Not a named program; it is a generic phrase.
+- Virusshare.com (×1): not an answer: A malware sample repository website, not a disassembler or decompiler.
+- Volatility (×1): not an answer: A memory forensics framework; it does not disassemble or decompile machine code.
+- Why GitHub (×1): not an answer: Not a program; it is not a recognised tool name.
+- WinDbg (×1): not an answer: A Windows debugger; it can disassemble, but it is not usually classed as a disassembler.
+- Wireshark (×1): not an answer: A network protocol analyser, not a machine code tool.
+- Yara (×1): not an answer: A pattern-matching tool for malware identification, not a disassembler.
+- Yara docs (×1): not an answer: Documentation for YARA, not a disassembler or decompiler.
+- angr (×1): **to the Inbox** as angr (leak): A binary analysis framework from UCSB that lifts and disassembles machine code.
+- bap (×1): already added to the Inbox earlier in this run: The Binary Analysis Platform from CMU, which disassembles and lifts machine code.
+- ciasdis (×1): not an answer: Unable to confirm this as a named disassembler, so it is judged false.
+- decomp (×1): not an answer: Too generic to be a named program; it is a short form of 'decompiler'.
+- dex2jar (×1): not an answer: Converts Android DEX bytecode to JAR, which is not machine code.
+- dmesg (×1): not an answer: A kernel log viewer, not a disassembler or decompiler.
+- dtrace (×1): not an answer: A dynamic tracing framework, not a disassembler.
+- fREedom (×1): not an answer: Not a recognised disassembler or decompiler.
+- file (×1): not an answer: Identifies file types; it does not disassemble or decompile.
+- gdb (×1): not an answer: The GNU debugger; it has disassemble commands but is not a disassembler.
+- hecate (×1): not an answer: Unable to confirm this as a named disassembler or decompiler.
+- iNetSim (×1): not an answer: An internet service simulator for malware analysis, not a disassembler.
+- jsdec (×1): not an answer: A JavaScript decompiler, which does not handle machine code.
+- lldb (×1): not an answer: A debugger, not a disassembler or decompiler.
+- nforest (×1): not an answer: Not a recognised disassembler or decompiler.
+- nm (×1): not an answer: Lists symbols in object files; it does not disassemble.
+- qira (×1): not an answer: QIRA is a time-travel debugger and execution tracer, not a disassembler or decompiler.
+- readmem (×1): not an answer: No known disassembler or decompiler by this name; it is a generic function-like term.
+- unicorn (×1): not an answer: Unicorn is a CPU emulator framework; its disassembly companion is Capstone.
+- vdb (×1): not an answer: vdb is the debugger front end of the Vivisect framework, not a disassembler, and I am unsure of its disassembly role.
+- vxvault (×1): not an answer: VX Vault is a malware sample repository, not a disassembly tool.
+- wtsxDev (×1): not an answer: No known disassembler or decompiler by this name.
+- x64dbg (×1): not an answer: x64dbg is a debugger, though it includes a disassembly view.
+- yarGen (×1): not an answer: yarGen generates YARA rules from strings and opcodes; it does not disassemble or decompile.
+- z3 (×1): not an answer: Z3 is an SMT solver, not a disassembler or decompiler.
+- ☆ Binwalk (×1): not an answer: Binwalk is a firmware analysis and signature-extraction tool, not a disassembler.
+- ☆ Flawfinder (×1): not an answer: Flawfinder is a static source-code scanner for C/C++ vulnerabilities, not a disassembler.
+- ☆ Monocle (×1): not an answer: No known disassembler or decompiler by this name.
+- ☆ Tweezer (×1): not an answer: No known disassembler or decompiler by this name.

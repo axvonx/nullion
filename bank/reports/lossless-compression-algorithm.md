@@ -109,3 +109,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): LZH (LZH is the LHA/LZH archive file format/extension, not a distinct algorithm; the algorithm is LZSS plus Huffman coding (LHA's LZSS+Huffman, also called LZHUF). Evidence is only a model-memory suggestion and a disambiguation page. Alias/format name, so not a new entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Lempel-Ziv compression -> LZ77.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 5.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Freeman chain code.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): MPEG-4 SLS, BriefLZ, Crush, CSC, Density, Gipfeli, GLZA, Kanzi, LZAV, LZG, lzmat 1.01 v1.0, LZO1, LZO1A, LZO1B, LZO1C, LZO1F, LZO1X, LZO1Y, LZO1Z, LZO2A, LZRW1, LZSSE, LZVN, NRV2B, NRV2D, NRV2E.
+- Folded into an existing answer as an alias (2): LZH -> LZSS, lzlib -> LZMA.
+- Rejected to design/inbox-rejected/lossless-compression-algorithm.md: 16.
+- Left for you in the Inbox: 33 (33 unsure, 0 titles to name, 0 clash with a tiered name).

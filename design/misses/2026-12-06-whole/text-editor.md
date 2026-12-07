@@ -1,0 +1,346 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## text-editor · Name a text editor
+- 'Re · ×1
+- 1-10 Employees 79 · ×1
+- 10001+ Employees 78 · ×1
+- 1001-5000 Employees 78 · ×1
+- 11-50 Employees 78 · ×1
+- 201-500 Employees 78 · ×1
+- 24/7 Live Support 1 · ×1
+- 5001-10000 Employees 78 · ×1
+- 501-1000 Employees 78 · ×1
+- 51-200 Employees 78 · ×1
+- AC.27 Emulation · ×1
+- ACE · ×1
+- About · ×1
+- Activestate · ×1
+- Add Your Software · ×1
+- Add a Product · ×1
+- Adobe Systems · ×1
+- Advertise · ×1
+- Africa 79 · ×1
+- Android 6 · ×1
+- Apache 2.0 · ×1
+- Apache NetBeans · ×1
+- Apple Inc · ×1
+- Application Development · ×1
+- Arabic · ×1
+- Archived · ×1
+- Articles · ×1
+- Assembly · ×1
+- Australia 79 · ×1
+- Auto-Complete 17 · ×1
+- BBEdit FAQs · ×1
+- BS2000 · ×1
+- BSD · ×1
+- BSD-2-Clause · ×1
+- BeOS text editors · ×1
+- Bill Joy · ×1
+- Blog · ×1
+- Bram Moolenaar · ×1
+- Brazil 79 · ×1
+- Buffers · ×1
+- Business Software · ×1
+- C# · ×1
+- C++ · ×1
+- CANDE · ×1
+- CKEditor · ×1
+- CP/M 's line editor · ×1
+- CPT Corporation · ×1
+- CSV Editors · ×1
+- Canada 79 · ×1
+- Case Studies · ×1
+- Category:Word processors · ×1
+- China 79 · ×1
+- Chromebook 5 · ×1
+- Classic Mac OS text editors · ×1
+- Clear All Filters · ×1
+- Clear Filters · ×1
+- ClojureScript · ×1
+- Cloud 17 · ×1
+- Coda · ×1
+- Code Collaboration 3 · ×1
+- Code Coverage 1 · ×1
+- Code Editors · ×1
+- Code Editors 58 · ×1
+- Code Folding 19 · ×1
+- Code Snippet Managers · ×1
+- Code::Blocks · ×1
+- CodeLobster IDE · ×1
+- Collaboration 1 · ×1
+- Collaborative real-time editors · ×1
+- Colossal Typewriter · ×1
+- Column Editing 19 · ×1
+- Commercial · ×1
+- Communications 1 · ×1
+- Community : · ×1
+- Content Management 28 · ×1
+- Create · ×1
+- CryptPad · ×1
+- Customizable Themes 18 · ×1
+- DOS text editors · ×1
+- Debugging 16 · ×1
+- Delphi · ×1
+- Deprecated link · ×1
+- Dev-C++ · ×1
+- Document Management 3 · ×1
+- Documentation 71 · ×1
+- Doom Emacs · ×1
+- E · ×1
+- EBCDIC · ×1
+- Edit large mbox files · ×1
+- Editor war · ×1
+- Encoding · ×1
+- Engineering 1 · ×1
+- Enterprise 79 · ×1
+- Europe 79 · ×1
+- FTP · ×1
+- FocusWriter · ×1
+- For Vendors · ×1
+- Free HTML editors · ×1
+- Free Trial 22 · ×1
+- Free Version 41 · ×1
+- Free and open-source software portal · ×1
+- Free text editors · ×1
+- Freelance 78 · ×1
+- Froala · ×1
+- Fujitsu · ×1
+- Full-screen writing program · ×1
+- GNU · ×1
+- GNU Emacs [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] / XEmacs [ 6 ] [ 7 ] · ×1
+- GNU Emacs manual · ×1
+- GNU emacs manual · ×1
+- GPL-3.0 · ×1
+- GTK+ · ×1
+- Germany 79 · ×1
+- Git GUI Clients 1 · ×1
+- GitHub · ×1
+- Government 79 · ×1
+- Gram · ×1
+- Guide · ×1
+- HTML Editors · ×1
+- HTML Editors 46 · ×1
+- HTML editors · ×1
+- HTTP · ×1
+- Has API 17 · ×1
+- Hebrew · ×1
+- Highest Rated · ×1
+- Home · ×1
+- IBM mainframes · ×1
+- IDM Computer Solutions · ×1
+- ISPF · ×1
+- IT Management 1 · ×1
+- In Person 9 · ×1
+- India 79 · ×1
+- Individual 78 · ×1
+- Inferno · ×1
+- IntelliJ IDEA · ×1
+- JSON Editors · ×1
+- JSON Editors 17 · ×1
+- Japan 79 · ×1
+- Join · ×1
+- Join/Login · ×1
+- JotterPad · ×1
+- KDE Localization · ×1
+- KatePart documentation · ×1
+- Keith Bostic · ×1
+- Ken Thompson · ×1
+- Keyboard Shortcuts 20 · ×1
+- Komodo IDE · ×1
+- Kupu · ×1
+- LICENSE.txt · ×1
+- LPL · ×1
+- Line editor · ×1
+- Linux 39 · ×1
+- List of text editors · ×1
+- List of wiki software · ×1
+- Live Online 5 · ×1
+- Live Share · ×1
+- Loading Large Files · ×1
+- Localised SciTE · ×1
+- Login · ×1
+- Lucid Inc · ×1
+- MASM · ×1
+- MPL · ×1
+- MacOS text editors · ×1
+- Macros · ×1
+- Manufacturing 1 · ×1
+- Markdown Editors · ×1
+- Marketing 1 · ×1
+- Mexico 79 · ×1
+- Microsoft · ×1
+- Microsoft Script Editor · ×1
+- Mid Size Business 79 · ×1
+- Middle East 79 · ×1
+- Miguel de Icaza · ×1
+- More... Regions filters · ×1
+- Most Reviews · ×1
+- New Zealand 79 · ×1
+- Newline · ×1
+- Next · ×1
+- No cost · ×1
+- Nonprofit 79 · ×1
+- Not Offered 1 · ×1
+- Note-Taking · ×1
+- Notepad++ 6.3.3 · ×1
+- ORVYL and WYLBUR · ×1
+- OS/2 text editors · ×1
+- OSI · ×1
+- Object Pascal · ×1
+- Objective-C · ×1
+- Objective-C++ · ×1
+- Obsidian · ×1
+- Office Suites · ×1
+- On-Premises 2 · ×1
+- Online 64 · ×1
+- Online rich-text editor · ×1
+- Open Source · ×1
+- Open Source Software · ×1
+- OpenVMS text editors · ×1
+- Overleaf · ×1
+- PDP-1 · ×1
+- PHP · ×1
+- PL/SQL editors · ×1
+- Perfect Writer · ×1
+- Perl · ×1
+- Persian · ×1
+- Phone Support 20 · ×1
+- PimNote · ×1
+- Pinegrow · ×1
+- Plan 9 · ×1
+- Previous · ×1
+- Privacy · ×1
+- Productivity · ×1
+- Productivity 6 · ×1
+- Project Management 1 · ×1
+- Quiver · ×1
+- REVTeX · ×1
+- RPED · ×1
+- Regex · ×1
+- Remote Workspace · ×1
+- Rich Text Editors · ×1
+- Richard Stallman · ×1
+- Roscoe · ×1
+- Ruby · ×1
+- SED · ×1
+- SFTP · ×1
+- SSH · ×1
+- Scientific WorkPlace · ×1
+- SeaMonkey · ×1
+- Selecting Text · ×1
+- Shareware · ×1
+- Site Status · ×1
+- Slava Pestov · ×1
+- Small Business 79 · ×1
+- Soft-wrapping · ×1
+- Source-code editor · ×1
+- SourceForge Podcast · ×1
+- SourceForge Reviews · ×1
+- South America 79 · ×1
+- Spacemacs · ×1
+- Spell checking · ×1
+- Sponsored · ×1
+- Sponsored Sponsored · ×1
+- Stack Exchange · ×1
+- Startup 79 · ×1
+- StoryMill · ×1
+- Support / Documentation · ×1
+- Support Request · ×1
+- Syntax Highlighting 19 · ×1
+- System Utilities 2 · ×1
+- TJ-2 · ×1
+- TOPS-10 · ×1
+- TOPS-20 · ×1
+- TSE-Pro Files · ×1
+- TagList · ×1
+- Tcl · ×1
+- Team · ×1
+- Terms · ×1
+- Text Editor Features · ×1
+- Text Editors · ×1
+- Text Editors Guide · ×1
+- Text Expanders · ×1
+- Text editor · ×1
+- Text editor comparisons · ×1
+- Text editor features · ×1
+- Text editor software · ×1
+- Text editor stubs · ×1
+- Text editors that use GTK · ×1
+- Text limit · ×1
+- TextWrangler FAQs · ×1
+- The JED Editor · ×1
+- The Kate Handbook · ×1
+- The Most Dangerous Writing App · ×1
+- This list may not reflect recent changes · ×1
+- TinyMCE · ×1
+- TypeScript · ×1
+- US$ · ×1
+- UTF-16 · ×1
+- UTF-8 · ×1
+- Unisys · ×1
+- Unix text editors · ×1
+- Usenet · ×1
+- VI Input Mode · ×1
+- VS/9 · ×1
+- VSCodium · ×1
+- Version · ×1
+- Vertical Market 1 · ×1
+- Videos 12 · ×1
+- View Software for Atom · ×1
+- View Software for Geany · ×1
+- View Software for Kate · ×1
+- View Software for Vim · ×1
+- View Software for nano · ×1
+- Vim script · ×1
+- Virtual space · ×1
+- Visual Studio Code [ 27 ] · ×1
+- WYMeditor · ×1
+- WYSIWYG Editors · ×1
+- Wayback Machine · ×1
+- Web Design 4 · ×1
+- WebDAV · ×1
+- Webinars 6 · ×1
+- Windows · ×1
+- Windows 53 · ×1
+- Windows text editors · ×1
+- Word · ×1
+- Word Processors · ×1
+- WordPerfect · ×1
+- Write! · ×1
+- Writing · ×1
+- XML Editors · ×1
+- XML Editors 5 · ×1
+- XML editors · ×1
+- YUI Rich Text Editor · ×1
+- Yiddish · ×1
+- You're on page 1 · ×1
+- ZeroBrane Studio · ×1
+- about · ×1
+- ad · ×1
+- compare · ×1
+- contact · ×1
+- croft · ×1
+- dawn · ×1
+- discuss · ×1
+- dubious · ×1
+- edamame · ×1
+- euporie · ×1
+- feeds · ×1
+- here · ×1
+- iPhone 7 · ×1
+- jotter · ×1
+- mitos · ×1
+- mkfifo · ×1
+- netrw · ×1
+- newline · ×1
+- privacy · ×1
+- sed · ×1
+- terms · ×1
+- texo · ×1
+- toast · ×1
+- wxWindows license · ×1
+- ↑ "GNU emacs manual · ×1
+- ↑ "Selecting Text · ×1
+- ↑ "The Kate Handbook · ×1
+- ↑ metapad FAQ · ×1

@@ -1,0 +1,168 @@
+# Head-recall probe: arm-instruction (Name an ARM instruction)
+
+Head (6 probe answers with >= 1000 monthly Wikipedia views, topped up to 8 with the next most-viewed (a low-traffic category); probe written by claude-sonnet-5-5): 88% playable, bar 80%. All depths: 136 of 151 real probe answers are playable (90%); 0 only in the Inbox; 15 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- SIMD and floating point: VADD, VMUL, VLD1
+- branch and control flow: BTI, BRAA, RETAA
+- conditional select and compare: IT
+- load and store: LDADD, CAS
+- stack and architectural aliases: VPUSH, VPOP
+- system, barrier and hint: CPSID, CPSIE, UDF, SB
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- LDADD (×1): **to the Inbox** as LDADD (heisenbug): AArch64 LSE atomic add instruction, listed as an example in the scope.
+- CAS (×1): **to the Inbox** as CAS (heisenbug): AArch64 LSE compare-and-swap instruction.
+- BTI (×1): **to the Inbox** as BTI (heisenbug): AArch64 Branch Target Identification hint instruction.
+- BRAA (×1): **to the Inbox** as BRAA (heisenbug): AArch64 pointer-authenticated register branch instruction (BRAA/BRAAZ/BRAB).
+- RETAA (×1): **to the Inbox** as RETAA (heisenbug): AArch64 pointer-authenticated return instruction (RETAA/RETAB).
+- IT (×1): **to the Inbox** as IT (race): Thumb-2 If-Then instruction in the T32 set.
+- CPSID (×1): **to the Inbox** as CPSID (heisenbug): A32/T32 alias of CPS that disables interrupts; documented in the reference.
+- CPSIE (×1): **to the Inbox** as CPSIE (heisenbug): A32/T32 alias of CPS that enables interrupts; documented in the reference.
+- UDF (×1): **to the Inbox** as UDF (heisenbug): Permanently undefined instruction in A64 and A32/T32.
+- SB (×1): **to the Inbox** as SB (heisenbug): Speculation Barrier instruction in A64 and A32/T32.
+- VADD (×1): **to the Inbox** as VADD (race): AArch32 Advanced SIMD/VFP add instruction.
+- VMUL (×1): **to the Inbox** as VMUL (race): AArch32 Advanced SIMD/VFP multiply instruction.
+- VLD1 (×1): **to the Inbox** as VLD1 (heisenbug): AArch32 Advanced SIMD load of single elements.
+- VPUSH (×1): **to the Inbox** as VPUSH (heisenbug): AArch32 VFP/SIMD register push, an alias with its own reference page.
+- VPOP (×1): **to the Inbox** as VPOP (heisenbug): AArch32 VFP/SIMD register pop, an alias with its own reference page.
+
+## Covered
+- MOV
+- ADD
+- SUB
+- CMP
+- AND
+- ORR
+- EOR
+- MVN
+- LSL
+- LSR
+- BIC
+- ASR
+- ROR
+- ADC
+- SBC
+- RSB
+- TST
+- CLZ
+- REV
+- TEQ
+- CMN
+- ORN
+- RBIT
+- RRX
+- SXTB
+- UXTB
+- LDR
+- STR
+- LDP
+- STP
+- LDRB
+- STRB
+- LDRH
+- LDM
+- STM
+- LDREX
+- STREX
+- LDXR
+- STXR
+- LDUR
+- LDAR
+- STLR
+- SWP
+- PRFM
+- LDTR
+- LDAXR
+- B
+- BL
+- BX
+- RET
+- CBZ
+- CBNZ
+- BLX
+- BLR
+- BR
+- TBZ
+- TBNZ
+- BXJ
+- MUL
+- MLA
+- SDIV
+- UDIV
+- UMULL
+- SMULL
+- MADD
+- MSUB
+- UMLAL
+- SMLAL
+- MLS
+- SMULH
+- UMULH
+- MNEG
+- SMMUL
+- CSEL
+- CSET
+- CSINC
+- CSINV
+- CSNEG
+- CCMP
+- CCMN
+- CINC
+- CNEG
+- CSETM
+- ADR
+- ADRP
+- UBFX
+- SBFX
+- BFI
+- BFC
+- UBFM
+- SBFM
+- BFM
+- BFXIL
+- UBFIZ
+- SBFIZ
+- EXTR
+- NOP
+- SVC
+- WFI
+- WFE
+- DMB
+- DSB
+- ISB
+- MRS
+- MSR
+- BRK
+- BKPT
+- YIELD
+- SEV
+- HVC
+- SMC
+- ERET
+- TLBI
+- FADD
+- FMUL
+- FSUB
+- FDIV
+- FMOV
+- FCVT
+- FCMP
+- LD1
+- VLDR
+- VMOV
+- ST1
+- FSQRT
+- FMADD
+- FABS
+- FMLA
+- SCVTF
+- DUP
+- TBL
+- PUSH
+- POP
+- STMDB
+- NEG
+- NGC

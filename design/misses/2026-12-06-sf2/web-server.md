@@ -1,0 +1,167 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## web-server · Name a web server
+- Acme-client · ×1
+- Adobe Atmosphere · ×1
+- Alibaba · ×1
+- Alibaba Group · ×1
+- Apache OJB · ×1
+- Apache Software Foundation · ×1
+- Apache Traffic Server · ×1
+- Application Request Routing · ×1
+- Archived · ×1
+- Ari Luotonen · ×1
+- BEA Systems · ×1
+- BSD · ×1
+- BSD 3 clause · ×1
+- Basic access authenti- cation · ×1
+- BusyBox httpd · ×1
+- C10k problem · ×1
+- CERN · ×1
+- CGI · ×1
+- Caucho Resin Server · ×1
+- Caucho Technology · ×1
+- Caudium · ×1
+- Caudium [ 48 ] · ×1
+- Certificate server · ×1
+- Cherokee HTTP Server · ×1
+- Comparison of application servers · ×1
+- Comparison of web server software · ×1
+- Comparisons · ×1
+- Cygwin · ×1
+- DAMP · ×1
+- Digest access authenti- cation · ×1
+- Discontinued · ×1
+- Eagle · ×1
+- Eclipse Foundation · ×1
+- Eclipse Public License · ×1
+- Embedded HTTP server · ×1
+- FCGI · ×1
+- FlyEnv · ×1
+- Free web server software · ×1
+- GNU GPLv2 · ×1
+- GNU GPLv3 · ×1
+- GNU General Public License · ×1
+- GlassFish · ×1
+- GoServe · ×1
+- Granian · ×1
+- HAProxy · ×1
+- HFS · ×1
+- HTML · ×1
+- HTTP · ×1
+- HTTP/2 · ×1
+- HTTP/3 · ×1
+- Helicon Ape · ×1
+- Henrik Frystyk Nielsen · ×1
+- Hiawatha HTTP Server · ×1
+- IBM · ×1
+- IBM Lotus Foundations · ×1
+- IBM WebSphere Application Server · ×1
+- IBM WebSphere Application Server Community Edition · ×1
+- IIS Express · ×1
+- IIS IIS Express · ×1
+- ISAPI · ×1
+- ISC · ×1
+- In-kernel web server · ×1
+- Ingo Molnár · ×1
+- JEUS · ×1
+- JOnAS · ×1
+- Java Servlets · ×1
+- Jef Poskanzer · ×1
+- Jexus · ×1
+- Jungle · ×1
+- Kiwix · ×1
+- LAMP · ×1
+- Learn how and when to remove this message · ×1
+- MAMP · ×1
+- Microsoft · ×1
+- Mobile Web Server · ×1
+- Mod deflate · ×1
+- Mod gzip · ×1
+- Mod proxy · ×1
+- Mod wsgi · ×1
+- ModSecurity · ×1
+- Most popular · ×1
+- Mozilla · ×1
+- NaviSoft · ×1
+- NetDynamics Application Server · ×1
+- NetWeaver · ×1
+- Netcraft Web Server Survey · ×1
+- Netscape Application Server · ×1
+- OpenBSD · ×1
+- OpenBSD httpd · ×1
+- OpenLink Virtuoso · ×1
+- Oracle Corporation · ×1
+- Oracle HTTP Server [ 46 ] · ×1
+- Oracle WebLogic Server · ×1
+- Orion Application Server · ×1
+- Other · ×1
+- PHP · ×1
+- POCO · ×1
+- POCO C++ Libraries · ×1
+- Perlbal · ×1
+- Plack · ×1
+- Plexus · ×1
+- ProBiS · ×1
+- Protein Structure Evaluation Suite & Server · ×1
+- QUIC · ×1
+- Resin Open Source · ×1
+- Resin Professional · ×1
+- Robert McCool · ×1
+- SAP NetWeaver Application Server · ×1
+- SCGI · ×1
+- SSI · ×1
+- SSJS · ×1
+- SSL/TLS · ×1
+- SerWeb · ×1
+- Server · ×1
+- Software license · ×1
+- Sphinx · ×1
+- Spinner · ×1
+- Sun Microsystems · ×1
+- Taobao · ×1
+- Tengine · ×1
+- This list may not reflect recent changes · ×1
+- Tim Berners-Lee · ×1
+- Traffic Server · ×1
+- Twisted · ×1
+- Vinyl Cache · ×1
+- Virtual hosting · ×1
+- W3C · ×1
+- WSGI · ×1
+- WSGI.org · ×1
+- WampServer · ×1
+- Wayback Machine · ×1
+- Web server · ×1
+- Web server management software · ×1
+- Web server software · ×1
+- Web server software for Linux · ×1
+- WebLogic · ×1
+- WebSphere · ×1
+- WildFly · ×1
+- Wt · ×1
+- XAMPP · ×1
+- Zeus Technology · ×1
+- Zope · ×1
+- adsf · ×1
+- featuritis · ×1
+- gatling · ×1
+- gentoo.org · ×1
+- https · ×1
+- iMatix Corporation · ×1
+- iPlanet · ×1
+- kore · ×1
+- moonbridge · ×1
+- pound · ×1
+- proprietary · ×1
+- pshs · ×1
+- relate · ×1
+- servefile · ×1
+- sniproxy · ×1
+- spawn-fcgi · ×1
+- stunnel · ×1
+- synthesis · ×1
+- the Django framework · ×1
+- user · ×1
+- verifying · ×1
+- vinyl-cache · ×1

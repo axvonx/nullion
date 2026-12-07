@@ -1,0 +1,655 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## chatbot · Name a chatbot or AI assistant
+- A. Casilli · ×1
+- AI Companies · ×1
+- AI agent · ×1
+- AI agent benchmark · ×1
+- AI alignment · ×1
+- AI anthropomorphism · ×1
+- AI arms race · ×1
+- AI boom · ×1
+- AI bubble · ×1
+- AI data center · ×1
+- AI safety · ×1
+- AI slop · ×1
+- AI therapist · ×1
+- AI-complete · ×1
+- AI-induced psychosis · ×1
+- AI21 Labs · ×1
+- AIM · ×1
+- AIML · ×1
+- AIs · ×1
+- API · ×1
+- Acceptable Use Policy · ×1
+- Actions on Google · ×1
+- Active · ×1
+- ActiveBuddy · ×1
+- Adversarial machine learning · ×1
+- Aeromexico · ×1
+- Agent Ruby · ×1
+- Agent2Agent · ×1
+- Agentaus · ×1
+- Agentic AI · ×1
+- Agents · ×1
+- Ai Pin · ×1
+- Aidan Gomez · ×1
+- Alaska Airlines · ×1
+- Albert One · ×1
+- Alec Radford · ×1
+- Aleph Alpha · ×1
+- AliGenie · ×1
+- Alibaba · ×1
+- Alibaba Cloud · ×1
+- Alibaba Group · ×1
+- Alice AI · ×1
+- Amazon · ×1
+- Amazon Bedrock · ×1
+- Amazon Echo · ×1
+- Amazon Echo Dot · ×1
+- Amazon Lex · ×1
+- Amazon.com · ×1
+- American Airlines · ×1
+- Amiga · ×1
+- Andrej Karpathy · ×1
+- Andrew Ng · ×1
+- Android · ×1
+- Android Auto · ×1
+- Android TV · ×1
+- Anthropic · ×1
+- Antonio A. Casilli · ×1
+- Apache License · ×1
+- Apertus · ×1
+- Apple HomePod · ×1
+- Apple II · ×1
+- Apple Inc · ×1
+- Apple TV · ×1
+- Aravind Srinivas · ×1
+- Arena · ×1
+- Arena.ai · ×1
+- Argument mining · ×1
+- Arthur Mensch · ×1
+- Artificial intelligence content detection · ×1
+- Artistic License · ×1
+- Ashish Vaswani · ×1
+- Asia-Pacific · ×1
+- Assistant · ×1
+- Attention · ×1
+- AutoGPT · ×1
+- Automated essay scoring · ×1
+- Automatic summarization · ×1
+- Autonomous agent · ×1
+- Autoregression · ×1
+- Avaya · ×1
+- BERT · ×1
+- BLOOM · ×1
+- BabelNet · ×1
+- Bag-of-words · ×1
+- Baidu · ×1
+- Bank of English · ×1
+- Bearbeiten · ×1
+- Bell Labs · ×1
+- Benchmarks · ×1
+- Bewerten · ×1
+- Bigram · ×1
+- Bing · ×1
+- Bixby Viv · ×1
+- BlackBerry 10 · ×1
+- BlackBerry Assistant · ×1
+- BlackBerry Limited · ×1
+- BnF data · ×1
+- Boyfriend Maker · ×1
+- Braina · ×1
+- Brave Software · ×1
+- Bring Your Own Device · ×1
+- BuddhaBot · ×1
+- Butler in a Box · ×1
+- ByteDance · ×1
+- CAGR · ×1
+- CLIP · ×1
+- CUDA · ×1
+- Capitol Records · ×1
+- CarPlay · ×1
+- CarynAI · ×1
+- Category · ×1
+- Category:Large language models · ×1
+- Celia · ×1
+- Chai · ×1
+- Chain-of-thought prompting · ×1
+- Character Technologies · ×1
+- Charlix · ×1
+- ChatBot · ×1
+- ChatGLM · ×1
+- Chatbot · ×1
+- Chatbots · ×1
+- Chatbots and assistants · ×1
+- Chatterbox Challenge · ×1
+- Chinchilla · ×1
+- Christopher D. Manning · ×1
+- ChromaDB · ×1
+- ChromeOS · ×1
+- Chromecast · ×1
+- Classic Mac OS · ×1
+- Claude 2.1 · ×1
+- Claude Claude Code · ×1
+- Claude Code · ×1
+- Claude Fable · ×1
+- Claude Mythos · ×1
+- Claude Opus · ×1
+- Code generation · ×1
+- Cohere · ×1
+- Collocation extraction · ×1
+- Colloquis · ×1
+- Common Crawl · ×1
+- Competition · ×1
+- Computational linguistics · ×1
+- Concept mining · ×1
+- Concepts · ×1
+- Concordancer · ×1
+- Connected toys · ×1
+- Constitutional AI · ×1
+- Context window · ×1
+- Conversational commerce · ×1
+- Conversica · ×1
+- Copyright · ×1
+- Coreference resolution · ×1
+- Corpus linguistics · ×1
+- Creative Labs · ×1
+- Cursor · ×1
+- Customer support · ×1
+- DARPA · ×1
+- DBRX · ×1
+- DBpedia · ×1
+- Dario Amodei · ×1
+- Data · ×1
+- Data set · ×1
+- Datasets and data · ×1
+- Deaths linked to chatbots · ×1
+- Deep learning software · ×1
+- DeepSeek-LLM · ×1
+- DeepSeek-V3/R1 · ×1
+- Demis Hassabis · ×1
+- Dependency · ×1
+- Devin · ×1
+- Dialogflow · ×1
+- Discontinued · ×1
+- Distant reading · ×1
+- Document classification · ×1
+- Document-term matrix · ×1
+- Domino's Pizza · ×1
+- Duer · ×1
+- Dynamic topic model · ×1
+- ELIZA effect · ×1
+- EMUI · ×1
+- EPFL · ×1
+- ETH Zürich · ×1
+- Echo · ×1
+- Echoborg · ×1
+- Ed · ×1
+- EleutherAI · ×1
+- Elsevier · ×1
+- Embodied agent · ×1
+- Environmental impact · ×1
+- Ernie · ×1
+- Ethics · ×1
+- Evi · ×1
+- Example-based · ×1
+- Existential risk · ×1
+- Expert system · ×1
+- FAQs · ×1
+- Facebook · ×1
+- Facebook Messenger · ×1
+- Fine-tuning · ×1
+- Fine-tuning Instruction tuning · ×1
+- Fire OS · ×1
+- Flok · ×1
+- Fork · ×1
+- Formal semantics · ×1
+- Foundation model · ×1
+- Fountain of Wisdom · ×1
+- FrameNet · ×1
+- France · ×1
+- Fred · ×1
+- Fred the Webmate · ×1
+- Free software · ×1
+- FreeHAL · ×1
+- Friend · ×1
+- Functional presence engine · ×1
+- GDPR · ×1
+- GLM · ×1
+- GND · ×1
+- GPLv3 · ×1
+- GPT · ×1
+- GPT-3 · ×1
+- GPT-5.6 · ×1
+- GPT-6 · ×1
+- GPT-6.1 · ×1
+- GPT-J · ×1
+- GPTZero · ×1
+- GPU · ×1
+- Gemini Gemma · ×1
+- Gemma · ×1
+- General terms · ×1
+- Generative AI · ×1
+- Generative AI chatbots Arena · ×1
+- Generative engine optimization · ×1
+- Generative pre-trained transformer · ×1
+- Gensim · ×1
+- Genspark · ×1
+- Geoffrey Hinton · ×1
+- Gibberlink · ×1
+- Glitch token · ×1
+- GloVe · ×1
+- Google · ×1
+- Google DeepMind · ×1
+- Google Lens · ×1
+- Google Ngram Viewer · ×1
+- Google Now · ×1
+- Google Services · ×1
+- GooglyMinotaur · ×1
+- Grammar checker · ×1
+- Granite · ×1
+- GroupMe · ×1
+- HDMI · ×1
+- HKChat · ×1
+- Hallucination · ×1
+- Haptik · ×1
+- Hardware and infrastructure · ×1
+- HarmonyOS · ×1
+- Harvey · ×1
+- High Bandwidth Memory · ×1
+- Home network · ×1
+- Huawei · ×1
+- Huawei HiCar · ×1
+- Huawei PanGu · ×1
+- Hugging Face · ×1
+- Humanity's Last Exam · ×1
+- Hunyuan · ×1
+- Hyperparameter · ×1
+- IBM · ×1
+- IBM PC compatibles · ×1
+- IBM Personal Computer · ×1
+- IBM Shoebox · ×1
+- IBM Simon · ×1
+- IBM Watson · ×1
+- IMDb · ×1
+- IOT · ×1
+- IRC · ×1
+- IRC bot · ×1
+- ISSN · ×1
+- Ilya Sutskever · ×1
+- In education · ×1
+- In healthcare · ×1
+- In-context learning · ×1
+- Inference · ×1
+- Inflection AI · ×1
+- Infobot · ×1
+- Information extraction · ×1
+- Inkling · ×1
+- Instruction tuning · ×1
+- Intelligent agent · ×1
+- Interactive fiction · ×1
+- International · ×1
+- Internet · ×1
+- Internet of things · ×1
+- Internxt AI · ×1
+- Iron Man · ×1
+- Israel · ×1
+- Jais · ×1
+- Jasper Chat · ×1
+- Jeeney AI · ×1
+- Joseph Weizenbaum · ×1
+- KI-Browser · ×1
+- KV cache · ×1
+- Kagi Assistant · ×1
+- KaiOS · ×1
+- Kenneth Colby · ×1
+- Kevin Lenzo · ×1
+- Kik · ×1
+- Kimi Code · ×1
+- Kimi Kimi Code · ×1
+- Kimi-K3 · ×1
+- Knowledge Navigator · ×1
+- Knowledge distillation · ×1
+- Knowledge extraction · ×1
+- Kolibri · ×1
+- Kommandozeile · ×1
+- Kruti · ×1
+- Kuki · ×1
+- LLM-as-a-Judge · ×1
+- LLaMA · ×1
+- LM Studio · ×1
+- LMArena · ×1
+- LaMDA · ×1
+- Laguna S · ×1
+- LangChain · ×1
+- Language · ×1
+- Language model · ×1
+- Language model benchmark · ×1
+- Language model large · ×1
+- Language resources · ×1
+- Large language models · ×1
+- Latvia · ×1
+- Lemmatization · ×1
+- Lenny · ×1
+- Leo · ×1
+- Lernout & Hauspie · ×1
+- Lexical analysis · ×1
+- Lexical resource · ×1
+- Liang Wenfeng · ×1
+- Linux · ×1
+- List of AI-assisted software development tools · ×1
+- List of LLMs · ×1
+- List of artificial intelligence companies · ×1
+- List of chatbots · ×1
+- List of large language models · ×1
+- Llama · ×1
+- Loebner Prize · ×1
+- Logic translation · ×1
+- Long short-term memory · ×1
+- Luminous · ×1
+- Lumo · ×1
+- Lumo [ 10 ] · ×1
+- Lyra · ×1
+- M · ×1
+- MIT · ×1
+- MMLU · ×1
+- MS-DOS · ×1
+- MSN Messenger · ×1
+- Mac · ×1
+- Machine translation · ×1
+- Maluuba · ×1
+- Manus · ×1
+- Mark V Shaney · ×1
+- Mark V. Shaney · ×1
+- Markov chain · ×1
+- Mechanistic interpretability · ×1
+- Meta Platforms · ×1
+- MiMo · ×1
+- Microsoft · ×1
+- Microsoft AI · ×1
+- Microsoft Agent · ×1
+- Microsoft Bob · ×1
+- Microsoft Voice Command · ×1
+- Microsoft Windows · ×1
+- Mindscape · ×1
+- Minerva · ×1
+- MiniMax · ×1
+- Mira Murati · ×1
+- Mistral · ×1
+- Mistral AI · ×1
+- Mistral Vibe · ×1
+- Mistral and Mixtral · ×1
+- Mixtral 8x7B · ×1
+- Mixture of experts · ×1
+- Model Context Protocol · ×1
+- Model compression · ×1
+- Model compression Knowledge distillation · ×1
+- Models · ×1
+- Moonshot AI · ×1
+- Ms. Dewey · ×1
+- Multi-agent system · ×1
+- Multimodality · ×1
+- Muse · ×1
+- Muse Glimmer · ×1
+- Muse Spark · ×1
+- Muse Spark Muse Glimmer · ×1
+- My Friend Cayla · ×1
+- Mya · ×1
+- Mycroft [ 85 ] · ×1
+- NLG · ×1
+- NLP · ×1
+- Nanosemantics · ×1
+- National · ×1
+- Naver Corporation · ×1
+- Negobot · ×1
+- Nemotron · ×1
+- Netflix · ×1
+- Neural · ×1
+- Neural processing unit · ×1
+- Neural processing unit TPU · ×1
+- Neural scaling law · ×1
+- Neuroflash · ×1
+- Noam Shazeer · ×1
+- Note 8 · ×1
+- Nuance · ×1
+- Nuance Communications · ×1
+- Nvidia · ×1
+- ONNX · ×1
+- Office Assistant · ×1
+- Ollama · ×1
+- Ontology learning · ×1
+- Open Assistant · ×1
+- Open weights · ×1
+- Open-source AI software · ×1
+- Open-source software · ×1
+- OpenAI · ×1
+- OpenAI Codex · ×1
+- OpenClaw · ×1
+- OpenRouter · ×1
+- OpenVINO · ×1
+- Organizations · ×1
+- Other · ×1
+- Ovum · ×1
+- PaLM · ×1
+- Pachinko allocation · ×1
+- PagedAttention · ×1
+- PanGu · ×1
+- Pandora · ×1
+- Pandorabots · ×1
+- Parallel text · ×1
+- Parameter · ×1
+- Parsing · ×1
+- Parsing semantic · ×1
+- Part-of-speech tagging · ×1
+- Pattern matching · ×1
+- People · ×1
+- Percy Liang · ×1
+- Perl · ×1
+- Perplexity · ×1
+- Perplexity metric · ×1
+- Phi · ×1
+- Philips · ×1
+- Pittsburgh · ×1
+- Pixel XL · ×1
+- Poe * Qwen · ×1
+- Portal · ×1
+- Positional encoding · ×1
+- Predictive text · ×1
+- Prompt engineering · ×1
+- Prompt engineering In-context learning · ×1
+- Prompt injection · ×1
+- PropBank · ×1
+- Proprietary · ×1
+- Proton AG · ×1
+- PyTorch · ×1
+- Quantexa · ×1
+- Question answering · ×1
+- Qwen · ×1
+- RAG · ×1
+- RLHF · ×1
+- Radiohead · ×1
+- Rangliste · ×1
+- Reasoning model · ×1
+- Regulation · ×1
+- Related · ×1
+- Richard Wallace · ×1
+- Rob Pike · ×1
+- Robby Garner · ×1
+- Rollo Carpenter · ×1
+- Royal Society · ×1
+- Rule-based · ×1
+- SILVIA · ×1
+- SMS text · ×1
+- SRI International · ×1
+- Salesforce · ×1
+- Sam Altman · ×1
+- Samsung Electronics · ×1
+- Samsung Galaxy · ×1
+- Samsung Galaxy S8 · ×1
+- Sarvam AI · ×1
+- Sberbank · ×1
+- Seed · ×1
+- Self-supervised learning · ×1
+- Semantic analysis · ×1
+- Semantic decomposition · ×1
+- Semantic network · ×1
+- Semantic role labeling · ×1
+- Semantic similarity · ×1
+- Sentence extraction · ×1
+- Sentence segmentation · ×1
+- Sentiment analysis · ×1
+- Seq2seq · ×1
+- Sherpa.ai · ×1
+- Simulation hypothesis · ×1
+- Singapore · ×1
+- Siri AI · ×1
+- Siri Inc · ×1
+- Small language model · ×1
+- Social · ×1
+- Social bot · ×1
+- Social data revolution · ×1
+- Software · ×1
+- Software bot · ×1
+- SoundHound AI · ×1
+- Speaktoit · ×1
+- Speaktoit Assistant · ×1
+- Speculative decoding · ×1
+- Speech corpus · ×1
+- Speech recognition · ×1
+- Speech segmentation · ×1
+- Speech synthesis · ×1
+- Spell checker · ×1
+- Spleak · ×1
+- SpookiTalk · ×1
+- Spotify · ×1
+- Stance detection · ×1
+- StatMuse · ×1
+- Statistical · ×1
+- Stemming · ×1
+- StepFun · ×1
+- Stochastic parrot · ×1
+- Stop words · ×1
+- Stylometry · ×1
+- Stylometry adversarial · ×1
+- Supervised learning · ×1
+- Synthesia · ×1
+- Synthetic data · ×1
+- T5 · ×1
+- TPU · ×1
+- Tafiti · ×1
+- Talking Angela · ×1
+- Technology Innovation Institute · ×1
+- Tencent · ×1
+- Tencent Yuanbao · ×1
+- TensorFlow · ×1
+- Terminology extraction · ×1
+- Text · ×1
+- Text analysis · ×1
+- Text chunking · ×1
+- Text corpus · ×1
+- Text mining · ×1
+- Text processing · ×1
+- Text segmentation · ×1
+- Text simplification · ×1
+- Text summarization · ×1
+- Textual entailment · ×1
+- The Pile · ×1
+- Thesaurus · ×1
+- Thinking Machines Lab · ×1
+- This list may not reflect recent changes · ×1
+- Tizen · ×1
+- Tokenization · ×1
+- Topic model · ×1
+- Training · ×1
+- Transfer-based · ×1
+- Transformer · ×1
+- Transformer Attention · ×1
+- Treebank · ×1
+- Trellis Data · ×1
+- Trigram · ×1
+- True Knowledge · ×1
+- Truecasing · ×1
+- Try Apertus · ×1
+- Turing test · ×1
+- Twitter · ×1
+- Types and standards · ×1
+- UBY · ×1
+- Undetectable.ai · ×1
+- United States · ×1
+- Universal Dependencies · ×1
+- Unlicense · ×1
+- Use AI · ×1
+- Usenet · ×1
+- VS Code · ×1
+- Vector database · ×1
+- Verbot · ×1
+- Vibe · ×1
+- Vibe coding · ×1
+- Vicuna · ×1
+- Virtual Woman · ×1
+- Virtual assistant · ×1
+- Virtual assistants · ×1
+- Visible Embryo Project · ×1
+- Vision-language model · ×1
+- Vlingo · ×1
+- Voice Mate · ×1
+- Voice user interface · ×1
+- Waluigi effect · ×1
+- Watson · ×1
+- WeChat · ×1
+- Wear OS · ×1
+- Web app · ×1
+- Web scraping · ×1
+- Web sites · ×1
+- Webanwendung · ×1
+- WhatsApp · ×1
+- Wikidata · ×1
+- Wikipedia · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 8 · ×1
+- Windows Live Messenger · ×1
+- Windows Phone · ×1
+- Wizard · ×1
+- WolframAlpha · ×1
+- Word embedding · ×1
+- Word segmentation · ×1
+- Word-sense induction · ×1
+- Word2Vec · ×1
+- Word2vec · ×1
+- WordNet · ×1
+- Wordtune · ×1
+- Workplace impact · ×1
+- XLNet · ×1
+- Xbox OS · ×1
+- Xiaomi MiMo · ×1
+- Xiaowei · ×1
+- Yale LUX · ×1
+- Yandex · ×1
+- Yann LeCun · ×1
+- Yellow.ai · ×1
+- Yoshua Bengio · ×1
+- You.com · ×1
+- Z.ai · ×1
+- Zabaware · ×1
+- agentic AI · ×1
+- audioOS · ×1
+- eGain · ×1
+- fastText · ×1
+- generative AI · ×1
+- hidden Markov model · ×1
+- iOS · ×1
+- iPadOS · ×1
+- iPhone · ×1
+- iPhone 4S · ×1
+- macOS · ×1
+- n -gram Bigram · ×1
+- spaCy · ×1
+- tvOS · ×1
+- vLLM · ×1
+- visionOS · ×1
+- watchOS · ×1
+- xAI · ×1
+- ↑ Try Apertus · ×1
+- ↑ Zabaware · ×1

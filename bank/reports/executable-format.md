@@ -168,11 +168,51 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## executable-format
+_Name an executable file format_
+
+Works on my machine:
+- [ ] a.out
+- [ ] COFF
+- [ ] Hunk
+- [ ] Amiga Hunk
+- [ ] other: 
+
+Bit Flip:
+- [ ] Actually Portable Executable
+- [ ] Arm Image Format
+- [ ] GEMDOS PRG
+- [ ] FlexOS 286
+- [ ] Architecture Neutral Distribution Format
+- [ ] GOFF
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 11 |
+| harvest | done | 10 |
+| filter | done | 28 |
+| compare | done | 0 |
+| escalate | done | 5 |
+| merge | done | 40 |
+| aliases | done | 7 |
+| recall | done | 85 |
+| links | done | 0 |
+| precision | failed | 11 |
+| search | pending |  |
+| report | pending |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 17/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-06 19:22 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: haiku failed after 2 attempts: ValueError: '.dex': needs {member: bool, tier_ok: bool, why: str}**
+Generated 2026-12-06 23:49 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/executable-format.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -187,6 +227,7 @@ Needs a human look:
 | obvious coverage | PASS | 12/12 obvious answers accepted |
 | head recall | PASS | head 13/13 well-known probe answers playable (100%, bar 80% for claude-sonnet-5-5); all depths 35/57 (61%); 0 Inbox-only, 22 added to the Inbox; misses: .sys, VxD, EFI application, CFM, CP/M COM, DOL, XBE, XEX, SELF, NSO, NRO, PS-X EXE ... (design/recall/executable-format-probe.md) |
 | link coverage | PASS | 24/36 answers have an article (24 found now) (67%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 17/20 with acceptable tier |
 | answer count | WARN | 36 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | top-level-domain: 4/36 (11%) already score there, e.g. pe, com, ne, mz |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
@@ -257,6 +298,17 @@ Bit Flip:
 | aliases | done | 7 |
 | recall | done | 85 |
 | links | done | 0 |
-| precision | failed | 11 |
-| search | pending |  |
-| report | pending |  |
+| precision | done | 21 |
+| search | done | 1 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Atari binary load file (Descriptive phrase rather than a name experts use as a format name; the Atari DOS binary load format is real but this is a generic description, and Atari TOS PRG would be the named form.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): Architecture Neutral Distribution Format, VxD, CFM, DOL, XBE, XEX, SELF, NSO, NRO, PS-X EXE, E32Image, OS-9 module, RT-11 SAV, CIL assembly, .vdex, Fat ELF.
+- Folded into an existing answer as an alias (3): .sys -> PE, EFI application -> PE, CP/M COM -> COM.
+- Rejected to design/inbox-rejected/executable-format.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

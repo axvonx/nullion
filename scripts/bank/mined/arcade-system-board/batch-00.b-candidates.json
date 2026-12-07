@@ -1,155 +1,36 @@
 {
  "arcade-system-board": [
   {
-   "name": "Neo Geo",
-   "aliases": [
-    "Neo Geo MVS",
-    "NeoGeo",
-    "MVS"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Hyper Neo Geo 64 (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
    "name": "CPS-1",
    "aliases": [
-    "CP System",
-    "CPS1",
-    "Capcom Play System"
+    "CPS1"
    ],
    "judge": "npe",
-   "evidence": "CP System (Wikipedia Category:Arcade system boards (article titles))"
+   "evidence": "cps1_v (mamedev/mame/src/mame/capcom (file names))"
   },
   {
    "name": "CPS-2",
    "aliases": [
-    "CP System II",
     "CPS2"
    ],
    "judge": "off-by-one",
-   "evidence": "CP System II (Wikipedia Category:Arcade system boards (article titles))"
+   "evidence": "unverified: the filter says batch, no line names it"
   },
   {
    "name": "CPS-3",
    "aliases": [
-    "CP System III",
     "CPS3"
    ],
    "judge": "leak",
-   "evidence": "CP System III (Wikipedia Category:Arcade system boards (article titles))"
+   "evidence": "cps3_a (mamedev/mame/src/mame/capcom (file names))"
   },
   {
-   "name": "Atomiswave",
+   "name": "Data Carddass",
    "aliases": [
-    "Sammy Atomiswave"
-   ],
-   "judge": "leak",
-   "evidence": "Atomiswave (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "Nintendo VS. System",
-   "aliases": [
-    "VS. System",
-    "Vs. UniSystem"
-   ],
-   "judge": "npe",
-   "evidence": "Nintendo VS. System (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "Taito Type X",
-   "aliases": [
-    "Type X"
-   ],
-   "judge": "leak",
-   "evidence": "Taito Type X (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "System 573",
-   "aliases": [
-    "Konami System 573",
-    "Konami Python"
-   ],
-   "judge": "race",
-   "evidence": "System 573 (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "Bubble System",
-   "aliases": [
-    "Konami Bubble System"
-   ],
-   "judge": "race",
-   "evidence": "Bubble System (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "DECO Cassette System",
-   "aliases": [
-    "Data East DECO Cassette System",
-    "DECO Cassette"
-   ],
-   "judge": "race",
-   "evidence": "DECO Cassette System (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "NESiCAxLive",
-   "aliases": [
-    "NESICA xLive",
-    "NESiCA x Live"
-   ],
-   "judge": "race",
-   "evidence": "NESiCAxLive (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "NESYS",
-   "aliases": [
-    "Taito NESYS"
+    "Carddass"
    ],
    "judge": "heisenbug",
-   "evidence": "NESYS (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "PolyGame Master",
-   "aliases": [
-    "Poly Game Master"
-   ],
-   "judge": "heisenbug",
-   "evidence": "PolyGame Master (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "Hyper Neo Geo 64",
-   "aliases": [
-    "HNG64",
-    "Hyper NeoGeo 64"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Hyper Neo Geo 64 (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "ExA-Arcadia",
-   "aliases": [
-    "EXA Arcadia",
-    "ExA Arcadia"
-   ],
-   "judge": "heisenbug",
-   "evidence": "ExA-Arcadia (Wikipedia Category:Arcade system boards (article titles))"
-  },
-  {
-   "name": "TIA-MC-1",
-   "aliases": [
-    "TIA MC-1",
-    "TIA-MC1"
-   ],
-   "judge": "heisenbug",
-   "evidence": "TIA-MC-1 (Wikipedia Category:Arcade system boards (article titles))"
+   "evidence": "Data Carddass (Wikipedia Category:Arcade system boards (article titles))"
   }
- ],
- "womm_candidates": [
-  "Atomiswave",
-  "Hyper Neo Geo 64",
-  "System 573"
- ],
- "bitflip_candidates": [
-  "TIA-MC-1",
-  "ExA-Arcadia",
-  "DECO Cassette System"
  ]
 }

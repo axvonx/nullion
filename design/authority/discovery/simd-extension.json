@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+   "why": "Wikipedia list of x86 SIMD instructions, grouped by extension (MMX, SSE through SSE4.2, AVX, AVX2, FMA, AVX-512 subsets, AMX and more)"
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/x86/extension",
+   "why": "WikiChip table and timeline of x86 ISA extensions, including the SIMD ones (MMX, 3DNow!, the SSE family, AVX, FMA3/FMA4, XOP, AVX-512 subsets)"
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/AVX512",
+   "why": "WikiChip page listing each AVX-512 subset (F, CD, BW, DQ, VL, IFMA, VBMI, VNNI, BF16, FP16 and others)"
+  },
+  {
+   "url": "https://www.eecg.utoronto.ca/~corinna/vector/svx/index.html",
+   "why": "University of Toronto list of SIMD/vector extensions across architectures with dates (MAX, VIS, MDMX, MVI, AltiVec, MMX, 3DNow!, SSE)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+   "why": "Wikipedia SIMD article, which lists SIMD extensions on other architectures (MAX, VIS, MDMX, MSA, AltiVec/VMX, NEON, SVE, RVV and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "why": "Wikipedia AVX article listing AVX, AVX2, AVX-VNNI, AVX10 and the full table of AVX-512 subsets"
+  }
+ ]
+}

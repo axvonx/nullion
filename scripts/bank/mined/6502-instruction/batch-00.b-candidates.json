@@ -1,0 +1,530 @@
+{
+ "6502-instruction": [
+  {
+   "name": "ADC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ADC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "AND",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "History and use (Wikipedia page: MOS Technology 6502 (list entries))"
+  },
+  {
+   "name": "ASL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ASL (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BCC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BCC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BCS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BCS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BEQ",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BEQ (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "A = 8-bit accumulator (Wikipedia page: MOS Technology 6502 (list entries))"
+  },
+  {
+   "name": "BMI",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BMI (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BNE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BNE (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BPL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BPL (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BRK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BRK (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BVC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BVC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BVS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BVS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CLC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CLC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CLD",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLD (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CLI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLI (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CLV",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CLV (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CMP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CMP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CPX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CPX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "CPY",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "CPY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "DEC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "DEX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "DEY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "EOR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EOR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "INC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "INX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "INY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "JMP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "JMP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "JSR",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "JSR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LDA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LDA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LDX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LDX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LDY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "LDY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LSR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LSR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "NOP",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "NOP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ORA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ORA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PHA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PHP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PHP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PLA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PLA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PLP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "PLP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ROL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ROL (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ROR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ROR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "RTI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "RTI (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "RTS",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RTS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SBC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SBC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SEC",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SEC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SED",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SED (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SEI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SEI (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "STA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "STA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "STX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "STX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "STY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "STY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TAX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TAX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TAY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TAY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TSX",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TSX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TXA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TXA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TXS",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TXS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TYA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TYA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "BRA",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BRA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PHX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PHY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PLX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "STZ",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STZ (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TRB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TRB (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TSB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "TSB (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "WAI",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "WAI (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "STP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "STP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ALR",
+   "aliases": [
+    "ASR"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ALR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ANC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ANC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ARR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ARR (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "AHX",
+   "aliases": [
+    "SHA"
+   ],
+   "judge": "heisenbug",
+   "evidence": "SHA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "DCP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "DCP (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "ISC",
+   "aliases": [
+    "ISB"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ISC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "JAM",
+   "aliases": [
+    "KIL"
+   ],
+   "judge": "heisenbug",
+   "evidence": "JAM (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "LAX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LAX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RLA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "RRA",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "RRA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SAX",
+   "aliases": [
+    "AXS"
+   ],
+   "judge": "heisenbug",
+   "evidence": "AXS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SHX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SHY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SHY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SLO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SLO (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "SRE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SRE (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "TAS",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TAS (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  {
+   "name": "XAA",
+   "aliases": [
+    "ANE"
+   ],
+   "judge": "heisenbug",
+   "evidence": "ANE (src/cc65/src/ca65/instr.c (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "LAX",
+  "XAA",
+  "JAM"
+ ],
+ "bitflip_candidates": [
+  "TAS",
+  "LAS",
+  "SHY"
+ ]
+}

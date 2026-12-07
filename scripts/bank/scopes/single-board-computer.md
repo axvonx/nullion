@@ -13,6 +13,13 @@ A named single-board computer or development board line: a complete computer (pr
 - Historical trainer and hobbyist boards: KIM-1, SYM-1, AIM 65, Altair 8800 (as a board system), Dyna-micro, Acorn System 1.
 - Other microcontroller development boards: ESP32-DevKitC, micro:bit, Teensy, STM32 Nucleo, Particle boards (only as named boards, not their chips).
 
+## Main sources
+- Embedded Linux: covers Linux-capable maker boards (253 names new to the bank)
+- Single-board computers: general board category including AI modules (190 names new to the bank)
+- Early microcomputers: covers 1970s trainer and hobbyist boards (69 names new to the bank)
+- Educational hardware: covers teaching microcontroller boards like micro:bit (47 names new to the bank)
+- Arduino: enumerates Arduino boards and products (9 names new to the bank)
+
 ## In
 - Product lines and specific named models of a board (Raspberry Pi and Raspberry Pi 3B+ both count).
 - Development boards that are complete boards with a processor, memory and I/O, including microcontroller boards such as Arduino, micro:bit and Teensy.

@@ -1,0 +1,347 @@
+# Missed-guess triage: text-editor.md (2026-12-06)
+
+## text-editor · Name a text editor
+
+- 'Re (×1): not an answer: Fragment, not a text editor.
+- 1-10 Employees 79 (×1): not an answer: Company size bracket, not a text editor.
+- 10001+ Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 1001-5000 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 11-50 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 201-500 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 24/7 Live Support 1 (×1): not an answer: Support service label, not a text editor.
+- 5001-10000 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 501-1000 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- 51-200 Employees 78 (×1): not an answer: Company size bracket, not a text editor.
+- AC.27 Emulation (×1): not an answer: Not a text editor.
+- ACE (×1): **to the Inbox** as Ace (race): Ace (Ajax.org Cloud9 Editor) is an embeddable web code editor, though few would think of it.
+- About (×1): not an answer: Generic word, not a text editor.
+- Activestate (×1): not an answer: Company name; its editor Komodo is not named here.
+- Add Your Software (×1): not an answer: Website phrase, not a text editor.
+- Add a Product (×1): not an answer: Website phrase, not a text editor.
+- Adobe Systems (×1): not an answer: Company name, not a text editor.
+- Advertise (×1): not an answer: Generic word, not a text editor.
+- Africa 79 (×1): not an answer: Not a text editor.
+- Android 6 (×1): not an answer: Operating system version, not a text editor.
+- Apache 2.0 (×1): not an answer: License name, not a text editor.
+- Apache NetBeans (×1): not an answer: An IDE rather than a plain text editor.
+- Apple Inc (×1): not an answer: Company name, not a text editor.
+- Application Development (×1): not an answer: Generic phrase, not a text editor.
+- Arabic (×1): not an answer: Language, not a text editor.
+- Archived (×1): not an answer: A status word, not a text editor.
+- Articles (×1): not an answer: A generic word, not a named program.
+- Assembly (×1): not an answer: A programming language family, not an editor.
+- Australia 79 (×1): not an answer: Not a recognised text editor.
+- Auto-Complete 17 (×1): not an answer: Not a recognised text editor.
+- BBEdit FAQs (×1): not an answer: Names a document about BBEdit, not the editor itself.
+- BS2000 (×1): not an answer: A mainframe operating system, not a text editor.
+- BSD (×1): not an answer: An operating system family, not a text editor.
+- BSD-2-Clause (×1): not an answer: A software licence, not a program.
+- BeOS text editors (×1): not an answer: A generic category, not a named program.
+- Bill Joy (×1): not an answer: A person who co-wrote vi, not a program.
+- Blog (×1): not an answer: A type of website, not a text editor.
+- Bram Moolenaar (×1): not an answer: A person who authored Vim, not a program.
+- Brazil 79 (×1): not an answer: Not a recognised text editor.
+- Buffers (×1): not an answer: An editor concept, not a named program.
+- Business Software (×1): not an answer: A generic category, not a named editor.
+- C# (×1): not an answer: A programming language, not an editor.
+- C++ (×1): not an answer: A programming language, not an editor.
+- CANDE (×1): not an answer: A Unisys operating environment, not primarily a text editor.
+- CKEditor (×1): not an answer: A web rich-text component for HTML content, not a plain-text file editor.
+- CP/M 's line editor (×1): not an answer: A description rather than a named program; unsure of a specific match.
+- CPT Corporation (×1): not an answer: A company known for word processors, not a named text editor.
+- CSV Editors (×1): not an answer: A generic category, not a named program.
+- Canada 79 (×1): not an answer: Not a recognised text editor.
+- Case Studies (×1): not an answer: A generic phrase, not a named program.
+- Category:Word processors (×1): not an answer: This is a category label, not a named text editor.
+- China 79 (×1): not an answer: This is not a recognizable text editor.
+- Chromebook 5 (×1): not an answer: This is a hardware model, not a text editor.
+- Classic Mac OS text editors (×1): not an answer: This is a category, not a single named program.
+- Clear All Filters (×1): not an answer: This is a UI command, not a program.
+- Clear Filters (×1): not an answer: This is a UI command, not a program.
+- ClojureScript (×1): not an answer: This is a programming language, not a text editor.
+- Cloud 17 (×1): not an answer: This is not a recognizable text editor.
+- Coda (×1): **to the Inbox** as Coda (leak): Panic's Coda is a macOS web-development editor for editing HTML, CSS, and other plain-text source files.
+- Code Collaboration 3 (×1): not an answer: This is not a recognizable text editor.
+- Code Coverage 1 (×1): not an answer: This is a testing metric, not a text editor.
+- Code Editors (×1): not an answer: This is a category, not a single named program.
+- Code Editors 58 (×1): not an answer: This is a category with a number, not a named program.
+- Code Folding 19 (×1): not an answer: This is an editor feature with a number, not a program.
+- Code Snippet Managers (×1): not an answer: This is a category of tools, not a text editor.
+- Code::Blocks (×1): not an answer: This is an IDE for C and C++, not primarily a plain-text editor.
+- CodeLobster IDE (×1): not an answer: This is an IDE for web development, not primarily a plain-text editor.
+- Collaboration 1 (×1): not an answer: This is not a recognizable text editor.
+- Collaborative real-time editors (×1): not an answer: This is a category, not a single named program.
+- Colossal Typewriter (×1): not an answer: This is not a recognizable text editor.
+- Column Editing 19 (×1): not an answer: This is an editor feature with a number, not a program.
+- Commercial (×1): not an answer: This is a license category, not a program.
+- Communications 1 (×1): not an answer: This is not a recognizable text editor.
+- Community : (×1): not an answer: This is incomplete and not a text editor.
+- Content Management 28 (×1): not an answer: This is a software category with a number, not a text editor.
+- Create (×1): not an answer: Not a named text editor.
+- CryptPad (×1): not an answer: An encrypted collaborative office suite, not a plain-text editor program.
+- Customizable Themes 18 (×1): not an answer: Not a named text editor.
+- DOS text editors (×1): not an answer: A generic category, not a named program.
+- Debugging 16 (×1): not an answer: Not a named text editor.
+- Delphi (×1): not an answer: A development IDE for Object Pascal, not primarily a text editor.
+- Deprecated link (×1): not an answer: Not a named text editor.
+- Dev-C++ (×1): not an answer: A C/C++ IDE, not primarily a text editor.
+- Document Management 3 (×1): not an answer: Not a named text editor.
+- Documentation 71 (×1): not an answer: Not a named text editor.
+- Doom Emacs (×1): **to the Inbox** as Doom Emacs (leak): A popular community configuration framework built on the Emacs text editor.
+- E (×1): not an answer: A single letter, not a named editor.
+- EBCDIC (×1): not an answer: A character encoding, not a program.
+- Edit large mbox files (×1): not an answer: A task description, not a named editor.
+- Editor war (×1): not an answer: A jargon term for the Emacs-versus-vi rivalry, not an editor.
+- Encoding (×1): not an answer: A generic concept, not a program.
+- Engineering 1 (×1): not an answer: Not a named text editor.
+- Enterprise 79 (×1): not an answer: Not a named text editor.
+- Europe 79 (×1): not an answer: Not a named text editor.
+- FTP (×1): not an answer: A file transfer protocol, not a text editor.
+- FocusWriter (×1): not an answer: A distraction-free word processor rather than a plain-text editor.
+- For Vendors (×1): not an answer: Not a named text editor.
+- Free HTML editors (×1): not an answer: A generic category, not a named program.
+- Free Trial 22 (×1): not an answer: Not a named text editor.
+- Free Version 41 (×1): not an answer: Not a named text editor.
+- Free and open-source software portal (×1): not an answer: A website about open-source software, not a text editor.
+- Free text editors (×1): not an answer: A generic category, not a named program.
+- Freelance 78 (×1): not an answer: Not a recognised text editor.
+- Froala (×1): not an answer: A WYSIWYG rich-text/HTML editor component, not a plain-text editing program.
+- Fujitsu (×1): not an answer: A company, not a text editor.
+- Full-screen writing program (×1): not an answer: A generic description, not a named program.
+- GNU (×1): not an answer: The GNU project, not a specific editor program.
+- GNU Emacs [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] / XEmacs [ 6 ] [ 7 ] (×1): the model's name 'GNU Emacs' is already in the bank: GNU Emacs is a famous, named terminal and GUI text editor; the citation markers and XEmacs are noise.
+- GNU Emacs manual (×1): not an answer: Documentation for Emacs, not the editor program itself.
+- GNU emacs manual (×1): not an answer: Documentation for Emacs, not the editor program itself.
+- GPL-3.0 (×1): not an answer: A software licence, not a text editor.
+- GTK+ (×1): not an answer: A GUI toolkit, not a text editor.
+- Germany 79 (×1): not an answer: Not a recognised text editor.
+- Git GUI Clients 1 (×1): not an answer: A category of git tools, not a text editor.
+- GitHub (×1): not an answer: A code hosting platform, not a text editor.
+- Government 79 (×1): not an answer: Not a recognised text editor.
+- Gram (×1): not an answer: Not confidently identified as a named text editor.
+- Guide (×1): not an answer: A hypertext authoring system, not a plain-text editor.
+- HTML Editors (×1): not an answer: A generic category, not a named program.
+- HTML Editors 46 (×1): not an answer: A generic category with a stray number, not a named program.
+- HTML editors (×1): not an answer: A generic category, not a named program.
+- HTTP (×1): not an answer: A network protocol, not a text editor.
+- Has API 17 (×1): not an answer: Not a recognised text editor.
+- Hebrew (×1): not an answer: A language, not a text editor.
+- Highest Rated (×1): not an answer: A phrase, not a named text editor.
+- Home (×1): not an answer: A generic word, not a text editor.
+- IBM mainframes (×1): not an answer: Hardware platform, not a text editor.
+- IDM Computer Solutions (×1): not an answer: A company, not a program; its product UltraEdit is not named here.
+- ISPF (×1): not an answer: A mainframe productivity environment whose main purpose is not plain-text editing.
+- IT Management 1 (×1): not an answer: Not a text editor.
+- In Person 9 (×1): not an answer: Not a text editor.
+- India 79 (×1): not an answer: Not a text editor.
+- Individual 78 (×1): not an answer: Not a text editor.
+- Inferno (×1): not an answer: A operating system, not a text editor.
+- IntelliJ IDEA (×1): not an answer: An IDE whose main purpose goes beyond plain text editing.
+- JSON Editors (×1): not an answer: A generic category, not a named program.
+- JSON Editors 17 (×1): not an answer: A generic category, not a named program.
+- Japan 79 (×1): not an answer: Not a text editor.
+- Join (×1): not an answer: A SQL keyword or Unix command, not a text editor.
+- Join/Login (×1): not an answer: Not a text editor.
+- JotterPad (×1): **to the Inbox** as JotterPad (race): A named plain-text and markdown editor app for Android and iOS.
+- KDE Localization (×1): not an answer: A KDE translation effort, not a text editor.
+- KatePart documentation (×1): not an answer: Documentation, not a program.
+- Keith Bostic (×1): not an answer: A person, not a program.
+- Ken Thompson (×1): not an answer: A person, not a program.
+- Keyboard Shortcuts 20 (×1): not an answer: Not a text editor.
+- Komodo IDE (×1): not an answer: An IDE whose main purpose goes beyond plain text editing.
+- Kupu (×1): not an answer: A WYSIWYG HTML editor, not a plain-text editor.
+- LICENSE.txt (×1): not an answer: A file name, not a text editor.
+- LPL (×1): not an answer: Not a text editor.
+- Line editor (×1): not an answer: A category of editor, not a named program.
+- Linux 39 (×1): not an answer: Not a text editor.
+- List of text editors (×1): not an answer: A list, not a named program.
+- List of wiki software (×1): not an answer: A list of wikis, not a text editor.
+- Live Online 5 (×1): not an answer: Not a recognised text editor.
+- Live Share (×1): not an answer: A VS Code collaboration extension, not a text editor.
+- Loading Large Files (×1): not an answer: A phrase, not a program.
+- Localised SciTE (×1): not an answer: Not a distinct named program; it refers to a localized build of SciTE.
+- Login (×1): not an answer: Not a text editor.
+- Lucid Inc (×1): not an answer: A company name, not a text editor.
+- MASM (×1): not an answer: Microsoft Macro Assembler, an assembler rather than a text editor.
+- MPL (×1): not an answer: A licence or language, not a text editor.
+- MacOS text editors (×1): not an answer: A category, not a named program.
+- Macros (×1): not an answer: A concept, not a program.
+- Manufacturing 1 (×1): not an answer: Not a text editor.
+- Markdown Editors (×1): not an answer: A category, not a named program.
+- Marketing 1 (×1): not an answer: Not a text editor.
+- Mexico 79 (×1): not an answer: Not a text editor.
+- Microsoft (×1): not an answer: A company, not a named text editor.
+- Microsoft Script Editor (×1): **to the Inbox** as Microsoft Script Editor (heisenbug): A historical Microsoft tool for editing script files, shipped with Office-era products.
+- Mid Size Business 79 (×1): not an answer: Not a text editor.
+- Middle East 79 (×1): not an answer: Not a text editor.
+- Miguel de Icaza (×1): not an answer: A person, not a text editor.
+- More... Regions filters (×1): not an answer: Not a text editor.
+- Most Reviews (×1): not an answer: Not a text editor.
+- New Zealand 79 (×1): not an answer: Not a text editor; it does not name a program.
+- Newline (×1): not an answer: A character or line-break concept, not a program.
+- Next (×1): not an answer: Not a text editor; NeXT the company or NeXTSTEP is not an editor.
+- No cost (×1): not an answer: Not a program name.
+- Nonprofit 79 (×1): not an answer: Not a program name.
+- Not Offered 1 (×1): not an answer: Not a program name.
+- Note-Taking (×1): not an answer: A category of software, not a named program.
+- Notepad++ 6.3.3 (×1): the model's name 'Notepad++' is already in the bank: Notepad++ is a well-known GUI text editor for Windows; the version number is extra.
+- ORVYL and WYLBUR (×1): not an answer: Names two items, an operating system and an editor, so it is not a single editor.
+- OS/2 text editors (×1): not an answer: A category of programs, not a named program.
+- OSI (×1): not an answer: Refers to the Open Systems Interconnection model, not an editor.
+- Object Pascal (×1): not an answer: A programming language, not an editor.
+- Objective-C (×1): not an answer: A programming language, not an editor.
+- Objective-C++ (×1): not an answer: A programming language, not an editor.
+- Obsidian (×1): not an answer: Primarily a note-taking and knowledge-management app, not a plain text editor, so unsure.
+- Office Suites (×1): not an answer: A category of software, not a named editor.
+- On-Premises 2 (×1): not an answer: Not a program name.
+- Online 64 (×1): not an answer: Not a program name.
+- Online rich-text editor (×1): not an answer: A generic category, not a named program, and rich text is not plain text.
+- Open Source (×1): not an answer: A licensing concept, not a program.
+- Open Source Software (×1): not an answer: A general concept, not a named program.
+- OpenVMS text editors (×1): not an answer: A category of programs, not a single named editor.
+- Overleaf (×1): not an answer: An online LaTeX document editor, not primarily a plain text editor, so unsure.
+- PDP-1 (×1): not an answer: A computer, not a text editor.
+- PHP (×1): not an answer: A programming language, not an editor.
+- PL/SQL editors (×1): not an answer: A generic category of tools, not a named editor.
+- Perfect Writer (×1): not an answer: A word processor rather than a plain-text editor.
+- Perl (×1): not an answer: A programming language, not an editor.
+- Persian (×1): not an answer: A language and people, not an editor.
+- Phone Support 20 (×1): not an answer: Not a recognisable editor.
+- PimNote (×1): not an answer: Unsure it is a real text editor.
+- Pinegrow (×1): not an answer: A visual web design tool, not a plain-text editor.
+- Plan 9 (×1): not an answer: An operating system; its editors are not its main purpose.
+- Previous (×1): not an answer: Not an editor.
+- Privacy (×1): not an answer: Not an editor.
+- Productivity (×1): not an answer: Not an editor.
+- Productivity 6 (×1): not an answer: Not a recognisable editor.
+- Project Management 1 (×1): not an answer: Not an editor.
+- Quiver (×1): not an answer: A snippet and notebook tool, not clearly a plain-text editor.
+- REVTeX (×1): not an answer: A LaTeX document class, not an editor.
+- RPED (×1): not an answer: Unsure it is a real named editor.
+- Regex (×1): not an answer: Regular expressions, not an editor.
+- Remote Workspace (×1): not an answer: Not a named editor.
+- Rich Text Editors (×1): not an answer: A generic category, not a named program.
+- Richard Stallman (×1): not an answer: A person, not a program.
+- Roscoe (×1): not an answer: Unsure whether it is primarily a text editor.
+- Ruby (×1): not an answer: A programming language, not an editor.
+- SED (×1): **to the Inbox** as sed (npe): sed is the classic Unix stream editor for editing text.
+- SFTP (×1): not an answer: A file transfer protocol, not an editor.
+- SSH (×1): not an answer: A network protocol, not an editor.
+- Scientific WorkPlace (×1): not an answer: It is a WYSIWYG math word processor, not a plain-text editor.
+- SeaMonkey (×1): not an answer: It is an internet suite whose HTML composer is not its main purpose as a text editor.
+- Selecting Text (×1): not an answer: It is a generic editing action, not a named program.
+- Shareware (×1): not an answer: It is a software distribution model, not a program.
+- Site Status (×1): not an answer: It is not a text editor or a known program.
+- Slava Pestov (×1): not an answer: He is a person, the author of jEdit, not a program.
+- Small Business 79 (×1): not an answer: It is not a text editor or a known program.
+- Soft-wrapping (×1): not an answer: It is a display feature of editors, not a named program.
+- Source-code editor (×1): not an answer: It is a generic category, not a named instance.
+- SourceForge Podcast (×1): not an answer: It is a media podcast, not a text editor.
+- SourceForge Reviews (×1): not an answer: It is a website feature, not a text editor.
+- South America 79 (×1): not an answer: It is not a text editor or a known program.
+- Spacemacs (×1): **to the Inbox** as Spacemacs (leak): It is a community configuration distribution of the Emacs text editor, which is a named editor.
+- Spell checking (×1): not an answer: It is a feature, not a named program.
+- Sponsored (×1): not an answer: It is an advertising label, not a program.
+- Sponsored Sponsored (×1): not an answer: It is a joke repetition, not a program.
+- Stack Exchange (×1): not an answer: It is a Q&A website network, not a text editor.
+- Startup 79 (×1): not an answer: It is not a text editor or a known program.
+- StoryMill (×1): not an answer: It is a macOS writing and outlining app, not a plain-text editor.
+- Support / Documentation (×1): not an answer: It is a support category, not a program.
+- Support Request (×1): not an answer: It is a support ticket type, not a program.
+- Syntax Highlighting 19 (×1): not an answer: It is a feature name, not a program.
+- System Utilities 2 (×1): not an answer: It is not a text editor or a known program.
+- TJ-2 (×1): not an answer: I am unsure it is a text editor, so I cannot confirm it.
+- TOPS-10 (×1): not an answer: It is an operating system, not a text editor.
+- TOPS-20 (×1): not an answer: TOPS-20 is an operating system, not a text editor.
+- TSE-Pro Files (×1): not an answer: Not a program name; it reads as a file or documentation page, not an editor.
+- TagList (×1): not an answer: A tagging or data structure term, not an editor.
+- Tcl (×1): not an answer: Tcl is a scripting language, not a text editor.
+- Team (×1): not an answer: Too generic to name an editor.
+- Terms (×1): not an answer: Not a named editor.
+- Text Editor Features (×1): not an answer: A topic heading, not a named program.
+- Text Editors (×1): not an answer: A category, not a named program.
+- Text Editors Guide (×1): not an answer: A guide, not a named program.
+- Text Expanders (×1): not an answer: A category of snippet-expansion tools, not text editors.
+- Text editor (×1): not an answer: Generic term, not a named program.
+- Text editor comparisons (×1): not an answer: A comparison article, not a named program.
+- Text editor features (×1): not an answer: A topic heading, not a named program.
+- Text editor software (×1): not an answer: Generic category, not a named program.
+- Text editor stubs (×1): not an answer: Wiki maintenance term, not a program.
+- Text editors that use GTK (×1): not an answer: A category description, not a named program.
+- Text limit (×1): not an answer: Not an editor.
+- TextWrangler FAQs (×1): not an answer: Refers to FAQs, not the TextWrangler editor itself.
+- The JED Editor (×1): the model's name 'JED' is already in the bank: JED is a real terminal text editor.
+- The Kate Handbook (×1): the model's name 'Kate' is already in the bank: Kate is the KDE text editor, and this names its handbook.
+- The Most Dangerous Writing App (×1): not an answer: A browser-based writing app for drafting, not a plain-text file editor.
+- This list may not reflect recent changes (×1): not an answer: A Wikipedia disclaimer, not a program.
+- TinyMCE (×1): not an answer: A web rich-text component, not a plain-text file editor.
+- TypeScript (×1): not an answer: TypeScript is a programming language, not an editor.
+- US$ (×1): not an answer: A currency symbol, not an editor.
+- UTF-16 (×1): not an answer: A character encoding, not a named text editor.
+- UTF-8 (×1): not an answer: A character encoding, not a text editor.
+- Unisys (×1): not an answer: A computer company, not an editor.
+- Unix text editors (×1): not an answer: A generic category, not one named program.
+- Usenet (×1): not an answer: A discussion network, not an editor.
+- VI Input Mode (×1): not an answer: A mode within vi, not a named program.
+- VS/9 (×1): not an answer: A Siemens operating system, not an editor.
+- VSCodium (×1): **to the Inbox** as VSCodium (race): A community build of Visual Studio Code, a GUI code editor, but less widely known.
+- Version (×1): not an answer: Not a named program.
+- Vertical Market 1 (×1): not an answer: Not a text editor.
+- Videos 12 (×1): not an answer: Not a text editor.
+- View Software for Atom (×1): not an answer: Malformed phrase, not a real program name.
+- View Software for Geany (×1): not an answer: Malformed phrase, not a real program name.
+- View Software for Kate (×1): not an answer: Malformed phrase, not a real program name.
+- View Software for Vim (×1): not an answer: Malformed phrase, not a real program name.
+- View Software for nano (×1): not an answer: Malformed phrase, not a real program name.
+- Vim script (×1): not an answer: A scripting language, not an editor.
+- Virtual space (×1): not an answer: An editor feature concept, not a named program.
+- Visual Studio Code [ 27 ] (×1): the model's name 'Visual Studio Code' is already in the bank: A widely used GUI code editor; the bracketed number is a citation artifact.
+- WYMeditor (×1): not an answer: A web HTML editing widget, not a plain-text file editor.
+- WYSIWYG Editors (×1): not an answer: A generic category, not one named program.
+- Wayback Machine (×1): not an answer: A web archive, not an editor.
+- Web Design 4 (×1): not an answer: Not a text editor.
+- WebDAV (×1): not an answer: A web protocol, not an editor.
+- Webinars 6 (×1): not an answer: Not a text editor.
+- Windows (×1): not an answer: Windows is an operating system, not a text editor.
+- Windows 53 (×1): not an answer: No such program exists; it is a joke or misspelling.
+- Windows text editors (×1): not an answer: This is a category, not a named program.
+- Word (×1): not an answer: Microsoft Word is a word processor for formatted documents, not a plain-text editor.
+- Word Processors (×1): not an answer: This is a category, not a named program.
+- WordPerfect (×1): not an answer: WordPerfect is a word processor for formatted documents, not a plain-text editor.
+- Write! (×1): not an answer: Microsoft Write was a rich-text word processor, not primarily a plain-text editor.
+- Writing (×1): not an answer: This is a generic word, not a named program.
+- XML Editors (×1): not an answer: This is a category, not a named program.
+- XML Editors 5 (×1): not an answer: This is a category with a stray number, not a named program.
+- XML editors (×1): not an answer: This is a category, not a named program.
+- YUI Rich Text Editor (×1): not an answer: It is a web WYSIWYG rich-text component, not a plain-text file editor.
+- Yiddish (×1): not an answer: Yiddish is a language, not a program.
+- You're on page 1 (×1): not an answer: This is a phrase, not a program.
+- ZeroBrane Studio (×1): not an answer: It is a Lua IDE, whose main purpose is more than plain-text editing, and I am unsure it qualifies.
+- about (×1): not an answer: This is an ordinary word, not a program.
+- ad (×1): not an answer: This is an ordinary word, not a program.
+- compare (×1): not an answer: This is an ordinary word, not a program.
+- contact (×1): not an answer: This is an ordinary word, not a program.
+- croft (×1): not an answer: No text editor by this name is known to me.
+- dawn (×1): not an answer: No well-known text editor by this name is known to me.
+- discuss (×1): not an answer: This is an ordinary word, not a program.
+- dubious (×1): not an answer: This is an ordinary word, not a program.
+- edamame (×1): not an answer: This is a food, not a program.
+- euporie (×1): not an answer: It is a terminal notebook app for Jupyter, not primarily a plain-text editor.
+- feeds (×1): not an answer: RSS/Atom feeds are data formats, not text editors.
+- here (×1): not an answer: A word, not a text editor.
+- iPhone 7 (×1): not an answer: A phone model, not a text editor.
+- jotter (×1): not an answer: No recognized text editor by this name.
+- mitos (×1): not an answer: No recognized text editor by this name.
+- mkfifo (×1): not an answer: A command that creates named pipes, not an editor.
+- netrw (×1): not an answer: A Vim plugin for browsing and remote file access, not a standalone text editor.
+- newline (×1): not an answer: A control character, not a text editor.
+- privacy (×1): not an answer: A concept, not a text editor.
+- sed (×1): already added to the Inbox earlier in this run: The Unix stream editor, a standard program for non-interactively editing plain text.
+- terms (×1): not an answer: A word, not a text editor.
+- texo (×1): not an answer: No recognized text editor by this name.
+- toast (×1): not an answer: A word or kitchen appliance, not a text editor.
+- wxWindows license (×1): not an answer: A software license, not a text editor.
+- ↑ "GNU emacs manual (×1): not an answer: The Emacs manual is documentation, not the editor program itself.
+- ↑ "Selecting Text (×1): not an answer: A documentation section title, not a text editor.
+- ↑ "The Kate Handbook (×1): not an answer: Documentation for the Kate editor, not a program itself.
+- ↑ metapad FAQ (×1): not an answer: An FAQ document, not a text editor.

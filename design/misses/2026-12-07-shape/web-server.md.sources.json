@@ -1,0 +1,716 @@
+{
+ "web-server": {
+  "About": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "Apache server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache server"
+   }
+  ],
+  "Applications that run on WSGI": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Applications that run on WSGI"
+   }
+  ],
+  "Architectures": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Architectures"
+   }
+  ],
+  "Archives": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Archives"
+   }
+  ],
+  "Bugs": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bugs"
+   }
+  ],
+  "Bugs 104": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bugs 104"
+   }
+  ],
+  "CC-BY-SA-4.0": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CC-BY-SA-4.0"
+   }
+  ],
+  "CERN server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CERN server"
+   }
+  ],
+  "Contact": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact"
+   }
+  ],
+  "Features": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Features"
+   }
+  ],
+  "Forums": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forums"
+   }
+  ],
+  "Frameworks that run on WSGI": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Frameworks that run on WSGI"
+   }
+  ],
+  "Free and open-source software portal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free and open-source software portal"
+   }
+  ],
+  "Gentoo Name and Logo Usage Guidelines": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gentoo Name and Logo Usage Guidelines"
+   }
+  ],
+  "Get Gentoo!": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Get Gentoo!"
+   }
+  ],
+  "HTTP for VM": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTTP for VM"
+   }
+  ],
+  "HTTPS for Windows/NT": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTTPS for Windows/NT"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "Infra Status": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infra Status"
+   }
+  ],
+  "John Mallery": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "John Mallery"
+   }
+  ],
+  "List of Gateways available": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of Gateways available"
+   }
+  ],
+  "M.I.T. Artificial Intelligence Laboratory": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M.I.T. Artificial Intelligence Laboratory"
+   }
+  ],
+  "Maintainers": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainers"
+   }
+  ],
+  "Mod qos": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mod qos"
+   }
+  ],
+  "Mod ssl": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mod ssl"
+   }
+  ],
+  "NCSA server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NCSA server"
+   }
+  ],
+  "Navigation index": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Navigation index"
+   }
+  ],
+  "Other servers and Gateways": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other servers and Gateways"
+   }
+  ],
+  "Outdated 3": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Outdated 3"
+   }
+  ],
+  "Packages": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packages"
+   }
+  ],
+  "Perl server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perl server"
+   }
+  ],
+  "Phttpd server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Phttpd server"
+   }
+  ],
+  "Planet": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Planet"
+   }
+  ],
+  "Pull requests 3": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pull requests 3"
+   }
+  ],
+  "Purveyor": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Purveyor"
+   }
+  ],
+  "R.M.Troth": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "R.M.Troth"
+   }
+  ],
+  "REXX for VM": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REXX for VM"
+   }
+  ],
+  "Security 20": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security 20"
+   }
+  ],
+  "Servers which support WSGI": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Servers which support WSGI"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Sources": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sources"
+   }
+  ],
+  "Stabilization 2": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stabilization 2"
+   }
+  ],
+  "Style Guide for Online Hypertext": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Style Guide for Online Hypertext"
+   }
+  ],
+  "This list may not reflect recent changes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "This list may not reflect recent changes"
+   }
+  ],
+  "Tools for information providers": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tools for information providers"
+   }
+  ],
+  "USE flags": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USE flags"
+   }
+  ],
+  "User's Guide": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User's Guide"
+   }
+  ],
+  "VAX/VMS server": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VAX/VMS server"
+   }
+  ],
+  "Virtuoso Universal Server": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtuoso Universal Server"
+   }
+  ],
+  "WN": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WN"
+   }
+  ],
+  "WSGI.org »": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WSGI.org »"
+   }
+  ],
+  "Web Developer's Virtual Library": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web Developer's Virtual Library"
+   }
+  ],
+  "Webmaster": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Webmaster"
+   }
+  ],
+  "Wiki": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wiki"
+   }
+  ],
+  "Windows httpd 1.4": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows httpd 1.4"
+   }
+  ],
+  "World Wide Web": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "World Wide Web"
+   }
+  ],
+  "Writing a server as a script": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing a server as a script"
+   }
+  ],
+  "Writing a server in C": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing a server in C"
+   }
+  ],
+  "daemon": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "daemon"
+   }
+  ],
+  "eventlet": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eventlet"
+   }
+  ],
+  "eventlet.wsgi": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eventlet.wsgi"
+   }
+  ],
+  "free software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "free software"
+   }
+  ],
+  "free software license": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "free software license"
+   }
+  ],
+  "gentoo.org sites": [
+   {
+    "source": "https://packages.gentoo.org/categories/www-servers",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gentoo.org sites"
+   }
+  ],
+  "gevent": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gevent"
+   }
+  ],
+  "gevent.pywsgi": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gevent.pywsgi"
+   }
+  ],
+  "improve it": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve it"
+   }
+  ],
+  "inline citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inline citations"
+   }
+  ],
+  "kernel space": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel space"
+   }
+  ],
+  "list of sites": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "list of sites"
+   }
+  ],
+  "mod_wsgi": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mod_wsgi"
+   }
+  ],
+  "netius": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netius"
+   }
+  ],
+  "next": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "next"
+   }
+  ],
+  "next |": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "next |"
+   }
+  ],
+  "open source software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "open source software"
+   }
+  ],
+  "original research": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "original research"
+   }
+  ],
+  "perl": [
+   {
+    "source": "https://www.w3.org/Servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perl"
+   }
+  ],
+  "previous": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "previous"
+   }
+  ],
+  "previous |": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "previous |"
+   }
+  ],
+  "source code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "source code"
+   }
+  ],
+  "talk page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "talk page"
+   }
+  ],
+  "twisted.web": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "twisted.web"
+   }
+  ],
+  "verifiably mention": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "verifiably mention"
+   }
+  ],
+  "web server": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "web server"
+   }
+  ],
+  "web servers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "web servers"
+   }
+  ],
+  "web software category": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Web_server_software",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "web software category"
+   }
+  ],
+  "werkzeug.serving": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "werkzeug.serving"
+   }
+  ],
+  "wsgiref": [
+   {
+    "source": "https://wsgi.readthedocs.io/en/latest/servers.html",
+    "via": "authority-finds.py (web-server.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wsgiref"
+   }
+  ]
+ }
+}

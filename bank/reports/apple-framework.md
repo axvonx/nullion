@@ -184,3 +184,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): WidgetKit, WatchKit, TVUIKit, ActivityKit, SwiftData, SpriteKit, SceneKit, RealityKit, Core MIDI, Metal Performance Shaders, Model I/O, OpenGL ES, QuickDraw, Vision, Accelerate, Create ML, Natural Language, Foundation Models, Combine, Core Bluetooth, Core Motion, Multipeer Connectivity, StoreKit, CallKit, CryptoKit, LocalAuthentication, AuthenticationServices.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/apple-framework.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

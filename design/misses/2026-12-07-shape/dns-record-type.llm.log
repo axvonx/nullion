@@ -1,0 +1,276 @@
+--- gemini call, 16s, exit 0, prompt 1265 chars, stdout 3676 chars
+ecord type."},
+  {"guess": "0x2", "member": false, "name": "0x2", "tier": "", "why": "A hexadecimal number, not a named DNS resource record type."},
+  {"guess": "0x3", "member": false, "name": "0x3", "tier": "", "why": "A hexadecimal number, not a named DNS resource record type."},
+  {"guess": "0x4", "member": false, "name": "0x4", "tier": "", "why": "A hexadecimal number, not a named DNS resource record type."},
+  {"guess": "0x5", "member": false, "name": "0x5", "tier": "", "why": "A hexadecimal number, not a named DNS resource record type."},
+  {"guess": "0xF800-0xFBFF", "member": false, "name": "0xF800-0xFBFF", "tier": "", "why": "A hexadecimal range from an IANA registry table, not a DNS record type."},
+  {"guess": "0xFC00-0xFFFF", "member": false, "name": "0xFC00-0xFFFF", "tier": "", "why": "A hexadecimal range from an IANA registry table, not a DNS record type."},
+  {"guess": "0xFFFF", "member": false, "name": "0xFFFF", "tier": "", "why": "A hexadecimal value, not a named DNS resource record type."},
+  {"guess": "0xd098ea5e", "member": false, "name": "0xd098ea5e", "tier": "", "why": "A hexadecimal value, not a DNS resource record type."},
+  {"guess": "AFSDB RR Subtype", "member": false, "name": "AFSDB RR Subtype", "tier": "", "why": "A sub-registry parameter of the AFSDB record, not a DNS resource record type itself."},
+  {"guess": "AI 고지 사항", "member": false, "name": "AI 고지 사항", "tier": "", "why": "Korean text meaning AI notice, not a DNS resource record type."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1439 chars, stdout 4165 chars
+s", "tier": "", "why": "This is a website navigation label, not a DNS resource record type."},
+  {"guess": "CAA/caa-completed-template", "member": false, "name": "CAA/caa-completed-template", "tier": "", "why": "This is an IANA template path, not a DNS resource record type."},
+  {"guess": "CDS/cds-completed-template", "member": false, "name": "CDS/cds-completed-template", "tier": "", "why": "This is an IANA template path, not a DNS resource record type."},
+  {"guess": "CLA/cla-completed-template", "member": false, "name": "CLA/cla-completed-template", "tier": "", "why": "This is an IANA template path, not a DNS resource record type."},
+  {"guess": "Child Synchronization", "member": false, "name": "Child Synchronization", "tier": "", "why": "This is a descriptive phrase (for CSYNC), not a registered DNS resource record type."},
+  {"guess": "Cisco CIE DNS team", "member": false, "name": "Cisco CIE DNS team", "tier": "", "why": "This is a team name, not a DNS resource record type."},
+  {"guess": "Clippy Documentation", "member": false, "name": "Clippy Documentation", "tier": "", "why": "This refers to Rust linter documentation, not a DNS resource record type."},
+  {"guess": "Cloudflare", "member": false, "name": "Cloudflare", "tier": "", "why": "Cloudflare is a DNS and CDN provider, not a DNS resource record type."},
+  {"guess": "Constant/value", "member": false, "name": "Constant/value", "tier": "", "why": "This is a table column header, not a DNS resource record type."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1522 chars, stdout 4379 chars
+: "DOA/doa-completed-template", "member": false, "name": "DOA/doa-completed-template", "tier": "heisenbug", "why": "An IANA template path, not a DNS resource record type."},
+  {"guess": "DPRIVE working group", "member": false, "name": "DPRIVE working group", "tier": "heisenbug", "why": "An IETF working group, not a DNS resource record type."},
+  {"guess": "DSO Type Codes", "member": false, "name": "DSO Type Codes", "tier": "heisenbug", "why": "DNS Stateful Operations type codes, not a DNS resource record type."},
+  {"guess": "DSYNC/dsync-completed-template", "member": false, "name": "DSYNC/dsync-completed-template", "tier": "heisenbug", "why": "An IANA template path, not a DNS resource record type."},
+  {"guess": "Decimal", "member": false, "name": "Decimal", "tier": "heisenbug", "why": "A table column header or number format, not a DNS resource record type."},
+  {"guess": "Delegates", "member": false, "name": "Delegates", "tier": "heisenbug", "why": "Not a registered DNS resource record type."},
+  {"guess": "Digest Type Code", "member": false, "name": "Digest Type Code", "tier": "heisenbug", "why": "A record parameter field, not a DNS resource record type."},
+  {"guess": "Docs.rs", "member": false, "name": "Docs.rs", "tier": "heisenbug", "why": "A Rust documentation website, not a DNS resource record type."},
+  {"guess": "Documentation", "member": false, "name": "Documentation", "tier": "heisenbug", "why": "A generic term or table header, not a DNS resource record type."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1551 chars, stdout 4292 chars
+y": "An IANA registration template path rather than the HTTPS resource record type itself."},
+  {"guess": "Hide files", "member": false, "name": "Hide files", "tier": "", "why": "Not a DNS resource record type."},
+  {"guess": "Hugo Salgado", "member": false, "name": "Hugo Salgado", "tier": "", "why": "A person, not a DNS resource record type."},
+  {"guess": "IDN Repository", "member": false, "name": "IDN Repository", "tier": "", "why": "An IANA repository for internationalized domain names, not a resource record type."},
+  {"guess": "IETF Review", "member": false, "name": "IETF Review", "tier": "", "why": "An IANA registration policy, not a DNS resource record type."},
+  {"guess": "ILNP/l32-completed-template", "member": false, "name": "ILNP/l32-completed-template", "tier": "", "why": "An IANA registration template path rather than the L32 resource record type itself."},
+  {"guess": "ILNP/l64-completed-template", "member": false, "name": "ILNP/l64-completed-template", "tier": "", "why": "An IANA registration template path rather than the L64 resource record type itself."},
+  {"guess": "ILNP/lp-completed-template", "member": false, "name": "ILNP/lp-completed-template", "tier": "", "why": "An IANA registration template path rather than the LP resource record type itself."},
+  {"guess": "ILNP/nid-completed-template", "member": false, "name": "ILNP/nid-completed-template", "tier": "", "why": "An IANA registration template path rather than the NID resource record type itself."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1361 chars, stdout 4174 chars
+ss": "N_a6", "member": false, "name": "N_a6", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type A6."},
+  {"guess": "N_aaaa", "member": false, "name": "N_aaaa", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type AAAA."},
+  {"guess": "N_afsdb", "member": false, "name": "N_afsdb", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type AFSDB."},
+  {"guess": "N_amtrelay", "member": false, "name": "N_amtrelay", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type AMTRELAY."},
+  {"guess": "N_any", "member": false, "name": "N_any", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type ANY."},
+  {"guess": "N_apl", "member": false, "name": "N_apl", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type APL."},
+  {"guess": "N_atma", "member": false, "name": "N_atma", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type ATMA."},
+  {"guess": "N_axfr", "member": false, "name": "N_axfr", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type AXFR."},
+  {"guess": "N_brid", "member": false, "name": "N_brid", "tier": "off-by-one", "why": "An internal or prefixed identifier, not the registered DNS record type BRID."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1230 chars, stdout 4869 chars
+tps", "tier": "heisenbug", "why": "N_https is not a registered IANA DNS resource record type (the valid type is HTTPS without the N_ prefix)."},
+  {"guess": "N_ipn", "member": false, "name": "N_ipn", "tier": "heisenbug", "why": "N_ipn is not a registered IANA DNS resource record type (the valid type is IPN without the N_ prefix)."},
+  {"guess": "N_ipseckey", "member": false, "name": "N_ipseckey", "tier": "heisenbug", "why": "N_ipseckey is not a registered IANA DNS resource record type (the valid type is IPSECKEY without the N_ prefix)."},
+  {"guess": "N_isdn", "member": false, "name": "N_isdn", "tier": "heisenbug", "why": "N_isdn is not a registered IANA DNS resource record type (the valid type is ISDN without the N_ prefix)."},
+  {"guess": "N_ixfr", "member": false, "name": "N_ixfr", "tier": "heisenbug", "why": "N_ixfr is not a registered IANA DNS resource record type (the valid type is IXFR without the N_ prefix)."},
+  {"guess": "N_key", "member": false, "name": "N_key", "tier": "heisenbug", "why": "N_key is not a registered IANA DNS resource record type (the valid type is KEY without the N_ prefix)."},
+  {"guess": "N_kx", "member": false, "name": "N_kx", "tier": "heisenbug", "why": "N_kx is not a registered IANA DNS resource record type (the valid type is KX without the N_ prefix)."},
+  {"guess": "N_l32", "member": false, "name": "N_l32", "tier": "heisenbug", "why": "N_l32 is not a registered IANA DNS resource record type (the valid type is L32 without the N_ prefix)."}
+]
+
+
+--- gemini call, 20s, exit 0, prompt 1225 chars, stdout 3959 chars
+S RR type 56 for zone status and node information."},
+  {"guess": "N_ns", "member": true, "name": "NS", "tier": "off-by-one", "why": "Registered IANA DNS RR type 2 (RFC 1035) for authoritative name servers."},
+  {"guess": "N_nsap", "member": true, "name": "NSAP", "tier": "heisenbug", "why": "Registered IANA DNS RR type 22 (RFC 1706) for OSI NSAP addresses."},
+  {"guess": "N_nsapptr", "member": true, "name": "NSAP-PTR", "tier": "heisenbug", "why": "Registered IANA DNS RR type 23 (RFC 1706) for NSAP pointer records."},
+  {"guess": "N_nsec", "member": true, "name": "NSEC", "tier": "leak", "why": "Registered IANA DNS RR type 47 (RFC 4034) for DNSSEC Next Secure records."},
+  {"guess": "N_nsec3", "member": true, "name": "NSEC3", "tier": "race", "why": "Registered IANA DNS RR type 50 (RFC 5155) for hashed DNSSEC denial of existence."},
+  {"guess": "N_nsec3param", "member": true, "name": "NSEC3PARAM", "tier": "heisenbug", "why": "Registered IANA DNS RR type 51 (RFC 5155) for NSEC3 parameters."},
+  {"guess": "N_null", "member": true, "name": "NULL", "tier": "heisenbug", "why": "Registered IANA DNS RR type 10 (RFC 1035) for experimental null records."},
+  {"guess": "N_nxname", "member": true, "name": "NXNAME", "tier": "heisenbug", "why": "Registered IANA DNS RR type 128 for Compact Denial of Existence in DNSSEC."},
+  {"guess": "N_nxt", "member": true, "name": "NXT", "tier": "heisenbug", "why": "Registered IANA DNS RR type 30 (RFC 2535) for obsolete DNSSEC Next Domain records."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1249 chars, stdout 3950 chars
+enbug", "why": "Code identifier for the SVCB record, not a DNS record type itself."},
+  {"guess": "N_talink", "member": false, "name": "N_talink", "tier": "heisenbug", "why": "Code identifier for the TALINK record, not a DNS record type itself."},
+  {"guess": "N_tlsa", "member": false, "name": "N_tlsa", "tier": "heisenbug", "why": "Code identifier for the TLSA record, not a DNS record type itself."},
+  {"guess": "N_txt", "member": false, "name": "N_txt", "tier": "heisenbug", "why": "Code identifier for the TXT record, not a DNS record type itself."},
+  {"guess": "N_wallet", "member": false, "name": "N_wallet", "tier": "heisenbug", "why": "Code identifier for the WALLET record, not a DNS record type itself."},
+  {"guess": "N_wks", "member": false, "name": "N_wks", "tier": "heisenbug", "why": "Code identifier for the WKS record, not a DNS record type itself."},
+  {"guess": "N_x25", "member": false, "name": "N_x25", "tier": "heisenbug", "why": "Code identifier for the X25 record, not a DNS record type itself."},
+  {"guess": "N_zonemd", "member": false, "name": "N_zonemd", "tier": "heisenbug", "why": "Code identifier for the ZONEMD record, not a DNS record type itself."},
+  {"guess": "Name", "member": false, "name": "Name", "tier": "heisenbug", "why": "Not a registered IANA DNS resource record type."},
+  {"guess": "Net.DNSBase.Internal.Nat16", "member": false, "name": "Net.DNSBase.Internal.Nat16", "tier": "heisenbug", "why": "A Haskell module name, not a DNS record type."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1491 chars, stdout 4443 chars
+."},
+  {"guess": "Platform i686-unknown-linux-gnu", "member": false, "name": "Platform i686-unknown-linux-gnu", "tier": "heisenbug", "why": "A compiler/build target triple, not a DNS resource record type."},
+  {"guess": "Presentable", "member": false, "name": "Presentable", "tier": "heisenbug", "why": "A Haskell typeclass or generic word, not a DNS resource record type."},
+  {"guess": "Private use", "member": false, "name": "Private use", "tier": "heisenbug", "why": "An IANA allocation policy/reserved range label, not a registered DNS resource record type."},
+  {"guess": "Property Prefix", "member": false, "name": "Property Prefix", "tier": "heisenbug", "why": "A generic or registry term, not a DNS resource record type."},
+  {"guess": "Protocol Registries", "member": false, "name": "Protocol Registries", "tier": "heisenbug", "why": "An IANA navigation heading, not a DNS resource record type."},
+  {"guess": "Protocols", "member": false, "name": "Protocols", "tier": "heisenbug", "why": "A generic word or IANA heading, not a DNS resource record type."},
+  {"guess": "Public Technical Identifiers", "member": false, "name": "Public Technical Identifiers", "tier": "heisenbug", "why": "The organization operating IANA functions, not a DNS resource record type."},
+  {"guess": "RESINFO/resinfo-completed-template", "member": false, "name": "RESINFO/resinfo-completed-template", "tier": "heisenbug", "why": "An IANA registration template path rather than a DNS resource record type."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1278 chars, stdout 3207 chars
+se, "name": "RFC 2434", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2535", "member": false, "name": "RFC 2535", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2536", "member": false, "name": "RFC 2536", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2539", "member": false, "name": "RFC 2539", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2673", "member": false, "name": "RFC 2673", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2782", "member": false, "name": "RFC 2782", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2874", "member": false, "name": "RFC 2874", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2930", "member": false, "name": "RFC 2930", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 2931", "member": false, "name": "RFC 2931", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 3110", "member": false, "name": "RFC 3110", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 3123", "member": false, "name": "RFC 3123", "why": "An RFC document number, not a DNS resource record type."},
+  {"guess": "RFC 3225", "member": false, "name": "RFC 3225", "why": "An RFC document number, not a DNS resource record type."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1276 chars, stdout 3828 chars
+": false, "name": "RFC 4398", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 4431", "member": false, "name": "RFC 4431", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 4701", "member": false, "name": "RFC 4701", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 4949", "member": false, "name": "RFC 4949", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5001", "member": false, "name": "RFC 5001", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5026", "member": false, "name": "RFC 5026", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5155", "member": false, "name": "RFC 5155", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5198", "member": false, "name": "RFC 5198", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5509", "member": false, "name": "RFC 5509", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."},
+  {"guess": "RFC 5518", "member": false, "name": "RFC 5518", "tier": null, "why": "An RFC document number, not a registered DNS resource record type."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1276 chars, stdout 4379 chars
+ "why": "RFC 6895 is an IETF document number (DNS IANA Considerations), not a DNS resource record type."},
+  {"guess": "RFC 6975", "member": false, "name": "RFC 6975", "tier": null, "why": "RFC 6975 is an IETF document number, not a DNS resource record type."},
+  {"guess": "RFC 7043", "member": false, "name": "RFC 7043", "tier": null, "why": "RFC 7043 is an IETF document number (which defines EUI48/EUI64), not a DNS resource record type itself."},
+  {"guess": "RFC 7208", "member": false, "name": "RFC 7208", "tier": null, "why": "RFC 7208 is an IETF document number (Sender Policy Framework), not a DNS resource record type."},
+  {"guess": "RFC 7314", "member": false, "name": "RFC 7314", "tier": null, "why": "RFC 7314 is an IETF document number, not a DNS resource record type."},
+  {"guess": "RFC 7344", "member": false, "name": "RFC 7344", "tier": null, "why": "RFC 7344 is an IETF document number (which defines CDS/CDNSKEY), not a DNS resource record type itself."},
+  {"guess": "RFC 7477", "member": false, "name": "RFC 7477", "tier": null, "why": "RFC 7477 is an IETF document number (which defines CSYNC), not a DNS resource record type itself."},
+  {"guess": "RFC 7553", "member": false, "name": "RFC 7553", "tier": null, "why": "RFC 7553 is an IETF document number (which defines URI), not a DNS resource record type itself."},
+  {"guess": "RFC 7566", "member": false, "name": "RFC 7566", "tier": null, "why": "RFC 7566 is an IETF document number, not a DNS resource record type."}
+]
+
+
+--- gemini call, 2s, exit 3, prompt 1276 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"a5044d1e-ba04-483b-8c37-2a4082ced4cc-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"a5044d1e-ba04-483b-8c37-2a4082ced4cc-1-2008"}
+--- haiku call, 23s, exit 0, prompt 1612 chars, stdout 3870 chars
+": "TYPE 2 is the registered number for the NS record."},
+{"guess": "0x3", "member": true, "unsure": false, "name": "MD", "tier": "heisenbug", "why": "TYPE 3 is the registered number for the obsolete MD record."},
+{"guess": "0x4", "member": true, "unsure": false, "name": "MF", "tier": "heisenbug", "why": "TYPE 4 is the registered number for the obsolete MF record."},
+{"guess": "0x5", "member": true, "unsure": false, "name": "CNAME", "tier": "off-by-one", "why": "TYPE 5 is the registered number for the CNAME record."},
+{"guess": "0xF800-0xFBFF", "member": false, "unsure": false, "name": "0xF800-0xFBFF", "tier": "", "why": "A range of unassigned TYPE numbers, not a record type."},
+{"guess": "0xFC00-0xFFFF", "member": false, "unsure": false, "name": "0xFC00-0xFFFF", "tier": "", "why": "A range of TYPE numbers, not a single record type."},
+{"guess": "0xFFFF", "member": false, "unsure": false, "name": "0xFFFF", "tier": "", "why": "TYPE 65535 is reserved in the IANA registry."},
+{"guess": "0xd098ea5e", "member": false, "unsure": false, "name": "0xd098ea5e", "tier": "", "why": "Exceeds the 16-bit TYPE range, so it cannot be a registered record type."},
+{"guess": "AFSDB RR Subtype", "member": false, "unsure": false, "name": "AFSDB RR Subtype", "tier": "", "why": "This names a subtype field of the AFSDB record, not a record type."},
+{"guess": "AI 고지 사항", "member": false, "unsure": false, "name": "AI 고지 사항", "tier": "", "why": "Korean for 'AI notice', which is not a DNS record type."}]
+stderr: usage: 2454 in, 5417 out
+--- haiku call, 15s, exit 0, prompt 1786 chars, stdout 4227 chars
+not a DNS record type."}, {"guess": "CAA/caa-completed-template", "member": false, "unsure": false, "name": "CAA/caa-completed-template", "tier": "", "why": "CAA is a real RR type (257), but this guess carries pasted template page text."}, {"guess": "CDS/cds-completed-template", "member": false, "unsure": false, "name": "CDS/cds-completed-template", "tier": "", "why": "CDS is a real RR type (59), but this guess carries pasted template page text."}, {"guess": "CLA/cla-completed-template", "member": false, "unsure": true, "name": "CLA/cla-completed-template", "tier": "heisenbug", "why": "I do not recognise CLA as a registered RR type, and the template suffix is page text."}, {"guess": "Child Synchronization", "member": false, "unsure": false, "name": "Child Synchronization", "tier": "", "why": "A concept behind CSYNC, not the record type name itself."}, {"guess": "Cisco CIE DNS team", "member": false, "unsure": false, "name": "Cisco CIE DNS team", "tier": "", "why": "A team name, not a record type."}, {"guess": "Clippy Documentation", "member": false, "unsure": false, "name": "Clippy Documentation", "tier": "", "why": "A Rust linter documentation page, not a DNS record type."}, {"guess": "Cloudflare", "member": false, "unsure": false, "name": "Cloudflare", "tier": "", "why": "A company name, not a record type."}, {"guess": "Constant/value", "member": false, "unsure": false, "name": "Constant/value", "tier": "", "why": "A programming or documentation label, not a record type."}]
+stderr: usage: 2451 in, 3470 out
+--- haiku call, 17s, exit 0, prompt 1869 chars, stdout 4531 chars
+ted-template", "tier": "", "why": "This is an IANA registration template slug, not a record type name."},
+{"guess": "DPRIVE working group", "member": false, "unsure": false, "name": "DPRIVE working group", "tier": "", "why": "This is an IETF working group, not a record type."},
+{"guess": "DSO Type Codes", "member": false, "unsure": false, "name": "DSO Type Codes", "tier": "", "why": "This is an IANA registry of DSO type codes, not a record type."},
+{"guess": "DSYNC/dsync-completed-template", "member": false, "unsure": false, "name": "DSYNC/dsync-completed-template", "tier": "", "why": "This is copied IANA template page text, not a bare record type name."},
+{"guess": "Decimal", "member": false, "unsure": false, "name": "Decimal", "tier": "", "why": "Decimal is a numeric format, not a DNS record type."},
+{"guess": "Delegates", "member": false, "unsure": false, "name": "Delegates", "tier": "", "why": "Delegates are a programming construct, not a DNS record type."},
+{"guess": "Digest Type Code", "member": false, "unsure": false, "name": "Digest Type Code", "tier": "", "why": "This describes DS digest type codes, a field rather than a record type."},
+{"guess": "Docs.rs", "member": false, "unsure": false, "name": "Docs.rs", "tier": "", "why": "Docs.rs is a documentation website for Rust crates, not a DNS record type."},
+{"guess": "Documentation", "member": false, "unsure": false, "name": "Documentation", "tier": "", "why": "Documentation is a generic term, not a DNS record type."}]
+stderr: usage: 2521 in, 4355 out
+--- haiku call, 14s, exit 0, prompt 1898 chars, stdout 4407 chars
+, "why": "HTTPS is a registered DNS RR type (TYPE 65) defined in RFC 9460."}, {"guess": "Hide files", "member": false, "unsure": false, "name": "Hide files", "tier": "", "why": "A file-manager action, not a DNS record type."}, {"guess": "Hugo Salgado", "member": false, "unsure": false, "name": "Hugo Salgado", "tier": "", "why": "A person, not a record type."}, {"guess": "IDN Repository", "member": false, "unsure": false, "name": "IDN Repository", "tier": "", "why": "An IANA registry of internationalised domain name tables, not a record type."}, {"guess": "IETF Review", "member": false, "unsure": false, "name": "IETF Review", "tier": "", "why": "An IANA registration policy, not a record type."}, {"guess": "ILNP/l32-completed-template", "member": true, "unsure": false, "name": "L32", "tier": "race", "why": "L32 is a registered DNS RR type (TYPE 105) from the ILNP specification in RFC 6742."}, {"guess": "ILNP/l64-completed-template", "member": true, "unsure": false, "name": "L64", "tier": "race", "why": "L64 is a registered DNS RR type (TYPE 106) from the ILNP specification in RFC 6742."}, {"guess": "ILNP/lp-completed-template", "member": true, "unsure": false, "name": "LP", "tier": "race", "why": "LP is a registered DNS RR type (TYPE 107) from the ILNP specification in RFC 6742."}, {"guess": "ILNP/nid-completed-template", "member": true, "unsure": false, "name": "NID", "tier": "race", "why": "NID is a registered DNS RR type (TYPE 104) from the ILNP specification in RFC 6742."}]
+stderr: usage: 2502 in, 3628 out
+--- haiku call, 20s, exit 0, prompt 1708 chars, stdout 4412 chars
+record type (TYPE 38) with the stray N_ prefix removed."},{"guess": "N_aaaa", "member": true, "unsure": false, "name": "AAAA", "tier": "npe", "why": "The IPv6 address record AAAA (TYPE 28), with the stray N_ prefix removed."},{"guess": "N_afsdb", "member": true, "unsure": false, "name": "AFSDB", "tier": "leak", "why": "The AFS database location record AFSDB (TYPE 18), with the stray N_ prefix removed."},{"guess": "N_amtrelay", "member": true, "unsure": false, "name": "AMTRELAY", "tier": "heisenbug", "why": "The AMT relay discovery record AMTRELAY (TYPE 260), with the stray N_ prefix removed."},{"guess": "N_any", "member": true, "unsure": false, "name": "ANY", "tier": "npe", "why": "The ANY query type (TYPE 255) in the registry, with the stray N_ prefix removed."},{"guess": "N_apl", "member": true, "unsure": false, "name": "APL", "tier": "race", "why": "The address prefix list record APL (TYPE 42), with the stray N_ prefix removed."},{"guess": "N_atma", "member": true, "unsure": false, "name": "ATMA", "tier": "heisenbug", "why": "The obsolete ATM address record ATMA (TYPE 34), with the stray N_ prefix removed."},{"guess": "N_axfr", "member": true, "unsure": false, "name": "AXFR", "tier": "leak", "why": "The zone transfer query type AXFR (TYPE 252), with the stray N_ prefix removed."},{"guess": "N_brid", "member": false, "unsure": true, "name": "BRID", "tier": "race", "why": "I cannot confirm a registered BRID TYPE number in the IANA DNS registry, so a reviewer should check."}]
+stderr: usage: 2438 in, 4577 out
+--- haiku call, 16s, exit 0, prompt 1577 chars, stdout 4593 chars
+gistered DNS record type (TYPE 55, RFC 8005) for Host Identity Protocol data."},{"guess": "N_https", "member": true, "unsure": false, "name": "HTTPS", "tier": "npe", "why": "HTTPS is a registered DNS record type (TYPE 65, RFC 9460) for HTTPS service binding."},{"guess": "N_ipn", "member": false, "unsure": false, "name": "N_ipn", "tier": "", "why": "IPN is not a registered DNS record type in the IANA DNS parameters registry."},{"guess": "N_ipseckey", "member": true, "unsure": false, "name": "IPSECKEY", "tier": "race", "why": "IPSECKEY is a registered DNS record type (TYPE 45, RFC 4025) for IPsec keying material."},{"guess": "N_isdn", "member": true, "unsure": false, "name": "ISDN", "tier": "race", "why": "ISDN is a registered DNS record type (TYPE 20, RFC 1183) for ISDN address data."},{"guess": "N_ixfr", "member": true, "unsure": false, "name": "IXFR", "tier": "leak", "why": "IXFR is a registered DNS query type (TYPE 251, RFC 1995) for incremental zone transfer."},{"guess": "N_key", "member": true, "unsure": false, "name": "KEY", "tier": "race", "why": "KEY is a registered DNS record type (TYPE 25, RFC 2535) for public keys."},{"guess": "N_kx", "member": true, "unsure": false, "name": "KX", "tier": "race", "why": "KX is a registered DNS record type (TYPE 36, RFC 2230) for key exchanger data."},{"guess": "N_l32", "member": true, "unsure": false, "name": "L32", "tier": "race", "why": "L32 is a registered DNS record type (TYPE 105, RFC 6742) for 32-bit locator values in ILNP."}]
+stderr: usage: 2397 in, 3971 out
+--- haiku call, 17s, exit 0, prompt 1572 chars, stdout 4499 chars
+guess": "N_nsap", "member": true, "unsure": false, "name": "NSAP", "tier": "race", "why": "NSAP is a registered DNS type (22) for OSI network service access point addresses, per RFC 1706."}, {"guess": "N_nsapptr", "member": true, "unsure": false, "name": "NSAP-PTR", "tier": "heisenbug", "why": "NSAP-PTR is a registered DNS type (23) for reverse NSAP lookups, per RFC 1706."}, {"guess": "N_nsec", "member": true, "unsure": false, "name": "NSEC", "tier": "leak", "why": "NSEC is a registered DNS type (47) for authenticated denial of existence, per RFC 4034."}, {"guess": "N_nsec3", "member": true, "unsure": false, "name": "NSEC3", "tier": "race", "why": "NSEC3 is a registered DNS type (50) for hashed denial of existence, per RFC 5155."}, {"guess": "N_nsec3param", "member": true, "unsure": false, "name": "NSEC3PARAM", "tier": "heisenbug", "why": "NSEC3PARAM is a registered DNS type (51) for NSEC3 zone parameters, per RFC 5155."}, {"guess": "N_null", "member": true, "unsure": false, "name": "NULL", "tier": "leak", "why": "NULL is a registered DNS type (10) for experimental null data, per RFC 1035."}, {"guess": "N_nxname", "member": true, "unsure": false, "name": "NXNAME", "tier": "heisenbug", "why": "NXNAME is a registered DNS type (128) used as a pseudo-record for nonexistent names, in the IANA registry."}, {"guess": "N_nxt", "member": true, "unsure": false, "name": "NXT", "tier": "heisenbug", "why": "NXT is an obsolete registered DNS type (30) for next-name denial, per RFC 2535."}]
+stderr: usage: 2397 in, 4296 out
+--- haiku call, 18s, exit 0, prompt 1596 chars, stdout 4308 chars
+ber": true, "unsure": false, "name": "TALINK", "tier": "race", "why": "TALINK is registered as TYPE 58 in the IANA registry (historical trust anchor link)."}, {"guess": "N_tlsa", "member": true, "unsure": false, "name": "TLSA", "tier": "leak", "why": "TLSA is registered as TYPE 52 in the IANA registry (RFC 6698, DANE)."}, {"guess": "N_txt", "member": true, "unsure": false, "name": "TXT", "tier": "off-by-one", "why": "TXT is registered as TYPE 16 in the IANA registry (RFC 1035)."}, {"guess": "N_wallet", "member": true, "unsure": false, "name": "WALLET", "tier": "heisenbug", "why": "WALLET is registered as TYPE 262 in the IANA registry."}, {"guess": "N_wks", "member": true, "unsure": false, "name": "WKS", "tier": "race", "why": "WKS is registered as TYPE 11 in the IANA registry (RFC 1035, well-known services)."}, {"guess": "N_x25", "member": true, "unsure": false, "name": "X25", "tier": "race", "why": "X25 is registered as TYPE 19 in the IANA registry (RFC 1183)."}, {"guess": "N_zonemd", "member": true, "unsure": false, "name": "ZONEMD", "tier": "race", "why": "ZONEMD is registered as TYPE 63 in the IANA registry (RFC 8976)."}, {"guess": "Name", "member": false, "unsure": false, "name": "Name", "tier": null, "why": "Name is a plain word, not a registered DNS record type."}, {"guess": "Net.DNSBase.Internal.Nat16", "member": false, "unsure": false, "name": "Net.DNSBase.Internal.Nat16", "tier": null, "why": "This is a code identifier, not a DNS record type in the IANA registry."}]
+stderr: usage: 2409 in, 4254 out
+--- haiku call, 10s, exit 0, prompt 1838 chars, stdout 4398 chars
+his is a generic word, not a DNS record type."}, {"guess": "Platform i686-unknown-linux-gnu", "member": false, "unsure": false, "name": "Platform i686-unknown-linux-gnu", "tier": "", "why": "This is a compiler target triple, not a DNS record type."}, {"guess": "Presentable", "member": false, "unsure": false, "name": "Presentable", "tier": "", "why": "This is an ordinary word with no DNS record type meaning."}, {"guess": "Private use", "member": false, "unsure": false, "name": "Private use", "tier": "", "why": "This is an IANA section name for unassigned values, not a record type."}, {"guess": "Property Prefix", "member": false, "unsure": false, "name": "Property Prefix", "tier": "", "why": "This is not a DNS record type."}, {"guess": "Protocol Registries", "member": false, "unsure": false, "name": "Protocol Registries", "tier": "", "why": "This is an IANA registry heading, not a record type."}, {"guess": "Protocols", "member": false, "unsure": false, "name": "Protocols", "tier": "", "why": "This is a generic word, not a DNS record type."}, {"guess": "Public Technical Identifiers", "member": false, "unsure": false, "name": "Public Technical Identifiers", "tier": "", "why": "This is an IANA-related phrase, not a DNS record type."}, {"guess": "RESINFO/resinfo-completed-template", "member": false, "unsure": false, "name": "RESINFO/resinfo-completed-template", "tier": "", "why": "This is an IANA registration template name; the actual type is RESINFO, but the guess is page text."}]
+stderr: usage: 2482 in, 2543 out
+--- haiku call, 9s, exit 0, prompt 1625 chars, stdout 3818 chars
+", "member": false, "unsure": false, "name": "RFC 2536", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2539", "member": false, "unsure": false, "name": "RFC 2539", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2673", "member": false, "unsure": false, "name": "RFC 2673", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2782", "member": false, "unsure": false, "name": "RFC 2782", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2874", "member": false, "unsure": false, "name": "RFC 2874", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2930", "member": false, "unsure": false, "name": "RFC 2930", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 2931", "member": false, "unsure": false, "name": "RFC 2931", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 3110", "member": false, "unsure": false, "name": "RFC 3110", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 3123", "member": false, "unsure": false, "name": "RFC 3123", "tier": null, "why": "An RFC number names a document, not a record type."}, {"guess": "RFC 3225", "member": false, "unsure": false, "name": "RFC 3225", "tier": null, "why": "An RFC number names a document, not a record type."}]
+stderr: usage: 2430 in, 2140 out
+--- haiku call, 23s, exit 0, prompt 1623 chars, stdout 4689 chars
+tier": "race", "why": "RFC 4701 defines the DHCID resource record for encoding DHCP information, registered as type 49."},{"guess": "RFC 4949", "member": false, "unsure": false, "name": "RFC 4949", "tier": "", "why": "RFC 4949 is the Internet Security Glossary and is not a DNS document."},{"guess": "RFC 5001", "member": false, "unsure": false, "name": "RFC 5001", "tier": "", "why": "RFC 5001 defines the NSID EDNS option, which is not a resource record type."},{"guess": "RFC 5026", "member": false, "unsure": true, "name": "RFC 5026", "tier": "heisenbug", "why": "I cannot confidently recall RFC 5026's subject, so a reviewer should check whether it defines a DNS record type."},{"guess": "RFC 5155", "member": true, "unsure": false, "name": "NSEC3", "tier": "race", "why": "RFC 5155 defines the NSEC3 and NSEC3PARAM DNSSEC record types, registered as types 50 and 51."},{"guess": "RFC 5198", "member": false, "unsure": false, "name": "RFC 5198", "tier": "", "why": "RFC 5198 specifies the Unicode format for network interchange and is not a DNS document."},{"guess": "RFC 5509", "member": false, "unsure": true, "name": "RFC 5509", "tier": "heisenbug", "why": "I cannot confidently recall RFC 5509's subject, so a reviewer should check whether it defines a DNS record type."},{"guess": "RFC 5518", "member": false, "unsure": true, "name": "RFC 5518", "tier": "heisenbug", "why": "I cannot confidently recall RFC 5518's subject, so a reviewer should check whether it defines a DNS record type."}]
+stderr: usage: 2430 in, 5636 out
+--- haiku call, 26s, exit 0, prompt 1623 chars, stdout 4704 chars
+nsure": false, "name": "RFC 6975", "tier": null, "why": "RFC 6975 covers DNSSEC algorithm signalling and defines no record type."},
+{"guess": "RFC 7043", "member": false, "unsure": true, "name": "EUI48", "tier": "heisenbug", "why": "RFC 7043 defines the EUI48 and EUI64 record types; reviewer to decide whether an RFC citation counts."},
+{"guess": "RFC 7208", "member": false, "unsure": true, "name": "SPF", "tier": "leak", "why": "RFC 7208 deprecates the SPF record type (type 99) from RFC 4408; reviewer to decide whether an RFC citation counts."},
+{"guess": "RFC 7314", "member": false, "unsure": true, "name": "RFC 7314", "tier": "heisenbug", "why": "I cannot confirm the subject of RFC 7314 or whether it defines a record type."},
+{"guess": "RFC 7344", "member": false, "unsure": true, "name": "CDS", "tier": "race", "why": "RFC 7344 defines the CDS and CDNSKEY record types; reviewer to decide whether an RFC citation counts."},
+{"guess": "RFC 7477", "member": false, "unsure": true, "name": "CSYNC", "tier": "heisenbug", "why": "RFC 7477 defines the CSYNC record type; reviewer to decide whether an RFC citation counts."},
+{"guess": "RFC 7553", "member": false, "unsure": true, "name": "URI", "tier": "race", "why": "RFC 7553 defines the URI record type; reviewer to decide whether an RFC citation counts."},
+{"guess": "RFC 7566", "member": false, "unsure": true, "name": "RFC 7566", "tier": "heisenbug", "why": "I cannot confirm the subject of RFC 7566 or whether it defines a record type."}]
+stderr: usage: 2430 in, 6113 out
+--- haiku call, 18s, exit 0, prompt 1623 chars, stdout 4188 chars
+"member": false, "unsure": false, "name": "RFC 8555", "tier": "", "why": "RFC 8555 is the ACME protocol and defines no DNS record type."}, {"guess": "RFC 8572", "member": false, "unsure": true, "name": "RFC 8572", "tier": "race", "why": "I cannot confirm whether RFC 8572 defines a DNS record type."}, {"guess": "RFC 8656", "member": false, "unsure": false, "name": "RFC 8656", "tier": "", "why": "RFC 8656 is the TURN protocol and is not a DNS record type."}, {"guess": "RFC 8659", "member": true, "unsure": false, "name": "CAA", "tier": "leak", "why": "RFC 8659 defines the CAA (Certification Authority Authorization) record type (TYPE 257)."}, {"guess": "RFC 8749", "member": false, "unsure": true, "name": "RFC 8749", "tier": "race", "why": "I cannot confirm whether RFC 8749 defines a DNS record type."}, {"guess": "RFC 8764", "member": false, "unsure": false, "name": "RFC 8764", "tier": "", "why": "RFC 8764 covers DNS-based service discovery for CalDAV/CardDAV using existing record types."}, {"guess": "RFC 8765", "member": false, "unsure": true, "name": "RFC 8765", "tier": "race", "why": "I cannot confirm whether RFC 8765 defines a DNS record type."}, {"guess": "RFC 8767", "member": false, "unsure": false, "name": "RFC 8767", "tier": "", "why": "RFC 8767 covers resolver serve-stale behaviour and defines no record type."}, {"guess": "RFC 8777", "member": false, "unsure": true, "name": "RFC 8777", "tier": "race", "why": "I cannot confirm whether RFC 8777 defines a DNS record type."}]
+stderr: usage: 2430 in, 4321 out
+--- haiku call, 9s, exit 0, prompt 1651 chars, stdout 4214 chars
+guess": "RFC 9704", "member": false, "unsure": false, "name": "RFC 9704", "tier": null, "why": "An RFC number, not a registered DNS record type name."}, {"guess": "RFC 9824", "member": false, "unsure": false, "name": "RFC 9824", "tier": null, "why": "An RFC number, not a registered DNS record type name."}, {"guess": "RFC 9859", "member": false, "unsure": false, "name": "RFC 9859", "tier": null, "why": "An RFC number, not a registered DNS record type name."}, {"guess": "RFC 9886", "member": false, "unsure": false, "name": "RFC 9886", "tier": null, "why": "An RFC number, not a registered DNS record type name."}, {"guess": "RFC 9989", "member": false, "unsure": false, "name": "RFC 9989", "tier": null, "why": "An RFC number, not a registered DNS record type name."}, {"guess": "RFC Errata 3604", "member": false, "unsure": false, "name": "RFC Errata 3604", "tier": null, "why": "An errata report reference, not a registered DNS record type name."}, {"guess": "RFC Errata 4924", "member": false, "unsure": false, "name": "RFC Errata 4924", "tier": null, "why": "An errata report reference, not a registered DNS record type name."}, {"guess": "RFC Errata 4927", "member": false, "unsure": false, "name": "RFC Errata 4927", "tier": null, "why": "An errata report reference, not a registered DNS record type name."}, {"guess": "RFC Errata 4928", "member": false, "unsure": false, "name": "RFC Errata 4928", "tier": null, "why": "An errata report reference, not a registered DNS record type name."}]
+stderr: usage: 2442 in, 2202 out
+--- haiku call, 15s, exit 0, prompt 1843 chars, stdout 4490 chars
+: "A programming language, not a DNS record type."}, {"guess": "Rust Rust website", "member": false, "unsure": false, "name": "Rust Rust website", "tier": null, "why": "Not a DNS record type."}, {"guess": "Rust by Example", "member": false, "unsure": false, "name": "Rust by Example", "tier": null, "why": "A Rust learning resource, not a DNS record type."}, {"guess": "Rust website", "member": false, "unsure": false, "name": "Rust website", "tier": null, "why": "Not a DNS record type."}, {"guess": "Rustdoc JSON", "member": false, "unsure": false, "name": "Rustdoc JSON", "tier": null, "why": "A Rust documentation output format, not a DNS record type."}, {"guess": "SMIMEA/smimea-completed-template", "member": false, "unsure": false, "name": "SMIMEA/smimea-completed-template", "tier": null, "why": "Page text copied from the registry's template column; the underlying type SMIMEA is real but the guess is not a bare type name."}, {"guess": "SVCB/svcb-completed-template", "member": false, "unsure": false, "name": "SVCB/svcb-completed-template", "tier": null, "why": "Page text copied from the registry's template column; the underlying type SVCB is real but the guess is not a bare type name."}, {"guess": "Sam Weiler", "member": false, "unsure": false, "name": "Sam Weiler", "tier": null, "why": "A person's name, not a DNS record type."}, {"guess": "Sara Dickinson", "member": false, "unsure": false, "name": "Sara Dickinson", "tier": null, "why": "A person's name, not a DNS record type."}]
+stderr: usage: 2497 in, 3650 out
+--- haiku call, 18s, exit 0, prompt 1854 chars, stdout 4135 chars
+al type."},{"guess": "URIs", "member": true, "unsure": false, "name": "URI", "tier": "leak", "why": "Plural of the URI resource record type (TYPE 256) in the IANA registry."},{"guess": "Unassigned", "member": false, "unsure": false, "name": "Unassigned", "tier": "", "why": "Registry status label, not a record type."},{"guess": "Underscored and Globally Scoped DNS Node Names", "member": false, "unsure": false, "name": "Underscored and Globally Scoped DNS Node Names", "tier": "", "why": "RFC title (page text), not a record type."},{"guess": "VTX 1 Wire Specification", "member": false, "unsure": false, "name": "VTX 1 Wire Specification", "tier": "", "why": "Document or reference title, not a DNS record type."},{"guess": "Value", "member": false, "unsure": false, "name": "Value", "tier": "", "why": "Generic column header, not a record type."},{"guess": "Version", "member": false, "unsure": false, "name": "Version", "tier": "", "why": "Generic column header, not a record type."},{"guess": "Version 1-239", "member": false, "unsure": false, "name": "Version 1-239", "tier": "", "why": "Number range text, not a record type."},{"guess": "Version 240-254", "member": false, "unsure": false, "name": "Version 240-254", "tier": "", "why": "Number range text, not a record type."},{"guess": "WALLET/wallet-completed-template", "member": false, "unsure": false, "name": "WALLET/wallet-completed-template", "tier": "", "why": "Registry link path (page text), though WALLET itself is a real type."}]
+stderr: usage: 2457 in, 4240 out
+--- haiku call, 15s, exit 0, prompt 1794 chars, stdout 3931 chars
+"unsure": false, "name": "bit 10", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 11", "member": false, "unsure": false, "name": "bit 11", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 5", "member": false, "unsure": false, "name": "bit 5", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 6", "member": false, "unsure": false, "name": "bit 6", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 7", "member": false, "unsure": false, "name": "bit 7", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 8", "member": false, "unsure": false, "name": "bit 8", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "bit 9", "member": false, "unsure": false, "name": "bit 9", "tier": "", "why": "A bit position, not a record type."},
+{"guess": "cie-eng.dns-team&cisco.com", "member": false, "unsure": false, "name": "cie-eng.dns-team&cisco.com", "tier": "", "why": "Looks like an email address or contact, not a record type."},
+{"guess": "class.rs", "member": false, "unsure": false, "name": "class.rs", "tier": "", "why": "A domain-like string, not a record type."},
+{"guess": "coo", "member": false, "unsure": false, "name": "coo", "tier": "", "why": "Not a recognised DNS record type."},
+{"guess": "cryptographic message digest", "member": false, "unsure": false, "name": "cryptographic message digest", "tier": "", "why": "A generic description, not a record type."}]
+stderr: usage: 2471 in, 3610 out
+--- haiku call, 13s, exit 0, prompt 1954 chars, stdout 4631 chars
+, "member": false, "unsure": false, "name": "draft-ietf-deleg-10", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-ietf-deleg-11", "member": false, "unsure": false, "name": "draft-ietf-deleg-11", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-ietf-deleg-12", "member": false, "unsure": false, "name": "draft-ietf-deleg-12", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-ietf-dnsop-delext-08", "member": false, "unsure": false, "name": "draft-ietf-dnsop-delext-08", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-johnson-dns-ipn-cla-07", "member": false, "unsure": false, "name": "draft-johnson-dns-ipn-cla-07", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-muks-dns-ede-rate-limited-02", "member": false, "unsure": false, "name": "draft-muks-dns-ede-rate-limited-02", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-muks-dns-filtering-05", "member": false, "unsure": false, "name": "draft-muks-dns-filtering-05", "tier": null, "why": "An Internet-Draft document identifier, not a record type."},
+{"guess": "draft-toco-abiz-dns-00", "member": false, "unsure": false, "name": "draft-toco-abiz-dns-00", "tier": null, "why": "An Internet-Draft document identifier, not a record type."}]
+stderr: usage: 2589 in, 3347 out
+--- haiku call, 18s, exit 0, prompt 1831 chars, stdout 4243 chars
+ddress in RP-record notation, not a record type."}, {"guess": "mod.rs", "member": false, "unsure": false, "name": "mod.rs", "tier": null, "why": "A Rust source filename, not a record type."}, {"guess": "nsec3.rs", "member": false, "unsure": false, "name": "nsec3.rs", "tier": null, "why": "A Rust source filename; NSEC3 is a real type but this is not its name."}, {"guess": "nslookup", "member": false, "unsure": false, "name": "nslookup", "tier": null, "why": "A DNS query tool, not a record type."}, {"guess": "opcode.rs", "member": false, "unsure": false, "name": "opcode.rs", "tier": null, "why": "A Rust source filename, not a record type."}, {"guess": "opportunistic encryption", "member": false, "unsure": false, "name": "opportunistic encryption", "tier": null, "why": "A concept, not a record type."}, {"guess": "opt.rs", "member": false, "unsure": false, "name": "opt.rs", "tier": null, "why": "A Rust source filename; OPT is a real type but this is not its name."}, {"guess": "otto.moerbeek&powerdns.com", "member": false, "unsure": false, "name": "otto.moerbeek&powerdns.com", "tier": null, "why": "An email address in RP-record notation, not a record type."}, {"guess": "paul.hoffman&icann.org", "member": false, "unsure": false, "name": "paul.hoffman&icann.org", "tier": null, "why": "An email address in RP-record notation, not a record type."}, {"guess": "permanent", "member": false, "unsure": false, "name": "permanent", "tier": null, "why": "An ordinary word, not a record type."}]
+stderr: usage: 2500 in, 4271 out
+--- haiku call, 13s, exit 0, prompt 1712 chars, stdout 3517 chars
+nsure": false, "name": "ty", "tier": "", "why": "A fragment with no matching registered record type."}, {"guess": "version", "member": false, "unsure": false, "name": "version", "tier": "", "why": "Used as a CHAOS-class query name (version.bind), not a record type."}, {"guess": "weiler+iana&tislabs.com", "member": false, "unsure": false, "name": "weiler+iana&tislabs.com", "tier": "", "why": "An email address from registry contact data, not a record type."}, {"guess": "willem&nlnetlabs.nl", "member": false, "unsure": false, "name": "willem&nlnetlabs.nl", "tier": "", "why": "An email address from registry contact data, not a record type."}, {"guess": "wolfgang&cisco.com", "member": false, "unsure": false, "name": "wolfgang&cisco.com", "tier": "", "why": "An email address from registry contact data, not a record type."}, {"guess": "wouter&nlnetlabs.nl", "member": false, "unsure": false, "name": "wouter&nlnetlabs.nl", "tier": "", "why": "An email address from registry contact data, not a record type."}, {"guess": "x86_64-unknown-linux-gnu", "member": false, "unsure": false, "name": "x86_64-unknown-linux-gnu", "tier": "", "why": "A Rust/GNU target triple, not a DNS record type."}, {"guess": "zones", "member": false, "unsure": false, "name": "zones", "tier": "", "why": "Refers to DNS zones, not a record type."}, {"guess": "Ólafur Guðmundsson", "member": false, "unsure": false, "name": "Ólafur Guðmundsson", "tier": "", "why": "A person's name (a DNSSEC author), not a record type."}]
+stderr: usage: 2421 in, 3071 out

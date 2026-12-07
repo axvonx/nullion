@@ -1,0 +1,281 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## windows-service · Name a Windows service
+- -all · ×1
+- -atos · ×1
+- -auto · ×1
+- -baf · ×1
+- -bscb · ×1
+- -bscc · ×1
+- -bscr · ×1
+- -copy · ×1
+- -css · ×1
+- -default · ×1
+- -devl · ×1
+- -diag · ×1
+- -diagf · ×1
+- -dry · ×1
+- -help · ×1
+- -lcsc File.csv · ×1
+- -log · ×1
+- -log File.log · ×1
+- -min · ×1
+- -safe · ×1
+- -sas · ×1
+- -sbc · ×1
+- -sds · ×1
+- -sech · ×1
+- -secp · ×1
+- -sic · ×1
+- -snis · ×1
+- -sss · ×1
+- -sxb · ×1
+- -tweaked · ×1
+- -usc · ×1
+- -use · ×1
+- /r/PowerShell · ×1
+- 1,499 Commits · ×1
+- 1. GS Auto Clicker · ×1
+- 10. Unlocker · ×1
+- 2. Macrium Reflect FREE Edition · ×1
+- 3. MusicBee · ×1
+- 4. Winstep Nexus · ×1
+- 5. Sergei Strelec's WinPE · ×1
+- 6. Mozilla Firefox · ×1
+- 7. WinNTSetup 64-Bit · ×1
+- 8. Visual C++ Redistributable Runtimes AIO Repack · ×1
+- 9. K-Lite Mega Codec Pack · ×1
+- AI Disclaimer · ×1
+- AI Tools · ×1
+- About · ×1
+- About Us · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Advanced Usage · ×1
+- All Features · ×1
+- All In One Tweaks · ×1
+- Android · ×1
+- Antivirus & Malware · ×1
+- Appearance · ×1
+- Automatic · ×1
+- Avast Free Antivirus · ×1
+- Back Up · ×1
+- Bit · ×1
+- Black Viper · ×1
+- Black Viper Script -Release · ×1
+- Black Viper's Services Configuration · ×1
+- BlackViper-Win10.ps1 · ×1
+- BlackViper.csv · ×1
+- BlackViperScript · ×1
+- Blog · ×1
+- Branches · ×1
+- Britec09 · ×1
+- Browsers · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- By Timothy Tibbetts on 06/28/2023 · ×1
+- By Timothy Tibbetts on 11/19/2022 · ×1
+- CD\DVD\Blu-Ray · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Choose MG 4 Search · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Comments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Consumer Health Privacy · ×1
+- Contact · ×1
+- Contentteller® CMS System · ×1
+- Contribute · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copyright · ×1
+- Covert Ops · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize App Categories in the Windows 11 Start Menu · ×1
+- Customize Copilot · ×1
+- D EALS! · ×1
+- Dark · ×1
+- Description · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Disabling Bluetooth and Infrared Beaming · ×1
+- Disabling Unnecessary Services? A Word to the Wise · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Download Free! · ×1
+- Download as a PDF here · ×1
+- Download the registry files here · ×1
+- Drivers · ×1
+- Drives · ×1
+- Edit the script · ×1
+- Edition · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- F ORUMS · ×1
+- Facebook · ×1
+- Feedly · ×1
+- Financial services · ×1
+- Find Out Exactly When Your Windows 11 PC Was Last Started · ×1
+- Fork 80 · ×1
+- G EEK-CADE · ×1
+- Games · ×1
+- Geektionary · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Graphics & Photos · ×1
+- H OME · ×1
+- Healthcare · ×1
+- High contrast · ×1
+- How To and Tutorials · ×1
+- How to Identify Processes or Services on Your Computer · ×1
+- How to Uninstall · ×1
+- How to Use · ×1
+- How-To Customize Process Information Viewed in Task Manager · ×1
+- How-to Manage Startup Apps in Windows 10 · ×1
+- Insights · ×1
+- Instagram · ×1
+- Installation · ×1
+- Integrations · ×1
+- Internet Tools · ×1
+- Issues · ×1
+- LICENSE · ×1
+- Last updated on 2024-08-22 · ×1
+- Legacy · ×1
+- Let Apps Use Voice Activation When Device Is Locked · ×1
+- License · ×1
+- Life Hacks and Reviews · ×1
+- Light · ×1
+- Linux Distros · ×1
+- MajorGeeks Deals · ×1
+- MajorGeeks Windows Tweaks · ×1
+- MajorGeeks.Com · ×1
+- Malware Removal · ×1
+- Manage cookies · ×1
+- Manual · ×1
+- Manufacturing · ×1
+- Max Build · ×1
+- Microsoft SharePoint Workspace Audit Service · ×1
+- Min Build · ×1
+- More >> · ×1
+- Multimedia · ×1
+- N EWSLETTER · ×1
+- Name · ×1
+- Net Driver HPZ12 · ×1
+- Networking · ×1
+- News · ×1
+- News Blur · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OS · ×1
+- Off Base · ×1
+- Office & Productivity · ×1
+- Overview · ×1
+- Partners · ×1
+- Pintrest · ×1
+- Pml Driver HPZ12 · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Previous Versions · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Pull requests · ×1
+- README · ×1
+- README.md · ×1
+- RSS/XML Feeds · ×1
+- Readme · ×1
+- Recommendation · ×1
+- Reload · ×1
+- Report repository · ×1
+- Requirements · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Reviews · ×1
+- SNMPTRAP · ×1
+- Script-Changelog.txt · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Service name · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 583 · ×1
+- Startup type · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Switch · ×1
+- Symbaloo · ×1
+- System Tools · ×1
+- T UTORIALS · ×1
+- THREADORDER · ×1
+- Tags · ×1
+- Terms · ×1
+- Terms of Service · ×1
+- Terms of Use · ×1
+- Testing · ×1
+- The description describes what each service is · ×1
+- The service name is the internal name of the service · ×1
+- Top Freeware Picks · ×1
+- Trademarks · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tutorials and Video Guides · ×1
+- Twitter · ×1
+- Usage · ×1
+- Useful Links · ×1
+- Version · ×1
+- View all files · ×1
+- Way Off Base · ×1
+- Why GitHub · ×1
+- Windows Server 2016 · ×1
+- Windows.Graphics.Capture · ×1
+- Y OUTUBE · ×1
+- YouTube · ×1
+- Youtube Video · ×1
+- _Win10-BlackViper.bat · ×1
+- back up or export your registry · ×1
+- black-viper · ×1
+- black-viper-service-configuration · ×1
+- changing directories · ×1
+- comments powered by Disqus · ×1
+- gitattributes · ×1
+- github/ ISSUE_TEMPLATE · ×1
+- http://www.blackviper.com/ · ×1
+- https://github.com/madbomb122/Win10Script · ×1
+- https://github.com/madbomb122/WinServiceConfigurator · ×1
+- https://notepad-plus-plus.org/ · ×1
+- https://www.amazon.com/gp/registry/wishlist/YBAYWBJES5DE/ · ×1
+- https://www.reddit.com/user/madbomb122 · ×1
+- https://www.youtube.com/watch?v=AiL4E56t8YI · ×1
+- madbomb122 · ×1
+- madbomb122@gmail.com · ×1
+- more resources · ×1
+- powershell-script · ×1
+- screen capture · ×1
+- service-configuration · ×1
+- services · ×1
+- signing in · ×1
+- todo.md · ×1
+- windows-10 · ×1
+- www.blackviper.com/ · ×1
+- © Microsoft 2026 · ×1
+

@@ -1,0 +1,125 @@
+# Head-recall probe: web-api (Name a Web API)
+
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 112 of 113 real probe answers are playable (99%); 1 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- security, identity and payments: Secure Payment Confirmation API
+
+## Inbox only (rejected in play until promoted)
+- Secure Payment Confirmation API
+
+## Judged
+
+## Covered
+- Fetch API
+- XMLHttpRequest
+- WebSocket
+- Server-Sent Events
+- Beacon API
+- Broadcast Channel API
+- Channel Messaging API
+- Streams API
+- WebTransport
+- Network Information API
+- Reporting API
+- Compression Streams API
+- Web Storage API
+- IndexedDB
+- Cache API
+- File API
+- Cookie Store API
+- File System API
+- File System Access API
+- Storage API
+- Origin Private File System
+- Storage Access API
+- Storage Buckets API
+- Web Workers API
+- Service Worker API
+- Push API
+- Shared Workers
+- Background Sync API
+- Background Fetch API
+- Periodic Background Sync API
+- Background Tasks API
+- Content Index API
+- CSS Painting API
+- DOM
+- Clipboard API
+- History API
+- MutationObserver
+- Intersection Observer API
+- Drag and Drop API
+- Resize Observer API
+- Pointer Events
+- Selection API
+- Range
+- Pointer Lock API
+- View Transition API
+- Popover API
+- Navigation API
+- CSS Custom Highlight API
+- Canvas API
+- WebGL
+- Web Audio API
+- WebRTC
+- Web Speech API
+- WebGPU
+- Media Capture and Streams API
+- MediaRecorder API
+- Web Animations API
+- Media Session API
+- Picture-in-Picture API
+- Encrypted Media Extensions
+- Media Source Extensions
+- WebCodecs API
+- Screen Capture API
+- OffscreenCanvas
+- Image Capture API
+- WebVTT API
+- Geolocation API
+- Gamepad API
+- Web Bluetooth API
+- WebUSB API
+- Web Serial API
+- WebXR Device API
+- Battery Status API
+- Vibration API
+- Device Orientation Events
+- Web MIDI API
+- WebHID API
+- Web NFC API
+- Generic Sensor API
+- Ambient Light Sensor
+- Compute Pressure API
+- Screen Orientation API
+- Barcode Detection API
+- EyeDropper API
+- Web Crypto API
+- Web Authentication API
+- Credential Management API
+- Payment Request API
+- Permissions API
+- Trusted Types API
+- Federated Credential Management API
+- Digital Credentials API
+- Payment Handler API
+- HTML Sanitizer API
+- Idle Detection API
+- Notifications API
+- Fullscreen API
+- Console API
+- Performance API
+- Web Locks API
+- Page Visibility API
+- Web Share API
+- Screen Wake Lock API
+- Resource Timing API
+- Navigation Timing API
+- User Timing API
+- Long Tasks API
+- Badging API
+- Window Management API
+- Keyboard API
+- Visual Viewport API
+- Prioritized Task Scheduling API

@@ -1,0 +1,220 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+- 7-Zip · ×1
+- 7zip · ×1
+- ABR · ×1
+- ACELP · ×1
+- ADPCM · ×1
+- AVIF · ×1
+- Academic Press · ×1
+- Adaptive · ×1
+- Adaptive Transform Acoustic Coding · ×1
+- Amiga · ×1
+- Archived · ×1
+- Arithmetic · ×1
+- Arithmetic Encoder · ×1
+- Attributions · ×1
+- Audio · ×1
+- BMP · ×1
+- Back to top · ×1
+- Bit rate · ×1
+- Bytes and Binary · ×1
+- CCM · ×1
+- Calgary Corpus · ×1
+- Calgary corpus · ×1
+- Canterbury corpus · ×1
+- Category:Lossless compression algorithms · ×1
+- Character Encodings · ×1
+- Charles Dickens · ×1
+- Chłopi · ×1
+- Codec · ×1
+- Codec parts · ×1
+- Community · ×1
+- Compensation · ×1
+- Compressed data structures · ×1
+- Compressed suffix array · ×1
+- Compression Ratios · ×1
+- Compression ratio · ×1
+- Concepts · ×1
+- Contributing · ×1
+- Cryptosystems · ×1
+- Data compression · ×1
+- Daubechies · ×1
+- Delta · ×1
+- Dictionary · ×1
+- Dictionary Coding · ×1
+- Discrete Cosine Transform · ×1
+- Discrete cosine transform · ×1
+- Edit this page on GitHub · ×1
+- Executable compression · ×1
+- FLATE · ×1
+- FT · ×1
+- FreeArc · ×1
+- Fullscreen Decoder · ×1
+- Fullscreen Encoder · ×1
+- GIF · ×1
+- GNU · ×1
+- Gamma · ×1
+- Generic Compression Benchmark · ×1
+- Genetics compression algorithms · ×1
+- Getting Started · ×1
+- Golomb · ×1
+- Grammar · ×1
+- Graphics Interchange Format · ×1
+- HEVC · ×1
+- HapMap · ×1
+- Huffman Adaptive · ×1
+- Huffman Tree Building Implementation · ×1
+- Hybrid · ×1
+- IFF · ×1
+- ILBM · ×1
+- ISBN · ×1
+- Image · ×1
+- Image Compression Benchmark · ×1
+- Incremental · ×1
+- Interactive Algorithms · ×1
+- Interactive Algorithms LZ77/LZSS Fullscreen Encoder · ×1
+- JavaScript · ×1
+- Just the Docs · ×1
+- Just the Docs on GitHub · ×1
+- LHA/LZH · ×1
+- LPC · ×1
+- LZ77 + Huffman + ANS Zstandard · ×1
+- LZ77 + Huffman + context Brotli · ×1
+- LZ77 + Huffman Deflate · ×1
+- LZ77 + Range LZMA · ×1
+- Large Text Compression Benchmark · ×1
+- Lempel-Ziv LZ77 · ×1
+- Lempel-Ziv compression · ×1
+- List of lossless compression algorithms · ×1
+- Lossless · ×1
+- Lossless audio · ×1
+- Lossless comparison · ×1
+- Lossless type · ×1
+- Lossy · ×1
+- Lossy type · ×1
+- MNG · ×1
+- MP3 · ×1
+- MRI · ×1
+- Matt Mahoney · ×1
+- Methods · ×1
+- Morgan Kaufmann · ×1
+- MySQL · ×1
+- OpenOffice · ×1
+- Other · ×1
+- Overview · ×1
+- Overview of Algorithms · ×1
+- Overview of Algorithms Lempel-Ziv LZSS · ×1
+- PCX · ×1
+- PNG · ×1
+- People · ×1
+- Portable Network Graphics · ×1
+- Predictive · ×1
+- RLE + BWT + MTF + Huffman bzip2 · ×1
+- Raisin · ×1
+- Range · ×1
+- Reference · ×1
+- Reference Bytes and Binary · ×1
+- Resources · ×1
+- Run-length Coding · ×1
+- SAO star catalogue · ×1
+- The Hitchhiker's Guide to Compression · ×1
+- Theory · ×1
+- Theory of Data Compression · ×1
+- Timeline · ×1
+- Total · ×1
+- Transform · ×1
+- Tree Building Implementation · ×1
+- Tunstall · ×1
+- Turing machines · ×1
+- US patent #7,096,360 · ×1
+- UTF-8 · ×1
+- Universal · ×1
+- Unix Magic Numbers · ×1
+- Variable-length Coding · ×1
+- Video · ×1
+- View on GitHub · ×1
+- Wavelet · ×1
+- Wayback Machine · ×1
+- Webster Unabridged Dictionary · ×1
+- Wikipedia · ×1
+- WinRAR · ×1
+- Władysław Reymont · ×1
+- X-Ray · ×1
+- XML · ×1
+- ZIP · ×1
+- autoregressive · ×1
+- bench · ×1
+- benchmarks · ×1
+- br · ×1
+- bug · ×1
+- by · ×1
+- bytes · ×1
+- ccmx · ×1
+- chunked · ×1
+- citation needed · ×1
+- compress · ×1
+- compression algorithm · ×1
+- compression rates · ×1
+- cryptanalysis · ×1
+- data · ×1
+- data compression · ×1
+- data compression ratio · ×1
+- dcb · ×1
+- dcz · ×1
+- deflate algorithm · ×1
+- demo · ×1
+- doc · ×1
+- eukaryotes · ×1
+- exi · ×1
+- files · ×1
+- flashzip · ×1
+- for · ×1
+- function · ×1
+- genetic algorithms · ×1
+- gzip · ×1
+- here · ×1
+- heuristics · ×1
+- host · ×1
+- indexed images · ×1
+- indexed-color · ×1
+- information · ×1
+- information entropy · ×1
+- inikep · ×1
+- injection · ×1
+- kilobyte · ×1
+- lossy audio · ×1
+- lossy compression · ×1
+- lz · ×1
+- lzbench · ×1
+- manual · ×1
+- memcpy · ×1
+- mid/side joint stereo · ×1
+- misc · ×1
+- mk · ×1
+- none · ×1
+- pi · ×1
+- pigeonhole principle · ×1
+- plain text · ×1
+- proto · ×1
+- random · ×1
+- return · ×1
+- safe · ×1
+- sao · ×1
+- shared library · ×1
+- statistical redundancy · ×1
+- the original · ×1
+- tools · ×1
+- unicity distance · ×1
+- video compression · ×1
+- wait · ×1
+- wavelet transform · ×1
+- webster · ×1
+- x-gzip · ×1
+- x-ray · ×1
+- xml · ×1
+- xz · ×1
+- zip · ×1
+- zlib · ×1
+- § Limitations · ×1

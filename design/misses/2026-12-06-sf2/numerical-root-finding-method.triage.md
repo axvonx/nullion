@@ -1,0 +1,191 @@
+# Missed-guess triage: numerical-root-finding-method.md (2026-12-06)
+
+## numerical-root-finding-method · Name a numerical root-finding method
+
+- Abel-Ruffini theorem (×1): not an answer: A theorem about the unsolvability of general quintic equations by radicals, not a root-finding method.
+- Algorithms and algorithmic paradigms (×1): not an answer: A broad subject area, not a named method.
+- Alkiviadis G. Akritas (×1): not an answer: A person (a historian and researcher of polynomial real-root isolation), not a method.
+- Alpha max plus beta min algorithm (×1): not an answer: An approximation for the magnitude of a complex number, not a root-finder.
+- Alphabetical Index (×1): not an answer: A book index, unrelated to numerical methods.
+- Applied Mathematics (×1): not an answer: A broad field, not a method.
+- Ars Magna (×1): not an answer: Cardano's book on solving cubic and quartic equations, not a named iterative method.
+- Arthur Cayley (×1): not an answer: A person, not a method.
+- Associative array (×1): not an answer: A data structure, not a root-finding method.
+- Backtracking (×1): not an answer: A general search paradigm, not a numerical root-finding method.
+- Bailey's method (×1): not an answer: Unsure whether this is a recognised named root-finding method.
+- Binary search (×1): not an answer: A search over sorted arrays; the closely related bisection method is the root-finder.
+- Binary search tree (×1): not an answer: A data structure, not a root-finding method.
+- Bracketing (×1): not an answer: A category of methods rather than one named iterative method.
+- Brahmagupta (×1): not an answer: A person, not a method.
+- Breadth-first search (×1): not an answer: A graph traversal algorithm, not a root-finder.
+- Brute-force search (×1): not an answer: A general exhaustive-search strategy, not a named root-finding method.
+- Budan's theorem (×1): not an answer: A theorem bounding real roots of polynomials, not an iterative method.
+- Calculus and Analysis (×1): not an answer: A broad subject area, not a method.
+- Catalan numbers (×1): not an answer: A integer sequence, unrelated to root-finding.
+- Chebyshev polynomials (×1): not an answer: A family of polynomials, not a root-finding method.
+- Cryptographically secure pseudorandom number generator (×1): not an answer: A random number generator class, unrelated to root-finding.
+- Dandelin–Gräffe method (×1): **to the Inbox** as Dandelin–Gräffe method (heisenbug): A named iterative root-squaring method for finding polynomial roots.
+- Data structures (×1): not an answer: A broad subject area, not a method.
+- De analysi per aequationes numero terminorum infinitas (×1): not an answer: Newton's 1669 treatise on infinite series, not a named root-finding method.
+- Depth-first search (×1): not an answer: A graph traversal algorithm, not a root-finding method.
+- Descartes' rule of signs (×1): not an answer: Bounds the number of positive and negative roots; it is not an iterative root-finding method.
+- Descartes's rule of signs (×1): not an answer: Bounds the number of positive and negative roots; it is not an iterative root-finding method.
+- Discrete Mathematics (×1): not an answer: A field of mathematics, not a named method.
+- Divide and conquer (×1): not an answer: A general algorithm design paradigm, not a named root-finding method.
+- Dynamic programming (×1): not an answer: A general algorithm design paradigm, not a root-finding method.
+- Eisenstein series (×1): not an answer: A family of modular forms, unrelated to root-finding.
+- Fast inverse square root (×1): not an answer: A bit-hack approximation for 1/sqrt(x), not a named general root-finding method.
+- Fenwick tree (×1): not an answer: A data structure for prefix sums, not a root-finding method.
+- Fixed-point computation (×1): the model's name 'Fixed-point iteration' is already in the bank: Fixed-point iteration is a named iterative method that solves f(x)=0 by rewriting it as x=g(x).
+- Francis Bashforth (×1): not an answer: Known for the Adams–Bashforth ODE methods, not root-finding.
+- François Budan de Boislaurent (×1): not an answer: Known for Budan's theorem on counting roots in intervals, which is not an iterative method.
+- François Viète (×1): not an answer: Known for Viète's formulas; his numerical root approximation is obscure and I am unsure it counts as a named method.
+- G. E. Collins (×1): not an answer: Known for cylindrical algebraic decomposition, not root-finding.
+- GNU Scientific Library (×1): not an answer: A software library, not a method.
+- Galois theory (×1): not an answer: An algebra theory about solvability, not an iterative numerical method.
+- Gerolamo Cardano (×1): not an answer: Cardano's formula for cubics is closed-form, not iterative, and a person's name is not a method.
+- Graph traversal (×1): not an answer: A general class of graph algorithms, not a root-finding method.
+- Hash function (×1): not an answer: A general data-structure concept, not a root-finding method.
+- Hash table (×1): not an answer: A data structure, not a root-finding method.
+- Henry Briggs (×1): not an answer: Known for logarithm tables, not root-finding.
+- Heron of Alexandria (×1): **to the Inbox** as Heron's method (leak): Heron's method is a named iterative (Newton-type) method for finding square roots, i.e. roots of x²−a=0.
+- History and Terminology (×1): not an answer: Not a named method.
+- Horner's method (×1): **to the Inbox** as Horner's method (race): Horner's scheme is primarily polynomial evaluation, but the Ruffini–Horner method pairs it with Newton iteration for polynomial root-finding.
+- Householder (×1): the model's name "Householder's method" is already in the bank: Householder's methods are a named family of iterative root-finding methods for scalar equations, generalising Newton and Halley.
+- Householder's methods (×1): **to the Inbox** as Householder's methods (race): Householder's methods are a named family of iterative root-finding methods for scalar equations.
+- Hybrid methods (×1): not an answer: This is a generic category, not a named method.
+- Integer square root (×1): not an answer: This is a specific computation, not an iterative root-finding method for equations.
+- J. A. De Segner (×1): **to the Inbox** as Segner's method (heisenbug): The guess refers to Johann Andreas von Segner, whose 1756 polynomial root iteration is known as Segner's method.
+- J. V. Uspensky (×1): not an answer: Uspensky's method isolates real polynomial roots and is not clearly an iterative root-finding method, so I am unsure.
+- Jack Rowning (×1): not an answer: I know of no root-finding method by this name.
+- Jamshīd al-Kāshī (×1): not an answer: His iterative root computations are not a clearly named method, so I am unsure.
+- Joseph Raphson (×1): the model's name 'Newton–Raphson method' is already in the bank: Raphson co-developed the Newton–Raphson method, a famous iterative root-finder.
+- Kantorovich theorem (×1): not an answer: This is a convergence theorem, not a root-finding method.
+- Kronecker (×1): not an answer: Kronecker's method concerns polynomial factorization, not root-finding.
+- Kung-Traub Conjecture (×1): not an answer: This is a conjecture about iteration orders, not a method.
+- Kung-Traub conjecture (×1): not an answer: This is a conjecture about iteration orders, not a method.
+- Lagrange (×1): not an answer: I am unsure whether a specific named Lagrange root-finding method qualifies, so I mark it false.
+- Leonardo Torres Quevedo (×1): not an answer: He built root-finding machines but no named iterative method is attributed to him.
+- Lill's method (×1): not an answer: Lill's method is a graphical construction for polynomial roots and is not iterative.
+- Linked list (×1): not an answer: This is a data structure, not a root-finding method.
+- List of algorithms (×1): not an answer: This is a list, not a method.
+- List of data structures (×1): not an answer: This is a list, not a method.
+- List of data structures List of algorithms (×1): not an answer: This is a list, not a method.
+- List of root finding algorithms (×1): not an answer: This is a list, not a single method.
+- Lobachevsky (×1): **to the Inbox** as Lobachevsky method (heisenbug): The Lobachevsky (Dandelin–Lobachevsky) root-squaring method is an iterative polynomial root-finder.
+- Lodovico Ferrari (×1): not an answer: Ferrari's method solves quartics in closed form and is not iterative.
+- Lord Kelvin (×1): not an answer: No named root-finding method is attributed to him.
+- MathWorld Classroom (×1): not an answer: This is an educational website, not a method.
+- Mathematica (×1): not an answer: This is software, not a method.
+- Methods of successive approximation (×1): not an answer: Generic description of a class of techniques, not a named method.
+- Multiplicity (×1): not an answer: A property of roots, not a method.
+- New in MathWorld (×1): not an answer: Website section heading, not a method.
+- Niccolò Tartaglia (×1): not an answer: A person, not a root-finding method.
+- Niels Henrik Abel (×1): not an answer: A person, not a root-finding method.
+- Numerical Methods (×1): not an answer: Broad field name, not a specific method.
+- Other methods (×1): not an answer: Not a named method.
+- Poincaré–Miranda theorem (×1): not an answer: An existence theorem, not an iterative method.
+- Polynomial factorization algorithms (×1): not an answer: A generic category, not a named method.
+- Polynomial methods (×1): not an answer: Generic category, not a named method.
+- Polynomial root-finding (×1): not an answer: Generic task description, not a named method.
+- Properties of polynomial roots (×1): not an answer: Describes root properties, not a method.
+- QR algorithm (×1): **to the Inbox** as QR algorithm (race): Polynomial roots are commonly computed as eigenvalues of a companion matrix via QR iteration, though it is primarily an eigenvalue method.
+- Quasi-Newton methods (×1): **to the Inbox** as Quasi-Newton methods (leak): A family of iterative methods (e.g. secant, Broyden) used for solving scalar and vector root-finding problems.
+- Rafael Bombelli (×1): not an answer: A person, not a root-finding method.
+- Randomized (×1): not an answer: An adjective, not a named method.
+- Rate of Convergence (×1): not an answer: A property of iterative methods, not a method.
+- Rational root theorem (×1): not an answer: Gives candidate rational roots, not an iterative method.
+- Real-root isolation (×1): not an answer: A general goal or technique family, not a single named iterative method.
+- Recursion (×1): not an answer: A general programming concept, not a named root-finding method.
+- René Descartes (×1): not an answer: A person, not a root-finding method.
+- Root of a function (×1): not an answer: Restates the concept, not a method.
+- Root-finding (×1): not an answer: Generic task name, not a specific method.
+- Root-finding algorithm (×1): not an answer: Generic category, not a named method.
+- Root-finding algorithms (×1): not an answer: Generic category, not a named method.
+- Ruffini's rule (×1): not an answer: Synthetic division for dividing a polynomial by a linear factor, not an iterative root-finding method.
+- SageMath (×1): not an answer: A mathematics software system, not a named root-finding method.
+- Schur–Cohn test (×1): not an answer: Counts roots inside the unit circle without iteratively finding them.
+- Scipione del Ferro (×1): not an answer: A person who solved the cubic, not a named iterative method.
+- Segment tree (×1): not an answer: A data structure for range queries.
+- Solving an equation (×1): not an answer: A generic phrase, not a named method.
+- Square root algorithms (×1): not an answer: A broad category rather than a single named iterative method.
+- Square-free factorization (×1): not an answer: A polynomial factorization technique, not a root-finding method.
+- Streaming (×1): not an answer: A data-processing paradigm unrelated to root finding.
+- Sturm's theorem (×1): not an answer: Counts distinct real roots in an interval without iterative approximation.
+- Sweep line (×1): not an answer: A computational geometry technique unrelated to root finding.
+- System of polynomial equations (×1): not an answer: A problem type, not a named method.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not a method.
+- Topological sorting (×1): not an answer: A graph ordering algorithm unrelated to root finding.
+- Vincent's theorem (×1): not an answer: Concerns root isolation via continued fractions, not an iterative root-finding method; unsure.
+- Vincent's theorems (×1): not an answer: Plural of the same root-isolation result; not clearly an iterative root-finding method; unsure.
+- Viète's formulas (×1): not an answer: Relate polynomial coefficients to roots, not a root-finding method.
+- Wilkinson's polynomial (×1): not an answer: A test polynomial used to show root sensitivity, not a method.
+- Wolfram for Education (×1): not an answer: A product offering, not a root-finding method.
+- Yun's algorithm (×1): not an answer: Computes square-free factorization of polynomials, not roots.
+- algorithmic paradigms (×1): not an answer: A general concept, not a named method.
+- bisect (×1): the model's name 'Bisection method' is already in the bank: The bisection method is a classic named iterative root-finder for continuous scalar functions (SciPy exposes it as scipy.optimize.bisect).
+- brenth (×1): **to the Inbox** as Brent's method (brenth) (race): A SciPy root finder (scipy.optimize.brenth) using Brent's method with hyperbolic extrapolation.
+- brentq (×1): the model's name "Brent's method" is already in the bank: SciPy's scipy.optimize.brentq implements Brent's method, a named iterative scalar root finder.
+- closed form (×1): not an answer: Refers to exact expressions, not an iterative method.
+- companion matrix (×1): not an answer: A matrix construction used with eigenvalue solvers, not a named iterative root-finding method itself.
+- complex functions (×1): not an answer: A broad mathematical category, not a named root-finding method.
+- complex numbers (×1): not an answer: A number system, not a root-finding method.
+- computer algebra (×1): not an answer: A broad field of symbolic computation, not a named root-finding method.
+- continued fractions (×1): not an answer: A representation of numbers, not a named root-finding method.
+- continuous function (×1): not an answer: A mathematical property of functions, not a method.
+- cubic convergence (×1): not an answer: A convergence-order property, not a named method.
+- eigenvalue algorithm (×1): not an answer: A generic category, not a specific named root-finding method.
+- error bounds (×1): not an answer: A concept about error estimation, not a method.
+- fast Fourier transform (×1): not an answer: A signal-processing algorithm, not a root-finding method.
+- finite difference (×1): not an answer: A generic approximation technique, not a named root-finding method.
+- fixed point (×1): the model's name 'Fixed-point iteration' is already in the bank: A named iterative method that finds roots by repeatedly applying a function to solve x = g(x), though the guess is incomplete.
+- formal power series (×1): not an answer: A formal algebraic object, not a root-finding method.
+- golden ratio (×1): not an answer: A constant; the related golden-section search is for optimization, not root-finding.
+- greatest common divisor (×1): not an answer: A number-theory concept, not a root-finding method.
+- half-open interval (×1): not an answer: A set notation concept, not a named method.
+- halley (×1): the model's name "Halley's method" is already in the bank: A named iterative root-finding method for scalar equations with cubic convergence.
+- harmonic analyzer (×1): not an answer: A signal-analysis device or concept, not a root-finding method.
+- intermediate value theorem (×1): not an answer: A theorem that underlies bisection but is not itself a method.
+- inverse power method (×1): not an answer: An eigenvalue-finding method, not a root-finding method for equations.
+- iterative methods (×1): not an answer: A generic class of methods, not a specific named method.
+- linear approximation (×1): not an answer: A generic idea, not a named root-finding method.
+- method (×1): not an answer: Too generic to name any specific method.
+- multidimensional Newton's method (×1): not an answer: A real root-finding method, but it solves systems of equations rather than scalar equations or polynomials.
+- n th root algorithm (×1): not an answer: A generic label for computing nth roots, not a specific named root-finding method.
+- newton (×1): the model's name "Newton's method" is already in the bank: Newton-Raphson is the best-known iterative root-finding method for scalar equations.
+- numerical analysis (×1): not an answer: This is a broad field of study, not a named root-finding method.
+- numerical instability (×1): not an answer: This is a property of computations, not a named method.
+- order of convergence (×1): not an answer: This is a measure of how fast a method converges, not a method.
+- page needed (×1): not an answer: This is not a computing term.
+- quadratic function (×1): not an answer: This is a kind of polynomial, not a root-finding method.
+- rate of convergence (×1): not an answer: This is a measure of convergence speed, not a method.
+- rational numbers (×1): not an answer: This is a number system, not a root-finding method.
+- real functions (×1): not an answer: This is a category of mathematical objects, not a method.
+- real-root isolation (×1): not an answer: This is a general goal or technique for locating roots, not a named iterative method.
+- ridder (×1): the model's name "Ridders' method" is already in the bank: Ridders' method is a named bracketing iterative root finder, though it is less well known.
+- root (×1): not an answer: This is the generic concept being asked about, not a named method.
+- root_scalar (×1): not an answer: This is a SciPy API function that dispatches to methods, not a named method itself.
+- scipy (×1): not an answer: This is a Python library, not a root-finding method.
+- scipy.cluster (×1): not an answer: This is a SciPy submodule for clustering, unrelated to root-finding.
+- scipy.constants (×1): not an answer: This is a SciPy submodule for physical constants, unrelated to root-finding.
+- scipy.datasets (×1): not an answer: This is a SciPy submodule for sample datasets, unrelated to root-finding.
+- scipy.fft (×1): not an answer: This is a SciPy submodule for Fourier transforms, unrelated to root-finding.
+- scipy.fftpack (×1): not an answer: This is a legacy SciPy submodule for Fourier transforms, unrelated to root-finding.
+- scipy.integrate (×1): not an answer: This is a SciPy submodule for numerical integration, not root-finding.
+- scipy.io (×1): not an answer: This is a SciPy submodule for file input and output, unrelated to root-finding.
+- scipy.linalg (×1): not an answer: This is a SciPy submodule for linear algebra, not root-finding.
+- scipy.ndimage (×1): not an answer: This is a SciPy submodule for n-dimensional image processing, unrelated to root-finding.
+- scipy.odr (×1): not an answer: This is a SciPy submodule for orthogonal distance regression, not root-finding.
+- scipy.optimize (×1): not an answer: This is a SciPy module that contains root-finding functions, but it is a module, not a named method.
+- scipy.signal (×1): not an answer: It is a SciPy submodule for signal processing, not a named root-finding method.
+- scipy.sparse (×1): not an answer: It is a SciPy submodule for sparse matrices, not a named root-finding method.
+- scipy.spatial (×1): not an answer: It is a SciPy submodule for spatial algorithms, not a named root-finding method.
+- scipy.special (×1): not an answer: It is a SciPy submodule of special functions, not a named root-finding method.
+- scipy.stats (×1): not an answer: It is a SciPy submodule for statistics, not a named root-finding method.
+- several machines (×1): not an answer: It is not a root-finding method or any named computing concept.
+- show_options (×1): not an answer: It is not a named root-finding method; it reads as a generic option-display function name.
+- the roots of polynomials (×1): not an answer: It describes the problem itself rather than a named method for solving it.
+- theory of iterations (×1): not an answer: It is a general mathematical field, not a named iterative root-finding method.
+- topological degree (×1): not an answer: It is a topological invariant used to show roots exist, not an iterative root-finding method.
+- x -intercept (×1): not an answer: It is the geometric concept of a root, not a method for finding one.
+- ©1999– Wolfram Research (×1): not an answer: It is a copyright notice for a company, not a root-finding method.

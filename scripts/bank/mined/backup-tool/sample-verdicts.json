@@ -1,0 +1,102 @@
+{
+ "Dropsuite": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cloud backup SaaS named in Wikipedia Category:Backup software. It is a niche commercial product, closer to race than heisenbug."
+ },
+ "Macrium Reflect": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Disk imaging tool in Wikipedia Category:Backup software and Disk cloning. The scope spec places it at race, not npe."
+ },
+ "Redo Rescue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Free disk backup and imaging tool in Wikipedia Category:Backup software and Free backup software. Obscure enough for heisenbug."
+ },
+ "BackupPC": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named backup program in Repology app-backup and the Wikipedia article. The scope spec places it at race, not npe."
+ },
+ "Jungle Disk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cloud backup service in Wikipedia Category:Backup software. Specialist-known, so race fits."
+ },
+ "Backup Exec": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Veritas enterprise backup suite in Wikipedia Category:Backup software and List of backup software. Widely known to sysadmins, so npe fits."
+ },
+ "Bacula": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Enterprise backup suite in Repology and Wikipedia Category:Backup software. The scope spec places it at npe, not race."
+ },
+ "Cohesity": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Enterprise backup vendor in Wikipedia List of backup software. Known to IT buyers and sysadmins, so heisenbug is too deep."
+ },
+ "grsync": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GUI frontend for rsync in Repology Backup category and its Wikipedia article. A niche wrapper, so npe overstates how many know it; race fits better."
+ },
+ "Novabackup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercial Windows backup product (NovaStor NovaBackup) in Wikipedia List of backup software. Niche, so heisenbug fits."
+ },
+ "Proxmox Backup Server": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Backup server in Wikipedia Category:Backup software and Free backup software. A specialist product, so race fits better than heisenbug."
+ },
+ "Partimage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Dd-style disk imager in Repology Archiving/Backup and Wikipedia Category:Backup software. Matches the spec's heisenbug example."
+ },
+ "Windows Home Server": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical Microsoft backup product in Wikipedia Category:Backup software and Category:Backup. Known to Windows admins, so memory leak fits."
+ },
+ "Kup Backup System": {
+  "member": true,
+  "tier_ok": true,
+  "why": "KDE rsync-based backup tool (plasma5-kup/plasma6-kup) in Repology Archiving/Backup. Obscure, so heisenbug fits."
+ },
+ "Arcserve": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Enterprise backup suite in Wikipedia Category:Backup software and Category:Backup. Known to sysadmins, so npe fits."
+ },
+ "Kopia": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Deduplicating backup tool in Repology app-backup. The scope spec places it at heisenbug, not memory leak."
+ },
+ "Attix5 Online Backup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Online backup service in Wikipedia Category:Online backup services and Category:Backup software. Niche, so heisenbug fits."
+ },
+ "consul-backinator": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Backup tool in Repology app-backup. Only a package-name source, but it is a named tool and very obscure, so heisenbug fits."
+ },
+ "Duplicity": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Archive-based backup tool in Repology Archiving/Backup and app-backup. The scope spec places it at leak, not npe."
+ },
+ "rdedup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Deduplicating backup tool in Repology app-backup. Obscure, so heisenbug fits."
+ }
+}

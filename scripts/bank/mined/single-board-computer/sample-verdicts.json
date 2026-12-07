@@ -1,0 +1,102 @@
+{
+ "Tinker Board": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Asus Tinker Board is a real SBC in the Wikipedia SBC category. Heisenbug is too deep for a board this widely known; race fits better."
+ },
+ "TI LaunchPad": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Texas Instruments LaunchPad is a named microcontroller development board line (MSP430/Tiva), kept from memory and known to exist. Race fits specialists."
+ },
+ "IGEPv2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "IGEPv2 is a named SBC in the Wikipedia SBC category. Heisenbug fits its obscurity."
+ },
+ "Arduino Leonardo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real Arduino board in scope, kept from memory. It is less known than Arduino Mega (leak in the examples), so leak or race fits better than null pointer exception."
+ },
+ "HiFive Unleashed": {
+  "member": true,
+  "tier_ok": true,
+  "why": "SiFive HiFive Unleashed is a named RISC-V SBC in the Wikipedia SBC category. Heisenbug fits its niche."
+ },
+ "Milk-V": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Milk-V is explicitly listed in the scope's RISC-V sub-kind. Heisenbug fits its niche."
+ },
+ "Digilent Arty A7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named FPGA development board, a complete board with processor and I/O like PYNQ-Z1 in the scope. Heisenbug fits specialists."
+ },
+ "NVIDIA Jetson TX1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Jetson dev module and board in the same family as the scope's Jetson TX2 and Orin. Race fits specialists."
+ },
+ "Arduino Zero": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Arduino board in scope, kept from memory. Race fits specialists."
+ },
+ "Arduino Portenta H7": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Arduino Portenta board in scope; the short alias is a plain alias. Race fits specialists."
+ },
+ "Terasic DE10-Nano": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named FPGA/SoC development board with an ARM HPS, in scope like PYNQ-Z1. The alias is an abbreviation. Heisenbug fits."
+ },
+ "Micro-Professor MPF-I": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical UK trainer board in the Wikipedia Early microcomputers category. MPF-1 is a spelling alias. Heisenbug fits."
+ },
+ "Nascom 1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named model of the Nascom line, which the scope counts per model. Kept from memory; a Nascom 1 model is a real kit. Heisenbug fits."
+ },
+ "ODROID": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Hardkernel ODROID line, in the Wikipedia SBC and Embedded Linux categories. The scope places ODROID at null pointer exception, not memory leak."
+ },
+ "Tangerine Microtan 65": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Historical UK microcomputer board in the Wikipedia Early microcomputers category. Heisenbug fits."
+ },
+ "NodeMCU": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named ESP8266 dev board in the Wikipedia article, within scope as a microcontroller dev board. It is widely known among makers, so null pointer exception fits better than memory leak."
+ },
+ "Jetson AGX Orin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Jetson Orin dev kit, explicitly in the scope's AI module sub-kind. Race fits specialists."
+ },
+ "Nascom": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nascom product line in the Wikipedia Early microcomputers and UK computers categories. Heisenbug fits."
+ },
+ "Raspberry Pi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core Raspberry Pi product line in the Wikipedia SBC category and the scope's first sub-kind. Off-by-one fits."
+ },
+ "Utilite": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CompuLab Utilite SBC in the Wikipedia SBC and Embedded Linux categories. Heisenbug fits."
+ }
+}

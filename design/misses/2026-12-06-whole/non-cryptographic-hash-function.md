@@ -1,0 +1,235 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+- About · ×1
+- Activity · ×1
+- Algorithm · ×1
+- BLAKE-256 · ×1
+- BLAKE-512 · ×1
+- BLAKE2X · ×1
+- BLAKE3 · ×1
+- BadHash · ×1
+- Bernstein 's hash djb2 [ 2 ] · ×1
+- Blame · ×1
+- Branches · ×1
+- City128 · ×1
+- City32 · ×1
+- City64 · ×1
+- City64low · ×1
+- City64noSeed · ×1
+- CityCrc128 · ×1
+- CityHash [ 4 ] · ×1
+- CityHash32 · ×1
+- Comparison of cryptographic hash functions · ×1
+- Crap8 · ×1
+- Cryptographic hash function · ×1
+- Cyan4973 · ×1
+- Discussions · ×1
+- Documentation · ×1
+- ECOH · ×1
+- Enterprises · ×1
+- FNV1a_YT · ×1
+- FNV2 · ×1
+- FNV64 · ×1
+- FSB · ×1
+- FarmHash [ 5 ] · ×1
+- FarmHash128 · ×1
+- FarmHash32 · ×1
+- FarmHash64 · ×1
+- Fast-Hash [ 3 ] · ×1
+- FastestHash · ×1
+- FreeBSD · ×1
+- FunnyHash32 · ×1
+- GOST · ×1
+- GoodOAAT · ×1
+- Grøstl · ×1
+- GxHash [ 10 ] · ×1
+- HAS-160 · ×1
+- HAVAL · ×1
+- Hash function security summary · ×1
+- Healthcare · ×1
+- HighwayHash [ 22 ] · ×1
+- HighwayHash64 · ×1
+- Infoseek · ×1
+- Intrinhash [ 17 ] · ×1
+- JH · ×1
+- JenkinsOOAT · ×1
+- Key derivation functions · ×1
+- LSH · ×1
+- Linux · ×1
+- Lookup2_x86 · ×1
+- Lookup3_x86 · ×1
+- MD2 · ×1
+- MD4 · ×1
+- MD6 · ×1
+- MUMlow · ×1
+- Marvin32 · ×1
+- MeowHash32low · ×1
+- Merkle–Damgård construction · ×1
+- Message authentication code · ×1
+- MetroHash [ 6 ] · ×1
+- MicroOAAT · ×1
+- Murmur2A · ×1
+- Murmur2B · ×1
+- Murmur2C · ×1
+- Murmur3A · ×1
+- Murmur3C · ×1
+- Murmur3F · ×1
+- MurmurHash1.h · ×1
+- MurmurHash2.cpp · ×1
+- MurmurHash2.h · ×1
+- MurmurHash2A · ×1
+- MurmurHash2_160 · ×1
+- MurmurHash3.cpp · ×1
+- MurmurHash3.h · ×1
+- MurmurOAAT · ×1
+- NIST hash function competition · ×1
+- NOP_OAAT_read64 · ×1
+- Non-Cryptographic Hashes · ×1
+- Non-cryptographic hash function · ×1
+- Notifications · ×1
+- OSDB hash [ 14 ] · ×1
+- PJW hash / ELF hash · ×1
+- PMurHash.c · ×1
+- PMurHash.h · ×1
+- PMurHash32 · ×1
+- Paul Hsieh's SuperFastHash [ 1 ] · ×1
+- Perceptual hashing · ×1
+- Perl · ×1
+- PostgreSQL · ×1
+- Preview · ×1
+- Python · ×1
+- RIPEMD-320 · ×1
+- RadioGatún · ×1
+- Raw · ×1
+- Reload · ×1
+- Ruby · ×1
+- SHA-224 · ×1
+- SHA-384 · ×1
+- SHA-512 · ×1
+- SWIFFT · ×1
+- Safari · ×1
+- Secure Hash Algorithms · ×1
+- SipHash13 · ×1
+- Skein · ×1
+- Snefru · ×1
+- Spooky.cpp · ×1
+- Spooky.h · ×1
+- Spooky128 · ×1
+- Spooky64 · ×1
+- Streebog · ×1
+- Tags · ×1
+- Tiger · ×1
+- Twitter · ×1
+- Unique Block Iteration · ×1
+- Universal hashing · ×1
+- Verhoeff algorithm · ×1
+- WebKit · ×1
+- Whirlpool · ×1
+- Wiki · ×1
+- Xbox · ×1
+- blake2b-160 · ×1
+- blake2b-224 · ×1
+- blake2b-256 · ×1
+- blake2b-256_64 · ×1
+- blake2b.c · ×1
+- blake2s-128 · ×1
+- blake2s-160 · ×1
+- blake2s-224 · ×1
+- blake2s-256 · ×1
+- blake2s-256_64 · ×1
+- blake2s.c · ×1
+- blake3 · ×1
+- blake3_c · ×1
+- build.sh · ×1
+- build32.sh · ×1
+- chaskey.c · ×1
+- clhash.c · ×1
+- clhash.h · ×1
+- cmetrohash.h · ×1
+- cmetrohash64.c · ×1
+- cmetrohash64_1 · ×1
+- cmetrohash64_1o · ×1
+- cmetrohash64_2 · ×1
+- communication networks · ×1
+- crc.cpp · ×1
+- crc32_hw.c · ×1
+- crc32_hw1 · ×1
+- crc32_hw1.c · ×1
+- crc32_pclmul · ×1
+- crc32c.cpp · ×1
+- crc32c.h · ×1
+- crc64_hw · ×1
+- discohash.cpp · ×1
+- discohash.h · ×1
+- doi · ×1
+- donothing128 · ×1
+- donothing32 · ×1
+- donothing64 · ×1
+- extra.lst · ×1
+- falkhash.asm · ×1
+- farmhash-c.c · ×1
+- farmhash128_c · ×1
+- farmhash32_c · ×1
+- farmhash64_c · ×1
+- farsh32 · ×1
+- farsh64 · ×1
+- fasthash64 · ×1
+- fibonacci · ×1
+- fletcher2 · ×1
+- flood · ×1
+- floppsyhash_64 · ×1
+- key · ×1
+- latency · ×1
+- lexical analyzers · ×1
+- md5-128 · ×1
+- md5_32a · ×1
+- message authentication · ×1
+- metrohash128 · ×1
+- metrohash128_1 · ×1
+- metrohash128_2 · ×1
+- metrohash64 · ×1
+- metrohash64_1 · ×1
+- metrohash64_2 · ×1
+- mirhash32low · ×1
+- mirhashstrict · ×1
+- multiply_shift · ×1
+- preimage resistance · ×1
+- rounds · ×1
+- seahash32low · ×1
+- sha1-160 · ×1
+- sha1_32a · ×1
+- sha1ni · ×1
+- sha1ni_32 · ×1
+- sha2 · ×1
+- sha2-224 · ×1
+- sha2-224_64 · ×1
+- sha2-256 · ×1
+- sha2-256_64 · ×1
+- sha2ni-256 · ×1
+- sha2ni-256_64 · ×1
+- sha3-256 · ×1
+- sha3-256_64 · ×1
+- sumhash · ×1
+- sumhash32 · ×1
+- superfast · ×1
+- t1ha0_32be · ×1
+- t1ha0_32le · ×1
+- t1ha0_aes_avx1 · ×1
+- t1ha0_aes_avx2 · ×1
+- t1ha0_aes_noavx · ×1
+- t1ha1_64be · ×1
+- t1ha1_64le · ×1
+- t1ha2_atonce128 · ×1
+- t1ha2_stream · ×1
+- t1ha2_stream128 · ×1
+- tifuhash_64 · ×1
+- uniform distribution · ×1
+- wyhash32low · ×1
+- x17 · ×1
+- xxHash [ 8 ] · ×1
+- xxHash32 · ×1
+- xxHash64 · ×1
+- xxh128 · ×1
+- xxh128low · ×1
+- xxh3low · ×1

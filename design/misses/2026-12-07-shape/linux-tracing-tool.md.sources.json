@@ -1,0 +1,1986 @@
+{
+ "linux-tracing-tool": {
+  "1. Power state switch events": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. Power state switch events"
+   }
+  ],
+  "1. Slab allocation of small objects of unknown type": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. Slab allocation of small objects of unknown type"
+   }
+  ],
+  "2. Histogram Trigger Command": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Histogram Trigger Command"
+   }
+  ],
+  "2. Listing Available Events": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Listing Available Events"
+   }
+  ],
+  "2. Slab allocation of small objects of known type": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Slab allocation of small objects of known type"
+   }
+  ],
+  "3. Defining an event-enabled tracepoint": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. Defining an event-enabled tracepoint"
+   }
+  ],
+  "4. Per-CPU Allocator Activity": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4. Per-CPU Allocator Activity"
+   }
+  ],
+  "5. Analysing Event Variances with PCL": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5. Analysing Event Variances with PCL"
+   }
+  ],
+  "5. External Fragmentation": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5. External Fragmentation"
+   }
+  ],
+  "6. Higher-Level Analysis with Helper Scripts": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6. Higher-Level Analysis with Helper Scripts"
+   }
+  ],
+  "7. In-kernel trace event API": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7. In-kernel trace event API"
+   }
+  ],
+  "7. Lower-Level Analysis with PCL": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7. Lower-Level Analysis with PCL"
+   }
+  ],
+  "AI Flame Graphs": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Flame Graphs"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Flame Graphs"
+   }
+  ],
+  "AWS re:Invent 2019": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AWS re:Invent 2019"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AWS re:Invent 2019"
+   }
+  ],
+  "About this blog": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About this blog"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About this blog"
+   }
+  ],
+  "Active Bench": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Bench"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Bench"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "BPF Perf book": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BPF Perf book"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BPF Perf book"
+   }
+  ],
+  "BPF Performance Tools book": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BPF Performance Tools book"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BPF Performance Tools book"
+   }
+  ],
+  "BPF slides": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BPF slides"
+   }
+  ],
+  "Blog index": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog index"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog index"
+   }
+  ],
+  "Book sale until Dec 1": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Book sale until Dec 1"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Book sale until Dec 1"
+   }
+  ],
+  "Boot-time tracing Overview": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boot-time tracing Overview"
+   }
+  ],
+  "Brendan Gregg has a kprobe script": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brendan Gregg has a kprobe script"
+   }
+  ],
+  "Brendan Gregg's Blog": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brendan Gregg's Blog"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brendan Gregg's Blog"
+   }
+  ],
+  "Brendan@Intel.com": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brendan@Intel.com"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brendan@Intel.com"
+   }
+  ],
+  "CPU Sampling": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU Sampling"
+   }
+  ],
+  "Colony Graphs": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Colony Graphs"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Colony Graphs"
+   }
+  ],
+  "CoreSight Embedded Cross Trigger": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CoreSight Embedded Cross Trigger"
+   }
+  ],
+  "CoreSight System Configuration Manager": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CoreSight System Configuration Manager"
+   }
+  ],
+  "Coresight CPU Debug Module": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coresight CPU Debug Module"
+   }
+  ],
+  "Coresight Dummy Trace Module": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coresight Dummy Trace Module"
+   }
+  ],
+  "DTrace Tools": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DTrace Tools"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DTrace Tools"
+   }
+  ],
+  "DTraceToolkit": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DTraceToolkit"
+   }
+  ],
+  "Debugging kernel crashes": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging kernel crashes"
+   }
+  ],
+  "Deirdré Straughan": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deirdré Straughan"
+   }
+  ],
+  "Deterministic Automata Instrumentation": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deterministic Automata Instrumentation"
+   }
+  ],
+  "Deterministic Automata Monitor Synthesis": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deterministic Automata Monitor Synthesis"
+   }
+  ],
+  "Doom GPU Flame Graphs": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Doom GPU Flame Graphs"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Doom GPU Flame Graphs"
+   }
+  ],
+  "DtkshDemos": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DtkshDemos"
+   }
+  ],
+  "Dynamic ftrace with the function graph tracer": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic ftrace with the function graph tracer"
+   }
+  ],
+  "ETMv4 sysfs linux driver programming reference": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ETMv4 sysfs linux driver programming reference"
+   }
+  ],
+  "Entry data size and exit handlers on the same function": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Entry data size and exit handlers on the same function"
+   }
+  ],
+  "Event Histograms 1. Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Histograms 1. Introduction"
+   }
+  ],
+  "Event Tracing 1. Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Tracing 1. Introduction"
+   }
+  ],
+  "Examples of using the tracer": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examples of using the tracer"
+   }
+  ],
+  "Explanation Keyword Space-separated arguments": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explanation Keyword Space-separated arguments"
+   }
+  ],
+  "Filtering which functions to trace": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Filtering which functions to trace"
+   }
+  ],
+  "Flame Graphs": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flame Graphs"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flame Graphs"
+   }
+  ],
+  "Flame Scope": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flame Scope"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flame Scope"
+   }
+  ],
+  "Fprobe-based Event Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fprobe-based Event Tracing"
+   }
+  ],
+  "Fprobe-based Event Tracing Overview": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fprobe-based Event Tracing Overview"
+   }
+  ],
+  "Frequency Trails": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Frequency Trails"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Frequency Trails"
+   }
+  ],
+  "From DTrace to Linux": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "From DTrace to Linux"
+   }
+  ],
+  "From an LWN article": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "From an LWN article"
+   }
+  ],
+  "Full Site Map": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Full Site Map"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Full Site Map"
+   }
+  ],
+  "Function Tracer Design Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Function Tracer Design Introduction"
+   }
+  ],
+  "Function arguments at exit": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Function arguments at exit"
+   }
+  ],
+  "Function arguments at kretprobe": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Function arguments at kretprobe"
+   }
+  ],
+  "Functions and structures": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functions and structures"
+   }
+  ],
+  "Guessing Game": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guessing Game"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guessing Game"
+   }
+  ],
+  "HAVE_DYNAMIC_FTRACE": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_DYNAMIC_FTRACE"
+   }
+  ],
+  "HAVE_DYNAMIC_FTRACE + HAVE_FUNCTION_GRAPH_TRACER": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_DYNAMIC_FTRACE + HAVE_FUNCTION_GRAPH_TRACER"
+   }
+  ],
+  "HAVE_FTRACE_MCOUNT_RECORD": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_FTRACE_MCOUNT_RECORD"
+   }
+  ],
+  "HAVE_FUNCTION_GRAPH_FP_TEST": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_FUNCTION_GRAPH_FP_TEST"
+   }
+  ],
+  "HAVE_FUNCTION_GRAPH_TRACER": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_FUNCTION_GRAPH_TRACER"
+   }
+  ],
+  "HAVE_FUNCTION_TRACER": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_FUNCTION_TRACER"
+   }
+  ],
+  "HAVE_SYSCALL_TRACEPOINTS": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAVE_SYSCALL_TRACEPOINTS"
+   }
+  ],
+  "Hardware Latency Detector": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Latency Detector"
+   }
+  ],
+  "Hardware Latency Detector Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Latency Detector Introduction"
+   }
+  ],
+  "Heat Maps": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Heat Maps"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Heat Maps"
+   }
+  ],
+  "HiSilicon PCIe Tune and Trace device": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon PCIe Tune and Trace device"
+   }
+  ],
+  "HiSilicon PCIe Tune and Trace device Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon PCIe Tune and Trace device Introduction"
+   }
+  ],
+  "Histogram Design Notes ‘hist_debug’ trace event files": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Histogram Design Notes ‘hist_debug’ trace event files"
+   }
+  ],
+  "Homepage": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Homepage"
+   }
+  ],
+  "I hope this helped!": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I hope this helped!"
+   }
+  ],
+  "I think that’s it": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I think that’s it"
+   }
+  ],
+  "In-kernel memory-mapped I/O tracing": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "In-kernel memory-mapped I/O tracing"
+   }
+  ],
+  "In-kernel memory-mapped I/O tracing Preparation": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "In-kernel memory-mapped I/O tracing Preparation"
+   }
+  ],
+  "Intel is listening": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel is listening"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel is listening"
+   }
+  ],
+  "Kernel Line Tracing": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel Line Tracing"
+   }
+  ],
+  "Kprobe-based Event Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kprobe-based Event Tracing"
+   }
+  ],
+  "Kprobe-based Event Tracing Overview": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kprobe-based Event Tracing Overview"
+   }
+  ],
+  "Kprobes Features and Limitations": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kprobes Features and Limitations"
+   }
+  ],
+  "LISA14": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LISA14"
+   }
+  ],
+  "LTTng & SystemTap frontends": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LTTng & SystemTap frontends"
+   }
+  ],
+  "Latency tracing and events": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Latency tracing and events"
+   }
+  ],
+  "Leaving Intel": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Leaving Intel"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Leaving Intel"
+   }
+  ],
+  "Linux Crisis Tools": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Crisis Tools"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Crisis Tools"
+   }
+  ],
+  "Linux Foundation": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Foundation"
+   }
+  ],
+  "Linux Perf": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Perf"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Perf"
+   }
+  ],
+  "Linux Profiling at Netflix": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Profiling at Netflix"
+   }
+  ],
+  "Linux tracing zine": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux tracing zine"
+   }
+  ],
+  "LinuxCon North America 2014": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LinuxCon North America 2014"
+   }
+  ],
+  "Lockless Ring Buffer Design": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lockless Ring Buffer Design"
+   }
+  ],
+  "Making the Ring Buffer Lockless:": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Making the Ring Buffer Lockless:"
+   }
+  ],
+  "Mechanisms for collecting your delicious data": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mechanisms for collecting your delicious data"
+   }
+  ],
+  "Mechanisms for collecting your delicious delicious data": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mechanisms for collecting your delicious delicious data"
+   }
+  ],
+  "Monitorama talk": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Monitorama talk"
+   }
+  ],
+  "NMI Trace Events nmi_handler": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NMI Trace Events nmi_handler"
+   }
+  ],
+  "Netflix End of Series 1": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Netflix End of Series 1"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Netflix End of Series 1"
+   }
+  ],
+  "No More Blue Fridays": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No More Blue Fridays"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No More Blue Fridays"
+   }
+  ],
+  "Notes on Analysing Behaviour Using Events and Tracepoints": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Notes on Analysing Behaviour Using Events and Tracepoints"
+   }
+  ],
+  "Notes on BPF & eBPF": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Notes on BPF & eBPF"
+   }
+  ],
+  "Off-CPU Analysis": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Off-CPU Analysis"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Off-CPU Analysis"
+   }
+  ],
+  "On \"AI Brendans\" or \"Virtual Brendans": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "On \"AI Brendans\" or \"Virtual Brendans\""
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "On \"AI Brendans\" or \"Virtual Brendans\""
+   }
+  ],
+  "Options in the Boot Config": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Options in the Boot Config"
+   }
+  ],
+  "Oracle Linux DTrace": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oracle Linux DTrace"
+   }
+  ],
+  "Other Sites": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other Sites"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other Sites"
+   }
+  ],
+  "PNG": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PNG"
+   }
+  ],
+  "Per-Probe Event Filtering": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Per-Probe Event Filtering"
+   }
+  ],
+  "Perf Methods": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf Methods"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf Methods"
+   }
+  ],
+  "Persistent buffers across boots": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Persistent buffers across boots"
+   }
+  ],
+  "Polytechnique Montréal": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Polytechnique Montréal"
+   }
+  ],
+  "Python 3 has dtrace probes": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python 3 has dtrace probes"
+   }
+  ],
+  "RSS": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RSS"
+   },
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RSS"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RSS"
+   }
+  ],
+  "Read output from files in /sys/kernel/debug/tracing/": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read output from files in /sys/kernel/debug/tracing/"
+   }
+  ],
+  "Running osnoise tracer without workload": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Running osnoise tracer without workload"
+   }
+  ],
+  "Runtime Verification Runtime Verification": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Runtime Verification Runtime Verification"
+   }
+  ],
+  "SCaLE11x": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SCaLE11x"
+   }
+  ],
+  "Selecting function filters via index": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Selecting function filters via index"
+   }
+  ],
+  "Share the callbacks with kprobes": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share the callbacks with kprobes"
+   }
+  ],
+  "Skip to main content": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to main content"
+   }
+  ],
+  "Specials": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specials"
+   }
+  ],
+  "Start Here": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Start Here"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Start Here"
+   }
+  ],
+  "Static Tracepoints": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Static Tracepoints"
+   }
+  ],
+  "Synopsis of fprobe-events": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synopsis of fprobe-events"
+   }
+  ],
+  "Synopsis of kprobe_events": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synopsis of kprobe_events"
+   }
+  ],
+  "Synopsis of uprobe_tracer": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synopsis of uprobe_tracer"
+   }
+  ],
+  "Sys Perf book": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sys Perf book"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sys Perf book"
+   }
+  ],
+  "System Trace Module stm_source": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Trace Module stm_source"
+   }
+  ],
+  "Systems Performance 2nd Ed": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systems Performance 2nd Ed"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systems Performance 2nd Ed"
+   }
+  ],
+  "Systems Performance book": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systems Performance book"
+   }
+  ],
+  "Systemtap kernel module": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systemtap kernel module"
+   }
+  ],
+  "TCP retransmits": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TCP retransmits"
+   }
+  ],
+  "TIL": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TIL"
+   }
+  ],
+  "TODO": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TODO"
+   }
+  ],
+  "TSA Method": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TSA Method"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TSA Method"
+   }
+  ],
+  "TensorFlow Library Performance": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TensorFlow Library Performance"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TensorFlow Library Performance"
+   }
+  ],
+  "Terminology used in this Document": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminology used in this Document"
+   }
+  ],
+  "The Return of the Frame Pointers": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Return of the Frame Pointers"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Return of the Frame Pointers"
+   }
+  ],
+  "The bcc frontend for eBPF": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The bcc frontend for eBPF"
+   }
+  ],
+  "The fprobe entry/exit handler": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The fprobe entry/exit handler"
+   }
+  ],
+  "The ftrace_ops structure": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The ftrace_ops structure"
+   }
+  ],
+  "The kprobes debugfs interface": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The kprobes debugfs interface"
+   }
+  ],
+  "The kprobes sysctl interface": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The kprobes sysctl interface"
+   }
+  ],
+  "Third Stage Engineering": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Third Stage Engineering"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Third Stage Engineering"
+   }
+  ],
+  "Trace performance monitoring and diagnostics monitor": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trace performance monitoring and diagnostics monitor"
+   }
+  ],
+  "Tracefs ring-buffer memory mapping": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracefs ring-buffer memory mapping"
+   }
+  ],
+  "Tracefs ring-buffer memory mapping Overview": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracefs ring-buffer memory mapping Overview"
+   }
+  ],
+  "Tracing Function Tracer Design": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing Function Tracer Design"
+   }
+  ],
+  "USDT": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USDT"
+   },
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USDT"
+   }
+  ],
+  "USDT / dtrace probes": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USDT / dtrace probes"
+   }
+  ],
+  "USE Method": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USE Method"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USE Method"
+   }
+  ],
+  "USENIX SREcon APAC 2023": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USENIX SREcon APAC 2023"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USENIX SREcon APAC 2023"
+   }
+  ],
+  "Ulia Ea": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ulia Ea"
+   }
+  ],
+  "Userspace function calls": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace function calls"
+   }
+  ],
+  "Using Coresight for Kernel panic and Watchdog reset": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Coresight for Kernel panic and Watchdog reset"
+   }
+  ],
+  "Using SystemTap": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using SystemTap"
+   }
+  ],
+  "Using ftrace to hook to functions": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using ftrace to hook to functions"
+   }
+  ],
+  "Using ftrace to hook to functions Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using ftrace to hook to functions Introduction"
+   }
+  ],
+  "Using the Linux Kernel Tracepoints": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the Linux Kernel Tracepoints"
+   }
+  ],
+  "Using the Linux Kernel Tracepoints Purpose of tracepoints": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the Linux Kernel Tracepoints Purpose of tracepoints"
+   }
+  ],
+  "Using the tracer for debugging": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the tracer for debugging"
+   }
+  ],
+  "Using the tracer for debugging Introduction": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the tracer for debugging Introduction"
+   }
+  ],
+  "Various ftrace frontends": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Various ftrace frontends"
+   }
+  ],
+  "Velocity tutorial": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Velocity tutorial"
+   }
+  ],
+  "WSS Estimation": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WSS Estimation"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WSS Estimation"
+   }
+  ],
+  "What can you trace?": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What can you trace?"
+   }
+  ],
+  "Why Don't You Use": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Don't You Use"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Don't You Use"
+   }
+  ],
+  "Why I joined OpenAI": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why I joined OpenAI"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why I joined OpenAI"
+   }
+  ],
+  "Write to files in /sys/kernel/debug/tracing/": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write to files in /sys/kernel/debug/tracing/"
+   }
+  ],
+  "You ask the linux kernel to trace malloc for you from libc": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You ask the linux kernel to trace malloc for you from libc"
+   }
+  ],
+  "You call the perf_event_open system call": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You call the perf_event_open system call"
+   }
+  ],
+  "You decide you want to trace a kprobe": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You decide you want to trace a kprobe"
+   }
+  ],
+  "You decide you want to trace the malloc function in libc": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You decide you want to trace the malloc function in libc"
+   }
+  ],
+  "You have your precious precious data!": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You have your precious precious data!"
+   }
+  ],
+  "a picture version": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "a picture version"
+   }
+  ],
+  "architecture document": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "architecture document"
+   }
+  ],
+  "article on ftrace": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "article on ftrace"
+   }
+  ],
+  "brendan gregg has a good post from 2015": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brendan gregg has a good post from 2015"
+   }
+  ],
+  "choosing a linux tracer": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "choosing a linux tracer"
+   }
+  ],
+  "comments powered by Disqus": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "comments powered by Disqus"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "comments powered by Disqus"
+   }
+  ],
+  "dynamic ftrace": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic ftrace"
+   }
+  ],
+  "eBPF Documentary": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Documentary"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Documentary"
+   }
+  ],
+  "eBPF Observability Tools Are Not Security Tools": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Observability Tools Are Not Security Tools"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Observability Tools Are Not Security Tools"
+   }
+  ],
+  "eBPF Tools": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Tools"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF Tools"
+   }
+  ],
+  "eBPF samples": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eBPF samples"
+   }
+  ],
+  "flame graph": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flame graph"
+   }
+  ],
+  "function counting": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "function counting"
+   }
+  ],
+  "function graph tracer": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "function graph tracer"
+   }
+  ],
+  "here": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "here"
+   }
+  ],
+  "hist_debug’ trace event files": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "‘hist_debug’ trace event files"
+   }
+  ],
+  "home": [
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "home"
+   }
+  ],
+  "https://github.com/iovisor/bcc": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/iovisor/bcc"
+   }
+  ],
+  "ktap Examples": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ktap Examples"
+   }
+  ],
+  "my homepage": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "my homepage"
+   }
+  ],
+  "off-CPU Time Flame Graphs": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "off-CPU Time Flame Graphs"
+   }
+  ],
+  "perf Examples": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf Examples"
+   },
+   {
+    "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf Examples"
+   }
+  ],
+  "perf_events Examples": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_events Examples"
+   }
+  ],
+  "perf_events page": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_events page"
+   }
+  ],
+  "relayfs or something": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "relayfs or something"
+   }
+  ],
+  "slide 28": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "slide 28"
+   }
+  ],
+  "some conclusions": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "some conclusions"
+   }
+  ],
+  "subsecond offset spectrogram": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "subsecond offset spectrogram"
+   }
+  ],
+  "summary in pictures": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "summary in pictures"
+   }
+  ],
+  "systemtap-lwtools": [
+   {
+    "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemtap-lwtools"
+   }
+  ],
+  "this paper from 2004": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "this paper from 2004"
+   }
+  ],
+  "timerlat and osnoise": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "timerlat and osnoise"
+   }
+  ],
+  "trace entries": [
+   {
+    "source": "https://docs.kernel.org/6.15/trace/index.html",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trace entries"
+   }
+  ],
+  "what tracing tool should I use though": [
+   {
+    "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+    "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "what tracing tool should I use though"
+   }
+  ]
+ }
+}

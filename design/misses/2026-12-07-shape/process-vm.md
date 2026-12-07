@@ -1,0 +1,171 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## process-vm · Name a bytecode virtual machine
+- 32-bit · ×1
+- 64-bit · ×1
+- Ahead-of-time compilation · ×1
+- Application binary interface · ×1
+- Application programming interface · ×1
+- Application virtualization · ×1
+- Asynchronous module definition · ×1
+- Byte Code Engineering Library · ×1
+- Bytecodes of many implementations of the Smalltalk language · ×1
+- C to Java virtual machine compilers · ×1
+- Category Outline Index Wikibook · ×1
+- Category of discontinued JVMs · ×1
+- Common Intermediate Language · ×1
+- Comparison of Java virtual machines · ×1
+- Comparison of JavaScript frameworks · ×1
+- Comparison of application virtualization software · ×1
+- Comparison of browser engines · ×1
+- Comparison of platform virtualization software · ×1
+- Comparison of web browsers · ×1
+- Documentation generators · ×1
+- Eclipse Public License · ×1
+- EiffelStudio for the Eiffel programming language · ×1
+- Ericsson implementation of Erlang uses BEAM bytecodes · ×1
+- Execution Runtime system · ×1
+- Ext JS · ×1
+- Foreign function interface · ×1
+- GPL-2.0+ · ×1
+- Glasgow Haskell Compiler · ×1
+- HTML HTML5 · ×1
+- IBM i · ×1
+- Icon [ 19 ] and Unicon [ 20 ] programming languages · ×1
+- Intermediate representation · ×1
+- Intermediate representations · ×1
+- JDK 6 · ×1
+- James Webb Space Telescope · ×1
+- Java virtual machines · ×1
+- JavaScript web frameworks · ×1
+- Just-in-time compilation · ×1
+- KEYBOARD.SYS · ×1
+- LGPL-2.0 · ×1
+- LGPL-2.0+ · ×1
+- LGPL-2.1 · ×1
+- LGPL-2.1+ · ×1
+- LGPL-3.0+ · ×1
+- LLVM IR · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- List of ECMAScript engines · ×1
+- List of Java virtual machines · ×1
+- List of JavaScript engines · ×1
+- List of JavaScript libraries · ×1
+- List of application servers · ×1
+- Lua language uses a register-based bytecode virtual machine · ×1
+- MIX 10 · ×1
+- MPL-1.1+ · ×1
+- Major implementations · ×1
+- Microsoft P-code used in Visual C++ and Visual Basic · ×1
+- Netscape Navigator 2.0b1 · ×1
+- Notable compilers and toolchains · ×1
+- O-code of the BCPL programming language · ×1
+- OS X · ×1
+- Objective-C and Swift 's · ×1
+- PC DOS · ×1
+- Perl 5 · ×1
+- Pyramid 2000 adventure game · ×1
+- R environment for statistical computing · ×1
+- Sable Research Group · ×1
+- Secure multi-party computation · ×1
+- Source code Object code Bytecode Machine code Microcode · ×1
+- SpiderMonkey TraceMonkey · ×1
+- Sun Microsystems · ×1
+- TIMI is used by compilers on the IBM i platform · ×1
+- Transcompilation · ×1
+- Visual Basic for Applications · ×1
+- Visual Basic for Applications compiles to bytecode · ×1
+- Visual FoxPro compiles to bytecode · ×1
+- Web IDL · ×1
+- YARV and Rubinius for Ruby · ×1
+- Zend Engine opcodes for PHP · ×1
+- abstract syntax tree · ×1
+- adding citations to reliable sources · ×1
+- ahead-of-time · ×1
+- asm.js · ×1
+- bc · ×1
+- books · ×1
+- browser engine · ×1
+- byte · ×1
+- bytecode · ×1
+- comparison · ×1
+- compiler · ×1
+- context threading · ×1
+- cross-platform · ×1
+- crt0 · ×1
+- direct-threaded · ×1
+- discontinued Maxine · ×1
+- engines · ×1
+- esbuild · ×1
+- esoteric · ×1
+- game engines · ×1
+- human-readable · ×1
+- improve it · ×1
+- improve this article · ×1
+- inline caching · ×1
+- inline citations · ×1
+- interpretation · ×1
+- interpreter · ×1
+- interpreters · ×1
+- invokedynamic · ×1
+- just-in-time · ×1
+- just-in-time compilation · ×1
+- list · ×1
+- m-code of the MATLAB language [ 23 ] · ×1
+- m4 · ×1
+- m68k · ×1
+- machine language · ×1
+- mawk · ×1
+- memory protection · ×1
+- meta-circular evaluator · ×1
+- microcontroller · ×1
+- microcontrollers · ×1
+- model of computation · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- nginx · ×1
+- npm · ×1
+- op-code · ×1
+- opcodes · ×1
+- operating system · ×1
+- original research · ×1
+- p-code · ×1
+- p-code of UCSD Pascal implementation of the Pascal language · ×1
+- partial evaluation · ×1
+- pnpm · ×1
+- programming language · ×1
+- qooxdoo · ×1
+- random access machine · ×1
+- recursive descent parser · ×1
+- reference counting · ×1
+- register · ×1
+- register machine · ×1
+- register machines · ×1
+- relate · ×1
+- removed · ×1
+- rendering engine · ×1
+- runtime · ×1
+- runtime system · ×1
+- runtimes · ×1
+- sandbox · ×1
+- scholar · ×1
+- semantic analysis · ×1
+- software portability · ×1
+- source code · ×1
+- stack · ×1
+- stack- · ×1
+- synthesis · ×1
+- talk page · ×1
+- technologies · ×1
+- tree · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- virtual machines · ×1
+- web browser · ×1
+- x86 · ×1
+- x86-64 · ×1
+- yarn · ×1
+- yt-dlp · ×1
+

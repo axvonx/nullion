@@ -1,0 +1,144 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## operating-system · Name an operating system
+- 386BSD-0.0 · ×1
+- 4.1BSD with BBN's TCP/IP Code · ×1
+- 4.3BSD from UWisc · ×1
+- ALGOL · ×1
+- ALU-USA-statement.pdf · ×1
+- APL · ×1
+- About · ×1
+- Acknowledgements · ×1
+- Actions · ×1
+- Addenda to 7th Edition · ×1
+- AmigaOS-like · ×1
+- Apple · ×1
+- Arnold D. Robbins · ×1
+- BBN V6 with TCP/IP · ×1
+- Blog · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- By Industry Healthcare · ×1
+- C++ · ×1
+- Caldera-license.pdf · ×1
+- Code · ×1
+- Computer History Museum · ×1
+- Contact · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DOS-like · ×1
+- Developer articles · ×1
+- Docs · ×1
+- EXEC 8 /OS 1100/ OS 2200 · ×1
+- Eighth Edition Unix · ×1
+- Epoch · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FORTRAN · ×1
+- Fault-tolerant control systems · ×1
+- Fifth Edition Unix · ×1
+- Financial services · ×1
+- First Edition Unix · ×1
+- Fourth Edition Unix · ×1
+- FreeBSD Git repository · ×1
+- GM OS & GM-NAA I/O · ×1
+- General purpose timesharing · ×1
+- Git · ×1
+- GitHub account settings · ×1
+- HTML · ×1
+- Interdata 7/32 Port · ×1
+- Large general purpose mainframe operating systems · ×1
+- License · ×1
+- List of Unix commands · ×1
+- List of Unix daemons · ×1
+- List of Unix systems · ×1
+- Microsoft · ×1
+- Miscellaneous special purpose systems · ×1
+- Name · ×1
+- Net2 · ×1
+- Ninth Edition Unix · ×1
+- OEM DR-DOS 7.04-7.05 · ×1
+- OSEK-compliant · ×1
+- OpenSolaris build 135 · ×1
+- Others · ×1
+- PDP-11 3+2 · ×1
+- PWB/UNIX 1.0 · ×1
+- Perl · ×1
+- Personal operating systems · ×1
+- Please see here for the issue tracker · ×1
+- Pricing · ×1
+- Privacy · ×1
+- RSX/VMS-like · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Second Edition Unix · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Seventh Edition Unix · ×1
+- Sign up · ×1
+- Single-application control programs · ×1
+- Sixth Edition Unix · ×1
+- Small and medium teams · ×1
+- Software Preservation Group · ×1
+- Status · ×1
+- Sudo · ×1
+- Sun's Release of NFS v2 · ×1
+- Tags · ×1
+- Tenth Edition Unix · ×1
+- Terms · ×1
+- The 'nsys' Kernel · ×1
+- The Net/2 Distribution · ×1
+- Third Edition Unix · ×1
+- UNIX Program Generic Issue 3 · ×1
+- Unix 32/V Report · ×1
+- Unix-like · ×1
+- V7M 2.1 · ×1
+- bell-labs · ×1
+- berkeley · ×1
+- capability-based · ×1
+- cd to the repo directory · ×1
+- citation needed · ×1
+- contribute here · ×1
+- ctcompare · ×1
+- doi:10.1145/3196398.3196476 · ×1
+- dskres.s · ×1
+- dsksav.s · ×1
+- dspinellis · ×1
+- evolution · ×1
+- files that map file paths to authors · ×1
+- here · ×1
+- http://dx.doi.org/10.1109/TSE.2019.2892149 · ×1
+- http://www.mcjones.org/dustydecks/ · ×1
+- https://github.com/dspinellis/unix-history-make · ×1
+- hybrid kernel · ×1
+- in these files · ×1
+- iriver clix · ×1
+- macro assembler · ×1
+- maksys.s · ×1
+- managed code · ×1
+- memory safety · ×1
+- mini-supercomputers · ×1
+- multilevel security · ×1
+- open source · ×1
+- operating system · ×1
+- operating systems · ×1
+- paul@mcjones.org · ×1
+- real-time operating system · ×1
+- releases.md · ×1
+- scope.cas · ×1
+- snapshot · ×1
+- the 386BSD patchkit, · ×1
+- the CSRG SCCS history, · ×1
+- this link · ×1
+- this page · ×1
+- trysys.s · ×1
+- two releases of 386BSD, · ×1
+- type safety · ×1
+- unix-history-make · ×1
+- unix-history-repo · ×1
+- virtual machine · ×1
+- virtual memory · ×1
+- ← Sitemap · ×1
+

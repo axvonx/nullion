@@ -1,0 +1,359 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## documentation-generator · Name a documentation generator
+- AGPL-3 · ×1
+- AI-Powered Documentation Tools 4 · ×1
+- AI-powered Tools · ×1
+- API · ×1
+- API Blueprint Examples · ×1
+- API Design Tools 3 · ×1
+- API Documentation · ×1
+- API Documentation Best Practices · ×1
+- API Documentation Guide · ×1
+- API Documentation Template · ×1
+- API Gateways with Doc Features 5 · ×1
+- API Monitoring Tools 5 · ×1
+- API Reference template · ×1
+- API Testing with Doc Features 7 · ×1
+- About · ×1
+- Actions CI/CD and automation · ×1
+- Advisories · ×1
+- All services · ×1
+- Architectural Documentation · ×1
+- Archives · ×1
+- Async API Generator · ×1
+- AsyncAPI React Component · ×1
+- AsyncAPI Specification · ×1
+- Awesome · ×1
+- Awesome Documentation | vipulgupta2048 · ×1
+- Awesome GitHub Wikis · ×1
+- Awesome Open Source Documents · ×1
+- Become a sponsor · ×1
+- Best practices for writing code comments · ×1
+- Best-README-Template · ×1
+- Blog · ×1
+- Bug report template · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C# 2 · ×1
+- C4 Diagrams | Mermaid · ×1
+- CC BY-SA 4.0 · ×1
+- CONTRIBUTING template · ×1
+- CSS · ×1
+- CSS 2 · ×1
+- Capitalize My Title · ×1
+- Checker & Formatter · ×1
+- Cloudflare Pages · ×1
+- Code Documentation · ×1
+- Code Of Conduct template · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code readability · ×1
+- Codespaces Cloud development environments · ×1
+- Color Contrast Checker · ×1
+- Command Line Interface Guidelines · ×1
+- Comments and Docstrings · ×1
+- Commits · ×1
+- Communication Patterns · ×1
+- Comparison of documentation generators · ×1
+- Complete Platforms 9 · ×1
+- Concept template · ×1
+- Confluence in a Docker container · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Create accessible documents | UW Madison · ×1
+- Created · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Dashboards · ×1
+- Default Branch · ×1
+- Dependabot · ×1
+- Dependency Parser · ×1
+- Dependency Resolver · ×1
+- Design Docs at Google · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Diff · ×1
+- Digest · ×1
+- Do not share my personal information · ×1
+- DocOps Collection · ×1
+- Docker · ×1
+- Docstring Conventions · ×1
+- Documentation Generators 14 · ×1
+- Documentation Hosting 8 · ×1
+- Documentation Templates 5 · ×1
+- Documentation Types · ×1
+- Documentation Types User Documentation · ×1
+- Documentation generator · ×1
+- Documenting Python Code · ×1
+- Documents Accessibility · ×1
+- Ecosyste.ms · ×1
+- Editorial guidelines for Apple · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Flexible REST API Visualizer · ×1
+- Fork 44 · ×1
+- Forks · ×1
+- Free and open-source software portal · ×1
+- Free documentation generators · ×1
+- Funds · ×1
+- General Tools Site Builder · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Docs Style guide · ×1
+- GitHub GraphQL API documentation · ×1
+- GitHub Repository hosting · ×1
+- Go 2 · ×1
+- Google developer documentation style guide · ×1
+- GraphQL Documentation Guide · ×1
+- HAL · ×1
+- Homepage: · ×1
+- Host · ×1
+- How to Write Good Documentation | UC Berkeley · ×1
+- IDE Extensions & Plugins 5 · ×1
+- IEEE Test Plan Template · ×1
+- Illustrations | Popsy · ×1
+- Installation template · ×1
+- Issues · ×1
+- JSON Schema Tools · ×1
+- JSON representation · ×1
+- Java 2 · ×1
+- LICENSE · ×1
+- Language-Specific Tools 9 · ×1
+- Last Pushed · ×1
+- Last Synced · ×1
+- License Parser · ×1
+- License templates · ×1
+- Literate programming · ×1
+- Localize the Docs · ×1
+- Markdown Tools 5 · ×1
+- Material for MkDocs · ×1
+- Maven Javadoc Plugin · ×1
+- Mermaid Live Editor · ×1
+- Metadata Files · ×1
+- Microsoft Writing Style Guide · ×1
+- More Topics Communities · ×1
+- NRG · ×1
+- Node.js server version · ×1
+- Nordic APIs Blog · ×1
+- OST · ×1
+- Open Collective · ×1
+- Open Issues · ×1
+- Open Source Tools 10 · ×1
+- OpenAPI Editor for Eclipse · ×1
+- OpenAPI Examples · ×1
+- OpenAPI Generator · ×1
+- OpenAPI Preview for VS Code · ×1
+- OpenAPI Specification · ×1
+- Owner · ×1
+- PRD · ×1
+- PRD templates for product managers · ×1
+- Packages · ×1
+- Papers · ×1
+- Performance Test Plan Document · ×1
+- Performance Test Report Template · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Privacy · ×1
+- Product Templates · ×1
+- Project documentation | Slite · ×1
+- RAML · ×1
+- RAML Documentation Guide · ×1
+- RAML Specification · ×1
+- README · ×1
+- REST API Design Rulebook · ×1
+- REST API Tutorial · ×1
+- RapidAPI Analytics · ×1
+- ReDoc for VS Code · ×1
+- Readability checker · ×1
+- Reasoning Formats · ×1
+- Red Hat Technical Writing Style Guide · ×1
+- Reference guides · ×1
+- Reference template · ×1
+- Release Notes template · ×1
+- Report repository · ×1
+- Repositories · ×1
+- Request for Comment template · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- Ruby 2 · ×1
+- Rust 1 · ×1
+- SBOM Parser · ×1
+- SDK Reference Manuals · ×1
+- SEO · ×1
+- SONiC Test Plan Template · ×1
+- Search Engine Optimization · ×1
+- Search engine optimization · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Self-documenting code · ×1
+- Sign up · ×1
+- Size · ×1
+- Small and medium teams · ×1
+- Software license · ×1
+- Specification Tools 10 · ×1
+- Spellcheck GitHub Actions · ×1
+- Sponsors · ×1
+- Stars · ×1
+- Static Site Generators for Docs 5 · ×1
+- Status · ×1
+- Style guide template · ×1
+- Summary · ×1
+- Sun Microsystems · ×1
+- Support · ×1
+- Support Customer support · ×1
+- Swagger Inspector · ×1
+- Swagger Petstore · ×1
+- Swagger UI Themes · ×1
+- Swagger Viewer for VS Code · ×1
+- Tables Generator · ×1
+- Technical Documentation and Process · ×1
+- Technical Writer HQ · ×1
+- Technical Writing Courses for Engineers · ×1
+- Technical Writing | Reddit · ×1
+- Template Download · ×1
+- Terminology system guide template · ×1
+- Terms · ×1
+- Test Case Template · ×1
+- Test Documentation · ×1
+- TestCases and Templates for Manual Software Testing · ×1
+- Text to Confluence · ×1
+- The API Handyman · ×1
+- The Bezos API Mandate · ×1
+- The Documentation System · ×1
+- The Engineer's Guide to Writing Meaningful Code Comments · ×1
+- The Facts About FAQs · ×1
+- The Federated Wiki · ×1
+- The Good Docs Project · ×1
+- The Ultimate Guide To Software Architecture Documentation · ×1
+- This list may not reflect recent changes · ×1
+- Timeline · ×1
+- Troubleshooting template · ×1
+- Tutorial template · ×1
+- TypeScript TSDoc · ×1
+- URL · ×1
+- User Documentation · ×1
+- Visual Documentation Tools 7 · ×1
+- WSDL · ×1
+- WSO2 API Manager · ×1
+- Watchers · ×1
+- Website Accessibility Checker · ×1
+- What is Continuous Documentation? The manifesto · ×1
+- Writerside | JetBrains · ×1
+- Writing Test Plan Items | VS Code · ×1
+- Writing a perfect technical tutorial · ×1
+- alex · ×1
+- api 7 · ×1
+- api-docs · ×1
+- api-documentation 3 · ×1
+- api-testing 2 · ×1
+- arc42 · ×1
+- asciinema · ×1
+- awesome · ×1
+- awesome-docgen · ×1
+- awesome-documentation · ×1
+- awesome-list · ×1
+- bdd 2 · ×1
+- bookdown · ×1
+- c4-draw.io · ×1
+- carbon · ×1
+- category · ×1
+- cli 2 · ×1
+- commonmark 2 · ×1
+- contribution · ×1
+- coreapi 1 · ×1
+- dartdoc_modern · ×1
+- developer-tools 2 · ×1
+- diagramming · ×1
+- django 1 · ×1
+- django-rest-framework 1 · ×1
+- docs · ×1
+- docs-as-code · ×1
+- docs-generator · ×1
+- docs-site · ×1
+- document · ×1
+- documentation · ×1
+- documentation 6 · ×1
+- documentation generators · ×1
+- documentation-generator · ×1
+- documentation-generator 5 · ×1
+- documentation-site · ×1
+- documentation-template · ×1
+- documentation-tool · ×1
+- documentation-tool 3 · ×1
+- documentation.js · ×1
+- documentations · ×1
+- docusaurus 1 · ×1
+- draw.io · ×1
+- ecosyste.ms · ×1
+- ecosyste.ms All services Data Packages · ×1
+- free software · ×1
+- free software license · ×1
+- gfm 1 · ×1
+- github/ workflows · ×1
+- graphql 2 · ×1
+- https://github.com/docgeni/awesome-docgen · ×1
+- javadoc.io · ×1
+- javascript 4 · ×1
+- jonschlinkert 1 · ×1
+- linkinator · ×1
+- man pages · ×1
+- markdown 3 · ×1
+- markdown-it 1 · ×1
+- markdown-parser 1 · ×1
+- markdownlint.json · ×1
+- md 1 · ×1
+- mock-server 3 · ×1
+- node 1 · ×1
+- nodejs 2 · ×1
+- notabene · ×1
+- oas 2 · ×1
+- open source software · ×1
+- openapi 10 · ×1
+- openapi-specification 5 · ×1
+- openapi3 7 · ×1
+- openapi31 1 · ×1
+- parse 1 · ×1
+- parser 1 · ×1
+- pengqun · ×1
+- perlpod · ×1
+- pre-commit-config.yaml · ×1
+- protoc-gen-doc · ×1
+- reStructuredText · ×1
+- reactjs 1 · ×1
+- readme.so · ×1
+- redoc 2 · ×1
+- rest 6 · ×1
+- rest-api 5 · ×1
+- reveal.js · ×1
+- rrweb · ×1
+- ruby 1 · ×1
+- scripts · ×1
+- slate 2 · ×1
+- software-documentation · ×1
+- software-engineering · ×1
+- source code · ×1
+- sourcekit 1 · ×1
+- sourcekitten 1 · ×1
+- static-site-generator 2 · ×1
+- swagger 8 · ×1
+- swagger-codegen 2 · ×1
+- swagger-oss 2 · ×1
+- swagger-ui 2 · ×1
+- syntax-highlighting 1 · ×1
+- test 2 · ×1
+- testing 2 · ×1
+- testing-framework 2 · ×1
+- tools/ repo-health · ×1
+- webapi 2 · ×1
+- wiki · ×1
+- xyd · ×1
+

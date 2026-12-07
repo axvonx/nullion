@@ -170,3 +170,21 @@ Bit Flip:
 | links | done | 19 |
 | precision | done | 20 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (62): Adams method, AutoTsit5, AutoVern6, AutoVern7, AutoVern8, AutoVern9, Backward Euler method, EPIRK4s3A, EPIRK4s3B, EXPRB53s3, Feagin10, Feagin12, Feagin14, Runge-Kutta-Fehlberg method, Crank–Nicolson, Crouzeix, Lobatto IIIB, Lobatto IIIC, Lobatto IIID, Lobatto IIIE, Lobatto IIIF, Implicit midpoint, Qin–Zhang, Radau IA, Ralston's second-order method, Ralston's third-order method, Heun's third-order method, Kraaijevanger-Spijker, Gauss-Legendre IRK, Lawson-Euler, ode113, ode23t, ode23tb, ode4, ode78, Exp4, BS3, Newmark-beta, Nordsieck, PDIRK, Runge-Kutta-Nyström (RKN), Rosenbrock, SDIRK, SSPRK, Symplectic Runge-Kutta, Taylor series method, Tsit5, Verner, ProbNumDiffEq, ROS34PW1a, ROS34PW1b, Ros4LStab, RosShamp4, RK23, RK45, SUNDIALS, TaylorIntegration.jl, TsitPap8, Adams, LSODAR, LSODES, trapezoidal method.
+- Folded into an existing answer as an alias (3): CVODE_Adams -> CVODE, Implicit Adams -> Adams-Moulton, RK2 -> Runge-Kutta 4.
+- Rejected to design/inbox-rejected/ode-solver.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:02 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (66): IRKGaussLegendre.jl, Low-storage Runge-Kutta, Stabilized implicit Runge-Kutta, Stabilized Runge-Kutta, ProbNumDiffEq.jl, Runge-Kutta-Nyström, Exponential Rosenbrock methods, AutoDP5, Beeman's algorithm, Bogacki–Shampine method, Cash–Karp method, Dormand–Prince method, EPIRK5P1, EPIRK5P2, ETDRK2, ETDRK3, ETDRK4, Explicit extrapolation methods, Explicit multistep methods, Exponential Euler, Exponential Runge-Kutta Methods, Exponential integrator, Exprb32, Exprb43, Fully Implicit Runge-Kutta methods, Gauss-Legendre Runge-Kutta method, Implicit midpoint method, Kraaijevanger-Spijker method, GRK4T, Gauss-Legendre methods, General linear methods, Heun-Euler, KVAERNO_4_2_3, KVAERNO_5_3_4, KVAERNO_7_4_5, Leapfrog integration, Linear multistep method, Low-Storage Methods, Newmark-beta method, ODE.jl, PDIRK44, Parallel DIRK, Parallel Explicit RK, QBDF, RK67a, RK67b, RK79, RK79d, RK79e, RK8(11), Rosenbrock methods, Rosenbrock-W methods, Runge–Kutta methods, SAYFY_ABURUB_6_3_4, SDIRK methods, SDIRK2, SDIRK_5_3_4, Semi-implicit Euler method, Symplectic integrator, TanYam7, Verner 8(5)6, Verlet integration, Yoshida integrator, Zonneveld 5(3)4, rk78dp, Trapezoidal rule.
+- Folded into an existing answer as an alias (7): Explicit Runge–Kutta methods -> Runge-Kutta 4, Fehlberg 6(4)5 (RKF45) -> RKF45, Radau (RADAU5) -> RADAU, Bogacki–Shampine 3(2) (RK23BS) -> Bogacki-Shampine, Cash–Karp 4(5) -> Cash-Karp, rk45dp6 -> Dormand-Prince, rk45dp7 -> Dormand-Prince.
+- Rejected to design/inbox-rejected/ode-solver.md: 5.
+- Left for you in the Inbox: 46 (37 unsure, 9 titles to name, 0 clash with a tiered name).

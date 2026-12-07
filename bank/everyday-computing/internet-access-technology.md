@@ -6,11 +6,11 @@ id: internet-access-technology · domain: everyday-computing · status: draft
 - dial-up | dial-up internet access | 56k modem | dial-up internet (auto)
 - DSL | digital subscriber line | xDSL (auto)
 - fibre | fiber | fiber internet | fibre internet | fibre-optic internet | fiber optic internet | fibre optic | fiber optic (auto)
-- satellite | satellite internet | satellite internet access | satellite broadband | sat internet (auto)
+- satellite | satellite internet | satellite internet access | satellite broadband | sat internet | Geostationary satellite internet | geostationary satellite | LEO satellite internet | LEO satellite (auto)
 - 5G | 5G NR | new radio | 5G New Radio | fifth generation (auto)
 - cable | cable internet | cable internet access | cable broadband | cable modem internet (auto)
 - Wi-Fi | WLAN | wireless LAN | Wi-Fi 6 | Wi-Fi 7 (auto)
-- 4G | LTE | long term evolution | LTE (telecommunication) | E-UTRA | IMT Advanced | 4G LTE | fourth generation (auto)
+- 4G | LTE | long term evolution | LTE (telecommunication) | E-UTRA | IMT Advanced | 4G LTE | fourth generation | LTE-Advanced (auto)
 - Ethernet | wired Ethernet | Ethernet internet | wired connection (auto)
 - 3G | third generation | IMT-2000 | 3G data (auto)
 
@@ -30,7 +30,7 @@ id: internet-access-technology · domain: everyday-computing · status: draft
 - SDSL | symmetric digital subscriber line (auto)
 
 ## Memory leak
-- WiMAX | IEEE 802.16 | worldwide interoperability for microwave access | 802.16 (auto)
+- WiMAX | IEEE 802.16 | worldwide interoperability for microwave access | 802.16 | Mobile WiMAX (auto)
 - Amazon Leo | Project Kuiper | Kuiper (auto)
 
 ## Race condition
@@ -40,6 +40,10 @@ id: internet-access-technology · domain: everyday-computing · status: draft
 - 10G-PON | XG-PON | XGS-PON | Higher Speed PON | G.987 (auto)
 - Guowang | China SatNet (auto)
 - Qianfan | Thousand Sails | Spacesail (auto)
+- DOCSIS 3.1 | D3.1 (auto)
+- DOCSIS 3.0 | D3.0 (auto)
+- DOCSIS 4.0 | D4.0 (auto)
+- HSUPA | High Speed Uplink Packet Access | Enhanced Uplink | EUL (auto)
 
 ## Heisenbug
 - HDSL | high-bit-rate digital subscriber line | HDSL2 | high-bit-rate digital subscriber line 2 (auto)
@@ -81,24 +85,16 @@ id: internet-access-technology · domain: everyday-computing · status: draft
 - VSAT | very-small-aperture terminal (auto)
 - Ethernet in the first mile | EFM (auto)
 - Wireless local loop | WLL (auto)
+- long-range Wi-Fi (auto)
+- V.92 | ITU-T V.92 (auto)
+- LMDS | Local Multipoint Distribution Service (auto)
+- MMDS | Multichannel Multipoint Distribution Service (auto)
+- CDMA2000 1xRTT | 1xRTT (auto)
 
 ## Bit Flip
 - CorDECT
 
 ## Inbox
 - 6G (suggested: npe)
-- long-range Wi-Fi (suggested: heisenbug)
 - O3b | O3b Networks | O3b mPOWER (suggested: heisenbug)
 - PHS | Personal Handy-phone System (suggested: race)
-- V.92 | ITU-T V.92 (suggested: heisenbug)
-- DOCSIS 3.1 (suggested: race)
-- DOCSIS 3.0 (suggested: race)
-- DOCSIS 4.0 (suggested: race)
-- Geostationary satellite internet | geostationary satellite (suggested: leak)
-- LEO satellite internet | LEO satellite (suggested: leak)
-- Mobile WiMAX (suggested: race)
-- LMDS (suggested: heisenbug)
-- MMDS (suggested: heisenbug)
-- CDMA2000 1xRTT (suggested: heisenbug)
-- HSUPA (suggested: race)
-- LTE-Advanced (suggested: race)

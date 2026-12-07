@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://refspecs.linuxfoundation.org/elf/gabi4+/ch4.sheader.html",
+   "why": "System V gABI chapter 4 (Sections): the normative special-sections table, e.g. .bss, .comment, .data, .dynamic, .dynstr, .init_array, .preinit_array, .symtab_shndx, .tdata, .tbss"
+  },
+  {
+   "url": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "why": "Original SCO-hosted gABI chapter 4 with the special sections table (older revision)"
+  },
+  {
+   "url": "https://refspecs.linuxfoundation.org/LSB_4.0.0/LSB-Core-generic/LSB-Core-generic/specialsections.html",
+   "why": "LSB Core generic special-sections tables: the gABI sections plus 'Additional Special Sections' such as .eh_frame, .eh_frame_hdr, .gnu.version, .gnu.version_d, .gnu.version_r, .note.ABI-tag"
+  },
+  {
+   "url": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "why": "Oracle Solaris Linker and Libraries Guide special-sections table: gABI sections plus Solaris extensions (.SUNW_* and others)"
+  },
+  {
+   "url": "https://refspecs.linuxfoundation.org/LSB_4.1.0/LSB-Core-AMD64/LSB-Core-AMD64/sections.html",
+   "why": "LSB AMD64 architecture-specific special sections (e.g. .got, .plt, processor-specific additions)"
+  },
+  {
+   "url": "https://refspecs.linuxfoundation.org/LSB_1.1.0/gLSB/linuxspecial.html",
+   "why": "Older LSB 'Linux Special Sections' table of GNU/Linux toolchain extension sections"
+  }
+ ]
+}

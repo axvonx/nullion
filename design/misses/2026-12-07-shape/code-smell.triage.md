@@ -1,0 +1,195 @@
+# Missed-guess triage: code-smell.md (2026-12-07)
+
+## code-smell · Name a code smell
+
+- Comments (×1): already in the bank
+- AGENTS.md (×1): not an answer: AGENTS.md is a project instruction file for AI coding agents, not a code smell.
+- About (×1): not an answer: About is a generic website navigation label, not a code smell.
+- Actions (×1): not an answer: Actions is a generic UI or GitHub Actions label, not a code smell.
+- Actions CI/CD and automation (×1): not an answer: This is GitHub navigation text for CI/CD features, not a code smell.
+- Activity (×1): not an answer: Activity is a generic UI label, not a code smell.
+- Adapter (×1): not an answer: Adapter is a Gang of Four structural design pattern, not a code smell.
+- Afraid To Fail (×1): not an answer: Not a recognized named code smell from Fowler and Beck or standard anti-pattern lists.
+- All Features (×1): not an answer: All Features is a generic website navigation label, not a code smell.
+- Astro 5 (×1): not an answer: Astro 5 is a version of the Astro web framework, not a code smell.
+- Author (×1): not an answer: Author is a metadata or UI label, not a code smell.
+- Bloaters (×1): not an answer: Bloaters is a category of code smells in refactoring taxonomies rather than a specific code smell.
+- Blog (×1): not an answer: Blog is a website section label, not a code smell.
+- Branches (×1): not an answer: Branches is a version-control concept and UI label, not a code smell.
+- Bridge (×1): not an answer: Bridge is a Gang of Four structural design pattern, not a code smell.
+- Browse the full catalog → (×1): not an answer: This is a website navigation link, not a code smell.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: This is GitHub navigation text, not a code smell.
+- Build Build with Copilot (×1): not an answer: This is GitHub UI text, not a code smell.
+- Builder (×1): not an answer: Builder is a Gang of Four creational design pattern, not a code smell.
+- Businesses By Stage Enterprises (×1): not an answer: This is GitHub navigation text, not a code smell.
+- C# (×1): not an answer: C# is a programming language, not a code smell.
+- C++ (×1): not an answer: C++ is a programming language, not a code smell.
+- CLAUDE.md (×1): not an answer: CLAUDE.md is a project instruction file for Claude, not a code smell.
+- Catalog (×1): not an answer: Catalog is a generic UI label, not a code smell.
+- Certifications (×1): not an answer: Certifications is a generic UI or career label, not a code smell.
+- Changelog (×1): not an answer: Changelog is a release-notes file or UI label, not a code smell.
+- Clever Code (×1): **to the Inbox** as Clever Code (leak): A recognized code smell and anti-pattern referring to overly complex, hard-to-maintain code.
+- Code (×1): not an answer: Generic term and web navigation label, not a code smell.
+- Code Quality Quality analysis (×1): not an answer: Scraped web navigation text, not a code smell.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Scraped web navigation text, not a code smell.
+- Codespaces Cloud development environments (×1): not an answer: Scraped web navigation text for GitHub Codespaces, not a code smell.
+- Command (×1): not an answer: A Gang of Four behavioral design pattern, not a code smell.
+- Community (×1): not an answer: Generic web navigation label, not a code smell.
+- Community Forum (×1): not an answer: Generic web navigation label, not a code smell.
+- Company About (×1): not an answer: Scraped web footer/navigation text, not a code smell.
+- Composite (×1): not an answer: A Gang of Four structural design pattern, not a code smell.
+- Computer programming portal (×1): not an answer: A Wikipedia portal link label, not a code smell.
+- Contact (×1): not an answer: Generic web navigation label, not a code smell.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Scraped web marketing/navigation text, not a code smell.
+- Copy and paste programming (×1): **to the Inbox** as Copy-and-paste programming (npe): A well-known anti-pattern and code smell involving duplicating code instead of abstracting it.
+- Couplers (×1): not an answer: A category of code smells in Refactoring.Guru's taxonomy rather than an individual code smell.
+- Decorator (×1): not an answer: A Gang of Four structural design pattern, not a code smell.
+- DevOps (×1): not an answer: A software development methodology, not a code smell.
+- Developers Learn Documentation (×1): not an answer: Scraped web navigation text, not a code smell.
+- Discord (×1): not an answer: A communication platform, not a code smell.
+- Discussions (×1): not an answer: Generic web navigation label, not a code smell.
+- Dispensables (×1): not an answer: A category of code smells in Refactoring.Guru's taxonomy rather than an individual code smell.
+- Do not share my personal information (×1): not an answer: A web privacy footer link, not a code smell.
+- Docs (×1): not an answer: Generic web navigation label, not a code smell.
+- Documentation (×1): not an answer: Generic term and web navigation label, not a code smell.
+- English (×1): not an answer: A natural language name / web selector, not a code smell.
+- Enterprises (×1): not an answer: Website navigation label, not a code smell.
+- Español (×1): not an answer: A language name, not a code smell.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub navigation text, not a code smell.
+- Facade (×1): not an answer: A Gang of Four design pattern, not a code smell.
+- Flyweight (×1): not an answer: A Gang of Four design pattern, not a code smell.
+- Fork 25 (×1): not an answer: GitHub UI text, not a code smell.
+- Français (×1): not an answer: A language name, not a code smell.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, not a code smell.
+- GitHub Repository hosting (×1): not an answer: GitHub product description, not a code smell.
+- GitHub Sponsors (×1): not an answer: A GitHub feature, not a code smell.
+- GitHub Status (×1): not an answer: A service status link, not a code smell.
+- Go (×1): not an answer: A programming language, not a code smell.
+- Government (×1): not an answer: An industry sector label, not a code smell.
+- Healthcare (×1): not an answer: An industry sector label, not a code smell.
+- Insights (×1): not an answer: A GitHub repository tab, not a code smell.
+- Integrations (×1): not an answer: A website navigation label, not a code smell.
+- Issues 2 (×1): not an answer: GitHub UI text, not a code smell.
+- Iterator (×1): not an answer: A Gang of Four design pattern, not a code smell.
+- Java (×1): not an answer: A programming language, not a code smell.
+- LICENSE (×1): not an answer: A repository license file name, not a code smell.
+- List of software architecture styles and patterns (×1): not an answer: An article title, not a code smell.
+- Luzkan (×1): not an answer: A person's name/username, not a code smell.
+- MIT license (×1): not an answer: A software license, not a code smell.
+- Manage cookies (×1): not an answer: A website UI link, not a code smell.
+- Manufacturing (×1): not an answer: An industry sector label, not a code smell.
+- Master's thesis (×1): not an answer: An academic document, not a code smell or anti-pattern.
+- Mediator (×1): not an answer: A Gang of Four behavioral design pattern, not a code smell.
+- Memento (×1): not an answer: A Gang of Four behavioral design pattern, not a code smell.
+- Name (×1): not an answer: A generic word, not a named code smell or anti-pattern.
+- Nano Stores (×1): not an answer: A JavaScript state management library, not a code smell.
+- Nonprofits (×1): not an answer: An organizational category, not a code smell.
+- Notifications (×1): not an answer: A general software feature, not a code smell.
+- Observer (×1): not an answer: A Gang of Four behavioral design pattern, not a code smell.
+- Obstruction (×1): not an answer: Not a recognized code smell or anti-pattern.
+- Occurrence (×1): not an answer: A generic word, not a code smell.
+- PHP (×1): not an answer: A programming language, not a code smell.
+- Partners (×1): not an answer: Not a code smell or anti-pattern.
+- Polski (×1): not an answer: The Polish word for Polish, not a code smell.
+- Preact (×1): not an answer: A JavaScript UI library, not a code smell.
+- Preact for interactive islands (×1): not an answer: A web architecture pattern using Preact, not a code smell.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing copy, not a code smell.
+- Preprint (×1): not an answer: An academic publishing term, not a code smell.
+- Pricing (×1): not an answer: A business term, not a code smell.
+- Privacy (×1): not an answer: A general concept, not a code smell.
+- Programming by permutation (×1): **to the Inbox** as Programming by permutation (race): A documented software anti-pattern of repeatedly tweaking code until it appears to work without understanding why.
+- Projects (×1): not an answer: A generic term, not a code smell.
+- Prototype (×1): not an answer: A Gang of Four creational design pattern, not a code smell.
+- Proxy (×1): not an answer: A Gang of Four structural design pattern, not a code smell.
+- Python (×1): not an answer: A programming language, not a code smell.
+- README (×1): not an answer: A documentation file, not a code smell.
+- README.md (×1): not an answer: A documentation filename, not a code smell or anti-pattern.
+- Readme (×1): not an answer: A documentation file name, not a code smell.
+- Refactoring (×1): not an answer: The practice of improving code structure, not a code smell.
+- Refactoring.Guru (×1): not an answer: A website about refactoring and design patterns, not a code smell.
+- Refactorings (×1): not an answer: Plural of refactoring, which is a code improvement technique rather than a smell.
+- Reinventing the square wheel (×1): **to the Inbox** as Reinventing the square wheel (race): A named anti-pattern describing building a poor custom solution when a standard one exists.
+- Reload (×1): not an answer: A UI or browser action, not a code smell.
+- Resource center (×1): not an answer: A website navigation label, not a code smell.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a code smell.
+- Ruby (×1): not an answer: A programming language, not a code smell.
+- Rust (×1): not an answer: A programming language, not a code smell.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product feature text, not a code smell.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product feature text, not a code smell.
+- Security (×1): not an answer: A general computing topic or navigation link, not a code smell.
+- Sign up (×1): not an answer: A UI action or link, not a code smell.
+- Singleton (×1): not an answer: A Gang of Four design pattern rather than a code smell.
+- Skip to content (×1): not an answer: A web accessibility navigation link, not a code smell.
+- Springer Nature publication (×1): not an answer: A publisher reference, not a code smell.
+- Springer Paper (×1): not an answer: A reference to an academic paper, not a code smell.
+- Star 295 (×1): not an answer: A GitHub UI element, not a code smell.
+- Startups (×1): not an answer: A website navigation label, not a code smell.
+- State (×1): not an answer: A design pattern or general programming concept, not a code smell.
+- Status (×1): not an answer: A general term or UI link, not a code smell.
+- Strategy (×1): not an answer: A Gang of Four design pattern, not a code smell.
+- Support Customer support (×1): not an answer: A website navigation label, not a code smell.
+- Swift (×1): not an answer: Swift is a programming language, not a code smell.
+- Tags (×1): not an answer: Tags is a generic metadata or UI term, not a code smell.
+- Tailwind CSS v4 (×1): not an answer: Tailwind CSS v4 is a CSS framework, not a code smell.
+- Tailwind CSS v4 for styling (×1): not an answer: This describes using a CSS framework rather than a code smell.
+- Terms (×1): not an answer: Terms is a generic website footer link, not a code smell.
+- Tester-driven development (×1): not an answer: This refers to a software process or testing practice, not a named code smell.
+- Thesis (×1): not an answer: Thesis is an academic document, not a code smell.
+- Training (×1): not an answer: Training is a generic word, not a code smell.
+- Trending repos (×1): not an answer: Trending repos is a GitHub UI label, not a code smell.
+- Trust Center (×1): not an answer: Trust Center is a website section name, not a code smell.
+- TypeScript (×1): not an answer: TypeScript is a programming language, not a code smell.
+- View all files (×1): not an answer: View all files is a GitHub UI button label, not a code smell.
+- Visitor (×1): not an answer: Visitor is a Gang of Four design pattern, not a code smell.
+- Why GitHub (×1): not an answer: Why GitHub is a website navigation link, not a code smell.
+- astro.config.mjs (×1): not an answer: astro.config.mjs is a configuration filename, not a code smell.
+- catalog (×1): not an answer: catalog is a generic noun, not a code smell.
+- code-smell (×1): not an answer: code-smell is the category itself rather than a specific named code smell.
+- code-smell-detection (×1): not an answer: code-smell-detection is a topic tag, not a named code smell.
+- code-smells (×1): not an answer: code-smells is the category itself rather than a specific named code smell.
+- codesmells.org (×1): not an answer: codesmells.org is a domain name, not a code smell.
+- computer programming (×1): not an answer: computer programming is a field of study, not a code smell.
+- configuration management (×1): not an answer: configuration management is an engineering discipline, not a code smell.
+- content/ smells (×1): not an answer: content/ smells is a repository directory path, not a code smell.
+- content/smells/ (×1): not an answer: content/smells/ is a repository directory path, not a code smell.
+- cursor/ rules (×1): not an answer: cursor/ rules is a repository directory path, not a code smell.
+- data_scraper (×1): not an answer: A generic script or tool name, not a named code smell.
+- docs (×1): not an answer: A directory or documentation reference, not a code smell.
+- env.example (×1): not an answer: An environment configuration template filename, not a code smell.
+- eslint.config.mjs (×1): not an answer: An ESLint configuration filename, not a code smell.
+- github (×1): not an answer: A code hosting platform, not a code smell.
+- gitignore (×1): not an answer: A Git ignore configuration file, not a code smell.
+- https://doi.org/10.1007/978-3-031-25695-0_24 (×1): not an answer: A DOI URL, not a named code smell.
+- information (×1): not an answer: A generic noun, not a named code smell.
+- introduce links (×1): not an answer: Not a recognized code smell or anti-pattern.
+- issue (×1): not an answer: A generic term or bug-tracker item, not a named code smell.
+- learn-to-code (×1): not an answer: A topic or repository label, not a code smell.
+- learning-resources (×1): not an answer: A repository or folder name, not a code smell.
+- link to it (×1): not an answer: A phrase, not a named code smell.
+- markdownlint.json (×1): not an answer: A Markdown linter configuration filename, not a code smell.
+- nvmrc (×1): not an answer: A Node Version Manager configuration filename, not a code smell.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a code smell.
+- orphan (×1): not an answer: Too vague on its own; not a standard named code smell.
+- package.json (×1): not an answer: A Node.js package manifest filename, not a code smell.
+- playwright.config.ts (×1): not an answer: A Playwright configuration filename, not a code smell.
+- pnpm-lock.yaml (×1): not an answer: A pnpm lockfile, not a code smell.
+- prettierignore (×1): not an answer: A Prettier ignore configuration file, not a code smell.
+- prettierrc (×1): not an answer: A Prettier configuration file, not a code smell.
+- public (×1): not an answer: An access modifier or directory name, not a code smell.
+- pull request (×1): not an answer: A version-control workflow concept, not a code smell.
+- refactoring (×1): not an answer: The practice of improving code structure, not a code smell itself.
+- related articles (×1): not an answer: A webpage section label, not a named code smell.
+- resource (×1): not an answer: A generic programming term, not a named code smell.
+- scripts (×1): not an answer: A common directory name, not a named code smell.
+- size-limit.json (×1): not an answer: A configuration filename, not a named code smell.
+- smells (×1): not an answer: Just the plural category word rather than a specific named code smell.
+- software design (×1): not an answer: A broad software discipline, not a named code smell.
+- software design patterns (×1): not an answer: A general topic in software architecture, not a named code smell.
+- software engineering (×1): not an answer: An engineering discipline, not a named code smell.
+- src (×1): not an answer: A standard source directory name, not a named code smell.
+- tests (×1): not an answer: A directory or testing concept, not a named code smell.
+- tsconfig.json (×1): not an answer: A TypeScript configuration filename, not a named code smell.
+- vercel.json (×1): not an answer: A Vercel configuration filename, not a named code smell.
+- vitest.build-output.config.mjs (×1): not an answer: A Vitest configuration filename, not a named code smell.
+- vitest.config.mjs (×1): not an answer: A Vitest configuration filename, not a named code smell.
+- webpage (×1): not an answer: A web document term, not a named code smell.

@@ -1,0 +1,108 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## removable-storage · Name an optical disc or removable storage format
+- 100MB · ×1
+- 3-mode · ×1
+- 32-bit · ×1
+- 3mode · ×1
+- 8 inch floppy disks · ×1
+- 8-bit · ×1
+- <bolo@cs.wisc.edu> · ×1
+- Acorn · ×1
+- Agat · ×1
+- Amiga · ×1
+- Amstrad CPC / PCW · ×1
+- Amstrad PCW8512/9512 · ×1
+- Apple Lisa 2/ Macintosh XL · ×1
+- Atari ST /TT/Falcon · ×1
+- Bolo's Computer Notes · ×1
+- Bolo's Home Page · ×1
+- CE-1600F · ×1
+- CE-1650F · ×1
+- Comparison · ×1
+- DEC RX01 · ×1
+- DEC RX02 · ×1
+- DEC RX50 · ×1
+- Double · ×1
+- Drive · ×1
+- Dual · ×1
+- EH [ 10 ] · ×1
+- FAT FAT12 · ×1
+- Floppy Disk Drive Help · ×1
+- Floppy Disk Formats · ×1
+- Floppy Disk Formats at the Museum of Obsolete Media · ×1
+- Floppy disk variants · ×1
+- HD DVD-R · ×1
+- HD DVD-RAM · ×1
+- HD DVD-RW · ×1
+- HD [ 13 ] · ×1
+- HP 110 · ×1
+- HP 80 9800 1000 and 3000 · ×1
+- HP 86 · ×1
+- High · ×1
+- IBM 33FD · ×1
+- IBM 43FD · ×1
+- IBM 53FD · ×1
+- IBM PC · ×1
+- IBM PC Compatible · ×1
+- IBM PC compatibles [ 26 ] · ×1
+- Interactivity · ×1
+- LOW END · ×1
+- LS-120/LS-240 · ×1
+- List of Ecma standards · ×1
+- MOS-6502 · ×1
+- Magneto-optic Kerr effect · ×1
+- Magneto-optical drive · ×1
+- Mb · ×1
+- Media related to Floppy disk at Wikimedia Commons · ×1
+- NEC PC-88 VA3 · ×1
+- NEC PC-98 · ×1
+- Osborne 1 [ 29 ] · ×1
+- PC Card · ×1
+- PDP-11/23 · ×1
+- PowerDVD · ×1
+- Promoter · ×1
+- Quad · ×1
+- RISC OS · ×1
+- RX02 8 inch Floppy Drive Information · ×1
+- Risc PC · ×1
+- SHARP CE-1600F · ×1
+- SHARP X68000 · ×1
+- Sega · ×1
+- Size · ×1
+- The IBM Diskette General Information Manual · ×1
+- Thomson · ×1
+- Triple · ×1
+- Victor 9000 / ACT Sirius 1 [ 34 ] · ×1
+- Vtech Laser210/VZ200 · ×1
+- adding citations to reliable sources · ×1
+- autoloader · ×1
+- books · ×1
+- components · ×1
+- computer · ×1
+- coprocessors · ×1
+- dd · ×1
+- demi · ×1
+- double-sided · ×1
+- driver · ×1
+- fields · ×1
+- flippable · ×1
+- floppy controllers · ×1
+- four common generations of floppy disks · ×1
+- hu · ×1
+- image filing systems · ×1
+- improve this article · ×1
+- industry standard 8-inch disk · ×1
+- interlaced · ×1
+- kB · ×1
+- kiB · ×1
+- news · ×1
+- newspapers · ×1
+- pocket computers · ×1
+- proprietary · ×1
+- removed · ×1
+- scholar · ×1
+- still video cameras · ×1
+- turnable · ×1
+- zone bit recording · ×1
+

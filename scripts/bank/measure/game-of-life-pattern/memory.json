@@ -1,0 +1,573 @@
+{
+ "subkinds": [
+  {
+   "name": "still lifes",
+   "answers": [
+    {
+     "name": "block",
+     "aliases": [
+      "the block"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "beehive",
+     "aliases": [
+      "bee hive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "loaf",
+     "aliases": [
+      "bread loaf"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "boat",
+     "aliases": [
+      "the boat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tub",
+     "aliases": [
+      "the tub"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pond",
+     "aliases": [
+      "the pond"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ship",
+     "aliases": [
+      "the ship"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "aircraft carrier",
+     "aliases": [
+      "carrier"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "barge",
+     "aliases": [
+      "the barge"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "mango",
+     "aliases": [
+      "the mango"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eater",
+     "aliases": [
+      "eater1",
+      "fishhook",
+      "fish hook"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "snake",
+     "aliases": [
+      "the snake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "canoe",
+     "aliases": [
+      "the canoe"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Still_lifes",
+     "why": "LifeWiki still life category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Still_life",
+     "why": "LifeWiki still life article lists common ones"
+    }
+   ]
+  },
+  {
+   "name": "oscillators",
+   "answers": [
+    {
+     "name": "blinker",
+     "aliases": [
+      "the blinker"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "pulsar",
+     "aliases": [
+      "the pulsar"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "toad",
+     "aliases": [
+      "the toad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "beacon",
+     "aliases": [
+      "the beacon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pentadecathlon",
+     "aliases": [
+      "penta-decathlon",
+      "pentadeca"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "clock",
+     "aliases": [
+      "the clock"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "figure eight",
+     "aliases": [
+      "figure-eight",
+      "figure 8"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kok's galaxy",
+     "aliases": [
+      "Koks galaxy",
+      "galaxy"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "queen bee shuttle",
+     "aliases": [
+      "queen bee",
+      "queen bee shuttle oscillator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "tumbler",
+     "aliases": [
+      "the tumbler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pre-pulsar",
+     "aliases": [
+      "prepulsar",
+      "pre pulsar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "airforce",
+     "aliases": [
+      "air force"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Oscillators",
+     "why": "LifeWiki oscillator category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Oscillator",
+     "why": "LifeWiki oscillator article with named examples"
+    }
+   ]
+  },
+  {
+   "name": "spaceships",
+   "answers": [
+    {
+     "name": "glider",
+     "aliases": [
+      "the glider",
+      "Life glider"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "lightweight spaceship",
+     "aliases": [
+      "LWSS",
+      "lightweight ship"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "middleweight spaceship",
+     "aliases": [
+      "MWSS",
+      "middleweight ship"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "heavyweight spaceship",
+     "aliases": [
+      "HWSS",
+      "heavyweight ship"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Copperhead",
+     "aliases": [
+      "copper head"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Loafer",
+     "aliases": [
+      "the loafer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Weekender",
+     "aliases": [
+      "the weekender"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dragon",
+     "aliases": [
+      "the dragon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turtle",
+     "aliases": [
+      "the turtle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coe ship",
+     "aliases": [
+      "Coe's ship",
+      "Coeship"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crab",
+     "aliases": [
+      "the crab"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Spaceships",
+     "why": "LifeWiki spaceship category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Spaceship",
+     "why": "LifeWiki spaceship article with named examples"
+    }
+   ]
+  },
+  {
+   "name": "methuselahs",
+   "answers": [
+    {
+     "name": "R-pentomino",
+     "aliases": [
+      "r pentomino",
+      "rpentomino"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "acorn",
+     "aliases": [
+      "the acorn"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "diehard",
+     "aliases": [
+      "die hard"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "pi-heptomino",
+     "aliases": [
+      "pi heptomino",
+      "pi-hepto"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "rabbits",
+     "aliases": [
+      "the rabbits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "B-heptomino",
+     "aliases": [
+      "b heptomino",
+      "bheptomino"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "thunderball",
+     "aliases": [
+      "thunder ball"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bunnies",
+     "aliases": [
+      "the bunnies"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lidka",
+     "aliases": [
+      "lidka methuselah"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Iwona",
+     "aliases": [
+      "iwona methuselah"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Methuselahs",
+     "why": "LifeWiki methuselah category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Methuselah",
+     "why": "LifeWiki methuselah article listing named ones"
+    }
+   ]
+  },
+  {
+   "name": "guns, puffers and breeders",
+   "answers": [
+    {
+     "name": "Gosper glider gun",
+     "aliases": [
+      "Gosper gun",
+      "glider gun",
+      "gosper"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Simkin glider gun",
+     "aliases": [
+      "Simkin gun",
+      "simkin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blinker puffer",
+     "aliases": [
+      "blinker puffer 1",
+      "blinker puffer train"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Max",
+     "aliases": [
+      "max puffer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "space rake",
+     "aliases": [
+      "spacerake",
+      "rake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "backrake",
+     "aliases": [
+      "back rake",
+      "back-rake"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Breeder 1",
+     "aliases": [
+      "breeder1",
+      "Gosper breeder"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bi-gun",
+     "aliases": [
+      "bigun",
+      "bi gun"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Guns",
+     "why": "LifeWiki gun category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Puffers",
+     "why": "LifeWiki puffer category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Breeders",
+     "why": "LifeWiki breeder category"
+    }
+   ]
+  },
+  {
+   "name": "large named constructions",
+   "answers": [
+    {
+     "name": "Gemini",
+     "aliases": [
+      "Gemini spaceship"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OTCA metapixel",
+     "aliases": [
+      "OTCAMP",
+      "metapixel",
+      "OTCA"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Caterpillar",
+     "aliases": [
+      "the caterpillar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sir Robin",
+     "aliases": [
+      "sirrobin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snark",
+     "aliases": [
+      "snark reflector",
+      "the snark"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spacefiller",
+     "aliases": [
+      "space filler"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "0E0P metacell",
+     "aliases": [
+      "0E0P",
+      "OTCA successor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Orthogonoid",
+     "aliases": [
+      "the orthogonoid"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Patterns",
+     "why": "LifeWiki master pattern category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://conwaylife.com/wiki/Category:Patterns_with_unknown_period",
+     "why": "fallback pattern listing page"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

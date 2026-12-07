@@ -293,3 +293,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): GPT-5.3-Codex, Watson Assistant, Watson Health, Woebot.
+- Folded into an existing answer as an alias (1): PanGu-Σ -> Huawei PanGu.
+- Rejected to design/inbox-rejected/modern-ai-system.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

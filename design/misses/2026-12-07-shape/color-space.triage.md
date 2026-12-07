@@ -1,0 +1,1503 @@
+# Missed-guess triage: color-space.md (2026-12-07)
+
+## color-space · Name a color space
+
+- API Reference (×1): not an answer: A documentation section heading, not a color space.
+- Administration (×1): not an answer: A generic word unrelated to color spaces.
+- Algebra (×1): not an answer: A branch of mathematics, not a color space.
+- Algebra colour.Extrapolator (×1): not an answer: A colour-science library class path, not a color space.
+- All development-process docs (×1): not an answer: Page text, not a color space.
+- Allocating dma-buf using heaps (×1): not an answer: A Linux kernel documentation title, not a color space.
+- Annotation Type Hints (×1): not an answer: A Python typing concept, not a color space.
+- Annotation Type Hints colour.hints.Any (×1): not an answer: A code path with type-hint text, not a color space.
+- Automatic Colour Conversion Graph (×1): not an answer: A documentation page title for a conversion graph, not a color space.
+- Automatic Colour Conversion Graph colour.convert (×1): not an answer: A library function path, not a color space.
+- Biochemistry (×1): not an answer: A science field, not a color space.
+- Build system (×1): not an answer: A software tooling term, not a color space.
+- CIE 2° standard observer (×1): not an answer: A colorimetric observer model used to define spaces like CIE XYZ, not itself a color space.
+- Chromatic Adaptation (×1): not an answer: A color transform technique, not a named color space.
+- Code of conduct (×1): not an answer: A community policy, not a color space.
+- Coding-independent code points (×1): **to the Inbox** as Coding-independent code points (CICP) (race): ITU-T H.273 CICP defines standard color primaries, transfer characteristics and matrix coefficients for video.
+- Color systems and standards (×1): not an answer: A generic topic heading, not a named color space.
+- Colorimetry (×1): not an answer: The science of color measurement, not a color space.
+- Colorimetry colour.MultiSpectralDistributions (×1): not an answer: A library class path, not a color space.
+- Colour (×1): not an answer: A generic word, not a named color space.
+- Colour Appearance Models (×1): not an answer: A general category of models, not a specific color space.
+- Colour Appearance Models colour.CAM_Specification_ATD95 (×1): not an answer: A library function path, not a color space.
+- Colour Characterisation (×1): not an answer: A process of profiling devices, not a color space.
+- Colour Characterisation colour.sd_to_ACES2065_1 (×1): not an answer: A library function path, not a color space.
+- Colour Chromatic Adaptation colour.chromatic_adaptation (×1): not an answer: A library function path, not a color space.
+- Colour Difference (×1): not an answer: A general concept (colour difference metrics like delta E), not a named colour space or encoding.
+- Colour Difference colour.delta_E (×1): not an answer: A colour-science library function for computing colour difference, not a colour space.
+- Colour Index International (×1): not an answer: A reference publication for dyes and pigments, not a colour space.
+- Colour Index International CI list of dyes (×1): not an answer: A dye and pigment reference list, not a colour space.
+- Colour Models (×1): not an answer: A generic category of colour models, not a named colour space or encoding.
+- Colour Models colour.xy_to_xyY (×1): not an answer: A colour-science library function converting chromaticity coordinates, not a colour space.
+- Colour Notation Systems (×1): not an answer: A generic category of notation systems, not a specific named colour space.
+- Colour Notation Systems colour.munsell_colour_to_xyY (×1): not an answer: A colour-science library function converting Munsell notation, not a colour space.
+- Colour Quality (×1): not an answer: A general concept describing light source rendering, not a colour space.
+- Colour Quality colour.colour_fidelity_index (×1): not an answer: A colour-science library function computing a fidelity index, not a colour space.
+- Colour Temperature (×1): not an answer: A physical quantity describing light, not a colour space or encoding.
+- Colour Temperature colour.CCT_to_uv (×1): not an answer: A colour-science library function converting correlated colour temperature, not a colour space.
+- Colour Vision Deficiency (×1): not an answer: A human vision condition, not a colour space.
+- Colour Volume (×1): not an answer: A general concept for the range of representable colours, not a named colour space.
+- Colour Volume colour.is_within_macadam_limits (×1): not an answer: A colour-science library function checking MacAdam limits, not a colour space.
+- Constants (×1): not an answer: A generic programming term, not a colour space.
+- Constants colour.constants.CONSTANT_K_M (×1): not an answer: A colour-science library constant, not a colour space.
+- Continuous Signal (×1): not an answer: A generic signal-processing term, not a colour space.
+- Contrast Sensitivity (×1): not an answer: A human vision property, not a colour space.
+- Contrast Sensitivity colour.contrast_sensitivity_function (×1): not an answer: A colour-science library function, not a colour space.
+- Core API (×1): not an answer: A generic software term, not a colour space.
+- Corresponding Chromaticities (×1): not an answer: A colorimetry concept relating chromaticities, not a named colour space.
+- Dell Systems Management Base Driver (×1): not an answer: A Dell software driver package, not a colour space.
+- Devices and I/O (×1): not an answer: A generic computing category, not a colour space.
+- Driver APIs (×1): not an answer: A generic software term, not a colour space.
+- Email (×1): not an answer: Email is a communication protocol, not a color space.
+- Everything else (×1): not an answer: This is a phrase, not a color space.
+- Exchanging pixel buffers (×1): not an answer: This describes an operation, not a color space.
+- Facebook (×1): not an answer: Facebook is a company and website, not a color space.
+- Fault injection (×1): not an answer: Fault injection is a testing technique, not a color space.
+- Firmware (×1): not an answer: Firmware is low-level device software, not a color space.
+- GPIO (×1): not an answer: GPIO is a hardware interface, not a color space.
+- Geometry Computations (×1): not an answer: This is a general topic, not a color space.
+- GitHub (×1): not an answer: GitHub is a code hosting platform, not a color space.
+- Gitter (×1): not an answer: Gitter is a chat platform, not a color space.
+- H.264/MPEG-4 AVC (×1): not an answer: This is a video codec standard, not a color space.
+- Hacking guide (×1): not an answer: This is a generic phrase, not a color space.
+- IOMMUFD (×1): not an answer: IOMMUFD is a Linux kernel interface, not a color space.
+- ISO/IEC 23001-8:2016 (×1): **to the Inbox** (judge unsure) as ISO/IEC 23001-8:2016 (heisenbug): This is the coding-independent code points standard that names color primaries and transfer functions, not a color space itself.
+- ISO/IEC 23091-1:2018 (×1): **to the Inbox** (judge unsure) as ISO/IEC 23091-1:2018 (heisenbug): This is a CICP standard part whose scope I cannot confirm as defining a color space.
+- ISO/IEC 23091-2:2019 (×1): **to the Inbox** (judge unsure) as ISO/IEC 23091-2:2019 (heisenbug): This is the video CICP standard with color code points, not a color space itself.
+- ISO/IEC 23091-2:2021 (×1): **to the Inbox** (judge unsure) as ISO/IEC 23091-2:2021 (heisenbug): This is a later edition of the video CICP standard, not a color space itself.
+- ISO/IEC 23091-3:2018 (×1): not an answer: This part of the CICP series covers audio, not color.
+- ITU-R BT.470/601 (×1): the model's name 'ITU-R BT.601' is already in the bank: BT.601 is a named standard defining YCbCr color encoding for standard-definition video.
+- ITU-T H.273 (×1): **to the Inbox** (judge unsure) as ITU-T H.273 (heisenbug): This is the coding-independent code points standard for color primaries and matrices, not a color space itself.
+- Input and Output (×1): not an answer: This is a generic phrase, not a color space.
+- JPEG XR (×1): not an answer: JPEG XR is an image codec, not a color space.
+- Learn how and when to remove these messages (×1): not an answer: This is page text, not a color space.
+- Learn how and when to remove this message (×1): not an answer: This is page text, not a color space.
+- Licensing rules (×1): not an answer: This is a general topic, not a color space.
+- Linux Media Infrastructure userspace API (×1): not an answer: A Linux kernel documentation section, not a color space.
+- List of color spaces Color models (×1): not an answer: Page title text for a list, not a color space.
+- List of color spaces and their uses (×1): not an answer: Page title text for a list, not a color space.
+- Livepatching (×1): not an answer: A kernel patching technique, not a color space.
+- Locking (×1): not an answer: A concurrency concept, not a color space.
+- Matrix coefficients (×1): not an answer: A CICP/H.273 colour parameter, not a named color space.
+- Module code (×1): not an answer: Generic programming term, not a color space.
+- Multiplexed Analogue Components (×1): **to the Inbox** as Multiplexed Analogue Components (MAC) (heisenbug): A family of analogue TV broadcast color encodings for component video.
+- OpenCAPI (×1): not an answer: A processor interconnect standard, not a color space.
+- Optical Phenomena (×1): not an answer: A physics topic, not a color space.
+- Optical Phenomena colour.phenomena.SkyType_CIE2003 (×1): not an answer: A colour-science Python module path, not a color space.
+- Page source (×1): not an answer: Browser UI text, not a color space.
+- Plotting (×1): not an answer: A generic activity, not a color space.
+- Plotting colour.plotting.ColourSwatch (×1): not an answer: A colour-science Python API reference, not a color space.
+- PyData Sphinx Theme (×1): not an answer: A documentation theme, not a color space.
+- RGB Working Space Information (×1): not an answer: A documentation heading, not a named color space.
+- RGB cube transformation in different color spaces (×1): not an answer: A descriptive phrase, not a named color space.
+- RGB_COLOURSPACES (×1): not an answer: A colour-science dictionary of many spaces, not one named color space.
+- Rust (×1): not an answer: A programming language, not a color space.
+- Security-related interfaces (×1): not an answer: A kernel documentation phrase, not a color space.
+- Show Source (×1): not an answer: Sphinx page UI text, not a color space.
+- Skip to main content (×1): not an answer: Web page UI text, not a color space.
+- Spectral Recovery and Up-sampling (×1): not an answer: A spectral reconstruction technique, not a color space.
+- Spectral Recovery and Up-sampling colour.XYZ_to_sd (×1): not an answer: A colour-science function reference, not a color space.
+- Sphinx (×1): not an answer: A documentation generator, not a color space.
+- Sphinx 5.3.0 (×1): not an answer: Sphinx is a documentation tool, not a color space.
+- Standard RGB Color Spaces (×1): **to the Inbox** as Standard RGB color spaces (npe): A named family of RGB color spaces such as sRGB and Adobe RGB, as covered in reference works.
+- Subsystems (×1): not an answer: A generic computing term, not a color space.
+- System calls (×1): not an answer: An operating-system concept, not a color space.
+- Testing guide (×1): not an answer: A documentation type, not a color space.
+- Three component color encoding registry (×1): not an answer: A descriptive phrase for a registry, not a named color space.
+- Tracing (×1): not an answer: A debugging technique, not a color space.
+- Transfer function (×1): not an answer: A component of color encoding (the tone curve), not a named color space.
+- Transfer function parameters (×1): not an answer: Parameters of a tone curve, not a named color space.
+- Translations (×1): not an answer: Not a color space.
+- Twitter (×1): not an answer: A social media platform, not a color space.
+- User Guide (×1): not an answer: A documentation type, not a color space.
+- Userspace API (×1): not an answer: An operating-system interface concept, not a color space.
+- Userspace API System calls (×1): not an answer: An operating-system interface concept, not a color space.
+- Userspace tools (×1): not an answer: Not a color space.
+- Utilities (×1): not an answer: A generic term, not a color space.
+- Utilities colour.utilities.Callback (×1): not an answer: A code path in a colour library, not a color space.
+- VDUSE (×1): not an answer: A Linux virtio-related framework, not a color space.
+- YUV PAL (×1): **to the Inbox** as YUV (PAL) (leak): The Y′UV color encoding used in the PAL television system is a named color encoding.
+- adding citations to reliable sources (×1): not an answer: An editing task, not a color space.
+- adding missing information (×1): not an answer: An editing task, not a color space.
+- additive (×1): not an answer: Describes additive color mixing, not a named color space.
+- analog systems (×1): not an answer: A general category, not a named color space.
+- bandwidth needed to encode chroma (×1): not an answer: A concept about chroma subsampling, not a color space.
+- blue colour differences (×1): not an answer: A color difference component (B−Y), not a named color space.
+- books (×1): not an answer: A generic noun, not a named color space or encoding.
+- cathode-ray tube (×1): not an answer: A display device, not a color space or encoding.
+- chroma (×1): not an answer: A color component term, not a named color space.
+- chromaticity (×1): not an answer: A property of color used in diagrams, not a named color space.
+- chrominance (×1): not an answer: A color component concept, not a named color space.
+- citation needed (×1): not an answer: Wikipedia page text, not a color space.
+- colimg (×1): **to the Inbox** (judge unsure) as colimg (heisenbug): Unrecognised name; it may be a color-image library or tool rather than a color space.
+- color appearance models (×1): not an answer: A category of models such as CIECAM02, not a single named color space.
+- color banding (×1): not an answer: A display artifact, not a color space.
+- color difference (×1): not an answer: A metric such as Delta E, not a color space.
+- color image pipeline (×1): not an answer: A generic processing chain, not a named color space.
+- color model (×1): not an answer: A generic concept; named instances such as RGB would count, but the term alone does not.
+- color primaries (×1): not an answer: A component of color spaces, not a named color space.
+- color profile (×1): not an answer: A generic term for ICC-style profiles, not a named color space.
+- color space (×1): not an answer: The generic category itself, not a named color space.
+- color spaces (×1): not an answer: The plural generic category, not a named color space.
+- color television (×1): not an answer: A generic technology term, not a named color space.
+- colorfulness (×1): not an answer: A perceptual attribute, not a color space.
+- colour.APPLY_MATRIX_COLOUR_CORRECTION_METHODS (×1): not an answer: A colour-science constant listing correction methods, not a color space.
+- colour.BANDPASS_CORRECTION_METHODS (×1): not an answer: A colour-science constant listing correction methods, not a color space.
+- colour.BRENEMAN_EXPERIMENTS (×1): not an answer: A colour-science constant for experiment data, not a color space.
+- colour.BRENEMAN_EXPERIMENT_PRIMARIES_CHROMATICITIES (×1): not an answer: A colour-science constant for experiment data, not a color space.
+- colour.CAM02LCD_to_JMh_CIECAM02 (×1): not an answer: A colour-science conversion function, not a color space itself.
+- colour.CAM02LCD_to_XYZ (×1): not an answer: A colour-science conversion function, not a color space itself.
+- colour.CAM02SCD_to_JMh_CIECAM02 (×1): not an answer: A colour-science conversion function, not a color space itself.
+- colour.CAM02SCD_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM02UCS_to_JMh_CIECAM02 (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM02UCS_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16LCD_to_JMh_CAM16 (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16LCD_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16SCD_to_JMh_CAM16 (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16SCD_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16UCS_to_JMh_CAM16 (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16UCS_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM16_to_XYZ (×1): not an answer: A colour-science function identifier for a conversion, not a named colour space.
+- colour.CAM_Specification_ATD95 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_CAM16 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_CIECAM02 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_CIECAM16 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_Hellwig2022 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_Hunt (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_Kim2009 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_LLAB (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_Nayatani95 (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_RLAB (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_ZCAM (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CAM_Specification_sCAM (×1): not an answer: A colour-science class identifier for an appearance specification, not a named colour space.
+- colour.CCS_COLOURCHECKERS (×1): not an answer: A colour-science data-dictionary identifier for colour checker charts, not a colour space.
+- colour.CCS_ILLUMINANTS (×1): not an answer: A colour-science data-dictionary identifier for illuminants, not a colour space.
+- colour.CCS_LIGHT_SOURCES (×1): not an answer: A colour-science data-dictionary identifier for light sources, not a colour space.
+- colour.CCTF_DECODINGS (×1): not an answer: This is a colour library constant listing transfer-function decoders, not a named colour space.
+- colour.CCTF_ENCODINGS (×1): not an answer: This is a colour library constant listing transfer-function encoders, not a named colour space.
+- colour.CCT_TO_UV_METHODS (×1): not an answer: This is a colour library constant for CCT-to-uv conversion methods, not a colour space.
+- colour.CCT_TO_XY_METHODS (×1): not an answer: This is a colour library constant for CCT-to-xy conversion methods, not a colour space.
+- colour.CCT_to_uv (×1): not an answer: This is a colour library conversion function, not a colour space.
+- colour.CCT_to_xy (×1): not an answer: This is a colour library conversion function, not a colour space.
+- colour.CHROMATIC_ADAPTATION_METHODS (×1): not an answer: This is a colour library constant listing adaptation methods, not a colour space.
+- colour.CHROMATIC_ADAPTATION_TRANSFORMS (×1): not an answer: This is a colour library constant listing adaptation transforms, not a colour space.
+- colour.CIE1960UCS_to_XYZ (×1): not an answer: This is a conversion function from the CIE 1960 UCS space, not the colour space itself.
+- colour.CIE1976UCS_to_XYZ (×1): not an answer: This is a conversion function from the CIE 1976 UCS space, not the colour space itself.
+- colour.CIECAM02_to_XYZ (×1): not an answer: This is a conversion function from CIECAM02, not the colour appearance model itself.
+- colour.CIECAM16_to_XYZ (×1): not an answer: This is a conversion function from CIECAM16, not the colour appearance model itself.
+- colour.CMYK_to_CMY (×1): not an answer: This is a conversion function between CMYK and CMY, not a colour space.
+- colour.CMY_to_CMYK (×1): not an answer: This is a conversion function between CMY and CMYK, not a colour space.
+- colour.CMY_to_RGB (×1): not an answer: This is a conversion function between CMY and RGB, not a colour space.
+- colour.COLOURSPACE_MODELS (×1): not an answer: This is a colour library constant listing colour space models, not a single named colour space.
+- colour.COLOURSPACE_MODELS_POLAR_CONVERSIONS (×1): not an answer: This is a colour library constant for polar conversion functions, not a colour space.
+- colour.COLOUR_CORRECTION_METHODS (×1): not an answer: This is a colour library constant listing correction methods, not a colour space.
+- colour.COLOUR_FIDELITY_INDEX_METHODS (×1): not an answer: This is a colour library constant listing fidelity index methods, not a colour space.
+- colour.COLOUR_PRIMARIES_ITUTH273 (×1): not an answer: This is a colour library constant for ITU-T H.273 primaries data, not a named colour space.
+- colour.COLOUR_QUALITY_SCALE_METHODS (×1): not an answer: This is a colour library constant listing quality scale methods, not a colour space.
+- colour.COLOUR_RENDERING_INDEX_METHODS (×1): not an answer: This is a colour library constant listing rendering index methods, not a colour space.
+- colour.CONTRAST_SENSITIVITY_METHODS (×1): not an answer: This is a colour library constant listing contrast sensitivity methods, not a colour space.
+- colour.CORRESPONDING_CHROMATICITIES_PREDICTION_MODELS (×1): not an answer: This is a colour library constant listing prediction models, not a colour space.
+- colour.CVD_MATRICES_MACHADO2010 (×1): not an answer: This is a colour library constant of colour vision deficiency matrices, not a colour space.
+- colour.CV_range (×1): not an answer: A colour-science library function for code-value ranges, not a colour space.
+- colour.CorrespondingChromaticitiesPrediction (×1): not an answer: A colour-science class for chromaticity prediction, not a colour space.
+- colour.CorrespondingColourDataset (×1): not an answer: A colour-science dataset class, not a colour space.
+- colour.DELTA_E_METHODS (×1): not an answer: A colour-science registry of colour-difference methods, not a colour space.
+- colour.DIN99_to_Lab (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.DIN99_to_XYZ (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.EOTFS (×1): not an answer: A colour-science registry of transfer functions, not a colour space.
+- colour.EOTF_INVERSES (×1): not an answer: A colour-science registry of inverse transfer functions, not a colour space.
+- colour.Extrapolator (×1): not an answer: A colour-science interpolation helper class, not a colour space.
+- colour.HCL_to_RGB (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.HDR_CIELAB_METHODS (×1): not an answer: A colour-science registry of HDR CIELAB methods, not a colour space.
+- colour.HDR_IPT_METHODS (×1): not an answer: A colour-science registry of HDR IPT methods, not a colour space.
+- colour.HKE_NAYATANI1997_METHODS (×1): not an answer: A colour-science registry of Helmholtz-Kohlrausch methods, not a colour space.
+- colour.HSL_to_RGB (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.HSV_to_RGB (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hellwig2022_to_XYZ (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.HelmholtzKohlrausch_effect_luminous_Nayatani1997 (×1): not an answer: A colour-science function for a perceptual effect, not a colour space.
+- colour.HelmholtzKohlrausch_effect_object_Nayatani1997 (×1): not an answer: A colour-science function for a perceptual effect, not a colour space.
+- colour.Hunter_LCHab_to_Hunter_Lab (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hunter_Lab_to_Hunter_LCHab (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hunter_Lab_to_XYZ (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hunter_RdCHab_to_Hunter_Rdab (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hunter_Rdab_to_Hunter_RdCHab (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.Hunter_Rdab_to_XYZ (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.ICH_Ragoo2021_to_IPT_Ragoo2021 (×1): not an answer: A colour-science conversion function, not a colour space itself.
+- colour.ICH_to_IPT (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICHab_to_ICaCb (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICHtp_to_ICtCp (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICaCb_to_ICHab (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICaCb_to_XYZ (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICtCp_to_ICHtp (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICtCp_to_RGB (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.ICtCp_to_XYZ (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IHLS_to_RGB (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.INDEX_STRESS_METHODS (×1): not an answer: colour-science constant name for stress index methods, not a color space.
+- colour.IPT_Ragoo2021_to_ICH_Ragoo2021 (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IPT_Ragoo2021_to_XYZ (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IPT_to_ICH (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IPT_to_XYZ (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IgCHpt_to_IgPgTg (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IgPgTg_to_IgCHpt (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IgPgTg_to_XYZ (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.IzCHab_to_Izazbz (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.Izazbz_to_IzCHab (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CAM16_to_CAM16LCD (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CAM16_to_CAM16SCD (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CAM16_to_CAM16UCS (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CIECAM02_to_CAM02LCD (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CIECAM02_to_CAM02SCD (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JMh_CIECAM02_to_CAM02UCS (×1): not an answer: Python conversion function path in colour-science, not a color space name.
+- colour.JzCHab_to_Jzazbz (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Jzazbz_to_JzCHab (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Jzazbz_to_XYZ (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.KernelInterpolator (×1): not an answer: An interpolator class in the colour-science library, not a color space.
+- colour.Kim2009_to_XYZ (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.LCHab_to_Lab (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.LCHuv_to_Luv (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.LIGHTNESS_METHODS (×1): not an answer: A constant mapping of lightness methods, not a color space.
+- colour.LOG_DECODINGS (×1): not an answer: A lookup table of log decoding functions, not a single named color space.
+- colour.LOG_ENCODINGS (×1): not an answer: A lookup table of log encoding functions, not a single named color space.
+- colour.LUMINANCE_METHODS (×1): not an answer: A constant mapping of luminance methods, not a color space.
+- colour.Lab_to_DIN99 (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Lab_to_LCHab (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Lab_to_XYZ (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.LinearInterpolator (×1): not an answer: An interpolator class in the colour-science library, not a color space.
+- colour.Luv_to_LCHuv (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Luv_to_XYZ (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Luv_to_uv (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.Luv_uv_to_xy (×1): not an answer: A conversion function in the colour-science library, not a color space.
+- colour.MATRIX_COEFFICIENTS_ITUTH273 (×1): not an answer: A table of ITU-T H.273 matrix coefficient parameters, not a color space itself.
+- colour.MATRIX_COLOUR_CORRECTION_METHODS (×1): not an answer: A constant mapping of colour correction methods, not a color space.
+- colour.MEDIA_PARAMETERS_KIM2009 (×1): not an answer: A parameter dataset for the Kim 2009 model, not a color space.
+- colour.MSDS_CAMERA_SENSITIVITIES (×1): not an answer: A dataset of camera sensitivities, not a color space.
+- colour.MSDS_CMFS (×1): not an answer: A dataset of colour matching functions, not a color space.
+- colour.MSDS_DISPLAY_PRIMARIES (×1): not an answer: A dataset of display primaries, not a color space.
+- colour.MSDS_TO_XYZ_METHODS (×1): not an answer: A colour-science library registry of conversion methods, not a color space.
+- colour.MUNSELL_COLOURS (×1): not an answer: A colour-science dataset of Munsell samples, not a color space itself.
+- colour.MUNSELL_VALUE_METHODS (×1): not an answer: A colour-science registry of Munsell value methods, not a color space.
+- colour.MultiSpectralDistributions (×1): not an answer: A colour-science class for spectral data, not a color space.
+- colour.NearestNeighbourInterpolator (×1): not an answer: An interpolator class in colour-science, not a color space.
+- colour.NullInterpolator (×1): not an answer: An interpolator class in colour-science, not a color space.
+- colour.OETFS (×1): not an answer: A colour-science registry of opto-electronic transfer functions, not a single color space.
+- colour.OETF_INVERSES (×1): not an answer: A colour-science registry of inverse transfer functions, not a color space.
+- colour.OOTFS (×1): not an answer: A colour-science registry of opto-optical transfer functions, not a color space.
+- colour.OOTF_INVERSES (×1): not an answer: A colour-science registry of inverse transfer functions, not a color space.
+- colour.OPTIMAL_COLOUR_STIMULI_ILLUMINANTS (×1): not an answer: A colour-science data mapping of illuminants, not a color space.
+- colour.OSA_UCS_to_XYZ (×1): not an answer: A colour-science conversion function for OSA UCS, not the color space's name.
+- colour.Oklab_to_Oklch (×1): not an answer: A colour-science conversion function between Oklab and Oklch, not a color space.
+- colour.Oklab_to_XYZ (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.Oklch_to_Oklab (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.POLYNOMIAL_EXPANSION_METHODS (×1): not an answer: A colour-science registry of polynomial expansion methods, not a color space.
+- colour.PRIMITIVE_METHODS (×1): not an answer: A colour-science registry of primitive methods, not a color space.
+- colour.PRIMITIVE_VERTICES_METHODS (×1): not an answer: A colour-science registry of primitive vertex methods, not a color space.
+- colour.PchipInterpolator (×1): not an answer: An interpolator class in colour-science, not a color space.
+- colour.Prismatic_to_RGB (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.ProLCHab_to_ProLab (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.ProLab_to_ProLCHab (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.ProLab_to_XYZ (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.READ_IMAGE_METHODS (×1): not an answer: A colour-science registry of image reading methods, not a color space.
+- colour.RGB_COLOURSPACES (×1): not an answer: A colour-science registry holding many RGB color spaces, not a single named one.
+- colour.RGB_Colourspace (×1): not an answer: A colour-science class identifier, not a named colour space.
+- colour.RGB_colourspace_limits (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_colourspace_pointer_gamut_coverage_MonteCarlo (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_colourspace_visible_spectrum_coverage_MonteCarlo (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_colourspace_volume_MonteCarlo (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_colourspace_volume_coverage_MonteCarlo (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_luminance (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_luminance_equation (×1): not an answer: A colour-science function identifier, not a named colour space.
+- colour.RGB_to_CMY (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_HCL (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_HSL (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_HSV (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_ICtCp (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_IHLS (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_Prismatic (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_RGB (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_XYZ (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_YCbCr (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_YCoCg (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.RGB_to_YcCbcCrc (×1): not an answer: A colour-science conversion function, not a named colour space.
+- colour.SCALES_YCBCR (×1): not an answer: A colour-science constant identifier, not a named colour space.
+- colour.SDS_COLOURCHECKERS (×1): not an answer: A colour-science dataset identifier, not a named colour space.
+- colour.SDS_FILTERS (×1): not an answer: A colour-science dataset identifier, not a named colour space.
+- colour.SDS_ILLUMINANTS (×1): not an answer: A colour-science dataset identifier, not a named colour space.
+- colour.SDS_LEFS (×1): not an answer: A colour-science dataset identifier, not a named colour space.
+- colour.SDS_LENSES (×1): not an answer: A colour-science library constant for lens spectral data, not a colour space.
+- colour.SDS_LIGHT_SOURCES (×1): not an answer: A colour-science library constant for light-source spectral data, not a colour space.
+- colour.SD_GAUSSIAN_METHODS (×1): not an answer: A colour-science library registry of Gaussian spectral-distribution methods, not a colour space.
+- colour.SD_MULTI_LEDS_METHODS (×1): not an answer: A colour-science library registry of multi-LED spectral methods, not a colour space.
+- colour.SD_SINGLE_LED_METHODS (×1): not an answer: A colour-science library registry of single-LED spectral methods, not a colour space.
+- colour.SD_TO_XYZ_METHODS (×1): not an answer: A colour-science library registry of spectral-to-XYZ conversion methods, not a colour space.
+- colour.SPECTRAL_SHAPE_ASTME308 (×1): not an answer: A colour-science library constant for a spectral wavelength shape, not a colour space.
+- colour.SPECTRAL_SHAPE_DEFAULT (×1): not an answer: A colour-science library constant for the default spectral shape, not a colour space.
+- colour.SpectralDistribution (×1): not an answer: A colour-science library class for spectral data, not a colour space.
+- colour.SpectralShape (×1): not an answer: A colour-science library class for wavelength sampling, not a colour space.
+- colour.SpragueInterpolator (×1): not an answer: A colour-science library interpolator class, not a colour space.
+- colour.TABLE_INTERPOLATION_METHODS (×1): not an answer: A colour-science library registry of table interpolation methods, not a colour space.
+- colour.TRANSFER_CHARACTERISTICS_ITUTH273 (×1): not an answer: A colour-science library table of ITU-T H.273 transfer characteristics, which is a transfer function rather than a named colour space.
+- colour.TVS_ILLUMINANTS (×1): not an answer: A colour-science library collection of illuminant data, not a colour space.
+- colour.TVS_ILLUMINANTS_HUNTERLAB (×1): not an answer: A colour-science library collection of Hunter Lab illuminant data, not a colour space.
+- colour.UCS_to_XYZ (×1): not an answer: A colour-science library conversion function, not a colour space.
+- colour.UCS_to_uv (×1): not an answer: A colour-science library conversion function, not a colour space.
+- colour.UCS_uv_to_xy (×1): not an answer: A colour-science library conversion function, not a colour space.
+- colour.UVW_to_XYZ (×1): not an answer: A colour-science library conversion function, not a colour space.
+- colour.UV_TO_CCT_METHODS (×1): not an answer: A colour-science library registry of uv-to-CCT methods, not a colour space.
+- colour.VIEWING_CONDITIONS_CAM16 (×1): not an answer: A colour-science library constant for CAM16 viewing conditions, not a colour space.
+- colour.VIEWING_CONDITIONS_CIECAM02 (×1): not an answer: A colour-science library constant for CIECAM02 viewing conditions, not a colour space.
+- colour.VIEWING_CONDITIONS_CIECAM16 (×1): not an answer: A colour-science library constant for CIECAM16 viewing conditions, not a colour space.
+- colour.VIEWING_CONDITIONS_CMCCAT2000 (×1): not an answer: A colour-science library constant for CMCCAT2000 viewing conditions, not a colour space.
+- colour.VIEWING_CONDITIONS_HELLWIG2022 (×1): not an answer: A colour-science library constant for Hellwig 2022 viewing conditions, not a colour space.
+- colour.VIEWING_CONDITIONS_HUNT (×1): not an answer: A dictionary of viewing-condition parameters for the Hunt model, not a color space.
+- colour.VIEWING_CONDITIONS_KIM2009 (×1): not an answer: A dictionary of viewing-condition parameters for the Kim 2009 model, not a color space.
+- colour.VIEWING_CONDITIONS_LLAB (×1): not an answer: A dictionary of viewing-condition parameters for the LLAB model, not a color space.
+- colour.VIEWING_CONDITIONS_RLAB (×1): not an answer: A dictionary of viewing-condition parameters for the RLAB model, not a color space.
+- colour.VIEWING_CONDITIONS_ZCAM (×1): not an answer: A dictionary of viewing-condition parameters for ZCAM, not a color space.
+- colour.VIEWING_CONDITIONS_sCAM (×1): not an answer: A dictionary of viewing-condition parameters for sCAM, not a color space.
+- colour.WEIGHTS_YCBCR (×1): not an answer: A set of luma weighting constants, not a color space itself.
+- colour.WHITENESS_METHODS (×1): not an answer: A registry of whiteness index methods, not a color space.
+- colour.WRITE_IMAGE_METHODS (×1): not an answer: A registry of image-writing backends, not a color space.
+- colour.XYZ_TO_MSDS_METHODS (×1): not an answer: A registry of conversion methods, not a color space.
+- colour.XYZ_TO_SD_METHODS (×1): not an answer: A registry of conversion methods, not a color space.
+- colour.XYZ_to_ATD95 (×1): **to the Inbox** as ATD95 (heisenbug): Guth's ATD95 is a colour appearance model with a perceptual color space.
+- colour.XYZ_to_CAM02LCD (×1): **to the Inbox** as CAM02-LCD (race): CAM02-LCD is a uniform colour space derived from CIECAM02 for LCD displays.
+- colour.XYZ_to_CAM02SCD (×1): **to the Inbox** as CAM02-SCD (race): CAM02-SCD is a uniform colour space derived from CIECAM02 for soft-copy displays.
+- colour.XYZ_to_CAM02UCS (×1): the model's name 'CAM02-UCS' is already in the bank: CAM02-UCS is a uniform colour space derived from CIECAM02.
+- colour.XYZ_to_CAM16 (×1): the model's name 'CAM16' is already in the bank: CAM16 is the CIE colour appearance model published in 2016.
+- colour.XYZ_to_CAM16LCD (×1): **to the Inbox** as CAM16-LCD (race): CAM16-LCD is a uniform colour space derived from CAM16 for LCD displays.
+- colour.XYZ_to_CAM16SCD (×1): **to the Inbox** as CAM16-SCD (race): CAM16-SCD is a uniform colour space derived from CAM16 for soft-copy displays.
+- colour.XYZ_to_CAM16UCS (×1): the model's name 'CAM16-UCS' is already in the bank: CAM16-UCS is a uniform colour space derived from CAM16.
+- colour.XYZ_to_CIE1960UCS (×1): the model's name 'CIE 1960 UCS' is already in the bank: CIE 1960 UCS is a standard uniform chromaticity space with u, v coordinates.
+- colour.XYZ_to_CIE1976UCS (×1): the model's name 'CIE 1976 UCS' is already in the bank: CIE 1976 UCS is a standard uniform chromaticity space with u', v' coordinates.
+- colour.XYZ_to_CIECAM02 (×1): the model's name 'CIECAM02' is already in the bank: CIECAM02 is the CIE colour appearance model published in 2002.
+- colour.XYZ_to_CIECAM16 (×1): the model's name 'CIECAM16' is already in the bank: CIECAM16 is an alternate name for the CIE 2016 colour appearance model, CAM16.
+- colour.XYZ_to_DIN99 (×1): the model's name 'DIN99' is already in the bank: DIN99 is a German standard uniform colour space derived from CIELAB.
+- colour.XYZ_to_Hellwig2022 (×1): **to the Inbox** as Hellwig 2022 (heisenbug): Hellwig 2022 is a colour appearance model by Hellwig and Fairchild, a revision of CAM16.
+- colour.XYZ_to_Hunt (×1): **to the Inbox** as Hunt (race): Hunt colour appearance model, a named perceptual model in colour-science.
+- colour.XYZ_to_Hunter_Lab (×1): the model's name 'Hunter Lab' is already in the bank: Hunter Lab is a named opponent-colour space from the 1940s-50s.
+- colour.XYZ_to_Hunter_Rdab (×1): the model's name 'Hunter Rdab' is already in the bank: Hunter Rd,ab is a named Hunter-family colour space.
+- colour.XYZ_to_ICaCb (×1): the model's name 'ICaCb' is already in the bank: Possibly a named colour space in colour-science, but I cannot confirm it.
+- colour.XYZ_to_ICtCp (×1): the model's name 'ICtCp' is already in the bank: ICtCp is the HDR colour space defined in ITU-R BT.2100.
+- colour.XYZ_to_IPT (×1): the model's name 'IPT' is already in the bank: IPT is the Ebner and Fairchild (1998) colour space for hue uniformity.
+- colour.XYZ_to_IPT_Ragoo2021 (×1): **to the Inbox** as IPT Ragoo 2021 (heisenbug): A 2021 revision of IPT by Ragoo et al., named in colour-science.
+- colour.XYZ_to_IgPgTg (×1): the model's name 'IgPgTg' is already in the bank: IgPgTg is a named Ebner-and-Fairchild-family colour space.
+- colour.XYZ_to_Jzazbz (×1): the model's name 'Jzazbz' is already in the bank: Jzazbz is a perceptually uniform HDR colour space by Safdar et al. (2017).
+- colour.XYZ_to_K_ab_HunterLab1966 (×1): **to the Inbox** as Hunter Lab 1966 (K_ab) (heisenbug): A named 1966 Hunter Lab variant using K_ab coefficients.
+- colour.XYZ_to_Kim2009 (×1): **to the Inbox** as Kim 2009 (heisenbug): Kim, Weyrich and Kautz (2009) colour appearance model for extended luminance.
+- colour.XYZ_to_LLAB (×1): **to the Inbox** as LLAB (heisenbug): LLAB is the Luo-Lo-Kim-Rigg colour appearance model.
+- colour.XYZ_to_Lab (×1): the model's name 'CIELAB' is already in the bank: CIELAB (CIE L*a*b*) is a standard colour space.
+- colour.XYZ_to_Luv (×1): the model's name 'CIELUV' is already in the bank: CIELUV (CIE L*u*v*) is a standard colour space.
+- colour.XYZ_to_Nayatani95 (×1): **to the Inbox** as Nayatani95 (heisenbug): Nayatani's 1995 colour appearance model.
+- colour.XYZ_to_OSA_UCS (×1): the model's name 'OSA-UCS' is already in the bank: OSA Uniform Colour Scales is a named colour ordering system.
+- colour.XYZ_to_Oklab (×1): the model's name 'Oklab' is already in the bank: Oklab is the perceptual colour space by Björn Ottosson (2020).
+- colour.XYZ_to_ProLab (×1): the model's name 'ProLab' is already in the bank: Possibly a named colour space in colour-science, but I cannot confirm it.
+- colour.XYZ_to_RGB (×1): the model's name 'RGB' is already in the bank: RGB is the standard additive colour space.
+- colour.XYZ_to_RLAB (×1): **to the Inbox** as RLAB (heisenbug): Fairchild's RLAB colour appearance space.
+- colour.XYZ_to_UCS (×1): **to the Inbox** as UCS (race): CIE 1960 Uniform Chromaticity Scale diagram.
+- colour.XYZ_to_UVW (×1): the model's name 'CIE 1964 UVW' is already in the bank: CIE 1964 U*V*W* uniform colour space.
+- colour.XYZ_to_Yrg (×1): the model's name 'Yrg' is already in the bank: Possibly a named colour space in colour-science, but I cannot confirm it.
+- colour.XYZ_to_ZCAM (×1): **to the Inbox** as ZCAM (heisenbug): ZCAM is a 2021 colour appearance model by Safdar et al.
+- colour.XYZ_to_hdr_CIELab (×1): the model's name 'hdr-CIELAB' is already in the bank: hdr-CIELAB is a Fairchild and Wyble (2010) extension of CIELAB for HDR.
+- colour.XYZ_to_hdr_IPT (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_msds (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_sCAM (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_sRGB (×1): not an answer: Python function path from the colour-science library, naming a conversion rather than a color space.
+- colour.XYZ_to_sUCS (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_sd (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_xy (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XYZ_to_xyY (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.XY_TO_CCT_METHODS (×1): not an answer: Python constant from the colour-science library, not a color space name.
+- colour.YCbCr_to_RGB (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.YCoCg_to_RGB (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.YELLOWNESS_METHODS (×1): not an answer: Python constant from the colour-science library, not a color space name.
+- colour.YcCbcCrc_to_RGB (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.Yrg_to_XYZ (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.ZCAM_to_XYZ (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.CHROMATIC_ADAPTATION_TRANSFORMS (×1): not an answer: Python constant from the colour-science library, not a color space name.
+- colour.adaptation.CONDITIONS_DEGREE_OF_ADAPTATION_VK20 (×1): not an answer: Python constant from the colour-science library, not a color space name.
+- colour.adaptation.InductionFactors_CMCCAT2000 (×1): not an answer: Python class or data path from the colour-science library, not a color space name.
+- colour.adaptation.VIEWING_CONDITIONS_CMCCAT2000 (×1): not an answer: Python constant from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_CIE1994 (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_CMCCAT2000 (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_Fairchild1990 (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_VonKries (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_Zhai2018 (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_forward_CMCCAT2000 (×1): not an answer: Python function path from the colour-science library, not a color space name.
+- colour.adaptation.chromatic_adaptation_inverse_CMCCAT2000 (×1): not an answer: A colour-science Python function for inverting a chromatic adaptation transform, not a colour space.
+- colour.adaptation.chromatic_adaptation_vK20 (×1): not an answer: A colour-science Python function for chromatic adaptation, not a colour space.
+- colour.adaptation.datasets.cat.CAT_BIANCO2010 (×1): not an answer: A colour-science dataset constant holding a chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_BRADFORD (×1): not an answer: A colour-science dataset constant for the Bradford chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_CAT02 (×1): not an answer: A colour-science dataset constant for the CAT02 chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_CAT02_BRILL2008 (×1): not an answer: A colour-science dataset constant for a chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_CAT16 (×1): not an answer: A colour-science dataset constant for the CAT16 chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_CMCCAT2000 (×1): not an answer: A colour-science dataset constant for the CMCCAT2000 chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_CMCCAT97 (×1): not an answer: A colour-science dataset constant for the CMCCAT97 chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_FAIRCHILD (×1): not an answer: A colour-science dataset constant for the Fairchild chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_PC_BIANCO2010 (×1): not an answer: A colour-science dataset constant for a chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_SHARP (×1): not an answer: A colour-science dataset constant for the Sharp chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_VON_KRIES (×1): not an answer: A colour-science dataset constant for the von Kries chromatic adaptation transform, not a colour space.
+- colour.adaptation.datasets.cat.CAT_XYZ_SCALING (×1): not an answer: A colour-science dataset constant for the XYZ scaling chromatic adaptation transform, not a colour space.
+- colour.adaptation.matrix_chromatic_adaptation_VonKries (×1): not an answer: A colour-science Python function that builds a von Kries adaptation matrix, not a colour space.
+- colour.adaptation.matrix_chromatic_adaptation_vk20 (×1): not an answer: A colour-science Python function that builds a vK20 adaptation matrix, not a colour space.
+- colour.algebra.cartesian_to_cylindrical (×1): not an answer: A colour-science coordinate-conversion function, not a colour space.
+- colour.algebra.cartesian_to_polar (×1): not an answer: A colour-science coordinate-conversion function, not a colour space.
+- colour.algebra.cartesian_to_spherical (×1): not an answer: A colour-science coordinate-conversion function, not a colour space.
+- colour.algebra.cylindrical_to_cartesian (×1): not an answer: A colour-science coordinate-conversion function, not a colour space.
+- colour.algebra.eigen_decomposition (×1): not an answer: A colour-science linear algebra function, not a colour space.
+- colour.algebra.euclidean_distance (×1): not an answer: A colour-science distance function, not a colour space.
+- colour.algebra.get_sdiv_mode (×1): not an answer: A colour-science function that reads a division-mode setting, not a colour space.
+- colour.algebra.is_identity (×1): not an answer: A colour-science predicate that tests for an identity matrix, not a colour space.
+- colour.algebra.is_spow_enabled (×1): not an answer: A colour-science function that reports a power-operation setting, not a colour space.
+- colour.algebra.least_square_mapping_MoorePenrose (×1): not an answer: A colour-science function for least-squares matrix fitting, not a colour space.
+- colour.algebra.lerp (×1): not an answer: A linear interpolation helper function, not a colour space.
+- colour.algebra.linear_conversion (×1): not an answer: A generic algebra utility function, not a colour space.
+- colour.algebra.linear_interpolation_index_and_factor (×1): not an answer: An interpolation index helper function, not a colour space.
+- colour.algebra.linstep_function (×1): not an answer: A piecewise-linear step function utility, not a colour space.
+- colour.algebra.manhattan_distance (×1): not an answer: A distance metric function, not a colour space.
+- colour.algebra.normalise_maximum (×1): not an answer: A normalisation helper function, not a colour space.
+- colour.algebra.normalise_vector (×1): not an answer: A vector normalisation function, not a colour space.
+- colour.algebra.polar_to_cartesian (×1): not an answer: A coordinate conversion function, not a colour space.
+- colour.algebra.random_triplet_generator (×1): not an answer: A random sample generator function, not a colour space.
+- colour.algebra.sdiv (×1): not an answer: A safe-division function, not a colour space.
+- colour.algebra.sdiv_mode (×1): not an answer: A configuration accessor for safe division, not a colour space.
+- colour.algebra.set_sdiv_mode (×1): not an answer: A setter function for safe division mode, not a colour space.
+- colour.algebra.set_spow_enabled (×1): not an answer: A setter function for safe power behaviour, not a colour space.
+- colour.algebra.smooth (×1): not an answer: A smoothing function, not a colour space.
+- colour.algebra.smoothstep_function (×1): not an answer: A smoothstep easing function, not a colour space.
+- colour.algebra.spherical_to_cartesian (×1): not an answer: A coordinate conversion function, not a colour space.
+- colour.algebra.spow (×1): not an answer: A safe power function, not a colour space.
+- colour.algebra.spow_enable (×1): not an answer: A toggle function for safe power, not a colour space.
+- colour.algebra.table_interpolation_tetrahedral (×1): not an answer: A LUT interpolation function, not a colour space.
+- colour.algebra.table_interpolation_trilinear (×1): not an answer: A LUT interpolation function, not a colour space.
+- colour.algebra.vecmul (×1): not an answer: A vector multiplication function, not a colour space.
+- colour.appearance.CAM_KWARGS_CIECAM02_sRGB (×1): not an answer: A keyword-argument preset for the CIECAM02 model, not a colour space itself.
+- colour.appearance.D_FACTOR_RLAB (×1): not an answer: A constant (degree of adaptation) for the RLAB model, not a colour space.
+- colour.appearance.InductionFactors_CAM16 (×1): not an answer: A set of induction factor constants for CAM16, not a colour space.
+- colour.appearance.InductionFactors_CIECAM02 (×1): not an answer: This is a colour-science API symbol for CIECAM02 induction factors, not a color space.
+- colour.appearance.InductionFactors_CIECAM16 (×1): not an answer: This is a colour-science API symbol for CIECAM16 induction factors, not a color space.
+- colour.appearance.InductionFactors_Hellwig2022 (×1): not an answer: This is a colour-science API symbol for Hellwig2022 induction factors, not a color space.
+- colour.appearance.InductionFactors_Kim2009 (×1): not an answer: This is a colour-science API symbol for Kim2009 induction factors, not a color space.
+- colour.appearance.InductionFactors_LLAB (×1): not an answer: This is a colour-science API symbol for LLAB induction factors, not a color space.
+- colour.appearance.InductionFactors_ZCAM (×1): not an answer: This is a colour-science API symbol for ZCAM induction factors, not a color space.
+- colour.appearance.InductionFactors_sCAM (×1): not an answer: This is a colour-science API symbol for sCAM induction factors, not a color space.
+- colour.appearance.MediaParameters_Kim2009 (×1): not an answer: This is a colour-science API symbol for Kim2009 media parameters, not a color space.
+- colour.appearance.ciecam02.hue_quadrature (×1): not an answer: This is a colour-science function for CIECAM02 hue quadrature, not a color space.
+- colour.appearance.coefficient_K_Br_Nayatani1997 (×1): not an answer: This is a colour-science coefficient symbol from the Nayatani 1997 model, not a color space.
+- colour.appearance.coefficient_q_Nayatani1997 (×1): not an answer: This is a colour-science coefficient symbol from the Nayatani 1997 model, not a color space.
+- colour.appearance.nayatani95.hue_quadrature (×1): not an answer: This is a colour-science function for Nayatani95 hue quadrature, not a color space.
+- colour.appearance.scam.hue_quadrature (×1): not an answer: This is a colour-science function for sCAM hue quadrature, not a color space.
+- colour.appearance.zcam.hue_quadrature (×1): not an answer: This is a colour-science function for ZCAM hue quadrature, not a color space.
+- colour.apply_matrix_colour_correction (×1): not an answer: This is a colour-science function for matrix colour correction, not a color space.
+- colour.bandpass_correction (×1): not an answer: This is a colour-science function for bandpass correction, not a color space.
+- colour.biochemistry.REACTION_RATE_MICHAELISMENTEN_METHODS (×1): not an answer: This is a biochemistry constant about Michaelis-Menten reaction rates, not a color space.
+- colour.biochemistry.reaction_rate_MichaelisMenten (×1): not an answer: This is a biochemistry function for Michaelis-Menten reaction rates, not a color space.
+- colour.biochemistry.reaction_rate_MichaelisMenten_Abebe2017 (×1): not an answer: This is a biochemistry function for Michaelis-Menten reaction rates, not a color space.
+- colour.biochemistry.substrate_concentration_MichaelisMenten (×1): not an answer: This is a biochemistry function for Michaelis-Menten substrate concentration, not a color space.
+- colour.camera_RGB_to_ACES2065_1 (×1): not an answer: This is a colour-science conversion function into ACES2065-1, not a color space itself.
+- colour.cctf_decoding (×1): not an answer: This is a colour-science function for decoding transfer curves, not a color space.
+- colour.cctf_encoding (×1): not an answer: This is a colour-science function for encoding transfer curves, not a color space.
+- colour.characterisation.ColourChecker (×1): not an answer: This is a colour-science class for a colour chart, not a color space.
+- colour.characterisation.MSDS_ACES_RICD (×1): not an answer: This is a colour-science spectral dataset for ACES RICD, not a color space.
+- colour.characterisation.RGB_CameraSensitivities (×1): not an answer: A colour-science library data/function name for camera sensitivities, not a colour space.
+- colour.characterisation.RGB_DisplayPrimaries (×1): not an answer: A colour-science library function for display primaries, not a named colour space.
+- colour.characterisation.apply_tps3d (×1): not an answer: A colour-science library function applying a TPS3D transform, not a colour space.
+- colour.characterisation.best_illuminant (×1): not an answer: A colour-science library function for choosing an illuminant, not a colour space.
+- colour.characterisation.colour_correction_Cheung2004 (×1): not an answer: A colour-science library function for Cheung 2004 colour correction, not a colour space.
+- colour.characterisation.colour_correction_Finlayson2015 (×1): not an answer: A colour-science library function for Finlayson 2015 colour correction, not a colour space.
+- colour.characterisation.colour_correction_TPS3D (×1): not an answer: A colour-science library function for TPS3D colour correction, not a colour space.
+- colour.characterisation.colour_correction_Vandermonde (×1): not an answer: A colour-science library function for Vandermonde colour correction, not a colour space.
+- colour.characterisation.generate_illuminants_rawtoaces_v1 (×1): not an answer: A colour-science library function for generating RAW-to-ACES illuminants, not a colour space.
+- colour.characterisation.matrix_augmented_Cheung2004 (×1): not an answer: A colour-science library function building an augmented matrix, not a colour space.
+- colour.characterisation.matrix_colour_correction_Cheung2004 (×1): not an answer: A colour-science library function computing a colour correction matrix, not a colour space.
+- colour.characterisation.matrix_colour_correction_Vandermonde (×1): not an answer: A colour-science library function computing a Vandermonde correction matrix, not a colour space.
+- colour.characterisation.normalise_illuminant (×1): not an answer: A colour-science library function for normalising an illuminant, not a colour space.
+- colour.characterisation.optimisation_factory_Jzazbz (×1): not an answer: A colour-science library optimisation function referencing Jzazbz, not a colour space itself.
+- colour.characterisation.optimisation_factory_Oklab_15 (×1): not an answer: A colour-science library optimisation function referencing Oklab, not a colour space itself.
+- colour.characterisation.optimisation_factory_rawtoaces_v1 (×1): not an answer: A colour-science library optimisation function for RAW-to-ACES v1, not a colour space.
+- colour.characterisation.polynomial_expansion_Finlayson2015 (×1): not an answer: A colour-science library function for polynomial expansion, not a colour space.
+- colour.characterisation.polynomial_expansion_Vandermonde (×1): not an answer: A colour-science library function for polynomial expansion, not a colour space.
+- colour.characterisation.read_training_data_rawtoaces_v1 (×1): not an answer: A colour-science library function reading RAW-to-ACES training data, not a colour space.
+- colour.characterisation.tps3d_parameters (×1): not an answer: A colour-science library function computing TPS3D parameters, not a colour space.
+- colour.characterisation.training_data_sds_to_RGB (×1): not an answer: A colour-science library function generating SDS-to-RGB training data, not a colour space.
+- colour.characterisation.training_data_sds_to_XYZ (×1): not an answer: A colour-science library function generating SDS-to-XYZ training data, not a colour space.
+- colour.characterisation.white_balance_multipliers (×1): not an answer: A colour-science library function computing white balance multipliers, not a colour space.
+- colour.characterisation.whitepoint_preserving_matrix (×1): not an answer: A colour-science library function building a whitepoint-preserving matrix, not a colour space.
+- colour.chromatic_adaptation (×1): not an answer: A colour-science library module/function for chromatic adaptation, not a colour space.
+- colour.chromatically_adapted_primaries (×1): not an answer: A colour-science library function that adapts primaries, not a named colour space.
+- colour.colorimetric_purity (×1): not an answer: A colour-science function computing excitation purity, not a colour space.
+- colour.colorimetry.CIE_illuminant_D_series (×1): not an answer: A function that generates CIE D-series illuminant spectra, not a colour space.
+- colour.colorimetry.LMS_10_degree_cmfs_to_XYZ_10_degree_cmfs (×1): not an answer: A colour-science conversion function between colour matching function sets.
+- colour.colorimetry.LMS_2_degree_cmfs_to_XYZ_2_degree_cmfs (×1): not an answer: A colour-science conversion function between colour matching function sets.
+- colour.colorimetry.LMS_ConeFundamentals (×1): not an answer: A dataset of cone fundamentals in colour-science, not a named colour space.
+- colour.colorimetry.MSDS_CMFS_LMS (×1): not an answer: A colour-science multi-spectral data set of LMS matching functions, not a colour space.
+- colour.colorimetry.MSDS_CMFS_RGB (×1): not an answer: A colour-science multi-spectral data set of RGB matching functions, not a colour space.
+- colour.colorimetry.MSDS_CMFS_STANDARD_OBSERVER (×1): not an answer: A colour-science data set of standard observer matching functions, not a colour space.
+- colour.colorimetry.RGB_10_degree_cmfs_to_LMS_10_degree_cmfs (×1): not an answer: A colour-science conversion function between matching function sets.
+- colour.colorimetry.RGB_10_degree_cmfs_to_XYZ_10_degree_cmfs (×1): not an answer: A colour-science conversion function between matching function sets.
+- colour.colorimetry.RGB_2_degree_cmfs_to_XYZ_2_degree_cmfs (×1): not an answer: A colour-science conversion function between matching function sets.
+- colour.colorimetry.RGB_ColourMatchingFunctions (×1): not an answer: A set of colour matching functions (data), not a named colour space.
+- colour.colorimetry.SDS_LEFS_PHOTOPIC (×1): not an answer: A photopic luminous efficiency function dataset, not a colour space.
+- colour.colorimetry.SDS_LEFS_SCOTOPIC (×1): not an answer: A scotopic luminous efficiency function dataset, not a colour space.
+- colour.colorimetry.XYZ_ColourMatchingFunctions (×1): not an answer: A set of CIE XYZ colour matching functions (data), not a named colour space.
+- colour.colorimetry.YELLOWNESS_COEFFICIENTS_ASTME313 (×1): not an answer: A set of ASTM E313 yellowness index coefficients, not a colour space.
+- colour.colorimetry.bandpass_correction_Stearns1988 (×1): not an answer: A spectral bandpass correction function, not a colour space.
+- colour.colorimetry.blackbody_spectral_radiance (×1): not an answer: A Planck blackbody radiance function, not a colour space.
+- colour.colorimetry.daylight_locus_function (×1): not an answer: A function computing the daylight locus, not a colour space.
+- colour.colorimetry.extrapolate_signal (×1): not an answer: A generic signal extrapolation function, not a colour space.
+- colour.colorimetry.handle_spectral_arguments (×1): not an answer: An internal argument-handling function, not a colour space.
+- colour.colorimetry.intermediate_lightness_function_CIE1976 (×1): not an answer: A CIE 1976 intermediate lightness function, a formula component rather than a colour space.
+- colour.colorimetry.intermediate_luminance_function_CIE1976 (×1): not an answer: A CIE 1976 intermediate luminance function, a formula component rather than a colour space.
+- colour.colorimetry.interpolate_signal (×1): not an answer: A generic signal interpolation function, not a colour space.
+- colour.colorimetry.lagrange_coefficients_ASTME2022 (×1): not an answer: A Python function for ASTM E2022 Lagrange interpolation coefficients, not a color space or encoding.
+- colour.colorimetry.lightness_Abebe2017 (×1): not an answer: A function computing lightness from luminance by the Abebe 2017 method, not a color space.
+- colour.colorimetry.lightness_CIE1976 (×1): not an answer: A function computing CIE 1976 lightness (L*), not a color space; L* belongs to the CIELAB space.
+- colour.colorimetry.lightness_Fairchild2010 (×1): not an answer: A function for Fairchild 2010 lightness computation, not a color space.
+- colour.colorimetry.lightness_Fairchild2011 (×1): not an answer: A function for Fairchild 2011 lightness computation, not a color space.
+- colour.colorimetry.lightness_Glasser1958 (×1): not an answer: A function for Glasser 1958 lightness computation, not a color space.
+- colour.colorimetry.lightness_Wyszecki1963 (×1): not an answer: A function for Wyszecki 1963 lightness computation, not a color space.
+- colour.colorimetry.luminance_ASTMD1535 (×1): not an answer: A function implementing ASTM D1535 luminance computation, not a color space.
+- colour.colorimetry.luminance_CIE1976 (×1): not an answer: A function inverting CIE 1976 lightness to luminance, not a color space.
+- colour.colorimetry.luminance_Fairchild2010 (×1): not an answer: A function for Fairchild 2010 luminance computation, not a color space.
+- colour.colorimetry.luminance_Fairchild2011 (×1): not an answer: A function for Fairchild 2011 luminance computation, not a color space.
+- colour.colorimetry.luminance_Newhall1943 (×1): not an answer: A function for Newhall 1943 luminance computation, not a color space.
+- colour.colorimetry.msds_to_XYZ_ASTME308 (×1): not an answer: A function converting multi-spectral data to XYZ per ASTM E308, not a color space.
+- colour.colorimetry.msds_to_XYZ_integration (×1): not an answer: A function converting multi-spectral data to XYZ by integration, not a color space.
+- colour.colorimetry.planck_law (×1): not an answer: A function for Planck's law of black-body radiation, not a color space.
+- colour.colorimetry.rayleigh_jeans_law (×1): not an answer: A function for the Rayleigh-Jeans radiation law, not a color space.
+- colour.colorimetry.reshape_msds (×1): not an answer: A utility function that reshapes spectral data, not a color space.
+- colour.colorimetry.reshape_sd (×1): not an answer: A utility function that reshapes spectral distributions, not a color space.
+- colour.colorimetry.sd_gaussian_fwhm (×1): not an answer: A function generating a Gaussian spectral distribution from FWHM, not a color space.
+- colour.colorimetry.sd_gaussian_normal (×1): not an answer: A function generating a normal Gaussian spectral distribution, not a color space.
+- colour.colorimetry.sd_gaussian_super_clamped (×1): not an answer: A function generating a clamped Gaussian spectral distribution, not a color space.
+- colour.colorimetry.sd_multi_leds_Ohno2005 (×1): not an answer: A function modelling multi-LED spectral distributions per Ohno 2005, not a color space.
+- colour.colorimetry.sd_single_led_Ohno2005 (×1): not an answer: A function modelling single-LED spectral distributions per Ohno 2005, not a color space.
+- colour.colorimetry.sd_to_XYZ_ASTME308 (×1): not an answer: A function converting spectral distributions to XYZ per ASTM E308, not a color space.
+- colour.colorimetry.sd_to_XYZ_integration (×1): not an answer: A function converting spectral distributions to XYZ by integration, not a color space.
+- colour.colorimetry.sds_and_msds_to_msds (×1): not an answer: This is a colour-science Python function name for spectral data conversion, not a color space.
+- colour.colorimetry.sds_and_msds_to_sds (×1): not an answer: This is a colour-science Python function name for spectral data conversion, not a color space.
+- colour.colorimetry.trim_signal (×1): not an answer: This is a colour-science Python function name, not a color space.
+- colour.colorimetry.tristimulus_weighting_factors_ASTME2022 (×1): not an answer: This is a colour-science Python function name for computing weighting factors, not a color space.
+- colour.colorimetry.whiteness_ASTME313 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.whiteness_Berger1959 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.whiteness_CIE2004 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.whiteness_Ganz1979 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.whiteness_Stensby1968 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.whiteness_Taube1960 (×1): not an answer: This is a colour-science Python function for a whiteness index, not a color space.
+- colour.colorimetry.yellowness_ASTMD1925 (×1): not an answer: This is a colour-science Python function for a yellowness index, not a color space.
+- colour.colorimetry.yellowness_ASTME313 (×1): not an answer: This is a colour-science Python function for a yellowness index, not a color space.
+- colour.colorimetry.yellowness_ASTME313_alternative (×1): not an answer: This is a colour-science Python function for a yellowness index, not a color space.
+- colour.colour_correction (×1): not an answer: This is a colour-science Python function for colour correction, not a color space.
+- colour.colour_fidelity_index (×1): not an answer: This is a colour-science Python function for a colour fidelity metric, not a color space.
+- colour.colour_quality_scale (×1): not an answer: This is a colour-science Python function for a colour quality metric, not a color space.
+- colour.colour_rendering_index (×1): not an answer: This is a colour-science Python function for the CRI metric, not a color space.
+- colour.complementary_wavelength (×1): not an answer: This is a colour-science Python function for a colorimetry calculation, not a color space.
+- colour.constants.CONSTANT_AVOGADRO (×1): not an answer: This is a colour-science Python constant for Avogadro's number, not a color space.
+- colour.constants.CONSTANT_BOLTZMANN (×1): not an answer: This is a colour-science Python constant for Boltzmann's constant, not a color space.
+- colour.constants.CONSTANT_KP_M (×1): not an answer: This is a colour-science Python constant, not a color space.
+- colour.constants.CONSTANT_K_M (×1): not an answer: This is a colour-science Python constant, not a color space.
+- colour.constants.CONSTANT_LIGHT_SPEED (×1): not an answer: This is a colour-science Python constant for the speed of light, not a color space.
+- colour.constants.CONSTANT_PLANCK (×1): not an answer: This is a colour-science Python constant for Planck's constant, not a color space.
+- colour.constants.DTYPE_COMPLEX_DEFAULT (×1): not an answer: This is a colour-science Python constant for a default data type, not a color space.
+- colour.constants.DTYPE_FLOAT_DEFAULT (×1): not an answer: A colour-science library constant for a default float dtype, not a colour space.
+- colour.constants.DTYPE_INT_DEFAULT (×1): not an answer: A colour-science library constant for a default integer dtype, not a colour space.
+- colour.constants.EPSILON (×1): not an answer: A colour-science library numeric constant, not a colour space.
+- colour.constants.PATTERN_FLOATING_POINT_NUMBER (×1): not an answer: A colour-science library regex pattern constant, not a colour space.
+- colour.constants.THRESHOLD_INTEGER (×1): not an answer: A colour-science library constant for an integer threshold, not a colour space.
+- colour.constants.TOLERANCE_ABSOLUTE_DEFAULT (×1): not an answer: A colour-science library tolerance constant, not a colour space.
+- colour.constants.TOLERANCE_ABSOLUTE_TESTS (×1): not an answer: A colour-science library test tolerance constant, not a colour space.
+- colour.constants.TOLERANCE_RELATIVE_DEFAULT (×1): not an answer: A colour-science library tolerance constant, not a colour space.
+- colour.constants.TOLERANCE_RELATIVE_TESTS (×1): not an answer: A colour-science library test tolerance constant, not a colour space.
+- colour.continuous.AbstractContinuousFunction (×1): not an answer: A colour-science library class for continuous functions, not a colour space.
+- colour.continuous.MultiSignals (×1): not an answer: A colour-science library class for multiple signals, not a colour space.
+- colour.continuous.Signal (×1): not an answer: A colour-science library class for spectral signals, not a colour space.
+- colour.contrast.contrast_sensitivity_function_Barten1999 (×1): not an answer: A colour-science function for Barten's contrast sensitivity model, not a colour space.
+- colour.contrast.maximum_angular_size_Barten1999 (×1): not an answer: A colour-science function from Barten's contrast model, not a colour space.
+- colour.contrast.optical_MTF_Barten1999 (×1): not an answer: A colour-science function from Barten's contrast model, not a colour space.
+- colour.contrast.pupil_diameter_Barten1999 (×1): not an answer: A colour-science function from Barten's contrast model, not a colour space.
+- colour.contrast.retinal_illuminance_Barten1999 (×1): not an answer: A colour-science function from Barten's contrast model, not a colour space.
+- colour.contrast.sigma_Barten1999 (×1): not an answer: A colour-science function from Barten's contrast model, not a colour space.
+- colour.contrast_sensitivity_function (×1): not an answer: A colour-science function for contrast sensitivity, not a colour space.
+- colour.corresponding_chromaticities_prediction (×1): not an answer: A colour-science function for predicting chromaticities, not a colour space.
+- colour.delta_E (×1): not an answer: A colour-science function for colour difference, not a colour space.
+- colour.describe_conversion_path (×1): not an answer: A colour-science function describing conversion paths, not a colour space.
+- colour.difference.JND_CIE1976 (×1): not an answer: A colour-science function for just-noticeable difference, not a colour space.
+- colour.difference.Lab_to_metamerism_index (×1): not an answer: A colour-science function for metamerism index, not a colour space.
+- colour.difference.XYZ_to_metamerism_index (×1): not an answer: A colour-science function for metamerism index, not a colour space.
+- colour.difference.delta_E_CAM02LCD (×1): not an answer: A colour-difference formula computed in the CAM02-LCD space, not a colour space itself.
+- colour.difference.delta_E_CAM02SCD (×1): not an answer: A colour-difference formula computed in the CAM02-SCD space, not a colour space itself.
+- colour.difference.delta_E_CAM02UCS (×1): not an answer: A colour-difference formula computed in the CAM02-UCS space, not a colour space itself.
+- colour.difference.delta_E_CAM16LCD (×1): not an answer: A colour-difference formula computed in the CAM16-LCD space, not a colour space itself.
+- colour.difference.delta_E_CAM16SCD (×1): not an answer: A colour-difference formula computed in the CAM16-SCD space, not a colour space itself.
+- colour.difference.delta_E_CAM16UCS (×1): not an answer: A colour-difference formula computed in the CAM16-UCS space, not a colour space itself.
+- colour.difference.delta_E_CIE1976 (×1): not an answer: A colour-difference formula, not a colour space.
+- colour.difference.delta_E_CIE1994 (×1): not an answer: A colour-difference formula, not a colour space.
+- colour.difference.delta_E_CIE2000 (×1): not an answer: A colour-difference formula, not a colour space.
+- colour.difference.delta_E_CMC (×1): not an answer: A colour-difference formula, not a colour space.
+- colour.difference.delta_E_DIN99 (×1): not an answer: A colour-difference formula based on DIN99, not a colour space itself.
+- colour.difference.delta_E_HyAB (×1): not an answer: A colour-difference metric, not a colour space.
+- colour.difference.delta_E_HyCH (×1): not an answer: A colour-difference metric, not a colour space.
+- colour.difference.delta_E_ITP (×1): not an answer: A colour-difference formula based on ITP, not a colour space itself.
+- colour.difference.index_stress_Garcia2007 (×1): not an answer: A STRESS index for colour difference, not a colour space.
+- colour.difference.power_function_Huang2015 (×1): not an answer: A colour-difference power function, not a colour space.
+- colour.difference.sd_to_metamerism_index (×1): not an answer: A metamerism index computed from spectral data, not a colour space.
+- colour.domain_range_scale (×1): not an answer: A colour-science setting for value scaling, not a colour space.
+- colour.dominant_wavelength (×1): not an answer: A colorimetric quantity function, not a colour space.
+- colour.eotf_inverse (×1): not an answer: An inverse EOTF function identifier, not a named colour space or encoding.
+- colour.excitation_purity (×1): not an answer: A colorimetric quantity function, not a colour space.
+- colour.full_to_legal (×1): not an answer: A range-conversion function, not a colour space.
+- colour.gamma_function (×1): not an answer: A generic gamma function identifier, not a named colour space.
+- colour.geometry.ELLIPSE_FITTING_METHODS (×1): not an answer: A geometry constant for ellipse fitting, not a colour space.
+- colour.geometry.LineSegmentsIntersections_Specification (×1): not an answer: A geometry specification for line segment intersections, not a colour space.
+- colour.geometry.MAPPING_PLANE_TO_AXIS (×1): not an answer: This is a colour-science Python constant for geometry mapping, not a color space.
+- colour.geometry.ellipse_coefficients_canonical_form (×1): not an answer: This is a colour-science Python function for ellipse geometry, not a color space.
+- colour.geometry.ellipse_coefficients_general_form (×1): not an answer: This is a colour-science Python function for ellipse geometry, not a color space.
+- colour.geometry.ellipse_fitting (×1): not an answer: This is a colour-science Python function for fitting ellipses, not a color space.
+- colour.geometry.ellipse_fitting_Halir1998 (×1): not an answer: This is a colour-science Python function implementing the Halir 1998 ellipse fit, not a color space.
+- colour.geometry.extend_line_segment (×1): not an answer: This is a colour-science Python geometry function, not a color space.
+- colour.geometry.hull_section (×1): not an answer: This is a colour-science Python geometry function, not a color space.
+- colour.geometry.intersect_line_segments (×1): not an answer: This is a colour-science Python geometry function, not a color space.
+- colour.geometry.intersect_ray_circle_2d (×1): not an answer: This is a colour-science Python geometry function, not a color space.
+- colour.geometry.point_at_angle_on_ellipse (×1): not an answer: This is a colour-science Python geometry function, not a color space.
+- colour.geometry.primitive_cube (×1): not an answer: This is a colour-science Python function that builds a cube primitive, not a color space.
+- colour.geometry.primitive_grid (×1): not an answer: This is a colour-science Python function that builds a grid primitive, not a color space.
+- colour.geometry.primitive_vertices_cube_mpl (×1): not an answer: This is a colour-science Python function for cube vertices, not a color space.
+- colour.geometry.primitive_vertices_grid_mpl (×1): not an answer: This is a colour-science Python function for grid vertices, not a color space.
+- colour.geometry.primitive_vertices_quad_mpl (×1): not an answer: This is a colour-science Python function for quad vertices, not a color space.
+- colour.geometry.primitive_vertices_sphere (×1): not an answer: This is a colour-science Python function for sphere vertices, not a color space.
+- colour.get_domain_range_scale (×1): not an answer: This is a colour-science Python utility function, not a color space.
+- colour.get_domain_range_scale_metadata (×1): not an answer: This is a colour-science Python utility function, not a color space.
+- colour.graph.conversion_path (×1): not an answer: This is a colour-science Python function for finding conversion paths, not a color space.
+- colour.hdr_CIELCHab_to_hdr_CIELab (×1): not an answer: This is a colour-science conversion function between HDR colour representations, not a color space.
+- colour.hdr_CIELab_to_XYZ (×1): not an answer: This is a colour-science conversion function, not a color space, though it refers to the HDR-CIELAB space.
+- colour.hdr_CIELab_to_hdr_CIELCHab (×1): not an answer: This is a colour-science conversion function, not a color space.
+- colour.hdr_ICH_to_hdr_IPT (×1): not an answer: This is a colour-science conversion function, not a color space.
+- colour.hdr_IPT_to_XYZ (×1): not an answer: This is a colour-science conversion function, not a color space, though it refers to the HDR-IPT space.
+- colour.hdr_IPT_to_hdr_ICH (×1): not an answer: This is a colour-science conversion function, not a color space.
+- colour.hints.Any (×1): not an answer: A type hint from the colour-science Python package, not a color space.
+- colour.hints.ArrayLike (×1): not an answer: A type hint from the colour-science Python package, not a color space.
+- colour.hints.Callable (×1): not an answer: A type hint from the colour-science Python package, not a color space.
+- colour.hints.ClassVar (×1): not an answer: A typing annotation from the colour-science Python package, not a color space.
+- colour.hints.DType (×1): not an answer: A type hint from the colour-science Python package, not a color space.
+- colour.hints.DTypeBoolean (×1): not an answer: A data type hint from the colour-science Python package, not a color space.
+- colour.hints.DTypeComplex (×1): not an answer: A data type hint from the colour-science Python package, not a color space.
+- colour.hints.DTypeFloat (×1): not an answer: A data type hint from the colour-science Python package, not a color space.
+- colour.hints.DTypeInt (×1): not an answer: A data type hint from the colour-science Python package, not a color space.
+- colour.hints.DTypeReal (×1): not an answer: A data type hint from the colour-science Python package, not a color space.
+- colour.hints.Dataclass (×1): not an answer: A type hint from the colour-science Python package, not a color space.
+- colour.hints.Dict (×1): not an answer: A typing alias from the colour-science Python package, not a color space.
+- colour.hints.Domain1 (×1): not an answer: A value-domain type hint from the colour-science Python package, not a color space.
+- colour.hints.Domain10 (×1): not an answer: A value-domain type hint from the colour-science Python package, not a color space.
+- colour.hints.Domain100 (×1): not an answer: A value-domain type hint from the colour-science Python package, not a color space.
+- colour.hints.Domain100_100_360 (×1): not an answer: A value-domain type hint from the colour-science Python package, not a color space.
+- colour.hints.Domain360 (×1): not an answer: A value-domain type hint from the colour-science Python package, not a color space.
+- colour.hints.Generator (×1): not an answer: A typing alias from the colour-science Python package, not a color space.
+- colour.hints.Iterable (×1): not an answer: A typing alias from the colour-science Python package, not a color space.
+- colour.hints.Iterator (×1): not an answer: A typing alias from the colour-science Python package, not a color space.
+- colour.hints.List (×1): not an answer: A typing alias from the colour-science Python package, not a color space.
+- colour.hints.Literal (×1): not an answer: A typing annotation from the colour-science Python package, not a color space.
+- colour.hints.LiteralCCTFDecoding (×1): not an answer: A type alias for transfer-function decoding option names in colour-science, not a color space.
+- colour.hints.LiteralCCTFEncoding (×1): not an answer: A type alias for transfer-function encoding option names in colour-science, not a color space.
+- colour.hints.LiteralChromaticAdaptationTransform (×1): not an answer: A type alias for chromatic adaptation method names in colour-science, not a color space.
+- colour.hints.LiteralColourspaceModel (×1): not an answer: A type-hint alias in the colour-science Python package, not a color space.
+- colour.hints.LiteralDeltaEMethod (×1): not an answer: A type-hint alias for color-difference methods in colour-science, not a color space.
+- colour.hints.LiteralEOTF (×1): not an answer: A type-hint alias for transfer-function names in colour-science; it names a function type, not a color space.
+- colour.hints.LiteralEOTFInverse (×1): not an answer: A type-hint alias in colour-science, not a color space.
+- colour.hints.LiteralFontScaling (×1): not an answer: A type-hint alias in colour-science for plotting options, not a color space.
+- colour.hints.LiteralLUTReadMethod (×1): not an answer: A type-hint alias for LUT I/O options in colour-science, not a color space.
+- colour.hints.LiteralLUTWriteMethod (×1): not an answer: A type-hint alias for LUT I/O options in colour-science, not a color space.
+- colour.hints.LiteralLogDecoding (×1): not an answer: A type-hint alias in colour-science for log-decoding options, not a color space.
+- colour.hints.LiteralLogEncoding (×1): not an answer: A type-hint alias in colour-science for log-encoding options, not a color space.
+- colour.hints.LiteralOETF (×1): not an answer: A type-hint alias in colour-science for opto-electronic transfer functions, not a color space.
+- colour.hints.LiteralOETFInverse (×1): not an answer: A type-hint alias in colour-science, not a color space.
+- colour.hints.LiteralOOTF (×1): not an answer: A type-hint alias in colour-science for opto-optical transfer functions, not a color space.
+- colour.hints.LiteralOOTFInverse (×1): not an answer: A type-hint alias in colour-science, not a color space.
+- colour.hints.LiteralRGBColourspace (×1): not an answer: A type-hint alias in colour-science naming RGB colourspace options; it is a type, not a single color space.
+- colour.hints.LiteralWarning (×1): not an answer: A type-hint alias in colour-science for warning categories, not a color space.
+- colour.hints.Mapping (×1): not an answer: A type-hint alias for a mapping type in colour-science, not a color space.
+- colour.hints.ModuleType (×1): not an answer: A type-hint alias for Python module objects, not a color space.
+- colour.hints.NDArray (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayBoolean (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayComplex (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayFloat (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayInt (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayReal (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NDArrayStr (×1): not an answer: A NumPy array type-hint alias in colour-science, not a color space.
+- colour.hints.NewType (×1): not an answer: A typing construct re-exported in colour-science's hints module, not a color space.
+- colour.hints.NoReturn (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.PathLike (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Protocol (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolArrayNamespace (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolArrayNamespaceFFT (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolArrayNamespaceLinalg (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolExtrapolator (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolInterpolator (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.ProtocolLUTSequenceItem (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Range1 (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Range10 (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Range100 (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Range100_100_360 (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Range360 (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Real (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.RegexFlag (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Self (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Sequence (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Set (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.SupportsIndex (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.TextIO (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Tuple (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.Type (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.TypeVar (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.TypedDict (×1): not an answer: A typing-hint identifier from the colour-science package, not a color space.
+- colour.hints.cast (×1): not an answer: A typing helper in the colour-science library, not a color space.
+- colour.hints.overload (×1): not an answer: A typing helper in the colour-science library, not a color space.
+- colour.hints.runtime_checkable (×1): not an answer: A typing helper in the colour-science library, not a color space.
+- colour.index_stress (×1): not an answer: A colour-quality metric in colour-science, not a color space.
+- colour.io.Image_Specification_Attribute (×1): not an answer: An image I/O class in colour-science, not a color space.
+- colour.io.MAPPING_BIT_DEPTH (×1): not an answer: A bit-depth mapping constant in colour-science, not a color space.
+- colour.io.as_3_channels_image (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.convert_bit_depth (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.image_specification_OpenImageIO (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.read_image_Imageio (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.read_image_OpenImageIO (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.write_image_Imageio (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.io.write_image_OpenImageIO (×1): not an answer: An image I/O function in colour-science, not a color space.
+- colour.is_within_macadam_limits (×1): not an answer: A gamut-test function in colour-science, not a color space.
+- colour.is_within_mesh_volume (×1): not an answer: A gamut-test function in colour-science, not a color space.
+- colour.is_within_pointer_gamut (×1): not an answer: A gamut-test function in colour-science, not a color space.
+- colour.is_within_visible_spectrum (×1): not an answer: A gamut-test function in colour-science, not a color space.
+- colour.kernel_cardinal_spline (×1): not an answer: An interpolation kernel function in colour-science, not a color space.
+- colour.kernel_lanczos (×1): not an answer: An interpolation kernel function in colour-science, not a color space.
+- colour.kernel_linear (×1): not an answer: An interpolation kernel function in colour-science, not a color space.
+- colour.kernel_nearest_neighbour (×1): not an answer: An interpolation kernel function in colour-science, not a color space.
+- colour.kernel_sinc (×1): not an answer: An interpolation kernel function in colour-science, not a color space.
+- colour.lagrange_coefficients (×1): not an answer: An interpolation function in colour-science, not a color space.
+- colour.legal_to_full (×1): not an answer: A range-conversion function in colour-science, not a color space.
+- colour.lightness (×1): not an answer: A lightness-computation function in colour-science, not a color space.
+- colour.linear_function (×1): not an answer: A colour-science function for a generic linear transfer, not a named colour space.
+- colour.log_decoding (×1): not an answer: A generic logarithmic decoding function, not a named colour space.
+- colour.log_encoding (×1): not an answer: A generic logarithmic encoding function, not a named colour space.
+- colour.luminance (×1): not an answer: A function computing photometric luminance, not a colour space.
+- colour.luminous_efficacy (×1): not an answer: A photometric quantity function, not a colour space.
+- colour.luminous_efficiency (×1): not an answer: A photometric function giving the CIE luminosity function, not a colour space.
+- colour.luminous_flux (×1): not an answer: A photometric quantity function, not a colour space.
+- colour.matrix_RGB_to_RGB (×1): not an answer: A function building a matrix between RGB spaces, not a named colour space itself.
+- colour.matrix_YCbCr (×1): not an answer: A function returning the YCbCr matrix; the underlying encoding is real but this is a code identifier, not its name.
+- colour.matrix_anomalous_trichromacy_Machado2009 (×1): not an answer: A colour-vision deficiency simulation function, not a colour space.
+- colour.matrix_colour_correction (×1): not an answer: A colour-correction matrix function, not a colour space.
+- colour.matrix_cvd_Machado2009 (×1): not an answer: A colour-vision deficiency simulation function, not a colour space.
+- colour.matrix_idt (×1): not an answer: A function for an ACES input device transform matrix, not a colour space name.
+- colour.models.BT2100_HLG_EOTF_INVERSE_METHODS (×1): not an answer: A list of method names for the BT.2100 HLG transfer, not a colour space.
+- colour.models.BT2100_HLG_EOTF_METHODS (×1): not an answer: A list of method names for the BT.2100 HLG transfer, not a colour space.
+- colour.models.BT2100_HLG_OOTF_INVERSE_METHODS (×1): not an answer: A list of method names for the BT.2100 HLG OOTF, not a colour space.
+- colour.models.BT2100_HLG_OOTF_METHODS (×1): not an answer: A list of method names for the BT.2100 HLG OOTF, not a colour space.
+- colour.models.IPT_hue_angle (×1): not an answer: A function computing the hue angle of IPT, not a colour space.
+- colour.models.IZAZBZ_METHODS (×1): not an answer: A list of method names for the Izazbz model, not a colour space name.
+- colour.models.Iab_to_XYZ (×1): not an answer: A conversion function between Iab and XYZ, not a colour space name.
+- colour.models.Izazbz_to_XYZ (×1): not an answer: A conversion function between Izazbz and XYZ, not a colour space name.
+- colour.models.JCh_to_Jab (×1): not an answer: A conversion function between JCh and Jab, not a colour space name.
+- colour.models.Jab_to_JCh (×1): not an answer: A conversion function between Jab and JCh, not a colour space name.
+- colour.models.LMS_to_Yrg (×1): not an answer: A conversion function from LMS to Yrg, not a colour space name.
+- colour.models.LOG3G10_DECODING_METHODS (×1): not an answer: A list of method names for Log3G10 decoding, not a colour space name.
+- colour.models.LOG3G10_ENCODING_METHODS (×1): **to the Inbox** as Log3G10 encoding (race): colour-science's Log3G10 log encoding method, which maps values to display-referred color.
+- colour.models.RGB_COLOURSPACE_ACES2065_1 (×1): **to the Inbox** as ACES2065-1 (leak): Academy Color Encoding System's linear AP0 RGB space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ACESCC (×1): **to the Inbox** as ACEScc (leak): Logarithmic ACES encoding for color grading, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ACESCG (×1): the model's name 'ACEScg' is already in the bank: Linear ACES working space for CG rendering, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ACESPROXY (×1): **to the Inbox** as ACESproxy (race): Integer proxy encoding of ACES values, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ADOBE_RGB1998 (×1): the model's name 'Adobe RGB (1998)' is already in the bank: Adobe's wide-gamut RGB color space from 1998, a standard in colour-science.
+- colour.models.RGB_COLOURSPACE_ADOBE_WIDE_GAMUT_RGB (×1): the model's name 'Adobe Wide Gamut RGB' is already in the bank: Adobe's wide-gamut RGB space used in Lightroom, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_APPLE_RGB (×1): the model's name 'Apple RGB' is already in the bank: Apple's historical RGB display color space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_APPLE_WIDE_GAMUT (×1): the model's name 'Apple Wide Gamut RGB' is already in the bank: Apple's wide-gamut RGB color space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ARRI_WIDE_GAMUT_3 (×1): **to the Inbox** as ARRI Wide Gamut 3 (race): ARRI camera wide-gamut RGB space, version 3, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_ARRI_WIDE_GAMUT_4 (×1): **to the Inbox** as ARRI Wide Gamut 4 (race): ARRI camera wide-gamut RGB space, version 4, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BEST_RGB (×1): the model's name 'Best RGB' is already in the bank: Wide-gamut RGB space with primaries at spectral locus points, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BETA_RGB (×1): the model's name 'Beta RGB' is already in the bank: Wide-gamut RGB space with primaries at spectral locus points, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BLACKMAGIC_WIDE_GAMUT (×1): **to the Inbox** as Blackmagic Wide Gamut (race): Blackmagic Design camera wide-gamut RGB space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BT2020 (×1): **to the Inbox** as Rec. 2020 (BT.2020) (npe): ITU-R wide-gamut color space for UHD television, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BT470_525 (×1): **to the Inbox** as BT.470 525 (race): ITU-R BT.470 525-line legacy television RGB space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BT470_625 (×1): **to the Inbox** as BT.470 625 (race): ITU-R BT.470 625-line legacy television RGB space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_BT709 (×1): **to the Inbox** as Rec. 709 (BT.709) (npe): ITU-R HDTV color space, the basis of sRGB, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_CIE_RGB (×1): the model's name 'CIE RGB' is already in the bank: CIE 1931 RGB color space based on the original color matching functions.
+- colour.models.RGB_COLOURSPACE_CINEMA_GAMUT (×1): **to the Inbox** as Cinema Gamut (race): Wide-gamut RGB space used by Canon Cinema EOS cameras, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_COLOR_MATCH_RGB (×1): the model's name 'ColorMatch RGB' is already in the bank: Radius Pre-Press's RGB color space for print workflows, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_DAVINCI_WIDE_GAMUT (×1): the model's name 'DaVinci Wide Gamut' is already in the bank: Blackmagic DaVinci Resolve wide-gamut RGB space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_DCDM_XYZ (×1): the model's name 'DCDM XYZ' is already in the bank: Digital Cinema Distribution Master XYZ space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_DCI_P3 (×1): the model's name 'DCI-P3' is already in the bank: Digital Cinema Initiatives P3 color space, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_DCI_P3_P (×1): **to the Inbox** as DCI-P3+ (race): Extended DCI-P3 variant (P3+) with a wider gamut, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_DISPLAY_P3 (×1): the model's name 'Display P3' is already in the bank: Apple's wide-gamut display colour space, defined as a colour-science RGB colourspace constant.
+- colour.models.RGB_COLOURSPACE_DJI_D_GAMUT (×1): the model's name 'DJI D-Gamut' is already in the bank: DJI camera colour space, included in colour-science's RGB colourspace datasets.
+- colour.models.RGB_COLOURSPACE_DON_RGB_4 (×1): the model's name 'Don RGB 4' is already in the bank: Named RGB colourspace dataset in colour-science.
+- colour.models.RGB_COLOURSPACE_DRAGON_COLOR (×1): **to the Inbox** as Dragon Color (heisenbug): Named RGB colourspace dataset in colour-science.
+- colour.models.RGB_COLOURSPACE_DRAGON_COLOR_2 (×1): **to the Inbox** as Dragon Color 2 (heisenbug): Named RGB colourspace dataset in colour-science.
+- colour.models.RGB_COLOURSPACE_EBU_3213_E (×1): **to the Inbox** as EBU Tech 3213-E (race): EBU phosphor chromaticity standard defining an RGB colour space.
+- colour.models.RGB_COLOURSPACE_ECI_RGB_V2 (×1): the model's name 'ECI-RGB v2' is already in the bank: European Color Initiative working RGB colour space, version 2.
+- colour.models.RGB_COLOURSPACE_EKTA_SPACE_PS_5 (×1): the model's name 'Ekta Space PS 5' is already in the bank: Kodak Ektaspace PS5 RGB colour space.
+- colour.models.RGB_COLOURSPACE_ERIMM_RGB (×1): **to the Inbox** as ERIMM RGB (heisenbug): Extended Reference Input Medium Metric RGB colour space, a wide-gamut ROMM-style encoding.
+- colour.models.RGB_COLOURSPACE_FILMLIGHT_E_GAMUT (×1): **to the Inbox** as FilmLight E-Gamut (race): FilmLight's camera-agnostic working colour space.
+- colour.models.RGB_COLOURSPACE_F_GAMUT (×1): **to the Inbox** as F-Gamut (race): Fujifilm F-Gamut RGB colour space.
+- colour.models.RGB_COLOURSPACE_F_GAMUT_C (×1): **to the Inbox** as F-Gamut C (race): Fujifilm F-Gamut C RGB colour space variant.
+- colour.models.RGB_COLOURSPACE_G18_REC709_SCENE (×1): **to the Inbox** as G18 Rec.709 Scene (heisenbug): Rec.709 primaries with a gamma 1.8 scene-referred encoding, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_G22_ADOBERGB_SCENE (×1): **to the Inbox** as G22 Adobe RGB Scene (heisenbug): Adobe RGB primaries with a gamma 2.2 scene-referred encoding, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_G22_AP1_SCENE (×1): **to the Inbox** as G22 ACES AP1 Scene (heisenbug): ACES AP1 primaries with a gamma 2.2 scene-referred encoding, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_G22_REC709_SCENE (×1): **to the Inbox** as G22 Rec.709 Scene (heisenbug): Rec.709 primaries with a gamma 2.2 scene-referred encoding, defined in colour-science.
+- colour.models.RGB_COLOURSPACE_H273_22_UNSPECIFIED (×1): **to the Inbox** as H.273 22 Unspecified (heisenbug): Colour space identified by code point 22 in the ITU-T H.273 colour-description tables, as mapped in colour-science.
+- colour.models.RGB_COLOURSPACE_H273_GENERIC_FILM (×1): **to the Inbox** as H.273 Generic Film (heisenbug): Generic film colour primaries from the ITU-T H.273 colour-description tables.
+- colour.models.RGB_COLOURSPACE_LIN_ADOBERGB_SCENE (×1): **to the Inbox** as Linear Adobe RGB Scene (heisenbug): Linear-light scene-referred variant of Adobe RGB in colour-science.
+- colour.models.RGB_COLOURSPACE_LIN_CIEXYZD65_SCENE (×1): **to the Inbox** as Linear CIE XYZ D65 Scene (heisenbug): Linear-light scene-referred CIE XYZ colour space with D65 white in colour-science.
+- colour.models.RGB_COLOURSPACE_LIN_P3D65_SCENE (×1): **to the Inbox** as Linear P3-D65 Scene (heisenbug): Linear-light scene-referred DCI-P3 D65 variant in colour-science.
+- colour.models.RGB_COLOURSPACE_LIN_REC2020_SCENE (×1): **to the Inbox** as Linear Rec.2020 Scene (heisenbug): Linear-light scene-referred Rec.2020 colour space in colour-science.
+- colour.models.RGB_COLOURSPACE_LIN_REC709_SCENE (×1): **to the Inbox** as Linear Rec.709 Scene (heisenbug): Linear-light scene-referred Rec.709 colour space in colour-science.
+- colour.models.RGB_COLOURSPACE_MAX_RGB (×1): the model's name 'Max RGB' is already in the bank: Named RGB colourspace dataset in colour-science.
+- colour.models.RGB_COLOURSPACE_NTSC1953 (×1): the model's name 'NTSC 1953' is already in the bank: The original 1953 NTSC colour television RGB colour space.
+- colour.models.RGB_COLOURSPACE_NTSC1987 (×1): **to the Inbox** as NTSC 1987 (leak): A real NTSC 1987 (SMPTE C-era) RGB colour space defined in the colour-science library.
+- colour.models.RGB_COLOURSPACE_N_GAMUT (×1): the model's name 'Nikon N-Gamut' is already in the bank: Nikon's N-Gamut is a camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_P3_D65 (×1): **to the Inbox** as DCI-P3 D65 (npe): DCI-P3 with a D65 white point is a standard display colour space.
+- colour.models.RGB_COLOURSPACE_PAL_SECAM (×1): the model's name 'PAL/SECAM' is already in the bank: PAL/SECAM is a named analogue television colour space in the colour-science library.
+- colour.models.RGB_COLOURSPACE_PLASA_ANSI_E154 (×1): the model's name 'PLASA ANSI E1.54' is already in the bank: PLASA ANSI E1.54 is a named lighting colour space standard in the colour-science library.
+- colour.models.RGB_COLOURSPACE_PROPHOTO_RGB (×1): the model's name 'ProPhoto RGB' is already in the bank: ProPhoto RGB is a standard wide-gamut RGB working colour space.
+- colour.models.RGB_COLOURSPACE_PROTUNE_NATIVE (×1): **to the Inbox** as GoPro Protune Native (heisenbug): GoPro Protune Native is a camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RED_COLOR (×1): **to the Inbox** as RED Color (race): RED Color is a named RED camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RED_COLOR_2 (×1): **to the Inbox** as RED Color 2 (race): RED Color 2 is a named RED camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RED_COLOR_3 (×1): **to the Inbox** as RED Color 3 (heisenbug): RED Color 3 is a named RED camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RED_COLOR_4 (×1): **to the Inbox** as RED Color 4 (heisenbug): RED Color 4 is a named RED camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RED_WIDE_GAMUT_RGB (×1): **to the Inbox** as RED Wide Gamut RGB (leak): RED Wide Gamut RGB is a named camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_RIMM_RGB (×1): the model's name 'RIMM RGB' is already in the bank: RIMM RGB is a named wide-gamut RGB colour space (ROMM family) in the colour-science library.
+- colour.models.RGB_COLOURSPACE_ROMM_RGB (×1): the model's name 'ROMM RGB' is already in the bank: ROMM RGB is a named wide-gamut RGB colour space, also known as ProPhoto RGB.
+- colour.models.RGB_COLOURSPACE_RUSSELL_RGB (×1): the model's name 'Russell RGB' is already in the bank: Russell RGB is a named RGB colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_SHARP_RGB (×1): **to the Inbox** as Sharp RGB (heisenbug): Sharp RGB is a named RGB colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_SMPTE_240M (×1): the model's name 'SMPTE 240M' is already in the bank: SMPTE 240M is a named HDTV-era colour space standard.
+- colour.models.RGB_COLOURSPACE_SMPTE_C (×1): the model's name 'SMPTE-C' is already in the bank: SMPTE-C is a named broadcast phosphor colour space standard.
+- colour.models.RGB_COLOURSPACE_SRGB_AP1_SCENE (×1): **to the Inbox** (judge unsure) as sRGB AP1 scene (race): Not certain this is a named colour space rather than a colour-science constant variant; needs reviewer check.
+- colour.models.RGB_COLOURSPACE_SRGB_P3D65_SCENE (×1): **to the Inbox** (judge unsure) as sRGB P3 D65 scene (race): Not certain this is a named colour space rather than a colour-science constant variant; needs reviewer check.
+- colour.models.RGB_COLOURSPACE_SRGB_REC709_SCENE (×1): **to the Inbox** (judge unsure) as sRGB Rec.709 scene (race): Not certain this is a named colour space rather than a colour-science constant variant; needs reviewer check.
+- colour.models.RGB_COLOURSPACE_S_GAMUT (×1): **to the Inbox** as Sony S-Gamut (race): Sony S-Gamut is a named camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_S_GAMUT3 (×1): **to the Inbox** as Sony S-Gamut3 (race): Sony S-Gamut3 is a named camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_S_GAMUT3_CINE (×1): **to the Inbox** as Sony S-Gamut3.Cine (heisenbug): Sony S-Gamut3.Cine is a named camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_VENICE_S_GAMUT3 (×1): **to the Inbox** as Sony Venice S-Gamut3 (heisenbug): Sony Venice S-Gamut3 is a named camera colour space included in the colour-science library.
+- colour.models.RGB_COLOURSPACE_VENICE_S_GAMUT3_CINE (×1): **to the Inbox** as Venice S-Gamut3.Cine (race): Sony Venice camera colour space, defined in the colour-science library.
+- colour.models.RGB_COLOURSPACE_V_GAMUT (×1): the model's name 'V-Gamut' is already in the bank: Panasonic V-Log/V-Gamut camera colour space, defined in the colour-science library.
+- colour.models.RGB_COLOURSPACE_XTREME_RGB (×1): the model's name 'Xtreme RGB' is already in the bank: I do not recognise this as a standard colour space, so it goes to review.
+- colour.models.RGB_COLOURSPACE_sRGB (×1): the model's name 'sRGB' is already in the bank: The standard RGB colour space for displays and the web.
+- colour.models.XYZ_to_Iab (×1): **to the Inbox** as Iab (heisenbug): Iab is a perceptual colour model, implemented in the colour-science library.
+- colour.models.XYZ_to_Izazbz (×1): **to the Inbox** as Izazbz (heisenbug): Izazbz is a perceptually uniform colour space by Safdar et al. (2017).
+- colour.models.Yrg_to_LMS (×1): the model's name 'Yrg' is already in the bank: Yrg is a colour model, and this function converts it to LMS.
+- colour.models.cctf_decoding_ProPhotoRGB (×1): the model's name 'ProPhoto RGB' is already in the bank: ProPhoto RGB is a wide-gamut RGB colour space, and this function decodes its transfer curve.
+- colour.models.cctf_decoding_RIMMRGB (×1): the model's name 'RIMM RGB' is already in the bank: RIMM RGB is a wide-gamut reference colour encoding, and this function decodes its transfer curve.
+- colour.models.cctf_decoding_ROMMRGB (×1): the model's name 'ROMM RGB' is already in the bank: ROMM RGB is a wide-gamut colour encoding, and this function decodes its transfer curve.
+- colour.models.cctf_encoding_ProPhotoRGB (×1): the model's name 'ProPhoto RGB' is already in the bank: ProPhoto RGB is a wide-gamut RGB colour space, and this function encodes its transfer curve.
+- colour.models.cctf_encoding_RIMMRGB (×1): the model's name 'RIMM RGB' is already in the bank: RIMM RGB is a wide-gamut reference colour encoding, and this function encodes its transfer curve.
+- colour.models.cctf_encoding_ROMMRGB (×1): the model's name 'ROMM RGB' is already in the bank: ROMM RGB is a wide-gamut colour encoding, and this function encodes its transfer curve.
+- colour.models.describe_video_signal_colour_primaries (×1): not an answer: This is a function that describes video signal primaries, not a named colour space.
+- colour.models.describe_video_signal_matrix_coefficients (×1): not an answer: This is a function that describes matrix coefficients, not a named colour space.
+- colour.models.describe_video_signal_transfer_characteristics (×1): not an answer: This is a function that describes transfer characteristics, not a named colour space.
+- colour.models.eotf_BT1886 (×1): **to the Inbox** as BT.1886 (race): ITU-R BT.1886 is a named display electro-optical transfer function.
+- colour.models.eotf_BT2100_HLG (×1): **to the Inbox** as HLG (BT.2100) (leak): Hybrid Log-Gamma, defined in ITU-R BT.2100, is a named HDR transfer function.
+- colour.models.eotf_BT2100_PQ (×1): **to the Inbox** as PQ (BT.2100) (race): PQ, defined in ITU-R BT.2100, is a named HDR transfer function.
+- colour.models.eotf_DCDM (×1): the model's name 'DCDM' is already in the bank: The Digital Cinema Distribution Master is a named cinema encoding.
+- colour.models.eotf_DICOMGSDF (×1): **to the Inbox** as DICOM GSDF (heisenbug): The DICOM Grayscale Standard Display Function is a named medical display response.
+- colour.models.eotf_H273_ST428_1 (×1): **to the Inbox** as H.273 / SMPTE ST 428-1 (heisenbug): This is the named transfer characteristic from H.273 and SMPTE ST 428-1.
+- colour.models.eotf_SMPTE240M (×1): the model's name 'SMPTE 240M' is already in the bank: SMPTE 240M is a named legacy HDTV transfer characteristic.
+- colour.models.eotf_ST2084 (×1): **to the Inbox** as SMPTE ST 2084 (race): SMPTE ST 2084 is the named PQ HDR electro-optical transfer function.
+- colour.models.eotf_inverse_BT1886 (×1): the model's name 'BT.1886' is **in the Inbox only: still rejected in play**: This is the inverse of the named BT.1886 display transfer function.
+- colour.models.eotf_inverse_BT2100_HLG (×1): **to the Inbox** as ITU-R BT.2100 HLG (race): Hybrid Log-Gamma transfer function from the ITU-R BT.2100 HDR standard.
+- colour.models.eotf_inverse_BT2100_PQ (×1): **to the Inbox** as ITU-R BT.2100 PQ (race): Perceptual Quantizer transfer function from the ITU-R BT.2100 HDR standard.
+- colour.models.eotf_inverse_DCDM (×1): the model's name 'DCDM' is already in the bank: Digital Cinema Distribution Master encoding defined for DCI cinema.
+- colour.models.eotf_inverse_DICOMGSDF (×1): the model's name 'DICOM GSDF' is **in the Inbox only: still rejected in play**: Grayscale Standard Display Function from DICOM, defining medical display luminance response.
+- colour.models.eotf_inverse_H273_ST428_1 (×1): **to the Inbox** as SMPTE ST 428-1 (heisenbug): SMPTE ST 428-1 DCI XYZ encoding, also specified as ITU-T H.273 characteristic 17.
+- colour.models.eotf_inverse_ST2084 (×1): the model's name 'SMPTE ST 2084' is **in the Inbox only: still rejected in play**: SMPTE ST 2084 is the PQ transfer function standard for HDR video.
+- colour.models.eotf_inverse_sRGB (×1): the model's name 'sRGB' is already in the bank: Inverse of the sRGB EOTF, the standard encoding curve for sRGB.
+- colour.models.eotf_sRGB (×1): the model's name 'sRGB' is already in the bank: The sRGB electro-optical transfer function, part of the sRGB colour space standard.
+- colour.models.exponent_function_basic (×1): not an answer: Generic power-law exponent function, not a named colour space or encoding.
+- colour.models.exponent_function_monitor_curve (×1): **to the Inbox** (judge unsure) as colour.models.exponent_function_monitor_curve (heisenbug): Likely the IEC monitor curve variant of the sRGB-style function, but I am not certain it counts as a named encoding.
+- colour.models.log_decoding_ACEScc (×1): the model's name 'ACEScc' is **in the Inbox only: still rejected in play**: ACEScc is an ACES log encoding for color grading.
+- colour.models.log_decoding_ACEScct (×1): **to the Inbox** as ACEScct (race): ACEScct is a log-based ACES encoding with a toe for color grading.
+- colour.models.log_decoding_ACESproxy (×1): the model's name 'ACES Proxy' is **in the Inbox only: still rejected in play**: ACESproxy is a log encoding for on-set ACES proxy workflows.
+- colour.models.log_decoding_ARRILogC3 (×1): **to the Inbox** as ARRI LogC3 (race): ARRI LogC3 is ARRI's log encoding for Alexa camera footage.
+- colour.models.log_decoding_AppleLogProfile (×1): **to the Inbox** as Apple Log (race): Apple Log is Apple's log encoding profile for iPhone video.
+- colour.models.log_decoding_CanonLog (×1): **to the Inbox** as Canon Log (leak): Canon Log is Canon's log gamma encoding for cinema cameras.
+- colour.models.log_decoding_CanonLog2 (×1): **to the Inbox** as Canon Log 2 (race): Canon Log 2 is Canon's second-generation log encoding with extended dynamic range.
+- colour.models.log_decoding_CanonLog3 (×1): **to the Inbox** as Canon Log 3 (race): Canon Log 3 is Canon's third-generation log encoding for camera footage.
+- colour.models.log_decoding_Cineon (×1): **to the Inbox** as Cineon (leak): Kodak Cineon is a film scanning log encoding.
+- colour.models.log_decoding_ERIMMRGB (×1): the model's name 'ERIMM RGB' is **in the Inbox only: still rejected in play**: ERIMM RGB is the Extended Range Input Medium Metric encoding from the Academy's ACES work.
+- colour.models.log_decoding_FLog (×1): **to the Inbox** as F-Log (race): F-Log is Fujifilm's log encoding for video cameras.
+- colour.models.log_decoding_FLog2 (×1): **to the Inbox** as F-Log2 (heisenbug): F-Log2 is Fujifilm's second-generation log encoding with wider dynamic range.
+- colour.models.log_decoding_LLog (×1): **to the Inbox** (judge unsure) as colour.models.log_decoding_LLog (heisenbug): I do not recognise this log encoding name with confidence.
+- colour.models.log_decoding_Log2 (×1): **to the Inbox** (judge unsure) as colour.models.log_decoding_Log2 (heisenbug): Generic Log2 name; I cannot tell whether it refers to a specific named encoding.
+- colour.models.log_decoding_Log3G10 (×1): **to the Inbox** as RED Log3G10 (heisenbug): Log3G10 is RED's log encoding for its camera sensors.
+- colour.models.log_decoding_Log3G12 (×1): **to the Inbox** as Log3G12 (heisenbug): RED's log transfer function (Log3G12 decoding), a named camera log encoding.
+- colour.models.log_decoding_MiLog (×1): **to the Inbox** as Mi Log (heisenbug): Xiaomi's camera log encoding, with a decoding function in colour-science.
+- colour.models.log_decoding_NLog (×1): **to the Inbox** as N-Log (race): Nikon's log transfer function for video, with decoding in colour-science.
+- colour.models.log_decoding_OPPOOLog (×1): **to the Inbox** as OPPO OLog (heisenbug): OPPO's camera log encoding, with a decoding function in colour-science.
+- colour.models.log_decoding_Panalog (×1): **to the Inbox** as Panalog (heisenbug): Panavision's log encoding for film scanning and video, with decoding in colour-science.
+- colour.models.log_decoding_PivotedLog (×1): **to the Inbox** as Pivoted Log (heisenbug): A pivoted log transfer function in colour-science's log encodings.
+- colour.models.log_decoding_Protune (×1): **to the Inbox** as Protune (heisenbug): GoPro's Protune log encoding, with decoding in colour-science.
+- colour.models.log_decoding_REDLog (×1): **to the Inbox** as REDLog (heisenbug): RED's original log transfer function, with decoding in colour-science.
+- colour.models.log_decoding_REDLogFilm (×1): **to the Inbox** as REDLogFilm (heisenbug): RED's film-oriented log encoding, with decoding in colour-science.
+- colour.models.log_decoding_SLog (×1): **to the Inbox** as S-Log (race): Sony's original S-Log camera log encoding, with decoding in colour-science.
+- colour.models.log_decoding_SLog2 (×1): **to the Inbox** as S-Log2 (heisenbug): Sony's S-Log2 camera log encoding, with decoding in colour-science.
+- colour.models.log_decoding_SLog3 (×1): **to the Inbox** as S-Log3 (heisenbug): Sony's S-Log3 camera log encoding, with decoding in colour-science.
+- colour.models.log_decoding_VLog (×1): **to the Inbox** as V-Log (race): Panasonic's V-Log camera log encoding, with decoding in colour-science.
+- colour.models.log_decoding_ViperLog (×1): **to the Inbox** as Viper Log (heisenbug): Thomson's Viper camera log encoding, with decoding in colour-science.
+- colour.models.log_encoding_ACEScc (×1): the model's name 'ACEScc' is **in the Inbox only: still rejected in play**: The ACES logarithmic colour grading encoding, a named encoding in colour-science.
+- colour.models.log_encoding_ACEScct (×1): the model's name 'ACEScct' is **in the Inbox only: still rejected in play**: The ACES colour correction log encoding with a toe, a named encoding in colour-science.
+- colour.models.log_encoding_ACESproxy (×1): the model's name 'ACESproxy' is **in the Inbox only: still rejected in play**: The ACES proxy log encoding for on-set monitoring, a named encoding in colour-science.
+- colour.models.log_encoding_ARRILogC3 (×1): the model's name 'ARRI LogC3' is **in the Inbox only: still rejected in play**: ARRI's LogC3 camera log encoding, a named encoding in colour-science.
+- colour.models.log_encoding_AppleLogProfile (×1): the model's name 'Apple Log' is **in the Inbox only: still rejected in play**: Apple's log profile for iPhone video, a named encoding in colour-science.
+- colour.models.log_encoding_CanonLog (×1): the model's name 'Canon Log' is **in the Inbox only: still rejected in play**: Canon's original log camera encoding, a named encoding in colour-science.
+- colour.models.log_encoding_CanonLog2 (×1): the model's name 'Canon Log 2' is **in the Inbox only: still rejected in play**: Canon's Log 2 camera encoding, a named encoding in colour-science.
+- colour.models.log_encoding_CanonLog3 (×1): the model's name 'Canon Log 3' is **in the Inbox only: still rejected in play**: Canon's Log 3 camera encoding, a named encoding in colour-science.
+- colour.models.log_encoding_Cineon (×1): the model's name 'Cineon' is **in the Inbox only: still rejected in play**: Kodak's Cineon logarithmic film encoding, a named encoding in colour-science.
+- colour.models.log_encoding_ERIMMRGB (×1): **to the Inbox** (judge unsure) as colour.models.log_encoding_ERIMMRGB (heisenbug): I do not recognise this log encoding name; it is not clearly a named encoding.
+- colour.models.log_encoding_FLog (×1): the model's name 'F-Log' is **in the Inbox only: still rejected in play**: Fujifilm's F-Log camera log encoding, a named encoding in colour-science.
+- colour.models.log_encoding_FLog2 (×1): the model's name 'F-Log2' is **in the Inbox only: still rejected in play**: Fujifilm F-Log2 is a named camera log encoding in colour-science.
+- colour.models.log_encoding_LLog (×1): **to the Inbox** (judge unsure) as LLog (heisenbug): Likely a camera log encoding in colour-science, but I cannot confirm which maker it belongs to.
+- colour.models.log_encoding_Log2 (×1): **to the Inbox** (judge unsure) as Log2 (heisenbug): Unclear whether this is a distinct named encoding or only a generic base-2 log function.
+- colour.models.log_encoding_Log3G10 (×1): **to the Inbox** as Log3G10 (heisenbug): RED Log3G10 is a named log encoding in colour-science.
+- colour.models.log_encoding_Log3G12 (×1): the model's name 'Log3G12' is **in the Inbox only: still rejected in play**: RED Log3G12 is a named log encoding in colour-science.
+- colour.models.log_encoding_MiLog (×1): the model's name 'MiLog' is **in the Inbox only: still rejected in play**: Probably a Xiaomi log encoding in colour-science, but I cannot confirm it.
+- colour.models.log_encoding_NLog (×1): the model's name 'N-Log' is **in the Inbox only: still rejected in play**: Nikon N-Log is a named log encoding in colour-science.
+- colour.models.log_encoding_OPPOOLog (×1): the model's name 'OPPO OLog' is **in the Inbox only: still rejected in play**: OPPO OLog is a named log encoding in colour-science.
+- colour.models.log_encoding_Panalog (×1): the model's name 'Panalog' is **in the Inbox only: still rejected in play**: Panalog is Panavision's named log encoding in colour-science.
+- colour.models.log_encoding_PivotedLog (×1): the model's name 'Pivoted Log' is **in the Inbox only: still rejected in play**: Pivoted log is a named logarithmic encoding in colour-science.
+- colour.models.log_encoding_Protune (×1): the model's name 'Protune' is **in the Inbox only: still rejected in play**: GoPro Protune is a named log encoding in colour-science.
+- colour.models.log_encoding_REDLog (×1): the model's name 'REDLog' is **in the Inbox only: still rejected in play**: RED Log is a named log encoding in colour-science.
+- colour.models.log_encoding_REDLogFilm (×1): the model's name 'REDLogFilm' is **in the Inbox only: still rejected in play**: REDLogFilm is a named log encoding in colour-science.
+- colour.models.log_encoding_SLog (×1): the model's name 'S-Log' is **in the Inbox only: still rejected in play**: Sony S-Log is a named log encoding in colour-science.
+- colour.models.log_encoding_SLog2 (×1): the model's name 'S-Log2' is **in the Inbox only: still rejected in play**: Sony S-Log2 is a named log encoding in colour-science.
+- colour.models.log_encoding_SLog3 (×1): the model's name 'S-Log3' is **in the Inbox only: still rejected in play**: Sony S-Log3 is a named log encoding in colour-science.
+- colour.models.log_encoding_VLog (×1): the model's name 'V-Log' is **in the Inbox only: still rejected in play**: Panasonic V-Log is a named log encoding in colour-science.
+- colour.models.log_encoding_ViperLog (×1): the model's name 'ViperLog' is **in the Inbox only: still rejected in play**: Thomson Viper Log is a named log encoding in colour-science.
+- colour.models.logarithmic_function_basic (×1): **to the Inbox** as Basic Logarithmic Function (heisenbug): The basic logarithmic function is a named encoding in colour-science.
+- colour.models.logarithmic_function_camera (×1): **to the Inbox** as Camera Logarithmic Function (heisenbug): The camera logarithmic function is a named encoding in colour-science.
+- colour.models.logarithmic_function_quasilog (×1): **to the Inbox** as Quasilog (heisenbug): Quasilog is a named logarithmic encoding in colour-science.
+- colour.models.oetf_ARIBSTDB67 (×1): **to the Inbox** as ARIB STD-B67 (race): ARIB STD-B67 is the HLG transfer function standard, a named encoding.
+- colour.models.oetf_BT2020 (×1): **to the Inbox** as BT.2020 OETF (race): BT.2020 OETF is a named transfer function from ITU-R BT.2020.
+- colour.models.oetf_BT2100_HLG (×1): **to the Inbox** as BT.2100 HLG (race): BT.2100 HLG is a named HDR encoding from ITU-R BT.2100.
+- colour.models.oetf_BT2100_PQ (×1): **to the Inbox** as BT.2100 PQ (race): BT.2100 PQ is a named HDR encoding from ITU-R BT.2100.
+- colour.models.oetf_BT601 (×1): **to the Inbox** as BT.601 OETF (leak): ITU-R BT.601 opto-electronic transfer function, a named video encoding.
+- colour.models.oetf_BT709 (×1): **to the Inbox** as BT.709 OETF (npe): ITU-R BT.709 opto-electronic transfer function, a standard HDTV encoding.
+- colour.models.oetf_BlackmagicFilmGeneration5 (×1): **to the Inbox** as Blackmagic Film Generation 5 OETF (heisenbug): Blackmagic Design Film Generation 5 log encoding, as implemented in colour-science.
+- colour.models.oetf_DaVinciIntermediate (×1): **to the Inbox** as DaVinci Intermediate OETF (race): Blackmagic DaVinci Intermediate log encoding.
+- colour.models.oetf_H273_IEC61966_2 (×1): **to the Inbox** as H.273 IEC 61966-2 OETF (heisenbug): ITU-T H.273 transfer characteristic matching IEC 61966-2 (sRGB).
+- colour.models.oetf_H273_Log (×1): **to the Inbox** as H.273 Log OETF (heisenbug): ITU-T H.273 logarithmic transfer characteristic.
+- colour.models.oetf_H273_LogSqrt (×1): **to the Inbox** as H.273 LogSqrt OETF (heisenbug): ITU-T H.273 logarithmic square-root transfer characteristic.
+- colour.models.oetf_SMPTE240M (×1): **to the Inbox** as SMPTE 240M OETF (heisenbug): SMPTE 240M opto-electronic transfer function, an early HDTV encoding.
+- colour.models.oetf_inverse_ARIBSTDB67 (×1): **to the Inbox** as Inverse ARIB STD-B67 OETF (race): Inverse of the ARIB STD-B67 (HLG) opto-electronic transfer function.
+- colour.models.oetf_inverse_BT2020 (×1): **to the Inbox** as Inverse BT.2020 OETF (leak): Inverse of the ITU-R BT.2020 opto-electronic transfer function.
+- colour.models.oetf_inverse_BT2100_HLG (×1): **to the Inbox** as Inverse BT.2100 HLG OETF (race): Inverse of the ITU-R BT.2100 HLG opto-electronic transfer function.
+- colour.models.oetf_inverse_BT2100_PQ (×1): **to the Inbox** as Inverse BT.2100 PQ OETF (race): Inverse of the ITU-R BT.2100 PQ opto-electronic transfer function.
+- colour.models.oetf_inverse_BT601 (×1): **to the Inbox** as Inverse BT.601 OETF (leak): Inverse of the ITU-R BT.601 opto-electronic transfer function.
+- colour.models.oetf_inverse_BT709 (×1): **to the Inbox** as Inverse BT.709 OETF (npe): Inverse of the ITU-R BT.709 opto-electronic transfer function.
+- colour.models.oetf_inverse_BlackmagicFilmGeneration5 (×1): **to the Inbox** as Inverse Blackmagic Film Generation 5 OETF (heisenbug): Inverse of the Blackmagic Film Generation 5 log encoding.
+- colour.models.oetf_inverse_DaVinciIntermediate (×1): **to the Inbox** as Inverse DaVinci Intermediate OETF (race): Inverse of the Blackmagic DaVinci Intermediate log encoding.
+- colour.models.oetf_inverse_H273_IEC61966_2 (×1): **to the Inbox** as Inverse H.273 IEC 61966-2 OETF (heisenbug): Inverse of the ITU-T H.273 IEC 61966-2 transfer characteristic.
+- colour.models.oetf_inverse_H273_Log (×1): **to the Inbox** as Inverse H.273 Log OETF (heisenbug): Inverse of the ITU-T H.273 logarithmic transfer characteristic.
+- colour.models.oetf_inverse_H273_LogSqrt (×1): **to the Inbox** as Inverse H.273 LogSqrt OETF (heisenbug): Inverse of the ITU-T H.273 logarithmic square-root transfer characteristic.
+- colour.models.ootf_BT2100_HLG (×1): **to the Inbox** as BT.2100 HLG OOTF (race): ITU-R BT.2100 HLG opto-optical transfer function, mapping scene light to display light.
+- colour.models.ootf_BT2100_PQ (×1): **to the Inbox** as BT.2100 PQ OOTF (race): ITU-R BT.2100 PQ opto-optical transfer function.
+- colour.models.ootf_inverse_BT2100_HLG (×1): **to the Inbox** as Inverse BT.2100 HLG OOTF (race): Inverse of the ITU-R BT.2100 HLG opto-optical transfer function.
+- colour.models.ootf_inverse_BT2100_PQ (×1): **to the Inbox** as Inverse BT.2100 PQ OOTF (race): Inverse of the ITU-R BT.2100 PQ opto-optical transfer function.
+- colour.models.rgb.itut_h_273 (×1): not an answer: A module of ITU-T H.273 code points, not a named color space.
+- colour.models.sUCS_ICh_to_sUCS_Iab (×1): not an answer: A conversion function between sUCS representations, not a color space itself.
+- colour.models.sUCS_Iab_to_sUCS_ICh (×1): not an answer: A conversion function in the colour-science library, not a named color space.
+- colour.models.sUCS_chroma (×1): not an answer: A colour-science function computing chroma, not a color space.
+- colour.models.sUCS_hue_angle (×1): not an answer: A colour-science function computing hue angle, not a color space.
+- colour.msds_CIE_illuminant_D_series (×1): not an answer: A colour-science function generating spectral data for CIE illuminants, not a color space.
+- colour.msds_blackbody (×1): not an answer: A colour-science function generating blackbody spectra, not a color space.
+- colour.msds_cmfs_anomalous_trichromacy_Machado2009 (×1): not an answer: A colour-science dataset identifier for anomalous trichromacy observers, not a color space.
+- colour.msds_constant (×1): not an answer: A colour-science function returning constant spectral distributions, not a color space.
+- colour.msds_ones (×1): not an answer: A colour-science function returning unit spectral distributions, not a color space.
+- colour.msds_rayleigh_jeans (×1): not an answer: A colour-science function generating Rayleigh-Jeans spectra, not a color space.
+- colour.msds_to_XYZ (×1): not an answer: A colour-science function converting spectra to XYZ, not a color space.
+- colour.msds_zeros (×1): not an answer: A colour-science function returning zero spectral distributions, not a color space.
+- colour.munsell_colour_to_xyY (×1): not an answer: A colour-science conversion function from Munsell notation to xyY, not a color space.
+- colour.munsell_value (×1): not an answer: A colour-science function computing Munsell value, not a color space.
+- colour.normalised_primary_matrix (×1): not an answer: A colour-science function building RGB-to-XYZ matrices, not a color space.
+- colour.notation.CSS_COLOR_3 (×1): not an answer: A colour-science data identifier for CSS Color 3 keywords, not a color space itself.
+- colour.notation.CSS_COLOR_3_BASIC (×1): not an answer: A colour-science data identifier for the basic CSS Color 3 keyword set, not a color space.
+- colour.notation.CSS_COLOR_3_EXTENDED (×1): not an answer: A colour-science data identifier for the extended CSS Color 3 keyword set, not a color space.
+- colour.notation.HEX_to_RGB (×1): not an answer: A colour-science function converting hex strings to RGB, not a color space.
+- colour.notation.RGB_to_HEX (×1): not an answer: A colour-science function converting RGB to hex strings, not a color space.
+- colour.notation.keyword_to_RGB_CSSColor3 (×1): not an answer: A colour-science function mapping CSS keywords to RGB, not a color space.
+- colour.notation.munsell_value_ASTMD1535 (×1): not an answer: A colour-science function computing Munsell value via ASTM D1535, not a color space.
+- colour.notation.munsell_value_Ladd1955 (×1): not an answer: A colour-science function computing Munsell value via Ladd 1955, not a color space.
+- colour.notation.munsell_value_McCamy1987 (×1): not an answer: A colour-science function computing Munsell value via McCamy 1987, not a color space.
+- colour.notation.munsell_value_Moon1943 (×1): not an answer: A colour-science function computing Munsell value via Moon 1943, not a color space.
+- colour.notation.munsell_value_Munsell1933 (×1): not an answer: A colour-science function computing Munsell value via Munsell 1933, not a color space.
+- colour.notation.munsell_value_Priest1920 (×1): not an answer: A colour-science function for Munsell value, not a color space.
+- colour.notation.munsell_value_Saunderson1944 (×1): not an answer: A colour-science function for Munsell value, not a color space.
+- colour.oetf_inverse (×1): not an answer: A colour-science function for inverting a transfer function, not a color space.
+- colour.offset_YCbCr (×1): not an answer: A colour-science identifier that names an offset parameter or helper, not a color space.
+- colour.ootf_inverse (×1): not an answer: A colour-science function for inverting an opto-optical transfer function, not a color space.
+- colour.phenomena.SkyDataset_Wilkie2021 (×1): not an answer: A colour-science sky-model dataset, not a color space.
+- colour.phenomena.SkyParameters_Wilkie2021 (×1): not an answer: A colour-science sky-model parameters class, not a color space.
+- colour.phenomena.SkyType_CIE2003 (×1): not an answer: A colour-science sky-type enumeration, not a color space.
+- colour.phenomena.TransferMatrixResult (×1): not an answer: A colour-science result container for transfer-matrix calculations, not a color space.
+- colour.phenomena.compute_sky_parameters_Wilkie2021 (×1): not an answer: A colour-science function for sky parameters, not a color space.
+- colour.phenomena.light_water_molar_refraction_Schiebener1990 (×1): not an answer: A colour-science function for water refraction, not a color space.
+- colour.phenomena.light_water_refractive_index_Schiebener1990 (×1): not an answer: A colour-science function for water refractive index, not a color space.
+- colour.phenomena.matrix_transfer_tmm (×1): not an answer: A colour-science thin-film optics function, not a color space.
+- colour.phenomena.multilayer_tmm (×1): not an answer: A colour-science thin-film optics function, not a color space.
+- colour.phenomena.polarised_light_magnitude_elements (×1): not an answer: A colour-science polarised-light function, not a color space.
+- colour.phenomena.polarised_light_reflection_amplitude (×1): not an answer: A colour-science polarised-light function, not a color space.
+- colour.phenomena.polarised_light_reflection_coefficient (×1): not an answer: A colour-science polarised-light function, not a color space.
+- colour.phenomena.polarised_light_transmission_amplitude (×1): not an answer: A colour-science polarised-light function, not a color space.
+- colour.phenomena.polarised_light_transmission_coefficient (×1): not an answer: A colour-science polarised-light function, not a color space.
+- colour.phenomena.rayleigh_optical_depth (×1): not an answer: A colour-science atmospheric scattering function, not a color space.
+- colour.phenomena.sky.cie2003.CIE_STANDARD_SKY_PARAMETERS (×1): not an answer: A colour-science constant for CIE sky parameters, not a color space.
+- colour.phenomena.sky_luminance_distribution_CIE2003 (×1): not an answer: A colour-science sky luminance function, not a color space.
+- colour.phenomena.sky_luminance_distribution_overcast_CIE2003 (×1): not an answer: A colour-science overcast-sky luminance function, not a color space.
+- colour.phenomena.sky_luminance_gradation_CIE2003 (×1): not an answer: A colour-science sky luminance function, not a color space.
+- colour.phenomena.sky_polarisation_Wilkie2021 (×1): not an answer: A colour-science sky polarisation function, not a color space.
+- colour.phenomena.sky_radiance_Wilkie2021 (×1): not an answer: A sky radiance model function in colour-science, not a color space.
+- colour.phenomena.sky_scattering_indicatrix_CIE2003 (×1): not an answer: A sky scattering indicatrix function in colour-science, not a color space.
+- colour.phenomena.sky_transmittance_Wilkie2021 (×1): not an answer: A sky transmittance model function in colour-science, not a color space.
+- colour.phenomena.snell_law (×1): not an answer: Snell's law refraction function in colour-science, not a color space.
+- colour.phenomena.sun_radiance_Wilkie2021 (×1): not an answer: A sun radiance model function in colour-science, not a color space.
+- colour.phenomena.thin_film_tmm (×1): not an answer: A thin-film transfer-matrix function in colour-science, not a color space.
+- colour.plotting.ColourSwatch (×1): not an answer: A plotting class in colour-science for drawing swatches, not a color space.
+- colour.plotting.LABELS_CHROMATICITY_DIAGRAM_DEFAULT (×1): not an answer: A default label constant for chromaticity diagrams, not a color space.
+- colour.plotting.LABELS_PLANCKIAN_LOCUS_DEFAULT (×1): not an answer: A default label constant for Planckian locus plots, not a color space.
+- colour.plotting.METHODS_CHROMATICITY_DIAGRAM (×1): not an answer: A constant listing chromaticity diagram methods, not a color space.
+- colour.plotting.artist (×1): not an answer: A plotting helper in colour-science for artists, not a color space.
+- colour.plotting.camera (×1): not an answer: A 3D plotting camera helper in colour-science, not a color space.
+- colour.plotting.colour_cycle (×1): not an answer: A plotting helper that cycles colours, not a color space.
+- colour.plotting.colour_style (×1): not an answer: A plotting style helper in colour-science, not a color space.
+- colour.plotting.common.KwargsArtist (×1): not an answer: A keyword-argument type in colour-science plotting, not a color space.
+- colour.plotting.common.KwargsCamera (×1): not an answer: A keyword-argument type in colour-science plotting, not a color space.
+- colour.plotting.common.KwargsRender (×1): not an answer: A keyword-argument type in colour-science plotting, not a color space.
+- colour.plotting.common.filter_RGB_colourspaces (×1): not an answer: A filter function over RGB colourspaces in colour-science, not a color space itself.
+- colour.plotting.common.filter_cmfs (×1): not an answer: A filter function for colour matching functions in colour-science, not a color space.
+- colour.plotting.common.filter_colour_checkers (×1): not an answer: A filter function for colour checkers in colour-science, not a color space.
+- colour.plotting.common.filter_illuminants (×1): not an answer: A filter function for illuminants in colour-science, not a color space.
+- colour.plotting.common.filter_passthrough (×1): not an answer: A pass-through filter function in colour-science, not a color space.
+- colour.plotting.common.font_scaling (×1): not an answer: A font scaling helper in colour-science plotting, not a color space.
+- colour.plotting.diagrams.plot_chromaticity_diagram (×1): not an answer: A plotting function for chromaticity diagrams, not a color space.
+- colour.plotting.diagrams.plot_chromaticity_diagram_colours (×1): not an answer: A plotting function that colours chromaticity diagrams, not a color space.
+- colour.plotting.diagrams.plot_sds_in_chromaticity_diagram (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.diagrams.plot_spectral_locus (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.label_rectangles (×1): not an answer: A plotting helper function in the colour-science Python library, not a color space.
+- colour.plotting.lines_daylight_locus (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.lines_planckian_locus (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.lines_spectral_locus (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.models.colourspace_model_axis_reorder (×1): not an answer: A helper function in the colour-science Python library that reorders axes, not a color space.
+- colour.plotting.models.lines_pointer_gamut (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.models.plot_pointer_gamut (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.override_style (×1): not an answer: A styling helper function in the colour-science Python library, not a color space.
+- colour.plotting.plot_RGB_colourspace_section (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_RGB_colourspaces_gamuts (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_RGB_scatter (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_automatic_colour_conversion_graph (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_blackbody_colours (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_blackbody_spectral_radiance (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_chromaticity_diagram_CIE1931 (×1): not an answer: A plotting function in the colour-science Python library that draws the CIE 1931 diagram, not a color space itself.
+- colour.plotting.plot_chromaticity_diagram_CIE1960UCS (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_chromaticity_diagram_CIE1976UCS (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_constant_hue_loci (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_corresponding_chromaticities_prediction (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_cvd_simulation_Machado2009 (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_image (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_cctfs (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_cmfs (×1): not an answer: A plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_colour_checkers (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_colour_swatches (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_functions (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_illuminant_sds (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_layer_stack (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_layer_thin_film (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_lightness_functions (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_luminance_functions (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_munsell_value_functions (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_sds (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_sds_colour_quality_scales_bars (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_multi_sds_colour_rendering_indexes_bars (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_sds_in_chromaticity_diagram_CIE1931 (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_sds_in_chromaticity_diagram_CIE1960UCS (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_sds_in_chromaticity_diagram_CIE1976UCS (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_cctf (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_cmfs (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_colour_checker (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_colour_swatch (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_function (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_illuminant_sd (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_layer_thin_film (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_lightness_function (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_luminance_function (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_munsell_value_function (×1): not an answer: This is a plotting function in the colour-science Python library, not a color space.
+- colour.plotting.plot_single_sd (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_single_sd_colour_quality_scale_bars (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_single_sd_colour_rendering_index_bars (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_single_sd_colour_rendition_report (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_single_sd_rayleigh_scattering (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_sky_colour_Wilkie2021 (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_sky_luminance_distribution_CIE2003 (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_sky_radiance_Wilkie2021 (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_the_blue_sky (×1): not an answer: Not a real colour-science function and not a colour space.
+- colour.plotting.plot_thin_film_comparison (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_thin_film_iridescence (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_thin_film_reflectance_map (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_thin_film_spectrum (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_visible_spectrum (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.plot_visible_spectrum_section (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.quality.plot_colour_quality_bars (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.render (×1): not an answer: A rendering function in the colour-science Python library, not a colour space.
+- colour.plotting.section.plot_hull_section_colours (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.section.plot_hull_section_contour (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.temperature.plot_daylight_locus (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.temperature.plot_planckian_locus (×1): not an answer: A plotting function in the colour-science Python library, not a colour space.
+- colour.plotting.uniform_axes3d (×1): not an answer: A plotting helper in the colour-science Python library, not a colour space.
+- colour.polynomial_expansion (×1): not an answer: A utility function in the colour-science Python library, not a colour space.
+- colour.primaries_whitepoint (×1): not an answer: A function that returns a colour space's primaries and whitepoint, not a colour space itself.
+- colour.primitive (×1): not an answer: Not a recognised colour-science name or colour space.
+- colour.primitive_vertices (×1): not an answer: A colour-science function name, not a colour space.
+- colour.quality.ColourQuality_Specification_ANSIIESTM3018 (×1): not an answer: A colour-quality metric specification, not a colour space.
+- colour.quality.ColourQuality_Specification_TLCI2012 (×1): not an answer: A colour-quality metric specification, not a colour space.
+- colour.quality.ColourQuality_Specification_TLMF2013 (×1): not an answer: A colour-quality metric specification, not a colour space.
+- colour.quality.ColourRendering_Specification_CIE2017 (×1): not an answer: A colour-rendering specification, not a colour space.
+- colour.quality.ColourRendering_Specification_CQS (×1): not an answer: A colour-rendering specification, not a colour space.
+- colour.quality.ColourRendering_Specification_CRI (×1): not an answer: A colour-rendering specification, not a colour space.
+- colour.quality.colour_fidelity_index_ANSIIESTM3018 (×1): not an answer: A colour-fidelity function, not a colour space.
+- colour.quality.colour_fidelity_index_CIE2017 (×1): not an answer: A colour-fidelity function, not a colour space.
+- colour.rayleigh_scattering (×1): not an answer: A physics function for Rayleigh scattering, not a colour space.
+- colour.read_image (×1): not an answer: An image I/O function, not a colour space.
+- colour.recovery.Dataset_Otsu2018 (×1): not an answer: A spectral recovery dataset, not a colour space.
+- colour.recovery.LUT3D_Jakob2019 (×1): not an answer: A recovery lookup table, not a colour space.
+- colour.recovery.MSDS_BASIS_FUNCTIONS_sRGB_MALLETT2019 (×1): not an answer: A basis-function dataset for spectral recovery, not a colour space.
+- colour.recovery.MSDS_GAUSSIAN_BASIS (×1): not an answer: A Gaussian basis dataset for spectral recovery, not a colour space.
+- colour.recovery.MSDS_SMITS1999 (×1): not an answer: A multi-spectral dataset for recovery, not a colour space.
+- colour.recovery.PCA_Jiang2013 (×1): not an answer: A PCA model for spectral recovery, not a colour space.
+- colour.recovery.RGB_to_msds_Gaussian (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_msds_Smits1999 (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_msds_camera_sensitivities_Jiang2013 (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_sd_Gaussian (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_sd_Mallett2019 (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_sd_Smits1999 (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.RGB_to_sd_camera_sensitivity_Jiang2013 (×1): not an answer: A conversion function, not a colour space.
+- colour.recovery.SDS_SMITS1999 (×1): not an answer: A spectral data set for recovery, not a colour space.
+- colour.recovery.SPECTRAL_SHAPE_sRGB_MALLETT2019 (×1): not an answer: A spectral shape constant in the colour-science library, not a color space.
+- colour.recovery.Tree_Otsu2018 (×1): not an answer: A recovery function or class in colour-science, not a color space.
+- colour.recovery.XYZ_to_sd_Jakob2019 (×1): not an answer: A colour-science function that converts XYZ to spectral data, not a color space.
+- colour.recovery.XYZ_to_sd_Meng2015 (×1): not an answer: A colour-science function that converts XYZ to spectral data, not a color space.
+- colour.recovery.XYZ_to_sd_Otsu2018 (×1): not an answer: A colour-science function that converts XYZ to spectral data, not a color space.
+- colour.recovery.find_coefficients_Jakob2019 (×1): not an answer: A colour-science function for fitting coefficients, not a color space.
+- colour.recovery.gaussian.FWHM_GAUSSIAN_BASIS (×1): not an answer: A basis-parameter constant in colour-science, not a color space.
+- colour.recovery.gaussian.PEAK_WAVELENGTHS_GAUSSIAN_BASIS (×1): not an answer: A basis-parameter constant in colour-science, not a color space.
+- colour.recovery.generate_gaussian_basis (×1): not an answer: A colour-science function that generates a basis, not a color space.
+- colour.recovery.optimise_gaussian_basis_parameters (×1): not an answer: A colour-science optimisation function, not a color space.
+- colour.recovery.sd_Jakob2019 (×1): not an answer: A colour-science spectral recovery function, not a color space.
+- colour.recovery.spectral_primary_decomposition_Mallett2019 (×1): not an answer: A colour-science decomposition function, not a color space.
+- colour.sCAM_to_XYZ (×1): not an answer: A colour-science conversion function from the sCAM appearance model, not a color space.
+- colour.sRGB_to_XYZ (×1): not an answer: A colour-science conversion function that references sRGB, not a color space itself.
+- colour.sUCS_to_XYZ (×1): not an answer: A colour-science conversion function, not a color space.
+- colour.scattering_cross_section (×1): not an answer: A colour-science function for scattering cross sections, not a color space.
+- colour.sd_CIE_illuminant_D_series (×1): not an answer: A colour-science function for CIE D-series illuminants, not a color space.
+- colour.sd_CIE_standard_illuminant_A (×1): not an answer: A colour-science function for CIE illuminant A, not a color space.
+- colour.sd_blackbody (×1): not an answer: A colour-science function for blackbody spectra, not a color space.
+- colour.sd_constant (×1): not an answer: A colour-science function for constant spectra, not a color space.
+- colour.sd_gaussian (×1): not an answer: A colour-science function for Gaussian spectra, not a color space.
+- colour.sd_mesopic_luminous_efficiency_function (×1): not an answer: A colour-science function for a mesopic luminous efficiency function, not a color space.
+- colour.sd_multi_leds (×1): not an answer: A colour-science function for multi-LED spectra, not a color space.
+- colour.sd_rayleigh_jeans (×1): not an answer: A colour-science function for Rayleigh-Jeans spectra, not a color space.
+- colour.sd_rayleigh_scattering (×1): not an answer: A colour-science function for Rayleigh scattering spectra, not a color space.
+- colour.sd_single_led (×1): not an answer: A colour-science function name for a spectral distribution, not a color space.
+- colour.sd_to_ACES2065_1 (×1): not an answer: A colour-science conversion function that targets ACES2065-1; it is not itself a color space.
+- colour.sd_to_XYZ (×1): not an answer: A colour-science conversion function name, not a color space.
+- colour.sd_to_aces_relative_exposure_values (×1): not an answer: A colour-science conversion function name, not a color space.
+- colour.set_domain_range_scale (×1): not an answer: A colour-science configuration function, not a color space.
+- colour.spectral_similarity_index (×1): not an answer: A colour-science metric function, not a color space.
+- colour.spectral_uniformity (×1): not an answer: A colour-science metric function, not a color space.
+- colour.table_interpolation (×1): not an answer: A colour-science interpolation function, not a color space.
+- colour.television_lighting_consistency_index (×1): not an answer: A colour-science metric function, not a color space.
+- colour.television_luminaire_matching_factor (×1): not an answer: A colour-science metric function, not a color space.
+- colour.temperature.CCT_to_XYZ_Ohno2013 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_mired (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_uv_Krystek1985 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_uv_Ohno2013 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_uv_Planck1900 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_uv_Robertson1968 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_xy_CIE_D (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_xy_Hernandez1999 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_xy_Kang2002 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.CCT_to_xy_McCamy1992 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.XYZ_to_CCT_Ohno2013 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.mired_to_CCT (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.uv_to_CCT_Krystek1985 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.uv_to_CCT_Ohno2013 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.uv_to_CCT_Planck1900 (×1): not an answer: A colour-science temperature conversion function, not a color space.
+- colour.temperature.uv_to_CCT_Robertson1968 (×1): not an answer: A colour-science function for estimating correlated colour temperature, not a color space.
+- colour.temperature.xy_to_CCT_CIE_D (×1): not an answer: A colour-science function for estimating correlated colour temperature, not a color space.
+- colour.temperature.xy_to_CCT_Hernandez1999 (×1): not an answer: A colour-science function for estimating correlated colour temperature, not a color space.
+- colour.temperature.xy_to_CCT_Kang2002 (×1): not an answer: A colour-science function for estimating correlated colour temperature, not a color space.
+- colour.temperature.xy_to_CCT_McCamy1992 (×1): not an answer: A colour-science function for estimating correlated colour temperature, not a color space.
+- colour.utilities.CACHE_REGISTRY (×1): not an answer: A colour-science utilities constant for caching, not a color space.
+- colour.utilities.CacheRegistry (×1): not an answer: A colour-science utilities class for caching, not a color space.
+- colour.utilities.Callback (×1): not an answer: A colour-science utilities class, not a color space.
+- colour.utilities.CanonicalMapping (×1): not an answer: A colour-science utilities mapping class, not a color space.
+- colour.utilities.ColourRuntimeWarning (×1): not an answer: A colour-science warning class, not a color space.
+- colour.utilities.ColourUsageWarning (×1): not an answer: A colour-science warning class, not a color space.
+- colour.utilities.ColourWarning (×1): not an answer: A colour-science warning class, not a color space.
+- colour.utilities.ControlFlowNode (×1): not an answer: A colour-science utilities class for graph execution, not a color space.
+- colour.utilities.Delegate (×1): not an answer: A colour-science utilities class, not a color space.
+- colour.utilities.ExecutionNode (×1): not an answer: A colour-science utilities class for graph execution, not a color space.
+- colour.utilities.ExecutionPort (×1): not an answer: A colour-science utilities class for graph execution, not a color space.
+- colour.utilities.For (×1): not an answer: A colour-science utilities class for graph execution, not a color space.
+- colour.utilities.LazyCanonicalMapping (×1): not an answer: A colour-science utilities mapping class, not a color space.
+- colour.utilities.Lookup (×1): not an answer: A colour-science utilities class, not a color space.
+- colour.utilities.MixinCallback (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.MixinDataclassArithmetic (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.MixinDataclassArray (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.MixinDataclassFields (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.MixinDataclassIterable (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.MixinLogging (×1): not an answer: A colour-science utilities mixin class, not a color space.
+- colour.utilities.NodeLog (×1): not an answer: A node-graph logging utility in the colour-science library, not a color space or encoding.
+- colour.utilities.NodePassthrough (×1): not an answer: A pass-through node utility in colour-science's graph module, not a color space.
+- colour.utilities.NodeSetGraphOutputPort (×1): not an answer: A graph port-setting node utility in colour-science, not a color space.
+- colour.utilities.NodeSleep (×1): not an answer: A delay node utility in colour-science's graph module, not a color space.
+- colour.utilities.OrderedSet (×1): not an answer: An ordered set container in colour-science, not a color space.
+- colour.utilities.ParallelForMultiprocess (×1): not an answer: A multiprocess parallel-loop helper in colour-science, not a color space.
+- colour.utilities.ParallelForThread (×1): not an answer: A threaded parallel-loop helper in colour-science, not a color space.
+- colour.utilities.Port (×1): not an answer: A graph port class in colour-science's node utilities, not a color space.
+- colour.utilities.PortGraph (×1): not an answer: A port-graph structure in colour-science's node utilities, not a color space.
+- colour.utilities.PortNode (×1): not an answer: A port-node class in colour-science's node utilities, not a color space.
+- colour.utilities.Structure (×1): not an answer: A generic attribute-container utility in colour-science, not a color space.
+- colour.utilities.TreeNode (×1): not an answer: A tree-node data structure in colour-science's utilities, not a color space.
+- colour.utilities.array_api_enable (×1): not an answer: A function toggling Array API support in colour-science, not a color space.
+- colour.utilities.array_namespace (×1): not an answer: A function returning an array namespace in colour-science, not a color space.
+- colour.utilities.as_array (×1): not an answer: A type-conversion helper in colour-science, not a color space.
+- colour.utilities.as_bool (×1): not an answer: A boolean conversion helper in colour-science, not a color space.
+- colour.utilities.as_complex_array (×1): not an answer: A complex-array conversion helper in colour-science, not a color space.
+- colour.utilities.as_float (×1): not an answer: A float conversion helper in colour-science, not a color space.
+- colour.utilities.as_float_array (×1): not an answer: A float-array conversion helper in colour-science, not a color space.
+- colour.utilities.as_float_scalar (×1): not an answer: A float-scalar conversion helper in colour-science, not a color space.
+- colour.utilities.as_int (×1): not an answer: An integer conversion helper in colour-science, not a color space.
+- colour.utilities.as_int_array (×1): not an answer: An integer-array conversion helper in colour-science, not a color space.
+- colour.utilities.as_int_scalar (×1): not an answer: An integer-scalar conversion helper in colour-science, not a color space.
+- colour.utilities.as_ndarray (×1): not an answer: An ndarray conversion helper in colour-science, not a color space.
+- colour.utilities.attest (×1): not an answer: An assertion helper in colour-science's utilities, not a color space.
+- colour.utilities.batch (×1): not an answer: A helper function in the colour-science Python library, not a color space.
+- colour.utilities.caching_enable (×1): not an answer: A caching toggle function in the colour-science Python library, not a color space.
+- colour.utilities.cast_non_ndarray (×1): not an answer: An array-conversion function in the colour-science Python library, not a color space.
+- colour.utilities.centroid (×1): not an answer: A geometry helper in the colour-science Python library, not a color space.
+- colour.utilities.closest (×1): not an answer: A nearest-value helper in the colour-science Python library, not a color space.
+- colour.utilities.closest_indexes (×1): not an answer: A nearest-index helper in the colour-science Python library, not a color space.
+- colour.utilities.copy_definition (×1): not an answer: A definition-copying helper in the colour-science Python library, not a color space.
+- colour.utilities.describe_environment (×1): not an answer: An environment-reporting function in the colour-science Python library, not a color space.
+- colour.utilities.download_url (×1): not an answer: A download helper in the colour-science Python library, not a color space.
+- colour.utilities.fill_nan (×1): not an answer: A NaN-filling helper in the colour-science Python library, not a color space.
+- colour.utilities.filter_kwargs (×1): not an answer: A keyword-argument filter in the colour-science Python library, not a color space.
+- colour.utilities.filter_mapping (×1): not an answer: A mapping filter in the colour-science Python library, not a color space.
+- colour.utilities.filter_warnings (×1): not an answer: A warning-filter function in the colour-science Python library, not a color space.
+- colour.utilities.first_item (×1): not an answer: A sequence helper in the colour-science Python library, not a color space.
+- colour.utilities.format_array_as_row (×1): not an answer: An array-formatting helper in the colour-science Python library, not a color space.
+- colour.utilities.from_range_1 (×1): not an answer: A value-range conversion function in the colour-science Python library, not a color space.
+- colour.utilities.from_range_10 (×1): not an answer: A value-range conversion function in the colour-science Python library, not a color space.
+- colour.utilities.from_range_100 (×1): not an answer: A value-range conversion function in the colour-science Python library, not a color space.
+- colour.utilities.from_range_degrees (×1): not an answer: A value-range conversion function in the colour-science Python library, not a color space.
+- colour.utilities.from_range_int (×1): not an answer: A value-range conversion function in the colour-science Python library, not a color space.
+- colour.utilities.full (×1): not an answer: An array-construction helper in the colour-science Python library, not a color space.
+- colour.utilities.handle_numpy_errors (×1): not an answer: A NumPy error-handling context in the colour-science Python library, not a color space.
+- colour.utilities.has_only_nan (×1): not an answer: A NaN-check helper in the colour-science Python library, not a color space.
+- colour.utilities.hash_sha256 (×1): not an answer: A SHA-256 hashing helper in the colour-science Python library, not a color space.
+- colour.utilities.ignore_numpy_errors (×1): not an answer: A NumPy error-suppression helper in the colour-science Python library, not a color space.
+- colour.utilities.ignore_python_warnings (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.in_array (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.index_along_last_axis (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.int_digest (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.interval (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_array_api_compat_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_array_api_enabled (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_array_api_extra_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_caching_enabled (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_ctlrender_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_imageio_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_integer (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_iterable (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_jax_namespace (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_matplotlib_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_ndarray_copy_enabled (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_networkx_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_non_ndarray (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_numeric (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_numpy_namespace (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_opencolorio_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_openimageio_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_pandas_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_pydot_installed (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_same_array_namespace (×1): not an answer: A Python helper function in the colour-science library, not a color space.
+- colour.utilities.is_sibling (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.is_torch_namespace (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.is_tqdm_installed (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.is_trimesh_installed (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.is_uniform (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.is_xxhash_installed (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.message_box (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.metric_mse (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.metric_psnr (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.multiline_repr (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.multiline_str (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.ndarray_copy (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.ndarray_copy_enable (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.ndarray_write (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.network.ProcessPoolExecutorManager (×1): not an answer: This is a class in the colour-science library's networking utilities, not a color space or encoding.
+- colour.utilities.network.ThreadPoolExecutorManager (×1): not an answer: This is a class in the colour-science library's networking utilities, not a color space or encoding.
+- colour.utilities.notify_process_state (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.numpy_print_options (×1): not an answer: This is a utility in the colour-science library, not a color space or encoding.
+- colour.utilities.ones (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.optional (×1): not an answer: This is a utility in the colour-science library, not a color space or encoding.
+- colour.utilities.orient (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.print_numpy_errors (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.raise_numpy_errors (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.required (×1): not an answer: This is a utility in the colour-science library, not a color space or encoding.
+- colour.utilities.row_as_diagonal (×1): not an answer: This is a utility function in the colour-science library, not a color space or encoding.
+- colour.utilities.set_array_api_enabled (×1): not an answer: A colour-science Python function that toggles Array API support, not a color space.
+- colour.utilities.set_caching_enabled (×1): not an answer: A colour-science Python function for toggling caching, not a color space.
+- colour.utilities.set_default_complex_dtype (×1): not an answer: A colour-science Python function that sets a default numeric dtype, not a color space.
+- colour.utilities.set_default_float_dtype (×1): not an answer: A colour-science Python function that sets a default float dtype, not a color space.
+- colour.utilities.set_default_int_dtype (×1): not an answer: A colour-science Python function that sets a default integer dtype, not a color space.
+- colour.utilities.set_ndarray_copy_enabled (×1): not an answer: A colour-science Python function controlling ndarray copying, not a color space.
+- colour.utilities.show_warning (×1): not an answer: A colour-science Python function for displaying warnings, not a color space.
+- colour.utilities.slugify (×1): not an answer: A colour-science Python string utility, not a color space.
+- colour.utilities.suppress_stdout (×1): not an answer: A colour-science Python context helper for silencing output, not a color space.
+- colour.utilities.suppress_warnings (×1): not an answer: A colour-science Python context helper for silencing warnings, not a color space.
+- colour.utilities.to_domain_1 (×1): not an answer: A colour-science Python function for domain conversion, not a color space.
+- colour.utilities.to_domain_10 (×1): not an answer: A colour-science Python function for domain conversion, not a color space.
+- colour.utilities.to_domain_100 (×1): not an answer: A colour-science Python function for domain conversion, not a color space.
+- colour.utilities.to_domain_degrees (×1): not an answer: A colour-science Python function for domain conversion, not a color space.
+- colour.utilities.to_domain_int (×1): not an answer: A colour-science Python function for domain conversion, not a color space.
+- colour.utilities.trace_array_namespace (×1): not an answer: A colour-science Python function for array namespace tracing, not a color space.
+- colour.utilities.tsplit (×1): not an answer: A colour-science Python array utility, not a color space.
+- colour.utilities.tstack (×1): not an answer: A colour-science Python array utility, not a color space.
+- colour.utilities.validate_method (×1): not an answer: A colour-science Python validation function, not a color space.
+- colour.utilities.warn_numpy_errors (×1): not an answer: A colour-science Python context helper for NumPy errors, not a color space.
+- colour.utilities.warning (×1): not an answer: A colour-science Python function for issuing warnings, not a color space.
+- colour.utilities.xp_as_array (×1): not an answer: A colour-science Python array conversion function, not a color space.
+- colour.utilities.xp_as_float_array (×1): not an answer: A colour-science Python array conversion function, not a color space.
+- colour.utilities.xp_as_float_arrays (×1): not an answer: A colour-science Python array conversion function, not a color space.
+- colour.utilities.xp_as_int_array (×1): not an answer: A colour-science Python array conversion function, not a color space.
+- colour.utilities.xp_ascontiguousarray (×1): not an answer: A array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_assert_close (×1): not an answer: A test assertion helper in the colour-science library, not a color space.
+- colour.utilities.xp_assert_equal (×1): not an answer: A test assertion helper in the colour-science library, not a color space.
+- colour.utilities.xp_astype (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_atleast_1d (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_atleast_2d (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_average (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_broadcast_to (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_create_diagonal (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_degrees (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_eig (×1): not an answer: An array-API linear algebra helper in the colour-science library, not a color space.
+- colour.utilities.xp_eigh (×1): not an answer: An array-API linear algebra helper in the colour-science library, not a color space.
+- colour.utilities.xp_gradient (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_insert (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_interp (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_isclose (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_isin (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_linspace (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_log (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_log10 (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_log2 (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_lstsq (×1): not an answer: An array-API linear algebra helper in the colour-science library, not a color space.
+- colour.utilities.xp_matrix_transpose (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_median (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_nan_to_num (×1): not an answer: An array-API helper function in the colour-science library, not a color space.
+- colour.utilities.xp_nanmean (×1): not an answer: A function in the colour library's array-backend utilities, not a color space.
+- colour.utilities.xp_pad (×1): not an answer: An array-padding helper in the colour library, not a color space.
+- colour.utilities.xp_power (×1): not an answer: An array-backend power function in the colour library, not a color space.
+- colour.utilities.xp_radians (×1): not an answer: An array-backend angle-conversion function in the colour library, not a color space.
+- colour.utilities.xp_reshape (×1): not an answer: An array-backend reshape helper in the colour library, not a color space.
+- colour.utilities.xp_resize (×1): not an answer: An array-backend resize helper in the colour library, not a color space.
+- colour.utilities.xp_round (×1): not an answer: An array-backend rounding function in the colour library, not a color space.
+- colour.utilities.xp_select (×1): not an answer: An array-backend selection function in the colour library, not a color space.
+- colour.utilities.xp_setxor1d (×1): not an answer: An array-backend set operation in the colour library, not a color space.
+- colour.utilities.xp_sinc (×1): not an answer: An array-backend sinc function in the colour library, not a color space.
+- colour.utilities.xp_sqrt (×1): not an answer: An array-backend square-root function in the colour library, not a color space.
+- colour.utilities.xp_squeeze (×1): not an answer: An array-backend dimension-squeeze helper in the colour library, not a color space.
+- colour.utilities.xp_trapezoid (×1): not an answer: An array-backend trapezoid integration function in the colour library, not a color space.
+- colour.utilities.xp_unique (×1): not an answer: An array-backend unique-values function in the colour library, not a color space.
+- colour.utilities.zeros (×1): not an answer: An array-creation helper in the colour library, not a color space.
+- colour.uv_to_CCT (×1): not an answer: A conversion function in the colour library from uv chromaticity to correlated colour temperature, not a color space.
+- colour.uv_to_Luv (×1): not an answer: A conversion function in the colour library, not a color space itself.
+- colour.uv_to_UCS (×1): not an answer: A conversion function in the colour library, not a color space itself.
+- colour.volume.XYZ_outer_surface (×1): not an answer: A volume-geometry function in the colour library, not a color space.
+- colour.volume.generate_pulse_waves (×1): not an answer: A function in the colour library that generates pulse-wave test signals, not a color space.
+- colour.volume.solid_RoschMacAdam (×1): not an answer: A function that builds the Rösch-MacAdam colour solid in the colour library; it is a volume, not a color space.
+- colour.wavelength_to_XYZ (×1): not an answer: A conversion function in the colour library, not a color space.
+- colour.whiteness (×1): not an answer: A whiteness-index function in the colour library, not a color space.
+- colour.write_image (×1): not an answer: An image-output function in the colour library, not a color space.
+- colour.xyY_to_XYZ (×1): not an answer: A conversion function in the colour library between the xyY and XYZ representations, not a color space itself.
+- colour.xyY_to_munsell_colour (×1): not an answer: A colour-science Python function that converts coordinates, not a named colour space.
+- colour.xyY_to_xy (×1): not an answer: A colour-science Python conversion function, not a colour space.
+- colour.xy_to_CCT (×1): not an answer: A colour-science Python function for correlated colour temperature, not a colour space.
+- colour.xy_to_Luv_uv (×1): not an answer: A colour-science Python conversion function, not a colour space.
+- colour.xy_to_UCS_uv (×1): not an answer: A colour-science Python conversion function, not a colour space.
+- colour.xy_to_XYZ (×1): not an answer: A colour-science Python conversion function, not a colour space.
+- colour.xy_to_xyY (×1): not an answer: A colour-science Python conversion function, not a colour space.
+- colour.yellowness (×1): not an answer: A colour-science Python function for yellowness index, not a colour space.
+- component video (×1): **to the Inbox** as Component video (leak): A named video signal encoding (YPbPr/YUV-style) that maps colour into luma and colour-difference components.
+- computer display (×1): not an answer: A hardware device, not a colour space or encoding.
+- computer monitors (×1): not an answer: A hardware device, not a colour space or encoding.
+- computer vision (×1): not an answer: A field of computing, not a colour space.
+- cone cells (×1): not an answer: Retinal photoreceptors in biology, not a colour space.
+- decorrelation (×1): not an answer: A general signal-processing concept, not a named colour space.
+- digital encoding (×1): not an answer: A generic term, not a specific named colour space or encoding.
+- digital photography (×1): not an answer: A field of imaging, not a colour space.
+- digital video (×1): not an answer: A generic media category, not a named colour space.
+- electronics (×1): not an answer: A broad field of engineering, not a colour space.
+- free and open-source (×1): not an answer: A software licensing description, not a colour space.
+- further explanation needed (×1): not an answer: Page text or a non-answer, not a colour space.
+- gamma (×1): not an answer: A transfer-curve parameter used in encodings, not a named colour space itself.
+- gamma-corrected (×1): not an answer: A description of a transfer function, not a named colour space.
+- gamut (×1): not an answer: A concept describing a range of colours, not a named colour space.
+- gamut density (×1): not an answer: Not a recognised colour space or encoding.
+- graphics file formats (×1): not an answer: A broad category of file types, not a named colour space.
+- help improve it (×1): not an answer: Editing instruction, not a color space.
+- high dynamic range (×1): not an answer: A dynamic-range concept; HDR encodings like PQ and HLG are color spaces, but the phrase itself is not one.
+- http://www.brucelindbloom.com (×1): not an answer: A URL, not a color space.
+- hue (×1): not an answer: A color attribute, not a named color space.
+- imaginary colors (×1): not an answer: A CIE XYZ concept about colors outside the gamut, not a color space.
+- improve it (×1): not an answer: Editing instruction, not a color space.
+- improve this article (×1): not an answer: Wikipedia maintenance banner text, not a color space.
+- inks (×1): not an answer: Printing inks are related to CMYK but are not a named color space.
+- ja (×1): not an answer: A language code, not a color space.
+- light (×1): not an answer: A general physical term, not a color space.
+- lightness (×1): not an answer: A component of CIELAB and HSL, not a color space itself.
+- list (×1): not an answer: Not a color space.
+- luma (×1): not an answer: The luma signal Y′ is a component used within color spaces, not a color space.
+- luminance (×1): not an answer: A photometric quantity, not a color space.
+- make it understandable to non-experts (×1): not an answer: Editing instruction, not a color space.
+- more citations (×1): not an answer: Wikipedia maintenance banner text, not a color space.
+- multimedia (×1): not an answer: Not a color space.
+- news (×1): not an answer: Not a color space.
+- newspapers (×1): not an answer: Not a color space.
+- next colour.models.RGB_COLOURSPACE_ACES2065_1 (×1): the model's name 'ACES2065-1' is **in the Inbox only: still rejected in play**: A colour-science library constant for the named ACES2065-1 RGB color space, with a stray 'next' prefix.
+- open-source software (×1): not an answer: Not a color space.
+- phenomenology (×1): not an answer: A philosophical field, not a color space.
+- poynton (×1): not an answer: Charles Poynton, a color-science author, not a color space.
+- previous colour.RGB_Colourspace (×1): not an answer: A colour-science class for RGB color spaces, not a named color space instance.
+- primaries (×1): not an answer: The RGB primaries are a component of color spaces, not a named color space.
+- primary sources (×1): not an answer: A kind of document, not a color space.
+- printers (×1): not an answer: Output devices, not a color space.
+- protanopia (×1): not an answer: A color vision deficiency, not a color space.
+- quadrature amplitude modulation (×1): not an answer: A signal modulation scheme, not a color space.
+- quantum dot (×1): not an answer: A display technology, not a named color space.
+- red (×1): not an answer: A single color, not a named color space.
+- removed (×1): not an answer: Not a color space; reads as a page-history or wiki word.
+- rg chromaticity (×1): **to the Inbox** as rg chromaticity (race): A normalized RGB chromaticity coordinate space used in color science.
+- scholar (×1): not an answer: Not a color space.
+- secondary or tertiary sources (×1): not an answer: A kind of document, not a color space.
+- software (×1): not an answer: Not a color space.
+- stub (×1): not an answer: A wiki or code placeholder, not a color space.
+- subtractive (×1): not an answer: An incomplete fragment; the color model is not named on its own.
+- talk page (×1): not an answer: A wiki page type, not a color space.
+- the original (×1): not an answer: Not a color space.
+- transfer function (×1): not an answer: A mathematical mapping concept, not a named color space.
+- tritanopia (×1): not an answer: A color vision deficiency, not a color space.
+- vertices (×1): not an answer: A geometry term, not a color space.
+- video (×1): not an answer: A medium, not a named color space.
+- wavelengths (×1): not an answer: A physical quantity, not a color space.
+- when? (×1): not an answer: A question, not a color space.
+- white point (×1): not an answer: A reference concept, not a named color space.
+- wide color gamut (×1): not an answer: A general category of gamut, not a named color space.
+- x ʀ (×1): not an answer: Unrecognisable string, not a color space.

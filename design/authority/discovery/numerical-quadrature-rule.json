@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://mathworld.wolfram.com/topics/NumericalIntegration.html",
+   "why": "MathWorld's index of numerical-integration topics. It lists named rules such as Boole's rule, Simpson's 3/8 rule, Weddle's rule, Romberg integration, Lobatto, Radau, Gauss\u2013Kronrod and Laguerre-Gauss quadrature."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Numerical_integration",
+   "why": "Wikipedia's main article on numerical integration. It covers the rule families (Newton\u2013Cotes, Gaussian, Clenshaw\u2013Curtis, Gauss\u2013Kronrod, adaptive, Romberg, Monte Carlo) and links to the article for each named method."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Numerical_integration_(quadrature)",
+   "why": "Wikipedia's category for quadrature rules and methods, likely the most complete list a script can harvest. It did not appear in the searches, so check that it exists before relying on it."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Newton%E2%80%93Cotes_formulas",
+   "why": "Tables of the named closed and open Newton\u2013Cotes rules: trapezoidal, Simpson's, Simpson's 3/8, Boole's, the midpoint rule and higher orders."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gaussian_quadrature",
+   "why": "Lists the named Gaussian quadrature variants: Gauss\u2013Legendre, Gauss\u2013Jacobi, Chebyshev\u2013Gauss, Gauss\u2013Laguerre, Gauss\u2013Hermite, Gauss\u2013Lobatto, Gauss\u2013Radau and Gauss\u2013Kronrod."
+  },
+  {
+   "url": "https://docs.scipy.org/doc/scipy-1.6.0/reference/integrate.html",
+   "why": "SciPy's integrate reference index for release 1.6.0, an older version. It lists the library's quadrature routines: quad (QUADPACK), fixed_quad, quadrature, romberg, newton_cotes, trapezoid, simpson and romb."
+  }
+ ]
+}

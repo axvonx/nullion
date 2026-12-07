@@ -3,7 +3,7 @@ id: logging-library · domain: languages-tools · status: approved
 > Any named published library for writing diagnostic log messages from a program, in any programming language.
 
 ## Off-by-one
-- log4j | log4j12 | Log4j 2 | Apache Log4j (auto)
+- log4j | log4j12 | Log4j 2 | Apache Log4j | Apache Log4j 2 | https://github.com/apache/logging-log4j2 (auto)
 - Python logging module | logging module | python logging | logging (auto)
 
 ## Works on my machine
@@ -41,6 +41,12 @@ id: logging-library · domain: languages-tools · status: approved
 - log4cxx (auto)
 - log4cpp (auto)
 - Log4r (auto)
+- Logfire (auto)
+- glg (auto)
+- kotlin-logging | https://github.com/MicroUtils/kotlin-logging (auto)
+- SwiftyBeaver | https://github.com/SwiftyBeaver/SwiftyBeaver (auto)
+- swift-log | https://github.com/apple/swift-log (auto)
+- charmbracelet/log | https://github.com/charmbracelet/log (auto)
 
 ## Race condition
 - Flogger (auto)
@@ -52,6 +58,13 @@ id: logging-library · domain: languages-tools · status: approved
 - plog (auto)
 - zlog (auto)
 - log4c (auto)
+- CocoaLumberjack (auto)
+- go-log (auto)
+- log15 (auto)
+- Signale (auto)
+- XCGLogger (auto)
+- caarlos0/log (auto)
+- EasyLogger | https://github.com/armink/EasyLogger (auto)
 
 ## Heisenbug
 - log4shib (auto)
@@ -85,10 +98,31 @@ id: logging-library · domain: languages-tools · status: approved
 - log4rs (auto)
 - reload4j (auto)
 - console_bridge (auto)
+- python-json-logger (auto)
+- Yell (auto)
+- Loggifier (auto)
+- phuslu/log (auto)
+- zkits-logger (auto)
 
 ## Bit Flip
 - NanoLog
   note: Stanford's NanoLog, by Stephen Yang, Seo Jin Park and John Ousterhout and presented at USENIX ATC 2018, logs with a median latency of about 7 nanoseconds by extracting static log text at compile time and formatting messages later, offline.
 
 ## Inbox
-- python-json-logger (suggested: heisenbug)
+- Perf4J (suggested: heisenbug)
+- debug (suggested: race)
+- Exceptionless (suggested: race)
+- p6spy (suggested: heisenbug)
+- PSR-3 (suggested: race)
+- tint (suggested: race)
+- Pulse | https://github.com/kean/Pulse (suggested: race)
+- Symfony MonologBundle | https://github.com/symfony/monolog-bundle (suggested: race)
+- Logrusly (suggested: heisenbug)
+- slog-datadog (suggested: heisenbug)
+- slog-logrus (suggested: race)
+- slog-loki (suggested: heisenbug)
+- slog-multi (suggested: heisenbug)
+- slog-sentry (suggested: heisenbug)
+- slog-slack (suggested: heisenbug)
+- slog-zap (suggested: race)
+- slog-zerolog (suggested: race)

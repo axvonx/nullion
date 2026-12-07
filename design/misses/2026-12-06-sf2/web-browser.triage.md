@@ -1,0 +1,828 @@
+# Missed-guess triage: web-browser.md (2026-12-06)
+
+## web-browser · Name a web browser
+
+- 1990s (×1): not an answer: A decade, not a browser.
+- 2000s (×1): not an answer: A decade, not a browser.
+- 2010s (×1): not an answer: A decade, not a browser.
+- 2020s (×1): not an answer: A decade, not a browser.
+- 2D Canvas (×1): not an answer: A web API, not a browser.
+- 3.1x (×1): not an answer: Refers to Windows 3.1x, an operating system.
+- 3D Markup Language for Web (×1): not an answer: A markup language, not a browser.
+- AI browser (×1): not an answer: A generic category, not a named browser.
+- ALIWEB (×1): not an answer: An early search engine, not a browser.
+- ALynx (×1): **to the Inbox** as ALynx (race): A real fork of the Lynx text browser, named by its product name.
+- AMSD Ariadna (×1): not an answer: Unsure whether this is a real browser.
+- AMosaic (×1): **to the Inbox** as AMosaic (heisenbug): A real Mosaic port for the Amiga.
+- AMosaic 1.0 (×1): not an answer: A version number of AMosaic, not a browser name in its own right.
+- ANT Fresco (×1): **to the Inbox** as ANT Fresco (heisenbug): A real web browser for RISC OS from ANT.
+- AOL (×1): not an answer: The name of an ISP and company, not a browser product name.
+- AOL Explorer (×1): **to the Inbox** as AOL Explorer (race): A real AOL-branded web browser from the early 2000s.
+- APNG (×1): not an answer: An animated image format, not a browser.
+- ARPANET (×1): not an answer: An early computer network, not a browser.
+- ASCII (×1): not an answer: A character encoding, not a browser.
+- AT&T Pogo (×1): not an answer: Unsure whether this is a real browser.
+- AT&T Yahoo! (×1): not an answer: A service partnership, not a browser.
+- About URI scheme (×1): not an answer: A URL scheme, not a browser.
+- Access keys (×1): not an answer: An HTML feature, not a browser.
+- Acid3 (×1): not an answer: A browser conformance test, not a browser.
+- Activate (×1): not an answer: Unsure whether this is a real browser.
+- Active (×1): not an answer: A bare word that names no browser.
+- ActiveX (×1): not an answer: A Microsoft component technology, not a browser.
+- ActiveX Development Kit (×1): not an answer: A developer toolkit, not a browser.
+- Ad filtering (×1): not an answer: A feature type, not a browser name.
+- Address bar (×1): not an answer: A browser UI element, not a browser.
+- Agora (×1): not an answer: Unsure of any browser by this name.
+- AirMosaic (×1): **to the Inbox** as AirMosaic (race): Spyglass's Mosaic-derived browser, bundled with AirMosaic Internet in a Box.
+- AirMosaic Internet in a Box (×1): **to the Inbox** as AirMosaic Internet in a Box (heisenbug): Product bundle branded around the AirMosaic browser.
+- America Online (×1): not an answer: An online service provider, not a browser.
+- Amiga (×1): not an answer: A computer platform, not a browser.
+- AmigaOS (×1): not an answer: An operating system, not a browser.
+- AmigaOS 4.x (×1): not an answer: An operating system version, not a browser.
+- Android (×1): not an answer: A mobile operating system, not a browser.
+- Apple (×1): not an answer: A company, not a browser.
+- Apple Inc (×1): not an answer: A company, not a browser.
+- Apple Macintosh (×1): not an answer: A computer line, not a browser.
+- Apple Safari 9–10 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version range is dropped.
+- Arachne 1.0 (×1): the model's name 'Arachne' is already in the bank: Czech text-mode browser; the version number is dropped.
+- Arc 0.46–0.81 (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Arc 0.85–1.21 (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Arc 1.10-1.21.0 (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Arc 1.21.1-Current (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Arc 1.25–1.74 (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Arc 1.77–1.126 (×1): the model's name 'Arc' is already in the bank: The Browser Company's Arc browser; the version range is dropped.
+- Argo (×1): not an answer: Unsure of any browser by this name.
+- Ariadna (×1): not an answer: Not confidently a known named browser, so treated as unsure.
+- Asperger syndrome (×1): not an answer: A medical condition, not a browser.
+- Associative browsing (×1): not an answer: A concept of information seeking, not a product name.
+- Atlas (×1): **to the Inbox** as ChatGPT Atlas (leak): OpenAI's Chromium-based web browser released in 2025.
+- Atom (×1): not an answer: Known as a text editor, not a browser.
+- Augmented browsing (×1): not an answer: A browsing concept, not a product name.
+- Avast (×1): not an answer: An antivirus company, not a browser.
+- Avast Software (×1): not an answer: The security company behind Avast, not a browser.
+- BITNET (×1): not an answer: An academic computer network, not a browser.
+- BMP (×1): not an answer: A bitmap image file format, not a browser.
+- BOLT Browser (×1): not an answer: Not confidently verified as a named browser, so treated as unsure.
+- BSD (×1): not an answer: A family of Unix operating systems, not a browser.
+- BSD-2-Clause (×1): not an answer: A software license, not a browser.
+- BSD-3-Clause (×1): not an answer: A software license, not a browser.
+- BT (×1): not an answer: A UK telecom company, not a browser.
+- Babel (×1): not an answer: A JavaScript compiler, not a browser.
+- Baidu (×1): **to the Inbox** as Baidu Browser (race): A browser product from the Chinese company Baidu.
+- Baidu Browser (×1): already added to the Inbox earlier in this run: Baidu's desktop web browser, sold in China.
+- Baidu Mobile Browser (×1): **to the Inbox** as Baidu Mobile Browser (race): Baidu's mobile web browser app for Android and iOS.
+- BeOS (×1): not an answer: An operating system, not a browser (its browser was NetPositive).
+- Berners-Lee (×1): not an answer: A person, Tim Berners-Lee, not a browser.
+- BitTorrent (×1): not an answer: A file-sharing protocol, not a browser.
+- Blink (×1): not an answer: A rendering engine, which the prompt excludes.
+- Blink -based (×1): not an answer: A description of an engine, not a browser name.
+- Bookmark (×1): not an answer: A browser feature, not a browser.
+- Bookmarks (×1): not an answer: Bookmarks are a browser feature, not a browser product name.
+- Brand-X Browsers (×1): not an answer: A generic term for unbranded browsers, not a named browser.
+- Brave 0.13–0.19 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 0.20–0.60 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 0.61–1.1 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 0.7–0.12 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.19–1.33 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.2–1.18 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.34–1.46 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.47–1.61 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.62–1.73 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.74–1.85 (×1): not an answer: A version range; version numbers are not browsers.
+- Brave 1.86– (×1): not an answer: An open-ended version range; version numbers are not browsers.
+- Browser (×1): not an answer: A generic term, not a named browser.
+- Browser engines (×1): not an answer: Engines are explicitly excluded.
+- Browser extensions (×1): not an answer: Extensions are explicitly excluded.
+- Browser games (×1): not an answer: Browser games are a different kind of thing.
+- Browser security (×1): not an answer: A topic, not a named browser.
+- Browser sniffing (×1): not an answer: A technique for detecting browsers, not a browser.
+- Browser toolbar (×1): not an answer: A UI element, not a browser.
+- Browser wars (×1): not an answer: A historical competition, not a browser.
+- Byte serving (×1): not an answer: An HTTP feature, not a browser.
+- CCleaner Browser (×1): **to the Inbox** as CCleaner Browser (race): A Chromium-based browser released by Piriform/Avast around 2016, though few players would recall it.
+- CERN (×1): not an answer: A research organization; the WorldWideWeb browser was developed there but CERN itself is not a browser.
+- CM (×1): not an answer: Not a recognised browser name.
+- CSS (×1): not an answer: CSS is a style sheet language, not a browser.
+- CSS2.1 (×1): not an answer: CSS2.1 is a version of a style sheet specification, not a browser.
+- Cake (×1): not an answer: I am unsure of any browser by this name.
+- Camino for macOS (×1): the model's name 'Camino' is already in the bank: Camino was a historical Gecko-based browser for macOS, and the platform qualifier is not part of the product name.
+- Canvas fingerprinting (×1): not an answer: Canvas fingerprinting is a tracking technique, not a browser.
+- Caret navigation (×1): not an answer: Caret navigation is a browsing feature, not a browser.
+- Cascading Style Sheets (×1): not an answer: Cascading Style Sheets is a web standard, not a browser.
+- Category (×1): not an answer: Category is not a browser.
+- ChatGPT Atlas (×1): already added to the Inbox earlier in this run: ChatGPT Atlas is OpenAI's web browser, released in 2025.
+- Chrome 108–120.0.6099.129 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 109–120 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 120–Current (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 121–131 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 132–143 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 144– (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 17–23 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 24–31 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 2–3 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 32–39 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 40–47 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 48–55 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 4–8 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 56–63 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 64–71 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 72–79 (×1): not an answer: This is a version range of Chrome, not a browser product name.
+- Chrome 80–87 (×1): not an answer: A version range, not a browser product name.
+- Chrome 88–96 (×1): not an answer: A version range, not a browser product name.
+- Chrome 97–107 (×1): not an answer: A version range, not a browser product name.
+- Chrome 97–108 (×1): not an answer: A version range, not a browser product name.
+- Chrome 9–16 (×1): not an answer: A version range, not a browser product name.
+- Chromium Free and open source Beaker (×1): not an answer: Jumbled text naming several things, not one clear browser name.
+- Cobrowsing (×1): not an answer: A concept (co-browsing), not a browser.
+- Comodo Dragon (×1): **to the Inbox** as Comodo Dragon (leak): A real Chromium-based browser made by Comodo.
+- Comodo Dragon [ 8 ] (×1): the model's name 'Comodo Dragon' is **in the Inbox only: still rejected in play**: The bracketed citation is noise; the browser is Comodo Dragon.
+- Comodo IceDragon (×1): **to the Inbox** as Comodo IceDragon (heisenbug): A real Firefox-based browser released by Comodo.
+- Comparison (×1): not an answer: A generic word, not a browser.
+- Comparison lightweight (×1): not an answer: Not a browser name.
+- Comparison lightweight History List for Unix Usage share (×1): not an answer: Not a browser name; pasted text.
+- Comparison of browser engines (×1): not an answer: A comparison article title, not a browser.
+- Comparison of download managers (×1): not an answer: A comparison article title, not a browser.
+- Comparison of lightweight web browsers (×1): not an answer: A comparison article title, not a single browser.
+- Comparison of web browsers (×1): not an answer: A comparison article title, not a single browser.
+- CompuServe (×1): not an answer: An online service company, not a web browser product.
+- Cookies (×1): not an answer: A web storage mechanism, not a browser.
+- Cookies third-party (×1): not an answer: A web concept, not a browser.
+- Cornell Law School (×1): not an answer: A university school, not a browser.
+- Cross-browser testing (×1): not an answer: A testing practice, not a browser.
+- Cross-site leaks (×1): not an answer: A security vulnerability class, not a browser.
+- Cyberjack (×1): not an answer: A smart card reader product, not a browser.
+- DOM (×1): not an answer: The Document Object Model, not a browser.
+- DOS Applications for Internet Use (×1): not an answer: Unsure it is a single named browser product; it reads as a collection of DOS internet tools.
+- DR-WebSpyder (×1): **to the Inbox** as DR-WebSpyder (race): A DR-DOS-era web browser from Digital Research, listed among historical browsers.
+- DS (×1): not an answer: Ambiguous abbreviation that is not a browser product name.
+- DS Lite (×1): not an answer: A Nintendo handheld console, not a browser.
+- Daniel R. Tobias (×1): not an answer: A person's name, not a browser.
+- Debian (×1): not an answer: A Linux distribution, not a browser.
+- Deepfish (×1): not an answer: Unsure whether this is a real named browser.
+- Deepnet (×1): **to the Inbox** as Deepnet Explorer (race): Short form of Deepnet Explorer, a historical Windows web browser.
+- Deepnet Explorer (×1): already added to the Inbox earlier in this run: A historical Windows web browser by Deepnet Software.
+- Devices (×1): not an answer: A generic word, not a browser.
+- Discontinued (×1): not an answer: A status word, not a browser.
+- DoD Secure Kiosk (×1): not an answer: Unsure whether this is a named browser product.
+- DoH (×1): not an answer: DNS over HTTPS, a protocol, not a browser.
+- DocZilla (×1): **to the Inbox** as DocZilla (race): A Mozilla-based browser fork, named as a product.
+- Download management (×1): not an answer: A browser feature, not a browser.
+- DuckDuckGo (×1): **to the Inbox** as DuckDuckGo (leak): DuckDuckGo publishes a privacy browser on desktop and mobile.
+- DuckDuckGo browser for macOS [ 6 ] (×1): the model's name 'DuckDuckGo' is **in the Inbox only: still rejected in play**: The DuckDuckGo macOS browser; the bracketed citation is noise.
+- DuckDuckGo for Android and Windows (×1): the model's name 'DuckDuckGo' is **in the Inbox only: still rejected in play**: The DuckDuckGo browser on Android and Windows.
+- ECMAScript (×1): not an answer: A scripting language specification, not a browser.
+- EV (×1): not an answer: Unclear abbreviation, not a browser product name.
+- Ecosia (×1): **to the Inbox** as Ecosia Browser (race): Short form of Ecosia Browser, a Chromium-based browser from the Ecosia search company.
+- Ecosia Browser 1.0.0.31–Current (×1): the model's name 'Ecosia Browser' is **in the Inbox only: still rejected in play**: The Ecosia Browser product; the version range is not part of the name.
+- Edge Legacy (×1): **to the Inbox** as Microsoft Edge Legacy (npe): The original EdgeHTML-based Microsoft Edge browser.
+- Edge [Legacy] (×1): already added to the Inbox earlier in this run: The original EdgeHTML-based Microsoft Edge browser; the brackets are noise.
+- EdgeHTML (×1): not an answer: A rendering engine, not a browser.
+- Elm (×1): not an answer: Elm is a functional programming language, not a web browser.
+- Email (×1): not an answer: Email is a messaging system, not a web browser.
+- Embrowser (×1): not an answer: No known web browser by this name exists.
+- Encryption (×1): not an answer: Encryption is a concept, not a web browser.
+- Eric Bina (×1): not an answer: Eric Bina is a person who co-created Mosaic, not a browser.
+- Extensions (×1): not an answer: Browser extensions are add-ons, which the rules exclude.
+- FOSS (×1): not an answer: FOSS is a software licensing category, not a web browser.
+- FTP (×1): not an answer: FTP is a file transfer protocol, not a web browser.
+- Facebook (×1): not an answer: Facebook is a social network website, not a web browser.
+- Features (×1): not an answer: Features are not a web browser.
+- File Transfer Protocol (×1): not an answer: File Transfer Protocol is a network protocol, not a web browser.
+- Firefox 1.5 (×1): not an answer: Version numbers of a browser are not accepted; the product name Firefox is required.
+- Firefox 108–121.0 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 109–121 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 10–17 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 122–133 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 122–Current (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 134–146 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 147– (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 18–26 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 2 (×1): not an answer: A version number of a browser is not accepted; the product name Firefox is required.
+- Firefox 27–34 (×1): not an answer: Version ranges of a browser are not accepted; the product name Firefox is required.
+- Firefox 3 (×1): not an answer: A version number of a browser is not accepted; the product name Firefox is required.
+- Firefox 3.5 (×1): not an answer: A version number of a browser is not accepted; the product name Firefox is required.
+- Firefox 3.6 (×1): not an answer: A version number of a browser is not accepted; the product name Firefox is required.
+- Firefox 35–43 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 44–50 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 4–9 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 51–57 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 58–64 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 65–71 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 72–84 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 85–95 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 96–107 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox 96–108 (×1): not an answer: A range of version numbers, not a browser product name.
+- Firefox ESR (×1): not an answer: An Extended Support Release channel of Firefox, not a separate browser.
+- Firefox Lite (×1): **to the Inbox** as Firefox Lite (race): Mozilla's separately named lightweight browser app for Android.
+- Firefox for Android (×1): not an answer: This is just Firefox on a platform, not a distinct browser.
+- Flock since version 3.0 (×1): the model's name 'Flock' is already in the bank: Flock was a named social-web browser based on Firefox, with the version phrase ignored.
+- Flow (×1): not an answer: Not a recognised named browser; unsure.
+- Flow browser (×1): not an answer: Not a recognised named browser; unsure.
+- Fluid (×1): not an answer: A tool for building site-specific browsers, not a browser itself.
+- Fooz Kids (×1): not an answer: Not a recognised named browser; unsure.
+- Fork (×1): not an answer: A generic term, not a browser name.
+- Frames (×1): not an answer: A generic term, not a browser name; unsure.
+- Frecency (×1): not an answer: A Firefox ranking algorithm, not a browser.
+- Free web browsers (×1): not an answer: A generic category, not a named browser.
+- Full text search (×1): not an answer: A search technique, not a browser.
+- GIF (×1): not an answer: An image format, not a browser.
+- GNOME (×1): not an answer: A desktop environment; its browser is GNOME Web, not GNOME itself.
+- GNU (×1): not an answer: GNU is a project and OS family, not a browser.
+- GPL (×1): not an answer: GPL is a software license.
+- GPL-2.0-only (×1): not an answer: This is an SPDX license identifier, not a browser.
+- GPL-3.0-only (×1): not an answer: This is an SPDX license identifier, not a browser.
+- GUI (×1): not an answer: GUI is a generic interface type, not a browser.
+- Gazelle (×1): **to the Inbox** as Gazelle (heisenbug): Gazelle was a Microsoft Research secure web browser prototype described in academic papers.
+- Gears (×1): not an answer: Google Gears was a browser extension, not a browser.
+- Gecko (×1): not an answer: Gecko is a rendering engine, not a browser.
+- Gecko -based (×1): not an answer: This describes an engine, not a named browser.
+- General (×1): not an answer: This is not a browser name.
+- Gnuzilla (×1): **to the Inbox** as GNUzilla (race): GNUzilla was the GNU Project's rebranded Firefox build distributed through Debian.
+- Goanna-based (×1): not an answer: Goanna is an engine, and this phrase does not name a browser.
+- Gollum browser (×1): not an answer: Gollum is a wiki engine, and no browser by this name is known.
+- Google (×1): not an answer: Google is a company, not a browser product name.
+- Google TV (×1): not an answer: Google TV is a television platform, not a browser.
+- Gopher (×1): not an answer: Gopher is a network protocol, not a browser.
+- HEIF (×1): not an answer: HEIF is an image file format.
+- HP-UX (×1): not an answer: HP-UX is an operating system.
+- HTML (×1): not an answer: HTML is a markup language.
+- HTML 5 form elements (×1): not an answer: These are HTML features, not a browser.
+- HTML audio supported audio coding formats (×1): not an answer: This describes HTML audio formats, not a browser.
+- HTML v5 (×1): not an answer: This is a language version, not a browser.
+- HTML video browser support (×1): not an answer: This describes a feature, not a browser.
+- HTTP (×1): not an answer: HTTP is a network protocol, not a browser.
+- HTTP Encryption (×1): not an answer: This describes a security mechanism, not a browser.
+- HTTP/2 (×1): not an answer: A network protocol, not a browser.
+- HTTP/3 (×1): not an answer: A network protocol, not a browser.
+- Haiku (×1): not an answer: Haiku is an operating system, not a browser (its bundled browser is WebPositive).
+- HaikuOS (×1): not an answer: An operating system, not a browser.
+- Happy Macintosh Developing Team (×1): not an answer: A group name, not a browser.
+- Headless browser (×1): not an answer: A generic concept, not a named browser.
+- Helium (×1): **to the Inbox** as Helium (race): Helium is a privacy-focused Chromium-based browser, a named product rather than a bare engine.
+- Helsinki University of Technology (×1): not an answer: A university, not a browser.
+- History of the Internet (×1): not an answer: A topic, not a browser.
+- History of the World Wide Web (×1): not an answer: A topic, not a browser.
+- History of the web browser (×1): not an answer: A topic, not a named browser.
+- History of web browsers (×1): not an answer: A topic, not a named browser.
+- Home (×1): not an answer: Not a browser name; a generic word.
+- HotJava (×1): **to the Inbox** as HotJava (leak): Sun Microsystems' historical Java-based web browser.
+- HtmlUnit (×1): not an answer: A Java library or headless engine for testing, not a browser product.
+- Huawei (×1): not an answer: A company, not a browser.
+- HyTelnet (×1): **to the Inbox** as HyTelnet (heisenbug): A historical hypertext browser for Telnet resources.
+- HyperCard (×1): not an answer: A hypermedia authoring system, not a web browser.
+- Hyperlinks (×1): not an answer: A concept, not a browser.
+- Hypertext Editing System (×1): not an answer: An IBM document system, not a browser.
+- Håkon Wium Lie (×1): not an answer: A person, not a browser.
+- IBM (×1): not an answer: A company, not a browser.
+- IBM Home Page Reader (×1): **to the Inbox** as IBM Home Page Reader (leak): IBM's talking web browser for visually impaired users.
+- ICO (×1): not an answer: An image file format, not a browser.
+- IDN (×1): not an answer: Internationalized domain names, not a browser.
+- IE Mac (×1): **to the Inbox** as Internet Explorer for Mac (npe): Microsoft's Internet Explorer was released for the classic Mac OS as a named browser product.
+- IE Tab (×1): not an answer: A Firefox extension that renders pages with the IE engine, so it is an extension, not a browser.
+- IE10 (×1): **to the Inbox** as Internet Explorer 10 (off-by-one): Abbreviation of Microsoft's Internet Explorer 10, a named browser release.
+- IE9 (×1): **to the Inbox** as Internet Explorer 9 (off-by-one): Abbreviation of Microsoft's Internet Explorer 9, a named browser release.
+- ILoo (×1): not an answer: Not a browser; it does not match any real browser name.
+- INRIA (×1): not an answer: A French research institute, not a browser.
+- IPv6 (×1): not an answer: A network protocol, not a browser.
+- IRC (×1): not an answer: Internet Relay Chat, a chat protocol, not a browser.
+- IceDragon (×1): **to the Inbox** as IceDragon (race): A Firefox-based browser distributed by Comodo under this name.
+- Iceape (×1): **to the Inbox** as Iceape (heisenbug): Debian's fork of the SeaMonkey browser suite, named Iceape.
+- Incremental search (×1): not an answer: A search feature found in browsers, not a browser.
+- IndexedDB (×1): not an answer: A browser storage API, not a browser.
+- Intelligence Quotient (×1): not an answer: A measure of intelligence, not a browser.
+- Internet Channel (×1): **to the Inbox** as Internet Channel (leak): The Wii's built-in web browser was named the Internet Channel.
+- Internet Explorer 1 (×1): **to the Inbox** as Internet Explorer 1 (leak): Microsoft's first Internet Explorer browser release.
+- Internet Explorer 1.x (×1): the model's name 'Internet Explorer 1' is **in the Inbox only: still rejected in play**: The 1.x series is the first Internet Explorer browser release.
+- Internet Explorer 10 (×1): already added to the Inbox earlier in this run: A named Microsoft browser release.
+- Internet Explorer 11 (×1): **to the Inbox** as Internet Explorer 11 (off-by-one): Microsoft's final major Internet Explorer release.
+- Internet Explorer 2 (×1): **to the Inbox** as Internet Explorer 2 (leak): A named Microsoft browser release.
+- Internet Explorer 3 (×1): **to the Inbox** as Internet Explorer 3 (leak): A named Microsoft browser release.
+- Internet Explorer 4 (×1): **to the Inbox** as Internet Explorer 4 (leak): A named Microsoft browser release.
+- Internet Explorer 4.0 (×1): the model's name 'Internet Explorer 4' is **in the Inbox only: still rejected in play**: The 4.0 release of Microsoft's Internet Explorer.
+- Internet Explorer 5 (×1): **to the Inbox** as Internet Explorer 5 (npe): A named Microsoft browser release.
+- Internet Explorer 5 for Macintosh (×1): **to the Inbox** as Internet Explorer 5 for Macintosh (race): Microsoft's Internet Explorer 5 release for the classic Mac OS.
+- Internet Explorer 5.0 (×1): the model's name 'Internet Explorer 5' is **in the Inbox only: still rejected in play**: The 5.0 release of Microsoft's Internet Explorer.
+- Internet Explorer 6 (×1): not an answer: A version number of a browser, not its product name.
+- Internet Explorer 7 (×1): not an answer: A version number of a browser, not its product name.
+- Internet Explorer 8 (×1): not an answer: A version number of a browser, not its product name.
+- Internet Explorer 9 (×1): not an answer: A version number of a browser, not its product name.
+- Internet Explorer for Mac (×1): already added to the Inbox earlier in this run: A real, named Mac edition of Microsoft's Internet Explorer browser.
+- Internet Explorer shell (×1): not an answer: A Windows shell component, not a browser product name.
+- Internet filter (×1): not an answer: A category of software, not a browser.
+- Internet in a Box (×1): not an answer: An internet access bundle, not a browser product name.
+- Internet protocols (×1): not an answer: Protocols are not browsers.
+- Iris (×1): not an answer: Unsure whether this is a real named browser.
+- JPEG (×1): not an answer: An image format, not a browser.
+- Java (×1): not an answer: A programming language, not a browser.
+- JavaScript (×1): not an answer: A programming language, not a browser.
+- JavaScript Style Sheets (×1): not an answer: A scripting feature, not a browser.
+- JavaScript WebAssembly (×1): not an answer: A web technology, not a browser.
+- JioPages (×1): not an answer: Unsure whether this is a real named browser.
+- K-Meleon with the IE Tab extension (×1): not an answer: An extension applied to a browser, not a browser name.
+- K-MeleonCCF ME (×1): not an answer: Unsure whether this named fork is a recognised browser.
+- K-Ninja (×1): not an answer: Unsure whether this is a real named browser.
+- KDE (×1): not an answer: A desktop environment, not a browser.
+- KHTML (×1): not an answer: A rendering engine, not a browser.
+- KidZui (×1): **to the Inbox** as KidZui (race): A real, named children's web browser.
+- Kirix Strata (×1): **to the Inbox** as Kirix Strata (heisenbug): A real, named Windows browser from Kirix.
+- Konqueror 4 (×1): not an answer: A version number of a browser, not its product name.
+- Konqueror Embedded (×1): **to the Inbox** as Konqueror Embedded (heisenbug): A real, named embedded-systems variant of the Konqueror browser.
+- LGPL (×1): not an answer: A software license, not a browser.
+- Layout engine (×1): not an answer: A generic term for a rendering component, not a named browser.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance boilerplate, not a browser.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a browser.
+- Legal Information Institute (×1): not an answer: A legal-information website, not a browser.
+- License (×1): not an answer: A generic term for a software license, not a browser.
+- Line Mode (×1): the model's name 'Line Mode Browser' is already in the bank: CERN's original line-mode text browser, usually called the Line Mode Browser.
+- Line Mode Browser libwww (×1): the model's name 'Line Mode Browser' is already in the bank: The CERN Line Mode Browser, which was built on the libwww library; the library part is not a browser.
+- Links 2.0 (×1): not an answer: Version number of the Links browser; version numbers are not browsers.
+- Links ELinks (×1): not an answer: Combines two browser names into one non-standard entry; ELinks is a fork, not a separate guess here.
+- Linux (×1): not an answer: An operating system kernel, not a browser.
+- List (×1): not an answer: A generic data structure term, not a browser.
+- List Comparison Category (×1): not an answer: Not a browser; a Wikipedia list-article heading.
+- List for Unix (×1): not an answer: Not a browser.
+- List of augmented browsing software (×1): not an answer: A list article title, not a browser.
+- List of search engines (×1): not an answer: A list article title, not a browser.
+- List of web browsers (×1): not an answer: A list article title, not a browser.
+- Lotus (×1): not an answer: Ambiguous software-suite name; no browser by this name is known.
+- Lua (×1): not an answer: A programming language, not a browser.
+- Lunascape 6.0.1 (×1): not an answer: Version number of the Lunascape browser; version numbers are not browsers.
+- Lunascape 6.10–6.12 (×1): not an answer: Version range of the Lunascape browser; version numbers are not browsers.
+- Lunascape 6.13–6.15 (×1): not an answer: Version range of the Lunascape browser; version numbers are not browsers.
+- Lunascape 6.5 (×1): not an answer: Version number of the Lunascape browser; version numbers are not browsers.
+- Lunascape 6.7 (×1): not an answer: Version number of the Lunascape browser; version numbers are not browsers.
+- Lunascape 6.9 (×1): not an answer: Version number of the Lunascape browser; version numbers are not browsers.
+- Lunascape [ 3 ] (×1): the model's name 'Lunascape' is already in the bank: Lunascape was a real multi-engine browser; the bracketed footnote marker is not part of the name.
+- Lynx 2 (×1): not an answer: Version numbers of a browser are not accepted as separate browsers.
+- Lynx 2.0 (×1): not an answer: Version numbers of a browser are not accepted as separate browsers.
+- MIT (×1): not an answer: MIT is a university and a license, not a browser.
+- MPL-2.0 (×1): not an answer: MPL-2.0 is a software license, not a browser.
+- MSHTML (×1): not an answer: MSHTML is the Trident rendering engine library, which is excluded as an engine.
+- MSHTML -based (×1): not an answer: This describes a category of engine-based software, not a named browser.
+- MSN Explorer (×1): **to the Inbox** as MSN Explorer (leak): MSN Explorer was a Microsoft online client that bundled a web browser.
+- MSN Program Viewer (×1): not an answer: Not a recognised web browser; unsure, so not a member.
+- Mac OS 8 (×1): not an answer: This is an operating system, not a browser.
+- Mac OS 9 (×1): not an answer: This is an operating system, not a browser.
+- Mac OS X (×1): not an answer: This is an operating system, not a browser.
+- MacWWW (×1): **to the Inbox** as MacWWW (heisenbug): MacWWW was an early Macintosh web browser from the 1990s.
+- MacWeb (×1): **to the Inbox** as MacWeb (race): MacWeb was an early Macintosh web browser from EINet in 1994.
+- Maemo (×1): not an answer: Maemo is a Linux-based mobile operating system, not a browser.
+- Main article (×1): not an answer: This is a Wikipedia navigation phrase, not a browser.
+- Marc Andreessen (×1): not an answer: This is a person, not a browser.
+- MathML (×1): not an answer: MathML is a markup language, not a browser.
+- Maxthon 2 (×1): not an answer: Version numbers of a browser are not accepted as separate browsers.
+- Maxthon 3 (×1): not an answer: Version numbers of a browser are not accepted as separate browsers.
+- Maxthon 3.4 (×1): not an answer: Version numbers of a browser are not accepted as separate browsers.
+- Maxthon International Limited (×1): not an answer: This is a company, not a browser.
+- Maxthon from version 3.0 to 5.0 (×1): not an answer: This is a version range, not a browser name.
+- Me (×1): not an answer: Me is Windows Millennium Edition, an operating system, not a browser.
+- MediaBrowser (×1): not an answer: MediaBrowser is media server software, not a web browser.
+- Mercurial Communications (×1): not an answer: Appears to be a company name, and I cannot confirm it as a web browser's product name.
+- Mercury (×1): not an answer: Too generic, and I cannot confirm a specific named web browser by this name.
+- Metabrowsing (×1): not an answer: I cannot confirm it as a named web browser.
+- Michael Bernadi (×1): not an answer: A person's name, not a browser.
+- MicroB (×1): **to the Inbox** as MicroB (heisenbug): Nokia's Maemo browser, based on Gecko, also called Microb.
+- Microsoft (×1): not an answer: A company, not a browser product name.
+- Microsoft Edge 108–120.0.2210.61 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 109–120 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 121–131 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 121–Current (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 132–143 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 144– (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 20 (×1): not an answer: A version number, not a browser name.
+- Microsoft Edge 38 (×1): not an answer: A version number, not a browser name.
+- Microsoft Edge 40 (×1): not an answer: A version number, not a browser name.
+- Microsoft Edge 42–44 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 44 (×1): not an answer: A version number, not a browser name.
+- Microsoft Edge 79–87 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 88–96 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 97–107 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge 97–108 (×1): not an answer: A version range, not a product name; version numbers are not browsers.
+- Microsoft Edge [ 9 ] (×1): not an answer: A version number with a footnote marker, not a browser name.
+- Microsoft Edge [Legacy] (×1): already added to the Inbox earlier in this run: The EdgeHTML-based version of Microsoft Edge, officially named Microsoft Edge Legacy.
+- Microsoft Edge [Legacy] [ 11 ] (×1): the model's name 'Microsoft Edge Legacy' is **in the Inbox only: still rejected in play**: The EdgeHTML-based Microsoft Edge, officially named Microsoft Edge Legacy; the bracketed footnote is ignored.
+- Microsoft Research (×1): not an answer: A research division, not a browser.
+- Microsoft Windows (×1): not an answer: Windows is an operating system, not a browser.
+- Microsoft [New] Edge (×1): the model's name 'Microsoft Edge' is already in the bank: Microsoft Edge is a real, widely used Chromium-based browser.
+- Midori before acquisition by Astian Foundation (×1): the model's name 'Midori' is already in the bank: Midori was a real lightweight browser, though few players recall it.
+- Minuet (×1): not an answer: I cannot confirm a real browser by this name.
+- Miro (×1): not an answer: Miro is a whiteboard app, not a browser.
+- Mobile (×1): not an answer: This is a generic word, not a named browser.
+- Mobile browser (×1): not an answer: This is a generic category, not a named browser.
+- Mobile web browsers (×1): not an answer: This is a generic category, not a named browser.
+- MorphOS (×1): not an answer: MorphOS is an operating system, not a browser.
+- Mosaic-CK (×1): **to the Inbox** as Mosaic-CK (heisenbug): Mosaic-CK is a real, separately named Mosaic-derived browser.
+- Mosaic/Mosaic Netscape/Netscape Navigator (×1): not an answer: The guess lists several names at once rather than naming a single browser.
+- Mothra (×1): **to the Inbox** as Mothra (heisenbug): Mothra was a real early WWW browser for NeXTSTEP and X.
+- Mouse gesture (×1): not an answer: A mouse gesture is an input technique, not a browser.
+- Mozilla (×1): **to the Inbox** as Mozilla (npe): Mozilla is a real, well-known browser suite, historically and still by name.
+- Mozilla 1.0 (×1): not an answer: This is a version number of Mozilla, which does not count as a browser name.
+- Mozilla Firefox with the IE Tab extension (×1): not an answer: An extension added to a browser does not make a separate browser.
+- Mozilla Foundation (×1): not an answer: This is an organisation, not a browser.
+- Mullvad (×1): the model's name 'Mullvad Browser' is already in the bank: Mullvad Browser is a real privacy-focused browser, though less widely known.
+- Multi- engine (×1): not an answer: This describes a design, not a named browser.
+- Multimodal browser (×1): not an answer: This is a generic category, not a named browser.
+- NCSA (×1): not an answer: NCSA is an organisation; its browser was Mosaic.
+- NCSA Telnet (×1): not an answer: NCSA Telnet is a terminal client, not a browser.
+- NLS (×1): not an answer: NLS was an early hypertext system, not a web browser.
+- NNTP (×1): not an answer: NNTP is a network protocol, not a browser.
+- NPAPI (×1): not an answer: NPAPI is a browser plugin API, not a browser.
+- National Center for Supercomputing Applications (×1): not an answer: This is the NCSA, the organisation that developed Mosaic, not a browser.
+- Navigator (×1): the model's name 'Netscape Navigator' is already in the bank: Navigator is the common short name for the Netscape Navigator browser.
+- Navipress (×1): not an answer: I cannot identify a browser by this name.
+- NeXT Computer (×1): not an answer: This is a hardware computer, not a browser.
+- NeXTSTEP (×1): not an answer: This is an operating system, not a browser.
+- NeoPlanet (×1): **to the Inbox** as NeoPlanet (leak): NeoPlanet was a skinned Internet Explorer-based browser.
+- NetCaptor (×1): **to the Inbox** as NetCaptor (race): NetCaptor was a tabbed browser built on Internet Explorer's engine.
+- NetPositive (×1): **to the Inbox** as NetPositive (race): NetPositive was the default web browser on BeOS.
+- NetShark (×1): not an answer: I cannot identify a browser by this name.
+- NetSurf 1.2 (×1): the model's name 'NetSurf' is already in the bank: NetSurf is a lightweight browser; the version suffix does not make it a different browser.
+- NetSurf 2.5 (×1): the model's name 'NetSurf' is already in the bank: NetSurf is a lightweight browser; the version suffix does not make it a different browser.
+- NetSurf 2.9 (×1): the model's name 'NetSurf' is already in the bank: NetSurf is a lightweight browser; the version suffix does not make it a different browser.
+- NetSurf 3.1 (×1): the model's name 'NetSurf' is already in the bank: NetSurf is a lightweight browser; the version suffix does not make it a different browser.
+- Netscape 6 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape 6 was a release of the Netscape browser line.
+- Netscape 7 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape 7 was a release of the Netscape browser line.
+- Netscape Browser (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape Browser was a product name used for Netscape releases.
+- Netscape Browser 8 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape Browser 8 was a release of the Netscape browser line.
+- Netscape Browser 8 to Netscape Navigator 9 (×1): not an answer: This is a range of versions rather than a single named browser.
+- Netscape Communications Corporation (×1): not an answer: This is the company that made Netscape, not a browser.
+- Netscape Navigator 2 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape Navigator 2 was a release of the Netscape Navigator browser.
+- Netscape Navigator 3 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape Navigator 3 was a release of the Netscape Navigator browser.
+- Netscape Navigator 9 (×1): the model's name 'Netscape Navigator' is already in the bank: Netscape Navigator 9 was a release of the Netscape Navigator browser.
+- Nicola Pellow (×1): not an answer: This is a person who wrote the Line Mode Browser, not a browser.
+- Nightingale (×1): not an answer: I am unsure whether this is a browser.
+- Nintendo (×1): not an answer: This is a company, not a browser.
+- Nintendo DS Browser (×1): **to the Inbox** as Nintendo DS Browser (leak): A real built-in web browser on the Nintendo DS handheld, though less widely known than desktop browsers.
+- No (×1): not an answer: Not a web browser; it is a word.
+- No cost (×1): not an answer: Not a web browser; it is a phrase.
+- Noah Wardrip-Fruin (×1): not an answer: A person (a digital media scholar), not a browser.
+- Nokia Symbian (×1): not an answer: Symbian is a mobile operating system, not a browser product.
+- OCSP (×1): not an answer: The Online Certificate Status Protocol, not a browser.
+- OEMs (×1): not an answer: Original equipment manufacturers, not a browser.
+- OS/2 (×1): not an answer: An operating system, not a web browser.
+- OS/2 Warp (×1): not an answer: An operating system, not a web browser.
+- OmniWeb 3 (×1): the model's name 'OmniWeb' is already in the bank: OmniWeb is a real macOS web browser; the version number is dropped.
+- OmniWeb 4 (×1): the model's name 'OmniWeb' is already in the bank: OmniWeb is a real macOS web browser; the version number is dropped.
+- OpenStep (×1): not an answer: An object-oriented operating system API specification, not a browser.
+- OpenVMS (×1): not an answer: An operating system, not a web browser.
+- Opera 106-Current (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 107–115 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 10–10.63 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 116–125 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 11–11.64 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 126– (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 12–12.17 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 15–18 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 19–26 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version range is dropped.
+- Opera 2 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version number is dropped.
+- Opera 2.0 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version number is dropped.
+- Opera 2.1 (×1): the model's name 'Opera' is already in the bank: Opera is a well-known web browser; the version number is dropped.
+- Opera 27–34 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 3.0 (×1): not an answer: A version number of Opera, not a separate browser product name.
+- Opera 3.5–3.62 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 35–42 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 3–3.21 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 43–49 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 4–4.02 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 50–57 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 58–65 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 5–5.12 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 66–73 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 6–6.1 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 7 (×1): not an answer: A version number of Opera, not a separate browser product name.
+- Opera 7.5–7.55 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 74–82 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 7–7.3 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 8 (×1): not an answer: A version number of Opera, not a separate browser product name.
+- Opera 83–93 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 83–94 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 8–8.54 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 9.5–9.64 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 94–106.0.4998.19 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 95–106 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera 9–9.27 (×1): not an answer: A version range of Opera, not a separate browser product name.
+- Opera Neon (×1): **to the Inbox** as Opera Neon (race): A named experimental browser from Opera, released around 2017 to 2018.
+- Opera Software (×1): not an answer: Company name, not a browser product name.
+- Opera [ 10 ] (×1): not an answer: Version number with citation markup; version numbers are not browsers.
+- Oracle PowerBrowser (×1): **to the Inbox** as Oracle PowerBrowser (heisenbug): Historical 1990s web browser from Oracle for network computers.
+- Origyn (×1): not an answer: Unsure whether this is a real browser product name.
+- Orion (×1): **to the Inbox** as Orion (leak): Kagi's WebKit-based browser for macOS and iOS.
+- Orion Browser (×1): **to the Inbox** as Orion Browser (leak): Kagi's WebKit-based browser for macOS and iOS, under its full product name.
+- Other (×1): not an answer: Not a browser name.
+- Otter (×1): the model's name 'Otter Browser' is already in the bank: Open-source Qt-based browser, the Otter Browser project.
+- PDF (×1): not an answer: File format, not a browser.
+- PNG (×1): not an answer: Image format, not a browser.
+- POSIX web browsers (×1): not an answer: A category, not a named browser.
+- Page zooming (×1): not an answer: A browser feature, not a browser.
+- Pale Moon 15.4–24.2 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 24.3–25.1 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 25.2–25.8 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 26.0–27.0 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 27.1–27.6 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 27.7–28.2 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 28.3–28.8 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 28.9–28.17 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 29.0–29.4 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 3.6 (×1): not an answer: Version number of a fork; fork version numbers are not browsers.
+- Pale Moon 3.6.29–3.6.32 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 30.0–31.4 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 32.0–32.5 (×1): not an answer: Version range of a fork; fork version numbers are not browsers.
+- Pale Moon 33.0–33.5 (×1): not an answer: This is a version range of a real browser, and version numbers don't count.
+- Pale Moon 33.6–33.9 (×1): not an answer: This is a version range of a real browser, and version numbers don't count.
+- Pale Moon 34.0– (×1): not an answer: This is a version range of a real browser, and version numbers don't count.
+- Pale Moon 4–8 (×1): not an answer: This is a version range of a real browser, and version numbers don't count.
+- PhantomJS (×1): **to the Inbox** as PhantomJS (race): A headless, scriptable WebKit-based browser that developers used for testing.
+- PirateBrowser (×1): **to the Inbox** as PirateBrowser (heisenbug): A real Tor-bundled Firefox-based browser distributed under this name.
+- Plan 9 from Bell Labs (×1): not an answer: This is an operating system, not a browser.
+- Pogo (×1): not an answer: No browser by this name is known.
+- Polyfill (×1): not an answer: A polyfill is a JavaScript shim, not a browser.
+- Pop-up (×1): not an answer: A pop-up is a window feature, not a browser.
+- PowerBrowser (×1): not an answer: Unsure whether a browser by this name exists, so not counted.
+- PowerPC (×1): not an answer: PowerPC is a CPU architecture, not a browser.
+- Presto (×1): not an answer: Presto was Opera's layout engine, and engines don't count.
+- Privacy mode (×1): not an answer: This is a browsing mode, not a browser.
+- Private browsing (×1): not an answer: This is a browsing feature, not a browser.
+- Prodigy (×1): not an answer: Prodigy was an online service, not a web browser.
+- Prodigy Classic (×1): not an answer: This is an online service client, not a web browser.
+- Proprietary (×1): not an answer: This is a licensing term, not a browser.
+- Proprietary Amazon Silk (×1): the model's name 'Amazon Silk' is already in the bank: Amazon Silk is a real browser on Fire devices, with the extra word ignored.
+- Protocols (×1): not an answer: Protocols are rules for communication, not browsers.
+- Proxies (×1): not an answer: Proxies are intermediary servers, not browsers.
+- Proxy (×1): not an answer: A proxy is a network intermediary, not a browser.
+- Proxy auto-config (×1): not an answer: This is a configuration file format, not a browser.
+- Public domain (×1): not an answer: This is a copyright status, not a browser.
+- Puffin (×1): **to the Inbox** as Puffin (race): Puffin Browser is a real mobile browser made by CloudMosa.
+- Pwn2Own (×1): not an answer: A hacking contest, not a browser.
+- QQ (×1): the model's name 'QQ Browser' is already in the bank: Tencent's Chinese-market browser, known by the QQ Browser name.
+- QUIC (×1): not an answer: A transport protocol, not a browser.
+- Qihoo (×1): not an answer: A company name; the browser is Qihoo 360 Browser.
+- Qihoo 360 mobile browsers (×1): not an answer: A plural category rather than a single named browser.
+- Qt WebEngine (×1): not an answer: A rendering engine, not a browser.
+- Qt WebEngine Dooble (×1): the model's name 'Dooble' is already in the bank: Dooble is a real Qt-based browser; the engine name in the guess is extra.
+- QtWebEngine (×1): not an answer: A rendering engine, not a browser.
+- RISC OS web browsers (×1): not an answer: A plural category rather than a single named browser.
+- RSS (×1): not an answer: A web feed format, not a browser.
+- Redcore (×1): not an answer: Not a browser I can confidently identify.
+- Related topics (×1): not an answer: Not a browser; a generic phrase.
+- Rich editing (×1): not an answer: A generic editing feature, not a browser.
+- Rockmelt (×1): **to the Inbox** as RockMelt (leak): A real Chromium-based social browser from 2008 to 2013.
+- SGML (×1): not an answer: A markup language, not a browser.
+- SRWare (×1): not an answer: A vendor name; its browser is SRWare Iron, which the guess does not name.
+- SSL (×1): not an answer: A security protocol, not a browser.
+- SVG (×1): not an answer: A graphics format, not a browser.
+- Safari 10 (×1): not an answer: A version of a browser, which does not count.
+- Safari 10–11 (×1): not an answer: A version range of a browser, which does not count.
+- Safari 11 (×1): not an answer: A version of a browser, which does not count.
+- Safari 11–12 (×1): not an answer: A version range of a browser, which does not count.
+- Safari 12 (×1): not an answer: A version of a browser, which does not count.
+- Safari 12–13 (×1): not an answer: A version range of a browser, which does not count.
+- Safari 13 (×1): not an answer: A version of a browser, which does not count.
+- Safari 13–14 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version range names no separate browser.
+- Safari 14 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 15 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 15.4–16.2 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version range names no separate browser.
+- Safari 16 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 16.3–17.2 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version range names no separate browser.
+- Safari 17 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 17.3–Current (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version range names no separate browser.
+- Safari 18 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 2 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 26 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 3 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 4 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 5 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 6 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 7 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 8 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Safari 9 (×1): the model's name 'Safari' is already in the bank: Apple's browser; the version number names no separate browser.
+- Sailfish Browser (×1): **to the Inbox** as Sailfish Browser (race): The default browser of the Sailfish OS mobile platform.
+- SalamWeb (×1): not an answer: Unsure it is a real named browser.
+- Samsung (×1): the model's name 'Samsung Internet' is already in the bank: Samsung's browser, bundled on Samsung Galaxy phones.
+- SeaMonkey 1.1 (×1): the model's name 'SeaMonkey' is already in the bank: Mozilla's all-in-one suite with a browser; the version number names no separate browser.
+- SeaMonkey 2.0 (×1): the model's name 'SeaMonkey' is already in the bank: Mozilla's all-in-one suite with a browser; the version number names no separate browser.
+- SeaMonkey 2.15–2.22 (×1): the model's name 'SeaMonkey' is already in the bank: Mozilla's all-in-one suite with a browser; the version range names no separate browser.
+- SeaMonkey 2.1–2.4 (×1): the model's name 'SeaMonkey' is already in the bank: Mozilla's all-in-one suite with a browser; the version range names no separate browser.
+- SeaMonkey 2.23–2.31 (×1): not an answer: A version range of a browser, not a product name, and version numbers are excluded.
+- SeaMonkey 2.32–2.39 (×1): not an answer: A version range of a browser, not a product name, and version numbers are excluded.
+- SeaMonkey 2.46–2.49 (×1): not an answer: A version range of a browser, not a product name, and version numbers are excluded.
+- SeaMonkey 2.53 (×1): not an answer: A version number of a browser, which is excluded.
+- SeaMonkey 2.53.10.2 (×1): not an answer: A version number of a browser, which is excluded.
+- Search engine (×1): not an answer: A generic category of software, not a browser.
+- Search plugin (×1): not an answer: A browser add-on category, not a browser.
+- See what parts of DOM your browser supports (×1): not an answer: A phrase or joke, not a named browser.
+- SerenityOS (×1): not an answer: An operating system, not a browser.
+- Server 2003 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2008 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2008 R2 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2012 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2012 R2 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2016 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2019 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2022 (×1): not an answer: A Windows Server version, not a browser.
+- Server 2025 (×1): not an answer: A Windows Server version, not a browser.
+- Servo (×1): not an answer: A browser engine, and engines are excluded.
+- Silk (×1): **to the Inbox** as Silk (leak): Amazon's Silk is a real named browser used on Fire devices.
+- Site-specific browser (×1): not an answer: A generic category of browser, not a named product.
+- Site-specific browsing (×1): not an answer: A generic activity, not a named browser.
+- Skweezer (×1): not an answer: Unsure whether this is a real named browser, so not a member.
+- SlimBrowser (×1): **to the Inbox** as SlimBrowser (race): SlimBrowser is a real named Windows web browser by Flashpeak.
+- SlimBrowser since version 10.0 (×1): not an answer: A version-qualified phrase, and version numbers are excluded.
+- SlipKnot (×1): **to the Inbox** as SlipKnot (race): SlipKnot was an early 1990s graphical web browser by MicroPlanet.
+- SlipKnot 1.0 (×1): not an answer: A version number of a browser, which the rules exclude.
+- Smart bookmark (×1): not an answer: A browser feature, not a browser.
+- Smart bookmarks (×1): not an answer: A browser feature, not a browser.
+- Solaris (×1): not an answer: An operating system, not a browser.
+- Songbird (×1): not an answer: A Mozilla-based media player, not primarily a web browser.
+- SpaceTime (×1): not an answer: Not a known web browser.
+- Spatial navigation (×1): not an answer: A browser feature, not a browser.
+- Spell checking (×1): not an answer: A browser feature, not a browser.
+- Sputnik (×1): not an answer: Not a clearly identified web browser.
+- Spyglass (×1): **to the Inbox** as Spyglass (leak): Spyglass Mosaic was an early commercial graphical web browser.
+- StatCounter (×1): not an answer: A web analytics service, not a browser.
+- Steel (×1): not an answer: Not a known web browser.
+- Strata (×1): not an answer: Not a known web browser.
+- Supermium (×1): **to the Inbox** as Supermium (heisenbug): Supermium is a Chromium-based browser build for older Windows versions.
+- SurfWatch (×1): not an answer: A content-filtering product, not a browser.
+- Swiftfox (×1): **to the Inbox** as Swiftfox (race): Swiftfox is a named, optimized build of Firefox distributed as a browser.
+- Symbian (×1): not an answer: A mobile operating system, not a browser.
+- System 7 (×1): not an answer: An operating system, not a browser.
+- TCP (×1): not an answer: A network protocol, not a browser.
+- TCP/Connect II (×1): not an answer: A TCP/IP networking stack, not a browser.
+- TIFF (×1): not an answer: An image file format, not a browser.
+- Tabbed browsing (×1): not an answer: A browser feature, not a browser.
+- Tabbing navigation (×1): not an answer: A browser feature, not a browser.
+- Tasman (×1): not an answer: A layout engine used by Internet Explorer, and engines are excluded.
+- Tcl (×1): not an answer: Tcl is a scripting language, not a browser.
+- Ted Nelson (×1): not an answer: Ted Nelson is a person, not a browser.
+- Teletext (×1): not an answer: Teletext is a broadcast text information system, not a browser.
+- Telnet (×1): not an answer: Telnet is a network protocol and terminal client, not a web browser.
+- TenFourFox (×1): **to the Inbox** as TenFourFox (leak): TenFourFox is a browser, a Firefox fork for classic PowerPC Macs.
+- Terms are defined below (×1): not an answer: This is a phrase, not a browser name.
+- Text-based web browser (×1): not an answer: This is a generic category, not a named browser.
+- Text-based web browsers (×1): not an answer: This is a generic category, not a named browser.
+- Text-to-speech (×1): not an answer: Text-to-speech is a technology, not a browser.
+- The NetSurf Developers (×1): not an answer: This is a developer group, not a browser; the browser is NetSurf.
+- The Omni Group (×1): not an answer: The Omni Group is a software company, not a browser.
+- Thomas R. Bruce (×1): not an answer: Thomas R. Bruce is a person, not a browser.
+- Tim Berners-Lee (×1): not an answer: Tim Berners-Lee is a person, not a browser.
+- Timeline (×1): not an answer: Timeline is not a browser name.
+- Timeline of web browsers (×1): not an answer: This is a Wikipedia article title, not a browser.
+- Tkhtml (×1): not an answer: Tkhtml is an HTML rendering engine library, not a browser.
+- Tor (×1): not an answer: Tor is the anonymity network project; its browser is Tor Browser, so this is ambiguous.
+- Torch (×1): **to the Inbox** as Torch (race): Torch is a Chromium-based browser by Torch Media, marketed as Torch Browser.
+- Torch Browser (×1): **to the Inbox** as Torch Browser (race): Torch Browser is a Chromium-based web browser by Torch Media.
+- Tri-license (×1): not an answer: A tri-license is a software licensing arrangement, not a browser.
+- Trident (×1): not an answer: Trident is Microsoft's rendering engine, not a browser.
+- Tweet (×1): not an answer: A tweet is a post, not a browser.
+- Twitter (×1): not an answer: Twitter is a social network, not a browser.
+- UC (×1): not an answer: UC is an ambiguous abbreviation; the product is UC Browser, so the guess is not a clear name.
+- USD (×1): not an answer: USD is a currency code, not a browser.
+- UUCP (×1): not an answer: Unix-to-Unix Copy Protocol, a file-transfer protocol, not a browser.
+- UdiWWW (×1): **to the Inbox** as UdiWWW (heisenbug): Early historical WWW browser listed among pre-1995 browsers.
+- Uniform Resource Identifier (×1): not an answer: A web addressing standard, not a browser.
+- Unix (×1): not an answer: An operating system, not a browser.
+- Usage share (×1): not an answer: A statistic, not a browser.
+- Usage share of web browsers (×1): not an answer: A Wikipedia article title about statistics, not a browser.
+- Usenet (×1): not an answer: A discussion network, not a browser.
+- VMS (×1): not an answer: An operating system, not a browser.
+- VMS Mosaic (×1): **to the Inbox** as VMS Mosaic (race): A historical port of NCSA Mosaic for OpenVMS.
+- Variant object (×1): not an answer: A programming concept, not a browser.
+- Verizon (×1): not an answer: A telecommunications company, not a browser.
+- Version (×1): not an answer: A generic term, not a browser.
+- Version history for TLS/SSL support in web browsers (×1): not an answer: An article title, not a browser.
+- Version targeting (×1): not an answer: A concept, not a browser.
+- Videotex (×1): not an answer: A videotext service standard, not a browser.
+- View-source URI scheme (×1): not an answer: A URI scheme, not a browser.
+- Viewdata (×1): not an answer: A videotext system, not a browser.
+- Virtual Reality Markup Language (×1): not an answer: A 3D markup language (VRML), not a browser.
+- Vision (×1): not an answer: No known web browser by this name.
+- Vista (×1): not an answer: Refers to Windows Vista, an operating system, not a browser.
+- Vivaldi 1.14–2.2 (×1): not an answer: Version range; version numbers do not count as browsers.
+- Vivaldi 1.7–1.13 (×1): not an answer: Version range; version numbers do not count as browsers.
+- Vivaldi 2.10–3.5 (×1): not an answer: Version range; version numbers do not count as browsers.
+- Vivaldi 2.11–3.5 (×1): not an answer: Version range; version numbers do not count as browsers.
+- Vivaldi 2.2–2.10 (×1): not an answer: Version range; version numbers do not count as browsers.
+- Vivaldi 2.3–2.10 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 3.6–5.0 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 5.1–5.6 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 5.7–6.5 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 6.6-Current (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 6.6–7.0 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 7.1–7.7 (×1): not an answer: A version range of a real browser, not a product name.
+- Vivaldi 7.8– (×1): not an answer: An incomplete version range, not a product name.
+- Vivaldi Beta 3–1.6 (×1): not an answer: A malformed version range, not a product name.
+- Vivaldi Technical Preview 1–Beta 2 (×1): not an answer: A release-channel range, not a product name.
+- Vivaldi Technologies (×1): not an answer: The company that makes Vivaldi, not a browser.
+- Voice browser (×1): not an answer: A generic category of browser, not a named instance.
+- Voice control (×1): not an answer: A input feature, not a browser.
+- Voyager (×1): not an answer: Not confidently a named web browser.
+- W3C (×1): not an answer: A standards organisation, not a browser.
+- WapTV (×1): not an answer: Not confidently a named web browser.
+- Waterfox 56.0–56.2 (×1): not an answer: A version range of a fork, not a product name.
+- Waterfox 60.1–68.0a2 (×1): not an answer: A version range of a fork, not a product name.
+- Waterfox Classic (×1): **to the Inbox** as Waterfox Classic (race): A named fork of Firefox-based Waterfox, distributed as a browser.
+- Web (×1): not an answer: Too generic; refers to the medium, not a browser.
+- Web Archive (×1): not an answer: An archive service, not a browser.
+- Web IDL (×1): not an answer: An interface definition language, not a browser.
+- Web browser (×1): not an answer: The generic category itself, not a named browser.
+- Web browser comparisons (×1): not an answer: An article topic, not a browser.
+- Web browser#Business models (×1): not an answer: A wiki section link, not a browser.
+- Web browsers (×1): not an answer: Generic plural category, not a named browser.
+- Web browsing history (×1): not an answer: A browser feature or data, not a browser.
+- Web page (×1): not an answer: A document type, not a browser.
+- Web security exploits (×1): not an answer: Attack techniques, not a browser.
+- Web standards (×1): not an answer: Specifications, not a browser.
+- Web storage (×1): not an answer: A browser API, not a browser.
+- WebAssembly (×1): not an answer: A binary instruction format, not a browser.
+- WebGL (×1): not an answer: A graphics API, not a browser.
+- WebGPU (×1): not an answer: A graphics API, not a browser.
+- WebKit (×1): not an answer: A rendering engine, which the rules exclude.
+- WebKit -based (×1): not an answer: A description, not a browser name.
+- WebKitGTK+ (×1): not an answer: A rendering engine library, which the rules exclude.
+- WebP (×1): not an answer: An image format, not a browser.
+- WebPositive (×1): **to the Inbox** as WebPositive (heisenbug): A web browser shipped with BeOS and Haiku.
+- WebRTC (×1): not an answer: A real-time communication standard, not a browser.
+- WebShark (×1): not an answer: Not a recognised web browser.
+- WebSocket (×1): not an answer: A protocol, not a browser.
+- WebView (×1): not an answer: An embedded engine component, not a browser product.
+- Whale (×1): **to the Inbox** as Whale (race): Naver's Chromium-based web browser.
+- Whale 1.4–1.5 (×1): not an answer: Version numbers are excluded by the rules.
+- Whole Internet User's Guide and Catalog (×1): not an answer: A book, not a browser.
+- Wii (×1): not an answer: A games console, not a browser.
+- Windows (×1): not an answer: An operating system, not a browser.
+- Windows 10 (×1): not an answer: An operating system, not a browser.
+- Windows 3.1 (×1): not an answer: An operating system, not a browser.
+- Windows 7 (×1): not an answer: An operating system, not a browser.
+- Windows Mobile (×1): not an answer: A mobile operating system, not a browser.
+- Windows Server 2003 (×1): not an answer: A server operating system, not a browser.
+- Windows Server 2008 (×1): not an answer: A server operating system, not a browser.
+- Windows Vista (×1): not an answer: An operating system, not a browser.
+- Windows XP (×1): not an answer: An operating system, not a browser.
+- X.25 (×1): not an answer: A network protocol, not a browser.
+- X11 (×1): not an answer: A windowing system, not a browser.
+- XBM (×1): not an answer: An image file format, not a browser.
+- XHTML (×1): not an answer: A markup language, not a browser.
+- XMLHttpRequest (×1): not an answer: A web API, not a browser.
+- XP (×1): not an answer: Short for Windows XP, an operating system, not a browser.
+- XPCOM (×1): not an answer: A component model used in Mozilla software, not a browser.
+- XPath (×1): not an answer: A query language for XML, not a browser.
+- XSLT (×1): not an answer: A transformation language for XML, not a browser.
+- XUL (×1): not an answer: A UI markup language used in Mozilla software, not a browser.
+- Xcitium (×1): not an answer: A security company name; no browser product I can confirm.
+- Yahoo! (×1): not an answer: A company and portal, not a browser product I can confirm.
+- Yandex 16 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 17 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 18 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 19 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 20 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 21 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 22 (×1): not an answer: A version number of Yandex Browser, which the rules exclude.
+- Yandex 23 (×1): not an answer: A version number of Yandex Browser, not a browser name.
+- Yandex 24 (×1): not an answer: A version number of Yandex Browser, not a browser name.
+- Yandex 25 (×1): not an answer: A version number of Yandex Browser, not a browser name.
+- YapBrowser (×1): not an answer: I cannot confirm this as a real named browser.
+- Year (×1): not an answer: Not a browser.
+- ZAC (×1): not an answer: I cannot confirm this as a real named browser.
+- ZAC Browser (×1): not an answer: I cannot confirm this as a real named browser.
+- Zen (×1): the model's name 'Zen Browser' is already in the bank: A Firefox-based browser released in 2025 and known to few players.
+- ZuiTube (×1): not an answer: Not a browser.
+- antitrust (×1): not an answer: Not a browser.
+- autism (×1): not an answer: Not a browser.
+- blogging (×1): not an answer: Not a browser.
+- branch (×1): not an answer: Not a browser.
+- compiled (×1): not an answer: Not a browser.
+- data:URI (×1): not an answer: A URL scheme, not a browser.
+- dialogs (×1): not an answer: Not a browser.
+- discuss (×1): not an answer: Not a browser.
+- dubious (×1): not an answer: Not a browser.
+- eWorld Web Browser (×1): not an answer: I cannot confirm this as a real named browser.
+- emulation (×1): not an answer: Not a browser.
+- engine (×1): not an answer: A rendering engine, not a browser.
+- evolt.org (×1): not an answer: A website, not a browser.
+- evolt.org Browser Archive (×1): not an answer: A website archive, not a browser.
+- for Unix (×1): not an answer: Not a browser.
+- fork (×1): not an answer: Not a browser.
+- forks (×1): not an answer: A generic word for code branches, not a browser.
+- framework (×1): not an answer: A generic software term, not a browser.
+- hyperlinked (×1): not an answer: An adjective describing linked text, not a browser.
+- iCab 2.5 (×1): the model's name 'iCab' is already in the bank: iCab is a real Mac web browser, and the version number is not a separate browser.
+- iCab since version 4 (×1): the model's name 'iCab' is already in the bank: iCab is a real Mac web browser, and the version reference does not make it a different browser.
+- iOS (×1): not an answer: An operating system, not a browser.
+- libwww (×1): not an answer: The W3C Protocol Library, a programming library rather than a browser.
+- lightpen (×1): not an answer: A hardware input device, not a browser.
+- lightweight (×1): not an answer: An adjective, not a browser.
+- macOS (×1): not an answer: An operating system, not a browser.
+- macOS 10 (×1): not an answer: An operating system version, not a browser.
+- modal (×1): not an answer: A UI dialog concept, not a browser.
+- pop-ups (×1): not an answer: Browser windows or ads, not a browser.
+- relate (×1): not an answer: A verb, not a browser.
+- reliable (×1): not an answer: An adjective, not a browser.
+- shareware (×1): not an answer: A software distribution model, not a browser.
+- synthesis (×1): not an answer: A general term, not a browser.
+- tcpCONNECT4 (×1): not an answer: Not a recognised web browser.
+- third-party (×1): not an answer: A general adjective, not a browser.
+- v5 (×1): not an answer: A version label with no browser name.
+- verifying (×1): not an answer: A verb, not a browser.
+- xB (×1): not an answer: Not confidently identifiable as a named web browser.
+- xB Browser (×1): not an answer: Not confidently identifiable as a named web browser.
+- xxxterm (×1): **to the Inbox** as xxxterm (heisenbug): xxxterm is a real minimal WebKit-based browser, mainly for OpenBSD.

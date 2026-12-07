@@ -252,3 +252,14 @@ Bit Flip:
 | precision | done | 11 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): XYZ (The Wikipedia 1950s computers category line 'XYZ (computer)' is a real article, but I'm not sure of the machine's details. The XYZ was a 1950s Soviet/Lithuanian-type machine? Unsure it ran before 1960, and the evidence is only a disambiguation page, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Complex Number Calculator, Bell Labs Model VI, BARK, M-20, Setun, Philco Transac S-2000.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computer-pre-1960.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

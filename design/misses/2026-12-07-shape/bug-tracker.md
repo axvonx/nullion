@@ -1,0 +1,133 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## bug-tracker · Name a bug tracker
+- /doc · ×1
+- AGPL-3.0 · ×1
+- Apache Bloodhound · ×1
+- Apache Software Foundation · ×1
+- Archiving and Digital Preservation · ×1
+- Azure DevOps Server · ×1
+- Azure DevOps Services · ×1
+- Backup · ×1
+- Bookmarks and Link Sharing · ×1
+- Bug and issue tracking software · ×1
+- Bug tracking system · ×1
+- Bug tracking systems · ×1
+- BugPin · ×1
+- CC-BY-SA 3.0 · ×1
+- Category Comparison · ×1
+- Clients · ×1
+- Community-Supported Agriculture · ×1
+- Comparison of help desk issue tracking software · ×1
+- Comparison of issue-tracking systems · ×1
+- Comparison of project management software · ×1
+- Content Management Systems · ×1
+- Customer Relationship Management · ×1
+- DNS · ×1
+- Demo · ×1
+- Distributed bug tracking systems · ×1
+- Docker · ×1
+- Endeavour Software Project Management · ×1
+- Federated Identity & Authentication · ×1
+- File Transfer & Synchronization · ×1
+- Forgejo · ×1
+- Fossil · ×1
+- Free Software Foundation · ×1
+- GLPI · ×1
+- GPL-2.0 · ×1
+- GPL-3.0 · ×1
+- Games · ×1
+- Generative Artificial Intelligence · ×1
+- Go · ×1
+- HP Application Lifecycle Management · ×1
+- Human Resources Management · ×1
+- IBM Db2 · ×1
+- ITFlow · ×1
+- If not · ×1
+- Ikiwiki · ×1
+- K8S · ×1
+- Knowledge Management Tools · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- List of personal information managers · ×1
+- MIT · ×1
+- MPL-2.0 · ×1
+- Maps and Global Positioning System · ×1
+- Money · ×1
+- Monitoring & Status Pages · ×1
+- New BSD · ×1
+- Nodejs · ×1
+- OTOBO · ×1
+- OTRS · ×1
+- Org-mode · ×1
+- PHP · ×1
+- Perl · ×1
+- Previous Task Management & To-do Lists · ×1
+- Proxy · ×1
+- Python · ×1
+- Ruby · ×1
+- Rust · ×1
+- Rustrak · ×1
+- Subpages of this template · ×1
+- Task Management & To-do Lists · ×1
+- Template:Bug tracking systems/doc · ×1
+- This list may not reflect recent changes · ×1
+- Ticketing Software BugPin · ×1
+- TrackerSuite.Net · ×1
+- VPN · ×1
+- Visual Studio Lab Management · ×1
+- Website · ×1
+- Wikis · ×1
+- Years indicate the date of first stable release · ×1
+- ZPL-2.0 · ×1
+- Zammad · ×1
+- adding citations to reliable sources · ×1
+- asset management · ×1
+- awesome-selfhosted · ×1
+- books · ×1
+- bug · ×1
+- bug tracking systems · ×1
+- bugs · ×1
+- burn down charts · ×1
+- category · ×1
+- citation needed · ×1
+- create · ×1
+- deb · ×1
+- documentation · ×1
+- furo · ×1
+- hecat · ×1
+- help desk · ×1
+- improve it · ×1
+- improve this article · ×1
+- index of all projects · ×1
+- inline citations · ×1
+- integrated Asset Management · ×1
+- issue · ×1
+- issue tracking systems · ×1
+- knowledge base · ×1
+- mirror · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- open source · ×1
+- org-mode · ×1
+- original research · ×1
+- php · ×1
+- purge · ×1
+- raw data · ×1
+- relate · ×1
+- removed · ×1
+- reporting · ×1
+- scholar · ×1
+- service desk · ×1
+- software bugs · ×1
+- software development · ×1
+- sphinx · ×1
+- synthesis · ×1
+- talk page · ×1
+- transcluded · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- view · ×1
+- wizard · ×1
+

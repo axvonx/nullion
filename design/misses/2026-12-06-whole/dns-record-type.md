@@ -1,0 +1,50 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## dns-record-type · Name a DNS record type
+- AXFR · ×1
+- DNS basics · ×1
+- DNSSEC Trust Anchor History Service · ×1
+- DNS_TYPE_A 0x0001 · ×1
+- DNS_TYPE_AAAA 0x001C · ×1
+- DNS_TYPE_AFSDB 0x0012 · ×1
+- DNS_TYPE_ATMA 0x0022 · ×1
+- DNS_TYPE_CNAME 0x0005 · ×1
+- DNS_TYPE_DHCID 0x0031 · ×1
+- DNS_TYPE_DNAME 0x0027 · ×1
+- DNS_TYPE_DNSKEY 0x0030 · ×1
+- DNS_TYPE_DS 0x002B · ×1
+- DNS_TYPE_HINFO 0x000D · ×1
+- DNS_TYPE_ISDN 0x0014 · ×1
+- DNS_TYPE_KEY 0x0019 · ×1
+- DNS_TYPE_LOC 0x001D · ×1
+- DNS_TYPE_MB 0x0007 · ×1
+- DNS_TYPE_MD 0x0003 · ×1
+- DNS_TYPE_MF 0x0004 · ×1
+- DNS_TYPE_MG 0x0008 · ×1
+- DNS_TYPE_MINFO 0x000E · ×1
+- DNS_TYPE_MR 0x0009 · ×1
+- DNS_TYPE_MX 0x000F · ×1
+- DNS_TYPE_NAPTR 0x0023 · ×1
+- DNS_TYPE_NS 0x0002 · ×1
+- DNS_TYPE_NSEC 0x002F · ×1
+- DNS_TYPE_NSEC3 0x0032 · ×1
+- DNS_TYPE_NULL 0x000A · ×1
+- DNS_TYPE_NXT 0x001E · ×1
+- DNS_TYPE_PTR 0x000C · ×1
+- DNS_TYPE_RP 0x0011 · ×1
+- DNS_TYPE_RRSIG 0x002E · ×1
+- DNS_TYPE_RT 0x0015 · ×1
+- DNS_TYPE_SIG 0x0018 · ×1
+- DNS_TYPE_SOA 0x0006 · ×1
+- DNS_TYPE_SRV 0x0021 · ×1
+- DNS_TYPE_TLSA 0x0034 · ×1
+- DNS_TYPE_TXT 0x0010 · ×1
+- DNS_TYPE_WKS 0x000B · ×1
+- DNS_TYPE_X25 0x0013 · ×1
+- DOA over DNS · ×1
+- Host Identity Protocol · ×1
+- IANA SSHFP RR parameters registry · ×1
+- IXFR · ×1
+- MAILA · ×1
+- MAILB · ×1
+- PTR Resource Record · ×1

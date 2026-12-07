@@ -285,3 +285,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dynamic-programming-problem.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): Multiple sequence alignment, Shortest path in a DAG, Seam carving, Count Number of Ways to Cover a Distance, Friends Pairing Problem, Gold Mine Problem, Longest Alternating Subsequence, Maximum Size Square Sub-matrix with All 1s, Maximum Sum Rectangle in a 2D Matrix, Minimum Cost Path, Minimum Insertions to Form a Palindrome, Minimum Number of Jumps to Reach End, RNA secondary structure prediction.
+- Folded into an existing answer as an alias (2): 0/1 Knapsack Problem -> knapsack problem, SPFA -> Bellman–Ford.
+- Rejected to design/inbox-rejected/dynamic-programming-problem.md: 3.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:17 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Ruzzo–Tompa algorithm.
+- Folded into an existing answer as an alias (2): Bellman -> Bellman–Ford, Cut -> rod cutting.
+- Rejected to design/inbox-rejected/dynamic-programming-problem.md: 6.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

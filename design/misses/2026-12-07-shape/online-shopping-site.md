@@ -1,0 +1,213 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## online-shopping-site · Name an online shopping site
+- 10-15% fees to seller · ×1
+- 10-15% of the project value [ 3 ] · ×1
+- 35% mark-up · ×1
+- 360networks · ×1
+- 58.com · ×1
+- @Home Network · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ANGI Homeservices Inc · ×1
+- AOL · ×1
+- AWS · ×1
+- Access to legal advice for consumers. [ 8 ] · ×1
+- Akamai Technologies · ×1
+- Amazon.com Home Services · ×1
+- As seen on TV · ×1
+- Automated Housing Referral Network · ×1
+- B2B e-commerce · ×1
+- B2C · ×1
+- B2W · ×1
+- Baby Bob · ×1
+- Bob Davis · ×1
+- Booking Holdings · ×1
+- Brent Hoberman · ×1
+- CBS · ×1
+- CKS Group · ×1
+- CareerArc Social Recruiting · ×1
+- Category:Freelance marketplace websites · ×1
+- Charging service provider for increased access to leads · ×1
+- Chely Wright · ×1
+- City of Industry · ×1
+- Cobalt Networks · ×1
+- Commerce One · ×1
+- Companies with an annual revenue of over US$4 billion · ×1
+- DSL · ×1
+- Daniel Aegerter · ×1
+- Daum Communications Corporation · ×1
+- David Bohnett · ×1
+- David Filo · ×1
+- David Perry · ×1
+- Dial A Vet · ×1
+- Digital Insight · ×1
+- Disney Streaming · ×1
+- Dixie Chicks · ×1
+- Donald E Brown · ×1
+- EHealthInsurance · ×1
+- Endurance International Group · ×1
+- Eric Brewer · ×1
+- Evan Thornley · ×1
+- Exela Technologies · ×1
+- F.Y · ×1
+- Faith Hill · ×1
+- Fees charged to campground owners · ×1
+- Fees charged to contractors and employer · ×1
+- Fees charged to veterinarians and pet owners · ×1
+- Fees for upgraded ads and featured placements · ×1
+- Fees to upgrade ad listing · ×1
+- Fiverr charges a flat 20% fee to the Seller · ×1
+- Freelance marketplace websites · ×1
+- Global Crossing · ×1
+- Global Electronic Music Marketplace · ×1
+- Gumroad charges a flat 10% fee to the Seller · ×1
+- Howard Jonas · ×1
+- Hum Mart · ×1
+- IAC · ×1
+- IBM · ×1
+- IGE · ×1
+- Interactive Intelligence · ×1
+- Internet service provider · ×1
+- Internet service providers · ×1
+- JSTOR · ×1
+- James H. Clark · ×1
+- Jason Olim · ×1
+- Jerry Yang · ×1
+- Jim Rutt · ×1
+- Joe Kraus · ×1
+- Joseph Park · ×1
+- Kevin O'Leary · ×1
+- LBRY · ×1
+- Larry Augustin · ×1
+- Las Vegas · ×1
+- LeAnn Rimes · ×1
+- Lead generation · ×1
+- Learn how and when to remove this message · ×1
+- Liquid Audio · ×1
+- List of companies affected by the dot-com bubble · ×1
+- List of largest United States–based employers globally · ×1
+- List of largest companies by revenue · ×1
+- List of largest employers · ×1
+- List of largest manufacturing companies by revenue · ×1
+- List of largest technology companies by revenue · ×1
+- List of online marketplaces · ×1
+- Maker's Row · ×1
+- Mark Cuban · ×1
+- Marketplace for creative digital services · ×1
+- Marketplace for teachers to create and offer courses · ×1
+- Martha Lane Fox · ×1
+- MovieTickets.com · ×1
+- Natalie Cole · ×1
+- Naveen Jain · ×1
+- Nettement Chic · ×1
+- Nortel Networks Corporation · ×1
+- NorthPoint Communications · ×1
+- Online auction websites of the United States · ×1
+- Online marketplaces of Australia · ×1
+- Online marketplaces of Bangladesh · ×1
+- Online marketplaces of Canada · ×1
+- Online marketplaces of China · ×1
+- Online marketplaces of France · ×1
+- Online marketplaces of Germany · ×1
+- Online marketplaces of India · ×1
+- Online marketplaces of Indonesia · ×1
+- Online marketplaces of Iran · ×1
+- Online marketplaces of Japan · ×1
+- Online marketplaces of New Zealand · ×1
+- Online marketplaces of Nigeria · ×1
+- Online marketplaces of Portugal · ×1
+- Online marketplaces of Russia · ×1
+- Online marketplaces of Singapore · ×1
+- Online marketplaces of South Africa · ×1
+- Online marketplaces of South Korea · ×1
+- Online marketplaces of Spain · ×1
+- Online marketplaces of the Netherlands · ×1
+- Online marketplaces of the United Kingdom · ×1
+- Online marketplaces of the United States · ×1
+- Online trading community · ×1
+- Oracle Corporation · ×1
+- PCM · ×1
+- PLX Technology · ×1
+- Paramount Streaming · ×1
+- Pete Musser · ×1
+- Premium subscription for attorneys. [ 7 ] · ×1
+- Private electronic market · ×1
+- Robert Levitan · ×1
+- Roblox Corporation · ×1
+- SAP · ×1
+- SERVIZ · ×1
+- SaaS-Enabled Marketplace model · ×1
+- Sabre Corporation · ×1
+- South Korea · ×1
+- Steel Connect · ×1
+- Steve Kirsch · ×1
+- StorageTreasures.com · ×1
+- Sugar Ray · ×1
+- Surplus Record Machinery & Equipment Directory · ×1
+- TIBCO Software · ×1
+- Terra Networks · ×1
+- The Brian Setzer Orchestra · ×1
+- Think Tools · ×1
+- This list may not reflect recent changes · ×1
+- Timothy Koogle · ×1
+- Todd Wagner · ×1
+- Tony Bennett · ×1
+- UUNET · ×1
+- United Online · ×1
+- United States · ×1
+- Unity Technologies · ×1
+- VHX · ×1
+- VK · ×1
+- Walter Buckley · ×1
+- Warner Bros. Discovery · ×1
+- WebChat Broadcasting System · ×1
+- Whoopi Goldberg · ×1
+- World Online · ×1
+- adding citations to reliable sources · ×1
+- adding missing items · ×1
+- billionaires · ×1
+- books · ×1
+- broadband · ×1
+- broker · ×1
+- business-to-business · ×1
+- category · ×1
+- citation needed · ×1
+- compact discs · ×1
+- corporate spin-off · ×1
+- digital currency · ×1
+- direct bank · ×1
+- documentary film · ×1
+- dot-com bubble · ×1
+- dot-com companies · ×1
+- dot-com party · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- improve this article · ×1
+- incomplete · ×1
+- information technology · ×1
+- inktomi · ×1
+- internet · ×1
+- internet service providers · ×1
+- list of largest technology companies by revenue · ×1
+- market capitalization · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- online auction · ×1
+- online marketplaces · ×1
+- online music stores · ×1
+- online shopping · ×1
+- personal computer · ×1
+- reliable sources · ×1
+- removed · ×1
+- revenue · ×1
+- scholar · ×1
+- social networking service · ×1
+- stock split · ×1
+- storage area network · ×1
+- trade magazine · ×1
+- videotelephony · ×1
+- web development · ×1
+- web portal · ×1
+- wework · ×1
+

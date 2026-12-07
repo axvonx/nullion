@@ -1,0 +1,95 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## approximate-nearest-neighbor-index · Name an approximate nearest neighbor index
+- A template for the nearest neighbor problem · ×1
+- BSP tree · ×1
+- CBIR · ×1
+- CPU Faiss Intel SVS ‐ Usage · ×1
+- Cell probe method with a flat index as coarse quantizer · ×1
+- Closest pair of points problem · ×1
+- Coding theory · ×1
+- Computer vision · ×1
+- Content-based image retrieval · ×1
+- DNA sequencing · ×1
+- Digital signal processing · ×1
+- Donald Knuth · ×1
+- Euclidean space · ×1
+- Fixed-radius near neighbors · ×1
+- Hierarchical Navigable Small World graph exploration · ×1
+- Home · ×1
+- ISBN · ×1
+- ISSN · ×1
+- L p norm · ×1
+- Learn how and when to remove this message · ×1
+- MPEG-2 · ×1
+- Maximum inner-product search · ×1
+- Multidimensional analysis · ×1
+- NGT-qg · ×1
+- Nearest Neighbors and Similarity Search · ×1
+- Nearest neighbor distance ratio · ×1
+- Nearest neighbours search · ×1
+- Nearest-neighbor interpolation · ×1
+- Principal component analysis · ×1
+- Range search · ×1
+- Retrieval-augmented generation · ×1
+- S2CID · ×1
+- Sampling-based motion planning · ×1
+- Semantic search · ×1
+- Singular value decomposition · ×1
+- Solr · ×1
+- Sparse distributed memory · ×1
+- Spell checking · ×1
+- Statistical classification · ×1
+- The Art of Computer Programming · ×1
+- Time series · ×1
+- VQLite · ×1
+- Voronoi diagram · ×1
+- Voy · ×1
+- awesome · ×1
+- best bin first · ×1
+- brinicle · ×1
+- bruteforce-blas · ×1
+- chromem-go · ×1
+- content-based image retrieval · ×1
+- cover tree · ×1
+- dangkhoasdc · ×1
+- datasketch · ×1
+- distance metric · ×1
+- doi · ×1
+- elastiknn-l2lsh · ×1
+- faiss-ivf · ×1
+- faiss-ivfpqfs · ×1
+- havenask · ×1
+- infinity · ×1
+- k -nearest neighbor algorithm · ×1
+- k -nearest neighbor search · ×1
+- k-nearest neighbor algorithm · ×1
+- kd · ×1
+- kosarak-jaccard · ×1
+- lattice problem · ×1
+- link removed · ×1
+- luceneknn · ×1
+- maximum likelihood decoding · ×1
+- metric space · ×1
+- metric tree · ×1
+- nucliadb · ×1
+- opensearchknn · ×1
+- optical character recognition · ×1
+- point cloud registration · ×1
+- pynndescent · ×1
+- redisearch · ×1
+- running time · ×1
+- search-engine · ×1
+- similar · ×1
+- space · ×1
+- spatial index · ×1
+- sqlite-vec · ×1
+- the talk page · ×1
+- tinyvector · ×1
+- vector · ×1
+- vector space · ×1
+- vector-database · ×1
+- vector-io · ×1
+- vector-search · ×1
+- weaviate · ×1
+- ε-approximate nearest neighbor search · ×1

@@ -148,6 +148,27 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/keyboard-layout.md: 0.
 - Left for you in the Inbox: 6 (5 unsure, 1 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (16): Hangul 390, QZERTY, Albanian, Canadian Multilingual Standard, Latin American Spanish, Maltron, Norwegian keyboard layout, Portuguese keyboard layout, Svorak, Swiss French, Tamil Anjal, Thai Kedmanee, Thai Pattachote, US International, UK layout, JIS (JP106).
+- Folded into an existing answer as an alias (6): US keyboard layout -> QWERTY, French -> AZERTY, German -> QWERTZ, Russian (JCUKEN) -> JCUKEN, US layout -> QWERTY, US ANSI QWERTY -> QWERTY.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 8.
+- Left for you in the Inbox: 85 (84 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Bangla Phonetic, Divehi Phonetic, Greek Polytonic, Maltese 47-Key, Maltese 48-Key, CyKey, Finnish multilingual, Finnish–Swedish keyboard.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 3.
+- Left for you in the Inbox: 89 (88 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:41 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Syriac Phonetic, Armenian Eastern, Armenian Phonetic, Armenian Typewriter, Armenian Western, Azerbaijani Cyrillic, Azerbaijani Latin, Cherokee Phonetic, Czech Programmers, Divehi Typewriter, Finnish with Sami, Hindi Traditional, Hungarian 101-key, Lithuanian Standard, Mongolian Cyrillic, Norwegian with Sami, Sami Extended Finland-Sweden, Sami Extended Norway, Sorbian Extended, Sorbian Standard, Spanish Variation, Swedish with Sami, Traditional Mongolian, United Kingdom Extended, United States-International.
+- Folded into an existing answer as an alias (4): United States-Dvorak -> Dvorak, United States-Dvorak for left hand -> Dvorak, United States-Dvorak for right hand -> Dvorak, NICOLA-F -> NICOLA.
+- Rejected to design/inbox-rejected/keyboard-layout.md: 55.
+- Left for you in the Inbox: 105 (102 unsure, 3 titles to name, 0 clash with a tiered name).
+
 ## keyboard-layout
 _Name a keyboard layout_
 

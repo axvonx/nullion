@@ -134,3 +134,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:59 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): SSL.com, Buypass, Actalis, HARICA, Microsec, D-Trust, Telia, Microsoft, SwissSign, Telekom Security, FNMT-RCM, Certipost, Chunghwa Telecom, Government of Taiwan GRCA, Hongkong Post, Kamu SM, ACCV, RapidSSL, QuoVadis, Baltimore CyberTrust, USERTrust, AddTrust, Trustwave, Digital Signature Trust, CNNIC, Camerfirma, Certinomis, TurkTrust, e-Tugra, NetLock, ZeroSSL, TrustAsia.
+- Folded into an existing answer as an alias (1): PositiveSSL -> Sectigo.
+- Rejected to design/inbox-rejected/certificate-authority.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -655,8 +655,8 @@ X-Copy
      4  CONFIG_TRACER_SNAPSHOT
      4  allocate snapshot
      4  alloc_snapshot
-     3  return snapshot
      3  free snapshot
+     3  return snapshot
      3  lockless snapshot
      3  return backup
      3  IP_VS_STATE_BACKUP
@@ -684,30 +684,30 @@ X-Copy
      3  tracing_disarm_snapshot
      3  fresh backup
      2  atomically snapshot
-     2  __hw_addr_list_snapshot
+     2  both snapshot
      2  returns snapshot
      2  list snapshot
-     2  both snapshot
+     2  __hw_addr_list_snapshot
      2  sb_occ_snapshot
      2  mptcp_pm_is_backup
      2  MPTCP_ATTR_BACKUP
      2  mptcp_userspace_pm_is_backup
      2  mptcp_pm_nl_is_backup
-     2  immediate snapshot
-     2  region snapshot
      2  DEVLINK_ATTR_REGION_SNAPSHOT
+     2  region snapshot
+     2  immediate snapshot
      2  DEVLINK_CMD_SB_OCC_SNAPSHOT
      2  phy_mse_snapshot
      2  state snapshot
-     2  quality imaging
      2  high quality imaging
+     2  quality imaging
      2  NILFS_SNAPSHOT
      2  configured backup
      2  btrfs_root_backup
      2  grace-period snapshot
      2  point-in-time snapshot
-     2  also updates backup
      2  updates backup
+     2  also updates backup
      2  incremental backup
      2  are just snapshot
      2  parent snapshot
@@ -716,17 +716,17 @@ X-Copy
      2  deleting snapshot
      2  we create snapshot
      2  btrfs_clean_one_deleted_snapshot
-     2  btrfs_reloc_post_snapshot
-     2  special snapshot
-     2  btrfs_reloc_pre_snapshot
-     2  qgroup_account_snapshot
      2  created snapshot
      2  called snapshot
-     2  old snapshot
-     2  pending snapshot
-     2  create_pending_snapshot
-     2  pending_snapshot
+     2  special snapshot
+     2  btrfs_reloc_post_snapshot
+     2  btrfs_reloc_pre_snapshot
+     2  qgroup_account_snapshot
      2  corrupt snapshot
+     2  pending_snapshot
+     2  pending snapshot
+     2  old snapshot
+     2  create_pending_snapshot
      2  bool snapshot
      2  ensure snapshot
      2  support snapshot
@@ -734,14 +734,14 @@ X-Copy
      2  actual snapshot
      2  where snapshot
      2  stale snapshot
-     2  ceph_subvolume_metrics_snapshot
      2  failed snapshot
+     2  ceph_subvolume_metrics_snapshot
      2  long snapshot
      2  gdt backup
-     2  write backup
      2  into backup
-     2  commit snapshot
+     2  write backup
      2  stable snapshot
+     2  commit snapshot
      2  log snapshot
      2  nilfs_cpfile_is_snapshot
      2  Opt_snapshot
@@ -750,20 +750,20 @@ X-Copy
      2  ocfs2_write_super_or_backup
      2  kstat_get_irq_since_snapshot
      2  hibernation_snapshot
-     2  internal snapshot
-     2  allocated_snapshot
+     2  tracer_uses_snapshot
      2  do_allocate_snapshot
+     2  allocated_snapshot
+     2  free_snapshot
      2  tracing_alloc_snapshot
      2  trigger snapshot
-     2  tracer_uses_snapshot
      2  trace_allocate_snapshot
+     2  internal snapshot
      2  allocates snapshot
-     2  free_snapshot
      2  tracing_arm_snapshot
      2  system time snapshot
      2  BPF_FUNC_get_branch_snapshot
-     2  system memory snapshot
      2  memory snapshot
+     2  system memory snapshot
      2  read-only snapshot
      2  development snapshot
      2  results snapshot
@@ -784,49 +784,49 @@ X-Copy
      5  exported snapshot
      4  previous backup
      3  about backup
-     3  prior backup
      3  read backup
+     3  prior backup
      3  transaction snapshot
      3  mvcc snapshot
      3  serializable snapshot
-     3  out backup
      3  consistent snapshot
-     3  restoring backup
-     3  full backup
+     3  out backup
      3  complete backup
+     3  full backup
+     3  restoring backup
      3  import snapshot
+     2  BASE_BACKUP
      2  statistics snapshot
      2  pg_stat_clear_snapshot
-     2  BASE_BACKUP
      2  initial snapshot
-     2  txid_snapshot
-     2  pg_snapshot
      2  id snapshot
-     2  compress backup
+     2  pg_snapshot
+     2  txid_snapshot
      2  since backup
-     2  export snapshot
-     2  send backup
      2  stop backup
-     2  set transaction snapshot
+     2  compress backup
+     2  send backup
+     2  export snapshot
      2  pg_log_standby_snapshot
+     2  set transaction snapshot
      2  instantaneous snapshot
      2  pgVerifyBackup
      2  git snapshot
      2  on-line backup
      2  represents snapshot
      2  previous base backup
-     2  online backup
      2  later incremental backup
-     2  level backup
-     2  file system backup
-     2  synthetic full backup
-     2  system snapshot
-     2  system backup
-     2  archive backup
-     2  earlier backup
-     2  file system snapshot
+     2  online backup
      2  system level backup
+     2  earlier backup
+     2  archive backup
      2  incremental base backup
+     2  file system backup
+     2  level backup
+     2  file system snapshot
+     2  system snapshot
+     2  synthetic full backup
+     2  system backup
      2  recovery snapshot
      2  pg_export_snapshot
      2  return snapshot

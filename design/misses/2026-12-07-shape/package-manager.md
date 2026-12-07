@@ -1,0 +1,278 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## package-manager · Name a package manager
+- #inqlude · ×1
+- AGPL-3 · ×1
+- API · ×1
+- About · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Advisories · ×1
+- AlcatrazPackages · ×1
+- All Features · ×1
+- All services · ×1
+- Alpine Linux · ×1
+- Application Packaging Standard · ×1
+- Arch Linux · ×1
+- Archives · ×1
+- ArmedBearClojure · ×1
+- Autopackage uses .package files · ×1
+- Awesome · ×1
+- Become a sponsor · ×1
+- Binary repository manager · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CC BY-SA 4.0 · ×1
+- CODE_OF_CONDUCT.md · ×1
+- Category:Installation software · ×1
+- Certifications · ×1
+- Changelog · ×1
+- ChocolateyPackages · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Command-line package management systems · ×1
+- Commits · ×1
+- Common Lisp · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Contributing · ×1
+- Contributor Covenant · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cygwin 's package manager · ×1
+- CygwinPackageSearch · ×1
+- Dashboards · ×1
+- Debian/Ubuntu/Linux Mint · ×1
+- Deno · ×1
+- Dependabot · ×1
+- Dependency Parser · ×1
+- Dependency Resolver · ×1
+- Dependency hell · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Diff · ×1
+- Digest · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docs · ×1
+- Documentation · ×1
+- Ecosyste.ms · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Fork 16 · ×1
+- Fork 2 · ×1
+- Fork 6 · ×1
+- Free package management systems · ×1
+- FreeBSD/NetBSD/OpenBSD/DragonFly BSD/PC-BSD · ×1
+- Funds · ×1
+- GNU CLISP · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- Helm · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues · ×1
+- LICENSE.txt · ×1
+- Languages Ada · ×1
+- Libraries.io · ×1
+- License Parser · ×1
+- Linux PMS graphical front-ends · ×1
+- Linux distributions by package management · ×1
+- List of Linux distributions · ×1
+- List of software package management systems · ×1
+- Lunar Linux · ×1
+- METACRAN · ×1
+- MIT License · ×1
+- MIT license · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mobile operating systems · ×1
+- Mozilla Archive Format · ×1
+- Name · ×1
+- NixOS · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OS X · ×1
+- OS X 10.6 · ×1
+- OS X 10.7 · ×1
+- OST · ×1
+- Open Collective · ×1
+- Open-VSX-Registry · ×1
+- Package format · ×1
+- Package management systems · ×1
+- Package manager · ×1
+- PackageControlPackages · ×1
+- Papers · ×1
+- Partners · ×1
+- PluginsRepository · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- ProGet · ×1
+- Projects · ×1
+- Proprietary package management systems · ×1
+- Pull requests · ×1
+- Puppy Linux · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Red Hat · ×1
+- Red Hat Enterprise Linux · ×1
+- Red Hat Enterprise Linux/CentOS/Fedora · ×1
+- Reload · ×1
+- Report repository · ×1
+- Repositories · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- SBOM Parser · ×1
+- SML-Basis-Library · ×1
+- Search-for-Vim-Script · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small Clojure Interpreter · ×1
+- Small and medium teams · ×1
+- Sonatype Nexus Repository · ×1
+- Sponsors · ×1
+- Star 16 · ×1
+- Star 24 · ×1
+- Startups · ×1
+- Status · ×1
+- Summary · ×1
+- Support · ×1
+- Support Customer support · ×1
+- Systems BSD FreeBSD/NetBSD/OpenBSD/DragonFly BSD/PC-BSD · ×1
+- Tags · ×1
+- Template:Linux package management systems · ×1
+- Template:Package management systems · ×1
+- Terms · ×1
+- This list may not reflect recent changes · ×1
+- Timeline · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Uninstallers for Windows · ×1
+- Uninstallers for macOS · ×1
+- Universal Windows Platform apps · ×1
+- Unix package management-related software · ×1
+- View all files · ×1
+- Void Linux · ×1
+- Why GitHub · ×1
+- Wii U · ×1
+- Windows Subsystem for Linux · ×1
+- app store · ×1
+- artifacts.alfresco.com · ×1
+- awesome-list · ×1
+- awesome-package-management · ×1
+- awesome-package-manager · ×1
+- awesome-package-manager Public Sponsor · ×1
+- bioconductor.org · ×1
+- build.shibboleth.net · ×1
+- building · ×1
+- category · ×1
+- choosenim · ×1
+- chromebrew · ×1
+- cran.r-project.org · ×1
+- crates.io · ×1
+- cross-platform · ×1
+- damon-kwok · ×1
+- deb format · ×1
+- deb packages · ×1
+- deno.land/x · ×1
+- deno_install · ×1
+- deps.clj · ×1
+- ecosyste.ms All services Data Packages · ×1
+- forge.puppet.com · ×1
+- formulae.brew.sh · ×1
+- free software · ×1
+- fuget.org · ×1
+- git clone · ×1
+- github · ×1
+- github actions · ×1
+- github.com/damon-kwok/awesome-package-manager · ×1
+- gitignore · ×1
+- go get · ×1
+- govendor · ×1
+- grt.frege · ×1
+- hackage.haskell.org · ×1
+- https://github.com/librariesio/package-managers · ×1
+- libcello · ×1
+- libraries.io/ · ×1
+- librariesio · ×1
+- luarocks.org · ×1
+- main.actor · ×1
+- maven.vaadin.com-addons · ×1
+- meta::cpan · ×1
+- mooncakes · ×1
+- mustache · ×1
+- nano-highlight · ×1
+- nexus.gael.cloud · ×1
+- odin-libs · ×1
+- openindiana-hipster · ×1
+- package manager · ×1
+- package-management · ×1
+- package-manager · ×1
+- package-managers · ×1
+- package-managers.json · ×1
+- package.elm-lang.org · ×1
+- packages · ×1
+- packages.confluent.io · ×1
+- packages.json · ×1
+- packages.octave.org · ×1
+- pkg.adelielinux.org · ×1
+- pkgs.janet · ×1
+- pkgs.racket-lang.org · ×1
+- pony-stable · ×1
+- progsbase · ×1
+- proxy.golang.org · ×1
+- psc-package · ×1
+- purely functional programming · ×1
+- quick-start · ×1
+- registry.bazel.build · ×1
+- registry.terraform.io · ×1
+- repo.jenkins-ci.org · ×1
+- repo.spring.io-milestone · ×1
+- repository.apache.org-releases · ×1
+- repository.apache.org-snapshots · ×1
+- repository.cloudera.com · ×1
+- repository.jboss.org · ×1
+- reservoir.lean-lang.org · ×1
+- shadow-cljs · ×1
+- smackage · ×1
+- source code · ×1
+- swiftpackageindex.com · ×1
+- tutorial · ×1
+- vim-plug · ×1
+- vpm.vlang.io · ×1
+- winget-cli · ×1
+- winget-pkgs · ×1
+- winget.run · ×1
+- yarn/npm · ×1
+

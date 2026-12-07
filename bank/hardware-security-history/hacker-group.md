@@ -33,6 +33,8 @@ id: hacker-group · domain: hardware-security-history · status: draft
 - Gay Nigger Association of America | GNAA (auto)
 - Pioneer Kitten | Fox Kitten | Parisite | UNC757 (auto)
 - Sea Turtle | Marbled Dust | Teal Kurma | Silicon | Cosmic Wolf | UNC1326 (auto)
+- Magecart (auto)
+- Black Basta (auto)
 
 ## Race condition
 - Akira | Akira (ransomware) (auto)
@@ -46,6 +48,11 @@ id: hacker-group · domain: hardware-security-history · status: draft
 - Scattered Spider | UNC3944 | Octo Tempest | 0ktapus | Muddled Libra (auto)
 - Volt Typhoon | Bronze Silhouette | Vanguard Panda | Insidious Taurus | Dev-0391 (auto)
 - Charcoal Typhoon | Chromium (auto)
+- CyberAv3ngers | Storm-0784 (auto)
+- Andariel | APT45 | Onyx Sleet | Silent Chollima | Stonefly (auto)
+- Cobalt Group | Cobalt Gang | Cobalt Spider | GOLD KINGSWOOD (auto)
+- FIN6 | Skeleton Spider | ITG08 (auto)
+- TA505 | Graceful Spider | Hive0065 | Gold Tahoe (auto)
 
 ## Heisenbug
 - Level Seven | Level Seven (hacker group) (auto)
@@ -196,6 +203,10 @@ id: hacker-group · domain: hardware-security-history · status: draft
 - OceanLotus | APT32 (auto)
 - Confucius | APT-C-09 (auto)
 - Project Sauron | Strider (auto)
+- Celeb Jihad (auto)
+- Bureau 121 | Unit 121 (auto)
+- Electronic Disturbance Theater | EDT (auto)
+- Cadet Blizzard | DEV-0586 (auto)
 
 ## Bit Flip
 - Goatse Security | GoatSec
@@ -207,20 +218,9 @@ id: hacker-group · domain: hardware-security-history · status: draft
 - Jewish Internet Defense Force | JIDF (suggested: race)
 - Team Jorge (suggested: heisenbug)
 - GnosticPlayers (suggested: heisenbug)
-- Celeb Jihad (suggested: heisenbug)
 - Zeroday Emergency Response Team | ZERT (suggested: heisenbug)
 - Voiceless Victims (suggested: heisenbug)
-- Bureau 121 (suggested: heisenbug)
 - Spies for Peace (suggested: heisenbug)
 - Evaluation Group (suggested: race)
 - Scybers (suggested: heisenbug)
 - Urpage (suggested: heisenbug)
-- Electronic Disturbance Theater (suggested: heisenbug)
-- CyberAv3ngers (suggested: race)
-- Andariel (suggested: race)
-- Cadet Blizzard (suggested: heisenbug)
-- Magecart (suggested: leak)
-- Cobalt Group (suggested: race)
-- FIN6 (suggested: race)
-- TA505 (suggested: race)
-- Black Basta (suggested: leak)

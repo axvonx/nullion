@@ -1,0 +1,96 @@
+{
+ "3LCache": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "3LCache 3lcache",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Clock2Q+": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "Clock2QPlus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FIFO-Merge": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "FIFO-Merge",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLCache": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "GLCache",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyperbolic caching": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "Hyperbolic hyperbolic",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LFU with dynamic aging": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "LFU with dynamic aging",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LIFO": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QD-LP": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "QD-LP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "S4-FIFO": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "S4-FIFO",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "SizeProbabilistic": [
+  {
+   "source": "https://github.com/1a1a11a/libCacheSim",
+   "text": "SizeProbabilistic",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Working Set": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cache_replacement_policies",
+   "text": "working set",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Page_replacement_algorithm",
+   "text": "working set",
+   "via": "authority-finds.py (cache-replacement-policy.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

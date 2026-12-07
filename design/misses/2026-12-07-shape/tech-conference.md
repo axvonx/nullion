@@ -1,0 +1,85 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## tech-conference · Name a tech conference or trade show
+- ACM SIGHPC · ×1
+- Cop CON · ×1
+- Da Vinci Days · ×1
+- Data jam · ×1
+- Engineering competitions · ×1
+- Exposición Nacional de Minería · ×1
+- Great Industrial Exhibition · ×1
+- IEEE WIFS · ×1
+- International Electrical Exhibition of 1884 · ×1
+- Junction · ×1
+- Robotics events · ×1
+- Sintt-Joris-Weert · ×1
+- Technosearch · ×1
+- This list may not reflect recent changes · ×1
+- WildWestHackinFest · ×1
+- academic conferences · ×1
+- adding missing items · ×1
+- artificial intelligence · ×1
+- automated reasoning · ×1
+- canvas · ×1
+- capture the flag · ×1
+- cluster computing · ×1
+- computational biology · ×1
+- computational complexity · ×1
+- computational geometry · ×1
+- computational linguistics · ×1
+- computer architecture · ×1
+- computer graphics · ×1
+- computer networking · ×1
+- computer science · ×1
+- computer security · ×1
+- computer-aided design · ×1
+- computers · ×1
+- conferences · ×1
+- convention · ×1
+- dead link · ×1
+- electronic design automation · ×1
+- fault-tolerant systems · ×1
+- formal languages · ×1
+- formal verification · ×1
+- fr · ×1
+- geometry processing · ×1
+- h-index · ×1
+- hackathons · ×1
+- hacker · ×1
+- hacker conventions · ×1
+- hacker definition controversy · ×1
+- hackers · ×1
+- hackerspace · ×1
+- high-performance computing · ×1
+- human–computer interaction · ×1
+- image processing · ×1
+- incomplete · ×1
+- information retrieval · ×1
+- information security · ×1
+- information systems · ×1
+- lockpicking · ×1
+- logic · ×1
+- machine learning · ×1
+- mobile computing · ×1
+- natural language processing · ×1
+- network administrators · ×1
+- non-primary source needed · ×1
+- operating systems · ×1
+- parallel computing · ×1
+- pattern recognition · ×1
+- penetration testing · ×1
+- pervasive computing · ×1
+- phreakers · ×1
+- privacy · ×1
+- programming language theory · ×1
+- programming languages · ×1
+- rights · ×1
+- security · ×1
+- social engineering · ×1
+- software engineering · ×1
+- system · ×1
+- theoretical computer science · ×1
+- wardriving · ×1
+- wireless ad hoc networks · ×1
+- wireless sensor networks · ×1
+

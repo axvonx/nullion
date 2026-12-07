@@ -1,0 +1,94 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-system-call · Name a Linux system call
+- /listing/core/man-pages/ · ×1
+- ARM_breakpoint · ×1
+- ARM_cacheflush · ×1
+- ARM_get_tls · ×1
+- ARM_set_tls · ×1
+- ARM_usr26 · ×1
+- ARM_usr32 · ×1
+- AUR · ×1
+- AVR32 · ×1
+- About Manpages · ×1
+- Arch Linux · ×1
+- Arch Linux Home · ×1
+- Architecture-specific details · ×1
+- BSD License · ×1
+- Blackfin · ×1
+- COLOPHON · ×1
+- Calling Conventions · ×1
+- Chromium · ×1
+- Chromium Blog · ×1
+- ChromiumOS · ×1
+- ChromiumOS > Reference · ×1
+- Converted to HTML: · ×1
+- Creative Commons Attribution 2.5 license · ×1
+- Cross-arch Numbers · ×1
+- DESCRIPTION · ×1
+- Deutsch · ×1
+- Discuss · ×1
+- English · ×1
+- Forums · ×1
+- GPL-3.0 · ×1
+- GitLab · ×1
+- Gitiles · ×1
+- Google Chrome Extensions · ×1
+- Home · ×1
+- Kernel Implementations · ×1
+- Linux 5.4.0 headers · ×1
+- Linux/UNIX system programming training · ×1
+- MANPAGES · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- Metag · ×1
+- Michael Kerrisk · ×1
+- NAME · ×1
+- NAME | SYNOPSIS | DESCRIPTION | NOTES | SEE ALSO | COLOPHON · ×1
+- NOTES · ×1
+- NR · ×1
+- Privacy · ×1
+- Random Names · ×1
+- Report bugs · ×1
+- SYNOPSIS · ×1
+- Scroll to navigation · ×1
+- Service Information · ×1
+- Skip Quicknav · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Syscall Availability · ×1
+- System call · ×1
+- System call list · ×1
+- System calls and library wrapper functions · ×1
+- System calls on removed ports · ×1
+- Tables · ×1
+- Tables x86_64 · ×1
+- Terms · ×1
+- The Chromium Projects · ×1
+- The Linux Programming Interface · ×1
+- The seccomp filter forces ENOSYS for the syscall · ×1
+- Tile · ×1
+- Wiki · ×1
+- android · ×1
+- arch · ×1
+- arm · ×1
+- common · ×1
+- fdd64084e4055 · ×1
+- file · ×1
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ · ×1
+- https://www.kernel.org/doc/man-pages/ · ×1
+- jambit GmbH · ×1
+- json · ×1
+- kernel · ×1
+- language-indep link · ×1
+- man7.org > Linux > man-pages · ×1
+- manpages-dev 6.9.1-1 · ×1
+- package tracker · ×1
+- raw man page · ×1
+- sched_rr_get_interval_time64 · ×1
+- syscall name · ×1
+- testing 6.20-2 · ×1
+- tools · ×1
+- trixie 6.9.1-1 · ×1
+- txt · ×1
+- unstable 6.20-2 · ×1
+

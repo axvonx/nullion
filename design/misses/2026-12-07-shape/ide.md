@@ -1,0 +1,138 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## ide · Name an IDE
+- Actor-Lab · ×1
+- Adobe ColdFusion Builder · ×1
+- AgentCubes · ×1
+- AgentSheets · ×1
+- Aptana Studio with integrated RadRails plugin · ×1
+- Basic-256 · ×1
+- BlackBox Component Builder · ×1
+- By JetBrains IntelliJ IDEA · ×1
+- CPN-AMI · ×1
+- Catrobat · ×1
+- CodeMonkey · ×1
+- Collaborative development environment · ×1
+- Comparison of assemblers · ×1
+- Comparison of integrated development environments · ×1
+- Comparison of text editors · ×1
+- Comparison of text editors and list of text editors · ×1
+- Desktop database application development tools · ×1
+- DialogOS · ×1
+- DrRacket · ×1
+- Eclipse -based CodeWarrior · ×1
+- Eclipse DLTK Ruby Plugin · ×1
+- Eclipse w/ AonixADT [ 1 ] · ×1
+- Embarcadero Technologies · ×1
+- FastTrack Automation Studio · ×1
+- Free integrated development environments · ×1
+- GAMA Platform · ×1
+- GNU General Public License · ×1
+- Graphical user interface builder · ×1
+- Greenfoot · ×1
+- IBM Rational Business Developer · ×1
+- IBM Rational Software Architect · ×1
+- Illumination Software Creator · ×1
+- Infinite Monkeys Appy Pie · ×1
+- Integrated Project Support Environment · ×1
+- Integrated development environment · ×1
+- Integrated development environments · ×1
+- Integrated development environments that use GTK · ×1
+- IntelliJ IDEA Community Edition · ×1
+- IntelliJ IDEA Community Edition Android Studio · ×1
+- IntelliJ IDEA Ultimate Edition · ×1
+- JGRASP · ×1
+- Kodu Game Lab · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Linux integrated development environments · ×1
+- List of AI-assisted software development tools · ×1
+- List of Java software and tools · ×1
+- List of Kotlin software and tools · ×1
+- List of Lisp software and tools · ×1
+- List of Rust software and tools · ×1
+- List of Swift software and tools · ×1
+- List of integrated development environments · ×1
+- List of online integrated development environments · ×1
+- List of source code editors for Erlang · ×1
+- Lists of programming software development tools · ×1
+- MCU 8051 IDE · ×1
+- Metrowerks CodeWarrior Pro for Java · ×1
+- Microsoft Robotics Developer Studio · ×1
+- Microsoft Small Basic · ×1
+- Online integrated development environment · ×1
+- Online integrated development environments · ×1
+- Open Roberta · ×1
+- Pedagogic integrated development environments · ×1
+- Python Tools for Visual Studio · ×1
+- R Tools for Visual Studio · ×1
+- Rational Application Developer · ×1
+- Rational Software Architect · ×1
+- Rational Software Modeler · ×1
+- SAP NetWeaver Developer Studio · ×1
+- SOFA · ×1
+- ScratchJr · ×1
+- Source code editors for Erlang · ×1
+- StarLogo · ×1
+- Sybase Open Watcom Public License · ×1
+- Test & Performance Tools Platform · ×1
+- This list may not reflect recent changes · ×1
+- ToonTalk · ×1
+- Turtlestitch · ×1
+- URBI · ×1
+- Unknown Worlds Entertainment · ×1
+- VX-REXX · ×1
+- Visual Logic · ×1
+- Visual Studio Code [ 25 ] · ×1
+- Visual Studio Code [ 44 ] · ×1
+- Visual Studio Express for Windows Phone · ×1
+- Visual Studio via Oxygene · ×1
+- Visual Web Developer Express · ×1
+- Wikipedia development environment · ×1
+- Windows integrated development environments · ×1
+- Xerox Development Environment · ×1
+- adding citations to reliable sources · ×1
+- binary code · ×1
+- books · ×1
+- category · ×1
+- citation needed · ×1
+- computer-aided software engineering · ×1
+- direct manipulation · ×1
+- eric · ×1
+- fact or opinion? · ×1
+- flame graph · ×1
+- free · ×1
+- freeware · ×1
+- git · ×1
+- improve it · ×1
+- improve this article · ×1
+- inline citations · ×1
+- integrated development environment · ×1
+- list of text editors · ×1
+- listed sources · ×1
+- mixed-license · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- open-core · ×1
+- open-source software · ×1
+- original research · ×1
+- pair programming · ×1
+- proprietary software · ×1
+- public domain · ×1
+- relate · ×1
+- release · ×1
+- reliable · ×1
+- removed · ×1
+- scholar · ×1
+- source code · ×1
+- source-available software · ×1
+- spacemacs · ×1
+- synthesis · ×1
+- talk page · ×1
+- toolchain · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- vi · ×1
+- web · ×1
+

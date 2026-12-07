@@ -1,0 +1,733 @@
+{
+ "subkinds": [
+  {
+   "name": "general-purpose 3D suites",
+   "answers": [
+    {
+     "name": "Blender",
+     "aliases": [
+      "Blender 3D"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Maya",
+     "aliases": [
+      "Autodesk Maya"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "3ds Max",
+     "aliases": [
+      "3D Studio Max",
+      "3dsmax",
+      "Autodesk 3ds Max",
+      "3D Studio MAX"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Cinema 4D",
+     "aliases": [
+      "C4D",
+      "Maxon Cinema 4D"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LightWave",
+     "aliases": [
+      "LightWave 3D",
+      "Lightwave"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Softimage",
+     "aliases": [
+      "Autodesk Softimage",
+      "Softimage XSI",
+      "XSI"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "modo",
+     "aliases": [
+      "Luxology modo",
+      "Foundry modo"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Carrara",
+     "aliases": [
+      "DAZ Carrara",
+      "Eovia Carrara"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bryce",
+     "aliases": [
+      "Bryce 3D",
+      "DAZ Bryce"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cheetah3D",
+     "aliases": [
+      "Cheetah 3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Anim8or",
+     "aliases": [
+      "Anim8tor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Art of Illusion",
+     "aliases": [
+      "AoI"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "K-3D",
+     "aliases": [
+      "K3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Strata 3D",
+     "aliases": [
+      "Strata Design 3D",
+      "Strata StudioPro",
+      "StudioPro"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Shade 3D",
+     "aliases": [
+      "Shade",
+      "Shade3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bforartists",
+     "aliases": [
+      "BforArtists"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Maya LT",
+     "aliases": [
+      "Autodesk Maya LT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gmax",
+     "aliases": [
+      "gmax",
+      "Discreet gmax"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "path": "",
+     "why": "core category of 3D suites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Autodesk products",
+     "path": "",
+     "why": "lists Maya, 3ds Max, Softimage, Mudbox"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_3D_computer_graphics_software",
+     "path": "",
+     "why": "comparison table of 3D suites"
+    }
+   ]
+  },
+  {
+   "name": "procedural and effects-oriented animation suites",
+   "answers": [
+    {
+     "name": "Houdini",
+     "aliases": [
+      "SideFX Houdini",
+      "Houdini FX",
+      "Houdini Apprentice"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RealFlow",
+     "aliases": [
+      "Real Flow",
+      "Next Limit RealFlow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PRISMS",
+     "aliases": [
+      "Side Effects PRISMS",
+      "Side Effects Software PRISMS"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D animation software",
+     "path": "",
+     "why": "animation software incl. node-based suites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "path": "",
+     "why": "includes Houdini and related tools"
+    }
+   ]
+  },
+  {
+   "name": "polygon and subdivision modelers",
+   "answers": [
+    {
+     "name": "Wings 3D",
+     "aliases": [
+      "Wings3D",
+      "Wings"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SketchUp",
+     "aliases": [
+      "Google SketchUp",
+      "Trimble SketchUp",
+      "Sketch Up"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Silo",
+     "aliases": [
+      "Nevercenter Silo",
+      "Silo 3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hexagon",
+     "aliases": [
+      "DAZ Hexagon",
+      "Daz 3D Hexagon"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Nendo",
+     "aliases": [
+      "Izware Nendo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MilkShape 3D",
+     "aliases": [
+      "Milkshape",
+      "MilkShape3D"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Blockbench",
+     "aliases": [
+      "Block Bench"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MagicaVoxel",
+     "aliases": [
+      "Magica Voxel"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Goxel",
+     "aliases": [
+      "Goxel voxel editor"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Metasequoia",
+     "aliases": [
+      "Metasequoia 4",
+      "Metaseq"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ZModeler",
+     "aliases": [
+      "Z-Modeler",
+      "ZModeler 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amapi",
+     "aliases": [
+      "Amapi 3D",
+      "Eovia Amapi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Misfit Model 3D",
+     "aliases": [
+      "Misfit Model",
+      "MM3D"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D modeling software for Linux",
+     "path": "",
+     "why": "Linux modelers such as Wings 3D"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "path": "",
+     "why": "includes mesh modelers"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_3D_computer_graphics_software",
+     "path": "",
+     "why": "lists modelers with features"
+    }
+   ]
+  },
+  {
+   "name": "digital sculpting tools",
+   "answers": [
+    {
+     "name": "ZBrush",
+     "aliases": [
+      "Pixologic ZBrush",
+      "Maxon ZBrush",
+      "Z Brush"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mudbox",
+     "aliases": [
+      "Autodesk Mudbox"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Sculptris",
+     "aliases": [
+      "Pixologic Sculptris"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "3D-Coat",
+     "aliases": [
+      "3D Coat",
+      "3DCoat"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Nomad Sculpt",
+     "aliases": [
+      "Nomad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZBrushCore",
+     "aliases": [
+      "ZBrush Core"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adobe Substance 3D Modeler",
+     "aliases": [
+      "Substance 3D Modeler",
+      "Adobe Modeler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Oculus Medium",
+     "aliases": [
+      "Adobe Medium",
+      "Medium VR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gravity Sketch",
+     "aliases": [
+      "GravitySketch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Geomagic Freeform",
+     "aliases": [
+      "Freeform",
+      "SensAble FreeForm",
+      "FreeForm Modeling"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Digital_sculpting",
+     "path": "",
+     "why": "article lists sculpting software"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "path": "",
+     "why": "includes ZBrush, Mudbox, 3D-Coat"
+    }
+   ]
+  },
+  {
+   "name": "character and keyframe animation tools",
+   "answers": [
+    {
+     "name": "MotionBuilder",
+     "aliases": [
+      "Autodesk MotionBuilder",
+      "Motion Builder"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Poser",
+     "aliases": [
+      "Poser Pro",
+      "Smith Micro Poser"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Daz Studio",
+     "aliases": [
+      "DAZ Studio",
+      "DAZ 3D",
+      "Daz 3D"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "iClone",
+     "aliases": [
+      "Reallusion iClone",
+      "i Clone"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Animation:Master",
+     "aliases": [
+      "Animation Master",
+      "Hash Animation Master",
+      "A:M"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cascadeur",
+     "aliases": [
+      "Cascadeur physics animation"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Character Creator",
+     "aliases": [
+      "Reallusion Character Creator"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MikuMikuDance",
+     "aliases": [
+      "Miku Miku Dance",
+      "MMD"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VRoid Studio",
+     "aliases": [
+      "VRoid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MakeHuman",
+     "aliases": [
+      "Make Human"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Endorphin",
+     "aliases": [
+      "NaturalMotion Endorphin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Massive",
+     "aliases": [
+      "Massive Software",
+      "Massive Prime"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D animation software",
+     "path": "",
+     "why": "animation and motion tools"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Autodesk products",
+     "path": "",
+     "why": "includes MotionBuilder"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_3D_computer_graphics_software",
+     "path": "",
+     "why": "includes character animation tools"
+    }
+   ]
+  },
+  {
+   "name": "historical 3D packages",
+   "answers": [
+    {
+     "name": "trueSpace",
+     "aliases": [
+      "Caligari trueSpace",
+      "true Space",
+      "TrueSpace"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Wavefront Advanced Visualizer",
+     "aliases": [
+      "Advanced Visualizer",
+      "Wavefront Visualizer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alias PowerAnimator",
+     "aliases": [
+      "PowerAnimator",
+      "Alias Power Animator"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TDI Explore",
+     "aliases": [
+      "Thomson Digital Image Explore",
+      "Explore 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Electric Image Animation System",
+     "aliases": [
+      "Electric Image",
+      "EIAS",
+      "Electric Image Universe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Softimage 3D",
+     "aliases": [
+      "Softimage Creative Environment",
+      "SOFTIMAGE 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "3D Studio DOS",
+     "aliases": [
+      "3D Studio",
+      "Autodesk 3D Studio",
+      "3DS DOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Videoscape 3D",
+     "aliases": [
+      "Videoscape",
+      "Aegis Videoscape"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sculpt 3D",
+     "aliases": [
+      "Sculpt-Animate 4D",
+      "Sculpt 4D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Turbo Silver",
+     "aliases": [
+      "Silver",
+      "Impulse Turbo Silver"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Imagine",
+     "aliases": [
+      "Imagine 3D",
+      "Impulse Imagine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Real 3D",
+     "aliases": [
+      "Real3D",
+      "Realsoft 3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Aladdin4D",
+     "aliases": [
+      "Aladdin 4D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ray Dream Studio",
+     "aliases": [
+      "Ray Dream Designer",
+      "RayDream"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Infini-D",
+     "aliases": [
+      "Infini D",
+      "Specular Infini-D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Extreme 3D",
+     "aliases": [
+      "Macromedia Extreme 3D",
+      "Extreme3D"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mirai",
+     "aliases": [
+      "Nichimen Mirai",
+      "Izware Mirai"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alias Sketch",
+     "aliases": [
+      "Alias Sketch!",
+      "Sketch!"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Symbolics S-Geometry",
+     "aliases": [
+      "S-Geometry",
+      "S-Render"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:3D graphics software",
+     "path": "",
+     "why": "includes discontinued packages"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Autodesk products",
+     "path": "",
+     "why": "includes discontinued Autodesk 3D tools"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_3D_computer_graphics_software",
+     "path": "",
+     "why": "includes discontinued packages"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

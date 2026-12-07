@@ -15,6 +15,24 @@ id: routing-protocol · domain: os-systems · status: approved
 - EIGRP | Enhanced Interior Gateway Routing Protocol | Enhanced IGRP (auto)
 - OSPFv3 (auto)
 
+## Memory leak
+- CTP (auto)
+- SCION (auto)
+
+## Race condition
+- ADMR (auto)
+- AMRIS (auto)
+- ARA (auto)
+- CAMP (auto)
+- CEDAR (auto)
+- Hierarchical State Routing (auto)
+- LANMAR (auto)
+- PARO (auto)
+- RDMAR (auto)
+- PIM-SSM (auto)
+- AMRoute (auto)
+- GeoGRID (auto)
+
 ## Heisenbug
 - HSLS | Hazy Sighted Link State Routing Protocol (auto)
 - BGMP | Border Gateway Multicast Protocol (auto)
@@ -84,10 +102,18 @@ id: routing-protocol · domain: os-systems · status: approved
 - Babel | Babel (protocol) | Babel protocol | Babel routing protocol (auto)
 - RTMP | Routing Table Maintenance Protocol (auto)
 - Collection Tree Protocol (auto)
+- IARP (auto)
+- IERP (auto)
+- MCEDAR (auto)
+- GeoTORA (auto)
+- Terminode Routing (auto)
 
 ## Bit Flip
 - DCN Hello
   note: David Mills' HELLO protocol (RFC 891) ran on the Fuzzball routers of the original 1986 NSFNET backbone, routing by measured delay using the routers' synchronised clocks.
 
 ## Inbox
-- PIM-SSM (suggested: race)
+- DART (Dynamic Address RouTing) | DART (suggested: heisenbug)
+- DSDV (Destination-Sequenced Distance-Vector) | Destination Sequence Distance Vector (suggested: leak)
+- GSR (Global State Routing) | GSR (suggested: race)
+- HARP (Hybrid Ad-hoc Routing Protocol) | HARP (suggested: race)

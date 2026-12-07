@@ -1,0 +1,163 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## cpu-socket · Name a CPU socket
+- 21064A · ×1
+- 21164A · ×1
+- 21264A · ×1
+- AM4 chipsets · ×1
+- AM5 chipsets · ×1
+- AMD · ×1
+- AMD APUs · ×1
+- AMD chipsets · ×1
+- AMD sockets · ×1
+- ATI chipsets · ×1
+- Alder Lake · ×1
+- Alpha · ×1
+- Arrow Lake · ×1
+- Athlon · ×1
+- Athlon 64 · ×1
+- Athlon 64 FX · ×1
+- Athlon 64 X2 · ×1
+- Athlon II · ×1
+- Athlon MP · ×1
+- Athlon X2 · ×1
+- Athlon XP · ×1
+- Athlon XP-M · ×1
+- Bristol Ridge · ×1
+- C3 · ×1
+- CPU socket · ×1
+- CPU sockets · ×1
+- Celeron · ×1
+- Celeron D · ×1
+- Celeron M · ×1
+- Coffee Lake · ×1
+- Comet Lake · ×1
+- Cooper Lake · ×1
+- Core 2 Duo · ×1
+- Core 2 Quad · ×1
+- Core Duo · ×1
+- Core Solo · ×1
+- Cyrix · ×1
+- Cyrix III · ×1
+- DIP · ×1
+- DMI · ×1
+- Daughter Card · ×1
+- Desktop sockets · ×1
+- Duron · ×1
+- Emerald Rapids · ×1
+- Epyc Genoa · ×1
+- Epyc Siena · ×1
+- FL1 · ×1
+- FP4 · ×1
+- FP5 · ×1
+- FP6 · ×1
+- FP7 · ×1
+- FP8 · ×1
+- FT4 · ×1
+- FT5 · ×1
+- FX Vishera · ×1
+- FX Zambezi · ×1
+- G3 · ×1
+- Granite Rapids · ×1
+- HP · ×1
+- Haswell · ×1
+- Haswell Refresh · ×1
+- IDT · ×1
+- ISAs · ×1
+- Ice Lake-SP · ×1
+- Intel · ×1
+- Itanium · ×1
+- Itanium 2 · ×1
+- Ivy Bridge · ×1
+- Ivy Bridge-E · ×1
+- K5 · ×1
+- K6 · ×1
+- K6-2 · ×1
+- K6-III · ×1
+- Kabini · ×1
+- Kaby Lake · ×1
+- Kaveri · ×1
+- LGA · ×1
+- Laptops · ×1
+- MII · ×1
+- Meteor Lake · ×1
+- Milan · ×1
+- Mobile Celeron · ×1
+- Mobile sockets · ×1
+- Naples · ×1
+- Nehalem · ×1
+- NexGen · ×1
+- Nx586 · ×1
+- Opteron · ×1
+- Other packages · ×1
+- PA-8800 · ×1
+- PA-8900 · ×1
+- PCIe · ×1
+- PGA · ×1
+- PGA Sockets · ×1
+- PGA132 · ×1
+- PGA168 · ×1
+- PGA68 · ×1
+- PGAs · ×1
+- PLCC · ×1
+- Pentium · ×1
+- Pentium 4 · ×1
+- Pentium 4 EE · ×1
+- Pentium 4 M · ×1
+- Pentium D · ×1
+- Pentium II · ×1
+- Pentium II Xeon · ×1
+- Pentium III · ×1
+- Pentium M · ×1
+- Pentium MMX · ×1
+- Pentium Pro · ×1
+- Pentium XE · ×1
+- Phenom · ×1
+- Phenom II · ×1
+- Picasso 12nm · ×1
+- Raptor Lake · ×1
+- Rise · ×1
+- Rocket Lake · ×1
+- Rome · ×1
+- Ryzen · ×1
+- S1 · ×1
+- SP4 · ×1
+- Sandy Bridge · ×1
+- Sandy Bridge-E · ×1
+- Sapphire Rapids · ×1
+- Sempron · ×1
+- Server sockets · ×1
+- Sierra Forest · ×1
+- Skylake · ×1
+- Slot · ×1
+- Socket 1207FX · ×1
+- Socket 288 · ×1
+- Socket 431 · ×1
+- Socket 499 · ×1
+- Socket 587 · ×1
+- Socket B2 · ×1
+- Socket H · ×1
+- Socket H2 · ×1
+- Socket H3 · ×1
+- Socket H4 · ×1
+- Socket L · ×1
+- Socket LS · ×1
+- Socket N · ×1
+- Socket R · ×1
+- Socket R4 · ×1
+- Socket name · ×1
+- TR4 chipsets · ×1
+- Turion 64 · ×1
+- Turion 64 X2 · ×1
+- VIA · ×1
+- WinChip · ×1
+- Xeon · ×1
+- Xeon Phi · ×1
+- Xeon processors · ×1
+- mP6 · ×1
+- rPGA · ×1
+- rPGA 946B/947 · ×1
+- rPGA 988A · ×1
+- sTR5 chipsets · ×1
+- sTRX4 chipsets · ×1
+- sWRX8 chipsets · ×1

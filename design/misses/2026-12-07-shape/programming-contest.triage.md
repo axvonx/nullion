@@ -1,0 +1,263 @@
+# Missed-guess triage: programming-contest.md (2026-12-07)
+
+## programming-contest · Name a programming contest or online judge (not a national or regional olympiad)
+
+- AC 2333 (×1): **to the Inbox** (judge unsure) as AC 2333 (heisenbug): Unrecognised; it may be a problem ID rather than a named judge or contest.
+- Actions CI/CD and automation (×1): not an answer: A GitHub product page heading, not a contest or judge.
+- Awesome Programming Competitions (×1): not an answer: A curated list of contests, not a contest or judge itself.
+- Awesome Programming Competitions Traditional (×1): not an answer: A curated list of contests, not a contest or judge itself.
+- BNU OJ (×1): **to the Inbox** as BNU OJ (race): Beijing Normal University Online Judge, a real named online judge.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A GitHub product page heading, not a contest or judge.
+- Build Build with Copilot (×1): not an answer: A GitHub Copilot page heading, not a contest or judge.
+- Build with Copilot (×1): not an answer: A GitHub Copilot page heading, not a contest or judge.
+- Business insights (×1): not an answer: Generic website navigation text, not a contest or judge.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a contest or judge.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a contest or judge.
+- CC-BY-4.0 license (×1): not an answer: A software licence, not a contest or judge.
+- CONTRIBUTING (×1): not an answer: A generic repository file name, not a contest or judge.
+- Category:Hackathons (×1): not an answer: A wiki category page, not a contest or judge.
+- Code Quality Quality analysis (×1): not an answer: A GitHub product page heading, not a contest or judge.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub product page heading, not a contest or judge.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product, not a contest or judge.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub Copilot page heading, not a contest or judge.
+- Customer Stories (×1): not an answer: Website navigation text, not a contest or judge.
+- Customer support (×1): not an answer: Website navigation text, not a contest or judge.
+- Customize Copilot (×1): not an answer: A GitHub Copilot page heading, not a contest or judge.
+- Developer articles (×1): not an answer: Website navigation text, not a contest or judge.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a contest or judge.
+- Do not share my personal information (×1): not an answer: Page text, not a contest or judge.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website marketing text, not a contest or judge.
+- Events & webinars (×1): not an answer: Website navigation text, not a contest or judge.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a contest or judge.
+- Financial services (×1): not an answer: Generic industry term, not a contest.
+- Fork 5 (×1): not an answer: GitHub UI text, not a contest or judge.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, not a contest or judge.
+- GitHub Repository hosting (×1): not an answer: Code hosting service, not a programming contest or online judge.
+- HIT ACM/ICPC (×1): not an answer: A university team name (Harbin Institute of Technology), not an international contest.
+- Online judges (×1): not an answer: Generic category, not a named instance.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: GitHub support plan text, not a contest or judge.
+- Report repository (×1): not an answer: GitHub UI text, not a contest or judge.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a contest or judge.
+- SPOJ PL (×1): the model's name 'SPOJ' is already in the bank: Sphere Online Judge (SPOJ), a named online judge; the PL suffix denotes a language variant.
+- SPOJ [ 17 ] (×1): the model's name 'SPOJ' is already in the bank: Sphere Online Judge (SPOJ), a named online judge; the bracketed number is extraneous page text.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub product marketing text, not a contest or judge.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product marketing text, not a contest or judge.
+- Security and quality (×1): not an answer: Generic category, not a contest or judge.
+- See all industries (×1): not an answer: Website navigation text, not a contest or judge.
+- Sign up (×1): not an answer: Website button text, not a contest or judge.
+- Small and medium teams (×1): not an answer: Website marketing text, not a contest or judge.
+- Star 32 (×1): not an answer: GitHub UI text, not a contest or judge.
+- Support Customer support (×1): not an answer: Website navigation text, not a contest or judge.
+- algorithm (×1): not an answer: Generic concept, not a contest or judge.
+- algorithmic game theory (×1): not an answer: Research field, not a contest or judge.
+- artificial intelligence (×1): not an answer: Generic field, not a contest or judge.
+- artur.laskowski@cs.put.poznan.pl (×1): not an answer: An email address for a person, not a contest or judge.
+- awesome-programming-competitions (×1): not an answer: This is a curated GitHub list of competitions, not a contest, judge or practice site.
+- combinatorics (×1): not an answer: A branch of mathematics, not a contest or judge.
+- computational geometry (×1): not an answer: A field of study, not a contest or judge.
+- computational math (×1): not an answer: A generic field of study, not a contest or judge.
+- computer programs (×1): not an answer: A generic term, not a named contest or judge.
+- computer science (×1): not an answer: A discipline, not a contest or judge.
+- constraint programming (×1): not an answer: A programming paradigm, not a contest or judge.
+- discrete mathematics (×1): not an answer: A branch of mathematics, not a contest or judge.
+- edufyme (×1): **to the Inbox** (judge unsure) as Edufyme (heisenbug): I do not recognise this as a programming judge or contest, so it needs review.
+- http://acdream.info/ (×1): the model's name 'ACdream' is already in the bank: ACdream is a real online judge with open problem archives and contests.
+- http://acm.cs.nthu.edu.tw/ (×1): **to the Inbox** as NTHU Online Judge (heisenbug): A real university online judge at National Tsing Hua University.
+- http://acm.csie.ntu.edu.tw/ntujudge/index.php (×1): **to the Inbox** as NTU Judge (heisenbug): A real university online judge run by National Taiwan University.
+- http://acm.fzu.edu.cn/ (×1): **to the Inbox** as FZU Online Judge (heisenbug): A real online judge run by Fuzhou University.
+- http://acm.hit.edu.cn/hoj (×1): **to the Inbox** as HOJ (race): HOJ is the HIT Online Judge from Harbin Institute of Technology.
+- http://acm.hust.edu.cn/ (×1): **to the Inbox** as HUST Online Judge (heisenbug): A real online judge run by Huazhong University of Science and Technology.
+- http://acm.mipt.ru/judge (×1): **to the Inbox** as MIPT Judge (heisenbug): A real online judge run by the Moscow Institute of Physics and Technology.
+- http://acm.petrsu.ru (×1): **to the Inbox** as Petrozavodsk State University Judge (heisenbug): A real online judge run by Petrozavodsk State University, linked to the Petrozavodsk camp.
+- http://acm.timus.ru/ (×1): the model's name 'Timus Online Judge' is **in the Inbox only: still rejected in play**: Timus is a well-known online judge with international problem archives and contests.
+- http://acm.tju.edu.cn/toj/ (×1): **to the Inbox** as TOJ (heisenbug): A real online judge run by Tianjin University.
+- http://acm.uestc.edu.cn (×1): **to the Inbox** as UESTC Online Judge (heisenbug): A real online judge run by the University of Electronic Science and Technology of China.
+- http://codeforces.com/ (×1): the model's name 'Codeforces' is already in the bank: Codeforces is a widely known international contest platform and online judge.
+- http://codepad.org/ (×1): not an answer: Codepad is an online compiler and pastebin, not a contest, judge or practice site.
+- http://codingbat.com/ (×1): the model's name 'CodingBat' is already in the bank: CodingBat is a well-known practice site for Java and Python coding exercises.
+- http://codio.com (×1): not an answer: Codio is a courseware and IDE platform for education, not a contest or judge.
+- http://coj.uci.cu/index.xhtml (×1): **to the Inbox** as COJ (heisenbug): A real online judge run by the Universidad de Ciencias Informáticas in Cuba.
+- http://cpp.sh/ (×1): not an answer: An online compiler and playground, not a contest or judge.
+- http://dbis-group.uni-muenster.de/projects/xlx/ (×1): **to the Inbox** (judge unsure) as dbis-group.uni-muenster.de/projects/xlx/ (heisenbug): Unfamiliar project page, possibly a database or XML tool rather than a contest.
+- http://dl.acm.org/citation.cfm?id=2541917.2541921 (×1): not an answer: An ACM Digital Library paper page, not a contest.
+- http://dl.acm.org/citation.cfm?id=2600239.2600241 (×1): not an answer: An ACM Digital Library paper page, not a contest.
+- http://dreamchallenges.org/ (×1): not an answer: Biomedical prediction challenges, not a programming contest.
+- http://dsa.cs.tsinghua.edu.cn/oj/ (×1): **to the Inbox** (judge unsure) as Tsinghua DSA Online Judge (race): A university-run online judge, but its scope and international status are unclear.
+- http://e-olymp.com (×1): the model's name 'E-olymp' is already in the bank: A well-known international online judge and practice site.
+- http://en.cnki.com.cn/Article_en/CJFDTOTAL-CCYD2005S2046.htm (×1): not an answer: A CNKI journal article page, not a contest.
+- http://exercism.io (×1): the model's name 'Exercism' is already in the bank: A well-known programming practice platform.
+- http://hdl.handle.net/10553/9773 (×1): not an answer: A handle link to a repository record, not a contest.
+- http://hdl.handle.net/10902/3790 (×1): not an answer: A handle link to a repository record, not a contest.
+- http://herbert.tealang.info/problems.php (×1): **to the Inbox** (judge unsure) as herbert.tealang.info/problems.php (heisenbug): An unrecognised problem list, possibly a small private judge.
+- http://ipsc.ksp.sk (×1): the model's name 'IPSC' is **in the Inbox only: still rejected in play**: The Internet Problem Solving Contest, an international programming contest.
+- http://judge.u-aizu.ac.jp/onlinejudge/ (×1): the model's name 'Aizu Online Judge' is already in the bank: A widely used online judge run by the University of Aizu.
+- http://leetcode.com/ (×1): the model's name 'LeetCode' is already in the bank: A widely known coding practice and contest platform.
+- http://lightoj.com (×1): the model's name 'LightOJ' is already in the bank: An international online judge with an active problem archive.
+- http://main.edu.pl (×1): not an answer: A Polish national contest system, which is excluded.
+- http://mlcomp.org/ (×1): not an answer: A machine learning competition platform, not a programming contest.
+- http://oa.upm.es/25765/ (×1): not an answer: A repository paper page, not a contest.
+- http://opc.iarcs.org.in/index.php/problems/ (×1): **to the Inbox** (judge unsure) as IARCS Online Programming Contest (race): An online contest from an Indian association, but it may be national in scope.
+- http://pl.spoj.com/ (×1): **to the Inbox** as SPOJ (Polish) (race): The Polish localisation of the Sphere Online Judge.
+- http://poj.org/ (×1): the model's name 'POJ' is **in the Inbox only: still rejected in play**: Peking University Online Judge, a well-known international judge.
+- http://programming.grids.cn/programming/ (×1): **to the Inbox** (judge unsure) as programming.grids.cn/programming/ (heisenbug): An unrecognised programming site that may be a contest or a practice page.
+- http://research.moodle.net/51/ (×1): not an answer: A Moodle research page, not a contest.
+- http://szkopul.edu.pl/ (×1): not an answer: The Polish national olympiad judge, which is excluded.
+- http://testmycode.github.io (×1): the model's name 'TestMyCode' is **in the Inbox only: still rejected in play**: I cannot confirm whether this is a contest or online judge rather than a course grading tool.
+- http://theaigames.com/ (×1): the model's name 'The AI Games' is already in the bank: International AI programming competition platform that runs multi-round bot contests.
+- http://tunedit.org/ (×1): **to the Inbox** as TunedIT (heisenbug): International platform hosting data-mining and algorithm programming challenges.
+- http://usaco.org (×1): not an answer: The USA Computing Olympiad is a national olympiad, which the prompt excludes.
+- http://uva.onlinejudge.org/ (×1): the model's name 'UVa Online Judge' is already in the bank: Well-known worldwide online judge with a large problem archive.
+- http://wcipeg.com/ (×1): **to the Inbox** as WCIPEG (heisenbug): Open online judge and practice site for informatics training, accessible worldwide.
+- http://web-cat.org/home (×1): not an answer: Automated grading system for student assignments, not a contest or online judge.
+- http://webcompiler.cloudapp.net/ (×1): not an answer: Generic online compiler demo, not a contest or judge.
+- http://wrap.warwick.ac.uk/60953/ (×1): not an answer: Warwick research archive item, which is page text rather than a contest.
+- http://www.azspcs.net/ (×1): **to the Inbox** (judge unsure) as AZSPCS (heisenbug): Appears to be an Arizona-based contest, which would be regional, and I cannot confirm it.
+- http://www.bnuoj.com/v3/index.php (×1): **to the Inbox** as BNU Online Judge (heisenbug): Beijing Normal University online judge and practice site open to international users.
+- http://www.checkio.org (×1): the model's name 'CheckiO' is already in the bank: Programming practice site with coding challenges and games.
+- http://www.codechef.com/ (×1): the model's name 'CodeChef' is already in the bank: Major international competitive programming platform running contests.
+- http://www.codehunt.com (×1): the model's name 'Code Hunt' is already in the bank: Microsoft coding puzzle platform that also ran programming contests.
+- http://www.codeskulptor.org/ (×1): not an answer: Browser-based Python IDE for education, not a contest or judge.
+- http://www.codewars.com (×1): the model's name 'Codewars' is already in the bank: Widely used programming practice site with coding kata.
+- http://www.codingame.com/start (×1): the model's name 'CodinGame' is already in the bank: International programming game and contest platform.
+- http://www.domjudge.org (×1): the model's name 'DOMjudge' is already in the bank: Contest-judging system used for ICPC-style programming contests.
+- http://www.kaggle.com (×1): the model's name 'Kaggle' is already in the bank: International data science and machine learning competition platform with coded submissions.
+- http://www.lydsy.com/JudgeOnline/ (×1): **to the Inbox** as Lydsy Online Judge (heisenbug): Chinese online judge (BZOJ) widely used for practice and contests.
+- http://www.mii.lt/olympiads_in_informatics/files/volume2.pdf (×1): not an answer: A PDF of olympiad material, which is page text rather than a contest.
+- http://www.olymp.krsu.edu.kg/GeneralProblemset.aspx (×1): not an answer: Regional university olympiad problem set, which the prompt excludes.
+- http://www.onlinecompiler.net/ (×1): not an answer: Generic online compiler, not a contest or judge.
+- http://www.openml.org/ (×1): not an answer: Machine learning dataset and experiment sharing platform, not a programming contest.
+- http://www.optil.io/ (×1): the model's name 'Optil.io' is already in the bank: International optimization programming contest platform.
+- http://www.pythonchallenge.com/ (×1): **to the Inbox** as Python Challenge (race): A named Python puzzle and practice site, a programming challenge rather than a contest or judge, but it fits the practice-site category.
+- http://www.spoj.com/ (×1): the model's name 'SPOJ' is already in the bank: Sphere Online Judge, a long-running practice online judge.
+- http://www.springer.com/us/book/9780387001630 (×1): not an answer: A Springer book page, not a contest or judge.
+- http://www.tutorialspoint.com/codingground.htm (×1): not an answer: Coding Ground is an online compiler and IDE, not a contest or judge.
+- https://a2oj.com/ (×1): **to the Inbox** as A2OJ (race): Ascii Arts Online Judge, a practice judge with problems sorted by difficulty.
+- https://ac.2333.moe/ (×1): **to the Inbox** (judge unsure) as https://ac.2333.moe/ (race): Possibly an online judge mirror, but I cannot confirm it.
+- https://adjule.pl/ (×1): **to the Inbox** (judge unsure) as Adjule (heisenbug): Possibly a Polish online judge, but I cannot confirm it.
+- https://books.google.co.uk/books?id=bAWqSQAACAAJ (×1): not an answer: A Google Books page, not a contest or judge.
+- https://cloudcoder.org/ (×1): the model's name 'CloudCoder' is already in the bank: Open-source web-based programming practice and autograding system.
+- https://code.google.com/codejam/ (×1): the model's name 'Google Code Jam' is already in the bank: Google's international programming contest series.
+- https://codeanywhere.com (×1): not an answer: A cloud IDE, not a contest or judge.
+- https://codeboard.io/ (×1): not an answer: A collaborative coding and interview tool, not a contest or judge.
+- https://codefights.com/ (×1): the model's name 'CodeFights' is **in the Inbox only: still rejected in play**: An online coding competition and practice platform, later CodeSignal.
+- https://codility.com (×1): the model's name 'Codility' is already in the bank: A coding test and practice platform with an automated judge.
+- https://dmoj.ca/problems/ (×1): the model's name 'DMOJ' is already in the bank: Modern Online Judge, a practice judge that also hosts contests.
+- https://doi.org/10.1002/asi.20281 (×1): not an answer: A DOI link to a research paper, not a contest or judge.
+- https://doi.org/10.1002/cae.21606 (×1): not an answer: A DOI link to a research paper, not a contest or judge.
+- https://doi.org/10.1002/spe.522 (×1): not an answer: A DOI link to a research paper, not a contest or judge.
+- https://doi.org/10.1007/978-1-4419-7997-1_7 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-319-08918-8_10 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-319-16012-2_6 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-540-78139-4_31 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-642-13529-3_4 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-642-20009-0_24 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-642-30126-1_106 (×1): not an answer: A DOI link to a book chapter, not a contest or judge.
+- https://doi.org/10.1007/978-3-642-40994-3_46 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1007/bf00402268 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1007/s00158-003-0368-6 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1007/s10951-014-0390-0 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/0167-6377 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/j.bushor.2016.03.008 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/j.engappai.2007.08.006 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/j.infsof.2008.09.009 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/j.protcy.2013.12.207 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1016/s0360-1315 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1038/clpt.2013.36 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1038/ng.1089 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1038/nrg.2016.69 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1080/08993400500150747 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1093/nar/gkv557 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/4235.585893 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/ICALT.2013.105 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/ITSIM.2010.5561488 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/TALE.2015.7386010 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/cie.2002.1186207 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/cine.2015.31 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/csci.2015.160 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/emeit.2011.6024016 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/icdmw.2010.56 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1109/ispass.2015.7095802 (×1): not an answer: A DOI link to a published paper, not a named programming contest or judge.
+- https://doi.org/10.1145/1163405.1163407 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/1517632.1517643 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/1597849.1384371 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/169073.169105 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/182107.182101 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/1930464.1930480 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2157136.2157267 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2181037.2181040 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2500499 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2676723.2677297 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2729094.2742607 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2795403.2795416 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2818052.2869098 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2818377 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2839509.2844616 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2858796.2858798 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/2964797.2964804 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/305786.305904 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/364914.364937 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1145/872757.872770 (×1): not an answer: A DOI link to an ACM paper, not the name of a contest or judge.
+- https://doi.org/10.1155/2013/320715 (×1): not an answer: A DOI link to a Hindawi journal article, not the name of a contest or judge.
+- https://doi.org/10.1186/1752-0509-4-s2-s1 (×1): not an answer: A DOI link to a BMC journal article, not the name of a contest or judge.
+- https://doi.org/10.1186/s12859-016-1237-9 (×1): not an answer: A DOI link to a BMC journal article, not the name of a contest or judge.
+- https://doi.org/10.1371/journal.pcbi.1004853 (×1): not an answer: A DOI link to a PLoS journal article, not the name of a contest or judge.
+- https://doi.org/10.1371/journal.pone.0145557 (×1): not an answer: A DOI link to a PLoS journal article, not the name of a contest or judge.
+- https://doi.org/10.1504/IJTEL.2013.059495 (×1): not an answer: A DOI for a journal paper, not a contest or judge.
+- https://doi.org/10.1504/ejie.2012.051072 (×1): not an answer: A DOI for a journal paper, not a contest or judge.
+- https://doi.org/10.1515/fcds-2016-0004 (×1): not an answer: A DOI for a journal paper, not a contest or judge.
+- https://doi.org/10.19173/irrodl.v12i3.882 (×1): not an answer: A DOI for a journal article, not a contest or judge.
+- https://doi.org/10.19173/irrodl.v12i3.902 (×1): not an answer: A DOI for a journal article, not a contest or judge.
+- https://doi.org/10.2174/1574893610666150928193510 (×1): not an answer: A DOI for a journal article, not a contest or judge.
+- https://doi.org/10.4028/www.scientific.net/amm.490-491.1201 (×1): not an answer: A DOI for a conference or journal paper, not a contest or judge.
+- https://doi.org/10.4230/OASIcs.SLATE.2013.129 (×1): not an answer: A DOI for a workshop paper, not a contest or judge.
+- https://doi.org/10.5210/fm.v20i12.6143 (×1): not an answer: A DOI for a journal article, not a contest or judge.
+- https://doi.org/10.5220/0004842801760183 (×1): not an answer: A DOI for a conference paper, not a contest or judge.
+- https://github.com/Aalto-LeTech/a-plus/ (×1): not an answer: A course-management and automatic-assessment platform, not a contest or online judge.
+- https://github.com/hit-moodle/moodle-local_onlinejudge (×1): **to the Inbox** as moodle-local_onlinejudge (race): A named Moodle plugin that integrates an online judge, so it counts as a judging system.
+- https://github.com/sio2project (×1): the model's name 'SIO2' is already in the bank: SIO2 is an open-source contest-judging system, not tied to one national olympiad.
+- https://github.com/trampgeek/CodeRunner (×1): not an answer: A Moodle quiz plugin for automatic grading, not a contest or online judge.
+- https://icpc.baylor.edu/worldfinals/pdf/Factsheet.pdf (×1): the model's name 'ICPC World Finals' is already in the bank: The linked factsheet is for the ICPC World Finals, an international programming contest.
+- https://icpcarchive.ecs.baylor.edu (×1): **to the Inbox** as ICPC Live Archive (leak): The ICPC Live Archive is an international online judge hosting past ICPC problems.
+- https://ideone.com/ (×1): not an answer: An online compiler and paste site, not a contest or practice judge.
+- https://jutge.org/ (×1): the model's name 'Jutge.org' is already in the bank: Jutge.org is an international online judge and practice site from UPC.
+- https://leekwars.com/ (×1): not an answer: A programming battle game, not a contest or online judge.
+- https://library.iated.org/view/XAVIER2011COM (×1): not an answer: A conference paper record, not a contest or judge.
+- https://microcorruption.com (×1): not an answer: A reverse-engineering puzzle game, not a contest or online judge.
+- https://moodle.org/plugins/mod_vpl (×1): not an answer: A Moodle assessment plugin for courses, not a contest or online judge.
+- https://mooshak.dcc.fc.up.pt/ (×1): the model's name 'Mooshak' is already in the bank: Mooshak is a contest-judging system from the University of Porto.
+- https://noj.io/ (×1): **to the Inbox** (judge unsure) as NOJ (heisenbug): I do not recognise this online judge well enough to be sure.
+- https://projecteuler.net/ (×1): the model's name 'Project Euler' is already in the bank: Project Euler is a well-known international practice site of programming and maths problems.
+- https://qualified.io/ (×1): **to the Inbox** (judge unsure) as Qualified (heisenbug): Possibly a coding assessment or contest platform, but I cannot confirm it runs programming contests.
+- https://racso.lsi.upc.edu/juez/ (×1): **to the Inbox** (judge unsure) as RACSO Juez (heisenbug): A UPC judge site that may serve only regional contests, which are excluded.
+- https://sourceforge.net/projects/cobalt/ (×1): **to the Inbox** (judge unsure) as Cobalt (heisenbug): A SourceForge project page, and I cannot tell whether it is a contest or judge system.
+- https://www.ceeol.com/search/article-detail?id=151841 (×1): not an answer: A CEEOL article record, which is an academic database page and not a contest.
+- https://www.ceeol.com/search/article-detail?id=151845 (×1): not an answer: A CEEOL article record, which is an academic database page and not a contest.
+- https://www.ceeol.com/search/article-detail?id=151850 (×1): not an answer: A CEEOL article record, which is an academic database page and not a contest.
+- https://www.codecademy.com/ (×1): not an answer: A learning platform for coding courses, not a contest or online judge.
+- https://www.codeeval.com/ (×1): the model's name 'CodeEval' is already in the bank: A former online coding challenge and judging platform that ran programming contests.
+- https://www.crowdanalytix.com/ (×1): **to the Inbox** (judge unsure) as CrowdANALYTIX (race): Runs data science challenges that may not count as programming contests.
+- https://www.facebook.com/hackercup (×1): the model's name 'Facebook Hacker Cup' is already in the bank: An international programming contest run by Facebook (Meta).
+- https://www.hackerearth.com/ (×1): the model's name 'HackerEarth' is already in the bank: An online platform hosting programming contests and practice problems.
+- https://www.hackerrank.com (×1): the model's name 'HackerRank' is already in the bank: A widely used online judge and contest platform for programming challenges.
+- https://www.teddyonlinejudge.net/ (×1): **to the Inbox** (judge unsure) as https://www.teddyonlinejudge.net/ (heisenbug): Possibly a real online judge, but I do not recognise it well enough to confirm.
+- https://www.topcoder.com/community/data-science/ (×1): the model's name 'TopCoder' is already in the bank: TopCoder is a well-known international competitive programming contest platform.
+- https://www.urionlinejudge.com.br/judge/login (×1): the model's name 'URI Online Judge' is already in the bank: URI Online Judge is a named practice online judge, not an olympiad.
+- jan.badura@cs.put.poznan.pl (×1): not an answer: An email address, not a contest or judge.
+- kata (×1): not an answer: A generic term for a coding exercise, not a named contest or judge.
+- logical (×1): not an answer: An adjective, not a named contest or judge.
+- maciej.antczak@cs.put.poznan.pl (×1): not an answer: An email address, not a contest or judge.
+- macros (×1): not an answer: A programming feature, not a contest or judge.
+- mathematical problems (×1): not an answer: A generic description, not a named contest or judge.
+- multi-agent system (×1): not an answer: A concept in computing, not a contest or judge.
+- online (×1): not an answer: A generic word, not a named contest or judge.
+- program (×1): not an answer: A generic word, not a named contest or judge.
+- programming (×1): not an answer: A generic word, not a named contest or judge.
+- programming language (×1): not an answer: A programming language is not a contest or online judge.
+- puzzles (×1): not an answer: Generic word for puzzles, not a named contest or judge.
+- software developers (×1): not an answer: A profession, not a contest or judge.
+- software engineering (×1): not an answer: A discipline, not a contest or judge.
+- stipends (×1): not an answer: A payment type, not a contest or judge.
+- szymon.wasik@cs.put.poznan.pl (×1): not an answer: An email address, not a contest or judge.
+- tomasz.m.sternal@student.put.poznan.pl (×1): not an answer: An email address, not a contest or judge.
+- truell20 (×1): **to the Inbox** (judge unsure) as truell20 (heisenbug): Looks like a username or handle; I cannot tell whether it names a judge or practice site.
+- unreliable source? (×1): not an answer: A phrase or question, not a contest or judge.

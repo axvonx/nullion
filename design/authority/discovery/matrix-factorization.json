@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Matrix_decomposition",
+   "why": "The main Wikipedia overview of matrix decompositions, grouped by use. It covers LU, LUP, rank factorization, Cholesky, QR, eigendecomposition, Schur, real Schur, Hessenberg, complete orthogonal, SVD, polar, Sinkhorn normal form and more."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Matrix_decompositions",
+   "why": "A Wikipedia category listing about 25 matrix decomposition articles, with SVD as a subcategory. Good for finding names the overview page leaves out."
+  },
+  {
+   "url": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
+   "why": "Wolfram Language's official guide to matrix decompositions, grouped by purpose (linear equations, eigenproblems, integer matrices). Covers forms such as LU, Cholesky, QR, SVD, Schur, Jordan, Hessenberg, Smith and Hermite."
+  },
+  {
+   "url": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "why": "Julia's LinearAlgebra documentation. Its Matrix factorizations section has a table of factorization types such as LU, Cholesky, LDLt, BunchKaufman, QR, QRPivoted, LQ, Hessenberg, Eigen, Schur, generalized Schur, SVD and generalized SVD."
+  },
+  {
+   "url": "https://www.maths.tcd.ie/~domijank/lapack.pdf",
+   "why": "A LAPACK routine summary that maps naming suffixes to factorizations: LU, Cholesky, LDLT, QR/RQ/QL/LQ, Hessenberg reduction, Schur and SVD."
+  },
+  {
+   "url": "https://www.intel.com/content/www/us/en/docs/onemkl/developer-reference-fortran/2025-1/lapack-auxiliary-routines.html",
+   "why": "Intel's oneMKL LAPACK reference index. It lists LU, QR, Hessenberg and Schur routines, among others. This page is the auxiliary routines index, so the main computational routines sections are the better place to harvest from."
+  }
+ ]
+}

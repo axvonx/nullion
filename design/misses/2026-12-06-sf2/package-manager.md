@@ -1,0 +1,815 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## package-manager · Name a package manager
+- *nix · ×1
+- ABCL · ×1
+- ABS · ×1
+- ALIRE · ×1
+- APT-RPM · ×1
+- AUR · ×1
+- AUTHORS · ×1
+- About · ×1
+- Accrescent · ×1
+- Actions · ×1
+- Activity · ×1
+- Ada · ×1
+- Agda · ×1
+- Alcatraz · ×1
+- Alda · ×1
+- Alire · ×1
+- AlireCatalog · ×1
+- All Features · ×1
+- AllMooncakes · ×1
+- Allegro CL · ×1
+- Allmyapps · ×1
+- Alpine Linux · ×1
+- Amazon Appstore · ×1
+- Anaconda · ×1
+- Android · ×1
+- Ant · ×1
+- Antigen · ×1
+- App Store · ×1
+- App stores · ×1
+- AppImage · ×1
+- Apricot · ×1
+- Aptoide · ×1
+- Arc · ×1
+- Arcadia · ×1
+- Arch Linux · ×1
+- Arch/Artix · ×1
+- Artifact Keeper · ×1
+- Asset Store · ×1
+- Atom · ×1
+- Autopackage · ×1
+- BSD · ×1
+- BSD-2-Clause license · ×1
+- BUILD · ×1
+- Babashka · ×1
+- Bada · ×1
+- Bash · ×1
+- Bash-it · ×1
+- Beef · ×1
+- Bigloo · ×1
+- BiiCode · ×1
+- BitBake · ×1
+- Bitnami · ×1
+- Blog · ×1
+- Book · ×1
+- Boot · ×1
+- Bower · ×1
+- Brackets · ×1
+- Branches · ×1
+- Browse · ×1
+- Browserify · ×1
+- Build · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Buy · ×1
+- By Industry Healthcare · ×1
+- C · ×1
+- C++ · ×1
+- C/C++ · ×1
+- CLClojure · ×1
+- CLI · ×1
+- CLJSJS · ×1
+- CLasp · ×1
+- CMUCL · ×1
+- CMake · ×1
+- COBOL · ×1
+- CONTRIBUTING.md · ×1
+- CPM · ×1
+- CPMRepository · ×1
+- CRAN · ×1
+- CTAN · ×1
+- Cabal/Stack · ×1
+- Cafe Bazaar · ×1
+- Carbon · ×1
+- Carbonate · ×1
+- Carp · ×1
+- Carpentry · ×1
+- Cask · ×1
+- Category · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chapel · ×1
+- Chrome Web Store · ×1
+- ChromeOS · ×1
+- ChrysaLisp · ×1
+- Cisco Chez · ×1
+- Cisp · ×1
+- Clang · ×1
+- Clojerl · ×1
+- Clojure · ×1
+- Clojure Like · ×1
+- Clojure-CLR · ×1
+- ClojureRS · ×1
+- ClojureScript · ×1
+- Closh · ×1
+- Cloture · ×1
+- Cloudsmith · ×1
+- Clozure CL · ×1
+- Cluster · ×1
+- Cocoa · ×1
+- Code · ×1
+- CodeEdit · ×1
+- Collective Knowledge · ×1
+- Command-Line Interface · ×1
+- CommonLisp · ×1
+- Commons · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compile · ×1
+- Compiled · ×1
+- Component · ×1
+- Contact · ×1
+- Contributing · ×1
+- CookBook · ×1
+- Copr · ×1
+- Coprs · ×1
+- Core · ×1
+- Corman Lisp · ×1
+- Corral · ×1
+- Crystal · ×1
+- Crystalshards · ×1
+- CudaText · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cyclone · ×1
+- Cydia · ×1
+- Cygwin · ×1
+- DPM · ×1
+- DSi Shop · ×1
+- DUBPackages · ×1
+- DarkPackages · ×1
+- Dart · ×1
+- DeLi Linux · ×1
+- Debian · ×1
+- Debian / Ubuntu · ×1
+- Debian GNU/kFreeBSD · ×1
+- Delphi · ×1
+- Deno · ×1
+- Developer articles · ×1
+- Discord · ×1
+- Doc · ×1
+- Docker · ×1
+- Docker Hub · ×1
+- DockerHub · ×1
+- Docs · ×1
+- Documentation · ×1
+- Download · ×1
+- Dyon · ×1
+- ECL · ×1
+- EasyInstall · ×1
+- Eclipse · ×1
+- Elixir · ×1
+- Elm · ×1
+- ElmRepository · ×1
+- Elvish · ×1
+- Emacs · ×1
+- Enterprises · ×1
+- Enthought · ×1
+- Enthought Canopy · ×1
+- Erlang · ×1
+- Esy · ×1
+- Eta · ×1
+- EtaHackage · ×1
+- Etlas · ×1
+- Events & webinars · ×1
+- Everest · ×1
+- Example · ×1
+- Explore Trending repos · ×1
+- F# · ×1
+- F-Droid · ×1
+- F18 · ×1
+- FAKE · ×1
+- FPM · ×1
+- FPM Registry · ×1
+- FStar · ×1
+- Factor · ×1
+- Features · ×1
+- Fedora · ×1
+- Ferret · ×1
+- Fetlang · ×1
+- Financial services · ×1
+- Flix · ×1
+- Forge · ×1
+- Formulae · ×1
+- Fortran · ×1
+- Free and open-source · ×1
+- FreeBSD · ×1
+- FreePascal · ×1
+- Frege · ×1
+- Frontends · ×1
+- Frugalware · ×1
+- Funtoo Linux · ×1
+- Futhark · ×1
+- G95 · ×1
+- GANT · ×1
+- GCC · ×1
+- GITTER · ×1
+- GNU · ×1
+- GNU Guile · ×1
+- GNU/Linux · ×1
+- GNU/Linux Alpine Linux · ×1
+- GO.DEV · ×1
+- GUI · ×1
+- GameLisp · ×1
+- Games for Windows · ×1
+- Gaming console · ×1
+- General · ×1
+- Gentoo · ×1
+- Gentoo Linux · ×1
+- GetJar · ×1
+- Git · ×1
+- GitHub · ×1
+- GitHub Packages · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Gleam · ×1
+- Gluon · ×1
+- GnuCOBOL · ×1
+- Go · ×1
+- GoDoc · ×1
+- GoFish · ×1
+- GoboLinux · ×1
+- Google Play · ×1
+- GooglePlay · ×1
+- Government · ×1
+- Gradle · ×1
+- Grain · ×1
+- Groovy · ×1
+- Guide · ×1
+- Guile · ×1
+- Hackage · ×1
+- Hamler · ×1
+- Hare · ×1
+- HarmonyOS · ×1
+- Haskell · ×1
+- Haxe · ×1
+- HaxeRepository · ×1
+- Healthcare · ×1
+- Helm · ×1
+- HexRepository · ×1
+- Homepage · ×1
+- Hoogle · ×1
+- Horizon Store · ×1
+- Huawei AppGallery · ×1
+- Hunter · ×1
+- HunterPackages · ×1
+- Hy · ×1
+- HyREPL · ×1
+- IFC · ×1
+- INSTALL · ×1
+- IO · ×1
+- Idris · ×1
+- Illumos · ×1
+- Images · ×1
+- Incanter · ×1
+- Insights · ×1
+- Install · ×1
+- Installation · ×1
+- Integrations · ×1
+- IoT · ×1
+- Issues · ×1
+- Ivy · ×1
+- JSON · ×1
+- Jai · ×1
+- Jam · ×1
+- Jam Packages · ×1
+- Janet · ×1
+- Java · ×1
+- JavaScript · ×1
+- Javascript · ×1
+- JetBrains-IDE · ×1
+- Jfrog Artifactory · ×1
+- Joker · ×1
+- Joxa · ×1
+- Joyent · ×1
+- Julia · ×1
+- JuliaRepository · ×1
+- Kakoune · ×1
+- Kind · ×1
+- Kotlin · ×1
+- Kubernetes · ×1
+- LFE · ×1
+- LICENSE · ×1
+- LISP-1 · ×1
+- LISP-2 · ×1
+- LXC · ×1
+- LaTeX · ×1
+- Language-I · ×1
+- Language-II · ×1
+- Language-III · ×1
+- Language-IV · ×1
+- Leiningen · ×1
+- Lexers · ×1
+- Libraries · ×1
+- LibraryIndex · ×1
+- Libs · ×1
+- LightTable · ×1
+- Linux · ×1
+- Linux Standard Base · ×1
+- Linux package formats · ×1
+- LinuxDesktop · ×1
+- LispWorks · ×1
+- List · ×1
+- List Commons Category · ×1
+- Lua · ×1
+- LuaRocks · ×1
+- Lux · ×1
+- MAGIC · ×1
+- MCL · ×1
+- MCLIDE · ×1
+- MELPA · ×1
+- MIT Scheme · ×1
+- MKCL · ×1
+- MOCL · ×1
+- MSYS2 · ×1
+- MSYS2-packages · ×1
+- Mac App Store · ×1
+- MacPorts for macOS ; · ×1
+- Manage cookies · ×1
+- Manjaro · ×1
+- Manual · ×1
+- Manufacturing · ×1
+- Marketplace · ×1
+- Mason · ×1
+- Mason-Registry · ×1
+- Matsurika · ×1
+- Maven · ×1
+- MavenRepository · ×1
+- Meta Package Manager · ×1
+- Meteor · ×1
+- Mezzano · ×1
+- MicroEditor · ×1
+- MicroEmacs · ×1
+- MicroScheme · ×1
+- Microsoft · ×1
+- Microsoft Store · ×1
+- Mint · ×1
+- Mix · ×1
+- Mocl · ×1
+- Mono · ×1
+- Moonbit · ×1
+- Mozilla Add-ons · ×1
+- Multi-platform · ×1
+- MultiCore · ×1
+- Mun · ×1
+- Munki · ×1
+- NET · ×1
+- NET Framework · ×1
+- NPMRepo · ×1
+- NPMRepository · ×1
+- NSIS · ×1
+- Name · ×1
+- Nano · ×1
+- Nanobox · ×1
+- Necropolis · ×1
+- Neovim · ×1
+- NetBSD · ×1
+- Nim · ×1
+- NimRepository · ×1
+- Ninite · ×1
+- Nintendo eShop · ×1
+- NixOS · ×1
+- NixPackages · ×1
+- Node.js · ×1
+- NodeOS · ×1
+- Nodejs · ×1
+- Nonprofits · ×1
+- Nostrand · ×1
+- Notifications · ×1
+- NuGetPackages · ×1
+- NugetPackages · ×1
+- OCaml · ×1
+- OPAMRepository · ×1
+- OPM · ×1
+- Objc · ×1
+- Objective-C · ×1
+- Odin · ×1
+- Oh-my-zsh · ×1
+- Oil · ×1
+- Oil Shell · ×1
+- OmniOS · ×1
+- OniVim · ×1
+- OpenBSD · ×1
+- OpenCSW · ×1
+- OpenCobol · ×1
+- OpenDarwin · ×1
+- OpenIndiana · ×1
+- OpenPKG · ×1
+- OpenSUSE · ×1
+- OpenSolaris · ×1
+- Orca · ×1
+- Other · ×1
+- Overlays · ×1
+- Owl Lisp · ×1
+- PAR::Repository · ×1
+- PBI · ×1
+- PC-BSD · ×1
+- PEAR · ×1
+- PETget · ×1
+- PHP · ×1
+- PI · ×1
+- PISI · ×1
+- PPA · ×1
+- PPM · ×1
+- Package format · ×1
+- Package manager · ×1
+- Package managers · ×1
+- PackageControl · ×1
+- PackageRepo · ×1
+- Packages · ×1
+- Packagist · ×1
+- Pacstall · ×1
+- Paket · ×1
+- Pamac · ×1
+- Parcel · ×1
+- Pardus · ×1
+- Partners · ×1
+- Pascal · ×1
+- Pcakages · ×1
+- Perl · ×1
+- Perl package manager · ×1
+- Pharo · ×1
+- Phel · ×1
+- PicoLisp · ×1
+- PilOS · ×1
+- Pixie · ×1
+- PlatformaIO · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation Store · ×1
+- Plugin-Metadata · ×1
+- Plugins · ×1
+- Pocket lisp · ×1
+- Podman · ×1
+- Pony · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Private · ×1
+- ProGet · ×1
+- ProGet by Inedo · ×1
+- Projects · ×1
+- Projeny · ×1
+- Prolog · ×1
+- Pull requests · ×1
+- Puppet · ×1
+- PuppetForge · ×1
+- Puppy Package Manager · ×1
+- PureScript · ×1
+- Purely functional · ×1
+- Push Button Installer · ×1
+- PyPI · ×1
+- PyPy · ×1
+- Pyston · ×1
+- Python · ×1
+- QT · ×1
+- Qi · ×1
+- Qlot · ×1
+- QuickDocs · ×1
+- README · ×1
+- README.md · ×1
+- README.org · ×1
+- REAPER · ×1
+- ROS · ×1
+- ROS-Repository · ×1
+- Racket · ×1
+- Racket Chez · ×1
+- Racket Packages · ×1
+- Raku · ×1
+- Raven · ×1
+- Readme · ×1
+- Reapack · ×1
+- ReasonML · ×1
+- Red · ×1
+- Redex · ×1
+- Reference · ×1
+- Registry · ×1
+- Releases · ×1
+- Reload · ×1
+- RepoFlow · ×1
+- Report repository · ×1
+- Repos · ×1
+- Resource center · ×1
+- Rhine · ×1
+- Rocket · ×1
+- Roswell · ×1
+- Rubinius · ×1
+- Ruby · ×1
+- Rubygems Repo · ×1
+- RuckZuck · ×1
+- Rust · ×1
+- Rust's · ×1
+- Rustly · ×1
+- SBCL · ×1
+- SBT · ×1
+- SDKMAN · ×1
+- SLisp · ×1
+- SML · ×1
+- SMP/E · ×1
+- STYLE · ×1
+- SWI · ×1
+- Sabayon · ×1
+- Sabayon Linux · ×1
+- Samsung Galaxy Store · ×1
+- Savi · ×1
+- Scala · ×1
+- Scheme · ×1
+- Scieneer CL · ×1
+- Scoop Package Manager · ×1
+- ScoopBucket · ×1
+- Search · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- SettingsUp · ×1
+- Shards · ×1
+- Shen · ×1
+- Simply · ×1
+- SimplyPackages · ×1
+- Skip · ×1
+- Skip to content · ×1
+- Slackware · ×1
+- SlatStack · ×1
+- SliTaz GNU/Linux · ×1
+- SlideME · ×1
+- Small and medium teams · ×1
+- Smalltalk · ×1
+- SmalltalkHub · ×1
+- SmartOS · ×1
+- SnapCraft · ×1
+- Snippets · ×1
+- Solaris · ×1
+- Solus · ×1
+- Sorcery · ×1
+- Sourcemage GNU/Linux · ×1
+- SpatialOS · ×1
+- Stack · ×1
+- Stackage · ×1
+- Star 205 · ×1
+- Startups · ×1
+- Status · ×1
+- Steam · ×1
+- Store · ×1
+- Sublime · ×1
+- SunOS · ×1
+- Swift · ×1
+- Symbolics Lisp Machine · ×1
+- SysV · ×1
+- Tags · ×1
+- Tazpkg · ×1
+- TeX · ×1
+- TeX Live · ×1
+- TeXmacs · ×1
+- Terms · ×1
+- Terra · ×1
+- TextMate · ×1
+- Themes · ×1
+- TimL · ×1
+- Tizen · ×1
+- Toccata · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trizen · ×1
+- Trust Center · ×1
+- Tutorial · ×1
+- USAGE · ×1
+- Ubisoft · ×1
+- Ubuntu · ×1
+- Ubuntu Software Center · ×1
+- Uncompiled · ×1
+- Uninstaller · ×1
+- Unison · ×1
+- Unity3D · ×1
+- UnityHub · ×1
+- Universal · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Upkg · ×1
+- Uplay · ×1
+- VPM · ×1
+- VS · ×1
+- VSCode · ×1
+- Valve · ×1
+- Verona · ×1
+- View all files · ×1
+- Vim · ×1
+- Visual Studio · ×1
+- VisualStudio · ×1
+- Vocabularyindex · ×1
+- Void Linux · ×1
+- Vundle.vim · ×1
+- WAPT · ×1
+- Web · ×1
+- Web browsers · ×1
+- Why GitHub · ×1
+- Wii Shop Channel · ×1
+- Wiki · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 10 Mobile · ×1
+- Windows 11 · ×1
+- Windows 7 · ×1
+- Windows Mobile · ×1
+- Windows NT · ×1
+- Windows Phone · ×1
+- Windows Phone Store · ×1
+- Windows Store · ×1
+- Wisp · ×1
+- WordPress · ×1
+- XPInstall · ×1
+- XPM · ×1
+- Xamarin · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox Games Store · ×1
+- Xbox Live · ×1
+- Xbox One · ×1
+- Xcode · ×1
+- XiEditor · ×1
+- YaloOS · ×1
+- YarnRepo · ×1
+- Yellow Dog Linux · ×1
+- ZYpp · ×1
+- Zed · ×1
+- Zenwalk · ×1
+- ZetZ · ×1
+- Zig · ×1
+- alpinelinux · ×1
+- anaconda.org · ×1
+- apk-tools · ×1
+- apm · ×1
+- apt-build · ×1
+- apt-cyg · ×1
+- apt-get · ×1
+- artifacthub.io · ×1
+- asdf-vm · ×1
+- basalt · ×1
+- bash · ×1
+- basher · ×1
+- binary · ×1
+- bower.io · ×1
+- bpkg · ×1
+- bpkg.sh · ×1
+- bpm · ×1
+- bun · ×1
+- clib · ×1
+- clj · ×1
+- clojars · ×1
+- clojars.org · ×1
+- cocoapods.org · ×1
+- code.dlang.org · ×1
+- compiled · ×1
+- conan.io · ×1
+- conda-forge.org · ×1
+- containers · ×1
+- course · ×1
+- crate · ×1
+- crates.io · ×1
+- ctan.org · ×1
+- debian · ×1
+- deno · ×1
+- deno.land · ×1
+- dep · ×1
+- distributions · ×1
+- doc · ×1
+- docker · ×1
+- dotnet · ×1
+- dselect · ×1
+- duo · ×1
+- ecosyste.ms · ×1
+- edge · ×1
+- elm-get · ×1
+- elpa.gnu.org · ×1
+- elpa.nongnu.org · ×1
+- emerge · ×1
+- equo · ×1
+- executables · ×1
+- f-droid.org · ×1
+- format · ×1
+- fpm · ×1
+- free and open-source · ×1
+- freebsd · ×1
+- gem.coop · ×1
+- gherkin · ×1
+- gimme · ×1
+- git · ×1
+- github · ×1
+- gleam · ×1
+- go.dev · ×1
+- groups · ×1
+- gvm · ×1
+- haxelib · ×1
+- hex.pm · ×1
+- hub.docker.com · ×1
+- huggingface.co · ×1
+- iOS · ×1
+- idris · ×1
+- illumos · ×1
+- imba · ×1
+- inqlude · ×1
+- install · ×1
+- jailbreak · ×1
+- jpm · ×1
+- jspm · ×1
+- juliahub.com · ×1
+- kerl · ×1
+- ki · ×1
+- lenv · ×1
+- link · ×1
+- list · ×1
+- llr · ×1
+- lumo · ×1
+- lunar · ×1
+- macOS · ×1
+- master · ×1
+- metacpan.org · ×1
+- more… · ×1
+- nREPL · ×1
+- ncurses · ×1
+- netpkg · ×1
+- newIDE · ×1
+- newLISP · ×1
+- nilsding · ×1
+- npmjs.org · ×1
+- nuget.org · ×1
+- nursery · ×1
+- nvm · ×1
+- ollama.com · ×1
+- opam.ocaml.org · ×1
+- open-vsx.org · ×1
+- openSUSE · ×1
+- openSUSE 's ZYpp · ×1
+- openbsd · ×1
+- pack.pl · ×1
+- packagist.org · ×1
+- pacm · ×1
+- paldo · ×1
+- parcel · ×1
+- pbi · ×1
+- phpbrew · ×1
+- phpenv · ×1
+- pkcon · ×1
+- pkgs · ×1
+- pkgtools · ×1
+- plug-in · ×1
+- ponyup · ×1
+- postmarketos · ×1
+- ppas · ×1
+- proprietary software · ×1
+- pub.dev · ×1
+- pyenv · ×1
+- pypi.org · ×1
+- qlot · ×1
+- raco · ×1
+- rbenv · ×1
+- rebar3 · ×1
+- repo.osgeo.org · ×1
+- repo1.maven.org · ×1
+- rosdep · ×1
+- rubygems.org · ×1
+- rustup · ×1
+- rvm · ×1
+- sage · ×1
+- sbt · ×1
+- slapt-get · ×1
+- smart · ×1
+- smlnj · ×1
+- snapcraft.io · ×1
+- snappy · ×1
+- spack.io · ×1
+- spatial · ×1
+- spm · ×1
+- src · ×1
+- swaret · ×1
+- swift · ×1
+- talking · ×1
+- tarball · ×1
+- tlmgr · ×1
+- ubuntu · ×1
+- uemacs · ×1
+- unstable · ×1
+- up2date · ×1
+- upm · ×1
+- upt · ×1
+- uscoket · ×1
+- v20.05 · ×1
+- v21.03 · ×1
+- v25.12 · ×1
+- v26.06 · ×1
+- v3.21 · ×1
+- v3.22 · ×1
+- v3.23 · ×1
+- v3.24 · ×1
+- vcpkg.io · ×1
+- vgo · ×1
+- webpack · ×1
+- wiki · ×1
+- win · ×1
+- winds · ×1
+- wpkg · ×1
+- z/OS · ×1
+- zef · ×1

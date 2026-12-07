@@ -165,3 +165,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Decisional linear assumption, Planted clique, XDH, co-DDH, NTRU.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 2.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:46 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Decisional Diffie–Hellman problem.
+- Folded into an existing answer as an alias (1): Computational Diffie–Hellman problem -> Diffie-Hellman problem.
+- Rejected to design/inbox-rejected/cryptographic-hardness-assumption.md: 7.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

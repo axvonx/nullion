@@ -1,0 +1,67 @@
+# Missed-guess triage: riscv-extension.md (2026-12-07)
+
+## riscv-extension · Name a RISC-V extension
+
+- 1%3A19.1.7-3 (×1): not an answer: A URL-encoded fragment, not an extension name.
+- About (×1): not an answer: Website navigation text, not an extension.
+- DEBSOURCES (×1): not an answer: A Debian source-code search service, not a RISC-V extension.
+- Documentation (×1): not an answer: Generic page text, not an extension.
+- GNU AGPLv3+ (×1): not an answer: A software license, not a RISC-V extension.
+- Git (×1): not an answer: A version control system, not a RISC-V extension.
+- Home (×1): not an answer: Website navigation text, not an extension.
+- PTS (×1): not an answer: The Debian Package Tracking System, not a RISC-V extension.
+- Search (×1): not an answer: Website navigation text, not an extension.
+- Skip Quicknav (×1): not an answer: Website accessibility link text, not an extension.
+- Stats (×1): not an answer: Website navigation text, not an extension.
+- The Debsources developers (×1): not an answer: Page credit text, not an extension.
+- VCS (×1): not an answer: An abbreviation for version control system, not a RISC-V extension.
+- area (×1): not an answer: A generic word, not an extension.
+- by page (×1): not an answer: Page text, not an extension.
+- copyright and licenses (×1): not an answer: Page text, not an extension.
+- docs (×1): not an answer: Generic page text, not an extension.
+- download (×1): not an answer: Generic page text, not an extension.
+- duplicates (×1): not an answer: Generic page text, not an extension.
+- file content (×1): not an answer: Generic page text, not an extension.
+- in suites (×1): not an answer: Page text, not an extension.
+- isa v20260120 (×1): not an answer: A dated RISC-V ISA manual release label, not an extension.
+- lib- (×1): not an answer: A fragment of a library name, not an extension.
+- lib1 (×1): not an answer: A generic library name, not a RISC-V extension.
+- lib2 (×1): not an answer: A generic library name, not a RISC-V extension.
+- lib3 (×1): not an answer: Not a RISC-V extension; 'lib' prefix names are software libraries, and this does not match any ISA extension name.
+- lib6 (×1): not an answer: Not a RISC-V extension; it matches no ISA extension name in the RISC-V specifications.
+- liba (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libb (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libc (×1): not an answer: Not a RISC-V extension; libc is the C standard library, not an ISA extension.
+- libd (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libe (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libf (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libg (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libh (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libi (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libj (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libk (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libl (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libm (×1): not an answer: Not a RISC-V extension; libm is the C math library, not an ISA extension.
+- libn (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libo (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libp (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libq (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libr (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libs (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libt (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libu (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libv (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libw (×1): not an answer: Not a RISC-V extension; it is not a single-letter or Z/S-prefixed ISA extension name.
+- libx (×1): not an answer: A generic placeholder name, not a RISC-V extension.
+- liby (×1): not an answer: A generic placeholder name, not a RISC-V extension.
+- libz (×1): not an answer: The name of a zlib-style library, not a RISC-V extension.
+- links (×1): not an answer: A text-mode web browser, not a RISC-V extension.
+- llvm (×1): not an answer: A compiler infrastructure project, not a RISC-V extension.
+- llvm-toolchain-19 (×1): not an answer: A Debian package name for an LLVM release, not a RISC-V extension.
+- parent folder (×1): not an answer: A generic filesystem term, not a RISC-V extension.
+- qa-debsources@lists.alioth.debian.org (×1): not an answer: A mailing list address, not a RISC-V extension.
+- rva20-rvi20-rva22 v1.0 (×1): not an answer: RVA20, RVI20 and RVA22 are RISC-V application profiles, not extensions.
+- rvb23 v1.0 (×1): not an answer: RVB23 is a RISC-V profile, not an extension.
+- size (×1): not an answer: A generic term (and a binutils tool), not a RISC-V extension.
+- sources (×1): not an answer: A generic term, not a RISC-V extension.
+- view license information (×1): not an answer: Page text from a UI or website, not a RISC-V extension.

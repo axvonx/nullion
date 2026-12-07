@@ -9,3 +9,13 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-05 (REVIEW-inbox.md, owner's yes)
 
 - Mouse (suggested: heisenbug) — Mouse is a programming language, not a parser generator.
+
+## 2026-12-07
+
+- Ragel (suggested: leak) — Ragel is a state-machine tool, explicitly out of scope.
+
+## 2026-12-07
+
+- Definite clause grammar (suggested: race) — Definite clause grammar is a formalism, not a named tool.
+- PEG (suggested: npe) — PEG is a formalism, not a tool.
+- PyParsing | https://github.com/pyparsing/pyparsing (suggested: leak) — pyparsing is a hand-written parser combinator library, explicitly out of scope.

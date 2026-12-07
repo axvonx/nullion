@@ -220,3 +220,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:58 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (35): IMHO, YMMV, FWIW, AFAIK, OTOH, TTYL, IKR, STFU, NVM, GTG, HMU, LMK, OP, TIL, AMA, ELI5, IIRC, FTFY, TFW, MFW, DAE, TIFU, GLHF, FTW, GGWP, LFG, FOMO, NGL, ICYMI, ISTG, TBT, GOAT, FR, LART, FYI.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/internet-acronym.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

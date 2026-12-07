@@ -1,0 +1,102 @@
+{
+ "greedisgood": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Warcraft III cheat code, from memory only; leak tier is plausible."
+ },
+ "thereisnospoon": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Warcraft III cheat code; the spec lists it at race tier."
+ },
+ "idclev": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Doom level-warp cheat, in the source registry. It is fairly well known among Doom players, so heisenbug is too deep."
+ },
+ "ABACABB": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Mortal Kombat Genesis blood code, a real button code. The spec lists it at heisenbug, deeper than leak."
+ },
+ "idbehold": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Doom powerup cheat, in the source registry. The suffix forms are variants of the same code. Npe is too common; leak fits better."
+ },
+ "DNSTUFF": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Duke Nukem 3D give-all cheat, from memory. Too obscure for npe."
+ },
+ "NARPAS SWORD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Kid Icarus password, from memory; deep tier fits."
+ },
+ "LEAVEMEALONE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "'leave me alone' is a spec example at heisenbug; leak is too shallow."
+ },
+ "JUSTIN BAILEY": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Metroid password, named in the accepts list. The spec places it at leak, not npe."
+ },
+ "THUGSTOOLS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GTA Vice City weapons cheat. It is widely known, so race is too deep."
+ },
+ "operation CWAL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "StarCraft cheat for fast build; the spec lists it at race."
+ },
+ "idchoppers": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Doom chainsaw cheat, in the source registry. Npe is too common."
+ },
+ "behindview": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Unreal console command used as a cheat; specialist tier fits."
+ },
+ "idclip": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Doom no-clip cheat, in the source registry; reasonably well known."
+ },
+ "aspirine": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the spec as a minor documented code; race fits."
+ },
+ "PANZER": {
+  "member": false,
+  "tier_ok": false,
+  "why": "No source, and I am not sure it is a documented cheat code."
+ },
+ "idmus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Doom music-change cheat, in the source registry; deep tier fits."
+ },
+ "whosyourdaddy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Warcraft III god-mode cheat. The spec lists it at race, but it is famous, so leak is acceptable."
+ },
+ "Konami Code": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article exists; the aliases are its literal button sequence. Off-by-one is right."
+ },
+ "black sheep wall": {
+  "member": true,
+  "tier_ok": true,
+  "why": "StarCraft map-reveal cheat; the spec lists it at leak."
+ }
+}

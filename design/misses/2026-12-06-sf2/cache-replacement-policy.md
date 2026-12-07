@@ -1,0 +1,116 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## cache-replacement-policy · Name a cache replacement policy
+- 1a1a11a · ×1
+- 3LCache · ×1
+- 998396M · ×1
+- ARM · ×1
+- About · ×1
+- Actions · ×1
+- Activity · ×1
+- Belady · ×1
+- BeladyCompute · ×1
+- BeladySize · ×1
+- Blog · ×1
+- Branches · ×1
+- Bélády · ×1
+- CDNs · ×1
+- CITATION.cff · ×1
+- CMakeLists.txt · ×1
+- CONTRIBUTING.md · ×1
+- Cache placement policies · ×1
+- Cache-oblivious algorithm · ×1
+- Caching algorithm for flash/SSDs · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clock2QPlus · ×1
+- Code · ×1
+- Community · ×1
+- Contact · ×1
+- Contributing · ×1
+- DeepWiki · ×1
+- Definitions of various cache algorithms · ×1
+- Discussions · ×1
+- Distributed cache · ×1
+- Docs · ×1
+- Documentation · ×1
+- Enterprises · ×1
+- FAQ.md · ×1
+- FIFO-Merge · ×1
+- GLCache · ×1
+- Government · ×1
+- Healthcare · ×1
+- Hyperbolic · ×1
+- I/O · ×1
+- ICN · ×1
+- ISBN · ×1
+- ISSN · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intel · ×1
+- LCCN · ×1
+- LICENSE · ×1
+- LIRS caching algorithm · ×1
+- LRU-Prob · ×1
+- Learning augmented algorithms · ×1
+- Linux · ×1
+- Manufacturing · ×1
+- Merlin · ×1
+- Mithril · ×1
+- NOTICE · ×1
+- Name · ×1
+- Node.js · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OBL · ×1
+- OCLC · ×1
+- OL · ×1
+- OPT · ×1
+- OS/390 · ×1
+- PG · ×1
+- POSIX · ×1
+- Page replacement algorithm · ×1
+- Partners · ×1
+- PrefixSim · ×1
+- Pricing · ×1
+- Print · ×1
+- Privacy · ×1
+- Probabilistic · ×1
+- Projects · ×1
+- PyMimircache · ×1
+- Python · ×1
+- QD-LP · ×1
+- README · ×1
+- README.md · ×1
+- RandomTwo · ×1
+- Readme · ×1
+- Reload · ×1
+- S2CID · ×1
+- S4-FIFO · ×1
+- SECURITY.md · ×1
+- Security · ×1
+- Startups · ×1
+- Status · ×1
+- Tags · ×1
+- Terms · ×1
+- Training · ×1
+- TwoQ · ×1
+- VAX · ×1
+- arithmetic shift operators · ×1
+- cache · ×1
+- cmake · ×1
+- data · ×1
+- data/ · ×1
+- doc · ×1
+- example · ×1
+- github · ×1
+- lcp · ×1
+- libCacheSim · ×1
+- object-oriented programming · ×1
+- redis · ×1
+- scripts · ×1
+- test · ×1
+- the theoretically optimal page replacement algorithm · ×1
+- traceConv · ×1
+- trunk · ×1
+- vscode · ×1

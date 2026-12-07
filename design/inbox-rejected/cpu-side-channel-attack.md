@@ -5,3 +5,147 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - RAMBleed (suggested: race) — RAMBleed relies on Rowhammer bit flips and targets DRAM, which the scope excludes.
+
+## 2026-12-07
+
+- Barham et al (suggested: heisenbug) — Author citation, not an attack name.
+- Barresi et al (suggested: heisenbug) — Author citation, not an attack name.
+- Batina et al (suggested: heisenbug) — Author citation, not an attack name.
+- Baviskar et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bazm et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bechtel and Yun (suggested: heisenbug) — Author citation, not an attack name.
+- Bechtel et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bekaert et al (suggested: heisenbug) — Author citation, not an attack name.
+- Benelhaouare et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bernstein (suggested: leak) — Bare surname; not an attack name.
+- Bhattacharya and Mukhopadhyay (suggested: heisenbug) — Author citation, not an attack name.
+- Bhattacharya et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bhattacharyya et al (suggested: heisenbug) — Author citation, not an attack name.
+- Brier et al (suggested: heisenbug) — Author citation, not an attack name.
+- Briongos et al (suggested: heisenbug) — Author citation, not an attack name.
+- Bronchain et al (suggested: heisenbug) — Author citation, not an attack name.
+- Brotzman et al (suggested: heisenbug) — Author citation, not an attack name.
+- Butterworth et al (suggested: heisenbug) — Author citation, not an attack name.
+- Chiappetta et al (suggested: race) — Author citation, not an attack name
+- Cloosters et al (suggested: race) — Author citation, not an attack name
+- Deng et al (suggested: heisenbug) — Author citation, not an attack name
+- Dessouky et al (suggested: heisenbug) — Author citation, not an attack name
+- Deutsch et al (suggested: heisenbug) — Author citation, not an attack name
+- Dione et al (suggested: heisenbug) — Author citation, not an attack name
+- Disselkoen et al (suggested: heisenbug) — Author citation, not an attack name
+- Domnitser et al (suggested: heisenbug) — Author citation, not an attack name
+- Dong et al (suggested: heisenbug) — Author citation, not an attack name
+- Doychev and Köpf (suggested: heisenbug) — Author citation, not an attack name
+- Doychev et al (suggested: heisenbug) — Author citation, not an attack name
+- Dutta et al (suggested: heisenbug) — Author citation, not an attack name
+- Evtyushkin et al (suggested: race) — Author citation, not an attack name
+- Ferguson et al (suggested: heisenbug) — Author citation, not an attack name
+- Ferracci (suggested: heisenbug) — Surname citation, not an attack name
+- Fournaris et al (suggested: heisenbug) — Author citation, not an attack name
+- Frieslaar & Irwin (suggested: heisenbug) — Author citation, not an attack name
+- Frieslaar and Irwin (suggested: heisenbug) — Author citation, not an attack name
+- Frigo et al (suggested: race) — Author citation, not an attack name
+- Geng et al (suggested: race) — Author citation, not an attack name
+- Genkin et al (suggested: race) — Author citation, not an attack name
+- Giner et al (suggested: heisenbug) — Author citation, not an attack name
+- Godfrey and Zulkernine (suggested: heisenbug) — Author citation, not an attack name
+- Goubin (suggested: race) — Surname citation, not an attack name
+- Gras et al (suggested: race) — Author citation, not an attack name
+- Gruss et al (suggested: race) — Author citation, not an attack name
+- Guan et al (suggested: heisenbug) — Author citation, not an attack name
+- Guo et al (suggested: heisenbug) — Author citation, not an attack name
+- Heyszl et al (suggested: heisenbug) — Author citation, not an attack name
+- Hund et al (suggested: race) — Author citation, not an attack name
+- Hutter and Schmidt | Hutter & Schmidt (suggested: race) — Author citation, not an attack name
+- Ignatius et al (suggested: heisenbug) — Author citation, not an attack name
+- Irazoqui et al. | Irazoqui (suggested: leak) — Author citation, not an attack name
+- Islam et al (suggested: heisenbug) — Author citation, not an attack name
+- Jacob et al (suggested: heisenbug) — Author citation, not an attack name
+- Jiang et al (suggested: heisenbug) — Author citation, not an attack name
+- Jin et al (suggested: heisenbug) — Author citation, not an attack name
+- Karimi et al (suggested: heisenbug) — Author citation, not an attack name
+- Khasawneh et al (suggested: heisenbug) — Author citation, not an attack name
+- Kholoosi et al (suggested: heisenbug) — Author citation, not an attack name
+- Kim & Shin (suggested: heisenbug) — Author citation, not an attack name
+- Kim and Shin (suggested: heisenbug) — Author citation, not an attack name
+- Kim et al (suggested: heisenbug) — Author citation, not an attack name
+- Kinugawa et al (suggested: heisenbug) — Author citation, not an attack name
+- Kiriansky et al (suggested: heisenbug) — Author citation, not an attack name
+- Kong et al (suggested: heisenbug) — Author citation, not an attack name
+- Koruyeh et al (suggested: leak) — Author citation, not an attack name
+- Koschel et al (suggested: heisenbug) — Author citation, not an attack name
+- Kwong et al (suggested: heisenbug) — Author citation, not an attack name
+- Lee et al (suggested: leak) — Author citation, not an attack name
+- Lehman et al (suggested: heisenbug) — Author citation, not an attack name
+- Li et al (suggested: heisenbug) — Author citation, not an attack name
+- Liao et al (suggested: heisenbug) — Author citation, not an attack name
+- Lin et al (suggested: heisenbug) — Author citation, not an attack name
+- Lindemann and Fischer (suggested: heisenbug) — Author citation, not an attack name
+- Lindemann et al (suggested: heisenbug) — Author citation, not an attack name
+- Lipp et al (suggested: leak) — Author citation, not an attack name
+- Litchfield and Shahzad (suggested: heisenbug) — Author citation, not an attack name
+- Liu et al (suggested: heisenbug) — Author citation, not an attack name
+- Lou et al (suggested: heisenbug) — Author citation, not an attack name
+- Lungu et al (suggested: heisenbug) — Author citation, not an attack name
+- Lyu and Mishra (suggested: heisenbug) — Author citation, not an attack name
+- Mangard et al (suggested: race) — Author citation, not an attack name
+- Marazzi et al (suggested: heisenbug) — Author citation, not an attack name
+- Matsuo et al (suggested: race) — Author citation, not an attack name
+- Maurice (suggested: race) — Bare first name/author, not an attack name
+- Meltdown and Spectre (suggested: off-by-one) — Two attacks joined in one phrase, not a single answer
+- Moghimi et al (suggested: leak) — Author citation, not an attack name
+- Morel et al (suggested: heisenbug) — Author citation, not an attack name
+- Murdock et al (suggested: leak) — Author citation, not an attack name
+- Mustafa et al (suggested: heisenbug) — Author citation, not an attack name
+- Mutlu and Kim (suggested: leak) — Author citation, not an attack name
+- Mutlu et al (suggested: leak) — Author citation, not an attack name
+- Méndez Real and Salvador (suggested: heisenbug) — Author citation, not an attack name
+- Oleksenko et al (suggested: heisenbug) — Author citation, not an attack name
+- Olmos et al (suggested: heisenbug) — Author citation, not an attack name
+- Oren et al (suggested: leak) — Author citation, not an attack name
+- Orenbach et al (suggested: heisenbug) — Author citation, not an attack name
+- Raj and Dharanipragada (suggested: heisenbug) — Author citation, not an attack name
+- Sprabery et al (suggested: heisenbug) — Author citation, not an attack name
+- Sridhara et al (suggested: heisenbug) — Author citation, not an attack name
+- Srivastava et al (suggested: heisenbug) — Author citation, not an attack name
+- Strackx and Piessens (suggested: heisenbug) — Author citation, not an attack name
+- Su and Zeng (suggested: heisenbug) — Author citation, not an attack name
+- Suzaki et al (suggested: heisenbug) — Author citation, not an attack name
+- Tan et al (suggested: heisenbug) — Author citation, not an attack name
+- Tatar et al (suggested: heisenbug) — Author citation, not an attack name
+- Trujillo et al (suggested: heisenbug) — Author citation, not an attack name
+- Tsoupidi et al (suggested: heisenbug) — Author citation, not an attack name
+- Unterluggauer and Mangard (suggested: heisenbug) — Author citation, not an attack name
+- Unterluggauer et al (suggested: heisenbug) — Author citation, not an attack name
+- Van Bulck (suggested: race) — Author name, not an attack name
+- Van Bulck et al (suggested: race) — Author citation, not an attack name
+- Van Der Veen et al (suggested: heisenbug) — Author citation, not an attack name
+- Van Goethem et al (suggested: heisenbug) — Author citation, not an attack name
+- Van Schaik et al (suggested: race) — Author citation, not an attack name
+- Vanó-Garcıa and Marco-Gisbert (suggested: heisenbug) — Author citation, not an attack name
+- Varadarajan et al (suggested: race) — Author citation, not an attack name
+- Villanueva et al (suggested: race) — Author citation, not an attack name
+- Villanueva-Polanco (suggested: race) — Author name, not an attack name
+- Wang and Lee (suggested: race) — Author citation, not an attack name
+- Wang et al (suggested: race) — Author citation, not an attack name
+- Werner et al (suggested: race) — Author citation, not an attack name
+- Wetzels (suggested: race) — Author name, not an attack name
+- Wetzels et al (suggested: race) — Author citation, not an attack name
+- Wichelmann et al (suggested: race) — Author citation, not an attack name
+- Wicherski and Radocea (suggested: race) — Author citation, not an attack name
+- Won et al (suggested: race) — Author citation, not an attack name
+- Wu et al (suggested: race) — Author citation, not an attack name
+- Xiao & Ainsworth (suggested: race) — Author citation, not an attack name
+- Xiao and Ainsworth (suggested: race) — Author citation fragment, not an attack name.
+- Xu et al (suggested: race) — Author citation fragment, not an attack name.
+- Yan et al (suggested: race) — Author citation fragment, not an attack name.
+- Yoshioka and Akiyama (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Yoshioka et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Younis et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Yu et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- ZHAO (suggested: heisenbug) — Surname fragment, not an attack name.
+- Zhang and Reiter (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Zhang et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Zheng et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Zhou et al (suggested: heisenbug) — Author citation fragment, not an attack name.
+- Zimerman et al (suggested: heisenbug) — Author citation fragment, not an attack name.

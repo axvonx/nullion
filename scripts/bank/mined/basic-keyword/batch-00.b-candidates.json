@@ -1,0 +1,476 @@
+{
+ "basic-keyword": [
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "THEN",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "ELSE",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "GOTO",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Error-trapping with ONERR...GOTO and RESUME (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "DATA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DATA statements, with READ and RESTORE commands, for representing numerical and string values in quantity (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "READ",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "flexible read: RESTORE [line number] (Wikipedia page: Commodore BASIC (list entries))"
+  },
+  {
+   "name": "RESTORE",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "flexible read: RESTORE [line number] (Wikipedia page: Commodore BASIC (list entries))"
+  },
+  {
+   "name": "INPUT",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "joystick input (Wikipedia page: Commodore BASIC (list entries))"
+  },
+  {
+   "name": "GET",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "GET statement to detect a key press. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "PEEK",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PEEK command explicitly disabled over BASIC ROM locations above $C000 (Wikipedia page: Commodore BASIC (list entries))"
+  },
+  {
+   "name": "CHR$",
+   "aliases": [
+    "CHR"
+   ],
+   "judge": "leak",
+   "evidence": "CHR$, STR$, and VAL functions for converting between string and numeric types (both languages did have the ASC function) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "STR$",
+   "aliases": [
+    "STR"
+   ],
+   "judge": "leak",
+   "evidence": "CHR$, STR$, and VAL functions for converting between string and numeric types (both languages did have the ASC function) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "VAL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHR$, STR$, and VAL functions for converting between string and numeric types (both languages did have the ASC function) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "ASC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "CHR$, STR$, and VAL functions for converting between string and numeric types (both languages did have the ASC function) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "INSTR",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "INSTR (search for a substring in a string) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "INKEY$",
+   "aliases": [
+    "INKEY"
+   ],
+   "judge": "race",
+   "evidence": "INKEY$ (check for a keypress without stopping the program; although a PEEK to location $C000 achieves this action) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "LPRINT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LPRINT (output to a printer instead of the screen) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "HOME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Licenses to home computer makers (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "CALL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Machine-routine shorthand call \"&\" (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Device response: WAIT (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "STORE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cassette tape storage of numerical arrays: STORE and RECALL (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "RECALL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cassette tape storage of numerical arrays: STORE and RECALL (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "DEL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Program-line deletion: DEL (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Subroutine aborting POP (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "TRACE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Execution tracking for debugging: TRACE and NOTRACE (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "NOTRACE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Execution tracking for debugging: TRACE and NOTRACE (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "HIMEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memory range control: HIMEM: and LOMEM (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "LOMEM",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Memory range control: HIMEM: and LOMEM (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "TAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The print-space function SPC() is listed among reserved words in the manual, but is not otherwise documented (the TAB() print-function is documented) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "SPC",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The print-space function SPC() is listed among reserved words in the manual, but is not otherwise documented (the TAB() print-function is documented) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "HTAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Screen-positioning: HTAB and VTAB (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "VTAB",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Screen-positioning: HTAB and VTAB (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "PDL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Functions PDL() to read the analog controllers, and SCRN() to read the low-resolution graphics screen (both accessing system ROM routines) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "SCRN",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Functions PDL() to read the analog controllers, and SCRN() to read the low-resolution graphics screen (both accessing system ROM routines) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "ONERR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Error-trapping with ONERR...GOTO and RESUME (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "INVERSE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Text-output control NORMAL, INVERSE, FLASH and SPEED= (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "FLASH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Text-output control NORMAL, INVERSE, FLASH and SPEED= (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "NORMAL",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Text-output control NORMAL, INVERSE, FLASH and SPEED= (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  {
+   "name": "CIRCLE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DRAW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "BOX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "PAINT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "SCALE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "COLOR",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "SSHAPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graphics block copy and logical operation with the existing graphical screen (SSHAPE and GSHAPE with OR, AND, XOR, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "GSHAPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Graphics block copy and logical operation with the existing graphical screen (SSHAPE and GSHAPE with OR, AND, XOR, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "SOUND",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "VOL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "PLAY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "TEMPO",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "ENVELOPE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "FILTER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DO",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Line crunching program lines do not require any spaces except between the line number and statement. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "LOOP",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "WHILE",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "EXIT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "JOY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Extended I/O commands for special features: JOY, function keys (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "STOP",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Debugging commands: STOP, CONT, TRON, TROFF, RESUME (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "CONT",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Debugging commands: STOP, CONT, TRON, TROFF, RESUME (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "TRON",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Debugging commands: STOP, CONT, TRON, TROFF, RESUME (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "TROFF",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Debugging commands: STOP, CONT, TRON, TROFF, RESUME (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "RESUME",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Debugging commands: STOP, CONT, TRON, TROFF, RESUME (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "WINDOW",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Extended handling of character screen: WINDOW (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "RENUMBER",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Support easier program development: RENUMBER, NEW, MONITOR, RREG (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "NEW",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Support easier program development: RENUMBER, NEW, MONITOR, RREG (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "MONITOR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Support easier program development: RENUMBER, NEW, MONITOR, RREG (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "RREG",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Support easier program development: RENUMBER, NEW, MONITOR, RREG (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DIRECTORY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DSAVE",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DLOAD",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "BACKUP",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "HEADER",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "SCRATCH",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "COLLECT",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  {
+   "name": "DVERIFY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  }
+ ],
+ "womm_candidates": [
+  "PEEK",
+  "INKEY$",
+  "WINDOW"
+ ],
+ "bitflip_candidates": [
+  "RREG",
+  "SCRN",
+  "SSHAPE"
+ ]
+}

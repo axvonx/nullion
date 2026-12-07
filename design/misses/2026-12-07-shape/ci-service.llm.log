@@ -1,0 +1,113 @@
+--- gemini call, 15s, exit 0, prompt 1587 chars, stdout 4422 chars
+ot a continuous integration service."},
+  {"guess": "CC0-1.0 license", "member": false, "name": "CC0-1.0 license", "tier": "off-by-one", "why": "Public domain dedication license, not a CI service."},
+  {"guess": "CDS", "member": true, "name": "CDS", "tier": "heisenbug", "why": "OVHcloud's open-source enterprise continuous integration and delivery platform (Continuous Delivery Service)."},
+  {"guess": "CVS", "member": false, "name": "CVS", "tier": "off-by-one", "why": "Concurrent Versions System is a version control system, not a CI service."},
+  {"guess": "Clippy Documentation", "member": false, "name": "Clippy Documentation", "tier": "off-by-one", "why": "Documentation for the Rust linter, not a CI service."},
+  {"guess": "Code Quality Quality analysis", "member": false, "name": "Code Quality Quality analysis", "tier": "off-by-one", "why": "Website navigation text, not a CI service."},
+  {"guess": "Code Security Vulnerability detection and remediation", "member": false, "name": "Code Security Vulnerability detection and remediation", "tier": "off-by-one", "why": "Website navigation text, not a CI service."},
+  {"guess": "Codespaces Cloud development environments", "member": false, "name": "Codespaces Cloud development environments", "tier": "off-by-one", "why": "Cloud development environment product, not a CI service."},
+  {"guess": "Community Forum", "member": false, "name": "Community Forum", "tier": "off-by-one", "why": "Generic website section, not a CI service."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1593 chars, stdout 4065 chars
+tion text, not a CI service."},
+  {"guess": "Explore Trending repos", "member": false, "name": "Explore Trending repos", "tier": null, "why": "GitHub navigation text, not a CI service."},
+  {"guess": "Feature flags", "member": false, "name": "Feature flags", "tier": null, "why": "A software release technique, not a CI service."},
+  {"guess": "Financial services", "member": false, "name": "Financial services", "tier": null, "why": "An industry category or navigation link, not a CI service."},
+  {"guess": "First 100 minutes per month for free", "member": false, "name": "First 100 minutes per month for free", "tier": null, "why": "Pricing tier text rather than a named CI service."},
+  {"guess": "Fork 5", "member": false, "name": "Fork 5", "tier": null, "why": "Repository UI text, not a CI service."},
+  {"guess": "Fork 59", "member": false, "name": "Fork 59", "tier": null, "why": "Repository UI text, not a CI service."},
+  {"guess": "Free for 1 container on Linux", "member": false, "name": "Free for 1 container on Linux", "tier": null, "why": "Pricing tier text rather than a named CI service."},
+  {"guess": "Free for 100 tests per month", "member": false, "name": "Free for 100 tests per month", "tier": null, "why": "Pricing tier text rather than a named CI service."},
+  {"guess": "Free for Open source and educational projects", "member": false, "name": "Free for Open source and educational projects", "tier": null, "why": "Pricing tier text rather than a named CI service."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1587 chars, stdout 4109 chars
+ "ISBN", "why": "A book identifier standard, not a continuous integration service."},
+  {"guess": "JetBrains YouTrack", "member": false, "name": "JetBrains YouTrack", "why": "An issue tracker and project management tool, not a continuous integration service."},
+  {"guess": "LICENSE", "member": false, "name": "LICENSE", "why": "A repository license file name, not a continuous integration service."},
+  {"guess": "List of build automation software", "member": false, "name": "List of build automation software", "why": "A Wikipedia list article title, not a continuous integration service."},
+  {"guess": "MIT", "member": false, "name": "MIT", "why": "A software license or university, not a continuous integration service."},
+  {"guess": "Manage cookies", "member": false, "name": "Manage cookies", "why": "A website privacy prompt, not a continuous integration service."},
+  {"guess": "Metadata", "member": false, "name": "Metadata", "why": "A generic data term, not a continuous integration service."},
+  {"guess": "NET", "member": false, "name": "NET", "why": "Not a named continuous integration service."},
+  {"guess": "OpenMake Software", "member": false, "name": "OpenMake Software", "why": "A software vendor name rather than a specific continuous integration service."},
+  {"guess": "OpenMake Software Meister", "member": true, "name": "OpenMake Meister", "tier": "heisenbug", "why": "Meister by OpenMake Software is a commercial build automation and continuous integration system."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1533 chars, stdout 4720 chars
+his refers to a website rather than a continuous integration service."},
+  {"guess": "Rustdoc JSON", "member": false, "name": "Rustdoc JSON", "tier": "off-by-one", "why": "Rustdoc JSON is a documentation output format, not a continuous integration service."},
+  {"guess": "SOAP", "member": false, "name": "SOAP", "tier": "off-by-one", "why": "SOAP is a messaging protocol, not a continuous integration service."},
+  {"guess": "Sail CI", "member": true, "name": "Sail CI", "tier": "heisenbug", "why": "Sail CI is a hosted continuous integration service."},
+  {"guess": "Secret Protection Secret scanning and leak prevention", "member": false, "name": "Secret Protection Secret scanning and leak prevention", "tier": "off-by-one", "why": "This is website marketing copy for secret scanning, not a continuous integration service."},
+  {"guess": "Secure Code Security Vulnerability detection and remediation", "member": false, "name": "Secure Code Security Vulnerability detection and remediation", "tier": "off-by-one", "why": "This is website marketing copy for security tooling, not a continuous integration service."},
+  {"guess": "Security and quality", "member": false, "name": "Security and quality", "tier": "off-by-one", "why": "This is website navigation text, not a continuous integration service."},
+  {"guess": "See all industries", "member": false, "name": "See all industries", "tier": "off-by-one", "why": "This is a website navigation link, not a continuous integration service."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1478 chars, stdout 4310 chars
+ice."},
+  {"guess": "Visual SourceSafe", "member": false, "name": "Visual SourceSafe", "tier": "", "why": "A legacy version control system, not a continuous integration service."},
+  {"guess": "Visual Studio Code", "member": false, "name": "Visual Studio Code", "tier": "", "why": "A source-code editor, not a continuous integration service."},
+  {"guess": "Why GitHub", "member": false, "name": "Why GitHub", "tier": "", "why": "Marketing navigation link rather than a continuous integration service."},
+  {"guess": "XMPP", "member": false, "name": "XMPP", "tier": "", "why": "A messaging protocol, not a continuous integration service."},
+  {"guess": "adding missing items", "member": false, "name": "adding missing items", "tier": "", "why": "A generic phrase rather than a named continuous integration service."},
+  {"guess": "awesome", "member": false, "name": "awesome", "tier": "", "why": "A generic word rather than a named continuous integration service."},
+  {"guess": "awesome-ci", "member": false, "name": "awesome-ci", "tier": "", "why": "A curated list of CI tools rather than a continuous integration service itself."},
+  {"guess": "awesome-ci Public Sponsor", "member": false, "name": "awesome-ci Public Sponsor", "tier": "", "why": "GitHub repository header UI text rather than a continuous integration service."},
+  {"guess": "batch script", "member": false, "name": "batch script", "tier": "", "why": "A scripting format rather than a named continuous integration service."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1452 chars, stdout 4101 chars
+g", "why": "A hosted continuous integration and delivery service."},
+  {"guess": "github", "member": false, "name": "github", "tier": "off-by-one", "why": "A code hosting platform; its CI service is GitHub Actions."},
+  {"guess": "gitignore", "member": false, "name": "gitignore", "tier": "off-by-one", "why": "A Git configuration file for ignoring files, not a CI service."},
+  {"guess": "https://github.com/cloudflightio/ci-info", "member": false, "name": "https://github.com/cloudflightio/ci-info", "tier": "off-by-one", "why": "A repository URL for a CI-detection library, not a CI service."},
+  {"guess": "https://github.com/hofstadter-io/cinful", "member": false, "name": "https://github.com/hofstadter-io/cinful", "tier": "off-by-one", "why": "A repository URL for a CI-detection library, not a CI service."},
+  {"guess": "https://github.com/sagiegurari/ci_info", "member": false, "name": "https://github.com/sagiegurari/ci_info", "tier": "off-by-one", "why": "A repository URL for a CI-detection crate, not a CI service."},
+  {"guess": "husky", "member": false, "name": "husky", "tier": "off-by-one", "why": "A Git hooks management tool, not a CI service."},
+  {"guess": "i686-pc-windows-msvc", "member": false, "name": "i686-pc-windows-msvc", "tier": "off-by-one", "why": "A compiler target triple, not a CI service."},
+  {"guess": "i686-unknown-linux-gnu", "member": false, "name": "i686-unknown-linux-gnu", "tier": "off-by-one", "why": "A compiler target triple, not a CI service."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1371 chars, stdout 3575 chars
+"name": "pditommaso", "tier": "", "why": "A GitHub username, not a continuous integration service."},
+  {"guess": "pricing", "member": false, "name": "pricing", "tier": "", "why": "A generic webpage section or term, not a CI service."},
+  {"guess": "shell", "member": false, "name": "shell", "tier": "", "why": "A command-line interpreter, not a continuous integration service."},
+  {"guess": "shell script", "member": false, "name": "shell script", "tier": "", "why": "A script format rather than a continuous integration service."},
+  {"guess": "similar", "member": false, "name": "similar", "tier": "", "why": "A generic word, not a continuous integration service."},
+  {"guess": "software tools", "member": false, "name": "software tools", "tier": "", "why": "A generic category phrase, not a named CI service."},
+  {"guess": "sort-vendors.js", "member": false, "name": "sort-vendors.js", "tier": "", "why": "A JavaScript script filename, not a CI service."},
+  {"guess": "sqaunderhood-logo.svg", "member": false, "name": "sqaunderhood-logo.svg", "tier": "", "why": "An SVG image filename, not a CI service."},
+  {"guess": "test.js", "member": false, "name": "test.js", "tier": "", "why": "A JavaScript test filename, not a CI service."},
+  {"guess": "test_env.rs", "member": false, "name": "test_env.rs", "tier": "", "why": "A Rust test filename, not a CI service."},
+  {"guess": "types.rs", "member": false, "name": "types.rs", "tier": "", "why": "A Rust source filename, not a CI service."}
+]
+
+
+--- gemini call, 11s, exit 0, prompt 1239 chars, stdout 1959 chars
+test filename, not a continuous integration service."},
+  {"guess": "version control", "member": false, "name": "version control", "tier": "off-by-one", "why": "Version control is a general category of source-management tools, not a named CI service."},
+  {"guess": "watson", "member": false, "name": "watson", "tier": "off-by-one", "why": "Watson refers to IBM's AI platform or a time-tracking CLI, not a continuous integration service."},
+  {"guess": "wide range of tools", "member": false, "name": "wide range of tools", "tier": "off-by-one", "why": "This is a generic descriptive phrase, not a named continuous integration service."},
+  {"guess": "wide variety of web browsers and build tools", "member": false, "name": "wide variety of web browsers and build tools", "tier": "off-by-one", "why": "This is a generic descriptive phrase, not a named continuous integration service."},
+  {"guess": "x86_64-apple-darwin", "member": false, "name": "x86_64-apple-darwin", "tier": "off-by-one", "why": "This is a compiler target triple for macOS, not a continuous integration service."},
+  {"guess": "x86_64-pc-windows-msvc", "member": false, "name": "x86_64-pc-windows-msvc", "tier": "off-by-one", "why": "This is a compiler target triple for Windows, not a continuous integration service."},
+  {"guess": "x86_64-unknown-linux-gnu", "member": false, "name": "x86_64-unknown-linux-gnu", "tier": "off-by-one", "why": "This is a compiler target triple for Linux, not a continuous integration service."}
+]
+
+

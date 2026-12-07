@@ -3,7 +3,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 > Any named deterministic generator of pseudorandom numbers, from papers, standards or library implementations.
 
 ## Off-by-one
-- Mersenne Twister | MT19937 (auto)
+- Mersenne Twister | MT19937 | Mersenne Twister (MT19937) | Random number generator algorithms gsl_rng_mt19937 (auto)
 - linear congruential generator | JDKRandom | LCG | linear congruential (auto)
 
 ## Works on my machine
@@ -25,11 +25,16 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 
 ## Race condition
 - Xorshift* (auto)
+- Middle Square Weyl Sequence RNG (auto)
+- Complementary multiply-with-carry (auto)
+- Rule 30 (auto)
+- Knuth ran | gsl_rng_knuthran (auto)
+- xorshiftr+ (auto)
 
 ## Heisenbug
-- Tausworthe generator | taus | taus113 | taus88 | Tausworthe (auto)
+- Tausworthe generator | taus | taus113 | taus88 | Tausworthe | taus2 | gsl_rng_taus2 (auto)
 - combined multiple recursive generator | CMRG (auto)
-- RANLUX | ranlxd | ranlxs (auto)
+- RANLUX | ranlxd | ranlxs | RANLUX389 | gsl_rng_ranlux389 | RANLUX-D1 | gsl_rng_ranlxd1 | RANLUX-D2 | gsl_rng_ranlxd2 | RANLUX-S0 | gsl_rng_ranlxs0 | RANLUX-S1 | gsl_rng_ranlxs1 | RANLUX-S2 | gsl_rng_ranlxs2 (auto)
 - Borosh-Niederreiter generator | borosh13 (auto)
 - Coveyou generator (auto)
 - GFSR | generalized feedback shift register (auto)
@@ -47,7 +52,7 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - ARS (auto)
 - Doty-Humphrey small fast counting generator (auto)
 - TinyMT (auto)
-- MRG32k3a (auto)
+- MRG32k3a | gsl_rng_mrg (auto)
 - Xorgens (auto)
 - dSFMT (auto)
 - Squares | Squares RNG (auto)
@@ -89,7 +94,31 @@ id: pseudorandom-number-generator · domain: data-graphics-algorithms · status:
 - Blum Blum Shub | BBS (auto)
 - middle-square method | middle square | von Neumann middle-square (auto)
 - self-shrinking generator (auto)
+- Wichmann–Hill generator (auto)
+- Naor–Reingold pseudorandom function (auto)
+- Coveyou | gsl_rng_coveyou (auto)
+- Fishman18 | gsl_rng_fishman18 (auto)
+- Fishman20 | gsl_rng_fishman20 (auto)
+- Fishman2x | gsl_rng_fishman2x (auto)
+- GFSR4 | gsl_rng_gfsr4 (auto)
+- Knuth ran2 | gsl_rng_knuthran2 (auto)
+- Knuth ran2002 | gsl_rng_knuthran2002 (auto)
+- L'Ecuyer21 | gsl_rng_lecuyer21 (auto)
+- ranf | gsl_rng_ranf (auto)
+- SLATEC | gsl_rng_slatec (auto)
+- transputer | gsl_rng_transputer (auto)
+- TT800 | gsl_rng_tt800 (auto)
+- Waterman14 | gsl_rng_waterman14 (auto)
+- ZUF | gsl_rng_zuf (auto)
 
 ## Bit Flip
 - R250
   note: Ferrenberg, Landau and Wong (Phys. Rev. Lett. 69, 1992) showed that the widely trusted R250 shift-register generator gave systematically wrong energies in Wolff-algorithm Monte Carlo simulations of the 2D Ising model.
+
+## Inbox
+- Maximally periodic reciprocals (suggested: heisenbug)
+- Park–Miller generator (suggested: leak)
+- rand48 | gsl_rng_rand48 (suggested: leak)
+- uni | gsl_rng_uni (suggested: heisenbug)
+- uni32 | gsl_rng_uni32 (suggested: heisenbug)
+- VAX | gsl_rng_vax (suggested: heisenbug)

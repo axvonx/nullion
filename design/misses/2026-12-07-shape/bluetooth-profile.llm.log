@@ -1,0 +1,171 @@
+--- gemini call, 14s, exit 0, prompt 1451 chars, stdout 3895 chars
+r": false, "name": "Android", "tier": "", "why": "A mobile operating system, not a Bluetooth profile."},
+  {"guess": "Annual reports", "member": false, "name": "Annual reports", "tier": "", "why": "A document category or website link, not a Bluetooth profile."},
+  {"guess": "Apple Inc", "member": false, "name": "Apple Inc", "tier": "", "why": "A technology company, not a Bluetooth profile."},
+  {"guess": "Assigned Numbers", "member": false, "name": "Assigned Numbers", "tier": "", "why": "A Bluetooth SIG reference specification for identifiers, not a Bluetooth profile."},
+  {"guess": "Assigned Numbers Document", "member": false, "name": "Assigned Numbers Document", "tier": "", "why": "A Bluetooth SIG reference document, not a Bluetooth profile."},
+  {"guess": "Assigned Numbers Repository", "member": false, "name": "Assigned Numbers Repository", "tier": "", "why": "A Bluetooth SIG reference repository, not a Bluetooth profile."},
+  {"guess": "Assigned numbers support", "member": false, "name": "Assigned numbers support", "tier": "", "why": "Website support text, not a Bluetooth profile."},
+  {"guess": "Astra J", "member": false, "name": "Astra J", "tier": "", "why": "An Opel/Vauxhall car model, not a Bluetooth profile."},
+  {"guess": "Asus", "member": false, "name": "Asus", "tier": "", "why": "A hardware/electronics company, not a Bluetooth profile."},
+  {"guess": "Audi", "member": false, "name": "Audi", "tier": "", "why": "An automobile brand, not a Bluetooth profile."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1772 chars, stdout 4754 chars
+feature/project, not a Bluetooth profile."},
+  {"guess": "Bluetooth® LE Audio Expand About Bluetooth® LE Audio", "member": false, "name": "Bluetooth® LE Audio Expand About Bluetooth® LE Audio", "tier": "heisenbug", "why": "A scraped website navigation item, not a Bluetooth profile."},
+  {"guess": "Bluetooth® LE Audio resources for developers", "member": false, "name": "Bluetooth® LE Audio resources for developers", "tier": "heisenbug", "why": "A developer resource webpage, not a Bluetooth profile."},
+  {"guess": "Bluetooth® LE Audio specifications", "member": false, "name": "Bluetooth® LE Audio specifications", "tier": "heisenbug", "why": "A collection of specifications rather than a single Bluetooth profile."},
+  {"guess": "Bluetooth® Mesh Networking FAQs", "member": false, "name": "Bluetooth® Mesh Networking FAQs", "tier": "heisenbug", "why": "An FAQ webpage, not a Bluetooth profile."},
+  {"guess": "Bluetooth® Mesh Networking glossary of terms", "member": false, "name": "Bluetooth® Mesh Networking glossary of terms", "tier": "heisenbug", "why": "A glossary webpage, not a Bluetooth profile."},
+  {"guess": "Bluetooth® NLC to DALI Gateway", "member": false, "name": "Bluetooth® NLC to DALI Gateway", "tier": "heisenbug", "why": "A lighting gateway/application topic, not a Bluetooth SIG profile."},
+  {"guess": "Bluetooth® market dashboard", "member": false, "name": "Bluetooth® market dashboard", "tier": "heisenbug", "why": "A market data webpage, not a Bluetooth profile."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1524 chars, stdout 4243 chars
+"Continue", "member": false, "name": "Continue", "tier": "off-by-one", "why": "A UI button label, not a Bluetooth SIG profile."},
+  {"guess": "Convenience", "member": false, "name": "Convenience", "tier": "off-by-one", "why": "A general noun or webpage category, not a Bluetooth SIG profile."},
+  {"guess": "Copyright policy", "member": false, "name": "Copyright policy", "tier": "off-by-one", "why": "Website legal link text, not a Bluetooth SIG profile."},
+  {"guess": "Core specification overviews", "member": false, "name": "Core specification overviews", "tier": "off-by-one", "why": "A documentation section, not a Bluetooth SIG profile."},
+  {"guess": "Creating a better world Expand Accessibility", "member": false, "name": "Creating a better world Expand Accessibility", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth SIG profile."},
+  {"guess": "Curve 8520", "member": false, "name": "Curve 8520", "tier": "off-by-one", "why": "A BlackBerry smartphone model, not a Bluetooth SIG profile."},
+  {"guess": "Curve 8900", "member": false, "name": "Curve 8900", "tier": "off-by-one", "why": "A BlackBerry smartphone model, not a Bluetooth SIG profile."},
+  {"guess": "Deutsch", "member": false, "name": "Deutsch", "tier": "off-by-one", "why": "A language selector label, not a Bluetooth SIG profile."},
+  {"guess": "Developer forums", "member": false, "name": "Developer forums", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth SIG profile."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1518 chars, stdout 4182 chars
+I9305 Galaxy S III LTE", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "GT-M3200", "member": false, "name": "GT-M3200", "tier": "heisenbug", "why": "A Samsung phone model, not a Bluetooth profile."},
+  {"guess": "Galaxy Note", "member": false, "name": "Galaxy Note", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "Galaxy Note II", "member": false, "name": "Galaxy Note II", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "Galaxy S", "member": false, "name": "Galaxy S", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "Galaxy S II", "member": false, "name": "Galaxy S II", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "Galaxy S III", "member": false, "name": "Galaxy S III", "tier": "heisenbug", "why": "A Samsung smartphone model, not a Bluetooth profile."},
+  {"guess": "Galaxy Tab", "member": false, "name": "Galaxy Tab", "tier": "heisenbug", "why": "A Samsung tablet model, not a Bluetooth profile."},
+  {"guess": "Garmin", "member": false, "name": "Garmin", "tier": "heisenbug", "why": "A GPS and wearables company, not a Bluetooth profile."},
+  {"guess": "Generic Attribute Profile", "member": true, "name": "Generic Attribute Profile", "tier": "npe", "why": "GATT is a core Bluetooth SIG profile for Bluetooth Low Energy communication."}
+]
+
+
+--- gemini call, 10s, exit 0, prompt 1480 chars, stdout 4333 chars
+ity tools", "member": false, "name": "Interoperability tools", "tier": "heisenbug", "why": "Testing utilities/website section, not a Bluetooth profile."},
+  {"guess": "IrMC", "member": true, "name": "IrMC Synchronization Profile", "tier": "heisenbug", "why": "IrMC (Infrared Mobile Communications) Synchronization is a legacy Bluetooth SIG profile specification."},
+  {"guess": "Join Us", "member": false, "name": "Join Us", "tier": "heisenbug", "why": "Website navigation text, not a Bluetooth profile."},
+  {"guess": "Join the SIG Expand", "member": false, "name": "Join the SIG Expand", "tier": "heisenbug", "why": "Website navigation UI text, not a Bluetooth profile."},
+  {"guess": "Key attributes Expand", "member": false, "name": "Key attributes Expand", "tier": "heisenbug", "why": "Website navigation UI text, not a Bluetooth profile."},
+  {"guess": "Key attributes Expand Bluetooth range", "member": false, "name": "Key attributes Expand Bluetooth range", "tier": "heisenbug", "why": "Website navigation UI text, not a Bluetooth profile."},
+  {"guess": "Kodak", "member": false, "name": "Kodak", "tier": "heisenbug", "why": "A photography and imaging company, not a Bluetooth profile."},
+  {"guess": "LG G2", "member": false, "name": "LG G2", "tier": "heisenbug", "why": "A smartphone model, not a Bluetooth profile."},
+  {"guess": "LG G3 [ 35 ]", "member": false, "name": "LG G3 [ 35 ]", "tier": "heisenbug", "why": "A smartphone model with a citation marker, not a Bluetooth profile."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1468 chars, stdout 4017 chars
+re or device category, not a Bluetooth profile."},
+  {"guess": "MeeGo", "member": false, "name": "MeeGo", "tier": "off-by-one", "why": "A mobile operating system, not a Bluetooth profile."},
+  {"guess": "Member benefits", "member": false, "name": "Member benefits", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth profile."},
+  {"guess": "Member directory", "member": false, "name": "Member directory", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth profile."},
+  {"guess": "Member promotion program", "member": false, "name": "Member promotion program", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth profile."},
+  {"guess": "Member support", "member": false, "name": "Member support", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth profile."},
+  {"guess": "Meriva B", "member": false, "name": "Meriva B", "tier": "off-by-one", "why": "A car model, not a Bluetooth profile."},
+  {"guess": "Mio A701", "member": false, "name": "Mio A701", "tier": "off-by-one", "why": "A smartphone/PDA device, not a Bluetooth profile."},
+  {"guess": "Mitac", "member": false, "name": "Mitac", "tier": "off-by-one", "why": "An electronics manufacturer, not a Bluetooth profile."},
+  {"guess": "New use cases Expand Auracast ™ broadcast audio", "member": false, "name": "New use cases Expand Auracast ™ broadcast audio", "tier": "off-by-one", "why": "Website navigation text, not a Bluetooth profile specification."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1339 chars, stdout 4039 chars
+nager", "tier": "heisenbug", "why": "Personal Information Manager is a software category, not a Bluetooth profile."},
+  {"guess": "Pixel", "member": false, "name": "Pixel", "tier": "heisenbug", "why": "Pixel is a smartphone, not a Bluetooth profile."},
+  {"guess": "Pixel 2", "member": false, "name": "Pixel 2", "tier": "heisenbug", "why": "Pixel 2 is a smartphone, not a Bluetooth profile."},
+  {"guess": "Pixel 2XL", "member": false, "name": "Pixel 2XL", "tier": "heisenbug", "why": "Pixel 2XL is a smartphone, not a Bluetooth profile."},
+  {"guess": "Pixel Xl", "member": false, "name": "Pixel Xl", "tier": "heisenbug", "why": "Pixel XL is a smartphone, not a Bluetooth profile."},
+  {"guess": "PlayStation 3", "member": false, "name": "PlayStation 3", "tier": "heisenbug", "why": "PlayStation 3 is a video game console, not a Bluetooth profile."},
+  {"guess": "Porsche", "member": false, "name": "Porsche", "tier": "heisenbug", "why": "Porsche is an automobile manufacturer, not a Bluetooth profile."},
+  {"guess": "Privacy", "member": false, "name": "Privacy", "tier": "heisenbug", "why": "Privacy is a general concept or feature, not a Bluetooth profile."},
+  {"guess": "Product testing", "member": false, "name": "Product testing", "tier": "heisenbug", "why": "Product testing is a generic process, not a Bluetooth profile."},
+  {"guess": "Productivity", "member": false, "name": "Productivity", "tier": "heisenbug", "why": "Productivity is a generic concept, not a Bluetooth profile."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1565 chars, stdout 4551 chars
+o Standards Development Organization collaboration, not a Bluetooth profile."},
+  {"guess": "SGH-D900", "member": false, "name": "SGH-D900", "tier": "npe", "why": "SGH-D900 is a Samsung mobile phone model, not a Bluetooth profile."},
+  {"guess": "SGH-G400", "member": false, "name": "SGH-G400", "tier": "npe", "why": "SGH-G400 is a Samsung mobile phone model, not a Bluetooth profile."},
+  {"guess": "SGH-L170", "member": false, "name": "SGH-L170", "tier": "npe", "why": "SGH-L170 is a Samsung mobile phone model, not a Bluetooth profile."},
+  {"guess": "SGH-U700", "member": false, "name": "SGH-U700", "tier": "npe", "why": "SGH-U700 is a Samsung mobile phone model, not a Bluetooth profile."},
+  {"guess": "SIM card", "member": false, "name": "SIM card", "tier": "npe", "why": "A SIM card is a physical smart card for mobile devices, not a Bluetooth profile."},
+  {"guess": "Samsung", "member": false, "name": "Samsung", "tier": "npe", "why": "Samsung is an electronics company, not a Bluetooth profile."},
+  {"guess": "Scroll to top", "member": false, "name": "Scroll to top", "tier": "npe", "why": "This is website UI text, not a Bluetooth profile."},
+  {"guess": "Security", "member": false, "name": "Security", "tier": "npe", "why": "This is a general topic and website navigation link, not a specific Bluetooth profile."},
+  {"guess": "Skip to content", "member": false, "name": "Skip to content", "tier": "npe", "why": "This is website accessibility UI text, not a Bluetooth profile."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1551 chars, stdout 4636 chars
+er": false, "name": "Test Case Reference List", "tier": "off-by-one", "why": "This is a Bluetooth SIG qualification document, not a Bluetooth profile."},
+  {"guess": "Torch 9800", "member": false, "name": "Torch 9800", "tier": "off-by-one", "why": "The BlackBerry Torch 9800 is a smartphone model, not a Bluetooth profile."},
+  {"guess": "Toyota Camry", "member": false, "name": "Toyota Camry", "tier": "off-by-one", "why": "The Toyota Camry is a car model, not a Bluetooth profile."},
+  {"guess": "Toyota Prius", "member": false, "name": "Toyota Prius", "tier": "off-by-one", "why": "The Toyota Prius is a car model, not a Bluetooth profile."},
+  {"guess": "Training videos", "member": false, "name": "Training videos", "tier": "off-by-one", "why": "Training videos are website resources, not a Bluetooth profile."},
+  {"guess": "Treo Pro", "member": false, "name": "Treo Pro", "tier": "off-by-one", "why": "The Palm Treo Pro is a smartphone model, not a Bluetooth profile."},
+  {"guess": "Typ 8K", "member": false, "name": "Typ 8K", "tier": "off-by-one", "why": "Typ 8K is a vehicle platform designation, not a Bluetooth profile."},
+  {"guess": "URI schemes and formats", "member": false, "name": "URI schemes and formats", "tier": "off-by-one", "why": "This is a specification/documentation topic, not a Bluetooth profile."},
+  {"guess": "USB HID", "member": false, "name": "USB HID", "tier": "off-by-one", "why": "USB HID is a USB device class specification, not a Bluetooth SIG profile."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1434 chars, stdout 3884 chars
+: "", "why": "A video-sharing platform, not a Bluetooth profile."},
+  {"guess": "Zafira Tourer", "member": false, "name": "Zafira Tourer", "tier": "", "why": "An Opel/Vauxhall car model, not a Bluetooth profile."},
+  {"guess": "a-law", "member": false, "name": "a-law", "tier": "", "why": "An audio companding algorithm, not a Bluetooth profile."},
+  {"guess": "aptX", "member": false, "name": "aptX", "tier": "", "why": "An audio codec used over A2DP, not a Bluetooth profile itself."},
+  {"guess": "bluetooth", "member": false, "name": "bluetooth", "tier": "", "why": "The wireless standard itself, not a specific Bluetooth profile."},
+  {"guess": "bt-common", "member": false, "name": "bt-common", "tier": "", "why": "A software package name, not a Bluetooth SIG profile."},
+  {"guess": "codecs", "member": false, "name": "codecs", "tier": "", "why": "A generic term for media codecs, not a Bluetooth profile."},
+  {"guess": "continuously variable slope delta modulation", "member": false, "name": "continuously variable slope delta modulation", "tier": "", "why": "CVSD is an audio modulation scheme, not a Bluetooth profile."},
+  {"guess": "cordless phones", "member": false, "name": "cordless phones", "tier": "", "why": "A device category rather than the Cordless Telephony Profile (CTP) name or abbreviation."},
+  {"guess": "dial-up", "member": false, "name": "dial-up", "tier": "", "why": "A generic networking term rather than the Dial-Up Networking (DUN) profile name or abbreviation."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1345 chars, stdout 3807 chars
+guess": "mice", "member": false, "name": "mice", "tier": "npe", "why": "A device category (covered by HID), not a Bluetooth SIG profile."},
+  {"guess": "mobile phone", "member": false, "name": "mobile phone", "tier": "npe", "why": "A device category rather than a Bluetooth SIG profile."},
+  {"guess": "mobile phones", "member": false, "name": "mobile phones", "tier": "npe", "why": "A device category rather than a Bluetooth SIG profile."},
+  {"guess": "modem", "member": false, "name": "modem", "tier": "npe", "why": "A device category (dial-up is covered by DUN), not a Bluetooth SIG profile."},
+  {"guess": "monaural", "member": false, "name": "monaural", "tier": "npe", "why": "An audio channel description, not a Bluetooth SIG profile."},
+  {"guess": "mono audio", "member": false, "name": "mono audio", "tier": "npe", "why": "An audio mode description, not a Bluetooth SIG profile."},
+  {"guess": "nüvifone M10", "member": false, "name": "nüvifone M10", "tier": "npe", "why": "A smartphone model, not a Bluetooth SIG profile."},
+  {"guess": "printers", "member": false, "name": "printers", "tier": "npe", "why": "A device category (covered by BPP/HCRP), not a Bluetooth SIG profile."},
+  {"guess": "remote control", "member": false, "name": "remote control", "tier": "npe", "why": "A generic function rather than the Bluetooth SIG profile name (AVRCP)."},
+  {"guess": "rust", "member": false, "name": "rust", "tier": "npe", "why": "A programming language, not a Bluetooth SIG profile."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1147 chars, stdout 2020 chars
+ooth SIG profile for synchronizing personal information manager data."},
+  {"guess": "txt", "member": false, "name": "txt", "tier": "off-by-one", "why": "A plain text file extension, not a Bluetooth SIG profile."},
+  {"guess": "uuids", "member": false, "name": "uuids", "tier": "off-by-one", "why": "UUIDs are identifiers used by Bluetooth services and profiles, not a profile themselves."},
+  {"guess": "vCards", "member": false, "name": "vCards", "tier": "off-by-one", "why": "vCard is a contact data format transferred by profiles like OPP or PBAP, not a Bluetooth profile."},
+  {"guess": "video projector", "member": false, "name": "video projector", "tier": "off-by-one", "why": "A device type rather than a defined Bluetooth SIG profile."},
+  {"guess": "videoconferencing", "member": false, "name": "videoconferencing", "tier": "off-by-one", "why": "A general use case rather than a defined Bluetooth SIG profile."},
+  {"guess": "walkie-talkie", "member": false, "name": "walkie-talkie", "tier": "off-by-one", "why": "A device or communication style, not a Bluetooth SIG profile."},
+  {"guess": "when?", "member": false, "name": "when?", "tier": "off-by-one", "why": "Not a Bluetooth SIG profile."},
+  {"guess": "Škoda", "member": false, "name": "Škoda", "tier": "off-by-one", "why": "An automobile manufacturer, not a Bluetooth SIG profile."},
+  {"guess": "μ-law", "member": false, "name": "μ-law", "tier": "off-by-one", "why": "An audio companding algorithm, not a Bluetooth SIG profile."}
+]
+
+

@@ -1,0 +1,925 @@
+# Missed-guess triage: bus-standard.md (2026-12-06)
+
+## bus-standard · Name a computer bus or peripheral interface standard
+
+- 100VG (×1): not an answer: A 100 Mbps Ethernet networking standard, not a bus or peripheral interface.
+- 10G-PON (×1): not an answer: A fiber-optic access network standard, not a computer bus or peripheral interface.
+- 10GbE (×1): not an answer: A 10-gigabit Ethernet networking standard, not a bus or peripheral interface.
+- 12G-SDI (×1): not an answer: A broadcast video transport standard, not a computer bus or peripheral interface.
+- 15×EV-DO rev. B (×1): not an answer: Not a real standard; EV-DO has no 15× variant and is a cellular wireless standard.
+- 1×EV-DO rev. 0 (×1): not an answer: A cellular wireless data standard, not a computer bus or peripheral interface.
+- 1×EV-DO rev. A (×1): not an answer: A cellular wireless data standard, not a computer bus or peripheral interface.
+- 1×EV-DO rev. B (×1): not an answer: A cellular wireless data standard, not a computer bus or peripheral interface.
+- 25G AUI (×1): not an answer: A chip-to-module Ethernet networking interface, not a computer bus or peripheral interface.
+- 2G (×1): not an answer: A cellular network generation, not a computer bus or peripheral interface.
+- 3G (×1): not an answer: A cellular network generation, not a computer bus or peripheral interface.
+- 3G-SDI (×1): not an answer: A broadcast video transport standard, not a computer bus or peripheral interface.
+- 4×EV-DO Enhancements (×1): not an answer: Not a real standard; it is not a computer bus or peripheral interface.
+- 5G NR (×1): not an answer: A cellular radio access standard, not a computer bus or peripheral interface.
+- 6G-SDI (×1): not an answer: A broadcast video transport standard, not a computer bus or peripheral interface.
+- AC'97 (×1): **to the Inbox** as AC'97 (leak): Audio Codec '97 is a PC motherboard peripheral interface linking the chipset to the audio codec.
+- ACCESS.bus (×1): **to the Inbox** as ACCESS.bus (heisenbug): A 1990s DDC-based peripheral bus for keyboards, mice, and monitors.
+- ADAT Lightpipe (×1): **to the Inbox** as ADAT Lightpipe (race): A multichannel optical digital audio interface used to connect peripheral audio hardware to computers.
+- ADSL (×1): not an answer: A DSL broadband access standard, not a computer bus or peripheral interface.
+- ADSL [ h ] (×1): not an answer: Not a recognised standard; it is a malformed variant of ADSL.
+- ADSL2 (×1): not an answer: A DSL broadband access standard, not a computer bus or peripheral interface.
+- ADSL2+ (×1): not an answer: A DSL broadband access standard, not a computer bus or peripheral interface.
+- AES/EBU (×1): not an answer: A professional digital audio interchange format, not a computer bus or peripheral interface.
+- AES3 (×1): not an answer: The professional digital audio interchange standard, not a computer bus or peripheral interface.
+- AGP 1× (×1): the model's name 'AGP' is already in the bank: The Accelerated Graphics Port is a graphics expansion bus; 1× is only its transfer mode.
+- AGP 2× (×1): **to the Inbox** as AGP 2× (leak): A transfer mode of the Accelerated Graphics Port, a PC expansion bus for graphics cards.
+- AGP 4× (×1): **to the Inbox** as AGP 4× (leak): A transfer mode of the Accelerated Graphics Port, a PC expansion bus for graphics cards.
+- AGP 8× (×1): **to the Inbox** as AGP 8× (race): A transfer mode of the Accelerated Graphics Port, a PC expansion bus for graphics cards.
+- AGP 8× 64-bit (×1): **to the Inbox** as AGP 8× 64-bit (heisenbug): A 64-bit variant of the 8× mode of the Accelerated Graphics Port bus.
+- AMD (×1): not an answer: AMD is a chip company, not a bus or peripheral interface standard.
+- AMD Horus (×1): not an answer: Unsure of any bus or interface standard by this name.
+- ANT (×1): not an answer: ANT is a wireless sensor networking protocol, not a computer bus or peripheral interface.
+- APbus (×1): **to the Inbox** as APbus (race): Apple's internal expansion bus used in certain Macintosh systems.
+- APbus 32-bit/25 (×1): **to the Inbox** as APbus 32-bit/25 (heisenbug): A 32-bit, 25 MHz configuration of Apple's internal APbus expansion bus.
+- ARCNET (×1): not an answer: ARCNET is a local area network protocol rather than a computer bus or peripheral interface.
+- ARCnet Plus (×1): not an answer: ARCnet Plus is a local area network protocol rather than a computer bus or peripheral interface.
+- ARINC 429 (×1): **to the Inbox** as ARINC 429 (heisenbug): An avionics digital data bus standard connecting aircraft computers and instruments.
+- ARINC 629 (×1): **to the Inbox** as ARINC 629 (heisenbug): An aircraft digital data bus standard allowing many terminals to share one bus.
+- AT Attachment (×1): the model's name 'ATA' is already in the bank: AT Attachment is the expansion of ATA, the parallel disk drive interface standard.
+- ATA PIO Mode 0 (×1): **to the Inbox** as ATA PIO Mode 0 (race): A programmed I/O transfer mode of the ATA disk interface.
+- ATA PIO Mode 1 (×1): **to the Inbox** as ATA PIO Mode 1 (race): A programmed I/O transfer mode of the ATA disk interface.
+- ATA PIO Mode 2 (×1): **to the Inbox** as ATA PIO Mode 2 (race): A programmed I/O transfer mode of the ATA disk interface.
+- ATA PIO Mode 3 (×1): **to the Inbox** as ATA PIO Mode 3 (race): A programmed I/O transfer mode of the ATA disk interface.
+- ATA PIO Mode 4 (×1): **to the Inbox** as ATA PIO Mode 4 (heisenbug): A programmed I/O transfer mode of the ATA disk interface.
+- Address bus (×1): not an answer: A generic concept describing a set of signal lines, not a named standard.
+- Address decoder (×1): not an answer: A hardware component, not a bus or interface standard.
+- Advanced Mezzanine Card (×1): not an answer: A module form factor standard, not a bus or peripheral interface.
+- Advanced Telecommunications Computing Architecture (×1): not an answer: A chassis and platform architecture, not a named bus or peripheral interface standard.
+- Altair 8800 (×1): not an answer: A microcomputer, not a bus or peripheral interface standard.
+- Amiga (×1): not an answer: A computer platform, not a bus or peripheral interface standard.
+- Amiga Zorro II (×1): **to the Inbox** as Zorro II (leak): Zorro II is the Amiga's named autoconfig expansion bus.
+- Amiga Zorro III (×1): **to the Inbox** as Zorro III (race): Zorro III is the faster successor expansion bus for Amiga systems.
+- Amstrad CPC (×1): not an answer: The CPC is a computer model, not a bus or interface standard.
+- Amstrad CPC tape (×1): **to the Inbox** as Amstrad CPC cassette interface (heisenbug): The CPC had a built-in cassette tape interface, a named peripheral interface.
+- Analog Expansion Bus (×1): not an answer: Unsure this is a recognised named computer bus standard.
+- AoE (×1): **to the Inbox** as ATA over Ethernet (race): AoE is a protocol for attaching disk storage peripherals over Ethernet.
+- AoE over 10GbE [ s ] (×1): the model's name 'ATA over Ethernet' is **in the Inbox only: still rejected in play**: This is ATA over Ethernet running over 10 Gigabit Ethernet.
+- AoE over Fast Ethernet [ p ] (×1): the model's name 'ATA over Ethernet' is **in the Inbox only: still rejected in play**: This is ATA over Ethernet running over Fast Ethernet.
+- AoE over gigabit Ethernet (×1): the model's name 'ATA over Ethernet' is **in the Inbox only: still rejected in play**: This is ATA over Ethernet running over gigabit Ethernet.
+- Apple II (×1): not an answer: The Apple II is a computer model, not a bus or interface standard.
+- Apple II cassette tape interface (×1): **to the Inbox** as Apple II cassette interface (heisenbug): The Apple II had a built-in cassette tape interface, a named peripheral interface.
+- Apple IIGS (×1): not an answer: The IIGS is a computer model, not a bus or interface standard.
+- AppleBus (×1): not an answer: Unsure this is a recognised named computer bus standard.
+- Archived (×1): not an answer: Not a computing bus or interface standard.
+- Asus (×1): not an answer: ASUS is a company, not a bus or interface standard.
+- Asus Media Bus (×1): not an answer: Unsure this is a recognised named bus standard.
+- Atari SIO (×1): **to the Inbox** as Atari SIO (leak): SIO (Serial Input/Output) is Atari's named serial peripheral interface.
+- Audio (×1): not an answer: Too generic to be a named bus or interface standard.
+- Autoconfig (×1): not an answer: AutoConfig is an expansion-board configuration mechanism, not a bus standard.
+- Automation protocols (×1): not an answer: Too generic to be a named bus or interface standard.
+- BPL (×1): not an answer: Broadband over Power Lines is a access network technology, not a computer bus or peripheral interface.
+- BPON (×1): not an answer: Broadband PON is a telecom access network, not a computer bus or peripheral interface.
+- Back-side bus (×1): not an answer: A generic architectural term, not a named standard.
+- Backplane (×1): not an answer: A generic hardware term, not a named standard.
+- Basic Rate Interface (×1): not an answer: ISDN telecom line interface, not a computer bus or peripheral standard.
+- Bell 101 (×1): not an answer: A 300-baud telephone modem standard, not a computer bus or peripheral interface.
+- Bell 103 (×1): not an answer: A telephone modem standard, not a computer bus or peripheral interface.
+- Bell 212A (×1): not an answer: A telephone modem standard, not a computer bus or peripheral interface.
+- Bitrates in multimedia (×1): not an answer: A general topic about data rates, not a named standard.
+- Blu-ray Controller (×1): not an answer: A generic component description, not a named bus or interface standard.
+- Bluetooth 1.1 (×1): **to the Inbox** as Bluetooth 1.1 (race): An early revision of the Bluetooth wireless peripheral interface standard.
+- Bluetooth 2.0+EDR (×1): **to the Inbox** as Bluetooth 2.0+EDR (race): A revision of the Bluetooth wireless peripheral interface standard with Enhanced Data Rate.
+- Bluetooth 3.0 (×1): **to the Inbox** as Bluetooth 3.0 (race): A revision of the Bluetooth wireless peripheral interface standard (3.0 + HS).
+- Bluetooth 4.0 (×1): **to the Inbox** as Bluetooth 4.0 (leak): A revision of the Bluetooth wireless peripheral interface standard that introduced Bluetooth Low Energy.
+- Bluetooth 5.0 (×1): **to the Inbox** as Bluetooth 5.0 (leak): A revision of the Bluetooth wireless peripheral interface standard, widely used today.
+- BnF data (×1): not an answer: Refers to the Bibliothèque nationale de France's data, not a computing standard.
+- Broadband (×1): not an answer: A general class of transmission, not a named bus or interface standard.
+- Burst mode (×1): not an answer: A transfer mode or technique, not a named standard.
+- Bus (×1): not an answer: A generic term, not a named standard.
+- Bus analyzer (×1): not an answer: A diagnostic tool, not a standard.
+- Bus and Tag (×1): **to the Inbox** as Bus and Tag (race): IBM's mainframe channel interface, a named peripheral interface standard.
+- Bus contention (×1): not an answer: A concept describing competing access to a bus, not a standard.
+- Bus encoding § Other examples of bus encoding (×1): not an answer: A reference to a section about encoding techniques, not a named standard.
+- Bus error (×1): not an answer: An error condition, not a standard.
+- Bus mastering (×1): not an answer: A technique for bus access, not a named standard.
+- Bus network (×1): not an answer: A network topology, not a named standard.
+- Byteflight (×1): not an answer: A automotive in-vehicle network protocol, not a computer system, expansion, or peripheral bus.
+- C-Bus (×1): not an answer: Clipsal's building automation network protocol, not a computer system, expansion, or peripheral bus.
+- C-Bus 16-bit/10 MHz (×1): not an answer: A specification detail that does not name a computer bus or peripheral standard.
+- C2N Commodore Datasette 1530 cassette tape interface (×1): **to the Inbox** as Commodore C2N (race): The named peripheral interface for the Commodore Datasette 1530 cassette drive.
+- CAMAC (×1): **to the Inbox** as CAMAC (leak): CAMAC (Computer Automated Measurement And Control) is a standardized crate bus for instrumentation and data acquisition.
+- CAPI (×1): **to the Inbox** as CAPI (heisenbug): IBM's Coherent Accelerator Processor Interface is a peripheral interface for POWER systems, though CAPI more often means the ISDN programming API.
+- CAPI 2 (×1): not an answer: The CAPI 2.0 specification usually refers to the ISDN programming interface, which is not a bus or peripheral interface.
+- CBM Bus (×1): **to the Inbox** as CBM Bus (race): The CBM (Commodore) serial bus is a named peripheral bus used by Commodore 8-bit machines.
+- CBM Bus max [ w ] [ 46 ] (×1): not an answer: This is malformed text that does not name any standard.
+- CD Audio (×1): not an answer: CD Audio is a disc audio format, not a bus or peripheral interface.
+- CD Controller (×1): not an answer: This is a generic device description, not a named standard.
+- CEBus (×1): **to the Inbox** as CEBus (race): CEBus (EIA-600) is a Consumer Electronics Bus standard for home device networking.
+- CGMII (×1): not an answer: CGMII is a 100 Gigabit Ethernet MAC-to-PHY interface, not a computer bus or peripheral interface.
+- COM (×1): not an answer: COM is a generic port name, not a named bus or interface standard.
+- CPU (×1): not an answer: A CPU is a processor, not a bus or interface standard.
+- CRC (×1): not an answer: CRC is an error-checking algorithm, not a bus or interface standard.
+- CSD (×1): not an answer: CSD usually stands for Circuit Switched Data or Card-Specific Data, neither of which is a bus standard.
+- CSIRAC (×1): not an answer: CSIRAC is an early Australian computer, not a bus or interface standard.
+- CXL Specification 1.x (×1): the model's name 'CXL' is already in the bank: Compute Express Link (CXL) is a named high-speed interconnect standard for peripherals and memory expansion built on PCIe.
+- CXL Specification 1.x & 2.0 (×1): the model's name 'CXL' is already in the bank: This names the CXL standard across its 1.x and 2.0 versions, which is a real interconnect standard.
+- CXL Specification 3.0 (×1): the model's name 'CXL' is already in the bank: This names the CXL 3.0 version of the Compute Express Link interconnect standard.
+- CXL Specification 3.0 & 3.1 (×1): the model's name 'CXL' is already in the bank: This names the CXL standard across its 3.0 and 3.1 versions.
+- CalDriCon (×1): not an answer: I cannot identify any real computer bus or interface standard by this name.
+- Camera Link (×1): **to the Inbox** as Camera Link (leak): Camera Link is a standard high-speed serial interface between machine-vision cameras and frame grabbers.
+- Camera Link Base (×1): the model's name 'Camera Link' is **in the Inbox only: still rejected in play**: Base is a configuration of the Camera Link interface standard.
+- Camera Link full (×1): the model's name 'Camera Link' is **in the Inbox only: still rejected in play**: Full is a configuration of the Camera Link interface standard.
+- Category (×1): not an answer: Category is a generic word, not a named bus or interface standard.
+- Central Office (×1): not an answer: A central office is a telephone exchange facility, not a computer bus or interface standard.
+- Chaosnet (×1): not an answer: Chaosnet is a network protocol, not a computer bus or peripheral interface.
+- Chip select (×1): not an answer: A control signal line on a bus, not a named bus or interface standard.
+- Chip type (×1): not an answer: Not a named bus or peripheral interface standard.
+- Classic WaveLAN (×1): not an answer: WaveLAN is a wireless LAN technology, not a computer bus or peripheral interface.
+- Clock port (×1): not an answer: A generic hardware port, not a named standard.
+- CoaXPress (×1): **to the Inbox** as CoaXPress (race): A real high-speed camera and machine-vision peripheral interface standard over coaxial cable.
+- CoaXPress Base (×1): not an answer: A speed configuration level of CoaXPress, not a standard in its own right.
+- CoaXPress full (×1): not an answer: A speed configuration level of CoaXPress, not a standard in its own right.
+- Coherent Accelerator Processor Interface (×1): **to the Inbox** as Coherent Accelerator Processor Interface (race): IBM's CAPI, a real interface standard layered over PCIe for accelerators.
+- Commodore Datasette (×1): **to the Inbox** as Commodore Datasette (race): Commodore's named cassette-tape peripheral interface, the Datasette port.
+- Commodore bus (×1): **to the Inbox** as Commodore Serial Bus (race): Commodore's named serial peripheral bus, also known as the IEC bus.
+- Communication endpoint (×1): not an answer: A generic networking concept, not a named standard.
+- Comparison of mobile phone standards (×1): not an answer: A Wikipedia article title, not a standard.
+- Computer Automated Measurement and Control (×1): the model's name 'CAMAC' is **in the Inbox only: still rejected in play**: CAMAC is a real modular bus standard for data acquisition and instrumentation.
+- Computer bus (×1): not an answer: A generic category, not a named standard.
+- Computer buses (×1): not an answer: A generic category, not a named standard.
+- Computer port (×1): not an answer: A generic term, not a named standard.
+- Computer storage buses (×1): not an answer: A generic category, not a named standard.
+- Control Data Corporation (×1): not an answer: A company, not a bus or interface standard.
+- Control bus (×1): not an answer: A generic part of bus architecture, not a named standard.
+- CoreConnect (×1): **to the Inbox** as CoreConnect (heisenbug): IBM's CoreConnect is a real on-chip bus architecture.
+- Count (×1): not an answer: Not a bus or interface standard.
+- Crossbar switch (×1): not an answer: A switching topology, not a named bus or peripheral standard.
+- Cyphal (×1): **to the Inbox** as Cyphal (heisenbug): Cyphal is a real open protocol for real-time networking over CAN and Ethernet buses.
+- DCB (×1): not an answer: Data Center Bridging is a set of Ethernet networking extensions, not a bus or peripheral standard.
+- DCEbus (×1): not an answer: Not confidently identified as a named bus or peripheral standard.
+- DDR (×1): **to the Inbox** as DDR (npe): DDR (Double Data Rate) is a JEDEC memory-bus interface standard that many players would recall.
+- DDR bus (×1): the model's name 'DDR' is **in the Inbox only: still rejected in play**: Refers to the DDR memory-bus interface standard.
+- DDR2 (×1): **to the Inbox** as DDR2 (leak): DDR2 is a named JEDEC memory-bus standard, less commonly recalled than DDR.
+- DDR3 (×1): **to the Inbox** as DDR3 (leak): DDR3 is a named JEDEC memory-bus standard, less commonly recalled than DDR.
+- DDR4 (×1): **to the Inbox** as DDR4 (leak): DDR4 is a named JEDEC memory-bus standard, less commonly recalled than DDR.
+- DEC TURBOchannel 32-bit/12.5 MHz (×1): **to the Inbox** as TURBOchannel (heisenbug): TURBOchannel is a named Digital Equipment Corporation expansion bus; this variant names its clock and width.
+- DEC TURBOchannel 32-bit/25 MHz (×1): the model's name 'TURBOchannel' is **in the Inbox only: still rejected in play**: TURBOchannel is a named Digital Equipment Corporation expansion bus; this variant names its clock and width.
+- DIN 41612 (×1): not an answer: DIN 41612 is a connector standard used in bus backplanes, not a bus or peripheral interface itself.
+- DMA (×1): not an answer: Direct Memory Access is a transfer technique, not a named bus or interface standard.
+- DMX512-A (×1): not an answer: DMX512-A is a stage-lighting control protocol, not a computer bus or peripheral interface.
+- DMX512A (×1): not an answer: DMX512-A is a stage-lighting control protocol, not a computer bus or peripheral interface.
+- DOCSIS (×1): not an answer: DOCSIS is a cable-modem data standard, not a computer bus or peripheral interface.
+- DRAM (×1): not an answer: DRAM is a memory technology, not a named bus or interface standard.
+- DS0 (×1): not an answer: DS0 is a telephony digital-signal rate, not a computer bus or peripheral interface.
+- DS1 (×1): not an answer: DS1 is a telephony digital-signal rate, not a computer bus or peripheral interface.
+- DS3 (×1): not an answer: DS3 is a telephony digital-signal rate, not a computer bus or peripheral interface.
+- DSSI (×1): **to the Inbox** as DSSI (heisenbug): DSSI (DIGITAL Storage System Interface) was a Digital Equipment Corporation peripheral storage interface.
+- DVD Controller (×1): not an answer: A generic device component, not a named standard.
+- Daisy chain (×1): not an answer: Daisy chaining is a wiring topology, not a named standard.
+- Data bus coupler (×1): not an answer: A generic component term, not a named standard.
+- Data card (×1): not an answer: A generic hardware term, not a named standard.
+- Device (×1): not an answer: Too generic to name a specific standard.
+- Differential signalling (×1): not an answer: A signalling technique, not a named standard.
+- Digital Control Bus (×1): not an answer: Not a recognised named bus standard; unsure.
+- Digital Equipment Corporation (×1): not an answer: A company, not a bus or interface standard.
+- Direct Media Interface (×1): **to the Inbox** as Direct Media Interface (leak): Intel's chipset link between the northbridge and southbridge, a named system bus standard.
+- Direct Media Interface 2.0 (×1): **to the Inbox** as Direct Media Interface 2.0 (race): Second revision of Intel's DMI chipset bus.
+- Direct Media Interface 3.0 (×1): **to the Inbox** as Direct Media Interface 3.0 (race): Third revision of Intel's DMI chipset bus.
+- Direct memory access (×1): not an answer: DMA is a transfer technique, not a named bus or interface standard.
+- DisplayPort 1.0 (×1): **to the Inbox** as DisplayPort 1.0 (leak): Original VESA DisplayPort video interface standard.
+- DisplayPort 1.2 (×1): **to the Inbox** as DisplayPort 1.2 (race): A named revision of the DisplayPort interface standard.
+- DisplayPort 1.3 (×1): **to the Inbox** as DisplayPort 1.3 (race): A named revision of the DisplayPort interface standard.
+- DisplayPort 1.4/1.4a (×1): **to the Inbox** as DisplayPort 1.4/1.4a (race): Named DisplayPort revisions of the VESA interface standard.
+- DisplayPort 2.0/2.1 (×1): **to the Inbox** as DisplayPort 2.0/2.1 (race): Named DisplayPort revisions of the VESA interface standard.
+- DockPort (×1): **to the Inbox** as DockPort (heisenbug): A 2000s laptop docking data interface standard, though it is obscure.
+- Double Data Rate (×1): not an answer: DDR is a memory signaling technique and memory family, not a bus or peripheral interface standard.
+- Double data rate (×1): not an answer: DDR is a memory signaling technique and memory family, not a bus or peripheral interface standard.
+- Dual High-Speed LVDS Display Interface (×1): not an answer: Not a recognised named standard I can confirm.
+- Dual independent bus (×1): **to the Inbox** as Dual Independent Bus (heisenbug): Intel's P6-era dual independent bus architecture for the processor system bus.
+- Dual link DVI (×1): **to the Inbox** as Dual-link DVI (race): A named operating mode of the DVI display interface standard.
+- Dynamic random-access memory (×1): not an answer: DRAM is a memory technology, not a bus or peripheral interface standard.
+- D²B (×1): **to the Inbox** as D2B (heisenbug): Philips' Domestic Digital Bus, a named consumer and automotive bus standard.
+- E1 (×1): not an answer: E1 is a telecom carrier line standard, not a computer bus or peripheral interface.
+- E2 (×1): not an answer: Not a computer bus or peripheral interface standard.
+- E3 (×1): not an answer: Not a computer bus or peripheral interface standard.
+- EDGE (×1): not an answer: EDGE is a cellular data network technology, not a computer bus or peripheral interface.
+- EDGE Evolution (×1): not an answer: EDGE Evolution is a cellular data network upgrade, not a computer bus or peripheral interface.
+- EDO (×1): not an answer: EDO is a DRAM memory type, not a bus or peripheral interface standard.
+- EDSFF (×1): not an answer: EDSFF is an SSD form factor specification, not an interface standard.
+- EIA-422 (×1): **to the Inbox** as EIA-422 (race): The RS-422 serial signaling standard, used for multi-drop peripheral serial links.
+- EISA 32-bit/8.33 MHz (×1): the model's name 'EISA' is already in the bank: EISA is a named PC expansion bus; the speed and width suffix describes its configuration.
+- EPON (×1): not an answer: Ethernet Passive Optical Network is a telecom access-network standard, not a computer bus or peripheral interface.
+- ESCON (×1): **to the Inbox** as ESCON (race): ESCON is IBM's fibre-optic mainframe I/O channel interface.
+- ESDI (×1): **to the Inbox** as ESDI (race): ESDI (Enhanced Small Device Interface) is a historical hard-disk drive interface standard.
+- EV-DO rev. C (×1): not an answer: EV-DO is a cellular wireless data standard, not a bus or peripheral interface.
+- Econet (×1): not an answer: Econet is a local area network from Acorn, not a bus or peripheral interface.
+- Electronics portal (×1): not an answer: This is a generic phrase, not a named bus or interface standard.
+- Embedded (×1): not an answer: This is a generic adjective, not a named bus or interface standard.
+- Enterprise Southbridge Interface (×1): **to the Inbox** as Enterprise Southbridge Interface (heisenbug): Intel's Enterprise Southbridge Interface (ESI) is the chipset link between north and south bridges in its server platforms.
+- Ethernet (×1): not an answer: Ethernet is a networking standard rather than a computer bus or peripheral interface.
+- Europe Card Bus (×1): not an answer: Unsure which named standard this refers to, so it is not confirmed as a member.
+- Europe Card Bus 8-Bit/10 MHz (×1): not an answer: Unsure which named standard this refers to, so it is not confirmed as a member.
+- Expansion buses (×1): not an answer: This is a generic plural term, not a single named standard.
+- Expansion card (×1): not an answer: This is a physical card, not a named bus or interface standard.
+- ExpressCard (×1): **to the Inbox** as ExpressCard (leak): ExpressCard is a laptop expansion standard that uses PCI Express or USB.
+- ExpressCard 1.2 PCI Express mode (×1): the model's name 'ExpressCard' is **in the Inbox only: still rejected in play**: This names the PCI Express mode of the ExpressCard 1.2 standard.
+- ExpressCard 1.2 USB 2.0 mode (×1): the model's name 'ExpressCard' is **in the Inbox only: still rejected in play**: This names the USB 2.0 mode of the ExpressCard 1.2 standard.
+- ExpressCard 2.0 PCI Express mode (×1): the model's name 'ExpressCard' is **in the Inbox only: still rejected in play**: This names the PCI Express mode of the ExpressCard 2.0 standard.
+- ExpressCard 2.0 USB 3.0 mode (×1): the model's name 'ExpressCard' is **in the Inbox only: still rejected in play**: This names the USB 3.0 mode of the ExpressCard 2.0 standard.
+- ExpressCards (×1): the model's name 'ExpressCard' is **in the Inbox only: still rejected in play**: This is the plural form of the ExpressCard standard.
+- Extended ISA (×1): the model's name 'EISA' is already in the bank: Extended ISA is the expanded name of the EISA expansion bus.
+- Extended ISA or EISA (×1): the model's name 'EISA' is already in the bank: This gives the EISA bus under its expanded name and its abbreviation.
+- External Bus Interface (×1): not an answer: This is a generic term for a microcontroller memory bus, not a single named standard.
+- External PCI Express 2.0 ×1 (×1): the model's name 'PCI Express' is already in the bank: External PCI Express is the cabled PCI Express link variant defined for external devices.
+- External PCI Express 2.0 ×16 (×1): the model's name 'PCI Express' is already in the bank: External PCI Express is the cabled PCI Express link variant defined for external devices.
+- External PCI Express 2.0 ×2 (×1): **to the Inbox** as External PCI Express 2.0 (leak): PCI-SIG external cabling variant of the PCI Express 2.0 standard with a ×2 lane width.
+- External PCI Express 2.0 ×4 (×1): the model's name 'External PCI Express 2.0' is **in the Inbox only: still rejected in play**: PCI-SIG external cabling variant of the PCI Express 2.0 standard with a ×4 lane width.
+- External PCI Express 2.0 ×8 (×1): the model's name 'External PCI Express 2.0' is **in the Inbox only: still rejected in play**: PCI-SIG external cabling variant of the PCI Express 2.0 standard with a ×8 lane width.
+- External PCIe (×1): **to the Inbox** as External PCI Express (npe): Shorthand for the PCI-SIG External Cabling specification for PCI Express.
+- External links [ edit ] Interconnection Speeds Compared (×1): not an answer: Scraped page heading, not a standard name.
+- FASTBUS (×1): **to the Inbox** as FASTBUS (leak): IEEE 960 modular bus standard used in physics instrumentation and data acquisition.
+- FBus (×1): **to the Inbox** as FBUS (race): Nokia's serial bus interface for connecting phones to PCs and accessories.
+- FCoE (×1): **to the Inbox** as FCoE (leak): Fibre Channel over Ethernet, a standard for carrying storage peripheral traffic over Ethernet.
+- FCoE over 100G Ethernet [ v ] (×1): not an answer: Scraped text with a wiki template artifact, not a standard name.
+- FCoE over 10GbE [ v ] (×1): not an answer: Scraped text with a wiki template artifact, not a standard name.
+- FDDI (×1): not an answer: Fiber Distributed Data Interface is a network standard, not a bus or peripheral interface.
+- FEC (×1): not an answer: Forward error correction is a coding technique, not a bus or interface standard.
+- FLIT (×1): not an answer: A flow control unit concept, not a named bus or peripheral standard.
+- FPGA Mezzanine Card Plus (×1): **to the Inbox** as FPGA Mezzanine Card Plus (heisenbug): VITA 57.4 (FMC+) mezzanine expansion standard for FPGA boards.
+- FPM (×1): not an answer: Fast Page Mode is a DRAM access mode, not a bus or peripheral interface.
+- Fast Ethernet (×1): not an answer: A networking standard, not a computer bus or peripheral interface.
+- Fast SCSI (×1): **to the Inbox** as Fast SCSI (npe): A SCSI-2 peripheral interface mode, widely known under the SCSI family.
+- Fast Wide SCSI (×1): **to the Inbox** as Fast Wide SCSI (leak): A wide, fast SCSI-2 peripheral interface mode.
+- Feature connector (×1): not an answer: A generic term for an expansion connector, not a named standard.
+- FeaturePak (×1): not an answer: Not a recognised computer bus or peripheral interface standard.
+- Fibre Channel (×1): **to the Inbox** as Fibre Channel (leak): ANSI/INCITS high-speed storage and peripheral interconnect standard.
+- Fibre Channel 1 Gb SCSI (×1): not an answer: Not a recognised standard name; it mixes Fibre Channel with an invented SCSI speed label.
+- Fibre Channel 16GFC (×1): **to the Inbox** as Fibre Channel 16GFC (leak): The 16 Gb/s generation of the Fibre Channel standard.
+- Fibre Channel 1GFC (×1): **to the Inbox** as Fibre Channel 1GFC (leak): The 1 Gb/s generation of the Fibre Channel standard.
+- Fibre Channel 2 Gb SCSI (×1): not an answer: Not a recognised standard name; it mixes Fibre Channel with an invented SCSI speed label.
+- Fibre Channel 2GFC (×1): **to the Inbox** as Fibre Channel 2GFC (leak): 2GFC is a named 2 Gbit/s speed grade of the Fibre Channel storage/peripheral interface standard.
+- Fibre Channel 32GFC (×1): **to the Inbox** as Fibre Channel 32GFC (leak): 32GFC is a named 32 Gbit/s speed grade of the Fibre Channel interface standard.
+- Fibre Channel 4 Gb SCSI (×1): not an answer: Mashes Fibre Channel speed with SCSI; not a single named standard.
+- Fibre Channel 4GFC (×1): **to the Inbox** as Fibre Channel 4GFC (leak): 4GFC is a named 4 Gbit/s speed grade of the Fibre Channel interface standard.
+- Fibre Channel 8GFC (×1): **to the Inbox** as Fibre Channel 8GFC (leak): 8GFC is a named 8 Gbit/s speed grade of the Fibre Channel interface standard.
+- Fireplane (×1): **to the Inbox** as Fireplane (race): Sun's Fireplane is a named system interconnect/bus used in UltraSPARC Sun Fire servers.
+- Floppy Disk (×1): not an answer: Names a storage medium, not a named bus or interface standard.
+- Floppy connector (×1): not an answer: Generic description of a physical connector, not a named standard.
+- Floppy disk drive interface (×1): not an answer: Generic descriptive phrase rather than a specifically named standard.
+- France (×1): not an answer: A country, not a computer interface standard.
+- Front Panel Data Port (×1): **to the Inbox** as Front Panel Data Port (race): FPDP is a named high-speed point-to-point data interface standard (ANSI/VITA).
+- Front-side bus (×1): **to the Inbox** as Front-side bus (npe): The front-side bus is a named CPU-to-chipset system bus used in many PCs.
+- Futurebus (×1): **to the Inbox** as Futurebus (leak): Futurebus (IEEE 896) is a named computer system bus standard.
+- G.9804 (×1): not an answer: An ITU-T access-network PON recommendation, not a computer bus or peripheral interface.
+- G.983 (×1): not an answer: An ITU-T broadband passive optical network recommendation, not a computer bus.
+- G.984 (×1): not an answer: An ITU-T GPON recommendation, a telecom access standard, not a computer bus.
+- G.987 (×1): not an answer: An ITU-T XG-PON recommendation, a telecom access standard, not a computer bus.
+- G.989 (×1): not an answer: An ITU-T NG-PON2 recommendation, a telecom access standard, not a computer bus.
+- G.SHDSL (×1): not an answer: A DSL telecom standard, not a computer bus or peripheral interface.
+- G.fast (×1): not an answer: A DSL telecom standard, not a computer bus or peripheral interface.
+- G.fast ITU G.9701 (×1): not an answer: A DSL telecom standard, not a computer bus or peripheral interface.
+- G.lite (×1): not an answer: A consumer ADSL telecom standard, not a computer bus or peripheral interface.
+- GB (×1): not an answer: A unit of data size, not a named interface standard.
+- GDDR3 (×1): not an answer: A graphics memory type, not a bus or peripheral interface standard.
+- GDDR4 (×1): not an answer: A graphics memory type, not a bus or peripheral interface standard.
+- GDDR5 (×1): not an answer: GDDR5 is a graphics memory chip standard, not a bus or peripheral interface.
+- GDDR5X (×1): not an answer: GDDR5X is a graphics memory chip standard, not a bus or peripheral interface.
+- GDDR6 (×1): not an answer: GDDR6 is a graphics memory chip standard, not a bus or peripheral interface.
+- GDDR6X (×1): not an answer: GDDR6X is a graphics memory chip standard, not a bus or peripheral interface.
+- GIO (×1): **to the Inbox** as GIO (leak): GIO is SGI's named I/O bus used in Indy and Indigo workstations.
+- GIO 64 64-bit/40 MHz (×1): **to the Inbox** as GIO64 (race): GIO64 is the 64-bit variant of SGI's GIO bus, and the guess names its 40 MHz timing.
+- GMII (×1): not an answer: GMII is a chip-to-chip networking interface between MAC and PHY, not a computer bus or peripheral interface.
+- GND (×1): not an answer: GND is a ground signal or pin, not a named bus or interface standard.
+- GPIB/HPIB (×1): the model's name 'GPIB' is already in the bank: GPIB (IEEE-488) is the named instrument and peripheral bus, also sold by HP as HPIB.
+- GPON (×1): not an answer: GPON is a telecom passive optical network access standard, not a computer bus or peripheral interface.
+- GPRS (×1): not an answer: GPRS is a mobile cellular data standard, not a computer bus or peripheral interface.
+- GSC bus (×1): **to the Inbox** as GSC (heisenbug): GSC is HP's General System Connect bus used in PA-RISC workstations.
+- GSC/HSC (×1): **to the Inbox** as GSC/HSC (heisenbug): GSC and HSC are both named HP computer buses from the PA-RISC era.
+- GSM (×1): not an answer: GSM is a mobile telephony standard, not a computer bus or peripheral interface.
+- GSM CSD (×1): not an answer: GSM CSD is a mobile circuit-switched data service, not a computer bus or peripheral interface.
+- GT/s (×1): not an answer: GT/s is a unit of transfer rate, not a named standard.
+- Gang of Nine (×1): not an answer: Gang of Nine is the name of the PC maker group that backed EISA, not a bus standard itself.
+- Gbit/s (×1): not an answer: Gbit/s is a unit of data rate, not a named standard.
+- General (×1): not an answer: General is not a named bus or interface standard.
+- General-purpose input/output (×1): not an answer: General-purpose input/output is a generic pin function, not a named standard.
+- Gigabit Ethernet (×1): not an answer: Gigabit Ethernet is a networking standard, not a computer bus or peripheral interface.
+- Gigabit MII (×1): not an answer: Gigabit MII is a networking MAC-PHY interface, not a computer bus or peripheral interface.
+- Gunning transceiver logic (×1): **to the Inbox** as Gunning Transceiver Logic (heisenbug): Gunning Transceiver Logic is the signaling standard used on Intel's P6-era processor front-side bus.
+- HBM (×1): not an answer: HBM is a memory stacking standard, not a bus or peripheral interface.
+- HBM2 (×1): not an answer: HBM2 is a memory stacking standard, not a bus or peripheral interface.
+- HBM2e (×1): not an answer: HBM is a DRAM stacking interface, not a computer system bus, expansion bus or peripheral interface.
+- HBM2e [ 59 ] (×1): not an answer: Contains a citation artifact, and HBM is a memory interface rather than a bus or peripheral standard.
+- HBM3 (×1): not an answer: HBM is a memory interface, not a bus or peripheral standard.
+- HBM3E (×1): not an answer: HBM is a memory interface, not a bus or peripheral standard.
+- HBM4 (×1): not an answer: HBM is a memory interface, not a bus or peripheral standard.
+- HD DVD Controller (×1): not an answer: HD DVD was an optical disc format, and this is not a named bus or interface standard.
+- HD-SDI (×1): not an answer: A broadcast video transport standard, not a computer bus or peripheral interface.
+- HDSL (×1): not an answer: A telecommunications DSL technology, not a computer bus or peripheral interface.
+- HDSL ITU G.991.1 a.k.a. DS1 (×1): not an answer: A telecommunications DSL standard, not a computer bus or peripheral interface.
+- HIL (×1): **to the Inbox** as HP-HIL (race): HP-HIL (Human Interface Link) was Hewlett-Packard's peripheral input interface for its workstations and calculators.
+- HIO bus (×1): **to the Inbox** as HP-HIO bus (race): The HP-HIO (Hewlett-Packard Input/Output) bus was an expansion bus on HP 9000 series workstations.
+- HIPPI (×1): **to the Inbox** as HIPPI (leak): HIPPI (High-Performance Parallel Interface) is an ANSI computer channel and bus standard for high-speed transfer.
+- HIPPI High Performance Parallel Interface (×1): the model's name 'HIPPI' is **in the Inbox only: still rejected in play**: HIPPI (High-Performance Parallel Interface) is an ANSI computer channel and bus standard for high-speed transfer.
+- HMC (×1): not an answer: Hybrid Memory Cube is a memory interface, not a bus or peripheral standard.
+- HMC2 (×1): not an answer: Hybrid Memory Cube is a memory interface, not a bus or peripheral standard.
+- HP GSC bus (×1): **to the Inbox** as HP GSC bus (race): The GSC (General System Connect) bus was a system bus on HP PA-RISC workstations and servers.
+- HP Precision Bus (×1): **to the Inbox** as HP Precision Bus (race): HP Precision Bus (HP-PB) was Hewlett-Packard's system bus for its PA-RISC computers.
+- HP-IL (×1): **to the Inbox** as HP-IL (race): HP-IL (HP Interface Loop) was Hewlett-Packard's serial peripheral interface for its calculators and computers.
+- HSCSD (×1): not an answer: A cellular circuit-switched data service, not a computer bus or peripheral interface.
+- HSP (×1): not an answer: Too ambiguous to identify as a named bus or peripheral interface standard.
+- HSPA (×1): not an answer: A cellular mobile data standard, not a computer bus or peripheral interface.
+- HSPA+ (×1): not an answer: A cellular mobile data standard, not a computer bus or peripheral interface.
+- Hard disk drive (×1): not an answer: A storage device, not a named bus or interface standard.
+- Harvard architecture (×1): not an answer: A processor design architecture, not a named bus or peripheral interface standard.
+- High Density MFM Floppy Disk Controller (×1): not an answer: A descriptive device category, not a named bus or interface standard.
+- High Speed LAN Instrument Protocol (×1): **to the Inbox** as HiSLIP (race): HiSLIP is a named IVI/LXI protocol for connecting test instruments as peripherals, though it runs over Ethernet.
+- HomePlug AV (×1): not an answer: It is a powerline networking standard, not a computer bus or peripheral interface.
+- Host adapter (×1): not an answer: This is a generic hardware term, not a named standard.
+- HyperTransport 2.0 (×1): **to the Inbox** as HyperTransport 2.0 (race): HyperTransport 2.0 is a named revision of the HyperTransport system bus standard.
+- HyperTransport 3.0 (×1): **to the Inbox** as HyperTransport 3.0 (race): HyperTransport 3.0 is a named revision of the HyperTransport system bus standard.
+- HyperTransport 3.1 (×1): **to the Inbox** as HyperTransport 3.1 (race): HyperTransport 3.1 is a named revision of the HyperTransport system bus standard.
+- HyperTransport Consortium (×1): not an answer: This is the industry body that maintains the standard, not the standard itself.
+- HyperTransport Infinity Fabric (×1): not an answer: This mixes two names; Infinity Fabric is AMD's own interconnect, not HyperTransport.
+- I/O (×1): not an answer: This is a generic term for input/output, not a named standard.
+- IBM (×1): not an answer: This is a company name, not a bus or interface standard.
+- IBM 709 (×1): not an answer: This is a computer model, not a bus or interface standard.
+- IBM Elastic Interface (×1): not an answer: I am not confident this is a real, named bus or peripheral standard.
+- IBM PC (×1): not an answer: This names a computer platform, not a bus or interface standard.
+- IBM PC Network (×1): not an answer: This was an IBM LAN product, not a computer bus or peripheral interface.
+- IBM clones (×1): not an answer: This refers to a class of computers, not a named standard.
+- IDSL (×1): not an answer: This is an ISDN-based telecom service, not a computer bus or peripheral interface.
+- IEEE 1355 (×1): **to the Inbox** as IEEE 1355 (heisenbug): IEEE 1355 is a named serial interconnect standard for multiprocessor and embedded systems.
+- IEEE 1394 interface (×1): **to the Inbox** as IEEE 1394 (FireWire) (npe): IEEE 1394, known as FireWire, is a named high-speed serial peripheral interface standard.
+- IEEE 802.11a (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11ac (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11ad (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11ax (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11ay (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11b (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11be (×1): not an answer: This is a wireless LAN standard, not a computer bus or peripheral interface.
+- IEEE 802.11bn (×1): not an answer: A Wi-Fi wireless networking amendment, not a bus or peripheral interface.
+- IEEE 802.11g (×1): not an answer: A Wi-Fi wireless networking standard, not a bus or peripheral interface.
+- IEEE 802.11g with 125 High Speed Mode (×1): not an answer: A proprietary Wi-Fi speed enhancement, not a bus or peripheral interface.
+- IEEE 802.11g with 125 High Speed Mode by Broadcom (×1): not an answer: A vendor Wi-Fi speed enhancement, not a bus or peripheral interface.
+- IEEE 802.11g with Nitro by Conexant (×1): not an answer: A vendor Wi-Fi speed enhancement, not a bus or peripheral interface.
+- IEEE 802.11g with Super G (×1): not an answer: A vendor Wi-Fi speed enhancement, not a bus or peripheral interface.
+- IEEE 802.11g with Super G by Atheros (×1): not an answer: A vendor Wi-Fi speed enhancement, not a bus or peripheral interface.
+- IEEE 802.11n (×1): not an answer: A Wi-Fi wireless networking standard, not a bus or peripheral interface.
+- IEEE-696 (×1): **to the Inbox** as IEEE 696 (race): IEEE 696 is the S-100 bus standard, a historic microcomputer expansion bus.
+- IFSP (×1): not an answer: Not a recognised computer bus or peripheral interface standard.
+- IP addresses (×1): not an answer: A network addressing scheme, not a bus or peripheral interface.
+- IPI (×1): **to the Inbox** as IPI (race): IPI (Intelligent Peripheral Interface, ANSI X3.129) is a disk and tape controller interface standard.
+- IRIG and related (×1): not an answer: IRIG is a range-timing and telemetry standard, not a computer bus or peripheral interface.
+- ISA 16-Bit/8.33 MHz (×1): the model's name 'ISA' is already in the bank: A 16-bit, 8.33 MHz configuration of the ISA expansion bus.
+- ISA 8-Bit/4.77 MHz (×1): the model's name 'ISA' is already in the bank: An 8-bit, 4.77 MHz configuration of the ISA expansion bus.
+- ISA-16 (×1): the model's name 'ISA' is already in the bank: The 16-bit variant of the ISA expansion bus.
+- ISA-8 (×1): the model's name 'ISA' is already in the bank: The 8-bit variant of the ISA expansion bus.
+- ISDN (×1): not an answer: A telephone-network digital communication standard, not a computer bus or peripheral interface.
+- ISDN Basic Rate Interface (×1): not an answer: A telephone-network access interface, not a computer bus or peripheral interface.
+- ISO 11992 (×1): not an answer: A vehicle trailer data-communication standard, not clearly a computer bus or peripheral interface.
+- ISP-side text/image compression (×1): not an answer: A data compression technique, not a bus or peripheral interface.
+- Industry Standard Architecture or ISA (×1): the model's name 'ISA' is already in the bank: ISA (Industry Standard Architecture) is the classic PC expansion bus.
+- InfiniBand DDR 12× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: InfiniBand is a high-speed I/O interconnect standard, and DDR 12× is one of its link-width modes.
+- InfiniBand DDR 1× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: InfiniBand is a high-speed I/O interconnect standard, and DDR 1× is one of its link-width modes.
+- InfiniBand DDR 4× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: InfiniBand is a high-speed I/O interconnect standard, and DDR 4× is one of its link-width modes.
+- InfiniBand DDR 8× [ 25 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand EDR 12× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand EDR 1× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand EDR 4× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand EDR 8× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR 12× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR 1× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR 4× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR 8× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR-10 12× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR-10 1× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR-10 4× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand FDR-10 8× [ 26 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand GDR 12× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand GDR 1× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand GDR 4× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand GDR 8× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand HDR 12× [ 27 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand HDR 1× [ 27 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand HDR 4× [ 27 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand HDR 8× [ 27 ] (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand NDR 12× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand NDR 1× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand NDR 4× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand NDR 8× (×1): not an answer: Speed grade and link width of InfiniBand, not a distinct standard.
+- InfiniBand QDR 12× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: QDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand QDR 1× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: QDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand QDR 4× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: QDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand QDR 8× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: QDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand SDR 12× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: SDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand SDR 1× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: SDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand SDR 4× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: SDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand SDR 8× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: SDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand XDR 12× (×1): the model's name 'InfiniBand' is already in the bank: XDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand XDR 1× (×1): the model's name 'InfiniBand' is already in the bank: XDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand XDR 4× (×1): the model's name 'InfiniBand' is already in the bank: XDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand XDR 8× (×1): the model's name 'InfiniBand' is already in the bank: XDR is a speed grade of the InfiniBand interconnect standard.
+- InfiniBand single 4× [ 25 ] (×1): the model's name 'InfiniBand' is already in the bank: Single data rate is a speed grade of the InfiniBand interconnect standard.
+- Infinity Fabric (×1): **to the Inbox** as Infinity Fabric (race): AMD's proprietary interconnect for CPU and GPU system components, though not an open standard.
+- Instabus (×1): not an answer: It is a building-automation bus, not a computer system or peripheral bus.
+- Instrument control (×1): not an answer: A generic phrase, not a named standard.
+- Intel 80486 (×1): not an answer: A CPU, not a bus or peripheral interface standard.
+- Intel 8080 (×1): not an answer: A CPU, not a bus or peripheral interface standard.
+- Intel HD Audio (×1): **to the Inbox** as Intel High Definition Audio (race): A PC audio codec interface standard linking audio hardware to the system.
+- Intel High Definition Audio (×1): already added to the Inbox earlier in this run: A PC audio codec interface standard linking audio hardware to the system.
+- Intel High Definition Audio rev. 1.0 [ 62 ] (×1): the model's name 'Intel High Definition Audio' is **in the Inbox only: still rejected in play**: A PC audio codec interface standard linking audio hardware to the system.
+- Intel Hub Architecture (×1): **to the Inbox** as Intel Hub Architecture (heisenbug): A chipset interconnect bus that linked Intel's memory and I/O controller hubs.
+- Intel QuickPath Interconnect (×1): **to the Inbox** as Intel QuickPath Interconnect (leak): Intel's point-to-point system interconnect for CPUs and chipsets.
+- Intel Ultra Path Interconnect (×1): **to the Inbox** as Intel Ultra Path Interconnect (race): Intel's successor to QuickPath Interconnect for multi-socket system links.
+- Inter-Chip USB (×1): **to the Inbox** as Inter-Chip USB (heisenbug): A USB-IF standard extending USB 2.0 for chip-to-chip peripheral links.
+- Interconnection Speeds Compared (×1): not an answer: This is a comparison topic, not a named bus or interface standard.
+- Interface name (×1): not an answer: This is a generic phrase, not a named standard.
+- International (×1): not an answer: This is not a named standard.
+- International Blinking Pattern Interpretation (×1): not an answer: IBPI is a drive status LED signalling convention, not a bus or peripheral interface standard.
+- Internet service providers (×1): not an answer: These are companies, not computing standards.
+- IrDA (×1): **to the Inbox** as IrDA (npe): IrDA is the Infrared Data Association's standard for short-range infrared peripheral and data links.
+- IrDA -Control (×1): **to the Inbox** as IrDA Control (heisenbug): IrDA Control is a named IrDA specification for infrared device control.
+- IrDA -FIR (×1): **to the Inbox** as IrDA FIR (race): FIR (Fast Infrared) is a named IrDA physical-layer speed specification.
+- IrDA -Giga-IR (×1): **to the Inbox** as IrDA GigaIR (heisenbug): GigaIR is a named high-speed IrDA physical-layer specification.
+- IrDA -SIR (×1): **to the Inbox** as IrDA SIR (leak): SIR (Serial Infrared) is the original named IrDA physical-layer specification.
+- IrDA -UFIR (×1): **to the Inbox** as IrDA UFIR (heisenbug): UFIR (Ultra Fast Infrared) is a named IrDA physical-layer specification.
+- IrDA -VFIR (×1): **to the Inbox** as IrDA VFIR (heisenbug): VFIR (Very Fast Infrared) is a named IrDA physical-layer specification.
+- Israel (×1): not an answer: This is a country, not a computing standard.
+- JEDEC (×1): not an answer: JEDEC is a standards body, not a specific bus or interface standard.
+- JEIDA memory card (×1): **to the Inbox** as JEIDA memory card (leak): The JEIDA memory card standard is a named Japanese peripheral card interface spec that predates PC Card.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, not a computing standard.
+- KNX (×1): **to the Inbox** as KNX (race): KNX is a named building-automation fieldbus standard.
+- LOM port (×1): not an answer: LOM (LAN on Motherboard) is a management port concept, not a named bus or interface standard.
+- LR-VDSL2 (×1): not an answer: This is a DSL telecom access standard, not a computer bus or peripheral interface.
+- LTE (×1): not an answer: LTE is a cellular telecom standard, not a computer bus or peripheral interface.
+- LTE Cat 1 (×1): not an answer: LTE device categories are cellular capability classes, not bus or peripheral standards.
+- LTE Cat 10 (×1): not an answer: LTE device categories are cellular capability classes, not bus or peripheral standards.
+- LTE Cat 11 (×1): not an answer: LTE device categories are cellular capability classes, not bus or peripheral standards.
+- LTE Cat 12 (×1): not an answer: LTE device categories are cellular capability classes, not bus or peripheral standards.
+- LTE Cat 13 (×1): not an answer: LTE device categories are cellular capability classes, not bus or peripheral standards.
+- LTE Cat 14 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 16 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 18 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 2 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 20 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 21 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 3 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 4 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 5 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 6 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 7 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 8 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Cat 9 (×1): not an answer: LTE UE category is a cellular modem class, not a computer bus or peripheral interface.
+- LTE Categories 1 (×1): not an answer: LTE UE categories are cellular modem classes, not a computer bus or peripheral interface.
+- LTE Categories 2 (×1): not an answer: LTE UE categories are cellular modem classes, not a computer bus or peripheral interface.
+- LVDS Display Interface (×1): **to the Inbox** as LVDS Display Interface (heisenbug): OpenLDI (LVDS Display Interface) is a named internal display interface standard built on LVDS signalling, though very obscure.
+- LVDS Display Interface [ 63 ] (×1): not an answer: The bracketed citation marker is a Wikipedia artifact, not a valid answer name.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance template text, not a standard.
+- Legacy port (×1): not an answer: A generic descriptive term, not a named standard.
+- Line 21 (×1): not an answer: Refers to an NTSC video line used for closed captioning data, not a computer bus or peripheral interface.
+- Line Replaceable Items/Units (×1): not an answer: An aviation maintenance term, not a computing standard.
+- List of Internet access technology bit rates (×1): not an answer: A Wikipedia list article, not a named standard.
+- List of bus bandwidths (×1): not an answer: A Wikipedia list article, not a named standard.
+- List of computer bus interfaces (×1): not an answer: A Wikipedia list article, not a single named standard.
+- List of device bandwidths (×1): not an answer: A Wikipedia list article, not a named standard.
+- List of interface bit rates (×1): not an answer: A list article about bit rates, not a named bus or interface standard.
+- List of network buses (×1): not an answer: A list article, not a specific named standard.
+- List of wireless network protocols (×1): not an answer: A list article about wireless protocols, not a bus or peripheral interface.
+- Local Bus 98 (×1): **to the Inbox** as Local Bus 98 (heisenbug): NEC's PC-98 local bus, a real system bus standard for those machines.
+- Local Bus 98 32-bit/33 MHz (×1): not an answer: A specification annotation rather than a distinct named standard, and I am unsure it is a real variant.
+- Local area networks (×1): not an answer: A general networking category, not a named standard.
+- Local bus (×1): not an answer: A generic term for a class of buses, not a named standard.
+- LocalTalk (×1): not an answer: Apple's low-speed networking cabling and protocol, better classed as a network link than a bus or peripheral interface.
+- Low Pin Count or LPC (×1): **to the Inbox** as Low Pin Count (LPC) (leak): Intel's LPC bus, a real system bus used for legacy peripherals on PC motherboards.
+- Low-voltage differential signaling (×1): not an answer: An electrical signaling method used within interfaces, not a bus or interface standard itself.
+- M-PHY (×1): not an answer: A MIPI physical-layer specification, not a complete bus or peripheral interface standard.
+- M.2 (×1): **to the Inbox** as M.2 (npe): A standard form factor and interface specification for PCIe and SATA expansion cards.
+- MAC (×1): not an answer: Media Access Control is a networking sublayer concept, not a bus or interface standard.
+- MADI (×1): not an answer: AES10 is a digital audio transport standard, not a computer bus or peripheral interface.
+- MBus (×1): not an answer: The M-Bus for utility meters is not a computer bus or peripheral interface, and I am unsure of any other match.
+- MCA 32-bit/10 MHz (×1): **to the Inbox** as Micro Channel Architecture (MCA) (race): IBM's Micro Channel bus, whose 32-bit extension ran at 10 MHz.
+- MCA 32-bit/20 MHz (×1): not an answer: I know of no 20 MHz MCA specification, so this is unsure and not a recognised variant.
+- MFM (×1): not an answer: Modified Frequency Modulation is a data encoding scheme, not an interface standard.
+- MFM hard disk (×1): not an answer: A description of a drive type using MFM encoding, not a named interface standard.
+- MGT (×1): not an answer: No recognisable computer bus or peripheral interface standard matches this.
+- MHz (×1): not an answer: A unit of frequency, not a standard.
+- MIDI (×1): **to the Inbox** as MIDI (npe): Musical Instrument Digital Interface, a standard serial peripheral interface for connecting instruments and computers.
+- MIL-STD-1553 (×1): **to the Inbox** as MIL-STD-1553 (race): A military standard data bus widely used in avionics computer systems.
+- MIL-STD-1553B (×1): **to the Inbox** as MIL-STD-1553B (race): The revised B version of the MIL-STD-1553 avionics data bus standard.
+- MOST Bus (×1): **to the Inbox** as MOST Bus (heisenbug): Media Oriented Systems Transport, a real automotive multimedia bus standard.
+- MSDSL (×1): not an answer: Not a computer bus or peripheral interface standard.
+- Macintosh II (×1): not an answer: A computer model, not a bus or interface standard.
+- Macintosh LC (×1): not an answer: A computer model, not a bus or interface standard.
+- Massbus (×1): **to the Inbox** as MASSBUS (race): DEC's peripheral bus for disk and tape drives on PDP-10 and PDP-11 systems.
+- Master/slave (×1): not an answer: A general design pattern, not a named standard.
+- Mbit/s (×1): not an answer: A unit of data rate, not a standard.
+- McASP (×1): not an answer: An on-chip audio serial port peripheral on TI processors, not a bus standard.
+- Memory address (×1): not an answer: A general concept, not a named standard.
+- Memory types (×1): not an answer: A generic category, not a named standard.
+- Meter-Bus (×1): **to the Inbox** as M-Bus (Meter-Bus) (race): EN 13757-2 fieldbus standard for utility meters, a named peripheral bus.
+- MicroChannel or MCA (×1): the model's name 'MicroChannel' is already in the bank: IBM's Micro Channel Architecture (MCA), a named expansion bus for PS/2 systems.
+- Microsecond Bus (×1): not an answer: No such named bus standard exists.
+- MoCA (×1): not an answer: A home networking coax standard, not a computer bus or peripheral interface.
+- MoCA 1.0 [ 22 ] (×1): not an answer: A home networking coax standard, not a computer bus or peripheral interface.
+- MoCA 1.1 [ 22 ] (×1): not an answer: A home networking coax standard, not a computer bus or peripheral interface.
+- MoCa 2.0 (×1): not an answer: A home networking coax standard, not a computer bus or peripheral interface.
+- Modbus (×1): **to the Inbox** as Modbus (leak): A named industrial serial fieldbus protocol for connecting field devices.
+- Modem 110 baud (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 1200 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 1200/75 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 14.4 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 2000 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 2400 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 28.8 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 300 (×1): not an answer: A modem speed rating, not a bus or interface standard.
+- Modem 33.6 (×1): not an answer: A modem speed rating, not a bus or peripheral interface standard.
+- Modem 4800 (×1): not an answer: A modem speed rating, not a bus or peripheral interface standard.
+- Modem 4800/75 (×1): not an answer: A modem speed rating, not a bus or peripheral interface standard.
+- Modem 56k (×1): not an answer: A modem speed rating, not a bus or peripheral interface standard.
+- Modem 9600 (×1): not an answer: A modem speed rating, not a bus or peripheral interface standard.
+- Modem data compression (×1): not an answer: A modem feature, not a bus or peripheral interface standard.
+- Module type (×1): not an answer: Not a named standard.
+- Moore's law (×1): not an answer: An observation about transistor counts, not an interface standard.
+- Morse code (×1): not an answer: A telegraphy encoding, not a computer interface standard.
+- Mostek (×1): not an answer: A chip company, not a standard.
+- Motherboard expansion slot (×1): not an answer: A generic hardware feature, not a named standard.
+- Motorola 68000 (×1): not an answer: A CPU, not a bus or peripheral interface standard.
+- Multi-Vendor Integration Protocol (×1): **to the Inbox** as MVIP (race): MVIP is a named PC telephony bus standard for connecting expansion boards, but few players would recall it.
+- Multi-master bus (×1): not an answer: A generic bus arbitration concept, not a named standard.
+- Multibus for industrial systems (×1): the model's name 'Multibus' is already in the bank: Multibus (Multibus I) is a named Intel system bus for industrial computers, fairly rare in trivia answers.
+- Multidrop (×1): not an answer: A generic bus topology, not a named standard.
+- Multidrop bus (×1): not an answer: A generic bus topology, not a named standard.
+- Myri 10G (×1): not an answer: A networking interconnect, not a bus or peripheral interface.
+- Myrinet 2000 (×1): not an answer: A networking technology, not a bus or peripheral interface.
+- NESA (×1): not an answer: Unsure whether this is a recognised bus standard.
+- NESA 32-bit/8 MHz (×1): not an answer: Unsure whether this is a recognised bus standard.
+- NG-PON2 (×1): not an answer: An optical access network standard, not a computer bus.
+- NMEA 0183 (×1): not an answer: A marine instrument data sentence protocol, not a computer bus or peripheral standard.
+- NMEA 2000 (×1): not an answer: A marine vessel network standard, not a computer bus or peripheral standard.
+- NMEA OneNet (×1): not an answer: A marine Ethernet network standard, not a computer bus or peripheral standard.
+- NTSC Line 21 closed captioning (×1): not an answer: A broadcast TV caption data service, not a computer bus or peripheral interface.
+- NUMAlink (×1): **to the Inbox** as NUMAlink (race): SGI's proprietary interconnect for NUMA system buses.
+- NUMAlink 2 (×1): **to the Inbox** as NUMAlink 2 (heisenbug): A NUMAlink generation used in SGI Origin 3000 systems.
+- NUMAlink 3 (×1): **to the Inbox** as NUMAlink 3 (heisenbug): A NUMAlink generation used in SGI Altix 3000 systems.
+- NUMAlink 4 (×1): **to the Inbox** as NUMAlink 4 (heisenbug): A NUMAlink generation used in SGI Altix 4000 systems.
+- NUMAlink 5 (×1): **to the Inbox** as NUMAlink 5 (heisenbug): A NUMAlink generation used in SGI UV systems.
+- NUMAlink 6 (×1): not an answer: Unsure whether this is a documented NUMAlink generation.
+- NUMAlink 7 (×1): not an answer: Unsure whether this is a documented NUMAlink generation.
+- NUMAlink 8 (×1): not an answer: Unsure whether this is a documented NUMAlink generation.
+- NVLink (×1): **to the Inbox** as NVLink (leak): NVIDIA's high-speed interconnect for GPU and CPU connections.
+- NVLink 1.0 (×1): **to the Inbox** as NVLink 1.0 (heisenbug): The first NVLink generation, used in Pascal GPUs.
+- NVLink 2.0 (×1): **to the Inbox** as NVLink 2.0 (heisenbug): The second NVLink generation, used in Volta GPUs.
+- NVLink 3.0 (×1): **to the Inbox** as NVLink 3.0 (heisenbug): The third NVLink generation, used in Ampere GPUs.
+- NVLink 4.0 (×1): **to the Inbox** as NVLink 4.0 (heisenbug): The fourth NVLink generation, used in Hopper GPUs.
+- NVLink 5.0 (×1): **to the Inbox** as NVLink 5.0 (heisenbug): The fifth NVLink generation, used in Blackwell GPUs.
+- NVM Express (×1): **to the Inbox** as NVM Express (npe): NVMe, the host controller interface for SSDs over PCIe.
+- NVMe over M.2 or U.2 (×1): not an answer: A description of form factors and connectors, not a named standard.
+- Narrowband (×1): not an answer: A general signal-bandwidth term, not a named standard.
+- National (×1): not an answer: Not a named bus or interface standard.
+- NeXT (×1): not an answer: The company and its computers, not a bus or interface standard; NeXTBus is the bus.
+- Need for Speed (×1): not an answer: A racing video game series.
+- Network (×1): not an answer: Too generic to be a named standard.
+- Network on a chip (×1): not an answer: A general design concept, not a named standard.
+- Network on chip (×1): not an answer: A general design concept, not a named standard.
+- Normal human speech (×1): not an answer: A joke answer, not a computing standard.
+- NuBus 10 MHz (×1): the model's name 'NuBus' is already in the bank: NuBus is Apple's Macintosh expansion bus standard, and this guess names it with a clock speed.
+- NuBus or IEEE 1196 (×1): the model's name 'NuBus' is already in the bank: IEEE 1196 is the standard number for NuBus, so this names the same expansion bus.
+- NuBus90 20 MHz (×1): **to the Inbox** as NuBus90 (race): NuBus90 is a real NuBus variant (IEEE 1196 family) used on later Macintosh-era designs.
+- OC-12 (×1): not an answer: OC-12 is a SONET optical telecom transmission rate, not a computer bus or peripheral interface.
+- OC-1536 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-18 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-192 (×1): not an answer: OC-192 is an optical telecom transmission rate, not a computer bus or peripheral interface.
+- OC-24 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-256 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-3 (×1): not an answer: OC-3 is a SONET optical telecom transmission rate, not a computer bus or peripheral interface.
+- OC-3072 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-36 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-48 (×1): not an answer: OC-48 is a SONET optical telecom transmission rate, not a computer bus or peripheral interface.
+- OC-768 (×1): not an answer: OC-768 is a SONET optical telecom transmission rate, not a computer bus or peripheral interface.
+- OC-9 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OC-96 (×1): not an answer: This is an optical carrier telecom rate, not a computer bus or peripheral interface.
+- OFDM system comparison table (×1): not an answer: This is a comparison table about a modulation scheme, not a named bus or peripheral standard.
+- OPTi local bus (×1): not an answer: I am not confident a named OPTi local bus standard exists, so I cannot verify it.
+- Omni-Path (×1): not an answer: Omni-Path is a high-performance cluster network fabric, not a system bus or peripheral interface.
+- Omninet (×1): not an answer: Omninet was a Corvus local area network, not a system bus or peripheral interface standard.
+- OpenVPX (×1): **to the Inbox** as OpenVPX (race): OpenVPX (VITA 65) is a real backplane and system bus standard for embedded VPX systems.
+- OpenWebNet (×1): not an answer: OpenWebNet is a home automation protocol, not a computer bus or peripheral interface.
+- Optical Carrier transmission rates (×1): not an answer: This describes SONET telecom transmission rates, not a computer bus or peripheral interface.
+- Orders of magnitude (×1): not an answer: This is a mathematical concept, not a computer bus or peripheral interface standard.
+- Other (×1): not an answer: This is not a named standard at all.
+- P2P (×1): not an answer: Peer-to-peer is a networking model, not a computer bus or peripheral interface.
+- PAM-4 (×1): not an answer: PAM-4 is a signalling modulation scheme used by buses, not a named bus standard itself.
+- PAM4 (×1): not an answer: PAM4 is a signalling modulation scheme used by buses, not a named bus standard itself.
+- PC (×1): not an answer: Too ambiguous; it names a machine class rather than a bus or peripheral interface standard.
+- PC Card 16-bit 100 ns byte mode (×1): not an answer: This is a memory timing and access mode within the PC Card standard, not a separate standard.
+- PC Card 16-bit 100 ns word mode (×1): not an answer: This is a memory timing and access mode within the PC Card standard, not a separate standard.
+- PC Card 16-bit 255 ns byte mode (×1): not an answer: This is a memory timing and access mode within the PC Card standard, not a separate standard.
+- PC Card 16-bit 255 ns word mode (×1): not an answer: This is a memory timing and access mode within the PC Card standard, not a separate standard.
+- PC Card 32-bit (×1): the model's name 'CardBus' is already in the bank: CardBus is the distinct 32-bit successor protocol to 16-bit PC Card, often called 32-bit PC Card.
+- PC/104 (×1): **to the Inbox** as PC/104 (leak): PC/104 is a real stackable embedded bus standard based on the ISA bus.
+- PC/104-Plus (×1): **to the Inbox** as PC/104-Plus (race): PC/104-Plus is a real embedded bus standard that adds PCI to the PC/104 stack.
+- PCI 32-bit/33 MHz (×1): not an answer: This is a width and clock configuration of the PCI standard, not a separate standard.
+- PCI 32-bit/66 MHz (×1): not an answer: This is a width and clock configuration of the PCI standard, not a separate standard.
+- PCI 64-bit/100 MHz (×1): not an answer: This is a width and clock configuration of the PCI standard, not a separate standard.
+- PCI 64-bit/33 MHz (×1): not an answer: This is a width and clock configuration of the PCI standard, not a separate standard.
+- PCI 64-bit/66 MHz (×1): not an answer: This is a width and clock configuration of the PCI standard, not a separate standard.
+- PCI Express 1.0 (×1): **to the Inbox** as PCI Express 1.0 (leak): PCI Express 1.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 2.0 (×1): **to the Inbox** as PCI Express 2.0 (leak): PCI Express 2.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 3.0 (×1): **to the Inbox** as PCI Express 3.0 (leak): PCI Express 3.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 4.0 (×1): **to the Inbox** as PCI Express 4.0 (race): PCI Express 4.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 5.0 (×1): **to the Inbox** as PCI Express 5.0 (race): PCI Express 5.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 6.0 (×1): **to the Inbox** as PCI Express 6.0 (race): PCI Express 6.0 is a real published revision of the PCI Express bus standard.
+- PCI Express 7.0 (×1): **to the Inbox** as PCI Express 7.0 (heisenbug): PCI Express 7.0 is a real, very recent revision of the PCI Express bus standard.
+- PCI Express External Cabling (×1): **to the Inbox** as PCI Express External Cabling (race): PCI Express External Cabling is a real PCI-SIG specification for external PCIe links.
+- PCI Express or PCIe (×1): the model's name 'PCI Express' is already in the bank: PCI Express, abbreviated PCIe, is the standard most players would name.
+- PCI Extended (×1): **to the Inbox** as PCI-X (leak): "PCI Extended" is an alternate name for the PCI-X bus standard.
+- PCI bus (×1): the model's name 'PCI' is already in the bank: PCI is the standard expansion bus most players would name first.
+- PCI-104 (×1): **to the Inbox** as PCI-104 (leak): PCI-104 is a PC/104-family stackable bus standard based on PCI.
+- PCI-X (×1): already added to the Inbox earlier in this run: PCI-X is a named, widely used extension of the PCI bus.
+- PCI-X DDR 16-bit (×1): not an answer: This is a speed and width mode of PCI-X 2.0, not a separate named standard.
+- PCI-X QDR 16-bit (×1): not an answer: This is a speed and width mode of PCI-X 2.0, not a separate named standard.
+- PCI/104 (×1): already added to the Inbox earlier in this run: PCI/104 is a PC/104-family stackable bus standard based on PCI.
+- PCI/104-Express (×1): **to the Inbox** as PCI/104-Express (race): PCI/104-Express is a named PC/104-family stackable bus standard using PCI Express.
+- PDP (×1): not an answer: PDP is a family of Digital Equipment computers, not a bus or peripheral interface standard.
+- PDP-11 (×1): not an answer: The PDP-11 is a computer model, not a bus or peripheral interface standard.
+- PDS (×1): **to the Inbox** as Processor Direct Slot (race): Processor Direct Slot (PDS) was a named expansion slot and bus on certain Apple Macintosh models.
+- PHY (×1): not an answer: PHY is a generic networking physical-layer chip or block, not a named bus or peripheral standard.
+- PIO (×1): not an answer: PIO is a generic programmed I/O transfer method, not a named bus or interface standard.
+- POTS (×1): not an answer: POTS is a telephone service, not a computer bus or peripheral interface standard.
+- PXI (×1): **to the Inbox** as PXI (race): PXI (PCI eXtensions for Instrumentation) is a named bus standard based on PCI.
+- Palm Multi-Connector (×1): **to the Inbox** as Palm Multi-Connector (race): Palm Multi-Connector is a named Palm handheld peripheral and sync connector standard.
+- Palm Serial (×1): not an answer: I am not confident this is a recognised named Palm connector standard.
+- Palm Universal Connector (×1): **to the Inbox** as Palm Universal Connector (race): Palm Universal Connector is a named Palm handheld peripheral connector standard.
+- Parallel (×1): not an answer: Parallel is a generic term, not a specific named standard.
+- Parallel SCSI (×1): **to the Inbox** as Parallel SCSI (leak): Parallel SCSI (SPI) is a named parallel peripheral bus standard.
+- Parallel port (×1): **to the Inbox** as Parallel port (npe): The parallel port is a named computer peripheral interface, standardised as IEEE 1284.
+- Peripheral (×1): not an answer: Peripheral is a generic term, not a specific named standard.
+- Peripheral Component Interconnect or Conventional PCI (×1): the model's name 'Peripheral Component Interconnect' is already in the bank: This is the full name of the PCI bus standard, also called Conventional PCI.
+- Peripheral bus (×1): not an answer: Peripheral bus is a generic term, not a specific named standard.
+- Persistent binding (×1): not an answer: Persistent binding is a SCSI configuration concept, not a named bus standard.
+- Pixar Image Computer (×1): not an answer: It is a computer system, not a bus or peripheral interface standard.
+- Plug and play (×1): not an answer: It is a device auto-configuration specification, not a bus or interface standard.
+- Plug-n-play (×1): not an answer: It is a device auto-configuration specification, not a bus or interface standard.
+- Portable (×1): not an answer: It is an adjective, not a named standard.
+- Posted write (×1): not an answer: It is a bus transaction technique, not a named standard.
+- Precision Bus (×1): the model's name 'HP Precision Bus' is **in the Inbox only: still rejected in play**: HP-PB was Hewlett-Packard's named system bus for its Precision Architecture machines.
+- Primary Rate Interface (×1): not an answer: It is an ISDN telephony line interface, not a computer bus or peripheral interface.
+- Processor technologies (×1): not an answer: It is a company name, not a bus or interface standard.
+- Profibus (×1): **to the Inbox** as PROFIBUS (race): PROFIBUS is a named industrial fieldbus standard for connecting field devices to controllers.
+- Programmable input/output (×1): not an answer: It is a transfer method (PIO), not a named standard.
+- Q-bus 16-bit/async (×1): the model's name 'Q-bus' is already in the bank: Q-bus is Digital Equipment Corporation's named computer bus, though the suffix in the guess is not part of its name.
+- QSGMII (×1): not an answer: It is a chip-to-chip network PHY interface, outside the computer bus or peripheral category.
+- QsNet (×1): not an answer: It is a supercomputer interconnect network, not a bus or peripheral interface.
+- QsNet II (×1): not an answer: It is a supercomputer interconnect network, not a bus or peripheral interface.
+- Quad data rate (×1): not an answer: It is a signalling rate scheme, not a named standard.
+- Quad serial gigabit/s MII (×1): not an answer: It is a garbled reference to QSGMII, a chip-to-chip network PHY interface outside the category.
+- Quadrics QsNet I (×1): not an answer: It is a supercomputer interconnect network, not a bus or peripheral interface.
+- Quadrics QsNet II (×1): not an answer: It is a supercomputer interconnect network, not a bus or peripheral interface.
+- QuickRing (×1): not an answer: I am not sure it is a bus or peripheral interface standard.
+- RDRAM (×1): **to the Inbox** as RDRAM (leak): Rambus DRAM uses a named memory-channel interface standard that behaves as a system memory bus.
+- RFM2 (×1): not an answer: I am not sure it is a bus or peripheral interface standard.
+- RGMII (×1): not an answer: It is a chip-to-chip network PHY interface, outside the computer bus or peripheral category.
+- RJ11 (×1): not an answer: It is a telephone connector, not a computer bus or peripheral interface.
+- RLL (×1): not an answer: It is a disk data encoding scheme, not a bus or interface standard.
+- RLL hard disk (×1): not an answer: It is a disk data encoding scheme, not a bus or interface standard.
+- RMII (×1): **to the Inbox** as RMII (race): Reduced Media-Independent Interface, a real chip-to-chip Ethernet MAC-PHY interface standard.
+- RONJA (×1): not an answer: A free-space optical networking link, not a bus or peripheral interface standard.
+- RS-422 (×1): **to the Inbox** as RS-422 (leak): EIA serial signalling standard used for peripheral and industrial serial interfaces.
+- RS-423 (×1): **to the Inbox** as RS-423 (race): EIA unbalanced serial signalling standard, a real peripheral-level interface.
+- RSGMII (×1): **to the Inbox** as RSGMII (heisenbug): Reduced Serial Gigabit Media-Independent Interface, a real Cisco-originated MAC-PHY interface.
+- RSGMII-PLUS (×1): not an answer: Unsure this is a recognised standard name.
+- RapidIO Gen1 1× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen1 4x (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen1 4× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 16x (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 16× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 1× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 2x (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 2× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 4x (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 4× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen2 8x (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a generation and lane-width variant of it.
+- RapidIO Gen4 1× (×1): the model's name 'RapidIO' is already in the bank: RapidIO is a real serial system interconnect standard; this is a later-generation variant of it.
+- Reduced MII (×1): the model's name 'RMII' is **in the Inbox only: still rejected in play**: Reduced Media-Independent Interface, the expanded name of RMII.
+- Reduced Pin XAUI (×1): **to the Inbox** as RXAUI (heisenbug): Reduced XAUI, a real two-lane 10 Gigabit Ethernet chip-to-chip interface.
+- Reduced gigabit/s MII (×1): **to the Inbox** as RGMII (race): Reduced Gigabit Media-Independent Interface, a real MAC-PHY standard.
+- Reduced serial gigabit/s MII (×1): the model's name 'RSGMII' is **in the Inbox only: still rejected in play**: Reduced Serial Gigabit Media-Independent Interface, the expanded name of RSGMII.
+- Reduced serial gigabit/s MII plus (×1): not an answer: Unsure this is a recognised standard name.
+- Reflected-wave switching (×1): not an answer: A signalling technique used by Futurebus, not a named standard in itself.
+- Reflective memory (×1): not an answer: A shared-memory networking concept, not a named bus or peripheral interface standard.
+- Reflective memory or RFM2 (×1): **to the Inbox** as Reflective Memory (RFM2) (heisenbug): A named shared-memory interconnect (RFM2g) used as a bus-style peripheral link in real-time systems.
+- Riser card (×1): not an answer: A board form factor that plugs into a bus, not a bus or interface standard.
+- Runway bus (×1): **to the Inbox** as Runway bus (heisenbug): Intel's named 64-bit processor system bus used in Pentium II Xeon and Itanium 2 era systems.
+- S-100 (×1): **to the Inbox** as S-100 bus (race): IEEE 696 expansion bus used in early S-100 microcomputers.
+- S-100 bus (×1): already added to the Inbox earlier in this run: IEEE 696 expansion bus used in early S-100 microcomputers.
+- S-100 bus 8-bit/10 MHz (×1): the model's name 'S-100 bus' is **in the Inbox only: still rejected in play**: A configuration of the IEEE 696 S-100 expansion bus with specified width and clock.
+- S/PDIF (×1): not an answer: A consumer digital audio transport, not a computer bus or peripheral interface.
+- S/PDIF fs 48kHz (×1): not an answer: A sample-rate setting of the S/PDIF audio transport, not a bus or peripheral interface.
+- SAE J1939 (×1): **to the Inbox** as SAE J1939 (race): A named vehicle network standard for ECU communication over a CAN-based bus.
+- SATA Express (×1): **to the Inbox** as SATA Express (leak): A PCIe-based storage peripheral interface standard that extends SATA.
+- SATA Revision 2.0 (×1): **to the Inbox** as SATA Revision 2.0 (npe): The 3 Gb/s Serial ATA revision, a named storage interface standard.
+- SATA Revision 2.0 [ u ] (×1): the model's name 'SATA Revision 2.0' is **in the Inbox only: still rejected in play**: The 3 Gb/s Serial ATA revision, a named storage interface standard; the bracket is a stray marker.
+- SATA Revision 3.0 (×1): **to the Inbox** as SATA Revision 3.0 (npe): The 6 Gb/s Serial ATA revision, a named storage interface standard.
+- SATA Revision 3.0 [ u ] (×1): the model's name 'SATA Revision 3.0' is **in the Inbox only: still rejected in play**: The 6 Gb/s Serial ATA revision, a named storage interface standard; the bracket is a stray marker.
+- SATA revision 1.0 (×1): **to the Inbox** as SATA Revision 1.0 (npe): The original 1.5 Gb/s Serial ATA revision, a named storage interface standard.
+- SATA revision 1.0 [ u ] (×1): the model's name 'SATA Revision 1.0' is **in the Inbox only: still rejected in play**: The original 1.5 Gb/s Serial ATA revision, a named storage interface standard; the bracket is a stray marker.
+- SATAe (×1): the model's name 'SATA Express' is **in the Inbox only: still rejected in play**: Alternative name for the SATA Express PCIe-based storage interface.
+- SBus or IEEE 1496 (×1): the model's name 'SBus' is already in the bank: Sun's named expansion bus standard, specified as IEEE 1496.
+- SCSI Parallel (×1): **to the Inbox** as SCSI Parallel Interface (npe): The parallel SCSI peripheral interface standard, commonly called SPI.
+- SD (×1): **to the Inbox** as SD (Secure Digital) (npe): The SD specification defines a named card peripheral interface, the SD bus.
+- SDHC/SDXC/SDUC (×1): not an answer: Capacity classes of SD cards rather than a single bus or interface standard.
+- SDI (×1): not an answer: Serial Digital Interface is a broadcast video transport, not a computer bus or peripheral interface.
+- SDR (×1): not an answer: Ambiguous abbreviation, usually meaning single data rate memory or software-defined radio, not a bus.
+- SDRAM (×1): not an answer: A memory device standard, not a bus or peripheral interface.
+- SDSL (×1): not an answer: Symmetric DSL is a telecom access standard, not a computer bus or peripheral interface.
+- SDSL [ g ] (×1): not an answer: Symmetric DSL is a telecom subscriber-line standard, not a computer bus or peripheral interface.
+- SGMII (×1): not an answer: Serial GMII is an Ethernet MAC-to-PHY network interface, not a bus or peripheral interface.
+- SHDSL (×1): not an answer: Symmetric high-speed DSL is a telecom line standard, not a computer bus or peripheral interface.
+- SLDRAM (×1): not an answer: SLDRAM is a memory-chip standard, not a system bus, expansion bus or peripheral interface.
+- SMD (×1): **to the Inbox** as SMD (race): Storage Module Device was an early hard-disk drive interface standard from the 1970s and 1980s.
+- SMII (×1): not an answer: Serial MII is an Ethernet MAC-to-PHY network interface, not a bus or peripheral interface.
+- SMPTE 2110 over 100 Gigabit Ethernet (×1): not an answer: SMPTE 2110 is a media-over-IP broadcast standard, not a computer bus or peripheral interface.
+- SS-50 Bus (×1): **to the Inbox** as SS-50 Bus (race): The SS-50 bus is a 6800-based computer bus from Southwest Technical Products.
+- SS-50 Bus 8-bit/1 MHz (×1): the model's name 'SS-50 Bus' is **in the Inbox only: still rejected in play**: This is the SS-50 bus with its speed and width suffix, so it names the same standard.
+- SS-50 bus (×1): already added to the Inbox earlier in this run: This is the SS-50 bus with different capitalisation, so it names the same standard.
+- SSA (×1): **to the Inbox** as SSA (race): Serial Storage Architecture is an IBM serial interface for storage peripherals.
+- ST-506 (×1): **to the Inbox** as ST-506 (leak): The ST-506 is Seagate's early hard-disk controller interface, a well-known peripheral standard.
+- STANAG 3910 (×1): **to the Inbox** as STANAG 3910 (heisenbug): STANAG 3910 is the NATO Ethernet-based avionics data bus standard, known as EFEX.
+- STD Bus (×1): **to the Inbox** as STD Bus (leak): The STD Bus is an 8-bit expansion bus for industrial computers from Pro-Log.
+- STD-32 (×1): **to the Inbox** as STD-32 (race): STD-32 is the 32-bit extension of the STD Bus family.
+- STD-32 32-bit/8 MHz (×1): the model's name 'STD-32' is **in the Inbox only: still rejected in play**: This is STD-32 with its width and speed suffix, so it names the same standard.
+- STD-80 (×1): **to the Inbox** as STD-80 (race): STD-80 is the 16-bit extension of the STD Bus family.
+- STD-80 16-bit/8 MHz (×1): the model's name 'STD-80' is **in the Inbox only: still rejected in play**: This is STD-80 with its width and speed suffix, so it names the same standard.
+- STD-80 8-bit/8 MHz (×1): the model's name 'STD-80' is **in the Inbox only: still rejected in play**: This is STD-80 with its width and speed suffix, so it names the same standard.
+- STEbus (×1): **to the Inbox** as STEbus (race): STEbus is a 8/16-bit embedded-computer bus developed by Mostek and Philips.
+- STEbus 8-Bit/16 MHz (×1): the model's name 'STEbus' is **in the Inbox only: still rejected in play**: This is STEbus with its width and speed suffix, so it names the same standard.
+- STM-1 (×1): not an answer: STM-1 is a synchronous digital telecom transmission rate, not a computer bus or peripheral interface.
+- STM-16 (×1): not an answer: STM-16 is a synchronous digital telecom transmission rate, not a computer bus or peripheral interface.
+- STM-4 (×1): not an answer: STM-4 is a synchronous digital telecom transmission rate, not a computer bus or peripheral interface.
+- STM-64 (×1): not an answer: STM-64 is a synchronous digital telecom transmission rate, not a computer bus or peripheral interface.
+- SUMIT (×1): not an answer: Not a recognised computer bus or peripheral standard that I can confirm.
+- Satellite Internet (×1): not an answer: A network service type, not a bus or peripheral interface standard.
+- Satellite Internet [ i ] (×1): not an answer: A network service type with a stray citation marker, not a bus or peripheral standard.
+- Sbus 32-bit/25 MHz (×1): the model's name 'SBus' is already in the bank: SBus is Sun's named expansion bus standard, here with a width and clock spec appended.
+- Sbus 64-bit/25 MHz (×1): the model's name 'SBus' is already in the bank: SBus is Sun's named expansion bus standard, here with a width and clock spec appended.
+- Scalable Coherent Interface (×1): **to the Inbox** as Scalable Coherent Interface (SCI) (leak): SCI (IEEE 1596) is a named high-speed interconnect standard for computer systems.
+- Serial 16550 UART max (×1): not an answer: The 16550 is a UART chip, not a named bus or interface standard, and 'max' is not part of any standard name.
+- Serial DMX512A (×1): not an answer: DMX512 is a stage-lighting control protocol, not a computer bus or peripheral interface.
+- Serial EIA-422 max (×1): the model's name 'RS-422' is **in the Inbox only: still rejected in play**: EIA-422 (RS-422) is a named serial interface standard used for peripherals and industrial links; 'max' is not part of the name.
+- Serial EIA-485 max (×1): the model's name 'RS-485' is already in the bank: EIA-485 (RS-485) is a named multi-drop serial bus standard; 'max' is not part of the name.
+- Serial FPDP (×1): **to the Inbox** as Serial FPDP (heisenbug): Serial FPDP (ANSI/VITA 17.1) is a named high-speed data interface standard for embedded systems.
+- Serial MIDI (×1): the model's name 'MIDI' is **in the Inbox only: still rejected in play**: MIDI is a named serial interface standard connecting instruments and computers.
+- Serial MII (×1): not an answer: MII-family interfaces link a MAC to a PHY chip rather than forming a computer bus or peripheral standard.
+- Serial RS-232 max (×1): the model's name 'RS-232' is already in the bank: RS-232 is the named serial peripheral interface standard; 'max' is not part of the name.
+- Serial Storage Architecture SSA (×1): **to the Inbox** as Serial Storage Architecture (SSA) (heisenbug): SSA is IBM's named serial interface and bus standard for storage devices.
+- Serial UART max (×1): not an answer: UART is a generic chip type, not a named bus or interface standard, and 'max' is not part of any name.
+- Serial buses (×1): not an answer: A generic category rather than a named standard.
+- Serial gigabit/s MII (×1): not an answer: The SGMII/SMII family links a MAC to a PHY rather than forming a computer bus or peripheral standard.
+- Silicon Photonics Link (×1): not an answer: A generic technology term rather than a named bus or peripheral standard.
+- Simple Bus Architecture (×1): not an answer: I cannot confirm this as a named bus standard.
+- Single Data Rate (×1): not an answer: A signalling mode (SDR) rather than a named bus or peripheral standard.
+- Single Density 5.25-inch FM Floppy Disk Controller (×1): not an answer: A floppy encoding mode and controller type, not a named bus or peripheral interface standard.
+- Single Density 8-inch FM Floppy Disk Controller (×1): not an answer: A floppy encoding mode and controller type, not a named bus or peripheral interface standard.
+- Single link DVI (×1): **to the Inbox** as DVI (leak): DVI is a named display interface standard linking a graphics card to a monitor, with single-link as a mode.
+- Smoke signals (×1): not an answer: A joke answer, not a computing standard.
+- Sneakernet (×1): not an answer: A joke term for transferring data physically, not a named bus or interface standard.
+- Socket 7 (×1): not an answer: A CPU socket, not a bus or peripheral interface.
+- Software bus (×1): not an answer: A generic concept, not a named standard.
+- Solid-state drive (×1): not an answer: A storage device type, not an interface standard.
+- SpaceWire (×1): **to the Inbox** as SpaceWire (race): A real named onboard data-handling interconnect standard (ECSS-E-ST-50-12C) for spacecraft computers.
+- Special input/output (×1): not an answer: Not a recognised named standard.
+- Spectral efficiency comparison table (×1): not an answer: Not a computer bus or interface standard.
+- Standard (×1): not an answer: Too generic to name a specific standard.
+- Standards (×1): not an answer: Too generic to name a specific standard.
+- Stanford DASH/ NUMAlink 1 (×1): not an answer: Mixes a research machine with a proprietary system interconnect, so it is not one clear standard.
+- Storage (×1): not an answer: Too generic to name a specific standard.
+- Storage Module Device (×1): the model's name 'SMD' is **in the Inbox only: still rejected in play**: Storage Module Device (SMD) is a real named 1980s hard-disk peripheral interface standard.
+- Sun JBus (×1): **to the Inbox** as JBus (heisenbug): JBus was Sun's named system bus for UltraSPARC-era servers.
+- Synchronous Backplane Interconnect (×1): **to the Inbox** as Synchronous Backplane Interconnect (race): Digital Equipment's named VAX system bus (SBI).
+- System bus (×1): not an answer: A generic concept, not a named standard.
+- System on module (×1): not an answer: A board form factor, not a bus or interface standard.
+- T1 (×1): not an answer: A telecom carrier line, not a computer bus or peripheral interface.
+- T2 (×1): not an answer: Apple's security chip, not a bus or interface standard.
+- T3 (×1): not an answer: Not a computer bus or interface standard.
+- T4 (×1): not an answer: Not a computer bus or interface standard.
+- T5 (×1): not an answer: Not a computer bus or interface standard.
+- TCNS (×1): not an answer: Unsure which computer bus or interface this refers to.
+- TOSLINK (×1): **to the Inbox** as TOSLINK (npe): Toshiba's optical digital audio interface, commonly found on sound cards and AV gear.
+- TRS-80 (×1): not an answer: A computer model, not an interface standard.
+- TRS-80 Model 1 Level 1 BASIC cassette tape interface (×1): not an answer: A machine-specific cassette port rather than a named standard.
+- TTY (×1): not an answer: TTY is a terminal or device concept, not a named bus or peripheral interface standard.
+- TURBOchannel (×1): already added to the Inbox earlier in this run: DEC's expansion bus used in DECstation and Alpha systems.
+- Technical (×1): not an answer: Not a named standard.
+- Technology (×1): not an answer: Not a named standard.
+- Teleprinter (×1): not an answer: A device category, not a bus or interface standard.
+- Teletype Model 33 (×1): not an answer: A teleprinter machine, not a bus or interface standard.
+- Teletype Model 33 paper tape (×1): not an answer: A paper-tape device, not a bus or interface standard.
+- Teletypewriter (×1): not an answer: A device category, not a bus or interface standard.
+- Ten-bit interface (×1): not an answer: Not a named standard.
+- This list may not reflect recent changes (×1): not an answer: A note, not an answer.
+- Thunderbolt 2 (×1): **to the Inbox** as Thunderbolt 2 (npe): Intel and Apple high-speed peripheral interface standard.
+- Thunderbolt 3 two links (×1): the model's name 'Thunderbolt 3' is already in the bank: Refers to the Thunderbolt 3 peripheral interface standard; the extra words are noise.
+- Thunderbolt 5 (×1): **to the Inbox** as Thunderbolt 5 (npe): Intel-developed peripheral interface standard released in 2023.
+- Thunderbolt 5 Asymmetric (×1): the model's name 'Thunderbolt 5' is **in the Inbox only: still rejected in play**: Asymmetric mode is a feature of the Thunderbolt 5 peripheral interface standard.
+- Thunderlink (×1): not an answer: Unsure whether this is a recognised bus or interface standard.
+- Token Ring (×1): not an answer: An IBM LAN network standard, not a computer bus or peripheral interface.
+- Token Ring IEEE 802.5t (×1): not an answer: An IEEE LAN network amendment, not a computer bus or peripheral interface.
+- Token Ring IEEE 802.5v (×1): not an answer: An IEEE LAN network amendment, not a computer bus or peripheral interface.
+- U.2 (×1): **to the Inbox** as U.2 (leak): SFF-8639 PCIe-based drive interface for storage devices.
+- U.3 (×1): **to the Inbox** as U.3 (race): Tri-mode successor to U.2 for storage drive connections.
+- UMB (×1): not an answer: Upper Memory Block is a DOS memory region, not a bus or interface.
+- UMTS (×1): not an answer: A cellular wireless standard, not a computer bus or peripheral interface.
+- UMTS 3G (×1): not an answer: A cellular wireless standard, not a computer bus or peripheral interface.
+- UNI/O (×1): **to the Inbox** as UNI/O (heisenbug): Microchip's two-wire serial bus for low-pin-count peripherals.
+- UPA (×1): **to the Inbox** as UPA (heisenbug): Sun's UltraSPARC Port Architecture system interconnect bus.
+- USB 1.0 (×1): **to the Inbox** as USB 1.0 (npe): USB 1.0 is the original named version of the Universal Serial Bus standard.
+- USB 1.0 full speed (×1): not an answer: Full speed is a speed mode of USB 1.x, not a separately named standard.
+- USB 1.0 low speed (×1): not an answer: Low speed is a speed mode of USB 1.x, not a separately named standard.
+- USB 10Gbps (×1): not an answer: This is a speed figure, not a standard name; 10 Gbps belongs to USB 3.2 Gen 2.
+- USB 120Gbps (×1): not an answer: This is a speed figure, not a standard name; 120 Gbps is an asymmetric USB4 mode.
+- USB 2.0 Hi-Speed (×1): **to the Inbox** as USB 2.0 (npe): USB 2.0, also marketed as Hi-Speed USB, is a named USB standard.
+- USB 20Gbps (×1): not an answer: This is a speed figure, not a standard name; 20 Gbps belongs to USB 3.2 Gen 2x2.
+- USB 40Gbps (×1): not an answer: This is a speed figure, not a standard name; 40 Gbps is a USB4 speed.
+- USB 5Gbps (×1): not an answer: This is a speed figure, not a standard name; 5 Gbps belongs to USB 3.0 / 3.2 Gen 1.
+- USB 80Gbps (×1): not an answer: This is a speed figure, not a standard name; 80 Gbps is a USB4 speed.
+- USB Attached SCSI (×1): **to the Inbox** as USB Attached SCSI (leak): USB Attached SCSI (UAS) is a named USB protocol for mass storage devices.
+- USB communications (×1): not an answer: Too vague to name a specific standard; the closest named item is the USB Communications Device Class.
+- USB4 (×1): **to the Inbox** as USB4 (npe): USB4 is a named USB standard published by the USB Implementers Forum.
+- USXGMII (×1): not an answer: It is a networking MAC-to-PHY interface, not a computer bus or peripheral interface.
+- UWB (×1): not an answer: Ultra-Wideband is a radio technology, not a computer bus or peripheral interface standard.
+- Ultra DMA ATA 100 (×1): **to the Inbox** as Ultra ATA/100 (race): Ultra ATA/100 is a named high-speed transfer mode of the ATA peripheral interface.
+- Ultra DMA ATA 133 (×1): **to the Inbox** as Ultra ATA/133 (leak): Ultra ATA/133 is a named high-speed transfer mode of the ATA peripheral interface.
+- Ultra DMA ATA 33 (×1): **to the Inbox** as Ultra ATA/33 (race): Ultra ATA/33 is a named transfer mode of the ATA peripheral interface.
+- Ultra DMA ATA 66 (×1): **to the Inbox** as Ultra ATA/66 (race): Ultra ATA/66 is a named transfer mode of the ATA peripheral interface.
+- Ultra Port Architecture (×1): **to the Inbox** as UltraSPARC Port Architecture (race): UPA is Sun's named UltraSPARC system bus; the guess omits the SPARC part of the name.
+- Ultra Wide SCSI (×1): **to the Inbox** as Ultra Wide SCSI (leak): Ultra Wide SCSI is a named SCSI bus standard.
+- Ultra-2 SCSI 40 (×1): **to the Inbox** as Ultra2 SCSI (race): Ultra2 SCSI is a named SCSI bus standard running at 40 MB/s.
+- Ultra-2 wide SCSI (×1): **to the Inbox** as Ultra2 Wide SCSI (race): Ultra2 Wide SCSI is a named SCSI bus standard.
+- Ultra-3 SCSI (×1): **to the Inbox** as Ultra3 SCSI (race): Ultra3 SCSI, also called Ultra160 SCSI, is a named SCSI bus standard.
+- Ultra-320 SCSI (×1): **to the Inbox** as Ultra320 SCSI (leak): Ultra320 SCSI is a named SCSI bus standard.
+- Uncacheable speculative write combining (×1): not an answer: This is an x86 memory type, not a bus or peripheral interface.
+- Uni-DSL (×1): not an answer: This is a DSL access technology, not a computer bus or peripheral interface.
+- Unibus 16-bit/async (×1): the model's name 'UNIBUS' is already in the bank: UNIBUS was Digital Equipment Corporation's PDP-11 system bus.
+- Unified Media Interface (×1): **to the Inbox** as Unified Media Interface (race): Intel's UMI is a chip-to-chip link between a CPU and its chipset.
+- Unified Media Interface 2.0 (×1): not an answer: I am not confident a 2.0 revision of Intel's UMI exists.
+- United States (×1): not an answer: This is a country, not a computing standard.
+- V-by-One HS (×1): not an answer: This is primarily a display and video interface, not a computer bus or peripheral standard.
+- V.21 (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.22 (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.22bis (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.23 (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.27ter (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.32 (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.32bis (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.34 (×1): not an answer: This is an ITU telephone modem modulation standard, not a computer interface.
+- V.44 (×1): not an answer: This is an ITU telephone modem compression standard, not a computer interface.
+- V.90 (×1): not an answer: This is an ITU telephone modem standard, not a computer interface.
+- V.92 (×1): not an answer: This is an ITU telephone modem standard, not a computer interface.
+- VAX (×1): not an answer: VAX is a computer architecture, not a bus or interface standard.
+- VAXBI (×1): **to the Inbox** as VAXBI (race): VAXBI, also called the BI bus, was Digital's VAX system bus.
+- VDSL (×1): not an answer: This is a telecom DSL technology, not a computer bus or peripheral interface.
+- VDSL2 (×1): not an answer: This is a telecom DSL technology, not a computer bus or peripheral interface.
+- VDSL2 ITU G.993.2 Amendment 1 (×1): not an answer: This is a telecom DSL standard amendment, not a computer bus or peripheral interface.
+- VESA Local Bus or VLB or VL-bus (×1): the model's name 'VESA Local Bus' is already in the bank: VESA Local Bus, or VLB, was a 486-era expansion bus.
+- VME eXtensions for Instrumentation (×1): **to the Inbox** as VXIbus (race): VXIbus, expanded from VMEbus, is a bus standard for instrumentation and test systems.
+- VME64 (×1): **to the Inbox** as VME64 (leak): VME64 is the 64-bit extension of the VMEbus expansion bus standard (ANSI/VITA 1).
+- VME64 32-64bit (×1): not an answer: It describes VME64's data-width modes rather than naming a separate standard.
+- VPX (×1): **to the Inbox** as VPX (race): VPX (ANSI/VITA 46) is a successor backplane bus standard to VME.
+- VXI (×1): **to the Inbox** as VXI (race): VXI (VMEbus eXtensions for Instrumentation) is a modular instrument bus standard.
+- VXS (×1): **to the Inbox** as VXS (race): VXS (VITA 41) is a switched-fabric backplane extension of VME.
+- Vehicle Area Network (×1): not an answer: A generic category; the named standard in this space is CAN (Controller Area Network).
+- Vehicle bus (×1): not an answer: A generic category term, not a named standard.
+- Versatile Service Engine (×1): not an answer: Not a bus or peripheral interface standard.
+- WUSB (×1): **to the Inbox** as Wireless USB (leak): Wireless USB (WUSB) is a wireless peripheral interface standard based on USB.
+- Wayback Machine (×1): not an answer: A web archive service, not a bus or interface standard.
+- WiDEN (×1): not an answer: Unsure of any bus or peripheral standard by this name.
+- WiMAX (×1): not an answer: A wireless broadband network standard, not a bus or peripheral interface.
+- Wide area networks (×1): not an answer: A generic network category, not a named standard.
+- Wireless networks (×1): not an answer: A generic network category, not a named standard.
+- Wireless personal area networks (×1): not an answer: A generic network category (IEEE 802.15 family), not a bus or peripheral interface.
+- Wishbone (×1): **to the Inbox** as Wishbone (race): Wishbone is an open-source on-chip bus standard from OpenCores.
+- Write combining (×1): not an answer: A CPU memory-access caching mode, not a bus standard.
+- XAUI (×1): not an answer: A 10-gigabit Ethernet chip-to-chip network interface, not a computer bus or peripheral interface.
+- XCP (×1): not an answer: An automotive ECU measurement and calibration protocol, not a bus or peripheral interface.
+- XFI/SFI (×1): not an answer: 10-gigabit Ethernet MAC-to-PHY electrical interfaces, not a computer bus or peripheral interface.
+- XGMII (×1): not an answer: A 10-gigabit Ethernet MAC-to-PHY interface, not a computer bus or peripheral interface.
+- XGMII attachment unit interface (×1): not an answer: Not a recognised standard name; the term mixes Ethernet MAC-PHY terminology.
+- XGS-PON (×1): not an answer: A fibre-optic access network standard, not a bus or peripheral interface.
+- XIO (×1): **to the Inbox** as XIO (heisenbug): XIO was SGI's system I/O bus used in its Origin-class servers.
+- XLGMII (×1): not an answer: A 40-gigabit Ethernet MAC-to-PHY interface, not a computer bus or peripheral interface.
+- XPDR (×1): not an answer: Refers to a transponder, which is not a computer bus or peripheral interface standard.
+- XSBI (×1): not an answer: A 10GbE chip-to-chip MAC/PHY interface, not a computer bus or peripheral standard.
+- Xylogics (×1): not an answer: A company name, not a standard.
+- Yale LUX (×1): not an answer: A lock brand, not a computing standard.
+- Zoomed video port (×1): **to the Inbox** as Zoomed Video port (heisenbug): The ZV Port is a named PC Card-era expansion interface for laptop video devices.
+- Zorro II (×1): already added to the Inbox earlier in this run: Commodore Amiga expansion bus standard.
+- Zorro II 16-bit/7.14 MHz [ 31 ] (×1): the model's name 'Zorro II' is **in the Inbox only: still rejected in play**: A width and clock spec of the named Amiga Zorro II expansion bus, with citation residue.
+- Zorro II and Zorro III (×1): not an answer: Names two standards at once rather than a single named standard.
+- Zorro III (×1): already added to the Inbox earlier in this run: Commodore Amiga expansion bus standard.
+- Zorro III 32-bit/ async (×1): the model's name 'Zorro III' is **in the Inbox only: still rejected in play**: A width and timing spec of the named Amiga Zorro III expansion bus.
+- eSATA (×1): **to the Inbox** as eSATA (npe): External SATA, a named peripheral storage interface standard.
+- iSCSI (×1): **to the Inbox** as iSCSI (npe): A named storage interface protocol that connects peripheral storage to hosts.
+- iSCSI over 100G Ethernet [ t ] (×1): the model's name 'iSCSI' is **in the Inbox only: still rejected in play**: A transport variant of the named iSCSI storage standard, with citation residue.
+- iSCSI over 10GbE [ t ] (×1): the model's name 'iSCSI' is **in the Inbox only: still rejected in play**: A transport variant of the named iSCSI storage standard, with citation residue.
+- iSCSI over Fast Ethernet [ q ] (×1): the model's name 'iSCSI' is **in the Inbox only: still rejected in play**: A transport variant of the named iSCSI storage standard, with citation residue.
+- iSCSI over InfiniBand 4× (×1): the model's name 'iSCSI' is **in the Inbox only: still rejected in play**: A transport variant of the named iSCSI storage standard.
+- iSCSI over gigabit Ethernet (×1): the model's name 'iSCSI' is **in the Inbox only: still rejected in play**: A transport variant of the named iSCSI storage standard.
+- microcomputers--buses</span>"}]]}'> United States (×1): not an answer: Markup debris, not a standard.
+- serial SCSI buses (×1): not an answer: A generic family description rather than one named standard.
+- superMHL (×1): **to the Inbox** as SuperMHL (heisenbug): A named successor to MHL for high-speed device interconnect, from the MHL consortium.
+- { { Memory types } } (×1): not an answer: Template markup, not a standard.

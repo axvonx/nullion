@@ -1,0 +1,78 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## complexity-class · Name a complexity class
+- #P-complete · ×1
+- Active Inclusion Diagram · ×1
+- Arthur–Merlin protocol · ×1
+- Co-NP-complete · ×1
+- Co-RE-complete · ×1
+- Communication Complexity · ×1
+- Complexity Class Relations · ×1
+- Complexity Garden · ×1
+- Complexity Zoo · ×1
+- Complexity Zoo Contributor's Guide · ×1
+- Complexity Zoo for iPad · ×1
+- Complexity Zoology · ×1
+- Complexity Zoology Introduction · ×1
+- Conventions and Notation · ×1
+- Elementary recursive function · ×1
+- Fully polynomial-time approximation scheme · ×1
+- GI-complete · ×1
+- Greg Kuperberg · ×1
+- Introductory Essay · ×1
+- Learn how and when to remove this message · ×1
+- List of complexity classes · ×1
+- List of computability and complexity topics · ×1
+- MA=NEXP if and only if NEXP in P/poly · ×1
+- Mediawiki Help page · ×1
+- Merlin–Arthur protocol · ×1
+- NL-complete · ×1
+- NP-complete · ×1
+- NP-completeness · ×1
+- NP-equivalent · ×1
+- NP-hardness · ×1
+- NP-intermediate · ×1
+- Optimization problems · ×1
+- P-complete · ×1
+- PSPACE-complete · ×1
+- PSPACE-hard · ×1
+- Polynomial-time approximation scheme · ×1
+- Probabilistic complexity classes · ×1
+- Pronunciation Guide · ×1
+- RE-complete · ×1
+- Random-access Turing machine · ×1
+- SLICEWISE PSPACE · ×1
+- Static Inclusion Diagram · ×1
+- Strongly-polynomial time · ×1
+- This list may not reflect recent changes · ×1
+- active · ×1
+- adding citations to reliable sources · ×1
+- alternating Turing machines · ×1
+- books · ×1
+- category · ×1
+- co-NP-complete · ×1
+- co.RP^{PromiseUP} · ×1
+- co.XOR-MIP*[2,1] · ×1
+- cocap.1NAuxPDA^p · ×1
+- cocap.AM[polylog] · ×1
+- cocap.RP^{PromiseUP} · ×1
+- cocap.XOR-MIP*[2,1] · ×1
+- complements · ×1
+- complexity classes P and NP · ×1
+- computational complexity theory · ×1
+- interactive proof system · ×1
+- list of computability and complexity topics · ×1
+- modified · ×1
+- news · ×1
+- newspapers · ×1
+- oracle · ×1
+- para- · ×1
+- probabilistic Turing machines · ×1
+- removed · ×1
+- scholar · ×1
+- signing up · ×1
+- static · ×1
+- this page · ×1
+- traveling salesman problem · ×1
+- ♯P-complete · ×1
+

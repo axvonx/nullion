@@ -4,7 +4,7 @@
   "aliases": [
    "Apple Copland",
    "Mac OS Copland",
-   "Copland OS"
+   "Mac OS 8 Copland"
   ],
   "sub_kind": "unreleased software and operating systems",
   "depth": "common"
@@ -46,68 +46,57 @@
   "depth": "mid"
  },
  {
-  "name": "Apple Pink",
+  "name": "Pink",
   "aliases": [
-   "Pink",
-   "Project Pink",
+   "Apple Pink",
+   "Pink OS",
    "Taligent Pink"
   ],
   "sub_kind": "unreleased software and operating systems",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "Apple Star Trek",
+  "name": "Gershwin",
   "aliases": [
-   "Star Trek project",
-   "Star Trek Mac OS on Intel"
+   "Apple Gershwin",
+   "Mac OS Gershwin"
   ],
   "sub_kind": "unreleased software and operating systems",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "Netscape Navigator 5",
+  "name": "Windows Odyssey",
   "aliases": [
-   "Netscape 5",
-   "Navigator 5"
+   "Odyssey",
+   "Microsoft Odyssey"
   ],
   "sub_kind": "unreleased software and operating systems",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "IBM Workplace OS",
   "aliases": [
    "Workplace OS",
-   "IBM Workplace"
+   "Workplace Shell microkernel"
   ],
   "sub_kind": "unreleased software and operating systems",
   "depth": "deep"
  },
  {
-  "name": "Project Monterey",
+  "name": "IBM Future Systems project",
   "aliases": [
-   "Monterey",
-   "Monterey 64",
-   "AIX 5L Monterey"
+   "Future Systems",
+   "IBM FS",
+   "Future System"
   ],
   "sub_kind": "unreleased software and operating systems",
   "depth": "deep"
  },
  {
-  "name": "Microsoft Hailstorm",
+  "name": "Windows Nashville",
   "aliases": [
-   "Hailstorm",
-   "HailStorm",
-   "My Services",
-   "NET My Services"
-  ],
-  "sub_kind": "unreleased software and operating systems",
-  "depth": "deep"
- },
- {
-  "name": "Microsoft Project Green",
-  "aliases": [
-   "Project Green",
-   "Green ERP"
+   "Nashville",
+   "Microsoft Nashville"
   ],
   "sub_kind": "unreleased software and operating systems",
   "depth": "deep"
@@ -116,8 +105,8 @@
   "name": "Phantom",
   "aliases": [
    "Phantom console",
-   "Infinium Phantom",
-   "Phantom game console"
+   "Infinium Labs Phantom",
+   "Phantom Entertainment"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "common"
@@ -134,8 +123,8 @@
  {
   "name": "Ubuntu Edge",
   "aliases": [
-   "Edge phone",
-   "Canonical Ubuntu Edge"
+   "Canonical Edge",
+   "Edge phone"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "common"
@@ -143,9 +132,9 @@
  {
   "name": "Project Ara",
   "aliases": [
+   "Ara",
    "Google Ara",
-   "Ara phone",
-   "Ara modular phone"
+   "Modular phone Ara"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "common"
@@ -154,27 +143,35 @@
   "name": "Atari Jaguar VR",
   "aliases": [
    "Jaguar VR",
-   "Atari VR",
    "Virtuality Jaguar VR"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "common"
  },
  {
-  "name": "Atari Cosmos",
+  "name": "Larrabee",
   "aliases": [
-   "Cosmos console",
-   "Cosmos"
+   "Intel Larrabee",
+   "Intel Larrabee GPU"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "mid"
  },
  {
-  "name": "Konix Multisystem",
+  "name": "Voodoo 5 6000",
   "aliases": [
-   "Multisystem",
-   "Konix console",
-   "Slipstream"
+   "3dfx Voodoo 5 6000",
+   "Voodoo5 6000"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Commodore 65",
+  "aliases": [
+   "C65",
+   "Commodore C65",
+   "C64DX"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "mid"
@@ -188,56 +185,49 @@
   "depth": "mid"
  },
  {
-  "name": "Intel Larrabee",
+  "name": "The Machine",
   "aliases": [
-   "Larrabee"
-  ],
-  "sub_kind": "unreleased hardware",
-  "depth": "mid"
- },
- {
-  "name": "HP The Machine",
-  "aliases": [
-   "The Machine",
+   "HP The Machine",
+   "HPE The Machine",
    "HP Machine"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "mid"
  },
  {
-  "name": "Commodore 65",
+  "name": "Atari Cosmos",
   "aliases": [
-   "C65",
-   "C64DX",
-   "Commodore 64DX"
+   "Cosmos console",
+   "Atari holographic console"
   ],
   "sub_kind": "unreleased hardware",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "3dfx Rampage",
+  "aliases": [
+   "Rampage",
+   "Rampage GPU",
+   "3dfx Sage"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Konix Multisystem",
+  "aliases": [
+   "Multisystem",
+   "Konix console",
+   "Slipstream console"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "deep"
  },
  {
   "name": "Atari Panther",
   "aliases": [
-   "Panther console",
-   "Panther"
-  ],
-  "sub_kind": "unreleased hardware",
-  "depth": "deep"
- },
- {
-  "name": "Panasonic M2",
-  "aliases": [
-   "3DO M2",
-   "M2 console",
-   "Matsushita M2"
-  ],
-  "sub_kind": "unreleased hardware",
-  "depth": "deep"
- },
- {
-  "name": "Sinclair Pandora",
-  "aliases": [
-   "Pandora",
-   "Sinclair flat screen portable"
+   "Panther",
+   "Panther console"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "deep"
@@ -253,33 +243,60 @@
   "depth": "deep"
  },
  {
-  "name": "Sega VR",
-  "aliases": [
-   "Sega VR headset",
-   "Sega Virtual Reality"
-  ],
-  "sub_kind": "unreleased hardware",
-  "depth": "deep"
- },
- {
   "name": "Intel Tejas",
   "aliases": [
    "Tejas",
    "Tejas and Jayhawk",
-   "Pentium 4 Tejas"
+   "Jayhawk"
   ],
   "sub_kind": "unreleased hardware",
   "depth": "deep"
  },
  {
-  "name": "Half-Life 2: Episode Three",
+  "name": "Intel Timna",
   "aliases": [
-   "Half-Life 3",
-   "Half Life 3",
-   "HL3",
+   "Timna"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Amiga Walker",
+  "aliases": [
+   "Walker",
+   "Commodore Walker"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Atari Mindlink",
+  "aliases": [
+   "Mindlink",
+   "Atari 2600 Mindlink"
+  ],
+  "sub_kind": "unreleased hardware",
+  "depth": "deep"
+ },
+ {
+  "name": "Half-Life 3",
+  "aliases": [
+   "Half-Life 2: Episode Three",
    "Episode Three",
-   "Episode 3",
-   "Half-Life 2 Episode 3"
+   "Half-Life 2 Episode 3",
+   "HL3",
+   "Half Life 3",
+   "Episode 3"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "common"
+ },
+ {
+  "name": "StarCraft: Ghost",
+  "aliases": [
+   "Starcraft Ghost",
+   "SC Ghost",
+   "Ghost"
   ],
   "sub_kind": "unreleased games",
   "depth": "common"
@@ -288,16 +305,8 @@
   "name": "Silent Hills",
   "aliases": [
    "P.T.",
-   "PT Silent Hills",
-   "Silent Hills PT"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "common"
- },
- {
-  "name": "Prey 2",
-  "aliases": [
-   "Prey 2 Human Head"
+   "Silent Hills PT",
+   "Kojima Silent Hills"
   ],
   "sub_kind": "unreleased games",
   "depth": "common"
@@ -312,100 +321,10 @@
   "depth": "common"
  },
  {
-  "name": "Scalebound",
+  "name": "Sonic X-treme",
   "aliases": [
-   "Scalebound Platinum"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "common"
- },
- {
-  "name": "StarCraft: Ghost",
-  "aliases": [
-   "Starcraft Ghost",
-   "Ghost StarCraft"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "common"
- },
- {
-  "name": "Fable Legends",
-  "aliases": [
-   "Fable Legends Lionhead"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "common"
- },
- {
-  "name": "Mega Man Legends 3",
-  "aliases": [
-   "Megaman Legends 3",
-   "Rockman DASH 3"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "common"
- },
- {
-  "name": "Project Offset",
-  "aliases": [
-   "Offset Engine game",
-   "Offset Software Project Offset"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Agent",
-  "aliases": [
-   "Rockstar Agent",
-   "Agent Rockstar"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Earthbound 64",
-  "aliases": [
-   "Mother 3 64DD",
-   "EarthBound 64 64DD"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Dinosaur Planet",
-  "aliases": [
-   "Dinosaur Planet Rare",
-   "Star Fox Adventures prototype"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Sonic Xtreme",
-  "aliases": [
-   "Sonic X-treme",
-   "Sonic Saturn"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Fallout Van Buren",
-  "aliases": [
-   "Van Buren",
-   "Fallout 3 Van Buren",
-   "Black Isle Fallout 3"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "mid"
- },
- {
-  "name": "Star Wars: Battlefront III",
-  "aliases": [
-   "Battlefront 3",
-   "Free Radical Battlefront III",
-   "Star Wars Battlefront III"
+   "Sonic Xtreme",
+   "Sonic X treme"
   ],
   "sub_kind": "unreleased games",
   "depth": "mid"
@@ -420,56 +339,91 @@
   "depth": "mid"
  },
  {
-  "name": "Torn",
+  "name": "Scalebound",
   "aliases": [
-   "Black Isle Torn",
-   "Torn Black Isle"
+   "Scalebound Xbox One"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "mid"
+ },
+ {
+  "name": "Prey 2",
+  "aliases": [
+   "Prey2",
+   "Human Head Prey 2"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "mid"
+ },
+ {
+  "name": "Mega Man Legends 3",
+  "aliases": [
+   "Megaman Legends 3",
+   "Rockman DASH 3"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "mid"
+ },
+ {
+  "name": "Fable Legends",
+  "aliases": [
+   "Fable: Legends"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "mid"
+ },
+ {
+  "name": "Perfect Dark",
+  "aliases": [
+   "Perfect Dark reboot",
+   "Perfect Dark 2020"
+  ],
+  "sub_kind": "unreleased games",
+  "depth": "mid"
+ },
+ {
+  "name": "Agent",
+  "aliases": [
+   "Rockstar Agent",
+   "Agent PS3"
   ],
   "sub_kind": "unreleased games",
   "depth": "deep"
  },
  {
-  "name": "Ultima Worlds Online: Origin",
+  "name": "Project Offset",
   "aliases": [
-   "Ultima Worlds Online",
-   "Origin Ultima MMO",
-   "Ultima Origin"
+   "Offset",
+   "Offset Software Project Offset"
   ],
   "sub_kind": "unreleased games",
   "depth": "deep"
  },
  {
-  "name": "Aliens: Crucible",
+  "name": "Star Wars: Battlefront III",
   "aliases": [
-   "Aliens Crucible",
-   "Obsidian Aliens"
+   "Battlefront III",
+   "Battlefront 3",
+   "Star Wars Battlefront 3"
   ],
   "sub_kind": "unreleased games",
   "depth": "deep"
  },
  {
-  "name": "Propeller Arena",
+  "name": "Fallout Van Buren",
   "aliases": [
-   "Propeller Arena Dreamcast",
-   "Propeller Arena: Aviation Battle Championship"
+   "Van Buren",
+   "Project Van Buren",
+   "Fallout 3 Van Buren"
   ],
   "sub_kind": "unreleased games",
   "depth": "deep"
  },
  {
-  "name": "Tiberium",
+  "name": "Ultima X: Odyssey",
   "aliases": [
-   "Tiberium FPS",
-   "Command and Conquer Tiberium"
-  ],
-  "sub_kind": "unreleased games",
-  "depth": "deep"
- },
- {
-  "name": "Rainbow Six: Patriots",
-  "aliases": [
-   "Rainbow Six Patriots",
-   "Patriots Rainbow Six"
+   "Ultima X",
+   "Ultima X Odyssey"
   ],
   "sub_kind": "unreleased games",
   "depth": "deep"
@@ -488,17 +442,7 @@
   "name": "Team Fortress 2",
   "aliases": [
    "TF2",
-   "Team Fortress Brotherhood of Arms",
-   "Team Fortress 2 Brotherhood of Arms"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "common"
- },
- {
-  "name": "Daikatana",
-  "aliases": [
-   "John Romero's Daikatana",
-   "Daikatana Ion Storm"
+   "Team Fortress Two"
   ],
   "sub_kind": "late-shipped games",
   "depth": "common"
@@ -514,16 +458,6 @@
   "depth": "common"
  },
  {
-  "name": "Prey",
-  "aliases": [
-   "Prey 2006",
-   "Prey Human Head",
-   "Prey 3D Realms"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "common"
- },
- {
   "name": "Hollow Knight: Silksong",
   "aliases": [
    "Silksong",
@@ -533,28 +467,31 @@
   "depth": "common"
  },
  {
+  "name": "Star Fox 2",
+  "aliases": [
+   "Starfox 2",
+   "Star Fox Two"
+  ],
+  "sub_kind": "late-shipped games",
+  "depth": "mid"
+ },
+ {
   "name": "Final Fantasy XV",
   "aliases": [
-   "Final Fantasy Versus XIII",
-   "Versus XIII",
    "FFXV",
-   "FF15"
+   "Final Fantasy 15",
+   "Final Fantasy Versus XIII",
+   "Versus XIII"
   ],
   "sub_kind": "late-shipped games",
-  "depth": "common"
+  "depth": "mid"
  },
  {
-  "name": "Too Human",
+  "name": "Prey",
   "aliases": [
-   "Too Human Silicon Knights"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "common"
- },
- {
-  "name": "Stonekeep",
-  "aliases": [
-   "Stonekeep Interplay"
+   "Prey 2006",
+   "Prey (2006)",
+   "Prey Human Head"
   ],
   "sub_kind": "late-shipped games",
   "depth": "mid"
@@ -569,47 +506,19 @@
   "depth": "mid"
  },
  {
-  "name": "Black Mesa",
+  "name": "Metroid Prime 4",
   "aliases": [
-   "Black Mesa Source",
-   "Black Mesa Half-Life remake"
+   "Metroid Prime 4: Beyond",
+   "Metroid Prime Four"
   ],
   "sub_kind": "late-shipped games",
   "depth": "mid"
  },
  {
-  "name": "Star Fox 2",
+  "name": "Vampire: The Masquerade – Bloodlines 2",
   "aliases": [
-   "StarFox 2",
-   "Starwing 2"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "mid"
- },
- {
-  "name": "Heart of Darkness",
-  "aliases": [
-   "Heart of Darkness Amazing Studio"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "deep"
- },
- {
-  "name": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
-  "aliases": [
-   "Stalker Shadow of Chernobyl",
-   "STALKER",
-   "Stalker Oblivion Lost"
-  ],
-  "sub_kind": "late-shipped games",
-  "depth": "deep"
- },
- {
-  "name": "Ultima IX: Ascension",
-  "aliases": [
-   "Ultima 9",
-   "Ultima IX",
-   "Ultima Ascension"
+   "Bloodlines 2",
+   "Vampire Bloodlines 2"
   ],
   "sub_kind": "late-shipped games",
   "depth": "deep"
@@ -617,28 +526,46 @@
  {
   "name": "Windows Vista",
   "aliases": [
-   "Longhorn",
+   "Vista",
    "Windows Longhorn",
-   "Vista"
+   "Longhorn"
   ],
   "sub_kind": "late-shipped software or hardware",
-  "depth": "common"
+  "depth": "mid"
+ },
+ {
+  "name": "Windows 1.0",
+  "aliases": [
+   "Windows 1",
+   "Interface Manager",
+   "Microsoft Windows 1.0"
+  ],
+  "sub_kind": "late-shipped software or hardware",
+  "depth": "mid"
  },
  {
   "name": "Perl 6",
   "aliases": [
    "Raku",
-   "Perl6",
-   "Raku language"
+   "Perl6"
   ],
   "sub_kind": "late-shipped software or hardware",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Chandler",
   "aliases": [
-   "Chandler PIM",
-   "OSAF Chandler"
+   "OSAF Chandler",
+   "Chandler PIM"
+  ],
+  "sub_kind": "late-shipped software or hardware",
+  "depth": "mid"
+ },
+ {
+  "name": "Nintendo 64DD",
+  "aliases": [
+   "64DD",
+   "N64DD"
   ],
   "sub_kind": "late-shipped software or hardware",
   "depth": "mid"
@@ -646,18 +573,9 @@
  {
   "name": "Windows 95",
   "aliases": [
-   "Chicago",
    "Windows Chicago",
+   "Chicago",
    "Win95"
-  ],
-  "sub_kind": "late-shipped software or hardware",
-  "depth": "mid"
- },
- {
-  "name": "Lotus 1-2-3 Release 3",
-  "aliases": [
-   "Lotus 123 Release 3",
-   "Lotus 1-2-3 3.0"
   ],
   "sub_kind": "late-shipped software or hardware",
   "depth": "deep"
@@ -665,36 +583,27 @@
  {
   "name": "dBase IV",
   "aliases": [
-   "dBASE IV",
-   "dBase 4",
-   "Ashton-Tate dBase IV"
+   "dBASE 4",
+   "dBase4"
   ],
   "sub_kind": "late-shipped software or hardware",
   "depth": "deep"
  },
  {
-  "name": "SQL Server 2005",
+  "name": "OpenPandora",
   "aliases": [
-   "Yukon",
-   "SQL Server Yukon"
+   "Pandora handheld",
+   "Pandora console",
+   "Open Pandora"
   ],
   "sub_kind": "late-shipped software or hardware",
   "depth": "deep"
  },
  {
-  "name": "Debian Sarge",
+  "name": "AmigaOne X1000",
   "aliases": [
-   "Debian 3.1",
-   "Sarge"
-  ],
-  "sub_kind": "late-shipped software or hardware",
-  "depth": "deep"
- },
- {
-  "name": "Wine 1.0",
-  "aliases": [
-   "Wine 1",
-   "Wine Is Not an Emulator 1.0"
+   "X1000",
+   "Amiga X1000"
   ],
   "sub_kind": "late-shipped software or hardware",
   "depth": "deep"

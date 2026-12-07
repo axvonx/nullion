@@ -1,0 +1,872 @@
+# Missed-guess triage: domain-specific-language.md (2026-12-06)
+
+## domain-specific-language · Name a domain-specific language
+
+- 12-bit (×1): not an answer: A word size, not a programming language.
+- 16-bit (×1): not an answer: A word size, not a programming language.
+- 16-bit Thumb instructions (×1): not an answer: An ARM instruction set, not a domain-specific language.
+- 16-bit: (×1): not an answer: A word size with stray punctuation, not a language.
+- 18-bit (×1): not an answer: A word size, not a programming language.
+- 1C:Enterprise programming language (×1): **to the Inbox** as 1C:Enterprise (race): A documented built-in language for business and ERP applications, designed for one application area.
+- 32-bit (×1): not an answer: A word size, not a programming language.
+- 36-bit (×1): not an answer: A word size, not a programming language.
+- 4DOS (×1): not an answer: A DOS command shell, not a programming language.
+- 4OS2 (×1): not an answer: An OS/2 command shell, not a programming language.
+- 64-bit (×1): not an answer: A word size, not a programming language.
+- 8-bit (×1): not an answer: A word size, not a programming language.
+- A+ (×1): not an answer: A general array-programming language in the APL family, not clearly a domain-specific one.
+- ABAP (×1): **to the Inbox** as ABAP (leak): SAP's documented language built for business application development on the SAP platform.
+- ABC (×1): not an answer: A general-purpose teaching language, not domain-specific.
+- ABCL/c+ (×1): not an answer: A general-purpose concurrent object-oriented language, not domain-specific.
+- AIMMS (×1): **to the Inbox** as AIMMS (race): A documented modelling language for mathematical optimization and planning problems.
+- AIX (×1): not an answer: An operating system, not a programming language.
+- ALF (×1): not an answer: Unsure which language this refers to, so not counted.
+- ALGOL (×1): not an answer: A general-purpose language family, not domain-specific.
+- ALGOL 58 (×1): not an answer: A general-purpose language, not domain-specific.
+- ALGOL 58 JOVIAL (×1): not an answer: Not a single named domain-specific language; it mashes two general-purpose names.
+- ALGOL 60 (×1): not an answer: A general-purpose language, not domain-specific.
+- ALGOL 60 SMALL (×1): not an answer: Not a recognised named language; the ALGOL 60 base is general-purpose.
+- ALGOL 68 (×1): not an answer: A general-purpose language, not domain-specific.
+- ALGOL Simula (×1): not an answer: Not a single named language; Simula is a general-purpose simulation-oriented language, not a domain-specific one.
+- ALGOL W (×1): not an answer: A general-purpose ALGOL-family language, not designed for one application area.
+- AMD (×1): not an answer: A chip manufacturer, not a language.
+- AMD64 (×1): not an answer: A processor instruction set architecture, not a language.
+- APL (×1): not an answer: A general-purpose array programming language, not designed for a single application area.
+- APL J (×1): not an answer: Not a recognised named language; J is a general array language.
+- APT (×1): **to the Inbox** as APT (race): Automatically Programmed Tools, a documented domain-specific language for CNC machine tool programming.
+- ARB assembly language (×1): **to the Inbox** as ARB assembly language (heisenbug): A GPU-focused assembly-style shader language defined by the OpenGL ARB vertex and fragment program extensions.
+- ARM (×1): not an answer: A processor architecture, not a language.
+- ARM Original 32-bit (×1): not an answer: A processor architecture description, not a language.
+- AS/400 (×1): not an answer: An IBM computer system, not a language.
+- ATS (×1): not an answer: A general-purpose language with dependent types, not domain-specific.
+- Access query language (×1): not an answer: Not a separately named language; Access queries use SQL.
+- ActionScript (×1): **to the Inbox** as ActionScript (leak): A domain-specific scripting language for Adobe Flash, documented by Adobe.
+- ActionScript 3.0 (×1): **to the Inbox** as ActionScript 3.0 (race): The third major version of ActionScript, with Adobe's published language specification.
+- Actor (×1): not an answer: A concurrency model, not a named language.
+- Actor-Based Concurrent Language (×1): not an answer: A general-purpose concurrent object-oriented language, not domain-specific.
+- Ada (×1): not an answer: A general-purpose programming language.
+- Adobe Graphics Assembly Language (×1): **to the Inbox** as Adobe Graphics Assembly Language (heisenbug): AGAL, a documented assembly-style shader language for Adobe's Stage3D graphics API.
+- Agda (×1): not an answer: A general-purpose dependently typed functional language and proof assistant.
+- Agent-oriented programming (×1): not an answer: A programming paradigm, not a named language.
+- Agora (×1): not an answer: Unsure of a domain-specific language by this name.
+- Aldor (×1): not an answer: A general-purpose language for computer algebra, not clearly domain-specific.
+- Alef (×1): not an answer: A general-purpose concurrent language for Plan 9.
+- Alice (×1): not an answer: A general-purpose ML-family language, not domain-specific.
+- Alma-0 (×1): not an answer: A general-purpose imperative language with logic-programming extensions, not an application-specific DSL.
+- Alpha (×1): not an answer: Too ambiguous to identify a specific named DSL.
+- Alphabetical (×1): not an answer: An ordinary word, not a language.
+- Alphabetical Categorical Chronological Generational (×1): not an answer: Not a language name.
+- Alphard (×1): not an answer: A star and a car model, not a language.
+- Analytica (×1): not an answer: A commercial visual modelling environment; not clearly a named DSL with a published language specification.
+- AngelScript (×1): not an answer: An embeddable general-purpose scripting language, not one designed for a single application area.
+- Ant (×1): not an answer: Apache Ant is a build tool with XML configuration, not a named language in this sense.
+- Apache (×1): not an answer: A web server and foundation, not a language.
+- Apple II (×1): not an answer: A computer, not a language.
+- Apple IIGS (×1): not an answer: A computer, not a language.
+- Apple Inc (×1): not an answer: A company, not a language.
+- Apple Media Tool (×1): not an answer: An authoring tool, not a named DSL with a published language spec.
+- Arc (×1): not an answer: A general-purpose Lisp dialect, not domain-specific.
+- Argus (×1): not an answer: A general-purpose distributed programming language, not domain-specific.
+- ArkTS (×1): not an answer: A general-purpose TypeScript-derived language for HarmonyOS apps.
+- Array programming (×1): not an answer: A programming paradigm, not a named language.
+- Array programming languages (×1): not an answer: A category of languages, not a named language.
+- Aspect-oriented programming (×1): not an answer: A programming paradigm, not a named language.
+- AspectJ (×1): not an answer: A general-purpose aspect-oriented extension of Java, not a DSL.
+- Assembler (×1): not an answer: A tool that translates assembly code, not a DSL.
+- Assembly (×1): not an answer: A general low-level language family, not domain-specific.
+- Assembly language (×1): not an answer: A general low-level language family, not domain-specific.
+- Assembly languages (×1): not an answer: A general low-level language family, not domain-specific.
+- AssemblyScript (×1): not an answer: A general-purpose TypeScript-like language compiling to WebAssembly, not a single-domain DSL.
+- Associative Programming Language (×1): not an answer: Not a named language; the closest real language is APL, a general-purpose array language.
+- Atari 8-bit computers (×1): not an answer: A family of computer hardware, not a language.
+- Ateji PX (×1): not an answer: A general-purpose parallel extension of Java, not domain-specific.
+- Audio programming languages (×1): not an answer: A generic category, not a named language.
+- Authoring language (×1): not an answer: A generic category, not a named language.
+- Authorware (×1): **to the Inbox** as Authorware (leak): Macromedia's visual authoring language for multimedia and e-learning, with published documentation.
+- AutoCAD (×1): not an answer: A CAD software product, not a language; its DSL is AutoLISP.
+- AutoHotKey (×1): **to the Inbox** as AutoHotkey (leak): A scripting language for Windows automation with official documentation.
+- AutoHotkey (×1): already added to the Inbox earlier in this run: A scripting language for Windows automation with official documentation.
+- AutoLISP (×1): **to the Inbox** as AutoLISP (leak): A Lisp dialect built into AutoCAD for CAD automation, with Autodesk documentation.
+- Avionics programming languages (×1): not an answer: A generic category, not a named language.
+- B5000 instruction set (×1): not an answer: A hardware instruction set, not a language.
+- BASIC (×1): not an answer: A general-purpose programming language, not domain-specific.
+- BASIC Visual Basic classic (×1): not an answer: Visual Basic is a general-purpose language, not domain-specific.
+- BBC Micro (×1): not an answer: A computer, not a language.
+- BCPL (×1): not an answer: A general-purpose systems language, not domain-specific.
+- BETA (×1): not an answer: A general-purpose object-oriented language, not domain-specific.
+- BLISS (×1): not an answer: A general-purpose systems programming language.
+- Ballerina (×1): not an answer: A general-purpose language for cloud and integration, not domain-specific.
+- Bash (×1): not an answer: A general-purpose shell language, not domain-specific.
+- Batch files (×1): not an answer: A file type and scripting practice, not a named language.
+- Batch files for DOS and Windows COMMAND.COM (×1): not an answer: A file type and scripting practice, not a named language.
+- Bayesian inference using Gibbs sampling (×1): not an answer: A statistical method, not a language.
+- BeanShell (×1): not an answer: A general-purpose Java scripting interpreter, not domain-specific.
+- Beatnik (×1): not an answer: Unsure whether a documented, named domain language exists under this name.
+- Befunge (×1): not an answer: Befunge is an esoteric general-purpose language, not one designed for a specific application area.
+- Bigloo (×1): not an answer: Bigloo is a general-purpose Scheme implementation.
+- Binary Modular Dataflow Machine (×1): not an answer: I cannot confirm a published language by this name.
+- Bjarne Stroustrup (×1): not an answer: This is a person, not a language.
+- BlackBox Component Builder (×1): not an answer: It is a general-purpose development environment for Oberon, not a domain-specific language.
+- Blitz BASIC (×1): not an answer: Blitz BASIC is a general-purpose BASIC dialect, though popular for games.
+- Blitz BASIC [ 19 ] [ 20 ] [ 21 ] (×1): not an answer: This is Blitz BASIC with citation markers, and Blitz BASIC is a general-purpose language.
+- BlitzMax (×1): not an answer: BlitzMax is a general-purpose object-oriented language.
+- Blockly (×1): not an answer: Blockly is a visual programming library and editor framework rather than a named domain-specific language.
+- Boehm (×1): not an answer: This is a person's name, and the Boehm garbage collector is not a language.
+- Boo (×1): not an answer: Boo is a general-purpose language for the .NET platform.
+- Borland (×1): not an answer: This is a company, not a language.
+- Bourne shell (×1): not an answer: The Bourne shell is a general-purpose command interpreter, not a language designed for one application area.
+- BracketLang (×1): not an answer: I cannot confirm a published language by this name.
+- Brainfuck (×1): not an answer: Brainfuck is an esoteric general-purpose language, not a domain-specific one.
+- Burroughs B6x00-7x00 instruction set (×1): not an answer: This is a hardware instruction set, not a domain-specific language.
+- Burroughs Corporation (×1): not an answer: This is a company, not a language.
+- Burroughs Corporation Burroughs B5000 instruction set (×1): not an answer: This is a hardware instruction set, not a domain-specific language.
+- C (×1): not an answer: C is a general-purpose programming language.
+- C preprocessor (×1): not an answer: The C preprocessor is a general-purpose macro tool within the C toolchain, not a language for one application area.
+- C# (×1): not an answer: C# is a general-purpose programming language.
+- C++ (×1): not an answer: C++ is a general-purpose programming language.
+- C++ modules (×1): not an answer: C++ modules are a language feature, not a separate language.
+- C++11 (×1): not an answer: C++11 is a version of the general-purpose C++ language.
+- C++23 (×1): not an answer: C++23 is a version of the general-purpose C++ language.
+- C++26 (×1): not an answer: C++26 is a general-purpose language, not a domain-specific one.
+- C/AL (×1): **to the Inbox** as C/AL (race): C/AL is the business-application language of Microsoft Dynamics NAV, with published developer documentation.
+- CA-IDEAL (×1): **to the Inbox** as CA-IDEAL (heisenbug): CA-IDEAL is a fourth-generation language from Computer Associates for information-systems application development, with product documentation.
+- CAL (×1): not an answer: The bare name is ambiguous and I cannot confidently identify a single domain-specific language it refers to.
+- CDC (×1): not an answer: CDC is a company name (Control Data Corporation), not a language.
+- CHILL (×1): **to the Inbox** as CHILL (heisenbug): CHILL (CCITT High-Level Language) was designed for telecommunications switching systems and has an ITU-T specification.
+- CHIP (×1): not an answer: I cannot identify a specific domain-specific language called CHIP with a published specification.
+- CIL (×1): not an answer: Common Intermediate Language is a general-purpose .NET bytecode, not a domain-specific language.
+- CLEO (×1): **to the Inbox** as CLEO (race): CLEO is a scripting language for modding Grand Theft Auto games, with documentation for its script commands.
+- CLEO for Leo computers (×1): not an answer: I cannot verify a CLEO language for Leo computers distinct from the modding language, so I cannot confirm it.
+- CLI (×1): not an answer: CLI means command-line interface, a kind of user interface, not a language.
+- CLI C# (×1): not an answer: This refers to C# on the Common Language Infrastructure, a general-purpose language setup, not a domain-specific one.
+- CLIST (×1): **to the Inbox** as CLIST (leak): CLIST is IBM's command-list language for TSO job control on mainframes, with IBM documentation.
+- CLU (×1): not an answer: CLU is a general-purpose programming language from MIT.
+- CMS EXEC (×1): **to the Inbox** as CMS EXEC (heisenbug): EXEC is the macro and command procedure language of IBM's CMS on VM, with IBM documentation.
+- CMS Pipelines (×1): **to the Inbox** as CMS Pipelines (heisenbug): CMS Pipelines is a domain-specific language for stream processing on IBM's CMS, with IBM documentation.
+- COBOL (×1): not an answer: COBOL is a general-purpose, business-oriented language, not a domain-specific one.
+- COMAL (×1): not an answer: COMAL is a general-purpose educational language.
+- COMMAND.COM (×1): not an answer: COMMAND.COM is the DOS command interpreter, a program rather than a domain-specific language.
+- CP-6 (×1): not an answer: CP-6 is an operating system, not a language.
+- CPF (×1): not an answer: I cannot identify a domain-specific language called CPF.
+- CPL (×1): not an answer: CPL (Combined Programming Language) is a general-purpose language.
+- CSC (×1): not an answer: CSC is a company abbreviation, not a language.
+- CSC 's GraphTalk (×1): not an answer: GraphTalk is an application development environment, and I cannot confirm a separately published domain-specific language by this name.
+- CSV (×1): not an answer: CSV is a plain-text data format, not a programming language.
+- CTSS (×1): not an answer: It is a time-sharing operating system, not a language.
+- CWIC (×1): **to the Inbox** as CWIC (heisenbug): A compiler-writing system with its own specialized language for building compilers, documented in historical papers.
+- Caché ObjectScript (×1): not an answer: It is a general-purpose procedural language within the Caché database platform, not a language designed for one application area.
+- Calcpad (×1): **to the Inbox** as Calcpad (race): A math-focused scripting language for engineering calculations, with public documentation.
+- Caml (×1): not an answer: It is a general-purpose ML-family language.
+- Carnegie Mellon University (×1): not an answer: It is a university, not a language.
+- Categorical (×1): not an answer: Unclear whether this names a specific language, so it is not counted.
+- Category (×1): not an answer: It is a generic word, not a named language.
+- Category:Extensible syntax programming languages (×1): not an answer: This is a Wikipedia category page, not a language.
+- Category:Shading languages (×1): not an answer: This is a Wikipedia category page, not a language.
+- Catrobat (×1): not an answer: It is an educational visual programming language, and it is unclear whether it counts as domain-specific.
+- Cecil (×1): not an answer: It is a general-purpose object-oriented prototype language.
+- Ceylon (×1): not an answer: It is a general-purpose language.
+- Ch (×1): not an answer: It is a general-purpose C interpreter.
+- Chapel (×1): not an answer: It is a general-purpose parallel language.
+- Charm (×1): not an answer: Charm++ is a general-purpose parallel programming system, not a domain-specific language.
+- Chef (×1): not an answer: Chef is a configuration tool, and the esoteric 'Chef' language is a joke, so it is not counted.
+- Chinese BASIC (×1): not an answer: It is a localized general-purpose BASIC dialect.
+- Chronological (×1): not an answer: It is an ordinary word, not a named language.
+- Ciao (×1): not an answer: Ciao Prolog is a general-purpose logic programming system.
+- Cilk (×1): not an answer: It is a general-purpose parallel extension of C.
+- Claire (×1): not an answer: It is a general-purpose object-oriented language.
+- Clang (×1): not an answer: It is a compiler front end for C-family languages, not a language.
+- Clarion (×1): **to the Inbox** as Clarion (race): A fourth-generation language designed for business database applications, with published documentation.
+- Class (×1): not an answer: It is a generic programming concept, not a named language.
+- Clean (×1): not an answer: Clean is a general-purpose functional language, not designed for one application area.
+- Clickteam Fusion (×1): not an answer: Clickteam Fusion is a game-making IDE and engine, not a language.
+- Clipper (×1): not an answer: Clipper is a general-purpose xBase compiler, and I am unsure it qualifies as a domain-specific language.
+- Clipper 5.3 (×1): not an answer: Clipper 5.3 is a version of the general-purpose xBase compiler, and I am unsure it qualifies as a domain-specific language.
+- Clojure (×1): not an answer: Clojure is a general-purpose Lisp dialect.
+- Co-array Fortran (×1): not an answer: Co-array Fortran is a general-purpose parallel extension of Fortran.
+- Cobra (×1): not an answer: Cobra is a general-purpose language for the .NET platform.
+- ColdFusion (×1): not an answer: ColdFusion is a general-purpose web application language, not designed for a single application area.
+- Collaborative human interpreter (×1): not an answer: This is not a named language.
+- Command-line interface (×1): not an answer: A command-line interface is a kind of user interface, not a language.
+- Commodore 64 (×1): not an answer: The Commodore 64 is a home computer, not a language.
+- Common Lisp (×1): not an answer: Common Lisp is a general-purpose programming language.
+- Comparison (×1): not an answer: This is a generic term, not a named language.
+- Comparison Timeline History (×1): not an answer: This is not a named language.
+- Comparison of assemblers (×1): not an answer: This is an article title, not a language.
+- Comparison of multi-paradigm programming languages (×1): not an answer: This is an article title, not a language.
+- Compiled language (×1): not an answer: This is a general concept, not a named language.
+- Component Pascal (×1): not an answer: Component Pascal is a general-purpose language in the Oberon family.
+- Component Pascal BlackBox Component Builder (×1): not an answer: This is an IDE, not a language.
+- Computer algebra systems (×1): not an answer: This is a category of software, not a named language.
+- Concatenative programming language (×1): not an answer: This is a paradigm, not a named language.
+- Concurrent Pascal (×1): not an answer: Concurrent Pascal is a general-purpose concurrent extension of Pascal, not restricted to one application area.
+- Concurrent programming languages (×1): not an answer: This is a category, not a named language.
+- Confluence (×1): not an answer: Confluence is a wiki product, not a language.
+- Constraint Handling Rules (×1): **to the Inbox** as Constraint Handling Rules (race): CHR is a documented declarative language extension designed specifically for writing constraint solvers, with a published specification and implementations.
+- Constraint programming (×1): not an answer: A programming paradigm, not a named language.
+- Control Language (×1): **to the Inbox** as Control Language (CL) (leak): IBM's CL is a job-control DSL for IBM i, with published reference documentation.
+- CorVision (×1): not an answer: Unable to identify a named DSL by this name.
+- Crystal (×1): not an answer: A general-purpose programming language.
+- CubeSat (×1): not an answer: A satellite standard, not a language.
+- Cuneiform (×1): **to the Inbox** as Cuneiform (heisenbug): A functional workflow language for scientific data processing, with published documentation.
+- Curl (×1): not an answer: Intended as a general web-content language, not clearly a DSL.
+- Curry (×1): not an answer: A general-purpose functional logic language.
+- Cyclone (×1): not an answer: A general-purpose safe dialect of C.
+- Cython (×1): not an answer: A general-purpose Python superset and compiler, not a domain-specific language.
+- Céu (×1): not an answer: A general reactive language, not clearly limited to one application area.
+- Cω (×1): not an answer: A general-purpose extension of C#.
+- D [ 25 ] (×1): not an answer: A citation artifact; D is a general-purpose language.
+- D [ 7 ] (×1): not an answer: A citation artifact; D is a general-purpose language.
+- D with -betterC compile flag (×1): not an answer: D is a general-purpose language; a compile flag does not make it a DSL.
+- DASL (×1): not an answer: Unable to identify a named DSL with confidence.
+- DASL→Java (×1): not an answer: Not a recognised named language.
+- DATACOM/DB (×1): not an answer: A database management system, not a domain-specific language.
+- DEC (×1): not an answer: A company name, not a language.
+- DECSYSTEM-20 (×1): not an answer: A computer operating system, not a language.
+- DIBOL (×1): not an answer: A COBOL-like business language, generally treated as general-purpose.
+- DIGITAL Command Language (×1): **to the Inbox** as DIGITAL Command Language (DCL) (leak): DCL is the documented command and scripting language for DIGITAL's VMS, built for system control.
+- DOS (×1): not an answer: An operating system, not a language.
+- DQL (×1): **to the Inbox** as DQL (Doctrine Query Language) (leak): Doctrine's DQL is a documented query DSL for ORM database access.
+- DRAKON (×1): not an answer: A general visual algorithmic language, not clearly limited to one application area.
+- Dafny (×1): not an answer: A verification-oriented general-purpose language, not designed for a single application area.
+- Dart (×1): not an answer: A general-purpose programming language.
+- Dartmouth BASIC (×1): not an answer: A general-purpose programming language.
+- Databases (×1): not an answer: A category of software, not a named language.
+- Dataflow programming (×1): not an answer: A programming paradigm, not a named language.
+- Decision tables (×1): not an answer: A notation or technique, not a named language.
+- Declarative languages (×1): not an answer: A general category, not a specific named language.
+- Declarative programming (×1): not an answer: A programming paradigm, not a named language.
+- Declarative programming languages (×1): not an answer: A category of languages, not a specific named language.
+- Delphi (×1): not an answer: An IDE and general-purpose language built on Object Pascal.
+- Delphi Object Pascal (×1): not an answer: A general-purpose language dialect.
+- Dennis Ritchie (×1): not an answer: A person, not a language.
+- Design by contract (×1): not an answer: A software design methodology, not a language.
+- Digital Mars (×1): not an answer: A compiler vendor, not a language.
+- Distributed Application Specification Language (×1): not an answer: Unsure whether this is a well-documented named language, so not counted.
+- Domain-specific language (×1): not an answer: The category itself, not a named instance.
+- Domain-specific programming languages (×1): not an answer: The category itself, not a named instance.
+- Drools (×1): **to the Inbox** as Drools (race): Its rule language DRL is a documented DSL for business rules, though few players would think of it.
+- Dylan (×1): not an answer: A general-purpose programming language.
+- ECLiPSe (×1): not an answer: A general-purpose constraint logic programming system, not designed for one application area.
+- ECMAScript (×1): not an answer: A general-purpose scripting language standard.
+- ECMAScript ActionScript (×1): not an answer: Not a recognized language name.
+- ECMAScript AssemblyScript (×1): not an answer: Not a recognized language name; AssemblyScript is a separate TypeScript-based language.
+- ECMAScript for XML (×1): **to the Inbox** as ECMAScript for XML (E4X) (race): ECMA-357 is a published spec extending ECMAScript for XML manipulation, a single application area, though few would name it.
+- EEL (×1): not an answer: Unsure which named language this refers to, so not counted.
+- ESPOL (×1): not an answer: Not confidently identified as a named domain-specific language, so treated as unsure.
+- ETamil (×1): not an answer: A Tamil-keyword general-purpose programming language, not a domain-specific one.
+- EXEC 2 (×1): **to the Inbox** as EXEC 2 (race): IBM's EXEC 2 is a documented command and macro language for VM/CMS job control, a specialised application area.
+- Easytrieve (×1): **to the Inbox** as Easytrieve (leak): A documented report-generator language built for data processing and report creation.
+- Easytrieve report generator (×1): the model's name 'Easytrieve' is **in the Inbox only: still rejected in play**: Full descriptive name of the Easytrieve report-generation DSL.
+- Educational programming languages (×1): not an answer: A category of languages, not a single named language.
+- Eiffel (×1): not an answer: A general-purpose object-oriented language.
+- Eiffel Sather (×1): not an answer: Not a recognised named language; Sather is a separate general-purpose language.
+- EiffelStudio (×1): not an answer: An IDE for Eiffel, not a language.
+- Elan (×1): not an answer: A teaching language for general algorithmic programming, not clearly domain-specific.
+- Elbrus 2000 (×1): not an answer: A computer system name, not a domain-specific language.
+- Elixir (×1): not an answer: A general-purpose functional language on the BEAM VM.
+- Elm (×1): not an answer: A general-purpose functional language, though used for web front-ends.
+- Emacs Lisp (×1): not an answer: A general Lisp dialect used as an extension language, not primarily domain-specific.
+- Embedded SQL (×1): not an answer: A technique for embedding SQL in host languages rather than a distinct language.
+- Emerald (×1): not an answer: A general-purpose object-oriented language for distributed programming.
+- Emios (×1): not an answer: Not a recognised named language.
+- Erlang (×1): not an answer: A general-purpose concurrent programming language.
+- Erlang Elixir (×1): not an answer: Not a single language; Erlang and Elixir are separate general-purpose languages.
+- Esoteric programming language (×1): not an answer: A category of languages, not a named language.
+- Esoteric programming languages (×1): not an answer: A category of languages, not a named language.
+- Etoys (×1): not an answer: A children's visual programming environment, not clearly a domain-specific language.
+- Etoys in Squeak (×1): not an answer: An environment within Squeak, not a distinct domain-specific language.
+- Euler (×1): not an answer: A general-purpose teaching language by Wirth, not domain-specific.
+- Extensible Application Markup Language (×1): the model's name 'XAML' is already in the bank: Microsoft's documented declarative markup language for UI, a domain-specific language; the expansion is the name for XAML.
+- Extension programming languages (×1): not an answer: This is a category of languages, not a named language.
+- Ezhil (×1): not an answer: It is a Tamil-language teaching language, not clearly designed for a single application area.
+- F# (×1): not an answer: It is a general-purpose functional language.
+- FOCAL (×1): not an answer: It is a general-purpose interactive language for calculation, not a domain-specific one.
+- FOCUS (×1): **to the Inbox** as FOCUS (race): It is a documented fourth-generation language built for database querying and report generation.
+- FORTRAN (×1): not an answer: It is a general-purpose language, though popular in scientific computing.
+- Fabrik (×1): not an answer: I am unsure of a well-documented language by this name.
+- Factor (×1): not an answer: It is a general-purpose concatenative language.
+- Fantom (×1): not an answer: It is a general-purpose language for the JVM and CLR.
+- Fexl (×1): not an answer: It is a general-purpose functional language.
+- Filetab (×1): not an answer: I cannot identify a language by this name.
+- Fjölnir (×1): not an answer: I cannot identify a language by this name.
+- Flex (×1): not an answer: It is usually the name of a lexer-generator tool, and the name is ambiguous with Adobe's Flex framework.
+- Flix (×1): not an answer: It is a general-purpose functional language for the JVM.
+- Forth (×1): not an answer: It is a general-purpose stack-based language.
+- Fortran (×1): not an answer: It is a general-purpose language, though popular in scientific computing.
+- Fortran 2003 (×1): not an answer: It is a revision of a general-purpose language.
+- Fortran 90 (×1): not an answer: It is a revision of a general-purpose language.
+- Fortress (×1): not an answer: It is a general-purpose language for high-performance computing.
+- Fourth-generation programming languages (×1): not an answer: This is a category of languages, not a named language.
+- Free Pascal (×1): not an answer: It is a general-purpose Pascal compiler.
+- FreeBASIC (×1): not an answer: It is a general-purpose BASIC compiler.
+- FreeMat (×1): not an answer: It is a general-purpose numerical environment similar to MATLAB.
+- Fril (×1): not an answer: It is a general-purpose logic programming language.
+- Frink (×1): not an answer: It is a general-purpose language with unit-aware calculation, not limited to one application area.
+- Functional languages (×1): not an answer: This names a paradigm category, not a single named language.
+- Functional programming (×1): not an answer: This is a programming paradigm, not a named domain-specific language.
+- Futhark (×1): **to the Inbox** as Futhark (race): Futhark is a functional data-parallel language designed for GPU array computation, with published documentation.
+- G (×1): not an answer: A bare 'G' is ambiguous (LabVIEW's graphical language, or G-code as a name), so I am not confident it is a single named DSL.
+- GAUSS (×1): **to the Inbox** as GAUSS (race): GAUSS is Aptech's matrix-programming language for statistics and numerical computing, with published manuals.
+- GNU Data Language (×1): **to the Inbox** as GNU Data Language (race): GNU Data Language (GDL) is an IDL-compatible interpreter for scientific data analysis and visualization, with documentation.
+- GNU E (×1): not an answer: GNU E was a general-purpose object-oriented language, not one designed for a specific application area.
+- GNU Flex (×1): not an answer: Flex is a lexer-generator tool, not a language in its own right.
+- GNU Octave (×1): **to the Inbox** as GNU Octave (leak): GNU Octave is a high-level language aimed at numerical computation, with published documentation.
+- GNU bison (×1): not an answer: Bison is a parser-generator tool; its grammar input format is not a standalone named language.
+- GOAL agent programming language (×1): the model's name 'GOAL' is already in the bank: GOAL is a domain-specific language for programming cognitive agents, with published specification and documentation.
+- Gambas (×1): not an answer: Gambas is a general-purpose BASIC-like language and IDE, not domain-specific.
+- Gambit Scheme (×1): not an answer: Gambit is a general-purpose Scheme implementation.
+- Game Maker Language (×1): **to the Inbox** as GameMaker Language (leak): GameMaker Language (GML) is the scripting language built into the GameMaker game engine, with official documentation.
+- GameMaker Language (×1): already added to the Inbox earlier in this run: GameMaker Language (GML) is the scripting language built into the GameMaker game engine, with official documentation.
+- Garbage collection (×1): not an answer: This is a memory-management technique, not a language.
+- Gelato Shading Language (×1): **to the Inbox** as Gelato Shading Language (heisenbug): Gelato used its own shading language for offline rendering, a domain-specific language, though documentation is sparse and my confidence is limited.
+- Generational (×1): not an answer: Generational is a garbage-collection strategy term, not a language.
+- Gleam (×1): not an answer: Gleam is a general-purpose functional language on the BEAM VM.
+- Glulx (×1): not an answer: Glulx is a virtual machine specification for interactive fiction, not a language.
+- Go (×1): not an answer: Go is a general-purpose programming language.
+- Gosu (×1): not an answer: Gosu is a general-purpose JVM language, though it was created for Guidewire products.
+- GrGen (×1): **to the Inbox** as GrGen (race): GrGen (GrGen.NET) is a graph-rewriting language and system, with published documentation and papers.
+- Grammar-oriented programming (×1): not an answer: This is a programming approach or style, not a named language.
+- Graphics Layout Engine (×1): **to the Inbox** as Graphics Layout Engine (race): Graphics Layout Engine (GLE) is a scripting language for scientific graphics and plotting, with published documentation.
+- Grasshopper (×1): **to the Inbox** as Grasshopper (leak): Grasshopper is a visual programming language for parametric design in the Rhino CAD environment, with published documentation.
+- Groovy (×1): not an answer: Groovy is a general-purpose JVM language, not designed for one application area.
+- Guile (×1): not an answer: Guile is a general-purpose Scheme implementation, even though it is used as an extension language.
+- HP 2100 (×1): not an answer: HP 2100 is a minicomputer model, not a language.
+- HP 3000 (×1): not an answer: HP 3000 is a computer system, not a language.
+- HP 3000 "Classic" series (×1): not an answer: This names a hardware product line, not a language.
+- HPCC (×1): not an answer: HPCC is a big-data platform name; its language is ECL, and the bare name does not identify a language.
+- Hamilton C shell (×1): not an answer: Hamilton C shell is a command-line shell for Windows, not a domain-specific language.
+- Harbour (×1): not an answer: Harbour is a general-purpose xBase-compatible language.
+- Haskell (×1): not an answer: Haskell is a general-purpose functional language.
+- Haskell Curry (×1): not an answer: Haskell Curry is a mathematician, not a language.
+- Hedy (×1): not an answer: Hedy is a pedagogical language for learning programming, not a language designed for one application area.
+- Hewlett-Packard (×1): not an answer: Hewlett-Packard is a company, not a language.
+- Hewlett-Packard HP 2100 series (×1): not an answer: This names a hardware product series, not a language.
+- HolyC (×1): not an answer: HolyC is a general-purpose C derivative used in TempleOS, not a domain-specific language.
+- Honeywell (×1): not an answer: Honeywell is a company, not a language.
+- Hop (×1): not an answer: Hop is a general-purpose Scheme-based web language, not a domain-specific one.
+- Hope (×1): not an answer: Hope is a general-purpose functional language.
+- Horn logic (×1): not an answer: Horn logic is a class of logic formulas, not a named language.
+- Hy (×1): not an answer: Hy is a general-purpose Lisp dialect embedded in Python.
+- HyperCard (×1): not an answer: HyperCard is a hypermedia authoring application; its scripting language is HyperTalk, and the name here refers to the product.
+- IA-32 (×1): not an answer: IA-32 is an instruction set architecture, not a language.
+- IBM (×1): not an answer: IBM is a company, not a language.
+- IBM Informix-4GL (×1): the model's name 'Informix-4GL' is already in the bank: Informix-4GL is a fourth-generation language designed for building database applications, with published IBM documentation.
+- IBM PC (×1): not an answer: IBM PC is a hardware platform, not a language.
+- IBM PC AT (×1): not an answer: A personal computer model, not a language.
+- IBM RPG (×1): **to the Inbox** as RPG (leak): Report Program Generator, designed for business report generation, with IBM documentation.
+- IBM RS/6000 (×1): not an answer: A hardware workstation and server line, not a language.
+- IBM System/38 (×1): not an answer: A computer system, not a language.
+- IBM System/38 and AS/400 Control Language (×1): **to the Inbox** as CL (IBM i Control Language) (race): A job-control language built for IBM System/38 and AS/400 system operations, with IBM documentation.
+- IBM VisualAge (×1): not an answer: An IBM development environment product, not a language designed for one application area.
+- IBM [ h ] 305 (×1): not an answer: Not a recognizable named language or product.
+- IBM/360 (×1): not an answer: A mainframe computer family, not a language.
+- IBM/360 Assembler (×1): not an answer: A machine-level assembly language, not designed for one application area.
+- IEC 61131-3 (×1): **to the Inbox** as IEC 61131-3 (race): An IEC standard defining PLC programming languages for industrial automation, with published documentation.
+- IEEE 1855 (×1): **to the Inbox** as FML (Fuzzy Markup Language) (heisenbug): IEEE 1855 standardizes FML, a markup language for fuzzy logic systems.
+- INTERCAL (×1): not an answer: A general-purpose esoteric parody language, not designed for an application area.
+- IPL-v (×1): not an answer: A general-purpose list-processing language, not domain-specific.
+- IRB (×1): not an answer: An interactive Ruby shell, not a language.
+- ISWIM (×1): not an answer: A general-purpose functional language proposal, not domain-specific.
+- Icon (×1): not an answer: A general-purpose language, not designed for one application area.
+- Idris (×1): not an answer: A general-purpose dependently typed language, not domain-specific.
+- Impulse C (×1): not an answer: A C-based dialect for FPGA tooling; too unsure to count as a named DSL.
+- Intel (×1): not an answer: A semiconductor company, not a language.
+- Intel 's Intel 64 (×1): not an answer: A processor architecture, not a language.
+- Intel 64 (×1): not an answer: A processor architecture, not a language.
+- Intel 8008 (×1): not an answer: A microprocessor, not a language.
+- Intel 80186 (×1): not an answer: A microprocessor, not a language.
+- Intel 80286 (×1): not an answer: A microprocessor, not a language.
+- Intel 8086 (×1): not an answer: A microprocessor, not a language.
+- Intel x86 (×1): not an answer: x86 is an instruction set architecture, not a language.
+- Interface description language (×1): not an answer: This is a generic category name, not a specific named language.
+- Interpreted languages (×1): not an answer: This is a category of languages, not a named DSL.
+- Io (×1): not an answer: Io is a general-purpose prototype-based language.
+- J (×1): not an answer: J is a general-purpose array programming language.
+- J2ME (×1): not an answer: J2ME is a Java platform edition, not a domain-specific language.
+- JASS (×1): **to the Inbox** as JASS (race): JASS is the scripting language built for Warcraft III map modding, with Blizzard-published documentation.
+- JIT (×1): not an answer: JIT is a compilation technique, not a language.
+- JOVIAL (×1): not an answer: JOVIAL is a general-purpose systems language, not a domain-specific one.
+- JSON (×1): not an answer: JSON is a general-purpose data interchange format rather than a DSL.
+- JSON-LD (×1): not an answer: JSON-LD is a serialization format for linked data, not a DSL.
+- JScript (×1): not an answer: JScript is a general-purpose scripting language, not a domain-specific one.
+- JVM (×1): not an answer: The JVM is a virtual machine, not a language.
+- JVM Groovy (×1): not an answer: This is not a recognized named language.
+- JVM Java (×1): not an answer: This is not a recognized named language.
+- JVM bytecode (×1): not an answer: Bytecode is an intermediate representation, not a domain-specific language.
+- Janus (×1): not an answer: Janus is a general-purpose reversible programming language.
+- Java (×1): not an answer: Java is a general-purpose language.
+- Java Groovy (×1): not an answer: This is not a recognized named language.
+- Java Join Java (×1): not an answer: This is not a recognized named language.
+- Java Processing (×1): **to the Inbox** as Processing (race): Processing is a Java-based language designed for visual arts and creative coding, with published documentation.
+- Java modules (×1): not an answer: This refers to a Java language feature, not a DSL.
+- Java packages (×1): not an answer: This refers to a Java language feature, not a DSL.
+- Java via JVM bytecode (×1): not an answer: This describes a compilation path, not a named DSL.
+- JavaCC (×1): not an answer: JavaCC is a parser generator tool, not a domain-specific language.
+- JavaScript (×1): not an answer: General-purpose language, not designed for one application area.
+- JavaScript [ 41 ] (×1): not an answer: General-purpose language, not designed for one application area.
+- JavaScript and some dialects (×1): not an answer: General-purpose language family, not a domain-specific language.
+- Jean Ichbiah (×1): not an answer: A person, not a language.
+- Jess (×1): **to the Inbox** as Jess (leak): Jess is a rule-engine scripting language designed for expert systems, with published documentation.
+- Join Java (×1): not an answer: Not a recognised language name.
+- Joule (×1): not an answer: Dataflow language not clearly designed for one application area.
+- Joy (×1): not an answer: General-purpose functional language.
+- Julia (×1): not an answer: General-purpose language, not domain-specific.
+- Julia [ i ] (×1): not an answer: General-purpose language, not domain-specific.
+- KRC (×1): not an answer: General-purpose functional language.
+- Kaleidoscope (×1): not an answer: General-purpose toy language used in LLVM tutorials.
+- Klerer-May System (×1): not an answer: Unsure whether it is a named language with a published specification.
+- Kotlin (×1): not an answer: General-purpose language.
+- Kristen Nygaard (×1): not an answer: A person, not a language.
+- Ksh (×1): not an answer: Unix shell, general-purpose scripting.
+- LFE (×1): not an answer: Lisp Flavoured Erlang, a general-purpose language.
+- LINC-8 (×1): not an answer: Unsure whether this is a named language with a published specification.
+- LLVM IR (×1): not an answer: Compiler intermediate representation, not a language designed for one application area.
+- LOLCODE (×1): not an answer: Esoteric general-purpose joke language.
+- LPC (×1): **to the Inbox** as LPC (leak): LPC is a language designed for MUD servers such as LPMud, with published documentation.
+- LZX (×1): **to the Inbox** as LZX (race): LZX is the XML-based declarative language for OpenLaszlo's user interface applications, with published documentation.
+- LabVIEW (×1): not an answer: Graphical environment and G language, not clearly a domain-specific language.
+- LabWindows/CVI (×1): not an answer: C-based development environment, not a domain-specific language.
+- Language (×1): not an answer: Generic word, not a named language.
+- Language H (×1): not an answer: Not confident it is a named, documented domain-specific language.
+- Language Symbolique d'Enseignement (×1): **to the Inbox** as LSE (heisenbug): LSE (Langage Symbolique d'Enseignement) was a French language designed for teaching programming, with documentation in the literature.
+- Lasso (×1): **to the Inbox** as Lasso (leak): Lasso is a server-side language built for web and database applications, with published documentation.
+- Lean (×1): not an answer: Lean is a general-purpose theorem prover and programming language, not a domain-specific one.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance text, not a language name.
+- Limbo (×1): not an answer: Limbo is a general-purpose language for the Inferno OS, not a domain-specific one.
+- Linux kernel build system (×1): not an answer: Kbuild is a build system built on Make, not a named domain-specific language.
+- Lisp (×1): not an answer: Lisp is a general-purpose programming language family.
+- Lisp Arc (×1): not an answer: Arc is a general-purpose Lisp dialect, not a domain-specific language.
+- Lisp Clojure (×1): not an answer: Clojure is a general-purpose Lisp dialect, not a domain-specific language.
+- List of SPARQL implementations (×1): not an answer: This is a list of software, not a single named language.
+- List of concurrent and parallel programming languages (×1): not an answer: This is a category list, not a named language.
+- List of document markup languages (×1): not an answer: This is a category list, not a named language.
+- List of educational programming languages (×1): not an answer: This is a category list, not a named language.
+- List of hardware description languages (×1): not an answer: This is a category list, not a named language.
+- List of markup languages (×1): not an answer: This is a category list, not a named language.
+- List of numerical libraries (×1): not an answer: This is a category list of libraries, not a named language.
+- List of numerical-analysis software (×1): not an answer: This is a category list of software, not a named language.
+- List of open-source programming languages (×1): not an answer: This is a category list, not a named language.
+- Lists (×1): not an answer: This is a generic data structure, not a named language.
+- Little Smalltalk (×1): not an answer: Little Smalltalk is a general-purpose Smalltalk implementation, not a domain-specific language.
+- Little b (×1): not an answer: Not confident it is a named, documented domain-specific language.
+- Little languages (×1): not an answer: This refers to a general concept, not a named language.
+- LiveCode (×1): not an answer: LiveCode is a general-purpose rapid application development environment, not a domain-specific language.
+- Logic programming languages (×1): not an answer: This is a category, not a named language.
+- Logic-based (×1): not an answer: A programming paradigm family, not a named language.
+- Logo (×1): not an answer: A general-purpose educational language, not clearly a domain-specific one.
+- Lola (×1): **to the Inbox** as Lola (heisenbug): LOLA is a published stream-based specification language for runtime verification.
+- Luau (×1): not an answer: A general-purpose Lua dialect used for scripting, not primarily domain-specific.
+- Lucid (×1): not an answer: A general-purpose dataflow language, not domain-specific.
+- MAPPER (×1): not an answer: Unsure whether it is a documented domain-specific language.
+- MATLAB (×1): **to the Inbox** as MATLAB (leak): A documented language from MathWorks built for matrix and numerical computing.
+- MAXScript (×1): **to the Inbox** as MAXScript (race): The documented scripting language for automating 3ds Max.
+- MCP (×1): not an answer: Model Context Protocol is a protocol, not a language.
+- MCST (×1): not an answer: A company name, not a language.
+- MCST Elbrus 2000 (×1): not an answer: A processor, not a language.
+- MIPS (×1): not an answer: An instruction set architecture, not a language.
+- ML (×1): not an answer: A general-purpose functional language family.
+- ML Caml OCaml (×1): not an answer: A garbled mix of general-purpose language names, not a single domain-specific language.
+- ML Standard ML Alice (×1): not an answer: A garbled mix of general-purpose language names, not a single domain-specific language.
+- ML/I (×1): not an answer: A general-purpose macro processor, not domain-specific.
+- MOFM2T (×1): **to the Inbox** as MOFM2T (heisenbug): The OMG MOF Model to Text Transformation Language, a published specification for model-to-text generation.
+- MOO (×1): **to the Inbox** as MOO (race): A documented programming language designed for MUD server environments.
+- MOS Technology 65xx (×1): not an answer: A processor family, not a language.
+- MUMPS (×1): **to the Inbox** as MUMPS (race): A standardized language built for database and healthcare applications, with published ANSI documentation.
+- MUMPS programming language family (×1): the model's name 'MUMPS' is **in the Inbox only: still rejected in play**: Refers to the MUMPS language, a standardized language built for database and healthcare applications.
+- Machine languages (×1): not an answer: A generic category, not a named language.
+- Macintosh (×1): not an answer: A computer line, not a language.
+- Macro (×1): not an answer: A generic term, not a named language.
+- Macro programming languages (×1): not an answer: A generic category, not a named language.
+- Malbolge (×1): not an answer: An esoteric general-purpose language, not designed for a specific application area.
+- Mathcad (×1): not an answer: A math worksheet application rather than a named language with a published specification.
+- Maude system (×1): not an answer: Maude is a rewriting-logic language and system for general executable specification, and the guess is unclear.
+- Max (×1): **to the Inbox** as Max/MSP (race): A visual dataflow programming language for audio and multimedia, with published documentation.
+- Mercury (×1): not an answer: A general-purpose logic and functional programming language.
+- Mesa (×1): not an answer: A general-purpose Pascal-like systems programming language from Xerox PARC.
+- Message passing (×1): not an answer: A programming concept, not a named language.
+- Metaobject protocols (×1): not an answer: A design concept, not a named language.
+- Metaprogramming (×1): not an answer: A programming technique, not a named language.
+- Microsoft Dynamics AX (×1): not an answer: An ERP product; its X++ language is the DSL, but the guess names the product.
+- Miranda (×1): not an answer: A general-purpose lazy functional language.
+- Modula (×1): not an answer: A general-purpose systems programming language.
+- Modula Modula-2 (×1): not an answer: A garbled entry; Modula-2 is a general-purpose language.
+- Modula-2 (×1): not an answer: A general-purpose systems programming language.
+- Modula-3 (×1): not an answer: A general-purpose systems programming language.
+- Modular programming (×1): not an answer: A programming concept, not a named language.
+- Module SQL (×1): not an answer: The SQL module language is a part of the SQL standard, not a separately named DSL.
+- Morpho (×1): not an answer: Unclear whether this is a named language with published documentation.
+- Motorola 6800 (×1): not an answer: A microprocessor, not a language.
+- Motorola 68000 series (×1): not an answer: A microprocessor family, not a language.
+- Mozilla Research (×1): not an answer: An organization, not a language.
+- MultiLisp (×1): not an answer: A general-purpose parallel dialect of Scheme.
+- Multics (×1): not an answer: A time-sharing operating system, not a language.
+- Multiparadigm languages (×1): not an answer: A category of languages, not a named language.
+- Multiple dispatch (×1): not an answer: A programming concept, not a named language.
+- MyHDL (×1): **to the Inbox** as MyHDL (race): A Python-based hardware description language with published documentation, built for digital hardware design.
+- N3 (×1): not an answer: Notation3 is an RDF syntax, and I'm unsure it counts as a domain-specific language.
+- NELIAC (×1): not an answer: A Navy ALGOL dialect for general systems programming, not an application-specific language.
+- NES (×1): not an answer: Nintendo Entertainment System is a console, not a language.
+- NET (×1): not an answer: Refers to the .NET platform, not a domain-specific language.
+- NEWP (×1): not an answer: A general systems implementation language for Unisys/Burroughs machines, not domain-specific.
+- NOS (×1): not an answer: An operating system, not a language.
+- NS320xx (×1): not an answer: A National Semiconductor processor family, not a language.
+- NXT-G (×1): **to the Inbox** as NXT-G (race): A documented graphical language for programming LEGO Mindstorms NXT robots, designed for that robotics domain.
+- National Semiconductor (×1): not an answer: A company, not a language.
+- National Semiconductor NS320xx (×1): not an answer: A processor family, not a language.
+- Natural language query (×1): not an answer: A generic category of query, not a named language.
+- NaviServer (×1): not an answer: A web server, not a language.
+- Nemerle (×1): not an answer: A general-purpose language for the .NET platform, not domain-specific.
+- NetRexx (×1): not an answer: A general-purpose JVM language derived from REXX, not domain-specific.
+- NewtonScript (×1): not an answer: A general object-oriented scripting language tied to the Newton platform, not clearly a domain-specific language.
+- Niklaus Wirth (×1): not an answer: A person, not a language.
+- Nim (×1): not an answer: A general-purpose systems language, not domain-specific.
+- Nim [ 26 ] (×1): not an answer: Not a recognizable language name.
+- Node.js (×1): not an answer: A JavaScript runtime, not a domain-specific language.
+- Non-English-based programming languages (×1): not an answer: A category of languages, not a single named language.
+- NonProcedural Language (×1): not an answer: A generic descriptive term, not a clearly named domain-specific language.
+- Numerical programming languages (×1): not an answer: A category of languages, not a single named language.
+- Nushell (×1): not an answer: A general-purpose shell, not domain-specific.
+- O-Matrix (×1): not an answer: A commercial matrix-math environment whose language is general numerical scripting, not clearly domain-specific.
+- OCaml (×1): not an answer: A general-purpose functional language, not designed for one application area.
+- OPS5 (×1): **to the Inbox** as OPS5 (race): A rule-based production-system language built for expert systems, with published documentation from CMU.
+- OS/360 (×1): not an answer: An operating system, not a language.
+- OS/400 (×1): not an answer: An operating system, not a language.
+- Oberon (×1): not an answer: A general-purpose programming language.
+- Oberon-2 (×1): not an answer: A general-purpose programming language.
+- Object Pascal (×1): not an answer: A general-purpose object-oriented language.
+- Object REXX (×1): not an answer: A general-purpose scripting language.
+- ObjectPAL (×1): **to the Inbox** as ObjectPAL (race): Paradox's proprietary application language for building database applications, with published documentation.
+- Objective-C (×1): not an answer: A general-purpose object-oriented language.
+- Objective-C [ 27 ] (×1): not an answer: Not a language name; it includes a citation marker.
+- Objective-C++ (×1): not an answer: A general-purpose language, a superset of Objective-C.
+- Obliq (×1): not an answer: A general-purpose research language for distributed computing.
+- Occam (×1): not an answer: A general concurrent programming language for transputers, not a single application-area DSL.
+- Octave (×1): the model's name 'GNU Octave' is **in the Inbox only: still rejected in play**: A high-level language built for numerical computation, with published documentation.
+- Off-side rule (×1): not an answer: A syntax rule, not a named language.
+- Off-side rule § Off-side rule languages (×1): not an answer: A Wikipedia section reference, not a language.
+- Ole-Johan Dahl (×1): not an answer: A person, co-creator of Simula, not a language.
+- Opal (×1): not an answer: A research functional language, not designed for a specific application area.
+- Open Object Rexx (×1): not an answer: A general-purpose scripting language.
+- Open Programming Language (×1): not an answer: Too generic to identify a specific named language.
+- Open Shading Language (×1): **to the Inbox** as Open Shading Language (leak): A domain-specific language for shaders, with a published specification from Sony Pictures Imageworks.
+- OpenCL (×1): not an answer: A general-purpose parallel computing framework based on C, not a domain-specific language.
+- OpenEdge Advanced Business Language (×1): **to the Inbox** as OpenEdge Advanced Business Language (race): Progress's language for business application development, with published documentation.
+- OptimJ (×1): **to the Inbox** as OptimJ (heisenbug): A Java extension for optimization modeling, with published documentation.
+- Oracle (×1): not an answer: Oracle is a database vendor and company name, not a domain-specific language.
+- Oracle Media Objects (×1): not an answer: It is an Oracle multimedia object-type product, not a language designed for a single application area.
+- Orc (×1): not an answer: Orc is a general concurrent programming language, and I am unsure it counts as a domain-specific language.
+- Oriel (×1): not an answer: I cannot identify a known domain-specific language by this name.
+- Orwell (×1): not an answer: I cannot identify a known domain-specific language by this name.
+- Oxygene (×1): not an answer: Oxygene is a general-purpose Object Pascal dialect for .NET.
+- Oz (×1): not an answer: Oz is a general-purpose multi-paradigm programming language.
+- PA-RISC (×1): not an answer: PA-RISC is a processor architecture, not a language.
+- PCASTL (×1): not an answer: I cannot confidently identify a documented domain-specific language by this name.
+- PDP-1 (×1): not an answer: PDP-1 is a computer model, not a language.
+- PDP-10 (×1): not an answer: PDP-10 is a computer model, not a language.
+- PDP-11 (×1): not an answer: PDP-11 is a computer model, not a language.
+- PDP-12 (×1): not an answer: PDP-12 is a computer model, not a language.
+- PDP-15 (×1): not an answer: PDP-15 is a computer model, not a language.
+- PDP-4 (×1): not an answer: PDP-4 is a computer model, not a language.
+- PDP-5 (×1): not an answer: PDP-5 is a computer model, not a language.
+- PDP-6 (×1): not an answer: PDP-6 is a computer model, not a language.
+- PDP-7 (×1): not an answer: PDP-7 is a computer model, not a language.
+- PDP-8 (×1): not an answer: PDP-8 is a computer model, not a language.
+- PDP-9 (×1): not an answer: PDP-9 is a computer model, not a language.
+- PHP (×1): not an answer: PHP is a general-purpose scripting language, not a domain-specific one.
+- PL-6 (×1): not an answer: PL-6 is a general-purpose systems language, not a domain-specific one.
+- PL/8 (×1): not an answer: PL/8 is IBM's general-purpose systems programming language.
+- PL/C (×1): not an answer: PL/C is a general-purpose compiler for a PL/I subset.
+- PL/I (×1): not an answer: PL/I is a general-purpose programming language.
+- PL/MP and PL/MI (×1): not an answer: Both are general-purpose PL/I-family systems dialects, not domain-specific languages.
+- PL/S (×1): not an answer: PL/S is a general systems-programming language, not domain-specific.
+- PL360 (×1): not an answer: PL360 is a general systems-programming language for the IBM 360.
+- PLEX (×1): **to the Inbox** as PLEX (race): PLEX (Programming Language for Exchanges) is Ericsson's domain-specific language for telephone switching systems, with published documentation.
+- POP-11 (×1): not an answer: POP-11 is a general-purpose language, not domain-specific.
+- POWER (×1): not an answer: Not a clearly identifiable, documented domain-specific language.
+- PROSE (×1): not an answer: No clearly identifiable, documented domain-specific language by this name.
+- PTQL (×1): not an answer: Not a clearly identifiable, documented domain-specific language by this name.
+- PV-Wave (×1): **to the Inbox** as PV-WAVE (heisenbug): PV-WAVE is Visual Numerics' documented data analysis and visualization language, a domain-specific language in the IDL family.
+- Page description languages (×1): not an answer: This is a category of languages, not a single named language.
+- Parser generators (×1): not an answer: This is a category of tools, not a named language.
+- Parsing expression grammar (×1): not an answer: This is a formalism for describing grammars, not a named language.
+- Pascal (×1): not an answer: Pascal is a general-purpose programming language.
+- Pascal Object Pascal (×1): not an answer: Object Pascal is a general-purpose language, not domain-specific.
+- Pascal Script (×1): **to the Inbox** as Pascal Script (heisenbug): Pascal Script is RemObjects' documented embedded scripting language, a domain-specific language for extending host applications.
+- Pascal derivatives Component Pascal (×1): not an answer: Component Pascal is a general-purpose language, and this guess names a category rather than a single language.
+- Perl (×1): not an answer: Perl is a general-purpose programming language.
+- Perl Raku (×1): not an answer: Raku is a general-purpose language, and this guess combines two names.
+- Persistent programming languages (×1): not an answer: This is a category of languages, not a named language.
+- Pharo (×1): not an answer: Pharo is a general-purpose Smalltalk-based language and environment.
+- Pico (×1): not an answer: No clearly identifiable, documented domain-specific language by this name.
+- Pict (×1): not an answer: Pict is a general-purpose research language based on the pi-calculus.
+- Piet (×1): not an answer: Piet is an esoteric language, not a domain-specific one.
+- Pike (×1): not an answer: Pike is a general-purpose programming language.
+- PlayStation Shader Language (×1): **to the Inbox** as PlayStation Shader Language (race): PlayStation Shader Language (PSSL) is Sony's documented shading language for graphics, a domain-specific language.
+- Plus (×1): not an answer: Not a clearly identifiable named domain-specific language.
+- Pony (×1): not an answer: Pony is a general-purpose actor-model language, not domain-specific.
+- Poplog (×1): not an answer: Poplog is a multi-language AI development environment, not a domain-specific language.
+- Poplog POP-11 (×1): not an answer: POP-11 is a general-purpose language, not domain-specific.
+- Poplog via its implementation language POP-11 (×1): not an answer: Refers to a general-purpose language and environment, not a domain-specific language.
+- Power ISA (×1): not an answer: An instruction set architecture, not a programming language.
+- Power Macintosh (×1): not an answer: A hardware product line, not a language.
+- PowerPC (×1): not an answer: A processor architecture, not a language.
+- PowerShell (×1): not an answer: A general-purpose shell and scripting language, not domain-specific.
+- Procedural programming (×1): not an answer: A programming paradigm, not a named language.
+- Processing (×1): already added to the Inbox earlier in this run: A language designed for visual arts and creative coding, with published documentation.
+- Programming Language for Business (×1): not an answer: A descriptive phrase rather than a clearly identifiable named language.
+- Programming books on Wikibooks (×1): not an answer: A website resource, not a language.
+- Programming language lists (×1): not an answer: A category of documents, not a language.
+- Programming languages (×1): not an answer: A general category, not a named language.
+- Programming languages Comparison (×1): not an answer: A comparison article, not a language.
+- Programming paradigm (×1): not an answer: A concept, not a named language.
+- Prograph (×1): not an answer: A visual dataflow language intended for general-purpose programming.
+- Progress 4GL (×1): **to the Inbox** as Progress 4GL (race): A fourth-generation language built for database application development, with vendor documentation.
+- Prolog (×1): not an answer: A general-purpose logic programming language, not domain-specific.
+- Proof assistants (×1): not an answer: A category of software tools, not a language.
+- Prototype-based languages (×1): not an answer: A category of languages, not a named language.
+- Pure (×1): not an answer: A general-purpose functional language, not domain-specific.
+- Pure Data (×1): **to the Inbox** as Pure Data (leak): A visual dataflow language for real-time audio and multimedia, with published documentation.
+- PureBasic (×1): not an answer: A general-purpose BASIC dialect, not domain-specific.
+- PureScript (×1): not an answer: A general-purpose functional language that compiles to JavaScript, not designed for one application area.
+- Python (×1): not an answer: A general-purpose programming language.
+- Q (×1): not an answer: Ambiguous: the name could mean kdb+'s Q or other things, and the single letter is too unclear to confirm.
+- QL (×1): not an answer: Too ambiguous to identify a specific domain-specific language.
+- QUEL query languages (×1): the model's name 'QUEL' is already in the bank: QUEL is the documented relational query language for the Ingres database system.
+- Quartz Composer (×1): **to the Inbox** as Quartz Composer (race): A visual dataflow language for graphics and media, documented by Apple.
+- Query language (×1): not an answer: A generic category, not a named language.
+- Query languages (×1): not an answer: A generic category, not a named language.
+- RDF data access (×1): not an answer: A W3C working group name, not a language.
+- RDF query language (×1): not an answer: A generic category; the specific language would be SPARQL, not this phrase.
+- RDQL (×1): **to the Inbox** as RDQL (race): RDF Data Query Language, a documented query language specified for RDF data.
+- REFAL (×1): not an answer: A symbolic-computation language, not designed for one application area.
+- REPL (×1): not an answer: A read-eval-print loop, a kind of interface, not a language.
+- RETRIEVE (×1): not an answer: A keyword, not a known named language.
+- RISC-V (×1): not an answer: An instruction set architecture, not a language.
+- RPG (×1): already added to the Inbox earlier in this run: Report Program Generator, an IBM language designed for business report generation.
+- RPL (×1): not an answer: Ambiguous: it is a calculator language and too unclear to count as a domain-specific language here.
+- RUNCOM (×1): not an answer: A command-file or script concept, not a named language.
+- Racket (×1): not an answer: A general-purpose language, even though it is often used to build DSLs.
+- Raku (×1): not an answer: A general-purpose programming language.
+- Raku [ 1 ] (×1): not an answer: A general-purpose language with a citation marker; not a domain-specific language.
+- Raku [ 14 ] (×1): not an answer: A general-purpose language with a citation marker; not a domain-specific language.
+- Raku [ 2 ] [ 3 ] (×1): not an answer: A general-purpose language with citation markers; not a domain-specific language.
+- Raku [ 39 ] (×1): not an answer: A general-purpose language with a citation marker; not a domain-specific language.
+- Raku [ 43 ] (×1): not an answer: A general-purpose language with a citation marker; not a domain-specific language.
+- Raku [ 44 ] (×1): not an answer: Raku is a general-purpose language, and the bracketed footnote is not part of a name.
+- Raku [ 5 ] (×1): not an answer: Raku is a general-purpose language, and the bracketed footnote is not part of a name.
+- Raku [ 50 ] (×1): not an answer: Raku is a general-purpose language, and the bracketed footnote is not part of a name.
+- Raku [ 6 ] (×1): not an answer: Raku is a general-purpose language, and the bracketed footnote is not part of a name.
+- Rapira (×1): not an answer: Rapira is a teaching language with general-purpose scope, not clearly a domain-specific one.
+- Rasdaman (×1): not an answer: Rasdaman is a database system for multidimensional arrays, not a language.
+- React and Node/Express web applications (×1): not an answer: This describes web application frameworks and types, not a named language.
+- Reaktor (×1): not an answer: Reaktor is a visual sound-design environment, not a named language with a published specification.
+- Rebol (×1): not an answer: Rebol is generally treated as a general-purpose language, so it is not clearly domain-specific.
+- Red (×1): not an answer: Red is a general-purpose language.
+- RedoxOS (×1): not an answer: RedoxOS is an operating system, not a language.
+- Reflective programming (×1): not an answer: Reflective programming is a programming technique, not a named language.
+- Regular path query (×1): not an answer: Regular path query is a query type, not a named language.
+- Revolution (×1): not an answer: Revolution is a general-purpose application development environment.
+- Rexx (×1): not an answer: Rexx is a general-purpose scripting language, not clearly domain-specific.
+- Rexx Object REXX (×1): not an answer: Object REXX is a general-purpose scripting language, not clearly domain-specific.
+- Robot programming languages (×1): not an answer: This is a category of languages, not a single named language.
+- Rocq (×1): not an answer: Rocq is a general-purpose proof assistant, not a domain-specific language.
+- Ruby (×1): not an answer: Ruby is a general-purpose language.
+- Ruby [ 42 ] (×1): not an answer: Ruby is a general-purpose language, and the bracketed footnote is not part of a name.
+- Ruby on Rails (×1): not an answer: Ruby on Rails is a web framework, not a language.
+- Rust (×1): not an answer: Rust is a general-purpose language.
+- Rust [ 36 ] [ 37 ] (×1): not an answer: Rust is a general-purpose language, and the bracketed footnotes are not part of a name.
+- Rust [ 40 ] (×1): not an answer: Rust is a general-purpose language, and the bracketed footnote is not part of a name.
+- S-Lang (×1): not an answer: S-Lang is an embeddable general-purpose scripting language.
+- S. Tucker Taft (×1): not an answer: A person (an Ada language designer), not a language.
+- SAC (×1): not an answer: Single Assignment C is a general-purpose functional array language, not clearly domain-specific.
+- SARL (×1): not an answer: An agent-oriented general-purpose language, not clearly domain-specific.
+- SASL (×1): not an answer: St Andrews Static Language is a general-purpose functional language.
+- SCOOP (×1): not an answer: Simple Concurrent Object-Oriented Programming is a concurrency model, not a language.
+- SETL (×1): not an answer: A general-purpose set-theoretic language, not domain-specific.
+- SHARE (×1): not an answer: SHARE was a user group and assembler/operating system family, not a domain-specific language.
+- SISAL (×1): not an answer: A general-purpose functional language for parallel computing.
+- SMALL (×1): not an answer: No well-known named language matches this with a domain-specific purpose.
+- SNOBOL (×1): **to the Inbox** as SNOBOL (race): A string-processing language with published documentation, widely treated as domain-focused on text manipulation.
+- SP/k (×1): not an answer: Not a recognized named language I can confirm.
+- SPARC (×1): not an answer: A processor architecture, not a language.
+- SPARK (×1): not an answer: A verifiable subset of Ada for high-integrity software, better seen as a language profile than a domain-specific language.
+- SPIN (×1): not an answer: SPIN is a model checker; its modelling language is Promela, so the guess names a tool.
+- SQL syntax (×1): the model's name 'SQL' is already in the bank: SQL is a standardized, documented domain-specific language for relational databases.
+- SR (×1): not an answer: Synchronizing Resources is a general-purpose concurrent language.
+- SYCL (×1): not an answer: A heterogeneous parallel programming standard embedded in C++, not domain-specific.
+- SYMPL (×1): not an answer: Not a recognized named language I can confirm.
+- SableCC (×1): not an answer: A parser generator tool, not a language.
+- Sather (×1): not an answer: A general-purpose object-oriented language.
+- Scala (×1): not an answer: A general-purpose language.
+- Scala [ 10 ] [ 11 ] (×1): not an answer: Citation markers appended to Scala, a general-purpose language.
+- Scheme (×1): not an answer: A general-purpose Lisp dialect.
+- Scheme Guile (×1): not an answer: GNU Guile is a general-purpose Scheme implementation, not a domain-specific language.
+- Scilab (×1): not an answer: A general-purpose numerical computing environment, closer to MATLAB than a domain-specific language.
+- Scratch (×1): not an answer: Scratch is an educational block-based language for general programming and storytelling, not clearly a domain-specific language.
+- Scripting language (×1): not an answer: This is a generic category, not a named language.
+- Scripting languages (×1): not an answer: This is a generic category, not a named language.
+- Seed7 (×1): not an answer: Seed7 is a general-purpose extensible programming language.
+- Self (×1): not an answer: Self is a general-purpose prototype-based object-oriented language.
+- Semantic query (×1): not an answer: This is a generic concept, not a named language.
+- Semmle (×1): not an answer: Semmle is a company; its query language is QL/CodeQL, so the guess does not name a language.
+- Seneca (×1): not an answer: Seneca is a microservices framework, not a domain-specific language.
+- SequenceL (×1): not an answer: SequenceL is a general-purpose functional language.
+- Servo layout engine (×1): not an answer: This is a browser engine component, not a language.
+- Shakespeare (×1): not an answer: Shakespeare is an esoteric joke language, not a real domain-specific language.
+- Shell (×1): not an answer: Shell is a generic term for command interpreters, not a single domain-specific language.
+- Simula (×1): not an answer: Simula was motivated by simulation but is usually classed as a general-purpose object-oriented language.
+- Simulation programming languages (×1): not an answer: This is a generic category, not a named language.
+- Simulink (×1): **to the Inbox** as Simulink (leak): Simulink is a block-diagram language for multidomain dynamic system simulation, with published documentation from MathWorks.
+- Skyline operator (×1): not an answer: The skyline operator is a query operator concept, not a language.
+- Smalltalk (×1): not an answer: Smalltalk is a general-purpose object-oriented language.
+- Smalltalk platform independent VM bytecode (×1): not an answer: This describes a bytecode format, not a named language.
+- Snap! (×1): not an answer: Snap! is an educational block-based language for general programming, not clearly domain-specific.
+- Solidity [ 13 ] (×1): the model's name 'Solidity' is already in the bank: Solidity is a language designed for writing smart contracts on Ethereum, with published documentation.
+- Some scripting languages (×1): not an answer: This is a vague category, not a named language.
+- Source (×1): not an answer: Source is too generic to name a specific domain-specific language.
+- Spatial query (×1): not an answer: This is a generic concept, not a named language.
+- Speakeasy (×1): **to the Inbox** as Speakeasy (heisenbug): Speakeasy was a 1960s-70s interactive language for scientific and engineering computation, with published documentation.
+- Spin (×1): not an answer: Spin is a model checker; its modeling language is Promela, so the guess does not name a language.
+- Spreadsheets (×1): not an answer: A category of software, not a single named language.
+- Squeak (×1): not an answer: A general-purpose Smalltalk-family environment, not a domain-specific language.
+- Squeak Scratch (×1): not an answer: Not a recognised named language.
+- Squirrel (×1): not an answer: A general-purpose embedded scripting language, not domain-specific.
+- Stack-oriented programming languages (×1): not an answer: A category of languages, not a named language.
+- Standard ML (×1): not an answer: A general-purpose functional language.
+- Statistical programming languages (×1): not an answer: A category of languages, not a named language.
+- StreamBase StreamSQL EventFlow (×1): not an answer: Bundles several names into one guess rather than naming a single language.
+- StreamSQL (×1): **to the Inbox** as StreamSQL (race): A SQL-based domain-specific language for stream processing with a published specification.
+- Subtext (×1): not an answer: A general-purpose hypertext programming system, not domain-specific.
+- Sun (×1): not an answer: A company name, not a language.
+- Sun Microsystems (×1): not an answer: A company, not a language.
+- Super Nintendo Entertainment System (×1): not an answer: A game console, not a language.
+- SuperCollider (×1): **to the Inbox** as SuperCollider (leak): A domain-specific language for audio synthesis and algorithmic composition, with published documentation.
+- Swift (×1): not an answer: A general-purpose language.
+- Synchronous programming languages (×1): not an answer: A category of languages, not a named language.
+- Sysquake (×1): not an answer: A numerical computing environment, not clearly a domain-specific language.
+- System/360 (×1): not an answer: A mainframe computer architecture, not a language.
+- System/360 and successors (×1): not an answer: A computer architecture family, not a language.
+- Systems programming languages (×1): not an answer: A category of languages, not a named language.
+- TACL (×1): **to the Inbox** as TACL (heisenbug): Tandem Advanced Command Language, a documented command language for one platform, arguably domain-specific.
+- TRAC (×1): not an answer: A text-processing language, but its domain-specific status is unclear.
+- TTM (×1): not an answer: Not confidently identified as a named domain-specific language.
+- TUTOR (×1): **to the Inbox** as TUTOR (race): PLATO's documented authoring language for computer-aided instruction, designed for one application area.
+- Tea (×1): not an answer: Not confidently identified as a named domain-specific language.
+- TerminusDB (×1): not an answer: It is a graph database, not a language designed for one application area.
+- This list may not reflect recent changes (×1): not an answer: This is page boilerplate, not a language.
+- Timeline (×1): not an answer: No well-documented domain-specific language by this name is known.
+- Tiny C Compiler (×1): not an answer: It is a compiler for general-purpose C, not a domain-specific language.
+- ToonTalk (×1): not an answer: It is a general educational visual programming language, not clearly domain-specific.
+- TorqueScript (×1): **to the Inbox** as TorqueScript (leak): It is the scripting language of the Torque game engine, with published documentation.
+- Transformation language (×1): not an answer: This is a generic category, not a named language.
+- Transformation languages (×1): not an answer: This is a generic category, not a named language.
+- Triton (×1): **to the Inbox** as Triton (race): OpenAI Triton is a Python-embedded DSL for writing GPU kernels, with public documentation.
+- Turbo Pascal (×1): not an answer: It is a general-purpose Pascal implementation.
+- Turing (×1): not an answer: It is a general-purpose teaching language.
+- TypeScript (×1): not an answer: It is a general-purpose superset of JavaScript.
+- Typesetting programming languages (×1): not an answer: This is a generic category, not a named language.
+- UCSD Pascal (×1): not an answer: It is a general-purpose Pascal system.
+- UNIVAC (×1): not an answer: This is a computer brand, not a language.
+- UNIVAC [ h ] 30-bit computers (×1): not an answer: This is a hardware description, not a language.
+- Ubercode (×1): not an answer: I cannot confirm a documented domain-specific language by this name.
+- Uniface (×1): not an answer: It is a 4GL with unclear domain scope, so I am unsure.
+- Unified Parallel C (×1): not an answer: It is a parallel extension of C for general-purpose programming.
+- Unisys/Sperry (×1): not an answer: This is a company name, not a language.
+- Unix shell (×1): not an answer: It is a command interpreter family, and I am unsure it counts as domain-specific.
+- Unix-like (×1): not an answer: This describes an operating system family, not a language.
+- UnrealScript (×1): **to the Inbox** as UnrealScript (leak): It is the scripting language of the Unreal Engine, with published documentation.
+- Ur (×1): not an answer: It is a research language for web programming, not clearly domain-specific.
+- V (×1): not an answer: It is a general-purpose language.
+- V [ 30 ] (×1): not an answer: Footnote artifact, not a language name.
+- VAX (×1): not an answer: A computer architecture, not a language.
+- VB.NET (×1): not an answer: A general-purpose language.
+- VBScript (×1): not an answer: A general-purpose scripting language.
+- VEE (×1): **to the Inbox** as VEE (race): Agilent's Visual Engineering Environment, a graphical language for test and measurement with published documentation.
+- VIC-20 (×1): not an answer: A home computer, not a language.
+- VM (×1): not an answer: A virtual machine, not a language.
+- VMS (×1): not an answer: An operating system, not a language.
+- Vala (×1): not an answer: A general-purpose language for GNOME development.
+- Vala [ 31 ] (×1): not an answer: Footnote artifact; the underlying language is general-purpose.
+- Video game programming languages (×1): not an answer: A category, not a named language.
+- Vienna Development Method (×1): not an answer: A formal method, not a named language.
+- VisSim (×1): **to the Inbox** as VisSim (race): A visual block-diagram simulation language for control systems with published documentation.
+- Visual Basic (×1): not an answer: A general-purpose language.
+- Visual Basic .NET (×1): not an answer: A general-purpose language.
+- Visual Basic for Applications (×1): not an answer: A general-purpose language embedded in Office applications.
+- Visual DataFlex (×1): not an answer: A general business-application language, and membership is unclear.
+- Visual FoxPro (×1): not an answer: A general-purpose database programming language.
+- Visual Prolog (×1): not an answer: A general-purpose logic programming language.
+- Visual programming languages (×1): not an answer: A category, not a named language.
+- VisualWorks (×1): not an answer: A Smalltalk development environment, not a domain-specific language.
+- Vvvv (×1): **to the Inbox** as vvvv (heisenbug): A visual dataflow language for real-time media and graphics with published documentation.
+- WOQL (×1): **to the Inbox** as WOQL (heisenbug): The Web Object Query Language, TerminusDB's documented query language for graph data.
+- Web Coverage Processing Service (×1): not an answer: An OGC web service standard, not a language.
+- WebDNA (×1): **to the Inbox** as WebDNA (heisenbug): A tag-based language for database-driven web applications with published documentation.
+- WebMethods Flow (×1): **to the Inbox** as webMethods Flow (race): Software AG's webMethods Flow Language is a documented DSL for defining integration flows.
+- Western Design Center (×1): not an answer: A chip company, not a language.
+- Whitespace (×1): not an answer: An esoteric general-purpose language, not a domain-specific one.
+- Wikibooks (×1): not an answer: A Wikimedia wiki project, not a language.
+- Windows (×1): not an answer: An operating system, not a language.
+- Windows NT (×1): not an answer: An operating system, not a language.
+- Windows PowerShell (×1): not an answer: A general-purpose shell and scripting language, not domain-specific.
+- Windows batch scripting (×1): not an answer: A general command-file scripting technique, not a named domain-specific language.
+- Wolfram Mathematica (×1): not an answer: A general-purpose multi-paradigm computing system, not a domain-specific language.
+- X++ (×1): **to the Inbox** as X++ (race): Microsoft Dynamics AX's X++ is a documented language built for ERP business applications.
+- X10 (×1): not an answer: A home-automation protocol, not a language.
+- XML (×1): not an answer: A markup syntax standard, not usually classed as a domain-specific language.
+- XML data access (×1): not an answer: A general technique, not a named language.
+- XML transformation language (×1): not an answer: A generic category description, not a named language.
+- XOD (×1): not an answer: Unsure of a documented, named domain-specific language by this name.
+- XOTcl (×1): not an answer: An object-oriented extension of Tcl, a general-purpose language.
+- XPL (×1): not an answer: Unsure whether this is a documented domain-specific language.
+- XSLT [ citation needed ] (×1): the model's name 'XSLT' is already in the bank: XSLT is a W3C-specified domain-specific language for transforming XML documents.
+- XSLT is the best known XML transformation language (×1): the model's name 'XSLT' is already in the bank: The guess names XSLT, a W3C-specified domain-specific language for transforming XML.
+- Xerox PARC (×1): not an answer: A research organization, not a language.
+- Xojo (×1): not an answer: A general-purpose rapid application development language, not domain-specific.
+- YASS (×1): not an answer: Unsure of a documented domain-specific language by this name.
+- Yorick (×1): not an answer: A general-purpose array-processing language for scientific computing, not clearly domain-specific.
+- Z-code (×1): not an answer: The Z-machine's bytecode format, not clearly a domain-specific language.
+- ZPL (×1): **to the Inbox** as ZPL (race): Zebra Programming Language is a documented DSL for driving Zebra label printers.
+- Zig (×1): not an answer: Zig is a general-purpose systems language, not a domain-specific one.
+- Zilog Z80 (×1): not an answer: The Z80 is a CPU, not a programming language.
+- bash (×1): not an answer: Bash is a general-purpose shell and scripting language, not a single-domain DSL.
+- bc (×1): **to the Inbox** as bc (race): bc is a POSIX language for arbitrary-precision calculator arithmetic with a published specification.
+- below (×1): not an answer: Below is a system monitoring tool, not a language.
+- classic (×1): not an answer: Not the name of a language.
+- cleanup (×1): not an answer: A generic word, not a language name.
+- cmd.exe (×1): not an answer: cmd.exe is the Windows command interpreter program, not a named DSL.
+- csh (×1): not an answer: The C shell is a general-purpose shell and scripting language, not a single-domain DSL.
+- dBase (×1): **to the Inbox** as dBase (race): dBase is a database-oriented language with published documentation from Ashton-Tate.
+- descend from or are strongly influenced by C (×1): not an answer: This is a description, not the name of a language.
+- eC (×1): not an answer: eC is a general-purpose object-oriented language, not a DSL.
+- eXtensible Stylesheet Language Transformations (×1): the model's name 'XSLT' is already in the bank: XSLT is a W3C-specified DSL for transforming XML documents.
+- eager (×1): not an answer: An adjective, not a language name.
+- ezhil (×1): not an answer: Ezhil is a Tamil-keyword teaching language, not a domain-specific one.
+- fish (×1): not an answer: fish is an interactive shell program, not a named DSL.
+- generic (×1): not an answer: A programming concept, not a language name.
+- iOS (×1): not an answer: iOS is an operating system, not a language.
+- ksh (×1): not an answer: The Korn shell is a general-purpose shell and scripting language, not a single-domain DSL.
+- lazy (×1): not an answer: An adjective, not a language name.
+- list (×1): not an answer: A data structure, not a language name.
+- logic (×1): not an answer: Too generic to name a specific language.
+- macOS (×1): not an answer: macOS is an operating system, not a language.
+- macros (×1): not an answer: A language feature, not a named language.
+- methods (×1): not an answer: A programming concept, not a language name.
+- mruby (×1): not an answer: An embeddable Ruby implementation, but a general-purpose language rather than one designed for a single application area.
+- objects (×1): not an answer: A generic word for programming constructs, not a named language.
+- occam (×1): not an answer: A concurrent programming language for transputers, not usually classed as a domain-specific language.
+- occam-π (×1): not an answer: A process-calculus extension of occam, still a general concurrent language rather than a domain-specific one.
+- octal (×1): not an answer: A base-8 number system, not a language.
+- parsers (×1): not an answer: A generic term for programs that parse input, not a named language.
+- program (×1): not an answer: A generic word, not a named language.
+- rc (×1): not an answer: The Plan 9 shell, a general-purpose command interpreter rather than a domain-specific language.
+- scalars (×1): not an answer: A generic programming concept, not a named language.
+- sh (×1): not an answer: The Bourne shell, a general-purpose command interpreter rather than a domain-specific language.
+- stack (×1): not an answer: A generic data structure, not a named language.
+- tcsh (×1): not an answer: A general-purpose Unix shell, not a domain-specific language.
+- vectors (×1): not an answer: A generic data structure, not a named language.
+- visual (×1): not an answer: A generic adjective, not a named language.
+- x86-64 (×1): not an answer: An instruction set architecture, not a language.
+- z/Architecture (×1): not an answer: An IBM instruction set architecture, not a language.
+- zsh (×1): not an answer: A general-purpose Unix shell, not a domain-specific language.
+- λProlog (×1): not an answer: A higher-order logic programming language, general-purpose enough that it is not usually classed as a domain-specific language.

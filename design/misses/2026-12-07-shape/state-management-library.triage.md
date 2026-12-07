@@ -1,0 +1,414 @@
+# Missed-guess triage: state-management-library.md (2026-12-07)
+
+## state-management-library · Name a state management library
+
+- 59.2k star-icon (×1): not an answer: Page text showing a GitHub star count, not a library.
+- A note from our sponsor (×1): not an answer: Page text, not a library.
+- AI (×1): not an answer: Too generic to be a state management library.
+- About (×1): not an answer: Navigation text, not a library.
+- Actions (×1): not an answer: GitHub product or navigation text, not a state library.
+- Actions CI/CD and automation (×1): not an answer: Page text describing a GitHub product.
+- Activity (×1): not an answer: Navigation text, not a library.
+- Add a project (×1): not an answer: UI text, not a library.
+- All Features (×1): not an answer: Page text, not a library.
+- Analytics (×1): not an answer: Generic term, not a state library.
+- Angular plus-icon (×1): not an answer: Icon label, not a library.
+- Animations (×1): not an answer: Generic term, not a state library.
+- Apollo Link State (×1): **to the Inbox** as Apollo Link State (race): apollo-link-state was a published library for managing local client state in Apollo Client, now historical.
+- Become a sponsor → (×1): not an answer: Page text, not a library.
+- Blog (×1): not an answer: Navigation text, not a library.
+- Branches (×1): not an answer: Git term, not a state library.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text describing a GitHub product.
+- Build Build with Copilot (×1): not an answer: Page text, not a library.
+- Build with Copilot (×1): not an answer: Page text, not a library.
+- Business insights (×1): not an answer: Page text, not a library.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a library.
+- By Industry Healthcare (×1): not an answer: Page text, not a library.
+- CI (×1): not an answer: Generic term, not a state library.
+- CLI (×1): not an answer: Generic term, not a state library.
+- CMS Platforms (×1): not an answer: Page text, not a library.
+- CONTRIBUTING.md (×1): not an answer: A documentation filename, not a state management library.
+- CRDT (×1): not an answer: A data-structure concept (conflict-free replicated data type), not a named library.
+- CSS (×1): not an answer: A styling language, not a state management library.
+- CSS Frameworks (×1): not an answer: A generic category of styling tools, not a state management library.
+- CSV (×1): not an answer: A plain-text data file format, not a state management library.
+- Certifications (×1): not an answer: Professional credentials, not a software library.
+- Changelog (×1): not an answer: A record of project changes, not a state management library.
+- Code (×1): not an answer: A generic word, not a named state management library.
+- Code Quality Quality analysis (×1): not an answer: Website navigation text, not a state management library.
+- Code Review (×1): not an answer: A development practice, not a state management library.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Website page text describing a security product, not a state management library.
+- Codespaces Cloud development environments (×1): not an answer: Website page text describing a GitHub product, not a state management library.
+- Community (×1): not an answer: A generic word, not a state management library.
+- Community Forum (×1): not an answer: A website section, not a state management library.
+- Company About (×1): not an answer: Website navigation text, not a state management library.
+- Component (×1): not an answer: A generic UI concept, not a named state management library.
+- Components (×1): not an answer: A generic UI concept, not a named state management library.
+- Contact (×1): not an answer: Website navigation text, not a state management library.
+- Contributing (×1): not an answer: A generic word for project contributions, not a state management library.
+- Converter (×1): not an answer: A generic type of tool, not a named state management library.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Website page text for a GitHub product, not a state management library.
+- Custom properties (×1): not an answer: A CSS feature, not a state management library.
+- Customer Stories (×1): not an answer: Website navigation text, not a state management library.
+- Customer support (×1): not an answer: Website navigation text, not a state management library.
+- Customize Copilot (×1): not an answer: Website page text for a GitHub product, not a state management library.
+- Cybersecurity (×1): not an answer: A security field, not a state management library.
+- Database plus-icon (×1): not an answer: A UI icon description, not a library.
+- Databases (×1): not an answer: A general category of software, not a state library.
+- Developer Surveys (×1): not an answer: Site page text, not a library.
+- Developer articles (×1): not an answer: Site page text, not a library.
+- Developers Learn Documentation (×1): not an answer: Site navigation text, not a library.
+- Devsecops (×1): not an answer: A development practice, not a state library.
+- Devtools (×1): not an answer: A general category of tools, not a state library.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a library.
+- Docs (×1): not an answer: Generic word for documentation, not a library.
+- Documentation (×1): not an answer: Generic word for documentation, not a library.
+- Dragonbinder (×1): **to the Inbox** (judge unsure) as Dragonbinder (heisenbug): I do not recognise this as a state management library, so it needs review.
+- ES6 (×1): not an answer: A JavaScript language version, not a library.
+- Easy React State (×1): **to the Inbox** (judge unsure) as Easy React State (heisenbug): Could be a small state package, but I cannot confirm a published library by this name.
+- Ecommerce (×1): not an answer: A business category, not a state library.
+- Edit details (×1): not an answer: UI text, not a library.
+- Education (×1): not an answer: A general category, not a state library.
+- Electron (×1): not an answer: A desktop app framework, not a state management library.
+- Encryption (×1): not an answer: A security technique, not a library.
+- Enterprises (×1): not an answer: A general category, not a library.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a library.
+- Events & webinars (×1): not an answer: Page text, not a library.
+- Explore Trending repos (×1): not an answer: Page text, not a library.
+- Extensions (×1): not an answer: A general category, not a state library.
+- Featured on SaaSHub (×1): not an answer: Page text, not a library.
+- Feedback (×1): not an answer: A generic word, not a named state management library.
+- Financial services (×1): not an answer: An industry category, not a software library.
+- Find alternatives (×1): not an answer: Page text from a website, not a library name.
+- Firebase (×1): not an answer: A backend platform from Google, not a front-end state management library.
+- Fork 0 (×1): not an answer: GitHub page text about repository forks, not a library.
+- Fork 17 (×1): not an answer: GitHub page text about repository forks, not a library.
+- Fork 25 (×1): not an answer: GitHub page text about repository forks, not a library.
+- Framework (×1): not an answer: A generic category term, not a named library.
+- Framework/Library (×1): not an answer: A generic category term, not a named library.
+- Frontend (×1): not an answer: A generic term for the client side, not a library.
+- Fullstack (×1): not an answer: A generic term for development scope, not a library.
+- Game Engine (×1): not an answer: A generic category term, not a state management library.
+- Game development (×1): not an answer: A generic field of work, not a library.
+- Generator (×1): not an answer: A generic programming concept, not a named library.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub marketing page text, not a state management library.
+- GitHub Repository hosting (×1): not an answer: GitHub page text, not a library.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a library.
+- GitHub Status (×1): not an answer: A GitHub service status page, not a library.
+- GitHub-Mark-64px.png (×1): not an answer: An image filename, not a library.
+- Government (×1): not an answer: A sector, not a software library.
+- HTML (×1): not an answer: A markup language, not a state management library.
+- HacktoberFest (×1): not an answer: An open-source event, not a library.
+- Hacktoberfest2020 (×1): not an answer: A yearly event tag, not a library.
+- Hacktoberfest2021 (×1): not an answer: A yearly event tag, not a library.
+- Healthcare (×1): not an answer: An industry sector, not a software library.
+- Insights (×1): not an answer: Generic word or page text, not a state management library.
+- Integrations (×1): not an answer: Generic page text, not a state management library.
+- Issues 2 (×1): not an answer: Looks like a GitHub tab label, not a state management library.
+- JS (×1): not an answer: Abbreviation for JavaScript, a language rather than a state management library.
+- JS Frameworks (×1): not an answer: A category of tools, not a named library.
+- JSON (×1): not an answer: A data format, not a state management library.
+- JSX (×1): not an answer: A syntax extension, not a state management library.
+- JavaScript (×1): not an answer: A programming language, not a state management library.
+- JavaScript Devs (×1): not an answer: Community or page text, not a state management library.
+- JavaScript Hall of Fame (×1): not an answer: Website page text, not a state management library.
+- JavaScript Newsletter (×1): not an answer: Newsletter page text, not a state management library.
+- Learn more → (×1): not an answer: Link text from a web page, not a state management library.
+- Linkedin (×1): not an answer: A social network, not a state management library.
+- Manage cookies (×1): not an answer: Cookie banner page text, not a state management library.
+- Manufacturing (×1): not an answer: Generic word, not a state management library.
+- Markdown (×1): not an answer: A markup language, not a state management library.
+- Material-UI (×1): not an answer: A React UI component library, not a state management library.
+- Module-Federation-MobX-Example (×1): not an answer: A demo project name, not a state management library itself.
+- Mongoose (×1): not an answer: A MongoDB object modelling library for Node.js, not front-end state management.
+- Monorepo (×1): not an answer: A code repository layout, not a state management library.
+- Monthly Rankings (×1): not an answer: Page text, not a state management library.
+- NET (×1): not an answer: Refers to Microsoft's .NET platform, not a front-end state management library.
+- NLP (×1): not an answer: Natural language processing, not a state management library.
+- Name (×1): not an answer: Generic word or form label, not a state management library.
+- Nonprofits (×1): not an answer: Generic word or page text, not a state management library.
+- Notifications (×1): not an answer: Page text, not a state management library.
+- Obsidian (×1): not an answer: A note-taking app, not a front-end state library.
+- Opensource (×1): not an answer: Page text, not a library.
+- Partners (×1): not an answer: Page text, not a library.
+- Playwright (×1): not an answer: An end-to-end testing tool, not a state library.
+- Popularity Index (×1): not an answer: Page text, not a library.
+- Postgresql (×1): not an answer: A database server, not a front-end state library.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text, not a library.
+- Pricing (×1): not an answer: Page text, not a library.
+- Privacy (×1): not an answer: Page text, not a library.
+- Projects (×1): not an answer: Page text, not a library.
+- Pull requests (×1): not an answer: Page text, not a library.
+- Pull requests 1 (×1): not an answer: Page text, not a library.
+- Pushed 5 days ago 343 contributors Created 8 years ago (×1): not an answer: Repository metadata text, not a library.
+- README (×1): not an answer: Page text, not a library.
+- README.md (×1): not an answer: A file name, not a library.
+- RSS (×1): not an answer: A feed format, not a state library.
+- React Copy Write (×1): not an answer: Not a recognised library; appears to be a misspelling or joke.
+- React Native (×1): not an answer: A mobile UI framework, not a state library.
+- React automata + setState (×1): not an answer: A joke combination; setState is React's built-in, not a named library.
+- ReactStateMuseum (×1): **to the Inbox** (judge unsure) as React State Museum (heisenbug): Unrecognised name, possibly a catalogue of state libraries; needs review.
+- Reactive programming (×1): not an answer: A programming paradigm, not a named library.
+- Reactive programming plus-icon (×1): not an answer: UI text, not a library.
+- Readme (×1): not an answer: Page text, not a library.
+- Real-time plus-icon (×1): not an answer: UI text, not a library.
+- Realtime (×1): not an answer: Generic word, not a state management library.
+- Reload (×1): not an answer: A browser action, not a state management library.
+- Report repository (×1): not an answer: GitHub page text, not a library.
+- Resource center (×1): not an answer: Website navigation text, not a library.
+- Resources (×1): not an answer: Website navigation text, not a library.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a library.
+- Responsive (×1): not an answer: A design term, not a state management library.
+- RxAndroid Reactive Extensions for Android (×1): not an answer: A real Android reactive library, but not a front-end state management library.
+- SDK (×1): not an answer: A generic term, not a state management library.
+- SEO (×1): not an answer: Search engine optimisation, not a library.
+- SSH (×1): not an answer: A network protocol, not a state management library.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub marketing text, not a library.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub marketing text, not a library.
+- Security (×1): not an answer: Generic word, not a library.
+- Security and quality (×1): not an answer: GitHub navigation text, not a library.
+- See all industries (×1): not an answer: Website navigation text, not a library.
+- Sign up (×1): not an answer: Website button text, not a library.
+- Site Generators (×1): not an answer: A category of tools, not a state management library.
+- Skip to content (×1): not an answer: Website accessibility link text, not a library.
+- Small and medium teams (×1): not an answer: Website marketing text, not a library.
+- Spin the Wheel of Names (×1): not an answer: A website page, not a state management library.
+- Star 1 (×1): not an answer: GitHub star count text, not a library.
+- Star 12 (×1): not an answer: GitHub star count text, not a library.
+- Star 195 (×1): not an answer: GitHub star count text, not a library.
+- Star 252 (×1): not an answer: GitHub star count text, not a library.
+- Startpage (×1): not an answer: Startpage is a privacy-focused search engine, not a state management library.
+- Startups (×1): not an answer: Generic word for new companies, not a software library.
+- State machine plus-icon (×1): not an answer: Icon label, not a library name.
+- State management (×1): not an answer: The generic concept itself, not a named library.
+- State management x-mark-icon (×1): not an answer: Icon label, not a library name.
+- Static Analysis (×1): not an answer: A general software practice, not a state library.
+- Status (×1): not an answer: Generic word, not a library name.
+- Storybook (×1): not an answer: A UI component development tool, not a state management library.
+- Support Customer support (×1): not an answer: Page text, not a library name.
+- Svelte plus-icon (×1): not an answer: Icon label, not a library name.
+- Tags (×1): not an answer: Generic word, not a library name.
+- Tailwind (×1): not an answer: A CSS utility framework, not a state management library.
+- Tailwindcss (×1): not an answer: A CSS utility framework, not a state management library.
+- Take the survey (×1): not an answer: Page text, not a library name.
+- Template (×1): not an answer: Generic word, not a library name.
+- Template engine (×1): not an answer: A generic category, not a state library.
+- Terms (×1): not an answer: Generic word, not a library name.
+- Terraform (×1): not an answer: An infrastructure-as-code tool, not a front-end state library.
+- Training (×1): not an answer: Generic word, not a library name.
+- Trending (×1): not an answer: Generic word, not a library name.
+- Trending repos (×1): not an answer: Page text, not a library name.
+- Trust Center (×1): not an answer: Page text, not a library name.
+- TypeScript (×1): not an answer: A programming language, not a state management library.
+- Typography (×1): not an answer: A design concept, not a library name.
+- UI (×1): not an answer: Abbreviation for user interface, not a library name.
+- UI Components (×1): not an answer: A generic phrase for interface widgets, not a state management library.
+- Userchrome (×1): not an answer: Refers to Firefox userChrome.css customisation, not a state library.
+- Validation (×1): not an answer: A generic concept, not a named state management library.
+- View all files (×1): not an answer: UI text, not a library.
+- Webcomponents (×1): not an answer: A web standard, not a state management library.
+- Webdevelopment (×1): not an answer: A generic field name, not a library.
+- Wepy-Redux 微信小程序wepy框架接入 Redux 状态管理 (×1): the model's name 'wepy-redux' is already in the bank: A published package that integrates Redux state management into the WePY WeChat mini program framework.
+- When to Meet (×1): not an answer: Not a computing term or library.
+- Why GitHub (×1): not an answer: Page text, not a library.
+- XML (×1): not an answer: A markup language, not a state management library.
+- YAML (×1): not an answer: A data serialisation format, not a state management library.
+- agentic-workflow (×1): not an answer: A generic phrase, not a state library.
+- akita 🚀 State Management Tailored-Made for JS Applications (×1): the model's name 'Akita' is already in the bank: Akita is a published state management library for JavaScript front-end applications.
+- alien-signals (×1): **to the Inbox** as alien-signals (race): A published reactive signals library that holds and updates state in front-end frameworks.
+- awesome-react-state-management (×1): not an answer: A curated list of resources, not a library.
+- chevron-left-icon Prev Next chevron-right-icon (×1): not an answer: Pagination UI text, not a library.
+- chrome-extension (×1): not an answer: A browser extension type, not a state library.
+- chrome-extensions (×1): not an answer: A browser extension type, not a state library.
+- chromium-extension (×1): not an answer: A browser extension type, not a state library.
+- claude-code-plugin (×1): not an answer: A Claude Code extension type, not a state library.
+- claude-code-skills (×1): not an answer: A Claude Code feature, not a state library.
+- constate React Context + State (×1): the model's name 'constate' is already in the bank: constate is a published React library that holds and updates state using Context.
+- contributing guide (×1): not an answer: A documentation file, not a library.
+- cycle-onionify (×1): **to the Inbox** as cycle-onionify (heisenbug): A published Cycle.js extension that provides state management via the onion pattern.
+- discord-icon GitHub (×1): not an answer: UI icon text, not a library.
+- dob-react React bindings for dob (×1): the model's name 'dob' is already in the bank: dob is a reactive state library and dob-react is its React binding package.
+- doux Simple reactivity system with composition API (×1): **to the Inbox** (judge unsure) as doux (heisenbug): Possibly a small Vue-style reactivity library, but I cannot confirm it.
+- easy The easiest state manager for Flutter (×1): **to the Inbox** (judge unsure) as easy (heisenbug): The bare name is ambiguous and may refer to a Flutter state package, but I cannot tell which.
+- easy-peasy Vegetarian friendly state for React (×1): the model's name 'easy-peasy' is already in the bank: easy-peasy is a published React state management library built on Redux.
+- effector The state manager ☄️ (×1): the model's name 'Effector' is already in the bank: Effector is a published JavaScript state management library.
+- extension-chrome (×1): not an answer: A browser extension category term, not a state library.
+- firefox-webextension (×1): not an answer: A browser platform term, not a state library.
+- fish-redux An assembled flutter application framework (×1): the model's name 'fish-redux' is **in the Inbox only: still rejected in play**: fish-redux is Alibaba's published Flutter state management framework built on the Redux model.
+- flutter-native-state (×1): **to the Inbox** (judge unsure) as flutter-native-state (heisenbug): I do not recognise this as a named Flutter state library.
+- flux Application Architecture for Building User Interfaces (×1): the model's name 'Flux' is already in the bank: Flux is Facebook's published application architecture and state-flow library for UIs.
+- gemini-cli-extension (×1): not an answer: A tooling extension term, not a state library.
+- github-icon (×1): not an answer: An icon name, not a state library.
+- github-icon GitHub (×1): not an answer: An icon name with a site name, not a state library.
+- github.com/tnfe/awesome-state (×1): not an answer: A curated list repository, not a state library.
+- good-first-issue (×1): not an answer: A GitHub issue label, not a state library.
+- hacktoberfest-accepted (×1): not an answer: A GitHub label, not a state library.
+- hacktoberfest2022 (×1): not an answer: An event tag, not a state library.
+- home-icon (×1): not an answer: An icon name, not a state library.
+- hox The next-generation state manager for React (×1): **to the Inbox** as Hox (race): Hox is a published React state management library from the UmiJS project.
+- html-css-javascript (×1): not an answer: A set of web technologies, not a state library.
+- https://dakpan.houf.io/usage.html (×1): **to the Inbox** (judge unsure) as https://dakpan.houf.io/usage.html (heisenbug): A documentation URL I cannot match to a known library.
+- https://docs.prodo.dev/basics/devtools/ (×1): not an answer: A documentation page URL, not a library name.
+- https://docs.prodo.dev/basics/plugins/ (×1): not an answer: A documentation page URL, not a library name.
+- https://github.com/Autodesk/clearx (×1): **to the Inbox** (judge unsure) as clearx (heisenbug): A repository URL that may point to a state library named clearx, which I cannot confirm.
+- https://github.com/Autodesk/clearx#api (×1): the model's name 'clearx' is **in the Inbox only: still rejected in play**: An anchor link to the same possibly-real clearx repository, which I cannot confirm.
+- https://github.com/FormidableLabs/freactal (×1): the model's name 'Freactal' is already in the bank: Freactal is a published React state management library by Formidable Labs built on context.
+- https://github.com/FormidableLabs/freactal#api-documentation (×1): the model's name 'Freactal' is already in the bank: Freactal is a published React state management library by Formidable Labs built on context.
+- https://github.com/ForsakenHarmony/parket (×1): **to the Inbox** (judge unsure) as parket (heisenbug): I do not recognise this as a published state management library, so a reviewer should check it.
+- https://github.com/IniZio/reim (×1): **to the Inbox** (judge unsure) as reim (heisenbug): I do not recognise this as a published state management library, so a reviewer should check it.
+- https://github.com/KidkArolis/tiny-atom (×1): **to the Inbox** as tiny-atom (race): tiny-atom is a small published atomic state management library for front-end apps.
+- https://github.com/MicheleBertoli/react-automata (×1): the model's name 'react-automata' is already in the bank: react-automata is a published React library that manages component state through state machines.
+- https://github.com/MicheleBertoli/react-automata#api (×1): the model's name 'react-automata' is already in the bank: react-automata is a published React library that manages component state through state machines.
+- https://github.com/Microsoft/satcheljs (×1): the model's name 'Satcheljs' is already in the bank: Satcheljs is Microsoft's published MobX-style state management library for React.
+- https://github.com/Niryo/controllerim (×1): **to the Inbox** as Controllerim (heisenbug): Controllerim is a published controller-based state management library for React.
+- https://github.com/Niryo/controllerim#api (×1): the model's name 'Controllerim' is **in the Inbox only: still rejected in play**: Controllerim is a published controller-based state management library for React.
+- https://github.com/algesten/refnux (×1): **to the Inbox** as refnux (heisenbug): refnux is a published React hooks library for reactive state by Martin Algesten.
+- https://github.com/apollographql/apollo-client-devtools (×1): not an answer: This is a browser devtools extension for inspecting Apollo Client, not a state management library.
+- https://github.com/apollographql/apollo-link-state (×1): the model's name 'Apollo Link State' is **in the Inbox only: still rejected in play**: Apollo Link State is Apollo's published library for managing local client state with GraphQL.
+- https://github.com/artalar/reatom (×1): the model's name 'Reatom' is already in the bank: Reatom is a published atomic state management library for front-end frameworks.
+- https://github.com/avkonst/hookstate (×1): the model's name 'Hookstate' is already in the bank: Hookstate is a published React state management library built on hooks.
+- https://github.com/avkonst/hookstate#plugins (×1): the model's name 'Hookstate' is already in the bank: Hookstate is a published React state management library built on hooks.
+- https://github.com/aweary/react-copy-write (×1): **to the Inbox** as react-copy-write (heisenbug): react-copy-write is a published library for copy-on-write state updates in React.
+- https://github.com/bcherny/undux (×1): the model's name 'Undux' is already in the bank: Undux is a published state management library for React built on RxJS-style stores.
+- https://github.com/cerebral/overmind (×1): the model's name 'Overmind' is already in the bank: Overmind is a published state management library for React and other front-end frameworks from the Cerebral team.
+- https://github.com/cs01/stator (×1): **to the Inbox** (judge unsure) as stator (heisenbug): I do not recognise this as a published state management library, so a reviewer should check it.
+- https://github.com/davidgilbertson/react-recollect (×1): the model's name 'react-recollect' is already in the bank: react-recollect is a published React state management library by David Gilbertson.
+- https://github.com/davidgilbertson/react-recollect#api (×1): the model's name 'react-recollect' is already in the bank: react-recollect is a published React state management library by David Gilbertson.
+- https://github.com/deamme/laco (×1): **to the Inbox** (judge unsure) as laco (heisenbug): I do not recognise this as a published state management library, so a reviewer should check it.
+- https://github.com/deamme/laco#api (×1): the model's name 'laco' is **in the Inbox only: still rejected in play**: I do not recognise this as a published state management library, so a reviewer should check it.
+- https://github.com/developit/stockroom (×1): **to the Inbox** as Stockroom (heisenbug): Stockroom is a published tiny state management library by Jason Miller (developit).
+- https://github.com/developit/stockroom#api (×1): the model's name 'Stockroom' is **in the Inbox only: still rejected in play**: Tiny Preact-oriented state store by developit, a real published library.
+- https://github.com/developit/unistore (×1): the model's name 'Unistore' is already in the bank: Small Redux-like state container by developit for Preact and React.
+- https://github.com/developit/unistore#api (×1): the model's name 'Unistore' is already in the bank: Same Unistore library, linked to its API section.
+- https://github.com/diegohaz/constate (×1): the model's name 'Constate' is already in the bank: React hook-based state container built on context.
+- https://github.com/diegohaz/constate#api (×1): the model's name 'Constate' is already in the bank: Same Constate library, linked to its API section.
+- https://github.com/dobjs/dob (×1): the model's name 'Dob' is already in the bank: Reactive observable state library from the dobjs project.
+- https://github.com/dobjs/dob-react-devtools (×1): not an answer: Developer tooling for Dob, not a library that holds application state.
+- https://github.com/gunn/pure-store (×1): **to the Inbox** (judge unsure) as pure-store (heisenbug): Unrecognised name; cannot confirm it is a published state library.
+- https://github.com/houfio/dakpan (×1): **to the Inbox** (judge unsure) as dakpan (heisenbug): Unrecognised name; cannot confirm it is a published state library.
+- https://github.com/jamiebuilds/unstated (×1): the model's name 'Unstated' is already in the bank: Historical React state container by Jamie Build, later superseded by hooks.
+- https://github.com/jamiebuilds/unstated-next (×1): the model's name 'unstated-next' is already in the bank: Lightweight React hooks-based successor to Unstated.
+- https://github.com/krausest/js-framework-benchmark (×1): not an answer: A benchmark suite for comparing frameworks, not a state library.
+- https://github.com/linq2js/hez (×1): **to the Inbox** (judge unsure) as hez (heisenbug): Unrecognised name; cannot confirm it is a published state library.
+- https://github.com/lostpebble/pullstate (×1): the model's name 'Pullstate' is already in the bank: Immutable React state management library with a store-based API.
+- https://github.com/lsm/alfa (×1): **to the Inbox** (judge unsure) as alfa (heisenbug): Unrecognised name; cannot confirm it is a published state library.
+- https://github.com/madx/elfi (×1): **to the Inbox** (judge unsure) as elfi (heisenbug): Unrecognised name; cannot confirm it is a published state library.
+- https://github.com/microstates/microstates.js/ (×1): the model's name 'Microstates' is already in the bank: Type-driven state containers library for JavaScript front-ends.
+- https://github.com/microstates/react (×1): not an answer: React bindings for Microstates rather than a standalone state library.
+- https://github.com/minhtc/react-recontext (×1): **to the Inbox** (judge unsure) as react-recontext (heisenbug): Possibly a React context-based state library, but I cannot confirm it.
+- https://github.com/minhtc/react-recontext#api (×1): the model's name 'react-recontext' is **in the Inbox only: still rejected in play**: Same react-recontext name, linked to its API section; cannot confirm.
+- https://github.com/mobxjs/mobx (×1): the model's name 'MobX' is already in the bank: Widely used observable-based state management library for front-end frameworks.
+- https://github.com/mobxjs/mobx-devtools (×1): not an answer: Debugging tooling for MobX, not a state library itself.
+- https://github.com/mobxjs/mobx-react (×1): not an answer: React bindings for MobX rather than a standalone state library.
+- https://github.com/mobxjs/mobx-state-tree (×1): the model's name 'MobX-State-Tree' is already in the bank: Opinionated state container built on MobX, a real published library.
+- https://github.com/mobxjs/mobx-state-tree#api-overview (×1): the model's name 'MobX-State-Tree' is already in the bank: Same MobX-State-Tree library, linked to its API overview.
+- https://github.com/pedronauck/reworm (×1): **to the Inbox** (judge unsure) as reworm (heisenbug): Unfamiliar name; could be a small state library but I cannot confirm it.
+- https://github.com/philipp-spiess/react-recomponent (×1): **to the Inbox** (judge unsure) as react-recomponent (heisenbug): Unfamiliar name; cannot confirm whether it is a state library.
+- https://github.com/prodo-dev/prodo (×1): **to the Inbox** as Prodo (heisenbug): Prodo is a published React state management library from prodo-dev.
+- https://github.com/redux-zero/redux-zero (×1): the model's name 'Redux Zero' is already in the bank: Redux Zero is a published Redux-style state container for React.
+- https://github.com/redux-zero/redux-zero#middleware (×1): the model's name 'Redux Zero' is already in the bank: Same Redux Zero library, linked to its middleware section.
+- https://github.com/redux-zero/redux-zero#typescript (×1): the model's name 'Redux Zero' is already in the bank: Same Redux Zero library, linked to its TypeScript section.
+- https://github.com/reduxjs/react-redux (×1): the model's name 'React Redux' is already in the bank: Official React bindings for Redux, widely cited as a state management library.
+- https://github.com/reduxjs/redux (×1): the model's name 'Redux' is already in the bank: Redux is the canonical state management library.
+- https://github.com/reduxjs/redux-devtools (×1): not an answer: Redux DevTools is a debugging extension and does not hold or update state itself.
+- https://github.com/sindresorhus/unstated-debug (×1): not an answer: unstated-debug is a debugging helper for Unstated, not a state library itself.
+- https://github.com/solkimicreb/react-easy-state (×1): **to the Inbox** as React Easy State (leak): React Easy State is a published reactive state library for React.
+- https://github.com/storeon/storeon (×1): the model's name 'Storeon' is already in the bank: Storeon is a published tiny event-based state manager for UI frameworks.
+- https://github.com/tzilist/Sunfish (×1): not an answer: Sunfish is a chess engine repository, not a state management library.
+- https://github.com/tzilist/Sunfish#api (×1): not an answer: Sunfish is a chess engine repository, not a state management library.
+- https://github.com/vesparny/statty (×1): **to the Inbox** (judge unsure) as statty (heisenbug): Unfamiliar name; may be a small state library but I cannot confirm it.
+- https://github.com/wix/remx (×1): the model's name 'Remx' is already in the bank: Remx is a published reactive state management library from Wix.
+- https://github.com/wix/remx#api (×1): the model's name 'Remx' is already in the bank: Same Remx library, linked to its API section.
+- https://hookstate.netlify.com/performance-demo-large-table (×1): the model's name 'Hookstate' is already in the bank: Demo page for Hookstate, a published React state management library.
+- https://kidkarolis.github.io/tiny-atom/api-reference/ (×1): the model's name 'Tiny Atom' is **in the Inbox only: still rejected in play**: Tiny Atom is a published state management library with its own API reference.
+- https://lsm.github.io/alfa/#/?id=api (×1): the model's name 'Alfa' is **in the Inbox only: still rejected in play**: Alfa is a published state management library with a documented API.
+- https://mobx.js.org/refguide/api.html (×1): the model's name 'MobX' is already in the bank: MobX is a widely used state management library, and this is its API reference.
+- https://redux.js.org/api/api-reference (×1): the model's name 'Redux' is already in the bank: This is the official Redux API reference page.
+- https://redux.js.org/faq/performance (×1): the model's name 'Redux' is already in the bank: This is the official Redux FAQ page on performance.
+- https://www.apollographql.com/docs/link/links/state/ (×1): the model's name 'Apollo Link State' is **in the Inbox only: still rejected in play**: Apollo Link State (apollo-link-state) was a published client-state library for Apollo.
+- icestore 🌩 Simple and friendly state for React (×1): **to the Inbox** as IceStore (heisenbug): IceStore is a published simple state library for React, matched from its description.
+- index.css (×1): not an answer: A stylesheet filename, not a state management library.
+- index.html (×1): not an answer: An HTML page filename, not a state management library.
+- jumpsuit (×1): **to the Inbox** (judge unsure) as Jumpsuit (race): I can't confirm a published front-end state library by this name, and it may be unrelated.
+- jwt-authentication (×1): not an answer: An authentication topic, not a state management library.
+- kea Production Ready State Management for React (×1): the model's name 'Kea' is already in the bank: Kea is a published state management library for React.
+- linkstate Bind events to state. Works with Preact and React (×1): **to the Inbox** as linkstate (race): linkstate is a published Preact/React helper for binding events to component state.
+- local state (×1): not an answer: A generic concept, not a named library.
+- microstate (×1): **to the Inbox** as Microstate (heisenbug): Microstate is a published state management library for JavaScript front-end frameworks.
+- minii State management for Wechat Mini App (×1): **to the Inbox** as minii (heisenbug): minii is a published state management library for WeChat Mini Programs.
+- mobx Simple (×1): the model's name 'MobX' is already in the bank: MobX is a widely used, published state management library.
+- mobx-angular MobX connector to Angular (×1): not an answer: A binding package for MobX, not a standalone state library.
+- mobx-miniprogram-bindings (×1): not an answer: A binding package for MobX in mini programs, not a standalone state library.
+- mobx-miniprogram-bindings 小程序的 MobX 绑定辅助库 (×1): not an answer: A binding helper for MobX in mini programs, not a standalone state library.
+- mobx-react Official React bindings for Mobx (×1): not an answer: Official React bindings for MobX, not a standalone state library.
+- mobx-vue Vue bindings for Mobx (×1): not an answer: A Vue binding package for MobX, not a standalone state library.
+- mobx-wxapp 在小程序中使用mobx (×1): not an answer: An adapter for using MobX in mini programs, not a standalone state library.
+- model-context-protocol (×1): not an answer: A protocol for AI model context, not a state management library.
+- mp-store 轻量级的小程序状态管理库 (×1): **to the Inbox** (judge unsure) as mp-store (race): Described as a lightweight mini program state library, but I can't confirm it is a published library.
+- multiple-counters-flutter (×1): not an answer: A Flutter counter sample, not a state management library.
+- news.ycombinator.com (×1): not an answer: A website domain, not a library.
+- ng-redux Angular bindings for Redux (×1): not an answer: Angular bindings for Redux, not a standalone state library.
+- ngxs 🚀 NGXS (×1): the model's name 'NGXS' is already in the bank: NGXS is a published state management library for Angular.
+- olegrjumin / awesome-react-state-management (×1): not an answer: A curated list of libraries, not a library itself.
+- outstated Simple hooks-based state management for React (×1): **to the Inbox** as outstated (heisenbug): outstated is a published hooks-based state management library for React.
+- overmind Overmind (×1): the model's name 'Overmind' is already in the bank: Overmind is a published state management library for front-end frameworks.
+- pinia The Vue Store that you will enjoy using (×1): the model's name 'Pinia' is already in the bank: Official state management store for Vue.js, the successor to Vuex.
+- portfolio-website (×1): not an answer: A generic project name, not a state management library.
+- prodo-dev (×1): not an answer: A username or project name, not a library.
+- prodo-dev.github.io/state-management (×1): not an answer: A URL to a site, not a named library.
+- prompt-injection (×1): not an answer: A security attack class, not a state management library.
+- pure-store A tiny immutable store with type safety (×1): the model's name 'pure-store' is **in the Inbox only: still rejected in play**: I do not recognise a published library by this name, so it needs review.
+- react-3ducks Simple state management solution for React (×1): the model's name 'react-3ducks' is already in the bank: A published React state management library built on the ducks pattern.
+- react-automata A state machine abstraction for React (×1): the model's name 'React Automata' is already in the bank: A published state machine library for React that manages component state.
+- react-component-shell (×1): not an answer: Not a state management library as far as I know.
+- react-connect-context (×1): **to the Inbox** (judge unsure) as react-connect-context (heisenbug): I cannot confirm this as a published state library.
+- react-context-connector (×1): **to the Inbox** (judge unsure) as react-context-connector (heisenbug): I cannot confirm this as a published state library.
+- react-context-global-state (×1): **to the Inbox** (judge unsure) as react-context-global-state (heisenbug): I cannot confirm this as a published state library.
+- react-contextual (×1): **to the Inbox** (judge unsure) as react-contextual (heisenbug): I cannot confirm this as a published state library.
+- react-copy-write (×1): already added to the Inbox earlier in this run: A published immutable state library for React with a mutable-style API.
+- react-copy-write ✍️ Immutable state with a mutable API (×1): the model's name 'react-copy-write' is **in the Inbox only: still rejected in play**: A published immutable state library for React with a mutable-style API.
+- react-create-context (×1): not an answer: A polyfill for React's context API, not a state management library.
+- react-easy-state (×1): already added to the Inbox earlier in this run: A published React state management library using observable state.
+- react-final-form (×1): **to the Inbox** as React Final Form (leak): A published form state management library for React.
+- react-hooks-global-state (×1): **to the Inbox** (judge unsure) as react-hooks-global-state (heisenbug): I cannot confirm this as a published state library.
+- react-loadable-context (×1): **to the Inbox** (judge unsure) as react-loadable-context (heisenbug): I cannot confirm this as a published state library.
+- react-nano-state (×1): **to the Inbox** (judge unsure) as react-nano-state (heisenbug): I cannot confirm this as a published state library.
+- react-redux Official React bindings for Redux (×1): the model's name 'React Redux' is already in the bank: The official React bindings for the Redux state library.
+- react-refetch (×1): not an answer: A data fetching library, not a state management library.
+- react-simplified (×1): **to the Inbox** (judge unsure) as react-simplified (heisenbug): I cannot confirm this as a published state library.
+- react-singleton-hook (×1): **to the Inbox** as react-singleton-hook (heisenbug): A published library that shares singleton state across React components via hooks.
+- react-storage-context (×1): **to the Inbox** (judge unsure) as react-storage-context (race): I don't recognise this as a known state library, so it goes to review.
+- react-sweet-state (×1): **to the Inbox** as react-sweet-state (race): A published React state management library from Atlassian.
+- react-sweet-state Shared state management solution for React (×1): the model's name 'react-sweet-state' is **in the Inbox only: still rejected in play**: The library name is given, followed by copied description text.
+- reactObservableStore (×1): **to the Inbox** (judge unsure) as reactObservableStore (race): I don't recognise this as a known library, so it goes to review.
+- recoil A state management library for React (×1): the model's name 'Recoil' is already in the bank: Facebook's published React state management library, with copied description text.
+- redux Predictable state container for JavaScript apps (×1): the model's name 'Redux' is already in the bank: The widely used predictable state container, with copied description text.
+- redux-lightweight (×1): **to the Inbox** (judge unsure) as redux-lightweight (heisenbug): I can't confirm this as a published Redux state library, so it goes to review.
+- redux-observable (×1): not an answer: A real RxJS middleware for side effects in Redux, but it does not hold or update state itself.
+- redux-react-hook (×1): not an answer: A real React binding for Redux, but it connects components to a store rather than holding state.
+- redux-rx RxJS utilities for Redux (×1): not an answer: RxJS utilities for Redux that add observable tooling and do not hold state.
+- remx Opinionated mobx (×1): the model's name 'remx' is already in the bank: A published MobX-based state management library for React.
+- reworm 🍫 the simplest way to manage state (×1): the model's name 'reworm' is **in the Inbox only: still rejected in play**: A small published npm state management package, with emoji and description copied in.
+- rex-state The simplest state management tool for React (×1): **to the Inbox** as rex-state (heisenbug): A published small React state management package, with copied description text.
+- safari-extension (×1): not an answer: A browser extension type, not a state management library.
+- spec-driven-development (×1): not an answer: A development methodology, not a library.
+- stamen A React state management library based on Hooks (×1): **to the Inbox** (judge unsure) as stamen (heisenbug): I think this is a small hooks-based React state library but can't confirm it, so it goes to review.
+- state-management (×1): not an answer: A generic category name, not a specific named library.
+- teaful Tiny (×1): the model's name 'teaful' is already in the bank: A published tiny React state management library.
+- token-optimization (×1): not an answer: A generic concept, not a state library.
+- unstated State so simple (×1): the model's name 'Unstated' is already in the bank: A published React state management library, with copied description text.
+- use-persisted-state (×1): **to the Inbox** (judge unsure) as use-persisted-state (race): Probably a React hook for persisting state, but I can't confirm it as a published library, so it goes to review.
+- vanilla-javascript (×1): not an answer: A language or style description, not a state library.
+- vue-entity-adapter (×1): **to the Inbox** (judge unsure) as vue-entity-adapter (heisenbug): Plausibly a Vuex entity helper, but I can't confirm it exists as a published package, so it goes to review.
+- vue-entity-adapter Package to maintain entities in Vuex (×1): the model's name 'vue-entity-adapter' is **in the Inbox only: still rejected in play**: Same package as the bare entry, with a description; I can't confirm it, so it goes to review.
+- vue-reactive-store (×1): **to the Inbox** (judge unsure) as vue-reactive-store (race): I don't recognise this as a known Vue state library, so it goes to review.
+- vue-rx 👁️ RxJS integration for Vue.js (×1): not an answer: It integrates RxJS observables with Vue for reactive streams, not for holding and updating application state.
+- vuet 允许你定义飙车过程的集中式状态管理模式 (×1): the model's name 'Vuet' is already in the bank: Vuet is a published Vue.js state management library, though the typed description is garbled.
+- vuex Centralized State Management for Vue.js (×1): the model's name 'Vuex' is already in the bank: Vuex is the official centralized state management library for Vue.js.
+- vuex-redux Make Redux as simple as Vuex (×1): **to the Inbox** (judge unsure) as vuex-redux (race): I'm not sure this published library exists, though the name and description suggest a Vuex-style API over Redux.
+- weapp_expressTime (×1): not an answer: It is a logistics timeline UI template, not a state management library.
+- weapp_expressTime 微信小程序之物流状态时间轴简单模板样式 (×1): not an answer: The description is a logistics status timeline template style for WeChat mini programs, not state management.
+- westore 微信小程序解决方案 (×1): the model's name 'Westore' is already in the bank: Westore is a published Redux-style state management library for WeChat mini programs.
+- wxMiniStore 一个基于微信小程序的mini全局状态管理库 (×1): **to the Inbox** (judge unsure) as wxMiniStore (race): I don't recognise this library, so I can't confirm it exists as a published state management library.
+- wxappStore 微信小程序全局状态管理，并提供Vuex的开发体验 (×1): **to the Inbox** (judge unsure) as wxappStore (race): I don't recognise this library, though the description fits a WeChat mini program state store with a Vuex-like API.
+- zustand 🐻 Bear necessities for state management in React (×1): the model's name 'Zustand' is already in the bank: Zustand is a widely used, published React state management library.

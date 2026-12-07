@@ -1,0 +1,153 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## memory-consistency-model · Name a memory consistency model
+- A = flag1 = flag2 = 0 · ×1
+- A Proposal for a UPC Memory Consistency Model · ×1
+- A5B · ×1
+- After a period of time t · ×1
+- Algorithms · ×1
+- All-pairs shortest path · ×1
+- Analysis of parallel algorithms · ×1
+- Application checkpointing · ×1
+- Architecture · ×1
+- Array processing · ×1
+- Associative processing · ×1
+- Atomic operations · ×1
+- Atomicity · ×1
+- Automatic parallelization · ×1
+- Breadth-first search · ×1
+- C++11 · ×1
+- CPU · ×1
+- Cache invalidation · ×1
+- Category · ×1
+- Causal+ consistency [ 21 ] [ 22 ] · ×1
+- Clustered multi-thread · ×1
+- Command-line · ×1
+- Computer cluster · ×1
+- Computer cluster Beowulf cluster · ×1
+- Computer network · ×1
+- Concurrency · ×1
+- Consistency · ×1
+- Consistency model · ×1
+- Control-plane API · ×1
+- Cooperative · ×1
+- Coordination · ×1
+- Cross-Client Monotonicity [ 23 ] · ×1
+- Dashboard · ×1
+- Dataflow architecture · ×1
+- Dataflow programming · ×1
+- Deadlock · ×1
+- Delta consistency · ×1
+- Deployment · ×1
+- Deterministic algorithm · ×1
+- Developer · ×1
+- Distributed computing · ×1
+- Distributed shared memory · ×1
+- Elements · ×1
+- Embarrassingly parallel · ×1
+- Eventual consistency · ×1
+- Explicit parallelism · ×1
+- Flynn's taxonomy · ×1
+- Flynn's taxonomy SISD · ×1
+- Fork consistency · ×1
+- Formal definitions · ×1
+- Formalization and Verification of Shared Memory · ×1
+- GCC · ×1
+- Geo-distributed demand · ×1
+- GigaPaxos · ×1
+- Hardware · ×1
+- Hardware acceleration · ×1
+- High-level languages · ×1
+- High-performance computing · ×1
+- How the models relate · ×1
+- IA · ×1
+- Implicit parallelism · ×1
+- Indivisibility · ×1
+- Instruction · ×1
+- Instruction window · ×1
+- Intel C++ Compiler · ×1
+- JEPSEN · ×1
+- JSTOR · ×1
+- Karp–Flatt metric · ×1
+- Learn how and when to remove this message · ×1
+- MIPS · ×1
+- Manycore processor · ×1
+- MapReduce · ×1
+- Massively parallel · ×1
+- Massively parallel computer · ×1
+- Material for MkDocs · ×1
+- Matrix multiplication · ×1
+- Memory Consistency Models · ×1
+- Memory Ordering in Modern Microprocessors · ×1
+- Memory coherence · ×1
+- Memory ordering · ×1
+- Memory semantics · ×1
+- Microsoft Visual C++ · ×1
+- Minimum spanning trees · ×1
+- Models Implicit parallelism · ×1
+- Multiprocessing · ×1
+- Multiprocessor · ×1
+- Multiprocessor symmetric · ×1
+- Multithreading · ×1
+- Next Service Properties · ×1
+- Non-blocking algorithm · ×1
+- Non-uniform memory access · ×1
+- One-copy serializability · ×1
+- OpenHMPP · ×1
+- Overview · ×1
+- Parallel Extensions · ×1
+- Parallel algorithm · ×1
+- Parallel computing · ×1
+- Parallel slowdown · ×1
+- Performance · ×1
+- Pipeline · ×1
+- Pipelined processing · ×1
+- Pipelined processor · ×1
+- Preemptive · ×1
+- Previous Overview · ×1
+- Problems · ×1
+- Programming · ×1
+- RISC-V · ×1
+- Read to read and read to write program orders · ×1
+- SIMD Array processing · ×1
+- SMP · ×1
+- Scalability · ×1
+- Sequence · ×1
+- Serializability · ×1
+- Service Properties · ×1
+- Service name inference · ×1
+- Session guarantees · ×1
+- Shared Memory Consistency Models · ×1
+- Simultaneous · ×1
+- Simultaneous and heterogenous · ×1
+- Single-source shortest path · ×1
+- Slowdown · ×1
+- Software lockout · ×1
+- Speculative · ×1
+- Stanford DASH multiprocessor system · ×1
+- Starvation · ×1
+- Stream processing · ×1
+- Strong consistency · ×1
+- Superscalar processor · ×1
+- Synchronization · ×1
+- Temporal · ×1
+- The client A writes row X to node M · ×1
+- Vector processor · ×1
+- Vector-field consistency · ×1
+- WMO · ×1
+- Weak consistency · ×1
+- Write to read program order · ×1
+- Write to write program order · ×1
+- clarify the article · ×1
+- computer science · ×1
+- confusing or unclear · ×1
+- critical section · ×1
+- cs.DC/0208027 · ×1
+- distributed shared · ×1
+- distributed systems · ×1
+- eventual consistency · ×1
+- memory semantics · ×1
+- memory-mapped I/O · ×1
+- optimistic replication · ×1
+- order of operations · ×1
+- special → special · ×1

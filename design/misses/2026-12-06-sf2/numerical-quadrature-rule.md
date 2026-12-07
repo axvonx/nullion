@@ -1,0 +1,400 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## numerical-quadrature-rule · Name a numerical quadrature rule
+- 18,342 Entries · ×1
+- Abel's identity · ×1
+- About MathWorld · ×1
+- Abraham de Moivre · ×1
+- Abramowitz and Stegun · ×1
+- Absolute space and time · ×1
+- Adaptive Quadrature · ×1
+- Adaptive Simpson's method · ×1
+- Adaptive quadrature · ×1
+- Alphabetical Index · ×1
+- Alphonse Antonio de Sarasa · ×1
+- Ancient Kingdoms Amended · ×1
+- Apollonius's problem · ×1
+- Apple tree · ×1
+- Applied Mathematics · ×1
+- Applied mathematics · ×1
+- Astronomers Monument · ×1
+- Astronomy Physics Chemistry Biology Geology · ×1
+- Asymptotic series · ×1
+- Asymptotic stability · ×1
+- Attributes of variables · ×1
+- Augustin-Louis Cauchy · ×1
+- Barnes–Hut simulation · ×1
+- Bayesian quadrature · ×1
+- Benjamin Pulleyn · ×1
+- Boundary values · ×1
+- Boundary values Dirichlet · ×1
+- Bucket argument · ×1
+- By variable type · ×1
+- Calculation of Gauss Quadrature Rules · ×1
+- Calculus and Analysis · ×1
+- Calculus fluxion · ×1
+- Carathéodory's existence theorem · ×1
+- Carl David Tolmé Runge · ×1
+- Carl Friedrich Gauss · ×1
+- Carl Gustav Jacobi · ×1
+- Catherine Barton · ×1
+- Cauchy–Kovalevskaya theorem · ×1
+- Cauchy–Kowalevski theorem · ×1
+- Chaos theory · ×1
+- Chapter 4. Integration of Functions · ×1
+- Chebyshev Quadrature · ×1
+- Chebyshev polynomials · ×1
+- Chebyshev-Gauss Quadrature · ×1
+- Chebyshev-Radau Quadrature · ×1
+- Chebyshev–Gauss quadrature · ×1
+- Christiaan Huygens · ×1
+- Christoffel Number · ×1
+- Classical mechanics · ×1
+- Cleve B. Moler · ×1
+- Composite Simpson's Rule · ×1
+- Composite Trapezoidal Rule · ×1
+- Continuum mechanics · ×1
+- Continuum mechanics Chaos theory Dynamical systems · ×1
+- Corpuscular theory of light · ×1
+- Corruptions of Scripture · ×1
+- Cotes Number · ×1
+- Coupled / Decoupled · ×1
+- Cranbury Park · ×1
+- Crank–Nicolson method · ×1
+- David Gibb · ×1
+- De Analysi · ×1
+- Dependent and independent variables · ×1
+- Differential equations · ×1
+- Differential operator · ×1
+- Dirac delta function · ×1
+- Discrete Mathematics · ×1
+- Double Exponential Integration · ×1
+- Durand's Rule · ×1
+- Dynamical systems · ×1
+- Early life · ×1
+- Economics Population dynamics · ×1
+- Encyclopedia of Mathematics · ×1
+- English Translation · ×1
+- Ernst Lindelöf · ×1
+- Euler method · ×1
+- Exact differential equation · ×1
+- Exponential response formula · ×1
+- Exponential stability · ×1
+- Fields Natural sciences Engineering · ×1
+- Filon's Integration Formula · ×1
+- Finite difference · ×1
+- Finite difference Crank–Nicolson · ×1
+- Finite difference method · ×1
+- Finite element · ×1
+- Finite element Infinite element · ×1
+- Finite element method · ×1
+- Finite volume · ×1
+- Finite volume method · ×1
+- Floquet theory · ×1
+- Foundations of Mathematics · ×1
+- From Lobatto Quadrature to the Euler constant e · ×1
+- Fubini's theorem · ×1
+- Functions of One Variable · ×1
+- Fundamental Theorem of Gaussian Quadrature · ×1
+- GNU Octave · ×1
+- GNU Scientific Library · ×1
+- Galerkin Petrov–Galerkin · ×1
+- Galerkin method · ×1
+- Galileo Galilei · ×1
+- Gauss quadrature formula · ×1
+- Gauss-Jacobi Mechanical Quadrature · ×1
+- Gaussian integral · ×1
+- Gaussian process · ×1
+- Gauss–Kronrod Quadrature in Boost.Math · ×1
+- Gauss–Kronrod quadrature formula · ×1
+- Gauss–Kronrod quadrature formulas · ×1
+- Gauss–Newton algorithm · ×1
+- General Scholium · ×1
+- George E. Forsythe · ×1
+- Gibbs sampling · ×1
+- Gilles de Roberval · ×1
+- Golub-Welsch Algorithm · ×1
+- Gottfried Wilhelm Leibniz · ×1
+- Green's function · ×1
+- Gregory's Formula · ×1
+- Grégoire de Saint-Vincent · ×1
+- Hardy's Rule · ×1
+- Hermite polynomials · ×1
+- Hermite-Gauss Quadrature · ×1
+- History and Terminology · ×1
+- Homogeneous / Nonhomogeneous · ×1
+- Hooke–Newton controversy · ×1
+- Impact depth · ×1
+- Implementations of many quadrature and cubature formulae · ×1
+- Infinite element · ×1
+- Initial values · ×1
+- Integral solutions · ×1
+- Integral transforms · ×1
+- Integrating factor · ×1
+- Integration Point · ×1
+- Isaac Barrow · ×1
+- Isaac Newton · ×1
+- Isaac Newton Gargoyle · ×1
+- Isaac Newton Group of Telescopes · ×1
+- Isaac Newton Institute · ×1
+- Isaac Newton Medal · ×1
+- Isaac Newton Telescope · ×1
+- Jacob Bernoulli · ×1
+- Jacobi polynomials · ×1
+- Jacobi-Gauss Quadrature · ×1
+- James Gregory · ×1
+- John Conduitt · ×1
+- John Crank · ×1
+- John Keill · ×1
+- John Wallis · ×1
+- Josef Stoer · ×1
+- Joseph-Louis Lagrange · ×1
+- Józef Maria Hoene-Wroński · ×1
+- Kepler's laws · ×1
+- L'Hôpital's rule · ×1
+- Lagrange basis polynomials · ×1
+- Lagrange interpolation · ×1
+- Lagrange polynomials · ×1
+- Lagrange-Mesh Method · ×1
+- Laguerre polynomials · ×1
+- Laguerre-Gauss Quadrature · ×1
+- Last Updated · ×1
+- Later life · ×1
+- Learn how and when to remove this message · ×1
+- Lebedev quadrature · ×1
+- Legendre polynomials · ×1
+- Legendre-Gauss Quadrature · ×1
+- Leibniz–Newton calculus controversy · ×1
+- Leonhard Euler · ×1
+- List of linear ordinary differential equations · ×1
+- List of named differential equations · ×1
+- List of nonlinear ordinary differential equations · ×1
+- List of nonlinear partial differential equations · ×1
+- Lobatto Quadrature from Wolfram Mathworld · ×1
+- Lobatto quadrature formula · ×1
+- Lobatto quadrature formula from Encyclopedia of Mathematics · ×1
+- Luminiferous aether · ×1
+- Lune of Hippocrates · ×1
+- Lyapunov stability · ×1
+- Markov chain Monte Carlo · ×1
+- Martin Kutta · ×1
+- MathWorld Book · ×1
+- MathWorld Classroom · ×1
+- Mathematica source code distributed under the GNU LGPL · ×1
+- Mathematicians of Ancient Greece · ×1
+- Method of characteristics · ×1
+- Method of undetermined coefficients · ×1
+- Metropolis–Hastings algorithm · ×1
+- Modified Chebyshev Algorithm · ×1
+- Monte Carlo Integration · ×1
+- Monte Carlo integration · ×1
+- Monte Carlo methods · ×1
+- NIST Handbook of Mathematical Functions · ×1
+- Named equations · ×1
+- Natural sciences · ×1
+- New in MathWorld · ×1
+- Newton International Fellowship · ×1
+- Newton disc · ×1
+- Newton fractal · ×1
+- Newton number · ×1
+- Newton number kissing number problem · ×1
+- Newton polygon · ×1
+- Newton polygon Newton–Okounkov body · ×1
+- Newton polynomial · ×1
+- Newton scale · ×1
+- Newton's cannonball · ×1
+- Newton's cradle · ×1
+- Newton's identities · ×1
+- Newton's inequalities · ×1
+- Newton's law of cooling · ×1
+- Newton's law of universal gravitation · ×1
+- Newton's laws of motion · ×1
+- Newton's laws of motion Kepler's laws · ×1
+- Newton's metal · ×1
+- Newton's method · ×1
+- Newton's method generalized Gauss–Newton method · ×1
+- Newton's method in optimization · ×1
+- Newton's method in optimization Apollonius's problem · ×1
+- Newton's notation · ×1
+- Newton's quotient · ×1
+- Newton's reflector · ×1
+- Newton's rings · ×1
+- Newton's theorem about ovals · ×1
+- Newton's theorem of revolving orbits · ×1
+- Newtonian dynamics · ×1
+- Newtonian fluid · ×1
+- Newtonian potential · ×1
+- Newtonian series · ×1
+- Newtonian series table · ×1
+- Newtonian telescope · ×1
+- Newton–Cartan theory · ×1
+- Newton–Cotes Integration · ×1
+- Newton–Cotes formulas on www.math-linux.com · ×1
+- Newton–Cotes quadrature formula · ×1
+- Newton–Euler equations · ×1
+- Newton–Okounkov body · ×1
+- Newton–Pepys problem · ×1
+- Newton–Puiseux theorem · ×1
+- Nodes and Weights of Gaussian quadrature · ×1
+- Nonelementary integral · ×1
+- Notation for differentiation · ×1
+- Notes on the Jewish Temple · ×1
+- Number Theory · ×1
+- Number of points · ×1
+- Numerical Integration · ×1
+- Numerical Mathematics · ×1
+- Numerical Methods · ×1
+- Numerical Methods and Software · ×1
+- Numerical integration · ×1
+- Numerical methods for ordinary differential equations · ×1
+- Numerical methods for partial differential equations · ×1
+- Occult studies · ×1
+- On jet bundles · ×1
+- Order Operator Notation · ×1
+- Other writings · ×1
+- Parallelogram of force · ×1
+- Patterson Quadrature · ×1
+- Peano existence theorem · ×1
+- Personal life · ×1
+- Perturbation theory · ×1
+- Phase portrait · ×1
+- Phase space · ×1
+- Philip J. Davis · ×1
+- Philip Rabinowitz · ×1
+- Phyllis Nicolson · ×1
+- Picard–Lindelöf theorem · ×1
+- Population dynamics · ×1
+- Portrait of Benjamin Franklin · ×1
+- Portrait of Isaac Newton · ×1
+- Probability and Statistics · ×1
+- Quadrature of the Parabola · ×1
+- Quasi-Monte Carlo Integration · ×1
+- Random Entry · ×1
+- Rate of convergence · ×1
+- Recreational Mathematics · ×1
+- Rectangle Rule · ×1
+- Rectangle rule · ×1
+- Recursive Monotone Stable Quadrature · ×1
+- Reduction of order · ×1
+- Rehuel Lobatto · ×1
+- Relation to processes · ×1
+- Religious views · ×1
+- Richardson extrapolation · ×1
+- Riemann integral · ×1
+- Riemann sum · ×1
+- Riemann sum or Riemann integral · ×1
+- Roger Cotes · ×1
+- Roland Bulirsch · ×1
+- Romberg's method · ×1
+- Rotating spheres · ×1
+- Rudolf Lipschitz · ×1
+- Runge's phenomenon · ×1
+- Runge–Kutta methods · ×1
+- SageMath Online Integrator · ×1
+- Schrödinger–Newton equation · ×1
+- Separation of variables · ×1
+- Series solutions · ×1
+- Series solutions Rate of convergence · ×1
+- Shovelton's Rule · ×1
+- Sir Isaac Newton · ×1
+- Sir Isaac Newton Sixth Form · ×1
+- Social sciences · ×1
+- Sofya Kovalevskaya · ×1
+- Solution methods · ×1
+- Solution topics · ×1
+- Sparse grids · ×1
+- Special functions · ×1
+- Spline interpolation · ×1
+- Stability Lyapunov · ×1
+- Statal Institute of Higher Education Isaac Newton · ×1
+- Stochastic Stochastic partial · ×1
+- Stochastic partial · ×1
+- Structural coloration · ×1
+- Sturm–Liouville theory · ×1
+- Tabulated weights and abscissae with Mathematica source code · ×1
+- Taylor series · ×1
+- Terms of Use · ×1
+- Tracker Component Library · ×1
+- Truncation error · ×1
+- Undetermined coefficients · ×1
+- United States · ×1
+- Uta C. Merzbach · ×1
+- Variation of parameters · ×1
+- WKB approximation · ×1
+- Wayback Machine · ×1
+- Well-posed problem · ×1
+- William Clarke · ×1
+- William Jones · ×1
+- William Stukeley · ×1
+- William Whiston · ×1
+- Wolfram Demonstrations Project · ×1
+- Wolfram for Education · ×1
+- Woolhouse's Formulas · ×1
+- Woolsthorpe Manor · ×1
+- Wronskian Abel's identity · ×1
+- Yale LUX · ×1
+- algebraic curves · ×1
+- approximation error · ×1
+- bounded variation · ×1
+- c 2 = 1.000000000 · ×1
+- complex conjugate · ×1
+- complex_ode · ×1
+- curse of dimensionality · ×1
+- dblquad · ×1
+- definite integral · ×1
+- elementary function · ×1
+- embedded systems · ×1
+- fixed_quad · ×1
+- general references · ×1
+- generalized Gauss–Newton method · ×1
+- grow exponentially · ×1
+- improve this article · ×1
+- initial value problem · ×1
+- inline citations · ×1
+- integral calculus · ×1
+- interval arithmetic · ×1
+- lune of Hippocrates · ×1
+- mathematical analysis · ×1
+- mean value theorem · ×1
+- method of exhaustion · ×1
+- method of indivisibles · ×1
+- natural logarithm · ×1
+- newton_cotes · ×1
+- next · ×1
+- nquad · ×1
+- numerical analysis · ×1
+- ode · ×1
+- odeint · ×1
+- orthogonal polynomials · ×1
+- oscillate wildly · ×1
+- parabola segment · ×1
+- post-Newtonian expansion · ×1
+- previous · ×1
+- probabilistic numerics · ×1
+- quad · ×1
+- quad_explain · ×1
+- quad_vec · ×1
+- quadrature · ×1
+- quasi-Monte Carlo methods · ×1
+- rational function · ×1
+- reduction to quadrature · ×1
+- romb · ×1
+- scipy.integrate · ×1
+- scipy.special · ×1
+- series acceleration · ×1
+- similar matrices · ×1
+- simpson · ×1
+- solids of revolution · ×1
+- solve_bvp · ×1
+- solve_ivp · ×1
+- solving by quadrature · ×1
+- special function · ×1
+- three-term recurrence · ×1
+- tplquad · ×1
+- tridiagonal matrix · ×1
+- truncated Newton method · ×1
+- x 1 = − 0.577350269 · ×1
+- x 2 = 0.577350269 · ×1
+- ©1999– Wolfram Research · ×1
+- ©1999–2026 Wolfram Research · ×1
+- Émile Picard · ×1

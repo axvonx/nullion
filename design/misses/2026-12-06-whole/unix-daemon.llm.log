@@ -1,0 +1,14 @@
+--- haiku call, 15s, exit 0, prompt 1263 chars, stdout 2922 chars
+r": false, "name": "pages", "tier": "", "why": "Not a named daemon."},
+{"guess": "portmap /rpcbind", "member": true, "name": "rpcbind", "tier": "npe", "why": "rpcbind (rpcbind(8)) is the RPC portmapper daemon, formerly called portmap."},
+{"guess": "removed", "member": false, "name": "removed", "tier": "", "why": "Not a daemon."},
+{"guess": "rpm", "member": false, "name": "rpm", "tier": "", "why": "A package manager tool, not a background service."},
+{"guess": "scholar", "member": false, "name": "scholar", "tier": "", "why": "Not a Unix daemon."},
+{"guess": "swap", "member": false, "name": "swap", "tier": "", "why": "Swap space is a memory concept, not a named service program."},
+{"guess": "swapper", "member": false, "name": "swapper", "tier": "", "why": "A kernel process (PID 0) rather than a named background service with a man page."},
+{"guess": "syncd", "member": false, "name": "syncd", "tier": "", "why": "Not a clearly identifiable standard Unix daemon; unsure."},
+{"guess": "testing", "member": false, "name": "testing", "tier": "", "why": "Not a daemon."},
+{"guess": "trixie", "member": false, "name": "trixie", "tier": "", "why": "A Debian release codename, not a daemon."},
+{"guess": "vhand", "member": false, "name": "vhand", "tier": "", "why": "A historical page-out kernel process, not a service program with a man page; unsure."},
+{"guess": "xfsd", "member": true, "name": "xfs", "tier": "race", "why": "xfs(1) is the X Font Server daemon; 'xfsd' is a variant of its name."}]
+stderr: usage: 2238 in, 2572 out

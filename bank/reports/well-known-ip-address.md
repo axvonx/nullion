@@ -200,3 +200,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 7 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:15 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): 169.254.0.0/16, 4.2.2.2, 4.2.2.1, 1.1.1.2, 1.1.1.3, 208.67.222.123, 64.6.64.6, 77.88.8.8, 94.140.14.14, 8.26.56.26, 185.228.168.9, 192.168.2.1, 10.0.1.1, 192.168.1.254, 192.168.178.1, 192.168.0.254, 192.168.8.1, 192.168.100.1, 192.168.31.1, 192.168.50.1, 192.168.88.1, ff02::1, ff02::2, ff02::fb, ff02::1:2, 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24, 240.0.0.0/4, 198.18.0.0/15, 192.88.99.0/24, 192.0.0.0/24, 192.168.123.254.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/well-known-ip-address.md: 0.
+- Left for you in the Inbox: 5 (4 unsure, 0 titles to name, 0 clash with a tiered name, 1 the matcher can't key: ::).

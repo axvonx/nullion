@@ -1,0 +1,345 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## floating-point-format · Name a floating-point format
+- 128-bit · ×1
+- 256-bit · ×1
+- 2Sum · ×1
+- 32-bit · ×1
+- 4a · ×1
+- 4b · ×1
+- 4c · ×1
+- 4d · ×1
+- 4e · ×1
+- 4f · ×1
+- 4g · ×1
+- 4z · ×1
+- 64-bit · ×1
+- 80x87 · ×1
+- ACM Computing Surveys · ×1
+- ACM Transactions on Programming Languages and Systems · ×1
+- ANSI/IEEE Std 754-2019 · ×1
+- Abstract data type · ×1
+- Address · ×1
+- Address physical · ×1
+- Algebraic data type · ×1
+- Algebraic data type generalized · ×1
+- Alternative Number Formats · ×1
+- Alternatives · ×1
+- Any type · ×1
+- Application · ×1
+- Arbitrary precision · ×1
+- Arbitrary-precision or bignum · ×1
+- Archived · ×1
+- Array · ×1
+- Associative array · ×1
+- Binade · ×1
+- Binary floating-point · ×1
+- Binary floating-point precision · ×1
+- Birkhäuser · ×1
+- Bit · ×1
+- Bit array · ×1
+- Block floating point · ×1
+- Bluetooth · ×1
+- Boolean · ×1
+- Bottom type · ×1
+- Boxing · ×1
+- Byte · ×1
+- C mathematical functions · ×1
+- Category · ×1
+- Character · ×1
+- Class · ×1
+- Cleve Moler on Floating Point numbers · ×1
+- Collection · ×1
+- Comparing binary floats · ×1
+- Comparisons and total ordering [ 28 ] [ 29 ] · ×1
+- Complex · ×1
+- Composite · ×1
+- Computer architecture · ×1
+- Computer architecture bit widths · ×1
+- Computer architecture bit widths Bit 1 · ×1
+- Conversions to and from integer [ 21 ] [ 22 ] · ×1
+- Coprocessor · ×1
+- Copying and manipulating the sign · ×1
+- Cowlishaw · ×1
+- Cray · ×1
+- Current · ×1
+- Data structure · ×1
+- Data types · ×1
+- Decimal · ×1
+- Decimal floating-point · ×1
+- Decimal floating-point precision · ×1
+- Dependent · ×1
+- Division · ×1
+- E is the length of the exponent field · ×1
+- Empty type · ×1
+- Enumerated type · ×1
+- Equality · ×1
+- Ethernet · ×1
+- Exception · ×1
+- Extended precision · ×1
+- Extended precision Long double · ×1
+- F107 and F161 High-Precision Floating-Point Data Types · ×1
+- Fixed point · ×1
+- Fixed-point arithmetic · ×1
+- Floating point · ×1
+- Floating point Reduced precision Minifloat · ×1
+- Floating-point · ×1
+- Floating-point arithmetic · ×1
+- Floating-point arithmetic § Exception handling · ×1
+- Floating-point formats · ×1
+- Function type · ×1
+- G.711 8-bit floats · ×1
+- G.711 A-Law · ×1
+- Generic · ×1
+- Handbook of Floating-Point Arithmetic · ×1
+- Hecker · ×1
+- Hewlett-Packard · ×1
+- IEEE 754 Reference Material · ×1
+- IEEE 754 double-precision · ×1
+- IEEE 754 single-precision · ×1
+- IEEE 754-2008 decimal128 · ×1
+- Inductive · ×1
+- Infinity · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Integer · ×1
+- Integer signedness · ×1
+- Interface · ×1
+- International Electrotechnical Commission · ×1
+- Intersection · ×1
+- Interval · ×1
+- Java programming language · ×1
+- JavaScript · ×1
+- Kahan on creating IEEE Standard Floating Point · ×1
+- Kahan summation algorithm · ×1
+- Kind · ×1
+- Kind metaclass · ×1
+- Let's Get To The · ×1
+- Level-index arithmetic · ×1
+- List · ×1
+- Logarithmic number system · ×1
+- Long double · ×1
+- LuaJIT · ×1
+- M is the length of the mantissa · ×1
+- MXFP4 and NVFP4 · ×1
+- Machine learning · ×1
+- Minifloat · ×1
+- Minifloats · ×1
+- Mode · ×1
+- Multiplication · ×1
+- NaN · ×1
+- NaNs · ×1
+- Name · ×1
+- Negative zero is treated as smaller than positive zero · ×1
+- Numeric · ×1
+- Object · ×1
+- Object metaobject · ×1
+- Octuple · ×1
+- One can refer to a format using 16 bits or less as a · ×1
+- Opaque data type · ×1
+- Option type · ×1
+- Other · ×1
+- PMBus Linear-11 · ×1
+- Parametric polymorphism · ×1
+- Pointer · ×1
+- Previous and next consecutive values [ 21 ] · ×1
+- Primitive data type · ×1
+- Product · ×1
+- Proposed · ×1
+- Qat · ×1
+- Qav · ×1
+- Qay · ×1
+- Qaz · ×1
+- Qbb · ×1
+- Quadruple · ×1
+- Quadruple precision · ×1
+- Radeon R300 · ×1
+- Rational · ×1
+- Record or Struct · ×1
+- Recursive data type · ×1
+- Reference · ×1
+- Refinement · ×1
+- Related · ×1
+- Related topics · ×1
+- Revision · ×1
+- Revol · ×1
+- Round to nearest · ×1
+- S is the length of the sign field · ×1
+- Semaphore · ×1
+- Set · ×1
+- Sign · ×1
+- Springer International Publishing AG · ×1
+- Standard Apple Numerics Environment · ×1
+- Stream · ×1
+- String · ×1
+- String null-terminated · ×1
+- Strongly typed identifier · ×1
+- Subnormal numbers · ×1
+- Subtraction · ×1
+- Subtyping · ×1
+- Superseded · ×1
+- Supplementary readings for IEEE 754 · ×1
+- Survey of Floating-Point Formats · ×1
+- Table-maker's dilemma · ×1
+- Tapered floating point · ×1
+- Testing and setting status flags [ 31 ] · ×1
+- Text · ×1
+- The IEEE Standard 754 · ×1
+- The pitfalls of verifying floating-point computations · ×1
+- Trit · ×1
+- Tryte · ×1
+- Type class · ×1
+- Type constructor · ×1
+- Type conversion · ×1
+- Type system · ×1
+- Type theory · ×1
+- Uninterpreted · ×1
+- Union · ×1
+- Union tagged · ×1
+- Unit type · ×1
+- Value · ×1
+- Variable · ×1
+- Void · ×1
+- Wi-Fi · ×1
+- WiGig · ×1
+- Word · ×1
+- Year · ×1
+- Zigbee · ×1
+- __hip_fp4_e2m1 · ×1
+- __hip_fp6_e2m3 · ×1
+- __hip_fp6_e3m2 · ×1
+- __hip_fp8_e4m3 · ×1
+- __hip_fp8_e5m2 · ×1
+- aa · ×1
+- ab · ×1
+- ac · ×1
+- ad · ×1
+- ae · ×1
+- af · ×1
+- ag · ×1
+- ah · ×1
+- ai · ×1
+- aj · ×1
+- ak · ×1
+- an · ×1
+- aq · ×1
+- arXiv · ×1
+- at · ×1
+- au · ×1
+- av · ×1
+- ax · ×1
+- ay · ×1
+- az · ×1
+- ba · ×1
+- backpropagation · ×1
+- bb · ×1
+- bc · ×1
+- bd · ×1
+- be · ×1
+- bf · ×1
+- bh · ×1
+- bi · ×1
+- bias · ×1
+- binary · ×1
+- bits · ×1
+- bk · ×1
+- block floating-point · ×1
+- bn · ×1
+- bt · ×1
+- bu · ×1
+- by · ×1
+- bz · ×1
+- ca · ×1
+- calculation · ×1
+- cb · ×1
+- cc · ×1
+- cd · ×1
+- ce · ×1
+- cfloat16 · ×1
+- cfloat32 · ×1
+- cfloat64 · ×1
+- cg · ×1
+- ch · ×1
+- ck · ×1
+- cl.exe · ×1
+- cm · ×1
+- cn · ×1
+- computing · ×1
+- cp · ×1
+- cq · ×1
+- cr · ×1
+- cs · ×1
+- cs/0701192 · ×1
+- ct · ×1
+- cu · ×1
+- cv · ×1
+- cw · ×1
+- cx · ×1
+- cy · ×1
+- cz · ×1
+- da · ×1
+- db · ×1
+- dd · ×1
+- de · ×1
+- decimal · ×1
+- df · ×1
+- doi · ×1
+- exception · ×1
+- extended · ×1
+- extended real number line · ×1
+- fixed-point arithmetic · ×1
+- float · ×1
+- float16 · ×1
+- float32 · ×1
+- float4 · ×1
+- float6 · ×1
+- float64 · ×1
+- float8 · ×1
+- floating-point · ×1
+- floating-point arithmetic · ×1
+- formats · ×1
+- functions with a discontinuity · ×1
+- generalized · ×1
+- here is an example implementation · ×1
+- hexadecimal floating-point format · ×1
+- in GDScript · ×1
+- in Python · ×1
+- increasingly large language models · ×1
+- infinities · ×1
+- infinity · ×1
+- int16 · ×1
+- int16_t · ×1
+- int32 · ×1
+- int32_t · ×1
+- int64 · ×1
+- int64_t · ×1
+- int8 · ×1
+- int8_t · ×1
+- interpreting · ×1
+- libhipcxx · ×1
+- library_types.h · ×1
+- link · ×1
+- loss of an Ariane 5 · ×1
+- metaclass · ×1
+- metaobject · ×1
+- n · ×1
+- null-terminated · ×1
+- pdf · ×1
+- physical · ×1
+- placement of the NaN signaling bit · ×1
+- portably · ×1
+- precision · ×1
+- reciprocal · ×1
+- rocminfo · ×1
+- rst · ×1
+- sign-magnitude · ×1
+- signedness · ×1
+- significand · ×1
+- special numbers specified in the IEEE 754 standard · ×1
+- strictfp · ×1
+- subnormal numbers · ×1
+- tagged · ×1
+- underflow · ×1
+- virtual · ×1
+- xor · ×1
+- § Alternate exception handling · ×1
+- § Comparison predicates · ×1

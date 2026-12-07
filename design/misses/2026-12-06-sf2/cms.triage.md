@@ -1,0 +1,392 @@
+# Missed-guess triage: cms.md (2026-12-06)
+
+## cms · Name a CMS or website builder
+
+- AFL Ver. 3 (×1): not an answer: Not a recognisable CMS or website builder product.
+- AFNIC (×1): not an answer: The French domain name registry, not a CMS.
+- AGPLv3 (×1): not an answer: A software licence, not a CMS.
+- AOLserver (×1): not an answer: A web server, not a CMS.
+- AS400 (×1): not an answer: An IBM midrange computer system, not a CMS.
+- ASP.NET (×1): not an answer: A general web framework, which the rules exclude.
+- ATutor (×1): not an answer: A learning management system, not a CMS.
+- AWS Aurora (×1): not an answer: A managed database service, not a CMS.
+- Abstract management software (×1): not an answer: A generic phrase, not a named product.
+- Adobe Business Catalyst (×1): **to the Inbox** as Adobe Business Catalyst (race): A hosted website builder and CMS from Adobe, since discontinued.
+- Adobe Experience Cloud (×1): not an answer: A marketing software suite, not a CMS by itself.
+- Afilias (×1): not an answer: A domain registry company, not a CMS.
+- Alfresco (×1): **to the Inbox** as Alfresco (npe): A well-known enterprise content management system.
+- Alfresco Cloud (×1): not an answer: A hosted service, which the rules exclude.
+- Alfresco Community Edition (×1): **to the Inbox** as Alfresco Community Edition (race): The open-source edition of the Alfresco content management system.
+- AlternC (×1): not an answer: A web hosting control panel, not a CMS.
+- Altitude3.Net (×1): not an answer: Not a recognisable CMS or website builder.
+- Analytics (×1): not an answer: A generic term, not a named product.
+- Apache (×1): not an answer: The Apache HTTP web server, not a CMS.
+- Apache 2.0 (×1): not an answer: A software licence, not a CMS.
+- Apache Jackrabbit (×1): not an answer: A content repository used by CMSs, not a CMS itself.
+- Apache License (×1): not an answer: A software licence, not a CMS.
+- Apache Sling (×1): not an answer: A web framework for content-based applications, not a CMS itself.
+- Apache Sling CMS (×1): **to the Inbox** as Sling CMS (heisenbug): A content management system built on Apache Sling.
+- Apache Subversion (×1): not an answer: A version control system, not a CMS.
+- ApexKB (×1): not an answer: Not a known named CMS or website builder.
+- AusRegistry (×1): not an answer: A domain registry operator, not a CMS.
+- AxKit (×1): not an answer: An XML publishing framework for Perl, which falls under the excluded web frameworks.
+- BSD (×1): not an answer: An operating system family, not a CMS.
+- BSD 3-clause (×1): not an answer: A software license, not a CMS.
+- BSL 1.1 (×1): not an answer: A software license, not a CMS.
+- Backup (×1): not an answer: A generic concept, not a named product.
+- Berkeley DB (×1): not an answer: An embedded database, not a CMS.
+- Black Walnut (×1): not an answer: Not confidently identifiable as a named CMS.
+- Blog software (×1): not an answer: A generic category, not a named product.
+- Bloomreach Experience Manager (×1): **to the Inbox** as Bloomreach Experience Manager (race): A named enterprise CMS product from Bloomreach, formerly Hippo CMS.
+- Bluehost (×1): not an answer: A hosting service, which is excluded.
+- BuddyPress (×1): not an answer: A WordPress plugin, which is excluded.
+- CIRA (×1): not an answer: A domain registry operator, not a CMS.
+- CNNIC (×1): not an answer: A domain registry operator, not a CMS.
+- CPAL (×1): not an answer: A software license, not a CMS.
+- CZ.NIC (×1): not an answer: A domain registry operator, not a CMS.
+- CcHost (×1): not an answer: Not confidently identifiable as a named CMS.
+- CentralNic (×1): not an answer: A domain registry operator, not a CMS.
+- Ceros (×1): not an answer: An interactive content creation platform, not clearly a CMS or website builder.
+- Click analytics (×1): not an answer: A generic concept, not a named product.
+- Click tracking (×1): not an answer: A generic concept, not a named product.
+- Clustered (×1): not an answer: Not a named product or CMS.
+- ColdFusion (×1): not an answer: An application server and web framework, not a CMS.
+- Collaborative software (×1): not an answer: A generic category, not a named product.
+- Common Source Data Base (×1): not an answer: This is a Commodore-era database project, not a content management system.
+- Comparison of web frameworks (×1): not an answer: This is an article title about web frameworks, which the prompt excludes.
+- Comparison of wiki software (×1): not an answer: This is an article title about wikis, which the prompt excludes.
+- Component content management system (×1): not an answer: This is a generic product category, not a named product.
+- Concepts (×1): not an answer: This is an ordinary word with no known CMS by this name.
+- Content Management Interface (×1): not an answer: This is a generic term or interface concept, not a named product.
+- Content Management Interoperability Services (×1): not an answer: CMIS is a standard specification, not a named CMS product.
+- Content as a service (×1): not an answer: This is a generic business model term.
+- Content delivery platform (×1): not an answer: This is a generic category term.
+- Content intelligence (×1): not an answer: This is a generic industry term.
+- Content inventory (×1): not an answer: This is a generic web-practice term.
+- Content management (×1): not an answer: This is the generic practice, not a named system.
+- Content management system (×1): not an answer: This is the generic category itself, not a named instance.
+- Content management system stubs (×1): not an answer: This is a Wikipedia maintenance category, not a CMS.
+- Content management systems (×1): not an answer: This is the generic category in plural, not a named instance.
+- Content repository (×1): not an answer: This is a generic term for a storage concept.
+- Content repository API for Java (×1): not an answer: JCR is a Java API specification, not a CMS product.
+- Contentverse (×1): not an answer: I am unsure this is a real named CMS.
+- CoreMedia Content Cloud (×1): **to the Inbox** as CoreMedia Content Cloud (race): CoreMedia is a real enterprise content management system sold under this product name.
+- DENIC (×1): not an answer: DENIC is the German domain name registry, not a CMS.
+- DNS Belgium (×1): not an answer: DNS Belgium is the Belgian domain registry, not a CMS.
+- DSpace (×1): not an answer: DSpace is digital repository software for archives, not generally classed as a CMS.
+- Dashboard (×1): not an answer: This is a generic UI term, not a CMS.
+- Data proliferation (×1): not an answer: This is a generic concept, not a CMS.
+- David Gerard (×1): not an answer: This is a person's name, not a CMS.
+- Day (×1): not an answer: Too generic to identify a named CMS or blog engine.
+- Derby (×1): not an answer: Known as a Java relational database, not a CMS or website builder.
+- Digital asset management (×1): not an answer: A product category, not a named product.
+- Digital marketing system (×1): not an answer: A generic category, not a named product.
+- DirectAdmin (×1): not an answer: A web hosting control panel, which is excluded.
+- Django (×1): not an answer: A general web framework, which is excluded.
+- Document management system (×1): not an answer: A generic category, not a named product.
+- Document management systems (×1): not an answer: A generic category, not a named product.
+- Docuverse (×1): not an answer: Not a recognised CMS or website builder.
+- DokuWiki (×1): not an answer: A wiki, which is excluded.
+- Domain Technologie Control (×1): not an answer: Domain registry software, not a CMS.
+- Domain name (×1): not an answer: A concept, not a product.
+- Domain name managers (×1): not an answer: A generic category of service, not a product.
+- Domain name managers and registrars (×1): not an answer: A generic category of service, not a product.
+- Domainz (×1): not an answer: A domain registrar, which is a hosting or domain service, not a CMS.
+- Donuts (×1): not an answer: A domain name registry operator, not a CMS.
+- Doxia (×1): not an answer: A Maven documentation markup tool, closer to a static site generator, which is excluded.
+- DreamHost (×1): not an answer: A hosting service, which is excluded.
+- Drupal-club (×1): not an answer: Not a product name; it is a suffixed variant of Drupal, not a distinct CMS.
+- Dynadot (×1): not an answer: A domain registrar, which is a hosting or domain service, not a CMS.
+- ENQUIRE (×1): not an answer: An early hypertext system, not a CMS or website builder.
+- EPL (×1): not an answer: Usually the Eclipse Public License, not a CMS.
+- EPrints (×1): not an answer: Institutional repository software, not a CMS, blog engine or website builder.
+- EURid (×1): not an answer: The .eu domain registry operator, not a CMS.
+- Elcom Technology (×1): not an answer: Not a recognised CMS or website builder.
+- Electronic document and records management system (×1): not an answer: A generic product category (EDRMS), not a named CMS.
+- Electronic lab notebook (×1): not an answer: A generic product category for lab software, not a CMS.
+- Elium (×1): not an answer: Unsure whether this is a named CMS product, so not accepted.
+- EllisLab (×1): not an answer: A company name rather than a product name; its CMS is ExpressionEngine.
+- Enom (×1): not an answer: A domain registrar, which is a hosting or domain service, not a CMS.
+- Enterprise content integration (×1): not an answer: A generic concept, not a named product.
+- Enterprise content management (×1): not an answer: A generic product category, not a named product.
+- Enterprise report management (×1): not an answer: A generic concept, not a named CMS.
+- Epik (×1): not an answer: A domain registrar and hosting service, which the prompt excludes.
+- Episerver CMS (×1): **to the Inbox** as Episerver CMS (leak): A real commercial CMS, later renamed Optimizely CMS.
+- Erlang (×1): not an answer: A programming language, not a CMS.
+- Executive Technologies (×1): not an answer: A company name, not a CMS product.
+- Exponent CMS (×1): **to the Inbox** as Exponent CMS (race): A real open-source PHP content management system.
+- FastCGI (×1): not an answer: A web protocol, not a CMS.
+- Feb 2007 (×1): not an answer: A date, not a CMS.
+- Feb 2010 (×1): not an answer: A date, not a CMS.
+- Fedora Commons (×1): not an answer: A digital repository framework, not a CMS or website builder.
+- FileMaker (×1): not an answer: A database development platform, not a CMS.
+- Flat-file database (×1): not an answer: A generic database type, not a named product.
+- Flok (×1): not an answer: Unsure whether this is a real named CMS, so not accepted.
+- Folio Corporation (×1): not an answer: A company name, not a CMS product.
+- Foswiki (×1): not an answer: A wiki, which the prompt excludes.
+- Free content management systems (×1): not an answer: A generic category, not a named product.
+- Freenom (×1): not an answer: A domain registrar, which the prompt excludes.
+- Froxlor (×1): not an answer: A server control panel, not a CMS.
+- GMO Internet (×1): not an answer: It is an internet services and hosting company, not a CMS or website builder.
+- GNU (×1): not an answer: It is a free-software project and operating system, not a CMS or website builder.
+- GNU Affero GPL (×1): not an answer: It is a software license.
+- GNU GPL (×1): not an answer: It is a software license.
+- GNU GPLv2 (×1): not an answer: It is a software license.
+- GNU GPLv2+ (×1): not an answer: It is a software license.
+- GNU GPLv3 (×1): not an answer: It is a software license.
+- GNU General Public License (×1): not an answer: It is a software license.
+- GNUPanel (×1): not an answer: It is a hosting control panel, which falls under excluded hosting services and tooling.
+- Gandi (×1): not an answer: It is a domain registrar and hosting provider, not a CMS or website builder.
+- Geospatial content management system (×1): not an answer: It is a generic category description, not a named product.
+- Git (×1): not an answer: It is a version control system, not a CMS or website builder.
+- Global Information Governance Day (×1): not an answer: It is an awareness day, not a software product.
+- GlowHost (×1): not an answer: It is a web hosting provider, which is excluded.
+- GoDaddy (×1): not an answer: It is primarily a domain registrar and hosting company, and the name refers to the company rather than a CMS or builder product.
+- Google Domains (×1): not an answer: It was a domain registrar service, not a CMS or website builder.
+- H2 (×1): not an answer: It is a Java database engine.
+- HCL Connections (×1): not an answer: It is enterprise collaboration software, not a CMS or website builder.
+- HSQL (×1): not an answer: It is a database, and the name is not a recognised CMS.
+- HSQLDB (×1): not an answer: It is a Java database engine.
+- Hammerkit (×1): not an answer: I cannot identify it as a real CMS or website builder.
+- Headless commerce (×1): not an answer: It is a generic architecture term, not a named product.
+- Headless content management system (×1): not an answer: It is a generic category description, not a named product.
+- Hosting (×1): not an answer: It is a generic service category, which is excluded.
+- Hosting control panels (×1): not an answer: It is a generic category of excluded hosting tools, not a named product.
+- Hostinger (×1): not an answer: A hosting company; hosting services are excluded even though it sells a website builder.
+- Hover (×1): not an answer: A domain registrar, not a CMS or website builder.
+- Hyland Software (×1): not an answer: A company name rather than a product name; its products are enterprise content management software.
+- Hypersonic SQL (×1): not an answer: A Java database engine, not a CMS.
+- IBM Enterprise Content Management (×1): not an answer: A generic product category, not a named CMS product.
+- IBM Lotus Domino (×1): not an answer: A groupware and application server platform, not primarily a CMS or website builder.
+- IPM (×1): not an answer: An unclear abbreviation with no known CMS meaning.
+- ISPConfig (×1): not an answer: A hosting control panel, not a CMS.
+- Identity Digital (×1): not an answer: A domain registry company, not a CMS.
+- Ikiwiki (×1): not an answer: A wiki compiler, and wikis are excluded.
+- Infomaniak (×1): not an answer: A Swiss hosting company; hosting services are excluded.
+- Information governance (×1): not an answer: A general concept, not a named product.
+- Information lifecycle management (×1): not an answer: A general concept, not a named product.
+- Information repository (×1): not an answer: A generic term, not a named product.
+- InterWorx (×1): not an answer: A web hosting control panel, not a CMS.
+- JCR (×1): not an answer: The Java Content Repository is an API specification, not a CMS product.
+- JPRS (×1): not an answer: The Japan Registry Services domain registry, not a CMS.
+- Jahia Community Distribution (×1): the model's name 'Jahia' is **in the Inbox only: still rejected in play**: Jahia is a real open-source Java CMS, and this is its community edition.
+- Jahia Enterprise Distribution (×1): the model's name 'Jahia' is **in the Inbox only: still rejected in play**: Jahia is a real Java CMS, and this is its enterprise edition.
+- Japan Registry Services (×1): not an answer: A domain registry operator, not a CMS.
+- Java (×1): not an answer: A programming language, not a CMS.
+- JavaScript (×1): not an answer: A programming language, not a CMS.
+- Jive (×1): not an answer: A social intranet and community platform, not generally classed as a CMS or website builder.
+- Joint Staff Information Management Division (×1): not an answer: A government organisation, not a product.
+- KE Software (×1): not an answer: A company name rather than a product name, and unsure of any CMS product.
+- KISA (×1): not an answer: Korean Internet Security Agency is a government body, not a content management system.
+- Kloxo (×1): not an answer: Kloxo is a web hosting control panel, which is not a CMS or website builder.
+- LGPL (×1): not an answer: LGPL is a software licence.
+- LGPLv3 (×1): not an answer: LGPLv3 is a software licence.
+- List of LocalWikis (×1): not an answer: This is a list page, not a named CMS.
+- List of PHP software and tools (×1): not an answer: This is a list page, not a named CMS.
+- List of content management systems (×1): not an answer: This is a list page, not a named CMS.
+- Lists (×1): not an answer: This is a generic word, not a named CMS.
+- LocalWiki (×1): not an answer: LocalWiki is a wiki, which is excluded.
+- LogicalDOC (×1): not an answer: LogicalDOC is primarily a document management system, not a website CMS, so I am unsure.
+- LogicalDOC Community Edition (×1): not an answer: This is a document management edition, not a website CMS, so I am unsure.
+- Low (×1): not an answer: This is a generic word, not a named CMS.
+- Lucee (×1): not an answer: Lucee is a CFML application engine, which is a general web framework.
+- MDN Web Docs (×1): not an answer: MDN Web Docs is a documentation resource, not a CMS.
+- MIT (×1): not an answer: MIT is a software licence.
+- MPL (×1): not an answer: MPL is a software licence.
+- Marc Kupper (×1): not an answer: This is a person's name, not a CMS.
+- MariaDB (×1): not an answer: MariaDB is a database server, not a CMS.
+- Matjung (×1): not an answer: I do not recognise this as a named CMS, so I am unsure.
+- May 2009 (×1): not an answer: This is a date, not a CMS.
+- Mayan EDMS (×1): not an answer: Mayan EDMS is a document management system, not a website CMS.
+- MediaWiki (×1): not an answer: MediaWiki is a wiki engine, which is excluded.
+- Melbourne IT (×1): not an answer: Melbourne IT is a company, not a CMS.
+- Mercurial (×1): not an answer: Mercurial is a version control system, not a CMS.
+- Micro Focus Content Manager (×1): not an answer: This is an enterprise records management product, not a website CMS, so I am unsure.
+- Microsoft 365 (×1): not an answer: A productivity suite, not a content management system.
+- Microsoft Azure SQL (×1): not an answer: A cloud database service, not a content management system.
+- Microsoft SQL Server (×1): not an answer: A relational database server, not a content management system.
+- Microsoft SharePoint (×1): **to the Inbox** as Microsoft SharePoint (leak): SharePoint has long been sold and deployed as an enterprise CMS with publishing features.
+- Midgard CMS (×1): **to the Inbox** as Midgard CMS (heisenbug): A PHP content management system from the early 2000s.
+- Mixedink (×1): not an answer: Not a known content management system.
+- Mobile content management system (×1): not an answer: A generic description, not a named product.
+- Mobile web analytics (×1): not an answer: A category of analytics, not a content management system.
+- MoinMoin (×1): not an answer: A wiki engine, which the rules exclude.
+- MongoDB (×1): not an answer: A document database, not a content management system.
+- Mozilla Public License (×1): not an answer: A software license, not a content management system.
+- Mozilla Public License 2.0 (×1): not an answer: A software license, not a content management system.
+- Mr (×1): not an answer: Not a content management system.
+- MrOllie (×1): not an answer: Not a known content management system.
+- MrX (×1): not an answer: Not a known content management system.
+- Museum Domain Management Association (×1): not an answer: An organization, not a content management system.
+- MySQL (×1): not an answer: A relational database, not a content management system.
+- Mysql (×1): not an answer: A misspelling of MySQL, a relational database, not a content management system.
+- NIC México (×1): not an answer: A domain registrar, not a content management system.
+- Name (×1): not an answer: Not a named content management system.
+- Name.com (×1): not an answer: A domain registrar and hosting service, which the rules exclude.
+- NameSilo (×1): not an answer: A domain registrar, which the rules exclude.
+- Namecheap (×1): not an answer: A domain registrar and hosting service, which the rules exclude.
+- Neos Flow (×1): not an answer: A PHP web framework, which the rules exclude; the related Neos CMS is a different entry.
+- Net4 (×1): not an answer: Not a known content management system.
+- Netlify CMS (×1): **to the Inbox** as Netlify CMS (leak): Git-based open-source CMS from Netlify, later renamed Decap CMS.
+- Network Solutions (×1): not an answer: A domain registrar and hosting company, not a CMS or website builder product.
+- Neustar (×1): not an answer: A DNS and registry services company, not a CMS.
+- NoSQL (×1): not an answer: A database category, not a named product.
+- Node.js (×1): not an answer: A JavaScript runtime, not a CMS.
+- Nominet (×1): not an answer: The UK domain name registry, not a CMS.
+- Nov 2004 (×1): not an answer: A date, not a product.
+- Nuxeo EP (×1): **to the Inbox** as Nuxeo EP (leak): Nuxeo Enterprise Platform, an open-source content management platform.
+- O3Spaces (×1): not an answer: Not confidently identified as a named CMS.
+- OSL Ver. 3 (×1): not an answer: A software license, not a CMS.
+- OVH (×1): not an answer: A hosting company, excluded as a hosting service.
+- OWL (×1): not an answer: Not a recognised CMS or website builder.
+- Okh2019 (×1): not an answer: Not a recognisable product name.
+- Omni CMS (×1): not an answer: Not confidently identified as a named CMS.
+- Open Semantic Framework (×1): not an answer: A semantic web framework, excluded as a general framework.
+- Open Software License 3.0 (×1): not an answer: A software license, not a CMS.
+- OpenACS (×1): not an answer: A web application toolkit and framework, excluded as a general web framework.
+- OpenKM (×1): **to the Inbox** as OpenKM (race): Open-source document and content management system.
+- OpenKM Cloud [ 138 ] (×1): not an answer: A hosted cloud service with a stray version tag, excluded as hosting.
+- OpenKM Cloud [ 157 ] (×1): not an answer: A hosted cloud service with a stray version tag, excluded as hosting.
+- OpenKM Community Edition (×1): the model's name 'OpenKM' is **in the Inbox only: still rejected in play**: Community Edition of the OpenKM content management system.
+- OpenText (×1): not an answer: A company name, not a CMS product.
+- OpenText Teamsite (×1): **to the Inbox** as OpenText TeamSite (leak): TeamSite, a enterprise web content management system from OpenText.
+- OpenWGA (×1): **to the Inbox** as OpenWGA (heisenbug): Java-based web content management system.
+- Oracle (×1): not an answer: A company name, not a CMS product.
+- Oracle Content Management (×1): **to the Inbox** as Oracle Content Management (leak): Oracle's named enterprise cloud content management system, so it qualifies as a CMS product.
+- Oracle WebCenter Content (×1): **to the Inbox** as Oracle WebCenter Content (race): Oracle's named enterprise content management product (formerly Stellent/Universal Content Management), so it qualifies as a CMS.
+- Overselling (×1): not an answer: A business and sales practice, not a named content management system.
+- PDF/UA (×1): not an answer: A PDF accessibility standard, not a content management system.
+- PENS (×1): not an answer: Not a known named content management system.
+- PHP (×1): not an answer: A programming language, not a content management system.
+- PIR (×1): not an answer: Public Interest Registry, a domain registry operator rather than a CMS.
+- Peer-to-peer (×1): not an answer: A network architecture concept, not a content management system.
+- Perceptive Software (×1): not an answer: A company name rather than a named CMS product.
+- Percona (×1): not an answer: A database software company, not a content management system.
+- Percona Server (×1): not an answer: A MySQL-compatible database server, not a content management system.
+- Perl (×1): not an answer: A programming language, not a content management system.
+- Personalization management system (×1): not an answer: A generic category description, not a named product.
+- PhpWebLog (×1): not an answer: Unsure whether this is a documented named weblog or CMS, so not accepted.
+- PhpWiki (×1): not an answer: A wiki engine, which is excluded from the category.
+- Plesk (×1): not an answer: A web hosting control panel, which is excluded from the category.
+- PmWiki (×1): not an answer: A wiki engine, which is excluded from the category.
+- Porkbun (×1): not an answer: A domain registrar, not a content management system.
+- PostgreSQL (×1): not an answer: A relational database, not a content management system.
+- Preservation metadata (×1): not an answer: A digital archiving concept, not a named product.
+- Project Xanadu (×1): not an answer: A hypertext research project, not a content management system.
+- ProjectWise (×1): not an answer: An engineering document management tool, not a content management system.
+- Proprietary (×1): not an answer: A licensing category, not a named product.
+- Public Interest Registry (×1): not an answer: A domain registry organization, not a content management system.
+- Publication management software (×1): not an answer: A generic category description, not a named product.
+- Python (×1): not an answer: A programming language, not a CMS or website builder.
+- RDF (×1): not an answer: A data model standard, not a CMS or website builder.
+- Railo (×1): not an answer: A CFML application server, not a CMS or website builder.
+- Read more (×1): not an answer: A phrase, not a product name.
+- Records management (×1): not an answer: A discipline, not a named product.
+- Register.com (×1): not an answer: A domain registrar and hosting service, which are excluded.
+- Reply (×1): not an answer: An ordinary word, not a named CMS.
+- Ruby on Rails (×1): not an answer: A general web framework, which is excluded.
+- SPIDER (×1): not an answer: Not a recognised CMS or website builder.
+- SQL Azure (×1): not an answer: A cloud database service, not a CMS.
+- SQL CE (×1): not an answer: A embedded database engine, not a CMS.
+- SQL Server (×1): not an answer: A relational database, not a CMS.
+- SQL Server Express (×1): not an answer: A database edition, not a CMS.
+- SQLite (×1): not an answer: An embedded database, not a CMS.
+- Secure Electronic Delivery (×1): not an answer: A document delivery concept, not a CMS.
+- Self-hosting (×1): not an answer: A deployment practice, not a named product.
+- Sellerdeck (×1): **to the Inbox** as Sellerdeck (race): A UK ecommerce website builder product.
+- Sellerdeck eCommerce (×1): the model's name 'Sellerdeck' is **in the Inbox only: still rejected in play**: Another name for the Sellerdeck ecommerce website builder.
+- SharePoint (×1): **to the Inbox** as SharePoint (npe): Microsoft's content management and collaboration platform, widely used as a CMS.
+- Shopware Community Edition (×1): not an answer: Shopware is primarily an ecommerce platform rather than a CMS or website builder.
+- Sitefinity (×1): **to the Inbox** as Sitefinity (race): Progress Sitefinity is an enterprise content management system.
+- Smarty (×1): not an answer: A PHP template engine, not a CMS.
+- SoftSolutions (×1): not an answer: A document management system, not a CMS or website builder.
+- Static website generators (×1): not an answer: A category of static site generators, which are excluded.
+- Stfg (×1): not an answer: Not a recognised CMS or website builder.
+- Storyhunter (×1): not an answer: Storyhunter is a freelance journalism marketplace, not a CMS.
+- Strapi [ de (×1): the model's name 'Strapi' is already in the bank: Strapi is a real headless CMS; the trailing "[ de" is wiki-link residue.
+- Submission management system (×1): not an answer: A generic description, not a named product.
+- Supported databases (×1): not an answer: A wiki section heading, not a CMS.
+- Systems (×1): not an answer: A generic word, not a named CMS.
+- Systems science portal (×1): not an answer: A generic description, not a CMS.
+- TWiki (×1): not an answer: TWiki is a wiki engine, which the prompt excludes.
+- Talk (×1): not an answer: A generic word, not a named CMS.
+- Tcl (×1): not an answer: Tcl is a programming language, not a CMS.
+- Template:ContentBox Modular CMS version (×1): the model's name 'ContentBox' is already in the bank: ContentBox is a real modular CMS built on ColdBox; the rest is wiki template residue.
+- Template:Dotclear version (×1): the model's name 'Dotclear' is already in the bank: Dotclear is a real blog engine and CMS; the prefix is wiki template residue.
+- Template:EZ Platform version (×1): the model's name 'eZ Platform' is already in the bank: eZ Platform is a real CMS (now Ibexa); the prefix is wiki template residue.
+- Template:Enonic XP version (×1): the model's name 'Enonic XP' is already in the bank: Enonic XP is a real Java-based CMS; the prefix is wiki template residue.
+- Template:Grav (×1): the model's name 'Grav' is already in the bank: Grav is a real flat-file CMS; the prefix is wiki template residue.
+- Template:ImpressCMS version (×1): the model's name 'ImpressCMS' is already in the bank: ImpressCMS is a real CMS forked from XOOPS; the prefix is wiki template residue.
+- Template:Jamroom version (×1): the model's name 'Jamroom' is already in the bank: Jamroom is a real PHP CMS and community platform; the prefix is wiki template residue.
+- Template:NopCommerce version (×1): not an answer: nopCommerce is an e-commerce platform, not a CMS or blog engine.
+- Template:OpenCart version (×1): not an answer: OpenCart is an e-commerce platform, not a CMS or blog engine.
+- Template:ProcessWire version (×1): the model's name 'ProcessWire' is already in the bank: ProcessWire is a real CMS; the prefix is wiki template residue.
+- Terms of Use (×1): not an answer: A web page title, not a CMS.
+- The Elcom Platform (×1): not an answer: Not a recognised CMS or blog engine.
+- This list may not reflect recent changes (×1): not an answer: A wiki boilerplate notice, not a CMS.
+- TiddlyWiki (×1): not an answer: TiddlyWiki is a wiki, which the prompt excludes.
+- Tinderbox (×1): not an answer: Tinderbox is a personal knowledge and idea tool, not a CMS.
+- Top-level domain (×1): not an answer: A DNS concept, not a CMS.
+- Top-level domain registries (×1): not an answer: A generic category of domain registry operators, not a named CMS or website builder.
+- Traction TeamPage (×1): not an answer: I cannot confirm this as a named content management system or website builder.
+- Translation management system (×1): not an answer: A generic category of software, not a named product.
+- Tryton (×1): not an answer: Tryton is an ERP and business application platform, not a content management system.
+- Tucows (×1): not an answer: Tucows is a domain registrar and hosting company, not a content management system.
+- TypeScript (×1): not an answer: TypeScript is a programming language.
+- UK2 (×1): not an answer: UK2 is a web hosting company, which is excluded.
+- Umbraco Cloud (×1): not an answer: Umbraco Cloud is a hosting service, which is excluded; the Umbraco CMS itself is not named here.
+- Uniregistry (×1): not an answer: Uniregistry is a domain registry, not a content management system.
+- Usermin (×1): not an answer: Usermin is a web-based Unix user administration tool, not a content management system.
+- Verisign (×1): not an answer: Verisign is a domain registry operator, not a content management system.
+- Version control systems (×1): not an answer: A generic category of software, not a named product.
+- Vialect (×1): not an answer: I cannot confirm this as a named content management system or website builder.
+- Video hosting software (×1): not an answer: A generic category of software, not a named product.
+- Virtual (×1): not an answer: This is not a named content management system or website builder.
+- WWW (×1): not an answer: WWW refers to the World Wide Web, not a content management system.
+- Web application framework (×1): not an answer: A generic category, and general web frameworks are excluded.
+- Web cache (×1): not an answer: A generic category of software, not a content management system.
+- Web content (×1): not an answer: A generic term for content, not a named product.
+- Web content lifecycle (×1): not an answer: A generic process term, not a named product.
+- Web content management system (×1): not an answer: A generic category name, not a named product.
+- Web document (×1): not an answer: A generic term, not a named product.
+- Web hosting control panels (×1): not an answer: A generic category of hosting software, not a named CMS.
+- Web hosting service (×1): not an answer: A generic category, and hosting services are excluded.
+- Web server (×1): not an answer: A generic category of software, not a content management system.
+- Web tracking (×1): not an answer: A web analytics concept, not a content management system or website builder.
+- Web tracking Click tracking (×1): not an answer: A web analytics concept, not a content management system or website builder.
+- Web.com (×1): not an answer: A company name rather than a clearly named website builder product, so unsure.
+- Webcentral (×1): not an answer: Primarily a web hosting company, which is excluded.
+- Webmaster (×1): not an answer: A job title, not a named product.
+- Webmin (×1): not an answer: A web-based server administration tool, not a CMS or website builder.
+- Website governance (×1): not an answer: A generic management concept, not a named product.
+- Widget management systems (×1): not an answer: A generic category, not a named product.
+- Wiki software (×1): not an answer: A generic category, and wikis are excluded.
+- Wiki.js (×1): not an answer: A wiki engine, which is excluded.
+- WikiProject Computing (×1): not an answer: A Wikipedia editorial group, not a CMS.
+- WikiProject Lists (×1): not an answer: A Wikipedia editorial group, not a CMS.
+- WikiProject Software (×1): not an answer: A Wikipedia editorial group, not a CMS.
+- WikiProject Systems (×1): not an answer: A Wikipedia editorial group, not a CMS.
+- Wikimedia Foundation (×1): not an answer: An organisation, not a content management system.
+- Windows Live (×1): not an answer: A broad brand umbrella, not a specific CMS or blog engine, so unsure.
+- XML (×1): not an answer: A markup language, not a content management system.
+- XWiki (×1): not an answer: A wiki platform, which is excluded.
+- Xerox DocuShare (×1): not an answer: A document management system, not a website CMS.
+- Yoast SEO (×1): not an answer: A WordPress plugin, which is excluded.
+- Zope (×1): not an answer: Primarily an application server and web framework, which is excluded, so unsure.
+- Zotonic (×1): **to the Inbox** as Zotonic (race): A real Erlang-based content management system, though fairly obscure.
+- auDA (×1): not an answer: The Australian domain name authority, not a content management system.
+- cPanel (×1): not an answer: A hosting control panel, which is excluded.
+- comparison (×1): not an answer: A generic word, not a named product.
+- de (×1): not an answer: Not a content management system, website builder, or blog engine.
+- dotCMS Cloud [ 137 ] (×1): the model's name 'dotCMS' is already in the bank: dotCMS is a real CMS; the "Cloud" hosting tier and bracketed number are ignored.
+- dotCMS Cloud [ 156 ] (×1): the model's name 'dotCMS' is already in the bank: dotCMS is a real CMS; the "Cloud" hosting tier and bracketed number are ignored.
+- free (×1): not an answer: A licensing term, not a named CMS.
+- freeware (×1): not an answer: A software licensing category, not a named CMS.
+- i-MSCP (×1): not an answer: A web hosting control panel, which is a hosting service tool rather than a CMS.
+- list (×1): not an answer: A generic word, not a named CMS.
+- list pages on Wikipedia (×1): not an answer: A task description, not a named CMS.
+- mod_perl (×1): not an answer: An Apache module for Perl, not a CMS or website builder.
+- nopCommerce (×1): not an answer: A real product, but an e-commerce platform rather than a CMS, website builder, or blog engine.
+- phpWebLog (×1): **to the Inbox** as phpWebLog (heisenbug): phpWebLog is a real PHP-based weblog (blog engine) package.
+- proprietary (×1): not an answer: A licensing term, not a named CMS.
+- registrars (×1): not an answer: Domain registrars are hosting-adjacent services, not CMSs.

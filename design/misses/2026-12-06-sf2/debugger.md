@@ -1,0 +1,211 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## debugger · Name a debugger
+- A86 · ×1
+- AIX · ×1
+- AQtime · ×1
+- ASD · ×1
+- ATDD · ×1
+- Absoft · ×1
+- Advanced Debugger · ×1
+- Ahead-of-time · ×1
+- Allinea's DDT · ×1
+- Allocator · ×1
+- Andrew Koenig · ×1
+- Android Runtime · ×1
+- Apache License · ×1
+- Assembler · ×1
+- Atmel AVR · ×1
+- BDD · ×1
+- BDM · ×1
+- Bcheck · ×1
+- Blue Gene · ×1
+- Bmon · ×1
+- BoundsChecker · ×1
+- Buffer overflow · ×1
+- Bytecode · ×1
+- C# · ×1
+- C++ · ×1
+- CCO · ×1
+- CD · ×1
+- CDDL · ×1
+- CI · ×1
+- CICS · ×1
+- CMMI · ×1
+- COBOL · ×1
+- CPU design · ×1
+- CPython · ×1
+- CRC Press · ×1
+- Clang · ×1
+- Code · ×1
+- Code::Blocks · ×1
+- CodeLite · ×1
+- CodeXL · ×1
+- Comparison of debuggers · ×1
+- Compile time · ×1
+- Compiler · ×1
+- Constructors · ×1
+- Core dump · ×1
+- DAD · ×1
+- DBGp · ×1
+- DSDM · ×1
+- DTrace · ×1
+- Daikon · ×1
+- Data modeling · ×1
+- Debug_new · ×1
+- Debugger · ×1
+- Debugging data formats · ×1
+- Deleaker · ×1
+- Demand paging · ×1
+- Destructors · ×1
+- Dprobes · ×1
+- Dr. Memory · ×1
+- Dragonfly · ×1
+- Dynamic Debugging Technique · ×1
+- DynamoRIO · ×1
+- Eclipse · ×1
+- Eclipse Che · ×1
+- Electric Fence · ×1
+- Emacs · ×1
+- Eric · ×1
+- Executable · ×1
+- Execution · ×1
+- FDD · ×1
+- Finalizer · ×1
+- Fragmentation · ×1
+- Free memory debuggers · ×1
+- GNU · ×1
+- GNU Project · ×1
+- GPL · ×1
+- GUI builder · ×1
+- Garbage · ×1
+- Hardware · ×1
+- Hoard · ×1
+- IDE · ×1
+- IEEE standards · ×1
+- IID · ×1
+- IKARUS · ×1
+- IREB · ×1
+- ISBN · ×1
+- ISC License · ×1
+- ITIL · ×1
+- Instruction set simulator · ×1
+- Instruments · ×1
+- Insure++ · ×1
+- Intel Advisor · ×1
+- Intel Inspector · ×1
+- Interactive Disassembler · ×1
+- Interpreter · ×1
+- Issues · ×1
+- JEB decompiler · ×1
+- JSTOR · ×1
+- JTAG · ×1
+- Java Platform Debugger Architecture · ×1
+- Jinx · ×1
+- Just-in-time · ×1
+- Kernel debugger · ×1
+- LLVM · ×1
+- LLVM and Clang · ×1
+- LTTng · ×1
+- Language · ×1
+- Linking · ×1
+- List of assembly software and tools · ×1
+- List of debuggers · ×1
+- Ltrace · ×1
+- LuaJIT · ×1
+- MDE · ×1
+- MSF · ×1
+- MTuner · ×1
+- Machine code · ×1
+- Manual · ×1
+- Manual means · ×1
+- Memcheck · ×1
+- Memory debugger · ×1
+- Memory leak · ×1
+- Memory paging · ×1
+- Memory pool · ×1
+- Memwatch · ×1
+- Meta-tracing · ×1
+- Microcode · ×1
+- Microsoft Script Editor · ×1
+- Mono · ×1
+- Mozilla · ×1
+- NET · ×1
+- Name · ×1
+- Node.js · ×1
+- OMG · ×1
+- OS · ×1
+- Object code · ×1
+- Objective-C · ×1
+- On-line Debugging Tool · ×1
+- Other · ×1
+- PL/1 · ×1
+- PMBOK · ×1
+- PP · ×1
+- PSP · ×1
+- Packet analyzer · ×1
+- Padre · ×1
+- Page table · ×1
+- Parasoft Insure++ · ×1
+- Precompilation · ×1
+- ProbeVue · ×1
+- Profiling · ×1
+- Proprietary · ×1
+- Protected mode · ×1
+- PurifyPlus · ×1
+- PyPy · ×1
+- Qt Creator · ×1
+- RAD · ×1
+- RUP · ×1
+- Radare2 · ×1
+- Rational Purify · ×1
+- Real mode · ×1
+- Recompilation · ×1
+- Record and replay debugging · ×1
+- Runtime system · ×1
+- SBE · ×1
+- SEGGER · ×1
+- SEMAT · ×1
+- SWEBOK · ×1
+- Safety · ×1
+- Segmentation · ×1
+- Seventh Edition UNIX · ×1
+- Simics · ×1
+- SlickEdit · ×1
+- Source code · ×1
+- Stack overflow · ×1
+- Strace · ×1
+- Swift · ×1
+- SystemTap · ×1
+- TDD · ×1
+- TSP · ×1
+- The Portland Group · ×1
+- This list may not reflect recent changes · ×1
+- Time travel debugging · ×1
+- Trace vector decoder · ×1
+- Translation · ×1
+- Types of code · ×1
+- UML modeling · ×1
+- UP · ×1
+- Undo LiveRecorder · ×1
+- Unix-like · ×1
+- User experience · ×1
+- V8 and Node.js · ×1
+- VB Watch · ×1
+- Valgrind · ×1
+- Virtual machine · ×1
+- Virtual memory · ×1
+- Visual Studio Debugger · ×1
+- VisualVM · ×1
+- Weak reference · ×1
+- XP · ×1
+- Xcode · ×1
+- Zend Engine · ×1
+- books · ×1
+- classic Mac OS · ×1
+- news · ×1
+- relate · ×1
+- removed · ×1
+- scholar · ×1
+- testing · ×1
+- the LLVM Project · ×1

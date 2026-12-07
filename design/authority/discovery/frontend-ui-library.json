@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
+   "why": "Wikipedia table of front-end frameworks that rely heavily on JavaScript, with version, size, license and source language for each"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_JavaScript_libraries",
+   "why": "Wikipedia list of notable JavaScript libraries. Older copies sort them into categories such as GUI/widget and web-application (MVC/MVVM), and the list includes Angular, AngularJS, Dojo, Ext JS, Polymer, OpenUI5, jQWidgets and Backbone.js. The page also lists non-UI libraries, so the script will need to filter them out"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:JavaScript_web_frameworks",
+   "why": "Wikipedia category index of JavaScript web frameworks, including historical ones"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Ajax_frameworks",
+   "why": "Wikipedia list of older Ajax and JavaScript UI frameworks (e.g. Dojo, YUI, Ext JS, Prototype/script.aculo.us, MooTools)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_rich_web_application_frameworks",
+   "why": "Wikipedia list of rich web application frameworks, covering historical browser UI toolkits"
+  },
+  {
+   "url": "https://github.com/jaywcjlove/awesome-uikit",
+   "why": "Maintained GitHub list of JS UI frameworks, component libraries and web component kits for React, Vue, Angular and others"
+  }
+ ]
+}

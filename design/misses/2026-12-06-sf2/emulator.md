@@ -1,0 +1,759 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## emulator · Name an emulator
+- +2A · ×1
+- 128K · ×1
+- 26-bit · ×1
+- 6502Em · ×1
+- 65C12 · ×1
+- 65Host · ×1
+- A-Max · ×1
+- A/UX · ×1
+- A310Emu · ×1
+- A64 · ×1
+- A7000 · ×1
+- A8E · ×1
+- AArch64 · ×1
+- ACE · ×1
+- API · ×1
+- ARM · ×1
+- ARM AArch64 · ×1
+- ARM processor · ×1
+- ARMulator · ×1
+- AT · ×1
+- ATM Turbo · ×1
+- Acorn A7000 · ×1
+- Acorn Atom · ×1
+- Acorn Electron · ×1
+- Acorn-Pattenden · ×1
+- Adobe Flash · ×1
+- Aemulor · ×1
+- Aeon · ×1
+- Agat Emulator · ×1
+- AlphaServer · ×1
+- AlphaStation · ×1
+- AlphaVM · ×1
+- Altair 8800 · ×1
+- Altirra · ×1
+- Amazon ECS · ×1
+- AmeDS · ×1
+- Amiga · ×1
+- AmigaOS · ×1
+- Amstrad CPC · ×1
+- Amstrad Plus · ×1
+- Android · ×1
+- Android Linux · ×1
+- Android Studio · ×1
+- Android-x86 · ×1
+- Apache · ×1
+- Apple /// · ×1
+- Apple II · ×1
+- Apple II+ · ×1
+- Apple IIGS · ×1
+- Apple IIc · ×1
+- Apple IIe · ×1
+- Apple Lisa · ×1
+- Apple silicon · ×1
+- AppleIIGo · ×1
+- AppleWin · ×1
+- Appler · ×1
+- Application · ×1
+- Apptainer · ×1
+- ArcEm · ×1
+- Arcade · ×1
+- ArchiEmu · ×1
+- Archie · ×1
+- Arculator · ×1
+- Arnold · ×1
+- Artifex · ×1
+- Atari 2600 · ×1
+- Atari 5200 · ×1
+- Atari Falcon · ×1
+- Atari ST · ×1
+- Atari TT · ×1
+- Atari800 DC · ×1
+- Atari800 PSP · ×1
+- Atari800MacX · ×1
+- AtariXLBox · ×1
+- Athlon 64 · ×1
+- Atomulator · ×1
+- Avanti · ×1
+- Azimuth · ×1
+- B-Em · ×1
+- BBC Master · ×1
+- BBC Master 128 · ×1
+- BBC Micro · ×1
+- BSD · ×1
+- BSL · ×1
+- Bash · ×1
+- BeOS · ×1
+- BeebEm · ×1
+- BeebInC · ×1
+- BeebIt · ×1
+- BeebItJ · ×1
+- Beebdroid · ×1
+- Beebjit · ×1
+- BlueStacks · ×1
+- BrandZ · ×1
+- Burroughs B5500 · ×1
+- C++ · ×1
+- C-- Sphinx · ×1
+- C64 Mister · ×1
+- C64S · ×1
+- CBM-II · ×1
+- CCS64 · ×1
+- CDC 6000 series · ×1
+- CDC Cyber · ×1
+- CP/CMS · ×1
+- CPC++ · ×1
+- CPCBox · ×1
+- CPCDroid · ×1
+- CPCE · ×1
+- CPCemu · ×1
+- Catakig · ×1
+- Ceedo · ×1
+- Charon TB · ×1
+- Charon-AXP · ×1
+- Charon-AXP/SMA · ×1
+- Charon-SSP/E450 · ×1
+- Charon-VAX · ×1
+- Classic99 · ×1
+- Clock Signal · ×1
+- Cobalt Qube · ×1
+- CocoaMSX · ×1
+- ColecoVision · ×1
+- Commercial · ×1
+- Commodore 116 · ×1
+- Commodore 128 · ×1
+- Commodore 16 · ×1
+- Commodore 64 · ×1
+- Commodore PET · ×1
+- Consolatoric · ×1
+- CrocoDS · ×1
+- Cromemco Z-1 · ×1
+- Cross platform · ×1
+- Cross-Platform · ×1
+- Cross-platform · ×1
+- Cygwin · ×1
+- DCMOTO · ×1
+- DECstation · ×1
+- DOS · ×1
+- DPS8M · ×1
+- DS85 · ×1
+- DSP-emulator · ×1
+- DSoric · ×1
+- Dalvik · ×1
+- Darling · ×1
+- Delta · ×1
+- Desktop · ×1
+- Desktop Cyber · ×1
+- Dingoo · ×1
+- Dioscuri · ×1
+- Distrobox · ×1
+- Docker · ×1
+- Dragon 32/64 · ×1
+- Dragon's Lair · ×1
+- Dreamcast · ×1
+- DuckStation · ×1
+- E-UAE · ×1
+- EM400 · ×1
+- EMF Jupiter Ace · ×1
+- EMUAPC · ×1
+- EMUZ · ×1
+- EP128Emu · ×1
+- EP32 · ×1
+- ES40 Emulator · ×1
+- ESA/390 · ×1
+- EX68 · ×1
+- EightyOne · ×1
+- ElectrEm · ×1
+- ElkJS · ×1
+- Elkulator · ×1
+- Emu48 · ×1
+- EmuZWin · ×1
+- Emulator · ×1
+- Emulators · ×1
+- Enter · ×1
+- Enterprise · ×1
+- Ersatz-11 · ×1
+- EstyJs · ×1
+- Ethernet VPN · ×1
+- Euphoric · ×1
+- Executor · ×1
+- Extreme · ×1
+- FBZX · ×1
+- FC64 · ×1
+- FS-UAE · ×1
+- FX!32 · ×1
+- Fake86 · ×1
+- Falcon · ×1
+- Family Computer Emulator · ×1
+- Firebird Emu · ×1
+- Flappy 64 · ×1
+- Forever? · ×1
+- FreeAXP · ×1
+- FreeBSD · ×1
+- FreeBSD jail · ×1
+- FreeBee · ×1
+- Freeware · ×1
+- FrodoDS · ×1
+- Fuse PSP · ×1
+- Fusion · ×1
+- GE-200 series · ×1
+- GE-600 series · ×1
+- GP2X · ×1
+- GP32 · ×1
+- GPL · ×1
+- GPL3 · ×1
+- GPLv2 · ×1
+- GPLv3 · ×1
+- GPLv3+ · ×1
+- GSPlus · ×1
+- GTK · ×1
+- GX4000 · ×1
+- GXemul · ×1
+- Game Boy · ×1
+- Game Boy Advance · ×1
+- Game Boy Color · ×1
+- GameCube · ×1
+- Ganeti · ×1
+- Gemulator · ×1
+- Genymotion · ×1
+- George 3 · ×1
+- Ghostscript · ×1
+- Giftware · ×1
+- GitHub · ×1
+- Gizmondo · ×1
+- Go · ×1
+- GoSpeccy · ×1
+- Haiku · ×1
+- Handheld · ×1
+- Hardware · ×1
+- Hewlett-Packard · ×1
+- Hob · ×1
+- Horizon · ×1
+- Hosted · ×1
+- Hoxs64 · ×1
+- Hyper-V · ×1
+- Hyper64 · ×1
+- IBM · ×1
+- IBM PCjr · ×1
+- IBM mainframe · ×1
+- ICL 1900 series · ×1
+- IDLE · ×1
+- Independent · ×1
+- InstallFree · ×1
+- Intel 80186 · ×1
+- JACE · ×1
+- JSSpeccy · ×1
+- JSTOR · ×1
+- JSpeccy · ×1
+- JVM · ×1
+- JX-Speccy · ×1
+- Jac64 · ×1
+- Java · ×1
+- Java Applet · ×1
+- Java applet · ×1
+- Java/Scala · ×1
+- JavaCPC · ×1
+- JavaScript · ×1
+- Jbeeb · ×1
+- JsDOSBox · ×1
+- Jupiter Ace · ×1
+- KEGS · ×1
+- KLH10 · ×1
+- KVM · ×1
+- KVM oVirt · ×1
+- Kay 1024 · ×1
+- Kernal64 · ×1
+- Kubernetes · ×1
+- KytyPS5 · ×1
+- LDPlayer [ 10 ] · ×1
+- LGPL · ×1
+- LXC · ×1
+- LeapDroid · ×1
+- Learn how and when to remove this message · ×1
+- LinApple · ×1
+- Linux · ×1
+- Linux 64-bit · ×1
+- Linux-VServer · ×1
+- LisaEm · ×1
+- List of Nintendo video game console emulators · ×1
+- List of Sony video game console emulators · ×1
+- List of computer system emulators · ×1
+- List of emulators · ×1
+- List of video game console emulators · ×1
+- Lua · ×1
+- LynxSecure · ×1
+- M88 · ×1
+- MAce · ×1
+- MEmu · ×1
+- MEmu [ 8 ] · ×1
+- MIPS · ×1
+- MIT · ×1
+- MIT License · ×1
+- MMX · ×1
+- MS-DOS · ×1
+- MS-PL · ×1
+- MSKISS · ×1
+- MSX · ×1
+- MSX Emulator · ×1
+- MSX TurboR · ×1
+- MSX1 · ×1
+- MSX2 · ×1
+- MSX2+ · ×1
+- MZ-800 Emulator · ×1
+- MZ-80B Emulator · ×1
+- Mac OS X · ×1
+- MacCPC · ×1
+- Macintosh · ×1
+- Macintosh 128k · ×1
+- Macintosh 512Ke · ×1
+- Macintosh 512k · ×1
+- Macintosh 512ke · ×1
+- Macintosh II · ×1
+- Macintosh IIcx · ×1
+- Macintosh IIx · ×1
+- Macintosh LC · ×1
+- Macintosh LC II · ×1
+- Macintosh Plus · ×1
+- Macintosh SE · ×1
+- Macintosh SE/30 · ×1
+- MagiC64 · ×1
+- Main article · ×1
+- MartyPC · ×1
+- Master System · ×1
+- Matra Alice · ×1
+- Mattel Aquarius · ×1
+- MiSTer · ×1
+- Micro64 · ×1
+- MicroBee · ×1
+- Microsoft App-V · ×1
+- Minus4 · ×1
+- MobileZX · ×1
+- Mocha · ×1
+- Model-B · ×1
+- MorphOS · ×1
+- Motorola 680x0 · ×1
+- Motorola 88000 · ×1
+- Multi · ×1
+- Mupen64Plus [ 2 ] · ×1
+- MySQL · ×1
+- MyUAE · ×1
+- Mz800em · ×1
+- NAAE · ×1
+- NEC · ×1
+- NES · ×1
+- NES Classic Edition · ×1
+- NES/Famicom · ×1
+- NET Framework · ×1
+- NLMSX · ×1
+- NO$CPC · ×1
+- NO$MSX · ×1
+- NO$ZX81 · ×1
+- NVGRE · ×1
+- NaClBox · ×1
+- Nanowasp · ×1
+- Native · ×1
+- NeXTSTEP · ×1
+- NeXTStep · ×1
+- Neko Project II · ×1
+- NeoCD · ×1
+- Network · ×1
+- Nintendo · ×1
+- Nintendo Classics · ×1
+- Nintendo DS · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo Switch emulation · ×1
+- Nintendo Wii · ×1
+- Nonpareil · ×1
+- Nox App Player · ×1
+- NoxPlayer · ×1
+- OS X Lion · ×1
+- OS X Yosemite · ×1
+- OS containers · ×1
+- OVPsim · ×1
+- Omnissa Horizon · ×1
+- Open source · ×1
+- Open vSwitch · ×1
+- OpenEmu · ×1
+- OpenEmulator · ×1
+- OpenShift · ×1
+- OpenVZ · ×1
+- Opteron · ×1
+- Orchestration · ×1
+- Oric · ×1
+- Oric 1/Atmos · ×1
+- Oric Atmos · ×1
+- Oric computers · ×1
+- Oricutron · ×1
+- Owl · ×1
+- PC-8800 series · ×1
+- PC-9800 series · ×1
+- PC64Dos · ×1
+- PC64Win · ×1
+- PCE/atarist · ×1
+- PCE/ibmpc · ×1
+- PCE/macplus · ×1
+- PCgems · ×1
+- PCjs · ×1
+- PERQ · ×1
+- PERQemu · ×1
+- PHP · ×1
+- POSIX · ×1
+- PSP · ×1
+- PSPMO5 · ×1
+- PSPSIM · ×1
+- PSPTHOM · ×1
+- PSPVice · ×1
+- PSPX48 · ×1
+- PSPXTI · ×1
+- PSPZX81 · ×1
+- PSVita · ×1
+- PacifiST · ×1
+- Packet Tracer · ×1
+- PalmApple · ×1
+- PalmUAE · ×1
+- Pandora · ×1
+- Parallels · ×1
+- Payware · ×1
+- Pentagon · ×1
+- Pentium · ×1
+- Perl · ×1
+- PersonalAlpha · ×1
+- Pfau Zeh · ×1
+- Phoebe · ×1
+- PikeOS · ×1
+- PlayOnLinux · ×1
+- PlayStation · ×1
+- PlayStation Classic · ×1
+- PlayStation Portable · ×1
+- PlayStation Vita · ×1
+- Player · ×1
+- Plus/4 · ×1
+- Pocket PC · ×1
+- PocketDOS · ×1
+- PocketOric · ×1
+- PocketUAE · ×1
+- Podman · ×1
+- Pokey · ×1
+- PokeyDS · ×1
+- Pom1 · ×1
+- PortableApps · ×1
+- PostScript · ×1
+- PostgreSQL · ×1
+- Power Mac G4 · ×1
+- Power Macintosh · ×1
+- Power20 · ×1
+- PowerMac · ×1
+- PowerPC · ×1
+- PowerShell · ×1
+- Profi · ×1
+- Proprietary · ×1
+- Proxmox VE · ×1
+- Public Domain · ×1
+- Python · ×1
+- Q-emuLator · ×1
+- QLay2 · ×1
+- QNX · ×1
+- QPL · ×1
+- Qaop/JS · ×1
+- Qaop/Java · ×1
+- Qt · ×1
+- RISC-V · ×1
+- Rainbow · ×1
+- Raspberry Pi · ×1
+- RealSpectrum · ×1
+- Red Squirrel · ×1
+- RetroArch · ×1
+- Riscose · ×1
+- Roland · ×1
+- Roland Emulator · ×1
+- Rosetta · ×1
+- Rosetta 2 · ×1
+- Router Sim · ×1
+- RuMSX · ×1
+- Rump kernel · ×1
+- SAM Coupé · ×1
+- SDLTRS · ×1
+- SE · ×1
+- SIMMON · ×1
+- SNES/Super Famicom · ×1
+- SPARCserver · ×1
+- SPARCstation · ×1
+- SPARCstation 2 · ×1
+- SPARCstation 20 · ×1
+- SPC/AT · ×1
+- SPC/AT Emulator · ×1
+- SPIM · ×1
+- STE · ×1
+- STEEm · ×1
+- STEEm SSE · ×1
+- STonX · ×1
+- SainT · ×1
+- Sara · ×1
+- Scorpion ZS-256 · ×1
+- Sega SG-1000 · ×1
+- Shareware · ×1
+- Sharp 80 · ×1
+- Sharp MZ · ×1
+- Sharp MZ-800 · ×1
+- Sharp MZ-80B · ×1
+- Shoebill · ×1
+- SimNow · ×1
+- Simics · ×1
+- Sinclair QL · ×1
+- Sinclair ZX80 · ×1
+- Sinclair ZX81 · ×1
+- SmartOS · ×1
+- Snow · ×1
+- SoftMac XP · ×1
+- Sony · ×1
+- Sony PSP · ×1
+- Space Ace · ×1
+- Speccy · ×1
+- SpeccyDS · ×1
+- Specialized · ×1
+- Spectacol · ×1
+- SunOS · ×1
+- Super NES Classic Edition · ×1
+- Sweet16 · ×1
+- Switch · ×1
+- Symbian S60 · ×1
+- System/360 · ×1
+- System/370 · ×1
+- TC2048 · ×1
+- TC2068 · ×1
+- TI-89 · ×1
+- TI-92 · ×1
+- TI-980 · ×1
+- TI-990 · ×1
+- TI-nspire CAS · ×1
+- TME · ×1
+- TMSX · ×1
+- TR-DOS · ×1
+- TRS-80 · ×1
+- TRS32 · ×1
+- Tand-Em · ×1
+- Tandy 1000 · ×1
+- Tcl · ×1
+- Telestrat · ×1
+- Teo · ×1
+- Thom · ×1
+- ThomDS · ×1
+- Thomson MO5 · ×1
+- Thomson TO7 · ×1
+- Thomson TO8 · ×1
+- Ti994w · ×1
+- TiEmu · ×1
+- TilEm · ×1
+- Tk · ×1
+- Tools · ×1
+- Turbo · ×1
+- UAE4All · ×1
+- UNIX · ×1
+- UTM · ×1
+- UltraSPARC · ×1
+- Unix · ×1
+- Unix-like · ×1
+- UnrealSpeccy · ×1
+- User-mode Linux · ×1
+- VARCem · ×1
+- VB81 · ×1
+- VIC-20 · ×1
+- VMachine · ×1
+- VMware ESXi · ×1
+- VMware Fusion · ×1
+- VMware Server · ×1
+- VMware ThinApp · ×1
+- VMware vSphere · ×1
+- VVM · ×1
+- Vcc · ×1
+- Video game console emulator · ×1
+- Video games portal · ×1
+- Virt-manager · ×1
+- Virtu · ×1
+- Virtual A5000 · ×1
+- Virtual CPC · ×1
+- Virtual Iron · ×1
+- Virtual MC-10 · ×1
+- Virtual T · ×1
+- Virtual TI · ×1
+- Virtual ] [ · ×1
+- Virtual machine · ×1
+- VirtualBox · ×1
+- VirtualC64 · ×1
+- VirtualRPC · ×1
+- VirtualXT · ×1
+- Virtualization · ×1
+- Virtuozzo · ×1
+- Voyage 200 · ×1
+- WINE · ×1
+- Wabbitemu · ×1
+- Warajevo · ×1
+- WarpUP · ×1
+- Web browser · ×1
+- WebMSX · ×1
+- Wii · ×1
+- WiiApple · ×1
+- WiiXL · ×1
+- Wiituka · ×1
+- Win4Lin · ×1
+- Win994a · ×1
+- WinAPE · ×1
+- WinCPC · ×1
+- WinEMU · ×1
+- WinSTon · ×1
+- WinX68k · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 64-bit · ×1
+- Windows CE · ×1
+- Windows Mobile · ×1
+- Windows Phone · ×1
+- Wine · ×1
+- X Window System · ×1
+- X.Org Server · ×1
+- X128 · ×1
+- X68000 · ×1
+- X88000 · ×1
+- XCP-ng · ×1
+- XGS · ×1
+- XGS-DOS · ×1
+- XGS/32 · ×1
+- XL-it! · ×1
+- XNACPC · ×1
+- XT · ×1
+- XTender · ×1
+- Xbeeb · ×1
+- Xbox · ×1
+- Xcpc · ×1
+- Xen · ×1
+- Xen XenServer · ×1
+- XenServer · ×1
+- Xeuphoric · ×1
+- Xformer [ 15 ] · ×1
+- YAPE · ×1
+- Z.com · ×1
+- Z64K · ×1
+- Z80Stealth · ×1
+- Z80pack · ×1
+- ZEsarUX · ×1
+- ZX · ×1
+- ZX Spectrum · ×1
+- ZX Spectrum 16K · ×1
+- ZX Spectrum 48 · ×1
+- ZX Spectrum 48K · ×1
+- ZX80 · ×1
+- ZX80 Emulator · ×1
+- ZX81 · ×1
+- ZXDS · ×1
+- ZeroVM · ×1
+- aarch64 · ×1
+- all · ×1
+- blastem · ×1
+- blueMSX · ×1
+- books · ×1
+- bookworm · ×1
+- bullseye · ×1
+- classic Mac OS · ×1
+- clones · ×1
+- core8 · ×1
+- dansk · ×1
+- debian-games · ×1
+- depends · ×1
+- eBPF · ×1
+- eVAX · ×1
+- ec64 · ×1
+- ee9 · ×1
+- efp · ×1
+- em1900 · ×1
+- emuStudio · ×1
+- enhances · ×1
+- fMSX · ×1
+- fMSX PSP · ×1
+- forky · ×1
+- français · ×1
+- fs-uae-arcade · ×1
+- g3ee · ×1
+- gVisor · ×1
+- games-arcade · ×1
+- games-board · ×1
+- games-card · ×1
+- games-chess · ×1
+- games-platform · ×1
+- games-racing · ×1
+- games-rpg · ×1
+- games-simulation · ×1
+- games-sport · ×1
+- games-strategy · ×1
+- games-tasks · ×1
+- games-tetris · ×1
+- iOS · ×1
+- iPadOS · ×1
+- iPhone · ×1
+- jBacteria · ×1
+- jDosbox · ×1
+- jsAtom · ×1
+- jsMSX · ×1
+- jsTIfied · ×1
+- jsbeeb · ×1
+- kat5200 · ×1
+- kx10 · ×1
+- m48+ · ×1
+- macOS · ×1
+- macOS Mojave · ×1
+- macOS Tahoe · ×1
+- magyar · ×1
+- mednaffe · ×1
+- meisei · ×1
+- metapackages · ×1
+- mgba-sdl · ×1
+- microM8 · ×1
+- msxDS · ×1
+- mupen64plus-ui-console · ×1
+- news · ×1
+- oVirt · ×1
+- osmose-emulator · ×1
+- paraMSX · ×1
+- paskal · ×1
+- pcsxr · ×1
+- polski · ×1
+- pomDS · ×1
+- rCC64 · ×1
+- rMSX · ×1
+- recommends · ×1
+- removed · ×1
+- retroarch · ×1
+- s390x · ×1
+- s709 · ×1
+- scam · ×1
+- scholar · ×1
+- sid · ×1
+- sim980 · ×1
+- sim990 · ×1
+- sims · ×1
+- slovensky · ×1
+- suggests · ×1
+- suomi · ×1
+- svenska · ×1
+- sz81 · ×1
+- touchHLE · ×1
+- touchHLE [ 1 ] · ×1
+- touchHLE [ 12 ] · ×1
+- trademark · ×1
+- trixie · ×1
+- ts10 · ×1
+- uBee512 · ×1
+- vCloud · ×1
+- vMac · ×1
+- vtAlpha · ×1
+- vtVAX · ×1
+- wine · ×1
+- x86-16 · ×1
+- x86-64 PC · ×1
+- xAce · ×1
+- z/Architecture · ×1
+- z/VM · ×1
+- z81 · ×1
+- zzace · ×1

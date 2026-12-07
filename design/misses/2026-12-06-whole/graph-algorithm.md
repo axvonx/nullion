@@ -1,0 +1,1684 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## graph-algorithm · Name a graph algorithm
+- 0-1 knapsack problem · ×1
+- 0-based indexing · ×1
+- 1-based indexing · ×1
+- 2-choice hashing · ×1
+- 3Dc · ×1
+- A hybrid BFGS-Like method · ×1
+- A hybrid HS–LS conjugate · ×1
+- A* Algorithm · ×1
+- ADT · ×1
+- AKS primality test · ×1
+- ANSI · ×1
+- Abstract algebra · ×1
+- Ackerman's function · ×1
+- Ackermann's function · ×1
+- Ackermann-Peter function · ×1
+- Actor-critic algorithm · ×1
+- AdaBoost · ×1
+- Adaptive Huffman coding · ×1
+- Adaptive histogram equalization · ×1
+- Adaptive replacement cache · ×1
+- Adaptive-additive algorithm · ×1
+- Addition-chain exponentiation · ×1
+- Adler-32 · ×1
+- Advanced Encryption Standard · ×1
+- Advanced Interface · ×1
+- Advanced Interfaces · ×1
+- Aharonov–Jones–Landau algorithm · ×1
+- Aho–Corasick string matching algorithm · ×1
+- Algorithm engineering · ×1
+- Algorithms · ×1
+- Algorithms and algorithmic paradigms · ×1
+- Algorithms for Recovery and Isolation Exploiting Semantics · ×1
+- Algorithms for calculating variance · ×1
+- Almeida–Pineda recurrent backpropagation · ×1
+- Alpha Skip Search algorithm · ×1
+- Alpha max plus beta min algorithm · ×1
+- AlphaDev · ×1
+- AlphaEvolve · ×1
+- AlphaGo · ×1
+- AlphaTensor · ×1
+- AlphaZero · ×1
+- Alpha–beta pruning · ×1
+- Alternating decision tree · ×1
+- Ambient occlusion · ×1
+- American flag sort · ×1
+- Amplitude amplification · ×1
+- Ant colony optimization · ×1
+- Ant colony optimization algorithms · ×1
+- Aperiodic graph · ×1
+- Apostolico-Giancarlo algorithm · ×1
+- Approximate counting algorithm · ×1
+- Apriori algorithm · ×1
+- Argon2 · ×1
+- Arithmetic coding · ×1
+- Arnoldi iteration · ×1
+- Aromaticity · ×1
+- Array · ×1
+- Artificial intelligence algorithms · ×1
+- Association learning · ×1
+- Association rule learning · ×1
+- Associative array · ×1
+- Assortativity · ×1
+- Asteroidal · ×1
+- Asteroidal is_at_free · ×1
+- Asymmetric · ×1
+- Attracting components · ×1
+- Audio · ×1
+- Automated reasoning · ×1
+- Average neighbor degree · ×1
+- Average-linkage clustering · ×1
+- B* · ×1
+- B-splines · ×1
+- BB · ×1
+- BDD · ×1
+- BKP · ×1
+- BLAKE · ×1
+- BP · ×1
+- BPP · ×1
+- BSS · ×1
+- BWT · ×1
+- Baby-step giant-step · ×1
+- Backends · ×1
+- Backpropagation · ×1
+- Backtracking · ×1
+- Backward Euler method · ×1
+- Backward chaining · ×1
+- Bailey–Borwein–Plouffe formula · ×1
+- Banker's algorithm · ×1
+- Barabási–Albert model · ×1
+- Barnes–Hut simulation · ×1
+- Basic Local Alignment Search Tool · ×1
+- Basic functions · ×1
+- Baum Welch algorithm · ×1
+- Baum–Welch algorithm · ×1
+- Bayesian optimization · ×1
+- Bayesian statistics · ×1
+- Beam search · ×1
+- Belief propagation · ×1
+- Benson's algorithm · ×1
+- Bentley–Ottmann algorithm · ×1
+- Berkeley algorithm · ×1
+- Berlekamp's root finding algorithm · ×1
+- Berlekamp–Massey algorithm · ×1
+- Bernstein–Vazirani algorithm · ×1
+- Best-first search · ×1
+- Bianconi–Barabási model · ×1
+- Biconjugate gradient method · ×1
+- Biconnected components · ×1
+- Bicubic interpolation · ×1
+- Bilinear interpolation · ×1
+- Binary GCD algorithm · ×1
+- Binary search algorithm · ×1
+- Binary search tree · ×1
+- Binary space partitioning · ×1
+- Binary splitting · ×1
+- Bio-inspired methods · ×1
+- Bioinformatics · ×1
+- Biosciences · ×1
+- Bipartite · ×1
+- Bipartitions · ×1
+- Birkhoff interpolation · ×1
+- Bisection method · ×1
+- Blind deconvolution · ×1
+- Block Truncation Coding · ×1
+- Block nested loop · ×1
+- Bluestein's FFT algorithm · ×1
+- Bogosort · ×1
+- Bond Sequential Search · ×1
+- Boolean function · ×1
+- Boolean satisfiability problem · ×1
+- BooleanAlgebra · ×1
+- Boosting · ×1
+- Bootstrap aggregating · ×1
+- Borwein's algorithm · ×1
+- Bottleneck traveling salesman problem · ×1
+- Boundary · ×1
+- Boundary edge_boundary · ×1
+- Bowyer–Watson algorithm · ×1
+- Boyer–Moore string-search algorithm · ×1
+- Boyer–Moore–Horspool algorithm · ×1
+- Brent's algorithm · ×1
+- Bresenham's algorithm · ×1
+- Bresenham's line algorithm · ×1
+- Bridges bridges · ×1
+- British Museum algorithm · ×1
+- British Museum technique · ×1
+- Broadcasting · ×1
+- BrownBoost · ×1
+- Brute-force search · ×1
+- Bruun's FFT algorithm · ×1
+- Brzozowski's algorithm · ×1
+- Buchberger's algorithm · ×1
+- Buddy memory allocation · ×1
+- Bully algorithm · ×1
+- Burrows-Wheeler transform · ×1
+- Burrows–Wheeler transform · ×1
+- Burstsort · ×1
+- Buzen's algorithm · ×1
+- Byte pair encoding · ×1
+- Byte-pair encoding · ×1
+- Byzantine Agreement Problem · ×1
+- Byzantine generals · ×1
+- Byzantine generals problem · ×1
+- C3 linearization · ×1
+- CBT · ×1
+- CCS · ×1
+- CNF-SAT · ×1
+- CORDIC · ×1
+- COrdinate Rotation DIgital Computer · ×1
+- CPP · ×1
+- CRC · ×1
+- CRCW · ×1
+- CREW · ×1
+- CSP · ×1
+- CTL · ×1
+- Cache algorithms · ×1
+- Calculus of Communicating Systems · ×1
+- Cannon's algorithm · ×1
+- Canny edge detector · ×1
+- Canonical LR parser · ×1
+- Canopy clustering algorithm · ×1
+- Cantor–Zassenhaus algorithm · ×1
+- Capacitated arc routing problem · ×1
+- Category:Graph algorithms · ×1
+- Centrality · ×1
+- Centrality Degree · ×1
+- ChaCha20 · ×1
+- Chaitin's algorithm · ×1
+- Chakravala method · ×1
+- Chan's algorithm · ×1
+- Chandra–Toueg consensus algorithm · ×1
+- Chandy–Lamport algorithm · ×1
+- Cheney's algorithm · ×1
+- Cheney's copying algorithm · ×1
+- Chew's second algorithm · ×1
+- Chinese postman problem · ×1
+- Chinese remainder theorem · ×1
+- Cholesky decomposition · ×1
+- Chomsky normal form · ×1
+- Chordal is_chordal · ×1
+- Christofides heuristic · ×1
+- Chudnovsky algorithm · ×1
+- Classification · ×1
+- Clipping · ×1
+- Cliques · ×1
+- Clock synchronization · ×1
+- Clock with Adaptive Replacement · ×1
+- Closeness · ×1
+- Closest pair problem · ×1
+- Closure problem · ×1
+- Clustering · ×1
+- Clustering algorithms · ×1
+- Clustering triangles · ×1
+- Cocke–Younger–Kasami algorithm · ×1
+- Cocktail shaker sort · ×1
+- Code-excited linear prediction · ×1
+- Cofactor · ×1
+- Collision detection · ×1
+- Collision problem · ×1
+- Color-coding · ×1
+- Coloring · ×1
+- Coloring algorithm · ×1
+- Coloring greedy_color · ×1
+- Combination · ×1
+- Combinatorial algorithms · ×1
+- Combinatorial optimization · ×1
+- Combinatorica · ×1
+- Combinatorics · ×1
+- Communicability · ×1
+- Communicating Sequential Processes · ×1
+- Communities · ×1
+- Complete-linkage clustering · ×1
+- Components · ×1
+- Components Connectivity · ×1
+- Computation of π · ×1
+- Computational geometry · ×1
+- Computational linguistics · ×1
+- Computational mathematics · ×1
+- Computational physics · ×1
+- Computational science · ×1
+- Computational statistics · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer graphics · ×1
+- Computer science · ×1
+- Congruence of squares · ×1
+- Conjugate gradient · ×1
+- Conjugate gradient method · ×1
+- Conjugate gradient methods · ×1
+- Connected-component labeling · ×1
+- Connectivity · ×1
+- Consensus · ×1
+- Constraint algorithm · ×1
+- Constraint satisfaction · ×1
+- Constructing skill trees · ×1
+- Context tree weighting · ×1
+- Convex hull algorithms · ×1
+- Cooley–Tukey FFT algorithm · ×1
+- Coppersmith–Winograd algorithm · ×1
+- Cores core_number · ×1
+- Courcelle's theorem · ×1
+- Covering · ×1
+- Covering min_edge_cover · ×1
+- Crank–Nicolson method · ×1
+- Cristian's algorithm · ×1
+- Crochemore-Perrin string matching · ×1
+- Cross-entropy method · ×1
+- Cryptographic hash functions · ×1
+- Cryptographically secure pseudo-random number generators · ×1
+- Cryptography · ×1
+- Cupif-Giannini tree traversal · ×1
+- Cupif-Giannini tree walk · ×1
+- Current Flow Closeness · ×1
+- Cuts boundary_expansion · ×1
+- Cycles cycle_basis · ×1
+- Cyclic redundancy check · ×1
+- D-separators · ×1
+- DAG · ×1
+- DAG shortest paths · ×1
+- DAWG · ×1
+- DDA line algorithm · ×1
+- DFA · ×1
+- DFTA · ×1
+- DPDA · ×1
+- DRBG · ×1
+- DSA · ×1
+- DSW · ×1
+- DTMF · ×1
+- Daitch–Mokotoff Soundex · ×1
+- Damerau–Levenshtein distance · ×1
+- Dantzig–Wolfe decomposition · ×1
+- Data Encryption Standard · ×1
+- Database · ×1
+- Davis–Putnam algorithm · ×1
+- Davis–Putnam–Logemann–Loveland algorithm · ×1
+- De Boor algorithm · ×1
+- Decision tree learning · ×1
+- Decomposition · ×1
+- Deflate · ×1
+- Degeneracy · ×1
+- Dekker's algorithm · ×1
+- Delaunay triangulation · ×1
+- Demonstrations · ×1
+- Dense Graphs · ×1
+- Detection of Process Termination Dijkstra-Scholten algorithm · ×1
+- Deutsch-Jozsa algorithm · ×1
+- Deutsch-Schorr-Waite algorithm · ×1
+- Deutsch–Jozsa algorithm · ×1
+- Developer · ×1
+- Diameter · ×1
+- Dice's coefficient · ×1
+- Dictionary coders · ×1
+- Dictionary coders Byte pair encoding · ×1
+- Dictionary of Algorithms and Data Structures · ×1
+- Difference map algorithm · ×1
+- Differential equation · ×1
+- Diffie–Hellman key exchange · ×1
+- Digital image processing · ×1
+- Digital signal processing · ×1
+- Digital signatures · ×1
+- Dijkstra-Scholten algorithm · ×1
+- Dijkstra–Scholten algorithm · ×1
+- Dimensionality reduction · ×1
+- Directed Acyclic Graphs · ×1
+- Discrete Fourier transform · ×1
+- Discrete Green's theorem · ×1
+- Disparity filter algorithm of weighted network · ×1
+- Dispersion · ×1
+- Distance Measures · ×1
+- Distance-Regular Graphs · ×1
+- Distances · ×1
+- Distributed algorithm · ×1
+- Distributed systems · ×1
+- Dithering · ×1
+- Dithering and half-toning Error diffusion · ×1
+- Divide and conquer · ×1
+- Division algorithms · ×1
+- Divisive Communities · ×1
+- Dobosiewicz sort · ×1
+- Dominance · ×1
+- Dominance-based rough set approach · ×1
+- Dominating Set · ×1
+- Dominating Sets · ×1
+- Doomsday algorithm · ×1
+- Double pushout graph rewriting · ×1
+- Dutch national flag · ×1
+- Dynamic Markov compression · ×1
+- Dynamic Programming · ×1
+- Dynamic connectivity · ×1
+- Dynamic link matching · ×1
+- Dynamic programming · ×1
+- Dynamic time warping · ×1
+- Dynamic window approach · ×1
+- ECDSA · ×1
+- EM data structure · ×1
+- ERCW · ×1
+- EREW · ×1
+- EXCELL · ×1
+- Earliest deadline first scheduling · ×1
+- Easter algorithms · ×1
+- Eccentricity · ×1
+- EdDSA · ×1
+- Edgelist · ×1
+- Efficiency · ×1
+- Efficiency efficiency · ×1
+- Eigenvalue algorithms · ×1
+- Eigenvector · ×1
+- ElGamal · ×1
+- Elevator algorithm · ×1
+- Ellipsoid method · ×1
+- Embedded Zerotree Wavelet · ×1
+- Encoding and decoding · ×1
+- Ensemble learning · ×1
+- Entropy coding with known entropy characteristics · ×1
+- Entropy encoding · ×1
+- Equivalences · ×1
+- Error detection and correction · ×1
+- Error-driven learning · ×1
+- Espresso heuristic logic minimizer · ×1
+- Estimation Theory · ×1
+- Euclid's algorithm · ×1
+- Euclidean Steiner tree · ×1
+- Euclidean distance · ×1
+- Euclidean distance transform · ×1
+- Euclidean minimum spanning tree · ×1
+- Euclidean traveling salesman problem · ×1
+- Euler integration · ×1
+- Euler tour technique · ×1
+- Eulerian · ×1
+- Eulerian is_eulerian · ×1
+- Evolution strategy · ×1
+- Evolutionary computation · ×1
+- Evolutionary multimodal optimization · ×1
+- Examples · ×1
+- Exceptions · ×1
+- Expectation–maximization algorithm · ×1
+- Expectiminimax · ×1
+- Exponential backoff · ×1
+- Exponential-Golomb coding · ×1
+- Exponentiating by squaring · ×1
+- Extendability · ×1
+- Extended Euclidean algorithm · ×1
+- External memory graph traversal · ×1
+- Extrapolation · ×1
+- Extremal Ensemble Learning · ×1
+- Eytzinger binary search · ×1
+- FFT · ×1
+- FIFO · ×1
+- FLAME clustering · ×1
+- Facebook · ×1
+- Fair-share scheduling · ×1
+- False nearest neighbor algorithm · ×1
+- False position method · ×1
+- Fast Cosine Transform algorithms · ×1
+- Fast Efficient & Lossless Image Compression System · ×1
+- Fast Fourier transform · ×1
+- Fast folding algorithm · ×1
+- Fast multipole method · ×1
+- FastICA · ×1
+- Faugère F4 algorithm · ×1
+- Featherstone's algorithm · ×1
+- Feature detection · ×1
+- Ferguson-Forcade algorithm · ×1
+- Fibonacci coding · ×1
+- Fibonacci number · ×1
+- Fibonacci numbers · ×1
+- Fibonacci search · ×1
+- Fibonacci search technique · ×1
+- Fibonaccian search · ×1
+- Fibonnaci numbers · ×1
+- Filtered back-projection · ×1
+- Fisher-Yates shuffle · ×1
+- Fisher–Yates shuffle · ×1
+- Fitness proportionate selection · ×1
+- Flashsort · ×1
+- Fletcher's checksum · ×1
+- Flooding algorithms · ×1
+- Flow-based Connectivity · ×1
+- Flow-based Minimum Cuts · ×1
+- Flows Maximum Flow · ×1
+- Floyd's cycle-finding algorithm · ×1
+- Floyd–Steinberg dithering · ×1
+- Fluid Communities · ×1
+- Fold · ×1
+- Force-based algorithms · ×1
+- Force-directed graph drawing · ×1
+- Ford-Fulkerson method · ×1
+- Fortuna · ×1
+- Forward chaining · ×1
+- Forward error correction · ×1
+- Forward–backward algorithm · ×1
+- Fowler–Noll–Vo hash function · ×1
+- Fractal compression · ×1
+- Frank–Wolfe algorithm · ×1
+- Freivalds' algorithm · ×1
+- Functions · ×1
+- Further information · ×1
+- Fuzzy clustering · ×1
+- Fürer's algorithm · ×1
+- GCD · ×1
+- GYO algorithm · ×1
+- Gale–Shapley algorithm · ×1
+- Gallai–Edmonds decomposition · ×1
+- Game-tree search · ×1
+- Garbage collectors · ×1
+- Gauss–Jordan elimination · ×1
+- Gauss–Newton algorithm · ×1
+- Gauss–Seidel method · ×1
+- GeneRec · ×1
+- General Problem Solver · ×1
+- Generalised Hough transform · ×1
+- Generalized Hebbian algorithm · ×1
+- Generational garbage collector · ×1
+- Generators · ×1
+- Genetic Algorithm for Rule Set Production · ×1
+- Genetic algorithm · ×1
+- Genetic algorithms · ×1
+- Genetic programming · ×1
+- Geohash · ×1
+- Geometric algorithms · ×1
+- Geometric hashing · ×1
+- Geoscience · ×1
+- Gerchberg–Saxton algorithm · ×1
+- Gift wrapping algorithm · ×1
+- Gilbert–Johnson–Keerthi distance algorithm · ×1
+- Glauber dynamics · ×1
+- Global illumination · ×1
+- Glossary · ×1
+- Glossary of artificial intelligence · ×1
+- Goal node · ×1
+- Goertzel algorithm · ×1
+- Golden-section search · ×1
+- Goldschmidt division · ×1
+- Gordon–Newell theorem · ×1
+- Gosper's algorithm · ×1
+- GrabCut · ×1
+- Grabcut · ×1
+- Gradient boosting · ×1
+- Graph · ×1
+- Graph Coarsening Algorithm · ×1
+- Graph Hashing · ×1
+- Graph Polynomials · ×1
+- Graph algorithms · ×1
+- Graph bandwidth · ×1
+- Graph drawing · ×1
+- Graph edit distance · ×1
+- Graph embedding · ×1
+- Graph generators · ×1
+- Graph isomorphism · ×1
+- Graph isomorphism problem · ×1
+- Graph kernel · ×1
+- Graph neural network · ×1
+- Graph reduction · ×1
+- Graph rewriting · ×1
+- Graph search algorithm · ×1
+- Graph traversal · ×1
+- Graph types · ×1
+- GraphCenter · ×1
+- GraphPower · ×1
+- Graphplan · ×1
+- Greedy · ×1
+- Greedy randomized adaptive search procedure · ×1
+- Ground state approximation Variational method Ritz method · ×1
+- Group Centrality · ×1
+- Group centrality · ×1
+- Grover's algorithm · ×1
+- GrowCut algorithm · ×1
+- Growing self-organizing map · ×1
+- HCF · ×1
+- HMAC · ×1
+- HMM · ×1
+- Hadamard transform · ×1
+- Hall-type theorems for hypergraphs · ×1
+- Hamiltonian · ×1
+- Hamiltonian circuit · ×1
+- Hamiltonian cycle · ×1
+- Hamiltonian path · ×1
+- Hamiltonian simulation · ×1
+- Hamming · ×1
+- Hamming distance · ×1
+- Harmonic Centrality · ×1
+- HasseDiagram · ×1
+- Hausdorff distance · ×1
+- Healthcare · ×1
+- Heap · ×1
+- Heap's permutation generation algorithm · ×1
+- Heapsort · ×1
+- Heuristic · ×1
+- Hidden Markov model · ×1
+- Hidden linear function problem · ×1
+- Hidden shift problem · ×1
+- Hidden subgroup problem · ×1
+- Hidden-surface removal · ×1
+- Hierarchical closeness · ×1
+- Hierarchical clustering · ×1
+- Hierarchical clustering of networks · ×1
+- Hierarchy · ×1
+- Hirschberg's algorithm · ×1
+- Histogram equalization · ×1
+- Home Page · ×1
+- Hopcroft's algorithm · ×1
+- Huang's algorithm · ×1
+- Hub labels · ×1
+- Hubs and authorities · ×1
+- Huffman encoding · ×1
+- Huffmann compression · ×1
+- Hungarian method · ×1
+- Hybrid · ×1
+- Hybrid Monte Carlo · ×1
+- Hyperlink-Induced Topic Search · ×1
+- IBLT · ×1
+- IDistance · ×1
+- IdenticalQ · ×1
+- Image compression · ×1
+- Incremental encoding · ×1
+- Information Technology Laboratory · ×1
+- Information theory · ×1
+- Initial attractiveness · ×1
+- Inside-outside algorithm · ×1
+- Integer factorization · ×1
+- Integer linear programming · ×1
+- Interpolation · ×1
+- Intersection algorithm · ×1
+- Introduction · ×1
+- Introselect · ×1
+- Introsort · ×1
+- InversionPoset · ×1
+- Isolates · ×1
+- Isolates is_isolate · ×1
+- IsomorphicQ · ×1
+- Isomorphism · ×1
+- IsomorphismQ · ×1
+- Isosurfaces · ×1
+- Iterative compression · ×1
+- Jaro–Winkler distance · ×1
+- Join algorithms Block nested loop · ×1
+- Jones polynomial · ×1
+- Journal of Graph Algorithms and Applications · ×1
+- Jump-and-Walk algorithm · ×1
+- Junction tree algorithm · ×1
+- K shortest path routing · ×1
+- K-Clique · ×1
+- K-components · ×1
+- K-dominant match · ×1
+- K-node-cutsets · ×1
+- KHOPCA clustering algorithm · ×1
+- KMP · ×1
+- KPM · ×1
+- Kabsch algorithm · ×1
+- Kadane's algorithm · ×1
+- Kahan summation algorithm · ×1
+- Karatsuba algorithm · ×1
+- Karmarkar's algorithm · ×1
+- Karn's algorithm · ×1
+- Karplus-Strong string synthesis · ×1
+- Kernel principal component analysis · ×1
+- Key derivation functions · ×1
+- Knight's tour · ×1
+- Knowledge graph embedding · ×1
+- Knuth-Morris-Pratt algorithm · ×1
+- Knuth-Pratt-Morris algorithm · ×1
+- Knuth–Bendix completion algorithm · ×1
+- Knuth–Morris–Pratt algorithm · ×1
+- Koenigsberg bridges problem · ×1
+- Kolmogorov complexity · ×1
+- Kraft's inequality · ×1
+- Krauss matching wildcards algorithm · ×1
+- Kripke structure · ×1
+- Königsberg bridges problem · ×1
+- LCFS · ×1
+- LCM · ×1
+- LCRS binary tree · ×1
+- LCS · ×1
+- LDS · ×1
+- LIFO · ×1
+- LLMs · ×1
+- LPBoost · ×1
+- LSH · ×1
+- LZWL · ×1
+- LZX · ×1
+- Label propagation · ×1
+- Lagrange interpolation · ×1
+- Lagrange polynomials · ×1
+- Lamport ordering · ×1
+- Lamport's Bakery algorithm · ×1
+- Lamport's Distributed Mutual Exclusion Algorithm · ×1
+- Lanczos resampling · ×1
+- Laplacian · ×1
+- Laplacian smoothing · ×1
+- Las Vegas algorithm · ×1
+- Last-Come First-Served · ×1
+- Last-Come First-Served Hashing · ×1
+- Lax–Wendroff · ×1
+- Leabra · ×1
+- Learning vector quantization · ×1
+- Least slack time scheduling · ×1
+- Lempel · ×1
+- Lempel-Ziv-Welch data compression · ×1
+- Lempel–Ziv Jeff Bonwick · ×1
+- Lempel–Ziv Ross Williams · ×1
+- Lempel–Ziv–Markov chain algorithm · ×1
+- Lempel–Ziv–Stac · ×1
+- Lenstra–Lenstra–Lovász algorithm · ×1
+- Level set method · ×1
+- Levenberg–Marquardt algorithm · ×1
+- Levenshtein coding · ×1
+- Levenshtein distance · ×1
+- Levenshtein edit distance · ×1
+- Levenshtein string distance · ×1
+- Levinson recursion · ×1
+- Linde–Buzo–Gray algorithm · ×1
+- Line segment intersection · ×1
+- Linear algebra · ×1
+- Linear interpolation · ×1
+- Linear predictive coding · ×1
+- Linear programming · ×1
+- Linear-feedback shift register · ×1
+- Link Analysis · ×1
+- Link Analysis PageRank · ×1
+- Link Prediction · ×1
+- Link prediction · ×1
+- LinkedIn · ×1
+- List of algorithm general topics · ×1
+- List of algorithms · ×1
+- List of algorithms for automated planning · ×1
+- List of artificial intelligence algorithms · ×1
+- List of artificial intelligence journals · ×1
+- List of compression algorithms · ×1
+- List of cryptographic algorithms · ×1
+- List of data structures · ×1
+- List of data structures List of algorithms · ×1
+- List of machine learning algorithms · ×1
+- List of numerical analysis topics · ×1
+- List of pathfinding algorithms · ×1
+- List of pseudorandom number generators · ×1
+- List of quantum algorithms · ×1
+- Lists of open-source artificial intelligence software · ×1
+- Lloyd's algorithm · ×1
+- Local outlier factor · ×1
+- Locality-sensitive hashing · ×1
+- Logic · ×1
+- Logic learning machine · ×1
+- Logistic regression · ×1
+- Longest common subsequence problem · ×1
+- Longest common substring problem · ×1
+- Longest increasing subsequence problem · ×1
+- Longest path problem · ×1
+- Longitudinal redundancy check · ×1
+- Lossless compression algorithms · ×1
+- Lossy compression algorithms · ×1
+- Lowest Common Ancestor · ×1
+- Luhn mod N algorithm · ×1
+- MBB · ×1
+- MD5 · ×1
+- METIS · ×1
+- MST · ×1
+- Machine learning · ×1
+- Maekawa's Algorithm · ×1
+- Malhotra-Kumar-Maheshwari blocking flow · ×1
+- Manhattan distance · ×1
+- Manifold alignment · ×1
+- Manning Criteria · ×1
+- Marching squares · ×1
+- Marching triangles · ×1
+- Mark-compact algorithm · ×1
+- Markov chain Monte Carlo · ×1
+- Markov decision process · ×1
+- Marr–Hildreth algorithm · ×1
+- Marzullo's algorithm · ×1
+- Match rating approach · ×1
+- Matching · ×1
+- Matching is_matching · ×1
+- Matching wildcards · ×1
+- MathWorld · ×1
+- Mathematica · ×1
+- Mathematical optimization · ×1
+- Matrix multiplication algorithms · ×1
+- MaxCliqueDyn maximum clique algorithm · ×1
+- Maximal independent set · ×1
+- MaximalMatching · ×1
+- Maximum Flow · ×1
+- Maximum parsimony · ×1
+- Measuring partitions · ×1
+- Median filtering · ×1
+- Medical algorithms · ×1
+- Message authentication codes · ×1
+- Metaphone · ×1
+- Metropolis–Hastings algorithm · ×1
+- Midpoint circle algorithm · ×1
+- Miller-Rabin probabilistic primality test · ×1
+- Min conflicts algorithm · ×1
+- Minimax · ×1
+- Minimum bottleneck spanning tree · ×1
+- Minimum bounding box algorithms · ×1
+- Minimum degree algorithm · ×1
+- Minimum redundancy feature selection · ×1
+- Minimum spanning tree · ×1
+- Minimum spanning tree Borůvka's algorithm · ×1
+- Minkowski distance · ×1
+- Minors References · ×1
+- Modular square root · ×1
+- Monotone cubic interpolation · ×1
+- Monte Carlo algorithm · ×1
+- Monte Carlo method · ×1
+- Monte Carlo simulations · ×1
+- Monte Carlo tree search · ×1
+- Montgomery reduction · ×1
+- Moore's algorithm · ×1
+- Moral moral_graph · ×1
+- Morris-Pratt algorithm · ×1
+- Mu-law algorithm · ×1
+- MuZero · ×1
+- Multi level feedback queue · ×1
+- Multigrid methods · ×1
+- Multiplication algorithms · ×1
+- Multiplicative inverse Algorithms · ×1
+- Multivariate division algorithm · ×1
+- Multivariate interpolation · ×1
+- Munkres' assignment algorithm · ×1
+- Mutual exclusion · ×1
+- NC many-one reducibility · ×1
+- NFA · ×1
+- NFTA · ×1
+- NIST · ×1
+- NP · ×1
+- NP-complete language · ×1
+- NPC · ×1
+- Nagle's algorithm · ×1
+- Naimi-Trehel's log · ×1
+- Naive Bayes classifier · ×1
+- Natural language processing · ×1
+- Nearest neighbor search · ×1
+- Needleman–Wunsch algorithm · ×1
+- Neighborhood · ×1
+- Nelder–Mead method · ×1
+- Nested loop join · ×1
+- Nested sampling algorithm · ×1
+- Nesting algorithm · ×1
+- Network Simplex · ×1
+- Network congestion · ×1
+- Network congestion Exponential backoff · ×1
+- Network flow problem · ×1
+- Network scheduler · ×1
+- NetworkFlow · ×1
+- Neville's algorithm · ×1
+- Newell's algorithm · ×1
+- Newton–Raphson division · ×1
+- Node Classification · ×1
+- Non-local quantum computation · ×1
+- Non-negative matrix factorization · ×1
+- Non-randomness · ×1
+- Nonblocking minimal spanning switch · ×1
+- Nonlinear optimization · ×1
+- NumberOf2Paths · ×1
+- NumberOfKPaths · ×1
+- Numerical analysis · ×1
+- Numerical integration · ×1
+- Numerical linear algebra · ×1
+- OBDD · ×1
+- OPTICS · ×1
+- Odlyzko–Schönhage algorithm · ×1
+- Online · ×1
+- Operating systems · ×1
+- Operations · ×1
+- Operators · ×1
+- Operators complement · ×1
+- Optimization · ×1
+- Ordered dithering · ×1
+- Ordered subset expectation maximization · ×1
+- Other machine learning · ×1
+- Outline of algorithms · ×1
+- Outline of artificial intelligence · ×1
+- PAM · ×1
+- PCP · ×1
+- PD · ×1
+- PDA · ×1
+- PRAM · ×1
+- PRNG · ×1
+- PTAS · ×1
+- PVLV · ×1
+- Package-merge algorithm · ×1
+- Page replacement algorithms · ×1
+- PagedAttention · ×1
+- Painter's algorithm · ×1
+- Parallel all-pairs shortest path algorithm · ×1
+- Parallel breadth-first search · ×1
+- Parallel single-source shortest path algorithm · ×1
+- ParentsToPaths · ×1
+- Pareto distribution · ×1
+- Pareto interpolation · ×1
+- Parity · ×1
+- Parsing · ×1
+- Partial differential equation · ×1
+- Partial least squares regression · ×1
+- PartialOrderQ · ×1
+- Particle swarm optimization · ×1
+- Pathfinding · ×1
+- Perceptron · ×1
+- Percolation · ×1
+- Perfect Graph · ×1
+- Permutation · ×1
+- Peterson's algorithm · ×1
+- Petrick's method · ×1
+- Phonetic algorithms · ×1
+- Planar Drawing · ×1
+- Planarity · ×1
+- Point in polygon · ×1
+- Point set registration · ×1
+- Policy gradient method · ×1
+- Pollard's kangaroo algorithm · ×1
+- Polygon triangulation · ×1
+- Polynomial interpolation · ×1
+- Polynomial long division · ×1
+- Post's correspondence problem · ×1
+- Powerset construction · ×1
+- Pre-topological order · ×1
+- Prediction by partial matching · ×1
+- Predictive search · ×1
+- Preflow-Push · ×1
+- Prefrontal cortex basal ganglia working memory · ×1
+- Prim-Jarnik algorithm · ×1
+- Prime-factor FFT algorithm · ×1
+- Principal component analysis · ×1
+- Probabilistic roadmap · ×1
+- Process scheduler · ×1
+- Process synchronization · ×1
+- Products · ×1
+- Programming language theory · ×1
+- Projections · ×1
+- Proof-number search · ×1
+- Proximal policy optimization · ×1
+- Pseudorandom number generators · ×1
+- Pulmonary embolism · ×1
+- Pulse-coupled neural networks · ×1
+- PyData Sphinx Theme · ×1
+- Q-learning · ×1
+- Quadratic unconstrained binary optimization · ×1
+- Quantum Fourier transform · ×1
+- Quantum algorithm · ×1
+- Quantum annealing · ×1
+- Quantum artificial life · ×1
+- Quantum counting algorithm · ×1
+- Quantum optimization algorithms · ×1
+- Quantum phase estimation algorithm · ×1
+- Quantum singular value transformation · ×1
+- Quantum walk search · ×1
+- Quasi-Newton method · ×1
+- Queue · ×1
+- Quickprop · ×1
+- Quicksort · ×1
+- Quine–McCluskey algorithm · ×1
+- RANSAC · ×1
+- RBST · ×1
+- RIPPER · ×1
+- RNG · ×1
+- ROBDD · ×1
+- RP · ×1
+- Rabin–Karp string search algorithm · ×1
+- Rader's FFT algorithm · ×1
+- Radial basis function network · ×1
+- Raft · ×1
+- Rainflow-counting algorithm · ×1
+- Ramer–Douglas–Peucker algorithm · ×1
+- Random walker algorithm · ×1
+- Random-restart hill climbing · ×1
+- Randomized · ×1
+- Randomized weighted majority algorithm · ×1
+- Randomness · ×1
+- Rapidly-exploring random tree · ×1
+- Ratcliff/Obershelp pattern recognition · ×1
+- Rate-monotonic scheduling · ×1
+- Raymond's Algorithm · ×1
+- Reaching · ×1
+- Reciprocity · ×1
+- Reciprocity reciprocity · ×1
+- Recognition · ×1
+- Recurrent neural network · ×1
+- Recursion · ×1
+- Recursive descent parser · ×1
+- Recursive largest first algorithm · ×1
+- Redundancy · ×1
+- Redundancy checks · ×1
+- Redundancy checks Adler-32 · ×1
+- Reed–Solomon error correction · ×1
+- Reference · ×1
+- Reference counting · ×1
+- Regular is_regular · ×1
+- Reinforcement learning · ×1
+- Relabeling nodes · ×1
+- Related · ×1
+- Releases · ×1
+- Relevance vector machine · ×1
+- Relevance-Vector Machine · ×1
+- Resolution · ×1
+- Ricart–Agrawala Algorithm · ×1
+- Rich Club · ×1
+- Richardson–Lucy deconvolution · ×1
+- Riemann zeta function · ×1
+- Riemersma dithering · ×1
+- Rijndael · ×1
+- Robin Hood hashing · ×1
+- Robin-hood hashing · ×1
+- Root-finding · ×1
+- Root-finding algorithm · ×1
+- Rotating calipers · ×1
+- Round-robin scheduling · ×1
+- Rprop · ×1
+- Run-length encoding · ×1
+- Runge's phenomenon · ×1
+- Runge–Kutta methods · ×1
+- Ruppert's algorithm · ×1
+- Ruzzo–Tompa algorithm · ×1
+- SAM · ×1
+- SEQUITUR algorithm · ×1
+- SHA-1 · ×1
+- SHA-3 · ×1
+- SIFT · ×1
+- SPMD · ×1
+- SSS* · ×1
+- SST · ×1
+- Salsa20 · ×1
+- Samplesort · ×1
+- Satplan · ×1
+- Scale-invariant feature transform · ×1
+- Scanline rendering · ×1
+- Scheduling · ×1
+- Schensted algorithm · ×1
+- Schorr-Waite graph marking algorithm · ×1
+- Schreier–Sims algorithm · ×1
+- Scoring algorithm · ×1
+- Search · ×1
+- Second Order Centrality · ×1
+- Segmentation · ×1
+- Selection algorithm · ×1
+- Self-organizing map · ×1
+- Semantic Brand Score · ×1
+- Semi-space collector · ×1
+- Sequence alignment algorithms · ×1
+- Sequences · ×1
+- Set Partitioning in Hierarchical Trees · ×1
+- Sethi-Ullman algorithm · ×1
+- Sethi–Ullman algorithm · ×1
+- Shading · ×1
+- Shannon-Fano coding · ×1
+- Shannon–Fano coding · ×1
+- Shannon–Fano–Elias coding · ×1
+- Shell-Metzner sort · ×1
+- Shoelace algorithm · ×1
+- Shortest Paths · ×1
+- Shortest common supersequence problem · ×1
+- Shortest job next · ×1
+- Shortest path problem · ×1
+- Shortest remaining time · ×1
+- Shortest seek first · ×1
+- ShortestPath · ×1
+- Shunting-yard algorithm · ×1
+- Signal processing · ×1
+- Similarity Measures · ×1
+- Simon's algorithm · ×1
+- Simple Paths · ×1
+- Simplex algorithm · ×1
+- Simplified Interface · ×1
+- Single-linkage clustering · ×1
+- SipHash · ×1
+- Skip to main content · ×1
+- Slerp · ×1
+- Small-world · ×1
+- Smith-Waterman algorithm · ×1
+- Snapshot algorithm · ×1
+- Software and Systems Division · ×1
+- Software engineering · ×1
+- Sorting · ×1
+- Sorting algorithm · ×1
+- Sorting by signed reversals · ×1
+- Soundex · ×1
+- Spanning Trees · ×1
+- Sparsifiers · ×1
+- Sparsifiers spanner · ×1
+- Special functions · ×1
+- Spectral · ×1
+- Spectral layout · ×1
+- Speech · ×1
+- Speeded Up Robust Features · ×1
+- Spigot algorithm · ×1
+- Spline interpolation · ×1
+- Spreading activation · ×1
+- StableMarriage · ×1
+- Stack · ×1
+- State space search · ×1
+- Statistical classification · ×1
+- Statistical inference · ×1
+- Steiner Tree · ×1
+- Steiner minimum tree · ×1
+- Steinhaus–Johnson–Trotter algorithm · ×1
+- Stemming algorithm · ×1
+- Stirling's approximation · ×1
+- Stirling's formula · ×1
+- Stochastic gradient descent · ×1
+- Streaming · ×1
+- String · ×1
+- Strong connectivity · ×1
+- Strongly connected components · ×1
+- Strongly connected components Kosaraju's algorithm · ×1
+- Structural holes · ×1
+- Subgraph · ×1
+- Subsequence · ×1
+- Substring search · ×1
+- Substrings · ×1
+- Substructure search · ×1
+- Successive over-relaxation · ×1
+- Sukhotin's algorithm · ×1
+- Summarization · ×1
+- Summarization dedensify · ×1
+- Summed-area table · ×1
+- Supervised learning · ×1
+- Support Vector Machine · ×1
+- Support vector machine · ×1
+- Swap double_edge_swap · ×1
+- Swarm intelligence · ×1
+- Swarm intelligence Ant colony optimization · ×1
+- Symbolic Cholesky decomposition · ×1
+- Symmetric · ×1
+- System Settings · ×1
+- T-distributed stochastic neighbor embedding · ×1
+- TD-Gammon · ×1
+- TSP · ×1
+- TST · ×1
+- Tarski–Kuratowski algorithm · ×1
+- Theory of computation · ×1
+- This list may not reflect recent changes · ×1
+- Threshold Graphs · ×1
+- Tiger · ×1
+- Tiger tree hashes · ×1
+- Time dependent · ×1
+- Time dependent cd_index · ×1
+- Timsort · ×1
+- Tomasulo algorithm · ×1
+- Top-nodes algorithm · ×1
+- Topics in cryptography · ×1
+- Tournament · ×1
+- Transform coding · ×1
+- Transit node routing · ×1
+- Transitive closure · ×1
+- Transitive reduction · ×1
+- Traveling Salesman · ×1
+- Traveling salesman problem · ×1
+- Traveling salesman problem Christofides algorithm · ×1
+- Travelling salesman problem · ×1
+- Traversal · ×1
+- Tree · ×1
+- Tree Isomorphism · ×1
+- Tree Recognition · ×1
+- Tree partitioning · ×1
+- Tree traversal · ×1
+- Treewidth · ×1
+- Triads triadic_census · ×1
+- Triangulation · ×1
+- Tricubic interpolation · ×1
+- Tridiagonal matrix algorithm · ×1
+- Trie · ×1
+- Truncated binary encoding · ×1
+- Truncated binary exponential backoff · ×1
+- Turbo Reverse Factor · ×1
+- TurboQuant · ×1
+- Turing reduction · ×1
+- Turing transducer · ×1
+- Tutorial · ×1
+- Tutte path · ×1
+- Two Way algorithm · ×1
+- Twofish · ×1
+- U.S. Department of Commerce · ×1
+- UB · ×1
+- UKP · ×1
+- UPGMA · ×1
+- Ukkonen's algorithm · ×1
+- Unicode collation algorithm · ×1
+- Uniform binary search · ×1
+- Union · ×1
+- UnionSet · ×1
+- Utilities · ×1
+- VRP · ×1
+- Validating partitions · ×1
+- Variational method · ×1
+- Variational quantum eigensolver · ×1
+- Vatti · ×1
+- Vector Field Histogram · ×1
+- Vector quantization · ×1
+- Vehicle routing problem · ×1
+- Vehicle routing problem Clarke and Wright Saving algorithm · ×1
+- Velvet · ×1
+- Verhoeff algorithm · ×1
+- Verlet integration · ×1
+- Vertex Cover · ×1
+- Video compression · ×1
+- Vincenty's formulae · ×1
+- Vitality · ×1
+- Viterbi algorithm · ×1
+- Vitter's algorithm · ×1
+- Voronoi cells · ×1
+- Voronoi diagrams · ×1
+- VoteRank · ×1
+- WACA clustering algorithm · ×1
+- WCET · ×1
+- WSTPServer · ×1
+- Wake-sleep algorithm · ×1
+- WalkSAT · ×1
+- Walks number_of_walks · ×1
+- Wang and Landau algorithm · ×1
+- Warnsdorff's rule · ×1
+- Warped Linear Predictive Coding · ×1
+- Watershed transformation · ×1
+- Wavelet compression · ×1
+- Weak connectivity · ×1
+- Weighted majority algorithm · ×1
+- Widest path problem · ×1
+- Wiener Index · ×1
+- Wiener Index References · ×1
+- Wiener connector · ×1
+- Winnow algorithm · ×1
+- Wolfram|Alpha · ×1
+- Wolfram|One · ×1
+- X-Ray diffraction · ×1
+- X-ray · ×1
+- Xiaolin Wu's line algorithm · ×1
+- Xor swap algorithm · ×1
+- Yamartino method · ×1
+- Yule distribution · ×1
+- ZPP · ×1
+- Zeller's algorithm · ×1
+- Zeller's congruence · ×1
+- Zero-weight cycle problem · ×1
+- Zhu–Takaoka string matching algorithm · ×1
+- Ziggurat algorithm · ×1
+- Zipfian distribution · ×1
+- Ziv · ×1
+- abstract data type · ×1
+- active data structure · ×1
+- acyclic directed graph · ×1
+- adamic_adar_index · ×1
+- adaptive Huffman coding · ×1
+- adaptive Hufman coding · ×1
+- adaptive heap sort · ×1
+- adaptive heapsort · ×1
+- adaptive k-d tree · ×1
+- adjacency matrix · ×1
+- admissible vertex · ×1
+- all pairs shortest path · ×1
+- all simple paths · ×1
+- all_simple_edge_paths · ×1
+- all_simple_paths · ×1
+- all_topological_sorts · ×1
+- alternating Turing machine · ×1
+- alternating path · ×1
+- always-go-left hashing · ×1
+- amortized worst case · ×1
+- approximation algorithm · ×1
+- arithmetic coding · ×1
+- arithmetic encoding · ×1
+- articulation point · ×1
+- articulation vertex · ×1
+- assignment problem · ×1
+- association list · ×1
+- associative array · ×1
+- asymptotic bound · ×1
+- asymptotic tight bound · ×1
+- asymptotic upper bound · ×1
+- asymptotically equal to · ×1
+- average-case cost · ×1
+- average_clustering · ×1
+- axiomatic semantics · ×1
+- balanced binary tree · ×1
+- balanced merge sort · ×1
+- balanced multiway merge · ×1
+- balanced multiway tree · ×1
+- balanced quicksort · ×1
+- best-first search · ×1
+- biconnected component · ×1
+- biconnected graph · ×1
+- bin packing problem · ×1
+- binary decision diagram · ×1
+- binary insertion sort · ×1
+- binary knapsack problem · ×1
+- binary priority queue · ×1
+- binary search tree · ×1
+- bipartite matching · ×1
+- block addressing index · ×1
+- boolean expression · ×1
+- boolean function · ×1
+- boundary_expansion · ×1
+- branching program · ×1
+- bucketing method · ×1
+- candidate verification · ×1
+- capacity constraint · ×1
+- cartesian_product · ×1
+- cell probe model · ×1
+- cellular automaton · ×1
+- chain_decomposition · ×1
+- chordal_graph_cliques · ×1
+- chordal_graph_treewidth · ×1
+- chordless_cycles · ×1
+- chromatic number · ×1
+- chromatic_polynomial · ×1
+- circuit complexity · ×1
+- circuit value problem · ×1
+- closeness_vitality · ×1
+- cn_soundarajan_hopcroft · ×1
+- coalesced chaining · ×1
+- coalesced hashing · ×1
+- cocktail shaker sort · ×1
+- collective recursion · ×1
+- communicability_exp · ×1
+- compact data structure · ×1
+- competitive analysis · ×1
+- competitive ratio · ×1
+- complete binary tree · ×1
+- complete k -ary tree · ×1
+- complexity class · ×1
+- compound algorithm · ×1
+- computable function · ×1
+- concave function · ×1
+- connected components · ×1
+- constant function · ×1
+- constrained Delaunay triangulations · ×1
+- contracted_nodes · ×1
+- could_be_isomorphic · ×1
+- critical path problem · ×1
+- cutting stock problem · ×1
+- cyclic redundancy check · ×1
+- dag_longest_path · ×1
+- dag_longest_path_length · ×1
+- dag_to_branching · ×1
+- de Bruijn graphs · ×1
+- decidable language · ×1
+- decidable problem · ×1
+- decision problem · ×1
+- deterministic algorithm · ×1
+- dichotomic search · ×1
+- digital search tree · ×1
+- dining philosophers · ×1
+- directed acyclic graph · ×1
+- directed_edge_swap · ×1
+- discrete p-center · ×1
+- disjoint_union_all · ×1
+- distribution sort · ×1
+- divide and conquer · ×1
+- dominance tree sort · ×1
+- dominance_frontiers · ×1
+- doomsday algorithm · ×1
+- double left rotation · ×1
+- double right rotation · ×1
+- double_edge_swap · ×1
+- doubly linked list · ×1
+- doubly-chained tree · ×1
+- doubly-ended queue · ×1
+- dual linear program · ×1
+- dual-pivot quicksort · ×1
+- dynamic Huffman coding · ×1
+- dynamic hash table · ×1
+- dynamic programming · ×1
+- edge connectivity · ×1
+- edge-weighted graph · ×1
+- elastic-bucket trie · ×1
+- element uniqueness · ×1
+- enumerate_all_cliques · ×1
+- equivalence_classes · ×1
+- eulerian_circuit · ×1
+- exact string matching · ×1
+- exhaustive search · ×1
+- existential state · ×1
+- expandable hashing · ×1
+- extended Euclid's algorithm · ×1
+- extended binary tree · ×1
+- extended k-d tree · ×1
+- extendible hashing · ×1
+- external chaining · ×1
+- external quicksort · ×1
+- external radix sort · ×1
+- extrapolation search · ×1
+- facility location · ×1
+- fast fourier transform · ×1
+- feasible solution · ×1
+- feedback edge set · ×1
+- feedback vertex set · ×1
+- filial-heir chain · ×1
+- find k th least element · ×1
+- find_asteroidal_triple · ×1
+- find_cliques_recursive · ×1
+- find_induced_nodes · ×1
+- find_threshold_graph · ×1
+- finite Fourier transform · ×1
+- finite automaton · ×1
+- finite state automaton · ×1
+- finite state machine · ×1
+- finite state transducer · ×1
+- fixed-grid method · ×1
+- flow conservation · ×1
+- forest editing problem · ×1
+- formal verification · ×1
+- fractional solution · ×1
+- full binary tree · ×1
+- full inverted index · ×1
+- fully inverted index · ×1
+- generalized_degree · ×1
+- generate_random_paths · ×1
+- global_efficiency · ×1
+- global_parameters · ×1
+- globally optimal · ×1
+- graph concentration · ×1
+- graph isomorphism · ×1
+- graph_edit_distance · ×1
+- greatest common divisor · ×1
+- greedy algorithm · ×1
+- greedy heuristic · ×1
+- hamiltonian_path · ×1
+- harmonic_diameter · ×1
+- harmonic_function · ×1
+- has_eulerian_path · ×1
+- hash table delete · ×1
+- height-balanced tree · ×1
+- hidden Markov model · ×1
+- highest common factor · ×1
+- huge sparse array · ×1
+- hybrid algorithm · ×1
+- hyper_wiener_index · ×1
+- ideal random shuffle · ×1
+- identified_nodes · ×1
+- immediate_dominators · ×1
+- in-order traversal · ×1
+- incompressible string · ×1
+- incremental hashing · ×1
+- inorder traversal · ×1
+- integer linear program · ×1
+- integer polyhedron · ×1
+- interpolation search · ×1
+- interpolation sort · ×1
+- intersection_all · ×1
+- intersection_array · ×1
+- introspection sort · ×1
+- introspective sort · ×1
+- inverse Ackerman's function · ×1
+- inverse Ackermann function · ×1
+- inverse suffix array · ×1
+- inverted file index · ×1
+- invertible Bloom lookup table · ×1
+- is_distance_regular · ×1
+- is_dominating_set · ×1
+- is_maximal_matching · ×1
+- is_minimal_d_separator · ×1
+- is_multigraphical · ×1
+- is_perfect_graph · ×1
+- is_perfect_matching · ×1
+- is_pseudographical · ×1
+- is_strongly_connected · ×1
+- is_strongly_regular · ×1
+- is_threshold_graph · ×1
+- jaccard_coefficient · ×1
+- jelly fish structure · ×1
+- k th shortest path · ×1
+- k th smallest element · ×1
+- k-ary Huffman coding · ×1
+- k-ary Hufman encoding · ×1
+- k-connected graph · ×1
+- k-way merge sort · ×1
+- kl_connected_subgraph · ×1
+- knapsack problem · ×1
+- kth order Fibonacci numbers · ×1
+- kth shortest path · ×1
+- lattice_reference · ×1
+- least common multiple · ×1
+- left single rotation · ×1
+- level-order traversal · ×1
+- lexicographic_product · ×1
+- lexicographical order · ×1
+- linear insertion sort · ×1
+- linear probing sort · ×1
+- linked data signature · ×1
+- list contraction · ×1
+- little-o notation · ×1
+- local_constraint · ×1
+- local_efficiency · ×1
+- lower triangular matrix · ×1
+- lowest common ancestor · ×1
+- lowest_common_ancestor · ×1
+- make_clique_bipartite · ×1
+- make_max_clique_graph · ×1
+- many-one reduction · ×1
+- marriage problem · ×1
+- matrix multiplication · ×1
+- max-heap property · ×1
+- max_weight_clique · ×1
+- max_weight_matching · ×1
+- maximal independent set · ×1
+- maximal_independent_set · ×1
+- maximal_matching · ×1
+- maximum-flow problem · ×1
+- maximum-heap property · ×1
+- merge exchange sort · ×1
+- min-heap property · ×1
+- min_weight_matching · ×1
+- minimal perfect hashing · ×1
+- minimum Steiner tree · ×1
+- minimum bounding box · ×1
+- minimum spanning tree · ×1
+- minimum vertex cut · ×1
+- minimum_cycle_basis · ×1
+- mixing_expansion · ×1
+- model of computation · ×1
+- moderately exponential · ×1
+- monotone priority queue · ×1
+- move-to-front heuristic · ×1
+- move-to-root heuristic · ×1
+- multi suffix tree · ×1
+- multi-commodity flow · ×1
+- multikey Quicksort · ×1
+- multilayer grid file · ×1
+- multiplication method · ×1
+- multiplicative hashing · ×1
+- multiprocessor model · ×1
+- multiway decision · ×1
+- multiway search tree · ×1
+- naive string search · ×1
+- nearest neighbor · ×1
+- network flow problem · ×1
+- node_clique_number · ×1
+- nonbalanced merge · ×1
+- nonbalanced merge sort · ×1
+- nondeterministic Turing machine · ×1
+- nonterminal node · ×1
+- normalized_cut_size · ×1
+- nullary function · ×1
+- number_of_cliques · ×1
+- number_of_isolates · ×1
+- objective function · ×1
+- oblivious algorithm · ×1
+- odd shaped array · ×1
+- off-line algorithm · ×1
+- on-line algorithm · ×1
+- one-based indexing · ×1
+- optimal mismatch · ×1
+- optimal polyphase merge · ×1
+- optimal solution · ×1
+- optimal_edit_paths · ×1
+- optimization problem · ×1
+- optimize_edit_paths · ×1
+- oracle Turing machine · ×1
+- order preserving Huffman compression · ×1
+- order-preserving Huffman coding · ×1
+- order-preserving hash · ×1
+- ordered linked list · ×1
+- oriented acyclic graph · ×1
+- orthogonal drawing · ×1
+- orthogonal lists · ×1
+- oscillating merge sort · ×1
+- overall_reciprocity · ×1
+- p-way merge sort · ×1
+- padding argument · ×1
+- panther_similarity · ×1
+- parametric searching · ×1
+- partial function · ×1
+- partially ordered set · ×1
+- passive data structure · ×1
+- path system problem · ×1
+- perfect binary tree · ×1
+- perfect k -ary tree · ×1
+- perfect matching · ×1
+- performance guarantee · ×1
+- performance ratio · ×1
+- permutation sort · ×1
+- phonetic encoding · ×1
+- phonetic matching · ×1
+- phonetic string match · ×1
+- point access method · ×1
+- polynomial hierarchy · ×1
+- polyphase merge sort · ×1
+- postfix traversal · ×1
+- postorder traversal · ×1
+- potential function · ×1
+- preferential_attachment · ×1
+- prefix traversal · ×1
+- preorder traversal · ×1
+- primary clustering · ×1
+- primitive algorithm · ×1
+- primitive recursive · ×1
+- principle of optimality · ×1
+- priority queue ordering · ×1
+- prisoner's dilemma · ×1
+- probabilistic Turing machine · ×1
+- probabilistic algorithm · ×1
+- proper binary tree · ×1
+- prune and search · ×1
+- pseudorandom number · ×1
+- pth order Fibonacci numbers · ×1
+- pushdown automaton · ×1
+- pushdown transducer · ×1
+- quadratic hashing · ×1
+- quadratic probing · ×1
+- quantum computation · ×1
+- random access machine · ×1
+- random number generator · ×1
+- random_reference · ×1
+- random_tournament · ×1
+- randomized algorithm · ×1
+- randomized complexity · ×1
+- randomized rounding · ×1
+- randomized search tree · ×1
+- rectangular matrix · ×1
+- rectilinear Steiner tree · ×1
+- rectilinear distance · ×1
+- recurrence equations · ×1
+- recurrence relation · ×1
+- recursion termination · ×1
+- recursive doubling · ×1
+- recursive language · ×1
+- recursive_simple_cycles · ×1
+- recursively solvable · ×1
+- regular decomposition · ×1
+- relational structure · ×1
+- repeated squaring · ×1
+- reservoir sampling · ×1
+- resistance_distance · ×1
+- rich_club_coefficient · ×1
+- right single rotation · ×1
+- right-threaded tree · ×1
+- robinhood hashing · ×1
+- search tree property · ×1
+- secondary clustering · ×1
+- select and partition · ×1
+- select k th element · ×1
+- selection problem · ×1
+- self-organizing list · ×1
+- separate chaining · ×1
+- separation theorem · ×1
+- sequential search · ×1
+- set covering problem · ×1
+- set intersection · ×1
+- shadow merge insert · ×1
+- shortest spanning tree · ×1
+- shortest_simple_paths · ×1
+- simple uniform hashing · ×1
+- simrank_similarity · ×1
+- simulation theorem · ×1
+- singly linked list · ×1
+- singularity analysis · ×1
+- snap_aggregation · ×1
+- sorted-string table · ×1
+- sorting algorithm · ×1
+- space ordering method · ×1
+- spatial access method · ×1
+- square_clustering · ×1
+- star-shaped polygon · ×1
+- state transition · ×1
+- static Huffman coding · ×1
+- straight-line drawing · ×1
+- strategy_largest_first · ×1
+- strategy_smallest_last · ×1
+- strictly decreasing · ×1
+- strictly increasing · ×1
+- string editing problem · ×1
+- string searching · ×1
+- strongly NP-hard · ×1
+- subgraph isomorphism · ×1
+- suffix automaton · ×1
+- superimposed code · ×1
+- symmetric binary B-tree · ×1
+- symmetric traversal · ×1
+- symmetric_difference · ×1
+- symmetrical traversal · ×1
+- symmetry breaking · ×1
+- tabulation hashing · ×1
+- ternary search tree · ×1
+- threaded binary tree · ×1
+- three-way merge sort · ×1
+- time/space complexity · ×1
+- top-down radix sort · ×1
+- top-down tree automaton · ×1
+- topological order · ×1
+- topological_generations · ×1
+- tournament_matrix · ×1
+- transition function · ×1
+- transitive closure · ×1
+- transitive reduction · ×1
+- transitive_closure · ×1
+- transitive_closure_dag · ×1
+- transitive_reduction · ×1
+- traveling salesman · ×1
+- tree contraction · ×1
+- tree editing problem · ×1
+- tree_broadcast_center · ×1
+- tree_broadcast_time · ×1
+- triangle inequality · ×1
+- triconnected graph · ×1
+- trinary function · ×1
+- tutte_polynomial · ×1
+- two-level grid file · ×1
+- two-terminal dag · ×1
+- two-way linked list · ×1
+- two-way merge sort · ×1
+- uncomputable function · ×1
+- uncomputable problem · ×1
+- undecidable language · ×1
+- undecidable problem · ×1
+- undirected graph · ×1
+- uniform circuit family · ×1
+- union of automata · ×1
+- universal B-tree · ×1
+- universal Turing machine · ×1
+- universal hashing · ×1
+- unsolvable problem · ×1
+- upper triangular matrix · ×1
+- vAttention · ×1
+- van Emde-Boas priority queue · ×1
+- vehicle routing problem · ×1
+- vertex connectivity · ×1
+- vertex covering problem · ×1
+- vertical visibility map · ×1
+- von Neumann's coin flip algorithm · ×1
+- weight-balanced tree · ×1
+- weighted digraph · ×1
+- within_inter_cluster · ×1
+- work-depth model · ×1
+- zero-based array · ×1

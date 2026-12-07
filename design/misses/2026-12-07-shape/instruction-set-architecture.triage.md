@@ -1,0 +1,376 @@
+# Missed-guess triage: instruction-set-architecture.md (2026-12-07)
+
+## instruction-set-architecture · Name an instruction set architecture
+
+- Book E (×1): **in the Inbox only: still rejected in play until promoted**
+- HP 3000 (×1): already in the bank
+- Z8000 (×1): already in the bank
+- 1100/2200 series (×1): **to the Inbox** as UNIVAC 1100/2200 series (leak): The UNIVAC 1100/2200 mainframe line had its own named 36-bit instruction set architecture.
+- AMD 29000 (×1): **to the Inbox** as AMD Am29000 (race): The Am29000 was AMD's named RISC instruction set architecture, used in embedded and printer processors.
+- AMD Athlon (×1): not an answer: Athlon is a processor line that implements the x86 ISA, not an ISA itself.
+- AMD/NexGen K6 (×1): not an answer: The K6 is a processor family, not an instruction set architecture.
+- ARM architecture [ 14 ] ARMv1 (×1): not an answer: This is scraped page text with a citation marker, not a clean name.
+- ARMv5 Extensions Thumb [ 15 ] (×1): not an answer: This is scraped page text with a citation marker, not a clean name.
+- ARMv6 Extensions Thumb-2 [ 17 ] (×1): not an answer: This is scraped page text with a citation marker, not a clean name.
+- ARMv7 Extensions Thumb-2 (×1): the model's name 'ARMv7' is already in the bank: ARMv7 is a real named ISA version, with Thumb-2 as one of its extensions.
+- Acknowledgements (×1): not an answer: This is a page section heading, not an ISA.
+- Advanced Encryption Standard (×1): not an answer: AES is a cipher standard, not an instruction set architecture.
+- All in a Day's Work, (×1): not an answer: This is page text or a quotation, not an ISA.
+- Allen Baum (×1): not an answer: This is a person's name, not an ISA.
+- Alternating Turing machine (×1): not an answer: This is a theoretical computation model, not an ISA.
+- Apollo Guidance Computer (×1): not an answer: This names a computer system rather than an instruction set architecture.
+- Apollo entry in workstation processor section (×1): not an answer: This is page text, not an ISA.
+- Application-specific (×1): not an answer: This is a generic adjective, not a named ISA.
+- B2000/B3000/B4000 series (×1): **to the Inbox** (judge unsure) as Burroughs B2000/B3000/B4000 series (race): These are Burroughs computer series, and I cannot confirm they count as a named instruction set architecture.
+- B5000 series and B6000/B7000 series (×1): **to the Inbox** as Burroughs B5000 series (leak): The Burroughs B5000 series had a named stack-based instruction set architecture, carried into the B6000/B7000 line.
+- Barbara Zivkov (×1): not an answer: This is a person's name, not an ISA.
+- Bill Worley (×1): not an answer: This is a person's name, not an ISA.
+- Binary decoder Address decoder (×1): not an answer: This describes a hardware component, not an ISA.
+- Bob Supnik (×1): not an answer: This is a person's name, not an ISA.
+- Bob Supnik's CVAX description (×1): not an answer: This is a description of a VAX implementation, not a named ISA.
+- Bob Supnik's NVAX description (×1): not an answer: This is a description of a VAX implementation, not a named ISA.
+- Bob Supnik's Rigel description (×1): not an answer: This is a description of a VAX implementation, not a named ISA.
+- Bob Supnik's microVAX description (×1): not an answer: A page or description about a VAX implementation, not the name of an instruction set architecture.
+- Bob Supnik's v11 description (×1): not an answer: A page or description about the V11 implementation, not an instruction set architecture name.
+- Bruce Lightner (×1): not an answer: A person's name, not an instruction set architecture.
+- By application Microprocessor (×1): not an answer: A section heading from a list, not an instruction set architecture.
+- CDC 6000 Central Processor (×1): not an answer: A hardware component of a machine family, not a named instruction set architecture.
+- CDC 6000 Peripheral Processor (×1): not an answer: A hardware component of a machine family, not a named instruction set architecture.
+- CDC 924 (×1): not an answer: A computer model name, not an instruction set architecture.
+- CEVA-XC4000 (×1): **to the Inbox** (judge unsure) as CEVA-XC4000 (race): A named DSP processor family whose instruction set may or may not be treated as a named ISA; unclear.
+- CEVA-XM4 (×1): **to the Inbox** (judge unsure) as CEVA-XM4 (race): A named DSP processor family whose instruction set may or may not be treated as a named ISA; unclear.
+- Cache performance metrics (×1): not an answer: A general topic in computer architecture, not an instruction set architecture.
+- Cell Broadband Engine Architecture (×1): **to the Inbox** as Cell Broadband Engine Architecture (race): A real named processor architecture from IBM, Sony and Toshiba, defining the Cell processor's instruction set.
+- CompactRISC (×1): **to the Inbox** as CompactRISC (race): A real named instruction set architecture from National Semiconductor (the CR16 family).
+- Comparison Addressing modes (×1): not an answer: A section title about addressing modes, not an instruction set architecture.
+- Comparison of CPU microarchitectures (×1): not an answer: An article title about a comparison, not an instruction set architecture.
+- Computer Engineering (×1): not an answer: A discipline, not an instruction set architecture.
+- Computer performance by orders of magnitude (×1): not an answer: An article title about performance, not an instruction set architecture.
+- Considerations about the list (×1): not an answer: Page text, not an instruction set architecture.
+- Culler-7 web page (×1): not an answer: A web page reference, not an instruction set architecture.
+- CyberMuseum for Digital Equipment Corp (×1): not an answer: A museum page about a company, not an instruction set architecture.
+- DDP Series 16 model 316 and 516 (×1): not an answer: Computer model names, not an instruction set architecture name.
+- DEC StrongARM StrongARM 110 (×1): not an answer: A processor implementation of the ARM architecture, not an instruction set architecture name itself.
+- DEC entry in minicomputer section (×1): not an answer: Page text, not an instruction set architecture.
+- DEC entry in workstation section (×1): not an answer: Page text, not an instruction set architecture.
+- DECSYSTEM-20 (×1): not an answer: A computer system whose instruction set is PDP-10 based; the system itself is not an instruction set architecture name.
+- DG Nova (×1): **to the Inbox** (judge unsure) as DG Nova (leak): A minicomputer line whose instruction set is known as the Nova instruction set, so it is borderline.
+- DSP processors (×1): not an answer: Generic category of processors, not a named instruction set architecture.
+- DSP56800 (×1): **to the Inbox** as DSP56800 (race): Motorola/Freescale DSP56800 is a named 16-bit DSP instruction set architecture.
+- DSP56800 [ 123 ] (×1): not an answer: Wikipedia citation marker left in page text, not a distinct answer.
+- DSPs HiFi Audio and Voice DSPs (×1): not an answer: Page text describing DSP product families, not a named instruction set architecture.
+- Dave Ditzel (×1): not an answer: A person, not an instruction set architecture.
+- Dave Patterson and Wayne Rosing (×1): not an answer: People's names, not an instruction set architecture.
+- David Shippy (×1): not an answer: A person, not an instruction set architecture.
+- Dead Supercomputer Society (×1): not an answer: A computing history website, not an instruction set architecture.
+- Design Of A Computer (×1): not an answer: A paper or article title, not an instruction set architecture.
+- Designing an Alpha Processor, (×1): not an answer: A paper title, not an instruction set architecture.
+- Deterministic finite automaton (×1): not an answer: A theoretical computing model, not an instruction set architecture.
+- Developing the AMD-K5 Architecture, (×1): not an answer: A paper title about a processor, not an instruction set architecture itself.
+- Digital signal processor (×1): not an answer: Generic device category, not a named instruction set architecture.
+- Dynamic frequency scaling (×1): not an answer: A power management technique, not an instruction set architecture.
+- ECLIPSE/MV (×1): **to the Inbox** as ECLIPSE/MV (race): Data General Eclipse MV line has its own named instruction set architecture.
+- ETA Systems Hardware Technologies (×1): not an answer: A company or page title, not an instruction set architecture.
+- Edithistory:List of instruction sets (×1): not an answer: Wiki page title text, not an instruction set architecture.
+- Embedded processors (×1): not an answer: Generic category of processors, not a named instruction set architecture.
+- Engineer's Orientation Manual (×1): not an answer: A document title, not an instruction set architecture.
+- Eric Smith's list of papers on the 432 (×1): not an answer: A reference list description, not an instruction set architecture.
+- Evaluation of a Commercial Microprocessor, (×1): not an answer: A paper title, not an instruction set architecture.
+- F2MC Series F2MC-16 Family (×1): **to the Inbox** as F2MC-16 (race): Fujitsu F2MC-16 is a named 16-bit microcontroller instruction set architecture family.
+- Finite-state machine with datapath (×1): not an answer: A hardware design model, not an instruction set architecture.
+- Floating-point arithmetic (×1): not an answer: A numeric concept, not an instruction set architecture.
+- Floating-point operations per second (×1): not an answer: A performance metric, not an instruction set architecture.
+- Functional units Arithmetic logic unit (×1): not an answer: A description of execution hardware, not a named instruction set architecture.
+- G. Bell (×1): not an answer: A person's name, not an instruction set architecture.
+- G. Bell and W. Strecker (×1): not an answer: Names of authors, not an instruction set architecture.
+- G4 (×1): not an answer: A marketing name for a PowerPC processor generation, not a named instruction set architecture.
+- General Electric section (×1): not an answer: A company division, not an instruction set architecture.
+- Getting It Right, (×1): not an answer: Page text fragment, not an instruction set architecture.
+- Gordon Bell's talk on Cray (×1): not an answer: A talk about a machine family, not a named instruction set architecture.
+- Graphics processing unit (×1): not an answer: A general category of processor, not a named instruction set architecture.
+- HIS Series 60 Level 66 and Level 66/DPS (×1): **to the Inbox** (judge unsure) as Honeywell Series 60 Level 66 (heisenbug): A Honeywell mainframe model line whose instruction set may be the intended answer, but the ISA-versus-machine distinction is unclear.
+- HP 2100 (×1): **to the Inbox** as HP 2100 (race): A Hewlett-Packard minicomputer family with its own named instruction set.
+- HP Journal April 1995 issue (×1): not an answer: A publication issue, not an instruction set architecture.
+- HP Journal August 1997 issue (×1): not an answer: A publication issue, not an instruction set architecture.
+- HP Journal February 1996 issue (×1): not an answer: A publication issue, not an instruction set architecture.
+- HP Journal June 1997 issue (×1): not an answer: A publication issue, not an instruction set architecture.
+- HT RISC (×1): **to the Inbox** (judge unsure) as HT RISC (heisenbug): I do not recognise this as a named instruction set architecture, so it needs review.
+- Hardware security module (×1): not an answer: A hardware device category, not an instruction set architecture.
+- Heterogeneous architecture (×1): not an answer: A general design concept, not a named instruction set architecture.
+- HiFi Audio and Voice DSPs (×1): not an answer: A description of audio processor products, not a named instruction set architecture.
+- Historical background for HP/Intel EPIC and IA-64 (×1): not an answer: A page title about a topic, not a named instruction set architecture.
+- History of general-purpose CPUs (×1): not an answer: A subject area, not a named instruction set architecture.
+- Hypercomputation (×1): not an answer: A theoretical concept, not a named instruction set architecture.
+- IBM 1130 / IBM 1800 (×1): **to the Inbox** as IBM 1130 (race): The IBM 1130 is a named computer with its own instruction set; the IBM 1800 is a related model.
+- IBM 1130 /IBM 1800 (×1): already added to the Inbox earlier in this run: The IBM 1130 is a named computer with its own instruction set; the IBM 1800 is a related model.
+- IBM 1400 series / IBM 7010 (×1): **to the Inbox** as IBM 1400 series (race): The IBM 1400 series and IBM 7010 are named IBM computer lines with their own instruction sets.
+- IBM 1400 series/IBM 7010 (×1): already added to the Inbox earlier in this run: The IBM 1400 series and IBM 7010 are named IBM computer lines with their own instruction sets.
+- IBM 1620 / IBM 1710 (×1): **to the Inbox** as IBM 1620 (race): The IBM 1620 was a real computer with a documented instruction set; the 1710 is a control system attached to it.
+- IBM 1620/IBM 1710 (×1): already added to the Inbox earlier in this run: The IBM 1620 was a real computer with a documented instruction set; the 1710 is a control system attached to it.
+- IBM 650 (×1): **to the Inbox** as IBM 650 (leak): The IBM 650 was a real 1950s drum computer with its own documented instruction set.
+- IBM 701 (×1): **to the Inbox** as IBM 701 (race): The IBM 701 was IBM's first commercial scientific computer, with a documented instruction set.
+- IBM 702 (×1): **to the Inbox** as IBM 702 (race): The IBM 702 was a real 1950s business computer with its own instruction set.
+- IBM 702 /IBM 705/ IBM 7080 (×1): the model's name 'IBM 702' is **in the Inbox only: still rejected in play**: The IBM 702, 705 and 7080 were real IBM computers, each with its own instruction set.
+- IBM 702/IBM 705/IBM 7080 (×1): the model's name 'IBM 702' is **in the Inbox only: still rejected in play**: The IBM 702, 705 and 7080 were real IBM computers, each with its own instruction set.
+- IBM 704 (×1): **to the Inbox** as IBM 704 (leak): The IBM 704 was a real 1950s mainframe with a documented instruction set.
+- IBM 704 / IBM 709 / IBM 7090 /IBM 7094/ IBM 7040 / IBM 7044 (×1): the model's name 'IBM 704' is **in the Inbox only: still rejected in play**: These are real IBM 700-series computers, each with a documented instruction set.
+- IBM 704/IBM 709/IBM 7090/IBM 7094/IBM 7040/IBM 7044 (×1): the model's name 'IBM 704' is **in the Inbox only: still rejected in play**: These are real IBM 700-series computers, each with a documented instruction set.
+- IBM 7070 /IBM 7072/ IBM 7074 (×1): **to the Inbox** as IBM 7070 (race): The IBM 7070, 7072 and 7074 were real IBM computers with documented instruction sets.
+- IBM 7070/IBM 7072/IBM 7074 (×1): already added to the Inbox earlier in this run: The IBM 7070, 7072 and 7074 were real IBM computers with documented instruction sets.
+- IBM 709 (×1): **to the Inbox** as IBM 709 (race): The IBM 709 was a real vacuum-tube computer with its own instruction set.
+- IBM ACS [ca. 1967] (×1): **to the Inbox** as IBM ACS (heisenbug): The IBM Advanced Computer System was a named 1960s IBM processor design with its own architecture, though it was never shipped.
+- IBM Stretch [ca. 1960] (×1): **to the Inbox** as IBM Stretch (leak): IBM Stretch (IBM 7030) was a real 1960s supercomputer with its own documented instruction set.
+- IBM System/38/IBM AS/400/ IBM System i MI code [ 68 ] [ 69 ] (×1): **to the Inbox** as IBM System i MI (heisenbug): The IBM i Machine Interface (MI) is a named, documented virtual instruction set used by System/38 and AS/400.
+- IBM hexadecimal floating-point (×1): not an answer: This names a number format, not a processor instruction set architecture.
+- IBM icon of progress (×1): not an answer: This is an image or page element, not a processor instruction set architecture.
+- IBM page on 701 team (×1): not an answer: This is page text about a team, not an instruction set architecture.
+- IBM page on NORC team (×1): not an answer: This is page text about a team, not an instruction set architecture.
+- IBM's 360 and Early 370 Systems (×1): not an answer: This is a page-title style description of a product family, not a single named instruction set architecture.
+- IBM's Early Computers (×1): not an answer: This is a generic page title, not a named instruction set architecture.
+- IEEE Micro article (×1): not an answer: This is a publication reference, not a processor instruction set architecture.
+- IEEE Micro special issue on IA-64 (×1): not an answer: This is a journal issue about IA-64, not the instruction set architecture itself.
+- Independence architecture processors (×1): **to the Inbox** (judge unsure) as Independence architecture processors (heisenbug): I do not recognise a processor family by this name, so a reviewer should check where it was found.
+- Instruction pipelining Pipeline stall (×1): not an answer: A pipelining concept and a hazard, not a named instruction set architecture.
+- Instruction set architecture (×1): not an answer: The generic concept itself, not a named instance.
+- Instruction set architectures (×1): not an answer: The plural generic concept, not a named instance.
+- Integrated memory controller (×1): not an answer: A hardware component, not an instruction set architecture.
+- Intel Itanium Processor Core (×1): **to the Inbox** as Itanium (IA-64) (npe): Refers to the Itanium processor line, whose named instruction set architecture is IA-64.
+- Intel StrongArm page (×1): not an answer: Names a processor implementation and page text, not an instruction set architecture.
+- Itanium microarchitecture (×1): the model's name 'Itanium (IA-64)' is **in the Inbox only: still rejected in play**: Refers to the Itanium design, whose named instruction set architecture is IA-64.
+- Java processor section (×1): not an answer: Section heading text, not a named instruction set architecture.
+- Java processors (×1): not an answer: A category of processors, not a named instruction set architecture.
+- Joe Circello (×1): not an answer: A person, not an instruction set architecture.
+- Joe Smith's PDP-10 site (×1): not an answer: A website, not an instruction set architecture.
+- Joel Birnbaum's talk (×1): not an answer: A talk, not an instruction set architecture.
+- Keith Diefendorff (×1): not an answer: A person, not an instruction set architecture.
+- Kevin McGrath (×1): not an answer: A person, not an instruction set architecture.
+- LISP processors (×1): not an answer: A category of processors, not a named instruction set architecture.
+- LLNL S1 (×1): **to the Inbox** as S-1 (LLNL) (race): The Lawrence Livermore S-1 processor project defined its own named instruction set architecture.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not an instruction set architecture.
+- List of Synology products (×1): not an answer: A product list page title, not an instruction set architecture.
+- List of USB video class devices (×1): not an answer: A list page title, not an instruction set architecture.
+- List of common microcontrollers (×1): not an answer: A list page title, not an instruction set architecture.
+- List of free and open-source EDA software (×1): not an answer: A list page title, not an instruction set architecture.
+- MIL-STD-1750A (×1): **to the Inbox** as MIL-STD-1750A (race): A named US military 16-bit instruction set architecture standard.
+- MIPS II (×1): **to the Inbox** as MIPS II (race): A named revision of the MIPS instruction set architecture.
+- MIPS V (×1): **to the Inbox** as MIPS V (heisenbug): A named revision of the MIPS instruction set architecture.
+- MIPS architecture MIPS I (×1): **to the Inbox** as MIPS I (npe): The first named revision of the MIPS instruction set architecture.
+- MMX extensions (×1): **to the Inbox** as MMX (leak): Intel's SIMD instruction set extension to the x86 architecture.
+- MV/8000 background material used for CPSC 3300 at Clemson (×1): not an answer: Course-material page text, not an ISA name.
+- Mainframe processors (×1): not an answer: A category of machines, not a named ISA.
+- Marc Tremblay (×1): not an answer: A person's name, not an ISA.
+- Marvin Denman (×1): not an answer: A person's name, not an ISA.
+- Memory dependence prediction (×1): not an answer: A microarchitectural technique, not an ISA.
+- Memory hierarchy Virtual memory (×1): not an answer: Concept/page text, not an ISA.
+- Metaflow web page (×1): not an answer: Web page reference, not an ISA.
+- Michael Mahon (×1): not an answer: A person's name, not an ISA.
+- Microarchitecture (×1): not an answer: A general design concept, not a named ISA.
+- Microcomputer processors (×1): not an answer: A category, not a named ISA.
+- Microprocessor chronology (×1): not an answer: A historical article title, not an ISA.
+- Mike Shebanow (×1): not an answer: A person's name, not an ISA.
+- Minicomputer and Superminicomputer processors (×1): not an answer: A category, not a named ISA.
+- Minisupercomputer processors (×1): not an answer: A category, not a named ISA.
+- Motorola MC1431x0 (×1): **to the Inbox** (judge unsure) as Motorola MC1431x0 (heisenbug): Not recognised as a named Motorola processor or ISA; needs review.
+- Multics Repository at Stratus Computer (×1): not an answer: A web archive, not an ISA.
+- Multiflow Computer (×1): not an answer: A company name, not an ISA.
+- Multimedia processors (×1): not an answer: A category, not a named ISA.
+- NEC ACOS System 1500 [ 136 ] (×1): not an answer: A system name with a citation marker, not an ISA.
+- NS320xx [ 128 ] [ 129 ] [ 130 ] (×1): the model's name 'NS320xx' is already in the bank: National Semiconductor's NS32000 processor family and its instruction set architecture.
+- Nondeterministic Turing machine (×1): not an answer: A theoretical computation model, not an ISA.
+- O (×1): not an answer: A single letter, not an ISA.
+- Orthogonal instruction set (×1): not an answer: A design property, not a named ISA.
+- Other language-based processors (×1): not an answer: A category, not a named ISA.
+- Other language-directed processors (×1): not an answer: A generic category description, not a named instruction set architecture.
+- P6 background material used for CPSC 3300 at Clemson (×1): not an answer: Course material about the P6 microarchitecture, not an instruction set architecture name.
+- PA 8500 (×1): not an answer: A PA-RISC processor implementation, not an instruction set architecture itself.
+- PA-RISC 1.1 MAX-1 SIMD extensions (×1): not an answer: An extension to the PA-RISC architecture, not a standalone instruction set architecture.
+- PA-RISC 2.0 MAX-2 SIMD extensions (×1): not an answer: An extension to the PA-RISC architecture, not a standalone instruction set architecture.
+- PA-RISC PA-RISC 1.0 (×1): the model's name 'PA-RISC' is already in the bank: Hewlett-Packard's PA-RISC is a real named instruction set architecture; the guess repeats the name with a version.
+- PDP-4 / PDP-7 / PDP-9 / PDP-15 (×1): **to the Inbox** as PDP-4 / PDP-7 / PDP-9 / PDP-15 (heisenbug): Digital's PDP-4, PDP-7, PDP-9 and PDP-15 minicomputers share a real instruction set architecture family.
+- PDP-5 / PDP-8 / PDP-12 (×1): **to the Inbox** as PDP-5 / PDP-8 / PDP-12 (leak): The PDP-8 instruction set is a real named architecture, with the PDP-5 and PDP-12 as related Digital machines.
+- PDP-5 [ 29 ] PDP-8 [ 30 ] (×1): not an answer: Page text with citation markers rather than a clean name.
+- PDP-6 / PDP-10 / DECSYSTEM-20 (×1): **to the Inbox** as PDP-6 / PDP-10 / DECSYSTEM-20 (race): The PDP-10 instruction set is a real named architecture, shared with the PDP-6 and DECSYSTEM-20.
+- PIC microcontroller Mid-range PIC [ 47 ] (×1): not an answer: Page text with a citation marker rather than a clean instruction set name.
+- PR release (×1): not an answer: Not an instruction set architecture; it reads as a press release.
+- Peter Hsu (×1): not an answer: A person's name, not an instruction set architecture.
+- Phil Hester (×1): not an answer: A person's name, not an instruction set architecture.
+- Phil Koopman's description of the NC4016 (×1): not an answer: A description of a source by a person, not a named instruction set architecture.
+- Phil Koopman's description of the RTX 2000 (×1): not an answer: A description of a source by a person, not a named instruction set architecture.
+- Power ISA Power ISA v2.03 (×1): the model's name 'Power ISA' is already in the bank: Power ISA is a real named instruction set architecture; the guess repeats it with a version.
+- Probabilistic Turing machine (×1): not an answer: A theoretical computational model, not a named instruction set architecture.
+- Processor technologies Models Abstract machine (×1): not an answer: Page text fragments, not an instruction set architecture.
+- Quantum cellular automaton (×1): not an answer: A computing model, not an instruction set architecture.
+- Random-access stored program (×1): not an answer: A theoretical abstract machine model, not a named instruction set architecture.
+- Real Machines (×1): not an answer: A generic phrase, not an instruction set architecture.
+- Reconfigurable Processor (×1): not an answer: A generic category of processor, not a named instruction set architecture.
+- Register machines Counter (×1): not an answer: A theoretical abstract model, not a named instruction set architecture.
+- Register–Register (×1): not an answer: A generic architecture class, not a named instruction set architecture.
+- Renesas Electronics Corporation (×1): not an answer: A company, not an instruction set architecture.
+- Revision history (×1): not an answer: Page text, not an instruction set architecture.
+- Richard Brunner (×1): not an answer: A person, not an instruction set architecture.
+- Ruby Lee (×1): not an answer: A person, not an instruction set architecture.
+- SC3900FP (×1): **to the Inbox** (judge unsure) as SC3900FP (heisenbug): I cannot confirm this is a named instruction set architecture, so it goes to review.
+- SH2A-FPU (×1): **to the Inbox** as SH2A-FPU (heisenbug): A named Renesas SuperH-family instruction set variant with floating-point support.
+- SH4AL-DSP (×1): **to the Inbox** as SH4AL-DSP (heisenbug): A named Renesas SuperH-family instruction set variant with DSP extensions.
+- SPARC [ 194 ] [ 195 ] SPARC-V7 [ 196 ] (×1): not an answer: Copied page text with citation markers, not a clean answer.
+- SPARC-V8 [ 196 ] (×1): not an answer: Copied page text with a citation marker, not a clean answer.
+- Selected early workstations (×1): not an answer: Page text, not an instruction set architecture.
+- Selected game processors (×1): not an answer: Page text describing a category, not a named instruction set architecture.
+- Semiconductor device fabrication (×1): not an answer: A manufacturing process, not an instruction set architecture.
+- Series 200 model 200/1200/2200 (×1): not an answer: A computer model line, not an instruction set architecture.
+- Simultaneous Hyperthreading (×1): not an answer: A technique (SMT), not an instruction set architecture.
+- Simultaneous and heterogenous (×1): not an answer: Page text describing a concept, not an instruction set architecture.
+- Stack processors (×1): not an answer: A category of processors, not a named instruction set architecture.
+- Stardent (×1): not an answer: A company, not an instruction set architecture.
+- Stephen Morse (×1): not an answer: A person, not an instruction set architecture.
+- Stephen Undy (×1): not an answer: A person, not an instruction set architecture.
+- StrongARM (×1): not an answer: A processor implementation of the ARM architecture, not an instruction set architecture itself.
+- StrongARM 1100 (×1): not an answer: A specific processor model, not an instruction set architecture.
+- Such a CAD!, (×1): not an answer: A joke or stray text, not an instruction set architecture.
+- Sun JavaChips (×1): not an answer: A product line of Java processors, not an instruction set architecture.
+- SuperH RISC engine Family (×1): the model's name 'SuperH' is already in the bank: SuperH is a named Renesas RISC instruction set architecture family.
+- Supercomputer processors (×1): not an answer: A category of processors, not a named instruction set architecture.
+- Swordfish (×1): not an answer: Swordfish is a storage-management standard and a nickname, not a processor instruction set architecture.
+- Swordfish web page (×1): not an answer: A web page is page text, not a named processor ISA.
+- Synaptic updates per second (×1): not an answer: A performance metric phrase, not a named ISA.
+- System/360 System/370 System/390 z/Architecture (×1): the model's name 'z/Architecture' is already in the bank: IBM's System/360 through z/Architecture is a real, named family of instruction set architectures.
+- Teak Series Teak DSP Core (×1): **to the Inbox** as Teak (race): Teak is a named DSP core architecture family from DSP Group.
+- The Anatomy of a High-Performance Microprocessor (×1): not an answer: This is a book or article title, not an ISA.
+- The CDC 6600 Project (×1): not an answer: This is a project name, not an ISA.
+- The Demise of ETA Systems", (×1): not an answer: This is a book or article title, not an ISA.
+- The ECLIPSE MV/8000 microsequencer (×1): not an answer: A microsequencer is a hardware component, not an instruction set architecture.
+- The ETA Saga", (×1): not an answer: This is a book or article title, not an ISA.
+- The Pentium Chronicles (×1): not an answer: This is a book title, not an ISA.
+- The Soul of a New Machine (×1): not an answer: This is a book title, not an ISA.
+- Things CPU Architects Need To Think About (×1): not an answer: This is a blog post title, not an ISA.
+- Three Rivers PERQ entry in workstation processor section (×1): not an answer: This is page text describing a workstation, not a named ISA.
+- Tom Van Vleck's MULTICS pages (×1): not an answer: These are web pages about an operating system, not an ISA.
+- Tomasulo algorithm Reservation station (×1): not an answer: This is a scheduling algorithm and hardware structure, not an ISA.
+- Tomasulo's algorithm Reservation station (×1): not an answer: This is a scheduling algorithm and hardware structure, not an ISA.
+- Translation lookaside buffer (×1): not an answer: A TLB is a memory-management hardware component, not an ISA.
+- Transport-triggered (×1): **to the Inbox** (judge unsure) as Transport-triggered architecture (race): Transport-triggered is an architecture style with some named instances, and it is unclear whether it counts as a named ISA.
+- Transputer archive (×1): not an answer: An archive is a collection of pages, not an ISA, even though Transputer names one.
+- TriMedia (×1): **to the Inbox** as TriMedia (race): TriMedia is a named Philips VLIW media processor family with its own instruction set.
+- Turing machine Alternating Turing machine (×1): not an answer: This is an abstract computational model, not a processor ISA.
+- Turing machine Universal (×1): not an answer: This is an abstract computational model, not a processor ISA.
+- Ultra-low-voltage (×1): not an answer: This is a power-design category, not a named ISA.
+- Unisys History Newsletter by George Gray (×1): not an answer: This is a newsletter, not an ISA.
+- Univ. of Pittsburg article on Colwell and P6 concept team (×1): not an answer: This is a document about the P6 design team, not an instruction set architecture.
+- V810/V830 (×1): **to the Inbox** as V810 (heisenbug): The NEC V810 is a named processor family with its own instruction set (V800 series), though the V830 is a variant rather than a separate ISA.
+- VAX OpenVMS at 20 (×1): not an answer: This refers to an operating system anniversary, not an instruction set architecture.
+- VIS 2 (×1): **to the Inbox** as VIS 2 (heisenbug): Sun's Visual Instruction Set version 2 is a named SPARC instruction set extension.
+- VIS 3 (×1): **to the Inbox** as VIS 3 (heisenbug): Sun's Visual Instruction Set version 3 is a named SPARC instruction set extension.
+- VLIW processor section (×1): not an answer: This refers to a section of a page, not a named instruction set architecture.
+- VLIW processors (×1): not an answer: This is a general class of processors, not a named instruction set architecture.
+- VelociTI" VLIW architecture (×1): **to the Inbox** as VelociTI VLIW architecture (race): VelociTI is Texas Instruments' named VLIW architecture used in the TMS320C6000 DSP family.
+- Wintel processor section (×1): not an answer: This refers to a section of a page, not a named instruction set architecture.
+- Wintel processors (×1): not an answer: Wintel is a informal term for Windows-on-x86 platforms, not a named instruction set architecture.
+- Workstation processors (×1): not an answer: This is a general class of processors, not a named instruction set architecture.
+- Xerox entry in workstation processor section (×1): not an answer: This refers to a page entry, not a named instruction set architecture.
+- a 1995 interview with D. Allison (×1): not an answer: This is a source reference, not an instruction set architecture.
+- accumulator-based architecture (×1): not an answer: This is a general architecture style, not a named instruction set architecture.
+- adding to it (×1): not an answer: This is a phrase, not an instruction set architecture.
+- additional modes (×1): not an answer: This is a generic phrase, not an instruction set architecture.
+- address registers (×1): not an answer: This refers to a processor component, not an instruction set architecture.
+- addressing modes (×1): not an answer: This refers to an ISA feature, not a named instruction set architecture.
+- analysis of the problems in the IBM Stretch project (×1): not an answer: This is a document about a project, not an instruction set architecture.
+- announce (×1): not an answer: This is a generic word, not an instruction set architecture.
+- announces (×1): not an answer: This is a generic word, not an instruction set architecture.
+- article "List of instruction sets" is from Wikipedia (×1): not an answer: This is a page-source remark, not an instruction set architecture.
+- automotive (×1): not an answer: This is a market category, not a named instruction set architecture.
+- bi-endian (×1): not an answer: This describes a byte-order property, not a named instruction set architecture.
+- big endian (×1): not an answer: This is a byte-order convention, not an instruction set architecture.
+- binary compatibility (×1): not an answer: A property of software and ISAs, not a named instruction set architecture.
+- bit slicing (×1): not an answer: A design technique, not a named instruction set architecture.
+- branch predictor (×1): not an answer: A hardware component, not an instruction set architecture.
+- byte machine (×1): not an answer: A generic description of a byte-addressed machine, not a named ISA.
+- clarify the section (×1): not an answer: Wiki maintenance text, not an ISA name.
+- coherence (×1): not an answer: A memory-consistency concept, not an instruction set architecture.
+- comparison (×1): not an answer: A generic operation or concept, not a named ISA.
+- comparison addressing modes (×1): not an answer: A description of addressing modes, not a named ISA.
+- computer (×1): not an answer: A generic device, not a named instruction set architecture.
+- computing (×1): not an answer: A generic field, not a named instruction set architecture.
+- confusing or unclear (×1): not an answer: Wiki maintenance text, not an ISA name.
+- data types (×1): not an answer: A generic programming concept, not a named ISA.
+- delay slots (×1): not an answer: A pipeline design feature, not a named ISA.
+- described (×1): not an answer: Wiki page text, not an ISA name.
+- division (×1): not an answer: A generic arithmetic operation, not a named ISA.
+- double precision (×1): not an answer: A number format, not a named ISA.
+- embedded processor section (×1): not an answer: Wiki page text, not an ISA name.
+- exponent (×1): not an answer: A generic mathematical term, not a named ISA.
+- floating-point arithmetic (×1): not an answer: A generic arithmetic concept, not a named ISA.
+- fused multiply-add (×1): not an answer: An arithmetic operation, not a named ISA.
+- general-purpose-register (×1): not an answer: A generic architectural concept, not a named ISA.
+- hardware (×1): not an answer: A generic term, not a named ISA.
+- i960 CA/MM/JX comparison (×1): not an answer: Page text comparing i960 variants, not an ISA name.
+- iAPX 432 [ 96 ] [ 97 ] [ 98 ] [ 99 ] (×1): the model's name 'iAPX 432' is already in the bank: Intel's iAPX 432 is a real named ISA; the bracketed numbers are citation markers from page text.
+- independence arch. processor section (×1): not an answer: Wiki page text, not an ISA name.
+- input/output (×1): not an answer: A general concept (I/O), not a named instruction set architecture.
+- instruction set (×1): not an answer: A generic term, not a named instruction set architecture.
+- instruction set architecture (×1): not an answer: The category itself, not a named instance of one.
+- instruction set § Number of operands (×1): not an answer: Wikipedia section heading text, not an architecture name.
+- instruction sets (×1): not an answer: A generic plural term, not a named instruction set architecture.
+- interface (×1): not an answer: A generic concept, not a named instruction set architecture.
+- interlock (×1): not an answer: A pipeline hazard mechanism, not an instruction set architecture.
+- last updated (×1): not an answer: Page text, not an architecture name.
+- little endian (×1): not an answer: A byte-order concept, not a named instruction set architecture.
+- load/store architecture (×1): not an answer: A general design class, not a specific named architecture.
+- load–store (×1): not an answer: A general design class, not a specific named architecture.
+- machine designs admired by computer architects (×1): not an answer: Page text, not an architecture name.
+- machine instructions (×1): not an answer: A generic concept, not a named instruction set architecture.
+- machine language (×1): not an answer: A generic concept, not a named instruction set architecture.
+- main memory (×1): not an answer: A hardware concept, not an instruction set architecture.
+- mainframe (×1): not an answer: A class of computer, not a named instruction set architecture.
+- mantissa (×1): not an answer: A floating-point term, not an instruction set architecture.
+- memory consistency (×1): not an answer: A memory model concept, not an instruction set architecture.
+- microarchitecture (×1): not an answer: A implementation-level concept, not a named instruction set architecture.
+- minicomputer (×1): not an answer: A class of computer, not a named instruction set architecture.
+- mode [ 19 ] [ 20 ] (×1): not an answer: Citation markers and page text, not an architecture name.
+- modified (×1): not an answer: A generic word, not an architecture name.
+- multimedia processor section (×1): not an answer: Page text, not an architecture name.
+- multiplication (×1): not an answer: An arithmetic operation, not an instruction set architecture.
+- nines' complement (×1): not an answer: A number representation concept, not an instruction set architecture.
+- offset binary (×1): not an answer: A number encoding scheme, not a processor instruction set architecture.
+- ones' complement (×1): not an answer: A number representation, not a processor instruction set architecture.
+- online (×1): not an answer: A general word, not a processor instruction set architecture.
+- opcode prefixes (×1): not an answer: An encoding mechanism, not a named instruction set architecture.
+- operands (×1): not an answer: A generic instruction component, not a named architecture.
+- oral history (×1): not an answer: Not a processor instruction set architecture.
+- orthogonal instruction set (×1): not an answer: A design principle, not a named instance of an instruction set architecture.
+- others variable (×1): not an answer: Not a processor instruction set architecture.
+- performance (×1): not an answer: A general concept, not a named architecture.
+- picture of "PDP-6 Design Team (×1): not an answer: Page text about a photo, not an instruction set architecture.
+- pipeline (×1): not an answer: A processor technique, not a named architecture.
+- power of two (×1): not an answer: A mathematical concept, not an instruction set architecture.
+- programmer (×1): not an answer: A person, not an instruction set architecture.
+- register files (×1): not an answer: A hardware component, not a named architecture.
+- register renaming (×1): not an answer: A microarchitectural technique, not an instruction set architecture.
+- register windows (×1): not an answer: A register feature of some architectures, not an instruction set architecture itself.
+- register-banks (×1): not an answer: A hardware feature, not a named architecture.
+- registers (×1): not an answer: A generic hardware concept, not a named architecture.
+- replacement policies (×1): not an answer: A cache concept, not an instruction set architecture.
+- representations (×1): not an answer: A generic term, not a named architecture.
+- sandpile.org (×1): not an answer: A website, not an instruction set architecture.
+- saturation arithmetic (×1): not an answer: An arithmetic technique, not an instruction set architecture.
+- selected April 1995 comp.arch traffic discussing the 432 (×1): not an answer: Page text describing a discussion, not an instruction set architecture.
+- selected game processor section (×1): not an answer: Page text, not an instruction set architecture.
+- sign-magnitude (×1): not an answer: A number representation, not a processor instruction set architecture.
+- single precision (×1): not an answer: A floating-point number format, not a processor instruction set architecture.
+- software (×1): not an answer: A broad category, not a processor instruction set architecture.
+- stack machine (×1): not an answer: A generic architecture class, not a named instruction set architecture.
+- stack processors (×1): not an answer: A generic processor class, not a named instruction set architecture.
+- supercomputer (×1): not an answer: A class of machine, not an instruction set architecture.
+- supercomputer processor section (×1): not an answer: A vague phrase, not a named instruction set architecture.
+- synchronous pipeline (×1): not an answer: A pipeline design concept, not an instruction set architecture.
+- ten's complement (×1): not an answer: A number representation method, not an instruction set architecture.
+- the talk page (×1): not an answer: Wiki page text, not an instruction set architecture.
+- two's complement (×1): not an answer: A number representation method, not an instruction set architecture.
+- variable (×1): not an answer: A programming concept, not an instruction set architecture.
+- variable-length instuction set (×1): not an answer: A generic design property with a typo, not a named instruction set architecture.
+- vector processor (×1): not an answer: A generic processor class, not a named instruction set architecture.
+- where are they now?, (×1): not an answer: A phrase, not an instruction set architecture.
+- with datapath (×1): not an answer: A hardware term, not a named instruction set architecture.
+- word machine (×1): not an answer: A generic machine term, not a named instruction set architecture.
+- workstation processor section (×1): not an answer: A vague phrase, not a named instruction set architecture.
+- x86 instruction listings (×1): not an answer: Documentation about x86, not an instruction set architecture itself.
+- μCOM-87 Family μCOM-87 Series (×1): **to the Inbox** as μCOM-87 (race): NEC's μCOM-87 is a named 8-bit microcontroller family with its own instruction set.

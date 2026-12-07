@@ -32,6 +32,7 @@ id: information-unit · domain: everyday-computing · status: draft
 
 ## Race condition
 - quebibyte | QiB | quebi (auto)
+- zettabit (auto)
 
 ## Heisenbug
 - hextet (auto)
@@ -56,20 +57,17 @@ id: information-unit · domain: everyday-computing · status: draft
 - pebibyte | PiB | pebi (auto)
 - halfword (auto)
 - longword (auto)
+- tribit | triad (auto)
+- yottabit (auto)
+- ronnabit (auto)
+- quettabit (auto)
+- pebibit | Pibit (auto)
+- exbibit | Eibit (auto)
+- zebibit | Zibit (auto)
+- yobibit | Yibit (auto)
 
 ## Bit Flip
 - deciban
 
 ## Inbox
-- tribit | triad (suggested: heisenbug)
-- zettabit (suggested: race)
-- yottabit (suggested: heisenbug)
-- ronnabit (suggested: heisenbug)
-- quettabit (suggested: heisenbug)
-- pebibit (suggested: heisenbug)
-- exbibit (suggested: heisenbug)
-- zebibit (suggested: heisenbug)
-- yobibit (suggested: heisenbug)
 - oword (suggested: heisenbug)
-- yword (suggested: heisenbug)
-- zword (suggested: heisenbug)

@@ -209,3 +209,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 6 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:53 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): zprofile (/etc/zprofile exists on some systems, but it's commonly /etc/zsh/zprofile on Debian; Arch and macOS ship /etc/zprofile top-level. Unsure of base-system status; not recorded in any source, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (71): mailer.conf, gshadow, login.defs, securetty, master.passwd, subuid, subgid, hosts.allow, hosts.deny, ethers, host.conf, netgroup, hosts.equiv, mygate, crypttab, rc.local, ld.so.conf, modules, rc.conf, mke2fs.conf, filesystems, ld.so.cache, rc.subr, modprobe.d, machine-id, timezone, locale.conf, environment, lsb-release, issue.net, vconsole.conf, adjtime, locale.gen, papersize, debian_version, redhat-release, bash.bashrc, zshrc, zshenv, csh.login, csh.cshrc, bash_completion, dircolors, manpath.config, bash.bash_logout, anacrontab, rsyslog.conf, logrotate.conf, periodic.conf, cron.allow, cron.deny, at.deny, at.allow, logrotate.d, rsyslog.d, cron.d, sudoers.d, profile.d, default, cron.daily, apparmor.d, tmpfiles.d, ld.so.conf.d, polkit-1, binfmt.d, crypto-policies, cron.hourly, cron.weekly, cron.monthly, sysctl.d, modules-load.d.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/etc-file.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

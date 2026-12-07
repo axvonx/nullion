@@ -1,0 +1,555 @@
+[
+ {
+  "name": "print",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "len",
+  "aliases": [
+   "length"
+  ],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "input",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "open",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "sorted",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "enumerate",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "isinstance",
+  "aliases": [
+   "is instance"
+  ],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "sum",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "max",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "min",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "abs",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "common"
+ },
+ {
+  "name": "round",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "any",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "all",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "getattr",
+  "aliases": [
+   "get attr"
+  ],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "id",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "next",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "mid"
+ },
+ {
+  "name": "breakpoint",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "aiter",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "anext",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "ascii",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "delattr",
+  "aliases": [
+   "del attr"
+  ],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "issubclass",
+  "aliases": [
+   "is subclass"
+  ],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "callable",
+  "aliases": [],
+  "sub_kind": "functions",
+  "depth": "deep"
+ },
+ {
+  "name": "int",
+  "aliases": [
+   "integer"
+  ],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "str",
+  "aliases": [
+   "string"
+  ],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "list",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "dict",
+  "aliases": [
+   "dictionary"
+  ],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "set",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "tuple",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "float",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "bool",
+  "aliases": [
+   "boolean"
+  ],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "range",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "common"
+ },
+ {
+  "name": "map",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "zip",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "filter",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "object",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "type",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "frozenset",
+  "aliases": [
+   "frozen set"
+  ],
+  "sub_kind": "types",
+  "depth": "mid"
+ },
+ {
+  "name": "memoryview",
+  "aliases": [
+   "memory view"
+  ],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "bytearray",
+  "aliases": [
+   "byte array"
+  ],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "slice",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "complex",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "super",
+  "aliases": [],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "classmethod",
+  "aliases": [
+   "class method"
+  ],
+  "sub_kind": "types",
+  "depth": "deep"
+ },
+ {
+  "name": "None",
+  "aliases": [
+   "NoneType"
+  ],
+  "sub_kind": "constants",
+  "depth": "common"
+ },
+ {
+  "name": "True",
+  "aliases": [],
+  "sub_kind": "constants",
+  "depth": "common"
+ },
+ {
+  "name": "False",
+  "aliases": [],
+  "sub_kind": "constants",
+  "depth": "common"
+ },
+ {
+  "name": "Ellipsis",
+  "aliases": [],
+  "sub_kind": "constants",
+  "depth": "mid"
+ },
+ {
+  "name": "NotImplemented",
+  "aliases": [
+   "not implemented"
+  ],
+  "sub_kind": "constants",
+  "depth": "mid"
+ },
+ {
+  "name": "__debug__",
+  "aliases": [
+   "debug"
+  ],
+  "sub_kind": "constants",
+  "depth": "deep"
+ },
+ {
+  "name": "ValueError",
+  "aliases": [
+   "value error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "TypeError",
+  "aliases": [
+   "type error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "KeyError",
+  "aliases": [
+   "key error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "IndexError",
+  "aliases": [
+   "index error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "Exception",
+  "aliases": [],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "StopIteration",
+  "aliases": [
+   "stop iteration"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "AttributeError",
+  "aliases": [
+   "attribute error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "common"
+ },
+ {
+  "name": "ImportError",
+  "aliases": [
+   "import error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "ZeroDivisionError",
+  "aliases": [
+   "zero division error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "OSError",
+  "aliases": [
+   "IOError",
+   "os error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "FileNotFoundError",
+  "aliases": [
+   "file not found error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "NotImplementedError",
+  "aliases": [
+   "not implemented error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "mid"
+ },
+ {
+  "name": "KeyboardInterrupt",
+  "aliases": [
+   "keyboard interrupt"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "ExceptionGroup",
+  "aliases": [
+   "exception group"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "BaseExceptionGroup",
+  "aliases": [
+   "base exception group"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "PythonFinalizationError",
+  "aliases": [
+   "python finalization error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "GeneratorExit",
+  "aliases": [
+   "generator exit"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "StopAsyncIteration",
+  "aliases": [
+   "stop async iteration"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "UnboundLocalError",
+  "aliases": [
+   "unbound local error"
+  ],
+  "sub_kind": "exceptions",
+  "depth": "deep"
+ },
+ {
+  "name": "DeprecationWarning",
+  "aliases": [
+   "deprecation warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "mid"
+ },
+ {
+  "name": "UserWarning",
+  "aliases": [
+   "user warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "mid"
+ },
+ {
+  "name": "RuntimeWarning",
+  "aliases": [
+   "runtime warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "mid"
+ },
+ {
+  "name": "EncodingWarning",
+  "aliases": [
+   "encoding warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "deep"
+ },
+ {
+  "name": "ResourceWarning",
+  "aliases": [
+   "resource warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "deep"
+ },
+ {
+  "name": "BytesWarning",
+  "aliases": [
+   "bytes warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "deep"
+ },
+ {
+  "name": "UnicodeWarning",
+  "aliases": [
+   "unicode warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "deep"
+ },
+ {
+  "name": "SyntaxWarning",
+  "aliases": [
+   "syntax warning"
+  ],
+  "sub_kind": "warnings",
+  "depth": "deep"
+ }
+]

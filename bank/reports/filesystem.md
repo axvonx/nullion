@@ -61,3 +61,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/filesystem.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Apple DOS, Apple SOS, Atari DOS, GEMDOS, LittleFS, Microsoft Standalone Disk BASIC-80, NWFS, ProDOS, RT-11, Reliance Edge, SPIFFS, Version 6 Unix file system, Version 7 Unix file system, WBFS, MicroDOS file system, Reliance Assure, Reliance Velocity, SpadFS.
+- Folded into an existing answer as an alias (6): MINIX V1 FS -> Minix FS, MINIX V2 FS -> Minix FS, MINIX V3 FS -> Minix FS, NTFS-3G -> NTFS, FAT16B -> FAT16, FAT32X -> FAT32.
+- Rejected to design/inbox-rejected/filesystem.md: 35.
+- Left for you in the Inbox: 28 (27 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 2/4; flagged (stayed in the Inbox): LFS (Ambiguous bare acronym with no source line; Wikipedia only has a disambiguation page. Could mean Log-structured File System (a design/paper, also Sprite LFS) or Linux From Scratch; not a clearly named implementation, so unsure it is a distinct answer.); specfs (No source line, kept from memory. specfs is a BSD/SVR4 kernel-internal vnode layer for device special files, not a mountable file system implementation; falls under kernel-internal interfaces.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): DECtape, IBM SFS.
+- Folded into an existing answer as an alias (1): JFS1 -> JFS.
+- Rejected to design/inbox-rejected/filesystem.md: 16.
+- Left for you in the Inbox: 27 (26 unsure, 1 titles to name, 0 clash with a tiered name).

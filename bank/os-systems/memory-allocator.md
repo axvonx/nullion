@@ -26,6 +26,10 @@ id: memory-allocator · domain: os-systems · status: approved
 - bitmap allocator (auto)
 - jemalloc (auto)
   note: Jason Evans's arena allocator (Firefox, FreeBSD, Redis) — everyone's go-to beyond malloc.
+- Buddy system (auto)
+
+## Memory leak
+- Worst fit (auto)
 
 ## Race condition
 - talloc | Samba talloc (auto)
@@ -64,6 +68,7 @@ id: memory-allocator · domain: os-systems · status: approved
 - DieHarder (auto)
 - Scudo | Scudo Hardened Allocator (auto)
   note: Google's hardened user-mode allocator built to mitigate heap exploitation in Android and Fuchsia.
+- Memory Pool System (auto)
 
 ## Bit Flip
 - Mesh | Mesh allocator

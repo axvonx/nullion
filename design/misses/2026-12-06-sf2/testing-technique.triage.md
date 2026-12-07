@@ -1,0 +1,568 @@
+# Missed-guess triage: testing-technique.md (2026-12-06)
+
+## testing-technique · Name a software testing technique
+
+- 2D computer graphics (×1): not an answer: A computer graphics topic, not a software testing technique.
+- ACM Computing Classification System (×1): not an answer: A subject-indexing taxonomy, not a testing technique.
+- API testing (×1): **to the Inbox** as API testing (npe): A named testing approach covered in testing literature that targets application programming interfaces directly.
+- ASD (×1): not an answer: Ambiguous acronym (e.g., Adaptive Software Development) that is not a testing technique.
+- Access control (×1): not an answer: A security mechanism, not a method for designing or running tests.
+- Acid tests (×1): not an answer: The term refers to browser conformance suites or informal checks, not a standard named testing technique.
+- Agent verification (×1): not an answer: Not a recognized named software testing technique.
+- Agile testing (×1): not an answer: A broad process philosophy rather than a specific named method for designing or running tests.
+- Algebra Linear algebra (×1): not an answer: A mathematics topic, not a software testing technique.
+- Algorithm design (×1): not an answer: A general algorithms topic, not a software testing technique.
+- Algorithmic efficiency (×1): not an answer: A property of algorithms, not a software testing technique.
+- Americans with Disabilities Act of 1990 (×1): not an answer: A US law, not a software testing technique.
+- Analysis of algorithms (×1): not an answer: A theoretical computer science topic, not a software testing technique.
+- Analytical Performance Modeling (×1): not an answer: A system performance evaluation approach, not a named software testing technique.
+- Application performance engineering (×1): not an answer: A broad engineering discipline, not a named testing technique.
+- Application security (×1): not an answer: A broad security field, not a named testing technique.
+- Applied computing (×1): not an answer: A general field name, not a software testing technique.
+- Approximation algorithm (×1): not an answer: An algorithm class for optimization problems, not a testing technique.
+- Armitage (×1): not an answer: A graphical front end for the Metasploit penetration framework, not a testing technique.
+- Artificial General Intelligence (×1): not an answer: An AI research concept, not a software testing technique.
+- Artificial intelligence (×1): not an answer: A broad field, not a software testing technique.
+- Assertion (×1): not an answer: A programming construct rather than a named method for designing or running tests.
+- Attack patterns (×1): **to the Inbox** as Attack patterns (race): Attack pattern-based security testing is described in the software security testing literature (e.g., Hoglund and McGraw).
+- Auticon (×1): not an answer: A company name, not a testing technique.
+- Automata theory (×1): not an answer: A theoretical computer science field, not a software testing technique.
+- Automated planning and scheduling (×1): not an answer: A field of AI, not a software testing technique.
+- Automated reasoning (×1): not an answer: A general AI/logic field, not a named software testing method.
+- Automated theorem proving (×1): not an answer: A logic and verification topic, not a named testing technique.
+- Backward compatibility (×1): not an answer: A product property, not a named test design or execution method on its own.
+- Benchmark (×1): not an answer: A measurement artifact or yardstick, not a named testing technique.
+- Benchmarks (×1): not an answer: A measurement artifact or yardstick, not a named testing technique.
+- Big data (×1): not an answer: A data-scale concept, not a software testing technique.
+- Biologically-inspired computing (×1): not an answer: A computing paradigm, not a software testing technique.
+- Black-box testing All-pairs testing (×1): the model's name 'Black-box testing' is already in the bank: Black-box testing is a standard named technique in testing literature and standards (the second part, all-pairs testing, is also a real technique).
+- Boolean algebra (×1): not an answer: A mathematical structure, not a software testing technique.
+- Bug Debugging (×1): not an answer: Debugging is a fault-fixing activity, not a named testing technique.
+- Bug and issue tracking software (×1): not an answer: A category of tools, not a testing technique.
+- Build automation (×1): not an answer: A build-process practice, not a named testing technique.
+- Burke–Fisher error repair (×1): not an answer: An parser error-correction algorithm, not a software testing method.
+- Business process validation (×1): not an answer: A generic business activity, not a named software testing technique.
+- C# (×1): not an answer: A programming language, not a testing technique.
+- C++ (×1): not an answer: A programming language, not a testing technique.
+- CCO (×1): not an answer: No recognised software testing technique by this name.
+- CD (×1): not an answer: An abbreviation for continuous delivery/deployment, a process, not a testing technique.
+- CI (×1): not an answer: An abbreviation for continuous integration, a process, not a testing technique.
+- CI/CD (×1): not an answer: A delivery pipeline practice, not a named testing technique.
+- CJK characters (×1): not an answer: A character-set category, not a testing technique.
+- CMMI (×1): not an answer: A process maturity model, not a testing technique.
+- Category Commons (×1): not an answer: Not a recognised software testing technique.
+- Category theory (×1): not an answer: A branch of mathematics, not a software testing technique.
+- Cause–effect graph (×1): **to the Inbox** as Cause–effect graph (race): Black-box technique (cause-effect graphing) described in Myers' testing literature and ISO/IEC/IEEE 29119.
+- Cellular automata (×1): not an answer: Computational model, not a software testing technique.
+- Certifying algorithm (×1): not an answer: Algorithm design concept, not a software testing technique.
+- Check completeness of transclusions (×1): not an answer: MediaWiki maintenance script, not a testing technique.
+- Cloud computing (×1): not an answer: Deployment model, not a software testing technique.
+- Cloud testing (×1): not an answer: Describes an environment for testing rather than a named test design or execution method.
+- Code coverage (×1): **to the Inbox** as Code coverage (npe): Structural coverage criteria used to design and assess tests, defined in testing literature and ISO/IEC/IEEE 29119.
+- Code coverage reports (×1): not an answer: Output artifact of coverage tools, not a testing technique.
+- Code integrity (×1): not an answer: General security property, not a named testing method.
+- Coding theory (×1): not an answer: Mathematical field about error-correcting codes, not software testing.
+- Combinatorial optimization (×1): not an answer: Optimization field, not a software testing technique.
+- Compatibility Backward compatibility (×1): not an answer: Software property, not a named testing technique.
+- Compatibility layer (×1): not an answer: Software component, not a testing technique.
+- Compatibility mode (×1): not an answer: Runtime setting, not a testing technique.
+- Compiler Compiler theory (×1): not an answer: Compiler theory topic, not a testing technique.
+- Compiler theory (×1): not an answer: Computer science field, not a testing technique.
+- Component-based software engineering (×1): not an answer: Development methodology, not a testing technique.
+- Component-based usability testing (×1): not an answer: Not clearly a named, established testing method in the literature.
+- Computability theory (×1): not an answer: Theoretical computer science field, not a testing technique.
+- Computational biology (×1): not an answer: Scientific field, not a testing technique.
+- Computational biology Bioinformatics (×1): not an answer: Scientific field, not a testing technique.
+- Computational chemistry (×1): not an answer: Scientific field, not a testing technique.
+- Computational complexity (×1): not an answer: Theoretical computer science concept, not a testing technique.
+- Computational complexity theory (×1): not an answer: Theoretical computer science field, not a testing technique.
+- Computational engineering (×1): not an answer: Broad discipline, not a testing technique.
+- Computational finance (×1): not an answer: A field of applied mathematics and computing, not a software testing technique.
+- Computational geometry (×1): not an answer: A branch of algorithm design, not a software testing technique.
+- Computational healthcare (×1): not an answer: An application domain, not a software testing technique.
+- Computational intelligence (×1): not an answer: A field of AI and soft computing, not a software testing technique.
+- Computational learning theory (×1): not an answer: A theoretical branch of machine learning, not a software testing technique.
+- Computational linguistics (×1): not an answer: A field studying language with computers, not a software testing technique.
+- Computational logic (×1): not an answer: A field of logic in computing, not a software testing technique.
+- Computational mathematics (×1): not an answer: A field of numerical methods, not a software testing technique.
+- Computational medicine (×1): not an answer: An application domain, not a software testing technique.
+- Computational neuroscience (×1): not an answer: A field modelling the nervous system, not a software testing technique.
+- Computational physics (×1): not an answer: A field using numerical simulation in physics, not a software testing technique.
+- Computational problem (×1): not an answer: A generic complexity-theory term, not a software testing technique.
+- Computational social science (×1): not an answer: An interdisciplinary research field, not a software testing technique.
+- Computer algebra (×1): not an answer: A field of symbolic mathematics software, not a software testing technique.
+- Computer architecture (×1): not an answer: A hardware design discipline, not a software testing technique.
+- Computer architecture Microarchitecture (×1): not an answer: A hardware design topic, not a software testing technique.
+- Computer engineering (×1): not an answer: A discipline spanning hardware and software, not a software testing technique.
+- Computer memory (×1): not an answer: A hardware component concept, not a software testing technique.
+- Computer programming (×1): not an answer: The general activity of writing programs, not a software testing technique.
+- Computer science (×1): not an answer: A broad academic discipline, not a software testing technique.
+- Computer vision (×1): not an answer: A field of image analysis, not a software testing technique.
+- Computing platform (×1): not an answer: A generic term for hardware or software environments, not a software testing technique.
+- Concurrent computing (×1): not an answer: A general paradigm of parallel execution, not a software testing technique.
+- Concurrent testing (×1): **to the Inbox** as Concurrency testing (race): Concurrency testing is a named technique for exposing bugs in multithreaded code, described in the testing literature.
+- Conference room pilot (×1): not an answer: An ERP implementation stage term, not a software testing technique.
+- Configuration management (×1): not an answer: A software process discipline for controlling changes to artifacts, not a testing technique.
+- Continued process verification (×1): not an answer: Not a recognised testing technique; the phrase does not appear as a named method in testing standards.
+- Continuous testing (×1): not an answer: A DevOps practice rather than a named method for designing or running tests, so unsure.
+- Control flow (×1): **to the Inbox** as Control flow testing (npe): Control flow testing is a named structural (white-box) technique in the testing literature, though the bare term is loose.
+- Control method (×1): not an answer: Not a named testing technique.
+- Core Security Technologies (×1): not an answer: A vendor/product name, not a testing technique.
+- Corner case (×1): not an answer: Describes a kind of input, not a named testing method in standards; unsure.
+- Cyber-physical system (×1): not an answer: A system type, not a testing technique.
+- DAD (×1): not an answer: Disciplined Agile Delivery is a process framework, not a testing technique.
+- DDD (×1): not an answer: Domain-Driven Design is a modelling approach, not a testing technique.
+- DSDM (×1): not an answer: Dynamic Systems Development Method is a project delivery framework, not a testing technique.
+- Daikon (×1): not an answer: A dynamic invariant detection tool, not a named testing technique.
+- Daily build (×1): not an answer: A build practice, not a testing technique.
+- Data compression (×1): not an answer: Unrelated to software testing.
+- Data mining (×1): not an answer: A data analysis field, not a testing technique.
+- Data model (×1): not an answer: A database design artifact, not a testing technique.
+- Data modeling (×1): not an answer: A database design activity, not a testing technique.
+- Data science (×1): not an answer: A broad analytics field, not a testing technique.
+- Data science Big data (×1): not an answer: Analytics topics, not a testing technique.
+- Data structure (×1): not an answer: A programming concept, not a testing technique.
+- Database Database management (×1): not an answer: Not a testing technique.
+- Database management (×1): not an answer: Not a testing technique.
+- Database theory (×1): not an answer: Not a testing technique.
+- Decision support (×1): not an answer: Not a testing technique.
+- Decision-to-decision path (×1): the model's name 'Decision-to-decision path testing' is already in the bank: DD-path testing is a structural coverage technique described in the testing literature, but it is obscure.
+- Deployment management (×1): not an answer: Release and deployment process, not a method for designing or running tests.
+- Design predicates (×1): not an answer: Not a recognised named testing technique in the literature or standards.
+- Destructive testing (×1): **to the Inbox** as Destructive testing (leak): A named test approach that deliberately pushes the system to failure, described in testing literature.
+- Development testing (×1): not an answer: A generic term for testing during development, not a specific named technique.
+- Diffblue (×1): not an answer: A company and product name, not a testing technique.
+- Differentiable computing (×1): not an answer: A machine learning and numerical computing paradigm, not a testing technique.
+- Digital art (×1): not an answer: Unrelated to software testing.
+- Digital library (×1): not an answer: Unrelated to software testing.
+- Digital marketing (×1): not an answer: Unrelated to software testing.
+- Discrete mathematics (×1): not an answer: A broad mathematical field, not a named testing technique.
+- Discrete mathematics Graph theory (×1): not an answer: A mathematical field, not a named testing technique.
+- Distributed computing (×1): not an answer: A computing paradigm, not a testing technique.
+- Distributed database (×1): not an answer: A data storage system, not a testing technique.
+- Document management (×1): not an answer: Unrelated to software testing.
+- Domain-specific language (×1): not an answer: A programming or specification language type, not a testing technique.
+- Domain-to-range ratio (×1): not an answer: Unsure whether this is an established named testing technique or metric.
+- Dynamic program analysis (×1): not an answer: A broad analysis category that overlaps with testing but is not itself a named test technique.
+- ER model (×1): not an answer: A database design model, not a testing technique.
+- EUP (×1): not an answer: Not a recognised named testing technique.
+- Edge case (×1): not an answer: A concept about inputs, not a named testing method.
+- Edge computing (×1): not an answer: A deployment architecture, not a testing technique.
+- Edit template data (×1): not an answer: Not a recognised testing technique.
+- Educational technology (×1): not an answer: Unrelated to software testing.
+- Educational technology Gamification (×1): not an answer: Unrelated to software testing.
+- Eggplant Software (×1): not an answer: A company name, not a testing technique.
+- Electrical and electronics engineering (×1): not an answer: This is an engineering discipline, not a software testing technique.
+- Electronic design automation (×1): not an answer: This is a hardware design tooling field, not a software testing technique.
+- Electronic publishing (×1): not an answer: This is about producing digital documents, not testing software.
+- Electronic voting (×1): not an answer: This is a voting system, not a software testing technique.
+- Embedded system (×1): not an answer: This is a kind of computer system, not a testing method.
+- Empirical software engineering (×1): not an answer: This is a research field about studying software practice, not a testing technique.
+- Enterprise architecture (×1): not an answer: This is an organizational design discipline, not a testing technique.
+- Enterprise information (×1): not an answer: This is too vague and is not a testing technique.
+- Enterprise software (×1): not an answer: This is a category of software, not a testing method.
+- Essential analysis (×1): not an answer: Essential systems analysis is a requirements modeling method, not a testing technique.
+- Evaluation of machine translation (×1): not an answer: This is a natural language processing evaluation topic, not a software testing technique.
+- Evolutionary computation (×1): not an answer: This is a family of optimization algorithms; its use in testing does not make it a testing technique itself.
+- Exception handling (×1): not an answer: This is a programming construct, not a named method for designing or running tests.
+- Executable UML (×1): not an answer: This is a modeling approach, not a testing technique.
+- Experimental software engineering (×1): not an answer: This is a research methodology, not a testing technique.
+- Extended reality (×1): not an answer: This is an umbrella term for immersive technologies, not a testing technique.
+- Extended reality augmented (×1): not an answer: This is a garbled version of an XR term and is not a testing technique.
+- FDD (×1): not an answer: Feature-Driven Development is a process model, not a testing technique.
+- Fagan inspection (×1): **to the Inbox** as Fagan inspection (leak): It is a formal, structured static review method from Fagan's 1976 paper and covered by the IEEE 1028 inspections standard.
+- Fault tolerance (×1): not an answer: This is a system design property, not a testing technique (fault injection would be one).
+- Federated learning (×1): not an answer: This is a machine learning training approach, not a testing technique.
+- Flaky test (×1): not an answer: This describes a test with nondeterministic results, not a named testing technique.
+- Formal language (×1): not an answer: This is a concept from theoretical computer science, not a testing technique.
+- Formal methods (×1): not an answer: This is a broad family of mathematical specification and verification approaches, not a named testing technique.
+- Formal semantics (×1): not an answer: This is a way of defining program meaning, not a testing technique.
+- Formal verification (×1): not an answer: It proves properties mathematically rather than designing or running tests.
+- Forward compatibility (×1): not an answer: A design property of software versions, not a testing technique.
+- Function model (×1): not an answer: A modelling artifact for system functions, not a testing technique.
+- Functional specification (×1): not an answer: A requirements document, not a method for designing or running tests.
+- GUI (×1): not an answer: Graphical user interface, a thing being tested rather than a technique.
+- GUI builder (×1): not an answer: A tool for constructing interfaces, not a testing technique.
+- Game testing (×1): not an answer: A broad practice area rather than a specifically named technique in the testing literature.
+- Game theory (×1): not an answer: A branch of mathematics about strategic interaction, unrelated to software testing.
+- Garak (×1): not an answer: A vulnerability scanner tool for language models, not a named testing technique.
+- Geographic information (×1): not an answer: Refers to spatial data, not a testing technique.
+- Given-When-Then (×1): **to the Inbox** as Given-When-Then (leak): A behaviour-driven development structure for writing test scenarios, described in BDD literature.
+- Google Guice (×1): not an answer: A dependency injection framework, not a testing technique.
+- Graph algorithm (×1): not an answer: Too generic a category and not a testing technique.
+- Graph theory (×1): not an answer: A mathematical field, not a testing technique.
+- Graphics processing unit (×1): not an answer: A hardware component, not a testing technique.
+- Green computing (×1): not an answer: Concerns energy-efficient computing, not testing.
+- HCL AppScan (×1): not an answer: A commercial security scanning product, not a named testing technique.
+- Happy path (×1): **to the Inbox** as Happy path testing (npe): A named test design approach that exercises the expected main success scenario, common in testing literature.
+- Hardware acceleration (×1): not an answer: A performance technique for offloading computation, not testing.
+- Hardware security (×1): not an answer: A security field about physical hardware, not a testing technique.
+- Human- centered computing (×1): not an answer: A research area about user-focused design, not a testing technique.
+- Human–computer interaction (×1): not an answer: A research field about user interaction, not a testing technique.
+- IDE (×1): not an answer: An integrated development environment, not a testing technique.
+- IDEF (×1): not an answer: A family of process modelling methods, not a testing technique.
+- IEEE standards (×1): not an answer: Too broad a category, not a specific named testing technique.
+- IID (×1): not an answer: Stands for independent and identically distributed, a statistical term, not a software testing technique.
+- IREB (×1): not an answer: The International Requirements Engineering Board is a certification body, not a testing technique.
+- ISO/IEC standards (×1): not an answer: A general class of standards documents, not a named testing technique.
+- ITIL (×1): not an answer: An IT service management framework, not a software testing technique.
+- Image compression (×1): not an answer: A data-encoding topic unrelated to software testing techniques.
+- Image processing (×1): not an answer: A signal and image topic, not a software testing technique.
+- Incremental model (×1): not an answer: A software development lifecycle model, not a testing technique.
+- Information geometry (×1): not an answer: A branch of mathematics, not a software testing technique.
+- Information model (×1): not an answer: A data or design modelling concept, not a testing technique.
+- Information retrieval (×1): not an answer: A field of search and indexing, not a software testing technique.
+- Information science (×1): not an answer: An academic discipline, not a software testing technique.
+- Information security (×1): not an answer: A field of protecting data, not a software testing technique.
+- Information storage (×1): not an answer: A general storage concept, not a software testing technique.
+- Information systems (×1): not an answer: A broad discipline, not a software testing technique.
+- Information technology (×1): not an answer: A broad field, not a software testing technique.
+- Information theory (×1): not an answer: A mathematical field, not a software testing technique.
+- Information visualization (×1): not an answer: A field of presenting data graphically, not a software testing technique.
+- Infrastructure as code (×1): not an answer: A deployment and provisioning practice, not a software testing technique.
+- InspectIT (×1): not an answer: A Java application performance monitoring tool, not a testing technique.
+- Instruction set simulator (×1): not an answer: A processor emulation tool, not a software testing technique.
+- Integrated Development Environment (×1): not an answer: A programming tool category, not a software testing technique.
+- Integrated circuit (×1): not an answer: A hardware electronics component, not a software testing technique.
+- Integrated development environment (×1): not an answer: A programming tool category, not a software testing technique.
+- InterWorking Labs (×1): not an answer: A company that makes network test tools, not a testing technique.
+- Interaction design (×1): not an answer: A user experience design discipline, not a software testing technique.
+- International Software Testing Qualifications Board (×1): not an answer: This is a certification body, not a testing technique.
+- Intrusion detection system (×1): not an answer: This is a security system, not a software testing technique.
+- Iterative model (×1): not an answer: This is a development lifecycle model, not a testing technique.
+- Knowledge representation and reasoning (×1): not an answer: This is an AI topic, not a testing technique.
+- Large language model (×1): not an answer: This is an AI model type, not a testing technique.
+- Learnability (×1): not an answer: This is a usability quality attribute, not a testing technique.
+- Lightweight software test automation (×1): not an answer: This is a generic phrase or book title, not a named testing method.
+- Linear algebra (×1): not an answer: This is a mathematics field, not a testing technique.
+- List of software bugs (×1): not an answer: This is a list article, not a testing technique.
+- List of software reliability models (×1): not an answer: This is a list article about reliability models, not a testing technique.
+- Logic gate (×1): not an answer: This is a hardware circuit element, not a testing technique.
+- Logic in computer science (×1): not an answer: This is a broad academic field, not a testing technique.
+- Logic in computer science Computational logic (×1): not an answer: This is a broad academic field, not a testing technique.
+- Login VSI (×1): not an answer: This is a commercial load-testing tool, not a named testing technique or method.
+- MDE (×1): not an answer: This abbreviation means model-driven engineering, a development approach rather than a testing technique.
+- MSF (×1): not an answer: This is the Microsoft Solutions Framework, a project management framework, not a testing technique.
+- Machine learning (×1): not an answer: This is an AI field, not a testing technique.
+- Malware analysis (×1): not an answer: This is a security discipline, not a software testing technique.
+- Mathematical analysis (×1): not an answer: This is a mathematics field, not a testing technique.
+- Mathematical analysis Multivariate analysis (×1): not an answer: This is a statistics and mathematics topic, not a testing technique.
+- Mathematical logic (×1): not an answer: This is a mathematics field, not a testing technique.
+- Mathematical software (×1): not an answer: This refers to software for math computation, not a testing technique.
+- Mathematics of computing (×1): not an answer: This is a broad ACM classification category, not a testing technique.
+- Mauve (×1): not an answer: This is a metric for evaluating generated text, not a software testing technique.
+- Medical informatics (×1): not an answer: This is a field of health informatics, not a testing technique.
+- Metasploit (×1): not an answer: It is a penetration-testing framework, a tool rather than a named testing technique.
+- Microsoft reaction card method (×1): **to the Inbox** as Microsoft Reaction Card Method (heisenbug): A named usability evaluation method from Benedek and Miner's 2002 literature, used to test software with users.
+- Mixed reality (×1): not an answer: It is a technology category, not a named testing method.
+- Mobile application testing (×1): not an answer: It is a broad application domain, not a specific named technique.
+- Mobile computing (×1): not an answer: It is a computing paradigm, not a testing technique.
+- Mobile-device testing (×1): not an answer: It is a broad testing target category, not a named technique.
+- MockServer (×1): not an answer: It is a mocking tool, not a named testing technique.
+- Model of computation (×1): not an answer: It is a theoretical computing concept, not a testing method.
+- Model of computation Stochastic (×1): not an answer: It is a theoretical computing concept, not a testing method.
+- Model-driven engineering (×1): not an answer: It is a software development approach, not specifically a testing technique.
+- Modeling language (×1): not an answer: It is a notation category, not a testing technique.
+- Month of bugs (×1): not an answer: It is a public bug-disclosure campaign, not a testing technique.
+- Multimedia information (×1): not an answer: It is a data category, not a testing technique.
+- Multivariate analysis (×1): not an answer: It is a general statistical method, not a named software testing technique.
+- Mutation testing methods (×1): the model's name 'Mutation testing' is already in the bank: Mutation testing is a well-established named technique in the testing literature that injects faults to assess test suites.
+- National Software Testing Laboratories (×1): not an answer: It is an organization, not a testing technique.
+- Natural language processing (×1): not an answer: It is an AI field, not a testing technique.
+- Network architecture (×1): not an answer: It is a networking design concept, not a testing technique.
+- Network components (×1): not an answer: It is a generic hardware and software category, not a testing technique.
+- Network performance evaluation (×1): not an answer: It is a general activity area, not a named testing technique.
+- Network protocol (×1): not an answer: It is a communication standard concept, not a testing technique.
+- Network scheduler (×1): not an answer: It is an operating-system component, not a testing technique.
+- Network security (×1): not an answer: It is a broad security domain, not a testing technique.
+- Network service (×1): not an answer: It is a generic networking term, not a testing technique.
+- Neural networks (×1): not an answer: It is a machine learning model type, not a testing technique.
+- Neural networks Biologically-inspired computing (×1): not an answer: A computing field, not a software testing technique.
+- Neuromorphic computing (×1): not an answer: A hardware and computing paradigm, not a software testing technique.
+- Number theory (×1): not an answer: A branch of mathematics, not a software testing technique.
+- Numerical analysis (×1): not an answer: A mathematical discipline, not a software testing technique.
+- OMG (×1): not an answer: The Object Management Group, an organisation rather than a testing technique.
+- Object model (×1): not an answer: A software design concept, not a testing technique.
+- Object orientation (×1): not an answer: A programming paradigm, not a testing technique.
+- Open source (×1): not an answer: A software licensing and development model, not a testing technique.
+- Open source model (×1): not an answer: A software development model, not a testing technique.
+- Operating system (×1): not an answer: A system software category, not a testing technique.
+- Operations readiness and assurance (×1): not an answer: A service-management readiness concept, not a named software testing technique.
+- Operations research (×1): not an answer: A discipline of applied mathematics, not a software testing technique.
+- Original Software (×1): not an answer: A company name, not a software testing technique.
+- Oulu University Secure Programming Group (×1): not an answer: A research group, not a named testing technique.
+- Outline Glossaries Unsolved problems Category (×1): not an answer: Wikipedia navigation text, not a testing technique.
+- PMBOK (×1): not an answer: A project management body of knowledge, not a testing technique.
+- PP (×1): not an answer: Too ambiguous to be a named software testing technique.
+- PSP (×1): not an answer: Personal Software Process is a development process, not a testing technique.
+- Parallel computing (×1): not an answer: A computing paradigm, not a software testing technique.
+- Parameter validation (×1): not an answer: A programming practice, not a named testing technique in the literature.
+- Part of a series on (×1): not an answer: Wikipedia boilerplate, not a testing technique.
+- Partial concurrent thinking aloud (×1): **to the Inbox** as Partial concurrent thinking aloud (heisenbug): A named usability-testing method from HCI literature for running software evaluations with participants.
+- Partial differential equations (×1): not an answer: A mathematical topic, not a software testing technique.
+- Pattern recognition (×1): not an answer: A machine learning and signal processing topic, not a testing technique.
+- Penetration test (×1): the model's name 'Penetration testing' is already in the bank: A named security testing technique described in standards such as NIST SP 800-115.
+- PerfektBlue (×1): not an answer: It is an automotive Bluetooth stack and vulnerability name, not a testing technique.
+- Performance analysis (×1): not an answer: It is too generic to be a named testing technique; the named technique is performance testing.
+- Petri net (×1): not an answer: It is a modelling formalism that can support test generation, not a testing technique itself.
+- Philosophy of (×1): not an answer: It is an incomplete phrase and not a testing technique.
+- Photograph manipulation (×1): not an answer: It is unrelated to software testing.
+- PlanetLab (×1): not an answer: It is a distributed research testbed, not a testing technique.
+- Postman (×1): not an answer: It is an API testing tool, not a named testing technique.
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP (×1): not an answer: It is a list of many unrelated terms rather than a single named technique.
+- Printed circuit board (×1): not an answer: It is a hardware component and unrelated to software testing.
+- Probability theory (×1): not an answer: It is a mathematical field, not a named software testing technique.
+- Probe effect (×1): not an answer: It is a concept about how instrumentation changes behaviour, not a testing technique.
+- Process control (×1): not an answer: It is a generic term from control engineering and manufacturing, not a testing technique.
+- Process validation (×1): not an answer: It is a pharmaceutical and manufacturing term, not a software testing technique.
+- Program animation (×1): not an answer: It is a visualisation and debugging aid, not an established named testing technique.
+- Program mutation (×1): the model's name 'Mutation testing' is already in the bank: The guess paraphrases mutation testing, a named technique in the testing literature that injects faults to assess test suites.
+- Programming language (×1): not an answer: It is a broad topic, not a software testing technique.
+- Programming language theory (×1): not an answer: It is an academic field, not a software testing technique.
+- Programming language theory Programming language (×1): not an answer: It is a garbled phrase and not a software testing technique.
+- Programming languages (×1): not an answer: It is a broad topic, not a software testing technique.
+- Programming languages C (×1): not an answer: It names a programming language, not a software testing technique.
+- Programming paradigm (×1): not an answer: It is a style of programming, not a software testing technique.
+- Programming team (×1): not an answer: It refers to people or organisation, not a software testing technique.
+- Project management (×1): not an answer: It is a management discipline, not a software testing technique.
+- Protocol implementation conformance statement (×1): not an answer: It is a document used in conformance testing, not a testing technique itself.
+- Prototype model (×1): not an answer: It is a software development lifecycle model, not a testing technique.
+- Pylint (×1): not an answer: A static analysis tool for Python, not a named testing technique.
+- Quality assurance (×1): not an answer: A broad discipline or process, not a specific testing technique.
+- Quantum computing (×1): not an answer: A computing paradigm unrelated to software testing techniques.
+- Quantum computing Quantum information science (×1): not an answer: A run-together phrase of unrelated fields, not a testing technique.
+- Quantum information science (×1): not an answer: An interdisciplinary physics and computing field, not a testing technique.
+- Quaternion algebra (×1): not an answer: A mathematical structure with no connection to software testing.
+- RAD (×1): not an answer: Rapid Application Development is a development methodology, not a testing technique.
+- RUP (×1): not an answer: The Rational Unified Process is a software development process, not a testing technique.
+- RadView Software (×1): not an answer: A company name, not a testing technique.
+- Randomized algorithm (×1): not an answer: A general algorithm concept, not a named software testing technique.
+- Rapid control prototyping (×1): not an answer: A control engineering development method, not a software testing technique.
+- Real-time computing (×1): not an answer: A category of computing systems, not a testing technique.
+- Real-time software (×1): not an answer: A category of software, not a testing technique.
+- Real-time testing (×1): not an answer: Too general a label to be a named testing technique in the literature.
+- Related fields (×1): not an answer: A vague phrase, not a testing technique.
+- Relational database (×1): not an answer: A data storage model, not a testing technique.
+- Release automation (×1): not an answer: A deployment practice, not a testing technique.
+- Requirements analysis (×1): not an answer: A requirements engineering activity, not a testing technique.
+- Requirements engineering (×1): not an answer: A discipline for eliciting and managing requirements, not a testing technique.
+- Reverse engineering (×1): not an answer: Analysis of existing systems to recover design, not a testing technique.
+- Reverse semantic traceability (×1): not an answer: Not a recognized named testing technique in the standard literature.
+- Risk management (×1): not an answer: A project management discipline, not a specific testing technique.
+- Robot Framework (×1): not an answer: A test automation tool, not a named testing technique.
+- Roofline model (×1): not an answer: A performance analysis model, not a testing technique.
+- Round-trip engineering (×1): not an answer: A model-code synchronization practice, not a testing technique.
+- Runtime error detection (×1): not an answer: A general goal, not a named testing method.
+- Runtime predictive analysis (×1): not an answer: Unsure whether it is a named testing technique in the literature.
+- SDLC (×1): not an answer: A development lifecycle model, not a testing technique.
+- SEMAT (×1): not an answer: A software engineering method initiative, not a testing technique.
+- SPICE (×1): not an answer: A process assessment standard (ISO/IEC 15504), not a testing technique.
+- SQL (×1): not an answer: A database query language.
+- SWEBOK (×1): not an answer: A body of knowledge document, not a testing technique.
+- Sanity check (×1): the model's name 'Sanity testing' is already in the bank: Sanity testing is a named shallow testing type in the ISTQB glossary and testing literature.
+- Search methodology (×1): not an answer: Too generic to be a named testing technique.
+- Search-based software engineering (×1): not an answer: A research field, not a specific testing technique.
+- Section 508 Amendment to the Rehabilitation Act of 1973 (×1): not an answer: A US accessibility law, not a testing technique.
+- Security bug (×1): not an answer: A defect type, not a testing technique.
+- Security hacker (×1): not an answer: A person, not a testing technique.
+- Security services (×1): not an answer: A general category of services, not a testing technique.
+- Self-healing test automation (×1): not an answer: A tool capability, not a named technique in standards or the literature.
+- Self-improving artificial intelligence (×1): not an answer: An AI concept, not a testing technique.
+- Semantic decision table (×1): not an answer: Unsure whether this is an established named testing technique.
+- Semantics Formal semantics (×1): not an answer: A branch of programming language theory, not a testing technique.
+- Serverless computing (×1): not an answer: A cloud deployment model, not a testing technique.
+- Service orientation (×1): not an answer: A design paradigm, not a testing technique.
+- Service virtualization (×1): **to the Inbox** as Service virtualization (race): Service virtualization is a named test-environment simulation technique described in testing literature.
+- Shift Inc (×1): not an answer: A company name, not a testing technique.
+- Siege (×1): not an answer: A load-testing tool, not a named testing technique.
+- Site reliability engineering (×1): not an answer: An operations discipline, not a testing technique.
+- Social computing (×1): not an answer: A research field, not a testing technique.
+- Social information (×1): not an answer: Not a software testing technique; it does not name a method for designing or running tests.
+- Social software engineering (×1): not an answer: A research area about social aspects of software development, not a testing technique.
+- Soft computing (×1): not an answer: A computing paradigm (fuzzy logic, neural networks, and similar), not a testing technique.
+- Software Testing (×1): not an answer: The general field itself, not a named technique within it.
+- Software anomalies (×1): not an answer: Refers to defects or unexpected behaviour found during testing, not a testing method.
+- Software archaeology (×1): not an answer: A term for studying legacy code to recover its design, not a testing technique.
+- Software architecture (×1): not an answer: A design discipline for system structure, not a testing technique.
+- Software configuration management (×1): not an answer: A process for controlling changes to software artifacts, not a testing technique.
+- Software construction (×1): not an answer: A SWEBOK knowledge area for building software, not a testing technique.
+- Software deployment (×1): not an answer: The release and installation of software, not a testing technique.
+- Software design (×1): not an answer: A development activity for structuring software, not a testing technique.
+- Software development (×1): not an answer: The broad activity of building software, not a testing technique.
+- Software development process (×1): not an answer: A general term for how software is built, not a testing technique.
+- Software development process/methodology (×1): not an answer: A general term for development approaches, not a testing technique.
+- Software engineering (×1): not an answer: The discipline as a whole, not a testing technique.
+- Software engineering Software verification (×1): not an answer: A combined phrase naming a broad concept, not a specific named testing technique.
+- Software fault injection (×1): **to the Inbox** as Software fault injection (leak): A named testing technique that deliberately introduces faults to assess robustness, covered in the dependability and testing literature.
+- Software framework (×1): not an answer: A reusable software structure, not a testing technique.
+- Software incompatibility (×1): not an answer: A problem where components fail to work together, not a testing technique.
+- Software library (×1): not an answer: A collection of reusable code, not a testing technique.
+- Software maintenance (×1): not an answer: The post-release modification of software, not a testing technique.
+- Software map (×1): not an answer: Not a recognised term for a testing technique.
+- Software notations (×1): not an answer: Formal or semi-formal specification languages, not a testing technique.
+- Software organization (×1): not an answer: A general term for how teams or code are arranged, not a testing technique.
+- Software quality (×1): not an answer: A broad attribute of software, not a testing technique.
+- Software quality assurance (×1): not an answer: A process discipline, not a named testing technique.
+- Software repository (×1): not an answer: A storage concept, not a testing technique.
+- Software review (×1): **to the Inbox** as Software reviews (leak): Reviews are a named static testing technique described in IEEE 1028 and the testing literature.
+- Software system (×1): not an answer: Too generic and not a testing technique.
+- Software test documentation (×1): not an answer: A test artifact described in IEEE 829, not a technique.
+- Software testability (×1): not an answer: A property of software, not a testing technique.
+- Software testing (×1): not an answer: Too generic; it names the whole field, not a specific technique.
+- Software testing Test levels Acceptance testing (×1): not an answer: Malformed concatenation of several terms, not a clean named technique.
+- Software testing certification board (×1): not an answer: An organization, not a testing technique.
+- Software testing controversies (×1): not an answer: A topic of debate, not a technique.
+- Software testing outsourcing (×1): not an answer: A business practice, not a testing technique.
+- Software testing people (×1): not an answer: Refers to personnel, not a technique.
+- Software testing tactics (×1): not an answer: Too vague; not a specific named method.
+- Software testing tools (×1): not an answer: A category of software, not a technique.
+- Software verification (×1): not an answer: A broad goal rather than a specific named method.
+- Software verification and validation (×1): not an answer: A overall process umbrella, not a single named technique.
+- Software-defined networking (×1): not an answer: A networking architecture, unrelated to testing.
+- Solid modeling (×1): not an answer: A CAD/geometry technique, unrelated to software testing.
+- Speech recognition (×1): not an answer: An AI/signal-processing field, unrelated to software testing.
+- Speech synthesis (×1): not an answer: An audio technology, unrelated to software testing.
+- Spiral model (×1): not an answer: A development lifecycle model, not a testing technique.
+- Sputnik (×1): not an answer: A satellite, unrelated to testing.
+- Squish (×1): not an answer: A GUI testing tool, not a technique.
+- Sri Lanka Software Testing Board (×1): not an answer: An organization, not a testing technique.
+- Static program analysis (×1): **to the Inbox** as Static program analysis (npe): A named method for examining code without executing it, covered as static testing in the testing literature.
+- Static testing methods (×1): the model's name 'Static testing' is **in the Inbox only: still rejected in play**: Static testing (reviews and static analysis) is a named test technique category in ISTQB and ISO/IEC/IEEE 29119.
+- Stepping (×1): not an answer: Stepping is a debugger action, not a named test design or execution method.
+- Stochastic differential equations (×1): not an answer: A mathematical modelling concept, not a software testing technique.
+- Stochastic process (×1): not an answer: A probability-theory concept, not a software testing technique.
+- Stochastic process Stochastic differential equations (×1): not an answer: Two unrelated mathematical concepts run together, not a testing technique.
+- Structured analysis (×1): not an answer: A systems analysis and design method, not a software testing technique.
+- Structured analysis Essential analysis (×1): not an answer: Systems analysis and design methods run together, not a testing technique.
+- Subpages of this template (×1): not an answer: A Wikipedia template navigation phrase, not a testing technique.
+- Swarm intelligence (×1): not an answer: A metaheuristic AI concept; the testing technique is called swarm testing, not this.
+- System on a chip (×1): not an answer: A hardware integration concept, not a software testing technique.
+- Systems analysis (×1): not an answer: A general analysis discipline, not a named software testing technique.
+- Systems architecture (×1): not an answer: A design discipline, not a software testing technique.
+- Systems engineering (×1): not an answer: An engineering discipline, not a software testing technique.
+- Systems model (×1): not an answer: A generic modelling term, not a software testing technique.
+- Systems organization (×1): not an answer: A generic organisational term, not a software testing technique.
+- TSP (×1): not an answer: Usually the travelling salesman problem or Team Software Process, neither a testing technique.
+- Template:Navbox documentation (×1): not an answer: A Wikipedia template page name, not a testing technique.
+- Test Template Framework (×1): **to the Inbox** as Test Template Framework (race): A named test-design framework from the classification-tree method literature (Grochtmann and Grimm).
+- Test assertion (×1): not an answer: A single check within a test, not a named technique.
+- Test automation (×1): not an answer: A general practice rather than a named method for designing or running tests.
+- Test bench (×1): not an answer: A test environment or harness, not a technique.
+- Test case (×1): not an answer: A test artefact, not a technique.
+- Test data (×1): not an answer: An input artefact used in testing, not a technique.
+- Test data management (×1): not an answer: A test administration activity, not a named technique.
+- Test design (×1): not an answer: A generic activity, not a named technique.
+- Test double (×1): not an answer: A test double is a test component or object used for isolation, not a method for designing or running tests.
+- Test driver (×1): not an answer: A test driver is a harness component that invokes the code under test, not a testing technique.
+- Test effort (×1): not an answer: Test effort is a measure of the work required for testing, not a technique.
+- Test environment management (×1): not an answer: Test environment management is a process area for managing test infrastructure, not a technique.
+- Test harness (×1): not an answer: A test harness is a collection of test tooling and scaffolding, not a testing method.
+- Test levels (×1): not an answer: Test levels are a classification of testing stages such as unit and system, not a method.
+- Test management (×1): not an answer: Test management is an organizational activity, not a testing technique.
+- Test oracle (×1): not an answer: A test oracle is a mechanism for determining expected results, a concept rather than a design or execution method.
+- Test plan (×1): not an answer: A test plan is a planning document, not a technique.
+- Test script (×1): not an answer: A test script is an artifact containing test instructions, not a technique.
+- Test strategy (×1): not an answer: A test strategy is a high-level planning document, not a specific technique.
+- Test stub (×1): not an answer: A test stub is a test component that replaces a dependency, not a testing method.
+- Test suite (×1): not an answer: A test suite is a collection of test cases, not a technique.
+- Test types (×1): not an answer: Test types are categories of testing, not a named method.
+- Theoretical computer science (×1): not an answer: This is an academic field, not a software testing technique.
+- Theoretical computer science Computational problem (×1): not an answer: This is an academic phrase unrelated to software testing techniques.
+- Theory of computing (×1): not an answer: This is an academic field, not a software testing technique.
+- This list may not reflect recent changes (×1): not an answer: This is a disclaimer phrase, not a testing technique.
+- Transclusion maintenance (×1): not an answer: Transclusion maintenance refers to wiki page maintenance, not software testing.
+- Transfer learning (×1): not an answer: Transfer learning is a machine learning technique, not a software testing technique.
+- Type theory (×1): not an answer: Type theory is a field of logic and programming languages, not a testing technique.
+- UML (×1): not an answer: UML is a modeling notation, not a testing technique.
+- UML modeling (×1): not an answer: UML modeling is a design notation activity, not a testing technique.
+- UP (×1): not an answer: UP usually denotes the Unified Process, a development process rather than a testing technique.
+- USL (×1): not an answer: USL does not name a recognized software testing technique.
+- Ubiquitous computing (×1): not an answer: This is a computing paradigm, not a software testing technique.
+- Unsolved problems (×1): not an answer: This is not a named software testing technique.
+- User experience (×1): not an answer: This is a design field, not a software testing technique.
+- Very-large-scale integration (×1): not an answer: This is a hardware chip-design term, not a software testing technique.
+- Video games (×1): not an answer: This is a product category, not a software testing technique.
+- View model (×1): not an answer: This is a software architecture pattern, not a testing technique.
+- Virtual machine (×1): not an answer: This is a runtime or emulation environment, not a testing technique.
+- Waterfall model (×1): not an answer: This is a software development lifecycle model, not a testing technique.
+- Web Accessibility Initiative (×1): not an answer: This is a W3C standards program, not a testing technique.
+- Web testing (×1): not an answer: This is a broad application-domain category, not a specific named technique.
+- White-box testing API testing (×1): not an answer: This merges two separate entries into one string, so it is not a single named technique.
+- Wireless sensor network (×1): not an answer: This is a networking concept, not a software testing technique.
+- Word processing (×1): not an answer: This is an application category, not a software testing technique.
+- World Wide Web (×1): not an answer: This is an information system, not a software testing technique.
+- World Wide Web Consortium (×1): not an answer: This is a standards organization, not a testing technique.
+- XP (×1): not an answer: This is Extreme Programming, a development methodology rather than a testing technique.
+- agile methods (×1): not an answer: These are development process approaches, not a named testing technique.
+- application software (×1): not an answer: This is a software category, not a testing technique.
+- automated testing (×1): not an answer: This is a broad umbrella term rather than a specific named method.
+- automated tests (×1): not an answer: These are test artifacts, not a named testing technique.
+- backward compatibility (×1): not an answer: This is a property of software, not a named testing technique.
+- beta versions (×1): not an answer: These are release stages, not a named testing technique.
+- bi-directional text (×1): not an answer: This is a text-rendering concept, not a testing technique.
+- bugs (×1): not an answer: These are defects, not a testing technique.
+- build verification test (×1): the model's name 'Build verification testing' is already in the bank: Build verification testing (BVT) is a named acceptance test run on each new build, described in testing literature.
+- character encoding (×1): not an answer: A data representation concept, not a named method for designing or running tests.
+- citation needed (×1): not an answer: A wiki maintenance tag, not a testing technique.
+- clarification needed (×1): not an answer: A generic phrase, not a testing technique.
+- code coverage (×1): already added to the Inbox earlier in this run: A named test adequacy criterion and analysis method covered in ISTQB and the testing literature.
+- configuration files (×1): not an answer: Program settings files, not a testing method.
+- continuous integration (×1): not an answer: A development practice, not a named testing technique.
+- control flow (×1): already added to the Inbox earlier in this run: A named white-box technique based on the program's control-flow graph, described by Beizer and others.
+- corner cases (×1): not an answer: Edge-case inputs in general, not a named technique.
+- customer acceptance (×1): the model's name 'acceptance testing' is already in the bank: Acceptance testing is a named testing method in ISTQB and IEEE standards, aimed at customer approval.
+- data-flow analysis (×1): the model's name 'data-flow testing' is already in the bank: A named structural technique using definition-use pairs, from Rapps and Weyuker and Frankl.
+- desktop (×1): not an answer: A computing environment, not a testing technique (the technique would be desk checking).
+- environment variables (×1): not an answer: Operating system configuration values, not a testing method.
+- exception handling (×1): not an answer: A programming language construct, not a testing technique.
+- formats for date (×1): not an answer: A data formatting concept, not a testing technique.
+- function points (×1): not an answer: A sizing and estimation metric, not a testing technique.
+- functional requirements (×1): not an answer: Specification content, not a testing technique.
+- hackers (×1): not an answer: People, not a testing technique.
+- hard coded (×1): not an answer: A coding anti-pattern, not a testing technique.
+- hot spots (×1): not an answer: A vague term with no named testing method behind it.
+- in-circuit testing (×1): not an answer: A hardware board test method, not a software testing technique.
+- internationalized and localized (×1): not an answer: Internationalization and localization testing are test categories rather than clearly named methods, so unsure.
+- keyboard layout (×1): not an answer: A hardware input configuration, not a testing technique.
+- keyboard shortcut (×1): not an answer: A user interface feature, not a testing technique.
+- library (×1): not an answer: A code package, not a testing technique.
+- machine code (×1): not an answer: Low-level executable instructions, not a testing technique.
+- module (×1): not an answer: A code unit, not a named testing technique.
+- non-functional requirements (×1): not an answer: A category of requirements, not a method for designing or running tests.
+- operating systems (×1): not an answer: Software platforms, not a testing technique.
+- operational readiness (×1): not an answer: A readiness assessment or phase, not a clearly named testing method in standards.
+- perpetual beta (×1): not an answer: A release model, not a testing technique.
+- quality assurance (×1): not an answer: A broad process discipline, not a specific testing method.
+- quality management system (×1): not an answer: An organisational management framework such as ISO 9001, not a testing technique.
+- real-time testing (×1): not an answer: Too generic a label to be a specific named technique in the literature.
+- reverse engineering (×1): not an answer: An analysis activity for recovering design from code, not a testing technique.
+- risk (×1): not an answer: A concept; the named technique is risk-based testing, not the bare word.
+- run time (×1): not an answer: A phase of program execution, not a testing technique.
+- software development (×1): not an answer: The overall activity of building software, not a testing technique.
+- software fault injection (×1): already added to the Inbox earlier in this run: A named testing technique that deliberately introduces faults to evaluate robustness, described in the dependability literature.
+- software maintenance (×1): not an answer: A lifecycle phase, not a testing technique.
+- software metric (×1): not an answer: A measurement of software, not a testing method.
+- software quality assurance (×1): not an answer: A process discipline, not a specific testing method.
+- software regressions (×1): not an answer: A defect type; the technique is regression testing, not the bug itself.
+- software testing (×1): not an answer: The general field, not a specific named technique.
+- software verification (×1): not an answer: A broad activity covering many methods, not one named technique.
+- state transition tables (×1): the model's name 'State transition testing' is already in the bank: A named black-box technique in ISTQB that uses state transition tables to derive test cases.
+- static code analysis (×1): **to the Inbox** as Static code analysis (npe): A named static testing technique described in ISTQB and IEEE standards for examining code without executing it.
+- strings (×1): not an answer: A data type, not a testing technique.
+- symbolic debugging (×1): not an answer: A debugging activity, not a testing method (symbolic execution would be a testing-related technique).
+- system (×1): not an answer: Too generic to name a specific technique.
+- system configurations (×1): not an answer: Describes test environments, not a named testing method.
+- system intrusion (×1): not an answer: A security attack, not a software testing technique.
+- test cases (×1): not an answer: A test artifact, not a named testing method.
+- test method (×1): not an answer: Too generic to name a specific technique.
+- test suite (×1): not an answer: A collection of tests, not a named testing method.
+- tools (×1): not an answer: Not a named testing technique.
+- unintended consequence (×1): not an answer: A general phrase, not a testing technique.
+- unit (×1): not an answer: Ambiguous truncation; not a clearly named technique on its own.
+- unreliable source? (×1): not an answer: Not a software testing technique.
+- use case (×1): the model's name 'Use case testing' is already in the bank: Use-case testing is a named black-box technique in the ISTQB syllabus, though a player would need to think of it specifically.
+- users (×1): not an answer: Not a testing technique.
+- version control (×1): not an answer: A source management practice, not a testing technique.
+- virtual (×1): not an answer: Not a named testing technique.
+- web application (×1): not an answer: A type of software, not a testing technique.
+- web browser (×1): not an answer: A type of software, not a testing technique.

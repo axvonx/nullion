@@ -1,0 +1,163 @@
+# Head-recall probe: sql-keyword (Name a SQL keyword)
+
+Head (11 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 91% playable, bar 80%. All depths: 107 of 144 real probe answers are playable (74%); 0 only in the Inbox; 37 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- constraints and keys: INITIALLY DEFERRED, GENERATED ALWAYS, WITHOUT ROWID
+- data definition: MATERIALIZED VIEW, PRAGMA, AUTO_INCREMENT
+- data manipulation: ON CONFLICT, ON DUPLICATE KEY UPDATE, OUTPUT, DO NOTHING, INSERT OR REPLACE, LOW_PRIORITY
+- expressions and conditionals: UNBOUNDED PRECEDING, WITHIN GROUP, NULLS FIRST, CURRENT ROW
+- joins and set operations: UNION ALL, MINUS, STRAIGHT_JOIN, CROSS APPLY, OUTER APPLY
+- predicates and operators: IS DISTINCT FROM, GLOB, REGEXP
+- query clauses: TOP, FETCH FIRST, QUALIFY, CONNECT BY, START WITH, PIVOT, UNPIVOT, ROWNUM
+- transactions and access control: START TRANSACTION, DENY, ISOLATION LEVEL, FOR UPDATE, LOOP
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- TOP (×1): **to the Inbox** as TOP (npe): SQL Server/Sybase clause limiting returned rows, a reserved keyword.
+- FETCH FIRST (×1): **to the Inbox** as FETCH FIRST (heisenbug): Standard SQL row-limiting clause, listed in scope examples.
+- QUALIFY (×1): **to the Inbox** as QUALIFY (heisenbug): Teradata/Snowflake clause filtering window function results, listed in scope.
+- CONNECT BY (×1): **to the Inbox** as CONNECT BY (race): Oracle hierarchical query clause.
+- START WITH (×1): **to the Inbox** as START WITH (race): Oracle hierarchical query clause paired with CONNECT BY (also sequence option).
+- PIVOT (×1): **to the Inbox** as PIVOT (race): Oracle and SQL Server clause turning rows into columns.
+- UNPIVOT (×1): **to the Inbox** as UNPIVOT (race): Oracle and SQL Server clause turning columns into rows.
+- ROWNUM (×1): **to the Inbox** as ROWNUM (leak): Oracle pseudocolumn keyword, named in scope In list.
+- UNION ALL (×1): **to the Inbox** as UNION ALL (npe): Standard set operator form keeping duplicates, a multi-word clause.
+- MINUS (×1): **to the Inbox** as MINUS (leak): Oracle set operator equivalent to EXCEPT, listed in scope.
+- STRAIGHT_JOIN (×1): **to the Inbox** as STRAIGHT_JOIN (race): MySQL join keyword forcing join order.
+- CROSS APPLY (×1): **to the Inbox** as CROSS APPLY (race): SQL Server lateral-style join operator, also in Oracle.
+- OUTER APPLY (×1): **to the Inbox** as OUTER APPLY (race): SQL Server left-lateral join operator.
+- ON CONFLICT (×1): **to the Inbox** as ON CONFLICT (heisenbug): PostgreSQL/SQLite upsert clause, listed in scope.
+- ON DUPLICATE KEY UPDATE (×1): **to the Inbox** as ON DUPLICATE KEY UPDATE (race): MySQL upsert clause.
+- OUTPUT (×1): **to the Inbox** as OUTPUT (race): SQL Server DML clause returning affected rows; reserved-ish keyword.
+- DO NOTHING (×1): **to the Inbox** as DO NOTHING (heisenbug): PostgreSQL/SQLite ON CONFLICT action clause.
+- INSERT OR REPLACE (×1): **to the Inbox** as INSERT OR REPLACE (race): SQLite conflict-resolution form of INSERT.
+- LOW_PRIORITY (×1): **to the Inbox** as LOW_PRIORITY (heisenbug): MySQL reserved modifier for INSERT/UPDATE/DELETE.
+- MATERIALIZED VIEW (×1): **to the Inbox** as MATERIALIZED VIEW (leak): DDL object keyword pair in Oracle and PostgreSQL.
+- PRAGMA (×1): **to the Inbox** as PRAGMA (leak): SQLite configuration statement keyword, named in scope.
+- AUTO_INCREMENT (×1): **to the Inbox** as AUTO_INCREMENT (leak): MySQL column attribute keyword, named in scope.
+- INITIALLY DEFERRED (×1): **to the Inbox** as INITIALLY DEFERRED (heisenbug): Standard constraint timing clause in SQL.
+- GENERATED ALWAYS (×1): **to the Inbox** as GENERATED ALWAYS (race): Standard identity/generated column clause.
+- WITHOUT ROWID (×1): **to the Inbox** as WITHOUT ROWID (heisenbug): SQLite table option clause.
+- IS DISTINCT FROM (×1): **to the Inbox** as IS DISTINCT FROM (race): Standard SQL null-safe comparison predicate, supported by PostgreSQL, SQL Server and others.
+- GLOB (×1): **to the Inbox** as GLOB (race): SQLite pattern-matching operator keyword listed in its keyword documentation.
+- REGEXP (×1): **to the Inbox** as REGEXP (leak): MySQL/MariaDB and SQLite keyword for regular-expression matching.
+- UNBOUNDED PRECEDING (×1): **to the Inbox** as UNBOUNDED PRECEDING (heisenbug): Window frame bound clause in the SQL standard and major engines.
+- WITHIN GROUP (×1): **to the Inbox** as WITHIN GROUP (heisenbug): Standard SQL clause for ordered-set aggregates such as PERCENTILE_CONT and LISTAGG.
+- NULLS FIRST (×1): **to the Inbox** as NULLS FIRST (race): ORDER BY null-ordering clause in the standard, PostgreSQL and Oracle.
+- CURRENT ROW (×1): **to the Inbox** as CURRENT ROW (heisenbug): Window frame bound clause in standard SQL.
+- START TRANSACTION (×1): **to the Inbox** as START TRANSACTION (leak): Standard SQL statement that begins a transaction, used by MySQL and PostgreSQL.
+- DENY (×1): **to the Inbox** as DENY (race): SQL Server access-control statement and reserved keyword.
+- ISOLATION LEVEL (×1): **to the Inbox** as ISOLATION LEVEL (race): Standard SQL transaction mode clause (SET TRANSACTION ISOLATION LEVEL).
+- FOR UPDATE (×1): **to the Inbox** as FOR UPDATE (leak): Row-locking clause in SELECT supported by PostgreSQL, MySQL and Oracle.
+- LOOP (×1): **to the Inbox** as LOOP (race): Procedural extension keyword listed in engine keyword docs such as MySQL and PostgreSQL PL/pgSQL.
+
+## Covered
+- SELECT
+- FROM
+- WHERE
+- GROUP BY
+- ORDER BY
+- HAVING
+- DISTINCT
+- LIMIT
+- OFFSET
+- WINDOW
+- TABLESAMPLE
+- JOIN
+- INNER JOIN
+- LEFT JOIN
+- RIGHT JOIN
+- UNION
+- ON
+- FULL OUTER JOIN
+- CROSS JOIN
+- INTERSECT
+- EXCEPT
+- USING
+- NATURAL JOIN
+- LATERAL
+- INSERT
+- UPDATE
+- DELETE
+- INTO
+- VALUES
+- SET
+- MERGE
+- TRUNCATE
+- RETURNING
+- REPLACE
+- OVERRIDING SYSTEM VALUE
+- IGNORE
+- CREATE
+- ALTER
+- DROP
+- TABLE
+- INDEX
+- VIEW
+- SCHEMA
+- TRIGGER
+- SEQUENCE
+- DATABASE
+- TABLESPACE
+- CLUSTER
+- VACUUM
+- IDENTITY
+- PRIMARY KEY
+- FOREIGN KEY
+- NOT NULL
+- UNIQUE
+- DEFAULT
+- CHECK
+- REFERENCES
+- CASCADE
+- CONSTRAINT
+- DEFERRABLE
+- EXCLUDE
+- RESTRICT
+- NO ACTION
+- AND
+- OR
+- NOT
+- IN
+- LIKE
+- BETWEEN
+- EXISTS
+- IS NULL
+- NULL
+- ANY
+- ALL
+- SOME
+- ILIKE
+- ESCAPE
+- SIMILAR TO
+- OVERLAPS
+- CASE
+- WHEN
+- THEN
+- ELSE
+- END
+- AS
+- WITH
+- OVER
+- PARTITION BY
+- RECURSIVE
+- FILTER
+- ROWS BETWEEN
+- GROUPING SETS
+- ROLLUP
+- CUBE
+- WITH ORDINALITY
+- BEGIN
+- COMMIT
+- ROLLBACK
+- GRANT
+- REVOKE
+- SAVEPOINT
+- LOCK
+- RELEASE SAVEPOINT
+- SKIP LOCKED
+- NOWAIT
+- DECLARE
+- CURSOR

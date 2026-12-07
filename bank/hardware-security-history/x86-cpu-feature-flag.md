@@ -18,7 +18,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - SSE | Streaming SIMD Extensions (auto)
 - BMI | X86 Bit manipulation instruction set (auto)
 - NX bit | no-execute | XD bit | Execute Disable (auto)
-- VMX | VT-x | Intel VT-x | Virtual Machine Extensions (auto)
+- VMX | VT-x | Intel VT-x | Virtual Machine Extensions | Intel VT-x / AMD-V | Intel VT-x or AMD-v virtualization (auto)
 - SVM | AMD-V | Secure Virtual Machine | AMD SVM (auto)
 - x87 | FPU (auto)
 - SSE4.1 (auto)
@@ -43,9 +43,38 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - 3DNow! (auto)
 - cx16 (auto)
 - sha512 (auto)
+- APIC (auto)
+- SHA (auto)
+- TSC (auto)
+- Time Stamp Counter (auto)
+
+## Memory leak
+- ACPI (auto)
+- ABM | Advanced bit manipulation (auto)
+- Extended 3DNow! (auto)
+- LZCNT (auto)
+- Machine Check Exception (auto)
+- Memory Type Range Registers (auto)
+- Processor Serial Number (auto)
+- Intel Processor Trace | Processor Trace (auto)
+- Enhanced SpeedStep | SpeedStep (auto)
+- Virtual 8086 Mode Extensions (auto)
+- XSAVE | XSAVE feature flags (auto)
 
 ## Race condition
 - TDX | Trust Domain Extensions | Intel TDX (auto)
+- APX (auto)
+- AVX10 (auto)
+- Instruction Based Sampling (IBS) | Instruction Based Sampling (auto)
+- Machine Check Architecture (auto)
+- SM3 (auto)
+- SM4 (auto)
+- Thermal Monitor 2 (auto)
+- Trailing Bit Manipulation (auto)
+- Control-flow Enforcement Technology | 15. Control-flow Enforcement Technology (auto)
+- AMD Secure Memory Encryption | 19. AMD Memory Encryption (auto)
+- Intel Trust Domain Extensions | 22. Intel Trust Domain Extensions (auto)
+- bus_lock_detect | 27. Bus lock detection and handling (auto)
 
 ## Heisenbug
 - AMX | Advanced Matrix Extensions (auto)
@@ -70,7 +99,7 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - MOVDIRI (auto)
 - WAITPKG (auto)
 - SSBD | Speculative Store Bypass Disable (auto)
-- NPT | Nested Page Tables (auto)
+- NPT | Nested Page Tables | Nested Paging (auto)
 - HLE | Hardware Lock Elision (auto)
 - IBRS | Indirect Branch Restricted Speculation (auto)
 - IBPB | Indirect Branch Prediction Barrier (auto)
@@ -93,7 +122,15 @@ id: x86-cpu-feature-flag · domain: hardware-security-history · status: approve
 - fma4 (auto)
 - gfni (auto)
 - PSE-36 (auto)
+- Hardware Duty Cycling | Duty Cycling (auto)
 
 ## Bit Flip
 - MPX | Intel MPX | Memory Protection Extensions
   note: Intel's Memory Protection Extensions shipped in Skylake for hardware bounds checking, then GCC dropped support in GCC 9, Linux removed it in kernel 5.6, and Intel left it out of later CPUs.
+
+## Inbox
+- AMD64 Technology Indirect Branch Control Extension (suggested: heisenbug)
+- shadow stack (suggested: race)
+- PTI | 23. Page Table Isolation (suggested: leak)
+- IFS | 31. In-Field Scan (suggested: heisenbug)
+- PTS (suggested: heisenbug)

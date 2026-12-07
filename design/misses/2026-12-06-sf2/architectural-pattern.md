@@ -1,0 +1,295 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## architectural-pattern · Name an architectural pattern
+- AI Disclaimer · ×1
+- API Composition · ×1
+- API gateway · ×1
+- Abstraction · ×1
+- Access Token · ×1
+- Addison-Wesley Professional · ×1
+- Agile development · ×1
+- Anti-pattern · ×1
+- Application metrics · ×1
+- ArchiMate · ×1
+- Architectural pattern · ×1
+- Architectural style · ×1
+- Architecture · ×1
+- Architecture Tradeoff Analysis Method · ×1
+- Architecture description language · ×1
+- Architecture framework · ×1
+- Archived · ×1
+- Artificial intelligence · ×1
+- Aspect-oriented · ×1
+- Asynchronous messaging · ×1
+- Attribute-driven design · ×1
+- Audit logging · ×1
+- Backend for front-end · ×1
+- Backends for Frontends · ×1
+- Backends for frontends" pattern [ 5 ] · ×1
+- Backward compatibility · ×1
+- Bandwidth is infinite · ×1
+- Build automation · ×1
+- Carnegie Mellon University · ×1
+- Category · ×1
+- Category Commons · ×1
+- Chris Richardson · ×1
+- Circuit Breaker · ×1
+- Circuit Breaker [ 1 ] [ 2 ] [ 3 ] · ×1
+- Claim Check · ×1
+- Claim-Check pattern · ×1
+- Cleanroom · ×1
+- Click here for Chinese translation of the patterns · ×1
+- Click here for PDF · ×1
+- Client-side UI composition · ×1
+- Client-side discovery · ×1
+- Client–server model · ×1
+- Command-side replica · ×1
+- Compatibility · ×1
+- Compatibility Backward compatibility · ×1
+- Compatibility layer · ×1
+- Compatibility mode · ×1
+- Competing Consumers · ×1
+- Competing Consumers pattern · ×1
+- Compiler · ×1
+- Component-based software engineering · ×1
+- Computer architecture · ×1
+- Computer engineering · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Concepts · ×1
+- Configuration management · ×1
+- Construction · ×1
+- Consumer Health Privacy · ×1
+- Consumer-driven contract test · ×1
+- Consumer-side contract test · ×1
+- Database per Service · ×1
+- Debugger · ×1
+- Debugging · ×1
+- Decompose by business capability · ×1
+- Decompose by subdomain · ×1
+- Deployment · ×1
+- Deployment Stamps · ×1
+- Deployment management · ×1
+- Developmental · ×1
+- Distributed Data Management Architecture · ×1
+- Distributed Relational Database Architecture · ×1
+- Distributed tracing · ×1
+- Documentation · ×1
+- Documenting software architecture · ×1
+- Domain event · ×1
+- Domain-specific protocol · ×1
+- Electrical and electronics engineering · ×1
+- Empirical software engineering · ×1
+- Engage Chris · ×1
+- Engineering · ×1
+- Enterprise architecture · ×1
+- Essential analysis · ×1
+- Eventuate.io platform · ×1
+- Everything is a trade-off · ×1
+- Exception tracking · ×1
+- Experimental software engineering · ×1
+- Explanation on IBM Developerworks · ×1
+- Externalized configuration · ×1
+- Facing a tricky microservice architecture design problem? · ×1
+- Federated Identity · ×1
+- Forward compatibility · ×1
+- Functional specification · ×1
+- Gateway Aggregation · ×1
+- Gateway Offloading · ×1
+- Gateway Routing · ×1
+- Get Help · ×1
+- Health check API · ×1
+- High contrast · ×1
+- ISO/IEC standards · ×1
+- Idempotent Consumer · ×1
+- Inbox and outbox pattern · ×1
+- Incremental · ×1
+- Incremental model · ×1
+- Index Table · ×1
+- Information model · ×1
+- Information science · ×1
+- Infrastructure as code · ×1
+- International · ×1
+- International Association of IT Architects · ×1
+- Jackson Structured Programming · ×1
+- JavaScript · ×1
+- Latency is zero · ×1
+- Leader Election · ×1
+- Learn more · ×1
+- List of software architecture styles and patterns · ×1
+- Log aggregation · ×1
+- Log deployments and changes · ×1
+- Maintenance · ×1
+- Manning LiveProject · ×1
+- Materialized View · ×1
+- Messaging Bridge · ×1
+- Metamodeling · ×1
+- Methodologies · ×1
+- Microkernel architecture [ 1 ] · ×1
+- Microservice chassis · ×1
+- Model-driven engineering · ×1
+- Modeling language · ×1
+- Modernization Help · ×1
+- Multiple service instances per host · ×1
+- National · ×1
+- Object orientation · ×1
+- Ontology · ×1
+- Orientations · ×1
+- Part of a series on · ×1
+- Pipes and Filters · ×1
+- Pipes and Filters architecture [ 1 ] · ×1
+- Polling publisher · ×1
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP · ×1
+- Previous Versions · ×1
+- Priority Queue · ×1
+- Processes · ×1
+- Profiler · ×1
+- Programming languages · ×1
+- Programming languages C · ×1
+- Programming paradigm · ×1
+- Project management · ×1
+- Prototyping · ×1
+- Public versus Published Interfaces" [ 6 ] · ×1
+- Quality assurance · ×1
+- Rate Limiting · ×1
+- Release automation · ×1
+- Remote Procedure Invocation · ×1
+- Request–response · ×1
+- Requirements · ×1
+- Requirements are assigned to the identified components · ×1
+- Requirements engineering · ×1
+- Retry pattern [ 7 ] · ×1
+- Round-trip engineering · ×1
+- Rule-based · ×1
+- Search-based software engineering · ×1
+- See code · ×1
+- Self registration · ×1
+- Self-contained Service · ×1
+- Separation of concerns · ×1
+- Sequential Convoy · ×1
+- Server-side discovery · ×1
+- Server-side page fragment composition · ×1
+- Serverless deployment · ×1
+- Service Template · ×1
+- Service component sest · ×1
+- Service deployment platform · ×1
+- Service instance per Container · ×1
+- Service instance per VM · ×1
+- Service instance per host · ×1
+- Service orientation · ×1
+- Service per team · ×1
+- Service per team new · ×1
+- Service registry · ×1
+- Service-based architecture" [ 1 ] · ×1
+- Shared database · ×1
+- Signup for the newsletter · ×1
+- Site reliability engineering · ×1
+- Social software engineering · ×1
+- Software · ×1
+- Software Architecture · ×1
+- Software Architecture Analysis Method · ×1
+- Software Architecture Real Life Case Studies · ×1
+- Software Engineering Institute · ×1
+- Software archaeology · ×1
+- Software architects · ×1
+- Software architecture · ×1
+- Software architecture description · ×1
+- Software architecture recovery · ×1
+- Software architecture style · ×1
+- Software configuration management · ×1
+- Software deployment · ×1
+- Software design pattern · ×1
+- Software development · ×1
+- Software development process/methodology · ×1
+- Software engineering · ×1
+- Software incompatibility · ×1
+- Software maintenance · ×1
+- Software quality · ×1
+- Software quality assurance · ×1
+- Software testing · ×1
+- Software verification and validation · ×1
+- Stand-up · ×1
+- Static Content Hosting · ×1
+- Strangler Application · ×1
+- Structured analysis · ×1
+- Structured analysis Essential analysis · ×1
+- Systems analysis · ×1
+- Systems architecture · ×1
+- Systems engineering · ×1
+- Terms of Use · ×1
+- The Mythical Man-Month · ×1
+- The Spiral Architecture Driven Development · ×1
+- The network is secure · ×1
+- Throttling · ×1
+- Time-triggered system · ×1
+- Topology doesn't change · ×1
+- Transaction log tailing · ×1
+- Transactional outbox · ×1
+- University of California · ×1
+- Valet Key · ×1
+- Want to know how to migrate your monolith to microservices? · ×1
+- Waterfall · ×1
+- When Good Architecture Goes Bad · ×1
+- Who Needs an Architect? · ×1
+- Why is more important than how · ×1
+- Writing better problem reports · ×1
+- Zachman Framework · ×1
+- abstraction · ×1
+- algorithms · ×1
+- analysis paralysis · ×1
+- anti-patterns · ×1
+- application · ×1
+- architects · ×1
+- architectural pattern · ×1
+- architecture · ×1
+- architecture erosion · ×1
+- availability · ×1
+- backward compatibility · ×1
+- better source needed · ×1
+- big design up front · ×1
+- business · ×1
+- comments powered by Disqus · ×1
+- components · ×1
+- computer science · ×1
+- conceptual integrity · ×1
+- continuously · ×1
+- customer satisfactions · ×1
+- diagrams · ×1
+- documentation · ×1
+- elicitation · ×1
+- enterprise architecture · ×1
+- extensibility · ×1
+- fault-tolerance · ×1
+- fitness functions · ×1
+- frameworks · ×1
+- granularity · ×1
+- information · ×1
+- knowledge management · ×1
+- maintainability · ×1
+- management · ×1
+- metaphor · ×1
+- negotiation · ×1
+- patterns · ×1
+- project management · ×1
+- quality attributes · ×1
+- reference architecture · ×1
+- reliability · ×1
+- requirements · ×1
+- reverse engineering · ×1
+- separation of concerns · ×1
+- sociotechnical · ×1
+- software · ×1
+- software engineering · ×1
+- software intelligence · ×1
+- solution architecture · ×1
+- specification · ×1
+- stakeholder · ×1
+- stakeholders · ×1
+- static program analysis · ×1
+- synergistic · ×1
+- systems architecture · ×1
+- technology · ×1
+- time-to-market · ×1
+- tradeoffs · ×1
+- validation · ×1
+- © Microsoft 2026 · ×1

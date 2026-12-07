@@ -1,0 +1,1033 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## classic-ai-program · Name an AI program from before 2012
+- 1K ZX Chess · ×1
+- 4X · ×1
+- AI Cold War · ×1
+- AI Companies · ×1
+- AI agent · ×1
+- AI algorithms · ×1
+- AI alignment · ×1
+- AI arms race · ×1
+- AI bubble · ×1
+- AI data center · ×1
+- AI data centers · ×1
+- AI effect · ×1
+- AI literacy · ×1
+- AI projects · ×1
+- AI safety · ×1
+- AI takeover · ×1
+- AI warfare · ×1
+- AI winter · ×1
+- AI-assisted algorithm discovery · ×1
+- AI-assisted mathematical discovery · ×1
+- AI-assisted reverse engineering · ×1
+- AI-assisted software development · ×1
+- AI-assisted software development tools · ×1
+- AI-generated violent extremist content · ×1
+- AI21 Labs · ×1
+- AIBO · ×1
+- AIM · ×1
+- AIML · ×1
+- AIXI · ×1
+- ANU · ×1
+- API · ×1
+- Accepted · ×1
+- Action · ×1
+- Action RPG · ×1
+- Action selection AutoGPT · ×1
+- Activation · ×1
+- ActiveBuddy · ×1
+- Advanced Chess · ×1
+- Adversarial machine learning · ×1
+- Adversary · ×1
+- Africa · ×1
+- Agent2Agent · ×1
+- Agentaus · ×1
+- Agentic AI · ×1
+- Agents · ×1
+- Aidan Gomez · ×1
+- Alan Turing · ×1
+- Alapin · ×1
+- Alec Radford · ×1
+- Alekhine's gun · ×1
+- Alex Graves · ×1
+- Alex Krizhevsky · ×1
+- AlexNet · ×1
+- Algorithms · ×1
+- AliGenie · ×1
+- Alibaba · ×1
+- Alibaba Group · ×1
+- Alice AI · ×1
+- Alignment · ×1
+- Allen Newell · ×1
+- AlphaFold · ×1
+- AlphaGo · ×1
+- AlphaZero · ×1
+- AltaVista · ×1
+- Amateur · ×1
+- Amazon · ×1
+- Amazon Alexa · ×1
+- Amazon Bedrock · ×1
+- Amazon Polly · ×1
+- Amazon Q · ×1
+- Amiga · ×1
+- Andrej Karpathy · ×1
+- Andrew Ng · ×1
+- Android · ×1
+- Android TV · ×1
+- Anthropic · ×1
+- Anysphere · ×1
+- Apache License · ×1
+- Apache Lucene · ×1
+- Apache OpenNLP · ×1
+- Apertus · ×1
+- Apple Chess · ×1
+- Apple II · ×1
+- Apple Inc · ×1
+- Applications · ×1
+- Applications of artificial intelligence · ×1
+- Arbiter · ×1
+- Arena · ×1
+- Armenia · ×1
+- Arms race · ×1
+- Art Music · ×1
+- Art and media · ×1
+- Arthur Mensch · ×1
+- Artificial consciousness · ×1
+- Artificial general intelligence · ×1
+- Artificial human companion · ×1
+- Artificial intelligence art · ×1
+- Artificial intelligence content detection · ×1
+- Artificial intelligence for video surveillance · ×1
+- Artificial intelligence in architecture · ×1
+- Artificial intelligence in education · ×1
+- Artificial intelligence in fraud detection · ×1
+- Artificial intelligence in government · ×1
+- Artificial intelligence in healthcare · ×1
+- Artificial intelligence in hiring · ×1
+- Artificial intelligence in industry · ×1
+- Artificial intelligence in marketing · ×1
+- Artificial intelligence in video games · ×1
+- Artificial neural network · ×1
+- Artificial neural network Deep learning · ×1
+- Artificial pet · ×1
+- Artificial superintelligence · ×1
+- Artillery · ×1
+- Ashish Vaswani · ×1
+- Assistant · ×1
+- Astronomy · ×1
+- Attention · ×1
+- Audio · ×1
+- Audio–visual · ×1
+- Augmentation · ×1
+- Aurora · ×1
+- AutoGPT · ×1
+- Autoencoder · ×1
+- Automated machine learning · ×1
+- Automated theorem proving · ×1
+- Autoregression · ×1
+- Avaya · ×1
+- Azerbaijan · ×1
+- BERT · ×1
+- BLOOM · ×1
+- Backpropagation · ×1
+- Backward chaining · ×1
+- Baidu · ×1
+- Bamberg · ×1
+- Baseball · ×1
+- Basketball · ×1
+- Batchnorm · ×1
+- Battery · ×1
+- Battle Chess · ×1
+- Battle royale · ×1
+- Beat 'em up · ×1
+- Benchmarks · ×1
+- Benko Opening · ×1
+- Benoni Defence · ×1
+- Bernard Widrow · ×1
+- Bing · ×1
+- Bioinformatics · ×1
+- Bird's Opening · ×1
+- Bishop · ×1
+- Bixby · ×1
+- Black October · ×1
+- Blended AI · ×1
+- Blitz · ×1
+- Block · ×1
+- Blunder · ×1
+- Board · ×1
+- Boicho Kokinov · ×1
+- Braina · ×1
+- Brave Software · ×1
+- Budapest Gambit · ×1
+- Business rules engine · ×1
+- ByteDance · ×1
+- CALO · ×1
+- CCC · ×1
+- CSVN · ×1
+- CUDA · ×1
+- CapCut · ×1
+- Capitol Records · ×1
+- Carnegie Mellon University · ×1
+- Castling · ×1
+- Catalan Opening · ×1
+- Category · ×1
+- Category:Large language models · ×1
+- Caïssa · ×1
+- Celia · ×1
+- Chai · ×1
+- Chain-of-thought prompting · ×1
+- Character.AI · ×1
+- Character.ai · ×1
+- Charlix · ×1
+- ChatBot · ×1
+- ChatGLM · ×1
+- ChatGPT · ×1
+- Chatbot · ×1
+- Check · ×1
+- Checkmate · ×1
+- Chess · ×1
+- Chess Assistant · ×1
+- Chess Mates · ×1
+- Chess Olympiad · ×1
+- Chess Shogi · ×1
+- Chess Simulator · ×1
+- Chess Tiger · ×1
+- Chess Titans · ×1
+- Chess Ultra · ×1
+- Chess World Cup · ×1
+- Chess books · ×1
+- Chess boxing · ×1
+- Chess club · ×1
+- Chess composer · ×1
+- Chess engine · ×1
+- Chess libraries · ×1
+- Chess museums · ×1
+- Chess notation · ×1
+- Chess portal · ×1
+- Chess problem · ×1
+- Chess prodigy · ×1
+- Chess set · ×1
+- Chess set Board · ×1
+- Chess software · ×1
+- ChessBase · ×1
+- ChessGenius · ×1
+- ChessMachine · ×1
+- ChessV · ×1
+- Chessaria · ×1
+- Chessdroid · ×1
+- Chessmaster · ×1
+- China · ×1
+- Chinchilla · ×1
+- Chinese room · ×1
+- ChipTest · ×1
+- ChromaDB · ×1
+- ChromeOS · ×1
+- CilkChess · ×1
+- City-building · ×1
+- Claude · ×1
+- Claude Code · ×1
+- Claude Fable · ×1
+- Claude Mythos · ×1
+- Claude Opus · ×1
+- Claude Shannon · ×1
+- Cliff Shaw · ×1
+- Clock · ×1
+- Clova · ×1
+- Clubhouse Games · ×1
+- Cluely · ×1
+- Cluely is an AI assistant for virtual interviews · ×1
+- Clustering · ×1
+- CoJACK · ×1
+- Code generation · ×1
+- Codex · ×1
+- Cog · ×1
+- Cognition AI · ×1
+- Cohere · ×1
+- Colle System · ×1
+- Colossus Chess · ×1
+- Combat Chess · ×1
+- Combination · ×1
+- Common Crawl · ×1
+- Companies · ×1
+- Comparison of cognitive architectures · ×1
+- Comparison of deep-learning software · ×1
+- Comparison of machine learning software · ×1
+- Comparison of speech synthesizers · ×1
+- Compensation · ×1
+- Competition · ×1
+- Computational creativity · ×1
+- Computational linguistics · ×1
+- Computer chess · ×1
+- Computer vision · ×1
+- ConceptNet · ×1
+- Concepts · ×1
+- Conjugate gradient method · ×1
+- Context window · ×1
+- Controversies · ×1
+- Convolution · ×1
+- Convolutional neural network · ×1
+- Copilot · ×1
+- Copyright · ×1
+- Cortana · ×1
+- Creative Labs · ×1
+- Cricket · ×1
+- CuckooChess · ×1
+- Cursor · ×1
+- Cyber Chess · ×1
+- DALL-E · ×1
+- DBRX · ×1
+- DBpedia · ×1
+- Dario Amodei · ×1
+- Data Applied · ×1
+- Data mining · ×1
+- Data set · ×1
+- Databricks · ×1
+- Datasets · ×1
+- David Silver · ×1
+- Deaths linked to chatbots · ×1
+- Decisional · ×1
+- Declined · ×1
+- Decoy · ×1
+- Deep learning · ×1
+- DeepMind · ×1
+- DeepSeek · ×1
+- DeepSeek-LLM · ×1
+- DeepSpeech · ×1
+- Deepfake · ×1
+- Deeplearning4j · ×1
+- Deflection · ×1
+- Delfi · ×1
+- Demis Hassabis · ×1
+- Dependency · ×1
+- Desperado · ×1
+- Devin AI · ×1
+- Dietrich Dörner · ×1
+- Differentiable neural computer · ×1
+- Diffusion · ×1
+- Donald Michie · ×1
+- Doubao · ×1
+- Double check · ×1
+- Double descent · ×1
+- Douglas Lenat · ×1
+- Dragon · ×1
+- Draw · ×1
+- Dream Machine · ×1
+- Droidfish · ×1
+- Drug discovery · ×1
+- Dubrovnik · ×1
+- Dunst Opening · ×1
+- Dutch Defence · ×1
+- EGanges · ×1
+- EMUI · ×1
+- EU AI Act · ×1
+- Earth sciences · ×1
+- Education · ×1
+- Educational · ×1
+- Elections · ×1
+- EleutherAI · ×1
+- ElevenLabs · ×1
+- En passant · ×1
+- Endgames · ×1
+- Engineering · ×1
+- English Defence · ×1
+- English Opening · ×1
+- Equipment · ×1
+- Ernie · ×1
+- Ernie Bot · ×1
+- Eroge · ×1
+- Erotic · ×1
+- Erotic Eroge · ×1
+- Ethics · ×1
+- Ethics of AI · ×1
+- Europe · ×1
+- Evergreen Game · ×1
+- Evi · ×1
+- Exchange · ×1
+- Expert system · ×1
+- Expert systems · ×1
+- Explainable AI · ×1
+- FAQs · ×1
+- FIDE · ×1
+- FIDE Grand Prix · ×1
+- FPS · ×1
+- Facebook · ×1
+- Fairy · ×1
+- Fairy-Max · ×1
+- Fast chess · ×1
+- Fei-Fei Li · ×1
+- Fernand Gobet · ×1
+- Festival Speech Synthesis System · ×1
+- Fianchetto · ×1
+- Fifty-move rule · ×1
+- Fighting · ×1
+- Finance · ×1
+- Fine-tuning · ×1
+- Fine-tuning Instruction tuning · ×1
+- Firefly · ×1
+- Flank opening · ×1
+- Flux · ×1
+- Fool's mate · ×1
+- Fork · ×1
+- Forward chaining · ×1
+- French Defence · ×1
+- Friendly AI · ×1
+- Fruit · ×1
+- GDPR · ×1
+- GLM · ×1
+- GNOME Chess · ×1
+- GPLv3 · ×1
+- GPT · ×1
+- GPT Image · ×1
+- GPT-3 · ×1
+- GPT-3.5 · ×1
+- GPT-4 · ×1
+- GPT-5.5 · ×1
+- GPT-5.6 · ×1
+- GPT-6 · ×1
+- GPT-6.1 · ×1
+- GPT-J · ×1
+- GPTZero · ×1
+- GPU · ×1
+- Gambit · ×1
+- Garry Kasparov · ×1
+- Gating · ×1
+- Gemini · ×1
+- Gemini Gemma · ×1
+- Gemma · ×1
+- Generative AI · ×1
+- Generative AI chatbots Arena · ×1
+- Generative adversarial network · ×1
+- Generative artificial intelligence · ×1
+- Generative engine optimization · ×1
+- Generative pre-trained transformer · ×1
+- Genie · ×1
+- Geoffrey Hinton · ×1
+- Geometry Expert · ×1
+- Germany · ×1
+- GigaChat · ×1
+- Ginkgo · ×1
+- GitHub · ×1
+- GitHub Copilot · ×1
+- Giuoco Piano · ×1
+- Glitch token · ×1
+- GloVe · ×1
+- Glossary · ×1
+- God · ×1
+- Golf · ×1
+- Google · ×1
+- Google Brain · ×1
+- Google Chrome · ×1
+- Google DeepMind · ×1
+- Google Gemini image generation controversy · ×1
+- Google Now · ×1
+- Google Services · ×1
+- Google X · ×1
+- GooglyMinotaur · ×1
+- Government · ×1
+- Grand strategy · ×1
+- Grandmaster · ×1
+- Granite · ×1
+- Grob's Attack · ×1
+- Grok · ×1
+- Grok sexual deepfake scandal · ×1
+- GroupMe · ×1
+- HIARCS · ×1
+- HKChat · ×1
+- HWR · ×1
+- Hailuo AI · ×1
+- Half-open file · ×1
+- Halite · ×1
+- Hallucination · ×1
+- Hardware and infrastructure · ×1
+- HarmonyOS · ×1
+- Health · ×1
+- Healthcare · ×1
+- Hedgehog · ×1
+- HeyGen · ×1
+- HiTech · ×1
+- Hiarcs · ×1
+- Highway network · ×1
+- Holmes · ×1
+- Holmes a new AI created by Wipro . [ 36 ] · ×1
+- Horror · ×1
+- Houdini · ×1
+- Huawei · ×1
+- Huawei PanGu · ×1
+- Hugging Face · ×1
+- Hypermodernism · ×1
+- Hyperparameter · ×1
+- Hypothetical Artificial general intelligence · ×1
+- IBM · ×1
+- IBM Watsonx · ×1
+- IDA and LIDA · ×1
+- IDSIA · ×1
+- IRC · ×1
+- Ian Goodfellow · ×1
+- Ice hockey · ×1
+- Ideogram · ×1
+- Ikarus · ×1
+- Ilya Sutskever · ×1
+- Imagen · ×1
+- Images · ×1
+- Imitation · ×1
+- Immortal Game · ×1
+- Implementations · ×1
+- In architecture · ×1
+- In education · ×1
+- In fiction · ×1
+- In healthcare · ×1
+- In marketing · ×1
+- In video games · ×1
+- In visual art · ×1
+- India · ×1
+- Indian Defence · ×1
+- Individual · ×1
+- Industry · ×1
+- Inference · ×1
+- Inference engine · ×1
+- Inflection AI · ×1
+- Infobot · ×1
+- Initiative · ×1
+- Inkling · ×1
+- Institutions · ×1
+- Intelligent agent AI agent · ×1
+- Intelligent tutoring system · ×1
+- Interference · ×1
+- Internet · ×1
+- Iron Man · ×1
+- Irregular · ×1
+- It's the Most Terrible Time of the Year · ×1
+- Italian Game · ×1
+- JSTOR · ×1
+- Jais · ×1
+- James Goodnight · ×1
+- Jan Leike · ×1
+- Jeeney AI · ×1
+- John Hopfield · ×1
+- John Laird · ×1
+- John McCarthy · ×1
+- John Schulman · ×1
+- Jonny · ×1
+- Junior · ×1
+- KV cache · ×1
+- KaiOS · ×1
+- Kenneth Colby · ×1
+- Keras · ×1
+- Kevin Lenzo · ×1
+- Key square · ×1
+- Kik · ×1
+- Kimi · ×1
+- Kimi Code · ×1
+- Kimi Kimi Code · ×1
+- King · ×1
+- King walk · ×1
+- King's Gambit · ×1
+- Kling · ×1
+- Knight · ×1
+- KnightCap · ×1
+- Knowledge acquisition · ×1
+- Knowledge bases · ×1
+- Knowledge representation · ×1
+- KnowledgeBench · ×1
+- Komodo engine · ×1
+- Kotok-McCarthy · ×1
+- LLM-as-a-Judge · ×1
+- LLaMA · ×1
+- LM Studio · ×1
+- LMArena · ×1
+- LaMDA · ×1
+- Laguna S · ×1
+- LangChain · ×1
+- Language · ×1
+- Language and online services · ×1
+- Language model · ×1
+- Language model benchmark · ×1
+- Larch Prover · ×1
+- Large · ×1
+- Legal expert system · ×1
+- Lego Chess · ×1
+- Leo · ×1
+- Lethal autonomous weapons · ×1
+- Lewis chessmen · ×1
+- Liang Wenfeng · ×1
+- Libratus · ×1
+- Light-gun · ×1
+- Linux · ×1
+- List · ×1
+- List of AI-assisted software development tools · ×1
+- List of LLMs · ×1
+- List of artificial intelligence algorithms · ×1
+- List of artificial intelligence companies · ×1
+- List of artificial intelligence journals · ×1
+- List of cognitive architectures · ×1
+- List of large language models · ×1
+- List of speech recognition software · ×1
+- Lists of open-source artificial intelligence software · ×1
+- Llama · ×1
+- Loebner Prize · ×1
+- Logic programs · ×1
+- London System · ×1
+- Loss functions · ×1
+- Lotfi A. Zadeh · ×1
+- Lucas Chess · ×1
+- Lucena position · ×1
+- Lumo · ×1
+- Lumo [ 10 ] · ×1
+- MChess Pro · ×1
+- MIT · ×1
+- MIT Media Lab · ×1
+- ML · ×1
+- MMLU · ×1
+- MMO · ×1
+- MMOFPS · ×1
+- MMORPG · ×1
+- MMORTS · ×1
+- MMOTBS · ×1
+- MOBA · ×1
+- MS-DOS · ×1
+- MUD · ×1
+- Mac · ×1
+- Machine learning In-context learning · ×1
+- Machine learning in bioinformatics · ×1
+- Machine learning in earth sciences · ×1
+- Machine learning in physics · ×1
+- Major goals · ×1
+- Mamba · ×1
+- Manus · ×1
+- Maple · ×1
+- Marcel A. Just · ×1
+- Marcus Hutter · ×1
+- Markov chain · ×1
+- Marvin Minsky · ×1
+- Maróczy Bind · ×1
+- Matchbox Educable Noughts and Crosses Engine · ×1
+- Mathematics · ×1
+- Mathematics and artificial intelligence · ×1
+- Maze · ×1
+- Mechanical Turk · ×1
+- Mechanistic interpretability · ×1
+- Medical expert systems · ×1
+- Melomics · ×1
+- Meta · ×1
+- MiMo · ×1
+- Microchess · ×1
+- Microsoft · ×1
+- Microsoft AI · ×1
+- Microsoft Cognitive Toolkit · ×1
+- Middlegame · ×1
+- Midjourney · ×1
+- Military · ×1
+- Military applications AI warfare · ×1
+- Military applications of artificial intelligence · ×1
+- MindsDB · ×1
+- Mindscape · ×1
+- Minerva · ×1
+- MiniMax · ×1
+- Minority attack · ×1
+- Mira Murati · ×1
+- Mistral · ×1
+- Mistral AI · ×1
+- Mistral Vibe · ×1
+- Mittens · ×1
+- Model compression Knowledge distillation · ×1
+- Model-based reasoning · ×1
+- Models · ×1
+- Modern Benoni · ×1
+- Modern Defence · ×1
+- Moonshot AI · ×1
+- Mosaic ML · ×1
+- MuZero · ×1
+- Multimodal AI · ×1
+- Multimodality · ×1
+- Muse Glimmer · ×1
+- Muse Spark · ×1
+- Music · ×1
+- Music and artificial intelligence · ×1
+- Music generation Riffusion · ×1
+- Mycroft · ×1
+- NLG · ×1
+- NLP · ×1
+- NMT · ×1
+- Najdorf · ×1
+- Nationalism · ×1
+- Natural language processing · ×1
+- Naum · ×1
+- Navier–Stokes priority controversy · ×1
+- Nemotron · ×1
+- Neural Designer · ×1
+- Neural network architectures · ×1
+- Neural processing unit TPU · ×1
+- New Bulgarian University · ×1
+- Noam Shazeer · ×1
+- Normalization · ×1
+- North American · ×1
+- Notable games · ×1
+- Nvidia · ×1
+- OCR · ×1
+- ONNX · ×1
+- Oasis · ×1
+- Ollama · ×1
+- Olympic · ×1
+- Olympics · ×1
+- Online chess · ×1
+- Open Game · ×1
+- Open file · ×1
+- Open weights · ×1
+- Open-source · ×1
+- Open-source AI · ×1
+- OpenAI · ×1
+- OpenAI Codex · ×1
+- OpenAI Five · ×1
+- OpenClaw · ×1
+- OpenCog Prime · ×1
+- OpenKBM · ×1
+- OpenRouter · ×1
+- OpenVINO · ×1
+- Openings · ×1
+- Opera Game · ×1
+- Opposition to AI data centers · ×1
+- Organizations · ×1
+- Oriol Vinyals · ×1
+- Other · ×1
+- Others · ×1
+- Otter.ai · ×1
+- Otto-Friedrich University · ×1
+- Outline · ×1
+- Outpost · ×1
+- Overfitting · ×1
+- Overloading · ×1
+- Owen's Defence · ×1
+- PGN · ×1
+- PHP2Shell · ×1
+- PROPHET system · ×1
+- PaLM · ×1
+- PagedAttention · ×1
+- PanGu · ×1
+- Parameter · ×1
+- Parameter Hyperparameter · ×1
+- Party · ×1
+- Paul Werbos · ×1
+- Pause Giant AI Experiments · ×1
+- Pawn · ×1
+- Pawn promotion · ×1
+- Pawn storm · ×1
+- Pawn structure · ×1
+- Pawns · ×1
+- Pawns backward · ×1
+- People · ×1
+- Percy Liang · ×1
+- Perl · ×1
+- Perpetual check · ×1
+- Perplexity · ×1
+- Perplexity AI · ×1
+- Phi · ×1
+- Philosophy · ×1
+- Physical artificial intelligence · ×1
+- Physics · ×1
+- Physics-informed neural networks · ×1
+- Piece values · ×1
+- Pieces · ×1
+- Pieces King · ×1
+- Pin · ×1
+- Pirc Defence · ×1
+- Planning · ×1
+- Platformer · ×1
+- Play Magnus · ×1
+- Playchess · ×1
+- Pocket Fritz · ×1
+- Poe · ×1
+- Poe * Qwen · ×1
+- Policy gradient · ×1
+- Political · ×1
+- PolyAnalyst · ×1
+- Portal · ×1
+- Power Chess · ×1
+- Premove · ×1
+- Procedural reasoning systems · ×1
+- Production system · ×1
+- Progress · ×1
+- Project Debater · ×1
+- Project Panama · ×1
+- Projects · ×1
+- Prompt engineering In-context learning · ×1
+- Propaganda · ×1
+- Prophylaxis · ×1
+- Proprietary · ×1
+- Proton AG · ×1
+- Psi-Theory · ×1
+- Pure Chess · ×1
+- Puzzle · ×1
+- PyChess · ×1
+- PyTorch · ×1
+- Q-learning · ×1
+- Quantum machine learning · ×1
+- Queen · ×1
+- Queen sacrifice · ×1
+- Queen vs. pawn · ×1
+- Queen vs. rook · ×1
+- Queen's Gambit · ×1
+- Quick · ×1
+- Quiz · ×1
+- Quoc V. Le · ×1
+- Qwen · ×1
+- R-CNN · ×1
+- RAG · ×1
+- REBEL · ×1
+- RLHF · ×1
+- RTS · ×1
+- RTT · ×1
+- Racing · ×1
+- Radiohead · ×1
+- Rapid · ×1
+- Rating system · ×1
+- Reasoning · ×1
+- Reasoning model · ×1
+- Reasoning system · ×1
+- Recraft · ×1
+- Rectifier · ×1
+- Recurrent neural network · ×1
+- Recursive self-improvement · ×1
+- Reflection · ×1
+- Regression · ×1
+- Regression Bias–variance tradeoff · ×1
+- Regularization · ×1
+- Regulation · ×1
+- Reinforcement learning Q-learning · ×1
+- Related · ×1
+- Removal of Sam Altman from OpenAI · ×1
+- Rensselaer Polytechnic Institute · ×1
+- Replit · ×1
+- Replit Agent · ×1
+- Rete algorithm · ×1
+- Richard Wallace · ×1
+- Riffusion · ×1
+- Rob Pike · ×1
+- Robby Garner · ×1
+- Robot control · ×1
+- Robot learning · ×1
+- Robotics · ×1
+- Robotics and transportation · ×1
+- Rodney Brooks · ×1
+- Roguelike · ×1
+- Role-playing · ×1
+- Rollo Carpenter · ×1
+- Romantic chess · ×1
+- Rook · ×1
+- Royal Society · ×1
+- Rugby union · ×1
+- Rules · ×1
+- Runway Gen · ×1
+- Ruy Lopez · ×1
+- Rybka [ 1 ] · ×1
+- Réti Opening · ×1
+- SARSA · ×1
+- SGD · ×1
+- SILVIA · ×1
+- Sacrifice · ×1
+- Saitek · ×1
+- Sam Altman · ×1
+- Samuel Checkers-playing Program · ×1
+- Sargon · ×1
+- Sarvam AI · ×1
+- Sberbank · ×1
+- Scachs d'amor · ×1
+- Scheveningen · ×1
+- Scholar's mate · ×1
+- School of chess · ×1
+- Science · ×1
+- Score sheets · ×1
+- Scotch Game · ×1
+- Seed · ×1
+- Seedance · ×1
+- Sega Chess · ×1
+- Self-supervised learning · ×1
+- Senior · ×1
+- Seq2seq · ×1
+- Seymour Papert · ×1
+- Shogi · ×1
+- Shoot 'em ups · ×1
+- Shredder · ×1
+- Shun'ichi Amari · ×1
+- Sigmoid · ×1
+- Simulation · ×1
+- Singapore · ×1
+- Sjeng · ×1
+- Skateboarding · ×1
+- Skewer · ×1
+- Slav Defence · ×1
+- SmarThink · ×1
+- Smart grid · ×1
+- Snowboarding · ×1
+- Social · ×1
+- Society of Mind · ×1
+- Socrates II · ×1
+- Softmax · ×1
+- Software · ×1
+- Solving · ×1
+- Solving chess · ×1
+- Sora · ×1
+- South Africa · ×1
+- Sovereign AI · ×1
+- Spain · ×1
+- Sparrow · ×1
+- Speaktoit · ×1
+- Speech recognition Whisper · ×1
+- Sports · ×1
+- Stalemate · ×1
+- Stan Franklin · ×1
+- Star Wars Chess · ×1
+- Statement on AI Extinction Risk · ×1
+- Staunton · ×1
+- StepFun · ×1
+- Stockfish AI · ×1
+- Strategy · ×1
+- Study · ×1
+- Subsumption architectures · ×1
+- Sumo · ×1
+- Suno · ×1
+- Survival · ×1
+- Swindle · ×1
+- Symbolic · ×1
+- Symbolic AI · ×1
+- Synthesia · ×1
+- Synthetic Environment for Analysis and Simulations · ×1
+- Synthetic data · ×1
+- Synthetic media · ×1
+- T5 · ×1
+- TBS · ×1
+- TBT · ×1
+- TCEC · ×1
+- TPS · ×1
+- TPU · ×1
+- Table · ×1
+- Tablebase · ×1
+- Tabnine · ×1
+- Tactical RPG · ×1
+- Tactics · ×1
+- Takeo Kanade · ×1
+- Tarrasch rule · ×1
+- Tay · ×1
+- Taylor Swift deepfake pornography controversy · ×1
+- Team · ×1
+- Technology Innovation Institute · ×1
+- Tempo · ×1
+- Tencent · ×1
+- Tencent Yuanbao · ×1
+- Tennis · ×1
+- TensorFlow · ×1
+- Term indexing · ×1
+- Terms · ×1
+- Terry Winograd · ×1
+- Text · ×1
+- Text corpus · ×1
+- Text-to-image models Aurora · ×1
+- Text-to-video models Dream Machine · ×1
+- The City University of New York · ×1
+- The Pile · ×1
+- Theory · ×1
+- Theory table · ×1
+- Time control · ×1
+- Timeline · ×1
+- Titles · ×1
+- Tizen · ×1
+- Tokenization · ×1
+- Torre Attack · ×1
+- Touch-move rule · ×1
+- Tournaments · ×1
+- Training · ×1
+- Transformer · ×1
+- Transformer Vision transformer · ×1
+- Translation · ×1
+- Transposition · ×1
+- Trap · ×1
+- Trellis Data · ×1
+- True Knowledge · ×1
+- Turing test · ×1
+- Turochamp · ×1
+- Twitter · ×1
+- Two Sigma · ×1
+- US · ×1
+- Udio · ×1
+- Uncanny valley · ×1
+- Undermining · ×1
+- Undetectable.ai · ×1
+- United States Department of Defense · ×1
+- University of Hertfordshire · ×1
+- Unlicense · ×1
+- Usenet · ×1
+- VEO · ×1
+- Variants · ×1
+- Variants List · ×1
+- Vector database · ×1
+- Veo · ×1
+- Vibe coding · ×1
+- Vicuna · ×1
+- Video Chess · ×1
+- Vienna Game · ×1
+- Virtua Chess · ×1
+- Viv · ×1
+- Voiceverse NFT plagiarism scandal · ×1
+- Volleyball · ×1
+- WCCC · ×1
+- WCSCC · ×1
+- Walter Pitts · ×1
+- War Chess · ×1
+- Warren Sturgis McCulloch · ×1
+- WaveNet · ×1
+- Web scraping · ×1
+- Whisper · ×1
+- White and Black · ×1
+- Wii Chess · ×1
+- Wii Chess [ 2 ] · ×1
+- Wikidata · ×1
+- Winboard · ×1
+- Windmill · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 8 · ×1
+- Windows OS · ×1
+- Windows Phone · ×1
+- Wipro · ×1
+- Women · ×1
+- Women in chess · ×1
+- Word embedding · ×1
+- Word2vec · ×1
+- World models · ×1
+- World records · ×1
+- Wrong bishop · ×1
+- Wrong rook pawn · ×1
+- X-ray · ×1
+- X3D Fritz · ×1
+- XBoard · ×1
+- XLNet · ×1
+- XML · ×1
+- Xiaomi MiMo · ×1
+- Xiaowei · ×1
+- YAGO · ×1
+- Yahoo! · ×1
+- Yandex · ×1
+- Yann LeCun · ×1
+- Yoshua Bengio · ×1
+- You.com · ×1
+- YouChat · ×1
+- YouTube · ×1
+- Youth · ×1
+- Z.ai · ×1
+- Zappa · ×1
+- Zappa [ 1 ] · ×1
+- Zo · ×1
+- Zugzwang · ×1
+- Zwischenzug · ×1
+- audioOS · ×1
+- generative AI · ×1
+- iLands · ×1
+- iOS · ×1
+- iPadOS · ×1
+- macOS · ×1
+- tvOS · ×1
+- vLLM · ×1
+- visionOS · ×1
+- watchOS · ×1
+- xAI · ×1

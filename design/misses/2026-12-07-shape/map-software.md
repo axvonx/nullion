@@ -1,0 +1,175 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## map-software · Name a map app or GIS program
+- 3D mode · ×1
+- Age of satellite imagery · ×1
+- Application integration · ×1
+- ArcGIS Editor for OSM · ×1
+- Backend providers · ×1
+- Badan Informasi Geospasial · ×1
+- Bahasa Indonesia · ×1
+- Bicycle directions · ×1
+- Business advertising · ×1
+- Category:GIS software · ×1
+- Cell-based location · ×1
+- Collaboration / embedding · ×1
+- Collection of online maps · ×1
+- Comparison of web map services · ×1
+- Contact integration · ×1
+- Create hyperlink · ×1
+- Degrees of motion · ×1
+- Direct mouse interface · ×1
+- Directory data providers · ×1
+- Directory listings · ×1
+- Dynamic search results based on dragging on the map · ×1
+- Embed HTML Iframe link · ×1
+- Full extra functionality · ×1
+- Geographic information system software · ×1
+- Historic traffic · ×1
+- IBM Db2 · ×1
+- ISO/IEC JTC 1/SC 24 · ×1
+- In other languages · ×1
+- Interactive maps · ×1
+- Keyboard shortcuts · ×1
+- Land Information New Zealand · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Levels of filtering · ×1
+- Limited extra functionality · ×1
+- List of online map services · ×1
+- Live traffic information · ×1
+- Map data providers · ×1
+- MapWindow GIS [6] · ×1
+- Mobile-specific application · ×1
+- Mobile-specific website · ×1
+- Mouse scroll wheel map zoom · ×1
+- Multiple destinations · ×1
+- National Authority for Remote Sensing and Space Sciences · ×1
+- National Mapping and Resource Information Authority · ×1
+- National Remote Sensing Centre · ×1
+- Officially supported interface languages · ×1
+- Officially supported web browsers · ×1
+- One Navi by KT corporation · ×1
+- Online virtual globes · ×1
+- Open Source Geospatial Foundation · ×1
+- OpenStreetMap Foundation · ×1
+- OpenStreetMap Nominatim · ×1
+- Pictometry International · ×1
+- Pitney Bowes MapInfo Pro · ×1
+- Public transport integration · ×1
+- QGIS#OpenStreetMap in QGIS · ×1
+- Readily available overlays · ×1
+- Retains overlays? · ×1
+- Reverse directions · ×1
+- SITPA-IDEAS · ×1
+- Scientific and Technological Research Council of Turkey · ×1
+- Send hyperlink to email · ×1
+- Set home location · ×1
+- Singapore Land Authority · ×1
+- State Bureau of Surveying and Mapping · ×1
+- Supported languages · ×1
+- The Australian National Map · ×1
+- The National Map by the United States Geological Survey · ×1
+- Traffic Message Channel · ×1
+- Turn-by-turn navigation · ×1
+- United States Geological Survey · ×1
+- Viewing interface · ×1
+- Voice integration · ×1
+- Walking directions · ×1
+- Wheelchair directions · ×1
+- Wikipedia about "GIS applications · ×1
+- Yandex.Directory · ×1
+- Yandex.Navigator · ×1
+- analyze · ×1
+- application programming interface · ×1
+- application programming interfaces · ×1
+- asturianu · ×1
+- azərbaycanca · ×1
+- bosanski · ×1
+- brezhoneg · ×1
+- cartographic design · ×1
+- choropleth maps · ×1
+- citation needed · ×1
+- classes · ×1
+- cloud computing · ×1
+- cloud-based · ×1
+- commercial · ×1
+- component libraries · ×1
+- convert map data between formats · ×1
+- coordinate systems · ×1
+- datastore.brussels · ×1
+- discuss · ×1
+- dubious · ×1
+- exploration · ×1
+- factual accuracy · ×1
+- français · ×1
+- general references · ×1
+- geo.be · ×1
+- geocoding · ×1
+- geographic data · ×1
+- geographic information system · ×1
+- gepower.com · ×1
+- hrvatski · ×1
+- human resources · ×1
+- improve it · ×1
+- improve this article · ×1
+- information systems · ×1
+- information technology · ×1
+- inline citations · ×1
+- interlingua · ×1
+- introducing · ×1
+- italiano · ×1
+- kréyòl gwadloupéyen · ×1
+- latviešu · ×1
+- lietuvių · ×1
+- maps · ×1
+- namaa · ×1
+- natural resource · ×1
+- network analysis · ×1
+- norsk nynorsk · ×1
+- object-oriented programming · ×1
+- object-relational database · ×1
+- open-source · ×1
+- original research · ×1
+- orthophoto · ×1
+- others · ×1
+- personal computers · ×1
+- photogrammetry · ×1
+- planet files · ×1
+- plus code · ×1
+- português · ×1
+- public domain · ×1
+- pycsw · ×1
+- quantitative revolution · ×1
+- raster · ×1
+- raster and vector models · ×1
+- relate · ×1
+- search.ch · ×1
+- search.ch/map by search.ch · ×1
+- server · ×1
+- slovenčina · ×1
+- slovenščina · ×1
+- smartphones · ×1
+- software as a service · ×1
+- software component · ×1
+- software development kit · ×1
+- software ecosystem · ×1
+- spatial analysis · ×1
+- spatial extensions · ×1
+- synthesis · ×1
+- talk page · ×1
+- topological vector · ×1
+- udig [7] · ×1
+- vector overlay · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- visualize · ×1
+- w:Comparison of geographic information systems software · ×1
+- w:List of geographic information systems software · ×1
+- web mapping · ×1
+- well-known text · ×1
+- workstations · ×1
+- xeokit · ×1
+- íslenska · ×1
+- српски / srpski · ×1
+

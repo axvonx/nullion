@@ -332,3 +332,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): DAV, Depth, Destination, Overwrite, Authentication-Info, Proxy-Authentication-Info, Set-Cookie2, Cookie2, DPoP, Cache-Status, CDN-Cache-Control, Last-Event-ID, Access-Control-Allow-Private-Network, Proxy-Status.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/http-header.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

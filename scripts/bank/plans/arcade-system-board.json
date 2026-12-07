@@ -22,44 +22,52 @@
  ],
  "covers": {
   "Sega boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Capcom boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
+   "mamedev/mame/src/mame/capcom",
    "src/mame"
   ],
   "SNK boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Namco boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Taito boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Konami, Irem, Midway and Atari boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Nintendo boards": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ],
   "Console-chipset and PC-based arcade platforms": [
-   "Category:Arcade system boards",
    "Arcade system board",
+   "Category:Arcade system boards",
    "src/mame"
   ]
- }
+ },
+ "listings": [
+  {
+   "repo": "mamedev/mame",
+   "path": "src/mame/capcom",
+   "type": "file"
+  }
+ ]
 }

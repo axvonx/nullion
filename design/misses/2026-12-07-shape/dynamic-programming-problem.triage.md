@@ -1,0 +1,185 @@
+# Missed-guess triage: dynamic-programming-problem.md (2026-12-07)
+
+## dynamic-programming-problem · Name a dynamic programming problem
+
+- 10.1016/j.scico.2003.12.005 (×1): not an answer: A DOI string, not a problem name.
+- 10.1090/S0002-9904-1954-09848-8 (×1): not an answer: A DOI string, not a problem name.
+- @GeeksforGeeks (×1): not an answer: A social handle for a website, not a problem.
+- AI (×1): not an answer: A field of study, not a dynamic programming problem.
+- About Us (×1): not an answer: Website page text.
+- Affine scaling (×1): not an answer: An interior-point method for linear programming, not dynamic programming.
+- Aptitude (×1): not an answer: A package manager or test category, not a dynamic programming problem.
+- Array (×1): not an answer: A data structure, not a problem.
+- Barrier methods (×1): not an answer: A family of interior-point optimization methods, not dynamic programming.
+- Basis- (×1): not an answer: An incomplete fragment.
+- Basis- exchange (×1): not an answer: A simplex-method pivot operation, not dynamic programming.
+- Bellman (×1): **to the Inbox** (judge unsure) as Bellman (npe): Probably means Bellman-Ford or the Bellman equation, but the bare name is incomplete, so a reviewer should check it.
+- Berndt–Hall–Hall–Hausman (×1): not an answer: A numerical method for maximum likelihood estimation, not dynamic programming.
+- Binary search (×1): not an answer: A search algorithm with no dynamic programming structure.
+- Blogs (×1): not an answer: Website page text.
+- BnF data (×1): not an answer: A library catalogue dataset, not a problem.
+- Borůvka (×1): not an answer: Borůvka's minimum spanning tree algorithm is greedy, not dynamic programming.
+- Broyden–Fletcher–Goldfarb–Shanno (×1): not an answer: A quasi-Newton optimization method, not dynamic programming.
+- C++ (×1): not an answer: A programming language, not a problem.
+- C++ Tutorial (×1): not an answer: Learning material, not a problem.
+- CS Subjects (×1): not an answer: Website page text.
+- Charles DeLisi (×1): not an answer: A person's name, not a problem.
+- Chart (×1): not an answer: A visualization, not a problem.
+- Cheatsheet (×1): not an answer: A reference document, not a problem.
+- Common Lisp (×1): not an answer: A programming language, not a problem.
+- Company (×1): not an answer: A company name, not a named DP problem.
+- Cormen (×1): not an answer: Thomas H. Cormen is an author of CLRS, not a problem.
+- Courses (×1): not an answer: Generic word; no named DP problem by this name.
+- DSA (×1): not an answer: Acronym for data structures and algorithms, not a problem.
+- DSA C++ (×1): not an answer: A course or subject label, not a problem.
+- Data Science (×1): not an answer: A field of study, not a DP problem.
+- Data structures (×1): not an answer: A topic area, not a DP problem.
+- Davidon–Fletcher–Powell (×1): not an answer: A quasi-Newton optimization method, not a dynamic programming problem.
+- DevOps (×1): not an answer: A software practice, not a DP problem.
+- DevOps & Cloud (×1): not an answer: A subject area, not a DP problem.
+- Dinic (×1): not an answer: Dinic's algorithm solves max flow, not via dynamic programming.
+- Dynamic problem (×1): not an answer: Generic phrase, not a named problem.
+- Earley (×1): not an answer: Earley parser is a parsing algorithm, not an optimization or counting problem.
+- Examples (×1): not an answer: Generic word, not a problem.
+- Explore (×1): not an answer: Generic verb, not a problem.
+- Fenwick tree (×1): not an answer: A data structure for prefix sums, not a DP problem.
+- Fold (×1): not an answer: A functional programming operation, not a DP problem.
+- France (×1): not an answer: A country, not a problem.
+- GATE (×1): not an answer: An engineering exam, not a problem.
+- General (×1): not an answer: Generic word, not a problem.
+- GfG 160 (×1): not an answer: A GeeksforGeeks problem list, not a single problem.
+- Graph (×1): not an answer: A data structure category, not a DP problem.
+- Graph traversal (×1): not an answer: A technique family (BFS/DFS), not a DP problem.
+- Greedy (×1): not an answer: A paradigm distinct from dynamic programming.
+- Hanoi (×1): not an answer: Tower of Hanoi is solved by recursion, not a standard DP optimization or counting problem.
+- Hash function (×1): not an answer: A data-structure building block, not an optimization or counting problem.
+- Hash table (×1): not an answer: A data structure, not a dynamic programming problem.
+- Heap (×1): not an answer: A data structure, not a dynamic programming problem.
+- Hill climbing (×1): not an answer: A local search heuristic, not a dynamic programming problem.
+- Interior point (×1): not an answer: An interior-point method for convex optimization, not solved by dynamic programming.
+- Interview Prep (×1): not an answer: Not a named computing problem; it reads as page text or a joke.
+- Israel (×1): not an answer: A country, not a computing problem.
+- Japan (×1): not an answer: A country, not a computing problem.
+- Java (×1): not an answer: A programming language, not a problem.
+- Job-A-Thon (×1): **to the Inbox** (judge unsure) as Job-A-Thon (heisenbug): I don't recognise this as a named problem; it may be a joke or a local name.
+- Kruskal (×1): not an answer: Kruskal's algorithm for minimum spanning trees is greedy, not dynamic programming.
+- LR Simple (×1): **to the Inbox** (judge unsure) as LR Simple (heisenbug): I don't recognise this name, and LR parsing is not a dynamic programming problem.
+- Left corner (×1): not an answer: A parsing strategy, not an optimization or counting problem with a standard DP solution.
+- Legal (×1): not an answer: An ordinary word, not a computing problem.
+- Levenberg–Marquardt (×1): not an answer: A nonlinear least-squares algorithm, not dynamic programming.
+- Line search (×1): not an answer: A one-dimensional optimization technique, not dynamic programming.
+- Linear (×1): not an answer: Too generic to name a specific problem.
+- Linked list (×1): not an answer: A data structure, not a dynamic programming problem.
+- Local search (×1): not an answer: A family of heuristic search methods, not dynamic programming.
+- Lucas (×1): **to the Inbox** (judge unsure) as Lucas (race): Lucas could refer to a sequence or theorem, but I can't tell whether it is a named DP optimization or counting problem.
+- Minimax (×1): not an answer: A game-tree decision rule, not usually classed as a dynamic programming problem.
+- Mirror (×1): not an answer: Not a named computing problem.
+- Mixed (×1): not an answer: Not a named computing problem.
+- Nation Skill Up (×1): not an answer: Not a named computing problem; it reads as a game or joke.
+- Network flows (×1): not an answer: A problem class solved by augmenting-path or flow algorithms, not dynamic programming.
+- Newton's method (×1): not an answer: Iterative root-finding method, not a dynamic programming problem.
+- OOP (×1): not an answer: Programming paradigm, not a dynamic programming problem.
+- Online (×1): not an answer: Generic word, not a named dynamic programming problem.
+- Other (×1): not an answer: Generic word, not a problem name.
+- Other methods (×1): not an answer: Generic phrase, not a named problem.
+- POTD (×1): not an answer: Abbreviation for Problem of the Day, not a dynamic programming problem.
+- Parse tree (×1): not an answer: Data structure produced by parsing, not a dynamic programming problem.
+- Penalty methods (×1): not an answer: Constrained optimization technique family, not a named dynamic programming problem.
+- Perl (×1): not an answer: Programming language, not a dynamic programming problem.
+- Powell's method (×1): not an answer: Derivative-free optimization method, not a dynamic programming problem.
+- Prim (×1): not an answer: Prim's algorithm is a greedy minimum spanning tree method, not dynamic programming.
+- Projects (×1): not an answer: Generic word, not a named problem.
+- Prolog (×1): not an answer: Programming language, not a dynamic programming problem.
+- Puzzles (×1): not an answer: Generic word, not a named problem.
+- Python (×1): not an answer: Programming language, not a dynamic programming problem.
+- Queue (×1): not an answer: Data structure, not a dynamic programming problem.
+- Quizzes (×1): not an answer: Generic word, not a named problem.
+- Related topics (×1): not an answer: Page text, not a problem name.
+- Richard Bellman (×1): not an answer: Person who coined dynamic programming, not a problem.
+- Rivest (×1): not an answer: Surname of a cryptographer, not a dynamic programming problem.
+- STL (×1): not an answer: C++ Standard Template Library, not a dynamic programming problem.
+- STL 3 min read (×1): not an answer: Page text, not a problem name.
+- Scheme (×1): not an answer: Programming language, not a dynamic programming problem.
+- Segment tree (×1): not an answer: Data structure for range queries, not a dynamic programming problem.
+- Shortest path (×1): **to the Inbox** as Shortest path (npe): Named optimization problem with standard dynamic programming solutions such as Bellman-Ford and Floyd-Warshall.
+- Simple (×1): not an answer: Not a named optimization or counting problem; it is an adjective, not a problem.
+- Sorting (×1): not an answer: A broad problem category, not a named DP problem; standard sorts are not DP.
+- Soviet Union (×1): not an answer: A historical country, not a computing problem.
+- Spain (×1): not an answer: A country, not a computing problem.
+- Stack (×1): not an answer: A data structure, not a DP problem.
+- Stein (×1): not an answer: Stein's algorithm (binary GCD) is not dynamic programming, and Steiner tree is not spelled this way.
+- Stokey (×1): not an answer: Not a recognised computing problem; appears to be a personal name.
+- String (×1): not an answer: A basic data type, not a named DP problem.
+- String-searching (×1): not an answer: A problem category solved by non-DP methods such as KMP and Rabin-Karp.
+- Sweep line (×1): not an answer: A geometric algorithm technique, not a DP problem.
+- System Design (×1): not an answer: A software engineering discipline, not a DP problem.
+- Tabu search (×1): not an answer: A metaheuristic search method, not dynamic programming.
+- Tail recursive (×1): not an answer: A property of recursive functions, not a problem.
+- Tower of Hanoi (×1): not an answer: A classic recursion puzzle with a closed-form solution, not a standard DP optimization or counting problem.
+- Tree (×1): not an answer: A data structure; tree DP is a technique, not a named problem.
+- Trie (×1): not an answer: A data structure, not a DP problem.
+- Trust region (×1): not an answer: A continuous optimization method, not dynamic programming.
+- Tutorials (×1): not an answer: Learning material, not a computing problem.
+- U.S. English (×1): not an answer: A language variant, not a computing problem.
+- United States (×1): not an answer: A country, not a computing problem.
+- Videos (×1): not an answer: Media, not a computing problem.
+- WASP (×1): not an answer: Not a DP problem; refers to a web application security project or a wasp, not a named optimization problem.
+- Wayback Machine (×1): not an answer: A web archive service, not a computing problem.
+- Web Development (×1): not an answer: A discipline, not a DP problem.
+- Web Technology (×1): not an answer: A broad area, not a DP problem.
+- Wilson (×1): not an answer: Wilson names a score interval and a random-walk algorithm, neither a dynamic programming problem.
+- Wrapping (×1): **to the Inbox** (judge unsure) as Wrapping (race): Probably a shortened form of the word wrap problem, which has a classic DP solution, but the bare word is ambiguous.
+- Yale LUX (×1): not an answer: Yale LUX is a library catalogue search system, not a computing problem.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia maintenance template text, not a problem name.
+- algorithms (×1): not an answer: This is a general category, not a named problem.
+- array (×1): not an answer: This is a data structure, not a named problem.
+- backtracking (×1): not an answer: This is a search technique, not a dynamic programming problem.
+- brute force (×1): not an answer: This is a general approach, not a named problem.
+- call-by-name (×1): not an answer: This is a parameter evaluation strategy, not a problem.
+- call-by-need (×1): not an answer: This is a lazy evaluation strategy, not a problem.
+- capital (×1): not an answer: This is a generic word with no named DP problem behind it.
+- capital stock (×1): not an answer: This is an economics term, not a named dynamic programming problem.
+- category (×1): not an answer: This is a generic word, not a problem name.
+- checkerboard (×1): not an answer: No standard named DP problem is called checkerboard.
+- citation (×1): not an answer: This is a generic word, not a problem name.
+- citation needed (×1): not an answer: This is Wikipedia page text, not a problem name.
+- cite (×1): not an answer: This is a generic word, not a problem name.
+- control theory (×1): not an answer: This is a field of study, not a named DP problem.
+- cost function (×1): not an answer: This is a general concept, not a named problem.
+- cut (×1): **to the Inbox** (judge unsure) as Cut (leak): Probably a shortened form of rod cutting, a classic DP problem, but the bare word is ambiguous.
+- discounts (×1): not an answer: This is a generic word, not a named problem.
+- doi (×1): not an answer: This is a digital object identifier, not a problem.
+- economics (×1): not an answer: This is a field of study, not a named problem.
+- engineering (×1): not an answer: This is a field, not a named problem.
+- exchange (×1): **to the Inbox** (judge unsure) as Exchange (npe): Probably a shortened form of coin change (coin exchange), a classic DP problem, but the bare word is ambiguous.
+- fib (×1): **to the Inbox** as Fibonacci numbers (npe): Computing Fibonacci numbers is the canonical dynamic programming example, usually solved by memoizing or tabulating the recurrence.
+- genetics (×1): not an answer: A broad field of biology, not a named problem with a standard DP solution.
+- hashtable (×1): not an answer: A data structure, not a problem.
+- heuristics (×1): not an answer: A general problem-solving approach, not a named problem.
+- map (×1): not an answer: A data structure or a function, not a DP problem.
+- mathematical optimization (×1): not an answer: A broad field, not a named problem.
+- matrix multiplication algorithm (×1): not an answer: Ordinary or Strassen-style matrix multiplication is not a DP problem; only matrix chain multiplication ordering is.
+- memoization (×1): not an answer: A technique used to implement DP, not a problem.
+- memoize (×1): not an answer: A technique or verb for caching results, not a problem.
+- mergesort (×1): not an answer: A divide-and-conquer sorting algorithm, not a DP problem.
+- methods (×1): not an answer: Too generic to be a named problem.
+- nucleosome (×1): not an answer: A biological structure, not a computing problem.
+- partial differential equation (×1): not an answer: A mathematical object or class of equations, not a DP problem.
+- protein folding (×1): not an answer: A hard computational biology problem generally not solved by a standard DP method.
+- puzzle (×1): not an answer: Too generic to be a named problem.
+- quadratic (×1): not an answer: A term for degree-two functions or equations, not a named DP problem.
+- quicksort (×1): not an answer: A divide-and-conquer sorting algorithm, not a DP problem.
+- recursion (×1): not an answer: A general technique, not a named problem.
+- recursive (×1): not an answer: An adjective describing a technique, not a named problem.
+- referentially transparent (×1): not an answer: A property of functions, not a problem.
+- removed (×1): not an answer: Not a problem name.
+- sequence of edits with the lowest total cost (×1): the model's name 'Edit distance' is already in the bank: This describes the edit distance (Levenshtein distance) problem, a named problem with a standard DP solution.
+- sources (×1): not an answer: Not a problem name.
+- state (×1): not an answer: Not a problem name.
+- tabled (×1): not an answer: Refers to tabling, a memoization technique, not a problem.
+- the original (×1): not an answer: A phrase, not a named dynamic programming problem.
+- tree (×1): not an answer: A data structure and problem domain, not a named DP problem; tree DP is a technique category, not a specific problem.
+- utility (×1): not an answer: A generic word, not a named optimization or counting problem.
+- ⁠ p i − 1 ⁠ is the row dimension of matrix i, (×1): not an answer: Page text from the matrix chain multiplication definition, not a problem name.
+- ⁠ p j ⁠ is the column dimension of matrix j (×1): not an answer: Page text from the matrix chain multiplication definition, not a problem name.
+- ⁠ p k ⁠ is the column dimension of matrix k, (×1): not an answer: Page text from the matrix chain multiplication definition, not a problem name.

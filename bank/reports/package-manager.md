@@ -196,3 +196,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/package-manager.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (68): Alire, APT-RPM, Alcatraz, Autopackage, Biicode, Bower, Corral, Shards, Cydia, EasyInstall, Enthought Canopy, Esy, Etlas, F-Droid, Helm, Hunter, Apache Ivy, LuaRocks, MSYS2, Mason, Meta Package Manager, MoonBit, Munki, Ninite, OPM, OpenPKG, PEAR, PETget, PiSi, Pacstall, Paket, Pamac, Puppy Package Manager, Qlot, ReaPack, RuckZuck, SMP/E, Sorcery, Tazpkg, Trizen, VPM, WAPT, ZYpp, apm, apt-cyg, basher, bpkg, clib, dep, dselect, Haxelib, jpm, jspm, netpkg, raco, rosdep, slapt-get, Smart, swaret, tlmgr, up2date, Unity Package Manager, vgo, WPKG, zef, Upkg, elm-get, upt.
+- Folded into an existing answer as an alias (3): apk-tools -> apk, apt-get -> apt, emerge -> Portage.
+- Rejected to design/inbox-rejected/package-manager.md: 8.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 7/10, second sample 8/8; flagged (stayed in the Inbox): Stable (The tool is called pony-stable; bare 'Stable' is a generic English word and not how the manager is named. The alias pony-stable is the proper name, so this entry is mislabelled.); RepoFlow (RepoFlow is a package registry/repository manager, which the scope excludes (registries), though it appears on the Wikipedia list.); #inqlude (Listed on awesome-package-manager (Qt library archive), but the '#' makes it a spelling variant of inqlude; the bare name would be the entry. Rejecting this form.))
+
+- Accepted into their suggested tiers as (auto), no source names them (15): Cask, DPM, Mix, PPM, Racket Packages, apt-build, Bun, Equo, PBI, pacm, Chromebrew, govendor, grt.frege, psc-package, smackage.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/package-manager.md: 10.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).

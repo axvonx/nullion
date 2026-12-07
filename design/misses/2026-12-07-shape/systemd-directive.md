@@ -1,0 +1,598 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## systemd-directive · Name a systemd unit directive
+- / core · ×1
+- / src · ×1
+- /ETC/CRYPTTAB · ×1
+- About · ×1
+- About Manpages · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Blame · ×1
+- Blog · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- COLOPHON · ×1
+- COMMAND LINE OPTIONS · ×1
+- CONSTANTS · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Converted to HTML: · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- D-BUS INTERFACES · ×1
+- D-BUS METHODS · ×1
+- D-BUS PROPERTIES · ×1
+- D-BUS SIGNALS · ×1
+- DNS RESOURCE RECORD TYPES · ×1
+- Deutsch · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Directives · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- EFI VARIABLES · ×1
+- ENVIRONMENT VARIABLES · ×1
+- English · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FILES AND DIRECTORIES · ×1
+- Financial services · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- HOME AREA/USER ACCOUNT DIRECTIVES · ×1
+- Issues 2.9k · ×1
+- JOURNAL FIELDS · ×1
+- Linux/UNIX system programming training · ×1
+- MANPAGES · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- MISCELLANEOUS OPTIONS AND DIRECTIVES · ×1
+- Manage cookies · ×1
+- Michael Kerrisk · ×1
+- NAME · ×1
+- NETWORK DIRECTIVES · ×1
+- OPTIONS ON THE KERNEL COMMAND LINE · ×1
+- PAM CONFIGURATION DIRECTIVES · ×1
+- PROGRAM CONFIGURATION OPTIONS · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Pull requests 596 · ×1
+- Raw · ×1
+- Reload · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- SD_ELF_NOTE_DLOPEN · ×1
+- SMBIOS TYPE 11 VARIABLES · ×1
+- SPECIFIERS · ×1
+- SYSTEM CREDENTIALS · ×1
+- SYSTEMD.DIRECTIVES · ×1
+- SYSTEMD.NSPAWN · ×1
+- Scroll to navigation · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality 19 · ×1
+- See all industries · ×1
+- Service Information · ×1
+- Sign up · ×1
+- Skip Quicknav · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Terms · ×1
+- The Linux Programming Interface · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- UDEV DIRECTIVES · ×1
+- UNIT DIRECTIVES · ×1
+- Why GitHub · ×1
+- binfmt.d · ×1
+- bootctl · ×1
+- bootup · ×1
+- busctl · ×1
+- capsule@.service · ×1
+- clonetab · ×1
+- core · ×1
+- coredump.conf · ×1
+- coredumpctl · ×1
+- crypttab · ×1
+- daemon · ×1
+- dnssec-trust-anchors.d · ×1
+- environment.d · ×1
+- file-hierarchy · ×1
+- here · ×1
+- homectl · ×1
+- homed.conf · ×1
+- hostname · ×1
+- hostnamectl · ×1
+- http://www.freedesktop.org/wiki/Software/systemd · ×1
+- http://www.freedesktop.org/wiki/Software/systemd/#bugreports · ×1
+- https://github.com/systemd/systemd.git · ×1
+- hwdb · ×1
+- importctl · ×1
+- integritytab · ×1
+- iocost.conf · ×1
+- jambit GmbH · ×1
+- journal-remote.conf · ×1
+- journal-upload.conf · ×1
+- journalctl · ×1
+- journald.conf · ×1
+- kernel-command-line · ×1
+- kernel-install · ×1
+- language-indep link · ×1
+- libsystemd · ×1
+- libudev · ×1
+- loader.conf · ×1
+- locale.conf · ×1
+- localectl · ×1
+- localtime · ×1
+- loginctl · ×1
+- logind.conf · ×1
+- machine-id · ×1
+- machine-info · ×1
+- machinectl · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- modules-load.d · ×1
+- networkctl · ×1
+- networkd.conf · ×1
+- nss-myhostname · ×1
+- nss-mymachines · ×1
+- nss-resolve · ×1
+- nss-systemd · ×1
+- oomctl · ×1
+- oomd.conf · ×1
+- org.freedesktop.LogControl1 · ×1
+- org.freedesktop.home1 · ×1
+- org.freedesktop.hostname1 · ×1
+- org.freedesktop.import1 · ×1
+- org.freedesktop.locale1 · ×1
+- org.freedesktop.login1 · ×1
+- org.freedesktop.machine1 · ×1
+- org.freedesktop.network1 · ×1
+- org.freedesktop.oom1 · ×1
+- org.freedesktop.portable1 · ×1
+- org.freedesktop.resolve1 · ×1
+- org.freedesktop.systemd1 · ×1
+- org.freedesktop.sysupdate1 · ×1
+- org.freedesktop.timedate1 · ×1
+- org.freedesktop.timesync1 · ×1
+- os-release · ×1
+- package tracker · ×1
+- pam_systemd · ×1
+- pam_systemd_home · ×1
+- pam_systemd_loadkey · ×1
+- portablectl · ×1
+- poweroff · ×1
+- pstore.conf · ×1
+- raw man page · ×1
+- repart.d · ×1
+- resolvectl · ×1
+- resolved.conf · ×1
+- run0 · ×1
+- runlevel · ×1
+- sd-bus · ×1
+- sd-bus-errors · ×1
+- sd-daemon · ×1
+- sd-device · ×1
+- sd-dlopen · ×1
+- sd-event · ×1
+- sd-hwdb · ×1
+- sd-id128 · ×1
+- sd-journal · ×1
+- sd-json · ×1
+- sd-login · ×1
+- sd-path · ×1
+- sd-varlink · ×1
+- sd_booted · ×1
+- sd_bus_add_match · ×1
+- sd_bus_add_node_enumerator · ×1
+- sd_bus_add_object · ×1
+- sd_bus_add_object_manager · ×1
+- sd_bus_attach_event · ×1
+- sd_bus_call · ×1
+- sd_bus_call_method · ×1
+- sd_bus_can_send · ×1
+- sd_bus_close · ×1
+- sd_bus_creds_get_pid · ×1
+- sd_bus_creds_new_from_pid · ×1
+- sd_bus_default · ×1
+- sd_bus_emit_signal · ×1
+- sd_bus_enqueue_for_read · ×1
+- sd_bus_error · ×1
+- sd_bus_error_add_map · ×1
+- sd_bus_get_current_handler · ×1
+- sd_bus_get_fd · ×1
+- sd_bus_get_n_queued_read · ×1
+- sd_bus_get_name_creds · ×1
+- sd_bus_get_name_machine_id · ×1
+- sd_bus_interface_name_is_valid · ×1
+- sd_bus_is_open · ×1
+- sd_bus_list_names · ×1
+- sd_bus_message_append · ×1
+- sd_bus_message_append_array · ×1
+- sd_bus_message_append_basic · ×1
+- sd_bus_message_append_string_memfd · ×1
+- sd_bus_message_append_strv · ×1
+- sd_bus_message_at_end · ×1
+- sd_bus_message_copy · ×1
+- sd_bus_message_dump · ×1
+- sd_bus_message_get_cookie · ×1
+- sd_bus_message_get_monotonic_usec · ×1
+- sd_bus_message_get_signature · ×1
+- sd_bus_message_get_type · ×1
+- sd_bus_message_new · ×1
+- sd_bus_message_new_method_call · ×1
+- sd_bus_message_new_method_error · ×1
+- sd_bus_message_new_signal · ×1
+- sd_bus_message_open_container · ×1
+- sd_bus_message_read · ×1
+- sd_bus_message_read_array · ×1
+- sd_bus_message_read_basic · ×1
+- sd_bus_message_read_strv · ×1
+- sd_bus_message_rewind · ×1
+- sd_bus_message_seal · ×1
+- sd_bus_message_sensitive · ×1
+- sd_bus_message_set_destination · ×1
+- sd_bus_message_set_expect_reply · ×1
+- sd_bus_message_skip · ×1
+- sd_bus_message_verify_type · ×1
+- sd_bus_negotiate_fds · ×1
+- sd_bus_new · ×1
+- sd_bus_path_encode · ×1
+- sd_bus_pending_method_calls · ×1
+- sd_bus_process · ×1
+- sd_bus_query_sender_creds · ×1
+- sd_bus_reply_method_error · ×1
+- sd_bus_reply_method_return · ×1
+- sd_bus_request_name · ×1
+- sd_bus_send · ×1
+- sd_bus_set_address · ×1
+- sd_bus_set_close_on_exit · ×1
+- sd_bus_set_connected_signal · ×1
+- sd_bus_set_description · ×1
+- sd_bus_set_exit_on_disconnect · ×1
+- sd_bus_set_fd · ×1
+- sd_bus_set_method_call_timeout · ×1
+- sd_bus_set_property · ×1
+- sd_bus_set_sender · ×1
+- sd_bus_set_server · ×1
+- sd_bus_set_watch_bind · ×1
+- sd_bus_slot_get_bus · ×1
+- sd_bus_slot_ref · ×1
+- sd_bus_slot_set_description · ×1
+- sd_bus_slot_set_destroy_callback · ×1
+- sd_bus_slot_set_floating · ×1
+- sd_bus_slot_set_userdata · ×1
+- sd_bus_start · ×1
+- sd_bus_track_add_name · ×1
+- sd_bus_track_new · ×1
+- sd_bus_wait · ×1
+- sd_device_enumerator_add_match_parent · ×1
+- sd_device_enumerator_get_device_first · ×1
+- sd_device_enumerator_new · ×1
+- sd_device_get_syspath · ×1
+- sd_device_ref · ×1
+- sd_event_add_child · ×1
+- sd_event_add_defer · ×1
+- sd_event_add_inotify · ×1
+- sd_event_add_io · ×1
+- sd_event_add_memory_pressure · ×1
+- sd_event_add_signal · ×1
+- sd_event_add_time · ×1
+- sd_event_exit · ×1
+- sd_event_get_fd · ×1
+- sd_event_new · ×1
+- sd_event_now · ×1
+- sd_event_run · ×1
+- sd_event_set_exit_on_idle · ×1
+- sd_event_set_signal_exit · ×1
+- sd_event_set_watchdog · ×1
+- sd_event_source_get_event · ×1
+- sd_event_source_get_pending · ×1
+- sd_event_source_set_description · ×1
+- sd_event_source_set_destroy_callback · ×1
+- sd_event_source_set_enabled · ×1
+- sd_event_source_set_exit_on_failure · ×1
+- sd_event_source_set_floating · ×1
+- sd_event_source_set_prepare · ×1
+- sd_event_source_set_priority · ×1
+- sd_event_source_set_ratelimit · ×1
+- sd_event_source_set_userdata · ×1
+- sd_event_source_unref · ×1
+- sd_event_wait · ×1
+- sd_get_seats · ×1
+- sd_hwdb_get · ×1
+- sd_hwdb_new · ×1
+- sd_id128_get_machine · ×1
+- sd_id128_randomize · ×1
+- sd_id128_to_string · ×1
+- sd_is_fifo · ×1
+- sd_journal_add_match · ×1
+- sd_journal_enumerate_fields · ×1
+- sd_journal_get_catalog · ×1
+- sd_journal_get_cursor · ×1
+- sd_journal_get_cutoff_realtime_usec · ×1
+- sd_journal_get_data · ×1
+- sd_journal_get_fd · ×1
+- sd_journal_get_realtime_usec · ×1
+- sd_journal_get_seqnum · ×1
+- sd_journal_get_usage · ×1
+- sd_journal_has_runtime_files · ×1
+- sd_journal_next · ×1
+- sd_journal_open · ×1
+- sd_journal_print · ×1
+- sd_journal_query_unique · ×1
+- sd_journal_seek_head · ×1
+- sd_journal_stream_fd · ×1
+- sd_json_dispatch_string · ×1
+- sd_json_parse · ×1
+- sd_listen_fds · ×1
+- sd_login_monitor_new · ×1
+- sd_machine_get_class · ×1
+- sd_notify · ×1
+- sd_path_lookup · ×1
+- sd_pid_get_owner_uid · ×1
+- sd_pidfd_get_inode_id · ×1
+- sd_seat_get_active · ×1
+- sd_session_is_active · ×1
+- sd_uid_get_state · ×1
+- sd_varlink_call_and_upgrade · ×1
+- sd_varlink_connect_address · ×1
+- sd_varlink_is_connected · ×1
+- sd_varlink_push_fd · ×1
+- sd_varlink_reply_and_upgrade · ×1
+- sd_varlink_send · ×1
+- sd_varlink_server_listen_address · ×1
+- sd_varlink_server_new · ×1
+- sd_varlink_set_description · ×1
+- sd_varlink_set_relative_timeout · ×1
+- sd_watchdog_enabled · ×1
+- shutdown · ×1
+- smbios-type-11 · ×1
+- src · ×1
+- storagectl · ×1
+- sysctl.d · ×1
+- sysext.conf · ×1
+- systemctl · ×1
+- systemd · ×1
+- systemd 257.13-1~deb13u1 · ×1
+- systemd-ac-power · ×1
+- systemd-analyze · ×1
+- systemd-ask-password · ×1
+- systemd-ask-password-console.service · ×1
+- systemd-backlight@.service · ×1
+- systemd-battery-check.service · ×1
+- systemd-binfmt.service · ×1
+- systemd-bless-boot-generator · ×1
+- systemd-bless-boot.service · ×1
+- systemd-boot · ×1
+- systemd-boot-check-no-failures.service · ×1
+- systemd-boot-clear-sysfail.service · ×1
+- systemd-boot-random-seed.service · ×1
+- systemd-bsod.service · ×1
+- systemd-cat · ×1
+- systemd-cgls · ×1
+- systemd-cgtop · ×1
+- systemd-clonesetup · ×1
+- systemd-clonesetup-generator · ×1
+- systemd-coredump · ×1
+- systemd-creds · ×1
+- systemd-cryptenroll · ×1
+- systemd-cryptsetup · ×1
+- systemd-cryptsetup-generator · ×1
+- systemd-cryptsetup@.service · ×1
+- systemd-debug-generator · ×1
+- systemd-delta · ×1
+- systemd-detect-virt · ×1
+- systemd-dissect · ×1
+- systemd-environment-d-generator · ×1
+- systemd-escape · ×1
+- systemd-factory-reset · ×1
+- systemd-factory-reset-generator · ×1
+- systemd-firstboot · ×1
+- systemd-fsck@.service · ×1
+- systemd-fstab-generator · ×1
+- systemd-getty-generator · ×1
+- systemd-gpt-auto-generator · ×1
+- systemd-hibernate-resume-generator · ×1
+- systemd-hibernate-resume.service · ×1
+- systemd-homed.service · ×1
+- systemd-hostnamed.service · ×1
+- systemd-hwdb · ×1
+- systemd-id128 · ×1
+- systemd-imds · ×1
+- systemd-imds-generator · ×1
+- systemd-imdsd@.service · ×1
+- systemd-import-generator · ×1
+- systemd-importd.service · ×1
+- systemd-inhibit · ×1
+- systemd-initctl.service · ×1
+- systemd-integritysetup-generator · ×1
+- systemd-integritysetup@.service · ×1
+- systemd-journal-gatewayd.service · ×1
+- systemd-journal-remote.service · ×1
+- systemd-journal-upload.service · ×1
+- systemd-journald.service · ×1
+- systemd-keyutil · ×1
+- systemd-localed.service · ×1
+- systemd-logind.service · ×1
+- systemd-loop@.service · ×1
+- systemd-machine-id-commit.service · ×1
+- systemd-machine-id-setup · ×1
+- systemd-machine-tag@.service · ×1
+- systemd-machined.service · ×1
+- systemd-makefs@.service · ×1
+- systemd-measure · ×1
+- systemd-modules-load.service · ×1
+- systemd-mount · ×1
+- systemd-mountfsd.service · ×1
+- systemd-mstack · ×1
+- systemd-mute-console · ×1
+- systemd-network-generator.service · ×1
+- systemd-networkd-wait-online.service · ×1
+- systemd-networkd.service · ×1
+- systemd-notify · ×1
+- systemd-nspawn · ×1
+- systemd-nsresourced.service · ×1
+- systemd-oomd.service · ×1
+- systemd-path · ×1
+- systemd-pcrlock · ×1
+- systemd-pcrphase.service · ×1
+- systemd-portabled.service · ×1
+- systemd-poweroff.service · ×1
+- systemd-pstore.service · ×1
+- systemd-pty-forward · ×1
+- systemd-quotacheck.service · ×1
+- systemd-quotacheck@.service · ×1
+- systemd-random-seed.service · ×1
+- systemd-rc-local-generator · ×1
+- systemd-remount-fs.service · ×1
+- systemd-repart · ×1
+- systemd-report · ×1
+- systemd-report-files@.service · ×1
+- systemd-report-sign-plain@.service · ×1
+- systemd-report-sign-tpm2@.service · ×1
+- systemd-report-sign-tsm@.service · ×1
+- systemd-resolved.service · ×1
+- systemd-rfkill.service · ×1
+- systemd-run · ×1
+- systemd-run-generator · ×1
+- systemd-sbsign · ×1
+- systemd-sleep.conf · ×1
+- systemd-socket-activate · ×1
+- systemd-socket-proxyd · ×1
+- systemd-soft-reboot.service · ×1
+- systemd-ssh-generator · ×1
+- systemd-ssh-issue · ×1
+- systemd-ssh-proxy · ×1
+- systemd-stdio-bridge · ×1
+- systemd-storage-block@.service · ×1
+- systemd-storage-fs@.service · ×1
+- systemd-storagetm.service · ×1
+- systemd-stub · ×1
+- systemd-suspend.service · ×1
+- systemd-sysctl.service · ×1
+- systemd-sysext · ×1
+- systemd-sysinstall · ×1
+- systemd-system-update-generator · ×1
+- systemd-system.conf · ×1
+- systemd-sysupdate · ×1
+- systemd-sysupdated.service · ×1
+- systemd-sysusers · ×1
+- systemd-sysv-generator · ×1
+- systemd-time-wait-sync.service · ×1
+- systemd-timedated.service · ×1
+- systemd-timesyncd.service · ×1
+- systemd-tmpfiles · ×1
+- systemd-tpm2-clear.service · ×1
+- systemd-tpm2-generator · ×1
+- systemd-tpm2-setup.service · ×1
+- systemd-tpm2-swtpm.service · ×1
+- systemd-tty-ask-password-agent · ×1
+- systemd-udev-settle.service · ×1
+- systemd-udevd.service · ×1
+- systemd-update-done.service · ×1
+- systemd-update-utmp.service · ×1
+- systemd-user-sessions.service · ×1
+- systemd-userdbd.service · ×1
+- systemd-validatefs@.service · ×1
+- systemd-vconsole-setup.service · ×1
+- systemd-veritysetup-generator · ×1
+- systemd-veritysetup@.service · ×1
+- systemd-vmspawn · ×1
+- systemd-volatile-root.service · ×1
+- systemd-vpick · ×1
+- systemd-xdg-autostart-generator · ×1
+- systemd.automount · ×1
+- systemd.device · ×1
+- systemd.dns-delegate · ×1
+- systemd.dnssd · ×1
+- systemd.environment-generator · ×1
+- systemd.exec · ×1
+- systemd.generator · ×1
+- systemd.image-filter · ×1
+- systemd.image-policy · ×1
+- systemd.index · ×1
+- systemd.journal-fields · ×1
+- systemd.kill · ×1
+- systemd.link · ×1
+- systemd.mount · ×1
+- systemd.mstack · ×1
+- systemd.net-naming-scheme · ×1
+- systemd.netdev · ×1
+- systemd.network · ×1
+- systemd.nspawn · ×1
+- systemd.offline-updates · ×1
+- systemd.path · ×1
+- systemd.pcrlock · ×1
+- systemd.preset · ×1
+- systemd.resource-control · ×1
+- systemd.rr · ×1
+- systemd.scope · ×1
+- systemd.service · ×1
+- systemd.slice · ×1
+- systemd.socket · ×1
+- systemd.special · ×1
+- systemd.swap · ×1
+- systemd.system-credentials · ×1
+- systemd.target · ×1
+- systemd.time · ×1
+- systemd.timer · ×1
+- systemd.unit · ×1
+- systemd.v · ×1
+- sysupdate.components · ×1
+- sysupdate.d · ×1
+- sysupdate.features · ×1
+- sysusers.d · ×1
+- telinit · ×1
+- testing · ×1
+- testing 262.2-1 · ×1
+- timedatectl · ×1
+- timesyncd.conf · ×1
+- tmpfiles.d · ×1
+- trixie · ×1
+- trixie 257.13-1~deb13u1 · ×1
+- udev · ×1
+- udev.conf · ×1
+- udev_device_get_syspath · ×1
+- udev_device_has_tag · ×1
+- udev_device_new_from_syspath · ×1
+- udev_enumerate_add_match_subsystem · ×1
+- udev_enumerate_new · ×1
+- udev_enumerate_scan_devices · ×1
+- udev_list_entry · ×1
+- udev_monitor_filter_update · ×1
+- udev_monitor_new_from_netlink · ×1
+- udev_monitor_receive_device · ×1
+- udev_new · ×1
+- udevadm · ×1
+- ukify · ×1
+- unstable · ×1
+- unstable 263~rc2-1 · ×1
+- updatectl · ×1
+- user@.service · ×1
+- userdbctl · ×1
+- varlinkctl · ×1
+- vconsole.conf · ×1
+- veritytab · ×1
+

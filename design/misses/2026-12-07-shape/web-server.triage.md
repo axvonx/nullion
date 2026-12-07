@@ -1,0 +1,93 @@
+# Missed-guess triage: web-server.md (2026-12-07)
+
+## web-server · Name a web server
+
+- About (×1): not an answer: A website page label, not server software.
+- Apache server (×1): the model's name 'Apache HTTP Server' is already in the bank: Apache HTTP Server is a widely used web server that answers HTTP requests.
+- Applications that run on WSGI (×1): not an answer: A category description, not a named web server.
+- Architectures (×1): not an answer: A generic term, not a named server.
+- Archives (×1): not an answer: A generic term or page label, not a named server.
+- Bugs (×1): not an answer: A page label from a bug tracker, not a server.
+- Bugs 104 (×1): not an answer: Page text from a bug tracker, not a server.
+- CC-BY-SA-4.0 (×1): not an answer: A license identifier, not a server.
+- CERN server (×1): the model's name 'CERN httpd' is already in the bank: CERN httpd was an early historical web server written at CERN.
+- Contact (×1): not an answer: A website page label, not server software.
+- Features (×1): not an answer: A website page label, not server software.
+- Forums (×1): not an answer: A website page label, not server software.
+- Frameworks that run on WSGI (×1): not an answer: A category description, not a named web server.
+- Free and open-source software portal (×1): not an answer: A website title, not a server.
+- Gentoo Name and Logo Usage Guidelines (×1): not an answer: A document title, not a server.
+- Get Gentoo! (×1): not an answer: A website page label, not a server.
+- HTTP for VM (×1): **to the Inbox** (judge unsure) as HTTP for VM (heisenbug): I do not recognise this as a named web server, so it goes to review.
+- HTTPS for Windows/NT (×1): not an answer: A description of a protocol and platform, not a named server.
+- Home (×1): not an answer: A website page label, not server software.
+- Infra Status (×1): not an answer: A website page label, not a server.
+- John Mallery (×1): not an answer: A person's name, not software.
+- List of Gateways available (×1): not an answer: A page heading, not a server.
+- M.I.T. Artificial Intelligence Laboratory (×1): not an answer: An institution, not named web server software.
+- Maintainers (×1): not an answer: A page label, not a server.
+- Mod qos (×1): not an answer: mod_qos is an Apache module, not a standalone server that answers HTTP requests.
+- Mod ssl (×1): not an answer: mod_ssl is an Apache add-on module for SSL, not a standalone web server.
+- NCSA server (×1): the model's name 'NCSA HTTPd' is already in the bank: NCSA HTTPd was an early, historically important web server from NCSA.
+- Navigation index (×1): not an answer: Page navigation text, not server software.
+- Other servers and Gateways (×1): not an answer: Page heading text, not a named server.
+- Outdated 3 (×1): not an answer: Stray text with a count, not a server.
+- Packages (×1): not an answer: Generic word, not a server.
+- Perl server (×1): not an answer: Generic description of a language, not a specific named server.
+- Phttpd server (×1): **to the Inbox** as phttpd (heisenbug): phttpd was a historical HTTP server written by Peter Eriksson.
+- Planet (×1): **to the Inbox** (judge unsure) as Planet (heisenbug): I do not recognise this as a named web server, so it goes to review.
+- Pull requests 3 (×1): not an answer: Repository UI text, not a server.
+- Purveyor (×1): **to the Inbox** as Purveyor (heisenbug): Purveyor was a commercial web server from Process Software for OpenVMS and Windows.
+- R.M.Troth (×1): not an answer: A person's name, not server software.
+- REXX for VM (×1): not an answer: A programming language implementation, not a web server.
+- Security 20 (×1): not an answer: Stray text with a number, not a server.
+- Servers which support WSGI (×1): not an answer: A category description, not a named server.
+- Show Source (×1): not an answer: UI link text, not a server.
+- Sources (×1): not an answer: Generic word, not a server.
+- Stabilization 2 (×1): not an answer: Stray text with a number, not a server.
+- Style Guide for Online Hypertext (×1): not an answer: A document title, not server software.
+- This list may not reflect recent changes (×1): not an answer: Page notice text, not a server.
+- Tools for information providers (×1): not an answer: Page heading text, not a server.
+- USE flags (×1): not an answer: Gentoo package configuration term, not a server.
+- User's Guide (×1): not an answer: Documentation title, not a server.
+- VAX/VMS server (×1): **to the Inbox** (judge unsure) as VAX/VMS server (heisenbug): This is a generic platform description, and I cannot confirm a named server, so it goes to review.
+- Virtuoso Universal Server (×1): **to the Inbox** as Virtuoso Universal Server (race): OpenLink Virtuoso is a multi-model server that includes an HTTP server.
+- WN (×1): **to the Inbox** (judge unsure) as WN (heisenbug): A small historical Mac/Windows web server, but I can't confirm it well enough to accept it.
+- WSGI.org » (×1): not an answer: This is a website's navigation text, not a server.
+- Web Developer's Virtual Library (×1): not an answer: This is a website with reference material, not server software.
+- Webmaster (×1): not an answer: This is a job role, not software.
+- Wiki (×1): not an answer: This is a category of wiki software, not a web server.
+- Windows httpd 1.4 (×1): **to the Inbox** as Windows httpd (leak): Robert Denny's historical httpd for Windows, which served HTTP requests.
+- World Wide Web (×1): not an answer: This is a system or concept, not a named server.
+- Writing a server as a script (×1): not an answer: This is a description of an approach, not a named server.
+- Writing a server in C (×1): not an answer: This is a description of an approach, not a named server.
+- daemon (×1): not an answer: This is a generic term for background processes, not a named server.
+- eventlet (×1): **to the Inbox** as Eventlet (leak): A Python networking library whose eventlet.wsgi module serves HTTP requests.
+- eventlet.wsgi (×1): **to the Inbox** as eventlet.wsgi (race): Eventlet's WSGI server module, which answers HTTP requests.
+- free software (×1): not an answer: This is a general concept, not a named server.
+- free software license (×1): not an answer: This is a legal term, not a server.
+- gentoo.org sites (×1): not an answer: This refers to websites, not server software.
+- gevent (×1): **to the Inbox** as gevent (leak): A Python networking library whose pywsgi server answers HTTP requests.
+- gevent.pywsgi (×1): **to the Inbox** as gevent.pywsgi (race): Gevent's WSGI server module, which answers HTTP requests.
+- improve it (×1): not an answer: This is an instruction, not a server.
+- inline citations (×1): not an answer: This is a writing convention, not a server.
+- kernel space (×1): not an answer: This is an OS memory concept, not a server.
+- list of sites (×1): not an answer: This is a generic phrase, not a named server.
+- mod_wsgi (×1): **to the Inbox** as mod_wsgi (leak): An Apache module that serves WSGI applications over HTTP.
+- netius (×1): **to the Inbox** as Netius (heisenbug): A Python asynchronous framework from Hive Solutions that includes an HTTP server.
+- next (×1): not an answer: This is a generic word, not a web server.
+- next | (×1): not an answer: This is a malformed entry of the word next, not a web server.
+- open source software (×1): not an answer: A generic category of licensing, not a named web server.
+- original research (×1): not an answer: A publishing concept, not a web server.
+- perl (×1): not an answer: Perl is a programming language; it is not a web server, though modules such as mod_perl exist.
+- previous (×1): not an answer: An ordinary word, not a web server.
+- previous | (×1): not an answer: An ordinary word with stray pipe characters, not a web server.
+- source code (×1): not an answer: A generic term for program text, not a web server.
+- talk page (×1): not an answer: A wiki discussion page, not a web server.
+- twisted.web (×1): **to the Inbox** as Twisted Web (race): Twisted Web is the HTTP server component of the Twisted Python networking framework.
+- verifiably mention (×1): not an answer: Page text or a phrase, not a web server.
+- web server (×1): not an answer: A generic category, not a named instance.
+- web servers (×1): not an answer: A plural generic category, not a named instance.
+- web software category (×1): not an answer: A generic category, not a named web server.
+- werkzeug.serving (×1): **to the Inbox** as Werkzeug development server (race): werkzeug.serving is the module in the Werkzeug Python library that provides its HTTP development server.
+- wsgiref (×1): **to the Inbox** as wsgiref (leak): wsgiref is the Python standard library's reference WSGI server module, which answers HTTP requests.

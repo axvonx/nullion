@@ -1,0 +1,80 @@
+{
+ "bitflip": {
+  "name": "Crazy Kong",
+  "why": "other: Nintendo licensed Crazy Kong to Falcon for Japan only, and Nintendo took legal action when the cabinets were sold in the US."
+ },
+ "womm": [
+  {
+   "name": "Computer Space",
+   "kind": "insider",
+   "why": "Players who name the first commercial coin-op video game, Nolan Bushnell's 1971 Computer Space, are signalling arcade-history knowledge, and hardly anyone else would reach for it.",
+   "sceptic": "Strongest case against: it is a textbook first-commercial-arcade-game fact that some tech-literate players know, but few would type it sincerely for 'arcade video game' (they'd say Pac-Man, Space Invaders), and it is famed as Bushnell's pre-Pong flop and the first coin-op video game, so naming it is a recognised history-buff flex; it held."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "Gee Bee",
+    "why": "first: Gee Bee was the first video game designed by Toru Iwatani, two years before he created Pac-Man."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Robotron: 2084",
+    "kind": "insider",
+    "why": "Insiders name it as a deep cut of early twin-stick design, but it is better known than a true insider pick."
+   },
+   {
+    "name": "Warp & Warp",
+    "kind": "insider",
+    "why": "A Namco maze game that insiders cite as a heisenbug-style deep cut, but its reputation is narrower than the main picks."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A 1981 coin-op arcade video game by Falcon, a Donkey Kong clone that ran in arcade cabinets.",
+   "verdict": "pass",
+   "kind": "other",
+   "famous_for": "Nintendo licensed Falcon's Crazy Kong for the Japanese market only, and when the cabinets turned up in American arcades, Nintendo took legal action to stop their sale.",
+   "why": "The strongest case against it is that a clone looks like trivia for trivia's sake. Players type Donkey Kong, not its knock-off, so it is rare. The licensing dispute, with the clone undercutting Nintendo's own hit in the US, gives it a real story beyond obscurity."
+  },
+  "contenders": [
+   {
+    "name": "Crazy Kong",
+    "member": true,
+    "member_why": "A 1981 coin-op arcade video game (Falcon).",
+    "kind": "other",
+    "famous_for": "Nintendo licensed Crazy Kong to Falcon for Japan only, and Nintendo took legal action when the cabinets were sold in the US.",
+    "why": "Players type the original Donkey Kong; almost nobody names the licensed clone."
+   },
+   {
+    "name": "Radar Scope",
+    "member": true,
+    "member_why": "A 1980 Nintendo coin-op arcade shooter.",
+    "kind": "cautionary",
+    "famous_for": "Radar Scope flopped in North America, and Shigeru Miyamoto's Donkey Kong was created so the thousands of unsold Radar Scope cabinets could be converted into it.",
+    "why": "Few players know the shooter by name, though the Donkey Kong origin story is well loved."
+   },
+   {
+    "name": "Gee Bee",
+    "member": true,
+    "member_why": "A 1978 Namco coin-op arcade video game.",
+    "kind": "first",
+    "famous_for": "Gee Bee was the first video game designed by Toru Iwatani, two years before he created Pac-Man.",
+    "why": "It is an early Namco ball-and-paddle hybrid that players do not reach for."
+   }
+  ],
+  "recommended": "Crazy Kong",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "Radar Scope",
+   "kind": "insider",
+   "why": "The unsold Radar Scope cabinets were converted into Donkey Kong, a famous Nintendo arcade story that insiders bring up to show they know the history.",
+   "sceptic": "Though the Radar Scope-to-Donkey Kong conversion is a known Nintendo anecdote, it is a specialist trivia fact rather than a widely recognised in-joke or shibboleth, and few would type it as a signalling answer, so the reputation is too thin and it was dropped."
+  }
+ ]
+}

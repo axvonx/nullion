@@ -1,0 +1,258 @@
+# Missed-guess triage: web-framework.md (2026-12-06)
+
+## web-framework · Name a web framework
+
+- ACL (×1): not an answer: Access Control List is a security concept, not a web framework.
+- AGPL (×1): not an answer: AGPL is a software license, not a framework.
+- AIDA/Web (×1): **to the Inbox** as AIDA/Web (heisenbug): AIDA/Web was a documented Java web application framework.
+- APC (×1): not an answer: APC is a PHP opcode cache, not a web framework.
+- ASP.NET Dynamic Data (×1): **to the Inbox** as ASP.NET Dynamic Data (race): Microsoft's ASP.NET Dynamic Data is a documented framework for building data-driven web applications.
+- ASP.NETs (×1): the model's name 'ASP.NET' is already in the bank: Misspelling of ASP.NET, Microsoft's widely documented web framework.
+- About (×1): not an answer: Not a software framework.
+- Action Pack (×1): **to the Inbox** as Action Pack (race): Action Pack is Ruby on Rails' documented component framework for handling web requests.
+- ActionScript (×1): not an answer: ActionScript is a programming language, not a web framework.
+- Actions (×1): not an answer: Too generic to name a software framework.
+- ActiveRecord (×1): not an answer: ActiveRecord is an object-relational mapping library, not a web framework.
+- Adobe ColdFusion (×1): not an answer: ColdFusion is a commercial application server and language, not clearly a web framework.
+- Ajax (×1): not an answer: Ajax is a web technique, not a software framework.
+- Algebraic data types (×1): not an answer: A type-system concept, not a framework.
+- Analog (×1): not an answer: Analog is a web log analyzer, not a web framework.
+- Anonymous functions (×1): not an answer: A programming language concept, not a framework.
+- Apache (×1): not an answer: Apache names a web server project, not a web framework.
+- Apache 2.0 (×1): not an answer: Apache 2.0 is a license, not a framework.
+- Apache Click (×1): **to the Inbox** as Apache Click (heisenbug): Apache Click is a documented Java web application framework.
+- Apache License (×1): not an answer: A software license, not a framework.
+- Apache OFBiz (×1): **to the Inbox** as Apache OFBiz (heisenbug): Apache OFBiz is a documented framework for building web-based enterprise applications.
+- Apache Shale (×1): **to the Inbox** as Apache Shale (heisenbug): Apache Shale was a documented web framework built on JavaServer Faces.
+- Apache Shiro (×1): not an answer: Shiro is a Java security framework, not primarily a web framework.
+- Apache Sling (×1): **to the Inbox** as Apache Sling (heisenbug): Apache Sling is a documented RESTful web framework built on Java content repositories.
+- AppFuse (×1): **to the Inbox** as AppFuse (heisenbug): AppFuse is a documented Java web application framework and starter kit.
+- Application Express (×1): **to the Inbox** as Oracle APEX (race): Oracle APEX is a low-code framework for building database-driven web applications.
+- Arrays (×1): not an answer: A data structure, not a software framework.
+- Assignment (×1): not an answer: A programming operation, not a software framework.
+- Associative arrays (×1): not an answer: A data structure, not a software framework.
+- BASIC (×1): not an answer: A programming language, not a web framework.
+- BSD (×1): not an answer: An operating system family, not a web framework.
+- BSD Licence (×1): not an answer: A software licence, not a web framework.
+- BSD-3 (×1): not an answer: A software licence, not a web framework.
+- Basic instructions (×1): not an answer: A generic phrase, not a named software framework.
+- Basic syntax (×1): not an answer: A generic phrase, not a named software framework.
+- Bean Validation (×1): not an answer: A validation specification, not a web application framework.
+- Blog (×1): not an answer: A type of website, not a software framework.
+- BlueBream (×1): **to the Inbox** as BlueBream (heisenbug): BlueBream is a Python web framework, a successor to Zope 3.
+- Boost Software License (×1): not an answer: A software licence, not a web framework.
+- Bootstrap (×1): **to the Inbox** as Bootstrap (npe): Bootstrap is a widely used front-end framework for building responsive web applications.
+- C# (×1): not an answer: A programming language, not a web framework.
+- C++ (×1): not an answer: A programming language, not a web framework.
+- CAPTCHA (×1): not an answer: A web security test, not a software framework.
+- CDDL (×1): not an answer: A software licence, not a web framework.
+- CFML (×1): not an answer: A programming language, not a web framework.
+- CPL (×1): not an answer: A software licence, not a web framework.
+- CSRF (×1): not an answer: A web attack type, not a software framework.
+- CSS framework (×1): not an answer: A generic category, not a named framework.
+- Catalyst (×1): **to the Inbox** as Catalyst (race): Catalyst is a Perl MVC web application framework.
+- Cayenne (×1): not an answer: Apache Cayenne is an object-relational mapping library, not a web framework.
+- Cheetah (×1): not an answer: Cheetah is a Python template engine, not a web framework.
+- Code (×1): not an answer: Generic word, not a named framework.
+- Codeception (×1): not an answer: Codeception is a PHP testing framework, not a web framework.
+- ColdBox Platform (×1): **to the Inbox** as ColdBox (race): ColdBox is a documented MVC web framework for ColdFusion (CFML) and BoxLang.
+- Comments (×1): not an answer: Source-code annotations, not a framework.
+- Conditional expressions (×1): not an answer: A programming language construct, not a framework.
+- Connect (×1): **to the Inbox** as Connect (leak): Connect is a documented Node.js HTTP middleware framework.
+- Contact (×1): not an answer: Not a framework.
+- Continuous Integration (×1): not an answer: A development practice, not a framework.
+- CubicWeb (×1): **to the Inbox** as CubicWeb (heisenbug): CubicWeb is a documented Python semantic web application framework.
+- DAO (×1): not an answer: A design pattern (Data Access Object), not a framework.
+- DB migration (×1): not an answer: A database schema-change practice, not a framework.
+- DBIx::Class (×1): not an answer: DBIx::Class is a Perl ORM, not a web framework.
+- Dancer (×1): **to the Inbox** as Dancer (leak): Dancer (Dancer2) is a documented Perl web application framework.
+- Data Mapper Pattern (×1): not an answer: A design pattern, not a framework.
+- Data access objects (×1): not an answer: A design pattern, not a framework.
+- Dependent types (×1): not an answer: A type-system concept, not a framework.
+- Derby (×1): not an answer: Apache Derby is a database, not a web framework.
+- Do-while (×1): not an answer: A loop construct, not a framework.
+- Docs (×1): not an answer: Documentation, not a framework.
+- Doctrine (×1): not an answer: Doctrine is a PHP ORM and persistence library, not a web framework.
+- Drogon (×1): **to the Inbox** as Drogon (race): Drogon is a documented C++ HTTP/web application framework.
+- Drools (×1): not an answer: Drools is a Java business rules engine, not a web framework.
+- Dynamic web page (×1): not an answer: A generic concept, not a named framework.
+- EOF (×1): not an answer: End-of-file marker, not a framework.
+- Eclipse (×1): not an answer: Eclipse is an IDE platform, not a web framework.
+- Eclipse Mojarra (×1): **to the Inbox** as Eclipse Mojarra (leak): Mojarra is the reference implementation of Jakarta Faces, a Java web UI framework.
+- Eclipse RAP (×1): **to the Inbox** as Eclipse RAP (heisenbug): Eclipse RAP is a framework for building web-based applications using Eclipse APIs.
+- Ehcache (×1): not an answer: Ehcache is a caching library, not a web framework.
+- Elixir (×1): not an answer: Elixir is a programming language; its web framework is Phoenix.
+- Eloquent (×1): not an answer: Eloquent is Laravel's ORM, not a web framework.
+- Enumerated types (×1): not an answer: Enumerated types are a language feature, not a framework.
+- Evaluation strategy (×1): not an answer: Evaluation strategy is a programming language concept, not a framework.
+- Exception handling (×1): not an answer: Exception handling is a programming concept, not a framework.
+- ExtJS (×1): **to the Inbox** as Ext JS (leak): Ext JS is a JavaScript framework for building rich web applications.
+- Facelets (×1): not an answer: Facelets is a view declaration language for JSF, not a standalone framework.
+- Fat-Free (×1): **to the Inbox** as Fat-Free Framework (race): Fat-Free (F3) is a PHP micro web framework.
+- Fat-Free Framework (×1): already added to the Inbox earlier in this run: Fat-Free (F3) is a PHP micro web framework.
+- Filter (×1): not an answer: A filter is a generic concept, such as a servlet filter, not a framework.
+- Flex (×1): **to the Inbox** as Flex (leak): Adobe Flex (later Apache Flex) is a framework for building rich internet applications.
+- Flux (×1): not an answer: Flux is an application architecture pattern, not a web framework.
+- Fold (×1): not an answer: Fold is a functional programming operation, not a framework.
+- For loops (×1): not an answer: For loops are a control structure, not a framework.
+- Foreach loops (×1): not an answer: Foreach loops are a control structure, not a framework.
+- FuelPHP (×1): **to the Inbox** as FuelPHP (race): FuelPHP is a PHP web framework.
+- GPL (×1): not an answer: GPL is a software license, not a framework.
+- Geddy (×1): **to the Inbox** as Geddy (heisenbug): Geddy is a Node.js MVC web framework.
+- Gemstone/S (×1): not an answer: GemStone/S is a Smalltalk object database and application server, not a web framework.
+- General comparison (×1): not an answer: General comparison is a generic concept, not a framework.
+- Generators (×1): not an answer: Generators are a language feature, not a framework.
+- Genshi (×1): not an answer: It is a templating library, not a web framework.
+- Google App Engine (×1): not an answer: It is a cloud hosting platform rather than a software framework.
+- Grok (×1): not an answer: It is an AI model and product, not a web framework.
+- Groovy (×1): not an answer: It is a JVM programming language, not a web framework.
+- Gunicorn (×1): not an answer: It is a WSGI HTTP server, not a framework.
+- Gyroscope (×1): not an answer: It is not a known web framework.
+- Haskell (×1): not an answer: It is a programming language.
+- Hibernate (×1): not an answer: It is an object-relational mapping library, not a web framework.
+- Higher-order functions (×1): not an answer: It is a programming concept, not a named framework.
+- Issues (×1): not an answer: It is a generic word, not a named framework.
+- JAAS (×1): not an answer: It is a Java security authentication API.
+- JBoss Cache (×1): not an answer: It is a distributed caching library.
+- JBoss Seam (×1): **to the Inbox** as JBoss Seam (race): It is a documented Java EE web application framework.
+- JPA (×1): not an answer: It is the Java Persistence API, a data-access specification.
+- JSON (×1): not an answer: It is a data interchange format.
+- JSP (×1): not an answer: It is a page templating technology, not a framework.
+- JUnit (×1): not an answer: It is a unit testing framework.
+- JWt (×1): not an answer: I cannot confirm a published web framework under this name.
+- Jamroom (×1): **to the Inbox** as Jamroom (heisenbug): It is a documented PHP web application framework and CMS.
+- Jamstack (×1): not an answer: It is an architectural approach, not a framework.
+- Java (×1): not an answer: It is a programming language and platform.
+- JavaScript (×1): not an answer: It is a programming language.
+- JavaServer Faces (×1): **to the Inbox** as JavaServer Faces (leak): It is a documented Java framework for building web user interfaces.
+- Jinja2 (×1): not an answer: It is a template engine, not a web framework.
+- Jira (×1): not an answer: It is an issue-tracking product.
+- Kraken (×1): **to the Inbox** as Kraken (heisenbug): Kraken.js is PayPal's documented, published Node.js web framework built on Express.
+- LCHH (×1): not an answer: Not a recognised web framework.
+- LGPL (×1): not an answer: A software licence, not a framework.
+- LGPL3 (×1): not an answer: A software licence, not a framework.
+- Laminas (×1): **to the Inbox** as Laminas (leak): Laminas (formerly Zend Framework) is a documented PHP framework with a web MVC layer.
+- Language (×1): not an answer: A generic term, not a web framework.
+- Li3 (×1): **to the Inbox** as Lithium (heisenbug): Lithium (li3) was a documented PHP MVC web framework.
+- License (×1): not an answer: A generic term, not a web framework.
+- Lift (×1): **to the Inbox** as Lift (leak): Lift is a documented Scala web framework.
+- List comprehension (×1): not an answer: A programming construct, not a framework.
+- List of CLI languages (×1): not an answer: Not a framework.
+- MIT (×1): not an answer: A software licence, not a framework.
+- MIT License (×1): not an answer: A software licence, not a framework.
+- MPL (×1): not an answer: A software licence, not a framework.
+- MVC (×1): not an answer: An architectural pattern, not a named framework.
+- MVC push-pull (×1): not an answer: Not a named framework.
+- Map (×1): not an answer: A generic data structure, not a framework.
+- Memcache (×1): not an answer: A caching system, not a web framework.
+- Memcached (×1): not an answer: A caching system, not a web framework.
+- Modulo operators (×1): not an answer: A language operator, not a framework.
+- MongoDB (×1): not an answer: A database, not a web framework.
+- MonoRail (×1): **to the Inbox** as MonoRail (heisenbug): Castle MonoRail is a documented .NET MVC web framework.
+- Morfik (×1): not an answer: Unsure whether it qualifies as a web framework.
+- Move semantics (×1): not an answer: A language concept, not a framework.
+- Name (×1): not an answer: Not a framework.
+- Netty (×1): **to the Inbox** as Netty (leak): Netty is a named Java framework for building asynchronous network and HTTP services.
+- Nevow (×1): **to the Inbox** as Nevow (heisenbug): Nevow is a named Python web framework built on Twisted.
+- ORM (×1): not an answer: ORM is a generic technique (object-relational mapping), not a named framework.
+- Opa (×1): **to the Inbox** as Opa (heisenbug): Opa is a named web-oriented language and framework with documentation.
+- OpenACS (×1): **to the Inbox** as OpenACS (heisenbug): OpenACS is a named Tcl-based toolkit for building web applications.
+- OpenID (×1): not an answer: OpenID is an authentication protocol, not a framework.
+- OpenLaszlo (×1): **to the Inbox** as OpenLaszlo (heisenbug): OpenLaszlo is a named framework for building rich web applications with documentation.
+- Operators (×1): not an answer: Operators are a generic language concept, not a named framework.
+- Oracle ADF (×1): **to the Inbox** as Oracle ADF (race): Oracle ADF is a named Java framework for building web applications.
+- Oracle APEX (×1): already added to the Inbox earlier in this run: Oracle APEX is a named framework for building database-backed web applications.
+- PHP (×1): not an answer: PHP is a programming language, not a framework.
+- PHPStan (×1): not an answer: PHPStan is a static analysis tool, not a web framework.
+- PHPUnit (×1): not an answer: PHPUnit is a testing framework, not a web framework.
+- PL/SQL (×1): not an answer: PL/SQL is a database procedural language, not a web framework.
+- PRADO (×1): **to the Inbox** as PRADO (heisenbug): PRADO is a named component-based PHP web framework.
+- Padrino (×1): **to the Inbox** as Padrino (race): Padrino is a named Ruby web framework built on Sinatra.
+- Pascal (×1): not an answer: Pascal is a programming language, not a framework.
+- PayPal (×1): not an answer: PayPal is a payment company, not a software framework.
+- Perl (×1): not an answer: Perl is a programming language, not a framework.
+- Phalcon (×1): **to the Inbox** as Phalcon (race): Phalcon is a named PHP web framework distributed as a C extension.
+- Play (×1): the model's name 'Play Framework' is already in the bank: Play Framework is a named Java and Scala framework for building web applications.
+- Plone (×1): not an answer: Plone is a content management system application, not a framework for building web apps.
+- Poco (×1): not an answer: POCO is a C++ class library collection, not primarily a web framework.
+- Pricing (×1): not an answer: Pricing is a business concept, not a software framework.
+- Privacy (×1): not an answer: Privacy is a general concept, not a software framework.
+- Project (×1): not an answer: A generic word for a unit of work, not a named web framework.
+- Proprietary (×1): not an answer: A software licensing term, not a web framework.
+- Prototype (×1): not an answer: A generic term for an early model, not a named web framework.
+- Pylons (×1): **to the Inbox** as Pylons (leak): Pylons is a documented Python web framework, now merged into Pyramid's ecosystem.
+- Python (×1): not an answer: A programming language, not a web framework.
+- Quixote (×1): **to the Inbox** as Quixote (leak): Quixote is a documented Python web framework originally developed by CNRI.
+- RAD (×1): not an answer: Rapid application development is a methodology, not a named framework.
+- RBAC (×1): not an answer: Role-based access control is a security model, not a web framework.
+- REST (×1): not an answer: REST is an architectural style, not a named software framework.
+- Rack (×1): **to the Inbox** as Rack (leak): Rack is a documented Ruby interface and minimal framework for building web applications.
+- RapidSMS (×1): not an answer: RapidSMS is a framework for SMS applications rather than a web framework, so I'm unsure it qualifies.
+- Readme (×1): not an answer: A conventional documentation file name, not a framework.
+- Redis (×1): not an answer: An in-memory data store, not a web framework.
+- Regular expression (×1): not an answer: A pattern-matching notation, not a web framework.
+- Relational Algebra (×1): not an answer: A formal query theory, not a web framework.
+- Reload (×1): not an answer: A generic action term, not a web framework.
+- Repoze (×1): **to the Inbox** as Repoze (race): Repoze.bfg was a documented Python web framework, the predecessor of Pyramid.
+- Restify (×1): **to the Inbox** as Restify (leak): Restify is a documented Node.js framework for building REST APIs.
+- Rocket (×1): **to the Inbox** as Rocket (leak): Rocket is a documented Rust web framework.
+- Ruby (×1): not an answer: A programming language, not a web framework.
+- Rust (×1): not an answer: A programming language, not a web framework.
+- SQLObject (×1): not an answer: An object-relational mapper, not a web framework.
+- Scaffolding (×1): not an answer: A generic code-generation practice, not a named framework.
+- Scala (×1): not an answer: A programming language, not a web framework.
+- ScalaTest (×1): not an answer: A testing library for Scala, not a web framework.
+- Scalatra (×1): **to the Inbox** as Scalatra (race): A Scala micro web framework with its own documentation and published releases.
+- Scope (×1): not an answer: Not a web framework; it is a general programming concept.
+- Selenium (×1): not an answer: A browser automation and testing tool, not a framework for building web applications.
+- Shiny (×1): **to the Inbox** as Shiny (leak): An R framework for building interactive web applications, with official documentation.
+- Smalltalk (×1): not an answer: A programming language; its web framework Seaside is a separate project.
+- Snap (×1): **to the Inbox** as Snap Framework (heisenbug): A Haskell web framework with published documentation and packages.
+- Spring Security (×1): not an answer: A security component within the Spring ecosystem, not a framework for building web applications itself.
+- Static site generator (×1): not an answer: A generic category, not a named software framework.
+- Status (×1): not an answer: Not a software framework.
+- String functions (×1): not an answer: A generic programming concept, not a named framework.
+- String operations (×1): not an answer: A generic programming concept, not a named framework.
+- Stripes (×1): **to the Inbox** as Stripes (heisenbug): A Java action-based web application framework with published documentation.
+- TYPO3 (×1): not an answer: Primarily a PHP content management system rather than a web framework.
+- Tags (×1): not an answer: Not a software framework.
+- Tcl (×1): not an answer: A scripting language; it is not itself a web framework.
+- Terms (×1): not an answer: Not a software framework.
+- Test Anything Protocol (×1): not an answer: A testing output protocol, not a web framework.
+- TestNG (×1): not an answer: A Java testing framework, not a framework for building web applications.
+- Thymeleaf (×1): not an answer: A server-side template engine, not a web framework.
+- Tokio (×1): not an answer: A Rust asynchronous runtime, not a web framework.
+- ToscaWidgets (×1): **to the Inbox** as ToscaWidgets (heisenbug): A Python widget framework for building web applications, with published documentation.
+- Travis (×1): not an answer: Travis CI is a continuous integration service, not a framework.
+- Twig (×1): not an answer: A PHP template engine, not a web framework.
+- Type systems (×1): not an answer: A general programming concept, not a named framework.
+- Unit Tests (×1): not an answer: A testing practice, not a named framework.
+- Unit tests (×1): not an answer: Testing practice, not a named web framework.
+- VO (×1): not an answer: Value Object is a design pattern, not a web framework.
+- Vaadin (×1): **to the Inbox** as Vaadin (leak): Vaadin is a documented, published Java framework for building web applications.
+- Velocity (×1): not an answer: Apache Velocity is a template engine, not a web framework.
+- Wavemaker (×1): not an answer: WaveMaker is a low-code app platform, not clearly a named web framework.
+- Web.py (×1): **to the Inbox** as web.py (leak): web.py is a documented, published Python web framework.
+- WebObjects (×1): **to the Inbox** as WebObjects (race): WebObjects is Apple's documented Java web application framework, now mostly historical.
+- While loops (×1): not an answer: A programming construct, not a web framework.
+- WinCache (×1): not an answer: WinCache is a PHP caching extension, not a web framework.
+- Wt (×1): **to the Inbox** as Wt (heisenbug): Wt is a documented, published C++ framework for building web applications.
+- XCache (×1): not an answer: XCache is a PHP opcode cache, not a web framework.
+- XML (×1): not an answer: XML is a markup language, not a web framework.
+- Xdebug (×1): not an answer: Xdebug is a PHP debugger, not a web framework.
+- YAML (×1): not an answer: YAML is a data serialization format, not a web framework.
+- YUI (×1): not an answer: YUI is documented as a JavaScript library, not a web framework.
+- Yii (×1): **to the Inbox** as Yii (leak): Yii is a documented, published PHP framework for web applications.
+- ZK (×1): **to the Inbox** as ZK (heisenbug): ZK is a documented, published Java framework for building web applications.
+- ZPL (×1): not an answer: ZPL is the Zope Public License, not a web framework.
+- Zend Platform (×1): not an answer: Zend Platform was a PHP application server product, not clearly a web framework.
+- Zope (×1): **to the Inbox** as Zope (leak): Zope is a documented, published Python framework and application server for web applications.
+- backend (×1): not an answer: A generic term for server-side code, not a named framework.
+- eAccelerator (×1): not an answer: eAccelerator is a PHP opcode cache, not a web framework.
+- i18n & L10n? (×1): not an answer: Internationalization and localization are concepts, not a web framework.
+- jQuery (×1): not an answer: jQuery is a JavaScript library rather than a web framework.
+- jQuery UI (×1): not an answer: jQuery UI is a widget library, not a web framework.
+- jsUnit (×1): not an answer: jsUnit is a JavaScript unit-testing framework, not a framework for building web applications or HTTP services.
+- nose (×1): not an answer: nose is a Python test-discovery and test-running tool, not a web framework.
+- pytest (×1): not an answer: pytest is a Python testing framework, not a framework for building web applications.
+- relate (×1): not an answer: I cannot identify a named web framework called Relate, so I am unsure.

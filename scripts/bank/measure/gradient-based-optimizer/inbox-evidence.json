@@ -1,0 +1,175 @@
+{
+ "AdEMAMix": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.ScaleBySimplifiedAdEMAMixState",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AdagradDA": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ApplyAdagradDA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AddSign": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ApplyAddSign",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DP-SGD": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.dpsgd",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dark": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "Dark",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DoWG": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.DoWGState",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FTRL": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "FtrlOptimizer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kron": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "kron",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mechanic": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.MechanicState",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MoMo-Adam": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.MomoAdamState",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Noisy SGD": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Optimistic Adam v2": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.optimistic_adam_v2",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Optimistic Gradient Descent": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "Optimistic Gradient Descent in a Bilinear Min-Max Problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Polyak step size": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.scale_by_polyak",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PowerSign": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ApplyPowerSign",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Proximal Adagrad": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ProximalAdagradOptimizer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RMSProp": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ApplyCenteredRMSProp",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SGD": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "GradientDescentOptimizer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "MomentumOptimizer",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Schedule-Free SGD": [
+  {
+   "source": "https://optax.readthedocs.io/en/latest/api/optimizers.html",
+   "text": "optax.contrib.schedule_free_sgd",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SdcaOptimizer": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "sdca_optimizer",
+   "via": "authority-finds.py (gradient-based-optimizer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "proximal gradient descent": [
+  {
+   "source": "https://www.tensorflow.org/versions/r2.11/api_docs/python/tf/keras/optimizers",
+   "text": "ProximalGradientDescentOptimizer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_arcade_video_games",
+   "why": "Wikipedia's alphabetical index of arcade video games. It links to per-letter sub-pages (0\u20139, A\u2013Z). Each entry gives the title, alternate titles, year, manufacturer, genre, max players and PCB. It leaves out PC and console games that never came out in arcades."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_arcade_video_games:_A",
+   "why": "A sample per-letter sub-page with the full table of arcade titles starting with A. The other letters use the same URL pattern (e.g. List_of_arcade_video_games:_B, :_C, :_S, :_W, :_0\u20139)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Arcade_video_games",
+   "why": "Wikipedia category of coin-op arcade video games, with 19 subcategories. Useful for cross-checking or adding titles that are missing from the List pages."
+  },
+  {
+   "url": "https://www.mobygames.com/platform/arcade/",
+   "why": "MobyGames' maintained database of arcade-platform games, about 3,195 titles, with release and publisher metadata."
+  },
+  {
+   "url": "https://adb.arcadeitalia.net/mame.php",
+   "why": "Arcade Database (the reference linked from the MAME docs), indexing every machine MAME emulates. It also includes non-arcade systems, pinball and electromechanical games, so filter it to video arcade games."
+  },
+  {
+   "url": "https://strategywiki.org/wiki/StrategyWiki:Guide_completion/Arcade",
+   "why": "StrategyWiki's index of arcade game guides, about 1,938 titles. Smaller than the others but curated."
+  }
+ ]
+}

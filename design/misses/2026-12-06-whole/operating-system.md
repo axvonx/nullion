@@ -1,0 +1,691 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## operating-system · Name an operating system
+- 2.11BSD · ×1
+- 2.9BSD · ×1
+- 31-bit · ×1
+- 32V Unix · ×1
+- 3BSD · ×1
+- 4.1c BSD · ×1
+- 4.2BSD · ×1
+- 4.3BSD Reno · ×1
+- 4.3BSD Tahoe · ×1
+- 4.3BSD-Alpha · ×1
+- 4.3BSD-Reno · ×1
+- 4.3BSD-Tahoe · ×1
+- 4BSD · ×1
+- 539kernel · ×1
+- 64-bit · ×1
+- 7040/7044 Operating System · ×1
+- AIX/370 · ×1
+- AIX/ESA · ×1
+- ALGOL 68 · ×1
+- ALGOL 68C · ×1
+- API · ×1
+- ARM · ×1
+- AUSAM · ×1
+- Acorn Computers · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Airport Extreme · ×1
+- All Features · ×1
+- Alpha · ×1
+- Altair 8800 · ×1
+- Amazon · ×1
+- AmigaOS 1.0-3.9 · ×1
+- AmigaOS AmigaOS 1.0-3.9 · ×1
+- Amstrad · ×1
+- Anatole Shaw · ×1
+- Andrew S. Tanenbaum · ×1
+- Android OS · ×1
+- Android Runtime · ×1
+- Apollo Computer · ×1
+- Apple · ×1
+- Apple II · ×1
+- Apple II Apple DOS · ×1
+- Apple III · ×1
+- Apple III Apple SOS · ×1
+- Apple MessagePad · ×1
+- Apple MessagePad Newton OS · ×1
+- Apple Network Server · ×1
+- Apple Network Server IBM AIX · ×1
+- Apple TV · ×1
+- Apple TV tvOS · ×1
+- Apple Vision Pro · ×1
+- Apple Vision Pro visionOS · ×1
+- Apple Watch · ×1
+- Apple Watch watchOS · ×1
+- Architectures · ×1
+- Atari · ×1
+- Atari 8-bit computers · ×1
+- Atari Portfolio · ×1
+- Atari ST · ×1
+- Azumanga daioh · ×1
+- BAE Systems · ×1
+- BBN · ×1
+- BLISS · ×1
+- BS1000 by Siemens · ×1
+- BSD-1 · ×1
+- BSD-2 · ×1
+- Banyan Systems · ×1
+- Be Inc · ×1
+- BeOS BeIA · ×1
+- Bell Labs · ×1
+- Bell-32V · ×1
+- Berkeley · ×1
+- Berkeley CSRG Archive CD-ROMs · ×1
+- Berkeley Timesharing System for the SDS 940 · ×1
+- Boot loader · ×1
+- Boston University · ×1
+- Branches · ×1
+- Brocade · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build timestamp · ×1
+- Bull · ×1
+- Buran · ×1
+- Burroughs Corporation · ×1
+- Bus error · ×1
+- Business Basic · ×1
+- Businesses By Stage Enterprises · ×1
+- BusyBox · ×1
+- C# · ×1
+- C.mmp · ×1
+- CDC · ×1
+- CII · ×1
+- CP/M 2.2 · ×1
+- CP/M Plus with BDOS 3.0 · ×1
+- CP/M-68K CP/M for Motorola 68000 · ×1
+- CP/M-8000 CP/M for Zilog Z8000 · ×1
+- CP/M-86 CP/M for Intel 8088 / 8086 CP/M-86 Plus · ×1
+- CPF · ×1
+- CSRG · ×1
+- Caldera DR-DOS 7.02 and higher · ×1
+- Caldera OpenDOS 7.01 · ×1
+- Cambridge CAP computer · ×1
+- Cambridge University · ×1
+- Carnegie Mellon University · ×1
+- Certifications · ×1
+- Cesium RTOS · ×1
+- Changelog · ×1
+- Chiffon · ×1
+- ChorusOS from INRIA · ×1
+- Cisco Systems · ×1
+- CloudMosa · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Coherent 4.2 · ×1
+- Color BASIC · ×1
+- Command-line interface · ×1
+- Commodore · ×1
+- Commodore International · ×1
+- Common Lisp · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compaq · ×1
+- Components · ×1
+- Computer network · ×1
+- Context switch · ×1
+- Control Data Corporation · ×1
+- Control block · ×1
+- Convergent Technologies · ×1
+- Cooperative · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Corvus Concept · ×1
+- Cromemco · ×1
+- DDC-I · ×1
+- DEC · ×1
+- DEC Alpha · ×1
+- DEC PRISM · ×1
+- DIAB · ×1
+- DNIX from DIAB · ×1
+- DOS/360 and successors · ×1
+- DPCX · ×1
+- DR DOS "StarTrek · ×1
+- DR-DOS "WinBolt · ×1
+- Data General · ×1
+- Data General Eclipse · ×1
+- Datapoint · ×1
+- Datapoint 2200 · ×1
+- Defragmentation · ×1
+- DeskMate · ×1
+- Developed from Scratch · ×1
+- Developers Learn Documentation · ×1
+- Device file · ×1
+- Digital Equipment Corporation · ×1
+- Digital Research · ×1
+- Disk operating system · ×1
+- Distributed Processing Programming Executive/370 · ×1
+- Do not share my personal information · ×1
+- Documentation · ×1
+- Documented Unix facilities timeline · ×1
+- Doug McIlroy · ×1
+- Douglas E. Comer · ×1
+- DriveNets · ×1
+- ENEA AB · ×1
+- ES · ×1
+- ES EVM · ×1
+- ESA/390 · ×1
+- ETA Systems · ×1
+- ETA-10 · ×1
+- Eindhoven University of Technology · ×1
+- Elxsi · ×1
+- Embedded Linux · ×1
+- Embedded operating systems · ×1
+- Embedded operating systems A/ROSE · ×1
+- Embedded operating systems bridgeOS · ×1
+- Enterprises · ×1
+- Era Eriksson · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Executive · ×1
+- Exokernel · ×1
+- Extreme Networks · ×1
+- FASM · ×1
+- Federal University of Rio de Janeiro · ×1
+- Fifth Edition · ×1
+- File attribute · ×1
+- File system · ×1
+- File system Virtual · ×1
+- Firefox OS KaiOS · ×1
+- First Edition · ×1
+- First Edition Unix printout · ×1
+- Fixed-priority preemptive · ×1
+- Flex machine · ×1
+- FlexOS 186 · ×1
+- FlexOS 286 · ×1
+- FlexOS 386 · ×1
+- FlexOS 68K · ×1
+- Force10 Networks · ×1
+- Fork 505 · ×1
+- Fourth Edition · ×1
+- FreeBSD 5.3 · ×1
+- Fujitsu · ×1
+- Fujitsu Siemens · ×1
+- Fujitsu-Siemens · ×1
+- GEC Computers · ×1
+- GEOS-SE · ×1
+- GNU Classpath · ×1
+- GNU/Linux naming controversy · ×1
+- GORDO from UCLA [ 18 ] · ×1
+- GUI · ×1
+- General · ×1
+- General Electric · ×1
+- General protection fault · ×1
+- Gimix · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google · ×1
+- Government · ×1
+- Graphics Environment Manager · ×1
+- Green Hills Software · ×1
+- H. Merijn Brand · ×1
+- H8 · ×1
+- HAL · ×1
+- HP 1000CX · ×1
+- HP 100LX · ×1
+- HP 200LX · ×1
+- HP 95LX · ×1
+- HP OmniGo 100 · ×1
+- HP OmniGo 700LX · ×1
+- HT-11 · ×1
+- HTML · ×1
+- Handheld gaming PCs · ×1
+- HarmonyOS NEXT [ 55 ] · ×1
+- Harris Computer Systems · ×1
+- Healthcare · ×1
+- Heathkit · ×1
+- Heathkit H11 · ×1
+- Hewlett Packard Enterprise · ×1
+- Hewlett-Packard · ×1
+- Historical documents and data PDP-7 Unix restoration project · ×1
+- History of CP/CMS · ×1
+- History of IBM mainframe operating systems · ×1
+- History of Unix · ×1
+- Hitachi · ×1
+- Hobbyist operating system · ×1
+- Honeywell · ×1
+- Huawei · ×1
+- Hurd · ×1
+- IBM · ×1
+- IBM 1130 · ×1
+- IBM 1400 series · ×1
+- IBM 1800 · ×1
+- IBM 704 · ×1
+- IBM 709 · ×1
+- IBM 7090 · ×1
+- IBM 7094 · ×1
+- IBM 8100 · ×1
+- IBM AS/400 · ×1
+- IBM DOS 4.x · ×1
+- IBM Power Systems · ×1
+- IBM RT PC · ×1
+- IBM Series/1 · ×1
+- IBM Series/1 EDX · ×1
+- IBM System/3 · ×1
+- IBM System/36 · ×1
+- IBM System/38 · ×1
+- IBM System/88 · ×1
+- ICL · ×1
+- ICL 2900 Series · ×1
+- ICL System 4/75 · ×1
+- INRIA · ×1
+- IRIX from SGI · ×1
+- IX/370 · ×1
+- Ingo Schwarze · ×1
+- Inode · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intel · ×1
+- Intel 8080 · ×1
+- Intel 8086 · ×1
+- Intel 8088 · ×1
+- Intel Corporation · ×1
+- Intel x86 · ×1
+- Intellec · ×1
+- Inter-process communication · ×1
+- Interactive Systems Corporation · ×1
+- Interlisp · ×1
+- International Computers Limited · ×1
+- Interrupt · ×1
+- Itanium · ×1
+- Jeremy C. Reed · ×1
+- Jolla · ×1
+- Jonathan Gray · ×1
+- Journal · ×1
+- Juniper Networks · ×1
+- Ken Thompson · ×1
+- Kenneth Bowles · ×1
+- Kernel · ×1
+- Kernel-based Virtual Machine · ×1
+- Kirk McKusick · ×1
+- Kronos · ×1
+- LANCOM Systems · ×1
+- LG Electronics · ×1
+- LICENSE · ×1
+- LSX · ×1
+- Linux 0.96c · ×1
+- Linux 2.6.33.2 · ×1
+- Linux IPFire · ×1
+- Linux for mobile devices · ×1
+- Linux on IBM Z · ×1
+- Lisp · ×1
+- Lisp Machine Lisp · ×1
+- Lisp Machines · ×1
+- Lisp machine · ×1
+- List of Linux distributions · ×1
+- List of Operating Systems · ×1
+- List of Operating Systems" . www.operating-system.org · ×1
+- List of custom Android distributions · ×1
+- Live CD · ×1
+- Live USB · ×1
+- MAI Basic Four · ×1
+- MIPS · ×1
+- MIPS Technologies · ×1
+- MIPS architecture · ×1
+- MIT · ×1
+- MS-DOS and Windows · ×1
+- MVS/370 refers to OS/VS2 MVS · ×1
+- Mac · ×1
+- Mac Classic Mac OS · ×1
+- Mainframe systems · ×1
+- Managarm · ×1
+- Manage cookies · ×1
+- Management · ×1
+- Manufacturing · ×1
+- Mary Ann Horton · ×1
+- McGill University · ×1
+- Memory · ×1
+- Mesa · ×1
+- Michael S. Mahoney. Unix at the Bell Labs · ×1
+- Micrium OS · ×1
+- Microcomputer · ×1
+- Microport · ×1
+- Microsoft · ×1
+- Microsoft Corporation · ×1
+- Microware · ×1
+- MikroTik · ×1
+- Minix 1.1 · ×1
+- Minix 1.5 · ×1
+- Minix 2.0 · ×1
+- Mobile operating system · ×1
+- MontaVista · ×1
+- MontaVista Mobilinux · ×1
+- Motorola · ×1
+- Motorola 68000 · ×1
+- Motorola 6809 · ×1
+- Motorola 680x0 · ×1
+- Multilevel feedback queue · ×1
+- Multitasking · ×1
+- Multitasking Cooperative · ×1
+- Mæmo · ×1
+- N800 · ×1
+- N810 · ×1
+- NCR Corporation · ×1
+- NEC SX architecture · ×1
+- NUMA-Q · ×1
+- NeXT · ×1
+- NestOS · ×1
+- NetApp · ×1
+- NetBSD 5.0.2 · ×1
+- Netherlands · ×1
+- Network operating system · ×1
+- Newton OS on Apple MessagePad · ×1
+- Niklaus Wirth · ×1
+- Nintendo · ×1
+- Nokia · ×1
+- Nokia 770 · ×1
+- Nonprofits · ×1
+- Norsk Data · ×1
+- Notifications · ×1
+- Novell · ×1
+- Novell "Corsair · ×1
+- Novell "Corsair" Novell "Exposé · ×1
+- Novell "Exposé · ×1
+- Novell "Star Trek · ×1
+- Novell "SuperNOS · ×1
+- Novell DR DOS "StarTrek · ×1
+- Nucleus RTOS [ 52 ] · ×1
+- OIS · ×1
+- OS-IV by Fujitsu · ×1
+- OS/2 2.x · ×1
+- OS/2 Warp 3 · ×1
+- OS/360 and successors · ×1
+- OS/4 for 9000 series · ×1
+- OS/Net · ×1
+- OSE · ×1
+- Odra 1204 · ×1
+- OpenBSD 4.6 · ×1
+- Operating systems · ×1
+- Original equipment manufacturer · ×1
+- PC DOS 6.1 · ×1
+- PC-MODE · ×1
+- PDF · ×1
+- PDP-10 · ×1
+- PDP-11 · ×1
+- PDP-11s · ×1
+- PDP-6 · ×1
+- PDP-7 Unix · ×1
+- PDP-7 Unix restoration project · ×1
+- PEN/GEOS on HP OmniGo 100 and 120 · ×1
+- PERQ · ×1
+- PL/M · ×1
+- POWER ISA · ×1
+- PS/2 · ×1
+- PWB/UNIX USG CB Unix · ×1
+- Paging · ×1
+- Palm · ×1
+- Palm OS from Palm · ×1
+- Partition · ×1
+- Partners · ×1
+- Pascal · ×1
+- Perihelion Software · ×1
+- Phantom OS [ 56 ] · ×1
+- Phystechsoft · ×1
+- Pink · ×1
+- PonyOS · ×1
+- Poqet PC · ×1
+- Power ISA · ×1
+- PowerPC · ×1
+- Preboot Execution Environment · ×1
+- Preemptive · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Prepare the source's maps and data · ×1
+- Prime Computer · ×1
+- Process · ×1
+- Projects · ×1
+- Protection · ×1
+- Protection ring · ×1
+- Pull requests · ×1
+- Pyramid Technology · ×1
+- QEMM 386 · ×1
+- RCA TSOS · ×1
+- README · ×1
+- README.md · ×1
+- RTOS · ×1
+- Related · ×1
+- Research Edition Unix Manuals First Edition · ×1
+- Research Unix [ 36 ] [ 37 ] · ×1
+- Research-PDP7 · ×1
+- Research-V1–6 · ×1
+- Research-V7 · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Round-robin · ×1
+- Rump kernel · ×1
+- Run a Perl command such as the following · ×1
+- Russian · ×1
+- S3 · ×1
+- SCO · ×1
+- SCO Group · ×1
+- SCO OpenServer 5 · ×1
+- SDS 940 · ×1
+- SGI · ×1
+- SNI · ×1
+- SRI-NOSC Unix · ×1
+- SWTPC · ×1
+- SYSGO · ×1
+- Samsung Electronics · ×1
+- Samsung Galaxy Z · ×1
+- Scheduling · ×1
+- Second Edition · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Segmentation fault · ×1
+- Sequent · ×1
+- Seventh Edition · ×1
+- Shell · ×1
+- Shell Command-line interface · ×1
+- Shortest job next · ×1
+- Siemens · ×1
+- Siemens Nixdorf Informationssysteme · ×1
+- Silicon Laboratories · ×1
+- Sinclair BASIC · ×1
+- Sinclair QL · ×1
+- Sinclair Research · ×1
+- Single Virtual Storage · ×1
+- Sixth Edition · ×1
+- Skip to content · ×1
+- Smoke Signal Broadcasting · ×1
+- Software SHA · ×1
+- Sony · ×1
+- Sprite from U.C Berkeley · ×1
+- Stanford University · ×1
+- Star 7.3k · ×1
+- Star Trek · ×1
+- Startups · ×1
+- Steam Machine and x86-64PCs · ×1
+- SteamOS 1.0 & 2.0 · ×1
+- SteamOS 3.0 · ×1
+- Storage · ×1
+- Stratus · ×1
+- Stratus Technologies · ×1
+- Support Customer support · ×1
+- Symbian OS EPOC · ×1
+- Symbolics · ×1
+- System V Release 4.2MP · ×1
+- System resource · ×1
+- System/360 · ×1
+- System/370 · ×1
+- System/88 · ×1
+- TI-990 · ×1
+- TI-RTOS Kernel · ×1
+- TRS-80 · ×1
+- TRS-80 Color Computer · ×1
+- TSC · ×1
+- TSS/370 PRPQ · ×1
+- TUHS · ×1
+- Tandem Computers · ×1
+- Tandy 1000 · ×1
+- Tandy Corporation · ×1
+- Technical Systems Consultants · ×1
+- Technical University of Munich · ×1
+- Texas Instruments · ×1
+- The BSD SCCS import code is based on work by H. Merijn Brand · ×1
+- The First BSD · ×1
+- The Second BSD · ×1
+- The Unix Tree · ×1
+- Third Edition · ×1
+- Thread · ×1
+- Thread Control block · ×1
+- Time Capsule · ×1
+- Time-sharing · ×1
+- Timex Sinclair · ×1
+- ToaruOS PonyOS · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- UCSD · ×1
+- UNIX Time-Sharing System v6 MINI-UNIX · ×1
+- Ultrix-11 3.1 · ×1
+- Uniproton · ×1
+- Unisys · ×1
+- University of Edinburgh · ×1
+- University of Waterloo · ×1
+- Unix Archive · ×1
+- Unix family · ×1
+- Unix philosophy · ×1
+- Unix-like · ×1
+- UnixWare UnixWare 2.x · ×1
+- Unnamed NetBSD variant for Airport Extreme and Time Capsule · ×1
+- User interface · ×1
+- User space and kernel space · ×1
+- V · ×1
+- VAX · ×1
+- VM/IX · ×1
+- VM2000 by Siemens · ×1
+- VOS · ×1
+- VapourOS · ×1
+- Variants · ×1
+- Version · ×1
+- View all files · ×1
+- Virtual · ×1
+- Virtual Machine Facility/370 · ×1
+- Virtual tape library · ×1
+- WPS · ×1
+- WPS Wang Word Processing System. Micro-code based system · ×1
+- Warner Losh · ×1
+- Why GitHub · ×1
+- Wikipedia · ×1
+- Wind River VxWorks RTOS. [ 22 ] · ×1
+- Windows Mobile from Microsoft · ×1
+- Windows Phone 7 from Microsoft · ×1
+- Windows Phone based on Windows NT Windows Phone 8 · ×1
+- X-windowing · ×1
+- Xbox · ×1
+- Xbox Series X/S system software · ×1
+- Xbox system software Xbox · ×1
+- Xerox · ×1
+- Xerox Star · ×1
+- Z80 · ×1
+- Z80A · ×1
+- Zenith Data Systems · ×1
+- Zenith Z-89 · ×1
+- ZetaLisp · ×1
+- Zilog Z80 · ×1
+- Zilog Z8000 · ×1
+- adm.s · ×1
+- ald.s · ×1
+- all available BSD releases, · ×1
+- apr.s · ×1
+- as.s · ×1
+- asynchronous I/O · ×1
+- bc.s · ×1
+- bi.s · ×1
+- bl.s · ×1
+- cas.cas · ×1
+- cas.s · ×1
+- cat.s · ×1
+- check.s · ×1
+- chmod.s · ×1
+- chown.s · ×1
+- chrm.s · ×1
+- cp.s · ×1
+- db.s · ×1
+- dependable · ×1
+- dmabs.s · ×1
+- ds.s · ×1
+- dskio.s · ×1
+- dsw.s · ×1
+- ed1.s · ×1
+- ed2.s · ×1
+- fop.s · ×1
+- hypervisor · ×1
+- iAPX 432 · ×1
+- iPad · ×1
+- iPhone · ×1
+- iPhone and iPod Touch iOS · ×1
+- iPod · ×1
+- iPod Touch · ×1
+- ind.b · ×1
+- init.s · ×1
+- kernel · ×1
+- lcase.b · ×1
+- ln.s · ×1
+- ls.s · ×1
+- moo.s · ×1
+- nm.s · ×1
+- op.s · ×1
+- p1.s · ×1
+- p2.s · ×1
+- p3.s · ×1
+- p4.s · ×1
+- p5.s · ×1
+- pd.s · ×1
+- port · ×1
+- poster · ×1
+- psych.s · ×1
+- rm.s · ×1
+- rn.s · ×1
+- roff.s · ×1
+- s1.s · ×1
+- s2.s · ×1
+- s3.s · ×1
+- s4.s · ×1
+- s5.s · ×1
+- s6.s · ×1
+- s7.s · ×1
+- s8.s · ×1
+- s9.s · ×1
+- salv.s · ×1
+- scalable · ×1
+- sh.s · ×1
+- smartwatches · ×1
+- sop.s · ×1
+- st1.s · ×1
+- st2.s · ×1
+- st3.s · ×1
+- st4.s · ×1
+- st5.s · ×1
+- st6.s · ×1
+- st7.s · ×1
+- stat.s · ×1
+- supercomputers · ×1
+- sysmap · ×1
+- t1.s · ×1
+- t2.s · ×1
+- t3.s · ×1
+- t4.s · ×1
+- t5.s · ×1
+- t6.s · ×1
+- t7.s · ×1
+- t8.s · ×1
+- tm.s · ×1
+- transputer · ×1
+- ttt1.s · ×1
+- ttt2.s · ×1
+- un.s · ×1
+- uЭль-76 · ×1
+- v7.map · ×1
+- wearables · ×1
+- wristwatches · ×1
+- x86 · ×1
+- x86-64 · ×1
+- yellowTAB · ×1
+- z/Architecture · ×1
+- μC/OS-II · ×1
+- μC/OS-III · ×1

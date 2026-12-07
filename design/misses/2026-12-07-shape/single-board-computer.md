@@ -1,0 +1,428 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## single-board-computer · Name a single-board computer
+- 1000Pads Luigino [ 105 ] · ×1
+- 24RA · ×1
+- 2AA53-LIFX01 · ×1
+- 2AC4RVOCOREV1 · ×1
+- 2AC4RVOCOREV2 · ×1
+- 2ADVNBPRO-A20 · ×1
+- 2AFQA-DB410C · ×1
+- 2AL6KBL-M8821CU1 · ×1
+- 2x push buttons, · ×1
+- 8devices Carambola 3 FCC ID · ×1
+- 8devices Kiwi DVK has external images · ×1
+- 96Boards Avenger96 has internal images has external images · ×1
+- 96Boards DragonBoard 410C · ×1
+- 96Boards MediaTek X20 has external images · ×1
+- 96Boards Stinger96 has internal images has external images · ×1
+- ADI Engineering Coyote has external images · ×1
+- ADI Engineering Pronghorn SBC210 · ×1
+- ADICUP3028 · ×1
+- ADICUP360 · ×1
+- ADuCM3029 · ×1
+- ADuCM360 · ×1
+- ALFA Network Pi-WiFi4 has external images · ×1
+- ALFA Network Quad-E4G has external images · ×1
+- ALFA Network R36M-E4G has external images · ×1
+- AMD Alchemy DBAu1000 Development Board · ×1
+- AMPAK AP6181 · ×1
+- AMPAK AP6203BM · ×1
+- AMPAK AP6212 · ×1
+- ARDBOX [ 155 ] · ×1
+- ARM · ×1
+- ARM7 · ×1
+- ARM9 · ×1
+- ASUS Tinker Board 2S has internal images has external images · ×1
+- ASUS Tinker Board FCC ID · ×1
+- ASUS Tinker Edge R has internal images has external images · ×1
+- ASUS Tinker Edge T has external images · ×1
+- ATmega328 · ×1
+- ATmega328P-PU with UNO bootloader · ×1
+- ATmega328PB · ×1
+- ATmega32U4 · ×1
+- Abicom Scorpion SC1750 has external images · ×1
+- Abicom Scorpion SC300M has external images · ×1
+- Acme Systems Arietta G25 · ×1
+- Acme Systems Arietta G25 has external images · ×1
+- Acme Systems Fox Board G20 · ×1
+- Adafruit · ×1
+- Allnet ALL5002 has external images · ×1
+- Allo Sparky has external images · ×1
+- Alpha Networks WMC-AC15 FCC ID · ×1
+- Alternator Regulator [ 144 ] · ×1
+- Anaptyx OMW has external images · ×1
+- Announced · ×1
+- Arada MaxR-7100 has internal images has external images · ×1
+- Arada MaxR-7300 has external images · ×1
+- Archived · ×1
+- Arduino "shield" compatible · ×1
+- Arduino / Genuino MKR1000 · ×1
+- Arduino Diecimila [ 59 ] · ×1
+- Arduino Due [ 15 ] [ 16 ] · ×1
+- Arduino Microcontroller Processing for Everyone! · ×1
+- Arduino Projects to Save the World · ×1
+- Arduino Shield Compatible Propeller Board [ 272 ] · ×1
+- Arduino Uno WiFi rev 2 [ 3 ] · ×1
+- Arduino Uno*Pro Archived 2017-06-23 at the Wayback Machine · ×1
+- Arduino Yún Rev 2 has external images · ×1
+- Arduino and Kinect Projects · ×1
+- ArmSoM Sige1 has internal images has external images · ×1
+- ArmSoM Sige5 has internal images has external images · ×1
+- ArmSoM Sige7 has external images · ×1
+- Arndale Board has external images · ×1
+- AsiaRF AP7621-004 Rev. 3 · ×1
+- AsiaRF AP7621-004 Rev. 3 has external images · ×1
+- Atmel AT91SAM9G15-EK has external images · ×1
+- Atmel AT91SAM9G20-EK has external images · ×1
+- Atmel AT91SAM9G35-EK has external images · ×1
+- Atmel AT91SAM9M10-G45-EK · ×1
+- Atmel AT91SAM9M10-G45-EK has external images · ×1
+- Atmel AT91SAM9X25-EK has external images · ×1
+- Atmel AT91SAM9X35-EK has external images · ×1
+- Auto power source selection circuit · ×1
+- Avnet ZedBoard has external images · ×1
+- BASIC · ×1
+- BBFUINO · ×1
+- Banana Pi BPI CanMV-K230D-Zero · ×1
+- Banana Pi BPI F3 has external images · ×1
+- Banana Pi BPI M1 has external images · ×1
+- Banana Pi BPI M2 Berry has external images · ×1
+- Banana Pi BPI M2 Ultra has external images · ×1
+- Banana Pi BPI M2 Zero has external images · ×1
+- Banana Pi BPI M2 has external images · ×1
+- Banana Pi BPI M2+ has external images · ×1
+- Banana Pi BPI M2S has external images · ×1
+- Banana Pi BPI M3 has internal images has external images · ×1
+- Banana Pi BPI M4 2G has internal images has external images · ×1
+- Banana Pi BPI M5 has internal images has external images · ×1
+- Banana Pi BPI M6 has internal images has external images · ×1
+- Banana Pi BPI M64 has external images · ×1
+- Banana Pi BPI P2 Pro has external images · ×1
+- Banana Pi BPI Pro FCC ID · ×1
+- Banana Pi BPI R1 has external images · ×1
+- Banana Pi BPI R2 Pro has internal images has external images · ×1
+- Banana Pi BPI R2 has external images · ×1
+- Banana Pi BPI R3 Mini has external images · ×1
+- Banana Pi BPI R3 has internal images has external images · ×1
+- Banana Pi BPI R4 Pro 4E has external images · ×1
+- Banana Pi BPI R4 Pro 8X has external images · ×1
+- Banana Pi BPI R4 Pro has external images · ×1
+- Banana Pi BPI R64 has internal images has external images · ×1
+- Banana Pi BPI RT2 has external images · ×1
+- Banana Pi BPI RV2 has external images · ×1
+- Banana Pi BPI S64 has external images · ×1
+- Banana Pi BPI WiFi 6 Mini · ×1
+- Banana Pi BPI WiFi 6 Mini has external images · ×1
+- Banana Pi BPI-6204 has internal images has external images · ×1
+- Banana Pi BPI-R4-NIC-BE14 · ×1
+- Banana Pi BPI-R4-NIC-iPA-BE19 · ×1
+- Based on non- Atmel processors · ×1
+- BeagleBoard BeagleV-Fire · ×1
+- BeagleBoard X15 has external images · ×1
+- BeagleBoard xM has external images · ×1
+- BeagleBone AI has internal images has external images · ×1
+- BeagleBone AI-64 has internal images has external images · ×1
+- BeagleBone Black Wireless · ×1
+- BeagleV-Ahead has internal images has external images · ×1
+- Beginning Android ADK with Arduino · ×1
+- Beginning Arduino Programming · ×1
+- Bluetooth · ×1
+- Boundary Devices Hydrogen · ×1
+- Boundary Devices Nitrogen6 VM · ×1
+- CAN · ×1
+- CAT5 · ×1
+- CC&C CT-9000 · ×1
+- CH55xduino · ×1
+- CIKU · ×1
+- CT ARM · ×1
+- CT UNO · ×1
+- Calao Systems USB-A9260 has external images · ×1
+- Can source 2 A at 5 V and 800 mA at 3.3 V · ×1
+- Canaduino Uno Bone [ permanent dead link ] · ×1
+- CodeWarrior · ×1
+- Coldfire · ×1
+- Comes with pre-programmed PIC18F4550 with USB bootloader · ×1
+- Comparison of Single-board computers · ×1
+- Compatible with Arduino IDE · ×1
+- Compatible with Arduino Shields · ×1
+- Compex AP-DK03 has external images · ×1
+- Compex AP148 has external images · ×1
+- Compex AP161 has external images · ×1
+- Compex CP01 has internal images has external images · ×1
+- Compex CP03 has internal images has external images · ×1
+- Compex HK01 has external images · ×1
+- Compex HK01.2 has internal images has external images · ×1
+- Compex WP54-6E v6E has external images · ×1
+- Compex WPJ419 has external images · ×1
+- Compex WPJ563 has external images · ×1
+- Compex WPQ864 has external images · ×1
+- Compex WPQ865 has external images · ×1
+- Compex WPQ873 has external images · ×1
+- Compex WSB419 has internal images has external images · ×1
+- Controllino · ×1
+- Cortex-M0+ · ×1
+- Cortex-M3 · ×1
+- CreateSpace · ×1
+- Cubietech Cubieboard 2 has external images · ×1
+- Cubietech Cubieboard has external images · ×1
+- Cuteduino · ×1
+- Cypress PSoC 4 Pioneer Kit · ×1
+- DAC · ×1
+- DAQduino · ×1
+- DCC · ×1
+- DE-9 · ×1
+- DFRobotShop Rover [ 137 ] · ×1
+- DIP · ×1
+- DataFlash · ×1
+- Deciso DEC740 has external images · ×1
+- Development-environment compatible · ×1
+- Digilent Zybo Z7-10 has external images · ×1
+- Digilent Zybo Z7-20 has external images · ×1
+- Digilent Zybo has external images · ×1
+- Digispark compatible SW/HW · ×1
+- Dimensions 3.56" x 2.24 · ×1
+- Dimitech · ×1
+- EEPROM · ×1
+- Elektor Platino [ 95 ] universal AVR board · ×1
+- Embest SBC-EC9100 has external images · ×1
+- Ethernet · ×1
+- Evaluation boards / unbranded boards EASY80920 · ×1
+- Evaluation boards / unbranded boards MediaTek MT7622 RFB1 · ×1
+- Evaluation boards / unbranded boards MediaTek MT7629 RFB · ×1
+- Evaluation boards / unbranded boards Qualcomm AP161 · ×1
+- Evaluation boards / unbranded boards Qualcomm DB149 · ×1
+- Evaluation boards / unbranded boards Ralink V11ST-FE · ×1
+- Extra pads with standard 0.1 · ×1
+- FA-DUINO [ 154 ] · ×1
+- FTDI · ×1
+- Femtoduino [ 180 ] [ dead link ] · ×1
+- Firefly ROC-RK3328-CC has external images · ×1
+- Firefly ROC-RK3399-PC has internal images · ×1
+- Freaduino MEGA2560 [ 80 ] · ×1
+- Freeduino Lite v2 [ 184 ] · ×1
+- Freeduino MaxSerial [ 96 ] · ×1
+- Freeduino Serial [ 185 ] · ×1
+- Freeduino Through-Hole [ 100 ] · ×1
+- Freeduino USB Mega 2560 [ 182 ] · ×1
+- Freescale · ×1
+- Freescale Freedom [ 258 ] · ×1
+- GLONASS · ×1
+- GNSS · ×1
+- GPS · ×1
+- GSTduino · ×1
+- Gateworks Ventana GW5100 · ×1
+- Gateworks Ventana GW5100 has external images · ×1
+- Gateworks Ventana GW5200 · ×1
+- Gateworks Ventana GW5200 has external images · ×1
+- Gateworks Ventana GW5300 · ×1
+- Gateworks Ventana GW5300 has external images · ×1
+- Gateworks Ventana GW5310 · ×1
+- Gateworks Ventana GW5310 has external images · ×1
+- Gateworks Ventana GW5400 · ×1
+- Gateworks Ventana GW5400 has external images · ×1
+- Gateworks Ventana GW5410 · ×1
+- Gateworks Ventana GW5410 has external images · ×1
+- Getting Started with Arduino · ×1
+- GlobalScale ESPRESSObin v5 · ×1
+- GlobalScale ESPRESSObin v5 has external images · ×1
+- GlobalScale ESPRESSObin v7 · ×1
+- GlobalScale OpenRD Client · ×1
+- GlobalScale OpenRD Ultimate · ×1
+- HAOYU MarsBoard A10 has external images · ×1
+- IMU · ×1
+- ISBN · ×1
+- Illuminato Genesis [ 101 ] · ×1
+- Integrated 5 V to 3.3 V level shifter · ×1
+- Intel Galileo Board has internal images has external images · ×1
+- Intel Galileo Gen 2 Board · ×1
+- Internal oscillator runs at 16 MHz · ×1
+- Internet connection via ESP8266 module · ×1
+- Intrinsyc CerfBoard 255 has external images · ×1
+- I²C · ×1
+- Kickstarter · ×1
+- Kinetis-L · ×1
+- Kontron OSM-S/BL has external images · ×1
+- LB-LINK BL-M8821CU1 · ×1
+- LCPI RV1103 · ×1
+- LCPI RV1103 has internal images has external images · ×1
+- LCPI RV1106 · ×1
+- LCPI RV1106 has internal images has external images · ×1
+- LED indicators for motors directions · ×1
+- LIFX Module Board FCC ID · ×1
+- Learn Electronics with Arduino · ×1
+- List of Official Arduino Boards in wikidata · ×1
+- List of Single-board computers · ×1
+- List of Single-board computers/Computers · ×1
+- List of Single-board computers/Development boards · ×1
+- List of Single-board computers/SoM · ×1
+- List of Single-board computers/Wired SBCs · ×1
+- List of Single-board microcontrollers · ×1
+- List_of_IoT_devices#Modules_ · ×1
+- List_of_Single-board_computers/Computers · ×1
+- M82-FWA1012VC · ×1
+- MCQ-CCIMX6UL · ×1
+- MCS51 · ×1
+- MIPS · ×1
+- MIPS-M4K · ×1
+- MQmaker WiTi Board v2.0 512MB · ×1
+- MSP430 · ×1
+- MaxBlitz · ×1
+- McGraw-Hill · ×1
+- Media related to Arduino compatibles at Wikimedia Commons · ×1
+- Micro-B USB jack for power and/or USB uploading · ×1
+- Microchip · ×1
+- Microchip chipKIT Wi-Fire · ×1
+- Microcontroller · ×1
+- Microduino [ 234 ] [ 235 ] · ×1
+- More efficient switching power supply with 7-23 V input · ×1
+- NB1A [ 198 ] · ×1
+- NB2A [ 199 ] · ×1
+- NMEA 0183 · ×1
+- Nano RP2040 Connect [ 51 ] · ×1
+- Oak Micros om328p [ 201 ] · ×1
+- Omnima MiniEMBWiFi has external images · ×1
+- On board test with button/LED/trimmer · ×1
+- OpenEnergyMonitor emonTx [ 230 ] · ×1
+- PIC · ×1
+- PIC18 · ×1
+- PIC18F2550 or PIC18F4550 · ×1
+- PIC18F4550 · ×1
+- PIC32 · ×1
+- PIC32MZ · ×1
+- PICO [ 241 ] · ×1
+- PJRC · ×1
+- PWM · ×1
+- Pandauino? · ×1
+- Parallax · ×1
+- Portenta Machine Control [ 160 ] · ×1
+- Practical Arduino Engineering · ×1
+- Program loading via USB HID · ×1
+- Programming Interactivity · ×1
+- Prototyping area to solder components and modules · ×1
+- Qualcomm · ×1
+- Qualcomm#Snapdragon · ×1
+- R. 1.1 · ×1
+- RGB Led · ×1
+- RGB led · ×1
+- RISC-V · ×1
+- RP2040 · ×1
+- RPSMA · ×1
+- RRK-WMCAC15 · ×1
+- RainbowBit · ×1
+- Realtek RTL8723BS Combo Module · ×1
+- Redwave RW2458N has external images · ×1
+- Resources in other libraries · ×1
+- Resources in your library · ×1
+- Reverse polarity and short circuit protection · ×1
+- Rhino Mini 328PB [ 243 ] · ×1
+- RobotDyn · ×1
+- SAM15x15 · ×1
+- SD card · ×1
+- SIP · ×1
+- SPARC · ×1
+- SPI · ×1
+- SRAM · ×1
+- ST · ×1
+- ST Freeduino Robotics Board · ×1
+- ST1 · ×1
+- STEMpedia · ×1
+- STM32 · ×1
+- SainSmart Mega 2560 [ 79 ] · ×1
+- Seeeduino Lotus Cortex-M0+ · ×1
+- ShieldBuddy TC275 [ 133 ] · ×1
+- Single sided with SMD and TH components · ×1
+- Single-board computer on Wikipedia · ×1
+- Spider Controller [ 213 ] · ×1
+- TAIJIUINO Due Pro [ 132 ] · ×1
+- TFB-1003 · ×1
+- TK4WPJ342 · ×1
+- TK4WPJ344 · ×1
+- TK4WPJ428 · ×1
+- TK4WPJ531 · ×1
+- TK4WPJ558 · ×1
+- TK4WPQ618 · ×1
+- TK4WPQ618HV · ×1
+- TK4WPQ872 · ×1
+- TKZWS2977 · ×1
+- TLZ-XM9098 · ×1
+- TX · ×1
+- TX2-RTL8723BS · ×1
+- Technologic Systems TS-8150-4600 · ×1
+- Technologic Systems TS-8150-4600 has external images · ×1
+- Texas Instruments WL18MODGB · ×1
+- Texas Instruments WL18MODGI · ×1
+- UART · ×1
+- UDOO · ×1
+- USB · ×1
+- USB to serial PL2303 instead of Atmega16U2 · ×1
+- Ultra small board 22 mm x 12 mm · ×1
+- UniElec U7621-06 256M/16M · ×1
+- UniElec U7621-06 256M/32M · ×1
+- UniElec U7621-06 512M/64M · ×1
+- UniElec U7623-02 has external images · ×1
+- Utilize USB Micro-B socket · ×1
+- VIA APC · ×1
+- VOB-P3310 · ×1
+- Vonger Electronics VoCore 1 · ×1
+- Vonger Electronics VoCore 2 Lite · ×1
+- Vonger Electronics VoCore 2 Lite has external images · ×1
+- Vonger Electronics VoCore 2 Ultimate · ×1
+- WIOT · ×1
+- WIOT Archived 2014-01-11 at the Wayback Machine · ×1
+- WTFDUINO [ 150 ] · ×1
+- Wandboard PICO-IMX6UL-KIT · ×1
+- Wandboard PICO-IMX6UL-KIT has external images · ×1
+- Wattuino Nanite [ 238 ] [ 239 ] · ×1
+- Wattuino Pro Mini PB [ 240 ] · ×1
+- Whisper Node AVR [ 227 ] · ×1
+- Whisper Node LoRa [ 228 ] · ×1
+- With optional 0.49" OLED · ×1
+- XLR8 · ×1
+- YCJ-ESPRESSOBIN · ×1
+- YCJ-MOCHABIN · ×1
+- YourDuinoRoboRED · ×1
+- Z64-WL18SBMOD · ×1
+- ZB1 [ 229 ] · ×1
+- auto-piloting · ×1
+- autonomous · ×1
+- bootloader · ×1
+- building automation · ×1
+- cite book · ×1
+- copyleft · ×1
+- dead link · ×1
+- eDOTcore · ×1
+- egnite Ethernut 5 has external images · ×1
+- evive · ×1
+- exclusive to the official product · ×1
+- flash · ×1
+- hackerspace · ×1
+- https://arduinoalternatorregulator.blogspot.com/ · ×1
+- https://github.com/thomasonw/ATmegaxxM1-C1 · ×1
+- iDuino [ 180 ] [ dead link ] · ×1
+- industrial automation · ×1
+- industrial controller · ×1
+- inertial measurement · ×1
+- inertial navigation · ×1
+- link · ×1
+- lithium-ion battery · ×1
+- metaboard [ 107 ] · ×1
+- nVIDIA Jetson TX2 Module · ×1
+- open source · ×1
+- panStamp · ×1
+- permanent dead link · ×1
+- pulse per second · ×1
+- screw terminal block for power supply · ×1
+- sdcc · ×1
+- solderless breadboard · ×1
+- surface-mount · ×1
+- surface-mounted · ×1
+- system on a chip · ×1
+- the original · ×1
+- thermopile · ×1
+- ubld.it · ×1
+- universal-solder.com · ×1
+- wearable applications · ×1
+- x86 · ×1
+- … further results · ×1
+

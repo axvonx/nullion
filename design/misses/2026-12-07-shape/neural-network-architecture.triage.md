@@ -1,0 +1,215 @@
+# Missed-guess triage: neural-network-architecture.md (2026-12-07)
+
+## neural-network-architecture · Name a neural network architecture
+
+- 10.4249/scholarpedia.1717 (×1): not an answer: A DOI identifier, not a neural network architecture name.
+- 2007SchpJ...2.1717F (×1): not an answer: An ADS bibcode, not a neural network architecture name.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not an architecture.
+- A Quick Guide to Installing TensorFlow on mac OS (×1): not an answer: A web page title about installing software, not an architecture.
+- Amir Sep 17 (×1): not an answer: A date and a first name, not an architecture.
+- Analyzing Six Deep Learning Tools for Music Generation (×1): not an answer: An article title, not an architecture.
+- Artistic Style Transfer Blending (×1): not an answer: An application or technique, not a named architecture.
+- Atom (×1): not an answer: A text editor, not a neural network architecture.
+- Bibcode (×1): not an answer: A citation identifier format, not an architecture.
+- Bitbucket (×1): not an answer: A code hosting service, not an architecture.
+- Browse using (×1): not an answer: Page navigation text, not an architecture.
+- Browse using OpenLink Faceted Browser (×1): not an answer: Page navigation text, not an architecture.
+- CSV (×1): not an answer: A file format, not a neural network architecture.
+- Case Study (×1): not an answer: A generic term, not an architecture.
+- ChatGPT (×1): not an answer: A product built on a trained model, which the prompt excludes.
+- Comments feed (×1): not an answer: Website feed text, not an architecture.
+- Concept (×1): not an answer: A generic word, not an architecture.
+- Creative Commons Attribution-ShareAlike 4.0 International (×1): not an answer: A license name, not an architecture.
+- DBNs (×1): the model's name 'Deep belief network' is already in the bank: Deep belief networks are a named neural network family, abbreviated DBN.
+- Deep learning (×1): not an answer: A broad field or approach, not a specific named architecture.
+- Embedded: (×1): not an answer: Page label text, not an architecture.
+- Entries feed (×1): not an answer: Website feed text, not an architecture.
+- Faceted Browser (×1): not an answer: A software interface, not an architecture.
+- Felix Dorner (×1): not an answer: A person's name, not an architecture.
+- Fjodor van Veen (×1): not an answer: A person's name, not an architecture.
+- Fjodor van Veen Sep 15 (×1): not an answer: A person's name with a date, not a neural network architecture.
+- Formats (×1): not an answer: A generic word, not a neural network architecture.
+- Formats RDF: (×1): not an answer: Page text about RDF file formats, not a neural network architecture.
+- GPGPUs (×1): not an answer: General-purpose GPU hardware, not a neural network architecture.
+- GitHub (×1): not an answer: A code hosting platform, not a neural network architecture.
+- HTML (×1): not an answer: A markup language, not a neural network architecture.
+- Home (×1): not an answer: A generic word, not a neural network architecture.
+- Hrushikesh Jan 11 (×1): not an answer: A person's name with a date, not a neural network architecture.
+- Inverse Surveillance AI Expert Interviews (×1): not an answer: A project or event title, not a neural network architecture.
+- Inverse Surveillance AI Hackathon 2021 (×1): not an answer: An event name, not a neural network architecture.
+- JSON (×1): not an answer: A data interchange format, not a neural network architecture.
+- JSON-LD (×1): not an answer: A linked data serialization format, not a neural network architecture.
+- LODmilla Browser (×1): not an answer: A linked data browsing tool, not a neural network architecture.
+- LinkedIn (×1): not an answer: A professional networking website, not a neural network architecture.
+- LodLive Browser (×1): not an answer: A linked data browsing tool, not a neural network architecture.
+- May 14 (×1): not an answer: A date, not a neural network architecture.
+- Microdata: (×1): not an answer: A web markup format, not a neural network architecture.
+- N-Triples (×1): not an answer: An RDF serialization format, not a neural network architecture.
+- N3 (×1): not an answer: Notation3, an RDF syntax, not a neural network architecture.
+- Neural network architectures (×1): not an answer: A generic category phrase, not a named architecture.
+- News (×1): not an answer: A generic word, not a neural network architecture.
+- Ni1000 (×1): not an answer: A nickel resistance temperature sensor, not a neural network architecture.
+- OData: (×1): not an answer: A data access protocol, not a neural network architecture.
+- OpenLink Faceted Browser (×1): not an answer: A linked data browsing tool, not a neural network architecture.
+- OpenLink Structured Data Editor (×1): not an answer: A linked data editing tool, not a neural network architecture.
+- Original Paper PDF (×1): not an answer: A document label, not a neural network architecture.
+- Other: (×1): not an answer: A form label, not a neural network architecture.
+- Pablo W. Martínez Sep 02 (×1): not an answer: A person's name with a date, not a neural network architecture.
+- Panopticon for the Masses (×1): not an answer: A page title or essay name, not a neural network architecture.
+- Property (×1): not an answer: A generic word, not a neural network architecture.
+- Proudly powered by WordPress (×1): not an answer: A website footer string, not a neural network architecture.
+- RNNs (×1): the model's name 'RNN' is already in the bank: Recurrent neural network, a named architecture family.
+- Reply (×1): not an answer: A website link label, not a neural network architecture.
+- September 14 (×1): not an answer: A date, not a neural network architecture.
+- Skip to content (×1): not an answer: A website accessibility link, not a neural network architecture.
+- Sparql Endpoint (×1): not an answer: A query service interface, not a neural network architecture.
+- Stefan Leijnen (×1): not an answer: A person's name, not a neural network architecture.
+- Team (×1): not an answer: A generic word, not a neural network architecture.
+- The Asimov Institute (×1): not an answer: An organisation that publishes the zoo chart, not an architecture.
+- The Neural Network Zoo (×1): not an answer: A blog post and chart about architectures, not an architecture itself.
+- The previous version of this post can be found here (×1): not an answer: Page text, not a neural network architecture.
+- Turtle (×1): not an answer: An RDF serialisation format, not a neural network architecture.
+- Two Examples for Inverse Surveillance (×1): not an answer: A page or article title, not a neural network architecture.
+- Vikimedya kategorisi (×1): not an answer: Turkish wiki category page text, not a neural network architecture.
+- Wikimedia category (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia kategooria (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia projekta kategorija (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia категориясы (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia-Kategorie (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia-categorie (×1): not an answer: Wiki category page text, not a neural network architecture.
+- Wikimedia-kategori (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikimedia-kategorie (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikimedia-kategoriija (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikimedia-kategory (×1): not an answer: Misspelled Wikimedia category wording, not a neural network architecture.
+- Wikimedia-luokka (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikimediako kategoria (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikimédia-kategória (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- Wikipedia (×1): not an answer: An encyclopedia website, not a neural network architecture.
+- WordPress.org (×1): not an answer: A website, not a neural network architecture.
+- XML (×1): not an answer: A markup language, not a neural network architecture.
+- bagging (×1): not an answer: An ensemble training technique, not a named architecture.
+- categoria de Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- categoria de um projeto da Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- categoria di un progetto Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- categorie a unui proiect Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- category (×1): not an answer: A generic word, not a neural network architecture.
+- categoría de Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- categurìa 'e nu pruggette Wikimedia (×1): not an answer: Non-English Wikimedia category wording, not a neural network architecture.
+- citation needed (×1): not an answer: Wikipedia page text, not a neural network architecture.
+- complex (×1): not an answer: A generic adjective, not a named neural network architecture.
+- computer vision (×1): not an answer: A research field, not a neural network architecture.
+- dbc :Artificial_neural_networks (×1): not an answer: A DBpedia category label, not a neural network architecture.
+- dbc :Neural_network_software (×1): not an answer: A DBpedia category label, not a neural network architecture.
+- dbo (×1): not an answer: A DBpedia ontology namespace prefix, not a neural network architecture.
+- dbpedia.org (×1): not an answer: A website, not a neural network architecture.
+- dbr :AlexNet (×1): the model's name 'AlexNet' is already in the bank: Named CNN architecture from Krizhevsky et al. (2012).
+- dbr :Autoencoder (×1): the model's name 'Autoencoder' is already in the bank: Named neural network family for unsupervised encoding and reconstruction.
+- dbr :Bidirectional_recurrent_neural_networks (×1): the model's name 'Bidirectional recurrent neural network' is already in the bank: Named RNN family that processes sequences in both directions (Schuster and Paliwal, 1997).
+- dbr :Boltzmann_machine (×1): the model's name 'Boltzmann machine' is already in the bank: Named stochastic recurrent network architecture (Hinton and Sejnowski).
+- dbr :Class_activation_mapping (×1): not an answer: Class activation mapping is a visualisation technique for CNNs, not an architecture.
+- dbr :Convolutional_neural_network (×1): the model's name 'Convolutional neural network' is already in the bank: The CNN family itself, named in the prompt's own examples.
+- dbr :Deep_belief_network (×1): the model's name 'Deep belief network' is already in the bank: Named generative architecture stacking restricted Boltzmann machines (Hinton et al., 2006).
+- dbr :Differentiable_neural_computer (×1): the model's name 'Differentiable neural computer' is already in the bank: Named memory-augmented network (Graves et al., DeepMind, 2016).
+- dbr :Echo_state_network (×1): the model's name 'Echo state network' is already in the bank: Named reservoir computing architecture (Jaeger, 2001).
+- dbr :Feedforward_neural_network (×1): the model's name 'Feedforward neural network' is already in the bank: Named network family where connections form no cycles.
+- dbr :Gated_recurrent_unit (×1): the model's name 'Gated recurrent unit' is already in the bank: Named gated RNN architecture (GRU, Cho et al., 2014).
+- dbr :Gating_mechanism (×1): not an answer: A generic concept used inside architectures, not a named architecture.
+- dbr :General_regression_neural_network (×1): the model's name 'General regression neural network' is already in the bank: Named probabilistic regression network (GRNN, Specht, 1991).
+- dbr :Generative_adversarial_network (×1): the model's name 'Generative adversarial network' is already in the bank: Named generative architecture from Goodfellow et al. (2014).
+- dbr :Graph_neural_network (×1): the model's name 'Graph neural network' is already in the bank: Named neural network family operating on graph-structured data.
+- dbr :Highway_network (×1): the model's name 'Highway network' is already in the bank: Named deep feedforward architecture with gated skip connections (Srivastava et al., 2015).
+- dbr :Hopfield_network (×1): the model's name 'Hopfield network' is already in the bank: Named recurrent associative memory architecture; listed in the prompt.
+- dbr :Long_short-term_memory (×1): the model's name 'Long short-term memory' is already in the bank: The LSTM architecture, named in the prompt.
+- dbr :Mamba_ (×1): the model's name 'Mamba' is already in the bank: Named selective state space architecture, listed in the prompt; trailing underscore is wiki-link residue.
+- dbr :Modular_neural_network (×1): the model's name 'Modular neural network' is already in the bank: Named family of networks built from independent sub-networks.
+- dbr :Multilayer_perceptron (×1): the model's name 'Multilayer perceptron' is already in the bank: Named feedforward network family with one or more hidden layers.
+- dbr :Neural_Turing_machine (×1): the model's name 'Neural Turing machine' is already in the bank: Named memory-augmented network (Graves et al., 2014).
+- dbr :Neural_field (×1): **to the Inbox** (judge unsure) as dbr :Neural_field (race): Neural fields are a representation or model class in the literature, not clearly a named architecture; needs review.
+- dbr :Pooling_layer (×1): not an answer: A layer type within CNNs, not a named architecture.
+- dbr :Probabilistic_neural_network (×1): the model's name 'Probabilistic neural network' is already in the bank: Named Parzen-window-based classifier network (Specht, 1990).
+- dbr :Radial_basis_function_network (×1): the model's name 'Radial basis function network' is already in the bank: A named neural network architecture (RBF network) in standard references.
+- dbr :Recurrent_neural_network (×1): the model's name 'Recurrent neural network' is already in the bank: A named neural network family (RNN), one of the most widely known.
+- dbr :Recursive_neural_network (×1): the model's name 'Recursive neural network' is already in the bank: A named neural network architecture (Socher et al.) with its own literature.
+- dbr :Residual_neural_network (×1): the model's name 'Residual neural network' is already in the bank: A named architecture (ResNet family) from the standard literature.
+- dbr :Restricted_Boltzmann_machine (×1): the model's name 'Restricted Boltzmann machine' is already in the bank: A named neural network model (RBM) in standard references.
+- dbr :Siamese_neural_network (×1): the model's name 'Siamese neural network' is already in the bank: A named neural network architecture for similarity learning.
+- dbr :Spatial_neural_network (×1): **to the Inbox** (judge unsure) as Spatial neural network (heisenbug): I do not recognise this as a specific named architecture; needs review.
+- dbr :Spiking_neural_network (×1): the model's name 'Spiking neural network' is already in the bank: A named neural network family modelling spiking neurons.
+- dbr :Time_delay_neural_network (×1): the model's name 'Time delay neural network' is already in the bank: A named architecture (TDNN, Waibel et al.) in the literature.
+- dbr :Transformer_ (×1): the model's name 'Transformer' is already in the bank: The Transformer architecture; the trailing underscore is a link artifact.
+- dbr :Types_of_artificial_neural_networks (×1): not an answer: A list page title, not a single named architecture.
+- dbr :U-Net (×1): the model's name 'U-Net' is already in the bank: A named convolutional architecture for segmentation.
+- dbr :VGGNet (×1): the model's name 'VGGNet' is already in the bank: A named CNN architecture (VGG).
+- dbr :Variational_autoencoder (×1): the model's name 'Variational autoencoder' is already in the bank: A named generative neural network architecture.
+- dbr :Vision_transformer (×1): the model's name 'Vision transformer' is already in the bank: A named transformer-based architecture (ViT).
+- dbr :Wasserstein_GAN (×1): the model's name 'Wasserstein GAN' is already in the bank: A GAN variant defined mainly by its training objective, which may fall under the excluded training methods; needs review.
+- dct (×1): not an answer: Discrete cosine transform, not a neural network.
+- delta function (×1): not an answer: A mathematical function, not a neural network.
+- doi (×1): not an answer: A document identifier scheme, not a neural network.
+- download (×1): not an answer: A generic action, not a neural network.
+- fast weights (×1): **to the Inbox** (judge unsure) as Fast weights (heisenbug): A named mechanism from Hinton-style work; unclear whether it counts as an architecture, so needs review.
+- feature (×1): not an answer: A generic term, not a named neural network.
+- fuzzy (×1): not an answer: A bare adjective, not a named neural network.
+- get the poster) (×1): not an answer: Not a neural network; looks like a joke or page text.
+- graphical model (×1): not an answer: A general probabilistic modelling framework, not a named neural network architecture.
+- greedy (×1): not an answer: Greedy is an algorithm or decoding strategy, not a named neural network architecture.
+- grid computing (×1): not an answer: Grid computing is a distributed systems paradigm, not a neural network.
+- http://cioslab.vcu.edu/alg/Visualize/kohonen-82.pdf (×1): not an answer: This is a URL to a document, not a neural network name.
+- http://dbpedia.org (×1): not an answer: This is a URL to a website, not a neural network name.
+- http://neurotheory.columbia.edu/Larry/SussilloNeuron09.pdf (×1): not an answer: This is a URL to a paper, not a neural network name.
+- https://arxiv.org/pdf/1505.04597.pdf (×1): not an answer: This is a URL to a paper, not a neural network name.
+- https://www.asimovinstitute.org/neural-network-zoo/ (×1): not an answer: This is a URL to a web page, not a neural network name.
+- https://www.cs.bham.ac.uk/~jlw/sem2a2/Web/Kohonen.htm (×1): not an answer: This is a URL to a web page, not a neural network name.
+- is dbo (×1): not an answer: This is not a recognisable neural network name.
+- is dct (×1): not an answer: This is not a recognisable neural network name.
+- jamii ya Wikimedia (×1): not an answer: This is Swahili page text about Wikimedia, not a neural network name.
+- karan patel May 06 (×1): not an answer: This looks like a person's name with a date, not a neural network.
+- kategori Wikimedia (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategori e Wikimedias (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategoria ti Wikimedia (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategoria w projekcie Wikimedia (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategorie na projektech Wikimedia (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategorija Wikimedie (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategorija na Wikimediji (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kategorio en Vikimedio (×1): not an answer: This is Esperanto Wikimedia category page text, not a neural network name.
+- kategória projektov Wikimedia (×1): not an answer: This is Wikimedia category page text, not a neural network name.
+- kawan Wikimèdia (×1): not an answer: This is Wikimedia page text, not a neural network name.
+- kernel function (×1): not an answer: A kernel function is a general machine learning concept, not a named neural network architecture.
+- khadidja Apr 07 (×1): not an answer: This looks like a person's name with a date, not a neural network.
+- language model (×1): not an answer: This is a generic model category, not a specific named neural network architecture.
+- machiner_ps Oct 24 (×1): not an answer: Page text or junk string, not a neural network architecture.
+- margin (×1): not an answer: Generic term, not a named neural network architecture.
+- median (×1): not an answer: Statistical term, not a neural network architecture.
+- memory (×1): not an answer: Generic concept, not a named architecture.
+- memory-prediction (×1): not an answer: Refers to the memory-prediction framework, a theory of cortical function, not a neural network architecture.
+- neural fields (×1): not an answer: A modelling paradigm for continuous functions, not a named architecture or family.
+- neural network (×1): not an answer: Too generic; the prompt asks for a named architecture or family.
+- neural networks (×1): not an answer: Too generic; the prompt asks for a named architecture or family.
+- page de catégorie d'un projet Wikimedia (×1): not an answer: Page text from a Wikimedia category page, not a neural network architecture.
+- pajenn rummata eus Wikimedia (×1): not an answer: Page text from a Wikimedia project, not a neural network architecture.
+- pooling layers (×1): not an answer: Layer type used within networks, not a named architecture or family.
+- prior (×1): not an answer: Statistical concept, not a neural network architecture.
+- prov (×1): not an answer: Unrecognised fragment, not a neural network architecture.
+- pulse computer (×1): not an answer: Not a neural network architecture.
+- rdf (×1): not an answer: RDF is a semantic web data model, not a neural network architecture.
+- rdfs (×1): not an answer: RDFS is a semantic web schema language, not a neural network architecture.
+- receptive field (×1): not an answer: Concept describing CNN input regions, not a named architecture.
+- reward function (×1): not an answer: Reinforcement learning concept, not a neural network architecture.
+- score (×1): not an answer: Generic term, not a named architecture.
+- simple (×1): not an answer: Generic word, not a named architecture.
+- skos (×1): not an answer: SKOS is a semantic web vocabulary, not a neural network architecture.
+- skos :Concept (×1): not an answer: SKOS class from a semantic web vocabulary, not a neural network architecture.
+- ssRBMs (×1): **to the Inbox** as ssRBMs (race): Spike-and-slab restricted Boltzmann machines, a named RBM variant in the deep learning literature (Courville et al., 2011).
+- tensor (×1): not an answer: Data structure, not a neural network architecture.
+- thể loại Wikimedia (×1): not an answer: Page text from a Wikimedia project, not a neural network architecture.
+- time domain (×1): not an answer: A signal representation, not a neural network architecture.
+- time series (×1): not an answer: A data type, not a neural network architecture.
+- tudalen categori Wikimedia (×1): not an answer: Welsh Wikimedia page text, not an architecture.
+- tumbung Wikimedia (×1): not an answer: Wikimedia page text, not an architecture.
+- twitter (×1): not an answer: A social media platform, not a neural network architecture.
+- units (×1): not an answer: Neurons in a network are sometimes called units, but this is not a named architecture.
+- validation set (×1): not an answer: A data split used in training, not an architecture.
+- visual cortex (×1): not an answer: A brain region, not a named neural network architecture.
+- visual field (×1): not an answer: A concept from vision science, not a neural network architecture.
+- κατηγορία εγχειρημάτων Wikimedia (×1): not an answer: Greek Wikimedia page text, not an architecture.
+- ẹ̀ka Wikimedia (×1): not an answer: Yoruba Wikimedia page text, not an architecture.

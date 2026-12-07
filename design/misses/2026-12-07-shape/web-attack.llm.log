@@ -1,0 +1,20 @@
+--- gemini call, 2s, exit 3, prompt 1263 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"a0d31d62-944a-4d4c-8e75-a034ecee3d27-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"a0d31d62-944a-4d4c-8e75-a034ecee3d27-1-2008"}
+--- haiku call, 16s, exit 0, prompt 1610 chars, stdout 3303 chars
+LS downgrade attack on Diffie-Hellman export ciphers, affecting HTTPS services."},
+{"guess": "MAKE A DONATION", "member": false, "unsure": false, "name": "MAKE A DONATION", "tier": "", "why": "Page text, not an attack."},
+{"guess": "Man-in-the-browser", "member": true, "unsure": false, "name": "Man-in-the-Browser", "tier": "leak", "why": "A named browser-based attack in which malware alters web transactions."},
+{"guess": "PROJECTS", "member": false, "unsure": false, "name": "PROJECTS", "tier": "", "why": "Page text, not an attack."},
+{"guess": "Shellcode", "member": false, "unsure": false, "name": "Shellcode", "tier": "", "why": "A generic payload term, not a named web attack."},
+{"guess": "Shellshock", "member": true, "unsure": false, "name": "Shellshock", "tier": "npe", "why": "A named bash vulnerability (CVE-2014-6271) exploited through HTTP headers to CGI scripts."},
+{"guess": "Spyware", "member": false, "unsure": false, "name": "Spyware", "tier": "", "why": "A malware category, not a web attack technique."},
+{"guess": "Star", "member": false, "unsure": false, "name": "Star", "tier": "", "why": "Not an attack."},
+{"guess": "Store", "member": false, "unsure": false, "name": "Store", "tier": "", "why": "Not an attack."},
+{"guess": "Watch", "member": false, "unsure": false, "name": "Watch", "tier": "", "why": "Not an attack."},
+{"guess": "data validation", "member": false, "unsure": false, "name": "data validation", "tier": "", "why": "A defensive practice, not an attack."}]
+stderr: usage: 2375 in, 3001 out

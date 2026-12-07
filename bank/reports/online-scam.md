@@ -218,3 +218,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:01 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): whaling, pharming, angler phishing, callback phishing, inheritance scam, fake loan scam, sextortion, military romance scam, virtual kidnapping scam, Hi Mum scam, wrong number scam, CEO fraud, package delivery scam, vendor email compromise, safe account scam, authorised push payment fraud, synthetic identity fraud, fake giveaway, fake shop scam, fake invoice scam, task scam, crypto giveaway scam, affinity fraud, boiler room scam, binary options scam, address poisoning, non-delivery scam, fake charity scam, card-not-present fraud, gift card scam, chargeback fraud, crowdfunding scam.
+- Folded into an existing answer as an alias (1): port-out scam -> SIM swapping.
+- Rejected to design/inbox-rejected/online-scam.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

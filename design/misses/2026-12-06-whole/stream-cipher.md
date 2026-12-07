@@ -1,0 +1,39 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## stream-cipher · Name a stream cipher
+- AES process · ×1
+- Alex Biryukov · ×1
+- Aline Gouget · ×1
+- Anne Canteaut · ×1
+- Bart Preneel · ×1
+- Block cipher · ×1
+- Bruce Schneier · ×1
+- Doug Whiting · ×1
+- ESTREAM · ×1
+- Eli Biham · ×1
+- For Profile 1 · ×1
+- Frédéric Muller · ×1
+- Garlic routing · ×1
+- Guang Gong · ×1
+- HC · ×1
+- Harvest now · ×1
+- Hash function · ×1
+- Howard Landman · ×1
+- Joan Daemen · ×1
+- Key exchange · ×1
+- Key generator · ×1
+- Key schedule · ×1
+- Key stretching · ×1
+- Mix network · ×1
+- Onion routing · ×1
+- Other ciphers · ×1
+- Profile 1 · ×1
+- Random numbers · ×1
+- Secure channel · ×1
+- Shared secret · ×1
+- Stefan Lucks · ×1
+- Stream cipher · ×1
+- Stream ciphers · ×1
+- Update 1 · ×1
+- Wayback Machine · ×1
+- eSTREAM · ×1

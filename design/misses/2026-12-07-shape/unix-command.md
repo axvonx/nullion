@@ -1,0 +1,530 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## unix-command · Name a Unix command
+- 0BSD · ×1
+- 1. Introduction · ×1
+- 2. Shell Command Language · ×1
+- 3. Utilities · ×1
+- <ESC> · ×1
+- <control>-D · ×1
+- <control>-H · ×1
+- <control>-T · ×1
+- <control>-U · ×1
+- <control>-V · ×1
+- <control>-W · ×1
+- APPLICATION USAGE · ×1
+- ASYNCHRONOUS EVENTS · ×1
+- AUTHOR · ×1
+- Abbreviate · ×1
+- About Manpages · ×1
+- Actions in lex · ×1
+- Addresses in ed · ×1
+- Addresses in sed · ×1
+- Addressing · ×1
+- Addressing in ex · ×1
+- Adjust Window · ×1
+- Algorithms · ×1
+- An introduction to the GNU Core Utilities · ×1
+- Append Command · ×1
+- Append at End-of-Line · ×1
+- Arbitrary-precision arithmetic · ×1
+- Arguments · ×1
+- Arithmetic Functions · ×1
+- Asynchronous Events · ×1
+- BSD · ×1
+- Batch job control · ×1
+- Benjamin Mako Hill · ×1
+- Bradley M. Kühn · ×1
+- Brian Fox · ×1
+- Build system · ×1
+- C-language · ×1
+- CHANGE HISTORY · ×1
+- COLOPHON · ×1
+- CONSEQUENCES OF ERRORS · ×1
+- COPYRIGHT · ×1
+- Categories Standard Unix programs · ×1
+- Change Command · ×1
+- Change Current Directory · ×1
+- Change Directory · ×1
+- Change Folder · ×1
+- Change to End-of-Line · ×1
+- Clear and Redisplay · ×1
+- Code File · ×1
+- Combination Modes · ×1
+- Command Descriptions in ex · ×1
+- Command Descriptions in vi · ×1
+- Command Escapes in mailx · ×1
+- Command History List · ×1
+- Command Line Editing · ×1
+- Command Line Parsing in ex · ×1
+- Commands · ×1
+- Commands in ed · ×1
+- Commands in mailx · ×1
+- Completing the Program · ×1
+- Concatenates · ×1
+- Conflicts · ×1
+- Conformance Project's list of task · ×1
+- Contributors · ×1
+- Control Modes · ×1
+- Copy Command · ×1
+- Copy Messages · ×1
+- Current and Line Above · ×1
+- DESCRIPTION · ×1
+- Data Keywords · ×1
+- Debugging the Parser · ×1
+- Declarations Section · ×1
+- Declare Aliases · ×1
+- Declare Alternatives · ×1
+- Default Rules · ×1
+- Defective by Design · ×1
+- Definitions in lex · ×1
+- Delete Aliases · ×1
+- Delete Character Before Cursor · ×1
+- Delete Character at Cursor · ×1
+- Delete Command · ×1
+- Delete Messages · ×1
+- Delete Messages and Display · ×1
+- Delete to End-of-Line · ×1
+- Description File · ×1
+- Developer · ×1
+- Diff -c or -C Output Format · ×1
+- Diff -e Output Format · ×1
+- Diff -f Output Format · ×1
+- Diff -u or -U Output Format · ×1
+- Diff Binary Output Format · ×1
+- Diff Default Output Format · ×1
+- Diff Directory Comparison Format · ×1
+- Direct Messages to mbox · ×1
+- Discard Header Fields · ×1
+- Discard and Refresh · ×1
+- Display Beginning of Messages · ×1
+- Display Current Message Number · ×1
+- Display Header Summaries · ×1
+- Display Header Summary for Specified Messages · ×1
+- Display Information · ×1
+- Display List of Folders · ×1
+- Display Message · ×1
+- Display Message Size · ×1
+- Display Message with Header · ×1
+- Display Position · ×1
+- Documentation · ×1
+- ENVIRONMENT VARIABLES · ×1
+- EXAMPLES · ×1
+- EXIT STATUS · ×1
+- EXTENDED DESCRIPTION · ×1
+- Echo a String · ×1
+- Edit Command · ×1
+- Edit Message with Full-Screen Editor · ×1
+- Edit Messages · ×1
+- Edit Options in ex · ×1
+- Edit Without Checking Command · ×1
+- Edit the Alternate File · ×1
+- Editing Commands in sed · ×1
+- Enter ex Mode · ×1
+- Error Handling · ×1
+- Examine New File · ×1
+- Examine Next File · ×1
+- Examine Previous File · ×1
+- Examples · ×1
+- Execute Commands Conditionally · ×1
+- Execute an ex Command · ×1
+- Exit Status · ×1
+- Expression Patterns · ×1
+- Expressions in awk · ×1
+- External Symbols · ×1
+- FOSS · ×1
+- FUTURE DIRECTIONS · ×1
+- Factors numbers · ×1
+- Federico Heinz · ×1
+- File system · ×1
+- Filename Command · ×1
+- Filename Determination · ×1
+- Find Character in Current Line · ×1
+- Find Regular Expression · ×1
+- Follow Up Specified Messages · ×1
+- Free Software Foundation · ×1
+- Free Software Foundation Europe · ×1
+- Free Software Foundation anti-Windows campaigns · ×1
+- Free and open-source software portal · ×1
+- Functions · ×1
+- GCC · ×1
+- GDB · ×1
+- GID · ×1
+- GIMP · ×1
+- GMP · ×1
+- GNAT Modified General Public License · ×1
+- GNOME Core Applications · ×1
+- GNU · ×1
+- GNU Affero General Public License · ×1
+- GNU Archimedes · ×1
+- GNU Binutils · ×1
+- GNU Chess · ×1
+- GNU Core Utilities · ×1
+- GNU Coreutils · ×1
+- GNU Electric · ×1
+- GNU Emacs · ×1
+- GNU Free Documentation License · ×1
+- GNU General Public License · ×1
+- GNU General Public License linking exception · ×1
+- GNU Go · ×1
+- GNU Health · ×1
+- GNU Lesser General Public License · ×1
+- GNU LilyPond · ×1
+- GNU Manifesto · ×1
+- GNU Octave · ×1
+- GNU Privacy Guard · ×1
+- GNU Project · ×1
+- GNU R · ×1
+- GNU Taler · ×1
+- GNU TeXmacs · ×1
+- GNU/Linux naming controversy · ×1
+- GPL 2.0 · ×1
+- GPL 3.0 · ×1
+- GPL-2.0-only · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- GRUB · ×1
+- GSL · ×1
+- Global Command · ×1
+- Global Non-Matched Command · ×1
+- Gnuzilla · ×1
+- Go to Beginning of File · ×1
+- Go to End-of-File · ×1
+- Go to Tag · ×1
+- Grammar Rules in yacc · ×1
+- Grammar for chmod · ×1
+- Guide to UNIX · ×1
+- Header File · ×1
+- Header Search · ×1
+- Help Command · ×1
+- Help-Mode Command · ×1
+- History of free software · ×1
+- Hold Messages · ×1
+- IEEE Std 1003.1,2004 specifications · ×1
+- IEEE Std 1003.1,2008 specifications · ×1
+- IEEE Std 1003.1,2024 specifications · ×1
+- INPUT FILES · ×1
+- Identification Keywords · ×1
+- Identification as Integer or String · ×1
+- Include Lines · ×1
+- Inference Rules · ×1
+- Informational Queries · ×1
+- Initialization in ex and vi · ×1
+- Input Editing in ex · ×1
+- Input Files · ×1
+- Input Grammar · ×1
+- Input Language · ×1
+- Input Mode Commands in vi · ×1
+- Input Modes · ×1
+- Input/Output and General Functions · ×1
+- Insert Before Cursor · ×1
+- Insert Command · ×1
+- Insert Empty Line · ×1
+- Insert Empty Line Above · ×1
+- Insert Empty Line Below · ×1
+- Insert at Beginning of Line · ×1
+- Interactive Global Command · ×1
+- Interactive Global Not-Matched Command · ×1
+- Interface to the Lexical Analyzer · ×1
+- Internal Macros · ×1
+- Internal Variables in mailx · ×1
+- Invoke Editor · ×1
+- Invoke Shell Command · ×1
+- Invoke a Shell · ×1
+- Issue 5 · ×1
+- Issue 6 · ×1
+- Issue 7 · ×1
+- Issue 8 · ×1
+- JSTOR · ×1
+- Jens Schweikhardt · ×1
+- John Sullivan · ×1
+- Join Command · ×1
+- Latin America · ×1
+- Learn how and when to remove this message · ×1
+- Lexical Conventions · ×1
+- Lexical Conventions in bc · ×1
+- Lexical Structure of the Grammar · ×1
+- Libraries · ×1
+- Licenses · ×1
+- Line Number Command · ×1
+- Linux-libre · ×1
+- Linux/UNIX system programming training · ×1
+- List Available Commands · ×1
+- List Command · ×1
+- List Mode Format Specifications · ×1
+- List of GNU packages · ×1
+- List of KDE applications · ×1
+- List of POSIX commands · ×1
+- List of Unix daemons · ×1
+- Local Modes · ×1
+- MANPAGES · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- MD5 · ×1
+- MIT License · ×1
+- Mail a Message · ×1
+- Main Index · ×1
+- Makefile Execution · ×1
+- Makefile Syntax · ×1
+- Mark Command · ×1
+- Mark Position · ×1
+- Matching Expression · ×1
+- Michael Kerrisk · ×1
+- Miscellaneous · ×1
+- Move Back to Beginning of Sentence · ×1
+- Move Back to Preceding Paragraph · ×1
+- Move Backward to Preceding Bigword · ×1
+- Move Backward to Preceding Word · ×1
+- Move Command · ×1
+- Move Cursor Backwards · ×1
+- Move Cursor Forward · ×1
+- Move Cursor to After Character · ×1
+- Move Cursor to Before Character · ×1
+- Move Cursor to End-of-Line · ×1
+- Move Down · ×1
+- Move Forward to Beginning of Sentence · ×1
+- Move Forward to Next Paragraph · ×1
+- Move Up · ×1
+- Move to Beginning of Bigword · ×1
+- Move to Beginning of Word · ×1
+- Move to Bottom of Screen · ×1
+- Move to End-of-Bigword · ×1
+- Move to End-of-Word · ×1
+- Move to First Character in Line · ×1
+- Move to First Non-<blank> Position on Current Line · ×1
+- Move to Line · ×1
+- Move to Matching Character · ×1
+- Move to Middle of Screen · ×1
+- Move to Next Section · ×1
+- Move to Specific Column Position · ×1
+- Move to Top of Screen · ×1
+- NAME · ×1
+- NUL · ×1
+- Null Command · ×1
+- Number Command · ×1
+- OPERANDS · ×1
+- OPTIONS · ×1
+- OUTPUT FILES · ×1
+- Official website · ×1
+- Operating system · ×1
+- Operations in bc · ×1
+- Other topics · ×1
+- Output Modes · ×1
+- Output Statements · ×1
+- Overall Program Structure · ×1
+- POSIX · ×1
+- PWB shell · ×1
+- Page Backwards · ×1
+- Page Forward · ×1
+- Patch Application · ×1
+- Patch File Format · ×1
+- Pattern Ranges · ×1
+- Patterns · ×1
+- Pipe Message · ×1
+- Preserve · ×1
+- Print Command · ×1
+- Process Next Specified Message · ×1
+- Processes · ×1
+- Programming Environments · ×1
+- Programs Section · ×1
+- Prompt Command · ×1
+- Put from Buffer · ×1
+- Put from Buffer Before · ×1
+- Put from Buffer Following · ×1
+- Quit Command · ×1
+- Quit Without Checking Command · ×1
+- RATIONALE · ×1
+- REPORTING BUGS · ×1
+- Read Command · ×1
+- Read mailx Commands From a File · ×1
+- Readme · ×1
+- Receive Mode · ×1
+- Redraw Screen · ×1
+- Redraw Window · ×1
+- Refresh the Screen · ×1
+- Regular Expressions · ×1
+- Regular Expressions in ed · ×1
+- Regular Expressions in ex · ×1
+- Regular Expressions in lex · ×1
+- Regular Expressions in sed · ×1
+- Repeat Find · ×1
+- Repeat Regular Expression Find · ×1
+- Repeat Search · ×1
+- Repeat Search in Reverse · ×1
+- Repeat Substitution · ×1
+- Replace Character · ×1
+- Replace Characters · ×1
+- Replace Text with Results from Shell Command · ×1
+- Replacement Strings in ex · ×1
+- Reply to a Message or a Message List · ×1
+- Repository · ×1
+- Retain Header Fields · ×1
+- Return to Mark · ×1
+- Return to Previous · ×1
+- Return to Previous Context · ×1
+- Return to Previous Context at Beginning of Line · ×1
+- Return to Previous Position · ×1
+- Return to Previous Section · ×1
+- Reverse Case · ×1
+- Reverse Find Character · ×1
+- Revolution OS · ×1
+- Richard M. Stallman · ×1
+- Rosetta Stone For *Nix · ×1
+- Rules in lex · ×1
+- SHA-1 · ×1
+- SHA-2 · ×1
+- STDERR · ×1
+- STDIN · ×1
+- STDOUT · ×1
+- SYNOPSIS · ×1
+- Save Messages · ×1
+- Scan Backwards for Regular Expression · ×1
+- Scroll Backward · ×1
+- Scroll Backward One Half Screenful · ×1
+- Scroll Backward One Line · ×1
+- Scroll Backward One Screenful · ×1
+- Scroll Backward by Line · ×1
+- Scroll Forward · ×1
+- Scroll Forward One Half Screenful · ×1
+- Scroll Forward One Line · ×1
+- Scroll Forward One Screenful · ×1
+- Scroll Forward by Line · ×1
+- Scroll Header Display · ×1
+- Search Backward for Pattern · ×1
+- Search Forward for Pattern · ×1
+- Search for tagstring · ×1
+- Searching · ×1
+- Send Mode · ×1
+- Service Information · ×1
+- Set Variables · ×1
+- Shell Escape Command · ×1
+- Shell builtins · ×1
+- Shell utilities · ×1
+- Shift Left · ×1
+- Shift Left and Shift Right · ×1
+- Shift Right · ×1
+- Single UNIX Specification · ×1
+- Skip Forward One Line · ×1
+- Skip Quicknav · ×1
+- Software · ×1
+- Software development · ×1
+- Special Control Character Assignments · ×1
+- Special Patterns · ×1
+- Stable release · ×1
+- Standard Error · ×1
+- Standard Input · ×1
+- Standard Libraries · ×1
+- Standard Unix programs · ×1
+- Start-Up in mailx · ×1
+- Std · ×1
+- String Functions · ×1
+- Substitute · ×1
+- Substitute Character · ×1
+- Substitute Command · ×1
+- Substitute Lines · ×1
+- System Date and Time · ×1
+- System V · ×1
+- Target Rules · ×1
+- Terminal Window Size · ×1
+- Terminate Command or Input Mode · ×1
+- Text processing · ×1
+- Text utilities · ×1
+- The Heirloom Toolchest · ×1
+- The Linux Programming Interface · ×1
+- The UNIX System Homepage · ×1
+- The Unix Acronym List · ×1
+- Thompson shell · ×1
+- Touch Messages · ×1
+- UID · ×1
+- UP SD XSI · ×1
+- UP XSI · ×1
+- Unabbreviate · ×1
+- Undelete Messages · ×1
+- Undo Command · ×1
+- Undo Current Line · ×1
+- Unix SUS2008 utilities · ×1
+- Unix philosophy · ×1
+- Unix reference cards · ×1
+- Unix-like · ×1
+- Unset Variables · ×1
+- User Subroutines in lex · ×1
+- User environment · ×1
+- User-Defined Functions · ×1
+- Uutils Project · ×1
+- Variables and Special Variables · ×1
+- Write Command · ×1
+- Write Line Number · ×1
+- Write Messages to a File · ×1
+- Write and Exit · ×1
+- Written in · ×1
+- XBD · ×1
+- XCU · ×1
+- XRAT · ×1
+- XSH · ×1
+- Yacc Library · ×1
+- Yank Current Line · ×1
+- adding citations to reliable sources · ×1
+- block or character special files · ×1
+- call graph · ×1
+- carriage-control · ×1
+- cgit .git .savannah .gnu .org /cgit /coreutils .git · ×1
+- citation needed · ×1
+- command-line interface · ×1
+- cpio File Data · ×1
+- cpio Filename · ×1
+- cpio Header · ×1
+- cpio Interchange Format · ×1
+- cpio Special Entries · ×1
+- current working directory · ×1
+- environment variables · ×1
+- file system · ×1
+- file system items · ×1
+- font exception · ×1
+- fully qualified path · ×1
+- here · ×1
+- http://ftp.gnu.org/gnu/coreutils/ · ×1
+- http://www.gnu.org/software/coreutils/ · ×1
+- https://gnu.org/licenses/gpl.html · ×1
+- https://translationproject.org/team/ · ×1
+- https://www.gnu.org/gethelp/ · ×1
+- https://www.gnu.org/software/coreutils/ · ×1
+- https://www.gnu.org/software/coreutils/coreutils · ×1
+- improve this article · ×1
+- jambit GmbH · ×1
+- lexical tasks · ×1
+- linking exception · ×1
+- long options · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- more citations · ×1
+- named pipes · ×1
+- object file · ×1
+- operating systems · ×1
+- pax Archive Character Set Encoding/Decoding · ×1
+- pax Extended Header · ×1
+- pax Extended Header File Times · ×1
+- pax Extended Header Keyword Precedence · ×1
+- pax Header Block · ×1
+- pax Interchange Format · ×1
+- permuted index · ×1
+- process IDs · ×1
+- regular file · ×1
+- return to top of page · ×1
+- shell builtins · ×1
+- shell script · ×1
+- source code · ×1
+- standard output · ×1
+- symbolic link · ×1
+- terminal-colors.d · ×1
+- the original · ×1
+- time limit · ×1
+- topological sort · ×1
+- true and false · ×1
+- user interface · ×1
+- ustar Interchange Format · ×1
+- uuencode Base64 Algorithm · ×1
+- uuencode Historical Algorithm · ×1
+- vi Line Editing Command Mode · ×1
+- vi Line Editing Insert Mode · ×1
+- www .gnu .org /software /coreutils / · ×1
+

@@ -1,0 +1,245 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## conflict-free-replicated-data-type · Name a conflict-free replicated data type
+- + contender_text + · ×1
+- + div_text + · ×1
+- // Contents · ×1
+- A collection of resources and papers on CRDTs · ×1
+- About CRDTs · ×1
+- Actual · ×1
+- Akka actor framework · ×1
+- AntidoteDB · ×1
+- Apple · ×1
+- Archbee · ×1
+- Atom · ×1
+- Atom text editor · ×1
+- Automerge · ×1
+- Bet365 · ×1
+- Braid-HTTP · ×1
+- Byzantine faults · ×1
+- C++ implementation · ×1
+- CAP theorem · ×1
+- CRDT Glossary · ×1
+- CRDT.Cv.GCounter · ×1
+- CRDT.Cv.LwwElementSet · ×1
+- CRDT.Cv.PNCounter · ×1
+- CRDT.LWW · ×1
+- CRDT.LamportClock · ×1
+- CRDT.LamportClock.Simulation · ×1
+- Capstone · ×1
+- Cattaz · ×1
+- Centenary Bank · ×1
+- Cobox · ×1
+- Collaborative real-time editors · ×1
+- Collabs · ×1
+- Community · ×1
+- Conclave text editor · ×1
+- Concordant · ×1
+- Conflict-free Replicated Data Types · ×1
+- Consistency models · ×1
+- Cosmos DB · ×1
+- Create issue · ×1
+- DOI · ×1
+- Dat · ×1
+- Data synchronization · ×1
+- Data.Semilattice · ×1
+- Demo · ×1
+- Diamond Types is a CRDT for plain text · ×1
+- Ditto · ×1
+- Ditto uses CRDTs for data sync between mobile devices · ×1
+- Docsy Jekyll · ×1
+- Dynomite · ×1
+- Edit this page · ×1
+- Eips · ×1
+- ElectricSQL · ×1
+- Elixir · ×1
+- Elmerfs · ×1
+- Eric Brewer · ×1
+- Erlang implementation · ×1
+- Erlang implementation of CRDTs from the Lasp system · ×1
+- Eventuate · ×1
+- Evolu · ×1
+- Facebook · ×1
+- Facebook’s internal Apollo database supports CRDT storage · ×1
+- Figma · ×1
+- Fluid Framework · ×1
+- GUN · ×1
+- GitHub · ×1
+- Global Data Network · ×1
+- HarperDB · ×1
+- Hazelcast · ×1
+- Hyper Hyper Space · ×1
+- IPFS · ×1
+- Implementations · ×1
+- JoeDocs · ×1
+- JoeDocs is an open collaborative wiki · ×1
+- JupyterLab · ×1
+- LSEQ CRDT · ×1
+- LamportClockSimT · ×1
+- League of Legends · ×1
+- Legion · ×1
+- Libra · ×1
+- Logux · ×1
+- Loro · ×1
+- MUTE · ×1
+- Mapeo · ×1
+- Microsoft · ×1
+- Microsoft Azure CosmosDB · ×1
+- NetWare · ×1
+- NextGraph · ×1
+- Nimbus Note · ×1
+- Nimbus Note is a note-taking app by Nimbus Web · ×1
+- NoSQL · ×1
+- Novell · ×1
+- OpenR · ×1
+- Operational transformation · ×1
+- Optimistic replication · ×1
+- OrbitDB · ×1
+- Papers · ×1
+- PayPal · ×1
+- PeerPad · ×1
+- Phoenix · ×1
+- PixelPusher · ×1
+- Pixelboard · ×1
+- Pluxbox RadioManager · ×1
+- PushPin · ×1
+- Readings in conflict-free replicated data types · ×1
+- Redis · ×1
+- Redis Enterprise · ×1
+- Relm · ×1
+- Replayable Event Graph · ×1
+- Replicache · ×1
+- Replicated Object Notation · ×1
+- Resources · ×1
+- RetroShare · ×1
+- Riak · ×1
+- Rich-CRDTs · ×1
+- Room.sh · ×1
+- RxDB · ×1
+- Schism · ×1
+- Schism is a Clojure implementation of several CRDTs · ×1
+- Self-stabilizing algorithms · ×1
+- SoundCloud · ×1
+- Soundcloud’s Roshi · ×1
+- State machine replication · ×1
+- StoryArk · ×1
+- SwarmDB · ×1
+- Sybil attacks · ×1
+- SyncedStore · ×1
+- Tandem · ×1
+- Teletype package · ×1
+- TomTom · ×1
+- Trellis · ×1
+- Trello · ×1
+- WebRTC · ×1
+- Yjs · ×1
+- Yorkie · ×1
+- Zed · ×1
+- a CRDT · ×1
+- add · ×1
+- advance · ×1
+- an approach inspired by CRDTs · ×1
+- apply · ×1
+- arXiv · ×1
+- assign · ×1
+- associative · ×1
+- assocs · ×1
+- automerge · ×1
+- automerge-repo · ×1
+- bib · ×1
+- blog post · ×1
+- boolean · ×1
+- built upon CRDTs · ×1
+- causal order · ×1
+- citation needed · ×1
+- cola · ×1
+- collaborative real-time editor · ×1
+- collaborative text editing · ×1
+- communication middleware · ×1
+- commutative · ×1
+- concurrent · ×1
+- concurrently · ×1
+- coordinating · ×1
+- crdt-benchmarks · ×1
+- crdt-merge · ×1
+- crdt.el · ×1
+- data integrity · ×1
+- data store · ×1
+- data structure · ×1
+- decrement · ×1
+- delete · ×1
+- demo video · ×1
+- directed acyclic graph · ×1
+- distributed computing · ×1
+- distributed databases · ×1
+- edit the file on GitHub · ×1
+- elements · ×1
+- empty · ×1
+- eventually · ×1
+- getRealLocalTime · ×1
+- gossip protocol · ×1
+- header files · ×1
+- http · ×1
+- http://coronavirustechhandbook.com/ · ×1
+- idempotent · ×1
+- implemented in Erlang · ×1
+- in BibTeX format · ×1
+- in-memory database · ×1
+- inconsistencies · ×1
+- increment · ×1
+- initial · ×1
+- initialize · ×1
+- insert · ×1
+- join · ×1
+- json-joy · ×1
+- just-right consistency · ×1
+- kappa-db · ×1
+- linearizability · ×1
+- load · ×1
+- lookup · ×1
+- m-ld · ×1
+- member · ×1
+- merge · ×1
+- mobile computing · ×1
+- monotone · ×1
+- negative · ×1
+- network · ×1
+- online chat · ×1
+- online gambling · ×1
+- open an issue or PR · ×1
+- operational transformation · ×1
+- optimistic replication · ×1
+- ordered set · ×1
+- pack · ×1
+- paper · ×1
+- paper 1 · ×1
+- paper 2 · ×1
+- partial order · ×1
+- pdf · ×1
+- peer-to-peer · ×1
+- positive · ×1
+- precedes · ×1
+- query · ×1
+- real-time web · ×1
+- remove · ×1
+- replicated · ×1
+- runLamportClockSim · ×1
+- runLamportClockSimT · ×1
+- semilattice · ×1
+- several languages · ×1
+- singleton · ×1
+- sql_crdt · ×1
+- state machine replication · ×1
+- strong eventual consistency · ×1
+- talk · ×1
+- this series of blog posts about Yjs · ×1
+- time · ×1
+- tudo · ×1
+- unpack · ×1
+- uses CRDTs internally · ×1
+- value · ×1
+- various other languages · ×1
+- version · ×1
+- vertices · ×1
+- web framework · ×1
+

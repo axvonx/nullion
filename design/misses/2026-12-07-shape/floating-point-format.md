@@ -1,0 +1,420 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## floating-point-format · Name a floating-point format
+- 10.1109/ARITH.2003.1207666 · ×1
+- 10.1109/IEEESTD.1985.82928 · ×1
+- 10.1109/IEEESTD.2008.4610935 · ×1
+- 10.1109/IEEESTD.2019.8766229 · ×1
+- 10.1109/MC.1998.660194 · ×1
+- 10.1109/MC.2019.2926614 · ×1
+- 10↑↑10 or more · ×1
+- 32-bit floating point · ×1
+- 80-bit extended format · ×1
+- 80-bit format · ×1
+- AB · ×1
+- AE · ×1
+- AI Developer Hub · ×1
+- AI Ecosystem · ×1
+- AMD Data Science · ×1
+- AMD Finance · ×1
+- AMD GPU and ROCm components data types and precision support · ×1
+- AMD GPU architectures · ×1
+- AMD GPU atomics operation support · ×1
+- AMD GPU programming on ROCm · ×1
+- AMD GPU specifications · ×1
+- AMD GPU system optimization · ×1
+- AMD GPU system optimization AMD Instinct GPUs AMD MI355X · ×1
+- AMD Instinct GPUs · ×1
+- AMD LLM Extension · ×1
+- AMD Life Science · ×1
+- AMD MI100 · ×1
+- AMD MI210 · ×1
+- AMD MI250 / MI250X · ×1
+- AMD MI300A · ×1
+- AMD MI300X · ×1
+- AMD MI325X · ×1
+- AMD MI350X · ×1
+- AMD MI355X · ×1
+- AMD ROCm 10.2.0 · ×1
+- AMD Radeon and Ryzen GPUs · ×1
+- AMD Radeon and Ryzen GPUs RDNA3.5 · ×1
+- AMD SMI · ×1
+- AMD Simulation · ×1
+- AMD Skills · ×1
+- API · ×1
+- AS · ×1
+- AWS · ×1
+- AX · ×1
+- Atomic operations support · ×1
+- BA · ×1
+- BAR access limits · ×1
+- Blogs · ×1
+- Build ROCm from source · ×1
+- Building documentation · ×1
+- C++ · ×1
+- C99 · ×1
+- CDC · ×1
+- CDNA 1 · ×1
+- CDNA 2 · ×1
+- CDNA 3 · ×1
+- CDNA 4 · ×1
+- CDNA1 · ×1
+- CDNA1 ISA reference · ×1
+- CDNA1 such as MI100 · ×1
+- CDNA1 white paper · ×1
+- CDNA2 · ×1
+- CDNA2 ISA reference · ×1
+- CDNA2 such as MI210 · ×1
+- CDNA2 white paper · ×1
+- CDNA3 · ×1
+- CDNA3 ISA reference · ×1
+- CDNA3 such as MI300A · ×1
+- CDNA3 white paper · ×1
+- CDNA4 · ×1
+- CDNA4 ISA reference · ×1
+- CDNA4 such as MI350X and MI355X · ×1
+- CDNA4 white paper · ×1
+- Common system settings · ×1
+- Common system settings GPU isolation techniques · ×1
+- Communication libraries · ×1
+- Communication libraries RCCL · ×1
+- Compatibility matrix · ×1
+- Composable Kernel · ×1
+- Compute units support · ×1
+- Computer History · ×1
+- Contributing to the ROCm documentation · ×1
+- Control and monitoring tools · ×1
+- Control and monitoring tools AMD SMI · ×1
+- Cookie Policy · ×1
+- Cookie Settings · ×1
+- Core SDK · ×1
+- Data Type · ×1
+- Data type support by hardware architecture · ×1
+- Data type support in ROCm libraries · ×1
+- Data types · ×1
+- Developer Hub · ×1
+- Docker containers · ×1
+- F107 and F161 · ×1
+- FMA · ×1
+- FP8 Formats for Deep Learning · ×1
+- Fair and Open Competition · ×1
+- Floating Point · ×1
+- Floating-Point Formats · ×1
+- Floating-point types · ×1
+- GCC · ×1
+- GCN 3 ISA reference · ×1
+- GCN and Vega architectures · ×1
+- GPU Systems and Infrastructure · ×1
+- GPU isolation techniques · ×1
+- Game Developer · ×1
+- HIP · ×1
+- HIP C++ Type · ×1
+- HIP C++ type implementation support · ×1
+- HIPIFY · ×1
+- HIP_R_16BF · ×1
+- HIP_R_16F · ×1
+- HIP_R_16I · ×1
+- HIP_R_16U · ×1
+- HIP_R_32F · ×1
+- HIP_R_32I · ×1
+- HIP_R_32U · ×1
+- HIP_R_4F_E2M1 · ×1
+- HIP_R_64F · ×1
+- HIP_R_6F_E2M3 · ×1
+- HIP_R_6F_E3M2 · ×1
+- HIP_R_8F_E4M3 · ×1
+- HIP_R_8F_E4M3_FNUZ · ×1
+- HIP_R_8F_E5M2 · ×1
+- HIP_R_8F_E5M2_FNUZ · ×1
+- HIP_R_8I · ×1
+- HIP_R_8U · ×1
+- Hardware atomics operation support · ×1
+- Hypercalc · ×1
+- Hyperloom · ×1
+- IBM System z9 · ×1
+- IBM z10 · ×1
+- IBM z13 · ×1
+- IBM z196 · ×1
+- IBM zEC12 · ×1
+- IEC · ×1
+- IEC 61691-1-1 · ×1
+- IEC standards · ×1
+- IEEE · ×1
+- IEEE 754 · ×1
+- IEEE 754 revision · ×1
+- IEEE 754-1985 · ×1
+- IEEE 754-2008 · ×1
+- IEEE 754-2008 binary128 · ×1
+- IEEE 754-2008 binary16 · ×1
+- IEEE 754-2008 binary256 · ×1
+- IEEE 754r decimal32 · ×1
+- IEEE 754r decimal64 · ×1
+- IEEE 854-1987 · ×1
+- IEEE Computer · ×1
+- IEEE standards · ×1
+- ISBN · ×1
+- ISO · ×1
+- ISO/IEC · ×1
+- ISO/IEC 10967 · ×1
+- Icon · ×1
+- Install AI frameworks · ×1
+- Install AI frameworks PyTorch · ×1
+- Install HPC SDK · ×1
+- Install ROCm · ×1
+- Install ROCm Prerequisites · ×1
+- Install ROCm using Spack · ×1
+- Install ROCm with ASAN · ×1
+- Installation · ×1
+- Instinct MI300 and MI200 Series performance counters · ×1
+- Instinct MI350 Series performance counters · ×1
+- Integral types · ×1
+- JAX · ×1
+- JTC 1 · ×1
+- LACP · ×1
+- LLVM · ×1
+- Largenum · ×1
+- Level of support definitions · ×1
+- Libraries input/output type support · ×1
+- MI100 microarchitecture · ×1
+- MI100 microarchitecture CDNA1 ISA reference · ×1
+- MI250 microarchitecture · ×1
+- MI250 microarchitecture CDNA2 ISA reference · ×1
+- MI300 microarchitecture · ×1
+- MI300 microarchitecture CDNA3 ISA reference · ×1
+- MI350 microarchitecture · ×1
+- MIGraphX · ×1
+- MIOpen · ×1
+- Mandelbrot · ×1
+- Math and compute libraries · ×1
+- Matrix core support · ×1
+- Media and vision libraries · ×1
+- Media and vision libraries rocDecode · ×1
+- Microfloats · ×1
+- Mike Cowlishaw · ×1
+- Minifloat.java · ×1
+- Motorola 68881 · ×1
+- Multiples of π · ×1
+- NA · ×1
+- NETLIB D1MACH fiunction · ×1
+- NaN · ×1
+- Numbers · ×1
+- Open issue · ×1
+- P1363 · ×1
+- P1699 · ×1
+- P1823 · ×1
+- P1906.1 · ×1
+- PARI/GP · ×1
+- PMBus Linear-11 · ×1
+- POWER6 · ×1
+- POWER7 · ×1
+- POWER8 · ×1
+- Post-installation · ×1
+- Prerequisites · ×1
+- Privacy · ×1
+- Proceed to Safety · ×1
+- Profiling and debugging tools · ×1
+- Providing feedback about the ROCm documentation · ×1
+- PyTorch · ×1
+- R420 · ×1
+- RCCL · ×1
+- RDNA 2 · ×1
+- RDNA 2 ISA reference · ×1
+- RDNA 3 · ×1
+- RDNA 3 ISA reference · ×1
+- RDNA 3.5 ISA reference · ×1
+- RDNA 4 · ×1
+- RDNA 4 ISA reference · ×1
+- RDNA ISA reference · ×1
+- RDNA architecture · ×1
+- RDNA architecture RDNA 4 ISA reference · ×1
+- RDNA2 · ×1
+- RDNA2 such as PRO W6800 and PRO V620 · ×1
+- RDNA3 · ×1
+- RDNA3 such as RX 7900XT and RX 7900XTX · ×1
+- RDNA3.5 · ×1
+- RDNA4 · ×1
+- RDNA4 such as RX 9070 and RX 9070XT · ×1
+- RHTF · ×1
+- RIES · ×1
+- ROCR Debug Agent · ×1
+- ROCdbgapi · ×1
+- ROCm CLI · ×1
+- ROCm Compute Profiler · ×1
+- ROCm Core SDK · ×1
+- ROCm Core SDK Math and compute libraries Composable Kernel · ×1
+- ROCm Data Center Tool · ×1
+- ROCm Debugger · ×1
+- ROCm Extras · ×1
+- ROCm Extras ROCm Validation Suite · ×1
+- ROCm HPC SDK · ×1
+- ROCm HPC SDK hipTensor · ×1
+- ROCm Licenses and Disclaimers · ×1
+- ROCm Optiq · ×1
+- ROCm Systems Profiler · ×1
+- ROCm Validation Suite · ×1
+- ROCm documentation toolchain · ×1
+- ROCm environment variables · ×1
+- ROCm environment variables Set the number of CUs · ×1
+- ROCm examples · ×1
+- ROCm libraries graph-safe support · ×1
+- ROCm licenses · ×1
+- ROCm.AI · ×1
+- ROCm.AI AMD Skills · ×1
+- ROCm™ Core SDK 10.2.0 · ×1
+- ROCprofiler-SDK · ×1
+- RPP · ×1
+- Release notes · ×1
+- Repository · ×1
+- Runtime and compilers · ×1
+- Runtime and compilers HIP · ×1
+- SGLang · ×1
+- SIAM · ×1
+- Scaling and · ×1
+- Sequences · ×1
+- Set the number of CUs · ×1
+- Signed zero · ×1
+- Skip to main content · ×1
+- Storage libraries · ×1
+- Storage libraries hipFile · ×1
+- Supply Chain Transparency · ×1
+- Tensile · ×1
+- Terms and Conditions · ×1
+- Threading libraries · ×1
+- Threading libraries hipThreads · ×1
+- Toolkits · ×1
+- Toolkits AMD Data Science · ×1
+- Trademarks · ×1
+- TransferBench · ×1
+- Transition guide · ×1
+- Two infinities · ×1
+- Type name · ×1
+- UK Tax Strategy · ×1
+- Uninstalling · ×1
+- Vega · ×1
+- Vega 7nm · ×1
+- Version List · ×1
+- What is ROCm? · ×1
+- Wi-Fi 4 · ×1
+- Wi-Fi 5 · ×1
+- Wi-Fi 6 · ×1
+- Wi-Fi 7 · ×1
+- Wi-Fi 8 · ×1
+- WiMAX · d · e · ×1
+- William Kahan · ×1
+- Xmorphia · ×1
+- __hip_fp8_e4m3_fnuz · ×1
+- __hip_fp8_e5m2_fnuz · ×1
+- a precision p ; · ×1
+- about · ×1
+- addressed many problems · ×1
+- arccos ⁡ x · ×1
+- arcosh ⁡ x · ×1
+- arcsin ⁡ x · ×1
+- arctan ⁡ x · ×1
+- arsinh ⁡ x · ×1
+- artanh ⁡ x · ×1
+- atan2 ⁡ · ×1
+- bibliography on my f107 and f161 page · ×1
+- binary integer · ×1
+- bit slicing · ×1
+- citation needed · ×1
+- cite book · ×1
+- cmu.edu · ×1
+- contact · ×1
+- continued fraction · ×1
+- cos ⁡ x · ×1
+- cosh ⁡ x · ×1
+- denormals · ×1
+- densely packed decimal · ×1
+- directed roundings · ×1
+- division by zero · ×1
+- dot product · ×1
+- double-extended format · ×1
+- dynamic range · ×1
+- e x · ×1
+- e x − 1 · ×1
+- exponent bias · ×1
+- exponential growth · ×1
+- financial calculators · ×1
+- floating-point units · ×1
+- fused multiply–add · ×1
+- here · ×1
+- hipBLAS · ×1
+- hipBLASLt · ×1
+- hipCUB · ×1
+- hipDataType · ×1
+- hipDataType enumeration · ×1
+- hipFFT · ×1
+- hipFile · ×1
+- hipRAND · ×1
+- hipSOLVER · ×1
+- hipSPARSE · ×1
+- hipSPARSELt · ×1
+- hipTensor · ×1
+- hipThreads · ×1
+- interval arithmetic · ×1
+- legacy mode · ×1
+- ln ⁡ · ×1
+- ln ⁡ x · ×1
+- log 10 x · ×1
+- log 2 x · ×1
+- low precision floating point types page · ×1
+- microcontrollers · ×1
+- minifloat · ×1
+- mrob · ×1
+- next Graph-safe support for ROCm libraries · ×1
+- non-associativity · ×1
+- numerical analysts · ×1
+- ones' complement · ×1
+- optimizing compiler · ×1
+- plymouth.edu · ×1
+- principal square root · ×1
+- range · ×1
+- reduction operations · ×1
+- rocALUTION · ×1
+- rocBLAS · ×1
+- rocDecode · ×1
+- rocFFT · ×1
+- rocJPEG · ×1
+- rocPRIM · ×1
+- rocRAND · ×1
+- rocSHMEM · ×1
+- rocSOLVER · ×1
+- rocSPARSE · ×1
+- rocThrust · ×1
+- rocWMMA · ×1
+- run-time environments · ×1
+- runtime system · ×1
+- s.e.m · ×1
+- s10e5 C++ class · ×1
+- s10e5-function.h · ×1
+- s10e5-limits.h · ×1
+- scientific calculators · ×1
+- sign bit · ×1
+- signed number · ×1
+- signed zero · ×1
+- signed zeros · ×1
+- sin ⁡ x · ×1
+- sinh ⁡ x · ×1
+- special values · ×1
+- subnormal number · ×1
+- subnormal numbers · ×1
+- tan ⁡ x · ×1
+- tanh ⁡ x · ×1
+- technical standard · ×1
+- to nearest · ×1
+- total ordering · ×1
+- toward +∞ · ×1
+- toward 0 · ×1
+- toward −∞ · ×1
+- trigonometric functions · ×1
+- two's-complement · ×1
+- type puns · ×1
+- unit in the last place · ×1
+- v t e · ×1
+- vLLM · ×1
+- x 1 n · ×1
+- x 2 + y 2 · ×1
+- x n · ×1
+- x y · ×1
+

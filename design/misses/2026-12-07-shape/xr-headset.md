@@ -1,0 +1,288 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## xr-headset · Name a VR or AR headset
+- 2-in-1 · ×1
+- 27th Feb 2003 · ×1
+- 360-degree video · ×1
+- About 1991 · ×1
+- About 1992 · ×1
+- About 1993 · ×1
+- About 1998 · ×1
+- About 1999 · ×1
+- About 2000 · ×1
+- About Nov 2015 · ×1
+- Accessories · ×1
+- Acer AH101 [ 55 ] [ 56 ] · ×1
+- Acer Windows Mixed Reality Headset · ×1
+- Additional optional ports for accessories/expansion · ×1
+- AjnaXR Enterprise Edition · ×1
+- Apple Smart Glasses by Apple · ×1
+- Asynchronous reprojection · ×1
+- Australian Breastfeeding Association · ×1
+- BOOM HF · ×1
+- BOOM1 · ×1
+- BOOM2 · ×1
+- BOOM2C · ×1
+- Bigscreen Beyond [ 156 ] · ×1
+- Boom 3C · ×1
+- Brain–computer interface · ×1
+- Category Augmented reality · ×1
+- Category:Comparisons · ×1
+- Cinematic virtual reality · ×1
+- Commons Augmented reality · ×1
+- Communities and social networks · ×1
+- Computer-mediated reality · ×1
+- Computer-on-module · ×1
+- Console-powered · ×1
+- Crescent HEWDD-1080 [ 10 ] [ 12 ] [ 13 ] · ×1
+- Crescent HEWDD-768 [ 10 ] [ 11 ] · ×1
+- CyberEye · ×1
+- Cyberface 1 · ×1
+- Cyberface 2 · ×1
+- Cyberface 3 · ×1
+- Cyberface 4 · ×1
+- DAQRI Smart Glasses by DAQRI · ×1
+- DPVR E3B · ×1
+- DPVR E3C · ×1
+- DPVR E4C · ×1
+- DPVR P1 · ×1
+- DPVR P2 · ×1
+- Datavisor 80 · ×1
+- Date of Release · ×1
+- Dell Visor [ 52 ] [ 53 ] · ×1
+- Department for Transport · ×1
+- Development tools and game engines · ×1
+- Digital wristwatch Calculator watch · ×1
+- Early 1994 · ×1
+- Engo Eyewear from Microoled [ 60 ] · ×1
+- Eye Trek · ×1
+- Eyephone 1 · ×1
+- Eyephone HRX · ×1
+- Eyephone LX · ×1
+- Fakespace · ×1
+- Fakespace Labs Wide5 [ 3 ] · ×1
+- Fall 1997 · ×1
+- Feb 2015 · ×1
+- Fitness tracker Smart band · ×1
+- Flight Helmet · ×1
+- Free viewpoint television · ×1
+- From least to most virtual · ×1
+- From least to most virtual: · ×1
+- GFL Developer Kit [ 140 ] · ×1
+- General Reality · ×1
+- Gentle Monster Intelligent Eyewear · ×1
+- Gesture recognition [ 48 ] and hand tracking · ×1
+- Google Daydream View [ 142 ] · ×1
+- Google Glass Breastfeeding app trial · ×1
+- Google Glass by Google [ 63 ] · ×1
+- HELMET VISION · ×1
+- HMD · ×1
+- HP Reverb G2 Omnicept Edition · ×1
+- HP Reverb [ 95 ] [ 96 ] [ 97 ] · ×1
+- HP VR1000 · ×1
+- HTC Daydream Standalone [ 161 ] [ 162 ] [ 163 ] · ×1
+- HTC Vive Cosmos [ 105 ] [ 106 ] · ×1
+- HTC Vive Developer Editions · ×1
+- Handheld computer Palmtop PC · ×1
+- Head-mounted display optical · ×1
+- IIS VFX3D · ×1
+- Image-based modeling and rendering · ×1
+- Inside-out · ×1
+- Interactive art Virtual graffiti · ×1
+- June 2005 · ×1
+- June 2015 · ×1
+- June 7th · ×1
+- LEEP · ×1
+- LG 360 VR · ×1
+- LG SteamVR Headset [ 87 ] · ×1
+- Learn how and when to remove this message · ×1
+- Lenovo Mirage Solo [ 139 ] · ×1
+- Lenovo Windows Holographic HMD · ×1
+- Liquid Image corp · ×1
+- List of AR Glasses and Headsets · ×1
+- List of Meta Quest games · ×1
+- List of Oculus Rift games · ×1
+- List of PlayStation VR games · ×1
+- List of PlayStation VR games VR2 · ×1
+- List of optical see-through head-mounted displays · ×1
+- List of virtual reality headsets · ×1
+- Looking Glass · ×1
+- M1 · ×1
+- March 2015 · ×1
+- March 2016 · ×1
+- May 2015 · ×1
+- Media related to Smartglasses at Wikimedia Commons · ×1
+- Meta Horizon OS version history · ×1
+- Meta Platforms Reality Labs · ×1
+- Micro-OLED · ×1
+- Mirage HMD · ×1
+- NVIS ST50 [ 6 ] · ×1
+- Native display refresh rate · ×1
+- OSVR 1.4 · ×1
+- OSVR HDK1 · ×1
+- OSVR HDK2 · ×1
+- OSVR SDK · ×1
+- October 1995 · ×1
+- Oculus Quest 2 [ 147 ] [ 148 ] · ×1
+- Oculus Quest [ 144 ] [ 145 ] · ×1
+- Oculus Rift Consumer Edition · ×1
+- Oculus Rift Development Kit · ×1
+- Oculus Rift S [ 101 ] [ 102 ] · ×1
+- Omnidirectional treadmill · ×1
+- Open Source Virtual Reality · ×1
+- Operating systems and desktop environments · ×1
+- PC-powered · ×1
+- PUSH 1280 · ×1
+- Personal digital assistant · ×1
+- Pico Neo 3 Pro [ 130 ] [ 150 ] · ×1
+- Pico Neo CV [ 128 ] [ 129 ] [ 130 ] · ×1
+- Pico VR Goblin [ 124 ] [ 125 ] · ×1
+- Pimax Crystal Super 8K Micro-OLED · ×1
+- Polhemus Labs · ×1
+- Positional tracking area · ×1
+- ProView 30 · ×1
+- ProView 50 XL · ×1
+- ProView XL35 · ×1
+- Projection augmented model · ×1
+- Qualcomm Snapdragon 835 VRDK [ 131 ] · ×1
+- Qualcomm Snapdragon VR820 [ 127 ] · ×1
+- Qualcomm Snapdragon XR2 Gen 2 · ×1
+- Qualcomm Snapdragon XR2+ Gen 2 · ×1
+- Razer OSVR · ×1
+- Razer OSVR HDK 1.4 [ 14 ] · ×1
+- Relativty · ×1
+- Release timeline of VR and AR devices · ×1
+- Rugged Rugged smartphone · ×1
+- Samsung Gear VR Innovator Edition · ×1
+- San Diego Police Department · ×1
+- Sensics piSight 76-21 [ 8 ] [ 9 ] · ×1
+- Sensics xSight 6123 [ 7 ] · ×1
+- Sep 2015 · ×1
+- September 23 · ×1
+- Shiftall MeganeX Superlight 8K · ×1
+- Simultaneous localization and mapping · ×1
+- Single-board Computer-on-module · ×1
+- Small form factor Mini PC · ×1
+- Smartphone-based · ×1
+- Snapdragon 845 VR Development Kit · ×1
+- Snapdragon XR1 HMD Reference Design · ×1
+- Software related to augmented reality · ×1
+- Sony Computer Entertainment · ×1
+- Standalone · ×1
+- StarVR One [ 73 ] [ 74 ] · ×1
+- TCL NXTWEAR V · ×1
+- Tier 1 · ×1
+- Touchpad or push-buttons · ×1
+- Tracking device connectivity · ×1
+- Universal Scene Description · ×1
+- Upcoming VR and AR devices · ×1
+- VPL · ×1
+- VR-1 · ×1
+- VR920 · ×1
+- VRgineers VRHero 5K Plus · ×1
+- VRgineers VRHero 5K Plus [ 59 ] [ 60 ] · ×1
+- VRgineers VRHero 5K [ 47 ] [ 48 ] · ×1
+- VRgineers XTAL [ 70 ] [ 71 ] · ×1
+- Valve Index [ 91 ] [ 92 ] [ 93 ] · ×1
+- Varjo VR-2 [ 108 ] [ 109 ] · ×1
+- Varjo XR-4 Focal Edition · ×1
+- Vergence-accommodation conflict · ×1
+- Video game console Home console · ×1
+- Virtual Interface Environment Workstation · ×1
+- Virtual Reality · ×1
+- Virtual Research · ×1
+- Virtual Research Flight Helmet · ×1
+- Virtual reality applications · ×1
+- Virtual reality headset list · ×1
+- Virtual reality sickness · ×1
+- W Industries · ×1
+- Wexner Medical Center at Ohio State University · ×1
+- WindowVR · ×1
+- Woxter Neo VR100 [ 132 ] · ×1
+- XEO BIG · ×1
+- Xiaomi Smart Glasses by Xiaomi · ×1
+- YVR 1 · ×1
+- YVR 2 · ×1
+- activity tracker · ×1
+- activity tracking · ×1
+- adding citations to reliable sources · ×1
+- augmented reality · ×1
+- base stations · ×1
+- body camera · ×1
+- books · ×1
+- camera · ×1
+- category · ×1
+- citation needed · ×1
+- cite · ×1
+- classes · ×1
+- computers · ×1
+- cy-visor · ×1
+- embedded · ×1
+- ethics · ×1
+- etiquette · ×1
+- eyewear · ×1
+- facial recognition · ×1
+- facial recognition system · ×1
+- game engines · ×1
+- glasses · ×1
+- hand tracking · ×1
+- handsfree · ×1
+- head-up display · ×1
+- heads-up display · ×1
+- headsets · ×1
+- health care · ×1
+- here · ×1
+- holographic optical elements · ×1
+- human–computer interface · ×1
+- i-O Display Systems · ×1
+- i-glasses · ×1
+- improve this section · ×1
+- lifelogging · ×1
+- list · ×1
+- list of world-fixed VR displays · ×1
+- magnifying · ×1
+- mobile apps · ×1
+- mobile operating system · ×1
+- motion controllers · ×1
+- mount · ×1
+- n-vision · ×1
+- natural language · ×1
+- news · ×1
+- newspapers · ×1
+- optical · ×1
+- optical character recognition · ×1
+- optical head-mounted display · ×1
+- outside-in · ×1
+- percutaneous endoscopic gastrostomy · ×1
+- portable media players · ×1
+- pose tracking · ×1
+- privacy · ×1
+- proofs of concept · ×1
+- push-buttons · ×1
+- raster · ×1
+- removed · ×1
+- research · ×1
+- retina · ×1
+- retinal projection · ×1
+- scholar · ×1
+- secrecy · ×1
+- see-through · ×1
+- smart rings · ×1
+- smartphone · ×1
+- smartphones · ×1
+- smartwatches · ×1
+- sources · ×1
+- sousveillance · ×1
+- surveillance · ×1
+- talk page · ×1
+- television · ×1
+- thesaurus · ×1
+- touch pad · ×1
+- unreliable source · ×1
+- version history · ×1
+- video game console · ×1
+- virtual reality · ×1
+- virtual retinal display · ×1
+- wearable computers · ×1
+- z800 3DVisor · ×1
+

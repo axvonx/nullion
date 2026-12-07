@@ -1,0 +1,530 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## instant-messenger · Name an instant messenger
+- 23snaps · ×1
+- 4chan · ×1
+- 8x8 · ×1
+- AES 256 · ×1
+- AGPL-3.0 · ×1
+- AGPL-3.0-or-later · ×1
+- ARP Tunnels PPP MAC more · ×1
+- About XMPP · ×1
+- Apache License 2.0 · ×1
+- Apps / Clients · ×1
+- AstraChat [ 1 ] [ 2 ] · ×1
+- AstraChat [ 22 ] · ×1
+- Audio/Video Calling · ×1
+- BSD 2-Clause License · ×1
+- Bada OS · ×1
+- Become a sponsor · ×1
+- Boogie Chat · ×1
+- Call encryption between all users [ 373 ] · ×1
+- ChatSecure [ 26 ] [ 27 ] [ 28 ] [ 29 ] [ 30 ] [ 31 ] · ×1
+- Cisco Jabber [ 32 ] · ×1
+- Cisco Jabber [ 4 ] · ×1
+- Client / XEP status · ×1
+- Client State Indication · ×1
+- Client XEP status · ×1
+- CommuniGate Pro · ×1
+- Community Chat/Logs · ×1
+- Comparison of CalDAV and CardDAV implementations · ×1
+- Comparison of IRC clients · ×1
+- Comparison of LAN messengers · ×1
+- Comparison of VoIP software · ×1
+- Comparison of VoIP software List of SIP software · ×1
+- Comparison of XMPP server software · ×1
+- Comparison of behavioral experiment software · ×1
+- Comparison of cross-platform instant messaging clients · ×1
+- Comparison of iSCSI targets · ×1
+- Comparison of instant messaging protocols · ×1
+- Comparison of sites using the LiveJournal codebase · ×1
+- Comparison of user features of messaging platforms · ×1
+- Comparison of web search engines · ×1
+- Compliance Suite · ×1
+- Compliance Suites · ×1
+- Conversations [ 33 ] · ×1
+- Conversations [ 5 ] [ 6 ] · ×1
+- Converse.js [ 34 ] · ×1
+- Converse.js [ 7 ] · ×1
+- Core Compliance · ×1
+- Cybersectarianism · ×1
+- DTLS-SRTP · ×1
+- Decentralized Social Networking Protocol · ×1
+- Dino [ 35 ] [ 36 ] · ×1
+- Distributed Social Networking Protocol · ×1
+- Edit this page · ×1
+- Edithistory:Comparison of XMPP clients · ×1
+- Email address invitation · ×1
+- Federal Communications Commission · ×1
+- Fluux XMPP · ×1
+- GNU Freetalk · ×1
+- GNU General Public License · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- Gajim [ 9 ] [ 10 ] · ×1
+- Getting Started · ×1
+- Google Summer of Code · ×1
+- Google's developer conference · ×1
+- Hospitality exchange service · ×1
+- IP v4 · ×1
+- IP*Works Internet Toolkit · ×1
+- Instagram Direct Messenger · ×1
+- Instant Messaging · ×1
+- Instant message service center · ×1
+- Instant messaging Protocols · ×1
+- Integrated Platforms · ×1
+- Internet Engineering Task Force · ×1
+- Internet of Things · ×1
+- Interoperability compatibility · ×1
+- IoT Broker · ×1
+- JSXC [ 11 ] · ×1
+- JSXC [ 38 ] · ×1
+- Jitsi Desktop · ×1
+- K-pop & Local Star Friends · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- List of defunct instant messaging platforms · ×1
+- List of video telecommunication services and product brands · ×1
+- Low-light mode for video · ×1
+- MUCs · ×1
+- Mailing Lists · ×1
+- Messaging Layer Security · ×1
+- Meta α · ×1
+- Miranda NG [ 13 ] · ×1
+- Miranda NG [ 41 ] · ×1
+- Mozilla Application Suite · ×1
+- Mozilla Thunderbird · ×1
+- Multimedia Messaging Service · ×1
+- Myths & Legends · ×1
+- National Emergency Number Association · ×1
+- News Blog · ×1
+- No need of new client software installation. [ 326 ] · ×1
+- Noise cancelling audio filter · ×1
+- OS X · ×1
+- OSCAR TOC · ×1
+- Office Hours · ×1
+- Online Gaming · ×1
+- Online dating comparison · ×1
+- Oracle Communications IM Server · ×1
+- Phonebook contacts scanning if enabled · ×1
+- Polling and scheduling feature for members in the chatroom · ×1
+- Pontarius XMPP · ×1
+- Press Kit · ×1
+- Problematic social media use · ×1
+- Profanity [ 45 ] [ 46 ] · ×1
+- Progressive web application · ×1
+- QR code · ×1
+- Qxmpp [ 18 ] [ better source needed ] · ×1
+- RFC 6120 · ×1
+- RFC 6121 · ×1
+- RFC 7395 · ×1
+- RFC 7590 · ×1
+- Real-time closed captioning based on speech recognition · ×1
+- Rich Communication Services · ×1
+- SIP / SIMPLE · ×1
+- SIP MSRP · ×1
+- SRV records for XMPP over TLS · ×1
+- Salut à Toi [ 21 ] · ×1
+- Salut à Toi [ 48 ] · ×1
+- Security Notices · ×1
+- Show Details · ×1
+- Siemens OpenScape · ×1
+- Simple IoT Client · ×1
+- Social network advertising · ×1
+- Social network hosting service · ×1
+- Social networking services · ×1
+- Software Comparison · ×1
+- Standards Process · ×1
+- Stickers and animated emoticons · ×1
+- StropheCappuccino · ×1
+- Supported platforms · ×1
+- TCP UDP DCCP SCTP RSVP QUIC more · ×1
+- TV Time · ×1
+- Telecommunication portal · ×1
+- Tencent Holdings Limited · ×1
+- The Hitchhiker's Guide to the Galaxy · ×1
+- The Ultimate Group Text App Guide · ×1
+- The XSF · ×1
+- Transport Layer Security · ×1
+- Twisted Words · ×1
+- Ubiety XMPP Core · ×1
+- University of Strasbourg · ×1
+- Uses Instant Messaging · ×1
+- V&V Messenger · ×1
+- Virtual Global Taskforce · ×1
+- Waher Networking · ×1
+- Wear OS · ×1
+- Web 2.0 · ×1
+- White-label services Ning · ×1
+- Wikimedia list of conference platforms · ×1
+- Windows Messenger service · ×1
+- XEP-0030 · ×1
+- XEP-0045 · ×1
+- XEP-0048 · ×1
+- XEP-0049 · ×1
+- XEP-0054 · ×1
+- XEP-0066 · ×1
+- XEP-0077 · ×1
+- XEP-0084 · ×1
+- XEP-0085 · ×1
+- XEP-0115 · ×1
+- XEP-0124 · ×1
+- XEP-0153 · ×1
+- XEP-0156 · ×1
+- XEP-0157 · ×1
+- XEP-0163 · ×1
+- XEP-0167 · ×1
+- XEP-0176 · ×1
+- XEP-0184 · ×1
+- XEP-0191 · ×1
+- XEP-0198 · ×1
+- XEP-0206 · ×1
+- XEP-0215 · ×1
+- XEP-0223 · ×1
+- XEP-0225 · ×1
+- XEP-0245 · ×1
+- XEP-0249 · ×1
+- XEP-0261 · ×1
+- XEP-0280 · ×1
+- XEP-0286 · ×1
+- XEP-0293 · ×1
+- XEP-0294 · ×1
+- XEP-0308 · ×1
+- XEP-0313 · ×1
+- XEP-0320 · ×1
+- XEP-0333 · ×1
+- XEP-0338 · ×1
+- XEP-0339 · ×1
+- XEP-0352 · ×1
+- XEP-0353 · ×1
+- XEP-0357 · ×1
+- XEP-0363 · ×1
+- XEP-0368 · ×1
+- XEP-0369 · ×1
+- XEP-0374 · ×1
+- XEP-0379 · ×1
+- XEP-0380 · ×1
+- XEP-0385 · ×1
+- XEP-0386 · ×1
+- XEP-0390 · ×1
+- XEP-0392 · ×1
+- XEP-0393 · ×1
+- XEP-0397 · ×1
+- XEP-0398 · ×1
+- XEP-0402 · ×1
+- XEP-0409 · ×1
+- XEP-0410 · ×1
+- XEP-0411 · ×1
+- XEP-0420 · ×1
+- XEP-0424 · ×1
+- XEP-0425 · ×1
+- XEP-0433 · ×1
+- XEP-0445 · ×1
+- XEP-0455 · ×1
+- XEP-0459 · ×1
+- XMPP Network Graph · ×1
+- XMPP Software · ×1
+- XMPP Standards Foundation · ×1
+- XMPP Status Checker · ×1
+- XMPP-FTW · ×1
+- Xabber [ 53 ] [ 54 ] [ 55 ] · ×1
+- Yik Yak · ×1
+- Zephyr Notification Service · ×1
+- Zoom Video Communications · ×1
+- active users · ×1
+- advertisement targeting · ×1
+- adware · ×1
+- aioxmpp · ×1
+- alt-tech · ×1
+- anobii · ×1
+- another.im · ×1
+- anti-vaccine movement · ×1
+- app · ×1
+- application · ×1
+- application layer · ×1
+- application software · ×1
+- applications · ×1
+- apps · ×1
+- article "Comparison of XMPP clients" is from Wikipedia · ×1
+- automatic translation · ×1
+- backend · ×1
+- bandwidth · ×1
+- beta · ×1
+- beta testing cycle · ×1
+- better source needed · ×1
+- broadcast · ×1
+- browser · ×1
+- browser extension · ×1
+- call forwarding · ×1
+- call screening · ×1
+- camera-equipped handsets · ×1
+- cellular · ×1
+- cellular networks · ×1
+- cellular telephone number · ×1
+- channels · ×1
+- chat · ×1
+- chat and data transfer · ×1
+- chatbots · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- client · ×1
+- client software · ×1
+- client-server · ×1
+- closed captioning · ×1
+- cloud · ×1
+- cloud computing · ×1
+- codec · ×1
+- collaboration · ×1
+- color-coding · ×1
+- comic · ×1
+- commercial software · ×1
+- communication protocol · ×1
+- communication protocols · ×1
+- communication software · ×1
+- communication within organizations · ×1
+- comparison · ×1
+- compatibility layers · ×1
+- computers · ×1
+- confidentiality · ×1
+- conspiracy theorists · ×1
+- contact list · ×1
+- conversation threading · ×1
+- conversation-level · ×1
+- cookies · ×1
+- court order · ×1
+- cross platform · ×1
+- cross-platform · ×1
+- daily active users · ×1
+- data retention · ×1
+- dating websites · ×1
+- decentralized · ×1
+- decentralized social networking · ×1
+- denial-of-service attacks · ×1
+- desktop · ×1
+- desktop sharing · ×1
+- desktops · ×1
+- digital wallet · ×1
+- direct marketing · ×1
+- display · ×1
+- dm3 · ×1
+- dojox.xmpp · ×1
+- domain · ×1
+- double ratchet encryption · ×1
+- dynamic list · ×1
+- eM Client · ×1
+- eavesdropping · ×1
+- electronic devices · ×1
+- email · ×1
+- email addresses · ×1
+- emergencies · ×1
+- emergency numbers · ×1
+- emoji · ×1
+- emojis · ×1
+- emoticons · ×1
+- emulators · ×1
+- encrypted · ×1
+- end-to-end encrypted · ×1
+- end-to-end encryption · ×1
+- ephemeral · ×1
+- esports · ×1
+- exchange · ×1
+- expanding it · ×1
+- extensible · ×1
+- fact-check · ×1
+- failed verification · ×1
+- federated · ×1
+- file sharing · ×1
+- file transfer · ×1
+- filters · ×1
+- fire alarm · ×1
+- flat design · ×1
+- frabjous · ×1
+- free and open-source · ×1
+- free and open-source software · ×1
+- free/open source · ×1
+- freemium · ×1
+- freeware · ×1
+- gaming · ×1
+- go-sendxmpp · ×1
+- graphical user interface · ×1
+- group communication · ×1
+- guide · ×1
+- hackint · ×1
+- hardware as a service · ×1
+- header · ×1
+- here · ×1
+- hi5 · ×1
+- high definition · ×1
+- hostname · ×1
+- https://arewep2pyet.com/ · ×1
+- hyperlinks · ×1
+- hyperlocal · ×1
+- iOS 12 · ×1
+- iOS 18 · ×1
+- iOS 4 · ×1
+- iOS 7 · ×1
+- images · ×1
+- improve it · ×1
+- in-app purchases · ×1
+- inline citations · ×1
+- instant communications · ×1
+- instant messages · ×1
+- instant messaging · ×1
+- interactive whiteboard · ×1
+- interoperability · ×1
+- interoperable · ×1
+- irssi-xmpp · ×1
+- jabberd 1.x · ×1
+- jabberd 2.x · ×1
+- keynote speech · ×1
+- laptop · ×1
+- laptops · ×1
+- libpurple · ×1
+- like · ×1
+- linguistics · ×1
+- list · ×1
+- live tweeting · ×1
+- local area network · ×1
+- meet.jit.si · ×1
+- message-oriented middleware · ×1
+- messaging · ×1
+- messaging app · ×1
+- messaging apps · ×1
+- messaging service · ×1
+- messenger service · ×1
+- mewe · ×1
+- micro.blog · ×1
+- misinformation · ×1
+- mobile app · ×1
+- mobile apps · ×1
+- mobile device · ×1
+- mobile devices · ×1
+- mobile network operators · ×1
+- mobile number · ×1
+- mobile payment · ×1
+- mobile phone · ×1
+- mobile phones · ×1
+- mobile version · ×1
+- monthly active users · ×1
+- multicast · ×1
+- multimedia · ×1
+- multiprotocol instant messaging · ×1
+- naim · ×1
+- near real-time · ×1
+- needs update · ×1
+- needs update? · ×1
+- neighborhoods · ×1
+- neural network · ×1
+- news · ×1
+- one time password · ×1
+- one-time passwords · ×1
+- online chat · ×1
+- online identity · ×1
+- open standard · ×1
+- open systems · ×1
+- operating systems · ×1
+- or proprietary · ×1
+- original research · ×1
+- over-the-top · ×1
+- peer-to-peer · ×1
+- personal computers · ×1
+- photographs · ×1
+- point-to-point · ×1
+- political advertising · ×1
+- presence information · ×1
+- presentations · ×1
+- privacy settings · ×1
+- private messages · ×1
+- productivity · ×1
+- proof-of-work · ×1
+- proprietary · ×1
+- proxy server · ×1
+- push technology · ×1
+- radio telegraphy · ×1
+- rcirc · ×1
+- real life · ×1
+- real-time collaborative editing · ×1
+- real-time text · ×1
+- relate · ×1
+- reliably sourced · ×1
+- screen sharing · ×1
+- screenshots · ×1
+- secure communication · ×1
+- service mark · ×1
+- session identifier · ×1
+- session-tracking · ×1
+- skins · ×1
+- slideshow · ×1
+- slixmpp · ×1
+- smart grid · ×1
+- smartphone · ×1
+- smartphones · ×1
+- social media · ×1
+- social movements · ×1
+- social networking · ×1
+- social networking service · ×1
+- social networking services · ×1
+- social networking sites · ×1
+- social relationships · ×1
+- software · ×1
+- software application · ×1
+- software license · ×1
+- source code · ×1
+- speech recognition · ×1
+- spreadsheets · ×1
+- standardized · ×1
+- stickers · ×1
+- stravaganza · ×1
+- submit a pull request! · ×1
+- subscribing · ×1
+- synthesis · ×1
+- tablet computers · ×1
+- talk page · ×1
+- tbh · ×1
+- telephone · ×1
+- telephone calls · ×1
+- telephone numbers · ×1
+- text · ×1
+- text messages · ×1
+- text messaging · ×1
+- texts · ×1
+- tribe.net · ×1
+- tvtag · ×1
+- underground · ×1
+- user interface · ×1
+- user-interface · ×1
+- username · ×1
+- v4 · ×1
+- v6 · ×1
+- verifiably mention · ×1
+- verified accounts · ×1
+- verifying · ×1
+- video · ×1
+- video calling · ×1
+- video calls · ×1
+- video chat · ×1
+- video chatting · ×1
+- video conference calls · ×1
+- video conferencing · ×1
+- video hosting service · ×1
+- video messaging · ×1
+- video on demand · ×1
+- video-communication service · ×1
+- videotelephony · ×1
+- voice · ×1
+- voice calls · ×1
+- voice messages · ×1
+- voice transcription · ×1
+- voicemail · ×1
+- walkie talkie · ×1
+- web browser · ×1
+- web conferencing · ×1
+- web portal · ×1
+- website links · ×1
+- why? · ×1
+- widgets · ×1
+- working group · ×1
+- xmpp-client · ×1
+- yaxim · ×1
+- yaxim [ 17 ] · ×1
+

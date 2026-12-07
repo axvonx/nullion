@@ -1,0 +1,392 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## consensus-protocol · Name a consensus protocol
+- 10.1137/S0097539796307698 · ×1
+- Abd-El-Malek et al · ×1
+- Abraham et al. [ 28 ] · ×1
+- Acceptors can accept multiple values · ×1
+- Agbo et al · ×1
+- Aguilera and Toueg · ×1
+- Amir et al · ×1
+- Androulaki et al · ×1
+- Apache Cassandra · ×1
+- Apache ZooKeeper · ×1
+- Arun et al · ×1
+- Atomic Broadcast · ×1
+- Attiya and Welch · ×1
+- Aublin et al · ×1
+- Ayub Khan et al · ×1
+- BEAT0 · ×1
+- BEAT1 · ×1
+- BEAT2 · ×1
+- BEAT3 · ×1
+- BEAT4 · ×1
+- Bach et al · ×1
+- Back to Abstract · ×1
+- Baek and Zheng · ×1
+- Bano et al · ×1
+- Basha et al · ×1
+- Baudet et al · ×1
+- Ben-Or and El-Yaniv · ×1
+- Ben-Or et al · ×1
+- Ben-Or’s Randomized Consensus · ×1
+- Ben-Or’s binary consensus · ×1
+- Bessani et al · ×1
+- Bezerra et al · ×1
+- Bracha and Toueg · ×1
+- Bracha’s RBC · ×1
+- Bracha’s Reliable Broadcast · ×1
+- Buchman et al · ×1
+- Buser et al · ×1
+- Buterin and Griffith · ×1
+- Byzantine Agreement / Broadcast · ×1
+- Byzantine Agreement Made Trivial [ 29 ] [ 30 ] · ×1
+- Byzantine Generals problem · ×1
+- Byzantine agreement · ×1
+- Byzantine failure · ×1
+- Byzantine failures · ×1
+- Cachin and Poritz · ×1
+- Cachin and Vukolić · ×1
+- Cachin et al · ×1
+- Cao et al · ×1
+- Castro and Liskov · ×1
+- Castro et al · ×1
+- Cerdeira et al · ×1
+- Chandra and Toueg · ×1
+- Chandra–Toueg consensus algorithm · ×1
+- Chang et al · ×1
+- Chockler et al · ×1
+- Chun et al · ×1
+- Clement et al · ×1
+- Cloutier et al · ×1
+- Consensus number · ×1
+- Correia et al · ×1
+- Cowling et al · ×1
+- Crain et al · ×1
+- Daian et al · ×1
+- Danezis et al · ×1
+- David.Flynn@glasgow.ac.uk · ×1
+- Decker et al · ×1
+- Ding and Schmidt · ×1
+- Distler et al · ×1
+- Dolev and Strong · ×1
+- Dolev et al · ×1
+- Dolev et al. [ 23 ] · ×1
+- Dolev-Strong [ 2 ] · ×1
+- Dorri et al · ×1
+- Doudou et al · ×1
+- Download PDF · ×1
+- Duan et al · ×1
+- Dwork et al · ×1
+- Eischer and Distler · ×1
+- Fan et al · ×1
+- Fei et al · ×1
+- Feldman-Micali [ 24 ] · ×1
+- Feng et al · ×1
+- Fernández-Caramés and Fraga-Lamas · ×1
+- Fischer et al · ×1
+- Gai et al · ×1
+- Gangwal et al · ×1
+- Gao et al · ×1
+- Garay et al · ×1
+- Gilad et al · ×1
+- Google Analytics · ×1
+- Guan et al · ×1
+- Guerraoui et al · ×1
+- Gueta et al · ×1
+- Guo et al · ×1
+- Gupta et al · ×1
+- Han et al · ×1
+- Hendricks et al · ×1
+- Herlihy and Wing · ×1
+- HoneyBadger [ 27 ] · ×1
+- Hong et al · ×1
+- Hoyme and Driscoll · ×1
+- Huang et al · ×1
+- Huo et al · ×1
+- IBM SAN Volume Controller · ×1
+- ISBN · ×1
+- Interactive Consistency · ×1
+- JSTOR · ×1
+- Johnson and Thomas · ×1
+- Kapitza et al · ×1
+- Kapritsos et al · ×1
+- Karlsson et al · ×1
+- Keidar et al · ×1
+- Kelkar et al · ×1
+- Kihlstrom et al · ×1
+- King and Saia · ×1
+- Kogias et al · ×1
+- Kokoris-Kogias et al · ×1
+- Kong et al · ×1
+- Kopetz and Grunsteidl · ×1
+- Kotla and Dahlin · ×1
+- Kotla et al · ×1
+- Kwak et al · ×1
+- L A T E xml · ×1
+- LAMPORT et al · ×1
+- Lamport et al · ×1
+- Learn how and when to remove this message · ×1
+- Lewenberg et al · ×1
+- Li and Mazieres · ×1
+- Li et al · ×1
+- Liu et al · ×1
+- Lynch and Fischer · ×1
+- MacWilliams and Sloane · ×1
+- Malkhi and Reiter · ×1
+- Mamun et al · ×1
+- Message types · ×1
+- Messages may be lost · ×1
+- Micali et al · ×1
+- Michael J. Fischer · ×1
+- Miller et al · ×1
+- Milosevic et al · ×1
+- Moraru et al · ×1
+- Mostefaoui et al · ×1
+- Motepalli and Jacobsen · ×1
+- NAK · ×1
+- Nadini et al · ×1
+- Natanelov et al · ×1
+- Natoli et al · ×1
+- Nazer and Gastpar · ×1
+- Neiheiser et al · ×1
+- Nguyen et al · ×1
+- Ongaro and Ousterhout · ×1
+- Operational Status · ×1
+- Overbeck and Sendrier · ×1
+- Owicki and Gries · ×1
+- Owicki and Lamport · ×1
+- PBFT [ 26 ] · ×1
+- Panait and Luke · ×1
+- Paxos consensus algorithm · ×1
+- Paxos" computer science · ×1
+- Pease et al · ×1
+- Pease-Shostak-Lamport [ 10 ] · ×1
+- Pedone et al · ×1
+- Peterson and Fischer · ×1
+- Plank and Greenan · ×1
+- Poon and Dryja · ×1
+- Processors can send messages to any other processor · ×1
+- Processors may experience failures · ×1
+- Public Key Infrastructure · ×1
+- Qu et al · ×1
+- Quantum Byzantine agreement · ×1
+- Queiroz et al · ×1
+- RDMA · ×1
+- Reiter and Birman · ×1
+- Review Paper · ×1
+- S2CID · ×1
+- SIAM Journal on Computing · ×1
+- Santana and Albareda · ×1
+- Sapirshtein et al · ×1
+- Serafini et al · ×1
+- Shamis et al · ×1
+- Shapiro et al · ×1
+- Shoup and Gennaro · ×1
+- Siewiorek and Narasimhan · ×1
+- Skip to main content · ×1
+- Sompolinsky and Zohar · ×1
+- Song et al · ×1
+- Spiegelman et al · ×1
+- Stathakopoulou et al · ×1
+- Sukhodolskiy and Zapechnikov · ×1
+- Terminating Reliable Broadcast · ×1
+- Tessler et al · ×1
+- Thakkar et al · ×1
+- The Grand Comparison Table · ×1
+- The Jepsen Reality Check · ×1
+- The Protocols Under Comparison · ×1
+- Total Ordering Protocol · ×1
+- Two generals problem · ×1
+- Two-phase commit protocol · ×1
+- Uniform consensus · ×1
+- Vector consensus · ×1
+- Veronese et al · ×1
+- Walter et al · ×1
+- Wang et al · ×1
+- Wensley et al · ×1
+- Werner et al · ×1
+- What the Papers Claim vs. What You Actually Get · ×1
+- What “Message Complexity” Actually Means in Practice · ×1
+- Why HTML? · ×1
+- Wu et al · ×1
+- XXXXXXX.XXXXXXX · ×1
+- Xiao et al · ×1
+- Xie et al · ×1
+- Xu et al · ×1
+- Yang et al · ×1
+- Yin et al · ×1
+- Zhang and Jacobsen · ×1
+- Zhang et al · ×1
+- Zongyao et al · ×1
+- adding citations to reliable sources · ×1
+- asynchronous system · ×1
+- atomic · ×1
+- atomic broadcasts · ×1
+- barrier to entry · ×1
+- barriers to entry · ×1
+- blockchain · ×1
+- books · ×1
+- checkpoint · ×1
+- chentao.yue@sydney.edu.au · ×1
+- clock synchronization · ×1
+- cloud computing · ×1
+- commit · ×1
+- commutative operations · ×1
+- compare-and-swap · ×1
+- computer science · ×1
+- consensus · ×1
+- control theory · ×1
+- critical sections · ×1
+- cryptocurrency · ×1
+- data structure · ×1
+- database · ×1
+- deterministic algorithm · ×1
+- developer contributions · ×1
+- distributed · ×1
+- distributed computing · ×1
+- distributed ledger · ×1
+- distributed lock service · ×1
+- distributed transaction · ×1
+- doi · ×1
+- etcd · ×1
+- fairness assumptions · ×1
+- fault tolerance · ×1
+- fault-tolerant · ×1
+- fei.pan@mail.utoronto.ca · ×1
+- fetch-and-add · ×1
+- for Healthcare · ×1
+- for mass adoption · ×1
+- further explanation needed · ×1
+- gbcast · ×1
+- gengrui.zhang@mail.utoronto.ca · ×1
+- graph database · ×1
+- h.wu.3@research.gla.ac.uk · ×1
+- hash · ×1
+- https://bitcoin.org/bitcoin.pdf · ×1
+- https://doi.org/10.1016/j.future.2021.04.020 · ×1
+- https://doi.org/10.1016/j.ins.2022.09.028 · ×1
+- https://doi.org/10.1016/j.ipm.2021.102602 · ×1
+- https://doi.org/10.1016/j.is.2021.101862 · ×1
+- https://doi.org/10.1016/j.jii.2022.100389 · ×1
+- https://doi.org/10.1016/j.jnca.2022.103539 · ×1
+- https://doi.org/10.1016/j.sysarc.2022.102720 · ×1
+- https://doi.org/10.1093/comjnl/bxh145 · ×1
+- https://doi.org/10.1109/ACCESS.2022.3141079 · ×1
+- https://doi.org/10.1109/ACCESS.2022.3223370 · ×1
+- https://doi.org/10.1109/COMST.2019.2894727 · ×1
+- https://doi.org/10.1109/COMST.2022.3141490 · ×1
+- https://doi.org/10.1109/DSN.2002.1028897 · ×1
+- https://doi.org/10.1109/DSN.2006.63 · ×1
+- https://doi.org/10.1109/DSN.2014.41 · ×1
+- https://doi.org/10.1109/EDCC.2017.15 · ×1
+- https://doi.org/10.1109/ICBC51069.2021.9461075 · ×1
+- https://doi.org/10.1109/ICDCS.2013.53 · ×1
+- https://doi.org/10.1109/ICDCS.2019.00063 · ×1
+- https://doi.org/10.1109/JIOT.2021.3109313 · ×1
+- https://doi.org/10.1109/JIOT.2022.3200431 · ×1
+- https://doi.org/10.1109/JIOT.2024.3506930 · ×1
+- https://doi.org/10.1109/MNET.2024.3482273 · ×1
+- https://doi.org/10.1109/PROC.1978.11114 · ×1
+- https://doi.org/10.1109/SP.2018.000-5 · ×1
+- https://doi.org/10.1109/SP40000.2020.00061 · ×1
+- https://doi.org/10.1109/SRDS.2009.36 · ×1
+- https://doi.org/10.1109/T-C.1971.223145 · ×1
+- https://doi.org/10.1109/TDSC.2010.70 · ×1
+- https://doi.org/10.1109/TEM.2020.2993413 · ×1
+- https://doi.org/10.1109/TII.2018.2890203 · ×1
+- https://doi.org/10.1109/TMC.2023.3292898 · ×1
+- https://doi.org/10.1109/TPDS.2020.3042392 · ×1
+- https://doi.org/10.1109/TVT.2023.3243995 · ×1
+- https://doi.org/10.1109/TrustCom53373.2021.00136 · ×1
+- https://doi.org/10.1145/1658357.1658358 · ×1
+- https://doi.org/10.1145/1989727.1989732 · ×1
+- https://doi.org/10.1145/2168836.2168866 · ×1
+- https://doi.org/10.1145/277697.277741 · ×1
+- https://doi.org/10.1145/3132747.3132757 · ×1
+- https://doi.org/10.1145/3149.214121 · ×1
+- https://doi.org/10.1145/3243734.3243812 · ×1
+- https://doi.org/10.1145/3293611.3331591 · ×1
+- https://doi.org/10.1145/3409798 · ×1
+- https://doi.org/10.1145/3436728 · ×1
+- https://doi.org/10.1145/3456631 · ×1
+- https://doi.org/10.1145/3465084.3467905 · ×1
+- https://doi.org/10.1145/3477132.3483584 · ×1
+- https://doi.org/10.1145/3492321.3519579 · ×1
+- https://doi.org/10.1145/3548606.3559361 · ×1
+- https://doi.org/10.1145/359545.359563 · ×1
+- https://doi.org/10.1145/78969.78972 · ×1
+- https://doi.org/10.1145/800221.806706 · ×1
+- https://doi.org/10.17487/RFC0677 · ×1
+- https://openidl.org/ · ×1
+- https://polygon.technology/ · ×1
+- https://ripple.com/ · ×1
+- https://www.distributedconsensus.net · ×1
+- https://www.fda.gov/media/168293/download · ×1
+- https://www.hyperledger.org/ · ×1
+- if and only if · ×1
+- improve this section · ×1
+- jacobsen@eecg.toronto.edu · ×1
+- leader election · ×1
+- lease · ×1
+- lei.zhang@glasgow.ac.uk · ×1
+- load balancing · ×1
+- load-link/store-conditional · ×1
+- lockstep protocol · ×1
+- major funders · ×1
+- member institutions · ×1
+- message passing · ×1
+- metadata · ×1
+- michael.dangana@mail.utoronto.ca · ×1
+- models of communication · ×1
+- more citations · ×1
+- multi-agent systems · ×1
+- mutex · ×1
+- new-view · ×1
+- news · ×1
+- newspapers · ×1
+- of Washington · ×1
+- peer-to-peer · ×1
+- pre-prepare · ×1
+- prepare · ×1
+- processes · ×1
+- proof of authority · ×1
+- proof of personhood · ×1
+- proof of space · ×1
+- proof of stake · ×1
+- proof of work · ×1
+- queue · ×1
+- read/write registers · ×1
+- real-time strategy · ×1
+- removed · ×1
+- reply · ×1
+- request · ×1
+- result · ×1
+- round number · ×1
+- safety properties · ×1
+- scholar · ×1
+- shashank.motepalli@mail.utoronto.ca · ×1
+- shiquan.zhang@mail.utoronto.ca · ×1
+- smart power grids · ×1
+- sofia.tijanic@mail.utoronto.ca · ×1
+- software library · ×1
+- stack · ×1
+- state estimation · ×1
+- state machine replication · ×1
+- storage virtualization · ×1
+- swap · ×1
+- test-and-set · ×1
+- the following issues · ×1
+- view the build logs · ×1
+- view-change · ×1
+- view-change-ack · ×1
+- virtual machine · ×1
+- virtually synchronous · ×1
+- wait-freedom · ×1
+- y.fan.3@research.gla.ac.uk · ×1
+- yonghui.li@sydney.edu.au · ×1
+- yunhao.mao@mail.utoronto.ca · ×1
+- • Agreement . Each correct process outputs the same value · ×1
+- • CD1 · ×1
+- • Termination · ×1
+

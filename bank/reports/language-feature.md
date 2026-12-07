@@ -125,3 +125,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/language-feature.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (61): Access modifiers, Advice, Arithmetic shift, Assignment, Autoload, Block, Boxing, Class, Constant, Constructor, Continuations, Continue statement, Control flow, Declaration, Docstring, eval, Expression, fexpr, Flow-sensitive typing, fold, Forward declaration, Function, Higher-order function, Identifier, Include directive, Join point, Keyword, lvalue, Label, Literal, Loop, Map, Metatable, Mixin, Monitor, Operator, Option type, Parameter passing, Postcondition, Precondition, Property, rvalue, Range, Recursion, Reference, Scope, Statement, Subroutine, Tacit programming, Type alias, Type class, Type introspection, Type variable, Type variance, Variable, Variable shadowing, Variable-length array, Variadic function, Zahn's construct, Goal-directed evaluation, String scanning.
+- Folded into an existing answer as an alias (1): Parameterized macro -> preprocessor macro.
+- Rejected to design/inbox-rejected/language-feature.md: 2.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:04 UTC (Sonnet; precision check 8/10, second sample 8/10; flagged (stayed in the Inbox): Typing (Generic bare word; not a distinct named feature (static/dynamic typing are the kinds). Also overlaps with Type safety and typing discipline entries.); Object-capability model (Real, but it is a security model rather than a language feature in itself; though listed in the Rosetta comparison table, it is a neighbouring-domain concept. Specialist tier otherwise fits.); Imperative programming (A programming paradigm rather than a language feature or construct; listed on Rosetta Code table as a paradigm column, so out of scope for the prompt.); Implicitly typed lambda expression (Rosetta Code's Typing/Expression/Implicit is a category page about implicit typing of expressions, not a named lambda feature; the answer is a rephrased description. Implicit typing or lambda expression would be the real names.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/language-feature.md: 12.
+- Left for you in the Inbox: 72 (72 unsure, 0 titles to name, 0 clash with a tiered name).

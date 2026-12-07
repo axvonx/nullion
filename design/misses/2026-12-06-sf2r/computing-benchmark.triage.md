@@ -1,0 +1,491 @@
+# Missed-guess triage: computing-benchmark.md (2026-12-07)
+
+## computing-benchmark · Name a computing benchmark
+
+- A/B testing (×1): not an answer: A testing method, not a benchmark program or tool.
+- ACID (×1): not an answer: A database transaction property, not a benchmark.
+- AI Assistant (×1): not an answer: A generic product category, not a benchmark.
+- AI agent benchmark (×1): not an answer: A generic category, not a named benchmark.
+- AI-Benchmark (×1): **to the Inbox** as AI-Benchmark (race): A named AI performance benchmark for mobile devices from ETH Zurich.
+- ALU (×1): not an answer: An arithmetic logic unit, a hardware component, not a benchmark.
+- API testing (×1): not an answer: A generic testing category, not a named tool or benchmark.
+- ARM (×1): not an answer: A processor architecture, not a benchmark.
+- About (×1): not an answer: Not a benchmark.
+- Acceptance testing (×1): not an answer: A generic testing category, not a benchmark.
+- Actions (×1): not an answer: Not a benchmark.
+- Actions CI/CD and automation (×1): not an answer: A generic category, not a benchmark.
+- Activity (×1): not an answer: Not a benchmark.
+- Adjusted Peak Performance (×1): not an answer: A performance metric term, not a named benchmark program or tool.
+- Algorithmic qubits (×1): not an answer: A quantum performance metric, not a named benchmark.
+- All Features (×1): not an answer: Not a benchmark.
+- All Plugins (×1): not an answer: Not a benchmark.
+- All-pairs testing (×1): not an answer: A test-design technique, not a benchmark.
+- Artillery (×1): **to the Inbox** as Artillery (leak): A named load-testing tool for measuring service performance.
+- Athlon XP (×1): not an answer: A CPU product line, not a benchmark.
+- Ault (×1): not an answer: Not a recognized benchmark.
+- Average CPU power (×1): not an answer: A generic measurement, not a named benchmark.
+- BASIC (×1): not an answer: A programming language, not a benchmark.
+- BRL-CAD (×1): **to the Inbox** as BRL-CAD (race): A CAD system that includes a built-in named benchmark suite.
+- BSS Random Access benchmark (×1): not an answer: Not a recognized named benchmark; the known one is HPCC RandomAccess.
+- BTDi (×1): not an answer: Not a recognised computing benchmark or benchmarking tool.
+- Batch computing (×1): not an answer: A general processing style, not a named benchmark or tool.
+- Benchmark (×1): not an answer: A generic term, not a named benchmark program or tool.
+- Benchmark" computing (×1): not an answer: Malformed phrase, not a named benchmark.
+- Benchmarking (×1): not an answer: A generic activity, not a named benchmark or tool.
+- Benchmarks (×1): not an answer: A generic plural, not a named benchmark or tool.
+- BitNet CPU (×1): not an answer: Not a benchmark; it is a hardware or model concept.
+- Black-box testing (×1): not an answer: A testing technique, not a named benchmark or tool.
+- Black-box testing All-pairs testing (×1): not an answer: Testing techniques, not a named benchmark or tool.
+- BlazeMeter (×1): **to the Inbox** as BlazeMeter (leak): A well-known load-testing tool used to measure service performance.
+- Blog (×1): not an answer: A web publishing format, not a benchmark.
+- BogoMips (×1): not an answer: A Linux kernel timing calibration figure, not a named benchmark program or suite.
+- Branches (×1): not an answer: A version-control or code-structure term, not a benchmark.
+- BreakingPoint Systems (×1): not an answer: A company name, not a benchmark program or tool itself.
+- Browser speed test (×1): not an answer: A generic category, not a named benchmark.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A CI/CD product category, not a benchmark.
+- Build Build with Copilot (×1): not an answer: Not a benchmark; a development-assistant phrase.
+- Build with Copilot (×1): not an answer: Not a benchmark; a development-assistant phrase.
+- Business insights (×1): not an answer: A business analytics concept, not a benchmark.
+- Businesses By Stage Enterprises (×1): not an answer: A business-classification phrase, not a benchmark.
+- By Industry Healthcare (×1): not an answer: A market-sector phrase, not a benchmark.
+- CC0-1.0 license (×1): not an answer: A software licence, not a benchmark.
+- COSBench (×1): **to the Inbox** as COSBench (heisenbug): A cloud object storage benchmarking tool originally from Intel.
+- CPU (×1): not an answer: A hardware component, not a benchmark.
+- CPU design (×1): not an answer: A hardware engineering topic, not a benchmark.
+- CPU power dissipation (×1): not an answer: A hardware power metric, not a benchmark program, suite, or tool.
+- CacheBench (×1): **to the Inbox** as CacheBench (race): A real memory-hierarchy benchmark program for measuring cache and memory bandwidth performance.
+- Careers (×1): not an answer: A website section, not a benchmark.
+- Cassandra Stress (×1): **to the Inbox** as cassandra-stress (race): A real load-testing tool bundled with Apache Cassandra for measuring database performance.
+- Certifications (×1): not an answer: Credentials, not a benchmark.
+- Changelog (×1): not an answer: A release-notes document, not a benchmark.
+- Chromium browser (×1): not an answer: A web browser, not a benchmark, though browsers are often benchmarked.
+- Code (×1): not an answer: Too generic to name a benchmark.
+- Code Quality Quality analysis (×1): not an answer: A code-analysis feature category, not a benchmark.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A security-scanning feature, not a benchmark.
+- Codespaces Cloud development environments (×1): not an answer: A cloud development product, not a benchmark.
+- Collective Knowledge (×1): not an answer: A workflow framework for reproducible experiments; it is unclear whether it counts as a benchmarking tool.
+- Command-line tool (×1): not an answer: A generic category, not a named benchmark.
+- Community (×1): not an answer: A social space, not a benchmark.
+- Community Forum (×1): not an answer: A discussion forum, not a benchmark.
+- Company (×1): not an answer: An organisation, not a benchmark.
+- Company About (×1): not an answer: A website page, not a benchmark.
+- Compatibility testing (×1): not an answer: A testing category, not a named benchmark tool.
+- Compilers (×1): not an answer: A category of software, not a benchmark.
+- Computational Intensive Workload (×1): not an answer: A generic description of a workload, not a named benchmark.
+- Compute Benchmarks (×1): **to the Inbox** as Compute Benchmarks (heisenbug): Intel's compute-benchmarks is a real benchmark suite for oneAPI and SYCL performance, though the name is generic.
+- Computer memory (×1): not an answer: A hardware component, not a benchmark.
+- Computer system (×1): not an answer: Too generic to name a benchmark.
+- Concepts (×1): not an answer: Too generic to name a benchmark.
+- Concolic testing (×1): not an answer: A testing technique, not a benchmark.
+- Concurrent testing (×1): not an answer: A generic testing approach, not a named benchmark program, suite, or tool.
+- Conformance testing (×1): not an answer: A generic testing category that checks standards compliance, not a performance benchmark.
+- Contact (×1): not an answer: A generic word, not a benchmark.
+- Continuous testing (×1): not an answer: A generic DevOps practice, not a named benchmark.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub product marketing phrase, not a benchmark.
+- CoreMark®-PRO (×1): **to the Inbox** as CoreMark-PRO (leak): EEMBC's CoreMark-PRO is a named processor benchmark suite, the successor to CoreMark.
+- Cost-effectiveness (×1): not an answer: A general concept, not a benchmark.
+- Cryptography (×1): not an answer: A field of study, not a benchmark.
+- Curl-loader (×1): **to the Inbox** as curl-loader (race): curl-loader is an open-source HTTP load-testing tool built on libcurl.
+- Custom properties (×1): not an answer: A CSS feature, not a benchmark.
+- Customer Stories (×1): not an answer: A marketing web page section, not a benchmark.
+- Customer support (×1): not an answer: A service function, not a benchmark.
+- Customize Copilot (×1): not an answer: A product feature instruction, not a benchmark.
+- Cycles per byte (×1): not an answer: A performance metric unit, not a named benchmark program or tool.
+- DEISA Benchmark Suite (×1): **to the Inbox** as DEISA Benchmark Suite (heisenbug): The DEISA Benchmark Suite was a European HPC benchmark suite for measuring supercomputing performance.
+- Data center infrastructure efficiency (×1): not an answer: A facility efficiency concept, such as PUE, not a benchmark program or tool.
+- Data-driven testing (×1): not an answer: A generic test design technique, not a named benchmark.
+- Database transactions (×1): not an answer: A database concept, not a benchmark.
+- Datadog (×1): not an answer: A monitoring service, not a benchmarking or load-testing tool.
+- DeepSparse Benchmark (×1): **to the Inbox** as DeepSparse Benchmark (race): Neural Magic's DeepSparse includes a benchmarking tool for measuring model inference performance.
+- Destructive testing (×1): not an answer: A generic testing approach, not a named benchmark.
+- Developer articles (×1): not an answer: A web content category, not a benchmark.
+- Developers Learn Documentation (×1): not an answer: A documentation section name, not a benchmark.
+- Development testing (×1): not an answer: A generic phase of testing, not a named benchmark.
+- Differential testing (×1): not an answer: A generic testing technique, not a benchmark.
+- Digital signal processor (×1): not an answer: A type of hardware, not a benchmark.
+- Do not share my personal information (×1): not an answer: A privacy phrase unrelated to benchmarks.
+- Docs (×1): not an answer: A generic word for documentation, not a benchmark.
+- Documentation (×1): not an answer: A generic word, not a benchmark.
+- Downloads (×1): not an answer: A website section, not a benchmark.
+- DxOMark (×1): not an answer: A camera-rating platform, not clearly a computing benchmark.
+- Dynamic program analysis (×1): not an answer: A testing technique, not a named benchmark or tool.
+- Eco benchmark (×1): not an answer: No recognised named benchmark by this name.
+- Embedded Microprocessor Benchmark Consortium (×1): not an answer: It names the organisation (EEMBC), not a benchmark program or suite.
+- Energy consumption (×1): not an answer: A measured quantity, not a named benchmark.
+- Enterprises (×1): not an answer: A generic word, not a benchmark.
+- Epoch Capabilities Index (×1): **to the Inbox** as Epoch Capabilities Index (race): A named composite AI benchmark index published by Epoch AI.
+- Equity (×1): not an answer: A financial term, not a benchmark.
+- Evaluate GitHub Why GitHub (×1): not an answer: A GitHub marketing navigation phrase, not a benchmark.
+- Events (×1): not an answer: A generic word, not a benchmark.
+- Events & webinars (×1): not an answer: A website section, not a benchmark.
+- Exploratory testing (×1): not an answer: A testing approach, not a named benchmark or tool.
+- Explore Trending repos (×1): not an answer: A GitHub navigation phrase, not a benchmark.
+- FLOPS (×1): not an answer: A unit of measurement, not a named benchmark.
+- Figure of merit (×1): not an answer: A general concept, not a named benchmark.
+- Filesystems (×1): not an answer: A general topic, not a benchmark.
+- Filesystems and storage (×1): not an answer: A general topic, not a benchmark.
+- FinanceBench (×1): **to the Inbox** as FinanceBench (race): A named benchmark for evaluating language models on financial question answering.
+- Financial services (×1): not an answer: An industry category, not a benchmark.
+- Floating point operations per second (×1): not an answer: The expansion of the FLOPS unit, not a named benchmark.
+- Floating-point unit (×1): not an answer: A hardware component, not a benchmark program, suite, or tool.
+- Free software (×1): not an answer: A licensing concept, not a benchmark.
+- Futuremark (×1): not an answer: A company that makes benchmarks, not a named benchmark program or suite itself.
+- Fuzz testing (×1): not an answer: A testing technique for finding bugs, not a benchmark.
+- Getting Help (×1): not an answer: Not a computing benchmark.
+- Giga-updates per second (×1): not an answer: A performance unit (GUPS), not a named benchmark.
+- GitHub (×1): not an answer: A code hosting platform, not a benchmark.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A security product, not a benchmark.
+- GitHub Repository hosting (×1): not an answer: A hosting service, not a benchmark.
+- GitHub Sponsors (×1): not an answer: A funding feature, not a benchmark.
+- GitHub Status (×1): not an answer: A service status page, not a benchmark.
+- Google Cloud (×1): not an answer: A cloud platform, not a benchmark.
+- Gosbench (×1): **to the Inbox** as Gosbench (heisenbug): A real open-source benchmarking tool for S3 and Ceph storage.
+- Government (×1): not an answer: Not a computing benchmark.
+- Grafana Cloud (×1): not an answer: A monitoring service, not a benchmark.
+- Graphical user interface testing (×1): not an answer: A testing category, not a named benchmark or tool.
+- Graphics processing unit (×1): not an answer: A hardware component, not a benchmark.
+- Green Power Usage Effectiveness (×1): not an answer: A data-centre efficiency metric, not a benchmark.
+- Grey-box testing (×1): not an answer: A testing approach, not a benchmark.
+- HABU equivalent (×1): not an answer: Not a recognised benchmark name; unsure.
+- HPC Challenge Random Memory Access (×1): **to the Inbox** as HPC Challenge RandomAccess (race): RandomAccess is a named component test of the HPC Challenge benchmark suite.
+- Hashrate (×1): not an answer: A mining performance metric, not a named benchmark.
+- Headspin (×1): not an answer: A mobile app testing platform, not a benchmark.
+- Healthcare (×1): not an answer: Not a computing benchmark.
+- I/O benchmarks (×1): not an answer: A generic category, not a named benchmark.
+- ICOMP (×1): not an answer: ICOMP is an information-theoretic model selection criterion, not a benchmark.
+- IOPS (×1): not an answer: IOPS is a unit of measurement, not a named benchmark program or tool.
+- ISBN (×1): not an answer: ISBN is a book identifier standard.
+- ISSN (×1): not an answer: ISSN is a serial publication identifier standard.
+- Input/output (×1): not an answer: Input/output is a general concept, not a named benchmark.
+- Insights (×1): not an answer: Insights is a generic word, not a benchmark.
+- Installation testing (×1): not an answer: Installation testing is a category of software testing, not a named benchmark or tool.
+- Integer (×1): not an answer: Integer is a data type, not a benchmark.
+- Integration testing (×1): not an answer: Integration testing is a general testing category, not a named benchmark or tool.
+- Integrations (×1): not an answer: Integrations is a generic word, not a benchmark.
+- InvokeAI Benchmark (×1): not an answer: I am unsure a named InvokeAI benchmark exists, so I do not count it.
+- Ioblazer (×1): **to the Inbox** as Ioblazer (heisenbug): Ioblazer is a real storage I/O benchmarking tool, but very few players would know it.
+- Issues (×1): not an answer: Issues is a generic word, such as tracker items, not a benchmark.
+- Issues 1 (×1): not an answer: Issues 1 is not a benchmark.
+- JSTOR (×1): not an answer: JSTOR is a digital academic library, not a benchmark.
+- Java (×1): not an answer: Java is a programming language, not a benchmark.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not a benchmark.
+- JavaScript engine (×1): not an answer: A JavaScript engine is software being benchmarked, not a benchmark itself.
+- Kernel contains key codes (×1): not an answer: This is not a benchmark.
+- Kubernetes (×1): not an answer: Kubernetes is a container orchestration system, not a benchmark tool.
+- LAMMPS Benchmarks (×1): **to the Inbox** as LAMMPS Benchmarks (heisenbug): LAMMPS ships a named benchmark suite of standard input scripts for measuring simulation performance, but it is obscure to most players.
+- LAPACK (×1): not an answer: LAPACK is a linear algebra library, not a benchmark.
+- LICENSE (×1): not an answer: LICENSE is a file name, not a benchmark.
+- Language model benchmark (×1): not an answer: This is a generic category, not a named benchmark.
+- Large Text Compression Benchmark (×1): **to the Inbox** as Large Text Compression Benchmark (race): This is a real, named compression benchmark maintained by Matt Mahoney, but few players would think of it.
+- Learn (×1): not an answer: A common word, not a benchmark.
+- Learn how and when to remove these messages (×1): not an answer: Cookie-banner text, not a benchmark.
+- Learn how and when to remove this message (×1): not an answer: Cookie-banner text, not a benchmark.
+- Learn more (×1): not an answer: Web link text, not a benchmark.
+- Linux (×1): not an answer: An operating system family, not a benchmark.
+- Linux kernel (×1): not an answer: An operating system kernel, not a benchmark.
+- List of web browser performance tests (×1): not an answer: A generic category or article title, not a named benchmark.
+- Load testing (×1): not an answer: A practice, not a named tool or suite.
+- LoadNinja (×1): **to the Inbox** as LoadNinja (race): A real browser-based load-testing tool from SmartBear, though fairly obscure.
+- LoadRunner (×1): **to the Inbox** as LoadRunner (npe): A well-known, real load-testing tool from OpenText (formerly HP/Micro Focus).
+- LoadView (×1): **to the Inbox** as LoadView (race): A real cloud load-testing service from Dotcom-Monitor, rarely thought of.
+- Log Management (×1): not an answer: A general practice area, not a benchmark.
+- Lossless compression benchmarks (×1): not an answer: A generic category, not a named benchmark.
+- MIPS (×1): not an answer: A performance metric (millions of instructions per second), not a named benchmark program or tool.
+- MIT license (×1): not an answer: A software license, not a benchmark.
+- Manage cookies (×1): not an answer: Web interface text, not a benchmark.
+- Manual testing (×1): not an answer: A testing practice, not a benchmark tool.
+- Manufacturing (×1): not an answer: An industry, not a benchmark.
+- Massive Text Embedding Benchmark (×1): **to the Inbox** as MTEB (race): A real named benchmark suite for text embedding models, known mainly in ML circles.
+- Memaccesstest (×1): not an answer: Not a benchmark I can confidently identify.
+- Microsoft Azure (×1): not an answer: A cloud platform, not a benchmark.
+- Mixbench (×1): **to the Inbox** as Mixbench (heisenbug): A real GPU microbenchmark suite measuring compute and memory bandwidth mix, very rarely recalled.
+- Model-based testing (×1): not an answer: A testing technique, not a named benchmark.
+- Motorola 68k (×1): not an answer: A CPU family, not a benchmark.
+- Multicore Association (×1): not an answer: An industry consortium, not a benchmark.
+- Multiuser (×1): not an answer: Describes a multi-user system, not a benchmark or benchmarking tool.
+- Multiuser system (×1): not an answer: A generic system type, not a benchmark.
+- Mutation testing (×1): not an answer: A code-testing technique for checking test quality, not a benchmark.
+- Name (×1): not an answer: Not a benchmark or benchmarking tool.
+- Negative testing (×1): not an answer: A testing approach for invalid inputs, not a benchmark.
+- NeoLoad (×1): **to the Inbox** as NeoLoad (race): A named commercial load-testing tool from Tricentis for measuring application performance.
+- Network (×1): not an answer: A generic term, not a benchmark.
+- New Relic (×1): not an answer: An observability and monitoring platform, not a benchmarking or load-testing tool.
+- Newsroom (×1): not an answer: Not a benchmark or computing tool.
+- NoSQL (×1): not an answer: A category of databases, not a benchmark.
+- Nonprofits (×1): not an answer: Organisations, not a benchmark.
+- Notifications (×1): not an answer: A feature type, not a benchmark.
+- OGRE (×1): not an answer: Object-oriented Graphics Rendering Engine, a rendering engine rather than a benchmark.
+- Open Charge Tester (×1): not an answer: Not a recognised benchmarking or load-testing tool.
+- Open Source (×1): not an answer: A licensing model, not a benchmark.
+- OpenMessaging Benchmark Framework (×1): **to the Inbox** as OpenMessaging Benchmark Framework (heisenbug): A named benchmarking framework for comparing messaging and streaming systems such as Kafka and Pulsar.
+- OpenSTA (×1): not an answer: A static timing analysis tool for circuit design, not a benchmark.
+- Organizations (×1): not an answer: Not a benchmark or computing tool.
+- Orthogonal array testing (×1): not an answer: A test-case design technique, not a benchmark.
+- Our Projects (×1): not an answer: Not a benchmark or computing tool.
+- Overview (×1): not an answer: Not a benchmark or computing tool.
+- PAL (×1): not an answer: Unsure of a benchmark by this name; not a recognised benchmarking tool.
+- PCW benchmarks (×1): not an answer: Unsure whether this is a named, recognised benchmark suite.
+- POV-Ray (×1): not an answer: A ray-tracing renderer, not primarily a benchmark, though it includes a benchmark scene.
+- PageSpeed (×1): **to the Inbox** as PageSpeed Insights (leak): Google's PageSpeed Insights measures the performance of web pages and services.
+- Pair testing (×1): not an answer: A software-development practice, not a benchmark program or tool.
+- Parallel computing (×1): not an answer: A computing concept, not a named benchmark.
+- Partners (×1): not an answer: Not a computing benchmark.
+- Partnerships (×1): not an answer: Not a computing benchmark.
+- Pentium 4 (×1): not an answer: An Intel CPU, not a benchmark.
+- Performance Counter Monitor (×1): not an answer: Intel PCM is a monitoring/profiling tool for hardware counters, not a benchmarking or load-testing tool.
+- Performance Rating (×1): not an answer: A generic term or metric label, not a named benchmark.
+- Performance per watt (×1): not an answer: A efficiency metric, not a benchmark program or tool.
+- Peripherals (×1): not an answer: Hardware devices, not a benchmark.
+- PiFast (×1): **to the Inbox** as PiFast (heisenbug): A freeware program that computes pi to a set number of digits and is used as a CPU benchmark.
+- Platform specific (×1): not an answer: A generic description, not a benchmark.
+- Power usage effectiveness (×1): not an answer: A data-centre efficiency metric, not a benchmark program or tool.
+- PowerPC (×1): not an answer: A processor architecture, not a benchmark.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A support service offering, not a benchmark.
+- Pricing (×1): not an answer: Not a benchmark.
+- Privacy (×1): not an answer: Not a benchmark.
+- Processor (×1): not an answer: A generic hardware term, not a benchmark.
+- Projects (×1): not an answer: Not a benchmark.
+- Proprietary software (×1): not an answer: A software licensing category, not a benchmark.
+- Pull requests 1 (×1): not an answer: Not a benchmark.
+- Pull requests 5 (×1): not an answer: Not a benchmark.
+- PyTorch Benchmarks (×1): **to the Inbox** as TorchBench (race): PyTorch's official benchmark suite, published as the pytorch/benchmark project and known as TorchBench.
+- README (×1): not an answer: A documentation file, not a benchmark.
+- README.md (×1): not an answer: A documentation file, not a benchmark.
+- README.rst (×1): not an answer: A documentation file, not a benchmark.
+- RPE2 (×1): not an answer: I can't confirm RPE2 as a named benchmark, so I treat it as unsure.
+- Radview WebLOAD (×1): **to the Inbox** as RadView WebLOAD (race): WebLOAD is a real commercial load-testing tool from RadView.
+- Random testing (×1): not an answer: This is a testing technique, not a named benchmark program, suite, or tool.
+- Randomized benchmarking (×1): not an answer: This is a quantum gate-fidelity protocol, not a named benchmark program or suite.
+- Readme (×1): not an answer: A README is a documentation file, not a benchmark.
+- Real program word processing software (×1): not an answer: This is not a benchmark and does not name a real instance.
+- Recursion (×1): not an answer: Recursion is a programming technique, not a benchmark.
+- Recursion performance (×1): not an answer: This describes a performance topic, not a named benchmark.
+- Regression testing (×1): not an answer: This is a testing practice, not a named benchmark or tool.
+- Reload (×1): not an answer: I know of no named benchmark or load-testing tool called Reload.
+- Renaissance Benchmark Suite (×1): **to the Inbox** as Renaissance Benchmark Suite (race): Renaissance is a real JVM benchmark suite from academic research.
+- Repeatability (×1): not an answer: This is a property of experiments, not a named benchmark.
+- RepoBench (×1): **to the Inbox** as RepoBench (race): RepoBench is a real published benchmark for evaluating repository-level code models.
+- Report repository (×1): not an answer: This is not a benchmark or a named tool.
+- Resource center (×1): not an answer: This is a generic web or documentation term, not a benchmark.
+- Resources Learn & Connect Documentation (×1): not an answer: This is a website navigation label, not a benchmark.
+- SDET (×1): not an answer: SDET is a job role, not a benchmark.
+- SPEC (×1): **to the Inbox** as SPEC (npe): SPEC CPU is a well-known family of standard computer performance benchmarks from the Standard Performance Evaluation Corporation.
+- SUPS (×1): not an answer: I can't confirm SUPS as a named benchmark, so I treat it as unsure.
+- SWE-bench (×1): **to the Inbox** as SWE-bench (race): SWE-bench is a real benchmark for evaluating software engineering agents on GitHub issues.
+- Scaphandre (×1): not an answer: Scaphandre is an energy-monitoring tool, not a benchmarking or load-testing tool.
+- Scenario testing (×1): not an answer: This is a testing approach, not a named benchmark.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is a product feature description, not a benchmark.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is a product feature description, not a benchmark.
+- Security (×1): not an answer: This is a general topic, not a benchmark.
+- Security and quality (×1): not an answer: A generic quality-assurance phrase, not a benchmark program, suite, or tool.
+- Security testing (×1): not an answer: A category of testing, not a named benchmark or benchmarking tool.
+- See all industries (×1): not an answer: Website navigation text, not a benchmark.
+- Services (×1): not an answer: A generic word, not a benchmark.
+- Skip to content (×1): not an answer: Website accessibility link text, not a benchmark.
+- Small and medium teams (×1): not an answer: A marketing phrase, not a benchmark.
+- Smoke testing (×1): not an answer: A testing practice, not a named benchmark or benchmarking tool.
+- Soak testing (×1): not an answer: A test type (long-duration load test), not a named benchmark or tool.
+- Software (×1): not an answer: A generic word, not a benchmark.
+- Software performance testing (×1): not an answer: A broad category of testing, not a named benchmark or tool.
+- Software reliability testing (×1): not an answer: A broad category of testing, not a named benchmark or tool.
+- Software testing (×1): not an answer: A broad discipline, not a named benchmark or tool.
+- Software testing Test levels Acceptance testing (×1): not an answer: Copied breadcrumb text about test levels, not a benchmark.
+- Solutions (×1): not an answer: A generic word, not a benchmark.
+- Standard Performance Evaluation Corporation (×1): not an answer: This is the organisation that publishes SPEC benchmarks, not a benchmark program or suite itself.
+- Star 199 (×1): not an answer: A GitHub star count, not a benchmark.
+- Startups (×1): not an answer: A generic word, not a benchmark.
+- Static testing (×1): not an answer: A testing category that does not run code, not a named benchmark or tool.
+- Status (×1): not an answer: A generic word, not a benchmark.
+- Stress testing (×1): not an answer: A test type, not a named benchmark or benchmarking tool.
+- Success Stories (×1): not an answer: Website navigation text, not a benchmark.
+- SuperPrime (×1): not an answer: No known computing benchmark by this name.
+- Supercomputer benchmarks (×1): not an answer: A general category, not a specific named benchmark.
+- Support Customer support (×1): not an answer: Website navigation text, not a benchmark.
+- Symbolic execution (×1): not an answer: A program analysis technique, not a benchmark or tool for measuring performance.
+- SysSpeed (×1): not an answer: I can't confirm it as a named computing benchmark, so I'm treating it as unsure.
+- Sysinfo (×1): not an answer: Sysinfo is a system information utility, not a benchmark.
+- Sysinfo & SysSpeed (×1): not an answer: This combines two guesses and is not a single named benchmark.
+- System integration testing (×1): not an answer: This is a testing practice, not a named benchmark or tool.
+- System testing (×1): not an answer: This is a generic testing level, not a named benchmark or tool.
+- TATP Benchmark (×1): **to the Inbox** as TATP Benchmark (leak): TATP (Telecom Application Transaction Processing) is a named database benchmark.
+- TCO (×1): not an answer: TCO is a cost metric, not a benchmark.
+- Tags (×1): not an answer: Tags are not a benchmark.
+- Tak (×1): **to the Inbox** as Tak (heisenbug): Tak (the Takeuchi function) is a program in the Gabriel Lisp benchmark suite.
+- Taurus (×1): **to the Inbox** as Taurus (race): Taurus is an open-source load testing tool.
+- Terms (×1): not an answer: Terms are not a benchmark.
+- Test automation (×1): not an answer: This is a practice, not a named benchmark or tool.
+- Test levels (×1): not an answer: This is a testing concept, not a named benchmark or tool.
+- Test suite (×1): not an answer: This is a generic term, not a named benchmark suite.
+- Test types (×1): not an answer: This is a generic term, not a named benchmark or tool.
+- The Benchmark Handbook for Database and Transaction Systems (×1): not an answer: This is a book about benchmarking, not a benchmark program or tool.
+- The Grinder (×1): **to the Inbox** as The Grinder (race): The Grinder is an open-source Java load testing framework.
+- This list may not reflect recent changes (×1): not an answer: This is a sentence, not a benchmark.
+- Total cost of ownership (×1): not an answer: This is a cost metric, not a benchmark.
+- Training (×1): not an answer: Training is not a benchmark.
+- Transaction Processing Performance Council (×1): not an answer: The TPC is an organization that defines benchmarks, not a benchmark itself.
+- Trending repos (×1): not an answer: This is not a benchmark.
+- Trust Center (×1): not an answer: This is not a benchmark.
+- Types of Synthetic Benchmark are (×1): not an answer: This is an incomplete phrase, not a named benchmark.
+- Underwriters Laboratories (×1): not an answer: This is a safety certification body, not a benchmark.
+- Unit testing (×1): not an answer: A testing practice, not a named benchmark or benchmarking/load-testing tool.
+- Usability testing (×1): not an answer: A UX evaluation method, not a performance benchmark.
+- V-Ray Benchmark (×1): **to the Inbox** as V-Ray Benchmark (npe): A named rendering benchmark from Chaos that measures hardware performance.
+- V-Ray Benchmark : (×1): already added to the Inbox earlier in this run: A named rendering benchmark from Chaos that measures hardware performance; the trailing colon is a typo.
+- VASP (×1): not an answer: A materials-simulation code, not a benchmark, though it is used in HPC benchmarking.
+- VAX Unit of Performance (×1): not an answer: A performance metric (VUP), not a named benchmark program or tool.
+- VCX score (×1): not an answer: Not a recognised named benchmark or tool.
+- VUP (×1): not an answer: A performance metric unit, not a named benchmark program or tool.
+- Video games (×1): not an answer: A category of software, not a benchmark.
+- View all files (×1): not an answer: A file-browsing UI action, not a benchmark.
+- Virtual machine (×1): not an answer: A computing concept, not a benchmark or benchmarking tool.
+- Water usage effectiveness (×1): not an answer: A data-centre sustainability metric, not a performance benchmark.
+- Web server benchmarking (×1): not an answer: A generic activity, not a named benchmark or tool.
+- Web testing (×1): not an answer: A generic activity, not a named benchmark or tool.
+- Weissman score (×1): not an answer: A fictional metric from the TV show Silicon Valley, not a real benchmark.
+- What’s New (×1): not an answer: A UI label, not a benchmark.
+- Whisper Benchmark (×1): not an answer: Not confidently a recognised named benchmark.
+- White-box testing (×1): not an answer: A testing approach, not a named benchmark or tool.
+- White-box testing API testing (×1): not an answer: A testing approach, not a named benchmark or tool.
+- Why GitHub (×1): not an answer: A marketing phrase, not a benchmark.
+- Wiki (×1): not an answer: A type of website, not a benchmark.
+- WikiProject Computer science (×1): not an answer: A Wikipedia editorial group, not a benchmark.
+- Will Smith eating spaghetti test (×1): not an answer: An internet meme for judging AI video, not a real benchmark program.
+- YSlow (×1): **to the Inbox** as YSlow (leak): A web performance analysis tool originally from Yahoo that measures page performance against rules.
+- Yandex.Tank (×1): **to the Inbox** as Yandex.Tank (race): An open-source load-testing tool from Yandex.
+- ab (×1): the model's name 'ApacheBench' is already in the bank: ApacheBench is Apache's command-line HTTP server benchmarking tool, widely known to web developers.
+- agent-qa (×1): not an answer: No known benchmark or load-testing tool by this name.
+- ali (×1): not an answer: Not a known benchmark or load-testing tool.
+- ann-benchmarks (×1): **to the Inbox** as ann-benchmarks (race): ann-benchmarks is a benchmarking suite for approximate nearest neighbour search algorithms.
+- artillery.io (×1): the model's name 'Artillery' is **in the Inbox only: still rejected in play**: Artillery is a load-testing tool for HTTP, WebSocket and other services.
+- autocannon (×1): **to the Inbox** as autocannon (leak): autocannon is a Node.js HTTP benchmarking and load-testing tool.
+- awesome (×1): not an answer: A generic word or curated-list naming pattern, not a named benchmark tool.
+- awesome-benchmark (×1): not an answer: Not a recognised named benchmark program, suite, or tool.
+- awesome-list (×1): not an answer: A generic term for curated lists, not a benchmark.
+- baloo (×1): not an answer: Baloo is KDE's file indexer, not a benchmark.
+- bat (×1): not an answer: bat is a cat clone for viewing files, not a benchmark.
+- baton (×1): not an answer: Not a known benchmark or load-testing tool.
+- benchdnn (×1): **to the Inbox** as benchdnn (heisenbug): benchdnn is the benchmarking driver shipped with Intel's oneDNN library.
+- benchmark (×1): not an answer: A generic term, not a named benchmark program, suite, or tool.
+- benchmarks in AI (×1): not an answer: A generic phrase, not a named benchmark.
+- benchyou (×1): **to the Inbox** as benchyou (heisenbug): benchyou is a MySQL benchmarking tool, though it is niche.
+- big-ann-benchmarks (×1): **to the Inbox** as big-ann-benchmarks (heisenbug): big-ann-benchmarks is a NeurIPS competition benchmark for large-scale approximate nearest neighbour search.
+- books (×1): not an answer: Not a benchmark.
+- boom (×1): **to the Inbox** as boom (heisenbug): boom is a Go HTTP load-generator tool, inspired by ApacheBench.
+- cache (×1): not an answer: A generic computing concept, not a benchmark.
+- canary (×1): not an answer: A deployment strategy, not a benchmark.
+- cassowary (×1): not an answer: Not a known benchmark or load-testing tool.
+- cloudmercato (×1): not an answer: Unsure whether this is a recognised benchmark tool.
+- cryload (×1): not an answer: Unsure whether this is a recognised load-testing tool.
+- curl (×1): not an answer: A general data-transfer tool, not a benchmark tool.
+- curl-loader (×1): already added to the Inbox earlier in this run: A real HTTP load-testing tool built on libcurl.
+- curlconverter (×1): not an answer: Converts curl commands into code in other languages; it does not measure performance.
+- curlie (×1): not an answer: A curl frontend with httpie-style output, not a benchmarking tool.
+- db-benchmark (×1): **to the Inbox** as db-benchmark (heisenbug): A real benchmark suite comparing data-frame and database tools on query performance.
+- denji (×1): not an answer: Not a known benchmarking tool or suite.
+- development (×1): not an answer: A generic word, not a named benchmark or tool.
+- doi (×1): not an answer: Refers to Digital Object Identifiers, not a benchmark.
+- drill (×1): **to the Inbox** as drill (race): A real Rust HTTP load-testing and benchmarking tool.
+- dublin-traceroute (×1): not an answer: A network path-tracing tool, not a performance benchmark.
+- fasthttploader (×1): not an answer: Not a known named load-testing tool.
+- fbender (×1): not an answer: Not a known benchmarking tool.
+- fortio (×1): **to the Inbox** as Fortio (race): A real load-testing tool from the Istio project for measuring latency and throughput.
+- gitignore (×1): not an answer: A Git configuration file, not a benchmark.
+- go-wrk (×1): **to the Inbox** as go-wrk (heisenbug): A real HTTP benchmarking tool written in Go.
+- goad (×1): **to the Inbox** as Goad (heisenbug): A real Go load-testing tool inspired by Vegeta, with distributed AWS support.
+- gobench (×1): **to the Inbox** as gobench (heisenbug): A real HTTP benchmarking tool written in Go.
+- gohttpbench (×1): not an answer: Not a recognised named benchmarking tool.
+- goloris (×1): not an answer: A slow-connection denial-of-service attack tool, not a performance benchmark.
+- goose (×1): **to the Inbox** as Goose (race): A real Rust load-testing tool modelled on Locust.
+- gpu-burn (×1): **to the Inbox** as gpu-burn (heisenbug): A real GPU stress-testing tool that measures stability and performance under full load.
+- h2load (×1): **to the Inbox** as h2load (race): A real HTTP/2 benchmarking tool shipped with nghttp2.
+- hdparam (×1): **to the Inbox** as hdparm (leak): A real Linux utility with disk read-speed benchmarking; the guess misspells hdparm.
+- hitt (×1): **to the Inbox** as hitt (heisenbug): A real terminal HTTP load-testing tool.
+- hoppscotch (×1): not an answer: An API development platform, not a benchmarking tool.
+- htstress (×1): **to the Inbox** as htstress (heisenbug): A real small HTTP stress-testing tool.
+- http (×1): not an answer: A protocol name, not a benchmark.
+- http-pipelining (×1): not an answer: An HTTP feature, not a benchmark.
+- http2 (×1): not an answer: A protocol version, not a benchmark.
+- http3 (×1): not an answer: A protocol version, not a benchmark.
+- httpie (×1): not an answer: An HTTP client CLI, not a benchmarking tool.
+- httping (×1): **to the Inbox** as httping (leak): A ping-like CLI that measures HTTP response latency, so it is a measurement tool.
+- httpit (×1): not an answer: Not a recognised benchmark or load-testing tool.
+- https (×1): not an answer: A protocol name, not a benchmark.
+- httpstat (×1): not an answer: A curl wrapper for timing breakdowns, not a benchmark or load tester.
+- hurl (×1): not an answer: An HTTP request runner aimed at testing, not benchmarking.
+- iCOMP (×1): **to the Inbox** as iCOMP (race): Intel's iCOMP index is a named benchmark index for processor performance.
+- insomnia (×1): not an answer: An API client, not a benchmark.
+- inundator (×1): **to the Inbox** as inundator (heisenbug): A load-testing tool for HTTP servers, though I am not fully certain of it.
+- jaggr (×1): not an answer: A statistics aggregator, not a benchmark.
+- jplot (×1): not an answer: Not a recognised benchmark or load-testing tool.
+- jq (×1): not an answer: A JSON processor, not a benchmark.
+- k6 HTTP module (×1): the model's name 'k6' is already in the bank: A module of the k6 load-testing tool, so it names a part of a benchmark tool.
+- k6.io (×1): the model's name 'k6' is already in the bank: The website of the k6 load-testing tool.
+- latency (×1): not an answer: A general concept, not a named benchmark.
+- lor-axe (×1): not an answer: Not a recognised benchmark or tool.
+- macOS (×1): not an answer: An operating system, not a benchmark.
+- mathbench-rs (×1): not an answer: Not a recognised benchmark I can confirm.
+- measure (×1): not an answer: A generic verb, not a named tool.
+- mgun (×1): not an answer: Not a recognised benchmark or load-testing tool I can confirm.
+- modern-dev (×1): not an answer: Not a benchmark or a recognised tool.
+- modern-web (×1): not an answer: Not a benchmark I can confidently identify.
+- molotov (×1): **to the Inbox** as Molotov (leak): Molotov is a Python load-testing tool.
+- mpi-benchmarks (×1): the model's name 'Intel MPI Benchmarks' is already in the bank: The generic name refers to Intel MPI Benchmarks (IMB), a suite for measuring MPI performance.
+- mtr (×1): not an answer: A network diagnostic tool rather than a benchmarking or load-testing tool.
+- news (×1): not an answer: Not a computing benchmark.
+- nvbandwidth (×1): **to the Inbox** as nvbandwidth (race): NVIDIA's tool for measuring GPU memory bandwidth.
+- oiping (×1): not an answer: Not a benchmark I can confidently identify.
+- opensearch-benchmark (×1): **to the Inbox** as OpenSearch Benchmark (leak): OpenSearch Benchmark is a performance benchmarking tool for OpenSearch.
+- os-benchmark (×1): not an answer: Too generic to identify a specific named benchmark.
+- pagespeed (×1): already added to the Inbox earlier in this run: Google's tool for measuring web page performance.
+- paris-traceroute (×1): not an answer: A network path diagnostic tool rather than a benchmarking tool.
+- performance (×1): not an answer: A generic word, not a named benchmark.
+- pewpew (×1): not an answer: Not confidently identified as a load-testing tool.
+- phantom (×1): **to the Inbox** as Phantom (race): Yandex's load-generator tool, part of Yandex.Tank.
+- phpbenchmarks (×1): **to the Inbox** as PHPBenchmarks (race): A benchmark project comparing the performance of PHP frameworks.
+- ping (×1): not an answer: A latency diagnostic utility rather than a benchmarking or load-testing tool.
+- pounce (×1): not an answer: Not a benchmark I can confidently identify.
+- pyhpc-benchmark (×1): **to the Inbox** as pyHPC-benchmarks (heisenbug): A benchmark suite comparing Python implementations for high-performance computing.
+- pywrkr (×1): **to the Inbox** as pywrkr (heisenbug): A Python HTTP load-testing tool modeled on wrk.
+- rakyll/boom (×1): the model's name 'boom' is **in the Inbox only: still rejected in play**: A Go HTTP load generator by rakyll, inspired by ApacheBench.
+- removed (×1): not an answer: Not a computing benchmark.
+- reqstress (×1): not an answer: Not a benchmark I can confidently identify.
+- rest-api (×1): not an answer: A type of API, not a benchmark.
+- restful (×1): not an answer: An adjective for an API style, not a benchmark.
+- restful-api (×1): not an answer: An API style, not a benchmark.
+- results are represented in Mflop/s (×1): not an answer: A phrase about units of result output, not a benchmark program or tool.
+- rewrk (×1): **to the Inbox** as rewrk (leak): A Rust HTTP benchmarking tool for measuring web server throughput and latency.
+- rpc-perf (×1): **to the Inbox** as rpc-perf (race): Twitter's RPC benchmarking tool for load-testing cache and key-value services.
+- s3-benchmark (×1): **to the Inbox** as s3-benchmark (leak): A benchmarking tool for measuring S3-compatible object storage performance.
+- salvo (×1): not an answer: A Rust web framework, not a benchmarking tool.
+- scholar (×1): not an answer: Not a benchmark or load-testing tool.
+- slapper (×1): **to the Inbox** as slapper (race): A Go HTTP load-testing and benchmarking tool.
+- slow_cooker (×1): not an answer: Unsure whether this is a real named load-testing tool.
+- slowhttptest (×1): **to the Inbox** as slowhttptest (race): A tool for testing web server resilience against slow HTTP attacks.
+- sniper (×1): not an answer: Not a benchmark or load-testing tool.
+- sockperf (×1): **to the Inbox** as sockperf (race): A network benchmarking utility for measuring socket and latency performance.
+- spell-dict (×1): not an answer: A spelling dictionary, not a benchmark.
+- spellcheck.yml (×1): not an answer: A configuration file name, not a benchmark.
+- stress (×1): **to the Inbox** as stress (leak): A Linux workload generator used to stress test CPU, memory, and I/O.
+- sysbench TPCC (×1): the model's name 'sysbench' is already in the bank: sysbench is a benchmark suite, and this names its TPC-C-style workload.
+- tactics (×1): not an answer: Not a benchmark or load-testing tool.
+- taskset (×1): not an answer: A CPU affinity utility, not a benchmark.
+- tcpkali (×1): **to the Inbox** as tcpkali (leak): A TCP and WebSocket load-testing tool by Satori.
+- tcptraceroute (×1): not an answer: A route-tracing tool, not a benchmark.
+- testing (×1): not an answer: A generic word, not a named benchmark.
+- tests (×1): not an answer: A generic word, not a named benchmark.
+- thrash (×1): not an answer: Refers to a concept, not a named benchmark tool.
+- tool software of CAD (×1): not an answer: A generic description, not a named benchmark.
+- tools (×1): not an answer: A generic word, not a named benchmark.
+- tquic_client (×1): not an answer: A QUIC client program, not a benchmark or load-testing tool.
+- tracepath (×1): not an answer: Linux network path and MTU diagnostic, not a benchmark or load-testing tool.
+- traceroute (×1): not an answer: Network route-tracing diagnostic, not a performance benchmark.
+- tracetest (×1): not an answer: OpenTelemetry trace-based testing tool, not a benchmark or load tester.
+- vLLM Performance benchmark (×1): **to the Inbox** as vLLM Performance Benchmark (race): vLLM ships a documented benchmark suite for measuring LLM serving throughput and latency.
+- warp (×1): **to the Inbox** as warp (race): MinIO's warp is a benchmarking tool for S3-compatible object storage performance.
+- weighttp (×1): **to the Inbox** as weighttp (heisenbug): A lightweight HTTP server benchmarking tool in the style of ApacheBench.
+- welle (×1): not an answer: Welle.io is a DAB digital radio receiver, not a benchmark.
+- wg/wrk (×1): not an answer: Not a real named tool; it merges WireGuard's wg with the benchmark wrk.
+- x86 (×1): not an answer: An instruction set architecture, not a benchmark.
+- xh (×1): not an answer: A friendly HTTP client like HTTPie, not a benchmarking tool.
+- yandex-tank (×1): already added to the Inbox earlier in this run: Yandex.Tank is an open-source load-testing framework that drives tools like JMeter and Phantom.
+- zrk (×1): not an answer: Unsure it is a real named benchmarking tool, so not accepted.

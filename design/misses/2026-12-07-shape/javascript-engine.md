@@ -1,0 +1,465 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## javascript-engine · Name a JavaScript engine
+- 100% Spec Compliance · ×1
+- 42tiny-js branch · ×1
+- ADOPTERS · ×1
+- About · ×1
+- Abstract-Syntax-Tree based optimizations · ×1
+- ActionScript Haxe · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Active Server Pages · ×1
+- Activity · ×1
+- Adobe Flash Player 9 · ×1
+- All Features · ×1
+- All gists · ×1
+- Any valid ES6 code is not necessarily a valid mJS code · ×1
+- Any valid mJS code is a valid ES6 code · ×1
+- Application Bundlers · ×1
+- Asynchronous module definition · ×1
+- Aug 21 · ×1
+- Aug 24 · ×1
+- Back to GitHub · ×1
+- Backwards compatible with Node.js and npm · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Built-in Unicode support · ×1
+- Built-in debugger · ×1
+- Built-in regular expression engine · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Bytecode compiler · ×1
+- Bytecode dump/load for caching compiled functions · ×1
+- CBOR bindings · ×1
+- Call-Subroutine-Threaded Register-based virtual machine · ×1
+- Calling C/C++ code from JavaScript · ×1
+- Cappuccino Objective-J · ×1
+- Cascading Style Sheets · ×1
+- Category Outline Index Wikibook · ×1
+- Certifications · ×1
+- ChakraCore Chakra · ×1
+- Changelog · ×1
+- Clone via HTTPS Clone using the web URL · ×1
+- Cloudflare Workers · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of Conduct · ×1
+- CodeMirror Light Table · ×1
+- Codespaces Cloud development environments · ×1
+- Common Language Runtime · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of JavaScript frameworks · ×1
+- Comparison of application virtualization software · ×1
+- Comparison of browser engines · ×1
+- Comparison of engines · ×1
+- Comparison of engines DOM support · ×1
+- Comparison of web browsers · ×1
+- Constant folding · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Dead code elimination · ×1
+- Dec 14 · ×1
+- Dec 15 · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discord server · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Docker Hub · ×1
+- Docs · ×1
+- Document Object Model · ×1
+- Documentation · ×1
+- Documentation generators · ×1
+- Douglas Crockford · ×1
+- Download ZIP · ×1
+- ECMA-262 · ×1
+- ECMA-402 · ×1
+- ECMAScript 2015 · ×1
+- ECMAScript 2016 · ×1
+- ECMAScript 5.1 · ×1
+- ECMAScript 6 · ×1
+- ECMAScript E5/E5.1 · ×1
+- ECMAScript Edition 5.1 Language Specification · ×1
+- ECMAScript Test Suite · ×1
+- ECMAScript proposals · ×1
+- ES2015 TypedArray and Node.js Buffer bindings · ×1
+- ES5.1 · ×1
+- ES6 with some exceptions · ×1
+- ES6/7 · ×1
+- Ease of modification · ×1
+- Easy to embed · ×1
+- Ecma International · ×1
+- Embed Embed this gist in your website · ×1
+- Embeddability in systems like Oracle RDBMS or MySQL · ×1
+- Encoding API · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Ext JS · ×1
+- Feb 10 · ×1
+- Financial services · ×1
+- Firefox Inspector · ×1
+- Fork 15 · ×1
+- Fork 4 · ×1
+- Forks 15 · ×1
+- Full compatibility with the latest ECMAScript specification · ×1
+- GPL v2 with the Classpath exception · ×1
+- GPL-2.0+ · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitHub issues · ×1
+- GitHub releases · ×1
+- Go fast · ×1
+- Google Closure Compiler · ×1
+- Google Web Toolkit · ×1
+- Government · ×1
+- HTML HTML5 · ×1
+- Healthcare · ×1
+- High performance async I/O with Rust and Tokio · ×1
+- ICU4X for Intl-related functionality · ×1
+- ISC license · ×1
+- Incremental praise/exact mark-and-sweep garbage collector · ×1
+- Insights · ×1
+- Integrations · ×1
+- Internet Archive · ×1
+- Internet Explorer · ×1
+- Internet Explorer 9 · ×1
+- Interoperability with Java · ×1
+- Issues · ×1
+- Issues 8 · ×1
+- JDK 6 · ×1
+- JSON parsing and output · ×1
+- JScript JScript .NET · ×1
+- James Webb Space Telescope · ×1
+- Java Development Kit · ×1
+- JavaScript · ×1
+- JavaScript engine · ×1
+- JavaScript engines · ×1
+- JavaScript frameworks · ×1
+- JavaScript libraries · ×1
+- JavaScript library · ×1
+- JavaScript syntax · ×1
+- JavaScript web frameworks · ×1
+- Jesse James Garrett · ×1
+- JsUnit · ×1
+- Just-in-time compilation · ×1
+- LGPL-2.0 · ×1
+- LGPL-2.0+ · ×1
+- LGPL-2.1 · ×1
+- LGPL-2.1+ · ×1
+- LGPL-3.0+ · ×1
+- LICENSE · ×1
+- Learn more about clone URLs · ×1
+- LibJS test-js · ×1
+- LibJS tests · ×1
+- Liberal license · ×1
+- List of ECMAScript engines · ×1
+- List of JavaScript engines · ×1
+- List of JavaScript libraries · ×1
+- List of JavaScript unit testing frameworks · ×1
+- Logo · ×1
+- MIT license · ×1
+- MIX 10 · ×1
+- MPL-1.1+ · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mar 29 · ×1
+- Microsoft Edge Legacy · ×1
+- Microsoft Script Debugger · ×1
+- Microsoft Script Editor · ×1
+- Name · ×1
+- Native support for TypeScript and JSX · ×1
+- Netscape Navigator · ×1
+- Netscape Navigator 2.0b1 · ×1
+- No bytecode. Interprets JS code directly · ×1
+- Node.js Buffer · ×1
+- Node/npm support IN ANY SHAPE OR FORM · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nov 12 · ×1
+- Nov 19 · ×1
+- Oct 16 · ×1
+- Oct 17 · ×1
+- Oracle RDBMS · ×1
+- Package managers · ×1
+- Partners · ×1
+- Perfomance optimized hash maps · ×1
+- Please reload this page · ×1
+- Post-ES5 feature status · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pull requests · ×1
+- Pull requests 5 · ×1
+- QuickJS attribution · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Related technologies · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Revisions 33 · ×1
+- Running JavaScript with the best possible performance · ×1
+- Safari Web Inspector · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Secure by default · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sep 10 · ×1
+- Sep 23 · ×1
+- Sep 8 · ×1
+- Sep 9 · ×1
+- SerenityOS's LibJS · ×1
+- Server-side JavaScript · ×1
+- Share Copy sharable link for this gist · ×1
+- Sign in to comment · ×1
+- Sign up · ×1
+- Sign up for free · ×1
+- Simple upgrading from applications based on Nashorn or Rhino · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Small and simple embedding API · ×1
+- Small built-in standard library with C library wrappers · ×1
+- SpiderMonkey TraceMonkey · ×1
+- Spidermonkey tests · ×1
+- Star 16 · ×1
+- Star 189 · ×1
+- Star 251 · ×1
+- Stars 188 · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Support as many Web Standard API's as possible · ×1
+- Support for Deno.* APIs outside of possible shims · ×1
+- Support for Node.js applications · ×1
+- TC39 · ×1
+- Tags · ×1
+- Terms · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Type inference · ×1
+- URL Imports · ×1
+- URL imports · ×1
+- Unit testing frameworks · ×1
+- Unlicense · ×1
+- Unlicense license · ×1
+- Unobtrusive JavaScript · ×1
+- View all files · ×1
+- Visual Studio Code · ×1
+- Visual Studio Express · ×1
+- Visual Studio Team Services · ×1
+- Visual Studio Visual Studio Express · ×1
+- Wakanda Framework · ×1
+- Web IDL · ×1
+- WebAssembly Components · ×1
+- Why GitHub · ×1
+- Winter Community Group specification · ×1
+- WinterCG · ×1
+- Zig programming language · ×1
+- ahaoboy · ×1
+- ahead-of-time · ×1
+- app · ×1
+- asm.js · ×1
+- bdwgc for garbage collected allocations · ×1
+- bench · ×1
+- bga · ×1
+- bkil · ×1
+- boajs.dev/conformance · ×1
+- browser engine · ×1
+- bterlson/test262-harness · ×1
+- build · ×1
+- bundling. elsa bundle · ×1
+- buttondown.com · ×1
+- bytecode · ×1
+- cd engines/<name>/ && make · ×1
+- comparison · ×1
+- compiles TypeScript out of the box · ×1
+- compiling to native distributable binaries. elsa compile · ×1
+- conformance · ×1
+- container · ×1
+- container run -it docker.io/ivankra/javascript-zoo · ×1
+- context threading · ×1
+- data @ 450da50 · ×1
+- direct-threaded · ×1
+- docker run -it ivankra/javascript-zoo · ×1
+- documentation · ×1
+- eatonphil.com · ×1
+- ecma-262 · ×1
+- ecmascript · ×1
+- ecmascript-wiki · ×1
+- ecmascript.wiki · ×1
+- engines · ×1
+- engines.json · ×1
+- esbuild · ×1
+- eshost · ×1
+- eshost-cli · ×1
+- esvu · ×1
+- full sketch · ×1
+- game engines · ×1
+- github/ workflows · ×1
+- gitignore · ×1
+- gitmodules · ×1
+- guest271314 · ×1
+- harness · ×1
+- http://piter.io/projects/js2py · ×1
+- https://bellard.org/quickjs/ · ×1
+- https://boajs.dev · ×1
+- https://code.qt.io/cgit/qt/qtdeclarative.git/tree/src/qml · ×1
+- https://code.qt.io/cgit/qt/qtscript.git · ×1
+- https://codeberg.org/kiesel-js/kiesel · ×1
+- https://doc.qt.io/qt-5/qtscript-index.html · ×1
+- https://doc.qt.io/qt-6/qjsengine.html · ×1
+- https://engine262.js.org · ×1
+- https://git.ghostscript.com/?p=mujs.git · ×1
+- https://github.com/BeRo1985/besen · ×1
+- https://github.com/CanadaHonk/porffor · ×1
+- https://github.com/Moddable-OpenSource/moddable · ×1
+- https://github.com/NeilFraser/JS-Interpreter · ×1
+- https://github.com/PerryTS/perry · ×1
+- https://github.com/PiotrDabkowski/Js2Py · ×1
+- https://github.com/ReevaJS/reeva · ×1
+- https://github.com/Samsung/escargot · ×1
+- https://github.com/Sharktheone/yavashark · ×1
+- https://github.com/Starlight-JS/starlight · ×1
+- https://github.com/akakist · ×1
+- https://github.com/akakist/mtjs · ×1
+- https://github.com/bellard/quickjs · ×1
+- https://github.com/boa-dev/boa · ×1
+- https://github.com/cesanta/elk · ×1
+- https://github.com/cesanta/mjs · ×1
+- https://github.com/chakra-core/ChakraCore · ×1
+- https://github.com/constellation/iv · ×1
+- https://github.com/dop251/goja · ×1
+- https://github.com/dop251/goja/milestone/1?closed=1 · ×1
+- https://github.com/eclipsesource/J2V8 · ×1
+- https://github.com/engine262/engine262 · ×1
+- https://github.com/espruino/Espruino · ×1
+- https://github.com/facebook/hermes · ×1
+- https://github.com/ferus-web/bali · ×1
+- https://github.com/gfwilliams/tiny-js · ×1
+- https://github.com/higgsjs/Higgs · ×1
+- https://github.com/jerryscript-project/jerryscript · ×1
+- https://github.com/mozilla/rhino · ×1
+- https://github.com/ndreynolds/flathead · ×1
+- https://github.com/nginx/njs · ×1
+- https://github.com/openjdk/nashorn · ×1
+- https://github.com/oracle/graaljs · ×1
+- https://github.com/robertkrimen/otto · ×1
+- https://github.com/sebastienros/jint · ×1
+- https://github.com/svaarala/duktape · ×1
+- https://github.com/trynova/nova · ×1
+- https://github.com/vercel-labs/scriptc · ×1
+- https://jerryscript.net · ×1
+- https://kiesel.dev · ×1
+- https://libjs.dev · ×1
+- https://mongoose-os.com · ×1
+- https://mozilla.github.io/rhino · ×1
+- https://mujs.com · ×1
+- https://nginx.org/en/docs/njs/ · ×1
+- https://openjdk.org/projects/nashorn · ×1
+- https://perryts.com/ · ×1
+- https://porffor.dev · ×1
+- https://porffor.goose.icu · ×1
+- https://scriptc.dev · ×1
+- https://searchfox.org/mozilla-central/source/js · ×1
+- https://source.chromium.org/chromium/chromium/src/+/main:v8/ · ×1
+- https://spidermonkey.dev · ×1
+- https://teletype.in/@starlight-js · ×1
+- https://trac.webkit.org/wiki/JavaScriptCore · ×1
+- https://v8.dev · ×1
+- https://www.espruino.com · ×1
+- https://www.graalvm.org/dev/reference-manual/js/ · ×1
+- https://www.moddable.com · ×1
+- inline caching · ×1
+- interpreter · ×1
+- interpreters · ×1
+- intro article · ×1
+- invokedynamic · ×1
+- is relatively easy to emit and compile · ×1
+- it can be used essentially everywhere · ×1
+- ivankra · ×1
+- javascript · ×1
+- javascript-engine · ×1
+- javascript-zoo · ×1
+- javascript_engines_and_runtimes.md · ×1
+- jlucaso1/js-compiled#2 · ×1
+- js · ×1
+- jsvu · ×1
+- just-in-time compilation · ×1
+- kangax/compat-table · ×1
+- ladybirdbrowser.github.io/libjs-website/test262 · ×1
+- libregexp for regular expressions · ×1
+- linusg · ×1
+- linusg/libjs-test262 · ×1
+- list · ×1
+- meta-circular evaluator · ×1
+- microcontrollers · ×1
+- midori · ×1
+- nginx · ×1
+- npm · ×1
+- on Google Code · ×1
+- original QuickJS · ×1
+- package-lock.json · ×1
+- package.json · ×1
+- parsers · ×1
+- partial evaluation · ×1
+- pnpm · ×1
+- podman run -it docker.io/ivankra/javascript-zoo · ×1
+- porffor.dev/#test262_percent · ×1
+- proprietary · ×1
+- qooxdoo · ×1
+- recursive descent parser · ×1
+- reference counting · ×1
+- register · ×1
+- release schedule · ×1
+- rendering engine · ×1
+- requirements.txt · ×1
+- runtime system · ×1
+- runtimes · ×1
+- sandbox · ×1
+- script.aculo.us · ×1
+- server-side JavaScript · ×1
+- source code · ×1
+- stack- · ×1
+- technologies · ×1
+- temporal_rs for Temporal-related functionality · ×1
+- test262 · ×1
+- test262.fyi · ×1
+- test262.report · ×1
+- thaliaarchi · ×1
+- third_party · ×1
+- tree · ×1
+- useful Web APIs · ×1
+- virtual machines · ×1
+- web browser · ×1
+- wiki · ×1
+- wikipedia · ×1
+- x86-64 · ×1
+- yarn · ×1
+- yt-dlp · ×1
+- zoo.js.org · ×1
+- ✅ Fully compatible with Node.js · ×1
+- 💪 Compatible with any package manager · ×1
+- 🔒 Sandboxed by design · ×1
+

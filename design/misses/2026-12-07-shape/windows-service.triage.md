@@ -1,0 +1,281 @@
+# Missed-guess triage: windows-service.md (2026-12-07)
+
+## windows-service · Name a Windows service
+
+- SNMPTRAP (×1): already in the bank
+- -all (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -atos (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -auto (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -baf (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -bscb (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -bscc (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -bscr (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -copy (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -css (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -default (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -devl (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -diag (×1): not an answer: A leading-dash command-line switch; DiagTrack is a service but this is not its name.
+- -diagf (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -dry (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -help (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -lcsc File.csv (×1): not an answer: A switch with a filename argument, not a service name.
+- -log (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -log File.log (×1): not an answer: A switch with a filename argument, not a service name.
+- -min (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -safe (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -sas (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -sbc (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -sds (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -sech (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -secp (×1): not an answer: A leading-dash command-line switch, not a service name.
+- -sic (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- -snis (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- -sss (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- -sxb (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- -tweaked (×1): not an answer: Not a Windows service; a stray word with no matching service name.
+- -usc (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- -use (×1): not an answer: Not a Windows service; a stray fragment with no matching service name.
+- /r/PowerShell (×1): not an answer: A subreddit, not a Windows service.
+- 1,499 Commits (×1): not an answer: A GitHub page text fragment, not a Windows service.
+- 1. GS Auto Clicker (×1): not an answer: A third-party desktop application, not a Windows service.
+- 10. Unlocker (×1): not an answer: A third-party utility, not a Windows service.
+- 2. Macrium Reflect FREE Edition (×1): not an answer: A third-party backup application, not a Windows service.
+- 3. MusicBee (×1): not an answer: A third-party music player, not a Windows service.
+- 4. Winstep Nexus (×1): not an answer: A third-party desktop customisation application, not a Windows service.
+- 5. Sergei Strelec's WinPE (×1): not an answer: A third-party rescue environment, not a Windows service.
+- 6. Mozilla Firefox (×1): not an answer: A web browser, not a Windows service.
+- 7. WinNTSetup 64-Bit (×1): not an answer: A third-party installer tool, not a Windows service.
+- 8. Visual C++ Redistributable Runtimes AIO Repack (×1): not an answer: A third-party runtime package, not a Windows service.
+- 9. K-Lite Mega Codec Pack (×1): not an answer: A third-party codec pack, not a Windows service.
+- AI Disclaimer (×1): not an answer: A web page heading, not a Windows service.
+- AI Tools (×1): not an answer: A web page heading, not a Windows service.
+- About (×1): not an answer: A web page link label, not a Windows service.
+- About Us (×1): not an answer: A web page link label, not a Windows service.
+- Actions (×1): not an answer: A GitHub page link label, not a Windows service.
+- Actions CI/CD and automation (×1): not an answer: A GitHub page text fragment, not a Windows service.
+- Activity (×1): not an answer: A generic word, not a named Windows service.
+- Advanced Usage (×1): not an answer: Page or menu text, not a service.
+- All Features (×1): not an answer: UI label, not a service.
+- All In One Tweaks (×1): not an answer: A third-party tweaking tool, not a Windows service.
+- Android (×1): not an answer: An operating system, not a Windows service.
+- Antivirus & Malware (×1): not an answer: A category, not a service name.
+- Appearance (×1): not an answer: A settings category, not a service.
+- Automatic (×1): not an answer: A service startup type, not a service.
+- Avast Free Antivirus (×1): not an answer: A third-party product, and third-party services are excluded.
+- Back Up (×1): not an answer: Not a service name; the Windows Backup service is SDRSVC, displayed as Windows Backup.
+- Bit (×1): not an answer: A fragment; BITS is the service, but Bit alone is not a name.
+- Black Viper (×1): not an answer: A person who publishes Windows tweaking guides, not a service.
+- Black Viper Script -Release (×1): not an answer: A script release, not a service.
+- Black Viper's Services Configuration (×1): not an answer: A configuration guide, not a service.
+- BlackViper-Win10.ps1 (×1): not an answer: A PowerShell file, not a service.
+- BlackViper.csv (×1): not an answer: A data file, not a service.
+- BlackViperScript (×1): not an answer: A script, not a service.
+- Blog (×1): not an answer: Not a service.
+- Branches (×1): not an answer: A version-control term, not a service.
+- Britec09 (×1): not an answer: A content creator's handle, not a service.
+- Browsers (×1): not an answer: A category of software, not a service.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text, not a service.
+- Build Build with Copilot (×1): not an answer: Page text, not a service.
+- Build with Copilot (×1): not an answer: A product feature, not a Windows service.
+- Business insights (×1): not an answer: A generic phrase, not a known Windows service.
+- Businesses By Stage Enterprises (×1): not an answer: Website page text, not a Windows service.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a Windows service.
+- By Timothy Tibbetts on 06/28/2023 (×1): not an answer: Byline with a date, not a Windows service.
+- By Timothy Tibbetts on 11/19/2022 (×1): not an answer: Byline with a date, not a Windows service.
+- CD\DVD\Blu-Ray (×1): not an answer: Optical media formats, not a Windows service.
+- Certifications (×1): not an answer: Generic page text, not a Windows service.
+- Changelog (×1): not an answer: Generic documentation term, not a Windows service.
+- Choose MG 4 Search (×1): not an answer: Not a Windows service; appears to be page text.
+- Code (×1): not an answer: Generic word, not a Windows service.
+- Code Quality Quality analysis (×1): not an answer: GitHub marketing text, not a Windows service.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub marketing text, not a Windows service.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product, not a Windows service.
+- Comments (×1): not an answer: Generic page text, not a Windows service.
+- Community (×1): not an answer: Generic page text, not a Windows service.
+- Community Forum (×1): not an answer: Generic page text, not a Windows service.
+- Company About (×1): not an answer: Website navigation text, not a Windows service.
+- Consumer Health Privacy (×1): not an answer: Privacy policy page text, not a Windows service.
+- Contact (×1): not an answer: Generic page text, not a Windows service.
+- Contentteller® CMS System (×1): not an answer: Third-party content management product, not a Windows service.
+- Contribute (×1): not an answer: Generic page text, not a Windows service.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub marketing text, not a Windows service.
+- Copyright (×1): not an answer: Legal page text, not a Windows service.
+- Covert Ops (×1): not an answer: Not a known Windows service; appears to be a game or product title.
+- Customer Stories (×1): not an answer: Website navigation text, not a Windows service.
+- Customer support (×1): not an answer: Generic page text, not a Windows service.
+- Customize App Categories in the Windows 11 Start Menu (×1): not an answer: A Start Menu customization setting, not a service.
+- Customize Copilot (×1): not an answer: A Windows AI feature setting, not a service.
+- D EALS! (×1): not an answer: Promotional page text, not a service.
+- Dark (×1): not an answer: Refers to a theme or mode, not a service.
+- Description (×1): not an answer: A generic field label, not a service.
+- Developer articles (×1): not an answer: Website navigation text, not a service.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a service.
+- Disabling Bluetooth and Infrared Beaming (×1): not an answer: A how-to page title about hardware, not a service.
+- Disabling Unnecessary Services? A Word to the Wise (×1): not an answer: An article headline, not a named service.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a service.
+- Docs (×1): not an answer: Generic website link text, not a service.
+- Documentation (×1): not an answer: Generic website link text, not a service.
+- Download Free! (×1): not an answer: Promotional page text, not a service.
+- Download as a PDF here (×1): not an answer: Page text, not a service.
+- Download the registry files here (×1): not an answer: Page text, not a service.
+- Drivers (×1): not an answer: A category of software excluded by the prompt, not a service.
+- Drives (×1): not an answer: Refers to storage devices, not a service.
+- Edit the script (×1): not an answer: An instruction, not a service.
+- Edition (×1): not an answer: Refers to a Windows edition, not a service.
+- Enterprises (×1): not an answer: Generic word or page text, not a service.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a service.
+- Events & webinars (×1): not an answer: Website navigation text, not a service.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a service.
+- F ORUMS (×1): not an answer: Website navigation text, not a service.
+- Facebook (×1): not an answer: A social network website, not a Windows service.
+- Feedly (×1): not an answer: Feedly is a third-party RSS reader, not a Windows service.
+- Financial services (×1): not an answer: No Windows service has this display or service name; it is a generic phrase.
+- Find Out Exactly When Your Windows 11 PC Was Last Started (×1): not an answer: This is an article headline, not a service.
+- Fork 80 (×1): not an answer: Not a Windows service name; it looks like a joke or unrelated text.
+- G EEK-CADE (×1): not an answer: Not a Windows service; it appears to be a website or brand name.
+- Games (×1): not an answer: No Windows service is named simply Games; it is a generic category word.
+- Geektionary (×1): not an answer: Geektionary is a website, not a Windows service.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is a GitHub product tagline, not a Windows service.
+- GitHub Repository hosting (×1): not an answer: This is a GitHub feature description, not a Windows service.
+- GitHub Sponsors (×1): not an answer: GitHub Sponsors is a GitHub feature, not a Windows service.
+- GitHub Status (×1): not an answer: GitHub Status is a status page, not a Windows service.
+- Government (×1): not an answer: Not a Windows service; it is a generic word.
+- Graphics & Photos (×1): not an answer: This is a Microsoft Store category, not a Windows service.
+- H OME (×1): not an answer: Not a Windows service; HomeGroup was a feature, and this spelling matches no service name.
+- Healthcare (×1): not an answer: Not a Windows service; it is a generic word.
+- High contrast (×1): not an answer: High contrast is an accessibility setting, not a Windows service.
+- How To and Tutorials (×1): not an answer: This is page text, not a Windows service.
+- How to Identify Processes or Services on Your Computer (×1): not an answer: This is an article title, not a service.
+- How to Uninstall (×1): not an answer: This is page text, not a Windows service.
+- How to Use (×1): not an answer: This is page text, not a Windows service.
+- How-To Customize Process Information Viewed in Task Manager (×1): not an answer: This is an article title and refers to processes, not services.
+- How-to Manage Startup Apps in Windows 10 (×1): not an answer: This is an article title, not a service.
+- Insights (×1): not an answer: No Windows service is named Insights; it is a generic word.
+- Instagram (×1): not an answer: Instagram is a third-party social app, not a Windows service.
+- Installation (×1): not an answer: The Windows installer service is 'Windows Installer' (msiserver), so 'Installation' is not a service name.
+- Integrations (×1): not an answer: Generic word, not a Windows service.
+- Internet Tools (×1): not an answer: Not a Windows service name.
+- Issues (×1): not an answer: Website navigation text, not a service.
+- LICENSE (×1): not an answer: A license file name, not a service.
+- Last updated on 2024-08-22 (×1): not an answer: Page text, not a service.
+- Legacy (×1): not an answer: Not a Windows service name.
+- Let Apps Use Voice Activation When Device Is Locked (×1): not an answer: A Group Policy setting name, not a service.
+- License (×1): not an answer: Not a Windows service name on its own.
+- Life Hacks and Reviews (×1): not an answer: Website section text, not a service.
+- Light (×1): not an answer: Not a Windows service name.
+- Linux Distros (×1): not an answer: Website text, and Linux is not Windows.
+- MajorGeeks Deals (×1): not an answer: Website section text, not a service.
+- MajorGeeks Windows Tweaks (×1): not an answer: Website section text, not a service.
+- MajorGeeks.Com (×1): not an answer: A website, not a service.
+- Malware Removal (×1): not an answer: Website section text, not a service.
+- Manage cookies (×1): not an answer: Cookie banner text, not a service.
+- Manual (×1): not an answer: A startup type setting, not a service.
+- Manufacturing (×1): not an answer: Not a Windows service name.
+- Max Build (×1): not an answer: Not a Windows service name.
+- Microsoft SharePoint Workspace Audit Service (×1): **to the Inbox** as Microsoft SharePoint Workspace Audit Service (heisenbug): A removed Office-era Windows service from SharePoint Workspace (Groove), so it counts as a real service.
+- Min Build (×1): not an answer: Not a Windows service name.
+- More >> (×1): not an answer: Navigation text, not a service.
+- Multimedia (×1): not an answer: Not a service name; the real one is Multimedia Class Scheduler.
+- N EWSLETTER (×1): not an answer: Website text, not a service.
+- Name (×1): not an answer: Not a Windows service name.
+- Net Driver HPZ12 (×1): not an answer: An HP printer driver name, and drivers are excluded.
+- Networking (×1): not an answer: A generic category word, not a Windows service name.
+- News (×1): not an answer: Not a Windows service; the related feature is News and Interests, a UI feature.
+- News Blur (×1): not an answer: Not a Windows service; it is a third-party news reader.
+- Nonprofits (×1): not an answer: Website page text, not a Windows service.
+- Notifications (×1): not an answer: A generic Windows UI feature, not a named service.
+- OS (×1): not an answer: An abbreviation for operating system, not a service.
+- Off Base (×1): not an answer: An English phrase, not a Windows service.
+- Office & Productivity (×1): not an answer: A website category label, not a Windows service.
+- Overview (×1): not an answer: Generic page text, not a Windows service.
+- Partners (×1): not an answer: Generic page text, not a Windows service.
+- Pintrest (×1): not an answer: A misspelling of Pinterest, a website, not a Windows service.
+- Pml Driver HPZ12 (×1): not an answer: An HP printer driver name, and drivers are excluded.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a Windows service.
+- Previous Versions (×1): not an answer: A file-properties tab that relies on Volume Shadow Copy; it is not itself a service.
+- Pricing (×1): not an answer: Website page text, not a Windows service.
+- Privacy (×1): not an answer: A generic settings category, not a Windows service.
+- Pull requests (×1): not an answer: A GitHub UI term, not a Windows service.
+- README (×1): not an answer: A documentation filename, not a Windows service.
+- README.md (×1): not an answer: A documentation filename, not a Windows service.
+- RSS/XML Feeds (×1): not an answer: A web syndication format, not a Windows service.
+- Readme (×1): not an answer: A documentation filename, not a Windows service.
+- Recommendation (×1): not an answer: A generic word, not a Windows service.
+- Reload (×1): not an answer: A browser or UI action, not a Windows service.
+- Report repository (×1): not an answer: GitHub page text, not a Windows service.
+- Requirements (×1): not an answer: A generic word, not a Windows service.
+- Resource center (×1): not an answer: Website navigation text, not a Windows service.
+- Resources Learn & Connect Documentation (×1): not an answer: Page navigation text, not a Windows service.
+- Reviews (×1): not an answer: A generic word, not a Windows service.
+- Script-Changelog.txt (×1): not an answer: A filename, not a Windows service.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing page text, not a Windows service.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a Windows service.
+- Security (×1): not an answer: Too generic; no Windows service is named just 'Security'.
+- Security and quality (×1): not an answer: Page text, not a Windows service.
+- See all industries (×1): not an answer: Website link text, not a Windows service.
+- Service name (×1): not an answer: A column label, not a service.
+- Sign up (×1): not an answer: Website button text, not a Windows service.
+- Skip to content (×1): not an answer: Accessibility link text, not a Windows service.
+- Small and medium teams (×1): not an answer: Page text, not a Windows service.
+- Star 583 (×1): not an answer: GitHub star counter text, not a Windows service.
+- Startup type (×1): not an answer: A column label, not a service.
+- Startups (×1): not an answer: A generic word, not a Windows service.
+- Status (×1): not an answer: A generic word, not a Windows service.
+- Support Customer support (×1): not an answer: Website link text, not a Windows service.
+- Switch (×1): not an answer: A generic word, not a Windows service.
+- Symbaloo (×1): not an answer: A third-party web product, not a Windows service.
+- System Tools (×1): not an answer: A menu category, not a Windows service.
+- T UTORIALS (×1): not an answer: Page navigation text, not a Windows service.
+- THREADORDER (×1): **to the Inbox** as Thread Ordering Server (heisenbug): Service name THREADORDER is the Thread Ordering Server, shipped in Windows Server 2003 and Vista/7 for MMCSS thread scheduling.
+- Tags (×1): not an answer: Page navigation text, not a Windows service.
+- Terms (×1): not an answer: A page word, not a Windows service.
+- Terms of Service (×1): not an answer: A legal document, not a Windows service.
+- Terms of Use (×1): not an answer: A legal document, not a Windows service.
+- Testing (×1): not an answer: A generic word, not a Windows service.
+- The description describes what each service is (×1): not an answer: Page text from the services documentation, not a service.
+- The service name is the internal name of the service (×1): not an answer: Page text from the services documentation, not a service.
+- Top Freeware Picks (×1): not an answer: Website page heading, not a Windows service.
+- Trademarks (×1): not an answer: A legal page section, not a Windows service.
+- Training (×1): not an answer: A generic word, not a Windows service.
+- Trending repos (×1): not an answer: GitHub page text, not a Windows service.
+- Trust Center (×1): not an answer: A website page, not a Windows service.
+- Tutorials and Video Guides (×1): not an answer: Website page text, not a Windows service.
+- Twitter (×1): not an answer: A social network, not a Windows service.
+- Usage (×1): not an answer: A generic word, not a Windows service.
+- Useful Links (×1): not an answer: Website page text, not a Windows service.
+- Version (×1): not an answer: A generic word, not a Windows service.
+- View all files (×1): not an answer: UI text, not a Windows service.
+- Way Off Base (×1): not an answer: A phrase with no known Windows service of this name.
+- Why GitHub (×1): not an answer: Website page heading, not a Windows service.
+- Windows Server 2016 (×1): not an answer: An operating system release, not a service.
+- Windows.Graphics.Capture (×1): not an answer: A WinRT API namespace, not a Windows service.
+- Y OUTUBE (×1): not an answer: A misspelled website name, not a Windows service.
+- YouTube (×1): not an answer: A website, not a Windows service.
+- Youtube Video (×1): not an answer: A website content type, not a Windows service.
+- _Win10-BlackViper.bat (×1): not an answer: A third-party batch script, not a Windows service.
+- back up or export your registry (×1): not an answer: A how-to phrase about the registry, not a Windows service.
+- black-viper (×1): not an answer: The name of a website and its author, not a Windows service.
+- black-viper-service-configuration (×1): not an answer: A configuration guide page on blackviper.com, not a Windows service.
+- changing directories (×1): not an answer: A shell operation (cd), not a Windows service.
+- comments powered by Disqus (×1): not an answer: Page text from a website comment widget, not a Windows service.
+- gitattributes (×1): not an answer: A Git configuration file, not a Windows service.
+- github/ ISSUE_TEMPLATE (×1): not an answer: A GitHub repository folder name, not a Windows service.
+- http://www.blackviper.com/ (×1): not an answer: A URL, not a Windows service.
+- https://github.com/madbomb122/Win10Script (×1): not an answer: A GitHub repository URL, not a Windows service.
+- https://github.com/madbomb122/WinServiceConfigurator (×1): not an answer: A URL for a third-party configuration tool, not a Windows service.
+- https://notepad-plus-plus.org/ (×1): not an answer: A URL for a text editor's website, not a Windows service.
+- https://www.amazon.com/gp/registry/wishlist/YBAYWBJES5DE/ (×1): not an answer: A shopping wishlist URL, not a Windows service.
+- https://www.reddit.com/user/madbomb122 (×1): not an answer: A Reddit profile URL, not a Windows service.
+- https://www.youtube.com/watch?v=AiL4E56t8YI (×1): not an answer: A YouTube video URL, not a Windows service.
+- madbomb122 (×1): not an answer: A username, not a Windows service.
+- madbomb122@gmail.com (×1): not an answer: An email address, not a Windows service.
+- more resources (×1): not an answer: Generic page text, not a Windows service.
+- powershell-script (×1): not an answer: A generic script type, not a Windows service.
+- screen capture (×1): not an answer: A general computing task, not a Windows service.
+- service-configuration (×1): not an answer: A generic phrase with no named Windows service.
+- services (×1): not an answer: A generic plural, not a named Windows service.
+- signing in (×1): not an answer: A user action, not a Windows service.
+- todo.md (×1): not an answer: A Markdown filename, not a Windows service.
+- windows-10 (×1): not an answer: An operating system version, not a Windows service.
+- www.blackviper.com/ (×1): not an answer: A website address, not a Windows service.
+- © Microsoft 2026 (×1): not an answer: This is copyright page text, not a Windows service.

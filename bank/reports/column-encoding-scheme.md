@@ -152,3 +152,21 @@ Bit Flip:
 | precision | done | 30 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Plain (Plain is Parquet's no-op baseline encoding (values stored back to back); it is listed on the Parquet encodings page, but it is effectively a config/enum value (ENCODING_PLAIN) rather than a scheme that saves space or speeds scans. The Wikipedia article is a namesake. Tier 'Null pointer exception' (npe) would be too common for a deep-in-spec term anyway; if kept it would be leak-level.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/column-encoding-scheme.md: 5.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Plain, AZ64, Direct, MOSTLY16, MOSTLY32, MOSTLY8, Short Repeat.
+- Folded into an existing answer as an alias (2): Byte dictionary -> dictionary encoding, Run Length Encoding / Bit-Packing Hybrid -> run-length encoding.
+- Rejected to design/inbox-rejected/column-encoding-scheme.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

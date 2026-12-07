@@ -1,0 +1,58 @@
+# Missed-guess triage: music-software.md (2026-12-07)
+
+## music-software · Name a music-making program
+
+- Audio editing software Free and open-source Ardour (×1): the model's name 'Ardour' is already in the bank: The guess names Ardour, a free and open-source digital audio workstation, inside extra text.
+- Comparison of MIDI editors and sequencers (×1): not an answer: This is a Wikipedia list page title, not a named program.
+- Comparison of digital audio editors (×1): not an answer: This is a Wikipedia list page title, not a named program.
+- Comparison of free software for audio (×1): not an answer: This is a Wikipedia list page title, not a named program.
+- GNU GPL (×1): not an answer: This is a software license, not a music program.
+- GPL-2.0-or-later (×1): not an answer: This is a license identifier, not a music program.
+- GPL-3.0-or-later (×1): not an answer: This is a license identifier, not a music program.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance text, not a program.
+- List of Linux audio software (×1): not an answer: This is a list page title, not a single named program.
+- No cost (×1): not an answer: This is a price phrase, not a program.
+- OS X (×1): not an answer: This is an operating system, not a music program.
+- RISC OS (×1): not an answer: This is an operating system, not a music program.
+- algorithmic composition (×1): not an answer: This is a compositional technique, not a named program.
+- arpeggios (×1): not an answer: This is a musical technique, not a program.
+- audio plug-ins (×1): not an answer: This is a category of effect or instrument plugins, not a named program.
+- basslines (×1): not an answer: This is a musical element, not a program.
+- chiptune (×1): not an answer: This is a music genre, not a program.
+- chord progressions (×1): not an answer: This is a musical concept, not a program.
+- circuit bending (×1): not an answer: This is a hardware modification practice, not a program.
+- digital audio editors (×1): not an answer: This is a category of software, not a named program.
+- digital audio workstation (×1): not an answer: This is a category of software, not a named program.
+- editors (×1): not an answer: This is a generic category, not a named program.
+- foobar2000 (×1): not an answer: This is an audio player, and players are excluded.
+- formal grammars (×1): not an answer: This is a concept from computer science, not a program.
+- freemium (×1): not an answer: This is a business model, not a program.
+- guitar tablature (×1): not an answer: A notation format for guitar, not a named program.
+- improve it (×1): not an answer: Not a program name; it is a phrase.
+- inactive (×1): not an answer: Not a program name; it is an adjective.
+- inline citations (×1): not an answer: A referencing style, not software.
+- list of guitar tablature software (×1): not an answer: A description of a category, not a named program.
+- mensural notation (×1): not an answer: A historical music notation system, not software.
+- multitrack recording (×1): not an answer: A recording technique, not a program.
+- music education software (×1): not an answer: A broad category, not a named instance.
+- music notation computer programs (×1): not an answer: A broad category, not a named instance.
+- music notation programs (×1): not an answer: A broad category, not a named instance.
+- original research (×1): not an answer: A Wikipedia policy term, not software.
+- percussions (×1): not an answer: An instrument family, not a program.
+- piano roll (×1): not an answer: A editing view or interface found in DAWs, not a named program.
+- programming languages (×1): not an answer: A broad category, not a named instance.
+- proprietary (×1): not an answer: A licensing adjective, not a program.
+- recording studio (×1): not an answer: A physical facility, not software.
+- relate (×1): not an answer: A verb, not a program.
+- sequencers (×1): not an answer: A generic category, not a named instance.
+- sound production (×1): not an answer: A general activity, not a program.
+- sound synthesis (×1): not an answer: A technique, not a program.
+- standalone program (×1): not an answer: A generic term, not a named instance.
+- streaming services (×1): not an answer: A distribution category, not a music-making program.
+- synthesis (×1): not an answer: A general technique, not a named program.
+- tablature (×1): not an answer: A notation format, not a program.
+- talk page (×1): not an answer: A Wikipedia page type, not software.
+- trackers (×1): not an answer: A generic category of music software, not a named program.
+- unit generators (×1): not an answer: A synthesis concept and module type, not a named music program.
+- verifiably mention (×1): not an answer: Page text, not a music-making program.
+- verifying (×1): not an answer: A plain English word, not a music-making program.

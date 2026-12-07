@@ -1,0 +1,464 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## environment-variable · Name an environment variable
+- %APPDATA% [ 31 ] · ×1
+- %CommonProgramFiles · ×1
+- %CommonProgramFiles% [ 31 ] · ×1
+- %CommonProgramW6432% [ 31 ] · ×1
+- %HOMEDRIVE% [ 31 ] · ×1
+- %HOMEPATH% [ 31 ] · ×1
+- %LOCALAPPDATA% [ 31 ] · ×1
+- %PUBLIC% [ 31 ] · ×1
+- %ProgramData% [ 31 ] · ×1
+- %ProgramFiles% [ 31 ] · ×1
+- %ProgramW6432% [ 31 ] · ×1
+- %SystemDrive% [ 31 ] · ×1
+- %SystemRoot% [ 31 ] · ×1
+- %TEMP% [ 31 ] and %TMP% [ 31 ] · ×1
+- %USERPROFILE% [ 31 ] · ×1
+- %windir% · ×1
+- /gettextlib/de_DE/LC_MESSAGES/ textdomain .mo · ×1
+- /gettextlib/fr_FR/LC_MESSAGES/ textdomain .mo · ×1
+- /gettextlib/it/LC_MESSAGES/ textdomain .mo · ×1
+- 2. Shell Command Language · ×1
+- <<< Previous · ×1
+- <pwd.h> · ×1
+- AI Disclaimer · ×1
+- Application Data · ×1
+- BUGS · ×1
+- Blog · ×1
+- Boot management · ×1
+- Bourne shell · ×1
+- C SIDL_DEFAULT_LOCAL_APPDATA · ×1
+- C shell · ×1
+- CCI Multiuser DOS · ×1
+- CCI Multiuser DOS 7.00 · ×1
+- CCI Multiuser DOS 7.21 · ×1
+- CCI Multiuser DOS 7.22 · ×1
+- COLOPHON · ×1
+- COMMONPROGRAMFILES · ×1
+- CSIDL_ADMINTOOLS · ×1
+- CSIDL_ALTSTARTUP · ×1
+- CSIDL_CDBURN_AREA · ×1
+- CSIDL_COMMON_ADMINTOOLS · ×1
+- CSIDL_COMMON_ALTSTARTUP · ×1
+- CSIDL_COMMON_APPDATA · ×1
+- CSIDL_COMMON_DESKTOPDIRECTORY · ×1
+- CSIDL_COMMON_DOCUMENTS · ×1
+- CSIDL_COMMON_FAVORITES · ×1
+- CSIDL_COMMON_MUSIC · ×1
+- CSIDL_COMMON_PICTURES · ×1
+- CSIDL_COMMON_PROGRAMS · ×1
+- CSIDL_COMMON_STARTMENU · ×1
+- CSIDL_COMMON_STARTUP · ×1
+- CSIDL_COMMON_TEMPLATES · ×1
+- CSIDL_COMMON_VIDEO · ×1
+- CSIDL_CONNECTIONS · ×1
+- CSIDL_DEFAULT_APPDATA · ×1
+- CSIDL_DEFAULT_CONTACTS · ×1
+- CSIDL_DEFAULT_COOKIES · ×1
+- CSIDL_DEFAULT_DESKTOP · ×1
+- CSIDL_DEFAULT_DOWNLOADS · ×1
+- CSIDL_DEFAULT_FAVORITES · ×1
+- CSIDL_DEFAULT_HISTORY · ×1
+- CSIDL_DEFAULT_INTERNET_CACHE · ×1
+- CSIDL_DEFAULT_MYDOCUMENTS · ×1
+- CSIDL_DEFAULT_MYMUSIC · ×1
+- CSIDL_DEFAULT_MYPICTURES · ×1
+- CSIDL_DEFAULT_MYVIDEO · ×1
+- CSIDL_DEFAULT_PERSONAL · ×1
+- CSIDL_DEFAULT_PROGRAMS · ×1
+- CSIDL_DEFAULT_QUICKLAUNCH · ×1
+- CSIDL_DEFAULT_RECENT · ×1
+- CSIDL_DEFAULT_SENDTO · ×1
+- CSIDL_DEFAULT_STARTMENU · ×1
+- CSIDL_DEFAULT_STARTUP · ×1
+- CSIDL_DEFAULT_TEMPLATES · ×1
+- CSIDL_DESKTOPDIRECTORY · ×1
+- CSIDL_INTERNET_CACHE · ×1
+- CSIDL_LOCAL_APPDATA · ×1
+- CSIDL_MYDOCUMENTS · ×1
+- CSIDL_MYPICTURES · ×1
+- CSIDL_PROGRAM_FILES · ×1
+- CSIDL_PROGRAM_FILESX86 · ×1
+- CSIDL_PROGRAM_FILES_COMMON · ×1
+- CSIDL_PROGRAM_FILES_COMMONX86 · ×1
+- Caldera DR-OpenDOS 7.02 · ×1
+- Caldera OpenDOS 7.01 · ×1
+- Categories Standard Unix programs · ×1
+- Command Prompt · ×1
+- Concurrent DOS · ×1
+- Concurrent DOS 386 · ×1
+- Concurrent DOS 386 2.0 · ×1
+- Concurrent DOS 386 3.0 · ×1
+- Concurrent DOS XM · ×1
+- Concurrent PC DOS · ×1
+- Concurrent PC DOS 4.1 · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Controlling the Compilation Driver gcc · ×1
+- Copyright and license for this manual page · ×1
+- DEFAULTUSERPROFILE · ×1
+- DESCRIPTION · ×1
+- DOS BIOS · ×1
+- DOS Plus · ×1
+- DOS Plus 1.2 · ×1
+- DOS Program Area · ×1
+- DR Concurrent DOS XM 6.0 · ×1
+- DR Concurrent DOS XM 6.2 · ×1
+- DR DOS · ×1
+- DR DOS 3.31 · ×1
+- DR DOS 3.32 · ×1
+- DR DOS 3.33 · ×1
+- DR DOS 3.34 · ×1
+- DR DOS 3.35 · ×1
+- DR DOS 3.40 · ×1
+- DR DOS 3.41 · ×1
+- DR DOS 3.41T · ×1
+- DR DOS 5.0 · ×1
+- DR DOS 6.0 · ×1
+- DR DOS Panther · ×1
+- DR DOS StarTrek · ×1
+- DR Multiuser DOS · ×1
+- DR Multiuser DOS 5.0 · ×1
+- DR-DOS 7.02 · ×1
+- DR-DOS 7.07 · ×1
+- Dark · ×1
+- Datalight ROM-DOS · ×1
+- Digital Research · ×1
+- Disk management · ×1
+- ENVIRONMENT · ×1
+- EZ-DOS 3.41 · ×1
+- Environment Modules · ×1
+- Environment Variables Wiki · ×1
+- Environment variable · ×1
+- Environment variables · ×1
+- FILES · ×1
+- File contents · ×1
+- File management · ×1
+- File system · ×1
+- File system navigation · ×1
+- GCC Command Options · ×1
+- High contrast · ×1
+- IF ERRORLEVEL · ×1
+- IMS Multiuser DOS · ×1
+- IMS Multiuser DOS 7.1 · ×1
+- ISO 8601 · ×1
+- Last updated on 2025-01-29 · ×1
+- Learn how and when to remove this message · ×1
+- Light · ×1
+- Linux/UNIX system programming training · ×1
+- List of DOS commands · ×1
+- List of POSIX commands · ×1
+- Long filenames · ×1
+- MAC address · ×1
+- MS-DOS 5.0 · ×1
+- MS-DOS 6.0 · ×1
+- MS-DOS 6.2 · ×1
+- MS-DOS 7.0 · ×1
+- Main Index · ×1
+- Maintenance and care · ×1
+- Messages objects are by default searched for in /gettextlib · ×1
+- Michael Kerrisk · ×1
+- Microsoft Windows · ×1
+- Multiuser DOS · ×1
+- NAME · ×1
+- NOTES · ×1
+- NT 3.1 · ×1
+- NT 3.51 · ×1
+- NT 4.0 · ×1
+- Next >>> · ×1
+- Novell DOS 7 · ×1
+- Novell DR Multiuser DOS 5.1 · ×1
+- Novell NetWare · ×1
+- OPTIONS · ×1
+- Options Controlling the Preprocessor · ×1
+- Options for Directory Search · ×1
+- PC DOS 2.0 · ×1
+- PC DOS 5.0 · ×1
+- PC DOS 6.1 · ×1
+- PC DOS 6.3 · ×1
+- PR_SET_FP_MODE · ×1
+- PR_SET_MM · ×1
+- PWB shell · ×1
+- PalmDOS 1.0 · ×1
+- Personal NetWare · ×1
+- Portable Character Set · ×1
+- Previous Versions · ×1
+- Privacy · ×1
+- Recovery Console · ×1
+- SYNOPSIS · ×1
+- Shell builtins · ×1
+- Shell scripts · ×1
+- Software development · ×1
+- Solaris 11.4 · ×1
+- Special folder · ×1
+- Standard Unix programs · ×1
+- Take Command · ×1
+- Target-Specific Options · ×1
+- Terms of Use · ×1
+- Text processing · ×1
+- The LANGUAGE environment variable is "fr_FR:it · ×1
+- The Linux Programming Interface · ×1
+- The default text domain · ×1
+- Trademarks · ×1
+- USMT XML reference · ×1
+- Unix SUS2008 utilities · ×1
+- Unix command line shells · ×1
+- User Environment Variables · ×1
+- User environment · ×1
+- Using Precompiled Headers · ×1
+- Variable · ×1
+- Version 7 Unix · ×1
+- What are these strange =C · ×1
+- Windows 10 · ×1
+- Windows 11 · ×1
+- Windows 2000 · ×1
+- Windows 95 · ×1
+- Windows 9x · ×1
+- Windows Chicago · ×1
+- Windows Console · ×1
+- Windows Domain · ×1
+- Windows ME · ×1
+- Windows NT · ×1
+- Windows NT 3.5 · ×1
+- Windows NT 3.5 and NT 3.51 uses " \WINNT35 · ×1
+- Windows NT 4.0 Terminal Server · ×1
+- Windows NT 4.0 Terminal Server uses " \WTSRV · ×1
+- Windows NT family · ×1
+- Windows PowerShell · ×1
+- Windows Registry · ×1
+- Windows Support Tools · ×1
+- Windows Terminal · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- Windows XP and newer versions use " \WINDOWS · ×1
+- Windows error reporting · ×1
+- Windows-on-Windows 64-bit · ×1
+- adding citations to reliable sources · ×1
+- associative array · ×1
+- auditpol · ×1
+- basename · ×1
+- bash · ×1
+- batch file parameters · ×1
+- batchjobs · ×1
+- bitsadmin · ×1
+- bootsect · ×1
+- capabilities · ×1
+- catopen · ×1
+- cd · ×1
+- changing directories · ×1
+- chdir · ×1
+- clearenv · ×1
+- command interpreter · ×1
+- command processor · ×1
+- command-line · ×1
+- command-line shells · ×1
+- computer terminal · ×1
+- ctime · ×1
+- dcgettext · ×1
+- dcgettext_l · ×1
+- dcngettext · ×1
+- dcngettext_l · ×1
+- directory passwords · ×1
+- directory structure · ×1
+- diskcomp · ×1
+- diskcopy · ×1
+- diskpart · ×1
+- diskraid · ×1
+- diskshadow · ×1
+- dispdiag · ×1
+- dl_iterate_phdr · ×1
+- dladdr · ×1
+- dlinfo · ×1
+- dlmopen · ×1
+- dlopen · ×1
+- dlsym · ×1
+- documentation · ×1
+- domain controller · ×1
+- driverquery · ×1
+- drvspace · ×1
+- elf · ×1
+- env · ×1
+- environ · ×1
+- eventcreate · ×1
+- eventtriggers · ×1
+- exec · ×1
+- executable files · ×1
+- execve · ×1
+- extrac32 · ×1
+- feature_test_macros · ×1
+- fix setx.exe not found bug · ×1
+- fmtmsg · ×1
+- forfiles · ×1
+- fork · ×1
+- getauxval · ×1
+- getdate · ×1
+- getenv · ×1
+- gethostbyname · ×1
+- gettext · ×1
+- gpresult · ×1
+- gpupdate · ×1
+- graftabl · ×1
+- here · ×1
+- hostname · ×1
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ · ×1
+- https://www.kernel.org/doc/man-pages/ · ×1
+- improve this article · ×1
+- intro · ×1
+- ipconfig · ×1
+- isalpha · ×1
+- jambit GmbH · ×1
+- ld · ×1
+- ld.so · ×1
+- ld.so.conf · ×1
+- ldconfig · ×1
+- ldd · ×1
+- less · ×1
+- loaddrive · ×1
+- locale · ×1
+- localedef · ×1
+- localtime · ×1
+- localtime_r · ×1
+- login · ×1
+- lpr · ×1
+- lttng-ust · ×1
+- lttng-ust-cyg-profile · ×1
+- malloc · ×1
+- man · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- manage-bde · ×1
+- memory footprint · ×1
+- memusage · ×1
+- mktime · ×1
+- mmap · ×1
+- newlocale · ×1
+- newspapers · ×1
+- nfs.conf · ×1
+- ngettext · ×1
+- non-exported variables · ×1
+- nslookup · ×1
+- ntbackup · ×1
+- openfiles · ×1
+- operating system · ×1
+- pam · ×1
+- pam_env · ×1
+- pam_env.conf · ×1
+- passwd · ×1
+- pcp-atopsar · ×1
+- pcp-buddyinfo · ×1
+- pcp-free · ×1
+- pcp-meminfo · ×1
+- pcp-mpstat · ×1
+- pcp-netstat · ×1
+- pcp-nfsiostat · ×1
+- pcp-pidstat · ×1
+- pcp-ps · ×1
+- pcp-rocestat · ×1
+- pcp-slabinfo · ×1
+- pcp-uptime · ×1
+- pcp-xsos · ×1
+- pcp-zoneinfo · ×1
+- pcp2arrow · ×1
+- pcp2json · ×1
+- pcp2openmetrics · ×1
+- pcp2opentelemetry · ×1
+- pcp2template · ×1
+- pcp2xlsx · ×1
+- pcp2xml · ×1
+- pcpintro · ×1
+- pldd · ×1
+- pmchart · ×1
+- pmclient · ×1
+- pmdiff · ×1
+- pmdumptext · ×1
+- pmgetconfig · ×1
+- pmie · ×1
+- pminfo · ×1
+- pmlc · ×1
+- pmlogcheck · ×1
+- pmlogdump · ×1
+- pmlogextract · ×1
+- pmloglabel · ×1
+- pmlogreduce · ×1
+- pmlogsummary · ×1
+- pmnewcontextzone · ×1
+- pmnewzone · ×1
+- pmprobe · ×1
+- pmrep · ×1
+- pmseries · ×1
+- pmstat · ×1
+- pmval · ×1
+- pmview · ×1
+- pnpunattend · ×1
+- prctl · ×1
+- printenv · ×1
+- printf · ×1
+- proc_pid_environ · ×1
+- processes · ×1
+- pthreads · ×1
+- putenv · ×1
+- readonly · ×1
+- refsutil · ×1
+- regsvr32 · ×1
+- relocated · ×1
+- replaces · ×1
+- return to top of page · ×1
+- robocopy · ×1
+- rtld-audit · ×1
+- run-time environment · ×1
+- scandisk · ×1
+- scanf · ×1
+- schtasks · ×1
+- sd_bus_default · ×1
+- secure_getenv · ×1
+- setenv · ×1
+- setjmp · ×1
+- setlocale · ×1
+- sh · ×1
+- shutdown · ×1
+- signing in · ×1
+- sln · ×1
+- sort · ×1
+- sprof · ×1
+- ssh-agent · ×1
+- ssh-keygen · ×1
+- ssh-keyscan · ×1
+- strcoll · ×1
+- strftime · ×1
+- strtod · ×1
+- strxfrm · ×1
+- su · ×1
+- sxstrace · ×1
+- systemd-system.conf · ×1
+- systemd.exec · ×1
+- systeminfo · ×1
+- taskkill · ×1
+- tasklist · ×1
+- tcgetwinsize · ×1
+- tempnam · ×1
+- terminal emulator · ×1
+- terminate-and-stay-resident programs · ×1
+- textdomain · ×1
+- thousands-separators · ×1
+- tolower · ×1
+- toupper · ×1
+- tpmvscmgr · ×1
+- tracerpt · ×1
+- tset · ×1
+- tunables.conf · ×1
+- typeperf · ×1
+- tzselect · ×1
+- tzset · ×1
+- udev_device_new_from_syspath · ×1
+- underscore · ×1
+- unsetenv · ×1
+- uselib · ×1
+- utilities · ×1
+- variables · ×1
+- vssadmin · ×1
+- wevtutil · ×1
+- © Microsoft 2026 · ×1
+

@@ -1,0 +1,64 @@
+# Missed-guess triage: vaporware.md (2026-12-07)
+
+## vaporware · Name a piece of vaporware
+
+- 3G (×1): not an answer: A mobile telecom standard that shipped on schedule, not vaporware.
+- Commercial software Retail software (×1): not an answer: Category phrase or page text, not a product.
+- Deceptive and/or illicit (×1): not an answer: Page text or a description, not a product.
+- Digital rights management (×1): not an answer: A general concept, not a specific product.
+- Doom 3 (×1): not an answer: Released in 2004, not vaporware.
+- E3 2004 (×1): not an answer: A trade show, not a product.
+- E3 2009 (×1): not an answer: A trade show, not a product.
+- E3 2015 (×1): not an answer: A trade show, not a product.
+- E3 2017 (×1): not an answer: A trade show, not a product.
+- E3 2021 (×1): not an answer: A trade show, not a product.
+- Free and open-source software (×1): not an answer: A software category, not a specific product.
+- Freely redistributable software (×1): not an answer: A software category, not a specific product.
+- Intellivision Entertainment (×1): not an answer: A company name, not a product.
+- List of failed and overbudget custom software projects (×1): not an answer: A Wikipedia list title, not a product.
+- Mod DB (×1): not an answer: A mod-hosting website that is not vaporware.
+- Neo Geo (×1): not an answer: Hardware that shipped in 1990, not vaporware.
+- Pay what you want Careware (×1): not an answer: A licensing or payment model, not a product.
+- Permissive software license (×1): not an answer: A license category, not a product.
+- Potentially unwanted program (×1): not an answer: A malware category, not a product.
+- S.T.A.L.K.E.R (×1): **to the Inbox** as S.T.A.L.K.E.R. 2: Heart of Chornobyl (leak): The sequel was announced in 2010 and notoriously delayed until 2024.
+- Second Battle of Fallujah (×1): not an answer: A military battle, not a product.
+- Shaq Fu (×1): not an answer: Shipped on time in 1994 and flopped, so it is not vaporware.
+- Software based on their license (×1): not an answer: Vague phrase, not a product.
+- Software license manager (×1): not an answer: A generic software category, not a specific product.
+- Software protection dongle (×1): not an answer: A generic hardware category, not a specific product.
+- Software release life cycle (×1): not an answer: A general process concept, not a named product.
+- Source-available software (×1): not an answer: A licensing category, not a specific product.
+- Wii U (×1): not an answer: Shipped on schedule in 2012 and flopped, so it is not vaporware.
+- arcade game (×1): not an answer: A genre or category, not a specific product.
+- augmented reality (×1): not an answer: A technology concept, not a specific product.
+- category (×1): not an answer: A generic word, not a product.
+- code name (×1): not an answer: A naming practice, not a product.
+- controversy (×1): not an answer: A general noun, not a product.
+- crowdfunded (×1): not an answer: An adjective describing funding, not a product.
+- crowdfunding (×1): not an answer: A funding method, not a product.
+- development cycle (×1): not an answer: A general process concept, not a product.
+- development hell (×1): not an answer: A slang term for troubled development, not a named product.
+- early access (×1): not an answer: A sales model, not a product.
+- eighth-generation (×1): not an answer: A console generation label, not a product.
+- first-person shooter (×1): not an answer: A game genre, not a specific product.
+- greenlit (×1): not an answer: Refers to Steam Greenlight approval, a process rather than a product.
+- hardware (×1): not an answer: A generic category, not a named product.
+- high fidelity (×1): not an answer: A quality descriptor, not a product.
+- initial development (×1): not an answer: A general process phase, not a product.
+- intellectual property (×1): not an answer: A legal concept, not a product.
+- list (×1): not an answer: A generic word, not a product.
+- modding (×1): not an answer: An activity, not a product.
+- ninth-generation (×1): not an answer: A console generation label, not a product.
+- office suite (×1): not an answer: A software category, not a specific product.
+- product development (×1): not an answer: A general process concept, not a product.
+- pump and dump (×1): not an answer: A stock-fraud term, not a tech product or vaporware.
+- puzzle (×1): not an answer: A generic word for a game type, not a named product.
+- real-time strategy (×1): not an answer: A game genre, not a named instance.
+- reboot (×1): not an answer: A generic term for restarting a system, not a named product.
+- remake (×1): not an answer: A generic term for a rebuilt game, not a named product.
+- road shows (×1): not an answer: Not a known named vaporware product.
+- series (×1): not an answer: A generic term for a group of related products, not a named instance.
+- software (×1): not an answer: A generic category, not a named product.
+- tactical shooter (×1): not an answer: A game genre, not a named instance.
+- the novel of the same name (×1): not an answer: A joke or filler phrase, not a product name.

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.chessprogramming.org/Engines",
+   "why": "Chess Programming Wiki's manually maintained alphabetical list of chess engines and machines, including historical ones like Belle, Kaissa and Turochamp. The URL comes from the search summary, which recommends opening this page; the results only returned older snapshots of it."
+  },
+  {
+   "url": "https://www.chessprogramming.org/Category:Engines",
+   "why": "Chess Programming Wiki category that lists every engine page tagged 'engines', with 18 subcategories (Open Source, Dedicated, NN, Company, Experimental, Chess Variants, etc.)"
+  },
+  {
+   "url": "https://www.computerchess.org.uk/ccrl/4040/",
+   "why": "CCRL 40/15 rating list (current host), a full table of all rated engines and versions, 64-bit by default"
+  },
+  {
+   "url": "https://ccrl.chessdom.com/ccrl/4040/",
+   "why": "Older mirror of the CCRL 40/15 engine rating list. It may be out of date since the lists moved to computerchess.org.uk."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_chess_software",
+   "why": "Wikipedia list of chess software with an engines section (Stockfish, Komodo, Leela Chess Zero, Houdini, Fritz, Rybka...). It only covers engines with Wikipedia articles and mixes in GUIs and websites, so those need filtering out."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Chess_engines",
+   "why": "Wikipedia category listing every chess engine article"
+  }
+ ]
+}

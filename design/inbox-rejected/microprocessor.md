@@ -1,0 +1,1125 @@
+# Rejected from the microprocessor Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Core Ultra 5 250K Plus | 250K Plus (suggested: race) — SKU-level product name, not a chip or design name.
+- Core Ultra 5 250KF Plus | 250KF Plus (suggested: race) — SKU-level product name.
+- Core Ultra 7 270HX Plus | 270HX Plus (suggested: race) — SKU-level product name.
+- Core Ultra 7 270K Plus | 270K Plus (suggested: race) — SKU-level product name.
+- Core Ultra 9 290HX Plus | 290HX Plus (suggested: race) — SKU-level product name.
+- AMD A8-7670K | A8-7670K (suggested: heisenbug) — A8-7670K is a SKU part number.
+- AVR (suggested: npe) — AVR is a microcontroller family.
+- Athlon (suggested: npe) — Product-line brand like Pentium; scope excludes brands.
+- Athlon 64 (suggested: leak) — Brand/product line, not a named design.
+- Athlon 64 FX (suggested: race) — Brand/product line variant.
+- Athlon 64 X2 (suggested: leak) — Brand/product line variant.
+- Athlon II (suggested: race) — Brand/product line variant.
+- Athlon MP (suggested: race) — Brand/product line variant.
+- Athlon X2 (suggested: leak) — Brand/product line variant.
+- Athlon XP (suggested: leak) — Brand/product line variant.
+- Athlon XP-M (suggested: heisenbug) — Brand/product line variant.
+- Celeron (suggested: npe) — Brand/product line.
+- Celeron D (suggested: race) — Brand/product line variant.
+- Celeron M (suggested: race) — Brand/product line variant.
+- Core M-5Ynn (suggested: heisenbug) — Part-number pattern, not a design name.
+- Duron (suggested: npe) — Duron is an AMD brand/product line
+- ETRAX CRIS (suggested: heisenbug) — ETRAX CRIS is a microcontroller/SoC line by Axis
+- EPYC (suggested: npe) — EPYC is an AMD brand/product line
+- Intel 80251 (suggested: heisenbug) — Intel 80251 is an 8051-family microcontroller
+- Intel 8048 (suggested: race) — Intel 8048 is a microcontroller
+- Intel 8051 (suggested: race) — Intel 8051 is a microcontroller
+- Intel Atom (suggested: npe) — Intel Atom is a brand/product line
+- Intel Core (suggested: npe) — Intel Core is a brand/product line
+- Intel Core 2 (suggested: leak) — Core 2 is a brand/product line
+- Intel Pentium (suggested: off-by-one) — Pentium is a brand/product line
+- Mobile Athlon 4 (suggested: race) — Mobile product-line variant of the Athlon brand, not a named design.
+- Mobile Duron (suggested: leak) — Mobile variant of the Duron brand, not a distinct design.
+- Mobile Sempron (suggested: leak) — Mobile variant of the Sempron brand, not a distinct design.
+- Opteron (suggested: npe) — Opteron is an AMD brand, not a chip or design name.
+- Pentium (suggested: off-by-one) — Pentium is an Intel brand, explicitly out of scope.
+- Pentium Gold (suggested: race) — Marketing brand tier spanning many microarchitectures, not a chip.
+- AMD Ryzen | Ryzen (suggested: npe) — Brand or product line, excluded by scope.
+- SPARC (suggested: npe) — Bare instruction-set name, excluded.
+- Sempron (suggested: race) — Brand name, excluded by scope.
+- Tegra | Tegra family (suggested: npe) — Tegra is an SoC marketing line.
+- AMD Turion | Turion (suggested: leak) — Turion is an AMD brand line.
+- AMD Turion 64 | Turion 64 (suggested: leak) — Turion 64 is a brand line.
+- AMD Turion 64 X2 | Turion 64 X2 (suggested: race) — Turion 64 X2 is a brand line variant.
+- AMD Turion II | Turion II (suggested: race) — Turion II is a brand line.
+- DEC VAX | VAX (suggested: leak) — VAX is an architecture name, not a chip.
+- Xeon (suggested: npe) — Xeon is a brand/product line.
+- Xeon 5110 (suggested: heisenbug) — Xeon 5110 is a SKU part number.
+- Xeon 5120 (suggested: heisenbug) — Xeon 5120 is a SKU part number.
+- Xeon 5130 (suggested: heisenbug) — Xeon 5130 is a SKU part number.
+- Xeon 5140 (suggested: heisenbug) — Xeon 5140 is a SKU part number.
+- Xeon 5150 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Xeon E5310 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Xeon E5320 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Xeon E5335 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Xeon E5345 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2100 | i3-2100 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2102 | i3-2102 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2105 | i3-2105 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2120 | i3-2120 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2125 | i3-2125 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-2130 | i3-2130 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-3210 | i3-3210 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-3220 | i3-3220 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-3225 | i3-3225 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-3240 | i3-3240 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-3250 | i3-3250 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-6100 | i3-6100 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-6300 | i3-6300 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i3-6320 | i3-6320 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i5-2300 | i5-2300 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i5-2310 | i5-2310 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i5-2320 | i5-2320 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i5-2400 | i5-2400 (suggested: heisenbug) — Part number/SKU, out of scope.
+- Intel Core i5-2500 | i5-2500 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-3330 | i5-3330 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-3450 | i5-3450 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-3470 | i5-3470 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-3550 | i5-3550 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-3570 | i5-3570 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-4590 | i5-4590 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-4690 | i5-4690 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-6400 | i5-6400 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-6500 | i5-6500 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i5-6600 | i5-6600 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i7-2600 | i7-2600 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i7-3770 | i7-3770 (suggested: race) — Part number/SKU, out of scope.
+- Intel Core i7-6700 | i7-6700 (suggested: race) — Part number/SKU, out of scope.
+
+## 2026-12-07
+
+- AVR32 (suggested: race) — Instruction-set architecture, not a chip.
+- Apple M1 (suggested: npe) — SoC marketing name, out of scope.
+- Conroe XE (suggested: heisenbug) — Extreme Edition SKU, not a design.
+- Core Duo (suggested: race) — Brand/product name, not a chip design.
+- Apple M2 | M2 Series (suggested: npe) — SoC marketing name, out of scope.
+- Itanium 2 Madison 1.3 GHz | Madison 1.3 GHz (suggested: race) — Clock-speed SKU of Itanium 2 Madison.
+- Itanium 2 Madison 1.4 GHz | Madison 1.4 GHz (suggested: race) — Clock-speed SKU of Itanium 2 Madison.
+- Itanium 2 Madison 1.5 GHz | Madison 1.5 GHz (suggested: race) — Clock-speed SKU of Itanium 2 Madison.
+- Itanium 2 McKinley 1 GHz | McKinley 1 GHz (suggested: race) — Clock-speed SKU of Itanium 2 McKinley.
+- Meteor Lake-H (suggested: race) — Segment variant of Meteor Lake, like Coffee Lake-R; excluded.
+- Meteor Lake-PS (suggested: heisenbug) — Segment variant of Meteor Lake; excluded.
+- NEC V30/V33 (suggested: leak) — Combined two-chip phrase, not one answer.
+- NEC V60/V70/V80 (suggested: race) — Combined three-chip phrase, not one answer.
+- Paxville DP (suggested: heisenbug) — Segment variant of the Paxville core, not a distinct design.
+- Paxville MP (suggested: heisenbug) — Segment variant of the Paxville core, not a distinct design.
+- Pentium Extreme Edition 965 | Pentium 965 EE (suggested: heisenbug) — Specific SKU, excluded as a part number.
+- Phenom X3 (suggested: heisenbug) — Product-line SKU grouping, not a design name.
+- Phenom X4 (suggested: race) — Product-line SKU grouping, not a design name.
+- Raptor Lake-H (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Raptor Lake-HX (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Raptor Lake-P (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Raptor Lake-PX (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Raptor Lake-S (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Raptor Lake-U (suggested: heisenbug) — Segment variant of Raptor Lake; excluded.
+- Rocket Lake-S (suggested: heisenbug) — Segment variant of Rocket Lake; excluded.
+- Tiger Lake-H (suggested: heisenbug) — Segment variant of Tiger Lake; excluded.
+- Tiger Lake-H35 (suggested: heisenbug) — Segment variant of Tiger Lake, like Coffee Lake-R; SKU-level.
+- Tiger Lake-UP3 (suggested: heisenbug) — Segment variant of Tiger Lake; SKU-level.
+- Tiger Lake-UP4 (suggested: heisenbug) — Segment variant of Tiger Lake; SKU-level.
+- Intel Xeon Phi | Xeon Phi (suggested: leak) — Product line/brand of manycore coprocessors, not a single chip name.
+- Intel Yorkfield CL | Yorkfield CL (suggested: heisenbug) — Variant of Yorkfield; a SKU-level subtype.
+- Intel 80151 (suggested: heisenbug) — 8051-family microcontroller, which the scope excludes.
+- Core i5-1005G1 | 1005G1 (suggested: heisenbug) — SKU part number.
+- Core 3 100U | 100U (suggested: heisenbug) — SKU part number.
+- Core i3-10100F | 10100F (suggested: heisenbug) — SKU part number.
+- Core i3-10100T | 10100T (suggested: heisenbug) — SKU part number.
+- Core i5-10210U | 10210U (suggested: heisenbug) — SKU part number.
+- Core i5-10300T | 10300T (suggested: heisenbug) — SKU part number.
+- Core i5-10400F | 10400F (suggested: race) — SKU part number.
+- Core i5-10400T | 10400T (suggested: heisenbug) — SKU part number.
+- Core i5-10500T | 10500T (suggested: heisenbug) — SKU part number.
+- Core i5-10510U | 10510U (suggested: heisenbug) — SKU part number.
+- Core i5-10510Y | 10510Y (suggested: heisenbug) — SKU part number.
+- 105UL (suggested: heisenbug) — SKU part number.
+- Core i5-10600K | 10600K (suggested: race) — SKU part number.
+- Core i5-10600KF | 10600KF (suggested: race) — SKU part number.
+- Core i5-10600T | 10600T (suggested: heisenbug) — SKU part number.
+- Core i7-1060G7 | 1060G7 (suggested: heisenbug) — SKU part number.
+- Core i7-10610U | 10610U (suggested: heisenbug) — SKU part number.
+- Core i7-1065G7 | 1065G7 (suggested: heisenbug) — SKU part number.
+- Core i7-10700F | 10700F (suggested: race) — SKU part number.
+- Core i7-10700K | 10700K (suggested: race) — SKU part number.
+- Core i7-10700KF | 10700KF (suggested: race) — SKU part number.
+- Core i7-10700T | 10700T (suggested: heisenbug) — Part number/SKU; scope excludes SKUs like i7-8700K
+- Intel Core i7-10710U | 10710U (suggested: race) — Part number/SKU
+- Intel Core i9-10850K | 10850K (suggested: race) — Part number/SKU
+- Intel Core i9-10900F | 10900F (suggested: leak) — Part number/SKU
+- Intel Core i9-10900K | 10900K (suggested: leak) — Part number/SKU
+- Intel Core i9-10900KF | 10900KF (suggested: race) — Part number/SKU
+- Intel Core i9-10900T | 10900T (suggested: race) — Part number/SKU
+- Intel Core i3-1110G4 | 1110G4 (suggested: race) — Part number/SKU
+- Intel Core i3-1115G4 | 1115G4 (suggested: race) — Part number/SKU
+- Intel Core i3-1120G4 | 1120G4 (suggested: race) — Part number/SKU
+- Intel Core i3-1125G4 | 1125G4 (suggested: race) — Part number/SKU
+- Intel Core i5-11260H | 11260H (suggested: race) — Part number/SKU
+- Intel Core i5-11300H | 11300H (suggested: race) — Part number/SKU
+- Intel Core i7-1130G7 | 1130G7 (suggested: race) — Part number/SKU
+- Intel Core i5-11320H | 11320H (suggested: race) — Part number/SKU
+- Intel Core i7-1135G7 | 1135G7 (suggested: leak) — Part number/SKU
+- Intel Core i7-11370H | 11370H (suggested: race) — Part number/SKU
+- Intel Core i7-11375H | 11375H (suggested: race) — Part number/SKU
+- Intel Core i7-11390H | 11390H (suggested: race) — Part number/SKU
+- Intel Core i5-11400F | 11400F (suggested: leak) — Part number/SKU
+- Intel Core i5-11400H | 11400H (suggested: race) — Part number/SKU
+- Intel Core i5-11400T | 11400T (suggested: race) — Part number/SKU
+- Intel Core i7-1140G7 | 1140G7 (suggested: race) — Part number/SKU
+- Intel Core i7-1145G7 | 1145G7 (suggested: race) — Part number/SKU
+- Intel Core i5-11500H | 11500H (suggested: race) — Part number/SKU
+- Intel Core i5-11500T | 11500T (suggested: race) — Part number/SKU
+- Intel Core i5-1155G7 | 1155G7 (suggested: leak) — Part number/SKU
+- 115U (suggested: heisenbug) — Bare part number fragment
+- 11600H (suggested: race) — Bare part number fragment
+- Intel Core i5-11600K | 11600K (suggested: npe) — Part number/SKU
+- Intel Core i5-11600KF | 11600KF (suggested: race) — Part number/SKU
+- Intel Core i5-11600T | 11600T (suggested: race) — Part number/SKU
+- Intel Core i7-1160G7 | 1160G7 (suggested: leak) — Part number/SKU
+- Intel Core i7-1165G7 | 1165G7 (suggested: leak) — Part number/SKU
+- Intel Core i7-11700F | 11700F (suggested: race) — Part number/SKU
+- Intel Core i7-11700K | 11700K (suggested: npe) — Part number/SKU
+- Intel Core i7-11700KF | 11700KF (suggested: race) — Part number/SKU
+- Intel Core i7-11700T | 11700T (suggested: race) — Part number/SKU
+- Intel Core i7-11800H | 11800H (suggested: race) — Part number/SKU
+- Intel Core i7-1180G7 | 1180G7 (suggested: leak) — Part number/SKU
+- Intel Core i7-11850H | 11850H (suggested: race) — SKU/part number; scope excludes i7-8700K-style part numbers
+- 11855M (suggested: heisenbug) — Bare part number/SKU suffix
+- Intel Core i7-1185G7 | 1185G7 (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-11900F | 11900F (suggested: race) — SKU/part number; out of scope
+- Intel Core i9-11900H | 11900H (suggested: race) — SKU/part number; out of scope
+- Intel Core i9-11900K | 11900K (suggested: npe) — SKU/part number; out of scope
+- Intel Core i9-11900KF | 11900KF (suggested: race) — SKU/part number; out of scope
+- Intel Core i9-11900T | 11900T (suggested: race) — SKU/part number; out of scope
+- Intel Core i9-11950H | 11950H (suggested: heisenbug) — SKU/part number; out of scope
+- 11955M (suggested: heisenbug) — Bare part number/SKU suffix
+- Intel Core i7-1195G7 | 1195G7 (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i9-11980HK | 11980HK (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core Ultra 5 120U | 120U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i3-12100F | 12100F (suggested: race) — SKU/part number; out of scope
+- Intel Core i3-12100T | 12100T (suggested: heisenbug) — SKU/part number; out of scope
+- 1210U (suggested: heisenbug) — Bare part number/SKU suffix
+- Intel Core i5-1215U | 1215U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i7-1220P | 1220P (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i3-12300T | 12300T (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1230U | 1230U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-12400F | 12400F (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-12400T | 12400T (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i7-1240P | 1240P (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1240U | 1240U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-12450H | 12450H (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-12450HX | 12450HX (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1245U | 1245U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i7-12500H | 12500H (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-12500T | 12500T (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1250P | 1250P (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1250U | 1250U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-1255U | 1255U (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core Ultra 5 125H | 125H (suggested: heisenbug) — SKU/part number; out of scope
+- 125HL (suggested: heisenbug) — Bare part number/SKU suffix
+- Intel Core Ultra 5 125U | 125U (suggested: race) — SKU/part number; out of scope
+- 125UL (suggested: heisenbug) — Bare part number/SKU suffix
+- Intel Core i7-12600H | 12600H (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-12600HX | 12600HX (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i5-12600K | 12600K (suggested: leak) — SKU/part number; out of scope
+- Intel Core i5-12600KF | 12600KF (suggested: leak) — SKU/part number; out of scope
+- Intel Core i5-12600T | 12600T (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i5-1260P | 1260P (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i5-1260U | 1260U (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i7-12650H | 12650H (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-12650HX | 12650HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-1265U | 1265U (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i7-12700F | 12700F (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i7-12700H | 12700H (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i7-12700K | 12700K (suggested: npe) — Part number/SKU, excluded by scope
+- Intel Core i7-12700KF | 12700KF (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i7-12700T | 12700T (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-1270P | 1270P (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i7-12800H | 12800H (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-12800HX | 12800HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-1280P | 1280P (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i9-12850HX | 12850HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i9-12900F | 12900F (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i9-12900H | 12900H (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i9-12900HK | 12900HK (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i9-12900HX | 12900HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i9-12900K | 12900K (suggested: leak) — Part number/SKU, excluded by scope
+- Intel Core i9-12900KF | 12900KF (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i9-12900KS | 12900KS (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i9-12900T | 12900T (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i9-12950HX | 12950HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i3-1305U | 1305U (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i3-13100F | 13100F (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i3-13100T | 13100T (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i5-1315U | 1315U (suggested: race) — Part number/SKU, excluded by scope
+- 1334U (suggested: heisenbug) — Bare part number, excluded by scope
+- Intel Core i5-1335U | 1335U (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i5-13400F | 13400F (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i5-13400T | 13400T (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i5-1340P | 1340P (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i5-13420H | 13420H (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i5-13450HX | 13450HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- 1345U (suggested: heisenbug) — Bare part number, excluded by scope
+- Intel Core i5-13490F | 13490F (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-13500H | 13500H (suggested: race) — Part number/SKU, excluded by scope
+- Intel Core i7-13500HX | 13500HX (suggested: heisenbug) — Part number/SKU, excluded by scope
+- Intel Core i7-13500T | 13500T (suggested: heisenbug) — SKU/part number (i7-13500T); out of scope
+- Intel Core i5-13505H | 13505H (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-1350P | 1350P (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-1355U | 1355U (suggested: race) — SKU/part number; out of scope
+- 135H (suggested: heisenbug) — Bare SKU suffix fragment; out of scope
+- 135HL (suggested: heisenbug) — Bare SKU suffix fragment; out of scope
+- 135U (suggested: heisenbug) — Bare SKU suffix fragment; out of scope
+- 135UL (suggested: heisenbug) — Bare SKU suffix fragment; out of scope
+- 13600H (suggested: race) — Bare SKU part number; out of scope
+- Intel Core i5-13600HX | 13600HX (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-13600K | 13600K (suggested: npe) — SKU/part number; out of scope
+- Intel Core i5-13600KF | 13600KF (suggested: leak) — SKU/part number; out of scope
+- Intel Core i5-13600T | 13600T (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-1360P | 1360P (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13620H | 13620H (suggested: race) — SKU/part number; out of scope
+- Intel Core i5-13650HX | 13650HX (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-1365U | 1365U (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13700F | 13700F (suggested: leak) — SKU/part number; out of scope
+- Intel Core i7-13700H | 13700H (suggested: leak) — SKU/part number; out of scope
+- Intel Core i7-13700HX | 13700HX (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13700K | 13700K (suggested: npe) — SKU/part number; out of scope
+- Intel Core i7-13700KF | 13700KF (suggested: leak) — SKU/part number; out of scope
+- Intel Core i7-13700T | 13700T (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13705H | 13705H (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-1370P | 1370P (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13790F | 13790F (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13800H | 13800H (suggested: race) — SKU/part number; out of scope
+- Intel Core i7-13850HX | 13850HX (suggested: race) — SKU/part number; out of scope
+- Intel Core i9-13900F | 13900F (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900H | 13900H (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900HK | 13900HK (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900HX | 13900HX (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900K | 13900K (suggested: npe) — SKU/part number; out of scope
+- Intel Core i9-13900KF | 13900KF (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900KS | 13900KS (suggested: leak) — SKU/part number; out of scope
+- Intel Core i9-13900T | 13900T (suggested: leak) — SKU/part number; out of scope
+- 13905H (suggested: race) — Bare SKU part number; out of scope
+- Intel Core i9-13950HX | 13950HX (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i9-13980HX | 13980HX (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i3-14100F | 14100F (suggested: heisenbug) — SKU/part number; out of scope
+- Intel Core i3-14100T | 14100T (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14400F | 14400F (suggested: race) — Part number/SKU, out of scope
+- Intel Core i5-14400T | 14400T (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14450HX | 14450HX (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14490F | 14490F (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14500HX | 14500HX (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14500T | 14500T (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core i5-14600K | 14600K (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i5-14600KF | 14600KF (suggested: race) — Part number/SKU, out of scope
+- Intel Core i5-14600T | 14600T (suggested: race) — Part number/SKU, out of scope
+- Intel Core i7-14650HX | 14650HX (suggested: race) — Part number/SKU, out of scope
+- Intel Core i7-14700F | 14700F (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i7-14700HX | 14700HX (suggested: race) — Part number/SKU, out of scope
+- Intel Core i7-14700K | 14700K (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i7-14700KF | 14700KF (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i7-14700T | 14700T (suggested: race) — Part number/SKU, out of scope
+- 14790F (suggested: race) — Bare SKU suffix, out of scope
+- Intel Core i9-14900F | 14900F (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i9-14900HX | 14900HX (suggested: race) — Part number/SKU, out of scope
+- Intel Core i9-14900K | 14900K (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i9-14900KF | 14900KF (suggested: leak) — Part number/SKU, out of scope
+- Intel Core i9-14900KS | 14900KS (suggested: race) — Part number/SKU, out of scope
+- Intel Core i9-14900T | 14900T (suggested: race) — Part number/SKU, out of scope
+- 150U (suggested: race) — Bare SKU suffix, out of scope
+- Intel Core Ultra 7 155H | 155H (suggested: leak) — Part number/SKU, out of scope
+- 155HL (suggested: race) — Bare SKU suffix, out of scope
+- Intel Core Ultra 7 155U | 155U (suggested: leak) — Part number/SKU, out of scope
+- Intel Core Ultra 7 155UL | 155UL (suggested: race) — Part number/SKU, out of scope
+- 164U (suggested: race) — Bare SKU suffix, out of scope
+- Intel Core Ultra 7 165H | 165H (suggested: leak) — Part number/SKU, out of scope
+- 165HL (suggested: race) — Bare SKU suffix, out of scope
+- Intel Core Ultra 5 165U | 165U (suggested: heisenbug) — Part number/SKU, out of scope
+- 165UL (suggested: heisenbug) — Bare SKU suffix, out of scope
+- Intel Core Ultra 9 185H | 185H (suggested: heisenbug) — Part number/SKU, out of scope
+- 201E (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 201TE (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 210H (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 211E (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 211TE (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 213PE (suggested: heisenbug) — Bare SKU suffix, out of scope
+- 213PTE (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 220H (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 220U (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 221E (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 221TE (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 223PE (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 223PQE (suggested: heisenbug) — Bare SKU/part number, out of scope
+- 223PTE (suggested: heisenbug) — Bare SKU/part number, out of scope
+- Intel Core Ultra 225F | 225F (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 225H | 225H (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 225U | 225U (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 226V | 226V (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 228V | 228V (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 235H | 235H (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 235HX | 235HX (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 235T | 235T (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 235U | 235U (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 236V | 236V (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 238V | 238V (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 240H | 240H (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 245HX | 245HX (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 245K | 245K (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 245KF | 245KF (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 245T | 245T (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 250H | 250H (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 250U | 250U (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 251E | 251E (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 251HX | 251HX (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 251TE | 251TE (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 253PE | 253PE (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 253PQE | 253PQE (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 253PTE | 253PTE (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 255H | 255H (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 255HX | 255HX (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 255U | 255U (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 5 256V | 256V (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 5 258V | 258V (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 5 265F | 265F (suggested: heisenbug) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 265H | 265H (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 265HX | 265HX (suggested: race) — SKU under Core Ultra brand, out of scope
+- Intel Core Ultra 7 265K | 265K (suggested: race) — SKU/part number: Core Ultra 7 265K
+- Intel Core Ultra 7 265KF | 265KF (suggested: race) — SKU/part number
+- Intel Core Ultra 7 265T | 265T (suggested: heisenbug) — SKU/part number
+- Intel Core Ultra 7 265U | 265U (suggested: heisenbug) — SKU/part number
+- Intel Core Ultra 5 266V | 266V (suggested: heisenbug) — SKU/part number
+- Intel Core Ultra 7 268V | 268V (suggested: heisenbug) — SKU/part number
+- 270H (suggested: heisenbug) — Bare SKU suffix number
+- 273PE (suggested: heisenbug) — Bare SKU number
+- 273PQE (suggested: heisenbug) — Bare SKU number
+- 273PTE (suggested: heisenbug) — Bare SKU number
+- Intel Core Ultra 7 275HX | 275HX (suggested: race) — SKU/part number
+- Intel Core Ultra 9 285H | 285H (suggested: race) — SKU/part number
+- Intel Core Ultra 9 285HX | 285HX (suggested: race) — SKU/part number
+- Intel Core Ultra 9 285K | 285K (suggested: leak) — SKU/part number
+- Intel Core Ultra 9 285T | 285T (suggested: heisenbug) — SKU/part number
+- Intel Core Ultra 9 288V | 288V (suggested: heisenbug) — SKU/part number
+- 300T (suggested: heisenbug) — Bare SKU number
+- 336H (suggested: heisenbug) — Bare SKU number
+- 338H (suggested: heisenbug) — Bare SKU number
+- 350J (suggested: heisenbug) — Bare SKU number
+- 356H (suggested: heisenbug) — Bare SKU number
+- 358H (suggested: heisenbug) — Bare SKU number
+- 360J (suggested: heisenbug) — Bare SKU number
+- 366H (suggested: heisenbug) — Bare SKU number
+- 368H (suggested: heisenbug) — Bare SKU number
+- 378H (suggested: heisenbug) — Bare SKU number
+- Intel Celeron 3855U | 3855U (suggested: heisenbug) — SKU/part number
+- Intel Celeron 3865U | 3865U (suggested: heisenbug) — SKU/part number
+- 386H (suggested: heisenbug) — Bare SKU number
+- 388H (suggested: heisenbug) — Bare SKU number
+- Intel Celeron 3955U | 3955U (suggested: heisenbug) — SKU/part number
+- Intel Celeron 3965U | 3965U (suggested: heisenbug) — SKU/part number
+- Intel Pentium 4405U | 4405U (suggested: heisenbug) — SKU/part number
+- Intel Pentium 4405Y | 4405Y (suggested: heisenbug) — SKU/part number
+- Intel Pentium 4410Y | 4410Y (suggested: heisenbug) — SKU/part number
+- Intel Pentium 4415U | 4415U (suggested: heisenbug) — SKU/part number
+- Intel Pentium 4415Y | 4415Y (suggested: heisenbug) — SKU/part number
+- 6006U (suggested: heisenbug) — Bare SKU number
+- 6098P (suggested: heisenbug) — Bare SKU number
+- Intel Core i3-6100H | 6100H (suggested: heisenbug) — SKU/part number: Core i3-6100H
+- Intel Core i3-6100T | 6100T (suggested: heisenbug) — SKU/part number, out of scope; Skylake is the design
+- Intel Core i3-6100U | 6100U (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core i5-6157U | 6157U (suggested: heisenbug) — SKU/part number, out of scope
+- 6167U (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-6200U | 6200U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6260U | 6260U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6267U | 6267U (suggested: heisenbug) — SKU/part number, out of scope
+- 6287U (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-6300HQ | 6300HQ (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6300T | 6300T (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6300U | 6300U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6350HQ | 6350HQ (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6360U | 6360U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6400T | 6400T (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6402P | 6402P (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6440HQ | 6440HQ (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6500T | 6500T (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6500U | 6500U (suggested: heisenbug) — SKU/part number, out of scope
+- 6560U (suggested: heisenbug) — Bare SKU number, out of scope
+- 6567U (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-6585R | 6585R (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-6600K | 6600K (suggested: race) — SKU/part number, out of scope
+- Core i5-6600T | 6600T (suggested: heisenbug) — SKU/part number, out of scope
+- Core i7-6600U | 6600U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i7-6650U | 6650U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i7-6660U | 6660U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i7-6685R | 6685R (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core i7-6700HQ | 6700HQ (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6700K | 6700K (suggested: leak) — SKU/part number, out of scope
+- Intel Core i7-6700T | 6700T (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6770HQ | 6770HQ (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6785R | 6785R (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6820HK | 6820HK (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core i7-6820HQ | 6820HQ (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6870HQ | 6870HQ (suggested: race) — SKU/part number, out of scope
+- Intel Core i7-6920HQ | 6920HQ (suggested: race) — SKU/part number, out of scope
+- 6960E+ (suggested: heisenbug) — Bare SKU number, out of scope
+- 6970E+ (suggested: heisenbug) — Bare SKU number, out of scope
+- 6970HQ (suggested: heisenbug) — Bare SKU number, out of scope
+- 6980E+ (suggested: heisenbug) — Bare SKU number, out of scope
+- 6990E+ (suggested: heisenbug) — Bare SKU/part number fragment (Xeon 6990E+), not a named design.
+- Intel Core m5-6Y30 | 6Y30 (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core m3-6Y54 | 6Y54 (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core m5-6Y57 | 6Y57 (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core m7-6Y75 | 6Y75 (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i3-7100T | 7100T (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i3-7100U | 7100U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i3-7101E | 7101E (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i3-7101TE | 7101TE (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i3-7130U | 7130U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7167U | 7167U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7200U | 7200U (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i7-720QM | 720QM (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i5-7260U | 7260U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7267U | 7267U (suggested: race) — Part number/SKU, excluded by scope.
+- 7287U (suggested: race) — Bare part number fragment, excluded by scope.
+- Intel Core i5-7300HQ | 7300HQ (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7300T | 7300T (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7300U | 7300U (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i5-7360U | 7360U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7400T | 7400T (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-740QM | 740QM (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i5-7500T | 7500T (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7500U | 7500U (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i7-7560U | 7560U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7567U | 7567U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i5-7600K | 7600K (suggested: npe) — Part number/SKU, excluded by scope.
+- Intel Core i5-7600T | 7600T (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7600U | 7600U (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i7-7660U | 7660U (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7700HQ | 7700HQ (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i7-7700K | 7700K (suggested: npe) — Part number/SKU, excluded by scope.
+- Intel Core i7-7700T | 7700T (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7740X | 7740X (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7800X | 7800X (suggested: leak) — Part number/SKU, excluded by scope.
+- Intel Core i7-7820HK | 7820HK (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i7-7820HQ | 7820HQ (suggested: heisenbug) — Part number/SKU, excluded by scope.
+- Intel Core i9-7900X | 7900X (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i9-7920X | 7920X (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i9-7940X | 7940X (suggested: race) — Part number/SKU, excluded by scope.
+- Intel Core i9-7960X | 7960X (suggested: race) — SKU/part number (Core i9-7960X), out of scope
+- Intel Core m7-7Y30 | 7Y30 (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core m3-7Y54 | 7Y54 (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core m3-7Y57 | 7Y57 (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core i5-7Y75 | 7Y75 (suggested: heisenbug) — SKU/part number, out of scope
+- 8100B (suggested: heisenbug) — Bare SKU number, out of scope
+- Intel Core i3-8100H | 8100H (suggested: heisenbug) — SKU/part number, out of scope
+- Intel Core i3-8109U | 8109U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i3-8130U | 8130U (suggested: race) — SKU/part number, out of scope
+- 8140U (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-8200Y | 8200Y (suggested: race) — SKU/part number, out of scope
+- Core i7-820QM | 820QM (suggested: race) — SKU/part number, out of scope
+- Core i5-8210Y | 8210Y (suggested: race) — SKU/part number, out of scope
+- Core i5-8250U | 8250U (suggested: leak) — SKU/part number, out of scope
+- Core i5-8257U | 8257U (suggested: race) — SKU/part number, out of scope
+- Core i5-8259U | 8259U (suggested: race) — SKU/part number, out of scope
+- Core i5-8260U | 8260U (suggested: race) — SKU/part number, out of scope
+- Core i5-8265U | 8265U (suggested: race) — SKU/part number, out of scope
+- 8269U (suggested: heisenbug) — Bare SKU number, out of scope
+- 8279U (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-8300H | 8300H (suggested: race) — SKU/part number, out of scope
+- Core i5-8310Y | 8310Y (suggested: race) — SKU/part number, out of scope
+- Core i5-8350U | 8350U (suggested: race) — SKU/part number, out of scope
+- Core i5-8365U | 8365U (suggested: race) — SKU/part number, out of scope
+- 8400B (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i5-8400H | 8400H (suggested: race) — SKU/part number, out of scope
+- Core i5-8400T | 8400T (suggested: race) — SKU/part number, out of scope
+- Core i7-840QM | 840QM (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-8500T | 8500T [ 19 ] (suggested: race) — SKU/part number with footnote, out of scope
+- 8500Y (suggested: heisenbug) — Bare SKU number, out of scope
+- Core i7-8550U | 8550U (suggested: leak) — SKU/part number, out of scope
+- Core i7-8557U | 8557U (suggested: race) — SKU/part number, out of scope
+- Core i7-8559U | 8559U (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-8565U | 8565U (suggested: race) — SKU/part number, out of scope
+- Core i7-8569U | 8569U (suggested: race) — SKU/part number, out of scope
+- Core i5-8600T | 8600T (suggested: heisenbug) — SKU/part number, out of scope
+- Core i7-860S | 860S (suggested: heisenbug) — SKU/part number, out of scope
+- Core i5-8650U | 8650U (suggested: race) — SKU part number, out of scope
+- Core i7-8665U | 8665U (suggested: race) — SKU part number, out of scope
+- Core i7-875K | 870/875K (suggested: race) — SKU part number, out of scope
+- Core i7-8700B | 8700B (suggested: race) — SKU part number, out of scope
+- Core i7-8700K | 8700K (suggested: leak) — SKU part number, out of scope
+- Core i7-8700T | 8700T [ 18 ] (suggested: heisenbug) — SKU part number, out of scope
+- Core i7-870S | 870S (suggested: heisenbug) — SKU part number, out of scope
+- Core i7-8750H | 8750H (suggested: leak) — SKU part number, out of scope
+- Core i3-9100E | 9100E (suggested: heisenbug) — SKU part number, out of scope
+- Core i3-9100F | 9100F (suggested: race) — SKU part number, out of scope
+- Core i3-9100T | 9100T (suggested: heisenbug) — SKU part number, out of scope
+- Core i3-9100TE | 9100TE (suggested: heisenbug) — SKU part number, out of scope
+- Core i3-9300T | 9300T (suggested: heisenbug) — SKU part number, out of scope
+- Core i5-9350KF | 9350KF (suggested: race) — SKU part number, out of scope
+- Core i5-9400F | 9400F (suggested: race) — SKU part number, out of scope
+- Core i5-9400T | 9400T (suggested: heisenbug) — SKU part number, out of scope
+- Core i5-9500E | 9500E (suggested: heisenbug) — SKU part number, out of scope
+- Core i5-9500F | 9500F (suggested: race) — SKU part number, out of scope
+- Core i5-9500T | 9500T (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i5-9500TE | 9500TE (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i5-9600KF | 9600KF (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i5-9600T | 9600T (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-9700E | 9700E (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-9700F | 9700F (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-9700KF | 9700KF (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-9700T | 9700T (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-9700TE | 9700TE (suggested: heisenbug) — SKU part number, out of scope
+- Intel Core i7-980X Extreme Edition | 980X Extreme Edition (suggested: leak) — SKU part number, out of scope
+- Intel Core i9-9900K | 9900K (suggested: race) — SKU part number, out of scope
+- Intel Core i9-9900T | 9900T (suggested: heisenbug) — SKU part number, out of scope
+- AMD K6-III-P (suggested: heisenbug) — Specific SKU/variant of K6-III; part-number level
+- AMD Opteron A1100 series (suggested: race) — Product series of SoCs, not a named single design
+- AMD Athlon 7020 APU series | Athlon 7020 APU series (suggested: race) — APU product series marketing name
+- AMD Athlon APU series | Athlon APU series (suggested: leak) — APU product series marketing name
+- Core 2 Duo E4400 (suggested: race) — Part number SKU
+- Core 2 Duo E4500 (suggested: race) — Part number SKU
+- Core 2 Duo E4600 (suggested: race) — Part number SKU
+- Core 2 Duo E6300 (suggested: race) — Part number SKU
+- Core 2 Duo E6400 (suggested: race) — Part number SKU
+- Core 2 Duo E6420 (suggested: race) — Part number SKU
+- Core 2 Duo E6550 (suggested: race) — Part number SKU
+- Core 2 Duo E6600 (suggested: leak) — Part number SKU
+- Core 2 Duo E6700 (suggested: leak) — SKU part number, excluded by scope
+- Core 2 Duo E6750 (suggested: race) — SKU part number, excluded by scope
+- Core 2 Duo E6800 (suggested: leak) — SKU part number, excluded by scope
+- Intel Core 2 Duo E7200 | Core 2 Duo E7200 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E7300 | Core 2 Duo E7300 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E7400 | Core 2 Duo E7400 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E7500 | Core 2 Duo E7500 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8135 | Core 2 Duo E8135 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8200 | Core 2 Duo E8200 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8235 | Core 2 Duo E8235 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8300 | Core 2 Duo E8300 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8335 | Core 2 Duo E8335 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8400 | Core 2 Duo E8400 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8435 | Core 2 Duo E8435 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo E8500 | Core 2 Duo E8500 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5200 | Core 2 Duo T5200 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5250 | Core 2 Duo T5250 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5270 | Core 2 Duo T5270 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5300 | Core 2 Duo T5300 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5450 | Core 2 Duo T5450 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5500 | Core 2 Duo T5500 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T5550 | Core 2 Duo T5550 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7100 | Core 2 Duo T7100 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7200 | Core 2 Duo T7200 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7250 | Core 2 Duo T7250 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7300 | Core 2 Duo T7300 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7400 | Core 2 Duo T7400 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7500 | Core 2 Duo T7500 (suggested: heisenbug) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7600 | Core 2 Duo T7600 (suggested: race) — SKU part number, excluded by scope
+- Intel Core 2 Duo T7700 | Core 2 Duo T7700 (suggested: race) — SKU part number, excluded by scope
+- Intel Core 2 Extreme QX9650 | Core 2 Extreme QX9650 (suggested: race) — SKU part number, excluded by scope
+- Intel Core 2 Extreme X7800 | Core 2 Extreme X7800 2.60 GHz (suggested: race) — SKU part number with clock speed, excluded by scope
+- Intel Core 2 Quad Q9650 | Core 2 Quad Q9650 (suggested: race) — SKU part number, excluded by scope
+- Intel Core 2 Quad Q9700 | Core 2 Quad Q9700 (suggested: race) — SKU part number, excluded by scope
+- Core 2 Quad Q9705 (suggested: heisenbug) — SKU part number, excluded by scope
+- Core 3 (suggested: race) — Product brand tier, not a chip or design
+- Core 5 (suggested: race) — Product brand tier, not a chip or design
+- Core 7 (suggested: race) — Product brand tier, not a chip or design
+- Core 9 (suggested: race) — Product brand tier, not a chip or design
+- Core Series 2 Plus (suggested: heisenbug) — Product line branding, not a chip or design
+- Intel Core i3 | Core i3 (suggested: npe) — Brand/product line, not a single chip.
+- Intel Core i5 | Core i5 (suggested: npe) — Brand/product line, not a single chip.
+- Intel Core i7 | Core i7 (suggested: npe) — Brand/product line, not a single chip.
+- Intel Core i9 | Core i9 (suggested: leak) — Brand/product line, not a single chip.
+- Intel Core m3 | Core m3 (suggested: race) — Brand/product line name.
+- Intel Core m5 | Core m5 (suggested: race) — Brand/product line name.
+- Intel Core m7 | Core m7 (suggested: race) — Brand/product line name.
+- Ryzen 7045 series | Dragon Range Ryzen 7045 series (suggested: race) — Product series, not a named design.
+- Xeon 5000 series | Dual-core Xeon 5000 series (suggested: leak) — Product series naming.
+- Xeon 7000 series | Dual-core Xeon 7000 series (suggested: leak) — Product series naming.
+- Xeon 7100 series | Dual-core Xeon 7100-series (suggested: race) — Product series naming.
+- Xeon E5506 | E5506 (suggested: heisenbug) — Part number/SKU.
+- EX (suggested: heisenbug) — Fragment, not a processor name.
+- AMD EPYC 7001 series | Epyc 7001 series (suggested: race) — Product series, not a single design.
+- AMD EPYC 7002 series | Epyc 7002 series (suggested: race) — Product series, not a single design.
+- AMD EPYC 7003 series | Epyc 7003 series (suggested: race) — Product series, not a single design.
+- AMD EPYC 7003X series | Epyc 7003X series (suggested: race) — Product series, not a single design.
+- AMD EPYC 8004 series | Epyc 8004 series (suggested: heisenbug) — Product series, not a single design.
+- AMD EPYC 9004 series | Epyc 9004 series (suggested: race) — Product series, not a single design.
+- AMD EPYC 9004X series | Epyc 9004X series (suggested: race) — Product series, not a single design.
+- AMD EPYC 9704 series | Epyc 9704 series (suggested: heisenbug) — Product series, not a single design.
+- AMD FX | FX (suggested: leak) — Brand/product line.
+- Pentium G2010 | G2010 (suggested: heisenbug) — Part number/SKU.
+- Pentium G2020 | G2020 (suggested: heisenbug) — Part number/SKU.
+- Pentium G2030 | G2030 (suggested: heisenbug) — Part number/SKU.
+- Pentium G2030T | G2030T (suggested: heisenbug) — Part number/SKU.
+- Pentium G2100T | G2100T (suggested: heisenbug) — Part number/SKU.
+- Pentium G2120 | G2120 (suggested: heisenbug) — Part number/SKU.
+- Pentium G2120T | G2120T (suggested: heisenbug) — Part number/SKU.
+- Pentium G2130 | G2130 (suggested: heisenbug) — Part number/SKU.
+- Pentium G2140 | G2140 (suggested: heisenbug) — Part number/SKU.
+- G3 EXTREME (suggested: heisenbug) — Intel Core 2 Extreme-style SKU/brand label 'G3 EXTREME' is not a chip name; part-number-like.
+- Pentium G3900 | G3900 (suggested: heisenbug) — SKU part number (Pentium G3900); out of scope.
+- Pentium G3900E | G3900E (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G3900T | G3900T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G3900TE | G3900TE (suggested: heisenbug) — SKU part number; out of scope.
+- G3902E (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G3920 | G3920 (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G3930 | G3930 (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G3930T | G3930T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G4400 | G4400 (suggested: leak) — SKU part number; out of scope.
+- Pentium G4400T | G4400T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G4400TE | G4400TE (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G4500 | G4500 (suggested: race) — SKU part number; out of scope.
+- Pentium G4500T | G4500T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G4520 | G4520 (suggested: race) — SKU part number; out of scope.
+- Pentium G4560 | G4560 (suggested: race) — SKU part number; out of scope.
+- Pentium G4560T | G4560T (suggested: heisenbug) — SKU part number; out of scope.
+- G460 (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G4600 | G4600 (suggested: leak) — SKU part number; out of scope.
+- Pentium G4600T | G4600T (suggested: heisenbug) — SKU part number; out of scope.
+- G465 (suggested: heisenbug) — SKU part number; out of scope.
+- G470 (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G530 | G530 (suggested: race) — SKU part number; out of scope.
+- Pentium G530T | G530T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G540 | G540 (suggested: race) — SKU part number; out of scope.
+- Pentium G540T | G540T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G550 | G550 (suggested: race) — SKU part number; out of scope.
+- Pentium G550T | G550T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium G555 | G555 (suggested: race) — SKU part number; out of scope.
+- Pentium Gold G5900 | G5900 (suggested: race) — SKU part number; out of scope.
+- Pentium Gold G5900T | G5900T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium Gold G5905 | G5905 (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium Gold G5905T | G5905T (suggested: heisenbug) — SKU part number; out of scope.
+- Pentium Gold G5920 | G5920 (suggested: heisenbug) — SKU part number; out of scope.
+- Intel Celeron G5925 | G5925 (suggested: heisenbug) — SKU part number; out of scope.
+- Intel Pentium G620 | G620 (suggested: leak) — SKU part number; out of scope.
+- Intel Celeron G622 | G622 (suggested: race) — SKU part number; out of scope.
+- Intel Pentium G630 | G630 (suggested: leak) — SKU part number; out of scope.
+- Intel Pentium G630T | G630T (suggested: race) — SKU part number; out of scope.
+- Intel Celeron G632 | G632 (suggested: race) — SKU part number; out of scope.
+- Intel Celeron G640 | G640 (suggested: leak) — SKU part number
+- Intel Pentium Gold G6400 | G6400 (suggested: leak) — SKU part number
+- Intel Pentium Gold G6400T | G6400T (suggested: race) — SKU part number
+- Intel Celeron G640T | G640T (suggested: race) — SKU part number
+- Intel Pentium G645 | G645 (suggested: race) — SKU part number
+- Intel Pentium G645T | G645T (suggested: race) — SKU part number
+- Intel Pentium Gold G6500 | G6500 (suggested: race) — SKU part number
+- Intel Pentium Gold G6500T | G6500T (suggested: race) — SKU part number
+- Intel Pentium Gold G6600 | G6600 (suggested: race) — SKU part number
+- Intel Pentium Gold G6900 | G6900 (suggested: race) — SKU part number
+- Intel Pentium Gold G6900T | G6900T (suggested: race) — SKU part number
+- G6960 (suggested: heisenbug) — SKU part number
+- Intel Pentium Gold G7400 | G7400 (suggested: race) — SKU part number
+- Intel Pentium Gold G7400T | G7400T (suggested: heisenbug) — SKU part number
+- Intel Pentium G840 | G840 (suggested: race) — SKU part number
+- Intel Pentium G850 | G850 (suggested: race) — SKU part number
+- Intel Pentium G860 | G860 (suggested: race) — SKU part number
+- Intel Pentium G860T | G860T (suggested: heisenbug) — SKU part number
+- Intel Pentium G870 | G870 (suggested: race) — SKU part number
+- Intel Celeron 220 (suggested: heisenbug) — SKU part number
+- Intel Celeron 420 (suggested: heisenbug) — SKU part number
+- Intel Celeron 430 (suggested: heisenbug) — SKU part number
+- Intel Celeron 440 (suggested: heisenbug) — SKU part number
+- Intel Celeron E1200 (suggested: heisenbug) — SKU part number
+- Intel Celeron E1400 (suggested: heisenbug) — SKU part number
+- Intel Celeron E1500 (suggested: heisenbug) — SKU part number
+- Intel Celeron E3200 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Celeron E3300 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Celeron E3400 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Core Duo L2300 | Intel Core Duo L2300 1.5 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo L2400 | Intel Core Duo L2400 1.66 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo L2500 | Intel Core Duo L2500 1.83 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2050 | Intel Core Duo T2050 1.6 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2080 | Intel Core Duo T2080 1.73 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2300 | Intel Core Duo T2300 1.66 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2300E | Intel Core Duo T2300e 1.66 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2400 | Intel Core Duo T2400 1.83 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2450 | Intel Core Duo T2450 2 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2500 | Intel Core Duo T2500 2 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo T2600 | Intel Core Duo T2600 2.16 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Duo U2500 | Intel Core Duo U2500 1.2 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Solo T1200 | Intel Core Solo T1200 1.5 GHz [ 33 ] (suggested: heisenbug) — Part number/SKU with clock speed and footnote
+- Intel Core Solo T1300 | Intel Core Solo T1300 1.66 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Core Solo T1350 | Intel Core Solo T1350 1.86 GHz (suggested: heisenbug) — Part number/SKU with clock speed
+- Intel Pentium E2140 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E2160 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E2180 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E2200 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E2210 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5200 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5300 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5400 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5500 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5700 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E5800 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E6300 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E6500 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E6600 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Pentium E6700 (suggested: heisenbug) — Part number/SKU, out of scope
+- Intel Xeon L5508 | L5508 (suggested: heisenbug) — Part number/SKU, out of scope
+- MCS-151 (suggested: race) — 8051-family microcontroller
+- MCS-251 (suggested: race) — 8051-family microcontroller
+- MCS-48 (suggested: leak) — Microcontroller family
+- MCS-51 (suggested: npe) — Microcontroller family
+- MCS-96 (suggested: leak) — Microcontroller family
+- MIPS (suggested: npe) — Bare instruction-set name
+- MP version of Presler (suggested: heisenbug) — Description, not a name (Dempsey is the codename)
+- AMD Mobile Athlon 64 | Mobile Athlon 64 (suggested: leak) — Product line variant, not a distinct chip name
+- AMD Mobile Athlon XP | Mobile Athlon XP (suggested: leak) — Product line variant, not a distinct chip name
+- Intel N100 | N100 (suggested: race) — SKU or part number
+- Intel N150 | N150 (suggested: race) — SKU or part number
+- Intel N200 | N200 (suggested: race) — SKU or part number
+- Intel N250 | N250 (suggested: race) — SKU or part number
+- Intel N300 | N300 (suggested: race) — SKU or part number
+- Intel N305 | N305 (suggested: race) — SKU or part number
+- Intel Celeron N3350 | N3350 (suggested: race) — SKU or part number
+- Intel N350 | N350 (suggested: race) — SKU or part number
+- Intel N355 | N355 (suggested: race) — SKU or part number
+- N50 (suggested: race) — SKU or part number
+- Intel N95 | N95 (suggested: race) — SKU or part number
+- Intel N97 | N97 (suggested: race) — SKU or part number
+- OverDrive (suggested: leak) — OverDrive is a product line of upgrade processors, not a chip.
+- Intel Pentium Dual-Core | Pentium Dual-Core (suggested: npe) — Pentium Dual-Core is a brand name, not a chip design.
+- Intel Pentium Extreme Edition | Pentium Extreme Edition (suggested: leak) — Pentium Extreme Edition is a SKU/brand tier.
+- Intel Pentium MMX | Pentium with MMX Technology (suggested: leak) — Pentium MMX is a product-line variant of Pentium; brand.
+- Potomac Introduced April 2005 (suggested: race) — Potomac with introduction date is a descriptive fragment.
+- Raptor Lake-H Re-Refresh (suggested: heisenbug) — Re-refresh is a generation descriptor, not a distinct design.
+- Raptor Lake-U Re-Refresh (suggested: heisenbug) — Re-refresh is a generation descriptor, not a distinct design.
+- Re-Refreshes of Raptor Lake-H (suggested: heisenbug) — Section heading, not a processor name.
+- Re-Refreshes of Raptor Lake-U (suggested: heisenbug) — Section heading, not a processor name.
+- AMD Ryzen 1000 series | Ryzen 1000 series (suggested: npe) — Ryzen is a brand line; series name, not a chip.
+- AMD Ryzen 2000 series | Ryzen 2000 series (suggested: npe) — Ryzen product series, a brand line, not a chip or design
+- AMD Ryzen 3000 APU series | Ryzen 3000 APU series (suggested: leak) — Ryzen product series, a brand line
+- AMD Ryzen 3000 series | Ryzen 3000 series (suggested: npe) — Ryzen product series; the design is Zen 2
+- AMD Ryzen 5000 APU series | Ryzen 5000 APU series (suggested: leak) — Ryzen product series, a brand line
+- AMD Ryzen 5000 series | Ryzen 5000 series (suggested: npe) — Ryzen product series, a brand line
+- AMD Ryzen 6000 series | Ryzen 6000 series (suggested: leak) — Ryzen product series, a brand line
+- AMD Ryzen 7000 series | Ryzen 7000 series (suggested: npe) — Ryzen product series, a brand line
+- AMD Ryzen 7020 APU series | Ryzen 7020 APU series (suggested: race) — Ryzen product series, a brand line
+- AMD Ryzen 7030 series | Ryzen 7030 series (suggested: race) — Ryzen product series, a brand line
+- AMD Ryzen 7035 series | Ryzen 7035 series (suggested: race) — Ryzen product series, a brand line
+- AMD Ryzen 7040 series | Ryzen 7040 series (suggested: leak) — Ryzen product series, a brand line
+- Ryzen 8000 APU series (suggested: race) — Ryzen product series, a brand line
+- Ryzen 8040/8045 series (suggested: race) — Ryzen product series, a brand line
+- Ryzen 9000 series (suggested: leak) — Ryzen product series, a brand line
+- Ryzen AI 300 series (suggested: race) — Ryzen product series, a brand line
+- Ryzen Threadripper 1000 series (suggested: leak) — Threadripper product series, a brand line
+- Ryzen Threadripper 2000 series (suggested: race) — Threadripper product series, a brand line
+- Ryzen Threadripper 3000 series (suggested: race) — Threadripper product series, a brand line
+- Ryzen Threadripper 5000 series (suggested: race) — Threadripper product series, a brand line
+- Ryzen Threadripper 7000 series (suggested: race) — Threadripper product series, a brand line
+- SL (suggested: heisenbug) — Intel suffix/disambiguation, not a processor
+- SX (suggested: heisenbug) — Intel suffix/disambiguation, not a processor
+- Texas Instruments TMS320 (suggested: race) — TMS320 is a DSP family, out of scope
+- Texas Instruments TMS3556 (suggested: heisenbug) — TMS3556 is a video display processor, not a CPU
+- U300 (suggested: heisenbug) — U300 is a part number, not a named design.
+- 650/655K | Variants 650/655K (suggested: race) — Part number/SKU.
+- Core i7-990X Extreme Edition | Variants 990X Extreme Edition (suggested: leak) — SKU part number.
+- Core 2 Duo E4700 | Variants Core 2 Duo E4700 (suggested: leak) — SKU part number.
+- Core 2 Duo E6850 | Variants Core 2 Duo E6850 (suggested: leak) — SKU part number.
+- Core 2 Duo E7600 | Variants Core 2 Duo E7600 (suggested: race) — SKU part number.
+- Core 2 Duo E8600 | Variants Core 2 Duo E8600 (suggested: race) — SKU part number.
+- Pentium Extreme Edition 955 | Variants Pentium 955 EE (suggested: race) — SKU part number.
+- Pentium D 945 | Variants Pentium D 945 (suggested: leak) — SKU part number.
+- Xeon 5160 | Variants Xeon 5160 (suggested: race) — SKU part number.
+- Core i3-2100T | Variants i3-2100T (suggested: race) — SKU part number.
+- Core i3-3220T | Variants i3-3220T (suggested: race) — SKU part number.
+- Core i3-4370 | Variants i3-4370 (suggested: leak) — SKU part number.
+- Core i3-6098P | Variants i3-6098P (suggested: heisenbug) — SKU part number.
+- Intel Core i5-4460 | Variants i5-4460 (suggested: race) — SKU part number.
+- Intel Core i5-5575R | Variants i5-5575R (suggested: heisenbug) — SKU part number.
+- Intel Core i5-6300HQ | Variants i5-6300HQ (suggested: race) — SKU part number.
+- Intel Core i7-2600S | Variants i7-2600S (suggested: race) — SKU part number.
+- Intel Core i7-3770T | Variants i7-3770T (suggested: race) — SKU part number.
+- Intel Core i7-5775C | Variants i7-5775C (suggested: heisenbug) — SKU part number.
+- Xeon 6+ (suggested: race) — Xeon product line/brand naming, not a specific chip.
+- Xeon E7 (suggested: leak) — Xeon product line, a brand.
+- Xeon Nehalem-based (suggested: race) — Descriptive grouping, not a named chip.
+- Xeon W (suggested: leak) — Xeon product line brand.
+- Intel Core i3-2120T | i3-2120T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i3-3240T | i3-3240T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i3-6300T | i3-6300T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2380P | i5-2380P (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2400S | i5-2400S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2405S | i5-2405S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2450P | i5-2450P (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2500K | i5-2500K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2500S | i5-2500S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2500T | i5-2500T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-2550K | i5-2550K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3330S | i5-3330S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3350P | i5-3350P (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3450S | i5-3450S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3470S | i5-3470S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3475S | i5-3475S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3550S | i5-3550S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3570K | i5-3570K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3570S | i5-3570S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-3570T | i5-3570T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-5675C | i5-5675C (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-5675R | i5-5675R (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-6400T | i5-6400T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-6440HQ | i5-6440hq (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-6500T | i5-6500T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i5-6600K | i5-6600K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i5-6600T | i5-6600T (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i7-2600K | i7-2600K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i7-2700K | i7-2700K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i7-3770K | i7-3770K (suggested: race) — Part number/SKU, which the scope excludes.
+- Intel Core i7-3770S | i7-3770S (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- Intel Core i7-5775R | i7-5775R (suggested: heisenbug) — Part number/SKU, which the scope excludes.
+- x86 (suggested: npe) — Bare instruction-set name, which the scope excludes.
+- x86 ULV (suggested: leak) — Market segment of x86 chips, not a chip
+- x86-64 (suggested: npe) — Bare instruction-set name
+- μPD7720/μPD77C25 (suggested: heisenbug) — NEC DSP, out of scope
+- Intel Core i7-12700 | 12700 (suggested: race) — SKU part number
+- Intel Core i9-12900 | 12900 (suggested: race) — SKU part number
+- Intel Core i3-13100 | 13100 (suggested: heisenbug) — SKU part number
+- Intel Core i5-13400 | 13400 (suggested: heisenbug) — SKU part number
+- Intel Core i5-13500 | 13500 (suggested: heisenbug) — SKU part number
+- Intel Core i5-13600 | 13600 (suggested: heisenbug) — SKU part number
+- Intel Core i7-13700 | 13700 (suggested: race) — SKU part number
+- Intel Core i9-13900 | 13900 (suggested: race) — SKU part number
+- Intel Core i3-14100 | 14100 (suggested: heisenbug) — SKU part number
+- Intel Core i5-14400 | 14400 (suggested: heisenbug) — SKU part number
+- Intel Core i5-14500 | 14500 (suggested: heisenbug) — SKU part number
+- Intel Core i5-14600 | 14600 (suggested: heisenbug) — SKU part number
+- Intel Core i7-14700 | 14700 (suggested: race) — SKU part number
+- Intel Core i9-14900 | 14900 (suggested: race) — SKU part number
+- 166 (suggested: race) — Bare number, a clock speed or SKU fragment
+- Intel Pentium MMX 233 | 233 MHz introduced June 2 (suggested: race) — Speed-grade SKU of Pentium MMX
+- 265 (suggested: heisenbug) — Bare number SKU fragment
+- 285 (suggested: race) — Bare number SKU fragment
+- 300 (suggested: race) — Bare number SKU fragment
+- 3001 (suggested: heisenbug) — Intel 3001 is a control unit, not a CPU
+- 3003 (suggested: heisenbug) — Intel 3003 is a carry look-ahead support chip
+- 304 (suggested: heisenbug) — Bare number, not a processor name
+- 305 (suggested: heisenbug) — Bare number, not a processor name
+- 315 (suggested: heisenbug) — Bare number, not a processor name
+- 32 (suggested: heisenbug) — Bare number, not a processor name
+- 320 (suggested: heisenbug) — Bare number, not a processor name
+- 3205 (suggested: heisenbug) — Intel 3205 is a decoder support chip
+- 3207 (suggested: heisenbug) — Intel 3207 is a driver support chip
+- 3208 (suggested: heisenbug) — Intel 3208 is a sense amplifier support chip
+- 3212 (suggested: heisenbug) — Intel 3212 is a latch support chip
+- 3214 (suggested: heisenbug) — Intel 3214 is an interrupt controller support chip
+- 3216 (suggested: heisenbug) — Intel 3216 is a bus transceiver support chip
+- 322 (suggested: heisenbug) — Bare number, not a processor name
+- 3222 (suggested: heisenbug) — Intel 3222 is a DRAM refresh controller
+- 3226 (suggested: heisenbug) — Bare number, a part number
+- 3232 (suggested: heisenbug) — Bare number, a part number
+- 325 (suggested: heisenbug) — Bare number, a part number
+- 330 (suggested: heisenbug) — Bare number, a part number
+- 332 (suggested: heisenbug) — Bare number, a part number
+- 335 (suggested: heisenbug) — Bare number, a part number
+- 340 (suggested: heisenbug) — Bare number, a part number
+- 3404 (suggested: heisenbug) — Bare number, a part number
+- 3408 (suggested: heisenbug) — Bare number, a part number
+- 350 (suggested: heisenbug) — Bare number, a part number
+- 3505 (suggested: heisenbug) — Bare number, a part number
+- 355 (suggested: heisenbug) — Bare number, a part number
+- 365 (suggested: heisenbug) — Bare number, a part number
+- 366 (suggested: heisenbug) — Bare number, a part number
+- 4211 (suggested: heisenbug) — Bare number, a part number
+- 4265 (suggested: heisenbug) — Bare number, a part number
+- 4269 (suggested: heisenbug) — Bare number, a part number
+- 4289 (suggested: heisenbug) — Bare number, a part number
+- 5065 (suggested: heisenbug) — Bare number, not a recognisable chip name
+- 6320 (suggested: heisenbug) — Bare number, a part number
+- 633 (suggested: heisenbug) — Bare number, a part number
+- 6400 (suggested: heisenbug) — Bare number, a part number
+- 6500 (suggested: leak) — Bare number, a part number
+- 660/661 (suggested: heisenbug) — Bare number pair, a part number
+- 6700 (suggested: heisenbug) — Bare number, a part number
+- 7300 (suggested: heisenbug) — Bare number, a part number
+- 7305 (suggested: heisenbug) — Bare number, a part number
+- 7320 (suggested: heisenbug) — Bare number, a part number
+- 7400 (suggested: race) — Bare number, a part number
+- 7505 (suggested: race) — Bare number, a part number
+- 760 (suggested: heisenbug) — Bare number, a part number
+- 7700 (suggested: heisenbug) — Bare number, a part number
+- Intel 80196 | 80196 (suggested: heisenbug) — MCS-96 microcontroller, out of scope
+- Intel 80251 | 80251 (suggested: heisenbug) — MCS-251 microcontroller, out of scope
+- Intel 80252 | 80252 (suggested: heisenbug) — MCS-251 microcontroller, out of scope
+- Intel 80296 | 80296 (suggested: heisenbug) — 80296 is a MCS-296 microcontroller, out of scope.
+- Intel 8031 | 8031 (suggested: race) — 8031 is an MCS-51 microcontroller.
+- Intel 8032 | 8032 (suggested: heisenbug) — 8032 is an MCS-51 microcontroller.
+- Intel 8035 | 8035 (suggested: heisenbug) — 8035 is an MCS-48 microcontroller.
+- Intel 8039 | 8039 (suggested: heisenbug) — 8039 is an MCS-48 microcontroller.
+- 8040 (suggested: heisenbug) — 8040 is an MCS-48-family microcontroller part number.
+- Intel 8044 | 8044 (suggested: heisenbug) — 8044 is an 8051-family microcontroller (RUPI).
+- 80C452 | 80452 (suggested: heisenbug) — 80C452 is an 8051-family microcontroller.
+- 80500 (suggested: heisenbug) — 80500 is an Intel product code, not a chip name.
+- Intel Pentium | 80501 (suggested: leak) — Pentium is a brand; 80501 is a part number.
+- Intel 8051 | 8051 (suggested: npe) — 8051 is a microcontroller.
+- Intel 8052 | 8052 (suggested: leak) — 8052 is a microcontroller.
+- 80521 (suggested: heisenbug) — 80521 is a product code, not a chip name.
+- 80522 (suggested: heisenbug) — 80522 is a product code, not a chip name.
+- 80523 (suggested: heisenbug) — 80523 is a product code, not a chip name.
+- 80524 (suggested: heisenbug) — 80524 is a product code, not a chip name.
+- 80525 (suggested: heisenbug) — 80525 is a product code, not a chip name.
+- 80526 (suggested: heisenbug) — 80526 is a product code, not a chip name.
+- 80528 (suggested: heisenbug) — 80528 is a product code, not a chip name.
+- 80529 (suggested: heisenbug) — 80529 is a product code, not a chip name.
+- 80530 (suggested: heisenbug) — 80530 is a product code, not a chip name.
+- 80531 (suggested: heisenbug) — 80531 is a product code, not a chip name.
+- 80532 (suggested: heisenbug) — 80532 is a product code, not a chip name.
+- 80533 (suggested: heisenbug) — 80533 is a product code, not a chip name.
+- 80534 (suggested: heisenbug) — 80534 is a product code, not a chip name.
+- 80535 (suggested: heisenbug) — 80535 is a product code, not a chip name.
+- 80536 (suggested: heisenbug) — 80536 is a product code, not a chip name.
+- 80537 (suggested: heisenbug) — 80537 is a product code, not a chip name.
+- 80538 (suggested: heisenbug) — 80538 is a product code, not a chip name.
+- 80C539 | 80539 (suggested: heisenbug) — 80C539 is an 8051-family microcontroller.
+- 8054 (suggested: race) — 8054 is an 8051-family microcontroller part number.
+- 80C541 | 80541 (suggested: heisenbug) — 80C541 is an 8051-family microcontroller.
+- 80C542 | 80542 (suggested: heisenbug) — 80C542 is an 8051-family microcontroller.
+- 80C543 | 80543 (suggested: heisenbug) — 80C543 is an 8051-family microcontroller.
+- 80C546 | 80546 (suggested: heisenbug) — 80C546 is an 8051-family microcontroller.
+- 80C547 | 80547 (suggested: heisenbug) — 80C547 is an 8051-family microcontroller.
+- 80C548 | 80548 (suggested: heisenbug) — 80C548 is an 8051-family microcontroller.
+- 80C549 | 80549 (suggested: heisenbug) — 80C549 is an 8051-family microcontroller.
+- 80C550 | 80550 (suggested: heisenbug) — 80C550 is an 8051-family microcontroller.
+- 80C551 | 80551 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C552 | 80552 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C553 | 80553 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C554 | 80554 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C555 | 80555 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C556 | 80556 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C557 | 80557 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C560 | 80560 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C562 | 80562 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C563 | 80563 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C564 | 80564 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C565 | 80565 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C566 | 80566 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C567 | 80567 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80C569 | 80569 (suggested: heisenbug) — Philips 8051-family microcontroller part number, not a microprocessor
+- 80570 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80571 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80573 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80574 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80576 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80577 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80578 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80579 (suggested: heisenbug) — Bare product code; Tolapai is an SoC and the namesake link is unreliable
+- 8058 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80580 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80581 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80582 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80583 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80584 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80585 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80587 (suggested: heisenbug) — Bare Intel product code; NexGen namesake is unrelated
+- 80588 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80601 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80602 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80603 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80604 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80605 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80606 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80607 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80608 (suggested: heisenbug) — Bare Intel product code; part numbers are out of scope
+- 80609 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80610 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80611 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80612 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80613 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80614 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80615 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80616 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80617 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80618 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80619 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80620 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80621 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80622 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80623 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80627 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80631 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80632 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80633 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80634 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80635 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80636 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80637 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80638 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80640 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80641 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80642 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80643 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80644 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80645 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80646 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80647 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80648 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80649 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80650 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80651 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80652 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80653 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80654 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80655 (suggested: heisenbug) — Intel numeric product code, a part number, not a named processor
+- 80658 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80660 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80661 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80662 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80663 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80664 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80665 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80667 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80668 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80722 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80723 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80726 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80729 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80765 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80767 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80768 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80771 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 80776 (suggested: heisenbug) — Bare numeric product code, not a chip name.
+- 8094 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8095 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8096 (suggested: race) — MCS-96 microcontroller, out of scope.
+- 8097 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8098 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8100 (suggested: heisenbug) — Bare number; not a known processor name.
+- 83C196 | 83196 (suggested: heisenbug) — MCS-96 microcontroller part number.
+- 83C251 | 83251 (suggested: heisenbug) — MCS-251 microcontroller part number.
+- 8344 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8351 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8352 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8354 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8358 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8394 (suggested: heisenbug) — MCS-96 family microcontroller, out of scope.
+- 8395 (suggested: heisenbug) — MCS-96 family microcontroller, out of scope.
+- 8396 (suggested: heisenbug) — MCS-96 family microcontroller, out of scope.
+- 8397 (suggested: heisenbug) — MCS-96 family microcontroller, out of scope.
+- 8398 (suggested: heisenbug) — MCS-96 family microcontroller, out of scope.
+- 8400 (suggested: heisenbug) — Bare number; not a known processor name.
+- 8500 (suggested: heisenbug) — Bare number; not a known processor name.
+- 8505 (suggested: heisenbug) — Bare number; not a known processor name.
+- 8600 (suggested: heisenbug) — Bare model number or SKU, not a named chip.
+- 8700 (suggested: heisenbug) — Bare model number or SKU, not a named chip.
+- 87C196 | 87196 (suggested: leak) — MCS-96 microcontroller, out of scope.
+- 8XC251 | 87251 (suggested: heisenbug) — MCS-251 microcontroller, out of scope.
+- 8XC253 | 87253 (suggested: heisenbug) — MCS-251 microcontroller, out of scope.
+- 8744 (suggested: heisenbug) — MCS-51 family microcontroller, out of scope.
+- 8751 (suggested: leak) — MCS-51 microcontroller, out of scope.
+- 8752 (suggested: race) — MCS-51 microcontroller, out of scope.
+- 8754 (suggested: race) — MCS-51 microcontroller, out of scope.
+- 8758 (suggested: heisenbug) — MCS-51 microcontroller, out of scope.
+- 8794 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8795 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8796 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8797 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 8798 (suggested: heisenbug) — MCS-96 microcontroller, out of scope.
+- 900 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 920 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 930 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 9320 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 940 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 9400 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 950 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 9600 (suggested: heisenbug) — Bare SKU number, out of scope.
+- 965 (suggested: heisenbug) — Bare SKU number, out of scope.

@@ -251,3 +251,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Phoenix -> Firefox, Mobile Safari -> Safari.
 - Rejected to design/inbox-rejected/web-browser.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (55): Edbrowse, Gosub, ALynx, AMosaic, ANT Fresco, AOL Explorer, AirMosaic, ChatGPT Atlas, Baidu Browser, CCleaner Browser, Comodo Dragon, Comodo IceDragon, DR-WebSpyder, Deepnet Explorer, DocZilla, DuckDuckGo, Ecosia Browser, Firefox Lite, Gazelle, HotJava, IBM Home Page Reader, Internet Explorer for Mac, Iceape, Internet Channel, KidZui, Kirix Strata, MSN Explorer, MacWWW, MacWeb, MicroB, Mosaic-CK, Mothra, NeoPlanet, NetCaptor, NetPositive, Nintendo DS Browser, Opera Neon, Oracle PowerBrowser, Orion, PirateBrowser, Puffin, RockMelt, Sailfish Browser, Silk, SlimBrowser, SlipKnot, Spyglass, Supermium, Swiftfox, TenFourFox, Torch, UdiWWW, VMS Mosaic, WebPositive, Whale.
+- Folded into an existing answer as an alias (13): Microsoft Edge Legacy -> Microsoft Edge, GNUzilla -> GNU IceCat, Internet Explorer 10 -> Internet Explorer, Internet Explorer 9 -> Internet Explorer, Internet Explorer 1 -> Internet Explorer, Internet Explorer 11 -> Internet Explorer, Internet Explorer 2 -> Internet Explorer, Internet Explorer 3 -> Internet Explorer, Internet Explorer 4 -> Internet Explorer, Internet Explorer 5 -> Internet Explorer, Internet Explorer 5 for Macintosh -> Internet Explorer, Konqueror Embedded -> Konqueror, xxxterm -> Xombrero.
+- Rejected to design/inbox-rejected/web-browser.md: 1.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:23 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Activate (Source line is 'Activate (app)', a disambiguation page and not a clear browser product name; the bare name 'Activate' is too generic and ambiguous to count.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): AirMosaic Internet in a Box, Baidu Mobile Browser, Helium, IceDragon, Torch Browser, AMSD Ariadna, AT&T Pogo, Argo, DOS Applications for Internet Use, Deepfish, DoD Secure Kiosk, Iris, JioPages, Origyn, PowerBrowser, SalamWeb, Skweezer, YapBrowser, ZAC Browser, eWorld Web Browser.
+- Folded into an existing answer as an alias (4): Orion Browser -> Orion, Waterfox Classic -> Waterfox, K-MeleonCCF ME -> K-Meleon, K-Ninja -> K-Meleon.
+- Rejected to design/inbox-rejected/web-browser.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:44 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Mozilla, Agora, ZAC, DuckDuckGo Private Browser, Wii Internet Channel, Moozilla.
+- Folded into an existing answer as an alias (3): Bon Echo -> Firefox, Firebird -> Firefox, Minefield -> Firefox.
+- Rejected to design/inbox-rejected/web-browser.md: 1.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

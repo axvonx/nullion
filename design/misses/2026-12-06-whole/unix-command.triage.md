@@ -1,0 +1,97 @@
+# Missed-guess triage: unix-command.md (2026-12-06)
+
+## unix-command · Name a Unix command
+
+- BLAKE2b (×1): not an answer: A hash algorithm, not an executable; the related command is b2sum.
+- Bash (×1): **to the Inbox** as Bash (off-by-one): The GNU shell, an executable documented in its bash(1) man page.
+- BusyBox (×1): **to the Inbox** as BusyBox (leak): A multi-call binary providing many Unix commands, documented in busybox(1).
+- Europe (×1): not an answer: A continent, not a command.
+- FIFO (×1): not an answer: A named pipe, a kernel object; the related command is mkfifo.
+- FORTRAN (×1): not an answer: A programming language, not a command.
+- GNUmed (×1): not an answer: A medical records application, not a Unix command.
+- GNUnet (×1): not an answer: A peer-to-peer networking framework, not a standard Unix command.
+- GNUstep (×1): not an answer: An Objective-C framework, not a command.
+- Gnash (×1): not an answer: A Flash player, not a Unix command.
+- Guix (×1): not an answer: A package manager, not part of POSIX, coreutils, util-linux, BSD userland or a comparable standard toolset.
+- Hurd (×1): not an answer: A kernel, not a command.
+- IEEE (×1): not an answer: A standards organisation, not a command.
+- IceCat (×1): not an answer: A web browser, not a command.
+- India (×1): not an answer: A country, not a command.
+- Jami (×1): not an answer: A messaging application, not a command.
+- License (×1): not an answer: Not a command; a legal term.
+- Macros (×1): not an answer: A programming concept, not an executable.
+- Options (×1): not an answer: Command-line arguments, not a command.
+- POSIX (×1): not an answer: A standard, not an executable program.
+- Repeat (×1): not an answer: Not a standard Unix command; zsh's repeat is a shell builtin outside the listed toolsets.
+- Rust (×1): not an answer: A programming language, not a command.
+- SELinux (×1): not an answer: A security framework, not a command.
+- Toybox (×1): **to the Inbox** as Toybox (heisenbug): A multi-call binary of Unix commands, documented in toybox(1).
+- Ubuntu (×1): not an answer: A Linux distribution, not a command.
+- Website (×1): not an answer: Not a command; it's a web site.
+- XPG4 (×1): not an answer: A standards specification (X/Open Portability Guide), not an executable.
+- addpart (×1): **to the Inbox** as addpart (race): util-linux partition tool with its own man page (addpart(8)).
+- adjtime_config (×1): not an answer: Not a command; it is a config-style name, not an executable.
+- agetty (×1): **to the Inbox** as agetty (leak): Alternative getty from util-linux with its own man page (agetty(8)).
+- alias (×1): not an answer: A shell built-in, not an executable program.
+- blockdev (×1): **to the Inbox** as blockdev (leak): util-linux tool for calling block device ioctls (blockdev(8)).
+- cc (×1): **to the Inbox** as cc (npe): C compiler driver with a man page (cc(1)) in BSD and POSIX-style toolsets.
+- cfdisk (×1): **to the Inbox** as cfdisk (leak): Curses-based partition table editor from util-linux (cfdisk(8)).
+- cron (×1): **to the Inbox** as cron (npe): Standard Unix job scheduler daemon with a man page (cron(8)).
+- delpart (×1): **to the Inbox** as delpart (race): util-linux partition tool with its own man page (delpart(8)).
+- eof (×1): not an answer: Not a command; it's a generic term (end of file).
+- fdformat (×1): **to the Inbox** as fdformat (leak): util-linux low-level floppy formatter (fdformat(8)).
+- fdisk (×1): **to the Inbox** as fdisk (npe): Classic disk partitioning tool from util-linux (fdisk(8)).
+- fsck (×1): **to the Inbox** as fsck (npe): Filesystem check front-end from util-linux with a man page (fsck(8)).
+- fsck.cramfs (×1): **to the Inbox** as fsck.cramfs (race): Checker for cramfs images with its own man page (fsck.cramfs(8)).
+- fsck.minix (×1): **to the Inbox** as fsck.minix (race): Checker for Minix filesystems with its own man page (fsck.minix(8)).
+- getty (×1): **to the Inbox** as getty (leak): Terminal login process spawner with a man page (getty(8)).
+- i386 (×1): not an answer: Not a separate command; it is an architecture alias for setarch.
+- ionice (×1): **to the Inbox** as ionice (leak): util-linux tool to set I/O scheduling class and priority (ionice(1)).
+- isosize (×1): **to the Inbox** as isosize (race): util-linux tool that reports ISO 9660 filesystem size (isosize(8)).
+- lastb (×1): **to the Inbox** as lastb (leak): Shows failed login attempts, documented in its own man page (lastb(1)).
+- linux32 (×1): **to the Inbox** as linux32 (leak): util-linux personality wrapper to run as a 32-bit Linux (linux32(8)).
+- linux64 (×1): **to the Inbox** as linux64 (leak): util-linux personality wrapper to run as a 64-bit Linux (linux64(8)).
+- lslogins (×1): **to the Inbox** as lslogins (leak): util-linux tool that lists user login accounts (lslogins(1)).
+- mkfs (×1): **to the Inbox** as mkfs (npe): Creates a filesystem; util-linux command documented in mkfs(8).
+- mkfs.bfs (×1): **to the Inbox** as mkfs.bfs (heisenbug): Creates BFS filesystems; util-linux helper documented in mkfs.bfs(8).
+- mkfs.cramfs (×1): **to the Inbox** as mkfs.cramfs (heisenbug): Creates cramfs filesystems; util-linux helper documented in mkfs.cramfs(8).
+- mkfs.minix (×1): **to the Inbox** as mkfs.minix (race): Creates MINIX filesystems; util-linux helper documented in mkfs.minix(8).
+- partx (×1): **to the Inbox** as partx (race): Tells the kernel about partition table changes; util-linux command documented in partx(8).
+- ppc (×1): not an answer: Not a Unix command; it names a processor architecture.
+- ppc32 (×1): not an answer: Not a Unix command; it names a processor architecture.
+- ppc64 (×1): not an answer: Not a Unix command; it names a processor architecture.
+- raw (×1): **to the Inbox** as raw (heisenbug): Binds Linux raw character devices; util-linux command documented in raw(8).
+- remap (×1): not an answer: Not a standard Unix command I can cite.
+- rename.ul (×1): **to the Inbox** as rename.ul (heisenbug): Batch file renaming tool shipped with util-linux.
+- report (×1): not an answer: Not a standard Unix command I can cite.
+- resizepart (×1): not an answer: Only a parted interactive subcommand, not a standard Unix executable.
+- runuser (×1): **to the Inbox** as runuser (race): Runs a command as another user without a PAM session; util-linux command documented in runuser(1).
+- s390 (×1): not an answer: Not a Unix command; it names a processor architecture.
+- s390x (×1): not an answer: Not a Unix command; it names a processor architecture.
+- scols-filter (×1): not an answer: Not a command I can confidently cite in a standard Unix toolset.
+- sections (×1): not an answer: Not a standard Unix command.
+- setterm (×1): **to the Inbox** as setterm (race): Sets terminal attributes; util-linux command documented in setterm(1).
+- sfdisk (×1): **to the Inbox** as sfdisk (leak): Scriptable partition table manipulator; util-linux command documented in sfdisk(8).
+- shiftwidth (×1): not an answer: A vim option, not an executable program.
+- showmatch (×1): not an answer: A vim option, not an executable program.
+- showmode (×1): not an answer: A vim option, not an executable program.
+- slowopen (×1): not an answer: A vi/ex option, not an executable program.
+- sulogin (×1): **to the Inbox** as sulogin (race): Single-user mode login prompt; util-linux command documented in sulogin(8).
+- swaplabel (×1): **to the Inbox** as swaplabel (heisenbug): util-linux tool that sets the label or UUID of a swap area, documented in swaplabel(8).
+- tabstop (×1): not an answer: A Vim option, not an executable program.
+- taglength (×1): not an answer: Not a Unix command; it is not a real program in any standard toolset.
+- tags (×1): not an answer: Refers to a Vim/ctags tag file, not an executable command.
+- tailf (×1): not an answer: Not part of POSIX, GNU coreutils, util-linux, or BSD userland; unsure, so not accepted.
+- taskset (×1): **to the Inbox** as taskset (leak): util-linux command that sets or retrieves a process's CPU affinity, documented in taskset(1).
+- term (×1): not an answer: Not a standard Unix command; the terminal concept is handled by commands like tput or stty.
+- terse (×1): not an answer: Not a standard Unix command; it is an English adjective.
+- uclampset (×1): **to the Inbox** as uclampset (heisenbug): util-linux command that sets utilization clamp values for a process, documented in uclampset(1).
+- unalias (×1): not an answer: A shell builtin rather than a standalone executable program.
+- unstable (×1): not an answer: Not a Unix command; it is an English adjective.
+- utmpdump (×1): **to the Inbox** as utmpdump (race): util-linux tool that dumps utmp/wtmp login records in readable form, documented in utmpdump(1).
+- warn (×1): not an answer: Not a standard Unix command; warning output is handled by echo or printf.
+- window (×1): not an answer: Not a Unix command; it is a generic term or a terminal-multiplexer concept.
+- wrapmargin (×1): not an answer: A Vim option, not an executable program.
+- wrapscan (×1): not an answer: A Vim option, not an executable program.
+- writeany (×1): not an answer: Not a real Unix command in any standard toolset.
+- x86_64 (×1): not an answer: An CPU architecture name, not a command.

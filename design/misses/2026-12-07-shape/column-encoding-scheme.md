@@ -1,0 +1,372 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## column-encoding-scheme · Name a column encoding scheme
+- #CONF 2014 · ×1
+- /docs/llms.txt · ×1
+- ALTER TABLE · ×1
+- AZ64 · ×1
+- Adaptive Codec Selection · ×1
+- Aggregate Functions · ×1
+- Aggregate function types · ×1
+- Amazon Redshift · ×1
+- Amazon reviews · ×1
+- Apache ORC · ×1
+- Apache Software Foundation · ×1
+- Argentina · ×1
+- BIGINT · ×1
+- BIGINT/INT8 · ×1
+- Base value · ×1
+- Beta and experimental features · ×1
+- Binary Protocol Extensions · ×1
+- Binary encoding · ×1
+- Byte dictionary · ×1
+- CHECK DATABASE · ×1
+- CHECK GRANT · ×1
+- CHECK TABLE · ×1
+- CREATE Overview · ×1
+- CREATE TABLE · ×1
+- Choosing between LZ4 · ×1
+- ClickHouse Documentation home page · ×1
+- Column Encodings · ×1
+- Composite types · ×1
+- Contributing to Parquet-Java · ×1
+- Create documentation issue · ×1
+- DATE · ×1
+- DECIMAL · ×1
+- DECIMAL/NUMERIC · ×1
+- DESCRIBE FILESYSTEM CACHE · ×1
+- DESCRIBE TABLE · ×1
+- DIRECT · ×1
+- Database Developer Guide · ×1
+- Database Engines · ×1
+- Date and time types · ×1
+- Delta base · ×1
+- Detailed comparison on five tables · ×1
+- Dev Develop · ×1
+- Developer Guide Sub-Projects · ×1
+- Direct · ×1
+- Distributed DDL · ×1
+- Doc Documentation · ×1
+- Document Conventions · ×1
+- Documentation · ×1
+- Documentation Overview Motivation · ×1
+- EXECUTE AS · ×1
+- Encoding · ×1
+- Encoding type · ×1
+- Encodings | Parquet Parquet Documentation · ×1
+- Encryption Codecs · ×1
+- Encryption Codecs AES_128_GCM_SIV · ×1
+- FIXED_LEN_BYTE_ARRAY · ×1
+- File Format Binary Protocol Extensions · ×1
+- Format Settings · ×1
+- Functions Overview · ×1
+- General Purpose Codecs · ×1
+- General Purpose Codecs NONE · ×1
+- Gitiles · ×1
+- HYPOTHETICAL INDEX · ×1
+- HYPOTHETICAL PROJECTION · ×1
+- HelloWorldFoobarABCDEF · ×1
+- Hive-4123 · ×1
+- Home · ×1
+- INFORMATION_SCHEMA · ×1
+- INSERT INTO · ×1
+- INTEGER · ×1
+- INTEGER/INT · ×1
+- It allows readers to seek in to a stream · ×1
+- It does not require padding the stream to the cipher length · ×1
+- Join . Only supported the default compression · ×1
+- LZO · ×1
+- List of data types · ×1
+- List of statements · ×1
+- Literals · ×1
+- MASKING POLICY · ×1
+- MOSTLY16 · ×1
+- MOSTLY32 · ×1
+- MOSTLY8 · ×1
+- MergeTree tables settings · ×1
+- Mostly n · ×1
+- NAMED COLLECTION · ×1
+- Network types · ×1
+- News · ×1
+- Nullable and optional types · ×1
+- Numeric types · ×1
+- ORC source code · ×1
+- Optimizing ClickHouse with Schemas and Codecs · ×1
+- Original data value · ×1
+- Original value · ×1
+- PARALLEL WITH · ×1
+- Presentations Spark Summit 2020 · ×1
+- Privacy · ×1
+- Protocol Buffers · ×1
+- REPLACE TABLE · ×1
+- RFC 8452 · ×1
+- ROW POLICY · ×1
+- Raise issue · ×1
+- Regular functions · ×1
+- Rel Releases · ×1
+- Related content · ×1
+- Repetition and definition levels · ×1
+- ReplicatedMergeTree · ×1
+- Run · ×1
+- Run Length Encoding / Bit-Packing Hybrid · ×1
+- Run-length · ×1
+- SET ROLE · ×1
+- SETTINGS PROFILE · ×1
+- SMALLINT · ×1
+- SMALLINT/INT2 · ×1
+- SQL Reference · ×1
+- SZ3 Lossy Compressor · ×1
+- Selecting a Codec by Data Type · ×1
+- Semi-structured types · ×1
+- Server Settings · ×1
+- Session Settings · ×1
+- Set . Only supported the default compression · ×1
+- Short Repeat · ×1
+- Signed Original · ×1
+- Skip to main content · ×1
+- Special Data Types · ×1
+- Specialized Codecs · ×1
+- Specialized Codecs Delta · ×1
+- Specialized types · ×1
+- Sri Lanka · ×1
+- Statements List of statements · ×1
+- String types · ×1
+- Suggest edits · ×1
+- TABLE CREATE TABLE · ×1
+- TEMPORARY TABLE · ×1
+- TIMESTAMP · ×1
+- TIMESTAMPTZ · ×1
+- Table Engines · ×1
+- Table functions · ×1
+- Talk Talks · ×1
+- Terms · ×1
+- The IV does not need to be randomly generated · ×1
+- The encoding is finalized · ×1
+- Unique data value · ×1
+- United States of America · ×1
+- Unsigned Original · ×1
+- User Defined Functions · ×1
+- Vector search with quantized codecs · ×1
+- Venezuela · ×1
+- View a markdown version of this page · ×1
+- View all formats · ×1
+- Width in Bits · ×1
+- Window functions · ×1
+- Working with time series data in ClickHouse · ×1
+- ZSTD compression algorithm · ×1
+- Zstandard · ×1
+- adaptive_codec_selection_period · ×1
+- axislebabbleyhood · ×1
+- blog post · ×1
+- bytes 0 to 2 · ×1
+- bytes 3 to 4 · ×1
+- bytes 5 to 7 · ×1
+- bytes 8 to 15 · ×1
+- clickhouse-compressor · ×1
+- compression · ×1
+- data compression algorithm · ×1
+- data streams unencrypted · ×1
+- deprecated bit-packing · ×1
+- enable_adaptive_codec_selection · ×1
+- encrypted unmasked · ×1
+- encryption · ×1
+- encryption variant 1..N · ×1
+- footer · ×1
+- histogram_metric_log · ×1
+- https://en.wikipedia.org/wiki/Incremental_encoding · ×1
+- https://en.wikipedia.org/wiki/LEB128 · ×1
+- https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128) · ×1
+- hypothetical_indexes · ×1
+- hypothetical_projections · ×1
+- index streams unencrypted · ×1
+- keeper_storage · ×1
+- mergeTreeCodecBlockCounts · ×1
+- nullify · ×1
+- plain · ×1
+- postscript · ×1
+- psLen · ×1
+- redact · ×1
+- refs/tags/v1.7.5 · ×1
+- sha256 · ×1
+- stripe footer · ×1
+- stripe statistics · ×1
+- system.aggregate_function_combinators · ×1
+- system.aggregated_zookeeper_log · ×1
+- system.asynchronous_insert_log · ×1
+- system.asynchronous_inserts · ×1
+- system.asynchronous_loader · ×1
+- system.asynchronous_metric_log · ×1
+- system.asynchronous_metrics · ×1
+- system.azure_queue_log · ×1
+- system.azure_queue_metadata · ×1
+- system.azure_queue_metadata_cache · ×1
+- system.azure_queue_settings · ×1
+- system.background_schedule_pool · ×1
+- system.background_schedule_pool_log · ×1
+- system.backup_log · ×1
+- system.backups · ×1
+- system.blob_storage_log · ×1
+- system.build_options · ×1
+- system.certificates · ×1
+- system.changelog · ×1
+- system.clusters · ×1
+- system.codecs · ×1
+- system.collations · ×1
+- system.columns · ×1
+- system.columns_cache · ×1
+- system.completions · ×1
+- system.connections · ×1
+- system.constraints · ×1
+- system.contributors · ×1
+- system.crash_log · ×1
+- system.current_roles · ×1
+- system.dashboards · ×1
+- system.data_skipping_index_types · ×1
+- system.data_skipping_indices · ×1
+- system.data_type_families · ×1
+- system.database_engines · ×1
+- system.database_replicas · ×1
+- system.databases · ×1
+- system.dead_letter_queue · ×1
+- system.delta_lake_metadata_log · ×1
+- system.detached_parts · ×1
+- system.detached_tables · ×1
+- system.dictionaries · ×1
+- system.dictionary_layouts · ×1
+- system.dictionary_sources · ×1
+- system.dimensional_metrics · ×1
+- system.disk_types · ×1
+- system.disks · ×1
+- system.distributed_ddl_queue · ×1
+- system.distribution_queue · ×1
+- system.dns_cache · ×1
+- system.documentation · ×1
+- system.dropped_tables · ×1
+- system.dropped_tables_parts · ×1
+- system.enabled_roles · ×1
+- system.error_log · ×1
+- system.errors · ×1
+- system.events · ×1
+- system.fail_points · ×1
+- system.filesystem_cache · ×1
+- system.filesystem_cache_log · ×1
+- system.filesystem_cache_settings · ×1
+- system.filesystem_read_prefetches_log · ×1
+- system.formats · ×1
+- system.functions · ×1
+- system.grants · ×1
+- system.graphite_retentions · ×1
+- system.handlers · ×1
+- system.histogram_metrics · ×1
+- system.iceberg_files · ×1
+- system.iceberg_history · ×1
+- system.iceberg_metadata_log · ×1
+- system.iceberg_metadata_log_entries · ×1
+- system.instrumentation · ×1
+- system.jemalloc_arena_bins · ×1
+- system.jemalloc_bins · ×1
+- system.jemalloc_profile_text · ×1
+- system.jemalloc_sampled_allocations · ×1
+- system.jemalloc_stats · ×1
+- system.kafka_consumers · ×1
+- system.keeper_changelogs · ×1
+- system.keeper_cluster · ×1
+- system.keeper_snapshots · ×1
+- system.keywords · ×1
+- system.licenses · ×1
+- system.macros · ×1
+- system.masking_policies · ×1
+- system.merge_tree_settings · ×1
+- system.merges · ×1
+- system.metric_log · ×1
+- system.metrics · ×1
+- system.moves · ×1
+- system.mutations · ×1
+- system.named_collections · ×1
+- system.numbers · ×1
+- system.numbers_mt · ×1
+- system.one · ×1
+- system.opentelemetry_span_log · ×1
+- system.part_log · ×1
+- system.part_moves_between_shards · ×1
+- system.parts · ×1
+- system.parts_columns · ×1
+- system.predicate_statistics_log · ×1
+- system.primes · ×1
+- system.privileges · ×1
+- system.processes · ×1
+- system.processors_profile_log · ×1
+- system.projection_parts · ×1
+- system.projection_parts_columns · ×1
+- system.projections · ×1
+- system.query_cache · ×1
+- system.query_condition_cache · ×1
+- system.query_log · ×1
+- system.query_metric_log · ×1
+- system.query_thread_log · ×1
+- system.query_views_log · ×1
+- system.quota_limits · ×1
+- system.quota_usage · ×1
+- system.quotas · ×1
+- system.quotas_usage · ×1
+- system.remote_data_paths · ×1
+- system.replicas · ×1
+- system.replicated_fetches · ×1
+- system.replicated_merge_tree_settings · ×1
+- system.replication_queue · ×1
+- system.resources · ×1
+- system.rocksdb · ×1
+- system.role_grants · ×1
+- system.roles · ×1
+- system.row_policies · ×1
+- system.s3_queue_metadata · ×1
+- system.s3_queue_settings · ×1
+- system.s3queue_log · ×1
+- system.s3queue_metadata_cache · ×1
+- system.scheduler · ×1
+- system.schema_inference_cache · ×1
+- system.server_settings · ×1
+- system.session_log · ×1
+- system.session_query_ids · ×1
+- system.settings · ×1
+- system.settings_changes · ×1
+- system.settings_profile_elements · ×1
+- system.settings_profiles · ×1
+- system.stack_trace · ×1
+- system.statements · ×1
+- system.stemmers · ×1
+- system.storage_policies · ×1
+- system.symbols · ×1
+- system.table_engines · ×1
+- system.table_functions · ×1
+- system.tables · ×1
+- system.text_log · ×1
+- system.time_zones · ×1
+- system.tokenizers · ×1
+- system.trace_log · ×1
+- system.transactions · ×1
+- system.transactions_info_log · ×1
+- system.unicode · ×1
+- system.user_defined_functions · ×1
+- system.user_directories · ×1
+- system.user_processes · ×1
+- system.users · ×1
+- system.view_refreshes · ×1
+- system.warnings · ×1
+- system.workloads · ×1
+- system.zeros · ×1
+- system.zeros_mt · ×1
+- system.zookeeper · ×1
+- system.zookeeper_connection · ×1
+- system.zookeeper_connection_log · ×1
+- system.zookeeper_info · ×1
+- system.zookeeper_log · ×1
+- system.zookeeper_watches · ×1
+- the bitwidth of each miniblock is stored as a byte · ×1
+- the first value is stored as a zigzag ULEB128 int · ×1
+- the total value count is stored as a ULEB128 int · ×1
+- unencrypted masked · ×1
+- user_query_log · ×1
+- vector_search_use_quantized_codes · ×1
+- zxc compression algorithm · ×1
+

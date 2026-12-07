@@ -1,0 +1,599 @@
+# Missed-guess triage: keyboard-layout.md (2026-12-06)
+
+## keyboard-layout · Name a keyboard layout
+
+- 5-Tiles (×1): not an answer: Not confidently recognised as a named keyboard layout.
+- ABNT (×1): the model's name 'ABNT2' is already in the bank: ABNT2 is the standard Brazilian Portuguese keyboard layout.
+- ADLaM (×1): not an answer: ADLaM is a writing script, not a keyboard layout name.
+- AI Disclaimer (×1): not an answer: Not a keyboard layout.
+- ANSI (×1): **to the Inbox** as ANSI (npe): ANSI is the standard US physical key layout, contrasted with ISO.
+- ASCII (×1): not an answer: A character encoding, not a keyboard layout.
+- Aa (×1): not an answer: Not a keyboard layout.
+- Adyghe (×1): **to the Inbox** as Adyghe (heisenbug): An Adyghe keyboard layout exists in operating systems such as Windows.
+- Afrikaans (×1): **to the Inbox** as Afrikaans (heisenbug): An Afrikaans keyboard layout exists for South African typing.
+- Albanian (×1): **to the Inbox** as Albanian (heisenbug): An Albanian keyboard layout is included in operating systems such as Windows.
+- Alphabets (×1): not an answer: Not a keyboard layout.
+- Alt (×1): not an answer: A modifier key, not a keyboard layout.
+- AltGr (×1): not an answer: A modifier key, not a keyboard layout.
+- AltGr+[ same as AltGr+2 (×1): not an answer: A key combination, not a keyboard layout name.
+- AltGr+] same as AltGr+# (×1): not an answer: A key combination, not a keyboard layout name.
+- American keyboard (×1): **to the Inbox** as US keyboard layout (npe): The US English layout is the standard American QWERTY layout.
+- Apple (×1): not an answer: A company, not a keyboard layout.
+- Apple Keyboard (×1): not an answer: A keyboard model, which is out of scope.
+- Apple Keyboards (×1): not an answer: Keyboard models, which are out of scope.
+- Arabic Intellark (×1): not an answer: Not confidently recognised as a named keyboard layout.
+- Aragonese (×1): not an answer: A language, and no confirmed Aragonese layout is known.
+- Archived (×1): not an answer: Not a keyboard layout.
+- Argentina (×1): not an answer: A country, not a named keyboard layout.
+- Armenian (×1): **to the Inbox** as Armenian (heisenbug): Armenian keyboard layouts exist in operating systems such as Windows.
+- Assamese (×1): **to the Inbox** as Assamese (heisenbug): An Assamese Inscript keyboard layout exists in operating systems such as Windows.
+- Asset (×1): not an answer: A word meaning a valuable item, not a keyboard layout.
+- Asturian (×1): not an answer: A language name, not a layout name.
+- Australia (×1): not an answer: A country name, not a layout name.
+- Austria-Hungary (×1): not an answer: A former empire, not a keyboard layout.
+- Azerbaijani (×1): not an answer: A language name, not a layout name.
+- BAT (×1): not an answer: Not a recognised keyboard layout name.
+- Bangla (×1): not an answer: A language name, not a layout name.
+- Bangladesh (×1): not an answer: A country name, not a layout name.
+- Bashkir (×1): not an answer: A language name, not a layout name.
+- Basque (×1): not an answer: A language name, not a layout name.
+- Bb (×1): not an answer: Not a keyboard layout; it is a musical note name.
+- Belarusian (×1): not an answer: A language name, not a layout name.
+- Belgian (×1): **to the Inbox** as Belgian (leak): Belgian AZERTY is a real layout, commonly called Belgian.
+- Belgian French (×1): **to the Inbox** as Belgian French (race): The Belgian French layout is a real variant of the Belgian AZERTY layout.
+- Bengali (×1): not an answer: A language name, not a layout name.
+- Bloc Num (×1): not an answer: The Num Lock key label, not a layout.
+- Bloc Scorr (×1): not an answer: A misspelling of the Scroll Lock key label, not a layout.
+- Blog (×1): not an answer: A web publishing format, not a keyboard layout.
+- Bloq Despl (×1): not an answer: The Scroll Lock key label in Spanish, not a layout.
+- Bloq Mayús (×1): not an answer: The Caps Lock key label in Spanish, not a layout.
+- Bloq Num (×1): not an answer: The Num Lock key label in Spanish, not a layout.
+- Bosnian (×1): not an answer: A language name, not a layout name.
+- Brazil (×1): not an answer: A country name; the layout is named Brazilian (ABNT2), not Brazil.
+- British English (×1): **to the Inbox** as British English (npe): The UK keyboard layout is commonly called British English.
+- British Standard (×1): not an answer: Unclear whether this names a specific layout rather than a standard document, so treated as not a layout.
+- British and American (×1): not an answer: A pairing of two layouts, not a single named layout.
+- British and American keyboards (×1): not an answer: A pairing of two layouts, not a single named layout.
+- Buginese (×1): not an answer: Unsure whether a named Buginese keyboard layout exists.
+- Bulgarian (×1): **to the Inbox** as Bulgarian (race): Bulgarian is a named national keyboard layout (phonetic and BDS variants).
+- CJK scripts (×1): not an answer: A group of writing systems, not a keyboard layout.
+- CSA Group (×1): not an answer: A standards body, not a keyboard layout.
+- CSC (×1): not an answer: Not a recognised keyboard layout name.
+- Canada (×1): not an answer: A country, not a named layout; the layout is Canadian Multilingual.
+- Canadian multilingual standard keyboard (×1): **to the Inbox** as Canadian Multilingual Standard (race): A named Canadian standard layout (CSA Z243.200).
+- Canc (×1): not an answer: An Italian key label, not a layout.
+- Caps Lock (×1): not an answer: A single key, not a layout.
+- Caps Lock state (×1): not an answer: A keyboard state, not a layout.
+- Caribbean (×1): not an answer: A region, not a named layout.
+- Catalan (×1): **to the Inbox** as Catalan (race): Catalan is a named regional keyboard layout.
+- Cc (×1): not an answer: Not a keyboard layout.
+- Central (×1): not an answer: Incomplete; not a named layout on its own.
+- Central Kurdish (×1): **to the Inbox** as Central Kurdish (heisenbug): A named Central Kurdish keyboard layout shipped with Windows.
+- Ch (×1): not an answer: Not a recognised keyboard layout name.
+- Cherokee Nation (×1): **to the Inbox** as Cherokee Nation (heisenbug): A named Cherokee keyboard layout shipped with Windows.
+- Chinese (×1): not an answer: A language; the specific input methods are not named layouts here.
+- Chorded keyboards (×1): not an answer: A category of input device, not a named layout.
+- ChromeOS (×1): not an answer: An operating system, not a keyboard layout.
+- Colmak-DH (×1): the model's name 'Colemak-DH' is already in the bank: A named Colemak variant, usually spelled Colemak-DH.
+- Contribute (×1): not an answer: A word, not a keyboard layout.
+- CyKey (×1): not an answer: Unsure whether this is a recognised keyboard layout.
+- Cyrillic (×1): not an answer: A script family, not a named keyboard layout.
+- Czech (×1): **to the Inbox** as Czech (leak): Czech QWERTZ is a standard named national keyboard layout.
+- Danish (×1): **to the Inbox** as Danish (leak): Danish is a standard named national keyboard layout.
+- Danish keyboard (×1): the model's name 'Danish' is **in the Inbox only: still rejected in play**: Refers to the standard Danish keyboard layout.
+- Dark (×1): not an answer: Not a keyboard layout; it is an unrelated term.
+- Dd (×1): not an answer: Not a keyboard layout.
+- Dead keys (×1): not an answer: A keyboard input feature, not a layout.
+- Devanagari (×1): not an answer: A writing script; not clearly a single named layout.
+- Diacritics (×1): not an answer: Typographic marks, not a keyboard layout.
+- Digraphs (×1): not an answer: A letter-pair concept, not a keyboard layout.
+- Divehi Phonetic (×1): **to the Inbox** as Divehi Phonetic (heisenbug): A real named Thaana keyboard layout for Dhivehi, shipped by operating systems.
+- Dutch (×1): **to the Inbox** as Dutch (leak): Dutch is a standard named national keyboard layout.
+- Dutch layout (×1): the model's name 'Dutch' is **in the Inbox only: still rejected in play**: Refers to the standard Dutch keyboard layout.
+- Dz (×1): not an answer: A digraph letter, not a keyboard layout.
+- Dž (×1): not an answer: A digraph letter, not a keyboard layout.
+- E.161 (×1): not an answer: An ITU telephone keypad letter-mapping standard, not a keyboard layout.
+- E.161 iTap (×1): not an answer: A predictive text method on telephone keypads, not a keyboard layout.
+- EBCDIC (×1): not an answer: A character encoding, not a keyboard layout.
+- Ee (×1): not an answer: Not a keyboard layout.
+- English (×1): not an answer: Too vague to name a specific layout; variants like US or UK are needed.
+- Esc is Échap (×1): not an answer: A joke or remark, not a keyboard layout.
+- Estonia (×1): not an answer: A country, not a keyboard layout.
+- Estonian (×1): **to the Inbox** as Estonian (race): Estonian is a named national keyboard layout included in major operating systems.
+- Estonian alphabet (×1): not an answer: An alphabet, not a keyboard layout.
+- Eth (×1): not an answer: A letter, not a keyboard layout.
+- Ethiopic (×1): **to the Inbox** as Ethiopic (race): Ethiopic script keyboard layouts are standard in operating systems.
+- EurKEY Colemak-DH (×1): **to the Inbox** as EurKEY Colemak-DH (heisenbug): EurKEY is a real European layout family, and Colemak-DH is a named variant of Colemak.
+- EurKEY as European standard (×1): the model's name 'EurKEY' is already in the bank: Refers to the EurKEY layout, a real European-oriented keyboard layout.
+- FUTO (×1): not an answer: FUTO is an Android keyboard app, not a keyboard layout.
+- Faeroese (×1): **to the Inbox** as Faroese (race): Alternate spelling of the Faroese keyboard layout used in operating systems.
+- Faroe Islands (×1): not an answer: A place name, not a named keyboard layout.
+- Faroese (×1): already added to the Inbox earlier in this run: A named Faroese keyboard layout exists in operating systems.
+- Ff (×1): not an answer: Not a keyboard layout or any recognised term.
+- Fin (×1): not an answer: Not a keyboard layout; an abbreviation or word fragment.
+- Fine (×1): not an answer: Not a keyboard layout; an ordinary word.
+- Finland (×1): not an answer: A country, not a named keyboard layout.
+- Finnish (×1): **to the Inbox** as Finnish (npe): Finnish is a standard named keyboard layout in operating systems.
+- Finnish multilingual (×1): not an answer: Unsure whether a layout by this exact name exists.
+- Finnish–Swedish keyboard (×1): not an answer: Unsure whether a layout by this exact name exists.
+- Fleksy (×1): not an answer: Fleksy is a keyboard app, not a keyboard layout.
+- Flick input (×1): **to the Inbox** as Flick input (race): Flick keyboards are a recognised Japanese phone input layout.
+- FlorisBoard (×1): not an answer: FlorisBoard is an Android keyboard app, not a layout.
+- For mobile devices (×1): not an answer: A phrase, not a named keyboard layout.
+- France (×1): not an answer: A country, not a named keyboard layout.
+- Francophone (×1): not an answer: Describes people or regions, not a keyboard layout.
+- French (×1): **to the Inbox** as French (npe): French is a standard named keyboard layout (AZERTY-based) in operating systems.
+- French-speakers (×1): not an answer: Refers to people, not a keyboard layout.
+- FrogPad (×1): not an answer: FrogPad is a chorded keyboard device, not a layout.
+- Futhark (×1): not an answer: A runic alphabet, not a keyboard layout.
+- Galician (×1): **to the Inbox** as Galician (race): Galician keyboard layouts exist in operating systems.
+- Gboard (×1): not an answer: Google's Android keyboard app, not a keyboard layout.
+- German (×1): **to the Inbox** as German (leak): The German QWERTZ layout is a standard named layout, though players may think of it as a language.
+- Germany (×1): not an answer: A country, not a named keyboard layout.
+- Gg (×1): not an answer: Not a recognised keyboard layout.
+- Gh (×1): not an answer: Not a recognised keyboard layout.
+- Gothic (×1): not an answer: Names a historical script, not a known keyboard layout.
+- Graffiti (×1): not an answer: Palm OS handwriting-recognition system, not a keyboard layout.
+- Greek Latin (×1): **to the Inbox** as Greek Latin (leak): Windows ships a named 'Greek Latin' keyboard layout.
+- Greek Polytonic (×1): **to the Inbox** as Greek Polytonic (race): Windows ships a named 'Greek Polytonic' keyboard layout for ancient Greek.
+- Greenlandic (×1): **to the Inbox** as Greenlandic (race): A named Greenlandic (Kalaallisut) keyboard layout exists in major operating systems.
+- Guarani (×1): not an answer: Unsure whether a standard named Guarani keyboard layout exists.
+- Gujarati (×1): **to the Inbox** as Gujarati (race): A named Gujarati Indic keyboard layout exists in Windows and other systems.
+- Hausa (×1): not an answer: Unsure whether a named Hausa keyboard layout exists.
+- Hawaiian (×1): **to the Inbox** as Hawaiian (race): Windows includes a named Hawaiian keyboard layout.
+- HeliBoard (×1): not an answer: An open-source Android keyboard app, not a layout.
+- Hh (×1): not an answer: Not a recognised keyboard layout.
+- High contrast (×1): not an answer: A Windows accessibility theme, not a keyboard layout.
+- Historical (×1): not an answer: A vague adjective, not a named keyboard layout.
+- Hong Kong (×1): not an answer: A place name; the related input method is not clearly a named layout.
+- Hungarian (×1): **to the Inbox** as Hungarian (leak): The Hungarian QWERTZ layout is a standard named layout.
+- IBM (×1): not an answer: A company name, not a keyboard layout.
+- IBM PC keyboard (×1): not an answer: A keyboard model, which the prompt excludes.
+- IJ (×1): not an answer: Not a recognised keyboard layout.
+- INCITS (×1): not an answer: A standards body; unsure of any layout by that name.
+- Igbo (×1): **to the Inbox** as Igbo (race): A named Igbo keyboard layout exists in Windows.
+- Ii (×1): not an answer: Not a keyboard layout or any named instance of one.
+- Impr Pant / PetSis (×1): not an answer: These are Spanish key labels (Print Screen and SysRq), not keyboard layouts.
+- Inari Sámi (×1): not an answer: A language, not a keyboard layout.
+- India (×1): not an answer: A country, not a named keyboard layout.
+- Indic scripts (×1): not an answer: A group of writing systems, not a named keyboard layout.
+- Inicio (×1): not an answer: Spanish for the Home key, not a keyboard layout.
+- Inizio or ⬉ (×1): not an answer: Italian for the Home key plus a symbol, not a keyboard layout.
+- Insert (×1): not an answer: A key, not a keyboard layout.
+- Insular Celtic languages (×1): not an answer: A group of languages, not a keyboard layout.
+- Intro (×1): not an answer: Spanish for the Enter key, not a keyboard layout.
+- Inuktitut (×1): not an answer: A language; its Nunavut layouts are named with suffixes, so the bare name is not a layout.
+- Ireland (×1): not an answer: A country, not a named keyboard layout.
+- Irish (×1): **to the Inbox** as Irish (race): The Irish keyboard layout is a standard named layout in operating system keyboard lists.
+- Irish language (×1): not an answer: A language, not a keyboard layout.
+- Italian (×1): **to the Inbox** as Italian (race): The Italian keyboard layout is a standard named layout in operating system keyboard lists.
+- Italian label (×1): not an answer: Not a keyboard layout; it does not name one.
+- Italy (×1): not an answer: A country, not a named keyboard layout.
+- JSTOR (×1): not an answer: A digital library, not a keyboard layout.
+- Japanese (×1): **to the Inbox** as Japanese (JIS) (leak): The JIS layout is the standard Japanese keyboard layout.
+- Javanese (×1): not an answer: A language and script, not a clearly named keyboard layout.
+- Jj (×1): not an answer: Not a keyboard layout or any named instance of one.
+- Kalaallisut (×1): not an answer: A language, not a keyboard layout.
+- Kannada (×1): **to the Inbox** as Kannada (heisenbug): A Kannada keyboard layout (InScript-based) is listed in operating systems under this name.
+- Kazakh (×1): **to the Inbox** as Kazakh (heisenbug): A Kazakh keyboard layout is listed in operating systems under this name.
+- Keyboard layouts (×1): not an answer: A generic category, not a named keyboard layout.
+- Kingdom of Denmark (×1): not an answer: A country, not a keyboard layout.
+- Kk (×1): not an answer: Unrecognised abbreviation, not a named layout.
+- Korean (×1): not an answer: A language; not clearly a named layout on its own.
+- Kyrgyz Cyrillic (×1): **to the Inbox** as Kyrgyz Cyrillic (heisenbug): A named Kyrgyz Cyrillic keyboard layout shipped with Windows.
+- Languages of Canada (×1): not an answer: A topic about languages, not a keyboard layout.
+- Languages of Spain (×1): not an answer: A topic about languages, not a keyboard layout.
+- Lao (×1): not an answer: A language; not clearly a named layout on its own.
+- Latin (×1): not an answer: A language or script, not a named layout.
+- Latin American (×1): not an answer: Too vague to name a specific layout.
+- Latin American Spanish (×1): **to the Inbox** as Latin American Spanish (race): A named Spanish (Latin American) QWERTY-based layout variant.
+- Latin alphabet (×1): not an answer: A writing system, not a keyboard layout.
+- Latin script (×1): not an answer: A writing system, not a keyboard layout.
+- Latin-script (×1): not an answer: A writing system descriptor, not a keyboard layout.
+- Latvian (×1): not an answer: A language; not clearly a named layout on its own.
+- Layout (×1): not an answer: A generic word, not a named layout.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance message, not a keyboard layout.
+- LetterWise (×1): not an answer: Not a keyboard layout.
+- Letters (×1): not an answer: A generic word, not a named layout.
+- Ligatures (×1): not an answer: A typographic feature, not a keyboard layout.
+- Light (×1): not an answer: Not a keyboard layout.
+- Linotype (×1): not an answer: A typesetting machine brand, not a named keyboard layout.
+- Linux (×1): not an answer: An operating system, not a keyboard layout.
+- List of Latin-script keyboard layouts (×1): not an answer: A article title, not a keyboard layout.
+- List of QWERTY keyboard language variants (×1): not an answer: A article title, not a keyboard layout.
+- Lists (×1): not an answer: A generic word, not a named layout.
+- Lisu (×1): **to the Inbox** as Lisu (race): Lisu script has a standard Windows keyboard layout.
+- Lithuanian (×1): **to the Inbox** as Lithuanian (leak): Lithuanian is a standard national keyboard layout.
+- Lithuanian IBM (×1): **to the Inbox** as Lithuanian IBM (heisenbug): Lithuanian IBM is a named Lithuanian layout variant.
+- Lj (×1): not an answer: Not a keyboard layout or any known layout name.
+- Ll (×1): not an answer: Not a keyboard layout or any known layout name.
+- Lule Sámi (×1): not an answer: Unsure whether a dedicated Lule Sámi layout is a recognised named layout.
+- Luxembourgish (×1): **to the Inbox** as Luxembourgish (heisenbug): Luxembourgish has a named keyboard layout in Windows and Linux.
+- Ly (×1): not an answer: Not a keyboard layout or any known layout name.
+- M is moved from the right of N to the right of L ; (×1): not an answer: A description of a key change, not a named layout.
+- MES-2 (×1): **to the Inbox** as MES-2 (heisenbug): MES-2 is a named Spanish keyboard layout.
+- MS Windows (×1): not an answer: An operating system, not a keyboard layout.
+- Macedonian (×1): **to the Inbox** as Macedonian (leak): Macedonian is a standard national keyboard layout.
+- Macintosh (×1): not an answer: A computer line, not a named keyboard layout.
+- Malayalam (×1): **to the Inbox** as Malayalam (race): Malayalam has standard Inscript and phonetic keyboard layouts.
+- Malaysia (×1): not an answer: A country, not a named keyboard layout.
+- Maltese (×1): **to the Inbox** as Maltese (race): Maltese is a named keyboard layout family.
+- Maltese 47-Key (×1): **to the Inbox** as Maltese 47-Key (heisenbug): Maltese 47-Key is a named Maltese keyboard layout.
+- Maltese 48-Key (×1): **to the Inbox** as Maltese 48-Key (heisenbug): Maltese 48-Key is a named Maltese keyboard layout.
+- Maltese language (×1): not an answer: Refers to the language, not a named keyboard layout.
+- Maltron (×1): **to the Inbox** as Maltron (heisenbug): Maltron is a named ergonomic keyboard with its own layout.
+- Maori (×1): **to the Inbox** as Māori (race): Māori has a named keyboard layout in Windows.
+- Marathi (×1): **to the Inbox** as Marathi (race): Marathi has standard Inscript and phonetic keyboard layouts.
+- Meitei (×1): **to the Inbox** as Meitei (heisenbug): Meitei Mayek has a named keyboard layout.
+- Mexico (×1): not an answer: A country, not a named keyboard layout.
+- Microsoft Windows (×1): not an answer: An operating system, not a keyboard layout.
+- Microwriter (×1): not an answer: A chorded input device, not a keyboard layout.
+- Mm (×1): not an answer: Not a recognizable keyboard layout name.
+- Mobile phones with an integrated hardware keyboard (×1): not an answer: A device description, not a named layout.
+- Modern Greek (×1): the model's name 'Greek' is **in the Inbox only: still rejected in play**: The Greek keyboard layout is a real, named national layout in Windows and other systems.
+- Mongolian (×1): **to the Inbox** as Mongolian (race): Mongolian keyboard layouts exist, such as Windows' Mongolian (Cyrillic) layout.
+- Multi-tap (×1): not an answer: A text-entry method for phone keypads, not a keyboard layout.
+- Multigraphs (×1): not an answer: A general term, not a named keyboard layout.
+- Multilingual (×1): not an answer: A general descriptor, not a specific named layout.
+- Multilingual variants (×1): not an answer: A general descriptor, not a specific named layout.
+- Myanmar (×1): **to the Inbox** as Myanmar (race): Myanmar (Burmese) keyboard layouts are real, named layouts in operating systems.
+- NBR (×1): not an answer: Not a recognized keyboard layout.
+- NZ Aotearoa (×1): not an answer: A mix of a country code and a Māori name, not a recognized layout name.
+- Nepali (×1): **to the Inbox** as Nepali (race): Nepali keyboard layouts are real, named layouts in Windows and other systems.
+- Netherlands (×1): the model's name 'Dutch' is **in the Inbox only: still rejected in play**: The Dutch keyboard layout is real; the country name points to it but is not the layout's name.
+- New Tai Lue (×1): **to the Inbox** as New Tai Lue (heisenbug): New Tai Lue is a named keyboard layout added to Windows for that script.
+- New Zealand (×1): **to the Inbox** as New Zealand (leak): The New Zealand keyboard layout is a real, named layout (for example, the XKB 'nz' layout).
+- Nh (×1): not an answer: Not a recognizable keyboard layout name.
+- Nico Touch (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- Nico Touch [ ja ] (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- Nj (×1): not an answer: Not a recognizable keyboard layout name.
+- Nn (×1): not an answer: Not a recognizable keyboard layout name.
+- Non-Latin script (×1): not an answer: A category of scripts, not a named layout.
+- Nordic (×1): **to the Inbox** as Nordic (leak): Nordic keyboard layouts, shared across Scandinavian languages, are a recognized layout family.
+- Northern Ireland (×1): not an answer: A region; its keyboard layouts are the UK or Irish layouts, not a layout of its own.
+- Northern Sámi (×1): **to the Inbox** as Northern Sámi (race): Northern Sámi keyboard layouts are real, named layouts in operating systems.
+- Norwegian (×1): **to the Inbox** as Norwegian keyboard layout (race): The standard Norwegian keyboard layout is a named, real layout, though less commonly recalled than QWERTY or AZERTY.
+- Norwegian keyboard (×1): the model's name 'Norwegian keyboard layout' is **in the Inbox only: still rejected in play**: Refers to the same real Norwegian keyboard layout.
+- Norwegian keyboards (×1): the model's name 'Norwegian keyboard layout' is **in the Inbox only: still rejected in play**: Plural form of the same real Norwegian keyboard layout.
+- Norwegian languages (×1): not an answer: Refers to languages, not a keyboard layout.
+- Ny (×1): not an answer: Not a keyboard layout or a recognised layout name.
+- N’Ko (×1): not an answer: Names a writing script; a N'Ko layout is not clearly established as a named layout.
+- OS/2 (×1): not an answer: An operating system, not a keyboard layout.
+- Occitan (×1): not an answer: Names a language; a named Occitan keyboard layout is not clearly established.
+- Odia (×1): not an answer: Names a language and script; not clearly a named keyboard layout.
+- Off (×1): not an answer: Not a keyboard layout.
+- Ogham (×1): not an answer: Names a writing system, not a keyboard layout.
+- Ol Chiki (×1): not an answer: Names a writing script, not a keyboard layout.
+- Old English (×1): not an answer: Names a historical language, not a keyboard layout.
+- Old Italic (×1): not an answer: Names a writing script, not a keyboard layout.
+- On (×1): not an answer: Not a keyboard layout.
+- One handed (×1): not an answer: A description of use, not a named keyboard layout.
+- Oo (×1): not an answer: Not a keyboard layout.
+- Option (×1): not an answer: Refers to a macOS modifier key, not a keyboard layout.
+- Osage (×1): not an answer: Names a language or script, not a keyboard layout.
+- Osmanya (×1): not an answer: Names a writing script, not a keyboard layout.
+- Other (×1): not an answer: Not a named keyboard layout.
+- Other original layouts and layout design software (×1): not an answer: A vague category, not a named keyboard layout.
+- Pag🠕 (×1): not an answer: Not a keyboard layout; appears to be a joke.
+- Pag🠗 (×1): not an answer: Not a keyboard layout; appears to be a joke.
+- Pakistan (×1): not an answer: A country, not a keyboard layout.
+- Palaeography (×1): not an answer: A field of study about ancient writing, not a keyboard layout.
+- Palantype (×1): not an answer: A chorded stenotype machine for shorthand transcription, not a key layout.
+- Paraguay (×1): not an answer: A country.
+- Pashto (×1): not an answer: A language.
+- Pausa (×1): not an answer: Not a recognised keyboard layout.
+- Pausa / Inter (×1): not an answer: Not a recognised keyboard layout.
+- Persian (×1): not an answer: A language name; too ambiguous to count as a named layout.
+- Phags-pa (×1): not an answer: A writing script, not a named keyboard layout.
+- Physical (×1): not an answer: Not a keyboard layout.
+- Polish (×1): not an answer: A language name; too ambiguous to count as a named layout.
+- Portugal (×1): not an answer: A country.
+- Portuguese (×1): not an answer: A language name; too ambiguous to count as a named layout.
+- Portuguese keyboard layout (×1): **to the Inbox** as Portuguese keyboard layout (leak): A real national layout, though most players would not name it first.
+- Pp (×1): not an answer: Not a keyboard layout; just letters.
+- Printing Telegraph (×1): not an answer: A historical telegraph device, not a keyboard layout.
+- Privacy (×1): not an answer: Not a keyboard layout.
+- Punjabi (×1): not an answer: A language name; too ambiguous to count as a named layout.
+- QWERTY-like (×1): not an answer: A description of a family of layouts, not a named instance.
+- QWERTZ German (×1): the model's name 'QWERTZ' is already in the bank: QWERTZ is a standard layout used in German-speaking countries.
+- QWPR (×1): not an answer: Not a recognised keyboard layout.
+- Qq (×1): not an answer: Not a keyboard layout; just letters.
+- Roman numerals (×1): not an answer: A numeral system, not a keyboard layout.
+- Romani language (×1): not an answer: A language, not a keyboard layout.
+- Romanian-specific characters (×1): not an answer: Describes characters, not a named layout.
+- Romanization (×1): not an answer: A transliteration process, not a keyboard layout.
+- Rr (×1): not an answer: Not a keyboard layout or any recognisable named layout.
+- Russian (×1): **to the Inbox** as Russian (JCUKEN) (npe): The Russian ЙЦУКЕН layout is a named, standard Cyrillic keyboard layout.
+- Sakha (×1): not an answer: Unsure whether a Sakha keyboard layout exists in a reference source.
+- Scots language (×1): not an answer: A language, and no named Scots keyboard layout is known.
+- Scottish Gaelic (×1): **to the Inbox** as Scottish Gaelic (race): A Scottish Gaelic keyboard layout is shipped in major operating systems.
+- Scottish Gaelic alphabet (×1): not an answer: An alphabet, not a keyboard layout.
+- Serbian (×1): **to the Inbox** as Serbian (race): Serbian Latin and Cyrillic keyboard layouts are standard in major operating systems.
+- Setswana (×1): not an answer: Unsure whether a Setswana keyboard layout is recognised in a reference source.
+- Sh (×1): not an answer: Not a keyboard layout; it is a shell name.
+- ShapeWriter (×1): not an answer: A gesture-typing input method, not a keyboard layout.
+- Shift (×1): not an answer: A modifier key, not a keyboard layout.
+- Shift & right Alt (×1): not an answer: A key combination, not a keyboard layout.
+- Shift keys (×1): not an answer: Modifier keys, not a keyboard layout.
+- Singapore (×1): not an answer: A country, and no named Singapore keyboard layout is confirmed.
+- Sinhala (×1): **to the Inbox** as Sinhala (race): Sinhala keyboard layouts such as Wijesekera are standard in operating systems.
+- Skolt Sámi (×1): not an answer: Unsure whether a Skolt Sámi keyboard layout exists in a reference source.
+- Slovak (×1): **to the Inbox** as Slovak (leak): The Slovak QWERTZ layout is a named national keyboard layout.
+- Slovakia (×1): not an answer: A country, not a keyboard layout.
+- Slovenian (×1): **to the Inbox** as Slovenian (race): The Slovenian QWERTZ layout is a named national keyboard layout.
+- Sora (×1): not an answer: Unsure whether a Sora keyboard layout exists in a reference source.
+- South Africa (×1): not an answer: A country, not a keyboard layout.
+- South America (×1): not an answer: A continent, not a keyboard layout.
+- Southern Sámi (×1): not an answer: Unsure whether a Southern Sámi keyboard layout exists in a reference source.
+- Soviet Union (×1): not an answer: A former state, not a keyboard layout.
+- Spanish (×1): **to the Inbox** as Spanish (npe): The Spanish (QWERTY with ñ) layout is a named, standard national keyboard layout.
+- Spanish label (×1): not an answer: Not a keyboard layout name; 'label' does not name any layout.
+- Spread (×1): not an answer: Not a keyboard layout; it is not a named layout or input method.
+- Ss (×1): not an answer: Not a recognised keyboard layout or any other named thing.
+- Stamp (×1): not an answer: Not a keyboard layout.
+- Standard (×1): not an answer: A generic word, not a specific named layout.
+- Standards (×1): not an answer: A generic word, not a specific named layout.
+- Stenotype (×1): not an answer: A type of chording machine, not a named keyboard layout.
+- Supr (×1): not an answer: Not a recognised keyboard layout.
+- SureType (×1): not an answer: A predictive text input method, not a keyboard layout.
+- Svorak (×1): **to the Inbox** as Svorak (heisenbug): A real Swedish variant of the Dvorak layout.
+- Swedish (×1): **to the Inbox** as Swedish (npe): The national Swedish keyboard layout is a real, named layout.
+- Swedish keyboard (×1): the model's name 'Swedish' is **in the Inbox only: still rejected in play**: Refers to the real Swedish keyboard layout.
+- Swedish language (×1): not an answer: Names a language, not a keyboard layout.
+- Swedish layout (×1): the model's name 'Swedish' is **in the Inbox only: still rejected in play**: Refers to the real Swedish keyboard layout.
+- Swedish-speaking Finns (×1): not an answer: Names a group of people, not a keyboard layout.
+- SwiftKey (×1): not an answer: A keyboard app, not a keyboard layout.
+- Swiss French (×1): **to the Inbox** as Swiss French (race): A real Swiss French keyboard layout (fr-CH).
+- Swype (×1): not an answer: A gesture-typing input method, not a keyboard layout.
+- Syriac (×1): **to the Inbox** as Syriac (race): A real Syriac keyboard layout, shipped by operating systems.
+- Syriac Phonetic (×1): **to the Inbox** as Syriac Phonetic (heisenbug): A real Syriac Phonetic keyboard layout, shipped by Windows.
+- Sz (×1): not an answer: Not a recognised keyboard layout.
+- Sámi (×1): not an answer: Names a people and language; no specific layout is named by this alone.
+- Sámi languages (×1): not an answer: Names languages, not a keyboard layout.
+- T9 (×1): not an answer: A predictive text input method, not a keyboard layout.
+- Tajik (×1): **to the Inbox** as Tajik (heisenbug): A real Tajik keyboard layout, included in OS layout sets.
+- Tamil (×1): **to the Inbox** as Tamil (leak): Tamil99 and InScript Tamil layouts are standard in Windows and Linux.
+- Tamil Anjal (×1): **to the Inbox** as Tamil Anjal (heisenbug): Anjal is a phonetic Tamil keyboard layout shipped with Windows.
+- Tatar (×1): **to the Inbox** as Tatar (heisenbug): Tatar keyboard layouts exist in Windows and Linux locale data.
+- Telephone (×1): not an answer: The ITU telephone keypad is a numeric keypad, not a keyboard layout.
+- Telugu (×1): **to the Inbox** as Telugu (race): Telugu InScript and phonetic keyboard layouts are standard in Indic input systems.
+- Terms of Use (×1): not an answer: This is a legal document, not a keyboard layout.
+- Tetragraphs (×1): not an answer: This is a term for four-letter character sequences, not a keyboard layout.
+- Th (×1): not an answer: This is a digraph, not a keyboard layout.
+- Thai Kedmanee (×1): **to the Inbox** as Thai Kedmanee (leak): Kedmanee is the standard Thai keyboard layout, included in major operating systems.
+- Thai Pattachote (×1): **to the Inbox** as Thai Pattachote (heisenbug): Pattachote is an alternative Thai keyboard layout.
+- The euro sign can be entered by pressing AltGr + E (×1): not an answer: This is a sentence describing a key combination, not a layout name.
+- The ± § key is added on the left of the ! 1 key (×1): not an answer: This is a description of a key feature, not a layout name.
+- This list may not reflect recent changes (×1): not an answer: This is a disclaimer sentence, not a keyboard layout.
+- Thumb board (×1): not an answer: A thumb board is a physical form factor, which the prompt excludes.
+- Tibetan (×1): **to the Inbox** as Tibetan (heisenbug): Tibetan keyboard layouts are included in Windows and Linux Unicode input support.
+- Tifinagh (×1): **to the Inbox** as Tifinagh (heisenbug): Tifinagh keyboard layouts exist for Berber script input in major operating systems.
+- TouchPal (×1): not an answer: TouchPal is a keyboard app, not a layout.
+- Trademarks (×1): not an answer: This is a legal term, not a keyboard layout.
+- Trigraphs (×1): not an answer: This is a term for three-character sequences, not a keyboard layout.
+- Tt (×1): not an answer: This is not a recognized keyboard layout.
+- Turkey (×1): not an answer: Turkey is a country, not a keyboard layout; the layouts are named Turkish.
+- Turkish (×1): **to the Inbox** as Turkish (leak): Turkish Q and Turkish F are standard keyboard layouts.
+- Turkmen (×1): **to the Inbox** as Turkmen (heisenbug): Turkmen keyboard layouts are included in Windows locale data.
+- Two handed (×1): not an answer: This describes a typing style, not a named keyboard layout.
+- Typewise (×1): not an answer: Typewise is a predictive keyboard app, not a layout.
+- US (×1): **to the Inbox** as US layout (npe): The US (US English) keyboard layout is a common, named QWERTY-based layout.
+- US ANSI-standard QWERTY keyboard (×1): **to the Inbox** as US ANSI QWERTY (off-by-one): This describes the standard QWERTY layout used on US ANSI keyboards, which most players would think of.
+- US International (×1): **to the Inbox** as US International (leak): US International is a named variant layout that adds dead-key accents to the US layout.
+- USB (×1): not an answer: USB is a connection standard, not a keyboard layout.
+- Unicode (×1): not an answer: Unicode is a character encoding standard, not a keyboard layout.
+- United Kingdom (×1): **to the Inbox** as UK layout (npe): The UK (British) keyboard layout is a named layout, though the guess uses the country name.
+- United States (×1): the model's name 'US layout' is **in the Inbox only: still rejected in play**: The United States keyboard layout is the named US layout, though the guess uses the country name.
+- Uruguay (×1): not an answer: Uruguay is a country and there is no well-known named keyboard layout by that name.
+- Uu (×1): not an answer: Uu is not a keyboard layout or a recognised name for one.
+- Uyghur (×1): **to the Inbox** as Uyghur (race): Uyghur is a named keyboard layout supported by operating systems such as Windows.
+- Uzbek Cyrillic (×1): **to the Inbox** as Uzbek Cyrillic (race): Uzbek Cyrillic is a named keyboard layout for the Uzbek language.
+- Various (×1): not an answer: Various is not a specific keyboard layout.
+- Velotype (×1): **to the Inbox** as Velotype (heisenbug): Velotype is a real alternative keyboard layout designed for Italian typing.
+- Vietnamese (×1): **to the Inbox** as Vietnamese (race): A Vietnamese keyboard layout exists and is supported by major operating systems.
+- Vietnamese language and computers (×1): not an answer: This is a topic or document title, not a keyboard layout.
+- Virtual (×1): not an answer: A virtual keyboard is an on-screen input tool, not a named layout.
+- Vista (×1): not an answer: Vista is an operating system, not a keyboard layout.
+- Vv (×1): not an answer: Vv is not a keyboard layout or a recognised name for one.
+- Wales (×1): not an answer: Wales is a country, and the guess does not name a specific keyboard layout.
+- Wayback Machine (×1): not an answer: The Wayback Machine is a web archive, not a keyboard layout.
+- Wayland (×1): not an answer: Wayland is a display protocol, not a keyboard layout.
+- Welsh (×1): **to the Inbox** as Welsh (race): A Welsh keyboard layout exists and is supported by major operating systems.
+- Welsh alphabet (×1): not an answer: The Welsh alphabet is a writing system, not a keyboard layout.
+- Windows (×1): not an answer: Windows is an operating system, not a keyboard layout.
+- Windows 8 (×1): not an answer: Windows 8 is an operating system version, not a keyboard layout.
+- Windows XP SP2 (×1): not an answer: A Windows service pack, not a keyboard layout.
+- Wolof (×1): **to the Inbox** as Wolof (race): xkeyboard-config ships a Wolof variant of the Senegalese layout (sn(wolof)).
+- Workman keyboard layout (×1): the model's name 'Workman' is already in the bank: Workman is a named alternative layout designed by Jon Wolf, and the trailing words are just filler.
+- Ww (×1): not an answer: Not a recognised layout name.
+- X-SAMPA (×1): not an answer: A phonetic transcription notation, not a keyboard layout.
+- X11 (×1): not an answer: The X Window System, not a keyboard layout.
+- XT9 (×1): not an answer: A predictive text input system for phones, not a keyboard layout.
+- Xx (×1): not an answer: Not a recognised layout name.
+- Yoruba (×1): **to the Inbox** as Yoruba (heisenbug): xkeyboard-config includes a Yoruba variant of the Nigerian layout (ng(yoruba)).
+- Yy (×1): not an answer: Not a recognised layout name.
+- Zz (×1): not an answer: Not a recognised layout name.
+- af (×1): not an answer: A bare two-letter code, not a named layout.
+- airkey (×1): not an answer: No known keyboard layout by this name.
+- al (×1): not an answer: A bare two-letter country code, not a named layout.
+- am (×1): not an answer: A bare two-letter country code, not a named layout.
+- apex300 (×1): not an answer: A keyboard model name, which is excluded.
+- apple (×1): not an answer: Not a named keyboard layout; Apple's layouts are called by their region, such as U.S.
+- ara (×1): not an answer: A bare layout code, not a named layout.
+- armada (×1): not an answer: No known keyboard layout by this name.
+- at (×1): not an answer: A bare two-letter country code, not a named layout.
+- au (×1): not an answer: A bare two-letter country code, not a named layout.
+- az (×1): not an answer: A bare two-letter country code, not a named layout.
+- ba (×1): not an answer: A bare two-letter country code, not a named layout.
+- bd (×1): not an answer: A bare two-letter country code, not a named layout.
+- be (×1): not an answer: A bare two-letter country code, not a named layout.
+- benqx (×1): not an answer: BenQ is a brand, and the Benqx name is not a keyboard layout.
+- bg (×1): not an answer: A bare country code, not a named layout, so unsure.
+- br (×1): not an answer: A bare country code, not a named layout, so unsure.
+- brai (×1): not an answer: An abbreviated XKB identifier for Braille, not a usual layout name, so unsure.
+- brother (×1): not an answer: Brother is a printer and machine maker, not a keyboard layout.
+- bt (×1): not an answer: Not a keyboard layout; it reads as Bluetooth or a bare code.
+- btc5090 (×1): not an answer: A keyboard model number, which the prompt excludes.
+- btc9000 (×1): not an answer: A keyboard model number, which the prompt excludes.
+- bw (×1): not an answer: A bare country code, not a named layout.
+- by (×1): not an answer: A bare country code, not a named layout.
+- ca (×1): not an answer: A bare country code, ambiguous and not a named layout.
+- cd (×1): not an answer: A bare country code, not a named layout.
+- ch (×1): not an answer: A bare country code, not a named layout, so unsure.
+- chicony (×1): not an answer: Chicony is a keyboard manufacturer, not a layout.
+- cm (×1): not an answer: A bare country code, not a named layout.
+- cn (×1): not an answer: A bare country code, not a named layout, so unsure.
+- custom (×1): not an answer: A generic word, not a named layout.
+- cz (×1): not an answer: A bare country code, not a named layout, so unsure.
+- de (×1): not an answer: A bare country code, not a named layout, so unsure.
+- dell (×1): not an answer: Dell is a computer maker, not a keyboard layout.
+- dell101 (×1): not an answer: A Dell keyboard model, which the prompt excludes.
+- dellm65 (×1): not an answer: A Dell keyboard or mouse model, which the prompt excludes.
+- dexxa (×1): not an answer: Not a recognised keyboard layout, so unsure.
+- diamond (×1): not an answer: Diamond is a hardware brand, not a keyboard layout.
+- dk (×1): not an answer: A bare country code, not a named layout, so unsure.
+- dtk2000 (×1): not an answer: A keyboard model, which the prompt excludes.
+- dz (×1): not an answer: Not a named keyboard layout; it is not a recognized layout code.
+- ee (×1): the model's name 'Estonian' is **in the Inbox only: still rejected in play**: Estonian is a standard XKB layout, and 'ee' is its code, but few players would think of it.
+- eg (×1): not an answer: Not a named keyboard layout; it is not a recognized layout code.
+- epo (×1): **to the Inbox** as Esperanto (leak): Esperanto has a standard keyboard layout, and 'epo' is its common code.
+- es (×1): the model's name 'Spanish' is **in the Inbox only: still rejected in play**: Spanish is a standard keyboard layout, and 'es' is its common code.
+- et (×1): the model's name 'Estonian' is **in the Inbox only: still rejected in play**: Estonian is a standard layout, and 'et' is its ISO language code, which is rarely thought of as a layout.
+- everex (×1): not an answer: Everex is a hardware maker, not a keyboard layout.
+- fi (×1): the model's name 'Finnish' is **in the Inbox only: still rejected in play**: Finnish is a standard keyboard layout, and 'fi' is its common code.
+- flexpro (×1): not an answer: A keyboard product, not a layout, which the prompt excludes.
+- fo (×1): the model's name 'Faroese' is **in the Inbox only: still rejected in play**: Faroese has a standard keyboard layout, and 'fo' is its code, but very few players would think of it.
+- fr (×1): the model's name 'French' is **in the Inbox only: still rejected in play**: French is a standard keyboard layout (AZERTY family), and 'fr' is its common code.
+- gb (×1): the model's name 'British English' is **in the Inbox only: still rejected in play**: The UK English layout is a standard keyboard layout, and 'gb' is its common code.
+- ge (×1): the model's name 'Georgian' is already in the bank: Georgian has a standard keyboard layout, and 'ge' is its code, but it is rarely thought of.
+- genius (×1): not an answer: A keyboard brand, not a layout.
+- gh (×1): not an answer: Not a named keyboard layout; it is not a recognized layout code.
+- gn (×1): not an answer: Not a named keyboard layout; it is not a recognized layout code.
+- gr (×1): the model's name 'Greek' is **in the Inbox only: still rejected in play**: Greek is a standard keyboard layout, and 'gr' is its common code.
+- hhk (×1): not an answer: Happy Hacking Keyboard is a keyboard model, which the prompt excludes.
+- hp250x (×1): not an answer: A keyboard model, which the prompt excludes.
+- hp500fa (×1): not an answer: A keyboard model, which the prompt excludes.
+- hp5xx (×1): not an answer: Not a named keyboard layout.
+- hp6000 (×1): not an answer: A computer model, not a keyboard layout.
+- hpdv5 (×1): not an answer: A laptop model, not a keyboard layout.
+- hpi6 (×1): not an answer: Not a named keyboard layout.
+- hpxe3gc (×1): not an answer: Not a recognised keyboard layout name or code.
+- hpxe3gf (×1): not an answer: Not a recognised keyboard layout name or code.
+- hr (×1): not an answer: Bare country/language code, not a named layout.
+- hu (×1): not an answer: Bare country/language code, not a named layout.
+- iPod Touch (×1): not an answer: A device, not a keyboard layout.
+- iTap (×1): not an answer: A predictive text input method for phone keypads, not a keyboard layout.
+- id (×1): not an answer: Bare country/language code, not a named layout.
+- ie (×1): not an answer: Bare country/language code, not a named layout.
+- il (×1): not an answer: Bare country code, not a named layout.
+- in (×1): not an answer: Bare country code, not a named layout.
+- ipaq (×1): not an answer: A handheld device line, not a keyboard layout.
+- iq (×1): not an answer: Bare country code, not a named layout.
+- ir (×1): not an answer: Bare country code, not a named layout.
+- is (×1): not an answer: Bare country/language code, not a named layout.
+- it (×1): not an answer: Bare country/language code, not a named layout.
+- itouch (×1): not an answer: A device name, not a keyboard layout.
+- jp (×1): not an answer: Bare country code, not a named layout.
+- jp106 (×1): **to the Inbox** as JIS (JP106) (leak): The Japanese 106-key JIS keyboard layout, a named standard layout; fairly rare among players.
+- ke (×1): not an answer: Bare country code, not a named layout.
+- kg (×1): not an answer: Bare country code, not a named layout.
+- kh (×1): not an answer: Bare country code, not a named layout.
+- kinesis (×1): not an answer: A keyboard manufacturer and model line, which the prompt excludes.
+- kr (×1): not an answer: Bare country/language code, not a named layout.
+- kr106 (×1): not an answer: Unsure whether this is a named layout rather than a code.
+- kz (×1): not an answer: Bare country code, not a named layout.
+- la (×1): not an answer: Two-letter code for Laos, not a keyboard layout.
+- languages of Finland (×1): not an answer: A description of languages, not a keyboard layout.
+- languages of the European Union (×1): not an answer: A description of languages, not a keyboard layout.
+- latam (×1): **to the Inbox** as Latam (leak): Latin American Spanish keyboard layout, named latam in XKB.
+- lk (×1): not an answer: Country code for Sri Lanka, not a keyboard layout.
+- logicd (×1): not an answer: Not a known keyboard layout.
+- logicda (×1): not an answer: Not a known keyboard layout.
+- logiik (×1): not an answer: Not a known keyboard layout.
+- logiitc (×1): not an answer: Not a known keyboard layout.
+- logimel (×1): not an answer: Not a known keyboard layout.
+- lt (×1): not an answer: Country code for Lithuania, not a keyboard layout.
+- lv (×1): not an answer: Country code for Latvia, not a keyboard layout.
+- ma (×1): not an answer: Country code for Morocco, not a keyboard layout.
+- mandoc (×1): not an answer: A manual-page formatter, not a keyboard layout.
+- md (×1): not an answer: Country code for Moldova or a file extension, not a keyboard layout.
+- me (×1): not an answer: Country code for Montenegro, not a keyboard layout.
+- mk (×1): not an answer: Country code for North Macedonia, not a keyboard layout.
+- ml (×1): not an answer: Country code for Mali, not a keyboard layout.
+- mm (×1): not an answer: Country code for Myanmar, not a keyboard layout.
+- mn (×1): not an answer: Country code for Mongolia, not a keyboard layout.
+- mt (×1): not an answer: Country code for Malta, not a keyboard layout.
+- mv (×1): not an answer: Country code for the Maldives, not a keyboard layout.
+- mx1998 (×1): not an answer: Looks like a keyboard model number, which is excluded.
+- mx2500 (×1): not an answer: Looks like a keyboard model number, which is excluded.
+- mx2750 (×1): not an answer: Looks like a keyboard model number, which is excluded.
+- my (×1): not an answer: Two-letter country code (Myanmar), not a keyboard layout name.
+- ng (×1): not an answer: Two-letter country code (Nigeria), not a keyboard layout name.
+- nl (×1): not an answer: Two-letter country code (Netherlands), not a layout name; the layout is Dutch.
+- no (×1): not an answer: Ambiguous English word and country code (Norway); not a named layout.
+- not QWERTY-like (×1): not an answer: Descriptive phrase, not a named layout.
+- np (×1): not an answer: Two-letter country code (Nepal), not a layout name.
+- nz (×1): not an answer: Two-letter country code (New Zealand), not a layout name.
+- olpc (×1): not an answer: Refers to a laptop project; no clearly citable named keyboard layout.
+- oretec (×1): not an answer: No known keyboard layout by this name.
+- parts of Scotland (×1): not an answer: Joke answer, not a keyboard layout.
+- pc101 (×1): not an answer: IBM 101-key keyboard model, which the prompt excludes.
+- pc102 (×1): not an answer: Keyboard model designation, which the prompt excludes.
+- pc104 (×1): not an answer: Keyboard model designation, which the prompt excludes.
+- pc105 (×1): not an answer: Keyboard model designation, which the prompt excludes.
+- pc86 (×1): not an answer: No clearly named layout; looks like a model designation.
+- pc98 (×1): not an answer: Keyboard model designation (NEC PC-98), which the prompt excludes.
+- ph (×1): not an answer: Two-letter country code (Philippines), not a layout name.
+- pk (×1): not an answer: Two-letter country code (Pakistan), not a layout name.
+- pl (×1): not an answer: Two-letter country code (Poland), not a layout name.
+- ppkb (×1): **to the Inbox** as PPKB (heisenbug): Polish Programmer's Keyboard, a real niche layout.
+- pt (×1): not an answer: Two-letter country code (Portugal), not a layout name.
+- qtronix (×1): not an answer: Keyboard brand/model name, which the prompt excludes.
+- raw (×1): not an answer: Generic word, not a keyboard layout.
+- ro (×1): not an answer: Two-letter country code (Romania), not a layout name.
+- rs (×1): not an answer: Two-letter country code (Serbia), not a layout name.
+- ru (×1): the model's name 'Russian' is **in the Inbox only: still rejected in play**: XKB's code for the Russian (JCUKEN) keyboard layout.
+- se (×1): the model's name 'Swedish' is **in the Inbox only: still rejected in play**: XKB's code for the Swedish keyboard layout.
+- si (×1): the model's name 'Slovenian' is **in the Inbox only: still rejected in play**: XKB's code for the Slovenian keyboard layout.
+- sk (×1): the model's name 'Slovak' is **in the Inbox only: still rejected in play**: XKB's code for the Slovak keyboard layout.
+- sk1300 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- sk2500 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- sk6200 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- sk7100 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- sn (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- sp_inet (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- standard US (×1): the model's name 'US' is **in the Inbox only: still rejected in play**: The standard US (QWERTY) keyboard layout.
+- sven (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- sven303 (×1): not an answer: Not confidently identifiable as a named keyboard layout or known model.
+- sy (×1): the model's name 'Syriac' is **in the Inbox only: still rejected in play**: XKB's code for the Syriac keyboard layout.
+- symplon (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- teck227 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- teck229 (×1): not an answer: Appears to be a keyboard model number, which is out of scope.
+- tg (×1): not an answer: Not a recognised keyboard layout code; Tajik is usually tj.
+- th (×1): **to the Inbox** as Thai (race): XKB's code for the Thai keyboard layout.
+- tj (×1): the model's name 'Tajik' is **in the Inbox only: still rejected in play**: XKB's code for the Tajik keyboard layout.
+- tm (×1): the model's name 'Turkmen' is **in the Inbox only: still rejected in play**: XKB's code for the Turkmen keyboard layout.
+- tm2020 (×1): not an answer: Not confidently identifiable as a named keyboard layout.
+- tr (×1): the model's name 'Turkish' is **in the Inbox only: still rejected in play**: XKB's code for the Turkish keyboard layout.
+- trust (×1): not an answer: A hardware brand name, not a keyboard layout.
+- trustda (×1): not an answer: Not a recognised keyboard layout; appears to be a brand or model name.
+- tw (×1): **to the Inbox** as tw (heisenbug): Taiwan's country-code keyboard layout identifier in xkeyboard-config.
+- two standard keyboard layouts for Maltese (×1): not an answer: Not a named layout; it describes a count of layouts.
+- txt (×1): not an answer: Not a keyboard layout; it is a file extension.
+- tz (×1): not an answer: Unsure whether this is a recognised layout identifier.
+- ua (×1): **to the Inbox** as ua (heisenbug): Ukrainian keyboard layout identifier in xkeyboard-config.
+- us (×1): already added to the Inbox earlier in this run: The US (QWERTY) keyboard layout, identified as 'us' in xkeyboard-config.
+- uz (×1): **to the Inbox** as uz (heisenbug): Uzbek keyboard layout identifier in xkeyboard-config.
+- vn (×1): **to the Inbox** as vn (heisenbug): Vietnamese keyboard layout identifier in xkeyboard-config.
+- winbook (×1): not an answer: A laptop brand, not a keyboard layout.
+- yahoo (×1): not an answer: A company name, not a keyboard layout.
+- za (×1): **to the Inbox** as za (heisenbug): South African keyboard layout identifier in xkeyboard-config.
+- § French (×1): not an answer: Garbled; the French layout is AZERTY, which is already on the list.
+- § US-International (×1): already added to the Inbox earlier in this run: A real US-International layout using AltGr dead keys, found on Windows and Linux.
+- § US-International in the Netherlands (×1): not an answer: No recognised layout by this name.
+- § United Kingdom (×1): already added to the Inbox earlier in this run: The standard United Kingdom (British English) keyboard layout.
+- ŪGJRMV (×1): not an answer: Random characters, not a layout.
+- ↩ Return (×1): not an answer: A key, not a keyboard layout.
+- ↵ Enter is ↵ Entrée . [ 12 ] (×1): not an answer: A garbled key description, not a layout.
+- ⇧ Maiusc (×1): not an answer: The Italian name for the Shift key, not a layout.
+- ⇪ Bloc Maiusc (×1): not an answer: The French name for the Caps Lock key, not a layout.

@@ -43,3 +43,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Smooth shading -> Gouraud shading.
 - Rejected to design/inbox-rejected/shading-technique.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Hanrahan–Krueger model, Ward anisotropic model.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/shading-technique.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:51 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Hanrahan–Krueger, Microfacet model.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/shading-technique.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

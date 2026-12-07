@@ -1,0 +1,240 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+- 099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20 · ×1
+- 50,000 implants · ×1
+- A Swedish-American effort to spy on Russian leadership · ×1
+- ASD · ×1
+- ASD Covernames · ×1
+- ASD Summaries · ×1
+- AT&T's very rare Security-Plus Telephone · ×1
+- ATIPs · ×1
+- Abbreviations and Acronyms · ×1
+- About · ×1
+- About About · ×1
+- About Intel · ×1
+- About our Services · ×1
+- Air Force One · ×1
+- Amicus International · ×1
+- An NSA effort to spy on targets' online sexual activity · ×1
+- Anonoymous Travel · ×1
+- Anonymous Living · ×1
+- April 14 · ×1
+- April 15 · ×1
+- April 2 · ×1
+- Archives · ×1
+- August 16 · ×1
+- August 18 · ×1
+- Australian Signals Directorate · ×1
+- BND Codewords and Abbreviations · ×1
+- Blog · ×1
+- Blog at WordPress.com · ×1
+- CATSMI Project · ×1
+- CIA Codewords and Abbreviations · ×1
+- CIA cryptonym · ×1
+- CSE · ×1
+- CSE Codewords and Abbreviations · ×1
+- CSE Covernames · ×1
+- CSE Summaries · ×1
+- CV · ×1
+- Canadian Electronic Surveillance Reports · ×1
+- Cellphone Location Test · ×1
+- Club de Berne · ×1
+- Co-Traveler/ FASCIA · ×1
+- Code Names for U.S. Military Projects and Operations · ×1
+- Collapse this bar · ×1
+- Communications Security · ×1
+- Communications Security Establishment · ×1
+- Complaints and Corrections · ×1
+- Contact · ×1
+- Copy shortlink · ×1
+- Cracking cellphone encryption · ×1
+- Crypto Museum · ×1
+- Dataflow diagrams · ×1
+- Defense Red Switch Network · ×1
+- Dossier herziening Wiv 2017 · ×1
+- Download Our Data · ×1
+- Download our apps for · ×1
+- EgotisticalGoat and EgotisticalGiraffe · ×1
+- Electrospaces.net · ×1
+- Equation Group firewall operations catalogue · ×1
+- February 16 · ×1
+- February 18 · ×1
+- February 27 · ×1
+- G8 and G20 Summit Spying · ×1
+- GCHQ · ×1
+- GCHQ Codewords and Abbreviations · ×1
+- GCHQ Covernames · ×1
+- GCHQ Summaries · ×1
+- GCSB · ×1
+- GCSB Codenames · ×1
+- GCSB Summaries · ×1
+- GLOWING SYMPHONY · ×1
+- Geheimdienstliche Akronyme und Codenamen · ×1
+- General Dynamics · ×1
+- Get Involved @ ProPublica · ×1
+- Gold Phone · ×1
+- Government Communications Headquarters · ×1
+- Government Communications Security Bureau · ×1
+- Hacking Al Jazeera · ×1
+- Hacking Angela Merkel · ×1
+- Hacking Anonymous · ×1
+- Hammerchant / Hammerstein · ×1
+- Home · ×1
+- How Codes Names Are Assigned · ×1
+- How Obama's BlackBerry got secured · ×1
+- I 2 C · ×1
+- IC Off the record · ×1
+- IMSI Catchers in Canada Resources · ×1
+- Internet Metadata · ×1
+- Internet abbreviations · ×1
+- Investigations Projects · ×1
+- Investigatory Powers Act 2016 · ×1
+- January 12 · ×1
+- January 13 · ×1
+- January 5 · ×1
+- January 6 · ×1
+- July 25 · ×1
+- Listen to our Podcast · ×1
+- Log in now · ×1
+- Main Pages · ×1
+- Manage subscriptions · ×1
+- Many more links · ×1
+- May 29 · ×1
+- Monitoring Privacy Software · ×1
+- NSA · ×1
+- NSA ANT · ×1
+- NSA Code Names Revealed · ×1
+- NSA Covernames · ×1
+- NSA Glossary · ×1
+- NSA Nicknames and Codewords · ×1
+- NSA Partnerships · ×1
+- NSA Summaries · ×1
+- NSA and GCHQ programs to infiltrate the OPEC oil cartel · ×1
+- NSA covernames · ×1
+- NSA hacked into Al Jazeera's internal communications system · ×1
+- NSA surveillance of the 2009 U.N. Climate Change conference · ×1
+- NSA's Legal Authorities · ×1
+- NSA's TAO Division Codewords · ×1
+- NSA's organizational designations · ×1
+- National Security Agency · ×1
+- Network-In-a-Box · ×1
+- New Identity · ×1
+- New Zealand · ×1
+- New phones aboard Air Force One · ×1
+- North Korea · ×1
+- November 14 · ×1
+- November 15 · ×1
+- November 21 · ×1
+- November 27 · ×1
+- November 28 · ×1
+- November 5 · ×1
+- October 4 · ×1
+- October 6 · ×1
+- Order Paper Responses · ×1
+- Post a Comment · ×1
+- Pr Management · ×1
+- Privacy Policy and Other Terms · ×1
+- Program to Discredit Militants · ×1
+- RCMP ODIT Resources · ×1
+- RSS · ×1
+- Red Phone · ×1
+- Report this content · ×1
+- Resources · ×1
+- Resources ATIPs · ×1
+- Review and Redaction Guide · ×1
+- SIDtoday newsletters · ×1
+- SIGINT Activity Designators · ×1
+- SIGINT Summaries · ×1
+- SIGINT Summaries ASD Summaries · ×1
+- SIGINT and COMSEC · ×1
+- Safe and Free · ×1
+- Schneier on Security · ×1
+- Secret Service codename · ×1
+- Section 215 · ×1
+- Secure voice · ×1
+- Security Clearances and Classifications · ×1
+- See staff Twitter accounts · ×1
+- Send Us Tips or Documents Securely · ×1
+- September 28 · ×1
+- Sign up · ×1
+- Sign up for our email list · ×1
+- Signals Intelligence · ×1
+- Situation Room · ×1
+- Skip to content · ×1
+- Social Rebranding · ×1
+- Spying on American Muslims · ×1
+- Spying on Gamers · ×1
+- Steal Our Stories · ×1
+- Steal Our Stories follow these rules · ×1
+- Subscribe · ×1
+- Subscribed · ×1
+- Surveillance of 2009 U.N. Climate Change conference · ×1
+- Swedish-American surveillance of Russia · ×1
+- TAO codewords listing · ×1
+- Tapping Underseas Cables · ×1
+- Targeting Embassies · ×1
+- Technology · ×1
+- Telephony Abbreviations · ×1
+- The British classification marking STRAP · ×1
+- The Libroot collective launched a new archive cont · ×1
+- The SIGINT Summaries · ×1
+- The US Classification System · ×1
+- The US classification system · ×1
+- The phones in president Biden's Oval Office · ×1
+- Things I’m Reading · ×1
+- Things the NSA doesn't want you to know · ×1
+- Top Level Telecommunications · ×1
+- Treaty Transfer · ×1
+- Trump risked a compromise of his strike against Venezuela · ×1
+- Trump's new gold-trimmed phones in historical perspective · ×1
+- View post in Reader · ×1
+- Washington-Moscow Hotline · ×1
+- What the NSA’s Massive Org Chart · ×1
+- White House · ×1
+- Zone d'Intérêt · ×1
+- approval matrix · ×1
+- back to top · ×1
+- backdoor · ×1
+- catalog · ×1
+- chief security officer · ×1
+- classification levels · ×1
+- classified · ×1
+- commentary article · ×1
+- crypto machine designators · ×1
+- de · ×1
+- electrospaces.bsky.social · ×1
+- emptywheel · ×1
+- espionage · ×1
+- follow these rules · ×1
+- global surveillance disclosures · ×1
+- internet · ×1
+- keylogger · ×1
+- mastodon.social/@Electrospaces · ×1
+- militarization · ×1
+- open-source hardware · ×1
+- please let me know · ×1
+- podcast · ×1
+- retroreflector · ×1
+- retroreflectors · ×1
+- software · ×1
+- software-defined radio · ×1
+- telephony · ×1
+- test your NSA knowledge · ×1
+- the Netherlands · ×1
+- this URL is now only accessible using the Wayback machine · ×1
+- this list · ×1
+- twitter.com/electrospaces · ×1
+- wireless bridges · ×1
+- ► April · ×1
+- ► August · ×1
+- ► February · ×1
+- ► January · ×1
+- ► July · ×1
+- ► June · ×1
+- ► March · ×1
+- ► May · ×1
+- ► November · ×1
+- ► October · ×1
+- ► September · ×1
+

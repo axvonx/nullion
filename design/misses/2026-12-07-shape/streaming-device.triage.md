@@ -1,0 +1,293 @@
+# Missed-guess triage: streaming-device.md (2026-12-07)
+
+## streaming-device · Name a TV streaming box or media player device
+
+- 10-foot user interface (×1): not an answer: A TV interface design concept, not a device.
+- 1080p (×1): not an answer: A display resolution, not a device.
+- 12,000 DMIPS CPU (×1): not an answer: A processor performance figure, not a named device.
+- 2020–present (×1): not an answer: A date range, not a device.
+- 5xx-series (×1): not an answer: A generic model-number pattern, not a named product line.
+- 6xx-series (×1): not an answer: A generic model-number pattern, not a named product line.
+- A&E (×1): not an answer: A TV channel, not a device.
+- AC3 (×1): not an answer: An audio codec, not a device.
+- AIMP (×1): not an answer: A desktop audio player software application, not a set-top box or stick.
+- ATSC (×1): not an answer: A broadcast standard, not a device.
+- ATSC over-the-air (×1): not an answer: A broadcast reception method, not a device.
+- Actionscript (×1): not an answer: A programming language, not a device.
+- Adobe Stagecraft (×1): **to the Inbox** (judge unsure) as Adobe Stagecraft (race): I do not recognise this as a streaming box or media player product.
+- Armstrong Cable Services (×1): not an answer: A cable operator, not a device.
+- Armstrong Cable Services [ 30 ] (×1): not an answer: Page text with a citation marker, not a device.
+- Astro MAX (×1): **to the Inbox** (judge unsure) as Astro MAX (race): Possibly a satellite TV receiver from Astro, but I cannot confirm it.
+- Atlantic Broadband (×1): not an answer: A cable operator, not a device.
+- Atlantic Broadband [ 27 ] (×1): not an answer: Page text with a citation marker, not a device.
+- BCM7038 (×1): not an answer: A Broadcom chip, not a named set-top box or stick.
+- BCM7040 (×1): not an answer: A Broadcom chip, not a named set-top box or stick.
+- BCM7042 (×1): not an answer: A Broadcom chip, not a named set-top box or stick.
+- BCM7317 (×1): not an answer: A Broadcom chip, not a named set-top box or stick.
+- BCM7318 (×1): not an answer: A Broadcom chip, not a named set-top box or stick.
+- Blockbuster (×1): not an answer: A video rental company, not a streaming device line.
+- Blue Ridge [ 29 ] (×1): not an answer: Page text with a citation marker, not a device.
+- Bluetooth (×1): not an answer: A wireless protocol, not a set-top box or stick.
+- Broadcom (×1): not an answer: A chipmaker, not a device line.
+- CPU (×1): not an answer: A generic processor component, not a named device.
+- CT8620DVB (×1): **to the Inbox** (judge unsure) as CT8620DVB (heisenbug): Looks like a DVB receiver model number, but I can't confirm it.
+- CableCARDs (×1): not an answer: A removable security card, not a box or stick.
+- Consumer Electronics Show (×1): not an answer: A trade event, not a device.
+- Content reference identifier (×1): not an answer: A metadata identifier concept, not a device.
+- DLNA (×1): not an answer: A home-networking standards body and guidelines, not a device line.
+- DRT400 (×1): **to the Inbox** as DirecTV DRT400 (leak): A DirecTV satellite DVR receiver model from the Hughes/RCA era.
+- DRT800 (×1): **to the Inbox** as DirecTV DRT800 (leak): A DirecTV satellite DVR receiver model from the Hughes/RCA era.
+- DSP (×1): not an answer: A digital signal processor, a chip type rather than a device.
+- DSR704 (×1): **to the Inbox** as DirecTV DSR704 (leak): A DirecTV satellite receiver model.
+- DSR708 (×1): **to the Inbox** as DirecTV DSR708 (leak): A DirecTV satellite receiver model.
+- DVB-T (×1): not an answer: A broadcast standard, not a device.
+- DVD (×1): not an answer: A disc format, not a named product line.
+- DVD-R (×1): not an answer: A recordable disc format, not a device.
+- DVR-57H (×1): **to the Inbox** (judge unsure) as DVR-57H (heisenbug): Possibly a DVD recorder model, but I can't confirm the product or its category.
+- DVR40 (×1): **to the Inbox** (judge unsure) as DVR40 (heisenbug): Model number that may be a DVR, but I can't confirm it.
+- DVR80 (×1): **to the Inbox** (judge unsure) as DVR80 (heisenbug): Model number that may be a DVR, but I can't confirm it.
+- Dhrystone (×1): not an answer: A CPU benchmark, not a device.
+- Digital television software (×1): not an answer: A generic software category, not a named device.
+- DirecTV/Hughes (×1): **to the Inbox** (judge unsure) as DirecTV/Hughes (npe): Pairs a service brand with a manufacturer, so it's not a single named line; the reviewer should judge.
+- DirecTV/RCA (×1): **to the Inbox** (judge unsure) as DirecTV/RCA (npe): Pairs a service brand with a manufacturer, so it's not a single named line; the reviewer should judge.
+- Direct to edit (×1): not an answer: Not a device name; it reads as a phrase or jargon.
+- EPIX (×1): not an answer: A premium TV channel, not a set-top box or stick.
+- Ethernet (×1): not an answer: A networking standard, not a streaming box or media player.
+- FCC (×1): not an answer: A regulatory agency, not a device.
+- FLAC (×1): not an answer: An audio codec, not a device.
+- Firmware/software (×1): not an answer: A generic category, not a named device.
+- GPU (×1): not an answer: A graphics processor component, not a streaming box.
+- Gigabit Ethernet 10/100/1000 (×1): not an answer: A networking standard specification, not a device.
+- Graphics 1.2 Gp/s OpenGL ES3.1 (×1): not an answer: A GPU performance and API specification, not a device.
+- H.263 (×1): not an answer: A video codec standard, not a device.
+- H.264 (×1): not an answer: A video codec standard, not a device.
+- H.265 (×1): not an answer: A video codec standard, not a device.
+- HD (×1): not an answer: A display resolution label, not a device.
+- HDMI (×1): not an answer: A video interface standard, not a device.
+- HDMI 2.0a output (×1): not an answer: An HDMI version specification, not a device.
+- HDR112 (×1): **to the Inbox** (judge unsure) as HDR112 (heisenbug): Possibly a Hauppauge DVR model number, but I cannot confirm it.
+- HDR212 (×1): **to the Inbox** (judge unsure) as HDR212 (heisenbug): Possibly a Hauppauge DVR model number, but I cannot confirm it.
+- HDR312 (×1): **to the Inbox** (judge unsure) as HDR312 (heisenbug): Possibly a Hauppauge DVR model number, but I cannot confirm it.
+- HDR31201 HDR31202 HDR31203 HDR31204 (×1): **to the Inbox** (judge unsure) as HDR31201 HDR31202 HDR31203 HDR31204 (heisenbug): Looks like a list of model or part numbers, but I cannot tell what they refer to.
+- HDR612 (×1): **to the Inbox** (judge unsure) as HDR612 (heisenbug): Possibly a Hauppauge DVR model number, but I cannot confirm it.
+- HDVR3 (×1): **to the Inbox** (judge unsure) as HDVR3 (heisenbug): Possibly a Hauppauge DVR model, but I cannot confirm it.
+- HEVC (×1): not an answer: A video codec standard, not a device.
+- Hauppauge Computer Works (×1): not an answer: A company name, not a device.
+- Home Assistant (×1): not an answer: Home automation software, not a streaming box.
+- Home Media Engine (×1): **to the Inbox** (judge unsure) as Home Media Engine (race): May be a Hauppauge media-streaming DVR product, but I cannot confirm it.
+- IBM PowerPC 403GCX (×1): not an answer: A microprocessor, not a streaming box.
+- IDE/ATA (×1): not an answer: A storage interface standard, not a device.
+- IINA (×1): not an answer: A macOS media player application, not a set-top box or stick.
+- IPTV (×1): not an answer: A delivery protocol for television, not a named device.
+- JPEG (×1): not an answer: An image compression format.
+- JSTOR (×1): not an answer: A digital library of academic journals.
+- LED (×1): not an answer: A display technology, not a media device.
+- List of 4K video recording devices (×1): not an answer: Page text naming a category, not a single named device.
+- MIPS (×1): not an answer: A processor architecture.
+- MP3 (×1): not an answer: An audio file format.
+- MPEG Encoder 1xx/2xx/5xx-series (×1): not an answer: A headend video encoder series with placeholder numbering, not a set-top box or stick for TV playback.
+- MPEG-1 (×1): not an answer: A video and audio compression standard.
+- MPEG-2 (×1): not an answer: A video and audio compression standard.
+- MPEG-4 (×1): not an answer: A multimedia compression standard.
+- MTV (×1): not an answer: A television channel, not a device.
+- MoCA 2.0 Interface (×1): not an answer: A coaxial networking standard, not a streaming box.
+- Multi-Stream CableCARDs (×1): not an answer: A type of removable card, not a set-top box or stick.
+- NEC (×1): not an answer: A company name, not a device.
+- NFS (×1): not an answer: A network file system protocol.
+- NTSC (×1): not an answer: A analog TV broadcast standard.
+- NXP (×1): not an answer: A semiconductor company, not a device.
+- Network DVR (×1): not an answer: A generic category, not a named instance.
+- Official website (×1): not an answer: Page text, not a device.
+- PBS (×1): not an answer: A public broadcaster, not a device.
+- PCM (×1): not an answer: An audio encoding method.
+- PNG (×1): not an answer: An image format.
+- PSX (×1): not an answer: A PlayStation game console, which the prompt excludes.
+- PVR-resistant advertising (×1): not an answer: A advertising technique, not a device.
+- PlayStation Digital Television Peripherals and DVR Software (×1): not an answer: A game-console add-on and software, which the prompt excludes.
+- QAM (×1): not an answer: A signal modulation scheme, not a device.
+- RAM (×1): not an answer: A memory type, not a media device.
+- RCA (×1): not an answer: A brand name and a connector standard, not a named device line.
+- RCN (×1): not an answer: A cable and internet provider, not a device.
+- RCN [ 25 ] (×1): not an answer: Looks like citation page text, not a device.
+- RS-TX20 (×1): **to the Inbox** (judge unsure) as RS-TX20 (heisenbug): A model number I cannot confidently attribute to a set-top box or media device.
+- RS-TX60 (×1): **to the Inbox** (judge unsure) as RS-TX60 (heisenbug): A model number I cannot confidently attribute to a set-top box or media device.
+- RW (×1): not an answer: Read/write or rewritable media, not a device.
+- Rhapsody (×1): not an answer: A music streaming service, not a device.
+- SCART (×1): not an answer: A connector standard, not a device.
+- SD-DVR120 (×1): **to the Inbox** (judge unsure) as SD-DVR120 (heisenbug): A DVR model number I cannot confidently identify.
+- SD-DVR40 (×1): **to the Inbox** (judge unsure) as SD-DVR40 (heisenbug): A DVR model number I cannot confidently identify.
+- SD-DVR80 (×1): **to the Inbox** (judge unsure) as SD-DVR80 (heisenbug): A DVR model number I cannot confidently identify.
+- SIR-S4080R (×1): **to the Inbox** (judge unsure) as SIR-S4080R (heisenbug): A model number that may be a set-top box, but I cannot confirm it.
+- SIR-S4120R (×1): **to the Inbox** (judge unsure) as SIR-S4120R (heisenbug): A model number that may be a set-top box, but I cannot confirm it.
+- SMB/CIFS/SAMBA (×1): not an answer: Network file-sharing protocols, not a device.
+- SMT-7101 (×1): **to the Inbox** (judge unsure) as SMT-7101 (heisenbug): A model number I cannot confidently attribute to a media device.
+- Sky Q (×1): **to the Inbox** as Sky Q (npe): A UK set-top box line from Sky that records and streams TV.
+- Standalone (×1): not an answer: A generic word, not a named device.
+- Switched Digital Video (×1): not an answer: A cable delivery technology, not a device.
+- T2500 (×1): **to the Inbox** (judge unsure) as T2500 (heisenbug): A model number I cannot confidently attribute to a set-top box.
+- TCD140060 (×1): **to the Inbox** (judge unsure) as TCD140060 (heisenbug): A model number I cannot confidently identify.
+- TCD230040 (×1): **to the Inbox** (judge unsure) as TCD230040 (heisenbug): A model number I cannot confidently identify.
+- TCD240040 (×1): **to the Inbox** (judge unsure) as TCD240040 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD24004A (×1): **to the Inbox** (judge unsure) as TCD24004A (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD240080 (×1): **to the Inbox** (judge unsure) as TCD240080 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD24008A (×1): **to the Inbox** (judge unsure) as TCD24008A (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD240140 (×1): **to the Inbox** (judge unsure) as TCD240140 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD540040 (×1): **to the Inbox** (judge unsure) as TCD540040 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD540080 TCD542080 (×1): **to the Inbox** (judge unsure) as TCD540080 TCD542080 (race): Two bare model codes; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD540140 (×1): **to the Inbox** (judge unsure) as TCD540140 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD649080 (×1): **to the Inbox** (judge unsure) as TCD649080 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD649180 (×1): **to the Inbox** (judge unsure) as TCD649180 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD652160 (×1): **to the Inbox** (judge unsure) as TCD652160 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD658000 (×1): **to the Inbox** (judge unsure) as TCD658000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD663000 (×1): **to the Inbox** (judge unsure) as TCD663000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD663160 (×1): **to the Inbox** (judge unsure) as TCD663160 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD663320 (×1): **to the Inbox** (judge unsure) as TCD663320 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD746500 (×1): **to the Inbox** (judge unsure) as TCD746500 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD748000 (×1): **to the Inbox** (judge unsure) as TCD748000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD750500 (×1): **to the Inbox** (judge unsure) as TCD750500 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD758250 (×1): **to the Inbox** (judge unsure) as TCD758250 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD840300 (×1): **to the Inbox** (judge unsure) as TCD840300 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD846000 (×1): **to the Inbox** (judge unsure) as TCD846000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD846000V (×1): **to the Inbox** (judge unsure) as TCD846000V (race): Bare model code with a suffix; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD846500 (×1): **to the Inbox** (judge unsure) as TCD846500 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD848000 (×1): **to the Inbox** (judge unsure) as TCD848000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD849000 (×1): **to the Inbox** (judge unsure) as TCD849000 (race): Bare model code; I can't confirm a named TV box or DVR line behind the TCD prefix.
+- TCD849000V (×1): **to the Inbox** (judge unsure) as TCD849000V (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCD849000VO (×1): **to the Inbox** (judge unsure) as TCD849000VO (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCD849100V (×1): **to the Inbox** (judge unsure) as TCD849100V (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCD849300 (×1): **to the Inbox** (judge unsure) as TCD849300 (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCD849300V (×1): **to the Inbox** (judge unsure) as TCD849300V (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCD849500V (×1): **to the Inbox** (judge unsure) as TCD849500V (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCDA92000 TiVo Mini (×1): the model's name 'TiVo Mini' is already in the bank: TiVo Mini is a real TiVo streaming extender box; the model code is extra.
+- TCDA93000 TiVo Mini (×1): the model's name 'TiVo Mini' is already in the bank: TiVo Mini is a real TiVo streaming extender box; the model code is extra.
+- TCDA95000 TiVo Mini Vox (×1): **to the Inbox** as TiVo Mini VOX (race): TiVo Mini VOX is a real TiVo streaming extender box; the model code is extra.
+- TCDA96000 TiVo Mini Lux (×1): **to the Inbox** (judge unsure) as TiVo Mini Lux (race): Named like a TiVo Mini variant, but I cannot confirm this variant exists.
+- TCDD6F200 (×1): **to the Inbox** (judge unsure) as TCDD6F200 (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- TCDD6F500 (×1): **to the Inbox** (judge unsure) as TCDD6F500 (heisenbug): Looks like a TiVo-era model number, but I cannot confirm it names a real device.
+- THX (×1): not an answer: THX is an audio and certification standard, not a streaming or media device.
+- TS (×1): not an answer: Too vague to name any real streaming or media device.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a device.
+- TiVo Corporation (×1): not an answer: This is a company, not a device.
+- TiVo digital video recorders (×1): not an answer: This is a generic product category, not a named device.
+- TiVoToGo (×1): not an answer: This is a TiVo transfer feature, not a device.
+- TiVopedia.com (×1): not an answer: This is a website, not a device.
+- Topfield Application Program (×1): not an answer: This is a software program name, not a device.
+- UHF (×1): not an answer: UHF is a broadcast frequency band, not a device.
+- USB (×1): not an answer: USB is an interface standard, not a device.
+- USB 2.0 (×1): not an answer: USB 2.0 is an interface standard, not a device.
+- V+ (×1): **to the Inbox** as V+ (race): V+ was Virgin Media's named TV DVR box line.
+- VHF (×1): not an answer: VHF is a broadcast frequency band, not a device.
+- VLC (×1): not an answer: VLC is media player software, not a set-top box or stick.
+- VOB (×1): not an answer: VOB is a DVD video container file format, not a device.
+- VP8 (×1): not an answer: VP8 is a video codec, not a device.
+- VP9 (×1): not an answer: VP9 is a video codec, not a device.
+- Video decode up to 4Kp60 (×1): not an answer: This is a capability specification phrase, not a named device.
+- Video recording software (×1): not an answer: This is a generic software category, not a named device.
+- Whole-home DVR (×1): not an answer: This is a generic product category, not a specific named product line.
+- XMMS (×1): not an answer: XMMS is a Linux audio player application, not a device.
+- XMMS2 (×1): not an answer: XMMS2 is an audio player application, not a device.
+- Zenverge (×1): not an answer: Zenverge is a video processing chip company, not a named set-top box or stick line.
+- accelerometers (×1): not an answer: Accelerometers are sensor components, not devices.
+- active (×1): not an answer: This is a generic adjective, not a device.
+- adding citations to reliable sources (×1): not an answer: This is a Wikipedia editing task, not a device.
+- air mouse (×1): not an answer: An air mouse is a generic input device type, not a named streaming box.
+- analog TV phaseout (×1): not an answer: This is a broadcasting event, not a device.
+- app store (×1): not an answer: An app store is a software distribution service, not a device.
+- apps (×1): not an answer: This is a generic term for software, not a device.
+- audio (×1): not an answer: This is a generic medium, not a device.
+- books (×1): not an answer: This is a generic medium, not a device.
+- broadband (×1): not an answer: Broadband is an internet access type, not a device.
+- broadcast programming (×1): not an answer: This is content, not a device.
+- casual games (×1): not an answer: This is a game genre, and game consoles are excluded.
+- category (×1): not an answer: This is a generic word, not a device.
+- circumvent (×1): not an answer: This is a verb, not a device.
+- component (×1): not an answer: This is a generic term, and component video is a cable type, not a device.
+- composite (×1): not an answer: Composite is a video connector type, not a named set-top box or stick.
+- computer (×1): not an answer: A generic category, not a named streaming device.
+- consumer electronics (×1): not an answer: A broad product category, not a named device.
+- convergence (×1): not an answer: An abstract concept, not a device.
+- digital cameras (×1): not an answer: A device category unrelated to TV streaming.
+- digital distribution (×1): not an answer: A concept about delivering content, not a device.
+- digital media (×1): not an answer: A generic term, not a named device.
+- digital media player (×1): not an answer: A generic category name, not a named product line.
+- digital media players (×1): not an answer: A plural generic category, not a named product line.
+- digital media receiver (×1): **to the Inbox** (judge unsure) as Digital Media Receiver (race): Possibly a Microsoft-branded media extender line, but I cannot confirm it is a named product.
+- digital video recorder (×1): not an answer: A generic term for the DVR category, not a named device.
+- dongle (×1): not an answer: A generic hardware term, not a named product.
+- dual core (×1): not an answer: A CPU design term, not a device.
+- enclosure (×1): not an answer: A generic hardware housing term, not a named device.
+- ffplay (×1): not an answer: A software media player from FFmpeg, not a set-top box or stick.
+- flash drive (×1): not an answer: A storage device category, not a streaming device.
+- foobar2000 (×1): not an answer: A desktop audio player application, not a hardware device.
+- free ad-supported streaming television (×1): not an answer: A service category (FAST), not a device.
+- gamepads (×1): not an answer: Game controllers, not streaming devices.
+- hacking (×1): not an answer: An activity, not a device.
+- hard disk (×1): not an answer: A storage component category, not a streaming device.
+- hard drive (×1): not an answer: A storage component category, not a streaming device.
+- high-definition broadcasts (×1): not an answer: Describes broadcast content, not a device.
+- home cinema (×1): not an answer: A setup concept, not a named device.
+- home network (×1): not an answer: A networking concept, not a device.
+- improve it (×1): not an answer: Page text, not a streaming device.
+- improve this article (×1): not an answer: Wikipedia maintenance text, not a streaming device.
+- inactive (×1): not an answer: An adjective, not a device.
+- infrared (×1): not an answer: A radiation type, not a device; remote controls use it but it is not a named product.
+- inline citations (×1): not an answer: Wikipedia referencing term, not a device.
+- internet video (×1): not an answer: A content category, not a named device.
+- live feeds of television channels (×1): not an answer: A content source, not a device.
+- malware (×1): not an answer: Malicious software category, not a device.
+- media server (×1): not an answer: A generic category of software or hardware, not a named product line.
+- memory card (×1): not an answer: Storage media, not a streaming device.
+- memory cards (×1): not an answer: Storage media, not a streaming device.
+- microconsoles (×1): not an answer: A generic category; the prompt excludes game consoles.
+- middleware (×1): not an answer: Software layer category, not a device.
+- mobile apps (×1): not an answer: Software category, not a device.
+- modem (×1): not an answer: Networking hardware, not a media streaming device.
+- more citations (×1): not an answer: Wikipedia maintenance text, not a device.
+- mpg (×1): not an answer: A video file format extension, not a device.
+- mpv (×1): not an answer: A media player software program, not a set-top box or stick.
+- news (×1): not an answer: A content category, not a device.
+- newspapers (×1): not an answer: Print media, not a device.
+- open source (×1): not an answer: A licensing concept, not a device.
+- original research (×1): not an answer: Wikipedia policy term, not a device.
+- over-the-air (×1): not an answer: A broadcast delivery method, not a named device.
+- over-the-top content services (×1): not an answer: A category of services, not a device.
+- pay television (×1): not an answer: A broadcast business model, not a device.
+- plug-ins (×1): not an answer: A generic software extension concept, not a named set-top box or stick.
+- portable media players (×1): not an answer: A generic device category, and portable players are explicitly excluded.
+- processors (×1): not an answer: A generic hardware category, not a named media device.
+- proprietary (×1): not an answer: An adjective describing software licensing, not a device.
+- qmmp (×1): not an answer: Qt Multimedia Player is desktop audio software, not a set-top box or stick.
+- relate (×1): not an answer: A verb, not a device name.
+- remote control (×1): not an answer: A generic accessory type, not a named streaming device.
+- remote controls (×1): not an answer: A generic accessory category, not a named streaming device.
+- removed (×1): not an answer: A past-tense verb, not a device name.
+- retronym (×1): not an answer: A linguistics term for a backronym-style naming, not a device.
+- satellite (×1): not an answer: A generic broadcast technology, not a named set-top box or stick.
+- satellite television (×1): not an answer: A broadcast service category, not a named device.
+- scholar (×1): not an answer: A person or word, not a device.
+- search engine (×1): not an answer: A generic software category, not a media device.
+- set-top box (×1): not an answer: A generic device category, not a named product line.
+- set-top boxes (×1): not an answer: A generic plural device category, not a named product line.
+- slideshows (×1): not an answer: A presentation format, not a device.
+- social networking services (×1): not an answer: A generic online service category, not a device.
+- software frameworks (×1): not an answer: A generic software category, not a device.
+- streaming media (×1): not an answer: A generic concept of media delivery, not a named device.
+- synthesis (×1): not an answer: A general concept, not a device.
+- talk page (×1): not an answer: A wiki page type, not a device.
+- technical protection measures (×1): not an answer: A legal/technical concept for copy protection, not a device.
+- technological protection measures (×1): not an answer: A legal/technical concept for copy protection, not a device.
+- television (×1): not an answer: A generic display device category, not a named streaming box or stick.
+- television program (×1): not an answer: A piece of content, not a set-top box or streaming device.
+- terrestrial television (×1): not an answer: A broadcast delivery method, not a named device.
+- torrent trackers (×1): not an answer: Servers that coordinate peers for file sharing, not TV media devices.
+- trademarks (×1): not an answer: Legal marks, not devices.
+- tuner (×1): not an answer: A generic component type, not a named product line.
+- type of non-volatile computer memory (×1): not an answer: A memory category, not a media device.
+- verifiably mention (×1): not an answer: Not a device name; not a recognizable term.
+- verifying (×1): not an answer: A verb, not a device.
+- video (×1): not an answer: A generic media format, not a named device.
+- video game consoles (×1): not an answer: Game consoles are explicitly excluded by the prompt.
+- video games (×1): not an answer: Software and content, not a TV media device.
+- video on demand (×1): not an answer: A delivery service model, not a named device.
+- voice commands (×1): not an answer: A user-input method, not a device.
+- webcam (×1): not an answer: A camera for capturing video, not a TV streaming box.

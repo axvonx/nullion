@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_codecs",
+   "why": "Wikipedia 'List of codecs'. Its video compression section splits lossless from lossy codecs and has subsections for general-use and game codecs, covering standard, open-source, proprietary and historical ones."
+  },
+  {
+   "url": "https://ffmpeg.org/doxygen/trunk/codec__desc_8c_source.html",
+   "why": "FFmpeg libavcodec codec descriptor table (source code). Each video codec entry has a short name and a long name, e.g. mpeg1video / 'MPEG-1 video' and ffv1 / 'FFmpeg video codec #1'. It covers hundreds of codecs, including obscure historical and game codecs."
+  },
+  {
+   "url": "https://ffmpeg.org/doxygen/8.0/codec__id_8h_source.html",
+   "why": "FFmpeg codec_id.h, the AV_CODEC_ID enum with one ID per codec. Video IDs come first, and the enum must stay in sync with the descriptor table."
+  },
+  {
+   "url": "https://multimedia.cx/video.html",
+   "why": "MultimediaWiki/multimedia.cx video codec table. It lists video codecs alphabetically by first known FourCC and describes each one, with good coverage of proprietary and historical codecs."
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc2361",
+   "why": "RFC 2361, WAVE and AVI codec registries. Appendix B lists the video codecs registered in the AVI registry as of January 1998, which covers historical codecs."
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/windows/win32/medfound/video-fourccs",
+   "why": "Microsoft Media Foundation table of common video FourCCs and the codecs they map to. It is only a partial list."
+  }
+ ]
+}

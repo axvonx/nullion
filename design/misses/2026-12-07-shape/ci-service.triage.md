@@ -1,0 +1,189 @@
+# Missed-guess triage: ci-service.md (2026-12-07)
+
+## ci-service · Name a continuous integration service
+
+- 100% free for public repositories on GitHub (×1): not an answer: Marketing copy describing pricing rather than a named CI service.
+- AWS (×1): not an answer: Cloud provider rather than a specific continuous integration service.
+- About docs.rs (×1): not an answer: Navigation text for the Rust crate documentation site, not a CI service.
+- Actions CI/CD and automation (×1): not an answer: Website navigation label rather than the name of a CI service.
+- All Features (×1): not an answer: Generic website navigation link, not a CI service.
+- Awesome Sysadmin (×1): not an answer: Curated list of sysadmin resources, not a CI service.
+- Azure DevOps Server (×1): **to the Inbox** as Azure DevOps Server (leak): Microsoft's self-hosted DevOps platform (formerly TFS) that includes Azure Pipelines for CI/CD.
+- Badges (×1): not an answer: Status indicator feature rather than a continuous integration service.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Website navigation text rather than a named CI service.
+- Build Build with Copilot (×1): not an answer: Website navigation text rather than a CI service.
+- Build queue (×1): not an answer: A generic CI/CD concept or UI view, not a named service.
+- Build with Copilot (×1): not an answer: Website navigation text for AI coding tools, not a CI service.
+- Builds (×1): not an answer: Generic term or UI tab, not a named CI service.
+- Business insights (×1): not an answer: Generic analytics label, not a CI service.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a CI service.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a CI service.
+- C++ (×1): not an answer: Programming language, not a continuous integration service.
+- CC0-1.0 license (×1): not an answer: Public domain dedication license, not a CI service.
+- CDS (×1): **to the Inbox** as CDS (heisenbug): OVHcloud's open-source enterprise continuous integration and delivery platform (Continuous Delivery Service).
+- CVS (×1): not an answer: Concurrent Versions System is a version control system, not a CI service.
+- Clippy Documentation (×1): not an answer: Documentation for the Rust linter, not a CI service.
+- Code Quality Quality analysis (×1): not an answer: Website navigation text, not a CI service.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Website navigation text, not a CI service.
+- Codespaces Cloud development environments (×1): not an answer: Cloud development environment product, not a CI service.
+- Community Forum (×1): not an answer: Generic website section, not a CI service.
+- Company About (×1): not an answer: Generic website navigation text, not a CI service.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing text for an AI coding assistant, not a CI service.
+- Crate (×1): not an answer: Refers to a Rust package or CrateDB, not a CI service.
+- Creative Commons (×1): not an answer: A copyright licensing organization, not a CI service.
+- Crow CI (×1): **to the Inbox** as Crow CI (heisenbug): An open-source, self-hosted continuous integration service forked from Woodpecker CI.
+- Customer Stories (×1): not an answer: Generic website navigation text, not a CI service.
+- Customer support (×1): not an answer: Generic website navigation text, not a CI service.
+- Customize Copilot (×1): not an answer: Marketing or UI text for GitHub Copilot, not a CI service.
+- Developer articles (×1): not an answer: Generic website navigation text, not a CI service.
+- Developers Learn Documentation (×1): not an answer: Generic website navigation text, not a CI service.
+- Do not share my personal information (×1): not an answer: Privacy footer link text, not a CI service.
+- Docs.rs (×1): not an answer: A documentation hosting site for Rust crates, not a CI service.
+- Documentation (×1): not an answer: Generic website navigation text, not a CI service.
+- Download (×1): not an answer: Generic UI button or link text, not a CI service.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a CI service.
+- Events & webinars (×1): not an answer: Generic website navigation text, not a CI service.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not a CI service.
+- Feature flags (×1): not an answer: A software release technique, not a CI service.
+- Financial services (×1): not an answer: An industry category or navigation link, not a CI service.
+- First 100 minutes per month for free (×1): not an answer: Pricing tier text rather than a named CI service.
+- Fork 5 (×1): not an answer: Repository UI text, not a CI service.
+- Fork 59 (×1): not an answer: Repository UI text, not a CI service.
+- Free for 1 container on Linux (×1): not an answer: Pricing tier text rather than a named CI service.
+- Free for 100 tests per month (×1): not an answer: Pricing tier text rather than a named CI service.
+- Free for Open source and educational projects (×1): not an answer: Pricing tier text rather than a named CI service.
+- Free for a single concurrent build (×1): not an answer: A pricing tier description, not a continuous integration service.
+- Free for open-source projects (×1): not an answer: A pricing tier description, not a continuous integration service.
+- Free for opensource projects (×1): not an answer: A pricing tier description, not a continuous integration service.
+- Free for opensource projects or 100 builds per month (×1): not an answer: A pricing tier description, not a continuous integration service.
+- Free for private projects (×1): not an answer: A pricing tier description, not a continuous integration service.
+- Free trial runner & runners start at $12/month (×1): not an answer: A pricing tier description, not a continuous integration service.
+- GPL (×1): not an answer: A software license, not a continuous integration service.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A code security product, not a continuous integration service.
+- GitHub Repository hosting (×1): not an answer: A source-code hosting feature, not a continuous integration service.
+- GitHub Sponsors (×1): not an answer: A developer funding program, not a continuous integration service.
+- GitHub Status (×1): not an answer: A service status page, not a continuous integration service.
+- Google Workspace (×1): not an answer: A productivity and collaboration suite, not a continuous integration service.
+- HP ALM (×1): not an answer: An application lifecycle and test management suite, not a continuous integration service.
+- Hide files (×1): not an answer: A UI action phrase, not a continuous integration service.
+- IRC (×1): not an answer: A chat protocol, not a continuous integration service.
+- ISBN (×1): not an answer: A book identifier standard, not a continuous integration service.
+- JetBrains YouTrack (×1): not an answer: An issue tracker and project management tool, not a continuous integration service.
+- LICENSE (×1): not an answer: A repository license file name, not a continuous integration service.
+- List of build automation software (×1): not an answer: A Wikipedia list article title, not a continuous integration service.
+- MIT (×1): not an answer: A software license or university, not a continuous integration service.
+- Manage cookies (×1): not an answer: A website privacy prompt, not a continuous integration service.
+- Metadata (×1): not an answer: A generic data term, not a continuous integration service.
+- NET (×1): not an answer: Not a named continuous integration service.
+- OpenMake Software (×1): not an answer: A software vendor name rather than a specific continuous integration service.
+- OpenMake Software Meister (×1): **to the Inbox** as OpenMake Meister (heisenbug): Meister by OpenMake Software is a commercial build automation and continuous integration system.
+- PHP (×1): not an answer: PHP is a programming language, not a continuous integration service.
+- PMD (×1): not an answer: PMD is a static source code analyzer, not a continuous integration service.
+- PVCS (×1): not an answer: PVCS is a version control system, not a continuous integration service.
+- Platform (×1): not an answer: Platform is a generic term or website navigation label, not a named CI service.
+- Platform i686-pc-windows-msvc (×1): not an answer: This is a Rust compiler target triple string, not a continuous integration service.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is website marketing copy for support, not a continuous integration service.
+- Public repositories for free (×1): not an answer: This is website marketing copy, not a continuous integration service.
+- Pull requests (×1): not an answer: Pull requests are a code review and collaboration feature, not a CI service.
+- README (×1): not an answer: README is a documentation file convention, not a continuous integration service.
+- RSS (×1): not an answer: RSS is a web syndication format, not a continuous integration service.
+- RWX (×1): **to the Inbox** as RWX (heisenbug): RWX is a hosted continuous integration and build platform.
+- Report repository (×1): not an answer: Report repository is a UI action link, not a continuous integration service.
+- Resource center (×1): not an answer: Resource center is a website navigation label, not a continuous integration service.
+- Resources Learn & Connect Documentation (×1): not an answer: This is website navigation text, not a continuous integration service.
+- Rust (×1): not an answer: Rust is a programming language, not a continuous integration service.
+- Rust Rust website (×1): not an answer: This is scraped website link text, not a continuous integration service.
+- Rust by Example (×1): not an answer: Rust by Example is an online programming book, not a continuous integration service.
+- Rust website (×1): not an answer: This refers to a website rather than a continuous integration service.
+- Rustdoc JSON (×1): not an answer: Rustdoc JSON is a documentation output format, not a continuous integration service.
+- SOAP (×1): not an answer: SOAP is a messaging protocol, not a continuous integration service.
+- Sail CI (×1): **to the Inbox** as Sail CI (heisenbug): Sail CI is a hosted continuous integration service.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is website marketing copy for secret scanning, not a continuous integration service.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is website marketing copy for security tooling, not a continuous integration service.
+- Security and quality (×1): not an answer: This is website navigation text, not a continuous integration service.
+- See all industries (×1): not an answer: This is a website navigation link, not a continuous integration service.
+- Shorthand URLs (×1): not an answer: UI/documentation text rather than a continuous integration service.
+- Sign up (×1): not an answer: Website button text rather than a continuous integration service.
+- Skip to content (×1): not an answer: Accessibility navigation link rather than a continuous integration service.
+- Small and medium teams (×1): not an answer: Marketing or pricing copy rather than a continuous integration service.
+- Source (×1): not an answer: Generic UI label rather than a named continuous integration service.
+- Standard Library API Reference (×1): not an answer: Documentation heading rather than a continuous integration service.
+- Star 26 (×1): not an answer: GitHub repository star count UI text rather than a continuous integration service.
+- Support Customer support (×1): not an answer: Website support link text rather than a continuous integration service.
+- Supported Analysis Tools (×1): not an answer: Documentation section heading rather than a continuous integration service.
+- TFVC (×1): not an answer: Team Foundation Version Control is a version control system, not a continuous integration service.
+- TeamCity 7 Continuous Integration Essentials (×1): not an answer: A book about TeamCity rather than a continuous integration service itself.
+- The Book (×1): not an answer: A documentation title rather than a continuous integration service.
+- The Cargo Guide (×1): not an answer: Documentation for the Cargo package manager rather than a continuous integration service.
+- Trending repos (×1): not an answer: GitHub navigation link rather than a continuous integration service.
+- Trust Center (×1): not an answer: A security and compliance web page rather than a continuous integration service.
+- View all files (×1): not an answer: GitHub UI button text rather than a continuous integration service.
+- Visual SourceSafe (×1): not an answer: A legacy version control system, not a continuous integration service.
+- Visual Studio Code (×1): not an answer: A source-code editor, not a continuous integration service.
+- Why GitHub (×1): not an answer: Marketing navigation link rather than a continuous integration service.
+- XMPP (×1): not an answer: A messaging protocol, not a continuous integration service.
+- adding missing items (×1): not an answer: A generic phrase rather than a named continuous integration service.
+- awesome (×1): not an answer: A generic word rather than a named continuous integration service.
+- awesome-ci (×1): not an answer: A curated list of CI tools rather than a continuous integration service itself.
+- awesome-ci Public Sponsor (×1): not an answer: GitHub repository header UI text rather than a continuous integration service.
+- batch script (×1): not an answer: A scripting format rather than a named continuous integration service.
+- ci (×1): not an answer: Generic abbreviation for continuous integration, not a specific named service.
+- ci-info (×1): not an answer: A library for detecting the current CI environment, not a CI service itself.
+- ci.rs (×1): not an answer: A Rust source file name, not a CI service.
+- ci_info-0.14.3 (×1): not an answer: A versioned Rust crate for detecting CI environments, not a CI service.
+- ci_test.rs (×1): not an answer: A Rust test file name, not a CI service.
+- cite book (×1): not an answer: A citation template name, not a CI service.
+- command-line (×1): not an answer: A generic computing term, not a CI service.
+- config.rs (×1): not an answer: A Rust configuration file name, not a CI service.
+- continuous integration (×1): not an answer: The general software engineering practice, not a named CI service.
+- continuous-integration (×1): not an answer: The general software engineering practice, not a named CI service.
+- create-typings.js (×1): not an answer: A JavaScript file name, not a CI service.
+- devops (×1): not an answer: A general software development methodology, not a CI service.
+- docs.rs (×1): not an answer: A Rust documentation hosting site, not a CI service.
+- docs.rs About docs.rs (×1): not an answer: A webpage title from docs.rs, not a CI service.
+- dsari (×1): **to the Inbox** as dsari (heisenbug): Dead Simple Automated Rebuild Infrastructure, a minimal self-hosted CI system.
+- etc (×1): not an answer: A generic abbreviation or Unix directory, not a CI service.
+- flow.ci (×1): **to the Inbox** as flow.ci (heisenbug): A hosted continuous integration and delivery service.
+- github (×1): not an answer: A code hosting platform; its CI service is GitHub Actions.
+- gitignore (×1): not an answer: A Git configuration file for ignoring files, not a CI service.
+- https://github.com/cloudflightio/ci-info (×1): not an answer: A repository URL for a CI-detection library, not a CI service.
+- https://github.com/hofstadter-io/cinful (×1): not an answer: A repository URL for a CI-detection library, not a CI service.
+- https://github.com/sagiegurari/ci_info (×1): not an answer: A repository URL for a CI-detection crate, not a CI service.
+- husky (×1): not an answer: A Git hooks management tool, not a CI service.
+- i686-pc-windows-msvc (×1): not an answer: A compiler target triple, not a CI service.
+- i686-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a CI service.
+- incomplete (×1): not an answer: A generic adjective, not a continuous integration service.
+- index.d.ts (×1): not an answer: A TypeScript type declaration filename, not a CI service.
+- index.js (×1): not an answer: A standard JavaScript entry-point filename, not a CI service.
+- lib.rs (×1): not an answer: A Rust library crate root filename, not a CI service.
+- lib_test.rs (×1): not an answer: A Rust test source filename, not a CI service.
+- ligurio (×1): not an answer: A GitHub username, not a continuous integration service.
+- ligurio.github.io/awesome-ci/ (×1): not an answer: A curated list webpage of CI tools, not a CI service itself.
+- link (×1): not an answer: A generic word, not a continuous integration service.
+- minci (×1): not an answer: Not a clearly identifiable, established continuous integration service.
+- mock.rs (×1): not an answer: A Rust source filename, not a CI service.
+- monthly build limits (×1): not an answer: A pricing or quota concept, not a CI service.
+- open an issue (×1): not an answer: A generic repository action phrase, not a CI service.
+- package-lock.json (×1): not an answer: An npm dependency lockfile, not a CI service.
+- package.json (×1): not an answer: An npm package manifest file, not a CI service.
+- pditommaso (×1): not an answer: A GitHub username, not a continuous integration service.
+- pricing (×1): not an answer: A generic webpage section or term, not a CI service.
+- shell (×1): not an answer: A command-line interpreter, not a continuous integration service.
+- shell script (×1): not an answer: A script format rather than a continuous integration service.
+- similar (×1): not an answer: A generic word, not a continuous integration service.
+- software tools (×1): not an answer: A generic category phrase, not a named CI service.
+- sort-vendors.js (×1): not an answer: A JavaScript script filename, not a CI service.
+- sqaunderhood-logo.svg (×1): not an answer: An SVG image filename, not a CI service.
+- test.js (×1): not an answer: A JavaScript test filename, not a CI service.
+- test_env.rs (×1): not an answer: A Rust test filename, not a CI service.
+- types.rs (×1): not an answer: A Rust source filename, not a CI service.
+- types_test.rs (×1): not an answer: This is a Rust test filename, not a continuous integration service.
+- vendors.json (×1): not an answer: This is a JSON filename, not a continuous integration service.
+- vendors_test.rs (×1): not an answer: This is a Rust test filename, not a continuous integration service.
+- version control (×1): not an answer: Version control is a general category of source-management tools, not a named CI service.
+- watson (×1): not an answer: Watson refers to IBM's AI platform or a time-tracking CLI, not a continuous integration service.
+- wide range of tools (×1): not an answer: This is a generic descriptive phrase, not a named continuous integration service.
+- wide variety of web browsers and build tools (×1): not an answer: This is a generic descriptive phrase, not a named continuous integration service.
+- x86_64-apple-darwin (×1): not an answer: This is a compiler target triple for macOS, not a continuous integration service.
+- x86_64-pc-windows-msvc (×1): not an answer: This is a compiler target triple for Windows, not a continuous integration service.
+- x86_64-unknown-linux-gnu (×1): not an answer: This is a compiler target triple for Linux, not a continuous integration service.

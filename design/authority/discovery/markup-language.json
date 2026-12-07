@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+   "why": "Wikipedia's main list. It names markup languages that have no narrower category and links to sub-lists for document, XML, general-purpose, syndication, lightweight, user-interface and vector-graphics markup languages."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+   "why": "Wikipedia list of document markup languages, such as TeX/LaTeX, SGML, XML, wiki markup and less-known ones like Skriv and UDO."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+   "why": "Tables comparing lightweight markup languages (Markdown, AsciiDoc, reStructuredText, Textile, BBCode, Creole, Org-mode and others) by syntax and implementation."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+   "why": "Comparison table of document markup languages, one row per language with details on each."
+  },
+  {
+   "url": "https://raw.githubusercontent.com/github/linguist/main/lib/linguist/languages.yml",
+   "why": "Source-code table from GitHub Linguist (inferred URL, not from search results). Every entry has a type field, so filtering on type: markup gives the markup languages (about 69 according to secondary sources)."
+  },
+  {
+   "url": "https://markup-carve.github.io/carve/markup-languages",
+   "why": "Carve project page comparing modern lightweight markup languages, listed in date order and grouped by related syntax."
+  }
+ ]
+}

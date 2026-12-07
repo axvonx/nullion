@@ -1,0 +1,78 @@
+# Missed-guess triage: cryptographic-hash-function.md (2026-12-06)
+
+## cryptographic-hash-function · Name a cryptographic hash function
+
+- AquaHash [ 18 ] (×1): not an answer: Not a recognised published cryptographic hash function; unsure, so false.
+- Argon2 (×1): **to the Inbox** as Argon2 (leak): Standardised password-hashing function (RFC 9106) built on BLAKE2b.
+- Authentication protocol (×1): not an answer: A generic category, not a named hash function.
+- Avalanche effect (×1): not an answer: A desired property of hash functions, not a named instance.
+- BSD checksum (×1): not an answer: A simple non-cryptographic checksum.
+- Balloon (×1): **to the Inbox** as Balloon hashing (heisenbug): Published memory-hard password-hashing design by Boneh, Corrigan-Gibbs and Schechter (2016).
+- Brute-force attack (×1): not an answer: An attack method, not a hash function.
+- CAESAR Competition (×1): not an answer: A competition for authenticated encryption, not a hash function.
+- CSWP (×1): not an answer: Not a recognised cryptographic hash function; unsure, so false.
+- Catena (×1): **to the Inbox** as Catena (heisenbug): Published password-hashing scheme by Forler, Lucks and Wenzel, a Password Hashing Competition candidate.
+- CityHash [ 4 ] (×1): not an answer: A Google non-cryptographic hash, not a cryptographic one.
+- Classical cipher (×1): not an answer: A generic category of pre-modern ciphers, not a hash function.
+- Collision attack (×1): not an answer: An attack type, not a named hash function.
+- Common functions (×1): not an answer: A vague generic phrase, not a named instance.
+- Cryptographic nonce (×1): not an answer: A cryptographic concept, not a hash function.
+- Cryptographic primitive (×1): not an answer: A generic category, not a named hash function.
+- Cryptographic protocol (×1): not an answer: A generic category, not a named hash function.
+- Cyclic redundancy check (×1): not an answer: An error-detecting code, not cryptographic.
+- Damm algorithm (×1): not an answer: A check-digit algorithm, not a cryptographic hash.
+- Digital signature (×1): not an answer: A cryptographic concept, not a hash function.
+- End-to-end encryption (×1): not an answer: A communication security model, not a hash function.
+- FIPS (×1): not an answer: A standards programme, not a hash function.
+- FOIA (×1): not an answer: A freedom-of-information law, not a hash function.
+- Falkhash [ 16 ] (×1): not an answer: Not a recognised cryptographic hash function; unsure, so false.
+- FarmHash [ 5 ] (×1): not an answer: A Google non-cryptographic hash, not a cryptographic one.
+- Fast-Hash [ 3 ] (×1): not an answer: A fast non-cryptographic hash, not designed for cryptographic use.
+- Gilles Van Assche (×1): not an answer: A cryptographer (co-designer of Keccak), not a hash function.
+- GxHash [ 10 ] (×1): not an answer: A non-cryptographic hash for hash tables, not a cryptographic one.
+- HAIFA construction (×1): **to the Inbox** as HAIFA (race): A published iterative hash design (Biham and Dunkelman, 2006), though it is a construction rather than a single function.
+- Hash-based cryptography (×1): not an answer: A field of cryptography, not a specific hash function.
+- HighwayHash [ 22 ] (×1): not an answer: A keyed hash for hash tables and fingerprinting that is explicitly not designed as a cryptographic hash.
+- History of cryptography (×1): not an answer: A topic, not a hash function.
+- IR (×1): not an answer: An abbreviation with no cryptographic hash meaning.
+- Insecure channel (×1): not an answer: A cryptography concept, not a hash function.
+- Internet Checksum (×1): not an answer: A simple error-detection checksum, not cryptographic.
+- Intrinhash [ 17 ] (×1): not an answer: Not a hash function I can identify.
+- Jenkins hash function (×1): not an answer: A non-cryptographic hash used in hash tables.
+- Jennifer Seberry (×1): not an answer: A cryptographer (co-designer of HAVAL), not a hash function.
+- Key derivation function (×1): not an answer: A category of function, not a named instance.
+- Key-based routing (×1): not an answer: A networking concept, not a hash function.
+- Length extension attack (×1): not an answer: An attack on Merkle–Damgård hashes, not a hash function.
+- List of hash functions (×1): not an answer: A list, not a single named function.
+- Luhn algorithm (×1): not an answer: A check-digit formula for card numbers, not a cryptographic hash.
+- Lyra2 (×1): **to the Inbox** as Lyra2 (race): A published password-hashing scheme built on a sponge construction, so a hash-based design.
+- Makwa (×1): **to the Inbox** as Makwa (heisenbug): A published password-hashing design (Pornin), though it is based on RSA-style modular exponentiation.
+- MeiHash [ 19 ] (×1): not an answer: Not a hash function I can identify as cryptographic.
+- Merkle tree (×1): not an answer: A hash-based data structure, not a hash function.
+- Message authentication (×1): not an answer: A concept, not a hash function.
+- MetroHash [ 6 ] (×1): not an answer: A fast non-cryptographic hash.
+- OSDB hash [ 14 ] (×1): not an answer: A non-cryptographic file-identification hash used for subtitle matching.
+- One-key MAC (×1): not an answer: A message authentication code construction (OMAC-style), not a cryptographic hash function.
+- Outline of cryptography (×1): not an answer: A survey article about the field, not a hash function.
+- PJW hash / ELF hash (×1): not an answer: A non-cryptographic string hash used in ELF symbol tables.
+- Pearson hashing (×1): not an answer: A table-based non-cryptographic hashing technique.
+- Perceptual hashing (×1): not an answer: A class of similarity hashes for media, not cryptographic.
+- Pseudorandom noise (×1): not an answer: A signal concept, not a hash function.
+- Public-key cryptography (×1): not an answer: A field of cryptography, not a hash function.
+- Quantum cryptography (×1): not an answer: A field of cryptography, not a hash function.
+- Rabin fingerprint (×1): not an answer: A polynomial-based fingerprint, explicitly non-cryptographic.
+- SYSV checksum (×1): not an answer: A simple legacy checksum, not cryptographic.
+- Side-channel attack (×1): not an answer: An attack class, not a hash function.
+- Subliminal channel (×1): not an answer: A covert-channel concept, not a hash function.
+- Symmetric-key algorithm (×1): not an answer: A category of cipher, not a hash function.
+- Trapdoor function (×1): not an answer: A one-way function concept, not a named hash function.
+- Trusted timestamping (×1): not an answer: A service concept, not a hash function.
+- Unique Block Iteration (×1): not an answer: Not a recognised hash function.
+- Universal hashing (×1): not an answer: A family of non-cryptographic hashing schemes.
+- Verhoeff algorithm (×1): not an answer: A decimal check-digit scheme, not a cryptographic hash.
+- X (×1): not an answer: Not a named hash function.
+- Zobrist hashing (×1): not an answer: A non-cryptographic hashing method for board game states.
+- Zooko Wilcox-O'Hearn (×1): not an answer: A person, not a hash function.
+- pHash [ 11 ] (×1): not an answer: Perceptual hash, not cryptographic; the bracketed text is a citation artifact.
+- v t e Cryptography (×1): not an answer: Navbox template text, not a hash function.
+- xxHash [ 8 ] (×1): not an answer: A non-cryptographic hash; the bracketed text is a citation artifact.

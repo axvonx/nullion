@@ -1,0 +1,1501 @@
+# Missed-guess triage: top-level-domain.md (2026-12-06)
+
+## top-level-domain · Name a top-level domain
+
+- 1&1 Mail & Media (×1): not an answer: A company name with no matching TLD in the DNS root zone.
+- AARP (×1): **to the Inbox** as .aarp (race): AARP operates the .aarp generic TLD, delegated in the root zone.
+- ABB (×1): **to the Inbox** as .abb (race): ABB Ltd operates the .abb brand TLD in the root zone.
+- AOL (×1): **to the Inbox** as .aol (leak): AOL operates the .aol brand TLD in the root zone.
+- Abarth (×1): not an answer: Abarth is a car brand, and I know of no .abarth TLD in the root zone.
+- AbbVie (×1): **to the Inbox** as .abbvie (heisenbug): AbbVie operates the .abbvie brand TLD in the root zone.
+- Abbott Laboratories (×1): **to the Inbox** as .abbott (heisenbug): Abbott Laboratories operates the .abbott brand TLD in the root zone.
+- About (×1): **to the Inbox** as .about (leak): The .about generic TLD exists in the root zone.
+- Academy (×1): **to the Inbox** as .academy (race): The .academy generic TLD exists in the root zone.
+- Accenture (×1): **to the Inbox** as .accenture (heisenbug): Accenture operates the .accenture brand TLD in the root zone.
+- Aetna (×1): **to the Inbox** as .aetna (heisenbug): Aetna operates the .aetna brand TLD in the root zone.
+- Aga Khan Foundation (×1): **to the Inbox** as .agakhan (heisenbug): The Aga Khan Foundation's network uses the .agakhan TLD in the root zone.
+- Agilent (×1): **to the Inbox** as .agilent (heisenbug): Agilent Technologies operates the .agilent brand TLD in the root zone.
+- Aigo (×1): not an answer: I know of no .aigo TLD in the root zone.
+- Airbus (×1): **to the Inbox** as .airbus (race): Airbus operates the .airbus brand TLD in the root zone.
+- Allstate (×1): **to the Inbox** as .allstate (heisenbug): Allstate operates the .allstate brand TLD in the root zone.
+- Alsace (×1): **to the Inbox** as .alsace (heisenbug): The .alsace geographic TLD exists in the root zone.
+- Alstom (×1): **to the Inbox** as .alstom (heisenbug): Alstom operates the .alstom brand TLD in the root zone.
+- Amazon Web Services (×1): **to the Inbox** as .aws (leak): Amazon Web Services operates the .aws TLD in the root zone.
+- American Express (×1): **to the Inbox** as .americanexpress (heisenbug): American Express operates the .americanexpress brand TLD in the root zone.
+- Amica Mutual Insurance (×1): **to the Inbox** as .amica (heisenbug): Amica Mutual Insurance Company operates the .amica brand TLD in the root zone.
+- Amsterdam (×1): **to the Inbox** as .amsterdam (race): The .amsterdam city TLD exists in the root zone.
+- Android (×1): not an answer: I know of no .android TLD in the root zone.
+- Apple (×1): not an answer: I know of no .apple TLD in the root zone.
+- Aquarelle.com Group (×1): not an answer: This mixes a second-level domain with a company name, and I cannot confirm an .aquarelle TLD.
+- Arab (×1): not an answer: No delegated .arab TLD that I can confirm.
+- Arabic (×1): not an answer: Language name, not a delegated TLD.
+- Aramco (×1): not an answer: Company name; no confirmed delegated .aramco TLD.
+- Arte (×1): not an answer: Broadcaster name; I cannot confirm a delegated .arte TLD.
+- Asia–Pacific region (×1): not an answer: A geographic region, not a TLD (.asia is a different thing).
+- Audi (×1): **to the Inbox** as Audi (race): The .audi brand TLD was delegated to Audi AG.
+- Audible (×1): not an answer: Amazon brand name; no confirmed delegated .audible TLD.
+- Axa (×1): **to the Inbox** as AXA (race): The .axa brand TLD was delegated to the insurer AXA.
+- Azure (×1): not an answer: Microsoft product name; I cannot confirm a delegated .azure TLD.
+- BB&T (×1): not an answer: Bank name with an ampersand, not a TLD.
+- BBC (×1): **to the Inbox** as BBC (race): The .bbc brand TLD was delegated to the British Broadcasting Corporation.
+- BMW (×1): **to the Inbox** as BMW (race): The .bmw brand TLD was delegated to BMW.
+- Baidu (×1): not an answer: Company name; I cannot confirm a delegated .baidu TLD.
+- Barcelona (×1): **to the Inbox** as Barcelona (leak): The .barcelona city TLD was delegated to the Barcelona city council.
+- Barclays (×1): **to the Inbox** as Barclays (race): The .barclays brand TLD was delegated to Barclays bank.
+- Basque (×1): not an answer: Language name; the Basque TLD is .eus, not Basque.
+- Bavaria (×1): not an answer: A region; the Bavarian TLD is .bayern, not Bavaria.
+- Bengali (×1): not an answer: Language name, not a TLD.
+- Bentley (×1): not an answer: Car brand; I cannot confirm a delegated .bentley TLD.
+- Bharti Enterprises (×1): not an answer: Company name; I cannot confirm a delegated TLD for it.
+- Bing (×1): not an answer: Microsoft search engine, not a TLD.
+- Blockchain (×1): not an answer: Technology term; I cannot confirm a delegated .blockchain TLD.
+- Bloomberg (×1): **to the Inbox** as Bloomberg (race): The .bloomberg brand TLD was delegated to Bloomberg L.P.
+- Boehringer Ingelheim (×1): not an answer: Pharmaceutical company name; no confirmed delegated TLD.
+- Booking.com (×1): not an answer: A second-level domain under .com, so it is out of scope.
+- Bostik (×1): not an answer: Bostik is a company name, not a top-level domain.
+- Boston (×1): **to the Inbox** as .boston (leak): The .boston gTLD exists in the root zone.
+- Boston Consulting Group (×1): not an answer: Names a company rather than a TLD; its TLD is .bcg.
+- Bradesco (×1): not an answer: Bradesco is a bank; no .bradesco TLD exists.
+- Breton (×1): not an answer: Names a language, not a TLD; the Brittany TLD is .bzh.
+- Bridgestone (×1): **to the Inbox** as .bridgestone (race): The .bridgestone brand gTLD exists in the root zone.
+- Bristol Myers Squibb (×1): not an answer: Names a pharmaceutical company, not a known TLD.
+- Brittany (×1): not an answer: Names a region, not a TLD; the Brittany TLD is .bzh.
+- Brother Industries (×1): not an answer: Names a company rather than a TLD; its TLD is .brother.
+- Bugatti (×1): **to the Inbox** as .bugatti (race): The .bugatti brand gTLD exists in the root zone.
+- CBS (×1): **to the Inbox** as .cbs (race): The .cbs brand gTLD exists in the root zone.
+- CERN (×1): **to the Inbox** as .cern (race): The .cern gTLD exists in the root zone.
+- Calendar (×1): **to the Inbox** as .calendar (leak): The .calendar gTLD exists in the root zone.
+- Canon (×1): **to the Inbox** as .canon (leak): The .canon brand gTLD exists in the root zone.
+- Catalan language (×1): not an answer: Names a language, not a TLD string; the Catalan TLD is .cat.
+- Catalonia (×1): not an answer: Names a region, not a TLD string; the Catalan TLD is .cat.
+- Category (×1): not an answer: No .category TLD is known to exist in the root zone.
+- Catholic (×1): **to the Inbox** as .catholic (race): The .catholic gTLD exists in the root zone.
+- Chanel (×1): **to the Inbox** as .chanel (leak): The .chanel brand gTLD exists in the root zone.
+- Chinese (×1): not an answer: Not a clearly identified TLD in the root zone; unsure, so not a member.
+- Chintai Corporation (×1): not an answer: Names a company rather than a TLD; its TLD is .chintai.
+- Chrome (×1): **to the Inbox** as .chrome (leak): The .chrome gTLD exists in the root zone.
+- Chrysler (×1): not an answer: Names a car maker; no .chrysler TLD is known to exist.
+- Citigroup (×1): not an answer: Names a bank group; its TLD is .citi, not Citigroup.
+- Cologne (×1): not an answer: Names a city; its TLD is .köln, not Cologne.
+- Comcast (×1): not an answer: Comcast is a company, not a top-level domain in the root zone.
+- Commonwealth Bank (×1): not an answer: A bank's name, not a top-level domain.
+- Cookies (×1): not an answer: Cookies are browser data, not a domain name.
+- Corsica (×1): not an answer: Corsica is a region; I am unsure of any .corsica TLD in the root zone.
+- Coty (×1): not an answer: Coty is a cosmetics company, not a known top-level domain.
+- Current (×1): not an answer: Not a top-level domain.
+- Cyrillic (×1): not an answer: A writing system, not a top-level domain.
+- DApps (×1): not an answer: Decentralized applications, not a top-level domain.
+- DNS (×1): not an answer: The protocol system itself, not a top-level domain.
+- DNSSEC (×1): not an answer: A DNS security extension, not a top-level domain.
+- Dabur (×1): not an answer: An Indian company name, not a top-level domain.
+- Dai Nippon Printing (×1): not an answer: A company name, not a top-level domain.
+- Datsun (×1): not an answer: A car brand, not a top-level domain.
+- Deleted/retired (×1): not an answer: A status description, not a top-level domain name.
+- Dell (×1): **to the Inbox** as Dell (race): The .dell gTLD is delegated in the root zone to Dell Inc.
+- Deloitte (×1): not an answer: A consulting firm; I am unsure of any .deloitte TLD in the root zone.
+- Deutsche Post AG (×1): not an answer: A company name, not a top-level domain.
+- Devanagari (×1): not an answer: A writing script, not a named top-level domain.
+- Dodge (×1): not an answer: A car brand, not a top-level domain.
+- Doha (×1): not an answer: A city; I am unsure of any .doha TLD in the root zone.
+- Domain Name System (×1): not an answer: The naming system itself, not a top-level domain.
+- DuPont (×1): not an answer: A company name; I am unsure of any .dupont TLD in the root zone.
+- Dubai (×1): **to the Inbox** as Dubai (leak): The .dubai gTLD is delegated in the root zone.
+- Durban (×1): not an answer: A city, not a top-level domain.
+- Dwango (×1): not an answer: A Japanese company name, not a top-level domain.
+- E & J Gallo Winery (×1): not an answer: A winery company, not a top-level domain.
+- E-Paper (×1): not an answer: A display technology, not a top-level domain.
+- E.Leclerc (×1): not an answer: A French retailer, not a top-level domain.
+- Edeka (×1): not an answer: A German retailer cooperative, not a top-level domain.
+- Educause (×1): not an answer: An IT higher-education association, not a top-level domain.
+- Electrolux (×1): not an answer: An appliance manufacturer, not a top-level domain.
+- Eli Lilly and Company (×1): not an answer: A pharmaceutical company, not a top-level domain.
+- Endeavor (×1): not an answer: A sports and entertainment company, not a top-level domain.
+- Ericsson (×1): not an answer: A telecom equipment company, not a top-level domain.
+- Estée Lauder Companies (×1): not an answer: A cosmetics company, not a top-level domain.
+- Esurance (×1): not an answer: An insurance company, not a top-level domain.
+- Ethereum (×1): not an answer: A blockchain platform, not a top-level domain.
+- Etisalat (×1): not an answer: A telecom operator, not a top-level domain.
+- Eurovision (×1): not an answer: A song contest, not a top-level domain.
+- EverBank (×1): not an answer: A bank, not a top-level domain.
+- Exploratorium (×1): not an answer: A science museum, not a top-level domain.
+- Extra Space Storage (×1): not an answer: A self-storage company, not a top-level domain.
+- FCA (×1): not an answer: An abbreviation for a regulator or automaker, not a top-level domain.
+- FIBA (×1): not an answer: The international basketball federation, not a top-level domain.
+- FLSmidth (×1): not an answer: An engineering company, not a top-level domain.
+- Fage (×1): not an answer: A yogurt brand, not a top-level domain.
+- FedEx (×1): not an answer: A courier company, not a top-level domain.
+- Federated Co-operatives (×1): not an answer: A Canadian cooperative, not a top-level domain.
+- Ferrari (×1): **to the Inbox** as .ferrari (race): Ferrari operates the .ferrari gTLD, delegated in the DNS root zone.
+- Ferrero (×1): not an answer: A confectionery company; no .ferrero top-level domain is known to exist.
+- Fiat (×1): not an answer: Car brand, not a TLD in the DNS root zone.
+- Fidelity Investments (×1): not an answer: Financial firm, not a TLD.
+- Flanders (×1): not an answer: Region, not a TLD.
+- Flickr (×1): not an answer: Photo service, not a TLD.
+- Football (×1): **to the Inbox** as .football (race): Sports gTLD delegated in the root zone.
+- Ford (×1): not an answer: Car maker; no .ford in the root zone that I can confirm.
+- Foshan (×1): not an answer: City name; not a TLD string I can confirm.
+- Friesland (×1): not an answer: Province name, not a TLD.
+- Frogans (×1): not an answer: Unsure whether it was delegated; not confirmed.
+- Frontier Communications (×1): not an answer: Telecom company, not a TLD.
+- Fujitsu (×1): not an answer: Electronics company, not a TLD.
+- GMX (×1): not an answer: Email provider, not a TLD.
+- Galicia (×1): not an answer: Region name; the Galician TLD is .gal, not this string.
+- Galician culture (×1): not an answer: Not a TLD.
+- Galician language (×1): not an answer: Not a TLD.
+- Gallup (×1): not an answer: Polling firm, not a TLD.
+- Gap (×1): not an answer: Clothing retailer; no .gap delegated that I can confirm.
+- General (×1): not an answer: Not a TLD.
+- Geographic (×1): not an answer: Not a TLD.
+- Ghent (×1): not an answer: City name; the Ghent TLD is .gent, not this string.
+- Gmail (×1): not an answer: Google email service, not a TLD.
+- GmbH (×1): **to the Inbox** as .gmbh (heisenbug): German company-form gTLD delegated in the root zone.
+- Guangdong (×1): not an answer: Province name; the TLD is the Chinese-script .广东, not this string.
+- Gucci (×1): **to the Inbox** as .gucci (race): Brand gTLD delegated in the root zone.
+- HBO (×1): not an answer: TV network; no .hbo delegated that I can confirm.
+- HSBC (×1): **to the Inbox** as .hsbc (race): HSBC operates the brand TLD .hsbc, delegated in the root zone.
+- Hamburg (×1): **to the Inbox** as .hamburg (leak): The city TLD .hamburg is delegated in the root zone.
+- Hebrew (×1): not an answer: No Hebrew-named TLD exists; Israel's Hebrew IDN TLD is .ישראל, which is not named Hebrew.
+- Helsinki (×1): not an answer: No .helsinki TLD is in the root zone.
+- Hermès (×1): **to the Inbox** as .hermès (race): Hermès operates the brand TLD .hermes (also .hermès), delegated in the root zone.
+- Hindi (×1): not an answer: No Hindi-named TLD exists in the root zone.
+- Hiragana (×1): not an answer: No Hiragana-named TLD exists; this is a Japanese script, not a TLD.
+- Hitachi (×1): **to the Inbox** as .hitachi (race): Hitachi operates the brand TLD .hitachi, delegated in the root zone.
+- HomeGoods (×1): **to the Inbox** as .homegoods (heisenbug): TJX operates the brand TLD .homegoods, delegated in the root zone.
+- HomeSense (×1): **to the Inbox** as .homesense (heisenbug): TJX operates the brand TLD .homesense, delegated in the root zone.
+- Honda (×1): **to the Inbox** as .honda (leak): Honda operates the brand TLD .honda, delegated in the root zone.
+- Honeywell (×1): **to the Inbox** as .honeywell (race): Honeywell operates the brand TLD .honeywell, delegated in the root zone.
+- Hong Kong Telecom (×1): **to the Inbox** as .hkt (heisenbug): Hong Kong Telecom (HKT) operates the brand TLD .hkt, delegated in the root zone.
+- Hotmail (×1): not an answer: Hotmail is a Microsoft email service, not a TLD.
+- Hughes Network Systems (×1): **to the Inbox** as .hughes (heisenbug): Hughes Network Systems is associated with the brand TLD .hughes, delegated in the root zone.
+- Hyatt (×1): **to the Inbox** as .hyatt (race): Hyatt operates the brand TLD .hyatt, delegated in the root zone.
+- Hyundai Motor Company (×1): **to the Inbox** as .hyundai (race): Hyundai Motor Company operates the brand TLD .hyundai, delegated in the root zone.
+- I2P (×1): not an answer: I2P is an anonymity network using the .i2p special-use name, which is not in the DNS root zone.
+- IBM (×1): **to the Inbox** as .ibm (leak): IBM operates the brand TLD .ibm, delegated in the root zone.
+- ICANN (×1): not an answer: ICANN is the organization that administers the DNS root, not a TLD.
+- IDN (×1): not an answer: IDN stands for internationalized domain name, a concept rather than a TLD.
+- IDNs (×1): not an answer: IDNs is the plural of a concept, internationalized domain names, not a TLD.
+- IETF (×1): not an answer: IETF is a standards body, not a TLD.
+- IMDb (×1): not an answer: IMDb is a movie database website, not a TLD.
+- IPv6 (×1): not an answer: IPv6 is an internet protocol version, not a TLD.
+- ISO 3166-1 alpha-2 (×1): not an answer: It is an ISO country-code standard, not a top-level domain.
+- ITV (×1): not an answer: It is a broadcaster, and no ITV top-level domain exists in the root zone.
+- Identity Digital (×1): not an answer: It is a domain registry company, not a top-level domain.
+- Ikano (×1): not an answer: It is a company name, not a top-level domain.
+- Imprint (×1): not an answer: It is a generic word for a publisher's details, not a top-level domain.
+- Indian subcontinent (×1): not an answer: It is a geographic region, not a top-level domain.
+- Inditex (×1): not an answer: It is a company name, not a top-level domain.
+- Infiniti (×1): not an answer: It is a car brand, and no Infiniti top-level domain exists in the root zone.
+- Infrastructure (×1): not an answer: It is a generic word, not a top-level domain.
+- Intel (×1): not an answer: It is a chip company, and no Intel top-level domain exists in the root zone.
+- Intuit (×1): not an answer: It is a software company, not a top-level domain.
+- Ipiranga (×1): not an answer: It is a Brazilian fuel company, not a top-level domain.
+- Iveco (×1): not an answer: It is a vehicle manufacturer, not a top-level domain.
+- JCB (×1): not an answer: It is an equipment manufacturer, not a top-level domain.
+- JLL (×1): not an answer: It is a real estate company, not a top-level domain.
+- Jaguar Land Rover (×1): not an answer: It is a carmaker, not a top-level domain.
+- Java (×1): not an answer: It is a programming language and platform, not a top-level domain.
+- Jeep (×1): not an answer: It is a car brand, not a top-level domain.
+- Jio (×1): not an answer: It is a telecom brand, and no Jio top-level domain is in the root zone.
+- Johannesburg (×1): not an answer: It is a city, and its top-level domain is .joburg, not Johannesburg.
+- Juniper Networks (×1): not an answer: It is a networking company, not a top-level domain.
+- KDDI (×1): not an answer: It is a Japanese telecom company, not a top-level domain.
+- KPMG (×1): not an answer: It is an accounting firm, not a top-level domain.
+- Kanji (×1): not an answer: It is a Japanese writing system, not a top-level domain.
+- Katakana (×1): not an answer: It is a Japanese writing system, not a top-level domain.
+- Kia Motors Corporation (×1): not an answer: A company name, not a top-level domain.
+- Kinder (×1): not an answer: A brand name with no corresponding top-level domain.
+- Kindle (×1): not an answer: A product name, not a top-level domain.
+- Komatsu (×1): not an answer: A company name, not a top-level domain.
+- Kurdistan (×1): not an answer: A region name, not a delegated top-level domain in the root zone.
+- Kuwait Finance House (×1): not an answer: A bank name, not a top-level domain.
+- Kyoto (×1): not an answer: A city name, not a top-level domain.
+- L'Oréal (×1): not an answer: A company name, not a top-level domain.
+- LTDAs (×1): not an answer: Not a top-level domain or a recognised name.
+- La Trobe University (×1): not an answer: A university name, not a top-level domain.
+- Ladbrokes (×1): not an answer: A company name, not a top-level domain.
+- Lamborghini (×1): **to the Inbox** as Lamborghini (race): The .lamborghini brand top-level domain was delegated in the root zone.
+- Lancia (×1): not an answer: A car brand, not a top-level domain.
+- Lancôme (×1): not an answer: A cosmetics brand, not a top-level domain.
+- Lanxess (×1): not an answer: A company name, and I am not confident a .lanxess top-level domain is delegated.
+- Latin (×1): not an answer: A language name, not a top-level domain.
+- League of Arab States (×1): not an answer: An international organisation, not a top-level domain.
+- Lexus (×1): **to the Inbox** as Lexus (race): The .lexus brand top-level domain was delegated in the root zone.
+- Lidl (×1): **to the Inbox** as Lidl (race): The .lidl brand top-level domain was delegated in the root zone.
+- Lincoln (×1): not an answer: A car brand or city name, and I am not confident a .lincoln top-level domain is delegated.
+- Linde (×1): not an answer: A company name, and I am not confident a .linde top-level domain is delegated.
+- Lundbeck (×1): not an answer: A company name, not a top-level domain.
+- MAIF (×1): not an answer: An insurance company acronym, not a top-level domain.
+- MAN (×1): not an answer: A company name or acronym, not a top-level domain.
+- MLB Advanced Media (×1): not an answer: A company name; the related .mlb top-level domain is not this name.
+- MTN (×1): **to the Inbox** as MTN (race): MTN is a delegated brand TLD (.mtn) in the DNS root zone, though few players would think of it.
+- Macy's (×1): not an answer: Macy's has no top-level domain in the DNS root zone.
+- Madrid (×1): **to the Inbox** as Madrid (race): Madrid is a delegated city TLD (.madrid) in the DNS root zone.
+- Mango (×1): not an answer: Unsure whether a .mango TLD is delegated, so not a confirmed member.
+- Marathi (×1): not an answer: No Marathi-script or Latin Marathi TLD is known to be delegated in the root zone.
+- Marriott International (×1): **to the Inbox** as Marriott (heisenbug): Marriott holds the brand TLD .marriott in the DNS root zone.
+- Maserati (×1): not an answer: Unsure whether a .maserati TLD is delegated, so not a confirmed member.
+- Mattel (×1): **to the Inbox** as Mattel (heisenbug): Mattel operates the brand TLD .mattel in the DNS root zone.
+- McKinsey & Company (×1): **to the Inbox** as McKinsey (heisenbug): McKinsey operates the brand TLD .mckinsey in the DNS root zone.
+- Measure (×1): not an answer: No .measure TLD is known to exist in the DNS root zone.
+- Melbourne (×1): **to the Inbox** as Melbourne (race): Melbourne is a delegated city TLD (.melbourne) in the DNS root zone.
+- MetLife (×1): **to the Inbox** as MetLife (heisenbug): MetLife holds the brand TLD .metlife in the DNS root zone.
+- Microsoft (×1): not an answer: Unsure whether a .microsoft TLD is delegated, so not a confirmed member.
+- Minds + Machines (×1): not an answer: Minds + Machines is a registry operator, not a top-level domain.
+- Mini (×1): **to the Inbox** as Mini (race): Mini is a delegated brand TLD (.mini) in the DNS root zone, operated by BMW.
+- Mitsubishi Corporation (×1): **to the Inbox** as Mitsubishi (heisenbug): Mitsubishi holds the brand TLD .mitsubishi in the DNS root zone.
+- Mobily (×1): not an answer: Unsure whether a .mobily TLD is delegated, so not a confirmed member.
+- Monash University (×1): **to the Inbox** as Monash (heisenbug): Monash University operates the TLD .monash in the DNS root zone.
+- Moscow (×1): **to the Inbox** as Moscow (race): Moscow is a delegated city TLD (.moscow) in the DNS root zone.
+- Motorola (×1): not an answer: Unsure whether a .motorola TLD is delegated, so not a confirmed member.
+- Movistar (×1): not an answer: Unsure whether a .movistar TLD is delegated, so not a confirmed member.
+- NEC (×1): not an answer: Unsure whether a .nec TLD is delegated, so not a confirmed member.
+- NFTs (×1): not an answer: NFTs are digital tokens, not a top-level domain.
+- NHK (×1): not an answer: NHK is a broadcaster and has no top-level domain in the DNS root zone.
+- Nadex (×1): not an answer: Nadex is a trading exchange and has no top-level domain in the DNS root zone.
+- Netflix (×1): **to the Inbox** as Netflix (leak): Netflix operates the delegated brand gTLD .netflix in the DNS root.
+- Neustar (×1): **to the Inbox** as Neustar (heisenbug): Neustar operates the delegated brand gTLD .neustar.
+- New Holland Agriculture (×1): **to the Inbox** as New Holland Agriculture (heisenbug): New Holland Agriculture holds the delegated brand gTLD .newholland.
+- Niconico (×1): **to the Inbox** as Niconico (heisenbug): Niconico is a delegated brand gTLD, .niconico, in the DNS root.
+- Nike (×1): **to the Inbox** as Nike (npe): Nike operates the delegated brand gTLD .nike.
+- Nikon (×1): **to the Inbox** as Nikon (leak): Nikon operates the delegated brand gTLD .nikon.
+- Nissan (×1): **to the Inbox** as Nissan (race): Nissan operates the delegated brand gTLD .nissan.
+- Nokia (×1): **to the Inbox** as Nokia (npe): Nokia operates the delegated brand gTLD .nokia.
+- Nokia Corporation (×1): not an answer: Not a TLD string; it is a company name, not a top-level domain.
+- Northwestern Mutual (×1): **to the Inbox** as Northwestern Mutual (heisenbug): Northwestern Mutual operates the delegated brand gTLD .northwesternmutual.
+- NortonLifeLock (×1): not an answer: Not a confirmed TLD string; it is a company name, and I am unsure it exists as a root label.
+- Office (×1): **to the Inbox** as Office (npe): Microsoft operates the delegated gTLD .office.
+- Okinawa (×1): **to the Inbox** as Okinawa (race): Okinawa is a delegated geographic gTLD, .okinawa, in the DNS root.
+- Omega (×1): **to the Inbox** as Omega (race): Omega SA holds the delegated brand gTLD .omega.
+- OpenNIC (×1): not an answer: OpenNIC is an alternative root project, and its TLDs are not in the DNS root zone.
+- OpenWrt (×1): not an answer: OpenWrt is a Linux router firmware project, not a top-level domain.
+- Operator (×1): not an answer: No delegated TLD named .operator exists in the DNS root.
+- Oracle (×1): **to the Inbox** as Oracle (leak): Oracle operates the delegated brand gTLD .oracle.
+- Orange (×1): **to the Inbox** as Orange (npe): Orange S.A. operates the delegated brand gTLD .orange.
+- Origins (×1): **to the Inbox** as Origins (race): Origins, the Estée Lauder skincare brand, holds the delegated gTLD .origins.
+- Osaka (×1): **to the Inbox** as Osaka (race): Osaka is a delegated geographic gTLD, .osaka, in the DNS root.
+- Otsuka Pharmaceutical (×1): **to the Inbox** as Otsuka Pharmaceutical (heisenbug): Otsuka holds the delegated brand gTLD .otsuka.
+- PCCW (×1): **to the Inbox** as PCCW (heisenbug): PCCW Limited operates the delegated brand gTLD .pccw.
+- PVH (×1): **to the Inbox** as PVH (heisenbug): PVH Corp. operates the delegated brand gTLD .pvh.
+- Panasonic (×1): **to the Inbox** as Panasonic (leak): Panasonic operates the delegated brand gTLD .panasonic.
+- Persian (×1): not an answer: Language name, not a TLD; the Iranian ccTLD is .ir.
+- Pfizer (×1): not an answer: Company name, not a TLD I can confirm exists in the root zone.
+- Philips (×1): **to the Inbox** as philips (race): Brand gTLD .philips is delegated in the DNS root zone.
+- Piaget (×1): not an answer: Watchmaker name, not a TLD I can confirm exists.
+- Pictet (×1): not an answer: Bank name, not a TLD I can confirm exists.
+- Ping (×1): not an answer: Network utility name, not a TLD.
+- Pioneer Corporation (×1): not an answer: Company name, not a TLD I can confirm exists.
+- PlayStation (×1): not an answer: Sony product brand, not a TLD I can confirm exists.
+- Podcast (×1): not an answer: Common word; I am unsure whether a .podcast TLD is delegated, so not marked as a member.
+- Pricing (×1): not an answer: Common word; I am unsure whether a .pricing TLD is delegated.
+- Progressive Corporation (×1): not an answer: Insurer name, not a TLD I can confirm exists.
+- Proposed (×1): not an answer: Status label from IANA registry processes, not a TLD.
+- Prudential Financial (×1): not an answer: Company name, not a TLD I can confirm exists.
+- Pseudo-top-level domain (×1): not an answer: A category of reserved names (RFC 6761), not an actual TLD in the root zone.
+- Public Suffix List (×1): not an answer: A list of suffixes maintained by Mozilla, not a TLD.
+- QVC (×1): not an answer: Shopping network name, not a TLD I can confirm exists.
+- Quebec (×1): **to the Inbox** as quebec (race): Geographic gTLD .quebec is delegated in the DNS root zone.
+- RWE (×1): not an answer: Energy company initials, not a TLD I can confirm exists.
+- Registry Agreements (×1): not an answer: ICANN contract documents, not a TLD.
+- Reliance Industries (×1): not an answer: Company name, not a TLD I can confirm exists.
+- Reserved (×1): not an answer: Status label for names held back from registration, not a TLD.
+- Ricoh (×1): **to the Inbox** as ricoh (heisenbug): Brand gTLD .ricoh is delegated in the DNS root zone.
+- Robert Bosch GmbH (×1): **to the Inbox** as bosch (race): Brand gTLD .bosch is delegated for Robert Bosch GmbH.
+- Rogers Communications (×1): **to the Inbox** as rogers (race): Brand gTLD .rogers is delegated for Rogers Communications.
+- Russian (×1): not an answer: Language adjective, not a TLD; Russia's ccTLD is .ru.
+- S. C. Johnson & Son (×1): not an answer: A company name, not a top-level domain.
+- SAP (×1): not an answer: A company name, and I know of no SAP TLD in the root zone.
+- SCOR (×1): not an answer: I know of no SCOR TLD in the root zone.
+- SEAT (×1): **to the Inbox** as .seat (race): A brand gTLD delegated to SEAT S.A.
+- SES (×1): not an answer: I am unsure whether an SES TLD exists in the root zone.
+- SFR (×1): **to the Inbox** as .sfr (race): A French telecom gTLD delegated to Société Française du Radiotéléphone.
+- SLD (×1): not an answer: An abbreviation for second-level domain, not a TLD.
+- SNCF (×1): **to the Inbox** as .sncf (race): A French railway brand gTLD for SNCF.
+- Saint-Gobain (×1): not an answer: A company name, and I know of no Saint-Gobain TLD.
+- Samsung (×1): **to the Inbox** as .samsung (leak): A brand gTLD delegated to Samsung.
+- Sandvik (×1): **to the Inbox** as .sandvik (heisenbug): A brand gTLD delegated to Sandvik AB.
+- Sandvik Coromant (×1): not an answer: A Sandvik subsidiary name, not a TLD string.
+- Sanofi (×1): **to the Inbox** as .sanofi (heisenbug): A brand gTLD delegated to Sanofi.
+- Saudi Telecom Company (×1): not an answer: A company name; its TLD is .stc, which the guess does not name.
+- Schaeffler Technologies (×1): not an answer: A company name, not a TLD string.
+- Second-level domain (×1): not an answer: A type of domain name, not a top-level domain.
+- Seek (×1): not an answer: A job-site name, and I know of no Seek TLD.
+- Seven West Media (×1): not an answer: A media company name, not a TLD.
+- Sharp Corporation (×1): not an answer: A company name, not a TLD string.
+- Shaw Cablesystems G.P (×1): not an answer: A company name, and I know of no matching TLD.
+- Shell (×1): **to the Inbox** as .shell (race): A brand gTLD delegated to Shell.
+- Siam Commercial Bank (×1): not an answer: A bank name; its TLD is .scb, which the guess does not name.
+- Simplified (×1): not an answer: An ordinary adjective, not a TLD.
+- Skype (×1): not an answer: A software product, and I know of no Skype TLD.
+- Smart Communications (×1): not an answer: A company name, and I am unsure of any matching TLD.
+- SoftBank (×1): not an answer: Company name, not a DNS root-zone TLD.
+- Sohu (×1): not an answer: Company name, not a DNS root-zone TLD.
+- Sony (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- Sponsored (×1): not an answer: A category of TLD, not a TLD itself.
+- Stada Arzneimittel (×1): not an answer: Pharmaceutical company name, not a TLD.
+- Staples (×1): not an answer: Retailer name; not confidently a delegated TLD.
+- StarHub (×1): not an answer: Telecom company name, not a TLD.
+- State Bank of India (×1): not an answer: Bank name; its TLD is .sbi, not this string.
+- Statoil (×1): not an answer: Former company name; not a delegated TLD.
+- Stellantis (×1): not an answer: Automaker name, not a TLD.
+- Suzuki (×1): **to the Inbox** as Suzuki (race): Brand gTLD .suzuki delegated to Suzuki Motor Corporation in the root zone.
+- Svenska Cellulosa (×1): not an answer: Company name, not a TLD.
+- Swiftcover (×1): not an answer: Insurance brand name; not a known TLD.
+- TDK (×1): not an answer: Electronics company; not confidently a delegated TLD.
+- TON (×1): not an answer: Blockchain name; not a delegated TLD.
+- TUI (×1): not an answer: Travel company; not confidently a delegated TLD.
+- Taipei (×1): **to the Inbox** as Taipei (race): City gTLD .taipei delegated in the root zone.
+- Taobao (×1): not an answer: Alibaba marketplace name, not a TLD.
+- Target (×1): not an answer: Retailer name; not confidently a delegated TLD.
+- Tatar (×1): **to the Inbox** as Tatar (race): Regional gTLD .tatar delegated in the root zone for Tatar culture/community.
+- Tatarstan (×1): not an answer: Region name; not confidently a delegated TLD.
+- Technical (×1): not an answer: Ordinary word, not a delegated TLD.
+- TelecityGroup (×1): not an answer: Data-centre company name, not a TLD.
+- Telefónica (×1): not an answer: Telecom company name; not a delegated TLD.
+- Telefônica Brasil (×1): not an answer: Telecom company name, not a TLD.
+- Telegram (×1): not an answer: Telegram is a messaging app with no delegated TLD in the DNS root zone.
+- Temasek Holdings (×1): not an answer: Temasek Holdings is a company, not a top-level domain.
+- Teva Pharmaceuticals (×1): not an answer: Teva Pharmaceuticals is a company, not a top-level domain.
+- Thai (×1): not an answer: Thai names a language and people; the Thailand TLD is .th, not Thai.
+- The Travelers Companies (×1): not an answer: The Travelers Companies is an insurer, not a top-level domain.
+- The Weather Company (×1): not an answer: The Weather Company is the operator associated with .weather, but the guess names a company rather than a TLD.
+- Top-level domain (×1): not an answer: This is the general category itself, not an instance of a top-level domain.
+- Toray Industries (×1): not an answer: Toray Industries is a company, not a top-level domain.
+- Toshiba (×1): not an answer: Toshiba is a company with no TLD in the DNS root zone.
+- Total (×1): not an answer: Total is not a top-level domain in the DNS root zone.
+- Toyota (×1): **to the Inbox** as .toyota (race): Toyota operates the brand gTLD .toyota, delegated in the DNS root zone.
+- Traditional (×1): not an answer: Traditional is an adjective and not a top-level domain.
+- Tyrol (×1): **to the Inbox** as .tirol (heisenbug): Tyrol's German name Tirol is a geographic gTLD (.tirol) in the DNS root zone.
+- UBS (×1): **to the Inbox** as .ubs (race): UBS operates the brand gTLD .ubs, delegated in the DNS root zone.
+- United Parcel Service (×1): not an answer: United Parcel Service is a company, and no TLD for it is known in the root zone.
+- VeriSign (×1): not an answer: VeriSign is a company that operates TLDs such as .com, not a TLD itself.
+- Verisign (×1): not an answer: Verisign is a company that operates TLDs such as .com, not a TLD itself.
+- Vienna (×1): not an answer: Vienna is a city; its TLD is .wien, not Vienna.
+- Vienna Insurance Group (×1): not an answer: Vienna Insurance Group is an insurer, not a top-level domain.
+- Viking River Cruises (×1): not an answer: Viking River Cruises is a company, not a top-level domain.
+- Visa (×1): not an answer: I am not confident a .visa TLD is delegated in the DNS root zone, so I judge it unsure.
+- Vistaprint (×1): not an answer: Vistaprint is a company, not a top-level domain.
+- Volvo (×1): **to the Inbox** as .volvo (race): Volvo operates the brand gTLD .volvo, delegated in the DNS root zone.
+- Walmart (×1): **to the Inbox** as .walmart (race): Walmart operates the brand gTLD .walmart, delegated in the DNS root zone.
+- Weir (×1): not an answer: Weir is a company or surname, and no TLD for it is known in the root zone.
+- Welsh (×1): not an answer: No Welsh TLD exists in the root zone; .wales is a second-level-style sponsored name, not a standalone match here.
+- Windows (×1): not an answer: No .windows TLD is in the DNS root zone.
+- Xbox (×1): **to the Inbox** as Xbox (race): Microsoft's brand gTLD .xbox was delegated to the root zone.
+- Yahoo! (×1): not an answer: No .yahoo TLD is delegated in the DNS root zone.
+- Yandex (×1): not an answer: No .yandex TLD is in the DNS root zone.
+- Yodobashi Camera (×1): not an answer: No .yodobashi TLD is in the DNS root zone.
+- Zappos (×1): not an answer: No .zappos TLD is in the DNS root zone.
+- Zara (×1): not an answer: No .zara TLD is in the DNS root zone.
+- Zippo (×1): not an answer: No .zippo TLD is in the DNS root zone.
+- Zurich (×1): **to the Inbox** as Zurich (race): The .zurich brand gTLD (Zurich Insurance) is delegated in the DNS root zone.
+- aaa (×1): **to the Inbox** as AAA (leak): The .aaa gTLD for the American Automobile Association is delegated in the DNS root zone.
+- aarp (×1): already added to the Inbox earlier in this run: The .aarp gTLD for AARP is delegated in the DNS root zone.
+- abarth (×1): **to the Inbox** as Abarth (heisenbug): The .abarth brand gTLD for the Fiat performance car marque is delegated in the DNS root zone.
+- abb (×1): already added to the Inbox earlier in this run: The .abb brand gTLD for ABB Ltd is delegated in the DNS root zone.
+- abbott (×1): already added to the Inbox earlier in this run: The .abbott brand gTLD for Abbott Laboratories is delegated in the DNS root zone.
+- abbvie (×1): already added to the Inbox earlier in this run: The .abbvie brand gTLD for AbbVie is delegated in the DNS root zone.
+- abc (×1): **to the Inbox** as ABC (leak): The .abc gTLD for the American Broadcasting Company is delegated in the DNS root zone.
+- able (×1): not an answer: Unsure whether .able is delegated in the DNS root zone, so not marked as a member.
+- abogado (×1): **to the Inbox** as Abogado (heisenbug): The .abogado generic gTLD (Spanish for lawyer) is delegated in the DNS root zone.
+- abudhabi (×1): **to the Inbox** as Abu Dhabi (race): The .abudhabi gTLD for the Abu Dhabi government's domain registry is delegated in the DNS root zone.
+- academy (×1): already added to the Inbox earlier in this run: The .academy generic gTLD is delegated in the DNS root zone.
+- accenture (×1): already added to the Inbox earlier in this run: The .accenture brand gTLD for Accenture is delegated in the DNS root zone.
+- accountant (×1): **to the Inbox** as Accountant (race): The .accountant generic gTLD is delegated in the DNS root zone.
+- aco (×1): not an answer: Unsure whether .aco is delegated in the DNS root zone, so not marked as a member.
+- active (×1): not an answer: Unsure whether .active is delegated in the DNS root zone, so not marked as a member.
+- actor (×1): **to the Inbox** as .actor (race): A delegated gTLD operated by Donuts, in the DNS root zone.
+- adac (×1): **to the Inbox** as .adac (heisenbug): A delegated brand gTLD for the German automobile club ADAC.
+- ads (×1): not an answer: Unsure whether .ads is delegated in the root zone.
+- adult (×1): **to the Inbox** as .adult (leak): A delegated gTLD operated by ICM Registry, in the DNS root zone.
+- aeg (×1): not an answer: Not a TLD I can confirm exists in the DNS root zone.
+- aetna (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the insurer Aetna.
+- afamilycompany (×1): **to the Inbox** as .afamilycompany (heisenbug): A delegated brand gTLD for the insurer Aflac.
+- afl (×1): **to the Inbox** as .afl (heisenbug): A delegated gTLD for the Australian Football League.
+- agakhan (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the Aga Khan network.
+- agency (×1): **to the Inbox** as .agency (race): A delegated generic gTLD operated by Donuts, in the DNS root zone.
+- agt (×1): not an answer: Not a TLD I can confirm exists in the DNS root zone.
+- aig (×1): **to the Inbox** as .aig (heisenbug): A delegated brand gTLD for American International Group.
+- aigo (×1): not an answer: Not a TLD; it is a brand name for a Chinese electronics maker.
+- airbus (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the aerospace company Airbus.
+- airforce (×1): **to the Inbox** as .airforce (race): A delegated generic gTLD operated by Donuts, in the DNS root zone.
+- airtel (×1): **to the Inbox** as .airtel (heisenbug): A delegated brand gTLD for the telecom company Airtel.
+- akdn (×1): **to the Inbox** as .akdn (heisenbug): A delegated brand gTLD for the Aga Khan Development Network.
+- alfaromeo (×1): **to the Inbox** as .alfaromeo (heisenbug): A delegated brand gTLD for the car maker Alfa Romeo.
+- alibaba (×1): not an answer: Unsure whether .alibaba is delegated in the root zone.
+- alipay (×1): not an answer: Unsure whether .alipay is delegated in the root zone.
+- allfinanz (×1): not an answer: Unsure whether .allfinanz is delegated in the root zone.
+- allstate (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the insurer Allstate.
+- ally (×1): **to the Inbox** as .ally (heisenbug): A delegated brand gTLD for the bank Ally Financial.
+- alsace (×1): already added to the Inbox earlier in this run: A delegated geographic gTLD for the Alsace region.
+- alstom (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the rail company Alstom.
+- alt (×1): not an answer: Reserved as a special-use name for alternative roots, not delegated in the DNS root zone.
+- alternative DNS root (×1): not an answer: A phrase describing a concept, not a top-level domain.
+- alternative DNS roots (×1): not an answer: A phrase describing a concept, not a top-level domain.
+- americanexpress (×1): already added to the Inbox earlier in this run: A delegated brand gTLD operated by American Express.
+- americanfamily (×1): **to the Inbox** as americanfamily (heisenbug): A delegated brand gTLD for American Family Insurance.
+- amex (×1): not an answer: Not a delegated TLD; American Express uses .americanexpress.
+- amfam (×1): not an answer: Not a delegated TLD; American Family uses .americanfamily.
+- amica (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- amsterdam (×1): already added to the Inbox earlier in this run: A delegated gTLD run by the City of Amsterdam.
+- analytics (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- android (×1): not an answer: Applied for by Google but not confidently delegated to the root zone.
+- anquan (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- anz (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- aol (×1): already added to the Inbox earlier in this run: A delegated gTLD operated by AOL.
+- apartments (×1): **to the Inbox** as apartments (leak): A delegated gTLD in the root zone.
+- apple (×1): **to the Inbox** as apple (leak): A delegated brand gTLD operated by Apple.
+- aquarelle (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- arab (×1): **to the Inbox** as arab (race): A delegated gTLD for the League of Arab States.
+- aramco (×1): **to the Inbox** as aramco (heisenbug): A delegated brand gTLD operated by Saudi Aramco.
+- archi (×1): **to the Inbox** as archi (heisenbug): A delegated gTLD for architecture-related sites.
+- army (×1): **to the Inbox** as army (race): A delegated gTLD in the root zone.
+- arte (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- asda (×1): not an answer: Not a known delegated TLD in the root zone.
+- associates (×1): **to the Inbox** as associates (heisenbug): A delegated gTLD in the root zone.
+- athleta (×1): **to the Inbox** as athleta (heisenbug): A delegated brand gTLD for the Athleta brand.
+- attorney (×1): **to the Inbox** as attorney (race): Delegated generic gTLD .attorney, one of the 2016-era new gTLDs.
+- auction (×1): **to the Inbox** as auction (race): Delegated generic gTLD .auction.
+- audi (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .audi operated by Audi AG.
+- audible (×1): not an answer: Unsure whether .audible was ever delegated, so not counted.
+- audio (×1): **to the Inbox** as audio (leak): Delegated generic gTLD .audio.
+- auspost (×1): **to the Inbox** as auspost (heisenbug): Delegated brand gTLD .auspost operated by Australia Post.
+- author (×1): **to the Inbox** as author (race): Delegated brand gTLD .author operated by Amazon.
+- auto (×1): **to the Inbox** as auto (leak): Delegated generic gTLD .auto.
+- autos (×1): **to the Inbox** as autos (race): Delegated generic gTLD .autos.
+- avianca (×1): **to the Inbox** as avianca (heisenbug): Delegated brand gTLD .avianca operated by Avianca airline.
+- aws (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .aws operated by Amazon Web Services.
+- axa (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .axa operated by the AXA insurance group.
+- azure (×1): **to the Inbox** as azure (race): Delegated brand gTLD .azure operated by Microsoft.
+- baby (×1): **to the Inbox** as baby (race): Delegated generic gTLD .baby.
+- baidu (×1): not an answer: Unsure whether .baidu was ever delegated, so not counted.
+- banamex (×1): not an answer: Unsure whether .banamex was ever delegated, so not counted.
+- bananarepublic (×1): not an answer: Unsure whether .bananarepublic was ever delegated, so not counted.
+- band (×1): **to the Inbox** as band (race): Delegated generic gTLD .band.
+- barcelona (×1): already added to the Inbox earlier in this run: Delegated geographic gTLD .barcelona for the city.
+- barclaycard (×1): **to the Inbox** as barclaycard (heisenbug): Delegated brand gTLD .barclaycard operated by Barclaycard.
+- barclays (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .barclays operated by Barclays bank.
+- barefoot (×1): **to the Inbox** as barefoot (heisenbug): Delegated generic gTLD .barefoot.
+- bargains (×1): **to the Inbox** as bargains (race): Delegated generic gTLD .bargains.
+- baseball (×1): **to the Inbox** as baseball (race): Delegated generic gTLD .baseball.
+- basketball (×1): **to the Inbox** as basketball (race): Delegated generic gTLD .basketball.
+- bauhaus (×1): **to the Inbox** as bauhaus (heisenbug): Delegated brand-style gTLD for the Bauhaus name, listed in the root zone.
+- bayern (×1): **to the Inbox** as bayern (heisenbug): Delegated gTLD for Bayern/Bavaria in the root zone.
+- bazaar (×1): not an answer: Unsure whether a .bazaar gTLD is delegated, so not counted.
+- bbc (×1): already added to the Inbox earlier in this run: Delegated gTLD operated by the BBC.
+- bbt (×1): not an answer: Unsure whether .bbt is delegated in the root zone.
+- bbva (×1): **to the Inbox** as bbva (heisenbug): Delegated brand gTLD for the BBVA bank.
+- bcg (×1): **to the Inbox** as bcg (heisenbug): Delegated brand gTLD for Boston Consulting Group.
+- bcn (×1): not an answer: No delegated .bcn gTLD is known; Barcelona uses .barcelona.
+- beats (×1): **to the Inbox** as beats (heisenbug): Delegated brand gTLD for Beats (Apple).
+- beauty (×1): **to the Inbox** as beauty (race): Delegated generic gTLD in the root zone.
+- beer (×1): **to the Inbox** as beer (race): Delegated generic gTLD in the root zone.
+- bentley (×1): **to the Inbox** as bentley (heisenbug): Delegated brand gTLD for Bentley Motors.
+- best (×1): **to the Inbox** as best (race): Delegated generic gTLD in the root zone.
+- bestbuy (×1): not an answer: No delegated .bestbuy gTLD is known.
+- bet (×1): **to the Inbox** as bet (race): Delegated generic gTLD in the root zone.
+- bharti (×1): **to the Inbox** as bharti (heisenbug): Delegated brand gTLD for Bharti Enterprises.
+- bid (×1): **to the Inbox** as bid (race): Delegated generic gTLD in the root zone.
+- bike (×1): **to the Inbox** as bike (race): Delegated generic gTLD in the root zone.
+- bing (×1): not an answer: No .bing gTLD exists; Microsoft does not hold one.
+- bingo (×1): **to the Inbox** as bingo (race): Delegated generic gTLD in the root zone.
+- bio (×1): **to the Inbox** as bio (race): Delegated generic gTLD in the root zone.
+- bit (×1): not an answer: .bit is an alternative namespace (Namecoin), not in the DNS root zone.
+- black (×1): **to the Inbox** as black (race): Delegated generic gTLD in the root zone.
+- blackfriday (×1): **to the Inbox** as blackfriday (heisenbug): Delegated generic gTLD in the root zone.
+- blanco (×1): not an answer: No delegated .blanco gTLD is known.
+- blockbuster (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- blockchain (×1): **to the Inbox** as .blockchain (leak): A gTLD delegated to the root zone in 2018 for blockchain use.
+- bloomberg (×1): already added to the Inbox earlier in this run: A gTLD delegated to Bloomberg in 2015.
+- blue (×1): not an answer: Not a delegated top-level domain that I can confirm.
+- bms (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- bmw (×1): already added to the Inbox earlier in this run: A gTLD delegated in 2014 to Bayerische Motoren Werke.
+- bnl (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- bnpparibas (×1): **to the Inbox** as .bnpparibas (heisenbug): A gTLD delegated in 2014 to BNP Paribas.
+- boats (×1): **to the Inbox** as .boats (race): A gTLD delegated in 2015 for boating-related use.
+- boehringer (×1): **to the Inbox** as .boehringer (heisenbug): A gTLD delegated in 2015 to Boehringer Ingelheim.
+- bofa (×1): not an answer: Not a delegated top-level domain that I can confirm.
+- bom (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- bond (×1): **to the Inbox** as .bond (race): A gTLD delegated in 2014.
+- boo (×1): **to the Inbox** as .boo (race): A gTLD delegated in 2014 to Charleston Road Registry.
+- book (×1): **to the Inbox** as .book (leak): A gTLD delegated in 2015 to Amazon.
+- booking (×1): **to the Inbox** as .booking (race): A gTLD delegated in 2015 to Booking.com.
+- boots (×1): **to the Inbox** as .boots (race): A gTLD delegated in 2015 to Boots (Alliance Boots).
+- bosch (×1): already added to the Inbox earlier in this run: A gTLD delegated in 2014 to Robert Bosch GmbH.
+- bostik (×1): **to the Inbox** as .bostik (heisenbug): A gTLD delegated in 2015 to Bostik.
+- boston (×1): already added to the Inbox earlier in this run: A gTLD delegated in 2015 for the city of Boston.
+- bot (×1): **to the Inbox** as .bot (race): A gTLD delegated in 2016 for bot and automation use.
+- boutique (×1): **to the Inbox** as .boutique (race): A gTLD delegated in 2016 for retail boutiques.
+- box (×1): **to the Inbox** as .box (leak): A gTLD delegated in 2016, used for file storage and boxes.
+- bradesco (×1): **to the Inbox** as .bradesco (heisenbug): A gTLD delegated in 2014 to Banco Bradesco.
+- bridgestone (×1): already added to the Inbox earlier in this run: A gTLD delegated in 2014 to Bridgestone.
+- broadway (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- broker (×1): **to the Inbox** as broker (race): Delegated gTLD .broker in the root zone.
+- brother (×1): **to the Inbox** as brother (race): Delegated gTLD .brother, used by Brother Industries.
+- budapest (×1): **to the Inbox** as budapest (race): Delegated gTLD .budapest in the root zone.
+- bugatti (×1): already added to the Inbox earlier in this run: Delegated gTLD .bugatti in the root zone.
+- build (×1): **to the Inbox** as build (leak): Delegated gTLD .build, operated by Google.
+- builders (×1): **to the Inbox** as builders (race): Delegated gTLD .builders in the root zone.
+- business (×1): **to the Inbox** as business (npe): Delegated gTLD .business, one of the most widely known new gTLDs.
+- buy (×1): **to the Inbox** as buy (leak): Delegated gTLD .buy in the root zone.
+- buzz (×1): **to the Inbox** as buzz (leak): Delegated gTLD .buzz in the root zone.
+- bv (×1): **to the Inbox** as bv (leak): Country-code TLD for Bouvet Island.
+- cab (×1): **to the Inbox** as cab (race): Delegated gTLD .cab in the root zone.
+- cafe (×1): **to the Inbox** as cafe (leak): Delegated gTLD .cafe in the root zone.
+- cal (×1): **to the Inbox** as cal (race): Delegated gTLD .cal in the root zone.
+- call (×1): **to the Inbox** as call (race): Delegated gTLD .call in the root zone.
+- calvinklein (×1): **to the Inbox** as calvinklein (heisenbug): Delegated brand gTLD .calvinklein, operated by Calvin Klein.
+- cam (×1): **to the Inbox** as cam (race): Delegated gTLD .cam in the root zone.
+- camera (×1): **to the Inbox** as camera (race): Delegated gTLD .camera in the root zone.
+- camp (×1): **to the Inbox** as camp (race): Delegated gTLD .camp in the root zone.
+- cancerresearch (×1): **to the Inbox** as cancerresearch (heisenbug): Delegated brand gTLD .cancerresearch, operated by Cancer Research UK.
+- canon (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .canon, operated by Canon Inc.
+- capetown (×1): **to the Inbox** as capetown (race): Delegated gTLD .capetown in the root zone.
+- capital (×1): **to the Inbox** as capital (race): Delegated gTLD .capital in the root zone.
+- capitalone (×1): not an answer: Not a delegated top-level domain in the DNS root zone, as far as I know.
+- car (×1): **to the Inbox** as car (leak): Delegated gTLD .car in the root zone.
+- caravan (×1): not an answer: No .caravan top-level domain exists in the DNS root zone.
+- cards (×1): not an answer: No .cards top-level domain exists in the DNS root zone.
+- care (×1): **to the Inbox** as .care (race): A generic TLD delegated in the DNS root zone.
+- career (×1): **to the Inbox** as .career (race): A generic TLD delegated in the DNS root zone.
+- careers (×1): **to the Inbox** as .careers (race): A generic TLD delegated in the DNS root zone.
+- cars (×1): **to the Inbox** as .cars (race): A generic TLD delegated in the DNS root zone.
+- cartier (×1): **to the Inbox** as .cartier (race): A brand TLD delegated for Richemont's Cartier.
+- casa (×1): **to the Inbox** as .casa (race): A generic TLD delegated in the DNS root zone.
+- case (×1): **to the Inbox** as .case (race): A generic TLD delegated in the DNS root zone.
+- caseih (×1): **to the Inbox** as .caseih (heisenbug): A brand TLD delegated for CNH Industrial's Case IH.
+- cash (×1): **to the Inbox** as .cash (race): A generic TLD delegated in the DNS root zone.
+- casino (×1): **to the Inbox** as .casino (leak): A generic TLD delegated in the DNS root zone.
+- catering (×1): **to the Inbox** as .catering (race): A generic TLD delegated in the DNS root zone.
+- catholic (×1): already added to the Inbox earlier in this run: A community TLD delegated in the DNS root zone.
+- cba (×1): not an answer: No .cba top-level domain is known in the DNS root zone.
+- cbn (×1): not an answer: No .cbn top-level domain is known in the DNS root zone.
+- cbre (×1): **to the Inbox** as .cbre (heisenbug): A brand TLD delegated for CBRE.
+- cbs (×1): already added to the Inbox earlier in this run: A brand TLD delegated for CBS.
+- ceb (×1): not an answer: No .ceb top-level domain is known in the DNS root zone.
+- center (×1): **to the Inbox** as .center (race): A generic TLD delegated in the DNS root zone.
+- ceo (×1): **to the Inbox** as .ceo (leak): A generic TLD delegated in the DNS root zone.
+- cern (×1): already added to the Inbox earlier in this run: A brand TLD delegated for CERN.
+- cfa (×1): not an answer: No .cfa top-level domain is known in the DNS root zone.
+- cfd (×1): not an answer: Unsure whether .cfd is in the DNS root zone, so marked false.
+- chanel (×1): already added to the Inbox earlier in this run: A brand TLD delegated for Chanel.
+- channel (×1): **to the Inbox** as .channel (race): Generic gTLD delegated to the DNS root in 2013 and still active.
+- charity (×1): **to the Inbox** as .charity (heisenbug): Generic gTLD delegated to the DNS root around 2015 for charitable organizations.
+- chase (×1): **to the Inbox** as .chase (race): Brand gTLD delegated to the DNS root for JPMorgan Chase.
+- chat (×1): **to the Inbox** as .chat (race): Generic gTLD delegated to the DNS root around 2015.
+- cheap (×1): **to the Inbox** as .cheap (heisenbug): Generic gTLD delegated to the DNS root around 2014.
+- chintai (×1): **to the Inbox** as .chintai (heisenbug): Japanese-focused gTLD delegated to the DNS root for real estate.
+- chloe (×1): not an answer: No delegated .chloe TLD is known in the DNS root zone.
+- christmas (×1): **to the Inbox** as .christmas (leak): Generic gTLD delegated to the DNS root around 2014.
+- chrome (×1): already added to the Inbox earlier in this run: Brand gTLD delegated to the DNS root for Google's Chrome browser.
+- chrysler (×1): not an answer: No delegated .chrysler TLD is known in the DNS root zone.
+- church (×1): **to the Inbox** as .church (race): Generic gTLD delegated to the DNS root around 2014.
+- cipriani (×1): not an answer: No delegated .cipriani TLD is known in the DNS root zone.
+- circle (×1): **to the Inbox** as .circle (race): Generic gTLD delegated to the DNS root around 2015.
+- cisco (×1): **to the Inbox** as .cisco (heisenbug): Brand gTLD delegated to the DNS root for Cisco Systems.
+- citadel (×1): not an answer: No delegated .citadel TLD is known in the DNS root zone.
+- citi (×1): **to the Inbox** as .citi (heisenbug): Brand gTLD delegated to the DNS root for Citigroup.
+- citic (×1): not an answer: Not confident that a .citic TLD is delegated in the DNS root zone, so treated as not a member.
+- city (×1): **to the Inbox** as .city (leak): Generic gTLD delegated to the DNS root around 2014.
+- cityeats (×1): not an answer: No delegated .cityeats TLD is known in the DNS root zone.
+- claims (×1): **to the Inbox** as .claims (heisenbug): Generic gTLD delegated to the DNS root around 2014.
+- cleaning (×1): **to the Inbox** as .cleaning (heisenbug): Generic gTLD delegated to the DNS root around 2014.
+- click (×1): **to the Inbox** as .click (race): Generic gTLD delegated to the DNS root around 2015.
+- clinic (×1): **to the Inbox** as .clinic (heisenbug): Generic gTLD delegated to the DNS root for healthcare providers.
+- clinique (×1): not an answer: No delegated .clinique TLD is known in the DNS root zone.
+- clothing (×1): **to the Inbox** as .clothing (heisenbug): Generic gTLD delegated to the DNS root around 2013 to 2015.
+- clubmed (×1): not an answer: Club Med is a brand, but .clubmed is not a delegated TLD in the root zone.
+- coach (×1): **to the Inbox** as .coach (leak): A generic TLD delegated to the DNS root zone in 2016.
+- codes (×1): **to the Inbox** as .codes (race): A generic TLD in the DNS root zone, delegated in 2016.
+- coffee (×1): **to the Inbox** as .coffee (leak): A generic TLD in the DNS root zone, delegated in 2014.
+- cologne (×1): **to the Inbox** as .cologne (race): A generic TLD in the DNS root zone, delegated in 2014.
+- comcast (×1): **to the Inbox** as .comcast (race): A brand TLD operated by Comcast and delegated in the DNS root zone.
+- commbank (×1): **to the Inbox** as .commbank (heisenbug): A brand TLD operated by the Commonwealth Bank of Australia and delegated in the root zone.
+- community (×1): **to the Inbox** as .community (leak): A generic TLD in the DNS root zone, delegated in 2014.
+- company (×1): **to the Inbox** as .company (leak): A generic TLD in the DNS root zone, delegated in 2015.
+- compare (×1): **to the Inbox** as .compare (heisenbug): A generic TLD in the DNS root zone, delegated in 2015.
+- computer (×1): **to the Inbox** as .computer (leak): A generic TLD in the DNS root zone, delegated in 2015.
+- comsec (×1): not an answer: No such TLD exists in the DNS root zone.
+- condos (×1): **to the Inbox** as .condos (heisenbug): A generic TLD in the DNS root zone, delegated in 2015.
+- construction (×1): **to the Inbox** as .construction (leak): A generic TLD in the DNS root zone, delegated in 2016.
+- consulting (×1): **to the Inbox** as .consulting (race): A generic TLD in the DNS root zone, delegated in 2015.
+- contact (×1): **to the Inbox** as .contact (race): A generic TLD in the DNS root zone, delegated in 2015.
+- contractors (×1): **to the Inbox** as .contractors (race): A generic TLD in the DNS root zone, delegated in 2016.
+- cooking (×1): **to the Inbox** as .cooking (race): A generic TLD in the DNS root zone, delegated in 2016.
+- cookingchannel (×1): **to the Inbox** as .cookingchannel (heisenbug): A brand TLD operated by Scripps Networks and delegated in the root zone.
+- cool (×1): **to the Inbox** as .cool (race): A generic TLD in the DNS root zone, delegated in 2015.
+- corp (×1): not an answer: Reserved for private use and not delegated in the DNS root zone.
+- corsica (×1): **to the Inbox** as .corsica (heisenbug): A geographic TLD for Corsica delegated in the DNS root zone.
+- country (×1): **to the Inbox** as .country (heisenbug): A generic TLD in the DNS root zone, delegated in 2015.
+- coupon (×1): **to the Inbox** as .coupon (heisenbug): A generic TLD in the DNS root zone, delegated in 2015.
+- coupons (×1): **to the Inbox** as .coupons (race): A generic TLD in the DNS root zone, delegated in 2015.
+- courses (×1): not an answer: No .courses TLD exists in the DNS root zone.
+- cpa (×1): **to the Inbox** as .cpa (heisenbug): A delegated gTLD operated for the accounting profession.
+- credit (×1): not an answer: I am not aware of a delegated .credit TLD, so I am unsure and marking it false.
+- creditcard (×1): not an answer: Not a TLD; it is a payment instrument.
+- creditunion (×1): **to the Inbox** as .creditunion (heisenbug): A delegated gTLD for credit unions.
+- cricket (×1): **to the Inbox** as .cricket (heisenbug): A delegated gTLD for the sport of cricket.
+- crown (×1): **to the Inbox** as .crown (heisenbug): A delegated gTLD from the 2012 application round.
+- crs (×1): not an answer: I am not aware of a delegated .crs TLD, so I am marking it false.
+- cruise (×1): **to the Inbox** as .cruise (race): A delegated gTLD for cruise travel.
+- cruises (×1): not an answer: The delegated gTLD is .cruise (singular), not .cruises.
+- crypto (×1): not an answer: I am unsure whether .crypto is delegated in the root zone, so I am marking it false.
+- csc (×1): not an answer: I am not aware of a delegated .csc TLD.
+- cuisinella (×1): not an answer: I am unsure whether this brand name was delegated as a TLD, so I am marking it false.
+- dabur (×1): not an answer: I am unsure whether this brand name was delegated as a TLD, so I am marking it false.
+- dad (×1): **to the Inbox** as .dad (race): A delegated gTLD from the 2012 application round.
+- dance (×1): **to the Inbox** as .dance (race): A delegated gTLD from the 2012 application round.
+- data (×1): **to the Inbox** as .data (race): A delegated gTLD from the 2012 application round.
+- date (×1): **to the Inbox** as .date (race): A delegated gTLD from the 2012 application round.
+- dating (×1): **to the Inbox** as .dating (race): A delegated gTLD from the 2012 application round.
+- datsun (×1): not an answer: I am unsure whether this brand name was delegated as a TLD, so I am marking it false.
+- day (×1): **to the Inbox** as .day (race): A delegated gTLD from the 2012 application round.
+- dclk (×1): **to the Inbox** as .dclk (heisenbug): A delegated brand TLD operated by Google for DoubleClick.
+- dds (×1): not an answer: I am not aware of a delegated .dds TLD.
+- deal (×1): **to the Inbox** as .deal (race): A delegated gTLD from the 2012 application round.
+- dealer (×1): **to the Inbox** as .dealer (race): A delegated gTLD from the 2012 application round.
+- deals (×1): **to the Inbox** as .deals (race): A Donuts-operated generic TLD delegated in the 2010s.
+- degree (×1): **to the Inbox** as .degree (race): A generic TLD delegated in the 2010s.
+- delivery (×1): **to the Inbox** as .delivery (race): A generic TLD delegated in the 2010s.
+- dell (×1): already added to the Inbox earlier in this run: A brand TLD operated by Dell and delegated in the 2010s.
+- deloitte (×1): **to the Inbox** as .deloitte (race): A brand TLD operated by Deloitte.
+- delta (×1): **to the Inbox** as .delta (race): A brand TLD operated by Delta Air Lines.
+- democrat (×1): **to the Inbox** as .democrat (race): A generic TLD delegated in the 2010s.
+- dental (×1): **to the Inbox** as .dental (race): A generic TLD delegated in the 2010s.
+- dentist (×1): **to the Inbox** as .dentist (race): A generic TLD delegated in the 2010s.
+- dhl (×1): **to the Inbox** as .dhl (race): A brand TLD operated by DHL.
+- diamonds (×1): **to the Inbox** as .diamonds (race): A generic TLD delegated in the 2010s.
+- diet (×1): **to the Inbox** as .diet (race): A generic TLD delegated in the 2010s.
+- digital (×1): **to the Inbox** as .digital (leak): A generic TLD delegated in the 2010s, more widely known than most gTLDs.
+- direct (×1): **to the Inbox** as .direct (race): A generic TLD delegated in the 2010s.
+- directory (×1): **to the Inbox** as .directory (race): A generic TLD delegated in the 2010s.
+- discount (×1): **to the Inbox** as .discount (race): A generic TLD delegated in the 2010s.
+- discover (×1): **to the Inbox** as .discover (race): A brand TLD operated by Discover Financial Services.
+- dish (×1): **to the Inbox** as .dish (race): A brand TLD operated by DISH Network.
+- diy (×1): **to the Inbox** as .diy (race): A generic TLD delegated in the 2010s.
+- dnp (×1): not an answer: Not confidently a delegated TLD in the DNS root zone.
+- docs (×1): **to the Inbox** as .docs (race): A brand TLD operated by Google.
+- doctor (×1): **to the Inbox** as .doctor (race): A generic TLD delegated in the 2010s.
+- dodge (×1): **to the Inbox** as .dodge (race): A brand TLD associated with Dodge (Stellantis).
+- dog (×1): **to the Inbox** as .dog (race): A generic TLD delegated in the 2010s.
+- doha (×1): **to the Inbox** as .doha (race): A city-named TLD for Doha, Qatar.
+- domains (×1): **to the Inbox** as .domains (race): A real gTLD delegated in the root zone since the 2013 new-gTLD round.
+- doosan (×1): not an answer: I am not sure a .doosan TLD is delegated in the root zone.
+- dot (×1): not an answer: I am not sure .dot is delegated in the root zone.
+- download (×1): **to the Inbox** as .download (race): A real gTLD delegated in the root zone.
+- drive (×1): **to the Inbox** as .drive (race): A real gTLD delegated in the root zone.
+- dtv (×1): not an answer: I am not certain .dtv is delegated in the root zone.
+- dubai (×1): already added to the Inbox earlier in this run: A real city gTLD delegated in the root zone.
+- duck (×1): not an answer: I am not sure .duck is delegated in the root zone.
+- dunlop (×1): not an answer: I am not sure .dunlop is delegated in the root zone.
+- duns (×1): not an answer: I know of no .duns TLD in the root zone.
+- dupont (×1): not an answer: I am not certain .dupont is delegated in the root zone.
+- durban (×1): not an answer: I am not sure .durban is delegated in the root zone.
+- dvag (×1): not an answer: I am not certain .dvag is delegated in the root zone.
+- dvr (×1): not an answer: I am not certain .dvr is delegated in the root zone.
+- eat (×1): **to the Inbox** as .eat (race): A real gTLD delegated in the root zone.
+- edeka (×1): **to the Inbox** as .edeka (heisenbug): A real brand gTLD for the German retailer EDEKA in the root zone.
+- eh (×1): not an answer: Not a TLD in the root zone.
+- email (×1): **to the Inbox** as .email (race): A real gTLD delegated in the root zone.
+- emerck (×1): not an answer: A misspelling; the Merck brand TLD is .merck, not .emerck.
+- energy (×1): **to the Inbox** as .energy (leak): A real gTLD delegated in the root zone.
+- eng (×1): not an answer: I am not certain .eng is delegated in the root zone.
+- engineer (×1): **to the Inbox** as .engineer (race): A real gTLD delegated in the root zone.
+- engineering (×1): **to the Inbox** as .engineering (race): A real gTLD delegated in the root zone.
+- enterprises (×1): **to the Inbox** as .enterprises (race): A real gTLD delegated in the root zone.
+- epost (×1): not an answer: I am not certain .epost is delegated in the root zone.
+- epson (×1): not an answer: Epson is a company, not a top-level domain.
+- equipment (×1): **to the Inbox** as .equipment (heisenbug): A delegated gTLD in the DNS root zone, though very few players would recall it.
+- ericsson (×1): not an answer: Ericsson is a company, not a top-level domain.
+- erni (×1): not an answer: Not a top-level domain in the DNS root zone.
+- esq (×1): **to the Inbox** as .esq (heisenbug): A delegated gTLD in the DNS root zone for lawyers, though very few players would recall it.
+- estate (×1): **to the Inbox** as .estate (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- esurance (×1): not an answer: Esurance is an insurance brand, not a top-level domain.
+- eth (×1): not an answer: Ethereum Name Service uses .eth, but it is not in the DNS root zone.
+- etisalat (×1): not an answer: Etisalat is a telecom company, and I am unsure it is a delegated top-level domain.
+- eurovision (×1): not an answer: Eurovision is a contest, and I am unsure it is a delegated top-level domain.
+- events (×1): **to the Inbox** as .events (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- everbank (×1): not an answer: EverBank is a bank, not a top-level domain.
+- example (×1): not an answer: .example is reserved by RFC 2606 and is not in the DNS root zone.
+- example.com (×1): not an answer: This is a second-level domain, which is out of scope.
+- exchange (×1): **to the Inbox** as .exchange (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- expert (×1): **to the Inbox** as .expert (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- exposed (×1): not an answer: Not a top-level domain I can confirm in the DNS root zone.
+- express (×1): **to the Inbox** as .express (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- extraspace (×1): not an answer: Extra Space Storage is a company, not a top-level domain.
+- fage (×1): not an answer: Fage is a yogurt brand, not a top-level domain.
+- fail (×1): not an answer: Not a top-level domain in the DNS root zone.
+- fairwinds (×1): not an answer: Not a top-level domain I can confirm in the DNS root zone.
+- faith (×1): **to the Inbox** as .faith (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- family (×1): **to the Inbox** as .family (leak): A delegated gTLD in the DNS root zone that some players might recall.
+- fan (×1): **to the Inbox** as .fan (race): A delegated gTLD in the DNS root zone, but rarely thought of.
+- fans (×1): not an answer: Not a delegated top-level domain.
+- farm (×1): **to the Inbox** as .farm (leak): Delegated gTLD in the DNS root zone since the 2015 new-gTLD round.
+- farmers (×1): **to the Inbox** as .farmers (heisenbug): Delegated gTLD, operated for Farmers Insurance.
+- fashion (×1): **to the Inbox** as .fashion (race): Delegated gTLD from the 2015 new-gTLD round.
+- fast (×1): not an answer: Unsure it is delegated in the root zone.
+- fedex (×1): **to the Inbox** as .fedex (heisenbug): Delegated brand gTLD operated by FedEx.
+- feedback (×1): **to the Inbox** as .feedback (race): Delegated gTLD from the 2014 new-gTLD round.
+- ferrari (×1): already added to the Inbox earlier in this run: Delegated brand gTLD operated by Ferrari.
+- ferrero (×1): not an answer: Unsure whether it is delegated in the root zone.
+- fiat (×1): **to the Inbox** as .fiat (race): Delegated brand gTLD operated by Fiat.
+- fidelity (×1): **to the Inbox** as .fidelity (heisenbug): Delegated brand gTLD operated by Fidelity Investments.
+- fido (×1): not an answer: Unsure whether it is delegated in the root zone.
+- film (×1): **to the Inbox** as .film (leak): Delegated gTLD from the 2015 new-gTLD round.
+- final (×1): not an answer: Unsure whether it is delegated in the root zone.
+- finance (×1): **to the Inbox** as .finance (leak): Delegated gTLD from the 2015 new-gTLD round.
+- financial (×1): **to the Inbox** as .financial (race): Delegated gTLD from the 2015 new-gTLD round.
+- fire (×1): **to the Inbox** as .fire (race): Delegated gTLD from the 2015 new-gTLD round.
+- firestone (×1): **to the Inbox** as .firestone (heisenbug): Delegated brand gTLD operated by Bridgestone.
+- firmdale (×1): not an answer: Unsure whether it is delegated in the root zone.
+- fish (×1): not an answer: Unsure whether it is delegated in the root zone.
+- fishing (×1): **to the Inbox** as .fishing (race): Delegated gTLD from the 2015 new-gTLD round.
+- fit (×1): **to the Inbox** as .fit (leak): Delegated gTLD from the 2015 new-gTLD round.
+- fitness (×1): **to the Inbox** as .fitness (race): Delegated gTLD from the 2015 new-gTLD round.
+- flickr (×1): **to the Inbox** as .flickr (heisenbug): Delegated brand gTLD operated by Yahoo for Flickr.
+- flights (×1): **to the Inbox** as .flights (race): Delegated gTLD from the 2015 new-gTLD round.
+- flir (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- florist (×1): **to the Inbox** as florist (leak): The .florist gTLD is delegated in the DNS root zone.
+- flowers (×1): **to the Inbox** as flowers (leak): The .flowers gTLD is delegated in the DNS root zone.
+- flsmidth (×1): **to the Inbox** as flsmidth (heisenbug): The .flsmidth brand gTLD for FLSmidth is delegated in the DNS root zone.
+- fly (×1): not an answer: No .fly top-level domain is delegated in the DNS root zone.
+- foo (×1): **to the Inbox** as foo (race): The .foo gTLD (Google) is delegated in the DNS root zone.
+- food (×1): **to the Inbox** as food (leak): The .food gTLD is delegated in the DNS root zone.
+- foodnetwork (×1): not an answer: Not confirmed as a delegated top-level domain in the DNS root zone.
+- football (×1): already added to the Inbox earlier in this run: The .football gTLD is delegated in the DNS root zone.
+- ford (×1): **to the Inbox** as ford (heisenbug): The .ford brand gTLD for Ford Motor Company is delegated in the DNS root zone.
+- forex (×1): not an answer: Not confirmed as a delegated top-level domain in the DNS root zone.
+- forsale (×1): **to the Inbox** as forsale (heisenbug): The .forsale gTLD is delegated in the DNS root zone.
+- forum (×1): **to the Inbox** as forum (leak): The .forum gTLD is delegated in the DNS root zone.
+- foundation (×1): **to the Inbox** as foundation (leak): The .foundation gTLD is delegated in the DNS root zone.
+- fox (×1): **to the Inbox** as fox (race): The .fox gTLD for Fox Networks is delegated in the DNS root zone.
+- free (×1): **to the Inbox** as free (race): The .free gTLD (Iliad/Free) is delegated in the DNS root zone.
+- fresenius (×1): **to the Inbox** as fresenius (heisenbug): The .fresenius brand gTLD for Fresenius SE is delegated in the DNS root zone.
+- frogans (×1): not an answer: Not confirmed as a delegated top-level domain in the DNS root zone.
+- frontdoor (×1): not an answer: Not confirmed as a delegated top-level domain in the DNS root zone.
+- frontier (×1): **to the Inbox** as frontier (heisenbug): The .frontier gTLD for Frontier Communications is delegated in the DNS root zone.
+- ftr (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- fujitsu (×1): **to the Inbox** as fujitsu (heisenbug): The .fujitsu brand gTLD is delegated in the DNS root zone.
+- fujixerox (×1): **to the Inbox** as fujixerox (heisenbug): The .fujixerox brand gTLD for Fuji Xerox is delegated in the DNS root zone.
+- fund (×1): **to the Inbox** as fund (leak): The .fund gTLD is delegated in the DNS root zone.
+- fur (×1): **to the Inbox** as fur (heisenbug): The .fur gTLD is delegated in the DNS root zone.
+- furniture (×1): not an answer: Not confirmed as a delegated gTLD, so treated as not a member when unsure.
+- futbol (×1): **to the Inbox** as .futbol (race): A delegated Spanish-language gTLD for football sites.
+- fyi (×1): **to the Inbox** as .fyi (leak): A delegated generic gTLD.
+- gallery (×1): **to the Inbox** as .gallery (race): A delegated generic gTLD.
+- gallo (×1): not an answer: Not a TLD; Gallo is a wine brand.
+- gallup (×1): not an answer: Not a TLD; Gallup is a polling company.
+- game (×1): **to the Inbox** as .game (race): A delegated generic gTLD.
+- games (×1): **to the Inbox** as .games (race): A delegated generic gTLD.
+- gap (×1): **to the Inbox** as .gap (heisenbug): A delegated brand gTLD operated by Gap Inc.
+- garden (×1): **to the Inbox** as .garden (race): A delegated generic gTLD.
+- gb (×1): not an answer: Reserved code for Great Britain but not delegated in the root; the UK uses .uk.
+- gbiz (×1): not an answer: Not confirmed as a delegated TLD, so treated as not a member.
+- gea (×1): not an answer: Not a known TLD; GEA is a company name.
+- genting (×1): **to the Inbox** as .genting (heisenbug): A delegated gTLD operated by Genting Berhad.
+- geo (×1): not an answer: Not a delegated TLD; the name was only proposed.
+- george (×1): not an answer: Not a known TLD.
+- ggee (×1): not an answer: Misspelling of nothing and not a TLD.
+- gift (×1): **to the Inbox** as .gift (race): A delegated generic gTLD.
+- gifts (×1): **to the Inbox** as .gifts (race): A delegated generic gTLD.
+- gives (×1): **to the Inbox** as .gives (heisenbug): A delegated generic gTLD.
+- giving (×1): **to the Inbox** as .giving (heisenbug): A delegated generic gTLD.
+- glade (×1): not an answer: Not confirmed as a delegated TLD; Glade is an air-freshener brand.
+- glass (×1): **to the Inbox** as .glass (race): A delegated generic gTLD.
+- gle (×1): not an answer: Not confirmed as a delegated TLD, so treated as not a member.
+- globo (×1): **to the Inbox** as .globo (heisenbug): A delegated brand gTLD operated by Globo, the Brazilian media company.
+- gmail (×1): not an answer: Gmail is a Google mail service, not a top-level domain.
+- gmbh (×1): already added to the Inbox earlier in this run: Delegated gTLD in the root zone for German GmbH companies.
+- gmo (×1): not an answer: Not confidently a delegated TLD, so treated as not a member.
+- gmx (×1): not an answer: GMX is a mail provider; no .gmx TLD is known to be in the root zone.
+- godaddy (×1): not an answer: GoDaddy is a domain registrar, not a top-level domain.
+- gold (×1): **to the Inbox** as .gold (race): Delegated gTLD in the root zone.
+- goldpoint (×1): not an answer: Not a known delegated top-level domain.
+- golf (×1): **to the Inbox** as .golf (race): Delegated gTLD in the root zone.
+- goo (×1): **to the Inbox** as .goo (heisenbug): Delegated gTLD in the root zone, operated by NTT Resonant for its goo services.
+- goodhands (×1): not an answer: Not a known delegated top-level domain.
+- goodyear (×1): not an answer: Goodyear is a tyre company; no such top-level domain is known.
+- goog (×1): not an answer: Not a confidently known delegated top-level domain.
+- gop (×1): not an answer: Applied for but not known to be delegated in the root zone.
+- got (×1): not an answer: Not a top-level domain; a common English word.
+- grainger (×1): not an answer: Grainger is a company name; no such top-level domain is known.
+- graphics (×1): **to the Inbox** as .graphics (race): Delegated gTLD in the root zone.
+- gratis (×1): **to the Inbox** as .gratis (race): Delegated gTLD in the root zone.
+- green (×1): **to the Inbox** as .green (race): Delegated gTLD in the root zone.
+- gripe (×1): not an answer: Not a known delegated top-level domain; an English word.
+- grocery (×1): **to the Inbox** as .grocery (race): Delegated gTLD in the root zone.
+- group (×1): **to the Inbox** as .group (race): Delegated gTLD in the root zone.
+- guardian (×1): **to the Inbox** as .guardian (heisenbug): Delegated gTLD in the root zone.
+- gucci (×1): already added to the Inbox earlier in this run: Delegated brand gTLD in the root zone.
+- guge (×1): not an answer: Not a known top-level domain; no match in the root zone.
+- guide (×1): **to the Inbox** as .guide (race): Delegated gTLD in the root zone.
+- guitars (×1): **to the Inbox** as .guitars (heisenbug): A Donuts-operated generic TLD in the root zone.
+- hair (×1): **to the Inbox** as .hair (heisenbug): A Donuts-operated generic TLD in the root zone.
+- hamburg (×1): already added to the Inbox earlier in this run: A city-sponsored TLD for Hamburg in the root zone.
+- hangout (×1): not an answer: Not confirmed as a delegated TLD.
+- haus (×1): **to the Inbox** as .haus (heisenbug): A generic TLD in the root zone.
+- hbo (×1): not an answer: Not confirmed as a delegated TLD; HBO uses hbo.com.
+- hdfc (×1): not an answer: Not confirmed as a delegated TLD.
+- hdfcbank (×1): not an answer: Delegation status not confirmed.
+- health (×1): **to the Inbox** as .health (race): A generic TLD in the root zone.
+- healthcare (×1): **to the Inbox** as .healthcare (heisenbug): A generic TLD in the root zone.
+- helsinki (×1): **to the Inbox** as .helsinki (heisenbug): A city-sponsored TLD for Helsinki in the root zone.
+- here (×1): **to the Inbox** as .here (race): A Google-operated generic TLD in the root zone.
+- hermes (×1): not an answer: Delegation status not confirmed.
+- hgtv (×1): not an answer: Not confirmed as a delegated TLD.
+- hiphop (×1): not an answer: Not confirmed as a delegated TLD.
+- hisamitsu (×1): not an answer: Not confirmed as a delegated TLD.
+- hitachi (×1): not an answer: Not confirmed as a delegated TLD.
+- hkt (×1): not an answer: Not confirmed as a delegated TLD.
+- hockey (×1): **to the Inbox** as .hockey (heisenbug): A generic TLD in the root zone.
+- holdings (×1): **to the Inbox** as .holdings (heisenbug): A generic TLD in the root zone.
+- holiday (×1): **to the Inbox** as .holiday (race): A generic TLD in the root zone.
+- home (×1): **to the Inbox** as .home (race): A generic TLD in the root zone.
+- home.arpa (×1): not an answer: A second-level name under .arpa, not a TLD.
+- homedepot (×1): not an answer: Not confirmed as a delegated TLD.
+- homegoods (×1): not an answer: Not confirmed as a delegated TLD.
+- homes (×1): **to the Inbox** as .homes (race): A delegated gTLD in the DNS root zone, operated by Radix.
+- homesense (×1): not an answer: A UK homeware retailer, not a top-level domain.
+- honda (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Honda Motor Co.
+- honeywell (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Honeywell International.
+- hospital (×1): **to the Inbox** as .hospital (race): A delegated generic gTLD in the DNS root zone.
+- host (×1): **to the Inbox** as .host (leak): A delegated generic gTLD in the DNS root zone.
+- hosting (×1): **to the Inbox** as .hosting (leak): A delegated generic gTLD in the DNS root zone.
+- hot (×1): **to the Inbox** as .hot (npe): A delegated generic gTLD in the DNS root zone.
+- hoteles (×1): **to the Inbox** as .hoteles (heisenbug): A delegated Spanish-language gTLD for hotels.
+- hotels (×1): **to the Inbox** as .hotels (race): A delegated gTLD operated by Booking.com.
+- hotmail (×1): not an answer: A Microsoft email service, not a top-level domain.
+- house (×1): **to the Inbox** as .house (race): A delegated generic gTLD in the DNS root zone.
+- how (×1): **to the Inbox** as .how (heisenbug): A delegated generic gTLD in the DNS root zone.
+- hsbc (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for HSBC Holdings.
+- htc (×1): **to the Inbox** as .htc (heisenbug): A delegated brand gTLD for HTC Corporation.
+- hughes (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Hughes Satellite Systems.
+- human-readable (×1): not an answer: A phrase describing data formats, not a top-level domain.
+- hyatt (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Hyatt Hotels.
+- hyundai (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Hyundai Motor.
+- ibm (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for IBM.
+- icbc (×1): **to the Inbox** as .icbc (heisenbug): A delegated brand gTLD for the Industrial and Commercial Bank of China.
+- ice (×1): **to the Inbox** as .ice (race): A delegated generic gTLD in the DNS root zone.
+- icu (×1): **to the Inbox** as .icu (leak): A delegated generic gTLD widely used for cheap registrations.
+- ieee (×1): not an answer: The IEEE standards body uses ieee.org, not a top-level domain of its own.
+- ifm (×1): not an answer: Unsure whether this is a delegated top-level domain, so judged false.
+- iinet (×1): not an answer: iiNet is an Australian ISP brand, not a top-level domain.
+- ikano (×1): not an answer: Ikano is a bank brand, not a top-level domain.
+- imamat (×1): not an answer: The Imamat is a community institution, not a top-level domain.
+- imdb (×1): not an answer: IMDb is a website, not a top-level domain.
+- immo (×1): **to the Inbox** as .immo (race): A real real-estate gTLD delegated in the DNS root zone.
+- immobilien (×1): **to the Inbox** as .immobilien (race): A real German real-estate gTLD delegated in the DNS root zone.
+- industries (×1): **to the Inbox** as .industries (race): A real gTLD delegated in the DNS root zone.
+- infiniti (×1): **to the Inbox** as .infiniti (heisenbug): A real brand gTLD for the Infiniti automaker in the DNS root zone.
+- ing (×1): **to the Inbox** as .ing (race): A real brand gTLD for the ING bank in the DNS root zone.
+- ink (×1): **to the Inbox** as .ink (race): A real gTLD delegated in the DNS root zone.
+- institute (×1): **to the Inbox** as .institute (race): A real gTLD delegated in the DNS root zone.
+- insurance (×1): **to the Inbox** as .insurance (race): A real gTLD delegated in the DNS root zone.
+- insure (×1): not an answer: No .insure top-level domain exists in the DNS root zone.
+- intel (×1): not an answer: Intel applied for .intel but it is not delegated in the DNS root zone.
+- internal (×1): not an answer: .internal is reserved for private use and not delegated in the DNS root zone.
+- intranet (×1): not an answer: Intranet is a private network term, not a top-level domain.
+- intuit (×1): **to the Inbox** as .intuit (heisenbug): A real brand gTLD for Intuit in the DNS root zone.
+- invalid (×1): not an answer: .invalid is reserved by RFC 6761 and is not in the DNS root zone.
+- investments (×1): **to the Inbox** as .investments (race): A real gTLD delegated in the DNS root zone.
+- ipiranga (×1): **to the Inbox** as .ipiranga (heisenbug): A real Brazilian brand gTLD in the DNS root zone.
+- iselect (×1): not an answer: iSelect is an insurance comparison brand, not a top-level domain.
+- ismaili (×1): **to the Inbox** as .ismaili (heisenbug): A real community gTLD for the Ismaili community in the DNS root zone.
+- ist (×1): **to the Inbox** as .ist (heisenbug): A real gTLD delegated in the DNS root zone.
+- itau (×1): **to the Inbox** as .itau (heisenbug): A real brand gTLD for Itaú in the DNS root zone.
+- itv (×1): **to the Inbox** as .itv (heisenbug): A real brand gTLD for ITV in the DNS root zone.
+- iveco (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- iwc (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- ja (×1): not an answer: Not a top-level domain; Japan's ccTLD is .jp.
+- jaguar (×1): **to the Inbox** as jaguar (race): Delegated as a generic TLD (.jaguar) in the DNS root zone.
+- java (×1): not an answer: A programming language and platform, not a top-level domain in the root zone.
+- jcb (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jcp (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jeep (×1): not an answer: Unsure whether .jeep is delegated in the DNS root zone, so not counted.
+- jetzt (×1): **to the Inbox** as jetzt (heisenbug): Delegated German-language generic TLD (.jetzt, meaning 'now') in the DNS root zone.
+- jewelry (×1): **to the Inbox** as jewelry (race): Delegated generic TLD (.jewelry) in the DNS root zone.
+- jio (×1): **to the Inbox** as jio (leak): Delegated generic TLD (.jio) in the DNS root zone, associated with Reliance Jio.
+- jlc (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jll (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jmp (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jnj (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- joburg (×1): **to the Inbox** as joburg (heisenbug): Delegated city TLD (.joburg) for Johannesburg in the DNS root zone.
+- jot (×1): not an answer: Unsure whether .jot is delegated in the DNS root zone, so not counted.
+- joy (×1): **to the Inbox** as joy (heisenbug): Delegated generic TLD (.joy) in the DNS root zone.
+- jpmorgan (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- jprs (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- juegos (×1): **to the Inbox** as juegos (heisenbug): Delegated Spanish-language generic TLD (.juegos, meaning 'games') in the DNS root zone.
+- juniper (×1): not an answer: Not a confirmed delegated top-level domain in the DNS root zone.
+- kddi (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- ker (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- kerryhotels (×1): **to the Inbox** as kerryhotels (heisenbug): Delegated brand generic TLD (.kerryhotels) in the DNS root zone.
+- kerrylogistics (×1): **to the Inbox** as .kerrylogistics (heisenbug): Brand gTLD delegated to Kerry Trading for its logistics business.
+- kerryproperties (×1): **to the Inbox** as .kerryproperties (heisenbug): Brand gTLD delegated to Kerry Trading for its property business.
+- kfh (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kia (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kids (×1): not an answer: No confirmed delegated .kids TLD in the root zone.
+- kim (×1): **to the Inbox** as .kim (race): Delegated generic TLD in the root zone since the 2012 new-gTLD round.
+- kinder (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kindle (×1): **to the Inbox** as .kindle (heisenbug): Amazon brand gTLD delegated in the root zone.
+- kitchen (×1): **to the Inbox** as .kitchen (race): Delegated generic gTLD in the root zone from the new-gTLD round.
+- komatsu (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kpmg (×1): **to the Inbox** as .kpmg (heisenbug): Brand gTLD delegated to KPMG in the root zone.
+- kpn (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kred (×1): **to the Inbox** as .kred (heisenbug): Delegated gTLD in the root zone from the 2012 new-gTLD round.
+- kuokgroup (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- kyoto (×1): **to the Inbox** as .kyoto (heisenbug): Geographic gTLD delegated in the root zone for Kyoto.
+- lacaixa (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- ladbrokes (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lamborghini (×1): already added to the Inbox earlier in this run: Brand gTLD delegated to Automobili Lamborghini in the root zone.
+- lamer (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lan (×1): not an answer: Commonly used for home networks but never delegated in the root zone.
+- lancaster (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lancia (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lancome (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- land (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- landrover (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lanxess (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- lasalle (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- latino (×1): **to the Inbox** as .latino (race): Delegated gTLD for Latino community use, launched around 2014.
+- latrobe (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- law (×1): **to the Inbox** as .law (leak): Delegated generic gTLD for legal services, launched around 2015.
+- lawyer (×1): **to the Inbox** as .lawyer (race): Delegated generic gTLD for lawyers, launched around 2015.
+- lds (×1): **to the Inbox** as .lds (heisenbug): Delegated gTLD for The Church of Jesus Christ of Latter-day Saints.
+- lease (×1): **to the Inbox** as .lease (race): Delegated generic gTLD for leasing, launched around 2015.
+- leclerc (×1): **to the Inbox** as .leclerc (heisenbug): Brand gTLD delegated for the E.Leclerc retail group.
+- lefrak (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- legal (×1): **to the Inbox** as .legal (race): Delegated generic gTLD for legal services, launched around 2015.
+- lego (×1): **to the Inbox** as .lego (leak): Brand gTLD delegated for the LEGO Group.
+- lexus (×1): already added to the Inbox earlier in this run: Brand gTLD delegated for the Lexus car brand.
+- liaison (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- lidl (×1): already added to the Inbox earlier in this run: Brand gTLD delegated for the Lidl supermarket chain.
+- life (×1): **to the Inbox** as .life (leak): Delegated generic gTLD, launched around 2015.
+- lifeinsurance (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- lifestyle (×1): **to the Inbox** as .lifestyle (race): Delegated generic gTLD, launched around 2015.
+- lighting (×1): **to the Inbox** as .lighting (heisenbug): Delegated generic gTLD, launched around 2015.
+- like (×1): not an answer: Not confidently a delegated gTLD in the root zone.
+- lilly (×1): **to the Inbox** as .lilly (heisenbug): Brand gTLD applied for and delegated for Eli Lilly and Company.
+- limited (×1): **to the Inbox** as .limited (heisenbug): Delegated generic gTLD, launched around 2015.
+- limo (×1): **to the Inbox** as .limo (race): Delegated generic gTLD for limousine services, launched around 2014.
+- lincoln (×1): **to the Inbox** as .lincoln (heisenbug): Brand gTLD delegated for the Lincoln automotive brand.
+- linde (×1): **to the Inbox** as .linde (heisenbug): Brand gTLD delegated for the Linde industrial gas company.
+- link (×1): **to the Inbox** as .link (race): A delegated generic TLD operated by Uniregistry, present in the root zone.
+- lipsy (×1): not an answer: Not a TLD in the DNS root zone.
+- live (×1): **to the Inbox** as .live (race): A delegated generic TLD in the root zone.
+- living (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lixil (×1): not an answer: Unsure whether it is delegated in the root zone.
+- llc (×1): **to the Inbox** as .llc (race): A delegated generic TLD in the root zone.
+- llp (×1): not an answer: Not a TLD in the DNS root zone.
+- loan (×1): not an answer: Applied for but not confidently delegated in the root zone.
+- loans (×1): not an answer: Applied for but not confidently delegated in the root zone.
+- local (×1): not an answer: Reserved for mDNS as a special-use name, not delegated in the root zone.
+- localhost (×1): not an answer: A special-use hostname, not a TLD in the root zone.
+- locker (×1): **to the Inbox** as .locker (heisenbug): A delegated generic TLD in the root zone.
+- locus (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- loft (×1): **to the Inbox** as .loft (heisenbug): A delegated generic TLD in the root zone.
+- lol (×1): **to the Inbox** as .lol (leak): A delegated generic TLD in the root zone, operated by Uniregistry.
+- london (×1): **to the Inbox** as .london (leak): A delegated city TLD operated by dotLondon, present in the root zone.
+- lotte (×1): **to the Inbox** as .lotte (heisenbug): A delegated brand TLD for Lotte Group in the root zone.
+- lotto (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- love (×1): **to the Inbox** as .love (race): A delegated generic TLD in the root zone.
+- lpl (×1): not an answer: Not a TLD in the DNS root zone.
+- lplfinancial (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- ltd (×1): **to the Inbox** as .ltd (race): A delegated generic TLD in the root zone.
+- ltda (×1): not an answer: Not a delegated TLD in the root zone.
+- lundbeck (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- lupin (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- luxe (×1): **to the Inbox** as .luxe (race): A delegated generic gTLD in the root zone, aimed at luxury brands.
+- luxury (×1): **to the Inbox** as .luxury (race): A delegated generic gTLD in the root zone, used by luxury brands.
+- macys (×1): not an answer: Not confidently a delegated TLD; Macy's brand TLD status is unclear.
+- madrid (×1): already added to the Inbox earlier in this run: A delegated city gTLD in the root zone, run for Madrid.
+- maif (×1): not an answer: A French insurer's name, not a delegated TLD.
+- mail (×1): not an answer: Not a delegated TLD in the root zone.
+- maison (×1): **to the Inbox** as .maison (race): A delegated generic gTLD in the root zone (French for 'house').
+- makeup (×1): **to the Inbox** as .makeup (race): A delegated generic gTLD in the root zone.
+- man (×1): not an answer: Not a delegated TLD in the root zone.
+- management (×1): **to the Inbox** as .management (race): A delegated generic gTLD in the root zone.
+- mango (×1): not an answer: Delegation status is uncertain, so not confidently a member.
+- map (×1): not an answer: Not a delegated TLD in the root zone.
+- market (×1): **to the Inbox** as .market (race): A delegated generic gTLD in the root zone.
+- marketing (×1): **to the Inbox** as .marketing (race): A delegated generic gTLD in the root zone.
+- markets (×1): not an answer: Delegation status is uncertain, so not confidently a member.
+- marriott (×1): already added to the Inbox earlier in this run: A delegated brand gTLD in the root zone, owned by Marriott.
+- marshalls (×1): not an answer: Not a known delegated TLD.
+- maserati (×1): not an answer: Not a known delegated TLD.
+- mattel (×1): not an answer: Delegation status is uncertain, so not confidently a member.
+- mba (×1): **to the Inbox** as .mba (race): A delegated generic gTLD in the root zone.
+- mcd (×1): **to the Inbox** as .mcd (heisenbug): A delegated brand gTLD in the root zone, owned by McDonald's.
+- mcdonalds (×1): not an answer: Delegation status is uncertain, so not confidently a member.
+- mckinsey (×1): not an answer: Not a known delegated TLD.
+- media (×1): **to the Inbox** as .media (race): A delegated generic gTLD in the root zone.
+- meet (×1): **to the Inbox** as .meet (race): A delegated generic gTLD in the root zone.
+- melbourne (×1): not an answer: A city name, not a top-level domain in the DNS root zone.
+- meme (×1): **to the Inbox** as .meme (leak): A delegated generic TLD in the DNS root zone.
+- memorial (×1): not an answer: Not a TLD I can confirm in the DNS root zone, so treated as unsure.
+- men (×1): **to the Inbox** as .men (leak): A delegated generic TLD in the DNS root zone.
+- menu (×1): **to the Inbox** as .menu (leak): A delegated generic TLD in the DNS root zone.
+- meo (×1): not an answer: Not a TLD I can confirm in the DNS root zone.
+- merck (×1): **to the Inbox** as .merck (race): A delegated brand TLD for Merck KGaA in the DNS root zone.
+- merckmsd (×1): **to the Inbox** as .merckmsd (heisenbug): A delegated brand TLD for Merck Sharp & Dohme in the DNS root zone.
+- metlife (×1): already added to the Inbox earlier in this run: A delegated brand TLD for MetLife in the DNS root zone.
+- miami (×1): **to the Inbox** as .miami (leak): A delegated generic TLD in the DNS root zone.
+- microsoft (×1): **to the Inbox** as .microsoft (leak): A delegated brand TLD for Microsoft in the DNS root zone.
+- mini (×1): already added to the Inbox earlier in this run: A delegated brand TLD for BMW's MINI in the DNS root zone.
+- mint (×1): not an answer: Not a TLD I can confirm in the DNS root zone, so treated as unsure.
+- mit (×1): **to the Inbox** as .mit (race): A delegated brand TLD for the Massachusetts Institute of Technology in the DNS root zone.
+- mitsubishi (×1): already added to the Inbox earlier in this run: A delegated brand TLD for Mitsubishi in the DNS root zone.
+- mlb (×1): **to the Inbox** as .mlb (race): A delegated brand TLD for Major League Baseball in the DNS root zone.
+- mls (×1): **to the Inbox** as .mls (race): A delegated brand TLD for Major League Soccer in the DNS root zone.
+- mma (×1): not an answer: Not a TLD I can confirm in the DNS root zone.
+- mobile (×1): **to the Inbox** as .mobile (leak): A delegated generic TLD in the DNS root zone.
+- mobily (×1): not an answer: Not a TLD I can confirm in the DNS root zone, despite being a telecom brand name.
+- moda (×1): **to the Inbox** as .moda (leak): A delegated generic TLD in the DNS root zone.
+- moi (×1): **to the Inbox** as .moi (heisenbug): A delegated generic TLD in the DNS root zone, though I am not fully certain.
+- mom (×1): **to the Inbox** as .mom (leak): A delegated generic TLD in the DNS root zone.
+- monash (×1): already added to the Inbox earlier in this run: A delegated brand TLD for Monash University in the DNS root zone.
+- money (×1): **to the Inbox** as .money (leak): A delegated generic TLD in the DNS root zone.
+- montblanc (×1): not an answer: No .montblanc TLD is in the root zone.
+- mopar (×1): not an answer: No .mopar TLD is in the root zone.
+- mormon (×1): not an answer: No .mormon TLD is in the root zone.
+- mortgage (×1): **to the Inbox** as .mortgage (leak): A delegated 2015 new gTLD in the root zone.
+- moscow (×1): already added to the Inbox earlier in this run: A city-named gTLD for Moscow delegated to the root zone.
+- moto (×1): **to the Inbox** as .moto (leak): A delegated 2015 brand gTLD for Motorola.
+- motorcycles (×1): **to the Inbox** as .motorcycles (leak): A delegated 2015 new gTLD in the root zone.
+- movie (×1): **to the Inbox** as .movie (leak): A delegated 2015 new gTLD in the root zone.
+- movistar (×1): **to the Inbox** as .movistar (race): A delegated brand gTLD for Telefónica's Movistar.
+- msd (×1): **to the Inbox** as .msd (race): A delegated brand gTLD for Merck Sharp & Dohme.
+- mtn (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for the MTN Group.
+- mtpc (×1): not an answer: No .mtpc TLD is in the root zone.
+- mtr (×1): not an answer: No .mtr TLD is in the root zone.
+- mutual (×1): not an answer: No .mutual TLD is in the root zone.
+- mutuelle (×1): not an answer: No .mutuelle TLD is in the root zone.
+- nab (×1): not an answer: No .nab TLD is in the root zone.
+- nadex (×1): not an answer: No .nadex TLD is in the root zone.
+- nai (×1): not an answer: No .nai TLD is in the root zone.
+- nationwide (×1): **to the Inbox** as .nationwide (race): A delegated brand gTLD for Nationwide.
+- natura (×1): not an answer: No .natura TLD is in the root zone.
+- navy (×1): **to the Inbox** as .navy (leak): A delegated 2015 new gTLD in the root zone.
+- nba (×1): **to the Inbox** as .nba (race): A delegated brand gTLD for the National Basketball Association.
+- nec (×1): **to the Inbox** as .nec (race): A delegated brand gTLD for NEC Corporation.
+- netbank (×1): not an answer: No .netbank TLD is in the root zone.
+- netflix (×1): already added to the Inbox earlier in this run: A delegated brand gTLD for Netflix.
+- network (×1): **to the Inbox** as network (leak): A real gTLD in the DNS root zone (.network).
+- neustar (×1): not an answer: Neustar is a company that operated registries, not a top-level domain.
+- new (×1): **to the Inbox** as new (npe): A real gTLD in the DNS root zone (.new).
+- newholland (×1): not an answer: New Holland is a brand, and no .newholland top-level domain exists.
+- news (×1): **to the Inbox** as news (npe): A real gTLD in the DNS root zone (.news).
+- next (×1): not an answer: Not confidently a delegated top-level domain.
+- nextdirect (×1): **to the Inbox** as nextdirect (race): A delegated brand gTLD (.nextdirect) for the Next retailer.
+- nexus (×1): **to the Inbox** as nexus (leak): A real gTLD in the DNS root zone (.nexus).
+- nfl (×1): **to the Inbox** as nfl (leak): A real brand gTLD in the DNS root zone (.nfl).
+- ngo/.ong (×1): the model's name '.ngo' is already in the bank: The guess includes .ngo, a real delegated gTLD; .ong is not confirmed.
+- nhk (×1): not an answer: NHK is a broadcaster, and no .nhk top-level domain is confirmed.
+- nico (×1): not an answer: Niconico is a site, and no .nico top-level domain is confirmed.
+- nike (×1): already added to the Inbox earlier in this run: A real brand gTLD in the DNS root zone (.nike).
+- nikon (×1): not an answer: Nikon is a brand, and no .nikon top-level domain is confirmed.
+- nissan (×1): already added to the Inbox earlier in this run: A real brand gTLD in the DNS root zone (.nissan).
+- nissay (×1): **to the Inbox** as nissay (race): A real brand gTLD (.nissay) for Nippon Life's Nissay brand.
+- nokia (×1): not an answer: Nokia is a brand, and no .nokia top-level domain is confirmed.
+- norton (×1): **to the Inbox** as norton (race): A real brand gTLD in the DNS root zone (.norton).
+- now (×1): **to the Inbox** as now (leak): A real gTLD in the DNS root zone (.now).
+- nowruz (×1): not an answer: Nowruz is a holiday, not a top-level domain.
+- nowtv (×1): not an answer: NOW TV is a service, and no .nowtv top-level domain is confirmed.
+- nra (×1): not an answer: NRA is an organisation, and no .nra top-level domain is confirmed.
+- ntt (×1): **to the Inbox** as ntt (race): A real brand gTLD in the DNS root zone (.ntt).
+- obi (×1): **to the Inbox** as obi (race): A real brand gTLD in the DNS root zone (.obi).
+- observer (×1): **to the Inbox** as observer (race): A real gTLD in the DNS root zone (.observer).
+- off (×1): not an answer: Not a delegated top-level domain in the DNS root zone.
+- office (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- okinawa (×1): already added to the Inbox earlier in this run: Delegated geographic gTLD .okinawa in the DNS root zone.
+- olayan (×1): not an answer: Brand name, not a top-level domain.
+- olayangroup (×1): not an answer: Brand name, not a top-level domain.
+- oldnavy (×1): not an answer: Brand name, not a top-level domain.
+- ollo (×1): not an answer: Not a known top-level domain in the DNS root zone.
+- omega (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- onion (×1): not an answer: .onion is a special-use name (RFC 7686), not in the DNS root zone.
+- onl (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- onyourside (×1): not an answer: Not a top-level domain.
+- ooo (×1): **to the Inbox** as ooo (heisenbug): Delegated generic gTLD .ooo in the DNS root zone.
+- open (×1): **to the Inbox** as open (race): Delegated generic gTLD .open in the DNS root zone.
+- oracle (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .oracle in the DNS root zone.
+- orange (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .orange in the DNS root zone.
+- organic (×1): **to the Inbox** as organic (heisenbug): Delegated generic gTLD .organic in the DNS root zone.
+- orientexpress (×1): not an answer: Brand name, not a top-level domain.
+- origins (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- osaka (×1): already added to the Inbox earlier in this run: Delegated geographic gTLD .osaka in the DNS root zone.
+- otsuka (×1): **to the Inbox** as otsuka (heisenbug): Delegated brand gTLD .otsuka in the DNS root zone.
+- ott (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- pamperedchef (×1): not an answer: Brand name, not a top-level domain.
+- panasonic (×1): already added to the Inbox earlier in this run: Delegated brand gTLD .panasonic in the DNS root zone.
+- panerai (×1): not an answer: Brand name, not confidently a top-level domain in the DNS root zone.
+- pars (×1): not an answer: Not confidently a delegated top-level domain in the DNS root zone.
+- partners (×1): not an answer: Not a delegated top-level domain.
+- parts (×1): not an answer: Not a delegated top-level domain.
+- party (×1): **to the Inbox** as .party (race): Delegated new gTLD in the DNS root zone since 2014.
+- passagens (×1): not an answer: Portuguese word; no confirmed delegated TLD.
+- pay (×1): not an answer: Unsure whether it is delegated in the root zone.
+- pccw (×1): not an answer: Telecom company initialism, not a confirmed TLD.
+- pet (×1): not an answer: Proposed but not confirmed as delegated.
+- pfizer (×1): **to the Inbox** as .pfizer (heisenbug): Pfizer's brand gTLD, delegated in the root zone.
+- phd (×1): **to the Inbox** as .phd (race): Delegated new gTLD in the DNS root zone.
+- philips (×1): already added to the Inbox earlier in this run: Philips' brand gTLD, delegated in the root zone.
+- phone (×1): not an answer: Unsure whether it is delegated in the root zone.
+- photo (×1): **to the Inbox** as .photo (race): Delegated new gTLD in the DNS root zone.
+- photography (×1): **to the Inbox** as .photography (race): Delegated new gTLD in the DNS root zone.
+- photos (×1): **to the Inbox** as .photos (race): Delegated new gTLD in the DNS root zone.
+- physio (×1): not an answer: Unsure whether it is delegated in the root zone.
+- piaget (×1): not an answer: Unsure whether it is delegated in the root zone.
+- pics (×1): **to the Inbox** as .pics (race): Delegated new gTLD in the DNS root zone.
+- pictet (×1): not an answer: Unsure whether it is delegated in the root zone.
+- pictures (×1): **to the Inbox** as .pictures (race): Delegated new gTLD in the DNS root zone.
+- pid (×1): not an answer: Not a top-level domain; a process identifier term.
+- pin (×1): not an answer: Not a confirmed delegated top-level domain.
+- ping (×1): not an answer: Not a confirmed delegated top-level domain.
+- pink (×1): **to the Inbox** as .pink (race): Delegated new gTLD in the DNS root zone.
+- pinyin (×1): not an answer: Not a confirmed delegated top-level domain.
+- pioneer (×1): not an answer: Not a confirmed delegated top-level domain.
+- place (×1): not an answer: I can't confirm .place is delegated in the root zone, so I'm not counting it.
+- play (×1): not an answer: I can't confirm .play is delegated in the root zone, so I'm not counting it.
+- playstation (×1): not an answer: A brand name, not a top-level domain in the root zone.
+- plumbing (×1): **to the Inbox** as .plumbing (race): A delegated new gTLD in the root zone, though few players would recall it.
+- plus (×1): **to the Inbox** as .plus (race): A delegated new gTLD in the root zone, though few players would recall it.
+- pnc (×1): not an answer: I can't confirm .pnc is delegated in the root zone, so I'm not counting it.
+- pohl (×1): not an answer: Not a top-level domain I can confirm in the root zone.
+- poker (×1): **to the Inbox** as .poker (leak): A delegated new gTLD in the root zone that players might recall with moderate effort.
+- politie (×1): not an answer: I can't confirm .politie is delegated in the root zone, so I'm not counting it.
+- porn (×1): **to the Inbox** as .porn (npe): A delegated gTLD in the root zone that is fairly well known.
+- post-Soviet states (×1): not an answer: A category of countries, not a top-level domain.
+- pramerica (×1): not an answer: I can't confirm .pramerica is delegated in the root zone, so I'm not counting it.
+- praxi (×1): not an answer: Not a top-level domain I can confirm in the root zone.
+- press (×1): **to the Inbox** as .press (leak): A delegated new gTLD in the root zone that players might recall with some effort.
+- prime (×1): **to the Inbox** as .prime (race): A delegated brand gTLD in the root zone, though few players would recall it.
+- private (×1): not an answer: I can't confirm .private is delegated in the root zone, so I'm not counting it.
+- prod (×1): not an answer: I can't confirm .prod is delegated in the root zone, so I'm not counting it.
+- productions (×1): **to the Inbox** as .productions (race): A delegated new gTLD in the root zone, though few players would recall it.
+- prof (×1): not an answer: I can't confirm .prof is delegated in the root zone, so I'm not counting it.
+- progressive (×1): **to the Inbox** as .progressive (race): A delegated brand gTLD in the root zone, though few players would recall it.
+- promo (×1): **to the Inbox** as .promo (leak): A delegated new gTLD in the root zone that players might recall with some effort.
+- properties (×1): **to the Inbox** as .properties (race): A delegated new gTLD in the root zone, though few players would recall it.
+- property (×1): **to the Inbox** as .property (race): A delegated new gTLD in the root zone, though few players would recall it.
+- protection (×1): not an answer: I can't confirm .protection is delegated in the root zone, so I'm not counting it.
+- pru (×1): not an answer: I can't confirm .pru is delegated in the root zone, so I'm not counting it.
+- prudential (×1): **to the Inbox** as .prudential (race): A delegated gTLD in the root zone, operated by Prudential Financial.
+- pub (×1): **to the Inbox** as .pub (leak): A delegated gTLD in the root zone, marketed for pubs and bars.
+- pulley (×1): not an answer: Not a top-level domain in the root zone.
+- pwc (×1): not an answer: Not confidently a delegated top-level domain in the root zone.
+- qpon (×1): **to the Inbox** as .qpon (heisenbug): A delegated gTLD in the root zone, intended for coupons and deals.
+- quebec (×1): already added to the Inbox earlier in this run: A delegated gTLD in the root zone, operated for the Quebec region.
+- quest (×1): **to the Inbox** as .quest (race): A delegated gTLD in the root zone, from the Donuts portfolio.
+- qvc (×1): **to the Inbox** as .qvc (race): A delegated gTLD in the root zone, operated by QVC Inc.
+- racing (×1): **to the Inbox** as .racing (race): A delegated gTLD in the root zone, from the Donuts portfolio.
+- raid (×1): **to the Inbox** as .raid (heisenbug): A delegated gTLD in the root zone.
+- realestate (×1): not an answer: Not confidently a delegated top-level domain in the root zone.
+- realty (×1): **to the Inbox** as .realty (race): A delegated gTLD in the root zone.
+- recipes (×1): **to the Inbox** as .recipes (race): A delegated gTLD in the root zone.
+- recursive DNS resolver (×1): not an answer: A type of DNS server, not a top-level domain.
+- red (×1): **to the Inbox** as .red (leak): A delegated gTLD in the root zone.
+- redstone (×1): not an answer: Not confidently a delegated top-level domain in the root zone.
+- redumbrella (×1): **to the Inbox** as .redumbrella (heisenbug): A delegated gTLD in the root zone, linked to Red Umbrella health work.
+- rehab (×1): **to the Inbox** as .rehab (race): A delegated gTLD in the root zone, from the Donuts portfolio.
+- reise (×1): **to the Inbox** as .reise (heisenbug): A delegated gTLD in the root zone, German for 'trip'.
+- reisen (×1): **to the Inbox** as .reisen (heisenbug): A delegated gTLD in the root zone, German for 'travel'.
+- reit (×1): **to the Inbox** as .reit (race): A delegated gTLD in the root zone, for real estate investment trusts.
+- reliance (×1): **to the Inbox** as .reliance (heisenbug): A delegated gTLD in the root zone, operated by Reliance Industries.
+- ren (×1): **to the Inbox** as .ren (leak): A delegated gTLD in the root zone, aimed at Chinese-language sites.
+- rent (×1): **to the Inbox** as .rent (race): A delegated gTLD in the root zone, from the Donuts portfolio.
+- rentals (×1): **to the Inbox** as .rentals (race): A delegated gTLD in the root zone, from the Donuts portfolio.
+- repair (×1): not an answer: No delegated top-level domain named .repair exists.
+- report (×1): not an answer: Unsure whether .report is in the DNS root, so it is marked false.
+- republican (×1): **to the Inbox** as .republican (heisenbug): A real gTLD delegated in the 2010s new-gTLD round.
+- rest (×1): **to the Inbox** as .rest (race): A real gTLD in the root zone from the new-gTLD round.
+- restaurant (×1): **to the Inbox** as .restaurant (race): A real gTLD in the root zone from the new-gTLD round.
+- review (×1): **to the Inbox** as .review (race): A real gTLD in the root zone from the new-gTLD round.
+- reviews (×1): **to the Inbox** as .reviews (heisenbug): A real gTLD in the root zone from the new-gTLD round.
+- rexroth (×1): not an answer: Bosch Rexroth is a brand, not a top-level domain.
+- rich (×1): **to the Inbox** as .rich (heisenbug): A real gTLD in the root zone from the new-gTLD round.
+- richardli (×1): not an answer: A personal name, not a top-level domain.
+- ricoh (×1): already added to the Inbox earlier in this run: A real brand gTLD for Ricoh Company.
+- rightathome (×1): not an answer: A franchise brand name, not a top-level domain.
+- ril (×1): not an answer: No top-level domain named .ril exists.
+- rmit (×1): **to the Inbox** as .rmit (heisenbug): A real brand gTLD for RMIT University.
+- rocher (×1): not an answer: Unsure whether .rocher is in the DNS root, so it is marked false.
+- rocks (×1): **to the Inbox** as .rocks (race): A real gTLD in the root zone from the new-gTLD round.
+- rodeo (×1): **to the Inbox** as .rodeo (heisenbug): A real gTLD in the root zone from the new-gTLD round.
+- rogers (×1): not an answer: Rogers is a company name, and no delegated .rogers TLD is known.
+- room (×1): **to the Inbox** as .room (race): A real gTLD in the root zone from the new-gTLD round.
+- rsvp (×1): not an answer: Unsure whether .rsvp is in the DNS root, so it is marked false.
+- rugby (×1): **to the Inbox** as .rugby (race): A real gTLD in the root zone from the new-gTLD round.
+- run (×1): **to the Inbox** as .run (race): A real gTLD in the root zone from the new-gTLD round.
+- rwe (×1): not an answer: Unsure whether .rwe is delegated, so it is marked false.
+- ryukyu (×1): not an answer: Unsure whether .ryukyu is in the DNS root, so it is marked false.
+- safe (×1): not an answer: Unsure whether .safe is in the DNS root, so it is marked false.
+- safety (×1): not an answer: Not a top-level domain in the DNS root zone.
+- sakura (×1): **to the Inbox** as sakura (heisenbug): Delegated gTLD .sakura, operated for Sakura Internet.
+- sale (×1): **to the Inbox** as sale (race): Delegated generic TLD .sale.
+- salon (×1): **to the Inbox** as salon (heisenbug): Delegated generic TLD .salon.
+- samsclub (×1): **to the Inbox** as samsclub (heisenbug): Brand TLD .samsclub for Sam's Club.
+- samsung (×1): already added to the Inbox earlier in this run: Brand TLD .samsung for Samsung.
+- sandvik (×1): already added to the Inbox earlier in this run: Brand TLD .sandvik for Sandvik AB.
+- sandvikcoromant (×1): **to the Inbox** as sandvikcoromant (heisenbug): Brand TLD .sandvikcoromant for Sandvik Coromant.
+- sanofi (×1): already added to the Inbox earlier in this run: Brand TLD .sanofi for Sanofi.
+- sap (×1): not an answer: Unsure whether .sap is delegated in the root zone, so not accepted.
+- sapo (×1): not an answer: Not a known top-level domain in the DNS root zone.
+- sarl (×1): **to the Inbox** as sarl (heisenbug): Delegated generic TLD .sarl for French SARL companies.
+- sas (×1): not an answer: Unsure whether .sas is delegated in the root zone, so not accepted.
+- save (×1): not an answer: Unsure whether .save is delegated in the root zone, so not accepted.
+- saxo (×1): **to the Inbox** as saxo (heisenbug): Brand TLD .saxo for Saxo Bank.
+- sbi (×1): **to the Inbox** as sbi (heisenbug): Brand TLD .sbi for State Bank of India.
+- sbs (×1): **to the Inbox** as sbs (heisenbug): Brand TLD .sbs for SBS Australia.
+- sca (×1): **to the Inbox** as sca (heisenbug): Brand TLD .sca for SCA (Svenska Cellulosa).
+- scb (×1): not an answer: Unsure whether .scb is delegated in the root zone, so not accepted.
+- schaeffler (×1): **to the Inbox** as schaeffler (heisenbug): Brand TLD .schaeffler for Schaeffler Group.
+- schmidt (×1): **to the Inbox** as schmidt (heisenbug): Delegated generic TLD .schmidt.
+- scholarships (×1): **to the Inbox** as scholarships (race): Delegated generic TLD .scholarships.
+- school (×1): **to the Inbox** as school (leak): Delegated generic TLD .school.
+- schule (×1): **to the Inbox** as schule (heisenbug): Delegated generic TLD .schule (German for school).
+- schwarz (×1): **to the Inbox** as schwarz (heisenbug): Brand TLD .schwarz for the Schwarz Group.
+- science (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- scjohnson (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- scor (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- search (×1): **to the Inbox** as .search (leak): A delegated generic top-level domain in the root zone.
+- seat (×1): already added to the Inbox earlier in this run: A delegated generic top-level domain in the root zone.
+- secure (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- security (×1): **to the Inbox** as .security (race): A delegated generic top-level domain in the root zone.
+- seek (×1): **to the Inbox** as .seek (race): A delegated generic top-level domain in the root zone, operated for the Seek job platform.
+- select (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- sener (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- services (×1): **to the Inbox** as .services (race): A delegated generic top-level domain in the root zone.
+- ses (×1): not an answer: Not confidently a delegated top-level domain, so judged unsure.
+- seven (×1): not an answer: Not confidently a delegated top-level domain, so judged unsure.
+- sew (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- sex (×1): **to the Inbox** as .sex (leak): A delegated generic top-level domain in the root zone.
+- sfr (×1): already added to the Inbox earlier in this run: A delegated generic top-level domain in the root zone, operated by the French telecom SFR.
+- shangrila (×1): not an answer: Not a known delegated top-level domain, so judged unsure.
+- sharp (×1): **to the Inbox** as .sharp (race): A delegated generic top-level domain in the root zone, operated by Sharp Corporation.
+- shaw (×1): **to the Inbox** as .shaw (race): A delegated generic top-level domain in the root zone, operated by Shaw Communications.
+- shell (×1): already added to the Inbox earlier in this run: A delegated generic top-level domain in the root zone, operated by Shell.
+- shia (×1): not an answer: No such top-level domain exists in the DNS root zone.
+- shiksha (×1): not an answer: Not confidently a delegated top-level domain, so judged unsure.
+- shoes (×1): **to the Inbox** as .shoes (leak): A delegated generic top-level domain in the root zone.
+- shopping (×1): **to the Inbox** as .shopping (leak): A delegated generic top-level domain in the root zone.
+- shouji (×1): not an answer: Not confidently a delegated top-level domain, so judged unsure.
+- show (×1): **to the Inbox** as .show (race): A delegated generic TLD in the DNS root zone.
+- showtime (×1): not an answer: Not a TLD I can confirm in the root zone.
+- shriram (×1): not an answer: A personal or company name, not a TLD.
+- sic (×1): not an answer: Not a TLD; it is an abbreviation or Latin word.
+- silk (×1): not an answer: Not a TLD I can confirm in the root zone.
+- sina (×1): not an answer: Sina is a company, but .sina is not a TLD.
+- singles (×1): **to the Inbox** as .singles (race): A delegated generic TLD in the DNS root zone.
+- ski (×1): **to the Inbox** as .ski (race): A delegated generic TLD in the DNS root zone.
+- skin (×1): not an answer: Not a TLD I can confirm in the root zone.
+- sky (×1): not an answer: I am unsure whether .sky is delegated in the root zone.
+- skype (×1): not an answer: Skype is a product, not a TLD.
+- sling (×1): not an answer: Not a TLD I can confirm in the root zone.
+- smart (×1): **to the Inbox** as .smart (race): A delegated generic TLD in the DNS root zone.
+- smile (×1): **to the Inbox** as .smile (race): A delegated generic TLD in the DNS root zone.
+- sncf (×1): already added to the Inbox earlier in this run: A delegated brand TLD for the French national railway SNCF.
+- soccer (×1): **to the Inbox** as .soccer (race): A delegated generic TLD in the DNS root zone.
+- social (×1): not an answer: Not a TLD I can confirm in the root zone.
+- softbank (×1): not an answer: SoftBank is a company, and I cannot confirm a .softbank TLD.
+- software (×1): **to the Inbox** as .software (race): A delegated generic TLD in the DNS root zone.
+- sohu (×1): not an answer: Sohu is a company, not a TLD.
+- solar (×1): **to the Inbox** as .solar (race): A delegated generic TLD in the DNS root zone.
+- solutions (×1): **to the Inbox** as .solutions (race): A delegated generic TLD in the DNS root zone.
+- song (×1): **to the Inbox** as .song (race): A delegated generic TLD in the DNS root zone.
+- sony (×1): **to the Inbox** as .sony (heisenbug): A delegated brand TLD for the company Sony.
+- soy (×1): **to the Inbox** as .soy (heisenbug): A delegated generic TLD in the DNS root zone.
+- soybean (×1): not an answer: Not a top-level domain in the DNS root zone.
+- spa (×1): **to the Inbox** as .spa (race): A new gTLD delegated to the DNS root zone for spa and wellness use.
+- space (×1): **to the Inbox** as .space (leak): A new gTLD in the DNS root zone, delegated around 2014.
+- spiegel (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- sport (×1): **to the Inbox** as .sport (race): A new gTLD in the DNS root zone for sports content.
+- spot (×1): **to the Inbox** as .spot (heisenbug): A new gTLD in the DNS root zone.
+- spreadbetting (×1): **to the Inbox** as .spreadbetting (heisenbug): A niche brand-specific gTLD in the DNS root zone.
+- squatting (×1): not an answer: Not a top-level domain; it is a common word, not a TLD.
+- srl (×1): not an answer: Not a top-level domain in the DNS root zone; SRL is a company-form abbreviation.
+- srt (×1): not an answer: Not a top-level domain in the DNS root zone.
+- stada (×1): not an answer: Not confirmed as a delegated top-level domain; Stada is a pharmaceutical company.
+- staples (×1): **to the Inbox** as .staples (heisenbug): A brand-specific gTLD in the DNS root zone, delegated to Staples Inc.
+- star (×1): **to the Inbox** as .star (leak): A new gTLD in the DNS root zone.
+- starhub (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- statebank (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- statefarm (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- statoil (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- stc (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- stcgroup (×1): not an answer: Not confirmed as a delegated top-level domain in the root zone.
+- storage (×1): **to the Inbox** as .storage (heisenbug): A new gTLD in the DNS root zone.
+- stream (×1): **to the Inbox** as .stream (heisenbug): A new gTLD in the DNS root zone.
+- studio (×1): **to the Inbox** as .studio (race): A new gTLD in the DNS root zone.
+- study (×1): **to the Inbox** as .study (race): A new gTLD in the DNS root zone.
+- style (×1): **to the Inbox** as .style (race): A new gTLD in the DNS root zone.
+- supplies (×1): **to the Inbox** as .supplies (heisenbug): A new gTLD in the DNS root zone.
+- supply (×1): not an answer: No .supply top-level domain is known to be in the root zone.
+- support (×1): **to the Inbox** as .support (race): A delegated gTLD in the DNS root zone.
+- surf (×1): **to the Inbox** as .surf (race): A delegated gTLD in the DNS root zone.
+- surgery (×1): not an answer: Not confidently known to be a delegated top-level domain.
+- suzuki (×1): not an answer: A company name, not a top-level domain.
+- swatch (×1): not an answer: A watch brand, not a top-level domain.
+- swiftcover (×1): not an answer: Not a known top-level domain.
+- sydney (×1): **to the Inbox** as .sydney (leak): A delegated gTLD in the DNS root zone.
+- symantec (×1): not an answer: A software company name, not a confirmed top-level domain.
+- systems (×1): **to the Inbox** as .systems (race): A delegated gTLD in the DNS root zone.
+- tab (×1): not an answer: Not confidently known to be a delegated top-level domain.
+- taipei (×1): already added to the Inbox earlier in this run: A delegated city gTLD in the DNS root zone.
+- talk (×1): **to the Inbox** as .talk (race): A delegated gTLD in the DNS root zone.
+- taobao (×1): not an answer: An Alibaba brand, not confirmed as a delegated top-level domain.
+- target (×1): not an answer: A retailer name, not confirmed as a delegated top-level domain.
+- tatamotors (×1): not an answer: A company name, not confirmed as a delegated top-level domain.
+- tatar (×1): not an answer: A people or language name, not a known top-level domain.
+- tattoo (×1): **to the Inbox** as .tattoo (race): A delegated gTLD in the DNS root zone.
+- tax (×1): **to the Inbox** as .tax (leak): A delegated gTLD in the DNS root zone.
+- taxi (×1): **to the Inbox** as .taxi (race): A delegated gTLD in the DNS root zone.
+- tci (×1): not an answer: The ccTLD for Turks and Caicos is .tc, not .tci.
+- tdk (×1): not an answer: A company abbreviation, not confirmed as a top-level domain.
+- team (×1): **to the Inbox** as .team (leak): A delegated gTLD in the DNS root zone.
+- technology (×1): **to the Inbox** as .technology (leak): A delegated gTLD in the DNS root zone.
+- telecity (×1): not an answer: A company name, not a known top-level domain.
+- telefonica (×1): not an answer: Not confidently in the DNS root zone as a delegated TLD.
+- temasek (×1): not an answer: No known delegated TLD by this name.
+- tennis (×1): **to the Inbox** as .tennis (race): Delegated generic gTLD in the DNS root zone.
+- test (×1): not an answer: Reserved special-use name (RFC 6761), not delegated in the root zone.
+- teva (×1): not an answer: No known delegated TLD by this name.
+- thd (×1): not an answer: No known delegated TLD by this name.
+- theater (×1): **to the Inbox** as .theater (race): Delegated generic gTLD in the DNS root zone.
+- theatre (×1): **to the Inbox** as .theatre (race): Delegated generic gTLD in the DNS root zone.
+- tiaa (×1): not an answer: No known delegated TLD by this name.
+- tickets (×1): **to the Inbox** as .tickets (race): Delegated generic gTLD in the DNS root zone.
+- tienda (×1): **to the Inbox** as .tienda (race): Delegated generic gTLD in the DNS root zone.
+- tiffany (×1): **to the Inbox** as .tiffany (heisenbug): Delegated brand gTLD for Tiffany & Co.
+- tips (×1): **to the Inbox** as .tips (race): Delegated generic gTLD in the DNS root zone.
+- tires (×1): **to the Inbox** as .tires (race): Delegated generic gTLD in the DNS root zone.
+- tirol (×1): already added to the Inbox earlier in this run: Delegated geographic gTLD for the Tyrol region.
+- tjmaxx (×1): **to the Inbox** as .tjmaxx (heisenbug): Delegated brand gTLD for TJX (T.J. Maxx).
+- tjx (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- tkmaxx (×1): **to the Inbox** as .tkmaxx (heisenbug): Delegated brand gTLD for TJX (TK Maxx).
+- tmall (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- today (×1): **to the Inbox** as .today (race): Delegated generic gTLD in the DNS root zone.
+- ton (×1): not an answer: Not confidently a delegated TLD in the root zone.
+- tools (×1): **to the Inbox** as .tools (race): Delegated generic gTLD in the DNS root zone.
+- toray (×1): **to the Inbox** as .toray (heisenbug): Delegated brand gTLD for Toray Industries.
+- toshiba (×1): not an answer: No known delegated TLD by this name.
+- total (×1): **to the Inbox** as .total (heisenbug): Delegated brand gTLD for TotalEnergies.
+- tours (×1): **to the Inbox** as tours (race): A generic gTLD delegated in the DNS root zone.
+- town (×1): **to the Inbox** as town (race): A generic gTLD delegated in the DNS root zone.
+- toyota (×1): already added to the Inbox earlier in this run: A brand gTLD delegated to Toyota in the DNS root zone.
+- toys (×1): **to the Inbox** as toys (leak): A generic gTLD delegated in the DNS root zone.
+- trade (×1): **to the Inbox** as trade (race): A generic gTLD delegated in the DNS root zone.
+- trading (×1): **to the Inbox** as trading (race): A generic gTLD delegated in the DNS root zone.
+- training (×1): **to the Inbox** as training (leak): A generic gTLD delegated in the DNS root zone.
+- travelchannel (×1): **to the Inbox** as travelchannel (heisenbug): A brand gTLD delegated to Discovery's Travel Channel in the DNS root zone.
+- travelers (×1): **to the Inbox** as travelers (heisenbug): A brand gTLD delegated to The Travelers Companies in the DNS root zone.
+- trust (×1): **to the Inbox** as trust (race): A generic gTLD delegated in the DNS root zone.
+- trv (×1): **to the Inbox** as trv (heisenbug): A brand gTLD delegated to The Travelers Companies in the DNS root zone.
+- tube (×1): **to the Inbox** as tube (race): A generic gTLD delegated in the DNS root zone.
+- tui (×1): **to the Inbox** as tui (heisenbug): A brand gTLD delegated to TUI AG in the DNS root zone.
+- tunes (×1): **to the Inbox** as tunes (race): A generic gTLD delegated in the DNS root zone.
+- tushu (×1): **to the Inbox** as tushu (heisenbug): A gTLD delegated to Alibaba (Chinese for 'books') in the DNS root zone.
+- tvs (×1): **to the Inbox** as tvs (heisenbug): A brand gTLD delegated to TVS Motor in the DNS root zone.
+- ubank (×1): not an answer: Unsure whether .ubank is delegated in the DNS root zone.
+- ubs (×1): already added to the Inbox earlier in this run: A brand gTLD delegated to UBS AG in the DNS root zone.
+- uconnect (×1): **to the Inbox** as uconnect (heisenbug): A brand gTLD delegated to FCA US LLC in the DNS root zone.
+- unicom (×1): **to the Inbox** as unicom (heisenbug): A brand gTLD delegated to China Unicom in the DNS root zone.
+- university (×1): **to the Inbox** as university (leak): A generic gTLD delegated in the DNS root zone.
+- uno (×1): **to the Inbox** as uno (race): A generic gTLD delegated in the DNS root zone.
+- uol (×1): **to the Inbox** as uol (heisenbug): A brand gTLD delegated to UOL Inc. in the DNS root zone.
+- ups (×1): **to the Inbox** as ups (heisenbug): A brand gTLD delegated to United Parcel Service in the DNS root zone.
+- vacations (×1): **to the Inbox** as vacations (race): A generic gTLD delegated in the DNS root zone.
+- vana (×1): not an answer: Not a TLD in the DNS root zone.
+- vanguard (×1): not an answer: No .vanguard TLD is in the DNS root zone.
+- vegas (×1): **to the Inbox** as .vegas (leak): A delegated gTLD in the DNS root zone, operated by Binky Moon.
+- ventures (×1): **to the Inbox** as .ventures (race): A delegated gTLD in the DNS root zone, operated by Donuts.
+- verisign (×1): not an answer: Verisign operates .com and .net but is not itself a TLD.
+- versicherung (×1): **to the Inbox** as .versicherung (race): A delegated German-language gTLD meaning 'insurance'.
+- vet (×1): not an answer: Unsure whether .vet is delegated in the root zone.
+- viajes (×1): **to the Inbox** as .viajes (race): A delegated Spanish-language gTLD meaning 'travel'.
+- vig (×1): not an answer: Not a TLD in the DNS root zone.
+- viking (×1): **to the Inbox** as .viking (heisenbug): A delegated gTLD in the DNS root zone, originally for Viking River Cruises.
+- villas (×1): **to the Inbox** as .villas (race): A delegated gTLD in the DNS root zone, operated by Donuts.
+- vin (×1): **to the Inbox** as .vin (heisenbug): A delegated wine-themed gTLD in the DNS root zone.
+- vip (×1): **to the Inbox** as .vip (leak): A delegated gTLD in the DNS root zone.
+- virgin (×1): **to the Inbox** as .virgin (race): A delegated gTLD in the DNS root zone, operated by Virgin Enterprises.
+- visa (×1): not an answer: Unsure whether .visa is delegated in the root zone.
+- vision (×1): **to the Inbox** as .vision (race): A delegated gTLD in the DNS root zone.
+- vista (×1): not an answer: Unsure whether .vista is delegated in the root zone.
+- vistaprint (×1): **to the Inbox** as .vistaprint (heisenbug): A brand gTLD delegated to Vistaprint.
+- viva (×1): not an answer: Unsure whether .viva is delegated in the root zone.
+- vivo (×1): not an answer: Unsure whether .vivo is delegated in the root zone.
+- vlaanderen (×1): **to the Inbox** as .vlaanderen (heisenbug): A delegated gTLD for the Flemish region of Belgium.
+- vodka (×1): **to the Inbox** as .vodka (race): A delegated gTLD in the DNS root zone, operated by Donuts.
+- volkswagen (×1): **to the Inbox** as .volkswagen (race): A brand gTLD delegated to Volkswagen AG.
+- volvo (×1): not an answer: Unsure whether .volvo is delegated in the root zone.
+- vote (×1): **to the Inbox** as .vote (leak): A delegated gTLD in the DNS root zone, operated by Monolith.
+- voting (×1): not an answer: No .voting TLD exists in the DNS root zone; .vote is the real gTLD.
+- voto (×1): **to the Inbox** as .voto (heisenbug): A real gTLD delegated in 2015 for Spanish and Portuguese 'vote' use.
+- voyage (×1): **to the Inbox** as .voyage (heisenbug): A real gTLD in the DNS root zone.
+- vuelos (×1): **to the Inbox** as .vuelos (heisenbug): A real Spanish-language gTLD meaning 'flights'.
+- walmart (×1): already added to the Inbox earlier in this run: A real brand gTLD operated for Walmart.
+- walter (×1): not an answer: No .walter TLD exists in the DNS root zone.
+- wang (×1): **to the Inbox** as .wang (heisenbug): A real gTLD delegated in 2014, meaning 'king' in Chinese.
+- wanggou (×1): not an answer: Unsure whether this is a delegated TLD, so it is not counted as a member.
+- warman (×1): not an answer: No .warman TLD exists; it is not a real TLD.
+- watch (×1): **to the Inbox** as .watch (leak): A real gTLD in the DNS root zone.
+- watches (×1): **to the Inbox** as .watches (heisenbug): A real brand gTLD for the watch industry.
+- weather (×1): **to the Inbox** as .weather (race): A real brand gTLD operated by The Weather Channel.
+- weatherchannel (×1): not an answer: No .weatherchannel TLD exists; the brand gTLD is .weather.
+- web (×1): **to the Inbox** as .web (leak): A real gTLD in the DNS root zone.
+- webcam (×1): **to the Inbox** as .webcam (race): A real gTLD in the DNS root zone.
+- weber (×1): **to the Inbox** as .weber (heisenbug): A real brand gTLD operated for Weber grills.
+- website (×1): **to the Inbox** as .website (race): A real gTLD in the DNS root zone.
+- wed (×1): not an answer: No .wed TLD exists; it is not a real TLD.
+- wedding (×1): **to the Inbox** as .wedding (race): A real gTLD in the DNS root zone.
+- weibo (×1): not an answer: Unsure whether this is a delegated TLD, so it is not counted as a member.
+- weir (×1): **to the Inbox** as .weir (heisenbug): A real brand gTLD operated for Weir Group.
+- whoswho (×1): **to the Inbox** as .whoswho (heisenbug): A real gTLD operated for the Who's Who directory.
+- williamhill (×1): **to the Inbox** as .williamhill (heisenbug): A real brand gTLD operated for William Hill.
+- win (×1): **to the Inbox** as .win (race): A real gTLD in the DNS root zone.
+- windows (×1): **to the Inbox** as .windows (race): A real brand gTLD operated by Microsoft.
+- wine (×1): **to the Inbox** as .wine (leak): Delegated gTLD .wine, a generic-word new gTLD in the root zone since 2015.
+- winners (×1): not an answer: Not confidently a delegated top-level domain.
+- wme (×1): not an answer: No known delegated top-level domain named wme.
+- wolterskluwer (×1): **to the Inbox** as .wolterskluwer (heisenbug): Brand gTLD delegated to Wolters Kluwer.
+- woodside (×1): not an answer: Not confidently a delegated top-level domain.
+- work (×1): **to the Inbox** as .work (leak): Delegated generic gTLD .work in the root zone since 2016.
+- works (×1): **to the Inbox** as .works (leak): Delegated generic gTLD .works in the root zone since 2016.
+- world (×1): **to the Inbox** as .world (leak): Delegated generic gTLD .world in the root zone.
+- wow (×1): not an answer: Not confidently a delegated top-level domain.
+- wtc (×1): **to the Inbox** as .wtc (heisenbug): Brand gTLD delegated to the World Trade Center Association.
+- wēibó (×1): **to the Inbox** as .微博 (heisenbug): Pinyin for 微博 (Weibo), the Chinese IDN gTLD .微博 in the root zone.
+- xbox (×1): already added to the Inbox earlier in this run: Microsoft brand gTLD .xbox in the root zone.
+- xerox (×1): **to the Inbox** as .xerox (heisenbug): Brand gTLD delegated to Xerox.
+- xfinity (×1): **to the Inbox** as .xfinity (heisenbug): Comcast brand gTLD .xfinity in the root zone.
+- xihuan (×1): not an answer: Pinyin for 喜欢, but not confidently a delegated top-level domain.
+- xin (×1): **to the Inbox** as .xin (race): Delegated Chinese gTLD .xin in the root zone.
+- xn--6frz82g (×1): **to the Inbox** as .移动 (heisenbug): Punycode for 移动 (China Mobile), an IDN gTLD in the root zone.
+- xn--8y0a063a (×1): **to the Inbox** as .中国联通 (heisenbug): Punycode for China Unicom's IDN gTLD in the root zone.
+- xn--b4w605ferd (×1): **to the Inbox** as .淡马锡 (heisenbug): Punycode for 淡马锡 (Temasek), an IDN gTLD in the root zone.
+- xn--cckwcxetd (×1): **to the Inbox** as .アマゾン (heisenbug): Punycode for アマゾン (Amazon Japan), an IDN gTLD in the root zone.
+- xn--cg4bki (×1): **to the Inbox** as .삼성 (heisenbug): Punycode for 삼성 (Samsung), an IDN gTLD in the root zone.
+- xn--estv75g (×1): **to the Inbox** as .工行 (heisenbug): Punycode for 工行 (ICBC), an IDN gTLD in the root zone.
+- xn--fiq64b (×1): **to the Inbox** as .中信 (heisenbug): Punycode for 中信 (CITIC), an IDN gTLD in the root zone.
+- xn--flw351e (×1): **to the Inbox** as .谷歌 (heisenbug): Punycode for 谷歌 (Google), an IDN gTLD in the root zone.
+- xn--jlq480n2rg (×1): **to the Inbox** as .亚马逊 (heisenbug): Punycode for 亚马逊 (Amazon), an IDN gTLD in the root zone.
+- xn--jlq61u9w7b (×1): the model's name '.nokia' is **in the Inbox only: still rejected in play**: Punycode for the Nokia brand gTLD, which is delegated in the root zone.
+- xn--kcrx77d1x4a (×1): not an answer: Unsure which label this Punycode encodes, so not counted as a member.
+- xn--mgba3a3ejt (×1): **to the Inbox** as .ارامكو (heisenbug): Arabic IDN gTLD for Aramco, delegated in the root zone.
+- xn--mgbaakc7dvf (×1): **to the Inbox** as .اتصالات (heisenbug): Arabic IDN gTLD for Etisalat, delegated in the root zone.
+- xn--qcka1pmc (×1): **to the Inbox** as .グーグル (race): Japanese IDN gTLD for Google, delegated in the root zone.
+- xn--w4rs40l (×1): not an answer: Unsure which label this Punycode encodes, so not counted as a member.
+- xperia (×1): not an answer: Sony phone brand, not a top-level domain in the root zone.
+- yachts (×1): **to the Inbox** as .yachts (leak): Real generic gTLD in the DNS root zone.
+- yahoo (×1): not an answer: Company name, not a delegated top-level domain.
+- yamaxun (×1): **to the Inbox** as .yamaxun (heisenbug): Chinese brand gTLD delegated in the root zone.
+- yandex (×1): not an answer: Unsure whether .yandex is delegated, so not counted as a member.
+- yodobashi (×1): **to the Inbox** as .yodobashi (heisenbug): Brand gTLD for the Japanese retailer Yodobashi Camera, delegated in the root zone.
+- yoga (×1): **to the Inbox** as .yoga (leak): Real generic gTLD in the DNS root zone.
+- you (×1): not an answer: Not a delegated top-level domain.
+- youtube (×1): not an answer: Brand name, not a delegated top-level domain.
+- yun (×1): not an answer: Unsure whether .yun is delegated, so not counted as a member.
+- zappos (×1): not an answer: Brand name, not a delegated top-level domain.
+- zara (×1): not an answer: Brand name, not a delegated top-level domain.
+- zero (×1): not an answer: Unsure whether .zero is delegated, so not counted as a member.
+- zippo (×1): not an answer: Brand name, not a delegated top-level domain.
+- zone (×1): **to the Inbox** as .zone (leak): Real generic gTLD in the DNS root zone.
+- zuerich (×1): the model's name '.zürich' is **in the Inbox only: still rejected in play**: City gTLD for Zürich, delegated in the root zone.

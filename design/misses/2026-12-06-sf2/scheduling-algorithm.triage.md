@@ -1,0 +1,365 @@
+# Missed-guess triage: scheduling-algorithm.md (2026-12-06)
+
+## scheduling-algorithm · Name a scheduling algorithm
+
+- 3.5G (×1): not an answer: A cellular network generation standard, not a scheduling algorithm.
+- A survey on cellular networks packet scheduling (×1): not an answer: A survey paper topic, not a named scheduling algorithm.
+- ADR (×1): not an answer: Architecture decision record, a documentation practice rather than a scheduler.
+- AIX CPU monitoring and tuning (×1): not an answer: An IBM AIX administration guide topic, not a scheduling algorithm.
+- API (×1): not an answer: Application programming interface, unrelated to scheduling.
+- Abstract factory (×1): not an answer: A creational design pattern, not a scheduling policy.
+- Active object (×1): not an answer: A concurrency design pattern, not a scheduling algorithm.
+- Active record (×1): not an answer: A database access design pattern, not a scheduler.
+- Activity selection problem (×1): **to the Inbox** as Activity selection problem (race): A classic textbook greedy scheduling algorithm (earliest finish time) choosing which activities to run.
+- Adapter (×1): not an answer: A structural design pattern, not a scheduling policy.
+- Aging (×1): not an answer: A priority adjustment technique, not a named scheduling algorithm on its own.
+- Alan Cox (×1): not an answer: A Linux kernel developer, not a scheduling algorithm.
+- Algorithms (×1): not an answer: A generic category, not a named algorithm.
+- Almost no overhead (×1): not an answer: A joke phrase, not a scheduler.
+- Amiga OS (×1): not an answer: An operating system, not a named scheduling algorithm or policy.
+- Anti-pattern (×1): not an answer: A general design concept, not a scheduler.
+- Architectural pattern (×1): not an answer: A generic category, not a scheduling algorithm.
+- Architectural patterns (×1): not an answer: A generic category, not a scheduling algorithm.
+- Architectures (×1): not an answer: A generic category, not a scheduling algorithm.
+- Automated planning and scheduling (×1): not an answer: A research field, not a specific named algorithm.
+- Balking (×1): not an answer: A queueing behaviour concept, not a named scheduling algorithm.
+- Behavioral (×1): not an answer: A generic design pattern category, not a scheduler.
+- Binding properties (×1): not an answer: Unrelated to scheduling; not a named algorithm.
+- Blackboard (×1): not an answer: An architectural pattern, not a scheduling policy.
+- Books (×1): not an answer: A generic word, not a scheduling algorithm.
+- Boot loader (×1): not an answer: A bootstrapping program, not a scheduling algorithm.
+- Brain Fuck (×1): not an answer: An esoteric programming language, not a scheduler.
+- Bridge (×1): not an answer: A network device or design pattern, not a scheduling algorithm.
+- Brief discussion of Job Scheduling algorithms (×1): not an answer: A description of a topic, not a named algorithm.
+- Broker (×1): not an answer: A messaging or design pattern role, not a named scheduling algorithm.
+- Builder (×1): not an answer: A creational design pattern, not a scheduler.
+- Bus error (×1): not an answer: A hardware fault condition, not a scheduling algorithm.
+- Business delegate (×1): not an answer: A J2EE design pattern, not a scheduler.
+- CPU time (×1): not an answer: A resource-usage metric, not an algorithm.
+- CPU-bound (×1): not an answer: A workload characterization, not a scheduling algorithm.
+- Carbon (×1): not an answer: A programming language project, not a scheduling algorithm.
+- Category:Optimal scheduling (×1): not an answer: A wiki category label, not a named algorithm.
+- Category:Scheduling algorithms (×1): not an answer: A wiki category label, not a named algorithm.
+- Chain of responsibility (×1): not an answer: A behavioral design pattern, not a scheduler.
+- Christopher Alexander (×1): not an answer: A person, the architect behind pattern language, not an algorithm.
+- Command (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Command-line interface (×1): not an answer: A user interface type, not a scheduler.
+- Communities (×1): not an answer: Not a scheduling algorithm.
+- Comparison (×1): not an answer: A generic term, not a named algorithm.
+- Completely Fair (×1): the model's name 'Completely Fair Scheduler' is already in the bank: CFS, the Linux kernel's default task scheduler, is widely known in OS trivia.
+- Components (×1): not an answer: A generic software term, not a scheduling algorithm.
+- Composite (×1): not an answer: A structural design pattern, not a scheduler.
+- Composite entity (×1): not an answer: A J2EE design pattern, not a scheduler.
+- Composition over inheritance (×1): not an answer: An object-oriented design principle, not a scheduler.
+- Computer network (×1): not an answer: A general system concept, not a scheduling algorithm.
+- Con Kolivas (×1): not an answer: A person, not a scheduling algorithm; he authored BFS and RSDL, which are the algorithms.
+- Concurrency patterns (×1): not an answer: A general category of design approaches, not a named scheduling algorithm.
+- Context switch (×1): not an answer: A mechanism for saving and restoring state, not a policy that chooses the next task.
+- Context switches (×1): not an answer: Plural form of the same mechanism, not a named algorithm.
+- Control block (×1): not an answer: A process or task control block is a data structure, not a scheduler.
+- Cooperative (×1): not an answer: An incomplete term; cooperative scheduling is a category, not a named algorithm.
+- Cooperative scheduler (×1): not an answer: A general scheduling model rather than a specific named algorithm or kernel scheduler.
+- Creational (×1): not an answer: A design-pattern category, unrelated to scheduling.
+- Critical path method (×1): not an answer: A project-planning technique for task durations, not a policy that serves the next task, job or request.
+- Data access object (×1): not an answer: A software design pattern for data access, unrelated to scheduling.
+- Data transfer object (×1): not an answer: A pattern for passing data between layers, unrelated to scheduling.
+- Decorator (×1): not an answer: A structural design pattern, unrelated to scheduling.
+- Defragmentation (×1): not an answer: A disk maintenance process, not a scheduling algorithm.
+- Delegation (×1): not an answer: A general programming concept, not a named scheduling algorithm.
+- Dependency injection (×1): not an answer: A software design technique, unrelated to scheduling.
+- Design Patterns (×1): not an answer: A broad software engineering topic, not a scheduling algorithm.
+- Device driver (×1): not an answer: Software that controls hardware, not a scheduler.
+- Device file (×1): not an answer: A filesystem interface to a device, not a scheduling algorithm.
+- Directed acyclic graph (×1): not an answer: A graph data structure, not a scheduling algorithm.
+- Disk (×1): not an answer: A hardware storage device, not an algorithm.
+- Disk scheduling algorithms (×1): not an answer: A plural category; the named algorithms (SCAN, C-SCAN, LOOK) would qualify individually.
+- Distributed (×1): not an answer: An adjective, not a named scheduling algorithm.
+- Double-checked locking (×1): not an answer: A synchronization idiom, not a scheduling algorithm.
+- Douglas Schmidt (×1): not an answer: A person, not a scheduling algorithm.
+- Dynamic priority scheduling (×1): not an answer: A general class of policies, not one named algorithm.
+- ECS (×1): not an answer: Entity Component System is a software architecture pattern, not a scheduling algorithm.
+- Effectiveness is completely dependent on the implementation (×1): not an answer: A remark about implementations, not a named scheduling algorithm.
+- Embedded (×1): not an answer: A system category, not a named scheduling algorithm.
+- Enterprise Integration Patterns (×1): not an answer: A book of messaging patterns, not a scheduling algorithm.
+- Erich Gamma (×1): not an answer: A person, one of the Gang of Four authors, not a scheduling algorithm.
+- Event chain diagram (×1): not an answer: A diagram type for project or event sequencing, not a named scheduling algorithm.
+- Event chain methodology (×1): not an answer: A project-management risk and schedule analysis method, not an algorithm that decides which task is served next.
+- Event-based asynchronous (×1): not an answer: A programming style or pattern, not a named scheduling algorithm.
+- Exokernel (×1): not an answer: An OS kernel architecture, not a scheduling algorithm.
+- Exponential backoff (×1): not an answer: A retry delay policy rather than a scheduler choosing which request is served next.
+- Facade (×1): not an answer: A Gang of Four structural design pattern, not a scheduling algorithm.
+- Factory method (×1): not an answer: A Gang of Four creational design pattern, not a scheduling algorithm.
+- File attribute (×1): not an answer: A file system metadata concept, not a scheduling algorithm.
+- File system (×1): not an answer: A storage abstraction, not a scheduling algorithm.
+- File system Virtual (×1): not an answer: Not a named scheduling algorithm; likely a garbled reference to a virtual file system.
+- Fixed-priority pre-emptive (×1): **to the Inbox** as Fixed-priority preemptive (npe): A classic real-time scheduling policy where the highest-priority ready task always preempts, taught in OS and real-time texts.
+- Fixed-priority preemptive (×1): already added to the Inbox earlier in this run: A classic real-time scheduling policy where the highest-priority ready task always preempts, taught in OS and real-time texts.
+- Flow-shop scheduling (×1): **to the Inbox** as Flow-shop scheduling (race): A named job-scheduling problem studied in operations research, with Johnson's rule as its classic algorithm.
+- Flyweight (×1): not an answer: A Gang of Four structural design pattern, not a scheduling algorithm.
+- Forensic engineering (×1): not an answer: An investigation discipline, not a scheduling algorithm.
+- FreeBSD (×1): not an answer: An operating system, not a named scheduling algorithm, though it ships the ULE scheduler.
+- Front controller (×1): not an answer: A web architecture pattern, not a scheduling algorithm.
+- Gang of Four patterns (×1): not an answer: A collection of design patterns, not a scheduling algorithm.
+- General (×1): not an answer: Too vague to name any scheduling algorithm.
+- General protection fault (×1): not an answer: A CPU exception, not a scheduling algorithm.
+- Grady Booch (×1): not an answer: A person (software engineer), not a scheduling algorithm.
+- Graphical path method (×1): not an answer: A project-management scheduling technique, not a named computing scheduling algorithm.
+- Guard clause (×1): not an answer: A programming idiom for early returns, unrelated to scheduling.
+- Guarded suspension (×1): not an answer: A concurrency design pattern, not a scheduling algorithm.
+- HAL (×1): not an answer: Stands for hardware abstraction layer or is a fictional computer, not a scheduling algorithm.
+- HSDPA (×1): not an answer: A mobile data protocol; it is not a named scheduling algorithm.
+- Hobbyist (×1): not an answer: Not a scheduling algorithm or any computing term.
+- Hybrid (×1): not an answer: Too generic to name a specific scheduling algorithm.
+- I/O scheduling (×1): not an answer: A general category of scheduling, not a single named algorithm.
+- I/O-bound (×1): not an answer: A process classification, not a scheduling algorithm.
+- ISBN (×1): not an answer: A book identifier standard, unrelated to scheduling.
+- Identity map (×1): not an answer: An ORM design pattern, not a scheduling algorithm.
+- Information on the Linux 2.6 O (×1): not an answer: An incomplete phrase that does not name an algorithm, though it may refer to the O(1) scheduler.
+- Ingo Molnar (×1): not an answer: A person (kernel developer who wrote CFS), not an algorithm.
+- Inode (×1): not an answer: A filesystem data structure, not a scheduling algorithm.
+- Inter-process communication (×1): not an answer: A category of OS mechanisms, not a scheduling algorithm.
+- Intercepting filter (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Interceptor (×1): not an answer: A design pattern or generic software concept, not a scheduling algorithm.
+- Interpreter (×1): not an answer: A program-execution design pattern, not a scheduling algorithm.
+- Interrupt (×1): not an answer: A hardware or software signal mechanism, not a scheduling algorithm.
+- Interruptible operating system (×1): not an answer: A generic description of OS kernel design, not a named scheduling algorithm.
+- Inversion of control (×1): not an answer: A software design principle, not a scheduling algorithm.
+- It is based on queuing (×1): not an answer: A descriptive phrase, not a named algorithm.
+- Iterator (×1): not an answer: A design pattern for traversing collections, not a scheduling algorithm.
+- Jim Coplien (×1): not an answer: A person (software design author), not a scheduling algorithm.
+- Job scheduler (×1): not an answer: A generic description of a role, not a named algorithm or scheduler.
+- Job-shop scheduling (×1): not an answer: A problem class in operations research rather than a named algorithm that picks the next task.
+- John Vlissides (×1): not an answer: A person (software design author), not a scheduling algorithm.
+- Join (×1): not an answer: A relational or query operation with no scheduling role.
+- Journal (×1): not an answer: A publication or log, not a scheduling algorithm.
+- Just enough (×1): not an answer: Not a recognised scheduler name; it resembles a phrase, not an algorithm.
+- Kent Beck (×1): not an answer: A person (software engineer), not a scheduling algorithm.
+- Kernel (×1): not an answer: A generic term for the OS core, not a named scheduler.
+- Kerneltrap (×1): not an answer: A former website about kernel development, not a scheduler.
+- LTE (×1): not an answer: A cellular standard; it uses packet schedulers but is not itself a scheduling algorithm.
+- Large-scale cluster management at Google with Borg (×1): **to the Inbox** as Borg (race): Borg is Google's cluster manager, and its scheduler decides which jobs run next; the guess is a paper title naming it.
+- Lazy loading (×1): not an answer: A resource-loading pattern, not a scheduling algorithm.
+- Linda Rising (×1): not an answer: A person (author), not a scheduling algorithm.
+- Linear scheduling method (×1): not an answer: A construction project-management technique, not a computing algorithm that serves tasks.
+- Linux (×1): not an answer: An operating system family, not a scheduling algorithm.
+- Linux distributions (×1): not an answer: A category of operating systems, not a scheduler.
+- Linux kernel (×1): not an answer: The OS kernel as a whole, not a named scheduler within it.
+- Linux kernel 2.6.0 (×1): not an answer: A kernel release version, not a named scheduling algorithm.
+- Linux kernel 2.6.23 (×1): not an answer: A kernel release version; the scheduler it introduced (CFS) would be the named answer.
+- Linux kernel 6.6 and later (×1): not an answer: A version range, not a named scheduling algorithm.
+- Linux kernel before 2.6.0 (×1): not an answer: A version range, not a named scheduling algorithm.
+- Linux kernel process schedulers (×1): not an answer: A generic category, not one named scheduler.
+- Linux kernel § Scheduling (×1): not an answer: A wiki section heading, not a named scheduler.
+- List (×1): not an answer: Bare word is a data structure; 'list scheduling' would qualify, but this guess is incomplete.
+- Live USB (×1): not an answer: A bootable storage medium, not a scheduling algorithm.
+- Loadable kernel module (×1): not an answer: A kernel extension mechanism, not a scheduling algorithm.
+- Lock (×1): not an answer: A synchronization primitive, not a scheduling algorithm.
+- MS-DOS (×1): not an answer: An operating system, and it did not use a named scheduling algorithm.
+- MVC (×1): not an answer: A software architecture pattern, not a scheduling algorithm.
+- MVI (×1): not an answer: A software architecture pattern, not a scheduling algorithm.
+- MVP (×1): not an answer: A software architecture pattern, not a scheduling algorithm.
+- MVVM (×1): not an answer: A software architecture pattern, not a scheduling algorithm.
+- Mac OS 9 (×1): not an answer: An operating system, not a named scheduling algorithm.
+- Management (×1): not an answer: A generic term, not a scheduling algorithm.
+- Martin Fowler (×1): not an answer: A person, not a scheduling algorithm.
+- May not be optimal for all applications (×1): not an answer: A descriptive phrase, not a named algorithm.
+- Me (×1): not an answer: Not a scheduling algorithm.
+- Mediator (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Memento (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Memory (×1): not an answer: A hardware resource, not a scheduling algorithm.
+- Method chaining (×1): not an answer: A programming style, not a scheduling algorithm.
+- Microkernel (×1): not an answer: A kernel architecture, not a scheduling algorithm.
+- Microsoft Windows (×1): not an answer: An operating system, not a named scheduling algorithm.
+- Mobile (×1): not an answer: A generic term, not a scheduling algorithm.
+- Mock object (×1): not an answer: A testing technique, not a scheduling algorithm.
+- Modified due-date scheduling heuristic (×1): **to the Inbox** as Modified Due Date (heisenbug): The Modified Due Date (MDD) dispatching rule is a named heuristic in job-shop scheduling literature.
+- Monitor (×1): not an answer: A synchronization construct, not a scheduling algorithm.
+- Monolithic (×1): not an answer: A kernel architecture, not a scheduling algorithm.
+- Multikernel (×1): not an answer: A kernel architecture, not a scheduling algorithm.
+- Multiprocessor Scheduling (×1): not an answer: A general problem area, not a named scheduling algorithm.
+- Multitasking (×1): not an answer: A general concept, not a named scheduling algorithm or policy.
+- Multitasking Cooperative (×1): not an answer: Cooperative multitasking is a scheduling model rather than a specific named algorithm.
+- Multitier architecture (×1): not an answer: A software architecture style, not a scheduling algorithm.
+- Naked objects (×1): not an answer: An object-oriented design pattern, not a scheduling algorithm.
+- NetBSD (×1): not an answer: An operating system, not a named scheduling algorithm or scheduler.
+- Network (×1): not an answer: Too generic to name a specific scheduling algorithm.
+- Network scheduler (×1): not an answer: A generic category, not a named algorithm or policy.
+- Network scheduling algorithms (×1): not an answer: A generic category of algorithms, not a single named one.
+- No resource starvation problems (×1): not an answer: A property or goal, not a named scheduling algorithm.
+- Null object (×1): not an answer: A design pattern, not a scheduling algorithm.
+- O (×1): not an answer: Not a recognisable named algorithm.
+- OFDMA (×1): not an answer: A multiple-access radio technique; its resource allocation is not a named scheduling algorithm.
+- OS/360 (×1): not an answer: An operating system family, not a named scheduling algorithm.
+- Object pool (×1): not an answer: A resource-management pattern, not a scheduling algorithm.
+- Object-oriented (×1): not an answer: A programming paradigm, not a scheduling algorithm.
+- Observer (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Open-shop scheduling (×1): **to the Inbox** as Open-shop scheduling (leak): A named textbook scheduling problem with classic algorithms (e.g. Gonzalez-Sahni) that decides job operation order on machines.
+- Operating System (×1): not an answer: A general category of software, not a scheduling algorithm.
+- Operating Systems (×1): not an answer: A general subject area, not a scheduling algorithm.
+- Operating Systems Internals and Design Principles (×1): not an answer: A textbook title, not a scheduling algorithm.
+- Operating systems (×1): not an answer: A general category of software, not a scheduling algorithm.
+- Optimal scheduling (×1): not an answer: A generic goal, not a specific named algorithm.
+- Other (×1): not an answer: Not a named algorithm.
+- Other patterns (×1): not an answer: Not a named algorithm.
+- Paging (×1): not an answer: A memory-management technique, not a scheduling algorithm.
+- Partition (×1): not an answer: Refers to a memory or disk partitioning concept, not a scheduling algorithm.
+- People (×1): not an answer: Not a computing term or scheduling algorithm.
+- Portland Pattern Repository (×1): not an answer: A wiki about software design patterns, not a scheduling algorithm.
+- Preboot Execution Environment (×1): not an answer: A network boot standard (PXE), not a scheduling algorithm.
+- Preemptive (×1): not an answer: A property of scheduling, not a named algorithm.
+- Priority inversion (×1): not an answer: A scheduling problem, not an algorithm that decides what runs next.
+- Proactor (×1): not an answer: An asynchronous I/O design pattern, not a scheduler.
+- Process (×1): not an answer: A generic OS abstraction, not a scheduling algorithm.
+- Process Contention Scope (×1): not an answer: A thread-scope concept in POSIX threads, not a named scheduling algorithm.
+- Process states (×1): not an answer: A lifecycle model for processes, not a scheduling algorithm.
+- Processor affinity (×1): not an answer: A scheduling mechanism or preference, not a named algorithm, so unsure.
+- Processor scheduling (×1): not an answer: A generic category, not a named algorithm.
+- Processor scheduling algorithms (×1): not an answer: A generic plural category, not a specific named algorithm.
+- Proportional share (×1): not an answer: A family of scheduling policies rather than a single named instance, so unsure.
+- Protection (×1): not an answer: A general OS security concept, not a scheduling algorithm.
+- Protection ring (×1): not an answer: A CPU privilege-level mechanism, not a scheduling algorithm.
+- Prototype (×1): not an answer: A design pattern or generic term, not a scheduling algorithm.
+- Proxy (×1): not an answer: A network intermediary or design pattern, not a scheduling algorithm.
+- Publish–subscribe (×1): not an answer: A messaging pattern, not a scheduling algorithm.
+- Queuing theory (×1): not an answer: A mathematical field that analyzes queues, not a named scheduling algorithm.
+- Ralph Johnson (×1): not an answer: A person, not a scheduling algorithm.
+- Reactor (×1): not an answer: An event-demultiplexing design pattern, not a scheduler.
+- Read–write lock (×1): not an answer: A synchronization primitive, not a scheduling algorithm.
+- Real-time (×1): not an answer: A broad category of scheduling, not a named algorithm.
+- Related (×1): not an answer: Not a computing term or scheduling algorithm.
+- Resource starvation (×1): not an answer: A scheduling problem, not a named algorithm or policy.
+- Robert Martin (×1): not an answer: A person, not a scheduling algorithm.
+- Rump kernel (×1): not an answer: A kernel architecture, not a scheduling algorithm.
+- SMP (×1): not an answer: Symmetric multiprocessing, a hardware or architecture model, not a scheduler.
+- SUSE Linux Enterprise Server (×1): not an answer: An operating system distribution, not a scheduling algorithm.
+- Scheduled-task pattern (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Scheduler (×1): not an answer: A generic term, not a named instance.
+- Scheduling (×1): not an answer: A generic term, not a named instance.
+- Scheduling starvation (×1): not an answer: A problem condition, not a named algorithm.
+- Segmentation fault (×1): not an answer: A memory-access error, unrelated to scheduling.
+- Semaphore (×1): not an answer: A synchronization primitive, not a scheduling algorithm.
+- Sequence step algorithm (×1): not an answer: Not a recognised named scheduling algorithm; unsure.
+- Servant (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Service locator (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Shell (×1): not an answer: A user interface program, not a scheduling algorithm.
+- Shell Command-line interface (×1): not an answer: A user interface, not a scheduling algorithm.
+- Singleton (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Software design patterns (×1): not an answer: A general category, not a scheduling algorithm.
+- Solaris (×1): not an answer: An operating system, not a scheduling algorithm itself.
+- Specification (×1): not an answer: A generic document type, not a scheduling algorithm.
+- Starvation (×1): not an answer: A problem condition, not a named algorithm.
+- State (×1): not an answer: A design pattern or generic term, not a scheduling algorithm.
+- Statistical time-division multiplexing (×1): not an answer: A multiplexing technique, not a named scheduling algorithm; unsure.
+- Stochastic scheduling (×1): not an answer: A problem class or model family, not a specific named algorithm or policy.
+- Storage (×1): not an answer: A generic hardware or data term, not a scheduling algorithm.
+- Strategy (×1): not an answer: A generic word for a design pattern or plan, not a scheduling algorithm.
+- Structural (×1): not an answer: A generic adjective, not a scheduling algorithm.
+- Supercomputer (×1): not an answer: A type of machine, not a scheduling algorithm.
+- Switching to user mode (×1): not an answer: A privilege transition, not a scheduling algorithm.
+- System Contention Scope (×1): not an answer: A Pthreads scope setting, not a named scheduling algorithm.
+- System resource (×1): not an answer: A generic term, not a scheduling algorithm.
+- TORSCHE Scheduling Toolbox for Matlab (×1): not an answer: A software toolbox, not an algorithm, policy or kernel scheduler.
+- Template method (×1): not an answer: A design pattern, not a scheduling algorithm.
+- Template:Processor scheduling (×1): not an answer: A wiki template page title, not a scheduling algorithm.
+- The Hillside Group (×1): not an answer: A group of software pattern authors, not a scheduler.
+- This list may not reflect recent changes (×1): not an answer: A website notice, not a scheduling algorithm.
+- Thread (×1): not an answer: An execution unit, not a scheduling algorithm.
+- Thread Control block (×1): not an answer: A kernel data structure, not a scheduling algorithm.
+- Thread Manager (×1): not an answer: A generic component name, not a named scheduling algorithm.
+- Thread pool (×1): not an answer: A resource-management pattern, not a scheduling algorithm.
+- Thread-local storage (×1): not an answer: A memory mechanism, not a scheduling algorithm.
+- Time-sharing (×1): **to the Inbox** as Time-sharing (leak): Named as the TS (Time-Sharing) scheduling class in the Solaris kernel scheduler.
+- Time-utility function (×1): not an answer: A utility-curve concept used by schedulers, not a named scheduling algorithm itself.
+- Timeline (×1): not an answer: A generic visualization term, not a scheduling algorithm.
+- Turnaround time (×1): not an answer: A performance metric, not a scheduling algorithm.
+- Twin (×1): not an answer: Not a scheduling algorithm.
+- Two-level (×1): not an answer: Too vague to identify a specific named scheduler.
+- Two-level scheduling (×1): **to the Inbox** as Two-level scheduling (race): A named two-tier scheme in OS textbooks and M:N thread libraries that decides which thread runs next.
+- Type tunnel (×1): not an answer: Not a scheduling algorithm.
+- Unikernel (×1): not an answer: A single-purpose OS design, not a scheduling algorithm.
+- Usage share (×1): not an answer: A market-share statistic, not a scheduling algorithm.
+- User features comparison (×1): not an answer: A comparison of features, not a scheduler.
+- User interface (×1): not an answer: A general UI concept, not a scheduler.
+- User space and kernel space (×1): not an answer: An OS privilege-separation concept, not a scheduling policy.
+- Variants (×1): not an answer: Not a named scheduling algorithm.
+- Virtual (×1): not an answer: Too vague to name any scheduler.
+- Virtual tape library (×1): not an answer: A storage backup system, not a scheduler.
+- Visitor (×1): not an answer: A design pattern, not a scheduler.
+- Ward Cunningham (×1): not an answer: A person, not a scheduling algorithm.
+- Windows 3.1x (×1): not an answer: An operating system name, not a named scheduling algorithm.
+- Windows 95 (×1): not an answer: An operating system name, not a named scheduling algorithm.
+- Windows NT (×1): not an answer: An operating system name; its dispatcher is not named as a scheduler in this guess.
+- Windows Task Scheduler (×1): **to the Inbox** as Windows Task Scheduler (leak): A real, named Windows component that decides when queued tasks run.
+- Windows Vista (×1): not an answer: An operating system name, not a named scheduling algorithm.
+- Work-conserving scheduler (×1): not an answer: A general property class of schedulers, not a named instance.
+- Workload Manager (×1): **to the Inbox** as z/OS Workload Manager (race): IBM's real z/OS WLM policy-driven dispatcher decides which work runs next.
+- automatic control (×1): not an answer: A general control-theory term, not a scheduler.
+- batch processing (×1): not an answer: A processing mode, not a named scheduling algorithm.
+- blocking function (×1): not an answer: A programming concept, not a scheduler.
+- cache thrashing (×1): not an answer: A performance problem, not a scheduler.
+- central processing unit (×1): not an answer: Hardware, not a scheduling algorithm.
+- channel state information (×1): not an answer: A wireless signal concept, not a scheduler.
+- citation needed (×1): not an answer: A Wikipedia annotation, not a scheduler.
+- classic Mac OS (×1): not an answer: An operating system name, not a named scheduling algorithm.
+- classic Mac OS pre-9 (×1): not an answer: An operating system version, not a named scheduling algorithm.
+- computer clusters (×1): not an answer: A type of computing system, not a scheduling algorithm.
+- computer multitasking (×1): not an answer: A general concept that scheduling supports, not a named algorithm.
+- computer networks (×1): not an answer: A broad field, not a scheduling algorithm.
+- computing (×1): not an answer: Too generic to name any scheduling algorithm.
+- concurrent systems (×1): not an answer: A category of systems, not a scheduling algorithm.
+- cooperative (×1): not an answer: Incomplete; cooperative scheduling is a model, not a specific named algorithm.
+- cycle counter register (×1): not an answer: A hardware register, not a scheduling algorithm.
+- deadlines (×1): not an answer: A constraint used by algorithms like EDF, not an algorithm itself.
+- demand paging (×1): not an answer: A memory-management technique, not a scheduling algorithm.
+- dynamic channel allocation (×1): not an answer: A channel-assignment scheme, not a named scheduling algorithm.
+- eBPF (×1): not an answer: A bytecode technology; it is not a scheduler.
+- embedded systems (×1): not an answer: A category of computer systems, not a scheduling algorithm.
+- execution model (×1): not an answer: A general concept, not a named scheduling algorithm.
+- expansion cards (×1): not an answer: Hardware, not a scheduling algorithm.
+- fair scheduling (×1): not an answer: A generic category; only specific named schedulers would qualify.
+- frequency-domain equalization (×1): not an answer: A signal-processing technique, not a scheduling algorithm.
+- hard disk drive (×1): not an answer: A storage device, not a scheduling algorithm.
+- hexagonal (×1): not an answer: A shape term with no scheduling meaning.
+- interrupt (×1): not an answer: A hardware or software signal, not a scheduling algorithm.
+- job scheduler (×1): not an answer: A generic component type, not a named algorithm.
+- kernel space (×1): not an answer: A memory region, not a scheduling algorithm.
+- load balancing (×1): not an answer: A goal or category; the specific named algorithms would qualify.
+- macOS (×1): not an answer: An operating system, not a named scheduling algorithm.
+- makespan (×1): not an answer: A scheduling metric, not an algorithm.
+- maximum throughput (×1): not an answer: A goal; the named policy is max-weight scheduling, not this phrase.
+- network links (×1): not an answer: A networking term, not a named scheduling algorithm.
+- operating systems (×1): not an answer: Names a category of software, not a scheduling algorithm.
+- packet networks (×1): not an answer: A networking concept, not a scheduling algorithm.
+- packet schedulers (×1): not an answer: A generic component type, not a specific named algorithm.
+- packet-switched (×1): not an answer: A networking property, not a scheduling algorithm.
+- page faulting (×1): not an answer: A memory-management event, not a scheduling algorithm.
+- preemptive (×1): not an answer: A scheduling property or category, not a named algorithm.
+- print spooler (×1): not an answer: A queueing service for print jobs, not a named scheduling algorithm.
+- priority queue (×1): not an answer: A data structure, not a named scheduling algorithm.
+- process scheduler (×1): not an answer: A generic component, not a specific named algorithm.
+- processes (×1): not an answer: An OS abstraction, not a scheduling algorithm.
+- processor affinity (×1): not an answer: A scheduling consideration, not a named algorithm.
+- processors (×1): not an answer: Hardware, not a scheduling algorithm.
+- quality of service (×1): not an answer: A general networking concept, not a named scheduling algorithm.
+- real-time (×1): not an answer: A scheduling category, not a specific named algorithm.
+- red–black tree (×1): not an answer: A data structure, not a scheduling algorithm.
+- render farms (×1): not an answer: Compute clusters for rendering, not a scheduling algorithm.
+- resource starvation (×1): not an answer: A failure condition, not a scheduling algorithm.
+- resources (×1): not an answer: Too generic to be a named scheduling algorithm.
+- response time (×1): not an answer: A performance metric, not a scheduling algorithm.
+- robotics (×1): not an answer: A field of engineering, not a scheduling algorithm.
+- run queue (×1): not an answer: A data structure holding runnable tasks, not a named algorithm.
+- runqueue (×1): not an answer: A data structure holding runnable tasks, not a named algorithm.
+- shared memory (×1): not an answer: An IPC mechanism, not a scheduling algorithm.
+- software interrupts (×1): not an answer: A control-flow mechanism, not a scheduling algorithm.
+- statistical multiplexing (×1): not an answer: A general networking concept for sharing a channel, not a named scheduling algorithm.
+- supercomputers (×1): not an answer: A class of machines, not a scheduling algorithm.
+- symmetric multiprocessing (×1): not an answer: A multiprocessor architecture, not a scheduling algorithm or policy.
+- system call (×1): not an answer: A kernel interface mechanism, not a scheduler.
+- system spectral efficiency (×1): not an answer: A wireless performance metric, not a scheduling algorithm.
+- thread pool (×1): not an answer: A concurrency pattern for reusing threads, not a policy that chooses what runs next.
+- throughput (×1): not an answer: A performance metric that scheduling aims to optimize, not an algorithm.
+- userspace (×1): not an answer: A privilege domain, not a named scheduler.
+- vertical (×1): not an answer: Not a scheduling algorithm or a recognised named policy.
+- wait time (×1): not an answer: A performance metric, not an algorithm.
+- work-conserving scheduler (×1): not an answer: A property that a class of schedulers may have, not a specific named algorithm.

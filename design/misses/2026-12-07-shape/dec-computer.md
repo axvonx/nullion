@@ -1,0 +1,517 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## dec-computer · Name a Digital Equipment Corporation computer
+- 12-bit · ×1
+- 16-bit · ×1
+- 18-bit · ×1
+- 1st generation · ×1
+- 200A Audio Oscillator · ×1
+- 2027/mdp.39076005031633 · ×1
+- 36-bit · ×1
+- 3DA † · ×1
+- 3PAR * · ×1
+- 630QE · ×1
+- 64-bit · ×1
+- 9-track tape · ×1
+- About · ×1
+- About Developers · ×1
+- About NetBSD/alpha · ×1
+- Agilent Technologies · ×1
+- Alias: · ×1
+- AlphaServer 1000A · ×1
+- AlphaServer 2000 running Red Hat Linux · ×1
+- AlphaServer 2100A · ×1
+- Alphaserver 1000A CPU board · ×1
+- Aruba Networks * · ×1
+- BA10A · ×1
+- BA123 · ×1
+- BA212 · ×1
+- BA213 · ×1
+- BA215 · ×1
+- BA23 · ×1
+- BA23s · ×1
+- BA353 · ×1
+- BA42-A · ×1
+- BA42-B · ×1
+- BA440 · ×1
+- BA46-B · ×1
+- Bell Telephone Manufacturing Company · ×1
+- Bill Hewlett and David Packard · ×1
+- Bristol Technology · ×1
+- Brookhaven National Laboratory · ×1
+- Bus: · ×1
+- Busses and interfaces · ×1
+- C programming language · ×1
+- CHRONIC Hierarchical Storage Controller executive [ 29 ] · ×1
+- CI · ×1
+- CQD200 · ×1
+- CQD203 · ×1
+- CQD240 · ×1
+- CQD243 · ×1
+- CVSWeb · ×1
+- Carnegie Mellon University · ×1
+- Colorado Memory Systems · ×1
+- Commercial Operating System · ×1
+- Company template · ×1
+- Company template Category Commons · ×1
+- Compaq Alpha System and Model Code Names · ×1
+- Compaq Professional Workstation 1000 XP · ×1
+- Compaq series Evo · ×1
+- Compaq series tc1000 · ×1
+- Contact · ×1
+- Corporate aspects · ×1
+- Cpu: · ×1
+- DEC 7000 AXP and DEC 10000 AXP · ×1
+- DEC Professional · ×1
+- DEC Professional Series · ×1
+- DEC hardware video terminals · ×1
+- DEC operating systems · ×1
+- DECsystem servers · ×1
+- DELQA · ×1
+- DEQNA · ×1
+- DQ132 · ×1
+- DQ153 · ×1
+- DQ686 · ×1
+- DQ696 · ×1
+- DRV-11 · ×1
+- DSSI · ×1
+- DZQ-11 · ×1
+- Data General Nova · ×1
+- Debian Alpha system types · ×1
+- Developers CVSWeb · ×1
+- Digital Equipment Corporation · ×1
+- Digital Personal Workstation · ×1
+- Digital Server 3300/3305 · ×1
+- Digital Server 5300/5305 · ×1
+- Digital Server 7300/7305/7310 · ×1
+- Documentation FAQ & HOWTOs · ×1
+- EEsof † · ×1
+- Eckhard Pfeiffer · ×1
+- Electronic Data Systems · ×1
+- Electronic Data Systems † · ×1
+- Electronika 100-25 · ×1
+- Englewood Cliffs · ×1
+- Ericsson Hewlett Packard Telecom · ×1
+- Ericsson Hewlett Packard Telecom † · ×1
+- Evo * · ×1
+- Flexible Data Center · ×1
+- Fortify Software · ×1
+- Fortify Software † · ×1
+- FreeBSD/alpha 6.1 Hardware Notes · ×1
+- Gallery · ×1
+- Gordon Bell's CyberMuseum for Digital Equipment Corp · ×1
+- Guardian Service Processor · ×1
+- H9642J · ×1
+- H9644 · ×1
+- HP 10s+ · ×1
+- HP 12c · ×1
+- HP 15C Collector's Edition · ×1
+- HP 9000 · ×1
+- HP AlphaServer range · ×1
+- HP Compaq ** Elite ** · ×1
+- HP Inc · ×1
+- HP Labs · ×1
+- Handhelds and subnotebooks · ×1
+- Hewlett Packard Enterprise · ×1
+- Hewlett-Packard Journal · ×1
+- Home · ×1
+- IBM PC · ×1
+- Image: · ×1
+- Industrial VAX 630 · ×1
+- Inside a DEC AlphaServer 1000A · ×1
+- Integrated Lights-Out · ×1
+- Integrated Lights-Out * · ×1
+- Internet appliances · ×1
+- Introduction page · ×1
+- Itsy Pocket Computer · ×1
+- KDA50 · ×1
+- Keysight Technologies · ×1
+- Knightsbridge Solutions · ×1
+- LTE 1st generation · ×1
+- List of VAX computers · ×1
+- M-bus · ×1
+- MASSBUS · ×1
+- MERA-60 in Poland · ×1
+- MediaSmart Server · ×1
+- Memory: · ×1
+- Mercury Interactive · ×1
+- Mercury Interactive † · ×1
+- Michael Capellas · ×1
+- MicroVAX 3100 M10 · ×1
+- MicroVAX 3100 M10e · ×1
+- MicroVAX 3100 M20 · ×1
+- MicroVAX 3100 M20e · ×1
+- MicroVAX 3100 M30 · ×1
+- MicroVAX 3100 M40 · ×1
+- MicroVAX 3100 M80 · ×1
+- MicroVAX 3100 M85 · ×1
+- MicroVAX 3100 M88 · ×1
+- MicroVAX 3100 M90 · ×1
+- MicroVAX 3100 M95 · ×1
+- MicroVAX 3100 M96 · ×1
+- MicroVAX 3100 M98 · ×1
+- MicroVAX 3100 Model 10 · ×1
+- MicroVAX 3100 Model 10e · ×1
+- MicroVAX 3100 Model 20e · ×1
+- MicroVAX 3100 Model 30 · ×1
+- MicroVAX 3100 Model 40 · ×1
+- MicroVAX 3100 Model 80 · ×1
+- MicroVAX 3100 Model 85 · ×1
+- MicroVAX 3100 Model 88 · ×1
+- MicroVAX 3100 Model 90 · ×1
+- MicroVAX 3100 Model 95 · ×1
+- MicroVAX 3100 Model 96 · ×1
+- MicroVAX 3100 Model 98 · ×1
+- Micropower Pascal · ×1
+- Micropower Pascal [ 41 ] · ×1
+- NetBSD: · ×1
+- Notes: · ×1
+- Official website · ×1
+- Operating system · ×1
+- Other VAX machines · ×1
+- PDP-11 architecture · ×1
+- PDP-11 architecture § Interrupts · ×1
+- PDP11 processor handbook · ×1
+- Palm † · ×1
+- Per Brinch Hansen · ×1
+- Peregrine Systems · ×1
+- Peregrine Systems † · ×1
+- Performance Optimized Datacenter · ×1
+- Personal computers · ×1
+- Portable 1st generation Plus · ×1
+- Portables and laptops · ×1
+- Ports · ×1
+- Pre 3 · ×1
+- Printing and imaging · ×1
+- Pro ** · ×1
+- Professional Workstation · ×1
+- Programmed Data Processor · ×1
+- Q-bus · ×1
+- Q22 Q-bus expander · ×1
+- QD21 · ×1
+- QT13 · ×1
+- QT14 · ×1
+- QTS30 · ×1
+- R215F · ×1
+- RA60 · ×1
+- RA70 · ×1
+- RA71 · ×1
+- RA72 · ×1
+- RA73 · ×1
+- RA80 · ×1
+- RA81 · ×1
+- RA82 · ×1
+- RA90 · ×1
+- RA92 · ×1
+- RAF West Drayton · ×1
+- RD32 · ×1
+- RD52 · ×1
+- RD53 · ×1
+- RD54 · ×1
+- RD54s · ×1
+- RF30 · ×1
+- RF31 · ×1
+- RF35 · ×1
+- RF36 · ×1
+- RF71 · ×1
+- RF72 · ×1
+- RF73 · ×1
+- RF74 · ×1
+- RLX Technologies · ×1
+- RM02 · ×1
+- RM03 · ×1
+- RM05 · ×1
+- RM80 · ×1
+- RQDX1 · ×1
+- RQDX2 · ×1
+- RQDX3 · ×1
+- RRD40 · ×1
+- RRD42 · ×1
+- RRD43 · ×1
+- RX23 · ×1
+- RX26 · ×1
+- RX33 · ×1
+- RX50 · ×1
+- RZ22-E · ×1
+- RZ23-E · ×1
+- RZ23-L · ×1
+- RZ24-E · ×1
+- RZ24-L · ×1
+- RZ25 · ×1
+- RZ25-L · ×1
+- RZ26L · ×1
+- RZ28 · ×1
+- RZ28L · ×1
+- RZ55 · ×1
+- RZ56 · ×1
+- RZ57 · ×1
+- RZ58 · ×1
+- RZ73 · ×1
+- RZ74 · ×1
+- Release engineering · ×1
+- Rules of the garage · ×1
+- SA482 · ×1
+- SBI · ×1
+- SBIs · ×1
+- SCSI · ×1
+- SDI · ×1
+- SM EVM · ×1
+- ST-506 · ×1
+- SZ12 · ×1
+- SZ16 · ×1
+- Samuel C. C. Ting · ×1
+- Seventh Edition Unix · ×1
+- Silicon Graphics · ×1
+- Size: · ×1
+- Skip to main content · ×1
+- Slate 7 · ×1
+- Softech Microsystems · ×1
+- Softech Microsystems UCSD System with UCSD Pascal [ 41 ] · ×1
+- Solo by Per Brinch Hansen [ 45 ] · ×1
+- Split into HP Inc. and Hewlett Packard Enterprise in 2015 · ×1
+- Sun Microsystems · ×1
+- Support · ×1
+- Support Community · ×1
+- Systime Computers · ×1
+- TE16 · ×1
+- TK50 · ×1
+- TK50Z · ×1
+- TK70 · ×1
+- TK85 · ×1
+- TKB70 · ×1
+- TLZ04 · ×1
+- TLZ06 · ×1
+- TLZ07 · ×1
+- TQK50 · ×1
+- TS05 · ×1
+- TS11 · ×1
+- TU45 · ×1
+- TU77 · ×1
+- TU78 · ×1
+- TU80 · ×1
+- TU81-PLUS · ×1
+- TUK50 · ×1
+- TZ30 · ×1
+- TZ85AA · ×1
+- TZ86 · ×1
+- TZ87 · ×1
+- TZK10 · ×1
+- TZK11 · ×1
+- TZK15 · ×1
+- TZK50 · ×1
+- Tandem Computers · ×1
+- Texas Instruments · ×1
+- The OpenBSD/alpha port · ×1
+- Tps: · ×1
+- Type: · ×1
+- UNIBUS · ×1
+- University of Illinois at Urbana–Champaign · ×1
+- Utility Data Center · ×1
+- VAX 4 · ×1
+- VAX 4000 Model 100 · ×1
+- VAX 4000 Model 100A · ×1
+- VAX 4000 Model 105A · ×1
+- VAX 4000 Model 106A · ×1
+- VAX 4000 Model 108 · ×1
+- VAX 4000 Model 200 · ×1
+- VAX 4000 Model 300 · ×1
+- VAX 4000 Model 400 · ×1
+- VAX 4000 Model 500 · ×1
+- VAX 4000 Model 500A · ×1
+- VAX 4000 Model 505A · ×1
+- VAX 4000 Model 600 · ×1
+- VAX 4000 Model 600A · ×1
+- VAX 4000 Model 700A · ×1
+- VAX 4000 Model 705A · ×1
+- VAX 6000 Model 2x0 · ×1
+- VAX 6000 Model 3x0 · ×1
+- VAX 6000 Model 4x0 · ×1
+- VAX 6000 Model 5x0 · ×1
+- VAX 6000 Model 6x0 · ×1
+- VAX 7000 Model 700 · ×1
+- VAX 7000 Model 800 · ×1
+- VAX 7000 and VAX 10000 · ×1
+- VAX 8500 and 8550 · ×1
+- VAX 8810/8820/8830/8840 · ×1
+- VAX 9000 Model 210 · ×1
+- VAX 9000 Model 210VP · ×1
+- VAX 9000 Model 310 · ×1
+- VAX 9000 Model 410 · ×1
+- VAX 9000 Model 420 · ×1
+- VAX 9000 Model 430 · ×1
+- VAX 9000 Model 440 · ×1
+- VAX hardware reference · ×1
+- VAX-4000/200 · ×1
+- VAX-4000/300 · ×1
+- VAXBI · ×1
+- VAXft 110 Server · ×1
+- VAXft 310 Server · ×1
+- VAXft 410 Server · ×1
+- VAXft 610 Server · ×1
+- VAXserver 3100 KA41-B · ×1
+- VAXserver 3100 KA41-E · ×1
+- VAXserver 4000 Model 200 · ×1
+- VAXserver 4000 Model 300 · ×1
+- VAXserver 6000 Model 210 · ×1
+- VAXserver 6000 Model 220 · ×1
+- VAXserver 6000 Model 310 · ×1
+- VAXserver 6000 Model 320 · ×1
+- VAXserver 6000 Model 410 · ×1
+- VAXserver 6000 Model 420 · ×1
+- VAXserver 6000 Model 510 · ×1
+- VAXserver 6000 Model 520 · ×1
+- VAXserver 9000 Model 110 · ×1
+- VAXserver 9000 Model 310/Model 310VP · ×1
+- VAXserver 9000 Model 320/Model 320VP · ×1
+- VAXserver 9000 Model 330/Model 330VP · ×1
+- VAXserver 9000 Model 340/Model 340VP · ×1
+- VAXserver 9000 Model 3x0 · ×1
+- VAXstation 3100 M30 · ×1
+- VAXstation 3100 M38 · ×1
+- VAXstation 3100 M40 · ×1
+- VAXstation 3100 M48 · ×1
+- VAXstation 3100 M76 · ×1
+- VAXstation 3100 Model 30 · ×1
+- VAXstation 3100 Model 38 · ×1
+- VAXstation 3100 Model 40 · ×1
+- VAXstation 3100 Model 48 · ×1
+- VAXstation 3100 Model 76 · ×1
+- VAXstation 3200/3500 · ×1
+- VAXstation 4000 M60 · ×1
+- VAXstation 4000 M90 · ×1
+- VAXstation 4000 M90A · ×1
+- VAXstation 4000 M96 · ×1
+- VAXstation 4000 Model 30 · ×1
+- VAXstation 4000 Model 60 · ×1
+- VAXstation 4000 Model 90 · ×1
+- VAXstation 4000 Model 90A · ×1
+- VAXstation 4000 Model 96 · ×1
+- VAXstation 4000 VLC · ×1
+- VAXstation II/GPX · ×1
+- VCB01 · ×1
+- VCB02 · ×1
+- VS60S · ×1
+- VT05 /VT50/ VT52 / VT100 / VT220 · ×1
+- VT1200 · ×1
+- VT1300 · ×1
+- Vendor: · ×1
+- Vup: · ×1
+- Wang Laboratories · ×1
+- Wiki · ×1
+- Workstations and servers · ×1
+- Writable Control Store · ×1
+- XMI · ×1
+- Xinu OS for instructional purposes · ×1
+- Year 2000 problem · ×1
+- air traffic control · ×1
+- assembly language · ×1
+- backplane · ×1
+- bare metal · ×1
+- block-addressed · ×1
+- boot · ×1
+- bottleneck · ×1
+- bus · ×1
+- cache memory · ×1
+- citation needed · ×1
+- compatibility mode · ×1
+- computer · ×1
+- computer word · ×1
+- coprocessor · ×1
+- core memory · ×1
+- current loop · ×1
+- debugger · ×1
+- debugging · ×1
+- desk calculator · ×1
+- direct memory access · ×1
+- doi · ×1
+- dot-matrix · ×1
+- dv1000 · ×1
+- dv2000 · ×1
+- dv2z · ×1
+- dv4 · ×1
+- dv5 · ×1
+- dv6000 · ×1
+- dv7 · ×1
+- dv9000 · ×1
+- embedded systems · ×1
+- factory automation · ×1
+- floppy disk · ×1
+- hard disk · ×1
+- hdl · ×1
+- high-performance technical computing · ×1
+- input/output · ×1
+- instruction set · ×1
+- instruction set architecture · ×1
+- integrated circuits · ×1
+- interrupt priority · ×1
+- interrupt vector · ×1
+- interrupts · ×1
+- large-scale integration · ×1
+- line printer · ×1
+- linear particle accelerator · ×1
+- local area networks · ×1
+- logic gates · ×1
+- machining · ×1
+- memory mapping · ×1
+- memory protection · ×1
+- memory-mapped I/O · ×1
+- microcode · ×1
+- microprocessor · ×1
+- microprocessors · ×1
+- minicomputers · ×1
+- nesting · ×1
+- niche market · ×1
+- numerical controlled · ×1
+- octal · ×1
+- operating systems · ×1
+- orthogonal instruction set · ×1
+- papertape · ×1
+- peripheral · ×1
+- peripherals · ×1
+- position-independent · ×1
+- power-on self-test · ×1
+- process control · ×1
+- punched card · ×1
+- punched cards · ×1
+- real-time · ×1
+- real-time computing · ×1
+- registers · ×1
+- routers · ×1
+- serial line · ×1
+- server computers · ×1
+- supercomputer · ×1
+- superminicomputer · ×1
+- system bus · ×1
+- tc1000 · ×1
+- tc1100 · ×1
+- tc1100 ** · ×1
+- tc4200 · ×1
+- tc4400 · ×1
+- terminal · ×1
+- terminal servers · ×1
+- the original · ×1
+- throughput · ×1
+- time-sharing · ×1
+- timesharing · ×1
+- transistor–transistor logic · ×1
+- tx · ×1
+- uniprocessor · ×1
+- vector graphics · ×1
+- video terminals · ×1
+- vr150-aa · ×1
+- vr160-da · ×1
+- vr262-da · ×1
+- vr297-da · ×1
+- vr299-da · ×1
+- vr319-ca · ×1
+- vr319-da · ×1
+- vrm17-ha · ×1
+- vrt16-da · ×1
+- vrt16-ha · ×1
+- vrt19-da · ×1
+- wire-wrapped · ×1
+- workstations · ×1
+- x86 · ×1
+- xb3000 Notebook Expansion Base · ×1
+- μm · ×1
+

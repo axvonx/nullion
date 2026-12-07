@@ -1,0 +1,178 @@
+[
+ {
+  "name": "print",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "len",
+  "aliases": [
+   "length"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "input",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "open",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "sorted",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "enumerate",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "isinstance",
+  "aliases": [
+   "is instance"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "sum",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "max",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "min",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "abs",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "int",
+  "aliases": [
+   "integer"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "str",
+  "aliases": [
+   "string"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "list",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "dict",
+  "aliases": [
+   "dictionary"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "set",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "tuple",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "float",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "bool",
+  "aliases": [
+   "boolean"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "range",
+  "aliases": [],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "None",
+  "aliases": [
+   "NoneType"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "True",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "False",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "ValueError",
+  "aliases": [
+   "value error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TypeError",
+  "aliases": [
+   "type error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "KeyError",
+  "aliases": [
+   "key error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "IndexError",
+  "aliases": [
+   "index error"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Exception",
+  "aliases": [],
+  "tier": "npe"
+ },
+ {
+  "name": "StopIteration",
+  "aliases": [
+   "stop iteration"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AttributeError",
+  "aliases": [
+   "attribute error"
+  ],
+  "tier": "npe"
+ }
+]

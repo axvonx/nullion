@@ -1,0 +1,600 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## filesystem · Name a filesystem
+- 32-bit · ×1
+- 3FS · ×1
+- 4.2BSD · ×1
+- 4.4BSD · ×1
+- 64-bit · ×1
+- 86-DOS · ×1
+- A speed comparison of filesystems on Linux 2.4.5 · ×1
+- AIX · ×1
+- ASCII · ×1
+- ASPICE · ×1
+- Access control · ×1
+- Access control list · ×1
+- Access control lists · ×1
+- Access methods · ×1
+- Access token manager · ×1
+- Acorn · ×1
+- Acorn BBC Micro · ×1
+- Acorn Computers Ltd · ×1
+- Acorn Electron · ×1
+- Alluxio · ×1
+- Alternate data streams/ forks · ×1
+- Amiga · ×1
+- Amiga OS · ×1
+- Amiga OS 1.3 · ×1
+- AmigaOS · ×1
+- AmigaOS 4.1 · ×1
+- Andrew S. Tanenbaum · ×1
+- Android · ×1
+- Apache Kafka · ×1
+- Apache License · ×1
+- Apache Software Foundation · ×1
+- Apple · ×1
+- Apple DOS · ×1
+- Apple II · ×1
+- Apple Inc · ×1
+- Apple Newton Platform · ×1
+- Apple SOS · ×1
+- Archived · ×1
+- Arthur/RISC OS · ×1
+- Atari · ×1
+- Atari 8-bit · ×1
+- Atari DOS · ×1
+- Atari TOS · ×1
+- AtheOS · ×1
+- Aufs · ×1
+- Avere Systems · ×1
+- B-Trees · ×1
+- BFS Be File System · ×1
+- BSD · ×1
+- BSD 3-Clause · ×1
+- Barracuda · ×1
+- Basic Partitioned Access Method · ×1
+- Basic Sequential Access Method · ×1
+- Be Inc · ×1
+- BeOS · ×1
+- BeeGFS · ×1
+- Bell Labs · ×1
+- Berkeley Sprite · ×1
+- Block allocation strategies of various filesystems · ×1
+- Block journaling · ×1
+- Block suballocation · ×1
+- Blue Whale Clustered file system · ×1
+- Btrfs [ 58 ] · ×1
+- CASL · ×1
+- CBM DOS · ×1
+- CD-ROM · ×1
+- CFS · ×1
+- CP/M · ×1
+- CP/M 2.2 · ×1
+- CRCs · ×1
+- CXFS · ×1
+- Carnegie Mellon University · ×1
+- Case-preserving · ×1
+- Case-sensitive · ×1
+- Chord · ×1
+- Classic · ×1
+- Classic Mac OS · ×1
+- CloudStore · ×1
+- Cloudian · ×1
+- Cluster File Systems · ×1
+- Clustered · ×1
+- Clustered file system · ×1
+- Commodore · ×1
+- Commodore BASIC · ×1
+- Compaq · ×1
+- Compaq MS-DOS 3.31 · ×1
+- Comparison of archive formats · ×1
+- Comparison of distributed file systems · ×1
+- Comparison of file archivers · ×1
+- Comparison of file systems distributed Unix filesystem · ×1
+- Compression · ×1
+- Conversational Monitor System · ×1
+- Copy on write · ×1
+- Core Technology · ×1
+- Cross-platform · ×1
+- D. Giampaolo · ×1
+- DASD · ×1
+- DCE · ×1
+- DCE Distributed File System · ×1
+- DEC · ×1
+- DECnet · ×1
+- DECtape · ×1
+- DECtape [ 8 ] · ×1
+- DESY · ×1
+- DFS · ×1
+- DOS · ×1
+- DOS 3.x · ×1
+- DVD-ROM · ×1
+- Data Access Protocol · ×1
+- Data ONTAP · ×1
+- Data set · ×1
+- DataPlow · ×1
+- Deduplication · ×1
+- DeepSeek · ×1
+- Dell · ×1
+- Dell Fluid File System · ×1
+- Digital Equipment Corporation · ×1
+- Digital Research · ×1
+- Digital Unix · ×1
+- Disk · ×1
+- Disk Operating System · ×1
+- Disk and non-rotating · ×1
+- DiskInternals NTFS Reader · ×1
+- Distributed · ×1
+- Distributed File System · ×1
+- Distributed file systems · ×1
+- Distributed parallel · ×1
+- Docker · ×1
+- DragonFly BSD · ×1
+- DragonFly BSD 2.0 · ×1
+- DragonFly BSD 5.0 · ×1
+- DriveSpace 3 · ×1
+- EB · ×1
+- ECC · ×1
+- ECMA · ×1
+- EMC · ×1
+- EMC Celerra HighRoad · ×1
+- EMC Corporation · ×1
+- Ecma International · ×1
+- EiB · ×1
+- Elektronika BK · ×1
+- Elektronika BK tape format · ×1
+- EncFS · ×1
+- Encrypted · ×1
+- Encrypted file system · ×1
+- Encrypting File System · ×1
+- Encryption · ×1
+- Extended attributes · ×1
+- Extended file attributes · ×1
+- Extents · ×1
+- F2FS [ 50 ] · ×1
+- FAT12 / FAT16 · ×1
+- FAT16B · ×1
+- FAT16B / FAT16X · ×1
+- FAT16X · ×1
+- FAT32 / FAT32X · ×1
+- FAT32X · ×1
+- FFS2 · ×1
+- Features · ×1
+- File Access Listener · ×1
+- File attribute · ×1
+- File system · ×1
+- File system API · ×1
+- Files-11 ODS-1 · ×1
+- Files-11 ODS-1 [ 15 ] · ×1
+- Files-11 ODS-2 · ×1
+- Files-11 ODS-2 [ 16 ] · ×1
+- Files-11 ODS-5 · ×1
+- Flash file system · ×1
+- Flash memory · ×1
+- Flash memory and SSD · ×1
+- Flex machine · ×1
+- FlexOS · ×1
+- Fraunhofer Society · ×1
+- FreeBSD · ×1
+- FreeBSD 5.0 · ×1
+- GB · ×1
+- GDLM · ×1
+- GEC · ×1
+- GEC 4000 series · ×1
+- GEC DOS · ×1
+- GEC DOS filing system extended · ×1
+- GEMDOS · ×1
+- GNU General Public License · ×1
+- GPL · ×1
+- GULM · ×1
+- Gary Kildall · ×1
+- George 3 · ×1
+- Gfarm file system · ×1
+- GiB · ×1
+- Global · ×1
+- Google · ×1
+- Google File System · ×1
+- HAMMER /ANVIL by Matt Dillon · ×1
+- HP · ×1
+- HP-UX · ×1
+- HPC · ×1
+- HTTP · ×1
+- Hadoop Distributed File System · ×1
+- Haiku · ×1
+- Hard · ×1
+- Hard links · ×1
+- HarmonyOS · ×1
+- HarmonyOS NEXT · ×1
+- High Sierra · ×1
+- Highroad · ×1
+- Huawei · ×1
+- Hurd · ×1
+- Hyperion Entertainment · ×1
+- IBM · ×1
+- IBM Cloud Object Storage · ×1
+- IBM DevOps Code ClearCase · ×1
+- IBM SFS · ×1
+- IBRIX · ×1
+- IBRIX Fusion · ×1
+- ICL · ×1
+- ICT · ×1
+- IEEE · ×1
+- IIgs · ×1
+- IRIX · ×1
+- ISO · ×1
+- ISO 8859-1 · ×1
+- Inferno · ×1
+- Inktank Storage · ×1
+- Inline data · ×1
+- Installable File System · ×1
+- InterMezzo · ×1
+- InterPlanetary File System · ×1
+- Interfaces · ×1
+- Isilon · ×1
+- JFS [ 54 ] · ×1
+- JFS1 · ×1
+- JXFS · ×1
+- JesFS · ×1
+- Joliet · ×1
+- Journaling file system · ×1
+- JuiceFS · ×1
+- KB · ×1
+- Kerberos · ×1
+- KiB · ×1
+- Kirk McKusick · ×1
+- Kosmix · ×1
+- LGPL · ×1
+- LSFS · ×1
+- LVM · ×1
+- Layouts · ×1
+- Level-D · ×1
+- Linux · ×1
+- Linux / Unix · ×1
+- Linux kernel · ×1
+- List of archive formats · ×1
+- List of file systems · ×1
+- Lists · ×1
+- LittleFS · ×1
+- LizardFS · ×1
+- Log-structured file system · ×1
+- Lustre [ 51 ] · ×1
+- MAC · ×1
+- MB · ×1
+- MFS Macintosh File System · ×1
+- MINIX 1.0 · ×1
+- MINIX 2.0 · ×1
+- MINIX 3 · ×1
+- MOS · ×1
+- MS-DOS · ×1
+- MS-DOS 3.0 · ×1
+- MS-DOS 7.0 · ×1
+- MS-DOS 7.1 · ×1
+- MSCDEX · ×1
+- MVS · ×1
+- MVS/ESA · ×1
+- MVS/ESA OpenEdition · ×1
+- Mac OS · ×1
+- Mac OS 8.1 · ×1
+- MapR · ×1
+- Marc McDonald · ×1
+- Margo Seltzer · ×1
+- Matt Dillon · ×1
+- Matthew Dillon · ×1
+- Metacomco · ×1
+- Metadata-only journaling · ×1
+- MiB · ×1
+- Michigan Terminal System · ×1
+- MicroDOS file system · ×1
+- Microsoft · ×1
+- Microsoft Office Groove · ×1
+- Microsoft Standalone Disk BASIC-80 · ×1
+- Microsoft Standalone Disk BASIC-86 · ×1
+- Microsoft Windows · ×1
+- Minix V1 · ×1
+- Minix V1 FS · ×1
+- Minix V2 · ×1
+- Minix V2 FS · ×1
+- Minix V3 · ×1
+- Minix V3 FS · ×1
+- Modes · ×1
+- Mojette · ×1
+- MongoDB · ×1
+- Moose File System · ×1
+- MooseFS · ×1
+- Multiple Devices · ×1
+- NAND · ×1
+- NAS · ×1
+- NCR · ×1
+- NILFS NILFS2 · ×1
+- NILFS [ 59 ] · ×1
+- NOR flash · ×1
+- NPO Tsukuba OSS Technical Support Center · ×1
+- NTFS [ 55 ] · ×1
+- NTFS-3G · ×1
+- NTT · ×1
+- NUL · ×1
+- NWFS · ×1
+- Namesys · ×1
+- Nasuni · ×1
+- NeXTcube · ×1
+- NeXTstation · ×1
+- NetApp · ×1
+- NetBSD · ×1
+- NetWare · ×1
+- NetWare 286 · ×1
+- NetWare 5 · ×1
+- NetWare Core Protocol · ×1
+- Nexfs · ×1
+- Nimble Storage · ×1
+- Novell · ×1
+- OEM · ×1
+- OS-9 · ×1
+- OS/2 · ×1
+- OS/2 1.2 · ×1
+- OS/2 Warp · ×1
+- OS/360 · ×1
+- OS/390 · ×1
+- OS/3x0 FS · ×1
+- OS4000 · ×1
+- OSTA · ×1
+- ObjectiveFS · ×1
+- OneFS · ×1
+- OneFS distributed file system · ×1
+- OpenAFS · ×1
+- OpenHarmony · ×1
+- OpenIO · ×1
+- OpenIO SDS · ×1
+- OpenSolaris · ×1
+- OpenVMS · ×1
+- Optical disc · ×1
+- Oracle · ×1
+- Oracle Corporation · ×1
+- Oracle Enterprise Linux · ×1
+- PB · ×1
+- PC DOS 1.0 · ×1
+- PC DOS 3.0 · ×1
+- PDP-11 · ×1
+- PNFS · ×1
+- POSIX · ×1
+- PUFFS · ×1
+- PVFS · ×1
+- Palm · ×1
+- Palm OS Garnet · ×1
+- PanFS [ 28 ] · ×1
+- Panasas · ×1
+- Paragon NTFS · ×1
+- Paragon NTFS for Win98 · ×1
+- Parallel Optimized Host Message Exchange Layered File System · ×1
+- Parallel Virtual File System · ×1
+- Paxos · ×1
+- Permissions · ×1
+- Persistent Cache · ×1
+- PiB · ×1
+- Pick Operating System · ×1
+- Plan 9 · ×1
+- Plan 9 from Bell Labs · ×1
+- PolyServe File System · ×1
+- PostgreSQL · ×1
+- ProDOS · ×1
+- ProDOS 8 · ×1
+- Proprietary · ×1
+- Pseudo · ×1
+- Pseudo and virtual · ×1
+- QDOS · ×1
+- QNX · ×1
+- QiB · ×1
+- Quantcast File System · ×1
+- Quantum · ×1
+- Queued Sequential Access Method · ×1
+- Quobyte · ×1
+- Quobyte DCFS · ×1
+- RAID · ×1
+- RAID-DP · ×1
+- RDMA · ×1
+- RSX-11 · ×1
+- RT-11 · ×1
+- RT-11 [ 9 ] · ×1
+- RT-11 file system · ×1
+- RTEMS · ×1
+- RTOS · ×1
+- Read more · ×1
+- Red Hat · ×1
+- Red Hat Enterprise Linux · ×1
+- Redis · ×1
+- Reed–Solomon · ×1
+- Reiser4 [ 57 ] · ×1
+- ReiserFS [ 56 ] · ×1
+- Reliance Assure · ×1
+- Reliance Edge · ×1
+- Reliance Velocity · ×1
+- RiB · ×1
+- Rock Ridge · ×1
+- RozoFS · ×1
+- Rémy Card · ×1
+- SAN File System · ×1
+- SAN file system · ×1
+- SCO OpenServer · ×1
+- SGI · ×1
+- SIXBIT bytes · ×1
+- SNFS · ×1
+- SPIFFS · ×1
+- SSD · ×1
+- SSHFS · ×1
+- SSL · ×1
+- SVR4.0 · ×1
+- Samsung · ×1
+- Samsung Electronics · ×1
+- Scality · ×1
+- ScoutFS · ×1
+- Seattle Computer Products · ×1
+- SeaweedFS · ×1
+- Secure Shell File System · ×1
+- Segger Microcontroller Systems · ×1
+- Self-certifying File System · ×1
+- Silicon Graphics · ×1
+- Sistina · ×1
+- Sitronics · ×1
+- SkyOS · ×1
+- Software:Comparison of distributed file systems · ×1
+- Solaris · ×1
+- SpadFS · ×1
+- Sparse files · ×1
+- Specialized · ×1
+- Split-brain · ×1
+- Stacker 3 · ×1
+- StarWind Software · ×1
+- Stephen Tweedie · ×1
+- StorNext File System · ×1
+- Sun · ×1
+- Sun Microsystems · ×1
+- Swiss Vault · ×1
+- Syllable · ×1
+- Symantec · ×1
+- Symbolic links · ×1
+- System 1 · ×1
+- System 2.1 · ×1
+- TB · ×1
+- TOPS-10 · ×1
+- TRIM · ×1
+- Tahoe-LAFS · ×1
+- Tail packing · ×1
+- TexFAT · ×1
+- ThinkParQ · ×1
+- TiB · ×1
+- TiVo · ×1
+- Tim Paterson · ×1
+- Tom Miller · ×1
+- Top-500 · ×1
+- Transarc · ×1
+- Trim · ×1
+- Tru64 UNIX · ×1
+- Tuxera · ×1
+- Types · ×1
+- UC · ×1
+- UC Berkeley · ×1
+- UCS-2 · ×1
+- UCSD · ×1
+- UCSD p-System · ×1
+- UFS soft updates · ×1
+- UFS/UFS2 soft updates · ×1
+- UFS2 [ 61 ] · ×1
+- UNIX · ×1
+- UTF-16 · ×1
+- UniFS · ×1
+- Unicode · ×1
+- Unicode 9.0 · ×1
+- University of California · ×1
+- University of Szeged · ×1
+- Unix · ×1
+- UnixWare · ×1
+- VDURA · ×1
+- VERITAS · ×1
+- VFS · ×1
+- VM · ×1
+- VM/370 · ×1
+- VMFS5 · ×1
+- VMSclusters · ×1
+- VMware · ×1
+- VMware ESX Server · ×1
+- VMware ESX Server 2.0 · ×1
+- VMware ESX Server 3.0 · ×1
+- VTOC · ×1
+- VaultFS · ×1
+- Veritas · ×1
+- Veritas Storage Foundation · ×1
+- Version 6 Unix · ×1
+- Version 6 Unix file system · ×1
+- Version 7 Unix · ×1
+- Version 7 Unix file system · ×1
+- Versity · ×1
+- Vilnius Basic · ×1
+- Virtual Storage Access Method · ×1
+- Volume Shadow Copy Service · ×1
+- VxWorks · ×1
+- WBFS · ×1
+- WSL2 · ×1
+- Wayback Machine · ×1
+- WebDAV · ×1
+- Win32 · ×1
+- Wind River · ×1
+- Windows · ×1
+- Windows 95 · ×1
+- Windows 95 OSR2 · ×1
+- Windows 9x · ×1
+- Windows CE 6.0 · ×1
+- Windows NT · ×1
+- Windows NT 3.1 · ×1
+- Windows Server 2012 · ×1
+- X.509 · ×1
+- X11 License · ×1
+- XCFiles · ×1
+- XFS [ 52 ] · ×1
+- XIP · ×1
+- Xbox · ×1
+- XtreemFS · ×1
+- YB · ×1
+- Yes · ×1
+- YiB · ×1
+- ZB · ×1
+- Zhongke Blue Whale · ×1
+- ZiB · ×1
+- asymmetric · ×1
+- aufs · ×1
+- bcache · ×1
+- bytes · ×1
+- cache · ×1
+- checksum · ×1
+- classic" Mac OS · ×1
+- cluster · ×1
+- codepoints · ×1
+- creation · ×1
+- cross-platform · ×1
+- cryptsetup · ×1
+- dCache · ×1
+- databases · ×1
+- deterministic · ×1
+- discuss · ×1
+- distributed · ×1
+- dubious · ×1
+- eMMC · ×1
+- exFAT [ dn ] · ×1
+- ext2fsx · ×1
+- extents · ×1
+- failover · ×1
+- fault-tolerance · ×1
+- fault-tolerant · ×1
+- filename · ×1
+- filesystem · ×1
+- iOS 10.3 · ×1
+- incomplete · ×1
+- journaled · ×1
+- macOS · ×1
+- macOS High Sierra · ×1
+- mainframe · ×1
+- metadata · ×1
+- minicomputer · ×1
+- multi-tenancy · ×1
+- ntfs-3g · ×1
+- offline · ×1
+- open-source · ×1
+- openEuler · ×1
+- parallel · ×1
+- peer-to-peer · ×1
+- proprietary · ×1
+- records · ×1
+- replication · ×1
+- scalability · ×1
+- scale-out · ×1
+- striping · ×1
+- symmetric · ×1
+- sysctl · ×1
+- sysctlfs · ×1
+- throughput · ×1
+- ufs2tools · ×1
+- vSphere · ×1
+- virtual · ×1
+- wiki · ×1
+- wikifs · ×1
+- z/OS · ×1
+- z/VM · ×1
+- z/VSE · ×1

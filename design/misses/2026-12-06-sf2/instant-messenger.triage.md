@@ -1,0 +1,935 @@
+# Missed-guess triage: instant-messenger.md (2026-12-06)
+
+## instant-messenger · Name an instant messenger
+
+- 3G (×1): not an answer: A cellular mobile network generation, not a messaging service.
+- 3G-324M (×1): not an answer: A 3G video telephony protocol, not an instant messaging protocol.
+- 3GPP (×1): not an answer: A cellular standards body, not a messenger.
+- 3GPP standards (×1): not an answer: Cellular telecom standards, not an instant messenger.
+- @Bluesky (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- @LinkedIn (×1): not an answer: A professional social network whose main purpose is not messaging.
+- @Mastodon (×1): not an answer: A microblogging social network, not primarily a messaging service.
+- @Movim (×1): not an answer: A decentralised social network platform, not primarily an instant messenger.
+- @Reddit (×1): not an answer: A forum-style social network whose main purpose is not messaging.
+- @Youtube (×1): not an answer: A video platform, not an instant messenger.
+- AGPL-3.0-only (×1): not an answer: A software license identifier, not a messenger.
+- AGPLv3 (×1): not an answer: A software license, not a messenger.
+- AIDA (×1): not an answer: A marketing model acronym, not a messaging service.
+- AOL (×1): not an answer: The company name; the messenger it ran was AOL Instant Messenger, and the bare name does not denote it.
+- AQQ (×1): **to the Inbox** as AQQ (race): A Polish instant messenger client popular in the 2000s.
+- ARP (×1): not an answer: Address Resolution Protocol, a networking protocol unrelated to messaging.
+- AT Protocol (×1): not an answer: The protocol underlying Bluesky, a social network rather than a messenger.
+- AXMPP (×1): not an answer: Unsure whether this is a recognised XMPP client or only a library, so it is not counted.
+- About (×1): not an answer: A generic word, not an instant messenger.
+- Academia.edu (×1): not an answer: An academic social network, not a messenger.
+- Actiance (×1): not an answer: An enterprise messaging compliance vendor, not an instant messenger.
+- Active (×1): not an answer: A generic word, not an instant messenger.
+- Activity stream (×1): not an answer: A data-feed concept, not a messenger.
+- ActivityPub (×1): not an answer: A federated social networking protocol, not primarily messaging.
+- Ad Council (×1): not an answer: A US advertising nonprofit, not a messenger.
+- Adobe Acrobat (×1): not an answer: A PDF document viewer and editor, not a messaging service.
+- Adobe Connect (×1): not an answer: A web conferencing product, not an instant messenger.
+- Advanced email Waves (×1): not an answer: Not a recognised messaging service or project.
+- Aggregators (×1): not an answer: A generic category of software, not a named messenger.
+- American conservatives (×1): not an answer: A political group, not computing software.
+- AmigaOS (×1): not an answer: An operating system, not a messenger.
+- Amikumu (×1): not an answer: A social networking app whose main purpose is not instant messaging, and unsure of any messaging role.
+- Amino (×1): not an answer: A community and forum social app whose main purpose is not messaging.
+- An accompanying chat (×1): not an answer: A generic phrase, not a named instance of an instant messenger.
+- Analysis software (×1): not an answer: A generic category, not a named messenger.
+- Android (×1): not an answer: A mobile operating system, not a messenger.
+- Announcements (×1): not an answer: A generic word, not a named messenger.
+- Anonymous (×1): not an answer: A hacktivist collective or generic term, not a messenger.
+- AnyEvent::XMPP (×1): **to the Inbox** as AnyEvent::XMPP (heisenbug): A real Perl module implementing the XMPP instant-messaging protocol, so it is a named instance of a messaging protocol library.
+- Apache Wave (×1): not an answer: A real-time collaborative editing platform, not primarily an instant messenger.
+- Apache-2.0 (×1): not an answer: A software licence identifier, not a messenger.
+- App.net (×1): not an answer: A microblogging social network whose main purpose is not messaging.
+- Apple (×1): not an answer: A company, not a named messenger on its own.
+- Apple Inc (×1): not an answer: A company, not a named messenger.
+- Application layer (×1): not an answer: A networking concept, not a messenger.
+- Applications (×1): not an answer: A generic word, not a named messenger.
+- Are.na (×1): not an answer: A bookmarking and curation platform, not a messenger.
+- AsianAve (×1): not an answer: A social networking site whose main purpose is not messaging.
+- Ask.fm (×1): not an answer: A question-and-answer social network whose main purpose is not messaging.
+- AstraChat (×1): not an answer: No recognised instant messenger by this name, so unsure.
+- Attention inequality (×1): not an answer: A concept in economics and attention studies, not a messenger.
+- Automattic (×1): not an answer: The company behind WordPress, not a messaging service.
+- Avatars United (×1): not an answer: Not a messaging service.
+- Azoth (×1): **to the Inbox** as Azoth (race): Azoth is a KDE multi-protocol instant messaging client, mainly used for Jabber/XMPP.
+- BBM Enterprise (×1): **to the Inbox** as BBM Enterprise (leak): BlackBerry's enterprise version of its BBM instant messenger.
+- BGP (×1): not an answer: Border Gateway Protocol, an internet routing protocol.
+- BNC (×1): not an answer: An IRC bouncer, a proxy that keeps connections alive, not a chat client.
+- BSD (×1): not an answer: An operating system family, not a messenger.
+- BSD-3-Clause (×1): not an answer: A software license.
+- Babbler (×1): not an answer: No known instant messenger by this name.
+- Backchannel (×1): not an answer: A generic term, not a named messenger.
+- Background blurring (×1): not an answer: A video-call visual effect, not a messenger.
+- Badoo (×1): not an answer: A dating and social network whose main purpose is not messaging.
+- Baidu Hi (×1): **to the Inbox** as Baidu Hi (heisenbug): Baidu Hi was an instant messaging client from the Chinese company Baidu.
+- Band (×1): not an answer: A group social app whose main purpose is not instant messaging.
+- Bartering (×1): not an answer: A trading practice, not a messenger.
+- BeBee (×1): not an answer: A social and job-listing network, not a messenger.
+- BeReal (×1): not an answer: A social photo-sharing app whose main purpose is not messaging.
+- BeagleIM (×1): **to the Inbox** as BeagleIM (heisenbug): BeagleIM is an XMPP instant messaging client for Apple platforms.
+- BeagleIM [ 23 ] (×1): the model's name 'BeagleIM' is **in the Inbox only: still rejected in play**: The footnote marker is noise; the entry is BeagleIM, an XMPP messaging client.
+- BeagleIM [ 3 ] (×1): the model's name 'BeagleIM' is **in the Inbox only: still rejected in play**: The footnote marker is noise; the entry is BeagleIM, an XMPP messaging client.
+- Bebo (×1): not an answer: A social network whose main purpose is not messaging.
+- Behance (×1): not an answer: A creative portfolio platform, not a messenger.
+- Bengaluru (×1): not an answer: A city in India.
+- Berlin (×1): not an answer: A city in Germany.
+- Bersirc (×1): not an answer: Not confidently a known instant messenger or IRC client, so treated as unsure.
+- BharatMatrimony (×1): not an answer: A matrimonial website, not a messaging service.
+- BiP (×1): **to the Inbox** as BiP (heisenbug): A real Turkish instant-messaging app operated by Turkcell.
+- BitchX (×1): **to the Inbox** as BitchX (race): A well-known text-mode IRC client for Unix systems.
+- Bitchat (×1): **to the Inbox** as Bitchat (heisenbug): A real Bluetooth mesh messaging app released in 2025.
+- BitlBee [ 24 ] (×1): the model's name 'BitlBee' is already in the bank: A real IRC-to-instant-messaging gateway; the bracketed citation marker is not part of the name.
+- Bitmessage (×1): **to the Inbox** as Bitmessage (heisenbug): A real peer-to-peer encrypted messaging system and client.
+- BlackBerry (×1): not an answer: Usually refers to the device maker or phone brand, not a messenger.
+- BlackBerry OS (×1): not an answer: An operating system, not an instant messenger.
+- Blackberry (×1): not an answer: Refers to the phone brand or OS, not a messenger.
+- Blacksky (×1): not an answer: Not a recognised instant messenger.
+- Blather (×1): **to the Inbox** as Blather (heisenbug): A real Jabber/XMPP client for Linux desktops.
+- Blind (×1): not an answer: An anonymous workplace social network, not primarily messaging.
+- Blog (×1): not an answer: A type of website, not a messenger.
+- BlueJabb (×1): not an answer: Not a recognised instant messenger.
+- Bluemix (×1): not an answer: IBM's cloud platform, not a messenger.
+- Bluesky (×1): not an answer: A social network whose main purpose is not messaging.
+- Bluetooth (×1): not an answer: A short-range wireless standard, not a messenger.
+- Bolt (×1): not an answer: Too ambiguous to identify a specific instant messenger.
+- Bombus (×1): **to the Inbox** as Bombus (heisenbug): A real XMPP/Jabber client for Java ME mobile phones.
+- Bombus [ 25 ] (×1): the model's name 'Bombus' is **in the Inbox only: still rejected in play**: The same real XMPP client; the bracketed citation marker is not part of the name.
+- BombusMod (×1): **to the Inbox** as BombusMod (heisenbug): A real fork of the Bombus XMPP client for Java ME.
+- Bondee (×1): not an answer: Primarily a social app, not clearly an instant messenger.
+- Bonjour (×1): not an answer: Apple's zero-configuration networking service, not a messenger.
+- Bot (×1): not an answer: A generic term for automated software, not a specific messenger.
+- Box (×1): not an answer: Box is a cloud storage service, not a messenger.
+- Brainly (×1): not an answer: Brainly is a homework Q&A community, not a messaging service.
+- BranchOut (×1): not an answer: BranchOut is a professional networking app whose main purpose is not messaging.
+- Brand page (×1): not an answer: A brand page is a generic social media profile type, not a named messenger.
+- Brightkite (×1): not an answer: Brightkite was a location-based social network, not a messenger.
+- Buddycloud (×1): not an answer: Buddycloud was an XMPP-based social network whose main purpose was not instant messaging.
+- CGI:IRC (×1): **to the Inbox** as CGI:IRC (heisenbug): CGI:IRC is a web-based gateway client for the IRC chat protocol.
+- COVID-19 pandemic (×1): not an answer: A pandemic is a health event, not a messenger.
+- CTCP (×1): not an answer: CTCP is a control sub-protocol within IRC, not a standalone messaging service.
+- Calendar (×1): not an answer: A calendar is a scheduling tool, not a messenger.
+- California (×1): not an answer: California is a US state, not a messenger.
+- Canadian (×1): not an answer: Canadian is a nationality adjective, not a messenger.
+- Capazoo (×1): not an answer: Capazoo was a social network, and I am unsure it was a messenger.
+- Cara (×1): not an answer: Cara is an art-focused social network, not a messenger.
+- Category (×1): not an answer: Category is a generic term, not a named messenger.
+- CertWatch (×1): not an answer: CertWatch is a certificate monitoring service, not a messenger.
+- Chat (×1): not an answer: Chat is a generic term, not a specific named messenger.
+- Chat log (×1): not an answer: A chat log is a record of conversations, not a messenger.
+- Chat/Logs (×1): not an answer: Chat/Logs is a generic phrase, not a named messenger.
+- ChatSecure (×1): **to the Inbox** as ChatSecure (race): ChatSecure is an encrypted XMPP instant messaging client for mobile devices.
+- ChatZilla (×1): **to the Inbox** as ChatZilla (leak): ChatZilla is a Mozilla-based IRC client.
+- Chatbot (×1): not an answer: A chatbot is a generic kind of program, not a named messenger.
+- China (×1): not an answer: China is a country, not a messenger.
+- Chrome (×1): not an answer: Chrome is a web browser, not a messenger.
+- ChromeOS (×1): not an answer: ChromeOS is an operating system, not a messenger.
+- Circuit (×1): **to the Inbox** as Circuit (race): Circuit by Unify is an enterprise team-chat and instant-messaging app, though it is less widely known than mainstream messengers.
+- Cisco Jabber (×1): **to the Inbox** as Cisco Jabber (npe): Cisco Jabber is a named enterprise instant-messaging client built on XMPP.
+- Citadel (×1): not an answer: Citadel is a BBS and messaging system, not an instant messenger.
+- Clapper (×1): not an answer: Not a named instant messenger; it is a media player or a joke.
+- Client (×1): not an answer: A generic term, not a named instance.
+- Client / XEP (×1): not an answer: XEP is an XMPP extension specification, not a named messenger.
+- Client software (×1): not an answer: A generic category, not a named instance.
+- Clients (×1): not an answer: A generic category, not a named instance.
+- Cloob (×1): not an answer: Not a recognised instant messenger, and I am unsure of it.
+- Closed (×1): not an answer: Not an instant messenger.
+- Clubhouse (×1): not an answer: Clubhouse is an audio social network whose main purpose is not messaging.
+- Coccinella (×1): **to the Inbox** as Coccinella (heisenbug): Coccinella is a real, niche Jabber/XMPP instant-messaging client.
+- Cohost (×1): not an answer: Cohost is a social blogging platform whose main purpose is not messaging.
+- Common terms (×1): not an answer: Not a named instance.
+- Communiqué (×1): not an answer: A generic word, not a named instant messenger.
+- Community (×1): not an answer: A generic term, not a named instance.
+- Comparison of clients (×1): not an answer: A article or list title, not a named instance.
+- Components (×1): not an answer: A generic term, not a named instance.
+- Comunes Collective (×1): not an answer: Not a recognised instant messenger.
+- Concepts (×1): not an answer: A generic term, not a named instance.
+- Confessions page (×1): not an answer: Not an instant messenger.
+- Contact (×1): not an answer: A generic term, not a named instance.
+- Contact list (×1): not an answer: A feature of messengers, not a named instance.
+- Contacts (×1): not an answer: A generic term, not a named instance.
+- Content adaptation (×1): not an answer: Not an instant messenger.
+- Continuity (×1): not an answer: Not an instant messenger; it is a Apple feature for handoff between devices, not a chat service.
+- Converse.js (×1): **to the Inbox** as Converse.js (race): A JavaScript library and web client for XMPP instant messaging.
+- Crashlytics (×1): not an answer: A crash-reporting tool, not a messaging service.
+- Cross-platform (×1): not an answer: A generic adjective, not a named messenger.
+- Culver City (×1): not an answer: A city in California.
+- Currents (×1): not an answer: Google's former enterprise social feature, not an instant messenger.
+- Customizable themes (×1): not an answer: A generic feature description, not a named messenger.
+- Cyworld (×1): not an answer: A Korean social network whose main purpose is not messaging.
+- DALnet (×1): not an answer: An IRC network, not an instant messenger or protocol itself.
+- DCC (×1): not an answer: An IRC subprotocol for direct file transfer and chat, not a named messenger.
+- DCCP (×1): not an answer: A transport-layer protocol unrelated to instant messaging.
+- DDP (×1): not an answer: The Meteor Distributed Data Protocol, not a messaging protocol.
+- DHCP (×1): not an answer: A network address configuration protocol, not a messenger.
+- DHT (×1): not an answer: A distributed hash table concept, not a messenger.
+- DJabberd (×1): **to the Inbox** as DJabberd (heisenbug): A Java server implementing the Jabber/XMPP instant messaging protocol.
+- DNS (×1): not an answer: The Domain Name System, not a messenger.
+- DOAP (×1): not an answer: An RDF vocabulary for describing projects, not a messenger.
+- Deferred (×1): not an answer: A generic programming term, not a messenger.
+- Defunct (×1): not an answer: An adjective, not a named messenger.
+- Delhi (×1): not an answer: A city in India.
+- Desktop (×1): not an answer: A generic term, not a named messenger.
+- Diaspora (×1): not an answer: A decentralized social network whose main purpose is not messaging.
+- Digital AMPS (×1): not an answer: A cellular telephony standard, not a messenger.
+- DingTalk (×1): **to the Inbox** as DingTalk (leak): An Alibaba enterprise messaging and collaboration app.
+- Dino (×1): **to the Inbox** as Dino (heisenbug): A desktop XMPP instant messaging client for Linux.
+- Dino [ 8 ] (×1): not an answer: Not an instant messenger; it's not a messaging service, client, or protocol.
+- DoS attack (×1): not an answer: A denial-of-service attack, not a messenger.
+- Dogolachan (×1): not an answer: Not a messenger, and I'm unsure it exists as one.
+- Douban (×1): not an answer: A Chinese review and social site whose main purpose is not messaging.
+- Douglas Adams (×1): not an answer: A person (author), not a messenger.
+- Douyin (×1): not an answer: A short-video platform, not primarily a messenger.
+- Draugiem.lv (×1): not an answer: A social network whose main purpose is not messaging.
+- Dresden (×1): not an answer: A city, not a messenger.
+- Drive (×1): not an answer: A cloud file storage service, not a messenger.
+- Dropbox (×1): not an answer: A file hosting service, not a messenger.
+- Dubai (×1): not an answer: A city, not a messenger.
+- Dvach (×1): not an answer: An imageboard, not a messenger.
+- E2EE (×1): not an answer: End-to-end encryption, a technique rather than a messenger.
+- ECN (×1): not an answer: Explicit Congestion Notification, a networking mechanism, not a messenger.
+- EFnet (×1): **to the Inbox** as EFnet (leak): A named IRC network that people chatted on, which fits the chat-protocol accepted category.
+- ERC (×1): **to the Inbox** as ERC (race): A real IRC client for Emacs, so a chat client people used.
+- Echo (×1): not an answer: Amazon's smart speaker line, not a messenger.
+- Edmodo (×1): not an answer: An education social network whose main purpose is not messaging.
+- Eggdrop (×1): not an answer: An IRC bot rather than a messenger or chat client people used to talk.
+- Eiffel (×1): not an answer: A tower or programming language, not a messenger.
+- Ello (×1): not an answer: A social network whose main purpose is not messaging.
+- Email address (×1): not an answer: An identifier, not a messenger.
+- Email notifications (×1): not an answer: A feature, not a messenger.
+- Emojli (×1): not an answer: A misspelling of nothing real, so not a messenger.
+- Emoticon (×1): not an answer: A text symbol, not a messenger.
+- Encryption (×1): not an answer: A cryptographic technique, not a messenger.
+- End-to-end encryption (×1): not an answer: A security property of messaging, not a messenger.
+- Escalus (×1): not an answer: An Erlang test framework for XMPP servers, not a messaging client or service.
+- Events (×1): not an answer: Generic term, not a named messenger.
+- Experimental (×1): not an answer: Not a named messenger.
+- Extreme Memory Profile (×1): not an answer: A memory-overclocking standard, not a messenger.
+- Eyegroove (×1): not an answer: A music-making app, not a messenger.
+- FTP (×1): not an answer: A file transfer protocol, not a messaging protocol.
+- FaceTime (×1): not an answer: Primarily a video and audio calling service, not an instant messenger.
+- Facebook (×1): not an answer: A social network whose main purpose is not messaging.
+- Facebook Chat (×1): **to the Inbox** as Facebook Chat (leak): Facebook's built-in instant messaging service, XMPP-based, which most players would not think of first.
+- Facebook apps (×1): not an answer: Generic term, not a named messenger.
+- Facebook profile (×1): not an answer: A social network feature, not a messenger.
+- Federated (×1): not an answer: A generic architecture term, not a named messenger.
+- Fediverse (×1): not an answer: A federated social network ecosystem, not a messenger.
+- Fedora (×1): not an answer: A Linux distribution.
+- File sharing (×1): not an answer: A generic activity, not a named messenger.
+- Final (×1): not an answer: Not a named messenger.
+- Finder (×1): not an answer: The macOS file manager, not a messenger.
+- Fire (×1): not an answer: Not a named messenger.
+- Firefox (×1): not an answer: A web browser.
+- FirstClass (×1): not an answer: A groupware and email system, not known as an instant messenger.
+- FitFinder (×1): not an answer: Not a named messenger.
+- Flock (×1): **to the Inbox** as Flock (race): Flock was a team chat and messaging app, a rare pick for this prompt.
+- Flood (×1): not an answer: A torrent web interface, not a messenger.
+- Fluxer (×1): not an answer: Not confidently identified as a named instant messenger, so treated as unsure.
+- Foursquare (×1): not an answer: A location-based social network whose main purpose is not messaging.
+- Foursquare City Guide (×1): not an answer: A Foursquare location app, not an instant messenger.
+- Fractal (×1): **to the Inbox** as Fractal (race): A GNOME Matrix client for instant messaging.
+- Free Culture (×1): not an answer: A book and movement about free culture, not a messenger.
+- FreeUniBG (×1): not an answer: Not a recognized instant messenger.
+- Freenode (×1): **to the Inbox** as Freenode (leak): A well-known IRC network that people chatted on.
+- Friedhelm Hillebrand (×1): not an answer: A person's name, not a messenger.
+- FriendFeed (×1): not an answer: A social aggregator whose main purpose is not messaging.
+- Friendica (×1): not an answer: A federated social network whose main purpose is not messaging.
+- Friends Reunited (×1): not an answer: A social network for reconnecting with old schoolmates, not messaging.
+- Friendster (×1): not an answer: A social network whose main purpose is not messaging.
+- Fuze Box (×1): not an answer: Not confidently identified as a named instant messenger.
+- GCM (×1): not an answer: Google Cloud Messaging is push infrastructure, not an instant messenger.
+- GIF (×1): not an answer: An image format, not a messenger.
+- GIFs (×1): not an answer: An image format, not a messenger.
+- GNOME desktop (×1): not an answer: A desktop environment, not a messenger.
+- GNU social (×1): not an answer: A federated microblogging social network whose main purpose is not messaging.
+- GPL (×1): not an answer: A software license, not a messenger.
+- GPL-3.0 (×1): not an answer: A software license, not a messenger.
+- GPL-3.0-only (×1): not an answer: A software license identifier, not a messenger.
+- GSM (×1): not an answer: A mobile telephony standard, not an instant messenger.
+- GSMA (×1): not an answer: A mobile industry trade association, not a messenger.
+- Gab (×1): not an answer: A social network whose main purpose is not messaging.
+- Gajim [ 37 ] (×1): the model's name 'Gajim' is already in the bank: A well-known XMPP/Jabber instant messaging client.
+- Game platform (×1): not an answer: A generic category, not a named instance of an instant messenger.
+- GameSurge (×1): **to the Inbox** as GameSurge (heisenbug): A real IRC network for gamers, and IRC is a chat protocol people used to chat.
+- Gapo (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- Gas (×1): not an answer: Not a recognisable messenger or misspelling of one.
+- Geni.com (×1): not an answer: A genealogy social network, not a messaging service.
+- Gettr (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- GitHub (×1): not an answer: A code hosting platform with no instant messaging as its purpose.
+- Gitter (×1): **to the Inbox** as Gitter (race): A developer chat service whose main purpose is messaging.
+- Gmail (×1): not an answer: An email service, not an instant messenger.
+- Google (×1): not an answer: A company name, not a messaging service.
+- Google Buzz (×1): not an answer: A social network and microblogging service, not mainly messaging.
+- Google Calendar (×1): not an answer: A calendar app, not a messaging service.
+- Google Chat (×1): **to the Inbox** as Google Chat (leak): Google's real instant messaging service, formerly Hangouts Chat.
+- Google Chrome (×1): not an answer: A web browser, not a messaging service.
+- Google Classroom (×1): not an answer: An education platform, not a messaging service.
+- Google Contacts (×1): not an answer: An address book, not a messaging service.
+- Google Currents (×1): not an answer: A news and social reading platform, not mainly messaging.
+- Google Docs (×1): not an answer: A document editor, not a messaging service.
+- Google Docs suite (×1): not an answer: A productivity suite, not a messaging service.
+- Google Drive (×1): not an answer: A cloud file storage service, not a messaging service.
+- Google Duo (×1): not an answer: A video calling app whose main purpose is calls, not instant messaging.
+- Google Groups (×1): not an answer: A group mailing and forum service, not instant messaging.
+- Google Meet (×1): not an answer: A video conferencing service, not mainly messaging.
+- Google Messages (×1): **to the Inbox** as Google Messages (leak): Google's Android messaging app for SMS and RCS chat.
+- Google Play Store (×1): not an answer: An app store, not a messaging service.
+- Google Summer of Code (×1): not an answer: A Google program for student coding projects, not a messenger.
+- Google Voice (×1): not an answer: A telephony and voicemail service; its texting is secondary, so it is not primarily an instant messenger.
+- Google Workspace (×1): not an answer: A productivity suite; its chat feature is one part, not an instant messenger in itself.
+- Google account (×1): not an answer: An identity account, not a messaging service.
+- Google+ (×1): not an answer: A social network whose main purpose is not messaging, so it is excluded.
+- Gowalla (×1): not an answer: A location check-in social network, not a messenger.
+- GreenJab (×1): not an answer: Unsure whether this is a real named messenger.
+- Grono.net (×1): not an answer: A social network whose main purpose is not messaging, so it is excluded.
+- Group Blogs (×1): not an answer: Not a named messaging service.
+- Group Calendar (×1): not an answer: Not a messaging service; a calendar feature.
+- Group Tasks (×1): not an answer: Not a messaging service; a task feature.
+- Group threads (×1): not an answer: A generic term for conversations, not a named instance.
+- GroupMe (×1): **to the Inbox** as GroupMe (leak): A real group messaging app, owned by Microsoft.
+- Groups (×1): not an answer: Generic term, not a named instance.
+- Growlr (×1): not an answer: A social dating app, not an instant messenger.
+- H.323 (×1): not an answer: A video conferencing protocol suite, not an instant messaging protocol.
+- HCL Connections (×1): not an answer: An enterprise social and collaboration platform whose main purpose is not instant messaging.
+- HCL Sametime (×1): **to the Inbox** as HCL Sametime (heisenbug): A real enterprise instant messaging and presence platform, formerly IBM Lotus Sametime.
+- HTTP (×1): not an answer: A web protocol, not an instant messaging protocol.
+- HTTP/3 (×1): not an answer: A web protocol version, not an instant messenger.
+- HTTPS (×1): not an answer: A web security protocol, not an instant messenger.
+- Hall.com (×1): not an answer: Unsure whether this was a messenger rather than a video chat service.
+- Hashtag (×1): not an answer: A tagging convention, not a messenger.
+- Heello (×1): not an answer: Unsure whether this is a real messaging service.
+- Hello (×1): not an answer: Too generic to confirm as a named instant messenger.
+- Heroku (×1): not an answer: Heroku is a cloud platform-as-a-service, not a messenger.
+- HexChat (×1): **to the Inbox** as HexChat (leak): HexChat is a graphical IRC client, so it is a chat client people used.
+- Hi5 (×1): not an answer: Hi5 is a social network whose main purpose is not messaging.
+- Highlight (×1): not an answer: Highlight is a generic term, not a messenger.
+- Hive Social (×1): not an answer: Hive Social is a social network whose main purpose is not messaging.
+- Home (×1): not an answer: Home is a generic term, not a messenger.
+- Homer (×1): not an answer: Homer is a joke or unrelated term, not a messenger.
+- Hostname (×1): not an answer: A hostname is a network identifier, not a messenger.
+- Hotmail (×1): not an answer: Hotmail is an email service, not an instant messenger.
+- Houseparty (×1): not an answer: Houseparty is a social video-chat app, unclear as instant messaging.
+- Hubski (×1): not an answer: Hubski is a link-aggregator social site, not a messenger.
+- Huddles (×1): not an answer: Huddles is mainly an audio feature, not a clearly named instant messenger.
+- HybridIRC (×1): not an answer: I am unsure this is a recognised named IRC client.
+- Hyves (×1): not an answer: Hyves is a social network whose main purpose is not messaging.
+- IBM (×1): not an answer: IBM is a company, not a messenger.
+- ICMP (×1): not an answer: ICMP is a network-diagnostic protocol, not a messaging protocol.
+- IETF (×1): not an answer: IETF is a standards body, not a messenger.
+- IGMP (×1): not an answer: IGMP is a multicast group-management protocol, not a messenger.
+- IGTV (×1): not an answer: IGTV is a video service, not a messenger.
+- IMAP (×1): not an answer: IMAP is an email retrieval protocol, not an instant messaging protocol.
+- IMPP (×1): **to the Inbox** as IMPP (heisenbug): IMPP was the IETF Instant Messaging and Presence Protocol working group and specification.
+- IMVU (×1): not an answer: IMVU is a 3D avatar social platform whose main purpose is not messaging.
+- IOS (×1): not an answer: iOS is a mobile operating system, not a messenger.
+- IP (×1): not an answer: IP is a network protocol, not a messenger.
+- IP address (×1): not an answer: An IP address is a network identifier, not a messenger.
+- IP addresses (×1): not an answer: Network addresses, not a messaging service, client or protocol.
+- IP telephony (×1): not an answer: A voice-over-IP category, not an instant messenger.
+- IP v4 v6 ICMP (×1): not an answer: Network protocols, not instant messaging.
+- IPP (×1): not an answer: Internet Printing Protocol, not a messaging protocol.
+- IPTV (×1): not an answer: Television delivered over IP, not messaging.
+- IPsec (×1): not an answer: A network security protocol suite, not messaging.
+- IPv4 (×1): not an answer: An internet protocol version, not messaging.
+- IPv6 (×1): not an answer: An internet protocol version, not messaging.
+- IRC Cloud (×1): **to the Inbox** as IRCCloud (leak): A hosted IRC client and chat service, so a real instant-messaging service.
+- IRC-Galleria (×1): **to the Inbox** as IRC Galleria (heisenbug): A Japanese IRC chat network, though obscure.
+- IRCX (×1): **to the Inbox** as IRCX (race): Microsoft's extended IRC chat protocol.
+- IRCd (×1): not an answer: A generic term for IRC server software, not a named messenger.
+- IRCnet (×1): **to the Inbox** as IRCnet (race): A long-running named IRC chat network.
+- ISP (×1): not an answer: Internet service provider, not messaging.
+- IceWarp (×1): not an answer: A mail and groupware suite whose main purpose is not messaging.
+- IdeaPlane (×1): not an answer: No known instant messenger by this name.
+- Ident (×1): not an answer: The identd user-identification protocol, not messaging.
+- Idka (×1): not an answer: No known instant messenger by this name.
+- Ii (×1): not an answer: Not a recognisable instant messenger.
+- Illumos (×1): not an answer: An operating system, not messaging.
+- Imo (×1): **to the Inbox** as imo (race): A real video-calling and messaging app.
+- Implications (×1): not an answer: A word, not an instant messenger.
+- Individual (×1): not an answer: A word, not an instant messenger.
+- Infobot (×1): not an answer: A bot program for IRC and Usenet, not a messenger.
+- Instagram (×1): not an answer: A photo-sharing social network whose main purpose is not messaging.
+- Instant messaging (×1): not an answer: A generic category name, not a named instance of an instant messenger.
+- Internet (×1): not an answer: A global network, not an instant messenger.
+- Internet Protocol (×1): not an answer: A networking protocol for addressing and routing, not a messaging protocol.
+- Internet domain (×1): not an answer: A DNS naming concept, not a messenger.
+- Internet layer (×1): not an answer: A layer of the TCP/IP model, not a messenger.
+- Internet of Things (×1): not an answer: A device-networking concept, not a messenger.
+- Internet protocol suite (×1): not an answer: The TCP/IP protocol stack, not a messenger.
+- Ircle (×1): **to the Inbox** as Ircle (race): A real Mac IRC client, though fairly obscure.
+- Iris (×1): not an answer: Known mainly as an XMPP library used by Psi, not a chat client; unsure it qualifies.
+- Irssi (×1): **to the Inbox** as Irssi (leak): A well-known terminal IRC client.
+- Issues (×1): not an answer: A GitHub tracking feature, not a messenger.
+- JAJC (×1): **to the Inbox** as JAJC (heisenbug): Java Advanced Jabber Client, a real but very obscure Jabber client.
+- JAXL (×1): not an answer: An XMPP client library for PHP, not a messenger itself.
+- JMAP (×1): not an answer: An email access protocol, not an instant messaging protocol.
+- JSJaC (×1): not an answer: A JavaScript Jabber library, not a messenger itself.
+- JSXC (×1): **to the Inbox** as JSXC (heisenbug): A real browser-based XMPP chat client, very obscure.
+- Jabber ID (×1): not an answer: An address identifier format, not a messenger.
+- JabberCat (×1): not an answer: Unsure it is a real named Jabber messenger.
+- JabberLib (×1): not an answer: A programming library, not a messenger itself.
+- Jackline (×1): **to the Inbox** as Jackline (heisenbug): A real XMPP client for Android, very obscure.
+- Jaiku (×1): not an answer: A microblogging and lifestreaming service whose main purpose is not messaging.
+- Jamboard (×1): not an answer: A Google digital whiteboard, not a messenger.
+- Jami (×1): **to the Inbox** as Jami (race): A real free, privacy-focused messaging app, rare among players.
+- Jappix (×1): **to the Inbox** as Jappix (race): A real web-based XMPP chat client, fairly rare.
+- Jarkko Oikarinen (×1): not an answer: A person, the creator of IRC, not a messenger.
+- JavaME (×1): not an answer: Java Micro Edition is a platform, not a messenger.
+- JavaScript (×1): not an answer: A programming language, not a messenger.
+- Jeremie Miller (×1): not an answer: A person (creator of Jabber), not a messenger.
+- Jingle (×1): not an answer: An XMPP extension for media sessions, not an instant messenger itself.
+- JioChat (×1): **to the Inbox** as JioChat (race): A real Indian instant-messaging app.
+- Jitsi (×1): **to the Inbox** as Jitsi (race): A multi-protocol IM and VoIP client, now best known for video conferencing.
+- Jobs (×1): not an answer: Not a messenger; too vague to be a named product.
+- Jongla (×1): not an answer: Unsure whether this is a real messaging service.
+- Jreen (×1): not an answer: A Qt XMPP library, not a messenger client.
+- K-pop (×1): not an answer: A music genre, not a messenger.
+- KDE (×1): not an answer: A desktop environment, not a messenger.
+- KVIrc (×1): **to the Inbox** as KVIrc (leak): A chat client for IRC, a chat protocol people used to talk through.
+- Kaidan (×1): **to the Inbox** as Kaidan (heisenbug): A real XMPP chat client for desktop and mobile.
+- Kaidan [ 12 ] (×1): the model's name 'Kaidan' is **in the Inbox only: still rejected in play**: Refers to the real XMPP client Kaidan; the bracketed citation is noise.
+- Kaidan [ 39 ] (×1): the model's name 'Kaidan' is **in the Inbox only: still rejected in play**: Refers to the real XMPP client Kaidan; the bracketed citation is noise.
+- Kakao (×1): the model's name 'KakaoTalk' is already in the bank: Short name for KakaoTalk, a major South Korean messenger.
+- Kavin Bharti Mittal (×1): not an answer: A businessman (Airtel executive), not a messenger.
+- Keek (×1): not an answer: A video-sharing social network, not primarily a messenger.
+- Keet (×1): **to the Inbox** as Keet (heisenbug): A peer-to-peer messaging and video app from Holepunch.
+- Kerberos (×1): not an answer: An authentication protocol, not a messenger.
+- Kontalk (×1): **to the Inbox** as Kontalk (heisenbug): A real XMPP-based messaging app for Android.
+- Konversation (×1): **to the Inbox** as Konversation (leak): An IRC client for KDE, a chat client for a chat protocol.
+- Koo (×1): not an answer: A microblogging platform, not primarily a messenger.
+- Kopete [ 40 ] (×1): the model's name 'Kopete' is already in the bank: KDE's multi-protocol instant messaging client; the bracketed citation is noise.
+- Kuaishou (×1): not an answer: A short-video platform, not a messenger.
+- Kumu (×1): not an answer: Kumu is a visual collaboration and network-mapping platform, not a messenger.
+- Kune (×1): not an answer: Kune is a web groupware and collaboration platform, not an instant messenger.
+- L4S (×1): not an answer: L4S is a low-latency congestion-control architecture for networks, not a messenger.
+- LAN messenger (×1): not an answer: This is a generic description of a category, not a specific named instance.
+- LDAP (×1): not an answer: LDAP is a directory-access protocol, not a messaging service.
+- LTE (×1): not an answer: LTE is a cellular radio standard, not a messaging service.
+- LY Corporation (×1): not an answer: LY Corporation is a company that operates LINE, not a messenger itself.
+- Lark (×1): **to the Inbox** as Lark (race): Lark is ByteDance's workplace messaging and collaboration app, a real instant messenger.
+- LeafChat (×1): not an answer: I cannot identify a real, named chat product by this name.
+- Lemon8 (×1): not an answer: Lemon8 is a lifestyle social app, not primarily a messenger.
+- Letterboxd (×1): not an answer: Letterboxd is a film-logging social network, not a messenger.
+- Libera Chat (×1): **to the Inbox** as Libera Chat (race): Libera Chat is a well-known IRC network where people chatted in real time.
+- Libervia (×1): **to the Inbox** as Libervia (heisenbug): Libervia is a real XMPP client, formerly known as Salut à Toi.
+- Libon (×1): **to the Inbox** as Libon (heisenbug): Libon was a real VoIP and instant messaging app.
+- Libraries (×1): not an answer: This is a generic term for software libraries, not a messenger.
+- Library (×1): not an answer: This is a generic term for software libraries, not a messenger.
+- Library and plug-ins (×1): not an answer: This is a generic description, not a messenger.
+- License (×1): not an answer: A license is a legal term, not a messenger.
+- Lifeknot (×1): not an answer: I cannot identify a real, named messenger by this name.
+- Like button (×1): not an answer: A like button is a UI element, not a messenger.
+- Likee (×1): not an answer: Likee is a short-video app, not a messenger.
+- Line Corporation (×1): not an answer: This is the company name, not the LINE messenger itself.
+- Link layer (×1): not an answer: The link layer is a networking concept, not a messenger.
+- LinkedIn (×1): not an answer: LinkedIn is a professional social network whose main purpose is not messaging.
+- Linkinus (×1): **to the Inbox** as Linkinus (heisenbug): Linkinus was a real IRC client for Mac OS X.
+- Linphone (×1): **to the Inbox** as Linphone (heisenbug): A SIP softphone that includes built-in SIP MESSAGE instant chat.
+- Linux (×1): not an answer: An operating system kernel, not a messenger.
+- List of SIP software (×1): not an answer: A reference list page, not a single messenger.
+- List of commands (×1): not an answer: Not a messaging service or client.
+- LiveJournal (×1): not an answer: A blogging and journaling community whose main purpose is not messaging.
+- London Underground (×1): not an answer: A rail transit system.
+- Loops (×1): not an answer: Not a recognised instant messenger.
+- Loudmouth (×1): not an answer: An XMPP library rather than a messenger people chatted with.
+- LunarStorm (×1): not an answer: A social community site whose main purpose is not messaging.
+- M virtual assistant (×1): not an answer: A virtual assistant, not a messenger.
+- MAC (×1): not an answer: An acronym for addressing or security concepts, not a messenger.
+- MGCP (×1): not an answer: A call-control protocol for voice gateways, not a chat protocol.
+- MIT (×1): not an answer: A university, not a messenger.
+- MIT license (×1): not an answer: A software license, not a messenger.
+- MLS (×1): **to the Inbox** as MLS (race): Messaging Layer Security, an IETF protocol for end-to-end encrypted group messaging used by chat apps.
+- MMS (×1): not an answer: A multimedia text messaging standard, not an instant messenger.
+- MPL-2.0 (×1): not an answer: A software license, not a messenger.
+- MQTT (×1): not an answer: A publish-subscribe IoT protocol, not a chat protocol people used.
+- MSN Chat (×1): **to the Inbox** as MSN Chat (race): Microsoft's MSN web chat rooms service that people chatted in.
+- MSNP (×1): **to the Inbox** as MSNP (leak): The Microsoft Notification Protocol behind MSN Messenger and Windows Live Messenger.
+- MTProto (×1): **to the Inbox** as MTProto (leak): Telegram's messaging protocol.
+- MX TakaTak (×1): not an answer: A short-video social app, not a messenger.
+- Mac (×1): not an answer: A computer line, not a messenger.
+- Mac OS X (×1): not an answer: An operating system, not a messenger.
+- Mac OS X 10.6.6 (×1): not an answer: An operating system release, not a messenger.
+- Mac OS X 10.7 "Lion (×1): not an answer: An operating system version, not a messenger.
+- Mac OS X 10.9.2 (×1): not an answer: An operating system version, not a messenger.
+- Mac OS X Lion (×1): not an answer: An operating system version, not a messenger.
+- Macintosh (×1): not an answer: A computer line, not a messenger.
+- Macromedia (×1): not an answer: A software company, not a messenger.
+- Macs (×1): not an answer: Computers, not a messenger.
+- Mail.Ru (×1): not an answer: A mail and portal company; the guess does not name its IM client, Mail.Ru Agent.
+- Makeoutclub.com (×1): not an answer: A dating and social site, not primarily messaging.
+- Maps (×1): not an answer: A map app, not messaging.
+- Marco Polo (×1): **to the Inbox** as Marco Polo (leak): A real video-messaging app.
+- Mark Spencer (×1): not an answer: A person, not a messenger.
+- Mashable (×1): not an answer: A news site, not a messenger.
+- Mastodon (×1): not an answer: A microblogging social network, not primarily messaging.
+- Matrix ID (×1): the model's name 'Matrix' is already in the bank: Refers to the Matrix open messaging protocol; the ID is only an identifier.
+- Max (×1): **to the Inbox** as MAX (race): A real messenger launched by VK in 2025.
+- Me2day (×1): not an answer: A Korean microblogging service, not messaging.
+- MeWe (×1): not an answer: A social network, not primarily messaging.
+- Meerkat (×1): not an answer: A live-streaming app, not messaging.
+- Meet (×1): not an answer: Video conferencing, not instant messaging.
+- Meetup (×1): not an answer: An event-organising site, not messaging.
+- Membership (×1): not an answer: Not a named product.
+- Messages (×1): **to the Inbox** as Messages (npe): Apple's Messages app is a real instant messenger.
+- Messages app (×1): the model's name 'Messages' is **in the Inbox only: still rejected in play**: Apple's Messages app is a real instant messenger.
+- Messaging apps (×1): not an answer: A generic category, not a named instance.
+- Messenger (×1): **to the Inbox** as Messenger (off-by-one): Facebook Messenger is a real, named instant messenger.
+- Messenger Kids (×1): **to the Inbox** as Messenger Kids (leak): Meta's child-oriented chat app for Messenger, a real instant messenger.
+- Meta Platforms (×1): not an answer: A parent company, not a messaging service.
+- Miaopai (×1): not an answer: A short-video and social platform, not primarily messaging.
+- Mibbit (×1): **to the Inbox** as Mibbit (leak): A web-based IRC chat client.
+- Micropub (×1): not an answer: A publishing protocol for posting content, not messaging.
+- Microsoft (×1): not an answer: A company, not a messenger.
+- Microsoft 365 (×1): not an answer: An office productivity suite, not an instant messenger.
+- Microsoft Comic Chat (×1): **to the Inbox** as Microsoft Comic Chat (heisenbug): A chat client for IRC that displayed conversations as comic panels.
+- Microsoft Corporation (×1): not an answer: A company, not a messenger.
+- Microsoft Phone Link (×1): not an answer: A phone-to-PC linking app whose main purpose is not messaging.
+- Microsoft Windows (×1): not an answer: An operating system, not a messenger.
+- Microsoft account (×1): not an answer: An identity login, not a messaging service.
+- Miiverse (×1): not an answer: Nintendo's social network, not primarily messaging.
+- Minds (×1): not an answer: A social network, not primarily messaging.
+- Misskey (×1): not an answer: A federated microblogging platform, not primarily messaging.
+- MixBit (×1): not an answer: A short-video platform, not messaging.
+- Mixi (×1): not an answer: A social networking site, not primarily messaging.
+- Mobile (×1): not an answer: A generic term, not a named messenger.
+- Mobile marketing (×1): not an answer: A marketing practice, not a messenger.
+- Mobilizon (×1): not an answer: A federated event-organising platform, not messaging.
+- Mobli (×1): not an answer: A photo and video sharing app, not messaging.
+- Moments (×1): not an answer: A social feed feature in WeChat, not a messenger.
+- Monal IM (×1): **to the Inbox** as Monal IM (race): An iOS and macOS XMPP instant messaging client.
+- Monal IM [ 14 ] (×1): the model's name 'Monal IM' is **in the Inbox only: still rejected in play**: Same real XMPP client, with stray citation-style brackets appended.
+- Monal IM [ 42 ] (×1): the model's name 'Monal IM' is **in the Inbox only: still rejected in play**: Same real XMPP client, with stray citation-style brackets appended.
+- Monogatary.com (×1): not an answer: A storytelling platform, not a messenger.
+- Monthly active users (×1): not an answer: A metric, not a named service.
+- Moodle (×1): not an answer: A learning management system, not a messenger.
+- Mountain View (×1): not an answer: A city in California, not a messenger.
+- Movim (×1): **to the Inbox** as Movim (race): A decentralised XMPP/Jabber-based social and messaging client.
+- Movim [ 43 ] (×1): the model's name 'Movim' is **in the Inbox only: still rejected in play**: Same as Movim; the bracketed citation marker is stripped.
+- Mozilla Thunderbird (×1): not an answer: Primarily an email client, not an instant messenger.
+- Mugshot (×1): not an answer: A social network for GNOME users, not a messenger.
+- Multi-IM (×1): not an answer: A generic description of a category, not a named product.
+- Multi-protocol (×1): not an answer: A generic description, not a named product.
+- Multiply (×1): not an answer: A social network, not a messenger.
+- Mumble (×1): not an answer: A voice chat application, not a text instant messenger.
+- Mumble [ 33 ] (×1): not an answer: A voice chat application, not a text instant messenger.
+- Musical.ly (×1): not an answer: A music video social app, not a messenger.
+- My World@Mail.Ru (×1): not an answer: A social network, not a messenger.
+- Myspace (×1): not an answer: A social network whose main purpose is not messaging.
+- N/A (×1): not an answer: Not an answer.
+- NDP (×1): not an answer: Not a recognised messenger.
+- NET Framework (×1): not an answer: A software framework, not a messenger.
+- NK.pl (×1): not an answer: A Polish social network, not a messenger.
+- NLnet Foundation (×1): not an answer: A funding organisation, not a messenger.
+- NNTP (×1): not an answer: A Usenet news protocol, not an instant messaging protocol.
+- NTP (×1): not an answer: A time synchronisation protocol, not a messenger.
+- Name (×1): not an answer: Not a named instance of a messenger.
+- Natter (×1): not an answer: No well-known instant messenger by this name; unsure.
+- Naver Corporation (×1): not an answer: A company, not a messenger; its LINE app is the messenger, not the corporation.
+- Netlog (×1): not an answer: A social network whose main purpose is not messaging.
+- Netsplit (×1): not an answer: An IRC term for a network split, not a messenger.
+- Nettalk (×1): not an answer: Unsure whether it is a messaging service rather than a voice or device product.
+- Network (×1): not an answer: A generic term, not a named instant messenger.
+- Networks (×1): not an answer: A generic term, not a named instant messenger.
+- New Hope (×1): not an answer: Not a known instant messenger.
+- News (×1): not an answer: A generic term, not a named instant messenger.
+- Nexopia (×1): not an answer: A social network whose main purpose is not messaging.
+- Nextdoor (×1): not an answer: A neighbourhood social network whose main purpose is not messaging.
+- Nickname (×1): not an answer: A generic term, not a named instant messenger.
+- Ning (×1): not an answer: A platform for building social networks, not a messenger.
+- Nokia Asha (×1): not an answer: A line of feature phones, not an instant messenger.
+- Nostr (×1): not an answer: A decentralised social protocol whose main purpose is not messaging.
+- Not Safe For Work (×1): not an answer: An internet acronym, not an instant messenger.
+- Notification Center (×1): not an answer: A macOS feature, not an instant messenger.
+- OFTC (×1): not an answer: An IRC network rather than a messenger client or protocol; unsure.
+- ONC/RPC (×1): not an answer: A remote procedure call protocol, not an instant messenger.
+- OS X Mountain Lion (×1): not an answer: An operating system release; its Messages app is not the OS itself.
+- OS X Yosemite (×1): not an answer: An operating system release, not an instant messenger.
+- OSPF (×1): not an answer: A routing protocol, not an instant messenger.
+- OStatus (×1): not an answer: A federated social-networking protocol whose main purpose is not messaging.
+- ObjXMPP (×1): not an answer: An XMPP library for Objective-C, not a client or protocol people chatted with; unsure.
+- Odnoklassniki (×1): not an answer: A social network whose main purpose is not messaging.
+- Office 365 (×1): not an answer: A productivity suite; its Teams component is not the suite itself.
+- OkCupid (×1): not an answer: A dating website, not an instant messenger.
+- Online chat (×1): not an answer: A generic category, not a named instance of an instant messenger.
+- Online community (×1): not an answer: A generic category, not a named instance of an instant messenger.
+- Online dating (×1): not an answer: A generic category, not a named instance of an instant messenger.
+- Online identity (×1): not an answer: A generic concept, not an instant messenger.
+- Online petitions (×1): not an answer: A generic concept, not an instant messenger.
+- Open (×1): not an answer: Too vague to identify any instant messenger.
+- Open Mobile Alliance (×1): not an answer: A standards body; its IMPS spec is a protocol, but the organization itself is not one.
+- Open Standard (×1): not an answer: A generic concept, not a named instant messenger.
+- Open source (×1): not an answer: A licensing model, not an instant messenger.
+- Open standard (×1): not an answer: A generic concept, not a named instant messenger.
+- OpenDomain.org (×1): not an answer: Not a known instant messaging service, client, or protocol.
+- OpenSocial (×1): not an answer: A social-network API specification, not an instant messenger.
+- Operator (×1): not an answer: A generic term, not an instant messenger.
+- Orkut (×1): not an answer: A social network whose main purpose is not messaging, so it is excluded.
+- Otter.ai (×1): not an answer: A transcription service, not an instant messenger.
+- Overview (×1): not an answer: A generic word, not an instant messenger.
+- P2P (×1): not an answer: A network architecture, not an instant messenger.
+- PCMag (×1): not an answer: A computing magazine, not an instant messenger.
+- PIRCH (×1): **to the Inbox** as PIRCH (race): PIRCH is a real Windows IRC chat client.
+- PJIRC (×1): **to the Inbox** as PJIRC (heisenbug): PJIRC is a real Java-based IRC chat client.
+- POP (×1): not an answer: Post Office Protocol is an email protocol, not an instant messenger.
+- POP3 (×1): not an answer: Post Office Protocol version 3 is an email protocol, not an instant messenger.
+- PPP (×1): not an answer: Point-to-Point Protocol is a link-layer protocol, not an instant messenger.
+- PTP (×1): not an answer: Picture Transfer Protocol or point-to-point, not an instant messenger.
+- Palringo (×1): **to the Inbox** as Palringo (race): Palringo was a real mobile instant-messaging service and app popular in the UK in the 2000s.
+- Parler (×1): not an answer: Parler is a microblogging social network whose main purpose is not messaging.
+- Path (×1): not an answer: Path was a private social network and photo-sharing app, not primarily a messenger.
+- Peach (×1): not an answer: Peach was a social network app whose main purpose was not messaging.
+- Peeple (×1): not an answer: Peeple was a people-review app, not an instant messenger.
+- Peer-to-peer (×1): not an answer: Peer-to-peer is a network architecture, not a named instance of an instant messenger.
+- Periscope (×1): not an answer: Periscope is a live video streaming app, not an instant messenger.
+- Personal (×1): not an answer: Personal is a generic word, not a named instant messenger.
+- Pheed (×1): not an answer: Pheed was a multimedia social network whose main purpose was not messaging.
+- Philadelphia (×1): not an answer: Philadelphia is a city, not an instant messenger.
+- Phone number (×1): not an answer: A phone number is an identifier, not an instant messenger.
+- Photo (×1): not an answer: Photo is a generic term, not an instant messenger.
+- PhotoDNA (×1): not an answer: PhotoDNA is a Microsoft image-hashing technology, not an instant messenger.
+- Piczo (×1): not an answer: Piczo was a web hosting and social community site, not an instant messenger.
+- Pidgin Finch (×1): the model's name 'Finch' is already in the bank: Finch is the real text-mode console client of the libpurple/Pidgin instant-messaging family.
+- Pidgin [ 44 ] (×1): not an answer: No Pidgin release numbered 44 exists; this is not a real named instance.
+- Pillowfort (×1): not an answer: Pillowfort is a social blogging platform, not primarily a messenger.
+- Pincong (×1): not an answer: Pincong is a Chinese social and forum platform, not an instant messenger.
+- Pinger (×1): **to the Inbox** as Pinger (leak): Pinger (later TextFree) was a real free texting and messaging app.
+- Pinterest (×1): not an answer: Pinterest is a visual discovery social network, not an instant messenger.
+- Pixelfed (×1): not an answer: Pixelfed is a federated photo-sharing platform, not a messenger.
+- Pixnet (×1): not an answer: Pixnet is a Taiwanese blogging platform, not an instant messenger.
+- PlanetAll (×1): not an answer: PlanetAll was a contact-management and social networking site, not an instant messenger.
+- PlentyofFish (×1): not an answer: PlentyofFish is an online dating site, not an instant messenger.
+- Pleroma (×1): not an answer: Pleroma is a federated microblogging server, not an instant messenger.
+- Plugins (×1): not an answer: A generic software-extension term, not an instant messenger.
+- Plurk (×1): not an answer: A microblogging social network whose main purpose is not messaging.
+- Polling (×1): not an answer: A generic computing technique, not an instant messenger.
+- Polls (×1): not an answer: A generic term for surveys, not an instant messenger.
+- Poparazzi (×1): not an answer: Not a recognised instant messenger.
+- Posterous (×1): not an answer: A blogging platform, not an instant messenger.
+- Pownce (×1): not an answer: A social networking and file-sharing site whose main purpose is not messaging.
+- Presedia (×1): not an answer: Not a recognised instant messenger.
+- Presence information (×1): not an answer: A concept used in messaging, not a named messenger.
+- Preview (×1): not an answer: A generic term, not an instant messenger.
+- Privacy concerns (×1): not an answer: A topic, not an instant messenger.
+- Professional (×1): not an answer: A generic adjective, not an instant messenger.
+- Promo.com (×1): not an answer: Not an instant messenger.
+- Proprietary (×1): not an answer: A generic licensing term, not an instant messenger.
+- Protocol (×1): not an answer: A generic term, not a named protocol.
+- Protocols (×1): not an answer: A generic term, not a named protocol.
+- Psi+ (×1): **to the Inbox** as Psi+ (race): A long-running fork of the Psi XMPP/Jabber client.
+- Psi+ [ 15 ] (×1): the model's name 'Psi+' is **in the Inbox only: still rejected in play**: Same Psi+ XMPP client, with a citation marker left in the text.
+- Psi+ [ 47 ] (×1): the model's name 'Psi+' is **in the Inbox only: still rejected in play**: Same Psi+ XMPP client, with a citation marker left in the text.
+- Publications (×1): not an answer: A generic term, not an instant messenger.
+- Pump.io (×1): not an answer: A federated social network server, not primarily a messaging service.
+- QQ Music (×1): not an answer: A music streaming service, not an instant messenger.
+- QR codes (×1): not an answer: A barcode format, not an instant messenger.
+- QUIC (×1): not an answer: A transport protocol, not an instant-messaging protocol.
+- QXmpp (×1): not an answer: A C++ library for building XMPP clients, not a client or protocol itself.
+- Qaiku (×1): not an answer: Qaiku was a microblogging and social network, not a messaging service.
+- QuakeNet (×1): **to the Inbox** as QuakeNet (race): QuakeNet is a real IRC network that people chatted on.
+- Quassel IRC (×1): **to the Inbox** as Quassel IRC (heisenbug): Quassel IRC is a real, named IRC client.
+- Qzone (×1): not an answer: Qzone is Tencent's social networking and blogging platform, whose main purpose is not messaging.
+- RCS (×1): **to the Inbox** as RCS (race): RCS (Rich Communication Services) is a real messaging protocol that succeeded SMS.
+- RIP (×1): not an answer: RIP is a routing protocol, not a messaging service.
+- RSS (×1): not an answer: RSS is a feed format, not a messaging service.
+- RSVP (×1): not an answer: RSVP is a resource reservation protocol, not a messaging service.
+- RTP (×1): not an answer: RTP is a media transport protocol, not a messaging service.
+- RTSP (×1): not an answer: RTSP is a media streaming control protocol, not a messaging service.
+- RVP (×1): not an answer: RVP is not a recognised instant messenger.
+- Rakuten (×1): not an answer: Rakuten is an e-commerce company; its messaging app is Rakuten Viber, not Rakuten itself.
+- Readgeek (×1): not an answer: Readgeek is not a recognised instant messenger.
+- Reblogging (×1): not an answer: Reblogging is an action on blogging platforms, not a messaging service.
+- RedNote (×1): not an answer: RedNote (Xiaohongshu) is a lifestyle social network, not a messaging service.
+- Reddit (×1): not an answer: Reddit is a forum and social news site, not a messaging service.
+- Related (×1): not an answer: 'Related' is not a named instant messenger.
+- Related protocols (×1): not an answer: This is a generic phrase, not a named instant messenger.
+- Renren (×1): not an answer: Renren is a Chinese social network whose main purpose is not messaging.
+- ResearchGate (×1): not an answer: ResearchGate is an academic social network, not a messaging service.
+- RetroShare (×1): **to the Inbox** as RetroShare (heisenbug): RetroShare is a real, named decentralised platform whose core features include chat and messaging.
+- Retroshare (×1): already added to the Inbox earlier in this run: This is a misspelling of RetroShare, a real, named decentralised chat and messaging platform.
+- RingCentral Glip (×1): **to the Inbox** as RingCentral Glip (heisenbug): Glip was a real, named team chat application from RingCentral.
+- Rizon (×1): **to the Inbox** as Rizon (heisenbug): Rizon is a real, named IRC network that people chatted on.
+- Rocket.Chat (×1): **to the Inbox** as Rocket.Chat (race): Rocket.Chat is a real, named open-source team chat and messaging platform.
+- Runscope (×1): not an answer: It is an API testing and monitoring service, not a messenger.
+- RusNet (×1): not an answer: Unsure whether it was a real chat network, so marked false.
+- SASL (×1): not an answer: It is an authentication framework, not a messaging service.
+- SCTP (×1): not an answer: It is a transport-layer protocol, not a chat protocol.
+- SDCC (×1): not an answer: It is the Small Device C Compiler.
+- SIP (×1): not an answer: It is primarily a call-signalling protocol for VoIP, not an instant-messaging protocol.
+- SMS (×1): **to the Inbox** as SMS (npe): Short Message Service is a text messaging service people chatted with on phones.
+- SMS language (×1): not an answer: It refers to a style of abbreviated text, not a messenger.
+- SMTP (×1): not an answer: It is the email transfer protocol, not an instant-messaging protocol.
+- SNMP (×1): not an answer: It is a network management protocol.
+- SSH (×1): not an answer: It is a secure remote login protocol.
+- Safari (×1): not an answer: It is a web browser.
+- Salut à Toi (×1): **to the Inbox** as Salut à Toi (heisenbug): It is a free-software Jabber/XMPP instant-messaging client.
+- San Francisco (×1): not an answer: It is a city.
+- Sandes (×1): not an answer: No known instant messenger by this name.
+- Savoir-faire Linux (×1): not an answer: It is a company; its messaging product Jami is not named by this guess.
+- Scholia (×1): not an answer: It is a scholarly knowledge graph tool.
+- Script (×1): not an answer: It is a generic term, not a messenger.
+- Seeking.com (×1): not an answer: It is a dating site.
+- Serval Project (×1): **to the Inbox** as Serval Project (heisenbug): It built mesh-network messaging apps such as Serval Chat for text and voice without infrastructure.
+- Server (×1): not an answer: It is a generic computing term.
+- Servers (×1): not an answer: It is a generic computing term.
+- Services (×1): not an answer: It is a generic term.
+- Shaadi.com (×1): not an answer: It is a matrimonial site.
+- ShareChat (×1): not an answer: Its main purpose is social content sharing, so it is excluded.
+- Shareaza (×1): not an answer: It is a peer-to-peer file-sharing client, not a messenger.
+- Sharp.Xmpp (×1): not an answer: It is a .NET XMPP library, not an instant messenger people chatted with.
+- Shmoose (×1): not an answer: Unsure whether this is a real instant messenger.
+- Short Message Service (×1): the model's name 'SMS' is **in the Inbox only: still rejected in play**: SMS is a text-messaging service that many players would count as instant messaging.
+- Signal Foundation (×1): not an answer: It is the nonprofit organisation behind Signal, not the messenger itself.
+- Signal Messenger LLC (×1): not an answer: It is the company behind Signal, not the messenger itself.
+- Signal Protocol (×1): not an answer: It is an end-to-end encryption protocol, not a messaging protocol people chatted over.
+- Single protocol (×1): not an answer: This is not a named instant messenger, service, client or protocol.
+- SiskinIM (×1): **to the Inbox** as SiskinIM (heisenbug): Siskin IM is a real multi-protocol instant messaging client, though very few players would know it.
+- SiskinIM [ 16 ] (×1): the model's name 'SiskinIM' is **in the Inbox only: still rejected in play**: The bracketed citation is noise; the answer is the SiskinIM client, which very few players would know.
+- SiskinIM [ 49 ] (×1): the model's name 'SiskinIM' is **in the Inbox only: still rejected in play**: The bracketed citation is noise; the answer is the SiskinIM client, which very few players would know.
+- SixDegrees.com (×1): not an answer: It is an early social network whose main purpose was not messaging.
+- Skates (×1): not an answer: This is not a named instant messenger.
+- Skype Technologies (×1): not an answer: It is the company that made Skype, not the messenger itself.
+- Skyrock (×1): not an answer: It is a French social and blogging network whose main purpose is not messaging.
+- SlashNET (×1): not an answer: It is an IRC network, not an instant messenger.
+- Small-world experiment (×1): not an answer: This is a sociology experiment, not a messenger.
+- Small-world network (×1): not an answer: This is a graph-theory concept, not a messenger.
+- Smuxi (×1): not an answer: It is primarily an IRC client, not an instant messenger.
+- Snak (×1): not an answer: Unsure whether this is a real instant messenger.
+- Snap Inc (×1): not an answer: It is the company behind Snapchat, not the messaging app itself.
+- Snapchat (×1): **to the Inbox** as Snapchat (npe): Snapchat's core is direct messaging, and many players would count it as a messenger.
+- Snapcodes (×1): not an answer: It is a Snapchat feature for adding friends, not a messenger.
+- Snoonet (×1): not an answer: It is an IRC network, not an instant messenger.
+- Snow (×1): not an answer: Unsure whether this is an instant messenger; it is mainly a camera app.
+- So.cl (×1): not an answer: Not a clearly named instant messenger; I can't confirm it is one.
+- Social (×1): not an answer: A generic word, not a named instance.
+- Social network (×1): not an answer: A category of service, not a named instance.
+- Social networking (×1): not an answer: A category of service, not a named instance.
+- Social profiling (×1): not an answer: A practice, not an instant messenger.
+- Software (×1): not an answer: A generic term, not a named instance.
+- Solaris (×1): not an answer: An operating system, not an instant messenger.
+- South Korea (×1): not an answer: A country, not a computing product.
+- South Korean (×1): not an answer: A nationality, not a computing product.
+- Spaces (×1): not an answer: Too generic to identify a specific instant messenger; unsure.
+- Spam (×1): not an answer: Unsolicited messages, not an instant messenger.
+- Spark [ 50 ] (×1): not an answer: Not an instant messenger I can identify; the bracketed citation is noise.
+- Specifications (×1): not an answer: A generic term, not a named instance.
+- Sponsors (×1): not an answer: A generic term, not a computing product.
+- Spotify Live (×1): not an answer: A music streaming feature, not an instant messenger.
+- Spoutible (×1): not an answer: A microblogging social network whose main purpose is not messaging, so it is out.
+- Spring.me (×1): not an answer: Unsure whether it is an instant messenger rather than a social app.
+- Squawk (×1): not an answer: Unsure which instant messenger, if any, this refers to.
+- Stable (×1): not an answer: A generic word, not a named instance.
+- StanzaJS (×1): not an answer: A JavaScript XMPP library, not a messenger, client or protocol people chatted with.
+- Status message (×1): not an answer: A feature term, not a named instance.
+- Steam Friends (×1): not an answer: A gaming platform's friends list, not a standalone instant messenger; unsure.
+- Steve Jobs (×1): not an answer: A person, not an instant messenger.
+- Steven Johnson (×1): not an answer: A person, not an instant messenger.
+- Stickers (×1): not an answer: A messaging feature, not a named instant messenger.
+- Stoat (×1): **to the Inbox** as Stoat (race): Open-source chat platform, formerly Revolt, used for real-time messaging.
+- Story (×1): not an answer: Ephemeral-post feature, not an instant messenger.
+- Streetlife (×1): not an answer: Neighbourhood social network, not primarily messaging.
+- StudiVZ (×1): not an answer: German social network, excluded as not primarily messaging.
+- Subculture (×1): not an answer: Not a messaging service.
+- Subscription (×1): not an answer: A billing concept, not a messenger.
+- Surespot (×1): **to the Inbox** as Surespot (heisenbug): Encrypted mobile messaging app for Android and iOS.
+- Surfbook (×1): not an answer: Not a recognised messaging service.
+- Swarm (×1): not an answer: Foursquare check-in app, not a messenger.
+- Swift (×1): not an answer: Apple's programming language, not a messenger.
+- TCP (×1): not an answer: Transport protocol, not a messaging protocol.
+- TLS (×1): not an answer: Encryption protocol, not a messaging protocol.
+- TLS/SSL (×1): not an answer: Encryption protocols, not messaging protocols.
+- TOC (×1): **to the Inbox** as TOC (race): Talk-OSCAR-Chat, AOL Instant Messenger's client protocol for chatting.
+- TOC2 (×1): **to the Inbox** as TOC2 (heisenbug): Successor to the TOC protocol used by AOL Instant Messenger clients.
+- Tagged (×1): not an answer: Social network whose main purpose is not messaging.
+- Taimi (×1): not an answer: Dating and social app, not a messenger.
+- Takeover (×1): not an answer: Not a messaging service.
+- Tal Canal (×1): not an answer: Not a recognised messaging service.
+- Talkbits (×1): not an answer: Not a recognised messaging service.
+- Tango Live (×1): not an answer: Live-streaming product, not the Tango messenger itself.
+- Taringa! (×1): not an answer: Social community site, not primarily messaging.
+- Tastebuds.fm (×1): not an answer: Music social network, not primarily messaging.
+- Tea (×1): not an answer: Dating-safety app, not a messenger.
+- Tea Party Community (×1): not an answer: Not a messaging service.
+- TeaOnHer (×1): not an answer: A gossip and dating-review app, not an instant messenger.
+- TeamNote (×1): not an answer: No known instant messenger by this name.
+- TeamSpeak (×1): not an answer: A voice-over-IP chat tool, not primarily an instant messenger.
+- Technology (×1): not an answer: A generic word, not a named messenger.
+- Technology portal (×1): not an answer: A generic website category, not a messenger.
+- Telecommunications Act (×1): not an answer: A law, not a messaging product.
+- Telepathy (×1): **to the Inbox** as Telepathy (race): A multi-protocol instant messaging framework and client for GNOME and KDE.
+- Tellonym (×1): not an answer: An anonymous Q&A social network whose main purpose is not messaging.
+- Telnet (×1): not an answer: A remote terminal protocol, not an instant messaging protocol.
+- Tencent (×1): not an answer: A company that owns QQ, but is not itself a messenger.
+- Tencent Holdings (×1): not an answer: A parent company, not a messaging service or client.
+- Textfree (×1): **to the Inbox** as TextFree (leak): A free texting app by Pinger that sends messages over phone numbers.
+- The Meet Group (×1): not an answer: A dating and social app company, not an instant messenger.
+- The New York Times (×1): not an answer: A newspaper, not a messaging service.
+- The Palace (×1): not an answer: A graphical online chat environment, not clearly an instant messenger.
+- Themes (×1): not an answer: A generic interface-customisation term, not a messenger.
+- Third Voice (×1): not an answer: A web annotation tool, not a messenger.
+- Thirst trap (×1): not an answer: A slang term for provocative posts, not a messenger.
+- Threads (×1): not an answer: A Meta social network for public posts, not primarily messaging.
+- Thunderbird (×1): not an answer: An email client, not an instant messenger.
+- Tigase Swift (×1): not an answer: Conflates the Tigase XMPP server with the separate Swift client; no product has this combined name.
+- TikTok (×1): not an answer: A short-video social network, not a messaging service.
+- Time (×1): not an answer: A magazine and generic word, not a messenger.
+- Time Warner (×1): not an answer: A media company, not a messaging service.
+- Tkabber [ 51 ] (×1): the model's name 'Tkabber' is already in the bank: A real Jabber/XMPP instant messaging client written in Tcl/Tk.
+- Tokyo (×1): not an answer: A city, not a messaging service.
+- Tool (×1): not an answer: A generic word, not a named messenger.
+- Tools (×1): not an answer: A generic word, not a named messenger.
+- Tor network (×1): not an answer: An anonymity network, not a messaging service.
+- Tout (×1): not an answer: Not a known instant messenger.
+- TradingView (×1): not an answer: A charting and trading platform whose main purpose is not messaging.
+- Traditional Chinese (×1): not an answer: A writing system, not a messenger.
+- Transport layer (×1): not an answer: A networking concept, not a messenger.
+- Trello (×1): not an answer: A project management tool, not a messenger.
+- Triller (×1): not an answer: A short-video social app, not a messenger.
+- Trust Café (×1): not an answer: Not a known instant messenger.
+- Truth Social (×1): not an answer: A social network whose main purpose is not messaging.
+- Tuenti (×1): not an answer: A social network whose main purpose is not messaging.
+- Tumblr (×1): not an answer: A blogging platform, not a messenger.
+- Tunnels (×1): not an answer: A generic term, not a named messenger.
+- Tuzki (×1): not an answer: A bunny meme character, not a messenger.
+- Twitter (×1): not an answer: A social network whose main purpose is not messaging.
+- U-Report (×1): not an answer: A UNICEF polling platform, not primarily an instant messenger.
+- UDP (×1): not an answer: A transport protocol, not a messenger.
+- UIN (×1): not an answer: An ICQ user number, not a messenger itself.
+- UNICEF (×1): not an answer: A United Nations agency, not a messenger.
+- US$ (×1): not an answer: A currency notation, not a messenger.
+- Uber (×1): not an answer: A ride-hailing app, not a messenger.
+- Ubuntu (×1): not an answer: A Linux distribution, not a messenger.
+- Undernet (×1): **to the Inbox** as Undernet (heisenbug): A named IRC network, a real-time chat system in the same family as the listed chat protocols.
+- Unix-like (×1): not an answer: A family of operating systems, not a messenger.
+- UnrealIRCd (×1): **to the Inbox** as UnrealIRCd (heisenbug): A widely used IRC server daemon that carries the IRC chat protocol.
+- Untappd (×1): not an answer: A beer-rating and social app, not a messenger.
+- UpScrolled (×1): not an answer: Not a recognised messaging service.
+- Use in investigations (×1): not an answer: Not a named product.
+- Use in politics (×1): not an answer: Not a named product.
+- User interface (×1): not an answer: A generic computing term, not a messenger.
+- User profile (×1): not an answer: A generic computing term, not a messenger.
+- User sex differences (×1): not an answer: Not a computing product or messenger.
+- Username (×1): not an answer: A generic term, not a messenger.
+- Username URL (×1): not an answer: A generic term, not a messenger.
+- Uses (×1): not an answer: Not a named product.
+- VK (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- VK Messenger (×1): **to the Inbox** as VK Messenger (race): VK's standalone instant-messaging app.
+- VSTalk (×1): not an answer: Not a recognised messaging service.
+- Valve (×1): not an answer: A games company, not a messenger.
+- Vayusphere (×1): not an answer: Not a recognised messaging service.
+- Vero (×1): not an answer: A social network, not a messenger.
+- Verse (×1): not an answer: Not a recognised messaging service.
+- Version (×1): not an answer: A generic computing term, not a messenger.
+- ViLTE (×1): not an answer: A video-over-LTE telephony standard, not a messenger.
+- Viadeo (×1): not an answer: A professional social network, not a messenger.
+- Video calls (×1): not an answer: A generic feature, not a named product.
+- Videotelephony (×1): not an answer: A generic term, not a named messenger.
+- Vine (×1): not an answer: A short-video social app, not a messenger.
+- Vines (×1): not an answer: Vine was a short-video app, not an instant messenger.
+- Virtual community (×1): not an answer: A generic concept, not a named instance of an instant messenger.
+- Virtual community list (×1): not an answer: Not a named instant messenger.
+- Visual IRC (×1): **to the Inbox** as Visual IRC (race): VisualIRC is a Windows IRC chat client.
+- Viva Engage (×1): not an answer: An enterprise social network whose main purpose is not messaging.
+- VoIP (×1): not an answer: A voice-call technology, not an instant messenger.
+- Voice (×1): not an answer: Not a named instant messenger.
+- Voice over IP (×1): not an answer: A voice-call technology, not an instant messenger.
+- Voxt.ai (×1): not an answer: Not a recognised instant messenger.
+- WAP (×1): not an answer: A mobile web protocol, not an instant messenger.
+- WOLF (×1): not an answer: Not a recognised instant messenger.
+- WTW (×1): not an answer: Not a recognised instant messenger.
+- Walkie-talkie (×1): not an answer: A radio device category, not an instant messenger.
+- Wall.fm (×1): not an answer: Not a recognised instant messenger.
+- Web (×1): not an answer: Not a named instant messenger.
+- Web 2.0 Suicide Machine (×1): not an answer: A joke web tool, not an instant messenger.
+- Web browser components (×1): not an answer: Not a named instant messenger.
+- Web-based (×1): not an answer: Not a named instant messenger.
+- WebRTC (×1): not an answer: A real-time audio/video standard, not an instant messenger.
+- Webcam (×1): not an answer: A camera device, not an instant messenger.
+- WeeChat (×1): **to the Inbox** as WeeChat (leak): WeeChat is a terminal chat client supporting IRC and other chat protocols.
+- Weibo (×1): not an answer: A microblogging social network whose main purpose is not messaging.
+- Whisper (×1): not an answer: An anonymous social app whose main purpose is not messaging.
+- White-label services (×1): not an answer: A generic business model, not an instant messenger.
+- Wi-Fi (×1): not an answer: A wireless networking standard, not an instant messenger.
+- WiFi (×1): not an answer: A wireless networking standard, not a messaging service.
+- Wikipedia (×1): not an answer: An encyclopedia website, not a messaging service.
+- Wikis (×1): not an answer: A category of collaborative websites, not a messaging service.
+- Windows (×1): not an answer: An operating system family, not a messaging service.
+- Windows 10 (×1): not an answer: An operating system version, not a messaging service.
+- Windows Live Spaces (×1): not an answer: A blogging platform, not a messaging service.
+- Windows Phone (×1): not an answer: A mobile operating system, not a messaging service.
+- Wire Swiss (×1): the model's name 'Wire' is already in the bank: Wire is a secure messaging app and protocol made by Wire Swiss GmbH.
+- Wokkel (×1): not an answer: A Python XMPP library, not a client, service, or protocol itself.
+- WordPress (×1): not an answer: A content management system and blogging platform, not a messaging service.
+- Workday (×1): not an answer: An enterprise HR and finance software suite, not a messaging service.
+- Wretch (×1): not an answer: A Taiwanese blogging and social site, not a messaging service.
+- X (×1): not an answer: A microblogging social network whose main purpose is not messaging.
+- XAMPP (×1): not an answer: A local web server software bundle, not a messaging service.
+- XChat (×1): **to the Inbox** as XChat (leak): XChat is an IRC client, so it is a real chat client.
+- XDCC (×1): not an answer: A file-transfer protocol used via IRC bots, not a messaging service.
+- XING (×1): not an answer: A professional social network whose main purpose is not messaging.
+- XML (×1): not an answer: A markup language, not a messaging service.
+- XMPP Jingle (×1): not an answer: An XMPP extension for voice and video sessions, not a messaging protocol itself.
+- XMPP protocol (×1): the model's name 'XMPP' is already in the bank: XMPP is the open instant-messaging protocol, also known as Jabber.
+- XMPP4R (×1): not an answer: A Ruby XMPP library, not a client, service, or protocol itself.
+- XMPPFramework (×1): not an answer: An Objective-C XMPP library, not a client, service, or protocol itself.
+- XMPPHP (×1): not an answer: A PHP XMPP library, not a client, service, or protocol itself.
+- XSF (×1): not an answer: The XMPP Standards Foundation, an organization rather than a messenger.
+- Xanga (×1): not an answer: A blogging and social networking site, not a messaging service.
+- Xbox One (×1): not an answer: A game console, not an instant messenger.
+- YMSG (×1): **to the Inbox** as YMSG (race): The proprietary Yahoo Messenger protocol that players chatted over.
+- Yahoo! (×1): not an answer: A web portal company; it is not a specific instant messenger on its own.
+- Yahoo! 360° (×1): not an answer: A social networking and blogging service whose main purpose is not messaging.
+- Yahoo! Kickstart (×1): not an answer: A web search and portal toolbar, not a messenger.
+- Yahoo! Mash (×1): not an answer: A social discovery app whose main purpose is not messaging.
+- Yahoo! Meme (×1): not an answer: A short-post sharing service whose main purpose is not messaging.
+- Yammer (×1): not an answer: An enterprise social network whose main purpose is not instant messaging.
+- YateClient (×1): not an answer: A softphone for a telephony server, not an instant messenger.
+- Yaxim (×1): **to the Inbox** as Yaxim (heisenbug): An XMPP/Jabber client for Android.
+- Yaxim [ 52 ] (×1): not an answer: Not a recognised name; it appears to be Yaxim with a stray reference marker.
+- Yo (×1): **to the Inbox** as Yo (race): A mobile app built around one-word messages sent between users.
+- Z-XMPP (×1): not an answer: Not a recognised named instant messenger or client.
+- ZNC (×1): not an answer: An IRC bouncer that relays connections, not an instant messaging client.
+- Zalo (×1): **to the Inbox** as Zalo (npe): A popular Vietnamese instant messaging app.
+- Zapier (×1): not an answer: A workflow automation service, not a messenger.
+- Zendesk (×1): not an answer: A customer support platform, not an instant messenger.
+- Zoom (×1): not an answer: A video conferencing service whose main purpose is not messaging.
+- ZunZuneo (×1): not an answer: A covert SMS-based social network, not a recognised instant messenger.
+- Zune Social (×1): not an answer: A social feature of a media device, not an instant messenger.
+- aioxmpp (×1): not an answer: An XMPP library for Python, not a messenger client or service.
+- cl-xmpp (×1): not an answer: An XMPP library for Common Lisp, not a messenger client or service.
+- dxmpp (×1): not an answer: Not a recognised named instant messenger or client.
+- eBay (×1): not an answer: An online auction and shopping site, not a messenger.
+- eConozco (×1): not an answer: A Spanish social networking site whose main purpose is not messaging.
+- eWorld (×1): not an answer: Apple's 1990s online service, not an instant messenger.
+- eyeCU (×1): not an answer: Not a recognisable instant messenger, client, or protocol; unsure.
+- gloox (×1): not an answer: A C++ XMPP client library, not a messenger, client or protocol itself.
+- iGap (×1): **to the Inbox** as iGap (race): Iranian instant-messaging app.
+- iOS (×1): not an answer: Mobile operating system, not a messenger.
+- iOS device (×1): not an answer: Hardware category, not a messenger.
+- iPad (×1): not an answer: Tablet hardware, not a messenger.
+- iPadOS (×1): not an answer: Operating system, not a messenger.
+- iPhone (×1): not an answer: Phone hardware, not a messenger.
+- iPhone 4 (×1): not an answer: Phone model, not a messenger.
+- iPhone OS 3 (×1): not an answer: Operating system version, not a messenger.
+- iPhones (×1): not an answer: Phone hardware, not a messenger.
+- iPod Touch (×1): not an answer: Media device, not a messenger.
+- iTunes Ping (×1): not an answer: A music-focused social network, not primarily messaging.
+- iWiW (×1): not an answer: Hungarian social network whose main purpose is not messaging.
+- ircII (×1): **to the Inbox** as ircII (race): Classic IRC client, and IRC is a chat protocol.
+- jackal (×1): not an answer: Not a recognisable instant messenger, client, or protocol; unsure.
+- jj (×1): not an answer: Not a recognisable instant messenger, client, or protocol.
+- macOS (×1): not an answer: Desktop operating system, not a messenger.
+- macOS Mojave (×1): not an answer: Operating system release, not a messenger.
+- net::XMPP (×1): not an answer: A Perl XMPP library, not a messenger, client or protocol itself.
+- psyced (×1): **to the Inbox** as psyced (heisenbug): Real chat/messaging server for the PSYC protocol.
+- pyxmpp2 (×1): not an answer: A Python XMPP library, not a messenger, client or protocol itself.
+- qutIM (×1): **to the Inbox** as qutIM (race): Open-source multi-protocol instant messaging client.
+- sj (×1): not an answer: Not a recognisable instant messenger, client, or protocol; unsure.
+- suite of Google apps (×1): not an answer: A generic category of products, not a named instant messenger.
+- txxmmp (×1): not an answer: Not a recognised messenger or misspelling of one.
+- voice over IP (×1): not an answer: A technology for voice calls, not a named instant-messaging service or client.
+- watchOS (×1): not an answer: Apple's smartwatch operating system, not a messenger.
+- xmppc (×1): not an answer: Not a clearly identifiable named XMPP client, so unsure.
+- xmppcd (×1): not an answer: Not a clearly identifiable named XMPP client or server, so unsure.

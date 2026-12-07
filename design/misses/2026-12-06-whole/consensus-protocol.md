@@ -1,0 +1,95 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## consensus-protocol · Name a consensus protocol
+- Acceptors · ×1
+- Alvisi · ×1
+- Amazon DynamoDB · ×1
+- Ayu · ×1
+- Basic Paxos · ×1
+- Ben-Or [ 21 ] · ×1
+- Ben-Or’s · ×1
+- Big O notation · ×1
+- Bigtable · ×1
+- Birman · ×1
+- Bitcoin · ×1
+- Brewer · ×1
+- Buchman · ×1
+- Byzantine fault · ×1
+- Castro · ×1
+- Ceph · ×1
+- Cerberus [ 22 ] · ×1
+- Chubby · ×1
+- Coal · ×1
+- CockroachDB · ×1
+- Consul · ×1
+- Diem · ×1
+- Dijkstra Prize · ×1
+- Dimension 1 · ×1
+- Dimension 10 · ×1
+- Dimension 3 · ×1
+- Dimension 4 · ×1
+- Dimension 5 · ×1
+- Dimension 6 · ×1
+- Dimension 7 · ×1
+- Dimension 8 · ×1
+- Dimension 9 · ×1
+- Dwork · ×1
+- Ethereum · ×1
+- Failover · ×1
+- Fault tolerance · ×1
+- Fischer · ×1
+- Fred Schneider · ×1
+- Gifford · ×1
+- Google Spanner · ×1
+- Herlihy · ×1
+- Impl. complexity · ×1
+- Kafka · ×1
+- Kafka ISR · ×1
+- Katz-Koo [ 25 ] · ×1
+- Keidar · ×1
+- Latency · ×1
+- Leader required · ×1
+- Leslie Lamport · ×1
+- Light · ×1
+- Liskov · ×1
+- Littman · ×1
+- Locher [ 31 ] · ×1
+- MariaDB Xpand · ×1
+- Membership change · ×1
+- Mike Paterson · ×1
+- MongoDB · ×1
+- Msg complexity · ×1
+- Nancy Lynch · ×1
+- Navy · ×1
+- Neo4j · ×1
+- NoSQL · ×1
+- PageRank · ×1
+- Paterson · ×1
+- Peikert · ×1
+- Prepare · ×1
+- Proposer · ×1
+- Randomized · ×1
+- Redis · ×1
+- Robert · ×1
+- Rust · ×1
+- ScyllaDB · ×1
+- Shoup · ×1
+- Source · ×1
+- State machine · ×1
+- Stockmeyer · ×1
+- Sybil attack · ×1
+- System · ×1
+- The Persistence Tax · ×1
+- The Real Comparison · ×1
+- Throughput · ×1
+- Total ordering · ×1
+- Tradeoff Matrix · ×1
+- VR · ×1
+- WANdisco · ×1
+- Why Microbenchmarks Lie · ×1
+- Wilcox-O’Hearn · ×1
+- Write · ×1
+- XtreemFS · ×1
+- ZooKeeper · ×1
+- control of UAVs · ×1
+- remote DMA · ×1

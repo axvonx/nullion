@@ -1,0 +1,131 @@
+{
+ "BLAST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "BLAST",
+   "via": "authority-finds.py (string-similarity-measure.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fuzzy score": [
+  {
+   "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "text": "Fuzzy Score",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jaccard distance": [
+  {
+   "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "text": "JaccardDistance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jaro-Winkler": [
+  {
+   "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "text": "Jaro-Winkler Similarity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Levenshtein distance": [
+  {
+   "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "text": "LevenshteinDetailedDistance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Wagner–Fischer algorithm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 54",
+   "text": "Wagner–Fischer algorithm",
+   "under": "Wikipedia Category:Similarity measures (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://search.r-project.org/CRAN/refmans/stringdist/html/stringdist-metrics.html",
+   "text": "adist",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Longest common subsequence distance": [
+  {
+   "source": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "text": "Longest Common Subsequence Distance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Manhattan distance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Block distance or L1 distance or City block distance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Most frequent k characters": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Most frequent k characters",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Needleman-Wunsch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Needleman–Wunsch algorithm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smith-Waterman": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Smith–Waterman algorithm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sorensen-Dice coefficient": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "Sørensen–Dice coefficient",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TF–IDF distance": [
+  {
+   "source": "https://en.wikipedia.org/wiki/String_metric",
+   "text": "TFIDF distance metric [ 6 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Van der Loo": [
+  {
+   "source": "https://search.r-project.org/CRAN/refmans/stringdist/html/stringdist-metrics.html",
+   "text": "Van der Loo",
+   "via": "authority-finds.py (string-similarity-measure.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

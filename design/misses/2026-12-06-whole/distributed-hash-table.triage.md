@@ -1,0 +1,48 @@
+# Missed-guess triage: distributed-hash-table.md (2026-12-06)
+
+## distributed-hash-table · Name a distributed hash table
+
+- Ace Stream (×1): not an answer: A P2P streaming platform, not a DHT protocol or overlay.
+- Amazon Elastic File System (×1): not an answer: A managed cloud file service, not a DHT.
+- Background Intelligent Transfer Service (×1): not an answer: A Windows background download service, not a DHT.
+- BitVault (×1): not an answer: Not a recognised named DHT.
+- Chimera (×1): **to the Inbox** as Chimera (race): Chimera is a named Pastry-like DHT from peer-to-peer research (Rhea et al.).
+- Cloud (×1): not an answer: A generic term, not a named DHT.
+- Cloud storage (×1): not an answer: A generic category, not a named DHT.
+- Cloudian (×1): not an answer: A commercial object storage vendor, not a DHT.
+- Comparison of streaming media software (×1): not an answer: A Wikipedia-style article title, not a DHT.
+- Content delivery network (×1): not an answer: A generic architecture category, not a DHT.
+- Cooperative storage cloud (×1): not an answer: A generic description, not a named DHT.
+- DCache (×1): not an answer: A distributed storage system, not a DHT protocol.
+- Dat (×1): not an answer: A P2P data-sync protocol, not itself a DHT.
+- Data center (×1): not an answer: A physical facility, not a DHT.
+- Decentralized autonomous organization (×1): not an answer: A blockchain governance concept, not a DHT.
+- Distributed block storage (×1): not an answer: A generic category, not a named DHT.
+- Distributed data storage systems (×1): not an answer: A generic category, not a named DHT.
+- Filecoin (×1): not an answer: A blockchain storage network, not a DHT, though it uses DHT discovery.
+- Globule (×1): not an answer: A collaborative CDN research system, not a DHT.
+- Hyphanet (×1): not an answer: The renamed Freenet, a darknet datastore; not clearly classed as a DHT.
+- InterPlanetary File System (×1): the model's name 'IPFS' is **in the Inbox only: still rejected in play**: IPFS relies on a Kademlia-based DHT (libp2p) as a deployed overlay.
+- Jigdo (×1): not an answer: A file download tool, not a DHT.
+- Kad network (×1): **to the Inbox** as Kad network (leak): The Kad network is a deployed Kademlia-based DHT used by eDonkey/eMule clients.
+- Legion (×1): not an answer: A grid computing system, not a DHT.
+- MagmaFS (×1): not an answer: Not a recognised named DHT.
+- Metalink (×1): not an answer: Metalink is a download metadata format with BitTorrent-style peer sourcing, not a DHT.
+- Ono (×1): not an answer: Ono is a CDN-redirection-based peer selection plugin for BitTorrent, not a DHT.
+- OpenIO (×1): not an answer: OpenIO is an object storage company and product, not a DHT.
+- Osiris (×1): not an answer: Unsure of a named DHT by this name, so not counted.
+- OverSim (×1): not an answer: OverSim is a simulation framework for overlays, not a DHT protocol or overlay design.
+- PeerTube (×1): not an answer: PeerTube is a federated video platform built on ActivityPub, not a DHT.
+- Presearch (×1): not an answer: Presearch is a blockchain-based search engine, not a DHT.
+- Proactive network provider participation for P2P (×1): not an answer: This is a descriptive name for the P4P ISP-cooperation idea, not a DHT.
+- Rawflow (×1): not an answer: Unsure of any named DHT by this name, so not counted.
+- RozoFS (×1): not an answer: RozoFS is an erasure-coded distributed file system, not a DHT.
+- Seeks (×1): not an answer: Seeks is a peer-to-peer web search project, not a DHT.
+- Self-certifying File System (×1): not an answer: SFS is a secure network file system, not a DHT.
+- Simple Sloppy Semantic Database (×1): **to the Inbox** as Simple Sloppy Semantic Database (heisenbug): SSSD (S3) is a DHT-based peer-to-peer database built on sloppy hashing ideas from Coral.
+- Solid project (×1): not an answer: Solid is a decentralized web data platform, not a DHT.
+- Space-based architecture (×1): not an answer: Space-based architecture is a software design pattern, not a DHT.
+- This list may not reflect recent changes (×1): not an answer: This is a disclaimer, not a named system.
+- Tox instant messenger (×1): the model's name 'Tox' is **in the Inbox only: still rejected in play**: Tox is a P2P messenger whose peer discovery uses a Kademlia-style DHT.
+- Tuotu (×1): not an answer: Unsure of any named DHT by this name, so not counted.
+- ZeroNet (×1): **to the Inbox** as ZeroNet (race): ZeroNet is a P2P web platform that uses the BitTorrent DHT for peer discovery.

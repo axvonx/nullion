@@ -1,0 +1,263 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## turing-award-winner · Name a Turing Award winner
+- ACM · ×1
+- ACM A.M. Turing Award Centenary Celebration · ×1
+- ACM A.M. Turing Award Laureate Interviews · ×1
+- ACM Chronological listing of Turing Laureates · ×1
+- ACM Doctoral Dissertation Award · ×1
+- ACM International Collegiate Programming Contest · ×1
+- ACM Software System Award · ×1
+- ACM Student Research Competition · ×1
+- ACM XRDS · ×1
+- ACM-AAAI Allen Newell Award · ×1
+- ACM-MM · ×1
+- ACM-W · ×1
+- AIES · ×1
+- ALGOL 60 · ×1
+- ALGOL-W · ×1
+- APL · ×1
+- ASPLOS · ×1
+- Alfred Aho / Jeffrey Ullman · ×1
+- Allen Newell / Herbert A. Simon · ×1
+- Amii · ×1
+- Andrew Barto / Richard S. Sutton · ×1
+- Association for Computing Machinery · ×1
+- Atos · ×1
+- Awards · ×1
+- Biographies · ×1
+- CHI · ×1
+- CNRI · ×1
+- CTSS · ×1
+- Carnegie Mellon University · ×1
+- Celebration of 50 Years of the ACM A.M. Turing Award · ×1
+- Charles H. Bennett / Gilles Brassard · ×1
+- Communications of the ACM · ×1
+- Computers in Entertainment · ×1
+- Conferences · ×1
+- Country · ×1
+- Curves · ×1
+- DAC · ×1
+- Dennis Ritchie / Ken Thompson · ×1
+- Digital Equipment Corporation · ×1
+- EDSAC · ×1
+- EULER · ×1
+- Ed Catmull / Pat Hanrahan · ×1
+- Edmund M. Clarke / E. Allen Emerson / Joseph Sifakis · ×1
+- Edward Feigenbaum / Raj Reddy · ×1
+- Eindhoven University of Technology · ×1
+- Ethernet · ×1
+- FAccT · ×1
+- FCRC · ×1
+- FOGA · ×1
+- FORTRAN · ×1
+- French National Centre for Scientific Research · ×1
+- GECCO · ×1
+- GHC · ×1
+- Google · ×1
+- Grace Murray Hopper Award · ×1
+- HOPL · ×1
+- HP · ×1
+- Home · ×1
+- Hypertext · ×1
+- ICFP · ×1
+- IEEE John von Neumann Medal · ×1
+- ISCA · ×1
+- ISMM · ×1
+- ISPD · ×1
+- ISSAC · ×1
+- Institute for Advanced Study · ×1
+- Intel · ×1
+- JCDL · ×1
+- John Hopcroft / Robert Tarjan · ×1
+- John L. Hennessy / David Patterson · ×1
+- Juris Hartmanis / Richard E. Stearns · ×1
+- Labs · ×1
+- Leonard Adleman / Ron Rivest / Adi Shamir · ×1
+- List of awards named after people · ×1
+- List of computer science awards · ×1
+- List of computer-related awards · ×1
+- List of pioneers in computer science · ×1
+- Logic of Computable Functions · ×1
+- MCI · ×1
+- MICRO · ×1
+- ML · ×1
+- MODULA · ×1
+- Map · ×1
+- Massachusetts Institute of Technology · ×1
+- Meta AI · ×1
+- Michael O. Rabin / Dana Scott · ×1
+- Mila · ×1
+- MobiCom · ×1
+- Multics · ×1
+- NP-completeness · ×1
+- National Physical Laboratory · ×1
+- Nobel Prize of Computing · ×1
+- Norwegian Computing Center · ×1
+- Oak Ridge National Laboratory · ×1
+- Ole-Johan Dahl / Kristen Nygaard · ×1
+- PASCAL · ×1
+- PLDI · ×1
+- PODC · ×1
+- PODS · ×1
+- POPL · ×1
+- Paris Kanellakis Theory and Practice Award · ×1
+- Pixar · ×1
+- Publications · ×1
+- RecSys · ×1
+- Reward · ×1
+- SC · ×1
+- SIAM/ACM Prize in Computational Science and Engineering · ×1
+- SIGACCESS · ×1
+- SIGACT · ×1
+- SIGAI · ×1
+- SIGAPP · ×1
+- SIGARCH · ×1
+- SIGAda · ×1
+- SIGBED · ×1
+- SIGBio · ×1
+- SIGCAS · ×1
+- SIGCHI · ×1
+- SIGCOMM · ×1
+- SIGCSE · ×1
+- SIGDA · ×1
+- SIGDOC · ×1
+- SIGEVO · ×1
+- SIGGRAPH · ×1
+- SIGHPC · ×1
+- SIGIR · ×1
+- SIGITE · ×1
+- SIGKDD · ×1
+- SIGLOG · ×1
+- SIGMETRICS · ×1
+- SIGMICRO · ×1
+- SIGMIS · ×1
+- SIGMM · ×1
+- SIGMOBILE · ×1
+- SIGMOD · ×1
+- SIGOPS · ×1
+- SIGPLAN · ×1
+- SIGSAC · ×1
+- SIGSAM · ×1
+- SIGSIM · ×1
+- SIGSOFT · ×1
+- SIGSPATIAL · ×1
+- SIGUCCS · ×1
+- SIGWEB · ×1
+- SIGecom · ×1
+- SIGs · ×1
+- SODA · ×1
+- SOSP · ×1
+- SPAA · ×1
+- SPLASH · ×1
+- STOC · ×1
+- Search · ×1
+- Shafi Goldwasser / Silvio Micali · ×1
+- Sketchpad · ×1
+- Smalltalk · ×1
+- SoCG · ×1
+- TAPIA · ×1
+- TCP/IP · ×1
+- The Art of Computer Programming · ×1
+- Turing · ×1
+- UIST · ×1
+- UMAP · ×1
+- UNIX · ×1
+- University of California · ×1
+- University of Copenhagen · ×1
+- University of Manchester · ×1
+- University of Massachusetts Amherst · ×1
+- University of North Carolina at Chapel Hill · ×1
+- University of Southern California · ×1
+- University of Texas at Austin · ×1
+- VRIC · ×1
+- Website · ×1
+- Weizmann Institute of Science · ×1
+- Whitfield Diffie / Martin Hellman · ×1
+- World Wide Web Consortium · ×1
+- Year · ×1
+- Yoshua Bengio / Geoffrey Hinton / Yann LeCun · ×1
+- algebraic computation · ×1
+- amturing .acm .org · ×1
+- analysis of algorithms · ×1
+- artificial intelligence · ×1
+- automatic parallel execution · ×1
+- automatic program synthesis · ×1
+- cache coherence · ×1
+- calculus of communicating systems · ×1
+- cognition · ×1
+- combinatorial optimization · ×1
+- communication complexity · ×1
+- compiler · ×1
+- compilers · ×1
+- computational complexity theory · ×1
+- computer architecture · ×1
+- computer graphics · ×1
+- computer programming · ×1
+- computer science · ×1
+- computer-generated imagery · ×1
+- constant propagation · ×1
+- cryptanalysis · ×1
+- cryptography · ×1
+- data abstraction · ×1
+- database · ×1
+- dead code elimination · ×1
+- deep neural networks · ×1
+- denotational · ×1
+- displays · ×1
+- distributed computing · ×1
+- document publishing · ×1
+- elimination of common subexpressions · ×1
+- error-detecting and error-correcting codes · ×1
+- fault tolerance · ×1
+- floating-point computations · ×1
+- internetworking · ×1
+- linear algebra · ×1
+- list processing · ×1
+- local area networks · ×1
+- logical clocks · ×1
+- microprocessor · ×1
+- model checking · ×1
+- network flow · ×1
+- networks · ×1
+- nondeterministic machines · ×1
+- numerical analysis · ×1
+- numerical methods · ×1
+- object-oriented programming · ×1
+- operating systems · ×1
+- operational · ×1
+- optimizing compilers · ×1
+- parsing · ×1
+- polynomial-time computability · ×1
+- probably approximately correct · ×1
+- program · ×1
+- program checking · ×1
+- program libraries · ×1
+- program verification · ×1
+- programming language · ×1
+- programming languages · ×1
+- pseudorandom number generation · ×1
+- public-key cryptography · ×1
+- reader · ×1
+- reduced instruction set computers · ×1
+- reduction of operator strength · ×1
+- register allocation · ×1
+- reinforcement learning · ×1
+- replicated state machines · ×1
+- safety and liveness · ×1
+- security · ×1
+- semantics · ×1
+- sequential consistency · ×1
+- tablet personal computers · ×1
+- temporal logic · ×1
+- their ingenious contribution · ×1
+- theoretical computer science · ×1
+- theory of computation · ×1
+- time-sharing · ×1
+- transaction processing · ×1
+- type inference · ×1
+- type safety · ×1
+- verification · ×1
+- web browser · ×1
+- workstations · ×1
+

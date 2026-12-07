@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "why": "Wikipedia's history of the record-holding fastest computers. Includes the 1990s systems, e.g. CM-5, Numerical Wind Tunnel, Intel XP/S140, Hitachi SR2201, ASCI Red, plus earlier machines such as CDC and Cray systems"
+  },
+  {
+   "url": "https://top500.org/lists/top500/1994/06/",
+   "why": "Official TOP500 list for June 1994, ranking named HPC systems with their makers and sites. The 1993\u20131999 editions use the same URL pattern (/lists/top500/YYYY/06/ and /YYYY/11/), so all pre-2000 lists can be harvested"
+  },
+  {
+   "url": "https://top500.org/lists/top500/list/1995/06",
+   "why": "Paginated full-table view of the June 1995 TOP500 list (add ?page=N). The same /list/YYYY/MM pattern covers every list from 1993 to 1999, with system names, manufacturers and installation years"
+  },
+  {
+   "url": "https://netlib.org/benchmark/top500/reports/report93/chapter2_16.html",
+   "why": "The original June 1993 report, 'TOP500 Supercomputer Sites' (Dongarra, Meuer and Strohmaier). Its section pages hold the first full 500-entry table of early-1990s supercomputers"
+  },
+  {
+   "url": "https://top500.org/resources/top-systems/cm-5-los-alamos-national-lab",
+   "why": "TOP500 'top systems' resource listing each No. 1 system, from the CM-5 (1993) through ASCI Red (1997\u20132000)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Cray",
+   "why": "Wikipedia article on Cray with a product history listing its supercomputer models and dates: Cray-1, X-MP, Cray-2, Y-MP, C90, T3D, T3E, J90, T90 and others"
+  }
+ ]
+}

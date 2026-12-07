@@ -1,0 +1,507 @@
+# Missed-guess triage: ide.md (2026-12-06)
+
+## ide · Name an IDE
+
+- ADvantage Framework (×1): not an answer: Not a clearly identifiable IDE; uncertain, so not counted.
+- AGPL (×1): not an answer: A software license, not an IDE.
+- AIX (×1): not an answer: An IBM operating system, not an IDE.
+- ANTLR Studio (×1): not an answer: Not clearly an identifiable IDE; uncertain, so not counted.
+- ASLv2 (×1): not an answer: The Apache License 2.0, not an IDE.
+- AWS Cloud9 IDE (×1): the model's name 'AWS Cloud9' is already in the bank: A named cloud-based IDE bundling editing, building, and debugging, offered by Amazon Web Services.
+- Absoft (×1): **to the Inbox** as Absoft Pro Fortran (race): Absoft's Pro Fortran is a named IDE for Fortran development with editing, building, and debugging.
+- ActionScript (×1): not an answer: A programming language, not an IDE.
+- ActiveState (×1): not an answer: A company name; its IDE (Komodo) is not named here.
+- Actor-Lab (×1): not an answer: Not clearly an identifiable IDE; uncertain, so not counted.
+- Ada (×1): not an answer: A programming language, not an IDE.
+- Adobe (×1): not an answer: A company, not a specific IDE.
+- Adobe Animate (×1): not an answer: An animation authoring tool, not a programming IDE.
+- Adobe Dreamweaver (×1): **to the Inbox** as Adobe Dreamweaver (leak): A named web development environment with code editing, preview, and debugging support.
+- Adobe Flash Builder (×1): **to the Inbox** as Adobe Flash Builder (race): A named Eclipse-based IDE for ActionScript and Flex development.
+- Adobe Systems (×1): not an answer: A company name, not an IDE.
+- AgentCubes (×1): not an answer: An educational visual environment, not clearly a general programming IDE.
+- AgentSheets (×1): not an answer: An educational visual environment, not clearly a general programming IDE.
+- Alice (×1): **to the Inbox** as Alice (heisenbug): A named educational 3D programming environment from Carnegie Mellon with an editor and debugging features.
+- Allegro Common Lisp (×1): **to the Inbox** as Allegro Common Lisp (heisenbug): Franz's Allegro CL ships with a named Common Lisp IDE with editing, building, and debugging.
+- AmigaOS (×1): not an answer: An operating system, not an IDE.
+- Android (×1): not an answer: A mobile operating system, not an IDE.
+- Android app development (×1): not an answer: A activity, not a named IDE.
+- Anywhere Software (×1): not an answer: A company name, not an IDE.
+- AonixADT (×1): not an answer: Not clearly an identifiable IDE; uncertain, so not counted.
+- Apache (×1): not an answer: Apache is a web server and foundation, not an IDE.
+- Apache 2.0 (×1): not an answer: A software license, not an IDE.
+- Apache Cordova (×1): not an answer: A mobile app framework, not an IDE.
+- Apache License (×1): not an answer: A software license, not an IDE.
+- Apache License 2.0 (×1): not an answer: A software license, not an IDE.
+- Apache License v2.0 (×1): not an answer: A software license, not an IDE.
+- AppCode (×1): **to the Inbox** as AppCode (leak): JetBrains IDE for Objective-C and Swift development.
+- Appcelerator (×1): **to the Inbox** as Appcelerator Studio (race): Appcelerator Studio was an Eclipse-based IDE for building Titanium apps.
+- Apple Dylan (×1): **to the Inbox** as Apple Dylan (heisenbug): Apple's historical Dylan development environment included an IDE.
+- Aptana (×1): **to the Inbox** as Aptana Studio (race): Aptana Studio was an Eclipse-based IDE for web development.
+- Aptana Studio (×1): already added to the Inbox earlier in this run: Aptana Studio was an Eclipse-based IDE for web development.
+- Architect (×1): not an answer: Not clearly a named IDE; too ambiguous to accept.
+- Assemblers (×1): not an answer: A generic term for tools, not a named IDE.
+- Assembly language (×1): not an answer: A programming language category, not an IDE.
+- Atom (×1): not an answer: Primarily a text editor, not generally classed as an IDE.
+- Auto-complete (×1): not an answer: An editor feature, not a named IDE.
+- Autocomplete (×1): not an answer: An editor feature, not a named IDE.
+- BASIC (×1): not an answer: A programming language, not an IDE.
+- BBEdit (×1): not an answer: A Mac text editor, not generally classed as an IDE.
+- BON (×1): not an answer: Business Object Notation, a design notation, not an IDE.
+- BSD (×1): not an answer: An operating system family and license, not an IDE.
+- Basic-256 (×1): **to the Inbox** as BASIC-256 (heisenbug): An educational BASIC IDE with an editor and runner.
+- Basic4GL (×1): **to the Inbox** as Basic4GL (heisenbug): A BASIC IDE with a compiler and debugger for OpenGL programs.
+- Basic4android (×1): **to the Inbox** as Basic4android (heisenbug): Anywhere Software's BASIC IDE for building Android apps.
+- Basic4ppc (×1): **to the Inbox** as Basic4ppc (heisenbug): Anywhere Software's BASIC IDE for Windows Mobile and Pocket PC.
+- Bazaar (×1): not an answer: Bazaar is a version control system, not an IDE.
+- Benoît Minisini (×1): not an answer: A person, the creator of Gambas, not an IDE.
+- Bloodshed Software (×1): not an answer: A company, the publisher of Dev-C++, not an IDE.
+- Borland C++ (×1): **to the Inbox** as Borland C++ (leak): Borland C++ shipped with an integrated IDE for editing, building, and debugging.
+- Brackets (×1): not an answer: Adobe Brackets is a lightweight code editor without full build and debug integration.
+- Bricx Command Center (×1): **to the Inbox** as Bricx Command Center (heisenbug): BricxCC is an IDE for programming LEGO Mindstorms RCX and NXT bricks.
+- By JetBrains AppCode (×1): the model's name 'AppCode' is **in the Inbox only: still rejected in play**: AppCode is JetBrains' IDE for Apple platform development.
+- C (×1): not an answer: C is a programming language, not an IDE.
+- C Sharp (×1): not an answer: C# is a programming language, not an IDE.
+- C compiler (×1): not an answer: A compiler is a tool, not an integrated development environment.
+- C# (×1): not an answer: C# is a programming language, not an IDE.
+- C++ (×1): not an answer: C++ is a programming language, not an IDE.
+- C++ compiler (×1): not an answer: A compiler is a tool, not an integrated development environment.
+- CA-Realizer (×1): not an answer: Unsure whether it qualifies as an IDE, so marked false.
+- CA-Telon (×1): not an answer: CA-Telon is primarily a code generator, not an IDE.
+- CLI (×1): not an answer: CLI is a specification for runtime infrastructure, not an IDE.
+- CLR (×1): not an answer: CLR is a runtime, not an IDE.
+- CODESYS (×1): **to the Inbox** as CODESYS (leak): CODESYS is an IDE for IEC 61131-3 PLC programming with editing, compiling, and debugging.
+- CPL (×1): not an answer: CPL is a programming language, not an IDE.
+- CSPro (×1): not an answer: Unsure whether it qualifies as an IDE, so marked false.
+- CSS (×1): not an answer: CSS is a style sheet language, not an IDE.
+- CVS (×1): not an answer: CVS is a version control system, not an IDE.
+- Cactus Framework (×1): not an answer: Cactus is a scientific computing framework, not an IDE.
+- Category (×1): not an answer: Not a named IDE.
+- Catrobat (×1): not an answer: Catrobat is a visual programming project and language, not an IDE.
+- Ch (×1): not an answer: Too ambiguous to confirm it is a named IDE rather than a C interpreter.
+- ChromeOS (×1): not an answer: It is an operating system, not an IDE.
+- Chromium (×1): not an answer: It is a web browser project, not an IDE.
+- Cincom (×1): not an answer: It is a company name, not an IDE.
+- Class browser (×1): not an answer: It is a generic tool category, not a named IDE.
+- Cloud IDE (×1): not an answer: It is a generic category, not a named product.
+- Cloud9 IDE (×1): the model's name 'Cloud9' is already in the bank: Cloud9 is a well-known browser-based IDE, later part of AWS.
+- CoCalc (×1): **to the Inbox** as CoCalc (race): CoCalc is a collaborative web workspace with code editing, terminals and notebooks, though it is not a classic IDE.
+- Cocoa (×1): not an answer: It is an Apple application framework, not an IDE.
+- Cocoa Touch (×1): not an answer: It is an iOS framework, not an IDE.
+- Code Formatting (×1): not an answer: It is a programming activity, not a named IDE.
+- Code completion (×1): not an answer: It is an editor feature, not a named IDE.
+- Code coverage (×1): not an answer: It is a testing metric, not an IDE.
+- Code refactoring (×1): not an answer: It is a programming technique, not an IDE.
+- CodeCharge Studio (×1): **to the Inbox** as CodeCharge Studio (leak): CodeCharge Studio is a real rapid-development IDE for building web applications.
+- CodeMonkey (×1): not an answer: It is a children's coding learning platform, not an IDE.
+- CodePen (×1): **to the Inbox** as CodePen (leak): CodePen is a real online front-end code editor and playground.
+- CodeSandbox (×1): **to the Inbox** as CodeSandbox (leak): CodeSandbox is a real browser-based cloud IDE.
+- CodeWright (×1): **to the Inbox** as CodeWright (race): CodeWright was a real editor and IDE for web development from Premier Software Solutions.
+- Codeanywhere (×1): **to the Inbox** as Codeanywhere (race): Codeanywhere is a real cloud IDE.
+- Codelobster (×1): **to the Inbox** as CodeLobster (race): CodeLobster is a real IDE, mainly for PHP and web development.
+- Common Lisp (×1): not an answer: It is a programming language, not an IDE.
+- Comparison (×1): not an answer: It is a generic term, not an IDE.
+- Comparison Category (×1): not an answer: It is a generic term, not an IDE.
+- Comparison of compilers (×1): not an answer: It is a topic about compilers, not an IDE.
+- Compilers (×1): not an answer: A generic term for a kind of tool, not a named IDE.
+- Component Pascal (×1): not an answer: A programming language, not an IDE.
+- Cross-platform (×1): not an answer: A generic adjective, not a named IDE.
+- Cubic IDE (×1): not an answer: Unsure whether this is a real, named IDE with the required features.
+- Cygwin (×1): not an answer: A POSIX compatibility environment, not an IDE.
+- D (×1): not an answer: A programming language, not an IDE.
+- D for Xcode (×1): not an answer: Unsure whether this is a standalone named IDE rather than a language plugin.
+- DMD (×1): not an answer: The Digital Mars D compiler, not an IDE.
+- DOS (×1): not an answer: An operating system, not an IDE.
+- DartPad (×1): not an answer: A web-based Dart editor that does not bundle debugging, so it falls short of the IDE definition.
+- DataGrip (×1): **to the Inbox** as DataGrip (race): JetBrains' named IDE for databases and SQL development.
+- DataSpell (×1): **to the Inbox** as DataSpell (race): JetBrains' named IDE for data science work.
+- Debugger (×1): not an answer: A tool category, not a named IDE.
+- Decoda (×1): **to the Inbox** as Decoda (heisenbug): A named Lua IDE with editing and debugging.
+- Delphi Community (×1): the model's name 'Delphi' is already in the bank: Embarcadero's Delphi IDE, with the Community Edition as a variant of it.
+- Dev-Pascal (×1): **to the Inbox** as Dev-Pascal (race): A named historical IDE for Pascal from Bloodshed Software.
+- DevEco Studio (×1): **to the Inbox** as DevEco Studio (race): Huawei's named IDE for HarmonyOS and OpenHarmony apps.
+- Developer (×1): not an answer: A generic role word, not a named IDE.
+- DialogOS (×1): not an answer: Unsure whether it bundles building and debugging as an IDE would.
+- Discontinued (×1): not an answer: A status word, not a named IDE.
+- Django (×1): not an answer: A web framework, not an IDE.
+- DrRacket (×1): **to the Inbox** as DrRacket (leak): The named IDE for the Racket language.
+- DragonFly BSD (×1): not an answer: An operating system, not an IDE.
+- EPL (×1): not an answer: The Eclipse Public License, not an IDE.
+- EPL? (×1): not an answer: An unclear entry that refers to the Eclipse Public License, not an IDE.
+- ESS extension (×1): not an answer: ESS is an Emacs package for statistical programming, not a standalone named IDE.
+- EUPL (×1): not an answer: The European Union Public Licence is a software licence, not an IDE.
+- Eclipse CDT (×1): **to the Inbox** as Eclipse CDT (leak): Eclipse CDT is the C/C++ Development Tooling project, which provides a full C/C++ IDE on Eclipse.
+- Eclipse Che (×1): **to the Inbox** as Eclipse Che (race): Eclipse Che is a Kubernetes-based cloud IDE and workspace server.
+- Eclipse DLTK (×1): not an answer: DLTK is a framework for building IDEs for dynamic languages rather than a named IDE itself.
+- Eclipse EPIC (×1): **to the Inbox** as Eclipse EPIC (heisenbug): EPIC was an Eclipse-based Erlang IDE plugin.
+- Eclipse Foundation (×1): not an answer: The Eclipse Foundation is an organisation, not an IDE.
+- Eclipse GDT (×1): not an answer: Unsure of a well-documented Eclipse GDT IDE, so not counted.
+- Eclipse JDT (×1): **to the Inbox** as Eclipse JDT (leak): Eclipse JDT (Java Development Tools) is the Java IDE component of Eclipse.
+- Eclipse PDT (×1): **to the Inbox** as Eclipse PDT (race): Eclipse PDT (PHP Development Tools) is an Eclipse-based PHP IDE.
+- Eclipse Public License (×1): not an answer: The Eclipse Public License is a software licence, not an IDE.
+- Eclipse StatET (×1): **to the Inbox** as Eclipse StatET (race): StatET is an Eclipse-based IDE for R.
+- Eclipse Theia (×1): **to the Inbox** as Eclipse Theia (race): Eclipse Theia is an extensible cloud and desktop IDE framework and product.
+- Eclipse Web Tools (×1): **to the Inbox** as Eclipse Web Tools (leak): Eclipse Web Tools Platform provides IDE tooling for web development within Eclipse.
+- EclipseFP plugin (×1): **to the Inbox** as EclipseFP (heisenbug): EclipseFP is an Eclipse plugin that provides a Haskell IDE.
+- Editor (×1): not an answer: A generic term for a text editor, not a named IDE.
+- Eiffel (×1): not an answer: Eiffel is a programming language, not an IDE.
+- Emacs (×1): **to the Inbox** as Emacs (leak): Emacs is a named, extensible editor that bundles compiling and debugging and is often counted as an IDE.
+- Emacs / spacemacs (×1): **to the Inbox** as Spacemacs (heisenbug): Spacemacs is a named configuration distribution that turns Emacs into an IDE-like environment.
+- Emacs Lisp (×1): not an answer: Emacs Lisp is a programming language, not an IDE.
+- Embedded systems (×1): not an answer: Embedded systems are a category of computing devices, not an IDE.
+- Enterprise Architect (×1): not an answer: Enterprise Architect is a UML modelling tool, not primarily an IDE.
+- Enyo (×1): not an answer: Enyo is a JavaScript framework, not an IDE.
+- Eric (×1): **to the Inbox** as Eric (heisenbug): Eric is a named Python IDE built on PyQt.
+- Erlang (×1): not an answer: Erlang is a programming language, not an IDE.
+- Etoys (×1): **to the Inbox** as Etoys (race): Squeak-based visual programming environment with its own editor and runtime for children.
+- Export to Mobile (×1): not an answer: A Flash/Animate export feature, not an IDE.
+- Express for Desktop (×1): **to the Inbox** as Visual Studio Express for Desktop (race): A named Visual Studio Express edition for desktop app development.
+- Express for Web (×1): **to the Inbox** as Visual Studio Express for Web (race): A named Visual Studio Express edition for web development.
+- Express for Windows (×1): **to the Inbox** as Visual Studio Express for Windows (race): A named Visual Studio Express edition for Windows Store app development.
+- F Sharp (×1): not an answer: A programming language, not an IDE.
+- Fantaisie Software (×1): not an answer: Unsure of a known IDE by this name.
+- Felgo (×1): not an answer: Primarily a cross-platform framework/SDK rather than a named IDE.
+- Firebase Studio (×1): **to the Inbox** as Firebase Studio (race): Google's cloud-based development environment, formerly Project IDX.
+- Flash (×1): not an answer: Usually refers to the Flash platform or player; IDE status is too ambiguous.
+- Flash Builder (×1): the model's name 'Adobe Flash Builder' is **in the Inbox only: still rejected in play**: Eclipse-based IDE for ActionScript and Flex development.
+- FlashDevelop (×1): **to the Inbox** as FlashDevelop (race): Free open-source IDE for ActionScript and Haxe on Windows.
+- Flat Assembler (×1): not an answer: The name refers to an assembler, not an IDE.
+- Flowcode (×1): **to the Inbox** as Flowcode (heisenbug): Graphical programming IDE for microcontrollers with editing, compiling, and simulation.
+- Fortran (×1): not an answer: A programming language, not an IDE.
+- Free Pascal (×1): not an answer: Named for the compiler, not an IDE.
+- Free Pascal IDE (×1): **to the Inbox** as Free Pascal IDE (race): The integrated environment bundled with the Free Pascal distribution.
+- FreeBSD (×1): not an answer: An operating system, not an IDE.
+- Freeware (×1): not an answer: A software licensing category, not an IDE.
+- Fresh (×1): not an answer: Not a recognized IDE; the names refer to a web framework or terminal editor.
+- FutureBASIC (×1): **to the Inbox** as FutureBASIC (heisenbug): Classic Mac OS BASIC compiler bundled with its own IDE.
+- GAMA Platform (×1): **to the Inbox** as GAMA Platform (heisenbug): Agent-based modelling platform with its own Eclipse-based IDE.
+- GAS (×1): not an answer: Usually means Google Apps Script, a platform and language rather than a named IDE.
+- GCC (×1): not an answer: A compiler collection, not an IDE.
+- GDC (×1): not an answer: Usually the GNU D compiler or Game Developers Conference, not an IDE.
+- GLBasic (×1): **to the Inbox** as GLBasic (race): A BASIC-based IDE and compiler for game and mobile development, bundling editing and building.
+- GNAVI (×1): not an answer: Not a recognised integrated development environment.
+- GNU Emacs (×1): **to the Inbox** as GNU Emacs (npe): Extensible editor that bundles compiling and GDB debugging, often treated as an IDE.
+- GNU Octave IDE (×1): **to the Inbox** as GNU Octave (race): Octave ships a graphical IDE with editor, debugger, and run controls.
+- GNU linking exception (×1): not an answer: A licence exception, not a development environment.
+- GPL (×1): not an answer: A software licence, not a development environment.
+- GPL2 (×1): not an answer: A software licence, not a development environment.
+- GPLv3 (×1): not an answer: A software licence, not a development environment.
+- GTK# (×1): not an answer: A GUI toolkit binding library, not an IDE.
+- GTK+ (×1): not an answer: A GUI toolkit library, not an IDE.
+- GUI based design (×1): not an answer: A generic concept, not a named IDE.
+- GUI builder (×1): not an answer: A generic tool category, not a named IDE.
+- GUI-based design (×1): not an answer: A generic concept, not a named IDE.
+- Gambas (×1): **to the Inbox** as Gambas (race): A Basic-dialect IDE for Linux bundling an editor, debugger, and GUI form designer.
+- Game Boy Advance (×1): not an answer: A handheld game console, not a development environment.
+- GeneXus (×1): **to the Inbox** as GeneXus (race): A knowledge-based IDE for generating and building application code.
+- Genera (×1): **to the Inbox** as Genera (race): Symbolics' Lisp Machine environment, an integrated editor, compiler, and debugger.
+- Git (×1): not an answer: A version control system, not an IDE.
+- GitHub (×1): not an answer: A code hosting platform, not an IDE.
+- GitHub Codespaces (×1): **to the Inbox** as GitHub Codespaces (leak): A cloud development environment running a VS Code-based editor with build and debug tooling.
+- Go (×1): not an answer: A programming language, not an IDE.
+- Google AI Studio (×1): not an answer: A web prototyping tool for AI models, not a general programming IDE.
+- Google Antigravity (×1): **to the Inbox** as Google Antigravity (leak): An agentic IDE released by Google in late 2025.
+- Google Cloud Shell (×1): **to the Inbox** as Google Cloud Shell (race): A browser-based environment with a terminal and the Cloud Shell Editor, an IDE-style tool.
+- Google Colab (×1): not an answer: A hosted notebook environment with limited debugging, not a full IDE.
+- Greenfoot (×1): **to the Inbox** as Greenfoot (leak): A named educational IDE for Java that bundles editing, compiling, and debugging.
+- Groovy (×1): not an answer: Groovy is a programming language, not an IDE.
+- Guido van Rossum (×1): not an answer: A person, not an IDE.
+- HP-UX (×1): not an answer: An operating system, not an IDE.
+- HTML (×1): not an answer: A markup language, not an IDE.
+- Hackety Hack (×1): **to the Inbox** as Hackety Hack (race): A Ruby-based learning environment that bundles a code editor and runner for beginners.
+- Haiku (×1): not an answer: An operating system, not an IDE.
+- Haskell (×1): not an answer: A programming language, not an IDE.
+- Haxe (×1): not an answer: A programming language and toolchain, not an IDE.
+- HiAsm (×1): **to the Inbox** as HiAsm (heisenbug): A Windows IDE for assembly language programming.
+- High Level Assembly (×1): not an answer: A programming language, not an IDE.
+- Hollywood (×1): not an answer: A multimedia authoring system, not clearly an IDE, and unsure.
+- HyperEdit (×1): not an answer: Not a recognised IDE, and unsure.
+- IBM (×1): not an answer: A company, not an IDE.
+- IDE (×1): not an answer: A generic category, not a named instance.
+- IDEs (×1): not an answer: A generic category in plural, not a named instance.
+- INRIA (×1): not an answer: A research institute, not an IDE.
+- IRIX (×1): not an answer: An operating system, not an IDE.
+- InForm (×1): not an answer: Not a recognised IDE, and unsure.
+- Integrated toolchain (×1): not an answer: A generic description, not a named instance.
+- IronPython (×1): not an answer: A Python implementation for .NET, not an IDE.
+- JCreator (×1): **to the Inbox** as JCreator (leak): A named Windows IDE for Java development.
+- JDoodle (×1): **to the Inbox** as JDoodle (race): A named online IDE and compiler supporting many languages.
+- JSTOR (×1): not an answer: A digital academic archive, not an IDE.
+- JVM (×1): not an answer: A runtime virtual machine, not an IDE.
+- Java (×1): not an answer: Java is a programming language, not an IDE.
+- Java Swing (×1): not an answer: Java Swing is a GUI toolkit, not an IDE.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not an IDE.
+- JetBrains (×1): not an answer: JetBrains is a company that makes IDEs, not an IDE itself.
+- JetBrains IDEs (×1): not an answer: This is a family of products, not a single named IDE.
+- Julia (×1): not an answer: Julia is a programming language, not an IDE.
+- Julia extension (×1): not an answer: This is an add-on for another editor, not a standalone IDE.
+- JupyterLab (×1): **to the Inbox** as JupyterLab (leak): JupyterLab is a web-based interactive development environment for code, notebooks, and terminals.
+- Justinmind (×1): not an answer: Justinmind is a UI prototyping tool, not a programming IDE.
+- KDE (×1): not an answer: KDE is a desktop environment, not an IDE.
+- KDevelop Team (×1): not an answer: This names the developers, not the KDevelop IDE itself.
+- Kaggle Notebooks (×1): not an answer: Kaggle Notebooks is a hosted notebook service, not a full IDE with debugging.
+- Kakoune (×1): not an answer: Kakoune is a modal text editor, not an IDE.
+- Kate (×1): not an answer: Kate is a text editor, not a full IDE.
+- Kodu Game Lab (×1): **to the Inbox** as Kodu Game Lab (race): Kodu Game Lab is Microsoft's visual programming environment for building games.
+- Kojo (×1): **to the Inbox** as Kojo (heisenbug): Kojo is an educational programming environment for Scala that bundles editing and running code.
+- Komodo Edit (×1): not an answer: Komodo Edit is ActiveState's lightweight free editor, not a full IDE.
+- Komodo IDE (×1): **to the Inbox** as Komodo IDE (race): Komodo IDE is ActiveState's commercial IDE for multiple languages, with debugging.
+- Komodo IDE / Edit (×1): the model's name 'Komodo IDE' is **in the Inbox only: still rejected in play**: It refers to the Komodo IDE product line, which includes the IDE edition.
+- LDC (×1): not an answer: LDC is the LLVM-based D compiler, not an IDE.
+- LGPL (×1): not an answer: LGPL is a software license, not an IDE.
+- LLVM (×1): not an answer: LLVM is a compiler infrastructure, not an IDE.
+- LabVIEW (×1): **to the Inbox** as LabVIEW (race): LabVIEW is National Instruments' graphical programming IDE with editing, compiling, and debugging.
+- LabWindows/CVI (×1): **to the Inbox** as LabWindows/CVI (heisenbug): LabWindows/CVI is National Instruments' C-based IDE for test and measurement applications.
+- Language workbench (×1): not an answer: This is a category of tools, not a named IDE.
+- LiClipse (×1): **to the Inbox** as LiClipse (race): An Eclipse-based IDE for Python, Clojure, and other languages, with editing, building, and debugging.
+- Liberty BASIC (×1): **to the Inbox** as Liberty BASIC (race): A BASIC IDE from Liberty Software that bundles an editor, compiler, and debugger.
+- LibertyEiffel (×1): not an answer: It is an Eiffel compiler, not an IDE.
+- License (×1): not an answer: A generic term for a software license, not an IDE.
+- Light Table (×1): **to the Inbox** as Light Table (race): A former open-source IDE by Chris Granger with editing and debugging features.
+- Linux (×1): not an answer: An operating system kernel, not an IDE.
+- Linux Assembly (×1): not an answer: A low-level programming topic, not an IDE.
+- Lisp (×1): not an answer: A programming language family, not an IDE.
+- LispWorks (×1): **to the Inbox** as LispWorks (race): A commercial Common Lisp IDE with editing, compiling, and debugging tools.
+- LiveCode (×1): **to the Inbox** as LiveCode (race): A cross-platform development environment for building applications with editing and debugging tools.
+- Lua (×1): not an answer: A scripting language, not an IDE.
+- MASM (×1): not an answer: The Microsoft Macro Assembler, an assembler rather than an IDE.
+- MIT (×1): not an answer: A university, not an IDE.
+- MIT App Inventor (×1): **to the Inbox** as MIT App Inventor (leak): A browser-based visual IDE for building mobile apps, developed at MIT.
+- MIT License (×1): not an answer: A software license, not an IDE.
+- MPL (×1): not an answer: The Mozilla Public License, a software license, not an IDE.
+- MSEide (×1): **to the Inbox** as MSEide (heisenbug): A free Free Pascal-based IDE from the MSEgui project.
+- Mac (×1): not an answer: A family of Apple computers, not an IDE.
+- Mac OS 7 (×1): not an answer: An old operating system, not an IDE.
+- Macros (×1): not an answer: A programming feature, not an IDE.
+- Maemo (×1): not an answer: A Linux-based mobile platform, not an IDE.
+- Maestro I (×1): not an answer: Not confidently identified as a named IDE, so judged false when unsure.
+- Mama (×1): not an answer: Not a recognised IDE.
+- Mercurial (×1): not an answer: A version control system, not an IDE.
+- Microsoft (×1): not an answer: A company, not an IDE.
+- Microsoft Small Basic (×1): **to the Inbox** as Microsoft Small Basic (leak): Microsoft's educational BASIC environment bundles its own editor, runner, and debugger.
+- Microsoft Visual C++ (×1): **to the Inbox** as Microsoft Visual C++ (npe): Visual C++ 6.0 was a standalone IDE with editing, building, and debugging for C++.
+- Microsoft Windows (×1): not an answer: An operating system, not an IDE.
+- MoSync (×1): **to the Inbox** as MoSync (race): MoSync Workbench was an IDE for building mobile apps in C++ and HTML5.
+- Mobiles (×1): not an answer: Not a named IDE.
+- Mono (×1): not an answer: Mono is a .NET-compatible runtime and framework; its IDE was MonoDevelop.
+- Mono-D (×1): **to the Inbox** as MonoD (heisenbug): MonoD is a D-language IDE built on MonoDevelop.
+- Morfik (×1): **to the Inbox** as Morfik (race): Morfik was a commercial IDE for building web applications from Object Pascal.
+- MorphOS (×1): not an answer: An operating system, not an IDE.
+- Mozilla (×1): not an answer: A browser and software project, not an IDE.
+- Mule (×1): **to the Inbox** as Mule Studio (heisenbug): Mule Studio was MuleSoft's Eclipse-based IDE for building Mule integration flows.
+- MyEclipse (×1): **to the Inbox** as MyEclipse (race): MyEclipse is a commercial, Eclipse-based Java IDE.
+- NASM (×1): not an answer: An assembler, not an IDE.
+- NET (×1): not an answer: Ambiguous and refers to a framework, not an IDE.
+- NS Basic (×1): **to the Inbox** as NS Basic (heisenbug): NS Basic was a Windows BASIC IDE from NS Basic Corporation.
+- NetBSD (×1): not an answer: An operating system, not an IDE.
+- NetBeans C/C++ pack (×1): not an answer: A plugin for the NetBeans IDE, not a standalone IDE.
+- NetBeans-D (×1): not an answer: A D-language plugin for NetBeans, not a standalone IDE.
+- NetLogo (×1): not an answer: An agent-based modelling environment, not clearly an IDE for programming.
+- Nintendo DS (×1): not an answer: A game console, not an IDE.
+- Nintendo Wii (×1): not an answer: A game console, not an IDE.
+- OS/2 (×1): not an answer: An operating system, not an IDE.
+- OS/390 Assembly (×1): not an answer: An assembly language, not an IDE.
+- OSI Approved (×1): not an answer: A licence certification term, not an IDE.
+- Object Pascal (×1): not an answer: A programming language, not an IDE.
+- Objective-C (×1): not an answer: A programming language, not an integrated development environment.
+- Objective-C++ (×1): not an answer: A programming language dialect, not an integrated development environment.
+- Omnis Studio (×1): **to the Inbox** as Omnis Studio (leak): A commercial IDE from Omnis Software for building database applications.
+- Omnitracker (×1): not an answer: A service and ticketing management software product, not an IDE.
+- Online (×1): not an answer: Not a named development environment.
+- Open Cobalt (×1): not an answer: A 3D virtual-world platform, not an integrated development environment.
+- Open Roberta (×1): **to the Inbox** as Open Roberta (heisenbug): A web-based graphical programming environment from Fraunhofer IAIS for editing and running robot programs.
+- Open core (×1): not an answer: A software business model, not a named development environment.
+- Open source (×1): not an answer: A licensing and development model, not a named development environment.
+- OpenBSD (×1): not an answer: An operating system.
+- OpenIndiana (×1): not an answer: An operating system distribution.
+- OpenVMS (×1): not an answer: An operating system.
+- OpenWatcom (×1): **to the Inbox** as Open Watcom (heisenbug): A compiler suite that included its own integrated development environment for DOS, OS/2 and Windows.
+- OptimalJ (×1): **to the Inbox** as OptimalJ (heisenbug): A historical model-driven Java development environment from Compuware that generated and built applications.
+- Oracle (×1): not an answer: A company, not a development environment.
+- Oracle Corporation (×1): not an answer: A company, not a development environment.
+- Oracle Developer Studio (×1): **to the Inbox** as Oracle Developer Studio (heisenbug): Oracle's IDE for C, C++ and Fortran, the renamed Sun Studio suite.
+- Oracle Forms (×1): **to the Inbox** as Oracle Forms (race): Oracle's historical rapid-development environment with a form builder, compiler and debugger for database applications.
+- Oracle Solaris Studio (×1): **to the Inbox** as Oracle Solaris Studio (heisenbug): Oracle's IDE and compiler suite for Solaris, the same product as Oracle Developer Studio.
+- Other platforms (×1): not an answer: Not a named development environment.
+- Oxygene (×1): not an answer: Primarily the name of a programming language from RemObjects, not an IDE.
+- PBASIC (×1): not an answer: A programming language for Parallax microcontrollers, not an IDE.
+- PBASIC Stamp Editor (×1): **to the Inbox** as PBASIC Stamp Editor (heisenbug): Parallax's IDE for writing and downloading PBASIC programs to BASIC Stamp microcontrollers.
+- PHP (×1): not an answer: A programming language, not an IDE.
+- PHPEclipse (×1): **to the Inbox** as PHPEclipse (heisenbug): A historical Eclipse plugin that turned Eclipse into a PHP development environment.
+- PHPEdit (×1): **to the Inbox** as PHPEdit (race): A commercial IDE for PHP development with editing, project building, and debugging support.
+- PIDA (×1): **to the Inbox** as PIDA (heisenbug): An open-source Python-based IDE for Linux that bundled editing and project tools.
+- POP-11 (×1): not an answer: A programming language, not an IDE; it runs inside the Poplog environment.
+- PSFL (×1): not an answer: Not a recognised IDE.
+- Padre (×1): **to the Inbox** as Padre (heisenbug): A Perl IDE built on wxWidgets with editing, running, and debugging features.
+- Parallax Inc (×1): not an answer: A hardware company; its Propeller tools are named products, not the company itself.
+- Pascal (×1): not an answer: A programming language, not an IDE; the IDE Turbo Pascal is a different entry.
+- PascalABC.NET (×1): **to the Inbox** as PascalABC.NET (heisenbug): A Pascal IDE and compiler for the .NET platform with editing and debugging.
+- Pelles C IDE (×1): **to the Inbox** as Pelles C IDE (heisenbug): A Windows IDE for the Pelles C compiler, bundling editing, building, and debugging.
+- PeopleTools (×1): not an answer: A PeopleSoft development platform and toolset rather than a standalone IDE.
+- Perforce (×1): not an answer: A version control system and company, not an IDE.
+- Perl (×1): not an answer: A programming language, not an IDE.
+- Permissive (×1): not an answer: A licence category, not an IDE.
+- Phar Lap ETS (×1): not an answer: A toolset for embedded 386 development, not clearly an IDE, so unsure.
+- Platform (×1): not an answer: A generic term, not a named IDE.
+- Poplog (×1): **to the Inbox** as Poplog (heisenbug): An integrated programming environment for POP-11, Prolog, Lisp, and ML with an editor and debugger.
+- PowerBuilder (×1): **to the Inbox** as PowerBuilder (race): A Sybase/SAP IDE for building database-driven applications with editing and debugging.
+- Powerflasher FDT (×1): **to the Inbox** as FDT (heisenbug): A commercial IDE from Powerflasher for ActionScript and Haxe development.
+- Profiler (×1): not an answer: A tool category, not a named IDE.
+- Profiling (×1): not an answer: An activity, not a named IDE.
+- Proprietary (×1): not an answer: A licence type, not an IDE.
+- PureBasic (×1): **to the Inbox** as PureBasic (race): A commercial BASIC IDE and compiler with editing, building, and debugging.
+- PyDev (×1): **to the Inbox** as PyDev (race): A Python development plugin that turns Eclipse into a Python IDE with debugging.
+- PyDev / LiClipse (×1): the model's name 'LiClipse' is **in the Inbox only: still rejected in play**: LiClipse is a standalone Eclipse-based IDE that bundles PyDev for Python development.
+- PyQt (×1): not an answer: A set of Python bindings for the Qt GUI toolkit, not an IDE.
+- PyScripter (×1): **to the Inbox** as PyScripter (race): A real Windows IDE for Python with editing, running, and debugging.
+- PySide (×1): not an answer: A set of Qt bindings for Python, not an IDE.
+- Pylint (×1): not an answer: A static code analysis tool, not an IDE.
+- Python (×1): not an answer: A programming language, not an IDE.
+- PythonAnywhere (×1): not an answer: Primarily a Python hosting service; its browser editor lacks a real debugger.
+- QDevelop (×1): **to the Inbox** as QDevelop (race): A real Qt-based C++ IDE.
+- Qt (×1): not an answer: A application framework; its IDE is Qt Creator, but Qt itself is not an IDE.
+- Qt5 (×1): not an answer: A version of the Qt framework, not an IDE.
+- Qt6 (×1): not an answer: A version of the Qt framework, not an IDE.
+- QuickBASIC (×1): **to the Inbox** as QuickBASIC (npe): Microsoft's DOS-era BASIC IDE bundling editor, compiler, and debugger.
+- QuickC (×1): **to the Inbox** as QuickC (leak): Microsoft's DOS-era C IDE with editor, compiler, and debugger.
+- QuickPascal (×1): **to the Inbox** as QuickPascal (race): Microsoft's DOS-era Pascal IDE with editor, compiler, and debugger.
+- R (×1): not an answer: A programming language; RStudio is the IDE, not R itself.
+- Racket (×1): not an answer: A programming language; DrRacket is its IDE, not Racket itself.
+- RadRails (×1): **to the Inbox** as RadRails (race): A real Eclipse-based IDE for Ruby on Rails.
+- Rapid PHP Editor (×1): **to the Inbox** as Rapid PHP Editor (race): A real commercial IDE for PHP development.
+- RapidQ (×1): **to the Inbox** as RapidQ (heisenbug): A real BASIC IDE and compiler for Windows.
+- Raptor (×1): **to the Inbox** as Raptor (heisenbug): An educational flowchart-based programming environment with editing, execution, and step debugging.
+- Rational R1000 (×1): **to the Inbox** as Rational R1000 (heisenbug): Rational Software's integrated Ada development environment for the R1000 workstation.
+- Refactoring (×1): not an answer: A code-restructuring technique, not an IDE.
+- Refactoring support (×1): not an answer: A feature category, not a named IDE.
+- RemObjects Software (×1): not an answer: A software company; its IDEs are the members, not the company.
+- Retail (×1): not an answer: Not an IDE or a programming tool.
+- Rider [ 26 ] (×1): the model's name 'Rider' is already in the bank: JetBrains Rider is a real .NET IDE; the bracketed text is stray.
+- Ruby (×1): not an answer: A programming language, not an IDE.
+- Rust (×1): not an answer: Rust is a programming language, not an IDE.
+- RustRover (×1): **to the Inbox** as RustRover (race): JetBrains' dedicated IDE for the Rust language.
+- SASM (×1): **to the Inbox** as SASM (heisenbug): SASM is a simple IDE for x86 and other assembly languages.
+- SLIME (×1): not an answer: SLIME is an Emacs extension for Common Lisp, not a standalone IDE.
+- SPARC (×1): not an answer: SPARC is a processor architecture, not an IDE.
+- SVN (×1): not an answer: Subversion is a version control system, not an IDE.
+- SWI-Prolog (×1): **to the Inbox** as SWI-Prolog (leak): SWI-Prolog ships with a graphical IDE offering editing, running, and debugging.
+- SWT (×1): not an answer: SWT is a GUI toolkit used by Eclipse, not an IDE itself.
+- Scala (×1): not an answer: Scala is a programming language, not an IDE.
+- Scratch (×1): **to the Inbox** as Scratch (race): Scratch is a block-based visual programming environment with editing and running built in.
+- ScratchJr (×1): **to the Inbox** as ScratchJr (heisenbug): ScratchJr is a simplified block-based programming environment for young children.
+- ScriptX (×1): not an answer: Uncertain whether ScriptX was a named IDE rather than a multimedia scripting language.
+- SdlBasic (×1): not an answer: Uncertain whether SdlBasic is a named IDE rather than a BASIC dialect.
+- Sense (×1): not an answer: No well-known IDE by this name is identifiable.
+- SharpDevelop (×1): **to the Inbox** as SharpDevelop (leak): SharpDevelop is an open-source IDE for .NET languages.
+- Simply Fortran (×1): **to the Inbox** as Simply Fortran (heisenbug): Simply Fortran is a commercial IDE for Fortran development.
+- Sleepycat (×1): not an answer: Sleepycat Software was the maker of Berkeley DB, a database, not an IDE.
+- SlickEdit (×1): **to the Inbox** as SlickEdit (race): SlickEdit is a commercial code editor and IDE supporting many languages.
+- SmallBASIC (×1): **to the Inbox** as SmallBASIC (heisenbug): SmallBASIC is a BASIC interpreter that includes its own IDE.
+- Smalltalk (×1): not an answer: Smalltalk is a programming language; its environments (Squeak, Pharo) are IDEs.
+- Snap! (×1): **to the Inbox** as Snap! (heisenbug): Snap! is a block-based programming environment that runs and debugs code in-browser.
+- Snippets (×1): not an answer: Snippets is a generic term, not a named IDE.
+- Softbench (×1): **to the Inbox** as SoftBench (heisenbug): HP SoftBench was an integrated development environment from Hewlett-Packard.
+- Softwell Maker (×1): not an answer: Uncertain whether Softwell Maker is a well-documented named IDE.
+- Solar2D (×1): not an answer: Solar2D is a game framework, not primarily an IDE.
+- Solaris (×1): not an answer: Solaris is an operating system, not an IDE.
+- Source code in database (×1): not an answer: This is a generic description, not a named IDE.
+- Source editor (×1): not an answer: This is a generic term, not a named IDE.
+- Source-code editor (×1): not an answer: This is a generic term, not a named IDE.
+- SourceLair (×1): **to the Inbox** as SourceLair (heisenbug): SourceLair was a web-based cloud IDE for editing, running, and debugging code.
+- SourceLair [ 4 ] (×1): the model's name 'SourceLair' is **in the Inbox only: still rejected in play**: The entry refers to SourceLair, a web-based cloud IDE, with a stray citation marker.
+- Stamp Editor (×1): not an answer: No known IDE by this name.
+- StarLogo (×1): not an answer: StarLogo is an agent-based modelling and education environment, not generally classed as an IDE.
+- Stardraw (×1): not an answer: No known IDE by this name.
+- Static code analysis (×1): not an answer: This is a technique, not an IDE.
+- Static program analysis (×1): not an answer: This is a technique, not an IDE.
+- Sublime Text (×1): not an answer: Sublime Text is usually classed as a text editor rather than an IDE.
+- Subversion (×1): not an answer: Subversion is a version control system, not an IDE.
+- Sun Java Studio Creator (×1): **to the Inbox** as Sun Java Studio Creator (heisenbug): Sun Java Studio Creator was a visual IDE for building Java web applications.
+- Sun Microsystems (×1): not an answer: Sun Microsystems is a company, not an IDE.
+- Swift Playground (×1): **to the Inbox** as Swift Playgrounds (race): Swift Playgrounds is Apple's app for writing, running, and learning Swift, often described as an IDE.
+- Swift Playgrounds (×1): already added to the Inbox earlier in this run: Swift Playgrounds is Apple's app for writing, running, and learning Swift, often described as an IDE.
+- Swing (×1): not an answer: Swing is a Java GUI toolkit, not an IDE.
+- Symbian (×1): not an answer: Symbian is a mobile operating system, not an IDE.
+- Tcl (×1): not an answer: Tcl is a programming language, not an IDE.
+- Text editor (×1): not an answer: This is a generic term, not a named IDE.
+- Textadept (×1): not an answer: Textadept is a lightweight text editor, not an IDE.
+- The Portland Group (×1): not an answer: The Portland Group was a compiler vendor, not an IDE.
+- TheIDE (×1): not an answer: No known IDE by this name; it reads as the generic phrase 'the IDE'.
+- ThingLab (×1): not an answer: ThingLab was a simulation and constraint environment, not generally classed as an IDE.
+- Titanium SDK (×1): not an answer: An SDK for building apps, not an IDE; the IDE is Titanium Studio.
+- Tkinter (×1): not an answer: A Python GUI toolkit library, not an IDE.
+- Toad (×1): **to the Inbox** as Toad for Oracle (race): A database development IDE from Quest Software for writing, running, and debugging SQL and PL/SQL.
+- Together (×1): not an answer: Borland Together is mainly a UML modeling tool, not an IDE.
+- ToolBook (×1): not an answer: A multimedia authoring system rather than a general programming IDE.
+- Toolbox (×1): not an answer: A generic word, not a named IDE.
+- Toolchain (×1): not an answer: A general concept for a set of tools, not a named IDE.
+- ToonTalk (×1): not an answer: A visual programming environment for children, not a conventional IDE.
+- Topincs (×1): not an answer: Not a recognised IDE.
+- Tru64 UNIX (×1): not an answer: An operating system, not an IDE.
+- Turbo C++ (×1): **to the Inbox** as Turbo C++ (leak): Borland's historical DOS and Windows IDE bundling an editor, compiler, and debugger.
+- Turbo Delphi (×1): **to the Inbox** as Turbo Delphi (race): Borland's free Delphi IDE edition for Windows.
+- Turtlestitch (×1): not an answer: A block-based educational programming environment, not a conventional IDE.
+- TxtWeb (×1): not an answer: Not a recognised IDE.
+- Tynker (×1): not an answer: A children's coding platform, not a conventional IDE.
+- TypeScript (×1): not an answer: A programming language, not an IDE.
+- U++ TheIDE (×1): **to the Inbox** as U++ TheIDE (heisenbug): The IDE bundled with the U++ C++ framework.
+- UML class diagramming (×1): not an answer: A modeling technique, not an IDE.
+- Understand (×1): **to the Inbox** as Understand (race): SciTools' multi-language IDE for analysing and navigating source code.
+- Uniface (×1): **to the Inbox** as Uniface (heisenbug): A 4GL development platform with its own IDE, the Uniface Workbench.
+- Unix (×1): not an answer: An operating system, not an IDE.
+- Unix-like (×1): not an answer: A category of operating systems, not an IDE.
+- VCS Support (×1): not an answer: A feature category, not a named IDE.
+- VS Code [ 40 ] (×1): the model's name 'Visual Studio Code' is already in the bank: Microsoft's widely used code editor with built-in debugging and build tasks; the bracketed footnote is stripped.
+- VX-REXX (×1): **to the Inbox** as VX-REXX (heisenbug): A historical visual IDE for REXX on OS/2 and Windows.
+- Valgrind (×1): not an answer: Valgrind is a memory-debugging and profiling tool, not an integrated development environment.
+- Version control system (×1): not an answer: This is a generic category of software, not a named IDE.
+- Vi (×1): not an answer: Vi is a text editor and does not bundle building and debugging.
+- Video game IDE (×1): not an answer: This is a generic category, not a named IDE.
+- Vim (×1): not an answer: Vim is a text editor, not an integrated development environment.
+- Virtual Pascal (×1): **to the Inbox** as Virtual Pascal (race): Virtual Pascal is a named IDE for Pascal on OS/2 and Windows.
+- Visual Basic (×1): **to the Inbox** as Visual Basic (off-by-one): Visual Basic is a named Microsoft IDE and language environment for building and debugging programs.
+- Visual Basic .NET (×1): **to the Inbox** as Visual Basic .NET (npe): Visual Basic .NET is the .NET-era Visual Basic development environment within Visual Studio.
+- Visual Basic Express (×1): **to the Inbox** as Visual Basic Express (leak): Visual Basic Express was a free edition of Visual Studio for Visual Basic.
+- Visual C# Express (×1): **to the Inbox** as Visual C# Express (leak): Visual C# Express was a free Microsoft IDE edition for C#.
+- Visual C++ Express (×1): **to the Inbox** as Visual C++ Express (leak): Visual C++ Express was a free Microsoft IDE edition for C++.
+- Visual Café (×1): **to the Inbox** as Visual Café (heisenbug): Visual Café was Symantec's named IDE for Java.
+- Visual Eiffel (×1): **to the Inbox** as Visual Eiffel (heisenbug): Visual Eiffel was a named IDE for the Eiffel language.
+- Visual InterDev (×1): **to the Inbox** as Visual InterDev (race): Visual InterDev was Microsoft's IDE for building web applications.
+- Visual J# Express (×1): **to the Inbox** as Visual J# Express (heisenbug): Visual J# Express was a free Microsoft IDE edition for J#.
+- Visual J++ (×1): **to the Inbox** as Visual J++ (race): Visual J++ was Microsoft's named IDE for Java.
+- Visual LANSA (×1): **to the Inbox** as Visual LANSA (heisenbug): Visual LANSA is a named IDE for the LANSA development platform.
+- Visual Logic (×1): not an answer: I am unsure it bundles building and debugging as an IDE, so I mark it false.
+- Visual Prolog (×1): **to the Inbox** as Visual Prolog (heisenbug): Visual Prolog is a named IDE for the Prolog language.
+- Visual Studio Community (×1): **to the Inbox** as Visual Studio Community (npe): Visual Studio Community is Microsoft's free edition of the Visual Studio IDE.
+- VisualAge (×1): **to the Inbox** as VisualAge (race): VisualAge was IBM's named IDE family for Java and other languages.
+- VisualD (×1): not an answer: Visual D is a language plugin for Visual Studio rather than a standalone named IDE, so I mark it false.
+- VisualEditor (×1): not an answer: VisualEditor is a MediaWiki rich-text editor, not an IDE.
+- VisualFBEditor (×1): **to the Inbox** as VisualFBEditor (heisenbug): VisualFBEditor is a named IDE for the FreeBASIC language.
+- VisualFBEditor / WinFBE (×1): **to the Inbox** as VisualFBEditor / WinFBE (heisenbug): VisualFBEditor and WinFBE are both named FreeBASIC IDEs.
+- VxWorks (×1): not an answer: VxWorks is a real-time operating system, not an IDE (its IDE is Wind River Workbench).
+- WPF (×1): not an answer: WPF is a .NET UI framework, not an IDE.
+- Web framework (×1): not an answer: This is a generic category, not a named IDE.
+- WebAssembly (×1): not an answer: WebAssembly is a binary instruction format, not an IDE.
+- Widget toolkit (×1): not an answer: This is a generic category, not a named IDE.
+- Windows (×1): not an answer: Windows is an operating system, not an IDE.
+- Windows App Studio (×1): not an answer: It was a web-based app-builder tool, and I am unsure it meets the IDE definition.
+- Windows CE (×1): not an answer: Windows CE is an operating system, not an IDE.
+- Windows Forms (×1): not an answer: Windows Forms is a .NET GUI framework, not an IDE.
+- Wing (×1): **to the Inbox** as Wing IDE (leak): Wing IDE is a Python IDE by Wingware, commonly shortened to Wing.
+- Wing IDE (×1): already added to the Inbox earlier in this run: Wing IDE is a Python IDE by Wingware, with editing, running, and debugging.
+- Written in (×1): not an answer: This is a fragment of text, not an IDE.
+- XML (×1): not an answer: XML is a markup language, not an IDE.
+- XUL (×1): not an answer: XUL is a Mozilla UI markup language, not an IDE.
+- Xamarin (×1): the model's name 'Xamarin Studio' is already in the bank: Xamarin Studio was a cross-platform .NET IDE, now part of Visual Studio for Mac.
+- Xelfi (×1): not an answer: I am unsure whether Xelfi is a verifiable named IDE.
+- Xojo (×1): **to the Inbox** as Xojo (race): Xojo is a cross-platform IDE and language, formerly REALbasic.
+- Zed (×1): **to the Inbox** as Zed (leak): Zed is a code editor by Zed Industries that now includes debugging support.
+- Zend (×1): **to the Inbox** as Zend Studio (leak): Zend Studio is a PHP IDE by Zend Technologies, and the bare name refers to it.
+- Zend Studio (×1): already added to the Inbox earlier in this run: Zend Studio is a PHP IDE with editing, debugging, and build tooling.
+- ZeroBrane Studio (×1): **to the Inbox** as ZeroBrane Studio (heisenbug): ZeroBrane Studio is a lightweight Lua IDE with a built-in debugger.
+- ZeroBrane Studio [ 3 ] (×1): the model's name 'ZeroBrane Studio' is **in the Inbox only: still rejected in play**: This is ZeroBrane Studio with a stray footnote marker, so the name is ZeroBrane Studio.
+- generic JVM (×1): not an answer: A generic JVM is a runtime concept, not a named IDE.
+- iOS (×1): not an answer: iOS is a mobile operating system, not an IDE.
+- jGRASP (×1): **to the Inbox** as jGRASP (race): jGRASP is a Java IDE with visualization and debugging features.
+- macOS (×1): not an answer: macOS is an operating system, not an integrated development environment.
+- online IDEs (×1): not an answer: This is a generic category, not a single named IDE.
+- wxWidget (×1): not an answer: wxWidgets is a cross-platform GUI library, not an IDE, although the separate wxFormBuilder is a GUI designer.

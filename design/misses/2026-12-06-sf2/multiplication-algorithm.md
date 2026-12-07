@@ -1,0 +1,217 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## multiplication-algorithm · Name a multiplication algorithm
+- 2</sup>/4⌋"}},"i":0}}]}'/> ⌊ n 2 /4⌋ · ×1
+- 3-way Toom–Cook multiplication · ×1
+- A Powerpoint presentation about ancient mathematics · ×1
+- AC 0 [ p ] · ×1
+- AKS primality test · ×1
+- Addison Wesley · ×1
+- Addition-chain exponentiation · ×1
+- Advanced Arithmetic Techniques · ×1
+- Agrawal's conjecture · ×1
+- All not-scratched-out values are summed · ×1
+- Anatoly Karatsuba · ×1
+- Ancient Egyptian · ×1
+- Annals of Mathematics · ×1
+- Arbitrary-precision arithmetic · ×1
+- Archived · ×1
+- Arithmetic-geometric mean · ×1
+- Arithmetic–geometric mean · ×1
+- Arithmetic–geometric mean iteration [ 10 ] · ×1
+- Baby-step giant-step · ×1
+- Babylonian mathematics · ×1
+- Back substitution · ×1
+- Baillie–PSW · ×1
+- Baillie–PSW primality test · ×1
+- Bareiss algorithm · ×1
+- Berlekamp · ×1
+- Binary GCD algorithm · ×1
+- Binary multiplier · ×1
+- Binary splitting · ×1
+- Booth encoding · ×1
+- Burnikel–Ziegler Divide-and-Conquer Division [ 5 ] · ×1
+- By fast matrix multiplication · ×1
+- By fast matrix multiplication [ 37 ] · ×1
+- Category:Number theoretic algorithms · ×1
+- Chakravala · ×1
+- Characteristic polynomial · ×1
+- Charles Babbage · ×1
+- Chunking · ×1
+- Computational complexity of mathematical operations · ×1
+- Computational complexity of matrix multiplication · ×1
+- Computer arithmetic algorithms · ×1
+- Continued fraction · ×1
+- Coppersmith–Winograd algorithm · ×1
+- Cornacchia · ×1
+- David Harvey · ×1
+- Discrete Fourier transform · ×1
+- Discrete logarithm · ×1
+- Division algorithm · ×1
+- Division-free algorithm [ 31 ] · ×1
+- Elliptic curve · ×1
+- Elliptic curve primality proving · ×1
+- Euclidean · ×1
+- Euclidean algorithm · ×1
+- Euclidean division · ×1
+- Euler's constant · ×1
+- Exponentiation by squaring · ×1
+- Exponentiation of the prime factors of m · ×1
+- Exponentiation with Montgomery reduction · ×1
+- Extended Euclidean · ×1
+- Faddeev-LeVerrier algorithm · ×1
+- Fast Euclidean algorithm [ 7 ] · ×1
+- Fast Fourier transform · ×1
+- Fast matrix multiplication · ×1
+- Fast matrix multiplication [ 33 ] · ×1
+- Fast matrix multiplication algorithms · ×1
+- Fast multipoint evaluation · ×1
+- Fast multipoint evaluation [ 7 ] · ×1
+- Fermat primes · ×1
+- Fermat's · ×1
+- Fibonacci · ×1
+- Fixed rational number · ×1
+- Fourier transform · ×1
+- Function field sieve · ×1
+- Gauss–Jordan elimination · ×1
+- Gauss–Legendre algorithm · ×1
+- General number field sieve · ×1
+- Goldschmidt · ×1
+- Greatest common divisor · ×1
+- Hacker's Delight · ×1
+- Hartmanis–Stearns conjecture · ×1
+- Harvey-Hoeven algorithm · ×1
+- Harvey-Hoeven algorithm [ 3 ] [ 4 ] · ×1
+- Horner scheme · ×1
+- Horner scheme for evaluating of a polynomial · ×1
+- Hypergeometric function · ×1
+- Hypergeometric function p F q · ×1
+- Index calculus · ×1
+- Integer factorization · ×1
+- Integer relation · ×1
+- Integer square root · ×1
+- Joris van der Hoeven · ×1
+- Karatsuba's algorithm · ×1
+- Knuth's Simpath algorithm · ×1
+- LU decomposition · ×1
+- Laplace expansion · ×1
+- Lattice Multiplication Flash Video · ×1
+- Learn how and when to remove this message · ×1
+- Left/right k -ary binary GCD algorithm [ 12 ] · ×1
+- Lehmer's · ×1
+- Lenstra elliptic curve · ×1
+- Liber Abaci · ×1
+- Linköping University · ×1
+- Logarithm · ×1
+- Lucas–Lehmer · ×1
+- Machin's formula · ×1
+- Martin Fürer · ×1
+- Matrakçı Nasuh · ×1
+- Matrix inversion · ×1
+- Matrix multiplication · ×1
+- Matrix multiplication algorithm · ×1
+- Matrix multiplication algorithms · ×1
+- Mental calculation · ×1
+- Mersenne primes · ×1
+- Miller–Rabin · ×1
+- Miller–Rabin primality test · ×1
+- Minkowski's theorem · ×1
+- Mixed-level Toom–Cook · ×1
+- Modular exponentiation · ×1
+- Modular square root · ×1
+- More unsolved problems in computer science · ×1
+- Muhammad ibn Musa al-Khwarizmi · ×1
+- Multiplication · ×1
+- Multiplication Algorithms used by GMP · ×1
+- Multiplication algorithm · ×1
+- Napier's rods · ×1
+- Newton inversion of the natural logarithm · ×1
+- Newton-Raphson · ×1
+- Newton–Raphson division · ×1
+- Number-theoretic transform · ×1
+- Number-theoretic transforms · ×1
+- One m × n matrix · ×1
+- One n × m matrix · ×1
+- Optimized CW-like algorithms · ×1
+- Other algorithms · ×1
+- Pearson Education · ×1
+- Pocklington · ×1
+- Pocklington's · ×1
+- Pohlig–Hellman · ×1
+- Pollard kangaroo · ×1
+- Pollard rho · ×1
+- Pollard's rho · ×1
+- Polynomial evaluation · ×1
+- Polynomial multipoint evaluation · ×1
+- Preparata-Sarwate algorithm · ×1
+- Preparata-Sarwate algorithm [ 35 ] [ 36 ] · ×1
+- Primality tests · ×1
+- Proth's theorem · ×1
+- QR decomposition · ×1
+- Quadratic Frobenius · ×1
+- Quadratic sieve · ×1
+- Rational sieve · ×1
+- Robert Kleinberg · ×1
+- Samuelson-Berkowitz algorithm · ×1
+- Schoolbook long division · ×1
+- Schoolbook long multiplication · ×1
+- Schoolbook matrix multiplication · ×1
+- Schönhage · ×1
+- Schönhage controlled Euclidean descent algorithm · ×1
+- Schönhage controlled Euclidean descent algorithm [ 14 ] · ×1
+- Shanks's square forms · ×1
+- Shift-and-add algorithms · ×1
+- Shor's algorithm · ×1
+- Sieve of Atkin · ×1
+- Sieve of Eratosthenes · ×1
+- Sieve of Pritchard · ×1
+- Sieve of Sundaram · ×1
+- Singular value decomposition · ×1
+- Slide rule · ×1
+- Solovay–Strassen primality test · ×1
+- Special number field sieve · ×1
+- Spigot algorithm · ×1
+- Spouge's approximation · ×1
+- Square root algorithms · ×1
+- Square root of 2 · ×1
+- Stehlé–Zimmermann algorithm · ×1
+- Stehlé–Zimmermann algorithm [ 13 ] · ×1
+- Stehlé–Zimmermann algorithm [ 16 ] · ×1
+- Strassen · ×1
+- Strassen algorithm · ×1
+- The Art of Computer Programming · ×1
+- The Many Ways of Arithmetic in UCSMP Everyday Mathematics · ×1
+- This list may not reflect recent changes · ×1
+- Tonelli–Shanks · ×1
+- Trachtenberg system · ×1
+- Trial division · ×1
+- Triangular matrix · ×1
+- Wheel factorization · ×1
+- analog computers · ×1
+- arbitrary-precision arithmetic · ×1
+- asymptotic complexity · ×1
+- big O notation · ×1
+- branching programs · ×1
+- computational complexity · ×1
+- division by a constant · ×1
+- elementary school · ×1
+- failed verification · ×1
+- fast Fourier transform · ×1
+- fast Fourier transforms · ×1
+- floating-point units · ×1
+- galactic algorithm · ×1
+- hardware multipliers · ×1
+- iterated logarithm · ×1
+- k -way Toom–Cook multiplication · ×1
+- linear transformation · ×1
+- modular arithmetic · ×1
+- multiplication table · ×1
+- multiplication tables · ×1
+- multitape Turing machine · ×1
+- number-theoretic transforms · ×1
+- operational amplifiers · ×1
+- partial products algorithm · ×1
+- piecewise linear · ×1
+- positional numeral system · ×1
+- release of numerous LLM-generated mathematical articles · ×1
+- theoretical computer science · ×1

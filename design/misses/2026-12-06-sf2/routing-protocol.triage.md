@@ -1,0 +1,114 @@
+# Missed-guess triage: routing-protocol.md (2026-12-06)
+
+## routing-protocol · Name a routing protocol
+
+- ABAM (×1): not an answer: Not a routing protocol I can confidently identify.
+- ADMR (×1): **to the Inbox** as ADMR (race): Adaptive Demand-driven Multicast Routing is a named MANET routing protocol from the literature.
+- AMRIS (×1): **to the Inbox** as AMRIS (race): Ad hoc Multicast Routing protocol utilizing Increasing id-numberS is a named MANET multicast routing protocol.
+- ARA (×1): **to the Inbox** as ARA (race): Ant-based Routing Algorithm is a named ad hoc routing protocol from the literature.
+- Acknowledgement (×1): not an answer: A message type or concept, not a named routing protocol.
+- Ad Hoc Configuration Protocol (×1): not an answer: It is an address autoconfiguration protocol, not a routing protocol.
+- Ad hoc routing protocols (×1): not an answer: A category of protocols, not a single named protocol.
+- Advantage depends on depth of nesting and addressing scheme (×1): not an answer: A sentence, not a protocol name.
+- Advantage depends on number of other nodes activated (×1): not an answer: A sentence, not a protocol name.
+- Autonomous Systems (×1): not an answer: A networking concept, not a protocol.
+- BGP runs over the Transmission Control Protocol (×1): not an answer: A statement about BGP rather than a protocol name.
+- BLR (×1): not an answer: Not a routing protocol I can confidently identify.
+- BRP (×1): not an answer: Bordercast Resolution Protocol is a ZRP component for query forwarding, not a routing protocol that builds forwarding tables; unsure.
+- BSR (×1): not an answer: Bootstrap Router is a PIM rendezvous-point discovery mechanism, not a routing protocol.
+- Backhaul Adaptation Protocol (×1): not an answer: Not a routing protocol I can confidently identify.
+- Bird Internet routing daemon (×1): not an answer: BIRD is a routing daemon (software) implementing protocols like BGP and OSPF, not a protocol itself.
+- CAMP (×1): **to the Inbox** as CAMP (race): Core-Assisted Mesh Protocol is a named MANET multicast routing protocol.
+- CBM (×1): not an answer: Not a routing protocol I can confidently identify.
+- CEDAR (×1): **to the Inbox** as CEDAR (race): Core Extraction Distributed Ad hoc Routing is a named MANET routing protocol.
+- CHAMP (×1): not an answer: Not a routing protocol I can confidently identify.
+- CSPF (×1): not an answer: Constrained Shortest Path First is a path computation algorithm used by MPLS-TE, not a standalone protocol.
+- CTP (×1): **to the Inbox** as CTP (leak): Collection Tree Protocol is a named wireless sensor network routing protocol that builds collection trees.
+- Chapter "Routing Basics (×1): not an answer: A book chapter title, not a protocol.
+- Cisco (×1): not an answer: A company, not a protocol.
+- Constrained Shortest Path First (×1): not an answer: A path computation algorithm used by MPLS-TE, not a standalone protocol.
+- DART (×1): **to the Inbox** as DART (Dynamic Address RouTing) (heisenbug): A research routing protocol for ad hoc and mesh networks, described in a 2005-era paper.
+- DBF (×1): **to the Inbox** as Distributed Bellman-Ford (leak): A distance-vector routing algorithm underlying protocols such as RIP, though often treated as an algorithm rather than a named protocol.
+- DCMP (×1): not an answer: Not a routing protocol I can identify.
+- DDM (×1): not an answer: Not a routing protocol I can identify.
+- DDR (×1): not an answer: Not a routing protocol I can identify with confidence.
+- DSMLT (×1): not an answer: Not a routing protocol I can identify.
+- DSR-MB (×1): not an answer: Not a recognised routing protocol variant.
+- Defunct (×1): not an answer: A joke or non-answer, not a protocol name.
+- Destination Sequence Distance Vector (×1): **to the Inbox** as DSDV (Destination-Sequenced Distance-Vector) (leak): A well-known distance-vector ad hoc routing protocol taught in networking courses.
+- Diffusing update algorithm (×1): not an answer: DUAL is the algorithm inside EIGRP, not a named routing protocol itself.
+- Distance-vector routing protocol (×1): not an answer: A generic category of protocol, not a named instance.
+- Excessive flooding can lead to network clogging (×1): not an answer: A statement, not a protocol name.
+- Exterior gateway protocols (×1): not an answer: A generic category, not a single named protocol.
+- FGMP (×1): not an answer: Not a routing protocol I can identify with confidence.
+- FORP (×1): not an answer: Not a routing protocol I can identify with confidence.
+- FQMM (×1): not an answer: Not a routing protocol I can identify.
+- Freedomlayer Research Project (×1): not an answer: A project name, not a routing protocol.
+- GB (×1): not an answer: Not a routing protocol; a unit or abbreviation.
+- GLS (×1): not an answer: Grid Location Service is a location lookup service, not a routing protocol that builds forwarding tables.
+- GPSAL (×1): not an answer: Not a routing protocol I can identify.
+- GSR (×1): **to the Inbox** as GSR (Global State Routing) (race): A link-state routing protocol proposed for mobile ad hoc networks.
+- General (×1): not an answer: Not a protocol name.
+- Geographic routing (×1): not an answer: A generic routing approach, not a named protocol.
+- HARP (×1): **to the Inbox** as HARP (Hybrid Ad-hoc Routing Protocol) (race): A hybrid routing protocol proposed for wireless ad hoc networks.
+- HSR (×1): not an answer: High-availability Seamless Redundancy is a redundancy protocol, not a routing protocol.
+- Hierarchical state routing (×1): **to the Inbox** as Hierarchical State Routing (race): HSR is a named hierarchical link-state routing protocol for mobile ad hoc networks.
+- High latency time in route finding (×1): not an answer: This describes a routing drawback, not a named protocol.
+- Holddown (×1): not an answer: Hold-down is a loop-prevention timer technique, not a protocol.
+- IARP (×1): **to the Inbox** as IARP (heisenbug): IARP is the Intrazone Routing Protocol, a named component of the Zone Routing Protocol (ZRP).
+- IERP (×1): **to the Inbox** as IERP (heisenbug): IERP is the Interzone Routing Protocol, a named component of the Zone Routing Protocol (ZRP).
+- IMEP (×1): not an answer: IMEP is a MANET support and encapsulation protocol, not a routing protocol that builds forwarding tables.
+- IPv4 (×1): not an answer: IPv4 is the Internet Protocol addressing and delivery standard, not a routing protocol.
+- IPv6 (×1): not an answer: IPv6 is the Internet Protocol addressing and delivery standard, not a routing protocol.
+- ISAIAH (×1): not an answer: I am not sure this is a named routing protocol.
+- Interior gateway protocol (×1): not an answer: This is a generic category of protocols, not a single named protocol.
+- Interior gateway protocols (×1): not an answer: This is a generic category of protocols, not a single named protocol.
+- Internet Protocol (×1): not an answer: The Internet Protocol is the network addressing layer, not a routing protocol.
+- Internetwork Packet Exchange (×1): not an answer: IPX is a network-layer protocol suite; its routing protocols (IPX RIP, NLSP) are separate.
+- LAM (×1): not an answer: I am not sure this is a named routing protocol.
+- LANMAR (×1): **to the Inbox** as LANMAR (race): LANMAR is the Landmark Ad Hoc Routing protocol for mobile ad hoc networks.
+- LBM (×1): not an answer: I am not sure this is a named routing protocol.
+- LBR (×1): not an answer: I am not sure this is a named routing protocol.
+- LCA (×1): not an answer: LCA is a clustering algorithm, not a routing protocol.
+- LMR (×1): not an answer: I am not sure this is a named routing protocol.
+- LUNAR (×1): not an answer: I am not sure this is a named routing protocol.
+- Link-life base routing protocols [ 6 ] (×1): not an answer: This is an unclear reference to a category, not a named protocol.
+- Link-state routing protocol (×1): not an answer: This is a generic category, not a single named protocol.
+- Lollipop sequence numbering (×1): not an answer: This is a sequence-numbering scheme, not a routing protocol.
+- Longest prefix match (×1): not an answer: This is a forwarding lookup rule, not a routing protocol.
+- MCEDAR (×1): **to the Inbox** as MCEDAR (heisenbug): MCEDAR is a named multicast core-extraction distributed ad hoc routing protocol for MANETs.
+- MMARP (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- MMRP (×1): not an answer: MMRP is IEEE 802.1ak Multiple MAC Registration Protocol, a layer-2 multicast registration protocol, not a routing protocol.
+- MOR (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- MRGR (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- MZR (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- Next Hop Resolution Protocol (×1): not an answer: NHRP is an address resolution protocol for NBMA networks rather than a routing protocol that builds forwarding tables.
+- PAMAS (×1): not an answer: PAMAS is a power-aware MAC-layer medium access protocol, not a routing protocol.
+- PARO (×1): **to the Inbox** as PARO (race): PARO (Power-Aware Routing Optimization) is a named power-aware routing protocol for ad hoc wireless networks.
+- PLBR (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- Path-vector routing protocol (×1): not an answer: This is a generic category of protocol, not a named instance; BGP would be a named example.
+- Power-Aware DSR-based [ 5 ] (×1): not an answer: Contains a citation placeholder and is not a clear protocol name.
+- Quagga (×1): not an answer: Quagga is a routing software suite implementing protocols like RIP, OSPF and BGP, not a routing protocol itself.
+- R-SMLT (×1): not an answer: R-SMLT is a link aggregation extension for network trunking, not a routing protocol.
+- RDMAR (×1): **to the Inbox** as RDMAR (race): RDMAR (Relative Distance Micro-discovery Ad hoc Routing) is a named on-demand routing protocol for MANETs.
+- RFCs (×1): not an answer: RFCs are standards documents, not a routing protocol.
+- Reaction to traffic demand depends on meshing parameters (×1): not an answer: This is a descriptive phrase, not the name of a protocol.
+- Resource Public Key Infrastructure (×1): not an answer: RPKI is a security infrastructure for validating BGP routes, not a routing protocol itself.
+- Respective amount of data for maintenance (×1): not an answer: This is a descriptive phrase, not the name of a protocol.
+- Routing (×1): not an answer: This is a generic concept, not a named protocol.
+- Routing for Mobile Wireless Sensor Networks (×1): not an answer: This is a description of a research area, not a named protocol.
+- Routing protocol (×1): not an answer: This is a generic category, not a named instance.
+- Routing protocols (×1): not an answer: This is a generic category, not a named instance.
+- SCION (×1): **to the Inbox** as SCION (leak): SCION is a named path-aware internet architecture that uses beaconing to build forwarding paths.
+- SMLT (×1): not an answer: SMLT (Split Multi-Link Trunking) is a link aggregation technique, not a routing protocol.
+- SRMP (×1): not an answer: Not a protocol I can confidently identify as a named routing protocol.
+- STAR (×1): not an answer: STAR is a network topology, not a named routing protocol.
+- Slow reaction on restructuring and failures (×1): not an answer: This is a description of a routing problem, not a protocol name.
+- Split horizon route advertisement (×1): not an answer: Split horizon is a loop-prevention technique used by distance-vector protocols, not a protocol itself.
+- This list may not reflect recent changes (×1): not an answer: This is a joke or disclaimer, not a protocol name.
+- Tinc (×1): not an answer: Tinc is a mesh VPN daemon, and its internal peer-to-peer subnet exchange is not a routing protocol in the prompt's sense.
+- Transmission Control Protocol (×1): not an answer: TCP is a transport-layer protocol and does not exchange routing information.
+- User Datagram Protocol (×1): not an answer: UDP is a transport-layer protocol and does not exchange routing information.
+- Virtual Router Redundancy Protocol (×1): not an answer: VRRP provides gateway failover and does not exchange routes to build forwarding tables.
+- Virtual Switch Redundancy Protocol (×1): not an answer: VSRP is a vendor redundancy protocol for switches and does not exchange routing information.
+- XORP (×1): not an answer: XORP is a routing software platform that implements protocols, not a protocol itself.

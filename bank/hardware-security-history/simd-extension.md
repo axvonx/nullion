@@ -18,7 +18,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - SSE3 | Streaming SIMD Extensions 3 | Prescott New Instructions | PNI (auto)
 - SSE4.1 | Streaming SIMD Extensions 4.1 (auto)
 - SSSE3 | Supplemental SSE3 | Supplemental Streaming SIMD Extensions 3 (auto)
-- SSE4.2 | Streaming SIMD Extensions 4.2 (auto)
+- SSE4.2 | Streaming SIMD Extensions 4.2 | SSE4 (auto)
 - AVX512F (auto)
 
 ## Memory leak
@@ -28,6 +28,8 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - SVE | scalable vector extension | arm sve (auto)
 - AVX10 | AVX10.1 (auto)
 - SVE2 (auto)
+- MVI (auto)
+- Alpha MVI (auto)
 
 ## Heisenbug
 - SSE5 (auto)
@@ -61,7 +63,7 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - Zve64d (auto)
 - Zve32x (auto)
 - Zvbc (auto)
-- MSA | MIPS MSA | MIPS SIMD Architecture (auto)
+- MSA | MIPS MSA | MIPS SIMD Architecture | MIPS SIMD (auto)
 - VIS | Visual Instruction Set | SPARC VIS (auto)
 - XOP | XOP instruction set (auto)
 - MDMX (auto)
@@ -89,7 +91,13 @@ id: simd-extension · domain: hardware-security-history · status: approved
 - FMA4 (auto)
 - MIPS-3D (auto)
 - FMA3 (auto)
+- MIPS MDMX (auto)
+- MXU (auto)
+- PA-RISC MAX (auto)
 
 ## Bit Flip
 - XTheadVector
   note: T-Head's XuanTie C910 implemented this pre-ratification RVV 0.7.1 vector extension. In 2024 CISPA researchers disclosed GhostWrite, a hardware bug in its vector store instructions that let unprivileged code write arbitrary physical memory. The fix was to disable the vector unit.
+
+## Inbox
+- MMX and iwMMXt (suggested: npe)

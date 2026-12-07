@@ -4,7 +4,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 
 ## Off-by-one
 - Ghidra | NSA Ghidra (auto)
-- IDA Pro | IDA | Interactive Disassembler (auto)
+- IDA Pro | IDA | Interactive Disassembler | IDA Freeware | http://www.datarescue.be/idafreeware/freeida43.exe | IDA Free | http://www.themel.com/idafree.zip (auto)
 
 ## Works on my machine
 - radare2 | r2 | radare
@@ -12,7 +12,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 ## Null pointer exception
 - javap | Java Class File Disassembler (auto)
 - ILSpy (auto)
-- Hex-Rays (auto)
+- Hex-Rays | Hex-Rays Decompiler | http://www.hex-rays.com/products/decompiler/index.shtml (auto)
 - CFR (auto)
 - objdump | GNU objdump | binutils objdump (auto)
 - jadx (auto)
@@ -32,6 +32,7 @@ id: disassembler · domain: hardware-security-history · status: approved
 - ildasm | IL Disassembler (auto)
 - Androguard (auto)
 - Recaf (auto)
+- JPEXS Free Flash Decompiler | JPEXS Flash Decompiler (auto)
 
 ## Race condition
 - decompyle3 (auto)
@@ -45,6 +46,11 @@ id: disassembler · domain: hardware-security-history · status: approved
 - Vineflower (auto)
 - Cutter | Cutter RE (auto)
 - Zydis (auto)
+- SmartDec (auto)
+- Lida | http://lida.sourceforge.net (auto)
+- SharpDisasm | http://sharpdisasm.codeplex.com/ (auto)
+- objconv | http://www.agner.org/optimize/#objconv (auto)
+- obj2asm | http://www.digitalmars.com/ctg/obj2asm.html (auto)
 
 ## Heisenbug
 - Boomerang (auto)
@@ -73,10 +79,30 @@ id: disassembler · domain: hardware-security-history · status: approved
 - rellic (auto)
 - decompyle6 (auto)
 - LLVM MC | llvm disassembler (auto)
+- Mocha (auto)
+- Bytecode Viewer (auto)
+- Hiew (auto)
+- Jakstab (auto)
+- BAP (auto)
+- Bastard | http://bastard.sourceforge.net/ (auto)
+- CIASDIS | http://home.hccnet.nl/a.w.m.van.der.horst/ciasdis.html (auto)
+- REC Studio | http://www.backerstreet.com/rec/rec.htm (auto)
+- BeaEngine | https://github.com/BeaEngine/beaengine (auto)
+- rev.ng | rev.ng-c (auto)
 
 ## Bit Flip
 - WDasm | Windows Disassembler
   note: W32Dasm (WDasm) by URSoftware was the standard disassembler of 1990s Windows software cracking and the tool used throughout the era's cracking tutorials for finding and patching serial checks.
 
 ## Inbox
-- Mocha (suggested: heisenbug)
+- Apktool (suggested: leak)
+- OllyDbg (suggested: npe)
+- angr (suggested: leak)
+- Cerbero Profiler (suggested: heisenbug)
+- UQBT | University of Queensland Binary Translator (suggested: race)
+- PE Explorer | http://www.heaventools.com/PE_Explorer_disassembler.htm (suggested: race)
+- Online Disassembler | http://www.onlinedisassembler.com (suggested: race)
+- LDasm | http://www.tucows.com/preview/59983/LDasm (suggested: heisenbug)
+- EDB (Evan's Debugger) | https://github.com/eteran/edb-debugger (suggested: heisenbug)
+- Relyze | https://www.relyze.com/overview.html (suggested: race)
+- bin2ml (suggested: heisenbug)

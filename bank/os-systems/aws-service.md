@@ -133,6 +133,7 @@ id: aws-service · domain: os-systems · status: draft
 - AppFabric | AWS AppFabric (auto)
 - Elastic Transcoder | Amazon Elastic Transcoder (auto)
 - AWS Network Manager | Network Manager (auto)
+- Amazon Q | AWS Q | Amazon Q Developer | Q Developer (auto)
 
 ## Race condition
 - AppStream | AppStream 2.0 | Amazon AppStream | Amazon AppStream 2.0 (auto)
@@ -145,6 +146,12 @@ id: aws-service · domain: os-systems · status: draft
 - WorkDocs | Amazon WorkDocs (auto)
 - App Runner | AWS App Runner (auto)
 - Inspector | inspector2 | Amazon Inspector | AWS Inspector (auto)
+- AWS Wavelength | Wavelength (auto)
+- AWS Snowcone | Snowcone (auto)
+- AWS DeepRacer | DeepRacer (auto)
+- AWS DeepLens | DeepLens (auto)
+- AWS CloudShell | CloudShell (auto)
+- Amazon CodeWhisperer | CodeWhisperer (auto)
 
 ## Heisenbug
 - Cloud Directory | Amazon Cloud Directory (auto)
@@ -233,6 +240,13 @@ id: aws-service · domain: os-systems · status: draft
 - Amazon Verified Permissions | Verified Permissions (auto)
 - Application Auto Scaling (auto)
 - Kinesis Data Analytics | Amazon Kinesis Data Analytics | Kinesis Analytics | Managed Service for Apache Flink (auto)
+- AWS Resource Explorer | Resource Explorer (auto)
+- Amazon Route 53 Application Recovery Controller | Route 53 ARC | Route 53 Application Recovery Controller (auto)
+- Amazon Sumerian | Sumerian (auto)
+- Amazon Honeycode | Honeycode (auto)
+- Alexa for Business (auto)
+- AWS CloudEndure | CloudEndure (auto)
+- Amazon Elastic Inference | Elastic Inference (auto)
 
 ## Bit Flip
 - Snowmobile | AWS Snowmobile
@@ -244,19 +258,5 @@ id: aws-service · domain: os-systems · status: draft
 - AWS IoT Wireless | IoT Core for LoRaWAN (suggested: heisenbug)
 - Amazon OpenSearch Serverless | OpenSearch Serverless (suggested: heisenbug)
 - Amazon Redshift Serverless | Redshift Serverless (suggested: heisenbug)
-- AWS Resource Explorer | Resource Explorer (suggested: heisenbug)
-- Amazon Route 53 Application Recovery Controller | Route 53 ARC | Route 53 Application Recovery Controller (suggested: heisenbug)
-- AWS Wavelength | Wavelength (suggested: race)
-- AWS Snowcone | Snowcone (suggested: race)
 - AWS Transit Gateway | Transit Gateway (suggested: race)
 - AWS PrivateLink | PrivateLink (suggested: race)
-- Amazon Q (suggested: leak)
-- AWS DeepRacer | DeepRacer (suggested: race)
-- AWS DeepLens | DeepLens (suggested: race)
-- AWS CloudShell | CloudShell (suggested: race)
-- Amazon Sumerian | Sumerian (suggested: heisenbug)
-- Amazon Honeycode | Honeycode (suggested: heisenbug)
-- Alexa for Business (suggested: heisenbug)
-- Amazon CodeWhisperer | CodeWhisperer (suggested: race)
-- AWS CloudEndure | CloudEndure (suggested: heisenbug)
-- Amazon Elastic Inference | Elastic Inference (suggested: heisenbug)

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns",
+   "why": "Wikipedia 'List of' page cataloguing architecture styles and patterns, e.g. layered, client-server, event-driven, microservices, MVC, blackboard, microkernel, peer-to-peer and SOA"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Architectural_pattern",
+   "why": "Wikipedia article on architectural patterns, with a list of named patterns and links to each one's article"
+  },
+  {
+   "url": "https://microservices.io/patterns/",
+   "why": "Index of Chris Richardson's microservices pattern language, grouped by area: architecture style, decomposition, data, communication, deployment, reliability, observability and security"
+  },
+  {
+   "url": "https://microservices.io/i/MicroservicePatternLanguage.pdf",
+   "why": "PDF map of the same microservices pattern language, with every pattern name and URL in one document"
+  },
+  {
+   "url": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "why": "Microsoft's Cloud Design Patterns catalogue, a full index of named patterns such as Ambassador, Bulkhead, CQRS, Event Sourcing, Saga, Sidecar, Strangler Fig and Deployment Stamps"
+  },
+  {
+   "url": "https://github.com/microsoftdocs/architecture-center/blob/main/docs/patterns/index.md",
+   "why": "Markdown source of the Azure patterns index, with the full pattern table in a format that's easy to parse"
+  }
+ ]
+}

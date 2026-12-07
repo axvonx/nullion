@@ -1,0 +1,1287 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## black-computing-pioneer · Name a Black pioneer in computing
+- #BlackInAstro · ×1
+- #BlackInPhysics · ×1
+- #BlackinChem · ×1
+- 047138707X · ×1
+- 1954–1968 Civil Rights Movement · ×1
+- 1954–1968 Civil Rights Movement Montgomery bus boycott · ×1
+- 1991– present · ×1
+- 93rd Infantry Division · ×1
+- A. Philip Randolph · ×1
+- ADOS · ×1
+- AME · ×1
+- Abolitionism · ×1
+- Acid · ×1
+- Acoustician · ×1
+- Activists · ×1
+- Actors · ×1
+- Adam Clayton Powell Jr · ×1
+- Addgene · ×1
+- Aerospace engineer · ×1
+- Affirlachians · ×1
+- Affirlachians Black Ozarkers · ×1
+- Affrilachian · ×1
+- Affrilachians · ×1
+- Africa · ×1
+- Africa Gambia · ×1
+- Africadian · ×1
+- African American founding fathers · ×1
+- African Americans · ×1
+- African Americans Activists · ×1
+- African Hebrew Israelites · ×1
+- African-American · ×1
+- African-American English · ×1
+- African-American Jews · ×1
+- African-American Southerners · ×1
+- African-American Vernacular English · ×1
+- African-American Vernacular English Ebonics · ×1
+- African-American dance · ×1
+- African-American firsts · ×1
+- African-American firsts Mayors · ×1
+- African-American women in computer science · ×1
+- African-American women in medicine · ×1
+- Afro-Diasphoric Religions · ×1
+- Afro-Diasphoric Religions Hoodoo · ×1
+- Afro-Latinos · ×1
+- Afro-Latinos Blaxicans · ×1
+- Afro-Romani · ×1
+- Afro-Seminole Creole · ×1
+- Afro-Surrealism · ×1
+- Afrocentrism · ×1
+- Afrofuturism · ×1
+- Akransas · ×1
+- Al Sharpton · ×1
+- Alabama · ×1
+- Albanian · ×1
+- Alexander · ×1
+- Alternative · ×1
+- Amelia Boynton · ×1
+- America Canada · ×1
+- American Civil War · ×1
+- American English · ×1
+- American Institute of Chemical Engineers · ×1
+- American Sign · ×1
+- American Sign Black American Sign · ×1
+- American Society of Muslims · ×1
+- Americo-Liberians · ×1
+- Anarchism · ×1
+- Andrew Young · ×1
+- AnitaB.org · ×1
+- Antebellum · ×1
+- Apollo program · ×1
+- Archeology · ×1
+- Archived · ×1
+- Archives of Internal Medicine · ×1
+- Argonne National Laboratory · ×1
+- Ark-La-Tex · ×1
+- Arkansas · ×1
+- Armenian · ×1
+- Art · ×1
+- Arthur Ashe · ×1
+- Asian Americans · ×1
+- Asian Americans in science and technology · ×1
+- Aspects · ×1
+- Astronaut · ×1
+- Astronauts · ×1
+- Astronomer · ×1
+- Astrophysicist · ×1
+- Athletic associations and conferences · ×1
+- Atlanta · ×1
+- Atlantic Creoles · ×1
+- Atlantic Creoles Tidewater · ×1
+- Atlantic slave trade · ×1
+- Atmospheric scientist · ×1
+- Aureomycin · ×1
+- Ausar Auset Society · ×1
+- Austin · ×1
+- Australia · ×1
+- Austrian · ×1
+- Automotive engineer · ×1
+- Azerbaijan · ×1
+- Azusa Street Revival · ×1
+- Back-to-Africa movement · ×1
+- Bacteriologist · ×1
+- Ballroom · ×1
+- Baltimore · ×1
+- Baltimore-Washington Parkway · ×1
+- Bangladesh · ×1
+- Banneker · ×1
+- Barack Obama · ×1
+- Barbara Jordan · ×1
+- Baseball color line · ×1
+- Bawlmerese · ×1
+- Beauty · ×1
+- Beauty and Fashion · ×1
+- Before 1890 · ×1
+- Before 1890 1890–1945 1946–1991 1991– present · ×1
+- Bell Hooks · ×1
+- Bell Laboratories · ×1
+- Benjamin · ×1
+- Berger-Sweeney · ×1
+- Bernard Lafayette · ×1
+- Bharucha-Reid · ×1
+- Billionaires · ×1
+- Biochemist · ×1
+- Biochemistry · ×1
+- Bioengineer · ×1
+- Biology · ×1
+- Biophysicist · ×1
+- Biostatistics · ×1
+- Biotechnology · ×1
+- Birmingham movement · ×1
+- Black American Sign · ×1
+- Black Codes · ×1
+- Black Hebrew Israelites · ×1
+- Black Hebrew Israelites Moorish Science Temple of America · ×1
+- Black Indians · ×1
+- Black Indians Seminoles · ×1
+- Black Lives Matter · ×1
+- Black Maskers · ×1
+- Black Mennonites · ×1
+- Black NFL quarterbacks · ×1
+- Black Ozarkers · ×1
+- Black Panther Party · ×1
+- Black Panther Uniform · ×1
+- Black Twitter · ×1
+- Black church · ×1
+- Black church Boyd Convention · ×1
+- Black cowboys · ×1
+- Black dandyism · ×1
+- Black genocide · ×1
+- Black is beautiful · ×1
+- Black mecca · ×1
+- Black players in ice hockey · ×1
+- Black players in professional American football · ×1
+- Black power · ×1
+- Black power Movement · ×1
+- Black resorts · ×1
+- Black schools · ×1
+- Black studies · ×1
+- Black theology · ×1
+- Blackface · ×1
+- Blackwell · ×1
+- Blackwell channel · ×1
+- Blanche Bruce · ×1
+- Blasians · ×1
+- Blaxicans · ×1
+- Blaxploitation · ×1
+- Bling-bling · ×1
+- Blues · ×1
+- Blues subgenres · ×1
+- Bob Moses · ×1
+- Booker T. Washington · ×1
+- Boston · ×1
+- Botanical · ×1
+- Boyd Convention · ×1
+- Brain tumor · ×1
+- Brandywine people · ×1
+- Brass Ankles · ×1
+- Britain England · ×1
+- Browder v. Gayle · ×1
+- Brown v. Board of Education · ×1
+- Bucket hats · ×1
+- Bulgarian · ×1
+- Businesses · ×1
+- By African origin · ×1
+- By country or region · ×1
+- By state/city · ×1
+- By topic · ×1
+- Byzantine Empire · ×1
+- C. T. Vivian · ×1
+- CAVES · ×1
+- COVID-19 impact · ×1
+- California · ×1
+- California Los Angeles · ×1
+- Call and response · ×1
+- Canada · ×1
+- Cane River · ×1
+- Capitalism · ×1
+- Carmelites · ×1
+- Carol Moseley Braun · ×1
+- Carruthers · ×1
+- Category · ×1
+- Category United States portal · ×1
+- Category:American computer scientists · ×1
+- Catholicism · ×1
+- Celebrations · ×1
+- Centaur · ×1
+- Central · ×1
+- Ceres · ×1
+- Chandler · ×1
+- Chappelle · ×1
+- Charles Orren Bailiff · ×1
+- Chemical engineer · ×1
+- Chemistry · ×1
+- Cherokee · ×1
+- Chestnut Ridge · ×1
+- Chicago · ×1
+- Chicago Freedom Movement · ×1
+- Chickasaw · ×1
+- Children of the plantation · ×1
+- China inventions · ×1
+- Choctaw · ×1
+- Choreopoem · ×1
+- Cincinnati · ×1
+- Civic and economic groups · ×1
+- Civil Rights · ×1
+- Civil Rights Acts 1964 · ×1
+- Civil engineer · ×1
+- Clarence Thomas · ×1
+- Claudette Colvin · ×1
+- Clemson University · ×1
+- Cleveland · ×1
+- Clinical researcher · ×1
+- Co-founder · ×1
+- Colin Powell · ×1
+- Collapsible · ×1
+- Columbia University · ×1
+- Comet Churyumov–Gerasimenko · ×1
+- Computer engineer · ×1
+- Computer scientist · ×1
+- Congress of Racial Equality · ×1
+- Conservatism · ×1
+- Coretta Scott King · ×1
+- Cornbread · ×1
+- Cornerstone Speech · ×1
+- Creek · ×1
+- Creoles of color · ×1
+- Creoles of color Alabama · ×1
+- Crispus Attucks · ×1
+- Crosthwait · ×1
+- Culture · ×1
+- Czech Republic · ×1
+- DNA · ×1
+- DNA testing · ×1
+- Dallas–Fort Worth · ×1
+- Dance · ×1
+- Dapper Dan · ×1
+- Dashiki · ×1
+- Data analyst · ×1
+- Davenport · ×1
+- David Walker · ×1
+- Delaware Moors · ×1
+- Demographics · ×1
+- Denmark Vesey · ×1
+- Detroit · ×1
+- Development · ×1
+- Diane Nash · ×1
+- Diasphoric · ×1
+- Diaspora · ×1
+- Disco · ×1
+- Disco Post · ×1
+- Discoveries · ×1
+- Discoveries chemistry · ×1
+- Doctrine of Father Divine · ×1
+- Dominican Republic · ×1
+- Dominickers · ×1
+- Down-low · ×1
+- Dred Scott v. Sandford · ×1
+- Duke University · ×1
+- Durag · ×1
+- ENIAC · ×1
+- Ebonics · ×1
+- Economist · ×1
+- Education · ×1
+- Edward Brooke · ×1
+- Electrical engineer · ×1
+- Electro · ×1
+- Emancipation Proclamation · ×1
+- Emmett Till · ×1
+- Endocrinology · ×1
+- Engineer · ×1
+- Engineering · ×1
+- English · ×1
+- English American English · ×1
+- Entomologist · ×1
+- Entrepreneur · ×1
+- Environmental chemist · ×1
+- Epidemiology · ×1
+- Equal Employment Opportunity · ×1
+- Essence Festival of Culture · ×1
+- Ethnic subdivisions · ×1
+- Europe France · ×1
+- European-led · ×1
+- Evolutionary biologist · ×1
+- Exodusters · ×1
+- Exploratorium · ×1
+- Ezerioha · ×1
+- FDA · ×1
+- FUBU · ×1
+- Fairchild Channel F · ×1
+- Family structure · ×1
+- Fannie Lou Hamer · ×1
+- Ferguson · ×1
+- Fermilab · ×1
+- Field holler · ×1
+- Field holler Call and response · ×1
+- Film · ×1
+- Film Blaxploitation · ×1
+- Fitzhugh · ×1
+- Five-Percent Nation · ×1
+- Florida · ×1
+- Florida A&M University · ×1
+- Florida Jacksonville · ×1
+- Folktales · ×1
+- France · ×1
+- Fraternities · ×1
+- Fred Gray · ×1
+- Fred Shuttlesworth · ×1
+- Frederick Douglass · ×1
+- Free Blacks · ×1
+- Free people of color · ×1
+- Freedmen · ×1
+- Freedmen Cherokee · ×1
+- Freedom Riders · ×1
+- Freedom Summer · ×1
+- Fula · ×1
+- Funk · ×1
+- Funk Minneapolis · ×1
+- GIFs · ×1
+- GNetX Sequence · ×1
+- GPS · ×1
+- Gabriel Prosser · ×1
+- Galileo mission · ×1
+- Gambia · ×1
+- Garage · ×1
+- Garveyism · ×1
+- Gastroenterologist · ×1
+- Gastroscope · ×1
+- Gee's Bend · ×1
+- Geneticist · ×1
+- Geochemist · ×1
+- Geologist · ×1
+- Geology · ×1
+- George Floyd protests · ×1
+- George Washington Carver · ×1
+- Georgia · ×1
+- Georgia Atlanta · ×1
+- Ghana · ×1
+- GlaxoSmithKline · ×1
+- Gospel · ×1
+- Great Dismal Swamp · ×1
+- Great Migration · ×1
+- Great Migration Second · ×1
+- Great Migrators · ×1
+- Greenaugh · ×1
+- Grills · ×1
+- Gullah · ×1
+- Gullah Afro-Seminole Creole · ×1
+- HBCU · ×1
+- HVAC · ×1
+- Hair · ×1
+- Haiti · ×1
+- Hansen's disease · ×1
+- Harewood · ×1
+- Harlem Renaissance · ×1
+- Harlem Renaissance 1969 Cultural Festival · ×1
+- Harlem Renaissance Fashion · ×1
+- Harriet Jacobs · ×1
+- Harriet Tubman · ×1
+- Harvard Medical School · ×1
+- Harvard Society of Fellows · ×1
+- Harvard University · ×1
+- Hawaii · ×1
+- Henry Highland Garnet · ×1
+- Hepatitis C · ×1
+- Hepatology · ×1
+- Hip-hop · ×1
+- Hip-hop culture · ×1
+- Hip-hop fashion · ×1
+- Hip-hop fashion Bucket hats · ×1
+- Hiram Revels · ×1
+- Historic inventions · ×1
+- Historic inventions Sub-Saharan African · ×1
+- Historic places · ×1
+- Historically black colleges and universities · ×1
+- History of United States patent law · ×1
+- Hollywood · ×1
+- Hoodoo · ×1
+- Hoteps · ×1
+- House · ×1
+- House Acid · ×1
+- Houston · ×1
+- Houze Jr · ×1
+- Huddie Ledbetter · ×1
+- IBM Fellow · ×1
+- IEEE · ×1
+- ISA · ×1
+- ISBN · ×1
+- Ida B. Wells · ×1
+- Ideologies · ×1
+- Ideraabdullah · ×1
+- Igbo · ×1
+- Illinois · ×1
+- Illinois Chicago · ×1
+- Image · ×1
+- Inauguration of Barack Obama 2009 · ×1
+- Inauguration of Barack Obama 2009 / 2013 · ×1
+- Index of related articles · ×1
+- Indiana · ×1
+- Indonesia · ×1
+- Indus Valley · ×1
+- Innovator · ×1
+- Inventions · ×1
+- Inventor · ×1
+- Inventors · ×1
+- Inventors and scientists · ×1
+- Iowa · ×1
+- Iowa Davenport · ×1
+- Ironing board · ×1
+- Islam · ×1
+- Islam American Society of Muslims · ×1
+- Israel · ×1
+- JPL · ×1
+- JSTOR · ×1
+- Jack Johnson · ×1
+- Jackie Robinson · ×1
+- Jacksonville · ×1
+- James Baldwin · ×1
+- James Bevel · ×1
+- James Bradley · ×1
+- James Farmer · ×1
+- James Lawson · ×1
+- Janney coupler · ×1
+- Jazz · ×1
+- Jazz subgenres · ×1
+- Jefferson · ×1
+- Jennings · ×1
+- Jesse Jackson · ×1
+- Jesse Owens · ×1
+- Jim Crow laws · ×1
+- Jimi Hendrix · ×1
+- Jive · ×1
+- Joe Biden · ×1
+- Joe Louis · ×1
+- John Lewis · ×1
+- Johns Hopkins University · ×1
+- Joseph Lowery · ×1
+- Joseph Rainey · ×1
+- Journalists · ×1
+- Judaism · ×1
+- Jug · ×1
+- Julian Bond · ×1
+- Juneteenth · ×1
+- Jurists · ×1
+- Kamala Harris · ×1
+- Kansas · ×1
+- Kentucky · ×1
+- Kentucky Lexington · ×1
+- Ketanji Brown Jackson · ×1
+- Keypunch · ×1
+- Killed by their own invention · ×1
+- Kolokwa · ×1
+- Korea North Korea · ×1
+- Krebiozen · ×1
+- Kwanzaa · ×1
+- L'Oréal · ×1
+- LGBTQ community · ×1
+- LGBTQ community Ballroom · ×1
+- Landmark African-American legislation · ×1
+- Langley Research Center · ×1
+- Lawrence Livermore Laboratory · ×1
+- Leftism · ×1
+- Legislation · ×1
+- Lemelson–MIT Prize · ×1
+- Lettuce hem · ×1
+- Lewis Research Center · ×1
+- Lexington · ×1
+- Liberalism · ×1
+- Liberia · ×1
+- Linguist · ×1
+- Lisa D. Cook · ×1
+- List of African scientists · ×1
+- List of African-American mathematicians · ×1
+- List of African-American women in STEM fields · ×1
+- List of inventors · ×1
+- Lists · ×1
+- Lists of African Americans · ×1
+- Literature · ×1
+- LittleAfrica.com website · ×1
+- Logomania · ×1
+- Lonnie George Johnson · ×1
+- Los Alamos National Laboratory · ×1
+- Los Angeles · ×1
+- Lost inventions · ×1
+- Louisiana · ×1
+- Louisiana Creole · ×1
+- Louisiana Mina · ×1
+- Louisiana Voodoo · ×1
+- Lumbee · ×1
+- Lunar Module Eagle · ×1
+- Lynching · ×1
+- Lynching victims · ×1
+- Maillard reaction pathway · ×1
+- Malaysia · ×1
+- Malcolm X · ×1
+- Manhattan Project · ×1
+- March on Washington · ×1
+- Marcus Garvey · ×1
+- Markov chain · ×1
+- Maroons · ×1
+- Maroons Great Dismal Swamp · ×1
+- Martin Luther King Jr · ×1
+- Maryland · ×1
+- Maryland Baltimore · ×1
+- Mascogos · ×1
+- Massachusetts Boston · ×1
+- Mathematician · ×1
+- Mathematicians · ×1
+- Matthews · ×1
+- Maya Angelou · ×1
+- Mayors · ×1
+- McCaskill-Stevens · ×1
+- McKinney · ×1
+- McLurkin · ×1
+- McWhorter · ×1
+- Medgar Evers · ×1
+- Medicine · ×1
+- Medieval Islamic · ×1
+- Melungeon · ×1
+- Membrane · ×1
+- Merico · ×1
+- Merikins · ×1
+- Metabolism · ×1
+- Metropolitan areas · ×1
+- Mexico · ×1
+- Michael Jackson · ×1
+- Michelle Obama · ×1
+- Michigan Detroit · ×1
+- Microbiologist · ×1
+- Microsoft · ×1
+- Microwave · ×1
+- Mid-Eastern · ×1
+- Middle class · ×1
+- Migrations · ×1
+- Military · ×1
+- Military history · ×1
+- Million Man March · ×1
+- Minneapolis · ×1
+- Mississippi · ×1
+- Missouri · ×1
+- Molecular biologist · ×1
+- Montgomery · ×1
+- Montgomery bus boycott · ×1
+- Monuments · ×1
+- Moorish Science Temple of America · ×1
+- Morehouse College · ×1
+- Motown · ×1
+- Movement · ×1
+- Muhammad Ali · ×1
+- Multiethnic · ×1
+- Murphy bed · ×1
+- Museums · ×1
+- Music · ×1
+- Musical theater · ×1
+- NAACP · ×1
+- NACA · ×1
+- NASA · ×1
+- NASA spin-off technologies · ×1
+- NASA spinoff · ×1
+- NIH · ×1
+- NOAA · ×1
+- Nadir of American race relations · ×1
+- Names · ×1
+- Nashville Student Movement · ×1
+- Nat Turner · ×1
+- Nation of Islam · ×1
+- National Advisory Committee for Aeronautics · ×1
+- National Aeronautics and Space Administration · ×1
+- National Baptist Convention · ×1
+- National Black Chamber of Commerce · ×1
+- National Council of Negro Women · ×1
+- National Council of Teachers of Mathematics · ×1
+- National Heart · ×1
+- National Inventors Hall of Fame · ×1
+- National Pan-Hellenic Council · ×1
+- National Science Board · ×1
+- National Urban League · ×1
+- Nationalism · ×1
+- Native American · ×1
+- Native Americans · ×1
+- Nebraska · ×1
+- Nebraska Omaha · ×1
+- Negro Dutch · ×1
+- Negro National Anthem · ×1
+- Negro league baseball · ×1
+- Neighborhoods · ×1
+- Neighborhoods list · ×1
+- Neoabolitionism · ×1
+- Netherlands · ×1
+- Netherlands inventions · ×1
+- Neurosurgeon · ×1
+- New · ×1
+- New Jersey · ×1
+- New Negro · ×1
+- New York · ×1
+- New York City · ×1
+- New York New York City · ×1
+- New Zealand · ×1
+- New jack swing · ×1
+- Newspapers · ×1
+- North Carolina · ×1
+- North Carolina Central University · ×1
+- North Carolina State University · ×1
+- North Korea · ×1
+- Notable people · ×1
+- Nuclear engineer · ×1
+- Nuclear scientist · ×1
+- Nuwaubian · ×1
+- Nuwaubian Nation · ×1
+- Oceanic and Aboriginal · ×1
+- Ohio · ×1
+- Ohio Cleveland · ×1
+- Oklahoma · ×1
+- Omaha · ×1
+- Oncology · ×1
+- Ophthalmologist · ×1
+- Oprah Winfrey · ×1
+- Oregon · ×1
+- Organic chemistry · ×1
+- Orisha-Voodoo · ×1
+- Orthodontist · ×1
+- Outline of African diaspora · ×1
+- Pakistan · ×1
+- Paleontologist · ×1
+- Pan-Africanism · ×1
+- Partus sequitur ventrem · ×1
+- Patent No. 305,474 · ×1
+- Patriotism · ×1
+- Paul Robeson · ×1
+- Pediatric · ×1
+- Pediatrician · ×1
+- Pee Dee Lumbee · ×1
+- Pennsylvania Philadelphia · ×1
+- Percy Lavon Julian · ×1
+- Ph.D · ×1
+- PhD · ×1
+- Pharmaceuticals · ×1
+- Phase 2 · ×1
+- Philadelphia · ×1
+- Philippines · ×1
+- Physical therapist · ×1
+- Physician · ×1
+- Physician-scientist · ×1
+- Physicist · ×1
+- Physics · ×1
+- Physiology · ×1
+- Plantations · ×1
+- Plessy v. Ferguson · ×1
+- Poindexter · ×1
+- Political movements · ×1
+- Politicians · ×1
+- Populism · ×1
+- Portugal · ×1
+- Portugal inventions · ×1
+- Post · ×1
+- Post-black art · ×1
+- Post–civil rights era · ×1
+- Prathia Hall · ×1
+- Pritzker School of Medicine · ×1
+- Probability theory · ×1
+- Prosthetic · ×1
+- Proteomics · ×1
+- Psychoanalytic · ×1
+- Psychologist · ×1
+- Puerto Rican · ×1
+- Puerto Ricans · ×1
+- Quarterman · ×1
+- Quilting · ×1
+- Quilting Gee's Bend · ×1
+- Quilts · ×1
+- ROM cartridge · ×1
+- Radicalism · ×1
+- Ragtime · ×1
+- Raised fist · ×1
+- Ralph Abernathy · ×1
+- Ralph Bunche · ×1
+- Ramapo Mountain People · ×1
+- Rao–Blackwell theorem · ×1
+- Reconstruction Amendments · ×1
+- Reconstruction era · ×1
+- Redbone · ×1
+- Redbones · ×1
+- Redlining · ×1
+- Religion · ×1
+- Republic of New Afrika · ×1
+- Republicans · ×1
+- Research engineer · ×1
+- Research institute · ×1
+- Rhythm and blues · ×1
+- Rhythm and blues Alternative · ×1
+- Rillieux · ×1
+- Robinson · ×1
+- Roboticist · ×1
+- Rock · ×1
+- Rock / Rock and roll · ×1
+- Rock and roll · ×1
+- Rockville · ×1
+- Roman Empire · ×1
+- Romanian · ×1
+- Roosevelt University · ×1
+- Rosa Parks · ×1
+- Rosetta mission · ×1
+- Rotary-blade lawn mower · ×1
+- Roy Wilkins · ×1
+- Rutherfordium · ×1
+- STEM · ×1
+- Sagging · ×1
+- San Antonio · ×1
+- San Francisco · ×1
+- Sarah E. Goode · ×1
+- Schools · ×1
+- Science and technology in the United States · ×1
+- Science and technology of the United States of America · ×1
+- Scotland · ×1
+- Second · ×1
+- Self-determination · ×1
+- Self-determination Nationalism · ×1
+- Selma to Montgomery marches · ×1
+- Seminole · ×1
+- Seminoles · ×1
+- Separate but equal · ×1
+- Separatism · ×1
+- Serena Williams · ×1
+- Shirley Chisholm · ×1
+- Siberian · ×1
+- Sickle cell anemia · ×1
+- Sierra Leone · ×1
+- Silent Parade · ×1
+- Silicon retina · ×1
+- Singapore · ×1
+- Singers · ×1
+- Sit-in movement · ×1
+- Skiffle · ×1
+- Skiffle Jug · ×1
+- Slavery · ×1
+- Slavery Treatment of slaves · ×1
+- Sneaker Culture · ×1
+- Socialism · ×1
+- Sojourner Truth · ×1
+- Sorrow songs · ×1
+- Soul · ×1
+- Soul Motown · ×1
+- Soul food · ×1
+- South Africa · ×1
+- South Carolina · ×1
+- South Dakota · ×1
+- South Korea · ×1
+- Southern · ×1
+- Southern Christian Leadership Conference · ×1
+- Southwestern · ×1
+- Spingarn Medal · ×1
+- Spingarn Medal winners · ×1
+- Spirituals · ×1
+- Sports · ×1
+- Sports firsts · ×1
+- Sportspeople · ×1
+- Spurious inventions · ×1
+- Staphylococcus aureus · ×1
+- States and territories · ×1
+- Stepping · ×1
+- Stereotype threat · ×1
+- Stereotypes · ×1
+- Street sweeper · ×1
+- Streetwear · ×1
+- Streptococcus pneumoniae · ×1
+- Student Nonviolent Coordinating Committee · ×1
+- Studies · ×1
+- Sub-Saharan African · ×1
+- Sub-communities · ×1
+- Super Soaker · ×1
+- Surgical technician · ×1
+- Survivor · ×1
+- Switzerland · ×1
+- TATB · ×1
+- Tagging · ×1
+- Tallahassee · ×1
+- Techno · ×1
+- Techno Detroit · ×1
+- Technological and industrial history · ×1
+- Technological and industrial history of the United States · ×1
+- Tennessee · ×1
+- Texas · ×1
+- Texas Austin · ×1
+- Thailand · ×1
+- The Black Inventor Online Museum · ×1
+- The Faces of Science · ×1
+- The Lunar Module Eagle ascending from the Moon in July 1969 · ×1
+- The Negro Motorist Green Book · ×1
+- Theologies · ×1
+- Theoretical physicist · ×1
+- This article is part of a series on the · ×1
+- This list may not reflect recent changes · ×1
+- Thurgood Marshall · ×1
+- Thurgood Marshall College Fund · ×1
+- Tidal Basin · ×1
+- Tidewater · ×1
+- Timeline · ×1
+- Timeline of United States discoveries · ×1
+- Timeline of United States inventions · ×1
+- Toni Morrison · ×1
+- Top List of Black Inventions That Changed The World · ×1
+- TransAfrica · ×1
+- Treatment of slaves · ×1
+- Trinidad and Tobago · ×1
+- Trinity College · ×1
+- Tulsa race massacre · ×1
+- Tutnese · ×1
+- U.S. cities with large populations · ×1
+- U.S. cities with large populations 2000 majorities · ×1
+- UK English · ×1
+- UNCF · ×1
+- US African-American · ×1
+- US cabinet members · ×1
+- US representatives · ×1
+- US senators · ×1
+- US state firsts · ×1
+- Underground Railroad · ×1
+- Underground Railroad Quilts · ×1
+- United Negro College Fund · ×1
+- United States National Arboretum · ×1
+- United States Patent and Trademark Office · ×1
+- United States inventions before 1890 · ×1
+- United States patent law · ×1
+- United States portal · ×1
+- University Hospitals · ×1
+- University of California · ×1
+- University of Chicago · ×1
+- Upper class · ×1
+- Utah · ×1
+- Valerino · ×1
+- Vanderbilt University · ×1
+- Vanderbilt University School of Medicine · ×1
+- Victor Glover · ×1
+- Virginia · ×1
+- Visual artists · ×1
+- Vitamin D · ×1
+- Voice over IP · ×1
+- Voodoo Revival · ×1
+- Voting Rights Act of 1965 · ×1
+- W. E. B. Du Bois · ×1
+- Washington · ×1
+- Wattstax · ×1
+- West Virginia · ×1
+- Whitehurst Freeway · ×1
+- Whitney Young · ×1
+- William Procter Prize for Scientific Achievement · ×1
+- Williams · ×1
+- Winkfield · ×1
+- Wireless communications · ×1
+- Women in computer science · ×1
+- Women's suffrage movement · ×1
+- Worldwide · ×1
+- Worldwide Killed by their own invention · ×1
+- Writers · ×1
+- X-ray spectrometer · ×1
+- Xerox PARC · ×1
+- Yale University · ×1
+- Yankee ingenuity · ×1
+- Year · ×1
+- Yoruba · ×1
+- Zachary Taylor · ×1
+- Zoologist · ×1
+- Zoot suit · ×1
+- Zydeco · ×1
+- a series · ×1
+- abolitionist · ×1
+- academic administrator · ×1
+- adjustable sanitary belt · ×1
+- administrator · ×1
+- aerospace engineer · ×1
+- aerospace engineering · ×1
+- after 1991 · ×1
+- air conditioning · ×1
+- algebraic topology · ×1
+- algorithmic bias · ×1
+- almanacs · ×1
+- anatomy · ×1
+- angiogenesis · ×1
+- anthropologist · ×1
+- application security · ×1
+- applications of mathematics · ×1
+- applied mathematician · ×1
+- applied mathematics · ×1
+- arsenic · ×1
+- artificial intelligence · ×1
+- artificial organs · ×1
+- associate professor · ×1
+- astrobiologist · ×1
+- astrochemist · ×1
+- astrochemistry · ×1
+- astronaut · ×1
+- astronomer · ×1
+- astronomy · ×1
+- astrophysicist · ×1
+- astrophysics · ×1
+- attosecond · ×1
+- automation · ×1
+- automotive designer · ×1
+- autonomous transportation · ×1
+- bacteriologist · ×1
+- bash · ×1
+- before 1890 · ×1
+- behavioral scientist · ×1
+- biochemist · ×1
+- biochemistry · ×1
+- bioengineering · ×1
+- biologist · ×1
+- biology · ×1
+- bioluminescence · ×1
+- biomechanical engineer · ×1
+- biomechanics · ×1
+- biomedical · ×1
+- biomedical engineer · ×1
+- biomedical engineering · ×1
+- biophysicist · ×1
+- biostatistician · ×1
+- biostatistics · ×1
+- biotechnology · ×1
+- birder · ×1
+- birth control pills · ×1
+- black holes · ×1
+- blacksmith · ×1
+- botanist · ×1
+- brooms · ×1
+- business consultant · ×1
+- cancer biology · ×1
+- cancer drug discovery · ×1
+- cancer prevention · ×1
+- cancer researcher · ×1
+- cannabis · ×1
+- carbon dioxide · ×1
+- carcinogenesis · ×1
+- cardiovascular disease · ×1
+- carpenter · ×1
+- cataract · ×1
+- cataracts · ×1
+- chaulmoogra · ×1
+- chef · ×1
+- chemical engineer · ×1
+- chemical engineering · ×1
+- chemical synthesis · ×1
+- chemist · ×1
+- chemistry · ×1
+- chemotherapy · ×1
+- chief executive officer · ×1
+- chromatin · ×1
+- citation needed · ×1
+- civil rights activist · ×1
+- clinical psychologist · ×1
+- clinical trials · ×1
+- coding theory · ×1
+- colloidal · ×1
+- combinatorics · ×1
+- commutative algebra · ×1
+- commutative ring theory · ×1
+- comorbidities · ×1
+- computational biologist · ×1
+- computational biology · ×1
+- computational fluid dynamics · ×1
+- computer engineer · ×1
+- computer engineering · ×1
+- computer processor · ×1
+- computer programmer · ×1
+- computer science · ×1
+- computer scientist · ×1
+- computer security · ×1
+- coprolites · ×1
+- corticosteroids · ×1
+- cortisone · ×1
+- cosmology · ×1
+- craniopagus twins · ×1
+- creole language · ×1
+- cryovolcanic · ×1
+- culture · ×1
+- data mining · ×1
+- data science · ×1
+- developmental biologist · ×1
+- developmental psychologist · ×1
+- developmental psychology · ×1
+- diabetes · ×1
+- diffeomorphisms · ×1
+- differential geometry · ×1
+- discoveries · ×1
+- disease monitoring · ×1
+- doctorate · ×1
+- drugs · ×1
+- dynamic list · ×1
+- dynamical systems · ×1
+- economics · ×1
+- editing the page · ×1
+- educator · ×1
+- electrical engineer · ×1
+- electrical engineering · ×1
+- electronics engineer · ×1
+- elevator · ×1
+- elliptical galaxies · ×1
+- endocrine · ×1
+- engineer · ×1
+- engineering education · ×1
+- entomologist · ×1
+- entrepreneur · ×1
+- environmental engineer · ×1
+- environmental engineering · ×1
+- environmental health sciences · ×1
+- ephemerides · ×1
+- epidemiologist · ×1
+- epidemiology · ×1
+- eponyms · ×1
+- estimators · ×1
+- evolutionary biologist · ×1
+- evolutionary biology · ×1
+- excerpt · ×1
+- exclusive runway contract · ×1
+- experimental psychologist · ×1
+- explorations · ×1
+- faculae · ×1
+- female computers · ×1
+- fiber optic · ×1
+- filament · ×1
+- filmmaker · ×1
+- fire extinguisher · ×1
+- fire safe · ×1
+- fluid mechanics · ×1
+- fluorine-19 · ×1
+- foil electret microphone · ×1
+- food science · ×1
+- forensic scientist · ×1
+- functional analysis · ×1
+- fungi · ×1
+- gas mask · ×1
+- gastroenterologist · ×1
+- gene regulation · ×1
+- geneticist · ×1
+- genome · ×1
+- geologist · ×1
+- geology · ×1
+- geomicrobiologist · ×1
+- geophysicist · ×1
+- geophysics · ×1
+- geoscience · ×1
+- geriatrician · ×1
+- gigahertz · ×1
+- golf tee · ×1
+- government official · ×1
+- graph theory · ×1
+- gravitational lensing · ×1
+- hairbrush · ×1
+- health disparities · ×1
+- health sciences · ×1
+- hematologist · ×1
+- herpes zoster virus · ×1
+- herpetologist · ×1
+- histological chemist · ×1
+- honey bees · ×1
+- horseshoe · ×1
+- hospital administrator · ×1
+- hot comb · ×1
+- human computer · ×1
+- human computer interaction · ×1
+- human factors · ×1
+- human genetics · ×1
+- human-centered · ×1
+- human-centered design · ×1
+- hydrodynamics · ×1
+- illusion transmitter · ×1
+- image processing · ×1
+- immunologist · ×1
+- immunology · ×1
+- implementation scientist · ×1
+- in STEM fields · ×1
+- in computer science · ×1
+- in medicine · ×1
+- infectious disease specialist · ×1
+- informatics · ×1
+- information scientist · ×1
+- information theory · ×1
+- inventions · ×1
+- inventor · ×1
+- jellyfish · ×1
+- laser · ×1
+- laser physicist · ×1
+- laser physics · ×1
+- laser surgery · ×1
+- lead poisoning thesis · ×1
+- limnologist · ×1
+- list · ×1
+- literary scholar · ×1
+- liver support systems · ×1
+- malaria · ×1
+- marine biologist · ×1
+- marine science · ×1
+- materia medica · ×1
+- material science · ×1
+- materials science · ×1
+- mathematical biology · ×1
+- mathematical epidemiology · ×1
+- mathematical physics · ×1
+- mathematical visualization · ×1
+- mathematician · ×1
+- mathematics · ×1
+- mathematics education · ×1
+- mathematics educator · ×1
+- matrices · ×1
+- matroids · ×1
+- mechanical engineering · ×1
+- media depictions · ×1
+- medical physicist · ×1
+- medical researcher · ×1
+- medicine · ×1
+- mental health · ×1
+- metastasis · ×1
+- meteorology · ×1
+- methotrexate · ×1
+- methylation · ×1
+- microbiologist · ×1
+- micropaleontology · ×1
+- military history · ×1
+- minorities · ×1
+- molecular biology · ×1
+- molecular research · ×1
+- multilayer · ×1
+- multiple discoveries · ×1
+- mycologist · ×1
+- nanoparticles · ×1
+- natural science · ×1
+- naturalist · ×1
+- neurobiology · ×1
+- neurofeedback · ×1
+- neurologist · ×1
+- neurology · ×1
+- neuropsychologist · ×1
+- neuroscience · ×1
+- neuroscientist · ×1
+- neurosurgeon · ×1
+- neurosurgery · ×1
+- non-diffusing subcategory · ×1
+- noncommutative rings · ×1
+- normal incidence · ×1
+- nuclear engineer · ×1
+- nuclear fallout · ×1
+- nuclear magnetic resonance · ×1
+- nuclear magnetic resonance spectroscopy · ×1
+- nuclear physicist · ×1
+- nuclear scientist · ×1
+- numerical partial differential equations · ×1
+- nurse · ×1
+- nutritionist · ×1
+- oceanographer · ×1
+- oncologist · ×1
+- oncology · ×1
+- online banking · ×1
+- open science · ×1
+- operations researcher · ×1
+- ophthalmologist · ×1
+- organic chemistry · ×1
+- organic medicinal chemist · ×1
+- organizational scholar · ×1
+- ornithologist · ×1
+- paleontologist · ×1
+- paper science · ×1
+- pathogenesis · ×1
+- peanut · ×1
+- pediatrician · ×1
+- periodical cicadas · ×1
+- person of color · ×1
+- pharmacy · ×1
+- philanthropist · ×1
+- phylogenomics · ×1
+- physician · ×1
+- physician-scientist · ×1
+- physicist · ×1
+- physics · ×1
+- physiology · ×1
+- physostigmine · ×1
+- planetary geologist · ×1
+- planetary science · ×1
+- planetary scientist · ×1
+- plant sterols · ×1
+- plutonium · ×1
+- professor · ×1
+- progesterone · ×1
+- program manager · ×1
+- provost · ×1
+- psychoanalyst · ×1
+- psychophysiologist · ×1
+- psychotherapist · ×1
+- public access · ×1
+- quantitative biology · ×1
+- quantum optics · ×1
+- radiation oncologist · ×1
+- radiation poisoning · ×1
+- radio astronomer · ×1
+- railroad worker · ×1
+- reliable sources · ×1
+- research · ×1
+- research scientist · ×1
+- roboticist · ×1
+- robotics · ×1
+- rocket scientist · ×1
+- satellite geodesy models · ×1
+- schooling fish · ×1
+- science · ×1
+- science communicator · ×1
+- scientist · ×1
+- sickle cell · ×1
+- sickle cell anemia · ×1
+- sickle cell disease · ×1
+- smoke hood · ×1
+- social context · ×1
+- social entrepreneur · ×1
+- social psychologist · ×1
+- social scientist · ×1
+- sociologist · ×1
+- software · ×1
+- software engineer · ×1
+- solar corona · ×1
+- solid acid fuel cells · ×1
+- solid mechanics · ×1
+- space scientist · ×1
+- spatial statistics · ×1
+- speech recognition · ×1
+- statistician · ×1
+- steroids · ×1
+- stigmasterol · ×1
+- stoops · ×1
+- subgenres · ×1
+- substance abuse · ×1
+- sunspot · ×1
+- supercritical fluid extraction · ×1
+- supergravity · ×1
+- superstring theory · ×1
+- supersymmetry · ×1
+- surveyor · ×1
+- sustainability · ×1
+- symplectomorphisms · ×1
+- synthetic · ×1
+- taphonomist · ×1
+- technologist · ×1
+- technology policy · ×1
+- telescopes · ×1
+- tennessine · ×1
+- testosterone · ×1
+- the original · ×1
+- theoretical astrophysicist · ×1
+- theoretical physics · ×1
+- thermal management of electronics · ×1
+- think tank · ×1
+- timeline · ×1
+- toxicologic pathologist · ×1
+- tropical diseases · ×1
+- tumors · ×1
+- university administrator · ×1
+- uranium isotopes · ×1
+- urokinase · ×1
+- vaccine · ×1
+- ventilation · ×1
+- venture capitalist · ×1
+- veterinarian · ×1
+- veterinary scientist · ×1
+- video game console · ×1
+- virologist · ×1
+- whooping cough · ×1
+- wind farm · ×1
+- zoologist · ×1
+

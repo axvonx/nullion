@@ -1,0 +1,1114 @@
+# Missed-guess triage: software-license.md (2026-12-06)
+
+## software-license · Name a software license
+
+- #ACDL (×1): not an answer: No known license by this name in SPDX or published license literature.
+- #AGPL (×1): the model's name 'AGPL' is already in the bank: GNU Affero General Public License, an SPDX license and a widely known copyleft license.
+- #CC0 (×1): the model's name 'CC0' is already in the bank: Creative Commons Zero, a public-domain dedication used as a software license (SPDX CC0-1.0).
+- #CDDL (×1): the model's name 'CDDL' is already in the bank: Common Development and Distribution License, an SPDX license used by Sun/Oracle projects.
+- #CPAL (×1): the model's name 'CPAL' is already in the bank: Common Public Attribution License, an SPDX license (CPAL-1.0).
+- #DOR (×1): not an answer: No known software license by this name.
+- #ECL2.0 (×1): the model's name 'ECL-2.0' is already in the bank: Educational Community License 2.0, an SPDX license derived from Apache 2.0.
+- #EPL (×1): the model's name 'EPL' is already in the bank: Eclipse Public License, a common SPDX license used by Eclipse projects.
+- #EPL2 (×1): the model's name 'EPL-2.0' is already in the bank: Eclipse Public License version 2.0, an SPDX license.
+- #FDL (×1): the model's name 'GFDL' is already in the bank: GNU Free Documentation License, a published license for documentation, usually abbreviated GFDL.
+- #GNUGPL (×1): the model's name 'GPL' is already in the bank: GNU General Public License, the most widely known copyleft license.
+- #GPL-PA (×1): not an answer: No known license by this name in SPDX or published license literature.
+- #HESSLA (×1): not an answer: No known software license by this name.
+- #HPND (×1): the model's name 'HPND' is already in the bank: Historical Permission Notice and Disclaimer, an SPDX permissive license.
+- #IBMPL (×1): the model's name 'IBM Public License' is already in the bank: IBM Public License (IPL-1.0), a published open-source license from IBM.
+- #ISC (×1): the model's name 'ISC' is already in the bank: ISC License, a common permissive license listed in SPDX.
+- #JSON (×1): the model's name 'JSON' is already in the bank: JSON License, an SPDX license that is essentially MIT with a clause about the software being used for evil.
+- #LGPL (×1): the model's name 'LGPL' is already in the bank: GNU Lesser General Public License, a widely used copyleft license.
+- #MPL (×1): the model's name 'MPL' is already in the bank: Mozilla Public License, a common SPDX license (MPL-2.0).
+- #NASA (×1): the model's name 'NASA-1.3' is already in the bank: NASA Open Source Agreement, an SPDX license.
+- #NCSA (×1): the model's name 'NCSA' is already in the bank: University of Illinois/NCSA Open Source License, an SPDX permissive license.
+- #NOSL (×1): the model's name 'NOSL' is already in the bank: Netizen Open Source License, listed in the SPDX license list.
+- #NPL (×1): the model's name 'NPL' is already in the bank: Netscape Public License, an SPDX license (NPL-1.1).
+- #OSL (×1): the model's name 'OSL' is already in the bank: Open Software License, an SPDX license (OSL-3.0).
+- #PINE (×1): **to the Inbox** as Pine (heisenbug): The Pine license, a published permissive license from the University of Washington's Pine email software.
+- #PPL (×1): not an answer: No established or SPDX license is named PPL.
+- #QPL (×1): the model's name 'Q Public License' is already in the bank: QPL is the Q Public License (formerly Qt Public License), an SPDX-listed license.
+- #RAIL (×1): **to the Inbox** as Responsible AI License (race): RAIL is a published family of responsible-use licenses.
+- #RPL (×1): the model's name 'Reciprocal Public License' is already in the bank: RPL is an SPDX-listed copyleft license.
+- #RPSL (×1): the model's name 'RealNetworks Public Source License' is already in the bank: RPSL is an SPDX-listed RealNetworks license.
+- #SFL (×1): not an answer: No established or SPDX license is named SFL.
+- #SILOFL (×1): the model's name 'SIL Open Font License' is already in the bank: SILOFL is the SIL Open Font License, an SPDX-listed license.
+- #SISSL (×1): the model's name 'Sun Industry Standards Source License' is already in the bank: SISSL is an SPDX-listed Sun license.
+- #SML (×1): not an answer: No established or SPDX license is named SML.
+- #SPL (×1): the model's name 'Sun Public License' is already in the bank: SPL is the Sun Public License, an SPDX-listed license.
+- #UPL (×1): the model's name 'Universal Permissive License' is already in the bank: UPL is an SPDX-listed permissive license from Oracle.
+- #W3C (×1): the model's name 'W3C' is already in the bank: W3C is an SPDX-listed W3C Software Notice and License.
+- #WTFPL (×1): the model's name 'WTFPL' is already in the bank: WTFPL is the well-known Do What The F*** You Want To Public License.
+- 1-clause BSD License (×1): **to the Inbox** as BSD-1-Clause License (race): BSD-1-Clause is an SPDX-listed BSD variant.
+- 3dfx Glide License (×1): **to the Inbox** as 3dfx Glide License (heisenbug): The 3dfx Glide License is an SPDX-listed license for the Glide SDK.
+- AI Policy & Regulation (×1): not an answer: This is a policy topic, not a software license.
+- AI Pubs Open Rail-M license (×1): **to the Inbox** as OpenRAIL-M License (heisenbug): OpenRAIL-M is a published responsible-AI license; the 'AI Pubs' prefix is extraneous.
+- AI Pubs Open Rail-S license (×1): **to the Inbox** as OpenRAIL-S License (heisenbug): OpenRAIL-S is a published responsible-AI license; the 'AI Pubs' prefix is extraneous.
+- AT&T Public License (×1): not an answer: Not confidently a recognized SPDX or established published license.
+- Aaron Swartz (×1): not an answer: This is a person, not a license.
+- About (×1): not an answer: This is a generic word, not a license.
+- Academic Free License [ 11 ] (×1): the model's name 'Academic Free License' is already in the bank: The Academic Free License is an SPDX-listed license family (AFL).
+- Access (×1): not an answer: This is a generic word, not a license.
+- Access to Knowledge movement (×1): not an answer: This is a movement, not a software license.
+- Activists (×1): not an answer: This refers to people, not a software license.
+- Adobe Systems Incorporated Source Code License Agreement (×1): **to the Inbox** as Adobe Systems Incorporated Source Code License Agreement (heisenbug): A published Adobe source-code license, though few players would recall it.
+- Advocacy (×1): not an answer: A general term, not a software license.
+- Affero General Public License (×1): the model's name 'GNU Affero General Public License' is already in the bank: A well-known copyleft license from the FSF, a close relative of the GPL.
+- Affero General Public License v1.0 (×1): **to the Inbox** as GNU Affero General Public License v1.0 (heisenbug): The original 2002 version of the AGPL, rarely recalled.
+- Affero General Public License version 1 (×1): the model's name 'GNU Affero General Public License v1.0' is **in the Inbox only: still rejected in play**: The original 2002 version of the AGPL, rarely recalled.
+- Affiliate Organizations (×1): not an answer: Not a license.
+- Alexandra Elbakyan (×1): not an answer: A person, the founder of Sci-Hub, not a license.
+- All rights reversed (×1): not an answer: Unsure whether this is a recognized named license.
+- Alternative compensation system (×1): not an answer: A general concept, not a named license.
+- Alternative terms for free software (×1): not an answer: A vague phrase, not a named license.
+- Android apps (×1): not an answer: A category of software, not a license.
+- Anna's Archive (×1): not an answer: A shadow library website, not a license.
+- Anonymous (×1): not an answer: A collective or a word, not a license.
+- Anti-996 License (×1): **to the Inbox** as Anti-996 License (race): A published license created in 2019 to protest the 996 work schedule.
+- Anti-Capitalist Software License (×1): **to the Inbox** as Anti-Capitalist Software License (heisenbug): A published, named copyleft-style license, very obscure.
+- Anti-copyright (×1): not an answer: A concept or notice, not a named license.
+- Anti-copyright notice (×1): not an answer: A notice, not a named license.
+- Apache 1 license (×1): the model's name 'Apache License 1.0' is already in the bank: The early Apache License version 1.0, rarely recalled by players.
+- Apache License 1.x (×1): the model's name 'Apache License 1.0' is already in the bank: The early Apache License 1.x series, rarely recalled by players.
+- Apache Software Foundation (×1): not an answer: An organization, not a license.
+- Apache Software License (×1): **to the Inbox** as Apache Software License (leak): The historical name of the Apache licenses, fairly recognizable.
+- Apple Computer (×1): not an answer: A company, not a license.
+- Apple Public Source License 1.x (×1): the model's name 'Apple Public Source License' is already in the bank: A published Apple license series, very rarely recalled.
+- Apple's Common Documentation License (×1): **to the Inbox** as Apple Common Documentation License (heisenbug): A published Apple documentation license, very obscure.
+- Artificial scarcity (×1): not an answer: An economic concept, not a license.
+- Audio (×1): not an answer: A media category, not a software license.
+- Australian Screen Association (×1): not an answer: An industry body, not a license.
+- BSD 1-Clause License (×1): already added to the Inbox earlier in this run: An obscure BSD-family permissive license listed in SPDX as BSD-1-Clause.
+- BSD 2-Clause FreeBSD License (×1): **to the Inbox** as BSD 2-Clause FreeBSD License (leak): A FreeBSD variant of the 2-Clause BSD license listed in SPDX as BSD-2-Clause-FreeBSD.
+- BSD 2-Clause NetBSD License (×1): **to the Inbox** as BSD 2-Clause NetBSD License (leak): A NetBSD variant of the 2-Clause BSD license listed in SPDX as BSD-2-Clause-NetBSD.
+- BSD 3-Clause Sun Microsystems (×1): **to the Inbox** as BSD 3-Clause Sun Microsystems (race): A Sun Microsystems variant of the 3-Clause BSD license, listed in SPDX as BSD-3-Clause-Sun.
+- BSD 4.3 RENO License (×1): **to the Inbox** as BSD 4.3 RENO License (heisenbug): A historical BSD 4.3 Reno license listed in SPDX as BSD-4.3RENO.
+- BSD 4.3 TAHOE License (×1): **to the Inbox** as BSD 4.3 TAHOE License (heisenbug): A historical BSD 4.3 Tahoe license listed in SPDX as BSD-4.3TAHOE.
+- BSD License (×1): **to the Inbox** as BSD License (off-by-one): The generic name for the BSD family of permissive licenses, which most players would think of.
+- BSD license (×1): already added to the Inbox earlier in this run: The same BSD family license as 'BSD License', differing only in capitalisation.
+- BSD with attribution (×1): **to the Inbox** as BSD with attribution (race): The BSD-3-Clause-Attribution variant listed in SPDX.
+- Berkeley Database License (×1): the model's name 'Sleepycat License' is already in the bank: The license used by Berkeley DB, usually called the Sleepycat License and listed in SPDX as Sleepycat.
+- BigScience Open RAIL-M License (×1): **to the Inbox** as BigScience Open RAIL-M License (heisenbug): A published responsible-AI model license used for BLOOM and similar models.
+- Bioinformatics (×1): not an answer: A scientific field, not a license.
+- Biopiracy (×1): not an answer: A practice, not a license.
+- Biopiracy Bioprospecting (×1): not an answer: Practices, not a license.
+- Bioprospecting (×1): not an answer: A practice, not a license.
+- Blog (×1): not an answer: A type of website, not a license.
+- Board Minutes (×1): not an answer: A corporate document, not a license.
+- Board of Directors (×1): not an answer: A governing body, not a license.
+- Books (×1): not an answer: Publications, not a license.
+- Brian Gladman 2-Clause License (×1): **to the Inbox** as Brian Gladman 2-Clause License (heisenbug): A permissive license written by Brian Gladman, listed in SPDX as Brian-Gladman-2-Clause.
+- Brian Gladman 3-Clause License (×1): **to the Inbox** as Brian Gladman 3-Clause License (heisenbug): A permissive license written by Brian Gladman, listed in SPDX as Brian-Gladman-3-Clause.
+- Business models for open-source software (×1): not an answer: A topic about open-source economics, not a license.
+- Bylaws (×1): not an answer: Organisational rules, not a license.
+- CC0 1.0 Universal (×1): **to the Inbox** as CC0 1.0 Universal (npe): SPDX identifier CC0-1.0, a widely used public-domain dedication license.
+- CEA (×1): not an answer: CEA is a French research organization, not a license.
+- CMU License (×1): **to the Inbox** as CMU License (race): SPDX identifier MIT-CMU, a permissive MIT-style license from Carnegie Mellon.
+- CNRI Digital Object Repository License Agreement (×1): **to the Inbox** as CNRI Digital Object Repository License Agreement (heisenbug): Published CNRI license used for the Digital Object Repository (Handle System) software.
+- CNRI Python Open Source GPL Compatible License Agreement (×1): **to the Inbox** as CNRI Python Open Source GPL Compatible License Agreement (heisenbug): SPDX identifier CNRI-Python-GPL-Compatible, a published license for Python-related software.
+- CNRS (×1): not an answer: CNRS is a French research organization, not a license.
+- CUA Office Public License (×1): **to the Inbox** as CUA Office Public License (heisenbug): SPDX identifier CUA-OPL-1.0, a published open-source license.
+- Category (×1): not an answer: Not a software license.
+- CeCILL version 2 (×1): the model's name 'CeCILL 2.0' is already in the bank: SPDX identifier CECILL-2.0, a French free-software license.
+- CeCILL-B version 1 (×1): the model's name 'CeCILL-B' is already in the bank: SPDX identifier CECILL-B, a published CeCILL variant license.
+- CeCILL-C version 1 (×1): the model's name 'CeCILL-C' is already in the bank: SPDX identifier CECILL-C, a published CeCILL variant license.
+- Cea Cnrs Inria Logiciel Libre License (×1): the model's name 'CeCILL' is already in the bank: Full expansion of the CeCILL free-software license name.
+- Censorship by copyright (×1): not an answer: A concept, not a software license.
+- Challenges (×1): not an answer: Not a software license.
+- Chokepoint Capitalism (×1): not an answer: A book title, not a software license.
+- Citizen journalism (×1): not an answer: A media concept, not a software license.
+- Citizen media (×1): not an answer: A media concept, not a software license.
+- Citizen media Citizen journalism and Wiki journalism (×1): not an answer: A media concept, not a software license.
+- Citizen science (×1): not an answer: A research practice, not a software license.
+- Code Project Open License (×1): **to the Inbox** as Code Project Open License (race): SPDX identifier CPOL-1.02, a published license used on CodeProject.
+- Code and Other Laws of Cyberspace (×1): not an answer: Title of a Lawrence Lessig book, not a software license.
+- Codecs (×1): not an answer: Media encoding software, not a license.
+- Collaborative writing (×1): not an answer: A writing practice, not a software license.
+- Commercial (×1): not an answer: A generic category, not a named license.
+- Commercial use of copyleft works (×1): not an answer: A topic about licensing, not a named license.
+- Common Attack Pattern Enumeration and Classification License (×1): not an answer: CAPEC's terms are not a named software distribution license in SPDX or a recognized published license.
+- Common Lisp LOOP License (×1): **to the Inbox** as Common Lisp LOOP License (heisenbug): A real published permissive license for the LOOP macro library, rarely recalled by players.
+- Common Public Attribution License Version 1.0 (×1): **to the Inbox** as Common Public Attribution License Version 1.0 (heisenbug): CPAL-1.0 is an OSI-approved license listed in the SPDX license list.
+- Common Public License Version 1.0 (×1): **to the Inbox** as Common Public License Version 1.0 (npe): CPL-1.0 is a well-known OSI-approved license listed in SPDX.
+- Commons-based peer production (×1): not an answer: This is a production model, not a license.
+- Communication and learning (×1): not an answer: This is not a license name.
+- Community (×1): not an answer: This is not a license name.
+- Comparison of licenses (×1): not an answer: This is a Wikipedia article title, not a license.
+- Comparison of open-source and closed-source software (×1): not an answer: This is an article topic, not a license.
+- Comparison of source-code-hosting facilities (×1): not an answer: This is an article topic, not a license.
+- Compatible with GPL (×1): not an answer: This describes a property, not a named license.
+- Computer Associates Trusted Open Source License 1.1 (×1): **to the Inbox** as Computer Associates Trusted Open Source License 1.1 (heisenbug): CA-TOSL-1.1 is a real license listed in the SPDX license list.
+- Concepts (×1): not an answer: This is not a license name.
+- Concepts and practices (×1): not an answer: This is not a license name.
+- Condor Public License (×1): not an answer: Unsure whether this is a recognized published or SPDX license.
+- Configuration management (×1): not an answer: This is a discipline, not a license.
+- Content (×1): not an answer: This is not a license name.
+- Contribute (×1): not an answer: This is not a license name.
+- Contributor License Agreement (×1): not an answer: This is a generic type of agreement, not a single named license.
+- Copyleft (×1): not an answer: This is a concept, not a named license.
+- Copylefted (×1): not an answer: This describes a property, not a named license.
+- Copyright Alliance (×1): not an answer: This is an organization, not a license.
+- Copyright Infringement Notification (×1): not an answer: This is a notice, not a license.
+- Copyright infringement (×1): not an answer: This is a legal concept, not a license.
+- Copyright troll (×1): not an answer: This is a slang term, not a license.
+- Cory Doctorow (×1): not an answer: He is an author and activist, not a software license.
+- Creative Commons (×1): **to the Inbox** as Creative Commons (leak): Creative Commons is a family of published licenses, though rarely named for software.
+- Creative Commons Attribution 4.0 International License (×1): the model's name 'Creative Commons Attribution 4.0 International' is already in the bank: This is the SPDX license CC-BY-4.0.
+- Creative Commons Attribution 4.0 license (×1): the model's name 'Creative Commons Attribution 4.0 International' is already in the bank: This is the SPDX license CC-BY-4.0 under a looser name.
+- Creative Commons Attribution No Derivatives 1.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-NoDerivatives 1.0 Generic (heisenbug): This is the SPDX license CC-BY-ND-1.0.
+- Creative Commons Attribution No Derivatives 2.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-NoDerivatives 2.0 Generic (heisenbug): This is the SPDX license CC-BY-ND-2.0.
+- Creative Commons Attribution No Derivatives 2.5 Generic (×1): **to the Inbox** as Creative Commons Attribution-NoDerivatives 2.5 Generic (heisenbug): This is the SPDX license CC-BY-ND-2.5.
+- Creative Commons Attribution No Derivatives 3.0 Germany (×1): **to the Inbox** as Creative Commons Attribution-NoDerivatives 3.0 Germany (heisenbug): This is the SPDX license CC-BY-ND-3.0-DE.
+- Creative Commons Attribution No Derivatives 3.0 Unported (×1): **to the Inbox** as Creative Commons Attribution-NoDerivatives 3.0 Unported (heisenbug): This is the SPDX license CC-BY-ND-3.0.
+- Creative Commons Attribution Non Commercial 1.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 1.0 Generic (heisenbug): This is the SPDX license CC-BY-NC-1.0.
+- Creative Commons Attribution Non Commercial 2.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 2.0 Generic (heisenbug): This is the SPDX license CC-BY-NC-2.0.
+- Creative Commons Attribution Non Commercial 2.5 Generic (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 2.5 Generic (heisenbug): This is the SPDX license CC-BY-NC-2.5.
+- Creative Commons Attribution Non Commercial 3.0 Germany (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 3.0 Germany (heisenbug): This is the SPDX license CC-BY-NC-3.0-DE.
+- Creative Commons Attribution Non Commercial 3.0 IGO (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 3.0 IGO (heisenbug): This is the SPDX license CC-BY-NC-3.0-IGO.
+- Creative Commons Attribution Non Commercial 3.0 Unported (×1): **to the Inbox** as Creative Commons Attribution-NonCommercial 3.0 Unported (heisenbug): This is the SPDX license CC-BY-NC-3.0.
+- Creative Commons Attribution Share Alike 1.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 1.0 Generic (heisenbug): This is the SPDX license CC-BY-SA-1.0.
+- Creative Commons Attribution Share Alike 2.0 Generic (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 2.0 Generic (heisenbug): This is the SPDX license CC-BY-SA-2.0.
+- Creative Commons Attribution Share Alike 2.5 Generic (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 2.5 Generic (heisenbug): This is the SPDX license CC-BY-SA-2.5.
+- Creative Commons Attribution Share Alike 3.0 Austria (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 3.0 Austria (heisenbug): This is the SPDX license CC-BY-SA-3.0-AT.
+- Creative Commons Attribution Share Alike 3.0 Germany (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 3.0 Germany (heisenbug): This is the SPDX license CC-BY-SA-3.0-DE.
+- Creative Commons Attribution Share Alike 3.0 Unported (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 3.0 Unported (heisenbug): This is the SPDX license CC-BY-SA-3.0.
+- Creative Commons Attribution Share Alike 4.0 International (×1): **to the Inbox** as Creative Commons Attribution-ShareAlike 4.0 International (race): This is the SPDX license CC-BY-SA-4.0.
+- Creative Commons Attribution-Sharealike 4.0 license (×1): the model's name 'Creative Commons Attribution-ShareAlike 4.0 International' is **in the Inbox only: still rejected in play**: This is the SPDX license CC-BY-SA-4.0 under a looser name.
+- Creative Commons BY-SA 4.0 (×1): the model's name 'Creative Commons Attribution-ShareAlike 4.0 International' is **in the Inbox only: still rejected in play**: This is the SPDX license CC-BY-SA-4.0 under its abbreviation.
+- Creative Commons Noderivatives (×1): not an answer: No published license has this exact name; it is an incomplete reference to the CC NoDerivatives family.
+- Creative Commons NonCommercial (×1): not an answer: NonCommercial is a restriction clause used in CC licenses, not a standalone software license.
+- Creative Commons Public Domain Dedication and Certification (×1): the model's name 'CC0 1.0 Universal' is **in the Inbox only: still rejected in play**: This is the full name of CC0, a public domain dedication listed in SPDX as CC0-1.0.
+- Creative Commons licenses (×1): not an answer: This refers to a family of licenses rather than one named license.
+- Crowdsourcing (×1): not an answer: Crowdsourcing is a production model, not a license.
+- Cryptix General License (×1): **to the Inbox** as Cryptix General License (race): A published permissive license used by the Cryptix Java cryptography project.
+- Cultural environmentalism (×1): not an answer: This is a concept in free culture advocacy, not a license.
+- Cybersecurity Policy & Regulation (×1): not an answer: This is a policy domain, not a license.
+- DISTROS (×1): not an answer: Distros are Linux distributions, not licenses.
+- DIYbio (×1): not an answer: DIYbio is a do-it-yourself biology movement, not a license.
+- DOCS (×1): not an answer: This is a generic word for documentation, not a license.
+- DSDP License (×1): not an answer: Unsure whether this is a real named software license.
+- Data (×1): not an answer: Data is not a license.
+- David M. Gay dtoa License (×1): **to the Inbox** as David M. Gay dtoa License (race): A permissive license from David M. Gay's dtoa.c floating-point conversion code, listed in SPDX as dtoa.
+- Debian (×1): not an answer: Debian is a Linux distribution, not a license.
+- Debian Free Software Guidelines (×1): not an answer: The DFSG is a set of guidelines, not a license.
+- Debian Project (×1): not an answer: The Debian Project is an organization, not a license.
+- Definition docs Free Cultural Works (×1): not an answer: This is a garbled reference to a definition document, not a license.
+- Definition of Free Cultural Works (×1): not an answer: The Definition of Free Cultural Works is a document, not a license.
+- Democratic media (×1): not an answer: This is a media concept, not a license.
+- Design Science License (×1): **to the Inbox** as Design Science License (race): A published copyleft license written by Michael Stutz.
+- Detection Rule License 1.0 (×1): **to the Inbox** as Detection Rule License 1.0 (heisenbug): A published license for detection rules, listed in SPDX as DRL-1.0.
+- Detection Rule License 1.1 (×1): **to the Inbox** as Detection Rule License 1.1 (heisenbug): A published license for detection rules, listed in SPDX as DRL-1.1.
+- Digital rights management (×1): not an answer: DRM is a technology for restricting access, not a license.
+- Distribution (×1): not an answer: Distribution is an act, not a license.
+- Do What The F*ck You Want To Public License (×1): the model's name 'WTFPL' is already in the bank: A widely known permissive license, commonly called WTFPL.
+- DocBook Stylesheet License (×1): **to the Inbox** as DocBook Stylesheet License (race): SPDX identifier DocBook-Stylesheet for Norman Walsh's DocBook stylesheet license.
+- DocBook XML License (×1): **to the Inbox** as DocBook XML License (race): SPDX identifier DocBook-XML for the DocBook XML license.
+- Documentaries (×1): not an answer: A film genre, not a software license.
+- Dotseqn License (×1): **to the Inbox** as Dotseqn License (heisenbug): SPDX identifier Dotseqn for a niche permissive license.
+- Douglas Rushkoff (×1): not an answer: A person, not a license.
+- Drivers Graphics (×1): not an answer: Not a recognized software license.
+- E-commerce (×1): not an answer: A business model, not a software license.
+- EPICS Open License (×1): **to the Inbox** as EPICS Open License (heisenbug): SPDX identifier EPICS for the license used by the EPICS control-systems toolkit.
+- EU DataGrid Software License (×1): **to the Inbox** as EU DataGrid Software License (heisenbug): SPDX identifier EUDatagrid for the EU DataGrid project's license.
+- Eclipse Foundation (×1): not an answer: An organization, not a license.
+- Eclipse Public License -v 1.0 (×1): **to the Inbox** as Eclipse Public License 1.0 (npe): SPDX identifier EPL-1.0, a widely used copyleft license.
+- Eclipse Public License 1.0 (×1): already added to the Inbox earlier in this run: SPDX identifier EPL-1.0, a widely used copyleft license.
+- Eclipse Public License Version 1.0 (×1): the model's name 'Eclipse Public License 1.0' is **in the Inbox only: still rejected in play**: SPDX identifier EPL-1.0, a widely used copyleft license.
+- Eclipse Public License Version 2.0 (×1): the model's name 'Eclipse Public License 2.0' is already in the bank: SPDX identifier EPL-2.0, the current Eclipse Public License.
+- Eclipse Public License version 2.0 (×1): the model's name 'Eclipse Public License 2.0' is already in the bank: SPDX identifier EPL-2.0, the current Eclipse Public License.
+- Economic principles (×1): not an answer: An economics concept, not a software license.
+- Education (×1): not an answer: A general field, not a software license.
+- Educational Community License 2.0 (×1): **to the Inbox** as Educational Community License 2.0 (race): SPDX identifier ECL-2.0, the Apache-derived license from Educause.
+- Educational Community License v1.0 (×1): **to the Inbox** as Educational Community License 1.0 (heisenbug): SPDX identifier ECL-1.0, the earlier Educational Community License.
+- Educational Community License v2.0 (×1): the model's name 'Educational Community License 2.0' is **in the Inbox only: still rejected in play**: SPDX identifier ECL-2.0, the Apache-derived license from Educause.
+- Eiffel Forum License 2 (×1): **to the Inbox** as Eiffel Forum License 2.0 (race): SPDX identifier EFL-2.0 for the Eiffel Forum license.
+- Eiffel Forum License v1.0 (×1): **to the Inbox** as Eiffel Forum License 1.0 (heisenbug): SPDX identifier EFL-1.0 for the earlier Eiffel Forum license.
+- Eiffel Forum License v2.0 (×1): the model's name 'Eiffel Forum License 2.0' is **in the Inbox only: still rejected in play**: SPDX identifier EFL-2.0 for the Eiffel Forum license.
+- Elastic License 2.0 (×1): **to the Inbox** as Elastic License 2.0 (leak): SPDX identifier Elastic-2.0, a source-available license used by Elasticsearch.
+- Electronic Frontier Foundation (×1): not an answer: An organization, not a license.
+- Electronic sell-through (×1): not an answer: A retail distribution term for digital media, not a software license.
+- Enlightenment License (×1): **to the Inbox** as Enlightenment License (leak): The permissive license used by the Enlightenment window manager and libraries.
+- Entessa Public License Version. 1.0 (×1): **to the Inbox** as Entessa Public License v1.0 (heisenbug): A published open source license by Entessa, with this typo'd version string.
+- Entessa Public License v1.0 (×1): already added to the Inbox earlier in this run: A published open source license by Entessa.
+- Erlang Public License v1.1 (×1): **to the Inbox** as Erlang Public License v1.1 (race): The SPDX-listed ErlPL-1.1 license from Ericsson's Erlang/OTP.
+- Etalab Open License 2.0 (×1): **to the Inbox** as Etalab Open License 2.0 (race): The French government open data license, SPDX ID etalab-2.0.
+- European Commission (×1): not an answer: An EU institution, not a license.
+- European Union Public License (×1): **to the Inbox** as European Union Public License (leak): The EUPL, a published open source license from the European Commission.
+- European Union Public License 1.0 (×1): **to the Inbox** as European Union Public License 1.0 (race): The first version of the EUPL, SPDX ID EUPL-1.0.
+- European Union Public License 1.1 (×1): **to the Inbox** as European Union Public License 1.1 (race): The EUPL version 1.1, SPDX ID EUPL-1.1.
+- European Union Public License 1.2 (×1): **to the Inbox** as European Union Public License 1.2 (leak): The current EUPL version, SPDX ID EUPL-1.2.
+- Eurosym License (×1): **to the Inbox** as Eurosym License (heisenbug): The SPDX-listed license for the Eurosym LaTeX font package.
+- Events (×1): not an answer: Not a license.
+- Expat License (×1): **to the Inbox** as Expat License (leak): A common name for the MIT license, used by the Expat XML parser project.
+- Expat No Attribution License (×1): not an answer: Unsure this is an established name; the known no-attribution MIT variant is MIT-0.
+- Expat license (×1): already added to the Inbox earlier in this run: A common name for the MIT license, used by the Expat XML parser project.
+- Expat-style License (×1): not an answer: A generic description, not a specific named license.
+- Explanation of fields (×1): not an answer: A documentation heading, not a license.
+- Explanation of fields used on the SPDX License List (×1): not an answer: A documentation page about SPDX, not a license.
+- FOSS (×1): not an answer: A general term for free and open source software, not a specific license.
+- FSF (×1): not an answer: The Free Software Foundation, an organization, not a license.
+- FSF All Permissive License (×1): **to the Inbox** as FSF All Permissive License (heisenbug): A permissive license from the Free Software Foundation, SPDX ID FSFAP.
+- FSF Unlimited License (×1): **to the Inbox** as FSF Unlimited License (heisenbug): A permissive license from the Free Software Foundation, SPDX ID FSFUL.
+- FUN (×1): not an answer: Not a recognized license.
+- Fair License (×1): **to the Inbox** as Fair License (race): A permissive license listed in SPDX as Fair.
+- Fair use (×1): not an answer: Fair use is a legal doctrine, not a software license.
+- Fan labor (×1): not an answer: Fan labor is a concept about unpaid fan work, not a software license.
+- Fan labor art (×1): not an answer: Not a software license or a recognised named license.
+- Federation Against Copyright Theft (×1): not an answer: This is an anti-piracy organisation, not a license.
+- Fedora (×1): not an answer: Fedora is a Linux distribution, not a license.
+- Fedora Project (×1): not an answer: The Fedora Project is an organisation, not a license.
+- Ferguson Twofish License (×1): **to the Inbox** as Ferguson Twofish License (heisenbug): A real license by Niels Ferguson covering the Twofish cipher, listed in SPDX as Ferguson-Twofish.
+- Financials & Annual Reports (×1): not an answer: This is a financial document category, not a license.
+- Forking (×1): not an answer: Forking is a development practice, not a license.
+- Formerly open-source (×1): not an answer: This is a status phrase, not a license.
+- Formerly proprietary (×1): not an answer: This is a status phrase, not a license.
+- Founders & Executives (×1): not an answer: This refers to people in a company, not a license.
+- Frameworx License 1.0 (×1): **to the Inbox** as Frameworx Open License 1.0 (heisenbug): A real license from TM Forum, listed in SPDX as Frameworx-1.0.
+- Frameworx Open License 1.0 (×1): already added to the Inbox earlier in this run: A real license from TM Forum, listed in SPDX as Frameworx-1.0.
+- Fraunhofer FDK AAC Codec Library (×1): **to the Inbox** as Fraunhofer FDK AAC Codec Library (race): A real Fraunhofer audio codec license, listed in SPDX as Fraunhofer-FDK.
+- Fraunhofer FDK AAC license (×1): the model's name 'Fraunhofer FDK AAC Codec Library' is **in the Inbox only: still rejected in play**: Refers to the Fraunhofer FDK AAC Codec Library license, listed in SPDX as Fraunhofer-FDK.
+- Fraunhofer FDK MPEG-H Software (×1): not an answer: Not confident this is a recognised, named published license.
+- Free Cultural Works (×1): not an answer: This is a definition of cultural works, not a software license.
+- Free Culture (×1): not an answer: Free Culture is a movement, not a software license.
+- Free Documentation Licenses (×1): not an answer: This is a generic plural, not a specific named license; the GNU FDL is the specific one.
+- Free Software (×1): not an answer: Free software is a general concept, not a named license.
+- Free Software Definition (×1): not an answer: This is a document defining free software, not a license.
+- Free Software Directory (×1): not an answer: This is a catalogue of software, not a license.
+- Free Software Foundation (×1): not an answer: The Free Software Foundation is an organisation, not a license.
+- Free Software Foundation GNU GPL (×1): the model's name 'GNU General Public License' is already in the bank: The guess names the GNU GPL, a real and widely known software license.
+- Free Software Movement of India (×1): not an answer: This is an advocacy organization, not a license.
+- Free and open-source software (×1): not an answer: This is a category of software, not a named license.
+- Free and open-source software portal (×1): not an answer: This is a Wikipedia portal page, not a license.
+- Free content (×1): not an answer: This is a general concept, not a specific named license.
+- Free culture (×1): not an answer: This is a social movement, not a license.
+- Free license (×1): not an answer: This is a generic term, not a specific named license.
+- Free software (×1): not an answer: This is a general concept, not a named license.
+- Free software movement (×1): not an answer: This is a social movement, not a license.
+- Free software project directories (×1): not an answer: This refers to websites that list projects, not a license.
+- Free-culture movement (×1): not an answer: This is a social movement, not a license.
+- Free-software license (×1): not an answer: This is a generic term, not a specific named license.
+- Free/libre software (×1): not an answer: This is a category of software, not a named license.
+- FreeBSD (×1): not an answer: This is an operating system; its code is licensed under the BSD-2-Clause license.
+- FreeBSD Documentation License (×1): **to the Inbox** as FreeBSD Documentation License (heisenbug): This is a real license listed in SPDX as FreeBSD-DOC, used for FreeBSD documentation.
+- FreeImage Public License v1.0 (×1): **to the Inbox** as FreeImage Public License v1.0 (heisenbug): This is a real license listed in SPDX, used by the FreeImage library.
+- Freedom of information (×1): not an answer: This is a legal and political concept, not a software license.
+- Freedom of information laws by country (×1): not an answer: This is a list of government laws, not a software license.
+- Furuseth License (×1): **to the Inbox** as Furuseth License (heisenbug): This is a real permissive license listed in SPDX under the identifier Furuseth.
+- Future of Music Coalition (×1): not an answer: This is a music policy organization, not a license.
+- Fuzzy Bitmap License (×1): **to the Inbox** as Fuzzy Bitmap License (heisenbug): This is a real license listed in SPDX under the identifier fbm.
+- GD License (×1): **to the Inbox** as GD License (heisenbug): This is a real license listed in SPDX, used by the GD graphics library.
+- GL2PS License (×1): **to the Inbox** as GL2PS License (heisenbug): This is a real license listed in SPDX, used by the GL2PS library.
+- GLWTS License (×1): **to the Inbox** as GLWTS (heisenbug): This is a real permissive license listed in SPDX as Good Luck With That Publicly (GLWTS).
+- GLWTS License [ 30 ] (×1): the model's name 'GLWTS' is **in the Inbox only: still rejected in play**: The bracketed "[ 30 ]" is a stray citation marker, so this is the GLWTS license.
+- GNU AGPL (×1): **to the Inbox** as GNU AGPL (npe): This is the real GNU Affero General Public License, a common copyleft license.
+- GNU Affero General Public License v3.0 (×1): **to the Inbox** as GNU Affero General Public License v3.0 (npe): This is the SPDX AGPL-3.0 license, a widely published GNU license.
+- GNU Affero General Public License version 3 (×1): the model's name 'GNU Affero General Public License v3.0' is **in the Inbox only: still rejected in play**: This is the same published AGPL version 3 license, written out in words.
+- GNU All-Permissive License (×1): **to the Inbox** as GNU All-Permissive License (heisenbug): This is a published FSF permissive license, though few players would know it.
+- GNU Free Documentation License v1.1 (×1): **to the Inbox** as GNU Free Documentation License v1.1 (leak): This is the published GFDL 1.1, the SPDX GFDL-1.1 license.
+- GNU Free Documentation License v1.1 only (×1): **to the Inbox** as GNU Free Documentation License v1.1 only (race): This is the SPDX GFDL-1.1-only identifier, a version-specific variant of GFDL 1.1.
+- GNU Free Documentation License v1.1 or later (×1): **to the Inbox** as GNU Free Documentation License v1.1 or later (race): This is the SPDX GFDL-1.1-or-later identifier, a version-specific variant of GFDL 1.1.
+- GNU Free Documentation License v1.2 (×1): **to the Inbox** as GNU Free Documentation License v1.2 (leak): This is the published GFDL 1.2, the SPDX GFDL-1.2 license.
+- GNU Free Documentation License v1.2 only (×1): **to the Inbox** as GNU Free Documentation License v1.2 only (race): This is the SPDX GFDL-1.2-only identifier, a version-specific variant of GFDL 1.2.
+- GNU Free Documentation License v1.2 or later (×1): **to the Inbox** as GNU Free Documentation License v1.2 or later (race): This is the SPDX GFDL-1.2-or-later identifier, a version-specific variant of GFDL 1.2.
+- GNU Free Documentation License v1.3 (×1): **to the Inbox** as GNU Free Documentation License v1.3 (leak): This is the published GFDL 1.3, the SPDX GFDL-1.3 license.
+- GNU Free Documentation License v1.3 only (×1): **to the Inbox** as GNU Free Documentation License v1.3 only (race): This is the SPDX GFDL-1.3-only identifier, a version-specific variant of GFDL 1.3.
+- GNU Free Documentation License v1.3 or later (×1): **to the Inbox** as GNU Free Documentation License v1.3 or later (race): This is the SPDX GFDL-1.3-or-later identifier, a version-specific variant of GFDL 1.3.
+- GNU GPL (×1): the model's name 'GNU General Public License' is already in the bank: This is the common shorthand for the GNU General Public License family.
+- GNU General Public License v1.0 only (×1): **to the Inbox** as GNU General Public License v1.0 only (race): This is the SPDX GPL-1.0-only identifier, a version-specific variant of GPL 1.0.
+- GNU General Public License v1.0 or later (×1): **to the Inbox** as GNU General Public License v1.0 or later (race): This is the SPDX GPL-1.0-or-later identifier, a version-specific variant of GPL 1.0.
+- GNU General Public License v2 (×1): **to the Inbox** as GNU General Public License v2.0 (npe): This is the published GPL version 2, the SPDX GPL-2.0 license.
+- GNU General Public License v2.0 only (×1): **to the Inbox** as GNU General Public License v2.0 only (npe): This is the SPDX GPL-2.0-only identifier, a common variant of GPL 2.0.
+- GNU General Public License v2.0 or later (×1): **to the Inbox** as GNU General Public License v2.0 or later (npe): This is the SPDX GPL-2.0-or-later identifier, a common variant of GPL 2.0.
+- GNU General Public License v2.0 w/Autoconf exception (×1): **to the Inbox** as GNU General Public License v2.0 w/Autoconf exception (race): This is the SPDX GPL-2.0-with-autoconf-exception identifier, a published GPL exception.
+- GNU General Public License v2.0 w/Bison exception (×1): **to the Inbox** as GNU General Public License v2.0 w/Bison exception (race): This is the SPDX GPL-2.0-with-bison-exception identifier, a published GPL exception.
+- GNU General Public License v2.0 w/Classpath exception (×1): **to the Inbox** as GNU General Public License v2.0 w/Classpath exception (leak): This is the SPDX GPL-2.0-with-classpath-exception identifier, used by OpenJDK and others.
+- GNU General Public License v2.0 w/Font exception (×1): **to the Inbox** as GNU General Public License v2.0 w/Font exception (race): This is the SPDX GPL-2.0-with-font-exception identifier, a published GPL exception.
+- GNU General Public License v3 (×1): **to the Inbox** as GNU General Public License v3.0 (npe): This is the published GPL version 3, the SPDX GPL-3.0 license.
+- GNU General Public License v3.0 only (×1): **to the Inbox** as GNU General Public License v3.0 only (leak): This is the SPDX GPL-3.0-only identifier, a version-specific variant of GPL 3.0.
+- GNU General Public License v3.0 or later (×1): **to the Inbox** as GNU General Public License v3.0 or later (leak): This is the SPDX GPL-3.0-or-later identifier, a version-specific variant of GPL 3.0.
+- GNU General Public License v3.0 w/Autoconf exception (×1): **to the Inbox** as GNU General Public License v3.0 with Autoconf exception (heisenbug): SPDX identifier GPL-3.0-with-autoconf-exception, a GPL variant with an additional exception.
+- GNU General Public License version 2 (×1): the model's name 'GNU General Public License v2.0' is **in the Inbox only: still rejected in play**: GPL-2.0 is one of the most widely known software licenses.
+- GNU General Public License version 3 (×1): the model's name 'GNU General Public License v3.0' is **in the Inbox only: still rejected in play**: GPL-3.0 is one of the most widely known software licenses.
+- GNU LGPL (×1): the model's name 'GNU Lesser General Public License' is already in the bank: LGPL is the common abbreviation for the GNU Lesser General Public License.
+- GNU Lesser GPL 2.0 (×1): **to the Inbox** as GNU Lesser General Public License v2.0 (leak): SPDX identifier LGPL-2.0, a published GNU license.
+- GNU Lesser General Public License v2.1 only (×1): **to the Inbox** as GNU Lesser General Public License v2.1 only (leak): SPDX identifier LGPL-2.1-only.
+- GNU Lesser General Public License v2.1 or later (×1): **to the Inbox** as GNU Lesser General Public License v2.1 or later (leak): SPDX identifier LGPL-2.1-or-later.
+- GNU Lesser General Public License v3.0 only (×1): **to the Inbox** as GNU Lesser General Public License v3.0 only (leak): SPDX identifier LGPL-3.0-only.
+- GNU Lesser General Public License v3.0 or later (×1): **to the Inbox** as GNU Lesser General Public License v3.0 or later (leak): SPDX identifier LGPL-3.0-or-later.
+- GNU Lesser General Public License version 2.1 (×1): **to the Inbox** as GNU Lesser General Public License v2.1 (leak): SPDX identifier LGPL-2.1, a published GNU license.
+- GNU Lesser General Public License version 3 (×1): **to the Inbox** as GNU Lesser General Public License v3.0 (leak): SPDX identifier LGPL-3.0, a published GNU license.
+- GNU Library General Public License v2 only (×1): **to the Inbox** as GNU Library General Public License v2 only (race): SPDX identifier LGPL-2.0-only, the earlier name for the LGPL 2.0 series.
+- GNU Library General Public License v2 or later (×1): **to the Inbox** as GNU Library General Public License v2 or later (race): SPDX identifier LGPL-2.0-or-later, the earlier name for the LGPL 2.0 series.
+- GNU Library General Public License version 2 (×1): **to the Inbox** as GNU Library General Public License v2 (race): SPDX identifier LGPL-2.0, the earlier name for the LGPL 2.0 series.
+- GNU Manifesto (×1): not an answer: A political essay by Richard Stallman, not a license.
+- GNU Operating System (×1): not an answer: The GNU project's operating system, not a license.
+- GNU Verbatim Copying License (×1): **to the Inbox** as GNU Verbatim Copying License (heisenbug): A published FSF license text permitting verbatim copying of documents.
+- GPL for Computer Programs of the Public Administration (×1): not an answer: Not a license I can confidently identify as a named, published license.
+- GPL-Compatible Free Software Licenses (×1): not an answer: A page on the FSF site listing compatible licenses, not a license.
+- GPL-Incompatible Free Software Licenses (×1): not an answer: A page on the FSF site listing incompatible licenses, not a license.
+- Game Programming Gems License (×1): not an answer: Game Programming Gems is a book series and I cannot confirm a license by this name.
+- General (×1): not an answer: Too vague to be a named license.
+- Generic XTS License (×1): not an answer: Not a license I can confirm exists.
+- Get Involved (×1): not an answer: A website phrase, not a license.
+- Get involved (×1): not an answer: A website phrase, not a license.
+- Gift economy (×1): not an answer: A economic concept, not a software license.
+- Giftware License (×1): **to the Inbox** as Giftware License (race): An established, niche permissive license for freely distributed software.
+- Glulxe License (×1): **to the Inbox** as Glulxe License (heisenbug): The permissive license attached to Andrew Plotkin's Glulxe Glulx interpreter.
+- Gnome GCR Documentation License (×1): **to the Inbox** as GNOME GCR Documentation License (heisenbug): The documentation license used by GNOME's GCR library, listed in SPDX as GCR-docs.
+- Gnuplot license (×1): **to the Inbox** as Gnuplot License (leak): Gnuplot's own permissive license, recognised in SPDX as gnuplot.
+- Good Copy Bad Copy (×1): not an answer: A documentary and Creative Commons-licensed work, not a software license.
+- Graphics (×1): not an answer: A generic word, not a named software license.
+- Graphics Gems License (×1): **to the Inbox** as Graphics Gems License (heisenbug): The permissive license for source code published in the Graphics Gems book series.
+- Gripe site (×1): not an answer: A type of website, not a software license.
+- Gutmann License (×1): not an answer: Unsure it is an established published license, so judged not a member.
+- HDF5 License (×1): **to the Inbox** as HDF5 License (race): The permissive license used by the HDF5 data format library, listed in SPDX as HDF5.
+- HIDAPI License (×1): **to the Inbox** as HIDAPI License (heisenbug): The multi-licence terms used by the hidapi cross-platform HID library.
+- HPND sell variant with MIT disclaimer (×1): **to the Inbox** as HPND sell variant with MIT disclaimer (heisenbug): An SPDX-listed variant of the Historical Permission Notice and Disclaimer, identifier HPND-sell-MIT-disclaimer-xserver.
+- HPND with US Government export control and 2 disclaimers (×1): **to the Inbox** as HPND with US Government export control and 2 disclaimers (heisenbug): An SPDX-listed Historical Permission Notice and Disclaimer variant, identifier HPND-export2-US.
+- HPND with US Government export control warning (×1): **to the Inbox** as HPND with US Government export control warning (heisenbug): An SPDX-listed Historical Permission Notice and Disclaimer variant, identifier HPND-export-US.
+- HTML Tidy License (×1): **to the Inbox** as HTML Tidy License (race): The custom licence of the HTML Tidy tool, listed in SPDX as HTMLTIDY.
+- Hacktivismo Enhanced-Source Software License Agreement (×1): **to the Inbox** as Hacktivismo Enhanced-Source Software License Agreement (heisenbug): A published ethical software licence, commonly abbreviated HESSLA.
+- Haskell Language Report License (×1): **to the Inbox** as Haskell Language Report License (heisenbug): The licence for the Haskell Language Report, listed in SPDX as HaskellReport.
+- Health (×1): not an answer: A general word, not a software license.
+- Hewlett-Packard 1986 License (×1): **to the Inbox** as Hewlett-Packard 1986 License (heisenbug): A historical HP permissive licence, listed in SPDX as HP-1986.
+- Hewlett-Packard 1989 License (×1): **to the Inbox** as Hewlett-Packard 1989 License (heisenbug): A historical HP permissive licence, listed in SPDX as HP-1989.
+- Hippocratic License 2.1 (×1): **to the Inbox** as Hippocratic License 2.1 (race): A published ethical-use software licence, version 2.1.
+- Hippocratic License 3.0 (×1): **to the Inbox** as Hippocratic License 3.0 (race): A published ethical-use software licence, version 3.0.
+- Home (×1): not an answer: A generic word, not a software license.
+- Hosted by Pressable (×1): not an answer: A hosting notice, not a software license.
+- How to choose a license for your own work (×1): not an answer: This is a title of a guide, not a license.
+- IBM (×1): not an answer: This is a company name, not a license.
+- IBM PowerPC Initialization and Boot Software (×1): **to the Inbox** as IBM PowerPC Initialization and Boot Software (race): This is the SPDX license IBM-pibs, which is obscure outside license tooling.
+- IBM Public License Version 1.0 (×1): **to the Inbox** as IBM Public License v1.0 (leak): This is the SPDX license IPL-1.0, which is fairly well known.
+- IBM Public License v1.0 (×1): already added to the Inbox earlier in this run: This is the SPDX license IPL-1.0, which is fairly well known.
+- ICU License (×1): **to the Inbox** as ICU License (leak): This is the SPDX license ICU, used by the ICU internationalization library and known to developers.
+- IEC Code Components End-user licence agreement (×1): **to the Inbox** as IEC Code Components End-user license agreement (race): This is the SPDX license IEC-Code-Components-EULA, which is very obscure.
+- INRIA (×1): not an answer: INRIA is a research institute, not a named license.
+- ISC Veillard variant (×1): **to the Inbox** as ISC Veillard variant (race): This is an SPDX license variant of the ISC license, rarely recalled.
+- ISO permission notice (×1): not an answer: This is not a recognized named license in the SPDX list or published license sources.
+- ImageMagick License (×1): **to the Inbox** as ImageMagick License (leak): This is the SPDX license ImageMagick, known to people who use the software.
+- Imlib2 License (×1): **to the Inbox** as Imlib2 License (race): This is the SPDX license Imlib2, which is rarely recalled.
+- Independent JPEG Group License (×1): **to the Inbox** as Independent JPEG Group License (leak): This is the SPDX license IJG, fairly familiar from JPEG library distributions.
+- Indiana University (×1): not an answer: This is a university name, not a named license.
+- Info-ZIP License (×1): **to the Inbox** as Info-ZIP License (race): This is the SPDX license Info-ZIP, rarely recalled.
+- Informal license (×1): not an answer: This is a generic description, not a named license.
+- Informatica License (×1): not an answer: I cannot confirm this is in the SPDX list or as a published license.
+- Inner Net License v2.0 (×1): **to the Inbox** as Inner Net License v2.0 (heisenbug): This is the SPDX license Inner-Net-2.0, very obscure.
+- Inno Setup License (×1): **to the Inbox** as Inno Setup License (race): This is the SPDX license InnoSetup, rarely recalled.
+- Intel ACPI Software License Agreement (×1): **to the Inbox** as Intel ACPI Software License Agreement (race): This is the SPDX license Intel-ACPI, rarely recalled.
+- Intel Corporation (×1): not an answer: This is a company name, not a license.
+- Intel Open Source License (×1): **to the Inbox** as Intel Open Source License (race): This is the SPDX license Intel, rarely recalled.
+- Intellectual property (×1): not an answer: This is a general legal concept, not a named license.
+- Interbase Public License v1.0 (×1): **to the Inbox** as Interbase Public License v1.0 (race): This is the SPDX license Interbase-1.0, rarely recalled.
+- Internet Systems Consortium (×1): not an answer: This is the name of an organization, not a license.
+- Issues (×1): not an answer: Not a software license.
+- It permits use only in “normal circumstances (×1): not an answer: A description, not a named license.
+- It requires notifying AT&T if you distribute a patch (×1): not an answer: A description, not a named license.
+- Its permissions lapse after 50 years (×1): not an answer: A description, not a named license.
+- JAM License (×1): **to the Inbox** as Jam License (race): Named license in the SPDX list (Jam), used by the Perforce Jam build tool.
+- JOIN (×1): not an answer: Not a license; a SQL keyword.
+- JPL Image Use Policy (×1): **to the Inbox** as JPL Image Use Policy (heisenbug): Named license in the SPDX list (JPL-image) for NASA JPL images.
+- Jabber Open Source License (×1): **to the Inbox** as Jabber Open Source License (race): Named license in the SPDX list (Jabber-OSL).
+- Jack Valenti (×1): not an answer: A person, not a license.
+- Jahia Community Source License (×1): **to the Inbox** as Jahia Community Source License (heisenbug): Published community source license from Jahia.
+- Jam License (×1): already added to the Inbox earlier in this run: Named license in the SPDX list (Jam), used by the Perforce Jam build tool.
+- Japan Network Information Center License (×1): **to the Inbox** as Japan Network Information Center License (race): Named license in the SPDX list (JPNIC).
+- JasPer License (×1): **to the Inbox** as JasPer License (race): Named license in the SPDX list (JasPer-2.0) for the JasPer image codec.
+- Jean-Loup Gailly (×1): not an answer: A person (zlib co-author), not a license.
+- John Wilbanks (×1): not an answer: A person, not a license.
+- Journalism (×1): not an answer: Not a license.
+- Jove License (×1): not an answer: Unsure it exists as a named license.
+- Kastrup License (×1): not an answer: Unsure it exists as a named license.
+- Kazlib License (×1): **to the Inbox** as Kazlib License (heisenbug): Named license in the SPDX list (Kazlib).
+- Key concepts (×1): not an answer: Not a license.
+- Knowledge commons (×1): not an answer: A concept, not a license.
+- Knuth CTAN License (×1): **to the Inbox** as Knuth CTAN License (heisenbug): Named license in the SPDX list (Knuth-CTAN).
+- LPD Documentation License (×1): **to the Inbox** as LPD Documentation License (heisenbug): Named license in the SPDX list (LPD-document).
+- LZMA SDK License (×1): **to the Inbox** as LZMA SDK License (race): Named license in the SPDX list (LZMA-SDK variants) for the 7-Zip LZMA SDK.
+- LaTeX Project Public License 1.2 (×1): **to the Inbox** as LaTeX Project Public License 1.2 (leak): Published license (LPPL-1.2) in the SPDX list, widely used in TeX packages.
+- LaTeX Project Public License 1.3a (×1): **to the Inbox** as LaTeX Project Public License 1.3a (race): A published version of the LaTeX Project Public License, listed in SPDX as LPPL-1.3a.
+- LaTeX Project Public License v1.0 (×1): **to the Inbox** as LaTeX Project Public License v1.0 (race): A published version of the LaTeX Project Public License, listed in SPDX as LPPL-1.0.
+- LaTeX Project Public License v1.1 (×1): **to the Inbox** as LaTeX Project Public License v1.1 (race): A published version of the LaTeX Project Public License, listed in SPDX as LPPL-1.1.
+- LaTeX Project Public License v1.2 (×1): **to the Inbox** as LaTeX Project Public License v1.2 (race): A published version of the LaTeX Project Public License, listed in SPDX as LPPL-1.2.
+- LaTeX Project Public License v1.3a (×1): **to the Inbox** as LaTeX Project Public License v1.3a (race): A published version of the LaTeX Project Public License, listed in SPDX as LPPL-1.3a.
+- LaTeX Project Public License v1.3c (×1): **to the Inbox** as LaTeX Project Public License v1.3c (race): The current version of the LaTeX Project Public License, listed in SPDX as LPPL-1.3c.
+- Larry Wall (×1): not an answer: A person (creator of Perl), not a license.
+- Latex2e License (×1): the model's name 'LaTeX2e' is already in the bank: SPDX lists a license with ID Latex2e, the LaTeX2e distribution terms.
+- Latex2e with translated notice permission (×1): **to the Inbox** as LaTeX2e with translated notice permission (heisenbug): SPDX lists this as the Latex2e-translated-notice license.
+- Lawrence Berkeley National Labs BSD Variant License (×1): **to the Inbox** as Lawrence Berkeley National Labs BSD Variant License (heisenbug): SPDX lists this as LBNLBSD.
+- Lawrence Berkeley National Labs BSD variant license (×1): already added to the Inbox earlier in this run: SPDX lists this as LBNLBSD, differing only in capitalisation.
+- Lawrence E. Rosen (×1): not an answer: A person (lawyer behind the Open Software License), not a license.
+- Lawrence Lessig (×1): not an answer: A person (legal scholar and Creative Commons figure), not a license.
+- Lawyers & Legal (×1): not an answer: Not a license; a generic phrase.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance text, not a license.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a license.
+- Legacy (×1): not an answer: Not a named license.
+- Legal aspects of file sharing (×1): not an answer: A topic or article title, not a license.
+- Leptonica License (×1): **to the Inbox** as Leptonica License (heisenbug): SPDX lists a Leptonica license for the image-processing library.
+- Lesser General Public License For Linguistic Resources (×1): **to the Inbox** as Lesser General Public License For Linguistic Resources (heisenbug): SPDX lists this as LGPLLR.
+- Libertarian positions (×1): not an answer: A political topic, not a license.
+- Library Genesis (×1): not an answer: A file-sharing site, not a license.
+- Licence Art Libre 1.2 (×1): **to the Inbox** as Licence Art Libre 1.2 (heisenbug): A published copyleft license, listed in SPDX as LAL-1.2.
+- Licence Art Libre 1.3 (×1): **to the Inbox** as Licence Art Libre 1.3 (heisenbug): A published copyleft license, listed in SPDX as LAL-1.3.
+- Licence Libre du Québec (×1): **to the Inbox** as Licence Libre du Québec (heisenbug): A published Quebec free-software license family, listed in SPDX as the LiLiQ licenses.
+- License (×1): not an answer: Generic word for the concept, not a named license.
+- License API (×1): not an answer: An API for handling licenses, not a license.
+- License Exceptions (×1): not an answer: SPDX exceptions are add-on clauses, not standalone named licenses.
+- License Expression (×1): not an answer: An SPDX syntax concept, not a named license.
+- License Expressions (×1): not an answer: Plural of an SPDX syntax concept, not a named license.
+- License Name (×1): not an answer: A generic field name, not a named license.
+- License Review Process (×1): not an answer: A process for reviewing licenses, not a license.
+- License and version (×1): not an answer: Not a named license.
+- License inclusion principles (×1): not an answer: A set of principles for including licenses, not a license.
+- License of Lha (×1): not an answer: Unsure whether the LHA license is a named, published license.
+- License of PINE (×1): **to the Inbox** as PINE License (race): The PINE license is a named, published license from the University of Washington.
+- License of Perl 5 and below (×1): **to the Inbox** as Perl License (leak): The Perl 5 license (Artistic/GPL dual licensing) is a named license for Perl.
+- License of Python 1.6a2 and earlier versions (×1): the model's name 'CNRI Python License' is already in the bank: The early Python license from CNRI, covering Python 1.6 and earlier, is a named historical license.
+- License of Python 1.6b1 through 2.0 and 2.1 (×1): **to the Inbox** as Python License 2.0 (race): The Python 2.0-era license, covering 1.6b1 through 2.1, is a named historical license.
+- License of Python 2.0.1 (×1): **to the Inbox** as Python 2.0.1 License (leak): Python 2.0.1 has its own named license, listed in SPDX as Python-2.0.1.
+- License of Ruby (×1): the model's name 'Ruby License' is already in the bank: The Ruby license is a named license listed in SPDX as Ruby.
+- License of Vim (×1): the model's name 'Vim License' is already in the bank: The Vim license is a named license listed in SPDX as Vim.
+- License of WebM (×1): **to the Inbox** as WebM License (race): The WebM license is a named, published license for the WebM project.
+- License of ZLib (×1): the model's name 'Zlib License' is already in the bank: The zlib license is a well-known permissive license listed in SPDX as Zlib.
+- License of imlib2 (×1): the model's name 'imlib2 License' is **in the Inbox only: still rejected in play**: The imlib2 library has its own named license, published with its source.
+- License of the ec fonts for LaTeX (×1): not an answer: Unsure whether the ec fonts' license is a distinct named license.
+- License of the iMatix Standard Function Library (×1): **to the Inbox** as iMatix Standard Function Library License (heisenbug): The iMatix SFL license is a named license published with that library.
+- License of xinetd (×1): **to the Inbox** as xinetd License (heisenbug): The xinetd license is a named license listed in SPDX as xinetd.
+- License proliferation (×1): not an answer: A concept about the number of licenses, not a license.
+- Licenses (×1): not an answer: Plural generic term, not a named license.
+- Licenses Creative Commons (×1): not an answer: Refers to the Creative Commons license family rather than one named license, so it is not a specific instance.
+- Licenses For Documentation (×1): not an answer: A category phrase, not a named license.
+- Licenses For Documentation Free Documentation Licenses (×1): not an answer: A category phrase, not a named license.
+- Licenses for Designs for Physical Objects (×1): not an answer: A category phrase, not a named license.
+- Licenses for Fonts (×1): not an answer: A category phrase, not a named license.
+- Licenses for Other Works (×1): not an answer: A category phrase, not a named license.
+- Licensing Education (×1): not an answer: Not a license.
+- Linux Foundation Collaborative Projects (×1): not an answer: A Linux Foundation document or program, not a license.
+- Linux Kernel Variant of OpenIB.org license (×1): the model's name 'Linux-OpenIB' is already in the bank: SPDX identifier Linux-OpenIB, a Linux kernel variant of the OpenIB.org license.
+- Linux man-pages (×1): not an answer: Not a specific license name; the man-pages license is only named in its copyleft variants.
+- Linux man-pages Copyleft Variant (×1): the model's name 'Linux-man-pages-copyleft' is already in the bank: SPDX identifier Linux-man-pages-copyleft, the copyleft variant used by the Linux man-pages project.
+- List of free and open-source software organizations (×1): not an answer: A list article, not a license.
+- List of free and open-source software packages (×1): not an answer: A list article, not a license.
+- List of free-content licenses (×1): not an answer: A list article, not a specific license.
+- List of open universities (×1): not an answer: A list article, not a license.
+- List of open-source hardware projects (×1): not an answer: A list article, not a license.
+- List of open-source programming languages (×1): not an answer: A list article, not a license.
+- List of open-source video games (×1): not an answer: A list article, not a license.
+- List of public domain projects (×1): not an answer: A list article, not a license.
+- Logo & Trademark (×1): not an answer: A trademark or branding concept, not a software license.
+- Long-term support (×1): not an answer: A support policy, not a license.
+- Los Alamos National Labs BSD-3 Variant (×1): not an answer: The known national-lab BSD-3 variant is Lawrence Berkeley's (BSD-3-Clause-LBNL), and I cannot confirm a Los Alamos one.
+- Lucent Public License Version 1.0 (×1): **to the Inbox** as Lucent Public License v1.0 (race): Real published license, SPDX identifier LPL-1.0.
+- Lucent Public License Version 1.02 (×1): **to the Inbox** as Lucent Public License v1.02 (race): Real published license, SPDX identifier LPL-1.02.
+- Lucent Public License v1.02 (×1): already added to the Inbox earlier in this run: Real published license, SPDX identifier LPL-1.02.
+- Lucida Bitmap Fonts License (×1): not an answer: Unsure it is a standard SPDX or widely published license.
+- MALWARE (×1): not an answer: Not a software license.
+- MIPS License (×1): not an answer: Unsure it is a standard SPDX or widely published license.
+- MIT +no-false-attribs license (×1): **to the Inbox** as MIT +no-false-attribs license (heisenbug): SPDX identifier MIT-no-false-attribs.
+- MIT Click License (×1): **to the Inbox** as MIT Click License (heisenbug): SPDX identifier MIT-Click.
+- MIT Festival Variant (×1): **to the Inbox** as MIT Festival Variant (heisenbug): SPDX identifier MIT-Festival.
+- MIT Khronos (×1): **to the Inbox** as MIT Khronos (heisenbug): SPDX has MIT-Khronos-old, a Khronos MIT variant.
+- MIT License Modern Variant (×1): **to the Inbox** as MIT License Modern Variant (heisenbug): SPDX identifier MIT-Modern-Variant.
+- MIT No Attribution License (×1): **to the Inbox** as MIT No Attribution License (race): SPDX identifier MIT-0.
+- MIT Open Group variant (×1): **to the Inbox** as MIT Open Group variant (heisenbug): SPDX identifier MIT-open-group.
+- MIT Tom Wu Variant (×1): **to the Inbox** as MIT Tom Wu Variant (heisenbug): SPDX identifier MIT-Wu.
+- MIT license / X11 license (×1): **to the Inbox** as MIT License / X11 License (off-by-one): MIT is a standard license, and X11 is a separate SPDX license.
+- MIT testregex Variant (×1): **to the Inbox** as MIT testregex Variant (heisenbug): SPDX identifier MIT-testregex.
+- MIT-STK License (×1): not an answer: Unsure it is a standard SPDX or widely published license.
+- MITRE Collaborative Virtual Workspace License (×1): **to the Inbox** as MITRE Collaborative Virtual Workspace License (heisenbug): SPDX identifier MITRE.
+- MMIXware License (×1): **to the Inbox** as MMIXware License (heisenbug): SPDX identifier MMIXware, from Knuth's MMIX software.
+- MPEG Software Simulation (×1): **to the Inbox** as MPEG Software Simulation (heisenbug): SPDX identifier MPEG-SSG.
+- MVT License 1.1 (×1): not an answer: Unsure it is a standard SPDX or widely published license.
+- Machine readable data files for the SPDX License List (×1): not an answer: A description of SPDX data files, not a license.
+- Mackerras 3-Clause License (×1): **to the Inbox** as Mackerras 3-Clause License (heisenbug): SPDX identifier Mackerras-3-Clause.
+- Maintainers & Developers (×1): not an answer: Not a software license.
+- MakeIndex License (×1): **to the Inbox** as MakeIndex License (heisenbug): SPDX identifier MakeIndex.
+- Manage options (×1): not an answer: Not a software license.
+- Manage services (×1): not an answer: Not a software license.
+- Manage {vendor_count} vendors (×1): not an answer: Not a software license.
+- Mark Adler (×1): not an answer: A person (co-author of zlib), not a license.
+- Martin Birgmeier License (×1): not an answer: Not a license I can confirm as published or in SPDX.
+- Mashup (×1): not an answer: A type of web or media content, not a license.
+- Mashup digital (×1): not an answer: Not a software license.
+- Mathematics (×1): not an answer: A field of study, not a license.
+- Matrix Template Library License (×1): **to the Inbox** as Matrix Template Library License (race): Published license listed in SPDX as MTLL.
+- McPhee Slideshow License (×1): **to the Inbox** as McPhee Slideshow License (heisenbug): Published license listed in SPDX as McPhee-slideshow.
+- Media (×1): not an answer: Not a license.
+- Michigan/Merit Networks License (×1): **to the Inbox** as Michigan/Merit Networks License (race): Established published license from Merit Networks, Michigan.
+- Microsoft (×1): not an answer: A company, not a license.
+- Microsoft Open Specification Promise (×1): not an answer: A patent covenant for specifications, not a software distribution license.
+- Microsoft's Shared Source CLI (×1): **to the Inbox** as Shared Source CLI (SSCLI) License (race): Published Microsoft license for the Shared Source CLI.
+- Minecraft Mod Public License v1.0.1 (×1): not an answer: Cannot confirm it as a published or SPDX-listed license.
+- Minpack License (×1): **to the Inbox** as Minpack License (heisenbug): Published license listed in SPDX as Minpack.
+- MirOS Licence (×1): **to the Inbox** as MirOS Licence (race): Published license listed in SPDX as MirOS.
+- Mission & History (×1): not an answer: Not a license.
+- Modification (×1): not an answer: Not a license.
+- Modified BSD license (×1): the model's name 'BSD-3-Clause' is already in the bank: Common informal name for the BSD 3-Clause license.
+- MongoDB (×1): not an answer: A database product and company, not a license name.
+- Monopolies of knowledge (×1): not an answer: Not a license.
+- More explanation (×1): not an answer: Not a license.
+- Motion Picture Association (×1): not an answer: An organization, not a license.
+- Motosoto License (×1): **to the Inbox** as Motosoto License (heisenbug): Published license listed in SPDX as Motosoto.
+- Motosoto Open Source License (×1): the model's name 'Motosoto License' is **in the Inbox only: still rejected in play**: Same published Motosoto license, listed in SPDX.
+- Movements (×1): not an answer: Not a license.
+- Mozilla Foundation (×1): not an answer: An organization that publishes licenses, not a license itself.
+- Mozilla Public License 1.0 (×1): **to the Inbox** as Mozilla Public License 1.0 (leak): Published MPL version 1.0, listed in SPDX as MPL-1.0.
+- Mozilla Public License 1.1 (×1): **to the Inbox** as Mozilla Public License 1.1 (leak): Published MPL version 1.1, listed in SPDX as MPL-1.1.
+- Mozilla software rebranding (×1): not an answer: A rebranding event, not a license.
+- Mulan Permissive Software License v2 (×1): **to the Inbox** as Mulan Permissive Software License v2 (race): Published permissive license, listed in SPDX as MulanPSL-2.0.
+- Multics License (×1): **to the Inbox** as Multics License (race): Historical open-source license for Multics, listed in SPDX as Multics.
+- Mup License (×1): **to the Inbox** as MUP License (heisenbug): Published license listed in SPDX as MUP.
+- Music piracy (×1): not an answer: A activity, not a license.
+- NASA Open Source Agreement 1.3 (×1): **to the Inbox** as NASA Open Source Agreement 1.3 (race): Published NASA license version 1.3, listed in SPDX as NASA-1.3.
+- NASA Open Source Agreement v1.3 (×1): the model's name 'NASA Open Source Agreement 1.3' is **in the Inbox only: still rejected in play**: Same published NASA license version 1.3, listed in SPDX as NASA-1.3.
+- NAUMEN Public License (×1): **to the Inbox** as NAUMEN Public License (heisenbug): Published license listed in SPDX as Naumen.
+- NCBI Public Domain Notice (×1): **to the Inbox** as NCBI Public Domain Notice (heisenbug): Published public-domain notice listed in SPDX as NCBI-PD.
+- NCL Source Code License (×1): **to the Inbox** as NCL Source Code License (race): Published license listed in SPDX as NCL.
+- NCSA/University of Illinois Open Source License (×1): **to the Inbox** as NCSA/University of Illinois Open Source License (leak): Published permissive license listed in SPDX as NCSA.
+- NICTA Public Software License (×1): **to the Inbox** as NICTA Public Software License (heisenbug): Published license listed in SPDX as NICTA-1.0.
+- NIST Public Domain Notice (×1): **to the Inbox** as NIST Public Domain Notice (race): Published public-domain notice listed in SPDX as NIST-PD.
+- NIST Public Domain Notice TNT variant (×1): **to the Inbox** as NIST Public Domain Notice TNT variant (heisenbug): Published variant listed in SPDX as NIST-PD-TNT.
+- NIST Public Domain Notice with license fallback (×1): **to the Inbox** as NIST Public Domain Notice with license fallback (heisenbug): Published variant listed in SPDX as NIST-PD-fallback.
+- NIST Software License (×1): not an answer: Not a license I can confirm exists in SPDX or as a published license.
+- NRL License (×1): **to the Inbox** as NRL License (heisenbug): Published Naval Research Laboratory license listed in SPDX as NRL.
+- NTIA Public Domain Notice (×1): **to the Inbox** as NTIA Public Domain Notice (heisenbug): Published public-domain notice listed in SPDX as NTIA-PD.
+- NTP No Attribution (×1): **to the Inbox** as NTP No Attribution (heisenbug): Published permissive license listed in SPDX as NTP-0.
+- Nara Institute of Science and Technology License (×1): **to the Inbox** as Nara Institute of Science and Technology License (heisenbug): Published license listed in SPDX as NAIST-2003.
+- Naumen Public License (×1): already added to the Inbox earlier in this run: Published license listed in SPDX as Naumen.
+- Net Boolean Public License v1 (×1): **to the Inbox** as Net Boolean Public License v1 (heisenbug): Published license listed in SPDX as NBPL-1.0.
+- Net-SNMP License (×1): **to the Inbox** as Net-SNMP License (leak): Net-SNMP is an SPDX-listed license used by the Net-SNMP networking project.
+- NetCDF license (×1): **to the Inbox** as NetCDF License (race): The NetCDF license is an SPDX-listed license used by the NetCDF scientific data library.
+- Nethack General Public License (×1): **to the Inbox** as Nethack General Public License (race): The NGPL is an SPDX-listed license originally written for the NetHack roguelike.
+- Netscape (×1): not an answer: Netscape alone is a company name, not a named license; only the Netscape Public License versions are licenses.
+- Netscape Public License v1.0 (×1): **to the Inbox** as Netscape Public License v1.0 (race): The Netscape Public License 1.0 is a published, SPDX-listed license.
+- Netscape Public License v1.1 (×1): **to the Inbox** as Netscape Public License v1.1 (race): The Netscape Public License 1.1 is a published, SPDX-listed license.
+- News (×1): not an answer: News is not a software license.
+- Newsletr License (×1): not an answer: No known license by this name exists; it appears to be a misspelling or invention.
+- No Limit Public License (×1): **to the Inbox** as No Limit Public License (race): The No Limit Public License is an SPDX-listed license (NLPL).
+- No license (×1): not an answer: Having no license is not a named license.
+- Nokia Open Source License Version 1.0a (×1): **to the Inbox** as Nokia Open Source License Version 1.0a (race): The Nokia Open Source License 1.0a is a published license listed in SPDX.
+- Non-Commercial Government Licence (×1): **to the Inbox** as Non-Commercial Government Licence (race): The UK Non-Commercial Government Licence is a published government licence for public sector information.
+- Non-Profit Open Software License 3.0 (×1): **to the Inbox** as Non-Profit Open Software License 3.0 (race): The Non-Profit Open Software License 3.0 is an SPDX-listed license (NPOSL-3.0).
+- Non-Profit Open Software License version 3.0 (×1): the model's name 'Non-Profit Open Software License 3.0' is **in the Inbox only: still rejected in play**: The Non-Profit Open Software License 3.0 is an SPDX-listed license (NPOSL-3.0).
+- Nonfree Documentation Licenses (×1): not an answer: This is a category of licenses, not a single named license.
+- Nonfree Software Licenses (×1): not an answer: This is a category of licenses, not a single named license.
+- Nonprofits & Academia (×1): not an answer: This is not a named software license.
+- Norwegian Licence for Open Government Data (×1): **to the Inbox** as Norwegian Licence for Open Government Data (NLOD) (race): NLOD is a published Norwegian government open data licence.
+- Notebook science (×1): not an answer: This is not a software license.
+- Noweb License (×1): **to the Inbox** as Noweb License (heisenbug): The Noweb license is an SPDX-listed license for the Noweb literate programming tool.
+- Nunit License (×1): **to the Inbox** as NUnit License (heisenbug): The NUnit license is a published license for the NUnit testing framework and is listed in SPDX.
+- OAR License (×1): **to the Inbox** as OAR License (heisenbug): The OAR license is a published license listed in SPDX.
+- OCLC Research Public License 2.0 (×1): **to the Inbox** as OCLC Research Public License 2.0 (heisenbug): The OCLC Research Public License 2.0 is an SPDX-listed license (OCLC-2.0).
+- OFFIS License (×1): **to the Inbox** as OFFIS License (heisenbug): The OFFIS license is an SPDX-listed license from the OFFIS research institute.
+- OGC Software License (×1): **to the Inbox** as OGC Software License (heisenbug): The OGC Software License is a published license from the Open Geospatial Consortium and is listed in SPDX.
+- OHL (×1): not an answer: Unsure it names a specific published software license, so treated as a non-member.
+- OSC License 1.0 (×1): not an answer: No established published license by this name is known.
+- OSET Public License version 2.1 (×1): **to the Inbox** as OSET Public License 2.1 (race): Published license listed in the SPDX license list as OSET-PL-2.1.
+- OSI (×1): not an answer: The Open Source Initiative is an organisation that approves licenses, not a license.
+- OSI Europe Foundation (×1): not an answer: This is an organisation, not a software license.
+- OSSP License (×1): not an answer: Unsure it is an established published software license.
+- OTR Network (×1): not an answer: OTR is a messaging protocol, and this is not a license.
+- OTR Symposium (×1): not an answer: Not a software license.
+- Oculus Rift SDK License (×1): not an answer: A proprietary vendor agreement, and unsure it qualifies as an established published license for distribution.
+- Office suites (×1): not an answer: A category of software, not a license.
+- Old OpenLDAP License (×1): the model's name 'OpenLDAP Public License' is already in the bank: An earlier OpenLDAP Public License version, published and listed in SPDX as OLDAP variants.
+- Old Plan 9 license (×1): **to the Inbox** as Plan 9 License (race): The original Plan 9 from Bell Labs license, a published license distinct from the later one.
+- Old Squeak license (×1): not an answer: Unsure it is a named, established published license.
+- Old license of ksh93 (×1): not an answer: Not a clearly named, established license; unsure.
+- Open (×1): not an answer: Too vague to name a specific license.
+- Open Architecture Network (×1): not an answer: Not a software license.
+- Open CASCADE Technology Public License (×1): **to the Inbox** as Open CASCADE Technology Public License (race): Published license of the OCCT geometry library, listed in SPDX as OCCT-PL.
+- Open Content License (×1): **to the Inbox** as Open Content License (race): Published content license by David Wiley, though it covers content more than software.
+- Open Data Commons Attribution License v1.0 (×1): **to the Inbox** as Open Data Commons Attribution License v1.0 (race): Published license listed in SPDX as ODC-By-1.0.
+- Open Data Commons Open Database License v1.0 (×1): **to the Inbox** as Open Data Commons Open Database License v1.0 (leak): Published license known as ODbL, listed in SPDX as ODbL-1.0.
+- Open Data Commons Public Domain Dedication & License 1.0 (×1): **to the Inbox** as Open Data Commons Public Domain Dedication & License 1.0 (leak): Published license known as PDDL, listed in SPDX as PDDL-1.0.
+- Open Data Indices (×1): not an answer: Not a software license.
+- Open Government Licence (×1): **to the Inbox** as Open Government Licence (leak): Published UK government licence for reuse of public-sector information.
+- Open Government Licence v1.0 (×1): **to the Inbox** as Open Government Licence v1.0 (race): Earlier published version of the UK Open Government Licence.
+- Open Government Licence v2.0 (×1): **to the Inbox** as Open Government Licence v2.0 (race): Published version 2.0 of the UK Open Government Licence.
+- Open Government Licence v3.0 (×1): **to the Inbox** as Open Government Licence v3.0 (race): UK government open licence published by the National Archives, listed in SPDX as OGL-UK-3.0.
+- Open Group Test Suite License (×1): **to the Inbox** as Open Group Test Suite License (heisenbug): Licence used for The Open Group's POSIX test suites, listed in SPDX as OGTSL.
+- Open Knowledge Foundation (×1): not an answer: An organisation, not a software licence.
+- Open LDAP Public License 2.2.2 (×1): **to the Inbox** as OpenLDAP Public License v2.2.2 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.2.2.
+- Open LDAP Public License v1.1 (×1): **to the Inbox** as OpenLDAP Public License v1.1 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-1.1.
+- Open LDAP Public License v1.2 (×1): **to the Inbox** as OpenLDAP Public License v1.2 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-1.2.
+- Open LDAP Public License v1.3 (×1): **to the Inbox** as OpenLDAP Public License v1.3 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-1.3.
+- Open LDAP Public License v1.4 (×1): **to the Inbox** as OpenLDAP Public License v1.4 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-1.4.
+- Open LDAP Public License v2.0 (×1): **to the Inbox** as OpenLDAP Public License v2.0 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.0.
+- Open LDAP Public License v2.0.1 (×1): **to the Inbox** as OpenLDAP Public License v2.0.1 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.0.1.
+- Open LDAP Public License v2.1 (×1): **to the Inbox** as OpenLDAP Public License v2.1 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.1.
+- Open LDAP Public License v2.2 (×1): **to the Inbox** as OpenLDAP Public License v2.2 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.2.
+- Open LDAP Public License v2.2.1 (×1): **to the Inbox** as OpenLDAP Public License v2.2.1 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.2.1.
+- Open LDAP Public License v2.3 (×1): **to the Inbox** as OpenLDAP Public License v2.3 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.3.
+- Open LDAP Public License v2.4 (×1): **to the Inbox** as OpenLDAP Public License v2.4 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.4.
+- Open LDAP Public License v2.5 (×1): **to the Inbox** as OpenLDAP Public License v2.5 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.5.
+- Open LDAP Public License v2.6 (×1): **to the Inbox** as OpenLDAP Public License v2.6 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.6.
+- Open LDAP Public License v2.7 (×1): **to the Inbox** as OpenLDAP Public License v2.7 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.7.
+- Open LDAP Public License v2.8 (×1): **to the Inbox** as OpenLDAP Public License v2.8 (heisenbug): A published OpenLDAP Public License version, listed in SPDX as OLDAP-2.8.
+- Open Logistics Foundation License Version 1.3 (×1): **to the Inbox** as Open Logistics Foundation License v1.3 (heisenbug): Published licence listed in SPDX as OLFL-1.3.
+- Open Logistics Foundation License v1.3 (×1): already added to the Inbox earlier in this run: Published licence listed in SPDX as OLFL-1.3.
+- Open Market License (×1): not an answer: Not confidently a recognised published software licence.
+- Open Policy Alliance (×1): not an answer: An advocacy organisation, not a software licence.
+- Open Public License (×1): **to the Inbox** as Open Public License (heisenbug): Published licence listed in SPDX as OPL-1.0.
+- Open Public License v1.0 (×1): **to the Inbox** as Open Public License v1.0 (heisenbug): Published licence listed in SPDX as OPL-1.0.
+- Open Publication License v1.0 (×1): **to the Inbox** as Open Publication License v1.0 (leak): A published open-content license (SPDX OPL-1.0) that few players would recall.
+- Open Rights Group (×1): not an answer: This is a digital rights advocacy organisation, not a license.
+- Open Software License 1.0 (×1): **to the Inbox** as Open Software License 1.0 (leak): A real software license (SPDX OSL-1.0) from the Open Software License family.
+- Open Software License 1.1 (×1): **to the Inbox** as Open Software License 1.1 (leak): A real software license (SPDX OSL-1.1) from the Open Software License family.
+- Open Software License 2.0 (×1): **to the Inbox** as Open Software License 2.0 (leak): A real software license (SPDX OSL-2.0) from the Open Software License family.
+- Open Software License 2.1 (×1): **to the Inbox** as Open Software License 2.1 (race): A real software license (SPDX OSL-2.1), less widely known than 2.0 or 3.0.
+- Open Software License 3.0 (×1): **to the Inbox** as Open Software License 3.0 (leak): A real software license (SPDX OSL-3.0) from the Open Software License family.
+- Open Software License [ 11 ] (×1): not an answer: The bracketed version number is not a real license version.
+- Open Source (×1): not an answer: This is a general term for licensing and development models, not a specific license.
+- Open Source AI (×1): not an answer: This is a general term, not a license.
+- Open Source AI Fellowship (×1): not an answer: This is a programme, not a license.
+- Open Source AI Salons (×1): not an answer: This is an event series, not a license.
+- Open Source Congress (×1): not an answer: This is a conference, not a license.
+- Open Source Definition (×1): not an answer: This is a set of criteria for open source, not a license.
+- Open Source Ecology (×1): not an answer: This is an organisation, not a license.
+- Open Source Initiative (×1): not an answer: This is an organisation that approves licenses, not a license.
+- Open Source Licensing 101 (×1): not an answer: This is an educational course title, not a license.
+- Open Source Licensing 201 (×1): not an answer: This is an educational course title, not a license.
+- Open Standards Requirement (×1): not an answer: This is a policy requirement, not a license.
+- Open Use of Data Agreement v1.0 (×1): not an answer: This is a data licence rather than a software distribution license.
+- Open Watcom (×1): not an answer: This is a compiler suite; its license is the Watcom Public License, not 'Open Watcom'.
+- Open Web Foundation (×1): not an answer: This is an organisation, though it publishes licenses.
+- Open Web movement (×1): not an answer: This is a movement, not a license.
+- Open Weights (×1): not an answer: This is an AI model term, not a license.
+- Open collaboration (×1): not an answer: This is a general concept, not a license.
+- Open communication (×1): not an answer: Not a named software license; it's a general phrase.
+- Open content (×1): not an answer: Open Content licenses cover content, not software distribution.
+- Open education (×1): not an answer: A movement or concept, not a named software license.
+- Open education educational resources (×1): not an answer: A descriptive phrase, not a named software license.
+- Open educational resources (×1): not an answer: An educational concept, not a software license.
+- Open gaming (×1): not an answer: The Open Gaming License covers tabletop game content, not software, and this guess is not its name.
+- Open government (×1): not an answer: Open Government Licence covers government information, not software.
+- Open innovation (×1): not an answer: A business concept, not a software license.
+- Open knowledge (×1): not an answer: An organisation and movement name, not a software license.
+- Open knowledge Content (×1): not an answer: Not a named software license.
+- Open music model (×1): not an answer: Not a named software license.
+- Open patent (×1): not an answer: A patent-sharing concept, not a software license.
+- Open publishing (×1): not an answer: A publishing concept, not a software license.
+- Open science (×1): not an answer: A research movement, not a software license.
+- Open science Access (×1): not an answer: Not a named software license.
+- Open science movement (×1): not an answer: A movement, not a software license.
+- Open source (×1): not an answer: A general term for licensing models, not a single named license.
+- Open source hardware (×1): not an answer: A hardware concept; the related licenses are named differently, such as CERN-OHL.
+- Open standard (×1): not an answer: A standards concept, not a software license.
+- Open weights (×1): not an answer: Refers to AI model weights, not a named software license.
+- Open-core model (×1): not an answer: A business model, not a software license.
+- Open-design movement (×1): not an answer: A movement, not a software license.
+- Open-design movement Robotics (×1): not an answer: Not a named software license.
+- Open-source architecture (×1): not an answer: A design concept, not a software license.
+- Open-source governance (×1): not an answer: A governance concept, not a software license.
+- Open-source hardware (×1): not an answer: A general concept, not a named license.
+- Open-source journalism (×1): not an answer: Not a software license at all.
+- Open-source license (×1): not an answer: A generic category, not a specific named license.
+- Open-source software (×1): not an answer: A category of software, not a license name.
+- Open-source software development (×1): not an answer: A development practice, not a license.
+- Open-source software movement (×1): not an answer: A social movement, not a license.
+- Open-source-software movement (×1): not an answer: A social movement, not a license.
+- OpenCores (×1): not an answer: An open-hardware community site, not a named license I can confirm.
+- OpenLDAP License (×1): the model's name 'OpenLDAP Public License' is already in the bank: Published license for OpenLDAP, listed in SPDX as OLDAP-2.8.
+- OpenLDAP Public License Version 2.8 (×1): **to the Inbox** as OpenLDAP Public License Version 2.8 (race): Exact published version of the OpenLDAP license, SPDX identifier OLDAP-2.8.
+- OpenMDW License Agreement v1.0 (×1): **to the Inbox** as OpenMDW License Agreement v1.0 (heisenbug): Published Linux Foundation license for open model, data and weights, v1.0.
+- OpenPBS v2.3 Software License (×1): **to the Inbox** as OpenPBS v2.3 Software License (heisenbug): Published OpenPBS license, listed in SPDX as OpenPBS-2.3.
+- OpenVision License (×1): **to the Inbox** as OpenVision License (heisenbug): Published permissive license listed in SPDX as OpenVision.
+- OpenWetWare (×1): not an answer: A biology wiki, not a license.
+- Openmod Initiative (×1): not an answer: An organization, not a license.
+- Openness (×1): not an answer: An abstract concept, not a license.
+- Operating systems (×1): not an answer: A category of software, not a license.
+- Organisations (×1): not an answer: A generic term, not a license.
+- Organization for Transformative Works (×1): not an answer: A nonprofit organization, not a license.
+- Organizations (×1): not an answer: A generic term, not a license.
+- Original BSD license (×1): **to the Inbox** as Original BSD License (npe): The 4-clause BSD license, listed in SPDX as BSD-4-Clause.
+- Orphan works (×1): not an answer: A copyright concept, not a license.
+- Other/Miscellaneous (×1): not an answer: A catch-all label, not a license.
+- Outline (×1): not an answer: A wiki application, not a license.
+- PADL License (×1): **to the Inbox** as PADL License (heisenbug): Published PADL license, listed in SPDX as PADL.
+- PHP License 3.0 (×1): **to the Inbox** as PHP License 3.0 (leak): A real published license listed in SPDX as PHP-3.0, though fairly obscure outside open-source circles.
+- PHP License 3.01 (×1): **to the Inbox** as PHP License 3.01 (leak): A real published license version listed in SPDX as PHP-3.01.
+- PHP License [ 41 ] (×1): not an answer: Not a recognised license name; the bracketed number is not a version.
+- PHP License v3.0 (×1): **to the Inbox** as PHP License v3.0 (leak): The same real PHP License 3.0, with a 'v' prefix.
+- PHP License v3.01 (×1): **to the Inbox** as PHP License v3.01 (leak): The same real PHP License 3.01, with a 'v' prefix.
+- PLOS (×1): not an answer: Public Library of Science is a publisher, not a software license.
+- PNG Reference Library version 2 (×1): **to the Inbox** as PNG Reference Library version 2 (heisenbug): The libpng license, listed in SPDX as libpng-2.0 under this name.
+- Pamela Samuelson (×1): not an answer: A legal scholar, not a license.
+- ParaType Free Font Licensing Agreement v1.3 (×1): **to the Inbox** as ParaType Free Font Licensing Agreement v1.3 (heisenbug): A real published font licence from ParaType, though very rarely known.
+- Participatory culture (×1): not an answer: A sociological concept, not a license.
+- Participatory media (×1): not an answer: A general concept, not a license.
+- Patents (×1): not an answer: A category of intellectual property, not a named license.
+- Patents biological (×1): not an answer: A topic in patent law, not a named license.
+- Peer Production License (×1): **to the Inbox** as Peer Production License (race): A real published license for peer-production works, rarely named by players.
+- Peer review (×1): not an answer: A process in academic publishing, not a license.
+- Peer-Production License (×1): already added to the Inbox earlier in this run: The same real Peer Production License, with a hyphen.
+- People (×1): not an answer: Too generic to be a license.
+- Permissive (×1): not an answer: A general category of license, not a named one.
+- Permissive software license (×1): not an answer: A general category of license, not a named one.
+- Personal Public License Version 3a (×1): not an answer: I cannot confirm this as a real named license.
+- Peter Murray-Rust (×1): not an answer: A person, not a license.
+- Peter Suber (×1): not an answer: A person, not a license.
+- Peter Sunde (×1): not an answer: A person, not a license.
+- Phorum License (×1): not an answer: I cannot confirm a published license with this name.
+- Piratbyrån (×1): not an answer: A Swedish pirate-advocacy group, not a license.
+- Pirate Party (×1): not an answer: A political party, not a software license.
+- Pixar License (×1): not an answer: No established published Pixar license is known to me.
+- Plexus Classworlds License (×1): **to the Inbox** as Plexus Classworlds License (heisenbug): A real SPDX license identifier (Plexus) for the Classworlds project.
+- Policy & Standards (×1): not an answer: A generic category label, not a license.
+- Policymakers & Government (×1): not an answer: A generic category label, not a license.
+- Politics and governance (×1): not an answer: A topic, not a software license.
+- PolyForm Noncommercial License 1.0.0 (×1): **to the Inbox** as PolyForm Noncommercial License 1.0.0 (leak): A real published license, listed in SPDX as PolyForm-Noncommercial-1.0.0.
+- PolyForm Small Business License 1.0.0 (×1): **to the Inbox** as PolyForm Small Business License 1.0.0 (race): A real published license, listed in SPDX as PolyForm-Small-Business-1.0.0.
+- Popular / Strong Community (×1): not an answer: Not a software license.
+- Portal (×1): not an answer: Not a software license; it's a game or a generic term.
+- Portal Category (×1): not an answer: A generic category label, not a license.
+- Poul-Henning Kamp (×1): not an answer: A person, not a license.
+- Press Mentions (×1): not an answer: Not a software license.
+- Prizes instead of patents (×1): not an answer: A proposed policy idea, not a named license.
+- Prizes instead of patents contests (×1): not an answer: A proposed policy idea, not a named license.
+- Pro-copyleft (×1): not an answer: A stance or movement, not a named license.
+- Pro-copyright (×1): not an answer: A stance, not a named license.
+- Process (×1): not an answer: Not a software license.
+- Products (×1): not an answer: A generic category label, not a license.
+- Projects and movements (×1): not an answer: A generic category label, not a license.
+- Proprietary device drivers (×1): not an answer: A category of software, not a named license.
+- Proprietary firmware (×1): not an answer: A category of software, not a named license.
+- Proprietary software (×1): not an answer: A category of software, not a named license.
+- Proudly powered by WordPress (×1): not an answer: A website footer phrase, not a license.
+- Public Domain (×1): not an answer: A status of dedication rather than a single named license.
+- Public Knowledge (×1): not an answer: An advocacy organization, not a license.
+- Public domain (×1): not an answer: A copyright status rather than a named license.
+- Python (×1): not an answer: The programming language, not a license name.
+- Python License (×1): **to the Inbox** as Python License (npe): Common informal name for the Python family of licenses, including the 2.x series.
+- Python License 2.0 (×1): already added to the Inbox earlier in this run: SPDX identifier Python-2.0, also known as the PSF license.
+- Python License 2.0.1 (×1): **to the Inbox** as Python License 2.0.1 (race): SPDX identifier Python-2.0.1, a point release of the Python license.
+- Python Software Foundation License 2.0 (×1): **to the Inbox** as Python Software Foundation License 2.0 (leak): SPDX identifier PSF-2.0 for the Python Software Foundation license.
+- Python Software Foundation License 2.0.1 (×1): the model's name 'Python License 2.0.1' is **in the Inbox only: still rejected in play**: The 2.0.1 Python license, listed in SPDX as Python-2.0.1.
+- Python ldap License (×1): not an answer: python-ldap uses a Python-style notice, not a separately named published license.
+- Q Public License 1.0 (×1): **to the Inbox** as Q Public License 1.0 (leak): SPDX identifier QPL-1.0 from Trolltech.
+- Qhull License (×1): **to the Inbox** as Qhull License (heisenbug): The named license of the Qhull geometry library.
+- RSA Message-Digest License (×1): **to the Inbox** as RSA Message-Digest License (heisenbug): SPDX identifier RSA-MD for the RSA MD2/MD4/MD5 reference license.
+- Rdisc License (×1): **to the Inbox** as Rdisc License (heisenbug): SPDX identifier Rdisc for the router discovery daemon license.
+- Read more (×1): not an answer: A UI phrase, not a license.
+- Read more about these purposes (×1): not an answer: A UI phrase, not a license.
+- RealNetworks (×1): not an answer: A company name, not a license.
+- RealNetworks Public Source License Version 1.0 (×1): **to the Inbox** as RealNetworks Public Source License v1.0 (race): SPDX identifier RPSL-1.0.
+- RealNetworks Public Source License v1.0 (×1): already added to the Inbox earlier in this run: SPDX identifier RPSL-1.0.
+- Reciprocal Public License 1.1 (×1): **to the Inbox** as Reciprocal Public License 1.1 (heisenbug): SPDX identifier RPL-1.1.
+- Reciprocal Public License 1.5 (×1): **to the Inbox** as Reciprocal Public License 1.5 (heisenbug): SPDX identifier RPL-1.5.
+- Recording Industry Association of America (×1): not an answer: A trade organization, not a license.
+- Red Hat eCos Public License v1.1 (×1): **to the Inbox** as Red Hat eCos Public License v1.1 (heisenbug): SPDX identifier RHeCos-1.1.
+- Redundant with more popular (×1): not an answer: A rejection note, not a license.
+- Regents of the University of California (×1): not an answer: A copyright holder named in BSD-style notices, not a license name.
+- Related topics (×1): not an answer: A UI phrase, not a license.
+- Research (×1): not an answer: Not a named software license.
+- Research & Education (×1): not an answer: Not a recognised named software license.
+- Research and science (×1): not an answer: Not a recognised named software license.
+- Responsible AI END USER LICENSE AGREEMENT (×1): not an answer: Generic phrasing, not a recognised named license in the RAIL family.
+- Responsible AI Licenses (×1): not an answer: Names the RAIL family of licenses, not one specific license.
+- Responsible AI SOURCE CODE License (×1): **to the Inbox** as Responsible AI Source Code License (RAIL-S) (heisenbug): A published RAIL license variant for source code.
+- Revised BSD license (×1): the model's name 'BSD-3-Clause' is already in the bank: The common name for the three-clause BSD license, listed in SPDX.
+- Revolution OS (×1): not an answer: A documentary film about Linux and open source, not a license.
+- RiP! (×1): not an answer: Title of a documentary film, not a recognised software license.
+- Richard Stallman (×1): not an answer: A person, not a license.
+- Richard Stallman discusses this (×1): not an answer: Not a license name.
+- Rick Falkvinge (×1): not an answer: A person, not a license.
+- Robotics (×1): not an answer: A field of study, not a license.
+- Routing (×1): not an answer: A networking concept, not a license.
+- Ruby pty extension license (×1): **to the Inbox** as Ruby-pty (heisenbug): A named license for Ruby's pty extension, listed in SPDX.
+- SCEA Shared Source License (×1): the model's name 'SCEA' is already in the bank: Sony Computer Entertainment America's published shared source license, listed in SPDX.
+- SCO/Linux controversies (×1): not an answer: A historical dispute, not a license.
+- SGI Free Software License B v1.0 (×1): the model's name 'SGI-B-1.0' is already in the bank: Silicon Graphics' published Free Software License B version 1.0, listed in SPDX.
+- SGI Free Software License B v1.1 (×1): the model's name 'SGI-B-1.1' is already in the bank: Silicon Graphics' published Free Software License B version 1.1, listed in SPDX.
+- SGI Free Software License B v2.0 (×1): the model's name 'SGI-B-2.0' is already in the bank: Silicon Graphics' published Free Software License B version 2.0, listed in SPDX.
+- SGI OpenGL License (×1): the model's name 'SGI-OpenGL' is already in the bank: Silicon Graphics' published OpenGL sample code license, listed in SPDX.
+- SGMLUG Parser Materials License (×1): **to the Inbox** as SGMLUG-PML (heisenbug): A published permissive license for SGML parser materials, listed in SPDX.
+- SGP4 Permission Notice (×1): the model's name 'SGP4' is already in the bank: The permission notice for SGP4 orbital propagation code, listed in SPDX.
+- SHOP (×1): not an answer: Not a recognised software license.
+- SIL Open Font License 1.0 (×1): the model's name 'OFL-1.0' is already in the bank: The SIL Open Font License version 1.0, listed in SPDX; it is a font license rather than a software license.
+- SIL Open Font License 1.0 with Reserved Font Name (×1): **to the Inbox** as SIL Open Font License 1.0 with Reserved Font Name (heisenbug): SPDX identifier OFL-1.0-RFN, a published variant of the SIL OFL.
+- SIL Open Font License 1.0 with no Reserved Font Name (×1): **to the Inbox** as SIL Open Font License 1.0 with no Reserved Font Name (heisenbug): SPDX identifier OFL-1.0-no-RFN, a published variant of the SIL OFL.
+- SIL Open Font License 1.1 (×1): **to the Inbox** as SIL Open Font License 1.1 (leak): SPDX identifier OFL-1.1, the widely used font license.
+- SIL Open Font License 1.1 with Reserved Font Name (×1): **to the Inbox** as SIL Open Font License 1.1 with Reserved Font Name (heisenbug): SPDX identifier OFL-1.1-RFN, a published variant of the SIL OFL 1.1.
+- SIL Open Font License 1.1 with no Reserved Font Name (×1): **to the Inbox** as SIL Open Font License 1.1 with no Reserved Font Name (heisenbug): SPDX identifier OFL-1.1-no-RFN, a published variant of the SIL OFL 1.1.
+- SITEMAP (×1): not an answer: Not a software license; it is a website file format.
+- SL License (×1): not an answer: No established license by this name that I can identify.
+- SMAIL General Public License (×1): **to the Inbox** as SMAIL General Public License (heisenbug): SPDX identifier SMAIL-GPL, a published license.
+- SNIA Public License 1.1 (×1): **to the Inbox** as SNIA Public License 1.1 (heisenbug): SPDX identifier SNIA, a published license.
+- SOFA Software License (×1): not an answer: No established license by this name that I can identify.
+- SPARC (×1): not an answer: A processor architecture, not a license.
+- SPDX identifier (×1): not an answer: A naming scheme for licenses, not a license itself.
+- SSH OpenSSH license (×1): **to the Inbox** as OpenSSH license (race): SPDX identifier OpenSSH, the license used by OpenSSH.
+- SSH short notice (×1): **to the Inbox** as SSH short notice (heisenbug): SPDX identifier SSH-short, a published license.
+- SSLeay License (×1): **to the Inbox** as SSLeay License (race): Published license by Eric Young for SSLeay, with an SPDX entry (SSLeay-standalone).
+- Sam Hocevar (×1): not an answer: A person, the author of the WTFPL, not a license.
+- Sax Public Domain Notice (×1): **to the Inbox** as Sax Public Domain Notice (heisenbug): SPDX identifier SAX-PD, a published notice.
+- Sax Public Domain Notice 2.0 (×1): **to the Inbox** as Sax Public Domain Notice 2.0 (heisenbug): SPDX identifier SAX-PD-2.0, a published notice.
+- Saxpath License (×1): **to the Inbox** as Saxpath License (heisenbug): SPDX identifier Saxpath, a published license.
+- Scheme Language Report License (×1): not an answer: No established license by this name that I can identify.
+- Scheme Widget Library (×1): **to the Inbox** as Scheme Widget Library (heisenbug): SPDX identifier SWL, the Scheme Widget Library license.
+- Sci-Hub (×1): not an answer: A website, not a software license.
+- Science data (×1): not an answer: Not a software license.
+- Scilab license (×1): not an answer: No established Scilab-specific license that I can identify.
+- Scratch 1.4 license (×1): not an answer: No established published license by this name that I can identify.
+- Secure Messaging Protocol Public License (×1): not an answer: No published license by this name is known.
+- See that entry (×1): not an answer: A UI phrase, not a license.
+- Sendmail License (×1): **to the Inbox** as Sendmail License (race): A named license from the Sendmail mail software, listed in SPDX as Sendmail.
+- Sendmail License 8.23 (×1): the model's name 'Sendmail-8.23' is already in the bank: The SPDX identifier for the Sendmail 8.23 license.
+- Sendmail Open Source License v1.1 (×1): **to the Inbox** as Sendmail Open Source License v1.1 (heisenbug): A published license from Sendmail Inc. for its open-source releases.
+- Set language (×1): not an answer: A UI phrase, not a license.
+- Shadow library (×1): not an answer: A term for pirated document archives, not a license.
+- Share-alike (×1): not an answer: A generic Creative Commons clause, not a named license.
+- Shared Source Initiative (×1): not an answer: A Microsoft program name, not a license itself.
+- Sharing economy (×1): not an answer: An economic concept, not a license.
+- Sharism (×1): not an answer: A movement/ideology, not a license.
+- Simple Machines License (×1): not an answer: Unsure whether this exact name is a published license; the known one is the Simple Machines Free License.
+- Simple Public License 2.0 (×1): **to the Inbox** as Simple Public License 2.0 (race): An OSI-approved license listed in SPDX as SimPL-2.0.
+- Simplified BSD license (×1): **to the Inbox** as Simplified BSD License (npe): The common name for the 2-clause BSD license, SPDX BSD-2-Clause.
+- Site navigation (×1): not an answer: A web UI phrase, not a license.
+- Skip to main text (×1): not an answer: A web UI phrase, not a license.
+- Sleepycat Software (×1): the model's name 'Sleepycat License' is already in the bank: The Sleepycat License, named after the company behind Berkeley DB, is a real published license.
+- Software Licenses (×1): not an answer: A generic category, not a named license.
+- Software Licenses GPL-Compatible Free Software Licenses (×1): not an answer: A FSF web page title, not a license.
+- Software Package Data Exchange (×1): not an answer: SPDX is a standard for license metadata, not a license.
+- Software packages (×1): not an answer: A generic term, not a license.
+- Software patents (×1): not an answer: A legal concept, not a license.
+- Software security (×1): not an answer: A general topic, not a license.
+- Solderpad Hardware License v0.5 (×1): **to the Inbox** as Solderpad Hardware License v0.5 (heisenbug): A published hardware license from Solderpad, the predecessor of the SHL-0.51 and later versions.
+- Some versions of the license require you to provide support (×1): not an answer: A sentence fragment, not a license name.
+- Sound recording copyright (×1): not an answer: A copyright category for audio recordings, not a named software license.
+- Soundex License (×1): not an answer: Soundex is a phonetic algorithm, and no software license by this name is known.
+- Source First License (×1): not an answer: No SPDX or published software license by this name is known.
+- Source-available software (×1): not an answer: A generic category of licensing, not a named license.
+- Special Purpose (×1): not an answer: Not a license name.
+- Spencer License 86 (×1): **to the Inbox** as Spencer License 86 (heisenbug): Henry Spencer's 1986 license, SPDX identifier Spencer-86.
+- Spencer License 94 (×1): **to the Inbox** as Spencer License 94 (heisenbug): Henry Spencer's 1994 license, SPDX identifier Spencer-94.
+- Spencer License 99 (×1): **to the Inbox** as Spencer License 99 (heisenbug): Henry Spencer's 1999 license, SPDX identifier Spencer-99.
+- Standard ML of New Jersey Copyright License (×1): **to the Inbox** as Standard ML of New Jersey License (heisenbug): The SML/NJ license, SPDX identifier SMLNJ.
+- Standard ML of New Jersey License (×1): already added to the Inbox earlier in this run: The SML/NJ license, SPDX identifier SMLNJ.
+- Steal This Film (×1): not an answer: A film, not a software license.
+- Students for Free Culture (×1): not an answer: An advocacy organization, not a license.
+- SugarCRM Public License v1.1.3 (×1): **to the Inbox** as SugarCRM Public License v1.1.3 (heisenbug): Published SugarCRM license, SPDX identifier SugarCRM-1.1.3.
+- Sun Community Source License (×1): **to the Inbox** as Sun Community Source License (race): Published Sun Microsystems source license (SCSL).
+- Sun Industry Standards Source License 1.1 (×1): **to the Inbox** as Sun Industry Standards Source License v1.1 (heisenbug): Published Sun license, SPDX identifier SISSL.
+- Sun Industry Standards Source License v1.1 (×1): already added to the Inbox earlier in this run: Published Sun license, SPDX identifier SISSL.
+- Sun Industry Standards Source License v1.2 (×1): **to the Inbox** as Sun Industry Standards Source License v1.2 (heisenbug): Published Sun license, SPDX identifier SISSL-1.2.
+- Sun Microsystems (×1): not an answer: A company, not a license.
+- Sun PPP License (×1): **to the Inbox** as Sun PPP License (heisenbug): Sun's PPP license, SPDX identifier Sun-PPP.
+- Sun Public License v1.0 (×1): **to the Inbox** as Sun Public License v1.0 (race): Published Sun license, SPDX identifier SPL-1.0.
+- SunPro License (×1): **to the Inbox** as SunPro License (heisenbug): SunPro license, SPDX identifier SunPro.
+- Sustainable Use License v1.0 (×1): **to the Inbox** as Sustainable Use License v1.0 (heisenbug): Published source-available license, used by n8n and others.
+- Sybase Open Watcom Public License 1.0 (×1): **to the Inbox** as Sybase Open Watcom Public License 1.0 (heisenbug): Published license, SPDX identifier Watcom-1.0.
+- Sybase Open Watcom Public License version 1.0 (×1): the model's name 'Sybase Open Watcom Public License 1.0' is **in the Inbox only: still rejected in play**: Published license, SPDX identifier Watcom-1.0.
+- Symlinks License (×1): **to the Inbox** as Symlinks License (heisenbug): Named license, SPDX identifier Symlinks.
+- SystemC “Open Source” License (×1): **to the Inbox** as SystemC Open Source License (race): Accellera's published open-source license for the SystemC C++ modelling library.
+- TAPR Open Hardware License v1.0 (×1): **to the Inbox** as TAPR Open Hardware License v1.0 (leak): Published by the Tucson Amateur Packet Radio group for open hardware designs; listed in SPDX as TAPR-OHL-1.0.
+- TCP Wrappers License (×1): **to the Inbox** as TCP Wrappers License (race): Permissive license of Wietse Venema's TCP Wrappers access-control daemon wrapper; listed in SPDX as TCP-wrappers.
+- THOR Public License 1.0 (×1): not an answer: Unsure whether this is a published, established license.
+- TM (×1): not an answer: Not a license name; it is a trademark symbol or abbreviation.
+- TMate Open Source License (×1): **to the Inbox** as TMate Open Source License (race): License of the SVNKit Subversion library from TMate Software; listed in SPDX as TMate-OSL.
+- TORQUE v2.5+ Software License v1.1 (×1): **to the Inbox** as TORQUE v2.5+ Software License v1.1 (race): Licence of the TORQUE resource manager; listed in SPDX as TORQUE-1.1.
+- TPB AFK (×1): not an answer: A joke licence from The Pirate Bay, not an established licence for distributing software.
+- TTYP0 License (×1): **to the Inbox** as TTYP0 License (race): License for the TTYP0 terminal font; listed in SPDX as TTYP0.
+- Taiwan Open Government Data License (×1): **to the Inbox** as Taiwan Open Government Data License (race): Taiwan government's published open-data licence; listed in SPDX as OGDL-Taiwan-1.0.
+- Team (×1): not an answer: Not a licence; a generic word for a group of people.
+- Technische Universitaet Berlin License 1.0 (×1): **to the Inbox** as Technische Universität Berlin License 1.0 (race): Published licence of TU Berlin; listed in SPDX as TU-Berlin-1.0.
+- Technische Universitaet Berlin License 2.0 (×1): **to the Inbox** as Technische Universität Berlin License 2.0 (race): Published licence of TU Berlin; listed in SPDX as TU-Berlin-2.0.
+- TekHVC License (×1): **to the Inbox** as TekHVC License (race): Tektronix's permissive licence for its HVC software; listed in SPDX as TekHVC.
+- Television (×1): not an answer: Not a licence; it is a device or medium.
+- TermReadKey License (×1): **to the Inbox** as TermReadKey License (race): Licence of the Perl TermReadKey terminal module; listed in SPDX as TermReadKey.
+- Text-Tabs+Wrap License (×1): **to the Inbox** as Text-Tabs+Wrap License (race): Licence of the Perl Text::Tabs+Wrap module; listed in SPDX as Text-Tabs+Wrap.
+- The 2-Clause BSD License (×1): **to the Inbox** as BSD 2-Clause License (npe): The standard simplified BSD licence, widely known as BSD-2-Clause.
+- The 3-Clause BSD License (×1): **to the Inbox** as BSD 3-Clause License (npe): The standard New BSD licence, widely known as BSD-3-Clause.
+- The Anarchist Library (×1): not an answer: A collection of texts, not a software licence.
+- The CNRI portion of the multi-part Python License (×1): the model's name 'CNRI Python License' is already in the bank: The CNRI licence portion of Python's historical multi-part licence; listed in SPDX as CNRI-Python.
+- The Cathedral and the Bazaar (×1): not an answer: An essay by Eric S. Raymond, not a licence.
+- The Clear BSD License (×1): **to the Inbox** as Clear BSD License (race): BSD-3-Clause variant with no patent grant; listed in SPDX as BSD-3-Clause-Clear.
+- The European Union Public License (×1): the model's name 'European Union Public License' is **in the Inbox only: still rejected in play**: EU-published copyleft licence, listed in SPDX as EUPL-1.2 and earlier versions.
+- The Free Software Definition (×1): not an answer: A GNU essay defining free software, not a licence.
+- The FreeBSD project (×1): not an answer: It names a project, not a license; the FreeBSD License is a separate thing.
+- The Hippocratic License 1.1 (×1): **to the Inbox** as Hippocratic License 1.1 (race): A published ethical-use license listed in SPDX as Hippocratic-2.1 with earlier versions.
+- The Internet's Own Boy (×1): not an answer: It is a documentary about Aaron Swartz, not a license.
+- The JSON License (×1): the model's name 'JSON License' is already in the bank: A published license with the 'Good, not Evil' clause, listed in SPDX as JSON.
+- The MIT License (×1): the model's name 'MIT License' is already in the bank: The most widely used permissive open-source license.
+- The MirOS Licence (×1): **to the Inbox** as MirOS License (heisenbug): A published permissive license listed in SPDX as MirOS.
+- The Nethack General Public License (×1): the model's name 'NetHack General Public License' is **in the Inbox only: still rejected in play**: The license for the NetHack roguelike, listed in SPDX as NGPL.
+- The OCLC Research Public License 2.0 License (×1): the model's name 'OCLC Research Public License 2.0' is **in the Inbox only: still rejected in play**: A published license listed in SPDX as OCLC-2.0.
+- The Open Software License 3.0 (×1): the model's name 'Open Software License 3.0' is **in the Inbox only: still rejected in play**: A published copyleft license listed in SPDX as OSL-3.0.
+- The Open Source Definition (×1): not an answer: It is OSI's definition of open source, not a license.
+- The Parity Public License 6.0.0 (×1): **to the Inbox** as Parity Public License 6.0.0 (heisenbug): A published license listed in SPDX as Parity-6.0.0.
+- The Parity Public License 7.0.0 (×1): **to the Inbox** as Parity Public License 7.0.0 (heisenbug): A published later version of the Parity Public License, listed in SPDX as Parity-7.0.0.
+- The Pirate Bay (×1): not an answer: It is a torrent website, not a license.
+- The PostgreSQL License (×1): the model's name 'PostgreSQL License' is already in the bank: A permissive license used by PostgreSQL, listed in SPDX as PostgreSQL.
+- The Q Public License Version (×1): not an answer: The version number is missing, so the intended license cannot be identified with certainty.
+- The Ricoh Source Code Public License (×1): the model's name 'Ricoh Source Code Public License' is already in the bank: A published license listed in SPDX as RSCPL.
+- The Sleepycat License (×1): the model's name 'Sleepycat License' is already in the bank: The Berkeley DB license, listed in SPDX as Sleepycat.
+- The Sybase Open Source Licence (×1): not an answer: I cannot confirm a published license by this exact name; Sybase's known license is the Open Watcom Public License.
+- The Universal Permissive License Version 1.0 (×1): **to the Inbox** as Universal Permissive License 1.0 (race): A published permissive license listed in SPDX as UPL-1.0.
+- The University of Illinois/NCSA Open Source License (×1): the model's name 'University of Illinois/NCSA Open Source License' is already in the bank: A published permissive license listed in SPDX as NCSA.
+- The Vovida Software License v. 1.0 (×1): **to the Inbox** as Vovida Software License 1.0 (heisenbug): A published license listed in SPDX as VSL-1.0.
+- The W3C® Software and Document license (×1): **to the Inbox** as W3C Software and Document License (race): The W3C license, listed in SPDX under the W3C identifier.
+- The X.Net (×1): **to the Inbox** as X.Net License (heisenbug): A published permissive license listed in SPDX as Xnet.
+- The wxWindows Library Licence (×1): **to the Inbox** as wxWindows Library Licence (race): A published library license, referenced in SPDX through the WxWindows-exception identifier.
+- The zlib/libpng License (×1): **to the Inbox** as zlib/libpng License (leak): A permissive license used by zlib and libpng, listed in SPDX as Zlib.
+- ThirdEye License (×1): not an answer: I cannot identify this as an established or SPDX-listed software license.
+- Tim Berners-Lee (×1): not an answer: This is a person, not a software license.
+- Time::ParseDate License (×1): not an answer: The Time::ParseDate module uses Perl's terms, not a separately named license I can confirm.
+- Timeline (×1): not an answer: This is not a software license.
+- Tivoization (×1): not an answer: This is a term for a practice, not a license.
+- Tools (×1): not an answer: This is not a software license.
+- Transitive Grace Period Public Licence 1.0 (×1): **to the Inbox** as Transitive Grace Period Public Licence 1.0 (heisenbug): It is a published copyleft license listed in SPDX as TGPPL-1.0.
+- Trolltech (×1): not an answer: This is a company, not a license.
+- Truecrypt license 3.0 (×1): **to the Inbox** as TrueCrypt License 3.0 (race): It is the published license for TrueCrypt 3.0, a named and established license.
+- Trusster Open Source License (×1): not an answer: I am unsure this license is established or published.
+- Trusted Computing (×1): not an answer: This is a computing concept, not a license.
+- TrustedQSL License (×1): not an answer: I am unsure this is a published or SPDX-listed license.
+- Types and standards (×1): not an answer: This is not a software license.
+- UCAR License (×1): not an answer: I am unsure this is an established or SPDX-listed license.
+- UNICODE LICENSE V3 (×1): **to the Inbox** as Unicode License v3 (race): It is the Unicode License v3, listed in SPDX as Unicode-3.0.
+- Ubuntu Font Licence v1.0 (×1): **to the Inbox** as Ubuntu Font Licence 1.0 (leak): It is the published Ubuntu font license, listed in SPDX as Ubuntu-font-1.0.
+- UnRAR License (×1): **to the Inbox** as UnRAR License (race): It is the published UnRAR license, listed in SPDX as unRAR-restriction.
+- Unicode (×1): not an answer: This is a character standard, not a license.
+- Unicode License Agreement (×1): **to the Inbox** as Unicode License Agreement (race): It is a published Unicode license agreement for data files and software.
+- Unicode License v3 (×1): already added to the Inbox earlier in this run: It is the Unicode License v3, listed in SPDX as Unicode-3.0.
+- Unicode Terms of Use (×1): not an answer: This is a legal notice for Unicode materials, not a distinct software license.
+- United Kingdom Open Parliament Licence v3.0 (×1): **to the Inbox** as United Kingdom Open Parliament Licence v3.0 (race): It is a published UK government licence, the Open Parliament Licence v3.0.
+- Universal Permissive License v1.0 (×1): **to the Inbox** as Universal Permissive License v1.0 (leak): It is a published permissive license, listed in SPDX as UPL-1.0.
+- University of Utah Research Foundation Public License (×1): not an answer: I am unsure this is an established or SPDX-listed license.
+- UnixCrypt License (×1): **to the Inbox** as UnixCrypt License (heisenbug): It is a published license for the UnixCrypt code, listed in SPDX as UnixCrypt.
+- Upstream Compatibility License v1.0 (×1): **to the Inbox** as Upstream Compatibility License v1.0 (race): Published license with the SPDX identifier UCL-1.0.
+- Use is allowed only with their product (×1): not an answer: A description of license terms, not a named license.
+- Utah Raster Toolkit Run Length Encoded License (×1): **to the Inbox** as Utah Raster Toolkit Run Length Encoded License (heisenbug): Published license listed in SPDX as URT-RLE.
+- VOSTROM Public License for Open Source (×1): **to the Inbox** as VOSTROM Public License for Open Source (heisenbug): Published license listed in SPDX as VOSTROM.
+- Version 2.0 of the APSL (×1): the model's name 'Apple Public Source License 2.0' is already in the bank: Apple's published open-source license, listed in SPDX as APSL-2.0.
+- Version 2.0 of the Zope Public License (×1): **to the Inbox** as Zope Public License 2.0 (race): Published license listed in SPDX as ZPL-2.0.
+- Video games (×1): not an answer: Not a software license.
+- Video on demand (×1): not an answer: Not a software license.
+- View All Licenses (×1): not an answer: A UI label, not a license.
+- View preferences (×1): not an answer: A UI label, not a license.
+- Vixie Cron License (×1): **to the Inbox** as Vixie Cron License (race): Established permissive license published with Vixie's cron implementation.
+- Voluntarily retired (×1): not an answer: Not a software license.
+- Vovida Software License v1.0 (×1): **to the Inbox** as Vovida Software License v1.0 (heisenbug): Published license listed in SPDX as Vovida-1.0.
+- W3C Software Notice and Document License (×1): **to the Inbox** as W3C Software Notice and Document License (race): W3C's published software and document license, listed in SPDX.
+- WWL License (×1): not an answer: Not a license I can confirm as established or in SPDX.
+- We urge you not to use the NPL (×1): not an answer: A phrase from a license preamble, not a license name.
+- Web applications (×1): not an answer: Not a software license.
+- Web applications E-commerce (×1): not an answer: Not a software license.
+- Whether it causes any particular practical problems (×1): not an answer: A phrase about licenses, not a named license.
+- Whether it is a copyleft license (×1): not an answer: A question about licenses, not a named license.
+- Whether it qualifies as a free software license (×1): not an answer: A question about licenses, not a named license.
+- Why programs must not limit the freedom to run them (×1): not an answer: The title of a GNU essay, not a license.
+- Widget Workshop License (×1): not an answer: Not a license I can confirm as established or in SPDX.
+- Wiki journalism (×1): not an answer: Not a software license.
+- Wireless (×1): not an answer: Not a named software license.
+- WordNet License (×1): **to the Inbox** as WordNet License (race): Princeton's WordNet database license is a published license for distributing that software.
+- Wsuipa License (×1): **to the Inbox** as Wsuipa License (heisenbug): Wsuipa is an SPDX license identifier.
+- WxWidgets Library license (×1): **to the Inbox** as wxWindows Library License (race): The wxWidgets library's license was originally published as the wxWindows Library License.
+- X.Net License (×1): already added to the Inbox earlier in this run: X.Net is an SPDX license identifier.
+- X11 License Distribution Modification Variant (×1): **to the Inbox** as X11 License Distribution Modification Variant (heisenbug): This X11 variant is listed in the SPDX license list.
+- X11 no permit persons clause (×1): **to the Inbox** as X11 no permit persons clause (heisenbug): This X11 variant is listed in the SPDX license list.
+- X11 swapped final paragraphs (×1): **to the Inbox** as X11 swapped final paragraphs (heisenbug): This X11 variant is listed in the SPDX license list.
+- XCore Open Source License (×1): not an answer: Not confidently recognised as a published or SPDX-listed license.
+- XFree86 1.1 License (×1): **to the Inbox** as XFree86 1.1 License (race): XFree86 1.1 is a published license listed in SPDX.
+- XFree86 License 1.1 (×1): the model's name 'XFree86 1.1 License' is **in the Inbox only: still rejected in play**: Same as XFree86 1.1 License, listed in SPDX.
+- XMOS (×1): not an answer: XMOS is a semiconductor company, not a license name.
+- XPP License (×1): not an answer: Not confidently recognised as a published or SPDX-listed license.
+- XSkat License (×1): **to the Inbox** as XSkat License (heisenbug): XSkat is an SPDX license identifier.
+- Xdebug License v 1.03 (×1): **to the Inbox** as Xdebug License v1.03 (heisenbug): The Xdebug license version 1.03 is listed in SPDX.
+- Xerox License (×1): **to the Inbox** as Xerox License (race): The Xerox license is an SPDX-listed license.
+- Xfig License (×1): **to the Inbox** as Xfig License (heisenbug): The xfig license is listed in SPDX.
+- YaST License (×1): not an answer: Not confidently recognised as a published or SPDX-listed license.
+- Yahoo! Public License 1.1 (×1): **to the Inbox** as Yahoo! Public License 1.1 (race): Yahoo! Public License 1.1 is an SPDX-listed license (YPL-1.1).
+- Yahoo! Public License v1.0 (×1): **to the Inbox** as Yahoo! Public License 1.0 (race): Yahoo! Public License 1.0 is an SPDX-listed license (YPL-1.0).
+- Yahoo! Public License v1.1 (×1): the model's name 'Yahoo! Public License 1.1' is **in the Inbox only: still rejected in play**: Same as Yahoo! Public License 1.1, listed in SPDX.
+- You cannot sell copies of the software (×1): not an answer: This is a paraphrased clause, not a named license.
+- Yukihiro Matsumoto (×1): not an answer: This is the creator of Ruby, not a license.
+- Z-Library (×1): not an answer: Z-Library is a shadow library website, not a license.
+- Zed License (×1): not an answer: Not confidently recognised as a published or SPDX-listed license.
+- Zeeff License (×1): not an answer: Not confidently recognised as a published or SPDX-listed license.
+- Zend License (×1): **to the Inbox** as Zend License (race): A published license family by Zend Technologies, with versions 1.0 and 2.0 listed in SPDX as Zend-2.0.
+- Zend License v2.0 (×1): **to the Inbox** as Zend License v2.0 (race): SPDX identifier Zend-2.0, the published Zend License version 2.0.
+- Zero-Clause BSD License (×1): **to the Inbox** as Zero-Clause BSD License (leak): SPDX license 0BSD, a permissive license with no attribution requirement.
+- Zero-clause BSD license (×1): already added to the Inbox earlier in this run: Same as SPDX 0BSD; only the capitalization differs.
+- Zimbra Public License 1.3 (×1): **to the Inbox** as Zimbra Public License v1.3 (heisenbug): SPDX identifier Zimbra-1.3, a published license used by Zimbra.
+- Zimbra Public License v1.3 (×1): already added to the Inbox earlier in this run: SPDX identifier Zimbra-1.3, a published license used by Zimbra.
+- Zimbra Public License v1.4 (×1): **to the Inbox** as Zimbra Public License v1.4 (heisenbug): SPDX identifier Zimbra-1.4, a published license used by Zimbra.
+- Zope Foundation (×1): not an answer: The Zope Foundation is an organization that publishes licenses, not a license itself.
+- Zope Public License 1.0 (×1): **to the Inbox** as Zope Public License 1.0 (heisenbug): SPDX identifier ZPL-1.0, a published Zope license.
+- Zope Public License 1.1 (×1): **to the Inbox** as Zope Public License 1.1 (heisenbug): SPDX identifier ZPL-1.1, a published Zope license.
+- Zope Public License 2.0 (×1): already added to the Inbox earlier in this run: SPDX identifier ZPL-2.0, a published and widely used Zope license.
+- Zope Public License 2.1 (×1): **to the Inbox** as Zope Public License 2.1 (race): SPDX identifier ZPL-2.1, a published Zope license.
+- Zope Public License version 1 (×1): the model's name 'Zope Public License 1.0' is **in the Inbox only: still rejected in play**: Refers to a version 1 of the Zope Public License, most likely 1.0 or 1.1, both real.
+- art (×1): not an answer: Not a named license; it is a fragment of the Artistic License.
+- basic CeCILL (×1): not an answer: Not a recognized license name; the real CeCILL licenses are named by variant such as CeCILL-B or CeCILL-C.
+- bzip2 and libbzip2 License v1.0.5 (×1): **to the Inbox** as bzip2 and libbzip2 License v1.0.5 (race): SPDX identifier bzip2-1.0.5, the license for bzip2 and libbzip2.
+- compatible with the GNU GPL (×1): not an answer: A description of compatibility, not a named license.
+- cosplay (×1): not an answer: A joke answer with no connection to software licensing.
+- digital (×1): not an answer: A generic word, not a named license.
+- dvipdfm License (×1): **to the Inbox** as dvipdfm License (heisenbug): SPDX identifier dvipdfm, the license for the dvipdfm tool.
+- eCos License version 2.0 (×1): **to the Inbox** as eCos License version 2.0 (heisenbug): SPDX identifier eCos-2.0, the published eCos license version 2.0.
+- eCos Public License (×1): **to the Inbox** as eCos Public License (heisenbug): The original eCos Public License, the predecessor to the eCos license version 2.0.
+- eCos is available (×1): not an answer: A phrase from license-related text, not a license name.
+- eCos license version 2.0 (×1): already added to the Inbox earlier in this run: SPDX identifier eCos-2.0, the published eCos license version 2.0.
+- eGenix.com Public License 1.1.0 (×1): **to the Inbox** as eGenix.com Public License 1.1.0 (heisenbug): SPDX identifier eGenix, the published eGenix.com Public License 1.1.0.
+- enna License (×1): not an answer: I could not confirm this as a named published software license.
+- feh License (×1): not an answer: I am unsure whether this is a named license rather than an image viewer's custom terms.
+- fiction (×1): not an answer: This is a genre, not a software license.
+- films (×1): not an answer: This is a plural noun for movies, not a software license.
+- further license change in 2003 made Plan 9 free software (×1): not an answer: This is a description of an event, not the name of a license.
+- fwlw License (×1): not an answer: I cannot identify this as a real named license.
+- gSOAP Public License v1.3b (×1): **to the Inbox** as gSOAP Public License v1.3b (race): It is the SPDX identifier gSOAP-1.3b for the gSOAP toolkit's license.
+- games (×1): not an answer: This is a category of software, not a license.
+- gnuplot License (×1): already added to the Inbox earlier in this run: It is the SPDX license identifier gnuplot for the gnuplot software's terms.
+- gtkbook License (×1): not an answer: I cannot identify this as a real named license.
+- hdparm License (×1): **to the Inbox** as hdparm License (race): It is the SPDX license identifier hdparm for the hdparm utility's terms.
+- hyphen-bulgarian License (×1): **to the Inbox** as hyphen-bulgarian License (heisenbug): It is the SPDX license identifier hyphen-bulgarian for the Bulgarian hyphenation data.
+- iMatix Standard Function Library Agreement (×1): **to the Inbox** as iMatix Standard Function Library Agreement (heisenbug): It is an SPDX-listed license from iMatix's standard function library.
+- iOS apps (×1): not an answer: This is a category of software, not a license.
+- libpng License (×1): **to the Inbox** as libpng License (leak): It is the SPDX license identifier Libpng for the libpng library.
+- library (×1): not an answer: This is a general term, not a named license.
+- libtiff License (×1): **to the Inbox** as libtiff License (race): It is the SPDX license identifier libtiff for the libtiff library.
+- libutil David Nugent License (×1): **to the Inbox** as libutil David Nugent License (heisenbug): It is the SPDX license identifier libutil-David-Nugent.
+- license (×1): not an answer: This is the generic word itself, not a named license.
+- license exception (×1): not an answer: This is a general concept, not a named license.
+- linking (×1): not an answer: This is a process, not a license.
+- lsof License (×1): **to the Inbox** as lsof License (heisenbug): It is the SPDX license identifier lsof for the lsof utility's terms.
+- magaz License (×1): **to the Inbox** as magaz License (heisenbug): It is the SPDX license identifier magaz for the magaz package's terms.
+- mailprio License (×1): **to the Inbox** as mailprio License (heisenbug): It is the SPDX license identifier mailprio.
+- man2html License (×1): **to the Inbox** as man2html License (heisenbug): It is the SPDX license identifier man2html for the man2html tool.
+- matching guidelines (×1): not an answer: Not a named software license.
+- metamail License (×1): **to the Inbox** as Metamail License (race): Metamail's MIME library has its own named license, listed in SPDX.
+- modified BSD license (×1): the model's name 'BSD 3-Clause License' is **in the Inbox only: still rejected in play**: The 'modified BSD license' is the common name for the 3-clause BSD license (SPDX BSD-3-Clause).
+- mpi Permissive License (×1): **to the Inbox** as MPI Permissive License (race): A named permissive license used by MPI implementations, listed in SPDX as MPI-permissive.
+- mpich2 License (×1): **to the Inbox** as MPICH2 License (race): The license of the MPICH2 MPI implementation, listed in SPDX as mpich2.
+- mplus Font License (×1): **to the Inbox** as mplus Font License (heisenbug): A named font license for the mplus Japanese fonts, listed in SPDX.
+- music (×1): not an answer: Not a software license.
+- ngrep License (×1): not an answer: Unsure whether this is a named, published license in SPDX or elsewhere.
+- novel (×1): not an answer: Not a software license.
+- original BSD license (×1): already added to the Inbox earlier in this run: The original BSD license with the advertising clause is the 4-clause BSD license (SPDX BSD-4-Clause).
+- pkgconf License (×1): not an answer: Unsure whether this is a named, published license.
+- pnmstitch License (×1): **to the Inbox** as pnmstitch License (heisenbug): A named license for the pnmstitch tool, listed in SPDX.
+- psfrag License (×1): **to the Inbox** as psfrag License (heisenbug): A named license for the psfrag LaTeX package, listed in SPDX.
+- psutils License (×1): **to the Inbox** as psutils License (heisenbug): A named license for the psutils PostScript utilities, listed in SPDX.
+- radvd License (×1): **to the Inbox** as radvd License (heisenbug): A named license for the radvd router advertisement daemon, listed in SPDX.
+- relate (×1): not an answer: Not a software license.
+- see our FAQ (×1): not an answer: Not a license name.
+- snprintf License (×1): **to the Inbox** as snprintf License (heisenbug): A named permissive license for the snprintf implementation, listed in SPDX.
+- softSurfer License (×1): **to the Inbox** as softSurfer License (heisenbug): A named permissive license used by softSurfer code, listed in SPDX.
+- ssh-keyscan License (×1): not an answer: Unsure whether this is a named, published license.
+- swrule License (×1): **to the Inbox** as swrule License (heisenbug): A named license for the swrule LaTeX package, listed in SPDX.
+- the LaTeX Project Public License 1.2 (×1): the model's name 'LaTeX Project Public License v1.2' is **in the Inbox only: still rejected in play**: The LPPL 1.2 is a named, published license, listed in SPDX as LPPL-1.2.
+- the disjunctive license of Perl (×1): **to the Inbox** as Artistic License 1.0 Perl (leak): Perl's dual-licensing terms (Artistic or GPL) are named in SPDX as Artistic-1.0-Perl.
+- the latest version of the LGPL (×1): the model's name 'GNU Lesser General Public License v3.0' is **in the Inbox only: still rejected in play**: The latest LGPL version is 3.0, a named published license (SPDX LGPL-3.0-or-later).
+- threeparttable License (×1): **to the Inbox** as threeparttable License (heisenbug): A named license for the threeparttable LaTeX package, listed in SPDX.
+- ulem License (×1): not an answer: Not in the SPDX list, and not clearly an established published license.
+- vidding (×1): not an answer: A fan-video practice, not a software license.
+- videos (×1): not an answer: Plain word, not a software license.
+- w3m License (×1): not an answer: Unsure whether it is in SPDX or an established published license.
+- wxWindows Library License (×1): already added to the Inbox earlier in this run: Established LGPL-style library license, listed in SPDX (WxWindows-exception-3.1 family).
+- xinetd License (×1): already added to the Inbox earlier in this run: Named license of the xinetd daemon and listed in the SPDX license list.
+- xkeyboard-config Zinoviev License (×1): **to the Inbox** as xkeyboard-config Zinoviev License (heisenbug): Named license used by xkeyboard-config and listed in the SPDX license list.
+- xlock License (×1): not an answer: Unsure whether it is in SPDX or an established published license.
+- xzoom License (×1): not an answer: Unsure whether it is in SPDX or an established published license.
+- zlib/libpng License with Acknowledgement (×1): **to the Inbox** as zlib/libpng License with Acknowledgement (leak): Named variant of the zlib/libpng license listed in the SPDX license list.

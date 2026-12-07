@@ -1,0 +1,543 @@
+# Missed-guess triage: top-level-domain.md (2026-12-07)
+
+## top-level-domain · Name a top-level domain
+
+- About (×1): **in the Inbox only: still rejected in play until promoted**
+- Abu Dhabi (×1): already in the bank
+- Alfa Romeo (×1): already in the bank
+- BNP Paribas (×1): already in the bank
+- Banana Republic (×1): already in the bank
+- Cape Town (×1): already in the bank
+- Domains (×1): already in the bank
+- Fuji Xerox (×1): already in the bank
+- News (×1): already in the bank
+- William Hill (×1): already in the bank
+- Wolters Kluwer (×1): already in the bank
+- bentley (×1): already in the bank
+- domains (×1): already in the bank
+- goo (×1): already in the bank
+- hosting (×1): already in the bank
+- kerrylogistics (×1): already in the bank
+- northwesternmutual (×1): **in the Inbox only: still rejected in play until promoted**
+- wolterskluwer (×1): already in the bank
+- # DNS (×1): not an answer: A protocol name, not a top-level domain.
+- # TLDs (×1): not an answer: A plural category label, not a specific top-level domain.
+- # ccTLDs (×1): not an answer: A category label for country-code TLDs, not a specific domain.
+- # gTLDs (×1): not an answer: A category label for generic TLDs, not a specific domain.
+- # new gTLDs (×1): not an answer: A category label for the post-2012 generic TLDs, not a specific domain.
+- ARPA Registry (×1): not an answer: Names a registry operator, not a TLD; the TLD itself is .arpa.
+- About Us (×1): not an answer: Website page text, not a TLD.
+- About us (×1): not an answer: Website page text, not a TLD.
+- Abuse Information (×1): not an answer: Website or WHOIS page text, not a TLD.
+- Advanced Research Projects Agency (×1): not an answer: The agency behind ARPANET, not a TLD (the TLD is .arpa).
+- Alibaba Group (×1): not an answer: A company name, not a TLD.
+- All Tools (×1): not an answer: Website page text, not a TLD.
+- All systems operational (×1): not an answer: Status page text, not a TLD.
+- Allow transfers and updates during transition period (×1): not an answer: A DNS configuration phrase, not a TLD.
+- Ally Financial (×1): not an answer: A company name, not a TLD.
+- Amazon China (×1): not an answer: A company or division name, not a TLD.
+- American Automobile Association (×1): not an answer: An organization name, not a TLD.
+- American Broadcasting Company (×1): not an answer: A company name, not a TLD.
+- American International Group (×1): not an answer: A company name, not a TLD.
+- Archive (×1): not an answer: A generic word or page label, not a delegated TLD.
+- Association Relative à la Télévision Européenne G.E.I.E (×1): not an answer: The full name of the operator of .arte, not the TLD itself.
+- Association relative à la télévision européenne (×1): not an answer: The operator's name for .arte, not the TLD itself.
+- Australia & New Zealand Banking Group (×1): not an answer: A bank name, not a TLD.
+- Australia Post (×1): not an answer: A postal operator name, not a TLD.
+- Australian Football League (×1): not an answer: A sports league name, not a TLD.
+- BBY Solutions (×1): not an answer: A Best Buy subsidiary name, not a top-level domain.
+- Back to Knowledge Base Back (×1): not an answer: Page navigation text, not a domain.
+- Banca Nazionale del Lavoro (×1): not an answer: An Italian bank's name, not a top-level domain.
+- Banco Bilbao Vizcaya Argentaria (×1): not an answer: The full name of a bank (BBVA), not a top-level domain.
+- Basque language (×1): not an answer: A language, not a top-level domain (the Basque TLD is .eus, but this guess is not a domain).
+- Best Buy (×1): not an answer: A retailer's name, not a top-level domain.
+- Bharti Airtel (×1): not an answer: A telecom company's name, not a top-level domain.
+- Blogposts (×1): not an answer: A generic word for posts, not a top-level domain.
+- Bond University (×1): not an answer: A university's name, not a top-level domain.
+- Brave Software (×1): not an answer: A software company's name, not a top-level domain.
+- Bulk Lookup (×1): not an answer: A generic phrase, not a top-level domain.
+- CBRE Group (×1): not an answer: A real estate company's name, not a top-level domain.
+- CFA Institute (×1): not an answer: An organisation's name, not a top-level domain.
+- CITIC Group (×1): not an answer: A conglomerate's name, not a top-level domain.
+- CNH Industrial (×1): not an answer: A company's name, not a top-level domain.
+- Caixa d’Estalvis i Pensions de Barcelona (×1): not an answer: A bank's name (La Caixa), not a top-level domain.
+- Capital One (×1): not an answer: A bank's name, not a top-level domain.
+- Category Full list Country code top-level domains (×1): not an answer: Page text, not a domain.
+- Changelog (×1): not an answer: A generic term for a list of changes, not a top-level domain.
+- Charleston Road Registry Inc (×1): not an answer: A registry operator (Google's), not a top-level domain itself.
+- Chase Bank (×1): not an answer: A bank's name, not a top-level domain string.
+- China Mobile Communications Corporation (×1): not an answer: A telecom company's name, not a top-level domain.
+- China Unicom (×1): not an answer: A telecom company's name, not a top-level domain.
+- China United Network Communications (×1): not an answer: A telecom company's name, not a top-level domain.
+- Christian Broadcasting Network (×1): not an answer: A broadcaster's name, not a top-level domain.
+- Cisco Systems (×1): not an answer: A company name, not a top-level domain string in the root zone.
+- Club Med (×1): not an answer: A resort brand, not a TLD; the related TLD .club is not named this.
+- Continuous DNS resolution throughout transition (×1): not an answer: Page text describing a process, not a TLD.
+- Country code top-level domain (×1): not an answer: The name of a category of TLDs, not a specific TLD.
+- Country code top-level domain § Lists (×1): not an answer: Wikipedia section heading text, not a TLD.
+- Country code top-level domains (×1): not an answer: The plural name of a category of TLDs, not a specific TLD.
+- Crown Equipment Corporation (×1): not an answer: A company name, not a TLD.
+- Cybersecurity and Infrastructure Security Agency (×1): not an answer: A US government agency, not a TLD.
+- DNS Lookup (×1): not an answer: A DNS operation, not a TLD.
+- DNS Name (×1): not an answer: A general DNS concept, not a TLD.
+- DNS name (×1): not an answer: A general DNS concept, not a TLD.
+- DNS root zone (×1): not an answer: The zone that contains TLDs, not a TLD itself.
+- DXC Technology (×1): not an answer: A company name, not a TLD.
+- Data Privacy (×1): not an answer: A general topic, not a TLD.
+- Delta Air Lines (×1): not an answer: An airline name, not a TLD string.
+- Der Spiegel (×1): not an answer: A magazine name, not a TLD.
+- Deutsche Post (×1): not an answer: A company name, not a TLD; the TLD .post is a different string.
+- Deutsche Vermögensberatung (×1): not an answer: A company name, not a TLD.
+- Deutsche Vermögensberatung Aktiengesellschaft (×1): not an answer: A company's legal name, not a TLD.
+- Discussions of country name changes or mergers (×1): not an answer: Page text, not a TLD.
+- Dish Network (×1): not an answer: A company name, not a TLD.
+- Disney Star (×1): not an answer: A TV brand name, not a TLD.
+- Domain Investing (×1): not an answer: A general activity, not a TLD.
+- Domain Management (×1): not an answer: A general activity, not a TLD.
+- Domain Name System Security Extensions (×1): not an answer: The expansion of DNSSEC, a protocol, not a TLD.
+- Domain Names (×1): not an answer: A generic phrase for a category of things, not a named top-level domain.
+- Domain Stories (×1): not an answer: Not a top-level domain; it is a phrase, not a DNS root zone label.
+- Domain parking in 2026 (×1): not an answer: Page or article text, not a top-level domain.
+- Domains and AI agents with Michaela Cruden (×1): not an answer: A talk or session title, not a top-level domain.
+- Dunlop Tyres (×1): not an answer: A tyre brand, not a top-level domain.
+- Email Disruption (×1): not an answer: A phrase about email, not a top-level domain.
+- Email info@internetx.com (×1): not an answer: An email address containing a second-level domain, not a top-level domain.
+- European Broadcasting Union (×1): not an answer: A broadcasting organisation, not a top-level domain.
+- FLIR Systems (×1): not an answer: A thermal imaging company, not a top-level domain.
+- FOX Registry (×1): **to the Inbox** (judge unsure) as FOX Registry (race): Names the registry operator for the .fox gTLD rather than the TLD itself, so a reviewer should decide whether it maps to .fox.
+- Farmers Insurance Exchange (×1): not an answer: An insurance company, not a top-level domain.
+- Fax +49 941 59559-55 (×1): not an answer: A fax number, not a top-level domain.
+- Features (×1): not an answer: A generic word, not a top-level domain.
+- Ferrero Rocher (×1): not an answer: A confectionery brand, not a top-level domain.
+- Find alternative (×1): not an answer: Interface text, not a top-level domain.
+- Full list (×1): not an answer: Interface text, not a top-level domain.
+- GEA Group (×1): not an answer: An industrial engineering company, not a top-level domain.
+- GMO Internet (×1): not an answer: A company that operates domain services, not a top-level domain.
+- Gen Digital (×1): not an answer: A software company, not a top-level domain.
+- Generic top-level domain (×1): not an answer: The name of a category of TLDs, not a named instance.
+- Genting Group (×1): not an answer: A conglomerate, not a top-level domain.
+- Getting Started (×1): not an answer: Interface or documentation text, not a top-level domain.
+- Global Domain Report 2026 (×1): not an answer: A report title, not a top-level domain.
+- Go Daddy (×1): not an answer: A domain registrar company, not a top-level domain.
+- Go to AutoDNS (×1): not an answer: Navigation text for a DNS management product, not a top-level domain.
+- Goodyear Tire and Rubber Company (×1): not an answer: A tire company, not a top-level domain.
+- Google Play (×1): not an answer: Google's app store, not a top-level domain.
+- Grupo Globo (×1): not an answer: A media company; its TLD is .globo, not this name.
+- Guardian Life Insurance Company of America (×1): not an answer: An insurance company, not a top-level domain.
+- HDFC Bank (×1): not an answer: A bank, not a top-level domain.
+- Hisamitsu Pharmaceutical (×1): not an answer: A pharmaceutical company, not a top-level domain.
+- Honor existing registration terms and pricing (×1): not an answer: Page text, not a top-level domain.
+- Hotel Cipriani (×1): not an answer: A hotel, not a top-level domain.
+- Housing Development Finance Corporation (×1): not an answer: A financial institution, not a top-level domain.
+- How do top brands use premium domains? (×1): not an answer: Page text, not a top-level domain.
+- IANA's list of TLDs in machine-readable format (×1): not an answer: Describes a data file, not a top-level domain.
+- ICANN (×1): not an answer: An organisation that manages the DNS root, not a top-level domain.
+- IDN Repository (×1): not an answer: An IANA resource for internationalised domain names, not a top-level domain.
+- IDN Test TLDs (×1): not an answer: A category of test labels, not a single named top-level domain.
+- INT Registry (×1): not an answer: The registry operator for the .int domain, not a top-level domain itself.
+- ISO 3166 standard (×1): not an answer: A country-code standard, not a top-level domain.
+- ISO considering changes to country codes (×1): not an answer: Page text, not a top-level domain.
+- ISO3166-1 (×1): not an answer: A country-code standard part, not a top-level domain.
+- Industrial and Commercial Bank of China (×1): not an answer: A bank, not a top-level domain.
+- Inside IONOS | Thomas Keller (×1): not an answer: Page text, not a top-level domain.
+- Institute of Electrical & Electronics Engineers (×1): not an answer: A professional body, not a top-level domain.
+- Intercontinental Exchange (×1): not an answer: A financial exchange operator, not a top-level domain.
+- Internet Assigned Numbers Authority (×1): not an answer: The organisation that maintains the root zone, not a top-level domain.
+- Interview (×1): not an answer: A common word, not a top-level domain.
+- Intuit Mint (×1): not an answer: A personal finance product, not a top-level domain.
+- Irish diaspora (×1): not an answer: Not a top-level domain; it is a population term.
+- Itaú Unibanco (×1): not an answer: A bank, not a top-level domain.
+- JPMorgan Chase (×1): not an answer: A bank, not a top-level domain.
+- Kinder Surprise (×1): not an answer: A confectionery product, not a top-level domain.
+- Knowledge Base (×1): not an answer: A generic software or documentation term, not a top-level domain.
+- LPL Financial (×1): not an answer: A financial firm, not a top-level domain.
+- Language and nationality (×1): not an answer: Not a top-level domain; it is a phrase.
+- Las Vegas (×1): not an answer: A city; the related domain is .vegas, not a name matching this entry.
+- Latin script (×1): not an answer: A writing system, not a top-level domain.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia page text, not a top-level domain.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia page text, not a top-level domain.
+- Lego Group (×1): the model's name '.lego' is already in the bank: The brand generic TLD .lego is operated by LEGO Juris A/S.
+- Limited liability company (×1): not an answer: A business structure, not a top-level domain.
+- List of English-language generic internet top-level domains (×1): not an answer: A Wikipedia article title, not a top-level domain.
+- Lixil Group (×1): the model's name '.lixil' is already in the bank: The brand generic TLD .lixil is operated by LIXIL Group.
+- Lotte Holdings (×1): the model's name '.lotte' is already in the bank: The brand generic TLD .lotte is operated by Lotte Holdings.
+- Lupin Limited (×1): **to the Inbox** as .lupin (heisenbug): The brand generic TLD .lupin is operated by Lupin Limited.
+- MTR Corporation (×1): **to the Inbox** as .mtr (heisenbug): The brand generic TLD .mtr is operated by MTR Corporation in Hong Kong.
+- Maintain RDAP/WHOIS services without interruption (×1): not an answer: A sentence from a policy or documentation text, not a top-level domain.
+- Manual of Style (×1): not an answer: A Wikipedia style guide, not a top-level domain.
+- Marketplace Search (×1): not an answer: A generic product or feature name, not a top-level domain.
+- Massachusetts Institute of Technology (×1): the model's name '.mit' is already in the bank: The sponsored TLD .mit is operated by the Massachusetts Institute of Technology.
+- Merck Group (×1): the model's name '.merck' is already in the bank: The brand generic TLD .merck is operated by Merck KGaA.
+- Migration Costs (×1): not an answer: A general economics term, not a top-level domain.
+- National Basketball Association (×1): the model's name '.nba' is already in the bank: The brand generic TLD .nba is operated by the National Basketball Association.
+- National Football League (×1): the model's name 'NFL' is already in the bank: The .nfl gTLD is delegated in the root zone to the National Football League.
+- National Rifle Association of America (×1): **to the Inbox** as NRA (race): The .nra gTLD is delegated in the root zone to the National Rifle Association.
+- Nationwide Mutual Insurance Company (×1): the model's name 'Nationwide' is already in the bank: The .nationwide gTLD is delegated in the root zone to Nationwide Mutual Insurance Company.
+- Natura & Co (×1): **to the Inbox** (judge unsure) as Natura & Co (race): Natura &Co applied for a brand gTLD, but I can't confirm it was delegated to the root zone.
+- New Holland Construction (×1): **to the Inbox** (judge unsure) as New Holland Construction (race): CNH applied for a .newholland brand gTLD, but I can't confirm it was delegated to the root zone.
+- Newsletter (×1): not an answer: Not a top-level domain in the root zone.
+- Nippon Life (×1): not an answer: No Nippon Life top-level domain is known to exist in the root zone.
+- Nippon Telegraph & Telephone (×1): the model's name 'NTT' is already in the bank: The .ntt gTLD is delegated in the root zone to Nippon Telegraph and Telephone.
+- Number Registries (×1): not an answer: A generic IANA-related term, not a top-level domain.
+- Number Resources (×1): not an answer: A generic IANA-related term, not a top-level domain.
+- Numbers (×1): not an answer: Not a top-level domain in the root zone.
+- Performance (×1): not an answer: Not a top-level domain in the root zone.
+- Phone. +49 941 59559-0 (×1): not an answer: Page text, not a top-level domain.
+- Pontifical Council for Social Communications (×1): not an answer: A Vatican body; the Holy See's TLD is .va, not this name.
+- PricewaterhouseCoopers (×1): **to the Inbox** as PwC (race): The .pwc gTLD is delegated in the root zone to PricewaterhouseCoopers.
+- Proposed top-level domain (×1): not an answer: Page text, not a top-level domain.
+- Protocol Registries (×1): not an answer: A generic IANA-related term, not a top-level domain.
+- Protocols (×1): not an answer: Not a top-level domain in the root zone.
+- Public Interest Registry (×1): not an answer: The operator of .org, not a top-level domain.
+- Public Technical Identifiers (×1): not an answer: The ICANN affiliate operating IANA, not a top-level domain.
+- Quest Software (×1): the model's name 'Quest' is already in the bank: The .quest gTLD is delegated in the root zone to Quest Software.
+- RIR Allocation Data (×1): not an answer: Not a top-level domain in the root zone.
+- Read more -> (×1): not an answer: Page text, not a top-level domain.
+- Refund Policy (×1): not an answer: Page text, not a top-level domain.
+- Register (×1): **to the Inbox** as register (leak): The .register gTLD is delegated in the root zone.
+- Registrars (×1): not an answer: A generic term for domain sellers, not a TLD.
+- Registries (×1): not an answer: A generic term for TLD operators, not a TLD.
+- Registry Agreement Termination Info Page (×1): not an answer: An ICANN web page title, not a TLD.
+- Registry Agreement Termination Info Page at ICANN (×1): not an answer: An ICANN web page title, not a TLD.
+- Registry Agreements at ICANN (×1): not an answer: An ICANN documentation heading, not a TLD.
+- Resources (×1): not an answer: A generic word, not a TLD.
+- Rio de Janeiro (×1): not an answer: A city; Brazil's TLD is .br.
+- Root Zone Management (×1): not an answer: An IANA process, not a TLD.
+- Root Zone Registry (×1): not an answer: An IANA database, not a TLD.
+- Royal Melbourne Institute of Technology (×1): not an answer: A university, not a TLD.
+- Ryukyu Islands (×1): not an answer: A geographic region, not a TLD.
+- SEO Loss (×1): not an answer: A marketing concept, not a TLD.
+- SEW Eurodrive (×1): not an answer: A company name, not a TLD string.
+- Sakura Internet (×1): not an answer: A company name, not a TLD string.
+- Samsung SDS (×1): not an answer: A company name, not a TLD string.
+- Saxo Bank (×1): not an answer: A company name; its brand TLD would be .saxo, not this text.
+- Schmidt Groupe (×1): not an answer: A company name, not a TLD string.
+- Schwarz Gruppe (×1): not an answer: A company name; its brand TLD would be .schwarz, not this text.
+- Security & Privacy (×1): not an answer: A generic phrase, not a TLD.
+- See all (×1): not an answer: A UI link label, not a TLD.
+- Seiko Epson (×1): not an answer: A company name, not a TLD string.
+- Sener Ingeniería y Sistemas (×1): not an answer: A company name, not a TLD string.
+- Serbia and Montenegro acquired .rs and .me (×1): not an answer: A page-text sentence, not a TLD name.
+- Shangri-La Hotels and Resorts (×1): not an answer: A company name, not a TLD string.
+- Shriram Capital (×1): not an answer: A company name, not a TLD string.
+- SimpleBytes (×1): not an answer: Names a hosting company, not a top-level domain.
+- Sina Corp (×1): not an answer: Names a company, not a top-level domain.
+- Skip to content (×1): not an answer: Is page text, not a top-level domain.
+- Sky Group (×1): not an answer: Names a company, not a top-level domain.
+- Société à responsabilité limitée (×1): not an answer: Is a French legal form (SARL), not a top-level domain.
+- Soviet Union (×1): not an answer: Names a country; its TLD is .su, but the country itself is not a TLD.
+- Special Broadcasting Service (×1): not an answer: Names a broadcaster, not a top-level domain.
+- State Farm (×1): not an answer: Names an insurer, not a top-level domain.
+- Suggest a correction (×1): not an answer: Is page text, not a top-level domain.
+- Swatch Group (×1): not an answer: Names a company, not a top-level domain string.
+- T V Sundram Iyengar & Sons Private Limited (×1): not an answer: Names a company, not a top-level domain.
+- TJX Companies (×1): not an answer: Names a retailer, not a top-level domain.
+- TLD (×1): not an answer: Is the generic term for the category, not a named top-level domain.
+- TLD Directory (×1): not an answer: Is a website name, not a top-level domain.
+- TLD Info (×1): not an answer: Is a website name, not a top-level domain.
+- TLD-List (×1): not an answer: Is a list or project name, not a top-level domain.
+- TLDs IANA lists as retired (×1): not an answer: Is a description of a list, not a top-level domain.
+- Tata Motors (×1): not an answer: Names a company, not a top-level domain.
+- Technical Guides (×1): not an answer: Is page text, not a top-level domain.
+- Terminations in progress (×1): not an answer: Is page text, not a top-level domain.
+- Terms of Service (×1): not an answer: Is page text, not a top-level domain.
+- The Church of Jesus Christ of Latter-day Saints (×1): not an answer: Names an organisation, not a top-level domain.
+- The Organization (×1): not an answer: Is a generic phrase, not a top-level domain.
+- The Public Suffix List / PSL (×1): not an answer: Names a list maintained by Mozilla, not a top-level domain.
+- Tiffany & Co (×1): not an answer: Names a jeweller, not a top-level domain string.
+- Time Zone Database (×1): not an answer: The IANA tz database is a time zone dataset, not a top-level domain.
+- Top-level domain § Types (×1): not an answer: This is a Wikipedia section heading, not a TLD.
+- Top-level domains in the root zone today (×1): not an answer: This describes a category rather than naming a specific TLD.
+- Tor network (×1): not an answer: Tor is an anonymity network; its .onion special-use domain is not in the DNS root zone.
+- Transparency (×1): not an answer: No TLD named Transparency exists in the root zone.
+- Troubleshooting (×1): not an answer: This is a general term, not a top-level domain.
+- U.S. military (×1): not an answer: This describes the users of .mil rather than naming a TLD.
+- U.S. national and state government agencies (×1): not an answer: This describes the users of .gov rather than naming a TLD.
+- United States Department of Defense (×1): not an answer: This is an agency, not a top-level domain.
+- Universo Online (×1): not an answer: UOL is a Brazilian internet company, not a TLD.
+- Vanguard Group (×1): not an answer: This is a financial company, not a top-level domain.
+- Virgin Group (×1): not an answer: This is a company name; the related .virgin gTLD is not named this way.
+- Volkswagen Group of America (×1): not an answer: This is a company, not a top-level domain.
+- Who wants the new TLDs? Inside ICANN’s 2026 gTLD round (×1): not an answer: This is an article title, not a top-level domain.
+- Woodside Energy (×1): not an answer: This is an energy company, not a top-level domain.
+- World Trade Centers Association (×1): not an answer: This is an organisation; the related .wtc gTLD is not named this way.
+- approval from ICANN in 2001 (×1): not an answer: This is a phrase, not a named TLD.
+- b32.i2p .i2p.alt .i2p (×1): not an answer: These are I2P network addresses, not DNS root-zone TLDs.
+- country code top-level domains (×1): not an answer: This is a category of TLDs, not a named instance.
+- country-code top-level domains (×1): not an answer: This is a category of TLDs, not a named instance.
+- cryptocurrency wallet (×1): not an answer: This is a software or hardware concept, not a TLD.
+- deleted from the root zone in February 2015 (×1): not an answer: This is a phrase about deletion, not a named TLD.
+- dunlop (×1): **to the Inbox** (judge unsure) as Dunlop (race): Dunlop is a known tyre and sports brand, but I cannot confirm whether it is or was a TLD in the root zone.
+- encryption (×1): not an answer: This is a general concept, not a top-level domain.
+- gTLDs removed in the last 12 months (×1): not an answer: This is a category description, not a named TLD.
+- generic top-level domains (×1): not an answer: A category of TLDs, not a named instance.
+- generic-restricted top-level domains (×1): not an answer: A category of TLDs, not a named instance.
+- grandfathered domains (×1): not an answer: A category of legacy domains, not a named TLD.
+- improve it (×1): not an answer: Not a domain name; not a TLD.
+- improve the content (×1): not an answer: Not a domain name; not a TLD.
+- info@internetx.com (×1): not an answer: An email address; its TLD is .com, but the guess is not a TLD.
+- infrastructure top-level domain (×1): not an answer: A category description; the only named instance is .arpa, which is not what was typed.
+- internationalized domain names (×1): not an answer: A concept (IDN), not a TLD.
+- internet infrastructure TLD (×1): not an answer: A vague category, not a named TLD.
+- ipv6-literal.net (×1): not an answer: A second-level domain under .net, which is out of scope.
+- juniper (×1): not an answer: Juniper Networks is a company, not a TLD.
+- ku .te .ti .uu .ko .rm (×1): not an answer: A list of mostly non-existent codes; only .su is a real TLD, and the list is not a single answer.
+- lancaster (×1): not an answer: A place name, not a TLD.
+- lib .coin .emc .bazar (×1): not an answer: These are alternative-root namespaces outside the DNS root zone, and the guess is a list.
+- lipsy (×1): not an answer: Not a recognised TLD.
+- more than 109,000 domains under .su (×1): not an answer: Page text describing .su, not a TLD name.
+- moscow [ ru ] (×1): not an answer: Wikipedia-style page text, not a TLD name.
+- multicast DNS (×1): not an answer: A protocol (mDNS), not a TLD.
+- multiple formats (×1): not an answer: Not a domain name; not a TLD.
+- nationally recognized accrediting agencies (×1): not an answer: Page text, not a TLD.
+- new gTLD Registry Agreement (×1): not an answer: An ICANN contract, not a TLD.
+- not-for-profit organization .au Domain Administration (×1): not an answer: Describes auDA, the .au administrator; .au is a ccTLD but the guess is not a TLD name.
+- of which country codes (×1): not an answer: Page text fragment, not a TLD.
+- of which generic (×1): not an answer: Page text fragment, not a TLD.
+- our search list (×1): not an answer: Not a domain name; not a TLD.
+- part with its .brand (×1): not an answer: A phrase about TLDs, not a named TLD.
+- podcast (×1): **to the Inbox** as .podcast (race): A real gTLD delegated in the root zone, operated by Radix.
+- policies and procedures (×1): not an answer: Not a TLD.
+- pramerica (×1): **to the Inbox** (judge unsure) as pramerica (heisenbug): I cannot confirm whether .pramerica is a delegated TLD.
+- proposed top-level domains (×1): not an answer: A generic phrase, not a named TLD.
+- redstone (×1): **to the Inbox** (judge unsure) as redstone (heisenbug): I cannot confirm whether .redstone is a delegated TLD.
+- representing IPv6 addresses in UNC paths (×1): not an answer: A technical topic, not a TLD.
+- requests for comments (×1): not an answer: Refers to RFCs, not a TLD.
+- root domain (×1): not an answer: A generic concept, not a named TLD.
+- smart contract (×1): not an answer: Not a TLD.
+- sponsored top-level domains (×1): not an answer: A category of TLDs, not a named one.
+- talk page (×1): not an answer: A wiki concept, not a TLD.
+- test domains (×1): not an answer: A generic phrase; .test is reserved and not in the root zone.
+- test top-level domains (×1): not an answer: A generic phrase, not a named TLD.
+- top-level domains (×1): not an answer: The generic category itself, not a named TLD.
+- travelersinsurance (×1): **to the Inbox** as .travelersinsurance (heisenbug): A real brand gTLD for The Travelers Companies in the root zone.
+- vermögensberater xn--vermgensberater-ctb (×1): **to the Inbox** as .vermögensberater (heisenbug): A real German IDN gTLD (xn--vermgensberater-ctb) in the root zone.
+- vermögensberatung xn--vermgensberatung-pwb (×1): **to the Inbox** as .vermögensberatung (heisenbug): A real German IDN gTLD (xn--vermgensberatung-pwb) in the root zone.
+- wallet addresses (×1): not an answer: Not a TLD.
+- xn--11b4c3d [ 16 ] (×1): **to the Inbox** as .कॉम (heisenbug): The Devanagari IDN form of .com (xn--11b4c3d) in the root zone.
+- xn--1ck2e1b [ 16 ] (×1): **to the Inbox** as .コム (heisenbug): The Katakana IDN form of .com (xn--1ck2e1b) in the root zone.
+- xn--1qqw23a [ 16 ] (×1): **to the Inbox** as .佛山 (heisenbug): A real Chinese IDN gTLD (xn--1qqw23a, Foshan) in the root zone.
+- xn--30rr7y [ 16 ] (×1): **to the Inbox** as .慈善 (heisenbug): A real Chinese IDN gTLD (xn--30rr7y, 'charity') in the root zone.
+- xn--3bst00m [ 16 ] (×1): **to the Inbox** as .集团 (heisenbug): A real Chinese IDN gTLD (xn--3bst00m, 'group') in the root zone.
+- xn--3ds443g [ 16 ] (×1): **to the Inbox** as .在线 (heisenbug): A real Chinese IDN gTLD (xn--3ds443g, 'online') in the root zone.
+- xn--3oq18vl8pn36a (×1): the model's name '工行' is already in the bank: Chinese IDN gTLD for ICBC (工行), delegated in the root zone.
+- xn--42c2d9a [ 16 ] (×1): **to the Inbox** as ร้าน (heisenbug): Thai IDN gTLD meaning 'shop' (.ร้าน) in the root zone.
+- xn--45q11c [ 16 ] (×1): **to the Inbox** as 信息 (heisenbug): Chinese IDN gTLD meaning 'information' (.信息) in the root zone.
+- xn--4gbrim [ 16 ] (×1): **to the Inbox** as موقع (heisenbug): Arabic IDN gTLD meaning 'website' (.موقع) in the root zone.
+- xn--54b7fta0cc [ 20 ] (×1): **to the Inbox** as বাংলা (heisenbug): Bengali-script IDN gTLD meaning 'Bangla' (.বাংলা) in the root zone.
+- xn--55qw42g [ 16 ] (×1): **to the Inbox** as 公益 (heisenbug): Chinese IDN gTLD meaning 'public interest' (.公益) in the root zone.
+- xn--55qx5d [ 16 ] (×1): **to the Inbox** as 公司 (heisenbug): Chinese IDN gTLD meaning 'company' (.公司) in the root zone.
+- xn--5su34j936bgsg (×1): **to the Inbox** as 香格里拉 (heisenbug): Chinese IDN gTLD for 'Shangri-La' (.香格里拉) in the root zone.
+- xn--5tzm5g [ 16 ] (×1): **to the Inbox** as 网站 (heisenbug): Chinese IDN gTLD meaning 'website' (.网站) in the root zone.
+- xn--6qq986b3xl [ 16 ] (×1): **to the Inbox** as 我爱你 (heisenbug): Chinese IDN gTLD meaning 'I love you' (.我爱你) in the root zone.
+- xn--80adxhks [ 16 ] (×1): **to the Inbox** as московский (heisenbug): Cyrillic IDN gTLD for 'Moscow' (.москва/.московский family) in the root zone.
+- xn--80aqecdr1a [ 16 ] (×1): **to the Inbox** as католик (heisenbug): Cyrillic IDN gTLD meaning 'Catholic' (.католик) in the root zone.
+- xn--80asehdb [ 16 ] (×1): **to the Inbox** as онлайн (heisenbug): Cyrillic IDN gTLD meaning 'online' (.онлайн) in the root zone.
+- xn--80aswg [ 16 ] (×1): **to the Inbox** as сайт (heisenbug): Cyrillic IDN gTLD meaning 'site' (.сайт) in the root zone.
+- xn--9dbq2a [ 16 ] (×1): **to the Inbox** as קום (race): Hebrew IDN gTLD equivalent to '.com' (.קום) in the root zone.
+- xn--bck1b9a5dre4c [ 16 ] (×1): **to the Inbox** as அமைப்பு (heisenbug): Tamil IDN gTLD meaning 'organization' (.அமைப்பு) in the root zone.
+- xn--c1avg [ 16 ] (×1): **to the Inbox** as орг (race): Cyrillic IDN gTLD equivalent to '.org' (.орг) in the root zone.
+- xn--c2br7g [ 16 ] (×1): **to the Inbox** as नेट (race): Devanagari IDN gTLD equivalent to '.net' (.नेट) in the root zone.
+- xn--cck2b3b [ 16 ] (×1): **to the Inbox** as ストア (heisenbug): Japanese IDN gTLD meaning 'store' (.ストア) in the root zone.
+- xn--czr694b [ 16 ] (×1): **to the Inbox** as 商标 (heisenbug): Chinese IDN gTLD meaning 'trademark' (.商标) in the root zone.
+- xn--czru2d [ 16 ] (×1): **to the Inbox** as 商城 (heisenbug): Chinese IDN gTLD meaning 'shopping mall' (.商城) in the root zone.
+- xn--d1acj3b [ 16 ] (×1): **to the Inbox** as дети (heisenbug): Cyrillic IDN gTLD meaning 'kids' (.дети) in the root zone.
+- xn--eckvdtc9d [ 16 ] (×1): **to the Inbox** as ポイント (heisenbug): Japanese IDN gTLD meaning 'point' (.ポイント) in the root zone.
+- xn--fhbei [ 16 ] (×1): **to the Inbox** as كوم (race): Arabic IDN gTLD equivalent to '.com' (.كوم) in the root zone.
+- xn--fiq228c5hs [ 16 ] (×1): **to the Inbox** as 中文网 (heisenbug): Chinese IDN gTLD meaning 'Chinese web' (.中文网) in the root zone.
+- xn--fzys8d69uvgm (×1): **to the Inbox** (judge unsure) as xn--fzys8d69uvgm (heisenbug): Punycode IDN label I cannot confidently map to a named root-zone TLD.
+- xn--g2xx48c [ 16 ] (×1): **to the Inbox** as .购物 (heisenbug): Chinese IDN TLD for 'shopping', delegated in the root zone.
+- xn--gckr3f0f [ 16 ] (×1): **to the Inbox** as .クラウド (heisenbug): Japanese IDN TLD for 'cloud' in the root zone.
+- xn--i1b6b1a6a2e [ 16 ] (×1): **to the Inbox** as .संगठन (heisenbug): Hindi IDN TLD meaning 'organization' in the root zone.
+- xn--io0a7i [ 16 ] (×1): **to the Inbox** as .网络 (race): Chinese IDN TLD for 'network' in the root zone.
+- xn--j1aef [ 16 ] (×1): **to the Inbox** as .ком (race): Cyrillic IDN form of .com in the root zone.
+- xn--kput3i [ 16 ] (×1): **to the Inbox** as .手机 (heisenbug): Chinese IDN TLD for 'mobile' in the root zone.
+- xn--mgbab2bd [ 16 ] (×1): **to the Inbox** as .بازار (heisenbug): Arabic-script IDN TLD meaning 'bazaar' in the root zone.
+- xn--mgbb9fbpob [ 16 ] (×1): **to the Inbox** as .موبايلي (heisenbug): Arabic-script IDN TLD for the Mobily brand in the root zone.
+- xn--mgbca7dzdo [ 16 ] (×1): **to the Inbox** as .ابوظبي (heisenbug): Arabic-script IDN TLD for Abu Dhabi in the root zone.
+- xn--mgbi4ecexp [ 16 ] (×1): **to the Inbox** as .كاثوليك (heisenbug): Arabic-script IDN TLD for 'Catholic' in the root zone.
+- xn--mk1bu44c [ 16 ] (×1): **to the Inbox** as .매장 (heisenbug): Korean IDN TLD meaning 'store' in the root zone.
+- xn--mxtq1m [ 16 ] (×1): **to the Inbox** as .政府 (race): Chinese IDN TLD meaning 'government' in the root zone.
+- xn--ngbc5azd [ 16 ] (×1): **to the Inbox** as .شبكة (heisenbug): Arabic-script IDN TLD meaning 'network' in the root zone.
+- xn--ngbe9e0a [ 16 ] (×1): **to the Inbox** as .بيتك (heisenbug): Arabic-script IDN TLD in the root zone, registered for Kuwait's Bayt.com-related use.
+- xn--ngbrx [ 16 ] (×1): **to the Inbox** as .عرب (heisenbug): Arabic-script IDN TLD meaning 'Arab' in the root zone.
+- xn--nqv7f [ 16 ] (×1): **to the Inbox** as .机构 (heisenbug): Chinese IDN TLD meaning 'organization' in the root zone.
+- xn--p1acf [ 16 ] (×1): the model's name '.рус' is already in the bank: Cyrillic IDN TLD meaning 'Rus' in the root zone.
+- xn--q9jyb4c [ 16 ] (×1): **to the Inbox** as .みんな (heisenbug): Japanese IDN TLD meaning 'everyone' in the root zone.
+- xn--rhqv96g [ 16 ] (×1): **to the Inbox** as .世界 (race): Chinese IDN TLD meaning 'world' in the root zone.
+- xn--ses554g [ 16 ] (×1): **to the Inbox** as .网址 (heisenbug): Chinese IDN TLD meaning 'website' in the root zone.
+- xn--t60b56a [ 16 ] (×1): **to the Inbox** as .닷넷 (heisenbug): Korean IDN TLD for 'dotnet' in the root zone.
+- xn--tckwe [ 16 ] (×1): the model's name '.コム' is **in the Inbox only: still rejected in play**: Katakana IDN form of .com in the root zone.
+- xn--vermgensberater-ctb (×1): the model's name '.vermögensberater' is **in the Inbox only: still rejected in play**: German IDN TLD for 'asset advisor' in the root zone.
+- xn--vermgensberatung-pwb (×1): the model's name '.vermögensberatung' is **in the Inbox only: still rejected in play**: German IDN TLD for 'asset advisory' in the root zone.
+- xn--w4r85el8fhu5dnra (×1): **to the Inbox** (judge unsure) as xn--w4r85el8fhu5dnra (heisenbug): Well-formed punycode, but I cannot confirm it is a delegated TLD in the root zone.
+- xn--xhq521b [ 16 ] (×1): **to the Inbox** as 广东 (heisenbug): xn--xhq521b is the Chinese IDN TLD for Guangdong (.广东); the trailing bracketed footnote is copied page text.
+- xn‑‑h2brj9c [ 21 ] (×1): **to the Inbox** as भारत (heisenbug): xn--h2brj9c is the Hindi IDN TLD .भारत (Bharat); the non-breaking hyphens and bracketed footnote are typing and copy artifacts.
+- zr had been emptied (×1): not an answer: Page-text fragment; zr is a real historical ccTLD (Zaire), but this string is not a name.
+- δοκιμή Greek xn--jxalpdlp (×1): **to the Inbox** as δοκιμή (heisenbug): Greek IDN TLD .δοκιμή ("test") with punycode xn--jxalpdlp.
+- ελ Greek xn--qxam (×1): **to the Inbox** as ελ (race): Greek IDN ccTLD .ελ for Greece.
+- ευ Greek xn--qxa6a (×1): **to the Inbox** as ευ (race): Greek IDN TLD .ευ for the European Union.
+- бг Cyrillic xn--90ae (×1): the model's name 'бг' is already in the bank: Cyrillic IDN ccTLD .бг for Bulgaria.
+- бел Cyrillic xn--90ais (×1): the model's name 'бел' is already in the bank: Cyrillic IDN ccTLD .бел for Belarus.
+- дети Cyrillic xn--d1acj3b (×1): the model's name 'дети' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .дети ("children").
+- ею Cyrillic xn--e1a4c (×1): **to the Inbox** as ею (heisenbug): Cyrillic IDN TLD .ею for the European Union.
+- испытание Cyrillic xn--80akhbyknj4f (×1): **to the Inbox** as испытание (heisenbug): Cyrillic IDN TLD .испытание ("test").
+- католик Cyrillic xn--80aqecdr1a (×1): the model's name 'католик' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .католик ("Catholic").
+- ком Cyrillic xn--j1aef (×1): the model's name 'ком' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .ком, the Cyrillic form of .com.
+- мкд Cyrillic xn--d1alf (×1): the model's name 'мкд' is already in the bank: Cyrillic IDN ccTLD .мкд for North Macedonia.
+- мон Cyrillic xn--l1acc (×1): the model's name 'мон' is already in the bank: Cyrillic IDN ccTLD .мон for Mongolia.
+- москва Cyrillic xn--80adxhks (×1): **to the Inbox** as москва (heisenbug): Cyrillic IDN TLD .москва (Moscow).
+- онлайн Cyrillic xn--80asehdb (×1): the model's name 'онлайн' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .онлайн ("online").
+- орг Cyrillic xn--c1avg (×1): the model's name 'орг' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .орг, the Cyrillic form of .org.
+- рус Cyrillic xn--p1acf (×1): the model's name 'рус' is already in the bank: Cyrillic IDN TLD .рус ("Russian").
+- рф Cyrillic xn--p1ai (×1): the model's name 'рф' is already in the bank: Cyrillic IDN ccTLD .рф for Russia.
+- сайт Cyrillic xn--80aswg (×1): the model's name 'сайт' is **in the Inbox only: still rejected in play**: Cyrillic IDN TLD .сайт ("site").
+- срб Cyrillic xn--90a3ac (×1): the model's name 'срб' is already in the bank: Cyrillic IDN ccTLD .срб for Serbia.
+- укр Cyrillic xn--j1amh (×1): the model's name 'укр' is already in the bank: Cyrillic IDN ccTLD .укр for Ukraine.
+- қаз Cyrillic xn--80ao21a (×1): the model's name 'қаз' is already in the bank: Cyrillic IDN ccTLD .қаз for Kazakhstan.
+- հայ Armenian xn--y9a3aq (×1): the model's name '.հայ' is already in the bank: Armenian IDN ccTLD .հայ (xn--y9a3aq) is in the DNS root zone.
+- कॉम Devanagari xn--11b4c3d (×1): the model's name '.कॉम' is **in the Inbox only: still rejected in play**: Devanagari IDN TLD .कॉम (xn--11b4c3d) is in the DNS root zone.
+- नेट Devanagari xn--c2br7g (×1): the model's name '.नेट' is **in the Inbox only: still rejected in play**: Devanagari IDN TLD .नेट (xn--c2br7g) is in the DNS root zone.
+- परीक्षा Devanagari xn--11b5bs3a9aj6g (×1): **to the Inbox** as .परीक्षा (heisenbug): Devanagari IDN TLD .परीक्षा (xn--11b5bs3a9aj6g) is in the DNS root zone.
+- भारत Devanagari xn--h2brj9c (×1): the model's name '.भारत' is **in the Inbox only: still rejected in play**: Devanagari IDN TLD .भारत (xn--h2brj9c) is in the DNS root zone.
+- भारतम् Devanagari xn--h2breg3eve (×1): **to the Inbox** as .भारतम् (heisenbug): Devanagari IDN TLD .भारतम् (xn--h2breg3eve) is in the DNS root zone.
+- भारोत Devanagari xn--h2brj9c8c (×1): the model's name '.भारोत' is **in the Inbox only: still rejected in play**: Devanagari IDN TLD .भारोत (xn--h2brj9c8c) is in the DNS root zone.
+- संगठन Devanagari xn--i1b6b1a6a2e (×1): the model's name '.संगठन' is **in the Inbox only: still rejected in play**: Devanagari IDN TLD .संगठन (xn--i1b6b1a6a2e) is in the DNS root zone.
+- বাংলা Bengali xn--54b7fta0cc (×1): the model's name '.বাংলা' is **in the Inbox only: still rejected in play**: Bengali IDN TLD .বাংলা (xn--54b7fta0cc) is in the DNS root zone.
+- ভারত Bengali xn--45brj9c (×1): **to the Inbox** as .ভারত (heisenbug): Bengali IDN TLD .ভারত (xn--45brj9c) is in the DNS root zone.
+- ভাৰত Bengali xn--45br5cyl (×1): **to the Inbox** as .ভাৰত (heisenbug): Assamese-script IDN TLD .ভাৰত (xn--45br5cyl) is in the DNS root zone.
+- ਭਾਰਤ Gurmukhi xn--s9brj9c (×1): **to the Inbox** as .ਭਾਰਤ (heisenbug): Gurmukhi IDN TLD .ਭਾਰਤ (xn--s9brj9c) is in the DNS root zone.
+- ભારત Gujarati xn--gecrj9c (×1): **to the Inbox** as .ભારત (heisenbug): Gujarati IDN TLD .ભારત (xn--gecrj9c) is in the DNS root zone.
+- ଭାରତ Oriya xn--3hcrj9c (×1): **to the Inbox** as .ଭାରତ (heisenbug): Odia IDN TLD .ଭାରତ (xn--3hcrj9c) is in the DNS root zone.
+- இந்தியா Tamil xn--xkc2dl3a5ee0h (×1): **to the Inbox** as .இந்தியா (heisenbug): Tamil IDN TLD .இந்தியா (xn--xkc2dl3a5ee0h) is in the DNS root zone.
+- இலங்கை Tamil xn--xkc2al3hye2a (×1): **to the Inbox** as .இலங்கை (heisenbug): Tamil IDN TLD .இலங்கை (xn--xkc2al3hye2a) is in the DNS root zone.
+- சிங்கப்பூர் Tamil xn--clchc0ea0b2g2a9gcd (×1): **to the Inbox** as .சிங்கப்பூர் (heisenbug): Tamil IDN TLD .சிங்கப்பூர் (xn--clchc0ea0b2g2a9gcd) is in the DNS root zone.
+- பரிட்சை Tamil xn--hlcj6aya9esc7a (×1): **to the Inbox** as .பரிட்சை (heisenbug): Tamil IDN TLD .பரிட்சை (xn--hlcj6aya9esc7a) is in the DNS root zone.
+- భారత్ Telugu xn--fpcrj9c3d (×1): **to the Inbox** as .భారత్ (heisenbug): Telugu IDN TLD .భారత్ (xn--fpcrj9c3d) is in the DNS root zone.
+- ಭಾರತ Kannada xn--2scrj9c (×1): **to the Inbox** as .ಭಾರತ (heisenbug): Kannada IDN TLD .ಭಾರತ (xn--2scrj9c) is in the DNS root zone.
+- ഭാരതം Malayalam xn--rvc1e0am3e (×1): **to the Inbox** as .ഭാരതം (heisenbug): Malayalam IDN TLD .ഭാരതം (xn--rvc1e0am3e) is in the DNS root zone.
+- ලංකා Sinhala xn--fzc2c9e2c (×1): **to the Inbox** as .ලංකා (heisenbug): Sinhala IDN TLD .ලංකා (xn--fzc2c9e2c) is in the DNS root zone.
+- คอม Thai xn--42c2d9a (×1): **to the Inbox** as .คอม (heisenbug): Thai IDN TLD .คอม (xn--42c2d9a) is in the DNS root zone.
+- ไทย Thai xn--o3cw4h (×1): **to the Inbox** as .ไทย (race): Thai IDN ccTLD .ไทย (xn--o3cw4h) is in the DNS root zone.
+- ລາວ Lao xn--q7ce6a (×1): **to the Inbox** as .ລາວ (heisenbug): Lao IDN ccTLD .ລາວ (xn--q7ce6a) is in the DNS root zone.
+- გე Georgian (×1): not an answer: No Georgian-script ccTLD is delegated in the root zone; the Georgian ccTLD is .ge.
+- ‏טעסט.‎ Hebrew xn--deba0ad (×1): **to the Inbox** as טעסט (race): Hebrew IDN for 'test', a delegated TLD in the root zone (xn--deba0ad).
+- ‏ישראל.‎ Hebrew xn--4dbrk0ce (×1): the model's name 'ישראל' is already in the bank: Hebrew IDN ccTLD for Israel, delegated in the root zone (xn--4dbrk0ce).
+- ‏קום.‎ Hebrew xn--9dbq2a (×1): the model's name 'קום' is **in the Inbox only: still rejected in play**: Hebrew IDN gTLD meaning 'com', delegated in the root zone (xn--9dbq2a).
+- ‏آزمایشی.‎ Arabic xn--hgbk6aj7f53bba (×1): **to the Inbox** as آزمایشی (heisenbug): Persian-script IDN for 'test', delegated in the root zone (xn--hgbk6aj7f53bba).
+- ‏إختبار.‎ Arabic xn--kgbechtv (×1): **to the Inbox** as إختبار (race): Arabic IDN for 'test', delegated in the root zone (xn--kgbechtv).
+- ‏ابوظبي.‎ Arabic xn--mgbca7dzdo (×1): the model's name 'ابوظبي' is **in the Inbox only: still rejected in play**: Arabic IDN gTLD for Abu Dhabi, delegated in the root zone (xn--mgbca7dzdo).
+- ‏اتصالات.‎ Arabic xn--mgbaakc7dvf (×1): the model's name 'اتصالات' is already in the bank: Arabic IDN gTLD for Etisalat, delegated in the root zone (xn--mgbaakc7dvf).
+- ‏ارامكو.‎ Arabic xn--mgba3a3ejt (×1): the model's name 'ارامكو' is already in the bank: Arabic IDN gTLD for Aramco, delegated in the root zone (xn--mgba3a3ejt).
+- ‏الاردن.‎ Arabic xn--mgbayh7gpa (×1): **to the Inbox** as الاردن (race): Arabic IDN ccTLD for Jordan, delegated in the root zone (xn--mgbayh7gpa).
+- ‏البحرين.‎ Arabic xn--mgbcpq6gpa1a (×1): **to the Inbox** as البحرين (race): Arabic IDN ccTLD for Bahrain, delegated in the root zone (xn--mgbcpq6gpa1a).
+- ‏الجزائر.‎ Arabic xn--lgbbat1ad8j (×1): **to the Inbox** as الجزائر (race): Arabic IDN ccTLD for Algeria, delegated in the root zone (xn--lgbbat1ad8j).
+- ‏السعودية.‎ Arabic xn--mgberp4a5d4ar (×1): **to the Inbox** as السعودية (race): Arabic IDN ccTLD for Saudi Arabia, delegated in the root zone (xn--mgberp4a5d4ar).
+- ‏العليان.‎ Arabic xn--mgba7c0bbn0a (×1): **to the Inbox** as العليان (heisenbug): Arabic IDN brand gTLD for Al Olayan, delegated in the root zone (xn--mgba7c0bbn0a).
+- ‏المغرب.‎ Arabic xn--mgbc0a9azcg (×1): **to the Inbox** as المغرب (race): Arabic IDN ccTLD for Morocco, delegated in the root zone (xn--mgbc0a9azcg).
+- ‏امارات.‎ Arabic xn--mgbaam7a8h (×1): **to the Inbox** as امارات (race): Arabic IDN ccTLD for the United Arab Emirates, delegated in the root zone (xn--mgbaam7a8h).
+- ‏ایران.‎ Arabic xn--mgba3a4f16a (×1): **to the Inbox** as ایران (race): Persian-script IDN ccTLD for Iran, delegated in the root zone (xn--mgba3a4f16a).
+- ‏بارت.‎ Arabic xn--mgbbh1a (×1): **to the Inbox** as بارت (heisenbug): Arabic-script IDN for 'Bharat' (India), delegated in the root zone (xn--mgbbh1a).
+- ‏بازار.‎ Arabic xn--mgbab2bd (×1): the model's name 'بازار' is **in the Inbox only: still rejected in play**: Arabic IDN gTLD meaning 'bazaar', delegated in the root zone (xn--mgbab2bd).
+- ‏بيتك.‎ Arabic xn--ngbe9e0a (×1): the model's name 'بيتك' is **in the Inbox only: still rejected in play**: Arabic IDN gTLD for Beitak (Kuwait Finance House), delegated in the root zone (xn--ngbe9e0a).
+- ‏بھارت.‎ Arabic xn--mgbbh1a71e (×1): **to the Inbox** as بھارت (heisenbug): Urdu-script IDN for 'Bharat' (India), delegated in the root zone (xn--mgbbh1a71e).
+- ‏تونس.‎ Arabic xn--pgbs0dh (×1): **to the Inbox** as تونس (race): Arabic IDN ccTLD for Tunisia, delegated in the root zone (xn--pgbs0dh).
+- ‏سودان.‎ Arabic xn--mgbpl2fh (×1): **to the Inbox** as سودان (race): Arabic IDN ccTLD for Sudan, delegated in the root zone (xn--mgbpl2fh).
+- ‏سورية.‎ Arabic xn--ogbpf8fl (×1): **to the Inbox** as سورية (race): Arabic IDN ccTLD for Syria, delegated in the root zone (xn--ogbpf8fl).
+- ‏شبكة.‎ Arabic xn--ngbc5azd (×1): the model's name 'شبكة' is **in the Inbox only: still rejected in play**: Arabic IDN gTLD meaning 'network', delegated in the root zone (xn--ngbc5azd).
+- ‏عراق.‎ Arabic xn--mgbtx2b (×1): **to the Inbox** as عراق (race): Iraq's Arabic-script ccTLD, delegated to the DNS root in 2010.
+- ‏عرب.‎ Arabic xn--ngbrx (×1): the model's name 'عرب' is **in the Inbox only: still rejected in play**: Arabic-script gTLD (.عرب, Arab) delegated to the DNS root.
+- ‏عمان.‎ Arabic xn--mgb9awbf (×1): **to the Inbox** as عمان (race): Oman's Arabic-script ccTLD in the DNS root.
+- ‏فلسطين.‎ Arabic xn--ygbi2ammx (×1): **to the Inbox** as فلسطين (race): Palestine's Arabic-script ccTLD in the DNS root.
+- ‏قطر.‎ Arabic xn--wgbl6a (×1): **to the Inbox** as قطر (race): Qatar's Arabic-script ccTLD in the DNS root.
+- ‏كاثوليك.‎ Arabic xn--mgbi4ecexp (×1): the model's name 'كاثوليك' is **in the Inbox only: still rejected in play**: Arabic-script form of the .catholic gTLD in the DNS root.
+- ‏كوم.‎ Arabic xn--fhbei (×1): the model's name 'كوم' is **in the Inbox only: still rejected in play**: Arabic-script form of the .com gTLD in the DNS root.
+- ‏مصر.‎ Arabic xn--wgbh1c (×1): the model's name 'مصر' is already in the bank: Egypt's Arabic-script ccTLD in the DNS root.
+- ‏مليسيا.‎ Arabic xn--mgbx4cd0ab (×1): **to the Inbox** as مليسيا (race): Malaysia's Arabic-script ccTLD in the DNS root.
+- ‏موبايلي.‎ Arabic xn--mgbb9fbpob (×1): the model's name 'موبايلي' is **in the Inbox only: still rejected in play**: Arabic-script gTLD for the Mobily brand in the DNS root.
+- ‏موريتانيا.‎ Arabic xn--mgbah1a3hjkrd (×1): **to the Inbox** as موريتانيا (race): Mauritania's Arabic-script ccTLD in the DNS root.
+- ‏موقع.‎ Arabic xn--4gbrim (×1): the model's name 'موقع' is **in the Inbox only: still rejected in play**: Arabic-script form of the .site gTLD in the DNS root.
+- ‏همراه.‎ Arabic xn--mgbt3dhd (×1): **to the Inbox** as همراه (heisenbug): Arabic-script gTLD (.hamrah) delegated to the DNS root.
+- ‏پاکستان.‎ Arabic xn--mgbai9azgqp6j (×1): **to the Inbox** as پاکستان (race): Pakistan's Urdu/Persian-script ccTLD in the DNS root.
+- ‏ڀارت.‎ Arabic xn--mgbgu82a (×1): **to the Inbox** as ڀارت (race): India's Sindhi-script ccTLD (.bharat) in the DNS root.
+- みんな Hiragana xn--q9jyb4c (×1): the model's name 'みんな' is **in the Inbox only: still rejected in play**: Japanese-script gTLD (.みんな, 'everyone') in the DNS root.
+- アマゾン Katakana xn--cckwcxetd (×1): the model's name 'アマゾン' is already in the bank: Katakana-script form of the .amazon gTLD in the DNS root.
+- クラウド Katakana xn--gckr3f0f (×1): the model's name 'クラウド' is **in the Inbox only: still rejected in play**: Katakana-script form of the .cloud gTLD in the DNS root.
+- グーグル Katakana xn--qcka1pmc (×1): the model's name 'グーグル' is already in the bank: Katakana-script form of the .google gTLD in the DNS root.
+- コム Katakana xn--tckwe (×1): the model's name 'コム' is **in the Inbox only: still rejected in play**: Katakana-script form of the .com gTLD in the DNS root.
+- ストア Katakana xn--cck2b3b (×1): the model's name 'ストア' is **in the Inbox only: still rejected in play**: Katakana-script form of the .store gTLD in the DNS root.
+- セール Katakana xn--1ck2e1b (×1): **to the Inbox** as セール (heisenbug): Katakana-script form of the .sale gTLD in the DNS root.
+- テスト Katakana xn--zckzah (×1): **to the Inbox** as テスト (heisenbug): Katakana-script form of the .test gTLD in the DNS root.
+- ファッション Katakana xn--bck1b9a5dre4c (×1): **to the Inbox** as ファッション (heisenbug): Katakana-script form of the .fashion gTLD in the DNS root.
+- ポイント Katakana xn--eckvdtc9d (×1): the model's name 'ポイント' is **in the Inbox only: still rejected in play**: Katakana-script form of the .point gTLD in the DNS root.
+- 世界 Han xn--rhqv96g (×1): the model's name '世界' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .世界 ("world") in the DNS root zone since 2014.
+- 中信 Han xn--fiq64b (×1): the model's name '中信' is already in the bank: Delegated IDN gTLD .中信 (CITIC) in the DNS root zone.
+- 中国 Han xn--fiqs8s (×1): **to the Inbox** as 中国 (leak): IDN ccTLD .中国 (China) in the DNS root zone.
+- 中國 Han xn--fiqz9s (×1): **to the Inbox** as 中國 (leak): Traditional-character IDN ccTLD .中國 (China) in the DNS root zone.
+- 中文网 Han xn--fiq228c5hs (×1): the model's name '中文网' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .中文网 ("Chinese web") in the DNS root zone.
+- 亚马逊 Han xn--jlq480n2rg (×1): the model's name '亚马逊' is already in the bank: Delegated IDN gTLD .亚马逊 (Amazon) in the DNS root zone.
+- 企业 Han xn--vhquv (×1): **to the Inbox** as 企业 (heisenbug): Delegated IDN gTLD .企业 ("enterprise") in the DNS root zone.
+- 佛山 Han xn--1qqw23a (×1): the model's name '佛山' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .佛山 (Foshan) in the DNS root zone.
+- 信息 Han xn--vuq861b (×1): the model's name '信息' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .信息 ("information") in the DNS root zone.
+- 健康 Han xn--nyqy26a (×1): **to the Inbox** as 健康 (heisenbug): Delegated IDN gTLD .健康 ("health") in the DNS root zone.
+- 八卦 Han xn--45q11c (×1): **to the Inbox** as 八卦 (heisenbug): Delegated IDN gTLD .八卦 ("gossip") in the DNS root zone.
+- 公司 Han xn--55qx5d (×1): the model's name '公司' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .公司 ("company") in the DNS root zone.
+- 公益 Han xn--55qw42g (×1): the model's name '公益' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .公益 ("charity") in the DNS root zone.
+- 台湾 Han xn--kprw13d (×1): the model's name '台湾' is already in the bank: IDN ccTLD .台湾 (Taiwan) in the DNS root zone.
+- 台灣 Han xn--kpry57d (×1): the model's name '台灣' is already in the bank: Traditional-character IDN ccTLD .台灣 (Taiwan) in the DNS root zone.
+- 商城 Han xn--czru2d (×1): the model's name '商城' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .商城 ("shopping mall") in the DNS root zone.
+- 商店 Han xn--czrs0t (×1): **to the Inbox** as 商店 (heisenbug): Delegated IDN gTLD .商店 ("store") in the DNS root zone.
+- 商标 Han xn--czr694b (×1): the model's name '商标' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .商标 ("trademark") in the DNS root zone.
+- 嘉里 Han xn--w4rs40l (×1): **to the Inbox** as 嘉里 (heisenbug): Delegated IDN gTLD .嘉里 (Kerry) in the DNS root zone.
+- 嘉里大酒店 Han xn--w4r85el8fhu5dnra (×1): **to the Inbox** as 嘉里大酒店 (heisenbug): Delegated IDN gTLD .嘉里大酒店 (Kerry Hotels) in the DNS root zone.
+- 在线 Han xn--3ds443g (×1): the model's name '在线' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .在线 ("online") in the DNS root zone.
+- 大众汽车 Han xn--3oq18vl8pn36a (×1): **to the Inbox** as 大众汽车 (heisenbug): Delegated IDN gTLD .大众汽车 (Volkswagen) in the DNS root zone.
+- 大拿 Han xn--pssy2u (×1): **to the Inbox** as 大拿 (heisenbug): Delegated IDN gTLD .大拿 ("expert") in the DNS root zone.
+- 天主教 Han xn--tiq49xqyj (×1): **to the Inbox** as 天主教 (heisenbug): Delegated IDN gTLD .天主教 ("Catholic") in the DNS root zone.
+- 娱乐 Han xn--fjq720a (×1): **to the Inbox** as 娱乐 (heisenbug): Delegated IDN gTLD .娱乐 ("entertainment") in the DNS root zone.
+- 家電 Han xn--fct429k (×1): **to the Inbox** as .家電 (heisenbug): Delegated IDN gTLD .家電 (xn--fct429k) in the root zone.
+- 工行 Han xn--estv75g (×1): the model's name '.工行' is already in the bank: Delegated IDN gTLD .工行 (xn--estv75g), used by ICBC, in the root zone.
+- 广东 Han xn--xhq521b (×1): the model's name '.广东' is **in the Inbox only: still rejected in play**: Delegated IDN TLD .广东 (xn--xhq521b) for Guangdong in the root zone.
+- 微博 Han xn--9krt00a (×1): the model's name '.微博' is already in the bank: Delegated IDN gTLD .微博 (xn--9krt00a) in the root zone.
+- 慈善 Han xn--30rr7y (×1): the model's name '.慈善' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .慈善 (xn--30rr7y) in the root zone.
+- 我爱你 Han xn--6qq986b3xl (×1): the model's name '.我爱你' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .我爱你 (xn--6qq986b3xl) in the root zone.
+- 手机 Han xn--kput3i (×1): the model's name '.手机' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .手机 (xn--kput3i) in the root zone.
+- 手表 Han xn--kpu716f (×1): **to the Inbox** as .手表 (heisenbug): Delegated IDN gTLD .手表 (xn--kpu716f) in the root zone.
+- 招聘 Han xn--otu796d (×1): **to the Inbox** as .招聘 (heisenbug): Delegated IDN gTLD .招聘 (xn--otu796d) in the root zone.
+- 政务 Han xn--zfr164b (×1): **to the Inbox** as .政务 (heisenbug): Delegated IDN gTLD .政务 (xn--zfr164b) in the root zone.
+- 政府 Han xn--mxtq1m (×1): the model's name '.政府' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .政府 (xn--mxtq1m) in the root zone.
+- 新加坡 Han xn--yfro4i67o (×1): **to the Inbox** as .新加坡 (race): Delegated IDN TLD .新加坡 (xn--yfro4i67o) for Singapore in the root zone.
+- 新闻 Han xn--efvy88h (×1): **to the Inbox** as .新闻 (race): Delegated IDN gTLD .新闻 (xn--efvy88h) in the root zone.
+- 时尚 Han xn--9et52u (×1): **to the Inbox** as .时尚 (heisenbug): Delegated IDN gTLD .时尚 (xn--9et52u) in the root zone.
+- 書籍 Han xn--rovu88b (×1): **to the Inbox** as .書籍 (heisenbug): Delegated IDN gTLD .書籍 (xn--rovu88b) in the root zone.
+- 机构 Han xn--nqv7f (×1): the model's name '.机构' is **in the Inbox only: still rejected in play**: Delegated IDN gTLD .机构 (xn--nqv7f) in the root zone.
+- 测试 Han xn--0zwm56d (×1): **to the Inbox** as .测试 (race): Delegated IDN gTLD .测试 (xn--0zwm56d) in the root zone.
+- 淡马锡 Han xn--b4w605ferd (×1): the model's name '.淡马锡' is already in the bank: Delegated IDN gTLD .淡马锡 (xn--b4w605ferd) for Temasek in the root zone.
+- 測試 Han xn--g6w251d (×1): **to the Inbox** as .測試 (heisenbug): Delegated IDN gTLD .測試 (xn--g6w251d), the traditional-character form of test, in the root zone.
+- 游戏 Han xn--unup4y (×1): **to the Inbox** as .游戏 (race): Delegated IDN gTLD .游戏 (xn--unup4y) in the root zone.
+- 澳門 Han xn--mix891f (×1): **to the Inbox** as .澳門 (race): Delegated IDN TLD .澳門 (xn--mix891f) for Macau in the root zone.
+- 点看 Han xn--3pxu8k (×1): **to the Inbox** as .点看 (heisenbug): Delegated IDN gTLD .点看 (xn--3pxu8k) in the root zone.
+- 珠宝 Han xn--pbt977c (×1): **to the Inbox** as .珠宝 (heisenbug): Delegated IDN gTLD .珠宝 (xn--pbt977c) in the root zone.
+- 移动 Han xn--6frz82g (×1): the model's name '.移动' is already in the bank: Delegated IDN gTLD .移动 (xn--6frz82g) in the root zone.
+- 组织机构 Han xn--nqv7fs00ema (×1): **to the Inbox** as .组织机构 (heisenbug): Delegated IDN gTLD .组织机构 (xn--nqv7fs00ema) in the root zone.
+- 网址 Han xn--ses554g (×1): the model's name '网址' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .网址 (xn--ses554g) is delegated in the DNS root zone.
+- 网店 Han xn--hxt814e (×1): **to the Inbox** as 网店 (race): Chinese IDN TLD .网店 (xn--hxt814e) is delegated in the DNS root zone.
+- 网站 Han xn--5tzm5g (×1): the model's name '网站' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .网站 (xn--5tzm5g) is delegated in the DNS root zone.
+- 网络 Han xn--io0a7i (×1): the model's name '网络' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .网络 (xn--io0a7i) is delegated in the DNS root zone.
+- 联通 Han xn--8y0a063a (×1): **to the Inbox** as 联通 (heisenbug): Chinese IDN TLD .联通 (xn--8y0a063a) for China Unicom is in the DNS root zone.
+- 诺基亚 Han xn--jlq61u9w7b (×1): **to the Inbox** as 诺基亚 (heisenbug): Chinese IDN TLD .诺基亚 (xn--jlq61u9w7b) for Nokia is in the DNS root zone.
+- 谷歌 Han xn--flw351e (×1): the model's name '谷歌' is already in the bank: Chinese IDN TLD .谷歌 (xn--flw351e) for Google is in the DNS root zone.
+- 购物 Han xn--g2xx48c (×1): the model's name '购物' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .购物 (xn--g2xx48c) is delegated in the DNS root zone.
+- 通販 Han xn--gk3at1e (×1): **to the Inbox** as 通販 (heisenbug): Japanese IDN TLD .通販 (xn--gk3at1e) is delegated in the DNS root zone.
+- 集团 Han xn--3bst00m (×1): the model's name '集团' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .集团 (xn--3bst00m) is delegated in the DNS root zone.
+- 電訊盈科 Han xn--fzys8d69uvgm (×1): **to the Inbox** as 電訊盈科 (heisenbug): Chinese IDN TLD .電訊盈科 (xn--fzys8d69uvgm) for PCCW is in the DNS root zone.
+- 飞利浦 Han xn--kcrx77d1x4a (×1): **to the Inbox** as 飞利浦 (heisenbug): Chinese IDN TLD .飞利浦 (xn--kcrx77d1x4a) for Philips is in the DNS root zone.
+- 食品 Han xn--jvr189m (×1): **to the Inbox** as 食品 (heisenbug): Chinese IDN TLD .食品 (xn--jvr189m) is delegated in the DNS root zone.
+- 餐厅 Han xn--imr513n (×1): **to the Inbox** as 餐厅 (heisenbug): Chinese IDN TLD .餐厅 (xn--imr513n) is delegated in the DNS root zone.
+- 香格里拉 Han xn--5su34j936bgsg (×1): the model's name '香格里拉' is **in the Inbox only: still rejected in play**: Chinese IDN TLD .香格里拉 (xn--5su34j936bgsg) for Shangri-La is in the DNS root zone.
+- 香港 Han xn--j6w193g (×1): **to the Inbox** as 香港 (race): Chinese IDN TLD .香港 (xn--j6w193g) for Hong Kong is in the DNS root zone.
+- 닷넷 Hangul xn--t60b56a (×1): the model's name '닷넷' is **in the Inbox only: still rejected in play**: Korean IDN TLD .닷넷 (xn--t60b56a), the Korean form of .net, is in the DNS root zone.
+- 닷컴 Hangul xn--mk1bu44c (×1): **to the Inbox** as 닷컴 (leak): Korean IDN TLD .닷컴 (xn--mk1bu44c), the Korean form of .com, is in the DNS root zone.
+- 삼성 Hangul xn--cg4bki (×1): the model's name '삼성' is already in the bank: Korean IDN TLD .삼성 (xn--cg4bki) for Samsung is in the DNS root zone.
+- 테스트 Hangul xn--9t4b11yi5a (×1): **to the Inbox** as 테스트 (heisenbug): Korean IDN TLD .테스트 (xn--9t4b11yi5a), meaning test, is in the DNS root zone.
+- 한국 Hangul xn--3e0b707e (×1): the model's name '한국' is already in the bank: Korean IDN ccTLD .한국 (xn--3e0b707e) for Korea is in the DNS root zone.

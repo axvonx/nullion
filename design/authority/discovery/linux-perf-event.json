@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+   "why": "The official perf-list(1) man page. It explains the event classes (hw, sw, cache, tracepoint, pmu, sdt, metric) and the event name syntax, and it names example events like cycles, instructions, cache-misses and L1-dcache-loads. It is not a complete list of event names."
+  },
+  {
+   "url": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+   "why": "The perf_event_open(2) man page by its author. It lists every generic hardware event (PERF_COUNT_HW_*), hardware cache ID, op and result (PERF_COUNT_HW_CACHE_*), and software event (PERF_COUNT_SW_*), with descriptions."
+  },
+  {
+   "url": "https://sources.debian.org/src/libbpf/1.6.3-1/include/uapi/linux/perf_event.h",
+   "why": "The kernel UAPI header with the full enums of generic hardware, cache and software events. This is the authoritative source-code list."
+  },
+  {
+   "url": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+   "why": "A second copy of the perf_event.h enum tables (PERF_COUNT_HW_*, PERF_COUNT_SW_*, cache IDs) from the kernel source."
+  },
+  {
+   "url": "https://man.archlinux.org/man/perf-list.1.en.txt",
+   "why": "A plain-text copy of perf-list(1) that a script can parse easily. It has the same event classes and examples as the man7.org page."
+  },
+  {
+   "url": "https://docs.kernel.org/6.19/trace/events.html",
+   "why": "The kernel's Event Tracing docs. They explain where tracepoint names (subsystem:event) are listed, in available_events and /sys/kernel/tracing/events, but they don't list the names themselves. The full tracepoint set exists only per kernel, on a live system or in the source tree."
+  }
+ ]
+}

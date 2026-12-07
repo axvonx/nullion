@@ -1,0 +1,3378 @@
+{
+ "consensus-protocol": {
+  "10.1137/S0097539796307698": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "10.1137/S0097539796307698"
+   }
+  ],
+  "Abd-El-Malek et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abd-El-Malek et al"
+   }
+  ],
+  "Abraham et al. [ 28 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abraham et al. [ 28 ]"
+   }
+  ],
+  "Acceptors can accept multiple values": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acceptors can accept multiple values"
+   }
+  ],
+  "Agbo et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Agbo et al"
+   }
+  ],
+  "Aguilera and Toueg": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aguilera and Toueg"
+   }
+  ],
+  "Amir et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amir et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amir et al"
+   }
+  ],
+  "Androulaki et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Androulaki et al"
+   }
+  ],
+  "Apache Cassandra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache Cassandra"
+   }
+  ],
+  "Apache ZooKeeper": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache ZooKeeper"
+   }
+  ],
+  "Arun et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arun et al"
+   }
+  ],
+  "Atomic Broadcast": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Atomic Broadcast"
+   }
+  ],
+  "Attiya and Welch": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Attiya and Welch"
+   }
+  ],
+  "Aublin et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aublin et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aublin et al"
+   }
+  ],
+  "Ayub Khan et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ayub Khan et al"
+   }
+  ],
+  "BEAT0": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAT0"
+   }
+  ],
+  "BEAT1": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAT1"
+   }
+  ],
+  "BEAT2": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAT2"
+   }
+  ],
+  "BEAT3": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAT3"
+   }
+  ],
+  "BEAT4": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAT4"
+   }
+  ],
+  "Bach et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bach et al"
+   }
+  ],
+  "Back to Abstract": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Back to Abstract"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Back to Abstract"
+   }
+  ],
+  "Baek and Zheng": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Baek and Zheng"
+   }
+  ],
+  "Bano et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bano et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bano et al"
+   }
+  ],
+  "Basha et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Basha et al"
+   }
+  ],
+  "Baudet et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Baudet et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Baudet et al"
+   }
+  ],
+  "Ben-Or and El-Yaniv": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ben-Or and El-Yaniv"
+   }
+  ],
+  "Ben-Or et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ben-Or et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ben-Or et al"
+   }
+  ],
+  "Ben-Or’s Randomized Consensus": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ben-Or’s Randomized Consensus"
+   }
+  ],
+  "Ben-Or’s binary consensus": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ben-Or’s binary consensus"
+   }
+  ],
+  "Bessani et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bessani et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bessani et al"
+   }
+  ],
+  "Bezerra et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bezerra et al"
+   }
+  ],
+  "Bracha and Toueg": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bracha and Toueg"
+   }
+  ],
+  "Bracha’s RBC": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bracha’s RBC"
+   }
+  ],
+  "Bracha’s Reliable Broadcast": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bracha’s Reliable Broadcast"
+   }
+  ],
+  "Buchman et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buchman et al"
+   }
+  ],
+  "Buser et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buser et al"
+   }
+  ],
+  "Buterin and Griffith": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buterin and Griffith"
+   }
+  ],
+  "Byzantine Agreement / Broadcast": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine Agreement / Broadcast"
+   }
+  ],
+  "Byzantine Agreement Made Trivial [ 29 ] [ 30 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine Agreement Made Trivial [ 29 ] [ 30 ]"
+   }
+  ],
+  "Byzantine Generals problem": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine Generals problem"
+   }
+  ],
+  "Byzantine agreement": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine agreement"
+   }
+  ],
+  "Byzantine failure": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine failure"
+   }
+  ],
+  "Byzantine failures": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byzantine failures"
+   }
+  ],
+  "Cachin and Poritz": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cachin and Poritz"
+   }
+  ],
+  "Cachin and Vukolić": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cachin and Vukolić"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cachin and Vukolić"
+   }
+  ],
+  "Cachin et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cachin et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cachin et al"
+   }
+  ],
+  "Cao et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cao et al"
+   }
+  ],
+  "Castro and Liskov": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Castro and Liskov"
+   }
+  ],
+  "Castro et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Castro et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Castro et al"
+   }
+  ],
+  "Cerdeira et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cerdeira et al"
+   }
+  ],
+  "Chandra and Toueg": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chandra and Toueg"
+   }
+  ],
+  "Chandra–Toueg consensus algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chandra–Toueg consensus algorithm"
+   }
+  ],
+  "Chang et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chang et al"
+   }
+  ],
+  "Chockler et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chockler et al"
+   }
+  ],
+  "Chun et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chun et al"
+   }
+  ],
+  "Clement et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clement et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clement et al"
+   }
+  ],
+  "Cloutier et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cloutier et al"
+   }
+  ],
+  "Consensus number": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Consensus number"
+   }
+  ],
+  "Correia et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Correia et al"
+   }
+  ],
+  "Cowling et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cowling et al"
+   }
+  ],
+  "Crain et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Crain et al"
+   }
+  ],
+  "Daian et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Daian et al"
+   }
+  ],
+  "Danezis et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Danezis et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Danezis et al"
+   }
+  ],
+  "David.Flynn@glasgow.ac.uk": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "David.Flynn@glasgow.ac.uk"
+   }
+  ],
+  "Decker et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Decker et al"
+   }
+  ],
+  "Ding and Schmidt": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ding and Schmidt"
+   }
+  ],
+  "Distler et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distler et al"
+   }
+  ],
+  "Dolev and Strong": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dolev and Strong"
+   }
+  ],
+  "Dolev et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dolev et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dolev et al"
+   }
+  ],
+  "Dolev et al. [ 23 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dolev et al. [ 23 ]"
+   }
+  ],
+  "Dolev-Strong [ 2 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dolev-Strong [ 2 ]"
+   }
+  ],
+  "Dorri et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dorri et al"
+   }
+  ],
+  "Doudou et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Doudou et al"
+   }
+  ],
+  "Download PDF": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download PDF"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download PDF"
+   }
+  ],
+  "Duan et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duan et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duan et al"
+   }
+  ],
+  "Dwork et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dwork et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dwork et al"
+   }
+  ],
+  "Eischer and Distler": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Eischer and Distler"
+   }
+  ],
+  "Fan et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fan et al"
+   }
+  ],
+  "Fei et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fei et al"
+   }
+  ],
+  "Feldman-Micali [ 24 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feldman-Micali [ 24 ]"
+   }
+  ],
+  "Feng et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feng et al"
+   }
+  ],
+  "Fernández-Caramés and Fraga-Lamas": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fernández-Caramés and Fraga-Lamas"
+   }
+  ],
+  "Fischer et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fischer et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fischer et al"
+   }
+  ],
+  "Gai et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gai et al"
+   }
+  ],
+  "Gangwal et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gangwal et al"
+   }
+  ],
+  "Gao et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gao et al"
+   }
+  ],
+  "Garay et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Garay et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Garay et al"
+   }
+  ],
+  "Gilad et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gilad et al"
+   }
+  ],
+  "Google Analytics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Analytics"
+   }
+  ],
+  "Guan et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guan et al"
+   }
+  ],
+  "Guerraoui et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guerraoui et al"
+   }
+  ],
+  "Gueta et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gueta et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gueta et al"
+   }
+  ],
+  "Guo et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guo et al"
+   }
+  ],
+  "Gupta et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gupta et al"
+   }
+  ],
+  "Han et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Han et al"
+   }
+  ],
+  "Hendricks et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hendricks et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hendricks et al"
+   }
+  ],
+  "Herlihy and Wing": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Herlihy and Wing"
+   }
+  ],
+  "HoneyBadger [ 27 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HoneyBadger [ 27 ]"
+   }
+  ],
+  "Hong et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hong et al"
+   }
+  ],
+  "Hoyme and Driscoll": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hoyme and Driscoll"
+   }
+  ],
+  "Huang et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Huang et al"
+   }
+  ],
+  "Huo et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Huo et al"
+   }
+  ],
+  "IBM SAN Volume Controller": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IBM SAN Volume Controller"
+   }
+  ],
+  "ISBN": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISBN"
+   }
+  ],
+  "Interactive Consistency": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interactive Consistency"
+   }
+  ],
+  "JSTOR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JSTOR"
+   }
+  ],
+  "Johnson and Thomas": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Johnson and Thomas"
+   }
+  ],
+  "Kapitza et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kapitza et al"
+   }
+  ],
+  "Kapritsos et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kapritsos et al"
+   }
+  ],
+  "Karlsson et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Karlsson et al"
+   }
+  ],
+  "Keidar et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keidar et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keidar et al"
+   }
+  ],
+  "Kelkar et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kelkar et al"
+   }
+  ],
+  "Kihlstrom et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kihlstrom et al"
+   }
+  ],
+  "King and Saia": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "King and Saia"
+   }
+  ],
+  "Kogias et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kogias et al"
+   }
+  ],
+  "Kokoris-Kogias et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kokoris-Kogias et al"
+   }
+  ],
+  "Kong et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kong et al"
+   }
+  ],
+  "Kopetz and Grunsteidl": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kopetz and Grunsteidl"
+   }
+  ],
+  "Kotla and Dahlin": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kotla and Dahlin"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kotla and Dahlin"
+   }
+  ],
+  "Kotla et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kotla et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kotla et al"
+   }
+  ],
+  "Kwak et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kwak et al"
+   }
+  ],
+  "L A T E xml": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "L A T E xml"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "L A T E xml"
+   }
+  ],
+  "LAMPORT et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LAMPORT et al"
+   }
+  ],
+  "Lamport et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lamport et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lamport et al"
+   }
+  ],
+  "Learn how and when to remove this message": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn how and when to remove this message"
+   }
+  ],
+  "Lewenberg et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lewenberg et al"
+   }
+  ],
+  "Li and Mazieres": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Li and Mazieres"
+   }
+  ],
+  "Li et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Li et al"
+   }
+  ],
+  "Liu et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Liu et al"
+   }
+  ],
+  "Lynch and Fischer": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lynch and Fischer"
+   }
+  ],
+  "MacWilliams and Sloane": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MacWilliams and Sloane"
+   }
+  ],
+  "Malkhi and Reiter": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Malkhi and Reiter"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Malkhi and Reiter"
+   }
+  ],
+  "Mamun et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mamun et al"
+   }
+  ],
+  "Message types": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Message types"
+   }
+  ],
+  "Messages may be lost": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Messages may be lost"
+   }
+  ],
+  "Micali et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Micali et al"
+   }
+  ],
+  "Michael J. Fischer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael J. Fischer"
+   }
+  ],
+  "Miller et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Miller et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Miller et al"
+   }
+  ],
+  "Milosevic et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Milosevic et al"
+   }
+  ],
+  "Moraru et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Moraru et al"
+   }
+  ],
+  "Mostefaoui et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mostefaoui et al"
+   }
+  ],
+  "Motepalli and Jacobsen": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Motepalli and Jacobsen"
+   }
+  ],
+  "NAK": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAK"
+   }
+  ],
+  "Nadini et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nadini et al"
+   }
+  ],
+  "Natanelov et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Natanelov et al"
+   }
+  ],
+  "Natoli et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Natoli et al"
+   }
+  ],
+  "Nazer and Gastpar": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nazer and Gastpar"
+   }
+  ],
+  "Neiheiser et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Neiheiser et al"
+   }
+  ],
+  "Nguyen et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nguyen et al"
+   }
+  ],
+  "Ongaro and Ousterhout": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ongaro and Ousterhout"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ongaro and Ousterhout"
+   }
+  ],
+  "Operational Status": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operational Status"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operational Status"
+   }
+  ],
+  "Overbeck and Sendrier": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overbeck and Sendrier"
+   }
+  ],
+  "Owicki and Gries": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Owicki and Gries"
+   }
+  ],
+  "Owicki and Lamport": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Owicki and Lamport"
+   }
+  ],
+  "PBFT [ 26 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PBFT [ 26 ]"
+   }
+  ],
+  "Panait and Luke": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Panait and Luke"
+   }
+  ],
+  "Paxos consensus algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Paxos consensus algorithm"
+   }
+  ],
+  "Paxos\" computer science": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"Paxos\" computer science"
+   }
+  ],
+  "Pease et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pease et al"
+   }
+  ],
+  "Pease-Shostak-Lamport [ 10 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pease-Shostak-Lamport [ 10 ]"
+   }
+  ],
+  "Pedone et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pedone et al"
+   }
+  ],
+  "Peterson and Fischer": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Peterson and Fischer"
+   }
+  ],
+  "Plank and Greenan": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Plank and Greenan"
+   }
+  ],
+  "Poon and Dryja": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Poon and Dryja"
+   }
+  ],
+  "Processors can send messages to any other processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processors can send messages to any other processor"
+   }
+  ],
+  "Processors may experience failures": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processors may experience failures"
+   }
+  ],
+  "Public Key Infrastructure": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Public Key Infrastructure"
+   }
+  ],
+  "Qu et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qu et al"
+   }
+  ],
+  "Quantum Byzantine agreement": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quantum Byzantine agreement"
+   }
+  ],
+  "Queiroz et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Queiroz et al"
+   }
+  ],
+  "RDMA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RDMA"
+   }
+  ],
+  "Reiter and Birman": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reiter and Birman"
+   }
+  ],
+  "Review Paper": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Review Paper"
+   }
+  ],
+  "S2CID": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "S2CID"
+   }
+  ],
+  "SIAM Journal on Computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIAM Journal on Computing"
+   }
+  ],
+  "Santana and Albareda": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Santana and Albareda"
+   }
+  ],
+  "Sapirshtein et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sapirshtein et al"
+   }
+  ],
+  "Serafini et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Serafini et al"
+   }
+  ],
+  "Shamis et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shamis et al"
+   }
+  ],
+  "Shapiro et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shapiro et al"
+   }
+  ],
+  "Shoup and Gennaro": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shoup and Gennaro"
+   }
+  ],
+  "Siewiorek and Narasimhan": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Siewiorek and Narasimhan"
+   }
+  ],
+  "Skip to main content": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to main content"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to main content"
+   }
+  ],
+  "Sompolinsky and Zohar": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sompolinsky and Zohar"
+   }
+  ],
+  "Song et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Song et al"
+   }
+  ],
+  "Spiegelman et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spiegelman et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spiegelman et al"
+   }
+  ],
+  "Stathakopoulou et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stathakopoulou et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stathakopoulou et al"
+   }
+  ],
+  "Sukhodolskiy and Zapechnikov": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sukhodolskiy and Zapechnikov"
+   }
+  ],
+  "Terminating Reliable Broadcast": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminating Reliable Broadcast"
+   }
+  ],
+  "Tessler et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tessler et al"
+   }
+  ],
+  "Thakkar et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thakkar et al"
+   }
+  ],
+  "The Grand Comparison Table": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Grand Comparison Table"
+   }
+  ],
+  "The Jepsen Reality Check": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Jepsen Reality Check"
+   }
+  ],
+  "The Protocols Under Comparison": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Protocols Under Comparison"
+   }
+  ],
+  "Total Ordering Protocol": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Total Ordering Protocol"
+   }
+  ],
+  "Two generals problem": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Two generals problem"
+   }
+  ],
+  "Two-phase commit protocol": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Two-phase commit protocol"
+   }
+  ],
+  "Uniform consensus": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Uniform consensus"
+   }
+  ],
+  "Vector consensus": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector consensus"
+   }
+  ],
+  "Veronese et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Veronese et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Veronese et al"
+   }
+  ],
+  "Walter et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Walter et al"
+   }
+  ],
+  "Wang et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wang et al"
+   }
+  ],
+  "Wensley et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wensley et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wensley et al"
+   }
+  ],
+  "Werner et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Werner et al"
+   }
+  ],
+  "What the Papers Claim vs. What You Actually Get": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What the Papers Claim vs. What You Actually Get"
+   }
+  ],
+  "What “Message Complexity” Actually Means in Practice": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What “Message Complexity” Actually Means in Practice"
+   }
+  ],
+  "Why HTML?": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why HTML?"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why HTML?"
+   }
+  ],
+  "Wu et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wu et al"
+   }
+  ],
+  "XXXXXXX.XXXXXXX": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XXXXXXX.XXXXXXX"
+   }
+  ],
+  "Xiao et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xiao et al"
+   }
+  ],
+  "Xie et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xie et al"
+   }
+  ],
+  "Xu et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xu et al"
+   }
+  ],
+  "Yang et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yang et al"
+   }
+  ],
+  "Yin et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yin et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yin et al"
+   }
+  ],
+  "Zhang and Jacobsen": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zhang and Jacobsen"
+   }
+  ],
+  "Zhang et al": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zhang et al"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zhang et al"
+   }
+  ],
+  "Zongyao et al": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zongyao et al"
+   }
+  ],
+  "adding citations to reliable sources": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding citations to reliable sources"
+   }
+  ],
+  "asynchronous system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asynchronous system"
+   }
+  ],
+  "atomic": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atomic"
+   }
+  ],
+  "atomic broadcasts": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atomic broadcasts"
+   }
+  ],
+  "barrier to entry": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "barrier to entry"
+   }
+  ],
+  "barriers to entry": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "barriers to entry"
+   }
+  ],
+  "blockchain": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "blockchain"
+   }
+  ],
+  "books": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "books"
+   }
+  ],
+  "checkpoint": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "checkpoint"
+   }
+  ],
+  "chentao.yue@sydney.edu.au": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "chentao.yue@sydney.edu.au"
+   }
+  ],
+  "clock synchronization": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "clock synchronization"
+   }
+  ],
+  "cloud computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cloud computing"
+   }
+  ],
+  "commit": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "commit"
+   }
+  ],
+  "commutative operations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "commutative operations"
+   }
+  ],
+  "compare-and-swap": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compare-and-swap"
+   }
+  ],
+  "computer science": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer science"
+   }
+  ],
+  "consensus": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "consensus"
+   }
+  ],
+  "control theory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "control theory"
+   }
+  ],
+  "critical sections": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "critical sections"
+   }
+  ],
+  "cryptocurrency": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cryptocurrency"
+   }
+  ],
+  "data structure": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data structure"
+   }
+  ],
+  "database": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "database"
+   }
+  ],
+  "deterministic algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deterministic algorithm"
+   }
+  ],
+  "developer contributions": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "developer contributions"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "developer contributions"
+   }
+  ],
+  "distributed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed"
+   }
+  ],
+  "distributed computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed computing"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed computing"
+   }
+  ],
+  "distributed ledger": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed ledger"
+   }
+  ],
+  "distributed lock service": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed lock service"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed lock service"
+   }
+  ],
+  "distributed transaction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed transaction"
+   }
+  ],
+  "doi": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "doi"
+   }
+  ],
+  "etcd": [
+   {
+    "source": "https://cloudstreet-dev.github.io/The-Agony-of-Consensus-Algorithms/ch19-tradeoff-matrix.html",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "etcd"
+   }
+  ],
+  "fairness assumptions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fairness assumptions"
+   }
+  ],
+  "fault tolerance": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault tolerance"
+   }
+  ],
+  "fault-tolerant": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault-tolerant"
+   }
+  ],
+  "fei.pan@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fei.pan@mail.utoronto.ca"
+   }
+  ],
+  "fetch-and-add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fetch-and-add"
+   }
+  ],
+  "for Healthcare": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "for Healthcare"
+   }
+  ],
+  "for mass adoption": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "for mass adoption"
+   }
+  ],
+  "further explanation needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "further explanation needed"
+   }
+  ],
+  "gbcast": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gbcast"
+   }
+  ],
+  "gengrui.zhang@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gengrui.zhang@mail.utoronto.ca"
+   }
+  ],
+  "graph database": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "graph database"
+   }
+  ],
+  "h.wu.3@research.gla.ac.uk": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "h.wu.3@research.gla.ac.uk"
+   }
+  ],
+  "hash": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hash"
+   }
+  ],
+  "https://bitcoin.org/bitcoin.pdf": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://bitcoin.org/bitcoin.pdf"
+   }
+  ],
+  "https://doi.org/10.1016/j.future.2021.04.020": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.future.2021.04.020"
+   }
+  ],
+  "https://doi.org/10.1016/j.ins.2022.09.028": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.ins.2022.09.028"
+   }
+  ],
+  "https://doi.org/10.1016/j.ipm.2021.102602": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.ipm.2021.102602"
+   }
+  ],
+  "https://doi.org/10.1016/j.is.2021.101862": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.is.2021.101862"
+   }
+  ],
+  "https://doi.org/10.1016/j.jii.2022.100389": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.jii.2022.100389"
+   }
+  ],
+  "https://doi.org/10.1016/j.jnca.2022.103539": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.jnca.2022.103539"
+   }
+  ],
+  "https://doi.org/10.1016/j.sysarc.2022.102720": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1016/j.sysarc.2022.102720"
+   }
+  ],
+  "https://doi.org/10.1093/comjnl/bxh145": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1093/comjnl/bxh145"
+   }
+  ],
+  "https://doi.org/10.1109/ACCESS.2022.3141079": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/ACCESS.2022.3141079"
+   }
+  ],
+  "https://doi.org/10.1109/ACCESS.2022.3223370": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/ACCESS.2022.3223370"
+   }
+  ],
+  "https://doi.org/10.1109/COMST.2019.2894727": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/COMST.2019.2894727"
+   }
+  ],
+  "https://doi.org/10.1109/COMST.2022.3141490": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/COMST.2022.3141490"
+   }
+  ],
+  "https://doi.org/10.1109/DSN.2002.1028897": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/DSN.2002.1028897"
+   }
+  ],
+  "https://doi.org/10.1109/DSN.2006.63": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/DSN.2006.63"
+   }
+  ],
+  "https://doi.org/10.1109/DSN.2014.41": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/DSN.2014.41"
+   }
+  ],
+  "https://doi.org/10.1109/EDCC.2017.15": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/EDCC.2017.15"
+   }
+  ],
+  "https://doi.org/10.1109/ICBC51069.2021.9461075": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/ICBC51069.2021.9461075"
+   }
+  ],
+  "https://doi.org/10.1109/ICDCS.2013.53": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/ICDCS.2013.53"
+   }
+  ],
+  "https://doi.org/10.1109/ICDCS.2019.00063": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/ICDCS.2019.00063"
+   }
+  ],
+  "https://doi.org/10.1109/JIOT.2021.3109313": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/JIOT.2021.3109313"
+   }
+  ],
+  "https://doi.org/10.1109/JIOT.2022.3200431": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/JIOT.2022.3200431"
+   }
+  ],
+  "https://doi.org/10.1109/JIOT.2024.3506930": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/JIOT.2024.3506930"
+   }
+  ],
+  "https://doi.org/10.1109/MNET.2024.3482273": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/MNET.2024.3482273"
+   }
+  ],
+  "https://doi.org/10.1109/PROC.1978.11114": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/PROC.1978.11114"
+   }
+  ],
+  "https://doi.org/10.1109/SP.2018.000-5": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/SP.2018.000-5"
+   }
+  ],
+  "https://doi.org/10.1109/SP40000.2020.00061": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/SP40000.2020.00061"
+   }
+  ],
+  "https://doi.org/10.1109/SRDS.2009.36": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/SRDS.2009.36"
+   }
+  ],
+  "https://doi.org/10.1109/T-C.1971.223145": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/T-C.1971.223145"
+   }
+  ],
+  "https://doi.org/10.1109/TDSC.2010.70": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TDSC.2010.70"
+   }
+  ],
+  "https://doi.org/10.1109/TEM.2020.2993413": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TEM.2020.2993413"
+   }
+  ],
+  "https://doi.org/10.1109/TII.2018.2890203": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TII.2018.2890203"
+   }
+  ],
+  "https://doi.org/10.1109/TMC.2023.3292898": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TMC.2023.3292898"
+   }
+  ],
+  "https://doi.org/10.1109/TPDS.2020.3042392": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TPDS.2020.3042392"
+   }
+  ],
+  "https://doi.org/10.1109/TVT.2023.3243995": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TVT.2023.3243995"
+   }
+  ],
+  "https://doi.org/10.1109/TrustCom53373.2021.00136": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1109/TrustCom53373.2021.00136"
+   }
+  ],
+  "https://doi.org/10.1145/1658357.1658358": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/1658357.1658358"
+   }
+  ],
+  "https://doi.org/10.1145/1989727.1989732": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/1989727.1989732"
+   }
+  ],
+  "https://doi.org/10.1145/2168836.2168866": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/2168836.2168866"
+   }
+  ],
+  "https://doi.org/10.1145/277697.277741": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/277697.277741"
+   }
+  ],
+  "https://doi.org/10.1145/3132747.3132757": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3132747.3132757"
+   }
+  ],
+  "https://doi.org/10.1145/3149.214121": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3149.214121"
+   }
+  ],
+  "https://doi.org/10.1145/3243734.3243812": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3243734.3243812"
+   }
+  ],
+  "https://doi.org/10.1145/3293611.3331591": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3293611.3331591"
+   }
+  ],
+  "https://doi.org/10.1145/3409798": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3409798"
+   }
+  ],
+  "https://doi.org/10.1145/3436728": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3436728"
+   }
+  ],
+  "https://doi.org/10.1145/3456631": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3456631"
+   }
+  ],
+  "https://doi.org/10.1145/3465084.3467905": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3465084.3467905"
+   }
+  ],
+  "https://doi.org/10.1145/3477132.3483584": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3477132.3483584"
+   }
+  ],
+  "https://doi.org/10.1145/3492321.3519579": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3492321.3519579"
+   }
+  ],
+  "https://doi.org/10.1145/3548606.3559361": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3548606.3559361"
+   }
+  ],
+  "https://doi.org/10.1145/359545.359563": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/359545.359563"
+   }
+  ],
+  "https://doi.org/10.1145/78969.78972": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/78969.78972"
+   }
+  ],
+  "https://doi.org/10.1145/800221.806706": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/800221.806706"
+   }
+  ],
+  "https://doi.org/10.17487/RFC0677": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.17487/RFC0677"
+   }
+  ],
+  "https://openidl.org/": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://openidl.org/"
+   }
+  ],
+  "https://polygon.technology/": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://polygon.technology/"
+   }
+  ],
+  "https://ripple.com/": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://ripple.com/"
+   }
+  ],
+  "https://www.distributedconsensus.net": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.distributedconsensus.net"
+   }
+  ],
+  "https://www.fda.gov/media/168293/download": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.fda.gov/media/168293/download"
+   }
+  ],
+  "https://www.hyperledger.org/": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.hyperledger.org/"
+   }
+  ],
+  "if and only if": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if and only if"
+   }
+  ],
+  "improve this section": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this section"
+   }
+  ],
+  "jacobsen@eecg.toronto.edu": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jacobsen@eecg.toronto.edu"
+   }
+  ],
+  "leader election": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "leader election"
+   }
+  ],
+  "lease": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lease"
+   }
+  ],
+  "lei.zhang@glasgow.ac.uk": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lei.zhang@glasgow.ac.uk"
+   }
+  ],
+  "load balancing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "load balancing"
+   }
+  ],
+  "load-link/store-conditional": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "load-link/store-conditional"
+   }
+  ],
+  "lockstep protocol": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lockstep protocol"
+   }
+  ],
+  "major funders": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "major funders"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "major funders"
+   }
+  ],
+  "member institutions": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "member institutions"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "member institutions"
+   }
+  ],
+  "message passing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "message passing"
+   }
+  ],
+  "metadata": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "metadata"
+   }
+  ],
+  "michael.dangana@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "michael.dangana@mail.utoronto.ca"
+   }
+  ],
+  "models of communication": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "models of communication"
+   }
+  ],
+  "more citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "more citations"
+   }
+  ],
+  "multi-agent systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multi-agent systems"
+   }
+  ],
+  "mutex": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex"
+   }
+  ],
+  "new-view": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "new-view"
+   }
+  ],
+  "news": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "news"
+   }
+  ],
+  "newspapers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "newspapers"
+   }
+  ],
+  "of Washington": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "of Washington"
+   }
+  ],
+  "peer-to-peer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "peer-to-peer"
+   }
+  ],
+  "pre-prepare": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pre-prepare"
+   }
+  ],
+  "prepare": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "prepare"
+   }
+  ],
+  "processes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "processes"
+   }
+  ],
+  "proof of authority": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proof of authority"
+   }
+  ],
+  "proof of personhood": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proof of personhood"
+   }
+  ],
+  "proof of space": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proof of space"
+   }
+  ],
+  "proof of stake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proof of stake"
+   }
+  ],
+  "proof of work": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proof of work"
+   }
+  ],
+  "queue": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "queue"
+   }
+  ],
+  "read/write registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "read/write registers"
+   }
+  ],
+  "real-time strategy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "real-time strategy"
+   }
+  ],
+  "removed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "removed"
+   }
+  ],
+  "reply": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reply"
+   }
+  ],
+  "request": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "request"
+   }
+  ],
+  "result": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "result"
+   }
+  ],
+  "round number": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "round number"
+   }
+  ],
+  "safety properties": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "safety properties"
+   }
+  ],
+  "scholar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scholar"
+   }
+  ],
+  "shashank.motepalli@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shashank.motepalli@mail.utoronto.ca"
+   }
+  ],
+  "shiquan.zhang@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shiquan.zhang@mail.utoronto.ca"
+   }
+  ],
+  "smart power grids": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "smart power grids"
+   }
+  ],
+  "sofia.tijanic@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sofia.tijanic@mail.utoronto.ca"
+   }
+  ],
+  "software library": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software library"
+   }
+  ],
+  "stack": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stack"
+   }
+  ],
+  "state estimation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "state estimation"
+   }
+  ],
+  "state machine replication": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "state machine replication"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "state machine replication"
+   }
+  ],
+  "storage virtualization": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "storage virtualization"
+   }
+  ],
+  "swap": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "swap"
+   }
+  ],
+  "test-and-set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "test-and-set"
+   }
+  ],
+  "the following issues": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the following issues"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the following issues"
+   }
+  ],
+  "view the build logs": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view the build logs"
+   },
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view the build logs"
+   }
+  ],
+  "view-change": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view-change"
+   }
+  ],
+  "view-change-ack": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view-change-ack"
+   }
+  ],
+  "virtual machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "virtual machine"
+   }
+  ],
+  "virtually synchronous": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "virtually synchronous"
+   }
+  ],
+  "wait-freedom": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wait-freedom"
+   }
+  ],
+  "y.fan.3@research.gla.ac.uk": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "y.fan.3@research.gla.ac.uk"
+   }
+  ],
+  "yonghui.li@sydney.edu.au": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "yonghui.li@sydney.edu.au"
+   }
+  ],
+  "yunhao.mao@mail.utoronto.ca": [
+   {
+    "source": "https://arxiv.org/html/2204.03181v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "yunhao.mao@mail.utoronto.ca"
+   }
+  ],
+  "• Agreement . Each correct process outputs the same value": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "• Agreement . Each correct process outputs the same value"
+   }
+  ],
+  "• CD1": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "• CD1"
+   }
+  ],
+  "• Termination": [
+   {
+    "source": "https://arxiv.org/html/2407.19863v3",
+    "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "• Termination"
+   }
+  ]
+ }
+}

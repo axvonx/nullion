@@ -266,3 +266,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 6/10, second sample 10/10; flagged (stayed in the Inbox): Hangman (Hangman is a paper-and-pencil word game; the evidence is BSD games and a disambiguation page, not a pre-1980 video game. Alias 'Spelling' is a common word.); FreeCell (FreeCell (PLATO/Windows 1978 origin by Paul Alfille exists, but the Wikipedia 'Mainframe games' listing is for the 1978 PLATO version); however the commonly known game is the 1991 Windows version. Actually the PLATO FreeCell was 1978, so it is real and pre-1980; keep as member.); Bowling (Generic name; the evidence is Atari 2600 Bowling (1980), and the Atari VCS Bowling is a 1978 Atari Video Computer System game? Atari 2600 Bowling released 1979/80 is ambiguous, and the bare name is too generic to attribute.); Table Tennis (Generic name of a real sport; Wikipedia article is the sport, and no specific pre-1980 video game is identified (Odyssey's Table Tennis is a game on a console, not a distinct standalone title evidenced here).))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Blackjack, Backgammon, Space Wars, Circus, Tail Gunner, Warrior, Starhawk, Sky Raider, Orbit, Astro Fighter, Shooting Gallery, Cat and Mouse, Adventureland, Pirate Adventure, Temple of Apshai, Akalabeth: World of Doom, Beneath Apple Manor.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/early-video-game.md: 2.
+- Left for you in the Inbox: 7 (6 unsure, 1 titles to name, 0 clash with a tiered name).

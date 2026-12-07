@@ -1,0 +1,17 @@
+--- haiku call, 8s, exit 0, prompt 1358 chars, stdout 3305 chars
+: "Continuum", "tier": null, "why": "Not a known proof system."}, {"guess": "Contributing", "member": false, "name": "Contributing", "tier": null, "why": "A general activity, not a proof system."}, {"guess": "Documentation", "member": false, "name": "Documentation", "tier": null, "why": "A general concept, not a proof system."}, {"guess": "Enterprises", "member": false, "name": "Enterprises", "tier": null, "why": "A general organizational concept, not a proof system."}, {"guess": "Ethereum", "member": false, "name": "Ethereum", "tier": null, "why": "A blockchain platform, not a proof system, though it uses proof systems."}, {"guess": "Fibonacci", "member": false, "name": "Fibonacci", "tier": null, "why": "A number sequence, not a proof system."}, {"guess": "Frontend", "member": false, "name": "Frontend", "tier": null, "why": "A software layer, not a proof system."}, {"guess": "Government", "member": false, "name": "Government", "tier": null, "why": "An institution, not a proof system."}, {"guess": "Healthcare", "member": false, "name": "Healthcare", "tier": null, "why": "An industry, not a proof system."}, {"guess": "Identity", "member": false, "name": "Identity", "tier": null, "why": "A general concept, not a proof system."}, {"guess": "Insights", "member": false, "name": "Insights", "tier": null, "why": "A general concept, not a proof system."}, {"guess": "Integrations", "member": false, "name": "Integrations", "tier": null, "why": "A general concept, not a proof system."}]
+stderr: usage: 2285 in, 1743 out
+--- haiku call, 13s, exit 0, prompt 1343 chars, stdout 3335 chars
+ false, "name": "Startups", "tier": null, "why": "A generic word, not a proof system."},
+{"guess": "StealthDrop", "member": false, "name": "StealthDrop", "tier": null, "why": "Not a known proof system."},
+{"guess": "Training", "member": false, "name": "Training", "tier": null, "why": "A generic word, not a proof system."},
+{"guess": "Tutorials", "member": false, "name": "Tutorials", "tier": null, "why": "A generic word, not a proof system."},
+{"guess": "ZKU-Vote", "member": false, "name": "ZKU-Vote", "tier": null, "why": "Not a known proof system."},
+{"guess": "ZoKrates", "member": true, "name": "ZoKrates", "tier": "heisenbug", "why": "A published zkSNARK toolchain and DSL for Ethereum-style verifiers, with a documented implementation."},
+{"guess": "sCrypt-Inc", "member": false, "name": "sCrypt-Inc", "tier": null, "why": "A company name, not a proof system."},
+{"guess": "zk-NftMint", "member": false, "name": "zk-NftMint", "tier": null, "why": "Not a known proof system."},
+{"guess": "zkAttestor", "member": false, "name": "zkAttestor", "tier": null, "why": "Not a known proof system."},
+{"guess": "zkAutoChess", "member": false, "name": "zkAutoChess", "tier": null, "why": "Not a known proof system."},
+{"guess": "zkSNARKs", "member": false, "name": "zkSNARKs", "tier": null, "why": "A family of proof systems rather than one named instance."},
+{"guess": "zkSTARKs", "member": false, "name": "zkSTARKs", "tier": null, "why": "A family of proof systems rather than one named instance."}]
+stderr: usage: 2311 in, 2835 out

@@ -1,0 +1,116 @@
+# Head-recall probe: wearable (Name a smartwatch or fitness tracker line)
+
+Head (13 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 85% playable, bar 80%. All depths: 50 of 95 real probe answers are playable (53%); 0 only in the Inbox; 45 new ones added to the Inbox; 4 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- fitness tracker and band lines: Oppo Band, Realme Band, Basis Peak, Moov Now, Striiv, Sony SmartBand, Razer Nabu, LG Lifeband Touch, Runtastic Orbit, Mio Alpha, Epson Pulsense, Polar Loop, Biostrap
+- open-hardware and hobbyist watches: Watchy, T-Watch, eZ430-Chronos, inPulse, Hexiwear, Sensor Watch
+- smart rings: RingConn, Circular Ring, Movano Evie, Motiv Ring, Ringly, Token Ring, Nimb, Luna Ring
+- smartwatch lines: OnePlus Watch, Montblanc Summit, TAG Heuer Connected, Skagen Falster, Wena Wrist, Kronaby, Matrix PowerWatch, Vector Watch, Cookoo Watch, Oppo Watch, Honor MagicWatch
+- sports and outdoor watch brands: TomTom Runner, Casio Pro Trek, Mio, Magellan Echo, Epson Runsense, Adidas miCoach, Bryton
+- wrist computers and databank watches: Casio Calculator Watch, Microsoft SPOT, Seiko RC-1000, Pulsar Calculator
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- OnePlus Watch (×1): **to the Inbox** as OnePlus Watch (leak): OnePlus's smartwatch line, launched 2021 and continued with Watch 2 and 3.
+- Montblanc Summit (×1): **to the Inbox** as Montblanc Summit (race): Montblanc's luxury Wear OS smartwatch line.
+- TAG Heuer Connected (×1): **to the Inbox** as TAG Heuer Connected (race): TAG Heuer's luxury smartwatch line from 2015.
+- Skagen Falster (×1): **to the Inbox** as Skagen Falster (race): Skagen's Wear OS smartwatch line.
+- Wena Wrist (×1): **to the Inbox** as Wena Wrist (heisenbug): Sony's smart watch strap line with a hybrid analog watch head.
+- Kronaby (×1): **to the Inbox** as Kronaby (heisenbug): Swedish hybrid smartwatch brand.
+- Matrix PowerWatch (×1): **to the Inbox** as Matrix PowerWatch (heisenbug): Body-heat-powered smartwatch line.
+- Vector Watch (×1): **to the Inbox** as Vector Watch (heisenbug): Smartwatch line by Vector, acquired by Fitbit in 2016.
+- Cookoo Watch (×1): **to the Inbox** as Cookoo Watch (heisenbug): Early Bluetooth smartwatch line from 2013.
+- Oppo Watch (×1): **to the Inbox** as Oppo Watch (race): Oppo's smartwatch line.
+- Honor MagicWatch (×1): **to the Inbox** as Honor MagicWatch (race): Honor's smartwatch line.
+- Oppo Band (×1): **to the Inbox** as Oppo Band (heisenbug): Oppo's fitness band line.
+- Realme Band (×1): **to the Inbox** as Realme Band (heisenbug): Realme's fitness band line.
+- Basis Peak (×1): **to the Inbox** as Basis Peak (heisenbug): Basis fitness tracker watch line, later Intel-owned and discontinued.
+- Moov Now (×1): **to the Inbox** as Moov Now (heisenbug): Moov's wearable fitness tracker line.
+- Striiv (×1): **to the Inbox** as Striiv (heisenbug): Fitness tracker and smartwatch brand.
+- Sony SmartBand (×1): **to the Inbox** as Sony SmartBand (race): Sony's fitness band line, including SmartBand Talk.
+- Razer Nabu (×1): **to the Inbox** as Razer Nabu (heisenbug): Razer's smart band line from 2014.
+- LG Lifeband Touch (×1): **to the Inbox** as LG Lifeband Touch (heisenbug): LG's fitness tracker band line.
+- Runtastic Orbit (×1): **to the Inbox** as Runtastic Orbit (heisenbug): Runtastic's activity tracker line.
+- Mio Alpha (×1): **to the Inbox** as Mio Alpha (heisenbug): Mio's heart-rate sports watch line.
+- Epson Pulsense (×1): **to the Inbox** as Epson Pulsense (heisenbug): Epson's wrist-worn heart-rate and activity tracker line.
+- Polar Loop (×1): **to the Inbox** as Polar Loop (heisenbug): Polar's activity band; an alias of the Polar brand per the sub-line rule.
+- Biostrap (×1): **to the Inbox** as Biostrap (heisenbug): Wearable biometric tracker line worn on wrist or arm.
+- TomTom Runner (×1): **to the Inbox** as TomTom Runner (heisenbug): TomTom's GPS sports watch line.
+- Casio Pro Trek (×1): **to the Inbox** as Casio Pro Trek (race): Casio's outdoor smartwatch line (Pro Trek Smart), a distinct named line.
+- Mio (×1): **to the Inbox** as Mio (race): Mio is a fitness tracker and heart-rate watch brand (Mio Alpha, Slice).
+- Magellan Echo (×1): **to the Inbox** as Magellan Echo (heisenbug): Magellan Echo was a sports watch line that paired with phones.
+- Epson Runsense (×1): **to the Inbox** as Epson Runsense (heisenbug): Epson's Runsense is a GPS running watch line.
+- Adidas miCoach (×1): **to the Inbox** as Adidas miCoach (heisenbug): Adidas miCoach was a line of fitness watches and trackers (Smart Run).
+- Bryton (×1): **to the Inbox** as Bryton (heisenbug): Bryton makes GPS sports watches and bike computers under the Bryton brand.
+- RingConn (×1): **to the Inbox** as RingConn (race): RingConn is a smart ring line, listed explicitly in the scope.
+- Circular Ring (×1): **to the Inbox** as Circular Ring (heisenbug): Circular is a smart ring from Circular, a real product line.
+- Movano Evie (×1): **to the Inbox** as Movano Evie (heisenbug): Evie Ring is a women's health smart ring by Movano.
+- Motiv Ring (×1): **to the Inbox** as Motiv Ring (heisenbug): Motiv Ring was a fitness tracking smart ring.
+- Ringly (×1): **to the Inbox** as Ringly (heisenbug): Ringly made smart rings with notification and activity tracking.
+- Token Ring (×1): not an answer: Token Ring is a LAN networking technology, not a wearable.
+- Nimb (×1): **to the Inbox** as Nimb (heisenbug): Nimb was a smart safety ring with an alarm button.
+- Luna Ring (×1): **to the Inbox** as Luna Ring (heisenbug): Noise Luna is a smart ring from Indian brand Noise.
+- Casio Calculator Watch (×1): not an answer: Generic category of calculator watches, not a specific named line.
+- Microsoft SPOT (×1): **to the Inbox** as Microsoft SPOT (heisenbug): Microsoft SPOT (Smart Personal Objects Technology) powered early smartwatches from Fossil, Suunto and others.
+- Seiko RC-1000 (×1): not an answer: It is an individual model, not a line.
+- Pulsar Calculator (×1): not an answer: Individual product model of a calculator watch, not a smart line.
+- Watchy (×1): **to the Inbox** as Watchy (heisenbug): Watchy is an open-source e-paper hobbyist smartwatch.
+- T-Watch (×1): **to the Inbox** as T-Watch (heisenbug): LilyGO T-Watch is a hobbyist ESP32 smartwatch line.
+- eZ430-Chronos (×1): **to the Inbox** as eZ430-Chronos (heisenbug): TI eZ430-Chronos is a programmable wireless wrist watch development kit.
+- inPulse (×1): **to the Inbox** as inPulse (heisenbug): inPulse was Allerta's Bluetooth smartwatch, the precursor to Pebble.
+- Hexiwear (×1): **to the Inbox** as Hexiwear (heisenbug): Hexiwear is an open IoT wearable development platform worn on the wrist.
+- Sensor Watch (×1): **to the Inbox** as Sensor Watch (heisenbug): Sensor Watch is an open-source board that upgrades Casio watches.
+
+## Covered
+- Apple Watch
+- Galaxy Watch
+- Pebble
+- Pixel Watch
+- Huawei Watch
+- Samsung Gear
+- Fossil Gen
+- TicWatch
+- Moto 360
+- Sony SmartWatch
+- LG Watch
+- Asus ZenWatch
+- Martian Notifier
+- Qualcomm Toq
+- Neptune Pine
+- Kreyos Meteor
+- I'm Watch
+- Fitbit
+- Mi Band
+- Huawei Band
+- Withings
+- Amazfit
+- Whoop
+- Jawbone UP
+- Microsoft Band
+- Galaxy Fit
+- Misfit Shine
+- Nike FuelBand
+- Honor Band
+- Garmin
+- Polar
+- Suunto
+- Coros
+- Wahoo
+- Oura
+- Galaxy Ring
+- Ultrahuman
+- Colmi Ring
+- Casio Databank
+- Timex Datalink
+- Seiko Data 2000
+- IBM WatchPad
+- Fossil Wrist PDA
+- Epson Ruputer
+- Zypad
+- PineTime
+- Bangle.js
+- Open Smartwatch
+- MetaWatch
+- Simband

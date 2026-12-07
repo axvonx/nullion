@@ -1,0 +1,11 @@
+# Authority discovery: copy-protection (Name a DRM or copy-protection scheme)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Digital_rights_management: head 30/49, bank 43/91, 774 list items. Main DRM article; its sections and navigation box list named schemes (Widevine, PlayReady, FairPlay, Denuvo and others), but in prose, so harder to parse
+  - new to the bank (examples): DCS Copy Protection, B-CAS, Conditional-access module, Copy Control Information, ISDB#Copy-protection technology, Trusted Platform Module#Uses, Intel Management Engine#Design, SafetyNet, Google Play Integrity, DVD Copy Control Association, RealNetworks, Universal v. Reimerdes, Anti-tamper software, Closed platform, Digital asset management, License manager, ODRL, Right to repair, Software metering, Secure Digital Music Initiative
+- · https://en.wikipedia.org/wiki/Category:Digital_rights_management_systems: head 21/49, bank 33/91, 56 list items. Wikipedia category of DRM hardware, software and services; its member pages and 5 subcategories name individual schemes such as streaming DRM
+- · https://en.wikipedia.org/wiki/List_of_CD_and_DVD_copy_protection_schemes: head 14/49, bank 16/91, 217 list items. Wikipedia list of CD and DVD copy-protection schemes, e.g. SafeDisc, SecuROM, StarForce, Cactus Data Shield and XCP
+- · https://en.wikipedia.org/wiki/List_of_copy_protection_schemes: head 9/49, bank 10/91, 23 list items. Wikipedia's main list of copy-protection schemes across media types: software (dongles, product activation), floppy (Spiradisc), audio/video links (HDCP, DTCP, 
+- · https://en.wikipedia.org/wiki/Category:Digital_rights_management_standards: head 9/49, bank 16/91, 23 list items. Wikipedia category of DRM standards (e.g. OMA DRM, Marlin); small, with one subcategory
+- · https://en.wikipedia.org/wiki/Category:Digital_rights_management: head 4/49, bank 4/91, 72 list items. Parent Wikipedia DRM category, about 64 pages (some are concepts and not schemes, so they need filtering)

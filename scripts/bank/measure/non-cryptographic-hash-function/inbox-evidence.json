@@ -1,0 +1,489 @@
+{
+ "CRC-32K": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CityHash128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "City128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CityHash32": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "CityHash32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "City32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CityHash64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "City64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CityHashCrc128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "CityCrc128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Crap8": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "Crap8",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FNV-1a": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FNV1a_YT",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FNV64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FNV1A_Pippip_Yurii": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FNV1A_Pippip_Yurii",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FNV1A_Totenschiff": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FNV1A_Totenschiff",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FarmHash128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FarmHash128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FarmHash32": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FarmHash32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FarmHash64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FarmHash64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FastestHash": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "FastestHash",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "GoodOAAT": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "GoodOAAT",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "HighwayHash64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "HighwayHash64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSHash": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "/ jshash",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jenkins One-at-a-Time": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "JenkinsOOAT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "JenkinsOOAT_perl",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lookup2": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "Lookup2_x86",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MUM/mir": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Marvin32": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "Marvin32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash128crc_1",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash128crc_2",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash64crc_1",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash64crc_2",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MetroHash128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash128_1": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash128_1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash128_2": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash128_2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash64_1": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash64_1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetroHash64_2": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "metrohash64_2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurHash": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "MurmurHash2_160",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "PMurHash32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurHash2A": [
+  {
+   "source": "https://github.com/bryc/code/blob/master/jshash/hashes/README.md",
+   "text": "MurmurHash2A",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "Murmur2A",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurHash3_x64_128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "Murmur3F",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurHash3_x86_128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "Murmur3C",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurHash3_x86_32": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "Murmur3A",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MurmurOAAT": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "MurmurOAAT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OSDB hash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_hash_functions",
+   "text": "OSDB hash [ 14 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PMPML_32": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "PMPML_32",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PMPML_64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "PMPML_64",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "T1HA0 (32-bit big-endian)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha0_32be",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA0 (32-bit little-endian)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha0_32le",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA0 (AES AVX1)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha0_aes_avx1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA0 (AES AVX2)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha0_aes_avx2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA0 (AES no AVX)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha0_aes_noavx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA1 (64-bit big-endian)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha1_64be",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA1 (64-bit little-endian)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha1_64le",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA2 (atonce 128-bit)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha2_atonce128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA2 (stream 128-bit)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha2_stream128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T1HA2 (stream)": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "t1ha2_stream",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VHASH-32": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "VHASH_32",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VHASH-64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "VHASH_64",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X17": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "x17",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XXH128": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "xxh128",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "mirhashstrict32low": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "mirhashstrict32low",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "multiply-shift": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "multiply_shift",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pair multiply-shift": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "pair_multiply_shift",
+   "via": "authority-finds.py (non-cryptographic-hash-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xxHash32": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "xxHash32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "xxHash64": [
+  {
+   "source": "https://github.com/Cyan4973/smhasher",
+   "text": "xxHash64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

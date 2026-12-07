@@ -1,0 +1,156 @@
+# Missed-guess triage: vaporware.md (2026-12-06)
+
+## vaporware · Name a piece of vaporware
+
+- 1C Company (×1): not an answer: A Russian software publisher, not a vaporware product.
+- AOU Show (×1): not an answer: An arcade industry trade show, not a product.
+- Abandonware (×1): not an answer: A category of old software no longer sold or supported, not vaporware.
+- Adware (×1): not an answer: A software category funded by advertising, not vaporware.
+- Afeela 1 (×1): not an answer: An EV announced in 2023 with planned deliveries, so vaporware status is unclear.
+- Airis VH-286 (×1): not an answer: Not a product I can confidently identify as vaporware.
+- Akella (×1): not an answer: A Russian game developer and publisher, not a vaporware product.
+- Atomic Games (×1): not an answer: A game developer, not a vaporware product.
+- Bethesda Softworks (×1): not an answer: A game publisher, not a vaporware product.
+- Beyond Good and Evil (×1): **to the Inbox** as Beyond Good & Evil 2 (leak): The sequel to the 2003 game has been in development since 2008 with no release, which is notorious vaporware.
+- Bluetooth (×1): not an answer: A wireless technology standard that shipped.
+- Brochureware (×1): not an answer: A term for web pages with marketing content and no real functionality, not a specific product.
+- Capcom (×1): not an answer: A game company, not a vaporware product.
+- Captain Blood (×1): not an answer: A 1988 game that shipped.
+- Careware (×1): not an answer: Software that asks users to donate to charity, not vaporware.
+- Cell software development (×1): not an answer: Not a product.
+- Classic Mac OS (×1): not an answer: An operating system that shipped.
+- Commander Keen (×1): not an answer: A game series that shipped.
+- Commercial software (×1): not an answer: A general category, not a specific product.
+- Compensation models (×1): not an answer: Not a product.
+- Conduit 2 (×1): not an answer: A Wii game that shipped.
+- Connie Talbot (×1): not an answer: A singer, not a product.
+- Consortium (×1): not an answer: A general term for a group, not a product.
+- Copy protection (×1): not an answer: A technique, not a product.
+- Crippleware (×1): not an answer: Software with features locked until payment, not vaporware.
+- Crowdfunding (×1): not an answer: A funding model, not a product.
+- Delivery methods (×1): not an answer: A generic category, not a named product.
+- Development hell (×1): not an answer: A term for troubled development, not a product.
+- Digital distribution (×1): not an answer: A distribution model, not a product.
+- Donationware (×1): not an answer: A software licensing category, not a specific product.
+- Doom (×1): not an answer: Shipped on time in 1993, so it is not vaporware.
+- Eidos (×1): not an answer: A company, not a product.
+- File sharing (×1): not an answer: A general activity, not a product.
+- Floating licensing (×1): not an answer: Not a recognised named product.
+- Free license (×1): not an answer: A legal category, not a product.
+- Free software (×1): not an answer: A philosophy and category, not a product.
+- Free-software license (×1): not an answer: A legal category, not a product.
+- Freedom Planet 2 (×1): **to the Inbox** as Freedom Planet 2 (race): Announced around 2014 and released only in 2025 after years of delay.
+- Freemium (×1): not an answer: A business model, not a product.
+- Freeware (×1): not an answer: A distribution category, not a product.
+- Gathering of Developers (×1): not an answer: A publisher, not a product.
+- Greenware (×1): not an answer: An unfired ceramics term, not a tech product.
+- Grimoire (×1): not an answer: A generic term for a spellbook, not a known vaporware product.
+- Half-Life (×1): not an answer: Shipped on time in 1998.
+- Half-Life 2 (×1): **to the Inbox** as Half-Life 2 (race): Delayed from 2003 to 2004 after the source code leak, a well-known delay.
+- High Voltage Software (×1): not an answer: A developer, not a product.
+- Highwire Games (×1): not an answer: A developer, not a product.
+- Indiegogo (×1): not an answer: A crowdfunding platform, not a product of this kind.
+- Infinium Labs (×1): not an answer: A company (maker of the Phantom), not a product.
+- Infostealer (×1): not an answer: A malware category, not a product.
+- Internet Video Coding (×1): not an answer: It is a video codec standard that was released normally, not a vaporware product.
+- Ion Storm (×1): not an answer: It is a game studio, not a product.
+- John Romero (×1): not an answer: He is a person, not a product.
+- Kadokawa Games (×1): not an answer: It is a company, not a product.
+- Kerbal Space Program 2 (×1): **to the Inbox** as Kerbal Space Program 2 (leak): Announced for 2021, it was delayed for about two years and shipped in a troubled early-access state.
+- Kickstarter (×1): not an answer: It is a crowdfunding platform, not a vaporware product.
+- Konami (×1): not an answer: It is a company, not a product.
+- License-free software (×1): not an answer: It is a general category, not a named product.
+- Licenses (×1): not an answer: It is a generic concept, not a named product.
+- List of vaporware (×1): not an answer: It is a reference list, not a product.
+- Lockitron (×1): not an answer: It shipped late but its delay is not clearly notorious enough to be confident.
+- Long-term support (×1): not an answer: It is a software support policy, not a named product.
+- Mac OS X (×1): not an answer: It shipped and was not notoriously delayed.
+- Malware (×1): not an answer: It is a general category of software, not a named product.
+- Malware Infostealer (×1): not an answer: It is a generic malware category, not a named product.
+- Metroid Dread (×1): not an answer: It shipped on schedule.
+- Michel Ancel (×1): not an answer: He is a person, not a product.
+- Microsoft Windows (×1): not an answer: It is a shipped operating system, not vaporware.
+- NIS America (×1): not an answer: It is a company, not a product.
+- Nintendo (×1): not an answer: It is a company, not a product.
+- Nintendo 3DS (×1): not an answer: It is a shipped console that was not notoriously delayed.
+- Nintendo DSi (×1): not an answer: It is a shipped console that was not notoriously delayed.
+- Nintendo Direct (×1): not an answer: It is a presentation format, not a product.
+- Nintendo Switch (×1): not an answer: It is a shipped console that was not notoriously delayed.
+- On-premises (×1): not an answer: It is a deployment model, not a named product.
+- Open-core model (×1): not an answer: A business licensing model, not a product announced and never shipped or notoriously delayed.
+- Open-source license (×1): not an answer: A legal category, not a specific product or game.
+- Open-source software (×1): not an answer: A general category of software, not a specific named product.
+- Ovation (×1): not an answer: Not identifiable as a specific vaporware product, and unsure.
+- Ovation Technologies (×1): not an answer: A company name, not a product, and no vaporware record is known.
+- Pay what you want (×1): not an answer: A pricing model, not a product.
+- Pikmin 4 (×1): not an answer: Shipped in 2023 without notorious delay.
+- PlayStation 3 (×1): not an answer: A console that shipped on time and was not vaporware.
+- PlayStation 4 (×1): not an answer: A console that shipped on time and was not vaporware.
+- PlayStation 5 (×1): not an answer: A console that shipped on time and was not vaporware.
+- Playlogic Entertainment (×1): not an answer: A company name, not a product.
+- Pre-installed (×1): not an answer: A distribution term, not a product.
+- Product activation (×1): not an answer: A DRM mechanism, not a product.
+- Product bundling (×1): not an answer: A marketing practice, not a product.
+- Product key (×1): not an answer: A licensing concept, not a product.
+- Proprietary software (×1): not an answer: A category of software, not a specific product.
+- Public-domain software (×1): not an answer: A category of software, not a specific product.
+- Quake II engine (×1): not an answer: A shipped engine that was not vaporware.
+- Rafael Sabatini (×1): not an answer: A novelist, not a product.
+- Rainbow storage (×1): not an answer: Not a real named product.
+- Ransomware (×1): not an answer: A type of malware, not a product.
+- Retail software (×1): not an answer: A distribution category, not a specific product.
+- Retro Studios (×1): not an answer: A game developer, not a product.
+- Rodea the Sky Soldier (×1): not an answer: A game that shipped without notorious delay, and unsure it qualifies.
+- Saber Interactive (×1): not an answer: A game developer, not a product.
+- Saygus (×1): **to the Inbox** as Saygus V2 (race): Announced as a phone in 2013 and widely cited as a vaporware handset that never shipped.
+- Scareware (×1): not an answer: It is a category of malware, not a product that was announced and never shipped.
+- Shareware (×1): not an answer: It is a software distribution model, not a specific product.
+- Shovelware (×1): not an answer: It is a term for low-quality mass-produced games, not a named product.
+- Sneakernet (×1): not an answer: It is a informal data-transfer method, not a product.
+- Software as a service (×1): not an answer: It is a software delivery model, not a named product.
+- Software copyright (×1): not an answer: It is a legal concept, not a product.
+- Software distribution (×1): not an answer: It is a general activity, not a named product.
+- Software license server (×1): not an answer: It is a generic class of software, not a specific named instance.
+- Software maintainer (×1): not an answer: It is a role, not a product.
+- Software maintenance (×1): not an answer: It is an activity, not a product.
+- Software patent (×1): not an answer: It is a legal instrument, not a product.
+- Software publisher (×1): not an answer: It is a role or type of company, not a product.
+- Source Engine (×1): not an answer: It shipped in 2004 with Half-Life 2 and was not vaporware.
+- Spotify Lossless Audio (×1): not an answer: It is a feature of Spotify rather than a standalone product, and I am unsure it fits.
+- Spyware (×1): not an answer: It is a category of malware, not a product.
+- Squadron 42 (×1): **to the Inbox** as Squadron 42 (race): The Star Citizen single-player campaign, announced in 2012 and repeatedly delayed for years.
+- Star Citizen (×1): **to the Inbox** as Star Citizen (npe): Crowdfunded in 2012 and still unreleased in full, a widely known example of a notoriously delayed game.
+- Star Fox (×1): not an answer: The series shipped on time and was not vaporware.
+- Steam (×1): not an answer: It launched in 2003 and was not vaporware.
+- T1 Phone (×1): not an answer: I am unsure whether its delays make it a confirmed vaporware case.
+- Take-Two Interactive (×1): not an answer: It is a company, not a product.
+- Taligent (×1): **to the Inbox** as Taligent (leak): The Apple and IBM operating system project was announced in the 1990s and never shipped as a product.
+- The Audience Engine (×1): not an answer: I do not recognise it as a named product.
+- The Conduit (×1): not an answer: It shipped on time as a Wii game in 2009 and was not vaporware.
+- The Grinder (×1): not an answer: A TV series, not a tech product or known vaporware.
+- The Lord of the Rings (×1): not an answer: A book and film franchise, not a computing product.
+- The New York Times (×1): not an answer: A newspaper, not a product announced and never shipped.
+- The Trump Organization (×1): not an answer: A business conglomerate, not a tech product.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not an answer.
+- Tom Hall (×1): not an answer: A person (game designer), not a product.
+- Torrent poisoning (×1): not an answer: A deceptive file-sharing practice, not a product.
+- Trojan horse (×1): not an answer: A class of malware, not a product that was announced and never shipped.
+- Ubisoft (×1): not an answer: A game company, not a product.
+- Uncompleted Microsoft initiatives (×1): not an answer: A vague category, not a named instance.
+- Vaporware (×1): not an answer: The term itself, not an instance of it.
+- Vaporware list (×1): not an answer: A list about vaporware, not an instance of it.
+- Vaporware video game consoles (×1): not an answer: A category, not a named instance.
+- Vaporware video games (×1): not an answer: A category, not a named instance.
+- Wii (×1): not an answer: Shipped on time and was a commercial success, so not vaporware.
+- Wired (×1): not an answer: A magazine, not a product that was never shipped.
+- Wired News (×1): not an answer: A news website, not a product that was never shipped.
+- Wired magazine (×1): not an answer: A magazine, not a product that was never shipped.
+- Wizardry 7 (×1): not an answer: Shipped as a game, so not vaporware.
+- Wolfenstein 3D (×1): not an answer: Shipped on time and was a hit, so not vaporware.
+- Worm (×1): not an answer: A class of malware, not a product that was never shipped.
+- Xbox (×1): not an answer: Shipped on time as a console, so not vaporware.
+- Xbox 360 (×1): not an answer: Shipped on time as a console, so not vaporware.
+- Xbox One (×1): not an answer: Shipped on time as a console, so not vaporware.
+- Xbox Series X/S (×1): not an answer: Shipped on time as a console, so not vaporware.
+- id Software (×1): not an answer: id Software is a game company, not a product, so it is not vaporware.
+- original Quake engine (×1): not an answer: The Quake engine shipped with the game in 1996 on schedule, so it is not vaporware.

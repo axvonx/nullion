@@ -22,6 +22,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - CRC-64 (auto)
 - cksum | POSIX checksum (auto)
 - CRC-16-CCITT (auto)
+- Linear code (auto)
 
 ## Memory leak
 - Adler-32 | Adler checksum (auto)
@@ -30,6 +31,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - low-density parity-check code | LDPC | LDPC code | low-density parity-check (auto)
 - BCH code | BCH | Bose-Chaudhuri-Hocquenghem (auto)
 - binary Golay code | Golay code | Golay (auto)
+- Perfect code (auto)
 
 ## Heisenbug
 - alternant code (auto)
@@ -79,7 +81,7 @@ id: error-code · domain: hardware-security-history · status: approved
 - quasi-cyclic LDPC code | QC-LDPC (auto)
 - Berger code | Berger check | Berger (auto)
 - BSD checksum | BSD sum (auto)
-- Fletcher's checksum | Fletcher checksum | Fletcher-16 | Fletcher-32 | Fletcher (auto)
+- Fletcher's checksum | Fletcher checksum | Fletcher-16 | Fletcher-32 | Fletcher | Fletcher-4 | Fletcher-8 (auto)
 - Reed–Muller code | RM code (auto)
 - two-dimensional parity (auto)
 - convolutional code | Conv | convolutional codes | convolutional coding (auto)
@@ -102,7 +104,23 @@ id: error-code · domain: hardware-security-history · status: approved
 - CRC-12 (auto)
 - Hagelbarger code (auto)
 - CRC-32K | Koopman CRC-32K (auto)
+- Algebraic geometry code (auto)
+- Binary Goppa code (auto)
+- Serially concatenated convolutional codes | Serial concatenated convolutional codes (auto)
+- ISO/IEC 7064 (auto)
 
 ## Bit Flip
 - Nordstrom-Robinson code
   note: Found in 1967 by Alan Nordstrom, then a high-school student working with John P. Robinson, it is a nonlinear (16, 256, 6) binary code with more codewords than any linear code of the same length and distance.
+
+## Inbox
+- Casting out nines (suggested: leak)
+- Chipkill (suggested: leak)
+- ISMN (suggested: race)
+- Memory ProteXion (suggested: heisenbug)
+- RAIM | Redundant array of independent memory (suggested: heisenbug)
+- SFV (Simple File Verification) | SFV (suggested: race)
+- Summation check (suggested: leak)
+- Time triple modular redundancy (suggested: heisenbug)
+- Triple modular redundancy (suggested: npe)
+- Snake-in-the-box code | Snake-in-the-box (suggested: heisenbug)

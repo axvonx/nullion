@@ -1,0 +1,399 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## cache-replacement-policy · Name a cache replacement policy
+- --consider-obj-metadata=true · ×1
+- --hashpower=16 · ×1
+- --ignore-obj-size=true · ×1
+- --num-req=1000000 · ×1
+- --num-thread=4 · ×1
+- --print-head-req=false · ×1
+- --use-ttl=false · ×1
+- --verbose=0 · ×1
+- --warmup-sec=3600 · ×1
+- -o my-output · ×1
+- / doc · ×1
+- 1,048 Commits · ×1
+- 1-58113-083-X · ×1
+- 1-880446-09-X · ×1
+- 10.1109/EMSCNT.1997.658446 · ×1
+- 10.1109/MNET.2006.1580916 · ×1
+- 1a1a11a · ×1
+- 24214243M · ×1
+- 2q.md · ×1
+- 3LCache 3lcache · ×1
+- API reference · ×1
+- ARM processors · ×1
+- ARMv8 · ×1
+- About · ×1
+- About docs.rs · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- AdaptSize adaptSize · ×1
+- Adaptive page replacement based on memory reference behavior · ×1
+- Add an algorithm or trace format to libCacheSim · ×1
+- All Features · ×1
+- Analyze a trace · ×1
+- Apache License 2.0 · ×1
+- Apache-2.0 license · ×1
+- Archived · ×1
+- Argument · ×1
+- Badges · ×1
+- Blame · ×1
+- Blog · ×1
+- Bloom filter · ×1
+- Bloom filter bloomFilter · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build libCacheSim · ×1
+- Build miss ratio curves quickly · ×1
+- Build miss ratio curves quickly on very large traces · ×1
+- Build my own simulator in C/C++ · ×1
+- Build queue · ×1
+- Build with Copilot · ×1
+- Builds · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Bélády's · ×1
+- Bélády's anomaly · ×1
+- CODE_OF_CONDUCT.md · ×1
+- CPU cache · ×1
+- CPU caches · ×1
+- Cache algorithms · ×1
+- Cacheus cacheus · ×1
+- Cao · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clippy Documentation · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of Conduct · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Crate · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Dennis Shasha · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Docs.rs · ×1
+- Documentation · ×1
+- Download · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FIFO queue · ×1
+- FIFO-Merge fifo-merge · ×1
+- Feature flags · ×1
+- Fernando J. Corbató · ×1
+- Financial services · ×1
+- Fork 127 · ×1
+- FreeBSD · ×1
+- GDSF gdsf · ×1
+- GLCache glcache · ×1
+- Gerhard Weikum · ×1
+- Get a miss ratio curve for a huge trace · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- Hide files · ×1
+- Hyperbolic hyperbolic · ×1
+- I want to · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intel i860 · ×1
+- Issues 11 · ×1
+- Jun 2023 · ×1
+- Key · ×1
+- LFU lfu · ×1
+- LFU with dynamic aging · ×1
+- LHD lhd · ×1
+- LRB lrb · ×1
+- LRU-K lru-k · ×1
+- LeCaR lecar · ×1
+- Learn how and when to remove this message · ×1
+- Linux · ×1
+- Linux kernel · ×1
+- Locality of reference · ×1
+- MRC profiling · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Merlin merlin · ×1
+- Metadata · ×1
+- Mithril Mithril · ×1
+- Modern Operating Systems · ×1
+- Nonprofits · ×1
+- OBL OBL · ×1
+- OpenVMS · ×1
+- Operating Systems · ×1
+- Option · ×1
+- PG PG · ×1
+- Page Replacement Algorithms · ×1
+- Page table · ×1
+- Partners · ×1
+- Platform · ×1
+- Platform x86_64-unknown-linux-gnu · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Preview · ×1
+- Pricing · ×1
+- Principles of Optimal Page Replacement · ×1
+- Privacy · ×1
+- Probabilistic prob · ×1
+- Projects · ×1
+- Pull requests 5 · ×1
+- Python · ×1
+- Python's struct module · ×1
+- QD-LP qdlp · ×1
+- README · ×1
+- README.md · ×1
+- Raw · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rust · ×1
+- Rust Rust website · ×1
+- Rust by Example · ×1
+- Rust website · ×1
+- Rustdoc JSON · ×1
+- S3-FIFO s3fifo · ×1
+- S4-FIFO s4fifo · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- Security policy · ×1
+- See all industries · ×1
+- Shared memory acquired through shm_open · ×1
+- Shorthand URLs · ×1
+- Sieve sieve · ×1
+- Sign up · ×1
+- Simulate a cache on a trace and compare algorithms · ×1
+- Simulate an LLM prefix · ×1
+- Size size · ×1
+- SizeProbabilistic · ×1
+- SizeProbabilistic sizeProbabilistic · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Solaris · ×1
+- Source · ×1
+- Standard Library API Reference · ×1
+- Star 367 · ×1
+- Startups · ×1
+- Static analysis · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Technical Report 1338 · ×1
+- Terms · ×1
+- Test with a generated uniform or Zipf workload · ×1
+- The Book · ×1
+- The Cargo Guide · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Try my own eviction algorithm without touching libCacheSim · ×1
+- Try your own algorithm · ×1
+- Type · ×1
+- Understand what a trace looks like · ×1
+- Using your own trace · ×1
+- View all files · ×1
+- Virtual memory · ×1
+- WTinyLFU wtinylfu · ×1
+- Why GitHub · ×1
+- Working set · ×1
+- a family of caching algorithms · ×1
+- add one to the library · ×1
+- algorithm · ×1
+- algorithms · ×1
+- amortized analysis · ×1
+- antichains · ×1
+- arc.md · ×1
+- associativity · ×1
+- available on Hugging Face · ×1
+- benchmark · ×1
+- binary · ×1
+- binary decision diagrams · ×1
+- binary tree · ×1
+- block devices · ×1
+- brk · ×1
+- build dependencies · ×1
+- cache · ×1
+- cache coherence · ×1
+- cache datasets · ×1
+- cache lines · ×1
+- cache pollution · ×1
+- cache size · ×1
+- cache thrashing · ×1
+- cache-simulation · ×1
+- cache-simulator · ×1
+- cacheMon/cache_dataset · ×1
+- cache_dataset · ×1
+- cachebench · ×1
+- cachekit-0.7.0 · ×1
+- cachelib · ×1
+- cachesim · ×1
+- cachesim guide · ×1
+- car.md · ×1
+- citation needed · ×1
+- clairvoyant · ×1
+- clang-format · ×1
+- clang-tidy · ×1
+- clang-tidy-ignore · ×1
+- clarification needed · ×1
+- clarify the section · ×1
+- clock-pro.md · ×1
+- clock.md · ×1
+- complexity classes · ×1
+- computational complexity theory · ×1
+- computer · ×1
+- computer program · ×1
+- computing · ×1
+- confusing or unclear · ×1
+- content delivery networks · ×1
+- context switch · ×1
+- csv · ×1
+- data structure · ×1
+- data/ · ×1
+- datasets · ×1
+- debugging guide · ×1
+- delimiter · ×1
+- deterministic algorithm · ×1
+- dirty bits · ×1
+- doc · ×1
+- doc/adoption.md · ×1
+- dockerfile · ×1
+- docs.rs · ×1
+- docs.rs About docs.rs · ×1
+- documentation index · ×1
+- doi · ×1
+- editorconfig · ×1
+- examples · ×1
+- extending libCacheSim · ×1
+- fifo.md · ×1
+- file system · ×1
+- full duplex · ×1
+- full list · ×1
+- garbage collection · ×1
+- gitignore · ×1
+- has-header · ×1
+- hash tables · ×1
+- heap · ×1
+- heap-lfu.md · ×1
+- information-centric networking · ×1
+- install guide · ×1
+- journaling · ×1
+- kernel · ×1
+- latency · ×1
+- lcp · ×1
+- lcp format · ×1
+- lcs · ×1
+- lfu.md · ×1
+- libCacheSim · ×1
+- libCacheSim-node · ×1
+- libCacheSim-python README · ×1
+- libCacheSim.cmake.in · ×1
+- libCacheSim.pc.in · ×1
+- libcachesim.com · ×1
+- library guide · ×1
+- lifo.md · ×1
+- linked list · ×1
+- locality · ×1
+- lru-k.md · ×1
+- lru.md · ×1
+- machine learning · ×1
+- management · ×1
+- markov chains · ×1
+- medium-term scheduler · ×1
+- memcached · ×1
+- memory partition · ×1
+- mfu.md · ×1
+- miss · ×1
+- mmap ed · ×1
+- mru.md · ×1
+- multi-pass compiler · ×1
+- node · ×1
+- nru.md · ×1
+- null pointer · ×1
+- obj-id-col · ×1
+- obj-id-is-num · ×1
+- obj-size-col · ×1
+- online algorithms · ×1
+- online problem · ×1
+- operating system · ×1
+- operating systems · ×1
+- optimizing · ×1
+- optional build flag · ×1
+- oracle traces and zero-size requests · ×1
+- oracleGeneral · ×1
+- our paper · ×1
+- overhead · ×1
+- page cache · ×1
+- page fault · ×1
+- page table · ×1
+- paging · ×1
+- perceptrons · ×1
+- performance · ×1
+- physical address · ×1
+- pipes · ×1
+- plugin guide · ×1
+- random access · ×1
+- random.md · ×1
+- readthedocs.yaml · ×1
+- reference count · ×1
+- references.md · ×1
+- replacement algorithm · ×1
+- requirements.txt · ×1
+- roadmap · ×1
+- s3-fifo.md · ×1
+- scripts/ · ×1
+- scripts/debug.sh · ×1
+- scripts/traceAnalysis/ · ×1
+- self-tuning · ×1
+- shm_open · ×1
+- sieve-cache · ×1
+- simulation · ×1
+- slru.md · ×1
+- sshyncignore · ×1
+- stable storage · ×1
+- stack · ×1
+- stochastic · ×1
+- streaming · ×1
+- syn · ×1
+- synthetic traces · ×1
+- temporal difference learning · ×1
+- the clairvoyant algorithm · ×1
+- the talk page · ×1
+- time-col · ×1
+- tmpfs · ×1
+- trace analysis · ×1
+- trace path · ×1
+- trace type · ×1
+- trace utilities · ×1
+- traceConv · ×1
+- trees · ×1
+- txt · ×1
+- user-space · ×1
+- version.txt · ×1
+- virtual address space · ×1
+- virtual memory · ×1
+- vscsi · ×1
+- working set · ×1
+- worst-case execution time · ×1
+- x86 · ×1
+- x86-64 · ×1
+- x86_64-unknown-linux-gnu · ×1
+

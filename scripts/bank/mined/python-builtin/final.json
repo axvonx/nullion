@@ -1,0 +1,850 @@
+{
+ "python-builtin": [
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "len",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "range",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "int",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "list",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "float",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "bool",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "input",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "max",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "min",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "sum",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "abs",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "type",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "zip",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "None",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "True",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "False",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "str",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dict",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "tuple",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "object",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "super",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "property",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "isinstance",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "sorted",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "map",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "filter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "round",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "repr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "iter",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "next",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "complex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "getattr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hasattr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "open",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "memoryview",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "enumerate",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "slice",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "staticmethod",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "classmethod",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "vars",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "globals",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "locals",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "compile",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "exec",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "eval",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "divmod",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "pow",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hex",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "oct",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bin",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ord",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "chr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ascii",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "callable",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "dir",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "id",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "delattr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "setattr",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "issubclass",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "bytearray",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KeyError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StopIteration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BaseException",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Exception",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ValueError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TypeError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "IndexError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AttributeError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NameError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ZeroDivisionError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NotImplementedError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "AssertionError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RuntimeError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SyntaxError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ImportError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ModuleNotFoundError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OSError",
+   "aliases": [
+    "IOError",
+    "EnvironmentError",
+    "WindowsError"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "FileNotFoundError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FileExistsError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PermissionError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConnectionError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TimeoutError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnicodeDecodeError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnicodeEncodeError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnicodeError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MemoryError",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RecursionError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "GeneratorExit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SystemExit",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "KeyboardInterrupt",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LookupError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ArithmeticError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "UserWarning",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DeprecationWarning",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RuntimeWarning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "aiter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "breakpoint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NotImplemented",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ExceptionGroup",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ResourceWarning",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PendingDeprecationWarning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "StopAsyncIteration",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "UnboundLocalError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ReferenceError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BufferError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ellipsis",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "frozenset",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BaseExceptionGroup",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EncodingWarning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PythonFinalizationError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TabError",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "__debug__",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "reversed",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BytesWarning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ImportWarning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "FutureWarning",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SyntaxWarning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnicodeWarning",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "UnicodeTranslateError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConnectionAbortedError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ConnectionResetError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ConnectionRefusedError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BrokenPipeError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ChildProcessError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ProcessLookupError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "InterruptedError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "BlockingIOError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IsADirectoryError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NotADirectoryError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "FloatingPointError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IndentationError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SystemError",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "EOFError",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "any",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low"
+  },
+  {
+   "name": "all",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OverflowError",
+   "aliases": [],
+   "judge": "leak"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "float",
+    "b": "FloatingPointError",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "type",
+    "b": "TypeError",
+    "score": 0.8,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "bytes",
+    "b": "BytesWarning",
+    "score": 0.87,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "complex",
+    "b": "compile",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "StopIteration",
+    "b": "StopAsyncIteration",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "BaseException",
+    "b": "BaseExceptionGroup",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Exception",
+    "b": "ExceptionGroup",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "NotImplementedError",
+    "b": "NotImplemented",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConnectionError",
+    "b": "ConnectionAbortedError",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConnectionError",
+    "b": "ConnectionResetError",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConnectionError",
+    "b": "ConnectionRefusedError",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnicodeDecodeError",
+    "b": "UnicodeEncodeError",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "UnicodeDecodeError",
+    "b": "UnicodeError",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "UnicodeEncodeError",
+    "b": "UnicodeError",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "ConnectionAbortedError",
+    "b": "ConnectionResetError",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConnectionAbortedError",
+    "b": "ConnectionRefusedError",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "ConnectionResetError",
+    "b": "ConnectionRefusedError",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "python-builtin": [
+   "Python"
+  ]
+ }
+}

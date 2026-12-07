@@ -1,0 +1,355 @@
+# Missed-guess triage: removable-storage.md (2026-12-06)
+
+## removable-storage · Name an optical disc or removable storage format
+
+- 3M (×1): not an answer: 3M is a company, not a disc or removable storage format.
+- 9121D/S Disc Memory Operator's Manual (×1): not an answer: This is a document, not a storage format.
+- AACS (×1): not an answer: AACS is a DRM scheme for Blu-ray and HD DVD, not a storage format.
+- ACT Sirius 1 (×1): not an answer: This is a computer model, not a storage format.
+- ADF (×1): not an answer: ADF is an Amiga disk image file format, not a physical removable medium.
+- ANSI escape code (×1): not an answer: This is a terminal control sequence standard, not a storage format.
+- APIW (×1): not an answer: APIW is not a recognised storage format.
+- Acorn Archimedes (×1): not an answer: This is a computer, not a storage format.
+- Acorn Computers (×1): not an answer: This is a company, not a storage format.
+- Acorn Electron (×1): not an answer: This is a computer, not a storage format.
+- Advanced Content (×1): not an answer: This is too vague to name a specific storage format.
+- Advanced Disk Filing System (×1): not an answer: ADFS is a filesystem, not a removable medium format.
+- Advanced Intelligent Tape (×1): **to the Inbox** as Advanced Intelligent Tape (leak): AIT is a real removable tape cartridge storage format developed by Sony.
+- Amdek (×1): not an answer: Amdek was a monitor manufacturer, not a storage format.
+- Amiga (×1): not an answer: Amiga is a computer platform, not a storage format.
+- Amiga 1200 (×1): not an answer: This is a computer model, not a storage format.
+- Amiga 2000 (×1): not an answer: This is a computer model, not a storage format.
+- Amiga 3000 (×1): not an answer: This is a computer model, not a storage format.
+- Amiga 4000 (×1): not an answer: This is a computer model, not a storage format.
+- Amiga Disk File (×1): not an answer: This is a disk image file type, not a physical removable medium.
+- AmigaOS (×1): not an answer: AmigaOS is an operating system, not a storage format.
+- Amstrad (×1): not an answer: Amstrad is a company, not a storage format.
+- Analog audio jack (×1): not an answer: This is a connector, not a storage format.
+- Apple II (×1): not an answer: This is a computer, not a storage format.
+- Apple Lisa (×1): not an answer: This is a computer, not a storage format.
+- Application (×1): not an answer: A generic word for software, not a disc or removable storage format.
+- Archived (×1): not an answer: An adjective describing data state, not a storage format.
+- Atari 8-bit (×1): not an answer: A family of computers, not a storage format.
+- Atari 8-bit computers (×1): not an answer: A family of computers, not a storage format.
+- Atari ST (×1): not an answer: A computer line, not a storage format.
+- BASIC (×1): not an answer: A programming language, not a storage format.
+- BBC Master (×1): not an answer: A computer, not a storage format.
+- BBC Micro (×1): not an answer: A computer, not a storage format.
+- BD+ (×1): not an answer: A Blu-ray copy-protection system, not a disc format.
+- BD-Java (×1): not an answer: A Blu-ray application programming environment, not a disc format.
+- BD-R XL (×1): **to the Inbox** as BD-R XL (heisenbug): A write-once Blu-ray Disc format with extended capacity, so it is a real optical disc format.
+- BD-RE XL (×1): **to the Inbox** as BD-RE XL (heisenbug): A rewritable Blu-ray Disc format with extended capacity, so it is a real optical disc format.
+- BIOS (×1): not an answer: System firmware, not a storage format.
+- Blu-ray Disc Association (×1): not an answer: An industry organization, not a storage format.
+- Blu-ray players (×1): not an answer: Playback devices, not a storage format.
+- Bubble (×1): not an answer: Bubble memory is a memory chip technology, which is excluded.
+- Burroughs MD122 (×1): not an answer: Unable to confirm this as a named storage format.
+- C# (×1): not an answer: A programming language, not a storage format.
+- C++/CLI (×1): not an answer: A programming language extension, not a storage format.
+- CD File System (×1): not an answer: A file system used on CDs, not a disc or removable medium format itself.
+- CE-140F (×1): not an answer: Unable to confirm this as a named storage format.
+- CP/M (×1): not an answer: An operating system, not a storage format.
+- CP/M-80 (×1): not an answer: An operating system, not a storage format.
+- CPC (×1): not an answer: The Amstrad CPC computer, not a storage format.
+- CRAM (×1): not an answer: Unable to confirm this as a removable storage format; it is unclear what it refers to.
+- Caleb UHD144 (×1): **to the Inbox** as Caleb UHD144 (heisenbug): A 144 MB removable floppy-style disk drive format from Caleb Technology in the 1990s.
+- Canon (×1): not an answer: A camera and printer manufacturer, not a storage format.
+- Central processing unit (×1): not an answer: A processor component, not a storage format.
+- Central processing unit Microprocessor (×1): not an answer: A processor component, not a storage format.
+- China High-definition DVD Industry Association (×1): not an answer: An industry association, not a disc format.
+- Cinavia (×1): not an answer: An audio watermarking and copy-detection technology, not a storage format.
+- Clik! (×1): **to the Inbox** as Clik! (race): Iomega's Clik! is a small removable disk cartridge format from the early 2000s.
+- Coercivity (×1): not an answer: A magnetic property of materials, not a storage format.
+- Coleco ADAM (×1): not an answer: A home computer, not a storage format.
+- Commodore (×1): not an answer: A computer company, not a storage format.
+- Commodore 128 (×1): not an answer: A home computer, not a storage format.
+- Commodore 64 (×1): not an answer: A home computer, not a storage format.
+- Commodore 900 (×1): not an answer: No real Commodore storage format by this name is known.
+- Commodore DOS (×1): not an answer: An operating system for Commodore machines, not a storage format.
+- Common Language Infrastructure (×1): not an answer: A .NET specification, not a storage format.
+- Comparison of high-definition optical disc formats (×1): not an answer: A reference article comparing formats, not a format itself.
+- Compute! (×1): not an answer: A computing magazine, not a storage format.
+- Computer Concepts (×1): not an answer: A software company, not a storage format.
+- Computer Hope (×1): not an answer: A computing help website, not a storage format.
+- Computer case (×1): not an answer: A hardware enclosure, not a storage format.
+- Copy prevention (×1): not an answer: A general concept, not a storage format.
+- CrossDOS (×1): not an answer: A utility for reading foreign disk formats, not a storage format.
+- Cumana (×1): not an answer: A peripherals company, not a storage format.
+- Current (×1): not an answer: A general electrical term, not a storage format.
+- D-VHS (×1): **to the Inbox** as D-VHS (race): Digital VHS is a removable tape cassette recording format.
+- DD (×1): not an answer: Generic density label for floppies, not a named format.
+- DDS (×1): **to the Inbox** as DDS (leak): Digital Data Storage, a removable DAT-based tape cartridge format.
+- DLT (×1): **to the Inbox** as DLT (leak): Digital Linear Tape, a removable tape cartridge format.
+- DVI (×1): not an answer: Video display interface, not a storage format.
+- Dart (×1): not an answer: Not a storage format.
+- Data storage (×1): not an answer: Generic category, not a named format.
+- Data storage HDD (×1): not an answer: Fixed internal drive type, which is excluded.
+- DemiDiskette (×1): not an answer: Not confidently a recognised named format.
+- Disc Filing System (×1): **to the Inbox** as Disc Filing System (race): DFS, the BBC Micro's floppy disk filing system.
+- Discontinued (×1): not an answer: Not a storage format.
+- Disk (×1): not an answer: Generic term, not a specific named format.
+- Disk Operating Systems (×1): not an answer: Generic plural for a class of software, not a storage format.
+- Disk image (×1): not an answer: A file representing a disk, not a named medium format.
+- Disk pack (×1): **to the Inbox** as Disk pack (race): A removable disk pack medium, such as the IBM 2314 pack.
+- Disk storage (×1): not an answer: Generic category, not a named format.
+- DiskMasher (×1): not an answer: Not a recognised storage format.
+- DisplayPort (×1): not an answer: Video display interface, not storage.
+- Don't Copy That Floppy (×1): not an answer: A copy utility program, not a storage format.
+- Drum (×1): not an answer: Magnetic drum storage is a fixed, non-removable device.
+- Dysan (×1): not an answer: A disk manufacturer, not a format.
+- E4X (×1): not an answer: ECMAScript for XML, a programming language extension.
+- ECMA-35 (×1): not an answer: A character code standard, not storage.
+- ECMAScript (×1): not an answer: A scripting language specification.
+- Ecma International (×1): not an answer: A standards organisation.
+- Eiffel (×1): not an answer: A programming language.
+- Ethernet (×1): not an answer: A networking standard, not a storage format.
+- Expansion card (×1): not an answer: A generic term for a hardware add-in board, not a named storage format.
+- Extended (×1): not an answer: Too vague to identify a specific storage format.
+- FAT (×1): not an answer: A file system, not a removable medium format.
+- FAT12 (×1): not an answer: A file system, not a removable medium format.
+- FAT16 (×1): not an answer: A file system, not a removable medium format.
+- FAT16B (×1): not an answer: A file system variant, not a removable medium format.
+- FD (×1): the model's name 'Floppy disk' is already in the bank: Common abbreviation for the floppy disk, which is already accepted.
+- FDD and FDD-3000 disk drives (×1): not an answer: Drives are fixed hardware, not removable media formats.
+- Famicom Disk System (×1): **to the Inbox** as Famicom Disk System (leak): Nintendo's floppy-based add-on using removable disk cards.
+- Famicom Disk Systems (×1): the model's name 'Famicom Disk System' is **in the Inbox only: still rejected in play**: Plural form of the Famicom Disk System, Nintendo's removable disk add-on.
+- Fax modem (×1): not an answer: A communications device, not a storage format.
+- Ferrite core (×1): not an answer: A memory technology, which the prompt excludes.
+- File systems (×1): not an answer: A generic category, not a named storage format.
+- FileCore (×1): not an answer: An Acorn file system framework, not a removable medium format.
+- FileWare (×1): not an answer: Not a recognised removable storage format.
+- FireWire (×1): not an answer: A data interface, not a storage format.
+- Flash memory (×1): not an answer: A memory chip technology, which the prompt excludes.
+- Flash memory Memory card (×1): not an answer: A generic description, not a specific named format.
+- Floppy Disk Formats (×1): not an answer: A generic topic title, not a specific format.
+- Floppy Disk Formats at the Museum of Obsolete Media (×1): not an answer: A web page title, not a storage format.
+- Floppy disk controller (×1): not an answer: A hardware controller, not a storage medium.
+- Floppy disk drives and media technical information (×1): not an answer: A documentation topic, not a named storage format.
+- Floppy disk format (×1): the model's name 'Floppy disk' is already in the bank: Refers to the floppy disk format, which is already accepted.
+- Floppy disk hardware emulator (×1): not an answer: A device that emulates a floppy drive, not a storage format.
+- Floppy disk variants (×1): not an answer: A category of formats, not a single named instance.
+- Format E (×1): not an answer: Not a recognized named disc or removable storage format.
+- Full BASIC (×1): not an answer: A programming language, not a storage format.
+- GCR (×1): not an answer: Group Coded Recording is an encoding scheme, not a medium format.
+- GEOS (×1): not an answer: An operating system, not a storage format.
+- GEOS operating system (×1): not an answer: An operating system, not a storage format.
+- GPU (×1): not an answer: A graphics processor, not a storage format.
+- Game controller (×1): not an answer: An input device, not a storage format.
+- Game port (×1): not an answer: An input connector, not a storage format.
+- Graphics (×1): not an answer: Too vague and not a storage format.
+- Graphics card (×1): not an answer: A display adapter, not a storage format.
+- Graphics card GPU (×1): not an answer: A display adapter component, not a storage format.
+- Graphics tablet (×1): not an answer: An input device, not a storage format.
+- Group Coded Recording (×1): not an answer: An encoding scheme, not a medium format.
+- Group coded recording (×1): not an answer: An encoding scheme, not a medium format.
+- HD DVD Promotion Group (×1): not an answer: An industry organization, not a storage format.
+- HD DVD players (×1): not an answer: Playback hardware, not a storage format.
+- HDCP (×1): not an answer: A content protection protocol, not a storage format.
+- HDD (×1): not an answer: Usually a fixed internal drive, which is excluded.
+- HDMI (×1): not an answer: A video interface, not a storage format.
+- HVD Forum (×1): not an answer: An industry organization, not a storage format.
+- Hard disk (×1): not an answer: A fixed internal drive, which is excluded.
+- Hi-Vision LD (×1): **to the Inbox** as Hi-Vision LaserDisc (heisenbug): A MUSE high-definition variant of the LaserDisc optical disc format.
+- History of computing hardware (×1): not an answer: A topic, not a storage format.
+- History of the floppy disk (×1): not an answer: A history topic, not a storage format.
+- Hitachi (×1): not an answer: A company, not a disc or removable storage format.
+- HowStuffWorks (×1): not an answer: A website, not a storage format.
+- IBM (×1): not an answer: A company, not a storage format.
+- IBM PC compatible (×1): not an answer: A class of computer, not a storage format.
+- IBM Rochester (×1): not an answer: An IBM facility, not a storage format.
+- ISBN (×1): not an answer: A book identifier system, not a storage format.
+- Image scanner (×1): not an answer: An input device, not a storage format.
+- Individual Computers Catweasel (×1): not an answer: A floppy controller card, not a storage format.
+- Input devices (×1): not an answer: A category of hardware, not a storage format.
+- Interchangeable Preservation Format (×1): not an answer: A disk image file format for preservation, not a physical disc or removable medium.
+- Interfaces (×1): not an answer: A general category, not a storage format.
+- Iomega (×1): not an answer: A company that made Zip and Jaz, not a format itself.
+- JSON (×1): not an answer: A data interchange format, not a storage medium.
+- JSTOR (×1): not an answer: A digital library website, not a storage format.
+- Jack Tramiel (×1): not an answer: A person, not a storage format.
+- JavaScript (×1): not an answer: A programming language, not a storage format.
+- Keyboard (×1): not an answer: An input device, not a storage format.
+- L (×1): not an answer: A single letter, not a storage format.
+- LT-1 (×1): **to the Inbox** as LTO-1 (heisenbug): A misspelling of LTO-1, the first generation Linear Tape-Open removable tape cartridge.
+- Laser turntable (×1): not an answer: A playback device for records, not a storage format.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a storage format.
+- Light pen (×1): not an answer: An input device, not a storage format.
+- Linear Tape-Open (×1): **to the Inbox** as LTO (leak): Linear Tape-Open is a removable tape cartridge storage format.
+- List of Ecma standards (×1): not an answer: A Wikipedia list page, not a storage format.
+- List of floppy disk formats (×1): not an answer: A Wikipedia list page, not a storage format itself.
+- List of pioneers in computer science (×1): not an answer: A list of people, not a storage format.
+- Lotus Turbo Challenge 2 (×1): not an answer: A racing video game, not a storage format.
+- M (×1): not an answer: A single letter with no meaning as a format name.
+- MB (×1): not an answer: A unit of data size, not a storage format.
+- MFM (×1): not an answer: An encoding scheme for drive data, not a removable medium format.
+- MGT (×1): **to the Inbox** as MGT (race): The MGT is a 3.5-inch floppy disk format used by the SAM Coupé and DISCiPLE.
+- MGT SAM Coupé (×1): **to the Inbox** as MGT (SAM Coupé) (race): The MGT floppy format as used on the SAM Coupé computer.
+- MICR (×1): not an answer: Magnetic ink character recognition for reading cheques, not storage media.
+- MIL-CD (×1): **to the Inbox** as MIL-CD (race): A military-standard CD-ROM optical disc format.
+- MOSFET (×1): not an answer: A transistor type, not a storage format.
+- MOSFET Power MOSFET (×1): not an answer: A transistor type, not a storage format.
+- MRAM (×1): not an answer: A memory chip technology, which the prompt excludes.
+- MS-DOS (×1): not an answer: An operating system, not a storage format.
+- Macintosh (×1): not an answer: A computer line, not a storage format.
+- Macintosh XL (×1): not an answer: A computer model, not a storage format.
+- Magnetic storage (×1): not an answer: A general category, not a specific format.
+- Marcell Jánosi (×1): not an answer: A person, not a storage format.
+- Matsushita (×1): not an answer: A company, not a storage format.
+- Mavica (×1): not an answer: A Sony camera line, not a storage format name.
+- Media formats (×1): not an answer: A general category, not a specific format.
+- Memorex 650 (×1): not an answer: A disc product name, not a format.
+- Memorex 651 (×1): not an answer: A disc product name, not a format.
+- Memory (×1): not an answer: A general term for memory chips, which the prompt excludes.
+- Memory RAM (×1): not an answer: Memory chips, which the prompt excludes.
+- Memory card (×1): not an answer: A generic category of memory-chip storage, not a specific format.
+- Microform (×1): not an answer: Microform is a micrographic medium such as microfilm or microfiche, not an optical disc or removable storage format.
+- Microphone (×1): not an answer: A microphone is an audio input device, not a storage format.
+- Micropolis (×1): not an answer: Micropolis is a disk drive manufacturer, not a storage format.
+- Microprocessor (×1): not an answer: A microprocessor is a CPU, not a storage format.
+- Minimal BASIC (×1): not an answer: Minimal BASIC is a programming language standard.
+- Mitsumi (×1): not an answer: Mitsumi is a company that made drives, not a storage format.
+- Modified Frequency Modulation (×1): not an answer: Modified Frequency Modulation is a recording encoding method (MFM), not a removable medium format.
+- Monitor (×1): not an answer: A monitor is a display device, not a storage format.
+- Monitor Screen (×1): not an answer: A monitor screen is a display component, not a storage format.
+- Motherboard (×1): not an answer: A motherboard is a computer component, not a storage format.
+- Mouse (×1): not an answer: A mouse is an input device, not a storage format.
+- Mouse Optical (×1): not an answer: An optical mouse is an input device, not a storage format.
+- NCITS (×1): not an answer: NCITS is a standards body, not a storage format.
+- NEC (×1): not an answer: NEC is a company, not a storage format.
+- NFC (×1): not an answer: NFC is a short-range wireless communication standard, not a storage format.
+- NTSC (×1): not an answer: NTSC is a television video standard, not a storage format.
+- NVMe (×1): not an answer: NVMe is a storage interface protocol, typically used for fixed internal drives, which are excluded.
+- Network interface controller (×1): not an answer: A network interface controller is networking hardware, not a storage format.
+- Nintendo (×1): not an answer: Nintendo is a company, not a storage format.
+- Obsolete (×1): not an answer: Obsolete is an adjective, not a storage format.
+- Office Open XML (×1): not an answer: Office Open XML is a document file format, not a removable storage medium.
+- OpenXPS (×1): not an answer: OpenXPS is a document file format, not a removable storage medium.
+- Optical (×1): not an answer: Optical is an adjective, not a specific named optical disc format.
+- Optical Assist (×1): not an answer: Optical Assist is not a recognised optical disc or removable storage format.
+- Optical disc (×1): not an answer: Optical disc is a generic category, not a named format.
+- Optical disc CD (×1): the model's name 'CD' is already in the bank: CD is a standard optical disc format.
+- Optical storage (×1): not an answer: A generic category, not a named format.
+- Optical tape (×1): not an answer: A storage technology category, not a specific named format I can confirm.
+- Optical trackpad (×1): not an answer: An input device, not a storage medium.
+- Oric (×1): not an answer: A home computer, not a storage format.
+- Original Chip Set (×1): not an answer: Amiga's graphics chipset, not a storage format.
+- Osborne 1 (×1): not an answer: A portable computer, not a storage format.
+- Other (×1): not an answer: Not a named format.
+- Output devices (×1): not an answer: A generic category, not a named format.
+- PAL (×1): not an answer: A video encoding standard, not a storage format.
+- PC-98 (×1): not an answer: A computer platform, not a storage format.
+- PCW (×1): not an answer: Amstrad's PCW computer line, not a storage format.
+- PDD (×1): **to the Inbox** as PDD (heisenbug): Professional Disc for Data, Sony's optical disc format.
+- PET/CBM (×1): not an answer: A computer family, not a storage format.
+- PL/I (×1): not an answer: A programming language.
+- PS/2 port (×1): not an answer: A connector, not a storage format.
+- Parallel port (×1): not an answer: An interface, not a storage format.
+- Paula (×1): not an answer: An Amiga audio chip, not a storage format.
+- Platform (×1): not an answer: A generic term, not a named format.
+- PlayStation 3 (×1): not an answer: A console, not a storage format.
+- PlayStation 4 (×1): not an answer: A console, not a storage format.
+- PlayStation 5 (×1): not an answer: A console, not a storage format.
+- Plotter (×1): not an answer: An output device, not a storage format.
+- Pointing devices (×1): not an answer: A generic category, not a named format.
+- Pointing stick (×1): not an answer: An input device, not a storage medium.
+- Ports (×1): not an answer: Generic term for connectors, not an optical disc or removable storage format.
+- Power MOSFET (×1): not an answer: A power transistor, not a storage format.
+- Power supply (×1): not an answer: A hardware component, not a storage format.
+- Power supply SMPS (×1): not an answer: A switched-mode power supply, not a storage format.
+- Printer (×1): not an answer: An output device, not a storage format.
+- Printer Plotter (×1): not an answer: Output devices, not a storage format.
+- ProData (×1): not an answer: Unsure whether this is a recognised removable storage format.
+- Programming Floppy Disk Controllers (×1): not an answer: A programming task, not a named format.
+- Programming languages (×1): not an answer: A generic category, not a storage format.
+- Quad [ NB 13 ] (×1): not an answer: Not a recognisable storage format; looks like a citation fragment.
+- RAM (×1): not an answer: A memory chip technology, which the prompt excludes.
+- ROM Mark (×1): not an answer: Not a recognised storage format.
+- RPM (×1): not an answer: A rotational speed unit, not a storage format.
+- Racetrack (×1): not an answer: Racetrack memory is an experimental memory technology, not a removable medium.
+- Radio link (×1): not an answer: A communications link, not a storage format.
+- Recordable formats (×1): not an answer: A generic category, not a named format.
+- Refreshable braille display (×1): not an answer: An assistive output device, not a storage format.
+- Related (×1): not an answer: Not a storage format.
+- Removable data storage (×1): not an answer: A generic category, not a named format.
+- SAM Coupé (×1): not an answer: A computer, not a storage format.
+- SATA (×1): not an answer: A drive interface, which the prompt excludes as internal storage.
+- SC-3000 (×1): not an answer: A Sega computer, not a storage format.
+- SHARP (×1): not an answer: A company name, not a storage format.
+- SMPS (×1): not an answer: A switched-mode power supply, not a storage format.
+- SOGWAP (×1): not an answer: Not a recognised storage format.
+- SSD (×1): not an answer: A solid-state drive is a fixed internal drive, which the prompt excludes.
+- SSHD (×1): not an answer: A hybrid solid-state hard drive is a fixed internal drive, which the prompt excludes.
+- Screen (×1): not an answer: A display device, not a storage format.
+- Seequa Chameleon 325 (×1): not an answer: A computer model, not a storage format.
+- Sega (×1): not an answer: A company name, not a storage format.
+- Sega SF-7000 (×1): not an answer: A computer model, not a storage format.
+- Serial port (×1): not an answer: A hardware interface, not a storage format.
+- Sharp (×1): not an answer: A company name, not a storage format.
+- Sharp CE-1600F (×1): not an answer: A Sharp pocket-computer peripheral, not a removable storage format.
+- Sinclair ZX Spectrum +3 (×1): not an answer: A computer model with a built-in disk drive, not a storage format.
+- Smith Corona (×1): not an answer: A company name, not a storage format.
+- Sneakernet (×1): not an answer: A informal method of physically carrying data, not a storage format.
+- Softcam (×1): not an answer: A pay-TV decryption emulator, not a storage format.
+- Sony (×1): not an answer: A company name, not a storage format.
+- Sony BDP-S1 (×1): not an answer: A Blu-ray player model, not a storage format.
+- Sound card (×1): not an answer: An audio hardware component, not a storage format.
+- Sound card Sound chip (×1): not an answer: Audio hardware components, not a storage format.
+- Sound chip (×1): not an answer: An audio hardware component, not a storage format.
+- Speakers (×1): not an answer: An audio output device, not a storage format.
+- Spectrum (×1): not an answer: The ZX Spectrum computer, not a storage format.
+- Stripe card (×1): not an answer: A magnetic stripe card is not a recognised removable storage format in the sense the prompt means.
+- Super DLT (×1): **to the Inbox** as Super DLT (race): Super Digital Linear Tape is a named removable tape cartridge storage format.
+- TRS-80 (×1): not an answer: A computer line, not a storage format.
+- TRS-80 Color Computer (×1): not an answer: A computer model, not a storage format.
+- Tandy TRS-80 (×1): not an answer: A computer line, not a storage format.
+- Tape (×1): not an answer: Tape is a generic category, not a named format.
+- Tatung Einstein (×1): not an answer: It is a home computer, not a storage format.
+- The Disk II (×1): not an answer: It is Apple's floppy drive hardware, not a medium format.
+- Thin film (×1): not an answer: It is a coating technology, not a named format.
+- Thunderbolt (×1): not an answer: It is a connection interface, not a storage format.
+- TotalMedia Theatre (×1): not an answer: It is playback software, not a storage format.
+- Touchpad (×1): not an answer: It is an input device.
+- Touchscreen (×1): not an answer: It is a display input device.
+- Trackball (×1): not an answer: It is an input device.
+- Triple [ 7 ] (×1): not an answer: It is not a recognisable storage format.
+- Twistor (×1): not an answer: It is a magnetic memory technology, which is excluded.
+- UDF (×1): **to the Inbox** as UDF (leak): Universal Disk Format is the file system standard used on optical discs such as DVD and Blu-ray.
+- UDO (×1): **to the Inbox** as UDO (race): Ultra Density Optical is a 2000s rewritable optical disc format.
+- USB (×1): not an answer: It is a connection interface, not a storage format.
+- USB flash drive (×1): **to the Inbox** as USB flash drive (npe): It is a removable storage device, though it is built on flash memory.
+- UWB (×1): not an answer: It is a radio technology.
+- Ultra HD Blu-ray players (×1): not an answer: Players are hardware; the format itself would be Ultra HD Blu-ray.
+- Universal 3D (×1): not an answer: It is a 3D video standard, not a recognised disc format.
+- VGA (×1): not an answer: It is a display standard.
+- VIC-20 (×1): not an answer: It is a home computer.
+- VMD (×1): **to the Inbox** as VMD (race): Video Multidisc is a 1980s optical disc format from JVC and Panasonic.
+- VRM (×1): not an answer: No recognisable optical or removable storage format matches this.
+- VXA (×1): **to the Inbox** as VXA (heisenbug): VXA is a removable tape cartridge data storage format from Ecrix.
+- Victor 9000 (×1): not an answer: It is a computer.
+- W-VHS (×1): not an answer: It is a video recording tape format, not a data storage format.
+- WORM (×1): **to the Inbox** as WORM (npe): Write Once Read Many is a recognised optical disc category, though less familiar than CD or DVD.
+- War of the Microdisks (×1): not an answer: Not a recognised disc or removable storage format I can identify.
+- Webcam (×1): not an answer: A video input device, not a storage medium.
+- Webcam Softcam (×1): not an answer: A software webcam emulator, not a storage medium.
+- Wire (×1): not an answer: Not a storage format.
+- X68000 (×1): not an answer: A Sharp computer model, not a storage format.
+- Xbox 360 HD DVD Drive (×1): not an answer: A console add-on drive, not a disc format; the format itself is HD DVD.
+- Xbox One (×1): not an answer: A games console, not a storage format.
+- Xbox One S (×1): not an answer: A games console, not a storage format.
+- Xbox One X (×1): not an answer: A games console, not a storage format.
+- Xbox Series X (×1): not an answer: A games console, not a storage format.
+- Yamaha (×1): not an answer: A company, not a storage format.
+- Z80 (×1): not an answer: A CPU, not a storage format.
+- ZCAV (×1): not an answer: A recording scheme (zoned constant angular velocity), not a medium format.
+- ZX Spectrum (×1): not an answer: A home computer, not a storage format.
+- Zenith MinisPORT (×1): not an answer: A portable computer, not a storage format.
+- Zip drive (×1): the model's name 'Zip' is already in the bank: The Zip removable disk format, named in the accepted examples; the word 'drive' is extra.
+- citation needed (×1): not an answer: A joke or Wikipedia tag, not a storage format.
+- combo IO (×1): not an answer: Not a recognised storage format.
+- composite video (×1): not an answer: A video signal type, not a storage medium.
+- copy protection (×1): not an answer: A technique, not a storage format.
+- eSATA (×1): not an answer: A drive interface, not a storage medium format.
+- floppy disks (×1): the model's name 'floppy disk' is already in the bank: Floppy disk is a named removable storage format, listed in the accepted examples.
+- head crashes (×1): not an answer: A drive failure phenomenon, not a storage format.
+- more citations (×1): not an answer: A joke, not a storage format.
+- wrote off (×1): not an answer: A phrase meaning to write something off, not a named optical disc or removable storage format.

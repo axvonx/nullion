@@ -1,0 +1,166 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## cpu-socket · Name a CPU socket
+- # Tutorials · ×1
+- 1. Introduction · ×1
+- 2. Sockets for the Desktop Market · ×1
+- 3. Sockets for the Server Market · ×1
+- 4. Sockets for the Mobile Market · ×1
+- 480X/570X/580X · ×1
+- 6x86 · ×1
+- 7-Series · ×1
+- 8-Series · ×1
+- 9-Series · ×1
+- ATI / AMD chipsets · ×1
+- Arrandale · ×1
+- Audio · ×1
+- Broadwell · ×1
+- CPU · ×1
+- CPU Sockets Chart · ×1
+- CPU sockets and slots · ×1
+- Cameras · ×1
+- Cancel reply · ×1
+- Case · ×1
+- Clarksfield · ×1
+- Coffee Lake Refresh · ×1
+- Combined sockets · ×1
+- Consumer Electronics · ×1
+- Cooling · ×1
+- Core 2 · ×1
+- Core i3 · ×1
+- Core i5 · ×1
+- Core i7 · ×1
+- CrossFire Xpress 3200 · ×1
+- Desktops · ×1
+- Dual in-line package · ×1
+- External links [ edit ] Socket ID Guide up to 2005 · ×1
+- February 14 · ×1
+- Fixing the IE8 Black Bar Bug · ×1
+- Fusion Controller Hubs · ×1
+- Godavari · ×1
+- Haswell-E · ×1
+- Haswell-EP · ×1
+- Headset · ×1
+- How to Clean and Fine-Tune a Tape Deck · ×1
+- IDF Tel Aviv 2005 Coverage · ×1
+- IGP 300 series/RX380 · ×1
+- Intel CPU sockets · ×1
+- Itanium 9300-series · ×1
+- Itanium processors · ×1
+- Kadence WP · ×1
+- Keyboard · ×1
+- LGA 1150 / Socket H3 · ×1
+- LGA 1151 / Socket H4 · ×1
+- LGA 1155 / Socket H2 · ×1
+- LGA 1156 / Socket H · ×1
+- LGA 1356 / Socket B2 · ×1
+- LGA 1366 / Socket B · ×1
+- LGA 1567 / Socket LS · ×1
+- LGA 2011 / Socket R · ×1
+- LGA 2066 / Socket R4 · ×1
+- LGA 771 / Socket J · ×1
+- LGA 775 / Socket T · ×1
+- Laptops · ×1
+- List of AMD processors · ×1
+- List of CPU sockets · ×1
+- List of Intel processors · ×1
+- Llano Processors · ×1
+- Memory · ×1
+- Mike S · ×1
+- Mobile · ×1
+- Mobile Expand · ×1
+- Mobile Expand Laptops · ×1
+- Mobile Module Connector · ×1
+- Mobile Pentium II · ×1
+- Mobile Toggle child menu Expand Laptops · ×1
+- Motherboard · ×1
+- Mouse · ×1
+- Museum · ×1
+- Networking · ×1
+- Next Continue Cougar Challenger Case Review · ×1
+- Other · ×1
+- Other Expand · ×1
+- Other Expand Audio · ×1
+- Other Toggle child menu Expand Audio · ×1
+- Pentium III Xeon · ×1
+- Pentium OverDrive · ×1
+- Peripherals · ×1
+- Peripherals Expand · ×1
+- Peripherals Expand Headset · ×1
+- Peripherals Toggle child menu Expand Headset · ×1
+- Phenom II X6 1090T CPU Review · ×1
+- Power · ×1
+- Pre- Pentium II PGA Sockets · ×1
+- Printers · ×1
+- Processor sockets · ×1
+- Quad in-line package · ×1
+- Radeon Xpress 1250 · ×1
+- Radeon Xpress 200 · ×1
+- Raven Ridge 14nm · ×1
+- Read More Fixing the IE8 Black Bar Bug Continue · ×1
+- Read More How to Clean and Fine-Tune a Tape Deck Continue · ×1
+- Read More IDF Tel Aviv 2005 Coverage Continue · ×1
+- Read More Phenom II X6 1090T CPU Review Continue · ×1
+- Reply · ×1
+- Richland" and "Trinity · ×1
+- Sandy Berger · ×1
+- Skip to content · ×1
+- Slot 1 · ×1
+- Slot 2 · ×1
+- Slot A · ×1
+- Slot B · ×1
+- Slotket · ×1
+- Slotkets · ×1
+- Smartphones · ×1
+- Socket 463/ Socket NexGen · ×1
+- Socket 478 / Socket N · ×1
+- Socket A / Socket 462 · ×1
+- Socket F / Socket L · ×1
+- Socket ID Guide up to 2005 · ×1
+- Socket TR4 / Socket SP3r2 · ×1
+- Socket sTRX4 / Socket SP3r3 · ×1
+- Sockets for the Desktop Market · ×1
+- Sockets for the Mobile Market · ×1
+- Sockets for the Server Market · ×1
+- Software · ×1
+- Storage · ×1
+- Tablets · ×1
+- Technology · ×1
+- This list may not reflect recent changes · ×1
+- Tomás · ×1
+- Tomás says · ×1
+- Tradeshows & Events · ×1
+- Trinity Processors · ×1
+- Westmere · ×1
+- Windows 10 Privacy · ×1
+- Xeon 6500/7500-series · ×1
+- Zero insertion force · ×1
+- broken anchor · ×1
+- category · ×1
+- central processing unit · ×1
+- chip carrier · ×1
+- clock · ×1
+- compression force · ×1
+- computer hardware · ×1
+- desktop · ×1
+- differential signaling · ×1
+- heat sink · ×1
+- land grid array · ×1
+- microprocessor · ×1
+- motherboard · ×1
+- packages · ×1
+- pin grid array · ×1
+- pins · ×1
+- printed circuit board · ×1
+- rPGA 946B/947 / Socket G3 · ×1
+- rPGA 988A / Socket G1 · ×1
+- rPGA 988B / Socket G2 · ×1
+- reflow soldering · ×1
+- server · ×1
+- signal integrity · ×1
+- surface-mount · ×1
+- techPowerUp! CPU Database · ×1
+- transfers · ×1
+- wire bonding · ×1
+- zero insertion force · ×1
+

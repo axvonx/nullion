@@ -1,0 +1,4364 @@
+{
+ "unix-shell": {
+  "#Alternative shells": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "#Alternative shells"
+   }
+  ],
+  "#Configuration files": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "#Configuration files"
+   }
+  ],
+  "#POSIX compliant": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "#POSIX compliant"
+   }
+  ],
+  "$ENV": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "$ENV"
+   }
+  ],
+  "$PATH": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "$PATH"
+   }
+  ],
+  "%$FOOTER%": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%$FOOTER%"
+   }
+  ],
+  "%$HEADER%": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%$HEADER%"
+   }
+  ],
+  "%$OFF%": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%$OFF%"
+   }
+  ],
+  "%$ON%": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%$ON%"
+   }
+  ],
+  "/etc/.login": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/.login"
+   }
+  ],
+  "/etc/csh.cshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/csh.cshrc"
+   }
+  ],
+  "/etc/csh.login": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/csh.login"
+   }
+  ],
+  "/etc/ksh.kshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/ksh.kshrc"
+   }
+  ],
+  "/etc/profile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/profile"
+   }
+  ],
+  "/etc/sh.shrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/sh.shrc"
+   }
+  ],
+  "/etc/zlogin": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/zlogin"
+   }
+  ],
+  "/etc/zlogout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/zlogout"
+   }
+  ],
+  "/etc/zprofile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/zprofile"
+   }
+  ],
+  "/etc/zshenv": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/zshenv"
+   }
+  ],
+  "/etc/zshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/etc/zshrc"
+   }
+  ],
+  "386BSD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "386BSD"
+   }
+  ],
+  "4DOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4DOS"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4DOS"
+   }
+  ],
+  "4OS2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4OS2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4OS2"
+   }
+  ],
+  "72-page thesis": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "72-page thesis"
+   }
+  ],
+  "A/UX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A/UX"
+   }
+  ],
+  "AI Contribution Policy": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Contribution Policy"
+   }
+  ],
+  "AIX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AIX"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AIX"
+   }
+  ],
+  "ALGOL 68": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALGOL 68"
+   }
+  ],
+  "ANSI.SYS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ANSI.SYS"
+   }
+  ],
+  "APL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "APL"
+   }
+  ],
+  "ASCII": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII"
+   }
+  ],
+  "Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions CI/CD and automation"
+   }
+  ],
+  "Active / New POSIX Shells": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active / New POSIX Shells"
+   }
+  ],
+  "Active Alternative Shell Languages": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Alternative Shell Languages"
+   }
+  ],
+  "Ad Hoc Protocols in Unix": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ad Hoc Protocols in Unix"
+   }
+  ],
+  "Add a custom footer": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Add a custom footer"
+   }
+  ],
+  "Add a custom sidebar": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Add a custom sidebar"
+   }
+  ],
+  "All gists": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All gists"
+   }
+  ],
+  "Alternative Regex Syntax": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alternative Regex Syntax"
+   }
+  ],
+  "Alternative Shells": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alternative Shells"
+   }
+  ],
+  "Another Mash Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Another Mash Shell"
+   }
+  ],
+  "Architecture of Various Interpreters": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Architecture of Various Interpreters"
+   }
+  ],
+  "Assoc ­ iative arrays": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Assoc ­ iative arrays"
+   }
+  ],
+  "Auto ­ correction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Auto ­ correction"
+   }
+  ],
+  "Autocompletion Use Cases": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Autocompletion Use Cases"
+   }
+  ],
+  "Automatic suggestions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Automatic suggestions"
+   }
+  ],
+  "BASIC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BASIC"
+   }
+  ],
+  "BASIC-PLUS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BASIC-PLUS"
+   }
+  ],
+  "BSD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BSD"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BSD"
+   }
+  ],
+  "Back to GitHub": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Back to GitHub"
+   }
+  ],
+  "Bash#Configuration files": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bash#Configuration files"
+   }
+  ],
+  "Blog by Ilya Sher": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog by Ilya Sher"
+   }
+  ],
+  "BootstrappingCaseStudies": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BootstrappingCaseStudies"
+   }
+  ],
+  "Bourne shell 1977 version": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bourne shell 1977 version"
+   }
+  ],
+  "Bourne shell current version": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bourne shell current version"
+   }
+  ],
+  "Bourne shell recent version": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bourne shell recent version"
+   }
+  ],
+  "Build & Ship Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build & Ship Actions CI/CD and automation"
+   }
+  ],
+  "Build Build with Copilot": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Build with Copilot"
+   }
+  ],
+  "Build with Copilot": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build with Copilot"
+   }
+  ],
+  "Business insights": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business insights"
+   }
+  ],
+  "Businesses By Stage Enterprises": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Businesses By Stage Enterprises"
+   }
+  ],
+  "By Industry Healthcare": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "By Industry Healthcare"
+   }
+  ],
+  "C Shell on Wikipedia": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C Shell on Wikipedia"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C Shell on Wikipedia"
+   }
+  ],
+  "CANDE MCS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CANDE MCS"
+   }
+  ],
+  "CCP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CCP"
+   }
+  ],
+  "CDDL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CDDL"
+   }
+  ],
+  "CHCP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHCP"
+   }
+  ],
+  "CLAP Grammar Proposal": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CLAP Grammar Proposal"
+   }
+  ],
+  "CLI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CLI"
+   }
+  ],
+  "CMD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CMD"
+   }
+  ],
+  "CMD.EXE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CMD.EXE"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CMD.EXE"
+   }
+  ],
+  "COMMAND": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COMMAND"
+   }
+  ],
+  "COMMAND.COM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COMMAND.COM"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COMMAND.COM"
+   }
+  ],
+  "CP/M": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CP/M"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CP/M"
+   }
+  ],
+  "Can Oil Use Nix?": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Can Oil Use Nix?"
+   }
+  ],
+  "Change the default shell": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change the default shell"
+   }
+  ],
+  "Clone via HTTPS Clone using the web URL": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clone via HTTPS Clone using the web URL"
+   }
+  ],
+  "Code Quality Quality analysis": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Quality analysis"
+   }
+  ],
+  "Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Codespaces Cloud development environments": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codespaces Cloud development environments"
+   }
+  ],
+  "Colored directory listings": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Colored directory listings"
+   }
+  ],
+  "Command argument completion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command argument completion"
+   }
+  ],
+  "Command name completion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command name completion"
+   }
+  ],
+  "Command substitution": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command substitution"
+   }
+  ],
+  "Command vs Expression Mode": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command vs Expression Mode"
+   }
+  ],
+  "Command-line completion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command-line completion"
+   }
+  ],
+  "Common Public License": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Common Public License"
+   }
+  ],
+  "Community": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community"
+   }
+  ],
+  "Compact AST Representation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compact AST Representation"
+   }
+  ],
+  "Comparing Bash with the Windows Vista shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparing Bash with the Windows Vista shell"
+   }
+  ],
+  "Comparison of command shells": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparison of command shells"
+   }
+  ],
+  "Compiler Engineer Job": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiler Engineer Job"
+   }
+  ],
+  "Compiler Engineer Notes": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiler Engineer Notes"
+   }
+  ],
+  "Completion Chat November 2019": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Completion Chat November 2019"
+   }
+  ],
+  "Composable Distributed OS": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Composable Distributed OS"
+   }
+  ],
+  "Console redirection": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Console redirection"
+   }
+  ],
+  "Context sensitive help": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Context sensitive help"
+   }
+  ],
+  "Context-sensitive help": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Context-sensitive help"
+   }
+  ],
+  "Copilot for business Enterprise-grade AI features": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copilot for business Enterprise-grade AI features"
+   }
+  ],
+  "Coprocess Language Support": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coprocess Language Support"
+   }
+  ],
+  "Coprocess Protocol Proposal": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coprocess Protocol Proposal"
+   }
+  ],
+  "Coprocess Protocol V2": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coprocess Protocol V2"
+   }
+  ],
+  "Customer Stories": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Stories"
+   }
+  ],
+  "Customer support": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer support"
+   }
+  ],
+  "Customize Copilot": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customize Copilot"
+   }
+  ],
+  "DDT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DDT"
+   }
+  ],
+  "DEBUG": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEBUG"
+   }
+  ],
+  "DOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DOS"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DOS"
+   }
+  ],
+  "DR-DOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DR-DOS"
+   }
+  ],
+  "DSH / Dancer's Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSH / Dancer's Shell"
+   }
+  ],
+  "DYNIX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DYNIX"
+   }
+  ],
+  "Debugging Completion Scripts": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging Completion Scripts"
+   }
+  ],
+  "Developer articles": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer articles"
+   }
+  ],
+  "Developers Learn Documentation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developers Learn Documentation"
+   }
+  ],
+  "Developing Oil With Nix": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developing Oil With Nix"
+   }
+  ],
+  "Difference between Login Shell and Non-Login Shell?": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Difference between Login Shell and Non-Login Shell?"
+   }
+  ],
+  "Difficulties With Unix Signals": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Difficulties With Unix Signals"
+   }
+  ],
+  "Directory history": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Directory history"
+   }
+  ],
+  "Distributed Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed Shell"
+   }
+  ],
+  "Distributed Shells": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed Shells"
+   }
+  ],
+  "Diversity in Command Line Syntax": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diversity in Command Line Syntax"
+   }
+  ],
+  "Do not share my personal information": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   }
+  ],
+  "Documentation Strategy": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation Strategy"
+   }
+  ],
+  "Dormant/Historical": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dormant/Historical"
+   }
+  ],
+  "Download ZIP": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download ZIP"
+   }
+  ],
+  "EFI-SHELL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EFI-SHELL"
+   }
+  ],
+  "ESC/P": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ESC/P"
+   }
+  ],
+  "EULA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EULA"
+   }
+  ],
+  "Embed Embed this gist in your website": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embed Embed this gist in your website"
+   }
+  ],
+  "Evaluate GitHub Why GitHub": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evaluate GitHub Why GitHub"
+   }
+  ],
+  "Events & webinars": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events & webinars"
+   }
+  ],
+  "Evolution of shells in Linux": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evolution of shells in Linux"
+   }
+  ],
+  "Evolution of shells in Linux on the IBM DeveloperWorks": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evolution of shells in Linux on the IBM DeveloperWorks"
+   }
+  ],
+  "Exception handling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exception handling"
+   }
+  ],
+  "Execute permission": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Execute permission"
+   }
+  ],
+  "Exhaustive Test Suite": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exhaustive Test Suite"
+   }
+  ],
+  "Explicit Framing Protocol Proposal": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explicit Framing Protocol Proposal"
+   }
+  ],
+  "Explore Trending repos": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explore Trending repos"
+   }
+  ],
+  "ExternalResources": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ExternalResources"
+   }
+  ],
+  "F#": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F#"
+   }
+  ],
+  "Feature Detection Is Better than Version Detection": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature Detection Is Better than Version Detection"
+   }
+  ],
+  "Financial services": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Financial services"
+   }
+  ],
+  "Firebug/Chromebug": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firebug/Chromebug"
+   }
+  ],
+  "Fish Oil Brainstorming": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fish Oil Brainstorming"
+   }
+  ],
+  "Flag Parsers in Various Languages": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flag Parsers in Various Languages"
+   }
+  ],
+  "Fourth Grant Goals and Guidelines": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fourth Grant Goals and Guidelines"
+   }
+  ],
+  "GLOB": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GLOB"
+   }
+  ],
+  "GNU": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU"
+   }
+  ],
+  "GNV": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNV"
+   }
+  ],
+  "GPL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL"
+   }
+  ],
+  "GSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GSH"
+   }
+  ],
+  "GUI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GUI"
+   }
+  ],
+  "GW-BASIC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GW-BASIC"
+   }
+  ],
+  "GitHub Advanced Security Enterprise-grade code security": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Advanced Security Enterprise-grade code security"
+   }
+  ],
+  "GitHub Repository hosting": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Repository hosting"
+   }
+  ],
+  "Gradually Upgrading Shell to Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gradually Upgrading Shell to Oil"
+   }
+  ],
+  "Gradually Upgrading Shell to YSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gradually Upgrading Shell to YSH"
+   }
+  ],
+  "HP-UX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HP-UX"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HP-UX"
+   }
+  ],
+  "Hacker News Thread": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacker News Thread"
+   }
+  ],
+  "Hamilton C shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hamilton C shell"
+   }
+  ],
+  "Headless Shell Protocol": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Headless Shell Protocol"
+   }
+  ],
+  "How Interactive Shells Work": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How Interactive Shells Work"
+   }
+  ],
+  "How Terminals Work": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How Terminals Work"
+   }
+  ],
+  "IBM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IBM"
+   }
+  ],
+  "IDE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IDE"
+   }
+  ],
+  "IRIX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IRIX"
+   }
+  ],
+  "ISO 8601": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO 8601"
+   }
+  ],
+  "Implementations of Shell Autocompletion": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementations of Shell Autocompletion"
+   }
+  ],
+  "Implementer Lore About Garbage Collection": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementer Lore About Garbage Collection"
+   }
+  ],
+  "Implementing Debuggers": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementing Debuggers"
+   }
+  ],
+  "Implementing the Oil Expression Language": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementing the Oil Expression Language"
+   }
+  ],
+  "Implicit directory change": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implicit directory change"
+   }
+  ],
+  "Inferno mash shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Inferno mash shell"
+   }
+  ],
+  "Interactive Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interactive Shell"
+   }
+  ],
+  "Interactive Shells": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interactive Shells"
+   }
+  ],
+  "Internal DSLs for Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internal DSLs for Shell"
+   }
+  ],
+  "JSTOR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JSTOR"
+   }
+  ],
+  "Janet Shell": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Janet Shell"
+   }
+  ],
+  "KSTACK": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KSTACK"
+   }
+  ],
+  "Keystroke stacking": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keystroke stacking"
+   }
+  ],
+  "LDAP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LDAP"
+   }
+  ],
+  "LGPL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LGPL"
+   }
+  ],
+  "Lambda functions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lambda functions"
+   }
+  ],
+  "Language Composition Bestiary": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Composition Bestiary"
+   }
+  ],
+  "Language Data Models": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Data Models"
+   }
+  ],
+  "Language Design Principles": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Design Principles"
+   }
+  ],
+  "Language Design and Theory of Computation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Design and Theory of Computation"
+   }
+  ],
+  "Language Subsets": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Subsets"
+   }
+  ],
+  "Learn how and when to remove these messages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn how and when to remove these messages"
+   }
+  ],
+  "Learn how and when to remove this message": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn how and when to remove this message"
+   }
+  ],
+  "Learn more about clone URLs": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn more about clone URLs"
+   }
+  ],
+  "List of applications/Utilities#Terminal emulators": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of applications/Utilities#Terminal emulators"
+   }
+  ],
+  "Little Languages": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Little Languages"
+   }
+  ],
+  "Lossless Syntax Tree Pattern": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lossless Syntax Tree Pattern"
+   }
+  ],
+  "M by N Code Explosions": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M by N Code Explosions"
+   }
+  ],
+  "MATLAB": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MATLAB"
+   }
+  ],
+  "MCP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MCP"
+   }
+  ],
+  "ME": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ME"
+   }
+  ],
+  "MIT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIT"
+   }
+  ],
+  "MOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOS"
+   }
+  ],
+  "MP/M": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MP/M"
+   }
+  ],
+  "MS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MS"
+   }
+  ],
+  "Magritte": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Magritte"
+   }
+  ],
+  "Making Pull Requests": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Making Pull Requests"
+   }
+  ],
+  "Manage cookies": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage cookies"
+   }
+  ],
+  "Mandatory argument prompt": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mandatory argument prompt"
+   }
+  ],
+  "Metaprogramming Use Cases": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metaprogramming Use Cases"
+   }
+  ],
+  "NDOS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NDOS"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NDOS"
+   }
+  ],
+  "NET": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NET"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NET"
+   }
+  ],
+  "NGS": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NGS"
+   }
+  ],
+  "NIS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NIS"
+   }
+  ],
+  "NTVDM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NTVDM"
+   }
+  ],
+  "Named parameter § Optional parameters": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Named parameter § Optional parameters"
+   }
+  ],
+  "OS/2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OS/2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OS/2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OS/2"
+   }
+  ],
+  "OS/2 CMD.EXE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OS/2 CMD.EXE"
+   }
+  ],
+  "OSF/1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OSF/1"
+   }
+  ],
+  "OSH Compatibility Tips": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OSH Compatibility Tips"
+   }
+  ],
+  "OSH Optimization Log": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OSH Optimization Log"
+   }
+  ],
+  "OSH Word Evaluation Algorithm": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OSH Word Evaluation Algorithm"
+   }
+  ],
+  "October 2025 Posting": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "October 2025 Posting"
+   }
+  ],
+  "October 2025 Reply": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "October 2025 Reply"
+   }
+  ],
+  "Oil Blog Planning": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Blog Planning"
+   }
+  ],
+  "Oil Dev Cheat Sheet": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Dev Cheat Sheet"
+   }
+  ],
+  "Oil Language Docs": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Language Docs"
+   }
+  ],
+  "Oil Language FAQ": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Language FAQ"
+   }
+  ],
+  "Oil Native Quick Start": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Native Quick Start"
+   }
+  ],
+  "Oil Parser Generator Project": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Parser Generator Project"
+   }
+  ],
+  "Oil Windows Port": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil Windows Port"
+   }
+  ],
+  "Oil and the R Language": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oil and the R Language"
+   }
+  ],
+  "Oils Deployments": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oils Deployments"
+   }
+  ],
+  "Oils Dev Cheat Sheet": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oils Dev Cheat Sheet"
+   }
+  ],
+  "Oils Packaging Guidelines": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oils Packaging Guidelines"
+   }
+  ],
+  "Oils Packaging Tips": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oils Packaging Tips"
+   }
+  ],
+  "Oils for Windows": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oils for Windows"
+   }
+  ],
+  "P.I.P.S": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "P.I.P.S"
+   }
+  ],
+  "PASE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PASE"
+   }
+  ],
+  "PHP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP"
+   }
+  ],
+  "POSIX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POSIX"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POSIX"
+   }
+  ],
+  "POSIX shell [ 6 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POSIX shell [ 6 ]"
+   }
+  ],
+  "PWB": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PWB"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PWB"
+   }
+  ],
+  "PWS/VSE-AF": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PWS/VSE-AF"
+   }
+  ],
+  "Parsing Models Cheatsheet": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parsing Models Cheatsheet"
+   }
+  ],
+  "Parsing Shell Quotes Requires Parsing the Whole Language": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parsing Shell Quotes Requires Parsing the Whole Language"
+   }
+  ],
+  "Parsing is Difficult": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parsing is Difficult"
+   }
+  ],
+  "ParsingCaseStudies": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ParsingCaseStudies"
+   }
+  ],
+  "Partial Evaluation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Partial Evaluation"
+   }
+  ],
+  "Patterns and Anti Patterns": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Patterns and Anti Patterns"
+   }
+  ],
+  "Perlis Thompson Principle": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perlis Thompson Principle"
+   }
+  ],
+  "Plan 9": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Plan 9"
+   }
+  ],
+  "Platform-independent": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Platform-independent"
+   }
+  ],
+  "Please reload this page": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Please reload this page"
+   }
+  ],
+  "Polyglot Language Understanding": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Polyglot Language Understanding"
+   }
+  ],
+  "Premium Support Enterprise-grade 24/7 support": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Premium Support Enterprise-grade 24/7 support"
+   }
+  ],
+  "Process Tracing Projects": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process Tracing Projects"
+   }
+  ],
+  "Process Tracing Tips and Tools": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process Tracing Tips and Tools"
+   }
+  ],
+  "Process substitution": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process substitution"
+   }
+  ],
+  "Progress indicator": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Progress indicator"
+   }
+  ],
+  "Projects Already Doing Something Like Shellac": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Projects Already Doing Something Like Shellac"
+   }
+  ],
+  "Proprietary Shells": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Proprietary Shells"
+   }
+  ],
+  "Pseudo ­ random number generation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pseudo ­ random number generation"
+   }
+  ],
+  "Pull requests 48": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pull requests 48"
+   }
+  ],
+  "Python App Bundle": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python App Bundle"
+   }
+  ],
+  "QNX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "QNX"
+   }
+  ],
+  "QSN": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "QSN"
+   }
+  ],
+  "QTT": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "QTT"
+   }
+  ],
+  "REAL/32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REAL/32"
+   }
+  ],
+  "REBOL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REBOL"
+   }
+  ],
+  "REXX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REXX"
+   }
+  ],
+  "ROOT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ROOT"
+   }
+  ],
+  "RUNCOM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RUNCOM"
+   }
+  ],
+  "Recent Dev Friction": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Recent Dev Friction"
+   }
+  ],
+  "Recommended Reading": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Recommended Reading"
+   }
+  ],
+  "Recursive globbing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Recursive globbing"
+   }
+  ],
+  "Related Languages": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Related Languages"
+   }
+  ],
+  "Research Questions": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Research Questions"
+   }
+  ],
+  "Resources Learn & Connect Documentation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources Learn & Connect Documentation"
+   }
+  ],
+  "Restricted shell subset": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Restricted shell subset"
+   }
+  ],
+  "Revisions 1": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Revisions 1"
+   }
+  ],
+  "Rewriting YSH Only in Rust": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rewriting YSH Only in Rust"
+   }
+  ],
+  "Running Oils as build shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Running Oils as build shell"
+   }
+  ],
+  "Running Package Builds with OSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Running Package Builds with OSH"
+   }
+  ],
+  "Running ble.sh With Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Running ble.sh With Oil"
+   }
+  ],
+  "Running ble.sh with OSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Running ble.sh with OSH"
+   }
+  ],
+  "SE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SE"
+   }
+  ],
+  "SHCOMP Protocol Proposal": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHCOMP Protocol Proposal"
+   }
+  ],
+  "SQL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQL"
+   }
+  ],
+  "SSH": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSH"
+   }
+  ],
+  "SUSE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUSE"
+   }
+  ],
+  "Safe data subset": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Safe data subset"
+   }
+  ],
+  "Secret Protection Secret scanning and leak prevention": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secret Protection Secret scanning and leak prevention"
+   }
+  ],
+  "Secure Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Security and quality": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and quality"
+   }
+  ],
+  "See all industries": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See all industries"
+   }
+  ],
+  "Share Copy sharable link for this gist": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share Copy sharable link for this gist"
+   }
+  ],
+  "Shell Almost Has a JSON Analogue": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell Almost Has a JSON Analogue"
+   }
+  ],
+  "Shell Autocompletion": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell Autocompletion"
+   }
+  ],
+  "Shell Programs That Run Under OSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell Programs That Run Under OSH"
+   }
+  ],
+  "Shell Security Problems": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell Security Problems"
+   }
+  ],
+  "Shell and Utilities": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"Shell and Utilities\""
+   }
+  ],
+  "Shell/Python Hybrids": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell/Python Hybrids"
+   }
+  ],
+  "Shellac Protocol Proposal": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shellac Protocol Proposal"
+   }
+  ],
+  "Shellac Protocol Proposal V2": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shellac Protocol Proposal V2"
+   }
+  ],
+  "Shellac Test Cases": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shellac Test Cases"
+   }
+  ],
+  "Show 151 more pages…": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show 151 more pages…"
+   }
+  ],
+  "Sign in to comment": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign in to comment"
+   }
+  ],
+  "Sign up for free": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign up for free"
+   }
+  ],
+  "Signal Handling in Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Signal Handling in Oil"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Small and medium teams": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Small and medium teams"
+   }
+  ],
+  "Startup Time Measurements": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Startup Time Measurements"
+   }
+  ],
+  "Structured Data Over Pipes": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Structured Data Over Pipes"
+   }
+  ],
+  "Structured Data in Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Structured Data in Oil"
+   }
+  ],
+  "Support Customer support": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Customer support"
+   }
+  ],
+  "Survey of Config Languages": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Survey of Config Languages"
+   }
+  ],
+  "Survey of FOSS Project Origins": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Survey of FOSS Project Origins"
+   }
+  ],
+  "Survey of Hosting Platforms aka Distributed OS": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Survey of Hosting Platforms aka Distributed OS"
+   }
+  ],
+  "Survey of Integrated Language and OS Projects": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Survey of Integrated Language and OS Projects"
+   }
+  ],
+  "Surveys and Comparisons": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Surveys and Comparisons"
+   }
+  ],
+  "Syntax highlighting": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Syntax highlighting"
+   }
+  ],
+  "TCC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TCC"
+   }
+  ],
+  "TCP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TCP"
+   }
+  ],
+  "TSV2": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TSV2"
+   }
+  ],
+  "TUI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TUI"
+   }
+  ],
+  "TYPE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TYPE"
+   }
+  ],
+  "Take Command Console": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Take Command Console"
+   }
+  ],
+  "Task Under NLNet Grant": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Task Under NLNet Grant"
+   }
+  ],
+  "Tasks Under NLNet Grant": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tasks Under NLNet Grant"
+   }
+  ],
+  "Technical Writing": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technical Writing"
+   }
+  ],
+  "Testing the Interactive Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing the Interactive Shell"
+   }
+  ],
+  "Text highlighting": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text highlighting"
+   }
+  ],
+  "The Biggest Shell Programs in the World": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Biggest Shell Programs in the World"
+   }
+  ],
+  "The Oils Repo Is Different From the Tarball Releases": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Oils Repo Is Different From the Tarball Releases"
+   }
+  ],
+  "The Single UNIX Specification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Single UNIX Specification"
+   }
+  ],
+  "Tips on Reducing Bugs to Small Test Cases": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tips on Reducing Bugs to Small Test Cases"
+   }
+  ],
+  "Tips on Using pgen2": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tips on Using pgen2"
+   }
+  ],
+  "Translating Oils to Rust": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translating Oils to Rust"
+   }
+  ],
+  "Translators / Transpilers": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translators / Transpilers"
+   }
+  ],
+  "Travis CI for Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Travis CI for Oil"
+   }
+  ],
+  "UDP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UDP"
+   }
+  ],
+  "UNIX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNIX"
+   }
+  ],
+  "UNIX Power Tools": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNIX Power Tools"
+   }
+  ],
+  "UTF-8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8"
+   }
+  ],
+  "Unifying Make and Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unifying Make and Shell"
+   }
+  ],
+  "Updating Causes of Aports Failures": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Updating Causes of Aports Failures"
+   }
+  ],
+  "Using OSH as a Default Shell": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using OSH as a Default Shell"
+   }
+  ],
+  "Using Zephyr ASDL": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Zephyr ASDL"
+   }
+  ],
+  "VMS DCL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMS DCL"
+   }
+  ],
+  "VMS DCL [ 23 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMS DCL [ 23 ]"
+   }
+  ],
+  "Ways To Get Feedback Prioritized": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ways To Get Feedback Prioritized"
+   }
+  ],
+  "What Is Expected to Run Under OSH": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What Is Expected to Run Under OSH"
+   }
+  ],
+  "Where Contributors Have Problems": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Where Contributors Have Problems"
+   }
+  ],
+  "Where To Send Feedback": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Where To Send Feedback"
+   }
+  ],
+  "Why Create a New Unix Shell?": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Create a New Unix Shell?"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Create a New Unix Shell?"
+   }
+  ],
+  "Why Lexing and Parsing Should Be Separate": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Lexing and Parsing Should Be Separate"
+   }
+  ],
+  "Why a \"login\" shell over a \"non-login\" shell?": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why a \"login\" shell over a \"non-login\" shell?"
+   }
+  ],
+  "Wikipedia:Unix shell#Configuration files": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wikipedia:Unix shell#Configuration files"
+   }
+  ],
+  "Wildcard completion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wildcard completion"
+   }
+  ],
+  "Windows CMD.EXE [ nb 5 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows CMD.EXE [ nb 5 ]"
+   }
+  ],
+  "YSH Editor Support": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "YSH Editor Support"
+   }
+  ],
+  "YSH FAQ": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "YSH FAQ"
+   }
+  ],
+  "ZCPR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZCPR"
+   }
+  ],
+  "Zsh#Startup/Shutdown files": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zsh#Startup/Shutdown files"
+   }
+  ],
+  "abs-lang.org": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "abs-lang.org"
+   }
+  ],
+  "adding citations to reliable sources": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding citations to reliable sources"
+   }
+  ],
+  "alternative_shells.md": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "alternative_shells.md"
+   }
+  ],
+  "backward compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "backward compatible"
+   }
+  ],
+  "better source needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "better source needed"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "better source needed"
+   }
+  ],
+  "builtin make functionality": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "builtin make functionality"
+   }
+  ],
+  "case sensitivity": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "case sensitivity"
+   }
+  ],
+  "citation needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "citation needed"
+   }
+  ],
+  "clone": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "clone"
+   }
+  ],
+  "cmd.exe": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cmd.exe"
+   }
+  ],
+  "command language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command language"
+   }
+  ],
+  "command substitution": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command substitution"
+   }
+  ],
+  "command-line": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command-line"
+   }
+  ],
+  "command-line interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command-line interface"
+   }
+  ],
+  "command-line interpreter": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command-line interpreter"
+   }
+  ],
+  "commandlinefu.com": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "commandlinefu.com"
+   }
+  ],
+  "commands": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "commands"
+   }
+  ],
+  "comment by taviso": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "comment by taviso"
+   }
+  ],
+  "compatibility layers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compatibility layers"
+   }
+  ],
+  "condition-testing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "condition-testing"
+   }
+  ],
+  "configuration file": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "configuration file"
+   }
+  ],
+  "control flow structures": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "control flow structures"
+   }
+  ],
+  "control structures": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "control structures"
+   }
+  ],
+  "core utilities": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "core utilities"
+   }
+  ],
+  "cygwin": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cygwin"
+   }
+  ],
+  "directory stacks": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "directory stacks"
+   }
+  ],
+  "each Keyword in Oil": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "each Keyword in Oil"
+   }
+  ],
+  "environment variable": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "environment variable"
+   }
+  ],
+  "environment variables": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "environment variables"
+   }
+  ],
+  "eval function": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "eval function"
+   }
+  ],
+  "extended globbing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "extended globbing"
+   }
+  ],
+  "extended wildcards": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "extended wildcards"
+   }
+  ],
+  "file matching": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file matching"
+   }
+  ],
+  "file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file system"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file system"
+   }
+  ],
+  "filename wildcarding": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "filename wildcarding"
+   }
+  ],
+  "functional programming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "functional programming"
+   }
+  ],
+  "gdb": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gdb"
+   }
+  ],
+  "globbing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "globbing"
+   }
+  ],
+  "graphical shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "graphical shell"
+   }
+  ],
+  "hard link": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hard link"
+   }
+  ],
+  "here document": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "here document"
+   }
+  ],
+  "here documents": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "here documents"
+   }
+  ],
+  "high-level": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-level"
+   }
+  ],
+  "http://gondor.apana.org.au/~herbert/dash/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://gondor.apana.org.au/~herbert/dash/"
+   }
+  ],
+  "http://mash-shell.org/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://mash-shell.org/"
+   }
+  ],
+  "http://shill.seas.harvard.edu/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://shill.seas.harvard.edu/"
+   }
+  ],
+  "http://shok.io/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://shok.io/"
+   }
+  ],
+  "http://skarnet.org/software/execline/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://skarnet.org/software/execline/"
+   }
+  ],
+  "http://web.mit.edu/~svalente/src/mash/mash.html": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://web.mit.edu/~svalente/src/mash/mash.html"
+   }
+  ],
+  "http://www.cs.jhu.edu/~seaborn/plash/html/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.jhu.edu/~seaborn/plash/html/"
+   }
+  ],
+  "http://www.kornshell.com": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.kornshell.com"
+   }
+  ],
+  "http://www.vitanuova.com/inferno/man/1/mash-make.html": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.vitanuova.com/inferno/man/1/mash-make.html"
+   }
+  ],
+  "http://www.vitanuova.com/inferno/man/1/mash.html": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.vitanuova.com/inferno/man/1/mash.html"
+   }
+  ],
+  "http://xiki.org/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://xiki.org/"
+   }
+  ],
+  "http://xon.sh/index.html": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://xon.sh/index.html"
+   }
+  ],
+  "https://archive.fosdem.org/2019/schedule/event/ada_shell/": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://archive.fosdem.org/2019/schedule/event/ada_shell/"
+   }
+  ],
+  "https://doc.cat-v.org/plan_9/4th_edition/papers/rc": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doc.cat-v.org/plan_9/4th_edition/papers/rc"
+   }
+  ],
+  "https://fishshell.com/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://fishshell.com/"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://fishshell.com/"
+   }
+  ],
+  "https://github.com/BYVoid/Batsh": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/BYVoid/Batsh"
+   }
+  ],
+  "https://github.com/JNeitzel/v6shell": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/JNeitzel/v6shell"
+   }
+  ],
+  "https://github.com/PowerShell/PowerShell": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/PowerShell/PowerShell"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/PowerShell/PowerShell"
+   }
+  ],
+  "https://github.com/abs-lang/abs": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/abs-lang/abs"
+   }
+  ],
+  "https://github.com/alexst07/shell-plus-plus": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/alexst07/shell-plus-plus"
+   }
+  ],
+  "https://github.com/dundalek/closh": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/dundalek/closh"
+   }
+  ],
+  "https://github.com/elves/elvish": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/elves/elvish"
+   }
+  ],
+  "https://github.com/ergonomica/ergonomica": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/ergonomica/ergonomica"
+   }
+  ],
+  "https://github.com/km-clay/shed": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/km-clay/shed"
+   }
+  ],
+  "https://github.com/lmorg/murex": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/lmorg/murex"
+   }
+  ],
+  "https://github.com/mdr/mash": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/mdr/mash"
+   }
+  ],
+  "https://github.com/michaelmacinnis/oh": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/michaelmacinnis/oh"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/michaelmacinnis/oh"
+   }
+  ],
+  "https://github.com/modernish/modernish": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/modernish/modernish"
+   }
+  ],
+  "https://github.com/neugram/ng/blob/master/docs/shell.md": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/neugram/ng/blob/master/docs/shell.md"
+   }
+  ],
+  "https://github.com/nfomon/shok": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/nfomon/shok"
+   }
+  ],
+  "https://github.com/nushell/nushell": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/nushell/nushell"
+   }
+  ],
+  "https://github.com/nuta/nsh": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/nuta/nsh"
+   }
+  ],
+  "https://github.com/oilshell/oil/wiki/Alternative-Shells": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/oilshell/oil/wiki/Alternative-Shells"
+   }
+  ],
+  "https://github.com/redox-os/ion": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/redox-os/ion"
+   }
+  ],
+  "https://github.com/tdenniston/bish": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/tdenniston/bish"
+   }
+  ],
+  "https://gitlab.redox-os.org/redox-os/ion/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://gitlab.redox-os.org/redox-os/ion/"
+   }
+  ],
+  "https://ilya-sher.org/category/ngs/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://ilya-sher.org/category/ngs/"
+   }
+  ],
+  "https://magicant.github.io/yash/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://magicant.github.io/yash/"
+   }
+  ],
+  "https://murex.rocks/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://murex.rocks/"
+   }
+  ],
+  "https://news.ycombinator.com/item?id=6978496": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://news.ycombinator.com/item?id=6978496"
+   }
+  ],
+  "https://ngs-lang.org/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://ngs-lang.org/"
+   }
+  ],
+  "https://oils.pub/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://oils.pub/"
+   }
+  ],
+  "https://scsh.net/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://scsh.net/"
+   }
+  ],
+  "https://takoshell.org/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://takoshell.org/"
+   }
+  ],
+  "https://wryun.github.io/es-shell/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://wryun.github.io/es-shell/"
+   }
+  ],
+  "https://www.gnu.org/software/bash/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.gnu.org/software/bash/"
+   }
+  ],
+  "https://www.marceltheshell.org/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.marceltheshell.org/"
+   }
+  ],
+  "https://www.netfort.gr.jp/~dancer/software/dsh.html.en": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.netfort.gr.jp/~dancer/software/dsh.html.en"
+   }
+  ],
+  "https://www.nushell.sh": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.nushell.sh"
+   }
+  ],
+  "https://www.spinellis.gr/sw/dgsh/": [
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.spinellis.gr/sw/dgsh/"
+   }
+  ],
+  "https://www.tcsh.org": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.tcsh.org"
+   }
+  ],
+  "https://www.zsh.org/": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.zsh.org/"
+   }
+  ],
+  "important or relevant": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "important or relevant"
+   }
+  ],
+  "improve it": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve it"
+   }
+  ],
+  "improve this article": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this article"
+   }
+  ],
+  "improve this section": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this section"
+   }
+  ],
+  "inline citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inline citations"
+   }
+  ],
+  "int.\" means a file is read if the shell is interactive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"int.\" means a file is read if the shell is interactive"
+   }
+  ],
+  "interactively": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "interactively"
+   }
+  ],
+  "interpret": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "interpret"
+   }
+  ],
+  "introductory document": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "introductory document"
+   }
+  ],
+  "iteration": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iteration"
+   }
+  ],
+  "job control": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "job control"
+   }
+  ],
+  "liljencrantz/crush": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liljencrantz/crush"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liljencrantz/crush"
+   }
+  ],
+  "load drive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "load drive"
+   }
+  ],
+  "login\" means a file is read if the shell is a login shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"login\" means a file is read if the shell is a login shell"
+   }
+  ],
+  "logs in": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "logs in"
+   }
+  ],
+  "man pages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man pages"
+   }
+  ],
+  "more citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "more citations"
+   }
+  ],
+  "newspapers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "newspapers"
+   }
+  ],
+  "object-oriented": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object-oriented"
+   }
+  ],
+  "operating system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating system"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating system"
+   }
+  ],
+  "operating systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating systems"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating systems"
+   }
+  ],
+  "original research": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "original research"
+   }
+  ],
+  "passwords": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "passwords"
+   }
+  ],
+  "path hashing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "path hashing"
+   }
+  ],
+  "program loader": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "program loader"
+   }
+  ],
+  "programs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "programs"
+   }
+  ],
+  "pushd and popd": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pushd and popd"
+   }
+  ],
+  "read–eval–print loop": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "read–eval–print loop"
+   }
+  ],
+  "redirection": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "redirection"
+   }
+  ],
+  "regular expressions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "regular expressions"
+   }
+  ],
+  "related repository": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "related repository"
+   }
+  ],
+  "shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shell"
+   }
+  ],
+  "shell script": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shell script"
+   }
+  ],
+  "sqsh": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sqsh"
+   }
+  ],
+  "stream piping": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stream piping"
+   }
+  ],
+  "symbolic link": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "symbolic link"
+   }
+  ],
+  "synthesis": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "synthesis"
+   }
+  ],
+  "talk page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "talk page"
+   }
+  ],
+  "terminal emulator": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "terminal emulator"
+   }
+  ],
+  "the article about this": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the article about this"
+   }
+  ],
+  "tilde notation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tilde notation"
+   }
+  ],
+  "unix reimplementation": [
+   {
+    "source": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unix reimplementation"
+   },
+   {
+    "source": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unix reimplementation"
+   }
+  ],
+  "user": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user"
+   }
+  ],
+  "user database": [
+   {
+    "source": "https://wiki.archlinux.org/title/Command-line_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user database"
+   }
+  ],
+  "user interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user interface"
+   }
+  ],
+  "variable": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "variable"
+   }
+  ],
+  "variables": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "variables"
+   }
+  ],
+  "verifiably mention": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "verifiably mention"
+   }
+  ],
+  "verifying": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "verifying"
+   }
+  ],
+  "windowing system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "windowing system"
+   }
+  ],
+  "working directory context": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "working directory context"
+   }
+  ],
+  "yes\" means a file is always read by a shell upon startup": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"yes\" means a file is always read by a shell upon startup"
+   }
+  ],
+  "~/.bash_login": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.bash_login"
+   }
+  ],
+  "~/.bash_logout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.bash_logout"
+   }
+  ],
+  "~/.bash_profile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.bash_profile"
+   }
+  ],
+  "~/.bashrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.bashrc"
+   }
+  ],
+  "~/.cshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.cshrc"
+   }
+  ],
+  "~/.login": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.login"
+   }
+  ],
+  "~/.logout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.logout"
+   }
+  ],
+  "~/.profile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.profile"
+   }
+  ],
+  "~/.tcshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.tcshrc"
+   }
+  ],
+  "~/.zlogin": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.zlogin"
+   }
+  ],
+  "~/.zlogout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.zlogout"
+   }
+  ],
+  "~/.zprofile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.zprofile"
+   }
+  ],
+  "~/.zshenv": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.zshenv"
+   }
+  ],
+  "~/.zshrc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Unix_shell",
+    "via": "authority-finds.py (unix-shell.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "~/.zshrc"
+   }
+  ]
+ }
+}

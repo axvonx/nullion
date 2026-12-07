@@ -17,7 +17,7 @@ id: mobile-network-standard · domain: everyday-computing · status: draft
 - GPRS | General Packet Radio Service | General Packet Radio System (auto)
 - UMTS | Universal Mobile Telecommunications System | Universal Mobile Telecommunication System (auto)
 - CDMA | Code Division Multiple Access (auto)
-- EDGE | EGPRS | Enhanced Data rates for GSM Evolution | Enhanced GPRS (auto)
+- EDGE | EGPRS | Enhanced Data rates for GSM Evolution | Enhanced GPRS | EDGE Evolution (auto)
 - HSPA | High Speed Packet Access (auto)
 - LTE-Advanced | LTE-A (auto)
 - 2.5G (auto)
@@ -29,12 +29,14 @@ id: mobile-network-standard · domain: everyday-computing · status: draft
 ## Memory leak
 - Autoradiopuhelin | ARP (auto)
 - AMR radiotelephone network | AMR (auto)
+- WiMAX | Worldwide Interoperability for Microwave Access (auto)
 
 ## Race condition
 - GSM-R (auto)
 - NB-IoT | Narrowband IoT (auto)
-- HSDPA (auto)
+- HSDPA | High-Speed Downlink Packet Access (auto)
 - PDC | Personal Digital Cellular (auto)
+- D-AMPS | IS-136 (auto)
 
 ## Heisenbug
 - Radiocom 2000 (auto)
@@ -48,13 +50,13 @@ id: mobile-network-standard · domain: everyday-computing · status: draft
 - MTD | MTD (mobile network) (auto)
 - iDEN | Integrated Digital Enhanced Network (auto)
 - Hicap (auto)
-- 0G (auto)
+- 0G | Zero Generation (auto)
 - 3.9G (auto)
 - ETACS (auto)
 - NAMPS (auto)
-- UMTS-TDD (auto)
+- UMTS-TDD | TD-UMTS | UTRA TDD (auto)
 - DC-HSPA+ (auto)
-- 5G-Advanced (auto)
+- 5G-Advanced | 5.5G (auto)
 - AMPS | Advanced Mobile Phone System | Advanced Mobile Phone Service (auto)
 - CDMA2000 | CDMA 3x (auto)
 - cdmaOne | IS-95 (auto)
@@ -67,22 +69,19 @@ id: mobile-network-standard · domain: everyday-computing · status: draft
 - 3.75G (auto)
 - TD-SCDMA | UTRA TDD 1.28 Mcps | LCR TDD (auto)
 - 1.5G (auto)
-- CDMA2000 1x (auto)
-- HSUPA (auto)
+- CDMA2000 1x | 1xRTT (auto)
+- HSUPA | High-Speed Uplink Packet Access (auto)
 - LTE-Advanced Pro (auto)
 - TD-LTE (auto)
+- JTACS (auto)
+- 1xEV-DV | EV-DV (auto)
+- UMB | Ultra Mobile Broadband (auto)
+- Flash-OFDM | Flarion (auto)
+- EC-GSM-IoT | EC-GSM (auto)
 
 ## Bit Flip
 - IEEE 802.20 | MBWA
 
 ## Inbox
-- JTACS (suggested: heisenbug)
-- D-AMPS (suggested: race)
-- EDGE Evolution (suggested: heisenbug)
-- 1xEV-DV (suggested: heisenbug)
-- WiMAX (suggested: leak)
-- UMB (suggested: heisenbug)
 - WiMAX 2 (suggested: heisenbug)
-- Flash-OFDM (suggested: heisenbug)
 - 5G NSA (suggested: race)
-- EC-GSM-IoT (suggested: heisenbug)

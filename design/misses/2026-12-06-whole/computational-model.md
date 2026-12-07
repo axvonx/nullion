@@ -1,0 +1,611 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## computational-model · Name a computational model
+- 2D computer graphics · ×1
+- ACM Computing Classification System · ×1
+- Abstract machine · ×1
+- Abstract machines · ×1
+- Abstract rewriting systems · ×1
+- Access control · ×1
+- Accumulator machine · ×1
+- Actor model and process calculi · ×1
+- Acyclic finite · ×1
+- Agent-based model · ×1
+- Algebra Linear algebra · ×1
+- Algebra of physical space · ×1
+- Algebraic structures · ×1
+- Algorithm characterizations · ×1
+- Algorithm design · ×1
+- Algorithmic efficiency · ×1
+- Algorithms design · ×1
+- Alternating tree automata · ×1
+- An Introduction to Cybernetics · ×1
+- Analysis of algorithms · ×1
+- Analytical mechanics · ×1
+- Analytical mechanics Lagrangian · ×1
+- Application security · ×1
+- Applied computing · ×1
+- Approximation algorithm · ×1
+- Approximation theory · ×1
+- Arbitrary-precision arithmetic · ×1
+- Architecture Neutral Distribution Format · ×1
+- Artificial General Intelligence · ×1
+- Artificial intelligence · ×1
+- Artificial intelligence Automated theorem proving · ×1
+- Asynchronous circuit · ×1
+- Atomic formula · ×1
+- Augmented marked graph · ×1
+- Automata · ×1
+- Automata theory · ×1
+- Automated planning and scheduling · ×1
+- Automated reasoning · ×1
+- Automated theorem proving · ×1
+- Automatic sequence · ×1
+- Big data · ×1
+- Binomial options pricing model · ×1
+- Biological computing · ×1
+- Biologically-inspired computing · ×1
+- BnF data · ×1
+- Boolean algebra · ×1
+- Boolean differential calculus · ×1
+- Bug Debugging · ×1
+- CARDboard Illustrative Aid to Computation · ×1
+- CIP-Tool · ×1
+- Cache-oblivious algorithm · ×1
+- Cache-oblivious distribution sort · ×1
+- Cambridge University Press · ×1
+- Cartesian closed category · ×1
+- Category Mathematics portal / outline / topics list · ×1
+- Category theory · ×1
+- Category:Types of visual programming languages · ×1
+- Chaos computing · ×1
+- Chaos theory · ×1
+- Chapman & Hall · ×1
+- Chomsky hierarchy · ×1
+- Clarendon Press · ×1
+- Claude Shannon · ×1
+- Clifford algebra · ×1
+- Clifford analysis · ×1
+- Clifford analysis Clifford algebra · ×1
+- Cloud computing · ×1
+- Coding theory · ×1
+- Combinatorial optimization · ×1
+- Communicating X-machine · ×1
+- Compiler Compiler theory · ×1
+- Compiler theory · ×1
+- Complementation of Büchi automaton · ×1
+- Complementation of automata · ×1
+- Complexity and Real Computation · ×1
+- Computability theory · ×1
+- Computation and automata · ×1
+- Computation tree logic · ×1
+- Computational · ×1
+- Computational biology · ×1
+- Computational biology Bioinformatics · ×1
+- Computational chemistry · ×1
+- Computational complexity · ×1
+- Computational complexity theory · ×1
+- Computational engineering · ×1
+- Computational finance · ×1
+- Computational geometry · ×1
+- Computational group theory · ×1
+- Computational healthcare · ×1
+- Computational intelligence · ×1
+- Computational learning theory · ×1
+- Computational linguistics · ×1
+- Computational logic · ×1
+- Computational mathematics · ×1
+- Computational medicine · ×1
+- Computational model · ×1
+- Computational models · ×1
+- Computational neuroscience · ×1
+- Computational number theory · ×1
+- Computational physics · ×1
+- Computational problem · ×1
+- Computational social science · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer architecture Microarchitecture · ×1
+- Computer engineering · ×1
+- Computer memory · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Computer vision · ×1
+- Computing platform · ×1
+- Computing with memory · ×1
+- Concurrent computing · ×1
+- Conference on Implementation and Application of Automata · ×1
+- Constraint programming · ×1
+- Constraint satisfaction · ×1
+- Constraint satisfaction Constraint programming · ×1
+- Construction and Analysis of Distributed Processes · ×1
+- Context-free grammar · ×1
+- Control flow · ×1
+- Control method · ×1
+- Control theory · ×1
+- Cyber-physical system · ×1
+- Czech Republic · ×1
+- DNA computing · ×1
+- Dana Scott · ×1
+- Data compression · ×1
+- Data mining · ×1
+- Data science · ×1
+- Data science Big data · ×1
+- Data structure · ×1
+- Data-driven model · ×1
+- Database Database management · ×1
+- Database management · ×1
+- Database theory · ×1
+- David T. Barnard · ×1
+- De Bruijn graph · ×1
+- Decision field theory · ×1
+- Decision sciences · ×1
+- Decision sciences Game theory · ×1
+- Decision support · ×1
+- Denotational semantics · ×1
+- Description number · ×1
+- Deterministic Büchi automaton · ×1
+- Deterministic Turing Machine · ×1
+- Deterministic automaton · ×1
+- Deterministic context-free · ×1
+- Deterministic pushdown · ×1
+- Differentiable computing · ×1
+- Differential equations · ×1
+- Differential equations Ordinary differential equations · ×1
+- Differential forms · ×1
+- Differential geometry · ×1
+- Differential geometry Differential forms · ×1
+- Digital art · ×1
+- Digital library · ×1
+- Digital marketing · ×1
+- Discrete geometry · ×1
+- Discrete mathematics · ×1
+- Discrete mathematics Graph theory · ×1
+- Discrete system · ×1
+- Distributed computing · ×1
+- Distributed database · ×1
+- Distributed stream processing · ×1
+- Document management · ×1
+- Domain-specific language · ×1
+- Dynamical systems · ×1
+- Dynamical systems Chaos theory · ×1
+- E-LOTOS · ×1
+- Edge computing · ×1
+- Educational abstract machines · ×1
+- Educational technology · ×1
+- Educational technology Gamification · ×1
+- Edward F. Moore · ×1
+- Edward Fredkin · ×1
+- Effective fragment potential method · ×1
+- Elaine Rich · ×1
+- Elasticity · ×1
+- Electronic design automation · ×1
+- Electronic publishing · ×1
+- Electronic voting · ×1
+- Embedded pushdown · ×1
+- Embedded system · ×1
+- Enterprise information · ×1
+- Enterprise software · ×1
+- Event-driven finite-state machine · ×1
+- Evolutionary computation · ×1
+- Extended reality · ×1
+- Extended reality augmented · ×1
+- External memory algorithm · ×1
+- External memory model · ×1
+- Factor oracle · ×1
+- Fault tolerance · ×1
+- Federated learning · ×1
+- Feynman integral · ×1
+- Field theory · ×1
+- Field theory Classical · ×1
+- Finite element analysis · ×1
+- Finite-state machines · ×1
+- Formal grammar · ×1
+- Formal language · ×1
+- Formal languages · ×1
+- Formal methods · ×1
+- Formal semantics · ×1
+- Formal system · ×1
+- Formal verification · ×1
+- Formation rule · ×1
+- Fourier analysis · ×1
+- Functional analysis · ×1
+- Functional analysis Operator algebra · ×1
+- Funnelsort · ×1
+- Game theory · ×1
+- Gauge theory · ×1
+- General recursive functions · ×1
+- Generalized Büchi automaton · ×1
+- Generalized star-height problem · ×1
+- Geographic information · ×1
+- Geometric analysis · ×1
+- Glossary of quantum computing · ×1
+- Graph algorithm · ×1
+- Graph theory · ×1
+- Graphics processing unit · ×1
+- Green computing · ×1
+- Ground expression · ×1
+- Hardware acceleration · ×1
+- Hardware security · ×1
+- Harmonic analysis · ×1
+- Harmonic analysis Fourier analysis · ×1
+- Human- centered computing · ×1
+- Human–computer interaction · ×1
+- Igor Aleksander · ×1
+- Image compression · ×1
+- Image processing · ×1
+- Implication table · ×1
+- Indexed * · ×1
+- Industrial and applied mathematics · ×1
+- Information fluctuation complexity · ×1
+- Information geometry · ×1
+- Information retrieval · ×1
+- Information security · ×1
+- Information storage · ×1
+- Information systems · ×1
+- Information technology · ×1
+- Information theory · ×1
+- Information visualization · ×1
+- Integrated circuit · ×1
+- Integrated development environment · ×1
+- Interaction design · ×1
+- Interactive geometry software · ×1
+- International Council for Industrial and Applied Mathematics · ×1
+- Intersection non-emptiness problem · ×1
+- Introduction to Automata Theory · ×1
+- Introduction to the Theory of Computation · ×1
+- Intrusion detection system · ×1
+- James P. Schmeiser · ×1
+- James Sakoda · ×1
+- Japan Society for Industrial and Applied Mathematics · ×1
+- John Conway · ×1
+- John M. Howie · ×1
+- John von Neumann · ×1
+- K-regular sequence · ×1
+- Kim Guldstrand Larsen · ×1
+- Knowledge representation and reasoning · ×1
+- Konrad Zuse · ×1
+- Korn–Kreer–Lenssen model · ×1
+- Language of Temporal Ordering Specification · ×1
+- Large language model · ×1
+- Lattice model · ×1
+- Learn how and when to remove this message · ×1
+- Linear algebra · ×1
+- Linear context-free rewriting language · ×1
+- Linear context-free rewriting systems · ×1
+- Linear temporal logic to Büchi automaton · ×1
+- Logic gate · ×1
+- Logic gates · ×1
+- Logic gates and digital circuits · ×1
+- Logic in computer science · ×1
+- Logic in computer science Computational logic · ×1
+- MATSim · ×1
+- MCRL2 · ×1
+- Machine learning · ×1
+- Marvin Minsky · ×1
+- Mathematical analysis · ×1
+- Mathematical analysis Multivariate analysis · ×1
+- Mathematical economics · ×1
+- Mathematical finance · ×1
+- Mathematical linguistics · ×1
+- Mathematical logic · ×1
+- Mathematical notation · ×1
+- Mathematical physics · ×1
+- Mathematical software · ×1
+- Mathematics of computing · ×1
+- Mathematics portal · ×1
+- Mathematics portal / outline / topics list · ×1
+- McNaughton's theorem · ×1
+- Medical informatics · ×1
+- Membrane computing · ×1
+- Michael O. Rabin · ×1
+- Mixed reality · ×1
+- Mobile computing · ×1
+- Model of computation · ×1
+- Model of computation Stochastic · ×1
+- Modeling language · ×1
+- Multidimensional Turing Machine · ×1
+- Multilinear algebra · ×1
+- Multilinear algebra Exterior · ×1
+- Multimedia information · ×1
+- Multivariable calculus · ×1
+- Multivariable calculus Exterior · ×1
+- Multivariate analysis · ×1
+- Myhill–Nerode theorem · ×1
+- Natural language processing · ×1
+- Nested stack · ×1
+- Nested word · ×1
+- Network architecture · ×1
+- Network components · ×1
+- Network performance evaluation · ×1
+- Network protocol · ×1
+- Network scheduler · ×1
+- Network security · ×1
+- Network service · ×1
+- Neural networks · ×1
+- Neural networks Biologically-inspired computing · ×1
+- Neuromorphic computing · ×1
+- Noam Chomsky · ×1
+- Noncommutative signal-flow graph · ×1
+- Nondeterministic Büchi automaton · ×1
+- Nondeterministic Push Down Automaton · ×1
+- Nondeterministic pushdown · ×1
+- Nondeterministic/Deterministic finite-state machine · ×1
+- Norbert Wiener · ×1
+- Number theory · ×1
+- Numerical analysis · ×1
+- Numerical analysis Numerical linear algebra · ×1
+- Numerical libraries · ×1
+- Numerical linear algebra · ×1
+- Numerical methods for ordinary differential equations · ×1
+- Numerical methods for partial differential equations · ×1
+- Numerical-analysis software · ×1
+- Oblivious RAM · ×1
+- One-instruction set computer · ×1
+- Open source · ×1
+- Open source model · ×1
+- Operating system · ×1
+- Operations research · ×1
+- Operator algebra · ×1
+- Operator theory · ×1
+- Optical computing · ×1
+- Optimization software · ×1
+- Ordinary differential equations · ×1
+- Other applications · ×1
+- Outline Glossaries Unsolved problems Category · ×1
+- PTIME Turing Machine · ×1
+- Parallel computing · ×1
+- Parasitic computing · ×1
+- Parity automaton · ×1
+- Part of a series on · ×1
+- Partial combinatory algebra · ×1
+- Partial differential equations · ×1
+- Particle physics and representation theory · ×1
+- Path integral · ×1
+- Pattern recognition · ×1
+- Peptide computing · ×1
+- Persistence · ×1
+- Perturbation theory · ×1
+- Perturbation theory in quantum mechanics · ×1
+- Petri net unfoldings · ×1
+- Philosophy of · ×1
+- Photograph manipulation · ×1
+- Poisson algebra · ×1
+- Positive range concatenation · ×1
+- Positive range concatenation * · ×1
+- Post machines · ×1
+- Post–Turing machines · ×1
+- Potential theory · ×1
+- Predicate logic · ×1
+- Printed circuit board · ×1
+- Probability theory · ×1
+- Process calculi · ×1
+- Process control · ×1
+- Programming language · ×1
+- Programming language theory · ×1
+- Programming language theory Programming language · ×1
+- Programming paradigm · ×1
+- Programming paradigms · ×1
+- Programming team · ×1
+- Proof assistants · ×1
+- Propositional calculus · ×1
+- Q is a set of states , · ×1
+- Quantum capacity · ×1
+- Quantum computing · ×1
+- Quantum computing Quantum information science · ×1
+- Quantum group · ×1
+- Quantum information science · ×1
+- Quantum random circuits · ×1
+- Quantum volume · ×1
+- Quaternion algebra · ×1
+- Rabin automaton · ×1
+- Random-access machines · ×1
+- Randomized algorithm · ×1
+- Ranked alphabet · ×1
+- Rational set · ×1
+- Real computation · ×1
+- Real-time computing · ×1
+- Realization · ×1
+- Recognizable set · ×1
+- Recursively enumerable · ×1
+- Register machines Random-access machines · ×1
+- Regular expression · ×1
+- Regular numerical predicate · ×1
+- Relational database · ×1
+- Renormalization group · ×1
+- Reo Coordination Language · ×1
+- Requirements analysis · ×1
+- Reverse engineering · ×1
+- Reversible computing · ×1
+- Richards controller · ×1
+- Road coloring theorem · ×1
+- Sea of nodes · ×1
+- Search methodology · ×1
+- Security hacker · ×1
+- Security services · ×1
+- Self-improving artificial intelligence · ×1
+- Semantics Formal semantics · ×1
+- Semi-deterministic Büchi automaton · ×1
+- Sequential composition · ×1
+- Sequential logic · ×1
+- Serverless computing · ×1
+- Shape Modeling International · ×1
+- Signal transition graphs · ×1
+- Social choice theory · ×1
+- Social computing · ×1
+- Social information · ×1
+- Society for Industrial and Applied Mathematics · ×1
+- Société de Mathématiques Appliquées et Industrielles · ×1
+- Soft computing · ×1
+- Software architecture · ×1
+- Software configuration management · ×1
+- Software construction · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software development process · ×1
+- Software engineering · ×1
+- Software engineering Software verification · ×1
+- Software framework · ×1
+- Software library · ×1
+- Software maintenance · ×1
+- Software notations · ×1
+- Software organization · ×1
+- Software quality · ×1
+- Software repository · ×1
+- Software testing · ×1
+- Software verification · ×1
+- Software-defined networking · ×1
+- Solid modeling · ×1
+- Spacetime algebra · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Stack machines · ×1
+- Star height problem · ×1
+- Star-free language · ×1
+- State · ×1
+- State diagram · ×1
+- State encoding for low power · ×1
+- State space · ×1
+- State-transition table · ×1
+- Static program analysis · ×1
+- Statistical software · ×1
+- Stephen Cole Kleene · ×1
+- Stochastic differential equations · ×1
+- Stochastic probe · ×1
+- Stochastic process · ×1
+- Stochastic process Stochastic differential equations · ×1
+- Stochastic processes · ×1
+- Stochastic processes / analysis · ×1
+- Stochastic variational calculus · ×1
+- Stream processing · ×1
+- Streett automaton · ×1
+- String theory · ×1
+- String theory Bosonic · ×1
+- Structured program theorem · ×1
+- Subshift of finite type · ×1
+- Supersymmetric quantum mechanics · ×1
+- Supersymmetric theory of stochastic dynamics · ×1
+- Supersymmetry Supersymmetric quantum mechanics · ×1
+- Supersymmetry algebra · ×1
+- Swarm intelligence · ×1
+- Synchronous circuit · ×1
+- Syntax analysis · ×1
+- System on a chip · ×1
+- Systems architecture · ×1
+- Systems organization · ×1
+- Tensor software · ×1
+- The Human Use of Human Beings · ×1
+- Theoretical computer science · ×1
+- Theoretical computer science Computational problem · ×1
+- Theory of computing · ×1
+- This list may not reflect recent changes · ×1
+- Time loop logic · ×1
+- Topological quantum computer · ×1
+- Transfer learning · ×1
+- Transition system · ×1
+- Transition systems · ×1
+- Trinomial tree · ×1
+- Turing completeness · ×1
+- Turing machine equivalents · ×1
+- Type theory · ×1
+- Types of visual programming languages · ×1
+- UML state machine · ×1
+- Ubiquitous computing · ×1
+- Unbounded nondeterminism · ×1
+- Unidirectional data flow · ×1
+- United States · ×1
+- Unsolved problems · ×1
+- Validated numerics · ×1
+- Variational calculus · ×1
+- Very-large-scale integration · ×1
+- Video games · ×1
+- Virtual finite-state machine · ×1
+- Virtual machine · ×1
+- Visibly pushdown · ×1
+- Visual programming language · ×1
+- W. Ross Ashby · ×1
+- WDR paper computer · ×1
+- Weak Büchi automaton · ×1
+- Well-formed formula · ×1
+- Wireless sensor network · ×1
+- Word processing · ×1
+- World Wide Web · ×1
+- Yale LUX · ×1
+- a series · ×1
+- abstract algebra · ×1
+- abstract machines · ×1
+- accessible to patrons with print disabilities · ×1
+- alternating automata · ×1
+- analog automata · ×1
+- analysis of algorithms · ×1
+- artificial intelligence · ×1
+- artificial life · ×1
+- categories of groupoids · ×1
+- citation needed · ×1
+- cognitive science · ×1
+- combinational logic · ×1
+- compiler construction · ×1
+- computability theory · ×1
+- computational complexity · ×1
+- computational problems · ×1
+- computer science · ×1
+- computing device · ×1
+- context-free languages · ×1
+- context-sensitive languages · ×1
+- continuous automata · ×1
+- deterministic automaton · ×1
+- deterministic context-free languages · ×1
+- differential calculus · ×1
+- digital circuits · ×1
+- effective algorithms · ×1
+- electronic lock · ×1
+- finite fields · ×1
+- formal grammars · ×1
+- formal language · ×1
+- formal languages · ×1
+- formal verification · ×1
+- geometric automata · ×1
+- groupoid categories · ×1
+- hardware design · ×1
+- human languages · ×1
+- hybrid discrete-continuous automata · ×1
+- improve this article · ×1
+- in quantum mechanics · ×1
+- induction of regular languages · ×1
+- information systems · ×1
+- irreducible polynomials · ×1
+- linear bounded automata · ×1
+- log-space transducer · ×1
+- mathematical function · ×1
+- mathematical logic · ×1
+- metric automata · ×1
+- monoidal categories · ×1
+- programming languages · ×1
+- proper subset · ×1
+- pumping lemma for regular languages · ×1
+- quantum finite automata · ×1
+- queue machine · ×1
+- random variables · ×1
+- range concatenation · ×1
+- recognizable languages · ×1
+- recursively enumerable languages · ×1
+- regular languages · ×1
+- restricted Tree stack automaton · ×1
+- sequential machines · ×1
+- set theory · ×1
+- state diagram · ×1
+- symbolic language · ×1
+- systems theory · ×1
+- teorie automatů</span>"}]]}'> Czech Republic · ×1
+- text processing · ×1
+- theoretical computer science · ×1
+- theory of computation · ×1
+- topics list · ×1
+- transition function · ×1
+- tree of symbols · ×1
+- two-way finite automata · ×1
+- universal gate set · ×1
+- Černy conjecture · ×1
+- ω-limit languages · ×1
+- ω-regular languages · ×1

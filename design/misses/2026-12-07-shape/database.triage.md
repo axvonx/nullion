@@ -1,0 +1,46 @@
+# Missed-guess triage: database.md (2026-12-07)
+
+## database · Name a database
+
+- 1010data (×1): already in the bank
+- DB-Engines ranking (×1): not an answer: It is a website ranking of DBMSes, not a database system.
+- Database software comparisons (×1): not an answer: It is a generic topic or article title, not a named system.
+- Document-oriented (×1): not an answer: It is a category of database, not a named instance.
+- EVA DB (×1): **to the Inbox** as EvaDB (race): EvaDB is a named AI-oriented database project from Georgia Tech.
+- HEAVY.AI (×1): **to the Inbox** as HEAVY.AI (race): HEAVY.AI (formerly OmniSci) is a named GPU-accelerated analytics database.
+- List of column-oriented DBMSes (×1): not an answer: It is a list title, not a single database system.
+- List of in-memory databases (×1): not an answer: It is a list title, not a single database system.
+- List of relational database management systems (×1): not an answer: It is a list title, not a single database system.
+- SQL:2008 (×1): not an answer: It is a version of the SQL standard, not a database system.
+- This list may not reflect recent changes (×1): not an answer: It is a page disclaimer, not a database name.
+- YARD-SQL (×1): **to the Inbox** (judge unsure) as YARD-SQL (heisenbug): I do not recognise this as a named database system and cannot confirm it.
+- clobs (×1): not an answer: CLOB is a column data type, not a database system.
+- column (×1): not an answer: It is a generic concept, not a named database system.
+- comparison (×1): not an answer: It is a generic word, not a named database system.
+- database management systems (×1): not an answer: It is a generic category, not a named instance.
+- database model (×1): not an answer: It is a concept, not a named database system.
+- fully (×1): not an answer: It is an adverb, not a database name.
+- improve it (×1): not an answer: It is a phrase from page text, not a database name.
+- indexes (×1): not an answer: It is a database concept, not a named system.
+- inline citations (×1): not an answer: It is page text about references, not a database name.
+- list (×1): not an answer: It is a generic word, not a named database system.
+- locking (×1): not an answer: It is a database concept, not a named system.
+- namespace (×1): not an answer: It is a programming concept, not a named database system.
+- normalization (×1): not an answer: It is a database design concept, not a named system.
+- operating systems (×1): not an answer: It is a different category of software, not a database.
+- operator (×1): not an answer: A generic word for a person or a programming operator, not a named database.
+- original research (×1): not an answer: A Wikipedia policy concept, not a database.
+- partitioning (×1): not an answer: A database technique, not a named database system.
+- relate (×1): not an answer: A verb, not a named database.
+- relational database management systems (×1): not an answer: A generic category of systems, not a single named instance.
+- row (×1): not an answer: A table record concept, not a database.
+- search engine (×1): not an answer: A generic category of software, not a named database.
+- searchxml (×1): **to the Inbox** (judge unsure) as searchxml (heisenbug): I do not recognise this as a named database, so it needs review.
+- stored procedures (×1): not an answer: A database feature, not a named database system.
+- synthesis (×1): not an answer: A general word, not a named database.
+- table (×1): not an answer: A database structure concept, not a named database.
+- tables (×1): not an answer: A database structure concept, not a named database.
+- talk page (×1): not an answer: A Wikipedia discussion page, not a database.
+- verifiably mention (×1): not an answer: Not a database; reads as page text or a phrase.
+- verifying (×1): not an answer: A verb, not a named database.
+- views (×1): not an answer: A SQL database object, not a named database system.

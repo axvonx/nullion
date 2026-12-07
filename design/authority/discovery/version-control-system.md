@@ -1,0 +1,12 @@
+# Authority discovery: version-control-system (Name a version control system)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_version-control_software: head 25/28, bank 33/58, 133 list items. Wikipedia's main list of notable version control systems. It groups them as open source or proprietary, by repository model (local, client-server, distributed),
+  - new to the bank (examples): Integrity [proprietary, Monotone [open, Comparison of version-control software, Comparison of source-code-hosting facilities, QVCS Enterprise, Lore, Azure DevOps Server, Services, CMVC, DSEE, Integrity, Software Change Manager, Synergy, Team Concert, Vault, Baseline, Branch Trunk, Changeset, Commit Gated, Delta compression Interleaved
+- ★ candidate https://en.wikipedia.org/wiki/Comparison_of_version-control_software: head 25/28, bank 36/58, 335 list items. Comparison tables with one row per system, covering repository model, concurrency, license, platforms and cost. The rows are easy to parse and add names not on 
+  - new to the bank (examples): Software, copy, commit, revert, Rollback, Grep, Comparison of source-code-hosting facilities, List of version-control software, QVCS Enterprise, Lore, Azure DevOps Server, Services, CMVC, DSEE, Integrity, Software Change Manager, Synergy, Team Concert, Vault, Baseline
+- · https://en.wikipedia.org/wiki/Category:Version_control_systems: head 12/28, bank 14/58, 44 list items. Wikipedia category that indexes every article about a version control system, including obscure and historical ones. Its subcategories cover free, proprietary a
+- · https://bookstack.kb.ucla.edu/books/programming-and-web-development/page/revision-control-systems-compared: head 12/28, bank 7/58, 286 list items. Older UCLA knowledge-base comparison of revision control systems. Useful for historical and centralized systems.
+- · https://diarium.usal.es/pmgallardo/2021/09/29/list-of-code-version-control-systems/: head 10/28, bank 5/58, 24 list items. A single page that lists code version control systems. Useful for cross-checking the Wikipedia lists.
+- · https://wiki.archlinux.org/title/VCS: head 8/28, bank 5/58, 12 list items. Arch Wiki page that lists the version control systems packaged for Arch Linux, centralized and distributed, with their package names.

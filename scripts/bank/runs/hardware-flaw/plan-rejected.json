@@ -1,33 +1,33 @@
 {
- "error": "hardware-flaw: only 5 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
+ "error": "hardware-flaw: only 6 candidates survived the filter and escalation (a fresh draft needs 10): the plan's sources are too thin; fix the plan, then rerun with --from harvest",
  "plan": {
   "heads": [
    "erratum",
    "errata",
-   "bug",
-   "flaw",
-   "quirk",
    "bumpgate",
-   "gate"
+   "defect"
   ],
   "trees": [
    "kernel",
    "src/linux",
    "src/freebsd",
-   "src/xnu",
    "src/illumos-gate",
-   "src/llvm"
+   "src/xnu",
+   "src/linux-admin-guide"
   ],
   "wiki": [
    "Category:Hardware bugs"
+  ],
+  "wikilist": [
+   "Xbox 360 technical problems"
   ],
   "context": [
    "erratum",
    "errata",
    "hardware bug",
    "silicon",
-   "defect",
-   "recall"
+   "recall",
+   "defect"
   ],
   "covers": {
    "CPU and chip errata": [
@@ -35,12 +35,12 @@
     "kernel",
     "src/linux",
     "src/freebsd",
-    "src/xnu",
     "src/illumos-gate",
-    "src/llvm"
+    "src/xnu"
    ],
    "Solder, packaging and thermal failures": [
     "Category:Hardware bugs",
+    "Xbox 360 technical problems",
     "kernel",
     "src/linux",
     "src/freebsd"
@@ -53,9 +53,9 @@
    ],
    "Mechanical and structural flaws": [
     "Category:Hardware bugs",
+    "Xbox 360 technical problems",
     "kernel",
-    "src/linux",
-    "src/xnu"
+    "src/linux"
    ],
    "Radio and antenna design flaws": [
     "Category:Hardware bugs",
@@ -68,7 +68,8 @@
     "kernel",
     "src/linux",
     "src/freebsd",
-    "src/illumos-gate"
+    "src/illumos-gate",
+    "src/linux-admin-guide"
    ]
   }
  }

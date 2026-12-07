@@ -1,0 +1,115 @@
+# Head-recall probe: well-known-port (Name a well-known port number)
+
+Head (66 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 97% playable, bar 80%. All depths: 96 of 100 real probe answers are playable (96%); 0 only in the Inbox; 4 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- databases and data stores: 9042, 2181, 8086
+- network management and logging: 3784
+- web and transport security: 8000
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- 8000 (×1): **to the Inbox** as 8000 (HTTP alternate) (leak): Common default for dev web servers (Django, python -m http.server) and registered with IANA, though less standard than 8080.
+- 3784 (×1): not an answer: BFD control port is IANA-assigned but obscure and not as widely known as the named registered ports.
+- 9042 (×1): **to the Inbox** as 9042 (Cassandra CQL) (race): Default native transport port for Apache Cassandra, named by number in its docs and configs.
+- 2181 (×1): **to the Inbox** as 2181 (ZooKeeper) (race): Default client port for Apache ZooKeeper, widely cited in Kafka and Hadoop configs.
+- 8086 (×1): **to the Inbox** as 8086 (InfluxDB) (race): Default HTTP API port for InfluxDB, widely cited in monitoring stack docs.
+
+## Covered
+- 80
+- 443
+- 8080
+- 853
+- 8443
+- 5060
+- 5061
+- 8008
+- 22
+- 23
+- 3389
+- 5900
+- 513
+- 512
+- 992
+- 5985
+- 6000
+- 177
+- 21
+- 20
+- 445
+- 69
+- 139
+- 2049
+- 873
+- 989
+- 990
+- 115
+- 548
+- 138
+- 25
+- 110
+- 143
+- 587
+- 465
+- 993
+- 995
+- 109
+- 220
+- 53
+- 123
+- 389
+- 67
+- 68
+- 636
+- 88
+- 43
+- 5353
+- 464
+- 546
+- 547
+- 3268
+- 953
+- 42
+- 161
+- 514
+- 179
+- 162
+- 520
+- 1812
+- 1813
+- 49
+- 521
+- 830
+- 646
+- 4789
+- 6343
+- 639
+- 3306
+- 5432
+- 6379
+- 1433
+- 27017
+- 1521
+- 9200
+- 11211
+- 5672
+- 9092
+- 5984
+- 2379
+- 7474
+- 79
+- 119
+- 7
+- 9
+- 13
+- 19
+- 37
+- 17
+- 11
+- 15
+- 70
+- 113
+- 1
+- 101
+- 6667

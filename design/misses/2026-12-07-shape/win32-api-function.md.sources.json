@@ -1,0 +1,4910 @@
+{
+ "win32-api-function": {
+  "4ade15926ba7512b2d53949225e94049b899a8d4": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4ade15926ba7512b2d53949225e94049b899a8d4"
+   }
+  ],
+  "A Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A Functions"
+   }
+  ],
+  "AI Disclaimer": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Disclaimer"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Disclaimer"
+   }
+  ],
+  "About This Site": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About This Site"
+   }
+  ],
+  "Accessibility": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accessibility"
+   }
+  ],
+  "Active Directory Domain Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Directory Domain Services"
+   }
+  ],
+  "Active Directory Service Interfaces": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Directory Service Interfaces"
+   }
+  ],
+  "Activity Coordinator": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Activity Coordinator"
+   }
+  ],
+  "AllJoyn": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AllJoyn"
+   }
+  ],
+  "Application Recovery and Restart": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application Recovery and Restart"
+   }
+  ],
+  "Authentication": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Authentication"
+   }
+  ],
+  "Authorization": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Authorization"
+   }
+  ],
+  "B Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B Functions"
+   }
+  ],
+  "Background Intelligent Transfer Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Background Intelligent Transfer Service"
+   }
+  ],
+  "Backup": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Backup"
+   }
+  ],
+  "Bind Link": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bind Link"
+   }
+  ],
+  "Blog": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   }
+  ],
+  "Bluetooth": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bluetooth"
+   }
+  ],
+  "Boot Configuration Data WMI Provider": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boot Configuration Data WMI Provider"
+   }
+  ],
+  "Buttons": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buttons"
+   }
+  ],
+  "C Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C Functions"
+   }
+  ],
+  "COM": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COM"
+   }
+  ],
+  "COM+": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COM+"
+   }
+  ],
+  "Carets": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Carets"
+   }
+  ],
+  "Certificate Enrollment": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Certificate Enrollment"
+   }
+  ],
+  "Clipboard": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clipboard"
+   }
+  ],
+  "Combo Boxes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Combo Boxes"
+   }
+  ],
+  "Common Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Common Controls"
+   }
+  ],
+  "Common Dialog Boxes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Common Dialog Boxes"
+   }
+  ],
+  "Communications Resources": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Communications Resources"
+   }
+  ],
+  "Compression API": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compression API"
+   }
+  ],
+  "Conditions apply": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conditions apply"
+   }
+  ],
+  "Consoles": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Consoles"
+   }
+  ],
+  "Consumer Health Privacy": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Consumer Health Privacy"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Consumer Health Privacy"
+   }
+  ],
+  "Contribute": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contribute"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contribute"
+   }
+  ],
+  "Core Audio": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core Audio"
+   }
+  ],
+  "Cryptographic Next Generation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cryptographic Next Generation"
+   }
+  ],
+  "Cryptography": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cryptography"
+   }
+  ],
+  "Cursors": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cursors"
+   }
+  ],
+  "D Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D Functions"
+   }
+  ],
+  "Dark": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dark"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dark"
+   }
+  ],
+  "Data Backup": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Backup"
+   }
+  ],
+  "Data Backup Backup": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Backup Backup"
+   }
+  ],
+  "Data Deduplication": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Deduplication"
+   }
+  ],
+  "Data Exchange": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Exchange"
+   }
+  ],
+  "Debugging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging"
+   }
+  ],
+  "Desktop Window Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Desktop Window Manager"
+   }
+  ],
+  "Developer License": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer License"
+   }
+  ],
+  "Device Access": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device Access"
+   }
+  ],
+  "Device Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device Management"
+   }
+  ],
+  "Diagnostics": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diagnostics"
+   }
+  ],
+  "Dialog Boxes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dialog Boxes"
+   }
+  ],
+  "Direct Manipulation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Direct Manipulation"
+   }
+  ],
+  "Direct2D": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Direct2D"
+   }
+  ],
+  "DirectComposition": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectComposition"
+   }
+  ],
+  "DirectMusic": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectMusic"
+   }
+  ],
+  "DirectShow": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectShow"
+   }
+  ],
+  "DirectSound": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectSound"
+   }
+  ],
+  "DirectWrite": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectWrite"
+   }
+  ],
+  "DirectX": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectX"
+   }
+  ],
+  "Directory Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Directory Management"
+   }
+  ],
+  "Directory Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Directory Services"
+   }
+  ],
+  "Directory Services Active Directory Domain Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Directory Services Active Directory Domain Services"
+   }
+  ],
+  "Disk Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Disk Management"
+   }
+  ],
+  "Distributed File System": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed File System"
+   }
+  ],
+  "Distributed File System Replication": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed File System Replication"
+   }
+  ],
+  "Distributed Transaction Coordinator": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed Transaction Coordinator"
+   }
+  ],
+  "Domain Name System": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Domain Name System"
+   }
+  ],
+  "Dynamic Data Exchange": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic Data Exchange"
+   }
+  ],
+  "Dynamic Data Exchange Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic Data Exchange Management"
+   }
+  ],
+  "Dynamic Host Configuration Protocol": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic Host Configuration Protocol"
+   }
+  ],
+  "Dynamic-Link Libraries": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic-Link Libraries"
+   }
+  ],
+  "E Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E Functions"
+   }
+  ],
+  "Edit Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Controls"
+   }
+  ],
+  "Enhanced Storage": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enhanced Storage"
+   }
+  ],
+  "Error Handling": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Error Handling"
+   }
+  ],
+  "Event Logging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Logging"
+   }
+  ],
+  "Event Tracing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Tracing"
+   }
+  ],
+  "Extensible Authentication Protocol": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extensible Authentication Protocol"
+   }
+  ],
+  "Extensible Authentication Protocol Host": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extensible Authentication Protocol Host"
+   }
+  ],
+  "Extensible Storage Engine": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extensible Storage Engine"
+   }
+  ],
+  "F Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F Functions"
+   }
+  ],
+  "Failover Clusters": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Failover Clusters"
+   }
+  ],
+  "Fax Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fax Service"
+   }
+  ],
+  "File Server Resource Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File Server Resource Manager"
+   }
+  ],
+  "Files and I/O": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Files and I/O"
+   }
+  ],
+  "Function Discovery": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Function Discovery"
+   }
+  ],
+  "Functions by Category": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functions by Category"
+   }
+  ],
+  "Functions by Release": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functions by Release"
+   }
+  ],
+  "G Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G Functions"
+   }
+  ],
+  "GDI+": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GDI+"
+   }
+  ],
+  "Games Explorer": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Games Explorer"
+   }
+  ],
+  "Get Connected Wizard": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Get Connected Wizard"
+   }
+  ],
+  "Gitiles": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   }
+  ],
+  "Globalization Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Globalization Services"
+   }
+  ],
+  "Graphics": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Graphics"
+   }
+  ],
+  "Graphics Device Interface": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Graphics Device Interface"
+   }
+  ],
+  "Group Policy": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Group Policy"
+   }
+  ],
+  "H Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "H Functions"
+   }
+  ],
+  "HTTP Server": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTTP Server"
+   }
+  ],
+  "Handle and Objects": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Handle and Objects"
+   }
+  ],
+  "Hardware Counter Profiling": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Counter Profiling"
+   }
+  ],
+  "Hardware Requirement Evaluator": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Requirement Evaluator"
+   }
+  ],
+  "Header Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Header Controls"
+   }
+  ],
+  "Help API": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Help API"
+   }
+  ],
+  "High DPI": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High DPI"
+   }
+  ],
+  "High contrast": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High contrast"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High contrast"
+   }
+  ],
+  "Hooks": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hooks"
+   }
+  ],
+  "I Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I Functions"
+   }
+  ],
+  "IP Helper": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IP Helper"
+   }
+  ],
+  "IPv6 Internet Connection Firewall": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPv6 Internet Connection Firewall"
+   }
+  ],
+  "Icons": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Icons"
+   }
+  ],
+  "Image Mastering": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Image Mastering"
+   }
+  ],
+  "Ink input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ink input"
+   }
+  ],
+  "Input Feedback Configuration": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Feedback Configuration"
+   }
+  ],
+  "Interaction Context": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interaction Context"
+   }
+  ],
+  "Internet Connection Sharing and Firewall": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internet Connection Sharing and Firewall"
+   }
+  ],
+  "Interprocess Communications": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interprocess Communications"
+   }
+  ],
+  "IrDA": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IrDA"
+   }
+  ],
+  "J Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "J Functions"
+   }
+  ],
+  "K Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "K Functions"
+   }
+  ],
+  "Kernel Transaction Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel Transaction Manager"
+   }
+  ],
+  "Keyboard Accelerators": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keyboard Accelerators"
+   }
+  ],
+  "Keyboard Input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keyboard Input"
+   }
+  ],
+  "L Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "L Functions"
+   }
+  ],
+  "Last updated on 2010-03-25": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Last updated on 2010-03-25"
+   }
+  ],
+  "Last updated on 2023-03-15": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Last updated on 2023-03-15"
+   }
+  ],
+  "Legacy User Interaction": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy User Interaction"
+   }
+  ],
+  "Legacy User Interaction Touch Input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy User Interaction Touch Input"
+   }
+  ],
+  "Light": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Light"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Light"
+   }
+  ],
+  "List Boxes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List Boxes"
+   }
+  ],
+  "List-View Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List-View Controls"
+   }
+  ],
+  "Location": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Location"
+   }
+  ],
+  "M Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M Functions"
+   }
+  ],
+  "MS-CHAP Password Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MS-CHAP Password Management"
+   }
+  ],
+  "Mailslots": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mailslots"
+   }
+  ],
+  "Management Information Base": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Management Information Base"
+   }
+  ],
+  "MapLS": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MapLS"
+   }
+  ],
+  "MapSL": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MapSL"
+   }
+  ],
+  "Media Streaming": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Media Streaming"
+   }
+  ],
+  "Memory Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory Management"
+   }
+  ],
+  "Menus": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Menus"
+   }
+  ],
+  "Message Queuing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Message Queuing"
+   }
+  ],
+  "Messages and Message Queues": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Messages and Message Queues"
+   }
+  ],
+  "Microsoft ActiveX Data Objects": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft ActiveX Data Objects"
+   }
+  ],
+  "Microsoft BizTalk Server": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft BizTalk Server"
+   }
+  ],
+  "Microsoft Management Console": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Management Console"
+   }
+  ],
+  "Microsoft Media Foundation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Media Foundation"
+   }
+  ],
+  "Microsoft OLE DB": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft OLE DB"
+   }
+  ],
+  "Microsoft Open Database Connectivity": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Open Database Connectivity"
+   }
+  ],
+  "Microsoft TV Technologies": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft TV Technologies"
+   }
+  ],
+  "Microsoft UDDI SDK": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft UDDI SDK"
+   }
+  ],
+  "Microsoft Virtual Server": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Virtual Server"
+   }
+  ],
+  "Mobile Broadband": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mobile Broadband"
+   }
+  ],
+  "Monitor Configuration": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Monitor Configuration"
+   }
+  ],
+  "Mouse Input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mouse Input"
+   }
+  ],
+  "Multilingual User Interface": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multilingual User Interface"
+   }
+  ],
+  "Multiple Display Monitors": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiple Display Monitors"
+   }
+  ],
+  "N Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N Functions"
+   }
+  ],
+  "NPXEMULATORTABLE": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NPXEMULATORTABLE"
+   }
+  ],
+  "NTDLL": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NTDLL"
+   }
+  ],
+  "NTDLL versions": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NTDLL versions"
+   }
+  ],
+  "National Language Support": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "National Language Support"
+   }
+  ],
+  "Native Wifi": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Native Wifi"
+   }
+  ],
+  "NetShell": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NetShell"
+   }
+  ],
+  "Network Access Protection": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Access Protection"
+   }
+  ],
+  "Network Address Translation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Address Translation"
+   }
+  ],
+  "Network Diagnostics Framework": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Diagnostics Framework"
+   }
+  ],
+  "Network Dynamic Data Exchange": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Dynamic Data Exchange"
+   }
+  ],
+  "Network List Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network List Manager"
+   }
+  ],
+  "Network Load Balancing Provider": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Load Balancing Provider"
+   }
+  ],
+  "Network Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Management"
+   }
+  ],
+  "Network Monitor": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Monitor"
+   }
+  ],
+  "Network Policy Server Extensions": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Policy Server Extensions"
+   }
+  ],
+  "Network Share Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network Share Management"
+   }
+  ],
+  "Networking": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking"
+   }
+  ],
+  "O Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "O Functions"
+   }
+  ],
+  "Office MAPI": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Office MAPI"
+   }
+  ],
+  "Offline Files": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Offline Files"
+   }
+  ],
+  "OpenGL": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenGL"
+   }
+  ],
+  "Operation Recorder": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operation Recorder"
+   }
+  ],
+  "P Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "P Functions"
+   }
+  ],
+  "PK16FNF": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PK16FNF"
+   }
+  ],
+  "Packaging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packaging"
+   }
+  ],
+  "Parental Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parental Controls"
+   }
+  ],
+  "Peer-to-Peer": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Peer-to-Peer"
+   }
+  ],
+  "Performance Counters": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Performance Counters"
+   }
+  ],
+  "Performance Logs and Alerts": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Performance Logs and Alerts"
+   }
+  ],
+  "Picture Acquisition": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Picture Acquisition"
+   }
+  ],
+  "Pipes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipes"
+   }
+  ],
+  "PnP-X Association Database": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PnP-X Association Database"
+   }
+  ],
+  "Pointer Device Input Stack": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pointer Device Input Stack"
+   }
+  ],
+  "Pointer Input Messages and Notifications": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pointer Input Messages and Notifications"
+   }
+  ],
+  "Power Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power Management"
+   }
+  ],
+  "Previous Versions": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Previous Versions"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Previous Versions"
+   }
+  ],
+  "Print Document Package": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Print Document Package"
+   }
+  ],
+  "Print Schema Specification": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Print Schema Specification"
+   }
+  ],
+  "Print Spooler": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Print Spooler"
+   }
+  ],
+  "Print Ticket": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Print Ticket"
+   }
+  ],
+  "Printing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Printing"
+   }
+  ],
+  "Printing Print Spooler": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Printing Print Spooler"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   },
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Process Snapshotting": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process Snapshotting"
+   }
+  ],
+  "Process Status": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process Status"
+   }
+  ],
+  "Processes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processes"
+   }
+  ],
+  "Progress Bars": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Progress Bars"
+   }
+  ],
+  "Property Sheets": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Property Sheets"
+   }
+  ],
+  "Q Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Q Functions"
+   }
+  ],
+  "Quality of Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quality of Service"
+   }
+  ],
+  "R Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "R Functions"
+   }
+  ],
+  "Radial controller input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Radial controller input"
+   }
+  ],
+  "Raw Input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raw Input"
+   }
+  ],
+  "Registry": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Registry"
+   }
+  ],
+  "Remote Desktop Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remote Desktop Services"
+   }
+  ],
+  "Remote Differential Compression": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remote Differential Compression"
+   }
+  ],
+  "Remote Installation Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remote Installation Service"
+   }
+  ],
+  "Remote Procedure Call": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remote Procedure Call"
+   }
+  ],
+  "Restart Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Restart Manager"
+   }
+  ],
+  "Rich Edit Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rich Edit Controls"
+   }
+  ],
+  "Routing and Remote Access Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Routing and Remote Access Service"
+   }
+  ],
+  "S Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "S Functions"
+   }
+  ],
+  "SMB Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMB Management"
+   }
+  ],
+  "SMapLS": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMapLS"
+   }
+  ],
+  "SSCall": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSCall"
+   }
+  ],
+  "Scroll Bars": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Bars"
+   }
+  ],
+  "Security WMI Providers": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security WMI Providers"
+   }
+  ],
+  "Security and Identity": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and Identity"
+   }
+  ],
+  "Sensors": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sensors"
+   }
+  ],
+  "Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Services"
+   }
+  ],
+  "Settings Management Infrastructure": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Settings Management Infrastructure"
+   }
+  ],
+  "Side-by-side Assemblies": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Side-by-side Assemblies"
+   }
+  ],
+  "Simple Network Management Protocol": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Simple Network Management Protocol"
+   }
+  ],
+  "Software Inventory Logging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software Inventory Logging"
+   }
+  ],
+  "Software Licensing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software Licensing"
+   }
+  ],
+  "Static Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Static Controls"
+   }
+  ],
+  "Strings": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Strings"
+   }
+  ],
+  "Structured Exception Handling": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Structured Exception Handling"
+   }
+  ],
+  "Synchronization": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synchronization"
+   }
+  ],
+  "System Event Notification Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Event Notification Service"
+   }
+  ],
+  "System Monitor": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Monitor"
+   }
+  ],
+  "System Restore": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Restore"
+   }
+  ],
+  "System Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Services"
+   }
+  ],
+  "System Shutdown": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Shutdown"
+   }
+  ],
+  "System administration": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System administration"
+   }
+  ],
+  "T Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "T Functions"
+   }
+  ],
+  "TPM Base Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TPM Base Services"
+   }
+  ],
+  "Table of Contents": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table of Contents"
+   }
+  ],
+  "Task Scheduler": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Task Scheduler"
+   }
+  ],
+  "Telephony Application Programming Interfaces": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telephony Application Programming Interfaces"
+   }
+  ],
+  "Terminal Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminal Services"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Terms of Use": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Use"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Use"
+   }
+  ],
+  "Text Services Framework": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text Services Framework"
+   }
+  ],
+  "Threads": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Threads"
+   }
+  ],
+  "Time": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time"
+   }
+  ],
+  "Time Provider": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time Provider"
+   }
+  ],
+  "Timers": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Timers"
+   }
+  ],
+  "Tool Help": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tool Help"
+   }
+  ],
+  "Toolbars": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Toolbars"
+   }
+  ],
+  "Tooltips": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tooltips"
+   }
+  ],
+  "Touch Hit Testing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Touch Hit Testing"
+   }
+  ],
+  "Touch Injection": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Touch Injection"
+   }
+  ],
+  "Touch Input": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Touch Input"
+   }
+  ],
+  "Trackbars": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trackbars"
+   }
+  ],
+  "Trademarks": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trademarks"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trademarks"
+   }
+  ],
+  "Transactional NTFS": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transactional NTFS"
+   }
+  ],
+  "Tree-View Controls": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tree-View Controls"
+   }
+  ],
+  "U Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "U Functions"
+   }
+  ],
+  "UPnP": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UPnP"
+   }
+  ],
+  "UnMapLS": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UnMapLS"
+   }
+  ],
+  "User Access Logging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Access Logging"
+   }
+  ],
+  "User Interaction": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Interaction"
+   }
+  ],
+  "User Interaction Direct Manipulation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Interaction Direct Manipulation"
+   }
+  ],
+  "User Interface elements": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Interface elements"
+   }
+  ],
+  "V Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "V Functions"
+   }
+  ],
+  "Virtual Disk Service": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtual Disk Service"
+   }
+  ],
+  "Virtual Hard Disk": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtual Hard Disk"
+   }
+  ],
+  "Volume Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Volume Management"
+   }
+  ],
+  "Volume Shadow Copy": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Volume Shadow Copy"
+   }
+  ],
+  "W Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "W Functions"
+   }
+  ],
+  "WPF Bitmap Effects": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WPF Bitmap Effects"
+   }
+  ],
+  "Wait Chain Traversal": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wait Chain Traversal"
+   }
+  ],
+  "Web Services on Devices": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web Services on Devices"
+   }
+  ],
+  "WebDAV": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WebDAV"
+   }
+  ],
+  "WebSocket Protocol Component": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WebSocket Protocol Component"
+   }
+  ],
+  "What’s New?": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What’s New?"
+   }
+  ],
+  "Window Classes": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Window Classes"
+   }
+  ],
+  "Window Procedures": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Window Procedures"
+   }
+  ],
+  "Window Properties": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Window Properties"
+   }
+  ],
+  "Windows": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows"
+   }
+  ],
+  "Windows 10": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 10"
+   }
+  ],
+  "Windows 2000 and SP1": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 2000 and SP1"
+   }
+  ],
+  "Windows 7 and SP1": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 7 and SP1"
+   }
+  ],
+  "Windows 8": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 8"
+   }
+  ],
+  "Windows 8.1 and Update": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 8.1 and Update"
+   }
+  ],
+  "Windows Animation Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Animation Manager"
+   }
+  ],
+  "Windows Biometric Framework": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Biometric Framework"
+   }
+  ],
+  "Windows Color System": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Color System"
+   }
+  ],
+  "Windows Connect Now": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Connect Now"
+   }
+  ],
+  "Windows Connection Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Connection Manager"
+   }
+  ],
+  "Windows Data Access Components": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Data Access Components"
+   }
+  ],
+  "Windows Defender WMI v2": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Defender WMI v2"
+   }
+  ],
+  "Windows Deployment Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Deployment Services"
+   }
+  ],
+  "Windows Desktop Sharing": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Desktop Sharing"
+   }
+  ],
+  "Windows Error Reporting": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Error Reporting"
+   }
+  ],
+  "Windows Event Log": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Event Log"
+   }
+  ],
+  "Windows Filtering Platform": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Filtering Platform"
+   }
+  ],
+  "Windows Firewall with Advanced Security": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Firewall with Advanced Security"
+   }
+  ],
+  "Windows Gadget Platform": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Gadget Platform"
+   }
+  ],
+  "Windows Genuine Advantage": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Genuine Advantage"
+   }
+  ],
+  "Windows HTTP Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows HTTP Services"
+   }
+  ],
+  "Windows Image Acquisition": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Image Acquisition"
+   }
+  ],
+  "Windows Imaging Component": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Imaging Component"
+   }
+  ],
+  "Windows Installer": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Installer"
+   }
+  ],
+  "Windows Internet": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Internet"
+   }
+  ],
+  "Windows Kernel Exports": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Kernel Exports"
+   }
+  ],
+  "Windows Management Infrastructure": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Management Infrastructure"
+   }
+  ],
+  "Windows Management Instrumentation": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Management Instrumentation"
+   }
+  ],
+  "Windows Media Audio and Video Codec and DSP": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Audio and Video Codec and DSP"
+   }
+  ],
+  "Windows Media Center": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Center"
+   }
+  ],
+  "Windows Media Device Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Device Manager"
+   }
+  ],
+  "Windows Media Format": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Format"
+   }
+  ],
+  "Windows Media Library Sharing Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Library Sharing Services"
+   }
+  ],
+  "Windows Media Player": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Player"
+   }
+  ],
+  "Windows Media Rights Manager": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Rights Manager"
+   }
+  ],
+  "Windows Media Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Media Services"
+   }
+  ],
+  "Windows Messaging": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Messaging"
+   }
+  ],
+  "Windows Movie Maker": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Movie Maker"
+   }
+  ],
+  "Windows Multimedia": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Multimedia"
+   }
+  ],
+  "Windows NT 3.10 and SP3": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows NT 3.10 and SP3"
+   }
+  ],
+  "Windows NT 3.50 and SP3": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows NT 3.50 and SP3"
+   }
+  ],
+  "Windows NT 3.51 and SP2 to SP5;": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows NT 3.51 and SP2 to SP5;"
+   }
+  ],
+  "Windows NT 4.0 and SP2 to SP6;": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows NT 4.0 and SP2 to SP6;"
+   }
+  ],
+  "Windows Network Virtualization": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Network Virtualization"
+   }
+  ],
+  "Windows Networking": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Networking"
+   }
+  ],
+  "Windows Portable Devices": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Portable Devices"
+   }
+  ],
+  "Windows Property System": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Property System"
+   }
+  ],
+  "Windows RSS Platform": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows RSS Platform"
+   }
+  ],
+  "Windows Remote Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Remote Management"
+   }
+  ],
+  "Windows Resource Protection": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Resource Protection"
+   }
+  ],
+  "Windows Ribbon Framework": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Ribbon Framework"
+   }
+  ],
+  "Windows Search": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Search"
+   }
+  ],
+  "Windows Server 2003 and SP1 and SP2;": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Server 2003 and SP1 and SP2;"
+   }
+  ],
+  "Windows Server Backup": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Server Backup"
+   }
+  ],
+  "Windows Server Update Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Server Update Services"
+   }
+  ],
+  "Windows Shell": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Shell"
+   }
+  ],
+  "Windows SideShow": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows SideShow"
+   }
+  ],
+  "Windows Sidebar": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Sidebar"
+   }
+  ],
+  "Windows Sockets": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Sockets"
+   }
+  ],
+  "Windows Storage Management": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Storage Management"
+   }
+  ],
+  "Windows System Assessment Tool": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows System Assessment Tool"
+   }
+  ],
+  "Windows System Information": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows System Information"
+   }
+  ],
+  "Windows System Information Handle and Objects": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows System Information Handle and Objects"
+   }
+  ],
+  "Windows Troubleshooting Platform": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Troubleshooting Platform"
+   }
+  ],
+  "Windows Update Agent": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Update Agent"
+   }
+  ],
+  "Windows Virtual PC": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Virtual PC"
+   }
+  ],
+  "Windows Web Services": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Web Services"
+   }
+  ],
+  "Windows XP and SP1 to SP3;": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows XP and SP1 to SP3;"
+   }
+  ],
+  "Windows and Messages": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows and Messages"
+   }
+  ],
+  "WineHQ": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WineHQ"
+   }
+  ],
+  "Wireless networking": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wireless networking"
+   }
+  ],
+  "XML HTTP Extended Request": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XML HTTP Extended Request"
+   }
+  ],
+  "XPS Print": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XPS Print"
+   }
+  ],
+  "Z Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Z Functions"
+   }
+  ],
+  "_ Functions": [
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ Functions"
+   }
+  ],
+  "_KERNEL32_100": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_KERNEL32_100"
+   }
+  ],
+  "_KERNEL32_86": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_KERNEL32_86"
+   }
+  ],
+  "_KERNEL32_99": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_KERNEL32_99"
+   }
+  ],
+  "__chkstk": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__chkstk"
+   },
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__chkstk"
+   }
+  ],
+  "__chkstk_arm64ec": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__chkstk_arm64ec"
+   }
+  ],
+  "__isascii": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__isascii"
+   }
+  ],
+  "__iscsym": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__iscsym"
+   }
+  ],
+  "__iscsymf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__iscsymf"
+   }
+  ],
+  "__misaligned_access": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__misaligned_access"
+   }
+  ],
+  "__toascii": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__toascii"
+   }
+  ],
+  "_abnormal_termination": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_abnormal_termination"
+   }
+  ],
+  "_alldiv": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_alldiv"
+   }
+  ],
+  "_alldvrm": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_alldvrm"
+   }
+  ],
+  "_allmul": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_allmul"
+   }
+  ],
+  "_alloca_probe": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_alloca_probe"
+   }
+  ],
+  "_alloca_probe_16": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_alloca_probe_16"
+   }
+  ],
+  "_alloca_probe_8": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_alloca_probe_8"
+   }
+  ],
+  "_allrem": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_allrem"
+   }
+  ],
+  "_allshl": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_allshl"
+   }
+  ],
+  "_allshr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_allshr"
+   }
+  ],
+  "_atoi64": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_atoi64"
+   }
+  ],
+  "_aulldiv": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_aulldiv"
+   }
+  ],
+  "_aulldvrm": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_aulldvrm"
+   }
+  ],
+  "_aullrem": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_aullrem"
+   }
+  ],
+  "_aullshr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_aullshr"
+   }
+  ],
+  "_chkstk": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_chkstk"
+   }
+  ],
+  "_errno": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_errno"
+   }
+  ],
+  "_except_handler2": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_except_handler2"
+   }
+  ],
+  "_except_handler4_common": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_except_handler4_common"
+   }
+  ],
+  "_fltused": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_fltused"
+   }
+  ],
+  "_ftol": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ftol"
+   }
+  ],
+  "_global_unwind2": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_global_unwind2"
+   }
+  ],
+  "_i64toa": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_i64toa"
+   }
+  ],
+  "_i64toa_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_i64toa_s"
+   }
+  ],
+  "_i64tow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_i64tow"
+   }
+  ],
+  "_i64tow_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_i64tow_s"
+   }
+  ],
+  "_itoa": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_itoa"
+   }
+  ],
+  "_itoa_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_itoa_s"
+   }
+  ],
+  "_itow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_itow"
+   }
+  ],
+  "_itow_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_itow_s"
+   }
+  ],
+  "_lfind": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_lfind"
+   }
+  ],
+  "_local_unwind": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_local_unwind"
+   },
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_local_unwind"
+   }
+  ],
+  "_local_unwind2": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_local_unwind2"
+   }
+  ],
+  "_local_unwind4": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_local_unwind4"
+   }
+  ],
+  "_ltoa": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ltoa"
+   }
+  ],
+  "_ltoa_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ltoa_s"
+   }
+  ],
+  "_ltow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ltow"
+   }
+  ],
+  "_ltow_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ltow_s"
+   }
+  ],
+  "_makepath_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_makepath_s"
+   }
+  ],
+  "_memccpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_memccpy"
+   }
+  ],
+  "_memicmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_memicmp"
+   }
+  ],
+  "_setjmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_setjmp"
+   }
+  ],
+  "_setjmpex": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_setjmpex"
+   }
+  ],
+  "_snprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snprintf"
+   }
+  ],
+  "_snprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snprintf_s"
+   }
+  ],
+  "_snscanf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snscanf_s"
+   }
+  ],
+  "_snwprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snwprintf"
+   }
+  ],
+  "_snwprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snwprintf_s"
+   }
+  ],
+  "_snwscanf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_snwscanf_s"
+   }
+  ],
+  "_splitpath": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_splitpath"
+   }
+  ],
+  "_splitpath_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_splitpath_s"
+   }
+  ],
+  "_strcmpi": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strcmpi"
+   }
+  ],
+  "_stricmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_stricmp"
+   }
+  ],
+  "_strlwr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strlwr"
+   }
+  ],
+  "_strlwr_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strlwr_s"
+   }
+  ],
+  "_strnicmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strnicmp"
+   }
+  ],
+  "_strnset_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strnset_s"
+   }
+  ],
+  "_strset_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strset_s"
+   }
+  ],
+  "_strupr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strupr"
+   }
+  ],
+  "_strupr_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_strupr_s"
+   }
+  ],
+  "_swprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_swprintf"
+   }
+  ],
+  "_tolower": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_tolower"
+   }
+  ],
+  "_toupper": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_toupper"
+   }
+  ],
+  "_ui64toa": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ui64toa"
+   }
+  ],
+  "_ui64toa_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ui64toa_s"
+   }
+  ],
+  "_ui64tow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ui64tow"
+   }
+  ],
+  "_ui64tow_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ui64tow_s"
+   }
+  ],
+  "_ultoa": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ultoa"
+   }
+  ],
+  "_ultoa_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ultoa_s"
+   }
+  ],
+  "_ultow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ultow"
+   }
+  ],
+  "_ultow_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_ultow_s"
+   }
+  ],
+  "_vscwprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vscwprintf"
+   }
+  ],
+  "_vsnprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vsnprintf"
+   }
+  ],
+  "_vsnprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vsnprintf_s"
+   }
+  ],
+  "_vsnwprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vsnwprintf"
+   }
+  ],
+  "_vsnwprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vsnwprintf_s"
+   }
+  ],
+  "_vswprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_vswprintf"
+   }
+  ],
+  "_wcsicmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsicmp"
+   }
+  ],
+  "_wcslwr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcslwr"
+   }
+  ],
+  "_wcslwr_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcslwr_s"
+   }
+  ],
+  "_wcsnicmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsnicmp"
+   }
+  ],
+  "_wcsnset_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsnset_s"
+   }
+  ],
+  "_wcsset_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsset_s"
+   }
+  ],
+  "_wcstoi64": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcstoi64"
+   }
+  ],
+  "_wcstoui64": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcstoui64"
+   }
+  ],
+  "_wcsupr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsupr"
+   }
+  ],
+  "_wcsupr_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wcsupr_s"
+   }
+  ],
+  "_wmakepath_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wmakepath_s"
+   }
+  ],
+  "_wsplitpath_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wsplitpath_s"
+   }
+  ],
+  "_wtoi": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wtoi"
+   }
+  ],
+  "_wtoi64": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wtoi64"
+   }
+  ],
+  "_wtol": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "_wtol"
+   }
+  ],
+  "abs": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "abs"
+   }
+  ],
+  "atan": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atan"
+   }
+  ],
+  "atan2": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atan2"
+   }
+  ],
+  "atoi": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atoi"
+   }
+  ],
+  "atol": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "atol"
+   }
+  ],
+  "audio": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "audio"
+   }
+  ],
+  "bsearch": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bsearch"
+   }
+  ],
+  "ceil": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ceil"
+   }
+  ],
+  "changing directories": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "changing directories"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "changing directories"
+   }
+  ],
+  "cos": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cos"
+   }
+  ],
+  "dlls": [
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dlls"
+   }
+  ],
+  "fabs": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fabs"
+   }
+  ],
+  "file": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file"
+   }
+  ],
+  "floor": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "floor"
+   }
+  ],
+  "ftol2": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ftol2"
+   }
+  ],
+  "ftol2_sse": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ftol2_sse"
+   }
+  ],
+  "goma": [
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "goma"
+   }
+  ],
+  "iSCSI Discovery Library API": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iSCSI Discovery Library API"
+   }
+  ],
+  "isalnum": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isalnum"
+   }
+  ],
+  "isalpha": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isalpha"
+   }
+  ],
+  "iscntrl": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iscntrl"
+   }
+  ],
+  "isdigit": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isdigit"
+   }
+  ],
+  "isgraph": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isgraph"
+   }
+  ],
+  "islower": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "islower"
+   }
+  ],
+  "isprint": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isprint"
+   }
+  ],
+  "ispunct": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ispunct"
+   }
+  ],
+  "isspace": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isspace"
+   }
+  ],
+  "isupper": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isupper"
+   }
+  ],
+  "iswalnum": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswalnum"
+   }
+  ],
+  "iswalpha": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswalpha"
+   }
+  ],
+  "iswascii": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswascii"
+   }
+  ],
+  "iswctype": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswctype"
+   }
+  ],
+  "iswdigit": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswdigit"
+   }
+  ],
+  "iswgraph": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswgraph"
+   }
+  ],
+  "iswlower": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswlower"
+   }
+  ],
+  "iswprint": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswprint"
+   }
+  ],
+  "iswspace": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswspace"
+   }
+  ],
+  "iswxdigit": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iswxdigit"
+   }
+  ],
+  "isxdigit": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isxdigit"
+   }
+  ],
+  "json": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "json"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "json"
+   }
+  ],
+  "kernel32": [
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel32"
+   }
+  ],
+  "kernelbase": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernelbase"
+   }
+  ],
+  "krnl386.exe16": [
+   {
+    "source": "https://source.winehq.org/WineAPI/kernel32.html",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "krnl386.exe16"
+   }
+  ],
+  "labs": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "labs"
+   }
+  ],
+  "lib-common": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib-common"
+   }
+  ],
+  "log": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "log"
+   }
+  ],
+  "longjmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "longjmp"
+   }
+  ],
+  "mbstowcs": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mbstowcs"
+   }
+  ],
+  "memchr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memchr"
+   }
+  ],
+  "memcmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memcmp"
+   }
+  ],
+  "memcpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memcpy"
+   }
+  ],
+  "memcpy_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memcpy_s"
+   }
+  ],
+  "memmove": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memmove"
+   }
+  ],
+  "memmove_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memmove_s"
+   }
+  ],
+  "memset": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memset"
+   }
+  ],
+  "mingw": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mingw"
+   }
+  ],
+  "mingw-w64": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mingw-w64"
+   }
+  ],
+  "mingw-w64-crt": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mingw-w64-crt"
+   }
+  ],
+  "pow": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pow"
+   }
+  ],
+  "qsort": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qsort"
+   }
+  ],
+  "qsort_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qsort_s"
+   }
+  ],
+  "refs/heads/work": [
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "refs/heads/work"
+   }
+  ],
+  "signing in": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "signing in"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "signing in"
+   }
+  ],
+  "sin": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sin"
+   }
+  ],
+  "sprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sprintf"
+   }
+  ],
+  "sprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sprintf_s"
+   }
+  ],
+  "sqrt": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sqrt"
+   }
+  ],
+  "sscanf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sscanf"
+   }
+  ],
+  "sscanf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sscanf_s"
+   }
+  ],
+  "strcat": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcat"
+   }
+  ],
+  "strcat_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcat_s"
+   }
+  ],
+  "strchr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strchr"
+   }
+  ],
+  "strcmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcmp"
+   }
+  ],
+  "strcpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcpy"
+   }
+  ],
+  "strcpy_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcpy_s"
+   }
+  ],
+  "strcspn": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcspn"
+   }
+  ],
+  "strlen": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strlen"
+   }
+  ],
+  "strncat": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncat"
+   }
+  ],
+  "strncat_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncat_s"
+   }
+  ],
+  "strncmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncmp"
+   }
+  ],
+  "strncpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncpy"
+   }
+  ],
+  "strncpy_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncpy_s"
+   }
+  ],
+  "strnlen": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strnlen"
+   }
+  ],
+  "strpbrk": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strpbrk"
+   }
+  ],
+  "strrchr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strrchr"
+   }
+  ],
+  "strspn": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strspn"
+   }
+  ],
+  "strstr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strstr"
+   }
+  ],
+  "strtok_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strtok_s"
+   }
+  ],
+  "strtol": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strtol"
+   }
+  ],
+  "strtoul": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strtoul"
+   }
+  ],
+  "swprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "swprintf"
+   }
+  ],
+  "swprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "swprintf_s"
+   }
+  ],
+  "swscanf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "swscanf_s"
+   }
+  ],
+  "sysenter": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sysenter"
+   }
+  ],
+  "tan": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tan"
+   }
+  ],
+  "tolower": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tolower"
+   }
+  ],
+  "toupper": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "toupper"
+   }
+  ],
+  "towlower": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "towlower"
+   }
+  ],
+  "towupper": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "towupper"
+   }
+  ],
+  "txt": [
+   {
+    "source": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   },
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   }
+  ],
+  "vsprintf": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vsprintf"
+   }
+  ],
+  "vsprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vsprintf_s"
+   }
+  ],
+  "vswprintf_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vswprintf_s"
+   }
+  ],
+  "wcscat": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscat"
+   }
+  ],
+  "wcscat_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscat_s"
+   }
+  ],
+  "wcschr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcschr"
+   }
+  ],
+  "wcscmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscmp"
+   }
+  ],
+  "wcscpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscpy"
+   }
+  ],
+  "wcscpy_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscpy_s"
+   }
+  ],
+  "wcscspn": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcscspn"
+   }
+  ],
+  "wcslen": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcslen"
+   }
+  ],
+  "wcsncat": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsncat"
+   }
+  ],
+  "wcsncat_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsncat_s"
+   }
+  ],
+  "wcsncmp": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsncmp"
+   }
+  ],
+  "wcsncpy": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsncpy"
+   }
+  ],
+  "wcsncpy_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsncpy_s"
+   }
+  ],
+  "wcsnlen": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsnlen"
+   }
+  ],
+  "wcspbrk": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcspbrk"
+   }
+  ],
+  "wcsrchr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsrchr"
+   }
+  ],
+  "wcsspn": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsspn"
+   }
+  ],
+  "wcsstr": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcsstr"
+   }
+  ],
+  "wcstok": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcstok"
+   }
+  ],
+  "wcstok_s": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcstok_s"
+   }
+  ],
+  "wcstol": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcstol"
+   }
+  ],
+  "wcstombs": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcstombs"
+   }
+  ],
+  "wcstoul": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wcstoul"
+   }
+  ],
+  "wine": [
+   {
+    "source": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wine"
+   }
+  ],
+  "wow64": [
+   {
+    "source": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wow64"
+   }
+  ],
+  "© Microsoft 2026": [
+   {
+    "source": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "© Microsoft 2026"
+   },
+   {
+    "source": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+    "via": "authority-finds.py (win32-api-function.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "© Microsoft 2026"
+   }
+  ]
+ }
+}

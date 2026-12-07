@@ -1,0 +1,102 @@
+{
+ "KeyError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in exception in builtins, listed in exceptions.rst; scope examples place KeyError under leak."
+ },
+ "bytes": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in type listed in functions.rst and stdtypes.rst. Tier is too deep: bytes is as widely known as str, which the scope puts at npe."
+ },
+ "False": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in constant listed in constants.rst; a basic constant, so off-by-one is plausible."
+ },
+ "Ellipsis": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in constant listed in constants.rst; scope examples place Ellipsis under heisenbug."
+ },
+ "IndexError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in exception listed in exceptions.rst; npe is a plausible tier, matching ValueError in the scope."
+ },
+ "GeneratorExit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in exception listed in exceptions.rst; generator-internals knowledge fits the leak tier, similar to StopIteration."
+ },
+ "SystemError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in exception listed in exceptions.rst; interpreter-internal error, so heisenbug is plausible."
+ },
+ "TabError": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in subclass of IndentationError listed in exceptions.rst. Race condition is wrong: it is a tab/space syntax error with no concurrency link; npe or off-by-one fits better."
+ },
+ "print": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in function listed in functions.rst; scope examples place print under off-by-one."
+ },
+ "FloatingPointError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in exception listed in exceptions.rst; rarely used, so heisenbug is plausible."
+ },
+ "UnboundLocalError": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in subclass of NameError listed in exceptions.rst. Memory leak is wrong: it is a common scoping error that most Python programmers meet, so npe fits better."
+ },
+ "classmethod": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in type/decorator listed in functions.rst. Memory leak does not match: it is a widely known decorator, closer to npe."
+ },
+ "complex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in type listed in functions.rst; Wikipedia 'Complex data type' supports it. npe is plausible."
+ },
+ "callable": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in function listed in functions.rst; npe is a plausible tier."
+ },
+ "True": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in constant listed in constants.rst; off-by-one matches False and the scope's basic-constant pattern."
+ },
+ "setattr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in function listed in functions.rst; npe is a plausible tier."
+ },
+ "IndentationError": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in subclass of SyntaxError listed in exceptions.rst. Memory leak is wrong: it is a common syntax error, so npe or off-by-one fits better."
+ },
+ "all": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in function listed in functions.rst; a bare built-in name, so npe is plausible."
+ },
+ "TimeoutError": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in OSError subclass listed in exceptions.rst; widely used by systems and network developers, so leak is plausible."
+ },
+ "ImportWarning": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in warning category listed in exceptions.rst; heisenbug fits the scope's pattern for obscure warnings like EncodingWarning."
+ }
+}

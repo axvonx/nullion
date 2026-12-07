@@ -175,10 +175,8 @@ id: go-stdlib-package · domain: languages-tools · status: draft
 - testing/synctest | synctest (auto)
 - text/scanner (auto)
 - text/tabwriter | tabwriter (auto)
+- image/color/palette (auto)
+- time/tzdata (auto)
 
 ## Bit Flip
 - compress/lzw | lzw
-
-## Inbox
-- image/color/palette (suggested: heisenbug)
-- time/tzdata (suggested: heisenbug)

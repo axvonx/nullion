@@ -1,0 +1,247 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## assistive-technology · Name an assistive or accessibility technology
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ACM Computing Classification System · ×1
+- ADHD · ×1
+- API · ×1
+- AT-SPI · ×1
+- ATK · ×1
+- ATutor · ×1
+- Accessibility in the Opera web browser · ×1
+- Artificial General Intelligence · ×1
+- Assistive Technology Service Provider Interface · ×1
+- Assistive technologies for the GNOME desktop · ×1
+- Augmentative and alternative communication · ×1
+- Automated planning and scheduling · ×1
+- Automated theorem proving · ×1
+- Automatik Text Reader · ×1
+- Better Living Through Technology · ×1
+- Biologically-inspired computing · ×1
+- Braille · ×1
+- C4EA · ×1
+- C4EA Consortium For E-learning Accessibility · ×1
+- CEN · ×1
+- CENELEC · ×1
+- Capture Assistant · ×1
+- Cause and effect software [ 20 ] · ×1
+- Chrome Web Store · ×1
+- ChromeVox website · ×1
+- Chromium · ×1
+- Combinatorial optimization · ×1
+- Compiler Compiler theory · ×1
+- Computational biology Bioinformatics · ×1
+- Computational complexity · ×1
+- Computational complexity theory · ×1
+- Computational engineering · ×1
+- Computational healthcare · ×1
+- Computational intelligence · ×1
+- Computational learning theory · ×1
+- Computational linguistics · ×1
+- Computational mathematics · ×1
+- Computational neuroscience · ×1
+- Computational social science · ×1
+- Computer architecture Microarchitecture · ×1
+- Cross-validation · ×1
+- Crutch · ×1
+- DAISY · ×1
+- Database Database management · ×1
+- Diagnostic assessment software · ×1
+- Differentiable computing · ×1
+- Discrete mathematics Graph theory · ×1
+- Dolphin ScreenReader · ×1
+- Domain-specific language · ×1
+- EN 301 549 · ×1
+- ETSI · ×1
+- EU Web Accessibility Directive · ×1
+- Educational technology Gamification · ×1
+- Electron · ×1
+- Electronic design automation · ×1
+- Electropalatography · ×1
+- ElliQ · ×1
+- European Accessibility Act · ×1
+- Evolutionary computation · ×1
+- Extended reality augmented · ×1
+- FS Me · ×1
+- Fire OS · ×1
+- Free and open source · ×1
+- Freedom Scientific · ×1
+- GNOME · ×1
+- Global Accessibility Awareness Day · ×1
+- Graphics processing unit · ×1
+- Hand–eye coordination skills software · ×1
+- Hoople · ×1
+- Human- centered computing · ×1
+- Human–computer interaction · ×1
+- IBOT · ×1
+- ILIAS · ×1
+- IListen · ×1
+- ISO/IEC · ×1
+- Iansyst · ×1
+- Imitext · ×1
+- Information and Communication Technology · ×1
+- Information visualization · ×1
+- Integrated development environment · ×1
+- Intrusion detection system · ×1
+- Isaac · ×1
+- JORDY · ×1
+- Java · ×1
+- Java Access Bridge · ×1
+- KDE · ×1
+- KDE's · ×1
+- KDE's Advanced accessibility applications · ×1
+- Keyboard configuration in Xorg#Using X configuration files · ×1
+- Knowledge representation and reasoning · ×1
+- Lekotek · ×1
+- Lightweight User Interface Toolkit · ×1
+- Linux Screen Reader · ×1
+- Logic in computer science · ×1
+- Logic in computer science Computational logic · ×1
+- MEISTeR · ×1
+- Mask · ×1
+- Mask the at-spi-dbus-bus.service user unit · ×1
+- Mathematical analysis Multivariate analysis · ×1
+- Mathematics of computing · ×1
+- Mercator/UltraSonix · ×1
+- Microarchitecture · ×1
+- Microsoft Active Accessibility · ×1
+- Microsoft Narrator · ×1
+- Model of computation Stochastic · ×1
+- Mozilla Accessibility Project · ×1
+- Natural language processing · ×1
+- Network performance evaluation · ×1
+- Neural networks Biologically-inspired computing · ×1
+- Neuroinformatics · ×1
+- NoExtract · ×1
+- OATS · ×1
+- Open Office Accessibility Project · ×1
+- Outline Glossaries Unsolved problems Category · ×1
+- PDF/UA · ×1
+- Partial differential equations · ×1
+- Programming language theory · ×1
+- Programming language theory Programming language · ×1
+- QEMU · ×1
+- Quantum computing Quantum information science · ×1
+- Quantum information science · ×1
+- ReWalk · ×1
+- Renovation Software · ×1
+- SIGACCESS · ×1
+- SNAPI · ×1
+- Screen Access for All · ×1
+- Self-improving artificial intelligence · ×1
+- Semantics Formal semantics · ×1
+- Software configuration management · ×1
+- Software development process · ×1
+- Software engineering Software verification · ×1
+- Software-defined networking · ×1
+- SourceBinary.com · ×1
+- Spell checkers and grammar checkers · ×1
+- Spoken · ×1
+- Stochastic differential equations · ×1
+- Stochastic process Stochastic differential equations · ×1
+- Sun Microsystems · ×1
+- Switch-accessible software · ×1
+- Symbol-based software [ 21 ] · ×1
+- TV Ears · ×1
+- Tactile · ×1
+- Talk:Accessibility · ×1
+- TalkButton [ 3 ] · ×1
+- Talks & Zooms [ 16 ] · ×1
+- Tazti · ×1
+- TeleSensory Systems · ×1
+- Text to Speech [ 4 ] · ×1
+- Texthelp Systems Inc · ×1
+- The annual ERCIM Workshop on 'User Interfaces for All · ×1
+- Theoretical computer science · ×1
+- Theoretical computer science Computational problem · ×1
+- Thunder ScreenReader · ×1
+- TrackR · ×1
+- UNIX · ×1
+- USPTO · ×1
+- UserWay · ×1
+- Very-large-scale integration · ×1
+- VirtualBox · ×1
+- W3C Web Accessibility Initiative · ×1
+- WAI-ARIA · ×1
+- WCAG · ×1
+- WCAG 2.1 · ×1
+- Wine · ×1
+- X keyboard extension#Mouse control · ×1
+- Xorg · ×1
+- Zeen · ×1
+- accerciser · ×1
+- accessibility · ×1
+- application software · ×1
+- assistive device · ×1
+- assistive technologies · ×1
+- assistive technology · ×1
+- astrophysicist · ×1
+- at-spi2-core · ×1
+- augmented · ×1
+- barrier pointing · ×1
+- blindness · ×1
+- broadband · ×1
+- carpal tunnel syndrome · ×1
+- closed captioning · ×1
+- closed-captioning · ×1
+- color-blindness · ×1
+- computer animation · ×1
+- computing · ×1
+- computing platform · ×1
+- congenital disorders · ×1
+- deafness · ×1
+- desktop environment · ×1
+- disability · ×1
+- disabled persons · ×1
+- disease · ×1
+- dyscalculia · ×1
+- dyslexia · ×1
+- dyspraxia · ×1
+- editing the page · ×1
+- enable/start · ×1
+- environment variable · ×1
+- ergonomics · ×1
+- espeakup · ×1
+- fonts · ×1
+- grammar checkers · ×1
+- hyperacusis · ×1
+- icons · ×1
+- java-atk-wrapper-openjdk8 · ×1
+- joysticks · ×1
+- keyboard · ×1
+- keyboard shortcuts · ×1
+- learning disabilities · ×1
+- libraries · ×1
+- modality · ×1
+- mouse · ×1
+- new BSD · ×1
+- numbers · ×1
+- numeronym · ×1
+- occupational therapist · ×1
+- on-screen keyboard · ×1
+- paralysis · ×1
+- personalized learning · ×1
+- pointer · ×1
+- recent blog post · ×1
+- reliable sources · ×1
+- remote desktop software · ×1
+- screen magnifiers · ×1
+- silence · ×1
+- software · ×1
+- sound user interfaces · ×1
+- switches · ×1
+- tabbing navigation · ×1
+- technology · ×1
+- text-to-speech · ×1
+- theming · ×1
+- tools · ×1
+- trackballs · ×1
+- trauma · ×1
+- user interface elements · ×1
+- virtual · ×1
+- web accessibility · ×1
+- web cam · ×1
+- wheelchair · ×1
+- xkeycaps · ×1
+- xorg-xev · ×1
+

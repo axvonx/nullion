@@ -1,0 +1,433 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## supercomputer-pre-2000 · Name a supercomputer built before 2000
+- 1600SW · ×1
+- 3PAR · ×1
+- 64-bit · ×1
+- ACM · ×1
+- Abbey Silverstone · ×1
+- About · ×1
+- About Call for Participation in the TOP500 / Green500 Lists · ×1
+- Advanced Micro Devices · ×1
+- Air Force Research Laboratory · ×1
+- Air Force/Eglin Air Force Base · ×1
+- Alliant Computer Systems · ×1
+- Appro International · ×1
+- Atmospheric Environment Service · ×1
+- CEO · ×1
+- CERN · ×1
+- CM-200/64k, · ×1
+- CM-5/1056, · ×1
+- CM-5/192, · ×1
+- CM-5/256, · ×1
+- CM-5/512, · ×1
+- CM-5/864, · ×1
+- CM-5/896, · ×1
+- CMOS · ×1
+- Call for Participation in the TOP500 / Green500 Lists · ×1
+- Caltech · ×1
+- Caltech/JPL · ×1
+- Colorado Springs · ×1
+- Colossus · ×1
+- Commissariat a l'Energie Atomique · ×1
+- Companies portal · ×1
+- Computer Speeds From Instruction Mixes · ×1
+- Computer architectures · ×1
+- Contact · ×1
+- Control Data Corporation · ×1
+- Corporate aspects · ×1
+- Cray Business Systems Division · ×1
+- Cray Computer Corp · ×1
+- Cray Manuals Library @ Computing History · ×1
+- Cray Manuals at bitsavers.org · ×1
+- Cray Research · ×1
+- Cray Research Superservers · ×1
+- Cray Time Sharing System · ×1
+- Cray X1 · ×1
+- Current List · ×1
+- DKRZ · ×1
+- DOE/Bettis Atomic Power Laboratory · ×1
+- DOE/Knolls Atomic Power Laboratory · ×1
+- DOE/SC/Oak Ridge National Laboratory · ×1
+- Delta, · ×1
+- Development over Time · ×1
+- Digital Equipment Corporation · ×1
+- ECMWF · ×1
+- ERDC DSRC · ×1
+- EX · ×1
+- Ecole Polytechnique Federale de Lausanne · ×1
+- Efficiency · ×1
+- Electronics portal · ×1
+- Engineering Research Associates · ×1
+- Enterprise Security Products · ×1
+- Enterprise Security Products ArcSight · ×1
+- Erich Strohmaier · ×1
+- FPGA · ×1
+- Floating Point Systems · ×1
+- Footnotes [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] · ×1
+- Fortify Software · ×1
+- Frequently Asked Questions · ×1
+- Frontier · ×1
+- Fujitsu System Evaluation Center · ×1
+- GIO · ×1
+- GPGPU · ×1
+- Geco-Prakla · ×1
+- General Dynamics · ×1
+- German Aerospace Laboratory · ×1
+- Government · ×1
+- Government Communications Headquarters · ×1
+- Graphics hardware · ×1
+- Green500 · ×1
+- Green500 November 2026 · ×1
+- HIPPI · ×1
+- HP Inc · ×1
+- HP-UX · ×1
+- HPCG · ×1
+- HPCG HPCG · ×1
+- HPCG- June 2022 · ×1
+- HPE Networking training · ×1
+- Hans Werner Meuer · ×1
+- Helion CloudSystem · ×1
+- Hewlett Packard Enterprise · ×1
+- Hewlett Packard Labs · ×1
+- Hewlett-Packard HP Inc · ×1
+- Highlights · ×1
+- History of supercomputing · ×1
+- Hitachi Ltd. Enterprise Server Division · ×1
+- Home · ×1
+- Home » · ×1
+- Horst Simon · ×1
+- IA-32 · ×1
+- IBM · ×1
+- IRIS · ×1
+- IRIS 4D · ×1
+- IRIS GL · ×1
+- IRIX · ×1
+- ISBN · ×1
+- ISNI · ×1
+- Imprint · ×1
+- Institute for Materials Research · ×1
+- Institute for Molecular Science · ×1
+- Institute of Physical and Chemical Research · ×1
+- Institute of Space & Astronautical Science · ×1
+- Integrated Lights-Out · ×1
+- Integrity Servers · ×1
+- Interactive Desktop · ×1
+- Introduction and Objectives · ×1
+- JAMSTEC Earth Simulator Center · ×1
+- Jack Dongarra · ×1
+- Japan Atomic Energy Research Institute · ×1
+- John Wiley & Sons · ×1
+- June 1993 · ×1
+- June 1994 · ×1
+- June 1995 · ×1
+- June 1995 » · ×1
+- June 1996 · ×1
+- June 1997 · ×1
+- June 1998 · ×1
+- June 1999 · ×1
+- June 2000 · ×1
+- June 2001 · ×1
+- June 2002 · ×1
+- June 2003 · ×1
+- June 2004 · ×1
+- June 2005 · ×1
+- June 2005 Highlights · ×1
+- June 2006 · ×1
+- June 2006 Highlights · ×1
+- June 2007 · ×1
+- June 2007 Highlights · ×1
+- June 2008 · ×1
+- June 2008 Highlights · ×1
+- June 2009 · ×1
+- June 2009 Highlights · ×1
+- June 2010 · ×1
+- June 2010 Highlights · ×1
+- June 2011 · ×1
+- June 2011 Highlights · ×1
+- June 2012 · ×1
+- June 2012 Highlights · ×1
+- June 2013 · ×1
+- June 2013 Highlights · ×1
+- June 2014 · ×1
+- June 2014 Highlights · ×1
+- June 2015 · ×1
+- June 2015 Highlights · ×1
+- June 2016 · ×1
+- June 2016 Highlights · ×1
+- June 2017 · ×1
+- June 2017 Highlights · ×1
+- June 2018 · ×1
+- June 2018 Highlights · ×1
+- June 2019 · ×1
+- June 2020 · ×1
+- June 2020 Press Release · ×1
+- June 2021 · ×1
+- June 2022 · ×1
+- June 2023 · ×1
+- June 2024 · ×1
+- June 2025 · ×1
+- June 2026 · ×1
+- Juniper Networks · ×1
+- Juniper series EX · ×1
+- KISTI Supercomputing Center · ×1
+- KTH · ×1
+- Kendall Square Research · ×1
+- LANL · ×1
+- LINPACK · ×1
+- LLNL · ×1
+- LUMI · ×1
+- Lawrence Livermore National Laboratory · ×1
+- LineShine · ×1
+- List · ×1
+- List Statistics · ×1
+- List of the top supercomputers in the United States · ×1
+- Lists · ×1
+- Lists TOP500 November 2026 · ×1
+- Lists » · ×1
+- Los Alamos National Laboratory · ×1
+- Los Alamos Scientific Laboratory · ×1
+- Lustre file system · ×1
+- MEDIA KIT · ×1
+- MEX · ×1
+- MIPS · ×1
+- MIT Servomechanisms Laboratory · ×1
+- MITI · ×1
+- MX · ×1
+- Martin Meuer · ×1
+- Massachusetts Institute of Technology · ×1
+- Maui High-Performance Computing Center · ×1
+- Meiko Scientific · ×1
+- Minnesota Supercomputer Center · ×1
+- Moore School of Electrical Engineering · ×1
+- NASA Ames Research Center · ×1
+- NASA/Ames Research Center/NAS · ×1
+- NCSA · ×1
+- NEC · ×1
+- NERSC/LLNL · ×1
+- NOAA · ×1
+- National Aerospace Laboratory of Japan · ×1
+- National Center for Computational Sciences · ×1
+- National Institute for Fusion Science · ×1
+- National Lab. for High Energy Physics · ×1
+- National Oceanic and Atmospheric Administration · ×1
+- National Security Agency · ×1
+- National Supercomputing Center in Guangzhou · ×1
+- National Supercomputing Center in Shenzhen · ×1
+- National Supercomputing Center in Tianjin · ×1
+- National Supercomputing Center in Wuxi · ×1
+- National University of Defense Technology · ×1
+- Naval Oceanographic Office · ×1
+- Naval Research Laboratory · ×1
+- New York Institute of Technology Computer Graphics Lab · ×1
+- News · ×1
+- November 1993 · ×1
+- November 1994 · ×1
+- November 1995 · ×1
+- November 1996 · ×1
+- November 1997 · ×1
+- November 1998 · ×1
+- November 1999 · ×1
+- November 2000 · ×1
+- November 2001 · ×1
+- November 2002 · ×1
+- November 2003 · ×1
+- November 2004 · ×1
+- November 2004 Highlights · ×1
+- November 2005 · ×1
+- November 2005 Highlights · ×1
+- November 2006 · ×1
+- November 2006 Highlights · ×1
+- November 2007 · ×1
+- November 2007 Highlights · ×1
+- November 2008 · ×1
+- November 2008 Highlights · ×1
+- November 2009 · ×1
+- November 2009 Highlights · ×1
+- November 2010 · ×1
+- November 2010 Highlights · ×1
+- November 2011 · ×1
+- November 2011 Highlights · ×1
+- November 2012 · ×1
+- November 2012 Highlights · ×1
+- November 2013 · ×1
+- November 2013 Highlights · ×1
+- November 2014 · ×1
+- November 2014 Highlights · ×1
+- November 2015 · ×1
+- November 2016 · ×1
+- November 2016 Highlights · ×1
+- November 2017 · ×1
+- November 2017 Highlights · ×1
+- November 2018 · ×1
+- November 2019 · ×1
+- November 2020 · ×1
+- November 2021 · ×1
+- November 2022 · ×1
+- November 2022 Press Release · ×1
+- November 2023 · ×1
+- November 2024 · ×1
+- November 2025 · ×1
+- November 2026 · ×1
+- Novermber 2015 · ×1
+- Novermber 2015 Highlights · ×1
+- Number of employees · ×1
+- O2 · ×1
+- Oak Ridge National Laboratories · ×1
+- Oak Ridge National Laboratory · ×1
+- Official website · ×1
+- Operating income · ×1
+- Pennsylvania State University · ×1
+- Performance Development · ×1
+- Phillips Petroleum Company · ×1
+- Pittsburgh Supercomputing Center · ×1
+- Post Office Research Station · ×1
+- Press Release · ×1
+- Pyramid Technology · ×1
+- RIKEN Advanced Institute for Computational Science · ×1
+- RIKEN Center for Computational Science · ×1
+- Rank · ×1
+- Reactor & Nuclear Fuel Development · ×1
+- Reality Coprocessor · ×1
+- Red Hat Enterprise Linux · ×1
+- Related technologies · ×1
+- Resources · ×1
+- Resources Submit Results · ×1
+- Roadrunner · ×1
+- S-3800/380, · ×1
+- S-3800/480, · ×1
+- SP2/160, · ×1
+- SP2/256, · ×1
+- SP2/400, · ×1
+- SP2/512, · ×1
+- SP2/55, · ×1
+- SP2/59, · ×1
+- SP2/64, · ×1
+- SP2/70, · ×1
+- SPARC · ×1
+- SUSE Linux Enterprise Server · ×1
+- SX-3/24R, · ×1
+- SX-3/34R, · ×1
+- SX-3/44, · ×1
+- SX-3/44R, · ×1
+- Sandia National Laboratories · ×1
+- Service Activator · ×1
+- Sign up · ×1
+- Silicon Graphics · ×1
+- Silicon Graphics International · ×1
+- Silver Peak Systems · ×1
+- Space and Naval Warfare Systems Center · ×1
+- Split from Hewlett-Packard in 2015 · ×1
+- Statistics · ×1
+- Statistics Sublist Generator · ×1
+- Statistics on Manufacturers and Continents · ×1
+- Sublist Generator · ×1
+- Submit Results · ×1
+- Sun Enterprise 10000 · ×1
+- Sun Microsystems · ×1
+- Swiss Scientific Computing Center · ×1
+- Symbolics Graphics Division · ×1
+- Systems Insight Manager · ×1
+- T3D MC1024-8, · ×1
+- T3D MC128-8, · ×1
+- T3D MC256-8, · ×1
+- T3D MC320-8, · ×1
+- T3D MC512-8, · ×1
+- T3D MCA128-2, · ×1
+- T3D MCA128-8, · ×1
+- T3D SC192-8/464, · ×1
+- T3D SC256-8/264, · ×1
+- T3D SC256-8/364, · ×1
+- T3D SC256-8/464, · ×1
+- TOP #1 Systems · ×1
+- TOP500 · ×1
+- TOP500 #1 systems since 1993 · ×1
+- TOP500 Authors · ×1
+- TOP500 Authors Hans Werner Meuer · ×1
+- TOP500 Certificates · ×1
+- TOP500 Description · ×1
+- TOP500 List · ×1
+- TOP500 Logo Usage · ×1
+- TOP500 § Systems ranked No. 1 · ×1
+- TOP500 » · ×1
+- TOP500Report · ×1
+- TOP500Supercomputer Sites-June 1993 · ×1
+- Tera Computer Company · ×1
+- The Angstrom Technology Partnership · ×1
+- The Linpack Benchmark · ×1
+- The List · ×1
+- The Seymour Cray Era of Supercomputers · ×1
+- The TOP500 List · ×1
+- Thinking Machines Corporation · ×1
+- Tianhe-1A · ×1
+- Tianhe-2 · ×1
+- Timeline · ×1
+- Timeline of instructions per second · ×1
+- Top500 · ×1
+- Top500 » · ×1
+- Tree Maps · ×1
+- Treemaps · ×1
+- UCSD/San Diego Supercomputer Center · ×1
+- UNIVAC · ×1
+- United Kingdom Meteorological Office · ×1
+- United States Department of Energy · ×1
+- United States Department of Energy national laboratories · ×1
+- University of Illinois at Urbana–Champaign · ×1
+- University of Manchester · ×1
+- University of Pennsylvania · ×1
+- University of Tokyo/Institute for Solid State Physics · ×1
+- VIAF · ×1
+- VPP500/10, · ×1
+- VPP500/16, · ×1
+- VPP500/28, · ×1
+- VPP500/30, · ×1
+- VPP500/42, · ×1
+- VPP500/7, · ×1
+- VPP500/80, · ×1
+- Very Large Scale Integration · ×1
+- Videos · ×1
+- Visual Workstation · ×1
+- Wavefront Technologies · ×1
+- Windows HPC Server 2008 · ×1
+- XFS · ×1
+- XIO · ×1
+- XP · ×1
+- XP/S-MP 14, · ×1
+- XP/S-MP 150, · ×1
+- XP/S-MP 41, · ×1
+- XP/S140, · ×1
+- XP/S25, · ×1
+- XP/S30, · ×1
+- XP/S35, · ×1
+- Y-MP C916/161024, · ×1
+- Y-MP C916/16256, · ×1
+- Y-MP C916/16512, · ×1
+- ZIB/Konrad Zuse-Zentrum fuer Informationstechnik · ×1
+- Zuse Institute Berlin · ×1
+- adding missing items · ×1
+- bankruptcy · ×1
+- blade server · ×1
+- central processing units · ×1
+- complete list · ×1
+- computer bus · ×1
+- computers · ×1
+- digital hardware · ×1
+- file server · ×1
+- gallium arsenide · ×1
+- hpe .com /us /en /compute /hpc /cray .html · ×1
+- incomplete · ×1
+- mainframes · ×1
+- manycore processors · ×1
+- massively parallel · ×1
+- minisupercomputers · ×1
+- neckties · ×1
+- oil exploration · ×1
+- petaflops · ×1
+- semiconductors · ×1
+- supercomputer · ×1
+- supercomputers · ×1
+- symmetric multiprocessing · ×1
+- training · ×1
+- vector processor · ×1
+- x86-64 · ×1
+

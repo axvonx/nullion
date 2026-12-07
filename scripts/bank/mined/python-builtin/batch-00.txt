@@ -1,0 +1,312 @@
+## source: Wikipedia Category:Data types (article titles)
+4D vector
+Abstract data type
+Abstract graphical data type
+Address constant
+Advanced Scientific Data Format
+Algebraic data type
+Alternation (formal language theory)
+Anonymous function
+Anonymous type
+Any type
+Array (data type)
+Associative array
+Bit
+Boolean data type
+Bottom type
+Bounded pointer
+Boxing (computer programming)
+Byte
+C data types
+C string handling
+C++ string handling
+CNAME record
+Cardinal tree
+Character (computing)
+Character large object
+Character literal
+Complex data type
+Composite data type
+Concatenation
+Concatenation theory
+Connection string
+Cons
+Const
+Dangling pointer
+Data file
+Data structure alignment
+Data type
+Decimal data type
+Decimal32 floating-point format
+Decimal64 floating-point format
+Delimiter
+Docstring
+Empty string
+Enumerated type
+Far pointer
+First-class function
+Fixed-point arithmetic
+Flow-sensitive typing
+Format (Common Lisp)
+Function pointer
+Function type
+Generalized algebraic data type
+HRESULT
+Handle (computing)
+Here document
+ISO/IEC 11404
+Incompressible string
+Indirection
+Integer (computer science)
+Interface (object-oriented programming)
+Interning (computer science)
+Intersection type
+Interval arithmetic
+K-D-B-tree
+K-d tree
+Kind (type theory)
+LOC record
+Latent typing
+List (abstract data type)
+Long double
+MX record
+Maximal pair
+NAPTR record
+Null pointer
+Numerical tower
+Object (computer science)
+Opaque data type
+Opaque pointer
+Option type
+Ordinal data type
+Ordinal tree
+Partial word
+Passive data structure
+Physical address
+Pointer (computer programming)
+Pointer analysis
+Pointer jumping
+Pointer swizzling
+Polymorphism (computer science)
+Primitive data type
+Product type
+Query string
+Quotient type
+Rational data type
+Raw data
+Real data type
+Record (computer science)
+Recursive data type
+Reference (computer science)
+Run-time type information
+SOA record
+SRV record
+SSHFP record
+Secondary data
+Set (abstract data type)
+SigMF
+Signedness
+Smart pointer
+Soft reference
+String (computer science)
+String interning
+String interpolation
+String literal
+String operations
+Strings (Unix)
+Strongly typed identifier
+Substring
+Subtyping
+TKEY record
+TXT record
+Tagged pointer
+Tagged union
+Tree (abstract data type)
+Trimming (computer programming)
+Type aliasing
+Type class
+Type conversion
+Type family
+Type system
+Typing environment
+Typing rule
+URI record
+Union type
+Unit type
+Value type and reference type
+Varchar
+Variable (high-level programming language)
+Variable-length integer
+Variant type (COM)
+Void type
+Weak reference
+Weak symbol
+Word (computer architecture)
+## source: src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines)
+__import__
+abs
+aiter
+all
+any
+ascii
+bin
+bool
+breakpoint
+bytearray
+bytes
+callable
+chr
+classmethod
+compile
+complex
+delattr
+dict
+dir
+divmod
+enumerate
+eval
+exec
+filter
+float
+format
+frozendict
+frozenset
+getattr
+globals
+hasattr
+hash
+help
+hex
+id
+input
+int
+isinstance
+issubclass
+iter
+len
+list
+locals
+map
+max
+memoryview
+min
+next
+object
+oct
+open
+ord
+pow
+print
+property
+range
+repr
+reversed
+round
+sentinel
+set
+setattr
+slice
+sorted
+staticmethod
+str
+sum
+super
+tuple
+type
+vars
+zip
+## source: src/cpython-builtins-rst/Doc/builtins/stdtypes.rst (registry lines)
+bytearray
+bytes
+dict
+frozendict
+list
+memoryview
+range
+set
+str
+tuple
+## source: src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines)
+Ellipsis
+False
+None
+NotImplemented
+True
+__debug__
+copyright
+help
+license
+quit
+## source: src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines)
+ArithmeticError
+AssertionError
+AttributeError
+BaseException
+BaseExceptionGroup
+BlockingIOError
+BrokenPipeError
+BufferError
+BytesWarning
+ChildProcessError
+ConnectionAbortedError
+ConnectionError
+ConnectionRefusedError
+ConnectionResetError
+DeprecationWarning
+EOFError
+EncodingWarning
+EnvironmentError
+Exception
+ExceptionGroup
+FileExistsError
+FileNotFoundError
+FloatingPointError
+FutureWarning
+GeneratorExit
+IOError
+ImportCycleError
+ImportError
+ImportWarning
+IndentationError
+IndexError
+InterruptedError
+IsADirectoryError
+KeyError
+KeyboardInterrupt
+LookupError
+MemoryError
+ModuleNotFoundError
+NameError
+NotADirectoryError
+NotImplementedError
+OSError
+OverflowError
+PendingDeprecationWarning
+PermissionError
+ProcessLookupError
+PythonFinalizationError
+RecursionError
+ReferenceError
+ResourceWarning
+RuntimeError
+RuntimeWarning
+StopAsyncIteration
+StopIteration
+SyntaxError
+SyntaxWarning
+SystemError
+SystemExit
+TabError
+TimeoutError
+TypeError
+UnboundLocalError
+UnicodeDecodeError
+UnicodeEncodeError
+UnicodeError
+UnicodeTranslateError
+UnicodeWarning
+UserWarning
+ValueError
+Warning
+WindowsError
+ZeroDivisionError

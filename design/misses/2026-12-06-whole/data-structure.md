@@ -1,0 +1,875 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## data-structure · Name a data structure
+- 0-1 knapsack problem · ×1
+- 0-ary function · ×1
+- 0-based indexing · ×1
+- 1-based array · ×1
+- 1-based indexing · ×1
+- 2-left scheme · ×1
+- 2-way chaining · ×1
+- 2–3 heap [ 12 ] · ×1
+- Approximate Membership Query Filter Bloom filter · ×1
+- B-tree [ 4 ] · ×1
+- BDD · ×1
+- Big O notation · ×1
+- Binary · ×1
+- Binary [ 5 ] · ×1
+- Binomial [ 5 ] [ 9 ] · ×1
+- Bit data structures · ×1
+- Block availability map · ×1
+- Bottom-up skew · ×1
+- Bottom-up skew [ 6 ] · ×1
+- Brodal · ×1
+- Brodal [ 19 ] [ e ] · ×1
+- Compiler structures · ×1
+- Control block · ×1
+- DPDA · ×1
+- DRBG · ×1
+- DSW · ×1
+- Data orientation · ×1
+- ERCW · ×1
+- EREW · ×1
+- Easter date · ×1
+- Euler tour · ×1
+- Eulerian path · ×1
+- FFT · ×1
+- Fibonacci [ 5 ] [ 17 ] · ×1
+- Fibonnaci heap · ×1
+- Find · ×1
+- Ford-Bellman · ×1
+- GCD · ×1
+- Galil-Giancarlo · ×1
+- Galil-Seiferas · ×1
+- Graph data structures · ×1
+- Gray code · ×1
+- HCF · ×1
+- Heap Binary heap · ×1
+- Horner's rule · ×1
+- Horspool · ×1
+- Huffman coding · ×1
+- Hufman encoding · ×1
+- Implicit data structure · ×1
+- JSort · ×1
+- Jaro-Winkler · ×1
+- Johnson-Trotter · ×1
+- KMP · ×1
+- KPM · ×1
+- KV diagram · ×1
+- Karnaugh map · ×1
+- Karp reduction · ×1
+- Karp-Rabin · ×1
+- Kinetic data structures · ×1
+- KmpSkip Search · ×1
+- L m distance · ×1
+- LCFS · ×1
+- LCFS hashing · ×1
+- LCM · ×1
+- LCS · ×1
+- LEDA · ×1
+- LSH · ×1
+- LZW compression · ×1
+- Landau symbol · ×1
+- Leftist · ×1
+- Leftist [ 7 ] · ×1
+- Lempel-Ziv · ×1
+- Linked list also known as a Singly linked list · ×1
+- Linked lists · ×1
+- Lotka's law · ×1
+- MBB · ×1
+- MST · ×1
+- Marlena · ×1
+- Master theorem · ×1
+- Maximal Shift · ×1
+- Mealy machine · ×1
+- Miller-Rabin · ×1
+- Moore machine · ×1
+- NFA · ×1
+- NFTA · ×1
+- NIST · ×1
+- NP · ×1
+- NP-complete · ×1
+- NP-hard · ×1
+- NPC · ×1
+- NYSIIS · ×1
+- Not So Naive · ×1
+- O notation · ×1
+- OBDD · ×1
+- Oh notation · ×1
+- P-complete · ×1
+- PAM · ×1
+- PCP · ×1
+- PD · ×1
+- PDA · ×1
+- PRAM · ×1
+- PRNG · ×1
+- Pairing · ×1
+- Pairing [ 13 ] · ×1
+- Partition refinement · ×1
+- Paul E. Black · ×1
+- Pearson's hash · ×1
+- Post machine · ×1
+- Postings list · ×1
+- Predecessor problem · ×1
+- Prim-Jarník · ×1
+- Priority queues · ×1
+- R-tree R* tree · ×1
+- RBST · ×1
+- RNG · ×1
+- RP · ×1
+- Rabin-Karp · ×1
+- Raita · ×1
+- Random- access list · ×1
+- Rank-pairing [ 16 ] · ×1
+- Region · ×1
+- Reverse Colussi · ×1
+- Reverse Factor · ×1
+- Rice's method · ×1
+- SAM · ×1
+- SPMD · ×1
+- SST · ×1
+- Search data structure · ×1
+- Select · ×1
+- Set intersection oracle · ×1
+- Shell sort · ×1
+- Shift-Or · ×1
+- Simon algorithm · ×1
+- Skew · ×1
+- Skew [ 6 ] · ×1
+- Skew binomial · ×1
+- Skew binomial [ 10 ] · ×1
+- Smith algorithm · ×1
+- Steiner point · ×1
+- Steiner ratio · ×1
+- Steiner tree · ×1
+- Steiner vertex · ×1
+- Strict Fibonacci · ×1
+- String data structures · ×1
+- Succinct data structure · ×1
+- TSP · ×1
+- TST · ×1
+- Term indexing · ×1
+- Trie Hash tree · ×1
+- Trotter-Johnson · ×1
+- Turbo-BM · ×1
+- Turing machine · ×1
+- UB · ×1
+- UKP · ×1
+- UnShuffle sort · ×1
+- VRP · ×1
+- Vadim Okun · ×1
+- Veitch diagram · ×1
+- Venn diagram · ×1
+- Viterbi search · ×1
+- WCET · ×1
+- ZPP · ×1
+- Zhu-Takaoka · ×1
+- Zipf's law · ×1
+- Zobrist hashing · ×1
+- abstract data-type · ×1
+- acyclic digraph · ×1
+- acyclic directed graph · ×1
+- adding missing items · ×1
+- adjacency-list representation · ×1
+- adjacency-matrix representation · ×1
+- all term pages · ×1
+- assoc list · ×1
+- average · ×1
+- balanced multiway tree · ×1
+- binary priority queue · ×1
+- bintree · ×1
+- circular list · ×1
+- citation examples and an explanation of credit · ×1
+- coalesced chaining · ×1
+- d-random scheme · ×1
+- delete · ×1
+- directory · ×1
+- doomsday algorithm · ×1
+- double-direction bubble sort · ×1
+- doubly-ended queue · ×1
+- dynamic hash table · ×1
+- edge-weighted graph · ×1
+- edit distance · ×1
+- eight queens · ×1
+- element · ×1
+- entries by area · ×1
+- entries with links to implementations · ×1
+- exact string matching · ×1
+- exchange sort · ×1
+- exclusive or · ×1
+- expandable hashing · ×1
+- exponentiation by repeated squaring · ×1
+- external node · ×1
+- extrapolation search · ×1
+- factor · ×1
+- feasible region · ×1
+- feasible solution · ×1
+- feedback edge set · ×1
+- feedback vertex set · ×1
+- find k th least element · ×1
+- finite automaton · ×1
+- finite state automaton · ×1
+- finite state machine · ×1
+- finite state machine minimization · ×1
+- finite state transducer · ×1
+- first child-next sibling binary tree · ×1
+- first come · ×1
+- first-in · ×1
+- fixed-grid method · ×1
+- flash sort · ×1
+- flow · ×1
+- flow conservation · ×1
+- flow function · ×1
+- flow network · ×1
+- forest · ×1
+- forest editing problem · ×1
+- formal language · ×1
+- formal methods · ×1
+- formal verification · ×1
+- fractional solution · ×1
+- free edge · ×1
+- free tree · ×1
+- free vertex · ×1
+- frequency count heuristic · ×1
+- full array · ×1
+- full inverted index · ×1
+- fully dynamic graph problem · ×1
+- fully inverted index · ×1
+- fully persistent data structure · ×1
+- function · ×1
+- gamma function · ×1
+- geometric optimization problem · ×1
+- global optimum · ×1
+- globally optimal · ×1
+- gnome sort · ×1
+- graph coloring · ×1
+- graph concentration · ×1
+- graph drawing · ×1
+- graph isomorphism · ×1
+- graph partition · ×1
+- greatest common denominator · ×1
+- greatest common divisor · ×1
+- grey code · ×1
+- grid drawing · ×1
+- halting problem · ×1
+- hash · ×1
+- hash function · ×1
+- hash table delete · ×1
+- head · ×1
+- heap condition · ×1
+- heap ordered · ×1
+- heap property · ×1
+- heap sort · ×1
+- heapify · ×1
+- heapsort · ×1
+- heaviest common subsequence · ×1
+- height · ×1
+- height-balanced binary search tree · ×1
+- highest common factor · ×1
+- histogram sort · ×1
+- homeomorphic · ×1
+- horizontal visibility map · ×1
+- hsadelta · ×1
+- hueristic · ×1
+- hybrid algorithm · ×1
+- hyperedge · ×1
+- ideal merge · ×1
+- ideal random shuffle · ×1
+- implication · ×1
+- implies · ×1
+- improve it · ×1
+- in-degree · ×1
+- in-order traversal · ×1
+- in-place sort · ×1
+- inclusion-exclusion principle · ×1
+- inclusive or · ×1
+- incompressible string · ×1
+- independent set · ×1
+- infix traversal · ×1
+- information theoretic bound · ×1
+- inline citations · ×1
+- inorder traversal · ×1
+- insertion sort · ×1
+- integer linear program · ×1
+- integer multi-commodity flow · ×1
+- integer polyhedron · ×1
+- interactive proof system · ×1
+- interior node · ×1
+- interior-based representation · ×1
+- internal node · ×1
+- internal sort · ×1
+- interpolation sort · ×1
+- interpolation-sequential search · ×1
+- intersection · ×1
+- intractable · ×1
+- intro sort · ×1
+- introsort · ×1
+- introspection sort · ×1
+- introspective sort · ×1
+- inverted file · ×1
+- inverted file index · ×1
+- irreflexive · ×1
+- isomorphic · ×1
+- jelly fish structure · ×1
+- jellyfish data structure · ×1
+- jsort · ×1
+- k th shortest path · ×1
+- k th smallest element · ×1
+- k-clustering · ×1
+- k-coloring · ×1
+- k-connected graph · ×1
+- k-dimensional · ×1
+- k-way merge · ×1
+- k-way merge sort · ×1
+- k-way tree · ×1
+- key · ×1
+- knight's tour · ×1
+- kth shortest path · ×1
+- l-reduction · ×1
+- labeled graph · ×1
+- language · ×1
+- last-in · ×1
+- lattice · ×1
+- layered digraph · ×1
+- layered graph · ×1
+- least common multiple · ×1
+- left rotation · ×1
+- left single rotation · ×1
+- level · ×1
+- level-order traversal · ×1
+- lexicographical order · ×1
+- linear · ×1
+- linear congruential generator · ×1
+- linear hash · ×1
+- linear insertion sort · ×1
+- linear order · ×1
+- linear probing sort · ×1
+- linear product · ×1
+- linear program · ×1
+- linear search · ×1
+- link · ×1
+- list contraction · ×1
+- little-o notation · ×1
+- load factor · ×1
+- local alignment · ×1
+- local optimum · ×1
+- locality-sensitive hashing · ×1
+- locally optimal · ×1
+- logarithmic · ×1
+- longest common subsequence · ×1
+- longest common substring · ×1
+- lower bound · ×1
+- lowest common ancestor · ×1
+- lucksort · ×1
+- lucky sort · ×1
+- luckysort · ×1
+- main index · ×1
+- many-one reduction · ×1
+- marriage problem · ×1
+- matched edge · ×1
+- matched vertex · ×1
+- matching · ×1
+- matrix multiplication · ×1
+- matrix-chain multiplication problem · ×1
+- max-heap property · ×1
+- maximal independent set · ×1
+- maximally connected component · ×1
+- maximum bipartite matching · ×1
+- maximum-flow problem · ×1
+- maximum-heap property · ×1
+- mean · ×1
+- median · ×1
+- meld · ×1
+- memoize · ×1
+- merge · ×1
+- merge exchange sort · ×1
+- merge sort · ×1
+- mergesort · ×1
+- metaphone · ×1
+- midrange · ×1
+- min-heap property · ×1
+- minimal code spanning tree · ×1
+- minimal perfect hashing · ×1
+- minimax · ×1
+- minimum bounding box · ×1
+- minimum cost spanning tree · ×1
+- minimum cut · ×1
+- minimum spanning tree · ×1
+- minimum vertex cut · ×1
+- minmax · ×1
+- mixed integer linear program · ×1
+- mode · ×1
+- model checking · ×1
+- model of computation · ×1
+- moderately exponential · ×1
+- monotonically decreasing · ×1
+- monotonically increasing · ×1
+- move · ×1
+- move-to-front heuristic · ×1
+- move-to-root heuristic · ×1
+- multi-commodity flow · ×1
+- multiplication method · ×1
+- multiplicative hashing · ×1
+- multiprefix · ×1
+- multiprocessor model · ×1
+- multiway decision · ×1
+- multiway merge · ×1
+- n queens · ×1
+- n-ary function · ×1
+- naive string search · ×1
+- nand · ×1
+- nap sack · ×1
+- napsack · ×1
+- nearest neighbor · ×1
+- negation · ×1
+- network flow · ×1
+- network flow problem · ×1
+- next state · ×1
+- node · ×1
+- nonbalanced merge · ×1
+- nonbalanced merge sort · ×1
+- nondeterministic finite automaton · ×1
+- nondeterministic finite state machine · ×1
+- nondeterministic finite tree automaton · ×1
+- nondeterministic polynomial time · ×1
+- nondeterministic tree automaton · ×1
+- nonterminal node · ×1
+- nor · ×1
+- not · ×1
+- null tree · ×1
+- nullary function · ×1
+- o notation · ×1
+- objective function · ×1
+- oblivious algorithm · ×1
+- oblivious binary decision diagram · ×1
+- occurrence · ×1
+- octtree · ×1
+- odd shaped array · ×1
+- off-line algorithm · ×1
+- offset · ×1
+- omega · ×1
+- omicron · ×1
+- on-line algorithm · ×1
+- one-based indexing · ×1
+- one-dimensional · ×1
+- open addressing · ×1
+- optimal · ×1
+- optimal cost · ×1
+- optimal hashing · ×1
+- optimal merge · ×1
+- optimal mismatch · ×1
+- optimal polygon triangulation problem · ×1
+- optimal polyphase merge · ×1
+- optimal polyphase merge sort · ×1
+- optimal solution · ×1
+- optimal triangulation problem · ×1
+- optimal value · ×1
+- optimization problem · ×1
+- or · ×1
+- oracle set · ×1
+- oracle tape · ×1
+- order · ×1
+- order-preserving hash · ×1
+- order-preserving minimal perfect hashing · ×1
+- ordered · ×1
+- ordered binary decision diagram · ×1
+- oriented acyclic graph · ×1
+- oriented tree · ×1
+- original research · ×1
+- orthogonal drawing · ×1
+- orthogonally convex rectilinear polygon · ×1
+- oscillating merge sort · ×1
+- out-degree · ×1
+- p-way merge sort · ×1
+- packing · ×1
+- padding argument · ×1
+- parallel computation thesis · ×1
+- parallel prefix computation · ×1
+- parallel random-access machine · ×1
+- parallel search · ×1
+- parent · ×1
+- partial function · ×1
+- partial order · ×1
+- partial recursive function · ×1
+- partially decidable problem · ×1
+- partially dynamic graph problem · ×1
+- partially ordered set · ×1
+- partially persistent data structure · ×1
+- partition · ×1
+- path · ×1
+- path cover · ×1
+- path system problem · ×1
+- pattern · ×1
+- pattern element · ×1
+- perfect binary tree · ×1
+- perfect hashing · ×1
+- perfect k -ary tree · ×1
+- perfect match · ×1
+- perfect matching · ×1
+- perfect shuffle · ×1
+- performance guarantee · ×1
+- performance ratio · ×1
+- permutation · ×1
+- permutation sort · ×1
+- permute · ×1
+- persistant data structure · ×1
+- persistent data structure · ×1
+- persistent data structure with confluence · ×1
+- phonetic coding · ×1
+- phonetic encoding · ×1
+- phonetic matching · ×1
+- phonetic string match · ×1
+- pigeonhole sort · ×1
+- planar graph · ×1
+- planar straight-line graph · ×1
+- planarity · ×1
+- planarization · ×1
+- point access method · ×1
+- pointer jumping · ×1
+- pointer machine · ×1
+- poissonization · ×1
+- polychotomy · ×1
+- polyhedron · ×1
+- polylogarithmic · ×1
+- polynomial · ×1
+- polynomial hierarchy · ×1
+- polynomial time · ×1
+- polynomial-time algorithm · ×1
+- polynomial-time approximation scheme · ×1
+- polynomial-time reduction · ×1
+- polyphase merge · ×1
+- polyphase merge sort · ×1
+- polytope · ×1
+- poset · ×1
+- postfix traversal · ×1
+- postman sort · ×1
+- postman's sort · ×1
+- postorder traversal · ×1
+- potential function · ×1
+- predicate · ×1
+- prefix · ×1
+- prefix code · ×1
+- prefix sums · ×1
+- prefix traversal · ×1
+- preorder traversal · ×1
+- primary clustering · ×1
+- primitive algorithm · ×1
+- primitive recursive · ×1
+- principle of optimality · ×1
+- priority queue ordering · ×1
+- prisoner's dilemma · ×1
+- probabilistic algorithm · ×1
+- probabilistically checkable proof · ×1
+- probe sequence · ×1
+- procedure · ×1
+- process algebra · ×1
+- prop list · ×1
+- proper · ×1
+- proper coloring · ×1
+- proper subset · ×1
+- pseudorandom number · ×1
+- purely functional language · ×1
+- push-down store · ×1
+- pushdown · ×1
+- pushdown automaton · ×1
+- pushdown transducer · ×1
+- qmsort · ×1
+- qsort · ×1
+- quadratic hashing · ×1
+- quadratic probing · ×1
+- quadtree complexity theorem · ×1
+- quantum computation · ×1
+- quick search · ×1
+- quick select · ×1
+- quick sort · ×1
+- quick-er sort · ×1
+- quickselect · ×1
+- quicksort · ×1
+- r.e. language · ×1
+- radix sort · ×1
+- random access machine · ×1
+- random number generator · ×1
+- random search · ×1
+- randomized algorithm · ×1
+- randomized complexity · ×1
+- randomized polynomial time · ×1
+- randomized rounding · ×1
+- range · ×1
+- range sort · ×1
+- rank · ×1
+- rapid sort · ×1
+- reachability · ×1
+- reachable · ×1
+- rebalance · ×1
+- recognizer · ×1
+- rectilinear · ×1
+- rectilinear distance · ×1
+- recurrence equations · ×1
+- recurrence relation · ×1
+- recurrences · ×1
+- recursion termination · ×1
+- recursion tree · ×1
+- recursive data structure · ×1
+- recursive doubling · ×1
+- recursive language · ×1
+- recursively enumerable language · ×1
+- recursively solvable · ×1
+- reduced basis · ×1
+- reduced digraph · ×1
+- reduced ordered binary decision diagram · ×1
+- reduction · ×1
+- reflexive · ×1
+- regular decomposition · ×1
+- rehashing · ×1
+- relate · ×1
+- relation · ×1
+- relative performance guarantee · ×1
+- relaxation · ×1
+- relaxed balance · ×1
+- repeated squaring · ×1
+- rescalable · ×1
+- reservoir sampling · ×1
+- restricted universe sort · ×1
+- rho-approximation algorithm · ×1
+- right rotation · ×1
+- right single rotation · ×1
+- right-threaded tree · ×1
+- robinhood hashing · ×1
+- robots · ×1
+- root · ×1
+- root balance · ×1
+- rooted tree · ×1
+- rotate left · ×1
+- rotate right · ×1
+- rotation · ×1
+- rough graph · ×1
+- run time · ×1
+- saturated edge · ×1
+- scan · ×1
+- search · ×1
+- search tree property · ×1
+- secant search · ×1
+- secondary clustering · ×1
+- segment · ×1
+- select and partition · ×1
+- select k th element · ×1
+- select mode · ×1
+- selection problem · ×1
+- selection sort · ×1
+- self-adjusting binary search tree · ×1
+- self-loop · ×1
+- self-organizing sequential search · ×1
+- semidefinite programming · ×1
+- separation theorem · ×1
+- sequential search · ×1
+- set complement · ×1
+- set cover · ×1
+- set covering problem · ×1
+- set difference · ×1
+- set intersection · ×1
+- set packing · ×1
+- set union · ×1
+- shadow merge · ×1
+- shadow merge insert · ×1
+- shaker sort · ×1
+- shared memory · ×1
+- shellsort · ×1
+- short cutting · ×1
+- shortcutting · ×1
+- shortest common supersequence · ×1
+- shortest common superstring · ×1
+- shortest path · ×1
+- shortest spanning tree · ×1
+- shuffle · ×1
+- shuffle sort · ×1
+- shuttle sort · ×1
+- sibling · ×1
+- signature · ×1
+- simple merge · ×1
+- simple path · ×1
+- simple tabulation hash function · ×1
+- simple uniform hashing · ×1
+- simplex · ×1
+- simulated annealing · ×1
+- simulation theorem · ×1
+- single program multiple data · ×1
+- single-destination shortest-path problem · ×1
+- single-pair shortest-path problem · ×1
+- single-source shortest-path problem · ×1
+- singularity analysis · ×1
+- sink · ×1
+- sink sort · ×1
+- sinking sort · ×1
+- skd-tree · ×1
+- skew symmetry · ×1
+- skip search · ×1
+- slope selection · ×1
+- smoothsort · ×1
+- solvable · ×1
+- sort · ×1
+- sort in place · ×1
+- sort in-place · ×1
+- sorted-string table · ×1
+- sorting algorithm · ×1
+- soundex · ×1
+- source · ×1
+- source-target directed acyclic graph · ×1
+- space ordering method · ×1
+- space-constructible function · ×1
+- spanning tree · ×1
+- sparse array · ×1
+- sparse graph · ×1
+- sparsity · ×1
+- spatial access method · ×1
+- splaying · ×1
+- square root · ×1
+- stable · ×1
+- stack tree · ×1
+- star encoding · ×1
+- star-shaped polygon · ×1
+- start state · ×1
+- state · ×1
+- state machine · ×1
+- state transition · ×1
+- static · ×1
+- stooge sort · ×1
+- straight-line drawing · ×1
+- strand sort · ×1
+- strictly decreasing · ×1
+- strictly increasing · ×1
+- string editing problem · ×1
+- string matching on ordered alphabets · ×1
+- string matching with mismatches · ×1
+- string search · ×1
+- string searching · ×1
+- string similarity search · ×1
+- strip packing · ×1
+- strongly connected component · ×1
+- strongly connected graph · ×1
+- strsrch · ×1
+- stupid sort · ×1
+- subadditive ergodic theorem · ×1
+- subgraph · ×1
+- subgraph isomorphism · ×1
+- sublinear time algorithm · ×1
+- subsequence · ×1
+- subset · ×1
+- subtree · ×1
+- subword · ×1
+- suffix · ×1
+- suffix automaton · ×1
+- superimposed code · ×1
+- superset · ×1
+- supersink · ×1
+- supersource · ×1
+- symmetric · ×1
+- symmetric set difference · ×1
+- symmetric traversal · ×1
+- symmetrical traversal · ×1
+- symmetrically linked list · ×1
+- tabulation hashing · ×1
+- taco sort · ×1
+- tacosort · ×1
+- tail · ×1
+- talk page · ×1
+- target · ×1
+- taxi cab metric · ×1
+- temporal logic · ×1
+- terminal · ×1
+- terminal node · ×1
+- text · ×1
+- text match · ×1
+- text searching · ×1
+- theta · ×1
+- those who contributed definitions · ×1
+- threaded tree · ×1
+- three-way merge sort · ×1
+- three-way radix quicksort · ×1
+- time complexities · ×1
+- time-constructible function · ×1
+- time/space complexity · ×1
+- top sort · ×1
+- top-down radix sort · ×1
+- top-down tree automaton · ×1
+- topological order · ×1
+- topological sort · ×1
+- topology tree · ×1
+- total function · ×1
+- total order · ×1
+- totally decidable language · ×1
+- totally decidable problem · ×1
+- totally undecidable problem · ×1
+- tour · ×1
+- tournament · ×1
+- tournament sort · ×1
+- towers of Hanoi · ×1
+- tractable · ×1
+- transition · ×1
+- transition function · ×1
+- transitive · ×1
+- transitive closure · ×1
+- transitive reduction · ×1
+- transpose sequential search · ×1
+- traveling salesman problem · ×1
+- travelling salesman problem · ×1
+- tree automaton · ×1
+- tree contraction · ×1
+- tree editing problem · ×1
+- tree sort · ×1
+- tree traversal · ×1
+- treesort · ×1
+- triangle inequality · ×1
+- triconnected graph · ×1
+- trinary function · ×1
+- tripartition · ×1
+- twisted tabulation hashing · ×1
+- two-dimensional · ×1
+- two-terminal dag · ×1
+- two-way linked list · ×1
+- two-way list · ×1
+- two-way merge sort · ×1
+- unary function · ×1
+- unbiased coin flipping algorithm · ×1
+- unbounded knapsack problem · ×1
+- uncomputable function · ×1
+- uncomputable problem · ×1
+- undecidable language · ×1
+- undecidable problem · ×1
+- uniform circuit complexity · ×1
+- uniform circuit family · ×1
+- uniform greedy algorithm · ×1
+- uniform hashing · ×1
+- union of automata · ×1
+- universal hashing · ×1
+- universal state · ×1
+- universe · ×1
+- unranking · ×1
+- unsolvable problem · ×1
+- unsorted list · ×1
+- values · ×1
+- vehicle routing problem · ×1
+- verifiably mention · ×1
+- vertex · ×1
+- vertex coloring · ×1
+- vertex connectivity · ×1
+- vertex cover · ×1
+- vertex covering problem · ×1
+- vertical visibility map · ×1
+- virtual hashing · ×1
+- visible · ×1
+- walk · ×1
+- weak-heap sort · ×1
+- weighted · ×1
+- weighted digraph · ×1
+- window · ×1
+- witness · ×1
+- work · ×1
+- work-depth model · ×1
+- work-efficient · ×1
+- work-preserving · ×1
+- worst case · ×1
+- worst-case cost · ×1
+- worst-case execution time · ×1
+- worst-case minimum access · ×1
+- zero error probability in polynomial time · ×1
+- zero-based array · ×1

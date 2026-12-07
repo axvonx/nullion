@@ -1,0 +1,83 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## payment-system · Name a payment system
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- Buy now · ×1
+- Cryptocurrencies · ×1
+- Facebook Payments · ×1
+- Google Checkout API · ×1
+- Google Commerce APIs · ×1
+- Google Wallet for digital goods · ×1
+- IFEX · ×1
+- In kind · ×1
+- MM code · ×1
+- Mozilla WebPayment API · ×1
+- NFC 2.0 · ×1
+- Payment Service Provider · ×1
+- Paymium Paytunia · ×1
+- XHTML-MP · ×1
+- address book · ×1
+- adoption · ×1
+- advertising · ×1
+- airplane mode · ×1
+- allocation · ×1
+- allpay · ×1
+- analysis · ×1
+- bank card · ×1
+- bank transfers · ×1
+- campaigns · ×1
+- category · ×1
+- cheque clearing · ×1
+- citation needed · ×1
+- clearing houses · ×1
+- cloud-based · ×1
+- contactless · ×1
+- contactless payment · ×1
+- contactless smart cards · ×1
+- credit card · ×1
+- credit card terminal · ×1
+- critical mass · ×1
+- developing country · ×1
+- donating · ×1
+- e-commerce · ×1
+- economics · ×1
+- electronic funds transfer · ×1
+- electronic payments · ×1
+- end-to-end encryption · ×1
+- engineering · ×1
+- euro · ×1
+- financial inclusion · ×1
+- financial institutions · ×1
+- financial regulations · ×1
+- financial services · ×1
+- financial transactions · ×1
+- forecast · ×1
+- law market · ×1
+- management · ×1
+- micropayments · ×1
+- mobile communication · ×1
+- mobile phone operators · ×1
+- money · ×1
+- multinationals · ×1
+- next page · ×1
+- non-bank financial institutions · ×1
+- one-time password · ×1
+- online payment · ×1
+- participants · ×1
+- peer-to-peer · ×1
+- phone cloning · ×1
+- regulation · ×1
+- relationship marketing · ×1
+- reservation systems · ×1
+- services · ×1
+- sessions · ×1
+- silent mode · ×1
+- smartphone · ×1
+- software · ×1
+- techcrunch article 4 Apr 2013 · ×1
+- unbanked · ×1
+- underbanked · ×1
+- v t e · ×1
+- webinos payment API · ×1
+- webinos research project · ×1
+

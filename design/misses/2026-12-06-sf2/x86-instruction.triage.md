@@ -1,0 +1,378 @@
+# Missed-guess triage: x86-instruction.md (2026-12-06)
+
+## x86-instruction · Name an x86 instruction
+
+- 386SLC (×1): not an answer: A CPU model name, not an instruction mnemonic.
+- 3DNow! (×1): not an answer: An AMD instruction-set extension, not a mnemonic listed in Intel's SDM.
+- 486SL (×1): not an answer: A CPU model name, not an instruction.
+- 486SLC (×1): not an answer: A CPU model name, not an instruction.
+- 6x86L (×1): not an answer: A CPU model name, not an instruction.
+- 6x86MX (×1): not an answer: A CPU model name, not an instruction.
+- A86/A386 (×1): not an answer: Assembler software, not an instruction.
+- AAD imm8 (×1): the model's name 'AAD' is already in the bank: AAD (ASCII Adjust AX Before Division) is a legacy instruction in Intel's SDM.
+- AAM imm8 (×1): the model's name 'AAM' is already in the bank: AAM (ASCII Adjust AX After Multiply) is a legacy instruction in Intel's SDM.
+- ABM (×1): not an answer: An AMD term for the LZCNT/POPCNT feature family, not a mnemonic in the SDM.
+- ADX (×1): not an answer: The name of an extension (instructions ADCX and ADOX), not a mnemonic.
+- AMD64 (×1): not an answer: An architecture name, not an instruction.
+- ANDN ra,rb,r/m (×1): the model's name 'ANDN' is already in the bank: ANDN is a BMI1 instruction listed in Intel's SDM.
+- AVX-512 (×1): not an answer: An instruction-set extension family, not a single mnemonic.
+- Activity (×1): not an answer: Not an x86 instruction or mnemonic.
+- Alder Lake (×1): not an answer: A processor microarchitecture codename, not an instruction.
+- Assembly language (×1): not an answer: A category of programming language, not an instruction.
+- BEXTR ra,r/m,rb (×1): the model's name 'BEXTR' is already in the bank: BEXTR is a BMI1 instruction listed in Intel's SDM.
+- BIOS (×1): not an answer: Firmware, not an instruction.
+- BLSI reg,r/m (×1): the model's name 'BLSI' is already in the bank: BLSI is a BMI1 instruction listed in Intel's SDM.
+- BLSMSK reg,r/m (×1): the model's name 'BLSMSK' is already in the bank: BLSMSK is a BMI1 instruction listed in Intel's SDM.
+- BLSR reg,r/m (×1): the model's name 'BLSR' is already in the bank: BLSR is a BMI1 instruction listed in Intel's SDM.
+- BOUND reg,m16&16 (×1): the model's name 'BOUND' is already in the bank: BOUND (Check Array Index against Bounds) is an instruction listed in Intel's SDM.
+- BSWAP r32 (×1): the model's name 'BSWAP' is already in the bank: BSWAP (Byte Swap) is a standard instruction listed in Intel's SDM.
+- Bit Test (×1): the model's name 'BT' is already in the bank: The description 'Bit Test' names the BT (Bit Test) instruction in Intel's SDM.
+- Bit scan (×1): not an answer: Describes a category of instructions (BSF/BSR), not a mnemonic.
+- Bobcat (×1): not an answer: AMD microarchitecture name, not an instruction.
+- Bonnell (×1): not an answer: Intel Atom microarchitecture name, not an instruction.
+- Branches (×1): not an answer: A general concept, not a mnemonic.
+- C-50 (×1): not an answer: VIA processor name, not an instruction.
+- C3 "Nehemiah (×1): not an answer: VIA processor codename, not an instruction.
+- C7 (×1): not an answer: VIA processor name, not an instruction.
+- C7 Esther (×1): not an answer: VIA processor codename, not an instruction.
+- CET Subset (×1): not an answer: A feature-set category, not a mnemonic.
+- CF (×1): not an answer: The carry flag, not an instruction.
+- CL1INVMB (×1): not an answer: Real AMD K6-era instruction, but not listed in Intel's SDM.
+- CLMUL (×1): not an answer: Short name for the carry-less multiply feature; the mnemonic is PCLMULQDQ.
+- CLRSSBSY m64 (×1): the model's name 'CLRSSBSY' is already in the bank: A CET system instruction listed in the SDM, with the operand appended.
+- CMPXCHG r/m8,r8 (×1): the model's name 'CMPXCHG' is already in the bank: A common compare-and-exchange instruction in the SDM, with its operand form appended.
+- CPL (×1): not an answer: Current Privilege Level, a concept rather than an instruction.
+- CRC (×1): not an answer: Short for the checksum family; the instruction is CRC32.
+- CRC32 r64,r/m64 (×1): the model's name 'CRC32' is already in the bank: An SSE4.2 instruction listed in the SDM, with its operand form appended.
+- Call procedure (×1): not an answer: A description of CALL, not the mnemonic itself.
+- Call stack (×1): not an answer: A runtime data structure, not an instruction.
+- Calling conventions (×1): not an answer: An ABI concept, not an instruction.
+- Carry flag (×1): not an answer: A CPU flag, not an instruction.
+- Cascade Lake (×1): not an answer: Intel processor codename, not an instruction.
+- Cedar Mill (×1): not an answer: Intel processor codename, not an instruction.
+- Certifications (×1): not an answer: Not an instruction.
+- Changelog (×1): not an answer: Not an instruction.
+- Coffee Lake (×1): not an answer: Intel microarchitecture codename, not an instruction mnemonic.
+- Comet Lake (×1): not an answer: Intel processor microarchitecture, not an instruction.
+- Community (×1): not an answer: Not an x86 instruction or computing term of that kind.
+- Conroe (×1): not an answer: Intel processor codename, not an instruction.
+- Crusoe (×1): not an answer: Transmeta processor family, not an instruction.
+- Cyrix 6x86 (×1): not an answer: CPU model name, not an instruction.
+- DC D0+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FCOM2) not listed in Intel's SDM.
+- DC D8+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FCOMP3) not listed in Intel's SDM.
+- DD C8+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FXCH4) not listed in Intel's SDM.
+- DE D0+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FCOMP5) not listed in Intel's SDM.
+- DF C8+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FXCH7) not listed in Intel's SDM.
+- DF D8+i [ c ] (×1): not an answer: Undocumented x87 opcode pattern (FSTP9) not listed in Intel's SDM.
+- Direction flag (×1): not an answer: A CPU flag (DF), not an instruction.
+- Disable Interrupts (×1): not an answer: A description of CLI, not its mnemonic.
+- Documentation (×1): not an answer: Not an instruction.
+- EFLAGS (×1): not an answer: A flags register, not an instruction.
+- ENCLS[ELBUC] (×1): not an answer: ENCLS is an SGX instruction, but the bracketed ELBUC leaf is unclear; unsure, so not accepted.
+- ESC (×1): not an answer: An opcode escape class, not a mnemonic in the SDM.
+- Enterprises (×1): not an answer: Not an instruction.
+- FADD m64 (×1): the model's name 'FADD' is already in the bank: FADD is the x87 add mnemonic; m64 is one of its operand forms.
+- FADD st,st (×1): the model's name 'FADD' is already in the bank: FADD is the x87 add mnemonic; st,st is one of its operand forms.
+- FCMOV (×1): not an answer: A family name; the SDM lists specific FCMOVcc mnemonics, not FCMOV alone.
+- FCMOVBE st (×1): the model's name 'FCMOVBE' is already in the bank: FCMOVBE is a listed x87 conditional move mnemonic in the SDM.
+- FCMOVE st (×1): the model's name 'FCMOVE' is already in the bank: FCMOVE is a listed x87 conditional move mnemonic in the SDM.
+- FCMOVNB st (×1): the model's name 'FCMOVNB' is already in the bank: FCMOVNB is a listed x87 conditional move mnemonic in the SDM.
+- FCMOVNE st (×1): the model's name 'FCMOVNE' is already in the bank: FCMOVNE is a real x87 conditional-move mnemonic listed in the SDM's FCMOVcc family.
+- FCMOVNU st (×1): the model's name 'FCMOVNU' is already in the bank: FCMOVNU is a real x87 conditional-move mnemonic (move if not unordered) in the SDM.
+- FCMOVU st (×1): the model's name 'FCMOVU' is already in the bank: FCMOVU is a real x87 conditional-move mnemonic (move if unordered) in the SDM.
+- FCOM m64 (×1): the model's name 'FCOM' is already in the bank: FCOM is a real x87 compare mnemonic in the SDM, and the m64 operand form is valid.
+- FCOMP m64 (×1): the model's name 'FCOMP' is already in the bank: FCOMP is a real x87 compare-and-pop mnemonic in the SDM.
+- FCOMP st (×1): the model's name 'FCOMP' is already in the bank: FCOMP is a real x87 compare-and-pop mnemonic in the SDM, and the register form is valid.
+- FDIV m64 (×1): the model's name 'FDIV' is already in the bank: FDIV is a real x87 divide mnemonic, famous from the Pentium FDIV bug.
+- FDIV st,st (×1): the model's name 'FDIV' is already in the bank: FDIV is a real x87 divide mnemonic, and the register-register form is valid.
+- FDIVR m64 (×1): the model's name 'FDIVR' is already in the bank: FDIVR is a real x87 reverse-divide mnemonic in the SDM.
+- FDIVR st (×1): the model's name 'FDIVR' is already in the bank: FDIVR is a real x87 reverse-divide mnemonic in the SDM, and the single-operand form is valid.
+- FDIVR st,st (×1): the model's name 'FDIVR' is already in the bank: FDIVR is a real x87 reverse-divide mnemonic in the SDM, and the register-register form is valid.
+- FIADD m32 (×1): the model's name 'FIADD' is already in the bank: FIADD is a real x87 integer-add mnemonic in the SDM.
+- FICOM m32 (×1): the model's name 'FICOM' is already in the bank: FICOM is a real x87 integer-compare mnemonic in the SDM.
+- FICOMP m32 (×1): the model's name 'FICOMP' is already in the bank: FICOMP is a real x87 integer-compare-and-pop mnemonic in the SDM.
+- FIDIV m32 (×1): the model's name 'FIDIV' is already in the bank: FIDIV is a real x87 integer-divide mnemonic in the SDM.
+- FIDIVR m32 (×1): the model's name 'FIDIVR' is already in the bank: FIDIVR is a real x87 integer reverse-divide mnemonic in the SDM.
+- FILD m32 (×1): the model's name 'FILD' is already in the bank: FILD is a real x87 integer-load mnemonic in the SDM.
+- FIMUL m32 (×1): the model's name 'FIMUL' is already in the bank: FIMUL is a real x87 integer-multiply mnemonic in the SDM.
+- FIST m32 (×1): the model's name 'FIST' is already in the bank: FIST is a real x87 integer-store mnemonic in the SDM.
+- FISTP m32 (×1): the model's name 'FISTP' is already in the bank: FISTP is a real x87 store-integer-and-pop mnemonic in the SDM.
+- FISTP m64 [ g ] (×1): the model's name 'FISTP' is already in the bank: FISTP is a real x87 mnemonic with a valid m64 form; the stray "[ g ]" is ignored as noise.
+- FISTTP m32 (×1): the model's name 'FISTTP' is already in the bank: FISTTP is a real SSE3 x87 truncating integer-store mnemonic in the SDM.
+- FISTTP m64 (×1): the model's name 'FISTTP' is already in the bank: FISTTP is a real SSE3 x87 truncating integer-store mnemonic in the SDM, and the m64 form is valid.
+- FISUB m32 (×1): the model's name 'FISUB' is already in the bank: FISUB is a real x87 integer-subtract mnemonic in the SDM.
+- FISUBR m32 (×1): the model's name 'FISUBR' is already in the bank: FISUBR is a real x87 integer reverse-subtract mnemonic in the SDM.
+- FLAGS register (×1): not an answer: The EFLAGS/RFLAGS register is a register, not a machine instruction mnemonic.
+- FMA4 (×1): not an answer: FMA4 is an AMD instruction set, not a mnemonic in Intel's SDM.
+- FMUL m64 (×1): the model's name 'FMUL' is already in the bank: FMUL is an x87 floating-point multiply instruction listed in the SDM.
+- FMUL st,st (×1): the model's name 'FMUL' is already in the bank: FMUL is an x87 floating-point multiply instruction listed in the SDM.
+- FPU (×1): not an answer: FPU is a hardware unit, not an instruction mnemonic.
+- FS (×1): not an answer: FS is a segment register, not an instruction.
+- FS: (×1): not an answer: FS: is a segment override prefix, not an instruction mnemonic.
+- FSTP m64 (×1): the model's name 'FSTP' is already in the bank: FSTP is an x87 store-and-pop instruction listed in the SDM.
+- FSTP m80 [ a ] (×1): the model's name 'FSTP' is already in the bank: FSTP is an x87 store-and-pop instruction listed in the SDM.
+- FSUB m64 (×1): the model's name 'FSUB' is already in the bank: FSUB is an x87 floating-point subtract instruction listed in the SDM.
+- FSUB st,st (×1): the model's name 'FSUB' is already in the bank: FSUB is an x87 floating-point subtract instruction listed in the SDM.
+- FSUBR m64 (×1): the model's name 'FSUBR' is already in the bank: FSUBR is a reverse-operand x87 subtract instruction listed in the SDM.
+- FSUBR st (×1): the model's name 'FSUBR' is already in the bank: FSUBR is a reverse-operand x87 subtract instruction listed in the SDM.
+- FSUBR st,st (×1): the model's name 'FSUBR' is already in the bank: FSUBR is a reverse-operand x87 subtract instruction listed in the SDM.
+- Flags (×1): not an answer: Flags is a generic term for status bits, not an instruction mnemonic.
+- Flags Carry flag (×1): not an answer: The carry flag is a status bit, not an instruction.
+- Flat Assembler (×1): not an answer: Flat Assembler is an assembler program, not a machine instruction.
+- Free x87 FPU Register (×1): not an answer: This describes a register, not an instruction mnemonic.
+- Free x87 register (×1): not an answer: This describes a register, not an instruction mnemonic.
+- GNU Assembler (×1): not an answer: GNU Assembler is a toolchain program, not a machine instruction.
+- GS: (×1): not an answer: GS: is a segment override prefix, not an instruction mnemonic.
+- Geode GX2 (×1): not an answer: Geode GX2 is a processor, not an instruction.
+- Geode LX (×1): not an answer: Geode LX is a processor, not an instruction.
+- Geode NX (×1): not an answer: Geode NX is a processor, not an instruction.
+- Global Descriptor Table (×1): not an answer: The GDT is a memory data structure, not an instruction.
+- Goldmont Plus (×1): not an answer: Intel CPU microarchitecture codename, not an instruction.
+- Government (×1): not an answer: Not a computing term or x86 instruction.
+- Granite Rapids (×1): not an answer: Intel CPU codename, not an instruction.
+- Green CPU (×1): not an answer: Not an x86 instruction or named CPU family.
+- HCF (×1): not an answer: Undocumented 8086-era 'Halt and Catch Fire' opcode, not listed in Intel's SDM.
+- HJLebbink (×1): not an answer: A GitHub username associated with an x86 reference, not an instruction.
+- HST (×1): not an answer: Not an x86 instruction mnemonic.
+- Haswell (×1): not an answer: Intel CPU microarchitecture codename, not an instruction.
+- Healthcare (×1): not an answer: Not a computing term or x86 instruction.
+- High Level Assembly (×1): not an answer: A programming concept, not an x86 instruction.
+- I/O port (×1): not an answer: A hardware interface, not an instruction mnemonic.
+- IBTS r/m,reg (×1): not an answer: Obsolete Intel 386 bit-string instruction, not in the current SDM.
+- ICE (×1): not an answer: Not an x86 instruction mnemonic.
+- IDT (×1): not an answer: Interrupt Descriptor Table, a data structure rather than an instruction.
+- INCSSPQ r64 (×1): the model's name 'INCSSPQ' is already in the bank: CET shadow-stack instruction listed in the SDM, very obscure.
+- INVLPG m8 (×1): the model's name 'INVLPG' is already in the bank: System instruction in the SDM that invalidates TLB entries, fairly well known to systems programmers.
+- Ice Lake (×1): not an answer: Intel CPU microarchitecture codename, not an instruction.
+- Ice Lake-SP (×1): not an answer: Intel server CPU codename, not an instruction.
+- Ice Lake-U (×1): not an answer: Intel CPU codename, not an instruction.
+- In- struc- tion (×1): not an answer: The English word 'instruction', not a mnemonic.
+- In-circuit emulation (×1): not an answer: A debugging technique, not an x86 instruction.
+- Insights (×1): not an answer: Not an x86 instruction.
+- Instruction description (×1): not an answer: Generic phrase, not an instruction mnemonic.
+- Instruction listings (×1): not an answer: Generic phrase, not an instruction mnemonic.
+- Instruction mnemonic (×1): not an answer: Describes the concept, not an actual instruction.
+- Instruction mnemonics (×1): not an answer: A general category of things, not a specific instruction mnemonic.
+- Instruction set (×1): not an answer: A general concept, not a specific instruction.
+- Integrations (×1): not an answer: Not an x86 instruction or any computing term of that kind.
+- Intel CET (×1): not an answer: A control-flow enforcement technology, not a single instruction mnemonic.
+- Intel SDM 325462-077 (×1): not an answer: A document order number, not an instruction.
+- Interrupt flag (×1): not an answer: The IF flag in EFLAGS, not an instruction mnemonic.
+- Ivy Bridge (×1): not an answer: An Intel microarchitecture, not an instruction.
+- JMPAI (×1): not an answer: No such instruction is listed in the SDM.
+- JRCXZ rel8 (×1): the model's name 'JRCXZ' is already in the bank: A real x86 jump instruction that jumps if RCX is zero, listed in the SDM.
+- Jaguar (×1): not an answer: An AMD microarchitecture, not an instruction.
+- Jcc rel16 Jcc rel32 (×1): the model's name 'Jcc' is already in the bank: Jcc is the SDM's generic mnemonic for the conditional jump family, with rel16 and rel32 operand forms.
+- Jump if condition (×1): not an answer: A plain-English description of Jcc, not its mnemonic.
+- K10 (×1): not an answer: An AMD processor family, not an instruction.
+- K5 (×1): not an answer: An AMD processor, not an instruction.
+- K6 (×1): not an answer: An AMD processor, not an instruction.
+- K6-2 (×1): not an answer: An AMD processor, not an instruction.
+- K7 (×1): not an answer: An AMD processor family, not an instruction.
+- K8 (×1): not an answer: An AMD processor family, not an instruction.
+- Kaby Lake (×1): not an answer: An Intel microarchitecture, not an instruction.
+- Knights Landing (×1): not an answer: An Intel Xeon Phi microarchitecture, not an instruction.
+- L1OM (×1): not an answer: An Intel Xeon Phi instruction set or architecture name, not an SDM instruction mnemonic.
+- LAR r,r/m16 (×1): the model's name 'LAR' is already in the bank: A real x86 instruction that loads an access-rights byte, listed in the SDM.
+- LICENSE (×1): not an answer: A file name, not an instruction.
+- LKGS r/m16 (×1): **to the Inbox** as LKGS (heisenbug): A real system instruction that loads the kernel GS base, listed in recent SDM editions.
+- LLDT r/m16 (×1): the model's name 'LLDT' is already in the bank: A real system instruction that loads the local descriptor table register, listed in the SDM.
+- LMSW r/m16 (×1): the model's name 'LMSW' is already in the bank: Load Machine Status Word is a documented system instruction in the Intel SDM.
+- LOADALLD (×1): not an answer: Undocumented 386-era opcode that is not listed in the Intel SDM.
+- LOOPx (×1): not an answer: Placeholder notation for the LOOP family, not a specific mnemonic.
+- LSL r,r/m16 (×1): the model's name 'LSL' is already in the bank: Load Segment Limit is a documented system instruction in the Intel SDM.
+- LTR r/m16 (×1): the model's name 'LTR' is already in the bank: Load Task Register is a documented system instruction in the Intel SDM.
+- LZCNT r64,r/m64 (×1): the model's name 'LZCNT' is already in the bank: Leading Zero Count is a documented instruction in the Intel SDM.
+- Logical AND (×1): not an answer: A description of the operation; the mnemonic is AND.
+- Logical OR (×1): not an answer: A description of the operation; the mnemonic is OR.
+- Lunar Lake (×1): not an answer: An Intel CPU codename, not an instruction.
+- MASM (×1): not an answer: Microsoft's assembler, not a machine instruction.
+- MOV CRx,reg (×1): the model's name 'MOV' is already in the bank: Move to control register is a documented form of the MOV instruction in the Intel SDM.
+- MOV DRx,reg (×1): the model's name 'MOV' is already in the bank: Move to debug register is a documented form of the MOV instruction in the Intel SDM.
+- MOV TRx,reg (×1): not an answer: Test-register forms were removed and are not in the current Intel SDM.
+- MOV reg,CRx (×1): the model's name 'MOV' is already in the bank: Move from control register is a documented form of the MOV instruction in the Intel SDM.
+- MOV reg,DRx (×1): the model's name 'MOV' is already in the bank: Move from debug register is a documented form of the MOV instruction in the Intel SDM.
+- MOV reg,TRx (×1): not an answer: Test-register forms were removed and are not in the current Intel SDM.
+- MOVBE m64,r64 (×1): the model's name 'MOVBE' is already in the bank: Move Data After Byte Swap is a documented instruction in the Intel SDM.
+- MOVBE r64,m64 (×1): the model's name 'MOVBE' is already in the bank: Move Data After Byte Swap is a documented instruction in the Intel SDM.
+- MOVDB (×1): not an answer: Not an x86 instruction and not a clear misspelling of one.
+- MOVSX reg (×1): the model's name 'MOVSX' is already in the bank: Move with Sign-Extension is a documented instruction in the Intel SDM.
+- MOVZX reg (×1): the model's name 'MOVZX' is already in the bank: Move with Zero-Extension is a documented instruction in the Intel SDM.
+- MSRs (×1): not an answer: Model-specific registers are not instructions; RDMSR and WRMSR are the instructions.
+- MULX ra,rb,r/m (×1): the model's name 'MULX' is already in the bank: Unsigned multiply without flags is a documented BMI2 instruction in the Intel SDM.
+- MWAITX (×1): not an answer: An AMD-specific instruction that is not in the Intel SDM.
+- Machine code (×1): not an answer: The binary encoding of instructions, not a mnemonic.
+- Main (×1): not an answer: A program entry point or function name, not an instruction.
+- Manufacturing (×1): not an answer: A general word for production, not an instruction.
+- MediaGX (×1): not an answer: A processor family from Cyrix/National Semiconductor, not an instruction.
+- Memory address (×1): not an answer: A concept describing a location in memory, not an instruction.
+- Merom (×1): not an answer: An Intel processor microarchitecture, not an instruction.
+- Meteor Lake (×1): not an answer: An Intel processor generation, not an instruction.
+- Microprocessor Report (×1): not an answer: A publication about processors, not an instruction.
+- Mnemonic (×1): not an answer: The general term for an instruction name, not a specific instruction.
+- Model-specific register (×1): not an answer: A category of CPU register, not an instruction.
+- NOTRACK (×1): not an answer: A prefix used with indirect JMP/CALL under CET, not a standalone mnemonic.
+- NXOP (×1): not an answer: Not a recognised x86 instruction mnemonic.
+- Nano (×1): not an answer: A VIA processor line, not an instruction.
+- Nano 3000 (×1): not an answer: A VIA processor model, not an instruction.
+- Nehalem (×1): not an answer: An Intel processor microarchitecture, not an instruction.
+- Netwide Assembler (×1): not an answer: An assembler program, not an instruction.
+- NexGen (×1): not an answer: A former x86 processor company, not an instruction.
+- Nonprofits (×1): not an answer: Organisations, not an instruction.
+- Notifications (×1): not an answer: A general word for alerts, not an instruction.
+- Nx586 (×1): not an answer: A NexGen processor model, not an instruction.
+- OR/AND/XOR r/m16,imm8 (×1): not an answer: An operand-form description naming three instructions, not a single mnemonic.
+- Opcode (×1): not an answer: The general term for an instruction's encoding, not a specific instruction.
+- Open Watcom Assembler (×1): not an answer: An assembler program, not an instruction.
+- Other (×1): not an answer: A generic word, not an instruction.
+- Other x87 Instructions (×1): not an answer: A category heading in the SDM, not a single mnemonic.
+- Overflow flag (×1): not an answer: A CPU flag (OF), not an instruction.
+- P5 (×1): not an answer: P5 is the Pentium's codename, not an x86 instruction mnemonic.
+- P6 (×1): not an answer: P6 is a microarchitecture name, not an instruction mnemonic.
+- PALcode (×1): not an answer: PALcode is an Alpha architecture concept, not an x86 instruction.
+- PATCH2 (×1): not an answer: Not a real x86 instruction mnemonic.
+- PATCH3 (×1): not an answer: Not a real x86 instruction mnemonic.
+- PDEP ra,rb,r/m (×1): the model's name 'PDEP' is already in the bank: PDEP (parallel bit deposit) is a BMI2 instruction listed in the SDM.
+- PEXT ra,rb,r/m (×1): the model's name 'PEXT' is already in the bank: PEXT (parallel bit extract) is a BMI2 instruction listed in the SDM.
+- POPCNT r64,r/m64 (×1): the model's name 'POPCNT' is already in the bank: POPCNT (population count) is an x86-64 instruction listed in the SDM.
+- PREFETCHIT1 m8 (×1): the model's name 'PREFETCHIT1' is already in the bank: PREFETCHIT1 is an instruction-prefetch hint listed in the SDM, rarely known outside Xeon Phi work.
+- PREFETCHT0 m8 (×1): the model's name 'PREFETCHT0' is already in the bank: PREFETCHT0 is an SSE prefetch hint instruction listed in the SDM.
+- PREFETCHT1 m8 (×1): the model's name 'PREFETCHT1' is already in the bank: PREFETCHT1 is an SSE prefetch hint instruction listed in the SDM.
+- PREFETCHT2 m8 (×1): the model's name 'PREFETCHT2' is already in the bank: PREFETCHT2 is an SSE prefetch hint instruction listed in the SDM.
+- PROLD (×1): the model's name 'VPROLD' is already in the bank: PROLD is an abbreviation of the AVX-512 instruction VPROLD, a vector rotate-left.
+- PROLQ (×1): the model's name 'VPROLQ' is already in the bank: PROLQ is an abbreviation of the AVX-512 instruction VPROLQ, a vector rotate-left.
+- PROLVD (×1): the model's name 'VPROLVD' is already in the bank: PROLVD is an abbreviation of the AVX-512 instruction VPROLVD, a variable vector rotate-left.
+- PROLVQ (×1): the model's name 'VPROLVQ' is already in the bank: PROLVQ is an abbreviation of the AVX-512 instruction VPROLVQ, a variable vector rotate-left.
+- PRORD (×1): the model's name 'VPRORD' is already in the bank: PRORD is an abbreviation of the AVX-512 instruction VPRORD, a vector rotate-right.
+- PRORQ (×1): the model's name 'VPRORQ' is already in the bank: PRORQ is an abbreviation of the AVX-512 instruction VPRORQ, a vector rotate-right.
+- PRORVD (×1): the model's name 'VPRORVD' is already in the bank: PRORVD is an abbreviation of the AVX-512 instruction VPRORVD, a variable vector rotate-right.
+- PRORVQ (×1): the model's name 'VPRORVQ' is already in the bank: PRORVQ is an abbreviation of the AVX-512 instruction VPRORVQ, a variable vector rotate-right.
+- PUSH imm (×1): the model's name 'PUSH' is already in the bank: PUSH is a core x86 instruction, and its immediate-operand form is listed in the SDM.
+- PadLock (×1): not an answer: PadLock is VIA's security extension family, not a single instruction mnemonic.
+- Panther Lake (×1): not an answer: Panther Lake is an Intel processor codename, not an instruction.
+- Part of a series on (×1): not an answer: This is a phrase, not an x86 instruction.
+- Partners (×1): not an answer: This is a word, not an x86 instruction.
+- Penryn (×1): not an answer: Penryn is an Intel processor microarchitecture, not an instruction mnemonic.
+- Pentium (×1): not an answer: Pentium is a processor family, not an instruction mnemonic.
+- Pentium 4 (×1): not an answer: Pentium 4 is a processor family, not an instruction mnemonic.
+- Pentium II (×1): not an answer: Pentium II is a processor family, not an instruction mnemonic.
+- Pentium III (×1): not an answer: Pentium III is a processor family, not an instruction mnemonic.
+- Pentium M (×1): not an answer: Pentium M is a processor family, not an instruction mnemonic.
+- Pentium MMX (×1): not an answer: Pentium MMX names a processor and an extension, not a single instruction mnemonic.
+- Pentium Pro (×1): not an answer: Pentium Pro is a processor family, not an instruction mnemonic.
+- Privilege Level (×1): not an answer: Privilege level is a concept (CPL/DPL/RPL), not an instruction mnemonic.
+- Processor register (×1): not an answer: A processor register is a hardware storage location, not an instruction.
+- Program counter (×1): not an answer: The program counter is a register concept, not an instruction mnemonic.
+- Programming issues (×1): not an answer: This is not a named instruction or mnemonic.
+- Projects (×1): not an answer: This is not an instruction or mnemonic.
+- Protected Mode (×1): not an answer: Protected mode is an operating mode, not an instruction mnemonic.
+- Puma (×1): not an answer: Puma is a codename for a processor, not an instruction mnemonic.
+- Push +0.0 onto stack (×1): not an answer: This describes the x87 FLDZ instruction rather than giving its mnemonic.
+- Push +1.0 onto stack (×1): not an answer: This describes the x87 FLD1 instruction rather than giving its mnemonic.
+- Push ln ⁡ (×1): not an answer: This describes the x87 FLDLN2 instruction rather than giving its mnemonic.
+- Push log 10 (×1): not an answer: This describes the x87 FLDLG2 instruction rather than giving its mnemonic.
+- Push log 2 (×1): not an answer: This is an ambiguous description of an x87 load-constant instruction, not a mnemonic.
+- RDSSPD r32 (×1): the model's name 'RDSSPD' is already in the bank: RDSSPD is a real CET shadow-stack instruction listed in the Intel SDM.
+- RDSSPQ r64 (×1): the model's name 'RDSSPQ' is already in the bank: RDSSPQ is a real CET shadow-stack instruction listed in the Intel SDM.
+- README (×1): not an answer: A README is a documentation file, not an instruction.
+- README.md (×1): not an answer: README.md is a documentation file, not an instruction.
+- REP INS (×1): the model's name 'INS' is already in the bank: REP INS is a valid SDM form of the string instruction INS with the REP prefix.
+- REPxx (×1): not an answer: Not an x86 mnemonic; REP is a prefix and 'REPxx' is a placeholder.
+- RETF (×1): **to the Inbox** as RETF (leak): Far return instruction in the SDM (RET with far semantics, opcode CB/CA).
+- RETN (×1): **to the Inbox** as RETN (race): Assembler mnemonic (MASM/NASM) for the near return, a documented alias of RET.
+- REX (×1): not an answer: REX is an instruction prefix byte in x86-64, not a mnemonic.
+- RFLAGS (×1): not an answer: A register (the 64-bit flags register), not an instruction.
+- RIP (×1): not an answer: The instruction pointer register, not an instruction.
+- RSP (×1): not an answer: The stack pointer register, not an instruction.
+- RSTORSSP m64 (×1): the model's name 'RSTORSSP' is already in the bank: Real CET shadow-stack instruction listed in the SDM.
+- Ring (×1): not an answer: A CPU privilege level (protection ring), not an instruction.
+- SARX ra,r/m,rb (×1): the model's name 'SARX' is already in the bank: Real BMI2 shift-arithmetic-right instruction; the operands are extra syntax.
+- SAVEALL (×1): not an answer: Undocumented 80286 opcode that is not listed in Intel's SDM.
+- SCASQ (×1): **to the Inbox** as SCASQ (race): Quadword form of the string scan instruction (SCAS m64, REX.W AF), named SCASQ by assemblers.
+- SETcc r/m8 (×1): the model's name 'SETcc' is already in the bank: SDM mnemonic family for setting a byte from condition codes.
+- SHLD r/m (×1): the model's name 'SHLD' is already in the bank: Real double-precision shift-left instruction in the SDM; the operand is extra syntax.
+- SHLX ra,r/m,rb (×1): the model's name 'SHLX' is already in the bank: Real BMI2 shift-logical-left instruction; the operands are extra syntax.
+- SHRD r/m (×1): the model's name 'SHRD' is already in the bank: Real double-precision shift-right instruction in the SDM; the operand is extra syntax.
+- SHRX ra,r/m,rb (×1): the model's name 'SHRX' is already in the bank: Real BMI2 shift-logical-right instruction; the operands are extra syntax.
+- SIDT m16&32 [ a ] (×1): the model's name 'SIDT' is already in the bank: Real system instruction that stores the IDT register, listed in the SDM.
+- SIMD (×1): not an answer: A general architecture acronym (Single Instruction, Multiple Data), not a mnemonic.
+- SLDT r/m16 (×1): the model's name 'SLDT' is already in the bank: Real system instruction that stores the LDT register, listed in the SDM.
+- SM2 (×1): not an answer: A Chinese cryptographic standard, not an x86 instruction.
+- SMSW r/m16 (×1): the model's name 'SMSW' is already in the bank: Real system instruction that stores the machine status word, listed in the SDM.
+- SSE (×1): not an answer: An instruction set extension family, not a single mnemonic.
+- SSE [ a ] (×1): not an answer: An instruction set extension family, not a single mnemonic.
+- SSE2 (×1): not an answer: An instruction set extension family, not a single mnemonic.
+- SSE3 (×1): not an answer: SSE3 is an extension name, not a single instruction mnemonic.
+- SSE4.2 (×1): not an answer: SSE4.2 is an extension name, not a single instruction mnemonic.
+- SSE5A (×1): not an answer: SSE5A is an AMD extension name, not an Intel SDM instruction mnemonic.
+- STOREALL [ l ] (×1): not an answer: STOREALL is an undocumented 80286 opcode absent from the Intel SDM.
+- STR r/m16 (×1): the model's name 'STR' is already in the bank: STR (Store Task Register) is a documented x86 system instruction in the Intel SDM.
+- Sandy Bridge (×1): not an answer: Sandy Bridge is a CPU microarchitecture, not an instruction.
+- Sapphire Rapids (×1): not an answer: Sapphire Rapids is a CPU codename, not an instruction.
+- Security (×1): not an answer: Security is a generic term, not an instruction mnemonic.
+- Shadow stack (×1): not an answer: Shadow stack is a CET feature, not an instruction.
+- Shift (×1): not an answer: Shift is a generic operation category, not a mnemonic; the instructions are SHL, SHR, and SAR.
+- Shift Arithmetically (×1): not an answer: This is a description of SAR, not its mnemonic.
+- Sierra Forest (×1): not an answer: Sierra Forest is a CPU codename, not an instruction.
+- Skylake (×1): not an answer: Skylake is a CPU microarchitecture, not an instruction.
+- Startups (×1): not an answer: Startups is not a computing instruction.
+- System Management Mode (×1): not an answer: System Management Mode is a CPU operating mode; the related instruction is RSM.
+- TEST r/m8,imm8 (×1): the model's name 'TEST' is already in the bank: TEST is a standard x86 instruction in the Intel SDM, here given with an operand form.
+- TLB (×1): not an answer: TLB (translation lookaside buffer) is a hardware cache, not an instruction.
+- TLBSYNC (×1): not an answer: TLBSYNC is not in the Intel SDM; it belongs to other architectures or AMD's INVLPGB extension.
+- TSX Subset (×1): not an answer: TSX is a transactional memory feature set, not an instruction mnemonic.
+- TZCNT r64,r/m64 (×1): the model's name 'TZCNT' is already in the bank: TZCNT (count trailing zeros) is a BMI1 x86-64 instruction in the Intel SDM.
+- Task State Segment (×1): not an answer: Task State Segment is a data structure, not an instruction.
+- Tiger Lake (×1): not an answer: Tiger Lake is a CPU codename, not an instruction.
+- Time Stamp Counter (×1): not an answer: The Time Stamp Counter is a register; the related instructions are RDTSC and RDTSCP.
+- Topics (×1): not an answer: Topics is not a computing instruction.
+- Training (×1): not an answer: Training is not a computing instruction.
+- Transactional memory (×1): not an answer: A concept, not a mnemonic.
+- Tremont (×1): not an answer: An Intel CPU microarchitecture, not an instruction.
+- Turbo Assembler (×1): not an answer: A Borland assembler product, not an instruction.
+- Two's complement (×1): not an answer: A number representation, not an instruction.
+- Two-argument arctangent (×1): not an answer: A description of a function; the x87 instruction is FPATAN, not this phrase.
+- Type (×1): not an answer: Not an instruction mnemonic.
+- UD0 (×1): **to the Inbox** as UD0 (heisenbug): Documented undefined-instruction opcode in Intel's SDM.
+- UD1 (×1): **to the Inbox** as UD1 (heisenbug): Documented undefined-instruction opcode in Intel's SDM.
+- UD2 (×1): **to the Inbox** as UD2 (npe): Documented undefined-instruction opcode in Intel's SDM, widely known.
+- UDB (×1): not an answer: Not an instruction in Intel's SDM.
+- UDW (×1): not an answer: Not an instruction in Intel's SDM.
+- UMC Green CPU (×1): not an answer: A CPU product, not an instruction.
+- UMOV r,r/m (×1): not an answer: Undocumented non-SDM opcode, not a listed Intel instruction.
+- UMOV r/m (×1): not an answer: Undocumented non-SDM opcode, not a listed Intel instruction.
+- UMOV r16/32 (×1): not an answer: Undocumented non-SDM opcode, not a listed Intel instruction.
+- Unknown mnemonic (×1): not an answer: Not an instruction name.
+- VERR r/m16 (×1): the model's name 'VERR' is already in the bank: System instruction documented in Intel's SDM.
+- VERW r/m16 (×1): the model's name 'VERW' is already in the bank: System instruction documented in Intel's SDM.
+- VIA Technologies (×1): not an answer: A company, not an instruction.
+- WRSSD m32,r32 (×1): the model's name 'WRSSD' is already in the bank: CET instruction documented in Intel's SDM.
+- WRSSQ m64,r64 (×1): the model's name 'WRSSQ' is already in the bank: CET instruction documented in Intel's SDM.
+- WRUSSD m32,r32 (×1): the model's name 'WRUSSD' is already in the bank: CET instruction documented in Intel's SDM.
+- WinChip (×1): not an answer: An IDT CPU line, not an instruction.
+- X86 Instructions (×1): not an answer: A general category, not a specific mnemonic.
+- XABORT imm8 (×1): the model's name 'XABORT' is already in the bank: TSX instruction documented in Intel's SDM.
+- XADD r/m,r8 (×1): the model's name 'XADD' is already in the bank: XADD is a real x86 instruction in Intel's SDM that exchanges and adds operands, with the LOCK-prefixed form used for atomic fetch-and-add.
+- XBTS reg,r/m (×1): not an answer: XBTS was an undocumented, removed 386-era instruction and is not listed in Intel's SDM.
+- XOP (×1): not an answer: XOP is an AMD instruction set extension, not an Intel SDM mnemonic.
+- XRSTOR mem XRSTOR64 mem (×1): the model's name 'XRSTOR' is already in the bank: XRSTOR is a real SDM instruction restoring extended processor state, and XRSTOR64 is its 64-bit form.
+- XSAVE Extension (×1): not an answer: This names a feature or extension area rather than a single instruction mnemonic.
+- Xeon (×1): not an answer: Xeon is an Intel processor line, not an instruction.
+- Yonah (×1): not an answer: Yonah is an Intel microarchitecture codename, not an instruction.
+- ZXPAUSE (×1): not an answer: I am unsure this is a real SDM instruction mnemonic, so I am not accepting it.
+- Zero flag (×1): not an answer: The zero flag is a status bit in EFLAGS, not an instruction.
+- Zhaoxin (×1): not an answer: Zhaoxin is a Chinese x86 CPU vendor, not an instruction.
+- eXchange and ADD (×1): the model's name 'XADD' is already in the bank: This is the expansion of the XADD mnemonic, which is a real SDM instruction.
+- executable (×1): not an answer: An executable is a file type, not an instruction.
+- fetch-and-add (×1): not an answer: Fetch-and-add is a general concept, not a specific x86 mnemonic, though XADD implements it.
+- logical NOT (×1): the model's name 'NOT' is already in the bank: This describes the operation of the real x86 NOT instruction, which inverts all bits of its operand.
+- mP6 (×1): not an answer: mP6 is a Pentium Pro-era design name, not an instruction.
+- microprocessors (×1): not an answer: This is a general category of chip, not an instruction.
+- packed BCD (×1): not an answer: Packed BCD is a data format, not an instruction mnemonic.
+- qNaN (×1): not an answer: A quiet NaN is a floating-point value class, not an instruction.
+- registers (×1): not an answer: Registers are storage locations, not instructions.
+- sandpile.org (×1): not an answer: This is a website about x86, not an instruction.
+- sign-extension (×1): not an answer: Sign-extension is a general operation concept, not a single instruction mnemonic.
+- spinlock (×1): not an answer: A spinlock is a synchronization concept, not an instruction.
+- undocumented (×1): not an answer: This is an adjective, not an instruction.
+- x86 Assembly (×1): not an answer: This names a programming language, not a single instruction.

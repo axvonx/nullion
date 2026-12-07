@@ -5,3 +5,195 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - Ant colony optimization | Swarm intelligence Ant colony optimization (suggested: leak) — General metaheuristic, not a named graph algorithm with graph input and property output.
+
+## 2026-12-07
+
+- Ant colony optimization (suggested: npe) — Metaheuristic, input not a graph and not a graph-property algorithm.
+- Average neighbor degree (suggested: leak) — A graph measure, not a named algorithm.
+- Beam search (suggested: leak) — General search heuristic, input not a graph specifically.
+- Bottleneck traveling salesman problem (suggested: heisenbug) — A problem, not a named algorithm.
+- Chinese postman problem | CPP (suggested: race) — A problem, not a named algorithm.
+- Boundary expansion | Cuts boundary_expansion (suggested: heisenbug) — A cut metric, not an algorithm.
+- Day–Stout–Warren algorithm | DSW (suggested: leak) — Rebalances binary search trees, not a graph input algorithm.
+- Euclidean Steiner tree (suggested: race) — A geometric problem, not a named graph algorithm.
+- Euclidean minimum spanning tree (suggested: race) — Geometric problem with point-set input, not a graph.
+- Euclidean traveling salesman problem (suggested: leak) — A problem, not a named algorithm.
+- GraphCenter (suggested: heisenbug) — A Mathematica function name, not an algorithm.
+- Knight's tour (suggested: leak) — Knight's tour is a problem, not a named graph algorithm; Warnsdorff's rule is the algorithm.
+- Minimum spanning tree | MST (suggested: npe) — Minimum spanning tree is a problem; named algorithms are Kruskal, Prim.
+- NetworkX is_matching | Matching is_matching (suggested: heisenbug) — A NetworkX function name, software, not a named algorithm.
+- Maximal independent set (suggested: race) — Maximal independent set is a problem, not a named algorithm.
+- Maximal matching (suggested: race) — Maximal matching is a problem/concept, not a named algorithm.
+- Maximum flow (suggested: npe) — Maximum flow is a problem; named algorithms exist separately.
+- Sethi-Ullman algorithm (suggested: leak) — Sethi-Ullman works on expression trees for register allocation, not general graphs.
+- Steiner tree (suggested: race) — Steiner tree is a problem, not a named algorithm.
+- Steiner minimum tree (suggested: race) — Steiner minimum tree is a problem, not a named algorithm.
+- Strongly connected components (suggested: npe) — Problem name; named algorithms are Tarjan's and Kosaraju's.
+- Traveling salesman problem | TSP (suggested: npe) — Traveling salesman problem is a problem, excluded by scope.
+- Transitive closure (suggested: npe) — Transitive closure is a problem/property, not a named algorithm.
+- Transitive reduction (suggested: race) — Transitive reduction is a problem, not a named algorithm.
+- Vertex cover (suggested: leak) — Vertex cover is a problem, not a named algorithm.
+- Vitality (suggested: race) — Vitality is a centrality measure, a software function name.
+- Weak connectivity (suggested: leak) — Weak connectivity is a property, not a named algorithm.
+- Widest path problem (suggested: leak) — Widest path problem is a problem, not a named algorithm.
+- Wiener index (suggested: race) — Wiener index is a graph invariant, not an algorithm.
+- All simple paths (suggested: race) — Describes a problem/function, not a named algorithm.
+- all_simple_edge_paths (suggested: heisenbug) — NetworkX function name, not a named algorithm.
+- Assignment problem (suggested: race) — A problem, not a named algorithm; Hungarian algorithm solves it.
+- average clustering (suggested: leak) — Metric function, not a named algorithm.
+- bipartite matching (suggested: npe) — Problem description; Hopcroft-Karp is the named algorithm.
+- Chordal graph maximal cliques | chordal_graph_cliques (suggested: heisenbug) — Library function, descriptive, not a named algorithm.
+- Chordal graph treewidth (suggested: heisenbug) — Library function, descriptive, not a named algorithm.
+- Chordless cycles enumeration | chordless_cycles (suggested: race) — Library function name, descriptive, not a named algorithm.
+- Closeness vitality (suggested: race) — Centrality measure function, not a named algorithm.
+- Soundarajan-Hopcroft common neighbours | cn_soundarajan_hopcroft (suggested: heisenbug) — Link-prediction similarity measure, not a graph algorithm answer.
+- Communicability | communicability_exp (suggested: heisenbug) — Measure, not a named algorithm.
+- Connected components (suggested: npe) — Generic problem; named algorithms like Tarjan's SCC cover it.
+- could_be_isomorphic (suggested: race) — Library function; isomorphism heuristic check, not named algorithm.
+- DAG longest path (suggested: leak) — Library function name, descriptive.
+- DAG longest path length (suggested: heisenbug) — Library function name, descriptive.
+- DAG to branching (suggested: heisenbug) — Library function name, descriptive.
+- Asteroidal triple finding | find_asteroidal_triple (suggested: heisenbug) — Library function name, descriptive.
+- Threshold subgraph finding | find_threshold_graph (suggested: heisenbug) — Library function name, descriptive.
+- generalized degree (suggested: heisenbug) — Measure function, not a named algorithm.
+- global efficiency (suggested: leak) — Metric, not a named algorithm.
+- Hamiltonian path (suggested: npe) — Problem, not a named algorithm; out of scope.
+- harmonic diameter (suggested: heisenbug) — Metric function, not a named algorithm.
+- Eulerian path check | has_eulerian_path (suggested: leak) — Library predicate function, not a named algorithm.
+- Distance-regular graph check | is_distance_regular (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Dominating set check | is_dominating_set (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Maximal matching check | is_maximal_matching (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Minimal d-separator check | is_minimal_d_separator (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Perfect graph recognition | is_perfect_graph (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Perfect matching check | is_perfect_matching (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Strong connectivity check | is_strongly_connected (suggested: race) — Library predicate, not a named algorithm.
+- Threshold graph recognition | is_threshold_graph (suggested: heisenbug) — Library predicate, not a named algorithm.
+- Burt's constraint | local_constraint (suggested: heisenbug) — Burt's constraint is a network measure, not an algorithm.
+- Maximum flow problem (suggested: npe) — A problem, not a named algorithm.
+- Minimum Steiner tree (suggested: leak) — Steiner tree is a problem, not a named algorithm.
+- Multi-commodity flow (suggested: race) — A problem, not a named algorithm.
+- node_clique_number (suggested: heisenbug) — Library function name for a graph metric.
+- normalized_cut_size (suggested: heisenbug) — Library function computing a metric, not a named algorithm.
+- number_of_cliques (suggested: heisenbug) — Library function name, not a named algorithm.
+- number_of_isolates (suggested: race) — Library function name, not a named algorithm.
+- Preferential attachment (suggested: race) — Generative model / link score, not a named graph algorithm.
+- resistance distance (suggested: race) — A distance measure, not an algorithm.
+- rich-club coefficient (suggested: race) — A metric, not an algorithm.
+- square clustering (suggested: race) — A clustering metric, not a named algorithm.
+- Tree broadcast center (suggested: heisenbug) — Library function on trees, not a named algorithm.
+- Tree broadcast time (suggested: heisenbug) — Library function on trees, not a named algorithm.
+- Alpha Skip Search algorithm (suggested: heisenbug) — String-matching algorithm, not a graph algorithm.
+- MBB (suggested: heisenbug) — MBB is minimum bounding box, not a graph algorithm.
+- Manning Criteria (suggested: heisenbug) — Manning criteria are a medical diagnostic criteria, not an algorithm.
+
+## 2026-12-07
+
+- is_at_free | Asteroidal is_at_free (suggested: heisenbug) — NetworkX function name for asteroidal triple-free test, not a named algorithm.
+- is_eulerian | Eulerian is_eulerian (suggested: heisenbug) — NetworkX function name for Eulerian test, not named algorithm.
+- Clarke and Wright savings algorithm | Vehicle routing problem Clarke and Wright Saving algorithm (suggested: race) — Vehicle routing heuristic; input is not a graph algorithm per scope.
+- WACA clustering algorithm (suggested: heisenbug) — Clustering algorithm for data, not graph input.
+- Assortativity | Assortativity Assortativity (suggested: race) — Assortativity is a graph measure/property, not a named algorithm.
+- Average degree connectivity (suggested: heisenbug) — A graph measure, not a named algorithm.
+- B k tree (suggested: heisenbug) — B^k tree is a data structure; out of scope.
+- BD-tree (suggested: heisenbug) — BD-tree is a spatial data structure.
+- Cone algorithm (suggested: womm) — Cone algorithm is a data mining/clustering algorithm, not a graph algorithm.
+- Cuts (suggested: womm) — Generic section title, not an algorithm.
+- D-adjacent (suggested: womm) — D-adjacent is a definition of a graph term, not an algorithm.
+- D-tree (suggested: womm) — D-tree is a data structure.
+- DegreesOf2Neighborhood (suggested: heisenbug) — Combinatorica function name, not a named algorithm.
+- Directed Acyclic Graphs ancestors (suggested: heisenbug) — Section/function heading about ancestors, not a named algorithm.
+- Graph center | Distance Measures center (suggested: race) — Graph center is a graph property, not an algorithm.
+- Distance-regular graph test | Distance-Regular Graphs is_distance_regular (suggested: heisenbug) — A property test, not a named algorithm.
+- ESC algorithm (suggested: heisenbug) — ESC algorithm is not a graph algorithm; wrong namesake.
+- GBD-tree (suggested: heisenbug) — GBD-tree is a data structure.
+- flow_hierarchy | Hierarchy flow_hierarchy (suggested: race) — Flow hierarchy is a graph measure, not a named algorithm.
+- Maximal Shift (suggested: heisenbug) — Maximal Shift is a string-matching algorithm, not a graph algorithm.
+- NoPerfectMatchingGraph (suggested: race) — NoPerfectMatchingGraph constructs a specific example graph; not an algorithm.
+- Quantum walk (suggested: heisenbug) — Quantum walk is a general process model, not a named graph algorithm.
+- Quasitriangulation (suggested: heisenbug) — Quasitriangulation is a geometric construction, not a graph algorithm.
+- SelfComplementaryQ (suggested: heisenbug) — SelfComplementaryQ is a predicate function name, not an algorithm.
+- Smith algorithm (suggested: heisenbug) — DADS Smith algorithm is string matching, not graph.
+- Trophic (suggested: race) — Trophic is a vague module label, not an algorithm name.
+- Viterbi search (suggested: npe) — Viterbi search operates on trellis/HMM, namesake of Viterbi algorithm; not a graph algorithm per scope.
+- All triads (suggested: heisenbug) — all_triads is a function name that enumerates triads, not an algorithm.
+- Antichain (suggested: leak) — Antichain is a poset concept, not an algorithm.
+- Antichains (suggested: leak) — Generates antichains of a poset; a concept, not a named graph algorithm
+- Bottleneck traveling salesman (suggested: race) — A problem, not a named algorithm
+- candidate consistency testing (suggested: heisenbug) — Constraint-solving technique, not a graph algorithm
+- cell tree (suggested: heisenbug) — A data structure
+- center (suggested: leak) — Graph property, not a named algorithm
+- Clique (suggested: leak) — A concept/subgraph, not an algorithm
+- Clique problem (suggested: leak) — A problem, not a named algorithm
+- Communicability (suggested: race) — A graph measure, not a named algorithm
+- Complete to chordal graph (suggested: race) — NetworkX function name, not a named algorithm
+- Maximum concurrent flow | concurrent flow (suggested: race) — A problem, not a named algorithm
+- cut (suggested: race) — A concept, not an algorithm
+- dedensify (suggested: heisenbug) — NetworkX function name for graph compression, not a standard named algorithm
+- Dominating set (suggested: leak) — A concept/problem, not a named algorithm
+- Eccentricity (suggested: race) — A graph property, not an algorithm
+- Edge boundary (suggested: heisenbug) — A graph concept/function, not a named algorithm
+- eulerize (suggested: race) — NetworkX function name, not a named algorithm
+- fast_could_be_isomorphic (suggested: heisenbug) — NetworkX function name, a quick isomorphism check
+- faster_could_be_isomorphic (suggested: heisenbug) — NetworkX function name, a quick isomorphism check
+- find_cycle (suggested: leak) — NetworkX function name, generic
+- find_minimal_d_separator (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- finite state machine minimization (suggested: race) — Automaton minimization, not a graph-input algorithm under scope
+- graph coloring (suggested: off-by-one) — A problem, excluded by scope
+- graph drawing (suggested: race) — A field, not an algorithm
+- graph partitioning | graph partition (suggested: leak) — A problem, not a named algorithm
+- Gutman index (suggested: heisenbug) — A graph index, not a named algorithm
+- hard split (suggested: off-by-one) — Obscure NIST term, not a named graph algorithm
+- has_bridges (suggested: leak) — NetworkX predicate function name
+- hsadelta (suggested: heisenbug) — NIST entry for a string/delta algorithm, not a graph algorithm
+- In-order traversal | infix traversal (suggested: npe) — Tree traversal order, not a named graph algorithm
+- Integer multi-commodity flow (suggested: race) — A problem, not a named algorithm
+- is_aperiodic (suggested: race) — NetworkX predicate function name
+- is_chordal (suggested: race) — NetworkX predicate function name, not a named algorithm
+- is_d_separator (suggested: heisenbug) — NetworkX predicate function, not a named algorithm
+- is_directed_acyclic_graph (suggested: leak) — NetworkX function name, not a named algorithm
+- is_edge_cover (suggested: race) — NetworkX predicate function, not a named algorithm
+- is_isolate (suggested: race) — NetworkX predicate function, not a named algorithm
+- is_k_regular (suggested: race) — NetworkX predicate function, not a named algorithm
+- is_kl_connected (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- is_matching (suggested: race) — NetworkX predicate function, not a named algorithm
+- is_reachable (suggested: heisenbug) — NetworkX tournament function, not a named algorithm
+- is_regular (suggested: race) — NetworkX predicate function, not a named algorithm
+- is_semieulerian (suggested: heisenbug) — NetworkX predicate function, not a named algorithm
+- is_simple_path (suggested: heisenbug) — NetworkX predicate function, not a named algorithm
+- is_tournament (suggested: heisenbug) — NetworkX predicate function, not a named algorithm
+- is_triad (suggested: heisenbug) — NetworkX predicate function, not a named algorithm
+- isolates (suggested: race) — NetworkX function name, not a named algorithm
+- k-coloring (suggested: leak) — Graph colouring problem without named algorithm; out of scope
+- k_crust (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- k-factor (suggested: heisenbug) — NetworkX function name; a problem, not a named algorithm
+- local_bridges (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- Connected components | maximally connected component (suggested: npe) — Generic concept; named algorithms like Tarjan's are separate answers
+- maximum clique (suggested: race) — Generic problem name, no named algorithm
+- maximum flow (suggested: leak) — Generic problem name; named algorithms are Dinic, Ford-Fulkerson etc.
+- maximum-cardinality matching (suggested: race) — Generic problem name, not a named algorithm
+- minimum cut (suggested: leak) — Generic problem name; named algorithms like Stoer-Wagner exist separately
+- Network flow (suggested: npe) — Problem class, not a named algorithm
+- node boundary (suggested: leak) — NetworkX function name, not a named algorithm
+- node expansion (suggested: leak) — NetworkX function name, not a named algorithm
+- non-randomness (suggested: heisenbug) — NetworkX function name, a measure not a named algorithm
+- number of walks (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- optimize_graph_edit_distance (suggested: heisenbug) — NetworkX function name, not a named algorithm
+- path cover (suggested: race) — Problem concept, not a named algorithm
+- perfect matching | perfect match (suggested: race) — Concept, not a named algorithm
+- random walk (suggested: npe) — Generic stochastic process, not a named graph algorithm.
+- Reachability (suggested: off-by-one) — A problem/property, not a named algorithm.
+- S-metric (suggested: heisenbug) — A graph metric, not an algorithm.
+- shadow heap (suggested: heisenbug) — Data structure, excluded by scope.
+- shadow merge (suggested: heisenbug) — Merge technique for heaps/lists, not a graph algorithm.
+- spanning tree (suggested: npe) — A structure/concept, not a named algorithm.
+- spectral envelope (suggested: race) — Signal processing concept, not a graph algorithm.
+- Stable matching problem (suggested: leak) — A problem; the algorithm is Gale-Shapley, and input isn't a graph per se.
+- stack tree (suggested: heisenbug) — Data structure, not a graph algorithm.
+- star encoding (suggested: heisenbug) — Text compression preprocessing, not a graph algorithm.
+- strsrch (suggested: heisenbug) — String search routine, not a graph algorithm.
+- Traveling salesman problem (suggested: npe) — Problem without a named algorithm; out of scope.
+- Travelling salesman problem (suggested: npe) — Problem without a named algorithm; out of scope.
+- triad_type (suggested: heisenbug) — Function classifying triads, not a named algorithm.
+- tripartition (suggested: heisenbug) — Data structure/concept, not a graph algorithm.
+- Vertex coloring (suggested: npe) — Problem without a named algorithm; graph colouring is out of scope.
+- Vertex cover (suggested: npe) — Problem without a named algorithm; out of scope.

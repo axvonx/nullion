@@ -1,0 +1,1397 @@
+# Missed-guess triage: gpu-microarchitecture.md (2026-12-07)
+
+## gpu-microarchitecture · Name a GPU microarchitecture
+
+- NV1 (×1): **in the Inbox only: still rejected in play until promoted**
+- NV2 (×1): **in the Inbox only: still rejected in play until promoted**
+- NV2A (×1): **in the Inbox only: still rejected in play until promoted**
+- RIVA 128 (×1): **in the Inbox only: still rejected in play until promoted**
+- RIVA TNT (×1): **in the Inbox only: still rejected in play until promoted**
+- * The GeForce FX series runs vertex shaders in an array (×1): not an answer: Page text, not a GPU architecture name.
+- /drm/amdgpu [ l ] (×1): not an answer: Kernel driver path, not an architecture.
+- /drm/radeon [ l ] (×1): not an answer: Kernel driver path, not an architecture.
+- 384:24:8 6 CU (×1): not an answer: Hardware specification figures, not a name.
+- 3D GI (×1): not an answer: Fragment that does not name a GPU architecture.
+- 3D Rage (×1): **to the Inbox** as 3D Rage (leak): ATI 3D Rage is a named GPU family.
+- 3D graphics card (×1): not an answer: Generic term, not a named architecture.
+- 3D graphics with Direct AGP (×1): not an answer: Page text, not a GPU architecture name.
+- 3dfx Interactive (×1): not an answer: Company name, not an architecture.
+- 640:40:16 10 CU (×1): not an answer: Hardware specification figures, not a name.
+- 800M (×1): **to the Inbox** (judge unsure) as GeForce 800M (heisenbug): Mobile GeForce series name; unclear whether it counts as an architecture or family.
+- 810-DC100 (×1): **to the Inbox** (judge unsure) as Intel 810-DC100 (heisenbug): Intel i810 chipset graphics variant; unclear if it counts as an architecture.
+- 810E 810E2 (×1): **to the Inbox** (judge unsure) as Intel 810E (heisenbug): Intel i810 chipset graphics variants; unclear if they count as an architecture.
+- 810M to 845M lack NVENC support (×1): not an answer: Page text, not a GPU architecture name.
+- 855GM 855GME (×1): **to the Inbox** (judge unsure) as Intel 855GM (heisenbug): Intel 855 chipset graphics variants; unclear if they count as an architecture.
+- 915G (×1): **to the Inbox** (judge unsure) as Intel 915G (heisenbug): Intel 915 chipset graphics variant; unclear if it counts as an architecture.
+- 915GL (×1): **to the Inbox** (judge unsure) as Intel 915GL (heisenbug): Intel 915 chipset graphics variant; unclear if it counts as an architecture.
+- 915GV (×1): **to the Inbox** (judge unsure) as Intel 915GV (heisenbug): Intel 915 chipset graphics variant; unclear if it counts as an architecture.
+- 920M to 940M lack NVENC support (×1): not an answer: Page text, not a GPU architecture name.
+- 945G (×1): **to the Inbox** (judge unsure) as Intel 945G (heisenbug): Intel 945 chipset graphics variant; unclear if it counts as an architecture.
+- 945GC (×1): **to the Inbox** (judge unsure) as Intel 945GC (heisenbug): Intel 945 chipset graphics variant; unclear if it counts as an architecture.
+- A10 GPU accelerator (×1): not an answer: NVIDIA product model, not an architecture or codename.
+- A100 GPU accelerator (×1): not an answer: NVIDIA product model, not an architecture or codename.
+- A16 GPU accelerator (×1): not an answer: NVIDIA product model, not an architecture or codename.
+- A2 GPU accelerator (×1): not an answer: NVIDIA product model, not an architecture or codename.
+- A30 GPU accelerator (×1): not an answer: NVIDIA A30 is a real accelerator product, but a SKU rather than a named architecture.
+- A30M (×1): **to the Inbox** (judge unsure) as A30M (heisenbug): Not recognised as a named GPU architecture or product.
+- A310 (×1): not an answer: Intel Arc A310 is a real GPU model on the Alchemist microarchitecture, not an architecture itself.
+- A350M (×1): not an answer: Intel Arc A350M is a real mobile GPU model, not an architecture.
+- A370M (×1): not an answer: Intel Arc A370M is a real mobile GPU model, not an architecture.
+- A380 (×1): not an answer: Intel Arc A380 is a real GPU model, not an architecture.
+- A40 (×1): not an answer: NVIDIA A40 is a real GPU product, not an architecture.
+- A40 GPU accelerator (×1): not an answer: NVIDIA A40 is a real accelerator product, not an architecture.
+- A50 (×1): **to the Inbox** (judge unsure) as A50 (heisenbug): Not recognised as a named GPU architecture or product.
+- A530M (×1): not an answer: Intel Arc A530M is a real mobile GPU model, not an architecture.
+- A550M (×1): not an answer: Intel Arc A550M is a real mobile GPU model, not an architecture.
+- A570M (×1): not an answer: Intel Arc A570M is a real mobile GPU model, not an architecture.
+- A580 (×1): not an answer: Intel Arc A580 is a real GPU model, not an architecture.
+- A60 (×1): **to the Inbox** (judge unsure) as A60 (heisenbug): Not recognised as a named GPU architecture or product.
+- A60M (×1): **to the Inbox** (judge unsure) as A60M (heisenbug): Not recognised as a named GPU architecture or product.
+- A730M (×1): not an answer: Intel Arc A730M is a real mobile GPU model, not an architecture.
+- A750 (×1): not an answer: Intel Arc A750 is a real GPU model, not an architecture.
+- A770 16GB (×1): not an answer: Intel Arc A770 16GB is a real GPU model, not an architecture.
+- A770 8GB (×1): not an answer: Intel Arc A770 8GB is a real GPU model, not an architecture.
+- A770M (×1): not an answer: Intel Arc A770M is a real mobile GPU model, not an architecture.
+- AGP 4x (×1): not an answer: AGP is a bus interface standard, not a GPU architecture.
+- AGP 8x (×1): not an answer: AGP is a bus interface standard, not a GPU architecture.
+- AGP Pro (×1): not an answer: AGP Pro is a bus slot standard, not a GPU architecture.
+- AIMM (×1): **to the Inbox** (judge unsure) as AIMM (heisenbug): Not recognised as a named GPU architecture.
+- AMD APP SDK (×1): not an answer: AMD APP SDK is a software development kit, not a GPU architecture.
+- AMD Eyefinity introduced (×1): not an answer: Eyefinity is a multi-display technology, and the phrase is a fragment, not a GPU architecture.
+- AMD Instinct MI350X [ 688 ] [ 689 ] [ 690 ] (×1): not an answer: This is a product model with citation markers, not an architecture name.
+- AMD Instinct accelerators (×1): not an answer: This is a product line, not a microarchitecture.
+- AMD Radeon RX 5000 series § Mobile (×1): not an answer: This is product-series page text, not a microarchitecture.
+- AMD Radeon RX 6000 series § Mobile (×1): not an answer: This is product-series page text, not a microarchitecture.
+- AMD Radeon RX 7000 series § Mobile (×1): not an answer: This is product-series page text, not a microarchitecture.
+- API (×1): not an answer: An API is a programming interface, not a GPU architecture.
+- AVC (×1): not an answer: AVC is a video codec standard, not a GPU architecture.
+- Adobe Creative Suite 4 (×1): not an answer: This is a software suite, not a GPU architecture.
+- Alessandro Volta (×1): not an answer: This is a person's name, not a GPU architecture.
+- All GF core models support OpenCL 1.1 & CUDA 2.1 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All GK core models support OpenCL 3.0 & Vulkan 1.2.175 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All GK100 core models support CUDA 3.0 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All GK200 core models support CUDA 3.5 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All GeForce2 non-MX models support OpenGL 1.5 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models are built on the Samsung 8LPP process (×1): not an answer: This is a page-text sentence about a fabrication process, not an architecture name.
+- All models are built on the TSMC 4N process (×1): not an answer: This is a page-text sentence about a fabrication process, not an architecture name.
+- All models do not support double-precision FP (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models feature 3D Blu-ray Disc acceleration (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models feature VLIW5 (×1): not an answer: This is a page-text sentence; VLIW5 is a design style, not a named architecture.
+- All models feature the UNB/MC Bus interface (×1): not an answer: This is a page-text sentence about a bus interface, not an architecture name.
+- All models lack double-precision FP (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models support Direct3D 7.0 and OpenGL 1.2 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models support Direct3D 7.0 and OpenGL 1.3 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models support Direct3D 8.1 and OpenGL 1.4 (×1): not an answer: This is a page-text sentence, not an architecture name.
+- All models support Direct3D 9.0b and OpenGL 2.0 (×1): not an answer: Spec-table page text, not a GPU architecture name.
+- All models use a PCIe ×16 interface (×1): not an answer: Spec-table page text about a bus interface, not an architecture.
+- All models use an AGP 8x interface (×1): not an answer: Spec-table page text about a bus interface, not an architecture.
+- All non-mGPU models support OpenCL 1.1 (×1): not an answer: Spec-table page text about API support, not an architecture.
+- André-Marie Ampère (×1): not an answer: A 19th-century physicist, not a GPU architecture.
+- Apr 18 (×1): not an answer: A date, not a GPU architecture.
+- April 1 (×1): not an answer: A date, not a GPU architecture.
+- April 2 (×1): not an answer: A date, not a GPU architecture.
+- April 4 (×1): not an answer: A date, not a GPU architecture.
+- Arc 3 (×1): not an answer: An Intel Arc product tier label, not a microarchitecture.
+- Arc 5 (×1): not an answer: An Intel Arc product tier label, not a microarchitecture.
+- Arc 7 (×1): not an answer: An Intel Arc product tier label, not a microarchitecture.
+- Arc Pro (×1): not an answer: An Intel product line name, not a microarchitecture.
+- Arctic Islands / Polaris (×1): **to the Inbox** as Polaris (Arctic Islands) (npe): AMD's GCN 4 generation, codenamed Polaris and marketed as Arctic Islands.
+- Atom E3827 Atom E3845 (×1): not an answer: Intel Atom CPU SKUs, not a GPU architecture.
+- Atom Z3680D Atom Z3740D Atom Z3770D (×1): not an answer: Intel Atom CPU SKUs, not a GPU architecture.
+- Atom Z3740 Atom Z3770 (×1): not an answer: Intel Atom CPU SKUs, not a GPU architecture.
+- Atom Z3745 Atom Z3775 Atom Z3795 (×1): not an answer: Intel Atom CPU SKUs, not a GPU architecture.
+- Atom Z3745D Atom Z3775D (×1): not an answer: Intel Atom CPU SKUs, not a GPU architecture.
+- Atom x5-E8000 Celeron N3000 Celeron N3050 (×1): not an answer: Intel Atom and Celeron CPU SKUs, not a GPU architecture.
+- Autodesk AutoCAD (×1): not an answer: A CAD software product, not a GPU architecture.
+- Aya Neo (×1): not an answer: A handheld gaming device brand, not a GPU architecture.
+- B100 GPU accelerator [ 752 ] (×1): not an answer: Nvidia product name with a scraped citation marker, not an architecture.
+- B200 GPU accelerator [ 753 ] (×1): not an answer: Nvidia product name with a scraped citation marker, not an architecture.
+- B300 GPU accelerator [ 754 ] (×1): not an answer: Nvidia product name with a scraped citation marker, not an architecture.
+- B50 (×1): not an answer: Intel Arc Pro B50 is a product model number, not a microarchitecture name.
+- B570 (×1): not an answer: Intel Arc B570 is a product SKU, not a microarchitecture name.
+- B580 (×1): not an answer: Intel Arc B580 is a product SKU, not a microarchitecture name.
+- B60 (×1): not an answer: Intel Arc Pro B60 is a product model, not a microarchitecture name.
+- B65 (×1): not an answer: Intel Arc Pro B65 is a product model, not a microarchitecture name.
+- B65 [ 84 ] (×1): not an answer: Wikipedia citation artifact attached to a product model.
+- B70 (×1): not an answer: A product model number, not a microarchitecture name.
+- Based on the Radeon 9200 (×1): not an answer: Descriptive page text about a product, not an architecture name.
+- Based on the Radeon X300 (×1): not an answer: Descriptive page text about a product, not an architecture name.
+- Battlemage based [ edit ] Desktop [ edit ] v (×1): not an answer: Scraped page text with edit markers, not a name.
+- Branding and Model [ 77 ] (×1): not an answer: Scraped section heading with citation marker.
+- Branding and Model [ 78 ] (×1): not an answer: Scraped section heading with citation marker.
+- Branding and Model [ 79 ] (×1): not an answer: Scraped section heading with citation marker.
+- Branding and Model [ 80 ] (×1): not an answer: Scraped section heading with citation marker.
+- Branding and Model [ 81 ] (×1): not an answer: Scraped section heading with citation marker.
+- Bright Computing (×1): not an answer: A company name (cluster management software), not a GPU architecture.
+- C1060 GPU Computing Module [ f ] (×1): not an answer: Tesla product name with citation marker, not a microarchitecture.
+- C2050 GPU Computing Module [ 700 ] (×1): not an answer: Tesla product name with citation marker, not a microarchitecture.
+- C2070 GPU Computing Module [ 700 ] (×1): not an answer: Tesla product name with citation marker, not a microarchitecture.
+- C2075 GPU Computing Module [ 702 ] (×1): not an answer: Tesla product name with citation marker, not a microarchitecture.
+- C870 GPU Computing Module [ e ] (×1): not an answer: Tesla product name with citation marker, not a microarchitecture.
+- CE (×1): not an answer: Too vague to be a GPU architecture name.
+- CUDA (×1): not an answer: A parallel computing platform and API, not a GPU microarchitecture.
+- Can access CPU's cache (×1): not an answer: A feature description, not an architecture name.
+- Celeron 29xxU Pentium 35xxU (×1): not an answer: CPU product families, not GPU architectures.
+- Celeron 29xxY Pentium 35xxY (×1): not an answer: These are Intel CPU model-number patterns, not GPU microarchitectures.
+- Celeron 3215U Celeron 3765U Pentium 3825U (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron 6305 Pentium Gold 7505 Core i3-1115G4 Core i3-1125G4 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron 7305 Pentium 8505 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron G3930 Celeron G3950 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron G3930E Celeron G3930T (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron J1800 Celeron J1850 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron J1900 Pentium J2850 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron J3060 Celeron J3160 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron J4105 Celeron J4125 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron N2810 Celeron N2815 Celeron N2820 Celeron N2910 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron N2830 Pentium N3510 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron N2930 Celeron N2940 Pentium N3520 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron N3010 Celeron N3060 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Celeron N4100 Celeron N4120 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Cherryview Braswell (×1): not an answer: These are Intel CPU/SoC platform codenames, not GPU microarchitectures.
+- Chris Malachowsky (×1): not an answer: This is a person (an Nvidia co-founder), not a GPU architecture.
+- Codec used to encode the video (×1): not an answer: This is a description, not a GPU architecture.
+- Comparison of Intel processors (×1): not an answer: This is a page title, not a GPU architecture.
+- Comparison of Nvidia nForce chipsets (×1): not an answer: This is a page title, not a GPU architecture.
+- Compute Capability (×1): not an answer: This is Nvidia's versioning concept, not a named GPU architecture.
+- Computer chipsets (×1): not an answer: This is a generic category, not a named GPU architecture.
+- Console components (×1): not an answer: This is a generic category, not a named GPU architecture.
+- Core Config [ c ] (×1): not an answer: This is page text, not a GPU architecture.
+- Core M-5Y51 Core M-5Y71 (×1): not an answer: These are Intel CPU models, not GPU microarchitectures.
+- Core config [ c ] (×1): not an answer: Not a GPU architecture; it reads as a config placeholder.
+- Core i3-3120M Core i5-3210M (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-3217U Core i5-3317U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-3229Y Core i5-3339Y Core i5-3439Y (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-4130T Core i3-4150T Core i3-4160T Core i3-4170T (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-4330T Core i5-4570T (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-5010U Core i3-5020U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-6100E Core i3-6102E Core i5-6300HQ Core i5-6440HQ (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-6100TE Core i5-6500TE Core i7-6700TE Core i7-6700T (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-6100U Core i5-6200U Core i5-6300U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-7101TE Core i3-7101E (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i3-8300 Core i3-8350K (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-1030G7 Core i5-1030NG7 (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-11320H Core i7-1185G7 Core i7-11370H Core i7-11375H (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-1135G7 Core i5-11300H Core i5-1145G7 (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4200M Core i5-4200H Core i7-47xxMQ Core i7-4702HQ (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4288U Core i7-4558U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4300U Core i7-4500U Core i7-4600U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4350U Core i7-4550U Core i7-4650U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4400E Core i7-4700EQ (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4430 Core i5-4430S Core i5-4440 Core i5-4440S (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-4670R Core i7-4770R (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-5200U Core i5-5300U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-5287U Core i7-5557U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-5350U Core i7-5550U Core i7-5650U (×1): not an answer: Intel CPU model numbers, not a GPU microarchitecture.
+- Core i5-5675C Core i5-5675R (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-6287U Core i7-6567U (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-6440EQ Core i5-6442EQ Core i7-6820EQ Core i7-6822EQ (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-6500T Core i5-6600T Core i7-6700 (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-6685R Core i7-6785R (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-7Y54 Core i5-7Y57 Core m3-8300Y (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8250U Core i5-8350U (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8400H Core i7-8750H (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8400T Core i5-8400 Core i5+8400 (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8500B Core i7-8850H Core i7-9750H Core i7-9850H (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8500T Core i5-8500 Core i5+8500 (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i5-8600T Core i5-8600 Core i5-8600K Core i5-9600K (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-1060G7 Core i7-1060NG7 (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-1160G7 Core i7-1180G7 (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-1195G7 Core i7-11390H (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-3520M Core i7-3xx7U Core i7-3xxxQM Core i7-3920XM (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-4770K Core i7-4790K (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-4xxxM Core i7-4800MQ Core i7-4900MQ (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-5500U Core i7-5600U (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-5750HQ Core i7-5850HQ (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-5775C Core i7-5775R (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-6500U Core i7-6600U (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-6560U Core i7-6650U Core i7-6660U (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-6700HQ Core i7-6820HK Core i7-6820HQ Core i7-6920HQ (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-7700HQ Core i7-7820HK Core i7-7820HQ Core i7-7920HQ (×1): not an answer: Intel CPU model numbers, not a named GPU architecture.
+- Core i7-7Y75 Core m3-8500Y (×1): not an answer: Intel CPU model numbers, not a GPU architecture.
+- Core i7-8550U Core i7-8650U (×1): not an answer: Intel CPU model numbers, not a GPU architecture.
+- Core i7-8559U Core i7-8569U (×1): not an answer: Intel CPU model numbers, not a GPU architecture.
+- Core i7-8700B Core i9-8950HK (×1): not an answer: Intel CPU model numbers, not a GPU architecture.
+- Core i7-8705G Core i7-8706G Core i7-8709G Core i7-8809G (×1): not an answer: Intel CPU SKUs with integrated graphics, not a GPU architecture.
+- Core m5-6Y54 Core m5-6Y57 (×1): not an answer: Intel CPU model numbers, not a GPU architecture.
+- Cumulus Networks (×1): not an answer: A networking software company, not a GPU architecture.
+- D870 Deskside Computer [ e ] (×1): not an answer: Page text or a product label, not a GPU architecture.
+- DG1 (×1): **to the Inbox** as DG1 (race): Intel's DG1 discrete GPU, based on the Xe-LP (Gen12) microarchitecture.
+- DGX (×1): not an answer: An NVIDIA systems product line, not a GPU architecture.
+- DLSS 3 (×1): not an answer: An NVIDIA upscaling technology, not a GPU architecture.
+- DLSS 4 (×1): not an answer: An NVIDIA upscaling technology, not a GPU architecture.
+- DP 1.4a (×1): not an answer: A DisplayPort specification version, not a GPU architecture.
+- DVMT (×1): not an answer: Intel's Dynamic Video Memory Technology, a memory-allocation scheme rather than a GPU architecture.
+- Daniel Gabriel Fahrenheit (×1): not an answer: A person, not a GPU architecture.
+- Data Center GPU Max 1100 (×1): not an answer: A product SKU name, not a GPU architecture; the underlying architecture is Xe-HPC.
+- Data Center GPU Max 1350 (×1): not an answer: A product SKU name, not a GPU architecture; the underlying architecture is Xe-HPC.
+- Data Center GPU Max 1550 (×1): not an answer: A product SKU name, not a GPU architecture; the underlying architecture is Xe-HPC.
+- Discrete graphics (×1): not an answer: A generic category, not a named architecture.
+- Discrete graphics Clustering (×1): not an answer: A generic phrase, not a named architecture.
+- Display resolution (×1): not an answer: A display property, not a GPU architecture.
+- Double Precision (×1): not an answer: A numeric format concept, not a GPU architecture.
+- Double precision (×1): not an answer: A numeric format concept, not a GPU architecture.
+- EU (×1): not an answer: Intel's execution unit, a component within an architecture rather than an architecture itself.
+- Embedded GPUs as part of AMD's Lynx platform APUs (×1): not an answer: Descriptive page text, not a named GPU architecture.
+- External graphics (×1): not an answer: A generic concept (external GPU enclosures), not a named GPU architecture.
+- External links [ edit ] TechPowerUp! GPU Database (×1): not an answer: Scraped Wikipedia page text, not an architecture name.
+- Extreme Graphics (×1): **to the Inbox** as Intel Extreme Graphics (race): Intel's named integrated GPU family (i810/i815 era), a family name in the sense the prompt accepts.
+- Extreme Graphics 2 (×1): **to the Inbox** as Intel Extreme Graphics 2 (race): Intel's named integrated GPU family (i845G/i865 era), a successor to Extreme Graphics.
+- FL (×1): not an answer: Too short and ambiguous to be a known named GPU architecture.
+- FLOPS (×1): not an answer: A performance unit, not an architecture.
+- FP16 (×1): not an answer: A numeric precision format, not an architecture.
+- FP32 (×1): not an answer: A numeric precision format, not an architecture.
+- FP64 (×1): not an answer: A numeric precision format, not an architecture.
+- FX (×1): **to the Inbox** as GeForce FX (leak): NVIDIA's GeForce FX family (NV30 era, Rankine architecture), often shortened to FX.
+- Fabrication CMOS (×1): not an answer: A chip manufacturing process, not an architecture.
+- Fillrate Pixel/s (×1): not an answer: A performance metric, not an architecture.
+- FireMV 2200 PCIe [ 335 ] (×1): not an answer: A product name with a citation marker from page text, not an architecture.
+- FireMV 2400 PCIe [ 339 ] (×1): not an answer: A product name with a citation marker from page text, not an architecture.
+- FirePro 2450 Multi-View [ 342 ] (×1): not an answer: A product name with a citation marker from page text, not an architecture.
+- FirePro 2460 Multi-View [ 343 ] [ 344 ] (×1): not an answer: A product name with citation markers from page text, not an architecture.
+- Fixed pixel pipeline (×1): not an answer: A rendering design concept, not a named architecture.
+- G31 (×1): not an answer: An Intel chipset (G31 Express), not a GPU microarchitecture.
+- G33 (×1): not an answer: An Intel chipset (G33 Express), not a GPU microarchitecture.
+- G43 (×1): not an answer: An Intel chipset (G43 Express), not a GPU microarchitecture.
+- G92-168-B1 (×1): **to the Inbox** (judge unsure) as G92-168-B1 (heisenbug): A part-specific identifier for an NVIDIA G92 chip; the codename may be accepted, so a reviewer should decide.
+- G92-428-B1 (×1): **to the Inbox** (judge unsure) as G92-428-B1 (heisenbug): A part-specific identifier for an NVIDIA G92 chip; the codename may be accepted, so a reviewer should decide.
+- GB (×1): not an answer: Too short and ambiguous to be a named GPU architecture.
+- GDDR6 (×1): not an answer: A memory standard, not a GPU architecture.
+- GDDR7 VRAM (×1): not an answer: A memory standard, not a GPU architecture.
+- GF104-300-KB-A1 (×1): not an answer: A Fermi chip die number with a stepping and SKU suffix, not a microarchitecture name.
+- GF104-325-A1 (×1): not an answer: A Fermi chip die number with a stepping suffix, not a microarchitecture name.
+- GF108-400-A1 (×1): not an answer: A Fermi chip die number with a stepping suffix, not a microarchitecture name.
+- GK110-301-B1 (×1): not an answer: A Kepler chip die number with a stepping suffix, not a microarchitecture name.
+- GLE960 (×1): **to the Inbox** (judge unsure) as GLE960 (heisenbug): I do not recognise this as a named GPU architecture or family, so it goes to review.
+- GM45 (×1): not an answer: An Intel chipset codename that pairs with GMA graphics; it names the chipset, not the GPU architecture.
+- GM47 (×1): not an answer: An Intel chipset codename, not a GPU microarchitecture or graphics family.
+- GM965 (×1): not an answer: An Intel chipset codename (965 Express family), not a GPU microarchitecture.
+- GMA (×1): **to the Inbox** as GMA (leak): Intel's Graphics Media Accelerator is a named integrated GPU family.
+- GMA 3000 (×1): **to the Inbox** as GMA 3000 (race): Intel GMA 3000 is a named integrated GPU in the 945G-era family.
+- GMA 3100 (×1): **to the Inbox** as GMA 3100 (race): Intel GMA 3100 is a named integrated GPU from the 945/965-era family.
+- GMA 3150 (×1): **to the Inbox** as GMA 3150 (race): Intel GMA 3150 is the integrated GPU in Intel Atom N270-era chipsets.
+- GMA 3600 (×1): **to the Inbox** as GMA 3600 (race): Intel GMA 3600 is a named integrated GPU in Intel Atom-based platforms.
+- GMA 3650 (×1): **to the Inbox** as GMA 3650 (race): Intel GMA 3650 is a named integrated GPU in Cedar Trail Atom platforms.
+- GMA 4500 (×1): **to the Inbox** as GMA 4500 (leak): Intel GMA 4500 is a named integrated GPU in the G45/GM45 chipset generation.
+- GMA 4500MHD (×1): **to the Inbox** as GMA 4500MHD (race): Intel GMA 4500MHD is a named mobile integrated GPU in the GMA 4500 family.
+- GMA 500 (×1): **to the Inbox** as GMA 500 (race): Intel GMA 500 is a named integrated GPU, PowerVR-based, from the Poulsbo platform.
+- GMA 600 (×1): **to the Inbox** as GMA 600 (race): Intel GMA 600 is a named PowerVR-based integrated GPU in Atom platforms.
+- GMA 900 (×1): **to the Inbox** as GMA 900 (leak): Intel GMA 900 is a named integrated GPU from the i915 chipset generation.
+- GMA 950 (×1): **to the Inbox** as GMA 950 (leak): Intel GMA 950 is a named integrated GPU from the i945 chipset generation.
+- GMA X3000 (×1): **to the Inbox** as GMA X3000 (leak): Intel GMA X3000 is a named integrated GPU in the G965 chipset generation.
+- GMA X3100 (×1): **to the Inbox** as GMA X3100 (leak): Intel GMA X3100 is a named integrated GPU in the GM965 chipset generation.
+- GMA X3500 (×1): **to the Inbox** as GMA X3500 (race): Intel GMA X3500 is a named integrated GPU in the G35 chipset generation.
+- GMA X4500 (×1): **to the Inbox** as GMA X4500 (leak): Intel GMA X4500 is a named integrated GPU in the G45 chipset generation.
+- GMA X4500HD (×1): **to the Inbox** as GMA X4500HD (race): Intel GMA X4500HD is a named integrated GPU in the G45 chipset generation.
+- GME965 (×1): not an answer: A chipset name (GM965/GME965 Express), not a GPU microarchitecture.
+- GP (×1): not an answer: A bare chip-code prefix, not a named architecture on its own.
+- GP108-650-A1 (×1): not an answer: A specific chip part number, not an architecture.
+- GPGPU (×1): not an answer: A general computing paradigm, not a named GPU architecture.
+- GPU (×1): not an answer: A generic term for the device class, not a named architecture.
+- GPU SG-18M (×1): **to the Inbox** (judge unsure) as GPU SG-18M (heisenbug): I do not recognise this name, so it is referred for review.
+- GPU die (×1): not an answer: A physical chip component, not a named architecture.
+- GPU microarchitectures (×1): not an answer: A generic plural category, not a named architecture.
+- GRID K1 [ 694 ] (×1): not an answer: A specific NVIDIA GRID product model, not an architecture.
+- GRID K2 [ 695 ] (×1): not an answer: A specific NVIDIA GRID product model, not an architecture.
+- GRID K340 (×1): not an answer: A specific NVIDIA GRID product model, not an architecture.
+- GRID K520 (×1): not an answer: A specific NVIDIA GRID product model, not an architecture.
+- GS40 (×1): **to the Inbox** (judge unsure) as GS40 (heisenbug): I do not recognise this name, so it is referred for review.
+- GS45 (×1): not an answer: An Intel chipset name (GS45 Express), not a GPU microarchitecture.
+- GT (×1): not an answer: A graphics tier designation, not a named architecture on its own.
+- GeForce 10 series (×1): not an answer: A consumer product line, not a named architecture.
+- GeForce 100 series (×1): not an answer: A consumer product line, not a named architecture.
+- GeForce 16 series (×1): not an answer: A consumer product line, not a named architecture.
+- GeForce 2 series (×1): not an answer: A consumer product line, not a named architecture.
+- GeForce 200 series (×1): not an answer: A consumer product line, not a named architecture.
+- GeForce 205 OEM [ 226 ] (×1): not an answer: A specific product model, not an architecture.
+- GeForce 210 OEM [ 230 ] (×1): not an answer: A specific product model, not an architecture.
+- GeForce 210 PCI [ 227 ] (×1): not an answer: A specific product model, not an architecture.
+- GeForce 210 Rev. 2 [ 229 ] (×1): not an answer: A specific product model, not an architecture.
+- GeForce 210 [ 228 ] (×1): not an answer: A specific product model, not an architecture.
+- GeForce 3 series (×1): **to the Inbox** as GeForce 3 (leak): NVIDIA's GeForce 3 family, built on the NV20 (Kelvin) architecture.
+- GeForce 300 series (×1): **to the Inbox** as GeForce 300 (race): NVIDIA's GeForce 300 series, a rebranded family of Tesla-based GPUs.
+- GeForce 310 [ 255 ] (×1): not an answer: A single GPU product model, not a named architecture or family; the bracketed number is citation residue.
+- GeForce 315 [ 256 ] [ 257 ] [ 258 ] (×1): not an answer: A single GPU product model, not an architecture or family; the bracketed numbers are citation residue.
+- GeForce 4 series (×1): **to the Inbox** as GeForce 4 (leak): NVIDIA's GeForce 4 family, based on the NV2x (Kelvin) line.
+- GeForce 400 series (×1): **to the Inbox** as GeForce 400 (leak): NVIDIA's GeForce 400 series, the Fermi-based family.
+- GeForce 405 [ 265 ] [ 266 ] [ 267 ] (×1): not an answer: A single GPU product model, not an architecture or family; the bracketed numbers are citation residue.
+- GeForce 500 series (×1): **to the Inbox** as GeForce 500 (race): NVIDIA's GeForce 500 series, a Fermi-based refresh family.
+- GeForce 505 OEM [ 292 ] [ 293 ] (×1): not an answer: An OEM product model, not an architecture or family; the bracketed numbers are citation residue.
+- GeForce 510 OEM [ 294 ] (×1): not an answer: An OEM product model, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6 series (×1): **to the Inbox** as GeForce 6 (leak): NVIDIA's GeForce 6 family, based on the NV4x (Curie) architecture.
+- GeForce 600 series (×1): **to the Inbox** as GeForce 600 (leak): NVIDIA's GeForce 600 series, the Kepler-based family.
+- GeForce 605 OEM [ 318 ] (×1): not an answer: An OEM product model, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 + nForce 400 [ 57 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 + nForce 405 [ 58 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 + nForce 410 [ 59 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 + nForce 420 [ 60 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 + nForce 430 [ 61 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6100 [ 56 ] (×1): not an answer: A single integrated GPU product model, not an architecture or family; the bracketed number is citation residue.
+- GeForce 610M [ 493 ] (×1): not an answer: A mobile GPU product model, not an architecture or family; the bracketed number is citation residue.
+- GeForce 615 OEM [ 324 ] (×1): not an answer: An OEM product model, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6150 + nForce 430 [ 64 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6150 LE + nForce 430 [ 63 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6150 SE + nForce 430 [ 62 ] (×1): not an answer: An integrated chipset product combination, not an architecture or family; the bracketed number is citation residue.
+- GeForce 6200 AGP [ 73 ] [ 74 ] [ 75 ] (×1): not an answer: A single GPU product model, not an architecture or family; the bracketed numbers are citation residue.
+- GeForce 6200 LE 512 [ 68 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 LE [ 66 ] [ 67 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 LE [ 69 ] [ 70 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 PCI [ 71 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 SE TurboCache [ 65 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 TurboCache [ 72 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 X2 [ 77 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6200 [ 76 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6500 [ 78 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6600 GT Dual [ 86 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6600 GT [ 84 ] [ 85 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6600 LE [ 80 ] [ 81 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6600 VE [ 79 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6600 [ 82 ] [ 83 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6610 XL [ 87 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6700 XL [ 88 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 GS [ 100 ] [ 101 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 GT AGP [ 102 ] [ 103 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 GT Dual [ 106 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 GT [ 105 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 GTO [ 99 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 LE AGP [ 90 ] [ 91 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 Ultra AGP [ 107 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 Ultra [ 109 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 XE [ 89 ] (×1): not an answer: A specific card SKU from the GeForce 6 line, not a microarchitecture; the family is NV4x (Curie).
+- GeForce 6800 XT [ 92 ] [ 93 ] [ 94 ] [ 95 ] (×1): not an answer: A product SKU of the NV40 (Curie) family, not a microarchitecture name.
+- GeForce 6800 [ 96 ] [ 97 ] [ 98 ] (×1): not an answer: A product SKU of the NV40 (Curie) family, not a microarchitecture name.
+- GeForce 7 series (×1): **to the Inbox** as GeForce 7 series (npe): NVIDIA's G7x family of the Curie era, accepted as a named family.
+- GeForce 700 series (×1): not an answer: A product line that spans several architectures (Fermi and Kepler), not a single family.
+- GeForce 7025 + nForce 630a [ 110 ] [ 111 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7050 + nForce 610i [ 114 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7050 + nForce 620i [ 115 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7050 + nForce 630i [ d ] [ 116 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7050 PV + nForce 630a [ c ] [ 113 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7050 SE + nForce 630a [ 112 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7100 + nForce 630i [ 117 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7100 GS [ 119 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7150 + nForce 630i [ 118 ] (×1): not an answer: A chipset bundle of a motherboard IGP and a SKU, not a microarchitecture.
+- GeForce 7200 GS [ 120 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 GS [ 124 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 GT AGP [ 125 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 GT Mac Edition [ 128 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 GT [ 126 ] [ 127 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 LE [ 122 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7300 SE [ 121 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7350 LE [ 123 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7500 LE [ 129 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7600 GS AGP [ 131 ] [ 132 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7600 GS [ 133 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7600 GT AGP [ 135 ] (×1): not an answer: A product SKU, not a microarchitecture name.
+- GeForce 7600 GT Mac Edition [ 137 ] [ 138 ] (×1): not an answer: A retail graphics card variant, not a named GPU microarchitecture; the underlying architecture is G73 (Curie).
+- GeForce 7600 GT [ 136 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G73 (Curie).
+- GeForce 7600 LE [ 130 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G73 (Curie).
+- GeForce 7650 GS [ 134 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G73 (Curie).
+- GeForce 7800 GS AGP (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GS AGP [ 139 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GS+ AGP (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GS+ AGP [ 140 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GT Dual [ 146 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GT [ 145 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GTX 512 [ 148 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7800 GTX [ 147 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G70 (Curie).
+- GeForce 7900 GS AGP [ 149 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7900 GS [ 150 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7900 GT [ 151 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7900 GTO [ 152 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7900 GTX [ 153 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7900 GX2 [ 154 ] (×1): not an answer: A dual-GPU graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7950 GT AGP [ 155 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7950 GT [ 156 ] (×1): not an answer: A graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 7950 GX2 [ 157 ] (×1): not an answer: A dual-GPU graphics card product model, not an architecture; the underlying architecture is G71 (Curie).
+- GeForce 8 series (×1): not an answer: A marketing product line, not an architecture; the underlying architecture is Tesla (G80).
+- GeForce 800M series (×1): not an answer: A mobile product line name, not an architecture; the 800M parts are Kepler or Maxwell based.
+- GeForce 8100 + nForce 720a [ 158 ] (×1): not an answer: A chipset product, not a named GPU architecture.
+- GeForce 8200 [ 159 ] (×1): not an answer: A chipset or integrated graphics product model, not an architecture; the underlying architecture is Tesla.
+- GeForce 8200M G [ 487 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 820M [ 508 ] (×1): not an answer: A specific GeForce 800M-series product SKU, not a GPU microarchitecture.
+- GeForce 825M [ 510 ] (×1): not an answer: A specific GeForce 800M-series product SKU, not a GPU microarchitecture.
+- GeForce 8300 GS [ 161 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8300 [ 160 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 830M [ 511 ] (×1): not an answer: A specific GeForce 800M-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 GS PCI Rev.2 [ 164 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 GS PCI [ 163 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 GS Rev. 2 [ 167 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 GS Rev. 3 [ 168 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 GS [ 166 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 SE [ 165 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400 [ 162 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8400M GS (×1): not an answer: A specific GeForce 8-series mobile product SKU, not a GPU microarchitecture.
+- GeForce 8400M GT (×1): not an answer: A specific GeForce 8-series mobile product SKU, not a GPU microarchitecture.
+- GeForce 840M [ 512 ] (×1): not an answer: A specific GeForce 800M-series product SKU, not a GPU microarchitecture.
+- GeForce 845M [ 513 ] [ 514 ] (×1): not an answer: A specific GeForce 800M-series product SKU, not a GPU microarchitecture.
+- GeForce 8500 GT [ 169 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600 GS [ 170 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600 GT Mac Edition [ 172 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600 GT [ 171 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600 GTS Mac Edition [ 174 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600 GTS [ 173 ] (×1): not an answer: A specific GeForce 8-series product SKU, not a GPU microarchitecture.
+- GeForce 8600M GS (×1): not an answer: A specific GeForce 8-series mobile product SKU, not a GPU microarchitecture.
+- GeForce 8600M GT (×1): not an answer: A specific GeForce 8-series mobile product SKU, not a GPU microarchitecture.
+- GeForce 8700M GT (×1): not an answer: A specific mobile graphics card model, not a named GPU architecture; its underlying architecture is Tesla.
+- GeForce 8800 GS [ 175 ] (×1): not an answer: A specific graphics card model, not an architecture; the architecture is Tesla.
+- GeForce 8800 GT Mac Edition [ 177 ] (×1): not an answer: A Mac-branded variant of a specific graphics card, not an architecture.
+- GeForce 8800 GT [ 176 ] (×1): not an answer: A specific graphics card model, not an architecture; the architecture is Tesla.
+- GeForce 8800 GTS 320 [ 178 ] (×1): not an answer: A specific graphics card model with 320 MB memory, not an architecture.
+- GeForce 8800 GTS 512 [ 181 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 8800 GTS 640 [ 179 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 8800 GTS Core 112 [ 180 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 8800 GTX [ 182 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 8800 Ultra [ 183 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 8800M GTS (×1): not an answer: A specific mobile graphics card model, not an architecture.
+- GeForce 8800M GTX (×1): not an answer: A specific mobile graphics card model, not an architecture.
+- GeForce 9 series (×1): not an answer: A marketing product line spanning several GPUs, not a named architecture; its chips are mainly Tesla-based.
+- GeForce 900 series (×1): not an answer: A marketing product line whose cards use the Maxwell architecture, but the series name is not itself an architecture.
+- GeForce 9100 [ 184 ] (×1): not an answer: A specific integrated graphics product, not an architecture.
+- GeForce 9100M G mGPU (×1): not an answer: A specific integrated chipset GPU product, not an architecture.
+- GeForce 9200 [ 185 ] (×1): not an answer: A specific graphics product, not an architecture.
+- GeForce 9200M GS (×1): not an answer: A specific mobile graphics card model, not an architecture.
+- GeForce 9300 + nForce 730i [ 187 ] (×1): not an answer: A specific chipset product combining a GPU with a motherboard chipset, not an architecture.
+- GeForce 9300 GE [ 191 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 9300 GS Rev. 2 [ 193 ] (×1): not an answer: A specific revision of a graphics card model, not an architecture.
+- GeForce 9300 GS [ 192 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 9300 SE [ 190 ] (×1): not an answer: A specific graphics card model, not an architecture.
+- GeForce 9300M GS (×1): not an answer: A specific mobile graphics card model, not an architecture.
+- GeForce 9400 GT PCI [ 195 ] (×1): not an answer: A specific graphics card model in a PCI variant, not an architecture.
+- GeForce 9400 GT Rev. 2 [ 197 ] (×1): not an answer: A GeForce 9400 GT board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9400 GT Rev. 3 [ 198 ] (×1): not an answer: A GeForce 9400 GT board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9400 GT [ 196 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9400 [ 188 ] (×1): not an answer: A GeForce product line name, not a microarchitecture (the family is Tesla).
+- GeForce 9500 GS Rev. 2 [ 200 ] (×1): not an answer: A GeForce 9500 GS board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9500 GS [ 199 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9500 GT Mac Edition [ 204 ] (×1): not an answer: A GeForce 9500 GT special edition, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9500 GT Rev. 2 [ 202 ] (×1): not an answer: A GeForce 9500 GT board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9500 GT Rev. 3 [ 203 ] (×1): not an answer: A GeForce 9500 GT board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9500 GT [ 201 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9500M GS (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600 GS [ 205 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600 GSO 512 [ 207 ] (×1): not an answer: A GeForce product SKU with a memory variant, not a microarchitecture name (the family is Tesla).
+- GeForce 9600 GSO [ 206 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600 GT Green Edition [ 208 ] (×1): not an answer: A GeForce 9600 GT special edition, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9600 GT Mac Edition [ 211 ] (×1): not an answer: A GeForce 9600 GT special edition, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9600 GT Rev. 2 [ 210 ] (×1): not an answer: A GeForce 9600 GT board revision, a product SKU rather than a microarchitecture (the family is Tesla).
+- GeForce 9600 GT [ 209 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600 GTX [ 212 ] (×1): not an answer: A GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600M GS (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9600M GT (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9650M GS (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9650M GT (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9700M GT (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9700M GTS (×1): not an answer: A mobile GeForce product SKU, not a microarchitecture name (the family is Tesla).
+- GeForce 9800 GT Rebrand [ 215 ] (×1): not an answer: A specific graphics card model variant, not a GPU architecture.
+- GeForce 9800 GT [ 213 ] [ 214 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce 9800 GTX [ 216 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce 9800 GTX+ [ 217 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce 9800 GX2 [ 218 ] (×1): not an answer: A specific dual-GPU graphics card model, not a GPU architecture.
+- GeForce 9800M GS (×1): not an answer: A specific mobile graphics card model, not a GPU architecture.
+- GeForce 9800M GT (×1): not an answer: A specific mobile graphics card model, not a GPU architecture.
+- GeForce 9800M GTS (×1): not an answer: A specific mobile graphics card model, not a GPU architecture.
+- GeForce 9800M GTX (×1): not an answer: A specific mobile graphics card model, not a GPU architecture.
+- GeForce FX 5100 [ 25 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5200 LE [ 26 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5200 Rev. 2 [ 30 ] (×1): not an answer: A specific graphics card revision, not a GPU architecture.
+- GeForce FX 5200 Ultra Mac Edition [ 31 ] (×1): not an answer: A specific graphics card variant, not a GPU architecture.
+- GeForce FX 5200 Ultra [ 32 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5200 [ 27 ] [ 28 ] [ 29 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5500 [ 34 ] [ 35 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5600 Ultra [ 39 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5600 XT [ 36 ] [ 37 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5600 [ 38 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5700 EP [ 43 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5700 Engineering Sample</span>"}]]}'>E.S. [ 44 ] (×1): not an answer: Engineering sample of a specific graphics card model, not a GPU architecture; the text is page markup.
+- GeForce FX 5700 LE [ 41 ] [ 42 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5700 Ultra [ 46 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5700 VE [ 40 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5700 [ 45 ] (×1): not an answer: A specific graphics card model, not a GPU architecture.
+- GeForce FX 5800 Ultra [ 49 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5800 [ 48 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5900 Ultra [ 54 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5900 XT [ 51 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5900 ZT [ 50 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5900 [ 52 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX 5950 Ultra [ 55 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce FX Go 5100 * (×1): not an answer: A specific mobile graphics chip model, not a GPU microarchitecture.
+- GeForce FX Go 5500 * (×1): not an answer: A specific mobile graphics chip model, not a GPU microarchitecture.
+- GeForce FX Go 5600 * (×1): not an answer: A specific mobile graphics chip model, not a GPU microarchitecture.
+- GeForce FX Go 5650 * (×1): not an answer: A specific mobile graphics chip model, not a GPU microarchitecture.
+- GeForce FX Go 5700 * (×1): not an answer: A specific mobile graphics chip model, not a GPU microarchitecture.
+- GeForce FX series (×1): **to the Inbox** as GeForce FX series (leak): GeForce FX is a named GPU family (NV3x, codename Rankine), accepted as a family name.
+- GeForce G 100 OEM [ 219 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce G210 OEM Rev. 2 [ 232 ] (×1): not an answer: An OEM graphics card revision, not a GPU microarchitecture.
+- GeForce G210 OEM [ 231 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 1010 OEM [ 396 ] [ 397 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 120 Mac Edition [ 221 ] (×1): not an answer: A specific graphics card edition, not a GPU microarchitecture.
+- GeForce GT 120 OEM [ 220 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 130 Mac Edition [ 223 ] (×1): not an answer: A specific graphics card edition, not a GPU microarchitecture.
+- GeForce GT 130 OEM [ 222 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 140 OEM [ 224 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 220 OEM [ 235 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 220 [ 233 ] [ 234 ] (×1): not an answer: A specific graphics card model, not a GPU microarchitecture.
+- GeForce GT 230 OEM [ 237 ] (×1): not an answer: An OEM graphics card model, not a GPU microarchitecture.
+- GeForce GT 230 [ 236 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 240 [ 238 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 320 [ 259 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 330 [ 260 ] [ 261 ] [ 262 ] [ 263 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 340 [ 264 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 415 OEM [ 268 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 420 OEM [ 269 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 430 OEM [ 272 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 430 [ 270 ] [ 271 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 440 Mac Edition [ 274 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 440 OEM [ 275 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 440 [ 273 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 520 OEM [ 298 ] [ 299 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 520 [ 295 ] [ 296 ] [ 297 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 520MX (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 530 OEM [ 300 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 545 OEM [ 302 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 545 [ 301 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 610 OEM [ 322 ] [ 323 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 610 [ 319 ] [ 320 ] [ 321 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 620 OEM [ 326 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 620 [ 325 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 620M [ 494 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 625 OEM [ 327 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 630 OEM [ 330 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or family.
+- GeForce GT 630 Rev. 2 [ 329 ] (×1): not an answer: A product SKU with a revision tag, not a named GPU microarchitecture or codename.
+- GeForce GT 630 [ 328 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 630M [ 494 ] [ 495 ] [ 496 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 635 OEM [ 331 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 635M [ 494 ] [ 497 ] [ 498 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 640 OEM Rebrand [ 335 ] (×1): not an answer: An OEM rebrand product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 640 OEM [ 334 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 640 Rev. 2 [ 333 ] (×1): not an answer: A product SKU with a revision tag, not a named GPU microarchitecture or codename.
+- GeForce GT 640 [ 332 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 640M LE [ 494 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 640M [ 494 ] [ 499 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 645 OEM [ 336 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 650M [ 494 ] [ 500 ] [ 501 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 705 OEM [ 352 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 710 OEM [ 353 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 710 [ 354 ] [ 355 ] [ 356 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 720 OEM [ 357 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 720 [ 358 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 730 OEM [ 359 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 730 [ 360 ] [ 361 ] [ 362 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 740 OEM [ 363 ] [ 364 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 740 [ 365 ] (×1): not an answer: A product SKU, not a named GPU microarchitecture or codename.
+- GeForce GT 755M [ 507 ] (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GTS 150 OEM [ 225 ] (×1): not an answer: An OEM product SKU, not a named GPU microarchitecture or codename.
+- GeForce GTS 150M (×1): not an answer: A mobile product SKU, not a named GPU microarchitecture or codename.
+- GeForce GTS 160M (×1): not an answer: A GeForce laptop product name, not a GPU microarchitecture.
+- GeForce GTS 240 OEM [ 239 ] (×1): not an answer: A product SKU with a Wikipedia citation marker pasted in, so it is page text.
+- GeForce GTS 250 [ 240 ] [ 241 ] (×1): not an answer: A product SKU with citation markers pasted in, so it is page text.
+- GeForce GTS 250M (×1): not an answer: A GeForce laptop product name, not a GPU microarchitecture.
+- GeForce GTS 260M (×1): not an answer: A GeForce laptop product name, not a GPU microarchitecture.
+- GeForce GTS 350M (×1): not an answer: A GeForce laptop product name, not a GPU microarchitecture.
+- GeForce GTS 360M (×1): not an answer: A GeForce laptop product name, not a GPU microarchitecture.
+- GeForce GTS 450 OEM [ 277 ] [ 278 ] (×1): not an answer: A product SKU with citation markers pasted in, so it is page text.
+- GeForce GTS 450 Rev. 2 [ 279 ] (×1): not an answer: A product revision with a citation marker pasted in, so it is page text.
+- GeForce GTS 450 Rev. 3 [ 280 ] (×1): not an answer: A product revision with a citation marker pasted in, so it is page text.
+- GeForce GTS 450 [ 276 ] (×1): not an answer: A product SKU with a citation marker pasted in, so it is page text.
+- GeForce GTX 1050 (×1): not an answer: A GeForce product name; its architecture is Pascal, but the product itself is not a microarchitecture.
+- GeForce GTX 1050 Ti (×1): not an answer: A GeForce product name; its architecture is Pascal, but the product itself is not a microarchitecture.
+- GeForce GTX 1050 Ti [ 403 ] (×1): not an answer: A product SKU with a citation marker pasted in, so it is page text.
+- GeForce GTX 1060 (×1): not an answer: A GeForce product name; its architecture is Pascal, but the product itself is not a microarchitecture.
+- GeForce GTX 1060 6 GB GDDR5X [ 408 ] (×1): not an answer: A product variant with a citation marker pasted in, so it is page text.
+- GeForce GTX 1060 6 GB [ 407 ] (×1): not an answer: A product variant with a citation marker pasted in, so it is page text.
+- GeForce GTX 1060 Max-Q (×1): not an answer: A laptop product variant, not a GPU microarchitecture.
+- GeForce GTX 1060 OEM [ 406 ] (×1): not an answer: A product SKU with a citation marker pasted in, so it is page text.
+- GeForce GTX 1060 Rev. 2 (×1): not an answer: A product revision, not a GPU microarchitecture.
+- GeForce GTX 1070 (×1): not an answer: A GeForce product name; its architecture is Pascal, but the product itself is not a microarchitecture.
+- GeForce GTX 1070 GDDR5X [ 412 ] (×1): not an answer: A product variant with a citation marker pasted in, so it is page text.
+- GeForce GTX 1070 Max-Q (×1): not an answer: A laptop product variant, not a GPU microarchitecture.
+- GeForce GTX 1070 Ti [ 413 ] (×1): not an answer: A product SKU with a citation marker pasted in, so it is page text.
+- GeForce GTX 1070 [ 411 ] (×1): not an answer: A product SKU with a citation marker pasted in, so it is page text.
+- GeForce GTX 1080 (×1): not an answer: A GeForce product model, not a microarchitecture; the GTX 1080 uses the Pascal architecture.
+- GeForce GTX 1080 Max-Q (×1): not an answer: A laptop product variant name, not a microarchitecture; the underlying architecture is Pascal.
+- GeForce GTX 1080 Ti [ 416 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Pascal.
+- GeForce GTX 1630 [ 421 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1650 (×1): not an answer: A GeForce product model, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1650 Max-Q (×1): not an answer: A laptop product variant name, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1650 Super [ 426 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1650 Ti (×1): not an answer: A GeForce laptop product model, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1650 Ti Max-Q (×1): not an answer: A laptop product variant name, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 (×1): not an answer: A GeForce product model, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 Super [ 428 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 Ti (×1): not an answer: A GeForce product model, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 Ti Max-Q (×1): not an answer: A laptop product variant name, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 Ti [ 429 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 1660 [ 427 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Turing.
+- GeForce GTX 260 Core 216 Rev. 2 [ 245 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 260 Core 216 [ 244 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 260 OEM [ 246 ] (×1): not an answer: A GeForce OEM product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 260 Rev. 2 [ 243 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 260 [ 242 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 260M (×1): not an answer: A GeForce mobile product model, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 275 PhysX Edition [ 248 ] [ a ] (×1): not an answer: A GeForce product edition with citation markers, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 275 [ 247 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 280 [ 249 ] (×1): not an answer: A GeForce product model with a citation marker, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 280M (×1): not an answer: A GeForce mobile product model, not a microarchitecture; the underlying architecture is Tesla.
+- GeForce GTX 285 Mac Edition [ 251 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Tesla (GT200) microarchitecture.
+- GeForce GTX 285 X2 [ 252 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Tesla (GT200) microarchitecture.
+- GeForce GTX 285 [ 250 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Tesla (GT200) microarchitecture.
+- GeForce GTX 285M (×1): not an answer: A mobile product SKU, not an architecture; its chip belongs to the Tesla (GT200) microarchitecture.
+- GeForce GTX 295 Single PCB [ 254 ] (×1): not an answer: A product SKU, not an architecture; its chips belong to the Tesla (GT200) microarchitecture.
+- GeForce GTX 295 [ 253 ] (×1): not an answer: A product SKU, not an architecture; its chips belong to the Tesla (GT200) microarchitecture.
+- GeForce GTX 460 OEM [ 285 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460 SE V2 [ 282 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460 SE [ 281 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460 V2 [ 286 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460 X2 [ 288 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460 [ 283 ] [ 284 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 460M (×1): not an answer: A mobile product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 465 [ 289 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 470 [ 290 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 470M (×1): not an answer: A mobile product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 480 [ 291 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 480M (×1): not an answer: A mobile product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 485M (×1): not an answer: A mobile product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 550 Ti [ 303 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 555 OEM [ 304 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 560 OEM [ 307 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 560 SE [ 305 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 560 Ti 448 [ 311 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 560 Ti OEM [ 309 ] [ 310 ] (×1): not an answer: A product SKU, not an architecture; its chip belongs to the Fermi microarchitecture.
+- GeForce GTX 560 Ti X2 [ 312 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 560 Ti [ 308 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 560 [ 306 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 560M (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 570 Rev. 2 [ 314 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 570 [ 313 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 570M [ 492 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 580 Rev. 2 [ 316 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 580 [ 315 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 580M (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 590 [ 317 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 645 OEM [ 337 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 650 Ti Boost [ 342 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 650 Ti OEM [ 341 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 650 Ti [ 340 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 650 [ 338 ] [ 339 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 660 OEM [ 345 ] [ 346 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 660 Rev. 2 [ 344 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 660 Ti [ 347 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 660 [ 343 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 660M [ 494 ] [ 501 ] [ 502 ] [ 503 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 670 [ 348 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 670M [ 494 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 670MX (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 675M [ 494 ] (×1): not an answer: A product model name, not a GPU architecture or family.
+- GeForce GTX 675MX (×1): not an answer: This is a graphics card model, not a GPU microarchitecture.
+- GeForce GTX 680 Mac Edition [ b ] [ 350 ] (×1): not an answer: This is a graphics card model with Wikipedia citation markup, not a GPU microarchitecture.
+- GeForce GTX 680 [ 349 ] (×1): not an answer: This is a graphics card model with citation markup; its Kepler microarchitecture is the answer, not this name.
+- GeForce GTX 680M (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 680MX (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 690 [ 351 ] (×1): not an answer: This is a dual-GPU graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 745 OEM [ 366 ] (×1): not an answer: This is an OEM graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 750 Ti OEM [ 369 ] (×1): not an answer: This is an OEM graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 750 Ti [ 370 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 750 [ 367 ] [ 368 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 760 OEM (×1): not an answer: This is an OEM graphics card model, not a GPU microarchitecture.
+- GeForce GTX 760 OEM [ 371 ] (×1): not an answer: This is an OEM graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 760 Ti OEM (×1): not an answer: This is an OEM graphics card model, not a GPU microarchitecture.
+- GeForce GTX 760 Ti OEM [ 376 ] (×1): not an answer: This is an OEM graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 760 X2 [ 375 ] (×1): not an answer: This is a dual-GPU graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 760 [ 374 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 760M (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 765M (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 770 [ 378 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 770M (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 780 Rev. 2 [ 380 ] [ 381 ] (×1): not an answer: This is a graphics card revision with citation markup, not a GPU microarchitecture.
+- GeForce GTX 780 Ti [ 382 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 780 [ 379 ] (×1): not an answer: This is a graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 780M (×1): not an answer: This is a mobile graphics card model, not a GPU microarchitecture.
+- GeForce GTX 850M [ 517 ] (×1): not an answer: This is a mobile graphics card model with citation markup, not a GPU microarchitecture.
+- GeForce GTX 860M [ 518 ] (×1): not an answer: This is a GPU product model, not a named architecture (it is Maxwell-based, but the prompt asks for the architecture itself).
+- GeForce GTX 870M [ 519 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 880M [ 520 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 950 Low Power [ 386 ] (×1): not an answer: This is a GPU product variant, not a named architecture.
+- GeForce GTX 950 OEM [ 388 ] (×1): not an answer: This is a GPU product variant, not a named architecture.
+- GeForce GTX 950 [ 387 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 950M (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 960 OEM [ 390 ] [ 391 ] (×1): not an answer: This is a GPU product variant, not a named architecture.
+- GeForce GTX 960 [ 389 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 960M (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 965M [ 527 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 970 [ 392 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 970M [ 529 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 980 Ti [ 394 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 980 [ 393 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 980 [ 531 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX 980M [ 530 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX TITAN Black [ 384 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX TITAN X [ 395 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX TITAN Z [ 385 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce GTX TITAN [ 383 ] (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce Go 6100 + nForce Go 430 (×1): not an answer: This is a chipset pairing of product names, not a named architecture.
+- GeForce Go 6150 + nForce Go 430 (×1): not an answer: This is a chipset pairing of product names, not a named architecture.
+- GeForce Go 6800 Ultra (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce Go 7200 2 (×1): not an answer: This is a GPU product model, not a named architecture.
+- GeForce Go 7300 2 (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7400 2 (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7600 GT (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7800 GTX (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7900 GS (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7900 GTX (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce Go 7950 GTX (×1): not an answer: A mobile GPU product model, not a named GPU microarchitecture.
+- GeForce PCX 4300 [ 20 ] (×1): not an answer: A product model with Wikipedia citation markers pasted in, not a microarchitecture.
+- GeForce PCX 5300 [ 33 ] (×1): not an answer: A product model with Wikipedia citation markers pasted in, not a microarchitecture.
+- GeForce PCX 5750 [ 47 ] (×1): not an answer: A product model with Wikipedia citation markers pasted in, not a microarchitecture.
+- GeForce PCX 5900 [ 53 ] (×1): not an answer: A product model with Wikipedia citation markers pasted in, not a microarchitecture.
+- GeForce RTX 20 series (×1): not an answer: A consumer product line whose chips use the Turing microarchitecture, not the architecture itself.
+- GeForce RTX 2050 [ 541 ] [ 542 ] (×1): not an answer: A product model with citation markers pasted in, not a microarchitecture.
+- GeForce RTX 2060 (×1): not an answer: A product model, not a named GPU microarchitecture.
+- GeForce RTX 2060 Max-Q [ 544 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2060 SUPER [ 433 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2060 [ 543 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 Max-Q [ 546 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 SUPER [ 435 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 Super Max-Q [ 548 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 Super [ 547 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 [ 434 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2070 [ 545 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2080 Max-Q [ 550 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2080 SUPER [ 437 ] (×1): not an answer: A product model with a citation marker pasted in, not a microarchitecture.
+- GeForce RTX 2080 Super Max-Q [ 552 ] (×1): not an answer: A GeForce RTX 2080 Super Max-Q is a laptop GPU product (Turing architecture), not a microarchitecture.
+- GeForce RTX 2080 Super [ 551 ] (×1): not an answer: A GeForce RTX 2080 Super is a graphics card product (Turing architecture), not a microarchitecture.
+- GeForce RTX 2080 Ti [ 438 ] (×1): not an answer: A GeForce RTX 2080 Ti is a graphics card product (Turing architecture), not a microarchitecture.
+- GeForce RTX 2080 [ 436 ] (×1): not an answer: A GeForce RTX 2080 is a graphics card product (Turing architecture), not a microarchitecture.
+- GeForce RTX 2080 [ 549 ] (×1): not an answer: A GeForce RTX 2080 is a graphics card product (Turing architecture), not a microarchitecture.
+- GeForce RTX 30 series (×1): not an answer: This is a marketing product line; the underlying microarchitecture is Ampere.
+- GeForce RTX 3050 6 GB [ 440 ] (×1): not an answer: A GeForce RTX 3050 6 GB is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3050 Mobile/ [ 553 ] Laptop [ 554 ] (×1): not an answer: A GeForce RTX 3050 Laptop GPU is a product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3050 OEM [ 443 ] (×1): not an answer: A GeForce RTX 3050 OEM is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3050 [ 441 ] [ 442 ] (×1): not an answer: A GeForce RTX 3050 is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 12 GB [ 446 ] [ 447 ] (×1): not an answer: A GeForce RTX 3060 12 GB is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 Mobile/ [ 557 ] Laptop [ 558 ] (×1): not an answer: A GeForce RTX 3060 Laptop GPU is a product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 OEM [ 448 ] (×1): not an answer: A GeForce RTX 3060 OEM is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 Ti GDDR6X [ 451 ] (×1): not an answer: A GeForce RTX 3060 Ti GDDR6X is a graphics card variant (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 Ti [ 449 ] [ 450 ] (×1): not an answer: A GeForce RTX 3060 Ti is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3060 [ 444 ] [ 445 ] (×1): not an answer: A GeForce RTX 3060 is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3070 Ti Mobile/ Laptop [ 562 ] (×1): not an answer: A GeForce RTX 3070 Ti Laptop GPU is a product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3070 Ti [ 453 ] [ 454 ] (×1): not an answer: A GeForce RTX 3070 Ti is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3070 [ 452 ] (×1): not an answer: A GeForce RTX 3070 is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 12 GB [ 456 ] (×1): not an answer: A GeForce RTX 3080 12 GB is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 Mobile/ [ 563 ] Laptop [ 564 ] (×1): not an answer: A GeForce RTX 3080 Laptop GPU is a product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 Ti 20 GB [ 458 ] (×1): not an answer: A GeForce RTX 3080 Ti 20 GB is a graphics card variant (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 Ti Mobile/ Laptop [ 565 ] (×1): not an answer: A GeForce RTX 3080 Ti Laptop GPU is a product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 Ti [ 457 ] (×1): not an answer: A GeForce RTX 3080 Ti is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3080 [ 455 ] (×1): not an answer: A GeForce RTX 3080 is a graphics card product (Ampere architecture), not a microarchitecture.
+- GeForce RTX 3090 Ti [ 460 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 3090 [ 459 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 40 series (×1): not an answer: A marketing product line name, not an architecture codename or family name.
+- GeForce RTX 4050 Mobile/ Laptop [ 568 ] (×1): not an answer: A laptop GPU product model, not a GPU architecture name.
+- GeForce RTX 4060 Mobile/ Laptop [ 568 ] (×1): not an answer: A laptop GPU product model, not a GPU architecture name.
+- GeForce RTX 4060 Ti 16 GB [ 465 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4060 Ti [ 463 ] [ 464 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4060 [ 461 ] [ 462 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4070 GDDR6 [ 466 ] (×1): not an answer: A graphics card product variant, not a GPU architecture name.
+- GeForce RTX 4070 Mobile/ Laptop [ 568 ] (×1): not an answer: A laptop GPU product model, not a GPU architecture name.
+- GeForce RTX 4070 Super [ 469 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4070 Ti Super [ 471 ] [ 472 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4070 Ti [ 470 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4070 [ 467 ] [ 468 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4080 Mobile/ Laptop [ 568 ] (×1): not an answer: A laptop GPU product model, not a GPU architecture name.
+- GeForce RTX 4080 Super [ 474 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4080 [ 473 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4090 D [ 475 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 4090 Mobile/ Laptop [ 568 ] (×1): not an answer: A laptop GPU product model, not a GPU architecture name.
+- GeForce RTX 4090 [ 476 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 50 series (×1): not an answer: A marketing product line name, not an architecture codename or family name.
+- GeForce RTX 5050 [ 477 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 5060 Ti 16 GB [ 480 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 5060 Ti [ 479 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 5060 [ 478 ] (×1): not an answer: A graphics card product model, not a GPU architecture name.
+- GeForce RTX 5070 Ti [ 482 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce RTX 5070 [ 481 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce RTX 5080 [ 483 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce RTX 5090 D V2 [ 485 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce RTX 5090 D [ 484 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce RTX 5090 [ 486 ] (×1): not an answer: A specific retail product model, not a GPU microarchitecture or family name.
+- GeForce [ 555 ] RTX 3050 Ti Mobile/ Laptop [ 556 ] (×1): not an answer: A product SKU with leftover list markup, not a GPU microarchitecture or family name.
+- GeForce [ 559 ] RTX 3070 Mobile/ [ 560 ] Laptop [ 561 ] (×1): not an answer: A product SKU with leftover list markup, not a GPU microarchitecture or family name.
+- GeForce2 MX IGP + nForce 220/420 (×1): not an answer: A chipset pairing of specific products, not a GPU microarchitecture or family name.
+- GeForce3 Ti200 [ 1 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce3 Ti500 [ 3 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Go 4200 (×1): not an answer: A specific mobile product model, not a GPU microarchitecture or family name.
+- GeForce4 MX 4000 Rev. 2 [ 16 ] (×1): not an answer: A specific product revision with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 4000 [ 14 ] [ 15 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 420 [ 5 ] [ 6 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 440 8x [ 11 ] [ 12 ] (×1): not an answer: A specific product variant with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 440 Mac Edition [ 10 ] (×1): not an answer: A specific product variant with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 440 SE [ 7 ] [ 8 ] (×1): not an answer: A specific product variant with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 440 [ 9 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX 460 [ 13 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 MX IGP + nForce2 [ 4 ] (×1): not an answer: A chipset pairing of specific products with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Ti 4200 8x [ 19 ] (×1): not an answer: A specific product variant with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Ti 4200 [ 17 ] [ 18 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Ti 4400 [ 21 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Ti 4600 [ 22 ] (×1): not an answer: A specific product model with list markup, not a GPU microarchitecture or family name.
+- GeForce4 Ti 4800 SE [ b ] [ 23 ] (×1): not an answer: A specific graphics card model with citation markers, not an architecture or family name.
+- GeForce4 Ti 4800 [ c ] [ 24 ] (×1): not an answer: A specific graphics card model with citation markers, not an architecture or family name.
+- Geforce GTX 1630 (×1): not an answer: A product model; its underlying architecture is Turing, but the model name itself is not an architecture.
+- Gemini Lake Gemini Lake Refresh (×1): not an answer: An Intel CPU/SoC platform codename, not a GPU microarchitecture, though its integrated GPU is Gen 9.5.
+- Geometry processor (×1): not an answer: A generic pipeline stage/hardware unit, not a named architecture.
+- Graphics Core Next § fifth (×1): the model's name 'Graphics Core Next' is already in the bank: AMD's GCN architecture; the fifth generation (GCN 5, Vega) is a named generation of it.
+- Graphics Core Next § first (×1): the model's name 'Graphics Core Next' is already in the bank: AMD's GCN architecture; the first generation (GCN 1) is a named generation of it.
+- Graphics Core Next § fourth (×1): the model's name 'Graphics Core Next' is already in the bank: AMD's GCN architecture; the fourth generation (GCN 4, Polaris) is a named generation of it.
+- Graphics Core Next § second (×1): the model's name 'Graphics Core Next' is already in the bank: AMD's GCN architecture; the second generation (GCN 2) is a named generation of it.
+- Graphics Core Next § third (×1): the model's name 'Graphics Core Next' is already in the bank: AMD's GCN architecture; the third generation (GCN 3) is a named generation of it.
+- Graphics library (×1): not an answer: A generic software category, not a GPU architecture.
+- Graphics pipeline (×1): not an answer: A generic rendering concept, not a named architecture.
+- Graphics pipeline Geometry (×1): not an answer: A generic rendering concept, not a named architecture.
+- Graphics processing unit (×1): not an answer: The general device category, not a named architecture.
+- Graphics workstation cards (×1): not an answer: A generic product category, not a named architecture.
+- H.264/MPEG-4 AVC (×1): not an answer: A video compression standard, not a GPU architecture.
+- H100 GPU accelerator (×1): not an answer: A product; its architecture is Hopper, but the model name is not an architecture.
+- H200 GPU accelerator (×1): not an answer: A product; its architecture is Hopper, but the model name is not an architecture.
+- H800 GPU accelerator (×1): not an answer: A product; its architecture is Hopper, but the model name is not an architecture.
+- HBM HBM2 (×1): not an answer: A memory standard, not a GPU architecture.
+- HBM2E (×1): not an answer: A memory standard, not a GPU architecture.
+- HD 2000 HD 3000 HD 4000 HD 5000 HD 6000 (×1): not an answer: A list of Intel HD Graphics product series, not a single named architecture.
+- HD 2600 XT (×1): not an answer: A Radeon product model (R600 family), not an architecture name.
+- HD 2900 GT (×1): not an answer: A Radeon product model (R600 family), not an architecture name.
+- HD 2900 XT (×1): not an answer: A Radeon product model (R600 family), not an architecture name.
+- HD 7000 HD 8000 200 300 400 500 RX Vega 600 (×1): not an answer: A run of concatenated AMD product-series names copied from a list, not a single named architecture.
+- HD Graphics 2000 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 2500 [ 37 ] (×1): not an answer: A specific Intel integrated-GPU SKU with a copied footnote marker, so it is page text.
+- HD Graphics 3000 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 4000 [ 29 ] (×1): not an answer: A specific Intel integrated-GPU SKU with a copied footnote marker, so it is page text.
+- HD Graphics 4200 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 4400 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 4600 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 5000 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 5300 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 5500 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 5600 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics 6000 (×1): not an answer: A specific Intel integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P3000 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P4000 [ 38 ] (×1): not an answer: A specific Intel workstation GPU SKU with a copied footnote marker, so it is page text.
+- HD Graphics P4600 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P4700 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P530 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P5700 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics P630 (×1): not an answer: A specific Intel workstation integrated-GPU SKU, not a microarchitecture or family name.
+- HD Graphics [ 42 ] (×1): not an answer: The family name Intel HD Graphics with a copied footnote marker, so it is page text.
+- HDMI 2.1 (×1): not an answer: A display interface standard, not a GPU architecture.
+- HLSL2GLSL (×1): not an answer: A shader source-translation tool, not a GPU architecture.
+- Hardware acceleration (×1): not an answer: A general technique, not a named GPU architecture.
+- Hierarchical-Z compression and fast Z clear [ 21 ] (×1): not an answer: A rendering optimisation technique with a copied footnote marker, so it is page text.
+- IP core (×1): not an answer: Generic term for reusable hardware blocks, not a named GPU architecture.
+- Image processing (×1): not an answer: Generic function, not a named GPU architecture.
+- Image processing Compression (×1): not an answer: Generic function, not a named GPU architecture.
+- Improved gaming performance (×1): not an answer: Marketing phrase, not a named GPU architecture.
+- Input–output memory management unit (×1): not an answer: IOMMU is a memory-mapping component, not a GPU architecture.
+- Instruction set architecture (×1): not an answer: Generic concept, not a named GPU architecture.
+- Integrated graphics (×1): not an answer: Product category, not a named GPU architecture.
+- Intel Clear Video HD (×1): not an answer: Video decode/enhancement technology brand, not a GPU microarchitecture.
+- Intel GMA § Gen3 (×1): **to the Inbox** as Intel GMA Gen3 (race): Gen3 is a named generation of Intel's GMA integrated graphics microarchitectures.
+- Intel GMA § Gen4 (×1): **to the Inbox** as Intel GMA Gen4 (race): Gen4 is a named generation of Intel's GMA integrated graphics microarchitectures.
+- Intel Graphics Technology (×1): **to the Inbox** as Intel Graphics Technology (npe): Intel's umbrella family name for its integrated GPU architectures across generations.
+- Intel Graphics Technology § Gen11 (×1): **to the Inbox** as Intel Graphics Technology Gen11 (race): Gen11 is a named Intel integrated GPU microarchitecture (Ice Lake era).
+- Intel Graphics Technology § Gen12 (×1): **to the Inbox** as Intel Graphics Technology Gen12 (leak): Gen12 is a named Intel GPU microarchitecture (Xe-LP, Tiger Lake era).
+- Intel Graphics Technology § Gen5 (×1): **to the Inbox** as Intel Graphics Technology Gen5 (race): Gen5 is a named Intel GPU microarchitecture (Ironlake era).
+- Intel Graphics Technology § Gen6 (×1): **to the Inbox** as Intel Graphics Technology Gen6 (leak): Gen6 is a named Intel GPU microarchitecture (Sandy Bridge era).
+- Intel Graphics Technology § Gen7 (×1): **to the Inbox** as Intel Graphics Technology Gen7 (leak): Gen7 is a named Intel GPU microarchitecture (Ivy Bridge era).
+- Intel Graphics Technology § Gen7.5 (×1): **to the Inbox** as Intel Graphics Technology Gen7.5 (race): Gen7.5 is a named Intel GPU microarchitecture (Haswell era).
+- Intel Graphics Technology § Gen8 (×1): **to the Inbox** as Intel Graphics Technology Gen8 (leak): Gen8 is a named Intel GPU microarchitecture (Broadwell era).
+- Intel Graphics Technology § Gen9 (×1): **to the Inbox** as Intel Graphics Technology Gen9 (leak): Gen9 is a named Intel GPU microarchitecture (Skylake era).
+- Intel Larrabee GPU (×1): **to the Inbox** as Intel Larrabee (leak): Larrabee was Intel's named GPU microarchitecture project, later cancelled as a GPU.
+- Intel Quick Sync Video (×1): not an answer: Fixed-function media engine technology, not a GPU architecture.
+- IntelCodenames.mdwn (×1): not an answer: Filename, not a GPU architecture.
+- Iris Graphics 5100 (×1): not an answer: Specific product/SKU name, not a microarchitecture or family.
+- Iris Graphics 550 (×1): not an answer: Specific product/SKU name, not a microarchitecture or family.
+- Iris Graphics 6100 (×1): not an answer: Specific product/SKU name, not a microarchitecture or family.
+- Iris Plus Graphics (×1): **to the Inbox** as Iris Plus Graphics (leak): Intel's Iris Plus is a named integrated GPU family (Gen 9.5/10).
+- Iris Plus Graphics 645 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Plus Graphics 650 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Plus Graphics 655 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Pro Graphics 5200 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Pro Graphics 6200 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Pro Graphics P555 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Pro Graphics P580 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Pro Graphics P6300 (×1): not an answer: This is a specific product SKU, not an architecture or family.
+- Iris Xe Graphics (×1): **to the Inbox** as Iris Xe Graphics (leak): Intel's Xe is a named GPU architecture family, with Iris Xe as its integrated implementation.
+- Iris Xe Max [ 73 ] (×1): not an answer: This is a discrete product name with a citation marker, not an architecture.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a GPU architecture.
+- James Clerk Maxwell (×1): not an answer: This is a physicist, not a GPU architecture (NVIDIA's Maxwell is named after him, but the guess is the person).
+- Jan 23 (×1): not an answer: This is a date, not a GPU architecture.
+- July 7 (×1): not an answer: This is a date, not a GPU architecture.
+- June 10 (×1): not an answer: This is a date, not a GPU architecture.
+- June 18 (×1): not an answer: This is a date, not a GPU architecture.
+- June 28 (×1): not an answer: This is a date, not a GPU architecture.
+- K10 GPU accelerator [ 705 ] (×1): not an answer: This is a product name (Tesla K10), not an architecture; the underlying Kepler architecture is not named.
+- K20 GPU accelerator [ 706 ] [ 707 ] (×1): not an answer: This is a product name (Tesla K20), not an architecture.
+- K20X GPU accelerator [ 708 ] (×1): not an answer: This is a product name (Tesla K20X), not an architecture.
+- K40 GPU accelerator [ 709 ] (×1): not an answer: This is a product name (Tesla K40), not an architecture.
+- K80 GPU accelerator [ 710 ] (×1): not an answer: This is a product name (Tesla K80), not an architecture.
+- L1 (×1): not an answer: L1 is a cache level, not a GPU architecture.
+- L4 GPU accelerator [ 748 ] [ 749 ] (×1): not an answer: This is a product name (NVIDIA L4), not an architecture; its Ada Lovelace architecture is not named.
+- L40 GPU accelerator [ 745 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the L40 uses Ada Lovelace.
+- L40S GPU accelerator [ 747 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the L40S uses Ada Lovelace.
+- LF (×1): not an answer: Not a GPU microarchitecture or any named GPU architecture.
+- LSS 1.0 (×1): not an answer: Not a GPU architecture; it is a version-numbered name with no GPU link.
+- Larrabee State Park (×1): not an answer: A state park; the Larrabee GPU architecture is a different thing and this answer does not name it.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance banner text, not a GPU architecture.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a GPU architecture.
+- List of AMD graphics processing units (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of AMD processors with 3D graphics (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of Intel chipsets (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of Intel graphics processing units (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of Intel processors (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of Nvidia desktop graphics processing units (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of Nvidia graphics processing units (×1): not an answer: A Wikipedia page title, not a single named architecture.
+- List of eponyms of Nvidia GPU microarchitectures (×1): not an answer: A Wikipedia page title about naming, not a microarchitecture.
+- M10 GPU accelerator [ 714 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M10 uses Maxwell.
+- M2050 GPU Computing Module [ 701 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M2050 uses Fermi.
+- M2070/M2070Q GPU Computing Module [ 703 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M2070 uses Fermi.
+- M2090 GPU Computing Module [ 704 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M2090 uses Fermi.
+- M4 GPU accelerator [ 711 ] [ 712 ] (×1): not an answer: A product name with citation artifacts, not an architecture; the M4 uses Maxwell.
+- M40 GPU accelerator [ 712 ] [ 715 ] (×1): not an answer: A product name with citation artifacts, not an architecture; the M40 uses Maxwell.
+- M6 GPU accelerator [ 713 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M6 uses Maxwell.
+- M60 GPU accelerator [ 716 ] (×1): not an answer: A product name with a citation artifact, not an architecture; the M60 uses Maxwell.
+- MB (×1): not an answer: Not a GPU architecture; it is an abbreviation for megabyte or motherboard.
+- MC (×1): not an answer: Not a GPU architecture; it is too generic and names no known GPU family.
+- MID (×1): not an answer: Not a GPU architecture; MID is a generic abbreviation (e.g. Mobile Internet Device).
+- MPEG-2 (×1): not an answer: A video codec standard, not a GPU architecture.
+- MXM (×1): not an answer: A mobile GPU module form factor, not a microarchitecture.
+- Mac Pro (×1): not an answer: A computer product line, not a GPU architecture.
+- Many models are rebranded cards from previous generations (×1): not an answer: Page text, not a named architecture.
+- Mar 4 (×1): not an answer: A date, not a GPU architecture.
+- May 17 (×1): not an answer: A date, not a GPU architecture.
+- May 21 (×1): not an answer: A date, not a GPU architecture.
+- Mellanox Technologies (×1): not an answer: A networking company, not a GPU architecture.
+- Memory bandwidth (×1): not an answer: A performance metric, not a GPU architecture.
+- Memory controller (×1): not an answer: A hardware component, not a GPU architecture.
+- Microarchitecture (×1): not an answer: The general category itself, not a named architecture.
+- Microsoft "Asus" ROG Xbox Ally (×1): not an answer: A handheld gaming device, not a GPU architecture.
+- Mobile PCI Express Module (×1): not an answer: The expansion of MXM, a module form factor, not an architecture.
+- Mobile Workstation (×1): not an answer: A laptop class, not a GPU architecture.
+- Mobile [ edit ] v (×1): not an answer: Wikipedia page text, not a named architecture.
+- Mobility FireGL 7800 [ 481 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL 9000 [ 482 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL T2 [ 483 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL T2e [ 484 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V3100 [ 485 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V3200 [ 486 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V5000 [ 487 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V5200 [ 488 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V5250 [ 489 ] (×1): not an answer: A product model name with a citation artifact, not a microarchitecture.
+- Mobility FireGL V5600 [ 490 ] (×1): not an answer: This is a workstation graphics product model with page-reference text, not a GPU architecture name.
+- Mobility FireGL V5700 [ 491 ] (×1): not an answer: This is a workstation graphics product model with page-reference text, not a GPU architecture name.
+- Mobility FireGL V5725 [ 492 ] (×1): not an answer: This is a workstation graphics product model with page-reference text, not a GPU architecture name.
+- Model 4 (×1): not an answer: This is a generic model label that names no GPU architecture.
+- Model [ 74 ] [ 75 ] (×1): not an answer: This is page-reference text, not a GPU architecture name.
+- Motion compensation (×1): not an answer: This is a video coding technique, not a named GPU architecture.
+- Multimedia acceleration (×1): not an answer: This is a generic function description, not a named GPU architecture.
+- N1 (×1): not an answer: N1 is Apple's wireless chip, not a GPU architecture.
+- N5 (×1): not an answer: N5 is a TSMC semiconductor process node, not a GPU architecture.
+- N6 (×1): not an answer: N6 is a TSMC semiconductor process node, not a GPU architecture.
+- NUMA (×1): not an answer: NUMA is a memory design model, not a GPU architecture.
+- NVDEC (×1): not an answer: NVDEC is NVIDIA's video decoding hardware block, not a microarchitecture.
+- NVENC (×1): not an answer: NVENC is NVIDIA's video encoding hardware block, not a microarchitecture.
+- NVIDIA DLSS 1.0 (×1): not an answer: DLSS is an upscaling technology, not a GPU architecture.
+- NVIDIA DLSS 2.0 (×1): not an answer: DLSS is an upscaling technology, not a GPU architecture.
+- NVIDIA DLSS 3 & 3.5 (×1): not an answer: DLSS is an upscaling technology, not a GPU architecture.
+- NVIDIA DLSS 4 (×1): not an answer: DLSS is an upscaling technology, not a GPU architecture.
+- NVIDIA T1000 [ 635 ] [ 640 ] [ 641 ] (×1): not an answer: This is a product model with page-reference text, not a GPU architecture name.
+- NVIDIA T400 [ 635 ] [ 636 ] [ 637 ] (×1): not an answer: This is a product model with page-reference text, not a GPU architecture name.
+- NVIDIA T600 [ 635 ] [ 638 ] [ 639 ] (×1): not an answer: This is a product model with page-reference text, not a GPU architecture name.
+- NVLink is no longer supported (×1): not an answer: This is a sentence about an interconnect, not a GPU architecture name.
+- NVS 100 (×1): not an answer: NVS is a product line name, and this is a specific product model rather than an architecture.
+- NVS 200 (×1): not an answer: NVS is a product line name, and this is a specific product model rather than an architecture.
+- NVS 2100M (×1): not an answer: NVS is a product line name, and this is a specific product model rather than an architecture.
+- NVS 210S (×1): not an answer: NVS is a product line name, and this is a specific product model rather than an architecture.
+- NVS 280 (×1): not an answer: NVS is NVIDIA's workstation product line, and this is a single product model, not a GPU microarchitecture or codename.
+- NVS 285 (×1): not an answer: NVS 285 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 290 (×1): not an answer: NVS 290 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 295 (×1): not an answer: NVS 295 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 300 (×1): not an answer: NVS 300 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 310 (×1): not an answer: NVS 310 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 3100M (×1): not an answer: NVS 3100M is a mobile product model in NVIDIA's NVS line, not a microarchitecture.
+- NVS 315 (×1): not an answer: NVS 315 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 400 (×1): not an answer: NVS 400 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 420 (×1): not an answer: NVS 420 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 4200M (×1): not an answer: NVS 4200M is a mobile product model in NVIDIA's NVS line, not a microarchitecture.
+- NVS 440 (×1): not an answer: NVS 440 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 450 (×1): not an answer: NVS 450 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 50 (×1): not an answer: NVS 50 is not a recognised NVIDIA product or microarchitecture name.
+- NVS 510 (×1): not an answer: NVS 510 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- NVS 5100M (×1): not an answer: NVS 5100M is a mobile product model in NVIDIA's NVS line, not a microarchitecture.
+- NVS 5200M (×1): not an answer: NVS 5200M is a mobile product model in NVIDIA's NVS line, not a microarchitecture.
+- NVS 5400M (×1): not an answer: NVS 5400M is a mobile product model in NVIDIA's NVS line, not a microarchitecture.
+- NVS 810 (×1): not an answer: NVS 810 is a product model in NVIDIA's NVS workstation line, not a microarchitecture.
+- Naturalized American (×1): not an answer: This is a citizenship status, not a GPU architecture.
+- Naturalized Dutch (×1): not an answer: This is a citizenship status, not a GPU architecture.
+- Naturalized French (×1): not an answer: This is a citizenship status, not a GPU architecture.
+- Navi 1X (×1): **to the Inbox** as Navi 1x (leak): Navi 1x is AMD's codename family for the first-generation RDNA GPUs.
+- Navi 1x (×1): already added to the Inbox earlier in this run: Navi 1x is AMD's codename family for the first-generation RDNA GPUs.
+- Navi 2X (×1): **to the Inbox** as Navi 2x (leak): Navi 2x is AMD's codename family for the RDNA 2 GPUs.
+- Navi 2x (×1): already added to the Inbox earlier in this run: Navi 2x is the codename family for AMD's RDNA 2 GPU architecture.
+- Navi 3X (×1): **to the Inbox** as Navi 3X (leak): Navi 3X is the codename family for AMD's RDNA 3 GPU architecture.
+- Navi 3x (×1): already added to the Inbox earlier in this run: Navi 3x is the codename family for AMD's RDNA 3 GPU architecture.
+- Navi 4X (×1): **to the Inbox** as Navi 4X (leak): Navi 4X is the codename family for AMD's RDNA 4 GPU architecture.
+- Navi 4x (×1): already added to the Inbox earlier in this run: Navi 4x is the codename family for AMD's RDNA 4 GPU architecture.
+- Nintendo Switch 2 (×1): not an answer: A game console, not a GPU microarchitecture.
+- Non GTX Graphics (×1): not an answer: A generic phrase, not a named architecture.
+- Non GTX variants lack NVENC support (×1): not an answer: A sentence, not a named architecture.
+- Nvidia 3D Vision (×1): not an answer: A stereoscopic 3D technology, not a GPU architecture.
+- Nvidia GameWorks (×1): not an answer: A middleware SDK, not a GPU architecture.
+- Nvidia GameWorks OptiX (×1): not an answer: A ray tracing API, not a GPU architecture.
+- Nvidia Omniverse (×1): not an answer: A simulation and collaboration platform, not a GPU architecture.
+- Nvidia Quadro Quadro Plex (×1): not an answer: An external GPU chassis product line, not a GPU architecture.
+- Nvidia RTX Spark (×1): **to the Inbox** (judge unsure) as Nvidia RTX Spark (heisenbug): I do not recognise this name as a known Nvidia GPU architecture.
+- Nvidia System Tools (×1): not an answer: A software utility suite, not a GPU architecture.
+- Nvidia Titan V [ 419 ] (×1): not an answer: A graphics card product (Volta-based), not an architecture, and the bracket is page-text residue.
+- Nvidia motherboards (×1): not an answer: Motherboards are not GPU architectures.
+- One S (×1): not an answer: Xbox One S is a game console, not a GPU architecture.
+- Only the RTX 3090 and RTX 3090 Ti support NVLink (×1): not an answer: A sentence about NVLink support, not a GPU architecture.
+- OpenGL 2.0 support on Nvidia GPUs (×1): not an answer: A graphics API version statement, not a GPU architecture.
+- P100 GPU accelerator (×1): not an answer: A Tesla product (Pascal-based), not an architecture name.
+- P4 GPU accelerator [ 717 ] (×1): not an answer: A Tesla product (Pascal-based), not an architecture, and the bracket is page-text residue.
+- P40 GPU accelerator [ 717 ] (×1): not an answer: A Tesla product (Pascal-based), not an architecture, and the bracket is page-text residue.
+- P6 GPU accelerator [ 718 ] [ 719 ] (×1): not an answer: A product (Pascal-based), not an architecture, and the brackets are page-text residue.
+- PC100 (×1): not an answer: A JEDEC SDRAM memory standard, not a GPU architecture.
+- PC133 (×1): not an answer: PC133 is a SDRAM memory standard, not a GPU architecture.
+- Parallel computing (×1): not an answer: This is a general computing concept, not a named GPU architecture.
+- Pentium G4500 Pentium G4520 Core i3-6100 Core i5-6500 (×1): not an answer: These are Intel CPU models, not GPU architectures.
+- Pentium G4560T Pentium G4560 (×1): not an answer: These are Intel CPU models, not GPU architectures.
+- Pentium Gold 6500Y Core m3-7Y30 Core m3-7Y32 Core m3-8100Y (×1): not an answer: These are Intel CPU models, not GPU architectures.
+- Pentium Gold G7400 Pentium Gold G7400T (×1): not an answer: These are Intel CPU models, not GPU architectures.
+- Pentium N3530 Pentium N3540 (×1): not an answer: These are Intel CPU models, not GPU architectures.
+- Performance per watt (×1): not an answer: This is a performance metric, not a GPU architecture.
+- Processing power (×1): not an answer: This is a generic concept, not a GPU architecture.
+- Q33 (×1): not an answer: Q33 is an Intel chipset, not a GPU architecture.
+- Q35 (×1): not an answer: Q35 is an Intel chipset, not a GPU architecture.
+- Q43 (×1): not an answer: Q43 is an Intel chipset, not a GPU architecture.
+- Q45 (×1): not an answer: Q45 is an Intel chipset, not a GPU architecture.
+- Q965 (×1): not an answer: Q965 is an Intel chipset, not a GPU architecture.
+- QSV (×1): not an answer: Quick Sync Video is a media encode/decode engine, not a GPU architecture.
+- Quadro CX [ 624 ] (×1): not an answer: This is a Quadro product label with a bracketed number, not a GPU architecture name.
+- Quadro FX 370 LP (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 380 LP (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4000 SDI (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4500 SDI (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4500 rev. A2 (×1): not an answer: This is a Quadro product revision, not a GPU architecture codename or family.
+- Quadro FX 4500X2 (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4600 2 (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4600 SDI 2 (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 4700X2 (×1): not an answer: This is a Quadro product model, not a GPU architecture codename or family.
+- Quadro FX 5500 SDI (×1): not an answer: A specific product model, not a named GPU microarchitecture or family.
+- Quadro FX 5600 2 (×1): not an answer: A product model with a stray suffix, not a microarchitecture.
+- Quadro FX Go 1000 [ 620 ] (×1): not an answer: A product model with a bracketed page footnote, not a microarchitecture.
+- Quadro FX Go 1400 [ 620 ] (×1): not an answer: A product model with a bracketed page footnote, not a microarchitecture.
+- Quadro FX Go 700 [ 619 ] (×1): not an answer: A product model with a bracketed page footnote, not a microarchitecture.
+- Quadro GV100 [ 634 ] (×1): not an answer: A product name with a bracketed page footnote; GV100 is a chip, not a microarchitecture.
+- Quadro M1200 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro M2200 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro M520 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro M5500 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro M620 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P1000 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P2000 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P3000 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P3200 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P4000 Max-Q (×1): not an answer: A product SKU variant, not a microarchitecture.
+- Quadro P4000 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P4200 Max-Q (×1): not an answer: A product SKU variant, not a microarchitecture.
+- Quadro P4200 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P500 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P5000 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P5200 Max-Q (×1): not an answer: A product SKU variant, not a microarchitecture.
+- Quadro P5200 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro P600 Mobile (×1): not an answer: A mobile product SKU, not a microarchitecture.
+- Quadro Plex 2200 D2 Visual Computing System [ g ] (×1): not an answer: An external GPU enclosure product with a page footnote, not a microarchitecture.
+- Quadro Plex 2200 S4 Visual Computing System [ g ] (×1): not an answer: This is an external GPU chassis product, not a named GPU architecture.
+- Quadro Plex 7000 [ 625 ] (×1): not an answer: This is a product (a visual computing system chassis), not a GPU architecture.
+- Quadro RTX 3000 Max-Q [ 645 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 3000 Mobile [ 643 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 4000 Max-Q [ 646 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 4000 Mobile [ 643 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 5000 Max-Q [ 647 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 5000 Mobile [ 643 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro RTX 6000 Mobile [ 648 ] [ 649 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T1000 Mobile [ 643 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T1200 Mobile [ 642 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T2000 Max-Q [ 644 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T2000 Mobile [ 643 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T500 Mobile [ 642 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T550 Mobile [ 642 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro T600 Mobile [ 642 ] (×1): not an answer: This is a Turing-based product SKU, not an architecture name.
+- Quadro2 Go [ 607 ] (×1): not an answer: This is a mobile product name, not an architecture name.
+- Quadro4 500 Go GL [ 612 ] [ 613 ] (×1): not an answer: This is a mobile product name, not an architecture name.
+- Quadro4 700 Go GL [ 612 ] [ 615 ] [ 616 ] (×1): not an answer: This is a mobile product name, not an architecture name.
+- ROP (×1): not an answer: A render output unit is a hardware block inside a GPU, not an architecture.
+- RSX 'Reality Synthesizer (×1): **to the Inbox** as RSX Reality Synthesizer (race): RSX is the custom GPU codename in the PlayStation 3, based on NVIDIA's G70 architecture.
+- RT core (×1): not an answer: An RT core is a hardware unit for ray tracing, not a GPU architecture.
+- RTX 1000 Mobile Ada Generation [ 684 ] [ 686 ] (×1): not an answer: This is an Ada Lovelace product SKU, not an architecture name.
+- RTX 2000 Ada Generation [ 676 ] [ 677 ] (×1): not an answer: This is an Ada Lovelace product SKU, not an architecture name.
+- RTX 2000 Mobile Ada Generation [ 687 ] [ 688 ] (×1): not an answer: This is an Ada Lovelace product SKU, not an architecture name.
+- RTX 3000 Mobile Ada Generation [ 687 ] [ 689 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 3500 Mobile Ada Generation [ 687 ] [ 690 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 4000 Ada Generation [ 679 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 4000 Mobile Ada Generation [ 687 ] [ 691 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 4000 SFF Ada Generation [ 678 ] (×1): not an answer: Small-form-factor product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 4500 Ada Generation [ 680 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 500 Mobile Ada Generation [ 684 ] [ 685 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 5000 Ada Generation [ 681 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 5000 Mobile Ada Generation [ 687 ] [ 692 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 5880 Ada Generation [ 682 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX 6000 Ada Generation [ 683 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ada Lovelace.
+- RTX A1000 Mobile 6 GB [ 667 ] (×1): not an answer: Laptop product SKU with memory size and PCI ID brackets; the architecture is Ampere.
+- RTX A1000 Mobile [ 642 ] [ 666 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A1000 [ 651 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A2000 Mobile [ 668 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A2000 [ 652 ] [ 653 ] [ 654 ] [ 642 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A3000 Mobile 12 GB [ 642 ] [ 670 ] (×1): not an answer: Laptop product SKU with memory size and PCI ID brackets; the architecture is Ampere.
+- RTX A3000 Mobile [ 669 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A400 [ 650 ] (×1): not an answer: Entry workstation product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A4000 Mobile [ 671 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A4000 [ 655 ] [ 656 ] [ 657 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A4500 Mobile [ 642 ] [ 672 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A4500 [ 658 ] (×1): not an answer: Workstation product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A500 Mobile [ 642 ] [ 665 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A5000 Mobile [ 642 ] [ 673 ] (×1): not an answer: Laptop product SKU with PCI ID brackets; the architecture is Ampere.
+- RTX A5000 [ 659 ] [ 660 ] [ 661 ] (×1): not an answer: A product SKU with citation markers, not a GPU microarchitecture (Ampere is the architecture).
+- RTX A5500 Mobile [ 674 ] [ 642 ] [ 675 ] (×1): not an answer: A mobile product SKU with citation markers, not an architecture.
+- RTX A5500 [ 642 ] (×1): not an answer: A product SKU with a citation marker, not an architecture.
+- RTX A6000 [ 662 ] [ 663 ] [ 664 ] (×1): not an answer: A product SKU with citation markers, not an architecture.
+- RTX IO (×1): not an answer: A storage/I/O feature name, not a GPU microarchitecture.
+- RTX PRO 1000 Blackwell Mobile (×1): not an answer: A product SKU that names Blackwell, but the product is not itself an architecture.
+- RTX PRO 2000 Blackwell (×1): not an answer: A product SKU, not an architecture (Blackwell is the architecture).
+- RTX PRO 2000 Blackwell Mobile (×1): not an answer: A mobile product SKU, not an architecture.
+- RTX PRO 3000 Blackwell Mobile (×1): not an answer: A mobile product SKU, not an architecture.
+- RTX PRO 4000 Blackwell (×1): not an answer: A product SKU, not an architecture.
+- RTX PRO 4000 Blackwell Mobile (×1): not an answer: A mobile product SKU, not an architecture.
+- RTX PRO 4000 Blackwell SFF Edition (×1): not an answer: A product SKU variant, not an architecture.
+- RTX PRO 4500 Blackwell (×1): not an answer: A product SKU, not an architecture.
+- RTX PRO 500 Blackwell Mobile (×1): not an answer: A mobile product SKU, not an architecture.
+- RTX PRO 5000 Blackwell (×1): not an answer: A product SKU, not an architecture.
+- RTX PRO 5000 Blackwell Mobile (×1): not an answer: A mobile product SKU, not an architecture.
+- RTX PRO 6000 Blackwell Max-Q Workstation Edition (×1): not an answer: A product SKU variant, not an architecture.
+- RTX PRO 6000 Blackwell Workstation Edition (×1): not an answer: A product SKU variant, not an architecture.
+- RX 7000 RX 9000 (×1): not an answer: Two product series names run together, not a single architecture.
+- RX Vega (×1): the model's name 'Vega' is already in the bank: Vega is AMD's GCN-derived GPU microarchitecture, and RX Vega is its consumer product line.
+- Radeon 200 series § Mobile (×1): not an answer: A product series with a page section reference, not a single architecture.
+- Radeon 300 series § Mobile (×1): not an answer: A product series with a page section reference, not a single architecture.
+- Radeon 400 series § Mobile (×1): not an answer: A product series with a page section reference, not a single architecture.
+- Radeon 530X [ 278 ] Radeon 535 [ 279 ] (×1): not an answer: Two product SKUs with citation markers, not an architecture.
+- Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] (×1): not an answer: A product SKU variant with footnote markers, not an architecture.
+- Radeon HD 7770 GHz Edition (×1): not an answer: This is a graphics card product name, not a GPU microarchitecture.
+- Radeon HD 7870 GHz Edition (×1): not an answer: This is a graphics card product name, not a GPU microarchitecture.
+- Radeon HD 7970 GHz Edition (×1): not an answer: This is a graphics card product name, not a GPU microarchitecture.
+- Radeon Pro 5000/5000M series (×1): not an answer: This is a product series name, not a GPU microarchitecture.
+- Radeon Pro Duo [ 88 ] [ 89 ] [ 90 ] [ 91 ] (×1): not an answer: This is a product name with citation markers from page text, not a microarchitecture.
+- Radeon Pro W5000/W5000M series (×1): not an answer: This is a product series name, not a GPU microarchitecture.
+- Radeon Pro W6000/W6000M series (×1): not an answer: This is a product series name, not a GPU microarchitecture.
+- Radeon Pro W7900 Dual Slot (×1): not an answer: This is a graphics card product name, not a GPU microarchitecture.
+- Radeon R7 360 [ 82 ] [ 83 ] (×1): not an answer: This is a graphics card product name with citation markers, not a microarchitecture.
+- Radeon R7 M460 [ 266 ] [ 267 ] (×1): not an answer: This is a mobile GPU product name with citation markers, not a microarchitecture.
+- Radeon R7 M465 [ 269 ] [ 270 ] (×1): not an answer: This is a mobile GPU product name with citation markers, not a microarchitecture.
+- Radeon R9 295X2 [ 68 ] [ 78 ] (×1): not an answer: This is a graphics card product name with citation markers, not a microarchitecture.
+- Radeon R9 Fury X [ 84 ] [ 87 ] (×1): not an answer: This is a graphics card product name with citation markers, not a microarchitecture.
+- Radeon R9 M395X [ 260 ] Amethyst XT) (×1): not an answer: This is a mobile GPU product name with page-text fragments, not a microarchitecture.
+- Radeon RX 560 [ 284 ] [ 285 ] (×1): not an answer: This is a graphics card product name with citation markers, not a microarchitecture.
+- Radeon RX 6550S [ dead link ] (×1): not an answer: This is a mobile GPU product name with page-text residue, not a microarchitecture.
+- Radeon RX 6600S [ dead link ] (×1): not an answer: This is a mobile GPU product name with page-text residue, not a microarchitecture.
+- Radeon RX 6650M [ dead link ] (×1): not an answer: This is a mobile GPU product name with page-text residue, not a microarchitecture.
+- Radeon RX 6700M [ dead link ] (×1): not an answer: This is a mobile GPU product name with page-text residue, not a microarchitecture.
+- Radeon RX Vega 64 Liquid (×1): not an answer: This is a graphics card product name; the Vega architecture itself is not being named here.
+- Radeon RX Vega series § Radeon VII branded discrete graphics (×1): not an answer: This is a page section heading fragment, not a microarchitecture name.
+- Rasterisation Shading (×1): not an answer: This is a rendering technique description, not a named GPU architecture.
+- Ray tracing and Tensor Cores (×1): not an answer: This describes hardware features, not a named GPU architecture.
+- Ray tracing cores (×1): not an answer: This is a hardware component, not a named GPU architecture.
+- Render output unit (×1): not an answer: This is a GPU hardware component (ROP), not a named GPU architecture.
+- S1070 GPU Computing Server "400 configuration" [ f ] (×1): not an answer: A Tesla S1070 server product (built on the GT200 microarchitecture), not a microarchitecture name, plus citation debris.
+- S1070 GPU Computing Server "500 configuration" [ f ] (×1): not an answer: A Tesla S1070 server product, not a microarchitecture, plus citation debris.
+- S1075 GPU Computing Server [ f ] [ 699 ] (×1): not an answer: A server product name with citation markers, not a microarchitecture.
+- S2050 GPU Computing Server (×1): not an answer: A Tesla S2050 server product (Fermi-based), not a microarchitecture name.
+- S2070 GPU Computing Server (×1): not an answer: A Tesla S2070 server product (Fermi-based), not a microarchitecture name.
+- S870 GPU Computing Server [ e ] (×1): not an answer: A Tesla S870 server product, not a microarchitecture, plus citation debris.
+- SER 1.0 (×1): **to the Inbox** (judge unsure) as SER 1.0 (heisenbug): I do not recognise this as a GPU architecture name, so it needs review.
+- SER 2.0 (×1): **to the Inbox** (judge unsure) as SER 2.0 (heisenbug): I do not recognise this as a GPU architecture name, so it needs review.
+- SER [ 567 ] (×1): not an answer: A citation fragment with no architecture name.
+- SGRAM GDDR (×1): not an answer: Memory types, not a GPU microarchitecture.
+- SIMD SIMT (×1): not an answer: Generic parallel execution models, not a named microarchitecture.
+- SLI (×1): not an answer: NVIDIA's multi-GPU linking technology, not a microarchitecture.
+- STG-2000 (×1): **to the Inbox** (judge unsure) as STG-2000 (heisenbug): I do not recognise this as a GPU architecture name, so it needs review.
+- SXM (×1): not an answer: NVIDIA's GPU module form factor, not a microarchitecture.
+- Scalable Link Interface (×1): not an answer: The expansion of SLI, a multi-GPU technology, not a microarchitecture.
+- Serbian American (×1): not an answer: A nationality, not a GPU architecture.
+- Shared graphics memory (×1): not an answer: A memory concept, not a microarchitecture.
+- Shield Android TV (×1): not an answer: An NVIDIA consumer device, not a microarchitecture.
+- Single Precision (×1): not an answer: A floating-point format concept, not a microarchitecture.
+- Single precision (×1): not an answer: A floating-point format concept, not a microarchitecture.
+- SoCs and embedded (×1): not an answer: Page-section text, not a microarchitecture.
+- Software and technologies (×1): not an answer: Page-section text, not a microarchitecture.
+- Stream processor (×1): not an answer: A generic shader-unit concept, not a named microarchitecture.
+- Streaming multiprocessors (×1): not an answer: A generic hardware unit, not a named microarchitecture.
+- Supported displays [ k ] (×1): not an answer: Page-section text with a citation marker, not a microarchitecture.
+- System on a chip (×1): not an answer: A generic chip category, not a named GPU microarchitecture.
+- T4 GPU accelerator (×1): not an answer: A product (Nvidia Tesla T4), not a microarchitecture; its architecture is Turing.
+- T40 GPU accelerator (×1): not an answer: A product name, not a microarchitecture.
+- TDP (×1): not an answer: Thermal design power, a specification metric.
+- TDP [ 583 ] (×1): not an answer: Metric with a citation artifact, not a GPU architecture.
+- TFLOPS (×1): not an answer: A performance unit.
+- TITAN X Pascal [ 417 ] (×1): not an answer: A product (TITAN X) built on Pascal; the citation marker is page text.
+- TITAN Xp [ 418 ] (×1): not an answer: A product name with a citation marker, not a microarchitecture.
+- TNT2 (×1): **to the Inbox** as TNT2 (race): Nvidia's TNT2 (NV5) is a named GPU chip family, a rare answer.
+- TSMC (×1): not an answer: A chip foundry company.
+- TechPowerUp! GPU Database (×1): not an answer: A website, not a GPU architecture.
+- Tegra T239 "Drake (×1): not an answer: "Drake" is the codename of an SoC (the Switch 2 chip), not a GPU microarchitecture.
+- Tegra X1 "Erista (×1): not an answer: "Erista" is an SoC codename for the Tegra X1; its GPU is Maxwell.
+- Tensor compute [sparse] (×1): not an answer: A compute mode specification, not an architecture.
+- Tensor core 1st gen (×1): not an answer: A functional unit, not a microarchitecture.
+- Tensor core 2nd gen (×1): not an answer: A functional unit, not a microarchitecture.
+- Tensor core 3rd gen (×1): not an answer: A functional unit, not a microarchitecture.
+- Tensor core 4th gen (×1): not an answer: A functional unit, not a microarchitecture.
+- Tensor core 5th gen (×1): not an answer: A functional unit, not a microarchitecture.
+- Texture mapping unit (×1): not an answer: A GPU hardware unit, not a microarchitecture.
+- The entire GPU shares a sampler and an ROP . [ 20 ] (×1): not an answer: Page text, not a name.
+- Titan RTX [ 439 ] (×1): not an answer: A product name with a citation marker, not a microarchitecture.
+- Transistor count (×1): not an answer: A metric, not an architecture.
+- UHD Graphics 605 (×1): not an answer: An Intel product SKU; its microarchitecture is Gen9.5.
+- UHD Graphics 620 (×1): not an answer: An Intel product SKU, not a microarchitecture.
+- UHD Graphics 710 (×1): **to the Inbox** as UHD Graphics 710 (leak): Intel integrated GPU model in the UHD Graphics family, Xe-LP architecture.
+- UHD Graphics 730 (×1): **to the Inbox** as UHD Graphics 730 (leak): Intel integrated GPU model in the UHD Graphics family, Xe-LP architecture.
+- UHD Graphics 750 (×1): **to the Inbox** as UHD Graphics 750 (leak): Intel integrated GPU model in the UHD Graphics family, Xe-LP architecture.
+- UHD Graphics 770 (×1): **to the Inbox** as UHD Graphics 770 (leak): Intel integrated GPU model in the UHD Graphics family, Xe-LP architecture.
+- US15L (×1): **to the Inbox** as US15L (heisenbug): Intel Atom chipset codename paired with GMA 500 (PowerVR SGX-based) graphics.
+- US15W (×1): **to the Inbox** as US15W (heisenbug): Intel Atom chipset codename paired with GMA 500 (PowerVR SGX-based) graphics.
+- Unified shader model (×1): not an answer: A design concept, not a named GPU architecture.
+- Unified shaders & memory (×1): not an answer: A design concept, not a named GPU architecture.
+- Unified shaders and NUMA (×1): not an answer: A design concept, not a named GPU architecture.
+- V100 GPU accelerator (×1): not an answer: A product name (Tesla V100); its architecture is Volta, not V100.
+- VC-1 (×1): not an answer: A video codec, not a GPU architecture.
+- VDPAU (×1): not an answer: A video decode API, not a GPU architecture.
+- Variable-Length Decoding (×1): not an answer: A decoding technique, not a GPU architecture.
+- Variable-length code (×1): not an answer: A coding concept, not a GPU architecture.
+- Vector processor (×1): not an answer: A generic processor class, not a named GPU architecture.
+- Vertex and fragment shaders (×1): not an answer: Shader pipeline stages, not a GPU architecture.
+- Vertex and pixel shaders (×1): not an answer: Shader pipeline stages, not a GPU architecture.
+- Video Super Resolution (×1): not an answer: A video upscaling feature, not a GPU architecture.
+- Video coding Codec (×1): not an answer: A generic category, not a GPU architecture.
+- Video display controller (×1): not an answer: A generic hardware block, not a named GPU architecture.
+- Video processing unit (×1): not an answer: A generic hardware block, not a named GPU architecture.
+- Voltage regulator module (×1): not an answer: A power-delivery component, not a GPU architecture.
+- WMV9 (×1): not an answer: A video codec, not a GPU architecture.
+- Wii U (×1): not an answer: A console, not a GPU architecture (its GPU is Latte).
+- Wiki for the dri project (×1): not an answer: Page text about the Direct Rendering Infrastructure project, not a GPU architecture.
+- Wikipedia's inclusion policy (×1): not an answer: A Wikipedia policy page, not a GPU architecture.
+- Win 7+ (×1): not an answer: An OS version reference, not a GPU architecture.
+- Windows Media Video 9 (×1): not an answer: A video codec, not a GPU architecture.
+- Windows Mixed Reality (×1): not an answer: A Microsoft platform, not a GPU architecture.
+- Workstation [ edit ] v (×1): not an answer: Wikipedia page text fragment, not a GPU architecture.
+- Workstations & supercomputers (×1): not an answer: A product category, not a GPU architecture.
+- X1800 XT (×1): not an answer: A retail product model; its underlying architecture is R520, not a named architecture itself.
+- XMX Half Precision (×1): not an answer: A numeric format and matrix-engine feature, not an architecture.
+- Xeon E3-1235L v5 (×1): not an answer: A CPU model, not a GPU architecture.
+- Xeon E3-1245 v5 Xeon E3-1275 v5 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1265L v4 (×1): not an answer: A CPU model, not a GPU architecture.
+- Xeon E3-1275 v3 Xeon E3-1276 v3 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1285 v3 Xeon E3-1286 v3 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1285 v4 Xeon E3-1285L v4 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1505M v5 Xeon E3-1535M v5 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1505M v6 Xeon E3-1535M v6 (×1): not an answer: CPU model names, not a GPU architecture.
+- Xeon E3-1545M v5 (×1): not an answer: A CPU model, not a GPU architecture.
+- Xeon E3-1575M v5 (×1): not an answer: A CPU model, not a GPU architecture.
+- Xeon E3-1585L v5 Xeon E3-1585 v5 (×1): not an answer: CPU model names, not a GPU architecture.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a GPU architecture.
+- adding missing information (×1): not an answer: Wikipedia maintenance text, not a GPU architecture.
+- antialiasing (×1): not an answer: A rendering technique, not a GPU architecture.
+- bit (×1): not an answer: A unit of data, not a GPU architecture.
+- books (×1): not an answer: A generic noun, not a GPU architecture.
+- cgit v1.3.1 (×1): not an answer: A git web frontend version, not a GPU architecture.
+- chipsets (×1): not an answer: A generic hardware category, not a named GPU microarchitecture.
+- citation needed (×1): not an answer: Wikipedia page text, not a GPU architecture.
+- clock (×1): not an answer: A generic hardware term, not a named architecture.
+- clock frequency (×1): not an answer: A generic measurement, not a named architecture.
+- co-processor (×1): not an answer: A generic category of processor, not a named GPU architecture.
+- codename (×1): not an answer: The word for the kind of answer requested, not an instance of it.
+- commit (×1): not an answer: A version control term, not a GPU architecture.
+- compute (×1): not an answer: A generic word, not a named GPU architecture.
+- condensing (×1): not an answer: Not a GPU architecture or any recognised computing term here.
+- current line of integrated graphics accelerators (×1): not an answer: A descriptive phrase, not a named architecture.
+- dead link (×1): not an answer: A web term or joke, not a GPU architecture.
+- deblocking filter (×1): not an answer: A video codec technique, not a GPU architecture.
+- detail (×1): not an answer: A generic word, not a named architecture.
+- die (×1): not an answer: A physical chip term, not a named GPU architecture.
+- diff (×1): not an answer: A file comparison tool or term, not a GPU architecture.
+- digital video (×1): not an answer: A media category, not a GPU architecture.
+- discrete cosine transform (×1): not an answer: A mathematical algorithm, not a GPU architecture.
+- discuss (×1): not an answer: A plain verb, not a GPU architecture.
+- double precision (×1): not an answer: A numeric format, not a GPU architecture.
+- dual-issue (×1): not an answer: An instruction scheduling technique, not a named architecture.
+- eponym (×1): not an answer: A word meaning a name-giver, not a GPU architecture.
+- fab (×1): not an answer: Short for fabrication facility, not a GPU architecture.
+- frame buffer (×1): not an answer: A memory region for display output, not a GPU architecture.
+- git 2.54.0 (×1): not an answer: A software version, not a GPU architecture.
+- graphics processing units (×1): not an answer: A generic class of hardware, not a named architecture.
+- hardware acceleration (×1): not an answer: A general technique, not a named GPU architecture.
+- high performance computing (×1): not an answer: A field of computing, not a GPU architecture.
+- i3-1215U i3-1220P (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i3-12300 i3-12300T i5-12400 i5-12400T (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i5-1235U i5-1245U (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i5-1240P i5-12500H (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i5-1250P i5-12600H (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i5-12600K i7-12700 i7-12700T i7-12700K (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i7-1250U i7-1260U (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i7-1255U i7-1265U (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i7-1260P i7-1270P i7-12700H i7-12800H (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i7-1280P i9-12900H i9-12900HK (×1): not an answer: CPU model numbers, not GPU architecture names.
+- i740 (×1): **to the Inbox** as Intel i740 (race): Intel's 1998 AGP 3D graphics chip, a real named GPU family.
+- i752 (×1): **to the Inbox** (judge unsure) as Intel i752 (heisenbug): Possibly an Intel i740-family graphics chip, but I cannot confirm it.
+- i9-12900 i9-12900T i9-12900K i9-12900KS (×1): not an answer: CPU model numbers, not GPU architecture names.
+- improve it (×1): not an answer: Page text, not a GPU architecture.
+- improve this article (×1): not an answer: Page text, not a GPU architecture.
+- interface (×1): not an answer: A generic term, not a GPU architecture.
+- log (×1): not an answer: A generic term, not a GPU architecture.
+- memory (×1): not an answer: A generic term, not a GPU architecture.
+- memory bandwidth (×1): not an answer: A performance metric, not a GPU architecture.
+- microarchitecture (×1): not an answer: A generic category, not a named architecture.
+- mm 2 (×1): not an answer: A unit of area, not a GPU architecture.
+- modified discrete cosine transform (×1): not an answer: A signal-processing transform, not a GPU architecture.
+- more citations (×1): not an answer: Page text, not a GPU architecture.
+- news (×1): not an answer: A word for published reports, not a GPU architecture.
+- newspapers (×1): not an answer: Printed or online news publications, not a GPU architecture.
+- nm (×1): not an answer: Nanometre unit, or the Unix symbol-listing tool, not a GPU architecture.
+- nouveau (×1): not an answer: The open-source NVIDIA driver project, not a GPU microarchitecture.
+- original research? (×1): not an answer: A publishing or academic term, not a GPU architecture.
+- pixel (×1): not an answer: A picture element, or a Google phone line, not a GPU architecture.
+- pixel shaders (×1): not an answer: A programmable shader stage and feature, not a GPU architecture.
+- plain (×1): not an answer: A generic adjective, not a GPU architecture.
+- precision (×1): not an answer: A general term for exactness, not a GPU architecture.
+- rack-mount (×1): not an answer: A server hardware form factor, not a GPU architecture.
+- refs (×1): not an answer: Short for references, not a GPU architecture.
+- relocating (×1): not an answer: A verb meaning to move, not a GPU architecture.
+- removed (×1): not an answer: A past-tense verb, not a GPU architecture.
+- render output units (×1): not an answer: ROPs are a GPU hardware component, not a named architecture.
+- resolution (×1): not an answer: A display or image measurement term, not a GPU architecture.
+- root (×1): not an answer: A superuser account or tree base, not a GPU architecture.
+- scholar (×1): not an answer: A person of learning or Google Scholar, not a GPU architecture.
+- spinning off (×1): not an answer: A business term for separating a unit, not a GPU architecture.
+- split (×1): not an answer: A general verb or noun, not a GPU architecture.
+- splitting (×1): not an answer: A general verb form, not a GPU architecture.
+- strained silicon (×1): not an answer: A fabrication technique for transistors, not a GPU architecture.
+- subheadings (×1): not an answer: A document formatting term, not a GPU architecture.
+- summary (×1): not an answer: A general word for a condensed account, not a GPU architecture.
+- summary refs log tree commit diff (×1): not an answer: A list of git commands and terms, not a GPU architecture.
+- supercomputers (×1): not an answer: A class of large computing systems, not a GPU architecture.
+- talk (×1): not an answer: Not a GPU microarchitecture; a generic word.
+- talk page (×1): not an answer: Wiki page text, not a GPU microarchitecture.
+- texture mapping units (×1): not an answer: A GPU hardware unit type, not a named architecture.
+- too long (×1): not an answer: Page text or a joke, not a GPU microarchitecture.
+- transistors (×1): not an answer: A physical component, not a GPU architecture.
+- tree (×1): not an answer: A generic data structure, not a GPU architecture.
+- unified shaders (×1): not an answer: A design concept (unified shader model), not a named microarchitecture.
+- vertex (×1): not an answer: A graphics pipeline term, not a GPU architecture.
+- vertex shaders (×1): not an answer: A shader program type, not a GPU architecture.
+- video cards (×1): not an answer: A product category, not a named microarchitecture.
+- view (×1): not an answer: Generic word or UI term, not a GPU architecture.
+- wiki/dri (×1): not an answer: A wiki path, not a GPU microarchitecture; DRI is a software infrastructure, not a GPU architecture.
+- workstation (×1): not an answer: A computer class, not a named GPU architecture.

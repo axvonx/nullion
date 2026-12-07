@@ -1,0 +1,389 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## quantum-algorithm · Name a quantum algorithm
+- 10.1103/RevModPhys.82.1 · ×1
+- 2010RvMP...82....1C · ×1
+- Acoustic levitation · ×1
+- Adiabatic Quantum Optimization · ×1
+- Adiabatic quantum computation · ×1
+- Algorithm · ×1
+- Algorithmic cooling · ×1
+- All products · ×1
+- AlphaEvolve · ×1
+- Andrew Childs' lecture notes on quantum algorithms · ×1
+- Andris Ambainis · ×1
+- Anti-gravity · ×1
+- Aram Harrow · ×1
+- Archived · ×1
+- BB84 · ×1
+- BHT · ×1
+- BPP · ×1
+- BQP · ×1
+- Background · ×1
+- Bacon–Shor · ×1
+- Bell test · ×1
+- Bell's · ×1
+- Bibcode · ×1
+- Block Encoding · ×1
+- Bohmian mechanics · ×1
+- Born rule · ×1
+- Boson Sampling · ×1
+- Boson sampling · ×1
+- Bra–ket notation · ×1
+- CSS · ×1
+- Casimir effect · ×1
+- Category · ×1
+- Cavity QED · ×1
+- Charge qubit · ×1
+- Cheatsheet · ×1
+- Chern-Simons · ×1
+- Circuit QED · ×1
+- Cirq · ×1
+- Classical capacity · ×1
+- Classical capacity entanglement-assisted · ×1
+- Classical mechanics · ×1
+- Cloak of invisibility · ×1
+- Codes 5 qubit · ×1
+- Collapse · ×1
+- Complementarity · ×1
+- Consciousness causes collapse · ×1
+- Consistent histories · ×1
+- Continuous-variable quantum information · ×1
+- Copenhagen · ×1
+- DQC1 · ×1
+- Davisson–Germer · ×1
+- Decoherence · ×1
+- Decoy state · ×1
+- Degenerate levels · ×1
+- Delayed-choice quantum eraser · ×1
+- Density matrix · ×1
+- DiVincenzo's criteria · ×1
+- Digital scent technology · ×1
+- Dirac · ×1
+- Double-slit · ×1
+- EPR paradox · ×1
+- EQP · ×1
+- Eastin–Knill · ×1
+- Element distinctness problem · ×1
+- Elitzur–Vaidman · ×1
+- Emerging technologies · ×1
+- Energy level · ×1
+- Energy level Ground state · ×1
+- Ensemble · ×1
+- Entanglement · ×1
+- Entanglement distillation · ×1
+- Entanglement swapping · ×1
+- Entanglement-assisted · ×1
+- Equations · ×1
+- Ethical hacker lab · ×1
+- Excited state · ×1
+- Experiments · ×1
+- Extensions · ×1
+- Feynman's algorithm · ×1
+- Fields · ×1
+- Flux qubit · ×1
+- Fock-state · ×1
+- Force field · ×1
+- Force field Plasma window · ×1
+- Forest/Rigetti QCS · ×1
+- Formulations · ×1
+- Franck–Hertz · ×1
+- Fundamentals · ×1
+- GKP · ×1
+- Gauss sum · ×1
+- General · ×1
+- Gleason's · ×1
+- Glossary · ×1
+- Gottesman–Knill · ×1
+- Ground state · ×1
+- HOMFLY polynomials · ×1
+- Hadamard test · ×1
+- Hadamard transform · ×1
+- Hamiltonian · ×1
+- Hamiltonian oracle model · ×1
+- Hamiltonian quantum computation · ×1
+- Hamiltonian simulation · ×1
+- Hardware Tracker · ×1
+- Heisenberg · ×1
+- Heuristic No theoretical bound · ×1
+- Hidden linear function problem · ×1
+- Hidden matching · ×1
+- Hidden shift problem · ×1
+- Hidden subgroup · ×1
+- Hidden subgroup problem · ×1
+- Hidden-variable · ×1
+- Hidden-variable Local Superdeterminism · ×1
+- History Timeline · ×1
+- Holevo's · ×1
+- IBM Quantum Platform · ×1
+- ISBN · ×1
+- Immersive virtual reality · ×1
+- Independence · ×1
+- Interaction · ×1
+- Interference · ×1
+- Interpretations · ×1
+- Introduction · ×1
+- Jones · ×1
+- Jones polynomials · ×1
+- KLM protocol · ×1
+- Klein–Gordon · ×1
+- LOCC · ×1
+- Linear optical QC · ×1
+- List · ×1
+- List of quantum algorithms · ×1
+- Local · ×1
+- Mach–Zehnder interferometer · ×1
+- Magic state distillation · ×1
+- Magnetocaloric effect · ×1
+- Majorana · ×1
+- Many-worlds · ×1
+- Matrix mechanics · ×1
+- Measurement · ×1
+- Monogamy of entanglement · ×1
+- More on our editorial stance → · ×1
+- NISQ era · ×1
+- NP-complete · ×1
+- NV center · ×1
+- Neutral atom QC · ×1
+- Newsletter · ×1
+- No-broadcasting · ×1
+- No-cloning · ×1
+- No-communication · ×1
+- No-deleting · ×1
+- No-hiding · ×1
+- No-teleportation · ×1
+- Non-local quantum computation · ×1
+- Nonlocality · ×1
+- Objective collapse · ×1
+- Old quantum theory · ×1
+- One-way quantum computer · ×1
+- One-way quantum computer cluster state · ×1
+- OpenQASM · ×1
+- Oracle separation Provable in the oracle model only · ×1
+- Other · ×1
+- PBR · ×1
+- PQC Audit · ×1
+- Path integral Monte Carlo · ×1
+- Path-integral · ×1
+- Pauli · ×1
+- Pell's equation · ×1
+- Phase qubit · ×1
+- Phase-space · ×1
+- Phased-array optics · ×1
+- Physical implementations · ×1
+- Plasma window · ×1
+- Playground · ×1
+- Popper · ×1
+- Post-quantum cryptography · ×1
+- PostBQP · ×1
+- Primality test · ×1
+- Q# · ×1
+- QBism · ×1
+- QIP · ×1
+- QMA · ×1
+- QML Reality Check · ×1
+- Qiskit · ×1
+- Quantum · ×1
+- Quantum Algorithm Zoo · ×1
+- Quantum Generative Adversarial Networks · ×1
+- Quantum Kernel Methods · ×1
+- Quantum Outpost · ×1
+- Quantum Turing machine · ×1
+- Quantum Walks · ×1
+- Quantum algorithm · ×1
+- Quantum algorithm for linear systems of equations · ×1
+- Quantum algorithms · ×1
+- Quantum amplifier · ×1
+- Quantum annealing · ×1
+- Quantum artificial life · ×1
+- Quantum biology · ×1
+- Quantum bus · ×1
+- Quantum cellular automata · ×1
+- Quantum cellular automata Quantum finite automata · ×1
+- Quantum channel · ×1
+- Quantum channel quantum network · ×1
+- Quantum chaos · ×1
+- Quantum chemistry · ×1
+- Quantum circuit · ×1
+- Quantum circuit quantum logic gate · ×1
+- Quantum coin flipping · ×1
+- Quantum communication · ×1
+- Quantum complexity theory · ×1
+- Quantum computing · ×1
+- Quantum computing Timeline · ×1
+- Quantum computing models · ×1
+- Quantum computing scaling laws · ×1
+- Quantum computing timeline · ×1
+- Quantum cosmology · ×1
+- Quantum cryptography · ×1
+- Quantum differential calculus · ×1
+- Quantum dynamics · ×1
+- Quantum electronics · ×1
+- Quantum eraser · ×1
+- Quantum error correction · ×1
+- Quantum field theory · ×1
+- Quantum field theory History · ×1
+- Quantum finite automata · ×1
+- Quantum fluctuation · ×1
+- Quantum geometry · ×1
+- Quantum gravity · ×1
+- Quantum image processing · ×1
+- Quantum imaging · ×1
+- Quantum information · ×1
+- Quantum information science · ×1
+- Quantum information science Quantum mechanics topics · ×1
+- Quantum key distribution · ×1
+- Quantum key distribution BB84 · ×1
+- Quantum logic · ×1
+- Quantum logic gates · ×1
+- Quantum machine · ×1
+- Quantum machine learning · ×1
+- Quantum machine learning quantum neural network · ×1
+- Quantum measurement problem · ×1
+- Quantum mechanics · ×1
+- Quantum mechanics topics · ×1
+- Quantum metamaterial · ×1
+- Quantum metrology · ×1
+- Quantum mind · ×1
+- Quantum money · ×1
+- Quantum mysticism · ×1
+- Quantum network · ×1
+- Quantum neural network · ×1
+- Quantum optics · ×1
+- Quantum optimization · ×1
+- Quantum optimization algorithms · ×1
+- Quantum processor benchmarks · ×1
+- Quantum processors · ×1
+- Quantum processors cloud-based · ×1
+- Quantum programming · ×1
+- Quantum secret sharing · ×1
+- Quantum sensing · ×1
+- Quantum simulation · ×1
+- Quantum simulator · ×1
+- Quantum spacetime · ×1
+- Quantum speed limit · ×1
+- Quantum state · ×1
+- Quantum state purification · ×1
+- Quantum state quantum jump · ×1
+- Quantum statistical mechanics · ×1
+- Quantum stochastic calculus · ×1
+- Quantum supremacy · ×1
+- Quantum teleportation · ×1
+- Quantum teleportation quantum energy teleportation · ×1
+- Quantum volume · ×1
+- Quantum walk · ×1
+- Qubit · ×1
+- Qubit physical vs. logical · ×1
+- Qubitization / Quantum Signal Processing · ×1
+- Quil · ×1
+- RSS · ×1
+- Random Circuit Sampling · ×1
+- Randomized benchmarking · ×1
+- Randomized benchmarking XEB · ×1
+- Rarita–Schwinger · ×1
+- Related · ×1
+- Relational · ×1
+- Relativistic quantum mechanics · ×1
+- Relaxation times · ×1
+- Relaxation times T 1 · ×1
+- RippaX Labs · ×1
+- Roadmaps · ×1
+- RouteHarden · ×1
+- Rydberg · ×1
+- S2CID · ×1
+- SARG04 · ×1
+- Safety Tech Review · ×1
+- Scattering theory · ×1
+- Schrödinger · ×1
+- Schrödinger's cat · ×1
+- Schrödinger's cat in popular culture · ×1
+- Schrödinger-HJW · ×1
+- Science · ×1
+- Seth Lloyd · ×1
+- Solovay–Kitaev · ×1
+- Spin · ×1
+- Spin -based · ×1
+- Spin qubit QC · ×1
+- Sponsors · ×1
+- Steane · ×1
+- Stern–Gerlach · ×1
+- Subscribe · ×1
+- Superconducting · ×1
+- Superdense coding · ×1
+- Superdeterminism · ×1
+- Superposition · ×1
+- Swap test · ×1
+- Symmetry · ×1
+- Tang's Dequantization · ×1
+- Technology · ×1
+- The Quantum search algorithm · ×1
+- Theorems · ×1
+- Thermoacoustic heat engine · ×1
+- This list may not reflect recent changes · ×1
+- Threshold · ×1
+- Timeline · ×1
+- Topological quantum computer · ×1
+- Toric · ×1
+- Transactional · ×1
+- Transmon · ×1
+- Trapped-ion QC · ×1
+- Triangle finding problem · ×1
+- Trotterized Hamiltonian Simulation · ×1
+- Tunnelling · ×1
+- Turaev-Viro invariant · ×1
+- Tutorials · ×1
+- Ultracold atoms · ×1
+- Uncertainty · ×1
+- Universal wave function · ×1
+- Wave function · ×1
+- Wave function Collapse · ×1
+- Wave–particle duality · ×1
+- Wayback Machine · ×1
+- Weyl · ×1
+- Wheeler's delayed choice · ×1
+- Wigner's friend · ×1
+- XEB · ×1
+- Yaoyun Shi · ×1
+- Zero-point energy · ×1
+- arXiv · ×1
+- bounded-error quantum polynomial time · ×1
+- cellular automata · ×1
+- complexity class · ×1
+- complexity theory · ×1
+- computational complexity · ×1
+- computing models · ×1
+- condition number · ×1
+- cryptography post-quantum · ×1
+- de Broglie–Bohm · ×1
+- decision problems · ×1
+- discrete Fourier transform · ×1
+- discrete logarithm · ×1
+- error correction · ×1
+- general number field sieve · ×1
+- graph isomorphism · ×1
+- hidden subgroup problem · ×1
+- http://computetube.de/#quantum Pseudo Code · ×1
+- image processing · ×1
+- in popular culture · ×1
+- integer factorization · ×1
+- key distribution · ×1
+- lattice problems · ×1
+- linear optical network · ×1
+- machine learning · ×1
+- oracle separation · ×1
+- physical vs. logical · ×1
+- probability distribution · ×1
+- quantum capacity · ×1
+- quantum computation · ×1
+- quantum computer · ×1
+- quantum computing · ×1
+- quantum convolutional · ×1
+- quantum energy teleportation · ×1
+- quantum entanglement · ×1
+- quantum gate teleportation · ×1
+- quantum logic gate · ×1
+- quantum neural network · ×1
+- quantum superposition · ×1
+- quantum supremacy · ×1
+- quantum topological invariants · ×1
+- topological quantum field theory · ×1

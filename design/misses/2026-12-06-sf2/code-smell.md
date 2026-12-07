@@ -1,0 +1,180 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## code-smell · Name a code smell
+- About us · ×1
+- Abstract Factory · ×1
+- Accidental complexity · ×1
+- Add Parameter · ×1
+- Advent of Code 2026 · ×1
+- Afraid To Fail · ×1
+- Ambiguous viewpoint · ×1
+- Anti-pattern · ×1
+- Anti-patterns · ×1
+- AntiPatterns · ×1
+- Behavioral Patterns · ×1
+- Behavioral Patterns Chain of Responsibility · ×1
+- Browse the Catalog · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Busy waiting · ×1
+- By Industry Healthcare · ×1
+- Caching failure · ×1
+- Chain of Responsibility · ×1
+- Change Bidirectional Association to Unidirectional · ×1
+- Change Preventers · ×1
+- Change Preventers Divergent Change · ×1
+- Change Reference to Value · ×1
+- Change Unidirectional Association to Bidirectional · ×1
+- Change Value to Reference · ×1
+- Circle–ellipse problem · ×1
+- Circular dependency · ×1
+- Classification of patterns · ×1
+- Clean code · ×1
+- Clever Code · ×1
+- Code Examples · ×1
+- Code Examples C# · ×1
+- Code Smells · ×1
+- Code Smells Bloaters Long Method · ×1
+- Coding by exception · ×1
+- Collapse Hierarchy · ×1
+- Composing Methods · ×1
+- Consolidate Conditional Expression · ×1
+- Consolidate Duplicate Conditional Fragments · ×1
+- Content Usage Policy · ×1
+- Couplers Feature Envy · ×1
+- Creational Patterns · ×1
+- Creational Patterns Factory Method · ×1
+- Criticism of patterns · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DLL hell · ×1
+- Dealing with Generalization · ×1
+- Dealing with Generalization Pull Up Field · ×1
+- Decompose Conditional · ×1
+- Dependency hell · ×1
+- Design Patterns · ×1
+- Design Patterns What is a Pattern What's a design pattern? · ×1
+- Design Patterns eBook · ×1
+- Developer articles · ×1
+- Dispensables Comments · ×1
+- Dmitry Zhart · ×1
+- Duplicate Observed Data · ×1
+- Encapsulate Collection · ×1
+- Encapsulate Field · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Extension conflict · ×1
+- Extract Class · ×1
+- Extract Interface · ×1
+- Extract Method · ×1
+- Extract Subclass · ×1
+- Extract Superclass · ×1
+- Extract Variable · ×1
+- Factory Method · ×1
+- Financial services · ×1
+- Form Template Method · ×1
+- Hide Delegate · ×1
+- Hide Method · ×1
+- History of patterns · ×1
+- How to refactor · ×1
+- Inconsistent Style · ×1
+- Inline Class · ×1
+- Inline Method · ×1
+- Inline Temp · ×1
+- Introduce Assertion · ×1
+- Introduce Foreign Method · ×1
+- Introduce Local Extension · ×1
+- Introduce Null Object · ×1
+- Introduce Parameter Object · ×1
+- JAR hell · ×1
+- Loop-switch sequence · ×1
+- Magic strings · ×1
+- Move Field · ×1
+- Move Method · ×1
+- Moving Features between Objects · ×1
+- Moving Features between Objects Move Method · ×1
+- Not invented here · ×1
+- Not invented here or · ×1
+- Null Check · ×1
+- Object cesspool · ×1
+- Object-Orientation Abusers · ×1
+- Object-Orientation Abusers Switch Statements · ×1
+- On GitHub · ×1
+- Organizing Data · ×1
+- Organizing Data Self Encapsulate Field · ×1
+- Other Smells · ×1
+- Other Smells Incomplete Library Class · ×1
+- Parameterize Method · ×1
+- Português Brasileiro · ×1
+- Premature optimization · ×1
+- Premium Content · ×1
+- Premium Content Design Patterns eBook · ×1
+- Preserve Whole Object · ×1
+- Pull Up Constructor Body · ×1
+- Pull Up Field · ×1
+- Pull Up Method · ×1
+- Pull requests 20 · ×1
+- Push Down Field · ×1
+- Push Down Method · ×1
+- Race hazard · ×1
+- Refactoring Course · ×1
+- Refactoring What is Refactoring Clean code · ×1
+- Refactorings Composing Methods Extract Method · ×1
+- Remove Assignments to Parameters · ×1
+- Remove Control Flag · ×1
+- Remove Middle Man · ×1
+- Remove Parameter · ×1
+- Remove Setting Method · ×1
+- Rename Method · ×1
+- Repeating yourself · ×1
+- Replace Array with Object · ×1
+- Replace Conditional with Polymorphism · ×1
+- Replace Constructor with Factory Method · ×1
+- Replace Data Value with Object · ×1
+- Replace Delegation with Inheritance · ×1
+- Replace Error Code with Exception · ×1
+- Replace Exception with Test · ×1
+- Replace Inheritance with Delegation · ×1
+- Replace Magic Number with Symbolic Constant · ×1
+- Replace Method with Method Object · ×1
+- Replace Nested Conditional with Guard Clauses · ×1
+- Replace Parameter with Explicit Methods · ×1
+- Replace Parameter with Method Call · ×1
+- Replace Subclass with Fields · ×1
+- Replace Temp with Query · ×1
+- Replace Type Code with Class · ×1
+- Replace Type Code with State/Strategy · ×1
+- Replace Type Code with Subclasses · ×1
+- Report repository · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Self Encapsulate Field · ×1
+- Separate Query from Modifier · ×1
+- Shooting the messenger · ×1
+- Shop Now! · ×1
+- Side Effects · ×1
+- Silver bullet · ×1
+- Simplifying Conditional Expressions · ×1
+- Simplifying Conditional Expressions Decompose Conditional · ×1
+- Simplifying Method Calls · ×1
+- Simplifying Method Calls Rename Method · ×1
+- Small and medium teams · ×1
+- Smell Hierarchies · ×1
+- Soft code · ×1
+- Software design pattern · ×1
+- Special Case · ×1
+- Split Temporary Variable · ×1
+- Springer Paper · ×1
+- Structural Patterns · ×1
+- Structural Patterns Adapter · ×1
+- Substitute Algorithm · ×1
+- Technical debt · ×1
+- Template Method · ×1
+- Terms & Conditions · ×1
+- TypeScript throughout · ×1
+- What is Refactoring · ×1
+- What is a Pattern · ×1
+- What's a design pattern? · ×1
+- When to refactor · ×1
+- Why should I learn patterns? · ×1

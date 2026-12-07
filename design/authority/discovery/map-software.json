@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "why": "Wikipedia's main list of GIS software. It covers open-source and commercial desktop GIS, web map servers, spatial databases and libraries such as GRASS, QGIS, GDAL and ArcGIS."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "why": "A comparison table of notable GIS software. Each entry must have its own linked Wikipedia article, so the names are reliable."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "why": "Wikipedia's list of online map and navigation services, such as Google Maps, Bing Maps, Apple Maps, HERE WeGo and Yandex Maps."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "why": "A comparison table of consumer web map services. It is a second source for map app names but may be out of date (tagged 2018)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "why": "Wikipedia category listing about 73 GIS software articles. It suits a script because the members come straight from the category."
+  },
+  {
+   "url": "https://wiki.openstreetmap.org/wiki/GIS",
+   "why": "OpenStreetMap wiki page on GIS software, listing GIS programs and geodata tools used with OSM data."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "web-attack": {
+  "+ events[evnt].name +": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "' + events[evnt].name + '"
+   }
+  ],
+  "+ item.title +": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\" + item.title + \""
+   }
+  ],
+  "+ menu.title +": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\" + menu.title + \""
+   }
+  ],
+  "Accept": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accept"
+   }
+  ],
+  "Attacks": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Attacks"
+   }
+  ],
+  "BECOME A MEMBER": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BECOME A MEMBER"
+   }
+  ],
+  "CHAPTERS": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHAPTERS"
+   }
+  ],
+  "CPLINK": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPLINK"
+   }
+  ],
+  "Follina": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Follina"
+   }
+  ],
+  "Join": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Join"
+   }
+  ],
+  "Log4Shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Log4Shell"
+   }
+  ],
+  "Logjam": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Logjam"
+   }
+  ],
+  "MAKE A DONATION": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MAKE A DONATION"
+   }
+  ],
+  "Man-in-the-browser": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Man-in-the-browser"
+   }
+  ],
+  "PROJECTS": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PROJECTS"
+   }
+  ],
+  "Shellcode": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shellcode"
+   }
+  ],
+  "Shellshock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shellshock"
+   }
+  ],
+  "Spyware": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spyware"
+   }
+  ],
+  "Star": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Star"
+   }
+  ],
+  "Store": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Store"
+   }
+  ],
+  "Watch": [
+   {
+    "source": "https://owasp.org/www-community/attacks/",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Watch"
+   }
+  ],
+  "data validation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+    "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data validation"
+   }
+  ]
+ }
+}

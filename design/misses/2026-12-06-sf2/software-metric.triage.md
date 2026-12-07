@@ -1,0 +1,144 @@
+# Missed-guess triage: software-metric.md (2026-12-06)
+
+## software-metric · Name a software metric
+
+- A conditional access (×1): not an answer: Describes an access-control concept, not a named software metric.
+- A framework for source code metrics (×1): not an answer: A generic description of a category of tooling, not a specific named metric.
+- A goto statement (×1): not an answer: A programming-language construct, not a metric.
+- ASD (×1): not an answer: Not a recognised software metric; it names a development method or organisation, not a quantitative measure.
+- ATDD (×1): not an answer: Acceptance test-driven development is a development practice, not a metric.
+- AUTOSAR (×1): not an answer: An automotive software architecture standard, not a metric.
+- Advanced Security (×1): not an answer: A product or feature name, not a metric.
+- Advanced security (×1): not an answer: A product or feature name, not a metric.
+- Agentic capabilities (×1): not an answer: A vague phrase, not a named quantitative measure.
+- An and/or pattern (×1): not an answer: A logical or coding pattern, not a metric.
+- Analyzing source code (×1): not an answer: An activity, not a named metric.
+- Architecture analysis (×1): not an answer: An activity, not a named metric.
+- Artificial intelligence (×1): not an answer: A field of computing, not a metric.
+- BDD (×1): not an answer: Behaviour-driven development is a development practice, not a metric.
+- Balanced scorecard (×1): not an answer: A business management framework, not a software metric.
+- Bauhaus Project (×1): not an answer: A research tool project, not a named metric.
+- Bugs per line of code (×1): the model's name 'Defect density' is already in the bank: This is the informal name for defect density, a published quantitative measure of defects per unit of code size.
+- Build automation (×1): not an answer: A practice, not a metric.
+- C# (×1): not an answer: A programming language, not a metric.
+- C++ (×1): not an answer: A programming language, not a metric.
+- CCO (×1): not an answer: Not a recognised software metric.
+- CD (×1): not an answer: Continuous delivery is a practice, not a metric.
+- CI (×1): not an answer: Continuous integration is a practice, not a metric.
+- CMMI (×1): not an answer: A process maturity model, not a software metric.
+- Changing instance modes (×1): not an answer: Not a named quantitative measure.
+- Cockburn Scale (×1): not an answer: It is a classification of agile methodologies, not a quantitative measure.
+- Comment density [ 3 ] (×1): **to the Inbox** as Comment density (leak): It is a standard size-based code metric (comment lines relative to total lines) with published definitions.
+- Computer programming (×1): not an answer: It is a discipline, not a metric.
+- Computer science (×1): not an answer: It is a field of study, not a metric.
+- Configuration management (×1): not an answer: It is a process discipline, not a quantitative measure.
+- Connascent software components (×1): not an answer: Connascence is a coupling property, not a named quantitative metric.
+- Constructive Cost Model (×1): not an answer: COCOMO is an estimation model rather than a named metric, so I am unsure it qualifies.
+- Corrective Commit Probability [ 7 ] (×1): **to the Inbox** as Corrective Commit Probability (heisenbug): It is a named change-history metric from the Mockus and Votta line of mining research.
+- Cycle time (×1): **to the Inbox** as Cycle time (leak): It is a named flow metric from Lean and Kanban software process literature.
+- Cyclomatic complexity density [ 4 ] [ 5 ] (×1): **to the Inbox** as Cyclomatic complexity density (race): It is cyclomatic complexity normalised by size, a named metric with published definitions.
+- D ≥ 20% to < 50% (×1): not an answer: It is a numeric range, not a named metric.
+- DAD (×1): not an answer: Disciplined Agile Delivery is a process framework, not a metric.
+- DDD (×1): not an answer: Domain-Driven Design is a design approach, not a metric.
+- DSDM (×1): not an answer: Dynamic Systems Development Method is a process framework, not a metric.
+- Data modeling (×1): not an answer: It is a design activity, not a metric.
+- Defect removal rate (×1): **to the Inbox** as Defect removal rate (leak): It is a quality metric used in software process literature, though defect removal efficiency is the more canonical form.
+- Deployment management (×1): not an answer: It is a process activity, not a metric.
+- Design predicates (×1): not an answer: It is not an established named software metric.
+- Duplicate code (×1): not an answer: It is a code smell; the related duplication percentage is a metric, but the bare term is not one.
+- Electrical and electronics engineering (×1): not an answer: It is an engineering discipline, not a metric.
+- FDD (×1): not an answer: Feature-Driven Development is a process methodology, not a metric.
+- First pass yield (×1): not an answer: It is a manufacturing measure, and I am unsure it has an established software-metric definition.
+- GQM (×1): not an answer: Goal Question Metric is a measurement methodology, not a metric.
+- GUI builder (×1): not an answer: It is a software tool, not a metric.
+- GitBook's documentation (×1): not an answer: It is a documentation product, not a metric.
+- Goal Question-Metric (×1): not an answer: GQM is a goal-driven measurement paradigm rather than a single named quantitative measure.
+- HIS Source Code Metrics (×1): **to the Inbox** as HIS Source Code Metrics (leak): A published set of named source-code metrics from the Hersteller Initiative Software working group.
+- HIS Source Code Metrics version 1.3.1 01.04.2008 (×1): the model's name 'HIS Source Code Metrics' is **in the Inbox only: still rejected in play**: The same HIS metrics set, with the version and date appended, and few players would type that exact form.
+- Halstead Complexity (×1): the model's name 'Halstead complexity measures' is already in the bank: Maurice Halstead's published metrics such as volume, difficulty and effort, defined in 1977.
+- IDE (×1): not an answer: An integrated development environment is a tool, not a metric.
+- IEEE standards (×1): not an answer: A body of standards, not a named quantitative measure.
+- IID (×1): not an answer: Iterative and incremental development is a process model, not a metric.
+- IREB (×1): not an answer: The International Requirements Engineering Board is a certification body, not a metric.
+- ISO/IEC standards (×1): not an answer: A family of standards, not a named quantitative measure.
+- ITIL (×1): not an answer: ITIL is an IT service management framework, not a metric.
+- Imagix 4D (×1): not an answer: A commercial code-analysis tool, not a metric.
+- Infrastructure as code (×1): not an answer: A practice for managing infrastructure, not a metric.
+- Instance administration (×1): not an answer: An operational administration task, not a metric.
+- Instruction path length (×1): not an answer: Unsure whether it has a published software-engineering definition rather than only a performance-measurement usage.
+- Keyboard shortcuts (×1): not an answer: A user-interface feature, not a metric.
+- List of tools for static code analysis (×1): not an answer: A list of tools, not a metric.
+- MDE (×1): not an answer: Model-driven engineering is a development approach, not a metric.
+- MSF (×1): not an answer: Microsoft Solutions Framework is a process framework, not a metric.
+- Managing your account (×1): not an answer: An account-settings topic, not a metric.
+- Managing your tokens (×1): not an answer: An account or access-management topic, not a metric.
+- Metrics of Object Oriented Software (×1): not an answer: A generic phrase, not a specific named metric; unsure which published measure it refers to.
+- Monitoring code metrics (×1): not an answer: A general activity, not a named metric.
+- Monitoring metrics (×1): not an answer: A general activity, not a named metric.
+- New code definitions (×1): not an answer: A configuration concept in code-quality tools, not a metric.
+- Next Monitoring metrics (×1): not an answer: Not a named metric.
+- Number of lines of code (×1): **to the Inbox** as Lines of code (LOC) (off-by-one): A standard size metric counting source lines, widely defined in software engineering literature.
+- OMG (×1): not an answer: Abbreviation of the Object Management Group, an organization rather than a metric.
+- Object Management Group (×1): not an answer: A standards consortium, not a software metric.
+- One of these statements (×1): not an answer: Not a metric name.
+- Open Hub (×1): not an answer: A website for open-source project analytics, not a metric.
+- Orthogonal defect classification (×1): not an answer: A categorical defect classification scheme, not a quantitative measure.
+- PMBOK (×1): not an answer: The Project Management Body of Knowledge, a guide rather than a metric.
+- PP (×1): not an answer: Ambiguous abbreviation with no clear named software metric.
+- PSP (×1): not an answer: Personal Software Process, a development process rather than a metric.
+- Part of a series on (×1): not an answer: Not a metric name.
+- Portfolio dashboards (×1): not an answer: A management reporting view, not a metric.
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP (×1): not an answer: A list of practices, not a single named metric.
+- Previous Introduction (×1): not an answer: Not a metric name.
+- Program execution time (×1): not an answer: A generic performance notion, not a specifically named metric with a published definition.
+- Program load time (×1): not an answer: A generic performance notion, not a specifically named metric with a published definition.
+- Program size (×1): not an answer: A generic term for size, not a specifically named metric.
+- Programming complexity (×1): not an answer: A generic term; specific named complexity metrics exist but this phrase is not one.
+- Programming languages (×1): not an answer: Not a metric.
+- Programming languages C (×1): not an answer: Not a metric.
+- Project administration (×1): not an answer: A management activity, not a metric.
+- Project dashboards (×1): not an answer: A reporting view, not a metric.
+- Project management (×1): not an answer: A discipline, not a metric.
+- Quality assurance (×1): not an answer: A process discipline, not a metric.
+- Quickstart guides (×1): not an answer: Documentation, not a metric.
+- RAD (×1): not an answer: Rapid Application Development, a methodology rather than a metric.
+- RUP (×1): not an answer: Rational Unified Process is a software development process framework, not a metric.
+- Related online learning (×1): not an answer: Not a software metric or any recognised measure.
+- Release automation (×1): not an answer: A practice in software delivery, not a quantitative measure.
+- Reuse metrics (×1): not an answer: A generic category of measures, not a single named metric with a published definition.
+- Ripple effect (×1): not an answer: A concept describing change propagation, not a named quantitative metric.
+- SBE (×1): not an answer: Specification by Example, a practice for requirements, not a metric.
+- SEMAT (×1): not an answer: Software Engineering Method and Theory, an initiative for software engineering methods, not a metric.
+- SWEBOK (×1): not an answer: The Guide to the Software Engineering Body of Knowledge, a reference work, not a metric.
+- Security-related rules (×1): not an answer: A vague category of static analysis rules, not a named quantitative measure.
+- Software Metrics (×1): not an answer: The general field name, not a specific named metric.
+- Software Metrics Metamodel (×1): not an answer: The OMG Software Metrics Metamodel defines how metrics are modelled; it is not itself a metric.
+- Software defect indicator (×1): not an answer: A generic description, not a named metric with a published definition.
+- Software development (×1): not an answer: A general activity, not a metric.
+- Software development effort estimation (×1): not an answer: A process activity, not a named quantitative measure.
+- Software engineering (×1): not an answer: The discipline itself, not a metric.
+- Software map (×1): not an answer: Not a recognised software metric.
+- Software measurement (×1): not an answer: The activity of measuring, not a specific metric.
+- Software metric (×1): not an answer: The generic term itself, not a named instance of a metric.
+- Software package metrics (×1): **to the Inbox** as Software package metrics (race): Robert C. Martin's package metrics (Ca, Ce, I, A, D) are a named, published set of package-level coupling and stability measures.
+- Software parametric models (×1): not an answer: A category of cost estimation models, not a single named metric.
+- Software quality (×1): not an answer: A broad concept, not a quantitative measure.
+- Software sizing (×1): not an answer: A general activity of estimating size, not a named metric.
+- Software visualization (×1): not an answer: A technique for presenting software, not a metric.
+- SonarQube Metric Definitions (×1): not an answer: A documentation page listing many metrics, not a single named metric.
+- SonarQube Server (×1): not an answer: A software product, not a metric.
+- SonarQube glossary (×1): not an answer: A glossary of terms, not a named quantitative measure.
+- TDD (×1): not an answer: Test-driven development is a development practice, not a metric.
+- TSP (×1): not an answer: Team Software Process is a process framework, not a metric.
+- The && and || operators (×1): not an answer: These are logical operators in programming languages, not software metrics.
+- The ? ternary operator (×1): not an answer: The ternary conditional is a language construct, not a metric.
+- The Simple Function Point method (×1): the model's name 'Simple Function Point' is already in the bank: Simple Function Point is a published function-point-based sizing measure of software.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer, not a metric.
+- UML modeling (×1): not an answer: UML is a modelling notation, not a quantitative measure.
+- UP (×1): not an answer: The Unified Process is a development process, not a metric.
+- User experience (×1): not an answer: A general design concept, not a named software metric.
+- Using a project badge (×1): not an answer: An action or practice, not a metric.
+- Using applications (×1): not an answer: An activity, not a metric.
+- Viewing projects (×1): not an answer: An activity, not a metric.
+- WEAVE score (×1): not an answer: I cannot confirm a published software metric by this name.
+- XP (×1): not an answer: Extreme Programming is a methodology, not a metric.

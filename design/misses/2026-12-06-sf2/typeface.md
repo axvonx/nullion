@@ -1,0 +1,787 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## typeface · Name a font or typeface
+- AI Disclaimer · ×1
+- Academy Engraved · ×1
+- Adelle Sans · ×1
+- Adobe Originals · ×1
+- Adrian Frutiger · ×1
+- Agate · ×1
+- Aharoni · ×1
+- Aharoni Bold · ×1
+- Aharoni [ 6 ] · ×1
+- Akzidenz-Grotesk and derivatives like Gothic 725 · ×1
+- Al Bayan · ×1
+- Aldhabi · ×1
+- Aldhabi [ 6 ] · ×1
+- Alignment · ×1
+- All caps · ×1
+- American Scribe · ×1
+- Andalus · ×1
+- Andalus [ 6 ] · ×1
+- Angsana New · ×1
+- Angsana New [ 6 ] · ×1
+- AngsanaUPC · ×1
+- AngsanaUPC [ 6 ] · ×1
+- Anonymous Pro [ 1 ] · ×1
+- Antiqua · ×1
+- Antique Olive and derivatives like Incised 901 · ×1
+- Anuthin Wongsunkakon · ×1
+- Aparajita · ×1
+- Aparajita [ 6 ] · ×1
+- Apple Braille · ×1
+- Apple Casual · ×1
+- Apple Garamond · ×1
+- Apple Gothic · ×1
+- Apple LiGothic · ×1
+- Apple LiSung · ×1
+- Apple Myungjo · ×1
+- Apple's documentation · ×1
+- AppleWorks · ×1
+- AquaKana · ×1
+- Arabic · ×1
+- Arabic Typesetting · ×1
+- Arial Hebrew · ×1
+- Arial Nova · ×1
+- Arial [ 6 ] · ×1
+- Armenian · ×1
+- Arno * · ×1
+- Ascender · ×1
+- Aurora and derivatives like News 706 · ×1
+- Ayuthaya · ×1
+- BIZ UDMincho Medium · ×1
+- BMP · ×1
+- Baghdad · ×1
+- Bahnschrift · ×1
+- Bahnschrift [ 6 ] · ×1
+- Bank Script · ×1
+- Baseline · ×1
+- Baskerville MT · ×1
+- Bastarda · ×1
+- Batang [ 6 ] · ×1
+- BatangChe [ 6 ] · ×1
+- Bauhaus 93 · ×1
+- Beijing · ×1
+- Bembo and derivatives like Aldine 401 · ×1
+- Bengali · ×1
+- BiauKai · ×1
+- Big Caslon · ×1
+- Bitstream Symbols · ×1
+- Blackboard bold · ×1
+- Blackletter · ×1
+- Blackletter type · ×1
+- Blog · ×1
+- Bodoni 72 · ×1
+- Body height · ×1
+- Bold · ×1
+- Book Antiqua · ×1
+- Book Antiqua [ 2 ] · ×1
+- Bradley Hand Bold · ×1
+- Browallia New · ×1
+- Browallia New [ 6 ] · ×1
+- BrowalliaUPC · ×1
+- BrowalliaUPC [ 6 ] · ×1
+- Bullet · ×1
+- Bézier curves · ×1
+- CJK characters · ×1
+- Calibri [ 6 ] · ×1
+- Calisto MT [ 2 ] · ×1
+- Calligraphy · ×1
+- Cambria Math [ 6 ] · ×1
+- Cambria [ 6 ] · ×1
+- Camel case · ×1
+- Canadian Syllabics · ×1
+- Candara [ 6 ] · ×1
+- Canela · ×1
+- Canons of page construction · ×1
+- Cantonese · ×1
+- Cap height · ×1
+- Capitalization · ×1
+- Capitals · ×1
+- Cascadia Code [ 6 ] · ×1
+- Casey · ×1
+- Caslon Antique / Fifteenth Century · ×1
+- Caslon Wyld · ×1
+- Category · ×1
+- Century Gothic * · ×1
+- Century Gothic [ 2 ] · ×1
+- Century Schoolbook · ×1
+- Century Schoolbook Monospace · ×1
+- Chalkboard · ×1
+- Chalkduster · ×1
+- Character · ×1
+- Character encoding · ×1
+- Charcoal CY · ×1
+- Cheltenham and derivatives like Gloucester · ×1
+- Cherokee · ×1
+- Chinese · ×1
+- Choc and derivatives like Staccato 555 · ×1
+- Cicero · ×1
+- Cloud fonts in Office · ×1
+- Cochin and derivatives like Engravers' Oldstyle 205 · ×1
+- Code2001 · ×1
+- Color printing · ×1
+- Column · ×1
+- Comic Mono [ 3 ] · ×1
+- Comic Sans MS [ 6 ] · ×1
+- Computer font · ×1
+- Consolas Designer · ×1
+- Consolas [ 6 ] · ×1
+- Constantia [ 6 ] · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Cooper · ×1
+- Copperplate · ×1
+- Corbel [ 6 ] · ×1
+- Cordia New · ×1
+- Cordia New [ 6 ] · ×1
+- CordiaUPC · ×1
+- CordiaUPC [ 6 ] · ×1
+- Core fonts for the Web · ×1
+- Coronet and derivatives like Ribbon 131 · ×1
+- Corsiva Hebrew · ×1
+- Counter · ×1
+- Courier Courier New · ×1
+- Courier New [ 6 ] · ×1
+- Cousine Designer · ×1
+- Cyrillic · ×1
+- Cyrillic PT Fonts · ×1
+- DFKai-SB · ×1
+- DFKai-SB [ 6 ] · ×1
+- Dark · ×1
+- Dash · ×1
+- DaunPenh · ×1
+- DaunPenh [ 6 ] · ×1
+- David · ×1
+- David [ 6 ] · ×1
+- DecoType Naskh · ×1
+- DengXian · ×1
+- DengXian [ 6 ] · ×1
+- Descender · ×1
+- Desktop publishing · ×1
+- Devanagari · ×1
+- Diacritics · ×1
+- Didone · ×1
+- Digital typography · ×1
+- DilleniaUPC · ×1
+- DilleniaUPC [ 6 ] · ×1
+- Dingbat · ×1
+- Display · ×1
+- Display typeface · ×1
+- Display typeface script · ×1
+- DokChampa · ×1
+- DokChampa [ 6 ] · ×1
+- Domaine · ×1
+- Dotum [ 6 ] · ×1
+- DotumChe [ 6 ] · ×1
+- Droid Sans Mono [ 5 ] · ×1
+- Druk · ×1
+- East Asian · ×1
+- Ebrima [ 6 ] · ×1
+- El Capitan · ×1
+- Em · ×1
+- Emoji · ×1
+- En · ×1
+- Envy Code R [ 6 ] · ×1
+- Estrangelo Edessa · ×1
+- Estrangelo Edessa [ 6 ] · ×1
+- Etaoin shrdlu · ×1
+- Ethiopic · ×1
+- EucrosiaUPC · ×1
+- EucrosiaUPC [ 6 ] · ×1
+- Euphemia UCAS · ×1
+- Euphemia [ 6 ] · ×1
+- Eurostile and derivatives like Square 721 · ×1
+- Even working · ×1
+- Everson Mono [ 7 ] · ×1
+- FF Meta * · ×1
+- Fabrizio Schiavi · ×1
+- Fallback font · ×1
+- Family · ×1
+- Family Name · ×1
+- FangSong · ×1
+- FangSong [ 6 ] · ×1
+- Fangsong · ×1
+- Fat face · ×1
+- Feature On Demand · ×1
+- Figure space · ×1
+- File:Magneto font.svg · ×1
+- Fira Code [ 8 ] · ×1
+- Fira Mono [ 9 ] · ×1
+- Fira Mono and Fira Code · ×1
+- Fira Sans and variants · ×1
+- Font · ×1
+- Font catalog · ×1
+- Font computer · ×1
+- Font family · ×1
+- Font management software · ×1
+- Fontographer · ×1
+- Fonts on the Mac · ×1
+- For position only · ×1
+- Founders Grotesk · ×1
+- FrankRuehl · ×1
+- FrankRuehl [ 6 ] · ×1
+- Franklin Gothic * · ×1
+- Franklin Gothic Medium · ×1
+- Franklin Gothic [ 6 ] · ×1
+- Free UCS Outline Fonts · ×1
+- FreeMono · ×1
+- FreeMono [ 10 ] · ×1
+- FreesiaUPC · ×1
+- FreesiaUPC [ 6 ] · ×1
+- Frutiger and derivatives like Humanist 777 · ×1
+- Gabriola [ 6 ] · ×1
+- Gadget · ×1
+- Gadugi · ×1
+- Gadugi [ 6 ] · ×1
+- Gaelic type · ×1
+- Gautami [ 6 ] · ×1
+- Geeza Pro · ×1
+- Geezah · ×1
+- Geneva CY · ×1
+- Georgia [ 6 ] · ×1
+- Gill Sans * Gill Sans Schoolbook · ×1
+- Gill Sans Nova · ×1
+- Gisha · ×1
+- Gisha [ 6 ] · ×1
+- GitHub issue #188 · ×1
+- Glyph · ×1
+- Go Mono [ 11 ] · ×1
+- Google · ×1
+- Gotham * · ×1
+- Goudy · ×1
+- Goudy Old Style / Goudy · ×1
+- Goudy Stout · ×1
+- Grand Slang · ×1
+- Grasset · ×1
+- Greek · ×1
+- Gujarati · ×1
+- Gulim [ 6 ] · ×1
+- GulimChe [ 6 ] · ×1
+- Gung Seoche · ×1
+- Gungsuh [ 6 ] · ×1
+- GungsuhChe [ 6 ] · ×1
+- Gurmukhi · ×1
+- Hack [ 12 ] · ×1
+- Handwriting · ×1
+- Handwriting script · ×1
+- Hangangche · ×1
+- Hanging punctuation · ×1
+- Hanja · ×1
+- Harlow Solid Italic · ×1
+- HeadlineA · ×1
+- Hebrew · ×1
+- Hebrew script · ×1
+- Hei · ×1
+- Helvetica CY · ×1
+- Helvetica Neue · ×1
+- Helvetica and derivatives like Helvetica Neue and Swiss 721 · ×1
+- Herculanum · ×1
+- Hermann Zapf · ×1
+- High Sierra · ×1
+- High contrast · ×1
+- Hinting · ×1
+- Hiragino Mincho Pro · ×1
+- Hiragino Mincho ProN · ×1
+- History of Western typography · ×1
+- HoloLens MDL2 Assets · ×1
+- Horizon · ×1
+- Horizontal aspects · ×1
+- Humanist · ×1
+- Hyphen · ×1
+- Hyphen minus sign · ×1
+- Höfðaletur · ×1
+- IBM Plex Mono * · ×1
+- IBM Plex Mono [ 13 ] · ×1
+- IBM Plex Sans * · ×1
+- IBM Plex Serif * · ×1
+- IPA · ×1
+- ISO 8859-x · ×1
+- ITF Devanagari · ×1
+- Image · ×1
+- Impact [ 6 ] · ×1
+- Inai Mathi · ×1
+- InaiMathi · ×1
+- Inconsolata [ 14 ] · ×1
+- Indic scripts · ×1
+- Initial · ×1
+- Ink Free · ×1
+- Ink Free [ 6 ] · ×1
+- Ink trap · ×1
+- Insular · ×1
+- Intel One Mono [ 15 ] · ×1
+- Intellectual property protection of typefaces · ×1
+- Intentionally blank page · ×1
+- Interpunct · ×1
+- Iosevka [ 16 ] · ×1
+- IrisUPC · ×1
+- IrisUPC [ 6 ] · ×1
+- Iskoola Pota · ×1
+- Iskoola Pota [ 6 ] · ×1
+- Italics · ×1
+- Japanese · ×1
+- Japanese Gothic · ×1
+- JasmineUPC · ×1
+- JasmineUPC [ 6 ] · ×1
+- Javanese · ×1
+- Javanese Text · ×1
+- Javanese Text [ 6 ] · ×1
+- JetBrains Mono [ 17 ] · ×1
+- Johnston/New Johnston · ×1
+- Jung Gothic · ×1
+- Kabel and clones like Geometric 231 · ×1
+- Kai · ×1
+- KaiTi · ×1
+- KaiTi [ 6 ] · ×1
+- Kaiti SC · ×1
+- Kalinga · ×1
+- Kalinga [ 6 ] · ×1
+- Kannada · ×1
+- Kartika · ×1
+- Kartika [ 6 ] · ×1
+- Kerning · ×1
+- Keyboard · ×1
+- Khmer UI · ×1
+- Khmer UI [ 6 ] · ×1
+- KodchiangUPC · ×1
+- KodchiangUPC [ 6 ] · ×1
+- Kohinoor Devanagari · ×1
+- Kokila · ×1
+- Kokila [ 6 ] · ×1
+- Korean · ×1
+- Koren · ×1
+- Krungthep · ×1
+- KufiStandard GK · ×1
+- Lao · ×1
+- Lao UI [ 6 ] · ×1
+- Latha · ×1
+- Latha [ 6 ] · ×1
+- Latin · ×1
+- Latin Wide · ×1
+- Leader · ×1
+- Leading · ×1
+- Leelawadee · ×1
+- Leelawadee UI · ×1
+- Leelawadee UI [ 6 ] · ×1
+- Leelawadee [ 6 ] · ×1
+- Legibility Group · ×1
+- Letter Gothic [ 18 ] · ×1
+- Letter case · ×1
+- Letter spacing · ×1
+- Lettering · ×1
+- Letterpress · ×1
+- Levenim MT · ×1
+- Levenim MT [ 6 ] · ×1
+- Lexia · ×1
+- LiHei Pro · ×1
+- LiSong Pro · ×1
+- Ligature · ×1
+- Light · ×1
+- LilyUPC · ×1
+- LilyUPC [ 6 ] · ×1
+- Line length · ×1
+- List · ×1
+- List of Apple typefaces · ×1
+- List of CJK fonts · ×1
+- List of display typefaces · ×1
+- List of monospaced typefaces · ×1
+- List of public signage typefaces · ×1
+- List of sans serif typefaces · ×1
+- List of script typefaces · ×1
+- List of serif typefaces · ×1
+- List of typefaces · ×1
+- List of typefaces designed by Frederic Goudy · ×1
+- List of typefaces included with Microsoft Windows · ×1
+- List of typefaces included with macOS · ×1
+- Lorem ipsum · ×1
+- Lucas de Groot · ×1
+- Lucida * and variants · ×1
+- Lucida Bright * · ×1
+- Lucida Console · ×1
+- Lucida Console [ 20 ] · ×1
+- Lucida Console [ 6 ] · ×1
+- Lucida Sans · ×1
+- Ludwig & Mayer · ×1
+- Luminari · ×1
+- MES-1 · ×1
+- MS Gothic [ 6 ] · ×1
+- MS Mincho [ 6 ] · ×1
+- MS PGothic [ 6 ] · ×1
+- MS PMincho [ 6 ] · ×1
+- MS UI Gothic [ 6 ] · ×1
+- MV Boli [ 6 ] · ×1
+- Mac OS 8 · ×1
+- Mac OS 8.5 · ×1
+- Mac OS 9 · ×1
+- Mac OS X 10.0 · ×1
+- Mac OS X 10.5 · ×1
+- Macintosh · ×1
+- Magneto · ×1
+- Main article · ×1
+- Malayalam · ×1
+- Malgun Gothic [ 6 ] · ×1
+- Manchu · ×1
+- Mangal · ×1
+- Mangal [ 6 ] · ×1
+- Margin · ×1
+- Marion · ×1
+- Marker Felt · ×1
+- Marlett [ 6 ] · ×1
+- Matthew Carter · ×1
+- Mean line · ×1
+- Melior and derivatives like Zapf Elliptical 711 · ×1
+- Menlo [ 21 ] · ×1
+- Metric units · ×1
+- Microprinting · ×1
+- Microsoft Himalaya · ×1
+- Microsoft New Tai Lue · ×1
+- Microsoft Office · ×1
+- Microsoft PhagsPa · ×1
+- Microsoft PhagsPa [ 6 ] · ×1
+- Microsoft Tai Le · ×1
+- Microsoft Tai Le [ 6 ] · ×1
+- Microsoft Uighur · ×1
+- Microsoft Uighur [ 6 ] · ×1
+- Microsoft Windows · ×1
+- Microsoft YaHei [ 6 ] · ×1
+- Microsoft Yi Baiti · ×1
+- Microtypography · ×1
+- Minchō · ×1
+- Ming · ×1
+- Ming/Song · ×1
+- MingLiU · ×1
+- MingLiU-ExtB · ×1
+- MingLiU_HKSCS [ 6 ] · ×1
+- Minion * · ×1
+- Miriam · ×1
+- Miriam Fixed [ 6 ] · ×1
+- Miriam [ 6 ] · ×1
+- Mistral and derivatives like Staccato 222 · ×1
+- Modern · ×1
+- Modernised Old Style · ×1
+- Monaco CY · ×1
+- Monaco [ 22 ] · ×1
+- Mongolian · ×1
+- Mongolian Baiti · ×1
+- Mongolian Baiti [ 6 ] · ×1
+- Monofur [ 23 ] · ×1
+- Monospace · ×1
+- Monospaced · ×1
+- Monospaced font · ×1
+- Monotype LingWai Medium · ×1
+- MoolBoran · ×1
+- MoolBoran [ 6 ] · ×1
+- Movable type · ×1
+- Mrs Eaves * · ×1
+- Mshtakan · ×1
+- Multilingual · ×1
+- Myanmar · ×1
+- Myanmar Text · ×1
+- Myanmar Text [ 6 ] · ×1
+- Myriad * · ×1
+- Myriad Arabic · ×1
+- N'Ko · ×1
+- NK57 Monospace [ 25 ] · ×1
+- NSimSun [ 6 ] · ×1
+- Nadeem · ×1
+- Narkisim · ×1
+- Narkisim [ 6 ] · ×1
+- Naskh · ×1
+- Naskh Arabic · ×1
+- Nastaliq Navees · ×1
+- National Fonts · ×1
+- New Peninim · ×1
+- New Tai Lue · ×1
+- News Gothic MT · ×1
+- Nimbus Sans Global · ×1
+- Nirmala UI [ 6 ] · ×1
+- Non-alphabetic · ×1
+- Noteworthy · ×1
+- Noto Mono [B] Designer · ×1
+- Noto Sans [ 2 ] · ×1
+- Noto Serif * · ×1
+- Noto Serif [ 2 ] · ×1
+- Nyala [ 6 ] · ×1
+- OCR A Extended · ×1
+- OCR-A Designer · ×1
+- OCR-B Designer · ×1
+- OS X El Capitan · ×1
+- Oblique · ×1
+- October · ×1
+- Odia · ×1
+- Old English Text MT and clones like Cloister Black · ×1
+- Old English Text and clones like Cloister Black · ×1
+- Operator Mono · ×1
+- Optima Zapf Humanist 601 · ×1
+- Orator Designer · ×1
+- Ornaments · ×1
+- Osaka · ×1
+- Other · ×1
+- Overshoot · ×1
+- Oxygen Mono [ 26 ] · ×1
+- PC Myungjo · ×1
+- PT Mono [ 30 ] · ×1
+- Page numbering · ×1
+- Pagination · ×1
+- Palatino Linotype [ 6 ] · ×1
+- Pangram · ×1
+- Paper size · ×1
+- Paragraph · ×1
+- Paris · ×1
+- Penmanship · ×1
+- Penmanship Handwriting · ×1
+- Perpetua and derivatives like Lapidary 333 · ×1
+- Phags-pa · ×1
+- Phosphate · ×1
+- Phototypesetting · ×1
+- Pica · ×1
+- Pilgiche · ×1
+- Pitch · ×1
+- Plantagenet Cherokee · ×1
+- Plantin and derivatives like Aldine 721 · ×1
+- Point · ×1
+- Point traditional point-size names · ×1
+- PragmataPro [ 27 ] · ×1
+- Prestige Elite [ 28 ] · ×1
+- Previous Versions · ×1
+- Privacy · ×1
+- ProFont [ 29 ] · ×1
+- Produkt · ×1
+- Proportional · ×1
+- Publico · ×1
+- Pull quote · ×1
+- Punchcutting · ×1
+- Punctuation · ×1
+- Punctuation and other typographic symbols · ×1
+- QuickDraw GX · ×1
+- Quotes · ×1
+- RATP Group · ×1
+- Raanana · ×1
+- Raavi · ×1
+- Raavi [ 6 ] · ×1
+- Rasterization · ×1
+- Record type · ×1
+- Recto and verso · ×1
+- Red Hat Bugzilla · ×1
+- Related articles · ×1
+- Related template · ×1
+- Reversing type · ×1
+- Revised · ×1
+- River · ×1
+- Roboto Mono [ 31 ] · ×1
+- Rockwell and clones like Geometric Slabserif 712 · ×1
+- Rod · ×1
+- Rod [ 6 ] · ×1
+- Roman type · ×1
+- Rotation · ×1
+- Rotis * · ×1
+- Rudolph Ruzicka · ×1
+- Runaround · ×1
+- Russian Federation · ×1
+- SMP · ×1
+- SST Typewriter · ×1
+- ST FangSong · ×1
+- ST FangSong 2 · ×1
+- ST Heiti · ×1
+- ST Kaiti · ×1
+- ST Song · ×1
+- STIX Fonts · ×1
+- Sakkal Majalla · ×1
+- Sakkal Majalla [ 6 ] · ×1
+- Sand · ×1
+- Sans-serif · ×1
+- Sanskrit Text · ×1
+- Sanskrit Text [ 6 ] · ×1
+- Sathu · ×1
+- Sauber Script · ×1
+- Savoye LET · ×1
+- Script · ×1
+- Script / Display · ×1
+- Script / display · ×1
+- Script typeface · ×1
+- Segoe Fluent Icons · ×1
+- Segoe MDL2 Assets · ×1
+- Segoe MDL2 Assets [ 6 ] · ×1
+- Segoe Print · ×1
+- Segoe Print [ 6 ] · ×1
+- Segoe Script [ 6 ] · ×1
+- Segoe UI Emoji · ×1
+- Segoe UI Emoji [ 6 ] · ×1
+- Segoe UI Historic · ×1
+- Segoe UI Historic [ 6 ] · ×1
+- Segoe UI Mono · ×1
+- Segoe UI Symbol [ 6 ] · ×1
+- Segoe UI Variable · ×1
+- Segoe UI Variable [ 6 ] · ×1
+- Segoe UI [ 6 ] · ×1
+- Sentence spacing · ×1
+- Seoul · ×1
+- Serif · ×1
+- Serif Antiqua · ×1
+- Shin Myungjo Neue · ×1
+- Shonar Bangla · ×1
+- Shonar Bangla [ 6 ] · ×1
+- Shree Devanagari 714 · ×1
+- Shruti [ 6 ] · ×1
+- Sierra · ×1
+- SignPainter · ×1
+- Silom · ×1
+- SimHei [ 6 ] · ×1
+- SimSun [ 6 ] · ×1
+- SimSun-ExtB [ 6 ] · ×1
+- SimSun-ExtG [ 16 ] · ×1
+- Simplified · ×1
+- Simplified Arabic [ 6 ] · ×1
+- Simplified Chinese · ×1
+- Sinhala · ×1
+- Sitka · ×1
+- Sitka Banner [ 6 ] · ×1
+- Sitka Display [ 6 ] · ×1
+- Sitka Heading [ 6 ] · ×1
+- Sitka Small [ 6 ] · ×1
+- Sitka Subheading [ 6 ] · ×1
+- Sitka Text [ 6 ] · ×1
+- Slab serif · ×1
+- Small caps · ×1
+- Snake case · ×1
+- Songti · ×1
+- Sort · ×1
+- Source Code Pro [ 32 ] · ×1
+- Space · ×1
+- Specialist · ×1
+- Spleen [ 33 ] · ×1
+- Spot Mono · ×1
+- Squarish Sans CT · ×1
+- Stephenson Blake · ×1
+- Steve Matteson · ×1
+- Style guide · ×1
+- Subscript and superscript · ×1
+- Sukothai · ×1
+- Sumner Stone · ×1
+- Superclarendon · ×1
+- Superfamilies · ×1
+- Swash · ×1
+- Sylfaen [ 6 ] · ×1
+- Symbol [ 6 ] · ×1
+- Syriac · ×1
+- Tae Graphic · ×1
+- Tahoma [ 4 ] has a very extensive character set including: · ×1
+- Tahoma [ 6 ] · ×1
+- Taipei · ×1
+- Tamil · ×1
+- Technical lettering · ×1
+- Techno · ×1
+- Telugu · ×1
+- Tengwar · ×1
+- Terminus Class · ×1
+- Terms of Use · ×1
+- Text figures · ×1
+- Text shaping · ×1
+- Textile · ×1
+- Textualis · ×1
+- Thaana · ×1
+- Thai · ×1
+- Thai National Fonts · ×1
+- Thesis Sans * · ×1
+- Thin space · ×1
+- Thonburi · ×1
+- Tibetan script · ×1
+- Tifinagh · ×1
+- Times CY · ×1
+- Times New Roman [ 6 ] · ×1
+- Title case · ×1
+- Tittle · ×1
+- Titus Cyberbit Basic · ×1
+- Trademarks · ×1
+- Traditional · ×1
+- Traditional Chinese · ×1
+- Transitional serif · ×1
+- Trattatello · ×1
+- Trebuchet MS [ 6 ] · ×1
+- TrueType · ×1
+- Tunga · ×1
+- Tunga [ 6 ] · ×1
+- Twip · ×1
+- Type color · ×1
+- Type design · ×1
+- Type foundry · ×1
+- Typeface · ×1
+- Typeface anatomy · ×1
+- Typeface classifications · ×1
+- Typeface list · ×1
+- Typeface name · ×1
+- Typeface § Ethnic typefaces · ×1
+- Typeface § Ornamental typefaces · ×1
+- Typesetting · ×1
+- Typographic features · ×1
+- Typographic units · ×1
+- Typography · ×1
+- Typography in other writing systems · ×1
+- UD Digi Kyokasho · ×1
+- Ubuntu Mono [ 34 ] · ×1
+- Uighur · ×1
+- Uncial · ×1
+- Underline · ×1
+- Unicode 2.0 · ×1
+- Unicode Standard · ×1
+- Unicode font · ×1
+- Unicode planes · ×1
+- Unicode scripts · ×1
+- Unicode symbols · ×1
+- Unicode typefaces · ×1
+- Univers Zurich · ×1
+- Urdu Typesetting · ×1
+- Urdu Typesetting [ 6 ] · ×1
+- Utsaah · ×1
+- Utsaah [ 6 ] · ×1
+- Vai · ×1
+- Vani · ×1
+- Vani [ 6 ] · ×1
+- Verdana Pro · ×1
+- Verdana [ 6 ] · ×1
+- Vertical aspects · ×1
+- Vertical bar · ×1
+- Vietnamese · ×1
+- Vijaya · ×1
+- Vijaya [ 6 ] · ×1
+- Vista · ×1
+- Visual distinction · ×1
+- Vox-ATypI classification · ×1
+- Vrinda · ×1
+- Vrinda [ 6 ] · ×1
+- Web typography · ×1
+- Webdings [ 6 ] · ×1
+- Whitespace · ×1
+- Widows and orphans · ×1
+- Widows and orphans runt · ×1
+- Wilson Greek · ×1
+- Windows · ×1
+- Windows 11 · ×1
+- Windows 2.1 · ×1
+- Windows 3.1x · ×1
+- Windows 3.x · ×1
+- Wingdings Wingdings 2 · ×1
+- Wingdings [ 6 ] · ×1
+- Word spacing · ×1
+- Wumpus Mono · ×1
+- Wumpus Mono Designer · ×1
+- Wyld · ×1
+- Xibo · ×1
+- Yi · ×1
+- Yosemite · ×1
+- Yu Gothic · ×1
+- Yu Gothic UI [ 6 ] · ×1
+- Yu Gothic [ 6 ] · ×1
+- Yu Mincho · ×1
+- Yu Mincho [ 6 ] · ×1
+- Zurich · ×1
+- and clones like Humanist 521 · ×1
+- basic Latin alphabet · ×1
+- iMacs · ×1
+- iOS 7.0 · ×1
+- iOS 9 · ×1
+- macOS · ×1
+- macOS 10.14 · ×1
+- open-source Unicode typefaces · ×1
+- the Georgia typeface · ×1
+- © Microsoft 2026 · ×1

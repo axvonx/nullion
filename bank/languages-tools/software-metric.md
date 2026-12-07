@@ -6,6 +6,7 @@ id: software-metric · domain: languages-tools · status: approved
 - lines of code | LOC | SLOC | source lines of code (auto)
 - code coverage | test coverage (auto)
 - error rate (auto)
+- Lines of code (LOC) | Number of lines of code (auto)
 
 ## Works on my machine
 - Weissman score
@@ -50,11 +51,25 @@ id: software-metric · domain: languages-tools · status: approved
 - function coverage (auto)
 - burndown (auto)
 - requests per second (auto)
+- Line coverage | LC = covered lines = lines_to_cover (auto)
+- Technical debt (auto)
+
+## Memory leak
+- Comment density | Comment density [ 3 ] (auto)
+- Cycle time (auto)
+- Defect removal rate (auto)
+- HIS Source Code Metrics (auto)
+- Comment lines (auto)
+- Duplicated Lines | Duplications (auto)
 
 ## Race condition
 - Apdex | Application Performance Index (auto)
 - LCOM | lack of cohesion of methods (auto)
 - MC/DC coverage (auto)
+- Cyclomatic complexity density | Cyclomatic complexity density [ 4 ] [ 5 ] (auto)
+- Software package metrics (auto)
+- burnup chart (auto)
+- Executable Lines of Code (ELOC) | EL = total number of executable lines (auto)
 
 ## Heisenbug
 - number of arguments | NARGS (auto)
@@ -90,10 +105,23 @@ id: software-metric · domain: languages-tools · status: approved
 - Halstead volume (auto)
 - mutation score (auto)
 - DSQI | design structure quality index (auto)
+- Corrective Commit Probability | Corrective Commit Probability [ 7 ] (auto)
+- Instruction path length (auto)
 
 ## Bit Flip
 - Halstead effort
   note: Halstead turned effort into predicted programming time by dividing it by 18, the 'Stroud number', which he took from psychologist John Stroud's estimate of how many elementary mental discriminations a person makes per second.
 
 ## Inbox
-- burnup chart (suggested: race)
+- WEAVE score (suggested: heisenbug)
+- Code size (suggested: off-by-one)
+- Cohesion (suggested: npe)
+- Complexity (suggested: npe)
+- Cost per line of code | Cost to develop one line of code (suggested: race)
+- Coupling (suggested: npe)
+- Duplicated Lines and Blocks (suggested: leak)
+- EL (suggested: heisenbug)
+- LC (suggested: race)
+- Maintainability (suggested: npe)
+- Size (suggested: npe)
+- propagating cascades (suggested: race)

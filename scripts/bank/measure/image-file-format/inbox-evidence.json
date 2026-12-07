@@ -1,0 +1,1776 @@
+{
+ "3GPP EMS black-and-white picture (large)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.3gpp.pic-bw-large",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP EMS black-and-white picture (small)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.3gpp.pic-bw-small",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP EMS black-and-white picture (variable)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.3gpp.pic-bw-var",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP EMS large black-and-white picture (vnd.3gpp.pic-bw-large)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.3gpp.pic-bw-large",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP EMS small black-and-white picture (vnd.3gpp.pic-bw-small)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.3gpp.pic-bw-small",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP EMS variable black-and-white picture (vnd.3gpp.pic-bw-var)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.3gpp.pic-bw-var",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ACES": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "aces",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFPhoto": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "AFPhoto",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ANIM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "ANIM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "ANIM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 185",
+   "text": "ANIM",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ART-EX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.fujixerox.ART-EX",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ART4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.fujixerox.ART4",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "ARW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "ARW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AVCI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "avci",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "AVCI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AVCS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "avcs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Adobe Illustrator (AI)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "Ai Media Format",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Adobe Illustrator Artwork": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Adobe Illustrator Artwork",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BTIF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/prs.btif",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CALS": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CALS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "CALS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 13",
+   "text": "cals",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CALS Type I (MIL-R-28002)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/CALS-1840",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CALS-1840": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "CALS-1840",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CIN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "CIN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "CIN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CIN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 15",
+   "text": "cin",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CLIP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "CLIP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CLIP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 17",
+   "text": "clip",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CPT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "CPT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "CPT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 299",
+   "text": "CPT (file format)",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CR2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "CR2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CR2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CRW": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CRW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CUPS Raster": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.cups-raster",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CUR": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "CUR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "CUR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DCR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "DCR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "DCR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DCS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "DCS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DCX": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "DCX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "DCX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DECE graphic": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.dece.graphic",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DEEP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "DEEP— IFF -style format used by TVPaint",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DICOM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "DICOM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "dicom",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "DICOM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "DCM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "DCM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 25",
+   "text": "dcm",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DICONDE": [
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "DICONDE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DjVu": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "DjVu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "DjVu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "DJVU",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 29",
+   "text": "djvu",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 398",
+   "text": "DjVu",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Drawoble": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "Drawoble",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ECW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "ECW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "ECW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EDMICS MMR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.fujixerox.edmics-mmr",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDMICS RLC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.fujixerox.edmics-rlc",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EMF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "EMF+",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "EMF+",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EPSI": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "EPSI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "EPSI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ERF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "ERF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Exif": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Exif",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "Exif",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 432",
+   "text": "Exif",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FISHSCALES": [
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "FISHSCALES",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FLIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "FLIC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "FLIC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FUIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "FUIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fuji Xerox ART-EX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.fujixerox.ART-EX",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fuji Xerox ART4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.fujixerox.ART4",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "G3 fax": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "g3fax",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "G3FC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.g3pix.g3fc",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HEIC sequence": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "heic-sequence",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HEIF sequence": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "heif-sequence",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HEJ2K": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "hej2k",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HP-GL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "HP-GL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "HPGL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "HPGL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HTJ2K": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "hsj2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HVIF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "HVIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "HVIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IEF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ief",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ImageScal (3LightsSoftware)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.3lightssoftware.imagescal",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ImmerVision IVP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.immervision-ivp",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ImmerVision IVU": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.immervision-ivu",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JBIG2": [
+  {
+   "source": "batch-00.txt line 570",
+   "text": "JBIG2",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JNG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "JNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "JNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPEG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JFIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPEG 2000": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "j2c",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "J2C",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "J2K",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "JPC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jpx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPEG Stereo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JPEG Stereo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPEG XS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JPEG XS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "JPEG XS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPEG-HDR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JPEG-HDR",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "JPEG-HDR",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JPEG-LS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "JPEG LS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "JPEG LS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPH": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jph",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPHC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jphc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPM": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jpm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JXSC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxsc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JXSI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxsi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JXSS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxss",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KDC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "KDC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KDE Karbon": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.kde.karbon",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KDE Kontour": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.kde.kontour",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KRA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "KRA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "KRA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KTX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ktx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KTX2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ktx2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Karbon": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.kde.karbon",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MNG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "MNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "MNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "MNG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MPO": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "MPO",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MRW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "MRW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "MRW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MVG": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "MVG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "MVG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 80",
+   "text": "mvg",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Micrografx IGX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.micrografx.igx",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Document Imaging (MODI)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.ms-modi",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Office Document Imaging (MDI)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ms-modi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NAPLPS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "NAPLPS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "naplps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "NEF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "NEF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NITF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.nitf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NRRD": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Nrrd",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "NRRD",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 732",
+   "text": "Nrrd",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NetFPX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.netfpx",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ODG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "ODG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ORF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "ORF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "ORF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenDocument Graphics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "OpenDocument Graphics",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenDocument Graphics (ODG)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oasis.opendocument.graphics",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenDocument Graphics Template": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.oasis.opendocument.graphics-template",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenDocument Image": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.oasis.opendocument.image",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenDocument Image (ODI)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oasis.opendocument.image",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenDocument Image Template": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.oasis.opendocument.image-template",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PCO B16": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.pco.b16",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PCX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.zbrush.pcx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PDN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "PDN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PEF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "PEF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "PEF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PGML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "PGML",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "PGML",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PIK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "PIK",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PIX": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "PIX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "PIX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 95",
+   "text": "pix",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PSB": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "PSB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PSD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.adobe.photoshop",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PSP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "PSP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "PSP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PWG Raster": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "pwg-raster",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Palm Pixmap": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "PALM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "PALM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 84",
+   "text": "palm",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Photoshop PSD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.adobe.photoshop",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RAF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "RAF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "RAF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RIGHTSHINGLE": [
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "RIGHTSHINGLE",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RIPscrip": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.rip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RLE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "RLE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "RLE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "RLE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 110",
+   "text": "rle",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RS-274X (Gerber)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.rs-274x",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Radiance HDR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "Radiance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SAI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "SAI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sealed PNG": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealed.png",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Softseal GIF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealedmedia.softseal.gif",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Softseal JPEG": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.sealedmedia.softseal.jpg",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sun Raster": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "RAS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "RAS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "RAS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TIFF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Logluv TIFF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "Logluv TIFF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "tiff-fx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "PTIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "PTIF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TIFF/EP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "TIFF/EP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "TIFF/EP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 975",
+   "text": "TIFF/EP",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TIFF/IT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "TIFF/IT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "TIFF/IT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TIM": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "TIM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://graphicsmagick.sourceforge.io/formats.html",
+   "text": "TIM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 126",
+   "text": "tim",
+   "under": "ImageMagick/ImageMagick/coders (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tencent TAP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.tencent.tap",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TinyVG": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "TinyVG—binary",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VTF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.valve.source.texture",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Valve VTF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.valve.source.texture",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WDP (Windows Media Photo)": [
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "WDP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WMF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Metafile",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "X3F": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "X3F",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://imagemagick.org/formats/",
+   "text": "X3F",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Xar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "Xar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1119",
+   "text": "Xar (archiver)",
+   "under": "Wikipedia Category:Computer file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XISF": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "XISF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xara": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Image_file_format",
+   "text": "Xara",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "text": "Xara",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.xara",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xara XAR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.xara",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vec+xml": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vec+xml",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.cel": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.cel",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.dgl": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.dgl",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.drawoble.drawing+zip": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.drawoble.drawing+zip",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.dzr": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.dzr",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/jxrA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/jxrA",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/jxrS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/jxrS",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.airzip.accelerator.azv": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.airzip.accelerator.azv",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.blockfact.facti": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.blockfact.facti",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.cns.inf2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.cns.inf2",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.fastbidsheet": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.fastbidsheet",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.globalgraphics.pgb": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.globalgraphics.pgb",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "image/vnd.imgformats.ssimf": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "image/vnd.imgformats.ssimf",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "jxrA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxrA",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "jxrS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jxrS",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "vnd.3lightssoftware.imagescal": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.3lightssoftware.imagescal",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "vnd.drawoble.drawing+zip": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.drawoble.drawing+zip",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "vnd.imgformats.ssimf": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.imgformats.ssimf",
+   "via": "authority-finds.py (image-file-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

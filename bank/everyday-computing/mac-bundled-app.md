@@ -72,13 +72,21 @@ id: mac-bundled-app · domain: everyday-computing · status: draft
 - Freeform (auto)
 - iWeb (auto)
 - Note Pad (auto)
+- System Information | System Profiler (auto)
+- DVD Player (auto)
 
 ## Race condition
 - iSync (auto)
+- Grab (auto)
+- Script Editor | AppleScript Editor (auto)
+- ColorSync Utility | ColorSync (auto)
+- Audio MIDI Setup (auto)
+- Migration Assistant (auto)
+- AirPort Utility | AirPort Admin Utility (auto)
 
 ## Heisenbug
 - TeachText (auto)
-- Apple HD SC Setup (auto)
+- Apple HD SC Setup | HD SC Setup (auto)
 - Apple File Exchange (auto)
 - Digital Color Meter (auto)
 - Key Caps (auto)
@@ -88,23 +96,15 @@ id: mac-bundled-app · domain: everyday-computing · status: draft
 - Journal | Journal app (auto)
 - Front Row (auto)
 - Translate (auto)
+- Bluetooth File Exchange (auto)
+- VoiceOver Utility (auto)
+- Directory Utility | NetInfo Manager (auto)
+- Archive Utility (auto)
+- Alarm Clock (auto)
+- Apple CD Audio Player (auto)
 
 ## Bit Flip
 - Grapher
 
 ## Inbox
-- Grab (suggested: race)
-- Script Editor (suggested: race)
-- System Information (suggested: leak)
-- ColorSync Utility (suggested: race)
-- Bluetooth File Exchange (suggested: heisenbug)
-- Audio MIDI Setup (suggested: race)
-- Migration Assistant (suggested: race)
-- VoiceOver Utility (suggested: heisenbug)
-- AirPort Utility (suggested: race)
-- Directory Utility (suggested: heisenbug)
-- Archive Utility (suggested: heisenbug)
-- Alarm Clock (suggested: heisenbug)
 - Graphing Calculator (suggested: race)
-- Apple CD Audio Player (suggested: heisenbug)
-- DVD Player (suggested: leak)

@@ -3,8 +3,8 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 > Any named encoding scheme for column-store data, excluding general-purpose byte compressors.
 
 ## Off-by-one
-- run-length encoding | RLE (auto)
-- dictionary encoding | dictionary compression | dictionary | dict encoding (auto)
+- run-length encoding | RLE | Run Length Encoding / Bit-Packing Hybrid (auto)
+- dictionary encoding | dictionary compression | dictionary | dict encoding | Byte dictionary (auto)
 
 ## Works on my machine
 
@@ -13,9 +13,14 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - bit packing | bit packed (auto)
 - variable-byte encoding | VByte (auto)
 - Gorilla (auto)
+- Plain (auto)
 
 ## Race condition
 - FastLanes (auto)
+- AZ64 (auto)
+- MOSTLY16 (auto)
+- MOSTLY32 (auto)
+- MOSTLY8 (auto)
 
 ## Heisenbug
 - T64 (auto)
@@ -61,6 +66,8 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 - Sprintz (auto)
 - FastPFOR (auto)
 - pseudodecimal encoding (auto)
+- Direct (auto)
+- Short Repeat (auto)
 
 ## Bit Flip
 - Varint-G8IU
@@ -68,9 +75,4 @@ id: column-encoding-scheme · domain: data-graphics-algorithms · status: approv
 
 ## Inbox
 - Huffman coding (suggested: leak)
-- DICTIONARY_V2 (suggested: race)
-- DIRECT_V2 (suggested: race)
-- ORC (suggested: npe)
-- Parquet (suggested: off-by-one)
 - Variant Shredding (suggested: race)
-- RAW (suggested: leak)

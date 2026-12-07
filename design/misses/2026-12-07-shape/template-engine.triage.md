@@ -1,0 +1,359 @@
+# Missed-guess triage: template-engine.md (2026-12-07)
+
+## template-engine · Name a template engine
+
+- ASP.NET (×1): not an answer: ASP.NET is a web framework, not a template engine.
+- Abductive logic (×1): not an answer: A form of logical inference, not a template engine.
+- Actions CI/CD and automation (×1): not an answer: Page text, not a template engine.
+- Actor-based (×1): not an answer: A programming concurrency adjective, not a named template engine.
+- All 2,309 (×1): not an answer: Page text, not a template engine.
+- All Features (×1): not an answer: Page text, not a template engine.
+- Answer set (×1): not an answer: A term from answer set programming, not a template engine.
+- Apache FreeMarker (×1): **to the Inbox** as Apache FreeMarker (leak): A Java template engine that fills templates with data to generate text or HTML.
+- Applicative (×1): not an answer: A functor/programming concept, not a template engine.
+- Architecture description (×1): not an answer: A general concept, not a template engine.
+- Attribute-oriented (×1): not an answer: A generic adjective, not a template engine.
+- Automata-based (×1): not an answer: A generic adjective, not a template engine.
+- Automatic (×1): not an answer: A generic adjective, not a template engine.
+- Automatic mutual exclusion (×1): not an answer: A concurrency concept, not a template engine.
+- Bayesian (×1): not an answer: A statistical adjective, not a template engine.
+- Block-structured (×1): not an answer: A programming language adjective, not a template engine.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text, not a template engine.
+- Build Build with Copilot (×1): not an answer: Page text, not a template engine.
+- Build with Copilot (×1): not an answer: Page text, not a template engine.
+- Business insights (×1): not an answer: Page text, not a template engine.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a template engine.
+- By Industry Healthcare (×1): not an answer: Page text, not a template engine.
+- C# (×1): not an answer: A programming language, not a template engine.
+- C# 91 (×1): not an answer: Not a template engine.
+- C++ (×1): not an answer: A programming language, not a template engine.
+- C++ 55 (×1): not an answer: Not a template engine; it is a language name with a stray number.
+- Category:Lists of computer languages (×1): not an answer: A Wikipedia category page, not a template engine.
+- Category:Lists of programming languages (×1): not an answer: A Wikipedia category page, not a template engine.
+- Certifications (×1): not an answer: A generic term for credentials, not a template engine.
+- Changelog (×1): not an answer: A record of changes, not a template engine.
+- Choreographic programming (×1): not an answer: A programming paradigm, not a template engine.
+- Class-based (×1): not an answer: An object-model category, not a template engine.
+- Code Quality Quality analysis (×1): not an answer: A GitHub product feature description, not a template engine.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub product feature description, not a template engine.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product description, not a template engine.
+- CoffeeScript (×1): not an answer: A programming language that compiles to JavaScript, not a template engine.
+- Collections (×1): not an answer: A generic data-structure term, not a template engine.
+- Common Locale Data Repository (×1): not an answer: CLDR is a locale data repository, not a template engine.
+- Community (×1): not an answer: A generic term, not a template engine.
+- Community Forum (×1): not an answer: A discussion forum, not a template engine.
+- Company About (×1): not an answer: Page text, not a template engine.
+- Comparison (×1): not an answer: A generic term, not a template engine.
+- Comparison of web template engines (×1): not an answer: A Wikipedia list article about template engines, not a named engine.
+- Comparisons/Lists (×1): not an answer: A wiki category path, not a template engine.
+- Components (×1): not an answer: A generic term, not a template engine.
+- Concatenative (×1): not an answer: A programming paradigm, not a template engine.
+- Concurrent (×1): not an answer: A generic adjective, not a template engine.
+- Concurrent OO (×1): not an answer: A programming paradigm, not a template engine.
+- Concurrent constraint logic (×1): not an answer: A programming paradigm, not a template engine.
+- Constraint (×1): not an answer: A generic term, not a template engine.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: This is GitHub marketing page text, not a template engine.
+- Customer Stories (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Customer support (×1): not an answer: This is a generic support phrase, not a template engine.
+- Customize Copilot (×1): not an answer: This is GitHub product text, not a template engine.
+- Data exchange (×1): not an answer: This is a generic concept, not a named template engine.
+- Data-driven (×1): not an answer: This is a generic programming adjective, not a named template engine.
+- Data-oriented (×1): not an answer: This is a generic design style, not a named template engine.
+- Dataflow (×1): not an answer: This is a generic computing concept, not a named template engine.
+- Declarative (×1): not an answer: This is a generic programming paradigm, not a named template engine.
+- Dependent types (×1): not an answer: This is a type-theory concept, not a template engine.
+- Developer articles (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Developers Learn Documentation (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Differentiable (×1): not an answer: This is a mathematical or ML term, not a template engine.
+- Discussions (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Do not share my personal information (×1): not an answer: This is website privacy text, not a template engine.
+- Documentation (×1): not an answer: This is a generic noun, not a template engine.
+- Domain- specific language (×1): not an answer: This is a generic concept, not a named template engine.
+- Domain-specific programming language (×1): not an answer: This is a generic concept, not a named template engine.
+- End-user (×1): not an answer: This is a generic term, not a template engine.
+- Enforcing Strict Model-View Separation in Template Engines (×1): not an answer: This is a paper title, not a template engine library.
+- Ensure to add in the correct language category (×1): not an answer: This is website or form instruction text, not a template engine.
+- Enterprises (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Evaluate GitHub Why GitHub (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Event-driven (×1): not an answer: This is a generic architectural style, not a template engine.
+- Events & webinars (×1): not an answer: This is GitHub website navigation text, not a template engine.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not a template engine.
+- Expression-oriented (×1): not an answer: A programming style description, not a named template engine.
+- Extensible (×1): not an answer: A generic adjective, not a named template engine.
+- F# (×1): not an answer: A programming language, not a template engine.
+- Features (×1): not an answer: A generic word, not a named template engine.
+- Fewest forks (×1): not an answer: A GitHub sort option, not a template engine.
+- Fewest stars (×1): not an answer: A GitHub sort option, not a template engine.
+- Financial services (×1): not an answer: An industry category, not a template engine.
+- Flow-based (×1): not an answer: A programming paradigm, not a named template engine.
+- Fork 4 (×1): not an answer: A GitHub count label, not a template engine.
+- Function-level (×1): not an answer: A generic granularity term, not a template engine.
+- Functional (×1): not an answer: A programming paradigm adjective, not a template engine.
+- GNU GPL (×1): not an answer: A software license, not a template engine.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, not a template engine.
+- GitHub Repository hosting (×1): not an answer: A description of GitHub's service, not a template engine.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a template engine.
+- GitHub Status (×1): not an answer: GitHub's status page, not a template engine.
+- Glossary of operating systems terms § Templating (×1): not an answer: A Wikipedia section heading, not a template engine.
+- Go 195 (×1): not an answer: A language name with a stray number, not a template engine.
+- Government (×1): not an answer: A generic sector word, not a template engine.
+- Grammar-oriented (×1): not an answer: A generic style description, not a template engine.
+- Graph rewriting (×1): not an answer: A computing technique, not a named template engine.
+- HTML (×1): not an answer: A markup language, not a template engine.
+- HTML 79 (×1): not an answer: HTML with a stray number, not a template engine.
+- Healthcare (×1): not an answer: An industry category, not a template engine.
+- Higher-order (×1): not an answer: A programming concept about functions, not a template engine.
+- Higher-order higher-order function (×1): not an answer: A nonsensical phrase, not a template engine.
+- Homoiconicity (×1): not an answer: A language property concept, not a template engine.
+- Hygienic (×1): not an answer: An adjective for macro systems, not a named template engine.
+- If not (×1): not an answer: Page text or a phrase, not a template engine.
+- Imperative (×1): not an answer: A programming paradigm, not a template engine.
+- Inductive (×1): not an answer: A reasoning adjective, not a template engine.
+- Inductive logic (×1): not an answer: A logic concept, not a template engine.
+- Integrations (×1): not an answer: A generic word, not a named template engine.
+- Interactive (×1): not an answer: A generic adjective, not a template engine.
+- Internationalization and localization (×1): not an answer: A software practice, not a template engine.
+- Invariant-based (×1): not an answer: A testing or verification approach, not a template engine.
+- Java 121 (×1): not an answer: Not a recognised template engine.
+- JavaScript (×1): not an answer: A programming language, not a template engine.
+- JavaScript 456 (×1): not an answer: Not a recognised template engine.
+- Jenkins Templating Engine (×1): **to the Inbox** as Jenkins Templating Engine (race): A real Jenkins plugin (JTE) that fills pipeline templates with data to generate output.
+- Knowledge representation (×1): not an answer: An AI concept, not a template engine.
+- Language-oriented (×1): not an answer: A programming style term, not a template engine.
+- Layout engines (×1): not an answer: A generic category of browser rendering components, not a template engine.
+- Learn more (×1): not an answer: Page text, not a template engine.
+- Least recently updated (×1): not an answer: A sort order phrase, not a template engine.
+- List of programming languages by type (×1): not an answer: A Wikipedia page title, not a template engine.
+- Literate (×1): not an answer: A programming style term, not a template engine.
+- Low-code (×1): not an answer: A development approach, not a template engine.
+- Lua Resty Template (×1): **to the Inbox** as lua-resty-template (heisenbug): A real OpenResty Lua library that renders templates with data.
+- MVC (×1): not an answer: MVC is an architectural pattern, not a template engine.
+- Macroprogramming (×1): not an answer: A programming technique, not a named template engine.
+- Manage cookies (×1): not an answer: An action, not a template engine.
+- Manufacturing (×1): not an answer: Not a computing term for a template engine.
+- Metalinguistic abstraction (×1): not an answer: A programming language design concept, not a template engine.
+- Metaprogramming (×1): not an answer: A programming concept, not a template engine.
+- Modeling (×1): not an answer: A general activity, not a named template engine.
+- Most forks (×1): not an answer: A GitHub sort option, not a template engine.
+- Most stars (×1): not an answer: A GitHub sort option, not a template engine.
+- Multi-stage (×1): not an answer: A generic description, not a named template engine.
+- Nested function (×1): not an answer: A programming construct, not a template engine.
+- Non-English-based (×1): not an answer: Not a named template engine.
+- Non-structured (×1): not an answer: Not a named template engine.
+- Nondeterministic (×1): not an answer: A property of computation, not a template engine.
+- Nonprofits (×1): not an answer: Organisations, not a computing template engine.
+- OO (×1): not an answer: An abbreviation for object-oriented, not a template engine.
+- Object-based (×1): not an answer: A programming paradigm, not a template engine.
+- Object-oriented (×1): not an answer: A programming paradigm, not a template engine.
+- Ontology (×1): not an answer: A knowledge representation concept, not a template engine.
+- PHP (×1): not an answer: A programming language, not a template engine.
+- PHP 300 (×1): not an answer: Not a real template engine.
+- PHP Text Template (×1): **to the Inbox** as PHP Text Template (leak): The php-text-template library (phpunit/php-text-template) renders text by filling placeholders with data.
+- Parallel programming models (×1): not an answer: A general concept, not a template engine.
+- Partitioned global address space (×1): not an answer: A memory model concept, not a template engine.
+- Partners (×1): not an answer: Not a computing term for a template engine.
+- Persistent (×1): not an answer: A general adjective and property, not a template engine.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Vendor marketing page text, not a template engine.
+- Probabilistic (×1): not an answer: A programming paradigm adjective, not a template engine.
+- Procedural (×1): not an answer: A programming paradigm, not a template engine.
+- Process-oriented (×1): not an answer: A generic design term, not a template engine.
+- Production (×1): not an answer: A generic word for an environment, not a template engine.
+- Programming in the large and in the small (×1): not an answer: A software engineering concept, not a template engine.
+- Prototype-based (×1): not an answer: A programming model (prototype-based OOP), not a template engine.
+- Pull requests (×1): not an answer: A Git hosting feature, not a template engine.
+- Python 232 (×1): not an answer: Not a template engine; looks like a version or count string.
+- Reactive (×1): not an answer: A programming paradigm adjective, not a template engine.
+- Recently updated (×1): not an answer: GitHub page text, not a template engine.
+- Recursive (×1): not an answer: A programming technique, not a template engine.
+- Reflective (×1): not an answer: A programming capability, not a template engine.
+- Relativistic programming (×1): not an answer: A concurrency technique, not a template engine.
+- Report repository (×1): not an answer: Generic page text, not a template engine.
+- Resource center (×1): not an answer: Website navigation text, not a template engine.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a template engine.
+- Rich Text Format (×1): not an answer: A document file format, not a template engine.
+- Rust 133 (×1): not an answer: Not a template engine; looks like a version or count string.
+- Scientific (×1): not an answer: A generic adjective, not a template engine.
+- Scripting (×1): not an answer: A programming style, not a template engine.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub marketing page text, not a template engine.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub marketing page text, not a template engine.
+- Security (×1): not an answer: A generic topic word, not a template engine.
+- Security and quality (×1): not an answer: A generic phrase, not a template engine.
+- See all industries (×1): not an answer: Website navigation text, not a template engine.
+- Service-oriented (×1): not an answer: An architectural adjective, not a template engine.
+- Set-theoretic (×1): not an answer: A mathematical adjective, not a template engine.
+- Sign up (×1): not an answer: Website button text, not a template engine.
+- Simulation (×1): not an answer: A general concept, not a template engine.
+- Skip to content (×1): not an answer: Web accessibility link text, not a template engine.
+- Small and medium teams (×1): not an answer: Marketing text, not a template engine.
+- Spacecraft (×1): not an answer: A physical object, not a template engine.
+- Specification (×1): not an answer: A generic document type, not a template engine.
+- Stack-based (×1): not an answer: A design adjective, not a template engine.
+- Star 1.9k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 11.8k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 2.2k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 2.3k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 2.7k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 2.8k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 2k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3.1k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3.2k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3.3k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3.4k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3.7k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 3k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 4.4k (×1): not an answer: GitHub star counter text, not a template engine.
+- Star 5.9k (×1): not an answer: GitHub star-count page text, not a library.
+- Star 75 (×1): not an answer: GitHub star-count page text, not a library.
+- Star 8.4k (×1): not an answer: GitHub star-count page text, not a library.
+- Star 9.8k (×1): not an answer: GitHub star-count page text, not a library.
+- Startups (×1): not an answer: Ordinary word from page text, not a template engine.
+- Structured (×1): not an answer: Generic adjective, not a named template engine.
+- Stylesheet (×1): not an answer: CSS concept, not a template engine.
+- Subjects (×1): not an answer: Page text word, not a template engine.
+- Support Customer support (×1): not an answer: Website navigation text, not a template engine.
+- Symbolic (×1): not an answer: Generic adjective, not a named template engine.
+- Synchronous (×1): not an answer: Programming concept, not a template engine.
+- Template (×1): not an answer: Generic word for the concept, not a named library.
+- TemplateStudio (×1): not an answer: Microsoft's project-scaffolding tool, not a text or HTML renderer.
+- Templating (×1): not an answer: Generic term for the concept, not a named library.
+- The template engine is open source (×1): not an answer: Sentence from page text, not a library name.
+- Training (×1): not an answer: Page text word, not a template engine.
+- Transformation (×1): not an answer: Generic word, not a named template engine.
+- Trending (×1): not an answer: GitHub page navigation text, not a library.
+- Trending repos (×1): not an answer: GitHub page navigation text, not a library.
+- Trust Center (×1): not an answer: Website page text, not a library.
+- TypeScript (×1): not an answer: Programming language, not a template engine.
+- TypeScript 208 (×1): not an answer: Language name with a stray number, not a template engine.
+- Uniform function call syntax (×1): not an answer: Language feature description, not a template engine.
+- Updated Aug 27 (×1): not an answer: Page timestamp text, not a library.
+- Updated Dec 1 (×1): not an answer: Page timestamp text, not a library.
+- Updated Dec 6 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Feb 11 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Feb 21 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Jul 13 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Jul 21 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Jun 14 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated May 15 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated May 2 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 12 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 14 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 18 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 23 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 26 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Nov 30 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Oct 2 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Updated Oct 20 (×1): not an answer: Page text, a date stamp, not a template engine.
+- Value-level (×1): not an answer: A term from data modelling or documentation, not a template engine.
+- W3C (×1): not an answer: An standards organisation, not a template engine.
+- Web template system Comparison of web template engines (×1): not an answer: A Wikipedia-style page title, not a named template engine.
+- Why GitHub (×1): not an answer: Page text or a heading, not a template engine.
+- XML (×1): not an answer: A markup language, not a template engine library.
+- XSLT (×1): **to the Inbox** (judge unsure) as XSLT (race): A transformation language for XML that is template-based, but it is a language standard rather than a named template engine library, so a reviewer should decide.
+- a processor or template engine ; (×1): not an answer: Page text fragment, not a named library.
+- according to a pre-existing programming language; (×1): not an answer: Page text fragment, not a named library.
+- according to a specially defined template language; (×1): not an answer: Page text fragment, not a named library.
+- adding citations to reliable sources (×1): not an answer: A writing task, not a template engine.
+- an associated data model ; (×1): not an answer: Page text, not a template engine.
+- application framework (×1): not an answer: A generic category, not a named template engine.
+- awesome (×1): not an answer: An adjective, not a template engine.
+- awesome-list (×1): not an answer: A curated-list format, not a template engine.
+- awesome-template-engine (×1): not an answer: A curated list of template engines, not an engine itself.
+- benchmarks.md (×1): not an answer: A filename, not a template engine.
+- books (×1): not an answer: A generic noun, not a template engine.
+- by demonstration (×1): not an answer: A programming-by-example phrase, not a named engine.
+- by example (×1): not an answer: A generic phrase, not a named template engine.
+- by type (×1): not an answer: A generic phrase, not a template engine.
+- category (×1): not an answer: A generic word, not a template engine.
+- computer language (×1): not an answer: A generic category, not a named template engine.
+- computer programmers (×1): not an answer: People, not a template engine.
+- conditional evaluation and loops (×1): not an answer: A template feature, not a named engine.
+- connecting to the data model; (×1): not an answer: A phrase, not a template engine.
+- data model (×1): not an answer: A generic concept, not a template engine.
+- document-conversion (×1): not an answer: A generic process, not a template engine.
+- documents (×1): not an answer: A generic noun, not a template engine.
+- dynamic lists (×1): not an answer: A generic concept, not a template engine.
+- ed (×1): not an answer: The Unix line editor, not a template engine.
+- editing the page (×1): not an answer: A phrase, not a template engine.
+- escape sequences (×1): not an answer: A text-encoding concept, not a template engine.
+- extension-methods (×1): not an answer: A language feature, not a template engine.
+- file inclusion (×1): not an answer: A generic technique, not a named template engine.
+- filter (×1): not an answer: A generic word for a data-filtering operation, not a template engine.
+- filters (×1): not an answer: A generic plural word, not a template engine.
+- flat file database (×1): not an answer: A generic category of data storage, not a template engine.
+- functional (×1): not an answer: A generic adjective for a programming paradigm, not a template engine.
+- functions (×1): not an answer: A generic programming concept, not a template engine.
+- gen (×1): not an answer: An abbreviation too vague to name a template engine.
+- general-purpose programming languages (×1): not an answer: A category of languages, not a template engine.
+- generated output in the form of result documents (×1): not an answer: A description of template output, not a named library.
+- gettext (×1): not an answer: A message-translation (i18n) library that looks up strings, not one that fills templates with data.
+- github/ workflows (×1): not an answer: A GitHub Actions directory path, not a template engine.
+- gitignore (×1): not an answer: A Git config file, not a template engine.
+- high-level programming languages (×1): not an answer: A category of languages, not a template engine.
+- higher-order function (×1): not an answer: A programming concept, not a template engine.
+- http://sql.yupi.icu (×1): not an answer: A URL, not a template engine.
+- icon.png (×1): not an answer: An image filename, not a template engine.
+- improve this article (×1): not an answer: Wikipedia page text, not a template engine.
+- java-development (×1): not an answer: A generic topic name, not a template engine.
+- js-java-interoperability (×1): not an answer: A concept about calling between JavaScript and Java, not a template engine.
+- loops (×1): not an answer: A programming construct, not a template engine.
+- mail merge (×1): not an answer: A document-generation process or feature, not a named template engine library.
+- manifold-systems (×1): **to the Inbox** (judge unsure) as Manifold (race): This is the GitHub org for Manifold, a Java framework that has a templates module, but I cannot confirm it counts as a template engine.
+- microsoft-office (×1): not an answer: A software suite, not a template engine.
+- model-view-presenter (×1): not an answer: A software architecture pattern, not a template engine.
+- more citations (×1): not an answer: Wikipedia page text, not a template engine.
+- mstch (×1): **to the Inbox** as mstch (heisenbug): A C++ implementation of the Mustache template spec, so a real named template engine.
+- multi-paradigm (×1): not an answer: A programming-paradigm term, not a template engine.
+- natural-templates (×1): **to the Inbox** (judge unsure) as Natural Templates (race): Could be a named templating library, but I can't confirm it from memory, so a reviewer should check.
+- news (×1): not an answer: A generic word, not a template engine.
+- newspapers (×1): not an answer: A generic word, not a template engine.
+- object-oriented (×1): not an answer: A programming paradigm, not a template engine.
+- one or more source templates ; (×1): not an answer: A description of input, not a named engine.
+- parallel (×1): not an answer: A generic computing term, not a template engine.
+- parsing (×1): not an answer: A generic process, not a named template engine.
+- pipeline (×1): not an answer: A generic computing concept, not a template engine.
+- plain text (×1): not an answer: A file format description, not a template engine.
+- preprocessor (×1): not an answer: A generic category, not a named template engine.
+- printf’ print format strings (×1): not an answer: printf is a format-string function, not usually called a template engine.
+- processing the code specified in the source templates (×1): not an answer: A description of an action, not a named engine.
+- programming language (×1): not an answer: A generic category, not a template engine.
+- programs (×1): not an answer: A generic word, not a template engine.
+- reflection-framework (×1): not an answer: A generic category, not a named template engine.
+- regular expression (×1): not an answer: A pattern-matching concept, not a template engine.
+- relational database (×1): not an answer: A database model, not a template engine.
+- relational database management systems (×1): not an answer: A category of database software, not a template engine.
+- reliable sources (×1): not an answer: A phrase from the news/journalism domain, not a template engine.
+- removed (×1): not an answer: A generic word, not a template engine.
+- rendering-engine (×1): not an answer: A generic term for browser layout engines, not a template engine.
+- rendering-engines (×1): not an answer: A generic term for browser layout engines, not a template engine.
+- report-generator (×1): not an answer: A generic description, not a named template engine.
+- scholar (×1): not an answer: A generic word or unrelated product, not a template engine.
+- sed (×1): not an answer: sed is a stream editor for text substitution, not a template engine.
+- server-side-rendering (×1): not an answer: Server-side rendering is a technique, not a named template engine.
+- snippets (×1): not an answer: Snippets is a generic term, not a named template engine.
+- software (×1): not an answer: Software is too general to be a named template engine.
+- software application (×1): not an answer: A software application is a general category, not a named template engine.
+- source code (×1): not an answer: Source code is a general concept, not a template engine.
+- source code editors (×1): not an answer: Source code editors are a category of tools, not template engines.
+- source code generation (×1): not an answer: Source code generation is a practice, not a named template engine.
+- spreadsheet (×1): not an answer: A spreadsheet is an application type, not a template engine.
+- sshailabh (×1): not an answer: This is not a recognisable name for a template engine.
+- static-site-generator (×1): not an answer: A static site generator is a category of tool, not a named template engine.
+- stream (×1): not an answer: A stream is a general concept, not a template engine.
+- structural-typing (×1): not an answer: Structural typing is a type-system concept, not a template engine.
+- template-engine (×1): not an answer: This is the generic category name, not a named instance.
+- template-language (×1): not an answer: This is a generic term, not a named template engine.
+- templates (×1): not an answer: Templates is a generic concept, not a named template engine.
+- text editors (×1): not an answer: Text editors are a category of tools, not template engines.
+- text file (×1): not an answer: A text file is a data format concept, not a template engine.
+- text replacement (×1): not an answer: Text replacement is a general operation, not a named template engine.
+- thymeleaf-template-engine (×1): the model's name 'Thymeleaf' is already in the bank: Thymeleaf is a well-known Java template engine that renders HTML and XML from templates filled with data.
+- transclusion (×1): not an answer: Transclusion is a document-embedding concept, not a named template engine.
+- variables (×1): not an answer: Variables are a programming concept, not a template engine.
+- vibe coding (×1): not an answer: Vibe coding is a development practice, not a template engine.
+- web (×1): not an answer: The web is too general to be a named template engine.
+- web development (×1): not an answer: Web development is a field, not a named template engine.
+- web documents (×1): not an answer: A generic description of documents, not a named template engine.
+- web pages (×1): not an answer: A generic description of pages, not a named template engine.
+- web template system (×1): not an answer: A generic category phrase, not a specific named library.
+- web2py (×1): **to the Inbox** as web2py (race): Python web framework whose gluon.template module is a named template renderer, as seen in its codebase.
+- word processors (×1): not an answer: A category of document software, not a named template engine.

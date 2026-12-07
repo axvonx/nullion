@@ -1,0 +1,188 @@
+# Missed-guess triage: computer-port.md (2026-12-07)
+
+## computer-port · Name a computer port or connector
+
+- serial digital interface (×1): **in the Inbox only: still rejected in play until promoted**
+- 1/8" tip-ring-sleeve mini jack (×1): **to the Inbox** as 3.5mm TRS (npe): Standard 1/8-inch (3.5mm) tip-ring-sleeve audio jack found on almost all PCs.
+- 10BASE-T (×1): not an answer: An Ethernet signaling standard over twisted pair rather than the physical connector itself (RJ45/8P8C).
+- 7/16 DIN (×1): not an answer: A high-power RF coaxial connector used in telecom and antenna systems, not a computer port.
+- A Guide to Shopping for a New PC Case (×1): not an answer: An article title, not a port or connector.
+- AMD B450 or B550 Motherboard for Ryzen 5000 CPUs? (×1): not an answer: An article or forum question title, not a port or connector.
+- AMD's Threadripper (×1): not an answer: A CPU product line, not a port or connector.
+- About (×1): not an answer: A website navigation label, not a port or connector.
+- Anatomy of a CPU (×1): not an answer: An article title, not a port or connector.
+- Best Gaming Monitors (×1): not an answer: An article title, not a port or connector.
+- Best Gaming Monitors 2026 (×1): not an answer: An article title, not a port or connector.
+- Best Laptops 2026 (×1): not an answer: An article title, not a port or connector.
+- Best Mouse for Work and Play (×1): not an answer: An article title, not a port or connector.
+- CCJ/EIAJ (×1): not an answer: Not a recognized standard computer port or connector name.
+- CPU Bench Database (×1): not an answer: A website or database name, not a port or connector.
+- Chrome (×1): not an answer: A web browser, not a port or connector.
+- Compaq (×1): not an answer: A computer manufacturer, not a port or connector.
+- DDR-SDRAM (×1): not an answer: A memory standard; internal bus/memory slots are excluded.
+- DIN 1.0/2.3 (×1): not an answer: A miniature RF/broadcast coaxial connector rather than a standard computer port.
+- DMS-59 LFH (×1): the model's name 'DMS-59' is already in the bank: A 59-pin graphics card connector (based on Molex LFH) used to drive two monitors from one port.
+- DVI-I/DVI-D (×1): the model's name 'DVI' is already in the bank: Digital Visual Interface variants commonly used for computer video output.
+- Decompilation on Steroids (×1): not an answer: An article title, not a port or connector.
+- Dick Perron's pages (×1): not an answer: A website name, not a port or connector.
+- Discuss (×1): not an answer: A website navigation label, not a port or connector.
+- Downloads Software Essentials (×1): not an answer: A website section title, not a port or connector.
+- Drivers (×1): not an answer: Device driver software (or a website link), not a physical port or connector.
+- Essential Apps for Windows and Mac (×1): not an answer: This is a website navigation or article title, not a computer port or connector.
+- Ethics Statement (×1): not an answer: This is a website policy link, not a computer port or connector.
+- Experience TechSpot ad-free while supporting our work (×1): not an answer: This is promotional website text, not a computer port or connector.
+- Features Tech Culture (×1): not an answer: This is a website section label, not a computer port or connector.
+- Forums (×1): not an answer: This is a website section, not a computer port or connector.
+- Forums Join TechSpot Elite (×1): not an answer: This is website navigation text, not a computer port or connector.
+- GPU Bench Database (×1): not an answer: This is a website database feature, not a computer port or connector.
+- GTA 6 (×1): not an answer: This is a video game, not a computer port or connector.
+- Gaming (×1): not an answer: This is a general topic, not a computer port or connector.
+- GeForce RTX 5070 vs. Radeon RX 9070 XT (×1): not an answer: This is a hardware comparison article title, not a computer port or connector.
+- Gone but Not Forgotten (×1): not an answer: This is an article or column title, not a computer port or connector.
+- Got something to say? Join the discussion (×1): not an answer: This is a website comment prompt, not a computer port or connector.
+- HDMI CEC (×1): not an answer: HDMI CEC is a control protocol carried over HDMI rather than a physical port or connector itself.
+- HP Omen 15 laptop (×1): not an answer: This is a laptop computer, not a port or connector.
+- Hex-Bus (×1): **to the Inbox** as Hex-Bus (heisenbug): Hex-Bus is a physical external peripheral interface and 8-pin connector used on Texas Instruments home and portable computers.
+- IBM PC (×1): not an answer: This is a personal computer, not a port or connector.
+- IBM PC/AT (×1): not an answer: This is a personal computer, not a port or connector.
+- IBM RISC (×1): not an answer: This refers to an IBM computer architecture/system, not a port or connector.
+- Joakim Ogren's hardware book (×1): not an answer: This is a reference to a book, not a computer port or connector.
+- Join TechSpot Elite (×1): not an answer: This is a website membership prompt, not a computer port or connector.
+- LEMO 00 (×1): **to the Inbox** as LEMO 00 (heisenbug): LEMO 00 is a specific series of miniature push-pull circular coaxial and multipole connectors.
+- MIL-DTL-24308 (×1): **to the Inbox** as MIL-DTL-24308 (heisenbug): MIL-DTL-24308 is the military specification for D-subminiature rack-and-panel connectors.
+- MIL-SPEC (×1): not an answer: MIL-SPEC is a generic term for military specifications rather than a specific named port or connector.
+- Mac SCSI port (×1): not an answer: This is a generic description of a SCSI port on a Mac rather than a distinct named connector standard.
+- Mac ports (×1): not an answer: This is a generic plural phrase, not a specific named port or connector.
+- Macs (×1): not an answer: Macs are Apple computers, not a physical port or connector.
+- Manage Ad Consent (×1): not an answer: Manage Ad Consent is web UI text, not a port or connector.
+- Neo Geo (×1): not an answer: Neo Geo is a video game console and arcade system, not a port or connector.
+- PC Card (×1): **to the Inbox** as PC Card (leak): PC Card (PCMCIA) is a standardized 68-pin external interface connector and expansion card format for laptops.
+- Pin 1 (×1): not an answer: Pin 1 is a single pin designation on a connector, not a named port or connector.
+- Pin 2 (×1): not an answer: Pin 2 is a single pin designation on a connector, not a named port or connector.
+- Pin 3 (×1): not an answer: Pin 3 is a single pin designation on a connector, not a named port or connector.
+- Pin 4 (×1): not an answer: Pin 4 is a single pin designation on a connector, not a named port or connector.
+- Pin 5 (×1): not an answer: Pin 5 is a single pin designation on a connector, not a named port or connector.
+- Pin 6 (×1): not an answer: Pin 6 is a single pin designation on a connector, not a named port or connector.
+- Pin 7 (×1): not an answer: Pin 7 is a single pin designation on a connector, not a named port or connector.
+- Pin 8 (×1): not an answer: Pin 8 is a single pin designation on a connector, not a named port or connector.
+- Pin 9 (×1): not an answer: Pin 9 is a single pin designation on a connector, not a named port or connector.
+- Product Finder Search (×1): not an answer: Product Finder Search is web UI text, not a port or connector.
+- Reddit (×1): not an answer: Reddit is a social news website, not a port or connector.
+- Reviews (×1): not an answer: Reviews is generic web UI text, not a port or connector.
+- Reviews Outstanding (×1): not an answer: Reviews Outstanding is web UI text, not a port or connector.
+- Ryzen (×1): not an answer: Ryzen is an AMD processor brand, not a port or connector.
+- SMPTE 259M (×1): not an answer: SMPTE 259M is a serial digital video signal standard rather than a physical port or connector.
+- SMPTE 274M (×1): not an answer: SMPTE 274M is a high-definition video signal standard rather than a physical port or connector.
+- Search A search icon (×1): not an answer: Search A search icon is web UI alt text, not a port or connector.
+- Sign up for free (×1): not an answer: Sign up for free is web UI text, not a port or connector.
+- Software Essentials (×1): not an answer: Software Essentials is web UI text, not a port or connector.
+- TI-99/4A (×1): not an answer: The TI-99/4A is a home computer, not a port or connector.
+- Tech DB (×1): not an answer: Tech DB is a website or database label, not a port or connector.
+- Tech DB CPU Bench Database (×1): not an answer: Website/database name, not a physical computer port or connector.
+- TechSpot PC Buying Guide (×1): not an answer: Article title, not a physical computer port or connector.
+- TechSpot The word TechSpot (×1): not an answer: Scraped webpage text, not a physical computer port or connector.
+- The Best Best CPUs (×1): not an answer: Article title, not a physical computer port or connector.
+- The Best GPU for Budget PCs (×1): not an answer: Article title, not a physical computer port or connector.
+- The Best Tablets (×1): not an answer: Article title, not a physical computer port or connector.
+- The Future of Tech (×1): not an answer: Article title, not a physical computer port or connector.
+- The RTX 5090 Is No Longer Fast Enough (×1): not an answer: Article title, not a physical computer port or connector.
+- Travis Anderson (×1): not an answer: A person's name, not a physical computer port or connector.
+- Type F (×1): not an answer: Ambiguous reference (e.g., AC power plug or coaxial F connector), not a standard named computer port or connector.
+- USB 2.0 (×1): not an answer: USB protocol/specification version rather than a specific physical connector.
+- USB 3.0 (×1): not an answer: USB protocol/specification version rather than a specific physical connector.
+- User login User icon Login (×1): not an answer: Scraped UI text, not a physical computer port or connector.
+- VMWare (×1): not an answer: Virtualization software company, not a physical computer port or connector.
+- VMware (×1): not an answer: Virtualization software company, not a physical computer port or connector.
+- Western Digital's SN750 M.2 SSD (×1): not an answer: A solid-state drive product, not a physical computer port or connector.
+- Which iPad Model to Get? (×1): not an answer: Article title, not a physical computer port or connector.
+- YP B P R (×1): not an answer: Component video color-space signal (YPbPr), not a physical connector.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing notice text, not a physical computer port or connector.
+- advertising opportunities (×1): not an answer: Website footer text, not a physical computer port or connector.
+- audio speakers (×1): not an answer: Output peripheral devices, not a physical computer port or connector.
+- big ugly dongle (×1): not an answer: Informal joke phrase, not a named computer port or connector.
+- books (×1): not an answer: Not a physical computer port or connector.
+- breakout connector (×1): not an answer: Generic term for a multi-lead adapter, not a specific named port or connector.
+- broadcast video (×1): not an answer: Video domain/format, not a physical computer port or connector.
+- broadcasting (×1): not an answer: A data transmission method, not a physical port or connector.
+- buy through our links (×1): not an answer: Website affiliate boilerplate, not a physical port or connector.
+- category (×1): not an answer: A generic classification term, not a physical port or connector.
+- clarification needed (×1): not an answer: An editorial markup tag, not a physical port or connector.
+- clones (×1): not an answer: A generic term, not a physical port or connector.
+- coaxial (×1): not an answer: A cable geometry/adjective rather than a specific named port or connector.
+- coaxial cable (×1): not an answer: A type of electrical cable, not a specific port or connector.
+- color-coded (×1): not an answer: A descriptive property, not a physical port or connector.
+- components (×1): not an answer: A generic term for parts, not a physical port or connector.
+- composite video (×1): not an answer: An analog video signal format rather than a specific physical connector.
+- computer (×1): not an answer: A computing device, not a physical port or connector.
+- computer networks (×1): not an answer: A system of interconnected computers, not a physical port or connector.
+- computer ports (×1): not an answer: The prompt category itself rather than a specific named instance.
+- computer workstations (×1): not an answer: Computing devices, not physical ports or connectors.
+- consumer electronics (×1): not an answer: A broad product category, not a physical port or connector.
+- daisy-chaining (×1): not an answer: A wiring topology, not a physical port or connector.
+- data signals (×1): not an answer: Electrical signals, not a physical port or connector.
+- dial-up internet access (×1): not an answer: An internet access service, not a physical port or connector.
+- differential voltages (×1): not an answer: An electrical signaling technique, not a physical port or connector.
+- download (×1): not an answer: A data transfer action, not a physical port or connector.
+- electrical connector (×1): not an answer: A generic class of hardware, not a specific named port or connector.
+- electrical connectors (×1): not an answer: A generic class of hardware, not a specific named port or connector.
+- electromagnetic interference (×1): not an answer: A physical phenomenon, not a physical port or connector.
+- fault tolerance (×1): not an answer: A system reliability property, not a physical port or connector.
+- game consoles (×1): not an answer: Gaming hardware devices, not physical ports or connectors.
+- game controllers (×1): not an answer: Game controllers are peripheral input devices, not physical ports or connectors.
+- gaming consoles (×1): not an answer: Gaming consoles are computing devices, not ports or connectors.
+- gender (×1): not an answer: Gender is a property of a connector (male or female), not a specific port or connector.
+- handshaking (×1): not an answer: Handshaking is a communication signaling process, not a physical port or connector.
+- hard disk drives (×1): not an answer: Hard disk drives are storage devices, not ports or connectors.
+- hardware (×1): not an answer: Hardware is a broad category of physical components, not a specific port or connector.
+- high definition video (×1): not an answer: High definition video is a video format, not a physical port or connector.
+- home computers (×1): not an answer: Home computers are computing systems, not ports or connectors.
+- improve it (×1): not an answer: This is Wikipedia maintenance text, not a computer port or connector.
+- improve this article (×1): not an answer: This is Wikipedia maintenance template text, not a computer port or connector.
+- infographic (×1): not an answer: An infographic is a visual chart or diagram, not a port or connector.
+- its video output (×1): not an answer: This is a descriptive phrase rather than a named physical port or connector.
+- jackscrews (×1): not an answer: Jackscrews are mechanical fasteners used to secure connectors like D-sub or DVI, not ports themselves.
+- joysticks (×1): not an answer: Joysticks are input devices, not physical ports or connectors.
+- keyboard (×1): not an answer: A keyboard is an input device, not a physical port or connector.
+- line-out (×1): **to the Inbox** as Line-out (npe): Line-out is a standard physical 3.5 mm audio output jack found on PCs and sound cards.
+- main set of chips (×1): not an answer: This describes a chipset rather than a physical port or connector.
+- matrix (×1): not an answer: A matrix is not a physical computer port or connector.
+- microwave towers (×1): not an answer: Microwave towers are wireless telecommunications infrastructure, not computer ports or connectors.
+- modem (×1): not an answer: A modem is a networking device, not a physical port or connector.
+- more citations (×1): not an answer: This is Wikipedia maintenance template text, not a computer port or connector.
+- multi-track recording (×1): not an answer: Multi-track recording is an audio production technique, not a port or connector.
+- multitrack recording (×1): not an answer: Multitrack recording is an audio production technique, not a port or connector.
+- network equipment (×1): not an answer: Network equipment is a general category of hardware, not a specific port or connector.
+- network interface cards (×1): not an answer: Network interface cards are expansion adapters, not physical ports or connectors.
+- news (×1): not an answer: Not a computer port or connector.
+- newspapers (×1): not an answer: Not a computer port or connector.
+- only one way of doing it now (×1): not an answer: A phrase, not a computer port or connector.
+- our SD/microSD guide (×1): not an answer: An article title, not a computer port or connector.
+- our forums (×1): not an answer: Not a computer port or connector.
+- paddles (×1): not an answer: An input controller rather than a computer port or connector.
+- parallel (×1): the model's name 'Parallel port' is already in the bank: A standard physical interface used on older PCs for printers and peripherals.
+- peripheral device (×1): not an answer: A general hardware category rather than a port or connector.
+- personal computer (×1): not an answer: A type of computer, not a port or connector.
+- port trunking (×1): not an answer: A networking link-aggregation technique, not a physical port or connector.
+- printed circuit board (×1): not an answer: A hardware board, not a computer port or connector.
+- radio frequency (×1): not an answer: A wireless signal band, not a physical computer port or connector.
+- recently compared (×1): not an answer: A UI phrase, not a computer port or connector.
+- removed (×1): not an answer: Not a computer port or connector.
+- resolution (×1): not an answer: A display property, not a computer port or connector.
+- rotary (×1): not an answer: Not a named computer port or connector.
+- satellite (×1): not an answer: Not a computer port or connector.
+- scholar (×1): not an answer: Not a computer port or connector.
+- serial (×1): the model's name 'Serial port' is already in the bank: A classic physical communication port (such as RS-232) found on computers.
+- signal (×1): not an answer: Not a computer port or connector.
+- single-board computers (×1): not an answer: A class of computer, not a port or connector.
+- solid state drives (×1): not an answer: A storage device, not a port or connector.
+- sound cards (×1): not an answer: An expansion card, not a port or connector.
+- st0{fill-rule:evenodd;clip-rule:evenodd;} (×1): not an answer: A CSS/SVG style rule, not a computer port or connector.
+- stereophonic sound (×1): not an answer: An audio reproduction format, not a port or connector.
+- surround sound (×1): not an answer: Surround sound is an audio reproduction system/format, not a physical computer port or connector.
+- talk page (×1): not an answer: A talk page is a wiki discussion page, not a computer port or connector.
+- television (×1): not an answer: A television is a display/broadcast device, not a computer port or connector.
+- the CPU (×1): not an answer: The CPU is a processor component, not a physical port or connector.
+- the rest of my site (×1): not an answer: This is a phrase, not a computer port or connector.
+- through hole plated (×1): not an answer: Plated through-hole is a PCB manufacturing technique rather than a named computer port or connector.
+- uninterruptible power supply (×1): not an answer: An uninterruptible power supply (UPS) is a backup power device, not a port or connector.
+- you can trust (×1): not an answer: This is a phrase, not a computer port or connector.

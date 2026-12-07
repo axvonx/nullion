@@ -4,7 +4,7 @@ id: documentation-generator · domain: languages-tools · status: approved
 
 ## Off-by-one
 - Doxygen | doxywizard | doxy (auto)
-- Javadoc | javadocs (auto)
+- Javadoc | javadocs | Maven Javadoc Plugin (auto)
 
 ## Works on my machine
 
@@ -41,6 +41,12 @@ id: documentation-generator · domain: languages-tools · status: approved
 - YUIDoc (auto)
 - RDoc (auto)
 - Noweb (auto)
+- apiDoc (auto)
+- SpectaQL (auto)
+- Swag (auto)
+- SwiftDoc (auto)
+- perldoc (auto)
+- documentation.js (auto)
 
 ## Race condition
 - HeaderDoc (auto)
@@ -56,6 +62,11 @@ id: documentation-generator · domain: languages-tools · status: approved
 - xmltoman (auto)
 - DocBook XSL stylesheets | DocBook XSL (auto)
 - texi2html (auto)
+- QuickBook (auto)
+- Scalar (auto)
+- ESDoc (auto)
+- CWEB (auto)
+- protoc-gen-doc (auto)
 
 ## Heisenbug
 - mandown (auto)
@@ -81,11 +92,27 @@ id: documentation-generator · domain: languages-tools · status: approved
 - Jazzy (auto)
 - Haddock | haddock software (auto)
 - VBdocman (auto)
+- Magidoc (auto)
+- fpdoc (auto)
+- GraphDoc (auto)
+- GraphQLDocs (auto)
 
 ## Bit Flip
 - TestDox
   note: TestDox began as Chris Stevenson's agiledox, which turned JUnit test method names into readable sentences, and Dan North credits it in 'Introducing BDD' as a seed of Behaviour-Driven Development.
 
 ## Inbox
-- QuickBook (suggested: race)
-- Scalar (suggested: race)
+- JDiff (suggested: heisenbug)
+- NSwag (suggested: race)
+- Storybook (suggested: leak)
+- drf-yasg (suggested: race)
+- DocOps Collection (suggested: heisenbug)
+- Flexible REST API Visualizer (suggested: heisenbug)
+- OST (suggested: race)
+- The API Handyman (suggested: heisenbug)
+- coreapi 1 (suggested: leak)
+- dartdoc_modern (suggested: race)
+- Notabene (suggested: race)
+- SourceKitten | sourcekitten 1 (suggested: heisenbug)
+- swagger-oss | swagger-oss 2 (suggested: heisenbug)
+- xyd (suggested: heisenbug)

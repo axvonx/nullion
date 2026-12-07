@@ -1,0 +1,609 @@
+# Missed-guess triage: search-engine.md (2026-12-06)
+
+## search-engine · Name a search engine
+
+- A9.com (×1): **to the Inbox** as A9 (leak): A9 was Amazon's general web search engine, launched in 2004 and later discontinued.
+- AOL (×1): **to the Inbox** as AOL (npe): AOL Search was a major general web search engine of the early 2000s.
+- AT&T (×1): not an answer: AT&T is a telecommunications company, not a search engine.
+- About (×1): not an answer: About.com was a content and directory site, not a search engine.
+- Actions (×1): not an answer: This is a generic word, not a search engine.
+- Active (×1): not an answer: This is a generic word, not a search engine.
+- Activity (×1): not an answer: This is a generic word, not a search engine.
+- Ada Lovelace (×1): not an answer: This is a person, not a search engine.
+- Adele Goldstine (×1): not an answer: This is a person, not a search engine.
+- Adzuna (×1): **to the Inbox** as Adzuna (heisenbug): Adzuna is a real vertical search engine for job listings.
+- Alan Emtage (×1): not an answer: This is a person, not a search engine.
+- Alan Kay (×1): not an answer: This is a person, not a search engine.
+- Alan Turing (×1): not an answer: This is a person, not a search engine.
+- Alexa Internet (×1): **to the Inbox** as Alexa Internet (race): Alexa Internet ran a web search service in the late 1990s and early 2000s, though it is better known for traffic rankings.
+- Alexandria (×1): not an answer: I could not confirm a named search engine by this name.
+- Algorithms (×1): not an answer: This is a generic computing term, not a search engine.
+- All Features (×1): not an answer: This is a generic phrase, not a search engine.
+- AlltheWeb (×1): **to the Inbox** as AlltheWeb (race): AlltheWeb was a general web search engine built on Fast Search technology, now defunct.
+- Alphabet Inc (×1): not an answer: Alphabet is Google's parent company, not a search engine.
+- Amatomu (×1): not an answer: I could not confirm a named search engine by this name.
+- Amazon EC2 (×1): not an answer: This is a cloud compute service, not a search engine.
+- Andi (×1): **to the Inbox** as Andi (heisenbug): Andi is a real AI-driven web search engine.
+- Andrew Koenig (×1): not an answer: This is a person, not a search engine.
+- Anoox (×1): not an answer: I could not confirm a named search engine by this name.
+- Apache License 2.0 (×1): not an answer: This is a software license, not a search engine.
+- Apache Lucene (×1): not an answer: Search library, not a web search engine.
+- Apache Solr (×1): not an answer: Enterprise search server platform, not a web search engine.
+- Apple (×1): not an answer: Company, not a search engine.
+- April (×1): not an answer: Month, not a search engine.
+- Arkady Volozh (×1): not an answer: Person (Yandex co-founder), not a search engine.
+- Audio search (×1): not an answer: Generic search type, not a named engine.
+- August (×1): not an answer: Month, not a search engine.
+- BIGLOBE (×1): not an answer: Japanese ISP and portal, not primarily a search engine.
+- BRS/Search (×1): not an answer: Pre-web bibliographic database system, not a web search engine.
+- BSD (×1): not an answer: Operating system family, not a search engine.
+- BTDigg (×1): **to the Inbox** as BTDigg (race): Web-based vertical search engine for BitTorrent DHT content.
+- BackRub (×1): **to the Inbox** as BackRub (leak): Google's original name, a defunct early search engine.
+- Baidu Maps (×1): not an answer: Mapping product, not a search engine.
+- Bangladesh (×1): not an answer: Country, not a search engine.
+- Becovi (×1): not an answer: Not a recognised search engine.
+- Before 1950 (×1): not an answer: Not a search engine.
+- Bengali (×1): not an answer: Language, not a search engine.
+- Betty Holberton (×1): not an answer: Person (computer programmer), not a search engine.
+- Bill Gross (×1): not an answer: Person (GoTo.com founder), not a search engine.
+- Binary prefixes (×1): not an answer: Units convention, not a search engine.
+- Bing Health (×1): **to the Inbox** as Bing Health (heisenbug): Former vertical health search service within Bing.
+- Bing Maps (×1): not an answer: Mapping service, not a search engine.
+- Bing News (×1): **to the Inbox** as Bing News (race): Vertical news search engine from Microsoft's Bing.
+- Bing Shopping (×1): **to the Inbox** as Bing Shopping (race): Vertical product search engine from Microsoft's Bing.
+- Bing Videos (×1): **to the Inbox** as Bing Videos (race): Vertical video search engine from Microsoft's Bing.
+- Bioinformatic Harvester (×1): not an answer: Not a known web search engine.
+- BitTorrent protocol (×1): not an answer: A file-sharing protocol, not a search engine.
+- Bixee.com (×1): not an answer: Not a recognised search engine; unsure.
+- Blackle (×1): **to the Inbox** as Blackle (leak): A Google-powered general web search engine with a dark-background interface, launched in 2008.
+- Blekko (×1): **to the Inbox** as Blekko (leak): A defunct general web search engine that used slashtag filters, operating from 2008 to 2015.
+- Blog (×1): not an answer: A generic term for a type of website, not a search engine.
+- Bloglines (×1): not an answer: A feed reader and aggregator, not primarily a search engine.
+- Bob Kahn (×1): not an answer: A person, co-designer of TCP/IP, not a search engine.
+- Bob Truel (×1): not an answer: Not a recognised search engine or real named entity.
+- Branches (×1): not an answer: A generic term in version control, not a search engine.
+- Brave (×1): the model's name 'Brave Search' is already in the bank: Brave Search is a general web search engine from the Brave browser company, with its own independent index.
+- Brian Kernighan (×1): not an answer: A person, co-creator of Unix and C, not a search engine.
+- Btjunkie (×1): not an answer: A torrent index site, not a general or vertical web search engine.
+- Bulgaria (×1): not an answer: A country, not a search engine.
+- Business.com (×1): not an answer: A business directory and marketplace, not a search engine.
+- By country (×1): not an answer: A generic phrase, not a search engine.
+- Caffeine (×1): not an answer: Google's web indexing infrastructure, not a search engine itself.
+- CareerBuilder (×1): not an answer: A job board, not a general or vertical web search engine.
+- Category (×1): not an answer: A generic term, not a search engine.
+- Certifications (×1): not an answer: A generic term, not a search engine.
+- ChaCha Search (×1): **to the Inbox** as ChaCha Search (race): A defunct human-assisted search engine that operated from around 2006 to 2015.
+- Changelog (×1): not an answer: A generic term for a list of changes, not a search engine.
+- Charles Babbage (×1): not an answer: A person, pioneer of mechanical computing, not a search engine.
+- China (×1): not an answer: A country, not a search engine.
+- Chinese (×1): not an answer: A language or nationality, not a search engine.
+- Chorki (×1): not an answer: Chorki is a Bangladeshi streaming service, not a search engine.
+- ChunkIt! (×1): not an answer: No known web search engine by this name.
+- Ciao! (×1): not an answer: Ciao was a shopping comparison and review site, not a search engine.
+- CiteAb (×1): not an answer: Unsure whether this antibody-citation finder counts as a search engine.
+- Claude Shannon (×1): not an answer: A person, not a search engine.
+- Cloud (×1): not an answer: A generic term, not a search engine.
+- Code (×1): not an answer: A generic term, not a named search engine.
+- CommonCrawl.md (×1): not an answer: A filename, not a search engine.
+- Community (×1): not an answer: A generic term, not a search engine.
+- Community Forum (×1): not an answer: A generic term for a type of site, not a search engine.
+- Company About (×1): not an answer: A website page label, not a search engine.
+- Comparison (×1): not an answer: A generic term, not a search engine.
+- Comparison Full list (×1): not an answer: A website page label, not a search engine.
+- Computing (×1): not an answer: A generic term, not a search engine.
+- Contact (×1): not an answer: A website page label, not a search engine.
+- Contextual searching (×1): not an answer: A search technique, not a named search engine.
+- Copernic (×1): not an answer: Copernic was a metasearch engine, which is excluded.
+- Copernic Desktop Search (×1): not an answer: A desktop search tool, not a web search engine.
+- Craigslist (×1): not an answer: A classifieds site, not a search engine.
+- Crawlson (×1): not an answer: No known search engine by this name.
+- Cross-language search (×1): not an answer: A search technique, not a named search engine.
+- CrowdView (×1): not an answer: No known search engine by this name.
+- Cryptography (×1): not an answer: A field of study, not a search engine.
+- Czech (×1): not an answer: A language or nationality, not a search engine.
+- Czech Republic (×1): not an answer: A country, not a search engine.
+- Cốc Cốc Search (×1): **to the Inbox** as Cốc Cốc (leak): Vietnamese web search engine built into the Cốc Cốc browser.
+- DOS family (×1): not an answer: An operating system family, not a search engine.
+- Daily Stocks (×1): not an answer: Not a recognised search engine.
+- Dailyhunt (×1): not an answer: An Indian news aggregator app, not a web search engine.
+- Dark web (×1): not an answer: A part of the internet, not a search engine.
+- David Filo (×1): not an answer: A person, co-founder of Yahoo, not a search engine.
+- Dead (×1): not an answer: Not a search engine.
+- December (×1): not an answer: A month, not a search engine.
+- Dedicated (×1): not an answer: An adjective, not a search engine.
+- DeepPeep (×1): **to the Inbox** as DeepPeep (race): A research vertical search engine for deep-web databases, launched around 2007.
+- Defunct (×1): not an answer: An adjective, not a search engine.
+- Deja News (×1): **to the Inbox** as Deja News (race): A defunct Usenet newsgroup search engine later absorbed into Google Groups.
+- Delver (×1): not an answer: Not confidently recognised as a search engine.
+- Dennis Ritchie (×1): not an answer: A person, creator of C, not a search engine.
+- Desktop search (×1): not an answer: A category of software, not a named search engine.
+- Dice.com (×1): not an answer: A tech job board, not a search engine.
+- Digital library (×1): not an answer: A collection type, not a search engine.
+- Direct Hit Technologies (×1): **to the Inbox** as Direct Hit (race): A defunct popularity-ranked web search engine, acquired by Ask Jeeves in 2001.
+- Disconnect (×1): **to the Inbox** as Disconnect Search (race): A privacy-focused web search engine offered by the Disconnect privacy company.
+- DiscreteSearch (×1): not an answer: Not confidently recognised as a search engine.
+- Disney (×1): not an answer: A media company, not a search engine.
+- DocFetcher (×1): not an answer: A desktop file search tool, not a web search engine.
+- Docs (×1): not an answer: Not a search engine.
+- Document retrieval (×1): not an answer: A field of study, not a search engine.
+- Documentation (×1): not an answer: Not a search engine.
+- Donald Knuth (×1): not an answer: A person, not a search engine.
+- Douglas McIlroy (×1): not an answer: A person, not a search engine.
+- EB-eye (×1): **to the Inbox** as EB-eye (race): EMBL-EBI's search system across its biological databases, a vertical search engine.
+- Eastern Bloc (×1): not an answer: A historical geopolitical bloc, not a search engine.
+- Eclipse Public (×1): not an answer: Incomplete name of a software license, not a search engine.
+- Ecocho (×1): not an answer: Not a search engine I can confirm.
+- Egerin (×1): not an answer: Not a search engine I can confirm.
+- Elasticsearch (×1): not an answer: A search server library used for site and app search, not a web search engine.
+- Empas (×1): **to the Inbox** as Empas (race): A Korean portal and web search engine, now largely defunct.
+- Engines (×1): not an answer: A generic word, not a named search engine.
+- English (×1): not an answer: A language, not a search engine.
+- Enterprise search (×1): not an answer: A product category, not a named search engine.
+- Enterprises (×1): not an answer: A generic word, not a search engine.
+- EntireWeb (×1): **to the Inbox** as EntireWeb (race): A web search engine from the early 2000s, now defunct.
+- Entrez (×1): **to the Inbox** as Entrez (leak): NCBI's search and retrieval system for biomedical databases, a vertical search engine.
+- Epic (×1): not an answer: Not a search engine I can confirm.
+- Eric Mackrodt (×1): not an answer: A person, not a search engine.
+- Eric Schmidt (×1): not an answer: A person, not a search engine.
+- Eurekster (×1): **to the Inbox** as Eurekster (race): A social search engine with Swicki, now defunct.
+- Evaluation measures (×1): not an answer: Information retrieval metrics, not a search engine.
+- Everything (×1): not an answer: A Windows file search tool, not a web search engine.
+- Evi (×1): **to the Inbox** as Evi (heisenbug): An early question-answering search engine that later became Amazon's Alexa.
+- ExactSeek (×1): **to the Inbox** as ExactSeek (heisenbug): A web search engine and directory, now largely inactive.
+- Fabasoft (×1): not an answer: A software company, not a search engine.
+- Facebook (×1): not an answer: A social network, not a search engine.
+- Facebook Search (×1): not an answer: Facebook's internal search is a site search box, which the rules exclude.
+- Fast Search & Transfer (×1): **to the Inbox** as FAST Search & Transfer (heisenbug): The company ran the defunct web search engine AllTheWeb.
+- Federated search (×1): not an answer: A search technique, not a named search engine.
+- FindFace (×1): not an answer: A Russian facial-recognition social network, not a web search engine.
+- FindSounds (×1): **to the Inbox** as FindSounds (heisenbug): A real vertical search engine for sound effects.
+- Focused crawler (×1): not an answer: A crawler component, not a named search engine.
+- Footnotes (×1): not an answer: Not a search engine.
+- Forestle (×1): **to the Inbox** as Forestle (race): A real search engine that donated its revenue to rainforest protection.
+- Forums (×1): not an answer: A type of website, not a named search engine.
+- Frances Spence (×1): not an answer: A person (ENIAC programmer), not a search engine.
+- Full list (×1): not an answer: Not a search engine.
+- GNOME Storage (×1): not an answer: A desktop storage concept, not a search engine.
+- Gary Culliss (×1): not an answer: A person (founder of Direct Hit), not a search engine.
+- GenieKnows (×1): **to the Inbox** as GenieKnows (race): A real, now-defunct web search engine.
+- George Boole (×1): not an answer: A mathematician, not a search engine.
+- German (×1): not an answer: A language or nationality, not a search engine.
+- Germany (×1): not an answer: A country, not a search engine.
+- Gibiru (×1): **to the Inbox** as Gibiru (race): A real privacy-focused search engine that proxies Google results.
+- GitHub (×1): not an answer: A code-hosting platform; its code search is site search.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a search engine.
+- GitHub Status (×1): not an answer: GitHub's service status page, not a search engine.
+- Glassdoor (×1): not an answer: A job review and job board site, not a web search engine.
+- GlobalSpec (×1): **to the Inbox** as GlobalSpec (heisenbug): A real vertical search engine for engineering products and suppliers.
+- Glossary.md (×1): not an answer: A Markdown file name, not a search engine.
+- Go.com (×1): **to the Inbox** as Go.com (race): A defunct Disney portal whose search was powered by Infoseek.
+- GoPubMed (×1): **to the Inbox** as GoPubMed (race): A vertical search engine for PubMed biomedical literature, launched in 2004.
+- Google Answers (×1): not an answer: A paid question-and-answer service, not a search engine.
+- Google Dataset Search (×1): **to the Inbox** as Google Dataset Search (race): A vertical search engine from Google for finding public datasets.
+- Google Desktop (×1): not an answer: Desktop file search software, not a web search engine.
+- Google Groups (×1): not an answer: A discussion and Usenet group service, not primarily a search engine.
+- Google Instant (×1): not an answer: A search-results feature of Google, not a separate search engine.
+- Google Labs (×1): not an answer: Google's experimental projects site, not a search engine.
+- Google Maps (×1): not an answer: A mapping service, not a web search engine.
+- Google Panda (×1): not an answer: A ranking algorithm update, not a search engine.
+- Google Penguin (×1): not an answer: A ranking algorithm update, not a search engine.
+- Google Pigeon (×1): not an answer: A local search ranking algorithm update, not a search engine.
+- Google Shopping (×1): **to the Inbox** as Google Shopping (leak): A vertical product search engine run by Google.
+- Google Suggest (×1): not an answer: An autocomplete feature, not a search engine.
+- Google+ (×1): not an answer: A social network, not a search engine.
+- Gopher (×1): not an answer: A network protocol, not a search engine.
+- Government (×1): not an answer: Not a search engine.
+- Grace Hopper (×1): not an answer: A computing pioneer, not a search engine.
+- Grams (×1): **to the Inbox** as Grams (heisenbug): A darknet search engine for onion sites, active around 2014 to 2017.
+- Grokker (×1): **to the Inbox** as Grokker (race): A visual search engine from Groxis that displayed results as maps.
+- Groovle (×1): not an answer: Unsure whether this is a real search engine.
+- Grub (×1): not an answer: A distributed web crawler project, not clearly a search engine.
+- Gruble (×1): not an answer: Unsure whether this is a real search engine.
+- Géoportail (×1): not an answer: A French geographic information portal, not a web search engine.
+- HP Autonomy (×1): not an answer: Enterprise search and analytics software, not a web search engine.
+- Hardware (×1): not an answer: Not a search engine.
+- Healia (×1): not an answer: Health and wellness platform, not a search engine.
+- Healthcare (×1): not an answer: Generic term, not a named search engine.
+- Healthline (×1): not an answer: Health information website, not a search engine.
+- Home (×1): not an answer: Generic word, not a named search engine.
+- HotPads.com (×1): not an answer: Real-estate listings portal rather than a search engine.
+- Huawei (×1): not an answer: Technology company, not a search engine.
+- Human search engine (×1): not an answer: A concept, not a named search engine.
+- IAC (×1): not an answer: Holding company, not a search engine.
+- IBM (×1): not an answer: Technology company, not a search engine.
+- IBM Watson (×1): not an answer: Question-answering AI system, not a web search engine.
+- ISYS Search Software (×1): not an answer: Enterprise document search software, not a web search engine.
+- ISYS:Desktop (×1): not an answer: Desktop document search software, not a web search engine.
+- Ibibo (×1): not an answer: Indian travel and gaming company, not known as a search engine.
+- Iceland (×1): not an answer: Country, not a search engine.
+- Icelandic (×1): not an answer: Language, not a search engine.
+- Idealo (×1): **to the Inbox** as Idealo (race): German price-comparison engine, a vertical shopping search service.
+- Ilya Segalovich (×1): not an answer: Person, co-founder of Yandex, not a search engine.
+- ImHalal (×1): not an answer: Unsure whether this is a real search engine.
+- Image meta search (×1): not an answer: Generic category, not a named search engine.
+- Image search (×1): not an answer: Generic category, not a named search engine.
+- Indeed (×1): **to the Inbox** as Indeed (npe): Job search engine and vertical search site for employment listings.
+- Index / Web indexing (×1): not an answer: Generic concept, not a named search engine.
+- India (×1): not an answer: Country, not a search engine.
+- InfinitySearch (×1): not an answer: Unsure whether this is a real search engine.
+- Insights (×1): not an answer: Generic word, not a named search engine.
+- Integrations (×1): not an answer: Not a search engine; a generic software term.
+- Internet (×1): not an answer: A network, not a named search engine.
+- Internet search (×1): not an answer: A generic activity, not a named engine.
+- Iran (×1): not an answer: A country.
+- Isearch (×1): not an answer: Not confidently identified as a known web search engine.
+- Isohunt (×1): **to the Inbox** as isoHunt (leak): A BitTorrent search engine, a vertical web search engine.
+- Israel (×1): not an answer: A country.
+- Issues (×1): not an answer: Not a search engine; a generic term.
+- January–March (×1): not an answer: A date range.
+- Japan (×1): not an answer: A country.
+- Japanese (×1): not an answer: A nationality or language.
+- Jean Bartik (×1): not an answer: A computer scientist, not a search engine.
+- Jerry Yang (×1): not an answer: A person, co-founder of Yahoo.
+- Job search engine (×1): not an answer: A generic category, not a named engine.
+- JobStreet.com (×1): not an answer: A job board, not a general or vertical web search engine.
+- John Backus (×1): not an answer: A person, creator of Fortran.
+- John Cocke (×1): not an answer: A person, computer scientist.
+- Joseph Kruskal (×1): not an answer: A person, mathematician.
+- Jubii (×1): **to the Inbox** as Jubii (race): A Danish web search engine and portal from the late 1990s.
+- Jughead (×1): not an answer: A Gopher search tool, not a web search engine.
+- July (×1): not an answer: A month.
+- July–September (×1): not an answer: A date range.
+- June (×1): not an answer: A month.
+- Justdial (×1): **to the Inbox** as Justdial (race): An Indian local search engine and business directory.
+- KDE Applications (×1): not an answer: Desktop software, not a search engine.
+- KRunner (×1): not an answer: It is a KDE desktop launcher, not a web search engine.
+- Kayak.com (×1): the model's name 'Kayak' is already in the bank: Kayak is a well-known travel vertical search engine.
+- Kelkoo (×1): **to the Inbox** as Kelkoo (leak): Kelkoo is a European shopping comparison vertical search engine.
+- Ken Thompson (×1): not an answer: He is a computer scientist, not a search engine.
+- Knowledge Graph (×1): not an answer: It is a Google feature, not a standalone search engine.
+- Konrad Zuse (×1): not an answer: He is a computing pioneer, not a search engine.
+- Korea (×1): not an answer: It is a country, not a search engine.
+- Korean (×1): not an answer: It is a language or adjective, not a search engine.
+- Kurdish (×1): not an answer: It is a language or people, not a search engine.
+- LGPL (×1): not an answer: It is a software license, not a search engine.
+- Laptops (×1): not an answer: It is a type of hardware, not a search engine.
+- Larry Page (×1): not an answer: He is a person, not a search engine.
+- Larry Wall (×1): not an answer: He is a person, not a search engine.
+- LeapFish (×1): **to the Inbox** as LeapFish (heisenbug): LeapFish was a defunct web search engine from the 2000s.
+- Lexis (×1): not an answer: It is a subscription legal research database, not a web search engine.
+- Lexxe (×1): **to the Inbox** as Lexxe (heisenbug): Lexxe was a search engine that operated in the 2000s.
+- Library of Congress (×1): not an answer: It is a library, not a search engine.
+- Lilo (×1): **to the Inbox** as Lilo (race): Lilo is a French search engine that donates its revenue to charitable projects.
+- Linus Torvalds (×1): not an answer: He is a person, not a search engine.
+- Linux (×1): not an answer: It is an operating system kernel, not a search engine.
+- List (×1): not an answer: It is a generic data structure, not a search engine.
+- List of web directories (×1): not an answer: It is a list article, not a search engine.
+- List of wikis (×1): not an answer: It is a list article, not a search engine.
+- Local search (×1): not an answer: It is a generic concept, not a named search engine.
+- Locate32 (×1): not an answer: It is a Windows desktop file search utility, not a web search engine.
+- Lois Haibt (×1): not an answer: She was a Fortran team member, a person rather than a search engine.
+- LookSmart (×1): **to the Inbox** as LookSmart (leak): LookSmart was a 1990s web search directory and engine, now defunct.
+- Lookeen (×1): not an answer: Lookeen is a desktop and email search tool, not a web search engine.
+- Lotus Magellan (×1): not an answer: Lotus Magellan was a local file-search utility, not a web search engine.
+- Lucene (×1): not an answer: Lucene is a search library, which the prompt excludes.
+- Lukol (×1): not an answer: I am unsure whether Lukol was a real web search engine.
+- MIT license (×1): not an answer: This is a software license, not a search engine.
+- Macroglossa (×1): not an answer: This is not a search engine; it is a genus of moths.
+- Main article (×1): not an answer: This is a Wikipedia hatnote phrase, not a search engine.
+- Malware (×1): not an answer: Malware is a category of malicious software, not a search engine.
+- Mamma.com (×1): **to the Inbox** as Mamma.com (race): Mamma.com was a real metasearch web search engine, and metasearch engines are not excluded.
+- Manage cookies (×1): not an answer: This is a website consent-banner phrase, not a search engine.
+- Manufacturing (×1): not an answer: This is a generic industry term, not a search engine.
+- MapQuest (×1): not an answer: MapQuest is a mapping and directions service rather than a web search engine.
+- MapmyIndia (×1): not an answer: MapmyIndia is a mapping and navigation service rather than a web search engine.
+- March (×1): not an answer: March is a month, not a search engine.
+- Mark McCahill (×1): not an answer: He is a person, the developer associated with Gopher, not a search engine.
+- Marketwire (×1): not an answer: Marketwire was a press-release distribution service, not a web search engine.
+- Marlyn Meltzer (×1): not an answer: She is a person, an ENIAC programmer, not a search engine.
+- Martijn Koster (×1): not an answer: He is a person, the creator of ALIWEB, not a search engine.
+- May (×1): not an answer: May is a month, not a search engine.
+- MetaLib (×1): not an answer: MetaLib is metasearch library software, which the prompt excludes.
+- Metasearch (×1): not an answer: This is a generic term, not a named search engine.
+- Metasearch engine (×1): not an answer: This is a generic category, not a named instance.
+- Microsoft (×1): not an answer: Microsoft is a company; its search engine is Bing, which is not what was typed.
+- Mininova (×1): not an answer: It is a BitTorrent index site, not a web search engine.
+- Mobissimo (×1): **to the Inbox** as Mobissimo (race): It was a travel vertical search engine.
+- Mocavo.com (×1): **to the Inbox** as Mocavo (heisenbug): It was a genealogy-focused search engine, now defunct.
+- Modern concepts (×1): not an answer: It is not a named search engine.
+- Monster.com (×1): not an answer: It is a job board, not a search engine.
+- MonsterCrawler (×1): **to the Inbox** as MonsterCrawler (race): It was a 1990s metasearch engine from InfoSpace.
+- Montreal (×1): not an answer: It is a city.
+- Mozilla Public v1.1 (×1): not an answer: It is a software licence, not a search engine.
+- Ms. Dewey (×1): not an answer: It was a Bing promotional persona, not a standalone search engine.
+- Mullvad Leta (×1): **to the Inbox** as Mullvad Leta (heisenbug): It is Mullvad's privacy-focused search frontend, a named search service.
+- Multimedia search (×1): not an answer: It is a generic category, not a named engine.
+- Multisearch (×1): not an answer: It is a generic feature name, not a named engine.
+- Munax (×1): not an answer: It is not a recognised search engine.
+- Munax 's PlayAudioVideo (×1): not an answer: It is not a recognised search engine.
+- MySimon (×1): **to the Inbox** as mySimon (race): It was a shopping comparison search engine.
+- MySpace (×1): not an answer: It is a social network.
+- MySpace Search (×1): not an answer: It is a site search box, which is excluded.
+- Myriad Search (×1): not an answer: It is not a recognised search engine.
+- Mystery Seeker (×1): not an answer: It is not a recognised search engine.
+- Name (×1): not an answer: It is not a named search engine.
+- Nancy Leveson (×1): not an answer: It is a person, a safety researcher.
+- Nate (×1): **to the Inbox** as Nate (race): It was a Korean portal with a web search engine, nate.com.
+- Naukri.com (×1): not an answer: It is a job portal.
+- Nepomuk (×1): not an answer: It is a semantic desktop framework, not a web search engine.
+- Netscape (×1): not an answer: It is a browser and company, not a search engine.
+- Nextbio (×1): not an answer: NextBio was a biomedical data search platform, not a general or vertical web search engine.
+- Niklaus Wirth (×1): not an answer: A person, not a search engine.
+- Nokia Maps (×1): not an answer: A mapping service, not a web search engine.
+- Nonprofits (×1): not an answer: Not a search engine.
+- Norway (×1): not an answer: A country, not a search engine.
+- Notable people (×1): not an answer: Not a search engine.
+- Notifications (×1): not an answer: Not a search engine.
+- November (×1): not an answer: A month, not a search engine.
+- Nutch (×1): **to the Inbox** as Nutch (race): Apache Nutch is an open-source web crawler and search engine project built on Lucene.
+- October (×1): not an answer: A month, not a search engine.
+- Online database (×1): not an answer: A generic category, not a named search engine.
+- Online search (×1): not an answer: A generic activity, not a named search engine.
+- Open source (×1): not an answer: A licensing model, not a search engine.
+- OpenAI (×1): not an answer: An AI research company, not a search engine.
+- OpenSearch (×1): not an answer: A search and analytics backend for applications, which is site-search style software rather than a web search engine.
+- OpenStreetMap (×1): not an answer: A collaborative map database, not a web search engine.
+- OpenText (×1): **to the Inbox** as OpenText (race): The Open Text Index was an early 1990s web search engine run by Open Text.
+- Opensearch (×1): not an answer: A search and analytics backend for applications, which is site-search style software rather than a web search engine.
+- Oracle (×1): not an answer: A database company, not a web search engine.
+- Oscobo (×1): **to the Inbox** as Oscobo (heisenbug): Oscobo is a privacy-focused web search engine.
+- Otalo.com (×1): not an answer: Unsure whether this was a web search engine, so marked false.
+- Overture.com (×1): **to the Inbox** as Overture (race): Overture, formerly GoTo.com, ran a pay-per-click search engine and syndicated search results.
+- PCH Search and Win (×1): **to the Inbox** as PCH Search & Win (heisenbug): Publishers Clearing House ran the Search & Win sweepstakes-linked web search engine.
+- PageRank (×1): not an answer: A ranking algorithm, not a search engine.
+- Partners (×1): not an answer: Not a search engine.
+- Paul Vixie (×1): not an answer: A person, not a search engine.
+- Pay per click (×1): not an answer: An advertising pricing model, not a search engine.
+- PeekYou (×1): **to the Inbox** as PeekYou (race): A people-search engine that indexes public web profiles, a vertical web search engine.
+- People and self (×1): not an answer: Not a search engine.
+- Perl (×1): not an answer: A programming language.
+- Persian (×1): not an answer: A language.
+- Petal (×1): the model's name 'Petal Search' is already in the bank: Short for Huawei's Petal Search, a general web search engine.
+- Petal Maps (×1): not an answer: A map and navigation service, not a web search engine.
+- Phind (×1): **to the Inbox** as Phind (leak): An AI-powered search engine aimed at developers.
+- Pipilika (×1): **to the Inbox** as Pipilika (heisenbug): A Bangladeshi web search engine.
+- Pittsburgh (×1): not an answer: A city.
+- Plumbe.one (×1): not an answer: Unsure whether this is a search engine.
+- Poland (×1): not an answer: A country.
+- Portugal (×1): not an answer: A country.
+- Portuguese (×1): not an answer: A language.
+- Powerset (×1): **to the Inbox** as Powerset (heisenbug): A natural-language web search engine, acquired by Microsoft in 2008 and now defunct.
+- PriceGrabber (×1): **to the Inbox** as PriceGrabber (race): A shopping comparison search engine, a vertical search engine.
+- PriceRunner (×1): **to the Inbox** as PriceRunner (heisenbug): A Swedish price comparison search engine, a vertical search engine.
+- Pricing (×1): not an answer: Not a search engine.
+- Privacy (×1): not an answer: Not a search engine.
+- Priyo (×1): not an answer: Unsure whether this is a search engine rather than a portal.
+- Projects (×1): not an answer: Not a search engine.
+- Pronto.com (×1): not an answer: Unsure whether this is a search engine.
+- Proprietary (×1): not an answer: Not a search engine.
+- Protocols and standards (×1): not an answer: Not a search engine.
+- Proxy gateway (×1): not an answer: A network intermediary, not a search engine.
+- PubGene (×1): **to the Inbox** as PubGene (heisenbug): A defunct vertical search engine for gene and biomedical literature.
+- Pull requests 4 (×1): not an answer: Not a search engine; it reads like a development workflow phrase.
+- Q-Sensei (×1): not an answer: Not a recognisable search engine.
+- Quantum (×1): not an answer: Generic word; Quantum is a browser engine, not a search engine.
+- Quicklaw (×1): not an answer: A subscription legal research database, not a web search engine.
+- Qwant Maps (×1): not an answer: A mapping service rather than a search engine.
+- QwantJunior (×1): **to the Inbox** as QwantJunior (race): A vertical web search engine for children, launched by Qwant.
+- README.md (×1): not an answer: A file name, not a search engine.
+- RankDex (×1): **to the Inbox** as RankDex (race): An early defunct web search engine developed by Robin Li in 1996.
+- Readme (×1): not an answer: A documentation file convention, not a search engine.
+- Realtor.com (×1): not an answer: A property listings portal, not a search engine.
+- RecipeBridge (×1): not an answer: Not a recognisable search engine.
+- Recoll (×1): not an answer: A desktop full-text search tool, not a web search engine.
+- Redditle.com (×1): not an answer: Not a recognisable search engine.
+- Redfin (×1): not an answer: A real estate brokerage, not a search engine.
+- Rediff (×1): not an answer: An Indian web portal, not primarily a search engine.
+- Regator (×1): not an answer: Not a recognisable search engine.
+- Relevance feedback (×1): not an answer: An information retrieval technique, not a search engine.
+- Reload (×1): not an answer: A browser action, not a search engine.
+- Resource center (×1): not an answer: A generic phrase, not a search engine.
+- RetrievalWare (×1): not an answer: Enterprise search software, not a web search engine.
+- Rich Skrenta (×1): not an answer: A person, not a search engine.
+- Rightmove (×1): not an answer: A UK property portal, not a search engine.
+- Ripple (×1): not an answer: A cryptocurrency or generic term, not a search engine.
+- Robin Li (×1): not an answer: A person (Baidu co-founder), not a search engine.
+- Rollyo (×1): not an answer: Custom search builder scoped to user-chosen sites, which falls under the site-search exclusion.
+- Romania (×1): not an answer: A country.
+- Russia (×1): not an answer: A country.
+- Russian (×1): not an answer: A language or nationality, not a search engine.
+- Ruth Teitelbaum (×1): not an answer: A person (ENIAC programmer), not a search engine.
+- SAPO (×1): **to the Inbox** as SAPO (race): Portuguese web portal whose SAPO Pesquisa was a general web search engine.
+- SWISH-E (×1): not an answer: An indexing library for building search, not a web search engine.
+- Schema.org (×1): not an answer: A structured-data vocabulary, not a search engine.
+- Scientific (×1): not an answer: An adjective, not a search engine.
+- Scott Hassan (×1): not an answer: A person (early Google engineer), not a search engine.
+- Scroogle (×1): not an answer: Anonymizing proxy over Google results rather than an engine of its own; unsure, so false.
+- Search (×1): not an answer: A generic word, not a named search engine.
+- Search Engine (×1): not an answer: A generic category, not a named instance.
+- Search aggregator (×1): not an answer: A generic category, not a named instance.
+- Search appliance (×1): not an answer: A generic product category, not a named search engine.
+- Search by sound (×1): not an answer: A search technique, not a named search engine.
+- Search engine (×1): not an answer: A generic category, not a named instance.
+- Search engine marketing (×1): not an answer: A marketing practice, not a search engine.
+- Search engine privacy (×1): not an answer: A topic, not a search engine.
+- Search/Retrieve via URL (×1): not an answer: A protocol (SRU), not a search engine.
+- SearchEncrypt (×1): **to the Inbox** as SearchEncrypt (race): Privacy-focused web search engine that aggregated results from other engines.
+- SearchGPT (×1): **to the Inbox** as SearchGPT (leak): OpenAI's AI-powered web search engine prototype announced in 2024.
+- SearchMe (×1): **to the Inbox** as SearchMe (race): Visual web search engine launched in 2007 by Search Me Inc., now defunct.
+- SearchMySite (×1): not an answer: A site-search product, which is excluded.
+- Searchalot (×1): not an answer: Not confidently identified as a named web search engine.
+- Searchdaimon (×1): not an answer: Known mainly as an enterprise search product, not a general or vertical web search engine.
+- Searchers (×1): not an answer: A generic plural noun, not a named search engine.
+- Searchmedica (×1): **to the Inbox** as SearchMedica (race): A late-1990s health-focused vertical search engine, which the prompt accepts.
+- Security (×1): not an answer: A generic word, not a search engine.
+- SeeqPod (×1): **to the Inbox** as SeeqPod (race): A music and audio vertical search engine, which the prompt accepts.
+- Selection-based search (×1): not an answer: A search feature or technique, not a named engine.
+- Semantic algorithm (×1): not an answer: A general technique, not a named engine.
+- Semantic search (×1): not an answer: A concept or approach, not a named engine.
+- Semyon Korsakov (×1): not an answer: A person's name, not a search engine.
+- Sepia Search (×1): not an answer: Not confidently identified as a named search engine.
+- September (×1): not an answer: A month, not a search engine.
+- Sergey Brin (×1): not an answer: A person (Google co-founder), not a search engine.
+- Server 2003 (×1): not an answer: A Microsoft operating system, not a search engine.
+- Sesam (×1): **to the Inbox** as Sesam (heisenbug): A late-1990s Norwegian web search engine (sesam.no), which the prompt accepts.
+- Shopping.com (×1): not an answer: Primarily a shopping comparison site, not clearly a search engine.
+- Shopzilla (×1): not an answer: Primarily a shopping comparison site, not clearly a search engine.
+- Singingfish (×1): **to the Inbox** as Singingfish (heisenbug): A multimedia audio and video vertical search engine, later acquired by AOL.
+- Skip to content (×1): not an answer: A web accessibility link label, not a search engine.
+- Slovenia (×1): not an answer: A country, not a search engine.
+- Slovenian (×1): not an answer: A language or demonym, not a search engine.
+- Snowflake (×1): not an answer: A cloud data platform, not a search engine.
+- Social search (×1): not an answer: A concept, not a named search engine.
+- Software (×1): not an answer: A generic term, not a search engine.
+- Solaris (×1): not an answer: An operating system, not a search engine.
+- Songza (×1): not an answer: It was a music recommendation service, not a search engine.
+- Soso (×1): **to the Inbox** as Soso (leak): Soso was Tencent's Chinese web search engine.
+- South America (×1): not an answer: It is a continent, not a search engine.
+- Southeast Asia (×1): not an answer: It is a region, not a search engine.
+- Soviet Union (×1): not an answer: It is a former country, not a search engine.
+- Speechbot (×1): **to the Inbox** as SpeechBot (heisenbug): SpeechBot was a Compaq research search engine that indexed spoken audio.
+- Sphere (×1): not an answer: I am not confident it was a web search engine rather than a related-content tool.
+- Sphinx (×1): **to the Inbox** as Sphinx (race): Sphinx Search is an open-source full-text search engine used for web and site search.
+- Spider trap (×1): not an answer: It is a crawler-hostile page pattern, not a search engine.
+- Spokeo (×1): **to the Inbox** as Spokeo (leak): Spokeo is a vertical people-search engine for public records.
+- Spotlight (×1): not an answer: Apple's Spotlight is a desktop search tool, not a web search engine.
+- Sputnik (×1): not an answer: I am not confident Sputnik was a search engine rather than a portal.
+- Stanford's (×1): not an answer: It is a possessive fragment, not a search engine.
+- Startpage.com (×1): the model's name 'Startpage' is already in the bank: Startpage is a privacy-focused web search engine that proxies Google results.
+- Startups (×1): not an answer: It is a business term, not a search engine.
+- Status (×1): not an answer: It is a generic word, not a search engine.
+- Stephen Cook (×1): not an answer: He is a computer scientist, not a search engine.
+- Stephen Wolfram (×1): not an answer: He is a person, not a search engine.
+- Steve Wozniak (×1): not an answer: He is a person, not a search engine.
+- Strigi (×1): not an answer: Strigi is a desktop file search daemon, not a web search engine.
+- StuRents.com (×1): not an answer: It is a student rental listings site, not a search engine.
+- Sweden (×1): not an answer: It is a country, not a search engine.
+- Swiftype (×1): not an answer: Swiftype is a site search product, which the rules exclude.
+- Switzerland (×1): not an answer: It is a country, not a search engine.
+- TV Genius (×1): not an answer: It was a TV listings and recommendation service, not a search engine.
+- Tafiti (×1): **to the Inbox** as Tafiti (race): Microsoft Research's experimental visual search engine for Africa, now defunct.
+- Tags (×1): not an answer: Metadata labels, not a search engine.
+- Taptu (×1): **to the Inbox** as Taptu (race): UK mobile search engine, now defunct.
+- Teclis (×1): not an answer: Not a known search engine.
+- Tencent (×1): not an answer: A technology conglomerate, not a search engine.
+- Tencent Maps (×1): not an answer: A map service, not a web search engine.
+- Tencent Video (×1): not an answer: A video streaming service, not a search engine.
+- TeraText (×1): not an answer: A text database and analysis tool, not a web search engine.
+- Terms (×1): not an answer: Not a search engine.
+- Terrier Search Engine (×1): not an answer: A research information-retrieval framework, not a web search engine.
+- Text mining (×1): not an answer: A technique, not a search engine.
+- The Pirate Bay (×1): not an answer: A torrent site and tracker, not usually classed as a search engine.
+- The Rest (×1): not an answer: Not a search engine.
+- Thomasnet (×1): not an answer: An industrial supplier directory and marketplace, not usually called a search engine.
+- Thunderstone (×1): not an answer: Enterprise search software, not a general or vertical web search engine.
+- Tibetan (×1): not an answer: A language, not a search engine.
+- TickX (×1): not an answer: Not a known search engine.
+- Tickex (×1): not an answer: Not a known search engine.
+- Tiger (×1): not an answer: An Apple operating system, not a search engine.
+- Tim Berners-Lee (×1): not an answer: A person, not a search engine.
+- ToCategorize.md (×1): not an answer: A filename, not a search engine.
+- Tony Hoare (×1): not an answer: A person, not a search engine.
+- Tools (×1): not an answer: Not a search engine.
+- Tor (×1): not an answer: An anonymity network, not a search engine.
+- TorrentSpy (×1): **to the Inbox** as TorrentSpy (leak): A torrent-specific vertical search engine that was active for years before shutting down in 2016.
+- Torrentz (×1): **to the Inbox** as Torrentz (leak): Defunct vertical search engine that aggregated results from many BitTorrent sites.
+- Tracker (×1): not an answer: A torrent tracker or generic term, not a search engine.
+- Training (×1): not an answer: Not the name of a search engine.
+- Trending repos (×1): not an answer: A GitHub page feature, not a search engine.
+- Trexy (×1): not an answer: No search engine by this name is known to me.
+- Trom.tf (×1): not an answer: Not a search engine I can identify.
+- Tropes Zoom (×1): not an answer: Not a search engine I can identify.
+- Trulia (×1): not an answer: A real estate listings marketplace, not clearly a web search engine.
+- Trust Center (×1): not an answer: A Microsoft compliance/security portal, not a search engine.
+- Twitter (×1): not an answer: A social network with a search feature, not a search engine.
+- Types (×1): not an answer: A programming concept, not a search engine.
+- Ubuntu Desktop (×1): not an answer: An operating system edition, not a search engine.
+- United States (×1): not an answer: A country, not a search engine.
+- Unity Dash (×1): not an answer: Ubuntu's Unity launcher and search interface, not a web search engine.
+- Unix (×1): not an answer: An operating system family, not a search engine.
+- Vertical search (×1): not an answer: A generic category term, not a named search engine.
+- Veveo (×1): not an answer: A TV and entertainment discovery technology company, not a web search engine.
+- Video games (×1): not an answer: A category of entertainment, not a search engine.
+- Video search engine (×1): not an answer: A generic category, not a named search engine.
+- View all files (×1): not an answer: A UI command, not a search engine.
+- Viewzi (×1): **to the Inbox** as Viewzi (race): A visual web search engine that displayed results as thumbnails, now defunct.
+- Vint Cerf (×1): not an answer: A person, not a search engine.
+- Virtual Library (×1): not an answer: A generic term for an online library catalog, not a named search engine.
+- Visual search engine (×1): not an answer: A generic category, not a named search engine.
+- Vivisimo (×1): **to the Inbox** as Vivisimo (leak): A defunct clustering web search engine, acquired by IBM in 2012.
+- Voice search (×1): not an answer: A search input mode, not a search engine.
+- Volunia (×1): **to the Inbox** as Volunia (race): A defunct social search engine launched in Italy and Spain around 2010.
+- Volunia [ 22 ] (×1): not an answer: Contains a citation marker, so it is not a clean name.
+- WHOis (×1): not an answer: A domain registration lookup protocol, not a web search engine.
+- Walla! (×1): not an answer: An Israeli web portal, not clearly a search engine.
+- Watson (×1): not an answer: IBM Watson is a question-answering system, not a web search engine.
+- Wazap (×1): not an answer: Not a recognised search engine.
+- Web analytics (×1): not an answer: A practice of measuring web traffic, not a search engine.
+- Web archiving (×1): not an answer: A practice of preserving web content, not a search engine.
+- Web browsers (×1): not an answer: Client software, not a search engine.
+- Web directory (×1): not an answer: A category of site, not a specific search engine.
+- Web indexing (×1): not an answer: A process, not a search engine.
+- Web query (×1): not an answer: A search request, not a search engine.
+- Web search engine (×1): not an answer: The generic category itself, not a named instance.
+- WebCrawlers.md (×1): not an answer: A filename, not a search engine.
+- WebMD (×1): not an answer: A health information website, not a search engine.
+- Wego.com (×1): not an answer: A travel metasearch site, which is excluded.
+- WestLaw (×1): not an answer: A subscription legal research database rather than a web search engine.
+- Whaleslide (×1): not an answer: Not a recognised search engine.
+- Whitepages (×1): not an answer: A people directory lookup service, unclear as a search engine.
+- Why GitHub (×1): not an answer: Not a search engine.
+- Wiby (×1): **to the Inbox** as Wiby (heisenbug): A real niche search engine for the old, text-focused web.
+- Wiki.com (×1): not an answer: A wiki hosting service, not a search engine.
+- WikiMapia (×1): not an answer: A collaborative map site, not a search engine.
+- Wikia (×1): not an answer: A wiki hosting platform, now Fandom, not a search engine.
+- Wikia Search (×1): **to the Inbox** as Wikia Search (leak): A defunct general web search engine launched by Wikia in 2008 and shut down in 2009.
+- Wikiloc (×1): not an answer: A hiking trail sharing and mapping site, not a web search engine.
+- Wikiseek (×1): **to the Inbox** as Wikiseek (race): A Wikipedia-focused search engine from the 2000s.
+- Windows (×1): not an answer: An operating system, not a search engine.
+- Windows Desktop Search (×1): not an answer: A desktop search tool, not a web search engine.
+- Windows Search (×1): not an answer: An OS file and desktop search feature, not a web search engine.
+- Windows Vista (×1): not an answer: An operating system, not a search engine.
+- Windows XP (×1): not an answer: An operating system, not a search engine.
+- WiseNut (×1): **to the Inbox** as WiseNut (race): A defunct general web search engine from 2001, later acquired by LookSmart.
+- World Wide Web (×1): not an answer: The information system itself, not a search engine.
+- World Wide Web Worm (×1): **to the Inbox** as World Wide Web Worm (heisenbug): One of the earliest web search engines, built by Oliver McBryan in 1993.
+- X1 Desktop Search (×1): not an answer: A desktop search application, not a web search engine.
+- Xapian (×1): not an answer: A search engine library, not a web search engine.
+- Yahoo Japan (×1): **to the Inbox** as Yahoo! JAPAN (leak): A Japanese web portal whose general web search is a major search engine in Japan.
+- Yahoo Slurp (×1): not an answer: Yahoo's web crawler bot, not a search engine.
+- Yahoo! HotJobs (×1): not an answer: A job board, not a web search engine.
+- Yahoo! Maps (×1): not an answer: A mapping service, not a web search engine.
+- Yahoo! News (×1): not an answer: A news site, not a web search engine.
+- Yahoo! Search Marketing (×1): not an answer: An advertising program, not a search engine.
+- Yahoo! Video (×1): not an answer: A video hosting service, not a web search engine.
+- Yandex Maps (×1): not an answer: A mapping service, not a web search engine.
+- Year (×1): not an answer: Not a search engine.
+- Yioop (×1): **to the Inbox** as Yioop (heisenbug): An open-source search engine that has run as a public web search engine.
+- Yongzin (×1): not an answer: Unable to identify a search engine by this name.
+- Yooz (×1): not an answer: Unable to identify a web search engine by this name.
+- You (×1): the model's name 'You.com' is already in the bank: You.com is a general web search engine with AI-assisted results.
+- Youdao (×1): **to the Inbox** as Youdao (race): Youdao (NetEase Youdao) ran a Chinese web search engine alongside its dictionary products.
+- Yugoslavia (×1): not an answer: A former country, not a search engine.
+- Yummly (×1): not an answer: A recipe discovery app, not a web search engine.
+- Z39.50 (×1): not an answer: A information retrieval protocol, not a search engine.
+- Zabasearch.com (×1): **to the Inbox** as ZabaSearch (heisenbug): ZabaSearch was a vertical people-search engine.
+- ZapMeta (×1): **to the Inbox** as ZapMeta (heisenbug): ZapMeta is a metasearch engine with a public website.
+- Zettair (×1): not an answer: A text search engine library, not a web search engine.
+- Zillow (×1): not an answer: A real estate marketplace, not a search engine.
+- ZoomInfo (×1): not an answer: A B2B business data platform, not a search engine.
+- Zoopla (×1): not an answer: A UK property listings portal, not a search engine.
+- blinkx (×1): **to the Inbox** as blinkx (leak): blinkx was a video and audio search engine, now defunct.
+- collaborative (×1): not an answer: A common word, not a search engine.
+- common-crawl (×1): not an answer: A web crawl dataset, not a search engine.
+- davidshq (×1): not an answer: Not a known search engine.
+- dtSearch Desktop (×1): not an answer: Desktop file search software, not a web search engine.
+- eTools (×1): **to the Inbox** as eTools (heisenbug): eTools was a metasearch engine, now defunct.
+- features (×1): not an answer: A common word, not a search engine.
+- front-end (×1): not an answer: A software term, not a search engine.
+- grep.app (×1): **to the Inbox** as grep.app (heisenbug): grep.app is a web-based vertical search engine for source code.
+- ht://Dig (×1): not an answer: Site and intranet search software, which is excluded.
+- iWon (×1): **to the Inbox** as iWon (race): iWon was a web portal with a search engine, now defunct.
+- macOS (×1): not an answer: An operating system, not a search engine.
+- mnoGoSearch (×1): not an answer: Site and intranet search software, which is excluded.
+- mozDex (×1): **to the Inbox** as mozDex (heisenbug): mozDex was a Mozilla-based web search engine and directory, now defunct.
+- recipes (×1): not an answer: Not a search engine; it is a generic word for cooking instructions.
+- research (×1): not an answer: Not a named search engine; it is a generic word.
+- vector-search (×1): not an answer: A technique, not a named search engine.
+- web-archiving (×1): not an answer: An activity of preserving web pages, not a search engine.
+- x86-64 (×1): not an answer: A CPU instruction set architecture, not a search engine.

@@ -1,0 +1,1036 @@
+# Missed-guess triage: game-ai-technique.md (2026-12-06)
+
+## game-ai-technique · Name a game AI technique
+
+- 2024–2025 SAG-AFTRA video game strike (×1): not an answer: A labor dispute, not a technique for controlling NPCs or game decisions.
+- 3D Graphics & Rendering (×1): not an answer: A graphics topic, not an AI technique.
+- A K Peters (×1): not an answer: A publisher, not a technique.
+- A variety of board games in the Computer Olympiad (×1): not an answer: A competition event, not a technique.
+- AAA game (×1): not an answer: A budget category of games, not a technique.
+- ACT-R (×1): **to the Inbox** as ACT-R (race): A cognitive architecture from cognitive science that has been used to drive NPC decision-making in games and research.
+- AI (×1): not an answer: Too generic to be a named technique.
+- AI & ML Overview (×1): not an answer: A general overview, not a named technique.
+- AI Cold War (×1): not an answer: A geopolitical rivalry, not a technique.
+- AI Deep Dive (×1): not an answer: A generic title, not a named technique.
+- AI Dungeon 2 (×1): not an answer: A game, not a technique.
+- AI Foundations (×1): not an answer: A generic course or topic title, not a technique.
+- AI Fundamentals (×1): not an answer: A generic course or topic title, not a technique.
+- AI Game Development (×1): not an answer: A broad field, not a named technique.
+- AI Game Programming Wisdom (×1): not an answer: A book series, not a technique.
+- AI Game Programming Wisdom on aiwisdom.com (×1): not an answer: A website about a book series, not a technique.
+- AI Mathematics (×1): not an answer: A broad subject area, not a named technique.
+- AI agent (×1): not an answer: A generic concept, not a specific named technique.
+- AI algorithms (×1): not an answer: A category, not a named technique.
+- AI bubble (×1): not an answer: An economic term, not a technique.
+- AI data center (×1): not an answer: Infrastructure, not a technique.
+- AI effect (×1): not an answer: A phenomenon describing how AI achievements get redefined, not a technique.
+- AI in government (×1): not an answer: A policy topic, not a technique.
+- AI infrastructure (×1): not an answer: Infrastructure, not a technique.
+- AI literacy (×1): not an answer: An education concept, not a technique.
+- AI projects (×1): not an answer: A generic phrase for AI work, not a named game AI technique.
+- AI safety (×1): not an answer: A research field, not a game AI technique.
+- AI takeover (×1): not an answer: A speculative scenario, not a game AI technique.
+- AI warfare (×1): not an answer: A topic about military AI, not a game AI technique.
+- AI winter (×1): not an answer: A historical funding downturn, not a technique.
+- AI-assisted algorithm discovery (×1): not an answer: A general research approach, not a game AI technique for NPCs or game decisions.
+- AI-assisted geometry (×1): not an answer: A research topic in mathematics, not a game AI technique.
+- AI-assisted mathematical discovery (×1): not an answer: A research topic in mathematics, not a game AI technique.
+- AI-assisted reverse engineering (×1): not an answer: A security practice, not a game AI technique.
+- AI-assisted software development (×1): not an answer: A development practice, not a game AI technique.
+- AI-assisted software development tools (×1): not an answer: A category of developer tools, not a game AI technique.
+- AI/ML Documentation Hub (×1): not an answer: A documentation page, not a technique.
+- AI/ML Overview (×1): not an answer: A general overview page, not a technique.
+- AI2U (×1): not an answer: Not a recognised game AI technique; unsure what it refers to.
+- API Patterns (×1): not an answer: A software design topic, not a game AI technique.
+- ARC Raiders (×1): not an answer: A game title, not a technique.
+- AWS (×1): not an answer: A cloud platform, not a game AI technique.
+- AWS Compute (×1): not an answer: A cloud service category, not a game AI technique.
+- Accessory (×1): not an answer: A game item type, not an AI technique.
+- Achievement (×1): not an answer: A game reward mechanic, not an AI technique.
+- Action point (×1): not an answer: A turn-based game mechanic resource, not an AI technique.
+- Action selection (×1): **to the Inbox** as Action selection (race): A recognised game AI term for choosing NPC actions, covered in AI-for-games literature, though rarely recalled by players.
+- Action selection AutoGPT (×1): not an answer: AutoGPT is an LLM agent framework, not a game AI technique.
+- Actions per minute (×1): not an answer: A player performance metric, not an AI technique.
+- Activation (×1): not an answer: A generic neural network term, not a named game AI technique.
+- Activation Softmax (×1): not an answer: A neural-network output function, not a named technique for game NPCs or decision-making.
+- Activities (×1): not an answer: A generic word, not a named game AI technique.
+- Activity (×1): not an answer: A generic word, not a named game AI technique.
+- Actor-critic algorithm (×1): **to the Inbox** as Actor-critic algorithm (race): A reinforcement-learning method used to train game-playing agents, as in A3C-style systems.
+- Adaptive music (×1): not an answer: A game audio technique, not AI for NPCs or decision-making.
+- Advance and secure (×1): not an answer: A generic military tactic phrase, not a named game AI technique.
+- Advanced Patterns (×1): not an answer: A generic phrase, not a named game AI technique.
+- Advanced Techniques (×1): not an answer: A generic phrase, not a named game AI technique.
+- Advanced Testing (×1): not an answer: A software testing phrase, not a game AI technique.
+- Advanced Topics (×1): not an answer: A generic phrase, not a named game AI technique.
+- Advergame (×1): not an answer: A game made for advertising, not an AI technique.
+- Adversary (×1): not an answer: A generic word, not a named game AI technique.
+- Advertising in video games (×1): not an answer: A marketing topic, not an AI technique.
+- Advertising in video games in-game (×1): not an answer: A marketing topic, not an AI technique.
+- Age of Empires (×1): not an answer: A video game series, not an AI technique.
+- Agent situation (×1): not an answer: A generic phrase, not a named game AI technique.
+- Agent2Agent protocol (×1): not an answer: A protocol for communication between AI agents, not a game AI technique.
+- AiLive (×1): not an answer: A company that made game AI middleware, not a technique.
+- Aidan Gomez (×1): not an answer: A person, not a technique.
+- Akinator (×1): not an answer: A guessing game, not a named game AI technique.
+- Alan Turing (×1): not an answer: A person, not a technique.
+- Alex Graves (×1): not an answer: A person, not a technique.
+- Alex Hanna (×1): not an answer: A person, not a technique.
+- Alex Krizhevsky (×1): not an answer: A person, not a technique.
+- AlexNet (×1): not an answer: A convolutional neural network architecture, not a named technique for game NPCs or decision-making.
+- Algorithms (×1): not an answer: Too generic; it names a broad field, not a specific technique.
+- Algorithms & Big O (×1): not an answer: Refers to general complexity analysis, not a game AI technique.
+- Algorithms and Networking for Computer Games (×1): not an answer: A book title, not a named technique.
+- Alignment (×1): not an answer: Refers to AI safety alignment, not a game AI technique.
+- All Documentation (×1): not an answer: Not a technique or a recognised name.
+- Allen Newell (×1): not an answer: A person, not a technique.
+- AlphaFold (×1): not an answer: A protein structure prediction system, not game AI.
+- AlphaGo (×1): **to the Inbox** as AlphaGo (npe): DeepMind's Go-playing system combining Monte Carlo tree search with deep neural networks, described in a published paper.
+- Andrej Karpathy (×1): not an answer: A person, not a technique.
+- Andrew Ng (×1): not an answer: A person, not a technique.
+- Andrew's Notebook (×1): not an answer: Not a recognised technique or reference.
+- Anti-AI movement (×1): not an answer: A social movement, not a technique.
+- Any angle (×1): not an answer: Not a technique or a recognised name.
+- Applications (×1): not an answer: Too generic; not a specific technique.
+- Applications of artificial intelligence (×1): not an answer: A general topic, not a specific technique.
+- Arcade cabinet (×1): not an answer: Hardware, not a technique.
+- Archived (×1): not an answer: Not a technique or a recognised name.
+- Arimaa (×1): not an answer: A board game designed to be hard for computers, not a technique.
+- Arms race (×1): not an answer: A general concept, not a specific named technique.
+- Art game (×1): not an answer: A genre of game, not an AI technique.
+- Arthur Samuel (×1): not an answer: A person, not a technique.
+- Artificial Intelligence (×1): not an answer: Too broad; names the whole field rather than a specific technique.
+- Artificial Intelligence for Computer Games (×1): not an answer: A book or topic title, not a named technique.
+- Artificial Intelligence for Games (×1): not an answer: A book or topic title, not a named technique.
+- Artificial general intelligence (×1): not an answer: A concept about general AI, not a game AI technique.
+- Artificial human companion (×1): not an answer: A vague phrase about companionship, not a named technique.
+- Artificial intelligence (×1): not an answer: A broad field, not a specific named technique.
+- Artificial intelligence art (×1): not an answer: Refers to creative AI output, not a game decision or NPC technique.
+- Artificial intelligence for video surveillance (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in architecture (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in education (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in fraud detection (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in government (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in healthcare (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in hiring (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in industry (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in marketing (×1): not an answer: An application domain, not a game AI technique.
+- Artificial intelligence in video games (×1): not an answer: A general field rather than a specific named technique.
+- Artificial neural network (×1): **to the Inbox** as Artificial neural network (npe): A named technique used for NPC behaviour and decision-making, including via neuroevolution in games.
+- Artificial neural network Deep learning (×1): the model's name 'Artificial neural network' is **in the Inbox only: still rejected in play**: Same named technique, with deep learning as a subtype, used for game decision-making.
+- Artificial superintelligence (×1): not an answer: A hypothetical future level of AI, not a technique.
+- Artist (×1): not an answer: A job title, not a technique.
+- Ashish Vaswani (×1): not an answer: A researcher, not a technique.
+- Association for Computational Linguistics (×1): not an answer: A professional organization, not a technique.
+- Astronomy (×1): not an answer: An unrelated science, not a technique.
+- Async & Events (×1): not an answer: A general programming pattern, not a game AI technique.
+- Atari (×1): not an answer: A company and platform, not a technique.
+- Atari 8-bit (×1): not an answer: A hardware platform, not a technique.
+- Attention (×1): not an answer: The attention mechanism is an ML technique, but not a recognised game NPC or decision technique, so unsure.
+- Attract mode (×1): not an answer: An arcade demo loop, not an AI technique.
+- Audio–visual (×1): not an answer: A media category, not an AI technique.
+- Augmentation (×1): not an answer: Data augmentation is a general ML practice, not a named game AI technique.
+- Aurora (×1): not an answer: Not an AI technique.
+- AutoGPT (×1): not an answer: An LLM agent project, not a named technique for game NPC control or decision-making.
+- Autoencoder (×1): not an answer: A neural network architecture, not a named game AI technique for NPCs or decisions.
+- Automap (×1): not an answer: A game UI feature, not an AI technique.
+- Automated machine learning (×1): not an answer: A general ML field, not a game AI technique.
+- Automated planning (×1): **to the Inbox** as Automated planning (leak): AI planning (e.g. STRIPS-style planners in F.E.A.R. and GOAP) is a named technique for game decision-making.
+- Automated reasoning (×1): not an answer: A general AI field, not a named game AI technique.
+- Automated theorem proving (×1): not an answer: A logic-based research area, not a game AI technique.
+- Autoregression (×1): not an answer: A statistical time-series method, not a game AI technique.
+- Avatar (×1): not an answer: A player character concept, not an AI technique.
+- Backpropagation (×1): not an answer: A neural network training algorithm, not a named game AI technique for NPC control.
+- Balance (×1): not an answer: A game design term, not an AI technique.
+- Base Models Comparison (×1): not an answer: Not a named technique.
+- Batchnorm (×1): not an answer: A neural network layer technique, not a game AI technique.
+- Battle pass (×1): not an answer: A monetization system, not an AI technique.
+- Behavior (×1): not an answer: Too vague; not a named technique.
+- Bernard Widrow (×1): not an answer: A person, not a technique.
+- Best Practices (×1): not an answer: Not a named technique.
+- Bethesda Softworks (×1): not an answer: A company, not an AI technique.
+- Bias–variance tradeoff (×1): not an answer: A general ML concept, not a game AI technique.
+- Big Walk (×1): not an answer: Not a recognized AI technique.
+- Black & White (×1): not an answer: A game title, not a named AI technique.
+- Blended AI (×1): not an answer: Not a recognized named technique.
+- Blondie24 (×1): **to the Inbox** as Blondie24 (heisenbug): Fogel's neuroevolution checkers player, a named game-AI technique from a published paper and book.
+- Bonus stage (×1): not an answer: A level-design concept, not an AI technique.
+- Boss (×1): not an answer: An enemy type, not an AI technique.
+- Bot (×1): not an answer: A generic term for an automated agent, not a named technique.
+- Branches (×1): not an answer: A generic programming construct, not a named game-AI technique.
+- Branching Strategies (×1): not an answer: A generic phrase, not a named game-AI technique.
+- Buff (×1): not an answer: A gameplay stat modifier, not an AI technique.
+- Business and finance (×1): not an answer: An unrelated subject area.
+- Button mashing (×1): not an answer: A player input style, not an AI technique.
+- Buy-to-play (×1): not an answer: A business model, not an AI technique.
+- Buy-to-play AAA game (×1): not an answer: A product category, not an AI technique.
+- CI/CD Overview (×1): not an answer: A software delivery topic, not a game AI technique.
+- CLARION (×1): not an answer: A cognitive architecture from psychology research, not specifically a game AI technique.
+- CM (×1): not an answer: Too ambiguous and not a recognised game AI technique.
+- CPU Optimization (×1): not an answer: A performance topic, not an AI technique.
+- CPU vs. CPU (×1): not an answer: A match type, not a named AI technique.
+- Camping (×1): not an answer: A player tactic, not an AI technique.
+- Capcom (×1): not an answer: A game company, not an AI technique.
+- Capture the flag (×1): not an answer: A game mode, not an AI technique.
+- Capture the flag Advance and secure (×1): not an answer: A tactic or objective phrase, not a named AI technique.
+- Casual (×1): not an answer: A game genre or player type, not an AI technique.
+- Category (×1): not an answer: A generic word, not an AI technique.
+- Category & Type Theory (×1): not an answer: A mathematics or logic topic, not a game AI technique.
+- Censorship (×1): not an answer: A content policy topic, not an AI technique.
+- Censorship Content rating (×1): not an answer: A content rating topic, not an AI technique.
+- Certifications (×1): not an answer: A credential, not a game AI technique.
+- Challenge run (×1): not an answer: A player-run gameplay challenge, not an AI technique.
+- Changelog (×1): not an answer: A software release log, not a game AI technique.
+- Character class (×1): not an answer: An RPG design concept, not an AI technique.
+- Character class Healer (×1): not an answer: A specific RPG role, not an AI technique.
+- Character creation (×1): not an answer: A player-facing game feature, not an AI technique.
+- Characters (×1): not an answer: Generic game entities, not a named AI technique.
+- Charles River Media (×1): not an answer: A book publisher, not an AI technique.
+- ChatGPT (×1): not an answer: A language-model product, not a game AI technique.
+- Chatbot (×1): not an answer: A generic category, not a named technique.
+- Cheating (×1): not an answer: A player behaviour, not an AI technique.
+- Cheating Wallhacking (×1): not an answer: A cheat exploit, not an AI technique.
+- China (×1): not an answer: A country, not an AI technique.
+- Chongqing (×1): not an answer: A city, not an AI technique.
+- Chris Crawford (×1): not an answer: A game designer, not a technique.
+- Christopher D. Manning (×1): not an answer: An NLP researcher, not a technique.
+- Christopher Strachey (×1): not an answer: A computing pioneer who wrote an early checkers program, but he is a person, not a named technique.
+- Circle strafing (×1): not an answer: A player movement tactic, not an AI technique.
+- Civilization (×1): not an answer: A game series, not an AI technique.
+- Civilization V (×1): not an answer: A game, not an AI technique.
+- Clair Obscur (×1): not an answer: A game title, not an AI technique.
+- Clan (×1): not an answer: A player group, not an AI technique.
+- Classical Mechanics (×1): not an answer: A physics field, not an AI technique.
+- Classical Physics (×1): not an answer: A physics field, not an AI technique.
+- Claude (×1): not an answer: An AI assistant product, not a game AI technique.
+- Claude Shannon (×1): not an answer: A person, not a game AI technique.
+- Client-Side Consistency (×1): not an answer: A networking concept, not a game AI technique.
+- Cliff Shaw (×1): not an answer: A person (co-author of Logic Theorist), not a technique.
+- Clone (×1): not an answer: Not a game AI technique.
+- Cloud gaming (×1): not an answer: A delivery model for games, not an AI technique.
+- Clustering (×1): not an answer: A generic data-mining technique, not specifically a named game AI technique.
+- Co-op board (×1): not an answer: Not a game AI technique.
+- Cognitive architectures (×1): not an answer: A broad paradigm rather than a specific named technique.
+- Collision detection (×1): not an answer: A physics/engine technique, not AI decision-making.
+- Combinatorial search (×1): not an answer: A broad general AI category rather than a named game AI technique.
+- Combo (×1): not an answer: Not a game AI technique.
+- ComfyUI Guide (×1): not an answer: A guide to an image-generation tool, not a game AI technique.
+- Command Cheat Sheets (×1): not an answer: Documentation, not a game AI technique.
+- Command Reference (×1): not an answer: Documentation, not a game AI technique.
+- Community (×1): not an answer: Not a game AI technique.
+- Comp Phys (×1): not an answer: Short for computational physics, not a game AI technique.
+- Companies (×1): not an answer: Not a game AI technique.
+- Competition (×1): not an answer: Not a game AI technique.
+- Competitions (×1): not an answer: Not a game AI technique.
+- Computational Physics (×1): not an answer: A scientific field, not a game AI technique.
+- Computational chemistry (×1): not an answer: A scientific field, not a game AI technique.
+- Computational creativity (×1): not an answer: A research field, not a specific named game AI technique.
+- Computer Arimaa (×1): not an answer: Refers to computer players for a game, not a technique.
+- Computer Go (×1): not an answer: Refers to the field of Go-playing programs, not a named technique.
+- Computer Olympiad (×1): not an answer: A competition event, not a game AI technique.
+- Computer Othello (×1): not an answer: Names a game, not a technique for NPC control or game decision-making.
+- Computer board games competitions (×1): not an answer: Names an event category, not a technique.
+- Computer bridge (×1): not an answer: Names a game application, not a technique.
+- Computer checkers (×1): not an answer: Names a game application, not a technique.
+- Computer chess (×1): not an answer: Names a game application, not a technique.
+- Computer draughts players (×1): not an answer: Names game-playing programs, not a technique.
+- Computer players of Scrabble (×1): not an answer: Names game-playing programs, not a technique.
+- Computer poker player (×1): not an answer: Names a game-playing program, not a technique.
+- Computer poker players (×1): not an answer: Names game-playing programs, not a technique.
+- Computer shogi (×1): not an answer: Names a game application, not a technique.
+- Computer vision (×1): not an answer: A perception field, not a game AI technique for NPCs or decisions.
+- Computer vision R-CNN (×1): not an answer: R-CNN is an object-detection architecture, not a game AI technique.
+- ConceptNet (×1): not an answer: A commonsense knowledge graph, not a game AI technique.
+- Concepts (×1): not an answer: Too vague to be a named technique.
+- Condensed Matter (×1): not an answer: A physics field, unrelated to game AI.
+- Conjugate gradient method (×1): not an answer: A numerical optimization method, not a game AI technique for NPCs or decisions.
+- Console (×1): not an answer: A hardware or interface term, not a technique.
+- Console Accessory (×1): not an answer: A hardware term, not a technique.
+- Constraint satisfaction (×1): **to the Inbox** as Constraint satisfaction (race): Constraint satisfaction is used for game decision-making and level or planning logic in game AI literature.
+- Consumer Reports (×1): not an answer: A consumer magazine, not a technique.
+- Container Runtimes (×1): not an answer: A software infrastructure term, unrelated to game AI.
+- Content rating (×1): not an answer: A classification system, not a technique.
+- Context steering (×1): **to the Inbox** as Context steering (race): A named game AI steering technique for NPC movement, published in Game AI Pro.
+- Continue (×1): not an answer: A plain word, not a technique.
+- Convolution (×1): not an answer: A signal and neural-network operation, not a game AI technique.
+- Convolutional neural network (×1): **to the Inbox** as Convolutional neural network (npe): CNNs are a named neural architecture used in game AI for perception and learned policies.
+- Cooldown (×1): not an answer: A gameplay timing mechanic, not an AI technique.
+- Copy protection (×1): not an answer: A DRM concept, not an AI technique.
+- Core Concepts (×1): not an answer: A generic documentation heading, not a technique.
+- Cost Optimization (×1): not an answer: A general engineering concept, not a game AI technique.
+- Cover system (×1): **to the Inbox** as Cover system (leak): A named NPC behaviour system for taking cover, used in shooters like Gears of War and Killzone.
+- Creation system (×1): not an answer: Too vague to name a specific AI technique.
+- Creatures (×1): not an answer: Refers to a game title or generic objects, not a technique.
+- Critical hit (×1): not an answer: A combat mechanic, not an AI technique.
+- Crowd control (×1): not an answer: A gameplay mechanic term, not a named AI technique.
+- Crowdfunding (×1): not an answer: A funding model, not an AI technique.
+- Custom engines (×1): not an answer: Refers to software engines in general, not an AI technique.
+- Cutscene (×1): not an answer: A narrative presentation device, not an AI technique.
+- Cybersecurity Overview (×1): not an answer: A security topic heading, not a game AI technique.
+- DALL-E (×1): not an answer: An image generation model, not a game AI technique for NPCs or decisions.
+- DB (×1): not an answer: An abbreviation for database, not an AI technique.
+- DBpedia (×1): not an answer: A knowledge base project, not a game AI technique.
+- Damage / touch (×1): not an answer: A combat or collision mechanic, not an AI technique.
+- Damage over time (×1): not an answer: A gameplay effect mechanic, not an AI technique.
+- Damage per second (×1): not an answer: A combat metric, not an AI technique.
+- Daniel Kokotajlo (×1): not an answer: A person's name, not a technique.
+- Data mining (×1): not an answer: A general analytics practice, not a named game AI technique.
+- Database Crash Course (×1): not an answer: A learning resource title, not an AI technique.
+- Datasets (×1): not an answer: Refers to training data in general, not a named technique.
+- Datasets Augmentation (×1): not an answer: A general ML data practice, not a named game AI technique.
+- David Silver (×1): not an answer: A person (AlphaGo researcher), not a technique.
+- Deathmatch (×1): not an answer: A multiplayer game mode, not an AI technique.
+- Deathmatch Gun Game (×1): not an answer: A game mode variant, not an AI technique.
+- Debug (×1): not an answer: A general development activity, not an AI technique.
+- Decisional (×1): not an answer: Not a named technique; too vague to identify one.
+- Deductive classifiers (×1): not an answer: A knowledge-representation reasoning term from description logic, not a game AI technique.
+- Deep Blue (×1): not an answer: A named chess computer system, not a technique for NPC control or game decision-making.
+- Deep Learning Super Sampling (×1): not an answer: An NVIDIA rendering upscaling technique, not used for NPC control or game decisions.
+- Deep learning (×1): **to the Inbox** as Deep learning (npe): A named machine-learning technique widely used for game decision-making and NPC behaviour (e.g., deep reinforcement learning).
+- DeepStack (×1): **to the Inbox** as DeepStack (leak): A named poker AI from a 2017 paper that uses counterfactual regret-based decision-making in imperfect-information games.
+- Deepfake (×1): not an answer: Synthetic media technique, not game AI for NPCs or decisions.
+- Demis Hassabis (×1): not an answer: A person (DeepMind co-founder), not a technique.
+- Demo (×1): not an answer: A demonstration build, not an AI technique.
+- Deployment Strategies (×1): not an answer: A software operations concept, not game AI.
+- Design (×1): not an answer: Too generic; not a named AI technique.
+- Design Level design (×1): not an answer: A game development discipline, not an AI technique.
+- Design Patterns (×1): not an answer: General software engineering concept, not a named game AI technique.
+- Designer (×1): not an answer: A job role, not an AI technique.
+- Destructible environment (×1): not an answer: A physics and level-design feature, not AI.
+- Detour crowd (×1): **to the Inbox** as Detour Crowd (race): A named crowd-management and steering module in the Recast & Detour engine library for controlling NPC movement.
+- DevOps & CI/CD (×1): not an answer: A software delivery practice, not game AI.
+- Developer (×1): not an answer: A job role, not an AI technique.
+- Developer Designer (×1): not an answer: Job roles, not an AI technique.
+- Development (×1): not an answer: Too generic; not a named AI technique.
+- Dialogue tree (×1): **to the Inbox** as Dialogue tree (npe): A common named technique for scripting NPC conversation and branching decisions in games.
+- Dietrich Prinz (×1): not an answer: He was a computing pioneer who wrote an early chess program, but a person is not a named technique.
+- Differentiable neural computer (×1): not an answer: It is a general memory-augmented neural architecture, not a named technique for game NPC control or decision-making.
+- Difficulty level (×1): not an answer: This is a generic design setting, not a named technique.
+- Diffusion (×1): not an answer: This is a generic generative-model family, not a named game AI technique.
+- Digital archaeology (×1): not an answer: This refers to preserving or studying old digital artifacts, not a game AI technique.
+- Digital card games (×1): not an answer: This is a game genre, not a technique.
+- Digital rights management (×1): not an answer: This is a copy-protection concept, not a game AI technique.
+- Distributed Systems (×1): not an answer: This is a general computing field, not a game AI technique.
+- Distribution (×1): not an answer: This is too generic to name any game AI technique.
+- Docker Essentials (×1): not an answer: This is a container tooling topic, not a game AI technique.
+- Dockerfiles & CI/CD (×1): not an answer: This is a build and deployment topic, not a game AI technique.
+- Documentation (×1): not an answer: This is a generic software artifact, not a game AI technique.
+- Doom (×1): not an answer: Doom is a game title, not a named AI technique.
+- Double descent (×1): not an answer: This is a machine learning generalization phenomenon, not a game AI technique.
+- Double jump (×1): not an answer: This is a platformer movement mechanic, not an AI technique.
+- Downloadable content (×1): not an answer: This is a distribution and monetization concept, not a game AI technique.
+- Dragon Quest IV (×1): not an answer: This is a game title, not a named AI technique.
+- Dream Machine (×1): not an answer: This refers to a flicker device or a video generation model, not a game AI technique.
+- Drug discovery (×1): not an answer: This is a pharmaceutical research field, not a game AI technique.
+- Dynamic difficulty (×1): the model's name 'Dynamic difficulty adjustment' is already in the bank: Dynamic difficulty adjustment is a named game design technique where the game adapts challenge to the player in real time, and many players would recognize it.
+- E3 (×1): not an answer: E3 is a trade show, not an AI technique.
+- EU AI Act (×1): not an answer: This is an EU law regulating AI, not a game AI technique.
+- EXtreme Gammon (×1): not an answer: This is a backgammon program, not a named technique, though it may be a useful example of one.
+- Earl Weaver Baseball (×1): not an answer: This is a baseball game title, not an AI technique.
+- Early access (×1): not an answer: This is a software release model, not a game AI technique.
+- Eastern Front (×1): not an answer: A historical WWII theatre, not a game AI technique.
+- Eaton (×1): not an answer: A surname or place name, not a computing term.
+- Echo state network (×1): not an answer: A real reservoir-computing neural network, but not a technique used for NPC control or game decision-making.
+- Education (×1): not an answer: A general field, not a named technique.
+- Edugame (×1): not an answer: An educational game genre, not an AI technique.
+- Effects (×1): not an answer: Too generic; not a named AI technique.
+- Elections (×1): not an answer: A political process, not a game AI technique.
+- ElevenLabs (×1): not an answer: An AI voice company, not a game AI technique.
+- Embark Studios (×1): not an answer: A game studio, not a technique.
+- Emily M. Bender (×1): not an answer: A computational linguist, not a technique.
+- Engine (×1): not an answer: Too generic; not a named AI technique.
+- Engineering (×1): not an answer: A general discipline, not a technique.
+- Enterprise Patterns (×1): not an answer: Software architecture patterns, not game AI.
+- Enterprises (×1): not an answer: A generic business term, not a technique.
+- Environment (×1): not an answer: Too generic; not a named AI technique.
+- Environmental impact (×1): not an answer: A topic in sustainability, not a technique.
+- Epic Games (×1): not an answer: A game company, not a technique.
+- Episodic video game (×1): not an answer: A game distribution format, not an AI technique.
+- Erotic (×1): not an answer: Not a technique.
+- Ethics of AI (×1): not an answer: A field of study, not a technique.
+- Eurogamer (×1): not an answer: A games website, not a technique.
+- Evaluation function (×1): **to the Inbox** as Evaluation function (npe): A static board-scoring function used in game-tree search for decision-making in chess and other game engines.
+- Exergame (×1): not an answer: An exercise-based game genre, not an AI technique.
+- Expansion pack (×1): not an answer: A game content product, not an AI technique.
+- Experience point (×1): not an answer: A progression mechanic, not an AI technique.
+- Expert systems (×1): the model's name 'Expert system' is **in the Inbox only: still rejected in play**: Rule-based expert systems were a classic AI technique used for game decision-making and NPC logic.
+- Explainable AI (×1): not an answer: A research field about interpretability, not a specific technique for controlling NPCs or game decisions.
+- Expressive Intelligence Studio (×1): not an answer: A UC Santa Cruz research group, not a technique.
+- F.E.A.R (×1): not an answer: A video game, though it is known for its GOAP AI; the game itself is not a technique.
+- FLUX Guide (×1): not an answer: Not a recognised named AI technique.
+- Facial recognition (×1): not an answer: A computer vision task, not a game AI technique for NPCs or decisions.
+- Failure Detection (×1): not an answer: A generic term, not a named game AI technique.
+- Fallout 4 (×1): not an answer: A video game, not a technique.
+- Far away (×1): not an answer: Not a technique or recognised term.
+- Fast travel (×1): not an answer: A game mechanic, not an AI technique.
+- Façade (×1): **to the Inbox** as Façade (race): Façade is a named interactive drama project from a paper, built on a believable-agent architecture for controlling characters.
+- Feedback (×1): not an answer: A generic concept, not a named technique.
+- Fei-Fei Li (×1): not an answer: A person, not a technique.
+- Ferranti Mark 1 (×1): not an answer: An early computer, not an AI technique.
+- FidelityFX Super Resolution (×1): not an answer: An upscaling rendering technology, not AI for NPCs or decisions.
+- Finishing move (×1): not an answer: A game combat mechanic, not an AI technique.
+- Firefly (×1): not an answer: The firefly algorithm is an optimisation metaheuristic, not a recognised game AI technique; too unsure to accept.
+- First Queen (×1): not an answer: Not a technique.
+- Fluid Mechanics (×1): not an answer: A physics field, not an AI technique.
+- Flux (×1): not an answer: Too ambiguous to identify a specific named technique.
+- Fog of war (×1): not an answer: A game mechanic, not an AI technique.
+- Frag (×1): not an answer: A gaming term for a kill, not an AI technique.
+- Frank Rosenblatt (×1): not an answer: A person, the perceptron's inventor, not a technique.
+- François Chollet (×1): not an answer: A person, not a technique.
+- Free-to-play (×1): not an answer: A business model, not an AI technique.
+- GLtron (×1): not an answer: A light-cycle video game, not a game AI technique.
+- GPT Image (×1): not an answer: An image-generation model, not a technique for NPC control or game decisions.
+- GPU Optimization (×1): not an answer: A general performance practice, not a named game AI technique.
+- Galaxian (×1): not an answer: An arcade shooter, not a technique.
+- Game & Real-Time (×1): not an answer: Not a recognised named technique.
+- Game Description Language (×1): not an answer: A representation language for games, not a decision-making technique.
+- Game Developers Conference (×1): not an answer: An industry event, not a technique.
+- Game Development (×1): not an answer: A broad discipline, not a named technique.
+- Game journalism (×1): not an answer: A media genre, not a technique.
+- Game over (×1): not an answer: A game state, not a technique.
+- Game studies (×1): not an answer: An academic field, not a technique.
+- Game theory (×1): not an answer: A mathematical discipline that informs game AI, not a named NPC or decision technique itself.
+- GameSpot (×1): not an answer: A games news website, not a technique.
+- Garry Kasparov (×1): not an answer: A person, not a technique.
+- Gated recurrent unit (×1): not an answer: A neural network component, not a named game AI technique.
+- Gating (×1): not an answer: A generic term, not a named technique.
+- General game playing (×1): **to the Inbox** as General game playing (leak): A named AI research area where agents play arbitrary games via GDL, from the AAAI competition.
+- General video game playing (×1): **to the Inbox** as General video game playing (leak): A named research area with agents controlling unseen video games, as in the GVGAI framework.
+- Generative AI (×1): not an answer: A broad family of models, not a specific game AI technique.
+- Generative adversarial network (×1): not an answer: A content-generation model, not a technique for controlling NPCs or game decisions.
+- Generative artificial intelligence (×1): not an answer: A broad umbrella term, not a specific technique.
+- Generative design (×1): not an answer: A design and engineering approach, not a game AI technique.
+- Generative engine optimization (×1): not an answer: A marketing practice for search engines, not a game technique.
+- Genie (×1): not an answer: A generative world model, not a named technique for NPC control or game decisions.
+- Geoffrey Hinton (×1): not an answer: A person, not a technique.
+- Georgios N. Yannakakis (×1): not an answer: A researcher's name, not a technique.
+- Georgios N. Yannakakis and Julian Togelius (×1): not an answer: Two researchers' names, not a technique.
+- Geralt (×1): not an answer: A character from The Witcher, not a technique.
+- Getting Started (×1): not an answer: A generic documentation heading, not a technique.
+- Ghost (×1): not an answer: A generic term for a game entity, not a named AI technique.
+- Gib (×1): not an answer: A gore effect term, not an AI technique.
+- Git Crash Course (×1): not an answer: A tutorial title about version control, not an AI technique.
+- Git Internals (×1): not an answer: A version control topic, not an AI technique.
+- Glossary (×1): not an answer: A document type, not a technique.
+- Go (×1): not an answer: A board game or programming language, not an AI technique.
+- Gold sink (×1): not an answer: An economy design term, not an AI technique.
+- Gomocup (×1): not an answer: A gomoku AI tournament, not a technique.
+- Goofspiel (×1): not an answer: A card game, not an AI technique.
+- Google DeepMind (×1): not an answer: An organisation, not a technique.
+- Gotcha (×1): not an answer: A programming pitfall term, not an AI technique.
+- Government (×1): not an answer: Not a technique.
+- Gradient descent (×1): not an answer: A general optimisation method not specific to game AI, so unsure.
+- Gradient descent SGD (×1): not an answer: A general optimisation method not specific to game AI, so unsure.
+- Grand Theft Auto V (×1): not an answer: A video game title, not a technique.
+- Graph neural network (×1): not an answer: A general machine learning model, not specific to game AI decision-making.
+- Graphics (×1): not an answer: A rendering topic, not an AI technique.
+- Griefer (×1): not an answer: A player archetype, not a technique.
+- Grinding (×1): not an answer: A gameplay activity, not an AI technique.
+- Gun Game (×1): not an answer: A game mode, not an AI technique.
+- HUD (×1): not an answer: A heads-up display interface element, not an AI technique.
+- HWR (×1): not an answer: Usually means handwriting recognition, which is not a game AI technique.
+- Hailuo AI (×1): not an answer: A video-generation model product, not a game AI technique.
+- Half-Life (×1): not an answer: A video game title, not a technique.
+- Hallucination (×1): not an answer: A language-model failure mode, not a game AI technique.
+- Halo (×1): not an answer: A video game franchise, not a technique.
+- Hanabi (×1): not an answer: A cooperative card game, not a technique.
+- Healer (×1): not an answer: A character role or class, not a technique.
+- Health (×1): not an answer: A game stat, not a technique.
+- Healthcare (×1): not an answer: An industry, not a technique.
+- Herbert A. Simon (×1): not an answer: A person, not a technique.
+- Herzog Zwei (×1): not an answer: A video game title, not a technique.
+- Hierarchical FSM (×1): **to the Inbox** as Hierarchical finite-state machine (leak): A named variant of the finite-state machine used for NPC behaviour in game AI, though less commonly recalled than plain FSM.
+- Highway network (×1): not an answer: A deep learning architecture, not a game AI technique.
+- History timeline (×1): not an answer: Not a technique.
+- Hitscan (×1): not an answer: A shooter hit-detection method, not an AI technique.
+- Horizon effect (×1): not an answer: A search pathology described in game-tree search, not a technique for controlling decisions.
+- Hotseat (×1): not an answer: A local multiplayer mode, not an AI technique.
+- House House (×1): not an answer: A game studio, not a technique.
+- Human image synthesis (×1): not an answer: A graphics topic, not a game AI technique.
+- Human versus computer matches (×1): not an answer: An event type, not a technique.
+- Humanity's Last Exam (×1): not an answer: An AI benchmark, not a game AI technique.
+- Hunt the Wumpus (×1): not an answer: An early text game, not a technique.
+- Hyperparameter (×1): not an answer: A machine learning concept, not a game AI technique.
+- Hypothetical Artificial general intelligence (×1): not an answer: A hypothetical concept, not a game AI technique.
+- IBM (×1): not an answer: A company, not a technique.
+- IBM Watson (×1): not an answer: Watson is an IBM AI system product, not a named technique for game AI.
+- IBM Watson IBM Watsonx (×1): not an answer: Two IBM AI product names, not a game AI technique.
+- IBM Watsonx (×1): not an answer: An IBM AI platform, not a game AI technique.
+- ISBN (×1): not an answer: A book identifier standard, unrelated to game AI.
+- Ian Goodfellow (×1): not an answer: A person, not a technique; he is known for GANs, but the name itself is not one.
+- Ideogram (×1): not an answer: An image generation service, not a game AI technique.
+- Ilya Sutskever (×1): not an answer: A person, not a technique.
+- Imagen (×1): not an answer: A Google text-to-image model, not a game AI technique.
+- Imitation (×1): the model's name 'Imitation learning' is already in the bank: Imitation learning (including behavioral cloning) is a named technique used to train game agents from demonstrations.
+- Implementations (×1): not an answer: A generic word, not a named technique.
+- In architecture (×1): not an answer: A phrase about a field, not a technique.
+- In education (×1): not an answer: A phrase about a field, not a technique.
+- In fiction (×1): not an answer: A phrase about a domain, not a technique.
+- In healthcare (×1): not an answer: A phrase about a domain, not a technique.
+- In healthcare psychosis (×1): not an answer: Not a recognised technique.
+- In marketing (×1): not an answer: A phrase about a domain, not a technique.
+- In video games (×1): not an answer: A phrase about a domain, not a specific technique.
+- In visual art (×1): not an answer: A phrase about a domain, not a technique.
+- In-context learning (×1): not an answer: A large language model prompting technique, not a game AI technique for NPCs or decisions.
+- In-game currency (×1): not an answer: A game economy concept, not an AI technique.
+- Independent Games Festival (×1): not an answer: A game industry event, not an AI technique.
+- Indie (×1): not an answer: A game development category, not an AI technique.
+- Industry (×1): not an answer: A generic word, not a technique.
+- Inference engines (×1): not an answer: A generic software component class, not a specific named technique.
+- Infinite Craft (×1): not an answer: A game title, not an AI technique.
+- Infrastructure as Code (×1): not an answer: A DevOps practice for provisioning infrastructure, not a game AI technique.
+- Inpainting & Editing (×1): not an answer: An image-generation editing task, not a game AI technique.
+- Insights (×1): not an answer: A generic word for analytics output, not a named game AI technique.
+- Instance dungeon (×1): not an answer: A game-design concept for private dungeon copies, not an AI technique.
+- Institutions (×1): not an answer: Not a game AI technique.
+- Integrations (×1): not an answer: A software-integration concept, not a game AI technique.
+- Intellectual property protection (×1): not an answer: A legal and business concept, not a game AI technique.
+- Intellectual property protection Digital rights management (×1): not an answer: A DRM and IP concept, not a game AI technique.
+- Intelligent agent (×1): **to the Inbox** as Intelligent agent (npe): A named agent paradigm from Russell and Norvig's AI textbook, widely used to structure NPC decision-making in games.
+- Intelligent agent AI agent (×1): the model's name 'Intelligent agent' is **in the Inbox only: still rejected in play**: Same intelligent agent paradigm from Russell and Norvig, with the trailing 'AI agent' only restating it.
+- Intelligent tutoring system (×1): not an answer: An educational software type, not a game AI technique.
+- Interactive movie (×1): not an answer: A game or media genre, not an AI technique.
+- Interactivity (×1): not an answer: A general concept, not a named game AI technique.
+- Invisible wall (×1): not an answer: A level-design barrier, not an AI technique.
+- Items (×1): not an answer: Game objects, not an AI technique.
+- James Goodnight (×1): not an answer: A person (SAS Institute co-founder), not a technique.
+- Jan Leike (×1): not an answer: A person (AI alignment researcher), not a technique.
+- Japan (×1): not an answer: A country, not a technique.
+- Jensen Huang (×1): not an answer: A person (NVIDIA CEO), not a technique.
+- Jeopardy! (×1): not an answer: A TV quiz show, not an AI technique.
+- John Hopfield (×1): not an answer: A person; the Hopfield network is a technique, but the guess names the researcher.
+- John McCarthy (×1): not an answer: A person (AI pioneer), not a technique.
+- John Schulman (×1): not an answer: A person (AI researcher), not a technique.
+- John Wiley & Sons (×1): not an answer: A publisher, not an AI technique.
+- John von Neumann (×1): not an answer: A person; minimax is associated with him, but the guess names the mathematician.
+- Joseph Weizenbaum (×1): not an answer: A person (creator of ELIZA), not a technique.
+- Jun Takeuchi (×1): not an answer: A person, not a technique.
+- Jürgen Schmidhuber (×1): not an answer: A person, not a technique.
+- Kaplan (×1): not an answer: A surname and test-prep brand, not a game AI technique.
+- Karate Champ (×1): not an answer: A 1984 video game, not a technique.
+- Kill stealing (×1): not an answer: A player tactic in multiplayer games, not a named NPC or decision-making technique.
+- Kinect (×1): not an answer: A motion-sensing hardware device.
+- King of the hill (×1): not an answer: A game mode, not an AI technique.
+- Kingmaker scenario (×1): not an answer: A multiplayer game-theory problem, not a技术 for controlling AI.
+- Kiting (×1): not an answer: A general tactic rather than a clearly named game AI technique, so unsure.
+- Kiting Crowd control (×1): not an answer: A combined phrase that is not a single named technique.
+- Kling (×1): not an answer: A generative video model, not game AI.
+- Knowledge bases (×1): not an answer: A generic AI concept, not a named game AI technique.
+- Knowledge representation (×1): not an answer: A generic AI field, not a named game AI technique.
+- Knowledge-based systems (×1): not an answer: A generic AI paradigm, not a named game AI technique.
+- Kubernetes Fundamentals (×1): not an answer: A container orchestration topic, unrelated to game AI.
+- Kunihiko Fukushima (×1): not an answer: A person (creator of the neocognitron), not a technique.
+- Kynapse (×1): **to the Inbox** as Kynapse (heisenbug): A real game AI middleware engine for NPC behaviour, later acquired by Autodesk.
+- LICENSE.md (×1): not an answer: A file name, not a technique.
+- LIDA (×1): not an answer: A cognitive architecture, not a game AI technique.
+- LLM post-training (×1): not an answer: A general machine learning process, not a named game AI technique.
+- LLaMA (×1): not an answer: A language model family, not a game AI technique.
+- Language and online services (×1): not an answer: Not a technique.
+- Language model (×1): not an answer: A generic AI concept, not a named game AI technique.
+- Language model Large (×1): not an answer: Not a recognised technique.
+- Large (×1): not an answer: A bare adjective, not a game AI technique.
+- Last man standing (×1): not an answer: A game mode, not an AI technique.
+- Latent diffusion model (×1): not an answer: A generative image model, not a technique for controlling NPCs or game decisions.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance template, not a game AI technique.
+- Lethal autonomous weapons (×1): not an answer: A category of military systems, not a game AI technique.
+- Level (×1): not an answer: A generic game term, not an AI technique.
+- Level design (×1): not an answer: A discipline of game development, not an AI technique.
+- Libratus (×1): **to the Inbox** as Libratus (heisenbug): A named heads-up no-limit poker AI from CMU that makes game decisions, described in published papers.
+- Life (×1): not an answer: Conway's Game of Life is a cellular automaton, not a game AI technique.
+- Line of sight (×1): not an answer: A geometric visibility query, not a named decision-making or NPC control technique.
+- List of emerging technologies (×1): not an answer: A list article, not an AI technique.
+- List of game AI middleware (×1): not an answer: A list article, not a single technique.
+- List of large language models (×1): not an answer: A list article, not a game AI technique.
+- List of video game developers (×1): not an answer: A list article, not an AI technique.
+- List of video game developers Indie (×1): not an answer: A list article, not an AI technique.
+- List of video game industry people (×1): not an answer: A list article, not an AI technique.
+- List of video game magazines (×1): not an answer: A list article, not an AI technique.
+- List of video game publishers (×1): not an answer: A list article, not an AI technique.
+- List of video game websites (×1): not an answer: A list article, not an AI technique.
+- Lists Algorithms (×1): not an answer: A generic data-structure topic, not a game AI technique.
+- Live service game (×1): not an answer: A game business model, not an AI technique.
+- Live service game Cloud gaming (×1): not an answer: A game distribution model, not an AI technique.
+- LoRA Training (×1): not an answer: Fine-tuning for machine learning models, not a game AI technique.
+- Localization (×1): not an answer: A translation and adaptation process, not an AI technique.
+- Logic programs (×1): not an answer: A programming paradigm, not a named game AI technique.
+- Logistello (×1): not an answer: A named Othello-playing program, not a technique.
+- Long short-term memory (×1): **to the Inbox** as Long short-term memory (leak): The LSTM recurrent architecture is a named memory component in game-playing agents such as AlphaStar and OpenAI Five.
+- Loot box (×1): not an answer: A monetisation mechanic, not an AI technique.
+- Loot box gacha (×1): not an answer: A monetisation mechanic, not an AI technique.
+- Looting (×1): not an answer: A gameplay mechanic, not an AI technique.
+- Loss functions (×1): not an answer: A general machine-learning concept, not a game AI technique.
+- Lotfi A. Zadeh (×1): not an answer: A person (originator of fuzzy logic), not a technique.
+- Ludus Coriovalli (×1): not an answer: An ancient Roman game, not an AI technique.
+- Lusory attitude (×1): not an answer: A game-philosophy concept, not an AI technique.
+- MLOps & Production (×1): not an answer: A software-operations topic, not a technique.
+- Machine learning (×1): not an answer: A broad field rather than a named technique.
+- Machine learning In-context learning (×1): not an answer: A language-model prompting concept, not a game AI technique.
+- Machine learning in bioinformatics (×1): not an answer: A field application, not a game AI technique.
+- Machine learning in earth sciences (×1): not an answer: A field application, not a game AI technique.
+- Machine learning in physics (×1): not an answer: A field application, not a game AI technique.
+- Machine learning in video games (×1): not an answer: A broad application area, not a specific named technique.
+- Machine translation (×1): not an answer: A language task, not a game AI technique.
+- Macromanagement (×1): not an answer: A player strategy term, not an AI technique.
+- Madden Football (×1): not an answer: A video game title, not an AI technique.
+- Magic (×1): not an answer: Too vague; not a named game AI technique.
+- Magic circle (×1): not an answer: A game-studies concept, not an AI technique.
+- Mahjong and artificial intelligence (×1): not an answer: A topic area, not a specific named technique.
+- Mamba (×1): not an answer: A sequence-model architecture not established as a game AI technique.
+- Manufacturing (×1): not an answer: An industrial domain, not an AI technique.
+- Maphack (×1): not an answer: A cheating tool, not an AI technique.
+- Mario Kart World (×1): not an answer: A game title, not an AI technique.
+- Markets (×1): not an answer: Economic term, not a game AI technique.
+- Markets China (×1): not an answer: Not a game AI technique.
+- Marvin Minsky (×1): not an answer: A person, not a technique.
+- Materials informatics (×1): not an answer: Materials science field, not game AI.
+- Mathematics (×1): not an answer: A broad field, not a game AI technique.
+- Mathematics and artificial intelligence (×1): not an answer: A broad field, not a named technique.
+- Meaningful play (×1): not an answer: A game design concept, not an AI technique.
+- Media and entertainment (×1): not an answer: An industry sector, not a technique.
+- Memory Optimization (×1): not an answer: General programming concern, not a game AI technique.
+- Metacritic (×1): not an answer: A review aggregator website, not an AI technique.
+- Metrics & Monitoring (×1): not an answer: Operations practice, not a game AI technique.
+- Micromanagement (×1): not an answer: A player tactic term, not a named AI technique.
+- Microtransactions In-game currency (×1): not an answer: A monetization model, not an AI technique.
+- Midjourney (×1): not an answer: An image generation service, not a game AI technique.
+- Military applications (×1): not an answer: A broad application area, not a technique.
+- Military applications AI warfare (×1): not an answer: A broad application area, not a named technique.
+- Military applications of artificial intelligence (×1): not an answer: A broad application area, not a named technique.
+- Min-maxing (×1): not an answer: A player optimization strategy, not an AI technique.
+- Minecraft (×1): not an answer: A game title, not an AI technique.
+- Mini-map (×1): not an answer: A UI element, not an AI technique.
+- Mini-map Automap (×1): not an answer: A UI element, not an AI technique.
+- Minigame (×1): not an answer: A game format, not an AI technique.
+- Mob (×1): not an answer: A game entity term, not a named AI technique.
+- Model Compression (×1): not an answer: A general ML technique, not a named method for NPC control or game decision-making.
+- Model Context Protocol (×1): not an answer: An AI tool-integration standard, not a game AI technique.
+- Model Types (×1): not an answer: Too generic to name a game AI technique.
+- Modes (×1): not an answer: Too generic to name a game AI technique.
+- Monitoring & Messaging (×1): not an answer: Not a game AI technique.
+- Monorepo Architecture (×1): not an answer: A software engineering layout, not a game AI technique.
+- Monorepo Tooling (×1): not an answer: A software engineering tooling category, not a game AI technique.
+- Monster infighting (×1): not an answer: A level-design behaviour trope, not a named AI decision-making technique.
+- Morgan Kaufmann (×1): not an answer: A publisher, not a game AI technique.
+- Multilayer perceptron (×1): not an answer: A general neural network model, not specifically a named game AI technique.
+- Multimodal AI (×1): not an answer: A broad AI category, not a game AI technique.
+- Multiplayer (×1): not an answer: A game mode, not an AI technique.
+- Multiplayer Hotseat (×1): not an answer: A local game mode, not an AI technique.
+- Music (×1): not an answer: Not a game AI technique.
+- Music and artificial intelligence (×1): not an answer: A broad field, not a named game AI technique.
+- Music generation (×1): not an answer: A general audio-generation task, not a game AI technique.
+- Music generation Riffusion (×1): not an answer: Riffusion is a music generation model, not a game AI technique.
+- Muska & Lipman (×1): not an answer: A computer book publisher, not a game AI technique.
+- Mustafa Suleyman (×1): not an answer: A person, not a game AI technique.
+- NMT (×1): not an answer: Neural machine translation, not a game AI technique.
+- Namco (×1): not an answer: A game company, not a game AI technique.
+- Nathaniel Rochester (×1): not an answer: A person, not a game AI technique.
+- Nationalism (×1): not an answer: Not a game AI technique.
+- NetEase (×1): not an answer: A game company, not a game AI technique.
+- Networking Overview (×1): not an answer: A networking topic, not a game AI technique.
+- Neural Turing machine (×1): not an answer: A neural architecture, not a game AI technique.
+- Neural network architectures (×1): not an answer: A broad category of models rather than a named technique for NPC control or game decisions.
+- Neuro-symbolic AI (×1): **to the Inbox** as Neuro-symbolic AI (race): A named AI paradigm from the research literature that combines neural and symbolic methods for reasoning and decision-making.
+- New Game Plus (×1): not an answer: A game progression feature, not an AI technique.
+- New Riders (×1): not an answer: A publisher, not an AI technique.
+- New York University (×1): not an answer: A university, not an AI technique.
+- Nim (×1): not an answer: A combinatorial game, not a technique for controlling characters or decisions.
+- Noam Shazeer (×1): not an answer: A person, not an AI technique.
+- Non-game (×1): not an answer: Not a named technique.
+- Non-player character (×1): not an answer: The entity being controlled, not the technique that controls it.
+- Non-player character Artificial Intelligence (×1): not an answer: A general field description, not a specific named technique.
+- Non-player characters (×1): not an answer: The entities being controlled, not a technique.
+- Nonlinear gameplay (×1): not an answer: A game design concept, not an AI technique.
+- Nonprofits (×1): not an answer: Organizations, not an AI technique.
+- Nonviolent (×1): not an answer: Not a technique.
+- Normalization (×1): not an answer: A general ML preprocessing concept, not a named game AI technique.
+- Normalization Batchnorm (×1): not an answer: A neural network layer technique not used as a named game AI method for NPCs or decisions.
+- North Korea (×1): not an answer: A country, not an AI technique.
+- Notifications (×1): not an answer: A software feature, not an AI technique.
+- O'Reilly & Associates (×1): not an answer: A publisher, not an AI technique.
+- OCR (×1): not an answer: Optical character recognition, not a game AI technique.
+- Oasis (×1): not an answer: A game or band name, not an AI technique.
+- Off screen (×1): not an answer: Not a technique.
+- Oliver Selfridge (×1): not an answer: A person, not a technique.
+- On screen (×1): not an answer: Not a technique.
+- One agent (×1): not an answer: A generic term, not a named technique.
+- Online creation (×1): not an answer: A general game-development concept, not a named AI technique.
+- Open world (×1): not an answer: A game design genre, not an AI technique.
+- Open-source (×1): not an answer: A software licensing model, not an AI technique.
+- Open-source AI (×1): not an answer: A broad category of software, not a specific named technique.
+- Open-source AI software (×1): not an answer: A broad category of software, not a specific named technique.
+- OpenAI Five (×1): not an answer: A specific Dota 2 bot project, not a named technique for game AI.
+- OpenCog (×1): not an answer: A general cognitive architecture framework, not a game AI technique.
+- Opposition to AI data centers (×1): not an answer: A political stance, not an AI technique.
+- Optimal or winning play (×1): not an answer: A goal description, not a named technique.
+- Optimization Guide (×1): not an answer: A generic documentation title, not a named technique.
+- Oriol Vinyals (×1): not an answer: A researcher's name, not a technique.
+- Outline of artificial intelligence (×1): not an answer: A Wikipedia overview article, not a technique.
+- Output Formats (×1): not an answer: A generic term with no connection to game AI techniques.
+- Overfitting (×1): not an answer: A machine learning problem, not a game AI technique.
+- Overworld (×1): not an answer: A game level or map term, not an AI technique.
+- PC Gamer (×1): not an answer: A video game magazine, not a technique.
+- Pac-Man (×1): not an answer: A game title, not a named AI technique.
+- Paper doll (×1): not an answer: Not an AI technique.
+- Parameter (×1): not an answer: A generic term, not a named technique.
+- Parameter Hyperparameter (×1): not an answer: Not a named technique.
+- Part of a series on the (×1): not an answer: An incomplete phrase, not a technique.
+- Partners (×1): not an answer: Not an AI technique.
+- Party (×1): not an answer: A game or social term, not a named AI technique.
+- Pathfinding (×1): **to the Inbox** as Pathfinding (npe): A standard technique for NPC movement, such as A* search on navigation meshes or grids.
+- Paul Werbos (×1): not an answer: A researcher's name, not a technique.
+- People (×1): not an answer: A generic word, not a named AI technique.
+- Permadeath (×1): not an answer: A game design mechanic, not an AI technique.
+- Persistent world (×1): not an answer: A game design concept about world state, not an AI technique.
+- Physical artificial intelligence (×1): not an answer: A robotics term for embodied AI, not a game AI technique.
+- Physics Formulas (×1): not an answer: Refers to physics equations, not an AI technique.
+- Physics Overview (×1): not an answer: Not a named AI technique.
+- Physics-informed neural networks (×1): not an answer: A scientific machine learning method for solving PDEs, not used for game NPC control or decisions.
+- Piracy (×1): not an answer: Refers to software piracy, not an AI technique.
+- Platform Tuning (×1): not an answer: Refers to performance tuning, not an AI technique.
+- Player character (×1): not an answer: A game concept for the human-controlled avatar, not an AI technique.
+- Player-experience modeling (×1): **to the Inbox** as Player-experience modeling (race): A named player modeling technique in game AI research used to drive adaptive game decisions.
+- Please Build (×1): not an answer: Not a recognised AI technique.
+- Ply (×1): not an answer: A Python parsing library, not a game AI technique.
+- Point of no return (×1): not an answer: A game design concept about irreversible progress, not an AI technique.
+- Policy gradient (×1): **to the Inbox** as Policy gradient (leak): A named reinforcement learning technique used to train game-playing agents, from the research literature.
+- Political (×1): not an answer: Not an AI technique.
+- Pong (×1): not an answer: A video game, not an AI technique.
+- Pony & Finetunes (×1): not an answer: Not an AI technique.
+- Power spike (×1): not an answer: A game balance term, not an AI technique.
+- Power-up (×1): not an answer: A game item concept, not an AI technique.
+- Powergaming (×1): not an answer: A player behaviour term, not an AI technique.
+- Precautionary principle (×1): not an answer: A policy concept, not an AI technique.
+- Probability of kill (×1): not an answer: A generic tactical metric, not a named AI technique.
+- Procedural Generation (×1): **to the Inbox** as Procedural generation (npe): A named algorithmic technique for producing game content, a core part of the game AI field.
+- Procedural content generation (×1): **to the Inbox** as Procedural content generation (npe): A named game AI research area and technique for algorithmically generating game content.
+- Procedural reasoning systems (×1): **to the Inbox** as Procedural Reasoning System (leak): PRS is a named BDI agent architecture (Georgeff and Lansky) used for game agent decision-making, though fairly obscure to players.
+- Procedural-content generation (×1): not an answer: PCG generates game content and does not control NPCs or game decisions.
+- Producer (×1): not an answer: A job role, not a technique.
+- Production Pipelines (×1): not an answer: A development workflow, not an AI technique.
+- Programmer (×1): not an answer: A job role, not a technique.
+- Programming (×1): not an answer: A general activity, not a named technique.
+- Programming Engine (×1): not an answer: Not a named AI technique.
+- Programming Game AI By Example (×1): not an answer: A book by Mat Buckland, not a technique.
+- Progress Quest (×1): not an answer: A parody game, not an AI technique.
+- Project Debater (×1): not an answer: An IBM debating AI, not a game AI technique.
+- Project Milo (×1): not an answer: A Lionhead/Microsoft Kinect demo, not a named AI technique.
+- Projects (×1): not an answer: Not a technique.
+- Prompt engineering (×1): not an answer: A technique for prompting language models, not game AI control.
+- Propaganda (×1): not an answer: Not a technique.
+- Proprietary (×1): not an answer: A licensing adjective, not a technique.
+- Proteus (×1): not an answer: A game, not an AI technique.
+- Publishing (×1): not an answer: A business activity, not a technique.
+- Pursuit (×1): **to the Inbox** as Pursuit (npe): Pursuit is a named steering behaviour for NPCs from Craig Reynolds' 1999 steering-behaviours paper.
+- Puzzle (×1): not an answer: A game genre, not a technique.
+- PvE (×1): not an answer: Player-versus-environment, a game mode, not a technique.
+- PvP (×1): not an answer: Player-versus-player, a game mode, not a technique.
+- QFT (×1): not an answer: Quantum field theory, not game AI.
+- QM (×1): not an answer: Quantum mechanics, not game AI.
+- Quantum & Modern (×1): not an answer: Not a game AI technique.
+- Quantum Computing (×1): not an answer: A computing paradigm, not a game AI technique.
+- Quantum Computing Hub (×1): not an answer: A computing hub or resource, not a game AI technique.
+- Quantum Field Theory (×1): not an answer: A physics framework with no connection to game AI.
+- Quantum Mechanics (×1): not an answer: A physics theory, not a game AI technique.
+- Quantum machine learning (×1): not an answer: A broad research field, not a named technique for controlling NPCs or game decisions.
+- Quasi-Newton method (×1): not an answer: A numerical optimisation algorithm, not a named game AI technique.
+- Quest (×1): not an answer: A game design element, not an AI technique.
+- Quick time event (×1): not an answer: A gameplay mechanic, not an AI technique.
+- Quicksaving (×1): not an answer: A player-facing save feature, not an AI technique.
+- Quoc V. Le (×1): not an answer: A person, not a technique.
+- Qwak (×1): not an answer: An MLOps platform or a joke, not a game AI technique.
+- R-CNN (×1): not an answer: A computer vision object detection model, not a technique for NPC control or game decisions.
+- RAG (×1): not an answer: A general retrieval-augmented generation pattern, not an established named game AI technique.
+- README.md (×1): not an answer: A documentation file, not an AI technique.
+- REST (×1): not an answer: A web architecture style, not a game AI technique.
+- RLHF (×1): not an answer: An LLM training method, not a named technique for game AI decision-making.
+- RPG (×1): not an answer: A game genre, not an AI technique.
+- Raid (×1): not an answer: A game content type, not an AI technique.
+- Random dungeon (×1): not an answer: A procedural generation result, not a named AI technique.
+- Random encounter (×1): not an answer: A game mechanic, not an AI technique.
+- Real-time (×1): not an answer: A generic term, not a named AI technique.
+- Real-time strategy (×1): not an answer: A game genre, not an AI technique.
+- Reasoning (×1): not an answer: A generic concept, not a named AI technique.
+- Reasoning systems (×1): not an answer: A vague category, not a named technique.
+- Recraft (×1): not an answer: An image generation company or product, not a game AI technique.
+- Rectifier (×1): not an answer: A neural network activation function, not a named technique for controlling NPCs or game decisions.
+- Recurrent neural network (×1): **to the Inbox** as Recurrent neural network (npe): A named neural architecture used in papers and engines for NPC behaviour and game decision-making.
+- Recursive self-improvement (×1): not an answer: A concept from AI safety discussions, not a game AI technique.
+- Red Dead Redemption 2 (×1): not an answer: A video game, not a technique.
+- Reference Guide (×1): not an answer: A generic documentation term, not a technique.
+- Reflection (×1): not an answer: A general programming feature, not a game AI technique.
+- Registry & Distribution (×1): not an answer: Software distribution terminology, not a game AI technique.
+- Regression (×1): not an answer: A general statistical method not specifically named as a game AI technique.
+- Regression Bias–variance tradeoff (×1): not an answer: A statistical concept, not a game AI technique.
+- Regularization (×1): not an answer: A general machine learning training concept, not a game AI technique.
+- Regulation of AI (×1): not an answer: A policy topic, not a technique.
+- Regulation of AI US (×1): not an answer: A policy topic, not a technique.
+- Reinforcement learning Q-learning (×1): the model's name 'Q-learning' is already in the bank: A named reinforcement learning algorithm used for game agent decision-making in papers and engines.
+- Related Game studies Game journalism (×1): not an answer: Games-industry fields, not a technique.
+- Replay value (×1): not an answer: A game design term, not an AI technique.
+- Replication Strategies (×1): not an answer: A distributed systems term, not a game AI technique.
+- Research Hub (×1): not an answer: A generic phrase, not a technique.
+- Resident Evil Requiem (×1): not an answer: A video game, not a technique.
+- Residual neural network (×1): **to the Inbox** as Residual neural network (race): A named network architecture (ResNet) used in game AI papers, such as AlphaGo Zero.
+- Resilience Patterns (×1): not an answer: A software architecture term, not a game AI technique.
+- Respecing (×1): not an answer: A player-facing term for reallocating skill points, not an AI technique.
+- Rest of World (×1): not an answer: A news organization name, not a technique.
+- Reversi (×1): not an answer: A board game, not a technique.
+- Riffusion (×1): not an answer: An AI music generation model, not a game AI technique.
+- Roblox (×1): not an answer: A gaming platform, not a technique.
+- RoboCup (×1): not an answer: A robotics competition, not a technique.
+- Robot control (×1): not an answer: Generic phrase, not a named technique.
+- Robot learning (×1): not an answer: Generic field of robotics, not a named game AI technique.
+- Robotics and transportation (×1): not an answer: Application areas, not a game AI technique.
+- Rocket jumping (×1): not an answer: A player movement trick in shooters, not an AI technique.
+- Rockstar Games (×1): not an answer: A game publisher, not a technique.
+- Rog-O-Matic (×1): **to the Inbox** as Rog-O-Matic (race): A named expert-system bot that plays Rogue, described in a 1980s paper by Mauldin.
+- Rogue (×1): not an answer: A game, not a technique.
+- Rule-based systems (×1): **to the Inbox** as Rule-based system (npe): A common, named game AI approach using if-then rules to drive NPC decisions.
+- Rules (×1): not an answer: Too generic to be a named technique.
+- Runway Gen (×1): not an answer: An AI video generation model, not a game AI technique.
+- Rush (×1): not an answer: A generic strategy term, not a named technique.
+- SD3 Guide (×1): not an answer: A guide to an image model, not a game AI technique.
+- SDXL Guide (×1): not an answer: A guide to an image model, not a game AI technique.
+- SGD (×1): not an answer: Stochastic gradient descent is a general ML optimizer, not a named game AI technique.
+- Sandfall Interactive (×1): not an answer: A game studio, not a technique.
+- Saved game (×1): not an answer: A game feature, not an AI technique.
+- Saved game Quicksaving (×1): not an answer: A game feature, not an AI technique.
+- Science (×1): not an answer: Too generic to be a named technique.
+- Score (×1): not an answer: Not a named AI technique.
+- Scrabble software (×1): not an answer: Generic category; no specific named technique given.
+- Season pass (×1): not an answer: A monetization model, not an AI technique.
+- Season pass Battle pass (×1): not an answer: A monetization model, not an AI technique.
+- Secret of Mana (×1): not an answer: A game, not a technique.
+- Security (×1): not an answer: Not a game AI technique.
+- Seedance (×1): not an answer: An AI video model, not a game AI technique.
+- Self-driving car (×1): not an answer: A real-world autonomous vehicle application, not a named game AI technique.
+- Self-supervised learning (×1): not an answer: A general machine learning paradigm, not a named technique for game NPCs or decision-making.
+- Semantic reasoners (×1): not an answer: A generic category of knowledge-representation software, not a named game AI technique.
+- Seppo Linnainmaa (×1): not an answer: A person who developed automatic differentiation, not a technique.
+- Sequence breaking (×1): not an answer: A speedrunning and glitch term for skipping intended game progression, not a game AI technique.
+- Serious (×1): not an answer: Not a recognizable named technique.
+- Serious Art game (×1): not an answer: A game genre, not a game AI technique.
+- Service Discovery (×1): not an answer: A networking concept, not a game AI technique.
+- Seymour Papert (×1): not an answer: A person known for educational computing, not a technique.
+- Shun'ichi Amari (×1): not an answer: A person known for information geometry, not a technique.
+- Sid Meier (×1): not an answer: A game designer, not a technique.
+- Sigmoid (×1): not an answer: A mathematical activation function, not a game AI technique.
+- Simulated reality (×1): not an answer: A general concept, not a named game AI technique.
+- Single-player (×1): not an answer: A game mode, not an AI technique.
+- Situated approach (×1): not an answer: A vague phrase without a clearly named game AI technique.
+- Six degrees of freedom (×1): not an answer: A 3D motion and rigid-body concept, not a game AI technique.
+- Skip to content (×1): not an answer: A web accessibility link label, not a technique.
+- Smart grid (×1): not an answer: An electrical power distribution system, not a game AI technique.
+- Soar (×1): **to the Inbox** as Soar (race): Soar is a named cognitive architecture that has been used for game AI agents, such as bots in games.
+- Social and economic (×1): not an answer: A vague phrase, not a named game AI technique.
+- Softmax (×1): not an answer: A machine learning normalization function, not a game AI technique.
+- Software Open-source (×1): not an answer: A software licensing category, not a game AI technique.
+- Software Testing & QA (×1): not an answer: A software engineering discipline, not a game AI technique.
+- Software and computing (×1): not an answer: A broad field name, not a game AI technique.
+- Sokoban (×1): not an answer: A puzzle game, not a game AI technique.
+- Solved games (×1): not an answer: Solved games is a game-theory concept about perfect-play results, not a named AI technique for controlling NPCs or game decisions.
+- Sora (×1): not an answer: Sora is OpenAI's video-generation model, not a game AI technique.
+- Sound effects (×1): not an answer: Sound effects are an audio asset category, not an AI technique.
+- South Korea (×1): not an answer: South Korea is a country, not a technique.
+- Sovereign AI (×1): not an answer: Sovereign AI is a policy and industry term about national AI capability, not a game AI technique.
+- Space Invaders (×1): not an answer: Space Invaders is a game, not a technique.
+- Spacewar! (×1): not an answer: Spacewar! is an early video game, not a technique.
+- Spam (×1): not an answer: Spam is unsolicited messages or a food, not a game AI technique.
+- Spawn point (×1): not an answer: A spawn point is a level-design location for entities, not an AI technique.
+- Spawning (×1): not an answer: Spawning is the generic act of creating entities, not a named AI technique.
+- Spawning Spawn point (×1): not an answer: This is a doubled non-technique phrase about entity creation, not a named AI technique.
+- Special Interest Group on Artificial Intelligence @IGDA (×1): not an answer: This is an IGDA community group, not a technique.
+- Special attack (×1): not an answer: A special attack is a generic gameplay move, not a named AI technique.
+- Speech recognition (×1): not an answer: Speech recognition is a general AI field, not a named technique for game NPC control or decision-making.
+- Speech recognition Whisper (×1): not an answer: Whisper is a speech-to-text model, not a game AI technique.
+- Speech synthesis (×1): not an answer: Speech synthesis is a general AI field, not a named game AI technique.
+- Speech synthesis 15.ai (×1): not an answer: 15.ai is a voice-synthesis tool, not a game AI technique.
+- Speed Race (×1): not an answer: Speed Race is an arcade game, not a technique.
+- Speedrunning (×1): not an answer: Speedrunning is a player practice, not a game AI technique.
+- Splash damage (×1): not an answer: Splash damage is a weapon mechanic, not an AI technique.
+- Spray and pray (×1): not an answer: Spray and pray is a informal player tactic, not a named AI technique from papers or engines.
+- Stable Diffusion (×1): not an answer: Stable Diffusion is an image-generation model, not a game AI technique.
+- Star Trek (×1): not an answer: Star Trek is a media franchise, not a technique.
+- StarCraft II (×1): not an answer: StarCraft II is a game, not a technique.
+- Starcraft (×1): not an answer: StarCraft is a game, not a technique.
+- Startups (×1): not an answer: A business concept, not a game AI technique.
+- Stat Mech (×1): not an answer: Statistical mechanics is a physics field, not a game AI technique.
+- State & Modules (×1): not an answer: Generic software design terms, not a named game AI technique.
+- Statistical Mechanics (×1): not an answer: A physics field, not a game AI technique.
+- Stats (×1): not an answer: Generic term for character statistics, not an AI technique.
+- Status effect (×1): not an answer: A game mechanic, not an AI technique.
+- Steam (×1): not an answer: A digital distribution platform, not an AI technique.
+- Stephen Grossberg (×1): not an answer: A person, not a technique.
+- Storage & Security (×1): not an answer: Generic computing topics, not a game AI technique.
+- Strafing (×1): not an answer: A player movement method, not an AI technique.
+- Strafing bunny hop (×1): not an answer: A player movement trick, not an AI technique.
+- String Theory (×1): not an answer: A physics theory, not a game AI technique.
+- Sudden death (×1): not an answer: A game rule or match format, not an AI technique.
+- Suno (×1): not an answer: An AI music company, not a game AI technique.
+- Super Mario (×1): not an answer: A game franchise, not an AI technique.
+- Survival (×1): not an answer: A game genre or mode, not an AI technique.
+- Symbolic AI (×1): not an answer: A broad AI paradigm rather than a specific named technique, so unsure.
+- Synthetic media (×1): not an answer: Generated media in general, not a game AI technique.
+- Systems (×1): not an answer: Too generic to be a named game AI technique.
+- Taito (×1): not an answer: A game company, not an AI technique.
+- Takeo Kanade (×1): not an answer: A computer vision researcher, not a technique.
+- Tank (×1): not an answer: A game unit or vehicle, not an AI technique.
+- Tank controls (×1): not an answer: A player control scheme, not an AI technique.
+- Tap (×1): not an answer: An input action, not an AI technique.
+- Team killing (×1): not an answer: A multiplayer gameplay behavior, not an AI technique.
+- Team knowledge (×1): not an answer: Not a game AI technique; it describes a team's shared information, not NPC control or decision-making.
+- Technology Overview (×1): not an answer: Not a named game AI technique; it is a generic documentation heading.
+- Technology tree (×1): not an answer: A game progression mechanic, not an AI technique for controlling NPCs or decisions.
+- Tencent (×1): not an answer: A company, not an AI technique.
+- Terraform Core Concepts (×1): not an answer: Infrastructure-as-code documentation, unrelated to game AI.
+- Testing (×1): not an answer: A generic software activity, not a game AI technique.
+- Text (×1): not an answer: Too vague to be a named game AI technique.
+- Text-to-image model (×1): not an answer: A generative AI model category, not a technique for controlling game NPCs or decisions.
+- Text-to-image models (×1): not an answer: A generative AI model category, not a technique for controlling game NPCs or decisions.
+- Text-to-image models Aurora (×1): not an answer: Refers to a generative image model, not a game AI technique.
+- Text-to-video model (×1): not an answer: A generative AI model category, not a technique for controlling game NPCs or decisions.
+- Text-to-video models (×1): not an answer: A generative AI model category, not a technique for controlling game NPCs or decisions.
+- Text-to-video models Dream Machine (×1): not an answer: Refers to a generative video product, not a game AI technique.
+- The AI Con (×1): not an answer: A book critiquing AI, not a game AI technique.
+- The Elder Scrolls V (×1): not an answer: A game title, not an AI technique.
+- The Witcher 3 (×1): not an answer: A game title, not an AI technique.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not an AI technique.
+- Tim Sweeney (×1): not an answer: A person, not an AI technique.
+- Time attack (×1): not an answer: A game mode, not an AI technique.
+- Time sink (×1): not an answer: A game design term for time-consuming content, not an AI technique.
+- Time trial (×1): not an answer: A game mode, not an AI technique.
+- Time trial Time attack (×1): not an answer: A game mode phrase, not an AI technique.
+- Timekeeping (×1): not an answer: Not a game AI technique.
+- Timekeeping Real-time (×1): not an answer: Not a named game AI technique.
+- Todd Howard (×1): not an answer: A person, not an AI technique.
+- Token systems (×1): not an answer: Not a recognised named game AI technique.
+- Tom Clancy's Ghost Recon Wildlands (×1): not an answer: A game title, not an AI technique.
+- Tony La Russa Baseball (×1): not an answer: A game title, not an AI technique.
+- Tool-assisted speedrun (×1): not an answer: A speedrunning practice, not game AI.
+- Topic Map (×1): not an answer: A knowledge-organisation format, not game AI.
+- Training (×1): not an answer: Too generic to be a named technique.
+- Training & Tools (×1): not an answer: Not a named game AI technique.
+- Transformer (×1): **to the Inbox** as Transformer (npe): A named neural architecture used in papers on game AI and NPC behaviour.
+- Transformer Vision transformer (×1): not an answer: Garbled and conflates two separate things.
+- Trickjump (×1): not an answer: A player movement trick, not game AI.
+- Turn-based (×1): not an answer: A game design category, not an AI technique.
+- Turtling (×1): not an answer: A player strategy, not game AI.
+- Twinking (×1): not an answer: A player exploit term, not game AI.
+- Twitch gameplay (×1): not an answer: A genre or style of play, not game AI.
+- U.S (×1): not an answer: Not an AI technique.
+- US (×1): not an answer: Not an AI technique.
+- Ubisoft (×1): not an answer: A company, not an AI technique.
+- Udio (×1): not an answer: An AI music generation product, not a game AI technique.
+- Uncanny valley (×1): not an answer: A perception concept, not an AI technique.
+- Unit & Integration (×1): not an answer: A software testing category, not game AI.
+- Unity engine (×1): not an answer: A game engine, not an AI technique.
+- University of California (×1): not an answer: An institution, not an AI technique.
+- University of Manchester (×1): not an answer: An institution, not an AI technique.
+- University of the Witwatersrand (×1): not an answer: An institution, not an AI technique.
+- Unreal Engine (×1): not an answer: A game engine, not an AI technique.
+- Unreal Engine 5 (×1): not an answer: A game engine, not a technique for NPC control or decision-making.
+- Unwinnable (×1): not an answer: Not a named technique; it is an adjective.
+- VR / AR Development (×1): not an answer: A development field, not an AI technique.
+- Valve (×1): not an answer: A company, not a technique.
+- Variation (×1): not an answer: Not a named technique.
+- Variational autoencoder (×1): not an answer: A generative ML model not used for game NPC control or decision-making.
+- Velocity obstacles (×1): **to the Inbox** as Velocity obstacles (race): A real steering and collision-avoidance technique for game agents (Fiorini and Shiller, 1998).
+- Veo (×1): not an answer: A Google video generation model, not a game AI technique.
+- Version Control (×1): not an answer: A software development practice, not a game AI technique.
+- Vibe coding (×1): not an answer: A programming practice, not a game AI technique.
+- Video game (×1): not an answer: The product category itself, not a technique.
+- Video game bot (×1): not an answer: A generic term, not a named technique.
+- Video game industry (×1): not an answer: An industry, not a technique.
+- Video games portal (×1): not an answer: A website category, not a technique.
+- Virtual economy (×1): not an answer: A game design concept, not an AI technique.
+- Virtual economy Gold sink (×1): not an answer: An economy design mechanic, not an AI technique.
+- Virtual politician (×1): not an answer: Not a named technique.
+- Vision transformer (×1): not an answer: An image-recognition architecture, not a game NPC or decision technique.
+- Wall jump (×1): not an answer: A movement mechanic, not an AI technique.
+- Wallhacking (×1): not an answer: A cheat, not an AI technique.
+- Walter Pitts (×1): not an answer: A person, not a technique.
+- Warp (×1): not an answer: Not a named technique.
+- Warp Fast travel (×1): not an answer: A game mechanic, not an AI technique.
+- Warren Sturgis McCulloch (×1): not an answer: A person, not a technique.
+- Watson (×1): not an answer: IBM's question-answering system, not a game AI technique.
+- WaveNet (×1): not an answer: A DeepMind audio-generation model, not a game AI technique.
+- Wayback Machine (×1): not an answer: A web archive service, not a game AI technique.
+- Weight initialization (×1): not an answer: A general neural-network training step, not a named game AI technique.
+- Where Winds Meet (×1): not an answer: A video game title, not a technique.
+- Whisper (×1): not an answer: An OpenAI speech-recognition model, not a game AI technique.
+- Wikidata (×1): not an answer: A knowledge base, not a game AI technique.
+- Word embedding (×1): not an answer: An NLP representation method, not a game AI technique.
+- Wordware Publishing (×1): not an answer: A book publisher, not a game AI technique.
+- Workloads & Storage (×1): not an answer: Not a recognized game AI technique.
+- Workplace impact (×1): not an answer: Not a game AI technique.
+- World models (×1): **to the Inbox** as World models (race): Ha and Schmidhuber's learned environment-model approach for agents, demonstrated on game environments such as VizDoom and CarRacing.
+- World models Genie (×1): not an answer: Genie is a generative world-model system that creates playable environments rather than a technique for controlling NPCs or game decisions.
+- Xbox (×1): not an answer: A games console brand, not a technique.
+- Xbox 360 (×1): not an answer: A games console, not a technique.
+- YAGO (×1): not an answer: A knowledge base, not a game AI technique.
+- Yann LeCun (×1): not an answer: A person, not a technique.
+- Yellow paint (×1): not an answer: Not a computing or game AI technique.
+- Yoshua Bengio (×1): not an answer: A person, not a technique.
+- Zero-player game (×1): not an answer: A category of simulation with no player input, not an AI technique for controlling NPCs or decisions.
+- action RPG (×1): not an answer: A game genre, not an AI technique.
+- adventure game (×1): not an answer: A game genre, not an AI technique.
+- artificial intelligence (×1): not an answer: A broad field rather than a named technique.
+- artificial life (×1): not an answer: A broad research field rather than a named technique.
+- better source needed (×1): not an answer: A Wikipedia maintenance tag, not a technique.
+- bunny hop (×1): not an answer: A player movement trick, not an AI technique.
+- central processing unit (×1): not an answer: A hardware component, not an AI technique.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not an AI technique.
+- computer graphics (×1): not an answer: A broad field of rendering, not an AI technique.
+- computer science (×1): not an answer: An academic discipline, not an AI technique.
+- control theory (×1): not an answer: A broad engineering field, not a named game AI technique.
+- data set (×1): not an answer: A collection of data, not an AI technique.
+- dialogue tree (×1): already added to the Inbox earlier in this run: A branching structure used to control NPC conversation and decisions.
+- difficulty level (×1): not an answer: A game design setting, not an AI technique.
+- diffusion models (×1): not an answer: A generative ML method not established as an NPC control or decision technique.
+- discrete logic (×1): not an answer: A mathematical field, not a named game AI technique.
+- dungeon crawler (×1): not an answer: A game genre, not an AI technique.
+- emergent behavior (×1): not an answer: A phenomenon in complex systems, not a named technique.
+- encyclopedic tone (×1): not an answer: A writing style, not an AI technique.
+- evolutionary algorithm (×1): **to the Inbox** as Evolutionary algorithm (leak): Used in game AI for evolving NPC behaviours, e.g. neuroevolution.
+- fighting games (×1): not an answer: A game genre, not an AI technique.
+- finite-state machines (×1): the model's name 'Finite-state machine' is already in the bank: A classic, widely used technique for controlling NPC behaviour.
+- first-person shooter (×1): not an answer: A game genre, not an AI technique.
+- fog of war (×1): not an answer: A game mechanic, not an AI technique.
+- gRPC & Protobuf (×1): not an answer: Networking and serialization tools, not AI techniques.
+- game design (×1): not an answer: A discipline of creating games, not an AI technique.
+- game engine (×1): not an answer: Software for building games, not an AI technique.
+- game mechanics (×1): not an answer: Rules of play, not an AI technique.
+- game mods (×1): not an answer: User modifications of games, not an AI technique.
+- game studies (×1): not an answer: An academic field, not an AI technique.
+- generative AI (×1): not an answer: Too broad to be a specific named technique for NPC control.
+- gesture recognition (×1): not an answer: A sensor-input technique, not a method for controlling NPCs or game decisions.
+- hash functions (×1): not an answer: A general data-structure concept, not a game AI technique.
+- id Software (×1): not an answer: A game company, not a technique.
+- large language model (×1): not an answer: A model class rather than a named game AI technique, and too general to count as unsure-free.
+- light gun shooter (×1): not an answer: A game genre, not an AI technique.
+- maze games (×1): not an answer: A game genre, not an AI technique.
+- musical score (×1): not an answer: A music notation, not an AI technique.
+- neural networks (×1): **to the Inbox** as Neural networks (npe): A named machine-learning technique used to control game agents, e.g. in NEAT and neuroevolution papers.
+- non-player character (×1): not an answer: The entity an AI controls, not a technique for controlling it.
+- non-player characters (×1): not an answer: The entities an AI controls, not a technique for controlling them.
+- paranormal creatures (×1): not an answer: A game content category, not an AI technique.
+- pathfinding algorithm (×1): not an answer: A generic category rather than a specific named technique.
+- playable character (×1): not an answer: A game entity type, not an AI technique.
+- procedural generation (×1): not an answer: A content-creation technique, not one for controlling NPCs or game decisions.
+- prohibited in Wikipedia articles (×1): not an answer: Not a technique or game-related term.
+- psychological horror (×1): not an answer: A game genre, not an AI technique.
+- puzzle game (×1): not an answer: A game genre, not an AI technique.
+- racing video game (×1): not an answer: A game genre, not an AI technique.
+- real-time strategy (×1): not an answer: A game genre, not an AI technique.
+- review bombed (×1): not an answer: A review-site phenomenon, not an AI technique.
+- scene graph (×1): not an answer: A rendering data structure, not an AI technique.
+- single player (×1): not an answer: A game mode, not an AI technique.
+- speech synthesis (×1): not an answer: A voice-generation technology, not a game AI control technique.
+- strike in 2023 (×1): not an answer: A labour event, not an AI technique.
+- strong AI (×1): not an answer: A philosophical concept, not a named technique.
+- survival horror (×1): not an answer: A game genre, not a named technique for NPC control or game decisions.
+- tactical shooter (×1): not an answer: A game genre, not a named technique for NPC control or game decisions.
+- vibe coding (×1): not an answer: A software development practice, not a game AI technique.
+- video game design (×1): not an answer: A broad creative discipline, not a named game AI technique.
+- video games (×1): not an answer: A general medium, not a named game AI technique.
+- video games industry (×1): not an answer: An economic sector, not a game AI technique.
+- video upscaling (×1): not an answer: An image-processing task for display resolution, not NPC control or game decision-making.

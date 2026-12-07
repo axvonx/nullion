@@ -1,0 +1,26 @@
+{
+ "/dev/X0R": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/devices.html",
+   "text": "/dev/X0R",
+   "via": "authority-finds.py (linux-device-node.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "/dev/i2o/ctl": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/devices.html",
+   "text": "/dev/i2o*",
+   "via": "authority-finds.py (linux-device-node.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "/dev/tty": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/devices.html",
+   "text": "The “tty” name",
+   "via": "authority-finds.py (linux-device-node.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

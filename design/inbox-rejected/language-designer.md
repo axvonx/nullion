@@ -1,0 +1,67 @@
+# Rejected from the language-designer Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- IBM (suggested: npe) — A company, not a person or design group.
+- INMOS (suggested: race) — A company, not a person.
+- INRIA (suggested: race) — A research institute, not a person.
+- JetBrains (suggested: npe) — A company, not a person.
+- National Instruments (suggested: leak) — Company, not a person.
+- Netscape (suggested: leak) — Company, not a person.
+- The Game Creators (suggested: race) — Company, not a person.
+- IITRAN (suggested: heisenbug) — A language name, not a person.
+- Nantucket (suggested: heisenbug) — A language name, not a person.
+- P. J. Hyett (suggested: heisenbug) — GitHub cofounder, not a language designer.
+- Superplan (suggested: heisenbug) — A language name, not a person.
+- TELCOMP (suggested: heisenbug) — A language name, not a person.
+
+## 2026-12-07
+
+- IFIP (suggested: leak) — An organization, not a person or named design group.
+- P4.org (suggested: race) — An organization, not a person.
+- BACAIC (suggested: heisenbug) — A language name, not a person.
+- Andrew and Philip Oliver (suggested: heisenbug) — Oliver twins are game developers, not language designers.
+- Archy (suggested: heisenbug) — Not a person; a product or language name.
+- Argo (suggested: heisenbug) — Not a person; a language or product name.
+- Argus (suggested: heisenbug) — A language name, not a person.
+- Artspeak (suggested: heisenbug) — A language name, not a person.
+- Bfbot (suggested: heisenbug) — A bot, not a person.
+- CGOL (suggested: heisenbug) — A language name, not a person.
+- CLU (suggested: race) — A language name, not a person.
+- COBOL (suggested: npe) — A language name, not a person.
+- COMIT (suggested: race) — A language name, not a person.
+- COPS (suggested: heisenbug) — A language name, not a person.
+- CORAL (suggested: heisenbug) — A language name, not a person.
+- CORC (suggested: heisenbug) — A language name, not a person.
+- COWSEL (suggested: heisenbug) — A language name, not a person.
+- CPL (suggested: race) — A language name, not a person.
+- CUPL (suggested: heisenbug) — A language name, not a person.
+- DEC MICA (suggested: heisenbug) — A product or language name, not a person.
+- EgoBot (suggested: heisenbug) — A bot, not a person.
+- Google (suggested: npe) — A company, out of scope.
+- HackEso (suggested: heisenbug) — A bot, not a person.
+- Haven (suggested: heisenbug) — Not a person; a product or language name.
+- Hydra (suggested: heisenbug) — Not a person; a product or language name.
+- HyperAnimator (suggested: heisenbug) — A software product, not a person.
+- IBM (suggested: off-by-one) — A company, out of scope.
+- LIS (suggested: race) — LIS is a language name/disambiguation, not a person.
+- Marlowe (suggested: race) — Marlowe is a language/disambiguation, not a designer.
+- Microsoft (suggested: npe) — Company; out of scope.
+- Mozilla (suggested: leak) — Company/organization; out of scope.
+- NAE (suggested: heisenbug) — NAE is an academy/disambiguation, not a designer.
+- NPL (suggested: race) — NPL is a language name, not a person.
+- PACT I (suggested: heisenbug) — PACT I is a language/compiler name, not a person.
+- SASL (suggested: race) — SASL is a language name, not a person.
+- SETL (suggested: heisenbug) — SETL is a language name, not a person.
+- SNOBOL (suggested: race) — SNOBOL is a language name, not a person.
+- SQL (suggested: race) — SQL is a language name, not a person.
+- User:PrySigneToFry (suggested: heisenbug) — Esolangs wiki user page handle, not a verifiable named designer.
+- User:PythonshellDebugwindow (suggested: heisenbug) — Esolangs wiki user page handle, not a verifiable named designer.
+- User:Quito0567 (suggested: heisenbug) — Esolangs wiki user page handle, not a verifiable named designer.
+- User:Ractangle (suggested: heisenbug) — Esolangs wiki user page handle, not a verifiable named designer.
+- User:RainbowDash (suggested: heisenbug) — Esolangs wiki user page handle, not a verifiable named designer.
+- VK (suggested: heisenbug) — Disambiguation page title, not an identifiable language designer.
+- Vidmeter (suggested: heisenbug) — Vidmeter is a website, not a language designer.
+- WAKE (suggested: heisenbug) — Disambiguation title, not a person or design group.

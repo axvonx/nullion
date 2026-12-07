@@ -1,0 +1,1055 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## mcmc-sampling-algorithm · Name an MCMC sampling algorithm
+- API · ×1
+- API More · ×1
+- API Reference · ×1
+- About · ×1
+- Adaptation / Warmup · ×1
+- Affine · ×1
+- Algorithm Reference · ×1
+- Algorithm Reference MCMC · ×1
+- All libraries · ×1
+- All libraries Create advanced models and extend TensorFlow · ×1
+- Apache 2.0 License · ×1
+- Array · ×1
+- BDF · ×1
+- Bates · ×1
+- Beta · ×1
+- Bibliography · ×1
+- BinaryGibbsMetropolis · ×1
+- BinaryMetropolis · ×1
+- Block · ×1
+- Blog · ×1
+- Blog Stay up to date with all things TensorFlow · ×1
+- Brand guidelines · ×1
+- Build a Metropolis-Within-Gibbs sampler? · ×1
+- Case studies · ×1
+- CategoricalGibbsMetropolis · ×1
+- Cauchy · ×1
+- Chain · ×1
+- Chi · ×1
+- Chi2 · ×1
+- Cite TensorFlow · ×1
+- Community More · ×1
+- Context · ×1
+- Contribute Guide for contributing to code and documentation · ×1
+- Contributing a New Algorithm · ×1
+- Conv2D · ×1
+- Covariance Functions · ×1
+- Covariance Functions pymc.gp.cov.Constant · ×1
+- Creative Commons Attribution 4.0 License · ×1
+- Cumsum · ×1
+- Dark · ×1
+- Data · ×1
+- Data pymc.Data · ×1
+- Design Principles · ×1
+- Deterministic Surgery · ×1
+- Diagnostics & Utilities · ×1
+- Diagnostics Guide · ×1
+- Dims · ×1
+- Dims Model constructors pymc.dims.Data · ×1
+- Discrete pymc.Bernoulli · ×1
+- Distribution Transforms · ×1
+- Distribution Transforms pymc.dims.transforms.LogTransform · ×1
+- Distribution utilities · ×1
+- Distribution utilities pymc.Continuous · ×1
+- Distributions Continuous pymc.AsymmetricLaplace · ×1
+- Distributions pymc.dims.Flat · ×1
+- Docs · ×1
+- Docs » · ×1
+- Edit on GitHub · ×1
+- English · ×1
+- Examples · ×1
+- Exp · ×1
+- Expm1 · ×1
+- FFJORD · ×1
+- Forum · ×1
+- Forum Discussion platform for the TensorFlow community · ×1
+- FunctionGraph pymc.model.fgraph.clone_model · ×1
+- Funsor · ×1
+- GP Utilities · ×1
+- GP Utilities pymc.gp.util.plot_gp_dist · ×1
+- Gamma · ×1
+- Gaussian Processes · ×1
+- Gaussian Processes Implementations pymc.gp.HSGP · ×1
+- GitHub · ×1
+- Glow · ×1
+- Google Developers Site Policies · ×1
+- GotoOp · ×1
+- Groups · ×1
+- Groups User groups · ×1
+- Guide · ×1
+- Guide & Tutorials · ×1
+- Guide Learn framework concepts and components · ×1
+- Gumbel · ×1
+- HMC family · ×1
+- Hello World · ×1
+- Home · ×1
+- How-to · ×1
+- Inline · ×1
+- Install · ×1
+- Installation · ×1
+- Introduction · ×1
+- Introduction New to TensorFlow? · ×1
+- Invert · ×1
+- Issue tracker · ×1
+- JAX · ×1
+- LIBRARIES · ×1
+- LKJ · ×1
+- Lambda · ×1
+- Laplace · ×1
+- Layer · ×1
+- Learn · ×1
+- Learn ML · ×1
+- Learn More · ×1
+- Light · ×1
+- Linear · ×1
+- Log · ×1
+- Log1p · ×1
+- MCMC · ×1
+- MCMC Diagnostics · ×1
+- MCMC Types · ×1
+- Mamba.jl · ×1
+- Manage cookies · ×1
+- Masked · ×1
+- Math · ×1
+- Mathematical operations with dimensions · ×1
+- Mean Functions · ×1
+- Mean Functions pymc.gp.mean.Zero · ×1
+- Method · ×1
+- Metropolis family · ×1
+- Mixture · ×1
+- Mixture pymc.Mixture · ×1
+- Model · ×1
+- Model Conditioning · ×1
+- Model Conditioning pymc.model.transform.do · ×1
+- Model Optimization · ×1
+- Model Optimization pymc.model.transform.freeze_dims_and_data · ×1
+- Model constructors · ×1
+- Model creation and inspection · ×1
+- Models & datasets · ×1
+- Module · ×1
+- Moyal · ×1
+- Multivariate pymc.CAR · ×1
+- MultivariateNormalProposal · ×1
+- Name · ×1
+- Next · ×1
+- Normal · ×1
+- Numpyro · ×1
+- Ordinary differential equations · ×1
+- Oryx · ×1
+- Other step methods · ×1
+- Other utils · ×1
+- Other utils pymc.find_constrained_prior · ×1
+- PERT · ×1
+- Pad · ×1
+- Pareto · ×1
+- Permute · ×1
+- Poisson · ×1
+- PopOp · ×1
+- Power · ×1
+- Previous · ×1
+- PrimOp · ×1
+- Privacy · ×1
+- Probability pymc.logp · ×1
+- Program · ×1
+- PyData Sphinx Theme · ×1
+- PyMC · ×1
+- PyTensor · ×1
+- PyTensor utils · ×1
+- PyTensor utils pymc.pytensorf.compile · ×1
+- Quickstart · ×1
+- RESOURCES · ×1
+- Read the Docs · ×1
+- RealNVP · ×1
+- Recommendation systems · ×1
+- Reducer · ×1
+- Release notes · ×1
+- Reshape · ×1
+- Resources More · ×1
+- Responsible AI · ×1
+- Responsible AI Resources for every stage of the ML workflow · ×1
+- Results · ×1
+- Sample · ×1
+- Sample from the word BlackJAX using BlackJAX? · ×1
+- Sample with multiple chains? · ×1
+- Sampler · ×1
+- Samplers pymc.sample · ×1
+- Sampling Book · ×1
+- Scale · ×1
+- Sequential Monte Carlo · ×1
+- Sequential Monte Carlo pymc.smc.sample_smc · ×1
+- Sharded · ×1
+- Shift · ×1
+- Show Source · ×1
+- Show progress during sampling? · ×1
+- Shrinkage Slice · ×1
+- Sigmoid · ×1
+- Sign up for the TensorFlow newsletter Subscribe · ×1
+- Sinh · ×1
+- Skellam · ×1
+- Skip to main content · ×1
+- Slice · ×1
+- Slice Simplex · ×1
+- SliceSimplex · ×1
+- Solver · ×1
+- Speed-up Guide · ×1
+- Sphinx · ×1
+- Split · ×1
+- Square · ×1
+- Stack Overflow · ×1
+- Stats · ×1
+- Stats pymc.stats.compute_log_prior · ×1
+- Stay connected Blog · ×1
+- Step methods · ×1
+- Step methods HMC family · ×1
+- Stochastic Gradient MCMC · ×1
+- Storage backends · ×1
+- Storage backends pymc.to_inference_data · ×1
+- Str · ×1
+- Sum · ×1
+- Supplement · ×1
+- Support Issue tracker · ×1
+- Support PyMC · ×1
+- System Settings · ×1
+- TFX · ×1
+- TFX Build production ML pipelines · ×1
+- Tanh · ×1
+- TensorFlow Lite · ×1
+- TensorFlow.js Develop web ML applications in JavaScript · ×1
+- Tensorflow-Probability · ×1
+- Terms · ×1
+- Testing · ×1
+- Testing pymc.testing.mock_sample · ×1
+- The Sampling Book · ×1
+- Timeseries pymc.AR · ×1
+- Tools · ×1
+- Tools Tools to support and accelerate TensorFlow workflows · ×1
+- Transformations pymc.distributions.transforms.circular · ×1
+- Tuning · ×1
+- Tuning pymc.find_hessian · ×1
+- Tutorial · ×1
+- Twitter · ×1
+- Type · ×1
+- Uniform · ×1
+- Use Laplace-preconditioned HMC? · ×1
+- Use custom gradients? · ×1
+- Use non-JAX log-prob functions? · ×1
+- User Manual · ×1
+- Value Transforms · ×1
+- Variational Inference · ×1
+- Variational Inference pymc.ADVI · ×1
+- View source on GitHub · ×1
+- Weibull · ×1
+- Welcome to Blackjax! · ×1
+- Why TensorFlow · ×1
+- Why TensorFlow More · ×1
+- YouTube · ×1
+- Zipf · ×1
+- acquisition Overview · ×1
+- adaptive_persistent_sampling_smc · ×1
+- addSampler · ×1
+- additive_step_random_walk / normal_random_walk · ×1
+- adjusted_mclmc_find_L_and_step_size · ×1
+- allocation_strategy Overview · ×1
+- amari_alpha · ×1
+- arithmetic_geometric · ×1
+- as_composite · ×1
+- assign_log_moving_mean_exp · ×1
+- assign_moving_mean_variance · ×1
+- atan_difference · ×1
+- augment_kl_xent_docs · ×1
+- augment_prior_with_state_history · ×1
+- augment_with_observation_history · ×1
+- augment_with_state_history · ×1
+- auto_batching Overview · ×1
+- auto_composite_tensor · ×1
+- auto_correlation · ×1
+- batch_interp_rectilinear_nd_grid · ×1
+- batch_interp_regular_1d_grid · ×1
+- batch_interp_regular_nd_grid · ×1
+- batch_log00 · ×1
+- batchify_op · ×1
+- bayesopt Overview · ×1
+- benchmark_tf_function · ×1
+- benchmarking Overview · ×1
+- bessel_iv_ratio · ×1
+- bessel_ive · ×1
+- bessel_kve · ×1
+- betainc · ×1
+- betaincinv · ×1
+- bfgs_minimize · ×1
+- bijectors Overview · ×1
+- blackjax-devs.github.io/sampling-book · ×1
+- blackjax.X · ×1
+- blackjax.adaptation.adjusted_mclmc_adaptation · ×1
+- blackjax.adaptation.base · ×1
+- blackjax.adaptation.chees_adaptation · ×1
+- blackjax.adaptation.laps · ×1
+- blackjax.adaptation.laps_burn_in · ×1
+- blackjax.adaptation.low_rank_adaptation · ×1
+- blackjax.adaptation.mass_matrix · ×1
+- blackjax.adaptation.mclmc_adaptation · ×1
+- blackjax.adaptation.mclmc_lrd_adaptation · ×1
+- blackjax.adaptation.meads_adaptation · ×1
+- blackjax.adaptation.meta · ×1
+- blackjax.adaptation.meta blackjax.adaptation.meta.builders · ×1
+- blackjax.adaptation.meta.builders · ×1
+- blackjax.adaptation.meta.verdict · ×1
+- blackjax.adaptation.meta_adaptation · ×1
+- blackjax.adaptation.metric_buffers · ×1
+- blackjax.adaptation.metric_estimators · ×1
+- blackjax.adaptation.metric_recipes · ×1
+- blackjax.adaptation.pathfinder_adaptation · ×1
+- blackjax.adaptation.staged_adaptation · ×1
+- blackjax.adaptation.step_size · ×1
+- blackjax.adaptation.window_adaptation · ×1
+- blackjax.mcmc blackjax.mcmc.adjusted_mclmc · ×1
+- blackjax.mcmc.adjusted_mclmc · ×1
+- blackjax.mcmc.adjusted_mclmc_dynamic · ×1
+- blackjax.mcmc.composed blackjax.mcmc.composed.step_size · ×1
+- blackjax.mcmc.composed.step_size · ×1
+- blackjax.mcmc.composed.trajectory_length · ×1
+- blackjax.mcmc.coupled_hmc · ×1
+- blackjax.mcmc.diffusions · ×1
+- blackjax.mcmc.dynamic_hmc · ×1
+- blackjax.mcmc.elliptical_slice · ×1
+- blackjax.mcmc.gist_step_size · ×1
+- blackjax.mcmc.gist_trajectory_length · ×1
+- blackjax.mcmc.integrators · ×1
+- blackjax.mcmc.laplace_dynamic_hmc · ×1
+- blackjax.mcmc.laplace_hmc · ×1
+- blackjax.mcmc.laplace_marginal · ×1
+- blackjax.mcmc.marginal_latent_gaussian · ×1
+- blackjax.mcmc.periodic_orbital · ×1
+- blackjax.mcmc.random_walk · ×1
+- blackjax.mcmc.termination · ×1
+- blackjax.mcmc.trajectory · ×1
+- blackjax.ns blackjax.ns.adaptive · ×1
+- blackjax.progress_reader · ×1
+- blackjax.sgmcmc blackjax.sgmcmc.csgld · ×1
+- blackjax.sgmcmc.diffusions · ×1
+- blackjax.sgmcmc.gradients · ×1
+- blackjax.smc blackjax.smc.adaptive_persistent_sampling · ×1
+- blackjax.smc.adaptive_persistent_sampling · ×1
+- blackjax.smc.adaptive_tempered · ×1
+- blackjax.smc.inner_kernel_tuning · ×1
+- blackjax.smc.partial_posteriors_path · ×1
+- blackjax.smc.persistent_sampling · ×1
+- blackjax.smc.tuning blackjax.smc.tuning.from_kernel_info · ×1
+- blackjax.smc.tuning.from_kernel_info · ×1
+- blackjax.smc.tuning.from_particles · ×1
+- blackjax.vi blackjax.vi.fullrank_vi · ×1
+- blackjax.vi.meanfield_vi · ×1
+- blackjax.vi.multipathfinder · ×1
+- blackjax.vi.schrodinger_follmer · ×1
+- bracket_root · ×1
+- brier_decomposition · ×1
+- brier_score · ×1
+- buildMCMC · ×1
+- build_affine_surrogate_posterior · ×1
+- build_affine_surrogate_posterior_from_base_distribution · ×1
+- build_affine_surrogate_posterior_stateless · ×1
+- build_asvi_surrogate_posterior · ×1
+- build_asvi_surrogate_posterior_stateless · ×1
+- build_factored_surrogate_posterior · ×1
+- build_factored_surrogate_posterior_stateless · ×1
+- build_linear_operator_zeros · ×1
+- build_model_for_gibbs_fitting · ×1
+- build_split_flow_surrogate_posterior · ×1
+- build_trainable_highway_flow · ×1
+- build_trainable_linear_operator_block · ×1
+- build_trainable_linear_operator_diag · ×1
+- build_trainable_linear_operator_full_matrix · ×1
+- build_trainable_linear_operator_tril · ×1
+- chees_criterion · ×1
+- chees_rate_criterion · ×1
+- chi_square · ×1
+- cholesky_concat · ×1
+- cholesky_covariance · ×1
+- cholesky_update · ×1
+- class CheckpointableStatesAndTrace · ×1
+- class CovarianceReducer · ×1
+- class DiagonalMassMatrixAdaptation · ×1
+- class DualAveragingStepSizeAdaptation · ×1
+- class EllipticalSliceSampler · ×1
+- class ExpectationsReducer · ×1
+- class GradientBasedTrajectoryLengthAdaptation · ×1
+- class GradientBasedTrajectoryLengthAdaptationResults · ×1
+- class HamiltonianMonteCarlo · ×1
+- class KernelBuilder · ×1
+- class KernelOutputs · ×1
+- class MetropolisAdjustedLangevinAlgorithm · ×1
+- class MetropolisHastings · ×1
+- class NoUTurnSampler · ×1
+- class PotentialScaleReductionReducer · ×1
+- class PreconditionedHamiltonianMonteCarlo · ×1
+- class PreconditionedNoUTurnSampler · ×1
+- class ProgressBarReducer · ×1
+- class RandomWalkMetropolis · ×1
+- class Reducer · ×1
+- class ReplicaExchangeMC · ×1
+- class SNAPERHamiltonianMonteCarlo · ×1
+- class SNAPERHamiltonianMonteCarloResults · ×1
+- class SampleDiscardingKernel · ×1
+- class SampleSNAPERHamiltonianMonteCarloResults · ×1
+- class SequentialMonteCarlo · ×1
+- class SequentialMonteCarloResults · ×1
+- class Sharded · ×1
+- class SimpleStepSizeAdaptation · ×1
+- class SliceSampler · ×1
+- class StateWithHistory · ×1
+- class StatesAndTrace · ×1
+- class ThinningKernel · ×1
+- class TracingReducer · ×1
+- class TransformedTransitionKernel · ×1
+- class TransitionKernel · ×1
+- class UncalibratedHamiltonianMonteCarlo · ×1
+- class UncalibratedLangevin · ×1
+- class UncalibratedRandomWalk · ×1
+- class VarianceReducer · ×1
+- class WeightedParticles · ×1
+- class WithReductions · ×1
+- class WithReductionsKernelResults · ×1
+- clip_by_value_preserve_gradient · ×1
+- compile_nested_output · ×1
+- compute_deterministics · ×1
+- compute_extra_loss · ×1
+- compute_predicted_linear_response · ×1
+- configureMCMC · ×1
+- control · ×1
+- conv_variational Overview · ×1
+- converged_all · ×1
+- converged_any · ×1
+- convergence_criteria Overview · ×1
+- convergence_criteria_small_relative_norm_weights_change · ×1
+- correlation · ×1
+- count_integers · ×1
+- covariance · ×1
+- csiszar_vimco · ×1
+- cumulative_variance · ×1
+- custom_gradient · ×1
+- dawsn · ×1
+- decompose_by_component · ×1
+- decompose_forecast_by_component · ×1
+- default_benchmark_config · ×1
+- default_hmc_trace_fn · ×1
+- default_loc_scale_fn · ×1
+- default_make_hmc_kernel_fn · ×1
+- default_mean_field_normal_fn · ×1
+- default_multivariate_normal_fn · ×1
+- default_nuts_trace_fn · ×1
+- default_swap_proposal_fn · ×1
+- dense_to_sparse · ×1
+- dense_variational Overview · ×1
+- dense_variational_v2 Overview · ×1
+- deserialize_function · ×1
+- dhmc / dynamic_hmc · ×1
+- diag_jacobian · ×1
+- differential_evolution_minimize · ×1
+- differential_evolution_one_step · ×1
+- display_imgs · ×1
+- distribute Overview · ×1
+- distribution Overview · ×1
+- distribution_layer Overview · ×1
+- distributions Overview · ×1
+- draw · ×1
+- dsl Overview · ×1
+- dual_csiszar_function · ×1
+- effective_sample_size · ×1
+- ensemble_adjustment_kalman_filter_update · ×1
+- ensemble_kalman_filter_log_marginal_likelihood · ×1
+- ensemble_kalman_filter_predict · ×1
+- ensemble_kalman_filter_update · ×1
+- erfcinv · ×1
+- erfcx · ×1
+- ess_below_threshold · ×1
+- even_odd_swap_proposal_fn · ×1
+- execute · ×1
+- exp_pade_4_4 · ×1
+- expand_dims · ×1
+- expectation · ×1
+- expected_calibration_error · ×1
+- expected_calibration_error_quantiles · ×1
+- expm1_pade_4_4 · ×1
+- extended_kalman_filter · ×1
+- extract_referenced_variables · ×1
+- fast_gp Overview · ×1
+- fast_gprm Overview · ×1
+- fast_log_det Overview · ×1
+- fast_mtgp Overview · ×1
+- fastgp Overview · ×1
+- fill_triangular · ×1
+- fill_triangular_inverse · ×1
+- find_bins · ×1
+- find_root_chandrupatla · ×1
+- find_root_secant · ×1
+- fit · ×1
+- fit_one_step · ×1
+- fit_sparse · ×1
+- fit_sparse_one_step · ×1
+- fit_surrogate_posterior · ×1
+- fit_surrogate_posterior_stateless · ×1
+- fit_with_gibbs_sampling · ×1
+- fit_with_hmc · ×1
+- flatten_rightmost · ×1
+- forecast · ×1
+- forward_log_det_jacobian_ratio · ×1
+- frontend Overview · ×1
+- fuse_pop_push · ×1
+- gast_util Overview · ×1
+- gaussian_process_regression_model Overview · ×1
+- gen_make_hmc_kernel_fn · ×1
+- gen_make_transform_hmc_kernel_fn · ×1
+- geometric_cooling_schedule · ×1
+- get_log_det_algorithm · ×1
+- get_preconditioner · ×1
+- get_seasonal_latents_shape · ×1
+- glorot_normal · ×1
+- glorot_uniform · ×1
+- gram_schmidt · ×1
+- hager_zhang · ×1
+- halflife_decay · ×1
+- halt_op · ×1
+- he_normal · ×1
+- he_uniform · ×1
+- histogram · ×1
+- horizoned_mase · ×1
+- horizoned_msis · ×1
+- horizoned_smape · ×1
+- hpsd_logdet · ×1
+- hpsd_quadratic_form_solve · ×1
+- hpsd_quadratic_form_solvevec · ×1
+- hpsd_solve · ×1
+- hpsd_solvevec · ×1
+- hyp2f1_small_argument · ×1
+- hypergeometric Overview · ×1
+- igammacinv · ×1
+- igammainv · ×1
+- im2row · ×1
+- im2row_index · ×1
+- impute_missing_values · ×1
+- independent_joint_distribution_from_structure · ×1
+- infer_trajectories · ×1
+- infer_types · ×1
+- infer_types_from_signature · ×1
+- inflate_by_scaled_identity_fn · ×1
+- inflated_factory · ×1
+- init_near_unconstrained_zero · ×1
+- init_nuts · ×1
+- initializers Overview · ×1
+- instructions Overview · ×1
+- interp_regular_1d_grid · ×1
+- interpret · ×1
+- inverse_log_det_jacobian_ratio · ×1
+- is_constant · ×1
+- is_ellipsis · ×1
+- is_inferring · ×1
+- is_literal · ×1
+- is_running · ×1
+- is_staging · ×1
+- jeffreys · ×1
+- jensen_shannon · ×1
+- joint_distribution_layers Overview · ×1
+- kalman_filter · ×1
+- kendalls_tau · ×1
+- kl_divergence · ×1
+- kl_divergence_exact · ×1
+- kl_divergence_monte_carlo · ×1
+- kl_forward · ×1
+- kl_reverse · ×1
+- kullback_leibler Overview · ×1
+- lambertw · ×1
+- lambertw_winitzki_approx · ×1
+- largest_eigenvector · ×1
+- lbeta · ×1
+- lbfgs_minimize · ×1
+- linalg Overview · ×1
+- linear_operator_sum Overview · ×1
+- linesearch Overview · ×1
+- liveness Overview · ×1
+- liveness_analysis · ×1
+- log00 · ×1
+- log1mexp · ×1
+- log1p_abs · ×1
+- log1p_pade_4_4 · ×1
+- log1psquare · ×1
+- log_add_exp · ×1
+- log_average_probs · ×1
+- log_bessel_ive · ×1
+- log_bessel_kve · ×1
+- log_combinations · ×1
+- log_cosh · ×1
+- log_cumsum_exp · ×1
+- log_det_jvp · ×1
+- log_det_taylor_series_with_hutchinson · ×1
+- log_ess_from_log_weights · ×1
+- log_gamma_correction · ×1
+- log_gamma_difference · ×1
+- log_loomean_exp · ×1
+- log_loosum_exp · ×1
+- log_pade_4_4 · ×1
+- log_prob_ratio · ×1
+- log_soomean_exp · ×1
+- log_soosum_exp · ×1
+- log_sub_exp · ×1
+- logeinsumexp · ×1
+- logerfc · ×1
+- logerfcx · ×1
+- losses Overview · ×1
+- low_rank_cholesky · ×1
+- lower_bound_barber_agakov · ×1
+- lower_bound_info_nce · ×1
+- lower_bound_jensen_shannon · ×1
+- lower_bound_nguyen_wainwright_jordan · ×1
+- lower_function_calls · ×1
+- lowering Overview · ×1
+- lu_matrix_inverse · ×1
+- lu_reconstruct · ×1
+- lu_reconstruct_assertions · ×1
+- lu_solve · ×1
+- make_backoff_cholesky · ×1
+- make_cholesky_like_marginal_fn · ×1
+- make_conv2d_layer_class · ×1
+- make_convolution_fn · ×1
+- make_convolution_transpose_fn_with_dilation · ×1
+- make_convolution_transpose_fn_with_subkernels · ×1
+- make_convolution_transpose_fn_with_subkernels_matrix · ×1
+- make_distribution_bijector · ×1
+- make_eigh_marginal_fn · ×1
+- make_fit_op · ×1
+- make_kernel_bias · ×1
+- make_kernel_bias_posterior_mvn_diag · ×1
+- make_kernel_bias_prior_spike_and_slab · ×1
+- make_lambda_layer_class · ×1
+- make_lanczos_preconditioner · ×1
+- make_partial_lanczos · ×1
+- make_partial_pivoted_cholesky · ×1
+- make_pbroadcast_function · ×1
+- make_probe_vectors · ×1
+- make_psum_function · ×1
+- make_randomized_truncated_svd · ×1
+- make_rwmh_kernel_fn · ×1
+- make_sharded_log_prob_parts · ×1
+- make_simple_step_size_update_policy · ×1
+- make_tqdm_progress_bar_fn · ×1
+- make_trainable · ×1
+- make_trainable_stateless · ×1
+- make_truncated_svd · ×1
+- marginal_fns Overview · ×1
+- marginalize Overview · ×1
+- mase · ×1
+- masked_autoregressive Overview · ×1
+- masked_autoregressive_default_template · ×1
+- masked_dense · ×1
+- math Overview · ×1
+- mbcg Overview · ×1
+- mclmc_find_L_and_step_size · ×1
+- mcmc Overview · ×1
+- mhmc / multinomial_hmc · ×1
+- minimize · ×1
+- minimize_stateless · ×1
+- model · ×1
+- modified_batched_conjugate_gradients · ×1
+- modified_gan · ×1
+- moments_of_masked_time_series · ×1
+- monte_carlo_variational_loss · ×1
+- moving_mean_variance_zero_debiased · ×1
+- msis · ×1
+- multitask_kernel Overview · ×1
+- mutual_information Overview · ×1
+- mvSaved · ×1
+- mvn_conjugate_linear_update · ×1
+- mvn_linear_operator Overview · ×1
+- my_tridiagonal_solve · ×1
+- negloglik · ×1
+- nelder_mead_minimize · ×1
+- nelder_mead_one_step · ×1
+- next A Quick Introduction to Blackjax · ×1
+- next pymc.sample · ×1
+- nn Overview · ×1
+- no_pivot_ldl · ×1
+- normal_conjugates_known_scale_posterior · ×1
+- normal_conjugates_known_scale_predictive · ×1
+- numpy_backend Overview · ×1
+- ode Overview · ×1
+- one_step_predictive · ×1
+- optimize · ×1
+- owens_t · ×1
+- pack_sequence_as · ×1
+- parallel_filter Overview · ×1
+- partial_lanczos · ×1
+- partial_lanczos Overview · ×1
+- particle_filter · ×1
+- patch_manual_special_functions · ×1
+- pearson · ×1
+- percentile · ×1
+- pivoted_cholesky · ×1
+- potential_scale_reduction · ×1
+- preconditioners Overview · ×1
+- prepare_conv_args · ×1
+- prepare_tuple_argument · ×1
+- previous pymc.model.fgraph.model_from_fgraph · ×1
+- promote_to_operator · ×1
+- proximal_hessian_sparse_minimize · ×1
+- proximal_hessian_sparse_one_step · ×1
+- psd_kernels Overview · ×1
+- psd_solve_multishift · ×1
+- push_op · ×1
+- pymc.AR · ×1
+- pymc.AsymmetricLaplace · ×1
+- pymc.BetaBinomial · ×1
+- pymc.Categorical · ×1
+- pymc.DirichletMultinomial · ×1
+- pymc.DiscreteUniform · ×1
+- pymc.DiscreteWeibull · ×1
+- pymc.Distribution · ×1
+- pymc.EulerMaruyama · ×1
+- pymc.Exponential · ×1
+- pymc.FullRankADVI · ×1
+- pymc.GaussianRandomWalk · ×1
+- pymc.HalfStudentT · ×1
+- pymc.HurdleGamma · ×1
+- pymc.HurdleLogNormal · ×1
+- pymc.HurdleNegativeBinomial · ×1
+- pymc.HurdlePoisson · ×1
+- pymc.HyperGeometric · ×1
+- pymc.Interpolated · ×1
+- pymc.InverseGamma · ×1
+- pymc.KroneckerNormal · ×1
+- pymc.Kumaraswamy · ×1
+- pymc.LKJCholeskyCov · ×1
+- pymc.LogitNormal · ×1
+- pymc.MatrixNormal · ×1
+- pymc.Multinomial · ×1
+- pymc.MvGaussianRandomWalk · ×1
+- pymc.MvStudentTRandomWalk · ×1
+- pymc.NegativeBinomial · ×1
+- pymc.NormalMixture · ×1
+- pymc.OrderedLogistic · ×1
+- pymc.OrderedMultinomial · ×1
+- pymc.OrderedProbit · ×1
+- pymc.SkewStudentT · ×1
+- pymc.StickBreakingWeights · ×1
+- pymc.SymbolicRandomVariable · ×1
+- pymc.TruncatedNormal · ×1
+- pymc.WishartBartlett · ×1
+- pymc.ZeroInflatedBinomial · ×1
+- pymc.ZeroInflatedNegativeBinomial · ×1
+- pymc.ZeroInflatedPoisson · ×1
+- pymc.ZeroSumNormal · ×1
+- pymc.adadelta · ×1
+- pymc.adagrad · ×1
+- pymc.adagrad_window · ×1
+- pymc.adam · ×1
+- pymc.adamax · ×1
+- pymc.apply_momentum · ×1
+- pymc.apply_nesterov_momentum · ×1
+- pymc.backends.NDArray · ×1
+- pymc.backends.base.BaseTrace · ×1
+- pymc.backends.base.MultiTrace · ×1
+- pymc.backends.zarr.ZarrChain · ×1
+- pymc.backends.zarr.ZarrTrace · ×1
+- pymc.blocking.DictToArrayBijection · ×1
+- pymc.compute_deterministics · ×1
+- pymc.dims.Categorical · ×1
+- pymc.dims.Cauchy · ×1
+- pymc.dims.Censored · ×1
+- pymc.dims.Deterministic · ×1
+- pymc.dims.DiracDelta · ×1
+- pymc.dims.HalfCauchy · ×1
+- pymc.dims.HalfFlat · ×1
+- pymc.dims.HalfNormal · ×1
+- pymc.dims.HalfStudentT · ×1
+- pymc.dims.InverseGamma · ×1
+- pymc.dims.Laplace · ×1
+- pymc.dims.LogNormal · ×1
+- pymc.dims.MvNormal · ×1
+- pymc.dims.NegativeBinomial · ×1
+- pymc.dims.Normal · ×1
+- pymc.dims.Poisson · ×1
+- pymc.dims.Potential · ×1
+- pymc.dims.StudentT · ×1
+- pymc.dims.TruncatedNormal · ×1
+- pymc.dims.Weibull · ×1
+- pymc.dims.ZeroSumNormal · ×1
+- pymc.dims.transforms.LogOddsTransform · ×1
+- pymc.dims.transforms.LogTransform · ×1
+- pymc.dims.transforms.ZeroSumTransform · ×1
+- pymc.distributions.shape_utils.change_dist_size · ×1
+- pymc.distributions.shape_utils.rv_size_is_none · ×1
+- pymc.distributions.shape_utils.to_tuple · ×1
+- pymc.distributions.transforms.Chain · ×1
+- pymc.distributions.transforms.CholeskyCovPacked · ×1
+- pymc.distributions.transforms.CircularTransform · ×1
+- pymc.distributions.transforms.Interval · ×1
+- pymc.distributions.transforms.LogExpM1 · ×1
+- pymc.distributions.transforms.LogOddsTransform · ×1
+- pymc.distributions.transforms.LogTransform · ×1
+- pymc.distributions.transforms.Ordered · ×1
+- pymc.distributions.transforms.SimplexTransform · ×1
+- pymc.distributions.transforms.ZeroSumTransform · ×1
+- pymc.distributions.transforms.circular · ×1
+- pymc.distributions.transforms.log · ×1
+- pymc.distributions.transforms.log_exp_m1 · ×1
+- pymc.distributions.transforms.logodds · ×1
+- pymc.distributions.transforms.ordered · ×1
+- pymc.distributions.transforms.simplex · ×1
+- pymc.draw · ×1
+- pymc.find_constrained_prior · ×1
+- pymc.find_hessian · ×1
+- pymc.fit · ×1
+- pymc.get_data · ×1
+- pymc.gp.HSGPPeriodic · ×1
+- pymc.gp.LatentKron · ×1
+- pymc.gp.Marginal · ×1
+- pymc.gp.MarginalApprox · ×1
+- pymc.gp.MarginalKron · ×1
+- pymc.gp.approx_hsgp_hyperparams · ×1
+- pymc.gp.approx_hsgp_periodic_m · ×1
+- pymc.gp.cov.Constant · ×1
+- pymc.gp.cov.Coregion · ×1
+- pymc.gp.cov.Cosine · ×1
+- pymc.gp.cov.ExpQuad · ×1
+- pymc.gp.cov.Exponential · ×1
+- pymc.gp.cov.Gibbs · ×1
+- pymc.gp.cov.Kron · ×1
+- pymc.gp.cov.Linear · ×1
+- pymc.gp.cov.Matern32 · ×1
+- pymc.gp.cov.Matern52 · ×1
+- pymc.gp.cov.Periodic · ×1
+- pymc.gp.cov.Polynomial · ×1
+- pymc.gp.cov.RatQuad · ×1
+- pymc.gp.cov.ScaledCov · ×1
+- pymc.gp.cov.WarpedInput · ×1
+- pymc.gp.cov.WhiteNoise · ×1
+- pymc.gp.mean.Constant · ×1
+- pymc.gp.mean.Linear · ×1
+- pymc.gp.mean.Zero · ×1
+- pymc.gp.util.plot_gp_dist · ×1
+- pymc.icdf · ×1
+- pymc.init_nuts · ×1
+- pymc.logcdf · ×1
+- pymc.logp · ×1
+- pymc.logprob.conditional_logp · ×1
+- pymc.logprob.transformed_conditional_logp · ×1
+- pymc.model.core.BaseModel · ×1
+- pymc.model.core.FrozenModel · ×1
+- pymc.model.core.Model · ×1
+- pymc.model.core.modelcontext · ×1
+- pymc.model.fgraph.clone_model · ×1
+- pymc.model.fgraph.fgraph_from_model · ×1
+- pymc.model.fgraph.model_from_fgraph · ×1
+- pymc.model.transform.change_value_transforms · ×1
+- pymc.model.transform.do · ×1
+- pymc.model.transform.extract_deterministics · ×1
+- pymc.model.transform.freeze_dims_and_data · ×1
+- pymc.model.transform.freeze_model · ×1
+- pymc.model.transform.insert_deterministics · ×1
+- pymc.model.transform.observe · ×1
+- pymc.model.transform.remove_value_transforms · ×1
+- pymc.model.transform_values.constrain_values · ×1
+- pymc.model.transform_values.unconstrain_values · ×1
+- pymc.momentum · ×1
+- pymc.nesterov_momentum · ×1
+- pymc.norm_constraint · ×1
+- pymc.ode.DifferentialEquation · ×1
+- pymc.predictions_to_inference_data · ×1
+- pymc.pytensorf.CallableTensor · ×1
+- pymc.pytensorf.compile · ×1
+- pymc.pytensorf.constant_fold · ×1
+- pymc.pytensorf.cont_inputs · ×1
+- pymc.pytensorf.convert_data · ×1
+- pymc.pytensorf.floatX · ×1
+- pymc.pytensorf.gradient · ×1
+- pymc.pytensorf.hessian · ×1
+- pymc.pytensorf.hessian_diag · ×1
+- pymc.pytensorf.inputvars · ×1
+- pymc.pytensorf.intX · ×1
+- pymc.pytensorf.jacobian · ×1
+- pymc.pytensorf.join_nonshared_inputs · ×1
+- pymc.pytensorf.make_shared_replacements · ×1
+- pymc.rmsprop · ×1
+- pymc.sample · ×1
+- pymc.sample_approx · ×1
+- pymc.sample_posterior_predictive · ×1
+- pymc.sample_prior_predictive · ×1
+- pymc.sampling.jax.sample_blackjax_nuts · ×1
+- pymc.sampling.jax.sample_numpyro_nuts · ×1
+- pymc.sgd · ×1
+- pymc.smc.kernels.IMH · ×1
+- pymc.smc.kernels.MH · ×1
+- pymc.smc.kernels.SMC_KERNEL · ×1
+- pymc.smc.sample_smc · ×1
+- pymc.stats.compute_log_likelihood · ×1
+- pymc.stats.compute_log_prior · ×1
+- pymc.step_methods.BinaryGibbsMetropolis · ×1
+- pymc.step_methods.BinaryMetropolis · ×1
+- pymc.step_methods.CategoricalGibbsMetropolis · ×1
+- pymc.step_methods.CauchyProposal · ×1
+- pymc.step_methods.CompoundStep · ×1
+- pymc.step_methods.DEMetropolis · ×1
+- pymc.step_methods.DEMetropolisZ · ×1
+- pymc.step_methods.LaplaceProposal · ×1
+- pymc.step_methods.Metropolis · ×1
+- pymc.step_methods.MultivariateNormalProposal · ×1
+- pymc.step_methods.NormalProposal · ×1
+- pymc.step_methods.PoissonProposal · ×1
+- pymc.step_methods.Slice · ×1
+- pymc.step_methods.UniformProposal · ×1
+- pymc.step_methods.hmc.HamiltonianMC · ×1
+- pymc.step_methods.hmc.NUTS · ×1
+- pymc.testing.mock_sample · ×1
+- pymc.testing.mock_sample_setup_and_teardown · ×1
+- pymc.to_inference_data · ×1
+- pymc.total_norm_constraint · ×1
+- pymc.variational.Approximation · ×1
+- pymc.variational.ImplicitGradient · ×1
+- pymc.variational.Inference · ×1
+- pymc.variational.KLqp · ×1
+- pymc.variational.Stein · ×1
+- pymc.variational.operators.KL · ×1
+- pymc.variational.operators.KSD · ×1
+- pymc.vectorize_over_posterior · ×1
+- quadrature_scheme_lognormal_gauss_hermite · ×1
+- quadrature_scheme_lognormal_quantiles · ×1
+- quantile_auc · ×1
+- quantiles · ×1
+- r1 · ×1
+- r2 · ×1
+- r3 · ×1
+- r4 · ×1
+- r5 · ×1
+- r6 · ×1
+- rademacher · ×1
+- random_walk_normal_fn · ×1
+- random_walk_uniform_fn · ×1
+- rayleigh · ×1
+- real_nvp_default_template · ×1
+- reconstruct_trajectories · ×1
+- reduce_kahan_sum · ×1
+- reduce_log_harmonic_mean_exp · ×1
+- reduce_logmeanexp · ×1
+- reduce_logsumexp · ×1
+- reduce_weighted_logsumexp · ×1
+- register_composite · ×1
+- regularize_series · ×1
+- remc_thermodynamic_integrals · ×1
+- reorthogonalize · ×1
+- resample_deterministic_minimum_error · ×1
+- resample_independent · ×1
+- resample_stratified · ×1
+- resample_systematic · ×1
+- resolve_preconditioner · ×1
+- retry_init · ×1
+- retrying_cholesky · ×1
+- round_exponential_bump_function · ×1
+- runMCMC · ×1
+- safe_stack · ×1
+- sample · ×1
+- sample_annealed_importance_chain · ×1
+- sample_chain · ×1
+- sample_chain_with_burnin · ×1
+- sample_fold · ×1
+- sample_halton_sequence · ×1
+- sample_halton_sequence_lib Overview · ×1
+- sample_posterior_predictive · ×1
+- sample_prior_predictive · ×1
+- sample_sequential_monte_carlo · ×1
+- sample_snaper_hmc · ×1
+- sample_uniform_initial_state · ×1
+- sample_walk · ×1
+- sampler_BASE {nimble} · ×1
+- sampling.jax.sample_blackjax_nuts · ×1
+- sampling.jax.sample_numpyro_nuts · ×1
+- sanitize_seed · ×1
+- scan_associative · ×1
+- schur_complement Overview · ×1
+- secant_root · ×1
+- sequential Overview · ×1
+- serialize_function · ×1
+- shape_utils · ×1
+- shape_utils pymc.distributions.shape_utils.to_tuple · ×1
+- signature · ×1
+- simple_heuristic_tuning · ×1
+- simple_robustified_cholesky · ×1
+- smape · ×1
+- smootherstep · ×1
+- snaper_criterion · ×1
+- soft_sorting_matrix · ×1
+- soft_threshold · ×1
+- softplus · ×1
+- softplus Overview · ×1
+- softplus_inverse · ×1
+- sparse_or_dense_matmul · ×1
+- sparse_or_dense_matvecmul · ×1
+- spherical_uniform · ×1
+- split_seed · ×1
+- sqrt1pm1 · ×1
+- squared_hellinger · ×1
+- stack_optimization Overview · ×1
+- stackless Overview · ×1
+- stats Overview · ×1
+- stddev · ×1
+- step_kernel · ×1
+- stochastic_lanczos_quadrature_log_det · ×1
+- store_only_expectation_values · ×1
+- sts_gibbs Overview · ×1
+- symmetrized_csiszar_function · ×1
+- t_power · ×1
+- tangent_spaces Overview · ×1
+- target · ×1
+- tf_backend Overview · ×1
+- tfcompile · ×1
+- tfp Overview · ×1
+- tfp.bijectors Overview · ×1
+- tfp.debugging Overview · ×1
+- tfp.distributions Overview · ×1
+- tfp.experimental Overview · ×1
+- tfp.glm Overview · ×1
+- tfp.layers Overview · ×1
+- tfp.math Overview · ×1
+- tfp.mcmc Overview · ×1
+- tfp.monte_carlo Overview · ×1
+- tfp.optimizer Overview · ×1
+- tfp.random Overview · ×1
+- tfp.stats Overview · ×1
+- tfp.sts Overview · ×1
+- tfp.util Overview · ×1
+- tfp.vi Overview · ×1
+- tfp_math Overview · ×1
+- theme · ×1
+- these instructions · ×1
+- timeseries Overview · ×1
+- total_variation · ×1
+- trace · ×1
+- trapz · ×1
+- tree_flatten · ×1
+- triangular · ×1
+- tridiagonal_det · ×1
+- tridiagonal_solve_multishift · ×1
+- truthy · ×1
+- tune_dataset · ×1
+- type_inference Overview · ×1
+- type_of_pattern · ×1
+- util Overview · ×1
+- value_and_gradient · ×1
+- variable_input Overview · ×1
+- variables_load · ×1
+- variables_save · ×1
+- variables_summary · ×1
+- variance · ×1
+- vectorize_over_posterior · ×1
+- vi Overview · ×1
+- virtual_machine Overview · ×1
+- weight_norm Overview · ×1
+- window_adaptation_low_rank · ×1
+- windowed_adaptive_hmc · ×1
+- windowed_adaptive_nuts · ×1
+- windowed_mean · ×1
+- windowed_variance · ×1
+- xla Overview · ×1
+- yt_inv_y · ×1
+- yt_inv_y_jvp · ×1
+

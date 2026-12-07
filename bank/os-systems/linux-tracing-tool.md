@@ -16,25 +16,27 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - bpftrace (auto)
 - BCC | BPF Compiler Collection (auto)
 - trace-cmd (auto)
-- kprobes | kprobe | kprobetrace (auto)
+- kprobes | kprobe | kprobetrace | Kprobe-based Event Tracing (auto)
 - sysdig (auto)
 - DTrace | DTrace for Linux | dtrace4linux (auto)
 - Perfetto (auto)
 - trace (auto)
 - eprobes | eprobetrace (auto)
-- trace events (auto)
+- trace events | Event Tracing | kmem trace events | power trace events (auto)
 - perf-tools (auto)
 - Valgrind | callgrind (auto)
 - auditd | Linux Audit (auto)
 - gprof (auto)
-- perf | perf_events (auto)
+- perf | perf_events | perf ftrace (auto)
 - SystemTap | stap (auto)
   note: The pre-eBPF kernel scripting tool everyone remembers from the DTrace vs. Linux era.
+- ptrace (auto)
 
 ## Memory leak
 - OProfile (auto)
-- function
-- function_graph | funcgraph
+- function | Function Tracer | Function Tracer Design Introduction
+- function_graph | funcgraph | ftrace function graph tracer | Dynamic ftrace with the function graph tracer | function graph tracer
+- USDT (auto)
 
 ## Race condition
 - Tracee (auto)
@@ -44,11 +46,17 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - blktrace (auto)
 - uftrace (auto)
 - LTTng-UST (auto)
-- osnoise | osnoise-tracer
-- timerlat | timerlat-tracer
-- hwlat | hwlat_detector
+- osnoise | osnoise-tracer | rtla osnoise-hist | rtla osnoise | rtla osnoise-top
+- timerlat | timerlat-tracer | rtla timerlat | rtla timerlat-top | rtla timerlat-hist
+- hwlat | hwlat_detector | Hardware Latency Detector
 - irqsoff
 - uprobes | uprobe | uprobetracer (auto)
+- Perfetto trace processor (auto)
+- Linux Trace Toolkit (auto)
+- LatencyTOP (auto)
+- mtrace (auto)
+- Kernel markers (auto)
+- usbmon (auto)
 
 ## Heisenbug
 - biolatpcts (auto)
@@ -109,7 +117,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - writeback (auto)
 - ktap (auto)
 - retsnoop (auto)
-- tracepoints | kernel tracepoints (auto)
+- tracepoints | kernel tracepoints | Linux kernel tracepoints | Using the Linux Kernel Tracepoints (auto)
 - bashreadline (auto)
 - biolatency | biolatency-kp (auto)
 - biosnoop (auto)
@@ -194,7 +202,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - KernelShark (auto)
 - rr (auto)
 - boot-time tracing | boottime-trace (auto)
-- fprobe | fprobetrace (auto)
+- fprobe | fprobetrace | Fprobe-based Event Tracing (auto)
 - user_events (auto)
 - preemptoff (auto)
 - wakeup_rt (auto)
@@ -206,7 +214,7 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - blk (auto)
 - Trace Compass (auto)
 - Intel PT (auto)
-- CoreSight (auto)
+- CoreSight | CoreSight perf (auto)
 - rtla (auto)
 - kretprobes (auto)
 - wakeup_dl
@@ -218,11 +226,47 @@ id: linux-tracing-tool · domain: os-systems · status: approved
 - javaflow (auto)
 - criticalstat (auto)
   note: An eBPF/bcc tool that tracks long preemption-off and interrupt-disabled kernel sections.
+- fatrace (auto)
+- rtla hwnoise (auto)
+- System Trace Module (auto)
+- HiSilicon PCIe Tune and Trace (PTT) (auto)
 
 ## Bit Flip
 - mmiotrace
   note: mmiotrace is an ftrace tracer written for the Nouveau project to record every memory-mapped I/O access made by NVIDIA's closed binary driver, so its GPU register programming could be reverse-engineered.
 
 ## Inbox
-- Perfetto trace processor (suggested: race)
-- fatrace (suggested: heisenbug)
+- RV wip monitor | Monitor wip (suggested: heisenbug)
+- RV wwnr monitor | Monitor wwnr (suggested: heisenbug)
+- Generic Ring Buffer | The Generic Ring Buffer (suggested: race)
+- trace_printk | Using trace_printk (suggested: race)
+- stm_console (suggested: heisenbug)
+- stm_ftrace (suggested: heisenbug)
+- CoreSight TPDA (suggested: heisenbug)
+- Trace Buffer Extension (TRBE) (suggested: heisenbug)
+- Systrace (suggested: race)
+- Trace Performance Monitoring and Diagnostics Monitor (TPDM) (suggested: heisenbug)
+- S390 Debug Feature (suggested: heisenbug)
+- Runtime Verification (suggested: heisenbug)
+- Dispatch Trace Log | DTL (Dispatch Trace Log) (suggested: heisenbug)
+- rv-mon (suggested: race)
+- Hardware Trace Macro | HTM (Hardware Trace Macro) (suggested: heisenbug)
+- ACPICA Trace Facility (suggested: leak)
+- ETMv4 (suggested: race)
+- Scalasca (suggested: race)
+- ftrace histogram triggers | 2. Histogram Trigger Command (suggested: race)
+- CoreSight Embedded Cross Trigger (suggested: heisenbug)
+- CoreSight System Configuration Manager (suggested: heisenbug)
+- Coresight CPU Debug Module (suggested: heisenbug)
+- DTraceToolkit (suggested: leak)
+- Flame Graphs (suggested: npe)
+- FlameScope (suggested: race)
+- HiSilicon PCIe Tune and Trace device (suggested: heisenbug)
+- System Trace Module (STM) | System Trace Module stm_source (suggested: heisenbug)
+- BCC (BPF Compiler Collection) | The bcc frontend for eBPF (suggested: leak)
+- ftrace_ops | The ftrace_ops structure (suggested: heisenbug)
+- Trace performance monitoring and diagnostics monitor (suggested: heisenbug)
+- perf_event_open | You call the perf_event_open system call (suggested: heisenbug)
+- dynamic ftrace (suggested: race)
+- relayfs | relayfs or something (suggested: heisenbug)
+- SystemTap lwtools (suggested: heisenbug)

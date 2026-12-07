@@ -1,0 +1,289 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## bootloader · Name a bootloader
+- #Graphical session · ×1
+- #initramfs · ×1
+- *BSD · ×1
+- /boot/ · ×1
+- /etc/motd · ×1
+- 32-bit IA32 UEFI · ×1
+- 9x · ×1
+- ACPI · ×1
+- AFFS · ×1
+- AFS · ×1
+- AMI Aptio · ×1
+- AMIBIOS · ×1
+- APFS · ×1
+- APM · ×1
+- Acronis OS Selector · ×1
+- AlphaBIOS · ×1
+- American Megatrends · ×1
+- Android · ×1
+- Apple Inc · ×1
+- Apple Partition Map · ×1
+- Autostarting · ×1
+- Award BIOS · ×1
+- BIOS · ×1
+- BIOS Video BIOS · ×1
+- BIOS boot partition · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- BeFS · ×1
+- Blackfin · ×1
+- Boot ROM · ×1
+- BootKey · ×1
+- BootManager · ×1
+- Bootchart2 · ×1
+- Booting firmware · ×1
+- Bootloader · ×1
+- Bootloader unlocking · ×1
+- Bootloader/de · ×1
+- Bootloader/en · ×1
+- Bootloader/es · ×1
+- Bootloader/hu · ×1
+- Bootloader/ja · ×1
+- Bootloader/ru · ×1
+- Bootloaders · ×1
+- Btrfs · ×1
+- Built-in · ×1
+- Bus Pirate · ×1
+- CD-ROM · ×1
+- Coreboot · ×1
+- Custom firmware · ×1
+- Deutsch · ×1
+- Devicetree · ×1
+- Discontinued · ×1
+- Dual boot with Windows · ×1
+- EDL mode · ×1
+- EEPROM · ×1
+- EFI boot stub · ×1
+- EFI system partition · ×1
+- EPROM · ×1
+- ESP · ×1
+- Early microcode loading · ×1
+- English · ×1
+- Execute in place · ×1
+- Ext4 · ×1
+- Extensible · ×1
+- F2FS · ×1
+- FAT12 · ×1
+- FAT16 · ×1
+- FAT32 · ×1
+- Fastboot · ×1
+- Fbsplash · ×1
+- File systems · ×1
+- Firmware · ×1
+- Floppy · ×1
+- Free boot loaders · ×1
+- FreeBSD · ×1
+- GNU GRUB 2 · ×1
+- GNU Project · ×1
+- GPL-2.0-only · ×1
+- GPLv2 · ×1
+- GPLv3 · ×1
+- GPT · ×1
+- GPT-only · ×1
+- GRUB/de · ×1
+- GRUB/en · ×1
+- GRUB/es · ×1
+- GRUB/fr · ×1
+- GRUB/hu · ×1
+- GRUB/it · ×1
+- GRUB/ja · ×1
+- GRUB/ko · ×1
+- GRUB/pl · ×1
+- GRUB/pt-br · ×1
+- GRUB/ru · ×1
+- GRUB/zh-cn · ×1
+- GUID Partition Table · ×1
+- Grub2Win · ×1
+- HFS · ×1
+- HFS+ · ×1
+- Hans Peter Anvin · ×1
+- Hard disk · ×1
+- Hardware · ×1
+- Heimdall · ×1
+- Hybrid MBR · ×1
+- ISO 9660 · ×1
+- Implementations · ×1
+- Instant-on · ×1
+- InsydeH2O · ×1
+- Interfaces · ×1
+- JFFS2 · ×1
+- JFS · ×1
+- Kernel Newbie Corner · ×1
+- Kickstart · ×1
+- LAN · ×1
+- LILO/en · ×1
+- LILO/es · ×1
+- LILO/hu · ×1
+- LILO/ja · ×1
+- LILO/ko · ×1
+- LILO/ru · ×1
+- LILO/ta · ×1
+- LILO/zh-cn · ×1
+- LTS · ×1
+- LVM · ×1
+- Legacy Plug and Play · ×1
+- Libreboot · ×1
+- License · ×1
+- Limine [ 6 ] [ 7 ] · ×1
+- Limine [ 9 ] [ 10 ] · ×1
+- Limited · ×1
+- Linux · ×1
+- Linux Android · ×1
+- Linux firmware · ×1
+- LinuxBoot · ×1
+- Load the DRM module · ×1
+- Logical partitions · ×1
+- MBR · ×1
+- MEMDISK · ×1
+- MIT · ×1
+- MS-DOS · ×1
+- Macs · ×1
+- Manual · ×1
+- Master Boot Record · ×1
+- Master boot record · ×1
+- Me · ×1
+- MenuetOS · ×1
+- Microsoft · ×1
+- Minix · ×1
+- Mount · ×1
+- Multiboot · ×1
+- NILFS · ×1
+- NT · ×1
+- NTFS · ×1
+- NVMe · ×1
+- NVRAM · ×1
+- Name · ×1
+- NeoSmart · ×1
+- NetBoot · ×1
+- Network boot · ×1
+- Odin · ×1
+- Odin Heimdall · ×1
+- Official website · ×1
+- Open Firmware · ×1
+- Open-source firmware · ×1
+- OpenBIOS · ×1
+- OpeniBoot · ×1
+- PROM · ×1
+- PXE · ×1
+- Partial · ×1
+- Partition layouts · ×1
+- Partition table · ×1
+- Partitions · ×1
+- Phoenix SecureCore UEFI · ×1
+- Portable Executable · ×1
+- Power-on self-test · ×1
+- Processes · ×1
+- Proprietary · ×1
+- Proprietary firmware · ×1
+- REFInd/en · ×1
+- REFInd/fr · ×1
+- REFInd/hu · ×1
+- REFInd/ja · ×1
+- ROM · ×1
+- ROM hacking · ×1
+- ROM image · ×1
+- ROM variants · ×1
+- Raspberry Pi · ×1
+- ReFS · ×1
+- ReactOS · ×1
+- Reiser4 · ×1
+- ReiserFS · ×1
+- Related · ×1
+- Rod Smith · ×1
+- SFI · ×1
+- SFS · ×1
+- SPFdisk · ×1
+- SRM · ×1
+- SeaBIOS · ×1
+- Secure Boot · ×1
+- Software · ×1
+- Source repository · ×1
+- SquashFS · ×1
+- Syslinux/en · ×1
+- Syslinux/es · ×1
+- Syslinux/hu · ×1
+- Syslinux/ja · ×1
+- Syslinux/ko · ×1
+- Syslinux/ru · ×1
+- Syslinux/zh-cn · ×1
+- System Commander · ×1
+- Talk:Arch boot process · ×1
+- TianoCore EDK II · ×1
+- Types · ×1
+- U-boot-tools · ×1
+- UBIFS · ×1
+- UDF · ×1
+- UEFI · ×1
+- UEFI drivers · ×1
+- UEFI shell · ×1
+- UEFITool · ×1
+- UFS · ×1
+- USB · ×1
+- Unified kernel image · ×1
+- Utilities · ×1
+- VBR · ×1
+- Ventoy · ×1
+- Video BIOS · ×1
+- Wake-on-LAN · ×1
+- Wake-on-ring · ×1
+- Wayland · ×1
+- Wikibooks · ×1
+- Wikipedia:Linux kernel · ×1
+- Wikiversity · ×1
+- Wikivoyage · ×1
+- Windows · ×1
+- Windows 9x · ×1
+- Windows NT series · ×1
+- Windows Vista · ×1
+- XFS · ×1
+- Xen · ×1
+- Xorg · ×1
+- YAFFS · ×1
+- YAFFS1 · ×1
+- YAFFS2 · ×1
+- ZFS · ×1
+- ZFS/ZFSBootMenu · ×1
+- Zip · ×1
+- booting · ×1
+- bootloaders · ×1
+- btrfs · ×1
+- configurable · ×1
+- cpio · ×1
+- cramfs · ×1
+- dm-crypt · ×1
+- dm-verity · ×1
+- early KMS · ×1
+- enabling · ×1
+- exFAT · ×1
+- ext2 · ×1
+- ext3 · ×1
+- ext4 · ×1
+- firmware · ×1
+- flashrom · ×1
+- ft2232 · ×1
+- fwupd · ×1
+- hibernation · ×1
+- initramfs · ×1
+- kexec · ×1
+- loader · ×1
+- macOS · ×1
+- microcode · ×1
+- mkinitcpio · ×1
+- relate · ×1
+- reliable · ×1
+- rodsbooks · ×1
+- romfs · ×1
+- start X at login · ×1
+- summarize · ×1
+- switch_root · ×1
+- synthesis · ×1
+- systemd-repart · ×1
+- systemd-stub · ×1
+- systems with a IA32 · ×1
+- tar · ×1
+- verifying · ×1
+- wolfBoot · ×1
+- wolfSSL · ×1

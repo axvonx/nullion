@@ -275,3 +275,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/image-file-format.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:14 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): MNG (MNG (Multiple-image Network Graphics) is an animation format, which the scope excludes as video and animation containers; it holds multiple images, not a single picture.))
+
+- Accepted into their suggested tiers as (auto), no source names them (61): JBIG2, AFPhoto, ARW, Adobe Illustrator Artwork, CALS, CIN, CPT, CR2, CRW, CUR, DCR, DCS, DCX, DEEP, DICOM, DjVu, ECW, EPSI, ERF, FUIF, HP-GL, HVIF, JNG, JPEG-LS, JPEG XS, KDC, KRA, MPO, MRW, MVG, NAPLPS, NEF, NRRD, ORF, Palm Pixmap, PDN, PEF, PGML, PIK, PIX, PSB, PSP, RAF, Radiance HDR, SAI, TIM, X3F, XISF, HEJ2K, IEF, ACES, JPH, JPM, KTX, BTIF, PWG Raster, CUPS Raster, Microsoft Office Document Imaging (MDI), NITF, RIPscrip, Xara.
+- Folded into an existing answer as an alias (10): EMF+ -> EMF, J2C -> JPEG 2000, J2K -> JPEG 2000, JFIF -> JPEG, JPC -> JPEG 2000, LogLuv TIFF -> TIFF, RAS -> Sun Raster, TIFF-FX -> TIFF, JPX -> JPEG 2000, ZBrush PCX -> PCX.
+- Rejected to design/inbox-rejected/image-file-format.md: 10.
+- Left for you in the Inbox: 40 (39 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 10:28 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): ODG (ODG is the OpenDocument Graphics drawing document format, a drawing/document format rather than a plain image format. It is listed on the Wikipedia page, but the scope excludes document formats and the evidence is a disambiguation page, so it is not clearly an image format.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): JPEG Stereo, MNG, Adobe Illustrator (AI), CALS-1840, JPEG-HDR, TinyVG, CALS Type I (MIL-R-28002), Xara XAR, Photoshop PSD, Microsoft Document Imaging (MODI), PCO B16, Tencent TAP, Valve VTF, VTF.
+- Folded into an existing answer as an alias (4): DCM -> DICOM, PTIF -> TIFF, Windows Metafile (WMF) -> WMF, Adobe Photoshop PSD -> PSD.
+- Rejected to design/inbox-rejected/image-file-format.md: 394.
+- Left for you in the Inbox: 75 (66 unsure, 9 titles to name, 0 clash with a tiered name).

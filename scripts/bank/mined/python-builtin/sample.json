@@ -1,0 +1,102 @@
+[
+ {
+  "name": "KeyError",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "bytes",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "False",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Ellipsis",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "IndexError",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "GeneratorExit",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SystemError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TabError",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "print",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "FloatingPointError",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "UnboundLocalError",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "classmethod",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "complex",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "callable",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "True",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "setattr",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "IndentationError",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "all",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "TimeoutError",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "ImportWarning",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

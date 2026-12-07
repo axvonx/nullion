@@ -7,7 +7,7 @@
      "name": "Google Glass",
      "aliases": [
       "Glass",
-      "Google Glasses"
+      "Project Glass"
      ],
      "depth": "off-by-one"
     },
@@ -30,8 +30,8 @@
      "name": "Apple Newton",
      "aliases": [
       "Newton",
-      "Newton MessagePad",
-      "MessagePad"
+      "MessagePad",
+      "Newton MessagePad"
      ],
      "depth": "off-by-one"
     },
@@ -40,7 +40,7 @@
      "aliases": [
       "Nintendo Virtual Boy"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "Juicero",
@@ -57,63 +57,33 @@
      "depth": "npe"
     },
     {
+     "name": "Sega Saturn",
+     "aliases": [
+      "Saturn"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Apple Pippin",
      "aliases": [
       "Pippin",
       "Bandai Pippin",
       "Pippin Atmark"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "Sega Saturn",
-     "aliases": [
-      "Saturn"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Wii U",
-     "aliases": [
-      "Nintendo Wii U"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Atari Jaguar",
      "aliases": [
       "Jaguar"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "Apple Lisa",
-     "aliases": [
-      "Lisa"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Sega Dreamcast",
-     "aliases": [
-      "Dreamcast"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Humane Ai Pin",
-     "aliases": [
-      "Humane Pin",
-      "AI Pin",
-      "Ai Pin"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Philips CD-i",
      "aliases": [
       "CD-i",
-      "CDi",
+      "Philips CDi",
       "Compact Disc Interactive"
      ],
      "depth": "mid"
@@ -122,8 +92,28 @@
      "name": "3DO Interactive Multiplayer",
      "aliases": [
       "3DO",
-      "Panasonic 3DO",
-      "3DO console"
+      "Panasonic 3DO"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wii U",
+     "aliases": [
+      "Nintendo Wii U"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sega Dreamcast",
+     "aliases": [
+      "Dreamcast"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple Lisa",
+     "aliases": [
+      "Lisa"
      ],
      "depth": "mid"
     },
@@ -131,42 +121,10 @@
      "name": "Sega 32X",
      "aliases": [
       "32X",
-      "Sega Genesis 32X"
+      "Sega Genesis 32X",
+      "Mega 32X"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "HP TouchPad",
-     "aliases": [
-      "TouchPad",
-      "HP Touchpad"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Microsoft Surface RT",
-     "aliases": [
-      "Surface RT",
-      "Surface 1"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "PlayStation Vita",
-     "aliases": [
-      "PS Vita",
-      "Vita",
-      "PSVita"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Power Mac G4 Cube",
-     "aliases": [
-      "G4 Cube",
-      "Apple G4 Cube"
-     ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "Commodore CDTV",
@@ -176,17 +134,24 @@
      "depth": "deep"
     },
     {
-     "name": "Amiga CD32",
+     "name": "Amstrad GX4000",
      "aliases": [
-      "CD32",
-      "Commodore CD32"
+      "GX4000"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nuon",
+     "aliases": [
+      "NUON",
+      "VM Labs Nuon"
      ],
      "depth": "deep"
     },
     {
      "name": "Gizmondo",
      "aliases": [
-      "Gizmondo handheld"
+      "Tiger Gizmondo"
      ],
      "depth": "deep"
     },
@@ -194,7 +159,14 @@
      "name": "Tapwave Zodiac",
      "aliases": [
       "Zodiac",
-      "Tapwave"
+      "Zodiac console"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pioneer LaserActive",
+     "aliases": [
+      "LaserActive"
      ],
      "depth": "deep"
     },
@@ -207,34 +179,48 @@
      "depth": "deep"
     },
     {
-     "name": "Coleco Adam",
+     "name": "Sinclair C5",
      "aliases": [
-      "Adam computer",
-      "ColecoVision Adam"
+      "C5",
+      "Sinclair C5 electric vehicle"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Power Mac G4 Cube",
+     "aliases": [
+      "G4 Cube",
+      "Apple G4 Cube"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Humane AI Pin",
+     "aliases": [
+      "AI Pin",
+      "Humane Pin"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Google Nexus Q",
+     "aliases": [
+      "Nexus Q"
      ],
      "depth": "deep"
     },
     {
      "name": "Apple III",
      "aliases": [
-      "Apple 3",
-      "Apple ///"
+      "Apple 3"
      ],
      "depth": "deep"
     },
     {
-     "name": "Spotify Car Thing",
+     "name": "Lytro Illum",
      "aliases": [
-      "Car Thing"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "IBM PCjr",
-     "aliases": [
-      "PCjr",
-      "PC Junior",
-      "IBM PC Junior"
+      "Lytro camera",
+      "Lytro"
      ],
      "depth": "deep"
     }
@@ -242,18 +228,18 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Product failures",
-     "why": "Wikipedia category of failed products"
+     "ref": "Category:Home video game consoles",
+     "why": "consoles sold and later discontinued"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fifth-generation video game consoles",
+     "why": "era with many failed consoles"
     },
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/List_of_commercial_failures_in_video_games",
-     "why": "lists failed consoles and games"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Seventh-generation video game consoles",
-     "why": "consoles including Wii-era flops"
+     "why": "list of documented game hardware and software flops"
     }
    ]
   },
@@ -263,11 +249,12 @@
     {
      "name": "Windows Phone",
      "aliases": [
-      "Windows 10 Mobile",
-      "Microsoft Lumia",
-      "Lumia"
+      "Windows Phone 7",
+      "Windows Phone 8",
+      "WP7",
+      "Microsoft Windows Phone"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "Amazon Fire Phone",
@@ -277,92 +264,106 @@
      "depth": "npe"
     },
     {
+     "name": "Nokia N-Gage",
+     "aliases": [
+      "N-Gage",
+      "NGage"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Microsoft Kin",
      "aliases": [
       "Kin",
       "Kin One",
       "Kin Two"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "Nokia N-Gage",
-     "aliases": [
-      "N-Gage",
-      "NGage"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Palm Pre",
      "aliases": [
       "Pre",
-      "Palm webOS phone"
+      "Palm webOS Pre"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
-     "name": "webOS",
+     "name": "HP TouchPad",
      "aliases": [
-      "HP webOS",
-      "Palm webOS"
+      "TouchPad",
+      "webOS TouchPad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BlackBerry PlayBook",
+     "aliases": [
+      "PlayBook"
      ],
      "depth": "mid"
     },
     {
      "name": "Firefox OS",
      "aliases": [
-      "Mozilla Firefox OS",
-      "Boot to Gecko"
+      "Boot to Gecko",
+      "B2G"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "BlackBerry 10",
+     "name": "Bada",
      "aliases": [
-      "BB10",
-      "BlackBerry Z10"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "HTC First",
-     "aliases": [
-      "Facebook phone",
-      "Facebook Home phone"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Motorola ROKR E1",
-     "aliases": [
-      "ROKR",
-      "Motorola Rokr",
-      "iTunes phone"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Samsung Bada",
-     "aliases": [
-      "Bada",
+      "Samsung Bada",
       "Bada OS"
      ],
      "depth": "deep"
     },
     {
-     "name": "Nokia X",
+     "name": "MeeGo",
      "aliases": [
-      "Nokia X platform",
-      "Nokia XL",
-      "Nokia X2"
+      "Nokia N9 MeeGo"
      ],
      "depth": "deep"
     },
     {
-     "name": "YotaPhone",
+     "name": "HTC First",
      "aliases": [
-      "Yota Phone"
+      "Facebook Home phone",
+      "Facebook Phone",
+      "Facebook Home"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Microsoft Surface Duo",
+     "aliases": [
+      "Surface Duo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Motorola Rokr E1",
+     "aliases": [
+      "Rokr",
+      "Rokr E1",
+      "Motorola ROKR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ubuntu Touch",
+     "aliases": [
+      "Ubuntu Phone",
+      "Ubuntu for phones"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Essential Phone",
+     "aliases": [
+      "Essential PH-1",
+      "PH-1"
      ],
      "depth": "deep"
     }
@@ -370,18 +371,18 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Mobile operating systems",
-     "why": "mobile platforms including dead ones"
+     "ref": "Category:Windows Phone",
+     "why": "Windows Phone devices and related products"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Windows Phone",
-     "why": "Windows Phone family and devices"
+     "ref": "Category:Mobile operating systems",
+     "why": "phone platforms, many of which failed"
     },
     {
      "kind": "wiki",
      "ref": "Category:Smartphones",
-     "why": "phone models, already in plan"
+     "why": "phone models, includes discontinued flops"
     }
    ]
   },
@@ -391,68 +392,45 @@
     {
      "name": "Quibi",
      "aliases": [
-      "Quibi streaming"
+      "Quick Bites"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "Google Stadia",
      "aliases": [
       "Stadia"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "Google+",
      "aliases": [
       "Google Plus",
-      "Google Plus social network"
+      "Googleplus"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
     },
     {
      "name": "Google Wave",
      "aliases": [
       "Wave"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Friendster",
      "aliases": [
       "Friendster social network"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Google Buzz",
      "aliases": [
       "Buzz"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "Apple Ping",
-     "aliases": [
-      "Ping",
-      "iTunes Ping"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Microsoft Mixer",
-     "aliases": [
-      "Mixer",
-      "Mixer streaming"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Qwikster",
-     "aliases": [
-      "Netflix Qwikster"
-     ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "Google Allo",
@@ -462,24 +440,32 @@
      "depth": "deep"
     },
     {
-     "name": "Google Health",
+     "name": "Apple Ping",
      "aliases": [
-      "Google Health service"
+      "iTunes Ping",
+      "Ping"
      ],
      "depth": "deep"
     },
     {
-     "name": "Google Lively",
+     "name": "Mixer",
      "aliases": [
-      "Lively"
+      "Microsoft Mixer",
+      "Beam"
      ],
      "depth": "deep"
     },
     {
-     "name": "Path",
+     "name": "OnLive",
      "aliases": [
-      "Path social network",
-      "Path app"
+      "OnLive cloud gaming"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MobileMe",
+     "aliases": [
+      "Apple MobileMe"
      ],
      "depth": "deep"
     },
@@ -489,13 +475,27 @@
       "YikYak"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "Twitter Fleets",
+     "aliases": [
+      "Fleets"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "eWorld",
+     "aliases": [
+      "Apple eWorld"
+     ],
+     "depth": "deep"
     }
    ],
    "sources": [
     {
      "kind": "url",
-     "ref": "https://killedbygoogle.com/",
-     "why": "enumerates discontinued Google products"
+     "ref": "https://en.wikipedia.org/wiki/List_of_discontinued_Google_products",
+     "why": "discontinued Google services such as Stadia, Wave and Buzz"
     },
     {
      "kind": "wiki",
@@ -517,69 +517,28 @@
      "aliases": [
       "Bob"
      ],
-     "depth": "off-by-one"
-    },
-    {
-     "name": "E.T. the Extra-Terrestrial",
-     "aliases": [
-      "ET Atari",
-      "E.T. Atari 2600",
-      "ET for Atari 2600",
-      "E.T."
-     ],
      "depth": "npe"
-    },
-    {
-     "name": "OS/2",
-     "aliases": [
-      "OS/2 Warp",
-      "IBM OS/2",
-      "Warp"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "BeOS",
-     "aliases": [
-      "Be OS",
-      "BeBox"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Concord",
-     "aliases": [
-      "Sony Concord",
-      "Concord game"
-     ],
-     "depth": "mid"
     },
     {
      "name": "Lotus Jazz",
      "aliases": [
       "Jazz"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "IBM TopView",
+     "name": "OS/2 Warp",
      "aliases": [
-      "TopView"
+      "OS/2",
+      "IBM OS/2",
+      "Warp"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "Xerox Star",
+     "name": "Windows RT",
      "aliases": [
-      "Xerox 8010",
-      "Star 8010"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Apple OpenDoc",
-     "aliases": [
-      "OpenDoc"
+      "Surface RT software"
      ],
      "depth": "deep"
     },
@@ -591,9 +550,46 @@
      "depth": "deep"
     },
     {
-     "name": "Daikatana",
+     "name": "Taligent",
      "aliases": [
-      "John Romero's Daikatana"
+      "CommonPoint",
+      "Pink"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "OpenDoc",
+     "aliases": [
+      "Apple OpenDoc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "IBM TopView",
+     "aliases": [
+      "TopView"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BeOS",
+     "aliases": [
+      "Be OS",
+      "Be Inc BeOS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "QuickDraw GX",
+     "aliases": [
+      "Apple QuickDraw GX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Apple Cyberdog",
+     "aliases": [
+      "Cyberdog"
      ],
      "depth": "deep"
     }
@@ -602,17 +598,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Discontinued Microsoft software",
-     "why": "discontinued Microsoft products"
+     "why": "discontinued Microsoft products including Bob"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Product failures",
-     "why": "failed products incl. software"
-    },
-    {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/List_of_commercial_failures_in_video_games",
-     "why": "flopped games"
+     "ref": "Category:Discontinued operating systems",
+     "why": "operating systems that failed in the market"
     }
    ]
   },
@@ -623,15 +614,14 @@
      "name": "Betamax",
      "aliases": [
       "Beta",
-      "Sony Betamax",
-      "Betamax tape"
+      "Sony Betamax"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "HD DVD",
      "aliases": [
-      "HD-DVD",
+      "HDDVD",
       "High Definition DVD"
      ],
      "depth": "npe"
@@ -640,25 +630,18 @@
      "name": "MiniDisc",
      "aliases": [
       "Mini Disc",
-      "Sony MiniDisc",
-      "MD"
+      "MD",
+      "Sony MiniDisc"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Laserdisc",
      "aliases": [
       "LaserDisc",
+      "LD",
       "Laser Disc",
-      "LD"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Universal Media Disc",
-     "aliases": [
-      "UMD",
-      "PSP UMD"
+      "Pioneer LaserDisc"
      ],
      "depth": "mid"
     },
@@ -671,9 +654,10 @@
      "depth": "mid"
     },
     {
-     "name": "Super Audio CD",
+     "name": "Universal Media Disc",
      "aliases": [
-      "SACD"
+      "UMD",
+      "PSP UMD"
      ],
      "depth": "mid"
     },
@@ -683,29 +667,109 @@
       "DCC",
       "Philips DCC"
      ],
-     "depth": "deep"
-    },
-    {
-     "name": "DualDisc",
-     "aliases": [
-      "Dual Disc"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "CED",
-     "aliases": [
-      "Capacitance Electronic Disc",
-      "RCA SelectaVision",
-      "SelectaVision"
-     ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Digital Audio Tape",
      "aliases": [
       "DAT",
       "DAT tape"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Super Audio CD",
+     "aliases": [
+      "SACD",
+      "Super Audio Compact Disc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DVD-Audio",
+     "aliases": [
+      "DVD Audio",
+      "DVD-A"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Capacitance Electronic Disc",
+     "aliases": [
+      "CED",
+      "RCA SelectaVision",
+      "SelectaVision",
+      "RCA CED"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Video High Density",
+     "aliases": [
+      "VHD",
+      "JVC VHD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Video 2000",
+     "aliases": [
+      "V2000",
+      "Philips Video 2000",
+      "VCC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cartrivision",
+     "aliases": [
+      "Cartrivision videotape"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Elcaset",
+     "aliases": [
+      "Sony Elcaset"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Polavision",
+     "aliases": [
+      "Polaroid Polavision"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "D-VHS",
+     "aliases": [
+      "Digital VHS",
+      "DVHS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SuperDisk",
+     "aliases": [
+      "LS-120",
+      "Super Disk"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Iomega Clik!",
+     "aliases": [
+      "PocketZip",
+      "Clik disk",
+      "Clik!"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Floptical",
+     "aliases": [
+      "Floptical disk"
      ],
      "depth": "deep"
     }
@@ -714,17 +778,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Video storage",
-     "why": "video formats, already in plan"
+     "why": "video tape and disc formats"
     },
     {
      "kind": "wiki",
      "ref": "Category:Audio storage",
-     "why": "audio formats, already in plan"
+     "why": "audio media formats including failed ones"
     },
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Format_war",
-     "why": "lists lost format wars"
+     "kind": "wiki",
+     "ref": "Category:DVD",
+     "why": "DVD-related formats and rivals"
     }
    ]
   }

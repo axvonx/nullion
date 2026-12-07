@@ -1,0 +1,649 @@
+# Missed-guess triage: windows-version.md (2026-12-07)
+
+## windows-version · Name a Windows version
+
+- Auto PC (×1): already in the bank
+- Champagne (×1): **in the Inbox only: still rejected in play until promoted**
+- Nashville (×1): already in the bank
+- Preinstallation Environment (×1): **in the Inbox only: still rejected in play until promoted**
+- Windows Essential Business Server 2008 (×1): already in the bank
+- Windows Fundamentals for Legacy PCs (×1): already in the bank
+- Windows Home Server 2011 (×1): already in the bank
+- Windows Small Business Server 2008 (×1): **in the Inbox only: still rejected in play until promoted**
+- Windows for Pen Computing (×1): already in the bank
+- /e/ (×1): not an answer: /e/OS is an Android-based mobile OS, not a Windows version.
+- 10X (×1): the model's name 'Windows 10X' is already in the bank: A cancelled Windows 10 variant for dual-screen devices, so it counts as a named cancelled project.
+- 16-bit (×1): not an answer: An architecture label, not a named Windows version.
+- 20H2 (×1): **to the Inbox** (judge unsure) as Windows 10 version 20H2 (leak): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 21H1 (×1): **to the Inbox** (judge unsure) as Windows 10 version 21H1 (race): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 21H2 (×1): **to the Inbox** (judge unsure) as Windows 10 version 21H2 (leak): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 22H2 (×1): **to the Inbox** (judge unsure) as Windows 11 version 22H2 (leak): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 23H2 (×1): **to the Inbox** (judge unsure) as Windows 11 version 23H2 (race): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 24H2 (×1): **to the Inbox** (judge unsure) as Windows 11 version 24H2 (leak): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 25H2 (×1): **to the Inbox** (judge unsure) as Windows 11 version 25H2 (race): A feature-update label, borderline against the rule excluding build-number-style identifiers.
+- 26H1 (×1): **to the Inbox** (judge unsure) as Windows version 26H1 (race): A feature-update label whose release status I cannot confirm, and it is borderline against the excluded build-number rule.
+- 26H2 (×1): **to the Inbox** (judge unsure) as Windows version 26H2 (race): A feature-update label whose release status I cannot confirm, and it is borderline against the excluded build-number rule.
+- 32-bit (×1): not an answer: An architecture label, not a named Windows version.
+- 32-bit color screens (×1): not an answer: A display-mode description, not a Windows version.
+- 32-bit file access (×1): not an answer: A Windows 3.x disk feature, not a version name.
+- 3G (×1): not an answer: A mobile network generation, not a Windows version.
+- 64-bit (×1): not an answer: An architecture label, not a named Windows version.
+- 6Wunderkinder (×1): not an answer: The former name of the Wunderlist company, not a Windows version.
+- 80386SX (×1): not an answer: An Intel CPU model, not a Windows version.
+- 810-F (×1): **to the Inbox** (judge unsure) as 810-F (heisenbug): I do not recognise this as a Windows version and it may be a hardware model.
+- 9x (×1): **to the Inbox** (judge unsure) as Windows 9x (npe): A collective name for the 95/98/ME family rather than a single named version, so the rule is unclear.
+- A3100 (×1): **to the Inbox** (judge unsure) as A3100 (heisenbug): I do not recognise this name as a Windows version and it may be a hardware model.
+- AI (×1): not an answer: A general technology field, not a Windows version.
+- API (×1): not an answer: A programming interface concept, not a Windows version.
+- APPX (×1): not an answer: A Windows app package format, not a Windows version.
+- ARM (×1): not an answer: ARM is a processor architecture, not a Windows version.
+- ARM64 (×1): not an answer: ARM64 is a processor architecture, not a Windows version.
+- ASP (×1): not an answer: ASP is a Microsoft web scripting technology, not a Windows version.
+- ASP.NET (×1): not an answer: ASP.NET is a web framework, not a Windows version.
+- ASP.NET AJAX (×1): not an answer: ASP.NET AJAX is a web library, not a Windows version.
+- Acquisitions (×1): not an answer: Acquisitions is a generic business term, not a Windows version.
+- ActiveSync (×1): not an answer: ActiveSync is a device sync protocol, not a Windows version.
+- AltspaceVR (×1): not an answer: AltspaceVR is a social VR platform, not a Windows version.
+- AppNexus (×1): not an answer: AppNexus is an ad technology company, not a Windows version.
+- Architectures (×1): not an answer: Architectures is a generic term, not a Windows version.
+- Archived (×1): not an answer: Archived is a status word, not a Windows version.
+- Assembly (×1): not an answer: Assembly is a programming language category, not a Windows version.
+- Auckland (×1): not an answer: Auckland is a city in New Zealand, not a Windows version.
+- AutoHotkey (×1): not an answer: AutoHotkey is a scripting tool, not a Windows version.
+- B2G OS (×1): not an answer: B2G OS is a Mozilla mobile OS, not a Windows version.
+- BASIC (×1): not an answer: BASIC is a programming language, not a Windows version.
+- BASIC VB.NET (×1): not an answer: VB.NET is a programming language, not a Windows version.
+- BSP (×1): not an answer: BSP is a board support package term, not a Windows version.
+- Barrelfish (×1): not an answer: Barrelfish is a research OS, not a Windows version.
+- Basic4ppc (×1): not an answer: Basic4ppc is a BASIC IDE for Pocket PC, not a Windows version.
+- BlackBerry (×1): not an answer: BlackBerry is a non-Windows phone platform, not a Windows version.
+- BlackJack (×1): not an answer: BlackJack is a card game, not a Windows version.
+- Bluetooth (×1): not an answer: Bluetooth is a wireless standard, not a Windows version.
+- C# (×1): not an answer: C# is a programming language, not a Windows version.
+- C++ (×1): not an answer: C++ is a programming language, not a Windows version.
+- CE 5.0 (×1): the model's name 'Windows CE 5.0' is already in the bank: Windows CE 5.0 is a released version in the CE line that the accepted list includes.
+- CES 2001 (×1): not an answer: CES 2001 was a trade show, not a Windows version.
+- CMSIS-RTOS2 (×1): not an answer: CMSIS-RTOS2 is an ARM microcontroller RTOS API, not a Windows version.
+- CMSIS-RTOS2 ° (×1): not an answer: CMSIS-RTOS2 is an ARM microcontroller RTOS API, not a Windows version.
+- COM (×1): not an answer: COM is the Component Object Model, a technology and not a Windows version.
+- COMMAND.COM (×1): not an answer: COMMAND.COM is the MS-DOS command interpreter, not a Windows version.
+- CR2032 (×1): not an answer: CR2032 is a coin-cell battery model.
+- CRM V1.0 (×1): not an answer: CRM V1.0 is a customer relationship management product, not a Windows version.
+- Calendar (×1): not an answer: Calendar is an app bundled with Windows, not a Windows version.
+- Campaigns (×1): not an answer: Campaigns is not a Windows version.
+- Cancelled (×1): not an answer: Cancelled is a status word, not a Windows version name.
+- Capability-based (×1): not an answer: Capability-based describes a security model, not a Windows version.
+- Category (×1): not an answer: Category is a generic word, not a Windows version.
+- Cellcore (×1): not an answer: Cellcore is not a Windows version.
+- ChibiOS/RT (×1): not an answer: ChibiOS/RT is an embedded real-time OS, not a Windows version.
+- Chorus/Jazz (×1): not an answer: Chorus and Jazz are non-Windows systems, not a Windows version.
+- ChorusOS (×1): not an answer: ChorusOS is a Unix-like microkernel OS, not a Windows version.
+- ChromeOS (×1): not an answer: ChromeOS is Google's operating system, not a Windows version.
+- Clipchamp (×1): not an answer: Clipchamp is a Microsoft video editor, not a Windows version.
+- Closed-source (×1): not an answer: Closed-source is a licensing category, not a Windows version.
+- CodeGear (×1): not an answer: CodeGear was a Borland developer-tools brand, not a Windows version.
+- Colloquis (×1): not an answer: Colloquis is not a Windows version.
+- Commercial (×1): not an answer: Commercial is a licensing term, not a Windows version.
+- CompactFlash (×1): not an answer: CompactFlash is a memory card format, not a Windows version.
+- Comparison (×1): not an answer: Comparison is a generic word, not a Windows version.
+- Comparison of operating systems (×1): not an answer: A Wikipedia article title about operating systems in general, not a Windows version.
+- Components (×1): not an answer: A generic word for parts of Windows, not a named Windows version.
+- Components Versions History Comparison Criticism (×1): not an answer: Page-section text, not a Windows version.
+- Conferences (×1): not an answer: A generic word, not a Windows version.
+- Connectix (×1): not an answer: A company that made Virtual PC, not a Windows version.
+- Contacts (×1): not an answer: A Windows app or feature name, not a Windows version.
+- Criticism (×1): not an answer: A generic word or page section, not a Windows version.
+- Criticisms of Windows Vista (×1): not an answer: A page title about reception of Vista, not a Windows version.
+- CyanogenMod (×1): not an answer: An Android firmware project, not a Windows version.
+- D9 (×1): not an answer: Not a recognised Windows version name.
+- DCOM (×1): not an answer: A Windows component technology, not a Windows version.
+- DEC (×1): not an answer: Digital Equipment Corporation, a company, not a Windows version.
+- DLL (×1): not an answer: A file format, not a Windows version.
+- DLNA (×1): not an answer: A home media standard, not a Windows version.
+- DNIX (×1): not an answer: DEC's Unix variant, not a Windows version.
+- DNS (×1): not an answer: A network protocol, not a Windows version.
+- DOS (×1): not an answer: MS-DOS is a separate operating system, not a Windows version.
+- DOS/V (×1): not an answer: An IBM Japanese DOS extension, not a Windows version.
+- DRM (×1): not an answer: Digital rights management, not a Windows version.
+- DSOS (×1): not an answer: Not a recognised Windows version name.
+- DX900 (×1): not an answer: Not a recognised Windows version name.
+- Desktops (×1): not an answer: A generic word, not a Windows version.
+- Developer (×1): not an answer: A role or channel word, not a Windows version.
+- Developers (×1): not an answer: A generic word, not a Windows version.
+- Development (×1): not an answer: A generic word, not a Windows version.
+- Development of Windows Vista (×1): not an answer: A descriptive phrase about the Vista development effort, not a named Windows version.
+- DigiTimes (×1): not an answer: A Taiwanese business newspaper, not a Windows version.
+- Digital Equipment Corporation (×1): not an answer: A computer company, not a Windows version.
+- Divisions (×1): not an answer: A generic word with no Windows version meaning.
+- DreamSpark (×1): not an answer: A Microsoft developer-education program, not a Windows version.
+- Dreamcast (×1): not an answer: A Sega games console, not a Windows version.
+- E3 2018 (×1): not an answer: A video game trade show, not a Windows version.
+- EBS 2008 (×1): **to the Inbox** (judge unsure) as EBS 2008 (race): Not recognised as a Windows version; needs reviewer check against where it was found.
+- EKA2 (×1): not an answer: The Symbian OS kernel, not a Windows version.
+- EMUI (×1): not an answer: Huawei's Android user interface layer, not a Windows version.
+- EPOC (×1): not an answer: Psion's operating system, not a Windows version.
+- EROS (×1): not an answer: The Extremely Reliable Operating System research project, not a Windows version.
+- EROS ^° (×1): not an answer: Junk input appended to EROS; not a Windows version.
+- Educational institutions (×1): not an answer: A category of organisation, not a Windows version.
+- Embedded (×1): not an answer: A generic product-line term (Windows Embedded), not a specific named version.
+- Enterprise (×1): not an answer: A Windows edition name, and editions are excluded from the answers.
+- F# (×1): not an answer: A .NET programming language, not a Windows version.
+- FAT (×1): not an answer: A file system, not a Windows version.
+- FAT12 (×1): not an answer: A file system, not a Windows version.
+- FAT16 (×1): not an answer: A file system, not a Windows version.
+- FAT32 (×1): not an answer: A file system, not a Windows version.
+- Farecast (×1): not an answer: A Microsoft travel-price search service, not a Windows version.
+- Features new to Windows 7 (×1): not an answer: A phrase about features, not a named Windows version.
+- Features new to Windows Vista (×1): not an answer: A phrase about features, not a named Windows version.
+- Features new to Windows XP (×1): not an answer: A phrase about features, not a named Windows version.
+- Fire OS (×1): not an answer: Amazon's Android-based OS, not a Microsoft Windows version.
+- Forethought (×1): not an answer: The 1980s company that made PowerPoint's predecessor, not a Windows version.
+- Founders (×1): not an answer: Not a Windows version or project name.
+- Frameworks (×1): not an answer: A generic term; .NET Framework is a component, not a Windows version.
+- FreeRTOS (×1): not an answer: A real-time OS maintained by Amazon, not a Microsoft Windows version.
+- Fundamentals for Legacy PCs (×1): not an answer: An optional Feature on Demand component of Windows 10/11, not a separate version.
+- GAC (×1): not an answer: The .NET Global Assembly Cache, not a Windows version.
+- GB (×1): not an answer: A unit of storage, not a Windows version.
+- GEOS (×1): not an answer: The Geoworks/GEOS operating system, not a Microsoft Windows version.
+- GNU (×1): not an answer: The GNU project, not a Windows version.
+- GSM (×1): not an answer: A mobile phone standard, not a Windows version.
+- GUI (×1): not an answer: A generic interface type, not a Windows version.
+- Gizmondo (×1): not an answer: A handheld game console, not a Windows version.
+- Grandfathered (×1): not an answer: Not a Windows version or project name.
+- GrapheneOS (×1): not an answer: A hardened Android-based OS, not a Microsoft Windows version.
+- Graphical (×1): not an answer: A generic adjective, not a Windows version.
+- GreenButton (×1): not an answer: Not a Windows version or project name.
+- H/PC (×1): **to the Inbox** as H/PC (race): Microsoft's 1996 Handheld PC branding for Windows CE 1.0 devices, part of the CE line.
+- HD (×1): not an answer: A display resolution term, not a Windows version.
+- HD Mini (×1): not an answer: Not a Windows version or project name.
+- HD2 (×1): not an answer: An HTC phone model, not a Windows version.
+- HP 620LX (×1): not an answer: An HP palmtop device, not a Windows version.
+- HPFS (×1): not an answer: The High Performance File System used by OS/2, not a Windows version.
+- HTC (×1): not an answer: A phone manufacturer, not a Windows version.
+- Hardware (×1): not an answer: A generic term for physical computer components, not a Windows version.
+- HarmonyOS (×1): not an answer: Huawei's operating system, not a Microsoft Windows version.
+- Hewlett-Packard (×1): not an answer: A hardware company, not a Windows version.
+- History of operating systems (×1): not an answer: A general topic, not a named Windows version.
+- HoloLens (×1): **to the Inbox** (judge unsure) as HoloLens (race): A Microsoft mixed-reality device whose OS is Windows Holographic, a Windows 10 variant; unclear whether the device name counts.
+- IA-32 (×1): not an answer: An x86 processor architecture, not a Windows version.
+- IA-64 (×1): not an answer: An Itanium processor architecture, not a Windows version.
+- IBM (×1): not an answer: A company, not a Windows version.
+- IBM PC (×1): not an answer: A hardware line, not a Windows version.
+- IE 5.5 (×1): not an answer: A web browser release, not a Windows version.
+- II (×1): not an answer: A bare Roman numeral, not a named Windows version.
+- IIS (×1): not an answer: Internet Information Services, a web server product, not a Windows version.
+- ISO 9660 (×1): not an answer: A CD-ROM file system standard, not a Windows version.
+- IT (×1): not an answer: An abbreviation for information technology, not a Windows version.
+- Infrared (×1): not an answer: A wireless signal technology, not a Windows version.
+- Integrity (×1): not an answer: A generic word; no Windows version has this name.
+- Internet Connection Sharing (×1): not an answer: A networking feature, not a Windows version.
+- JPEG (×1): not an answer: An image file format, not a Windows version.
+- JSTOR (×1): not an answer: An academic journal archive, not a Windows version.
+- Jawbreaker (×1): not an answer: A candy, not a Windows version.
+- Jellyfish.com (×1): not an answer: A website name, not a Windows version.
+- KIN OS (×1): not an answer: Microsoft's discontinued Kin phone OS, not a Windows version.
+- KMDF (×1): not an answer: Kernel-Mode Driver Framework, a driver API, not a Windows version.
+- KS20 (×1): not an answer: No known Windows version uses this name.
+- L2TP (×1): not an answer: A network tunnelling protocol, not a Windows version.
+- L4 (×1): not an answer: A family of microkernels, not a Windows version.
+- LAN (×1): not an answer: A local network type, not a Windows version.
+- LCD (×1): not an answer: A display technology, not a Windows version.
+- LDAP (×1): not an answer: A directory protocol that Windows supports, not a Windows version.
+- LineageOS (×1): not an answer: An Android distribution, not a Microsoft Windows version.
+- LinkExchange (×1): not an answer: Not a Windows version; it is not a Microsoft Windows release.
+- LinkedIn (×1): not an answer: A social network, not a Windows version.
+- List of Microsoft Windows versions (×1): not an answer: A reference page about Windows versions, not a version itself.
+- List of Microsoft codenames (×1): not an answer: A reference page about codenames, not a Windows version.
+- List of features removed in Windows Vista (×1): not an answer: A page listing removed features, not a Windows version.
+- Litigation (×1): not an answer: A legal process, not a Windows version.
+- MAX 4G (×1): not an answer: A mobile broadband product, not a Windows version.
+- MB (×1): not an answer: The megabyte unit, not a Windows version.
+- MICA (×1): not an answer: A Windows 11 window backdrop material, not a version.
+- MIDI (×1): not an answer: A music protocol, not a Windows version.
+- MIPS (×1): not an answer: A processor architecture that Windows NT supported, not a Windows version.
+- MIPS II (×1): not an answer: A MIPS instruction set revision, not a Windows version.
+- MIX (×1): not an answer: Not a Windows version name.
+- MQX (×1): not an answer: An RTOS from Freescale, not a Windows version.
+- MQX ^ (×1): not an answer: A malformed variant of MQX, not a Windows version.
+- MS-DOS (×1): not an answer: A standalone operating system, not a Windows version.
+- MS-DOS 5 (×1): not an answer: An MS-DOS release, not a Windows version.
+- MS-DOS 5.0 (×1): not an answer: An MS-DOS release, not a Windows version.
+- MS-DOS 6 (×1): not an answer: An MS-DOS release, not a Windows version.
+- MS-DOS 7 (×1): not an answer: The DOS core under Windows 95/98/ME, not a Windows version itself.
+- MS-DOS MSX-DOS (×1): not an answer: Mixes MS-DOS with MSX-DOS, which is not a Windows version.
+- MSDN (×1): not an answer: MSDN is Microsoft's developer program and subscription, not a Windows version.
+- MSN (×1): not an answer: MSN is Microsoft's online portal and service, not a Windows version.
+- MSRPC (×1): not an answer: MSRPC is Microsoft's remote procedure call protocol, not a Windows version.
+- MSX-DOS (×1): not an answer: MSX-DOS is a disk operating system for MSX computers, not a Microsoft Windows version.
+- MVPL (×1): **to the Inbox** (judge unsure) as MVPL (heisenbug): I don't recognise MVPL as any Windows version or related name.
+- May 23 (×1): not an answer: May 23 is a calendar date, not a Windows version.
+- Metaswitch (×1): not an answer: Metaswitch is a telecom software company, not a Windows version.
+- Microkernel (×1): not an answer: A microkernel is an OS design concept, not a named Windows version.
+- Microsoft (×1): not an answer: Microsoft is the company, not a Windows version.
+- Microware (×1): not an answer: Microware was a company behind OS-9, not a Windows version.
+- Minix 3 (×1): not an answer: MINIX 3 is a separate Unix-like operating system, not a Windows version.
+- Mobilinux (×1): not an answer: Mobilinux is a Linux-based mobile platform, not a Windows version.
+- Monolithic (×1): not an answer: Monolithic is an OS kernel design term, not a Windows version.
+- MontaVista (×1): not an answer: MontaVista is an embedded Linux company, not a Windows version.
+- MotoMagx (×1): not an answer: MotoMagx is Motorola's Linux-based mobile platform, not a Windows version.
+- Multi-touch (×1): not an answer: Multi-touch is an input technology, not a Windows version.
+- MultiMediaCard (×1): not an answer: MultiMediaCard is a flash memory card standard, not a Windows version.
+- NDIS (×1): not an answer: NDIS is the Network Driver Interface Specification, not a Windows version.
+- NET (×1): not an answer: NET most likely refers to the .NET Framework, which is not a Windows version.
+- NT (×1): the model's name 'Windows NT' is **in the Inbox only: still rejected in play**: Windows NT is a named Microsoft Windows line, which the prompt accepts.
+- NT 3.1 (×1): the model's name 'Windows NT 3.1' is already in the bank: Windows NT 3.1 is the first release of the Windows NT line.
+- NT 3.5 (×1): the model's name 'Windows NT 3.5' is already in the bank: Windows NT 3.5 is a real release in the Windows NT line.
+- NT 3.51 (×1): the model's name 'Windows NT 3.51' is already in the bank: Windows NT 3.51 is a real release in the Windows NT line.
+- NT 4.0 (×1): the model's name 'Windows NT 4.0' is already in the bank: Windows NT 4.0 is a real, widely used release in the Windows NT line.
+- NTFS (×1): not an answer: NTFS is a filesystem, not a Windows version.
+- New Technology File System (×1): not an answer: This is NTFS, a Windows file system, not a Windows version.
+- Nintendo (×1): not an answer: A game company, not a Windows version.
+- OEM (×1): not an answer: A licensing and distribution term, not a Windows version.
+- OOM (×1): not an answer: Out of memory, a runtime condition, not a Windows version.
+- OS (×1): not an answer: A generic term for operating system, not a named Windows version.
+- OS-9 (×1): not an answer: A Microware real-time OS, not a Microsoft Windows version.
+- OS/2 (×1): not an answer: An IBM and Microsoft OS, not a Windows version.
+- OS2000 (×1): not an answer: Not a Microsoft Windows version.
+- OSR2 (×1): not an answer: An OEM service release of Windows 95, which is excluded like service packs.
+- One UI (×1): not an answer: Samsung's Android skin, not a Windows version.
+- OpenComRTOS (×1): not an answer: A real-time OS, not a Windows version.
+- OpenEmbedded (×1): not an answer: A Linux build framework, not a Windows version.
+- OpenHarmony (×1): not an answer: A Huawei-led open OS, not a Windows version.
+- Outlook.com (×1): not an answer: Microsoft's webmail service, not a Windows version.
+- OxygenOS (×1): not an answer: OnePlus's Android-based OS, not a Windows version.
+- PC Card (×1): not an answer: A hardware expansion standard, not a Windows version.
+- PC-98 (×1): not an answer: An NEC PC hardware platform, not a Windows version.
+- PDA (×1): not an answer: A type of handheld device, not a Windows version.
+- PDC (×1): not an answer: Not a Windows version; it is an acronym for conferences and other terms.
+- PDP-11 (×1): not an answer: A DEC minicomputer, not a Windows version.
+- POSIX (×1): not an answer: An IEEE standard for Unix-like systems, not a Windows version.
+- PPTP (×1): not an answer: A VPN tunnelling protocol, not a Windows version.
+- PWS (×1): not an answer: Microsoft Personal Web Server, a server product, not a Windows version.
+- PX5 RTOS (×1): not an answer: A real-time OS, not a Windows version.
+- PX5 RTOS ^ (×1): not an answer: Not a Windows version; the caret is not part of any Windows name.
+- Palm OS (×1): not an answer: Palm OS is a PDA operating system by Palm, not a Microsoft Windows version.
+- Phone 7 (×1): the model's name 'Windows Phone 7' is already in the bank: Windows Phone 7 is a released Microsoft mobile Windows version.
+- Phone 8 (×1): the model's name 'Windows Phone 8' is already in the bank: Windows Phone 8 is a released Microsoft mobile Windows version.
+- PlaceWare (×1): not an answer: PlaceWare was a Microsoft web conferencing product, not a Windows version.
+- PocketIE (×1): not an answer: Pocket Internet Explorer is a browser component, not a Windows version.
+- PowerShell (×1): not an answer: PowerShell is a shell and scripting environment, not a Windows version.
+- Powerset (×1): not an answer: Powerset was a semantic search company acquired by Microsoft, not a Windows version.
+- Privileges (×1): not an answer: Privileges is a generic access-control concept, not a Windows version.
+- Pro 2 (×1): not an answer: This is not a Windows version name; it resembles a hardware or edition label.
+- Pro x64 (×1): not an answer: This is an edition and architecture combination, which the prompt excludes.
+- ProClarity (×1): not an answer: ProClarity was a Microsoft business intelligence product, not a Windows version.
+- Products (×1): not an answer: Products is a generic word, not a Windows version.
+- Professional Developers Conference (×1): not an answer: This was a Microsoft developer event, not a Windows version.
+- Q (×1): not an answer: Q is not a Windows version name.
+- Q# (×1): not an answer: Q# is a quantum programming language, not a Windows version.
+- QNX (×1): not an answer: QNX is a real-time operating system by BlackBerry, not a Microsoft Windows version.
+- QNX ^ (×1): not an answer: This is a malformed input, not a Windows version.
+- QR code (×1): not an answer: A QR code is a barcode format, not a Windows version.
+- QVGA (×1): not an answer: QVGA is a display resolution, not a Windows version.
+- QWERTY (×1): not an answer: QWERTY is a keyboard layout, not a Windows version.
+- RAM (×1): not an answer: RAM is computer memory, not a Windows version.
+- RBAC (×1): not an answer: RBAC is an access-control model, not a Windows version.
+- REAL/32 (×1): **to the Inbox** (judge unsure) as REAL/32 (heisenbug): I do not recognise REAL/32 as a Microsoft Windows version, so it needs reviewer checking.
+- REX OS (×1): not an answer: REX OS is not a Microsoft Windows version as far as I know.
+- REX OS ^ (×1): not an answer: This is a malformed input, not a Windows version.
+- RIOT (×1): not an answer: RIOT is not a Microsoft Windows version.
+- RIOT ^° (×1): not an answer: Symbols added to RIOT do not make it a Windows version.
+- RIOT ° (×1): not an answer: Symbols added to RIOT do not make it a Windows version.
+- RMX (×1): not an answer: RMX is not a Windows version.
+- ROM (×1): not an answer: ROM is a memory type, not a Windows version.
+- RSX-11 (×1): not an answer: RSX-11 is a Digital Equipment Corporation OS, not a Windows version.
+- RT (×1): the model's name 'Windows RT' is already in the bank: Windows RT was a Microsoft Windows 8 variant for ARM devices, released in 2012.
+- RT-11 (×1): not an answer: RT-11 is a Digital Equipment Corporation OS, not a Windows version.
+- RT-Thread (×1): not an answer: RT-Thread is an open-source RTOS, not a Microsoft Windows version.
+- RTAI (×1): not an answer: RTAI is a real-time extension for Linux, not a Windows version.
+- RTAI ° (×1): not an answer: Symbols added to RTAI do not make it a Windows version.
+- RTEMS (×1): not an answer: RTEMS is a real-time operating system, not a Windows version.
+- RTEMS ° (×1): not an answer: Symbols added to RTEMS do not make it a Windows version.
+- Red Dog (×1): not an answer: Red Dog was a Microsoft cloud project codename, not a Windows version.
+- Registry (×1): not an answer: The Windows Registry is a database component, not a Windows version.
+- Research (×1): not an answer: Research is not a Windows version.
+- S30 (×1): not an answer: S30 is a Nokia Series 30 phone platform, not a Windows version.
+- S30+ (×1): not an answer: S30+ is a Nokia phone platform, not a Windows version.
+- S40 (×1): not an answer: S40 is a Nokia Series 40 phone platform, not a Windows version.
+- S60 (×1): not an answer: S60 is a Nokia Symbian phone platform, not a Windows version.
+- S80 (×1): not an answer: S80 is a Nokia Symbian phone platform, not a Windows version.
+- S90 (×1): not an answer: S90 is a Nokia Symbian phone platform, not a Windows version.
+- SH-3 (×1): not an answer: SH-3 is a Hitachi SuperH processor, not a Windows version.
+- SH3 (×1): not an answer: SH3 is a Hitachi SuperH processor, not a Windows version.
+- SHR (×1): not an answer: SHR is not a recognised Windows version.
+- SMP (×1): not an answer: Symmetric multiprocessing is a concept, not a named Windows version.
+- SMS (×1): not an answer: Systems Management Server is a separate Microsoft product, not a Windows version.
+- SQL14 (×1): not an answer: A SQL Server version label, not a Windows version.
+- SQL16 (×1): not an answer: A SQL Server version label, not a Windows version.
+- SQL95 (×1): not an answer: A SQL Server version label, not a Windows version.
+- SQLNT (×1): not an answer: A SQL Server label, not a Windows version.
+- ScreenOS (×1): not an answer: Juniper firmware, not a Windows version.
+- Scroogled (×1): not an answer: A Microsoft anti-Google advertising campaign, not a Windows version.
+- Server 2008 R2 Home Server 2011 (×1): not an answer: A garbled merge of Windows Server 2008 R2 and Windows Home Server 2011, not a single version name.
+- Services (×1): not an answer: Windows services are a feature, not a Windows version.
+- Silverlight (×1): not an answer: A browser plugin, not a Windows version.
+- Simplygon (×1): not an answer: 3D mesh-simplification middleware, not a Windows version.
+- Singularity (×1): not an answer: A Microsoft Research experimental OS, not a Windows version.
+- Smartflip (×1): **to the Inbox** (judge unsure) as Smartflip (heisenbug): I do not recognise this as a Windows version or a known Windows project.
+- Smartphone (×1): the model's name 'Windows Smartphone' is already in the bank: Windows Smartphone was a named Windows Mobile-line release (Smartphone 2002/2003).
+- Software (×1): not an answer: A generic word, not a named Windows version.
+- Source-available (×1): not an answer: A licensing term, not a Windows version.
+- Specialized (×1): not an answer: A generic word, not a named Windows version.
+- Supported (×1): not an answer: A generic word about support status, not a Windows version.
+- SwiftKey (×1): not an answer: A keyboard app, not a Windows version.
+- T-Kernel (×1): not an answer: A Japanese real-time OS, not a Windows version.
+- T-License (×1): not an answer: A T-Engine licensing term, not a Windows version.
+- TCP/IP (×1): not an answer: A network protocol suite, not a Windows version.
+- TFLOPS (×1): not an answer: A performance unit, not a Windows version.
+- TG01 (×1): **to the Inbox** (judge unsure) as TG01 (heisenbug): I do not recognise this as a Windows version or a known Windows project.
+- THEOS (×1): not an answer: THEOS is a Unix-like operating system, not a Windows version.
+- TI-RTOS (×1): not an answer: TI-RTOS is a Texas Instruments embedded real-time OS, not a Windows version.
+- TI-RTOS ^° (×1): not an answer: This is stray symbols appended to a non-Windows OS name, not a Windows version.
+- TLS 1.0 (×1): not an answer: TLS 1.0 is a cryptographic protocol version, not a Windows version.
+- TPM 2.0 (×1): not an answer: TPM 2.0 is a hardware security chip standard, not a Windows version.
+- TRON (×1): not an answer: TRON is a Japanese real-time OS project, not a Windows version.
+- TakeLessons (×1): not an answer: TakeLessons is an online tutoring marketplace, not a Windows version.
+- Telecommunication (×1): not an answer: Telecommunication is a general term, not a Windows version.
+- Touch 2 (×1): not an answer: Touch 2 is not a named Windows release.
+- Transact-SQL (×1): not an answer: Transact-SQL is Microsoft's SQL dialect, not a Windows version.
+- Translator (×1): not an answer: Translator is a generic term or app, not a Windows version.
+- TrueType (×1): not an answer: TrueType is a font format, not a Windows version.
+- Twenty Years of Windows (×1): not an answer: This is an anniversary phrase, not a released Windows version.
+- TyTN II (×1): not an answer: TyTN II is an HTC phone model, not a Windows version.
+- TypeScript (×1): not an answer: TypeScript is a programming language, not a Windows version.
+- UDF (×1): not an answer: UDF is a file system format or acronym, not a Windows version.
+- UEFI (×1): not an answer: UEFI is a firmware interface specification, not a Windows version.
+- UI (×1): not an answer: UI is a generic term, not a Windows version.
+- UIQ (×1): not an answer: UIQ was a Symbian smartphone UI, not a Windows version.
+- UNOS (×1): not an answer: UNOS is a Unix-like OS, not a Windows version.
+- USB (×1): not an answer: USB is a hardware bus standard, not a Windows version.
+- USB 3.0 (×1): not an answer: USB 3.0 is a hardware bus standard, not a Windows version.
+- USER32 (×1): not an answer: USER32 is a Windows system DLL, not a Windows version.
+- UTF-8 (×1): not an answer: UTF-8 is a character encoding, not a Windows version.
+- UniProton (×1): not an answer: UniProton is a real-time OS, not a Windows version.
+- United States v. Microsoft (×1): not an answer: A 1998 US antitrust case against Microsoft, not a Windows version.
+- Universal Windows Platform (×1): not an answer: An application platform in Windows, not a named Windows version.
+- Universal Windows Platform apps (×1): not an answer: Apps built on UWP, not a Windows version.
+- Unix-like (×1): not an answer: A family of operating systems, not a Windows version.
+- Unsupported (×1): not an answer: A status word, not a Windows version.
+- VAX (×1): not an answer: A Digital Equipment Corporation computer architecture, not a Windows version.
+- VAX/VMS (×1): not an answer: A DEC operating system, not a Windows version.
+- VAXELN (×1): not an answer: A DEC real-time operating system, not a Windows version.
+- VB.NET (×1): not an answer: A programming language, not a Windows version.
+- VBA (×1): not an answer: Visual Basic for Applications, a programming language, not a Windows version.
+- VBScript (×1): not an answer: A scripting language, not a Windows version.
+- VGA (×1): not an answer: A display standard, not a Windows version.
+- VRTX (×1): not an answer: A real-time operating system, not a Windows version.
+- VRTX ^ (×1): not an answer: Not a recognisable name; a stray symbol appended to VRTX, not a Windows version.
+- Version comparison Vista and XP (×1): not an answer: A comparison of two versions, not a single Windows version name.
+- Versions (×1): not an answer: A generic word, not a Windows version.
+- VoloMetrix (×1): not an answer: A software company or product name, not a Windows version.
+- WAP (×1): not an answer: Wireless Application Protocol, not a Windows version.
+- WDDM (×1): not an answer: Windows Display Driver Model, a driver architecture, not a Windows version.
+- WDM (×1): not an answer: Windows Driver Model, a driver architecture, not a Windows version.
+- WSUS (×1): not an answer: Windows Server Update Services, a server role, not a Windows version.
+- Wear OS (×1): not an answer: Google's wearable operating system, not a Microsoft Windows version.
+- Windows 10 version history (×1): not an answer: A documentation topic about Windows 10 releases, not a version name.
+- Windows 11 version history (×1): not an answer: A documentation topic about Windows 11 releases, not a version name.
+- Windows 2000 Advanced Server (×1): not an answer: A real edition of Windows 2000, and editions are not separate answers.
+- Windows 2000 Datacenter Server (×1): not an answer: This is an edition of Windows 2000, and editions are not separate answers.
+- Windows Display Driver Model (×1): not an answer: WDDM is a driver architecture, not a Windows version.
+- Windows NT 4.0 Terminal Server (×1): not an answer: This is an edition (Terminal Server Edition) of Windows NT 4.0, not a separate version.
+- Windows Server 2008 Datacenter (×1): not an answer: This is an edition of Windows Server 2008, not a separate version.
+- Windows Server 2008 Enterprise (×1): not an answer: This is an edition of Windows Server 2008, not a separate version.
+- Windows Server 2008 Standard (×1): not an answer: This is an edition of Windows Server 2008, not a separate version.
+- Windows Server 2008 for Itanium-based Systems (×1): not an answer: This is an edition of Windows Server 2008, not a separate version.
+- Windows Server Essentials (×1): not an answer: This is a Windows Server edition/SKU, not a separate version.
+- Windows Storage Server 2008 (×1): **to the Inbox** as Windows Storage Server 2008 (race): A distinct Microsoft Windows Server 2008-based release for storage appliances, named as its own product.
+- Windows Subsystem for Linux (×1): not an answer: WSL is a feature of Windows, not a Windows version.
+- Windows XP 64-bit Edition (×1): not an answer: This is an edition of Windows XP, not a separate version.
+- Windows XP Media Center Edition (×1): not an answer: This is an edition of Windows XP, not a separate version.
+- Windows XP Professional x64 Edition (×1): not an answer: This is an edition of Windows XP, not a separate version.
+- Windows XP Service Pack 2 (×1): not an answer: A service pack, which is not a separate answer.
+- Windows XP Starter Edition (×1): not an answer: This is an edition of Windows XP, not a separate version.
+- Windows XP Tablet PC Edition (×1): not an answer: This is an edition of Windows XP, not a separate version.
+- Workstation (×1): not an answer: A generic word that does not name a Windows version.
+- XAML (×1): not an answer: XAML is a markup language, not a Windows version.
+- XGA (×1): not an answer: XGA is a display resolution standard, not a Windows version.
+- XNA (×1): not an answer: XNA is a game framework, not a Windows version.
+- XNU (×1): not an answer: XNU is the macOS kernel, not a Windows version.
+- XP (×1): the model's name 'Windows XP' is already in the bank: Common shorthand for Windows XP, a released Microsoft Windows version.
+- Xbox OS (×1): not an answer: This is the Xbox console system software, not a Microsoft Windows version.
+- Z-DOS (×1): not an answer: Z-DOS was Zenith's DOS, not a Microsoft Windows version.
+- Zune HD (×1): not an answer: This is a Microsoft media player device, not a Windows version.
+- ^K (×1): not an answer: A caret-K string is a keyboard shortcut notation, not a Windows version.
+- ^KN (×1): not an answer: A caret-KN string is a keyboard shortcut notation, not a Windows version.
+- ^N (×1): not an answer: A caret-N string is a keyboard shortcut notation, not a Windows version.
+- ^x64 (×1): not an answer: This is a caret-prefixed architecture label, not a Windows version name.
+- _NSAKEY (×1): not an answer: This is a conspiracy-theory symbol name, not a released or cancelled Windows version.
+- aQuantive (×1): not an answer: aQuantive was an advertising company Microsoft acquired, not a Windows version.
+- acquisition (×1): not an answer: This is a generic business term, not a Windows version.
+- adaptation kit upgrades (×1): not an answer: This is a generic phrase, not a named Windows version.
+- add-on (×1): not an answer: This is a generic term for an extension, not a Windows version.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia maintenance template text, not a Windows version.
+- antitrust case in the United States (×1): not an answer: This refers to a legal case, not a Windows version.
+- application programming interface (×1): not an answer: This is a generic concept, not a named Windows version.
+- application software (×1): not an answer: This is a generic software category, not a Windows version.
+- apps (×1): not an answer: This is a generic term for applications, not a Windows version.
+- architecture (×1): not an answer: This is a generic term, not a Windows version.
+- artificial intelligence character (×1): not an answer: This is a generic phrase, not a Windows version.
+- back end (×1): not an answer: This is a generic software term, not a Windows version.
+- better source needed (×1): not an answer: This is Wikipedia maintenance template text, not a Windows version.
+- binary compatible (×1): not an answer: This is a generic compatibility term, not a Windows version.
+- binutils (×1): not an answer: Binutils is a GNU toolset, not a Windows version.
+- bitmap (×1): not an answer: This is a generic image format term, not a Windows version.
+- board support package (×1): not an answer: This is a generic embedded-software term, not a Windows version.
+- books (×1): not an answer: This is a generic word, not a Windows version.
+- boot image (×1): not an answer: This is a generic term for a boot file, not a Windows version.
+- booting (×1): not an answer: This is a generic action, not a Windows version.
+- bridgeOS (×1): not an answer: bridgeOS is Apple's firmware OS for T1/T2 chips, not a Microsoft Windows version.
+- buttons (×1): not an answer: Buttons are a UI control, not a Windows version.
+- capacitive sensing (×1): not an answer: Capacitive sensing is an input-detection technique, not a Windows version.
+- cell phone (×1): not an answer: A cell phone is a device, not a Windows version.
+- chemical element (×1): not an answer: A chemical element is a chemistry concept, not a Windows version.
+- chemical elements (×1): not an answer: Chemical elements are chemistry entities, not a Windows version.
+- citation needed (×1): not an answer: This is Wikipedia page text, not a Windows version.
+- cite (×1): not an answer: Cite is a verb or citation term, not a Windows version.
+- clarification needed (×1): not an answer: This is page text, not a Windows version.
+- cloud computing (×1): not an answer: Cloud computing is a general concept, not a Windows version.
+- cloud service (×1): not an answer: A cloud service is a general category, not a Windows version.
+- cloud services (×1): not an answer: Cloud services is a general category, not a Windows version.
+- clustering (×1): not an answer: A general computing concept (grouping data), not a Windows version.
+- cmd.exe (×1): not an answer: The Windows command interpreter program, not a Windows version.
+- code name (×1): not an answer: A generic term for internal project names, not a specific Windows version.
+- code page (×1): not an answer: A character encoding table concept, not a Windows version.
+- codenames (×1): not an answer: A generic plural term for internal project names, not a specific Windows version.
+- commercial (×1): not an answer: A generic adjective, not a named Windows version.
+- computer terminal (×1): not an answer: A hardware or software interface concept, not a Windows version.
+- computer viruses (×1): not an answer: Malicious software in general, not a Windows version.
+- condensing (×1): not an answer: An ordinary word with no Windows version meaning.
+- control panel (×1): not an answer: A Windows settings component, not a Windows version.
+- controls (×1): not an answer: A generic UI term, not a Windows version.
+- criticism (×1): not an answer: An ordinary word, not a Windows version.
+- cross compiler (×1): not an answer: A compiler development tool concept, not a Windows version.
+- data synchronization (×1): not an answer: A generic computing concept, not a Windows version.
+- date (×1): not an answer: A generic word, not a Windows version.
+- debug (×1): not an answer: A generic programming term, not a Windows version.
+- deprecated (×1): not an answer: A generic programming term, not a Windows version.
+- design language (×1): not an answer: Microsoft's design system (Fluent), not a Windows version.
+- desktop (×1): not an answer: A generic term, not a named Windows version.
+- desktop computers (×1): not an answer: A generic category of hardware, not a Windows version.
+- desktop counterpart (×1): not an answer: A generic phrase, not a Windows version.
+- develop software (×1): not an answer: A generic activity, not a Windows version.
+- developed (×1): not an answer: A generic word, not a Windows version.
+- device drivers (×1): not an answer: A generic software category, not a Windows version.
+- dialogs (×1): not an answer: A generic UI element, not a Windows version.
+- digital media (×1): not an answer: A generic category, not a Windows version.
+- discuss (×1): not an answer: A generic word, not a Windows version.
+- disk storage (×1): not an answer: A generic hardware concept, not a Windows version.
+- display resolution (×1): not an answer: A generic display term, not a Windows version.
+- dubious (×1): not an answer: A generic word, not a Windows version.
+- eCos ° (×1): not an answer: eCos is an unrelated real-time OS, not a Windows version.
+- embedded (×1): not an answer: A generic term; 'Windows Embedded' is a product line, not a named version.
+- embedded systems (×1): not an answer: A generic category of computing, not a Windows version.
+- emoji (×1): not an answer: A generic character set, not a Windows version.
+- emulation (×1): not an answer: A generic technique, not a Windows version.
+- emulator (×1): not an answer: A generic software type, not a Windows version.
+- features (×1): not an answer: A generic word, not a Windows version.
+- fictional material (×1): not an answer: Not a computing term or Windows version.
+- file system (×1): not an answer: A generic storage concept, not a Windows version.
+- file systems (×1): not an answer: A generic storage concept, not a Windows version.
+- firewall (×1): not an answer: A network security component, not a Windows version.
+- form factors (×1): not an answer: A hardware design category, not a Windows version.
+- front end (×1): not an answer: A generic software term, not a Windows version.
+- gigabytes (×1): not an answer: A unit of data size, not a Windows version.
+- graphical shells (×1): not an answer: A generic category of UI software, not a Windows version.
+- graphical user interface (×1): not an answer: A general concept, not a Windows version.
+- graphical user interfaces (×1): not an answer: A general concept, not a Windows version.
+- heads (×1): not an answer: A non-answer word, not a Windows version.
+- human interface device (×1): not an answer: A hardware class, not a Windows version.
+- hybrid drives (×1): not an answer: A storage hardware type, not a Windows version.
+- hybrid kernel (×1): not an answer: An OS kernel design, not a Windows version.
+- hydra (×1): not an answer: A password-cracking tool or mythological creature, not a Windows version.
+- i486 (×1): not an answer: An Intel CPU, not a Windows version.
+- i600 (×1): not an answer: Not a Windows version or a known Microsoft product name.
+- i780 (×1): not an answer: Not a Windows version or a known Microsoft product name.
+- improve it (×1): not an answer: Wiki page text, not a Windows version.
+- improve this article (×1): not an answer: Wiki page text, not a Windows version.
+- improve this section (×1): not an answer: Wiki page text, not a Windows version.
+- inline citations (×1): not an answer: A wiki editing concept, not a Windows version.
+- integrated development environment (×1): not an answer: A generic software tool category, not a Windows version.
+- integrated development environments (×1): not an answer: A generic software tool category, not a Windows version.
+- intelligent personal assistant (×1): not an answer: A generic software category, not a Windows version.
+- interactive whiteboard (×1): not an answer: A hardware device, not a Windows version.
+- island (×1): not an answer: No Windows version is named Island; the word is not a product name.
+- iterations (×1): not an answer: A generic programming term, not a Windows version.
+- kernel (×1): not an answer: A generic OS component, not a named Windows version.
+- keyboard (×1): not an answer: A hardware device, not a Windows version.
+- kits (×1): not an answer: Windows Kits is an SDK package, not a Windows version.
+- landscape (×1): not an answer: A generic word, not a Windows version.
+- malicious software (×1): not an answer: A generic category of malware, not a Windows version.
+- managed code (×1): not an answer: A .NET programming concept, not a Windows version.
+- management (×1): not an answer: A generic word, not a Windows version.
+- media player (×1): not an answer: Windows Media Player is an application, not a Windows version.
+- megabyte (×1): not an answer: A unit of data, not a Windows version.
+- megabytes (×1): not an answer: A unit of data, not a Windows version.
+- memory (×1): not an answer: A generic hardware term, not a Windows version.
+- memory protection (×1): not an answer: A generic OS concept, not a Windows version.
+- microkernel (×1): not an answer: A kernel architecture style; Windows NT is not a named version under this term.
+- microprocessor (×1): not an answer: A hardware component, not a Windows version.
+- mobile (×1): the model's name 'Windows Mobile' is already in the bank: Windows Mobile is a real, named Microsoft mobile line, which the answer rules accept.
+- mobile apps (×1): not an answer: A generic category of software, not a Windows version.
+- mobile operating system (×1): not an answer: A generic category; it does not name a specific Windows version.
+- mobile/portable (×1): not an answer: A descriptive phrase, not a named Windows version.
+- monadology (×1): not an answer: A Leibniz philosophical work, unrelated to Windows.
+- monolithic (×1): not an answer: A generic kernel architecture term, not a Windows version.
+- monster (×1): not an answer: A generic word, not a Windows version.
+- more citations (×1): not an answer: Page text or a joke, not a Windows version.
+- mouse (×1): not an answer: A hardware device, not a Windows version.
+- msdn .microsoft .com /embedded (×1): not an answer: A web address for Microsoft's embedded documentation, not a Windows version.
+- multi-core (×1): not an answer: A hardware term for processors with several cores, not a Windows version.
+- multitask (×1): not an answer: A general computing concept, not a Windows version.
+- multitasking (×1): not an answer: A general computing concept, not a Windows version.
+- mythological (×1): not an answer: An adjective unrelated to Windows versions.
+- network address translation (×1): not an answer: A networking technique, not a Windows version.
+- network file systems (×1): not an answer: A general category of file-sharing systems, not a Windows version.
+- network-attached storage (×1): not an answer: A storage category, not a Windows version.
+- newlib (×1): not an answer: A C library for embedded systems, not a Windows version.
+- news (×1): not an answer: A generic word, not a Windows version.
+- newspapers (×1): not an answer: Not a Windows version.
+- notepad (×1): not an answer: A bundled Windows text editor, not a Windows version.
+- npm (×1): not an answer: The Node.js package manager, not a Windows version.
+- object-oriented (×1): not an answer: A programming paradigm, not a Windows version.
+- office suite (×1): not an answer: A category of productivity software, not a Windows version.
+- operating environment (×1): not an answer: A generic term, not a named Windows version.
+- operating system (×1): not an answer: A generic category, not a named Windows version.
+- optical disc drives (×1): not an answer: A hardware category, not a Windows version.
+- original equipment manufacturers (×1): not an answer: A business term, not a Windows version.
+- original research (×1): not an answer: A general term, not a Windows version.
+- persistence (×1): not an answer: A general computing concept, not a Windows version.
+- personal computers (×1): not an answer: A hardware category, not a Windows version.
+- personal digital assistant (×1): not an answer: A device category, not a named Windows version.
+- personal digital assistants (×1): not an answer: A device category, not a named Windows version.
+- personal information manager (×1): not an answer: A software category, not a Windows version.
+- physical memory (×1): not an answer: A hardware and memory concept, not a Windows version.
+- plug and play (×1): not an answer: A device-configuration feature, not a Windows version.
+- portable media players (×1): not an answer: A device category, not a Windows version.
+- portrait (×1): not an answer: A page orientation, not a Windows version.
+- preemptive multitasking (×1): not an answer: A scheduling concept, not a Windows version.
+- present (×1): not an answer: An ordinary word, not a Windows version.
+- priority inheritance (×1): not an answer: A synchronization concept, not a Windows version.
+- priority inversion (×1): not an answer: A scheduling problem, not a Windows version.
+- product activation (×1): not an answer: A licensing mechanism, not a Windows version.
+- programming language (×1): not an answer: A general category, not a Windows version.
+- programming tool (×1): not an answer: A general category, not a Windows version.
+- proprietary software (×1): not an answer: A licensing category, not a Windows version.
+- protected mode (×1): not an answer: A CPU operating mode, not a Windows version.
+- protocol (×1): not an answer: A general networking term, not a Windows version.
+- rapid application development (×1): not an answer: A development methodology, not a Windows version.
+- real mode (×1): not an answer: A CPU operating mode, not a Windows version.
+- real-mode (×1): not an answer: A CPU operating mode, not a Windows version.
+- real-time operating system (×1): not an answer: A general category of OS, not a named Windows version.
+- relate (×1): not an answer: An ordinary verb, not a Windows version.
+- relational databases (×1): not an answer: A software category, not a Windows version.
+- removed (×1): not an answer: An ordinary word, not a Windows version.
+- resistive touchscreens (×1): not an answer: A hardware type, not a Windows version.
+- runtime library (×1): not an answer: A software component, not a Windows version.
+- scholar (×1): not an answer: An ordinary word, not a Windows version.
+- scope creep (×1): not an answer: A project-management term, not a Windows version.
+- screen resolutions (×1): not an answer: A display setting, not a Windows version.
+- script (×1): not an answer: A generic term, not a Windows version.
+- seL4 ^° (×1): not an answer: seL4 is a microkernel, not a Windows version.
+- security (×1): not an answer: A generic concept, not a Windows version.
+- semi-structured (×1): not an answer: A data-modelling term, not a Windows version.
+- server-side code (×1): not an answer: A generic programming term, not a Windows version.
+- shell (×1): not an answer: A generic term for a command interpreter, not a named Windows version.
+- six editions (×1): not an answer: Editions are explicitly excluded as answers.
+- slipstreamed (×1): not an answer: A process for integrating updates, not a Windows version.
+- smart displays (×1): not an answer: A hardware category, not a Windows version.
+- smartphone (×1): not an answer: A device type, not a Windows version.
+- smartphones (×1): not an answer: A device type, not a Windows version.
+- software assurance (×1): not an answer: A Microsoft licensing program, not a Windows version.
+- software development kit (×1): not an answer: A generic developer tool category, not a Windows version.
+- software development kits (×1): not an answer: A generic developer tool category, not a Windows version.
+- software product life cycle (×1): not an answer: A generic process concept, not a Windows version.
+- sound card (×1): not an answer: A hardware component, not a Windows version.
+- sources (×1): not an answer: A generic term, not a Windows version.
+- spell checker (×1): not an answer: A software feature, not a Windows version.
+- streaming (×1): not an answer: A generic concept, not a Windows version.
+- structured (×1): not an answer: A generic adjective, not a Windows version.
+- stylus (×1): not an answer: A pen input device, not a Windows version.
+- subheadings (×1): not an answer: A document structure term, not a Windows version.
+- synthesis (×1): not an answer: A generic term, not a Windows version.
+- talk page (×1): not an answer: A wiki page type, not a Windows version.
+- taskbar (×1): not an answer: A Windows UI component, not a version.
+- tasks (×1): not an answer: A generic word, not a Windows version.
+- thin-client (×1): **to the Inbox** (judge unsure) as thin-client (race): Generic term; it could refer to Windows Thin PC, a Windows 7 embedded release, so a reviewer should check.
+- third-party developers (×1): not an answer: Not a Windows version.
+- thread (×1): not an answer: A programming concept, not a Windows version.
+- thunking (×1): not an answer: A technique for calling between 16-bit and 32-bit code, not a version.
+- too long (×1): not an answer: Not a name.
+- tool (×1): not an answer: A generic word, not a Windows version.
+- touchscreen (×1): not an answer: A hardware input device, not a version.
+- touchscreens (×1): not an answer: A hardware input device, not a version.
+- type safety (×1): not an answer: A programming language concept, not a version.
+- typography (×1): not an answer: A design field, not a Windows version.
+- unstructured data (×1): not an answer: A data concept, not a version.
+- user interfaces (×1): not an answer: A generic concept, not a version.
+- verifiably mention (×1): not an answer: Not a name; looks like page text.
+- verifying (×1): not an answer: A generic word, not a version.
+- version 7.0 (×1): not an answer: A bare version number, not a named Windows version; Windows 7 is named differently.
+- virtual 8086 mode (×1): not an answer: A CPU operating mode, not a Windows version.
+- virtual machine monitor (×1): not an answer: A hypervisor concept, not a Windows version.
+- virtual memory (×1): not an answer: An OS memory concept, not a version.
+- virtual private networking (×1): not an answer: A networking concept, not a version.
+- web (×1): not an answer: Too generic; not a Windows version.
+- web browser (×1): not an answer: A software category, not a Windows version.
+- web browser project (×1): not an answer: Not a named Windows version.
+- web services (×1): not an answer: A technology category, not a Windows version.
+- who? (×1): not an answer: A question, not a Windows version.
+- windowing system (×1): not an answer: A generic category of software, not a named Windows release.
+- word count (×1): not an answer: A text-counting concept, not a Windows version.
+- word processor (×1): not an answer: A generic category of application, not a Windows version.
+- www .microsoft .com /windowsmobile /default .mspx (×1): not an answer: A URL, which is page text rather than a Windows version.
+- x64 (×1): not an answer: A processor architecture, not a Windows version.
+- x86 (×1): not an answer: A processor architecture, not a Windows version.
+- x86-16 (×1): not an answer: A processor architecture label, not a Windows version.
+- x86-64 (×1): not an answer: A processor architecture, not a Windows version.
+- µ-velOSity (×1): not an answer: A pun on 'velocity' and 'OS', not a Windows version.
+- Ångström (×1): not an answer: A unit of length, not a Windows version.

@@ -1,0 +1,68 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## string-similarity-measure · Name a string similarity measure
+- Action · ×1
+- Aho–Corasick · ×1
+- BLAST · ×1
+- DAFSA · ×1
+- Encoding issues · ×1
+- FM-index · ×1
+- JavaScript · ×1
+- Method name · ×1
+- Name · ×1
+- Object · ×1
+- Other · ×1
+- Package · ×1
+- Parsing · ×1
+- Rope · ×1
+- Scala · ×1
+- Search · ×1
+- Sorting · ×1
+- String · ×1
+- Strings · ×1
+- TFIDF · ×1
+- Tree · ×1
+- Trie · ×1
+- Use · ×1
+- Van der Loo · ×1
+- approximate string matching · ×1
+- computer science · ×1
+- data deduplication · ×1
+- data integration · ×1
+- data mining · ×1
+- database · ×1
+- distance · ×1
+- edit distance · ×1
+- fingerprint analysis · ×1
+- fraud detection · ×1
+- fuzzy string searching · ×1
+- image analysis · ×1
+- incremental search · ×1
+- information integration · ×1
+- knowledge integration · ×1
+- m is the number of matching characters ; · ×1
+- machine learning · ×1
+- malware detection · ×1
+- mathematics · ×1
+- metric · ×1
+- ontology merging · ×1
+- org.apache.commons.text · ×1
+- org.apache.commons.text.similarity · ×1
+- phonetic · ×1
+- plagiarism detection · ×1
+- printable_ascii · ×1
+- seq_amatch · ×1
+- seq_dist · ×1
+- seq_distmatrix · ×1
+- similarity · ×1
+- sitt e n → sitt i n · ×1
+- sittin → sittin g · ×1
+- string matching · ×1
+- stringdist · ×1
+- stringdist-encoding · ×1
+- stringdist-metrics {stringdist} · ×1
+- stringdistmatrix · ×1
+- text strings · ×1
+- token · ×1
+- triangle inequality · ×1
+

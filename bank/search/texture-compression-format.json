@@ -8,7 +8,7 @@
  "S3TC": "S3TC S3 texture compression",
  "PVRTC": "PVRTC PowerVR texture compression",
  "Basis Universal": "Basis Universal supercompressed texture format",
- "Morton-ordered block schemes": "Morton-ordered block texture compression schemes",
+ "DXT5 YCoCg": "DXT5 YCoCg texture compression format",
  "S2TC": "S2TC texture compression format",
  "BasisLZ": "BasisLZ texture compression format",
  "RGB9E5": "RGB9E5 shared exponent texture format",
@@ -35,5 +35,6 @@
  "DXT4": "DXT4 S3 texture compression format",
  "DXN": "DXN texture compression format",
  "CMPR": "CMPR Nintendo GameCube texture format",
+ "Morton-ordered block schemes": "Morton-ordered block texture compression schemes",
  "FXT1": "FXT1 3dfx texture compression format"
 }

@@ -1,0 +1,75 @@
+# Missed-guess triage: cms.md (2026-12-07)
+
+## cms · Name a CMS or website builder
+
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: Alphabet sequence, not a CMS.
+- AndreaBreanna (×1): not an answer: Appears to be a personal name, not a CMS.
+- AntoinefromPimcore (×1): not an answer: Person-style name referencing a user, not a CMS product.
+- Archives (×1): not an answer: Generic word or page text, not a CMS.
+- BLOX CMS (×1): **to the Inbox** (judge unsure) as Blox CMS (race): Possibly a real standalone CMS called Blox CMS, but I cannot confirm it.
+- Computhink (×1): not an answer: Company name, not a named CMS product.
+- Computing (×1): not an answer: Generic word, not a CMS.
+- Content management system (×1): not an answer: Generic category, not a named product.
+- CorporateM (×1): not an answer: Username, not a CMS.
+- DB2 (×1): not an answer: Database, not a CMS.
+- GNU LGPL (×1): not an answer: Software licence, not a CMS.
+- Greenman (×1): not an answer: Username or personal name, not a CMS.
+- Haides.di (×1): not an answer: Not a recognisable CMS name.
+- IBM Db2 (×1): not an answer: Database, not a CMS.
+- IBM FileNet Content Management (×1): **to the Inbox** as IBM FileNet Content Manager (race): Named enterprise content management product from IBM.
+- Jackmcbarn (×1): not an answer: Username, not a CMS.
+- List of content management frameworks (×1): not an answer: Page text, not a CMS.
+- List of content management systems (×1): not an answer: Page text, not a CMS.
+- List of web content management systems (×1): not an answer: Page text, not a CMS.
+- MSSQL (×1): not an answer: Database server, not a CMS.
+- NearlyFreeSpeech (×1): not an answer: Hosting service, which is excluded.
+- PHP (×1): not an answer: Programming language, not a CMS.
+- Pimcore GitHub repository (×1): not an answer: Repository reference, not a product name.
+- PostgreSQL (×1): not an answer: Database, not a CMS.
+- ShalokShalom (×1): not an answer: Username, not a CMS.
+- Shaoshiva (×1): **to the Inbox** (judge unsure) as Shaoshiva (heisenbug): I don't recognise this as a named CMS or website builder, so it goes to review.
+- Software (×1): not an answer: A generic word, not a named CMS or website builder.
+- Template:Editnotices/Page/List of content management systems (×1): not an answer: Wiki template page text, not a product name.
+- Template:October (×1): not an answer: Wiki template page title, not a product name.
+- User:AntoinefromPimcore (×1): not an answer: A wiki user page, not a CMS name.
+- Uziel302 (×1): not an answer: A username, not a CMS name.
+- WP:COIRESPONSE (×1): not an answer: A Wikipedia shortcut, not a CMS name.
+- WP:PAID (×1): not an answer: A Wikipedia shortcut, not a CMS name.
+- WikiProjects (×1): not an answer: Wikipedia groups, not a CMS.
+- category (×1): not an answer: A generic term, not a named CMS.
+- computers (×1): not an answer: A generic term, not a named CMS.
+- computing (×1): not an answer: A generic term, not a named CMS.
+- conflict of interest (×1): not an answer: A Wikipedia policy term, not a CMS.
+- content assessment (×1): not an answer: A generic phrase, not a CMS.
+- content management frameworks (×1): not an answer: A generic category of software, not a named CMS.
+- content management system (×1): not an answer: The generic category itself, not a named product.
+- contribs (×1): not an answer: Wiki jargon for contributions, not a CMS.
+- digital asset management systems (×1): not an answer: A generic category, not a named CMS.
+- edit request (×1): not an answer: Wiki jargon, not a CMS.
+- editnotice (×1): not an answer: Wiki jargon, not a CMS.
+- factual accuracy (×1): not an answer: A generic phrase, not a CMS.
+- http://livestreetcms.com/ (×1): **to the Inbox** as LiveStreet CMS (race): LiveStreet is a real PHP content management and social blog engine.
+- http://www.ilch.de/ (×1): **to the Inbox** as ILCH CMS (heisenbug): ILCH is a real German open-source CMS.
+- http://www.novius-os.org/en/ (×1): the model's name 'Novius OS' is already in the bank: Novius OS is a real open-source PHP CMS and application framework.
+- http://zotonic.com/docs/0.9/dev/releasenotes/rel_0.9.4.html (×1): the model's name 'Zotonic' is already in the bank: Zotonic is a real Erlang-based CMS, documented at its project site.
+- https://en.wikipedia.org/wiki/TYPO3#Neos (×1): **to the Inbox** as Neos (race): Neos CMS is a real, named content management system, linked here via its Wikipedia section.
+- https://github.com/livestreet/livestreet (×1): **to the Inbox** as LiveStreet (race): LiveStreet is a real, named open-source PHP social network and blog engine, identified by its GitHub repository.
+- https://www.neos.io/ (×1): the model's name 'Neos' is **in the Inbox only: still rejected in play**: Neos CMS is a real, named content management system, identified by its official website.
+- information technology (×1): not an answer: A general field of study, not a named CMS or website builder.
+- merged (×1): not an answer: A generic word and page-text fragment, not a named CMS.
+- mod perl (×1): not an answer: An Apache web server module for Perl, not a CMS or website builder.
+- open-source software (×1): not an answer: A general category, not a named CMS.
+- project page (×1): not an answer: A generic term for a web page, not a named CMS.
+- project's importance scale (×1): not an answer: Wikipedia page text, not a named CMS.
+- proprietary software (×1): not an answer: A general category, not a named CMS.
+- provide attribution (×1): not an answer: Wikipedia page text, not a named CMS.
+- servers (×1): not an answer: A generic term, not a named CMS.
+- systems (×1): not an answer: A generic term, not a named CMS.
+- systems science (×1): not an answer: An academic field, not a named CMS.
+- talk (×1): not an answer: Wikipedia interface text, not a named CMS.
+- talk page (×1): not an answer: Wikipedia interface text, not a named CMS.
+- the discussion (×1): not an answer: Wikipedia page text, not a named CMS.
+- this article (×1): not an answer: Wikipedia page text, not a named CMS.
+- undeletion request (×1): not an answer: Wikipedia page text, not a named CMS.
+- unsigned (×1): not an answer: A generic word and page-text fragment, not a named CMS.
+- web content management systems (×1): not an answer: A generic category, not a single named CMS.

@@ -1,0 +1,554 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## it-outage · Name a famous IT outage
+- + jobj.items[x].headline + · ×1
+- + jobj.items[x].kickername + · ×1
+- +a.location+' '+a.value+" "+getAPILabel · ×1
+- - pts chevron_right · ×1
+- 100,000 malicious endpoints · ×1
+- 17,000 passengers on international flights · ×1
+- 32-bit · ×1
+- 76% of Biggest Creators Stay on Top · ×1
+- A/B Test Calculator · ×1
+- A2LL · ×1
+- AI · ×1
+- AI Custom Research · ×1
+- AMP Validator · ×1
+- AT&T · ×1
+- AWS · ×1
+- About · ×1
+- About G2 · ×1
+- About Us · ×1
+- Academy · ×1
+- Add your product/service · ×1
+- Advertising Disclosure · ×1
+- Airbus A350 · ×1
+- All currencies · ×1
+- Android · ×1
+- Apple · ×1
+- Ariane 4 · ×1
+- Ariane 5 · ×1
+- Ariane flight V88 · ×1
+- Asean+ · ×1
+- Athletics · ×1
+- Atomy Malaysia marks 10 years as Carnival draws large crowds · ×1
+- Audio · ×1
+- Bad Reviews · ×1
+- Badminton · ×1
+- Bank of Queensland · ×1
+- Become a partner · ×1
+- Becton Dickinson · ×1
+- Beresheet · ×1
+- Big Data · ×1
+- Biggest IT outages in history at a glance · ×1
+- Billing Info · ×1
+- Blog · ×1
+- Boeing 737 Next Generation · ×1
+- Boeing 787 Dreamliner · ×1
+- Bombardier CRJ-200 · ×1
+- Bonus · ×1
+- Book my briefing · ×1
+- Bookmark · ×1
+- Bookmarks · ×1
+- Brevo · ×1
+- British Post Office scandal · ×1
+- Bubble Bobble Revolution · ×1
+- Build Your Brand Website · ×1
+- Bursa Overview · ×1
+- Business · ×1
+- Business News · ×1
+- Buyer Intent · ×1
+- CBS News · ×1
+- CD · ×1
+- CMO · ×1
+- CRM · ×1
+- CRO · ×1
+- Can You Work as a Freelancer With Just Free Software? · ×1
+- Canada Revenue Agency · ×1
+- CardX · ×1
+- CareFusion · ×1
+- Careers · ×1
+- Category:Computer security exploits · ×1
+- Cause · ×1
+- Change Password · ×1
+- Cheat Sheets · ×1
+- Chinook · ×1
+- Classifieds · ×1
+- Cloud · ×1
+- Collins Aerospace · ×1
+- Columnists · ×1
+- Community Guidelines · ×1
+- Community Sports · ×1
+- Compress PNG/JPG · ×1
+- Computer Weekly · ×1
+- Conner Forrest · ×1
+- Contact Sales · ×1
+- Contact Support · ×1
+- Content Marketing Subscription · ×1
+- Content Usage Guidelines · ×1
+- Cookie Policy · ×1
+- Cookie Preferences · ×1
+- Copyright Complaint Policy · ×1
+- Corrupted Blood incident · ×1
+- Cost Breakdown by Error Type · ×1
+- Coupons 99+ Website Builders Wix · ×1
+- Credit Card Processing · ×1
+- Credit Card Processing Paysafe · ×1
+- CryoSat-1 · ×1
+- Customer Marketing · ×1
+- Customer Stories · ×1
+- DMCA Policy · ×1
+- Data Center Knowledge · ×1
+- Data Solutions · ×1
+- Debian · ×1
+- Demand Generation · ×1
+- Department of Environment · ×1
+- Deutsch · ×1
+- Dharan barracks · ×1
+- Digital Agency · ×1
+- Disclosure · ×1
+- Dividends · ×1
+- Do Not Sell My Data · ×1
+- Do Not Sell My Information · ×1
+- Domain Expiration Checker · ×1
+- Download now! · ×1
+- Dummy Image Generator · ×1
+- ESG · ×1
+- Eating Out · ×1
+- Editorial Policy · ×1
+- Education · ×1
+- Education News · ×1
+- Edwards Air Force Base · ×1
+- Entertainment & Style · ×1
+- Environment · ×1
+- Español · ×1
+- Ether · ×1
+- European Space Agency · ×1
+- Eve Online · ×1
+- Events · ×1
+- Exchange Rates · ×1
+- F-22 Raptors · ×1
+- FAQs · ×1
+- Facebook facebook · ×1
+- Favicon Generator · ×1
+- Financial Results · ×1
+- Focus · ×1
+- Food · ×1
+- Food Food News · ×1
+- Food News · ×1
+- Food for Thought · ×1
+- Football · ×1
+- For You · ×1
+- Forbes · ×1
+- Forums · ×1
+- Français · ×1
+- Free QR Code Generator · ×1
+- G2 Advertising · ×1
+- G2 MCP · ×1
+- G2 Scoring Methodologies · ×1
+- G2 Tea newsletter · ×1
+- G2 University · ×1
+- G2 for Emerging Brands · ×1
+- G2 for Enterprise · ×1
+- G2 for Marketing · ×1
+- G2 for Sales · ×1
+- G2 for Services · ×1
+- Gemini 4 · ×1
+- Gemini 5 · ×1
+- GetResponse · ×1
+- Global Tech Outages · ×1
+- Go Premium · ×1
+- Golf · ×1
+- Google · ×1
+- Guitar Hero II · ×1
+- Gzip Compression · ×1
+- Hacker News · ×1
+- Harshita Tewari · ×1
+- Health & Family · ×1
+- Heartbleed · ×1
+- Hickam AFB · ×1
+- Hitomi · ×1
+- Hockey · ×1
+- Home · ×1
+- HostArmada · ×1
+- Hostinger · ×1
+- Hostinger Website Builder · ×1
+- House of Lords · ×1
+- How AI Is Judging You · ×1
+- Hrvatski · ×1
+- I Reviewed G2's 7 Best Patch Management Software · ×1
+- I mpact · ×1
+- IONOS · ×1
+- IONOS Website Builder · ×1
+- IPO · ×1
+- Impact · ×1
+- In Other Media · ×1
+- Indonesia · ×1
+- Industry Insights · ×1
+- Insight · ×1
+- InterServer · ×1
+- International Date Line · ×1
+- Investor Relations · ×1
+- Iraqi Al-Husayn missile · ×1
+- Italiano · ×1
+- JS & CSS Minifier · ×1
+- Jennifer Gregory · ×1
+- Jet Set Willy · ×1
+- Jira · ×1
+- Job Opportunities · ×1
+- Kadena Air Base · ×1
+- Kentik · ×1
+- Knight Capital Group · ×1
+- Kuali · ×1
+- Landing Page Creators · ×1
+- Landing Page Creators Wix · ×1
+- Latest · ×1
+- Leaders Merchant Services · ×1
+- Legal · ×1
+- Legal Terms · ×1
+- Let me help · ×1
+- Letters · ×1
+- Lifestyle · ×1
+- Lifestyle Entertainment & Style · ×1
+- Lime · ×1
+- Load more · ×1
+- Local Business · ×1
+- Lockheed YF-22 · ×1
+- Log Out · ×1
+- Login In Now · ×1
+- London Ambulance Service § Innovation · ×1
+- Lorem Ipsum Generator · ×1
+- Magyar · ×1
+- Manage For You · ×1
+- Manage Logins · ×1
+- Manual of Style for standalone lists · ×1
+- Market Intelligence · ×1
+- Market Movers · ×1
+- Market Watch · ×1
+- Market Watch Bursa Overview · ×1
+- Markets · ×1
+- Mars Climate Orbiter · ×1
+- Mars Global Surveyor · ×1
+- Mars Pathfinder · ×1
+- Mars Polar Lander · ×1
+- Medtronic · ×1
+- Methodology · ×1
+- Metro · ×1
+- Metro Metro News · ×1
+- Metro News · ×1
+- Minus World · ×1
+- MissingNo · ×1
+- More Classifieds · ×1
+- More Stories · ×1
+- Motorsport · ×1
+- Multidata Systems International · ×1
+- Multiple URL Opener · ×1
+- My Portfolio · ×1
+- My screen resolution · ×1
+- NASA · ×1
+- Nation · ×1
+- Nederlands · ×1
+- News · ×1
+- News & Insights · ×1
+- News Latest · ×1
+- Newsstand · ×1
+- Nintendo DS · ×1
+- Norsk bokmål · ×1
+- Northeast blackout of 2003 · ×1
+- OpenSSL · ×1
+- Operational tools My screen resolution · ×1
+- Opinion · ×1
+- Opinion Columnists · ×1
+- Other Sports · ×1
+- Our Rate Card · ×1
+- Our Writers Meet the people behind the words · ×1
+- Pac-Man · ×1
+- Package & Pricing · ×1
+- PaymentCloud · ×1
+- Payroll · ×1
+- Paysafe · ×1
+- People & Living · ×1
+- Performance tools Gzip Compression · ×1
+- Phobos 1 · ×1
+- Phobos program · ×1
+- Photos · ×1
+- Pinterest pinterest · ×1
+- PlayStation 2 · ×1
+- PlayStation Underground · ×1
+- Pokémon · ×1
+- Pokémon Red and Blue · ×1
+- Polski · ×1
+- Popular tools · ×1
+- Popular tools Compress PNG/JPG · ×1
+- Portfolio Website · ×1
+- Português · ×1
+- Preksha Buttan · ×1
+- Press · ×1
+- Privacy Statement · ×1
+- Product Marketing · ×1
+- Profile · ×1
+- Project Management · ×1
+- Project Management Software · ×1
+- Project Management Software monday.com · ×1
+- Prompt Engineering · ×1
+- RSS Feeds · ×1
+- RSS rss · ×1
+- Redirect Checker · ×1
+- Remote Support · ×1
+- Report a mistake · ×1
+- Resource Library · ×1
+- Responsive Checker · ×1
+- Revenue/Marketing Operations · ×1
+- Reviews · ×1
+- Robots.txt Checker · ×1
+- Rokot · ×1
+- Română · ×1
+- RuneScape · ×1
+- Russian Space Research Institute · ×1
+- S/MIME · ×1
+- SCMP · ×1
+- SQUARESPACE STARTER GUIDE · ×1
+- SQUARESPACE STARTER GUIDE Portfolio Website · ×1
+- SSH · ×1
+- SSL · ×1
+- SSL Checker · ×1
+- Sagar Joshi · ×1
+- Say What · ×1
+- Schiaparelli Mars lander · ×1
+- Search · ×1
+- See All Tools · ×1
+- Select Location · ×1
+- Select your language en Dansk · ×1
+- Share Link Creator · ×1
+- Shopify · ×1
+- Show more related posts · ×1
+- Site Down or Not · ×1
+- Site Help & Feedback · ×1
+- Site Map · ×1
+- SiteGround · ×1
+- Sitemap · ×1
+- Skip · ×1
+- Smart ship USS Yorktown · ×1
+- Smartsheet · ×1
+- Sony BMG · ×1
+- Sony BMG copy protection rootkit scandal · ×1
+- South China Morning Post · ×1
+- Spirit · ×1
+- Sport · ×1
+- Sport Football · ×1
+- SpringBoard · ×1
+- Squarespace · ×1
+- Squarespace Starter Guide · ×1
+- StarCherish.com · ×1
+- StarPicks · ×1
+- StarPlus · ×1
+- Start Here · ×1
+- Stax · ×1
+- Steam · ×1
+- Submit a Pitch Use this easy form to submit a content idea · ×1
+- Subscribe · ×1
+- Subscription Info · ×1
+- Subscriptions · ×1
+- Suomi · ×1
+- Super Mario Bros · ×1
+- Svenska · ×1
+- TLS · ×1
+- Teamwork · ×1
+- Tech · ×1
+- Tech Tech Thoughts · ×1
+- Tech Thoughts · ×1
+- TechBlend A collection of the best tech news and content · ×1
+- TechRepublic Academy · ×1
+- TechRepublic Forums · ×1
+- TechRepublic Premium · ×1
+- Technology · ×1
+- Tennis · ×1
+- Terms · ×1
+- Terms & Conditions · ×1
+- Terms and Conditions · ×1
+- Terms of Use · ×1
+- Testing Methodology · ×1
+- The AI-Ready Workplace Hub · ×1
+- The Anatomy of a Modern Tech Failure · ×1
+- The DAO · ×1
+- The Enterprise Guide to Scalable AI · ×1
+- The Guardian · ×1
+- The IRIS Reality Check · ×1
+- The Star Digital Access · ×1
+- The Star ePaper · ×1
+- The biggest IT outages in history by year · ×1
+- The outage lasted about 5.5 hours · ×1
+- Therac-25 · ×1
+- Time formatting and storage bugs · ×1
+- Tiếng Việt · ×1
+- Toggle navigation · ×1
+- Tools Glossary Website Builder Glossary · ×1
+- Top Products · ×1
+- Tor · ×1
+- Toyota's electronic throttle control system · ×1
+- Transactions · ×1
+- Travel & Culture · ×1
+- Trends Across Time · ×1
+- Trinity patch · ×1
+- True or Not · ×1
+- Trust and Safety · ×1
+- Türkçe · ×1
+- US$ Top currencies> · ×1
+- Unbounce · ×1
+- Unicode · ×1
+- Unit Trust · ×1
+- United Airlines · ×1
+- Unix · ×1
+- VIBE CODING STARTER GUIDE · ×1
+- VIBE CODING STARTER GUIDE What is Vibe Coding? · ×1
+- Valgrind · ×1
+- Valve · ×1
+- Van Zant · ×1
+- Vancouver Stock Exchange · ×1
+- Verified Leads · ×1
+- Vibe Coding Starter Guide · ×1
+- Videos · ×1
+- View All Topics · ×1
+- View Best · ×1
+- Viewpoints · ×1
+- Views · ×1
+- Viewtiful Joe 2 · ×1
+- WIX STARTER GUIDE · ×1
+- Washija Kazim · ×1
+- Watch now · ×1
+- Web Hosting · ×1
+- Web Hosting Glossary · ×1
+- Web Hosting Hostinger · ×1
+- Webmaster tools Robots.txt Checker · ×1
+- Website Builder Glossary · ×1
+- Website Builders · ×1
+- Website Builders Wix · ×1
+- Website Planet · ×1
+- What We Can Learn · ×1
+- What is Vibe Coding? · ×1
+- WhatsApp channel · ×1
+- What’s patch management and why it’s important · ×1
+- Why Outages Reoccur in Certain Industries · ×1
+- Wix · ×1
+- Wix Starter Guide · ×1
+- World · ×1
+- World of Warcraft · ×1
+- Write a review · ×1
+- X x · ×1
+- XML Sitemap Validator · ×1
+- Xbox 360 · ×1
+- Year · ×1
+- YouTube youtube · ×1
+- Your Privacy Choices · ×1
+- ZX Spectrum · ×1
+- Zenit-3SL · ×1
+- Zoho Projects · ×1
+- \u00a31.1 billion cost for the UK’s Child Support Agency · ×1
+- a bug · ×1
+- became unresponsive · ×1
+- best patch management software · ×1
+- beta radiation · ×1
+- bookmark · ×1
+- boot.ini · ×1
+- boss · ×1
+- carrier rocket · ×1
+- cascading failure · ×1
+- catching fire or exploding · ×1
+- caused half of the entire network to crash · ×1
+- caused thousands of number 349 caps to be printed · ×1
+- characters · ×1
+- citation needed · ×1
+- close to 46 million credit card numbers · ×1
+- cloud content delivery network · ×1
+- computer resets · ×1
+- concurrent software · ×1
+- copy protection · ×1
+- corrupted · ×1
+- crash · ×1
+- crashed into the Mull of Kintyre · ×1
+- debuff · ×1
+- divide by zero · ×1
+- downloading · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- electric scooters · ×1
+- engine control computer · ×1
+- explosion of the $7 billion Ariane rocket · ×1
+- factory reset · ×1
+- failure mode · ×1
+- flash memory · ×1
+- flight management computer · ×1
+- freeze · ×1
+- goto fail · ×1
+- guitar controllers · ×1
+- iPhone · ×1
+- impossible to complete · ×1
+- improve this article · ×1
+- incident management software · ×1
+- incident response · ×1
+- incident response software · ×1
+- installing unwanted software · ×1
+- integer · ×1
+- integer overflow · ×1
+- it had been the subject of a massive data breach · ×1
+- kill and loot other characters · ×1
+- kill screen · ×1
+- lag · ×1
+- legacy system · ×1
+- level · ×1
+- linkedin · ×1
+- lives · ×1
+- longitude · ×1
+- lost in space · ×1
+- memory cards · ×1
+- missed approach · ×1
+- monday.com · ×1
+- numerous recalls and temporary fixes · ×1
+- patch management · ×1
+- path concatenation · ×1
+- person · ×1
+- person Profile · ×1
+- pilot-induced oscillation · ×1
+- player-versus-player · ×1
+- precise inclusion criteria · ×1
+- priority inversion · ×1
+- privacy policy here · ×1
+- race condition · ×1
+- radiation therapy · ×1
+- raid · ×1
+- red ring of death · ×1
+- reliable sources · ×1
+- replace · ×1
+- resets · ×1
+- root directory · ×1
+- rootkit · ×1
+- runs out of · ×1
+- saved data · ×1
+- share · ×1
+- shellscript · ×1
+- shipped with a software called Superfish · ×1
+- signed · ×1
+- similar outage happened · ×1
+- software bug · ×1
+- software bugs · ×1
+- software error · ×1
+- software error of a MIM-104 Patriot · ×1
+- solar day · ×1
+- some estimates · ×1
+- some reports · ×1
+- stop working altogether · ×1
+- sudden unintended acceleration · ×1
+- symlink · ×1
+- talk page · ×1
+- tankers · ×1
+- tens of billions of dollars · ×1
+- the Earth's rotation relative to the fixed stars · ×1
+- the empty string · ×1
+- trojan horse · ×1
+- truncated · ×1
+- warp zone · ×1
+- wireless LAN · ×1
+- year 2000 problem · ×1
+- year 2038 problem · ×1
+- Česky · ×1
+

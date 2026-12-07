@@ -1,0 +1,797 @@
+# Rejected from the penetration-testing-tool Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- $ Crack-Reporter (suggested: heisenbug) — Helper script of Crack, not a separate tool.
+- $ UnicodeNameMappingGenerator (suggested: heisenbug) — Unicode utility script, not a pentest tool.
+- airodump-ng-oui-update (suggested: heisenbug) — Maintenance script inside aircrack-ng, a single command.
+- $ appid_detector_builder.sh (suggested: heisenbug) — Snort helper script, not a pentest tool.
+- atk6-extract_networks6 (suggested: heisenbug) — Single command inside THC-IPv6 toolkit.
+- atk6-flood_solicitate6 (suggested: heisenbug) — Single command inside THC-IPv6 toolkit.
+- atk6-passive_discovery6 (suggested: heisenbug) — Single command inside THC-IPv6 toolkit.
+- $ d2j-class-version-switch (suggested: heisenbug) — Single command inside dex2jar.
+- $ d2j-dex-recompute-checksum (suggested: heisenbug) — Single command inside dex2jar.
+- Impacket DumpNTLMInfo (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket Get-GPPPassword (suggested: race) — Single script inside Impacket, out of scope.
+- Impacket GetADComputers (suggested: race) — Single script inside Impacket, out of scope.
+- Impacket GetADUsers (suggested: leak) — Single script inside Impacket, out of scope.
+- Impacket GetLAPSPassword (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket GetNPUsers (suggested: race) — Single script inside Impacket, out of scope.
+- Impacket GetUserSPNs (suggested: race) — Single script inside Impacket, out of scope.
+- Impacket describeTicket (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket findDelegation (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket getArch (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket getPac (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket getST (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket getTGT (suggested: race) — Single script inside Impacket, out of scope.
+- Impacket goldenPac (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket karmaSMB (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket keylistattack (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket mssqlinstance (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket raiseChild (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket registry-read (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket sambaPipe (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- Impacket ticketConverter (suggested: heisenbug) — Single script inside Impacket, out of scope.
+- kali-check-apt-sources (suggested: heisenbug) — Kali package maintenance script, not a pentest tool.
+- kismet_cap_antsdr_droneid (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- kismet_cap_bladerf_wiphy (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- Kismet catsniffer_zigbee capture | $ kismet_cap_catsniffer_zigbee (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- Kismet freaklabs_zigbee capture | $ kismet_cap_freaklabs_zigbee (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- Kismet hak5_wifi_coconut capture | $ kismet_cap_hak5_wifi_coconut (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- Kismet linux_bluetooth capture | $ kismet_cap_linux_bluetooth (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- kismet_cap_mm8108_halow (suggested: heisenbug) — Kismet capture helper binary, a component not a tool.
+- kismet_cap_nrf_mousejack (suggested: race) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_radiacode_usb (suggested: heisenbug) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_rz_killerbee (suggested: race) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_sdr_rtladsb (suggested: heisenbug) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_sdr_rtlaisadsb (suggested: heisenbug) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_serial_radview (suggested: heisenbug) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_sniffle_ble (suggested: race) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_ubertooth_one (suggested: race) — Kismet capture helper binary, a module inside a tool
+- kismet_cap_wch_ble_analyzer_pro (suggested: heisenbug) — Kismet capture helper binary, a module inside a tool
+- kismetdb_strip_packets (suggested: heisenbug) — Kismet database utility command, not a standalone tool
+- kismetdb_to_cellndjson (suggested: heisenbug) — Kismet database utility command, not a standalone tool
+- merge-router-config.pl (suggested: heisenbug) — Helper script filename, not a named tool
+- $ rdesktop-rdpear-helper (suggested: heisenbug) — Helper binary for rdesktop, not a named tool
+- Responder BrowserListener (suggested: heisenbug) — Script inside Responder, not a separate tool
+- $ responder-DHCP_Auto (suggested: heisenbug) — Script inside Responder, not a separate tool
+- Responder FindSQLSrv (suggested: heisenbug) — Script inside Responder, not a separate tool
+- Responder Icmp-Redirect (suggested: heisenbug) — Script inside Responder, not a separate tool
+- Responder MultiRelay (suggested: race) — Script inside Responder, not a separate tool
+- Responder RunFinger (suggested: heisenbug) — Script inside Responder, not a separate tool
+- Kali Linux | Kali Linux Overview (suggested: off-by-one) — Linux distribution, excluded by scope
+- Network Security Toolkit (NST) | NST (suggested: race) — Distribution, excluded by scope
+- YARA (suggested: leak) — YARA is a malware pattern-matching tool, not a pentest tool.
+- Adversarial Robustness Toolbox (suggested: leak) — ML adversarial robustness library, not a pentest tool in this sense.
+- afflib afflib-tools $ affcat (suggested: race) — Forensic disk image library and tools, not pentest.
+- capstone capstone-tool $ cstool (suggested: leak) — Capstone is a disassembly library, not a pentest tool.
+- ciphey python3-ciphey $ ciphey (suggested: leak) — Ciphey is an automated decryption/decoding tool, not pentest.
+- Exploit-DB binary sploits | exploitdb-bin-sploits $ exploitdb-bin-sploit (suggested: leak) — Collection of exploit binaries, not a single named tool.
+- firefox-security-toolkit (suggested: heisenbug) — A collection of Firefox extensions, not a single tool.
+- hivex | hivex libhivex-bin $ hivexget (suggested: heisenbug) — hivex is a registry hive library, not a pentest tool.
+- baksmali | libsmali-java $ baksmali (suggested: heisenbug) — Smali disassembler library; reverse engineering, not pentest tool by scope.
+- hivexregedit | libwin-hivex-perl $ hivexregedit (suggested: heisenbug) — Registry hive editing utility from libhivex; not a pentest tool.
+- sandi (suggested: heisenbug) — sandi is a Debian tool for CTF stego/encoding, not a pentest tool
+- 1password2john (suggested: race) — A John the Ripper helper script, not a tool by itself.
+- 7z2john (suggested: race) — A John the Ripper helper script for 7z hashes.
+- DPAPImk2john (suggested: heisenbug) — A John the Ripper helper script for DPAPI masterkeys.
+- addr6 (suggested: heisenbug) — addr6 is a single utility inside THC-IPv6/ipv6-toolkit.
+- $ adxcsouf2john (suggested: heisenbug) — A John the Ripper helper script for hash extraction.
+- $ aem2john (suggested: heisenbug) — A John the Ripper helper script for hash extraction.
+- afl-addseeds (suggested: race) — Helper command inside AFL++, not a standalone tool.
+- afl-analyze (suggested: race) — Helper command inside AFL++, not a standalone tool.
+- afl-c++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-cc (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang-fast (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang-fast++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang-lto (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-clang-lto++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-cmin (suggested: heisenbug) — Helper command inside AFL++.
+- afl-cmin.awk (suggested: heisenbug) — Script variant of an AFL++ helper command.
+- afl-cmin.bash (suggested: heisenbug) — Script variant of an AFL++ helper command.
+- afl-cmin.py (suggested: heisenbug) — Script variant of an AFL++ helper command.
+- afl-g++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-g++-fast (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-gcc (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-gcc-fast (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-gotcpu (suggested: heisenbug) — Helper command inside AFL++.
+- afl-health (suggested: heisenbug) — Helper command inside AFL++.
+- afl-ld-lto (suggested: heisenbug) — Linker helper command within AFL++.
+- afl-lto (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-lto++ (suggested: heisenbug) — Compiler wrapper command within AFL++.
+- afl-merge (suggested: heisenbug) — Helper command inside AFL++.
+- afl-network-client (suggested: heisenbug) — Helper command inside AFL++.
+- afl-network-server (suggested: heisenbug) — Helper command inside AFL++.
+- afl-persistent-config (suggested: heisenbug) — System configuration helper command within AFL++.
+- afl-plot (suggested: heisenbug) — Plotting helper command within AFL++.
+- afl-showmap (suggested: heisenbug) — Helper command inside AFL++.
+- afl-system-config (suggested: heisenbug) — System configuration helper command within AFL++.
+- afl-tmin (suggested: heisenbug) — Helper command inside AFL++.
+- afl-whatsup (suggested: heisenbug) — Helper command inside AFL++.
+- airbase-ng (suggested: leak) — Single command within the Aircrack-ng suite.
+- airdecap-ng (suggested: race) — Single command within the Aircrack-ng suite.
+- airdecloak-ng (suggested: heisenbug) — Single command within the Aircrack-ng suite.
+- aireplay-ng (suggested: leak) — Single command within the Aircrack-ng suite.
+- airmon-ng (suggested: leak) — Single command within the Aircrack-ng suite.
+- airodump-join (suggested: heisenbug) — Helper script within the Aircrack-ng suite.
+- airodump-ng (suggested: npe) — Single command within the Aircrack-ng suite.
+- aix2john (suggested: heisenbug) — Helper script of John the Ripper, not a standalone tool.
+- andotp2john (suggested: heisenbug) — Helper script of John the Ripper.
+- androidbackup2john (suggested: heisenbug) — Helper script of John the Ripper.
+- androidfde2john (suggested: heisenbug) — Helper script of John the Ripper.
+- ansible2john (suggested: heisenbug) — Helper script of John the Ripper.
+- $ apex2john (suggested: heisenbug) — Helper script of John the Ripper, with stray $ prefix.
+- apop2john (suggested: heisenbug) — Helper script of John the Ripper.
+- applenotes2john (suggested: heisenbug) — Helper script of John the Ripper.
+- aruba2john (suggested: heisenbug) — Helper script of John the Ripper.
+- atk6-address6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-alive6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-connect6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-connsplit6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-covert_send6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-covert_send6d (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-denial6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-detect-new-ip6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-detect_sniffer6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dnsdict6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dnsrevenum6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dnssecwalk (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dos-new-ip6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dump_dhcp6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-dump_router6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-exploit6 (suggested: heisenbug) — Command inside THC-IPv6 toolkit.
+- atk6-extract_hosts6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_advertise6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_dhcps6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_dns6d (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_dnsupdate6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_mipv6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_mld26 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_mld6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_mldrouter6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_pim6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_router26 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_router6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fake_solicitate6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-firewall6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_advertise6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_dhcpc6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_mld26 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_mld6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_mldrouter6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_redir6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_router26 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_router6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_rs6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-flood_unreach6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-four2six (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fragmentation6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fragrouter6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fuzz_dhcpc6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fuzz_dhcps6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-fuzz_ip6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-implementation6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-implementation6d (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-inject_alive6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-inverse_lookup6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-kill_router6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-ndpexhaust26 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-ndpexhaust6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-node_query6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-parasite6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-randicmp6 (suggested: heisenbug) — Single command inside the THC-IPv6 toolkit, not a standalone tool.
+- atk6-redir6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-redirsniff6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-rsmurf6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-sendpees6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-sendpeesmp6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-smurf6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-thcping6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-thcsyn6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-toobig6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-toobigsniff6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atk6-trace6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- atmail2john (suggested: heisenbug) — Helper script inside John the Ripper
+- authenticator2john (suggested: heisenbug) — Helper script inside John the Ripper
+- axcrypt2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bestcrypt2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bestcryptve2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bitcoin2john (suggested: heisenbug) — Helper script inside John the Ripper
+- bitlocker2john (suggested: leak) — Helper script inside John the Ripper
+- $ bitshares2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bitwarden2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bks2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ blackhole6 (suggested: heisenbug) — Single command within THC-IPv6 toolkit
+- blockchain2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ bloodhound-setup (suggested: off-by-one) — Setup command for BloodHound, not a separate tool
+- $ bloodhound-start (suggested: off-by-one) — Launcher command for BloodHound, not a separate tool
+- $ bloodhound-stop (suggested: off-by-one) — Stop command for BloodHound, not a separate tool
+- cardano2john (suggested: race) — John the Ripper helper script, not a standalone tool.
+- ccache2john (suggested: race) — John the Ripper helper script, not a standalone tool.
+- $ check_forensic (suggested: heisenbug) — Forensic check utility, not a pentest tool, and has a '$ ' prefix.
+- $ checkgid (suggested: heisenbug) — Minor system utility, not a pentest tool.
+- $ checkrad (suggested: heisenbug) — FreeRADIUS helper utility, not a pentest tool.
+- chklastlog (suggested: heisenbug) — Helper script inside chkrootkit, not a pentest tool.
+- chkrootkit (suggested: leak) — Defensive rootkit detector, not a penetration testing tool.
+- $ chkrootkit-daily (suggested: heisenbug) — Daily cron wrapper for chkrootkit, and has a '$ ' prefix.
+- chkwtmp (suggested: heisenbug) — Helper script inside chkrootkit, not a pentest tool.
+- $ cifsdd (suggested: heisenbug) — Samba dd utility, not a pentest tool.
+- $ ciptool (suggested: heisenbug) — BlueZ Bluetooth utility, not a pentest tool.
+- $ cisco-decrypt (suggested: leak) — Small password decryption utility, and has a '$ ' prefix.
+- cisco2john (suggested: race) — John the Ripper helper script, not a standalone tool.
+- cmedb (suggested: heisenbug) — CrackMapExec database command, not a separate tool.
+- coinomi2john (suggested: heisenbug) — John the Ripper helper script, not a standalone tool.
+- $ colorize (suggested: heisenbug) — Generic output colorizing utility, not a pentest tool.
+- cracf2john (suggested: heisenbug) — John the Ripper helper script, not a standalone tool.
+- $ cryptsetup-ssh (suggested: heisenbug) — cryptsetup helper, not a pentest tool.
+- $ cupid-hostapd_cli (suggested: heisenbug) — Component of the cupid wpasupplicant patch, not a standalone tool.
+- $ cupid-wpa_cli (suggested: heisenbug) — Component of the cupid wpasupplicant patch, not a standalone tool.
+- $ cupid-wpa_passphrase (suggested: heisenbug) — Component of the cupid wpasupplicant patch, not a standalone tool.
+- d2j-apk-sign (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-asm-verify (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-baksmali (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-decrypt-string (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-dex-weaver (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-dex2jar (suggested: race) — Sub-command of dex2jar, not a standalone tool.
+- d2j-dex2smali (suggested: heisenbug) — Sub-command of dex2jar, not a standalone tool.
+- d2j-jar-access (suggested: heisenbug) — dex2jar helper command, not a standalone tool
+- d2j-jar-weaver (suggested: heisenbug) — dex2jar helper command, not a standalone tool
+- d2j-jar2dex (suggested: heisenbug) — dex2jar helper command, not a standalone tool
+- d2j-jar2jasmin (suggested: heisenbug) — dex2jar helper command, not a standalone tool
+- d2j-jasmin2jar (suggested: heisenbug) — dex2jar helper command, not a standalone tool
+- d2j-smali (suggested: race) — dex2jar helper command, not a standalone tool
+- d2j-std-apk (suggested: race) — dex2jar helper command, not a standalone tool
+- d2j_invoke (suggested: heisenbug) — dex2jar helper script, not a standalone tool
+- dashlane2john (suggested: heisenbug) — John the Ripper helper script
+- deepsound2john (suggested: race) — John the Ripper helper script
+- $ dirb-gendict (suggested: heisenbug) — DIRB helper script
+- diskcryptor2john (suggested: heisenbug) — John the Ripper helper script
+- dmg2john (suggested: heisenbug) — John the Ripper helper script
+- dpl4hydra (suggested: heisenbug) — Hydra helper script
+- dumpcap (suggested: leak) — Command-line component of Wireshark, not a separate tool.
+- eapmd5tojohn (suggested: heisenbug) — Helper script for John the Ripper.
+- easside-ng (suggested: heisenbug) — Individual program inside the Aircrack-ng suite.
+- ecryptfs2john (suggested: heisenbug) — John the Ripper helper script.
+- ejabberd2john (suggested: heisenbug) — John the Ripper helper script.
+- electrum2john (suggested: heisenbug) — John the Ripper helper script.
+- encdatavault2john (suggested: heisenbug) — John the Ripper helper script.
+- encfs2john (suggested: heisenbug) — John the Ripper helper script.
+- encode_keychange (suggested: heisenbug) — Net-SNMP utility command, not a pentest tool.
+- enpass2john (suggested: heisenbug) — John the Ripper helper script.
+- enpass5tojohn (suggested: heisenbug) — John the Ripper helper script.
+- ethereum2john (suggested: heisenbug) — John the Ripper helper script.
+- ettercap-pkexec (suggested: heisenbug) — Launcher wrapper for Ettercap.
+- etterfilter (suggested: race) — Component command of Ettercap.
+- etterlog (suggested: race) — Component command of Ettercap.
+- eventlogadm (suggested: heisenbug) — Samba admin command, not a pentest tool.
+- $ ewp (suggested: heisenbug) — Malformed entry with a leading '$' and unknown tool.
+- $ exch (suggested: heisenbug) — Malformed entry with a leading '$' and unknown tool.
+- faraday-worker (suggested: heisenbug) — Internal worker process of Faraday.
+- faraday-worker-gevent (suggested: heisenbug) — Internal worker process of Faraday.
+- fcat (suggested: heisenbug) — Sleuth Kit forensic command, not a pentest tool.
+- fcrackzipinfo (suggested: heisenbug) — Companion info command of fcrackzip.
+- ffind (suggested: heisenbug) — File-finding forensic utility, not a pentest tool.
+- fidentify (suggested: heisenbug) — Forensic file identification utility.
+- file2cable (suggested: heisenbug) — Cable data utility, not a pentest tool.
+- filecompare (suggested: heisenbug) — Generic file comparison utility.
+- filesnarf (suggested: heisenbug) — Individual command inside dsniff.
+- filezilla2john (suggested: heisenbug) — John the Ripper helper script.
+- fixproc (suggested: heisenbug) — Net-SNMP helper script, not a pentest tool
+- $ flow6 (suggested: heisenbug) — Single command inside the IPv6 Toolkit
+- $ flowtop (suggested: heisenbug) — Single utility inside netsniff-ng toolkit
+- frag6 (suggested: heisenbug) — Single command inside the IPv6 Toolkit
+- $ freport (suggested: heisenbug) — Minor utility command, not a named pentest tool
+- $ freshquark (suggested: heisenbug) — Minor utility command, not a named pentest tool
+- fsidd (suggested: heisenbug) — Minor utility command, not a named pentest tool
+- ftguess (suggested: heisenbug) — Minor utility command, not a named pentest tool
+- fvde2john (suggested: heisenbug) — Helper script inside John the Ripper
+- gap-tester (suggested: heisenbug) — Minor utility command, not a well-known pentest tool
+- gbb_utility (suggested: heisenbug) — Firmware utility command, not a pentest tool
+- geli2john (suggested: race) — Helper script inside John the Ripper
+- $ generic_chunked (suggested: heisenbug) — SPIKE fuzzer script, a component
+- $ generic_listen_tcp (suggested: heisenbug) — SPIKE fuzzer script, a component
+- $ generic_send_tcp (suggested: heisenbug) — SPIKE fuzzer script, a component
+- $ generic_send_udp (suggested: heisenbug) — SPIKE fuzzer script, a component
+- $ genkeys (suggested: heisenbug) — Single command inside a tool suite
+- genmkvpwd (suggested: race) — Helper command inside a password tool
+- genpmk (suggested: race) — Single command inside coWPAtty
+- $ gentest (suggested: heisenbug) — Minor test command, not a named pentest tool
+- $ get-iab (suggested: heisenbug) — Minor lookup command, not a pentest tool
+- $ getino (suggested: heisenbug) — Minor utility command, not a pentest tool
+- gitea2john (suggested: heisenbug) — Helper script inside John the Ripper
+- gpg2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ grokevt-addlog (suggested: heisenbug) — Single script inside GrokEVT
+- $ grokevt-builddb (suggested: heisenbug) — Single script inside GrokEVT
+- $ grokevt-dumpmsgs (suggested: heisenbug) — Single script inside GrokEVT
+- $ grokevt-findlogs (suggested: heisenbug) — Single script inside GrokEVT
+- $ grokevt-parselog (suggested: heisenbug) — Single script inside GrokEVT
+- $ grokevt-ripdll (suggested: heisenbug) — Single script inside GrokEVT
+- gs-mount (suggested: heisenbug) — Single command inside gsocket
+- gs-netcat (suggested: heisenbug) — Single command inside gsocket
+- gs-sftp (suggested: heisenbug) — Single command inside gsocket
+- gvm-check-setup (suggested: race) — Setup script inside GVM/OpenVAS
+- gvm-setup (suggested: race) — Setup script inside GVM/OpenVAS
+- gvm-start (suggested: race) — Startup script inside GVM/OpenVAS
+- gvm-stop (suggested: race) — Script to stop GVM services, a command within OpenVAS/GVM, not a tool.
+- hccap2john (suggested: heisenbug) — Helper converter script within John the Ripper suite.
+- hccapx2john (suggested: heisenbug) — Helper converter script within John the Ripper suite.
+- hcxhash2cap (suggested: heisenbug) — Converter utility within hcxtools suite.
+- hcxhashtool (suggested: heisenbug) — Utility within hcxtools suite.
+- hcxpcapngtool (suggested: race) — Converter utility within hcxtools suite.
+- hcxpmktool (suggested: heisenbug) — Utility within hcxtools suite.
+- hcxpottool (suggested: heisenbug) — Utility within hcxtools suite.
+- hcxpsktool (suggested: heisenbug) — Utility within hcxtools suite.
+- hcxwltool (suggested: heisenbug) — Utility within hcxtools suite.
+- hex2hcd (suggested: heisenbug) — Small conversion helper, not a standalone pentest tool.
+- hex2raw (suggested: heisenbug) — Small conversion helper from exploit tooling, not standalone tool.
+- hfind (suggested: heisenbug) — Sleuth Kit helper command, forensics, not pentest.
+- hostapd-mana_cli (suggested: race) — CLI control utility for hostapd-mana, not itself a tool.
+- hostapd-wpe_cli (suggested: race) — CLI control utility for hostapd-wpe, not itself a tool.
+- htdigest2john (suggested: heisenbug) — Helper converter script within John the Ripper suite.
+- hydra-wizard (suggested: race) — Wizard wrapper script for Hydra.
+- $ ibmiscanner2john (suggested: race) — Helper converter script within John the Ripper suite.
+- $ idl2wrs (suggested: race) — Wireshark helper for generating dissectors, not pentest tool.
+- ikescan2john (suggested: race) — Helper converter script within John the Ripper suite.
+- Impacket addcomputer (suggested: race) — Single script inside Impacket, not separate tool.
+- Impacket atexec (suggested: race) — Single script inside Impacket, not separate tool.
+- Impacket changepasswd (suggested: race) — Single script inside Impacket, not separate tool.
+- Impacket dacledit (suggested: heisenbug) — Single script inside Impacket, not separate tool.
+- impacket-dcomexec (suggested: leak) — Single script inside Impacket, not separate tool.
+- impacket-dpapi (suggested: race) — Single script inside Impacket, not separate tool.
+- impacket-esentutl (suggested: heisenbug) — Single script inside Impacket, not separate tool.
+- impacket-exchanger (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-lookupsid (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-machine_role (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-mimikatz (suggested: leak) — Single Impacket example script, a command inside a tool.
+- impacket-mqtt_check (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-mssqlclient (suggested: leak) — Single Impacket example script, a command inside a tool.
+- impacket-net (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-netview (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-ntfs-read (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-ntlmrelayx (suggested: leak) — Single Impacket example script, a command inside a tool.
+- impacket-owneredit (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-ping (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-ping6 (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-psexec (suggested: npe) — Single Impacket example script, a command inside a tool.
+- impacket-rbcd (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-rdp_check (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-reg (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-rpcdump (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-rpcmap (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-samrdump (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-secretsdump (suggested: npe) — Single Impacket example script, a command inside a tool.
+- impacket-services (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-smbclient (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-smbexec (suggested: leak) — Single Impacket example script, a command inside a tool.
+- impacket-smbserver (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-sniff (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-sniffer (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-split (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-ticketer (suggested: race) — Single Impacket example script, a command inside a tool.
+- impacket-tstool (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-wmiexec (suggested: leak) — Single Impacket example script, a command inside a tool.
+- impacket-wmipersist (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- impacket-wmiquery (suggested: heisenbug) — Single Impacket example script, a command inside a tool.
+- iodine-client-start (suggested: heisenbug) — Helper launcher script for iodine, not a tool itself.
+- ios7tojohn (suggested: heisenbug) — John the Ripper helper conversion script, a module of a tool.
+- itunes_backup2john (suggested: heisenbug) — John the Ripper helper conversion script, a module of a tool.
+- iwork2john (suggested: heisenbug) — John the Ripper helper script, not a standalone tool.
+- $ jpeg_extract (suggested: heisenbug) — Small forensic extraction utility; also has stray '$ ' prefix.
+- kali-treecd (suggested: heisenbug) — Kali shell helper for directory navigation.
+- kali-winexec (suggested: heisenbug) — Kali wrapper script for winexec; a command, not a named tool.
+- kdcdump2john (suggested: heisenbug) — John the Ripper helper script.
+- keepass2john (suggested: leak) — John the Ripper helper script.
+- keplr2john (suggested: heisenbug) — John the Ripper helper script.
+- keychain2john (suggested: race) — John the Ripper helper script.
+- keyring2john (suggested: race) — John the Ripper helper script.
+- keystore2john (suggested: race) — John the Ripper helper script.
+- kirbi2john (suggested: heisenbug) — John the Ripper helper script.
+- kismet_cap_cell_at (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_cell_diag (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_kismetdb (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_linux_wifi (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_lorapipe (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_nrf_51822 (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_nrf_52840 (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_nxp_kw41z (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_pcapfile (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_sdr_rtl433 (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_sdr_rtlais (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_ti_cc_2531 (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_ti_cc_2540 (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_cap_usbwifi (suggested: heisenbug) — Kismet capture helper binary, a component of Kismet.
+- kismet_discovery (suggested: heisenbug) — Kismet component binary.
+- kismet_eventbus (suggested: heisenbug) — Kismet component binary.
+- kismet_proxytest (suggested: heisenbug) — Kismet component binary.
+- kismet_usbserial (suggested: heisenbug) — Kismet component binary.
+- kismetdb_clean (suggested: heisenbug) — Kismet database utility, a component.
+- kismetdb_dump_devices (suggested: heisenbug) — Kismet database utility, a component.
+- kismetdb_statistics (suggested: heisenbug) — Kismet database utility, a component.
+- kismetdb_to_atlog (suggested: heisenbug) — Kismet database utility, a component.
+- kismetdb_to_celllog (suggested: heisenbug) — Helper conversion command inside Kismet, not a standalone tool
+- kismetdb_to_gpx (suggested: heisenbug) — Helper conversion command inside Kismet
+- kismetdb_to_hdlc (suggested: heisenbug) — Helper conversion command inside Kismet
+- kismetdb_to_kml (suggested: heisenbug) — Helper conversion command inside Kismet
+- kismetdb_to_pcap (suggested: heisenbug) — Helper conversion command inside Kismet
+- kismetdb_to_wiglecsv (suggested: heisenbug) — Helper conversion command inside Kismet
+- known_hosts2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- krb2john (suggested: race) — Hash-extraction script bundled with John the Ripper
+- kwallet2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- l2cap-tester (suggested: heisenbug) — BlueZ test command, not a named pentest tool
+- l2ping (suggested: race) — BlueZ utility command
+- l2test (suggested: heisenbug) — BlueZ test command
+- lastlog2 (suggested: heisenbug) — util-linux system utility
+- lastpass2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- ldd2bloodhound (suggested: race) — Converter script bundled with ldapdomaindump
+- ldd2pretty (suggested: heisenbug) — Converter script bundled with ldapdomaindump
+- ldif2john (suggested: race) — Hash-extraction script bundled with John the Ripper
+- libreoffice2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- line_send_tcp (suggested: heisenbug) — Minor helper command, not a named tool
+- lion2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- lotus2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- $ lpunlock (suggested: heisenbug) — Minor utility command, not a pentest tool
+- $ lspst (suggested: heisenbug) — libpst utility command
+- $ ltdbtool (suggested: heisenbug) — Utility command, not a pentest tool
+- luks2john (suggested: heisenbug) — Hash-extraction script bundled with John the Ripper
+- mac2john (suggested: race) — Hash-extraction script bundled with John the Ripper
+- macof (suggested: leak) — Single command inside dsniff
+- mailfy (suggested: heisenbug) — Command within OSRFramework
+- mailfy.py (suggested: heisenbug) — Script filename of OSRFramework command
+- mcafee_epo2john (suggested: heisenbug) — John the Ripper helper script, not a standalone tool.
+- monero2john (suggested: heisenbug) — John the Ripper helper script for extracting hashes.
+- money2john (suggested: heisenbug) — John the Ripper helper script for extracting hashes.
+- $ mosquitto2john (suggested: heisenbug) — John the Ripper helper script for extracting hashes.
+- mozilla2john (suggested: heisenbug) — John the Ripper helper script for extracting hashes.
+- msf-egghunter (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-exe2vba (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-exe2vbs (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-find_badchars (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-halflm_second (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-hmac_sha1_crack (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-java_deserializer (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-jsobfu (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-makeiplist (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-md5_lookup (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-metasm_shell (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-msf_irb_shell (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-nasm_shell (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-pattern_create (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-pattern_offset (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-pdf2xdp (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msf-virustotal (suggested: heisenbug) — Metasploit helper script, not a standalone tool.
+- msfd (suggested: heisenbug) — Metasploit daemon command, not a separate tool.
+- msfdb (suggested: heisenbug) — Metasploit database helper command.
+- msfrpc (suggested: heisenbug) — Metasploit RPC client command.
+- msfrpcd (suggested: heisenbug) — Metasploit RPC daemon command.
+- msfupdate (suggested: heisenbug) — Metasploit update command.
+- msodde (suggested: heisenbug) — oletools script, a command inside a suite.
+- multibit2john (suggested: heisenbug) — John the Ripper helper script.
+- mvxattr (suggested: heisenbug) — Extended attribute utility, not a pentest tool.
+- mwmail (suggested: heisenbug) — Minor helper script, not a known pentest tool.
+- na6 (suggested: heisenbug) — Command in the IPv6 toolkit.
+- neo2john (suggested: heisenbug) — John the Ripper helper script.
+- net (suggested: npe) — Generic Impacket example script name.
+- $ ni6 (suggested: heisenbug) — Command in the IPv6 toolkit.
+- $ nick2ldif (suggested: heisenbug) — LDIF conversion helper, not a pentest tool.
+- nmblookup (suggested: leak) — Samba command.
+- $ ns6 (suggested: heisenbug) — Command in the IPv6 toolkit.
+- nsec3hash (suggested: race) — DNS utility command.
+- nslookup (suggested: npe) — Generic DNS lookup command, not a pentest tool.
+- $ ntlm2 (suggested: heisenbug) — Helper script name, not a named tool.
+- $ ntlm_brute (suggested: heisenbug) — Helper script, not a named tool.
+- nxcdb (suggested: race) — NetExec database command.
+- office2john (suggested: race) — John the Ripper helper script.
+- ofs2rva (suggested: heisenbug) — Small helper utility.
+- olebrowse (suggested: heisenbug) — oletools script, a command inside a suite.
+- oledir (suggested: heisenbug) — oletools script, a command inside a suite.
+- oleid (suggested: heisenbug) — oletools script, a command inside a suite.
+- olemap (suggested: heisenbug) — oletools script, a command inside a suite.
+- olemeta (suggested: heisenbug) — oletools script, a command inside a suite.
+- oleobj (suggested: heisenbug) — oletools script, a command inside a suite.
+- oletimes (suggested: heisenbug) — Script within oletools, a malware analysis suite, not a pentest tool.
+- olevba (suggested: race) — Script within oletools, used for macro analysis, not a pentest tool.
+- onnode (suggested: heisenbug) — CTDB cluster helper command, not a pentest tool.
+- openbsd_softraid2john (suggested: heisenbug) — John the Ripper helper script, not a standalone tool.
+- OpenSSL (suggested: npe) — Cryptography library and toolkit, not a pentest tool.
+- openssl2john (suggested: heisenbug) — John the Ripper helper script.
+- oracle2john (suggested: heisenbug) — John the Ripper helper script.
+- oubliette2john (suggested: heisenbug) — John the Ripper helper script.
+- packetforge-ng (suggested: leak) — Command inside the Aircrack-ng suite.
+- padlock2john (suggested: heisenbug) — John the Ripper helper script.
+- $ passmass (suggested: heisenbug) — Mass password changing utility, not a pentest tool.
+- $ path6 (suggested: heisenbug) — Command within the IPv6 toolkit.
+- pcap2john (suggested: heisenbug) — John the Ripper helper script.
+- $ pdb2 (suggested: heisenbug) — Python debugger, generic category.
+- pdf2john (suggested: heisenbug) — John the Ripper helper script.
+- $ pedis (suggested: heisenbug) — Component command of the pev toolkit.
+- $ pedump-ruby (suggested: heisenbug) — PE file dumping utility, not a pentest tool.
+- $ pehash (suggested: heisenbug) — Component command of the pev toolkit.
+- $ peldd (suggested: heisenbug) — Component command of the pev toolkit.
+- pem2john (suggested: heisenbug) — John the Ripper helper script.
+- $ pepack (suggested: heisenbug) — Component command of the pev toolkit.
+- $ peres (suggested: heisenbug) — Component command of the pev toolkit.
+- $ pescan (suggested: heisenbug) — Component command of the pev toolkit.
+- pesec (suggested: heisenbug) — Component command of the pev toolkit.
+- pestr (suggested: heisenbug) — Component command of the pev toolkit.
+- pfx2john (suggested: race) — John the Ripper helper script.
+- pgpdisk2john (suggested: heisenbug) — John the Ripper helper script.
+- pgpsda2john (suggested: heisenbug) — John the Ripper helper script.
+- pgpwde2john (suggested: heisenbug) — John the Ripper helper script.
+- phonefy (suggested: race) — Module of OSRFramework, not a standalone tool.
+- phonefy.py (suggested: race) — Script file inside OSRFramework.
+- $ posh (suggested: heisenbug) — PoshC2 command, not a standalone tool name
+- $ posh-api-server (suggested: heisenbug) — PoshC2 component command
+- $ posh-config (suggested: heisenbug) — PoshC2 component command
+- $ posh-cookie-decrypter (suggested: heisenbug) — PoshC2 helper command
+- $ posh-log (suggested: heisenbug) — PoshC2 component command
+- $ posh-project (suggested: heisenbug) — PoshC2 component command
+- $ posh-server (suggested: heisenbug) — PoshC2 component command
+- $ posh-service (suggested: heisenbug) — PoshC2 component command
+- $ posh-stop-service (suggested: heisenbug) — PoshC2 component command
+- $ post_fuzz (suggested: heisenbug) — SPIKE script, a command inside a tool
+- $ post_spike (suggested: heisenbug) — SPIKE script, a command inside a tool
+- $ pp-trace (suggested: heisenbug) — Clang preprocessor tracing utility, not a pentest tool
+- prosody2john (suggested: heisenbug) — John the Ripper helper script
+- $ proxychains4-daemon (suggested: heisenbug) — Daemon component of proxychains, not a separate tool
+- $ proxytrack (suggested: heisenbug) — HTTrack component, not a pentest tool
+- ps_token2john (suggested: heisenbug) — John the Ripper helper script
+- pse2john (suggested: heisenbug) — John the Ripper helper script
+- $ psk-crack (suggested: heisenbug) — ike-scan utility command
+- pth-curl (suggested: race) — pass-the-hash toolkit command
+- pth-net (suggested: race) — pass-the-hash toolkit command
+- pth-rpcclient (suggested: race) — pass-the-hash toolkit command
+- pth-smbclient (suggested: race) — pass-the-hash toolkit command
+- pth-smbget (suggested: race) — pass-the-hash toolkit command
+- pth-sqsh (suggested: heisenbug) — pass-the-hash toolkit command
+- pth-winexe (suggested: race) — pass-the-hash toolkit command
+- pth-wmic (suggested: race) — pass-the-hash toolkit command
+- pth-wmis (suggested: heisenbug) — pass-the-hash toolkit command
+- putty2john (suggested: heisenbug) — John the Ripper helper script
+- pw-inspector (suggested: race) — Hydra utility, not a standalone answer
+- pwsafe2john (suggested: heisenbug) — John the Ripper helper script
+- pyxswf (suggested: heisenbug) — oletools script, not a pentest tool
+- qemu-system-avr (suggested: race) — QEMU emulator binary, not a pentest tool
+- qemu-system-hexagon (suggested: heisenbug) — QEMU emulator binary, not a pentest tool
+- qemu-system-hppa (suggested: heisenbug) — QEMU emulator binary, not a pentest tool
+- qemu-system-i386 (suggested: leak) — QEMU system emulator, not a pentest tool
+- qemu-system-m68k (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-mips (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-mips64 (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-mips64el (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-mipsel (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-or1k (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-ppc (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-ppc64 (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-riscv32 (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-riscv64 (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-rx (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-s390x (suggested: race) — QEMU system emulator, not a pentest tool
+- qemu-system-sh4 (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-sh4eb (suggested: heisenbug) — QEMU system emulator, not a pentest tool
+- qemu-system-sparc (suggested: race) — QEMU system emulator, not a pentest tool
+- $ r2agent (suggested: heisenbug) — Command inside radare2, with a stray '$' prefix
+- $ ra6 (suggested: heisenbug) — Single command from an IPv6 toolkit, with a stray '$' prefix
+- rabin2 (suggested: heisenbug) — Single command inside radare2
+- racf2john (suggested: heisenbug) — Helper script inside John the Ripper
+- $ rad_counter (suggested: heisenbug) — FreeRADIUS utility command, with a stray '$' prefix
+- radclient (suggested: race) — FreeRADIUS client utility, not a pentest tool
+- $ radconf2json (suggested: heisenbug) — FreeRADIUS utility command, with a stray '$' prefix
+- raddict2json (suggested: heisenbug) — FreeRADIUS utility command
+- radeapclient (suggested: race) — FreeRADIUS utility command
+- radiff2 (suggested: heisenbug) — Single command inside radare2
+- radius2john (suggested: race) — Helper script inside John the Ripper
+- radmod2json (suggested: heisenbug) — FreeRADIUS utility command
+- radsecret (suggested: heisenbug) — FreeRADIUS utility command
+- radsniff (suggested: race) — FreeRADIUS utility command
+- radtest (suggested: race) — FreeRADIUS utility command
+- rafind2 (suggested: heisenbug) — Single command inside radare2
+- ragg2 (suggested: heisenbug) — Single command inside radare2
+- rahash2 (suggested: heisenbug) — Single command inside radare2
+- rapatch2 (suggested: heisenbug) — Single command inside radare2
+- rar2john (suggested: race) — Helper script inside John the Ripper
+- rarun2 (suggested: heisenbug) — Single command inside radare2
+- rasign2 (suggested: heisenbug) — Single command inside radare2
+- rasm2 (suggested: heisenbug) — Single command inside radare2
+- ravc2 (suggested: heisenbug) — Single command inside radare2
+- rawshark (suggested: heisenbug) — Command inside the Wireshark suite.
+- rax2 (suggested: heisenbug) — Utility command inside radare2.
+- rctest (suggested: heisenbug) — Small RF test utility, not a named pentest tool.
+- rd6 (suggested: heisenbug) — Command inside an IPv6 attack toolkit.
+- rdesktop (suggested: leak) — RDP client, not a pentest tool.
+- readpe (suggested: heisenbug) — Command inside the pev PE analysis toolkit.
+- recoverdm (suggested: heisenbug) — Data recovery utility, not a pentest tool.
+- recovermov (suggested: heisenbug) — Data recovery utility, not a pentest tool.
+- regdiff (suggested: heisenbug) — Registry comparison command, not a pentest tool.
+- reged (suggested: heisenbug) — Registry editor from chntpw, a utility command.
+- reglookup (suggested: race) — Registry forensics utility command.
+- reglookup-recover (suggested: heisenbug) — Companion command of reglookup.
+- reglookup-timeline (suggested: heisenbug) — Companion command of reglookup.
+- regpatch (suggested: heisenbug) — Samba registry utility command.
+- regshell (suggested: heisenbug) — Samba registry utility command.
+- regtree (suggested: heisenbug) — Samba registry utility command.
+- restic2john (suggested: heisenbug) — Helper script of John the Ripper.
+- rfcat_bootloader (suggested: heisenbug) — Component command of RfCat.
+- rfcat_msfrelay (suggested: heisenbug) — Component command of RfCat.
+- rfcat_server (suggested: heisenbug) — Component command of RfCat.
+- $ rfkill-reset (suggested: heisenbug) — System utility script.
+- $ rling (suggested: heisenbug) — Wordlist utility command.
+- robots.txt-check (suggested: heisenbug) — Small script, not a named tool.
+- rpcctl (suggested: heisenbug) — System RPC control command.
+- rs6 (suggested: heisenbug) — Command inside an IPv6 attack toolkit.
+- rt2rtc (suggested: heisenbug) — RainbowCrack table conversion command.
+- rtc2rt (suggested: heisenbug) — RainbowCrack table conversion command.
+- rtgen (suggested: leak) — RainbowCrack table generation command.
+- rtmerge (suggested: heisenbug) — RainbowCrack table merge command.
+- rulegen (suggested: heisenbug) — Rule generator script inside PACK.
+- samba-log-parser (suggested: heisenbug) — Samba log utility, not a pentest tool
+- samba-regedit (suggested: heisenbug) — Samba registry editor utility
+- sap2john (suggested: race) — John the Ripper helper script, out of scope
+- $ sco-tester (suggested: heisenbug) — BlueZ SCO test utility
+- $ scriptlive (suggested: heisenbug) — util-linux script replay command
+- sense2john (suggested: heisenbug) — John the Ripper helper script, out of scope
+- sharesec (suggested: heisenbug) — Samba share ACL utility
+- showmount (suggested: leak) — NFS client utility command
+- signal2john (suggested: race) — John the Ripper helper script, out of scope
+- sipdump2john (suggested: heisenbug) — John the Ripper helper script, out of scope
+- $ smb2-quota (suggested: heisenbug) — Samba SMB2 quota utility
+- $ smp-tester (suggested: heisenbug) — BlueZ test utility
+- sniffjoke-autotest (suggested: heisenbug) — Test script within SniffJoke
+- sniffjokectl (suggested: heisenbug) — Control command of SniffJoke
+- snmpbulkget (suggested: heisenbug) — Net-SNMP command
+- snmpbulkwalk (suggested: heisenbug) — Net-SNMP command
+- snmpdf (suggested: heisenbug) — Net-SNMP command
+- snmpget (suggested: leak) — Net-SNMP command
+- snmpgetnext (suggested: heisenbug) — Net-SNMP command
+- snmpnetstat (suggested: heisenbug) — Net-SNMP command
+- snmpping (suggested: heisenbug) — Net-SNMP command
+- snmpps (suggested: heisenbug) — Net-SNMP command, not a pentest tool itself
+- snmpset (suggested: heisenbug) — Net-SNMP command inside a suite
+- snmpstatus (suggested: heisenbug) — Net-SNMP command inside a suite
+- snmptable (suggested: heisenbug) — Net-SNMP command inside a suite
+- snmptest (suggested: heisenbug) — Net-SNMP command inside a suite
+- snmptls (suggested: heisenbug) — Net-SNMP command inside a suite
+- Snort (suggested: npe) — Defensive IDS, not a pentest tool
+- ss_spike (suggested: heisenbug) — SPIKE fuzzer script, not standalone tool
+- ssh2john (suggested: leak) — Helper script bundled with John the Ripper
+- sspr2john (suggested: heisenbug) — Helper script bundled with John the Ripper
+- starkiller-start (suggested: race) — Launcher command for Starkiller
+- starkiller-stop (suggested: race) — Stop command for Starkiller
+- staroffice2john (suggested: race) — Helper script bundled with John the Ripper
+- $ statd_spike (suggested: heisenbug) — SPIKE fuzzer script, not standalone tool
+- strip2john (suggested: heisenbug) — Helper script bundled with John the Ripper
+- stunnel (suggested: leak) — TLS wrapper proxy, not a pentest tool
+- stunnel3 (suggested: heisenbug) — stunnel wrapper, not a pentest tool
+- stunnel4 (suggested: heisenbug) — stunnel version, not a pentest tool
+- $ sunrpcfuzz (suggested: heisenbug) — SPIKE fuzzer script, not standalone tool
+- $ svcrack (suggested: heisenbug) — Command inside SIPVicious suite
+- $ svcrash (suggested: heisenbug) — Command inside SIPVicious suite
+- svmap (suggested: heisenbug) — Command inside SIPVicious suite
+- svreport (suggested: race) — Command inside SIPVicious suite
+- svwar (suggested: leak) — Command inside SIPVicious suite
+- tcpcapinfo (suggested: heisenbug) — Tcpreplay suite utility, not a pentest tool
+- tcpkill (suggested: race) — Single command within dsniff
+- tcpliveplay (suggested: heisenbug) — Tcpreplay suite utility
+- tcpnice (suggested: heisenbug) — Single command within dsniff
+- tcpprep (suggested: heisenbug) — Tcpreplay suite utility
+- telegram2john (suggested: heisenbug) — Hash-extraction script within John the Ripper, not a standalone tool.
+- tezos2john (suggested: heisenbug) — John the Ripper helper script, a single command inside a tool.
+- tgtsnarf (suggested: heisenbug) — Single command from the dsniff suite.
+- tigercron (suggested: heisenbug) — Cron helper script for Tiger, not a tool by itself.
+- tigerdeep (suggested: heisenbug) — Tiger hash utility, not a pentest tool.
+- tigexp (suggested: heisenbug) — Helper script within Tiger.
+- truecrypt2john (suggested: race) — John the Ripper helper script.
+- $ u2boat (suggested: heisenbug) — Snort unified2 converter command, not a pentest tool.
+- $ u2spewfoo (suggested: heisenbug) — Snort unified2 dump utility, not a pentest tool.
+- uaf2john (suggested: race) — John the Ripper helper script.
+- ubertooth-debug (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-dfu (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-ducky (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-dump (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-ego (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-follow (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-rx (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-scan (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-specan (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-specan-ui (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- ubertooth-util (suggested: heisenbug) — Single command in the Ubertooth toolset.
+- unafs (suggested: heisenbug) — John-suite utility command, not a standalone tool.
+- unicfgtst (suggested: heisenbug) — Config test command of unicornscan, not a standalone tool.
+- unshadow (suggested: leak) — A helper command inside John the Ripper.
+- vdi2john (suggested: race) — John the Ripper format conversion helper.
+- vmx2john (suggested: heisenbug) — John the Ripper format conversion helper.
+- vncpcap2john (suggested: heisenbug) — John the Ripper format conversion helper.
+- wapiti-getcookie (suggested: heisenbug) — Helper command within Wapiti.
+- $ whirlpooldeep (suggested: race) — Hashing utility, not a pentest tool.
+- whois (suggested: npe) — Generic lookup command, not a pentest tool.
+- wlancap2wpasec (suggested: heisenbug) — Small upload utility, not a standalone pentest tool.
+- WMIC (suggested: race) — Built-in Windows command, not a pentest tool.
+- wpaclean (suggested: leak) — Aircrack-ng capture cleanup utility.
+- wpapcap2john (suggested: heisenbug) — John the Ripper format conversion helper.
+- $ x11_spike (suggested: heisenbug) — SPIKE fuzzer component script.
+- $ xfreerdp (suggested: leak) — Generic RDP client, not a pentest tool.
+- $ xfreerdp3 (suggested: heisenbug) — Generic RDP client, not a pentest tool.
+- $ xkibitz (suggested: heisenbug) — Terminal sharing utility, not a pentest tool.
+- $ xtightvncviewer (suggested: leak) — Generic VNC viewer.
+- $ yarac (suggested: heisenbug) — YARA rule compiler command.
+- zed2john (suggested: race) — John the Ripper format conversion helper.
+- zip2john (suggested: race) — zip2john is a helper utility within John the Ripper, not a standalone tool.
+- Android Tamer (suggested: race) — Android Tamer is a distribution/VM, excluded as a distribution.
+- ArchStrike (suggested: heisenbug) — ArchStrike is a Linux distribution, out of scope.
+- AttifyOS (suggested: heisenbug) — AttifyOS is an IoT pentesting distribution, out of scope.
+- Auto Package Test (suggested: heisenbug) — Auto Package Test is a Debian packaging tool, not pentesting.
+- BackBox (suggested: race) — BackBox is a Linux distribution, out of scope.
+- BlackArch (suggested: leak) — BlackArch is a distribution, explicitly out of scope.
+- Buscador (suggested: heisenbug) — Buscador is an OSINT virtual machine distribution, out of scope.
+- Commando VM (suggested: race) — Commando VM is a Windows distribution/environment, out of scope.
+- FuzzDB (suggested: race) — Fuzzing payload database, a wordlist-style collection, not a program.
+- Hackers Next Door (suggested: off-by-one) — A learning resource/community, not a tool.
+- Kali Linux Tools (suggested: leak) — A collection of tools, not a single tool.
+- OWASP NodeGoat (suggested: race) — NodeGoat is a deliberately vulnerable app, a target, not a tool.
+- OWASP Security Shepherd (suggested: race) — Security Shepherd is a training platform with vulnerable apps, not a tool.
+- Parrot Security OS | Parrot (suggested: leak) — Parrot OS is a distribution, excluded by scope.
+- PentestBox (suggested: race) — PentestBox is a Windows distribution/collection of tools, excluded.
+- Pentoo (suggested: race) — Pentoo is a Gentoo-based distribution, excluded.
+- SecLists (suggested: leak) — SecLists is a wordlist collection, explicitly out of scope.
+- ARPalert (suggested: leak) — ARPalert is a defensive ARP monitoring tool.
+- arpon (suggested: race) — ARPon is a defensive ARP poisoning protection daemon.
+- arpwatch (suggested: npe) — arpwatch is a defensive ARP monitoring tool.
+- Artillery (suggested: npe) — Artillery is a defensive honeypot/monitoring tool.
+- atftp (suggested: race) — atftp is a plain TFTP client.
+- atftpd (suggested: race) — atftpd is a plain TFTP server.
+- crack-common (suggested: heisenbug) — crack-common is a Debian support package of wordlist data, not a tool.
+- ctf-tools (suggested: heisenbug) — ctf-tools is a collection of tools, not one tool
+- DVWA (suggested: leak) — DVWA is a deliberately vulnerable app, a target, not a testing tool.
+- edb-debugger-plugins (suggested: heisenbug) — Plugins for edb-debugger, which scope excludes.
+- exploitdb-bin-sploits (suggested: heisenbug) — Package of exploit binaries from Exploit-DB, a collection
+- fabacab (suggested: heisenbug) — fabacab is a GitHub username, not a tool.
+- ffuf-scripts (suggested: heisenbug) — ffuf-scripts is a collection of scripts for ffuf, not a tool itself.
+- ftester $ freport (suggested: heisenbug) — Page artifact combining ftester and freport, not a single tool name.
+- git-all (suggested: heisenbug) — Debian metapackage, not a tool.
+- google-nexus-tools (suggested: heisenbug) — Android device utilities, not a pentest tool.
+- heartbleed-honeypot (suggested: heisenbug) — Defensive honeypot, not a pentest tool.
+- honeyd (suggested: leak) — honeyd is a honeypot, a defensive tool.
+- honeypy (suggested: heisenbug) — honeypy is a honeypot, a defensive tool.
+- HonSSH (suggested: heisenbug) — HonSSH is an SSH honeypot, a defensive tool.
+- hostsman $ (suggested: heisenbug) — hostsman is a hosts-file editor, not a pentest tool.
+- InnoUnp (suggested: heisenbug) — InnoUnp is an Inno Setup unpacker, not a pentest tool.
+- llm-tools-nmap (suggested: heisenbug) — Plugin wrapping nmap for llm, not a standalone tool.
+- luksipc (suggested: heisenbug) — LUKS disk encryption converter, not a pentest tool.
+- mailsend-go (suggested: race) — Plain command-line mail sender.
+- malboxes (suggested: heisenbug) — Malware analysis VM builder, not pentest.
+- maltego-teeth (suggested: race) — Maltego transforms, a plugin of another tool.
+- MAT (suggested: leak) — Metadata Anonymisation Toolkit; privacy tool, not pentesting.
+- obsidian $ (suggested: race) — Obsidian is a note-taking app, not a pentest tool.
+- PayloadsAllTheThings (suggested: leak) — Repository of payloads and wordlists, not a program
+- PowerShell (suggested: npe) — PowerShell is a general shell/language, not a pentest tool itself.
+- recoverdm $ mergebad (suggested: heisenbug) — recoverdm is a disk data recovery tool, not pentesting.
+- REDasm (suggested: race) — REDasm is a disassembler, a reverse engineering tool, not a pentest tool.
+- Redress (suggested: heisenbug) — Redress is a Go binary analysis tool, not a pentest tool.
+- RetDec (suggested: race) — RetDec is a decompiler, a reverse engineering tool.
+- rz-ghidra (suggested: heisenbug) — Ghidra decompiler plugin for Rizin; a plugin, not a pentest tool.
+- sentrypeer (suggested: race) — VoIP honeypot, a defensive tool rather than a pentest tool.
+- Snowman (suggested: heisenbug) — Snowman is a decompiler, not a penetration testing tool.
+- ssdeep (suggested: heisenbug) — ssdeep is a fuzzy-hashing forensics tool, not a pentest tool.
+- Suricata (suggested: npe) — Suricata is an IDS/IPS defensive tool, not a pentest tool.
+- tcpcopy (suggested: race) — tcpcopy is a traffic replay tool for load testing, not pentesting.
+- tdb-tools (suggested: race) — tdb-tools is a Samba trivial database utility package, not a pentest tool.
+- tiger-otheros (suggested: heisenbug) — tiger-otheros is a Tiger audit tool data package, not a standalone tool.
+- Traceroute (suggested: npe) — Traceroute is a general network diagnostic utility, not a pentest tool.
+- Vinetto (suggested: race) — Vinetto is a forensic thumbs.db parser, not pentesting.
+- ViperMonkey (suggested: heisenbug) — ViperMonkey is a VBA emulator for malware analysis.
+- visualize-logs (suggested: heisenbug) — visualize-logs is a log visualization script, not pentesting tool.
+- Vivisect (suggested: race) — Vivisect is a binary analysis/reverse engineering framework.
+- VMCloak (suggested: heisenbug) — VMCloak is a malware sandbox VM creation tool.
+- volatility-extra (suggested: heisenbug) — volatility-extra is a plugin collection for Volatility, not pentesting.
+- vsvbp (suggested: heisenbug) — vsvbp is a vector bin packing solver, not pentesting.
+- webhttrack (suggested: race) — WebHTTrack is a website copier, not a pentest tool per se.
+- wifi-arsenal (suggested: race) — A curated list of wifi tools, not a tool
+- wifichannelmonitor (suggested: heisenbug) — NirSoft wifi channel monitor, not an attack tool
+- Zeek (suggested: leak) — Defensive network monitor, not a pentest tool.
+- zeek-aux (suggested: race) — Auxiliary utilities for Zeek, a defensive monitor.
+- zerowine (suggested: heisenbug) — Malware analysis sandbox, not a pentest tool.
+- zonedb (suggested: heisenbug) — Domain zone data tool, not a pentest tool.
+- zonedb $ zonedb (suggested: heisenbug) — Malformed listing fragment containing a shell prompt.

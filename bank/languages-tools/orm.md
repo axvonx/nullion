@@ -25,6 +25,9 @@ id: orm · domain: languages-tools · status: approved
 - Mongoose | Mongoose ODM (auto)
 - LINQ to SQL | LINQ2SQL (auto)
 - Doctrine | Doctrine ORM (auto)
+- Java Persistence API (auto)
+- Django (auto)
+- Java Persistence API (JPA) | JPA 2.0 (auto)
 
 ## Memory leak
 - OpenJPA | Apache OpenJPA (auto)
@@ -52,10 +55,20 @@ id: orm · domain: languages-tools · status: approved
 - Castle ActiveRecord (auto)
 - go-pg (auto)
 - SQLObject (auto)
+- Drizzle ORM (auto)
+- Enterprise Objects Framework | Enterprise Objects (auto)
+- RedBeanPHP (auto)
+- Beanie (auto)
 
 ## Race condition
 - Ormar (auto)
 - Storm | Storm ORM (auto)
+- Bookshelf (auto)
+- DBIx::Class (auto)
+- Qcodo (auto)
+- gorp (auto)
+- Pop (auto)
+- TopLink for Smalltalk | TOPLink/Smalltalk (auto)
 
 ## Heisenbug
 - Ming (auto)
@@ -75,10 +88,35 @@ id: orm · domain: languages-tools · status: approved
 - Peewee (auto)
 - DataMapper (auto)
 - minidb (auto)
+- upper/db (auto)
+- DBvolution (auto)
+- FreeSql (auto)
+- Kodo (auto)
+- Orator (auto)
+- BeeORM (auto)
+- Bob (auto)
+- qbs (auto)
+- reform (auto)
+- rel (auto)
+- xUtils3 (auto)
+- OpenRecord (auto)
+- Redbean (auto)
+- LiteSQL | LiteSQL C++ Object Persistence Framework (auto)
+- go-firestorm (auto)
+- go-queryset (auto)
+- SQLBoiler (auto)
 
 ## Bit Flip
 - Java Data Objects | JDO
   note: The JDO 2.0 spec (JSR 243) failed its first JCP Executive Committee ballot in early 2005, during the vendor fight over EJB 3/JPA, and passed only on a re-vote.
 
 ## Inbox
-- upper/db (suggested: heisenbug)
+- CakePHP (suggested: leak)
+- JPA (suggested: npe)
+- WebObjects (suggested: race)
+- beego (suggested: race)
+- Base One Foundation Component Library (suggested: race)
+- go-store (suggested: heisenbug)
+- Prisma Client Go (suggested: race)
+- relate (suggested: heisenbug)
+- web2py (suggested: race)

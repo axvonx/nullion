@@ -1,0 +1,390 @@
+# Missed-guess triage: quantum-algorithm.md (2026-12-06)
+
+## quantum-algorithm · Name a quantum algorithm
+
+- 10.1103/RevModPhys.82.1 (×1): not an answer: This is a DOI for a review article, not an algorithm name.
+- 2010RvMP...82....1C (×1): not an answer: This is a bibliographic code for a paper, not an algorithm name.
+- Acoustic levitation (×1): not an answer: This is a physical phenomenon, not a quantum algorithm.
+- Adiabatic Quantum Optimization (×1): **to the Inbox** as Adiabatic quantum optimization (leak): A named quantum algorithm family from the literature (Farhi et al., 2000).
+- Adiabatic quantum computation (×1): **to the Inbox** as Adiabatic quantum computation (race): A named quantum computing model that is used to run quantum algorithms, covered in the literature.
+- Algorithm (×1): not an answer: This is a generic word, not a named quantum algorithm.
+- Algorithmic cooling (×1): **to the Inbox** as Algorithmic cooling (race): A named quantum procedure for cooling qubits, described in the literature (Boykin et al.).
+- All products (×1): not an answer: This is not a named algorithm.
+- AlphaEvolve (×1): not an answer: This is a classical AI coding system from DeepMind, not a quantum algorithm.
+- Andrew Childs' lecture notes on quantum algorithms (×1): not an answer: These are lecture notes, not a named algorithm.
+- Andris Ambainis (×1): not an answer: This is a researcher's name, not an algorithm.
+- Anti-gravity (×1): not an answer: This is a physics concept, not a quantum algorithm.
+- Aram Harrow (×1): not an answer: This is a researcher's name, not an algorithm.
+- Archived (×1): not an answer: This is a status word, not an algorithm.
+- BB84 (×1): not an answer: This is a quantum key distribution protocol run over a quantum channel, not an algorithm for a quantum computer.
+- BHT (×1): the model's name 'BHT algorithm' is already in the bank: The Brassard–Høyer–Tapp quantum algorithm for collision finding, from the literature.
+- BPP (×1): not an answer: This is a complexity class, not an algorithm.
+- BQP (×1): not an answer: This is a complexity class, not an algorithm.
+- Background (×1): not an answer: This is a generic word, not an algorithm.
+- Bacon–Shor (×1): not an answer: This is a quantum error-correcting code, not an algorithm.
+- Bell test (×1): not an answer: This is an experiment for testing nonlocality, not an algorithm.
+- Bell's (×1): not an answer: This is an incomplete name and not an algorithm.
+- Bibcode (×1): not an answer: This is a bibliographic identifier format, not an algorithm.
+- Block Encoding (×1): not an answer: This is a subroutine technique used within algorithms, not a named algorithm.
+- Bohmian mechanics (×1): not an answer: This is an interpretation of quantum theory, not an algorithm.
+- Born rule (×1): not an answer: The Born rule is a postulate of quantum mechanics that gives measurement probabilities, not an algorithm.
+- Boson Sampling (×1): **to the Inbox** as Boson Sampling (leak): Boson Sampling is a named quantum sampling protocol from Aaronson and Arkhipov (2011) meant for photonic quantum devices.
+- Boson sampling (×1): already added to the Inbox earlier in this run: Boson Sampling is a named quantum sampling protocol from Aaronson and Arkhipov (2011) meant for photonic quantum devices.
+- Bra–ket notation (×1): not an answer: Bra–ket (Dirac) notation is a mathematical notation for quantum states, not an algorithm.
+- CSS (×1): not an answer: CSS (Calderbank–Shor–Steane) names a family of error-correcting codes, not an algorithm.
+- Casimir effect (×1): not an answer: The Casimir effect is a physical phenomenon, not an algorithm.
+- Category (×1): not an answer: Category is not a quantum algorithm.
+- Cavity QED (×1): not an answer: Cavity QED is a physical research field and experimental setup, not an algorithm.
+- Charge qubit (×1): not an answer: A charge qubit is a type of hardware qubit, not an algorithm.
+- Cheatsheet (×1): not an answer: A cheatsheet is a reference document, not a quantum algorithm.
+- Chern-Simons (×1): not an answer: Chern-Simons theory is a topological field theory, not a quantum algorithm.
+- Circuit QED (×1): not an answer: Circuit QED is a hardware architecture for superconducting qubits, not an algorithm.
+- Cirq (×1): not an answer: Cirq is a Python framework for writing quantum circuits, not an algorithm.
+- Classical capacity (×1): not an answer: Classical capacity is an information-theoretic quantity, not an algorithm.
+- Classical capacity entanglement-assisted (×1): not an answer: Entanglement-assisted classical capacity is an information-theoretic quantity, not an algorithm.
+- Classical mechanics (×1): not an answer: Classical mechanics is a branch of physics, not a quantum algorithm.
+- Cloak of invisibility (×1): not an answer: This is a joke or fictional reference, not a quantum algorithm.
+- Codes 5 qubit (×1): not an answer: The five-qubit code is a quantum error-correcting code, not an algorithm.
+- Collapse (×1): not an answer: Wavefunction collapse is a concept in quantum measurement, not an algorithm.
+- Complementarity (×1): not an answer: Complementarity is a quantum principle, not an algorithm.
+- Consciousness causes collapse (×1): not an answer: This is a speculative interpretation, not an algorithm.
+- Consistent histories (×1): not an answer: Consistent histories is an interpretation of quantum mechanics, not an algorithm.
+- Continuous-variable quantum information (×1): not an answer: This is a research field, not a named algorithm.
+- Copenhagen (×1): not an answer: The Copenhagen interpretation is a philosophical framework for quantum mechanics, not an algorithm.
+- DQC1 (×1): **to the Inbox** as DQC1 (heisenbug): DQC1 (Deterministic Quantum Computation with One Clean Qubit) is a named quantum computation model from Knill and Laflamme (1998).
+- Davisson–Germer (×1): not an answer: This is an electron diffraction experiment, not an algorithm.
+- Decoherence (×1): not an answer: This is a physical phenomenon, not an algorithm.
+- Decoy state (×1): not an answer: This is a QKD protocol technique for quantum communication, not an algorithm for a quantum computer.
+- Degenerate levels (×1): not an answer: This is a concept about energy states, not an algorithm.
+- Delayed-choice quantum eraser (×1): not an answer: This is a physics experiment, not an algorithm.
+- Density matrix (×1): not an answer: This is a mathematical object describing quantum states, not an algorithm.
+- DiVincenzo's criteria (×1): not an answer: These are requirements for building quantum computers, not an algorithm.
+- Digital scent technology (×1): not an answer: This is an unrelated sensory-tech concept, not a quantum algorithm.
+- Dirac (×1): not an answer: This is a person's name (Paul Dirac), not an algorithm.
+- Double-slit (×1): not an answer: This is a physics experiment, not an algorithm.
+- EPR paradox (×1): not an answer: This is a thought experiment about entanglement, not an algorithm.
+- EQP (×1): not an answer: EQP is a complexity class (exact quantum polynomial time), not an algorithm.
+- Eastin–Knill (×1): not an answer: This is a theorem about quantum error correction, not an algorithm.
+- Element distinctness problem (×1): **to the Inbox** as Element distinctness (race): Ambainis's quantum walk algorithm for the element distinctness problem is a named quantum algorithm in the literature.
+- Elitzur–Vaidman (×1): not an answer: This is a bomb-testing thought experiment (interaction-free measurement), not an algorithm.
+- Emerging technologies (×1): not an answer: This is a generic phrase, not a named algorithm.
+- Energy level (×1): not an answer: This is a physics concept, not an algorithm.
+- Energy level Ground state (×1): not an answer: This is a physics concept, not an algorithm.
+- Ensemble (×1): not an answer: This is a generic term for a statistical collection of states, not an algorithm.
+- Entanglement (×1): not an answer: This is a physical phenomenon, not an algorithm.
+- Entanglement distillation (×1): not an answer: This is a protocol for purifying entanglement, not a quantum algorithm.
+- Entanglement swapping (×1): not an answer: This is a communication protocol, not a quantum algorithm.
+- Entanglement-assisted (×1): not an answer: This is an incomplete term, not a named algorithm.
+- Equations (×1): not an answer: This is a generic word, not a named algorithm.
+- Ethical hacker lab (×1): not an answer: This is not a quantum algorithm.
+- Excited state (×1): not an answer: A physical state, not a named algorithm; the related VQD is not named here.
+- Experiments (×1): not an answer: Not an algorithm name.
+- Extensions (×1): not an answer: Not an algorithm name.
+- Feynman's algorithm (×1): not an answer: Feynman's quantum simulation idea is not a standardly named algorithm, so this is unsure.
+- Fields (×1): not an answer: Not an algorithm name.
+- Flux qubit (×1): not an answer: A superconducting qubit design, not an algorithm.
+- Fock-state (×1): not an answer: A quantum state, not an algorithm.
+- Force field (×1): not an answer: A classical molecular-simulation model, not a quantum algorithm.
+- Force field Plasma window (×1): not an answer: Not an algorithm; a joke or unrelated term.
+- Forest/Rigetti QCS (×1): not an answer: A cloud platform, not an algorithm.
+- Formulations (×1): not an answer: Not an algorithm name.
+- Franck–Hertz (×1): not an answer: A classical physics experiment, not a quantum algorithm.
+- Fundamentals (×1): not an answer: Not an algorithm name.
+- GKP (×1): not an answer: A bosonic error-correcting code, not an algorithm.
+- Gauss sum (×1): not an answer: Gauss-sum estimation is not a clearly named quantum algorithm in the literature, so this is unsure.
+- General (×1): not an answer: Not an algorithm name.
+- Gleason's (×1): not an answer: Gleason's theorem is a mathematical result, not an algorithm.
+- Glossary (×1): not an answer: Not an algorithm name.
+- Gottesman–Knill (×1): not an answer: A theorem on classical simulation of Clifford circuits, not a quantum algorithm.
+- Ground state (×1): not an answer: A physical state; no named algorithm is implied.
+- HOMFLY polynomials (×1): **to the Inbox** as HOMFLY polynomial estimation (race): Jordan and Wocjan gave a named quantum algorithm for estimating HOMFLY polynomial knot invariants.
+- Hadamard test (×1): **to the Inbox** as Hadamard test (leak): A named quantum circuit protocol from the literature for estimating expectation values, often used as a subroutine.
+- Hadamard transform (×1): not an answer: A basic transform or gate, not a named algorithm.
+- Hamiltonian (×1): not an answer: An operator, not an algorithm.
+- Hamiltonian oracle model (×1): not an answer: A query model for complexity, not a named algorithm.
+- Hamiltonian quantum computation (×1): not an answer: This names a computing model or paradigm, not a specific named algorithm.
+- Hamiltonian simulation (×1): **to the Inbox** as Hamiltonian simulation (npe): Hamiltonian simulation is a standard named quantum algorithm class, with methods such as Lloyd's and Berry et al.'s.
+- Hardware Tracker (×1): not an answer: This is not a quantum algorithm.
+- Heisenberg (×1): not an answer: This is a physicist's name and a model, not a quantum algorithm.
+- Heuristic No theoretical bound (×1): not an answer: This is a description of a heuristic, not a named algorithm.
+- Hidden linear function problem (×1): **to the Inbox** as Hidden linear function problem (race): Bravyi, Gosset and König gave a named quantum algorithm for this problem, which is rare to recall.
+- Hidden matching (×1): **to the Inbox** as Hidden matching (race): Gavinsky et al. gave a named quantum algorithm for the hidden matching problem.
+- Hidden shift problem (×1): **to the Inbox** as Hidden shift problem (race): Childs and van Dam, among others, gave named quantum algorithms for the hidden shift problem.
+- Hidden subgroup (×1): **to the Inbox** as Hidden subgroup problem (leak): The hidden subgroup problem has named quantum algorithms, such as Shor's, and is fairly well known, though the guess is incomplete.
+- Hidden subgroup problem (×1): already added to the Inbox earlier in this run: The hidden subgroup problem is the framework behind Shor's algorithm and has named quantum algorithms.
+- Hidden-variable (×1): not an answer: This is an interpretation concept in quantum foundations, not an algorithm.
+- Hidden-variable Local Superdeterminism (×1): not an answer: This is a foundational physics idea, not an algorithm.
+- History Timeline (×1): not an answer: This is not a quantum algorithm.
+- Holevo's (×1): not an answer: Holevo's bound is an information-theoretic result, not an algorithm, and the guess is incomplete.
+- IBM Quantum Platform (×1): not an answer: This is a cloud service, not an algorithm.
+- ISBN (×1): not an answer: This is a book-numbering standard, not a quantum algorithm.
+- Immersive virtual reality (×1): not an answer: This is not a quantum algorithm.
+- Independence (×1): not an answer: This is a generic word, not a named quantum algorithm.
+- Interaction (×1): not an answer: This is a generic word, not a named quantum algorithm.
+- Interference (×1): not an answer: This is a physical phenomenon, not a named algorithm.
+- Interpretations (×1): not an answer: This refers to interpretations of quantum mechanics, not an algorithm.
+- Introduction (×1): not an answer: This is a generic word, not a named algorithm.
+- Jones (×1): not an answer: This is an incomplete name and could refer to several things, so I am unsure.
+- Jones polynomials (×1): **to the Inbox** as Jones polynomial approximation (race): Aharonov, Jones and Landau gave a named quantum algorithm for approximating Jones polynomials.
+- KLM protocol (×1): not an answer: The Knill-Laflamme-Milburn scheme is a linear-optics quantum computing protocol rather than a named algorithm.
+- Klein–Gordon (×1): not an answer: It is a relativistic wave equation from field theory, not a quantum algorithm.
+- LOCC (×1): not an answer: It is a class of entanglement-manipulation protocols, not an algorithm for a quantum computer.
+- Linear optical QC (×1): not an answer: It names a hardware or computing model, not a specific algorithm.
+- List (×1): not an answer: It is a generic word, not a named quantum algorithm.
+- List of quantum algorithms (×1): not an answer: It is a Wikipedia article title, not an algorithm.
+- Local (×1): not an answer: It is a generic word, not a named quantum algorithm.
+- Mach–Zehnder interferometer (×1): not an answer: It is an optical instrument, not a quantum algorithm.
+- Magic state distillation (×1): not an answer: It is a fault-tolerance protocol subroutine rather than a named algorithm, so this is a judgement call.
+- Magnetocaloric effect (×1): not an answer: It is a thermodynamic physical effect, not a quantum algorithm.
+- Majorana (×1): not an answer: It names a particle or qubit type, not an algorithm.
+- Many-worlds (×1): not an answer: It is an interpretation of quantum mechanics, not an algorithm.
+- Matrix mechanics (×1): not an answer: It is a historical formulation of quantum mechanics, not an algorithm.
+- Measurement (×1): not an answer: It is a generic concept, not a named quantum algorithm.
+- Monogamy of entanglement (×1): not an answer: It is a property of entanglement, not an algorithm.
+- More on our editorial stance → (×1): not an answer: It is website navigation text, not an algorithm.
+- NISQ era (×1): not an answer: It names a hardware era, not an algorithm.
+- NP-complete (×1): not an answer: It is a complexity-class term, not a quantum algorithm.
+- NV center (×1): not an answer: It is a diamond defect used as hardware, not an algorithm.
+- Neutral atom QC (×1): not an answer: It names a hardware platform, not an algorithm.
+- Newsletter (×1): not an answer: It is a generic word, not a quantum algorithm.
+- No-broadcasting (×1): not an answer: It is a theorem about quantum states, not an algorithm.
+- No-cloning (×1): not an answer: It is a theorem about quantum states, not an algorithm.
+- No-communication (×1): not an answer: It is a theorem about quantum correlations, not an algorithm.
+- No-deleting (×1): not an answer: It is a theorem about quantum states, not an algorithm.
+- No-hiding (×1): not an answer: It is a theorem about quantum information, not an algorithm.
+- No-teleportation (×1): not an answer: Names a no-go theorem about quantum states, not a quantum algorithm.
+- Non-local quantum computation (×1): not an answer: A computational model or protocol setting, not a named algorithm.
+- Nonlocality (×1): not an answer: A physical phenomenon, not an algorithm.
+- Objective collapse (×1): not an answer: A class of interpretations of quantum mechanics, not an algorithm.
+- Old quantum theory (×1): not an answer: A historical period of physics, not an algorithm.
+- One-way quantum computer (×1): not an answer: A model of quantum computation, not a named algorithm.
+- One-way quantum computer cluster state (×1): not an answer: A resource state for a computational model, not an algorithm.
+- OpenQASM (×1): not an answer: A quantum assembly language, not an algorithm.
+- Oracle separation Provable in the oracle model only (×1): not an answer: A descriptive phrase about complexity results, not a named algorithm.
+- Other (×1): not an answer: Not a name of any algorithm.
+- PBR (×1): not an answer: The Pusey-Barrett-Rudolph theorem about the reality of quantum states, not an algorithm.
+- PQC Audit (×1): not an answer: Not a recognised quantum algorithm.
+- Path integral Monte Carlo (×1): not an answer: A classical simulation method, not a quantum algorithm.
+- Path-integral (×1): not an answer: A formalism in physics, not a quantum algorithm.
+- Pauli (×1): not an answer: Refers to Pauli matrices or operators, not an algorithm.
+- Pell's equation (×1): not an answer: A classical number theory problem; the quantum result for it is not a named algorithm.
+- Phase qubit (×1): not an answer: A superconducting qubit type, not an algorithm.
+- Phase-space (×1): not an answer: A mathematical or physics concept, not an algorithm.
+- Phased-array optics (×1): not an answer: An optical technology, not a quantum algorithm.
+- Physical implementations (×1): not an answer: A generic phrase about hardware, not an algorithm.
+- Plasma window (×1): not an answer: A physical device, not an algorithm.
+- Playground (×1): not an answer: Not an algorithm.
+- Popper (×1): not an answer: A philosopher of science, not an algorithm.
+- Post-quantum cryptography (×1): not an answer: Classical cryptography designed to resist quantum attacks, not a quantum algorithm.
+- PostBQP (×1): not an answer: A complexity class, not an algorithm.
+- Primality test (×1): not an answer: Primality testing is a classical problem; no established named quantum primality test exists.
+- Q# (×1): not an answer: Q# is Microsoft's quantum programming language, not an algorithm.
+- QBism (×1): not an answer: QBism is an interpretation of quantum mechanics, not an algorithm.
+- QIP (×1): not an answer: QIP means quantum information processing, a field or conference, not an algorithm.
+- QMA (×1): not an answer: QMA is a complexity class (Quantum Merlin-Arthur), not an algorithm.
+- QML Reality Check (×1): not an answer: This is a benchmarking paper on quantum machine learning, not an algorithm.
+- Qiskit (×1): not an answer: Qiskit is an open-source SDK for quantum computing, not an algorithm.
+- Quantum (×1): not an answer: Too generic; it does not name a specific algorithm.
+- Quantum Algorithm Zoo (×1): not an answer: It is a catalogue of quantum algorithms, not an algorithm itself.
+- Quantum Generative Adversarial Networks (×1): **to the Inbox** as QGAN (race): Quantum generative adversarial networks are a named quantum machine learning model in the literature (Lloyd and Weedbrook 2018).
+- Quantum Kernel Methods (×1): not an answer: This is a broad family of methods rather than one named algorithm.
+- Quantum Outpost (×1): not an answer: No known quantum algorithm has this name.
+- Quantum Turing machine (×1): not an answer: It is a computational model (Deutsch 1985), not an algorithm.
+- Quantum Walks (×1): not an answer: Quantum walks are a general technique; the plural names no specific algorithm.
+- Quantum algorithm (×1): not an answer: Generic restatement of the category, not a named algorithm.
+- Quantum algorithm for linear systems of equations (×1): the model's name 'HHL algorithm' is already in the bank: This describes the Harrow-Hassidim-Lloyd (HHL) algorithm, a named quantum algorithm for solving linear systems.
+- Quantum algorithms (×1): not an answer: Plural generic category, not a named algorithm.
+- Quantum amplifier (×1): not an answer: No established quantum algorithm has this name; the real primitive is amplitude amplification.
+- Quantum annealing (×1): not an answer: It is a computing paradigm or heuristic, not a specific named algorithm.
+- Quantum artificial life (×1): not an answer: This is a research concept or demonstration, not an established quantum algorithm.
+- Quantum biology (×1): not an answer: Quantum biology is a research field studying quantum effects in living systems.
+- Quantum bus (×1): not an answer: A quantum bus is a hardware interconnect concept, not an algorithm.
+- Quantum cellular automata (×1): not an answer: This is a computational model, not a named algorithm.
+- Quantum cellular automata Quantum finite automata (×1): not an answer: Garbled entry naming automaton models, not an algorithm.
+- Quantum channel (×1): not an answer: A quantum channel is a mathematical concept describing state transformations, not an algorithm.
+- Quantum channel quantum network (×1): not an answer: A network or communication concept, not a named quantum algorithm.
+- Quantum chaos (×1): not an answer: A field of physics studying chaos in quantum systems, not an algorithm.
+- Quantum chemistry (×1): not an answer: A field of study; its algorithms (such as VQE) are named separately.
+- Quantum circuit (×1): not an answer: A computational model or structure, not a named algorithm.
+- Quantum circuit quantum logic gate (×1): not an answer: Hardware or model terminology, not a named algorithm.
+- Quantum coin flipping (×1): not an answer: A two-party cryptographic protocol, not an algorithm run on a quantum computer.
+- Quantum communication (×1): not an answer: A field of communication, not a named algorithm.
+- Quantum complexity theory (×1): not an answer: A branch of theoretical computer science, not an algorithm.
+- Quantum computing (×1): not an answer: The general field, not a named algorithm.
+- Quantum computing Timeline (×1): not an answer: A history topic, not an algorithm.
+- Quantum computing models (×1): not an answer: A category of computing models, not a named algorithm.
+- Quantum computing scaling laws (×1): not an answer: A set of resource-scaling considerations, not an algorithm.
+- Quantum computing timeline (×1): not an answer: A history topic, not an algorithm.
+- Quantum cosmology (×1): not an answer: A physics subfield, not an algorithm.
+- Quantum cryptography (×1): not an answer: A field of secure communication, not a single named algorithm.
+- Quantum differential calculus (×1): not an answer: A mathematical framework, not an algorithm.
+- Quantum dynamics (×1): not an answer: A physics concept about how quantum states evolve, not an algorithm.
+- Quantum electronics (×1): not an answer: A physics and engineering field, not an algorithm.
+- Quantum eraser (×1): not an answer: A physics experiment, not an algorithm.
+- Quantum error correction (×1): not an answer: A technique or field, not a named algorithm.
+- Quantum field theory (×1): not an answer: A physics framework, not an algorithm.
+- Quantum field theory History (×1): not an answer: A history topic in physics, not an algorithm.
+- Quantum finite automata (×1): not an answer: A computational model, not a named algorithm.
+- Quantum fluctuation (×1): not an answer: A physics phenomenon, not an algorithm.
+- Quantum geometry (×1): not an answer: A physics and mathematics field, not an algorithm.
+- Quantum gravity (×1): not an answer: A theory of physics, not an algorithm.
+- Quantum image processing (×1): not an answer: A broad research field, not a named algorithm.
+- Quantum imaging (×1): not an answer: A broad research field, not a named algorithm.
+- Quantum information (×1): not an answer: A broad field, not a named algorithm.
+- Quantum information science (×1): not an answer: A broad field, not a named algorithm.
+- Quantum information science Quantum mechanics topics (×1): not an answer: Not a coherent name; it merges two unrelated topics.
+- Quantum key distribution (×1): not an answer: A communication protocol run over quantum channels, not an algorithm for a quantum computer.
+- Quantum key distribution BB84 (×1): not an answer: BB84 is a key-distribution protocol, not an algorithm designed to run on a quantum computer.
+- Quantum logic (×1): not an answer: A mathematical framework and concept, not an algorithm.
+- Quantum logic gates (×1): not an answer: Circuit primitives, not a named algorithm.
+- Quantum machine (×1): not an answer: Not a recognised named algorithm or term.
+- Quantum machine learning (×1): not an answer: A broad research field, not a named algorithm.
+- Quantum machine learning quantum neural network (×1): not an answer: Two generic terms merged; not a named algorithm.
+- Quantum measurement problem (×1): not an answer: A conceptual problem in quantum foundations, not an algorithm.
+- Quantum mechanics (×1): not an answer: A physical theory, not an algorithm.
+- Quantum mechanics topics (×1): not an answer: A subject area, not an algorithm.
+- Quantum metamaterial (×1): not an answer: A materials concept, not an algorithm.
+- Quantum metrology (×1): not an answer: A research field, not a named algorithm.
+- Quantum mind (×1): not an answer: A speculative philosophical idea, not an algorithm.
+- Quantum money (×1): not an answer: A cryptographic scheme concept, not an algorithm run on a quantum computer.
+- Quantum mysticism (×1): not an answer: A pseudoscientific notion, not an algorithm.
+- Quantum network (×1): not an answer: An infrastructure concept, not an algorithm.
+- Quantum neural network (×1): not an answer: A generic model class rather than a single named algorithm.
+- Quantum optics (×1): not an answer: A branch of physics, not an algorithm.
+- Quantum optimization (×1): not an answer: A generic problem class; the named algorithms (e.g. QAOA) are not given.
+- Quantum optimization algorithms (×1): not an answer: A category of algorithms, not a named instance.
+- Quantum processor benchmarks (×1): not an answer: Hardware benchmarking, not an algorithm.
+- Quantum processors (×1): not an answer: Hardware, not an algorithm.
+- Quantum processors cloud-based (×1): not an answer: Hardware service, not an algorithm.
+- Quantum programming (×1): not an answer: A practice, not a named algorithm.
+- Quantum secret sharing (×1): not an answer: A family of cryptographic protocols, not a specific algorithm.
+- Quantum sensing (×1): not an answer: An application field, not an algorithm.
+- Quantum simulation (×1): not an answer: A field of study, not a named algorithm.
+- Quantum simulator (×1): not an answer: A device or software tool, not an algorithm.
+- Quantum spacetime (×1): not an answer: A physics concept, not an algorithm.
+- Quantum speed limit (×1): not an answer: A physics bound, not an algorithm.
+- Quantum state (×1): not an answer: A basic concept, not an algorithm.
+- Quantum state purification (×1): not an answer: A protocol or process, not a named algorithm.
+- Quantum state quantum jump (×1): not an answer: Garbled; quantum jumps are a physics concept, not an algorithm.
+- Quantum statistical mechanics (×1): not an answer: A physics field, not an algorithm.
+- Quantum stochastic calculus (×1): not an answer: A mathematical field, not an algorithm.
+- Quantum supremacy (×1): not an answer: A milestone concept, not an algorithm.
+- Quantum teleportation (×1): not an answer: A communication protocol rather than an algorithm.
+- Quantum teleportation quantum energy teleportation (×1): not an answer: Garbled combination of protocol names, not a single algorithm.
+- Quantum volume (×1): not an answer: A hardware benchmark metric, not an algorithm.
+- Quantum walk (×1): **to the Inbox** as Quantum walk (leak): Named quantum-walk search algorithms appear throughout the quantum algorithms literature (e.g., Childs and Goldstone).
+- Qubit (×1): not an answer: A unit of quantum information, not an algorithm.
+- Qubit physical vs. logical (×1): not an answer: A distinction between qubit types, not an algorithm.
+- Qubitization / Quantum Signal Processing (×1): **to the Inbox** as Qubitization / Quantum Signal Processing (heisenbug): Named algorithmic techniques from Low and Chuang's literature used to build quantum algorithms.
+- Quil (×1): not an answer: An instruction language from Rigetti, not an algorithm.
+- RSS (×1): not an answer: RSS is a web feed format, not a quantum algorithm.
+- Random Circuit Sampling (×1): **to the Inbox** as Random Circuit Sampling (leak): A named sampling task from the literature (Boixo et al. 2018) designed to run on quantum hardware, used in Google's supremacy experiment.
+- Randomized benchmarking (×1): not an answer: It is a protocol for characterizing gate fidelity, not a computational algorithm.
+- Randomized benchmarking XEB (×1): not an answer: Cross-entropy benchmarking is a fidelity-estimation method, not an algorithm.
+- Rarita–Schwinger (×1): not an answer: The Rarita–Schwinger equation is a field equation in physics, not a quantum algorithm.
+- Related (×1): not an answer: Not a named quantum algorithm.
+- Relational (×1): not an answer: Not a named quantum algorithm.
+- Relativistic quantum mechanics (×1): not an answer: A branch of physics, not an algorithm.
+- Relaxation times (×1): not an answer: A physical property of qubits, not an algorithm.
+- Relaxation times T 1 (×1): not an answer: The T1 relaxation time is a qubit property, not an algorithm.
+- RippaX Labs (×1): not an answer: An organization name, not an algorithm, and not recognized in the literature.
+- Roadmaps (×1): not an answer: Not a named quantum algorithm.
+- RouteHarden (×1): not an answer: Not a recognized quantum algorithm.
+- Rydberg (×1): not an answer: Rydberg states are atomic excitations used as qubit platforms, not algorithms.
+- S2CID (×1): not an answer: A Semantic Scholar citation identifier, not an algorithm.
+- SARG04 (×1): not an answer: A quantum key distribution protocol, not an algorithm for quantum computers.
+- Safety Tech Review (×1): not an answer: Not a quantum algorithm.
+- Scattering theory (×1): not an answer: A physics theory area, not an algorithm.
+- Schrödinger (×1): not an answer: A person's name or the Schrödinger equation, not an algorithm.
+- Schrödinger's cat (×1): not an answer: A thought experiment, not an algorithm.
+- Schrödinger's cat in popular culture (×1): not an answer: A topic about a thought experiment, not an algorithm.
+- Schrödinger-HJW (×1): not an answer: The Schrödinger–HJW theorem concerns quantum ensembles, not an algorithm.
+- Science (×1): not an answer: Not a quantum algorithm.
+- Seth Lloyd (×1): not an answer: A physicist's name, not an algorithm.
+- Solovay–Kitaev (×1): **to the Inbox** as Solovay–Kitaev algorithm (leak): A named quantum circuit compilation algorithm for approximating gates, from the literature (Kitaev 1997, Dawson and Nielsen 2005).
+- Spin (×1): not an answer: A physical property of particles, not an algorithm.
+- Spin -based (×1): not an answer: An incomplete hardware description, not an algorithm.
+- Spin qubit QC (×1): not an answer: A hardware platform for quantum computers, not an algorithm.
+- Sponsors (×1): not an answer: Not a quantum computing term.
+- Steane (×1): not an answer: The Steane code is an error-correcting code, not an algorithm.
+- Stern–Gerlach (×1): not an answer: A physics experiment, not an algorithm.
+- Subscribe (×1): not an answer: Not a quantum computing term.
+- Superconducting (×1): not an answer: A hardware approach or physical property, not an algorithm.
+- Superdense coding (×1): not an answer: A quantum communication protocol, not a computation algorithm.
+- Superdeterminism (×1): not an answer: A philosophical interpretation of quantum mechanics, not an algorithm.
+- Superposition (×1): not an answer: A fundamental principle, not an algorithm.
+- Swap test (×1): **to the Inbox** as Swap test (race): A quantum algorithm by Buhrman et al. (2001) for estimating the overlap between quantum states.
+- Symmetry (×1): not an answer: A general physics concept, not an algorithm.
+- Tang's Dequantization (×1): not an answer: A classical algorithm that dequantizes quantum methods, not one designed to run on a quantum computer.
+- Technology (×1): not an answer: Too generic to be a named algorithm.
+- The Quantum search algorithm (×1): the model's name "Grover's algorithm" is already in the bank: The generic phrase refers to Grover's quantum search algorithm, the standard named instance.
+- Theorems (×1): not an answer: A generic term, not an algorithm.
+- Thermoacoustic heat engine (×1): not an answer: A thermal device, not an algorithm.
+- This list may not reflect recent changes (×1): not an answer: A UI disclaimer, not an answer.
+- Threshold (×1): not an answer: Refers to the threshold theorem or concept, not an algorithm.
+- Timeline (×1): not an answer: Not a quantum computing term.
+- Topological quantum computer (×1): not an answer: A hardware paradigm, not an algorithm.
+- Toric (×1): not an answer: Refers to the toric code, an error-correcting code, not an algorithm.
+- Transactional (×1): not an answer: Refers to the transactional interpretation of quantum mechanics, not an algorithm.
+- Transmon (×1): not an answer: A superconducting qubit design, not an algorithm.
+- Trapped-ion QC (×1): not an answer: A hardware platform for quantum computers, not an algorithm.
+- Triangle finding problem (×1): **to the Inbox** as Triangle finding algorithm (race): A named quantum query algorithm from Magniez, Santha and Szegedy, though it is usually called a problem.
+- Trotterized Hamiltonian Simulation (×1): **to the Inbox** as Trotterized Hamiltonian simulation (race): A standard quantum algorithm for simulating Hamiltonian dynamics using Trotter product formulas.
+- Tunnelling (×1): not an answer: A physical phenomenon, not an algorithm.
+- Turaev-Viro invariant (×1): not an answer: A topological invariant of 3-manifolds, not an algorithm designed for a quantum computer.
+- Tutorials (×1): not an answer: Educational material, not an algorithm.
+- Ultracold atoms (×1): not an answer: A physical state of matter, not an algorithm.
+- Uncertainty (×1): not an answer: A general concept, not an algorithm.
+- Universal wave function (×1): not an answer: A philosophical concept in quantum foundations, not an algorithm.
+- Wave function (×1): not an answer: A mathematical description of a quantum state, not an algorithm.
+- Wave function Collapse (×1): not an answer: A quantum measurement concept, not an algorithm.
+- Wave–particle duality (×1): not an answer: A physical principle, not an algorithm.
+- Wayback Machine (×1): not an answer: A web archive service, unrelated to quantum algorithms.
+- Weyl (×1): not an answer: Refers to a fermion or algebra, not a quantum algorithm.
+- Wheeler's delayed choice (×1): not an answer: A thought experiment, not an algorithm.
+- Wigner's friend (×1): not an answer: A thought experiment in quantum foundations, not an algorithm.
+- XEB (×1): not an answer: A benchmarking protocol for verifying quantum hardware, not an algorithm for solving problems.
+- Yaoyun Shi (×1): not an answer: A person's name, not an algorithm.
+- Zero-point energy (×1): not an answer: A physical concept, not an algorithm.
+- arXiv (×1): not an answer: A preprint server, not an algorithm.
+- bounded-error quantum polynomial time (×1): not an answer: A complexity class (BQP), not an algorithm.
+- cellular automata (×1): not an answer: A classical computational model, not a quantum algorithm.
+- complexity class (×1): not an answer: A general concept in complexity theory, not an algorithm.
+- complexity theory (×1): not an answer: A field of study, not an algorithm.
+- computational complexity (×1): not an answer: A field of study, not an algorithm.
+- computing models (×1): not an answer: A general category of computation, not a named quantum algorithm.
+- condition number (×1): not an answer: A numerical-analysis property of matrices, not an algorithm; the related quantum algorithm (HHL) is not named this.
+- cryptography post-quantum (×1): not an answer: A field of cryptography, not a quantum algorithm.
+- de Broglie–Bohm (×1): not an answer: A hidden-variable interpretation of quantum mechanics, not an algorithm.
+- decision problems (×1): not an answer: A class of computational problems, not an algorithm.
+- discrete Fourier transform (×1): not an answer: A classical transform; the quantum counterpart is the quantum Fourier transform, which is a subroutine rather than the named guess.
+- discrete logarithm (×1): not an answer: The name of a problem; the quantum algorithm that solves it is Shor's algorithm, so the guess does not name an algorithm.
+- error correction (×1): not an answer: A technique for protecting quantum information, not a named algorithm.
+- general number field sieve (×1): not an answer: A classical factoring algorithm, not designed for a quantum computer.
+- graph isomorphism (×1): not an answer: A computational problem, not a named quantum algorithm.
+- hidden subgroup problem (×1): not an answer: A general problem class that many quantum algorithms address, not a named algorithm.
+- http://computetube.de/#quantum Pseudo Code (×1): not an answer: A URL with a pseudo-code label, not the name of an algorithm.
+- image processing (×1): not an answer: A broad application field, not a quantum algorithm.
+- in popular culture (×1): not an answer: Not an algorithm at all.
+- integer factorization (×1): not an answer: The name of a problem; the quantum algorithm for it is Shor's, so the guess does not name an algorithm.
+- key distribution (×1): not an answer: A cryptographic task; quantum key distribution is a protocol, not a quantum algorithm.
+- lattice problems (×1): not an answer: A class of mathematical problems, not a named algorithm.
+- linear optical network (×1): not an answer: A photonic hardware architecture, not an algorithm.
+- machine learning (×1): not an answer: A broad field, not a named quantum algorithm.
+- oracle separation (×1): not an answer: A complexity-theory proof technique, not an algorithm.
+- physical vs. logical (×1): not an answer: A distinction between qubit types, not an algorithm.
+- probability distribution (×1): not an answer: A mathematical concept, not an algorithm.
+- quantum capacity (×1): not an answer: A channel-capacity measure in quantum information theory, not an algorithm.
+- quantum computation (×1): not an answer: The general field, not a named algorithm.
+- quantum computer (×1): not an answer: The machine itself, not an algorithm.
+- quantum computing (×1): not an answer: A field of study, not a named algorithm.
+- quantum convolutional (×1): **to the Inbox** as Quantum Convolutional Neural Network (leak): QCNN is a named quantum neural architecture from Cong, Choi and Lukin (2018).
+- quantum energy teleportation (×1): not an answer: A quantum information protocol for extracting energy from vacuum fluctuations, not an algorithm for a quantum computer.
+- quantum entanglement (×1): not an answer: A physical phenomenon, not an algorithm.
+- quantum gate teleportation (×1): not an answer: A circuit technique, not a named algorithm.
+- quantum logic gate (×1): not an answer: A circuit component, not an algorithm.
+- quantum neural network (×1): not an answer: A generic model class with many variants, not one specific named algorithm.
+- quantum superposition (×1): not an answer: A physical principle, not an algorithm.
+- quantum supremacy (×1): not an answer: A performance milestone concept, not an algorithm.
+- quantum topological invariants (×1): not an answer: A research topic rather than a single named algorithm.
+- topological quantum field theory (×1): not an answer: A mathematical physics framework, not an algorithm.

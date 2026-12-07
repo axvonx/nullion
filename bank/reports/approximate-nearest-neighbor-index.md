@@ -166,3 +166,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Vald (Vald is a distributed vector search engine, i.e. a vector database product rather than an index design. The scope excludes vector DB products as products. The Wikipedia hit is a namesake.))
+
+- Accepted into their suggested tiers as (auto), no source names them (26): GNAT, Intel SVS, IVF-SQ, Residual Quantization, LEANN, LeanVec, MRPT, N2, NGT-ONNG, NGT-PANNG, NearPy, SW-graph, Voyager, arroy, cuVS, Hora, JVector, nanopq, VSAG, Glass, NGT-qg, Voy, Best-Bin-First, datasketch, FAISS IVF, PyNNDescent.
+- Folded into an existing answer as an alias (2): IndexLSH -> LSH, FAISS IVFPQfs -> IVF-PQ.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 7.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Elastiknn L2LSH.
+- Folded into an existing answer as an alias (1): Lucene kNN -> HNSW.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 3.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:21 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): IVFPQR (Only evidence is the FAISS class name IndexIVFPQR, an API class; the underlying design is IVF-PQ with refinement, so it is not a separate kind. The tier is also implausible.))
+
+- Accepted into their suggested tiers as (auto), no source names them (12): Vald, WoW, Dolphinn, EMVB, Elastiknn, IVFADC, MinHash, Multiscale Quantization, PilotANN, Projective Clustering Product Quantization, RPForest, Scalar Quantizer.
+- Folded into an existing answer as an alias (2): Binary LSH -> LSH, TOROS N2 -> N2.
+- Rejected to design/inbox-rejected/approximate-nearest-neighbor-index.md: 28.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -4,7 +4,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Off-by-one
 - CRC32 | crc32c | crc | crc32_hw | Cyclic redundancy check (auto)
-- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 (auto)
+- MurmurHash | MurmurHash1 | MurmurHash2 | MurmurHash3 | PMurHash | Murmur | Murmur3 | Murmur2 | MurmurHash2_160 | PMurHash32 (auto)
   note: Austin Appleby's fast hash — the first non-crypto name almost every engineer thinks of.
 
 ## Null pointer exception
@@ -12,7 +12,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Rabin-Karp rolling hash | rolling hash | polynomial rolling hash (auto)
 - xxHash | xxh3 | XXH64 | XXH32 (auto)
 - SHA-1 (auto)
-- FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function (auto)
+- FNV-1a | FNV | Fowler-Noll-Vo | Fowler–Noll–Vo hash function | FNV1a_YT | FNV-64 (auto)
 - djb2 | Bernstein hash (auto)
 - Adler-32 (auto)
 - SHA-256 (auto)
@@ -25,6 +25,11 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 
 ## Memory leak
 - SHA-3 (auto)
+- Jenkins One-at-a-Time | JenkinsOOAT | JenkinsOOAT_perl (auto)
+- MurmurHash2A | Murmur2A (auto)
+- MurmurHash3_x86_32 | Murmur3A (auto)
+- MurmurHash3_x86_128 | Murmur3C (auto)
+- MurmurHash3_x64_128 | Murmur3F (auto)
 
 ## Race condition
 - RIPEMD | rmd128 | rmd160 | rmd256 | RIPEMD-128 | RIPEMD-160 | RIPEMD-256 (auto)
@@ -34,6 +39,11 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - wyhash | wyhash32 | wyhash_condom (auto)
 - SimHash (auto)
 - BLAKE2 | blake2b | blake2s (auto)
+- FarmHash128 (auto)
+- FarmHash32 (auto)
+- FarmHash64 (auto)
+- HighwayHash64 (auto)
+- multiply-shift (auto)
 
 ## Heisenbug
 - Chaskey (auto)
@@ -79,7 +89,7 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - aHash (auto)
 - SeaHash (auto)
 - SuperFastHash (auto)
-- MetroHash | cmetrohash | cmetrohash64 (auto)
+- MetroHash | cmetrohash | cmetrohash64 | MetroHash128CRC_1 | MetroHash128CRC_2 | MetroHash64CRC_1 | MetroHash64CRC_2 (auto)
 - CLHash (auto)
 - GxHash (auto)
 - rapidhash (auto)
@@ -98,11 +108,51 @@ id: non-cryptographic-hash-function · domain: data-graphics-algorithms · statu
 - Rabin fingerprint (auto)
 - Fletcher-4 (auto)
 - fasthash32 (auto)
+- CRC-32K (auto)
+- CityHash128 | City128 (auto)
+- CityHash32 | City32 (auto)
+- CityHash64 | City64 (auto)
+- CityHashCrc128 | CityCrc128 (auto)
+- Lookup2 | Lookup2_x86 (auto)
+- Marvin32 (auto)
+- OSDB hash | OSDB hash [ 14 ] (auto)
+- MetroHash64_1 | cmetrohash64_1 (auto)
+- MetroHash64_2 | cmetrohash64_2 (auto)
+- MetroHash128 (auto)
+- MetroHash128_1 (auto)
+- MetroHash128_2 (auto)
+- MetroHash64 (auto)
+- xxHash32 (auto)
+- xxHash64 (auto)
+- XXH128 (auto)
+- Crap8 (auto)
+- GoodOAAT (auto)
+- MUM/mir (auto)
+- JSHash (auto)
 
 ## Bit Flip
 - MeowHash | meow_hash_x64_aesni
   note: Casey Muratori's AES-NI throughput monster designed to saturate memory bandwidth.
 
 ## Inbox
-- MUM/mir (suggested: heisenbug)
-- CRC-32K (suggested: heisenbug)
+- MurmurOAAT (suggested: race)
+- T1HA0 (32-bit big-endian) | t1ha0_32be (suggested: heisenbug)
+- T1HA0 (32-bit little-endian) | t1ha0_32le (suggested: heisenbug)
+- T1HA0 (AES AVX1) (suggested: heisenbug)
+- T1HA0 (AES AVX2) (suggested: heisenbug)
+- T1HA0 (AES no AVX) (suggested: heisenbug)
+- T1HA1 (64-bit big-endian) | t1ha1_64be (suggested: heisenbug)
+- T1HA1 (64-bit little-endian) | t1ha1_64le (suggested: heisenbug)
+- T1HA2 (atonce 128-bit) | t1ha2_atonce128 (suggested: heisenbug)
+- T1HA2 (stream) (suggested: heisenbug)
+- T1HA2 (stream 128-bit) | t1ha2_stream128 (suggested: heisenbug)
+- X17 (suggested: heisenbug)
+- FastestHash (suggested: heisenbug)
+- FNV1A_Pippip_Yurii (suggested: heisenbug)
+- FNV1A_Totenschiff (suggested: heisenbug)
+- PMPML_32 (suggested: heisenbug)
+- PMPML_64 (suggested: heisenbug)
+- VHASH-32 (suggested: race)
+- VHASH-64 (suggested: race)
+- mirhashstrict32low (suggested: heisenbug)
+- pair multiply-shift (suggested: heisenbug)

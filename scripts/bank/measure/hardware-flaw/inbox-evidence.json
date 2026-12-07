@@ -1,0 +1,77 @@
+{
+ "CMD640 bug": [
+  {
+   "source": "batch-00.txt line 2",
+   "text": "CMD640",
+   "under": "Wikipedia Category:Hardware bugs (article titles)",
+   "via": "score-candidates.py (new to a built category)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cyrix coma bug": [
+  {
+   "source": "batch-00.txt line 3",
+   "text": "Cyrix coma bug",
+   "under": "Wikipedia Category:Hardware bugs (article titles)",
+   "via": "score-candidates.py (new to a built category)",
+   "when": "2026-12-07"
+  }
+ ],
+ "E18 error": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_errors",
+   "text": "E18 error",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Galaxy Note 7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Product_recall",
+   "text": "Galaxy Note 7",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pentium F00F bug": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hardware_bug",
+   "text": "F00F bug",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pentium FDIV bug": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Hardware_bug",
+   "text": "FDIV bug",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Red Ring of Death": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_errors",
+   "text": "Red Ring of Death",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rowhammer": [
+  {
+   "source": "batch-00.txt line 22",
+   "text": "Row hammer",
+   "under": "Wikipedia Category:Hardware bugs (article titles)",
+   "via": "score-candidates.py (new to a built category)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Yellow Light of Death": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Computer_errors",
+   "text": "Yellow light of death",
+   "via": "authority-finds.py (hardware-flaw.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

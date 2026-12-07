@@ -1,0 +1,249 @@
+# Missed-guess triage: web-framework.md (2026-12-07)
+
+## web-framework · Name a web framework
+
+- 16,937 Commits (×1): not an answer: A GitHub repository commit count, not a framework.
+- 2.0k forks (×1): not an answer: A GitHub repository fork count, not a framework.
+- ALGOL 58's influence on ALGOL 60 (×1): not an answer: A historical note about language design, not a web framework.
+- ALGOL 60 (×1): not an answer: A programming language from 1960, not a web framework.
+- ALGOL 68 (×1): not an answer: A programming language, not a web framework.
+- About (×1): not an answer: A generic page label, not a framework.
+- Actions (×1): not an answer: A GitHub feature label, not a web framework.
+- Actions CI/CD and automation (×1): not an answer: Page text describing a CI/CD product, not a framework.
+- Activity (×1): not an answer: A generic page label, not a framework.
+- All Features (×1): not an answer: Page text, not a framework.
+- Anatoliy Chakkaev (×1): not an answer: A person's name, not a framework.
+- Base One Foundation Component Library (×1): **to the Inbox** (judge unsure) as Base One Foundation Component Library (heisenbug): I cannot confirm this is a web application framework rather than a UI component library, so it needs review.
+- Basic Authentication (×1): not an answer: An HTTP authentication scheme, not a framework.
+- Blog (×1): not an answer: A generic page label, not a framework.
+- Branches (×1): not an answer: A version-control term, not a framework.
+- Brian Noguchi (×1): not an answer: A person's name, not a framework.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text, not a framework.
+- Build Build with Copilot (×1): not an answer: Page text, not a framework.
+- Build the vagrant virtual machine $ vagrant up (×1): not an answer: A shell command and instruction, not a framework.
+- Build with Copilot (×1): not an answer: Page text, not a framework.
+- Business insights (×1): not an answer: Page text, not a framework.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a framework.
+- By Industry Healthcare (×1): not an answer: Page text, not a framework.
+- CODE_OF_CONDUCT.md (×1): not an answer: A filename, not a framework.
+- CSRF Protection (×1): not an answer: A security technique, not a framework.
+- Certifications (×1): not an answer: A generic word for credentials, not a named web framework.
+- Change directories $ cd FrameworkBenchmarks (×1): not an answer: A shell command from page text, not a framework name.
+- Changelog (×1): not an answer: A generic term for a document listing changes, not a framework.
+- Code (×1): not an answer: A generic word, not a named web framework.
+- Code Quality Quality analysis (×1): not an answer: Page text describing a GitHub feature, not a framework.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text describing a GitHub feature, not a framework.
+- Code of conduct (×1): not an answer: A governance document, not a framework.
+- Codespaces Cloud development environments (×1): not an answer: Page text for a GitHub product, not a web framework.
+- ColdFusion Markup Language (×1): not an answer: CFML is a programming language, not a web framework.
+- Common Gateway Interface (×1): not an answer: CGI is a standard interface for web servers, not a framework.
+- Community (×1): not an answer: A generic word, not a named web framework.
+- Community Forum (×1): not an answer: A generic term for a discussion site, not a framework.
+- Company About (×1): not an answer: Page text from a website, not a framework.
+- Comparison of C# and Java (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of C# and Visual Basic .NET (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of Java and C++ (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of JavaScript-based web frameworks (×1): not an answer: An article title about frameworks, not a single named framework.
+- Comparison of Object Pascal and C (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of Pascal and Borland Delphi (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of Pascal and C (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of Visual Basic and Visual Basic .NET (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of programming languages (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Comparison of server-side web frameworks (×1): not an answer: An article title about frameworks, not a single named framework.
+- Comparison of shopping cart software (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Compatibility of C and C++ (×1): not an answer: A Wikipedia-style article title, not a framework.
+- Component-based Scalable Logical Architecture (×1): **to the Inbox** as CSLA .NET (race): CSLA .NET is a published application framework with documented ASP.NET and web support.
+- CompoundJS (×1): **to the Inbox** as CompoundJS (race): CompoundJS is a documented MVC web framework for Node.js built on Express.
+- Compression (×1): not an answer: A generic technique or concept, not a named framework.
+- Computer programming portal (×1): not an answer: Page text, not a framework.
+- Contact (×1): not an answer: Page text, not a framework.
+- Content management system (×1): not an answer: A generic category of software, not a named framework.
+- Control flow Foreach loops (×1): not an answer: A programming construct, not a framework.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text, not a framework.
+- Custom properties (×1): not an answer: A CSS feature, not a framework.
+- Customer Stories (×1): not an answer: Page text, not a framework.
+- Customer support (×1): not an answer: Page text, not a framework.
+- Customize Copilot (×1): not an answer: Page text, not a framework.
+- Developer articles (×1): not an answer: Page text, not a framework.
+- Developers Learn Documentation (×1): not an answer: Page text, not a framework.
+- Discussions (×1): not an answer: Page text, not a framework.
+- Discussions tab (×1): not an answer: Page text, not a framework.
+- Do not share my personal information (×1): not an answer: Page text, not a framework.
+- Docker Toolbox (×1): not an answer: A container tooling bundle, not a web framework.
+- Docker for Windows (×1): not an answer: A container tool, not a web framework.
+- Dockerfile (×1): not an answer: A build file format, not a framework.
+- Docs (×1): not an answer: Page text, not a framework.
+- Documentation (×1): not an answer: Page text, not a framework.
+- Enterprises (×1): not an answer: Page text, not a framework.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a framework.
+- Evaluation strategy List of "Hello World" programs (×1): not an answer: Page text, not a framework.
+- Events & webinars (×1): not an answer: Page text from a website navigation menu, not a software framework.
+- Explore Trending repos (×1): not an answer: GitHub interface text, not a software framework.
+- Express.js Discussions page (×1): not an answer: Page text for a forum section, not a framework itself.
+- Financial services (×1): not an answer: Industry category, not a software framework.
+- Flatiron (×1): **to the Inbox** as Flatiron (heisenbug): Flatiron.js was a Node.js framework for building web applications from Nodejitsu.
+- Fork 16 (×1): not an answer: GitHub UI counter text, not a software framework.
+- Fork 2k (×1): not an answer: GitHub UI counter text, not a software framework.
+- Framework (×1): not an answer: A generic word, not a named framework.
+- FrameworkBenchmarks (×1): not an answer: A benchmarking project that compares web frameworks, not a framework itself.
+- Freenode (×1): not an answer: An IRC network, not a software framework.
+- GNU GPL (×1): not an answer: A software license, not a framework.
+- Git (×1): not an answer: A version control system, not a web framework.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing page text, not a software framework.
+- GitHub Repository hosting (×1): not an answer: Service description, not a software framework.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a software framework.
+- GitHub Status (×1): not an answer: A GitHub status page, not a software framework.
+- Government (×1): not an answer: Sector category, not a software framework.
+- Healthcare (×1): not an answer: Industry category, not a software framework.
+- Higher-order functions Filter (×1): not an answer: A programming concept with a function name, not a web framework.
+- If not (×1): not an answer: A programming phrase, not a framework.
+- Insights (×1): not an answer: GitHub repository tab label, not a software framework.
+- Integrations (×1): not an answer: Generic UI or page label, not a framework.
+- Issues 1 (×1): not an answer: GitHub UI counter text, not a software framework.
+- Java view technologies and frameworks (×1): not an answer: Page category text, not a single named framework.
+- LICENSE (×1): not an answer: A file name, not a framework.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a framework.
+- License (×1): not an answer: A software license term, not a framework.
+- List of "Hello World" programs (×1): not an answer: Wikipedia page title, not a framework.
+- List of Python software § Web frameworks (×1): not an answer: Wikipedia section reference, not a framework.
+- List of content management systems (×1): not an answer: Wikipedia list title, not a named framework.
+- List of rich web application frameworks (×1): not an answer: Wikipedia list title, not a named framework.
+- List of web service frameworks (×1): not an answer: Wikipedia list title, not a named framework.
+- LoopBack (×1): **to the Inbox** as LoopBack (race): A Node.js framework for building HTTP and REST API services, documented by IBM/StrongLoop.
+- Manage cookies (×1): not an answer: A generic web task, not a named framework.
+- Manufacturing (×1): not an answer: An industry term, not a framework.
+- Mark Cavage (×1): not an answer: A person's name, not a framework.
+- Matthew Eernisse (×1): not an answer: A person's name, not a framework.
+- Meteor Development Group (×1): not an answer: The company behind Meteor, not the framework itself.
+- Mike McNeil (×1): not an answer: A person's name, not a framework.
+- Multipart Parsing (×1): not an answer: An HTTP parsing concept, not a named framework.
+- Name (×1): not an answer: A generic word, not a framework.
+- Nate Smith (×1): not an answer: A person's name, not a framework.
+- New BSD (×1): not an answer: A software license, not a framework.
+- Nodejitsu (×1): not an answer: A hosting company for Node.js, not a framework.
+- Nonprofits (×1): not an answer: An organisation type, not a framework.
+- Notifications (×1): not an answer: A generic concept, not a framework.
+- Null coalescing operators (×1): not an answer: A language operator concept, not a framework.
+- Object-oriented constructors (×1): not an answer: A programming concept, not a framework.
+- Object-oriented programming (×1): not an answer: A programming paradigm, not a framework.
+- Operators Ternary conditional operator (×1): not an answer: A language operator concept, not a framework.
+- Partners (×1): not an answer: Page navigation text, not a framework.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a framework.
+- Pricing (×1): not an answer: Page navigation text, not a framework.
+- Privacy (×1): not an answer: Page navigation text, not a framework.
+- Projects (×1): not an answer: Page navigation text, not a framework.
+- Prototype JavaScript Framework (×1): **to the Inbox** as Prototype.js (race): Prototype.js is a published client-side JavaScript framework for building web application UIs.
+- Pull requests (×1): not an answer: GitHub page text, not a framework.
+- Pylons Framework (×1): the model's name 'Pylons' is already in the bank: Pylons is a documented Python web framework, later merged into Pyramid.
+- Pylons project (×1): the model's name 'Pylons' is already in the bank: Pylons is a documented Python web framework, later merged into Pyramid.
+- Quick Start Guide using vagrant (×1): not an answer: Documentation heading, not a framework.
+- README (×1): not an answer: A file name, not a framework.
+- README.md (×1): not an answer: A file name, not a framework.
+- Readme (×1): not an answer: A file name, not a framework.
+- Reload (×1): not an answer: Page button text, not a framework.
+- Report repository (×1): not an answer: Page link text, not a framework.
+- Resource center (×1): not an answer: Page navigation text, not a framework.
+- Resources Learn & Connect Documentation (×1): not an answer: Page navigation text, not a framework.
+- Routing - (×1): not an answer: A concept fragment, not a named framework.
+- Run a test $ vagrant ssh $ tfb --mode verify --test gemini (×1): not an answer: Shell command text, not a framework.
+- Run a test. $ ./tfb --mode verify --test gemini (×1): not an answer: Shell command text, not a framework.
+- Safe navigation operators (×1): not an answer: A language feature, not a framework.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing text, not a framework.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing text, not a framework.
+- Security (×1): not an answer: Page navigation text, not a framework.
+- Security and quality (×1): not an answer: Page navigation text, not a framework.
+- Security policy (×1): not an answer: Page text, not a framework.
+- See all industries (×1): not an answer: Page text, not a framework.
+- Sencha Labs (×1): not an answer: Company that makes Ext JS, not a web framework itself.
+- Sign up (×1): not an answer: Page text, not a framework.
+- Skip to content (×1): not an answer: Page text, not a framework.
+- Small and medium teams (×1): not an answer: Page text, not a framework.
+- Star 309 (×1): not an answer: GitHub UI text, not a framework.
+- Star 8.1k (×1): not an answer: GitHub UI text, not a framework.
+- Startups (×1): not an answer: Page text, not a framework.
+- Status (×1): not an answer: Page text, not a framework.
+- StrongLoop (×1): **to the Inbox** (judge unsure) as StrongLoop (leak): Company behind LoopBack, a Node.js API framework; unclear whether the name itself denotes a framework.
+- Support Customer support (×1): not an answer: Page text, not a framework.
+- TFB documentation (×1): not an answer: Page text, not a framework.
+- TJ Holowaychuk (×1): not an answer: Person, not a framework.
+- Tags (×1): not an answer: Page text, not a framework.
+- TechEmpower (×1): not an answer: Company behind the benchmarks, not a framework.
+- TechEmpower Framework Benchmarks (×1): not an answer: Benchmark suite, not a web framework.
+- Template::Toolkit (×1): not an answer: Template processing system, not a web framework.
+- Template:Python web frameworks (×1): not an answer: Wikipedia navigation template text, not a framework.
+- Terms (×1): not an answer: Page text, not a framework.
+- Ternary conditional operator (×1): not an answer: Programming construct, not a framework.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a framework.
+- Training (×1): not an answer: Page text, not a framework.
+- Trending repos (×1): not an answer: Page text, not a framework.
+- Trust Center (×1): not an answer: Page text, not a framework.
+- Twitter (×1): not an answer: A social network service, not a software framework.
+- Type systems Dependent types (×1): not an answer: A programming-language concept, not a web framework.
+- View all files (×1): not an answer: UI text, not a framework.
+- Virtualbox (×1): not an answer: A hypervisor for virtual machines, not a web framework.
+- Walmart Labs (×1): not an answer: A company, not a software framework.
+- Why GitHub (×1): not an answer: Page text, not a framework.
+- Wiki (×1): not an answer: A generic category of software, not a named framework.
+- Zope 2 (×1): **to the Inbox** as Zope 2 (race): Zope 2 is a documented Python web application framework and server.
+- benchmark (×1): not an answer: A generic term, not a framework.
+- co (×1): not an answer: A Node.js coroutine helper library, not a web framework.
+- code reuse (×1): not an answer: A general concept, not a framework.
+- consolidate (×1): not an answer: A template-engine wrapper library, not a web framework.
+- contribution guide (×1): not an answer: Documentation, not a framework.
+- database (×1): not an answer: A generic category, not a framework.
+- deployment/ vagrant (×1): not an answer: Vagrant is a VM provisioning tool, not a web framework.
+- do that here (×1): not an answer: Not a framework name.
+- docker (×1): not an answer: A container platform, not a web framework.
+- domains (×1): not an answer: A generic term, not a framework.
+- dustjs (×1): not an answer: A JavaScript templating engine, not a web framework.
+- dynamic websites (×1): not an answer: A generic description, not a framework.
+- entrypoint.sh (×1): not an answer: A shell script filename, not a framework.
+- fibers (×1): not an answer: A coroutine concurrency library, not a web framework.
+- file structure (×1): not an answer: A generic concept, not a framework.
+- framework (×1): not an answer: The generic word itself, not a named framework.
+- frameworkbenchmarks (×1): not an answer: TechEmpower's benchmark suite for comparing frameworks, not a framework itself.
+- frameworks (×1): not an answer: A generic plural noun, not a named framework.
+- freeware (×1): not an answer: A software licensing category, not a framework.
+- functional test (×1): not an answer: A testing concept, not a named framework.
+- gitattributes (×1): not an answer: A Git configuration file, not a framework.
+- github (×1): not an answer: A code hosting platform, not a web framework.
+- gitignore (×1): not an answer: A Git configuration file, not a framework.
+- handlebars (×1): not an answer: A templating language, not a web application framework.
+- here (×1): not an answer: An ordinary word, not a framework.
+- integration test (×1): not an answer: A testing concept, not a named framework.
+- internal link (×1): not an answer: A hyperlink concept, not a framework.
+- mailmap (×1): not an answer: A Git configuration file, not a framework.
+- me@jongleberry.com (×1): not an answer: An email address, not a framework.
+- memcached (×1): not an answer: A distributed caching daemon, not a web framework.
+- node-frameworks (×1): not an answer: A repository name for a list of frameworks, not a framework itself.
+- node-frameworks Public archive Sponsor (×1): not an answer: Scraped GitHub page text, not a framework.
+- performance (×1): not an answer: A general word, not a framework.
+- pillarjs (×1): not an answer: A GitHub organization of Express middleware libraries, not a web framework.
+- plaintext results parser (×1): not an answer: A generic description of a tool, not a named framework.
+- role-based access control (×1): not an answer: A security access model, not a framework.
+- script.aculo.us (×1): not an answer: A JavaScript visual effects and UI library, not a web application framework.
+- scripts (×1): not an answer: A generic plural noun, not a framework.
+- session (×1): not an answer: A generic web concept, not a named framework.
+- session factory (×1): not an answer: A design pattern, not a named framework.
+- set index article (×1): not an answer: Page text or a wiki term, not a framework.
+- sloc (×1): not an answer: A source-code line-counting metric, not a framework.
+- software framework (×1): not an answer: A generic category, not a named framework.
+- static websites (×1): not an answer: A type of website, not a framework.
+- suite (×1): not an answer: A generic word, not a named framework.
+- synthesis (×1): not an answer: Not a web framework or any named software.
+- talk page (×1): not an answer: A Wikipedia page type, not a framework.
+- techempower/tfb is the name of toolset container to run (×1): not an answer: A sentence of page text, not a framework name.
+- template processing (×1): not an answer: A generic activity, not a named framework.
+- test requirements section (×1): not an answer: A document section, not a framework.
+- tfb (×1): not an answer: TechEmpower Framework Benchmarks is a benchmarking harness, not a web framework.
+- tfb-status (×1): not an answer: A status output or label from the benchmark tooling, not a web framework.
+- toolset (×1): not an answer: A generic word, not a named framework.
+- vagrant (×1): not an answer: HashiCorp Vagrant manages virtual machines; it is not a web framework.
+- verifiably mention (×1): not an answer: Not a framework name; it reads as page text.
+- web APIs (×1): not an answer: A generic category, not a named framework.
+- web applications (×1): not an answer: A generic category, restating the prompt.
+- web development (×1): not an answer: A generic activity, not a named framework.
+- web frameworks (×1): not an answer: A generic plural restating the prompt, not a named framework.
+- web services (×1): not an answer: A generic category, not a named framework.
+- wiki (×1): not an answer: A generic type of software, not a named web framework.
+- www.techempower.com/benchmarks/ (×1): not an answer: A URL, not a framework name.

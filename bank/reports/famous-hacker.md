@@ -196,11 +196,66 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## famous-hacker
+_Name a famous hacker_
+
+Works on my machine:
+- [ ] Kevin Poulsen
+- [ ] Joybubbles
+- [ ] Gary McKinnon
+- [ ] Michael Calce
+- [ ] Hector Monsegur
+- [ ] Marcus Hutchins
+- [ ] other: 
+
+Bit Flip:
+- [ ] Tron
+- [ ] Hans Heinrich Hübner
+- [ ] Serge Humpich
+- [ ] Joybubbles
+- [ ] Tron (hacker)
+- [ ] Markus Hess
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 4 |
+| harvest | done | 0 |
+| filter | done | 61 |
+| compare | done | 0 |
+| escalate | done | 22 |
+| merge | done | 24 |
+| aliases | done | 31 |
+| recall | failed | 28 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:50 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 145 -> 145 (0 added). Scope: existing.
+- Head recall (probe of 60): 37 -> 37 playable. Still missed (no source names them; add by hand if they belong): Vladimir Levin, Aleksey Belan, Ardit Ferizi, Steve Jobs, Dmitry Sklyarov, Joshua Hill, Pierre-Olivier Martel, Jay Freeman, Chris Valasek, Joanna Rutkowska, Halvar Flake, Rain Forest Puppy, Mark Dowd, Jann Horn, Paul Kocher, Daniel Gruss, Yuval Yarom, Stefan Esser, Alex Ionescu, Frances Haugen, Thomas Drake, William Binney, Christopher Wylie.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none; scope Main sources written: Hackers, People convicted under the Espionage Act of 1917, People associated with WikiLeaks, American hackers, Ethical hackers.
+- Cost: 1 calls, 5,946 tokens in, 12,926 out; 56 s wall (memory 56s).
+
+### Added, by tier
+
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-06 08:52 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 26/40 well-known probe answers playable (65%, bar 80% for claude-sonnet-5-5); all depths 53/92 (58%); 39 Inbox-only, 0 added to the Inbox; misses: Vladimir Levin, Raphael Gray, Ian Murphy, Steve Gold, Richard Pryce, Dmitry Sklyarov, Gary Bowser, Bill Acker, Evan Doorbe**
+Generated 2026-12-07 00:02 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/famous-hacker.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -212,26 +267,29 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 155, pass B kept 126 of 595 harvested lines |
 | obvious coverage | PASS | 16/16 obvious answers accepted |
-| head recall | FAIL | head 26/40 well-known probe answers playable (65%, bar 80% for claude-sonnet-5-5); all depths 53/92 (58%); 39 Inbox-only, 0 added to the Inbox; misses: Vladimir Levin, Raphael Gray, Ian Murphy, Steve Gold, Richard Pryce, Dmitry Sklyarov, Gary Bowser, Bill Acker, Evan Doorbell, Cheshire Catalyst, Karl Koscher, Jay Freeman ... (design/recall/famous-hacker-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| head recall | PASS | head 29/34 well-known probe answers playable (85%, bar 80% for claude-sonnet-5-5); all depths 48/76 (63%); 21 Inbox-only, 7 added to the Inbox; misses: Vladimir Levin, Raphael Gray, Richard Pryce, Ian Murphy, Evan Doorbell, Richard Cheshire, Jay Freeman, Dmitry Sklyarov, Nicholas Allegra, Luca Todesco, Chris Valasek, Joanna Rutkowska ... (design/recall/famous-hacker-probe.md) |
+| head recall (re-source: no drop) | PASS | 37/60 -> 37/60 probe answers playable; misses: Vladimir Levin, Aleksey Belan, Ardit Ferizi, Steve Jobs, Dmitry Sklyarov, Joshua Hill, Pierre-Olivier Martel, Jay Freeman, Chris Valasek, Joanna Rutkowska, Halvar Flake, Rain Forest Puppy |
+| link coverage | PASS | 132/145 answers have an article (132 found now) (91%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 16/20 with acceptable tier |
 | answer count | PASS | 145 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | common-password: 15/145 (10%) already score there, e.g. kevin mitnick, robert tappan morris, ken thompson, chelsea manning, gary mckinnon |
+| overlap with existing categories | PASS | common-password: 15/145 (10%) already score there, e.g. kevin mitnick, robert tappan morris, chelsea manning, ryan ackroyd, joe grand |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 3 | 3 |
+| Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 7 | 7 |
-| Memory leak | 11 | 11 |
-| Race condition | 26 | 26 |
-| Heisenbug | 97 | 97 |
+| Null pointer exception | 14 | 14 |
+| Memory leak | 1 | 1 |
+| Race condition | 0 | 0 |
+| Heisenbug | 127 | 127 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 39.
+Inbox (never accepted in play): 46.
 
-Source gaps (report only, adopting a source is the owner's call): 69 listed answers the bank lacks; 6 proposed sources exist (design/source-audit/famous-hacker.md).
+Source gaps (report only, adopting a source is the owner's call): 32 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/famous-hacker.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -282,8 +340,19 @@ Bit Flip:
 | escalate | done | 22 |
 | merge | done | 24 |
 | aliases | done | 31 |
-| recall | failed | 28 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| recall | done | 124 |
+| links | done | 0 |
+| precision | done | 20 |
+| search | done | 26 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:55 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (37): Vladimir Levin, Raphael Gray, Ian Murphy, Steve Gold, Richard Pryce, Dmitry Sklyarov, Gary Bowser, Bill Acker, Evan Doorbell, Cheshire Catalyst, Karl Koscher, Jay Freeman, Comex, Luca Todesco, Stefan Esser, Pwn20wnd, Chris Valasek, Joanna Rutkowska, Jann Horn, Daniel Gruss, Paul Kocher, Dino Dai Zovi, Mark Dowd, Rafal Wojtczuk, Georgi Guninski, Ang Cui, Nitay Artenstein, Ian Beer, Natalie Silvanovich, Mathy Vanhoef, Hervé Falciani, Rui Pinto, Tsutomu Shimomura, Alexsey Belan, Evgeniy Bogachev, Georgia Weidman, Terry Albury.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/famous-hacker.md: 0.
+- Left for you in the Inbox: 9 (6 unsure, 3 titles to name, 0 clash with a tiered name).

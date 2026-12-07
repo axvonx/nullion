@@ -1,0 +1,202 @@
+# Head-recall probe: java-stdlib-class (Name a Java standard library class)
+
+Head (37 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 95% playable, bar 80%. All depths: 156 of 183 real probe answers are playable (85%); 0 only in the Inbox; 27 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- GUI, desktop and other javax types: BufferedImage, DataSource, ImageIO, Connection, PreparedStatement
+- I/O and NIO: ByteBuffer, MappedByteBuffer
+- concurrency: ReentrantLock, StampedLock, LongAdder, VarHandle
+- enums, records and annotations: StandardCharsets, Thread.State, ChronoUnit, RoundingMode, Retention, RetentionPolicy, ElementType
+- java.lang basics: Cleaner
+- networking, security and reflection: HttpClient, Cipher, MethodHandle, MethodHandles, SSLContext
+- time, text and math: DateTimeFormatter, BigInteger, MathContext, TemporalAdjusters
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Cleaner (×1): **to the Inbox** as Cleaner (heisenbug): java.lang.ref.Cleaner is a public class in Java SE.
+- ByteBuffer (×1): **to the Inbox** as ByteBuffer (leak): java.nio.ByteBuffer is a public abstract class in Java SE.
+- MappedByteBuffer (×1): **to the Inbox** as MappedByteBuffer (race): java.nio.MappedByteBuffer is a public abstract class in Java SE.
+- ReentrantLock (×1): **to the Inbox** as ReentrantLock (race): java.util.concurrent.locks.ReentrantLock is a public class in Java SE.
+- StampedLock (×1): **to the Inbox** as StampedLock (heisenbug): java.util.concurrent.locks.StampedLock is a public class in Java SE.
+- LongAdder (×1): **to the Inbox** as LongAdder (heisenbug): java.util.concurrent.atomic.LongAdder is a public class in Java SE.
+- VarHandle (×1): **to the Inbox** as VarHandle (heisenbug): java.lang.invoke.VarHandle is a public abstract class in Java SE.
+- DateTimeFormatter (×1): **to the Inbox** as DateTimeFormatter (leak): java.time.format.DateTimeFormatter is a public final class in Java SE.
+- BigInteger (×1): **to the Inbox** as BigInteger (npe): java.math.BigInteger is a public class in Java SE.
+- MathContext (×1): **to the Inbox** as MathContext (race): java.math.MathContext is a public final class in Java SE.
+- TemporalAdjusters (×1): **to the Inbox** as TemporalAdjusters (heisenbug): java.time.temporal.TemporalAdjusters is a public final class in Java SE.
+- HttpClient (×1): **to the Inbox** as HttpClient (leak): java.net.http.HttpClient is a public abstract class in Java SE.
+- Cipher (×1): **to the Inbox** as Cipher (leak): javax.crypto.Cipher is a public class in Java SE.
+- MethodHandle (×1): **to the Inbox** as MethodHandle (race): java.lang.invoke.MethodHandle is a public abstract class in Java SE.
+- MethodHandles (×1): **to the Inbox** as MethodHandles (race): java.lang.invoke.MethodHandles is a public class in Java SE.
+- SSLContext (×1): **to the Inbox** as SSLContext (race): javax.net.ssl.SSLContext is a public class in Java SE.
+- BufferedImage (×1): **to the Inbox** as BufferedImage (leak): java.awt.image.BufferedImage is a public class in Java SE.
+- DataSource (×1): **to the Inbox** as DataSource (leak): javax.sql.DataSource is a public interface in Java SE and is named in the spec.
+- ImageIO (×1): **to the Inbox** as ImageIO (race): javax.imageio.ImageIO is a public class in Java SE.
+- Connection (×1): **to the Inbox** as Connection (leak): java.sql.Connection is a public interface in Java SE.
+- PreparedStatement (×1): **to the Inbox** as PreparedStatement (leak): java.sql.PreparedStatement is a public interface in Java SE.
+- StandardCharsets (×1): **to the Inbox** as StandardCharsets (leak): java.nio.charset.StandardCharsets is a public final class in Java SE and is named in the spec.
+- Thread.State (×1): **to the Inbox** as Thread.State (race): Thread.State is a public nested enum in Java SE and is named in the spec.
+- ChronoUnit (×1): **to the Inbox** as ChronoUnit (race): java.time.temporal.ChronoUnit is a public enum in Java SE.
+- RoundingMode (×1): **to the Inbox** as RoundingMode (race): java.math.RoundingMode is a public enum in Java SE.
+- Retention (×1): not an answer: Not a type in the Java SE API; the annotation is java.lang.annotation.Retention, which is a real type, but the typed guess 'Retention' matches it by simple name.
+- RetentionPolicy (×1): **to the Inbox** as RetentionPolicy (race): Enum java.lang.annotation.RetentionPolicy is in the Java SE API.
+- ElementType (×1): **to the Inbox** as ElementType (race): Enum java.lang.annotation.ElementType is in the Java SE API.
+
+## Covered
+- Object
+- String
+- System
+- Math
+- Integer
+- StringBuilder
+- Thread
+- Runnable
+- Comparable
+- Character
+- StringBuffer
+- ThreadLocal
+- Runtime
+- ProcessBuilder
+- Enum
+- Iterable
+- AutoCloseable
+- StackWalker
+- ProcessHandle
+- StrictMath
+- InheritableThreadLocal
+- StackTraceElement
+- ArrayList
+- HashMap
+- List
+- Map
+- Set
+- HashSet
+- LinkedList
+- Optional
+- Random
+- Arrays
+- Collections
+- Scanner
+- TreeMap
+- LinkedHashMap
+- PriorityQueue
+- ArrayDeque
+- Iterator
+- Objects
+- UUID
+- Properties
+- StringJoiner
+- BitSet
+- WeakHashMap
+- IdentityHashMap
+- Spliterator
+- ServiceLoader
+- SplittableRandom
+- HexFormat
+- RandomAccess
+- File
+- InputStream
+- BufferedReader
+- Files
+- Path
+- Paths
+- FileReader
+- PrintWriter
+- ObjectOutputStream
+- Serializable
+- FileChannel
+- Selector
+- AsynchronousFileChannel
+- WatchService
+- RandomAccessFile
+- PipedInputStream
+- Console
+- ExecutorService
+- ConcurrentHashMap
+- AtomicInteger
+- CompletableFuture
+- Future
+- Executors
+- CountDownLatch
+- Semaphore
+- BlockingQueue
+- ForkJoinPool
+- Phaser
+- Exchanger
+- DelayQueue
+- ConcurrentSkipListMap
+- CyclicBarrier
+- Stream
+- Collectors
+- Function
+- Supplier
+- Predicate
+- Consumer
+- IntStream
+- BiFunction
+- UnaryOperator
+- BinaryOperator
+- Collector
+- BaseStream
+- StreamSupport
+- Gatherer
+- ToIntFunction
+- LocalDate
+- BigDecimal
+- LocalDateTime
+- Duration
+- Instant
+- NumberFormat
+- SimpleDateFormat
+- ZonedDateTime
+- DecimalFormat
+- Clock
+- Collator
+- BreakIterator
+- MessageFormat
+- ChoiceFormat
+- URL
+- Class
+- Socket
+- ServerSocket
+- URI
+- HttpURLConnection
+- MessageDigest
+- SecureRandom
+- Method
+- Field
+- InetAddress
+- Constructor
+- Proxy
+- InvocationHandler
+- NetworkInterface
+- URLClassLoader
+- KeyStore
+- KeyPairGenerator
+- DatagramSocket
+- JFrame
+- JButton
+- JPanel
+- JLabel
+- JTextField
+- Graphics2D
+- Color
+- Robot
+- JTable
+- SwingUtilities
+- SwingWorker
+- GridBagLayout
+- UIManager
+- Toolkit
+- JTree
+- Override
+- TimeUnit
+- FunctionalInterface
+- Deprecated
+- SuppressWarnings
+- DayOfWeek
+- StandardOpenOption
+- SafeVarargs
+- Month
+- Record

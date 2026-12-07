@@ -1,0 +1,916 @@
+{
+ "27 Golden Gate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "27 Golden Gate",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "27 Golden Gate",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "27 Golden Gate",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "Big Sur": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 11 \" Big Sur \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Catalina": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 10.15 \" Catalina \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cheetah": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.0",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "El Capitan": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "10.11 El Capitan",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "10.11 El Capitan",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "10.11 El Capitan",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "High Sierra": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 10.13 \" High Sierra \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jaguar": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 523",
+   "text": "Mac OS X 10.2 Jaguar",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Leopard": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "Mac OS X 10.5 Leopard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 526",
+   "text": "Mac OS X 10.5 Leopard",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "Mac OS X 10.7 Lion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 528",
+   "text": "Mac OS X 10.7 Lion",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "Mac OS",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mac OS 8.2": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS 8.6.1": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS 9.2.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "Mac OS 9.2.1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "Mac OS X",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "Mac OS X",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "Mac OS X",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.0.4": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.2.8": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.3.9": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.4.4": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.4.7": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.6.3": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X 10.6.8": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Developer Preview": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Server 1.2": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Server 1.2v3": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Server 10.4 (Tiger Server)": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Server 10.5 (Leopard Server)": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mac OS X Server 10.6 (Snow Leopard Server)": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mavericks": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "10.9 Mavericks",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "10.9 Mavericks",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "10.9 Mavericks",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mojave": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 10.14 \" Mojave \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Monterey": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 12 \" Monterey \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mountain Lion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "OS X 10.8 Mountain Lion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "OS X 10.8 Mountain Lion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "OS X 10.8 Mountain Lion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 529",
+   "text": "OS X 10.8 Mountain Lion",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "10.8 Mountain Lion",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "10.8 Mountain Lion",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "10.8 Mountain Lion",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "OS X": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "OS X",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "OS X",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OS X 10.10.5": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OS X 10.7.5": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OS X 10.8.5": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OS X 10.9.5": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Panther": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 524",
+   "text": "Mac OS X 10.3 Panther",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Pink": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "Pink",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "Pink",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "Pink",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Puma": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sierra": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 10.12 \" Sierra \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Snow Leopard": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.6",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 527",
+   "text": "Mac OS X 10.6 Snow Leopard",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sonoma": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 14 \" Sonoma \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "1.0",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "1.0",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "1.0",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "1.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 2": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 2.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "2.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 3": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 3.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "3.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 3.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "3.2",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 3.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "3.3",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 3.4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "3.4",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 4": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 4.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "4.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 5": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 5.0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "5.0",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 5.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "5.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 5.5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "5.5",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.1",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.2",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.3",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.4",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.6": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.6",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 6.0.8": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "6.0.8L",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 7.0.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.0.1P",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 7.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P5",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1P6",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 7.1 Pro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1 Pro",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 7.1.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.1.2P",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 7.5.3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.5.3 Revision 2.1",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "System 7.5.3 Revision 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System 7.5.3 Revision 2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System 7.5.4": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System Software 5": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "System Software Release [ 5 ]",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tiger": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "OS X 10.4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 525",
+   "text": "Mac OS X 10.4 Tiger",
+   "under": "Wikipedia page: MacOS version history (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ventura": [
+  {
+   "source": "https://techterms.com/help/macos_version_list",
+   "text": "macOS 13 \" Ventura \"",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "13.4",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "13.4",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "Yosemite": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/MacOS_version_history",
+   "text": "10.10 Yosemite",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Classic_Mac_OS",
+   "text": "10.10 Yosemite",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mac_operating_systems",
+   "text": "10.10 Yosemite",
+   "via": "numeric recheck 2026-12-07",
+   "when": "2026-12-07"
+  }
+ ],
+ "macOS 10.12.6": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "macOS 10.13.6": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "macOS 10.14.6": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "macOS 10.15.7": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "macOS 27 Golden Gate": [
+  {
+   "source": "https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html",
+   "text": "macOS 27 Golden Gate",
+   "via": "authority-finds.py (macos-version.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

@@ -1,0 +1,420 @@
+# Missed-guess triage: version-control-system.md (2026-12-06)
+
+## version-control-system · Name a version control system
+
+- ADO.NET Entity Framework (×1): not an answer: An object-relational mapping framework, not a version control system.
+- AIX (×1): not an answer: An IBM Unix operating system, not a version control system.
+- About (×1): not an answer: Not a named software product.
+- About IAMUCLA (×1): not an answer: A web page or project description, not a version control system.
+- Adobe PS (×1): not an answer: Refers to Adobe Photoshop or PostScript, neither a version control system.
+- Amazon (×1): not an answer: A company, not a version control system.
+- Amazon Lumberyard (×1): not an answer: A game engine, not a version control system.
+- Android (×1): not an answer: A mobile operating system, not a version control system.
+- Anjuta (×1): not an answer: A C/C++ IDE, not a version control system.
+- Apache-2.0 (×1): not an answer: A software license, not a version control system.
+- Apollo Computer (×1): not an answer: A hardware company, not a version control system.
+- Apple (×1): not an answer: A company, not a version control system.
+- Applied Data Research (×1): not an answer: A company name; its Librarian product is the source control system, not the company itself.
+- Atom (×1): not an answer: A text editor, not a version control system.
+- Atomic commit (×1): not an answer: A concept, not a named version control system.
+- Atomic commits (×1): not an answer: A concept, not a named version control system.
+- AutoCAD (×1): not an answer: A CAD application, not a version control system.
+- Autodesk (×1): not an answer: A company, not a version control system.
+- Autodesk Inventor (×1): not an answer: A CAD application, not a version control system.
+- Autodesk Maya (×1): not an answer: A 3D animation application, not a version control system.
+- Autodesk Vault (×1): **to the Inbox** as Autodesk Vault (heisenbug): A product data management system that records check-in and check-out revisions of design files.
+- Azure DevOps (×1): **to the Inbox** as Azure DevOps (leak): Its Azure Repos component hosts Git and TFVC version control.
+- Azure DevOps Server (×1): **to the Inbox** as Azure DevOps Server (race): The on-premises edition, successor to Team Foundation Server, providing Git and TFVC repositories.
+- Azure DevOps Services (×1): **to the Inbox** as Azure DevOps Services (race): The cloud edition, providing Git and TFVC repositories.
+- BBEdit (×1): not an answer: A text editor, not a version control system.
+- BSD license (×1): not an answer: A software license, not a version control system.
+- BSD-2-Clause (×1): not an answer: A software license, not a version control system.
+- BSD-3-Clause (×1): not an answer: A software license, not a version control system.
+- Baseline (×1): not an answer: A generic term for a reference snapshot, not a named version control system.
+- BeOS (×1): not an answer: An operating system, not a version control system.
+- Bisection (×1): not an answer: A debugging technique; git bisect is a command within Git, not a separate system.
+- Bitbucket (×1): not an answer: A web hosting platform for repositories rather than a version control system itself; membership is unclear.
+- BookStack (×1): not an answer: A wiki and documentation platform, not a version control system.
+- Borland (×1): not an answer: A software company, not a version control system.
+- Branch (×1): not an answer: A generic concept in version control, not a named system.
+- Branch Trunk (×1): not an answer: A generic concept in version control, not a named system.
+- Bugzilla (×1): not an answer: A bug tracker, not a version control system.
+- C# (×1): not an answer: A programming language, not a version control system.
+- C++ (×1): not an answer: A programming language, not a version control system.
+- CA Software Change Manager (×1): **to the Inbox** as CA Software Change Manager (heisenbug): A real, named commercial version control system (CA SCM, formerly Endevor-era CA product line).
+- CADES (×1): not an answer: No known version control system by this name.
+- CAPTCHA alternatives (×1): not an answer: A generic category, not a version control system.
+- CDDL (×1): not an answer: A software license, not a version control system.
+- CMVC (×1): **to the Inbox** as CMVC (heisenbug): A real IBM version control system (Configuration Management Version Control).
+- CSS and Web Design (×1): not an answer: A web development topic, not a version control system.
+- Cairo (×1): not an answer: A graphics library and former Microsoft project, not a version control system.
+- Canonical (×1): not an answer: A software company behind Ubuntu, not a version control system.
+- Canonical Ltd (×1): not an answer: A software company behind Ubuntu, not a version control system.
+- Category (×1): not an answer: A generic term, not a named version control system.
+- Changeset (×1): not an answer: A generic concept for a set of changes, not a named system.
+- Client–server (×1): not an answer: Architecture pattern, not a named version control system.
+- Cloud Computing (×1): not an answer: General computing paradigm, not a version control system.
+- Codice Software (×1): not an answer: Company name, not a version control system; its product Plastic SCM would be the VCS.
+- ColdFusion (×1): not an answer: Web application platform, not a version control system.
+- Commit (×1): not an answer: A VCS operation, not a named system.
+- Commit Gated (×1): not an answer: Not a recognized named version control system.
+- Commits are not atomic (×1): not an answer: A statement or joke, not a named system.
+- Compaq (×1): not an answer: Hardware company, not a version control system.
+- Comparison (×1): not an answer: Generic word, not a named system.
+- Comparison charts (×1): not an answer: Generic phrase, not a named system.
+- Comparison of open-source configuration management software (×1): not an answer: Wikipedia article title, not a version control system.
+- Comparison of source-code-hosting facilities (×1): not an answer: Wikipedia article title, not a version control system.
+- Comparison of version-control software (×1): not an answer: Wikipedia article title, not a single named system.
+- Compiz Fusion (×1): not an answer: Window manager plugin set, not a version control system.
+- Computer Associates (×1): not an answer: Company name, not a version control system.
+- Concepts (×1): not an answer: Generic word, not a named system.
+- Configuration management (×1): not an answer: General discipline, not a named system.
+- CreativeThemes (×1): not an answer: Not a recognized version control system.
+- Cross Browser Testing (×1): not an answer: Testing practice, not a version control system.
+- D. Richard Hipp (×1): not an answer: Person who created SQLite and Fossil, not software.
+- DCOM (×1): not an answer: Microsoft component technology, not a version control system.
+- DSEE (×1): **to the Inbox** as DSEE (heisenbug): Apollo's Domain Software Engineering Environment, which included a version control system for source files.
+- Dat (×1): **to the Inbox** as Dat (race): Peer-to-peer data tool marketed as Git for data, tracking revisions of file directories.
+- Data version control (×1): **to the Inbox** as DVC (leak): The expansion of DVC, an open-source tool that versions data files alongside Git.
+- Delta compression (×1): not an answer: Storage technique, not a named version control system.
+- Delta compression Interleaved (×1): not an answer: A compression technique, not a named version control system.
+- Dependency hell (×1): not an answer: A software-engineering problem, not a version control system.
+- Deploying FileVault2 (×1): not an answer: FileVault2 is macOS full-disk encryption, not a version control system.
+- DevOps Resources (×1): not an answer: A general topic, not a version control system.
+- Discontinued version control systems (×1): not an answer: A category description, not a named system.
+- Distributed (×1): not an answer: A generic adjective, not a named system.
+- Distributed version control systems (×1): not an answer: A category description, not a named system.
+- Diversion (×1): **to the Inbox** as Diversion (heisenbug): Diversion is a commercial version control system aimed at game and creative teams.
+- Django (×1): not an answer: A Python web framework, not a version control system.
+- DokuWiki (×1): not an answer: A wiki engine, not a version control system.
+- DragonFly BSD (×1): not an answer: An operating system, not a version control system.
+- Drupal (×1): not an answer: A content management system, not a version control system.
+- ELK Stack (×1): not an answer: A logging and search stack, not a version control system.
+- ELinks (×1): not an answer: A text-mode web browser, not a version control system.
+- Eclipse (×1): not an answer: An IDE, not a version control system.
+- Eclipse Foundation (×1): not an answer: An open-source organization, not a version control system.
+- Emacs (×1): not an answer: A text editor, not a version control system.
+- End of line (×1): not an answer: A text-format concept, not a version control system.
+- Eric Python IDE (×1): not an answer: A Python IDE, not a version control system.
+- Ericsson (×1): not an answer: A telecom company, not a version control system.
+- Excellent feature-set (×1): not an answer: A review-style phrase, not a named system.
+- Excellent tool support (×1): not an answer: A review-style phrase, not a named system.
+- Expensive (×1): not an answer: An opinion, not a named system.
+- FTP (×1): not an answer: A file transfer protocol, not a version control system.
+- File comparison (×1): not an answer: A generic operation, not a named version control system.
+- FishEye (×1): not an answer: It is a repository browsing and search tool from Atlassian, not a system that records revisions.
+- Fluxbox (×1): not an answer: It is a window manager for X11.
+- Forgejo (×1): **to the Inbox** as Forgejo (race): It is a self-hosted Git forge that stores and manages Git repositories and their revision history.
+- Fork (×1): not an answer: It is a Git GUI client, a front end rather than a version control system itself.
+- Free version control software (×1): not an answer: It is a generic description, not a named software instance.
+- FreeBSD (×1): not an answer: It is an operating system.
+- Future Expansion (×1): not an answer: It is not a name of any software.
+- GIT info (×1): not an answer: It is an ambiguous phrase describing information about Git, not a named system.
+- GNOME (×1): not an answer: It is a desktop environment.
+- GNU (×1): not an answer: It is a project name, not a version control system.
+- GNU Core Utilities (×1): not an answer: It is a collection of basic command-line tools, not a version control system.
+- GNU Emacs (×1): not an answer: It is a text editor.
+- GNU Multi-Precision Library (×1): not an answer: It is an arithmetic library.
+- GNU Octave (×1): not an answer: It is a numerical computing environment.
+- GPL (×1): not an answer: It is a software license.
+- GPL-2.0-only (×1): not an answer: It is a software license identifier.
+- GRUB2 (×1): not an answer: It is a bootloader.
+- GTK (×1): not an answer: It is a GUI toolkit.
+- GUIs (×1): not an answer: It is a generic category, not a named software.
+- Gated (×1): not an answer: It is a routing daemon, not a version control system.
+- Git and Version Control (×1): not an answer: It is a topic or title, not a named software.
+- Git/Server (×1): not an answer: It refers to a concept about hosting Git, not a named software.
+- GitHub (×1): **to the Inbox** as GitHub (npe): It is a widely used hosting platform that stores and manages Git repositories and their revision history.
+- GitKraken (×1): not an answer: It is a Git GUI client, a front end rather than a version control system itself.
+- GitLab (×1): **to the Inbox** as GitLab (npe): It is a widely used platform that hosts and manages Git repositories and their revision history.
+- Gitea (×1): **to the Inbox** as Gitea (npe): Self-hosted Git service that stores and manages Git repository revisions.
+- Gitfs (×1): not an answer: A filesystem view of Git repositories, not a version control system itself.
+- Gitolite (×1): not an answer: An access-control layer over Git that does not itself record revisions.
+- Gitoryx (×1): not an answer: Not a recognised version control system.
+- Global Design Platform (×1): not an answer: Not a version control system.
+- Gmail (×1): not an answer: Email service, not a version control system.
+- GnuPG (×1): not an answer: Encryption software, not a version control system.
+- Google Chart API (×1): not an answer: Charting web API, not a version control system.
+- Google Code Playground (×1): not an answer: Code demo site, not a version control system.
+- Google Font API (×1): not an answer: Font delivery API, not a version control system.
+- Grep (×1): not an answer: Text search utility, not a version control system.
+- HTTP (×1): not an answer: Network protocol, not a version control system.
+- HTTPS (×1): not an answer: Network protocol, not a version control system.
+- Haskell (×1): not an answer: Programming language, not a version control system.
+- Helix TeamHub (×1): **to the Inbox** as Helix TeamHub (race): Perforce's hosted Git and SVN repository management product.
+- Hibernate (×1): not an answer: Object-relational mapping library, not a version control system.
+- High performance (×1): not an answer: Not a named software product.
+- History of software configuration management (×1): not an answer: A topic, not a named version control system.
+- Huawei (×1): not an answer: Company name, not a version control system.
+- IBM (×1): not an answer: Company name, not a version control system.
+- IBM Rational Team Concert (×1): **to the Inbox** as IBM Rational Team Concert (race): IBM collaboration platform that includes the Jazz source control system.
+- IBM mainframe (×1): not an answer: Hardware category, not a version control system.
+- IDEs (×1): not an answer: A category of tools, not a named version control system.
+- IMS (×1): not an answer: IBM hierarchical database system, not a version control system.
+- Integrity (×1): **to the Inbox** as MKS Integrity (race): MKS (now PTC) Integrity is a configuration management tool with built-in version control.
+- Integrity [proprietary (×1): not an answer: MKS Integrity is an ALM tool with change management, and it is unclear whether it counts as a version control system.
+- Intel chipset (×1): not an answer: A chipset is hardware, not software.
+- IntelliJ IDEA (×1): not an answer: An IDE, not a version control system.
+- Interleaved (×1): not an answer: A delta-storage technique, not a named version control system.
+- Interleaved deltas (×1): not an answer: A delta-storage technique, not a named version control system.
+- International Computers Limited (×1): not an answer: A company, not software.
+- JDeveloper (×1): not an answer: An IDE, not a version control system.
+- Java (×1): not an answer: A programming language, not a version control system.
+- Java 6 Pages Java (×1): not an answer: Not a named version control system.
+- Java Server Faces (×1): not an answer: A web framework, not a version control system.
+- JavaScript (×1): not an answer: A programming language, not a version control system.
+- Javascript (×1): not an answer: A programming language, not a version control system.
+- Junio Hamano (×1): not an answer: A person, the maintainer of Git, not software.
+- Jörg Schilling (×1): not an answer: A person, not software.
+- KDE (×1): not an answer: A desktop environment, not a version control system.
+- KDevelop (×1): not an answer: An IDE, not a version control system.
+- Kallithea (×1): **to the Inbox** as Kallithea (heisenbug): A source code management platform hosting Mercurial and Git repositories, so it manages revisions of file trees.
+- Knowledge Base (×1): not an answer: A generic term, not a named version control system.
+- Komodo IDE (×1): not an answer: An IDE, not a version control system.
+- LAN (×1): not an answer: A network type, not software.
+- LG (×1): not an answer: A company, not software.
+- LGPL (×1): not an answer: A software license, not a version control system.
+- LakeFS (×1): **to the Inbox** as lakeFS (race): An open-source, Git-like version control system for data lakes that tracks revisions of object storage.
+- Larry McVoy (×1): not an answer: A person, the creator of BitKeeper, not software.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a version control system.
+- Learning about CSS (×1): not an answer: A web-development topic, not a named version control system.
+- LibreOffice (×1): not an answer: An office suite, not a version control system.
+- License (×1): not an answer: A legal term, not a named software system.
+- LinkedIn (×1): not an answer: A social network, not a version control system.
+- Linus Torvalds (×1): not an answer: A person who created Git, not a version control system.
+- Linux (×1): not an answer: An operating system kernel, not a version control system.
+- Linux kernel (×1): not an answer: An operating system kernel, not a version control system.
+- List (×1): not an answer: A generic data structure or term, not a named software system.
+- List of applications/Utilities#Version control systems (×1): not an answer: A Wikipedia page reference, not a named version control system.
+- List of version-control software (×1): not an answer: A Wikipedia list article, not a named version control system.
+- Local only (×1): not an answer: A description of a mode, not a named version control system.
+- Lore (×1): not an answer: A mailing list archive tool, not a version control system.
+- Lucene spans (×1): not an answer: A search library query feature, not a version control system.
+- MAPI (×1): not an answer: A Microsoft messaging API, not a version control system.
+- MD5 (×1): not an answer: A hash function, not a version control system.
+- MIT (×1): not an answer: A university and license name, not a version control system.
+- MKS Integrity (×1): already added to the Inbox earlier in this run: MKS Integrity (formerly MKS Source Integrity) is a commercial tool that includes version control of files.
+- MS-DOS (×1): not an answer: An operating system, not a version control system.
+- MSDN (×1): not an answer: Microsoft's developer documentation network, not a version control system.
+- MVFS (×1): not an answer: A file system layer inside ClearCase, not a standalone version control system.
+- Mac OS X (×1): not an answer: An operating system, not a version control system.
+- Magit (×1): not an answer: An Emacs interface to Git, not a version control system itself.
+- Mapping Resources (×1): not an answer: A generic phrase, not a named version control system.
+- Marc Rochkind (×1): not an answer: A person who wrote SCCS, not a version control system.
+- Markdown File .md (×1): not an answer: A file format, not a version control system.
+- Matlab (×1): not an answer: MATLAB is a numerical computing environment, not a version control system.
+- MediaWiki (×1): not an answer: MediaWiki is wiki engine software, not a version control system.
+- Mercurial Community (×1): the model's name 'Mercurial' is already in the bank: Mercurial is a distributed version control system, and this guess refers to its community.
+- Merge (×1): not an answer: Merge is a generic operation, not a named version control system.
+- Micro Focus (×1): not an answer: Micro Focus is a software company, not a named version control system.
+- Microsoft (×1): not an answer: Microsoft is a company, not a named version control system.
+- Microsoft Access (×1): not an answer: Microsoft Access is a database application, not a version control system.
+- Mobile Web Resources (×1): not an answer: This is a generic phrase, not a named version control system.
+- Mono (×1): not an answer: Mono is a .NET runtime implementation, not a version control system.
+- MonoDevelop (×1): not an answer: MonoDevelop is an IDE, not a version control system.
+- Monorepo (×1): not an answer: A monorepo is a repository strategy, not a named version control system.
+- Monotone [open (×1): the model's name 'Monotone' is already in the bank: Monotone is a distributed version control system with cryptographically verified history.
+- MySQL (×1): not an answer: MySQL is a relational database, not a version control system.
+- MySQL Resources (×1): not an answer: This refers to database documentation, not a version control system.
+- NET Programming (×1): not an answer: This is a generic topic, not a named version control system.
+- NFS (×1): not an answer: NFS is a network file system protocol, not a version control system.
+- Nazarian (×1): not an answer: Nazarian is a surname, not a version control system.
+- NetBSD (×1): not an answer: NetBSD is an operating system, not a version control system.
+- NetBeans (×1): not an answer: NetBeans is an IDE, not a version control system.
+- Netflix (×1): not an answer: Netflix is a streaming service, not a version control system.
+- Network protocols (×1): not an answer: This is a generic category, not a named version control system.
+- No atomic commits (×1): not an answer: This is a phrase, not a named version control system.
+- Not portable (×1): not an answer: This is a phrase, not a named version control system.
+- NuGet (×1): not an answer: NuGet is a package manager, not a version control system.
+- OS/390 (×1): not an answer: OS/390 is an operating system, not a version control system.
+- OS/400 (×1): not an answer: An IBM operating system, not a version control system.
+- OSXForum (×1): not an answer: A discussion forum, not a version control system.
+- Open-source / free (×1): not an answer: A licensing category, not a named version control system.
+- OpenBSD (×1): not an answer: An operating system, not a version control system.
+- OpenCV (×1): not an answer: A computer vision library, not a version control system.
+- OpenEmbedded (×1): not an answer: A Linux build framework, not a version control system.
+- OpenJDK (×1): not an answer: A Java development kit, not a version control system.
+- OpenPGP (×1): not an answer: An encryption standard, not a version control system.
+- OpenText (×1): not an answer: A software company, not a version control system.
+- Openbox (×1): not an answer: A window manager, not a version control system.
+- PDF File .pdf (×1): not an answer: A file format, not a version control system.
+- PHP (×1): not an answer: A programming language, not a version control system.
+- PHP Commenting Style (×1): not an answer: A coding convention, not a version control system.
+- PHP ODBC Setup Guide (×1): not an answer: A documentation topic, not a version control system.
+- PHP Resources (×1): not an answer: A general topic, not a version control system.
+- PHP and ODBC (×1): not an answer: A database connectivity topic, not a version control system.
+- PHP error reporting (×1): not an answer: A PHP feature, not a version control system.
+- POP3 (×1): not an answer: An email retrieval protocol, not a version control system.
+- POSIX (×1): not an answer: An operating system standard, not a version control system.
+- Perforce Helix Core (×1): **to the Inbox** as Perforce Helix Core (leak): The current name of Perforce's centralized version control server, which records revisions of a file tree.
+- Perforce P4 (×1): **to the Inbox** as Perforce P4 (leak): P4 is Perforce's version control system and command-line tool, which manages file revisions.
+- Perl (×1): not an answer: A programming language, not a version control system.
+- Perl resources (×1): not an answer: A general topic, not a version control system.
+- Pidgin (×1): not an answer: A multi-protocol chat client, not a version control system.
+- Plain Text File .txt (×1): not an answer: A file format, not a version control system.
+- Plone 4 Tips and Tricks (×1): not an answer: A book/guide about the Plone CMS, not a version control system.
+- Plone CMS Resources (×1): not an answer: A resource listing for a content management system, not a version control system.
+- Polytron (×1): not an answer: A game studio name, not a version control system.
+- Portable (×1): not an answer: An adjective, not a named version control system.
+- Portable ZIP .zip (×1): not an answer: An archive file format, which does not record revisions of a file tree.
+- PostgreSQL (×1): not an answer: A relational database, not a version control system.
+- PostgreSQL Resources (×1): not an answer: A resource listing for a database, not a version control system.
+- Powerbuilder (×1): not an answer: A application development environment, not a version control system.
+- Programming Securely (×1): not an answer: A generic phrase about secure coding, not a named version control system.
+- Programming and Web De (×1): not an answer: An incomplete phrase, not a named version control system.
+- Programming language (×1): not an answer: A category of software, not a version control system.
+- Project hosting websites (×1): not an answer: A category of websites, not a named version control system.
+- Proprietary (×1): not an answer: A licensing adjective, not a named version control system.
+- Proprietary version control systems (×1): not an answer: A category of systems, not a specific named instance.
+- PyCharm (×1): not an answer: A Python IDE, not a version control system.
+- Pyrex (×1): not an answer: A Python-like language for writing C extensions, not a version control system.
+- Python (×1): not an answer: A programming language, not a version control system.
+- Python 2 (×1): not an answer: A programming language version, not a version control system.
+- Python Resources (×1): not an answer: A resource listing for a programming language, not a version control system.
+- Python and SOAP (×1): not an answer: A topic combining a language and a protocol, not a version control system.
+- QVCS Enterprise (×1): **to the Inbox** as QVCS Enterprise (heisenbug): A real commercial version control system from Quma Software, known mainly to a niche audience.
+- Qt (×1): not an answer: A cross-platform application framework, not a version control system.
+- Qt Development Frameworks (×1): not an answer: A category of frameworks, not a version control system.
+- Quma Version Control System (×1): the model's name 'QVCS' is already in the bank: The expansion of QVCS, a real version control system by Quma Software, known mainly to a niche audience.
+- REBOL Resources (×1): not an answer: A resource listing for a programming language, not a version control system.
+- REST (×1): not an answer: An architectural style for web APIs, not a version control system.
+- Rational Software (×1): not an answer: A company name; its VCS products like ClearCase are the named instances, not the company itself.
+- Rational Team Concert (×1): the model's name 'IBM Rational Team Concert' is **in the Inbox only: still rejected in play**: A named IBM collaboration platform whose built-in source control (Jazz SCM) versions a file tree.
+- Razor (×1): not an answer: An ASP.NET markup/templating syntax, not a version control system.
+- Regular Expressions (×1): not an answer: A pattern-matching notation, not a version control system.
+- Relatively easy to use (×1): not an answer: A phrase describing software, not the name of any version control system.
+- Reply (×1): not an answer: A generic word or email action, not a version control system.
+- Repository (×1): not an answer: A generic concept used by VCSs, not a named piece of software.
+- Revision #7 (×1): not an answer: A version number or label, not a named version control system.
+- Revision Control (×1): not an answer: A generic category term, not a specific named version control system.
+- Revision Control Syste (×1): not an answer: A truncated generic phrase; it does not name a specific version control system.
+- Revision IDs (×1): not an answer: Identifiers for commits or revisions, not a version control system.
+- Revision tag (×1): not an answer: A label attached to a revision, not a version control system.
+- Revisions (×1): not an answer: A generic concept in version control, not a named system.
+- Rollback (×1): not an answer: An action for reverting changes, not a version control system.
+- Ruby (×1): not an answer: A programming language, not a version control system.
+- Ruby on Rails (×1): not an answer: A web application framework, not a version control system.
+- Ruby on Rails Resources (×1): not an answer: A Rails routing concept, not a version control system.
+- RunModule (×1): not an answer: A generic code or module name, not a version control system.
+- SAML (×1): not an answer: An authentication standard, not a version control system.
+- SCM (×1): not an answer: A generic acronym for source or software configuration management, not a named system.
+- SFTP (×1): not an answer: A file transfer protocol, not a version control system.
+- SHA-1 (×1): not an answer: A cryptographic hash function, not a version control system.
+- SHA-256 (×1): not an answer: A cryptographic hash function, not a version control system.
+- SHA-3 (×1): not an answer: A cryptographic hash function family, not a version control system.
+- SMB (×1): not an answer: SMB is a network file-sharing protocol, not a version control system.
+- SMTP (×1): not an answer: SMTP is an email transfer protocol.
+- SOAP (×1): not an answer: SOAP is a messaging protocol for web services.
+- SPML (×1): not an answer: SPML is an XML markup standard for identity provisioning.
+- SQL (×1): not an answer: SQL is a database query language.
+- SQL joins (×1): not an answer: SQL joins are a database query concept, not software.
+- SQLite (×1): not an answer: SQLite is an embedded database engine, not a version control system.
+- SSH (×1): not an answer: SSH is a secure remote login protocol, not a version control system.
+- Samba (×1): not an answer: Samba is a file and print sharing suite, not a version control system.
+- Sass versus LESS (×1): not an answer: Sass and LESS are CSS preprocessors, not version control systems.
+- Seapine Software (×1): not an answer: Seapine Software is a company; its version control product is not the company name itself.
+- Serena Software (×1): not an answer: Serena Software is a company, not a named version control system.
+- Server (×1): not an answer: Server is a generic term, not a named version control system.
+- Services (×1): not an answer: Services is a generic term, not a named version control system.
+- SharpForge (×1): not an answer: SharpForge is not a version control system I can confidently identify.
+- Shibboleth (×1): not an answer: Shibboleth is a single sign-on and federated identity system, not version control.
+- Shibboleth For Plone (×1): not an answer: This is a Plone authentication add-on, not a version control system.
+- Signed (×1): not an answer: Signed is a generic word, not a named version control system.
+- Skip to main content (×1): not an answer: This is a web accessibility link label, not a version control system.
+- Software (×1): not an answer: Software is a generic term, not a named version control system.
+- Software Change Manager (×1): not an answer: This is a SAP software deployment tool, not a version control system.
+- Solaris (×1): not an answer: Solaris is an operating system, not a version control system.
+- Source Control Plug-in API (×1): not an answer: This describes an API interface, not a named version control system.
+- Sourceanywhere (×1): **to the Inbox** as SourceAnywhere (heisenbug): SourceAnywhere is a hosted version control product that records file revisions.
+- Speed of unpack (×1): not an answer: This is a phrase, not a named version control system.
+- Springloops (×1): **to the Inbox** as Springloops (heisenbug): Springloops was a hosted Subversion and Git revision-control service.
+- Symbolic links (×1): not an answer: A filesystem feature, not a version control system.
+- Synergy (×1): **to the Inbox** as Synergy (race): Telelogic Synergy is a configuration management and version control system.
+- TSO (×1): not an answer: Time Sharing Option, an IBM mainframe facility, not a version control system.
+- Tag (×1): not an answer: A generic concept (for example, a Git tag), not a named system.
+- Tags (×1): not an answer: A generic concept (for example, Git tags), not a named system.
+- Tcl (×1): not an answer: A programming language.
+- Team Concert (×1): the model's name 'IBM Rational Team Concert' is **in the Inbox only: still rejected in play**: A collaboration platform that includes source control management.
+- Technical Cheat Sheets (×1): not an answer: Not a version control system.
+- TextMate (×1): not an answer: A text editor, not a version control system.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer, not a version control system.
+- Timestamp (×1): not an answer: A generic concept, not a named system.
+- Tk (×1): not an answer: A GUI toolkit.
+- TortoiseBzr (×1): **to the Inbox** as TortoiseBzr (heisenbug): A Windows shell front-end for the Bazaar version control system.
+- TortoiseCVS (×1): **to the Inbox** as TortoiseCVS (race): A Windows shell front-end for the CVS version control system.
+- TortoiseDarcs (×1): **to the Inbox** as TortoiseDarcs (heisenbug): A Windows shell front-end for the Darcs version control system.
+- TortoiseGit (×1): **to the Inbox** as TortoiseGit (leak): A Windows shell front-end for the Git version control system.
+- TortoiseSVN (×1): **to the Inbox** as TortoiseSVN (leak): A Windows shell front-end for the Subversion version control system.
+- Trac (×1): not an answer: A wiki and issue tracker that works with version control, not a version control system itself.
+- Tru64 (×1): not an answer: A UNIX operating system.
+- Trunk (×1): not an answer: A branch convention in Subversion, not a named system.
+- Twitter (×1): not an answer: A social media service.
+- UNIX (×1): not an answer: An operating system.
+- UX Resources (×1): not an answer: Not a version control system.
+- Unity (×1): not an answer: A game engine; its version control product is a separate system.
+- Unity Technologies (×1): not an answer: A game engine company, not a version control system.
+- Unix (×1): not an answer: An operating system, not a version control system.
+- Unix-like (×1): not an answer: A category of operating systems, not a version control system.
+- Unreal (×1): not an answer: A game engine, not a version control system.
+- Usability Testing (×1): not an answer: A testing practice, not named software for version control.
+- User Testing Tools (×1): not an answer: A generic category of testing tools, not a version control system.
+- Vault (×1): the model's name 'SourceGear Vault' is already in the bank: SourceGear Vault is a commercial centralized version control system for Windows.
+- Version control (×1): not an answer: A generic concept, not a named piece of software.
+- Version control GUI tools (×1): not an answer: A generic category of tools, not a named version control system.
+- Version control software (×1): not an answer: A generic category, not a named version control system.
+- ViewVC (×1): not an answer: A web viewer for repositories, not a system that records revisions itself.
+- Visual Studio (×1): not an answer: An IDE, not a version control system, though it integrates with several.
+- VisualSVN (×1): **to the Inbox** as VisualSVN (heisenbug): VisualSVN Server is a Windows distribution of the Subversion version control system.
+- WSDL (×1): not an answer: A web services description language, not version control software.
+- WSRP (×1): not an answer: A web services protocol for portlets, not version control software.
+- Web Services (×1): not an answer: A general technology category, not version control software.
+- WebDAV (×1): not an answer: A web protocol for remote file authoring, not a version control system.
+- WebStorm (×1): not an answer: A JavaScript IDE, not a version control system.
+- What are Microformats? (×1): not an answer: A question about web markup conventions, not version control software.
+- What is Haskell? (×1): not an answer: A question about a programming language, not version control software.
+- What is SQLAlchemy (×1): not an answer: A question about a Python database toolkit, not version control software.
+- Why NoSQL Matters (×1): not an answer: A phrase about databases, not a version control system.
+- Wikipedia:Version control (×1): not an answer: A Wikipedia article title, not a version control system.
+- Wikis (×1): not an answer: A category of collaborative websites, not a version control system.
+- WinCVS (×1): not an answer: A Windows GUI client for CVS, not a system that stores revisions itself.
+- Windows (×1): not an answer: An operating system, not a version control system.
+- Wine (×1): not an answer: A Windows compatibility layer, not a version control system.
+- Wing IDE (×1): not an answer: A Python IDE, not a version control system.
+- Wireshark (×1): not an answer: A network protocol analyzer, not a version control system.
+- X.Org (×1): not an answer: A windowing system implementation, not a version control system.
+- XACML (×1): not an answer: An access control policy language, not a version control system.
+- XCB (×1): not an answer: A C library for the X protocol, not a version control system.
+- XCode (×1): not an answer: Apple's IDE; it integrates with version control but does not itself manage revisions.
+- XEmacs (×1): not an answer: A text editor, not a version control system.
+- XML (×1): not an answer: A markup language, not a version control system.
+- XML Resources (×1): not an answer: Not a named version control system.
+- XML and Java (×1): not an answer: Not a version control system.
+- XML and Python (×1): not an answer: Not a version control system.
+- Xen (×1): not an answer: A hypervisor, not a version control system.
+- baz (×1): **to the Inbox** as Baz (heisenbug): Baz was a distributed version control front-end for GNU Arch, now obsolete and very obscure.
+- cleanup (×1): not an answer: A generic word, not a version control system.
+- client (×1): not an answer: A generic term, not a named version control system.
+- clients (×1): not an answer: A generic term, not a named version control system.
+- commit (×1): not an answer: A version control operation, not a named system.
+- copy (×1): not an answer: A generic word, not a version control system.
+- diff (×1): not an answer: A file comparison tool, not a version control system.
+- discuss (×1): not an answer: A generic word, not a version control system.
+- dubious (×1): not an answer: Not a version control system.
+- eduPerson (×1): not an answer: A higher-education person object schema, not a version control system.
+- gcc (×1): not an answer: A compiler collection, not a version control system.
+- iOS Programming (×1): not an answer: A broad topic about developing apps for iOS, not a version control system.
+- jQuery (×1): not an answer: A JavaScript library for manipulating web pages, not a version control system.
+- jQuery Tutorial (×1): not an answer: A learning resource about jQuery, which is not a version control system.
+- macOS (×1): not an answer: An operating system, not a version control system.
+- phpMyAdmin Security (×1): not an answer: A security topic for a database administration tool, not a version control system.
+- programming (×1): not an answer: A general activity, not a named version control system.
+- pubcookie (×1): not an answer: A web single sign-on system, not a version control system.
+- revert (×1): not an answer: An action or command word, not a named version control system.
+- robots.txt (×1): not an answer: A web crawler instruction file, not a version control system.
+- rsh (×1): not an answer: A remote shell command, not a version control system.
+- rsync (×1): not an answer: A file synchronization tool that does not record revisions of a file tree.
+- servers (×1): not an answer: A generic category of machines, not a named version control system.
+- systems (×1): not an answer: A generic word, not a named version control system.
+- url (×1): not an answer: A web address format, not a version control system.
+- wish (×1): not an answer: The Tcl/Tk windowing shell, not a version control system.
+- z/OS (×1): not an answer: An IBM mainframe operating system, not a version control system.

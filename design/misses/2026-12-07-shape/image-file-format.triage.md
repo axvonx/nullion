@@ -1,0 +1,5546 @@
+# Missed-guess triage: image-file-format.md (2026-12-07)
+
+## image-file-format · Name an image file format
+
+- DrawingML (×1): **in the Inbox only: still rejected in play until promoted**
+- Radiance (×1): already in the bank
+- 1d-interleaved-parityfec (×1): not an answer: This is an RFC 2733 MIME subtype for forward error correction, not an image format.
+- 3GPP CT1 Working Group (×1): not an answer: This is a standards working group, not a file format.
+- 3GPP TSG SA WG4 (×1): not an answer: This is a standards working group, not a file format.
+- 3GPP_TSG_CT_WG1&LIST.ETSI.ORG (×1): not an answer: This is a mailing-list address, not a file format.
+- 3GPP_TSG_SA_WG4&list.etsi.org (×1): not an answer: This is a mailing-list address, not a file format.
+- 3MF Consortium (×1): not an answer: This is an industry consortium that maintains the 3MF 3D-printing format, not an image format.
+- 3ds (×1): not an answer: The 3DS format stores 3D scene meshes, not raster or vector images.
+- 3gpdash-qoe-report+xml (×1): not an answer: This is a MIME type for streaming quality reports, not an image format.
+- 3gpp-mbs-object-manifest+json (×1): not an answer: This is a MIME type for a 3GPP broadcast manifest, not an image format.
+- 3gpp-mbs-user-service-descriptions+json (×1): not an answer: This is a MIME type for a 3GPP service description, not an image format.
+- 3gpp-media-delivery-metrics-report+json (×1): not an answer: This is a MIME type for a 3GPP metrics report, not an image format.
+- 3gppHal+json (×1): not an answer: This is a 3GPP JSON hypermedia MIME type, not an image format.
+- 3gppHalForms+json (×1): not an answer: This is a 3GPP JSON hypermedia-forms MIME type, not an image format.
+- 6mmmmm31&gmail.com (×1): not an answer: This looks like an email address, not a file format.
+- 8BIMTEXT (×1): not an answer: 8BIM is a Photoshop resource-block signature, not an image file format.
+- <iframe> (×1): not an answer: This is an HTML element, not an image format.
+- <object> (×1): not an answer: This is an HTML element, not an image format.
+- <picture> (×1): not an answer: This is an HTML element for responsive images, not an image file format.
+- <source> (×1): not an answer: This is an HTML element, not an image format.
+- A.H.Francis&open.ac.uk (×1): not an answer: This looks like an email address, not a file format.
+- AC Mahendran (×1): not an answer: This is a person's name, not a file format.
+- API & Develop (×1): not an answer: This is page text or a section heading, not an image format.
+- APIs & Libraries (×1): not an answer: This is page text or a section heading, not an image format.
+- APP1JPEG (×1): not an answer: This names a JPEG APP1 marker segment, not a standalone image file format.
+- ARPA Registry (×1): not an answer: This is a registry or organisation, not an image format.
+- AS207960 Cyfyngedig (×1): not an answer: A Welsh ISP company name, not an image format.
+- ASTM International (×1): not an answer: A standards organisation, not an image format.
+- ATRAC-ADVANCED-LOSSLESS (×1): not an answer: An audio codec mode, not an image format.
+- AVIF image (×1): the model's name 'AVIF' is already in the bank: AVIF (AV1 Image File Format) is a raster image format.
+- Abbreviation (×1): not an answer: A generic word, not an image format.
+- Abdullah Jamal Aldahshan (×1): not an answer: A person's name.
+- Abdulrahman Waleed (×1): not an answer: A person's name.
+- About (×1): not an answer: Website navigation text, not an image format.
+- About MDN (×1): not an answer: Website page text, not an image format.
+- About Us (×1): not an answer: Website page text, not an image format.
+- Abuse Information (×1): not an answer: Website page text, not an image format.
+- Accessibility (×1): not an answer: Website page text, not an image format.
+- Adrian Föder (×1): not an answer: A person's name.
+- Advanced Television Systems Committee (×1): not an answer: A standards body, not an image format.
+- Ahmad NoorMohammed Athania (×1): not an answer: A person's name.
+- Ai Media Format (×1): **to the Inbox** as Adobe Illustrator (AI) (race): Likely refers to Adobe Illustrator's native .ai vector format.
+- Aidan Murdock (×1): not an answer: A person's name.
+- Akinori Taya (×1): not an answer: A person's name.
+- Al Brown (×1): not an answer: A person's name.
+- Alan Francis (×1): not an answer: A person's name.
+- Alan Johnson (×1): not an answer: A person's name.
+- Alex Crawford (×1): not an answer: A person's name.
+- Alex Devasia (×1): not an answer: A person's name.
+- Alex Dubov (×1): not an answer: A person's name.
+- Alex Sibilev (×1): not an answer: A person's name.
+- Alexander Ivanov (×1): not an answer: A person's name, not an image file format.
+- Alexander Jegulsky (×1): not an answer: A person's name, not an image file format.
+- Alexandra Blasgen (×1): not an answer: A person's name, not an image file format.
+- Alexey Meandrov (×1): not an answer: A person's name, not an image file format.
+- Alexey Melnikov (×1): not an answer: A person's name, not an image file format.
+- Alexis Tamas (×1): not an answer: A person's name, not an image file format.
+- Ali Teffahi (×1): not an answer: A person's name, not an image file format.
+- Allan Sendagi (×1): not an answer: A person's name, not an image file format.
+- Allen Gillam (×1): not an answer: A person's name, not an image file format.
+- Allen K. Kabayama (×1): not an answer: A person's name, not an image file format.
+- Alliance for Open Media (×1): not an answer: An industry consortium that develops codecs such as AV1; it is an organisation, not a file format.
+- Aloke Gupta (×1): not an answer: A person's name, not an image file format.
+- Aloke_Gupta&ex.cv.hp.com (×1): not an answer: An email address, not an image file format.
+- Alpha support (×1): not an answer: A phrase about alpha transparency, not the name of a file format.
+- Amir Gaash (×1): not an answer: A person's name, not an image file format.
+- Amir Herzberg (×1): not an answer: A person's name, not an image file format.
+- Amit Kumar Gupta (×1): not an answer: A person's name, not an image file format.
+- Anand Jahagirdar (×1): not an answer: A person's name, not an image file format.
+- Anand.Jahagirdar&karkinos.in (×1): not an answer: An email address, not an image file format.
+- Anatoly Techtonik (×1): not an answer: A person's name, not an image file format.
+- Anders Eknert (×1): not an answer: A person's name, not an image file format.
+- Anders Hansson (×1): not an answer: A person's name, not an image file format.
+- Anders Sandholm (×1): not an answer: A person's name, not an image file format.
+- Andreas Hubel (×1): not an answer: A person's name, not an image file format.
+- Andreas Molzer (×1): not an answer: A person's name, not an image file format.
+- Andrew Block (×1): not an answer: A personal name, not an image file format.
+- Andrew Burt (×1): not an answer: A personal name, not an image file format.
+- Andrew David Kendall (×1): not an answer: A personal name, not an image file format.
+- Andrey Galkin (×1): not an answer: A personal name, not an image file format.
+- Andy Miller (×1): not an answer: A personal name, not an image file format.
+- Andy Mutz (×1): not an answer: A personal name, not an image file format.
+- Animations (×1): not an answer: A generic word for moving pictures, not a named image file format.
+- Ann McLaughlin (×1): not an answer: A personal name, not an image file format.
+- Anna Milan (×1): not an answer: A personal name, not an image file format.
+- Anne van Kesteren (×1): not an answer: A personal name, not an image file format.
+- Anton Medvedev (×1): not an answer: A personal name, not an image file format.
+- Anton Sokolov (×1): not an answer: A personal name, not an image file format.
+- Apache Arrow Project Management Committee (×1): not an answer: An organisational governance body, not an image file format.
+- Apache Parquet Project Management Committee (×1): not an answer: An organisational governance body, not an image file format.
+- April Gandert (×1): not an answer: A personal name, not an image file format.
+- Archiplexus Architects LLC (×1): not an answer: A company name, not an image file format.
+- Archive (×1): not an answer: A generic term for archives, which the prompt excludes.
+- Aria Barak (×1): not an answer: A personal name, not an image file format.
+- Arild Fuldseth (×1): not an answer: A personal name, not an image file format.
+- Arild.Fuldseth&fast.no (×1): not an answer: An email address, not an image file format.
+- Armands Strazds (×1): not an answer: A personal name, not an image file format.
+- Arne Gerdes (×1): not an answer: A personal name, not an image file format.
+- Arno Schoedl (×1): not an answer: A personal name, not an image file format.
+- Artem Sladkih (×1): not an answer: A personal name, not an image file format.
+- Arthit Suriyawongkul (×1): not an answer: A personal name, not an image file format.
+- Asang Dani (×1): not an answer: A person's name, not an image file format.
+- Asymptote (×1): not an answer: A TeX-based vector graphics language, not an image file format.
+- AsyncAPI Initiative (×1): not an answer: An organisation that maintains an API specification, not an image format.
+- At-rules (×1): not an answer: A CSS syntax term, not an image format.
+- Athan Billias (×1): not an answer: A person's name, not an image format.
+- Attila Babits (×1): not an answer: A person's name, not an image format.
+- Attributes (×1): not an answer: A markup or programming concept, not an image format.
+- Audio Engineering Society (×1): not an answer: A professional society, not an image format.
+- Auto (×1): not an answer: A generic word, not an image format.
+- AutomationML e.V (×1): not an answer: An association and data standard for engineering, not an image format.
+- Avi Primo (×1): not an answer: A person's name, not an image format.
+- Axel Ferrazzini (×1): not an answer: A person's name, not an image format.
+- Azalea Gardenia (×1): not an answer: A person's name or plant name, not an image format.
+- Bayard Kohlhepp (×1): not an answer: A person's name, not an image format.
+- Bediako George (×1): not an answer: A person's name, not an image format.
+- Ben Brown (×1): not an answer: A person's name, not an image format.
+- Ben Hinman (×1): not an answer: A person's name, not an image format.
+- Ben Ramsey (×1): not an answer: A person's name, not an image format.
+- Ben Simon (×1): not an answer: A person's name, not an image format.
+- Ben van Hartingsveldt (×1): not an answer: A person's name, not an image format.
+- BenS&crt.com (×1): not an answer: A website address, not an image format.
+- Benedikt Muessig (×1): not an answer: A person's name, not an image format.
+- Benja Fallenstein (×1): not an answer: A person's name, not an image format.
+- Benjamin Goering (×1): not an answer: A person's name, not an image format.
+- Benjamin Israel (×1): not an answer: A person's name, not an image format.
+- Benson Margulies (×1): not an answer: A person's name, not an image file format.
+- Bernd Wenzel (×1): not an answer: A person's name, not an image file format.
+- Betsy Fanning (×1): not an answer: A person's name, not an image file format.
+- Bill Fenner (×1): not an answer: A person's name, not an image file format.
+- Bill Janssen (×1): not an answer: A person's name, not an image file format.
+- Bill Kidwell (×1): not an answer: A person's name, not an image file format.
+- Bill Wohler (×1): not an answer: A person's name, not an image file format.
+- Bindu Rama Rao (×1): not an answer: A person's name, not an image file format.
+- Biplab Sarkar (×1): not an answer: A person's name, not an image file format.
+- Biplab&nemetschek.net (×1): not an answer: Looks like a mangled email address or domain, not an image file format.
+- Bjorn Wennerstrom (×1): not an answer: A person's name, not an image file format.
+- Björn Blissing (×1): not an answer: A person's name, not an image file format.
+- Björn Harrtell (×1): not an answer: A person's name, not an image file format.
+- Blake Thompson (×1): not an answer: A person's name, not an image file format.
+- Bob Pentecost (×1): not an answer: A person's name, not an image file format.
+- Boris Opalic (×1): not an answer: A person's name, not an image file format.
+- Boris Rabinovitch (×1): not an answer: A person's name, not an image file format.
+- Box model (×1): not an answer: The CSS box model is a layout concept, not an image file format.
+- Brad Chase (×1): not an answer: A person's name, not an image file format.
+- Brad Turner (×1): not an answer: A person's name, not an image file format.
+- Braden N. McDaniel (×1): not an answer: A person's name, not an image file format.
+- Brent Moore (×1): not an answer: A person's name, not an image file format.
+- Brett McDowell (×1): not an answer: A person's name, not an image file format.
+- Brian Korver (×1): not an answer: A person's name, not an image file format.
+- Brian McColgan (×1): not an answer: A person's name, not an image file format.
+- Brijesh Kumar (×1): not an answer: A person's name, not an image file format.
+- Broadband Forum (×1): not an answer: A standards organisation, not a file format.
+- Bruce Martin (×1): not an answer: A person's name, not an image file format.
+- Bruce Tantlinger (×1): not an answer: A person's name, not an image file format.
+- Bryan Blank (×1): not an answer: A person's name, not an image file format.
+- Bryan Sullivan (×1): not an answer: A person's name, not an image file format.
+- Bryn Rhodes (×1): not an answer: A person's name, not an image file format.
+- Built-in Images (×1): not an answer: A generic phrase, not a named file format.
+- Built-in Patterns (×1): not an answer: A generic phrase, not a named file format.
+- C. Titus Brown (×1): not an answer: A person's name, not an image file format.
+- CALS-1840 (×1): **to the Inbox** (judge unsure) as CALS-1840 (heisenbug): Likely a CALS/MIL-STD-1840 interchange standard, but I cannot confirm it is a raster or vector image format.
+- CC-BY-SA (×1): not an answer: A Creative Commons licence, not a file format.
+- CDFX+XML (×1): not an answer: A data interchange type string, not a raster or vector image format.
+- CHATRAS Bruno (×1): not an answer: A person's name, not an image file format.
+- CHECKERBOARD (×1): not an answer: A pattern name, not a file format.
+- CLI Usage (×1): not an answer: A generic phrase, not a file format.
+- CLIPBOARD (×1): not an answer: A system clipboard, not an image file format.
+- CLamb&pvimage.com (×1): not an answer: A web address or garbled text, not a file format.
+- CROSSHATCH (×1): not an answer: A hatching pattern, not a file format.
+- CROSSHATCH30 (×1): not an answer: A hatching pattern variant, not a file format.
+- CROSSHATCH45 (×1): not an answer: A hatching pattern variant, not a file format.
+- CSTAdata+xml (×1): not an answer: A telephony data type string, not an image file format.
+- CWL Project (×1): not an answer: Refers to Common Workflow Language, not an image file format.
+- Card component (×1): not an answer: A UI component, not a file format.
+- Carl Anderson (×1): not an answer: A person's name, not an image file format.
+- Carolyn Hull (×1): not an answer: A personal name, not an image file format.
+- Casper Joost Eyckelhof (×1): not an answer: A personal name, not an image file format.
+- Category (×1): not an answer: A generic word, not an image file format.
+- Catherine E. White (×1): not an answer: A personal name, not an image file format.
+- CelB (×1): not an answer: A pop group, not an image file format.
+- Center for Mobile Learning with Digital Technology (×1): not an answer: An organisation, not an image file format.
+- Chad Trabant (×1): not an answer: A personal name, not an image file format.
+- Chaitanya Kumar Arra (×1): not an answer: A personal name, not an image file format.
+- Chandrashekhara Anantharamu (×1): not an answer: A personal name, not an image file format.
+- Charles Engelke (×1): not an answer: A personal name, not an image file format.
+- Charles P. Lamb (×1): not an answer: A personal name, not an image file format.
+- Charles Plessy (×1): not an answer: A personal name, not an image file format.
+- Chet Ensign (×1): not an answer: A personal name, not an image file format.
+- Chris Bartram (×1): not an answer: A personal name, not an image file format.
+- Chris Charabaruk (×1): not an answer: A personal name, not an image file format.
+- Chris Eich (×1): not an answer: A personal name, not an image file format.
+- Chris Hood (×1): not an answer: A personal name, not an image file format.
+- Chris Rae (×1): not an answer: A personal name, not an image file format.
+- Chris Solc (×1): not an answer: A personal name, not an image file format.
+- Christian Grothoff (×1): not an answer: A personal name, not an image file format.
+- Christian Herrero-Veron (×1): not an answer: A personal name, not an image file format.
+- Christian Mercat (×1): not an answer: A personal name, not an image file format.
+- Christian Trosclair (×1): not an answer: A personal name, not an image file format.
+- Christian V. Sciberras (×1): not an answer: A personal name, not an image file format.
+- Christian.Mercat&univ-montp2.fr (×1): not an answer: An email address, not an image file format.
+- Christopher Brooks (×1): not an answer: A person's name, not an image file format.
+- Christopher Gales (×1): not an answer: A person's name, not an image file format.
+- Christopher Smith (×1): not an answer: A person's name, not an image file format.
+- Christopher Snazell (×1): not an answer: A person's name, not an image file format.
+- Christopher Whitlow (×1): not an answer: A person's name, not an image file format.
+- Chromium bug (×1): not an answer: A bug report category, not an image file format.
+- Chunyun Xiong (×1): not an answer: A person's name, not an image file format.
+- Cite ImageMagick (×1): not an answer: A citation instruction for a software tool, not an image file format.
+- Claire D'Esclercs (×1): not an answer: A person's name, not an image file format.
+- Clemens Ladisch (×1): not an answer: A person's name, not an image file format.
+- Clemens Portele (×1): not an answer: A person's name, not an image file format.
+- Cliff Gauntlett (×1): not an answer: A person's name, not an image file format.
+- CloudEvents Maintainers (×1): not an answer: A group of project maintainers, not an image file format.
+- Coalition for Content Provenance and Authenticity (×1): not an answer: An organization that develops C2PA, not an image file format.
+- Color mixer (×1): not an answer: A UI tool for mixing colors, not an image file format.
+- Color mode (×1): not an answer: A color concept, not an image file format.
+- Color modes (×1): not an answer: A color concept, not an image file format.
+- Colorspaces (×1): not an answer: A color model concept, not an image file format.
+- Column layouts (×1): not an answer: A page layout concept, not an image file format.
+- Community (×1): not an answer: A general word for a group of people, not an image file format.
+- Comparison (×1): not an answer: A generic word, not an image file format.
+- Compound (×1): not an answer: A generic word, not an image file format.
+- Compression (×1): not an answer: A process concept, not a named image file format.
+- Connor Horman (×1): not an answer: A person's name, not an image file format.
+- Consumer Technology Association (×1): not an answer: A trade organization, not an image file format.
+- Copyright (×1): not an answer: A legal notice, not an image file format.
+- Copyright © 1999 ImageMagick Studio LLC (×1): not an answer: A copyright notice from ImageMagick's source, not a format.
+- Core modules (×1): not an answer: A generic software term, not an image format.
+- CorelDRAW (×1): not an answer: A vector graphics application; its CDR format is the format, not the program.
+- Craig Bradney (×1): not an answer: A person's name, not an image format.
+- Craig Bruce (×1): not an answer: A person's name, not an image format.
+- Crindzebra Sjimo (×1): not an answer: A person's name, not an image format.
+- Curtis Parks (×1): not an answer: A person's name, not an image format.
+- Cynthia Revström (×1): not an answer: A person's name, not an image format.
+- Cyril Concolato (×1): not an answer: A person's name, not an image format.
+- Cüneyt Öztürk (×1): not an answer: A person's name, not an image format.
+- DICOM Standard Committee (×1): not an answer: An organisation that maintains DICOM, not a file format itself.
+- DICOM Working Group 17 Chairs (×1): not an answer: Standards committee officers, not an image file format.
+- Dali Zheng (×1): not an answer: A person's name, not an image file format.
+- Dan Bradley (×1): not an answer: A person's name, not an image file format.
+- Dan DuFeu (×1): not an answer: A person's name, not an image file format.
+- Dan Nurmi (×1): not an answer: A person's name, not an image file format.
+- Dan Plastina (×1): not an answer: A person's name, not an image file format.
+- Dana Tripp (×1): not an answer: A person's name, not an image file format.
+- Daniel Fett (×1): not an answer: A person's name, not an image file format.
+- Daniel Mould (×1): not an answer: A person's name, not an image file format.
+- Daniel Schneider (×1): not an answer: A person's name, not an image file format.
+- Daniel Shelton (×1): not an answer: A person's name, not an image file format.
+- Daniel Sims (×1): not an answer: A person's name, not an image file format.
+- Daniel Čejchan (×1): not an answer: A person's name, not an image file format.
+- Daniel_Flassig (×1): not an answer: A personal name, not an image file format.
+- Dark (×1): not an answer: A word with no known image file format behind it.
+- Dave Crocker (×1): not an answer: A personal name, not an image file format.
+- Dave Manning (×1): not an answer: A personal name, not an image file format.
+- Dave Robin (×1): not an answer: A personal name, not an image file format.
+- David Applebaum (×1): not an answer: A personal name, not an image file format.
+- David Atkins (×1): not an answer: A personal name, not an image file format.
+- David Brossard (×1): not an answer: A personal name, not an image file format.
+- David Clunie (×1): not an answer: A personal name, not an image file format.
+- David Faure (×1): not an answer: A personal name, not an image file format.
+- David Furbeck (×1): not an answer: A personal name, not an image file format.
+- David Glazer (×1): not an answer: A personal name, not an image file format.
+- David Guy (×1): not an answer: A personal name, not an image file format.
+- David Keaton (×1): not an answer: A personal name, not an image file format.
+- David Lee Lambert (×1): not an answer: A personal name, not an image file format.
+- David M. Anderson (×1): not an answer: A personal name, not an image file format.
+- David Matthewman (×1): not an answer: A personal name, not an image file format.
+- David Neto (×1): not an answer: A personal name, not an image file format.
+- David Parker (×1): not an answer: A personal name, not an image file format.
+- David Petersen (×1): not an answer: A personal name, not an image file format.
+- David Riccitelli (×1): not an answer: A personal name, not an image file format.
+- David Sarfatti (×1): not an answer: A personal name, not an image file format.
+- David Singer (×1): not an answer: A personal name, not an image file format.
+- David Underdown (×1): not an answer: A personal name, not an image file format.
+- David Waltermire (×1): not an answer: A personal name, not an image file format.
+- Dean Slawson (×1): not an answer: A person's name, not an image format.
+- Debian Policy mailing list (×1): not an answer: A mailing list, not an image format.
+- Delton Rowe (×1): not an answer: A person's name, not an image format.
+- Derek Smith (×1): not an answer: A person's name, not an image format.
+- Deut.li (×1): not an answer: A web address or site name, not an image format.
+- Devyn Collier Johnson (×1): not an answer: A person's name, not an image format.
+- DevynCJohnson&Gmail.com (×1): not an answer: An email address, not an image format.
+- Dick Brooks (×1): not an answer: A person's name, not an image format.
+- Dick Floersch (×1): not an answer: A person's name, not an image format.
+- DigitalPreservation&nationalarchives.gsi.gov.uk (×1): not an answer: An email address, not an image format.
+- Director of Standards Development (×1): not an answer: A job title, not an image format.
+- Dirk DiGiorgio-Haag (×1): not an answer: A person's name, not an image format.
+- Dirk Farin (×1): not an answer: A person's name, not an image format.
+- Discussions (×1): not an answer: A generic word for forum threads, not an image format.
+- Displaced Micro-Mesh SDK Support (×1): not an answer: An NVIDIA SDK support label, not an image format.
+- DisplacedMicroMesh-SDK-support&nvidia.com (×1): not an answer: An email address, not an image format.
+- Divon Lan (×1): not an answer: A person's name, not an image format.
+- Dmytro Yunchyk (×1): not an answer: A person's name, not an image format.
+- Documentation (×1): not an answer: A generic word, not an image format.
+- Domain Names (×1): not an answer: A networking concept, not an image format.
+- Domains (×1): not an answer: A networking concept, not an image format.
+- Dominique Sandoz (×1): not an answer: A person's name, not an image format.
+- Don Wright (×1): not an answer: A person's name, not an image format.
+- Donald E. Eastlake 3rd (×1): not an answer: A person's name, not an image format.
+- Donald L. Mendelson (×1): not an answer: A person's name, not an image format.
+- Dongwook Kim (×1): not an answer: A person's name, not an image format.
+- Doug R. Serres (×1): not an answer: A person's name, not an image format.
+- Dovid Lubin (×1): not an answer: A person's name, not an image format.
+- Download (×1): not an answer: A verb or action, not a file format.
+- Dr. Jun Tian (×1): not an answer: A person's name, not an image format.
+- Drawoble (×1): **to the Inbox** (judge unsure) as Drawoble (heisenbug): I do not recognise this as an image format; it may be a made-up or obscure name.
+- EDI-consent (×1): not an answer: An EDI or consent term, not an image format.
+- EPUB 3 Working Group (×1): not an answer: A standards group, not an image format.
+- EVRC-QCP (×1): not an answer: A speech codec, not an image format.
+- Ebrahim Shafiei (×1): not an answer: A person's name, not an image format.
+- Eclipse Ditto developers (×1): not an answer: A group of people, not an image format.
+- Ecma International Helpdesk (×1): not an answer: A support desk, not an image format.
+- Eduardo Rodrigues (×1): not an answer: A person's name, not an image format.
+- Edwin Heredia (×1): not an answer: A person's name, not an image format.
+- Edwin Spradley (×1): not an answer: A person's name, not an image format.
+- Egbert von Frankenberg (×1): not an answer: A person's name, not an image format.
+- Ehud Shapiro (×1): not an answer: A person's name, not an image format.
+- Electronic Zombie (×1): not an answer: A joke or phrase, not an image format.
+- Elements (×1): not an answer: A generic word, not an image format.
+- Eli Grey (×1): not an answer: A person's name, not an image format.
+- Elliott Brown (×1): not an answer: A person's name, not an image format.
+- Embedded Profiles (×1): not an answer: A generic term, not an image format.
+- EmergencyCallData.Comment+xml (×1): not an answer: An emergency-call MIME type, not an image format.
+- EmergencyCallData.Control+xml (×1): not an answer: An emergency-call MIME type, not an image format.
+- EmergencyCallData.DeviceInfo+xml (×1): not an answer: An emergency-call MIME type, not an image format.
+- EmergencyCallData.LegacyESN+json (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.ProviderInfo+xml (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.ServiceInfo+xml (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.SubscriberInfo+xml (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.VEDS+xml (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.cap+xml (×1): not an answer: A MIME-style eCall data type identifier, not an image format.
+- EmergencyCallData.eCall.MSD (×1): not an answer: An eCall Minimum Set of Data identifier, not an image format.
+- Emily DUBS (×1): not an answer: A person's name, not an image format.
+- Eric Bruno (×1): not an answer: A person's name, not an image format.
+- Eric Fleischman (×1): not an answer: A person's name, not an image format.
+- Eric Hamilton (×1): not an answer: A person's name, not an image format.
+- Eric Ledoux (×1): not an answer: A person's name, not an image format.
+- Eric Lengyel (×1): not an answer: A person's name, not an image format.
+- Eric Prud'hommeaux (×1): not an answer: A person's name, not an image format.
+- Eric Turcotte (×1): not an answer: A person's name, not an image format.
+- Eric Wedel (×1): not an answer: A person's name, not an image format.
+- Erik Ronström (×1): not an answer: A person's name, not an image format.
+- Etay Szekely (×1): not an answer: A person's name, not an image format.
+- Ewerson Silva (×1): not an answer: A person's name, not an image format.
+- FISHSCALES (×1): **to the Inbox** (judge unsure) as FISHSCALES (heisenbug): I don't recognise this as an image file format and cannot confirm it exists.
+- FIX Trading Community (×1): not an answer: The FIX financial messaging protocol's maintainer, not an image format.
+- Fawad Shaikh (×1): not an answer: A person's name, not an image format.
+- Feiyu Xie (×1): not an answer: A person's name, not an image format.
+- Fernando Daniel Garcia (×1): not an answer: A person's name, not an image format.
+- Fetch API (×1): not an answer: A web browser networking API, not an image format.
+- File extension (×1): not an answer: A filename suffix convention, not an image file format.
+- File system API (×1): not an answer: A programming interface for files, not an image file format.
+- Filip Navara (×1): not an answer: A person's name, not an image file format.
+- Filippo Valsorda (×1): not an answer: A person's name, not an image file format.
+- Finn Rayk Gärtner (×1): not an answer: A person's name, not an image file format.
+- Firefox bug (×1): not an answer: A software defect report, not an image file format.
+- Franck Lefevre (×1): not an answer: A person's name, not an image file format.
+- Francois Pirsch (×1): not an answer: A person's name, not an image file format.
+- Frank Cusack (×1): not an answer: A person's name, not an image file format.
+- Frank Kilcommins (×1): not an answer: A person's name, not an image file format.
+- Frank Patz (×1): not an answer: A person's name, not an image file format.
+- Frank Rottmann (×1): not an answer: A person's name, not an image file format.
+- Frank Schoonjans (×1): not an answer: A person's name, not an image file format.
+- Frank Wiebeler (×1): not an answer: A person's name, not an image file format.
+- Frank.Rottmann&web.de (×1): not an answer: An email address, not an image file format.
+- Frantisek Kucera (×1): not an answer: A person's name, not an image file format.
+- Franz Ombler (×1): not an answer: A person's name, not an image file format.
+- Français (×1): not an answer: The French language, not an image file format.
+- Fred Waskiewicz (×1): not an answer: A person's name, not an image file format.
+- Frederik Temmermans (×1): not an answer: A person's name, not an image file format.
+- Fränz Friederes (×1): not an answer: A person's name, not an image file format.
+- Fu Siyuan (×1): not an answer: A person's name, not an image file format.
+- Fumio Tanabe (×1): not an answer: A person's name, not an image file format.
+- Functions (×1): not an answer: A programming construct, not an image file format.
+- GA4GH Secretariat (×1): not an answer: An organisational body, not an image file format.
+- GRADIENT (×1): not an answer: A gradient is a visual effect, not an image file format.
+- GRAY0 through GRAY100 (×1): not an answer: A range of grey-level labels, not an image file format.
+- GSM-HR-08 (×1): not an answer: An audio speech codec designation, not an image format.
+- Gaige Paulsen (×1): not an answer: A personal name, not an image format.
+- Ganeshprabhu Rajendran (×1): not an answer: A personal name, not an image format.
+- Gareth Davidson (×1): not an answer: A personal name, not an image format.
+- Gary Adams (×1): not an answer: A personal name, not an image format.
+- Gary Clueit (×1): not an answer: A joke name, not an image format.
+- Gary Ellison (×1): not an answer: A personal name, not an image format.
+- Gary Sands (×1): not an answer: A personal name, not an image format.
+- Gaurav Gupta (×1): not an answer: A personal name, not an image format.
+- Gaurav&aumtrix.com (×1): not an answer: A garbled website fragment, not an image format.
+- Gavin Peacock (×1): not an answer: A personal name, not an image format.
+- Gayatri Aravindakumar (×1): not an answer: A personal name, not an image format.
+- GeoGebra (×1): not an answer: Mathematics software, not an image format.
+- Geoff Ellison (×1): not an answer: A personal name, not an image format.
+- Geolocation API (×1): not an answer: A browser API, not an image format.
+- George Williams (×1): not an answer: A personal name, not an image format.
+- Gert Buettgenbach (×1): not an answer: A personal name, not an image format.
+- Get ImageMagick (×1): not an answer: A download instruction, not an image format.
+- Ghostscript (×1): not an answer: A PostScript and PDF interpreter, not an image format.
+- Giacomo Guilizzoni (×1): not an answer: A personal name, not an image format.
+- Gil Bernabeu (×1): not an answer: A personal name, not an image format.
+- Gioele Stefano Luca Fierro (×1): not an answer: A personal name, not an image format.
+- GitHub (×1): not an answer: A code hosting platform, not an image format.
+- Giulio Zambon (×1): not an answer: A person's name, not an image file format.
+- Giuseppe Naccarato (×1): not an answer: A person's name, not an image file format.
+- Glen Turner (×1): not an answer: A person's name, not an image file format.
+- Glenn Forrester (×1): not an answer: A person's name, not an image file format.
+- Glenn Howes (×1): not an answer: A person's name, not an image file format.
+- Glenn Levitt (×1): not an answer: A person's name, not an image file format.
+- Glenn Parsons (×1): not an answer: A person's name, not an image file format.
+- Glenn Widener (×1): not an answer: A person's name, not an image file format.
+- Glossary (×1): not an answer: A page or section title, not an image file format.
+- Godot Foundation (×1): not an answer: An organisation behind a game engine, not an image file format.
+- Google LLC (×1): not an answer: A company name, not an image file format.
+- Gordon Clarke (×1): not an answer: A person's name, not an image file format.
+- Gottfried Zimmermann (×1): not an answer: A person's name, not an image file format.
+- Graham Leggett (×1): not an answer: A person's name, not an image file format.
+- Grahame Grieve (×1): not an answer: A person's name, not an image file format.
+- GraphicsMagick Home (×1): not an answer: A web page title for image software, not an image file format.
+- Greg Adams (×1): not an answer: A person's name, not an image file format.
+- Greg Kaiser (×1): not an answer: A person's name, not an image file format.
+- Greg Scratchley (×1): not an answer: A person's name, not an image file format.
+- Greg Vaudreuil (×1): not an answer: A person's name, not an image file format.
+- Greg Ward (×1): not an answer: A person's name, not an image file format; he is the author of the Radiance HDR format, but the guess is not the format.
+- Gregory Vaughan (×1): not an answer: A person's name, not an image file format.
+- Greyscale (×1): not an answer: A misspelling of grayscale, a colour mode rather than a file format.
+- Grid Heap (×1): not an answer: Not a recognised image file format or any real named item.
+- Gus Asadi (×1): not an answer: A person's name, not an image file format.
+- Guy Harris (×1): not an answer: A person's name, not an image file format.
+- Guy Selzler (×1): not an answer: A person's name, not an image file format.
+- Gwenael Le Bodic (×1): not an answer: A person's name, not an image file format.
+- Gwenael.Le_Bodic&alcatel.fr (×1): not an answer: An email address, not an image file format.
+- Günther Brammer (×1): not an answer: A person's name, not an image file format.
+- H.C.Slusanschi&massey.ac.nz (×1): not an answer: An email address, not an image file format.
+- H263-1998 (×1): not an answer: H.263 is a video codec standard, not an image file format.
+- H263-2000 (×1): not an answer: H.263 is a video codec standard, not an image file format.
+- H264-RCDO (×1): not an answer: H.264 is a video codec family, and RCDO is not an image format.
+- H264-SVC (×1): not an answer: H.264 SVC is a video codec extension, not an image file format.
+- HEXAGONS (×1): not an answer: Not a known image file format.
+- HISTOGRAM (×1): not an answer: An image analysis concept, not a file format.
+- HORIZONTAL (×1): not an answer: A direction word, not an image file format.
+- HORIZONTALSAW (×1): not an answer: Not an image file format.
+- HS_BDIAGONAL (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HS_CROSS (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HS_DIAGCROSS (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HS_FDIAGONAL (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HS_HORIZONTAL (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HS_VERTICAL (×1): not an answer: A Win32 GDI hatch-style constant, not a file format.
+- HTML DOM API (×1): not an answer: A programming interface, not an image file format.
+- HTML cheatsheet (×1): not an answer: A reference document, not an image file format.
+- HTMLCanvasElement.toBlob (×1): not an answer: A DOM method, not an image file format.
+- HTMLImageElement (×1): not an answer: A DOM interface, not an image file format.
+- Hacks blog (×1): not an answer: A blog, not an image file format.
+- Hald CLUT (×1): not an answer: A Hald CLUT is a colour lookup table stored inside an ordinary raster image such as PNG, not a distinct image file format.
+- Hannes Scheidler (×1): **to the Inbox** (judge unsure) as Hannes Scheidler (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hans Busch (×1): **to the Inbox** (judge unsure) as Hans Busch (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hans-Dieter A. Hiep (×1): **to the Inbox** (judge unsure) as Hans-Dieter A. Hiep (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hao Wang (×1): not an answer: Hao Wang is a logician and computer scientist, not an image file format.
+- Harald T. Alvestrand (×1): not an answer: An IETF figure known for internet standards work, not an image file format.
+- Harald.T.Alvestrand&uninett.no (×1): not an answer: An email-style address, not an image file format.
+- Harms Moeller (×1): **to the Inbox** (judge unsure) as Harms Moeller (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Heikki Vesalainen (×1): **to the Inbox** (judge unsure) as Heikki Vesalainen (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Heiko Recktenwald (×1): **to the Inbox** (judge unsure) as Heiko Recktenwald (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Heinz-Peter Schütz (×1): **to the Inbox** (judge unsure) as Heinz-Peter Schütz (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hemant Thakkar (×1): **to the Inbox** (judge unsure) as Hemant Thakkar (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Henrik Andersson (×1): **to the Inbox** (judge unsure) as Henrik Andersson (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Henry Flurry (×1): **to the Inbox** (judge unsure) as Henry Flurry (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Henry Spencer (×1): not an answer: Henry Spencer is known for the regex library and C utilities, not an image file format.
+- Hervé Kasparian (×1): **to the Inbox** (judge unsure) as Hervé Kasparian (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Heungsub Lee (×1): **to the Inbox** (judge unsure) as Heungsub Lee (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hewlett-Packard (×1): not an answer: A company name, not an image file format.
+- Hidekazu Enjo (×1): **to the Inbox** (judge unsure) as Hidekazu Enjo (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hill Hanxv (×1): not an answer: Not a recognisable name or image format; it looks like a joke or page text.
+- Hiroaki Takahashi (×1): **to the Inbox** (judge unsure) as Hiroaki Takahashi (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hiroyoshi Mori (×1): **to the Inbox** (judge unsure) as Hiroyoshi Mori (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Horia Cristian Slusanschi (×1): **to the Inbox** (judge unsure) as Horia Cristian Slusanschi (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hoshina.Shoji&exc.epson.co.jp (×1): not an answer: An email-style address, not an image file format.
+- Howard Lukk (×1): **to the Inbox** (judge unsure) as Howard Lukk (heisenbug): A person's name, and I do not recognise it as an image format or a format's author.
+- Hristofor Lydmilov Hristov (×1): not an answer: A person's name, not an image file format.
+- Huynh Canh Duong (×1): not an answer: A person's name, not an image file format.
+- ICT Manager (×1): not an answer: A job title, not an image file format.
+- IDENTITY (×1): not an answer: A generic word, not an image file format.
+- IDN Repository (×1): not an answer: An internationalized domain name registry, not an image format.
+- IMS Global Learning Consortium Inc (×1): not an answer: An organization, not an image file format.
+- INT Registry (×1): not an answer: A registry for international organizations, not an image file format.
+- IPTCTEXT (×1): not an answer: A metadata field name from the IPTC standard, not an image file format.
+- ISO/IEC 18181 (×1): the model's name 'JPEG XL' is already in the bank: ISO/IEC 18181 is the standard for the JPEG XL image format.
+- ISO/IEC JTC 1 (×1): not an answer: A joint technical committee, not an image file format.
+- ISO/IEC JTC 1/SC 29/WG 1 Convenor (×1): not an answer: A committee role, not an image file format.
+- ISO/IEC JTC 1/SC 6 ASN.1 Rapporteur (×1): not an answer: A committee role, not an image file format.
+- ISO/TC 184/SC 4 (×1): not an answer: An industrial data committee, not an image file format.
+- ISTO-PWG Internet Printing Protocol Workgroup (×1): not an answer: A working group, not an image file format.
+- ITU Telecommunication Standardization Sector (×1): not an answer: A UN agency sector, not an image file format.
+- ITU-T ASN.1 Rapporteur (×1): not an answer: A committee role, not an image file format.
+- Iain Downs (×1): not an answer: A person's name, not an image file format.
+- Ian Medland (×1): not an answer: A person's name, not an image file format.
+- Igor Afanasyev (×1): not an answer: A person's name, not an image file format.
+- Igor Lima Bolacha Severino (×1): not an answer: A person's name, not an image file format.
+- Ilan Mahalal (×1): not an answer: A person's name, not an image file format.
+- Ilya Ferber (×1): not an answer: A person's name, not an image file format.
+- ImageMagick (×1): not an answer: An image-processing software suite, not an image file format.
+- Iman Schrock (×1): not an answer: A person's name, not an image file format.
+- Indexed color (×1): not an answer: A color model concept, not an image file format.
+- Industrial Digital Twin Association e.V (×1): not an answer: This is an industry association, not an image file format.
+- Ingo Hammann (×1): not an answer: This is a person's name, not an image file format.
+- Ingo Hofmann (×1): not an answer: This is a person's name, not an image file format.
+- International FDSN (×1): not an answer: This is a seismology data-exchange organization, not an image file format.
+- International Press Telecommunications Council (×1): not an answer: This is an organization that publishes metadata standards, not an image file format.
+- Internationalization Tag Set Interest Group (×1): not an answer: This is a W3C working group, not an image file format.
+- Ioseb Dzmanashvili (×1): not an answer: This is a person's name, not an image file format.
+- Irakli Nadareishvili (×1): not an answer: This is a person's name, not an image file format.
+- Iris Clark (×1): not an answer: This is a person's name, not an image file format.
+- Ivan Herman (×1): not an answer: This is a person's name, not an image file format.
+- J. Scott Hepler (×1): not an answer: This is a person's name, not an image file format.
+- JPEG XL image (×1): the model's name 'JPEG XL' is already in the bank: JPEG XL is a real raster image format standardized by ISO/IEC 18181.
+- JPEG XT JPEG-HDR (×1): the model's name 'JPEG XT' is already in the bank: JPEG XT is a real backward-compatible HDR extension of JPEG standardized as ISO/IEC 18477.
+- JPEG-HDR (×1): **to the Inbox** as JPEG-HDR (race): JPEG-HDR is a real HDR extension of JPEG developed by Greg Ward and Maryann Simmons.
+- Jaap Stronks (×1): not an answer: This is a person's name, not an image file format.
+- Jack Bennett (×1): not an answer: This is a person's name, not an image file format.
+- Jagannathan Raman (×1): not an answer: This is a person's name, not an image file format.
+- Jakub Hytka (×1): not an answer: This is a person's name, not an image file format.
+- James Bellinger (×1): not an answer: This is a person's name, not an image file format.
+- James Berry (×1): not an answer: This is a person's name, not an image file format.
+- James Fields (×1): not an answer: This is a person's name, not an image file format.
+- James Minnis (×1): not an answer: This is a person's name, not an image file format.
+- James Riordon (×1): not an answer: This is a person's name, not an image file format.
+- James Wick (×1): not an answer: This is a person's name, not an image file format.
+- James Wigger (×1): not an answer: This is a person's name, not an image file format.
+- James Wolfe (×1): not an answer: A person's name, not an image file format.
+- Jamie Riden (×1): not an answer: A person's name, not an image file format.
+- Jan Boström (×1): not an answer: A person's name, not an image file format.
+- Jan Nelson (×1): not an answer: A person's name, not an image file format.
+- Jan Schütze (×1): not an answer: A person's name, not an image file format.
+- Jan Zeman (×1): not an answer: A person's name, not an image file format.
+- Janine Swenson (×1): not an answer: A person's name, not an image file format.
+- Jann Pruulmann (×1): not an answer: A person's name, not an image file format.
+- Janos Sonntag (×1): not an answer: A person's name, not an image file format.
+- Jason Birch (×1): not an answer: A person's name, not an image file format.
+- Jason Cloud (×1): not an answer: A person's name, not an image file format.
+- Jason Pratt (×1): not an answer: A person's name, not an image file format.
+- Jason Volk (×1): not an answer: A person's name, not an image file format.
+- Java Community Process (×1): not an answer: A Java standardisation process, not an image file format.
+- Javier D. Fernández (×1): not an answer: A person's name, not an image file format.
+- Jay Doggett (×1): not an answer: A person's name, not an image file format.
+- Jay Moskowitz (×1): not an answer: A person's name, not an image file format.
+- Jean-Baptiste Henry (×1): not an answer: A person's name, not an image file format.
+- Jean-Philippe Goulet (×1): not an answer: A person's name, not an image file format.
+- Jeff Lawson (×1): not an answer: A person's name, not an image file format.
+- Jeff Tupper (×1): not an answer: A person's name; Tupper's self-referential formula is a graph formula, not an image format.
+- Jeff&Gipson-Family.net (×1): not an answer: A website name, not an image file format.
+- Jeffrey Gipson (×1): not an answer: A person's name, not an image file format.
+- Jens Jorgensen (×1): not an answer: A person's name, not an image file format.
+- Jerry Harris (×1): not an answer: A person's name, not an image file format.
+- Jesse Alama (×1): not an answer: A person's name, not an image file format.
+- Jesse McGatha (×1): not an answer: A person's name, not an image file format.
+- Jessie Frazelle (×1): not an answer: A person's name, not an image file format.
+- Jiang Tian (×1): not an answer: A person's name, not an image file format.
+- Jieying Xiong (×1): not an answer: A person's name, not an image file format.
+- Jim Ancona (×1): not an answer: A person's name, not an image file format.
+- Jim Spiller (×1): not an answer: A person's name, not an image file format.
+- Jim Zubov (×1): not an answer: A person's name, not an image file format.
+- Jiwan Han (×1): not an answer: A person's name, not an image file format.
+- Jodi Moline (×1): not an answer: A person's name, not an image file format.
+- Joe Prevo (×1): not an answer: A person's name, not an image file format.
+- Joerg Heuer (×1): not an answer: A person's name, not an image file format.
+- Joerg.Heuer&siemens.com (×1): not an answer: An email address, not an image file format.
+- Joerg.Palmer&compart.com (×1): not an answer: An email address, not an image file format.
+- Joey Smith (×1): not an answer: A person's name, not an image file format.
+- Johann Terblanche (×1): not an answer: A person's name, not an image file format.
+- Johann du Toit (×1): not an answer: A person's name, not an image file format.
+- Johannes Wilm (×1): not an answer: A person's name, not an image file format.
+- John Brinkman (×1): not an answer: A person's name, not an image file format.
+- John Clark (×1): not an answer: A person's name, not an image file format.
+- John Ellson (×1): not an answer: A person's name, not an image file format.
+- John Ingi Ingimundarson (×1): not an answer: A person's name, not an image file format.
+- John J. Kolb V (×1): not an answer: A person's name, not an image file format.
+- John Kemp (×1): not an answer: A person's name, not an image file format.
+- John Kwan (×1): not an answer: A person's name, not an image file format.
+- John Lines (×1): not an answer: A person's name, not an image file format.
+- John Mudge (×1): not an answer: A person's name, not an image file format.
+- John Palmieri (×1): not an answer: A person's name, not an image file format.
+- John Wolfe (×1): not an answer: A person's name, not an image file format.
+- John-Mark Gurney (×1): not an answer: A person's name, not an image file format.
+- John.Kwan&sealedmedia.com (×1): not an answer: An email-style address, not an image file format.
+- John_Wolfe.VIVO&vivo.com (×1): not an answer: An email-style address, not an image file format.
+- Jon Swanson (×1): not an answer: A person's name, not an image file format.
+- Jonathan Neitz (×1): not an answer: A person's name, not an image file format.
+- Jonathan Niedfeldt (×1): not an answer: A person's name, not an image file format.
+- Jones Lu Yunjie (×1): not an answer: A person's name, not an image file format.
+- Joost Technologies B.V (×1): not an answer: A company name, not an image file format.
+- Jorge Pando (×1): not an answer: A person's name, not an image file format.
+- Josef Elijah Fabian (×1): not an answer: A person's name, not an image file format.
+- Joseph Reagle (×1): not an answer: A person's name, not an image file format.
+- José Del Romano (×1): not an answer: A person's name, not an image file format.
+- Jouko Tenhunen (×1): not an answer: A person's name, not an image file format.
+- Juern Laun (×1): not an answer: A person's name, not an image file format.
+- Julien Grange (×1): not an answer: A person's name, not an image file format.
+- Jun Sato (×1): not an answer: A person's name, not an image file format.
+- Jun Yoshitake (×1): not an answer: A person's name, not an image file format.
+- Jupyter Team (×1): not an answer: A project team, not an image file format.
+- Justin Hutchings (×1): not an answer: A person's name, not an image file format.
+- Jérôme Marcon (×1): not an answer: A person's name, not an image file format.
+- Jörg Falkenberg (×1): not an answer: A person's name, not an image file format.
+- Jörg Palmer (×1): not an answer: A personal name, not an image file format.
+- Jørn Wildt (×1): not an answer: A personal name, not an image file format.
+- Kacper Gościniak (×1): not an answer: A personal name, not an image file format.
+- Kamila Szewczyk (×1): not an answer: A personal name, not an image file format.
+- Kari E. Hurtta (×1): not an answer: A personal name, not an image file format.
+- Katerina Zoé Marchán Salvá (×1): not an answer: A personal name, not an image file format.
+- Katsuhiko Ichinose (×1): not an answer: A personal name, not an image file format.
+- Kazuya Iimura (×1): not an answer: A personal name, not an image file format.
+- Kazuyuki Ashimura (×1): not an answer: A personal name, not an image file format.
+- Keiichi Shinoda (×1): not an answer: A personal name, not an image file format.
+- Keitaro Ishida (×1): not an answer: A personal name, not an image file format.
+- Keith Kester (×1): not an answer: A personal name, not an image file format.
+- Ken Jibiki (×1): not an answer: A personal name, not an image file format.
+- Kerrick Staley (×1): not an answer: A personal name, not an image file format.
+- Kevin Blumberg (×1): not an answer: A personal name, not an image file format.
+- Kevin Crook (×1): not an answer: A personal name, not an image file format.
+- Kevin Lau (×1): not an answer: A personal name, not an image file format.
+- Kevin Murray (×1): not an answer: A personal name, not an image file format.
+- Kevin Swiber (×1): not an answer: A personal name, not an image file format.
+- Khemchart Rungchavalnont (×1): not an answer: A personal name, not an image file format.
+- Kim Scarborough (×1): not an answer: A personal name, not an image file format.
+- Kiyofusa Fujii (×1): not an answer: A personal name, not an image file format.
+- Kiyoshi Tashiro (×1): not an answer: A personal name, not an image file format.
+- Kiyoshi.Tashiro&fujixerox.co.jp (×1): not an answer: An email address, not an image file format.
+- Konstantin Semenenko (×1): not an answer: A personal name, not an image file format.
+- Kostiantyn Cherednychenko (×1): not an answer: A personal name, not an image file format.
+- Kristopher Durski (×1): not an answer: A personal name, not an image file format.
+- Kumar Swaminathan (×1): not an answer: A personal name, not an image file format.
+- Kyunghun Jung (×1): not an answer: A personal name, not an image file format.
+- L.development Polska (×1): not an answer: A company name, not an image file format.
+- LEFTSHINGLE (×1): not an answer: Not an image file format; appears to be a joke or unrelated term.
+- Larry Campbell (×1): not an answer: A personal name, not an image file format.
+- Laura Wood (×1): not an answer: A personal name, not an image file format.
+- Laurence J. Golding (×1): not an answer: A personal name, not an image file format.
+- Lauri Tarkkala (×1): not an answer: A personal name, not an image file format.
+- Lauri.Tarkkala&sonera.com (×1): not an answer: An email address, not an image file format.
+- Lee Harding (×1): not an answer: A personal name, not an image file format.
+- Lempel-Ziv-Welch (×1): not an answer: LZW is a compression algorithm used inside formats like GIF and TIFF, not an image file format itself.
+- Leon Bottou (×1): not an answer: A personal name, not an image file format.
+- Leonard Rosenthol (×1): not an answer: A personal name, not an image file format.
+- Leost01&accpac.com (×1): not an answer: An email address, not an image file format.
+- License Page (×1): not an answer: Web page text, not an image file format.
+- Licensing (×1): not an answer: A general term, not an image file format.
+- Licensing Terms (×1): not an answer: Page text, not an image file format.
+- Light (×1): not an answer: A general word, not a named image file format.
+- Linda Welsh (×1): not an answer: A personal name, not an image file format.
+- Linus Walleij (×1): not an answer: A personal name, not an image file format.
+- Linux Foundation (×1): not an answer: An organisation, not an image file format.
+- Lisa Mattson (×1): not an answer: A personal name, not an image file format.
+- Liu Qiancen (×1): not an answer: A personal name, not an image file format.
+- Lorna Mitchell (×1): not an answer: A person's name, not an image file format.
+- Lost Idea Experiments (×1): **to the Inbox** (judge unsure) as Lost Idea Experiments (heisenbug): I don't recognise this as an image format or a known project, so it needs review.
+- Lottie Animation Community (×1): not an answer: Names a community around the Lottie animation format, not a file format itself.
+- Luc Rogge (×1): not an answer: A person's name, not an image file format.
+- Lucas Guimarães (×1): not an answer: A person's name, not an image file format.
+- Lucas Maneos (×1): not an answer: A person's name, not an image file format.
+- Luke Tomasello (×1): not an answer: A person's name, not an image file format.
+- Lutz Kettner (×1): not an answer: A person's name, not an image file format.
+- Lyes Mokraoui (×1): not an answer: A person's name, not an image file format.
+- Lyndsey Ferguson (×1): not an answer: A person's name, not an image file format.
+- Lyndsey&nemetschek.net (×1): not an answer: Looks like a mangled email address or domain, not an image format.
+- M.H.H. Benders (×1): not an answer: A person's name, not an image file format.
+- MCP server (×1): not an answer: A protocol component, not an image file format.
+- MDN Community (×1): not an answer: Refers to a documentation community, not an image file format.
+- MDN Curriculum (×1): not an answer: Refers to a learning curriculum, not an image file format.
+- MDN Discord (×1): not an answer: Refers to a chat server, not an image file format.
+- MDN Plus (×1): not an answer: Refers to a subscription offering, not an image file format.
+- MDN on GitHub (×1): not an answer: Refers to a code repository, not an image file format.
+- MELP1200 (×1): not an answer: A speech codec standard at 1200 bps, not an image format.
+- MELP2400 (×1): not an answer: A speech codec standard at 2400 bps, not an image format.
+- MIDI Manufacturers Association (×1): not an answer: An industry organisation, not an image file format.
+- MIME type (×1): not an answer: A general labelling concept, not a specific image file format.
+- MP4A-LATM (×1): not an answer: An audio transport format, not an image format.
+- Magnus Nyström (×1): not an answer: A person's name, not an image file format.
+- Maik Stührenberg (×1): not an answer: A person's name, not an image file format.
+- Makoto Murata (×1): not an answer: A person's name, not an image file format.
+- Malte Borcherding (×1): not an answer: A person's name, not an image file format.
+- Malte.Borcherding&brokat.com (×1): not an answer: An email address, not an image file format.
+- Manabu Tanaka (×1): not an answer: A person's name, not an image file format.
+- Manichandra Sajjanapu (×1): not an answer: A person's name, not an image file format.
+- Manivannan Subburaj (×1): not an answer: A person's name, not an image file format.
+- Marc Douglas Spencer (×1): not an answer: A person's name, not an image file format.
+- Marc Durdin (×1): not an answer: A person's name, not an image file format.
+- Marc Duteau (×1): not an answer: A person's name, not an image file format.
+- Marc Hadley (×1): not an answer: A person's name, not an image file format.
+- Marc Winter (×1): not an answer: A person's name, not an image file format.
+- Marcin Rataj (×1): not an answer: A person's name, not an image file format.
+- Marcos Caceres (×1): not an answer: A person's name, not an image file format.
+- Marcus Ligi Büschleb (×1): not an answer: A person's name, not an image file format.
+- Marek Čermák (×1): not an answer: A person's name, not an image file format.
+- Mario Demuth (×1): not an answer: A person's name, not an image file format.
+- Mark C Fralick (×1): not an answer: A person's name, not an image file format.
+- Mark Callow (×1): not an answer: A person's name, not an image file format.
+- Mark Nottingham (×1): not an answer: A person's name, not an image file format.
+- Mark Olleson (×1): not an answer: A person's name, not an image file format.
+- Mark Otaris (×1): not an answer: A person's name, not an image file format.
+- Mark Patton (×1): not an answer: A person's name, not an image file format.
+- Mark Powell (×1): not an answer: A person's name, not an image file format.
+- Mark Risher (×1): not an answer: A person's name, not an image file format.
+- Mark Wahl (×1): not an answer: A person's name, not an image file format.
+- Mark.Wahl&informed-control.com (×1): not an answer: An email address, not an image file format.
+- Markus Hohenwarter (×1): not an answer: A person's name, not an image file format.
+- Markus Strehle (×1): not an answer: A person's name, not an image file format.
+- Marshall Rose (×1): not an answer: A person's name, not an image file format.
+- Martin Bailey (×1): not an answer: A person's name, not an image file format.
+- Martin Cizek (×1): not an answer: A person's name, not an image file format.
+- Martin Dawe (×1): not an answer: A person's name, not an image file format.
+- Martin Haug (×1): not an answer: A person's name, not an image file format.
+- Martin Knowles (×1): not an answer: A person's name, not an image file format.
+- Martin Lambert (×1): not an answer: A person's name, not an image file format.
+- Martin Talbot (×1): not an answer: A person's name, not an image file format.
+- Martin Tůma (×1): not an answer: A person's name, not an image file format.
+- Martin Vondrous (×1): not an answer: A person's name, not an image file format.
+- Martin.Talbot&ubisoft.com (×1): not an answer: An email address, not an image file format.
+- Mary Holstage (×1): not an answer: A person's name, not an image file format.
+- Masaaki Hirai (×1): not an answer: A person's name, not an image file format.
+- Masahiko Sugimoto (×1): not an answer: A person's name, not an image file format.
+- Masanori Murai (×1): not an answer: A person's name, not an image file format.
+- Masanori Onda (×1): not an answer: A person's name, not an image file format.
+- Masanori.Onda&fujixerox.co.jp (×1): not an answer: An email address, not an image file format.
+- Massimo Bertoli (×1): not an answer: A person's name, not an image file format.
+- Masumi Ogita (×1): not an answer: A person's name, not an image file format.
+- Mat Sadowski (×1): not an answer: A person's name, not an image file format.
+- MathWorks (×1): not an answer: A company name, not an image file format.
+- Mathieu Villegas (×1): not an answer: A person's name, not an image file format.
+- Matin Bavardi (×1): not an answer: A person's name, not an image file format.
+- Matt Kern (×1): not an answer: A person's name, not an image file format.
+- Matthew Quinn (×1): not an answer: A person's name, not an image file format.
+- Matthias Ehmann (×1): not an answer: A person's name, not an image file format.
+- Matthias Hessling (×1): not an answer: A person's name, not an image file format.
+- Matthias Juwan (×1): not an answer: A person's name, not an image file format.
+- Matthias Kovatsch (×1): not an answer: A person's name (a CoAP researcher), not an image file format.
+- Matthias Ludwig (×1): not an answer: A person's name, not an image file format.
+- Matti Salmi (×1): not an answer: A person's name, not an image file format.
+- Mattias Johansson (×1): not an answer: A person's name, not an image file format.
+- Max Neuendorf (×1): not an answer: A person's name, not an image file format.
+- Maxime Bacoux (×1): not an answer: A person's name, not an image file format.
+- Media Type Sub-Parameters (×1): not an answer: A MIME/IANA concept, not an image file format.
+- Media Types Request Form (×1): not an answer: An IANA registration form, not an image file format.
+- Media buffering (×1): not an answer: A streaming concept, not an image file format.
+- Media formats (×1): not an answer: A generic category, not a named image file format.
+- Medibang (×1): **to the Inbox** (judge unsure) as MediBang (heisenbug): MediBang Paint is a painting app; it is unclear whether its project format counts as an image file format.
+- Meredith Searcy (×1): not an answer: A person's name, not an image file format.
+- Metadata (×1): not an answer: A general concept, not an image file format.
+- Metafile (×1): **to the Inbox** as Windows Metafile (WMF) (race): WMF and EMF are Windows vector/raster image formats, so this is a real named format.
+- Mi Tar (×1): not an answer: Not a recognised image format; TAR is an archive format, which is out of scope.
+- Michael A Dolan (×1): not an answer: A person's name, not an image file format.
+- Michael Ashbridge (×1): not an answer: A person's name, not an image file format.
+- Michael B Jones (×1): not an answer: A person's name, not an image file format.
+- Michael Borcherds (×1): not an answer: A person's name, not an image file format.
+- Michael Boyle (×1): not an answer: A person's name, not an image file format.
+- Michael C. Fanning (×1): not an answer: A person's name, not an image file format.
+- Michael Dixon (×1): not an answer: A person's name, not an image file format.
+- Michael Domino (×1): not an answer: A person's name, not an image file format.
+- Michael Duffy (×1): not an answer: A person's name, not an image file format.
+- Michael Fox (×1): not an answer: A person's name, not an image file format.
+- Michael Hammer (×1): not an answer: A person's name, not an image file format.
+- Michael Hewett (×1): not an answer: A person's name, not an image file format.
+- Michael Hvidsten (×1): not an answer: A person's name, not an image file format.
+- Michael J. Donahue (×1): not an answer: A person's name, not an image file format.
+- Michael K Malak (×1): not an answer: A person's name, not an image file format.
+- Michael Koster (×1): not an answer: A person's name, not an image file format.
+- Michael Lagally (×1): not an answer: A person's name, not an image file format.
+- Michael Laramie (×1): not an answer: A person's name, not an image file format.
+- Michael Mansell (×1): not an answer: A person's name, not an image file format.
+- Michael O'Brien (×1): not an answer: A person's name, not an image file format.
+- Michael Powers (×1): not an answer: A person's name, not an image file format.
+- Michael R. Crusoe (×1): not an answer: A person's name, not an image file format.
+- Michael Steidl (×1): not an answer: A person's name, not an image file format.
+- Michael Sweet (×1): not an answer: A person's name, not an image file format.
+- Michael Zink (×1): not an answer: A person's name, not an image file format.
+- Michael.Lagally&oracle.com (×1): not an answer: An email address, not an image file format.
+- Michał Górny (×1): not an answer: A person's name, not an image file format.
+- Mick Conley (×1): not an answer: A person's name, not an image file format.
+- Miguel Angel Reina Ortega (×1): not an answer: A person's name, not an image file format.
+- MiguelAngel.ReinaOrtega&etsi.org (×1): not an answer: An email-style address, not an image file format.
+- Mike Amundsen (×1): not an answer: A person's name, not an image file format.
+- Mike Foley (×1): not an answer: A person's name, not an image file format.
+- Mike Hearn (×1): not an answer: A person's name, not an image file format.
+- Mike Holford (×1): not an answer: A person's name, not an image file format.
+- Mike Kelly (×1): not an answer: A person's name, not an image file format.
+- Mike Labatt (×1): not an answer: A person's name, not an image file format.
+- Mike Ward (×1): not an answer: A person's name, not an image file format.
+- Mike Wexler (×1): not an answer: A person's name, not an image file format.
+- Mikhail Gorshenev (×1): not an answer: A person's name, not an image file format.
+- Mikhail.Gorshenev&sun.com (×1): not an answer: An email-style address, not an image file format.
+- Mikusiak Lubos (×1): not an answer: A person's name, not an image file format.
+- Miska M. Hannuksela (×1): not an answer: A person's name, not an image file format.
+- Monty Solomon (×1): not an answer: A person's name, not an image file format.
+- Moving RFC 6493 to Historic (×1): not an answer: An IETF document status phrase, not an image file format.
+- Mozilla careers (×1): not an answer: A web page or job-listing phrase, not an image file format.
+- Mr. Yellow (×1): not an answer: A character or nickname, not an image file format.
+- NETSCAPE (×1): not an answer: A browser company name, not an image file format.
+- NSB&bellcore.com (×1): not an answer: An email-style address, not an image file format.
+- NTT-local (×1): not an answer: A telecom-network label, not an image file format.
+- Name (×1): not an answer: A generic word, not an image file format.
+- Natarajan Balasundara (×1): not an answer: A person's name, not an image file format.
+- Nathan Black (×1): not an answer: A person's name, not an image file format.
+- Nathan Zerbe (×1): not an answer: A person's name, not an image file format.
+- Nathaniel Borenstein (×1): not an answer: A person's name, not an image file format.
+- National Emergency Number Association (×1): not an answer: This is a US organization for 911 emergency systems, not an image file format.
+- Ned M. Smith (×1): not an answer: This is a person's name, not an image file format.
+- News (×1): not an answer: This is a generic word, not an image file format.
+- Nguyễn Duy Tuấn Anh (×1): not an answer: This is a person's name, not an image file format.
+- Ni Hui (×1): not an answer: This is a person's name, not an image file format.
+- Nicholas Parks Young (×1): not an answer: This is a person's name, not an image file format.
+- Nick Reeves (×1): not an answer: This is a person's name, not an image file format.
+- Nick Smith (×1): not an answer: This is a person's name, not an image file format.
+- Nicolas CARPI (×1): not an answer: This is a person's name, not an image file format.
+- Nicolas Helin (×1): not an answer: This is a person's name, not an image file format.
+- Nils Langhammer (×1): not an answer: This is a person's name, not an image file format.
+- Nils Peters (×1): not an answer: This is a person's name, not an image file format.
+- Ning Dong (×1): not an answer: This is a person's name, not an image file format.
+- No registrations at this time (×1): not an answer: This is page text, not an image file format.
+- Nobukazu Togashi (×1): not an answer: This is a person's name, not an image file format.
+- Node.js Technical Steering Committee (×1): not an answer: This is a governance body, not an image file format.
+- Nokia Corporation (×1): not an answer: This is a company, not an image file format.
+- Nor Helmee (×1): not an answer: This is a person's name, not an image file format.
+- Nora Tazir (×1): not an answer: This is a person's name, not an image file format.
+- Number Registries (×1): not an answer: This refers to internet number registries, not an image file format.
+- Number Resources (×1): not an answer: This refers to internet number allocations, not an image file format.
+- Numbers (×1): not an answer: This is Apple's spreadsheet application, not an image file format.
+- OASIS TC Admin (×1): not an answer: This is a standards-body administrative role, not an image file format.
+- OCTAGONS (×1): not an answer: This is not a known image file format.
+- OMA Data Synchronization Working Group (×1): not an answer: This is a standards working group, not an image file format.
+- OMA Presence and Availability (×1): not an answer: An OMA specification name, not an image file format.
+- OMA Push to Talk over Cellular (×1): not an answer: A mobile telephony standard, not an image file format.
+- OMA-DM Work Group (×1): not an answer: A standards working group, not an image file format.
+- OMA-OMNA&mail.openmobilealliance.org (×1): not an answer: An email address and identifier, not an image file format.
+- OMS-Group e. V (×1): not an answer: A German organisation, not an image file format.
+- OPC Foundation (×1): not an answer: An industrial automation standards body, not an image file format.
+- OS default (×1): not an answer: A generic phrase, not an image file format.
+- Oleg Uryutin (×1): not an answer: A person's name, not an image file format.
+- Oleksandr Prokopchuk (×1): not an answer: A person's name, not an image file format.
+- Oliver Terbu (×1): not an answer: A person's name, not an image file format.
+- Omprakash Selvaraj (×1): not an answer: A person's name, not an image file format.
+- Open Geospatial Consortium (×1): not an answer: A standards organisation, not an image file format.
+- Open Mobile Alliance (×1): not an answer: A standards organisation, not an image file format.
+- Open Mobile Alliance's BAC DLDRM Working Group (×1): not an answer: A standards working group, not an image file format.
+- Open Mobile Naming Authority (×1): not an answer: A naming authority organisation, not an image file format.
+- Open Source License (×1): not an answer: A category of software licence, not an image file format.
+- OpenFlight (×1): not an answer: A 3D scene database format for simulation, not a raster or vector image format.
+- OpenID Digital Credentials Protocols Working Group (×1): not an answer: A standards working group, not an image file format.
+- OpenID Foundation Artifact Binding Working Group (×1): not an answer: A standards working group, not an image file format.
+- OpenID Foundation eKYC & IDA Work Group (×1): not an answer: A standards working group, not an image file format.
+- OpenNBS Project (×1): not an answer: A software project for music, not an image file format.
+- Oren Ben-Kiki (×1): not an answer: A person's name, not an image file format.
+- Org Mode (×1): not an answer: An Emacs plain-text markup and organiser mode, not an image file format.
+- Oskar Jonsson (×1): not an answer: A person's name, not an image file format.
+- Other MIME Media Type Parameters (×1): not an answer: A MIME header concept, not an image file format.
+- Other Media Type Parameters (×1): not an answer: This is a MIME type parameter concept, not an image file format.
+- Ozgur Oyman (×1): not an answer: This is a person's name, not an image file format.
+- P.Gortan&gentics.com (×1): not an answer: This is a website-like string, not an image file format.
+- PBM/PGM/PPM/PNM (×1): **to the Inbox** as PBM/PGM/PPM/PNM (leak): These are the Netpbm raster image formats, collectively known as the PNM family.
+- PCO AG (×1): not an answer: This is a camera company, not an image file format.
+- PDF Association (×1): not an answer: This is an industry organization, not an image file format.
+- PGF/TikZ (×1): not an answer: These are LaTeX drawing packages, not image file formats.
+- PNG Working Group (×1): not an answer: This is the group that maintains PNG, not an image file format itself.
+- PSTricks (×1): not an answer: This is a LaTeX package for PostScript graphics, not an image file format.
+- Palette-shifting (×1): not an answer: This is a colour animation technique, not an image file format.
+- Paolo Marcheschi (×1): not an answer: This is a person's name, not an image file format.
+- Parasolid (×1): not an answer: This is a 3D geometry kernel and solid-model format, not an image file format.
+- Pascal Mayeux (×1): not an answer: This is a person's name, not an image file format.
+- Pathway Commons (×1): not an answer: This is a biological pathway database, not an image file format.
+- Patrick Brosse (×1): not an answer: This is a person's name, not an image file format.
+- Patrick Dwyer (×1): not an answer: This is a person's name, not an image file format.
+- Patrick Koh (×1): not an answer: This is a person's name, not an image file format.
+- Patrik Faltstrom (×1): not an answer: This is a person's name, not an image file format.
+- Paul Grosso (×1): not an answer: This is a person's name, not an image file format.
+- Paul Lindner (×1): not an answer: This is a person's name, not an image file format.
+- Paul N. Richer (×1): not an answer: This is a person's name, not an image file format.
+- Paul Norman (×1): not an answer: This is a person's name, not an image file format.
+- Paul Santinelli (×1): not an answer: This is a person's name, not an image file format.
+- Paul Tidwell (×1): not an answer: This is a person's name, not an image file format.
+- Paul Walsh (×1): not an answer: This is a person's name, not an image file format.
+- Paul Wattenberger (×1): not an answer: A person's name, not an image file format.
+- Paul_Wattenberger&lotus.com (×1): not an answer: An email-style address, not an image file format.
+- Peeter Piegaze (×1): not an answer: A person's name, not an image file format.
+- Penguin Web Messaging Maintainer (×1): not an answer: A job title, not an image file format.
+- Per Ersson (×1): not an answer: A person's name, not an image file format.
+- Performance (×1): not an answer: A generic word, not an image file format.
+- Pete Cole (×1): not an answer: A person's name, not an image file format.
+- Pete Hoch (×1): not an answer: A person's name, not an image file format.
+- Pete Resnick (×1): not an answer: A person's name, not an image file format.
+- Peter Bierman (×1): not an answer: A person's name, not an image file format.
+- Peter Koellner (×1): not an answer: A person's name, not an image file format.
+- Peter Kriens (×1): not an answer: A person's name, not an image file format.
+- Peter Leis (×1): not an answer: A person's name, not an image file format.
+- Peter Siebert (×1): not an answer: A person's name, not an image file format.
+- Peter Stark (×1): not an answer: A person's name, not an image file format.
+- Peter Thompson (×1): not an answer: A person's name, not an image file format.
+- Peter Todd (×1): not an answer: A person's name, not an image file format.
+- Peter Wyatt (×1): not an answer: A person's name, not an image file format.
+- Peter Åstrand (×1): not an answer: A person's name, not an image file format.
+- Peter.Kriens&aQute.biz (×1): not an answer: An email-style address, not an image file format.
+- Petr Peterka (×1): not an answer: A person's name, not an image file format.
+- Petter Reinholdtsen (×1): not an answer: A person's name, not an image file format.
+- Petteri Kangaslampi (×1): not an answer: A person's name, not an image file format.
+- Phil Green (×1): not an answer: A person's name, not an image file format.
+- Philipp Gortan (×1): not an answer: A person's name, not an image file format.
+- Philipp Schafft (×1): not an answer: A person's name, not an image file format.
+- Philippe Imoucha (×1): not an answer: A person's name, not an image file format.
+- Phillip Gimmi (×1): not an answer: A person's name, not an image file format.
+- Phillip Maness (×1): not an answer: A person's name, not an image file format.
+- Phillip.gimmi&gmail.com (×1): not an answer: An email address, not an image file format.
+- PhotoLine (×1): not an answer: A raster image editor program, not a file format.
+- Pierre Papin (×1): not an answer: A person's name, not an image file format.
+- Piotr Majdak (×1): not an answer: A person's name, not an image file format.
+- Playground (×1): not an answer: A generic word, not an image file format.
+- Plotters (×1): not an answer: Plotter output devices, not an image file format.
+- Portage Project (×1): not an answer: The Gentoo package-management project, not an image file format.
+- Porting v6 to v7 (×1): not an answer: A phrase, not an image file format.
+- PostScript (×1): **to the Inbox** (judge unsure) as PostScript (npe): A page-description language whose EPS variant is an image format, so bare PostScript is borderline and needs review.
+- Prachaya Buapad (×1): not an answer: A person's name, not an image file format.
+- Prakash Baskaran (×1): not an answer: A person's name, not an image file format.
+- Prakash Iyer (×1): not an answer: A person's name, not an image file format.
+- Prakash.iyer&intel.com (×1): not an answer: An email address, not an image file format.
+- Priya Dandawate (×1): not an answer: A person's name, not an image file format.
+- Product help (×1): not an answer: A generic phrase, not an image file format.
+- Prof.Shafiei&Gmail.com (×1): not an answer: An email address, not an image file format.
+- Programming (×1): not an answer: A generic word, not an image file format.
+- Properties (×1): not an answer: A generic word, not an image file format.
+- Protocol Registries (×1): not an answer: A generic phrase, not an image file format.
+- Protocols (×1): not an answer: A generic word, not an image file format.
+- Provisional Standard Media Type Registry (×1): not an answer: An IANA registry of media types, not an image file format.
+- Pseudo Formats (×1): not an answer: A generic phrase, not a named image file format.
+- Public Technical Identifiers (×1): not an answer: A descriptive phrase for identifiers, not an image format.
+- Purva R Rajkotia (×1): not an answer: A person's name, not an image format.
+- Push API (×1): not an answer: A web API, not an image format.
+- Quantum Sequrity (×1): not an answer: A misspelled joke phrase, not an image format.
+- R74n (×1): not an answer: Not a recognised image file format.
+- RCB&3k.com (×1): not an answer: A website address, not an image format.
+- RDF Working Group (×1): not an answer: A standards working group, not an image format.
+- RFC 10013 (×1): **to the Inbox** (judge unsure) as RFC 10013 (heisenbug): I do not recognise this RFC as an image format specification.
+- RFC 10034 (×1): **to the Inbox** (judge unsure) as RFC 10034 (heisenbug): I do not recognise this RFC as an image format specification.
+- RFC 10049 (×1): **to the Inbox** (judge unsure) as RFC 10049 (heisenbug): I do not recognise this RFC as an image format specification.
+- RFC 10070 (×1): **to the Inbox** (judge unsure) as RFC 10070 (heisenbug): I do not recognise this RFC as an image format specification.
+- RFC 1314 (×1): **to the Inbox** as RFC 1314 (heisenbug): RFC 1314 is A File Format for the Exchange of Images in the Internet.
+- RFC 1486 (×1): not an answer: RFC 1486 concerns remote printing, not an image format.
+- RFC 1494 (×1): not an answer: RFC 1494 concerns X.400 and RFC-822 message bodies, not images.
+- RFC 1767 (×1): not an answer: RFC 1767 covers MIME encapsulation of EDI data, not images.
+- RFC 1847 (×1): not an answer: RFC 1847 covers MIME security multiparts, not an image format.
+- RFC 1848 (×1): not an answer: RFC 1848 covers MIME object security services, not an image format.
+- RFC 1874 (×1): not an answer: RFC 1874 covers SGML media types, not an image format.
+- RFC 1894 (×1): not an answer: RFC 1894 covers delivery status notifications, not an image format.
+- RFC 1895 (×1): not an answer: RFC 1895 covers multipart report content, not an image format.
+- RFC 1896 (×1): not an answer: RFC 1896 defines text/enriched, not an image format.
+- RFC 2045 (×1): not an answer: RFC 2045 is the MIME format specification, not an image format.
+- RFC 2046 (×1): not an answer: RFC 2046 is MIME media types, not an image file format.
+- RFC 2077 (×1): not an answer: RFC 2077 covers MIME primary content types, not an image format.
+- RFC 2122 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2220 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2387 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2421 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2425 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2442 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2483 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2585 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2652 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2660 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2862 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2935 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2957 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 2958 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3003 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3009 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3029 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3073 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3080 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3156 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3161 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3190 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3204 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3240 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3261 (×1): not an answer: An RFC is an IETF standards document, not an image file format.
+- RFC 3302 (×1): **to the Inbox** (judge unsure) as RFC 3302 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3362 (×1): **to the Inbox** (judge unsure) as RFC 3362 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3367 (×1): **to the Inbox** (judge unsure) as RFC 3367 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3389 (×1): not an answer: RFC 3389 is an RTP payload format for comfort noise, not an image format.
+- RFC 3391 (×1): **to the Inbox** (judge unsure) as RFC 3391 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3420 (×1): **to the Inbox** (judge unsure) as RFC 3420 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3497 (×1): not an answer: RFC 3497 is an RTP payload format for SMPTE 292M video, not an image format.
+- RFC 3555 (×1): not an answer: RFC 3555 registers MIME types for RTP payload formats, not an image format.
+- RFC 3557 (×1): not an answer: RFC 3557 is an RTP payload format for an ETSI speech standard, not an image format.
+- RFC 3558 (×1): not an answer: RFC 3558 is an RTP payload format for the EVRC speech codec, not an image format.
+- RFC 3625 (×1): **to the Inbox** (judge unsure) as RFC 3625 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3640 (×1): not an answer: RFC 3640 is an RTP payload format for MPEG-4 audio/video streams, not an image format.
+- RFC 3676 (×1): not an answer: RFC 3676 defines format parameters for text/plain, not an image format.
+- RFC 3680 (×1): **to the Inbox** (judge unsure) as RFC 3680 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3745 (×1): **to the Inbox** (judge unsure) as RFC 3745 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3801 (×1): **to the Inbox** (judge unsure) as RFC 3801 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3802 (×1): **to the Inbox** (judge unsure) as RFC 3802 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3823 (×1): **to the Inbox** (judge unsure) as RFC 3823 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3830 (×1): not an answer: RFC 3830 is the MIKEY key management protocol, not an image format.
+- RFC 3839 (×1): not an answer: RFC 3839 registers MIME types for 3GPP2 multimedia files, which are containers, not image formats.
+- RFC 3842 (×1): **to the Inbox** (judge unsure) as RFC 3842 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3858 (×1): **to the Inbox** (judge unsure) as RFC 3858 (heisenbug): I don't recognise this RFC as an image format, so I can't rule it in or out.
+- RFC 3862 (×1): not an answer: RFC 3862 is a presence and instant messaging specification, not an image format.
+- RFC 3863 (×1): not an answer: RFC 3863 defines the Presence Information Data format, not an image format.
+- RFC 3870 (×1): not an answer: RFC 3870 registers the application/rdf+xml media type, not an image format.
+- RFC 3880 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3886 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3902 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3910 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3923 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3950 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3952 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 3994 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4027 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4040 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4047 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4060 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4102 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4103 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4155 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4175 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4180 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4184 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4194 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4235 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4263 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4267 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4287 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4289 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4298 (×1): not an answer: An RFC is a standards document, not an image file format.
+- RFC 4329 (×1): not an answer: RFC 4329 defines scripting media types (JavaScript MIME types), not an image format.
+- RFC 4337 (×1): not an answer: RFC 4337 is a MIME type registration for MPEG-4, which is not an image format.
+- RFC 4348 (×1): **to the Inbox** (judge unsure) as RFC 4348 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4351 (×1): **to the Inbox** (judge unsure) as RFC 4351 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4352 (×1): **to the Inbox** (judge unsure) as RFC 4352 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4354 (×1): **to the Inbox** (judge unsure) as RFC 4354 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4374 (×1): **to the Inbox** (judge unsure) as RFC 4374 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4393 (×1): **to the Inbox** (judge unsure) as RFC 4393 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4396 (×1): **to the Inbox** (judge unsure) as RFC 4396 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4424 (×1): **to the Inbox** (judge unsure) as RFC 4424 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4425 (×1): **to the Inbox** (judge unsure) as RFC 4425 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4536 (×1): **to the Inbox** (judge unsure) as RFC 4536 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4539 (×1): **to the Inbox** (judge unsure) as RFC 4539 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4573 (×1): not an answer: RFC 4573 is a MIME type registration for H.224, which is not an image format.
+- RFC 4575 (×1): not an answer: RFC 4575 is a SIP conference state package, which is not an image format.
+- RFC 4587 (×1): **to the Inbox** (judge unsure) as RFC 4587 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4588 (×1): not an answer: RFC 4588 is an RTP retransmission payload format, which is not an image format.
+- RFC 4598 (×1): **to the Inbox** (judge unsure) as RFC 4598 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4612 (×1): **to the Inbox** (judge unsure) as RFC 4612 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4613 (×1): **to the Inbox** (judge unsure) as RFC 4613 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4629 (×1): not an answer: RFC 4629 is an RTP payload format for H.263 video, which is not an image format.
+- RFC 4661 (×1): **to the Inbox** (judge unsure) as RFC 4661 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4662 (×1): not an answer: RFC 4662 is a SIP event list subscription extension, which is not an image format.
+- RFC 4707 (×1): **to the Inbox** (judge unsure) as RFC 4707 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4708 (×1): **to the Inbox** (judge unsure) as RFC 4708 (heisenbug): I do not recognise this RFC as an image format; an RFC number is not a format name.
+- RFC 4709 (×1): **to the Inbox** (judge unsure) as RFC 4709 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4723 (×1): **to the Inbox** (judge unsure) as RFC 4723 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4730 (×1): **to the Inbox** (judge unsure) as RFC 4730 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4733 (×1): not an answer: RFC 4733 defines an RTP payload for DTMF tone events, not an image format.
+- RFC 4735 (×1): **to the Inbox** (judge unsure) as RFC 4735 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4745 (×1): **to the Inbox** (judge unsure) as RFC 4745 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4749 (×1): not an answer: RFC 4749 is a telephony/RTP payload-format specification, not an image format.
+- RFC 4788 (×1): **to the Inbox** (judge unsure) as RFC 4788 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4825 (×1): not an answer: RFC 4825 defines the XCAP protocol, not an image format.
+- RFC 4826 (×1): **to the Inbox** (judge unsure) as RFC 4826 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4855 (×1): **to the Inbox** (judge unsure) as RFC 4855 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 4856 (×1): not an answer: RFC 4856 covers media type registration for RTP payload formats, not an image format.
+- RFC 4867 (×1): not an answer: RFC 4867 is the RTP payload format for AMR and AMR-WB speech audio, not an image format.
+- RFC 5022 (×1): **to the Inbox** (judge unsure) as RFC 5022 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5023 (×1): not an answer: RFC 5023 defines the Atom Publishing Protocol, not an image format.
+- RFC 5055 (×1): not an answer: RFC 5055 covers server-based certificate validation, not an image format.
+- RFC 5109 (×1): not an answer: RFC 5109 is an RTP payload format for generic forward error correction, not an image format.
+- RFC 5147 (×1): **to the Inbox** (judge unsure) as RFC 5147 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5168 (×1): not an answer: RFC 5168 defines an XML schema for media control, not an image format.
+- RFC 5188 (×1): **to the Inbox** (judge unsure) as RFC 5188 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5215 (×1): **to the Inbox** (judge unsure) as RFC 5215 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5219 (×1): **to the Inbox** (judge unsure) as RFC 5219 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5222 (×1): not an answer: RFC 5222 specifies the TRILL IS-IS protocol, not an image format.
+- RFC 5228 (×1): not an answer: RFC 5228 defines the Sieve mail filtering language, not an image format.
+- RFC 5261 (×1): **to the Inbox** (judge unsure) as RFC 5261 (heisenbug): I can't confirm this RFC's subject, and I don't recognise it as an image format.
+- RFC 5262 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5334 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5362 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5371 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5372 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5391 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5404 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5408 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5438 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5459 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5537 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5545 (×1): not an answer: RFC 5545 defines iCalendar, a calendar data format, not an image file format.
+- RFC 5574 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5577 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5584 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5655 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5686 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5691 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5698 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5707 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5730 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5854 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5874 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5877 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5934 (×1): not an answer: An RFC is an internet standards document, not an image file format.
+- RFC 5941 (×1): **to the Inbox** (judge unsure) as RFC 5941 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 5955 (×1): **to the Inbox** (judge unsure) as RFC 5955 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 5958 (×1): not an answer: This RFC specifies asymmetric key packages (PKCS #8), not an image format.
+- RFC 5965 (×1): not an answer: This RFC defines the Abuse Reporting Format for email feedback, not an image format.
+- RFC 5967 (×1): **to the Inbox** (judge unsure) as RFC 5967 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 5985 (×1): not an answer: This RFC specifies WS-Management over HTTP, not an image format.
+- RFC 5993 (×1): **to the Inbox** (judge unsure) as RFC 5993 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6015 (×1): **to the Inbox** (judge unsure) as RFC 6015 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6020 (×1): not an answer: This RFC defines the YANG data modelling language, not an image format.
+- RFC 6030 (×1): **to the Inbox** (judge unsure) as RFC 6030 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6035 (×1): not an answer: This RFC defines a SIP event package for voice quality reporting, not an image format.
+- RFC 6063 (×1): **to the Inbox** (judge unsure) as RFC 6063 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6066 (×1): not an answer: This RFC defines TLS extensions, not an image format.
+- RFC 6129 (×1): **to the Inbox** (judge unsure) as RFC 6129 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6184 (×1): not an answer: This RFC defines the RTP payload format for H.264 video, not an image format.
+- RFC 6185 (×1): **to the Inbox** (judge unsure) as RFC 6185 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6190 (×1): not an answer: This RFC defines the RTP payload format for scalable video coding, not an image format.
+- RFC 6207 (×1): **to the Inbox** (judge unsure) as RFC 6207 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6208 (×1): **to the Inbox** (judge unsure) as RFC 6208 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6230 (×1): not an answer: This RFC defines the Media Control Channel Framework, not an image format.
+- RFC 6231 (×1): **to the Inbox** (judge unsure) as RFC 6231 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6262 (×1): **to the Inbox** (judge unsure) as RFC 6262 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6295 (×1): **to the Inbox** (judge unsure) as RFC 6295 (heisenbug): An RFC number, not a named image format, and I can't identify this document.
+- RFC 6321 (×1): not an answer: This RFC defines xCal, an XML format for iCalendar data, not an image format.
+- RFC 6350 (×1): not an answer: This RFC defines vCard 4.0, a contact data format, not an image format.
+- RFC 6351 (×1): not an answer: RFC 6351 defines xCal, an XML format for iCalendar data, not an image format.
+- RFC 6354 (×1): **to the Inbox** (judge unsure) as RFC 6354 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6381 (×1): not an answer: RFC 6381 defines the codecs and profiles MIME parameters, not an image format.
+- RFC 6386 (×1): not an answer: RFC 6386 specifies the VP8 video codec, which is not an image file format.
+- RFC 6416 (×1): **to the Inbox** (judge unsure) as RFC 6416 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6469 (×1): **to the Inbox** (judge unsure) as RFC 6469 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6481 (×1): **to the Inbox** (judge unsure) as RFC 6481 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6492 (×1): not an answer: RFC 6492 is a provisioning protocol for resource certificates, not an image format.
+- RFC 6493 (×1): **to the Inbox** (judge unsure) as RFC 6493 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6502 (×1): **to the Inbox** (judge unsure) as RFC 6502 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6503 (×1): **to the Inbox** (judge unsure) as RFC 6503 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6505 (×1): **to the Inbox** (judge unsure) as RFC 6505 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6522 (×1): **to the Inbox** (judge unsure) as RFC 6522 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6532 (×1): not an answer: RFC 6532 covers internationalized email headers, not an image format.
+- RFC 6533 (×1): not an answer: RFC 6533 covers internationalized delivery status notifications, not an image format.
+- RFC 6597 (×1): **to the Inbox** (judge unsure) as RFC 6597 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6657 (×1): not an answer: RFC 6657 updates the MIME Content-Language header, not an image format.
+- RFC 6682 (×1): **to the Inbox** (judge unsure) as RFC 6682 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6690 (×1): not an answer: RFC 6690 defines the CoRE Link Format, not an image format.
+- RFC 6713 (×1): not an answer: RFC 6713 defines the application/zlib and application/gzip media types, which are compression formats, not image formats.
+- RFC 6721 (×1): **to the Inbox** (judge unsure) as RFC 6721 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6726 (×1): not an answer: RFC 6726 specifies FLUTE, a file delivery protocol, not an image format.
+- RFC 6739 (×1): **to the Inbox** (judge unsure) as RFC 6739 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6787 (×1): not an answer: RFC 6787 specifies MRCP version 2, a speech control protocol, not an image format.
+- RFC 6796 (×1): **to the Inbox** (judge unsure) as RFC 6796 (heisenbug): I do not recognise this RFC as an image format, so a reviewer should check it.
+- RFC 6838 (×1): not an answer: Media type registration procedures (MIME types), not an image file format.
+- RFC 6849 (×1): not an answer: SDP and RTP media loopback extension, not an image format.
+- RFC 6884 (×1): **to the Inbox** (judge unsure) as RFC 6884 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 6902 (×1): not an answer: JSON Patch, a data-format specification, not an image format.
+- RFC 6910 (×1): **to the Inbox** (judge unsure) as RFC 6910 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 6917 (×1): **to the Inbox** (judge unsure) as RFC 6917 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 6922 (×1): **to the Inbox** (judge unsure) as RFC 6922 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 6940 (×1): **to the Inbox** (judge unsure) as RFC 6940 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 6960 (×1): not an answer: OCSP for X.509 certificate status, not an image format.
+- RFC 7030 (×1): not an answer: EST enrollment over secure transport, not an image format.
+- RFC 7033 (×1): not an answer: WebFinger resource discovery protocol, not an image format.
+- RFC 7061 (×1): **to the Inbox** (judge unsure) as RFC 7061 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7071 (×1): **to the Inbox** (judge unsure) as RFC 7071 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7095 (×1): not an answer: jCal, a JSON format for iCalendar data, not an image format.
+- RFC 7111 (×1): not an answer: URI fragment identifiers for the text/csv media type, not an image format.
+- RFC 7114 (×1): **to the Inbox** (judge unsure) as RFC 7114 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7193 (×1): **to the Inbox** (judge unsure) as RFC 7193 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7200 (×1): **to the Inbox** (judge unsure) as RFC 7200 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7265 (×1): **to the Inbox** (judge unsure) as RFC 7265 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7285 (×1): not an answer: ALTO network information protocol, not an image format.
+- RFC 7303 (×1): not an answer: XML media types registration, not an image format.
+- RFC 7310 (×1): **to the Inbox** (judge unsure) as RFC 7310 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7351 (×1): **to the Inbox** (judge unsure) as RFC 7351 (heisenbug): Name not recognised; cannot confirm whether it describes an image format.
+- RFC 7390 (×1): not an answer: CoAP group communication, not an image format.
+- RFC 7396 (×1): not an answer: JSON Merge Patch, a data-format specification, not an image format.
+- RFC 7464 (×1): not an answer: RFC 7464 defines JSON Text Sequences, a text-data format, not an image format.
+- RFC 7515 (×1): not an answer: RFC 7515 defines JSON Web Signature, not an image format.
+- RFC 7517 (×1): not an answer: RFC 7517 defines JSON Web Key, not an image format.
+- RFC 7519 (×1): not an answer: RFC 7519 defines JSON Web Token, not an image format.
+- RFC 7578 (×1): not an answer: RFC 7578 defines multipart/form-data for HTTP, not an image format.
+- RFC 7587 (×1): not an answer: RFC 7587 is an RTP payload format for the Opus audio codec, not an image format.
+- RFC 7644 (×1): not an answer: RFC 7644 defines the SCIM protocol, not an image format.
+- RFC 7655 (×1): **to the Inbox** (judge unsure) as RFC 7655 (heisenbug): I do not recognise this RFC's subject well enough to rule out an image format.
+- RFC 7736 (×1): **to the Inbox** (judge unsure) as RFC 7736 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7741 (×1): not an answer: RFC 7741 is an RTP payload format for VP8 video, not an image format.
+- RFC 7763 (×1): **to the Inbox** (judge unsure) as RFC 7763 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7798 (×1): not an answer: RFC 7798 is an RTP payload format for HEVC video, not an image format.
+- RFC 7826 (×1): not an answer: RFC 7826 defines the RTSP 2.0 protocol, not an image format.
+- RFC 7845 (×1): not an answer: RFC 7845 defines the Ogg encapsulation for Opus audio, not an image format.
+- RFC 7846 (×1): **to the Inbox** (judge unsure) as RFC 7846 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7852 (×1): **to the Inbox** (judge unsure) as RFC 7852 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7865 (×1): **to the Inbox** (judge unsure) as RFC 7865 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7903 (×1): **to the Inbox** (judge unsure) as RFC 7903 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7940 (×1): **to the Inbox** (judge unsure) as RFC 7940 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 7946 (×1): not an answer: RFC 7946 defines GeoJSON, a geographic data format, not an image format.
+- RFC 7991 (×1): **to the Inbox** (judge unsure) as RFC 7991 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8010 (×1): not an answer: RFC 8010 defines the Internet Printing Protocol, not an image format.
+- RFC 8040 (×1): not an answer: RFC 8040 defines RESTCONF, a network-management protocol, not an image format.
+- RFC 8072 (×1): **to the Inbox** (judge unsure) as RFC 8072 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8075 (×1): **to the Inbox** (judge unsure) as RFC 8075 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8081 (×1): not an answer: RFC 8081 defines the text/markdown media type, not an image format.
+- RFC 8098 (×1): **to the Inbox** (judge unsure) as RFC 8098 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8118 (×1): **to the Inbox** (judge unsure) as RFC 8118 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8130 (×1): **to the Inbox** (judge unsure) as RFC 8130 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8142 (×1): not an answer: RFC 8142 defines GeoJSON text sequences, which are not image formats.
+- RFC 8147 (×1): **to the Inbox** (judge unsure) as RFC 8147 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8148 (×1): **to the Inbox** (judge unsure) as RFC 8148 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8181 (×1): **to the Inbox** (judge unsure) as RFC 8181 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8225 (×1): not an answer: RFC 8225 defines PASSporT, a telephone identity token format, not an image format.
+- RFC 8226 (×1): not an answer: RFC 8226 covers secure telephone identity credentials, not an image format.
+- RFC 8255 (×1): **to the Inbox** (judge unsure) as RFC 8255 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8259 (×1): not an answer: RFC 8259 defines JSON, a data interchange format, not an image format.
+- RFC 8292 (×1): not an answer: RFC 8292 defines VAPID for Web Push, not an image format.
+- RFC 8331 (×1): **to the Inbox** (judge unsure) as RFC 8331 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8351 (×1): **to the Inbox** (judge unsure) as RFC 8351 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8392 (×1): not an answer: RFC 8392 defines CBOR Web Tokens, not an image format.
+- RFC 8417 (×1): not an answer: RFC 8417 defines Security Event Tokens, not an image format.
+- RFC 8427 (×1): **to the Inbox** (judge unsure) as RFC 8427 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8428 (×1): not an answer: RFC 8428 defines SenML, a sensor data format, not an image format.
+- RFC 8450 (×1): **to the Inbox** (judge unsure) as RFC 8450 (heisenbug): I don't recognise this RFC well enough to say whether it defines an image format.
+- RFC 8460 (×1): not an answer: RFC 8460 defines SMTP TLS reporting, not an image format.
+- RFC 8484 (×1): not an answer: RFC 8484 defines DNS over HTTPS, not an image format.
+- RFC 8520 (×1): not an answer: RFC 8520 defines Manufacturer Usage Descriptions, not an image format.
+- RFC 8551 (×1): not an answer: RFC 8551 defines S/MIME version 4.0, not an image format.
+- RFC 8555 (×1): not an answer: RFC 8555 defines ACME for certificate automation, not an image format.
+- RFC 8613 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8627 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8710 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8742 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8790 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8801 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8817 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8840 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8846 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8847 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8866 (×1): not an answer: An RFC document number (SDP), not an image file format.
+- RFC 8876 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8878 (×1): not an answer: An RFC document number (Zstandard), not an image file format.
+- RFC 8894 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8895 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8908 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 8949 (×1): not an answer: An RFC document number (CBOR), not an image file format.
+- RFC 8984 (×1): not an answer: An RFC document number (JSCalendar), not an image file format.
+- RFC 9043 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 9052 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 9068 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 9083 (×1): not an answer: An RFC document number (RDAP JSON), not an image file format.
+- RFC 9101 (×1): not an answer: An RFC document number, not a named image file format.
+- RFC 9110 (×1): not an answer: An RFC document number (HTTP Semantics), not an image file format.
+- RFC 9112 (×1): not an answer: An RFC document number (HTTP/1.1), not an image file format.
+- RFC 9132 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9163 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9177 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9200 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9230 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9237 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9239 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9240 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9241 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9254 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9264 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9290 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9292 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9323 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9328 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9360 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9393 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9420 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9431 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9449 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9457 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9458 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9512 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9528 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9535 (×1): not an answer: An RFC document number, not an image file format.
+- RFC 9553 (×1): **to the Inbox** (judge unsure) as RFC 9553 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9559 (×1): **to the Inbox** (judge unsure) as RFC 9559 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9569 (×1): **to the Inbox** (judge unsure) as RFC 9569 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9578 (×1): **to the Inbox** (judge unsure) as RFC 9578 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9582 (×1): **to the Inbox** (judge unsure) as RFC 9582 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9584 (×1): **to the Inbox** (judge unsure) as RFC 9584 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9594 (×1): **to the Inbox** (judge unsure) as RFC 9594 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9595 (×1): **to the Inbox** (judge unsure) as RFC 9595 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9607 (×1): **to the Inbox** (judge unsure) as RFC 9607 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9628 (×1): **to the Inbox** (judge unsure) as RFC 9628 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9635 (×1): **to the Inbox** (judge unsure) as RFC 9635 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9636 (×1): **to the Inbox** (judge unsure) as RFC 9636 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9639 (×1): **to the Inbox** (judge unsure) as RFC 9639 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9649 (×1): **to the Inbox** (judge unsure) as RFC 9649 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9691 (×1): **to the Inbox** (judge unsure) as RFC 9691 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9695 (×1): **to the Inbox** (judge unsure) as RFC 9695 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9701 (×1): **to the Inbox** (judge unsure) as RFC 9701 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9770 (×1): **to the Inbox** (judge unsure) as RFC 9770 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9781 (×1): **to the Inbox** (judge unsure) as RFC 9781 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9782 (×1): **to the Inbox** (judge unsure) as RFC 9782 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9806 (×1): **to the Inbox** (judge unsure) as RFC 9806 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9811 (×1): **to the Inbox** (judge unsure) as RFC 9811 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9820 (×1): **to the Inbox** (judge unsure) as RFC 9820 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9828 (×1): **to the Inbox** (judge unsure) as RFC 9828 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9850 (×1): **to the Inbox** (judge unsure) as RFC 9850 (heisenbug): I can't recognise this RFC as defining an image format.
+- RFC 9877 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9880 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9901 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9943 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9993 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9996 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC 9999 (×1): not an answer: An RFC number names a document, not an image file format.
+- RFC Errata 3245 (×1): not an answer: An erratum record for an RFC, not an image file format.
+- RFC Errata 6500 (×1): not an answer: An erratum record for an RFC, not an image file format.
+- RFC Errata 9028 (×1): not an answer: An erratum record for an RFC, not an image file format.
+- RFC-ietf-anima-jws-voucher-16 (×1): not an answer: An IETF draft on JWS voucher signing, not an image format.
+- RFC-ietf-anima-rfc8366bis-39 (×1): not an answer: An IETF draft revising voucher artifacts, not an image format.
+- RFC-ietf-avtcore-rtp-jpegxs-3ed-08 (×1): not an answer: An IETF draft on RTP transport for JPEG XS, which is a transport spec rather than an image format itself.
+- RFC-ietf-cose-cbor-encoded-cert-20 (×1): not an answer: An IETF draft on CBOR-encoded certificates, not an image format.
+- RFC-ietf-oauth-status-list-21 (×1): not an answer: An IETF draft on OAuth token status lists, not an image format.
+- RFC-ietf-ohai-chunked-ohttp-08 (×1): not an answer: An IETF draft on chunked Oblivious HTTP, not an image format.
+- RFC-ietf-sidrops-rpki-ccr-11 (×1): not an answer: An IETF draft on RPKI routing data, not an image format.
+- RFC-ietf-suit-manifest-34 (×1): not an answer: An IETF draft on firmware update manifests, not an image format.
+- RFC-ietf-suit-report-19 (×1): not an answer: An IETF draft on firmware update reports, not an image format.
+- RFC-ietf-teep-protocol-26 (×1): not an answer: An IETF draft on trusted execution environment provisioning, not an image format.
+- RFC-pantos-content-steering-05 (×1): not an answer: An IETF draft on HLS content steering, a streaming protocol rather than an image format.
+- RFC-pantos-hls-rfc8216bis-22 (×1): not an answer: An IETF draft revising the HLS streaming spec, which is not an image format.
+- RIGHTSHINGLE (×1): **to the Inbox** (judge unsure) as RIGHTSHINGLE (heisenbug): I do not recognise this as an image file format, so it goes to a reviewer.
+- RIR Allocation Data (×1): not an answer: A registry statistics dataset, not an image file format.
+- Rafie Shamsaasef (×1): not an answer: A personal name, not an image file format.
+- Raja Fjords (×1): not an answer: A person's name, not an image file format.
+- Rajesh Kumar (×1): not an answer: A person's name, not an image file format.
+- Randall Gellens (×1): not an answer: A person's name, not an image file format.
+- Randolph Fritz (×1): not an answer: A person's name, not an image file format.
+- Randy Jones (×1): not an answer: A person's name, not an image file format.
+- Ravinder Chandhok (×1): not an answer: A person's name, not an image file format.
+- Ray Simpson (×1): not an answer: A person's name, not an image file format.
+- Reed Shilts (×1): not an answer: A person's name, not an image file format.
+- Reference (×1): not an answer: A generic word, not an image file format.
+- Regis Dehoux (×1): not an answer: A person's name, not an image file format.
+- Reinhard Hohensee (×1): not an answer: A person's name, not an image file format.
+- Reinhard Holzner (×1): not an answer: A person's name, not an image file format.
+- Rene Grothmann (×1): not an answer: A person's name, not an image file format.
+- Report an Issue (×1): not an answer: Interface text, not an image file format.
+- Reuven Sherwin (×1): not an answer: A person's name, not an image file format.
+- Rhys Lewis (×1): not an answer: A person's name, not an image file format.
+- Rick Rupp (×1): not an answer: A person's name, not an image file format.
+- Rintze M. Zelle (×1): not an answer: A person's name, not an image file format.
+- Rob Bailey (×1): not an answer: A person's name, not an image file format.
+- Rob Coyle (×1): not an answer: A person's name, not an image file format.
+- Robby Simpson (×1): not an answer: A person's name, not an image file format.
+- Robert Byrnes (×1): not an answer: A person's name, not an image file format.
+- Robert Clausing (×1): not an answer: A person's name, not an image file format.
+- Robert Hess (×1): not an answer: A person's name, not an image file format.
+- Robert Monaghan (×1): not an answer: A person's name, not an image file format.
+- Robin Berjon (×1): not an answer: A person's name (W3C editor), not an image file format.
+- Roger Buis (×1): not an answer: A person's name, not an image file format.
+- Roger Meier (×1): not an answer: A person's name, not an image file format.
+- Roland Hedberg (×1): not an answer: A person's name (OpenID developer), not an image file format.
+- Roland Mechling (×1): not an answer: A person's name, not an image file format.
+- Roman Smolgovsky (×1): not an answer: A person's name, not an image file format.
+- Ron Brill (×1): not an answer: A person's name, not an image file format.
+- Ronald Jacobs (×1): not an answer: A person's name, not an image file format.
+- Ronb&anglepoint.com (×1): not an answer: An email address fragment, not an image file format.
+- Root Zone Registry (×1): not an answer: An IANA DNS registry, not an image file format.
+- Rose Judge (×1): not an answer: A person's name, not an image file format.
+- Roy Yue (×1): not an answer: A person's name, not an image file format.
+- Rubén Fabián Beltrán del Río Vara (×1): not an answer: A person's name, not an image file format.
+- Ryan Brinkman (×1): not an answer: A person's name, not an image file format.
+- Ryo Inaba (×1): not an answer: A person's name, not an image file format.
+- SAP SE (×1): not an answer: A company name, not an image file format.
+- SC_29-sec&itscj.ipsj.or.jp (×1): not an answer: An email address fragment, not an image file format.
+- SJernber&TIBCO.com (×1): not an answer: An email address fragment, not an image file format.
+- SMALLFISHSCALES (×1): not an answer: Not a recognised format; reads as a joke or nonsense string.
+- SMPTE292M (×1): not an answer: SMPTE 292M is a video transport standard (HD-SDI), not an image file format.
+- ST2110-41 (×1): not an answer: SMPTE ST 2110-41 is a video ancillary data transport standard, not an image file format.
+- SVG elements (×1): not an answer: Refers to parts of the SVG format rather than naming a format itself.
+- Sachin Nagda (×1): not an answer: A person's name, not an image file format.
+- Sam Hume (×1): not an answer: A person's name, not an image file format.
+- Sambhav Aryal (×1): not an answer: A person's name, not an image file format.
+- Samer El-Haj-Mahmoud (×1): not an answer: A person's name, not an image file format.
+- Samer.el-haj-mahmoud&hpe.com (×1): not an answer: An email-style address, not an image file format.
+- Samu Sarivaara (×1): not an answer: A person's name, not an image file format.
+- Sandeep Rudra (×1): not an answer: A person's name, not an image file format.
+- Sang Min Park (×1): not an answer: A person's name, not an image file format.
+- Sascha Brawer (×1): not an answer: A person's name, not an image file format.
+- Satish Natarajan (×1): not an answer: A person's name, not an image file format.
+- Saurabh Bhatia (×1): not an answer: A person's name, not an image file format.
+- Saveen Reddy (×1): not an answer: A person's name, not an image file format.
+- Scott Becker (×1): not an answer: A person's name, not an image file format.
+- Scott Simmons (×1): not an answer: A person's name, not an image file format.
+- Scott Smith (×1): not an answer: A person's name, not an image file format.
+- Sean Gillies (×1): not an answer: A person's name, not an image file format.
+- Sean Kelley (×1): not an answer: A person's name, not an image file format.
+- Sebastiaan Deckers (×1): not an answer: A person's name, not an image file format.
+- Sebastian A. Weiss (×1): not an answer: A person's name, not an image file format.
+- Sebastian Baer (×1): not an answer: A person's name, not an image file format.
+- Sebastian Grassia (×1): not an answer: A person's name, not an image file format.
+- Sebastian Kaebisch (×1): not an answer: A person's name, not an image file format.
+- Sebastian Stenzel (×1): not an answer: A person's name, not an image file format.
+- Section 12.5.1 of RFC 9110 (×1): not an answer: A section reference from a document, not an image file format.
+- Section 3.1 of RFC 6838 (×1): not an answer: A section reference to a media-type RFC, not an image file format itself.
+- Security (×1): not an answer: A generic word or page text, not an image file format.
+- Security Policy (×1): not an answer: Page text for a policy, not an image file format.
+- See all… (×1): not an answer: Interface text, not an image file format.
+- Seiji Okudaira (×1): not an answer: A person's name, not an image file format.
+- Selectors (×1): not an answer: A CSS term for matching elements, not an image file format.
+- Sequence Ontology (×1): not an answer: A biological ontology, not an image file format.
+- Serge De Jaham (×1): not an answer: A person's name, not an image file format.
+- Shane Valdez (×1): not an answer: A person's name, not an image file format.
+- Shape generator (×1): not an answer: A generic description of a tool, not an image file format.
+- Shawn Maloney (×1): not an answer: A person's name, not an image file format.
+- Shay Cicelsky (×1): not an answer: A person's name, not an image file format.
+- Shicheng Hu (×1): not an answer: A person's name, not an image file format.
+- Shin Muto (×1): not an answer: A person's name, not an image file format.
+- Shinji Kusakari (×1): not an answer: A person's name, not an image file format.
+- Shoji Hoshina (×1): not an answer: A person's name, not an image file format.
+- Shuji Fujii (×1): not an answer: A person's name, not an image file format.
+- Shuji Nakamura (×1): not an answer: A person's name, not an image file format.
+- Sidharth Vinod (×1): not an answer: A person's name, not an image file format.
+- Silvia Pfeiffer (×1): not an answer: A person's name, not an image file format.
+- Simon Birtwistle (×1): not an answer: A person's name, not an image file format.
+- Simon Butcher (×1): not an answer: A person's name, not an image file format.
+- Simon Johnston (×1): not an answer: A person's name, not an image file format.
+- Simon Josefsson (×1): not an answer: A person's name, not an image file format.
+- Sitemap (×1): not an answer: An XML sitemap for web crawlers, not an image file format.
+- Skip to search (×1): not an answer: Page text, not an image file format.
+- Slawomir Lisznianski (×1): not an answer: A person's name, not an image file format.
+- Society of Motion Picture and Television Engineers (×1): not an answer: An professional organization, not an image file format.
+- Specification (×1): not an answer: A generic word for a document, not an image file format.
+- Sponsor Us (×1): not an answer: Page text, not an image file format.
+- Sreeram Kongeseri (×1): not an answer: A personal name, not an image file format.
+- Sridhar Ramakrishnan (×1): not an answer: A personal name, not an image file format.
+- Srikanth Sankar (×1): not an answer: A personal name, not an image file format.
+- Status change of HTTP experiments to Historic (×1): not an answer: An RFC title, not an image file format.
+- Stefan Eilemann (×1): not an answer: A personal name, not an image file format.
+- Stefan Gies (×1): not an answer: A personal name, not an image file format.
+- Stefan Jernberg (×1): not an answer: A personal name, not an image file format.
+- Stefan Szilva (×1): not an answer: A personal name, not an image file format.
+- Steganography (×1): not an answer: A technique for hiding data, not an image file format.
+- Sten Linnarsson (×1): not an answer: A personal name, not an image file format.
+- Stephen Berard (×1): not an answer: A personal name, not an image file format.
+- Stephen Mizell (×1): not an answer: A personal name, not an image file format.
+- Steve Allen (×1): not an answer: A personal name, not an image file format.
+- Steve Aubrey (×1): not an answer: A personal name, not an image file format.
+- Steve Dellutri (×1): not an answer: A personal name, not an image file format.
+- Steve DiAcetis (×1): not an answer: A personal name, not an image file format.
+- Steve Gilberd (×1): not an answer: A personal name, not an image file format.
+- Steve Hattersley (×1): not an answer: A personal name, not an image file format.
+- Steve Judkins (×1): not an answer: A personal name, not an image file format.
+- Steve Katz (×1): not an answer: A personal name, not an image file format.
+- Steve Klabnik (×1): not an answer: A personal name, not an image file format.
+- Steve Leow (×1): not an answer: A personal name, not an image file format.
+- Steve Mills (×1): not an answer: A personal name, not an image file format.
+- Steve Rice (×1): not an answer: A personal name, not an image file format.
+- Steve Rogan (×1): not an answer: A person's name, not an image file format.
+- Steve Webb (×1): not an answer: A person's name, not an image file format.
+- Steven Heintz (×1): not an answer: A person's name, not an image file format.
+- Steven Klos (×1): not an answer: A person's name, not an image file format.
+- Steven Lasker (×1): not an answer: A person's name, not an image file format.
+- Steven Martin (×1): not an answer: A person's name, not an image file format.
+- Steven Pemberton (×1): not an answer: A person's name (computer scientist), not an image file format.
+- Steven Simonoff (×1): not an answer: A person's name, not an image file format.
+- StevenLasker&hotmail.com (×1): not an answer: An email address, not an image file format.
+- Stuart Parmenter (×1): not an answer: A person's name, not an image file format.
+- Sukvinder S. Gill (×1): not an answer: A person's name, not an image file format.
+- Sunny Lynn (×1): not an answer: A person's name, not an image file format.
+- Sunse666&163.com (×1): not an answer: An email address, not an image file format.
+- Supported Formats (×1): not an answer: Generic page text, not a named image file format.
+- Surya Prakash V (×1): not an answer: A person's name, not an image file format.
+- Svante Seleborg (×1): not an answer: A person's name, not an image file format.
+- Swedish Standards Institute (×1): not an answer: A standards organisation, not an image file format.
+- Sybren Kikstra (×1): not an answer: A person's name, not an image file format.
+- Szilveszter Tóth (×1): not an answer: A person's name, not an image file format.
+- TCG DICE (×1): not an answer: A Trusted Computing Group security specification, not an image file format.
+- TETRA_ACELP (×1): not an answer: A speech codec for TETRA radio, not an image file format.
+- TETRA_ACELP_BB (×1): not an answer: A speech codec identifier for TETRA radio, not an image file format.
+- TETRA_ISI (×1): not an answer: A TETRA radio identifier, not an image file format.
+- TM Forum (×1): not an answer: A telecom industry organisation, not an image file format.
+- Tadashi Gotoh (×1): not an answer: A person's name, not an image file format.
+- Tag (×1): not an answer: A bare word that names no image format; TIFF is the Tag Image File Format, but "Tag" alone is not one.
+- Taisuke Sugimoto (×1): not an answer: A person's name, not an image file format.
+- Takanori Sudo (×1): not an answer: A person's name, not an image file format.
+- Takashi Matsumoto (×1): not an answer: A person's name, not an image file format.
+- Takatomo Wakibayashi (×1): not an answer: A person's name, not an image file format.
+- Takehiro Sukizaki (×1): not an answer: A person's name, not an image file format.
+- Tapani Otala (×1): not an answer: A person's name, not an image file format.
+- Terms of Service (×1): not an answer: A legal document type, not an image file format.
+- Terry Crowley (×1): not an answer: A person's name, not an image file format.
+- The HDF Group (×1): not an answer: An organization that maintains HDF; HDF is a data format, not a named image format, and the group itself is not a format.
+- The Image (×1): not an answer: A generic phrase, not a named image file format.
+- The Khronos Group (×1): not an answer: A standards organization that maintains image formats such as KTX, but the organization itself is not a file format.
+- The National Archives (×1): not an answer: An institution, not an image file format.
+- The Organization (×1): not an answer: A generic phrase, not an image file format.
+- The Qt Company Ltd (×1): not an answer: A software company, not an image file format.
+- Thinh Nguyenphu (×1): not an answer: A person's name, not an image file format.
+- Thomas Belling (×1): not an answer: A person's name, not an image file format.
+- Thomas Fossati (×1): not an answer: A person's name, not an image file format.
+- Thomas Hern (×1): not an answer: A person's name, not an image file format.
+- Thomas Holmstrom (×1): not an answer: A person's name, not an image file format.
+- Thomas Huth (×1): not an answer: A person's name, not an image file format.
+- Thomas Kjørnes (×1): not an answer: A person's name, not an image file format.
+- Thomas Olsson (×1): not an answer: A person's name, not an image file format.
+- Thomas Schoffelen (×1): not an answer: A person's name, not an image file format.
+- Thomas Stockhammer (×1): not an answer: A person's name, not an image file format.
+- Thomas Weyn (×1): not an answer: A person's name, not an image file format.
+- Thomas.Belling&siemens.com (×1): not an answer: An email-like string, not an image file format.
+- Tianyu Zhang (×1): not an answer: A person's name, not an image file format.
+- Tiling support (×1): not an answer: A feature description, not an image file format.
+- Tim Brody (×1): not an answer: A person's name, not an image file format.
+- Tim Butler (×1): not an answer: A person's name, not an image file format.
+- Tim Fisher (×1): not an answer: A person's name, not an image file format.
+- Tim Macdonald (×1): not an answer: A person's name, not an image file format.
+- Tim Ocock (×1): not an answer: A person's name, not an image file format.
+- Time Zone Database (×1): not an answer: The IANA tz database, not an image file format.
+- Timed Text Working Group (×1): not an answer: A standards group, not an image file format.
+- TinyVG—binary (×1): **to the Inbox** as TinyVG (race): TinyVG is a real compact binary vector graphics format.
+- Toby Inkster (×1): not an answer: A person's name, not an image file format.
+- Todd Joseph (×1): not an answer: A person's name, not an image file format.
+- Tom Christie (×1): not an answer: A person's name, not an image file format.
+- Tom Gurak (×1): not an answer: A person's name, not an image file format.
+- Tom McGinty (×1): not an answer: A person's name, not an image file format.
+- Tomohiro Yamamoto (×1): not an answer: A person's name, not an image file format.
+- Tools (×1): not an answer: A generic word, not an image file format.
+- Top-Level Media Types (×1): not an answer: An IANA media type category, not an image file format.
+- Tor Kristensen (×1): not an answer: A person's name, not an image file format.
+- Torben Frey (×1): not an answer: A person's name, not an image file format.
+- Torben Markussen (×1): not an answer: A person's name, not an image file format.
+- Tristan Swadell (×1): not an answer: A person's name, not an image file format.
+- Troy Sandal (×1): not an answer: A person's name, not an image file format.
+- True color (×1): not an answer: A color depth concept, not an image file format.
+- Tutorials (×1): not an answer: A generic word for learning material, not a file format.
+- UEFI Forum (×1): not an answer: An industry organisation, not a file format.
+- Uli Klumpp (×1): not an answer: A person's name, not a file format.
+- Ulrich Kortenkamp (×1): not an answer: A person's name, not a file format.
+- Union Internationale des Chemins de fer (×1): not an answer: A railway organisation, not a file format.
+- Unity3d (×1): not an answer: A game engine, not an image file format.
+- Using classes (×1): not an answer: A programming concept, not a file format.
+- Utilities (×1): not an answer: A generic category of software, not a file format.
+- Uwe Hermann (×1): not an answer: A person's name, not a file format.
+- Uwe Rauschenbach (×1): not an answer: A person's name, not a file format.
+- VERTICAL (×1): not an answer: A generic word, not an image file format.
+- VERTICALBRICKS (×1): not an answer: Reads as a fill-pattern identifier, not an image file format.
+- VERTICALLEFTSHINGLE (×1): not an answer: Reads as a fill-pattern identifier, not an image file format.
+- VERTICALRIGHTSHINGLE (×1): not an answer: Reads as a fill-pattern identifier, not an image file format.
+- VERTICALSAW (×1): not an answer: Reads as a fill-pattern identifier, not an image file format.
+- Vicki DeBarros (×1): not an answer: A person's name, not a file format.
+- Victor Costan (×1): not an answer: A person's name, not a file format.
+- Victor Kuchynsky (×1): not an answer: A person's name, not a file format.
+- Viktor Haag (×1): not an answer: A person's name, not a file format.
+- Viktor.Haag&D2L.com (×1): not an answer: An email address, not a file format.
+- Vladimir Alexiev (×1): not an answer: A person's name, not a file format.
+- Vladimir Levantovsky (×1): not an answer: A person's name, not a file format.
+- Vladimir Vysotsky (×1): not an answer: A person's name, not a file format.
+- W3C Decentralized Identifiers Working Group (×1): not an answer: A standards working group, not a file format.
+- W3C Music Notation Community Group (×1): not an answer: A W3C community group for music notation, not an image file format.
+- W3C SHACL Community Group (×1): not an answer: A W3C group for SHACL, an RDF validation language, not an image format.
+- W3C Verifiable Credentials Working Group (×1): not an answer: A W3C working group, not an image file format.
+- W3C-Widgets-2012 (×1): not an answer: A W3C widgets specification, not an image file format.
+- WAP Forum Ltd (×1): not an answer: A former wireless industry body, not an image file format.
+- Warsic.WuChang&gmail.com (×1): not an answer: An email-like string, not an image file format.
+- Wavefront (×1): not an answer: Wavefront OBJ is a 3D geometry format, not a raster or vector image format.
+- Web extensions (×1): not an answer: Browser extensions, not an image file format.
+- Web3D Consortium (×1): not an answer: A standards body for 3D on the web, not an image file format.
+- Web3D X3D Working Group Chairs (×1): not an answer: People or roles in a 3D standards group, not an image file format.
+- WebAssembly (×1): not an answer: A binary instruction format for the web, not an image file format.
+- WebDriver (×1): not an answer: A browser automation protocol, not an image file format.
+- WebP image (×1): the model's name 'WebP' is already in the bank: WebP is a raster image format from Google, using lossy and lossless compression.
+- Wei Tang (×1): not an answer: A personal name, not an image file format.
+- Wenjun Zeng (×1): not an answer: A personal name, not an image file format.
+- Wesley Beary (×1): not an answer: A personal name, not an image file format.
+- Wi-Fi Alliance (×1): not an answer: A wireless certification body, not an image file format.
+- Wikipedia:Images (×1): not an answer: A Wikipedia project page, not an image file format.
+- William C. Appleton (×1): not an answer: A personal name, not an image file format.
+- William Short (×1): not an answer: A personal name, not an image file format.
+- William Stevenson (×1): not an answer: A personal name, not an image file format.
+- William Zou (×1): not an answer: A personal name, not an image file format.
+- Wired Web Services (×1): not an answer: A web services company, not an image file format.
+- Wolfram Research (×1): not an answer: A software company, not an image file format.
+- World Meteorological Organization (×1): not an answer: A UN agency for meteorology, not an image file format.
+- Wu Chang (×1): not an answer: A personal name, not an image file format.
+- XENC Working Group (×1): not an answer: An IETF/W3C working group for XML Encryption, not an image format.
+- Xiang Gao (×1): not an answer: A personal name, not an image file format.
+- Xu Chen (×1): not an answer: A personal name, not an image file format.
+- YCbCr (×1): not an answer: A colour space used inside formats like JPEG, not an image file format itself.
+- Yang Yong (×1): not an answer: A personal name, not an image file format.
+- Yaser Rehem (×1): not an answer: A personal name, not an image file format.
+- Yasuhito Nagatomo (×1): not an answer: A personal name, not an image file format.
+- Yasuo Yamanaka (×1): not an answer: A personal name, not an image file format.
+- Ye-Kui Wang (×1): not an answer: A personal name, not an image file format.
+- Yiling Xu (×1): not an answer: A personal name, not an image file format.
+- Yokoyama Kiyonobu (×1): not an answer: A personal name, not an image file format.
+- Yu Gu (×1): not an answer: A personal name, not an image file format.
+- Yukari Ikeda (×1): not an answer: A personal name, not an image file format.
+- Yusuf Vızvız (×1): not an answer: A personal name, not an image file format.
+- Yutaka Ozaki (×1): not an answer: A personal name, not an image file format.
+- Yves Kreis (×1): not an answer: A personal name, not an image file format.
+- Yüksel Aydemir (×1): not an answer: A personal name, not an image file format.
+- Zur Halfon (×1): not an answer: A personal name, not an image file format.
+- a.taya&west.east.ntt.co.jp (×1): not an answer: An email-style contact address, not an image file format.
+- ababits&graphisoft.hu (×1): not an answer: An email-style contact address, not an image file format.
+- abdullah&dahshanlabs.com (×1): not an answer: An email-style contact address, not an image file format.
+- abdulrahman103&proton.me (×1): not an answer: An email-style contact address, not an image file format.
+- ablasgen&cta.tech (×1): not an answer: An email-style contact address, not an image file format.
+- ace-groupcomm+cbor (×1): not an answer: A mailing-list name plus CBOR, a data format rather than an image format.
+- adani&solution-soft.com (×1): not an answer: An email-style address, not an image file format.
+- additional restrictions (×1): not an answer: Phrase from page text, not an image file format.
+- adevasia&mobius.com (×1): not an answer: An email-style address, not an image file format.
+- admin&arnexa.com (×1): not an answer: An email-style address, not an image file format.
+- admin&pygrassreal.ai (×1): not an answer: An email-style address, not an image file format.
+- adrian.foeder&netformic.de (×1): not an answer: An email-style address, not an image file format.
+- aferrazzini&rim.com (×1): not an answer: An email-style address, not an image file format.
+- afifashamsad.vivo&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- ahmadnoor0000p&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- aidan.murdock&ncia.nato.int (×1): not an answer: An email-style address, not an image file format.
+- aimediaformat&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- akabayam&mobius.com (×1): not an answer: An email-style address, not an image file format.
+- alan&pinionai.com (×1): not an answer: An email-style address, not an image file format.
+- alex.crawford&coreos.com (×1): not an answer: An email-style address, not an image file format.
+- alex.sibilev&tmd.tv (×1): not an answer: An email-style address, not an image file format.
+- alexey.meandrov&xcds.com (×1): not an answer: An email-style address, not an image file format.
+- alexis.tamas&op3ft.org (×1): not an answer: An email-style address, not an image file format.
+- alexj&bekitzur.com (×1): not an answer: An email-style address, not an image file format.
+- algorithm (×1): not an answer: A general computing concept, not an image file format.
+- allan&nomosprotocol.com (×1): not an answer: An email-style address, not an image file format.
+- allen.gillam&hydrostatix.com (×1): not an answer: An email-style address, not an image file format.
+- alto-cdnifilter+json (×1): not an answer: An IETF media type for ALTO network data, not an image file format.
+- alto-costmap+json (×1): not an answer: An IETF media type for ALTO network data, not an image file format.
+- alto-costmapfilter+json (×1): not an answer: An IETF media type for ALTO network data, not an image file format.
+- alto-directory+json (×1): not an answer: An IETF media type for ALTO network data, not an image file format.
+- alto-endpointcost+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-endpointcostparams+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-endpointprop+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-endpointpropparams+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-networkmap+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-networkmapfilter+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-propmap+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-propmapparams+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-tipsparams+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-updatestreamcontrol+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- alto-updatestreamparams+json (×1): not an answer: An ALTO protocol JSON media type from RFC 7285, not an image format.
+- amclaughlin&comversens.com (×1): not an answer: An email-address-style string, not an image format.
+- amiller&imsglobal.org (×1): not an answer: An email-address-style string, not an image format.
+- amir.gaash&hp.com (×1): not an answer: An email-address-style string, not an image format.
+- amirh&haifa.vnet.ibm.com (×1): not an answer: An email-address-style string, not an image format.
+- amitgupta.gwl&gmail.com (×1): not an answer: An email-address-style string, not an image format.
+- anders.eknert&apple.com (×1): not an answer: An email-address-style string, not an image format.
+- anders.hansson&securedemail.com (×1): not an answer: An email-address-style string, not an image format.
+- andreas.molzer&nebumind.com (×1): not an answer: An email-address-style string, not an image format.
+- andrew.kendall&atos.net (×1): not an answer: An email-address-style string, not an image format.
+- andrewburt&cricksoft.com (×1): not an answer: An email-address-style string, not an image format.
+- andrey&futoin.org (×1): not an answer: An email-address-style string, not an image format.
+- android-iana-mime-registration&google.com (×1): not an answer: An email-address-style registration contact, not an image format.
+- andy.block&gmail.com (×1): not an answer: An email-address-style string, not an image format.
+- andy_mutz&hp.com (×1): not an answer: An email-address-style string, not an image format.
+- animation (×1): not an answer: A concept or effect, not an image file format.
+- anjsuporte&gmail.com (×1): not an answer: An email address, not an image format.
+- annevk&annevk.nl (×1): not an answer: An email address, not an image format.
+- anton.sokolov&tyche.institute (×1): not an answer: An email address, not an image format.
+- applebau&battelle.org (×1): not an answer: An email address, not an image format.
+- application/1d-interleaved-parityfec (×1): not an answer: A MIME type for forward error correction, not an image format.
+- application/3gpdash-qoe-report+xml (×1): not an answer: A 3GPP streaming QoE report MIME type, not an image format.
+- application/3gpp-ims+xml (×1): not an answer: A 3GPP IMS signalling MIME type, not an image format.
+- application/3gpp-mbs-object-manifest+json (×1): not an answer: A 3GPP broadcast/multicast service MIME type, not an image format.
+- application/3gpp-mbs-user-service-descriptions+json (×1): not an answer: A 3GPP broadcast/multicast service MIME type, not an image format.
+- application/3gpp-media-delivery-metrics-report+json (×1): not an answer: A 3GPP media delivery metrics MIME type, not an image format.
+- application/3gppHal+json (×1): not an answer: A 3GPP HAL API MIME type, not an image format.
+- application/3gppHalForms+json (×1): not an answer: A 3GPP HAL-Forms API MIME type, not an image format.
+- application/A2L (×1): not an answer: The ASAM A2L calibration data format, not an image format.
+- application/AML (×1): not an answer: AutomationML, an engineering data exchange format, not an image format.
+- application/ATF (×1): **to the Inbox** (judge unsure) as application/ATF (heisenbug): Possibly Adobe Texture Format, a GPU texture container, but I cannot confirm it is an image file format.
+- application/ATFX (×1): not an answer: The ASAM ATFX test data XML format, not an image format.
+- application/ATXML (×1): **to the Inbox** (judge unsure) as application/ATXML (heisenbug): I do not recognise this name and cannot tell whether it is an image format.
+- application/CALS-1840 (×1): **to the Inbox** as CALS Type I (MIL-R-28002) (race): The MIME type for CALS Type I raster imagery under MIL-STD-1840 / MIL-R-28002, a raster image format.
+- application/CDFX+XML (×1): not an answer: The ASAM CDF calibration data XML format, not an image format.
+- application/CEA (×1): not an answer: A closed-caption data MIME type, not an image format.
+- application/CSTAdata+xml (×1): not an answer: A CSTI telephony data MIME type, not an image format.
+- application/DCD (×1): not an answer: A document content description MIME type, not an image format.
+- application/DII (×1): **to the Inbox** (judge unsure) as application/DII (heisenbug): I do not recognise this name and cannot tell whether it is an image format.
+- application/DIT (×1): **to the Inbox** (judge unsure) as application/DIT (heisenbug): I do not recognise this name and cannot tell whether it is an image format.
+- application/EDI-X12 (×1): not an answer: A MIME type for ANSI X12 electronic data interchange documents, not an image format.
+- application/EDI-consent (×1): not an answer: A MIME type for EDI consent messages, not an image format.
+- application/EDIFACT (×1): not an answer: A MIME type for the UN/EDIFACT electronic data interchange standard, not an image format.
+- application/EmergencyCallData.Comment+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.Control+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.DeviceInfo+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.LegacyESN+json (×1): not an answer: A MIME type for JSON emergency call data, not an image format.
+- application/EmergencyCallData.ProviderInfo+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.ServiceInfo+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.SubscriberInfo+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.VEDS+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.cap+xml (×1): not an answer: A MIME type for XML emergency call data, not an image format.
+- application/EmergencyCallData.eCall.MSD (×1): not an answer: A MIME type for eCall minimum set of data, not an image format.
+- application/H224 (×1): not an answer: A MIME type for ITU H.224 low-bandwidth control channel data, not an image format.
+- application/IOTP (×1): not an answer: A MIME type for the Internet Open Trading Protocol, not an image format.
+- application/ISUP (×1): not an answer: A MIME type for ISDN User Part telephony signalling, not an image format.
+- application/LXF (×1): **to the Inbox** (judge unsure) as application/LXF (heisenbug): I do not recognise this application type and cannot confirm it is an image format.
+- application/MF4 (×1): not an answer: A MIME type for ASAM MDF4 measurement data, not an image format.
+- application/ODA (×1): not an answer: A MIME type for Office Document Architecture documents, not an image format.
+- application/ODX (×1): not an answer: A MIME type for ODX automotive diagnostic data, not an image format.
+- application/PDX (×1): not an answer: A MIME type for PDX packaged automotive diagnostic data, not an image format.
+- application/QSIG (×1): not an answer: A MIME type for QSIG private telephony signalling, not an image format.
+- application/SGML (×1): not an answer: A MIME type for the SGML markup language, not an image format.
+- application/ST2110-41 (×1): not an answer: A MIME type for SMPTE ST 2110-41 fast metadata transport, not an image format.
+- application/TETRA_ISI (×1): not an answer: A MIME type for TETRA inter-system interface data, not an image format.
+- application/aas+zip (×1): not an answer: A zip-based media type for an archive-style payload, not an image format.
+- application/ace+cbor (×1): not an answer: CBOR payload type for the ACE authentication framework, not an image format.
+- application/ace+json (×1): not an answer: JSON payload type for the ACE authentication framework, not an image format.
+- application/ace-groupcomm+cbor (×1): not an answer: CBOR media type for ACE group communication, not an image format.
+- application/ace-trl+cbor (×1): not an answer: CBOR media type for ACE token revocation lists, not an image format.
+- application/activemessage (×1): not an answer: Messaging-related media type, not an image format.
+- application/activity+json (×1): not an answer: ActivityStreams/ActivityPub JSON media type, not an image format.
+- application/aif+cbor (×1): not an answer: CBOR media type for AIF-related data, which concerns audio, not images.
+- application/aif+json (×1): not an answer: JSON media type for AIF-related data, which concerns audio, not images.
+- application/alto-cdni+json (×1): not an answer: JSON media type from the IETF ALTO network-information protocol, not an image format.
+- application/alto-cdnifilter+json (×1): not an answer: JSON filter media type from the IETF ALTO protocol, not an image format.
+- application/alto-costmap+json (×1): not an answer: JSON cost-map media type from the IETF ALTO protocol, not an image format.
+- application/alto-costmapfilter+json (×1): not an answer: JSON filter media type from the IETF ALTO protocol, not an image format.
+- application/alto-directory+json (×1): not an answer: JSON directory media type from the IETF ALTO protocol, not an image format.
+- application/alto-endpointcost+json (×1): not an answer: JSON endpoint-cost media type from the IETF ALTO protocol, not an image format.
+- application/alto-endpointcostparams+json (×1): not an answer: JSON request-parameter media type from the IETF ALTO protocol, not an image format.
+- application/alto-endpointprop+json (×1): not an answer: JSON endpoint-property media type from the IETF ALTO protocol, not an image format.
+- application/alto-endpointpropparams+json (×1): not an answer: JSON request-parameter media type from the IETF ALTO protocol, not an image format.
+- application/alto-error+json (×1): not an answer: JSON error media type from the IETF ALTO protocol, not an image format.
+- application/alto-networkmap+json (×1): not an answer: JSON network-map media type from the IETF ALTO protocol, not an image format.
+- application/alto-networkmapfilter+json (×1): not an answer: JSON filter media type from the IETF ALTO protocol, not an image format.
+- application/alto-propmap+json (×1): not an answer: JSON property-map media type from the IETF ALTO protocol, not an image format.
+- application/alto-propmapparams+json (×1): not an answer: JSON request-parameter media type from the IETF ALTO protocol, not an image format.
+- application/alto-tips+json (×1): not an answer: JSON media type from the IETF ALTO protocol, not an image format.
+- application/alto-tipsparams+json (×1): not an answer: JSON request-parameter media type from the IETF ALTO protocol, not an image format.
+- application/alto-updatestreamcontrol+json (×1): not an answer: A JSON media type for ALTO network-map update stream control messages, not an image format.
+- application/alto-updatestreamparams+json (×1): not an answer: A JSON media type for ALTO update stream parameters, not an image format.
+- application/andrew-inset (×1): not an answer: The registered media type for Andrew Toolkit inset files, a document format rather than an image format.
+- application/applefile (×1): not an answer: A media type for AppleSingle/AppleDouble metadata containers, not an image format.
+- application/asyncapi+json (×1): not an answer: A media type for AsyncAPI API description documents, not an image format.
+- application/asyncapi+yaml (×1): not an answer: A media type for AsyncAPI API description documents in YAML, not an image format.
+- application/at+jwt (×1): not an answer: A media type for JWT OAuth access tokens, not an image format.
+- application/atom+xml (×1): not an answer: The media type for Atom syndication feeds, not an image format.
+- application/atomcat+xml (×1): not an answer: The media type for Atom Publishing Protocol category documents, not an image format.
+- application/atomdeleted+xml (×1): not an answer: The media type for Atom tombstone entries marking deleted feed items, not an image format.
+- application/atomicmail (×1): not an answer: An early experimental media type for email content, not an image format.
+- application/atomsvc+xml (×1): not an answer: The media type for Atom Publishing Protocol service documents, not an image format.
+- application/atsc-dwd+xml (×1): not an answer: A media type for ATSC broadcast signalling documents, not an image format.
+- application/atsc-dynamic-event-message (×1): not an answer: A media type for ATSC broadcast dynamic event messages, not an image format.
+- application/atsc-held+xml (×1): not an answer: A media type for ATSC held (emergency alert) XML messages, not an image format.
+- application/atsc-rdt+json (×1): not an answer: A media type for ATSC Resource Description Table JSON, not an image format.
+- application/atsc-rsat+xml (×1): not an answer: A media type for ATSC Rating Sync and Authentication Table XML, not an image format.
+- application/auth-policy+xml (×1): not an answer: A media type for XML authorization policy documents, not an image format.
+- application/automationml-aml+xml (×1): not an answer: A media type for AutomationML industrial engineering data files, not an image format.
+- application/automationml-amlx+zip (×1): not an answer: A zipped media type for AutomationML industrial engineering packages, not an image format.
+- application/bacnet-xdd+zip (×1): not an answer: A zipped media type for BACnet device description files, not an image format.
+- application/batch-SMTP (×1): not an answer: A media type for batched SMTP email transfer, not an image format.
+- application/beep+xml (×1): not an answer: A media type for BEEP protocol XML messages, not an image format.
+- application/bufr (×1): not an answer: A media type for WMO BUFR meteorological data, not an image format.
+- application/c2pa (×1): not an answer: A media type for C2PA content provenance manifests, which are metadata rather than an image format.
+- application/calendar+json (×1): not an answer: This is an iCalendar JSON media type for calendar data, not an image format.
+- application/calendar+xml (×1): not an answer: This is an XML media type for calendar data, not an image format.
+- application/call-completion (×1): not an answer: This is a telephony call-completion media type, not an image format.
+- application/captive+json (×1): not an answer: This is a captive-portal JSON media type, not an image format.
+- application/cbor (×1): not an answer: CBOR is a general binary data encoding, not an image file format.
+- application/cbor-seq (×1): not an answer: This is a CBOR sequence media type, not an image file format.
+- application/cccex (×1): not an answer: This is a media type for call-center exchange data, not an image format.
+- application/ccmp+xml (×1): not an answer: This is a conference-control XML media type, not an image format.
+- application/ccxml+xml (×1): not an answer: This is the CCXML call-control XML media type, not an image format.
+- application/cda+xml (×1): not an answer: This is the Clinical Document Architecture XML media type, not an image format.
+- application/cdmi-capability (×1): not an answer: This is a cloud data-management capability media type, not an image format.
+- application/cdmi-container (×1): not an answer: This is a cloud data-management container media type, not an image format.
+- application/cdmi-domain (×1): not an answer: This is a cloud data-management domain media type, not an image format.
+- application/cdmi-object (×1): not an answer: This is a cloud data-management object media type, not an image format.
+- application/cdmi-queue (×1): not an answer: This is a cloud data-management queue media type, not an image format.
+- application/cdni (×1): not an answer: This is a content delivery network interconnection media type, not an image format.
+- application/ce+cbor (×1): not an answer: This is a CBOR-based media type for CoAP/CE data, not an image format.
+- application/cea-2018+xml (×1): not an answer: This is a CEA-2018 XML media type for TV caption data, not an image format.
+- application/cellml+xml (×1): not an answer: This is the CellML XML media type for biological models, not an image format.
+- application/cid-edhoc+cbor-seq (×1): not an answer: This is an EDHOC key-exchange CBOR media type, not an image format.
+- application/city+json (×1): not an answer: This is a CityJSON media type for 3D city models, not an image file format.
+- application/city+json-seq (×1): not an answer: This is a CityJSON sequence media type for 3D city models, not an image format.
+- application/client-authentication+jwt (×1): not an answer: This is a JWT client-authentication media type, not an image format.
+- application/cloudevents+json (×1): not an answer: This is a CloudEvents JSON media type for event data, not an image format.
+- application/cloudevents-batch+json (×1): not an answer: This is a CloudEvents batch JSON media type for event data, not an image format.
+- application/clue+xml (×1): not an answer: A MIME type for CLUE telepresence XML documents, not an image format.
+- application/clue_info+xml (×1): not an answer: A MIME type for CLUE telepresence XML documents, not an image format.
+- application/cmcd (×1): not an answer: A MIME type for CDN streaming client metadata, not an image format.
+- application/cmw+cbor (×1): not an answer: A CBOR-encoded media-wrapper MIME type, not an image format.
+- application/cmw+cose (×1): not an answer: A COSE-signed media-wrapper MIME type, not an image format.
+- application/cmw+json (×1): not an answer: A JSON media-wrapper MIME type, not an image format.
+- application/cmw+jws (×1): not an answer: A JWS-signed media-wrapper MIME type, not an image format.
+- application/cnrp+xml (×1): not an answer: An XML MIME type for conferencing protocol data, not an image format.
+- application/coap-eap (×1): not an answer: A CoAP EAP payload MIME type, not an image format.
+- application/coap-group+json (×1): not an answer: A JSON CoAP group-configuration MIME type, not an image format.
+- application/coap-payload (×1): not an answer: A generic CoAP payload MIME type, not an image format.
+- application/commonground (×1): not an answer: A generic data MIME type, not an image format.
+- application/concise-problem-details+cbor (×1): not an answer: A CBOR problem-details MIME type, not an image format.
+- application/conference-info+xml (×1): not an answer: An XML conference-state MIME type, not an image format.
+- application/cose (×1): not an answer: A MIME type for CBOR Object Signing and Encryption, not an image format.
+- application/cose-c509+cbor (×1): not an answer: A CBOR certificate-encoding MIME type, not an image format.
+- application/cose-c509-cert+cbor (×1): not an answer: A CBOR certificate-encoding MIME type, not an image format.
+- application/cose-c509-crtemplate+cbor (×1): not an answer: A CBOR certificate-template MIME type, not an image format.
+- application/cose-c509-pem+cbor (×1): not an answer: A CBOR certificate-encoding MIME type, not an image format.
+- application/cose-c509-pkcs10+cbor (×1): not an answer: A CBOR certificate-request MIME type, not an image format.
+- application/cose-c509-privkey+cbor (×1): not an answer: A CBOR private-key MIME type, not an image format.
+- application/cose-certhash+cbor (×1): not an answer: A CBOR certificate-hash MIME type, not an image format.
+- application/cose-key (×1): not an answer: A MIME type for COSE key encoding, not an image format.
+- application/cose-key-set (×1): not an answer: A MIME type for COSE key-set encoding, not an image format.
+- application/cose-x509 (×1): not an answer: A MIME type for COSE-wrapped X.509 certificates, not an image format.
+- application/cpl+xml (×1): not an answer: MIME type for Common Playlist XML, a media playlist format, not an image format.
+- application/csrattrs (×1): not an answer: MIME type for certificate signing request attributes, not an image format.
+- application/csta+xml (×1): not an answer: MIME type for CSTA telephony XML messages, not an image format.
+- application/csvm+json (×1): not an answer: MIME type for CSVM voicemail JSON messages, not an image format.
+- application/cwl+json (×1): not an answer: MIME type for Common Workflow Language JSON, not an image format.
+- application/cwl+yaml (×1): not an answer: MIME type for Common Workflow Language YAML, not an image format.
+- application/cybercash (×1): not an answer: MIME type for the CyberCash electronic payment protocol, not an image format.
+- application/dash+xml (×1): not an answer: MIME type for MPEG-DASH streaming manifests, not an image format.
+- application/dash-patch+xml (×1): not an answer: MIME type for DASH patch documents, not an image format.
+- application/dashdelta (×1): not an answer: MIME type for DASH delta updates, not an image format.
+- application/davmount+xml (×1): not an answer: MIME type for WebDAV mount descriptors, not an image format.
+- application/dca-rft (×1): not an answer: MIME type for IBM Document Content Architecture text documents, not an image format.
+- application/dec-dx (×1): **to the Inbox** (judge unsure) as application/dec-dx (heisenbug): I do not recognise this DEC data exchange type well enough to confirm whether it is an image format.
+- application/dialog-info+xml (×1): not an answer: MIME type for SIP dialog state XML, not an image format.
+- application/dicom (×1): the model's name 'DICOM' is already in the bank: DICOM is the standard file format for medical images, storing pixel data with metadata.
+- application/dicom+json (×1): not an answer: JSON serialization of DICOM metadata, not an image file format in itself.
+- application/dicom+xml (×1): not an answer: XML serialization of DICOM metadata, not an image file format in itself.
+- application/dns+json (×1): not an answer: MIME type for DNS data in JSON, not an image format.
+- application/dns-message (×1): not an answer: MIME type for DNS wire-format messages, not an image format.
+- application/dots+cbor (×1): not an answer: MIME type for DOTS messages in CBOR, not an image format.
+- application/dpop+jwt (×1): not an answer: MIME type for DPoP proof JWTs in OAuth, not an image format.
+- application/dskpp+xml (×1): not an answer: MIME type for Dynamic Symmetric Key Provisioning XML, not an image format.
+- application/dssc+der (×1): not an answer: MIME type for DSSC signature data in DER, not an image format.
+- application/dssc+xml (×1): not an answer: MIME type for DSSC signature XML, not an image format.
+- application/dvcs (×1): not an answer: MIME type for Data Validation and Certification Server messages, not an image format.
+- application/eat+cwt (×1): not an answer: A MIME type for an EAT CBOR Web Token, which is not an image format.
+- application/eat+jwt (×1): not an answer: A MIME type for an EAT JSON Web Token, which is not an image format.
+- application/eat-bun+cbor (×1): not an answer: A MIME type for an EAT bundle in CBOR, which is not an image format.
+- application/eat-bun+json (×1): not an answer: A MIME type for an EAT bundle in JSON, which is not an image format.
+- application/eat-ucs+cbor (×1): not an answer: A MIME type for an EAT unsigned claims set in CBOR, which is not an image format.
+- application/eat-ucs+json (×1): not an answer: A MIME type for an EAT unsigned claims set in JSON, which is not an image format.
+- application/ecmascript (×1): not an answer: A MIME type for ECMAScript source code, which is not an image format.
+- application/edhoc+cbor-seq (×1): not an answer: A MIME type for EDHOC messages as a CBOR sequence, which is not an image format.
+- application/elm+json (×1): not an answer: A MIME type for ELM data in JSON, which is not an image format.
+- application/elm+xml (×1): not an answer: A MIME type for ELM data in XML, which is not an image format.
+- application/emma+xml (×1): not an answer: A MIME type for EMMA multimodal annotations, which is not an image format.
+- application/emotionml+xml (×1): not an answer: A MIME type for EmotionML markup, which is not an image format.
+- application/encaprtp (×1): not an answer: A MIME type for RTP encapsulation, which is not an image format.
+- application/entity-statement+jwt (×1): not an answer: A MIME type for OpenID Federation entity statements, which is not an image format.
+- application/epp+xml (×1): not an answer: A MIME type for EPP XML messages, which is not an image format.
+- application/epub+zip (×1): not an answer: A MIME type for EPUB e-books, a zip-based container, which is not an image format.
+- application/eshop (×1): not an answer: A MIME type for eShop data, which is not an image format.
+- application/example (×1): not an answer: A placeholder MIME type from the documentation examples, not a real image format.
+- application/expect-ct-report+json (×1): not an answer: A MIME type for Certificate Transparency reports, which is not an image format.
+- application/explicit-registration-response+jwt (×1): not an answer: A MIME type for OpenID explicit registration responses, which is not an image format.
+- application/express (×1): not an answer: A MIME type for EXPRESS data modelling files, which is not an image format.
+- application/fastinfoset (×1): not an answer: A MIME type for binary XML (Fast Infoset), which is not an image format.
+- application/fastsoap (×1): not an answer: A MIME type for binary-encoded SOAP messages, which is not an image format.
+- application/fdt+xml (×1): not an answer: A MIME type for FDT file delivery tables, which is not an image format.
+- application/fhir+json (×1): not an answer: A MIME type for FHIR healthcare data in JSON, which is not an image format.
+- application/fhir+xml (×1): not an answer: Healthcare data (FHIR) XML, not an image format.
+- application/fits (×1): the model's name 'FITS' is already in the bank: Flexible Image Transport System, a astronomy format that stores raster image arrays.
+- application/flexfec (×1): not an answer: RTP forward error correction payload type, not an image format.
+- application/font-sfnt (×1): not an answer: Font container (SFNT), not an image format.
+- application/font-tdpfr (×1): not an answer: Font format (TDPFR), not an image format.
+- application/font-woff (×1): not an answer: Web font format, not an image format.
+- application/framework-attributes+xml (×1): not an answer: Framework attributes XML, not an image format.
+- application/geo+json (×1): not an answer: Geographic data JSON, not an image format.
+- application/geo+json-seq (×1): not an answer: Sequence of GeoJSON texts, not an image format.
+- application/geofeed+csv (×1): not an answer: IP geolocation feed CSV, not an image format.
+- application/geopackage+sqlite3 (×1): not an answer: GeoPackage geodata database, not an image format.
+- application/geopose+json (×1): not an answer: Camera pose JSON data, not an image format.
+- application/geoxacml+json (×1): not an answer: Geospatial access-control policy JSON, not an image format.
+- application/geoxacml+xml (×1): not an answer: Geospatial access-control policy XML, not an image format.
+- application/gltf-buffer (×1): not an answer: Binary buffer for glTF 3D models, not an image format.
+- application/gml+xml (×1): not an answer: Geography Markup Language XML, not an image format.
+- application/gnap-binding-jws (×1): not an answer: GNAP authorization binding, not an image format.
+- application/gnap-binding-jwsd (×1): not an answer: GNAP authorization binding, not an image format.
+- application/gnap-binding-rotation-jws (×1): not an answer: GNAP key-rotation binding, not an image format.
+- application/gnap-binding-rotation-jwsd (×1): not an answer: GNAP key-rotation binding, not an image format.
+- application/grib (×1): not an answer: GRIB meteorological data format, not an image format.
+- application/gzip (×1): not an answer: Compression format, not an image format.
+- application/held+xml (×1): not an answer: Location (HELD) XML, not an image format.
+- application/hl7v2+xml (×1): not an answer: HL7 v2 healthcare XML, not an image format.
+- application/http (×1): not an answer: HTTP message media type, not an image format.
+- application/hyperstudio (×1): not an answer: A MIME type for HyperStudio, a multimedia authoring program, not an image file format.
+- application/ibe-key-request+xml (×1): not an answer: A MIME type for identity-based encryption key requests, not an image format.
+- application/ibe-pkg-reply+xml (×1): not an answer: A MIME type for identity-based encryption key package replies, not an image format.
+- application/ibe-pp-data (×1): not an answer: A MIME type for identity-based encryption public parameter data, not an image format.
+- application/iges (×1): not an answer: IGES is a CAD geometry exchange format, not an image file format.
+- application/im-iscomposing+xml (×1): not an answer: A MIME type for instant messaging typing indicators, not an image format.
+- application/index (×1): not an answer: A generic MIME type for index-style resources, not an image format.
+- application/index.cmd (×1): not an answer: A MIME type for indexing command messages, not an image format.
+- application/index.obj (×1): not an answer: A MIME type for indexing object messages, not an image format.
+- application/index.response (×1): not an answer: A MIME type for indexing response messages, not an image format.
+- application/index.vnd (×1): not an answer: A MIME type for indexing vendor-specific messages, not an image format.
+- application/inkml+xml (×1): **to the Inbox** (judge unsure) as InkML (heisenbug): InkML is a W3C XML format for digital ink stroke data, which is vector-like but not normally classed as an image format.
+- application/ipfix (×1): not an answer: A MIME type for IPFIX network flow data, not an image format.
+- application/its+xml (×1): not an answer: A MIME type for Internationalization Tag Set markup, not an image format.
+- application/java-archive (×1): not an answer: A MIME type for Java JAR archives, which are generic archives and excluded.
+- application/javascript (×1): not an answer: A MIME type for JavaScript code, not an image format.
+- application/jf2feed+json (×1): not an answer: A MIME type for JF2 feed JSON, not an image format.
+- application/jose (×1): not an answer: A MIME type for JOSE (JSON Object Signing and Encryption), not an image format.
+- application/jose+json (×1): not an answer: A MIME type for JSON-based JOSE objects, not an image format.
+- application/jrd+json (×1): not an answer: A MIME type for JSON Resource Descriptors, not an image format.
+- application/jscalendar+json (×1): not an answer: A MIME type for JSCalendar data, not an image format.
+- application/jscontact+json (×1): not an answer: A MIME type for JSContact data, not an image format.
+- application/json (×1): not an answer: A MIME type for JSON data, not an image format.
+- application/json-patch+json (×1): not an answer: A MIME type for JSON Patch documents, not an image format.
+- application/json-patch-query+json (×1): not an answer: A MIME type for JSON Patch query documents, not an image format.
+- application/json-seq (×1): not an answer: A JSON text-sequence media type, not an image format.
+- application/jsonpath (×1): not an answer: A media type for JSONPath query expressions, not an image format.
+- application/jumbf (×1): not an answer: JPEG Universal Metadata Box Format is a metadata container, not an image format.
+- application/jwk+json (×1): not an answer: A JSON Web Key media type, not an image format.
+- application/jwk-set+json (×1): not an answer: A JSON Web Key Set media type, not an image format.
+- application/jwk-set+jwt (×1): not an answer: A JWT-wrapped key set media type, not an image format.
+- application/kb+jwt (×1): not an answer: A key-binding JWT media type, not an image format.
+- application/kbl+xml (×1): not an answer: A keyboard-layout XML media type, not an image format.
+- application/kpml-request+xml (×1): not an answer: A SIP keypad-markup request media type, not an image format.
+- application/kpml-response+xml (×1): not an answer: A SIP keypad-markup response media type, not an image format.
+- application/ld+json (×1): not an answer: The JSON-LD linked data media type, not an image format.
+- application/lgr+xml (×1): not an answer: A label generation ruleset XML media type, not an image format.
+- application/link-format (×1): not an answer: The CoRE link-format media type, not an image format.
+- application/linkset (×1): not an answer: A linkset media type for link relations, not an image format.
+- application/linkset+json (×1): not an answer: A JSON linkset media type, not an image format.
+- application/load-control+xml (×1): not an answer: A SIP overload-control XML media type, not an image format.
+- application/logout+jwt (×1): not an answer: A logout token JWT media type, not an image format.
+- application/lost+xml (×1): not an answer: A LoST location-to-service XML media type, not an image format.
+- application/lostsync+xml (×1): not an answer: A LoST synchronization XML media type, not an image format.
+- application/lpf+zip (×1): not an answer: A Lightweight Package Format zip media type, which is an archive, not an image format.
+- application/mac-binhex40 (×1): not an answer: The BinHex 4.0 encoding media type for Macintosh files, not an image format.
+- application/macwriteii (×1): not an answer: The MacWrite II word-processor document media type, not an image format.
+- application/mads+xml (×1): not an answer: A MADS metadata XML media type for authority records, not an image format.
+- application/manifest+json (×1): not an answer: A web app manifest or IIIF-style JSON media type, not an image format.
+- application/marc (×1): not an answer: The MARC bibliographic record media type, not an image format.
+- application/marcxml+xml (×1): not an answer: MARCXML is an XML library-cataloguing record format, not an image format.
+- application/mathematica (×1): not an answer: This MIME type is for Wolfram Mathematica notebooks, not image files.
+- application/mathml+xml (×1): not an answer: MathML is an XML markup language for mathematical notation, not an image format.
+- application/mathml-content+xml (×1): not an answer: MathML content markup is an XML format for mathematical meaning, not an image format.
+- application/mathml-presentation+xml (×1): not an answer: MathML presentation markup is an XML format for mathematical layout, not an image format.
+- application/mbms-associated-procedure-description+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-deregister+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-envelope+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-msk+xml (×1): not an answer: This is a 3GPP MBMS key-management XML type, not an image format.
+- application/mbms-msk-response+xml (×1): not an answer: This is a 3GPP MBMS key-management XML type, not an image format.
+- application/mbms-protection-description+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-reception-report+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-register+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-register-response+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-schedule+xml (×1): not an answer: This is a 3GPP MBMS signalling XML type, not an image format.
+- application/mbms-user-service-description+xml (×1): not an answer: This is a 3GPP MBMS service-description XML type, not an image format.
+- application/mbox (×1): not an answer: The mbox type is for stored email mailboxes, not images.
+- application/measured-component+cbor (×1): not an answer: This is an attestation-measurement CBOR type, not an image format.
+- application/measured-component+json (×1): not an answer: This is an attestation-measurement JSON type, not an image format.
+- application/media-policy-dataset+xml (×1): not an answer: This is a WebRTC media-policy XML type, not an image format.
+- application/media_control+xml (×1): not an answer: This is a media-control XML type for call control, not an image format.
+- application/mediaservercontrol+xml (×1): not an answer: This is a media-server control XML type, not an image format.
+- application/merge-patch+json (×1): not an answer: JSON Merge Patch is a patch-document format (RFC 7396), not an image format.
+- application/metalink4+xml (×1): not an answer: Metalink is an XML download-metadata format (RFC 5854), not an image format.
+- application/mets+xml (×1): not an answer: METS is an XML metadata standard for digital library objects, not an image format.
+- application/mikey (×1): not an answer: A MIME type for MIKEY key-management messages, not an image format.
+- application/mipc (×1): not an answer: A MIME type for MIPC messages, not an image format.
+- application/missing-blocks+cbor-seq (×1): not an answer: A MIME type for a CBOR sequence of missing blocks, not an image format.
+- application/mmt-aei+xml (×1): not an answer: A MIME type for MMT AEI XML documents, not an image format.
+- application/mmt-usd+xml (×1): not an answer: A MIME type for MMT USD XML documents, not an image format.
+- application/mods+xml (×1): not an answer: A MIME type for MODS bibliographic metadata, not an image format.
+- application/moss-keys (×1): not an answer: A MIME type for MOSS key data, not an image format.
+- application/moss-signature (×1): not an answer: A MIME type for MOSS signatures, not an image format.
+- application/mosskey-data (×1): not an answer: A MIME type for MOSS key data, not an image format.
+- application/mosskey-request (×1): not an answer: A MIME type for MOSS key requests, not an image format.
+- application/mp21 (×1): not an answer: A MIME type for MPEG-21 content, not an image format.
+- application/mpeg4-generic (×1): not an answer: A MIME type for generic MPEG-4 elementary streams, not an image format.
+- application/mpeg4-iod (×1): not an answer: A MIME type for MPEG-4 object descriptors, not an image format.
+- application/mpeg4-iod-xmt (×1): not an answer: A MIME type for MPEG-4 IOD XMT documents, not an image format.
+- application/mrb-consumer+xml (×1): not an answer: A MIME type for MRB consumer XML messages, not an image format.
+- application/mrb-publish+xml (×1): not an answer: A MIME type for MRB publish XML messages, not an image format.
+- application/msc-ivr+xml (×1): not an answer: A MIME type for MSC IVR control XML, not an image format.
+- application/msc-mixer+xml (×1): not an answer: A MIME type for MSC mixer control XML, not an image format.
+- application/msword (×1): not an answer: The MIME type for Microsoft Word documents, not an image format.
+- application/mud+json (×1): not an answer: A MIME type for Manufacturer Usage Description JSON, not an image format.
+- application/multipart-core (×1): not an answer: A MIME type for multipart core messaging, not an image format.
+- application/n-quads (×1): not an answer: A MIME type for N-Quads RDF serialization, not an image format.
+- application/n-triples (×1): not an answer: A MIME type for N-Triples RDF serialization, not an image format.
+- application/nasdata (×1): not an answer: A MIME type for NAS data, not an image format.
+- application/news-checkgroups (×1): not an answer: A MIME type for Usenet checkgroups control messages, not an image format.
+- application/news-groupinfo (×1): not an answer: A MIME type for newsgroup info, not an image file format.
+- application/news-transmission (×1): not an answer: A MIME type for news transmission, not an image file format.
+- application/nlsml+xml (×1): not an answer: A MIME type for NLSML speech markup, not an image file format.
+- application/node (×1): not an answer: A MIME type for Node-related data, not an image file format.
+- application/oauth-authz-req+jwt (×1): not an answer: A MIME type for OAuth authorization requests, not an image file format.
+- application/oblivious-dns-message (×1): not an answer: A MIME type for oblivious DNS messages, not an image file format.
+- application/ocsp-request (×1): not an answer: A MIME type for OCSP certificate requests, not an image file format.
+- application/ocsp-response (×1): not an answer: A MIME type for OCSP responses, not an image file format.
+- application/octet-stream (×1): not an answer: A generic binary MIME type, not an image file format.
+- application/odm+xml (×1): not an answer: A MIME type for ODM clinical data, not an image file format.
+- application/oebps-package+xml (×1): not an answer: A MIME type for EPUB package documents, not an image file format.
+- application/ohttp-keys (×1): not an answer: A MIME type for Oblivious HTTP keys, not an image file format.
+- application/opc-nodeset+xml (×1): not an answer: A MIME type for OPC UA nodeset files, not an image file format.
+- application/oscore (×1): not an answer: A MIME type for OSCORE messages, not an image file format.
+- application/oxps (×1): not an answer: A MIME type for the XPS document format, not an image file format.
+- application/p21+zip (×1): not an answer: A MIME type for STEP P21 data in a zip container, not an image file format.
+- application/p2p-overlay+xml (×1): not an answer: A MIME type for P2P overlay network XML, not an image file format.
+- application/parityfec (×1): not an answer: A MIME type for forward error correction parity data, not an image file format.
+- application/passport (×1): not an answer: A MIME type for passport data, not an image file format.
+- application/patch-ops-error+xml (×1): not an answer: A MIME type for patch operation errors, not an image file format.
+- application/pem-certificate-chain (×1): not an answer: A MIME type for PEM certificate chains, not an image file format.
+- application/pgp-encrypted (×1): not an answer: A MIME type for PGP encrypted data, not an image file format.
+- application/pgp-keys (×1): not an answer: A MIME type for PGP keys, not an image file format.
+- application/pgp-signature (×1): not an answer: A MIME type for PGP signatures, not an image file format.
+- application/pidf+xml (×1): not an answer: A MIME type for presence information documents, not an image file format.
+- application/pidf-diff+xml (×1): not an answer: A MIME type for XML presence-document diffs, not an image format.
+- application/pkcs10 (×1): not an answer: A MIME type for PKCS #10 certificate signing requests, not an image format.
+- application/pkcs12 (×1): not an answer: A MIME type for PKCS #12 key and certificate bundles, not an image format.
+- application/pkcs7-mime (×1): not an answer: A MIME type for PKCS #7 cryptographic messages, not an image format.
+- application/pkcs7-signature (×1): not an answer: A MIME type for PKCS #7 detached signatures, not an image format.
+- application/pkcs8 (×1): not an answer: A MIME type for PKCS #8 private key information, not an image format.
+- application/pkcs8-encrypted (×1): not an answer: A MIME type for encrypted PKCS #8 private keys, not an image format.
+- application/pkix-attr-cert (×1): not an answer: A MIME type for PKIX attribute certificates, not an image format.
+- application/pkix-cert (×1): not an answer: A MIME type for PKIX X.509 certificates, not an image format.
+- application/pkix-crl (×1): not an answer: A MIME type for PKIX certificate revocation lists, not an image format.
+- application/pkix-pkipath (×1): not an answer: A MIME type for PKIX certification paths, not an image format.
+- application/pkixcmp (×1): not an answer: A MIME type for PKIX certificate management protocol messages, not an image format.
+- application/pls+xml (×1): not an answer: A MIME type for XML playlist files, not an image format.
+- application/poc-settings+xml (×1): not an answer: A MIME type for XML push-to-talk settings, not an image format.
+- application/postscript (×1): not an answer: A MIME type for PostScript, a page description language rather than an image file format.
+- application/ppsp-tracker+json (×1): not an answer: A MIME type for JSON peer-to-peer streaming tracker messages, not an image format.
+- application/private-token-issuer-directory (×1): not an answer: A MIME type for Privacy Pass issuer directories, not an image format.
+- application/private-token-request (×1): not an answer: A MIME type for Privacy Pass token requests, not an image format.
+- application/private-token-response (×1): not an answer: A MIME type for Privacy Pass token responses, not an image format.
+- application/problem+json (×1): not an answer: A MIME type for JSON problem details in HTTP APIs, not an image format.
+- application/problem+xml (×1): not an answer: A MIME type for XML problem details in HTTP APIs, not an image format.
+- application/protobuf (×1): not an answer: A MIME type for Protocol Buffers serialized data, not an image format.
+- application/protobuf+json (×1): not an answer: A MIME type for Protocol Buffers messages encoded as JSON, not an image format.
+- application/provenance+xml (×1): not an answer: A MIME type for XML provenance data, not an image format.
+- application/provided-claims+jwt (×1): not an answer: A MIME type for JWT-encoded provided claims, not an image format.
+- application/prs.alvestrand.titrax-sheet (×1): **to the Inbox** (judge unsure) as application/prs.alvestrand.titrax-sheet (heisenbug): Unrecognised personal MIME type with no known link to an image format.
+- application/prs.archive-markdown-format (×1): not an answer: A markdown archive document type, not an image format.
+- application/prs.bwtc32key (×1): **to the Inbox** (judge unsure) as application/prs.bwtc32key (heisenbug): Unrecognised MIME type; likely a key or data format rather than an image.
+- application/prs.cww (×1): **to the Inbox** (judge unsure) as application/prs.cww (heisenbug): Unrecognised MIME type with no known image association.
+- application/prs.cyn (×1): **to the Inbox** (judge unsure) as application/prs.cyn (heisenbug): Unrecognised MIME type with no known image association.
+- application/prs.hpub+zip (×1): not an answer: A zipped HTML publication container, not an image format.
+- application/prs.implied-document+xml (×1): not an answer: A generic XML document placeholder type, not an image format.
+- application/prs.implied-executable (×1): not an answer: A generic executable placeholder type, not an image format.
+- application/prs.implied-object+json (×1): not an answer: A generic JSON object placeholder type, not an image format.
+- application/prs.implied-object+json-seq (×1): not an answer: A generic JSON sequence placeholder type, not an image format.
+- application/prs.implied-object+yaml (×1): not an answer: A generic YAML object placeholder type, not an image format.
+- application/prs.implied-structure (×1): not an answer: A generic structure placeholder type, not an image format.
+- application/prs.ktb+zip (×1): **to the Inbox** (judge unsure) as application/prs.ktb+zip (heisenbug): Unrecognised zipped MIME type with no known image association.
+- application/prs.mayfile (×1): **to the Inbox** (judge unsure) as application/prs.mayfile (heisenbug): Unrecognised MIME type with no known image association.
+- application/prs.nprend (×1): **to the Inbox** (judge unsure) as application/prs.nprend (heisenbug): Unrecognised MIME type with no known image association.
+- application/prs.plucker (×1): not an answer: The Plucker eBook format, not an image format.
+- application/prs.rdf-xml-crypt (×1): not an answer: An encrypted RDF/XML data type, not an image format.
+- application/prs.sclt (×1): **to the Inbox** (judge unsure) as application/prs.sclt (heisenbug): Unrecognised MIME type with no known image association.
+- application/prs.vcfbzip2 (×1): not an answer: A compressed vCard contact type, not an image format.
+- application/prs.xsf+xml (×1): **to the Inbox** (judge unsure) as application/prs.xsf+xml (heisenbug): Unrecognised XML MIME type with no known image association.
+- application/prs.zbook (×1): **to the Inbox** (judge unsure) as application/prs.zbook (heisenbug): Unrecognised MIME type with no known image association.
+- application/pskc+xml (×1): not an answer: The PSKC key container XML format, not an image format.
+- application/pvd+json (×1): not an answer: A JSON descriptor type for video or web content, not an image format.
+- application/raptorfec (×1): not an answer: The RaptorFEC forward error correction type, not an image format.
+- application/rdap+json (×1): not an answer: The RDAP JSON registration data type, not an image format.
+- application/rdf+xml (×1): not an answer: A MIME type for RDF/XML metadata documents, not an image format.
+- application/reginfo+xml (×1): not an answer: A MIME type for SIP registration state XML, not an image format.
+- application/relax-ng-compact-syntax (×1): not an answer: A MIME type for RELAX NG schema text, not an image format.
+- application/remote-printing (×1): not an answer: A MIME type for remote printing protocol data, not an image format.
+- application/reputon+json (×1): not an answer: A MIME type for reputation JSON data, not an image format.
+- application/resolve-response+jwt (×1): not an answer: A MIME type for a signed JWT response, not an image format.
+- application/resource-lists+xml (×1): not an answer: A MIME type for resource list XML, not an image format.
+- application/resource-lists-diff+xml (×1): not an answer: A MIME type for resource list diff XML, not an image format.
+- application/rfc+xml (×1): not an answer: A MIME type for RFC XML documents, not an image format.
+- application/riscos (×1): not an answer: A MIME type associated with RISC OS files, not an image file format.
+- application/rlmi+xml (×1): not an answer: A MIME type for resource list meta-information XML, not an image format.
+- application/rls-services+xml (×1): not an answer: A MIME type for resource list services XML, not an image format.
+- application/roughtime-malfeasance+json (×1): not an answer: A MIME type for Roughtime malfeasance reports, not an image format.
+- application/roughtime-server+json (×1): not an answer: A MIME type for Roughtime server data, not an image format.
+- application/route-apd+xml (×1): not an answer: A MIME type for ROUTE application procedure XML, not an image format.
+- application/route-s-tsid+xml (×1): not an answer: A MIME type for ROUTE S-TSID XML, not an image format.
+- application/route-usd+xml (×1): not an answer: A MIME type for ROUTE user service description XML, not an image format.
+- application/rpki-ccr (×1): not an answer: A MIME type for RPKI compact content repository objects, not an image format.
+- application/rpki-ccr+gzip (×1): not an answer: A MIME type for gzipped RPKI CCR objects, not an image format.
+- application/rpki-checklist (×1): not an answer: A MIME type for RPKI checklist files, not an image format.
+- application/rpki-ghostbusters (×1): not an answer: A MIME type for RPKI Ghostbusters contact records, not an image format.
+- application/rpki-manifest (×1): not an answer: A MIME type for RPKI manifests, not an image format.
+- application/rpki-publication (×1): not an answer: A MIME type for RPKI publication messages, not an image format.
+- application/rpki-roa (×1): not an answer: A MIME type for RPKI route origin authorizations, not an image format.
+- application/rpki-signed-tal (×1): not an answer: A MIME type for signed RPKI trust anchor locators, not an image format.
+- application/rpki-updown (×1): not an answer: A MIME type for RPKI up-down protocol messages, not an image format.
+- application/rs-metadata+xml (×1): not an answer: A MIME type for XML resource metadata, not an image format.
+- application/rtploopback (×1): not an answer: A MIME type for RTP loopback test payloads, not an image format.
+- application/samlassertion+xml (×1): not an answer: A MIME type for SAML assertions, not an image format.
+- application/samlmetadata+xml (×1): not an answer: A MIME type for SAML metadata documents, not an image format.
+- application/sarif+json (×1): not an answer: A MIME type for SARIF static-analysis results, not an image format.
+- application/sarif-external-properties+json (×1): not an answer: A MIME type for SARIF external properties, not an image format.
+- application/sbml+xml (×1): not an answer: A MIME type for SBML systems biology models, not an image format.
+- application/scaip+xml (×1): not an answer: A MIME type for SCAIP XML messages, not an image format.
+- application/scim+json (×1): not an answer: A MIME type for SCIM identity-management data, not an image format.
+- application/scitt-receipt+cose (×1): not an answer: A MIME type for SCITT transparency receipts, not an image format.
+- application/scitt-statement+cose (×1): not an answer: A MIME type for SCITT signed statements, not an image format.
+- application/scvp-cv-request (×1): not an answer: A MIME type for SCVP certificate-validation requests, not an image format.
+- application/scvp-cv-response (×1): not an answer: A MIME type for SCVP certificate-validation responses, not an image format.
+- application/scvp-vp-request (×1): not an answer: A MIME type for SCVP validation-policy requests, not an image format.
+- application/scvp-vp-response (×1): not an answer: A MIME type for SCVP validation-policy responses, not an image format.
+- application/sd-jwt (×1): not an answer: A MIME type for SD-JWT selective-disclosure tokens, not an image format.
+- application/sd-jwt+json (×1): not an answer: A MIME type for SD-JWT JSON data, not an image format.
+- application/sdf+json (×1): not an answer: A MIME type for Semantic Definition Format JSON, not an image format.
+- application/secevent+jwt (×1): not an answer: A MIME type for Security Event Token JWTs, not an image format.
+- application/senml+cbor (×1): not an answer: A MIME type for SenML sensor data in CBOR, not an image format.
+- application/senml+json (×1): not an answer: A MIME type for SenML sensor data in JSON, not an image format.
+- application/senml+xml (×1): not an answer: A MIME type for SenML sensor data in XML, not an image format.
+- application/senml-etch+cbor (×1): not an answer: A MIME type for SenML-ETCH hash-based data in CBOR, not an image format.
+- application/senml-etch+json (×1): not an answer: A MIME type for SenML-ETCH hash-based data in JSON, not an image format.
+- application/senml-exi (×1): not an answer: SenML EXI is a sensor-measurement data encoding, not an image format.
+- application/sensml+cbor (×1): not an answer: SensML CBOR is a sensor-data media type, not an image format.
+- application/sensml+json (×1): not an answer: SensML JSON is a sensor-data media type, not an image format.
+- application/sensml+xml (×1): not an answer: SensML XML is a sensor-data media type, not an image format.
+- application/sensml-exi (×1): not an answer: SensML EXI is a sensor-data encoding, not an image format.
+- application/sep+xml (×1): not an answer: SEP XML is a media type for sensor or security data, not an image format.
+- application/sep-exi (×1): not an answer: SEP EXI is a media type for an EXI-encoded document, not an image format.
+- application/session-info (×1): not an answer: Session-info is a session metadata media type, not an image format.
+- application/set-payment (×1): not an answer: SET payment is an electronic payment protocol message type, not an image format.
+- application/set-payment-initiation (×1): not an answer: SET payment initiation is a payment protocol message type, not an image format.
+- application/set-registration (×1): not an answer: SET registration is a payment protocol message type, not an image format.
+- application/set-registration-initiation (×1): not an answer: SET registration initiation is a payment protocol message type, not an image format.
+- application/sgml-open-catalog (×1): not an answer: SGML Open Catalog is a document catalog format, not an image format.
+- application/shf+xml (×1): not an answer: SHF XML is a media type for an XML-based document format, not an image format.
+- application/sieve (×1): not an answer: Sieve is an email filtering scripting language, not an image format.
+- application/simple-filter+xml (×1): not an answer: Simple-filter XML is a call-handling or filter media type, not an image format.
+- application/simple-message-summary (×1): not an answer: Simple message summary is a voicemail notification media type, not an image format.
+- application/simpleSymbolContainer (×1): not an answer: simpleSymbolContainer is a symbol-container media type, not an image format.
+- application/sipc (×1): not an answer: SIPC is a messaging or protocol media type, not an image format.
+- application/slate (×1): not an answer: Slate is a media type for a document or markup format, not an image format.
+- application/smil (×1): not an answer: SMIL is a multimedia presentation language, not an image format.
+- application/smil+xml (×1): not an answer: SMIL XML is a multimedia presentation language, not an image format.
+- application/smpte336m (×1): not an answer: SMPTE 336M is a standard for data structures in media transport, not an image format.
+- application/soap+fastinfoset (×1): not an answer: SOAP with Fast Infoset is a web-services messaging encoding, not an image format.
+- application/soap+xml (×1): not an answer: SOAP XML is a web-services messaging format, not an image format.
+- application/sparql-query (×1): not an answer: It is a MIME type for SPARQL queries, not an image file format.
+- application/sparql-results+xml (×1): not an answer: It is a MIME type for SPARQL XML query results, not an image file format.
+- application/spdx+json (×1): not an answer: It is a MIME type for SPDX software bill-of-materials documents, not an image file format.
+- application/spdx3+json (×1): not an answer: It is a MIME type for SPDX 3 software metadata documents, not an image file format.
+- application/spirits-event+xml (×1): not an answer: It is a MIME type for SPIRITS event XML, not an image file format.
+- application/srgs (×1): not an answer: It is a MIME type for speech recognition grammars, not an image file format.
+- application/srgs+xml (×1): not an answer: It is a MIME type for XML speech recognition grammars, not an image file format.
+- application/sru+xml (×1): not an answer: It is a MIME type for SRU search protocol XML, not an image file format.
+- application/sslkeylogfile (×1): not an answer: It is a MIME type for TLS key log files, not an image file format.
+- application/ssml+xml (×1): not an answer: It is a MIME type for SSML speech synthesis markup, not an image file format.
+- application/statuslist+cwt (×1): not an answer: It is a MIME type for CBOR Web Token status lists, not an image file format.
+- application/statuslist+jwt (×1): not an answer: It is a MIME type for JWT status lists, not an image file format.
+- application/stix+json (×1): not an answer: It is a MIME type for STIX threat intelligence JSON, not an image file format.
+- application/stratum (×1): not an answer: It is not an image file format; it is a MIME type associated with the Stratum mining protocol or similar, not image data.
+- application/suit-envelope+cose (×1): not an answer: It is a MIME type for SUIT firmware update manifests, not an image file format.
+- application/suit-report+cose (×1): not an answer: It is a MIME type for SUIT firmware update reports, not an image file format.
+- application/swid+cbor (×1): not an answer: It is a MIME type for SWID software identification tags, not an image file format.
+- application/swid+xml (×1): not an answer: It is a MIME type for XML SWID software identification tags, not an image file format.
+- application/syslog-msg (×1): not an answer: It is a MIME type for syslog messages, not an image file format.
+- application/tamp-apex-update (×1): not an answer: It is a MIME type for TAMP trust anchor updates, not an image file format.
+- application/tamp-apex-update-confirm (×1): not an answer: It is a MIME type for TAMP trust anchor update confirmations, not an image file format.
+- application/tamp-community-update (×1): not an answer: It is a MIME type for TAMP trust community updates, not an image file format.
+- application/tamp-community-update-confirm (×1): not an answer: It is a MIME type for TAMP trust community update confirmations, not an image file format.
+- application/tamp-error (×1): not an answer: It is a MIME type for TAMP error messages, not an image file format.
+- application/tamp-sequence-adjust (×1): not an answer: It is a MIME type for TAMP sequence adjustment messages, not an image file format.
+- application/tamp-sequence-adjust-confirm (×1): not an answer: A trust-anchor management protocol message type, not an image format.
+- application/tamp-status-query (×1): not an answer: A trust-anchor management protocol message type, not an image format.
+- application/tamp-status-response (×1): not an answer: A trust-anchor management protocol message type, not an image format.
+- application/tamp-update (×1): not an answer: A trust-anchor management protocol message type, not an image format.
+- application/tamp-update-confirm (×1): not an answer: A trust-anchor management protocol message type, not an image format.
+- application/taxii+json (×1): not an answer: A threat-intelligence exchange media type, not an image format.
+- application/td+json (×1): not an answer: A W3C Web of Things data format, not an image format.
+- application/teep+cbor (×1): not an answer: A trusted execution environment protocol media type, not an image format.
+- application/tei+xml (×1): not an answer: A Text Encoding Initiative XML text format, not an image format.
+- application/texinfo (×1): not an answer: A documentation markup format, not an image format.
+- application/thraud+xml (×1): not an answer: A non-image XML media type, not an image format.
+- application/timestamp-query (×1): not an answer: A timestamping protocol message type, not an image format.
+- application/timestamp-reply (×1): not an answer: A timestamping protocol message type, not an image format.
+- application/timestamped-data (×1): not an answer: A timestamped data container type, not an image format.
+- application/tlsrpt+gzip (×1): not an answer: A TLS reporting compressed data type, not an image format.
+- application/tlsrpt+json (×1): not an answer: A TLS reporting JSON data type, not an image format.
+- application/tm+json (×1): not an answer: A non-image JSON media type, not an image format.
+- application/tnauthlist (×1): not an answer: A telephone authorization list data type, not an image format.
+- application/toc+cbor (×1): not an answer: A CBOR-encoded non-image data type, not an image format.
+- application/token-introspection+jwt (×1): not an answer: An OAuth token introspection JWT type, not an image format.
+- application/toml (×1): not an answer: A configuration file format, not an image format.
+- application/trickle-ice-sdpfrag (×1): not an answer: A WebRTC signalling fragment type, not an image format.
+- application/trig (×1): not an answer: An RDF graph serialization format, not an image format.
+- application/trust-chain+json (×1): not an answer: A trust chain JSON data type, not an image format.
+- application/trust-mark+jwt (×1): not an answer: A trust mark JWT data type, not an image format.
+- application/trust-mark-delegation+jwt (×1): not an answer: Trust-mark delegation token, not an image format.
+- application/trust-mark-status-response+jwt (×1): not an answer: Trust-mark status response token, not an image format.
+- application/ttml+xml (×1): not an answer: TTML is a timed text (subtitle) markup format, not an image format.
+- application/tve-trigger (×1): not an answer: TV Engine trigger data, not an image format.
+- application/tzif (×1): not an answer: TZif is a timezone data format, not an image format.
+- application/tzif-leap (×1): not an answer: TZif leap-second variant of timezone data, not an image format.
+- application/uccs+cbor (×1): not an answer: CBOR-encoded CWT/UCCS security data, not an image format.
+- application/ujcs+json (×1): not an answer: JSON canonicalization data, not an image format.
+- application/ulpfec (×1): not an answer: Uneven level protection FEC for RTP, not an image format.
+- application/urc-grpsheet+xml (×1): not an answer: URC user-interface resource data, not an image format.
+- application/urc-ressheet+xml (×1): not an answer: URC user-interface resource data, not an image format.
+- application/urc-targetdesc+xml (×1): not an answer: URC target descriptor data, not an image format.
+- application/urc-uisocketdesc+xml (×1): not an answer: URC UI socket descriptor data, not an image format.
+- application/vc+cose (×1): not an answer: Verifiable credential signed with COSE, not an image format.
+- application/vc+jwt (×1): not an answer: Verifiable credential as JWT, not an image format.
+- application/vc+sd-jwt (×1): not an answer: Verifiable credential as SD-JWT, not an image format.
+- application/vcard+json (×1): not an answer: vCard contact data, not an image format.
+- application/vcard+xml (×1): not an answer: vCard contact data, not an image format.
+- application/vec+xml (×1): **to the Inbox** (judge unsure) as application/vec+xml (heisenbug): I do not recognise this as a named image format.
+- application/vec-package+gzip (×1): not an answer: Compressed package container, not an image format.
+- application/vec-package+zip (×1): not an answer: Zip package container, not an image format.
+- application/vemmi (×1): **to the Inbox** (judge unsure) as application/vemmi (heisenbug): VEMMI is a videotext/multimedia interface standard, and I cannot confirm it as an image format.
+- application/vnd.1000minds.decision-model+xml (×1): not an answer: Decision-model document, not an image format.
+- application/vnd.1ob (×1): **to the Inbox** (judge unsure) as application/vnd.1ob (heisenbug): I do not recognise this vendor format.
+- application/vnd.3M.Post-it-Notes (×1): not an answer: Application-specific Post-it Notes data, not a standard image format.
+- application/vnd.3gpp-prose+xml (×1): not an answer: A 3GPP ProSe XML media type for telecom data, not an image format.
+- application/vnd.3gpp-prose-pc3a+xml (×1): not an answer: A 3GPP ProSe XML media type for telecom data, not an image format.
+- application/vnd.3gpp-prose-pc3ach+xml (×1): not an answer: A 3GPP ProSe XML media type for telecom data, not an image format.
+- application/vnd.3gpp-prose-pc3ch+xml (×1): not an answer: A 3GPP ProSe XML media type for telecom data, not an image format.
+- application/vnd.3gpp-prose-pc8+xml (×1): not an answer: A 3GPP ProSe XML media type for telecom data, not an image format.
+- application/vnd.3gpp-v2x-local-service-information (×1): not an answer: A 3GPP V2X service information media type, not an image format.
+- application/vnd.3gpp.5gnas (×1): not an answer: A 3GPP media type for 5G NAS signalling, not an image format.
+- application/vnd.3gpp.5gsa2x (×1): not an answer: A 3GPP media type for 5G V2X signalling, not an image format.
+- application/vnd.3gpp.5gsa2x-local-service-information (×1): not an answer: A 3GPP media type for 5G V2X service information, not an image format.
+- application/vnd.3gpp.5gsv2x (×1): not an answer: A 3GPP media type for 5G V2X signalling, not an image format.
+- application/vnd.3gpp.5gsv2x-local-service-information (×1): not an answer: A 3GPP media type for 5G V2X service information, not an image format.
+- application/vnd.3gpp.GMOP+xml (×1): not an answer: A 3GPP XML media type for group management data, not an image format.
+- application/vnd.3gpp.SRVCC-info+xml (×1): not an answer: A 3GPP XML media type for voice call continuity data, not an image format.
+- application/vnd.3gpp.access-transfer-events+xml (×1): not an answer: A 3GPP XML media type for access transfer events, not an image format.
+- application/vnd.3gpp.bsf+xml (×1): not an answer: A 3GPP XML media type for bootstrapping function data, not an image format.
+- application/vnd.3gpp.crs+xml (×1): not an answer: A 3GPP XML media type for telecom data, not an image format.
+- application/vnd.3gpp.current-location-discovery+xml (×1): not an answer: A 3GPP XML media type for location discovery data, not an image format.
+- application/vnd.3gpp.gtpc (×1): not an answer: A 3GPP media type for GTP-C tunnelling signalling, not an image format.
+- application/vnd.3gpp.interworking-data (×1): not an answer: A 3GPP media type for network interworking data, not an image format.
+- application/vnd.3gpp.lpp (×1): not an answer: A 3GPP media type for LTE positioning protocol data, not an image format.
+- application/vnd.3gpp.mc-signalling-ear (×1): not an answer: A 3GPP media type for mission-critical signalling, not an image format.
+- application/vnd.3gpp.mcdata-affiliation-command+xml (×1): not an answer: A 3GPP XML media type for mission-critical data commands, not an image format.
+- application/vnd.3gpp.mcdata-info+xml (×1): not an answer: A 3GPP XML media type for mission-critical data info, not an image format.
+- application/vnd.3gpp.mcdata-msgstore-ctrl-request+xml (×1): not an answer: A 3GPP XML media type for mission-critical message store control, not an image format.
+- application/vnd.3gpp.mcdata-payload (×1): not an answer: A 3GPP media type for mission-critical data payloads, not an image format.
+- application/vnd.3gpp.mcdata-regroup+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical data XML document, not an image format.
+- application/vnd.3gpp.mcdata-service-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical data XML document, not an image format.
+- application/vnd.3gpp.mcdata-signalling (×1): not an answer: This is a 3GPP MIME type for mission-critical data signalling, not an image format.
+- application/vnd.3gpp.mcdata-ue-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical data XML document, not an image format.
+- application/vnd.3gpp.mcdata-user-profile+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical data XML document, not an image format.
+- application/vnd.3gpp.mcptt-affiliation-command+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-floor-request+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-location-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-mbms-usage-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-regroup+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-service-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-signed+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-ue-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-ue-init-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcptt-user-profile+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical push-to-talk XML document, not an image format.
+- application/vnd.3gpp.mcs-location-user-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical services XML document, not an image format.
+- application/vnd.3gpp.mcvideo-affiliation-command+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-affiliation-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-location-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-mbms-usage-info+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-regroup+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-service-config+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-transmission-request+xml (×1): not an answer: This is a 3GPP MIME type for a mission-critical video XML document, not an image format.
+- application/vnd.3gpp.mcvideo-ue-config+xml (×1): not an answer: MCVideo UE configuration XML document, not an image format.
+- application/vnd.3gpp.mcvideo-user-profile+xml (×1): not an answer: MCVideo user profile XML document, not an image format.
+- application/vnd.3gpp.mid-call+xml (×1): not an answer: Mid-call control XML document, not an image format.
+- application/vnd.3gpp.ngap (×1): not an answer: NGAP is a 5G signalling protocol, not an image format.
+- application/vnd.3gpp.pfcp (×1): not an answer: PFCP is a packet-core control protocol, not an image format.
+- application/vnd.3gpp.pic-bw-large (×1): **to the Inbox** as 3GPP EMS black-and-white picture (large) (heisenbug): Large monochrome bitmap picture type for EMS messaging defined in 3GPP TS 23.040.
+- application/vnd.3gpp.pic-bw-small (×1): **to the Inbox** as 3GPP EMS black-and-white picture (small) (heisenbug): Small monochrome bitmap picture type for EMS messaging defined in 3GPP TS 23.040.
+- application/vnd.3gpp.pic-bw-var (×1): **to the Inbox** as 3GPP EMS black-and-white picture (variable) (heisenbug): Variable-size monochrome bitmap picture type for EMS messaging defined in 3GPP TS 23.040.
+- application/vnd.3gpp.pinapp-info+xml (×1): not an answer: PIN application info XML document, not an image format.
+- application/vnd.3gpp.s1ap (×1): not an answer: S1AP is an LTE signalling protocol, not an image format.
+- application/vnd.3gpp.seal-app-comm-requirements-info+xml (×1): not an answer: SEAL application communication requirements XML, not an image format.
+- application/vnd.3gpp.seal-data-delivery-info+cbor (×1): not an answer: SEAL data delivery info CBOR document, not an image format.
+- application/vnd.3gpp.seal-data-delivery-info+xml (×1): not an answer: SEAL data delivery info XML document, not an image format.
+- application/vnd.3gpp.seal-group-doc+xml (×1): not an answer: SEAL group document XML, not an image format.
+- application/vnd.3gpp.seal-info+xml (×1): not an answer: SEAL info XML document, not an image format.
+- application/vnd.3gpp.seal-location-info+cbor (×1): not an answer: SEAL location info CBOR document, not an image format.
+- application/vnd.3gpp.seal-location-info+xml (×1): not an answer: SEAL location info XML document, not an image format.
+- application/vnd.3gpp.seal-mbms-usage-info+xml (×1): not an answer: SEAL MBMS usage info XML document, not an image format.
+- application/vnd.3gpp.seal-mbs-usage-info+xml (×1): not an answer: SEAL MBS usage info XML document, not an image format.
+- application/vnd.3gpp.seal-network-QoS-management-info+xml (×1): not an answer: SEAL network QoS management XML document, not an image format.
+- application/vnd.3gpp.seal-network-resource-info+cbor (×1): not an answer: SEAL network resource info CBOR document, not an image format.
+- application/vnd.3gpp.seal-store-forward-events-info+xml (×1): not an answer: SEAL store-and-forward events XML document, not an image format.
+- application/vnd.3gpp.seal-ue-config-info+xml (×1): not an answer: SEAL UE configuration XML document, not an image format.
+- application/vnd.3gpp.seal-unicast-info+xml (×1): not an answer: SEAL unicast info XML document, not an image format.
+- application/vnd.3gpp.seal-user-profile-info+xml (×1): not an answer: SEAL user profile info XML document, not an image format.
+- application/vnd.3gpp.sms (×1): not an answer: A 3GPP messaging MIME type for SMS, not an image format.
+- application/vnd.3gpp.sms+xml (×1): not an answer: A 3GPP XML SMS payload type, not an image format.
+- application/vnd.3gpp.srvcc-ext+xml (×1): not an answer: A 3GPP telephony signalling XML type, not an image format.
+- application/vnd.3gpp.state-and-event-info+xml (×1): not an answer: A 3GPP telephony state XML type, not an image format.
+- application/vnd.3gpp.ussd+xml (×1): not an answer: A 3GPP USSD XML type for mobile supplementary services, not an image format.
+- application/vnd.3gpp.v2x (×1): not an answer: A 3GPP vehicle-to-everything type, not an image format.
+- application/vnd.3gpp.vae-info+xml (×1): not an answer: A 3GPP XML type for vertical application enablers, not an image format.
+- application/vnd.3gpp2.bcmcsinfo+xml (×1): not an answer: A 3GPP2 broadcast XML type, not an image format.
+- application/vnd.3gpp2.sms (×1): not an answer: A 3GPP2 SMS type, not an image format.
+- application/vnd.3gpp2.tcap (×1): not an answer: A 3GPP2 TCAP signalling type, not an image format.
+- application/vnd.3lightssoftware.imagescal (×1): **to the Inbox** (judge unsure) as ImageScal (3LightsSoftware) (heisenbug): Plausibly a proprietary image-related format from 3Lights Software, but I cannot confirm it is a raster or vector image format.
+- application/vnd.BCG.TrustDeclaration (×1): not an answer: A trust declaration document type, not an image format.
+- application/vnd.FloGraphIt (×1): not an answer: A graph-tool document format, not a raster or vector image format.
+- application/vnd.HandHeld-Entertainment+xml (×1): not an answer: A media-library XML type for handheld entertainment devices, not an image format.
+- application/vnd.Kinar (×1): **to the Inbox** (judge unsure) as application/vnd.Kinar (heisenbug): I do not recognise this vendor type well enough to tell whether it is an image format.
+- application/vnd.MFER (×1): not an answer: The Medical Waveform Encoding Rules format for physiological data, not an image format.
+- application/vnd.Mobius.DAF (×1): not an answer: A Mobius Management Systems data or document format, not an image format.
+- application/vnd.Mobius.DIS (×1): not an answer: A Mobius Management Systems distribution or document format, not an image format.
+- application/vnd.Mobius.MBK (×1): not an answer: A Mobius Management Systems data format, not an image format.
+- application/vnd.Mobius.MQY (×1): not an answer: A Mobius Management Systems query or data format, not an image format.
+- application/vnd.Mobius.MSL (×1): not an answer: A Mobius Management Systems data format, not an image format.
+- application/vnd.Mobius.PLC (×1): not an answer: A Mobius Management Systems policy or data format, not an image format.
+- application/vnd.Mobius.TXF (×1): not an answer: A Mobius Management Systems text or print format, not an image format.
+- application/vnd.Quark.QuarkXPress (×1): not an answer: A desktop-publishing project format, not an image format.
+- application/vnd.R74n.sandboxels+json (×1): not an answer: A Sandboxels game save format, not an image format.
+- application/vnd.RenLearn.rlprint (×1): not an answer: Vendor MIME type for a print or document format, not an image format.
+- application/vnd.SimTech-MindMapper (×1): not an answer: Vendor MIME type for a mind-mapping application's files, not an image format.
+- application/vnd.abdalsecuritygroup.lockbox (×1): not an answer: Vendor MIME type for a security or encrypted-container format, not an image format.
+- application/vnd.accpac.simply.aso (×1): not an answer: Vendor MIME type for accounting-software data, not an image format.
+- application/vnd.accpac.simply.imp (×1): not an answer: Vendor MIME type for accounting-software import data, not an image format.
+- application/vnd.acm.addressxfer+json (×1): not an answer: Vendor JSON-based MIME type for address transfer data, not an image format.
+- application/vnd.acm.chatbot+json (×1): not an answer: Vendor JSON-based MIME type for chatbot data, not an image format.
+- application/vnd.acucobol (×1): not an answer: Vendor MIME type for AcuCOBOL-related data, not an image format.
+- application/vnd.acucorp (×1): not an answer: Vendor MIME type for AcuCorp software data, not an image format.
+- application/vnd.adobe.flash.movie (×1): not an answer: MIME type for Flash SWF animation files, not a still image format.
+- application/vnd.adobe.formscentral.fcdt (×1): not an answer: Vendor MIME type for Adobe FormsCentral form templates, not an image format.
+- application/vnd.adobe.fxp (×1): not an answer: Vendor MIME type for Adobe FXP project data, not an image format.
+- application/vnd.adobe.partial-upload (×1): not an answer: Vendor MIME type for partial upload markers, not an image format.
+- application/vnd.adobe.xdp+xml (×1): not an answer: XML-based MIME type for Adobe XFA form packages, not an image format.
+- application/vnd.aep+zip (×1): not an answer: Zip-based MIME type for Adobe After Effects project packages, not an image format.
+- application/vnd.aethel.package (×1): not an answer: Vendor MIME type for a package format, not an image format.
+- application/vnd.aether.imp (×1): not an answer: Vendor MIME type for import data, not an image format.
+- application/vnd.afpc.afplinedata (×1): not an answer: MIME type for IBM AFP line data, not an image file format.
+- application/vnd.afpc.afplinedata-pagedef (×1): not an answer: MIME type for IBM AFP page definitions, not an image file format.
+- application/vnd.afpc.cmoca-cmresource (×1): not an answer: MIME type for IBM AFP resource objects, not an image file format.
+- application/vnd.afpc.foca-charset (×1): not an answer: MIME type for IBM AFP character set resources, not an image file format.
+- application/vnd.afpc.foca-codedfont (×1): not an answer: MIME type for IBM AFP coded font resources, not an image file format.
+- application/vnd.afpc.foca-codepage (×1): not an answer: MIME type for IBM AFP code page resources, not an image file format.
+- application/vnd.afpc.modca (×1): not an answer: MIME type for IBM MO:DCA document objects, not an image file format.
+- application/vnd.afpc.modca-cmtable (×1): not an answer: MIME type for IBM MO:DCA conversion tables, not an image file format.
+- application/vnd.afpc.modca-formdef (×1): not an answer: MO:DCA form definition is a print-resource object, not an image file format.
+- application/vnd.afpc.modca-mediummap (×1): not an answer: MO:DCA medium map describes paper media, not an image format.
+- application/vnd.afpc.modca-objectcontainer (×1): not an answer: MO:DCA object container is a generic container, which the rules exclude.
+- application/vnd.afpc.modca-overlay (×1): not an answer: MO:DCA overlay is a reusable page-level resource, not an image format.
+- application/vnd.afpc.modca-pagesegment (×1): not an answer: MO:DCA page segment is a reusable page resource that can hold images, not an image format itself.
+- application/vnd.age (×1): not an answer: age is an encryption format, not an image format.
+- application/vnd.agentmug.agent+json (×1): not an answer: This is a JSON agent-data media type, not an image format.
+- application/vnd.agtp.identity+json (×1): not an answer: This is an identity-data JSON media type, not an image format.
+- application/vnd.agtp.identity+yaml (×1): not an answer: This is an identity-data YAML media type, not an image format.
+- application/vnd.ah-barcode (×1): not an answer: This is a barcode data type, not an image file format.
+- application/vnd.ahead.space (×1): not an answer: This is a Nero/Ahead disc-related media type, not an image format.
+- application/vnd.aia (×1): not an answer: This is an App Inventor asset type, not an image format.
+- application/vnd.airzip.filesecure.azf (×1): not an answer: This is an encrypted archive format, not an image format.
+- application/vnd.airzip.filesecure.azs (×1): not an answer: This is an encrypted secure-container format, not an image format.
+- application/vnd.amadeus+json (×1): not an answer: This is a JSON travel-data media type, not an image format.
+- application/vnd.amazon.mobi8-ebook (×1): not an answer: This is an e-book format, not an image format.
+- application/vnd.americandynamics.acc (×1): not an answer: This is a video-surveillance media type, not an image format.
+- application/vnd.amiga.ami (×1): not an answer: This is an Amiga application data type, not an image format.
+- application/vnd.amundsen.maze+xml (×1): not an answer: This is a hypermedia XML media type, not an image format.
+- application/vnd.android.ota (×1): not an answer: This is an Android over-the-air update package type, not an image format.
+- application/vnd.anki (×1): not an answer: This is a flashcard-deck format, not an image format.
+- application/vnd.anser-web-certificate-issue-initiation (×1): not an answer: This is a certificate-enrollment message type, not an image format.
+- application/vnd.antix.game-component (×1): not an answer: This is a game-component package type, not an image format.
+- application/vnd.apache.arrow.file (×1): not an answer: Arrow IPC is a columnar data format, not an image format.
+- application/vnd.apache.arrow.stream (×1): not an answer: Arrow IPC streaming is a columnar data format, not an image format.
+- application/vnd.apache.parquet (×1): not an answer: Parquet is a columnar data format, not an image format.
+- application/vnd.apache.thrift.binary (×1): not an answer: Thrift binary is a serialization protocol, not an image format.
+- application/vnd.apache.thrift.compact (×1): not an answer: Thrift compact is a serialization protocol, not an image format.
+- application/vnd.apache.thrift.json (×1): not an answer: Thrift JSON is a serialization protocol, not an image format.
+- application/vnd.apexlang (×1): **to the Inbox** (judge unsure) as application/vnd.apexlang (heisenbug): Unrecognised vendor MIME type; probably a language, not an image format.
+- application/vnd.api+json (×1): not an answer: JSON:API is a JSON-based API specification, not an image format.
+- application/vnd.aplextor.warrp+json (×1): **to the Inbox** (judge unsure) as application/vnd.aplextor.warrp+json (heisenbug): Unrecognised JSON-based vendor type; unlikely to be an image format.
+- application/vnd.apothekende.reservation+json (×1): not an answer: A pharmacy reservation data type, not an image format.
+- application/vnd.apple.installer+xml (×1): not an answer: Apple installer package descriptor, not an image format.
+- application/vnd.apple.keynote (×1): not an answer: Keynote is a presentation document format, not an image format.
+- application/vnd.apple.mpegurl (×1): not an answer: HLS playlist format for streaming video, not an image format.
+- application/vnd.apple.numbers (×1): not an answer: Numbers is a spreadsheet document format, not an image format.
+- application/vnd.apple.pages (×1): not an answer: Pages is a word-processing document format, not an image format.
+- application/vnd.apple.steering-list (×1): **to the Inbox** (judge unsure) as application/vnd.apple.steering-list (heisenbug): Unrecognised Apple MIME type; unlikely to be an image format.
+- application/vnd.arastra.swi (×1): **to the Inbox** (judge unsure) as application/vnd.arastra.swi (heisenbug): Unrecognised vendor type; probably a software image, not an image format.
+- application/vnd.aristanetworks.swi (×1): not an answer: Arista switch software image, not an image format in this sense.
+- application/vnd.artisan+json (×1): **to the Inbox** (judge unsure) as application/vnd.artisan+json (heisenbug): Unrecognised JSON-based vendor type; unlikely to be an image format.
+- application/vnd.artsquare (×1): **to the Inbox** (judge unsure) as application/vnd.artsquare (heisenbug): Unrecognised vendor type; I cannot place it as an image format.
+- application/vnd.as207960.vas.config+jer (×1): not an answer: A VAS configuration encoding, not an image format.
+- application/vnd.as207960.vas.config+uper (×1): not an answer: A VAS configuration encoding, not an image format.
+- application/vnd.as207960.vas.tap+jer (×1): not an answer: A VAS TAP encoding, not an image format.
+- application/vnd.as207960.vas.tap+uper (×1): not an answer: A VAS TAP encoding, not an image format.
+- application/vnd.astraea-software.iota (×1): **to the Inbox** (judge unsure) as application/vnd.astraea-software.iota (heisenbug): Unrecognised vendor type; I cannot place it as an image format.
+- application/vnd.audiograph (×1): **to the Inbox** (judge unsure) as application/vnd.audiograph (heisenbug): Unrecognised vendor type, probably audio-related rather than an image format.
+- application/vnd.aumtrix.aum (×1): **to the Inbox** (judge unsure) as application/vnd.aumtrix.aum (heisenbug): Unrecognised vendor type; I cannot place it as an image format.
+- application/vnd.autopackage (×1): not an answer: Autopackage is a Linux software packaging format, not an image format.
+- application/vnd.avalon+json (×1): not an answer: This is a JSON-based media type for a non-image document or data format.
+- application/vnd.avistar+xml (×1): not an answer: Avistar is a unified-communications product, not an image format.
+- application/vnd.balsamiq.bmml+xml (×1): not an answer: BMML is Balsamiq Mockups' wireframe markup, not an image format.
+- application/vnd.balsamiq.bmpr (×1): not an answer: BMPR is a Balsamiq Mockups project file, not an image format.
+- application/vnd.banana-accounting (×1): not an answer: Banana Accounting is accounting software, not an image format.
+- application/vnd.bbf.usp.error (×1): not an answer: Broadband Forum User Services Platform message type, not an image format.
+- application/vnd.bbf.usp.msg (×1): not an answer: Broadband Forum User Services Platform message type, not an image format.
+- application/vnd.bbf.usp.msg+json (×1): not an answer: Broadband Forum User Services Platform JSON message type, not an image format.
+- application/vnd.bekitzur-stech+json (×1): **to the Inbox** (judge unsure) as application/vnd.bekitzur-stech+json (heisenbug): I do not recognise this vendor media type and cannot place it as an image format.
+- application/vnd.belightsoft.lhzd+zip (×1): **to the Inbox** (judge unsure) as application/vnd.belightsoft.lhzd+zip (heisenbug): A zip-based vendor package that is likely an application document, which would count as a generic archive, so I cannot confirm it is an image format.
+- application/vnd.belightsoft.lhzl+zip (×1): **to the Inbox** (judge unsure) as application/vnd.belightsoft.lhzl+zip (heisenbug): A zip-based vendor package that is likely an application document, which would count as a generic archive, so I cannot confirm it is an image format.
+- application/vnd.bint.med-content (×1): not an answer: Bint medical content format, not an image format.
+- application/vnd.biopax.rdf+xml (×1): not an answer: BioPAX is a biological pathway data format, not an image format.
+- application/vnd.blink-idb-value-wrapper (×1): not an answer: A Blink browser-engine IndexedDB internal wrapper, not an image format.
+- application/vnd.blockfact.facts (×1): not an answer: A vendor fact-data format, not an image format.
+- application/vnd.blueice.multipass (×1): not an answer: Blueice MultiPass is a licensing or archive format, not an image format.
+- application/vnd.bluetooth.ep.oob (×1): not an answer: Bluetooth out-of-band pairing data, not an image format.
+- application/vnd.bluetooth.le.oob (×1): not an answer: Bluetooth LE out-of-band pairing data, not an image format.
+- application/vnd.bmi (×1): not an answer: A vendor media type for a non-image data format.
+- application/vnd.bpf (×1): not an answer: A binary packet or program format, not an image format.
+- application/vnd.bpf3 (×1): not an answer: A binary packet or program format, not an image format.
+- application/vnd.businessobjects (×1): not an answer: SAP BusinessObjects report format, not an image format.
+- application/vnd.byu.uapi+json (×1): not an answer: BYU UAPI is a JSON API data format, not an image format.
+- application/vnd.bzip3 (×1): not an answer: bzip3 is a compression format for generic archives, which are excluded.
+- application/vnd.c3voc.schedule+json (×1): not an answer: Conference schedule data format, not an image format.
+- application/vnd.c3voc.schedule+xml (×1): not an answer: Conference schedule data format, not an image format.
+- application/vnd.cab-jscript (×1): not an answer: Script-related MIME type, not an image format.
+- application/vnd.canon-cpdl (×1): not an answer: Canon printer page description language, not an image format.
+- application/vnd.canon-lips (×1): not an answer: Canon printer language, not an image format.
+- application/vnd.capasystems-pg+json (×1): not an answer: Capa Systems JSON data format, not an image format.
+- application/vnd.cel (×1): **to the Inbox** (judge unsure) as application/vnd.cel (leak): Cannot confirm this as a named image format from memory, so it goes to review.
+- application/vnd.cendio.thinlinc.clientconf (×1): not an answer: ThinLinc client configuration file, not an image format.
+- application/vnd.century-systems.tcp_stream (×1): not an answer: Century Systems TCP stream type, not an image format.
+- application/vnd.chemdraw+xml (×1): not an answer: ChemDraw chemical structure XML, not an image format.
+- application/vnd.chess-pgn (×1): not an answer: Chess game notation, not an image format.
+- application/vnd.chipnuts.karaoke-mmd (×1): not an answer: Karaoke music file format, not an image format.
+- application/vnd.ciedi (×1): **to the Inbox** (judge unsure) as application/vnd.ciedi (heisenbug): Cannot confirm this as a named image format from memory, so it goes to review.
+- application/vnd.cinderella (×1): not an answer: Cinderella is dynamic geometry software, not an image format.
+- application/vnd.cirpack.isdn-ext (×1): not an answer: Telephony ISDN extension type, not an image format.
+- application/vnd.citationstyles.style+xml (×1): not an answer: Citation style XML, not an image format.
+- application/vnd.claymore (×1): not an answer: Not an image format.
+- application/vnd.cloanto.rp9 (×1): **to the Inbox** (judge unsure) as application/vnd.cloanto.rp9 (heisenbug): Likely a Cloanto Amiga packaging format rather than an image, but not certain enough to decide.
+- application/vnd.clonk.c4group (×1): not an answer: Clonk game group archive, not an image format.
+- application/vnd.cluetrust.cartomobile-config (×1): not an answer: Cartomobile configuration file, not an image format.
+- application/vnd.cluetrust.cartomobile-config-pkg (×1): not an answer: Cartomobile configuration package, not an image format.
+- application/vnd.cmmf-configuration-information+json (×1): not an answer: Configuration JSON data, not an image format.
+- application/vnd.cmmf-efd+xml (×1): not an answer: XML data format, not an image format.
+- application/vnd.cmmf-encoder-configuration+json (×1): not an answer: Encoder configuration JSON, not an image format.
+- application/vnd.cncf.helm.chart.content.v1.tar+gzip (×1): not an answer: Helm chart tarball archive, not an image format.
+- application/vnd.cncf.helm.chart.provenance.v1.prov (×1): not an answer: Helm chart provenance signature file type, not an image format.
+- application/vnd.cncf.helm.config.v1+json (×1): not an answer: Helm chart config JSON media type, not an image format.
+- application/vnd.codynamicslab.latch (×1): **to the Inbox** (judge unsure) as application/vnd.codynamicslab.latch (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.codynamicslab.latchdoc (×1): **to the Inbox** (judge unsure) as application/vnd.codynamicslab.latchdoc (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.coffeescript (×1): not an answer: CoffeeScript source media type, a programming language, not an image format.
+- application/vnd.colabox.fppd+json (×1): **to the Inbox** (judge unsure) as application/vnd.colabox.fppd+json (heisenbug): Vendor JSON type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.collabio.xodocuments.document (×1): not an answer: Office document type, not an image format.
+- application/vnd.collabio.xodocuments.document-template (×1): not an answer: Office document template type, not an image format.
+- application/vnd.collabio.xodocuments.presentation (×1): not an answer: Office presentation type, not an image format.
+- application/vnd.collabio.xodocuments.presentation-template (×1): not an answer: Office presentation template type, not an image format.
+- application/vnd.collabio.xodocuments.spreadsheet (×1): not an answer: Office spreadsheet type, not an image format.
+- application/vnd.collabio.xodocuments.spreadsheet-template (×1): not an answer: Office spreadsheet template type, not an image format.
+- application/vnd.collection+json (×1): not an answer: Collection+JSON hypermedia data format, not an image format.
+- application/vnd.collection.doc+json (×1): not an answer: Collection+JSON document variant, not an image format.
+- application/vnd.collection.next+json (×1): not an answer: Collection+JSON pagination variant, not an image format.
+- application/vnd.comicbook+zip (×1): not an answer: Comic book ZIP archive, a generic archive container rather than an image format.
+- application/vnd.comicbook-rar (×1): not an answer: Comic book RAR archive, a generic archive container rather than an image format.
+- application/vnd.commerce-battelle (×1): **to the Inbox** (judge unsure) as application/vnd.commerce-battelle (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.commonspace (×1): **to the Inbox** (judge unsure) as application/vnd.commonspace (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.contact.cmsg (×1): **to the Inbox** (judge unsure) as application/vnd.contact.cmsg (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.coreos.ignition+json (×1): not an answer: CoreOS Ignition configuration JSON type, not an image format.
+- application/vnd.cosmocaller (×1): **to the Inbox** (judge unsure) as application/vnd.cosmocaller (heisenbug): Vendor type I don't recognise; cannot confirm whether it is an image format.
+- application/vnd.crick.clicker (×1): not an answer: Crick Software Clicker document type, not an image format.
+- application/vnd.crick.clicker.keyboard (×1): not an answer: Crick Software Clicker keyboard type, not an image format.
+- application/vnd.crick.clicker.palette (×1): not an answer: Crick Software Clicker palette type, not an image format.
+- application/vnd.crick.clicker.template (×1): not an answer: Clicker template is a Crick Software classroom-content format, not an image format.
+- application/vnd.crick.clicker.wordbank (×1): not an answer: Clicker wordbank is a Crick Software word-list format, not an image format.
+- application/vnd.criticaltools.wbs+xml (×1): not an answer: WBS is a work breakdown structure project-data format, not an image format.
+- application/vnd.cryptii.pipe+json (×1): not an answer: Cryptii pipe is a cryptography-tool data format, not an image format.
+- application/vnd.crypto-shade-file (×1): not an answer: Crypto-Shade is an encrypted-file container, not an image format.
+- application/vnd.cryptomator.encrypted (×1): not an answer: Cryptomator encrypted files are vault data, not an image format.
+- application/vnd.cryptomator.vault (×1): not an answer: Cryptomator vault is an encrypted-storage format, not an image format.
+- application/vnd.ctc-posml (×1): not an answer: POSML is a point-of-sale markup format, not an image format.
+- application/vnd.ctct.ws+xml (×1): not an answer: Constant Contact web-service XML, not an image format.
+- application/vnd.cups-pdf (×1): not an answer: CUPS-PDF is a printing-pipeline PDF output type, not an image format.
+- application/vnd.cups-postscript (×1): not an answer: CUPS PostScript is a printing data stream, not an image format.
+- application/vnd.cups-ppd (×1): not an answer: PPD is a printer description file, not an image format.
+- application/vnd.cups-raster (×1): not an answer: CUPS Raster is a printer page-raster stream, not an image file format.
+- application/vnd.cups-raw (×1): not an answer: CUPS raw is a pass-through printing data type, not an image format.
+- application/vnd.curl (×1): not an answer: Curl's vendor MIME type is for executable content, not an image format.
+- application/vnd.cxtf (×1): **to the Inbox** (judge unsure) as application/vnd.cxtf (heisenbug): Unfamiliar name; no image format I can identify.
+- application/vnd.cxzip (×1): **to the Inbox** (judge unsure) as application/vnd.cxzip (heisenbug): Unfamiliar name; appears to be a zip-style archive, not an image.
+- application/vnd.cyan.dean.root+xml (×1): **to the Inbox** (judge unsure) as application/vnd.cyan.dean.root+xml (heisenbug): Unfamiliar name; no image format I can identify.
+- application/vnd.cybank (×1): not an answer: Cybank is a banking-related vendor type, not an image format.
+- application/vnd.cyclonedx+json (×1): not an answer: CycloneDX is a software bill-of-materials format, not an image format.
+- application/vnd.cyclonedx+xml (×1): not an answer: CycloneDX is a software bill-of-materials format, not an image format.
+- application/vnd.d2l.coursepackage1p0+zip (×1): not an answer: D2L course package is a zipped learning-content archive, not an image format.
+- application/vnd.d3m-dataset (×1): not an answer: D3M dataset is a machine-learning data format, not an image format.
+- application/vnd.d3m-problem (×1): not an answer: D3M problem is a machine-learning task format, not an image format.
+- application/vnd.dai (×1): not an answer: Truncated, not a named image format.
+- application/vnd.dart (×1): not an answer: Dart is a programming language, not an image format.
+- application/vnd.data-vision.rdz (×1): **to the Inbox** (judge unsure) as application/vnd.data-vision.rdz (heisenbug): RDZ appears to be a Data Vision archive or data container, not an image format, but I cannot confirm it.
+- application/vnd.datalog (×1): not an answer: Datalog is a logic programming language, not an image format.
+- application/vnd.datapackage+json (×1): not an answer: Frictionless Data Package is a JSON metadata format for datasets, not an image format.
+- application/vnd.dataresource+json (×1): not an answer: Frictionless Data Resource is a JSON metadata format for datasets, not an image format.
+- application/vnd.dbf (×1): not an answer: DBF is the dBase database table format, not an image format.
+- application/vnd.dcmp+xml (×1): **to the Inbox** (judge unsure) as application/vnd.dcmp+xml (heisenbug): I do not recognise this XML type, so I cannot confirm whether it is an image format.
+- application/vnd.debian.binary-package (×1): not an answer: This is the Debian .deb package format, not an image format.
+- application/vnd.dece.data (×1): not an answer: DECE (UltraViolet) generic data container, not an image format.
+- application/vnd.dece.ttml+xml (×1): not an answer: DECE TTML is a subtitle and timed-text format, not an image format.
+- application/vnd.dece.unspecified (×1): not an answer: A generic unspecified DECE type, not an image format.
+- application/vnd.dece.zip (×1): not an answer: A DECE zip-based archive, which is a generic archive and excluded.
+- application/vnd.deckyard.deck (×1): **to the Inbox** (judge unsure) as application/vnd.deckyard.deck (heisenbug): I do not recognise this type, so I cannot confirm whether it is an image format.
+- application/vnd.denovo.fcselayout-link (×1): **to the Inbox** (judge unsure) as application/vnd.denovo.fcselayout-link (heisenbug): I do not recognise this type, so I cannot confirm whether it is an image format.
+- application/vnd.desmume.movie (×1): not an answer: DeSmuME movie files record Nintendo DS input, not images.
+- application/vnd.deut+json (×1): **to the Inbox** (judge unsure) as application/vnd.deut+json (heisenbug): I do not recognise this JSON type, so I cannot confirm whether it is an image format.
+- application/vnd.dgl (×1): **to the Inbox** (judge unsure) as application/vnd.dgl (heisenbug): I do not recognise this type, so I cannot confirm whether it is an image format.
+- application/vnd.digitalstack.document+zip (×1): not an answer: A zip-packaged document container, which is a generic archive and excluded.
+- application/vnd.dir-bi.plate-dl-nosuffix (×1): **to the Inbox** (judge unsure) as application/vnd.dir-bi.plate-dl-nosuffix (heisenbug): I do not recognise this type, so I cannot confirm whether it is an image format.
+- application/vnd.dm.delegation+xml (×1): **to the Inbox** (judge unsure) as application/vnd.dm.delegation+xml (heisenbug): I do not recognise this XML type, so I cannot confirm whether it is an image format.
+- application/vnd.dna (×1): not an answer: The DNA type is for DNA sequence data, not an image format.
+- application/vnd.document+json (×1): not an answer: A generic JSON document type, not an image format.
+- application/vnd.dolby.mobile.1 (×1): not an answer: Dolby Mobile is an audio-related type, not an image format.
+- application/vnd.dolby.mobile.2 (×1): not an answer: Dolby Mobile is an audio-related type, not an image format.
+- application/vnd.doremir.scorecloud-binary-document (×1): **to the Inbox** (judge unsure) as application/vnd.doremir.scorecloud-binary-document (heisenbug): I do not recognise this type, so I cannot confirm whether it is an image format.
+- application/vnd.dpgraph (×1): not an answer: A vendor MIME type for DPGraph data or plotting files, not an image format.
+- application/vnd.drawoble.drawing+zip (×1): **to the Inbox** (judge unsure) as application/vnd.drawoble.drawing+zip (race): Unfamiliar vendor drawing type; it could be an obscure zipped vector format, so it goes to review.
+- application/vnd.dreamfactory (×1): not an answer: A vendor MIME type for the DreamFactory API platform, not an image format.
+- application/vnd.drive+json (×1): not an answer: A JSON metadata type for drive or cloud-storage data, not an image format.
+- application/vnd.dtg.local (×1): not an answer: A DVB Terminal Group application type for broadcast local apps, not an image format.
+- application/vnd.dtg.local.flash (×1): not an answer: A DVB broadcast local-application type for Flash content, not an image format.
+- application/vnd.dtg.local.html (×1): not an answer: A DVB broadcast local-application type for HTML content, not an image format.
+- application/vnd.dvb.ait (×1): not an answer: The DVB Application Information Table type for broadcast signalling, not an image format.
+- application/vnd.dvb.dash-playlist+xml (×1): not an answer: A DVB DASH streaming playlist type, not an image format.
+- application/vnd.dvb.dvbisl+xml (×1): not an answer: A DVB Independent Service List XML type, not an image format.
+- application/vnd.dvb.dvbj (×1): not an answer: A DVB-J Java application type for broadcast, not an image format.
+- application/vnd.dvb.esgcontainer (×1): not an answer: A DVB Electronic Service Guide container type, not an image format.
+- application/vnd.dvb.ipdcdftnotifaccess (×1): not an answer: A DVB IPDC notification access type, not an image format.
+- application/vnd.dvb.ipdcesgaccess (×1): not an answer: A DVB IPDC Electronic Service Guide access type, not an image format.
+- application/vnd.dvb.ipdcesgaccess2 (×1): not an answer: A DVB IPDC Electronic Service Guide access type, not an image format.
+- application/vnd.dvb.ipdcesgpdd (×1): not an answer: A DVB IPDC Electronic Service Guide type for provisioning data, not an image format.
+- application/vnd.dvb.ipdcroaming (×1): not an answer: A DVB IPDC roaming type for broadcast services, not an image format.
+- application/vnd.dvb.iptv.alfec-base (×1): not an answer: A DVB IPTV application-layer FEC base type, not an image format.
+- application/vnd.dvb.iptv.alfec-enhancement (×1): not an answer: A DVB IPTV application-layer FEC enhancement type, not an image format.
+- application/vnd.dvb.notif-aggregate-root+xml (×1): not an answer: A DVB notification XML type, not an image format.
+- application/vnd.dvb.notif-container+xml (×1): not an answer: A DVB notification container XML type, not an image format.
+- application/vnd.dvb.notif-generic+xml (×1): not an answer: A DVB generic notification XML type, not an image format.
+- application/vnd.dvb.notif-ia-msglist+xml (×1): not an answer: A DVB notification message-list XML type, not an image format.
+- application/vnd.dvb.notif-ia-registration-request+xml (×1): not an answer: A DVB notification registration-request XML type, not an image format.
+- application/vnd.dvb.notif-ia-registration-response+xml (×1): not an answer: A DVB notification registration-response XML type, not an image format.
+- application/vnd.dvb.notif-init+xml (×1): not an answer: DVB notification initialisation XML, not an image format.
+- application/vnd.dvb.pfr (×1): not an answer: DVB Portable Font Resource, a font format, not an image format.
+- application/vnd.dvb.service (×1): not an answer: DVB service information for broadcast, not an image format.
+- application/vnd.dxr (×1): not an answer: Macromedia Director movie file, not an image format.
+- application/vnd.dynageo (×1): not an answer: DynaGeo geometry construction file, not an image format.
+- application/vnd.dzr (×1): **to the Inbox** (judge unsure) as application/vnd.dzr (heisenbug): I don't recognise this as a named image format, so it goes to review.
+- application/vnd.easykaraoke.cdgdownload (×1): **to the Inbox** (judge unsure) as CD+G (race): CD+G/CDG is a low-resolution tile graphics format for karaoke, borderline as an image file format.
+- application/vnd.ecdis-update (×1): not an answer: ECDIS electronic chart update data, not an image format.
+- application/vnd.ecip.rlp (×1): **to the Inbox** (judge unsure) as application/vnd.ecip.rlp (heisenbug): I don't recognise this name, so it goes to review.
+- application/vnd.eclipse.ditto+json (×1): not an answer: Eclipse Ditto IoT digital twin JSON, not an image format.
+- application/vnd.ecowin.chart (×1): not an answer: EcoWin financial chart definition, not an image format.
+- application/vnd.ecowin.filerequest (×1): not an answer: EcoWin financial data file request, not an image format.
+- application/vnd.ecowin.fileupdate (×1): not an answer: EcoWin financial data file update, not an image format.
+- application/vnd.ecowin.series (×1): not an answer: EcoWin financial time-series data, not an image format.
+- application/vnd.ecowin.seriesrequest (×1): not an answer: EcoWin financial series request, not an image format.
+- application/vnd.ecowin.seriesupdate (×1): not an answer: EcoWin financial series update, not an image format.
+- application/vnd.edulith.edux+json (×1): **to the Inbox** (judge unsure) as application/vnd.edulith.edux+json (heisenbug): I don't recognise this name, so it goes to review.
+- application/vnd.efi.img (×1): **to the Inbox** (judge unsure) as application/vnd.efi.img (heisenbug): Possibly an EFI printer image format, but I'm not certain, so it goes to review.
+- application/vnd.efi.iso (×1): not an answer: ISO disc image is a container or archive, which is excluded.
+- application/vnd.eln+zip (×1): not an answer: Electronic lab notebook ZIP archive, not an image format.
+- application/vnd.emclient.accessrequest+xml (×1): not an answer: eM Client access request XML, not an image format.
+- application/vnd.emilia.authorization-evidence-challenge+json (×1): not an answer: Authorization challenge JSON, not an image format.
+- application/vnd.emirian.blueprint (×1): **to the Inbox** (judge unsure) as application/vnd.emirian.blueprint (heisenbug): I don't recognise this as an image format, so it goes to review.
+- application/vnd.enliven (×1): **to the Inbox** (judge unsure) as application/vnd.enliven (heisenbug): I don't recognise this name, so it goes to review.
+- application/vnd.enphase.envoy (×1): not an answer: Enphase solar-gateway data, not an image format.
+- application/vnd.eprints.data+xml (×1): not an answer: A vendor MIME type for EPrints repository data XML, not an image format.
+- application/vnd.epson.esf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.esf (heisenbug): An Epson vendor MIME type whose purpose I cannot confirm, so it is not clearly an image format.
+- application/vnd.epson.msf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.msf (heisenbug): An Epson vendor MIME type whose purpose I cannot confirm, so it is not clearly an image format.
+- application/vnd.epson.quickanime (×1): **to the Inbox** (judge unsure) as application/vnd.epson.quickanime (heisenbug): Unconfirmed Epson type; the name suggests animation or video, which would be out anyway.
+- application/vnd.epson.salt (×1): **to the Inbox** (judge unsure) as application/vnd.epson.salt (heisenbug): An Epson vendor MIME type whose purpose I cannot confirm, so it is not clearly an image format.
+- application/vnd.epson.ssf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.ssf (heisenbug): An Epson vendor MIME type whose purpose I cannot confirm, so it is not clearly an image format.
+- application/vnd.ericsson.quickcall (×1): not an answer: An Ericsson vendor MIME type for telephony, not an image format.
+- application/vnd.erofs (×1): not an answer: EROFS is a read-only Linux filesystem, not an image file format.
+- application/vnd.espass-espass+zip (×1): not an answer: A zip-based generic archive container, which is out.
+- application/vnd.eszigno3+xml (×1): not an answer: The eSzigno3 XML signed-document format, not an image format.
+- application/vnd.etsi.aoc+xml (×1): not an answer: An ETSI telecom XML type for advice of charge, not an image format.
+- application/vnd.etsi.asic-e+zip (×1): not an answer: An ETSI signature container built on zip, which is out.
+- application/vnd.etsi.asic-s+zip (×1): not an answer: An ETSI signature container built on zip, which is out.
+- application/vnd.etsi.cug+xml (×1): not an answer: An ETSI telecom XML type for closed user groups, not an image format.
+- application/vnd.etsi.iptvcommand+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvdiscovery+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvprofile+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvsad-bc+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvsad-cod+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvsad-npvr+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvservice+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvsync+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.iptvueprofile+xml (×1): not an answer: An ETSI IPTV XML type, not an image format.
+- application/vnd.etsi.mcid+xml (×1): not an answer: An ETSI XML type for media content identifiers, not an image format.
+- application/vnd.etsi.mheg5 (×1): not an answer: The MHEG-5 interactive television format, not an image format.
+- application/vnd.etsi.overload-control-policy-dataset+xml (×1): not an answer: Telecom XML policy dataset type, not an image format.
+- application/vnd.etsi.pstn+xml (×1): not an answer: Telephony XML type, not an image format.
+- application/vnd.etsi.sci+xml (×1): not an answer: Telecom XML type, not an image format.
+- application/vnd.etsi.simservs+xml (×1): not an answer: Telecom service-settings XML type, not an image format.
+- application/vnd.etsi.timestamp-token (×1): not an answer: Cryptographic timestamp token type, not an image format.
+- application/vnd.etsi.tsl+xml (×1): not an answer: Trust-service list XML type, not an image format.
+- application/vnd.etsi.tsl.der (×1): not an answer: Trust-service list DER type, not an image format.
+- application/vnd.eu.kasparian.car+json (×1): not an answer: Vendor JSON data type with no image purpose.
+- application/vnd.eudora.data (×1): not an answer: Eudora mail data type, not an image format.
+- application/vnd.evdelion.utlagg+json (×1): not an answer: Vendor JSON data type with no image purpose.
+- application/vnd.evolv.ecig.profile (×1): not an answer: E-cigarette device profile type, not an image format.
+- application/vnd.evolv.ecig.settings (×1): not an answer: E-cigarette device settings type, not an image format.
+- application/vnd.evolv.ecig.theme (×1): not an answer: E-cigarette device theme type, not an image format.
+- application/vnd.excelano.slipcase+zip (×1): not an answer: Zip-based generic archive, which is out of scope.
+- application/vnd.exstream-empower+zip (×1): not an answer: Zip-based generic archive, which is out of scope.
+- application/vnd.exstream-package (×1): not an answer: Document package type, not an image format.
+- application/vnd.ezpix-album (×1): **to the Inbox** (judge unsure) as EZPix Album (race): Likely the EZPix slideshow album container for photos, which may fall outside the image-format scope; unsure.
+- application/vnd.ezpix-package (×1): **to the Inbox** (judge unsure) as EZPix Package (race): Likely the EZPix packaged photo container, which may fall outside the image-format scope; unsure.
+- application/vnd.f-secure.mobile (×1): not an answer: Security software data type, not an image format.
+- application/vnd.fabylon.book (×1): not an answer: Book or document type, not an image format.
+- application/vnd.faf+yaml (×1): not an answer: YAML-based vendor data type, not an image format.
+- application/vnd.fafa+yaml (×1): not an answer: YAML-based vendor data type, not an image format.
+- application/vnd.fafm+yaml (×1): not an answer: YAML-based vendor data type, not an image format.
+- application/vnd.familysearch.gedcom+zip (×1): not an answer: Zip-based genealogy archive, which is out of scope.
+- application/vnd.fastcopy-disk-image (×1): not an answer: Disk image for the FastCopy tool, not a picture format.
+- application/vnd.fdsn.mseed (×1): not an answer: Mini-SEED is a seismic waveform data format, not an image format.
+- application/vnd.fdsn.seed (×1): not an answer: SEED is a seismological data exchange format, not an image format.
+- application/vnd.fdsn.stationxml+xml (×1): not an answer: StationXML is a seismic station metadata format, not an image format.
+- application/vnd.ffsns (×1): **to the Inbox** (judge unsure) as application/vnd.ffsns (heisenbug): I do not recognise this format name as an image format.
+- application/vnd.fgb (×1): not an answer: FlatGeobuf is a vector geospatial data format, not an image format.
+- application/vnd.ficlab.flb+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ficlab.flb+zip (heisenbug): I do not recognise this format name well enough to classify it.
+- application/vnd.fiduswriter+zip (×1): not an answer: Fidus Writer documents are word-processing archives, not image formats.
+- application/vnd.fiduswriter.book+zip (×1): not an answer: Fidus Writer book files are document archives, not image formats.
+- application/vnd.fiduswriter.template+zip (×1): not an answer: Fidus Writer templates are document archives, not image formats.
+- application/vnd.filmit.zfc (×1): **to the Inbox** (judge unsure) as application/vnd.filmit.zfc (heisenbug): I do not recognise this format name well enough to classify it.
+- application/vnd.fints (×1): not an answer: FinTS is a banking communication protocol format, not an image format.
+- application/vnd.firemonkeys.cloudcell (×1): not an answer: This is a FireMonkeys (Embarcadero) data type, not an image format.
+- application/vnd.fluxtime.clip (×1): **to the Inbox** (judge unsure) as application/vnd.fluxtime.clip (heisenbug): I do not recognise this format name well enough to classify it.
+- application/vnd.font-fontforge-sfd (×1): not an answer: FontForge SFD is a font source file format, not an image format.
+- application/vnd.foritech.container (×1): **to the Inbox** (judge unsure) as application/vnd.foritech.container (heisenbug): I do not recognise this format name well enough to classify it.
+- application/vnd.framemaker (×1): not an answer: FrameMaker is Adobe's document publishing format, not an image format.
+- application/vnd.freelog.comic (×1): not an answer: Freelog comic files are comic book archives, a container rather than an image format.
+- application/vnd.frogans.fnc (×1): **to the Inbox** (judge unsure) as application/vnd.frogans.fnc (heisenbug): I recognise the Frogans family but cannot confirm this file type's role.
+- application/vnd.frogans.ltf (×1): **to the Inbox** (judge unsure) as application/vnd.frogans.ltf (heisenbug): I recognise the Frogans family but cannot confirm this file type's role.
+- application/vnd.fsc.weblaunch (×1): not an answer: This is a web application launch descriptor, not an image format.
+- application/vnd.fujifilm.fb.docuworks (×1): not an answer: DocuWorks is a document format, not an image format.
+- application/vnd.fujifilm.fb.docuworks.binder (×1): not an answer: DocuWorks Binder is a document container, not an image format.
+- application/vnd.fujifilm.fb.docuworks.container (×1): not an answer: DocuWorks container is a document format, not an image format.
+- application/vnd.fujifilm.fb.jfi+xml (×1): not an answer: This is a Fujifilm DocuWorks-related XML document format, not an image format.
+- application/vnd.fujitsu.oasys (×1): not an answer: Fujitsu Oasys is a word-processing document format, not an image format.
+- application/vnd.fujitsu.oasys2 (×1): not an answer: OASYS is a Fujitsu word-processing document format, not an image format.
+- application/vnd.fujitsu.oasys3 (×1): not an answer: OASYS is a Fujitsu word-processing document format, not an image format.
+- application/vnd.fujitsu.oasysgp (×1): not an answer: OASYS GP is a Fujitsu document or graphics-page format for word processing, not a standalone image format.
+- application/vnd.fujitsu.oasysprs (×1): not an answer: OASYS PRS is a Fujitsu document format, not an image format.
+- application/vnd.fujixerox.ART-EX (×1): **to the Inbox** (judge unsure) as ART-EX (heisenbug): Possibly a Fuji Xerox raster image format, but I am not certain enough to confirm it.
+- application/vnd.fujixerox.ART4 (×1): **to the Inbox** (judge unsure) as ART4 (heisenbug): Possibly a Fuji Xerox raster image format, but I am not certain enough to confirm it.
+- application/vnd.fujixerox.HBPL (×1): **to the Inbox** (judge unsure) as HBPL (heisenbug): I do not recognise this Fuji Xerox type well enough to tell whether it is an image format.
+- application/vnd.fujixerox.ddd (×1): **to the Inbox** (judge unsure) as DDD (heisenbug): I do not recognise this Fuji Xerox type well enough to tell whether it is an image format.
+- application/vnd.fujixerox.docuworks (×1): not an answer: DocuWorks is a Fuji Xerox document container format, not an image format.
+- application/vnd.fujixerox.docuworks.binder (×1): not an answer: DocuWorks Binder is a document container format, not an image format.
+- application/vnd.fujixerox.docuworks.container (×1): not an answer: DocuWorks Container is a document container format, excluded as a container.
+- application/vnd.fut-misnet (×1): not an answer: This is a Futuresoft/MISnet data type for a non-image application, not an image format.
+- application/vnd.futoin+cbor (×1): not an answer: FutoIn CBOR is a messaging data encoding, not an image format.
+- application/vnd.futoin+json (×1): not an answer: FutoIn JSON is a messaging data encoding, not an image format.
+- application/vnd.fuzzysheet (×1): not an answer: FuzzySheet is a spreadsheet format, not an image format.
+- application/vnd.g3pix.g3fc (×1): **to the Inbox** (judge unsure) as G3FC (heisenbug): Possibly a G3 fax image-related format, but I cannot confirm it is an image file format.
+- application/vnd.ga4gh.passport+jwt (×1): not an answer: GA4GH Passport is an identity token format, not an image format.
+- application/vnd.genomatix.tuxedo (×1): not an answer: Genomatix Tuxedo is a bioinformatics data format, not an image format.
+- application/vnd.genozip (×1): not an answer: Genozip is a compressed genomics data format, not an image format.
+- application/vnd.gentics.grd+json (×1): not an answer: Gentics GRD is a JSON content data format, not an image format.
+- application/vnd.gentoo.catmetadata+xml (×1): not an answer: Gentoo catmetadata is a package-metadata XML format, not an image format.
+- application/vnd.gentoo.ebuild (×1): not an answer: Gentoo ebuild is a package build script, not an image format.
+- application/vnd.gentoo.eclass (×1): not an answer: Gentoo eclass is a shared build-script library, not an image format.
+- application/vnd.gentoo.gpkg (×1): not an answer: Gentoo GPKG is a binary package archive, not an image format.
+- application/vnd.gentoo.manifest (×1): not an answer: Gentoo manifest is a package checksum file, not an image format.
+- application/vnd.gentoo.pkgmetadata+xml (×1): not an answer: Gentoo package metadata XML, not an image format.
+- application/vnd.gentoo.xpak (×1): not an answer: Gentoo binary package metadata container, not an image format.
+- application/vnd.geo+json (×1): not an answer: GeoJSON is geographic data, not an image format.
+- application/vnd.geocube+xml (×1): **to the Inbox** (judge unsure) as application/vnd.geocube+xml (heisenbug): I do not recognise this format, so I cannot confirm whether it is an image format.
+- application/vnd.geogebra.file (×1): not an answer: GeoGebra document file for mathematics, not an image format.
+- application/vnd.geogebra.pinboard (×1): not an answer: GeoGebra pinboard document, not an image format.
+- application/vnd.geogebra.slides (×1): not an answer: GeoGebra slideshow document, not an image format.
+- application/vnd.geogebra.tool (×1): not an answer: GeoGebra custom tool definition, not an image format.
+- application/vnd.geometry-explorer (×1): not an answer: Geometry Explorer geometry software document, not an image format.
+- application/vnd.geonext (×1): not an answer: GeoNExT geometry software document, not an image format.
+- application/vnd.geoplan (×1): not an answer: GeoPlan geometry software document, not an image format.
+- application/vnd.geospace (×1): **to the Inbox** (judge unsure) as application/vnd.geospace (heisenbug): I do not recognise this format, so I cannot confirm whether it is an image format.
+- application/vnd.geovirtuallis.geov+zip (×1): not an answer: A zip archive container of geographic data, excluded as an archive.
+- application/vnd.gerber (×1): the model's name 'Gerber' is **in the Inbox only: still rejected in play**: Gerber (RS-274X) is a vector-based 2D layer format for PCB artwork, often described as a vector image format.
+- application/vnd.globalplatform.card-content-mgt (×1): not an answer: GlobalPlatform smart card management message, not an image format.
+- application/vnd.globalplatform.card-content-mgt-response (×1): not an answer: GlobalPlatform smart card management response, not an image format.
+- application/vnd.gmx (×1): not an answer: GameMaker project format, not an image format.
+- application/vnd.gnu.taler.exchange+json (×1): not an answer: GNU Taler payment exchange JSON, not an image format.
+- application/vnd.gnu.taler.merchant+json (×1): not an answer: GNU Taler payment merchant JSON, not an image format.
+- application/vnd.godot.project.binary (×1): not an answer: Godot engine binary project file, not an image format.
+- application/vnd.godot.project.text (×1): not an answer: Godot engine text project file, not an image format.
+- application/vnd.godot.resource.binary (×1): not an answer: Godot engine binary resource file, not an image format.
+- application/vnd.godot.resource.text (×1): not an answer: Godot engine text resource file, not an image format.
+- application/vnd.google-earth.kml+xml (×1): not an answer: KML is XML geographic annotation data, not an image format.
+- application/vnd.google-earth.kmz (×1): not an answer: KMZ is a zipped KML archive, not an image format.
+- application/vnd.gov.sk.e-form+xml (×1): not an answer: Slovak government e-form XML MIME type, not an image format.
+- application/vnd.gov.sk.e-form+zip (×1): not an answer: Slovak government e-form ZIP MIME type, not an image format.
+- application/vnd.gov.sk.xmldatacontainer+xml (×1): not an answer: Slovak government XML data container MIME type, not an image format.
+- application/vnd.gp3 (×1): not an answer: Guitar Pro tablature MIME type, not an image format.
+- application/vnd.gpxsee.map+xml (×1): not an answer: GPXSee map-definition MIME type for GPS tooling, not an image format.
+- application/vnd.grafeq (×1): not an answer: Grafeq graphing-application document type, not an image format.
+- application/vnd.gridmp (×1): not an answer: GridMP grid-computing MIME type, not an image format.
+- application/vnd.groove-account (×1): not an answer: Microsoft Groove account MIME type, not an image format.
+- application/vnd.groove-help (×1): not an answer: Microsoft Groove help MIME type, not an image format.
+- application/vnd.groove-identity-message (×1): not an answer: Microsoft Groove identity message MIME type, not an image format.
+- application/vnd.groove-injector (×1): not an answer: Microsoft Groove injector MIME type, not an image format.
+- application/vnd.groove-tool-message (×1): not an answer: Microsoft Groove tool message MIME type, not an image format.
+- application/vnd.groove-tool-template (×1): not an answer: Microsoft Groove tool template MIME type, not an image format.
+- application/vnd.groove-vcard (×1): not an answer: Microsoft Groove vCard MIME type, not an image format.
+- application/vnd.hal+json (×1): not an answer: Hypertext Application Language JSON MIME type, not an image format.
+- application/vnd.hal+xml (×1): not an answer: Hypertext Application Language XML MIME type, not an image format.
+- application/vnd.hbci (×1): not an answer: HBCI online-banking MIME type, not an image format.
+- application/vnd.hc+json (×1): not an answer: Health-care JSON MIME type, not an image format.
+- application/vnd.hcl-bireports (×1): not an answer: HCL BI reports MIME type, not an image format.
+- application/vnd.hdfgroup.hdf4 (×1): not an answer: HDF4 scientific data container, not an image format.
+- application/vnd.hdfgroup.hdf5 (×1): not an answer: HDF5 scientific data container, not an image format.
+- application/vnd.hdt (×1): not an answer: HDT RDF binary data MIME type, not an image format.
+- application/vnd.heroku+json (×1): not an answer: Heroku API JSON MIME type, not an image format.
+- application/vnd.hhe.lesson-player (×1): not an answer: Lesson-player MIME type, not an image format.
+- application/vnd.hp-HPGL (×1): the model's name 'HP-GL' is already in the bank: HP-GL is a vector plotter language and drawing file format.
+- application/vnd.hp-PCL (×1): not an answer: HP PCL is a printer control language, not an image file format.
+- application/vnd.hp-PCLXL (×1): not an answer: PCL XL is a printer page-description language, not an image file format.
+- application/vnd.hp-hpid (×1): **to the Inbox** (judge unsure) as application/vnd.hp-hpid (heisenbug): I do not recognise this HP type as an image file format.
+- application/vnd.hp-hps (×1): **to the Inbox** (judge unsure) as application/vnd.hp-hps (heisenbug): I do not recognise this HP type as an image file format.
+- application/vnd.hp-jlyt (×1): not an answer: HP job layout data for printing, not an image file format.
+- application/vnd.hsl (×1): **to the Inbox** (judge unsure) as application/vnd.hsl (heisenbug): I cannot identify this type or confirm it is an image format.
+- application/vnd.httphone (×1): **to the Inbox** (judge unsure) as application/vnd.httphone (heisenbug): I cannot identify this type or confirm it is an image format.
+- application/vnd.hydrostatix.sof-data (×1): **to the Inbox** (judge unsure) as application/vnd.hydrostatix.sof-data (heisenbug): I cannot identify this type; it looks like application data, not an image.
+- application/vnd.hyper+json (×1): not an answer: A JSON-based data type, not an image file format.
+- application/vnd.hyper-item+json (×1): not an answer: A JSON-based data type, not an image file format.
+- application/vnd.hyperdrive+json (×1): not an answer: A JSON-based data type, not an image file format.
+- application/vnd.hzn-3d-crossword (×1): not an answer: A crossword puzzle data format, not an image file format.
+- application/vnd.ibm.MiniPay (×1): not an answer: An IBM payment data type, not an image file format.
+- application/vnd.ibm.afplinedata (×1): not an answer: AFP line data for printing, not an image file format.
+- application/vnd.ibm.electronic-media (×1): not an answer: An IBM electronic media type, not an image file format.
+- application/vnd.ibm.modcap (×1): not an answer: A printer carriage-control resource format, not an image file format.
+- application/vnd.ibm.rights-management (×1): not an answer: A digital rights management type, not an image file format.
+- application/vnd.ibm.secure-container (×1): not an answer: A secure container type, not an image file format.
+- application/vnd.ibus+json (×1): not an answer: A JSON-based data type, not an image file format.
+- application/vnd.iccprofile (×1): not an answer: An ICC color profile, which is metadata embedded in images rather than an image format.
+- application/vnd.idop+zip (×1): not an answer: A zip archive container, which is out of scope.
+- application/vnd.ieee.1905 (×1): not an answer: An IEEE 1905.1 home networking type, not an image file format.
+- application/vnd.igloader (×1): **to the Inbox** (judge unsure) as application/vnd.igloader (heisenbug): I do not recognise this type or know whether it is an image format.
+- application/vnd.imagemeter.folder+zip (×1): not an answer: A zip archive container, which is out of scope.
+- application/vnd.imagemeter.image+zip (×1): not an answer: A zip-based archive of photogrammetry images, which is a generic archive style container and out of scope.
+- application/vnd.immervision-ivp (×1): **to the Inbox** (judge unsure) as ImmerVision IVP (heisenbug): Possibly ImmerVision's panoramic image container, but I can't confirm it is an image format rather than a viewer document.
+- application/vnd.immervision-ivu (×1): **to the Inbox** (judge unsure) as ImmerVision IVU (heisenbug): Possibly an ImmerVision image-related format, but I can't confirm it is an image format rather than a viewer document.
+- application/vnd.ims.imsccv1p1 (×1): not an answer: This is an IMS Common Cartridge package MIME type, not an image format.
+- application/vnd.ims.imsccv1p2 (×1): not an answer: This is an IMS Common Cartridge package MIME type, not an image format.
+- application/vnd.ims.imsccv1p3 (×1): not an answer: This is an IMS Common Cartridge package MIME type, not an image format.
+- application/vnd.ims.lis.v2.result+json (×1): not an answer: This is an IMS LIS grading result MIME type, not an image format.
+- application/vnd.ims.lti.v2.toolconsumerprofile+json (×1): not an answer: This is an IMS LTI tool consumer profile MIME type, not an image format.
+- application/vnd.ims.lti.v2.toolproxy+json (×1): not an answer: This is an IMS LTI tool proxy MIME type, not an image format.
+- application/vnd.ims.lti.v2.toolproxy.id+json (×1): not an answer: This is an IMS LTI tool proxy identifier MIME type, not an image format.
+- application/vnd.ims.lti.v2.toolsettings+json (×1): not an answer: This is an IMS LTI tool settings MIME type, not an image format.
+- application/vnd.ims.lti.v2.toolsettings.simple+json (×1): not an answer: This is an IMS LTI simple tool settings MIME type, not an image format.
+- application/vnd.informedcontrol.rms+xml (×1): not an answer: This is a rights-management XML MIME type, not an image format.
+- application/vnd.informix-visionary (×1): not an answer: This is an Informix Visionary reporting/4GL document type, not an image format.
+- application/vnd.infotech.project (×1): not an answer: This is an Infotech project-management file type, not an image format.
+- application/vnd.infotech.project+xml (×1): not an answer: This is an Infotech project-management XML type, not an image format.
+- application/vnd.innopath.wamp.notification (×1): not an answer: This is a device-management notification MIME type, not an image format.
+- application/vnd.insors.igm (×1): **to the Inbox** (judge unsure) as INSORS IGM (heisenbug): Possibly an INSORS graphics format, but I can't confirm it is an image format.
+- application/vnd.intercon.formnet (×1): not an answer: This is a forms-data MIME type, not an image format.
+- application/vnd.intergeo (×1): not an answer: This is an Intergeo geometry/mathematics file type, not an image format.
+- application/vnd.intertrust.digibox (×1): not an answer: This is a DRM container MIME type, not an image format.
+- application/vnd.intertrust.nncp (×1): not an answer: This is an InterTrust DRM MIME type, not an image format.
+- application/vnd.intu.qbo (×1): not an answer: This is a Quicken Web Connect financial data type, not an image format.
+- application/vnd.intu.qfx (×1): not an answer: This is a Quicken financial exchange data type, not an image format.
+- application/vnd.ipfs.ipns-record (×1): not an answer: This is an IPFS naming record type, not an image format.
+- application/vnd.ipld.car (×1): not an answer: This is the IPLD CAR archive format, which is a generic archive container and therefore out of scope.
+- application/vnd.ipld.dag-cbor (×1): not an answer: A MIME type for IPLD CBOR data, a data serialization format rather than an image format.
+- application/vnd.ipld.dag-json (×1): not an answer: A MIME type for IPLD JSON data, a data serialization format rather than an image format.
+- application/vnd.ipld.raw (×1): not an answer: A MIME type for raw IPLD blocks, not an image format.
+- application/vnd.iptc.g2.catalogitem+xml (×1): not an answer: An IPTC News Architecture XML item type for catalogs, not an image format.
+- application/vnd.iptc.g2.conceptitem+xml (×1): not an answer: An IPTC News Architecture XML item type for concepts, not an image format.
+- application/vnd.iptc.g2.knowledgeitem+xml (×1): not an answer: An IPTC News Architecture XML item type for knowledge items, not an image format.
+- application/vnd.iptc.g2.newsitem+xml (×1): not an answer: An IPTC News Architecture XML item type for news items, not an image format.
+- application/vnd.iptc.g2.newsmessage+xml (×1): not an answer: An IPTC News Architecture XML wrapper for news messages, not an image format.
+- application/vnd.iptc.g2.packageitem+xml (×1): not an answer: An IPTC News Architecture XML item type for packages, not an image format.
+- application/vnd.iptc.g2.planningitem+xml (×1): not an answer: An IPTC News Architecture XML item type for planning, not an image format.
+- application/vnd.ipunplugged.rcprofile (×1): not an answer: A MIME type for an IP Unplugged remote-control profile, not an image format.
+- application/vnd.irepository.package+xml (×1): not an answer: A MIME type for an iRepository package XML document, not an image format.
+- application/vnd.is-xpr (×1): **to the Inbox** (judge unsure) as application/vnd.is-xpr (race): I do not clearly recognise this registered MIME type, and I cannot confirm it is an image format.
+- application/vnd.isac.fcs (×1): **to the Inbox** (judge unsure) as application/vnd.isac.fcs (heisenbug): I do not clearly recognise this registered MIME type, and I cannot confirm it is an image format.
+- application/vnd.iso11783-10+zip (×1): not an answer: An ISOBUS agricultural task-data zip archive, which is a generic archive and not an image format.
+- application/vnd.jam (×1): **to the Inbox** (judge unsure) as application/vnd.jam (race): I do not clearly recognise this registered MIME type, and I cannot confirm it is an image format.
+- application/vnd.japannet-directory-service (×1): not an answer: A MIME type for a JapanNet directory service, not an image format.
+- application/vnd.japannet-jpnstore-wakeup (×1): not an answer: A MIME type for a JapanNet store wakeup message, not an image format.
+- application/vnd.japannet-payment-wakeup (×1): not an answer: A MIME type for a JapanNet payment wakeup message, not an image format.
+- application/vnd.japannet-registration (×1): not an answer: A MIME type for JapanNet registration data, not an image format.
+- application/vnd.japannet-registration-wakeup (×1): not an answer: A MIME type for a JapanNet registration wakeup message, not an image format.
+- application/vnd.japannet-setstore-wakeup (×1): not an answer: A MIME type for a JapanNet setstore wakeup message, not an image format.
+- application/vnd.japannet-verification (×1): not an answer: A MIME type for JapanNet verification data, not an image format.
+- application/vnd.japannet-verification-wakeup (×1): not an answer: A MIME type for a JapanNet verification wakeup message, not an image format.
+- application/vnd.jcp.javame.midlet-rms (×1): not an answer: A MIME type for Java ME MIDlet record store data, not an image format.
+- application/vnd.jisp (×1): **to the Inbox** (judge unsure) as application/vnd.jisp (heisenbug): I don't recognise this as an image format; it is a registered vendor MIME type that I can't place.
+- application/vnd.joost.joda-archive (×1): not an answer: A generic archive format, which the prompt excludes.
+- application/vnd.jsk.isdn-ngn (×1): not an answer: A telephony/ISDN-related vendor type, not an image format.
+- application/vnd.jupiter.jdx+json (×1): not an answer: The JCAMP-DX spectroscopy data format, not an image format.
+- application/vnd.jupyter (×1): not an answer: Jupyter notebooks are computational documents, not image formats.
+- application/vnd.kahootz (×1): not an answer: Kahootz is a collaboration workspace, not an image format.
+- application/vnd.kde.karbon (×1): **to the Inbox** as KDE Karbon (heisenbug): Karbon is KDE's vector graphics editor, and its native .karbon format stores vector drawings.
+- application/vnd.kde.kchart (×1): not an answer: KChart is a charting and spreadsheet-style document format, not an image format.
+- application/vnd.kde.kformula (×1): not an answer: KFormula is an equation editor document format, not an image format.
+- application/vnd.kde.kivio (×1): not an answer: Kivio is a flowchart and diagram document format rather than a standard image format.
+- application/vnd.kde.kontour (×1): **to the Inbox** as KDE Kontour (heisenbug): Kontour was KOffice's vector drawing application, the predecessor of Karbon, and it used a vector drawing format.
+- application/vnd.kde.kpresenter (×1): not an answer: KPresenter is a presentation document format.
+- application/vnd.kde.kspread (×1): not an answer: KSpread is a spreadsheet document format.
+- application/vnd.kde.kword (×1): not an answer: KWord is a word processing document format.
+- application/vnd.kdl (×1): not an answer: KDL is a configuration language, not an image format.
+- application/vnd.kenameaapp (×1): not an answer: A Kenamea application data type, not an image format.
+- application/vnd.keyman.kmp+zip (×1): not an answer: Keyman keyboard package, not an image format.
+- application/vnd.keyman.kmx (×1): not an answer: Keyman compiled keyboard file, not an image format.
+- application/vnd.kidspiration (×1): not an answer: Kidspiration is an educational concept-mapping software document format.
+- application/vnd.klypix+zip (×1): **to the Inbox** (judge unsure) as application/vnd.klypix+zip (heisenbug): I can't confidently identify Klypix or whether its zip-based format is an image format.
+- application/vnd.koan (×1): not an answer: Koan is a music notation format, not an image format.
+- application/vnd.kodak-descriptor (×1): **to the Inbox** (judge unsure) as application/vnd.kodak-descriptor (heisenbug): This may relate to Kodak imaging metadata, but I can't confirm it is an image file format.
+- application/vnd.krypteon.krpt (×1): not an answer: A Krypteon encryption-related file type, not an image format.
+- application/vnd.las (×1): not an answer: LAS is a LiDAR point-cloud format, not an image format.
+- application/vnd.las.las+json (×1): not an answer: The JSON encoding of the LAS LiDAR point-cloud format, not an image format.
+- application/vnd.las.las+xml (×1): not an answer: LAS is a point-cloud LiDAR data format, not an image format.
+- application/vnd.laszip (×1): not an answer: LAZ/LASzip is a compressed point-cloud data format, not an image format.
+- application/vnd.ldev.productlicensing (×1): not an answer: A product-licensing document type, not an image format.
+- application/vnd.leap+json (×1): not an answer: A JSON-based data format, not an image format.
+- application/vnd.liberty-request+xml (×1): not an answer: A Liberty Alliance identity-federation XML request type, not an image format.
+- application/vnd.llamagraphics.life-balance.desktop (×1): not an answer: A Life-Balance application data type, not an image format.
+- application/vnd.llamagraphics.life-balance.exchange+xml (×1): not an answer: A Life-Balance application exchange XML type, not an image format.
+- application/vnd.logipipe.circuit+zip (×1): **to the Inbox** (judge unsure) as application/vnd.logipipe.circuit+zip (heisenbug): A zip-packaged circuit document, likely an archive; I do not recognise the product, so a reviewer should check.
+- application/vnd.loom (×1): not an answer: Loom is a screen-recording/video format, not an image format.
+- application/vnd.lotus-1-2-3 (×1): not an answer: Lotus 1-2-3 is a spreadsheet format, not an image format.
+- application/vnd.lotus-approach (×1): not an answer: Lotus Approach is a database format, not an image format.
+- application/vnd.lotus-freelance (×1): not an answer: Lotus Freelance is a presentation format, not an image format.
+- application/vnd.lotus-notes (×1): not an answer: Lotus Notes is a groupware/document format, not an image format.
+- application/vnd.lotus-organizer (×1): not an answer: Lotus Organizer is a personal information manager format, not an image format.
+- application/vnd.lotus-screencam (×1): not an answer: Lotus ScreenCam is a screen-recording video format, not an image format.
+- application/vnd.lotus-wordpro (×1): not an answer: Lotus WordPro is a word-processing format, not an image format.
+- application/vnd.lukuid.package+zip (×1): **to the Inbox** (judge unsure) as application/vnd.lukuid.package+zip (heisenbug): A zip-packaged package, likely an archive; I do not recognise the product, so a reviewer should check.
+- application/vnd.macports.portpkg (×1): not an answer: A MacPorts package format, not an image format.
+- application/vnd.majikah.bundle (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.bundle (heisenbug): A bundle type, probably not an image; I do not recognise the Majikah format, so a reviewer should check.
+- application/vnd.majikah.mjksig (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.mjksig (heisenbug): The name suggests a signature type, not an image; I do not recognise the Majikah format, so a reviewer should check.
+- application/vnd.majikah.mjksmap (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.mjksmap (heisenbug): The name suggests a map or metadata type, not an image; I do not recognise the Majikah format, so a reviewer should check.
+- application/vnd.maml (×1): not an answer: MAML is a markup language for modelling, not an image format.
+- application/vnd.mapbox-vector-tile (×1): not an answer: Mapbox Vector Tile is a protobuf geodata encoding, not an image file format.
+- application/vnd.marlin.drm.actiontoken+xml (×1): not an answer: A Marlin DRM rights-token type, not an image format.
+- application/vnd.marlin.drm.conftoken+xml (×1): not an answer: A Marlin DRM configuration-token type, not an image format.
+- application/vnd.marlin.drm.license+xml (×1): not an answer: A DRM license XML type, not an image format.
+- application/vnd.marlin.drm.mdcf (×1): not an answer: A DRM media container, not an image format.
+- application/vnd.mason+json (×1): not an answer: A hypermedia JSON API type, not an image format.
+- application/vnd.maxar.archive.3tz+zip (×1): not an answer: A generic archive, which is excluded.
+- application/vnd.maxmind.maxmind-db (×1): not an answer: A geo-IP database format, not an image format.
+- application/vnd.mcap (×1): not an answer: A robotics log container, not an image format.
+- application/vnd.mcd (×1): not an answer: A Mathcad document type, not an image format.
+- application/vnd.mdl (×1): not an answer: A CAD/model data type, not an image format.
+- application/vnd.mdl-mbsdf (×1): not an answer: A material BSDF data type, not an image format.
+- application/vnd.medcalcdata (×1): not an answer: A MedCalc data file type, not an image format.
+- application/vnd.mediastation.cdkey (×1): not an answer: A CD key or licensing type, not an image format.
+- application/vnd.medicalholodeck.recordxr (×1): not an answer: A medical XR recording type, not an image format.
+- application/vnd.meridian-slingshot (×1): not an answer: A Meridian Slingshot data type, not an image format.
+- application/vnd.mermaid (×1): not an answer: Mermaid is a text diagram syntax, not an image file format.
+- application/vnd.mfmp (×1): not an answer: A non-image vendor type.
+- application/vnd.micro+json (×1): not an answer: A JSON vendor type, not an image format.
+- application/vnd.micrografx.flo (×1): **to the Inbox** as Micrografx FLO (heisenbug): A Micrografx flowchart and vector drawing format.
+- application/vnd.micrografx.igx (×1): **to the Inbox** (judge unsure) as application/vnd.micrografx.igx (heisenbug): Possibly a Micrografx graphics format, but I am not certain.
+- application/vnd.microsoft.portable-executable (×1): not an answer: The PE executable format, not an image format.
+- application/vnd.microsoft.windows.thumbnail-cache (×1): not an answer: A thumbnail cache database, not an image file format.
+- application/vnd.miele+json (×1): not an answer: A JSON vendor type for appliances, not an image format.
+- application/vnd.mif (×1): not an answer: FrameMaker's document interchange format, not an image format.
+- application/vnd.minisoft-hp3000-save (×1): not an answer: An HP3000 save file type, not an image format.
+- application/vnd.mitsubishi.misty-guard.trustweb (×1): not an answer: A security vendor type, not an image format.
+- application/vnd.modl (×1): not an answer: A non-image vendor type.
+- application/vnd.mohnetic (×1): **to the Inbox** (judge unsure) as application/vnd.mohnetic (heisenbug): Unrecognised vendor MIME type; not known to be an image format, so it goes to review.
+- application/vnd.mophun.application (×1): not an answer: Mophun is a mobile game platform's application format, not an image format.
+- application/vnd.mophun.certificate (×1): not an answer: Mophun certificate format is a security/licensing file, not an image format.
+- application/vnd.motorola.flexsuite (×1): not an answer: Motorola FlexSuite is a device-software suite, not an image format.
+- application/vnd.motorola.flexsuite.adsi (×1): not an answer: FlexSuite ADSI subtype is a telephony-related data type, not an image format.
+- application/vnd.motorola.flexsuite.fis (×1): not an answer: FlexSuite FIS subtype is a FlexSuite data type, not an image format.
+- application/vnd.motorola.flexsuite.gotap (×1): not an answer: FlexSuite GoTap subtype is a messaging/data type, not an image format.
+- application/vnd.motorola.flexsuite.kmr (×1): not an answer: FlexSuite KMR subtype is a FlexSuite data type, not an image format.
+- application/vnd.motorola.flexsuite.ttc (×1): not an answer: FlexSuite TTC subtype is a FlexSuite data type, not an image format.
+- application/vnd.motorola.flexsuite.wem (×1): not an answer: FlexSuite WEM subtype is a FlexSuite data type, not an image format.
+- application/vnd.motorola.iprm (×1): **to the Inbox** (judge unsure) as application/vnd.motorola.iprm (heisenbug): Unfamiliar Motorola vendor type; not known to be an image format, so it goes to review.
+- application/vnd.mozilla.xul+xml (×1): not an answer: XUL is Mozilla's XML user-interface markup, not an image format.
+- application/vnd.ms-3mfdocument (×1): not an answer: 3MF is a 3D model format, not an image format.
+- application/vnd.ms-PrintDeviceCapabilities+xml (×1): not an answer: XPS print device capabilities XML, not an image format.
+- application/vnd.ms-PrintSchemaTicket+xml (×1): not an answer: XPS print schema ticket XML, not an image format.
+- application/vnd.ms-artgalry (×1): not an answer: Microsoft Clip Gallery catalogue data, not a standalone image file format.
+- application/vnd.ms-asf (×1): not an answer: Advanced Systems Format is a video/audio container, which is out of scope.
+- application/vnd.ms-cab-compressed (×1): not an answer: Cabinet files are generic archives, which are out of scope.
+- application/vnd.ms-excel (×1): not an answer: Excel spreadsheet format, not an image format.
+- application/vnd.ms-excel.addin.macroEnabled.12 (×1): not an answer: Excel add-in format, not an image format.
+- application/vnd.ms-excel.sheet.binary.macroEnabled.12 (×1): not an answer: Excel binary spreadsheet format, not an image format.
+- application/vnd.ms-excel.sheet.macroEnabled.12 (×1): not an answer: Excel macro-enabled spreadsheet format, not an image format.
+- application/vnd.ms-excel.template.macroEnabled.12 (×1): not an answer: Excel macro-enabled template format, not an image format.
+- application/vnd.ms-fontobject (×1): not an answer: Embedded OpenType font format, not an image format.
+- application/vnd.ms-htmlhelp (×1): not an answer: Compiled HTML help format, not an image format.
+- application/vnd.ms-ims (×1): **to the Inbox** (judge unsure) as application/vnd.ms-ims (heisenbug): Unrecognised Microsoft MIME type that I cannot confirm as an image format.
+- application/vnd.ms-lrm (×1): **to the Inbox** (judge unsure) as application/vnd.ms-lrm (heisenbug): Unrecognised Microsoft MIME type that I cannot confirm as an image format.
+- application/vnd.ms-office.activeX+xml (×1): not an answer: MIME type for Office ActiveX control XML parts, not an image format.
+- application/vnd.ms-officetheme (×1): not an answer: MIME type for Office theme files, not an image format.
+- application/vnd.ms-playready.initiator+xml (×1): not an answer: MIME type for PlayReady DRM messages, not an image format.
+- application/vnd.ms-powerpoint (×1): not an answer: MIME type for PowerPoint presentations, not an image format.
+- application/vnd.ms-powerpoint.addin.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled PowerPoint add-ins, not an image format.
+- application/vnd.ms-powerpoint.presentation.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled PowerPoint presentations, not an image format.
+- application/vnd.ms-powerpoint.slide.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled PowerPoint slides, not an image format.
+- application/vnd.ms-powerpoint.slideshow.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled PowerPoint slideshows, not an image format.
+- application/vnd.ms-powerpoint.template.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled PowerPoint templates, not an image format.
+- application/vnd.ms-project (×1): not an answer: MIME type for Microsoft Project files, not an image format.
+- application/vnd.ms-tnef (×1): not an answer: MIME type for TNEF email attachment encapsulation, not an image format.
+- application/vnd.ms-windows.devicepairing (×1): not an answer: MIME type for Windows device pairing, not an image format.
+- application/vnd.ms-windows.nwprinting.oob (×1): not an answer: MIME type for Windows network printing out-of-box data, not an image format.
+- application/vnd.ms-windows.printerpairing (×1): not an answer: MIME type for Windows printer pairing, not an image format.
+- application/vnd.ms-windows.wsd.oob (×1): not an answer: MIME type for Windows WSD out-of-box data, not an image format.
+- application/vnd.ms-wmdrm.lic-chlg-req (×1): not an answer: MIME type for Windows Media DRM license challenge requests, not an image format.
+- application/vnd.ms-wmdrm.lic-resp (×1): not an answer: MIME type for Windows Media DRM license responses, not an image format.
+- application/vnd.ms-wmdrm.meter-chlg-req (×1): not an answer: MIME type for Windows Media DRM meter challenge requests, not an image format.
+- application/vnd.ms-wmdrm.meter-resp (×1): not an answer: MIME type for Windows Media DRM meter responses, not an image format.
+- application/vnd.ms-word.document.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled Word documents, not an image format.
+- application/vnd.ms-word.template.macroEnabled.12 (×1): not an answer: MIME type for macro-enabled Word templates, not an image format.
+- application/vnd.ms-works (×1): not an answer: MIME type for Microsoft Works files, not an image format.
+- application/vnd.ms-wpl (×1): not an answer: MIME type for Windows Media Player playlists, not an image format.
+- application/vnd.ms-xpsdocument (×1): not an answer: XPS is a page-description document format, not an image format.
+- application/vnd.msa-disk-image (×1): not an answer: MSA is an Atari ST disk image format, not an image file format.
+- application/vnd.mseq (×1): **to the Inbox** (judge unsure) as application/vnd.mseq (heisenbug): I don't recognise this as an image format and it is not a known image MIME type.
+- application/vnd.msgpack (×1): not an answer: MessagePack is a binary serialization format, not an image format.
+- application/vnd.msign (×1): **to the Inbox** (judge unsure) as application/vnd.msign (heisenbug): I don't recognise this name as an image format.
+- application/vnd.multiad.creator (×1): not an answer: Multi-Ad Creator is an advertising document format, not an image format.
+- application/vnd.multiad.creator.cif (×1): not an answer: A Multi-Ad Creator interchange format for ad layouts, not an image format.
+- application/vnd.music-niff (×1): not an answer: NIFF is a music notation interchange format, not an image format.
+- application/vnd.musician (×1): not an answer: Musician is a music file format, not an image format.
+- application/vnd.muvee.style (×1): not an answer: muvee style is a video editing template, and video containers are excluded.
+- application/vnd.mynfc (×1): **to the Inbox** (judge unsure) as application/vnd.mynfc (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nacamar.ybrid+json (×1): **to the Inbox** (judge unsure) as application/vnd.nacamar.ybrid+json (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nanorix.auditproof+json (×1): **to the Inbox** (judge unsure) as application/vnd.nanorix.auditproof+json (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nato.bindingdataobject+cbor (×1): not an answer: A NATO data-binding object serialization, not an image format.
+- application/vnd.nato.bindingdataobject+json (×1): not an answer: A NATO data-binding object serialization, not an image format.
+- application/vnd.nato.bindingdataobject+xml (×1): not an answer: A NATO data-binding object serialization, not an image format.
+- application/vnd.nato.openxmlformats-package.iepd+zip (×1): not an answer: An IEPD package in a zip container, not an image format.
+- application/vnd.ncd.control (×1): **to the Inbox** (judge unsure) as application/vnd.ncd.control (heisenbug): I don't recognise this name as an image format.
+- application/vnd.ncd.reference (×1): **to the Inbox** (judge unsure) as application/vnd.ncd.reference (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nearst.inv+json (×1): **to the Inbox** (judge unsure) as application/vnd.nearst.inv+json (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nebumind.line (×1): **to the Inbox** (judge unsure) as application/vnd.nebumind.line (heisenbug): I don't recognise this name as an image format.
+- application/vnd.nervana (×1): **to the Inbox** (judge unsure) as application/vnd.nervana (heisenbug): I don't recognise this name as an image format.
+- application/vnd.netfpx (×1): **to the Inbox** as NetFPX (heisenbug): NetFPX is a FlashPix-derived raster image format, registered under this MIME type.
+- application/vnd.neurolanguage.nlu (×1): **to the Inbox** (judge unsure) as application/vnd.neurolanguage.nlu (heisenbug): I don't recognise this name as an image format.
+- application/vnd.ngdtuanh.abook+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ngdtuanh.abook+zip (heisenbug): I don't recognise this name as an image format.
+- application/vnd.ngdtuanh.abookproj+zip (×1): not an answer: Ebook project archive type, not an image format.
+- application/vnd.nila.protobuf-bundle+zip (×1): not an answer: Protobuf bundle archive, not an image format.
+- application/vnd.nimn (×1): **to the Inbox** (judge unsure) as nimn (heisenbug): Unrecognised vendor type; cannot confirm it is an image format.
+- application/vnd.nintendo.nitro.rom (×1): not an answer: Nintendo DS game ROM, not an image format.
+- application/vnd.nintendo.snes.rom (×1): not an answer: SNES game ROM, not an image format.
+- application/vnd.nitf (×1): the model's name 'NITF' is already in the bank: National Imagery Transmission Format, a raster imagery file format used in defence and geospatial work.
+- application/vnd.nnu.profile+json (×1): **to the Inbox** (judge unsure) as NNU profile JSON (heisenbug): Unrecognised vendor JSON profile type; not known as an image format.
+- application/vnd.noblenet-directory (×1): **to the Inbox** (judge unsure) as NobleNet directory (heisenbug): Unrecognised vendor type; no known image use.
+- application/vnd.noblenet-sealer (×1): **to the Inbox** (judge unsure) as NobleNet sealer (heisenbug): Unrecognised vendor type; no known image use.
+- application/vnd.noblenet-web (×1): **to the Inbox** (judge unsure) as NobleNet web (heisenbug): Unrecognised vendor type; no known image use.
+- application/vnd.nokia.catalogs (×1): not an answer: Nokia catalogue data type, not an image format.
+- application/vnd.nokia.conml+wbxml (×1): not an answer: Nokia contact-list data in WBXML, not an image format.
+- application/vnd.nokia.conml+xml (×1): not an answer: Nokia contact-list data in XML, not an image format.
+- application/vnd.nokia.iSDS-radio-presets (×1): not an answer: Nokia radio presets, not an image format.
+- application/vnd.nokia.iptv.config+xml (×1): not an answer: Nokia IPTV configuration, not an image format.
+- application/vnd.nokia.landmark+wbxml (×1): not an answer: Nokia location landmark data in WBXML, not an image format.
+- application/vnd.nokia.landmark+xml (×1): not an answer: Nokia location landmark data in XML, not an image format.
+- application/vnd.nokia.landmarkcollection+xml (×1): not an answer: Nokia landmark collection data, not an image format.
+- application/vnd.nokia.n-gage.ac+xml (×1): not an answer: Nokia N-Gage access-control data, not an image format.
+- application/vnd.nokia.n-gage.data (×1): not an answer: Nokia N-Gage game data, not an image format.
+- application/vnd.nokia.n-gage.symbian.install (×1): not an answer: Symbian installation package, not an image format.
+- application/vnd.nokia.ncd (×1): **to the Inbox** (judge unsure) as Nokia NCD (heisenbug): Unrecognised Nokia type; cannot confirm it is an image format.
+- application/vnd.nokia.pcd+wbxml (×1): **to the Inbox** (judge unsure) as Nokia PCD (heisenbug): Nokia PCD type; the name resembles Photo CD, but this MIME type is not a known image format.
+- application/vnd.nokia.pcd+xml (×1): the model's name 'Nokia PCD' is **in the Inbox only: still rejected in play**: Nokia PCD type; the name resembles Photo CD, but this MIME type is not a known image format.
+- application/vnd.nokia.radio-preset (×1): not an answer: Nokia radio preset data, not an image format.
+- application/vnd.nokia.radio-presets (×1): not an answer: A Nokia radio presets MIME type, not an image format.
+- application/vnd.nomos+json (×1): not an answer: A JSON-based vendor MIME type, not an image format.
+- application/vnd.novadigm.EDM (×1): not an answer: A Novadigm EDM data type, not an image format.
+- application/vnd.novadigm.EDX (×1): not an answer: A Novadigm EDX data type, not an image format.
+- application/vnd.novadigm.EXT (×1): not an answer: A Novadigm EXT data type, not an image format.
+- application/vnd.ntt-local.content-share (×1): not an answer: An NTT-local content-sharing MIME type, not an image format.
+- application/vnd.ntt-local.file-transfer (×1): not an answer: An NTT-local file-transfer MIME type, not an image format.
+- application/vnd.ntt-local.ogw_remote-access (×1): not an answer: An NTT-local remote-access MIME type, not an image format.
+- application/vnd.ntt-local.sip-ta_remote (×1): not an answer: An NTT-local SIP remote MIME type, not an image format.
+- application/vnd.ntt-local.sip-ta_tcp_stream (×1): not an answer: An NTT-local SIP TCP stream MIME type, not an image format.
+- application/vnd.nubaltec.nudoku-game (×1): not an answer: A Nudoku game data type, not an image format.
+- application/vnd.oai.workflows (×1): not an answer: An OpenAI workflows MIME type, not an image format.
+- application/vnd.oai.workflows+json (×1): not an answer: An OpenAI workflows JSON MIME type, not an image format.
+- application/vnd.oai.workflows+yaml (×1): not an answer: An OpenAI workflows YAML MIME type, not an image format.
+- application/vnd.oasis.opendocument.base (×1): not an answer: The OpenDocument database-base type, not an image format.
+- application/vnd.oasis.opendocument.chart (×1): not an answer: The OpenDocument chart type, not an image format.
+- application/vnd.oasis.opendocument.chart-template (×1): not an answer: The OpenDocument chart template type, not an image format.
+- application/vnd.oasis.opendocument.database (×1): not an answer: The OpenDocument database type, not an image format.
+- application/vnd.oasis.opendocument.formula (×1): not an answer: The OpenDocument math formula type, not an image format.
+- application/vnd.oasis.opendocument.formula-template (×1): not an answer: The OpenDocument formula template type, not an image format.
+- application/vnd.oasis.opendocument.graphics (×1): **to the Inbox** as OpenDocument Graphics (ODG) (leak): ODG is the OpenDocument vector drawing format.
+- application/vnd.oasis.opendocument.graphics-template (×1): **to the Inbox** as OpenDocument Graphics Template (OTG) (heisenbug): OTG is the OpenDocument template format for vector graphics.
+- application/vnd.oasis.opendocument.image (×1): **to the Inbox** as OpenDocument Image (ODI) (race): ODI is the OpenDocument image document format.
+- application/vnd.oasis.opendocument.image-template (×1): **to the Inbox** as OpenDocument Image Template (OTI) (heisenbug): OTI is the OpenDocument template format for images.
+- application/vnd.oasis.opendocument.presentation (×1): not an answer: The OpenDocument presentation type, not an image format.
+- application/vnd.oasis.opendocument.presentation-template (×1): not an answer: This is a MIME type for an OpenDocument presentation template, not an image format.
+- application/vnd.oasis.opendocument.spreadsheet (×1): not an answer: This is a MIME type for an OpenDocument spreadsheet, not an image format.
+- application/vnd.oasis.opendocument.spreadsheet-template (×1): not an answer: This is a MIME type for an OpenDocument spreadsheet template, not an image format.
+- application/vnd.oasis.opendocument.text (×1): not an answer: This is a MIME type for an OpenDocument text document, not an image format.
+- application/vnd.oasis.opendocument.text-master (×1): not an answer: This is a MIME type for an OpenDocument master document, not an image format.
+- application/vnd.oasis.opendocument.text-master-template (×1): not an answer: This is a MIME type for an OpenDocument master template, not an image format.
+- application/vnd.oasis.opendocument.text-template (×1): not an answer: This is a MIME type for an OpenDocument text template, not an image format.
+- application/vnd.oasis.opendocument.text-web (×1): not an answer: This is a MIME type for an OpenDocument web-page document, not an image format.
+- application/vnd.obn (×1): not an answer: This is a MIME type for an OBN document format, which is not an image format.
+- application/vnd.ocf+cbor (×1): not an answer: This is a MIME type for an OCF CBOR payload used in IoT device frameworks, not an image format.
+- application/vnd.oci.image.manifest.v1+json (×1): not an answer: This is a MIME type for an OCI container image manifest, not an image file format.
+- application/vnd.oftn.l10n+json (×1): not an answer: This is a MIME type for an OFTN localisation JSON format, not an image format.
+- application/vnd.oipf.contentaccessdownload+xml (×1): not an answer: This is a MIME type for an OIPF content-download XML message, not an image format.
+- application/vnd.oipf.contentaccessstreaming+xml (×1): not an answer: This is a MIME type for an OIPF content-streaming XML message, not an image format.
+- application/vnd.oipf.cspg-hexbinary (×1): not an answer: This is a MIME type for an OIPF hex-binary payload, not an image format.
+- application/vnd.oipf.dae.svg+xml (×1): not an answer: This is a MIME type for an OIPF application-environment SVG document, not an image file format.
+- application/vnd.oipf.dae.xhtml+xml (×1): not an answer: This is a MIME type for an OIPF application-environment XHTML document, not an image format.
+- application/vnd.oipf.mippvcontrolmessage+xml (×1): not an answer: This is a MIME type for an OIPF MIPPV control message, not an image format.
+- application/vnd.oipf.pae.gem (×1): not an answer: This is a MIME type for an OIPF PAE gem package, not an image format.
+- application/vnd.oipf.spdiscovery+xml (×1): not an answer: This is a MIME type for an OIPF service-provider discovery XML document, not an image format.
+- application/vnd.oipf.spdlist+xml (×1): not an answer: This is a MIME type for an OIPF service-provider list XML document, not an image format.
+- application/vnd.oipf.ueprofile+xml (×1): not an answer: This is a MIME type for an OIPF user-equipment profile XML document, not an image format.
+- application/vnd.oipf.userprofile+xml (×1): not an answer: This is a MIME type for an OIPF user profile XML document, not an image format.
+- application/vnd.olpc-sugar (×1): not an answer: This is a MIME type for OLPC Sugar activity bundles, not an image format.
+- application/vnd.oma-scws-config (×1): not an answer: This is a MIME type for an OMA smartcard web server configuration, not an image format.
+- application/vnd.oma-scws-http-request (×1): not an answer: A real OMA MIME type for SCWS HTTP requests, not an image file format.
+- application/vnd.oma-scws-http-response (×1): not an answer: A real OMA MIME type for SCWS HTTP responses, not an image file format.
+- application/vnd.oma.bcast.associated-procedure-parameter+xml (×1): not an answer: A real OMA BCAST XML MIME type, not an image file format.
+- application/vnd.oma.bcast.drm-trigger+xml (×1): not an answer: A real OMA BCAST DRM trigger MIME type, not an image file format.
+- application/vnd.oma.bcast.imd+xml (×1): not an answer: A real OMA BCAST XML MIME type for Service Guide metadata, not an image file format.
+- application/vnd.oma.bcast.ltkm (×1): not an answer: A real OMA BCAST MIME type for long-term key messages, not an image file format.
+- application/vnd.oma.bcast.notification+xml (×1): not an answer: A real OMA BCAST XML MIME type for notifications, not an image file format.
+- application/vnd.oma.bcast.provisioningtrigger (×1): not an answer: A real OMA BCAST MIME type for provisioning triggers, not an image file format.
+- application/vnd.oma.bcast.sgboot (×1): not an answer: A real OMA BCAST MIME type for service guide bootstrap, not an image file format.
+- application/vnd.oma.bcast.sgdd+xml (×1): not an answer: A real OMA BCAST XML MIME type for service guide delivery descriptors, not an image file format.
+- application/vnd.oma.bcast.sgdu (×1): not an answer: A real OMA BCAST MIME type for service guide delivery units, not an image file format.
+- application/vnd.oma.bcast.simple-symbol-container (×1): not an answer: A real OMA BCAST MIME type for symbol containers, not an image file format.
+- application/vnd.oma.bcast.smartcard-trigger+xml (×1): not an answer: A real OMA BCAST XML MIME type for smartcard triggers, not an image file format.
+- application/vnd.oma.bcast.sprov+xml (×1): not an answer: A real OMA BCAST XML MIME type for service provisioning, not an image file format.
+- application/vnd.oma.bcast.stkm (×1): not an answer: A real OMA BCAST MIME type for short-term key messages, not an image file format.
+- application/vnd.oma.cab-address-book+xml (×1): not an answer: A real OMA CAB XML MIME type for address books, not an image file format.
+- application/vnd.oma.cab-feature-handler+xml (×1): not an answer: A real OMA CAB XML MIME type for feature handlers, not an image file format.
+- application/vnd.oma.cab-pcc+xml (×1): not an answer: A real OMA CAB XML MIME type for policy control, not an image file format.
+- application/vnd.oma.cab-subs-invite+xml (×1): not an answer: A real OMA CAB XML MIME type for subscription invitations, not an image file format.
+- application/vnd.oma.cab-user-prefs+xml (×1): not an answer: A real OMA CAB XML MIME type for user preferences, not an image file format.
+- application/vnd.oma.dcd (×1): not an answer: A real OMA MIME type for download content descriptors, not an image file format.
+- application/vnd.oma.dcdc (×1): not an answer: A real OMA MIME type for download content descriptor containers, not an image file format.
+- application/vnd.oma.dd2+xml (×1): not an answer: A real OMA XML MIME type for DRM device descriptors, not an image file format.
+- application/vnd.oma.drm.risd+xml (×1): not an answer: A real OMA DRM XML MIME type for rights issuer service descriptors, not an image file format.
+- application/vnd.oma.group-usage-list+xml (×1): not an answer: A real OMA XML MIME type for group usage lists, not an image file format.
+- application/vnd.oma.lwm2m+cbor (×1): not an answer: Vendor application MIME type for LwM2M device data, not an image format.
+- application/vnd.oma.lwm2m+json (×1): not an answer: Vendor application MIME type for LwM2M device data, not an image format.
+- application/vnd.oma.lwm2m+tlv (×1): not an answer: Vendor application MIME type for LwM2M device data, not an image format.
+- application/vnd.oma.pal+xml (×1): not an answer: Vendor application MIME type for an OMA XML document, not an image format.
+- application/vnd.oma.poc.detailed-progress-report+xml (×1): not an answer: Vendor application MIME type for an OMA PoC report, not an image format.
+- application/vnd.oma.poc.final-report+xml (×1): not an answer: Vendor application MIME type for an OMA PoC report, not an image format.
+- application/vnd.oma.poc.groups+xml (×1): not an answer: Vendor application MIME type for OMA PoC group data, not an image format.
+- application/vnd.oma.poc.invocation-descriptor+xml (×1): not an answer: Vendor application MIME type for an OMA PoC descriptor, not an image format.
+- application/vnd.oma.poc.optimized-progress-report+xml (×1): not an answer: Vendor application MIME type for an OMA PoC report, not an image format.
+- application/vnd.oma.push (×1): not an answer: Vendor application MIME type for OMA push messaging, not an image format.
+- application/vnd.oma.scidm.messages+xml (×1): not an answer: Vendor application MIME type for OMA SCIDM messages, not an image format.
+- application/vnd.oma.xcap-directory+xml (×1): not an answer: Vendor application MIME type for an XCAP directory document, not an image format.
+- application/vnd.omads-email+xml (×1): not an answer: Vendor application MIME type for OMA DS email data, not an image format.
+- application/vnd.omads-file+xml (×1): not an answer: Vendor application MIME type for OMA DS file data, not an image format.
+- application/vnd.omads-folder+xml (×1): not an answer: Vendor application MIME type for OMA DS folder data, not an image format.
+- application/vnd.omaloc-supl-init (×1): not an answer: Vendor application MIME type for OMA SUPL location initialisation, not an image format.
+- application/vnd.oms.cellular-cose-content+cbor (×1): not an answer: Vendor application MIME type for CBOR cellular content, not an image format.
+- application/vnd.onepager (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onepagertamp (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onepagertamx (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onepagertat (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onepagertatp (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onepagertatx (×1): not an answer: Vendor application MIME type, not an image file format.
+- application/vnd.onvif.metadata (×1): not an answer: Vendor MIME type for ONVIF camera metadata, not an image format.
+- application/vnd.ootmm.patch+zip (×1): not an answer: Zip-based vendor patch archive type, not an image format.
+- application/vnd.openblox.game+xml (×1): not an answer: A game-data MIME type, not an image format.
+- application/vnd.openblox.game-binary (×1): not an answer: A game-data MIME type, not an image format.
+- application/vnd.openeye.oeb (×1): not an answer: An Open eBook-style document format, not an image format.
+- application/vnd.openprinttag (×1): not an answer: An NFC tag data format for 3D-printing filament, not an image format.
+- application/vnd.openstreetmap.data+xml (×1): not an answer: OpenStreetMap map data, not an image format.
+- application/vnd.opentimestamps.ots (×1): not an answer: An OpenTimestamps proof file, not an image format.
+- application/vnd.openvpi.dspx+json (×1): not an answer: A DiffSinger project file, not an image format.
+- application/vnd.openxmlformats-officedocument.drawing+xml (×1): not an answer: A DrawingML part inside Office Open XML documents, not a standalone image format.
+- application/vnd.openxmlformats-officedocument.theme+xml (×1): not an answer: An Office theme part, not an image format.
+- application/vnd.openxmlformats-officedocument.vmlDrawing (×1): the model's name 'VML' is already in the bank: Vector Markup Language, a W3C-submitted XML vector graphics format used in Office and Outlook.
+- application/vnd.openxmlformats-package.core-properties+xml (×1): not an answer: OOXML package metadata, not an image format.
+- application/vnd.openxmlformats-package.relationships+xml (×1): not an answer: OOXML package relationship data, not an image format.
+- application/vnd.oracle.resource+json (×1): not an answer: An Oracle resource data format, not an image format.
+- application/vnd.orange.indata (×1): not an answer: A vendor data format, not an image format.
+- application/vnd.osa.netdeploy (×1): not an answer: A deployment package type, not an image format.
+- application/vnd.osgeo.mapguide.package (×1): not an answer: A MapGuide mapping package, not an image format.
+- application/vnd.osgi.bundle (×1): not an answer: An OSGi Java module bundle, not an image format.
+- application/vnd.osgi.dp (×1): not an answer: An OSGi deployment package, not an image format.
+- application/vnd.osgi.subsystem (×1): not an answer: An OSGi subsystem archive, not an image format.
+- application/vnd.otps.ct-kip+xml (×1): not an answer: A key-provisioning XML format, not an image format.
+- application/vnd.oxli.countgraph (×1): not an answer: A k-mer count graph from the khmer bioinformatics toolkit, not an image format.
+- application/vnd.pagerduty+json (×1): not an answer: A PagerDuty API data format, not an image format.
+- application/vnd.palm (×1): not an answer: A PalmOS database or document type, not an image format.
+- application/vnd.panoply (×1): not an answer: A vendor data format, not an image format.
+- application/vnd.paos.xml (×1): not an answer: A Liberty Alliance PAOS protocol XML format, not an image format.
+- application/vnd.pasti-stx-disk-image (×1): not an answer: Pasti STX is an Atari ST floppy disk image format, not a raster or vector picture format.
+- application/vnd.patentdive (×1): **to the Inbox** (judge unsure) as application/vnd.patentdive (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.patientecommsdoc (×1): not an answer: This is a healthcare document type, not an image format.
+- application/vnd.pawaafile (×1): **to the Inbox** (judge unsure) as application/vnd.pawaafile (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.pcos (×1): **to the Inbox** (judge unsure) as application/vnd.pcos (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.pebblestream.psosf+zip (×1): not an answer: The +zip suffix marks a generic archive, which is out of scope.
+- application/vnd.penguin-pn.theuip (×1): **to the Inbox** (judge unsure) as application/vnd.penguin-pn.theuip (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.pg.format (×1): **to the Inbox** (judge unsure) as application/vnd.pg.format (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.pg.osasli (×1): **to the Inbox** (judge unsure) as application/vnd.pg.osasli (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.phbk+xml (×1): not an answer: This is an XML phonebook format, not an image format.
+- application/vnd.piaccess.application-licence (×1): not an answer: This is a licence document type, not an image format.
+- application/vnd.picsel (×1): not an answer: Picsel is a document-viewing software vendor, not an image format.
+- application/vnd.pmi.widget (×1): not an answer: This is a widget type, not an image format.
+- application/vnd.pmtiles (×1): not an answer: PMTiles is a single-file container for map tiles, so it falls under the excluded container category.
+- application/vnd.poc.group-advertisement+xml (×1): not an answer: This is an OMA push-to-talk group advertisement document, not an image format.
+- application/vnd.pocketlearn (×1): not an answer: This is an e-learning content type, not an image format.
+- application/vnd.portableweb+zip (×1): not an answer: The +zip suffix marks a generic archive, which is out of scope.
+- application/vnd.powerbuilder6 (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.powerbuilder6-s (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.powerbuilder7 (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.powerbuilder7-s (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.powerbuilder75 (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.powerbuilder75-s (×1): not an answer: PowerBuilder is a development tool, and this type is not an image format.
+- application/vnd.pp.systemverify+xml (×1): not an answer: This is an XML system verification document, not an image format.
+- application/vnd.preminet (×1): **to the Inbox** (judge unsure) as application/vnd.preminet (heisenbug): I do not recognise this vendor MIME type as an image format.
+- application/vnd.previewsystems.box (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.prismatic (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.prml+yaml (×1): not an answer: Vendor application MIME type for a YAML-based data format, not an image format.
+- application/vnd.project-graph (×1): not an answer: Vendor application MIME type for a project graph data format, not an image format.
+- application/vnd.proteus.magazine (×1): not an answer: Vendor application MIME type for a publication format, not an image format.
+- application/vnd.psfs (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.pt.mundusmundi (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.publishare-delta-tree (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.pvi.ptid1 (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.pwg-multiplexed (×1): not an answer: Vendor application MIME type for a print-related format, not a raster or vector image format.
+- application/vnd.pwg-xhtml-print+xml (×1): not an answer: XHTML-based print document type, not an image file format.
+- application/vnd.pyon+json (×1): not an answer: JSON-based vendor data format, not an image file format.
+- application/vnd.qualcomm.brew-app-res (×1): not an answer: Vendor application resource format for Qualcomm BREW apps, not an image file format.
+- application/vnd.quantumsequrity.qnsqy (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.quarantainenet (×1): not an answer: Vendor application MIME type for a non-image format, not a raster or vector image format.
+- application/vnd.quobject-quoxdocument (×1): not an answer: Vendor application MIME type for a document format, not an image file format.
+- application/vnd.radisys.moml+xml (×1): not an answer: XML media-server control markup type, not an image file format.
+- application/vnd.radisys.msml+xml (×1): not an answer: XML media-server control markup type, not an image file format.
+- application/vnd.radisys.msml-audit+xml (×1): not an answer: XML media-server audit markup type, not an image file format.
+- application/vnd.radisys.msml-audit-conf+xml (×1): not an answer: XML media-server audit markup type, not an image file format.
+- application/vnd.radisys.msml-audit-conn+xml (×1): not an answer: XML media-server audit markup type, not an image file format.
+- application/vnd.radisys.msml-audit-dialog+xml (×1): not an answer: XML media-server audit markup type, not an image file format.
+- application/vnd.radisys.msml-audit-stream+xml (×1): not an answer: XML media-server audit markup type, not an image file format.
+- application/vnd.radisys.msml-conf+xml (×1): not an answer: XML media-server conference markup type, not an image file format.
+- application/vnd.radisys.msml-dialog+xml (×1): not an answer: XML media-server dialog markup type, not an image file format.
+- application/vnd.radisys.msml-dialog-base+xml (×1): not an answer: A MIME type for a Radisys MSML dialog document, not an image format.
+- application/vnd.radisys.msml-dialog-fax-detect+xml (×1): not an answer: A MIME type for a Radisys MSML fax-detect dialog, not an image format.
+- application/vnd.radisys.msml-dialog-fax-sendrecv+xml (×1): not an answer: A MIME type for a Radisys MSML fax send/receive dialog, not an image format.
+- application/vnd.radisys.msml-dialog-group+xml (×1): not an answer: A MIME type for a Radisys MSML dialog group, not an image format.
+- application/vnd.radisys.msml-dialog-speech+xml (×1): not an answer: A MIME type for a Radisys MSML speech dialog, not an image format.
+- application/vnd.radisys.msml-dialog-transform+xml (×1): not an answer: A MIME type for a Radisys MSML transform dialog, not an image format.
+- application/vnd.rainstor.data (×1): not an answer: A MIME type for RainStor database data, not an image format.
+- application/vnd.rapid (×1): **to the Inbox** (judge unsure) as application/vnd.rapid (heisenbug): I do not recognise this as an image format, so it goes to review.
+- application/vnd.rar (×1): not an answer: RAR is a generic archive format, which the rules exclude.
+- application/vnd.realvnc.bed (×1): not an answer: A MIME type for RealVNC bookmark/config data, not an image format.
+- application/vnd.recordare.musicxml (×1): not an answer: A MIME type for MusicXML music notation, not an image format.
+- application/vnd.recordare.musicxml+xml (×1): not an answer: A MIME type for MusicXML music notation, not an image format.
+- application/vnd.rego (×1): not an answer: Rego is a policy language, not an image format.
+- application/vnd.relpipe (×1): not an answer: A MIME type for the Relpipe data serialisation format, not an image format.
+- application/vnd.resilient.logic (×1): not an answer: A MIME type for Resilient Logic data, not an image format.
+- application/vnd.restful+json (×1): not an answer: A MIME type for RESTful JSON, not an image format.
+- application/vnd.rig.cryptonote (×1): not an answer: A MIME type for Cryptonote wallet/transaction data, not an image format.
+- application/vnd.route66.link66+xml (×1): not an answer: A MIME type for Route66 Link66 XML data, not an image format.
+- application/vnd.rs-274x (×1): **to the Inbox** as RS-274X (Gerber) (race): RS-274X is the Gerber vector image format used to describe PCB layers.
+- application/vnd.ruckus.download (×1): not an answer: A MIME type for Ruckus download data, not an image format.
+- application/vnd.s3sms (×1): not an answer: A MIME type for S3 SMS messaging data, not an image format.
+- application/vnd.sailingtracker.track (×1): not an answer: A MIME type for SailingTracker track data, not an image format.
+- application/vnd.salvanote.sal (×1): not an answer: A MIME type for SalvaNote data, not an image format.
+- application/vnd.sar (×1): **to the Inbox** (judge unsure) as application/vnd.sar (heisenbug): I do not recognise this as an image format, so it goes to review.
+- application/vnd.sbm.cid (×1): **to the Inbox** (judge unsure) as application/vnd.sbm.cid (heisenbug): I do not recognise this as an image format, so it goes to review.
+- application/vnd.sbm.mid2 (×1): not an answer: A MIME type for a MIDI-family music format, not an image format.
+- application/vnd.scribus (×1): not an answer: The Scribus desktop-publishing document format, not an image format.
+- application/vnd.sealed.3df (×1): not an answer: A SealedMedia DRM wrapper for 3D files, not an image format.
+- application/vnd.sealed.csf (×1): not an answer: A SealedMedia DRM wrapper type, not an image format.
+- application/vnd.sealed.doc (×1): not an answer: A SealedMedia DRM wrapper for Word documents, not an image format.
+- application/vnd.sealed.eml (×1): not an answer: A SealedMedia DRM wrapper for email, not an image format.
+- application/vnd.sealed.mht (×1): not an answer: A SealedMedia DRM wrapper for web archives, not an image format.
+- application/vnd.sealed.net (×1): not an answer: A SealedMedia DRM wrapper type, not an image format.
+- application/vnd.sealed.ppt (×1): not an answer: A SealedMedia DRM wrapper for PowerPoint files, not an image format.
+- application/vnd.sealed.tiff (×1): not an answer: A DRM-sealed wrapper around TIFF content rather than a distinct image format.
+- application/vnd.sealed.xls (×1): not an answer: A SealedMedia DRM wrapper for spreadsheets, not an image format.
+- application/vnd.sealedmedia.softseal.html (×1): not an answer: A SoftSeal DRM wrapper for HTML, not an image format.
+- application/vnd.sealedmedia.softseal.pdf (×1): not an answer: A SoftSeal DRM wrapper for PDF, not an image format.
+- application/vnd.seemail (×1): not an answer: A MIME type for an email-related format, not an image format.
+- application/vnd.seis+json (×1): not an answer: A JSON-based seismic or data format, not an image format.
+- application/vnd.sema (×1): **to the Inbox** (judge unsure) as application/vnd.sema (heisenbug): I can't confirm what this obscure vendor type covers, but it doesn't look like an image format.
+- application/vnd.semd (×1): **to the Inbox** (judge unsure) as application/vnd.semd (heisenbug): I can't confirm what this obscure vendor type covers, but it doesn't look like an image format.
+- application/vnd.semf (×1): **to the Inbox** (judge unsure) as application/vnd.semf (heisenbug): I can't confirm what this obscure vendor type covers, but it doesn't look like an image format.
+- application/vnd.shade-save-file (×1): not an answer: A save-file type for the Shade 3D application, not an image format.
+- application/vnd.shana.informed.formdata (×1): not an answer: A form-data type from the Informed forms software, not an image format.
+- application/vnd.shana.informed.formtemplate (×1): not an answer: A form-template type from the Informed forms software, not an image format.
+- application/vnd.shana.informed.interchange (×1): not an answer: An interchange type from the Informed forms software, not an image format.
+- application/vnd.shana.informed.package (×1): not an answer: A package type from the Informed forms software, not an image format.
+- application/vnd.shootproof+json (×1): not an answer: A JSON API type for the ShootProof photo-sharing service, not an image file format.
+- application/vnd.shopkick+json (×1): not an answer: A JSON type for the Shopkick shopping app, not an image format.
+- application/vnd.shp (×1): not an answer: This is the Esri Shapefile geodata format, which is GIS vector data rather than an image format.
+- application/vnd.shx (×1): not an answer: This is the index sidecar for Shapefiles, which is GIS data rather than an image format.
+- application/vnd.sigrok.session (×1): not an answer: This is a sigrok logic-analyser capture session, not an image format.
+- application/vnd.siren+json (×1): not an answer: Siren is a JSON hypermedia format for APIs, not an image format.
+- application/vnd.sirtx.vmv0 (×1): **to the Inbox** (judge unsure) as application/vnd.sirtx.vmv0 (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.sketchometry (×1): **to the Inbox** (judge unsure) as application/vnd.sketchometry (heisenbug): This appears to be the Sketchometry geometry-sketch format, and I cannot confirm whether it is vector image data.
+- application/vnd.smaf (×1): not an answer: SMAF is Yamaha's mobile audio format, not an image format.
+- application/vnd.smart.notebook (×1): not an answer: This is the SMART Notebook interactive whiteboard document format, not an image format.
+- application/vnd.smart.teacher (×1): not an answer: This is a SMART Teacher lesson document format, not an image format.
+- application/vnd.smintio.portals.archive (×1): not an answer: This is an archive container for Smintio portal content, not an image format.
+- application/vnd.snesdev-page-table (×1): not an answer: This is a SNES development page-table data format, not an image format.
+- application/vnd.softpres-ipf-disk-image (×1): not an answer: This is the SPS/IPF floppy disk-image preservation format, not an image format.
+- application/vnd.software602.filler.form+xml (×1): not an answer: This is a Software602 XML form-filler document format, not an image format.
+- application/vnd.software602.filler.form-xml-zip (×1): not an answer: This is a zipped Software602 XML form-filler document format, not an image format.
+- application/vnd.solent.sdkm+xml (×1): not an answer: This is an XML-based Solent SDKM document format, not an image format.
+- application/vnd.spotfire.dxp (×1): not an answer: This is a TIBCO Spotfire data-analysis package format, not an image format.
+- application/vnd.spotfire.sfs (×1): not an answer: This is the TIBCO Spotfire binary data-store format, not an image format.
+- application/vnd.sqlite3 (×1): not an answer: This is the SQLite database file format, not an image format.
+- application/vnd.sri (×1): **to the Inbox** (judge unsure) as application/vnd.sri (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.sss-cod (×1): **to the Inbox** (judge unsure) as application/vnd.sss-cod (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.sss-dtf (×1): **to the Inbox** (judge unsure) as application/vnd.sss-dtf (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.sss-ntf (×1): **to the Inbox** (judge unsure) as application/vnd.sss-ntf (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.stepmania.package (×1): not an answer: This is a StepMania rhythm-game package format, not an image format.
+- application/vnd.stepmania.stepchart (×1): not an answer: This is a StepMania rhythm-game step-chart format, not an image format.
+- application/vnd.street-stream (×1): **to the Inbox** (judge unsure) as application/vnd.street-stream (heisenbug): I do not recognise this format and cannot confirm whether it is an image format.
+- application/vnd.sun.wadl+xml (×1): not an answer: WADL is an XML description format for web applications, not an image format.
+- application/vnd.supercard-pro-disk-image (×1): not an answer: A disk image dump for the SuperCard Pro device, not a picture format.
+- application/vnd.superfile.super (×1): **to the Inbox** (judge unsure) as superfile.super (heisenbug): I do not recognise this as an image format, so it needs review.
+- application/vnd.sus-calendar (×1): not an answer: A calendar data type, not an image format.
+- application/vnd.svd (×1): **to the Inbox** (judge unsure) as SVD (race): I cannot confirm what this registered type covers, so it needs review.
+- application/vnd.svr.receipt+json (×1): not an answer: A JSON receipt document, not an image format.
+- application/vnd.swiftview-ics (×1): not an answer: An iCalendar-style calendar format, not an image format.
+- application/vnd.sybyl.mol2 (×1): not an answer: Tripos Mol2 is a molecular structure format, not an image format.
+- application/vnd.sycle+xml (×1): **to the Inbox** (judge unsure) as Sycle (heisenbug): I do not recognise this XML format, so it needs review.
+- application/vnd.syft+json (×1): not an answer: Syft's JSON software bill of materials output, not an image format.
+- application/vnd.syncml+xml (×1): not an answer: SyncML is a data synchronisation protocol, not an image format.
+- application/vnd.syncml.dm+wbxml (×1): not an answer: OMA device management data in WBXML, not an image format.
+- application/vnd.syncml.dm+xml (×1): not an answer: OMA device management data in XML, not an image format.
+- application/vnd.syncml.dm.notification (×1): not an answer: A device management notification type, not an image format.
+- application/vnd.syncml.dmddf+wbxml (×1): not an answer: OMA device management description data, not an image format.
+- application/vnd.syncml.dmddf+xml (×1): not an answer: OMA device management description data, not an image format.
+- application/vnd.syncml.dmtnds+wbxml (×1): not an answer: OMA device management tree notification data, not an image format.
+- application/vnd.syncml.dmtnds+xml (×1): not an answer: OMA device management tree notification data, not an image format.
+- application/vnd.syncml.ds.notification (×1): not an answer: A data synchronisation notification type, not an image format.
+- application/vnd.tablafocus.notation (×1): not an answer: A music notation type, not an image format.
+- application/vnd.tableschema+json (×1): not an answer: A JSON table schema description, not an image format.
+- application/vnd.tao.intent-module-archive (×1): not an answer: A generic module archive, not an image format.
+- application/vnd.tcpdump.pcap (×1): not an answer: The pcap packet capture format, not an image format.
+- application/vnd.think-cell.ppttc+json (×1): not an answer: think-cell's JSON chart data for presentations, not an image format.
+- application/vnd.tmd.mediaflex.api+xml (×1): not an answer: A media API XML type, not an image format.
+- application/vnd.tml (×1): not an answer: Registered IANA vendor media type for a non-image data format, not an image format.
+- application/vnd.tmobile-livetv (×1): not an answer: Registered IANA vendor media type for a T-Mobile TV service, not an image format.
+- application/vnd.tri.onesource (×1): not an answer: Registered IANA vendor media type for a document/data format, not an image format.
+- application/vnd.trid.tpt (×1): not an answer: Registered IANA vendor media type for a TRIDENT presentation format, not an image format.
+- application/vnd.triscape.mxs (×1): not an answer: Registered IANA vendor media type for a Triscape data format, not an image format.
+- application/vnd.trueapp (×1): not an answer: Registered IANA vendor media type for an application data format, not an image format.
+- application/vnd.truedoc (×1): not an answer: Registered IANA vendor media type for TrueDoc font/document data, not an image format.
+- application/vnd.ubisoft.webplayer (×1): not an answer: Registered IANA vendor media type for the Ubisoft web player plugin, not an image format.
+- application/vnd.ufdl (×1): not an answer: Registered IANA vendor media type for the UFDL form data format, not an image format.
+- application/vnd.uic.dosipas.v1 (×1): not an answer: Registered IANA vendor media type for UIC DOSIPAS rail ticket data, not an image format.
+- application/vnd.uic.dosipas.v2 (×1): not an answer: Registered IANA vendor media type for UIC DOSIPAS rail ticket data, not an image format.
+- application/vnd.uic.osdm+json (×1): not an answer: Registered IANA vendor media type for UIC OSDM rail data in JSON, not an image format.
+- application/vnd.uic.tlb-fcb (×1): not an answer: Registered IANA vendor media type for UIC rail ticket data, not an image format.
+- application/vnd.uiq.theme (×1): not an answer: Registered IANA vendor media type for a UIQ phone theme file, not an image format.
+- application/vnd.umajin (×1): not an answer: Registered IANA vendor media type for the Umajin application format, not an image format.
+- application/vnd.unity (×1): not an answer: Registered IANA vendor media type for Unity web content, not an image format.
+- application/vnd.uoml+xml (×1): not an answer: Registered IANA vendor media type for UOML XML data, not an image format.
+- application/vnd.uplanet.alert (×1): not an answer: Registered IANA vendor media type for an UP.Link alert message, not an image format.
+- application/vnd.uplanet.alert-wbxml (×1): not an answer: Registered IANA vendor media type for a WBXML-encoded UP.Link alert, not an image format.
+- application/vnd.uplanet.bearer-choice (×1): not an answer: Registered IANA vendor media type for UP.Link bearer-choice data, not an image format.
+- application/vnd.uplanet.bearer-choice-wbxml (×1): not an answer: Registered IANA vendor media type for WBXML-encoded UP.Link bearer-choice data, not an image format.
+- application/vnd.uplanet.cacheop (×1): not an answer: Registered IANA vendor media type for UP.Link cache operations, not an image format.
+- application/vnd.uplanet.cacheop-wbxml (×1): not an answer: Registered IANA vendor media type for WBXML-encoded UP.Link cache operations, not an image format.
+- application/vnd.uplanet.channel (×1): not an answer: Registered IANA vendor media type for UP.Link channel data, not an image format.
+- application/vnd.uplanet.channel-wbxml (×1): not an answer: Registered IANA vendor media type for WBXML-encoded UP.Link channel data, not an image format.
+- application/vnd.uplanet.list (×1): not an answer: OpenWave UP.Link WAP list-content MIME type, not an image format.
+- application/vnd.uplanet.list-wbxml (×1): not an answer: WBXML-encoded OpenWave UP.Link list type, not an image format.
+- application/vnd.uplanet.listcmd (×1): not an answer: OpenWave UP.Link list-command type, not an image format.
+- application/vnd.uplanet.listcmd-wbxml (×1): not an answer: WBXML-encoded OpenWave UP.Link list-command type, not an image format.
+- application/vnd.uplanet.signal (×1): not an answer: OpenWave UP.Link signalling type, not an image format.
+- application/vnd.uri-map (×1): not an answer: URI-to-resource mapping type used for WAP, not an image format.
+- application/vnd.valve.source.material (×1): not an answer: Valve Source engine material definition, not an image file format.
+- application/vnd.vcx (×1): **to the Inbox** (judge unsure) as application/vnd.vcx (heisenbug): I cannot confirm what this registered type covers, so it is referred for review.
+- application/vnd.vd-study (×1): **to the Inbox** (judge unsure) as application/vnd.vd-study (heisenbug): I do not recognise this type, so it is referred for review.
+- application/vnd.vectorworks (×1): not an answer: Vectorworks is a CAD and design application; its native files are not a standard image format.
+- application/vnd.vel+json (×1): **to the Inbox** (judge unsure) as application/vnd.vel+json (heisenbug): I do not recognise this JSON-based type, so it is referred for review.
+- application/vnd.veraison.nvidia-gpu-evidence+json (×1): not an answer: Attestation evidence format for NVIDIA GPUs, not an image format.
+- application/vnd.veraison.tsm-report+cbor (×1): not an answer: Veraison TSM attestation report, not an image format.
+- application/vnd.veraison.tsm-report+json (×1): not an answer: Veraison TSM attestation report, not an image format.
+- application/vnd.verifier-attestation+jwt (×1): not an answer: Verifier attestation token, not an image format.
+- application/vnd.verimatrix.vcas (×1): not an answer: Verimatrix DRM and conditional access data, not an image format.
+- application/vnd.veritone.aion+json (×1): not an answer: Veritone AI analysis output format, not an image format.
+- application/vnd.vertifile.pvf (×1): **to the Inbox** (judge unsure) as application/vnd.vertifile.pvf (heisenbug): I cannot tell what this Vertifile type covers, so it is referred for review.
+- application/vnd.veryant.thin (×1): not an answer: Veryant thin-client type, not an image format.
+- application/vnd.ves.encrypted (×1): not an answer: Encrypted container type, not an image format.
+- application/vnd.vidsoft.vidconference (×1): not an answer: Video conferencing data type, not an image format.
+- application/vnd.vimina.vma (×1): **to the Inbox** (judge unsure) as application/vnd.vimina.vma (heisenbug): I do not recognise this type, so it is referred for review.
+- application/vnd.visio (×1): not an answer: Microsoft Visio diagram format, a diagramming document rather than an image format.
+- application/vnd.visionary (×1): **to the Inbox** (judge unsure) as application/vnd.visionary (heisenbug): I do not recognise this type, so it is referred for review.
+- application/vnd.vividence.scriptfile (×1): not an answer: Vividence usability-testing script file, not an image format.
+- application/vnd.vocalshaper.vsp4 (×1): not an answer: A vendor MIME type for a VocalShaper audio project file, not an image format.
+- application/vnd.vsf (×1): **to the Inbox** (judge unsure) as application/vnd.vsf (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.vuq (×1): **to the Inbox** (judge unsure) as application/vnd.vuq (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wantverse (×1): **to the Inbox** (judge unsure) as application/vnd.wantverse (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wap.sic (×1): not an answer: WAP Service Indication container, a push-messaging format, not an image.
+- application/vnd.wap.slc (×1): not an answer: WAP Service Loading container, a push-messaging format, not an image.
+- application/vnd.wap.wbxml (×1): not an answer: WAP Binary XML, a compact XML encoding, not an image.
+- application/vnd.wap.wmlc (×1): not an answer: Compiled WML, a WAP markup format, not an image.
+- application/vnd.wap.wmlscriptc (×1): not an answer: Compiled WMLScript, a WAP scripting format, not an image.
+- application/vnd.wasmflow.wafl (×1): **to the Inbox** (judge unsure) as application/vnd.wasmflow.wafl (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.webturbo (×1): **to the Inbox** (judge unsure) as application/vnd.webturbo (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wfa.dpp (×1): not an answer: Wi-Fi Alliance Device Provisioning Protocol, not an image.
+- application/vnd.wfa.p2p (×1): not an answer: Wi-Fi Alliance peer-to-peer protocol, not an image.
+- application/vnd.wfa.wsc (×1): not an answer: Wi-Fi Simple Configuration, not an image.
+- application/vnd.windows.devicepairing (×1): not an answer: A Windows device pairing type, not an image.
+- application/vnd.wiredwebservices.wws (×1): **to the Inbox** (judge unsure) as application/vnd.wiredwebservices.wws (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wmap (×1): **to the Inbox** (judge unsure) as application/vnd.wmap (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wmc (×1): not an answer: Associated with Windows Media Center, not an image format.
+- application/vnd.wmf.bootstrap (×1): not an answer: A Windows Media Foundation bootstrap type for streaming, not the WMF image format.
+- application/vnd.wolfram.mathematica (×1): not an answer: Mathematica notebook type, not an image format.
+- application/vnd.wolfram.mathematica.package (×1): not an answer: Mathematica package type, not an image format.
+- application/vnd.wolfram.player (×1): not an answer: Wolfram Player document type, not an image format.
+- application/vnd.wordlift (×1): not an answer: WordLift semantic-web data type, not an image.
+- application/vnd.wordperfect (×1): not an answer: WordPerfect word-processing document type, not an image.
+- application/vnd.wqd (×1): **to the Inbox** (judge unsure) as application/vnd.wqd (heisenbug): I cannot confirm what this vendor type identifies, so it goes to review.
+- application/vnd.wrq-hp3000-labelled (×1): not an answer: HP 3000 labelled tape data format, not an image format.
+- application/vnd.wt.stf (×1): not an answer: Wireless telephony STF data format, not an image format.
+- application/vnd.wv.csp+wbxml (×1): not an answer: WAP Wireless Village CSP protocol data, not an image format.
+- application/vnd.wv.csp+xml (×1): not an answer: WAP Wireless Village CSP protocol data, not an image format.
+- application/vnd.wv.ssp+xml (×1): not an answer: WAP Wireless Village SSP protocol data, not an image format.
+- application/vnd.xacml+json (×1): not an answer: XACML access-control policy format, not an image format.
+- application/vnd.xara (×1): **to the Inbox** as Xara XAR (heisenbug): XAR is the native vector graphics file format of Xara Designer/Xara Xtreme.
+- application/vnd.xarin.cpj (×1): **to the Inbox** (judge unsure) as Xarin CPJ (heisenbug): Unrecognised Xarin format; cannot confirm it is an image format.
+- application/vnd.xcdn (×1): **to the Inbox** (judge unsure) as Xcdn (heisenbug): Unrecognised format name; cannot tell whether it is an image format.
+- application/vnd.xecrets-encrypted (×1): not an answer: Xecrets encrypted file container, not an image format.
+- application/vnd.xfdl (×1): not an answer: XFDL XML forms description format, not an image format.
+- application/vnd.xfdl.webform (×1): not an answer: XFDL web form format, not an image format.
+- application/vnd.xmi+xml (×1): not an answer: XMI model interchange format, not an image format.
+- application/vnd.xmpie.cpkg (×1): not an answer: XMPie personalization package, not an image format.
+- application/vnd.xmpie.dpkg (×1): not an answer: XMPie personalization package, not an image format.
+- application/vnd.xmpie.plan (×1): not an answer: XMPie production plan data, not an image format.
+- application/vnd.xmpie.ppkg (×1): not an answer: XMPie personalization package, not an image format.
+- application/vnd.xmpie.xlim (×1): not an answer: XMPie XLIM data format, not an image format.
+- application/vnd.yamaha.hv-dic (×1): not an answer: Yamaha HV dictionary data, not an image format.
+- application/vnd.yamaha.hv-script (×1): not an answer: Yamaha HV script data, not an image format.
+- application/vnd.yamaha.hv-voice (×1): not an answer: Yamaha HV voice data, not an image format.
+- application/vnd.yamaha.openscoreformat (×1): not an answer: Open Score Format music notation, not an image format.
+- application/vnd.yamaha.openscoreformat.osfpvg+xml (×1): **to the Inbox** (judge unsure) as Yamaha OSFPVG (heisenbug): Vector graphics part of Open Score Format; unsure whether it counts as an image file format.
+- application/vnd.yamaha.remote-setup (×1): not an answer: Yamaha remote setup data, not an image format.
+- application/vnd.yamaha.smaf-audio (×1): not an answer: SMAF audio format, not an image format.
+- application/vnd.yamaha.smaf-phrase (×1): not an answer: A Yamaha SMAF audio/phrase MIME type, not an image format.
+- application/vnd.yamaha.through-ngn (×1): not an answer: A Yamaha telecom MIME type, not an image format.
+- application/vnd.yamaha.tunnel-udpencap (×1): not an answer: A Yamaha network tunnelling MIME type, not an image format.
+- application/vnd.yaoweme (×1): not an answer: A vendor MIME type for a non-image application.
+- application/vnd.yellowriver-custom-menu (×1): not an answer: A vendor MIME type for a menu/UI definition, not an image format.
+- application/vnd.youtube.yt (×1): not an answer: A YouTube-related MIME type, not an image format.
+- application/vnd.zoho-document.writer (×1): not an answer: A Zoho Writer document MIME type, not an image format.
+- application/vnd.zoho-presentation.show (×1): not an answer: A Zoho Show presentation MIME type, not an image format.
+- application/vnd.zoho.spreadsheetml.sheet (×1): not an answer: A Zoho spreadsheet MIME type, not an image format.
+- application/vnd.zul (×1): not an answer: A vendor MIME type for a non-image application.
+- application/vnd.zzazz.deck+xml (×1): not an answer: A vendor XML MIME type for a deck/presentation, not an image format.
+- application/voicexml+xml (×1): not an answer: The VoiceXML dialog markup MIME type, not an image format.
+- application/voucher-cms+json (×1): not an answer: A voucher-signing MIME type, not an image format.
+- application/voucher-jws+json (×1): not an answer: A voucher-signing MIME type, not an image format.
+- application/vp+cose (×1): not an answer: A verifiable-presentation MIME type, not an image format.
+- application/vp+jwt (×1): not an answer: A verifiable-presentation MIME type, not an image format.
+- application/vp+sd-jwt (×1): not an answer: A verifiable-presentation MIME type, not an image format.
+- application/vq-rtcpxr (×1): not an answer: A VoIP quality-reporting MIME type, not an image format.
+- application/wasm (×1): not an answer: The WebAssembly binary MIME type, not an image format.
+- application/watcherinfo+xml (×1): not an answer: A SIP presence XML MIME type, not an image format.
+- application/webpush-options+json (×1): not an answer: A Web Push options MIME type, not an image format.
+- application/whoispp-query (×1): not an answer: A Whois++ query MIME type, not an image format.
+- application/whoispp-response (×1): not an answer: A Whois++ response MIME type, not an image format.
+- application/widget (×1): not an answer: The W3C widget packaging MIME type, not an image format.
+- application/wita (×1): not an answer: A Wang Information Transfer Architecture MIME type, not an image format.
+- application/wordperfect5.1 (×1): not an answer: This is a MIME type for WordPerfect word-processing documents, not an image format.
+- application/wsdl+xml (×1): not an answer: This is a MIME type for WSDL web-service descriptions, not an image format.
+- application/wspolicy+xml (×1): not an answer: This is a MIME type for WS-Policy XML documents, not an image format.
+- application/x-pki-message (×1): not an answer: This is a MIME type for PKI messages, not an image format.
+- application/x-www-form-urlencoded (×1): not an answer: This is the MIME type for URL-encoded HTML form data, not an image format.
+- application/x-x509-ca-cert (×1): not an answer: This is a MIME type for X.509 CA certificates, not an image format.
+- application/x-x509-ca-ra-cert (×1): not an answer: This is a MIME type for X.509 CA and RA certificate chains, not an image format.
+- application/x-x509-next-ca-cert (×1): not an answer: This is a MIME type for X.509 next-CA certificates, not an image format.
+- application/x400-bp (×1): not an answer: This is a MIME type for X.400 body parts in messaging, not an image format.
+- application/xacml+xml (×1): not an answer: This is a MIME type for XACML access-control policies, not an image format.
+- application/xcap-att+xml (×1): not an answer: This is a MIME type for XCAP attribute documents, not an image format.
+- application/xcap-caps+xml (×1): not an answer: This is a MIME type for XCAP capabilities documents, not an image format.
+- application/xcap-diff+xml (×1): not an answer: This is a MIME type for XCAP diff documents, not an image format.
+- application/xcap-el+xml (×1): not an answer: This is a MIME type for XCAP element-list documents, not an image format.
+- application/xcap-error+xml (×1): not an answer: This is a MIME type for XCAP error documents, not an image format.
+- application/xcap-ns+xml (×1): not an answer: This is a MIME type for XCAP namespace documents, not an image format.
+- application/xcon-conference-info+xml (×1): not an answer: This is a MIME type for XCON conference-information documents, not an image format.
+- application/xcon-conference-info-diff+xml (×1): not an answer: This is a MIME type for XCON conference-information diff documents, not an image format.
+- application/xenc+xml (×1): not an answer: This is a MIME type for XML Encryption documents, not an image format.
+- application/xfdf (×1): not an answer: XFDF is the XML Forms Data Format for PDF form data, not an image format.
+- application/xhtml+xml (×1): not an answer: This is the MIME type for XHTML web pages, not an image format.
+- application/xliff+xml (×1): not an answer: This is a MIME type for XLIFF localisation files, not an image format.
+- application/xml-dtd (×1): not an answer: This is a MIME type for XML Document Type Definitions, not an image format.
+- application/xml-external-parsed-entity (×1): not an answer: This is a MIME type for external XML parsed entities, not an image format.
+- application/xml-patch+xml (×1): not an answer: This is a MIME type for XML patch documents, not an image format.
+- application/xmpp+xml (×1): not an answer: A MIME type for XMPP XML streams, not an image format.
+- application/xop+xml (×1): not an answer: A MIME type for XML-binary Optimized Packaging, not an image format.
+- application/xslt+xml (×1): not an answer: A MIME type for XSLT stylesheets, not an image format.
+- application/xv+xml (×1): not an answer: A MIME type for an XML-based format that is not an image format.
+- application/yaml (×1): not an answer: A MIME type for YAML data, not an image format.
+- application/yang (×1): not an answer: A MIME type for YANG data-modelling language, not an image format.
+- application/yang-data+cbor (×1): not an answer: A MIME type for YANG data encoded as CBOR, not an image format.
+- application/yang-data+json (×1): not an answer: A MIME type for YANG data encoded as JSON, not an image format.
+- application/yang-data+xml (×1): not an answer: A MIME type for YANG data encoded as XML, not an image format.
+- application/yang-patch+json (×1): not an answer: A MIME type for YANG patch data in JSON, not an image format.
+- application/yang-patch+xml (×1): not an answer: A MIME type for YANG patch data in XML, not an image format.
+- application/yang-sid+json (×1): not an answer: A MIME type for YANG schema item identifiers in JSON, not an image format.
+- application/yin+xml (×1): not an answer: A MIME type for the XML form of YANG, not an image format.
+- application/zlib (×1): not an answer: A MIME type for zlib compressed data, not an image format.
+- application/zstd (×1): not an answer: A MIME type for Zstandard compressed data, not an image format.
+- aprimo&celltick.com (×1): not an answer: An email-style address, not an image format.
+- armands.strazds&medienhaus-bremen.de (×1): not an answer: An email-style address, not an image format.
+- arnegerdes&uniqueobject.com (×1): not an answer: An email-style address, not an image format.
+- aschoedl&think-cell.com (×1): not an answer: An email-style address, not an image format.
+- ashrae&ashrae.org (×1): not an answer: An email-style address, not an image format.
+- assoc&intercon.roc.servtech.com (×1): not an answer: An email-style address, not an image format.
+- astrand&cendio.se (×1): not an answer: An email-style address, not an image format.
+- ateffahi&dtg.org.uk (×1): not an answer: An email-style address, not an image format.
+- atsc-dynamic-event-message (×1): not an answer: An ATSC broadcast message type, not an image format.
+- audio/1d-interleaved-parityfec (×1): not an answer: An RTP payload format for audio, not an image format.
+- audio/AMR (×1): not an answer: A real audio codec MIME type (AMR speech), not an image format.
+- audio/AMR-WB (×1): not an answer: A real audio codec MIME type (AMR wideband speech), not an image format.
+- audio/ATRAC-ADVANCED-LOSSLESS (×1): not an answer: A real Sony audio codec MIME type, not an image format.
+- audio/ATRAC-X (×1): not an answer: A real Sony audio codec MIME type, not an image format.
+- audio/ATRAC3 (×1): not an answer: A real Sony audio codec MIME type, not an image format.
+- audio/BV16 (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/BV32 (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/CN (×1): not an answer: The RTP comfort-noise MIME type, not an image format.
+- audio/DAT12 (×1): not an answer: A real audio codec MIME type, not an image format.
+- audio/DV (×1): not an answer: A real audio MIME type for DV audio, not an image format.
+- audio/DVI4 (×1): not an answer: A real audio codec MIME type, not an image format.
+- audio/EVRC (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/EVRC-QCP (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/EVRC0 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRC1 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCB (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/EVRCB0 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCB1 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCNW (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/EVRCNW0 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCNW1 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCWB (×1): not an answer: A real speech codec MIME type, not an image format.
+- audio/EVRCWB0 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVRCWB1 (×1): not an answer: A real speech codec MIME type variant, not an image format.
+- audio/EVS (×1): not an answer: A real speech and audio codec MIME type, not an image format.
+- audio/G711-0 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G719 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G722 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G7221 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G723 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G726-16 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G726-24 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G726-32 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G726-40 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G728 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G729 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G7291 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G729D (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/G729E (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/GSM (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/GSM-EFR (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/GSM-HR-08 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/L16 (×1): not an answer: Audio PCM format identifier, not an image file format.
+- audio/L20 (×1): not an answer: Audio PCM format identifier, not an image file format.
+- audio/L24 (×1): not an answer: Audio PCM format identifier, not an image file format.
+- audio/L8 (×1): not an answer: Audio PCM format identifier, not an image file format.
+- audio/LPC (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/MELP (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/MELP1200 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/MELP2400 (×1): not an answer: Audio codec identifier, not an image file format.
+- audio/MELP600 (×1): not an answer: A MIME type for an audio speech codec, not an image file format.
+- audio/MP4A-LATM (×1): not an answer: A MIME type for an audio transport (AAC in LATM), not an image file format.
+- audio/MPA (×1): not an answer: A MIME type for MPEG audio, not an image file format.
+- audio/PCMA (×1): not an answer: A MIME type for G.711 A-law audio, not an image file format.
+- audio/PCMA-WB (×1): not an answer: A MIME type for wideband G.711 A-law audio, not an image file format.
+- audio/PCMU (×1): not an answer: A MIME type for G.711 mu-law audio, not an image file format.
+- audio/PCMU-WB (×1): not an answer: A MIME type for wideband G.711 mu-law audio, not an image file format.
+- audio/QCELP (×1): not an answer: A MIME type for a Qualcomm speech codec, not an image file format.
+- audio/RED (×1): not an answer: A MIME type for RFC 2198 redundant audio payloads, not an image file format.
+- audio/SMV (×1): not an answer: A MIME type for the SMV speech codec, not an image file format.
+- audio/SMV-QCP (×1): not an answer: A MIME type for an SMV speech codec variant, not an image file format.
+- audio/SMV0 (×1): not an answer: A MIME type for an SMV speech codec variant, not an image file format.
+- audio/TETRA_ACELP (×1): not an answer: A MIME type for the TETRA ACELP speech codec, not an image file format.
+- audio/TETRA_ACELP_BB (×1): not an answer: A MIME type for the TETRA ACELP wideband speech codec, not an image file format.
+- audio/TSVCIS (×1): not an answer: A MIME type for an audio codec (TSVCIS), not an image file format.
+- audio/UEMCLIP (×1): not an answer: A MIME type for an audio codec (UEMCLIP), not an image file format.
+- audio/VDVI (×1): not an answer: A MIME type for the VDVI audio codec, not an image file format.
+- audio/VMR-WB (×1): not an answer: A MIME type for the VMR-WB speech codec, not an image file format.
+- audio/dsr-es201108 (×1): not an answer: A MIME type for an ETSI distributed speech recognition audio format, not an image file format.
+- audio/dsr-es202050 (×1): not an answer: A MIME type for an ETSI distributed speech recognition audio format, not an image file format.
+- audio/dsr-es202211 (×1): not an answer: A MIME type for an ETSI distributed speech recognition audio format, not an image file format.
+- audio/dsr-es202212 (×1): not an answer: A MIME type for an ETSI distributed speech recognition audio format, not an image file format.
+- audio/iLBC (×1): not an answer: A MIME type for the iLBC speech codec, not an image file format.
+- audio/ip-mr_v2.5 (×1): not an answer: A MIME type for an audio codec (IP-MR v2.5), not an image file format.
+- audio/mobile-xmf (×1): not an answer: A MIME type for Mobile XMF audio (a MIDI-based format), not an image file format.
+- audio/mpa-robust (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/mpeg4-generic (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/prs.elupon-eua (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/rtp-enc-aescm128 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/rtploopback (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/telephone-event (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.3gpp.iufp (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.4SB (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.CELP (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.audiokoz (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.blockfact.facta (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.cisco.nse (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.cmles.radio-events (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.cns.anp1 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.cns.inf1 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dece.audio (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.digital-winds (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dlna.adts (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.heaac.1 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.heaac.2 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.mlp (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.mps (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.pl2 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.pl2x (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.pl2z (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/vnd.dolby.pulse.1 (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.dts.hd (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.dts.uhd (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.dvb.file (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.everad.plj (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.hns.audio (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.lucent.voice (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.ms-playready.media.pya (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.nokia.mobile-xmf (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.nortel.vbk (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.nuera.ecelp4800 (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.nuera.ecelp7470 (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.nuera.ecelp9600 (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.octel.sbc (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.opennbs.nbs (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.presonus.multitrack (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.rhetorex.32kadpcm (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.sealedmedia.softseal.mpeg (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vnd.vmx.cvsd (×1): not an answer: Audio MIME type, not an image file format.
+- audio/vorbis-config (×1): not an answer: Audio MIME type, not an image file format.
+- automationml-aml+xml (×1): not an answer: AutomationML is an engineering-data XML format, not an image format.
+- automationml-amlx+zip (×1): not an answer: AutomationML is an engineering-data container format, not an image format.
+- autostereogram (×1): not an answer: A type of image picture, not a file format.
+- avalonjson.1&ben.hinman.me (×1): not an answer: Not a format name; looks like a domain-style string.
+- b.fallenstein&gmx.de (×1): not an answer: An email-style address, not an image format.
+- b_mccolgan&hotmail.com (×1): not an answer: An email address, not an image file format.
+- background-image (×1): not an answer: A CSS property, not an image file format.
+- batch-SMTP (×1): not an answer: A mail transfer protocol, not an image file format.
+- bayard&ctcexchange.com (×1): not an answer: An email address, not an image file format.
+- bediako.george&georgetownsoftware.house (×1): not an answer: An email address, not an image file format.
+- ben&shootproof.com (×1): not an answer: An email address, not an image file format.
+- ben.vanhartingsveldt&yocto.com (×1): not an answer: An email address, not an image file format.
+- benedikt&resilient-group.de (×1): not an answer: An email address, not an image file format.
+- benson&basistech.com (×1): not an answer: An email address, not an image file format.
+- bernd.wenzel&asam.net (×1): not an answer: An email address, not an image file format.
+- bestie&mayf.pink (×1): not an answer: An email address, not an image file format.
+- betsy.fanning&pdfa.org (×1): not an answer: An email address, not an image file format.
+- bi-level (×1): not an answer: A term for 1-bit colour depth, not a named image file format.
+- bill&janssen.org (×1): not an answer: An email address, not an image file format.
+- bill.zou&dts.com (×1): not an answer: An email address, not an image file format.
+- billappleton&dreamfactory.com (×1): not an answer: An email address, not an image file format.
+- binary file (×1): not an answer: A generic category of file, not a named image file format.
+- biopax-discuss&googlegroups.org (×1): not an answer: A mailing list address, not an image file format.
+- biznis&regadou.net (×1): not an answer: An email address, not an image file format.
+- bjorn.blissing&vantor.com (×1): not an answer: An email address, not an image file format.
+- bjorn.harrtell&gmail.com (×1): not an answer: An email address, not an image file format.
+- bjorn.wennerstrom&synergenix.se (×1): not an answer: An email address, not an image file format.
+- bkidwell&opentext.com (×1): not an answer: An email address, not an image file format.
+- bkumar&lightspeedaudiolabs.com (×1): not an answer: An email address, not an image file format.
+- blend (×1): not an answer: Blend is a 3D scene file format (.blend), not an image file format.
+- boris&virtue3d.com (×1): not an answer: An email-style address, not an image file format.
+- boris.opalic&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- bpenteco&boi.hp.com (×1): not an answer: An email-style address, not an image file format.
+- brad_chase&bitstream.com (×1): not an answer: An email-style address, not an image file format.
+- braden&endoframe.com (×1): not an answer: An email-style address, not an image file format.
+- brao&bitfone.com (×1): not an answer: An email-style address, not an image file format.
+- brent_moore&byu.edu (×1): not an answer: An email-style address, not an image file format.
+- brett.mcdowell&ieee-isto.org (×1): not an answer: An email-style address, not an image file format.
+- briank&terisa.com (×1): not an answer: An email-style address, not an image file format.
+- bruno.chatras&orange.com (×1): not an answer: An email-style address, not an image file format.
+- bryan.sullivan&att.com (×1): not an answer: An email-style address, not an image file format.
+- bryn&dynamiccontentgroup.com (×1): not an answer: An email-style address, not an image file format.
+- business&majikah.solutions (×1): not an answer: An email-style address, not an image file format.
+- bzip2 (×1): not an answer: A compression program and format, not an image file format.
+- campbell&redsox.bsw.com (×1): not an answer: An email-style address, not an image file format.
+- cbas&rhymbox.com (×1): not an answer: An email-style address, not an image file format.
+- cbradney&zip.com.au (×1): not an answer: An email-style address, not an image file format.
+- cconcolato&netflix.com (×1): not an answer: An email-style address, not an image file format.
+- ceich&enphaseenergy.com (×1): not an answer: An email-style address, not an image file format.
+- cermmarek&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- cewhite&llamagraphics.com (×1): not an answer: An email-style address, not an image file format.
+- chad.trabant&earthscope.org (×1): not an answer: An email-style address, not an image file format.
+- chandhok&within.com (×1): not an answer: An email-style address, not an image file format.
+- chandra&muvee.com (×1): not an answer: An email-style address, not an image file format.
+- charles.engelke&infotechfl.com (×1): not an answer: An email-style address, not an image file format.
+- chenxu&chinamobile.com (×1): not an answer: Email address, not an image file format.
+- chet.ensign&oasis-open.org (×1): not an answer: Email address, not an image file format.
+- chorman64&gmail.com (×1): not an answer: Email address, not an image file format.
+- chris&charabaruk.com (×1): not an answer: Email address, not an image file format.
+- chris&nomotic.ai (×1): not an answer: Email address, not an image file format.
+- chris.rae&microsoft.com (×1): not an answer: Email address, not an image file format.
+- christian&patentdive.com (×1): not an answer: Email address, not an image file format.
+- christian.herrero&huawei.com (×1): not an answer: Email address, not an image file format.
+- christopher.gales&informix.com (×1): not an answer: Email address, not an image file format.
+- christopher.smith+iana&artsquare.com (×1): not an answer: Email address, not an image file format.
+- cid-edhoc+cbor-seq (×1): not an answer: IETF media-type-style identifier for EDHOC over CBOR, not an image format.
+- cld&illuscio.com (×1): not an answer: Email address, not an image file format.
+- clemens&ladisch.de (×1): not an answer: Email address, not an image file format.
+- client-authentication+jwt (×1): not an answer: Authentication token type, not an image format.
+- cliff&solenttec.net (×1): not an answer: Email address, not an image file format.
+- cloudevents+json (×1): not an answer: CloudEvents media type, not an image format.
+- cloudevents-batch+json (×1): not an answer: CloudEvents batch media type, not an image format.
+- clueit&airzip.com (×1): not an answer: Email address, not an image file format.
+- cncfcloudevents&gmail.com (×1): not an answer: Email address, not an image file format.
+- color (×1): not an answer: Generic word, not a named image file format.
+- color depths (×1): not an answer: Concept phrase, not an image file format.
+- committed to a royalty-free release (×1): not an answer: Page text, not an image file format.
+- commonworkflowlanguage&sfconservancy.org (×1): not an answer: Email address, not an image file format.
+- computer terminals (×1): not an answer: Device category, not an image file format.
+- concise-problem-details+cbor (×1): not an answer: IETF media-type-style identifier for CBOR problem details, not an image format.
+- conference-info+xml (×1): not an answer: This is a MIME type for XML conference data, not an image format.
+- contact&covac-software.com (×1): not an answer: This is an email-style address, not an image format.
+- contact&gridheap.com (×1): not an answer: This is an email-style address, not an image format.
+- contact&r74n.com (×1): not an answer: This is an email-style address, not an image format.
+- contact-standards&op3ft.org (×1): not an answer: This is an email-style address, not an image format.
+- convert (×1): not an answer: This is an ImageMagick command name, not an image file format.
+- cose-c509-cert+cbor (×1): not an answer: This is a CBOR/COSE certificate media type, not an image format.
+- cose-c509-crtemplate+cbor (×1): not an answer: This is a CBOR/COSE media type, not an image format.
+- cose-c509-pem+cbor (×1): not an answer: This is a CBOR/COSE media type, not an image format.
+- cose-c509-pkcs10+cbor (×1): not an answer: This is a CBOR/COSE media type, not an image format.
+- cose-c509-privkey+cbor (×1): not an answer: This is a CBOR/COSE media type, not an image format.
+- cose-certhash+cbor (×1): not an answer: This is a CBOR/COSE media type, not an image format.
+- craig&eyesopen.com (×1): not an answer: This is an email-style address, not an image format.
+- crindzebra&sjimo.dev (×1): not an answer: This is an email-style address, not an image format.
+- csnazell&astraea-software.com (×1): not an answer: This is an email-style address, not an image format.
+- cxh&eecs.berkeley.edu (×1): not an answer: This is an email-style address, not an image format.
+- d.flassig&pytha.de (×1): not an answer: This is an email-style address, not an image format.
+- d3e3e3&gmail.com (×1): not an answer: This is an email-style address, not an image format.
+- daniel.cejchan&prusa3d.cz (×1): not an answer: This is an email-style address, not an image format.
+- danielgarthsims&gmail.com (×1): not an answer: This is an email-style address, not an image format.
+- danielsc&microsoft.com (×1): not an answer: This is an email-style address, not an image format.
+- danpl&microsoft.com (×1): not an answer: This is an email-style address, not an image format.
+- data (×1): not an answer: This is a generic term for information, not an image format.
+- data compression ratio (×1): not an answer: This is a metric for compression, not an image format.
+- david&3adesign.co.uk (×1): not an answer: This is an email-style address, not an image format.
+- david&wordlift.io (×1): not an answer: An email address, not an image file format.
+- david.brossard&axiomatics.com (×1): not an answer: An email address, not an image file format.
+- david.petersen&sealedmedia.com (×1): not an answer: An email address, not an image file format.
+- david.waltermire&nist.gov (×1): not an answer: An email address, not an image file format.
+- davidl&lmert.com (×1): not an answer: An email address, not an image file format.
+- davidparker&davidparker.com (×1): not an answer: An email address, not an image file format.
+- dclunie&dclunie.com (×1): not an answer: An email address, not an image file format.
+- dcrocker@mordor.stanford.edu%3E%3Cbr%3E (×1): not an answer: Email address with leftover HTML page text, not an image format.
+- ddufeu&neurolanguage.com (×1): not an answer: An email address, not an image file format.
+- deansl&microsoft.com (×1): not an answer: An email address, not an image file format.
+- debian-policy&lists.debian.org (×1): not an answer: A mailing list address, not an image file format.
+- depth (×1): not an answer: A word for a depth buffer or dimension, not an image file format.
+- derek&friendlysoftware.com (×1): not an answer: An email address, not an image file format.
+- design (×1): not an answer: A general word, not an image file format.
+- dev&matthewquinn.me (×1): not an answer: An email address, not an image file format.
+- dev+aion&veritone.com (×1): not an answer: An email address, not an image file format.
+- dev-portage&gentoo.org (×1): not an answer: A mailing list address, not an image file format.
+- developers&pagerduty.com (×1): not an answer: A mailing list address, not an image file format.
+- development&banana.ch (×1): not an answer: A mailing list address, not an image file format.
+- development&celsys.com (×1): not an answer: A mailing list address, not an image file format.
+- development&pco.de (×1): not an answer: A mailing list address, not an image file format.
+- dfurbeck&blackberry.com (×1): not an answer: An email address, not an image file format.
+- dglazer&best.com (×1): not an answer: An email address, not an image file format.
+- dguy&powersoft.com (×1): not an answer: An email address, not an image file format.
+- dick&businesscyberguardian.com (×1): not an answer: An email address, not an image file format.
+- dicom&dicomstandard.org (×1): not an answer: Looks like page text, an email-style address from a DICOM document rather than a format name.
+- dir.standards&smpte.org (×1): not an answer: Looks like an email-style address from SMPTE page text, not a format name.
+- dirk&kenamea.com (×1): not an answer: An email-style address, not a file format.
+- dirk.farin&gmail.com (×1): not an answer: An email-style address, not a file format.
+- discrete cosine transform (×1): not an answer: A mathematical transform used in codecs such as JPEG, not an image file format.
+- disposition-notification (×1): not an answer: An email header field name (Disposition-Notification-To), not an image format.
+- dithered (×1): not an answer: An adjective describing an image-processing technique, not a file format.
+- dithering (×1): not an answer: An image-processing technique, not a file format.
+- ditto-dev&eclipse.org (×1): not an answer: An email-style address from Eclipse mailing-list text, not a file format.
+- divon&genozip.com (×1): not an answer: An email-style address, not a file format.
+- dmanning&uwi.com (×1): not an answer: An email-style address, not a file format.
+- dmould&airzip.com (×1): not an answer: An email-style address, not a file format.
+- dneto&google.com (×1): not an answer: An email-style address, not a file format.
+- docs.microsoft.com/en-us/windows/desktop/gdi/bitmap-storage (×1): not an answer: A documentation URL about bitmap storage, not a format name.
+- document use (×1): not an answer: A generic phrase, not an image file format.
+- dominique&medicalholodeck.com (×1): not an answer: An email-style address, not a file format.
+- donahue&kodak.com (×1): not an answer: An email-style address, not a file format.
+- donmendelson&silver-flash.net (×1): not an answer: An email-style address, not a file format.
+- doug.serres&hummingbird.com (×1): not an answer: An email-style address, not a file format.
+- dovid&acucorp.com (×1): not an answer: An email-style address, not a file format.
+- draft-demosra-mtsv-01 (×1): not an answer: An IETF Internet-Draft identifier, not an image format.
+- dwf (×1): **to the Inbox** (judge unsure) as DWF (heisenbug): Autodesk Design Web Format is a CAD publishing format, arguably vector but not a usual image format, so a reviewer should decide.
+- dwg (×1): **to the Inbox** (judge unsure) as DWG (race): AutoCAD drawing format is a vector CAD database, arguably vector but not usually counted as an image format, so a reviewer should decide.
+- dxf (×1): **to the Inbox** (judge unsure) as DXF (race): Drawing Exchange Format is a vector CAD interchange format, arguably vector but not usually counted as an image format, so a reviewer should decide.
+- early video games (×1): not an answer: A topic phrase, not an image file format.
+- eb2m-mrt&asahi-net.or.jp (×1): not an answer: This is an email address, not an image file format.
+- ebruno&solution-soft.com (×1): not an answer: This is an email address, not an image file format.
+- echoinbyte&gmail.com (×1): not an answer: This is an email address, not an image file format.
+- eduardo&eonflux.ai (×1): not an answer: This is an email address, not an image file format.
+- edwin&edwindigital.co (×1): not an answer: This is an email address, not an image file format.
+- egbert&blockfact.io (×1): not an answer: This is an email address, not an image file format.
+- eheredia&microsoft.com (×1): not an answer: This is an email address, not an image file format.
+- eile&esmertec.com (×1): not an answer: This is an email address, not an image file format.
+- electronic test equipment (×1): not an answer: This is a generic phrase, not an image file format.
+- elliott.brown&num.uk (×1): not an answer: This is an email address, not an image file format.
+- ellson&research.att.com (×1): not an answer: This is an email address, not an image file format.
+- emailariabk&gmail.com (×1): not an answer: This is an email address, not an image file format.
+- entity-statement+jwt (×1): not an answer: This is a JWT-based federation media type, not an image format.
+- epub-maintenance&w3.org (×1): not an answer: This is an email-style address; EPUB is an ebook format, not an image format.
+- eric at w3.org (×1): not an answer: This is an email address, not an image file format.
+- eric.turcotte&ericsson.com (×1): not an answer: This is an email address, not an image file format.
+- ericfl&MICROSOFT.com (×1): not an answer: This is an email address, not an image file format.
+- ericle&microsoft.com (×1): not an answer: This is an email address, not an image file format.
+- erik.ronstrom&doremir.com (×1): not an answer: This is an email address, not an image file format.
+- etay&emultek.co.il (×1): not an answer: This is an email address, not an image file format.
+- ewedel&meridian-data.com (×1): not an answer: This is an email address, not an image file format.
+- expect-ct-report+json (×1): not an answer: This is an HTTP reporting media type, not an image format.
+- explicit-registration-response+jwt (×1): not an answer: This is a JWT-based protocol message type, not an image format.
+- favicon (×1): not an answer: A favicon is a site icon concept, not a named image file format (the usual files are ICO or PNG).
+- fawad&candle.dev (×1): not an answer: This is an email address, not an image file format.
+- fdsn-wg2-data&fdsn.org (×1): not an answer: Looks like an email address, not an image format.
+- fenner&aristanetworks.com (×1): not an answer: Email address, not an image format.
+- fhir-director&hl7.org (×1): not an answer: Email address, not an image format.
+- file format (×1): not an answer: Generic phrase, not a named image format.
+- filename extension (×1): not an answer: A naming convention, not an image format.
+- files (×1): not an answer: Generic word, not a named image format.
+- finngaertner&protonmail.com (×1): not an answer: Email address, not an image format.
+- fix&fixtrading.org (×1): not an answer: Email address, not an image format.
+- fkilcommins&gmail.com (×1): not an answer: Email address, not an image format.
+- flexstor&ozone.FMI.FI (×1): not an answer: Email address, not an image format.
+- flippmoke&gmail.com (×1): not an answer: Email address, not an image format.
+- floersch&echo.sound.net (×1): not an answer: Email address, not an image format.
+- flt (×1): **to the Inbox** (judge unsure) as FLT (heisenbug): Unrecognised as an image format; needs reviewer check.
+- fmp014&email.mot.com (×1): not an answer: Email address, not an image format.
+- format&archiphi.ai (×1): not an answer: Email address, not an image format.
+- formats&salvanote.com (×1): not an answer: Email address, not an image format.
+- forrybg.hh&gmail.com (×1): not an answer: Email address, not an image format.
+- fpirsch&geocube.fr (×1): not an answer: Email address, not an image format.
+- fraenz&frieder.es (×1): not an answer: Email address, not an image format.
+- framework-attributes+xml (×1): not an answer: A MIME-style XML label, not an image format.
+- franck&k1info.com (×1): not an answer: Email address, not an image format.
+- frank&tri-dsystems.com (×1): not an answer: Email address, not an image format.
+- frank.wiebeler&dev4agriculture.de (×1): not an answer: Email address, not an image format.
+- frank.yong.yang&ericsson.com (×1): not an answer: Email address, not an image format.
+- frankxiong&chipnuts.com (×1): not an answer: Email address, not an image format.
+- franz&1000minds.com (×1): not an answer: An email-style address, not an image file format.
+- frederik.temmermans&vub.be (×1): not an answer: An email-style address, not an image file format.
+- freetype2 (×1): not an answer: FreeType is a font-rendering library, not an image file format.
+- frey&genomatix.de (×1): not an answer: An email-style address, not an image file format.
+- fujii&centurysys.co.jp (×1): not an answer: An email-style address, not an image file format.
+- fumio.tanabe&fujixerox.co.jp (×1): not an answer: An email-style address, not an image file format.
+- gadams&waynesworld.ucsd.edu (×1): not an answer: An email-style address, not an image file format.
+- gandert.am&pg.com (×1): not an answer: An email-style address, not an image file format.
+- ganeshprabhu&zohocorp.com (×1): not an answer: An email-style address, not an image file format.
+- gary.adams&sun.com (×1): not an answer: An email-style address, not an image file format.
+- gary.ellison&intertrust.com (×1): not an answer: An email-style address, not an image file format.
+- gayatri&informix.com (×1): not an answer: An email-style address, not an image file format.
+- gaz&bitplane.net (×1): not an answer: An email-style address, not an image file format.
+- gedcom&familysearch.org (×1): not an answer: An email-style address; GEDCOM is a genealogy data format, not an image format.
+- generational degradation (×1): not an answer: A phrase about copying quality loss, not an image file format.
+- geopackage+sqlite3 (×1): not an answer: GeoPackage is a geospatial SQLite database container, not an image file format.
+- ghowes&cambridgesoft.com (×1): not an answer: An email-style address, not an image file format.
+- gil.bernabeu&globalglatform.org (×1): not an answer: An email-style address, not an image file format.
+- giulio&giuliozambon.org (×1): not an answer: An email-style address, not an image file format.
+- giuseppe.naccarato&picsel.com (×1): not an answer: An email-style address, not an image file format.
+- glTFIANA&microsoft.com (×1): not an answer: An email-style address; glTF is a 3D model format, not an image format.
+- glennf&qualcomm.com (×1): not an answer: An email-style address, not an image file format.
+- global-delivery-status (×1): not an answer: An email delivery-status field name, not an image file format.
+- global-disposition-notification (×1): not an answer: An email read-receipt header name, not an image file format.
+- gnap-binding-jws (×1): not an answer: A GNAP authorization protocol term, not an image file format.
+- gnap-binding-jwsd (×1): not an answer: A GNAP/JOSE specification identifier, not an image format.
+- gnap-binding-rotation-jws (×1): not an answer: A GNAP/JOSE specification identifier, not an image format.
+- gnap-binding-rotation-jwsd (×1): not an answer: A GNAP/JOSE specification identifier, not an image format.
+- gparsons&nortelnetworks.com (×1): not an answer: An email address, not an image format.
+- gpeacock&palm.com (×1): not an answer: An email address, not an image format.
+- grammar-ref-list (×1): not an answer: A document-markup identifier, not an image format.
+- graphical (×1): not an answer: An adjective, not a named image format.
+- green&colourspace.net (×1): not an answer: An email address, not an image format.
+- greg_scratchley&intuit.com (×1): not an answer: An email address, not an image format.
+- gregoryjward&gmail.com (×1): not an answer: An email address, not an image format.
+- gregv&lucent.com (×1): not an answer: An email address, not an image format.
+- gregva&microsoft.com (×1): not an answer: An email address, not an image format.
+- grothoff&gnu.org (×1): not an answer: An email address, not an image format.
+- gsands&tycoint.com (×1): not an answer: An email address, not an image format.
+- gselzler&shana.com (×1): not an answer: An email address, not an image format.
+- guy&alum.mit.edu (×1): not an answer: An email address, not an image format.
+- guyu&rd.oda.epson.co.jp (×1): not an answer: An email address, not an image format.
+- gzimmermann at acm.org (×1): not an answer: An email address written in prose form, not an image format.
+- gzip (×1): not an answer: A compression tool and format, not an image format.
+- hans.busch&de.bosch.com (×1): not an answer: An email address, not an image format.
+- harms&film-it.co.za (×1): not an answer: An email address, not an image format.
+- heikkivesalainen&yahoo.com (×1): not an answer: An email address, not an image format.
+- heintz&adobe.com (×1): not an answer: An email address, not an image format.
+- heinz.schuetz&bint.ch (×1): not an answer: An email address, not an image format.
+- hello&excelano.com (×1): not an answer: An email address, not an image format.
+- hello&falsify.dev (×1): not an answer: Email-style address, not an image file format.
+- hello&glauca.digital (×1): not an answer: Email-style address, not an image file format.
+- hello&quantumsequrity.com (×1): not an answer: Email-style address, not an image file format.
+- hello&tablafocus.com (×1): not an answer: Email-style address, not an image file format.
+- helmee&my.cybank.net (×1): not an answer: Email-style address, not an image file format.
+- help&broadband-forum.org (×1): not an answer: Email-style address, not an image file format.
+- help&hdfgroup.org (×1): not an answer: Email-style address, not an image file format.
+- helpdesk&ecma-international.org (×1): not an answer: Email-style address, not an image file format.
+- helpdesk&omaorg.org (×1): not an answer: Email-style address, not an image file format.
+- hemant&kinar.com (×1): not an answer: Email-style address, not an image file format.
+- henke&henke37.cjb.net (×1): not an answer: Email-style address, not an image file format.
+- henry&zoo.utoronto.ca (×1): not an answer: Email-style address, not an image file format.
+- henryf&mediastation.com (×1): not an answer: Email-style address, not an image file format.
+- herve&kasparian.eu (×1): not an answer: Email-style address, not an image file format.
+- heungsub&subl.ee (×1): not an answer: Email-style address, not an image file format.
+- holstege&firstfloor.com (×1): not an answer: Email-style address, not an image file format.
+- hostmaster&aaltronav.eu (×1): not an answer: Email-style address, not an image file format.
+- howard.wang&huawei.com (×1): not an answer: Email-style address, not an image file format.
+- hp2xx (×1): not an answer: Name of a GNU conversion tool, not an image file format.
+- hscheidler&quark.com (×1): not an answer: Email-style address, not an image file format.
+- http://www.3mf.io/specification (×1): not an answer: Web address for a 3D model format, not a raster or vector image format.
+- http://www.JTC_1sc34.org/repository/0661.pdf (×1): not an answer: Document link, not an image file format.
+- http://www.aes.org (×1): not an answer: Web address of an organisation, not an image file format.
+- http://www.hl7.org (×1): not an answer: Web address of a health standards body, not an image file format.
+- http://www.iso.org/iso/JTC_1_home.html (×1): not an answer: Web address of a standards committee page, not an image file format.
+- http://www.khronos.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- http://www.opengeospatial.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- http://www.sis.se/ (×1): not an answer: A website URL for a standards body, not an image file format.
+- http://www.smpte.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- http://www.w3.org/ (×1): not an answer: A website URL for a standards body, not an image file format.
+- http://www.w3.org/TR/MathML3/appendixb.html (×1): not an answer: A URL to a MathML spec page, which is not an image format.
+- http://www.w3.org/TR/SVG/mimereg.html (×1): not an answer: A URL to an SVG spec page; the name SVG is not given, only a link.
+- https://c2pa.org (×1): not an answer: A website URL for the C2PA provenance standard, not an image file format.
+- https://developers.google.com/speed/webp/ (×1): not an answer: A URL to a WebP documentation page, not a format name.
+- https://github.com/toml-lang/toml/issues/870 (×1): not an answer: A GitHub issue URL for TOML, which is a config format, not an image format.
+- https://lists.openid.net/mailman/listinfo/openid-specs-ab (×1): not an answer: A mailing list URL, not an image file format.
+- https://tracker.orgmode.org/ (×1): not an answer: A website URL for Org-mode's bug tracker, not an image file format.
+- https://trustedcomputinggroup.org (×1): not an answer: A website URL for an industry group, not an image file format.
+- https://wmo.int/ (×1): not an answer: A website URL for an intergovernmental body, not an image file format.
+- https://www.astm.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- https://www.cdisc.org/ (×1): not an answer: A website URL for a standards body, not an image file format.
+- https://www.cta.tech (×1): not an answer: A website URL for an industry group, not an image file format.
+- https://www.ieee.org (×1): not an answer: A website URL for a professional body, not an image file format.
+- https://www.imsglobal.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- https://www.iso.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- https://www.itu.int (×1): not an answer: A website URL for an intergovernmental body, not an image file format.
+- https://www.nena.org (×1): not an answer: A website URL for an industry group, not an image file format.
+- https://www.oasis-open.org (×1): not an answer: A website URL for a standards body, not an image file format.
+- https://www.prostep.org/ (×1): not an answer: A website URL for an industry association, not an image file format.
+- https://www.qt.io (×1): not an answer: A website URL for the Qt company, not an image file format.
+- https://www.tmforum.org (×1): not an answer: A URL, not an image file format.
+- https://www.w3.org/TR/css (×1): not an answer: A URL to W3C CSS documents, not an image file format.
+- https://www.w3.org/community/shacl (×1): not an answer: A URL to a W3C community group, not an image file format.
+- https://www.whatwg.org/ (×1): not an answer: A URL to the WHATWG site, not an image file format.
+- huth&tuxfamily.org (×1): not an answer: An email-style address, not an image file format.
+- hvidsten&gac.edu (×1): not an answer: An email-style address, not an image file format.
+- iLBC (×1): not an answer: A speech audio codec, not an image file format.
+- iain&easykaraoke.com (×1): not an answer: An email-style address, not an image file format.
+- iana&gbp.gaige.net (×1): not an answer: An email-style address, not an image file format.
+- iana&godotengine.org (×1): not an answer: An email-style address, not an image file format.
+- iana&mermaid.js.org (×1): not an answer: An email-style address, not an image file format.
+- iana&pragmaticomm.com (×1): not an answer: An email-style address, not an image file format.
+- iana&uliklumpp.com (×1): not an answer: An email-style address, not an image file format.
+- iana-contact&f-secure.com (×1): not an answer: An email-style address, not an image file format.
+- iana-contact&frantovo.cz (×1): not an answer: An email-style address, not an image file format.
+- iana-registrar&uplanet.com (×1): not an answer: An email-style address, not an image file format.
+- iana-requests&trustedcomputinggroup.org (×1): not an answer: An email-style address, not an image file format.
+- iana2&daverobin.com (×1): not an answer: An email-style address, not an image file format.
+- ibe-key-request+xml (×1): not an answer: An IANA MIME subtype for identity-based encryption, not an image file format.
+- ibe-pkg-reply+xml (×1): not an answer: An IANA MIME subtype for identity-based encryption, not an image file format.
+- ich&stefan-gies.com (×1): not an answer: An email-style address, not an image file format.
+- iferber&netvision.net.il (×1): not an answer: An email-style address, not an image file format.
+- igor.afanasyev&sap.com (×1): not an answer: An email-style address, not an image file format.
+- igor.lima&wehate.dev (×1): not an answer: An email-style address, not an image file format.
+- ikeda&tokoyo.faith.co.jp (×1): not an answer: An email-style address, not an image file format.
+- ilan.mahalal&gemalto.com (×1): not an answer: An email-style address, not an image format.
+- im-iscomposing+xml (×1): not an answer: A MIME type for instant-messaging composing indicators, not an image format.
+- image file compression (×1): not an answer: A generic concept, not a named format.
+- image file formats (×1): not an answer: A generic phrase restating the question, not a named format.
+- image.avif.compliance_strictness (×1): not an answer: Looks like a configuration key or option name, not a format.
+- image/heic-sequence (×1): the model's name 'HEIC sequence' is **in the Inbox only: still rejected in play**: Registered MIME type for animated HEIC (HEIF) image sequences.
+- image/heif-sequence (×1): the model's name 'HEIF sequence' is **in the Inbox only: still rejected in play**: Registered MIME type for HEIF image sequences, a raster image format.
+- image/jxrA (×1): **to the Inbox** (judge unsure) as image/jxrA (heisenbug): Not recognised as a named JPEG XR variant; needs reviewer check.
+- image/jxrS (×1): **to the Inbox** (judge unsure) as image/jxrS (heisenbug): Not recognised as a named JPEG XR variant; needs reviewer check.
+- image/pwg-raster (×1): the model's name 'PWG Raster' is already in the bank: PWG raster format (PWG 5102.4) for printer raster data, a real raster image format.
+- image/vnd.adobe.photoshop (×1): **to the Inbox** as Photoshop PSD (npe): Adobe Photoshop's native PSD raster image format.
+- image/vnd.airzip.accelerator.azv (×1): **to the Inbox** (judge unsure) as image/vnd.airzip.accelerator.azv (heisenbug): AirZip AZV type is unfamiliar and may be a compressed-data format; needs reviewer check.
+- image/vnd.blockfact.facti (×1): **to the Inbox** (judge unsure) as image/vnd.blockfact.facti (heisenbug): Unfamiliar vendor image type; needs reviewer check.
+- image/vnd.cns.inf2 (×1): **to the Inbox** (judge unsure) as image/vnd.cns.inf2 (heisenbug): Unfamiliar vendor image type; needs reviewer check.
+- image/vnd.dece.graphic (×1): **to the Inbox** as DECE graphic (heisenbug): Registered graphic format from the DECE (UltraViolet) ecosystem, a profile of raster and vector images.
+- image/vnd.dvb.subtitle (×1): not an answer: DVB subtitle bitmaps are a broadcast stream component, not a standalone image file format.
+- image/vnd.fastbidsheet (×1): **to the Inbox** (judge unsure) as image/vnd.fastbidsheet (heisenbug): Unfamiliar vendor image type; needs reviewer check.
+- image/vnd.fujixerox.edmics-mmr (×1): **to the Inbox** as EDMICS MMR (heisenbug): Fuji Xerox EDMICS raster format with MMR compression, used for engineering documents.
+- image/vnd.fujixerox.edmics-rlc (×1): **to the Inbox** as EDMICS RLC (heisenbug): Fuji Xerox EDMICS raster format with run-length compression, used for engineering documents.
+- image/vnd.globalgraphics.pgb (×1): **to the Inbox** (judge unsure) as image/vnd.globalgraphics.pgb (heisenbug): Possibly a Global Graphics print raster format; not confident enough to confirm.
+- image/vnd.imgformats.ssimf (×1): **to the Inbox** (judge unsure) as image/vnd.imgformats.ssimf (heisenbug): Unfamiliar vendor image type; needs reviewer check.
+- image/vnd.microsoft.icon (×1): the model's name 'ICO' is already in the bank: Microsoft's Windows icon format, a raster image format.
+- image/vnd.mozilla.apng (×1): the model's name 'APNG' is already in the bank: Animated PNG, a raster image format extending PNG.
+- image/vnd.ms-modi (×1): **to the Inbox** as Microsoft Document Imaging (MODI) (heisenbug): Microsoft Document Imaging format, a TIFF-based raster image format.
+- image/vnd.net-fpx (×1): the model's name 'FlashPix' is already in the bank: FlashPix (FPX), a multi-resolution raster image format.
+- image/vnd.pco.b16 (×1): **to the Inbox** as PCO B16 (race): A registered raster image format (PCO B16) with an IANA media type.
+- image/vnd.radiance (×1): the model's name 'Radiance HDR' is already in the bank: The Radiance RGBE high-dynamic-range raster image format.
+- image/vnd.sealed.png (×1): **to the Inbox** as Sealed PNG (heisenbug): A registered SealedMedia variant of the PNG raster image format.
+- image/vnd.sealedmedia.softseal.gif (×1): **to the Inbox** as Softseal GIF (heisenbug): A registered SealedMedia Softseal variant of the GIF raster image format.
+- image/vnd.sealedmedia.softseal.jpg (×1): **to the Inbox** as Softseal JPEG (heisenbug): A registered SealedMedia Softseal variant of the JPEG raster image format.
+- image/vnd.tencent.tap (×1): **to the Inbox** as Tencent TAP (heisenbug): A registered Tencent raster image format (TAP) with an IANA media type.
+- image/vnd.valve.source.texture (×1): **to the Inbox** as Valve VTF (race): Valve Texture Format, a raster texture image format used by the Source engine.
+- image/vnd.wap.wbmp (×1): the model's name 'WBMP' is already in the bank: Wireless Bitmap, a monochrome raster image format for WAP devices.
+- image/vnd.zbrush.pcx (×1): the model's name 'PCX' is already in the bank: The PCX raster image format, registered under a ZBrush media type.
+- imedland&dtg.org.uk (×1): not an answer: An obfuscated email address, not an image format.
+- improve it (×1): not an answer: Page text, not an image format.
+- improve this section (×1): not an answer: Page text, not an image format.
+- indexed color (×1): not an answer: A colour model concept, not a file format.
+- info&asyncapi.io (×1): not an answer: An obfuscated email address, not an image format.
+- info&dynamicapplicationinterface.io (×1): not an answer: An obfuscated email address, not an image format.
+- info&fluxtime.com (×1): not an answer: An obfuscated email address, not an image format.
+- info&quarantainenet.nl (×1): not an answer: An obfuscated email address, not an image format.
+- info&verimatrix.com (×1): not an answer: An obfuscated email address, not an image format.
+- info&wolfram.com (×1): not an answer: An obfuscated email address, not an image format.
+- info&wwsmigrate.com (×1): not an answer: An obfuscated email address, not an image format.
+- info-mime-obn&blaupunkt.de (×1): not an answer: An obfuscated email address, not an image format.
+- ingo.hammann&ppi.de (×1): not an answer: An obfuscated email address, not an image format.
+- ingo.hofmann&iis.fraunhofer.de (×1): not an answer: An obfuscated email address, not an image format.
+- inline citations (×1): not an answer: Wikipedia page text, not an image format.
+- installer-mime&group.apple.com (×1): not an answer: An obfuscated email address, not an image format.
+- interlacing (×1): not an answer: Interlacing is a scanning technique that some formats support, not an image file format itself.
+- interoperability (×1): not an answer: Interoperability is a general property of systems, not an image file format.
+- ioseb.dzmanashvili&gmail.com (×1): not an answer: This is an email address, not an image file format.
+- irakli&gmail.com (×1): not an answer: This is an email address, not an image file format.
+- j.alama&fct.unl.pt (×1): not an answer: This is an email address, not an image file format.
+- j.falkenberg&cabgmbh.com (×1): not an answer: This is an email address, not an image file format.
+- jag.raman&oracle.com (×1): not an answer: This is an email address, not an image file format.
+- jaime&d-vision.com (×1): not an answer: This is an email address, not an image file format.
+- james&dimensionengineering.com (×1): not an answer: This is an email address, not an image file format.
+- james&rootstudio.co.uk (×1): not an answer: This is an email address, not an image file format.
+- james-minnis&glimpse-of-tomorrow.com (×1): not an answer: This is an email address, not an image file format.
+- jamie&umajin.com (×1): not an answer: This is an email address, not an image file format.
+- jancona&constantcontact.com (×1): not an answer: This is an email address, not an image file format.
+- janine&novadigm.com (×1): not an answer: This is an email address, not an image file format.
+- jann&microsoft.com (×1): not an answer: This is an email address, not an image file format.
+- janos.sonntag&mail.de (×1): not an answer: This is an email address, not an image file format.
+- jans&dracoblue.de (×1): not an answer: This is an email address, not an image file format.
+- jason&invariant.pro (×1): not an answer: This is an email address, not an image file format.
+- jason.birch&osgeo.org (×1): not an answer: This is an email address, not an image file format.
+- jason.cloud&dolby.com (×1): not an answer: This is an email address, not an image file format.
+- jason.pratt&autodesk.com (×1): not an answer: This is an email address, not an image file format.
+- jasper (×1): not an answer: JasPer is a JPEG 2000 codec library, not an image file format; the formats are JPEG 2000 variants.
+- javier.fernandez&wu.ac.at (×1): not an answer: This is an email address, not an image file format.
+- jay&aethersystems.com (×1): not an answer: This is an email address, not an image file format.
+- jbennett&inspiration.com (×1): not an answer: This is an email address, not an image file format.
+- jberry&macports.org (×1): not an answer: This is an email address, not an image format.
+- jbigkit (×1): not an answer: JBIG-Kit is a compression library for the JBIG format, not an image file format itself.
+- jbj1&ultraemail.net (×1): not an answer: This is an email address, not an image format.
+- jclark&dbvision.net (×1): not an answer: This is an email address, not an image format.
+- jdoggett&tiac.net (×1): not an answer: This is an email address, not an image format.
+- jean-baptiste.henry&thomson.net (×1): not an answer: This is an email address, not an image format.
+- jerome.marcon&alcatel-lucent.com (×1): not an answer: This is an email address, not an image format.
+- jessmc&microsoft.com (×1): not an answer: This is an email address, not an image format.
+- jharris&ruckusnetwork.com (×1): not an answer: This is an email address, not an image format.
+- jiangt&digitalwave.cn (×1): not an answer: This is an email address, not an image format.
+- jiwan.han&etsi.org (×1): not an answer: This is an email address, not an image format.
+- jneitz&smarttech.com (×1): not an answer: This is an email address, not an image format.
+- jniedfeldt&americature.org (×1): not an answer: This is an email address, not an image format.
+- jodim&softsource.com (×1): not an answer: This is an email address, not an image format.
+- joeysmith&gmail.com (×1): not an answer: This is an email address, not an image format.
+- johann.terblanche&sycle.net (×1): not an answer: This is an email address, not an image format.
+- johannes&fiduswriter.org (×1): not an answer: This is an email address, not an image format.
+- john&paladin.demon.co.uk (×1): not an answer: This is an email address, not an image format.
+- john.brinkman&adobe.com (×1): not an answer: This is an email address, not an image format.
+- john.kemp&earthlink.net (×1): not an answer: This is an email address, not an image format.
+- johnp&redhat.com (×1): not an answer: This is an email address, not an image format.
+- johnstonskj&gmail.com (×1): not an answer: This is an email address, not an image format.
+- jones.lu&ericsson.com (×1): not an answer: This is an email address, not an image format.
+- jouko.tenhunen&nokia.com (×1): not an answer: This is an email address, not an image format.
+- jpan&pocketlearn.com (×1): not an answer: This is an email address, not an image format.
+- jpeg.org/jpeg/ (×1): not an answer: A URL for the JPEG project's website, not a format name.
+- jpgoulet&cmles.com (×1): not an answer: Email-style address, not an image format.
+- jrwick&renlearn.com (×1): not an answer: Email-style address, not an image format.
+- json-patch-query+json (×1): not an answer: A media-type-style string for JSON Patch, not an image format.
+- jspiller&criticaltools.com (×1): not an answer: Email-style address, not an image format.
+- jswanson&insors.com (×1): not an answer: Email-style address, not an image format.
+- juern.laun&gmx.de (×1): not an answer: Email-style address, not an image format.
+- julien.grange&francetelecom.com (×1): not an answer: Email-style address, not an image format.
+- junn.sato&toshiba.co.jp (×1): not an answer: Email-style address, not an image format.
+- justhu at microsoft.com (×1): not an answer: Email-style address, not an image format.
+- jw&fjeldgruppen.dk (×1): not an answer: Email-style address, not an image format.
+- jwhitaker&atsc.org (×1): not an answer: Email-style address, not an image format.
+- jxrA (×1): **to the Inbox** (judge unsure) as jxrA (leak): Looks like a garbled 'jxr' (JPEG XR), but the typed string itself is not a recognised name, so a reviewer should check it.
+- jxrS (×1): **to the Inbox** (judge unsure) as jxrS (leak): Looks like a garbled 'jxr' (JPEG XR), but the typed string itself is not a recognised name, so a reviewer should check it.
+- kamurray&nds.com (×1): not an answer: Email-style address, not an image format.
+- kazuya.iimura.pa&fujifilm.com (×1): not an answer: Email-style address, not an image format.
+- keitaro.ishida.yu&fujifilm.com (×1): not an answer: Email-style address, not an image format.
+- kerrick&kerrickstaley.com (×1): not an answer: Email-style address, not an image format.
+- kevinlau&microsoft.com (×1): not an answer: Email-style address, not an image format.
+- kfujii&japannet.or.jp (×1): not an answer: Email-style address, not an image format.
+- khemcr&cpu.cp.eng.chula.ac.th (×1): not an answer: Email-style address, not an image format.
+- khmer-project&idyll.org (×1): not an answer: Email-style address, not an image format.
+- khronos&callow.im (×1): not an answer: Email-style address; Khronos is a standards body, not a format.
+- kkester&digitalriver.com (×1): not an answer: Email-style address, not an image format.
+- kortenkamp&cinderella.de (×1): not an answer: Email-style address, not an image format.
+- kpml-request+xml (×1): not an answer: A SIP/XML MIME media type, not an image file format.
+- kpml-response+xml (×1): not an answer: A SIP/XML MIME media type, not an image file format.
+- kris.durski&verumsecuritas.com (×1): not an answer: An email address, not an image file format.
+- ksemenenko&managed-code.com (×1): not an answer: An email address, not an image file format.
+- kspalaiologos&gmail.com (×1): not an answer: An email address, not an image file format.
+- kstewart&linuxfoundation.org (×1): not an answer: An email address, not an image file format.
+- kswiber&gmail.com (×1): not an answer: An email address, not an image file format.
+- kyunghun.jung&samsung.com (×1): not an answer: An email address, not an image file format.
+- lacing (×1): not an answer: Not an image file format.
+- laramiem&btv.ibm.com (×1): not an answer: An email address, not an image file format.
+- laser shows (×1): not an answer: A entertainment display, not an image file format.
+- lee.harding&circuitpeople.com (×1): not an answer: An email address, not an image file format.
+- lengyel&terathon.com (×1): not an answer: An email address, not an image file format.
+- leonb&research.att.com (×1): not an answer: An email address, not an image file format.
+- liability (×1): not an answer: Not an image file format.
+- libxml2 (×1): not an answer: An XML parsing library, not an image file format.
+- lidel&ipshipyard.com (×1): not an answer: An email address, not an image file format.
+- light field (×1): not an answer: A imaging concept, not a named image file format.
+- lindner&mudhoney.micro.umn.edu (×1): not an answer: An email address, not an image file format.
+- liu.qiancen&freelog.com (×1): not an answer: An email address, not an image file format.
+- lkettner&nvidia.com (×1): not an answer: An email address, not an image file format.
+- lmattson&imsglobal.org (×1): not an answer: An email address, not an image file format.
+- lmikusia&blava-s.bratisla.ingr.com (×1): not an answer: An email address, not an image file format.
+- lmitchell&tmforum.org (×1): not an answer: An email address, not an image file format.
+- load-control+xml (×1): not an answer: A SIP/XML MIME media type, not an image file format.
+- lossless (×1): not an answer: A compression property, not an image file format.
+- lossless compression (×1): not an answer: A compression method, not an image file format.
+- lossy (×1): not an answer: A compression property, not an image file format.
+- lossy compression (×1): not an answer: A compression method, not an image file format.
+- lottie-dev&googlegroups.com (×1): not an answer: An email address, not an image file format.
+- lrosenth&adobe.com (×1): not an answer: An email address, not an image file format.
+- lucas&g3pix.com.br (×1): not an answer: An email address, not an image file format.
+- luket&intertrust.com (×1): not an answer: An email address, not an image file format.
+- lyes.mokraoui&gis.fm (×1): not an answer: An email address, not an image file format.
+- m.benders&fabylon.net (×1): not an answer: An email address, not an image file format.
+- m_director_iptc&dial.pipex.com (×1): not an answer: An email address, not an image file format.
+- magnus&rsasecurity.com (×1): not an answer: An email address, not an image file format.
+- maik&xstandoff.net (×1): not an answer: An email address, not an image file format.
+- mail&danielfett.de (×1): not an answer: An email address, not an image file format.
+- mail&tobyinkster.co.uk (×1): not an answer: An email address, not an image file format.
+- maintainer&portableweb.org (×1): not an answer: An email address, not an image file format.
+- manivannans&zohocorp.com (×1): not an answer: An email address, not an image file format.
+- marc.hadley&sun.com (×1): not an answer: An email address, not an image file format.
+- marcos&marcosc.com (×1): not an answer: An email address, not an image file format.
+- marcs&itc.kodak.com (×1): not an answer: An email address, not an image file format.
+- marcus.bueschleb&googlemail.com (×1): not an answer: An email address, not an image file format.
+- mario&demuth-ww.de (×1): not an answer: An email address, not an image file format.
+- mark&getusroi.com (×1): not an answer: An email address, not an image file format.
+- mark.olleson&yamaha.co.uk (×1): not an answer: An email address, not an image file format.
+- mark.otaris&openmailbox.org (×1): not an answer: An email address, not an image file format.
+- markr&vividence.com (×1): not an answer: An email address, not an image file format.
+- markus&geogebra.org (×1): not an answer: An email address, not an image file format.
+- markus.strehle&sap.com (×1): not an answer: An email address, not an image file format.
+- martin.bailey&globalgraphics.com (×1): not an answer: An email address, not an image file format.
+- martin.cizek&cuzk.cz (×1): not an answer: An email address, not an image file format.
+- martin.haug&typst.app (×1): not an answer: An email address, not an image file format.
+- martin.lambert&sealedmedia.com (×1): not an answer: An email address, not an image file format.
+- masaaki_hirai&mb1.nkc.co.jp (×1): not an answer: An email address, not an image file format.
+- masanori.murai&mb.softbank.co.jp (×1): not an answer: An email address, not an image file format.
+- mashbridge+iana&google.com (×1): not an answer: An email address, not an image file format.
+- massimo.bertoli&veryant.com (×1): not an answer: An email address, not an image file format.
+- mathml-content+xml (×1): not an answer: A MathML MIME type for mathematical content, not an image file format.
+- mathml-presentation+xml (×1): not an answer: A MathML MIME type for mathematical presentation, not an image file format.
+- matin.bavardi&gmail.com (×1): not an answer: An email address, not an image file format.
+- matt.kern&cyantechnology.com (×1): not an answer: An email address, not an image file format.
+- matthias.ehmann&uni-bayreuth.de (×1): not an answer: An email address, not an image file format.
+- matti.salmi&nokia.com (×1): not an answer: An email address, not an image file format.
+- max.neuendorf&iis.fraunhofer.de (×1): not an answer: An email address, not an image file format.
+- mbms-associated-procedure-description+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-deregister+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-envelope+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-msk-response+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-protection-description+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-reception-report+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-register+xml (×1): not an answer: A 3GPP MBMS MIME type, not an image file format.
+- mbms-register-response+xml (×1): not an answer: A 3GPP MBMS XML media type for broadcast service signalling, not an image format.
+- mbms-schedule+xml (×1): not an answer: A 3GPP MBMS XML media type for scheduling, not an image format.
+- mbms-user-service-description+xml (×1): not an answer: A 3GPP MBMS XML media type for service description, not an image format.
+- mca&amundsen.com (×1): not an answer: An email-style string, not an image format.
+- mcap&foxglove.dev (×1): not an answer: An email-style string; MCAP is a log container, not an image format.
+- mcnc33&gmail.com (×1): not an answer: An email-style string, not an image format.
+- mconley&wi-fi.org (×1): not an answer: An email-style string, not an image format.
+- md.iana&newtbt.com (×1): not an answer: An email-style string, not an image format.
+- mdawe&hitnmix.com (×1): not an answer: An email-style string, not an image format.
+- mdirector&iptc.org (×1): not an answer: An email-style string, not an image format.
+- measured-component+cbor (×1): not an answer: A RATS attestation media type, not an image format.
+- measured-component+json (×1): not an answer: A RATS attestation media type, not an image format.
+- media conditions (×1): not an answer: A CSS term for media queries, not an image format.
+- media-policy-dataset+xml (×1): not an answer: A media type for policy datasets, not an image format.
+- media_control+xml (×1): not an answer: A media type for media control signalling, not an image format.
+- mediaservercontrol+xml (×1): not an answer: A media type for media server control, not an image format.
+- medical monitors (×1): not an answer: Medical devices, not an image format.
+- member-webapps&w3.org (×1): not an answer: An email-style string, not an image format.
+- meobrien1&mmm.com (×1): not an answer: An email-style string, not an image format.
+- merge-patch+json (×1): not an answer: A JSON merge-patch media type, not an image format.
+- message/CPIM (×1): not an answer: A messaging media type for instant messages, not an image format.
+- message/delivery-status (×1): not an answer: An email delivery-report media type, not an image format.
+- message/disposition-notification (×1): not an answer: An email read-receipt media type, not an image format.
+- message/external-body (×1): not an answer: A MIME message subtype, not an image format.
+- message/feedback-report (×1): not an answer: An email feedback-loop media type, not an image format.
+- message/global-delivery-status (×1): not an answer: A MIME message type for email delivery status, not an image format.
+- message/global-disposition-notification (×1): not an answer: A MIME message type for email read receipts, not an image format.
+- message/global-headers (×1): not an answer: A MIME message type for email headers, not an image format.
+- message/imdn+xml (×1): not an answer: A MIME type for Instant Message Disposition Notifications, not an image format.
+- message/ohttp-chunked-req (×1): not an answer: A MIME type for Oblivious HTTP chunked requests, not an image format.
+- message/ohttp-chunked-res (×1): not an answer: A MIME type for Oblivious HTTP chunked responses, not an image format.
+- message/ohttp-req (×1): not an answer: A MIME type for Oblivious HTTP requests, not an image format.
+- message/ohttp-res (×1): not an answer: A MIME type for Oblivious HTTP responses, not an image format.
+- message/tracking-status (×1): not an answer: A MIME message type for delivery tracking, not an image format.
+- message/vnd.si.simp (×1): not an answer: A vendor MIME message type for SI messaging, not an image format.
+- message/vnd.wfa.wsc (×1): not an answer: A vendor MIME message type for Wi-Fi simple configuration, not an image format.
+- metadata (×1): not an answer: A generic term for data about data, not a named image file format.
+- mfoley&bluetooth.com (×1): not an answer: An email address, not an image file format.
+- mgorny&gentoo.org (×1): not an answer: An email address, not an image file format.
+- mhammer&cisco.com (×1): not an answer: An email address, not an image file format.
+- michael.dixon&denovosoftware.com (×1): not an answer: An email address, not an image file format.
+- michael.k.malak&gmail.com (×1): not an answer: An email address, not an image file format.
+- michael.koster&smartthings.com (×1): not an answer: An email address, not an image file format.
+- michael_b_jones&hotmail.com (×1): not an answer: An email address, not an image file format.
+- michaelboyle&smarttech.com (×1): not an answer: An email address, not an image file format.
+- michaeldomino&mediaone.net (×1): not an answer: An email address, not an image file format.
+- mike&codynamicslab.com (×1): not an answer: An email address, not an image file format.
+- mike&hewettresearch.com (×1): not an answer: An email address, not an image file format.
+- mike&stateless.co (×1): not an answer: An email address, not an image file format.
+- mike-labatt.iana-mime&cloanto.net (×1): not an answer: An email address, not an image file format.
+- mike.zink&siemens.com (×1): not an answer: Looks like an email address, not an image format.
+- miked&psiaustin.com (×1): not an answer: Looks like an email address, not an image format.
+- mikefan&microsoft.com (×1): not an answer: Looks like an email address, not an image format.
+- mime&unity3d.com (×1): not an answer: Looks like an email address, not an image format.
+- mimetype&immervision.com (×1): not an answer: Looks like an email address, not an image format.
+- mimetype.registration&nokia.com (×1): not an answer: Looks like an email address, not an image format.
+- minfrin&sharp.fm (×1): not an answer: Looks like an email address, not an image format.
+- missing-blocks+cbor-seq (×1): not an answer: A structured-suffix fragment for a data type, not an image format.
+- mitar.iana&tnode.com (×1): not an answer: Looks like an email address, not an image format.
+- mjk&irepository.net (×1): not an answer: Looks like an email address, not an image format.
+- mjuwan&presonus.com (×1): not an answer: Looks like an email address, not an image format.
+- mludwig&quobject.com (×1): not an answer: Looks like an email address, not an image format.
+- mmansell&ca.ibm.com (×1): not an answer: Looks like an email address, not an image format.
+- model/JT (×1): not an answer: JT is a 3D CAD model format, not a raster or vector image.
+- model/gltf-binary (×1): not an answer: glTF is a 3D model format, not a raster or vector image.
+- model/step-xml+zip (×1): not an answer: STEP is a CAD 3D model format, not a raster or vector image.
+- model/vnd.collada+xml (×1): not an answer: COLLADA is a 3D model format, not a raster or vector image.
+- model/vnd.flatland.3dml (×1): not an answer: 3DML is a 3D model format, not a raster or vector image.
+- model/vnd.godot.scene.binary (×1): not an answer: A Godot engine scene file, not an image format.
+- model/vnd.godot.scene.text (×1): not an answer: A Godot engine scene file, not an image format.
+- model/vnd.gs-gdl (×1): not an answer: A 3D model/graphics description format, not a raster or vector image.
+- model/vnd.moml+xml (×1): not an answer: MOML is a molecular modelling format, not an image format.
+- model/vnd.opengex (×1): not an answer: OpenGEX is a 3D scene format, not a raster or vector image.
+- model/vnd.parasolid.transmit.binary (×1): not an answer: Parasolid is a CAD 3D model format, not a raster or vector image.
+- model/vnd.parasolid.transmit.text (×1): not an answer: Parasolid is a CAD 3D model format, not a raster or vector image.
+- model/vnd.pygrassreal.py3s (×1): not an answer: A MIME type for a 3D model, not a raster or vector image format.
+- model/vnd.pygrassreal.py4s (×1): not an answer: A MIME type for a 3D model, not a raster or vector image format.
+- model/vnd.pytha.pyox (×1): not an answer: A MIME type for a 3D model, not a raster or vector image format.
+- model/vnd.rosette.annotated-data-model (×1): not an answer: A MIME type for a data model, not an image format.
+- model/vnd.sap.vds (×1): not an answer: A MIME type for an SAP 3D model format, not an image format.
+- model/vnd.sdf3d.s3d (×1): not an answer: A MIME type for a 3D model, not a raster or vector image format.
+- model/vnd.usdz+zip (×1): not an answer: USDZ is a 3D/AR scene package, not an image format.
+- model/vnd.valve.source.compiled-map (×1): not an answer: A MIME type for a Source engine game map, not an image format.
+- model/x3d+fastinfoset (×1): not an answer: A 3D scene encoding, not a raster or vector image format.
+- mogrify (×1): not an answer: An ImageMagick command-line tool, not an image file format.
+- mohno18&gmail.com (×1): not an answer: An email address, not an image file format.
+- monochromatic (×1): not an answer: An adjective, not an image file format.
+- monty&noblenet.com (×1): not an answer: An email address, not an image file format.
+- mori&mm.rd.nttdata.co.jp (×1): not an answer: An email address, not an image file format.
+- mpowell&bluetooth.com (×1): not an answer: An email address, not an image file format.
+- mrb-consumer+xml (×1): not an answer: A MIME type for an MRB consumer document, not an image format.
+- mrc&commonwl.org (×1): not an answer: An email address, not an image file format.
+- mrose&dbc.mtview.ca.us (×1): not an answer: An email address, not an image file format.
+- msearcy&newmoon.com (×1): not an answer: An email address, not an image file format.
+- msweet&apple.com (×1): not an answer: An email address, not an image file format.
+- mtana&iss.isl.melco.co.jp (×1): not an answer: An email address, not an image file format.
+- multipart/alternative (×1): not an answer: A MIME multipart type for message bodies, not an image format.
+- multipart/appledouble (×1): not an answer: A MIME multipart type for AppleDouble metadata, not an image format.
+- multipart/byteranges (×1): not an answer: A MIME multipart type for HTTP byte ranges, not an image format.
+- multipart/digest (×1): not an answer: A MIME multipart type for message digests, not an image format.
+- multipart/encrypted (×1): not an answer: A MIME multipart media type for encrypted content, not an image file format.
+- multipart/example (×1): not an answer: A MIME multipart example type used in documentation, not an image file format.
+- multipart/form-data (×1): not an answer: A MIME type for HTML form submissions, not an image file format.
+- multipart/header-set (×1): not an answer: A MIME multipart type for header sets, not an image file format.
+- multipart/multilingual (×1): not an answer: A MIME multipart type for multilingual messages, not an image file format.
+- multipart/parallel (×1): not an answer: A MIME multipart type for parallel body parts, not an image file format.
+- multipart/related (×1): not an answer: A MIME multipart type for related compound documents, not an image file format.
+- multipart/report (×1): not an answer: A MIME multipart type for delivery reports, not an image file format.
+- multipart/signed (×1): not an answer: A MIME multipart type for signed messages, not an image file format.
+- multipart/vnd.bint.med-plus (×1): not an answer: A vendor MIME multipart type for medical messaging, not an image file format.
+- multipart/voice-message (×1): not an answer: A MIME multipart type for voice messages, not an image file format.
+- multipart/x-mixed-replace (×1): not an answer: A MIME multipart streaming type, a container rather than an image file format.
+- mwexler&frame.com (×1): not an answer: An email-style contact string, not an image file format.
+- naga&rd.oda.epson.co.jp (×1): not an answer: An email-style contact string, not an image file format.
+- navara&emclient.com (×1): not an answer: An email-style contact string, not an image file format.
+- nblack&onepager.com (×1): not an answer: An email-style contact string, not an image file format.
+- news-checkgroups (×1): not an answer: A Usenet-related application media type, not an image file format.
+- news-transmission (×1): not an answer: A Usenet-related application media type, not an image file format.
+- ngn&nihon-seigyo.co.jp (×1): not an answer: An email-style contact string, not an image file format.
+- ngn-fmt-regist&ml.east.ntt.co.jp (×1): not an answer: An email-style contact string, not an image file format.
+- nick&shadyindustries.com (×1): not an answer: An email-style contact string, not an image file format.
+- nico-iana&deltablot.email (×1): not an answer: An email-style contact string, not an image file format.
+- nihuini&tencent.com (×1): not an answer: An email-style contact string, not an image file format.
+- nils.langhammer&miele.de (×1): not an answer: An email-style contact string, not an image file format.
+- ning.dong&oracle.com (×1): not an answer: An email-style contact string, not an image file format.
+- nora.tazir&prostep.org (×1): not an answer: An email-style address, not an image file format.
+- npeters&qti.qualcomm.com (×1): not an answer: An email-style address, not an image file format.
+- ntanhpro1221&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- ntbchair&nga.mil (×1): not an answer: An email-style address, not an image file format.
+- nzerbe&directv.com (×1): not an answer: An email-style address, not an image file format.
+- oauth-authz-req+jwt (×1): not an answer: An OAuth/JWT-related identifier, not an image format.
+- oblivious-dns-message (×1): not an answer: A DNS-related media type name, not an image format.
+- oebps-package+xml (×1): not an answer: An EPUB package media type, not an image format.
+- office&automationml.org (×1): not an answer: An email-style address, not an image file format.
+- office&geogebra.org (×1): not an answer: An email-style address, not an image file format.
+- ogita&oa.tfl.fujitsu.co.jp (×1): not an answer: An email-style address, not an image file format.
+- ohttp-chunked-req (×1): not an answer: An Oblivious HTTP identifier, not an image format.
+- ohttp-chunked-res (×1): not an answer: An Oblivious HTTP identifier, not an image format.
+- okudaira&candy.paso.fujitsu.co.jp (×1): not an answer: An email-style address, not an image file format.
+- oleg&aplextor.com (×1): not an answer: An email-style address, not an image file format.
+- oliver.terbu&mattr.global (×1): not an answer: An email-style address, not an image file format.
+- one of the formats supported when creating animated stickers (×1): not an answer: A descriptive phrase rather than a named format.
+- onesource-mediatype&tr.com (×1): not an answer: An email-style address, not an image file format.
+- open standard (×1): not an answer: A generic phrase, not a named image format.
+- opennbs&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- opensource&anchore.com (×1): not an answer: An email-style address, not an image file format.
+- openwebweb4&gmail.com (×1): not an answer: An email-style address, not an image file format.
+- oren&capella.co.il (×1): not an answer: An email-style address, not an image file format.
+- original research (×1): not an answer: A generic phrase, not a named image format.
+- oskar.jonsson&mfd.se (×1): not an answer: An email-style address, not an image file format.
+- ozgur.oyman&intel.com (×1): not an answer: Email-style address, not an image format.
+- page description language (×1): not an answer: Describes a class of languages such as PostScript, not an image file format.
+- paolo.marcheschi&ftgm.it (×1): not an answer: Email-style address, not an image format.
+- parks&eeel.nist.gov (×1): not an answer: Email-style address, not an image format.
+- patch-ops-error+xml (×1): not an answer: MIME type fragment for an XML media type, not an image format.
+- patrick.dwyer&owasp.org (×1): not an answer: Email-style address, not an image format.
+- patrick.koh&mindmapper.com (×1): not an answer: Email-style address, not an image format.
+- paul&arbortext.com (×1): not an answer: Email-style address, not an image format.
+- paul.norman&osmfoundation.org (×1): not an answer: Email-style address, not an image format.
+- paul.tidwell&ericsson.com (×1): not an answer: Email-style address, not an image format.
+- paul.walsh&okfn.org (×1): not an answer: Email-style address, not an image format.
+- paulricher&krypteon.org (×1): not an answer: Email-style address, not an image format.
+- pavlov&pavlov.net (×1): not an answer: Email-style address, not an image format.
+- pbrosse&amadeus.com (×1): not an answer: Email-style address, not an image format.
+- pc-info&pathwaycommons.org (×1): not an answer: Email-style address, not an image format.
+- pcole&sseyod.demon.co.uk (×1): not an answer: Email-style address, not an image format.
+- pdandaw&microsoft.com (×1): not an answer: Email-style address, not an image format.
+- peldi&balsamiq.com (×1): not an answer: Email-style address, not an image format.
+- pem-certificate-chain (×1): not an answer: PEM certificate chain encoding, not an image format.
+- per&ipunplugged.com (×1): not an answer: Email-style address, not an image format.
+- pere-iana&hungry.com (×1): not an answer: Email-style address, not an image format.
+- pete&petertodd.org (×1): not an answer: Email-style address, not an image format.
+- pete.hoch&efi.com (×1): not an answer: Email-style address, not an image format.
+- peter.koellner&nubaltec.com (×1): not an answer: Email-style address, not an image format.
+- peter.leis&nokia.com (×1): not an answer: Email-style address, not an image format.
+- peter.wyatt&pdfa.org (×1): not an answer: This is an email-style address, not an image file format.
+- petteri.kangaslampi&nokia.com (×1): not an answer: This is an email-style address, not an image file format.
+- phillip.maness&xperi.com (×1): not an answer: This is an email-style address, not an image file format.
+- phschafft&de.loewenfelsen.net (×1): not an answer: This is an email-style address, not an image file format.
+- pierre.papin&senx.io (×1): not an answer: This is an email-style address, not an image file format.
+- pimoucha&businessobjects.com (×1): not an answer: This is an email-style address, not an image file format.
+- piotr.majdak&oeaw.ac.at (×1): not an answer: This is an email-style address, not an image file format.
+- plessy&debian.org (×1): not an answer: This is an email-style address, not an image file format.
+- pmayeux&cirpack.com (×1): not an answer: This is an email-style address, not an image file format.
+- poc-settings+xml (×1): not an answer: This is a MIME type for push-to-talk settings documents, not an image format.
+- portele&interactive-instruments.de (×1): not an answer: This is an email-style address, not an image file format.
+- powers&insideout.net (×1): not an answer: This is an email-style address, not an image file format.
+- ppiegaze at adobe.com (×1): not an answer: This is an email-style address, not an image file format.
+- ppsp-tracker+json (×1): not an answer: This is a MIME type for peer-to-peer tracker data, not an image format.
+- prajkoti&qca.qualcomm.com (×1): not an answer: This is an email-style address, not an image file format.
+- prakash&pawaa.com (×1): not an answer: This is an email-style address, not an image file format.
+- presnick&qualcomm.com (×1): not an answer: This is an email-style address, not an image file format.
+- prime&colabox.net (×1): not an answer: This is an email-style address, not an image file format.
+- printed circuit board (×1): not an answer: This is a hardware term, not an image file format.
+- private&arrow.apache.org (×1): not an answer: This is an email-style address, not an image file format.
+- private&parquet.apache.org (×1): not an answer: This is an email-style address, not an image file format.
+- private-token-issuer-directory (×1): not an answer: This is a Privacy Pass protocol identifier, not an image file format.
+- private-token-request (×1): not an answer: This is a Privacy Pass protocol identifier, not an image file format.
+- private-token-response (×1): not an answer: This is a Privacy Pass protocol identifier, not an image file format.
+- productmanagement&rainstor.com (×1): not an answer: This is an email-style address, not an image file format.
+- project-admin&oasis-open.org (×1): not an answer: Looks like an email address for an OASIS mailing list, not an image format.
+- projectjupyter&gmail.com (×1): not an answer: Email-like string; Jupyter is a notebook project, not an image format.
+- prostep ivip Association (×1): not an answer: Name of a standards association, not an image format.
+- provenance-notation (×1): not an answer: A notation concept for provenance records, not an image format.
+- provided-claims+jwt (×1): not an answer: A JWT claims media type, not an image format.
+- prs.alvestrand.titrax-sheet (×1): not an answer: Vendor-tree style media type for a spreadsheet-like format, not an image format.
+- prs.archive-markdown-format (×1): not an answer: Markdown archive media type, not an image format.
+- prs.fallenstein.rst (×1): not an answer: reStructuredText markup, a text format, not an image format.
+- prs.implied-document+xml (×1): not an answer: Generic XML document media type, not an image format.
+- prs.implied-executable (×1): not an answer: Executable media type, not an image format.
+- prs.implied-object+json (×1): not an answer: Generic JSON object media type, not an image format.
+- prs.implied-object+json-seq (×1): not an answer: JSON sequence media type, not an image format.
+- prs.implied-object+yaml (×1): not an answer: YAML object media type, not an image format.
+- prs.implied-structure (×1): not an answer: Generic structure media type, not an image format.
+- prs.rdf-xml-crypt (×1): not an answer: RDF/XML encryption media type, not an image format.
+- ps-mimetype&ugs.com (×1): not an answer: Email-like string, not an image format.
+- psantinelli&narrative.com (×1): not an answer: Email address, not an image format.
+- pthompso&qualcomm.com (×1): not an answer: Email address, not an image format.
+- public&smizell.com (×1): not an answer: Email-like string, not an image format.
+- public-did-wg&w3.org (×1): not an answer: W3C mailing list address for the DID working group, not an image format.
+- public-i18n-its-ig&w3.org (×1): not an answer: W3C mailing list address, not an image format.
+- public-music-notation&w3.org (×1): not an answer: W3C mailing list address for music notation, not an image format.
+- public-png&w3.org (×1): not an answer: W3C mailing list about PNG, not an image file format itself.
+- public-rdf-comments&w3.org (×1): not an answer: W3C mailing list address, not an image format.
+- public-tt&w3.org (×1): not an answer: W3C mailing list address for Timed Text, not an image format.
+- public-vc-wg&w3.org (×1): not an answer: An email-style mailing-list address, not an image format.
+- pwnall&chromium.org (×1): not an answer: An email-style address, not an image format.
+- radar (×1): not an answer: Radar is a sensing technology, not an image file format.
+- rafie&motorola.com (×1): not an answer: An email-style address, not an image format.
+- rajan&ipanoramii.com (×1): not an answer: An email-style address, not an image format.
+- ralcgm (×1): **to the Inbox** as RALCGM (race): Raster Language CGM, a raster binary encoding of the ISO 8632 Computer Graphics Metafile standard.
+- randy_jones&archipelago.com (×1): not an answer: An email-style address, not an image format.
+- raster graphics editors (×1): not an answer: These are software tools, not file formats.
+- rasterization (×1): not an answer: Rasterization is a rendering process, not a file format.
+- raw image format (×1): not an answer: A generic category rather than a named format.
+- rbrinkman&bccrc.ca (×1): not an answer: An email-style address, not an image format.
+- rcoyle&1edtech.org (×1): not an answer: An email-style address, not an image format.
+- recommendation (×1): not an answer: A standards-document term, not an image format.
+- reed.shilts&sybase.com (×1): not an answer: An email-style address, not an image format.
+- registration&aomedia.org (×1): not an answer: An email-style address, not an image format.
+- reinhard&smint.io (×1): not an answer: An email-style address, not an image format.
+- relax-ng-compact-syntax (×1): not an answer: A schema language syntax, not an image format.
+- rene.grothmann&ku-eichstaett.de (×1): not an answer: An email-style address, not an image format.
+- resolve-response+jwt (×1): not an answer: A media-type-style string for JWT data, not an image format.
+- resource-lists+xml (×1): not an answer: A MIME type for XML resource lists, not an image format.
+- resource-lists-diff+xml (×1): not an answer: A MIME type for XML resource-list diffs, not an image format.
+- reuven.sherwin&xmpie.com (×1): not an answer: An email-style address, not an image format.
+- rfritz&u.washington.edu (×1): not an answer: An email-style address, not an image format.
+- rg+nena.mime&randy.pensive.org (×1): not an answer: An email-style address with MIME-like text, not an image format.
+- rhohensee&VNET.IBM.COM (×1): not an answer: An email-style address, not an image format.
+- rhys&qualcomm.com (×1): not an answer: An email address, not an image format.
+- rintze.zelle&gmail.com (×1): not an answer: An email address, not an image format.
+- rjudge&vmware.com (×1): not an answer: An email address, not an image format.
+- rkumar&cisco.com (×1): not an answer: An email address, not an image format.
+- rls-services+xml (×1): not an answer: A MIME type for RLS services (RFC 4826), not an image format.
+- rluc&villagedata.com (×1): not an answer: An email address, not an image format.
+- robby.simpson&ieee.org (×1): not an answer: An email address, not an image format.
+- roger&apache.org (×1): not an answer: An email address, not an image format.
+- roland&catalogix.se (×1): not an answer: An email address, not an image format.
+- roland&mechling.de (×1): not an answer: An email address, not an image format.
+- romans&previewsystems.com (×1): not an answer: An email address, not an image format.
+- ron.jacobs&shopkick.com (×1): not an answer: An email address, not an image format.
+- roughtime-malfeasance+json (×1): not an answer: A Roughtime-related JSON media type, not an image format.
+- roughtime-server+json (×1): not an answer: A Roughtime-related JSON media type, not an image format.
+- route-s-tsid+xml (×1): not an answer: A broadcast-signalling XML media type, not an image format.
+- rpki-ghostbusters (×1): not an answer: An RPKI signed-object record type, not an image format.
+- rpki-publication (×1): not an answer: An RPKI publication protocol media type, not an image format.
+- rtp-enc-aescm128 (×1): not an answer: An SRTP encryption transform name, not an image format.
+- run-length encoded (×1): not an answer: A compression technique used inside some formats, not a named image format.
+- sachin.nagda&gmail.com (×1): not an answer: An email address, not an image format.
+- saiv46.dev+msgpack&gmail.com (×1): not an answer: An email address, not an image format.
+- samlassertion+xml (×1): not an answer: A SAML XML media type, not an image format.
+- samlmetadata+xml (×1): not an answer: A SAML XML media type, not an image format.
+- sandeep.rudra&idtwin.org (×1): not an answer: An email address, not an image format.
+- sandholm&google.com (×1): not an answer: An email address, not an image format.
+- sangmin2.park&lge.com (×1): not an answer: This is an email address, not an image file format.
+- sankaranarayanan.g&zohocorp.com (×1): not an answer: This is an email address, not an image file format.
+- sarfatti&uic.org (×1): not an answer: This is an email address, not an image file format.
+- sarif-external-properties+json (×1): not an answer: This is a SARIF JSON media type for static-analysis results, not an image format.
+- sascha&brawer.ch (×1): not an answer: This is an email address, not an image file format.
+- satish&infoseek.com (×1): not an answer: This is an email address, not an image file format.
+- saveenr&miscrosoft.com (×1): not an answer: This is an email address, not an image file format.
+- scitt-receipt+cose (×1): not an answer: This is an IETF SCITT media type for signed receipts, not an image format.
+- scitt-statement+cose (×1): not an answer: This is an IETF SCITT media type for signed statements, not an image format.
+- scott&truebasic.com (×1): not an answer: This is an email address, not an image file format.
+- scott_smith666&163.com (×1): not an answer: This is an email address, not an image file format.
+- scriptable (×1): not an answer: Scriptable is an iOS automation app, not an image file format.
+- scs&triscape.com (×1): not an answer: This is an email address, not an image file format.
+- scvp-cv-response (×1): not an answer: This is an IETF SCVP media type for certificate validation responses, not an image format.
+- scvp-vp-response (×1): not an answer: This is an IETF SCVP media type for validation policy responses, not an image format.
+- sdejaham&aeta-audio.com (×1): not an answer: This is an email address, not an image file format.
+- sdellutri&cosmocom.com (×1): not an answer: This is an email address, not an image file format.
+- sean.gillies&gmail.com (×1): not an answer: This is an email address, not an image file format.
+- seankelley&motorola.com (×1): not an answer: This is an email address, not an image file format.
+- sebastian.baer&elektrobit.com (×1): not an answer: This is an email address, not an image file format.
+- sebastian.kaebisch&siemens.com (×1): not an answer: This is an email address, not an image file format.
+- sebastian.stenzel&skymatic.de (×1): not an answer: This is an email address, not an image file format.
+- sebastian.weiss&nacamar.de (×1): not an answer: This is an email address, not an image file format.
+- secretariat&JTC_1sc06.org (×1): not an answer: This is an email address, not an image file format.
+- set-payment-initiation (×1): not an answer: This is a SET protocol payment message name, not an image file format.
+- set-registration (×1): not an answer: SET protocol term, not an image file format.
+- set-registration-initiation (×1): not an answer: SET protocol message name, not an image file format.
+- sgml-open-catalog (×1): not an answer: SGML catalog format, not an image file format.
+- shane&superfile.com (×1): not an answer: Email address, not an image file format.
+- shawnmal&microsoft.com (×1): not an answer: Email address, not an image file format.
+- shayc&everad.com (×1): not an answer: Email address, not an image file format.
+- sheltond&tao-group.com (×1): not an answer: Email address, not an image file format.
+- shicheng.hu&etsi.org (×1): not an answer: Email address, not an image file format.
+- shinji.kusakari&mb.softbank.co.jp (×1): not an answer: Email address, not an image file format.
+- shinmuto&pure.cpdc.canon.co.jp (×1): not an answer: Email address, not an image file format.
+- shino-k&post.yamaha.co.jp (×1): not an answer: Email address, not an image file format.
+- silviapfeiffer1&gmail.com (×1): not an answer: Email address, not an image file format.
+- simon&alien.net.au (×1): not an answer: Email address, not an image file format.
+- simon&josefsson.org (×1): not an answer: Email address, not an image file format.
+- simple-filter+xml (×1): not an answer: MIME type fragment for a filter document, not an image file format.
+- simple-message-summary (×1): not an answer: MIME subtype for message summaries, not an image file format.
+- simpleSymbolContainer (×1): not an answer: Code identifier, not an image file format.
+- simulacrum0&gmail.com (×1): not an answer: Email address, not an image file format.
+- singer&apple.com (×1): not an answer: Email address, not an image file format.
+- siyuan.fu&intel.com (×1): not an answer: Email address, not an image file format.
+- sketchometry&uni-bayreuth.de (×1): not an answer: Email address, not an image file format.
+- sladkihartem2013&gmail.com (×1): not an answer: Email address, not an image file format.
+- smartin&xis.xerox.com (×1): not an answer: Email address, not an image file format.
+- smills&multiad.com (×1): not an answer: Email address, not an image file format.
+- soap+fastinfoset (×1): not an answer: SOAP with Fast Infoset binary XML encoding, not an image file format.
+- software licensing (×1): not an answer: A licensing concept, not an image file format.
+- song-devel&lists.utah.edu (×1): not an answer: An email address, not an image format.
+- source file (×1): not an answer: A generic term for source code files, not a named image format.
+- sp20101811&gmail.com (×1): not an answer: An email address, not an image format.
+- sparql-results+xml (×1): not an answer: A MIME type for SPARQL query results, not an image format.
+- spec&deckyard.eu (×1): not an answer: An email address, not an image format.
+- spec&idoplabs.com (×1): not an answer: An email address, not an image format.
+- spirits-event+xml (×1): not an answer: An XML-style media type with no image purpose, not an image format.
+- ssimmons&ogc.org (×1): not an answer: An email address, not an image format.
+- stark&uplanet.com (×1): not an answer: An email address, not an image format.
+- stefan.szilva&gmail.com (×1): not an answer: An email address, not an image format.
+- sten.linnarsson&ki.se (×1): not an answer: An email address, not an image format.
+- stephen.berard&outlook.com (×1): not an answer: An email address, not an image format.
+- stereogram (×1): not an answer: A type of stereoscopic image, not a file format.
+- steve&steveklabnik.com (×1): not an answer: An email address, not an image format.
+- steve.hattersley&dolby.com (×1): not an answer: An email address, not an image format.
+- steve_aubrey&hp.com (×1): not an answer: An email address, not an image format.
+- stevedia&microsoft.com (×1): not an answer: An email address, not an image format.
+- stevenj007&hotmail.com (×1): not an answer: An email address, not an image format.
+- stgigamovement&yahoo.com (×1): not an answer: An email address, not an image format.
+- stockhammer&nomor.de (×1): not an answer: An email address, not an image format.
+- streetd1&ix.netcom.com (×1): not an answer: An email address, not an image format.
+- sugimoto&sz.sel.fujitsu.co.jp (×1): not an answer: An email address, not an image format.
+- sugimototi&noanet.nttdata.co.jp (×1): not an answer: An email address, not an image format.
+- suit-envelope+cose (×1): not an answer: A media type for SUIT firmware manifests, not an image format.
+- suit-report+cose (×1): not an answer: COSE is a CBOR signing and encryption standard, not an image format.
+- sukizaki&soundnet.yamaha.co.jp (×1): not an answer: This is an email-style contact string, not an image format.
+- sukvg&microsoft.com (×1): not an answer: This is an email-style contact string, not an image format.
+- support&drawoble.com (×1): not an answer: This is an email-style contact string, not an image format.
+- support&electroniczombie.com (×1): not an answer: This is an email-style contact string, not an image format.
+- support&evdelion.org (×1): not an answer: This is an email-style contact string, not an image format.
+- svante&axantum.com (×1): not an answer: This is an email-style contact string, not an image format.
+- sysadmin&laserapp.com (×1): not an answer: This is an email-style contact string, not an image format.
+- sysadmin&opcfoundation.org (×1): not an answer: This is an email-style contact string, not an image format.
+- systems-vendor&curl.com (×1): not an answer: This is an email-style contact string, not an image format.
+- sztoth&microsec.hu (×1): not an answer: This is an email-style contact string, not an image format.
+- tab-separated-values (×1): not an answer: TSV is a plain-text data format, not an image format.
+- takaha&beat.yamaha.co.jp (×1): not an answer: This is an email-style contact string, not an image format.
+- takashi.matsumoto&fujixerox.co.jp (×1): not an answer: This is an email-style contact string, not an image format.
+- takatomo.wakibayashi&fujixerox.co.jp (×1): not an answer: This is an email-style contact string, not an image format.
+- talk page (×1): not an answer: This is wiki page text, not an image format.
+- tamp-apex-update (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-apex-update-confirm (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-community-update (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-community-update-confirm (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-sequence-adjust (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-sequence-adjust-confirm (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-status-query (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-status-response (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tamp-update-confirm (×1): not an answer: This is a TAMP protocol message name, not an image format.
+- tc-admin&oasis-open.org (×1): not an answer: An email-style address, not an image file format.
+- tdb2&ecs.soton.ac.uk (×1): not an answer: An email-style address, not an image file format.
+- team&emiliaprotocol.ai (×1): not an answer: An email-style address, not an image file format.
+- technical illustration (×1): not an answer: A phrase describing a kind of drawing, not a file format.
+- technical-comments&mail.openmobilealliance.org (×1): not an answer: An email-style address, not an image file format.
+- technical-comments&openmobilealliance.org (×1): not an answer: An email-style address, not an image file format.
+- technically possible (×1): not an answer: A phrase, not an image file format.
+- techtonik&php.net (×1): not an answer: An email-style address, not an image file format.
+- text (×1): not an answer: Plain text is not an image file format.
+- text/1d-interleaved-parityfec (×1): not an answer: A MIME type for RTP error correction, not an image format.
+- text/RED (×1): not an answer: A MIME type for RTP redundancy, not an image format.
+- text/SGML (×1): not an answer: A text markup MIME type, not an image format.
+- text/cache-manifest (×1): not an answer: A web cache manifest MIME type, not an image format.
+- text/cql-expression (×1): not an answer: A CQL query MIME type, not an image format.
+- text/cql-identifier (×1): not an answer: A CQL identifier MIME type, not an image format.
+- text/grammar-ref-list (×1): not an answer: A grammar reference MIME type, not an image format.
+- text/provenance-notation (×1): not an answer: A provenance notation MIME type, not an image format.
+- text/prs.fallenstein.rst (×1): not an answer: A vendor-tree text MIME type, not an image format.
+- text/prs.lines.tag (×1): not an answer: A vendor-tree text MIME type, not an image format.
+- text/prs.prop.logic (×1): not an answer: A vendor-tree text MIME type, not an image format.
+- text/rfc822-headers (×1): not an answer: A mail headers MIME type, not an image format.
+- text/rtp-enc-aescm128 (×1): not an answer: An RTP encryption MIME type, not an image format.
+- text/rtploopback (×1): not an answer: An RTP loopback MIME type, not an image format.
+- text/tab-separated-values (×1): not an answer: A tabular text MIME type, not an image format.
+- text/vnd.DMClientScript (×1): not an answer: A device-management script MIME type, not an image format.
+- text/vnd.IPTC.NITF (×1): not an answer: A text/ news-markup MIME type for NITF articles, not an image format.
+- text/vnd.IPTC.NewsML (×1): not an answer: A text/ XML news-exchange MIME type, not an image format.
+- text/vnd.ascii-art (×1): not an answer: A text/ MIME type for plain-text art, not a binary image format.
+- text/vnd.debian.copyright (×1): not an answer: A text/ MIME type for Debian package copyright files, not an image format.
+- text/vnd.dvb.subtitle (×1): not an answer: A text/ MIME type for DVB subtitle streams, not an image format.
+- text/vnd.esmertec.theme-descriptor (×1): not an answer: A text/ MIME type for a phone theme descriptor, not an image format.
+- text/vnd.exchangeable (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.familysearch.gedcom (×1): not an answer: A text/ MIME type for GEDCOM genealogy data, not an image format.
+- text/vnd.ficlab.flt (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.fmi.flexstor (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.gist.mx (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.godot.gdscript (×1): not an answer: A text/ MIME type for Godot GDScript source, not an image format.
+- text/vnd.godot.gdshader (×1): not an answer: A text/ MIME type for Godot shader source, not an image format.
+- text/vnd.graphviz (×1): not an answer: A text/ MIME type for DOT graph description text, not an image format.
+- text/vnd.in3d.3dml (×1): not an answer: A text/ MIME type for a 3D markup language, not an image format.
+- text/vnd.in3d.spot (×1): not an answer: A text/ MIME type for an In3D text-based 3D format, not an image format.
+- text/vnd.latex-z (×1): not an answer: A text/ MIME type for LaTeX-related text, not an image format.
+- text/vnd.longform (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.motorola.reflex (×1): not an answer: A text/ MIME type, so it is text rather than an image format.
+- text/vnd.ms-mediapackage (×1): not an answer: A text/ MIME type for Microsoft media package data, not an image format.
+- text/vnd.net2phone.commcenter.command (×1): not an answer: A text/ MIME type for a telephony command, not an image format.
+- text/vnd.radisys.msml-basic-layout (×1): not an answer: A text/ MIME type for MSML media-server XML, not an image format.
+- text/vnd.senx.warpscript (×1): not an answer: A text/ MIME type for WarpScript code, not an image format.
+- text/vnd.si.uricatalogue (×1): not an answer: A text/ MIME type for a URI catalogue, not an image format.
+- text/vnd.sun.j2me.app-descriptor (×1): not an answer: A text/ MIME type for Java ME application descriptors, not an image format.
+- text/vnd.trolltech.linguist (×1): not an answer: This is a MIME type for Qt Linguist translation files, not an image format.
+- text/vnd.wap.wml (×1): not an answer: This is a MIME type for WML, a markup language, not an image format.
+- text/vnd.wap.wmlscript (×1): not an answer: This is a MIME type for WMLScript, a scripting language, not an image format.
+- text/vnd.zoo.kcl (×1): not an answer: This is a MIME type for the KCL CAD language, not an image format.
+- text/xml-external-parsed-entity (×1): not an answer: This is a MIME type for an XML fragment, not an image format.
+- tgotoh&cadamsystems.co.jp (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- the <picture> element (×1): not an answer: This is an HTML element for responsive images, not a file format.
+- theelectricrainbowcompany&proton.me (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- thinh.nguyenphu&nsn.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- thomas&blueiceresearch.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- thomas&nearst.co (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- thomas.fossati&linaro.org (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- thomas.weyn&ucamco.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- throbbers (×1): not an answer: Throbbers are loading animations, not an image file format.
+- tim&its.bldrdoc.gov (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- tim.fisher&indiepath.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- tim.macdonald&actf.com.au (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- tim.ocock&symbian.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- timestamped-data (×1): not an answer: This is a MIME type for timestamped data, not an image format.
+- tmcginty&dma.isg.mot.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- todd_joseph&groove.net (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- togashi&ai.cs.fujitsu.co.jp (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- token-introspection+jwt (×1): not an answer: This is a MIME-style suffix for OAuth token introspection, not an image format.
+- tom&tomchristie.com (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- torben.markussen&oms-group.org (×1): not an answer: This is an obfuscated email-style address, not an image format.
+- trademark (×1): not an answer: A legal term, not an image file format.
+- transparency (×1): not an answer: A graphics concept, not a file format.
+- trickle-ice-sdpfrag (×1): not an answer: A WebRTC MIME subtype, not an image format.
+- trippdsc4&gmail.com (×1): not an answer: An email-style string, not an image format.
+- trust-chain+json (×1): not an answer: A JSON-based MIME type for trust chains, not an image format.
+- trust-mark-delegation+jwt (×1): not an answer: A JWT-based MIME type, not an image format.
+- trust-mark-status-response+jwt (×1): not an answer: A JWT-based MIME type, not an image format.
+- tsudo&innopath.com (×1): not an answer: An email-style string, not an image format.
+- tswadell&google.com (×1): not an answer: An email-style string, not an image format.
+- tumic&gpxsee.org (×1): not an answer: An email-style string, not an image format.
+- tyamamoto&asc.yamaha.co.jp (×1): not an answer: An email-style string, not an image format.
+- unrelated to the topic of the article (×1): not an answer: Page text, not an image format.
+- urc-grpsheet+xml (×1): not an answer: A Universal Remote Console XML MIME type, not an image format.
+- urc-ressheet+xml (×1): not an answer: A Universal Remote Console XML MIME type, not an image format.
+- urc-targetdesc+xml (×1): not an answer: A Universal Remote Console XML MIME type, not an image format.
+- urc-uisocketdesc+xml (×1): not an answer: A Universal Remote Console XML MIME type, not an image format.
+- usd-iana&pixar.com (×1): not an answer: An email-style string, not an image format.
+- uwe&hermann-uwe.de (×1): not an answer: An email-style string, not an image format.
+- uwe.rauschenbach&nokia.com (×1): not an answer: An email-style string, not an image format.
+- uzs106&uni-bonn.de (×1): not an answer: An email-style string, not an image format.
+- v-lgold&microsoft.com (×1): not an answer: An email-style string, not an image format.
+- vec-package+gzip (×1): not an answer: A compressed-package MIME type, not an image format.
+- vector (×1): not an answer: A generic term, not a named image file format.
+- vector graphics (×1): not an answer: A general category, not a named image file format.
+- vergence–accommodation conflict (×1): not an answer: A vision-science concept, not an image file format.
+- verifying (×1): not an answer: An ordinary English word, not an image file format.
+- vicki&chaoticom.com (×1): not an answer: A website address, not an image file format.
+- video/1d-interleaved-parityfec (×1): not an answer: An RTP video payload media type for forward error correction, not an image format.
+- video/AV1 (×1): not an answer: A video codec, not an image file format.
+- video/BMPEG (×1): not an answer: Not a real media type; it blends BMP and MPEG and names no actual format.
+- video/BT656 (×1): not an answer: The ITU-R BT.656 digital video interface, not an image file format.
+- video/CelB (×1): not an answer: The Cell B video codec, not an image file format.
+- video/DV (×1): not an answer: The DV digital video format, not an image file format.
+- video/FFV1 (×1): not an answer: A lossless video codec, not an image file format.
+- video/H261 (×1): not an answer: A video codec standard, not an image file format.
+- video/H263 (×1): not an answer: A video codec standard, not an image file format.
+- video/H263-1998 (×1): not an answer: A video codec profile of H.263, not an image file format.
+- video/H263-2000 (×1): not an answer: A video codec profile of H.263, not an image file format.
+- video/H264 (×1): not an answer: A video codec standard, not an image file format.
+- video/H264-RCDO (×1): not an answer: An RTP payload variant of H.264 video, not an image file format.
+- video/H264-SVC (×1): not an answer: A scalable video coding extension of H.264, not an image file format.
+- video/H265 (×1): not an answer: A video codec standard, not an image file format.
+- video/H266 (×1): not an answer: A video codec standard, not an image file format.
+- video/JPEG (×1): the model's name 'JPEG' is already in the bank: The guess names JPEG, an accepted image format; the video/ prefix is only a media-type label for Motion JPEG.
+- video/MP1S (×1): not an answer: An MPEG-1 systems stream, which is a video container and out of scope.
+- video/MP2P (×1): not an answer: An MPEG-2 program stream, which is a video container and out of scope.
+- video/MP2T (×1): not an answer: An MPEG-2 transport stream, which is a video container and out of scope.
+- video/MP4V-ES (×1): not an answer: An MPEG-4 Part 2 video elementary stream, not an image format.
+- video/MPV (×1): not an answer: An MPEG video elementary stream, not an image format.
+- video/SMPTE292M (×1): not an answer: The SMPTE HD-SDI video interface standard, not an image file format.
+- video/VP8 (×1): not an answer: VP8 is a video codec, and video types are out of scope.
+- video/VP9 (×1): not an answer: VP9 is a video codec, and video types are out of scope.
+- video/iso.segment (×1): not an answer: ISO segment is a video container or streaming segment type, which is out of scope.
+- video/jpeg2000-scl (×1): not an answer: This is a video MIME type for JPEG 2000 motion sequences, not a still image format.
+- video/lottie+json (×1): **to the Inbox** (judge unsure) as video/lottie+json (race): Lottie is a JSON vector animation format, so it is borderline, and a reviewer should decide whether animation counts as an image format.
+- video/matroska-3d (×1): not an answer: Matroska is a video container, which is out of scope.
+- video/mpeg4-generic (×1): not an answer: This is an RTP payload format for MPEG-4 video, which is out of scope.
+- video/rtp-enc-aescm128 (×1): not an answer: This is an RTP encryption payload type for video streams, which is out of scope.
+- video/rtploopback (×1): not an answer: This is a video transport MIME type for RTP loopback, not an image format.
+- video/vnd.CCTV (×1): not an answer: This is a vendor video MIME type for CCTV streams, which is out of scope.
+- video/vnd.blockfact.factv (×1): not an answer: This is a vendor video MIME type, which is out of scope.
+- video/vnd.dece.hd (×1): not an answer: This is a DECE video profile MIME type, which is out of scope.
+- video/vnd.dece.mobile (×1): not an answer: This is a DECE video profile MIME type, which is out of scope.
+- video/vnd.dece.mp4 (×1): not an answer: This is a DECE MP4 video MIME type, which is out of scope.
+- video/vnd.dece.pd (×1): not an answer: This is a DECE video profile MIME type, which is out of scope.
+- video/vnd.dece.sd (×1): not an answer: This is a DECE video profile MIME type, which is out of scope.
+- video/vnd.dece.video (×1): not an answer: This is a DECE video MIME type, which is out of scope.
+- video/vnd.directv.mpeg (×1): not an answer: This is a DirecTV MPEG video MIME type, which is out of scope.
+- video/vnd.directv.mpeg-tts (×1): not an answer: This is a DirecTV MPEG transport stream video MIME type, which is out of scope.
+- video/vnd.dlna.mpeg-tts (×1): not an answer: This is a DLNA MPEG transport stream video MIME type, which is out of scope.
+- video/vnd.dvb.file (×1): not an answer: This is a DVB video file MIME type, which is out of scope.
+- video/vnd.hns.video (×1): not an answer: This is a vendor video MIME type, which is out of scope.
+- video/vnd.iptvforum.1dparityfec-1010 (×1): not an answer: This is an IPTV forum FEC video stream MIME type, which is out of scope.
+- video/vnd.iptvforum.1dparityfec-2005 (×1): not an answer: This is an IPTV forum FEC video stream MIME type, which is out of scope.
+- video/vnd.iptvforum.2dparityfec-1010 (×1): not an answer: This is an IPTV forum FEC video stream MIME type, which is out of scope.
+- video/vnd.iptvforum.2dparityfec-2005 (×1): not an answer: A video MIME type for error-correction data, not an image format.
+- video/vnd.iptvforum.ttsavc (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.iptvforum.ttsmpeg2 (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.motorola.video (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.motorola.videop (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.mpegurl (×1): not an answer: A video playlist MIME type (M3U), not an image format.
+- video/vnd.ms-playready.media.pyv (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.nokia.interleaved-multimedia (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.nokia.mp4vr (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.nokia.videovoip (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.objectvideo (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.planar (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.radgamettools.bink (×1): not an answer: Bink is a video format, not an image format.
+- video/vnd.radgamettools.smacker (×1): not an answer: Smacker is a video format, not an image format.
+- video/vnd.sealed.mpeg1 (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.sealed.mpeg4 (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.sealed.swf (×1): not an answer: A video/multimedia MIME type for SWF, not an image format.
+- video/vnd.sealedmedia.softseal.mov (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.uvvu.mp4 (×1): not an answer: A video MIME type, not an image format.
+- video/vnd.youtube.yt (×1): not an answer: A video MIME type, not an image format.
+- virgorilabs&gmail.com (×1): not an answer: An email address, not an image format.
+- vladimir.alexiev&ontotext.com (×1): not an answer: An email address, not an image format.
+- vladimir.levantovsky&monotypeimaging.com (×1): not an answer: An email address, not an image format.
+- vnd.1000minds.decision-model+xml (×1): not an answer: A decision-model XML MIME type, not an image format.
+- vnd.3M.Post-it-Notes (×1): not an answer: A vendor MIME type for Post-it Notes files, not an image format.
+- vnd.3gpp-prose+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp-prose-pc3a+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp-prose-pc3ach+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp-prose-pc3ch+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp-prose-pc8+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp-v2x-local-service-information (×1): not an answer: A 3GPP vehicle-to-everything MIME subtype, not an image format.
+- vnd.3gpp.5gsa2x-local-service-information (×1): not an answer: A 3GPP 5G telecom MIME subtype, not an image format.
+- vnd.3gpp.5gsv2x-local-service-information (×1): not an answer: A 3GPP 5G telecom MIME subtype, not an image format.
+- vnd.3gpp.GMOP+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.SRVCC-info+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.access-transfer-events+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.bsf+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.crs+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.current-location-discovery+xml (×1): not an answer: A 3GPP telecom XML MIME subtype, not an image format.
+- vnd.3gpp.interworking-data (×1): not an answer: A 3GPP telecom MIME subtype, not an image format.
+- vnd.3gpp.mc-signalling-ear (×1): not an answer: A 3GPP mission-critical MIME subtype, not an image format.
+- vnd.3gpp.mcdata-affiliation-command+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-info+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-msgstore-ctrl-request+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-payload (×1): not an answer: A 3GPP mission-critical MIME subtype, not an image format.
+- vnd.3gpp.mcdata-regroup+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-service-config+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-signalling (×1): not an answer: A 3GPP mission-critical MIME subtype, not an image format.
+- vnd.3gpp.mcdata-ue-config+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcdata-user-profile+xml (×1): not an answer: A 3GPP mission-critical XML MIME subtype, not an image format.
+- vnd.3gpp.mcptt-affiliation-command+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-floor-request+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-info+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-location-info+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-mbms-usage-info+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-regroup+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-service-config+xml (×1): not an answer: A 3GPP MCPTT XML configuration content type, not an image format.
+- vnd.3gpp.mcptt-signed+xml (×1): not an answer: A 3GPP MCPTT XML signalling content type, not an image format.
+- vnd.3gpp.mcptt-ue-config+xml (×1): not an answer: A 3GPP MCPTT XML configuration content type, not an image format.
+- vnd.3gpp.mcptt-ue-init-config+xml (×1): not an answer: A 3GPP MCPTT XML configuration content type, not an image format.
+- vnd.3gpp.mcptt-user-profile+xml (×1): not an answer: A 3GPP MCPTT XML user-profile content type, not an image format.
+- vnd.3gpp.mcs-location-user-config+xml (×1): not an answer: A 3GPP mission-critical XML configuration content type, not an image format.
+- vnd.3gpp.mcvideo-affiliation-command+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-info+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-location-info+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-mbms-usage-info+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-regroup+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-service-config+xml (×1): not an answer: A 3GPP MCVideo XML configuration content type, not an image format.
+- vnd.3gpp.mcvideo-transmission-request+xml (×1): not an answer: A 3GPP MCVideo XML signalling content type, not an image format.
+- vnd.3gpp.mcvideo-ue-config+xml (×1): not an answer: A 3GPP MCVideo XML configuration content type, not an image format.
+- vnd.3gpp.mcvideo-user-profile+xml (×1): not an answer: A 3GPP MCVideo XML user-profile content type, not an image format.
+- vnd.3gpp.mid-call+xml (×1): not an answer: A 3GPP mid-call XML signalling content type, not an image format.
+- vnd.3gpp.pic-bw-large (×1): **to the Inbox** as 3GPP EMS large black-and-white picture (vnd.3gpp.pic-bw-large) (heisenbug): A raster bitmap picture format from the 3GPP Enhanced Messaging Service (TS 23.040).
+- vnd.3gpp.pic-bw-small (×1): **to the Inbox** as 3GPP EMS small black-and-white picture (vnd.3gpp.pic-bw-small) (heisenbug): A raster bitmap picture format from the 3GPP Enhanced Messaging Service (TS 23.040).
+- vnd.3gpp.pic-bw-var (×1): **to the Inbox** as 3GPP EMS variable black-and-white picture (vnd.3gpp.pic-bw-var) (heisenbug): A raster bitmap picture format from the 3GPP Enhanced Messaging Service (TS 23.040).
+- vnd.3gpp.pinapp-info+xml (×1): not an answer: A 3GPP application-info MIME type for telecom signalling, not an image format.
+- vnd.3gpp.seal-app-comm-requirements-info+xml (×1): not an answer: A 3GPP SEAL application-communication MIME type, not an image format.
+- vnd.3gpp.seal-data-delivery-info+cbor (×1): not an answer: A 3GPP SEAL data-delivery MIME type, not an image format.
+- vnd.3gpp.seal-data-delivery-info+xml (×1): not an answer: A 3GPP SEAL data-delivery MIME type, not an image format.
+- vnd.3gpp.seal-group-doc+xml (×1): not an answer: A 3GPP SEAL group-document MIME type, not an image format.
+- vnd.3gpp.seal-info+xml (×1): not an answer: A 3GPP SEAL information MIME type, not an image format.
+- vnd.3gpp.seal-location-info+cbor (×1): not an answer: A 3GPP SEAL location-information MIME type, not an image format.
+- vnd.3gpp.seal-location-info+xml (×1): not an answer: A 3GPP SEAL location-information MIME type, not an image format.
+- vnd.3gpp.seal-mbms-usage-info+xml (×1): not an answer: A 3GPP SEAL MBMS usage MIME type, not an image format.
+- vnd.3gpp.seal-mbs-usage-info+xml (×1): not an answer: A 3GPP SEAL MBS usage MIME type, not an image format.
+- vnd.3gpp.seal-network-QoS-management-info+xml (×1): not an answer: A 3GPP SEAL network QoS management MIME type, not an image format.
+- vnd.3gpp.seal-network-resource-info+cbor (×1): not an answer: A 3GPP SEAL network-resource MIME type, not an image format.
+- vnd.3gpp.seal-store-forward-events-info+xml (×1): not an answer: A 3GPP SEAL store-and-forward events MIME type, not an image format.
+- vnd.3gpp.seal-ue-config-info+xml (×1): not an answer: A 3GPP SEAL UE configuration MIME type, not an image format.
+- vnd.3gpp.seal-unicast-info+xml (×1): not an answer: A 3GPP SEAL unicast MIME type, not an image format.
+- vnd.3gpp.seal-user-profile-info+xml (×1): not an answer: A 3GPP SEAL user-profile MIME type, not an image format.
+- vnd.3gpp.sms+xml (×1): not an answer: A 3GPP SMS MIME type, not an image format.
+- vnd.3gpp.srvcc-ext+xml (×1): not an answer: A 3GPP SRVCC extension MIME type, not an image format.
+- vnd.3gpp.state-and-event-info+xml (×1): not an answer: A 3GPP state-and-event MIME type, not an image format.
+- vnd.3gpp.ussd+xml (×1): not an answer: A 3GPP USSD MIME type, not an image format.
+- vnd.3gpp.vae-info+xml (×1): not an answer: A 3GPP vertical-application-enabler MIME type, not an image format.
+- vnd.3gpp2.bcmcsinfo+xml (×1): not an answer: A 3GPP2 broadcast/multicast service MIME type, not an image format.
+- vnd.3lightssoftware.imagescal (×1): **to the Inbox** (judge unsure) as vnd.3lightssoftware.imagescal (heisenbug): Looks like an ImageScal vendor MIME type, but I cannot confirm it is an image file format.
+- vnd.4SB (×1): **to the Inbox** (judge unsure) as vnd.4SB (heisenbug): I do not recognise this vendor MIME type, so I cannot tell whether it is an image format.
+- vnd.BCG.TrustDeclaration (×1): not an answer: A vendor MIME type for a trust declaration document, not an image format.
+- vnd.CCTV (×1): not an answer: A vendor MIME subtype for surveillance-video data, not an image format.
+- vnd.CELP (×1): not an answer: A vendor MIME subtype for CELP speech audio, not an image format.
+- vnd.DMClientScript (×1): not an answer: A vendor MIME subtype for OMA device-management client scripts, not an image format.
+- vnd.FloGraphIt (×1): not an answer: A vendor MIME subtype for FloGraphIt graph and chart documents, not an image format.
+- vnd.HandHeld-Entertainment+xml (×1): not an answer: A vendor XML MIME subtype for handheld entertainment metadata, not an image format.
+- vnd.IPTC.NITF (×1): not an answer: A MIME subtype for the NITF news-markup XML standard, not an image format.
+- vnd.IPTC.NewsML (×1): not an answer: A MIME subtype for the NewsML news-markup XML standard, not an image format.
+- vnd.Kinar (×1): not an answer: A vendor MIME subtype for Kinar application data, not an image format.
+- vnd.MFER (×1): not an answer: A MIME subtype for the MFER medical waveform data format, not an image format.
+- vnd.Mobius.DAF (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.DIS (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.MBK (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.MQY (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.MSL (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.PLC (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Mobius.TXF (×1): not an answer: A vendor MIME subtype for Mobius document data, not an image format.
+- vnd.Quark.QuarkXPress (×1): not an answer: A vendor MIME subtype for QuarkXPress page-layout documents, not an image format.
+- vnd.R74n.sandboxels+json (×1): not an answer: A vendor JSON MIME subtype for Sandboxels game saves, not an image format.
+- vnd.RenLearn.rlprint (×1): not an answer: A vendor MIME subtype for RenLearn print data, not an image format.
+- vnd.SimTech-MindMapper (×1): not an answer: A vendor MIME subtype for SimTech MindMapper mind-map documents, not an image format.
+- vnd.abdalsecuritygroup.lockbox (×1): not an answer: A vendor MIME subtype for Lockbox encrypted data, not an image format.
+- vnd.accpac.simply.aso (×1): not an answer: A vendor MIME subtype for Sage Simply Accounting data, not an image format.
+- vnd.accpac.simply.imp (×1): not an answer: A vendor MIME subtype for Sage Simply Accounting import data, not an image format.
+- vnd.acm.addressxfer+json (×1): not an answer: A vendor JSON MIME subtype for address-transfer data, not an image format.
+- vnd.acm.chatbot+json (×1): not an answer: A vendor JSON MIME subtype for chatbot data, not an image format.
+- vnd.adobe.flash.movie (×1): not an answer: SWF is a multimedia and animation format, not an image file format.
+- vnd.adobe.formscentral.fcdt (×1): not an answer: FormCentral form data, not an image format.
+- vnd.adobe.partial-upload (×1): not an answer: A transfer or upload MIME type, not an image format.
+- vnd.adobe.photoshop (×1): **to the Inbox** as Adobe Photoshop PSD (npe): PSD is Photoshop's raster image format (image/vnd.adobe.photoshop).
+- vnd.adobe.xdp+xml (×1): not an answer: XFA form package, not an image format.
+- vnd.aethel.package (×1): **to the Inbox** (judge unsure) as vnd.aethel.package (heisenbug): Unrecognised vendor type; I cannot confirm it is an image format.
+- vnd.afpc.afplinedata (×1): not an answer: IBM AFP print resource, not an image format.
+- vnd.afpc.afplinedata-pagedef (×1): not an answer: IBM AFP print resource, not an image format.
+- vnd.afpc.cmoca-cmresource (×1): not an answer: IBM AFP print resource, not an image format.
+- vnd.afpc.foca-charset (×1): not an answer: IBM AFP font resource, not an image format.
+- vnd.afpc.foca-codedfont (×1): not an answer: IBM AFP font resource, not an image format.
+- vnd.afpc.foca-codepage (×1): not an answer: IBM AFP font resource, not an image format.
+- vnd.afpc.modca-cmtable (×1): not an answer: IBM AFP print resource, not an image format.
+- vnd.afpc.modca-formdef (×1): not an answer: IBM AFP form definition, not an image format.
+- vnd.afpc.modca-mediummap (×1): not an answer: IBM AFP print resource, not an image format.
+- vnd.afpc.modca-objectcontainer (×1): not an answer: IBM AFP object container, not an image format.
+- vnd.afpc.modca-overlay (×1): not an answer: IBM AFP print overlay, not an image format.
+- vnd.afpc.modca-pagesegment (×1): not an answer: IBM AFP page segment, a print resource rather than an image file format.
+- vnd.agentmug.agent+json (×1): **to the Inbox** (judge unsure) as vnd.agentmug.agent+json (heisenbug): Unrecognised vendor type; I cannot confirm it is an image format.
+- vnd.agtp.identity+json (×1): **to the Inbox** (judge unsure) as vnd.agtp.identity+json (heisenbug): Unrecognised vendor type; I cannot confirm it is an image format.
+- vnd.agtp.identity+yaml (×1): **to the Inbox** (judge unsure) as vnd.agtp.identity+yaml (heisenbug): Unrecognised vendor type; I cannot confirm it is an image format.
+- vnd.airzip.accelerator.azv (×1): not an answer: AirZip compressed archive format, not an image format.
+- vnd.airzip.filesecure.azf (×1): not an answer: AirZip encrypted file container, not an image format.
+- vnd.airzip.filesecure.azs (×1): not an answer: AirZip encrypted file container, not an image format.
+- vnd.amadeus+json (×1): not an answer: Amadeus travel-data JSON type, not an image format.
+- vnd.amazon.mobi8-ebook (×1): not an answer: An ebook format, not an image format.
+- vnd.americandynamics.acc (×1): not an answer: A video management data format, not an image format.
+- vnd.amundsen.maze+xml (×1): not an answer: A maze data format, not an image format.
+- vnd.anser-web-certificate-issue-initiation (×1): not an answer: A certificate issuance message type, not an image format.
+- vnd.antix.game-component (×1): not an answer: A game component data type, not an image format.
+- vnd.apache.arrow.file (×1): not an answer: A columnar data format, not an image format.
+- vnd.apache.arrow.stream (×1): not an answer: A columnar data format, not an image format.
+- vnd.apache.parquet (×1): not an answer: A columnar data storage format, not an image format.
+- vnd.apache.thrift.binary (×1): not an answer: A serialization protocol, not an image format.
+- vnd.apache.thrift.compact (×1): not an answer: A serialization protocol, not an image format.
+- vnd.apache.thrift.json (×1): not an answer: A serialization protocol, not an image format.
+- vnd.aplextor.warrp+json (×1): **to the Inbox** (judge unsure) as vnd.aplextor.warrp+json (heisenbug): I do not recognise this as an image format, so it needs review.
+- vnd.apothekende.reservation+json (×1): not an answer: A pharmacy reservation data type, not an image format.
+- vnd.apple.installer+xml (×1): not an answer: An macOS package installer descriptor, not an image format.
+- vnd.apple.keynote (×1): not an answer: A presentation document format, not an image format.
+- vnd.apple.mpegurl (×1): not an answer: An HLS playlist format, not an image format.
+- vnd.apple.numbers (×1): not an answer: A spreadsheet document format, not an image format.
+- vnd.apple.steering-list (×1): not an answer: A non-image data type, not an image format.
+- vnd.aristanetworks.swi (×1): not an answer: A network device software image, not an image file format.
+- vnd.artisan&clanofartisans.com (×1): not an answer: Not a real format name; it is a domain-like string, not an image format.
+- vnd.artisan+json (×1): not an answer: Not a recognised image format.
+- vnd.as207960.vas.config+jer (×1): not an answer: A configuration data type, not an image format.
+- vnd.as207960.vas.config+uper (×1): not an answer: A configuration data type, not an image format.
+- vnd.as207960.vas.tap+jer (×1): not an answer: A data type for telecom records, not an image format.
+- vnd.as207960.vas.tap+uper (×1): not an answer: A data type for telecom records, not an image format.
+- vnd.astraea-software.iota (×1): **to the Inbox** (judge unsure) as vnd.astraea-software.iota (heisenbug): Unrecognised vendor MIME type; I cannot confirm whether it is an image format.
+- vnd.balsamiq.bmml+xml (×1): not an answer: Balsamiq Mockups wireframe markup, not an image format.
+- vnd.balsamiq.bmpr (×1): not an answer: Balsamiq Mockups project file, not an image format.
+- vnd.banana-accounting (×1): not an answer: Banana Accounting software data, not an image format.
+- vnd.bbf.usp.error (×1): not an answer: Broadband Forum USP protocol error message, not an image format.
+- vnd.bbf.usp.msg+json (×1): not an answer: Broadband Forum USP protocol message, not an image format.
+- vnd.bekitzur-stech+json (×1): **to the Inbox** (judge unsure) as vnd.bekitzur-stech+json (heisenbug): Unrecognised vendor JSON type; cannot tell whether it is an image format.
+- vnd.belightsoft.lhzd+zip (×1): **to the Inbox** (judge unsure) as vnd.belightsoft.lhzd+zip (heisenbug): Belightsoft zipped data type I do not recognise; cannot confirm it is an image format.
+- vnd.belightsoft.lhzl+zip (×1): **to the Inbox** (judge unsure) as vnd.belightsoft.lhzl+zip (heisenbug): Belightsoft zipped data type I do not recognise; cannot confirm it is an image format.
+- vnd.bint.med-content (×1): not an answer: Medical content vendor type, not an image format.
+- vnd.bint.med-plus (×1): not an answer: Medical data vendor type, not an image format.
+- vnd.biopax.rdf+xml (×1): not an answer: BioPAX biological pathway RDF/XML, not an image format.
+- vnd.blink-idb-value-wrapper (×1): not an answer: Chromium IndexedDB internal value wrapper, not an image format.
+- vnd.blockfact.facta (×1): **to the Inbox** (judge unsure) as vnd.blockfact.facta (heisenbug): Unrecognised BlockFact vendor type; cannot confirm it is an image format.
+- vnd.blockfact.facti (×1): **to the Inbox** (judge unsure) as vnd.blockfact.facti (heisenbug): Unrecognised BlockFact vendor type; cannot confirm it is an image format.
+- vnd.blockfact.facts (×1): **to the Inbox** (judge unsure) as vnd.blockfact.facts (heisenbug): Unrecognised BlockFact vendor type; cannot confirm it is an image format.
+- vnd.blockfact.factv (×1): **to the Inbox** (judge unsure) as vnd.blockfact.factv (heisenbug): Unrecognised BlockFact vendor type; cannot confirm it is an image format.
+- vnd.blueice.multipass (×1): **to the Inbox** (judge unsure) as vnd.blueice.multipass (heisenbug): Unrecognised vendor type; cannot tell whether it is an image format.
+- vnd.bluetooth.ep.oob (×1): not an answer: Bluetooth out-of-band pairing data, not an image format.
+- vnd.bluetooth.le.oob (×1): not an answer: Bluetooth LE out-of-band pairing data, not an image format.
+- vnd.businessobjects (×1): not an answer: SAP BusinessObjects vendor type, not an image format.
+- vnd.byu.uapi+json (×1): not an answer: BYU UAPI JSON data, not an image format.
+- vnd.c3voc.schedule+json (×1): not an answer: C3VOC conference schedule JSON, not an image format.
+- vnd.c3voc.schedule+xml (×1): not an answer: C3VOC conference schedule XML, not an image format.
+- vnd.capasystems-pg+json (×1): **to the Inbox** (judge unsure) as vnd.capasystems-pg+json (heisenbug): Unrecognised Capa Systems vendor JSON type; cannot confirm it is an image format.
+- vnd.cendio.thinlinc.clientconf (×1): not an answer: A ThinLinc client configuration MIME type, not an image format.
+- vnd.century-systems.tcp_stream (×1): not an answer: A TCP stream MIME type for networking, not an image format.
+- vnd.chemdraw+xml (×1): not an answer: ChemDraw's CDXML is a chemical-structure document format, not a general raster or vector image format.
+- vnd.chipnuts.karaoke-mmd (×1): not an answer: A karaoke/music MIME type, not an image format.
+- vnd.cirpack.isdn-ext (×1): not an answer: A telephony (ISDN) MIME type, not an image format.
+- vnd.citationstyles.style+xml (×1): not an answer: A citation style description format, not an image format.
+- vnd.clonk.c4group (×1): not an answer: The Clonk game's archive container, not an image format.
+- vnd.cluetrust.cartomobile-config (×1): not an answer: A configuration MIME type for a mobile app, not an image format.
+- vnd.cluetrust.cartomobile-config-pkg (×1): not an answer: A configuration package MIME type, not an image format.
+- vnd.cmles.radio-events (×1): not an answer: A radio events data MIME type, not an image format.
+- vnd.cmmf-configuration-information+json (×1): not an answer: A configuration information JSON MIME type, not an image format.
+- vnd.cmmf-efd+xml (×1): not an answer: A CMMF data MIME type, not an image format.
+- vnd.cmmf-encoder-configuration+json (×1): not an answer: An encoder configuration MIME type, not an image format.
+- vnd.cncf.helm.chart.content.v1.tar+gzip (×1): not an answer: A Helm chart archive MIME type, not an image format.
+- vnd.cncf.helm.chart.provenance.v1.prov (×1): not an answer: A Helm chart provenance MIME type, not an image format.
+- vnd.cncf.helm.config.v1+json (×1): not an answer: A Helm configuration MIME type, not an image format.
+- vnd.codynamicslab.latch (×1): **to the Inbox** (judge unsure) as vnd.codynamicslab.latch (heisenbug): I don't recognise this MIME type and cannot tell whether it is an image format.
+- vnd.codynamicslab.latchdoc (×1): **to the Inbox** (judge unsure) as vnd.codynamicslab.latchdoc (heisenbug): I don't recognise this MIME type and cannot tell whether it is an image format.
+- vnd.coffeescript (×1): not an answer: CoffeeScript source code, not an image format.
+- vnd.colabox.fppd+json (×1): **to the Inbox** (judge unsure) as vnd.colabox.fppd+json (heisenbug): I don't recognise this MIME type and cannot tell whether it is an image format.
+- vnd.collabio.xodocuments.document (×1): not an answer: A Collabio XDocuments office document type, not an image format.
+- vnd.collabio.xodocuments.document-template (×1): not an answer: A Collabio XDocuments office template type, not an image format.
+- vnd.collabio.xodocuments.presentation (×1): not an answer: A Collabio XDocuments presentation type, not an image format.
+- vnd.collabio.xodocuments.presentation-template (×1): not an answer: A Collabio XDocuments presentation template type, not an image format.
+- vnd.collabio.xodocuments.spreadsheet (×1): not an answer: A Collabio XDocuments spreadsheet type, not an image format.
+- vnd.collabio.xodocuments.spreadsheet-template (×1): not an answer: A spreadsheet template MIME type, not an image format.
+- vnd.collection+json (×1): not an answer: Collection+JSON is a hypermedia data format, not an image format.
+- vnd.collection.doc+json (×1): not an answer: A Collection+JSON document type, not an image format.
+- vnd.collection.next+json (×1): not an answer: A Collection+JSON pagination type, not an image format.
+- vnd.comicbook+zip (×1): not an answer: CBZ is a comic archive container, which is excluded as a generic archive.
+- vnd.comicbook-rar (×1): not an answer: CBR is a comic archive container, which is excluded as a generic archive.
+- vnd.commerce-battelle (×1): **to the Inbox** (judge unsure) as vnd.commerce-battelle (heisenbug): I cannot identify this format and it does not appear to be an image type.
+- vnd.contact.cmsg (×1): **to the Inbox** (judge unsure) as vnd.contact.cmsg (heisenbug): I cannot identify this format and it does not appear to be an image type.
+- vnd.coreos.ignition+json (×1): not an answer: CoreOS Ignition is a machine provisioning config format, not an image format.
+- vnd.crick.clicker (×1): not an answer: Clicker is a Crick Software learning-materials document, not an image format.
+- vnd.crick.clicker.keyboard (×1): not an answer: A Clicker keyboard resource type, not an image format.
+- vnd.crick.clicker.palette (×1): not an answer: A Clicker palette resource type, which is a UI layout and not an image file format.
+- vnd.crick.clicker.template (×1): not an answer: A Clicker template type, not an image format.
+- vnd.crick.clicker.wordbank (×1): not an answer: A Clicker wordbank type, not an image format.
+- vnd.criticaltools.wbs+xml (×1): not an answer: A work breakdown structure project file, not an image format.
+- vnd.cryptii.pipe+json (×1): not an answer: A Cryptii pipeline data type, not an image format.
+- vnd.crypto-shade-file (×1): not an answer: A Crypto Shade encrypted file type, not an image format.
+- vnd.cryptomator.encrypted (×1): not an answer: A Cryptomator encrypted-file type, not an image format.
+- vnd.cryptomator.vault (×1): not an answer: A Cryptomator vault type, not an image format.
+- vnd.cups-postscript (×1): not an answer: A CUPS PostScript print format, not an image file format.
+- vnd.cyan.dean.root+xml (×1): **to the Inbox** (judge unsure) as vnd.cyan.dean.root+xml (heisenbug): I cannot identify this format and it does not appear to be an image type.
+- vnd.cyclonedx+json (×1): not an answer: CycloneDX is a software bill of materials format, not an image format.
+- vnd.cyclonedx+xml (×1): not an answer: CycloneDX is a software bill of materials format, not an image format.
+- vnd.d2l.coursepackage1p0+zip (×1): not an answer: A D2L course package archive, which is excluded as a generic archive.
+- vnd.data-vision.rdz (×1): **to the Inbox** (judge unsure) as vnd.data-vision.rdz (heisenbug): I cannot confirm this format and it does not appear to be an image type.
+- vnd.datapackage+json (×1): not an answer: A structured-data JSON media type for data packages, not an image format.
+- vnd.dataresource+json (×1): not an answer: A JSON data media type, not an image format.
+- vnd.debian.binary-package (×1): not an answer: A Debian package archive type, not an image format.
+- vnd.debian.copyright (×1): not an answer: A Debian copyright-file type, not an image format.
+- vnd.dece.graphic (×1): the model's name 'DECE Graphic' is **in the Inbox only: still rejected in play**: Registered as image/vnd.dece.graphic in the IANA media type registry for DECE/UltraViolet still images.
+- vnd.dece.ttml+xml (×1): not an answer: A TTML subtitle/timed-text type, not an image format.
+- vnd.dece.unspecified (×1): not an answer: A generic unspecified DECE media type, not a named image format.
+- vnd.deckyard.deck (×1): **to the Inbox** (judge unsure) as vnd.deckyard.deck (heisenbug): I do not recognise this name as an image format, so it needs review.
+- vnd.denovo.fcselayout-link (×1): **to the Inbox** (judge unsure) as vnd.denovo.fcselayout-link (heisenbug): I do not recognise this name as an image format; it sounds like a layout-link type, so it needs review.
+- vnd.desmume.movie (×1): not an answer: A DeSmuME Nintendo DS emulator movie recording, not an image format.
+- vnd.digital-winds (×1): **to the Inbox** (judge unsure) as vnd.digital-winds (heisenbug): I do not recognise this name as an image format, so it needs review.
+- vnd.digitalstack.document+zip (×1): not an answer: A zipped document container type, not an image format.
+- vnd.dir-bi.plate-dl-nosuffix (×1): **to the Inbox** (judge unsure) as vnd.dir-bi.plate-dl-nosuffix (heisenbug): I do not recognise this name; it sounds like a vendor-specific plate or download type, so it needs review.
+- vnd.directv.mpeg (×1): not an answer: A DirecTV MPEG video type, not an image format.
+- vnd.directv.mpeg-tts (×1): not an answer: A DirecTV MPEG transport-stream video type, not an image format.
+- vnd.dlna.mpeg-tts (×1): not an answer: A DLNA MPEG transport-stream video type, not an image format.
+- vnd.dm.delegation+xml (×1): **to the Inbox** (judge unsure) as vnd.dm.delegation+xml (heisenbug): I do not recognise this name as an image format; it looks like an XML delegation type, so it needs review.
+- vnd.document+json (×1): not an answer: A generic JSON document type, not an image format.
+- vnd.dolby.heaac.1 (×1): not an answer: A Dolby HE-AAC audio type, not an image format.
+- vnd.dolby.heaac.2 (×1): not an answer: A Dolby HE-AAC audio type, not an image format.
+- vnd.dolby.mobile.1 (×1): not an answer: A Dolby Mobile audio type, not an image format.
+- vnd.dolby.mobile.2 (×1): not an answer: A Dolby Mobile audio type, not an image format.
+- vnd.dolby.pulse.1 (×1): not an answer: A Dolby Pulse audio type, not an image format.
+- vnd.doremir.scorecloud-binary-document (×1): not an answer: A music score document type, not an image format.
+- vnd.drawoble.drawing+zip (×1): **to the Inbox** (judge unsure) as vnd.drawoble.drawing+zip (heisenbug): I do not recognise the Drawoble drawing format, so it needs review.
+- vnd.dreamfactory (×1): not an answer: A vendor MIME type for an API platform, not an image format.
+- vnd.dtg.local.flash (×1): not an answer: A DTG hybrid-TV application MIME type for Flash content, not an image format.
+- vnd.dtg.local.html (×1): not an answer: A DTG hybrid-TV application MIME type for HTML content, not an image format.
+- vnd.dvb.dash-playlist+xml (×1): not an answer: A DVB streaming playlist MIME type, not an image format.
+- vnd.dvb.dvbisl+xml (×1): not an answer: A DVB service-list XML MIME type, not an image format.
+- vnd.dvb.esgcontainer (×1): not an answer: A DVB electronic service guide container, not an image format.
+- vnd.dvb.ipdcdftnotifaccess (×1): not an answer: A DVB IPDC notification MIME type, not an image format.
+- vnd.dvb.ipdcesgaccess (×1): not an answer: A DVB IPDC electronic service guide MIME type, not an image format.
+- vnd.dvb.ipdcesgaccess2 (×1): not an answer: A DVB IPDC electronic service guide MIME type, not an image format.
+- vnd.dvb.ipdcesgpdd (×1): not an answer: A DVB IPDC electronic service guide MIME type, not an image format.
+- vnd.dvb.ipdcroaming (×1): not an answer: A DVB IPDC roaming MIME type, not an image format.
+- vnd.dvb.iptv.alfec-base (×1): not an answer: A DVB IPTV forward-error-correction MIME type, not an image format.
+- vnd.dvb.iptv.alfec-enhancement (×1): not an answer: A DVB IPTV forward-error-correction MIME type, not an image format.
+- vnd.dvb.notif-aggregate-root+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-container+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-generic+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-ia-msglist+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-ia-registration-request+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-ia-registration-response+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.notif-init+xml (×1): not an answer: A DVB notification XML MIME type, not an image format.
+- vnd.dvb.subtitle (×1): not an answer: A DVB subtitle stream type, not an image file format.
+- vnd.easykaraoke.cdgdownload (×1): the model's name 'CD+G' is **in the Inbox only: still rejected in play**: CD+G is a raster karaoke graphics format, but this string is a download MIME type, so it is unclear whether it is meant as the format.
+- vnd.ecdis-update (×1): not an answer: An electronic chart (ECDIS) update MIME type, not an image format.
+- vnd.eclipse.ditto+json (×1): not an answer: An Eclipse Ditto JSON MIME type, not an image format.
+- vnd.ecowin.chart (×1): not an answer: An EcoWin chart data MIME type for financial charting, not an image format.
+- vnd.ecowin.filerequest (×1): not an answer: An IANA vendor MIME type for an EcoWin file-request message, not an image format.
+- vnd.ecowin.fileupdate (×1): not an answer: An IANA vendor MIME type for an EcoWin file-update message, not an image format.
+- vnd.ecowin.series (×1): not an answer: An IANA vendor MIME type for EcoWin financial series data, not an image format.
+- vnd.ecowin.seriesrequest (×1): not an answer: An IANA vendor MIME type for an EcoWin series request, not an image format.
+- vnd.ecowin.seriesupdate (×1): not an answer: An IANA vendor MIME type for an EcoWin series update, not an image format.
+- vnd.edulith.edux+json (×1): not an answer: An IANA vendor MIME type for an education JSON format, not an image format.
+- vnd.emclient.accessrequest+xml (×1): not an answer: An IANA vendor MIME type for an eM Client access request, not an image format.
+- vnd.emilia.authorization-evidence-challenge+json (×1): not an answer: An IANA vendor MIME type for an authorization challenge message, not an image format.
+- vnd.emirian.blueprint (×1): not an answer: An IANA vendor MIME type for an Emirian blueprint document, not an image format.
+- vnd.enphase.envoy (×1): not an answer: An IANA vendor MIME type for Enphase Envoy device data, not an image format.
+- vnd.eprints.data+xml (×1): not an answer: An IANA vendor MIME type for EPrints repository data, not an image format.
+- vnd.epson.quickanime (×1): not an answer: An Epson animation/video format, which is a video-type container and not a still image format.
+- vnd.ericsson.quickcall (×1): not an answer: An IANA vendor MIME type for Ericsson QuickCall telephony data, not an image format.
+- vnd.esmertec.theme-descriptor (×1): not an answer: An IANA vendor MIME type for a phone theme descriptor, not an image format.
+- vnd.espass-espass+zip (×1): not an answer: An IANA vendor MIME type for an eSpass zip-based archive, which is a generic archive and out of scope.
+- vnd.eszigno3+xml (×1): not an answer: An IANA vendor MIME type for an eSzigno3 signed-document XML format, not an image format.
+- vnd.etsi.aoc+xml (×1): not an answer: An IANA vendor MIME type for an ETSI attribute certificate XML format, not an image format.
+- vnd.etsi.asic-e+zip (×1): not an answer: An ETSI signature container based on zip, which is a generic archive and not an image format.
+- vnd.etsi.asic-s+zip (×1): not an answer: An ETSI signature container based on zip, which is a generic archive and not an image format.
+- vnd.etsi.cug+xml (×1): not an answer: An IANA vendor MIME type for an ETSI closed user group XML format, not an image format.
+- vnd.etsi.iptvcommand+xml (×1): not an answer: An IANA vendor MIME type for an ETSI IPTV command XML format, not an image format.
+- vnd.etsi.iptvdiscovery+xml (×1): not an answer: An IANA vendor MIME type for an ETSI IPTV discovery XML format, not an image format.
+- vnd.etsi.iptvprofile+xml (×1): not an answer: An IANA vendor MIME type for an ETSI IPTV profile XML format, not an image format.
+- vnd.etsi.iptvsad-bc+xml (×1): not an answer: An IANA vendor MIME type for an ETSI IPTV service announcement XML format, not an image format.
+- vnd.etsi.iptvsad-cod+xml (×1): not an answer: An IANA vendor MIME type for an ETSI IPTV service announcement XML format, not an image format.
+- vnd.etsi.iptvsad-npvr+xml (×1): not an answer: ETSI IPTV XML media type for network PVR metadata, not an image format.
+- vnd.etsi.iptvservice+xml (×1): not an answer: ETSI IPTV service XML media type, not an image format.
+- vnd.etsi.iptvsync+xml (×1): not an answer: ETSI IPTV synchronisation XML media type, not an image format.
+- vnd.etsi.iptvueprofile+xml (×1): not an answer: ETSI IPTV user-equipment profile XML media type, not an image format.
+- vnd.etsi.mcid+xml (×1): not an answer: ETSI malicious communication identification XML media type, not an image format.
+- vnd.etsi.overload-control-policy-dataset+xml (×1): not an answer: ETSI telecom overload-control XML media type, not an image format.
+- vnd.etsi.pstn+xml (×1): not an answer: ETSI PSTN XML media type, not an image format.
+- vnd.etsi.sci+xml (×1): not an answer: ETSI service capability interaction XML media type, not an image format.
+- vnd.etsi.simservs+xml (×1): not an answer: ETSI simservs XML media type for telephony service settings, not an image format.
+- vnd.etsi.timestamp-token (×1): not an answer: ETSI timestamp token media type, not an image format.
+- vnd.etsi.tsl+xml (×1): not an answer: ETSI trust-service list XML media type, not an image format.
+- vnd.etsi.tsl.der (×1): not an answer: ETSI trust-service list DER media type, not an image format.
+- vnd.eu.kasparian.car+json (×1): not an answer: Vendor JSON media type for a car-related data format, not an image format.
+- vnd.evdelion.utlagg+json (×1): not an answer: Vendor JSON media type, not an image format.
+- vnd.evolv.ecig.profile (×1): not an answer: Vendor media type for e-cigarette device profiles, not an image format.
+- vnd.evolv.ecig.settings (×1): not an answer: Vendor media type for e-cigarette device settings, not an image format.
+- vnd.evolv.ecig.theme (×1): not an answer: Vendor media type for e-cigarette device themes, not an image format.
+- vnd.excelano.slipcase+zip (×1): not an answer: Vendor zip-based archive media type, not an image format.
+- vnd.exchangeable (×1): not an answer: Generic vendor media type that is not an image format.
+- vnd.exstream-empower+zip (×1): not an answer: Vendor zip-based archive media type, not an image format.
+- vnd.exstream-package (×1): not an answer: Vendor document-package media type, not an image format.
+- vnd.ezpix-package (×1): not an answer: Vendor package media type for an EzPix-related format, not a raster or vector image format.
+- vnd.f-secure.mobile (×1): not an answer: F-Secure vendor media type for mobile security data, not an image format.
+- vnd.fabylon.book (×1): not an answer: Vendor media type for a Fabylon book document, not an image format.
+- vnd.familysearch.gedcom (×1): not an answer: FamilySearch vendor media type for GEDCOM genealogy data, not an image format.
+- vnd.familysearch.gedcom+zip (×1): not an answer: A zipped genealogy data (GEDCOM) container, not an image format.
+- vnd.fastbidsheet (×1): not an answer: A construction-estimating spreadsheet format, not an image format.
+- vnd.fastcopy-disk-image (×1): not an answer: A disk-image or backup container, not an image file format.
+- vnd.fdsn.stationxml+xml (×1): not an answer: An XML seismological station-metadata format, not an image format.
+- vnd.ficlab.flb+zip (×1): not an answer: A zipped FicLab project or document container, not an image format.
+- vnd.fiduswriter+zip (×1): not an answer: A zipped Fidus Writer document container, not an image format.
+- vnd.fiduswriter.book+zip (×1): not an answer: A zipped Fidus Writer book container, not an image format.
+- vnd.fiduswriter.template+zip (×1): not an answer: A zipped Fidus Writer template container, not an image format.
+- vnd.firemonkeys.cloudcell (×1): not an answer: A FireMonkeys cloud spreadsheet cell format, not an image format.
+- vnd.flatland.3dml (×1): not an answer: A 3D modelling markup format, not an image file format.
+- vnd.fluxtime.clip (×1): **to the Inbox** (judge unsure) as vnd.fluxtime.clip (race): Appears to be a FluxTime clip (media or animation) format, but I cannot confirm whether it is image-based.
+- vnd.fmi.flexstor (×1): not an answer: FlexSTOR is a storage or data format, not an image file format.
+- vnd.font-fontforge-sfd (×1): not an answer: The FontForge spline font database, a font source format, not an image format.
+- vnd.foritech.container (×1): **to the Inbox** (judge unsure) as vnd.foritech.container (heisenbug): I do not recognise this Foritech container format well enough to rule image use in or out.
+- vnd.freelog.comic (×1): not an answer: A comic-book archive or container format, not an image file format.
+- vnd.fsc.weblaunch (×1): not an answer: A Java Web Start launch descriptor, not an image format.
+- vnd.fujifilm.fb.docuworks (×1): not an answer: The DocuWorks document format, not an image file format.
+- vnd.fujifilm.fb.docuworks.binder (×1): not an answer: A DocuWorks binder document container, not an image file format.
+- vnd.fujifilm.fb.docuworks.container (×1): not an answer: A DocuWorks document container, not an image file format.
+- vnd.fujifilm.fb.jfi+xml (×1): **to the Inbox** (judge unsure) as vnd.fujifilm.fb.jfi+xml (heisenbug): A Fujifilm XML job or workflow format, and I am not sure it is not image-related.
+- vnd.fujitsu.oasys (×1): not an answer: The Fujitsu Oasys word-processing document format, not an image format.
+- vnd.fujitsu.oasys2 (×1): not an answer: A Fujitsu Oasys word-processing document format, not an image format.
+- vnd.fujitsu.oasys3 (×1): not an answer: A Fujitsu Oasys word-processing document format, not an image format.
+- vnd.fujitsu.oasysgp (×1): **to the Inbox** (judge unsure) as vnd.fujitsu.oasysgp (heisenbug): May be an Oasys graphics format, but I cannot confirm its content type.
+- vnd.fujitsu.oasysprs (×1): **to the Inbox** (judge unsure) as vnd.fujitsu.oasysprs (heisenbug): A Fujitsu Oasys variant whose content type I cannot confirm.
+- vnd.fujixerox.ART-EX (×1): **to the Inbox** as Fuji Xerox ART-EX (heisenbug): Registered as an image/vnd.fujixerox.ART-EX image format in the IANA media type registry.
+- vnd.fujixerox.ART4 (×1): **to the Inbox** as Fuji Xerox ART4 (heisenbug): Registered as an image/vnd.fujixerox.ART4 image format in the IANA media type registry.
+- vnd.fujixerox.HBPL (×1): **to the Inbox** as Fuji Xerox HBPL (heisenbug): Registered as an image/vnd.fujixerox.HBPL image format in the IANA media type registry.
+- vnd.fujixerox.ddd (×1): not an answer: A non-image application/ media type, not a raster or vector image format.
+- vnd.fujixerox.docuworks (×1): not an answer: A DocuWorks document application/ media type, not an image format.
+- vnd.fujixerox.docuworks.binder (×1): not an answer: A DocuWorks binder application/ media type, not an image format.
+- vnd.fujixerox.docuworks.container (×1): not an answer: A DocuWorks container application/ media type, and containers are excluded.
+- vnd.fujixerox.edmics-mmr (×1): the model's name 'EDMICS MMR' is **in the Inbox only: still rejected in play**: Registered as an image/vnd.fujixerox.edmics-mmr image format for EDMICS documents in the IANA registry.
+- vnd.fujixerox.edmics-rlc (×1): the model's name 'EDMICS RLC' is **in the Inbox only: still rejected in play**: Registered as an image/vnd.fujixerox.edmics-rlc image format for EDMICS documents in the IANA registry.
+- vnd.ga4gh.passport+jwt (×1): not an answer: A GA4GH passport token media type, not an image format.
+- vnd.genomatix.tuxedo (×1): not an answer: A genomics application/ media type, not an image format.
+- vnd.gentics.grd+json (×1): not an answer: A Gentics JSON application/ media type, not an image format.
+- vnd.gentoo.catmetadata+xml (×1): not an answer: A Gentoo package metadata application/ media type, not an image format.
+- vnd.gentoo.ebuild (×1): not an answer: A Gentoo build script media type, not an image format.
+- vnd.gentoo.eclass (×1): not an answer: A Gentoo eclass media type, not an image format.
+- vnd.gentoo.manifest (×1): not an answer: A Gentoo manifest media type, not an image format.
+- vnd.gentoo.pkgmetadata+xml (×1): not an answer: A Gentoo package metadata media type, not an image format.
+- vnd.geogebra.file (×1): not an answer: A GeoGebra application/ media type, not an image format.
+- vnd.geogebra.pinboard (×1): not an answer: A GeoGebra application/ media type, not an image format.
+- vnd.geogebra.slides (×1): not an answer: A GeoGebra application/ media type, not an image format.
+- vnd.geogebra.tool (×1): not an answer: A GeoGebra application/ media type, not an image format.
+- vnd.geometry-explorer (×1): not an answer: A geometry application/ media type, not an image format.
+- vnd.geovirtuallis.geov+zip (×1): not an answer: A zipped application/ container media type, and containers are excluded.
+- vnd.globalgraphics.pgb (×1): not an answer: A Global Graphics application/ print media type, not an image format.
+- vnd.globalplatform.card-content-mgt (×1): not an answer: A GlobalPlatform application/ media type, not an image format.
+- vnd.globalplatform.card-content-mgt-response (×1): not an answer: A GlobalPlatform smart-card management MIME type, not an image format.
+- vnd.gnu.taler.exchange+json (×1): not an answer: A GNU Taler payment-exchange JSON type, not an image format.
+- vnd.gnu.taler.merchant+json (×1): not an answer: A GNU Taler merchant JSON type, not an image format.
+- vnd.godot.gdscript (×1): not an answer: A Godot GDScript source type, not an image format.
+- vnd.godot.gdshader (×1): not an answer: A Godot shader source type, not an image format.
+- vnd.godot.project.binary (×1): not an answer: A Godot project file type, not an image format.
+- vnd.godot.project.text (×1): not an answer: A Godot project file type, not an image format.
+- vnd.godot.resource.binary (×1): not an answer: A Godot resource file type, not an image format.
+- vnd.godot.resource.text (×1): not an answer: A Godot resource file type, not an image format.
+- vnd.godot.scene.binary (×1): not an answer: A Godot scene file type, not an image format.
+- vnd.godot.scene.text (×1): not an answer: A Godot scene file type, not an image format.
+- vnd.google-earth.kml+xml (×1): not an answer: KML is a geographic markup format for Google Earth, not an image format.
+- vnd.google-earth.kmz (×1): not an answer: KMZ is a zipped KML geographic archive, not an image format.
+- vnd.gov.sk.e-form+xml (×1): not an answer: A Slovak government e-form XML type, not an image format.
+- vnd.gov.sk.e-form+zip (×1): not an answer: A Slovak government e-form zip package, not an image format.
+- vnd.gov.sk.xmldatacontainer+xml (×1): not an answer: A Slovak government XML data container type, not an image format.
+- vnd.gpxsee.map+xml (×1): not an answer: A GPXSee map calibration XML type, not an image format.
+- vnd.groove-account (×1): not an answer: A Groove software account data type, not an image format.
+- vnd.groove-identity-message (×1): not an answer: A Groove software identity message type, not an image format.
+- vnd.groove-injector (×1): not an answer: A Groove software injector type, not an image format.
+- vnd.groove-tool-message (×1): not an answer: A Groove software tool message type, not an image format.
+- vnd.groove-tool-template (×1): not an answer: A Groove software tool template type, not an image format.
+- vnd.groove-vcard (×1): not an answer: A Groove software contact card type, not an image format.
+- vnd.hcl-bireports (×1): not an answer: An HCL Notes BI reports type, not an image format.
+- vnd.hdfgroup.hdf4 (×1): not an answer: HDF4 is a scientific hierarchical data container, not an image file format.
+- vnd.hdfgroup.hdf5 (×1): not an answer: HDF5 is a general scientific data container, not an image file format.
+- vnd.hhe.lesson-player (×1): not an answer: Lesson-player application data, not an image format.
+- vnd.hp-HPGL (×1): the model's name 'HPGL' is already in the bank: HP Graphics Language is a vector plotter format, so it counts as a vector image format.
+- vnd.hp-PCL (×1): not an answer: PCL is a printer control language, not an image file format.
+- vnd.hp-PCLXL (×1): not an answer: PCL XL is a printer page description language, not an image file format.
+- vnd.hydrostatix.sof-data (×1): not an answer: Hydrostatix ship-data format, not an image format.
+- vnd.hyper-item+json (×1): not an answer: JSON-based data type, not an image format.
+- vnd.hyperdrive+json (×1): not an answer: JSON-based data type, not an image format.
+- vnd.hzn-3d-crossword (×1): not an answer: 3D crossword puzzle data, not an image format.
+- vnd.ibm.MiniPay (×1): not an answer: Payment data type, not an image format.
+- vnd.ibm.electronic-media (×1): not an answer: Electronic media publishing data, not an image format.
+- vnd.ibm.rights-management (×1): not an answer: Rights-management data, not an image format.
+- vnd.ibm.secure-container (×1): not an answer: Secure container for encrypted data, not an image format.
+- vnd.imagemeter.folder+zip (×1): not an answer: Zip archive container, which is out of scope.
+- vnd.imagemeter.image+zip (×1): not an answer: Zip-based container for photogrammetry data, treated as an archive and out of scope.
+- vnd.imgformats.ssimf (×1): **to the Inbox** (judge unsure) as vnd.imgformats.ssimf (heisenbug): I do not recognise this name, so it needs reviewer checking.
+- vnd.immervision-ivp (×1): the model's name 'ImmerVision IVP' is **in the Inbox only: still rejected in play**: ImmerVision's IVP is a panomorph image file format.
+- vnd.immervision-ivu (×1): the model's name 'ImmerVision IVU' is **in the Inbox only: still rejected in play**: ImmerVision's IVU is an image file format for panoramic imaging.
+- vnd.ims.imsccv1p1 (×1): not an answer: IMS Common Cartridge educational content package, not an image format.
+- vnd.ims.imsccv1p2 (×1): not an answer: IMS Common Cartridge educational content package, not an image format.
+- vnd.ims.imsccv1p3 (×1): not an answer: IMS Common Cartridge educational content package, not an image format.
+- vnd.ims.lis.v2.result+json (×1): not an answer: LTI learning-outcome JSON data, not an image format.
+- vnd.ims.lti.v2.toolconsumerprofile+json (×1): not an answer: LTI tool-consumer JSON profile, not an image format.
+- vnd.ims.lti.v2.toolproxy+json (×1): not an answer: LTI tool-proxy JSON data, not an image format.
+- vnd.ims.lti.v2.toolproxy.id+json (×1): not an answer: LTI tool-proxy identifier JSON data, not an image format.
+- vnd.ims.lti.v2.toolsettings+json (×1): not an answer: LTI tool-settings JSON for LMS integration, not an image format.
+- vnd.ims.lti.v2.toolsettings.simple+json (×1): not an answer: Simplified LTI tool-settings JSON for LMS integration, not an image format.
+- vnd.informedcontrol.rms+xml (×1): not an answer: Records-management XML type, not an image format.
+- vnd.infotech.project (×1): not an answer: Project-planning document type, not an image format.
+- vnd.infotech.project+xml (×1): not an answer: XML project-planning document type, not an image format.
+- vnd.innopath.wamp.notification (×1): not an answer: Notification message type for device management, not an image format.
+- vnd.intercon.formnet (×1): not an answer: Form-network data type, not an image format.
+- vnd.intertrust.digibox (×1): not an answer: DRM rights-container type, not an image format.
+- vnd.intertrust.nncp (×1): not an answer: DRM protocol message type, not an image format.
+- vnd.ipfs.ipns-record (×1): not an answer: IPFS naming record, not an image format.
+- vnd.ipld.dag-cbor (×1): not an answer: IPLD data encoding, not an image format.
+- vnd.ipld.dag-json (×1): not an answer: IPLD data encoding, not an image format.
+- vnd.iptc.g2.catalogitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptc.g2.conceptitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptc.g2.knowledgeitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptc.g2.newsitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptc.g2.newsmessage+xml (×1): not an answer: IPTC news-exchange XML message, not an image format.
+- vnd.iptc.g2.packageitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptc.g2.planningitem+xml (×1): not an answer: IPTC news-exchange XML item, not an image format.
+- vnd.iptvforum.1dparityfec-1010 (×1): not an answer: Forward error correction stream type, not an image format.
+- vnd.iptvforum.1dparityfec-2005 (×1): not an answer: Forward error correction stream type, not an image format.
+- vnd.iptvforum.2dparityfec-1010 (×1): not an answer: Forward error correction stream type, not an image format.
+- vnd.iptvforum.2dparityfec-2005 (×1): not an answer: Forward error correction stream type, not an image format.
+- vnd.iptvforum.ttsavc (×1): not an answer: Video stream type, not an image format.
+- vnd.iptvforum.ttsmpeg2 (×1): not an answer: MPEG-2 video stream type, not an image format.
+- vnd.ipunplugged.rcprofile (×1): not an answer: A MIME type for an IP Unplugged remote-control profile, not an image format.
+- vnd.irepository.package+xml (×1): not an answer: A MIME type for an iRepository software package, not an image format.
+- vnd.iso11783-10+zip (×1): not an answer: A zip-packaged agricultural task data type from ISO 11783, not an image format.
+- vnd.japannet-directory-service (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-jpnstore-wakeup (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-payment-wakeup (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-registration (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-registration-wakeup (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-setstore-wakeup (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-verification (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.japannet-verification-wakeup (×1): not an answer: A JapanNet service message type, not an image format.
+- vnd.jcp.javame.midlet-rms (×1): not an answer: A Java ME record-store type, not an image format.
+- vnd.joost.joda-archive (×1): not an answer: An archive container type for Joost's Joda software, not an image format.
+- vnd.jsk.isdn-ngn (×1): not an answer: An ISDN telephony-related type, not an image format.
+- vnd.jupiter.jdx+json (×1): not an answer: A JSON-encoded spectroscopy data type, not an image format.
+- vnd.kde.kformula (×1): not an answer: The KDE KFormula document format for formulas, not an image format.
+- vnd.kde.kpresenter (×1): not an answer: The KDE KPresenter presentation format, not an image format.
+- vnd.keyman.kmp+zip (×1): not an answer: A zip-packaged Keyman keyboard package, not an image format.
+- vnd.kidspiration (×1): not an answer: The Kidspiration diagram document format, not an image format.
+- vnd.kodak-descriptor (×1): not an answer: A Kodak descriptor data type, not an image format.
+- vnd.krypteon.krpt (×1): not an answer: A Krypteon encryption-related type, not an image format.
+- vnd.las.las+json (×1): not an answer: A JSON encoding for LAS lidar point-cloud data, not an image format.
+- vnd.ldev.productlicensing (×1): not an answer: A product-licensing data type, not an image format.
+- vnd.liberty-request+xml (×1): not an answer: A Liberty Alliance identity request message type, not an image format.
+- vnd.llamagraphics.life-balance.desktop (×1): not an answer: A Life Balance desktop data type, not an image format.
+- vnd.llamagraphics.life-balance.exchange+xml (×1): not an answer: A personal-finance exchange format, not an image format.
+- vnd.logipipe.circuit+zip (×1): not an answer: A zip-packaged circuit-design container, not an image format.
+- vnd.lotus-approach (×1): not an answer: A Lotus Approach database format, not an image format.
+- vnd.lotus-freelance (×1): not an answer: A Lotus Freelance presentation format, not an image format.
+- vnd.lotus-organizer (×1): not an answer: A Lotus Organizer personal-information format, not an image format.
+- vnd.lotus-screencam (×1): not an answer: Lotus ScreenCam is a screen-recording video container, which is out of scope.
+- vnd.lotus-wordpro (×1): not an answer: A Lotus WordPro word-processing format, not an image format.
+- vnd.lucent.voice (×1): not an answer: A Lucent voice-messaging format, not an image format.
+- vnd.lukuid.package+zip (×1): not an answer: A zip-based package container, which is a generic archive and out of scope.
+- vnd.macports.portpkg (×1): not an answer: A MacPorts package format, not an image format.
+- vnd.majikah.bundle (×1): not an answer: A bundle container, not an image format.
+- vnd.majikah.mjksig (×1): not an answer: A signature file type, not an image format.
+- vnd.majikah.mjksmap (×1): not an answer: A key-map file type, not an image format.
+- vnd.mapbox-vector-tile (×1): not an answer: Mapbox Vector Tiles are protobuf-encoded map geodata, not an image file format.
+- vnd.marlin.drm.actiontoken+xml (×1): not an answer: A DRM action-token XML format, not an image format.
+- vnd.marlin.drm.conftoken+xml (×1): not an answer: A DRM configuration-token XML format, not an image format.
+- vnd.marlin.drm.license+xml (×1): not an answer: A DRM license XML format, not an image format.
+- vnd.marlin.drm.mdcf (×1): not an answer: A DRM metadata format, not an image format.
+- vnd.maxar.archive.3tz+zip (×1): not an answer: A zip-based archive container for Maxar imagery, so it is a generic archive and out of scope.
+- vnd.maxmind.maxmind-db (×1): not an answer: A MaxMind binary database format, not an image format.
+- vnd.mediastation.cdkey (×1): not an answer: A CD-key data format, not an image format.
+- vnd.medicalholodeck.recordxr (×1): not an answer: A medical XR recording format, not an image format.
+- vnd.meridian-slingshot (×1): not an answer: A Meridian Slingshot data format, not an image format.
+- vnd.micrografx.flo (×1): the model's name 'Micrografx FLO' is **in the Inbox only: still rejected in play**: Micrografx FLO is a registered image/vnd.micrografx.flo graphics format in the IANA image registry.
+- vnd.micrografx.igx (×1): **to the Inbox** as Micrografx IGX (heisenbug): Micrografx IGX is a vector graphics format registered as image/vnd.micrografx.igx in the IANA image registry.
+- vnd.microsoft.icon (×1): the model's name 'ICO' is already in the bank: This is the MIME type for the ICO icon image format.
+- vnd.microsoft.portable-executable (×1): not an answer: This is the MIME type for Windows PE executables, not an image format.
+- vnd.microsoft.windows.thumbnail-cache (×1): not an answer: This is a Windows thumbnail cache database, not an image file format.
+- vnd.minisoft-hp3000-save (×1): not an answer: This is a save-file format for HP3000 systems, not an image format.
+- vnd.mitsubishi.misty-guard.trustweb (×1): not an answer: This is a Mitsubishi security-product MIME type, not an image format.
+- vnd.mophun.application (×1): not an answer: This is a Mophun mobile application package type, not an image format.
+- vnd.mophun.certificate (×1): not an answer: This is a Mophun certificate type, not an image format.
+- vnd.motorola.flexsuite (×1): not an answer: This is a Motorola FlexSuite data type, not an image format.
+- vnd.motorola.flexsuite.adsi (×1): not an answer: This is a Motorola FlexSuite ADSI data type, not an image format.
+- vnd.motorola.flexsuite.fis (×1): not an answer: This is a Motorola FlexSuite FIS data type, not an image format.
+- vnd.motorola.flexsuite.gotap (×1): not an answer: This is a Motorola FlexSuite GoTap data type, not an image format.
+- vnd.motorola.flexsuite.kmr (×1): not an answer: This is a Motorola FlexSuite KMR data type, not an image format.
+- vnd.motorola.flexsuite.ttc (×1): not an answer: This is a Motorola FlexSuite TTC data type, not an image format.
+- vnd.motorola.flexsuite.wem (×1): not an answer: This is a Motorola FlexSuite WEM data type, not an image format.
+- vnd.motorola.iprm (×1): not an answer: This is a Motorola IPRM data type, not an image format.
+- vnd.motorola.reflex (×1): not an answer: This is a Motorola Reflex data type, not an image format.
+- vnd.motorola.video (×1): not an answer: This is a Motorola video type, and video containers are excluded.
+- vnd.motorola.videop (×1): not an answer: This is a Motorola video type, and video containers are excluded.
+- vnd.mozilla.apng (×1): the model's name 'APNG' is already in the bank: This is the MIME type for Animated PNG, a raster image format extending PNG.
+- vnd.mozilla.xul+xml (×1): not an answer: This is the MIME type for Mozilla's XUL UI markup, not an image format.
+- vnd.ms-3mfdocument (×1): not an answer: This is the MIME type for the 3MF 3D model format, not an image format.
+- vnd.ms-PrintDeviceCapabilities+xml (×1): not an answer: This is a Windows print-capabilities XML type, not an image format.
+- vnd.ms-PrintSchemaTicket+xml (×1): not an answer: This is a Windows print-ticket XML type, not an image format.
+- vnd.ms-cab-compressed (×1): not an answer: This is the MIME type for Microsoft CAB archives, which are generic archives and excluded.
+- vnd.ms-excel.addin.macroEnabled.12 (×1): not an answer: This is the MIME type for Excel macro-enabled add-ins, not an image format.
+- vnd.ms-excel.sheet.binary.macroEnabled.12 (×1): not an answer: Excel macro-enabled spreadsheet MIME type, not an image format.
+- vnd.ms-excel.sheet.macroEnabled.12 (×1): not an answer: Excel macro-enabled spreadsheet MIME type, not an image format.
+- vnd.ms-excel.template.macroEnabled.12 (×1): not an answer: Excel macro-enabled template MIME type, not an image format.
+- vnd.ms-fontobject (×1): not an answer: Embedded OpenType font MIME type, not an image format.
+- vnd.ms-mediapackage (×1): not an answer: Windows media package MIME type, not an image format.
+- vnd.ms-office.activeX+xml (×1): not an answer: Office ActiveX control MIME type, not an image format.
+- vnd.ms-officetheme (×1): not an answer: Office theme MIME type, not an image format.
+- vnd.ms-playready.initiator+xml (×1): not an answer: PlayReady DRM initiator MIME type, not an image format.
+- vnd.ms-playready.media.pya (×1): not an answer: PlayReady DRM audio MIME type, not an image format.
+- vnd.ms-playready.media.pyv (×1): not an answer: PlayReady DRM video MIME type, not an image format.
+- vnd.ms-powerpoint (×1): not an answer: PowerPoint presentation MIME type, not an image format.
+- vnd.ms-powerpoint.addin.macroEnabled.12 (×1): not an answer: PowerPoint macro-enabled add-in MIME type, not an image format.
+- vnd.ms-powerpoint.presentation.macroEnabled.12 (×1): not an answer: PowerPoint macro-enabled presentation MIME type, not an image format.
+- vnd.ms-powerpoint.slide.macroEnabled.12 (×1): not an answer: PowerPoint macro-enabled slide MIME type, not an image format.
+- vnd.ms-powerpoint.slideshow.macroEnabled.12 (×1): not an answer: PowerPoint macro-enabled slideshow MIME type, not an image format.
+- vnd.ms-powerpoint.template.macroEnabled.12 (×1): not an answer: PowerPoint macro-enabled template MIME type, not an image format.
+- vnd.ms-windows.devicepairing (×1): not an answer: Windows device pairing MIME type, not an image format.
+- vnd.ms-windows.nwprinting.oob (×1): not an answer: Windows network printing MIME type, not an image format.
+- vnd.ms-windows.printerpairing (×1): not an answer: Windows printer pairing MIME type, not an image format.
+- vnd.ms-windows.wsd.oob (×1): not an answer: Windows WSD printing MIME type, not an image format.
+- vnd.ms-wmdrm.lic-chlg-req (×1): not an answer: Windows Media DRM license challenge MIME type, not an image format.
+- vnd.ms-wmdrm.lic-resp (×1): not an answer: Windows Media DRM license response MIME type, not an image format.
+- vnd.ms-wmdrm.meter-chlg-req (×1): not an answer: Windows Media DRM meter challenge MIME type, not an image format.
+- vnd.ms-wmdrm.meter-resp (×1): not an answer: Windows Media DRM meter response MIME type, not an image format.
+- vnd.ms-word.document.macroEnabled.12 (×1): not an answer: Word macro-enabled document MIME type, not an image format.
+- vnd.ms-word.template.macroEnabled.12 (×1): not an answer: A Word macro-enabled template MIME type, not an image format.
+- vnd.ms-xpsdocument (×1): not an answer: The XPS document format, a page-description document rather than an image format.
+- vnd.msa-disk-image (×1): not an answer: An Atari ST disk image container, not a raster or vector image format.
+- vnd.multiad.creator (×1): not an answer: A Multi-Ad Creator advertising-software MIME type, not an image format.
+- vnd.multiad.creator.cif (×1): not an answer: A Multi-Ad Creator information file type, not an image format.
+- vnd.nacamar.ybrid+json (×1): **to the Inbox** (judge unsure) as vnd.nacamar.ybrid+json (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.nanorix.auditproof+json (×1): **to the Inbox** (judge unsure) as vnd.nanorix.auditproof+json (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.nato.bindingdataobject+cbor (×1): not an answer: A NATO binding-data-object encoding, not an image format.
+- vnd.nato.bindingdataobject+json (×1): not an answer: A NATO binding-data-object encoding, not an image format.
+- vnd.nato.bindingdataobject+xml (×1): not an answer: A NATO binding-data-object encoding, not an image format.
+- vnd.nato.openxmlformats-package.iepd+zip (×1): not an answer: A NATO information-exchange package, a zip container rather than an image format.
+- vnd.ncd.reference (×1): **to the Inbox** (judge unsure) as vnd.ncd.reference (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.nearst.inv+json (×1): **to the Inbox** (judge unsure) as vnd.nearst.inv+json (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.nebumind.line (×1): **to the Inbox** (judge unsure) as vnd.nebumind.line (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.net2phone.commcenter.command (×1): not an answer: A Net2Phone telephony command type, not an image format.
+- vnd.neurolanguage.nlu (×1): **to the Inbox** (judge unsure) as vnd.neurolanguage.nlu (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.ngdtuanh.abook+zip (×1): **to the Inbox** (judge unsure) as vnd.ngdtuanh.abook+zip (heisenbug): I don't recognise this name, and it looks like an address-book archive rather than an image.
+- vnd.ngdtuanh.abookproj+zip (×1): **to the Inbox** (judge unsure) as vnd.ngdtuanh.abookproj+zip (heisenbug): I don't recognise this name, and it looks like an address-book project archive rather than an image.
+- vnd.nila.protobuf-bundle+zip (×1): **to the Inbox** (judge unsure) as vnd.nila.protobuf-bundle+zip (heisenbug): I don't recognise this name, and it looks like a protobuf archive rather than an image.
+- vnd.nintendo.nitro.rom (×1): not an answer: A Nintendo DS game ROM, not an image format.
+- vnd.nintendo.snes.rom (×1): not an answer: A Super Nintendo game ROM, not an image format.
+- vnd.nnu.profile+json (×1): **to the Inbox** (judge unsure) as vnd.nnu.profile+json (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.noblenet-directory (×1): **to the Inbox** (judge unsure) as vnd.noblenet-directory (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.noblenet-sealer (×1): **to the Inbox** (judge unsure) as vnd.noblenet-sealer (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.noblenet-web (×1): **to the Inbox** (judge unsure) as vnd.noblenet-web (heisenbug): I don't recognise this name, and it does not look like an image format.
+- vnd.nokia.catalogs (×1): not an answer: Nokia vendor MIME type for a non-image catalog data format.
+- vnd.nokia.conml+wbxml (×1): not an answer: Nokia vendor MIME type for a non-image binary XML document.
+- vnd.nokia.conml+xml (×1): not an answer: Nokia vendor MIME type for a non-image XML document.
+- vnd.nokia.iSDS-radio-presets (×1): not an answer: Nokia vendor MIME type for radio preset data, not an image format.
+- vnd.nokia.interleaved-multimedia (×1): not an answer: Nokia vendor MIME type for multimedia data, not an image format.
+- vnd.nokia.iptv.config+xml (×1): not an answer: Nokia vendor MIME type for an IPTV configuration XML document, not an image.
+- vnd.nokia.landmark+wbxml (×1): not an answer: Nokia vendor MIME type for a location landmark binary XML document, not an image.
+- vnd.nokia.landmark+xml (×1): not an answer: Nokia vendor MIME type for a location landmark XML document, not an image.
+- vnd.nokia.landmarkcollection+xml (×1): not an answer: Nokia vendor MIME type for a landmark collection XML document, not an image.
+- vnd.nokia.mobile-xmf (×1): not an answer: Nokia vendor MIME type for an XMF audio/music file, not an image.
+- vnd.nokia.n-gage.ac+xml (×1): not an answer: Nokia N-Gage vendor MIME type for a non-image XML document.
+- vnd.nokia.n-gage.data (×1): not an answer: Nokia N-Gage vendor MIME type for game data, not an image format.
+- vnd.nokia.pcd+wbxml (×1): not an answer: Nokia vendor MIME type for a non-image binary XML document.
+- vnd.nokia.pcd+xml (×1): not an answer: Nokia vendor MIME type for a non-image XML document.
+- vnd.nokia.radio-preset (×1): not an answer: Nokia vendor MIME type for radio preset data, not an image format.
+- vnd.nokia.radio-presets (×1): not an answer: Nokia vendor MIME type for radio preset data, not an image format.
+- vnd.nokia.videovoip (×1): not an answer: Nokia vendor MIME type for video-over-IP data, not an image format.
+- vnd.novadigm.EDM (×1): not an answer: Novadigm vendor MIME type for a non-image data file, not an image format.
+- vnd.novadigm.EDX (×1): not an answer: Novadigm vendor MIME type for a non-image data file, not an image format.
+- vnd.novadigm.EXT (×1): not an answer: Novadigm vendor MIME type for a non-image data file, not an image format.
+- vnd.ntt-local.content-share (×1): not an answer: NTT vendor MIME type for content sharing data, not an image format.
+- vnd.ntt-local.file-transfer (×1): not an answer: NTT vendor MIME type for file transfer data, not an image format.
+- vnd.ntt-local.ogw_remote-access (×1): not an answer: NTT vendor MIME type for remote access data, not an image format.
+- vnd.ntt-local.sip-ta_remote (×1): not an answer: NTT vendor MIME type for SIP remote data, not an image format.
+- vnd.ntt-local.sip-ta_tcp_stream (×1): not an answer: NTT vendor MIME type for SIP TCP stream data, not an image format.
+- vnd.nubaltec.nudoku-game (×1): **to the Inbox** (judge unsure) as vnd.nubaltec.nudoku-game (heisenbug): Unrecognised vendor type, not known to be an image format.
+- vnd.nuera.ecelp4800 (×1): not an answer: ECELP is a speech audio codec, not an image format.
+- vnd.nuera.ecelp7470 (×1): not an answer: ECELP is a speech audio codec, not an image format.
+- vnd.nuera.ecelp9600 (×1): not an answer: ECELP is a speech audio codec, not an image format.
+- vnd.oai.workflows (×1): not an answer: OpenAI workflow data type, not an image format.
+- vnd.oai.workflows+json (×1): not an answer: OpenAI workflow data type, not an image format.
+- vnd.oai.workflows+yaml (×1): not an answer: OpenAI workflow data type, not an image format.
+- vnd.oasis.opendocument.base (×1): not an answer: OpenDocument database document, not an image format.
+- vnd.oasis.opendocument.chart (×1): not an answer: OpenDocument chart object, not an image format.
+- vnd.oasis.opendocument.chart-template (×1): not an answer: OpenDocument chart template, not an image format.
+- vnd.oasis.opendocument.formula (×1): not an answer: OpenDocument math formula document, not an image format.
+- vnd.oasis.opendocument.formula-template (×1): not an answer: OpenDocument math formula template, not an image format.
+- vnd.oasis.opendocument.graphics (×1): the model's name 'OpenDocument Graphics' is **in the Inbox only: still rejected in play**: ODF vector drawing format (.odg).
+- vnd.oasis.opendocument.graphics-template (×1): **to the Inbox** as OpenDocument Graphics Template (heisenbug): Template variant of the ODF vector drawing format (.otg).
+- vnd.oasis.opendocument.image (×1): **to the Inbox** as OpenDocument Image (race): ODF image format (.odi).
+- vnd.oasis.opendocument.image-template (×1): **to the Inbox** as OpenDocument Image Template (heisenbug): Template variant of the ODF image format (.oti).
+- vnd.oasis.opendocument.presentation (×1): not an answer: OpenDocument presentation, not an image format.
+- vnd.oasis.opendocument.presentation-template (×1): not an answer: OpenDocument presentation template, not an image format.
+- vnd.oasis.opendocument.spreadsheet (×1): not an answer: OpenDocument spreadsheet, not an image format.
+- vnd.oasis.opendocument.spreadsheet-template (×1): not an answer: OpenDocument spreadsheet template, not an image format.
+- vnd.oasis.opendocument.text (×1): not an answer: OpenDocument word-processing document, not an image format.
+- vnd.oasis.opendocument.text-master (×1): not an answer: OpenDocument master document, not an image format.
+- vnd.oasis.opendocument.text-master-template (×1): not an answer: OpenDocument master document template, not an image format.
+- vnd.oasis.opendocument.text-template (×1): not an answer: OpenDocument text template, not an image format.
+- vnd.oasis.opendocument.text-web (×1): not an answer: OpenDocument web-page text document, not an image format.
+- vnd.oci.image.manifest.v1+json (×1): not an answer: OCI container image manifest, a JSON deployment descriptor rather than an image file format.
+- vnd.oftn.l10n+json (×1): not an answer: Localization data MIME type, not an image format.
+- vnd.oipf.contentaccessdownload+xml (×1): not an answer: OIPF IPTV content-access XML, not an image format.
+- vnd.oipf.contentaccessstreaming+xml (×1): not an answer: OIPF IPTV content-access XML, not an image format.
+- vnd.oipf.cspg-hexbinary (×1): not an answer: OIPF IPTV content-protection encoding, not an image format.
+- vnd.oipf.dae.svg+xml (×1): not an answer: OIPF declarative application profile that reuses SVG syntax, but it is an IPTV app format rather than an image format.
+- vnd.oipf.dae.xhtml+xml (×1): not an answer: OIPF declarative application XHTML profile, not an image format.
+- vnd.oipf.mippvcontrolmessage+xml (×1): not an answer: OIPF IPTV control-message XML, not an image format.
+- vnd.oipf.pae.gem (×1): not an answer: OIPF IPTV package/app file type, not an image format.
+- vnd.oipf.spdiscovery+xml (×1): not an answer: OIPF IPTV service discovery XML, not an image format.
+- vnd.oipf.spdlist+xml (×1): not an answer: OIPF IPTV service provider list XML, not an image format.
+- vnd.oipf.ueprofile+xml (×1): not an answer: OIPF IPTV user-equipment profile XML, not an image format.
+- vnd.oipf.userprofile+xml (×1): not an answer: OIPF IPTV user profile XML, not an image format.
+- vnd.oma-scws-config (×1): not an answer: OMA smart card web server configuration type, not an image format.
+- vnd.oma-scws-http-request (×1): not an answer: OMA smart card web server HTTP request type, not an image format.
+- vnd.oma-scws-http-response (×1): not an answer: OMA smart card web server HTTP response type, not an image format.
+- vnd.oma.bcast.associated-procedure-parameter+xml (×1): not an answer: OMA broadcast service XML, not an image format.
+- vnd.oma.bcast.drm-trigger+xml (×1): not an answer: OMA broadcast DRM trigger XML, not an image format.
+- vnd.oma.bcast.imd+xml (×1): not an answer: OMA broadcast ESG metadata XML, not an image format.
+- vnd.oma.bcast.ltkm (×1): not an answer: OMA broadcast key-management type, not an image format.
+- vnd.oma.bcast.notification+xml (×1): not an answer: OMA broadcast notification XML, not an image format.
+- vnd.oma.bcast.provisioningtrigger (×1): not an answer: OMA broadcast provisioning type, not an image format.
+- vnd.oma.bcast.sgboot (×1): not an answer: OMA broadcast service guide boot type, not an image format.
+- vnd.oma.bcast.sgdd+xml (×1): not an answer: OMA broadcast service guide delivery descriptor XML, not an image format.
+- vnd.oma.bcast.sgdu (×1): not an answer: OMA broadcast service guide delivery unit type, not an image format.
+- vnd.oma.bcast.simple-symbol-container (×1): not an answer: OMA broadcast MIME type for a symbol container, not an image file format.
+- vnd.oma.bcast.smartcard-trigger+xml (×1): not an answer: OMA broadcast smartcard trigger XML type, not an image file format.
+- vnd.oma.bcast.sprov+xml (×1): not an answer: OMA broadcast service provisioning XML type, not an image file format.
+- vnd.oma.bcast.stkm (×1): not an answer: OMA broadcast STKM key-management type, not an image file format.
+- vnd.oma.cab-address-book+xml (×1): not an answer: OMA address book XML type, not an image file format.
+- vnd.oma.cab-feature-handler+xml (×1): not an answer: OMA client-side feature handler XML type, not an image file format.
+- vnd.oma.cab-pcc+xml (×1): not an answer: OMA policy and charging control XML type, not an image file format.
+- vnd.oma.cab-subs-invite+xml (×1): not an answer: OMA subscription invitation XML type, not an image file format.
+- vnd.oma.cab-user-prefs+xml (×1): not an answer: OMA user preferences XML type, not an image file format.
+- vnd.oma.drm.risd+xml (×1): not an answer: OMA DRM rights issuer XML type, not an image file format.
+- vnd.oma.group-usage-list+xml (×1): not an answer: OMA group usage list XML type, not an image file format.
+- vnd.oma.lwm2m+cbor (×1): not an answer: OMA LwM2M device-management CBOR type, not an image file format.
+- vnd.oma.lwm2m+json (×1): not an answer: OMA LwM2M device-management JSON type, not an image file format.
+- vnd.oma.lwm2m+tlv (×1): not an answer: OMA LwM2M device-management TLV type, not an image file format.
+- vnd.oma.poc.detailed-progress-report+xml (×1): not an answer: OMA push-to-talk progress report XML type, not an image file format.
+- vnd.oma.poc.final-report+xml (×1): not an answer: OMA push-to-talk final report XML type, not an image file format.
+- vnd.oma.poc.groups+xml (×1): not an answer: OMA push-to-talk group XML type, not an image file format.
+- vnd.oma.poc.invocation-descriptor+xml (×1): not an answer: OMA push-to-talk invocation descriptor XML type, not an image file format.
+- vnd.oma.poc.optimized-progress-report+xml (×1): not an answer: OMA push-to-talk optimized progress report XML type, not an image file format.
+- vnd.oma.scidm.messages+xml (×1): not an answer: OMA device management messages XML type, not an image file format.
+- vnd.oma.xcap-directory+xml (×1): not an answer: OMA XCAP directory XML type, not an image file format.
+- vnd.omads-email+xml (×1): not an answer: OMA data synchronization email XML type, not an image file format.
+- vnd.omads-file+xml (×1): not an answer: OMA data synchronization file XML type, not an image file format.
+- vnd.omads-folder+xml (×1): not an answer: OMA data synchronization folder XML type, not an image file format.
+- vnd.omaloc-supl-init (×1): not an answer: OMA SUPL location initiation type, not an image file format.
+- vnd.oms.cellular-cose-content+cbor (×1): not an answer: Not an image format; it is a CBOR content type for cellular COSE messages.
+- vnd.onepagertamp (×1): not an answer: Not a recognised image format or MIME type.
+- vnd.onepagertamx (×1): not an answer: Not a recognised image format or MIME type.
+- vnd.onepagertatp (×1): not an answer: Not a recognised image format or MIME type.
+- vnd.onepagertatx (×1): not an answer: Not a recognised image format or MIME type.
+- vnd.onvif.metadata (×1): not an answer: ONVIF surveillance metadata, not an image format.
+- vnd.ootmm.patch+zip (×1): not an answer: A zipped patch archive, not an image format.
+- vnd.openblox.game+xml (×1): not an answer: Game data XML, not an image format.
+- vnd.openblox.game-binary (×1): not an answer: Game data binary, not an image format.
+- vnd.openprinttag (×1): not an answer: Printing-related tag data, not an image format.
+- vnd.openstreetmap.data+xml (×1): not an answer: OpenStreetMap map data XML, not an image format.
+- vnd.opentimestamps.ots (×1): not an answer: OpenTimestamps proof file, not an image format.
+- vnd.openvpi.dspx+json (×1): not an answer: Singing-voice project JSON, not an image format.
+- vnd.openxmlformats-officedocument.custom-properties+xml (×1): not an answer: Office document part for custom properties, not an image format.
+- vnd.openxmlformats-officedocument.customXmlProperties+xml (×1): not an answer: Office document part for custom XML properties, not an image format.
+- vnd.openxmlformats-officedocument.drawing+xml (×1): not an answer: Office drawing part inside a document, not a standalone image format.
+- vnd.openxmlformats-officedocument.drawingml.chart+xml (×1): not an answer: Office chart part, not an image format.
+- vnd.openxmlformats-officedocument.drawingml.chartshapes+xml (×1): not an answer: Office chart shapes part, not an image format.
+- vnd.openxmlformats-officedocument.drawingml.diagramData+xml (×1): not an answer: Office diagram data part, not an image format.
+- vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml (×1): not an answer: Office diagram style part, not an image format.
+- vnd.openxmlformats-officedocument.extended-properties+xml (×1): not an answer: Office extended document properties, not an image format.
+- vnd.openxmlformats-officedocument.presentationml.slide (×1): not an answer: Presentation slide part, not an image format.
+- vnd.openxmlformats-officedocument.presentationml.slide+xml (×1): not an answer: Presentation slide XML part, not an image format.
+- vnd.openxmlformats-officedocument.presentationml.slideshow (×1): not an answer: Presentation slideshow type, not an image format.
+- vnd.openxmlformats-officedocument.presentationml.tags+xml (×1): not an answer: Presentation tags XML part, not an image format.
+- vnd.openxmlformats-officedocument.presentationml.template (×1): not an answer: A MIME type for a PowerPoint template, not an image format.
+- vnd.openxmlformats-officedocument.spreadsheetml.comments+xml (×1): not an answer: A MIME type for spreadsheet comment parts, not an image format.
+- vnd.openxmlformats-officedocument.spreadsheetml.sheet (×1): not an answer: A MIME type for Excel workbooks, not an image format.
+- vnd.openxmlformats-officedocument.spreadsheetml.styles+xml (×1): not an answer: A MIME type for spreadsheet style parts, not an image format.
+- vnd.openxmlformats-officedocument.spreadsheetml.table+xml (×1): not an answer: A MIME type for spreadsheet table parts, not an image format.
+- vnd.openxmlformats-officedocument.spreadsheetml.template (×1): not an answer: A MIME type for Excel templates, not an image format.
+- vnd.openxmlformats-officedocument.theme+xml (×1): not an answer: A MIME type for Office theme parts, not an image format.
+- vnd.openxmlformats-officedocument.themeOverride+xml (×1): not an answer: A MIME type for Office theme override parts, not an image format.
+- vnd.openxmlformats-officedocument.vmlDrawing (×1): the model's name 'VML' is already in the bank: Vector Markup Language, a real XML vector graphics format, though mostly embedded in Office documents.
+- vnd.openxmlformats-officedocument.wordprocessingml.document (×1): not an answer: A MIME type for Word documents, not an image format.
+- vnd.openxmlformats-officedocument.wordprocessingml.template (×1): not an answer: A MIME type for Word templates, not an image format.
+- vnd.openxmlformats-package.core-properties+xml (×1): not an answer: A MIME type for OOXML package metadata, not an image format.
+- vnd.openxmlformats-package.relationships+xml (×1): not an answer: A MIME type for OOXML package relationships, not an image format.
+- vnd.oracle.resource+json (×1): not an answer: A MIME type for an Oracle resource payload, not an image format.
+- vnd.orange.indata (×1): not an answer: A vendor data MIME type with no image format behind it.
+- vnd.osa.netdeploy (×1): not an answer: A deployment-related MIME type, not an image format.
+- vnd.osgeo.mapguide.package (×1): not an answer: A MapGuide GIS package, not an image format.
+- vnd.osgi.subsystem (×1): not an answer: An OSGi subsystem archive type, not an image format.
+- vnd.otps.ct-kip+xml (×1): not an answer: A MIME type for a healthcare-related XML payload, not an image format.
+- vnd.oxli.countgraph (×1): not an answer: A k-mer count graph from bioinformatics, not an image format.
+- vnd.pagerduty+json (×1): not an answer: A PagerDuty JSON payload type, not an image format.
+- vnd.parasolid.transmit.binary (×1): not an answer: A Parasolid CAD geometry format, not an image format.
+- vnd.parasolid.transmit.text (×1): not an answer: A Parasolid CAD geometry format, not an image format.
+- vnd.pasti-stx-disk-image (×1): not an answer: An Atari ST disk image, not a graphics image format.
+- vnd.patientecommsdoc (×1): not an answer: A healthcare communications document type, not an image format.
+- vnd.pebblestream.psosf+zip (×1): not an answer: A vendor MIME type for a zipped archive, not an image format.
+- vnd.penguin-pn.theuip (×1): not an answer: A vendor MIME type that is not an image format.
+- vnd.piaccess.application-licence (×1): not an answer: A licence-file MIME type, not an image format.
+- vnd.poc.group-advertisement+xml (×1): not an answer: An XML signalling document type for push-to-talk, not an image format.
+- vnd.portableweb+zip (×1): not an answer: A zipped web-archive container, not an image format.
+- vnd.powerbuilder6 (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.powerbuilder6-s (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.powerbuilder7 (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.powerbuilder7-s (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.powerbuilder75 (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.powerbuilder75-s (×1): not an answer: A PowerBuilder library or data type, not an image format.
+- vnd.pp.systemverify+xml (×1): not an answer: An XML system-verification document type, not an image format.
+- vnd.presonus.multitrack (×1): not an answer: A PreSonus audio multitrack session type, not an image format.
+- vnd.previewsystems.box (×1): not an answer: A PreviewSystems box/container type, not an image format.
+- vnd.project-graph (×1): not an answer: A project-graph data type, not an image format.
+- vnd.proteus.magazine (×1): not an answer: A document or publication type, not an image format.
+- vnd.pt.mundusmundi (×1): not an answer: A vendor data type for a mapping product, not an image format.
+- vnd.publishare-delta-tree (×1): not an answer: A publishing delta-archive type, not an image format.
+- vnd.pwg-multiplexed (×1): **to the Inbox** (judge unsure) as vnd.pwg-multiplexed (race): I am not certain whether this PWG print type is a raster image format or a multiplexed container.
+- vnd.pwg-xhtml-print+xml (×1): not an answer: An XHTML print-description document type, not an image format.
+- vnd.pygrassreal.py3s (×1): not an answer: A GRASS-related data type, not an image format.
+- vnd.pygrassreal.py4s (×1): not an answer: A GRASS-related data type, not an image format.
+- vnd.qualcomm.brew-app-res (×1): not an answer: A BREW application resource type, not an image format.
+- vnd.quantumsequrity.qnsqy (×1): not an answer: No known image format by this name.
+- vnd.quarantainenet (×1): not an answer: No known image format by this name.
+- vnd.quobject-quoxdocument (×1): **to the Inbox** (judge unsure) as vnd.quobject-quoxdocument (heisenbug): Unrecognised vendor MIME type; probably a document format, not an image.
+- vnd.radgamettools.bink (×1): not an answer: Bink is a video container, which the question excludes.
+- vnd.radgamettools.smacker (×1): not an answer: Smacker is a video format, which the question excludes.
+- vnd.radisys.moml+xml (×1): not an answer: MOML is a Radisys XML conference control media type, not an image format.
+- vnd.radisys.msml+xml (×1): not an answer: MSML is a Media Server Markup Language XML type, not an image format.
+- vnd.radisys.msml-audit+xml (×1): not an answer: MSML audit XML control type, not an image format.
+- vnd.radisys.msml-audit-conf+xml (×1): not an answer: MSML audit conference XML control type, not an image format.
+- vnd.radisys.msml-audit-conn+xml (×1): not an answer: MSML audit connection XML control type, not an image format.
+- vnd.radisys.msml-audit-dialog+xml (×1): not an answer: MSML audit dialog XML control type, not an image format.
+- vnd.radisys.msml-audit-stream+xml (×1): not an answer: MSML audit stream XML control type, not an image format.
+- vnd.radisys.msml-basic-layout (×1): not an answer: MSML basic layout control type, not an image format.
+- vnd.radisys.msml-conf+xml (×1): not an answer: MSML conference XML control type, not an image format.
+- vnd.radisys.msml-dialog+xml (×1): not an answer: MSML dialog XML control type, not an image format.
+- vnd.radisys.msml-dialog-base+xml (×1): not an answer: MSML dialog base XML control type, not an image format.
+- vnd.radisys.msml-dialog-fax-detect+xml (×1): not an answer: MSML fax-detect dialog XML control type, not an image format.
+- vnd.radisys.msml-dialog-fax-sendrecv+xml (×1): not an answer: MSML fax send/receive dialog XML control type, not an image format.
+- vnd.radisys.msml-dialog-group+xml (×1): not an answer: MSML dialog group XML control type, not an image format.
+- vnd.radisys.msml-dialog-speech+xml (×1): not an answer: MSML speech dialog XML control type, not an image format.
+- vnd.radisys.msml-dialog-transform+xml (×1): not an answer: MSML dialog transform XML control type, not an image format.
+- vnd.rainstor.data (×1): not an answer: RainStor data type, not an image format.
+- vnd.recordare.musicxml (×1): not an answer: MusicXML is a music notation format, not an image format.
+- vnd.recordare.musicxml+xml (×1): not an answer: MusicXML is a music notation format, not an image format.
+- vnd.resilient.logic (×1): not an answer: Resilient Logic vendor type, not an image format.
+- vnd.restful+json (×1): not an answer: RESTful JSON vendor type, not an image format.
+- vnd.rhetorex.32kadpcm (×1): not an answer: 32 kbit/s ADPCM audio type, not an image format.
+- vnd.rig.cryptonote (×1): not an answer: Registered MIME type for a Cryptonote-related format, not an image.
+- vnd.rosette.annotated-data-model (×1): not an answer: Data-model MIME type for annotated text, not an image.
+- vnd.route66.link66+xml (×1): not an answer: XML navigation/route data format, not an image.
+- vnd.ruckus.download (×1): not an answer: Download/package type for Ruckus networking, not an image.
+- vnd.sailingtracker.track (×1): not an answer: GPS track data for sailing, not an image.
+- vnd.salvanote.sal (×1): not an answer: Note-taking document format, not an image.
+- vnd.sealed.mpeg1 (×1): not an answer: Sealed MPEG-1 video container, and video containers are out.
+- vnd.sealed.mpeg4 (×1): not an answer: Sealed MPEG-4 video container, and video containers are out.
+- vnd.sealedmedia.softseal.gif (×1): not an answer: DRM wrapper around GIF content, not a distinct image format.
+- vnd.sealedmedia.softseal.html (×1): not an answer: DRM wrapper around HTML content, not an image.
+- vnd.sealedmedia.softseal.jpg (×1): not an answer: DRM wrapper around JPEG content, not a distinct image format.
+- vnd.sealedmedia.softseal.mov (×1): not an answer: DRM wrapper around QuickTime video, not an image.
+- vnd.sealedmedia.softseal.mpeg (×1): not an answer: DRM wrapper around MPEG video, not an image.
+- vnd.sealedmedia.softseal.pdf (×1): not an answer: DRM wrapper around PDF content, not an image.
+- vnd.senx.warpscript (×1): not an answer: WarpScript query language for Warp 10, not an image.
+- vnd.shade-save-file (×1): not an answer: Save-file type for a 3D/graphics application, not an image format.
+- vnd.shana.informed.formdata (×1): not an answer: Informed form-data format, not an image.
+- vnd.shana.informed.formtemplate (×1): not an answer: Informed form-template format, not an image.
+- vnd.shana.informed.interchange (×1): not an answer: Informed interchange format, not an image.
+- vnd.shana.informed.package (×1): not an answer: Informed package format, not an image.
+- vnd.shootproof+json (×1): not an answer: ShootProof photo-service JSON API payload, not an image file format.
+- vnd.shopkick+json (×1): not an answer: Shopkick JSON data, not an image.
+- vnd.si.uricatalogue (×1): not an answer: URI catalogue data for Smart Instruments, not an image.
+- vnd.sigrok.session (×1): not an answer: Sigrok logic-analyzer session format, not an image.
+- vnd.sketchometry (×1): not an answer: Dynamic-geometry sketch format, not an image file format.
+- vnd.smart.notebook (×1): not an answer: SMART Notebook is an interactive whiteboard document format, not an image format.
+- vnd.smart.teacher (×1): not an answer: SMART Teacher is a lesson-authoring document format, not an image format.
+- vnd.smintio.portals.archive (×1): **to the Inbox** (judge unsure) as vnd.smintio.portals.archive (heisenbug): Not recognised; the name suggests an archive rather than an image format.
+- vnd.snesdev-page-table (×1): **to the Inbox** (judge unsure) as vnd.snesdev-page-table (heisenbug): Not recognised; the name suggests a SNES development data table, not an image format.
+- vnd.softpres-ipf-disk-image (×1): not an answer: IPF is a floppy disk preservation image, not a picture format.
+- vnd.software602.filler.form+xml (×1): not an answer: Filler form XML is a document/form format, not an image format.
+- vnd.software602.filler.form-xml-zip (×1): not an answer: A zipped Filler form XML document, not an image format.
+- vnd.solent.sdkm+xml (×1): not an answer: SDKM is a Solent XML document type for key management, not an image format.
+- vnd.spotfire.dxp (×1): not an answer: Spotfire DXP is an analytics document package, not an image format.
+- vnd.spotfire.sfs (×1): not an answer: Spotfire SFS is a data storage format, not an image format.
+- vnd.stepmania.package (×1): not an answer: StepMania packages are rhythm-game content archives, not image formats.
+- vnd.stepmania.stepchart (×1): not an answer: StepMania stepcharts are rhythm-game chart files, not image formats.
+- vnd.street-stream (×1): **to the Inbox** (judge unsure) as vnd.street-stream (heisenbug): Not recognised; no sign it is an image format.
+- vnd.sun.j2me.app-descriptor (×1): not an answer: A Java ME application descriptor, not an image format.
+- vnd.sun.wadl+xml (×1): not an answer: WADL is an XML description language for web services, not an image format.
+- vnd.supercard-pro-disk-image (×1): not an answer: SuperCard Pro images are flux-level disk captures, not picture formats.
+- vnd.superfile.super (×1): **to the Inbox** (judge unsure) as vnd.superfile.super (heisenbug): Not recognised; no sign it is an image format.
+- vnd.sus-calendar (×1): not an answer: A calendar data type, not an image format.
+- vnd.svr.receipt+json (×1): not an answer: A JSON receipt document, not an image format.
+- vnd.swiftview-ics (×1): not an answer: An iCalendar-style calendar format, not an image format.
+- vnd.syncml.dm+wbxml (×1): not an answer: OMA SyncML device management data, not an image format.
+- vnd.syncml.dm+xml (×1): not an answer: OMA SyncML device management XML, not an image format.
+- vnd.syncml.dm.notification (×1): not an answer: OMA SyncML device management notification, not an image format.
+- vnd.syncml.dmddf+wbxml (×1): not an answer: OMA SyncML device description framework data, not an image format.
+- vnd.syncml.dmddf+xml (×1): not an answer: OMA SyncML device description framework XML, not an image format.
+- vnd.syncml.dmtnds+wbxml (×1): not an answer: SyncML device-management data type, not an image format.
+- vnd.syncml.dmtnds+xml (×1): not an answer: SyncML device-management data type, not an image format.
+- vnd.syncml.ds.notification (×1): not an answer: SyncML data-sync notification type, not an image format.
+- vnd.tablafocus.notation (×1): not an answer: Tablafocus notation data, not an image format.
+- vnd.tableschema+json (×1): not an answer: Table schema JSON data, not an image format.
+- vnd.tao.intent-module-archive (×1): not an answer: Intent module archive for Tao, not an image format.
+- vnd.tcpdump.pcap (×1): not an answer: Packet capture format, not an image format.
+- vnd.think-cell.ppttc+json (×1): not an answer: think-cell presentation chart data, not an image format.
+- vnd.tmd.mediaflex.api+xml (×1): not an answer: Mediaflex API XML data, not an image format.
+- vnd.tmobile-livetv (×1): not an answer: T-Mobile live TV data type, not an image format.
+- vnd.tri.onesource (×1): not an answer: Tax research OneSource data, not an image format.
+- vnd.triscape.mxs (×1): **to the Inbox** (judge unsure) as vnd.triscape.mxs (heisenbug): Obscure Triscape MIME type I cannot confidently identify as an image format.
+- vnd.trolltech.linguist (×1): not an answer: Qt Linguist translation files, not an image format.
+- vnd.ubisoft.webplayer (×1): not an answer: Ubisoft web player plugin data, not an image format.
+- vnd.uic.dosipas.v1 (×1): not an answer: UIC DOSIPAS rail ticketing data, not an image format.
+- vnd.uic.dosipas.v2 (×1): not an answer: UIC DOSIPAS rail ticketing data, not an image format.
+- vnd.uic.osdm+json (×1): not an answer: UIC OSDM rail data, not an image format.
+- vnd.uplanet.alert (×1): not an answer: UP.Link WAP alert data, not an image format.
+- vnd.uplanet.alert-wbxml (×1): not an answer: UP.Link WAP alert data, not an image format.
+- vnd.uplanet.bearer-choice (×1): not an answer: UP.Link WAP bearer-choice data, not an image format.
+- vnd.uplanet.bearer-choice-wbxml (×1): not an answer: UP.Link WAP bearer-choice data, not an image format.
+- vnd.uplanet.cacheop (×1): not an answer: UP.Link WAP cache operation data, not an image format.
+- vnd.uplanet.cacheop-wbxml (×1): not an answer: UP.Link WAP cache operation data, not an image format.
+- vnd.uplanet.channel (×1): not an answer: UP.Link WAP channel data, not an image format.
+- vnd.uplanet.channel-wbxml (×1): not an answer: UP.Link WAP channel data, not an image format.
+- vnd.uplanet.list (×1): not an answer: A WAP/UP.Link list MIME type, not an image format.
+- vnd.uplanet.list-wbxml (×1): not an answer: A WBXML-encoded WAP list MIME type, not an image format.
+- vnd.uplanet.listcmd (×1): not an answer: A WAP/UP.Link list command MIME type, not an image format.
+- vnd.uplanet.listcmd-wbxml (×1): not an answer: A WBXML-encoded WAP list command MIME type, not an image format.
+- vnd.uplanet.signal (×1): not an answer: A WAP/UP.Link signalling MIME type, not an image format.
+- vnd.valve.source.compiled-map (×1): not an answer: A Source engine compiled level (BSP) type, not an image format.
+- vnd.valve.source.material (×1): not an answer: A Source engine material definition (VMT) type, not an image format.
+- vnd.valve.source.texture (×1): **to the Inbox** as VTF (race): Valve Texture Format, the Source engine's raster texture image format, registered as vnd.valve.source.texture.
+- vnd.veraison.nvidia-gpu-evidence+json (×1): not an answer: An attestation evidence MIME type, not an image format.
+- vnd.veraison.tsm-report+cbor (×1): not an answer: A CBOR attestation report MIME type, not an image format.
+- vnd.veraison.tsm-report+json (×1): not an answer: A JSON attestation report MIME type, not an image format.
+- vnd.verifier-attestation+jwt (×1): not an answer: A JWT verifier attestation MIME type, not an image format.
+- vnd.verimatrix.vcas (×1): not an answer: A Verimatrix DRM/content security type, not an image format.
+- vnd.veritone.aion+json (×1): not an answer: A Veritone AI metadata JSON type, not an image format.
+- vnd.vertifile.pvf (×1): **to the Inbox** (judge unsure) as vnd.vertifile.pvf (heisenbug): I do not recognise this as a named image format, so it goes to review.
+- vnd.veryant.thin (×1): not an answer: A Veryant thin-client type, not an image format.
+- vnd.ves.encrypted (×1): not an answer: An encrypted-content MIME type, not an image format.
+- vnd.vidsoft.vidconference (×1): not an answer: A videoconferencing type, not an image format.
+- vnd.vividence.scriptfile (×1): not an answer: A script file type, not an image format.
+- vnd.vocalshaper.vsp4 (×1): not an answer: A VocalShaper audio project type, not an image format.
+- vnd.wap.wmlscript (×1): not an answer: A WMLScript source type, not an image format.
+- vnd.wap.wmlscriptc (×1): not an answer: A compiled WMLScript type, not an image format.
+- vnd.wasmflow.wafl (×1): not an answer: A WAFL workflow type, not an image format.
+- vnd.windows.devicepairing (×1): not an answer: A Windows device pairing type, not an image format.
+- vnd.wiredwebservices.wws (×1): not an answer: A Wired Web Services type, not an image format.
+- vnd.wmf.bootstrap (×1): not an answer: A Windows Media bootstrap MIME type, not an image format.
+- vnd.wolfram.mathematica (×1): not an answer: A Mathematica notebook MIME type, not an image format.
+- vnd.wolfram.mathematica.package (×1): not an answer: A Mathematica package MIME type, not an image format.
+- vnd.wolfram.player (×1): not an answer: A Wolfram Player document MIME type, not an image format.
+- vnd.wrq-hp3000-labelled (×1): not an answer: An HP3000 labelled-tape MIME type, not an image format.
+- vnd.wv.csp+wbxml (×1): not an answer: A WAP client provisioning MIME type, not an image format.
+- vnd.xecrets-encrypted (×1): not an answer: An encrypted-data MIME type, not an image format.
+- vnd.xfdl.webform (×1): not an answer: An XFDL web form MIME type, not an image format.
+- vnd.yamaha.hv-dic (×1): not an answer: A Yamaha voice dictionary MIME type, not an image format.
+- vnd.yamaha.hv-script (×1): not an answer: A Yamaha voice script MIME type, not an image format.
+- vnd.yamaha.hv-voice (×1): not an answer: A Yamaha voice data MIME type, not an image format.
+- vnd.yamaha.openscoreformat (×1): not an answer: A music score MIME type, not an image format.
+- vnd.yamaha.openscoreformat.osfpvg+xml (×1): not an answer: A Yamaha OSF plug-in MIME type, not an image format.
+- vnd.yamaha.remote-setup (×1): not an answer: A Yamaha remote-setup MIME type, not an image format.
+- vnd.yamaha.smaf-audio (×1): not an answer: A SMAF audio MIME type, not an image format.
+- vnd.yamaha.smaf-phrase (×1): not an answer: A SMAF phrase MIME type, not an image format.
+- vnd.yamaha.through-ngn (×1): not an answer: A Yamaha network-communication MIME type, not an image format.
+- vnd.yamaha.tunnel-udpencap (×1): not an answer: A Yamaha UDP tunnel MIME type, not an image format.
+- vnd.yellowriver-custom-menu (×1): not an answer: A custom menu MIME type, not an image format.
+- vnd.zoho-document.writer (×1): not an answer: A Zoho Writer document MIME type, not an image format.
+- vnd.zoho-presentation.show (×1): not an answer: A Zoho Show presentation MIME type, not an image format.
+- vnd.zoho.spreadsheetml.sheet (×1): not an answer: A Zoho spreadsheet MIME type, not an image format.
+- vnd.zzazz.deck+xml (×1): not an answer: A Zzazz deck MIME type, not an image format.
+- voucher-cms+json (×1): not an answer: A voucher CMS MIME type, not an image format.
+- voucher-jws+json (×1): not an answer: A voucher JWS MIME type, not an image format.
+- vvysotsky&avistar.com (×1): not an answer: An email address, not an image file format.
+- w3c&kovatsch.net (×1): not an answer: An email address, not an image file format.
+- wap-feedback&mail.wapforum.org (×1): not an answer: A mailing-list address, not an image file format.
+- web applications (×1): not an answer: A category of software, not an image file format.
+- web browsers (×1): not an answer: Software that displays images, not an image file format.
+- webmaster&khronos.org (×1): not an answer: An email address, not an image file format.
+- webpush-options+json (×1): not an answer: A WebPush option identifier, not an image file format.
+- wer0011yq&gmail.com (×1): not an answer: An email address, not an image file format.
+- wg17chairs&dicomstandard.org (×1): not an answer: An email address, not an image file format.
+- whoispp-response (×1): not an answer: A Whois++ protocol response type, not an image file format.
+- with the <picture> element (×1): not an answer: An HTML element phrase, not an image file format.
+- wmshort&semiosphere.co.uk (×1): not an answer: An email address, not an image file format.
+- x-www-form-urlencoded (×1): not an answer: A form-encoding MIME type, not an image file format.
+- x-x509-ca-ra-cert (×1): not an answer: A certificate MIME type, not an image file format.
+- x-x509-next-ca-cert (×1): not an answer: A certificate MIME type, not an image file format.
+- x3d-chair&web3d.org (×1): not an answer: An email address, not an image file format.
+- xcon-conference-info+xml (×1): not an answer: A conferencing MIME type, not an image file format.
+- xcon-conference-info-diff+xml (×1): not an answer: A conferencing MIME type, not an image file format.
+- xiang&kernel.org (×1): not an answer: An email address, not an image file format.
+- xie&net2phone.com (×1): not an answer: An email address, not an image file format.
+- xiongjy2104&gmail.com (×1): not an answer: An email address, not an image file format.
+- xml-encryption&w3.org (×1): not an answer: An email address, not an image file format.
+- xml-external-parsed-entity (×1): not an answer: An XML construct, not an image file format.
+- xml-info&antenna.co.jp (×1): not an answer: An email address, not an image file format.
+- xz (×1): not an answer: A compression format, not an image file format.
+- yasuo.yamanaka&dir-bi.co.jp (×1): not an answer: This is an email-style address, not an image file format.
+- yay&capasystems.com (×1): not an answer: This is an email-style address, not an image file format.
+- yekui.wang&bytedance.com (×1): not an answer: This is an email-style address, not an image file format.
+- yellowriversw&yahoo.com (×1): not an answer: This is an email-style address, not an image file format.
+- yiling.xu&samsung.com (×1): not an answer: This is an email-style address, not an image file format.
+- yositake&iss.isl.melco.co.jp (×1): not an answer: This is an email-style address, not an image file format.
+- yrehem&sapient.com (×1): not an answer: This is an email-style address, not an image file format.
+- ytb-external&google.com (×1): not an answer: This is an email-style address, not an image file format.
+- yuepeiyu&huawei.com (×1): not an answer: This is an email-style address, not an image file format.
+- yunchik&belightsoft.com (×1): not an answer: This is an email-style address, not an image file format.
+- yutaka_ozaki&gen.co.jp (×1): not an answer: This is an email-style address, not an image file format.
+- yves&geogebra.org (×1): not an answer: This is an email-style address, not an image file format.
+- yves.kreis&inter2geo.eu (×1): not an answer: This is an email-style address, not an image file format.
+- zengw&huawei.com (×1): not an answer: This is an email-style address, not an image file format.
+- zur2525&gmail.com (×1): not an answer: This is an email-style address, not an image file format.

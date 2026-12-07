@@ -1,0 +1,3280 @@
+{
+ "linux-sysctl-key": {
+  "%<NUL>": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%<NUL>"
+   }
+  ],
+  "%<OTHER>": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%<OTHER>"
+   }
+  ],
+  "%C": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%C"
+   }
+  ],
+  "%E": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%E"
+   }
+  ],
+  "%F": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%F"
+   }
+  ],
+  "%I": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%I"
+   }
+  ],
+  "%P": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "%P"
+   }
+  ],
+  "-1 if accept_ra_rtr_pref is disabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "-1 if accept_ra_rtr_pref is disabled"
+   }
+  ],
+  "/proc/sys/crypto/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/proc/sys/crypto/"
+   }
+  ],
+  "/proc/sys/debug/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/proc/sys/debug/"
+   }
+  ],
+  "/proc/sys/xen/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/proc/sys/xen/"
+   }
+  ],
+  "0x0001": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0001"
+   }
+  ],
+  "0x0002": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0002"
+   }
+  ],
+  "0x0004": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0004"
+   }
+  ],
+  "0x0008": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0008"
+   }
+  ],
+  "0x0010": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0010"
+   }
+  ],
+  "0x0020": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0020"
+   }
+  ],
+  "0x0040": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0040"
+   }
+  ],
+  "0x0080": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0080"
+   }
+  ],
+  "0x01": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x01"
+   }
+  ],
+  "0x0100": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0100"
+   }
+  ],
+  "0x0200": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0200"
+   }
+  ],
+  "0x0400": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0400"
+   }
+  ],
+  "0x0800": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0800"
+   }
+  ],
+  "0x1": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x1"
+   }
+  ],
+  "0x2": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x2"
+   }
+  ],
+  "0x200": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x200"
+   }
+  ],
+  "0x4": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x4"
+   }
+  ],
+  "0x400": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x400"
+   }
+  ],
+  "<$ARCH>": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<$ARCH>"
+   }
+  ],
+  "Administration": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   }
+  ],
+  "Alabaster 0.7.16": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "Andi Kleen ak @ muc . de": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Andi Kleen ak @ muc . de"
+   }
+  ],
+  "Block-layer and filesystem administration": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block-layer and filesystem administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block-layer and filesystem administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block-layer and filesystem administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block-layer and filesystem administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block-layer and filesystem administration"
+   }
+  ],
+  "Bodo Bauer < bb @ ricochet . net >": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bodo Bauer < bb @ ricochet . net >"
+   }
+  ],
+  "Boot-time tracing": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boot-time tracing"
+   }
+  ],
+  "Booting the kernel": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Booting the kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Booting the kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Booting the kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Booting the kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Booting the kernel"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "CPU Isolation": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU Isolation"
+   }
+  ],
+  "CPU architectures": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   }
+  ],
+  "Cisco and Allied Telesyn call it Private VLAN": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cisco and Allied Telesyn call it Private VLAN"
+   }
+  ],
+  "Code of conduct": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   }
+  ],
+  "Core API": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   }
+  ],
+  "Core subsystems": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core subsystems"
+   }
+  ],
+  "Core-kernel subsystems": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core-kernel subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core-kernel subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core-kernel subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core-kernel subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core-kernel subsystems"
+   }
+  ],
+  "Delay accounting": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delay accounting"
+   }
+  ],
+  "Development process": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   }
+  ],
+  "Development tools": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   }
+  ],
+  "Device-specific guides": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device-specific guides"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device-specific guides"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device-specific guides"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device-specific guides"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Device-specific guides"
+   }
+  ],
+  "Directory": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Directory"
+   }
+  ],
+  "Documentation for /proc/sys": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys"
+   }
+  ],
+  "Documentation for /proc/sys/abi/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/abi/"
+   }
+  ],
+  "Documentation for /proc/sys/fs/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/fs/"
+   }
+  ],
+  "Documentation for /proc/sys/kernel/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/kernel/"
+   }
+  ],
+  "Documentation for /proc/sys/net/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/net/"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/net/"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/net/"
+   }
+  ],
+  "Documentation for /proc/sys/sunrpc/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/sunrpc/"
+   }
+  ],
+  "Documentation for /proc/sys/user/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/user/"
+   }
+  ],
+  "Documentation for /proc/sys/vm/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation for /proc/sys/vm/"
+   }
+  ],
+  "Documentation/admin-guide/sysctl/kernel.rst": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation/admin-guide/sysctl/kernel.rst"
+   }
+  ],
+  "Driver APIs": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   }
+  ],
+  "Ericsson call it MAC-Forced Forwarding": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ericsson call it MAC-Forced Forwarding"
+   }
+  ],
+  "Everything else": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everything else"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everything else"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everything else"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everything else"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everything else"
+   }
+  ],
+  "FALSE": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FALSE"
+   }
+  ],
+  "Fallback mechanisms": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fallback mechanisms"
+   }
+  ],
+  "Fault injection": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   }
+  ],
+  "Feature status on all architectures": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature status on all architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature status on all architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature status on all architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature status on all architectures"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature status on all architectures"
+   }
+  ],
+  "Firmware": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   }
+  ],
+  "Firmware and Devicetree": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   }
+  ],
+  "General guides to kernel administration": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General guides to kernel administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General guides to kernel administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General guides to kernel administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General guides to kernel administration"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General guides to kernel administration"
+   }
+  ],
+  "Hacking guide": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   }
+  ],
+  "Hardware vulnerabilities": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware vulnerabilities"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware vulnerabilities"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware vulnerabilities"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware vulnerabilities"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware vulnerabilities"
+   }
+  ],
+  "How CPU topology info is exported via sysfs": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How CPU topology info is exported via sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How CPU topology info is exported via sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How CPU topology info is exported via sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How CPU topology info is exported via sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How CPU topology info is exported via sysfs"
+   }
+  ],
+  "HugeTLB Pages": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HugeTLB Pages"
+   }
+  ],
+  "Human interfaces": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Human interfaces"
+   }
+  ],
+  "IP Sysctl": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IP Sysctl"
+   }
+  ],
+  "If accept_redirects is TRUE": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "If accept_redirects is TRUE"
+   }
+  ],
+  "In RFC 3069 it is called VLAN Aggregation": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "In RFC 3069 it is called VLAN Aggregation"
+   }
+  ],
+  "InfiniBand": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "InfiniBand"
+   }
+  ],
+  "IsRouter flag is not set in Neighbour Advertisements": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IsRouter flag is not set in Neighbour Advertisements"
+   }
+  ],
+  "IsRouter flag is set in Neighbour Advertisements": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IsRouter flag is set in Neighbour Advertisements"
+   }
+  ],
+  "Jorge Nerin < comandante @ zaralinux . com >": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jorge Nerin < comandante @ zaralinux . com >"
+   }
+  ],
+  "Licensing rules": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   }
+  ],
+  "Linux ABI description": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux ABI description"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux ABI description"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux ABI description"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux ABI description"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux ABI description"
+   }
+  ],
+  "Linux Magic System Request Key Hacks": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Magic System Request Key Hacks"
+   }
+  ],
+  "Linux Security Module Usage": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Security Module Usage"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Security Module Usage"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Security Module Usage"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Security Module Usage"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux Security Module Usage"
+   }
+  ],
+  "Linux allocated devices": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux allocated devices"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux allocated devices"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux allocated devices"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux allocated devices"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux allocated devices"
+   }
+  ],
+  "Linux kernel release 6.x <http://kernel.org/>": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel release 6.x <http://kernel.org/>"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel release 6.x <http://kernel.org/>"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel release 6.x <http://kernel.org/>"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel release 6.x <http://kernel.org/>"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel release 6.x <http://kernel.org/>"
+   }
+  ],
+  "Livepatching": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   }
+  ],
+  "Locking": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   }
+  ],
+  "MHI": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MHI"
+   }
+  ],
+  "Maintainer handbook": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   }
+  ],
+  "Max": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Max"
+   }
+  ],
+  "Memory Hot": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory Hot"
+   }
+  ],
+  "Min": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Min"
+   }
+  ],
+  "NetLabel": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NetLabel"
+   }
+  ],
+  "Networking": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking"
+   }
+  ],
+  "Networking interfaces": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking interfaces"
+   }
+  ],
+  "Networking interfaces Networking": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking interfaces Networking"
+   }
+  ],
+  "Nicolas Delon delon . nicolas @ wanadoo . fr": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nicolas Delon delon . nicolas @ wanadoo . fr"
+   }
+  ],
+  "No-MMU memory mapping support": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No-MMU memory mapping support"
+   }
+  ],
+  "On ARM": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "On ARM"
+   }
+  ],
+  "Other subsystems": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other subsystems"
+   }
+  ],
+  "Overcommit Accounting": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overcommit Accounting"
+   }
+  ],
+  "Page source": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   }
+  ],
+  "Perf": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf"
+   }
+  ],
+  "Perf events and tool security": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf events and tool security"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf events and tool security"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf events and tool security"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf events and tool security"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perf events and tool security"
+   }
+  ],
+  "Portuguese": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Portuguese"
+   }
+  ],
+  "RACK": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RACK"
+   }
+  ],
+  "Redirects are ignored": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Redirects are ignored"
+   }
+  ],
+  "Reporting issues": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   }
+  ],
+  "Router Advertisements are ignored unless accept_ra is 2": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Router Advertisements are ignored unless accept_ra is 2"
+   }
+  ],
+  "Router Solicitations are not sent unless accept_ra is 2": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Router Solicitations are not sent unless accept_ra is 2"
+   }
+  ],
+  "Rules on how to access information in sysfs": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules on how to access information in sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules on how to access information in sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules on how to access information in sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules on how to access information in sysfs"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules on how to access information in sysfs"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "Seccomp BPF": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Seccomp BPF"
+   }
+  ],
+  "Shen Feng < shen @ cn . fujitsu . com >": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shen Feng < shen @ cn . fujitsu . com >"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Sphinx 5.3.0": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   }
+  ],
+  "Storage interfaces": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Storage interfaces"
+   }
+  ],
+  "Submitting patches": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   }
+  ],
+  "Subsystems": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   }
+  ],
+  "Subsystems Core subsystems": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems Core subsystems"
+   }
+  ],
+  "TRUE": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TRUE"
+   }
+  ],
+  "Tainted kernels": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tainted kernels"
+   }
+  ],
+  "Terrehon Bowden < terrehon @ pacbell . net >": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terrehon Bowden < terrehon @ pacbell . net >"
+   }
+  ],
+  "Testing guide": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   }
+  ],
+  "The Devpts Filesystem": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Devpts Filesystem"
+   }
+  ],
+  "The Linux Kernel": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   }
+  ],
+  "The Linux/x86 Boot Protocol": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux/x86 Boot Protocol"
+   }
+  ],
+  "The kernel’s command-line parameters": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The kernel’s command-line parameters"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The kernel’s command-line parameters"
+   }
+  ],
+  "Thin-streams and TCP": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thin-streams and TCP"
+   }
+  ],
+  "Tracing": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   }
+  ],
+  "Tracking down and identifying problems": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracking down and identifying problems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracking down and identifying problems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracking down and identifying problems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracking down and identifying problems"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracking down and identifying problems"
+   }
+  ],
+  "Translations": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   }
+  ],
+  "Unsorted documentation": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   }
+  ],
+  "Userfaultfd": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userfaultfd"
+   }
+  ],
+  "Userspace API": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   }
+  ],
+  "Userspace tools": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   }
+  ],
+  "Value": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Value"
+   }
+  ],
+  "Video issues with S3 resume": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Video issues with S3 resume"
+   }
+  ],
+  "Workload analysis": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Workload analysis"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Workload analysis"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Workload analysis"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Workload analysis"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Workload analysis"
+   }
+  ],
+  "Writing documentation": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   }
+  ],
+  "a running Linux system": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "a running Linux system"
+   }
+  ],
+  "abi/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "abi/"
+   }
+  ],
+  "aio-nr & aio-max-nr": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "aio-nr & aio-max-nr"
+   }
+  ],
+  "ak @ muc . de": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ak @ muc . de"
+   }
+  ],
+  "appletalk": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "appletalk"
+   }
+  ],
+  "arc": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arc"
+   }
+  ],
+  "arm32": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arm32"
+   }
+  ],
+  "arm64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arm64"
+   }
+  ],
+  "bb @ ricochet . net": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bb @ ricochet . net"
+   }
+  ],
+  "bit 0": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 0"
+   }
+  ],
+  "bit 1": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 1"
+   }
+  ],
+  "bit 2": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 2"
+   }
+  ],
+  "bit 3": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 3"
+   }
+  ],
+  "bit 4": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 4"
+   }
+  ],
+  "bit 5": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 5"
+   }
+  ],
+  "bit 6": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 6"
+   }
+  ],
+  "bit 7": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 7"
+   }
+  ],
+  "bridge": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bridge"
+   }
+  ],
+  "comandante @ zaralinux . com": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "comandante @ zaralinux . com"
+   }
+  ],
+  "common sense": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "common sense"
+   }
+  ],
+  "core": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "core"
+   }
+  ],
+  "crypto/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "crypto/"
+   }
+  ],
+  "debug/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "debug/"
+   }
+  ],
+  "delon . nicolas @ wanadoo . fr": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "delon . nicolas @ wanadoo . fr"
+   }
+  ],
+  "dev/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dev/"
+   }
+  ],
+  "disabled if accept_ra is disabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "disabled if accept_ra is disabled"
+   }
+  ],
+  "disabled if accept_ra_pinfo is disabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "disabled if accept_ra_pinfo is disabled"
+   }
+  ],
+  "disabled if local forwarding is enabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "disabled if local forwarding is enabled"
+   }
+  ],
+  "domainname & hostname": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "domainname & hostname"
+   }
+  ],
+  "enabled if accept_ra is enabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "enabled if accept_ra is enabled"
+   }
+  ],
+  "enabled if accept_ra_pinfo is enabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "enabled if accept_ra_pinfo is enabled"
+   }
+  ],
+  "enabled if local forwarding is disabled": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "enabled if local forwarding is disabled"
+   }
+  ],
+  "ethernet": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ethernet"
+   }
+  ],
+  "file-max & file-nr": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file-max & file-nr"
+   }
+  ],
+  "fs/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fs/"
+   }
+  ],
+  "https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=/tmp": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=/tmp"
+   }
+  ],
+  "https://doi.org/10.1145/3544216.3544226": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://doi.org/10.1145/3544216.3544226"
+   }
+  ],
+  "if negative": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if negative"
+   }
+  ],
+  "if zero": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if zero"
+   }
+  ],
+  "inode-nr & inode-state": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inode-nr & inode-state"
+   }
+  ],
+  "ipv4": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ipv4"
+   }
+  ],
+  "ipv6": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ipv6"
+   }
+  ],
+  "it’s free": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "it’s free"
+   }
+  ],
+  "kernel/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel/"
+   }
+  ],
+  "knowledge of what all those values mean": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "knowledge of what all those values mean"
+   }
+  ],
+  "kuznet @ ms2 . inr . ac . ru": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kuznet @ ms2 . inr . ac . ru"
+   }
+  ],
+  "loongarch64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "loongarch64"
+   }
+  ],
+  "max": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "max"
+   }
+  ],
+  "max length 127 characters": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "max length 127 characters"
+   }
+  ],
+  "mips": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mips"
+   }
+  ],
+  "mips64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mips64"
+   }
+  ],
+  "net/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "net/"
+   }
+  ],
+  "none": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "none"
+   }
+  ],
+  "nr_open": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nr_open"
+   }
+  ],
+  "numa_balancing_promote_rate_limit_MBps": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numa_balancing_promote_rate_limit_MBps"
+   }
+  ],
+  "out-of-window acknowledgment number": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "out-of-window acknowledgment number"
+   }
+  ],
+  "out-of-window sequence number,": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "out-of-window sequence number,"
+   }
+  ],
+  "overflowgid & overflowuid": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "overflowgid & overflowuid"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "overflowgid & overflowuid"
+   }
+  ],
+  "pekkas @ netcore . fi": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pekkas @ netcore . fi"
+   }
+  ],
+  "pmorreale @ novell . com": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pmorreale @ novell . com"
+   }
+  ],
+  "ppc32": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ppc32"
+   }
+  ],
+  "ppc64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ppc64"
+   }
+  ],
+  "proc/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proc/"
+   }
+  ],
+  "riel @ nl . linux . org": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riel @ nl . linux . org"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riel @ nl . linux . org"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riel @ nl . linux . org"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riel @ nl . linux . org"
+   }
+  ],
+  "riscv32": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riscv32"
+   }
+  ],
+  "riscv64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "riscv64"
+   }
+  ],
+  "root access": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "root access"
+   }
+  ],
+  "s390x": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s390x"
+   }
+  ],
+  "sha256": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sha256"
+   }
+  ],
+  "shen @ cn . fujitsu . com": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shen @ cn . fujitsu . com"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shen @ cn . fujitsu . com"
+   },
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shen @ cn . fujitsu . com"
+   }
+  ],
+  "softlockup_sys_info & hardlockup_sys_info": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "softlockup_sys_info & hardlockup_sys_info"
+   }
+  ],
+  "sparc": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sparc"
+   }
+  ],
+  "sparc64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sparc64"
+   }
+  ],
+  "sunrpc/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sunrpc/"
+   }
+  ],
+  "terrehon @ pacbell . net": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "terrehon @ pacbell . net"
+   }
+  ],
+  "user/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user/"
+   }
+  ],
+  "vm/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vm/"
+   }
+  ],
+  "x86_32": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86_32"
+   }
+  ],
+  "x86_64": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86_64"
+   }
+  ],
+  "xen/": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xen/"
+   }
+  ],
+  "yoshfuji @ linux-ipv6 . org": [
+   {
+    "source": "https://docs.kernel.org/networking/ip-sysctl.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "yoshfuji @ linux-ipv6 . org"
+   }
+  ],
+  "you get what you pay for": [
+   {
+    "source": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+    "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "you get what you pay for"
+   }
+  ]
+ }
+}

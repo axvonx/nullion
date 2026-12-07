@@ -1,0 +1,128 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## display-technology · Name a display technology
+- 14-segment · ×1
+- 1440p · ×1
+- 16-segment · ×1
+- 2-dimensional · ×1
+- 7-segment · ×1
+- 9-segment · ×1
+- Amate · ×1
+- Autostereoscopic · ×1
+- Betula · ×1
+- Book · ×1
+- Cathodoluminescence · ×1
+- Codex · ×1
+- EDID CEA-861 · ×1
+- Electroluminescence · ×1
+- Electroluminescent · ×1
+- Electromechanical · ×1
+- Example · ×1
+- Gu · ×1
+- ISO 13406-2 · ×1
+- ITU-R BT.1886 · ×1
+- Ink · ×1
+- PEDOT:PSS · ×1
+- Paper · ×1
+- Papyrus · ×1
+- PenTile · ×1
+- Photographophone · ×1
+- Photoluminescence · ×1
+- Screen · ×1
+- Screensaver · ×1
+- Scroll · ×1
+- Sign · ×1
+- Slate · ×1
+- Stone · ×1
+- TFT IPS · ×1
+- Vellum · ×1
+- Widescreen · ×1
+- Writing · ×1
+- additive mixing · ×1
+- alphanumeric · ×1
+- backlight · ×1
+- books · ×1
+- cathode ray tubes · ×1
+- computer monitor · ×1
+- computer monitors · ×1
+- create · ×1
+- curved display · ×1
+- digital signage · ×1
+- digital watches · ×1
+- digits · ×1
+- discuss · ×1
+- display device · ×1
+- dubious · ×1
+- edit source · ×1
+- electrical signal · ×1
+- electro-acousto-optically · ×1
+- electronic display · ×1
+- emitting light · ×1
+- flap display · ×1
+- flat-panel displays · ×1
+- flip-disk display · ×1
+- fourteen-segment displays · ×1
+- general references · ×1
+- glyph · ×1
+- head-mounted display · ×1
+- images · ×1
+- improve · ×1
+- improve it · ×1
+- improve this article · ×1
+- information · ×1
+- information appliances · ×1
+- inline citations · ×1
+- introducing · ×1
+- lenticular · ×1
+- liquid crystals · ×1
+- list of references · ×1
+- magnification · ×1
+- may be better presented · ×1
+- mirror · ×1
+- mobile computing · ×1
+- mobile devices · ×1
+- monocrystalline silicon · ×1
+- more citations · ×1
+- multiplexed display · ×1
+- navbox · ×1
+- news · ×1
+- newspapers · ×1
+- next page · ×1
+- original research · ×1
+- oscilloscope · ×1
+- output device · ×1
+- overhead projector · ×1
+- parameter · ×1
+- pocket calculators · ×1
+- polycrystalline silicon · ×1
+- primary colors · ×1
+- prose · ×1
+- pulse-width modulation · ×1
+- radar display · ×1
+- rectangle · ×1
+- reflection · ×1
+- related reading · ×1
+- removed · ×1
+- retinal projection · ×1
+- scholar · ×1
+- seven-segment displays · ×1
+- sixteen-segment displays · ×1
+- smartphones · ×1
+- spatial mixing · ×1
+- subtractive mixing · ×1
+- table with the collapsible attribute · ×1
+- tablet computers · ×1
+- tactile · ×1
+- tactile electronic displays · ×1
+- talk page · ×1
+- television sets · ×1
+- text · ×1
+- thin-film transistors · ×1
+- touchscreens · ×1
+- verifying · ×1
+- video · ×1
+- video projector · ×1
+- virtual reality · ×1
+- visual · ×1
+- writing material · ×1
+

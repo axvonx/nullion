@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_content_management_systems",
+   "why": "Main Wikipedia list of notable CMSs in tables, covering open-source ones (PHP, Java, .NET, Python, Ruby, JS and more), proprietary and SaaS systems, with discontinued ones flagged. Some rows are frameworks, which the category excludes."
+  },
+  {
+   "url": "https://www.wikipedia.org/wiki/Category:Content_management_systems",
+   "why": "Wikipedia category holding one article per CMS, plus subcategories such as blog software and website builders. Some subcategories (wikis, static site generators) will need to be dropped."
+  },
+  {
+   "url": "https://handwiki.org/wiki/Software:List_of_content_management_systems",
+   "why": "HandWiki copy of the Wikipedia CMS list taken at a different date. Useful for cross-checking or finding entries later removed from Wikipedia."
+  },
+  {
+   "url": "https://www.wikiwand.com/en/articles/Website_builder",
+   "why": "Website builder article (Wikiwand mirror), which normally names online builders such as Wix, Squarespace, Weebly, Jimdo, Webflow and GeoCities-era tools."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Talk:List_of_content_management_systems",
+   "why": "Talk page where editors point to CMS Matrix as the complete catalogue. Use it to find a wider registry of minor and older CMS names."
+  },
+  {
+   "url": "https://wiki.python.org/moin/ContentManagement",
+   "why": "Python wiki's list of Python-based CMSs and blog engines (Plone, Wagtail, Django CMS, Mezzanine and others), including older ones."
+  }
+ ]
+}

@@ -1,0 +1,2413 @@
+{
+ "AVCTP Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "AVCTP Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ActiveX Installer": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "ActiveX Installer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AeLookupSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "AeLookupSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Agent Activation Runtime": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Agent Activation runtime",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Alerter": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AllJoyn Router Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "AllJoyn Router Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "App Readiness": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "App Readiness",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AppIDSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "AppIDSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AppMgmt": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "AppMgmt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AppX Deployment Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "AppX Deployment Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Appinfo": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "Appinfo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Application Identity": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Application Identity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Application Information": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Application Management": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Application Management",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AssignedAccessManager Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "AssignedAccessManager Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AudioEndpointBuilder": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "AudioEndpointBuilder",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Auto Time Zone Updater": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Auto Time Zone Updater",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BFE": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "BFE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Background Tasks Infrastructure Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Base Filtering Engine": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Base Filtering Engine",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Block Level Backup Engine Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Block Level Backup Engine Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bluetooth Audio Gateway Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Bluetooth Audio Gateway Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bluetooth Support Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "bthserv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bluetooth User Support Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Bluetooth User Support Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BranchCache": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "BranchCache",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CNG Key Isolation": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "CNG Key Isolation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COM+ Event System": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COM+ System Application": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COMSysApp": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "COMSysApp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Capability Access Manager Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Capability Access Manager Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Capture Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Capture Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cellular Time": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Cellular Time",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CertPropSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "CertPropSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Certificate Propagation": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Client License Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Client License Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Clipboard User Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cloud Backup and Restore Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Cloud Backup and Restore Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Connected Devices Platform Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Connected Devices Platform User Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Connected Devices Platform User Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Connected User Experiences and Telemetry": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Contact Data": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Contact Data",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Core Messaging": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Credential Manager": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "VaultSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CscService": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "CscService",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DHCP Server": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DNS Server": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DPS": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "DPS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Data Sharing Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Data Sharing Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Data Usage": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Data Usage",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Delivery Optimization": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DevQuery Background Discovery Broker": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "DevQuery Background Discovery Broker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Device Association Broker": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Device Association Broker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Device Association Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Device Association Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Device Install Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Device Install Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Device Management Enrollment Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Device Management Enrollment Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Device Setup Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Device Setup Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DevicesFlowUserSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "DevicesFlow",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Diagnostic Execution Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Diagnostic Execution Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Diagnostic Policy Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Diagnostic System Host": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Diagnostic System Host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Disk Defragmenter": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Display Enhancement Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Display Enhancement Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Display Policy Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Display Policy Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Distributed File System Replication": [
+  {
+   "source": "model memory",
+   "via": "pipeline.py recall (claude-sonnet-5-5's probe)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Distributed Link Tracking Client": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Downloaded Maps Manager": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EapHost": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "EapHost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Embedded Mode": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Embedded Mode",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Enterprise App Management Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Enterprise App Management Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EventSystem": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "EventSystem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Extensible Authentication Protocol": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Extensible Authentication Protocol",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FDResPub": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "FDResPub",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fast User Switching Compatibility": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "File History Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "File History Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FontCache": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "FontCache",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FontCache3.0.0.0": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "FontCache3.0.0.0",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Function Discovery Provider Host": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Function Discovery Provider Host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Function Discovery Resource Publication": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GameDVR and Broadcast User Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "GameDVR and Broadcast User Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Geolocation Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GraphicsPerfSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "GraphicsPerfSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HV Host Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "HV Host Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Help and Support": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HomeGroupProvider": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "HomeGroupProvider",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Human Interface Device Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Data Exchange Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Data Exchange Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Guest Service Interface": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Guest Service Interface",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Guest Shutdown Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Guest Shutdown Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Heartbeat Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Heartbeat Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V PowerShell Direct Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V PowerShell Direct Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Remote Desktop Virtualization Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Remote Desktop Virtualization Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Time Synchronization Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Time Synchronization Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hyper-V Volume Shadow Copy Requestor": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Hyper-V Volume Shadow Copy Requestor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IKE and AuthIP IPsec Keying Modules": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "IKE and AuthIP IPsec Keying Modules",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IKEEXT": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "IKEEXT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IP Helper": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IP Translation Configuration Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "IP Translation Configuration Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPBusEnum": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "IPBusEnum",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPsec Policy Agent": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kerberos Key Distribution Center": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KeyIso": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "KeyIso",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KtmRm": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "KtmRm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KtmRm for Distributed Transaction Coordinator": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "KtmRm for Distributed Transaction Coordinator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Language Experience Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Language Experience Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Local Profile Assistance Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Local Profile Assistance Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Local Session Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Local Session Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MSiSCSI": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "MSiSCSI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mcx2Svc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "Mcx2Svc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Message Queuing": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Messaging Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Messaging Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Account Sign-in Assistant": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Account Sign-in Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft App-V Client": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft App-V Client",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Defender Antivirus Network Inspection Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Edge Update Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Edge Update Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Keyboard Filter": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Keyboard Filter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Passport": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Passport",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Passport Container": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Passport Container",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft SharePoint Workspace Audit Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "Microsoft SharePoint Workspace Audit Service",
+   "via": "authority-finds.py (windows-service.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Software Shadow Copy Provider": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Storage Spaces SMP": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Storage Spaces SMP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Store Install Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Store Install Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Windows SMS Router Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft Windows SMS Router Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft iSCSI Initiator Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Microsoft iSCSI Initiator Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NT LM Security Support Provider": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Natural Authentication": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Natural Authentication",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Net.Tcp Port Sharing Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Net.Tcp Port Sharing Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NetTcpPortSharing": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "NetTcpPortSharing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Netman": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "Netman",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Connected Devices Auto-Setup": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Network Connected Devices Auto-Setup",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Connection Broker": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Network Connection Broker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Connections": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Connectivity Assistant": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Network Connectivity Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network DDE DSDM": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Location Awareness": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "NlaSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Setup Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Network Setup Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Network Store Interface Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Network Store Interface Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Offline Files": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Optimize drives": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PNRP Machine Name Publication Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "PNRP Machine Name Publication Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PNRPAutoReg": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PNRPAutoReg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PNRPsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PNRPsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Parental Controls": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Payments and NFC/SE Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Payments and NFC/SE Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PcaSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PcaSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Peer Name Resolution Protocol": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Peer Networking Grouping": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Peer Networking Grouping",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Peer Networking Identity Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Peer Networking Identity Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PeerDistSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PeerDistSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PerfHost": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PerfHost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Performance Counter DLL Host": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Performance Counter DLL Host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Performance Logs & Alerts": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Performance Logs & Alerts",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Performance Logs and Alerts": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Phone Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Phone Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PolicyAgent": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "PolicyAgent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Portable Device Enumerator Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Portable Device Enumerator Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Portable Media Serial Number Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Print Workflow": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Printer Extensions and Notifications": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Printer Extensions and Notifications",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Problem Reports and Solutions Control Panel Support": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "wercplsupport",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ProfSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "ProfSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Program Compatibility Assistant Service": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ProtectedStorage": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "ProtectedStorage",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QWAVE": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "QWAVE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Quality Windows Audio Video Experience": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Quality Windows Audio Video Experience",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RPC Endpoint Mapper": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Radio Management Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Radio Management Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RasAuto": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "RasAuto",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Recommended Troubleshooting Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Recommended Troubleshooting Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Remote Access Auto Connection Manager": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Remote Desktop Configuration": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Remote Procedure Call (RPC) Locator": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Remote Procedure Call Locator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Remote Storage Engine": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RemoteAccess": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "RemoteAccess",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Removable Storage": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Retail Demo Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Retail Demo Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Routing and Remote Access": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RpcEptMapper": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "RpcEptMapper",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RpcLocator": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "RpcLocator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SCPolicySvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SCPolicySvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SCardSvr": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SCardSvr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SDRSVC": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SDRSVC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SNMP Trap": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "SNMP Trap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Secure Socket Tunneling Protocol Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Security Accounts Manager": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SamSs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sensor Data Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Sensor Data Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sensor Monitoring Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Sensor Monitoring Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sensor Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensrSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SensrSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SessionEnv": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SessionEnv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Shared PC Account Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Shared PC Account Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smart Card": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smart Card Device Enumeration Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Smart Card Device Enumeration Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smart Card Helper": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smart Card Removal Policy": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Smart Card Removal Policy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Software Protection": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Spatial Data Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Spatial Data Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Spot Verifier": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Spot Verifier",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SstpSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "SstpSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "State Repository Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "State Repository Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Still Image Acquisition Events": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Still Image Acquisition Events",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "StorSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "StorSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Storage Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Storage Tiers Management": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Storage Tiers Management",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sync Host": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Sync Host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System Events Broker": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System Guard Runtime Monitor Broker": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "System Guard Runtime Monitor Broker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TCP/IP NetBIOS Helper": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TabletInputService": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "TabletInputService",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Telephony": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "TapiSrv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Terminal Services Session Directory": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Themes": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Thread Ordering Server": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "THREADORDER",
+   "via": "authority-finds.py (windows-service.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Time Broker": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Touch Keyboard and Handwriting Panel Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TrkWks": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "TrkWks",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TrustedInstaller": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "TrustedInstaller",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UI0Detect": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "UI0Detect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UPnP Device Host": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Udk User Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Udk User Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UmRdpService": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "UmRdpService",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Uninterruptible Power Supply": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Update Orchestrator Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "User Data Access": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "User Data Access",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "User Data Storage": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "User Data Storage",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "User Experience Virtualization Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "User Experience Virtualization Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "User Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "User Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "User Profile Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UxSms": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "UxSms",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Volumetric Audio Compositor Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Volumetric Audio Compositor Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WMI Performance Adapter": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "WMI Performance Adapter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WMPNetworkSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WMPNetworkSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WPCSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WPCSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WPDBusEnum": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WPDBusEnum",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WWAN AutoConfig": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "WWAN AutoConfig",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WalletService": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "WalletService",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WarpJITSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "WarpJITSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WatAdminSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WatAdminSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WbioSrvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WbioSrvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WcsPlugInService": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WcsPlugInService",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WdiServiceHost": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WdiServiceHost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WdiSystemHost": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WdiSystemHost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Web Account Manager": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Web Account Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WebClient": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Web Client",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WebClient",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wecsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "Wecsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wi-Fi Direct Services Connection Manager Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Wi-Fi Direct Services Connection Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WinHTTP Web Proxy Auto-Discovery Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WinHttpAutoProxySvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WinHttpAutoProxySvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Audio Endpoint Builder": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Biometric Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Camera Frame Server": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Connect Now - Config Registrar": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows Connect Now",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Defender Advanced Threat Protection Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Driver Foundation - User-mode Driver Framework": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "wudfsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Encryption Provider Host Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows Encryption Provider Host Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Event Collector": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Firewall/Internet Connection Sharing (ICS)": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Font Cache Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Insider Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows License Manager Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows License Manager Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Management Service": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Media Center Scheduler Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Media Center Service": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Media Player Network Sharing Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Medic Service": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Mobile Hotspot Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Modules Installer": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Perception Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows Perception Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Perception Simulation Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows Perception Simulation Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Process Activation Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Push Notifications User Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows Push Notifications User Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows PushToInstall Service": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Windows PushToInstall Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Security Service": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Store Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Update Medic Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wired AutoConfig": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Wired AutoConfig",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Work Folders": [
+  {
+   "source": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "text": "Work Folders",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WwanSvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "WwanSvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xbox Accessory Management Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xbox Live Auth Manager": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xbox Live Game Save": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xbox Live Networking Service": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "defragsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "defragsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dot3svc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "dot3svc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ehRecvr": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "ehRecvr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ehSched": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "ehSched",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "fdPHost": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "fdPHost",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hidserv": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "hidserv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hkmsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "hkmsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "iphlpsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "iphlpsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "lmhosts": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "lmhosts",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 53",
+   "text": "LMHOSTS",
+   "under": "Wikipedia Category:Windows communication and services (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 283",
+   "text": "LMHOSTS",
+   "under": "Wikipedia Category:Windows components (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "napagent": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "napagent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "nsi": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "nsi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "p2pimsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "p2pimsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "p2psvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "p2psvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pla": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "pla",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sppsvc": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "sppsvc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "swprv": [
+  {
+   "source": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "text": "swprv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

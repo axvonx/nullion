@@ -1,0 +1,36 @@
+# Rejected from the multiplication-algorithm Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Coppersmith–Winograd algorithm (suggested: race) — Matrix multiplication algorithm; out of scope.
+- Fast matrix multiplication (suggested: npe) — Matrix multiplication; out of scope.
+- Matrakçı Nasuh's method | Matrakçı Nasuh (suggested: heisenbug) — A person, not an algorithm; his method is vague.
+- Schoolbook matrix multiplication (suggested: npe) — Matrix multiplication; out of scope.
+- Strassen algorithm | Strassen (suggested: npe) — Strassen matrix multiplication; explicitly out of scope.
+
+## 2026-12-07
+
+- APR (suggested: heisenbug) — Disambiguation fragment; not a clear multiplication algorithm name.
+- Cache-oblivious matrix multiplication | Cache-oblivious algorithm (suggested: race) — Matrix multiplication is out of scope.
+- Cannon's algorithm (suggested: race) — Matrix multiplication algorithm, out of scope.
+- Coppersmith-Winograd algorithm | Coppersmith (suggested: race) — Matrix multiplication, out of scope.
+- Fourier (suggested: npe) — Fragment; not a specific algorithm name.
+- KZ (suggested: heisenbug) — Ambiguous fragment; not a usable name.
+- Matrix chain multiplication (suggested: race) — Matrix chain ordering; out of scope.
+- Matrix multiplication (suggested: off-by-one) — Matrix multiplication; out of scope.
+- Matrix multiplication algorithm (suggested: off-by-one) — Matrix multiplication; out of scope.
+- Matrix multiplication algorithms (suggested: off-by-one) — Matrix multiplication; out of scope.
+- Method of Four Russians (suggested: race) — Boolean matrix multiplication method; out of scope.
+- Multiplication (suggested: off-by-one) — Generic operation name, not an algorithm.
+- Multiplication algorithm (suggested: off-by-one) — Generic term, not a named algorithm.
+- Number-theoretic (suggested: race) — Fragment of Number-theoretic transform.
+- Pan's algorithm | Pan (suggested: race) — Pan's matrix multiplication algorithm; out of scope.
+- Winograd's algorithm | Shmuel Winograd (suggested: race) — Person name or matrix multiplication; out of scope.
+- Sparse matrix–vector multiplication (suggested: race) — Matrix-vector multiplication; out of scope.
+- Strassen's algorithm | Strassen (suggested: npe) — Strassen's matrix multiplication is explicitly out.
+- Williams (suggested: heisenbug) — Surname; matrix multiplication; out of scope.
+- Winograd algorithm | Winograd (suggested: leak) — Matrix multiplication related; out of scope.
+- communication-avoiding matrix multiplication | communication-avoiding algorithm (suggested: race) — Matrix multiplication; out of scope.
+- tiled (suggested: leak) — Matrix tiling fragment; out of scope.

@@ -52,3 +52,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/linux-tracing-tool.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 6/10, second sample 1/1; flagged (stayed in the Inbox): trace_printk (It is a kernel function/macro for writing to the trace buffer, not a tool or facility kind; functions and macros never count. The doc title 'Using trace_printk' is a fragment.); kmem trace events (A generic event group (kmem subsystem of trace events), not a separately named tool; falls under trace events. Alias/instance, not a new entry.); power trace events (A subsystem group of trace events, not a separate named kind; falls under trace events. Instance, not a new entry.); ptrace (ptrace is a system call (API) used by strace/gdb, not itself a tracing tool; functions and API calls never count. Out per rules.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Perfetto trace processor, fatrace, Linux Trace Toolkit, LatencyTOP, mtrace, Kernel markers, rtla hwnoise.
+- Folded into an existing answer as an alias (9): Event Tracing -> trace events, perf ftrace -> perf, rtla timerlat -> timerlat, rtla timerlat-top -> timerlat, rtla timerlat-hist -> timerlat, rtla osnoise-hist -> osnoise, rtla osnoise -> osnoise, rtla osnoise-top -> osnoise, CoreSight perf -> CoreSight.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 8.
+- Left for you in the Inbox: 24 (24 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 4/6; flagged (stayed in the Inbox): rv-mon (Not a recognised name; runtime verification monitors are named individually (wwnr, sched), and rv is the tool; unsure it exists.); trace_printk (A kernel function/macro for writing to the trace buffer, not a tool or tracer; functions and macros never count.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): System Trace Module, ptrace, HiSilicon PCIe Tune and Trace (PTT), usbmon.
+- Folded into an existing answer as an alias (2): kmem trace events -> trace events, power trace events -> trace events.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 1.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): trace_printk (trace_printk is a kernel function/macro for writing to the trace buffer, not a tool, tracer or facility; functions and macros never count. 'Using trace_printk' is a doc page title.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): USDT.
+- Folded into an existing answer as an alias (7): ftrace function graph tracer -> function_graph, Fprobe-based Event Tracing -> fprobe, Function Tracer -> function, Hardware Latency Detector -> hwlat, Kprobe-based Event Tracing -> kprobes, Linux kernel tracepoints -> tracepoints, function graph tracer -> function_graph.
+- Rejected to design/inbox-rejected/linux-tracing-tool.md: 11.
+- Left for you in the Inbox: 34 (33 unsure, 1 titles to name, 0 clash with a tiered name).

@@ -20,12 +20,17 @@ id: bootloader · domain: hardware-security-history · status: approved
 - iPXE | gPXE | iPXE boot (auto)
 - pxeboot (auto)
 - Limine | Limine Bootloader (auto)
+- Acronis OS Selector (auto)
+- Grub2Win (auto)
 
 ## Race condition
 - ZFSBootMenu (auto)
 - GRUB4DOS (auto)
 - m1n1 (auto)
 - barebox (auto)
+- OpeniBoot (auto)
+- System Commander (auto)
+- wolfBoot (auto)
 
 ## Heisenbug
 - rEFInd (auto)
@@ -74,10 +79,12 @@ id: bootloader · domain: hardware-security-history · status: approved
 - OpenCore (auto)
 - PALO (auto)
 - shim (auto)
+- Little Kernel (auto)
 
 ## Bit Flip
 - iBoot
   note: In February 2018 source code for iBoot, the iPhone's second-stage boot loader, was posted to GitHub, and Apple filed a DMCA takedown to remove it.
 
 ## Inbox
-- Little Kernel (suggested: heisenbug)
+- LinuxBoot (suggested: heisenbug)
+- Ventoy (suggested: leak)

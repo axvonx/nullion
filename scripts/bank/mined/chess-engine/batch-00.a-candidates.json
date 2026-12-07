@@ -1,51 +1,72 @@
 {
  "chess-engine": [
   {
-   "name": "Chesmac",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Chesmac (Wikipedia Category:Chess software (article titles))"
+   "name": "Deep Blue",
+   "aliases": [
+    "Deep Blue (chess computer)",
+    "Deep Blue (chess machine)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Deep Blue (chess computer) (Wikipedia Category:Computer chess (article titles))"
   },
   {
-   "name": "Chess (Dietrich Prinz)",
+   "name": "Belle",
    "aliases": [
-    "Prinz's program",
-    "Dietrich Prinz's chess program"
+    "Belle (chess machine)"
    ],
+   "judge": "leak",
+   "evidence": "Belle (chess machine) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Deep Thought",
+   "aliases": [
+    "Deep Thought (chess computer)"
+   ],
+   "judge": "race",
+   "evidence": "Deep Thought (chess computer) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [
+    "Hydra (chess)"
+   ],
+   "judge": "leak",
+   "evidence": "Hydra (chess) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto (chess computer)"
+   ],
+   "judge": "race",
+   "evidence": "Mephisto (chess computer) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "ChipTest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChipTest (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Cray Blitz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray Blitz (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "ChessMachine",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Chess (Dietrich Prinz) (Wikipedia Category:Chess software (article titles))"
+   "evidence": "Belle (chess machine) (Wikipedia Category:Computer chess (article titles))"
   },
   {
    "name": "Sargon",
    "aliases": [
     "Sargon II",
-    "Sargon V"
-   ],
-   "judge": "race",
-   "evidence": "Sargon II (video game) (Wikipedia Category:Chess software (article titles))"
-  },
-  {
-   "name": "Chessmaster",
-   "aliases": [
-    "Chessmaster 2000",
-    "Chessmaster 3000",
-    "Chessmaster 4000",
-    "Chessmaster 5000",
-    "Chessmaster 6000",
-    "Chessmaster 7000",
-    "Chessmaster 8000",
-    "Chessmaster 9000",
-    "Chessmaster 10th Edition",
-    "Fidelity Chessmaster 2100"
+    "Sargon II (video game)"
    ],
    "judge": "leak",
-   "evidence": "Chessmaster 10th Edition (Wikipedia Category:Chess software (article titles))"
-  },
-  {
-   "name": "Video Chess",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Video Chess (Wikipedia Category:Chess software (article titles))"
+   "evidence": "Sargon II (video game) (Wikipedia Category:Chess software (article titles))"
   }
  ]
 }

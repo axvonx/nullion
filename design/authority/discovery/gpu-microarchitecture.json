@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_eponyms_of_Nvidia_GPU_microarchitectures",
+   "why": "Lists every Nvidia GPU microarchitecture codename (Curie, Tesla, Fermi, Kepler, Maxwell, Pascal, Volta, Turing, Ampere, Hopper, Ada Lovelace, Blackwell, etc.) in one table"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "why": "Lists Nvidia GPUs by generation, with microarchitecture and chip codenames (NV, G, GT, GF, GK, GM, GP, GV, TU, GA, AD, GH, GB)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "why": "Lists ATI/AMD GPUs with microarchitecture columns (Rage, R100\u2013R500, TeraScale 1\u20133, GCN 1\u20135, RDNA 1\u20134, CDNA) and chip codenames"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
+   "why": "Lists Intel GPUs by Gen generation (Gen1\u2013Gen12, Xe-LP/HP/HPC/HPG) and architecture codenames (Alchemist, Battlemage, etc.)"
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/Category:gpu_microarchitectures_by_intel",
+   "why": "WikiChip category page indexing Intel GPU microarchitectures; sibling categories cover other vendors"
+  },
+  {
+   "url": "https://cgit.freedesktop.org/wiki/dri/tree/IntelCodenames.mdwn",
+   "why": "Freedesktop DRI wiki source table that maps Intel graphics Gen numbers to platform codenames"
+  }
+ ]
+}

@@ -1,0 +1,2966 @@
+{
+ "column-encoding-scheme": {
+  "#CONF 2014": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "#CONF 2014"
+   }
+  ],
+  "/docs/llms.txt": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/docs/llms.txt"
+   }
+  ],
+  "ALTER TABLE": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALTER TABLE"
+   }
+  ],
+  "AZ64": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AZ64"
+   }
+  ],
+  "Adaptive Codec Selection": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Adaptive Codec Selection"
+   }
+  ],
+  "Aggregate Functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aggregate Functions"
+   }
+  ],
+  "Aggregate function types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aggregate function types"
+   }
+  ],
+  "Amazon Redshift": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amazon Redshift"
+   }
+  ],
+  "Amazon reviews": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amazon reviews"
+   }
+  ],
+  "Apache ORC": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache ORC"
+   }
+  ],
+  "Apache Software Foundation": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache Software Foundation"
+   },
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apache Software Foundation"
+   }
+  ],
+  "Argentina": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Argentina"
+   }
+  ],
+  "BIGINT": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BIGINT"
+   }
+  ],
+  "BIGINT/INT8": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BIGINT/INT8"
+   }
+  ],
+  "Base value": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Base value"
+   }
+  ],
+  "Beta and experimental features": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Beta and experimental features"
+   }
+  ],
+  "Binary Protocol Extensions": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary Protocol Extensions"
+   }
+  ],
+  "Binary encoding": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary encoding"
+   }
+  ],
+  "Byte dictionary": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Byte dictionary"
+   }
+  ],
+  "CHECK DATABASE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHECK DATABASE"
+   }
+  ],
+  "CHECK GRANT": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHECK GRANT"
+   }
+  ],
+  "CHECK TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHECK TABLE"
+   }
+  ],
+  "CREATE Overview": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CREATE Overview"
+   }
+  ],
+  "CREATE TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CREATE TABLE"
+   },
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CREATE TABLE"
+   }
+  ],
+  "Choosing between LZ4": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Choosing between LZ4"
+   }
+  ],
+  "ClickHouse Documentation home page": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ClickHouse Documentation home page"
+   }
+  ],
+  "Column Encodings": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Column Encodings"
+   }
+  ],
+  "Composite types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Composite types"
+   }
+  ],
+  "Contributing to Parquet-Java": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contributing to Parquet-Java"
+   }
+  ],
+  "Create documentation issue": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Create documentation issue"
+   }
+  ],
+  "DATE": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DATE"
+   }
+  ],
+  "DECIMAL": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DECIMAL"
+   }
+  ],
+  "DECIMAL/NUMERIC": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DECIMAL/NUMERIC"
+   }
+  ],
+  "DESCRIBE FILESYSTEM CACHE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIBE FILESYSTEM CACHE"
+   }
+  ],
+  "DESCRIBE TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIBE TABLE"
+   }
+  ],
+  "DIRECT": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DIRECT"
+   }
+  ],
+  "Database Developer Guide": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Database Developer Guide"
+   }
+  ],
+  "Database Engines": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Database Engines"
+   }
+  ],
+  "Date and time types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Date and time types"
+   }
+  ],
+  "Delta base": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delta base"
+   }
+  ],
+  "Detailed comparison on five tables": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Detailed comparison on five tables"
+   }
+  ],
+  "Dev Develop": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dev Develop"
+   }
+  ],
+  "Developer Guide Sub-Projects": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer Guide Sub-Projects"
+   }
+  ],
+  "Direct": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Direct"
+   }
+  ],
+  "Distributed DDL": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed DDL"
+   }
+  ],
+  "Doc Documentation": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Doc Documentation"
+   }
+  ],
+  "Document Conventions": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Document Conventions"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Documentation Overview Motivation": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation Overview Motivation"
+   }
+  ],
+  "EXECUTE AS": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXECUTE AS"
+   }
+  ],
+  "Encoding": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encoding"
+   },
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encoding"
+   }
+  ],
+  "Encoding type": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encoding type"
+   }
+  ],
+  "Encodings | Parquet Parquet Documentation": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encodings | Parquet Parquet Documentation"
+   }
+  ],
+  "Encryption Codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encryption Codecs"
+   }
+  ],
+  "Encryption Codecs AES_128_GCM_SIV": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encryption Codecs AES_128_GCM_SIV"
+   }
+  ],
+  "FIXED_LEN_BYTE_ARRAY": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FIXED_LEN_BYTE_ARRAY"
+   }
+  ],
+  "File Format Binary Protocol Extensions": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File Format Binary Protocol Extensions"
+   }
+  ],
+  "Format Settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Format Settings"
+   }
+  ],
+  "Functions Overview": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functions Overview"
+   }
+  ],
+  "General Purpose Codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General Purpose Codecs"
+   }
+  ],
+  "General Purpose Codecs NONE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General Purpose Codecs NONE"
+   }
+  ],
+  "Gitiles": [
+   {
+    "source": "https://apache.googlesource.com/orc/+/refs/tags/v1.7.5/proto/orc_proto.proto",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   }
+  ],
+  "HYPOTHETICAL INDEX": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HYPOTHETICAL INDEX"
+   }
+  ],
+  "HYPOTHETICAL PROJECTION": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HYPOTHETICAL PROJECTION"
+   }
+  ],
+  "HelloWorldFoobarABCDEF": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "“HelloWorldFoobarABCDEF”"
+   }
+  ],
+  "Hive-4123": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hive-4123"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "INFORMATION_SCHEMA": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INFORMATION_SCHEMA"
+   }
+  ],
+  "INSERT INTO": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INSERT INTO"
+   }
+  ],
+  "INTEGER": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INTEGER"
+   }
+  ],
+  "INTEGER/INT": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INTEGER/INT"
+   }
+  ],
+  "It allows readers to seek in to a stream": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "It allows readers to seek in to a stream"
+   }
+  ],
+  "It does not require padding the stream to the cipher length": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "It does not require padding the stream to the cipher length"
+   }
+  ],
+  "Join . Only supported the default compression": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Join . Only supported the default compression"
+   }
+  ],
+  "LZO": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LZO"
+   }
+  ],
+  "List of data types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of data types"
+   }
+  ],
+  "List of statements": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of statements"
+   }
+  ],
+  "Literals": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Literals"
+   }
+  ],
+  "MASKING POLICY": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MASKING POLICY"
+   }
+  ],
+  "MOSTLY16": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOSTLY16"
+   }
+  ],
+  "MOSTLY32": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOSTLY32"
+   }
+  ],
+  "MOSTLY8": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOSTLY8"
+   }
+  ],
+  "MergeTree tables settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MergeTree tables settings"
+   }
+  ],
+  "Mostly n": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mostly n"
+   }
+  ],
+  "NAMED COLLECTION": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAMED COLLECTION"
+   }
+  ],
+  "Network types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network types"
+   }
+  ],
+  "News": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News"
+   }
+  ],
+  "Nullable and optional types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nullable and optional types"
+   }
+  ],
+  "Numeric types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Numeric types"
+   }
+  ],
+  "ORC source code": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ORC source code"
+   }
+  ],
+  "Optimizing ClickHouse with Schemas and Codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Optimizing ClickHouse with Schemas and Codecs"
+   }
+  ],
+  "Original data value": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Original data value"
+   }
+  ],
+  "Original value": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Original value"
+   }
+  ],
+  "PARALLEL WITH": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PARALLEL WITH"
+   }
+  ],
+  "Presentations Spark Summit 2020": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Presentations Spark Summit 2020"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://apache.googlesource.com/orc/+/refs/tags/v1.7.5/proto/orc_proto.proto",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Protocol Buffers": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Protocol Buffers"
+   }
+  ],
+  "REPLACE TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REPLACE TABLE"
+   }
+  ],
+  "RFC 8452": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8452"
+   }
+  ],
+  "ROW POLICY": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ROW POLICY"
+   }
+  ],
+  "Raise issue": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raise issue"
+   }
+  ],
+  "Regular functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular functions"
+   }
+  ],
+  "Rel Releases": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rel Releases"
+   }
+  ],
+  "Related content": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Related content"
+   }
+  ],
+  "Repetition and definition levels": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repetition and definition levels"
+   }
+  ],
+  "ReplicatedMergeTree": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ReplicatedMergeTree"
+   }
+  ],
+  "Run": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Run"
+   }
+  ],
+  "Run Length Encoding / Bit-Packing Hybrid": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Run Length Encoding / Bit-Packing Hybrid"
+   }
+  ],
+  "Run-length": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Run-length"
+   }
+  ],
+  "SET ROLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SET ROLE"
+   }
+  ],
+  "SETTINGS PROFILE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SETTINGS PROFILE"
+   }
+  ],
+  "SMALLINT": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMALLINT"
+   }
+  ],
+  "SMALLINT/INT2": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMALLINT/INT2"
+   }
+  ],
+  "SQL Reference": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQL Reference"
+   }
+  ],
+  "SZ3 Lossy Compressor": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SZ3 Lossy Compressor"
+   }
+  ],
+  "Selecting a Codec by Data Type": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Selecting a Codec by Data Type"
+   }
+  ],
+  "Semi-structured types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Semi-structured types"
+   }
+  ],
+  "Server Settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Server Settings"
+   }
+  ],
+  "Session Settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Session Settings"
+   }
+  ],
+  "Set . Only supported the default compression": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Set . Only supported the default compression"
+   }
+  ],
+  "Short Repeat": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Short Repeat"
+   }
+  ],
+  "Signed Original": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Signed Original"
+   }
+  ],
+  "Skip to main content": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to main content"
+   }
+  ],
+  "Special Data Types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special Data Types"
+   }
+  ],
+  "Specialized Codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specialized Codecs"
+   }
+  ],
+  "Specialized Codecs Delta": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specialized Codecs Delta"
+   }
+  ],
+  "Specialized types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specialized types"
+   }
+  ],
+  "Sri Lanka": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sri Lanka"
+   }
+  ],
+  "Statements List of statements": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Statements List of statements"
+   }
+  ],
+  "String types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "String types"
+   }
+  ],
+  "Suggest edits": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Suggest edits"
+   }
+  ],
+  "TABLE CREATE TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TABLE CREATE TABLE"
+   }
+  ],
+  "TEMPORARY TABLE": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TEMPORARY TABLE"
+   }
+  ],
+  "TIMESTAMP": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TIMESTAMP"
+   }
+  ],
+  "TIMESTAMPTZ": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TIMESTAMPTZ"
+   }
+  ],
+  "Table Engines": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table Engines"
+   }
+  ],
+  "Table functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table functions"
+   }
+  ],
+  "Talk Talks": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Talk Talks"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://apache.googlesource.com/orc/+/refs/tags/v1.7.5/proto/orc_proto.proto",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "The IV does not need to be randomly generated": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The IV does not need to be randomly generated"
+   }
+  ],
+  "The encoding is finalized": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The encoding is finalized"
+   }
+  ],
+  "Unique data value": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unique data value"
+   }
+  ],
+  "United States of America": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "United States of America"
+   }
+  ],
+  "Unsigned Original": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsigned Original"
+   }
+  ],
+  "User Defined Functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Defined Functions"
+   }
+  ],
+  "Vector search with quantized codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector search with quantized codecs"
+   }
+  ],
+  "Venezuela": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Venezuela"
+   }
+  ],
+  "View a markdown version of this page": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View a markdown version of this page"
+   }
+  ],
+  "View all formats": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View all formats"
+   }
+  ],
+  "Width in Bits": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Width in Bits"
+   }
+  ],
+  "Window functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Window functions"
+   }
+  ],
+  "Working with time series data in ClickHouse": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Working with time series data in ClickHouse"
+   }
+  ],
+  "ZSTD compression algorithm": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZSTD compression algorithm"
+   }
+  ],
+  "Zstandard": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zstandard"
+   }
+  ],
+  "adaptive_codec_selection_period": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adaptive_codec_selection_period"
+   }
+  ],
+  "axislebabbleyhood": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "“axislebabbleyhood”"
+   }
+  ],
+  "blog post": [
+   {
+    "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "blog post"
+   }
+  ],
+  "bytes 0 to 2": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes 0 to 2"
+   }
+  ],
+  "bytes 3 to 4": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes 3 to 4"
+   }
+  ],
+  "bytes 5 to 7": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes 5 to 7"
+   }
+  ],
+  "bytes 8 to 15": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes 8 to 15"
+   }
+  ],
+  "clickhouse-compressor": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "clickhouse-compressor"
+   }
+  ],
+  "compression": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compression"
+   }
+  ],
+  "data compression algorithm": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data compression algorithm"
+   }
+  ],
+  "data streams unencrypted": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data streams unencrypted"
+   }
+  ],
+  "deprecated bit-packing": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deprecated bit-packing"
+   }
+  ],
+  "enable_adaptive_codec_selection": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "enable_adaptive_codec_selection"
+   }
+  ],
+  "encrypted unmasked": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encrypted unmasked"
+   }
+  ],
+  "encryption": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encryption"
+   }
+  ],
+  "encryption variant 1..N": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encryption variant 1..N"
+   }
+  ],
+  "footer": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "footer"
+   }
+  ],
+  "histogram_metric_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "histogram_metric_log"
+   }
+  ],
+  "https://en.wikipedia.org/wiki/Incremental_encoding": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://en.wikipedia.org/wiki/Incremental_encoding"
+   }
+  ],
+  "https://en.wikipedia.org/wiki/LEB128": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://en.wikipedia.org/wiki/LEB128"
+   }
+  ],
+  "https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128)": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128)"
+   }
+  ],
+  "hypothetical_indexes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hypothetical_indexes"
+   }
+  ],
+  "hypothetical_projections": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hypothetical_projections"
+   }
+  ],
+  "index streams unencrypted": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index streams unencrypted"
+   }
+  ],
+  "keeper_storage": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "keeper_storage"
+   }
+  ],
+  "mergeTreeCodecBlockCounts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mergeTreeCodecBlockCounts"
+   }
+  ],
+  "nullify": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nullify"
+   }
+  ],
+  "plain": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "plain"
+   }
+  ],
+  "postscript": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "postscript"
+   }
+  ],
+  "psLen": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "psLen"
+   }
+  ],
+  "redact": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "redact"
+   }
+  ],
+  "refs/tags/v1.7.5": [
+   {
+    "source": "https://apache.googlesource.com/orc/+/refs/tags/v1.7.5/proto/orc_proto.proto",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "refs/tags/v1.7.5"
+   }
+  ],
+  "sha256": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sha256"
+   }
+  ],
+  "stripe footer": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stripe footer"
+   }
+  ],
+  "stripe statistics": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stripe statistics"
+   }
+  ],
+  "system.aggregate_function_combinators": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.aggregate_function_combinators"
+   }
+  ],
+  "system.aggregated_zookeeper_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.aggregated_zookeeper_log"
+   }
+  ],
+  "system.asynchronous_insert_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.asynchronous_insert_log"
+   }
+  ],
+  "system.asynchronous_inserts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.asynchronous_inserts"
+   }
+  ],
+  "system.asynchronous_loader": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.asynchronous_loader"
+   }
+  ],
+  "system.asynchronous_metric_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.asynchronous_metric_log"
+   }
+  ],
+  "system.asynchronous_metrics": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.asynchronous_metrics"
+   }
+  ],
+  "system.azure_queue_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.azure_queue_log"
+   }
+  ],
+  "system.azure_queue_metadata": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.azure_queue_metadata"
+   }
+  ],
+  "system.azure_queue_metadata_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.azure_queue_metadata_cache"
+   }
+  ],
+  "system.azure_queue_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.azure_queue_settings"
+   }
+  ],
+  "system.background_schedule_pool": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.background_schedule_pool"
+   }
+  ],
+  "system.background_schedule_pool_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.background_schedule_pool_log"
+   }
+  ],
+  "system.backup_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.backup_log"
+   }
+  ],
+  "system.backups": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.backups"
+   }
+  ],
+  "system.blob_storage_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.blob_storage_log"
+   }
+  ],
+  "system.build_options": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.build_options"
+   }
+  ],
+  "system.certificates": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.certificates"
+   }
+  ],
+  "system.changelog": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.changelog"
+   }
+  ],
+  "system.clusters": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.clusters"
+   }
+  ],
+  "system.codecs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.codecs"
+   }
+  ],
+  "system.collations": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.collations"
+   }
+  ],
+  "system.columns": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.columns"
+   }
+  ],
+  "system.columns_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.columns_cache"
+   }
+  ],
+  "system.completions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.completions"
+   }
+  ],
+  "system.connections": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.connections"
+   }
+  ],
+  "system.constraints": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.constraints"
+   }
+  ],
+  "system.contributors": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.contributors"
+   }
+  ],
+  "system.crash_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.crash_log"
+   }
+  ],
+  "system.current_roles": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.current_roles"
+   }
+  ],
+  "system.dashboards": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dashboards"
+   }
+  ],
+  "system.data_skipping_index_types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.data_skipping_index_types"
+   }
+  ],
+  "system.data_skipping_indices": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.data_skipping_indices"
+   }
+  ],
+  "system.data_type_families": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.data_type_families"
+   }
+  ],
+  "system.database_engines": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.database_engines"
+   }
+  ],
+  "system.database_replicas": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.database_replicas"
+   }
+  ],
+  "system.databases": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.databases"
+   }
+  ],
+  "system.dead_letter_queue": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dead_letter_queue"
+   }
+  ],
+  "system.delta_lake_metadata_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.delta_lake_metadata_log"
+   }
+  ],
+  "system.detached_parts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.detached_parts"
+   }
+  ],
+  "system.detached_tables": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.detached_tables"
+   }
+  ],
+  "system.dictionaries": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dictionaries"
+   }
+  ],
+  "system.dictionary_layouts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dictionary_layouts"
+   }
+  ],
+  "system.dictionary_sources": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dictionary_sources"
+   }
+  ],
+  "system.dimensional_metrics": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dimensional_metrics"
+   }
+  ],
+  "system.disk_types": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.disk_types"
+   }
+  ],
+  "system.disks": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.disks"
+   }
+  ],
+  "system.distributed_ddl_queue": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.distributed_ddl_queue"
+   }
+  ],
+  "system.distribution_queue": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.distribution_queue"
+   }
+  ],
+  "system.dns_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dns_cache"
+   }
+  ],
+  "system.documentation": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.documentation"
+   }
+  ],
+  "system.dropped_tables": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dropped_tables"
+   }
+  ],
+  "system.dropped_tables_parts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.dropped_tables_parts"
+   }
+  ],
+  "system.enabled_roles": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.enabled_roles"
+   }
+  ],
+  "system.error_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.error_log"
+   }
+  ],
+  "system.errors": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.errors"
+   }
+  ],
+  "system.events": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.events"
+   }
+  ],
+  "system.fail_points": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.fail_points"
+   }
+  ],
+  "system.filesystem_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.filesystem_cache"
+   }
+  ],
+  "system.filesystem_cache_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.filesystem_cache_log"
+   }
+  ],
+  "system.filesystem_cache_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.filesystem_cache_settings"
+   }
+  ],
+  "system.filesystem_read_prefetches_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.filesystem_read_prefetches_log"
+   }
+  ],
+  "system.formats": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.formats"
+   }
+  ],
+  "system.functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.functions"
+   }
+  ],
+  "system.grants": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.grants"
+   }
+  ],
+  "system.graphite_retentions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.graphite_retentions"
+   }
+  ],
+  "system.handlers": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.handlers"
+   }
+  ],
+  "system.histogram_metrics": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.histogram_metrics"
+   }
+  ],
+  "system.iceberg_files": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.iceberg_files"
+   }
+  ],
+  "system.iceberg_history": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.iceberg_history"
+   }
+  ],
+  "system.iceberg_metadata_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.iceberg_metadata_log"
+   }
+  ],
+  "system.iceberg_metadata_log_entries": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.iceberg_metadata_log_entries"
+   }
+  ],
+  "system.instrumentation": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.instrumentation"
+   }
+  ],
+  "system.jemalloc_arena_bins": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.jemalloc_arena_bins"
+   }
+  ],
+  "system.jemalloc_bins": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.jemalloc_bins"
+   }
+  ],
+  "system.jemalloc_profile_text": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.jemalloc_profile_text"
+   }
+  ],
+  "system.jemalloc_sampled_allocations": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.jemalloc_sampled_allocations"
+   }
+  ],
+  "system.jemalloc_stats": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.jemalloc_stats"
+   }
+  ],
+  "system.kafka_consumers": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.kafka_consumers"
+   }
+  ],
+  "system.keeper_changelogs": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.keeper_changelogs"
+   }
+  ],
+  "system.keeper_cluster": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.keeper_cluster"
+   }
+  ],
+  "system.keeper_snapshots": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.keeper_snapshots"
+   }
+  ],
+  "system.keywords": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.keywords"
+   }
+  ],
+  "system.licenses": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.licenses"
+   }
+  ],
+  "system.macros": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.macros"
+   }
+  ],
+  "system.masking_policies": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.masking_policies"
+   }
+  ],
+  "system.merge_tree_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.merge_tree_settings"
+   }
+  ],
+  "system.merges": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.merges"
+   }
+  ],
+  "system.metric_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.metric_log"
+   }
+  ],
+  "system.metrics": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.metrics"
+   }
+  ],
+  "system.moves": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.moves"
+   }
+  ],
+  "system.mutations": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.mutations"
+   }
+  ],
+  "system.named_collections": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.named_collections"
+   }
+  ],
+  "system.numbers": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.numbers"
+   }
+  ],
+  "system.numbers_mt": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.numbers_mt"
+   }
+  ],
+  "system.one": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.one"
+   }
+  ],
+  "system.opentelemetry_span_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.opentelemetry_span_log"
+   }
+  ],
+  "system.part_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.part_log"
+   }
+  ],
+  "system.part_moves_between_shards": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.part_moves_between_shards"
+   }
+  ],
+  "system.parts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.parts"
+   }
+  ],
+  "system.parts_columns": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.parts_columns"
+   }
+  ],
+  "system.predicate_statistics_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.predicate_statistics_log"
+   }
+  ],
+  "system.primes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.primes"
+   }
+  ],
+  "system.privileges": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.privileges"
+   }
+  ],
+  "system.processes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.processes"
+   }
+  ],
+  "system.processors_profile_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.processors_profile_log"
+   }
+  ],
+  "system.projection_parts": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.projection_parts"
+   }
+  ],
+  "system.projection_parts_columns": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.projection_parts_columns"
+   }
+  ],
+  "system.projections": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.projections"
+   }
+  ],
+  "system.query_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_cache"
+   }
+  ],
+  "system.query_condition_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_condition_cache"
+   }
+  ],
+  "system.query_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_log"
+   }
+  ],
+  "system.query_metric_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_metric_log"
+   }
+  ],
+  "system.query_thread_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_thread_log"
+   }
+  ],
+  "system.query_views_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.query_views_log"
+   }
+  ],
+  "system.quota_limits": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.quota_limits"
+   }
+  ],
+  "system.quota_usage": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.quota_usage"
+   }
+  ],
+  "system.quotas": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.quotas"
+   }
+  ],
+  "system.quotas_usage": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.quotas_usage"
+   }
+  ],
+  "system.remote_data_paths": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.remote_data_paths"
+   }
+  ],
+  "system.replicas": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.replicas"
+   }
+  ],
+  "system.replicated_fetches": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.replicated_fetches"
+   }
+  ],
+  "system.replicated_merge_tree_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.replicated_merge_tree_settings"
+   }
+  ],
+  "system.replication_queue": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.replication_queue"
+   }
+  ],
+  "system.resources": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.resources"
+   }
+  ],
+  "system.rocksdb": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.rocksdb"
+   }
+  ],
+  "system.role_grants": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.role_grants"
+   }
+  ],
+  "system.roles": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.roles"
+   }
+  ],
+  "system.row_policies": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.row_policies"
+   }
+  ],
+  "system.s3_queue_metadata": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.s3_queue_metadata"
+   }
+  ],
+  "system.s3_queue_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.s3_queue_settings"
+   }
+  ],
+  "system.s3queue_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.s3queue_log"
+   }
+  ],
+  "system.s3queue_metadata_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.s3queue_metadata_cache"
+   }
+  ],
+  "system.scheduler": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.scheduler"
+   }
+  ],
+  "system.schema_inference_cache": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.schema_inference_cache"
+   }
+  ],
+  "system.server_settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.server_settings"
+   }
+  ],
+  "system.session_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.session_log"
+   }
+  ],
+  "system.session_query_ids": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.session_query_ids"
+   }
+  ],
+  "system.settings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.settings"
+   }
+  ],
+  "system.settings_changes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.settings_changes"
+   }
+  ],
+  "system.settings_profile_elements": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.settings_profile_elements"
+   }
+  ],
+  "system.settings_profiles": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.settings_profiles"
+   }
+  ],
+  "system.stack_trace": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.stack_trace"
+   }
+  ],
+  "system.statements": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.statements"
+   }
+  ],
+  "system.stemmers": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.stemmers"
+   }
+  ],
+  "system.storage_policies": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.storage_policies"
+   }
+  ],
+  "system.symbols": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.symbols"
+   }
+  ],
+  "system.table_engines": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.table_engines"
+   }
+  ],
+  "system.table_functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.table_functions"
+   }
+  ],
+  "system.tables": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.tables"
+   }
+  ],
+  "system.text_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.text_log"
+   }
+  ],
+  "system.time_zones": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.time_zones"
+   }
+  ],
+  "system.tokenizers": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.tokenizers"
+   }
+  ],
+  "system.trace_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.trace_log"
+   }
+  ],
+  "system.transactions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.transactions"
+   }
+  ],
+  "system.transactions_info_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.transactions_info_log"
+   }
+  ],
+  "system.unicode": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.unicode"
+   }
+  ],
+  "system.user_defined_functions": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.user_defined_functions"
+   }
+  ],
+  "system.user_directories": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.user_directories"
+   }
+  ],
+  "system.user_processes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.user_processes"
+   }
+  ],
+  "system.users": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.users"
+   }
+  ],
+  "system.view_refreshes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.view_refreshes"
+   }
+  ],
+  "system.warnings": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.warnings"
+   }
+  ],
+  "system.workloads": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.workloads"
+   }
+  ],
+  "system.zeros": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zeros"
+   }
+  ],
+  "system.zeros_mt": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zeros_mt"
+   }
+  ],
+  "system.zookeeper": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper"
+   }
+  ],
+  "system.zookeeper_connection": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper_connection"
+   }
+  ],
+  "system.zookeeper_connection_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper_connection_log"
+   }
+  ],
+  "system.zookeeper_info": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper_info"
+   }
+  ],
+  "system.zookeeper_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper_log"
+   }
+  ],
+  "system.zookeeper_watches": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system.zookeeper_watches"
+   }
+  ],
+  "the bitwidth of each miniblock is stored as a byte": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the bitwidth of each miniblock is stored as a byte"
+   }
+  ],
+  "the first value is stored as a zigzag ULEB128 int": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the first value is stored as a zigzag ULEB128 int"
+   }
+  ],
+  "the total value count is stored as a ULEB128 int": [
+   {
+    "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the total value count is stored as a ULEB128 int"
+   }
+  ],
+  "unencrypted masked": [
+   {
+    "source": "https://orc.apache.org/specification/ORCv1",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unencrypted masked"
+   }
+  ],
+  "user_query_log": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user_query_log"
+   }
+  ],
+  "vector_search_use_quantized_codes": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector_search_use_quantized_codes"
+   }
+  ],
+  "zxc compression algorithm": [
+   {
+    "source": "https://clickhouse.com/docs/reference/statements/create/table/codec",
+    "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "zxc compression algorithm"
+   }
+  ]
+ }
+}

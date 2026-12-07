@@ -66,3 +66,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): CRC-32K, CityHash128, CityHash32, CityHash64, CityHashCrc128, FarmHash128, FarmHash32, FarmHash64, HighwayHash64, Jenkins One-at-a-Time, Lookup2, Marvin32, MurmurHash2A, MurmurHash3_x86_32, MurmurHash3_x86_128, MurmurHash3_x64_128, OSDB hash, MetroHash64_1, MetroHash64_2, MetroHash128, MetroHash128_1, MetroHash128_2, MetroHash64, multiply-shift, xxHash32, xxHash64, XXH128, Crap8, GoodOAAT.
+- Folded into an existing answer as an alias (1): FNV1a_YT -> FNV-1a.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 40.
+- Left for you in the Inbox: 17 (7 unsure, 10 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): MUM/mir, JSHash.
+- Folded into an existing answer as an alias (8): FNV-64 -> FNV-1a, MurmurHash2_160 -> MurmurHash, PMurHash32 -> MurmurHash, JenkinsOOAT_perl -> Jenkins One-at-a-Time, MetroHash128CRC_1 -> MetroHash, MetroHash128CRC_2 -> MetroHash, MetroHash64CRC_1 -> MetroHash, MetroHash64CRC_2 -> MetroHash.
+- Rejected to design/inbox-rejected/non-cryptographic-hash-function.md: 10.
+- Left for you in the Inbox: 21 (11 unsure, 10 titles to name, 0 clash with a tiered name).

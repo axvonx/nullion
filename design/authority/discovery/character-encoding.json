@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+   "why": "IANA's official registry of character sets: every registered charset name (UTF-8, US-ASCII, ISO-8859-1, Shift_JIS, windows-1252, IBM EBCDIC variants and more) with its aliases and MIBenum numbers"
+  },
+  {
+   "url": "https://encoding.spec.whatwg.org/",
+   "why": "WHATWG Encoding Standard: the full table of web encodings with their labels (UTF-8, legacy single-byte encodings, GBK, gb18030, Big5, EUC-JP, ISO-2022-JP, Shift_JIS, EUC-KR, UTF-16BE/LE and others)"
+  },
+  {
+   "url": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+   "why": "Python's table of standard codecs: about 100 encodings, including cp037/cp500 EBCDIC, the cp4xx/cp8xx/cp125x pages, ISO-8859 parts, KOI8, Mac encodings, CJK encodings and UTFs, each with its aliases"
+  },
+  {
+   "url": "https://www.aivosto.com/articles/charsets-codepages.html",
+   "why": "Long list of code pages and character sets by IBM CCSID number, with matching Microsoft code page numbers and names"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Code_page",
+   "why": "Wikipedia's Code page article, which has long tables of IBM, Microsoft (Windows/OEM), Mac, HP, DEC and other vendor code pages with their numbers and names"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Character_sets",
+   "why": "Wikipedia category with one article per character set or encoding, plus subcategories for DOS, EBCDIC, ISO/IEC 8859 and Windows code pages"
+  }
+ ]
+}

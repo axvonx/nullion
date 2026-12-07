@@ -1,0 +1,211 @@
+# Missed-guess triage: chatbot.md (2026-12-07)
+
+## chatbot · Name a chatbot or AI assistant
+
+- GLM (×1): **in the Inbox only: still rejected in play until promoted**
+- M (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.1016/j.procs.2014.05.353 (×1): not an answer: A DOI, not a chatbot or assistant.
+- 24x7 (×1): not an answer: A generic phrase meaning around the clock, not an assistant.
+- 4chan (×1): not an answer: An imageboard website, not a chatbot.
+- 8chan (×1): not an answer: An imageboard website, not a chatbot.
+- Alexaphone (×1): **to the Inbox** (judge unsure) as Alexaphone (race): Not recognised as a named voice assistant; may be a variant of Amazon Alexa or an obscure product.
+- Applications of artificial intelligence (×1): not an answer: A general topic, not a named instance.
+- Artificial conversational entity (×1): not an answer: A generic term for chatbots, not a named instance.
+- Artificial human companion (×1): not an answer: A generic descriptive phrase, not a named instance.
+- Artificial intelligence in government (×1): not an answer: A general topic, not a named instance.
+- Automatic identification and data capture (×1): not an answer: The expansion of AIDC, a data-collection technology, not an assistant.
+- Automatic image annotation (×1): not an answer: A computer vision technique, not an assistant.
+- Best AI Chatbots 2026 (×1): not an answer: A listicle title or page text, not a chatbot name.
+- CALO (×1): **to the Inbox** as CALO (race): SRI's DARPA-funded Cognitive Assistant that Learns and Organizes, the project that led to Siri.
+- Carnegie Mellon University (×1): not an answer: A university, not a chatbot.
+- Compound-term processing (×1): not an answer: An NLP technique, not an assistant.
+- Computational linguistics (×1): not an answer: A research field, not a named instance.
+- Computer facial animation (×1): not an answer: A graphics technique, not an assistant.
+- Computer-assisted (×1): not an answer: An incomplete generic adjective, not a named instance.
+- Computer-assisted reviewing (×1): not an answer: A document-review process, not an assistant.
+- Deep linguistic processing (×1): not an answer: An NLP approach, not an assistant.
+- Demo video (×1): not an answer: A generic media term, not a chatbot.
+- Distributional semantics (×1): not an answer: A linguistic theory, not a named instance.
+- Distributional semantics models (×1): not an answer: A class of models, not a named assistant.
+- Explicit semantic analysis (×1): not an answer: A text-representation technique, not an assistant.
+- Fictional virtual assistants (×1): not an answer: A category heading, not a named instance.
+- Free and open-source hardware (×1): not an answer: A concept about hardware licensing, not a chatbot or assistant.
+- Friendly artificial intelligence (×1): not an answer: A generic concept of AI safety, not a named chatbot or assistant.
+- GLM 5.2 (×1): **to the Inbox** (judge unsure) as GLM 5.2 (race): Possibly a Zhipu GLM model version tied to a chatbot product, but I cannot confirm this specific version.
+- Generative pre-trained transformer (×1): **to the Inbox** (judge unsure) as Generative pre-trained transformer (npe): This is the expansion of the GPT model-family name, which may count only as an alias of ChatGPT, so a reviewer should decide.
+- Google Assistant Beats Alexa (×1): not an answer: A joke or headline phrase, not a named assistant.
+- History of artificial intelligence (×1): not an answer: An article title about the field, not a chatbot.
+- Hybrid intelligent system (×1): not an answer: A generic category of AI system, not a named instance.
+- Intelligent personal assistant (×1): not an answer: A generic category name, not a specific named assistant.
+- Intelligent software assistants (×1): not an answer: A generic category, not a named instance.
+- Interactions Corporation (×1): not an answer: A company name rather than a named chatbot or assistant product.
+- J.A.R.V.I.S (×1): **to the Inbox** as JARVIS (npe): Known as the Iron Man AI and also as Microsoft's open-source JARVIS LLM agent project, which is a named instance.
+- JIBO (×1): **to the Inbox** as Jibo (leak): A real social robot with a conversational voice assistant, released in 2017.
+- Kolibri Has Landed (×1): not an answer: Reads as a title or joke phrase, not a named assistant.
+- Künstlicher Intelligenz (×1): not an answer: German for artificial intelligence, not a named instance.
+- Language model benchmark (×1): not an answer: A category of evaluation, not a chatbot.
+- Latent Dirichlet allocation (×1): not an answer: A topic-modelling technique, not a chatbot.
+- Latent semantic analysis (×1): not an answer: A text-analysis technique, not a chatbot.
+- Linguistic Linked Open Data (×1): not an answer: A linguistic data initiative, not a chatbot.
+- MAD-SLIP (×1): not an answer: A list-processing programming language, not a chatbot.
+- Machine-readable dictionary (×1): not an answer: A lexicographic resource type, not a chatbot.
+- Mensch und Maschine (×1): not an answer: German for 'Man and Machine', a generic phrase or conference name, not an assistant.
+- Multi-document summarization (×1): not an answer: An NLP task, not a chatbot.
+- Multimodal sentiment analysis (×1): not an answer: An NLP task, not a chatbot.
+- Named-entity recognition (×1): not an answer: An NLP task, not a chatbot.
+- Natural Language Toolkit (×1): not an answer: A Python NLP library, not a chatbot or assistant.
+- Natural language generation (×1): not an answer: A field of study, not a chatbot or assistant.
+- Natural language processing (×1): not an answer: A field of study, not a chatbot or assistant.
+- Natural language understanding (×1): not an answer: A field of study, not a chatbot or assistant.
+- Natural language user interface (×1): not an answer: A design concept, not a named assistant.
+- NaturallySpeaking (×1): not an answer: Dragon NaturallySpeaking is dictation software, not a chatbot or conversational assistant.
+- Naver Corporation (×1): not an answer: A company, not a chatbot or assistant product.
+- Optical character recognition (×1): not an answer: A technique, not a chatbot or assistant.
+- Perplexity / PPL Sonar (×1): the model's name 'Perplexity' is already in the bank: Perplexity is a conversational AI answer engine; PPL Sonar is one of its underlying model names, so it counts as an alias.
+- Personal digital assistant (×1): not an answer: A device category, not a named instance.
+- Pronunciation assessment (×1): not an answer: A speech feature, not a chatbot or assistant.
+- Quelltext bearbeiten (×1): not an answer: German interface text ("Edit source"), not a chatbot.
+- Quiddity (×1): not an answer: An English word meaning essence, not a chatbot.
+- SGT STAR (×1): **to the Inbox** as Sergeant STAR (race): Sergeant STAR was the U.S. Army's virtual recruiting chatbot on its website.
+- SILVIA (×1): **to the Inbox** (judge unsure) as SILVIA (heisenbug): I do not recognise this as a chatbot or assistant.
+- Samsung Electronics (×1): not an answer: A company, not a chatbot or assistant product.
+- Simple Knowledge Organization System (×1): not an answer: A W3C data standard (SKOS), not a chatbot.
+- Source-available (×1): not an answer: A software licensing category, not a chatbot.
+- The Digital Village (×1): **to the Inbox** (judge unsure) as The Digital Village (heisenbug): I do not recognise this name as a chatbot or assistant.
+- The second result of this study is that: (×1): not an answer: Page text, not a named product.
+- Thinking Machines Lab (×1): not an answer: An AI research company, not a chatbot or assistant.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a named product.
+- United States Department of Defense (×1): not an answer: A government department, not a chatbot.
+- University of California (×1): not an answer: A university system, not a chatbot.
+- Use Siri on all your Apple devices (×1): not an answer: Page text mentioning Siri, not a named entry.
+- Virtual assistant privacy (×1): not an answer: A privacy topic, not a named assistant.
+- Virtual assistant privacy § Amazon Alexa (×1): not an answer: Section heading from a page about privacy, not a chatbot or assistant name.
+- Virtual assistant privacy § Apple Siri (×1): not an answer: Section heading from a page about privacy, not a chatbot or assistant name.
+- Virtual assistant privacy § Google Assistant (×1): not an answer: Section heading from a page about privacy, not a chatbot or assistant name.
+- Virtual assistant privacy § Microsoft Cortana (×1): not an answer: Section heading from a page about privacy, not a chatbot or assistant name.
+- Virtuālie asistenti</span>"}]]}'> Latvia (×1): not an answer: Leftover HTML and page text fragment, not a named assistant.
+- Vision–language–action model (×1): not an answer: A general model category, not a named chatbot or assistant.
+- Visual-linguistic (×1): not an answer: An adjective describing a research area, not a named instance.
+- Weak artificial intelligence (×1): not an answer: A concept term, not a named chatbot or assistant.
+- What is Amazon Q Business? (×1): **to the Inbox** as Amazon Q Business (race): Question wording around Amazon's real enterprise AI assistant product.
+- Word-sense disambiguation (×1): not an answer: An NLP task, not a chatbot or assistant.
+- Yahooist Teil der Yahoo Markenfamilie (×1): not an answer: German page text about the Yahoo brand family, not an assistant.
+- adversarial (×1): not an answer: An adjective, not a named chatbot or assistant.
+- ambient intelligence (×1): not an answer: A general computing concept, not a named assistant.
+- artificial intelligence (×1): not an answer: A broad field, not a named chatbot or assistant.
+- audiobooks (×1): not an answer: Unrelated to chatbots or assistants.
+- automotive (×1): not an answer: An adjective for vehicles, not an assistant.
+- avatar (×1): not an answer: A generic term for a digital representation, not a named assistant.
+- call centre (×1): not an answer: A generic business term, not a named assistant.
+- category (×1): not an answer: A generic word, not a named assistant.
+- chatbot (×1): not an answer: The generic category word, not a named instance.
+- chatbots (×1): not an answer: The generic category word in plural, not a named instance.
+- citation needed (×1): not an answer: Wikipedia maintenance template text, not an assistant.
+- command line (×1): not an answer: A computing interface type, not a chatbot or assistant.
+- communication channel (×1): not an answer: A generic term, not a named assistant.
+- conversation (×1): not an answer: A generic word, not a named chatbot or assistant.
+- conversational interfaces (×1): not an answer: A generic category of technology, not a named chatbot or assistant.
+- d:Q15897235 (×1): **to the Inbox** (judge unsure) as d:Q15897235 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q25025241 (×1): **to the Inbox** (judge unsure) as d:Q25025241 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q26884850 (×1): **to the Inbox** (judge unsure) as d:Q26884850 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q28022144 (×1): **to the Inbox** (judge unsure) as d:Q28022144 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q28518308 (×1): **to the Inbox** (judge unsure) as d:Q28518308 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q29377049 (×1): **to the Inbox** (judge unsure) as d:Q29377049 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- d:Q582159 (×1): **to the Inbox** (judge unsure) as d:Q582159 (heisenbug): A raw Wikidata ID that I cannot resolve to a name, so it needs review.
+- doi (×1): not an answer: Digital Object Identifier, unrelated to chatbots.
+- e-commerce (×1): not an answer: A business model, unrelated to chatbots.
+- e-mail (×1): not an answer: A messaging technology, not a chatbot.
+- echo chambers (×1): not an answer: A social phenomenon, not a chatbot.
+- embodied agent (×1): not an answer: A generic category, not a named instance.
+- factoids (×1): not an answer: A generic term for short facts, not a chatbot.
+- fake news (×1): not an answer: A media concept, not a chatbot.
+- filter bubble (×1): not an answer: A social concept, not a chatbot.
+- gender roles (×1): not an answer: A social concept, not a chatbot.
+- generate (×1): not an answer: A generic verb, not a chatbot.
+- generative pre-trained transformers (×1): not an answer: The expansion of GPT, an architecture description rather than a named product.
+- https://docs.snips.ai/ (×1): **to the Inbox** as Snips (race): The docs link for Snips, a real voice assistant platform later acquired by Sonos.
+- https://github.com/MycroftAI (×1): the model's name 'Mycroft' is already in the bank: The GitHub organisation for Mycroft, an open-source voice assistant.
+- https://github.com/NeonGeckoCom (×1): **to the Inbox** as Neon (race): The GitHub organisation behind Neon AI, a real personal voice assistant.
+- https://github.com/NeonGeckoCom/skill-wikipedia (×1): not an answer: A skill plugin for Neon, not a standalone named assistant.
+- https://github.com/OpenVoiceOS (×1): **to the Inbox** as OpenVoiceOS (heisenbug): The GitHub organisation for OpenVoiceOS, an open-source voice assistant platform.
+- https://github.com/OpenVoiceOS/skill-ovos-wikipedia (×1): not an answer: A skill plugin for OpenVoiceOS, not a standalone named assistant.
+- https://github.com/SEPIA-Framework (×1): **to the Inbox** as SEPIA (race): SEPIA is an open-source voice assistant framework with its own codebase.
+- https://github.com/SEPIA-Framework/sepia-assist-server (×1): the model's name 'SEPIA' is **in the Inbox only: still rejected in play**: This is the server component of the SEPIA voice assistant, so it counts as an alias of the product.
+- https://github.com/SEPIA-Framework/sepia-docs (×1): not an answer: A documentation repository, not an assistant.
+- https://github.com/TREE-Ind/Wiktionary-Skill (×1): **to the Inbox** (judge unsure) as https://github.com/TREE-Ind/Wiktionary-Skill (race): I don't recognise this repository; it appears to be a skill, not a standalone assistant.
+- https://github.com/Ultchad/snips-skill-wikipedia (×1): not an answer: A Wikipedia skill for the Snips assistant, not an assistant itself.
+- https://github.com/danielwine/wikiquote-skill (×1): not an answer: A Wikiquote skill, not an assistant itself.
+- https://github.com/iamjake648/jasper-wiki (×1): not an answer: A wiki skill for Jasper, not an assistant itself.
+- https://github.com/jasperproject (×1): **to the Inbox** as Jasper (leak): Jasper Project is an open-source voice assistant.
+- https://github.com/kalliope-project (×1): **to the Inbox** as Kalliope (race): Kalliope is an open-source voice assistant framework.
+- https://github.com/mycroftai/skill-wiki (×1): not an answer: A Wikipedia skill for Mycroft, not an assistant itself.
+- https://github.com/petergtz/alexa-wikipedia (×1): not an answer: An Alexa skill, not an assistant itself.
+- https://github.com/rhasspy (×1): **to the Inbox** as Rhasspy (race): Rhasspy is an open-source offline voice assistant toolkit.
+- https://github.com/slapbot/stephanie-va (×1): **to the Inbox** as Stephanie (heisenbug): Stephanie is an open-source Python voice assistant project.
+- https://ip-team3.intia.de/skills/skill-wiki.html (×1): not an answer: A skill documentation page, not an assistant.
+- https://sepia-framework.github.io/ (×1): the model's name 'SEPIA' is **in the Inbox only: still rejected in play**: This is the project website for the SEPIA voice assistant, an alias of the product.
+- https://slapbot.github.io/documentation/usage/#wikipedia (×1): not an answer: A usage documentation page, not an assistant.
+- image processing (×1): not an answer: A field of computing, not an assistant.
+- instant messaging (×1): not an answer: A communication category, not a named assistant.
+- interactive voice response (×1): not an answer: A telephony technology category, not a named assistant.
+- labelled data (×1): not an answer: A machine learning concept, not an assistant.
+- large (×1): not an answer: A bare adjective, not an assistant.
+- large language models (×1): not an answer: A model category, not a named assistant.
+- lisp-like representation (×1): not an answer: A data format concept, not an assistant.
+- live chat (×1): not an answer: A communication category, not a named assistant.
+- llama.cpp (×1): not an answer: An inference library for running models, not a chatbot or assistant.
+- machine learning (×1): not an answer: A field of study, not a named chatbot or assistant.
+- man-machine communication (×1): not an answer: A general concept, not a named chatbot or assistant.
+- metaverse (×1): not an answer: A broad concept for virtual shared spaces, not a chatbot.
+- micro working (×1): not an answer: A labour practice (microwork), not a chatbot.
+- microwork (×1): not an answer: A labour practice of small online tasks, not a chatbot.
+- minimum wage (×1): not an answer: An economic term, not a chatbot.
+- mobile operating system (×1): not an answer: A generic category of software, not a chatbot.
+- n -gram (×1): not an answer: A language-modelling technique, not a named chatbot.
+- natural language (×1): not an answer: A general linguistic concept, not a chatbot.
+- natural language processing (×1): not an answer: A research field, not a named chatbot.
+- natural language understanding (×1): not an answer: A research subfield, not a named chatbot.
+- natural-language programming (×1): not an answer: A programming paradigm concept, not a named chatbot.
+- neural networks (×1): not an answer: A model class in machine learning, not a chatbot.
+- newsgroups (×1): not an answer: Usenet discussion forums, not a chatbot.
+- non-primary source needed (×1): not an answer: Wikipedia citation maintenance text, not a chatbot.
+- online (×1): not an answer: A generic adjective, not a chatbot.
+- online chat (×1): not an answer: A generic communication mode, not a named chatbot.
+- pattern matching (×1): not an answer: A general technique, not a named chatbot.
+- personal assistant (×1): not an answer: A generic category, not a named instance.
+- phab:T231641 (×1): not an answer: A Phabricator task identifier, not a chatbot.
+- phonemes (×1): not an answer: Units of speech sound, not a chatbot.
+- prose (×1): not an answer: A writing style, not a chatbot.
+- remote control (×1): not an answer: A device category, not a chatbot.
+- retail (×1): not an answer: A business sector, not a chatbot.
+- semantic (×1): not an answer: An adjective, not a named chatbot.
+- sick pay (×1): not an answer: A employment benefit, not a chatbot or assistant.
+- small (×1): not an answer: An adjective, not a named chatbot or assistant.
+- smart speaker (×1): not an answer: A device category, not a named assistant.
+- smartphone (×1): not an answer: A device category, not a named assistant.
+- social media (×1): not an answer: A category of online services, not an assistant.
+- social networks (×1): not an answer: A category of online services, not an assistant.
+- sociologist (×1): not an answer: A profession, not a chatbot or assistant.
+- software (×1): not an answer: A generic term, not a named assistant.
+- software agent (×1): not an answer: A general concept, not a named chatbot or assistant.
+- software development kit (×1): not an answer: A developer tool category, not an assistant.
+- spin-off (×1): not an answer: A media term, not a chatbot or assistant.
+- syntactic (×1): not an answer: An adjective, not a named chatbot or assistant.
+- telemarketers (×1): not an answer: A job category, not a chatbot or assistant.
+- variety of privacy concerns (×1): not an answer: A phrase, not a named assistant.
+- virtual assistant (×1): not an answer: A generic category, not a named assistant.
+- w:en:Amazon Alexa (×1): the model's name 'Amazon Alexa' is already in the bank: Amazon's voice assistant, a named voice assistant product.
+- w:en:Bixby (×1): the model's name 'Bixby' is already in the bank: Samsung's voice assistant, a named voice assistant product.
+- w:en:Cortana (×1): the model's name 'Cortana' is already in the bank: Microsoft's voice assistant, a named assistant product.
+- w:en:Google Assistant (×1): the model's name 'Google Assistant' is already in the bank: Google's voice assistant, a named assistant product.
+- w:en:Mycroft (×1): the model's name 'Mycroft' is already in the bank: An open-source voice assistant, a named assistant product.
+- w:en:Siri (×1): the model's name 'Siri' is already in the bank: Apple's voice assistant, a named assistant product.
+- w:en:Smart speaker (×1): not an answer: A device category, not a named assistant.
+- washingtonpost.com (×1): not an answer: A website, not a chatbot or assistant.
+- wearable technology (×1): not an answer: A device category, not an assistant.
+- web (×1): not an answer: A general term, not a named assistant.
+- web app (×1): not an answer: A generic category of software, not a named chatbot or assistant.
+- wikitech:Analytics/Alexa (×1): not an answer: A Wikitech documentation page about Alexa web-traffic ranking data, not a conversational agent or voice assistant.
+- words per minute (×1): not an answer: A typing-speed unit, not a chatbot or assistant.
+- ↑ LMArena Bewerten (×1): not an answer: Interface text from the LMArena page (German for 'rate'), not a named assistant.
+- ↑ LMArena Rangliste (×1): not an answer: Interface text from the LMArena page (German for 'leaderboard'), not a named assistant.

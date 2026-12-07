@@ -1,0 +1,448 @@
+# Missed-guess triage: unix-signal.md (2026-12-06)
+
+## unix-signal · Name a Unix signal
+
+- APR (×1): not an answer: APR is the Apache Portable Runtime library, not a Unix signal.
+- APR::OS (×1): not an answer: APR::OS is a Perl binding module for the Apache Portable Runtime, not a Unix signal.
+- APR::URI (×1): not an answer: APR::URI is a Perl binding module for the Apache Portable Runtime, not a Unix signal.
+- APR::UUID (×1): not an answer: APR::UUID is a Perl binding module for the Apache Portable Runtime, not a Unix signal.
+- B (×1): not an answer: B is a Perl compiler backend module, not a Unix signal.
+- CGI (×1): not an answer: CGI is the Common Gateway Interface, a web protocol and Perl module, not a Unix signal.
+- CORE (×1): not an answer: CORE appears as a disposition term in signal(7) tables, not as a signal name.
+- CPAN (×1): not an answer: CPAN is the Comprehensive Perl Archive Network, not a Unix signal.
+- CURLINFO_SCHEME (×1): not an answer: CURLINFO_SCHEME is a libcurl info constant, not a Unix signal.
+- CURLOPT_ALTSVC (×1): not an answer: CURLOPT_ALTSVC is a libcurl option, not a Unix signal.
+- CURLOPT_APPEND (×1): not an answer: CURLOPT_APPEND is a libcurl option, not a Unix signal.
+- CURLOPT_CAINFO (×1): not an answer: CURLOPT_CAINFO is a libcurl option, not a Unix signal.
+- CURLOPT_CAPATH (×1): not an answer: CURLOPT_CAPATH is a libcurl option, not a Unix signal.
+- CURLOPT_COOKIE (×1): not an answer: CURLOPT_COOKIE is a libcurl option, not a Unix signal.
+- CURLOPT_CRLF (×1): not an answer: CURLOPT_CRLF is a libcurl option, not a Unix signal.
+- CURLOPT_CRLFILE (×1): not an answer: CURLOPT_CRLFILE is a libcurl option, not a Unix signal.
+- CURLOPT_CURLU (×1): not an answer: CURLOPT_CURLU is a libcurl option, not a Unix signal.
+- CURLOPT_DOH_URL (×1): not an answer: CURLOPT_DOH_URL is a libcurl option, not a Unix signal.
+- CURLOPT_FTPPORT (×1): not an answer: CURLOPT_FTPPORT is a libcurl option, not a Unix signal.
+- CURLOPT_HEADER (×1): not an answer: CURLOPT_HEADER is a libcurl option, not a Unix signal.
+- CURLOPT_HSTS (×1): not an answer: CURLOPT_HSTS is a libcurl option, not a Unix signal.
+- CURLOPT_HTTPGET (×1): not an answer: CURLOPT_HTTPGET is a libcurl option, not a Unix signal.
+- CURLOPT_NETRC (×1): not an answer: CURLOPT_NETRC is a libcurl option, not a Unix signal.
+- CURLOPT_NOBODY (×1): not an answer: CURLOPT_NOBODY is a libcurl option, not a Unix signal.
+- CURLOPT_NOPROXY (×1): not an answer: CURLOPT_NOPROXY is a libcurl option, not a Unix signal.
+- CURLOPT_PORT (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_POST (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_PRIVATE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_PROXY (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_PUT (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_QUOTE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_RANGE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_REFERER (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_RESOLVE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_SASL_IR (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_SHARE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_SSLCERT (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_SSLKEY (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_STDERR (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_TIMEOUT (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_UPLOAD (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_URL (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_USERPWD (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_USE_SSL (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLOPT_VERBOSE (×1): not an answer: It is a libcurl option constant, not a signal in signal.h or signal(7).
+- CURLSHOPT_SHARE (×1): not an answer: It is a libcurl share-handle option constant, not a signal in signal.h or signal(7).
+- CX (×1): not an answer: It is not a signal name in signal.h or signal(7).
+- DB (×1): not an answer: It is not a signal name in signal.h or signal(7).
+- DBD::DBM (×1): not an answer: It is a Perl DBI driver module, not a signal.
+- DBI (×1): not an answer: It is a Perl database interface module, not a signal.
+- DBI::DBD (×1): not an answer: A Perl database driver module, not a signal.
+- DBI::W32ODBC (×1): not an answer: A Perl database driver module, not a signal.
+- IO (×1): not an answer: A bare fragment of SIGIO, or a Perl module name, not a signal name itself.
+- JSON::PP (×1): not an answer: A Perl module, not a signal.
+- NEXT (×1): not an answer: Not a signal in signal.h or signal(7).
+- O (×1): not an answer: Not a signal name.
+- POSIX (×1): not an answer: A standard or Perl module, not a signal.
+- RTS (×1): not an answer: A serial-line control signal, not a Unix signal.
+- SNMP (×1): not an answer: A network management protocol, not a signal.
+- UNIVERSAL (×1): not an answer: A Perl base package, not a signal.
+- XBD (×1): not an answer: A POSIX specification volume, not a signal.
+- XCU (×1): not an answer: A POSIX specification volume, not a signal.
+- XML::SAX (×1): not an answer: A Perl XML module, not a signal.
+- XRAT (×1): not an answer: Not a signal name.
+- XSH (×1): not an answer: A POSIX specification volume, not a signal.
+- XSI (×1): not an answer: A POSIX conformance option, not a signal.
+- _exit (×1): not an answer: A system call function, not a signal.
+- aa_edit (×1): not an answer: Not a signal name.
+- aa_help (×1): not an answer: Not a signal name.
+- aa_init (×1): not an answer: Not a signal name.
+- aa_puts (×1): not an answer: Not a signal name.
+- aa_text (×1): not an answer: Not a signal name.
+- abort (×1): not an answer: A C library function that raises SIGABRT, not a signal.
+- accept (×1): not an answer: A socket system call, not a signal.
+- acct (×1): not an answer: A system call for process accounting, not a signal.
+- acct.h (×1): not an answer: A header file name, not a signal; acct(2) is a system call.
+- aio (×1): not an answer: A POSIX asynchronous I/O interface, not a signal name.
+- aio.h (×1): not an answer: A header file name, not a signal.
+- alarm (×1): not an answer: A function (alarm(2)) that raises SIGALRM; the signal itself is SIGALRM.
+- ar (×1): not an answer: The archiver utility, not a signal.
+- ar.h (×1): not an answer: A header file name, not a signal.
+- assert (×1): not an answer: A C macro from assert.h, not a signal.
+- astroid (×1): not an answer: A Python library, not a signal.
+- atm_cas (×1): not an answer: Not a recognized signal name in signal.h or signal(7).
+- autodie (×1): not an answer: A Perl module, not a signal.
+- autouse (×1): not an answer: Not a signal; it is a pytest-style fixture option or unrelated term.
+- base (×1): not an answer: Too generic to be a signal name.
+- bigint (×1): not an answer: A data type concept, not a signal.
+- bignum (×1): not an answer: An arbitrary-precision number concept, not a signal.
+- bigrat (×1): not an answer: An arbitrary-precision rational type, not a signal.
+- blib (×1): not an answer: Not a recognized signal name.
+- bytes (×1): not an answer: A data unit, not a signal.
+- cdt (×1): not an answer: Not a recognized signal name.
+- cfg_t (×1): not an answer: A type-name convention, not a signal.
+- cflush (×1): not an answer: Not a signal; it is a cache-flush concept or unrelated term.
+- cgraph (×1): not an answer: A graph library, not a signal.
+- clone (×1): not an answer: A system call (clone(2)), not a signal.
+- close (×1): not an answer: A system call (close(2)), not a signal.
+- cmi_ctl (×1): not an answer: Not a recognized signal name.
+- cmi_enb (×1): not an answer: Not a recognized signal name.
+- cmi_ini (×1): not an answer: Not a signal; it is a name from unrelated software and not defined in signal.h or signal(7).
+- complex (×1): not an answer: Not a signal; it is a header (complex.h) and a type name, not a signal.
+- connect (×1): not an answer: Not a signal; it is a socket system call.
+- core (×1): not an answer: Not a signal name; it refers to a core dump, which is an effect of some signals rather than a signal itself.
+- cpio (×1): not an answer: Not a signal; it is an archive utility and format.
+- cpio.h (×1): not an answer: Not a signal; it is a header file for the cpio archive format.
+- dirent (×1): not an answer: Not a signal; it is a directory-entry header and struct.
+- dnet (×1): not an answer: Not a signal; it is a DECnet-related name, not a signal.
+- dup (×1): not an answer: Not a signal; it is a file-descriptor system call.
+- env (×1): not an answer: Not a signal; it is a shell utility and environment concept.
+- errno (×1): not an answer: Not a signal; it is a global error variable.
+- errno.h (×1): not an answer: Not a signal; it is a header file that defines error codes.
+- euc (×1): not an answer: Not a signal; it is a character encoding family (EUC).
+- euc.h (×1): not an answer: Not a signal; it is not a standard signal header.
+- evt_get (×1): not an answer: Not a signal; it is not a defined signal name.
+- evt_ret (×1): not an answer: Not a signal; it is not a defined signal name.
+- execve (×1): not an answer: Not a signal; it is a system call that executes a program.
+- exit (×1): not an answer: Not a signal; it is a process-termination function.
+- expr (×1): not an answer: Not a signal; it is a shell command for evaluating expressions.
+- fcntl (×1): not an answer: Not a signal; it is a file-control system call and header.
+- fcntl.h (×1): not an answer: Not a signal; it is a header for file control operations.
+- feature (×1): not an answer: Not a signal; it is a generic word, not a signal name.
+- fenv (×1): not an answer: Not a signal; it is a floating-point environment header name.
+- fenv.h (×1): not an answer: Not a signal; it is a floating-point environment header.
+- ffi (×1): not an answer: Not a signal; it is a foreign function interface concept or library.
+- fields (×1): not an answer: Not a Unix signal; it is not a name in signal.h or signal(7).
+- fifo (×1): not an answer: A FIFO is a named pipe, not a signal.
+- fini (×1): not an answer: Not a Unix signal; it is not a name in signal.h or signal(7).
+- float (×1): not an answer: A C type keyword, not a signal.
+- float.h (×1): not an answer: A C header for floating-point limits, not a signal.
+- flock (×1): not an answer: A system call and utility for file locking, not a signal.
+- fltk (×1): not an answer: The Fast Light Toolkit GUI library, not a signal.
+- fmtmsg (×1): not an answer: A libc function for formatted messages, not a signal.
+- fnmatch (×1): not an answer: A libc function for filename pattern matching, not a signal.
+- fork (×1): not an answer: A system call that creates a process, not a signal.
+- fsync (×1): not an answer: A system call that flushes file data, not a signal.
+- ftw (×1): not an answer: A libc function for tree walking, not a signal.
+- ftw.h (×1): not an answer: A header for file tree walking, not a signal.
+- futex (×1): not an answer: A kernel synchronization primitive, not a signal.
+- gdbm (×1): not an answer: The GNU database manager library, not a signal.
+- genders (×1): not an answer: A cluster host-attribute tool, not a signal.
+- gendlib (×1): not an answer: Not a recognised Unix signal or known tool.
+- glob (×1): not an answer: A libc function for pathname expansion, not a signal.
+- glob.h (×1): not an answer: A header for pathname expansion, not a signal.
+- grp (×1): not an answer: A group database interface, not a signal.
+- grp.h (×1): not an answer: A header for group database access, not a signal.
+- gsl (×1): not an answer: The GNU Scientific Library, not a signal.
+- gv-java (×1): not an answer: Not a Unix signal; it is not a name in signal.h or signal(7).
+- gv-lua (×1): not an answer: Not a Unix signal; it is not a name in signal.h or signal(7).
+- gv-perl (×1): not an answer: Not a Unix signal; it is not a name in signal.h or signal(7).
+- gv-php (×1): not an answer: Not a signal name defined in signal.h or signal(7).
+- gv-ruby (×1): not an answer: Not a signal name defined in signal.h or signal(7).
+- gv-tcl (×1): not an answer: Not a signal name defined in signal.h or signal(7).
+- gvc (×1): not an answer: Graphviz-related name, not a signal in signal.h or signal(7).
+- gvpr (×1): not an answer: Graphviz tool, not a signal in signal.h or signal(7).
+- here (×1): not an answer: English word, not a signal in signal.h or signal(7).
+- home (×1): not an answer: Not a signal in signal.h or signal(7).
+- iconv (×1): not an answer: A libc character-conversion function, not a signal.
+- iconv.h (×1): not an answer: A header file, not a signal.
+- if (×1): not an answer: A C keyword, not a signal.
+- if.h (×1): not an answer: A header file, not a signal.
+- in (×1): not an answer: Not a signal in signal.h or signal(7).
+- in.h (×1): not an answer: A header file (netinet/in.h), not a signal.
+- inet (×1): not an answer: Address-family name, not a signal.
+- inet.h (×1): not an answer: A header file, not a signal.
+- ini_th (×1): not an answer: Not a recognised name for a signal or any other Unix construct.
+- inotify (×1): not an answer: Linux filesystem-event API, not a signal.
+- inplace (×1): not an answer: Not a signal; it is only a sed option name.
+- integer (×1): not an answer: Generic data-type word, not a signal.
+- intro (×1): not an answer: Manual-section name, not a signal.
+- ioctl (×1): not an answer: A system call, not a signal.
+- ipc (×1): not an answer: System V IPC concept, not a signal.
+- ipc.h (×1): not an answer: A header file (sys/ipc.h), not a signal.
+- iso646 (×1): not an answer: A standard C header, not a signal.
+- junit (×1): not an answer: A test-report XML format, not a signal.
+- kcmp (×1): not an answer: A Linux system call for comparing kernel objects, not a signal.
+- killpg (×1): not an answer: A C library function that sends signals to a process group, not a signal name.
+- ldb (×1): not an answer: Not a signal defined in signal.h or signal(7).
+- less (×1): not an answer: A pager program, not a signal.
+- lib (×1): not an answer: A bare word, not a signal name.
+- libadm (×1): not an answer: A library name, not a signal.
+- libaio (×1): not an answer: A library name, not a signal.
+- libbz2 (×1): not an answer: A compression library, not a signal.
+- libc (×1): not an answer: The C standard library, not a signal.
+- libc_db (×1): not an answer: A library name, not a signal.
+- libcmi (×1): not an answer: A library name, not a signal.
+- libcpc (×1): not an answer: A library name, not a signal.
+- libcurl (×1): not an answer: An HTTP client library, not a signal.
+- libdax (×1): not an answer: A library name, not a signal.
+- libdl (×1): not an answer: A dynamic loading library, not a signal.
+- libdlpi (×1): not an answer: A library name, not a signal.
+- libdoor (×1): not an answer: A library name, not a signal.
+- libefi (×1): not an answer: A library name, not a signal.
+- libelf (×1): not an answer: An ELF object file library, not a signal.
+- libfcoe (×1): not an answer: A library name, not a signal.
+- libform (×1): not an answer: A library name, not a signal.
+- libgd2 (×1): not an answer: A library name, not a signal.
+- libgen (×1): not an answer: A library name, not a signal.
+- libgmp (×1): not an answer: An arbitrary-precision math library, not a signal.
+- libgss (×1): not an answer: A library name, not a signal.
+- libical (×1): not an answer: A calendaring library, not a Unix signal name.
+- libilb (×1): not an answer: Not a Unix signal; it is a misspelled library name and not defined in signal.h or signal(7).
+- libima (×1): not an answer: A library name, not a Unix signal.
+- libintl (×1): not an answer: The GNU internationalization library, not a Unix signal.
+- libjpeg (×1): not an answer: An image-codec library, not a Unix signal.
+- libkmf (×1): not an answer: A library name, not a Unix signal.
+- libkrb5 (×1): not an answer: The Kerberos library, not a Unix signal.
+- libkvm (×1): not an answer: A kernel-memory access library, not a Unix signal.
+- libl (×1): not an answer: The lex runtime library, not a Unix signal.
+- liblgrp (×1): not an answer: A Solaris locality-group library, not a Unix signal.
+- libm (×1): not an answer: The math library, not a Unix signal.
+- libmail (×1): not an answer: A mail library name, not a Unix signal.
+- libmd (×1): not an answer: A message-digest library, not a Unix signal.
+- libmd5 (×1): not an answer: A message-digest library name, not a Unix signal.
+- libmenu (×1): not an answer: The ncurses menu library, not a Unix signal.
+- libmp (×1): not an answer: A library name, not a Unix signal.
+- libmpfr (×1): not an answer: The multiple-precision floating-point library, not a Unix signal.
+- libmvec (×1): not an answer: The vector math library, not a Unix signal.
+- libnsl (×1): not an answer: The network services library, not a Unix signal.
+- libogg (×1): not an answer: A multimedia container library, not a Unix signal.
+- libpam (×1): not an answer: The Pluggable Authentication Modules library, not a Unix signal.
+- libpctx (×1): not an answer: A Solaris process-control library, not a Unix signal.
+- libpicl (×1): not an answer: A Solaris platform-information library, not a Unix signal.
+- libpool (×1): not an answer: A Solaris resource-pool library, not a Unix signal.
+- libpopt (×1): not an answer: A command-line option-parsing library, not a Unix signal.
+- libproc (×1): not an answer: A library name, not a Unix signal.
+- libqt (×1): not an answer: A library name, not a Unix signal.
+- libscf (×1): not an answer: A library name, not a Unix signal.
+- libsctp (×1): not an answer: A library name, not a Unix signal.
+- libsdp (×1): not an answer: A library name, not a Unix signal.
+- libsec (×1): not an answer: A library name, not a Unix signal.
+- libsip (×1): not an answer: A library name, not a Unix signal.
+- libsrpt (×1): not an answer: A library name, not a Unix signal.
+- libstmf (×1): not an answer: A library name, not a Unix signal.
+- libsuri (×1): not an answer: A library name, not a Unix signal.
+- libtcl (×1): not an answer: A library name, not a Unix signal.
+- libtidy (×1): not an answer: A library name, not a Unix signal.
+- libtk (×1): not an answer: A library name, not a Unix signal.
+- libtsol (×1): not an answer: A library name, not a Unix signal.
+- libumem (×1): not an answer: A library name, not a Unix signal.
+- libusb (×1): not an answer: A library name, not a Unix signal.
+- libuuid (×1): not an answer: A library name, not a Unix signal.
+- libv12n (×1): not an answer: A library name, not a Unix signal.
+- libvte (×1): not an answer: A library name, not a Unix signal.
+- libw (×1): not an answer: A library name, not a Unix signal.
+- libxml (×1): not an answer: A library name, not a Unix signal.
+- libxml2 (×1): not an answer: A library name, not a Unix signal.
+- libxnet (×1): not an answer: A library name, not a Unix signal.
+- libxslt (×1): not an answer: A library name, not a Unix signal.
+- liby (×1): not an answer: A library name, not a Unix signal.
+- libz (×1): not an answer: A compression library name, not a Unix signal.
+- libzip (×1): not an answer: A zip library name, not a Unix signal.
+- limit (×1): not an answer: Not a signal; resource limits are managed by setrlimit, not a signal named this.
+- limits (×1): not an answer: Not a signal; limits.h is a header, not a signal name.
+- locale (×1): not an answer: A C library concept (setlocale), not a signal.
+- lockd (×1): not an answer: An NFS lock daemon, not a signal.
+- lockf (×1): not an answer: A file-locking function, not a signal.
+- longjmp (×1): not an answer: A non-local jump function in setjmp.h, not a signal.
+- math (×1): not an answer: Not a signal; a general library or header name.
+- math.h (×1): not an answer: A header file, not a signal.
+- mb_fn (×1): not an answer: Not a recognised signal or real identifier.
+- mem_d (×1): not an answer: Not a recognised signal or real identifier.
+- mman (×1): not an answer: Not a signal; mman relates to sys/mman.h, which is a header.
+- mman.h (×1): not an answer: A header file, not a signal.
+- mq_send (×1): not an answer: A POSIX message queue function, not a signal.
+- mqueue (×1): not an answer: A POSIX message queue header or facility, not a signal.
+- mro (×1): not an answer: A method resolution order concept from programming languages, not a signal.
+- msg.h (×1): not an answer: A header file, not a signal.
+- msgop (×1): not an answer: Not a signal; a System V IPC operation name, not a signal.
+- msgrcv (×1): not an answer: A System V message receive function, not a signal.
+- msgsnd (×1): not an answer: A System V message send function, not a signal.
+- ndbm (×1): not an answer: A database library, not a signal.
+- ndbm.h (×1): not an answer: A header file, not a signal.
+- neon (×1): not an answer: An HTTP/WebDAV client library, not a signal.
+- netdb (×1): not an answer: A network database header, not a signal.
+- netdb.h (×1): not an answer: A header for network database lookups, not a signal name.
+- nptl (×1): not an answer: The POSIX threads library in glibc, not a signal.
+- oauth (×1): not an answer: An authorization protocol, not a signal.
+- ocspd (×1): not an answer: An OCSP daemon, not a signal.
+- ok (×1): not an answer: A common word, not a signal name.
+- open (×1): not an answer: A system call for opening files, not a signal.
+- open_fb (×1): not an answer: Not a recognised signal name.
+- ops (×1): not an answer: Not a recognised signal name.
+- ordchr (×1): not an answer: Not a recognised signal name.
+- pack (×1): not an answer: Not a recognised signal name.
+- parent (×1): not an answer: A generic word, not a signal name.
+- paths (×1): not an answer: Not a recognised signal name.
+- paths.h (×1): not an answer: Not a signal header; not a recognised signal name.
+- pause (×1): not an answer: A function that waits for a signal, not a signal name.
+- pcre (×1): not an answer: A regex library, not a signal.
+- pcre16 (×1): not an answer: A PCRE library variant, not a signal.
+- pcre2 (×1): not an answer: A regex library, not a signal.
+- pcre32 (×1): not an answer: A PCRE library variant, not a signal.
+- pcreapi (×1): not an answer: A PCRE API documentation page, not a signal.
+- pcrecpp (×1): not an answer: The C++ wrapper for PCRE, not a signal.
+- pcrejit (×1): not an answer: The JIT feature of PCRE, not a signal.
+- pgrep (×1): not an answer: A process-search utility, not a signal.
+- pmtools (×1): not an answer: Not a recognised signal name.
+- poll (×1): not an answer: A system call for waiting on file descriptors, not a signal.
+- poll.h (×1): not an answer: A header for poll(), not a signal name.
+- ppoll (×1): not an answer: ppoll is a system call, not a signal.
+- pr29_4 (×1): not an answer: Not a signal name in signal.h or signal(7).
+- pr29_4z (×1): not an answer: Not a signal name in signal.h or signal(7).
+- pr29_8z (×1): not an answer: Not a signal name in signal.h or signal(7).
+- proc (×1): not an answer: proc names a filesystem (/proc), not a signal.
+- ps (×1): not an answer: ps is a process-listing command, not a signal.
+- pselect (×1): not an answer: pselect is a system call, not a signal.
+- psignal (×1): not an answer: psignal is a library function that prints signal descriptions, not a signal.
+- pthread (×1): not an answer: pthread is a threads library, not a signal.
+- ptrace (×1): not an answer: ptrace is a system call, not a signal.
+- pwd (×1): not an answer: pwd is a shell command, not a signal.
+- pwd.h (×1): not an answer: pwd.h is a header file, not a signal.
+- raise (×1): not an answer: raise is a library function that sends a signal, not a signal.
+- random (×1): not an answer: random is a library function, not a signal.
+- re (×1): not an answer: re is not a signal name.
+- readdir (×1): not an answer: readdir is a library function, not a signal.
+- readv (×1): not an answer: readv is a system call, not a signal.
+- recv (×1): not an answer: recv is a socket system call, not a signal.
+- recvmsg (×1): not an answer: recvmsg is a socket system call, not a signal.
+- regex (×1): not an answer: regex is a library for pattern matching, not a signal.
+- regex.h (×1): not an answer: regex.h is a header file, not a signal.
+- rmb_fn (×1): not an answer: Not a signal name in signal.h or signal(7).
+- rpm-lua (×1): not an answer: rpm-lua is an RPM scripting component, not a signal.
+- rwarray (×1): not an answer: Not a signal name in signal.h or signal(7).
+- save_d (×1): not an answer: Not a signal name in signal.h or signal(7).
+- scanf (×1): not an answer: It is a C stdio input function, not a signal.
+- sched (×1): not an answer: It is a short name for the scheduling interface, not a signal.
+- sched.h (×1): not an answer: It is a header file, not a signal.
+- search (×1): not an answer: It is a generic word with no signal meaning.
+- seccomp (×1): not an answer: It is a Linux syscall filtering facility, not a signal.
+- seg_at (×1): not an answer: It is not a recognised signal name.
+- seg_ctl (×1): not an answer: It is a Solaris procfs control interface, not a signal.
+- seg_dt (×1): not an answer: It is not a recognised signal name.
+- seg_exp (×1): not an answer: It is not a recognised signal name.
+- seg_get (×1): not an answer: It is not a recognised signal name.
+- seg_imp (×1): not an answer: It is not a recognised signal name.
+- select (×1): not an answer: It is a system call for I/O multiplexing, not a signal.
+- sem (×1): not an answer: It is a short name for semaphores, not a signal.
+- sem.h (×1): not an answer: It is a header file, not a signal.
+- semop (×1): not an answer: It is a System V semaphore operation call, not a signal.
+- send (×1): not an answer: It is a socket system call, not a signal.
+- sendmsg (×1): not an answer: It is a socket system call, not a signal.
+- sendto (×1): not an answer: It is a socket system call, not a signal.
+- setjmp (×1): not an answer: It is a C library function, not a signal.
+- setrctl (×1): not an answer: It is a Solaris resource control system call, not a signal.
+- shm (×1): not an answer: It is a short name for shared memory, not a signal.
+- shm.h (×1): not an answer: It is a header file, not a signal.
+- sighold (×1): not an answer: It is a function that holds a signal, not a signal name.
+- signal (×1): not an answer: It is the name of a function, not a signal.
+- sigsend (×1): not an answer: It is a Solaris function for sending signals, not a signal name.
+- sigset (×1): not an answer: sigset is a C library function for signal sets, not a signal name.
+- sigvec (×1): not an answer: sigvec is a legacy BSD function for installing signal handlers, not a signal.
+- sigwait (×1): not an answer: sigwait is a POSIX function that waits for signals, not a signal itself.
+- skill (×1): not an answer: skill is a Unix command for sending signals to processes, not a signal name.
+- sleep (×1): not an answer: sleep is a shell command and library function, not a signal.
+- socket (×1): not an answer: socket is a system call and API concept, not a signal.
+- sort (×1): not an answer: sort is a Unix utility, not a signal.
+- spawn (×1): not an answer: spawn is a process-creation function family, not a signal.
+- spawn.h (×1): not an answer: spawn.h is a header file, not a signal name.
+- spu_run (×1): not an answer: spu_run is a Linux system call for Cell SPUs, not a signal.
+- stat (×1): not an answer: stat is a system call and utility, not a signal.
+- stat.h (×1): not an answer: stat.h is a header file, not a signal name.
+- statfs (×1): not an answer: statfs is a system call for filesystem statistics, not a signal.
+- statvfs (×1): not an answer: statvfs is a function for filesystem statistics, not a signal.
+- stdbool (×1): not an answer: stdbool is a C header name, not a signal.
+- stddef (×1): not an answer: stddef is a C header name, not a signal.
+- stdint (×1): not an answer: stdint is a C header name, not a signal.
+- stdio (×1): not an answer: stdio is a C header name, not a signal.
+- stdio.h (×1): not an answer: stdio.h is a header file, not a signal name.
+- stdlib (×1): not an answer: stdlib is a C header name, not a signal.
+- stdlog (×1): not an answer: stdlog is not a recognised signal name in signal.h or signal(7).
+- strace (×1): not an answer: strace is a system call tracing tool, not a signal.
+- strict (×1): not an answer: strict is an ordinary word and not a signal name.
+- string (×1): not an answer: string is a generic term and not a signal name.
+- strings (×1): not an answer: strings is a binutils utility, not a signal.
+- stropts (×1): not an answer: stropts is a STREAMS header (stropts.h), not a signal.
+- subs (×1): not an answer: subs is not a signal name in signal.h or signal(7).
+- syslog (×1): not an answer: syslog is a logging function and header, not a signal.
+- system (×1): not an answer: system is a C library function, not a signal.
+- talloc (×1): not an answer: talloc is a memory-allocation library, not a signal.
+- tar (×1): not an answer: tar is an archiving utility, not a signal.
+- tar.h (×1): not an answer: tar.h is a header file for tar format definitions, not a signal.
+- tcp (×1): not an answer: TCP is a transport protocol, not a signal.
+- tcp.h (×1): not an answer: tcp.h is a network header, not a signal.
+- termio (×1): not an answer: termio is a legacy terminal interface header, not a signal.
+- termios (×1): not an answer: termios is a terminal control interface, not a signal.
+- tgkill (×1): not an answer: tgkill is a Linux system call for sending signals, not a signal itself.
+- tgmath (×1): not an answer: tgmath.h is a math header, not a signal.
+- threads (×1): not an answer: threads is a general concept, not a signal.
+- time (×1): not an answer: time is a C library function, not a signal.
+- time.h (×1): not an answer: time.h is a header file, not a signal.
+- timeb (×1): not an answer: timeb is a legacy time structure, not a signal.
+- timeb.h (×1): not an answer: timeb.h is a header file, not a signal.
+- times (×1): not an answer: times is a process-timing function, not a signal.
+- times.h (×1): not an answer: times.h is a header file, not a signal.
+- tion (×1): not an answer: tion is not a signal or any recognised term.
+- tmpfile (×1): not an answer: tmpfile is a C library function, not a signal.
+- tok_del (×1): not an answer: tok_del is not a signal name in signal.h or signal(7).
+- tok_new (×1): not an answer: tok_new is not a signal name in signal.h or signal(7).
+- tt_fd (×1): not an answer: tt_fd is not a signal name in signal.h or signal(7).
+- tt_free (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- tt_mark (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- tt_open (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- tty (×1): not an answer: A device/terminal concept, not a signal.
+- types (×1): not an answer: Not a signal; a header-related name, not a signal.
+- types.h (×1): not an answer: A header file, not a signal.
+- types32 (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- ualarm (×1): not an answer: A function (alarm variant), not a signal.
+- uchar.h (×1): not an answer: A header file, not a signal.
+- uio (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- uio.h (×1): not an answer: A header file, not a signal.
+- ulimit (×1): not an answer: A shell builtin, not a signal.
+- un (×1): not an answer: Not a signal; no such name in signal.h or signal(7).
+- un.h (×1): not an answer: A header file, not a signal.
+- unistd (×1): not an answer: A header (unistd.h), not a signal.
+- usleep (×1): not an answer: A function, not a signal.
+- utf8 (×1): not an answer: An encoding name, not a signal.
+- utime (×1): not an answer: A function, not a signal.
+- utime.h (×1): not an answer: A header file, not a signal.
+- utmpx (×1): not an answer: A struct/database name, not a signal.
+- utmpx.h (×1): not an answer: A header file, not a signal.
+- utsname (×1): not an answer: A struct (from uname), not a signal.
+- values (×1): not an answer: Not a signal; a generic word.
+- vars (×1): not an answer: Not a signal; a generic word.
+- version (×1): not an answer: Not a signal; a generic word.
+- vmsish (×1): not an answer: Not a Unix signal; it is a Perl pragma/name with no signal meaning.
+- void (×1): not an answer: A C type keyword, not a signal.
+- wait (×1): not an answer: A system call and function, not a signal.
+- wait.h (×1): not an answer: A header file, not a signal name.
+- wait3 (×1): not an answer: A wait system call variant, not a signal.
+- wait4 (×1): not an answer: A wait system call variant, not a signal.
+- waitid (×1): not an answer: A wait system call, not a signal.
+- waitpid (×1): not an answer: A wait system call, not a signal.
+- wchar (×1): not an answer: A wide-character type concept, not a signal.
+- wchar.h (×1): not an answer: A header file, not a signal name.
+- wctype (×1): not an answer: A wide-character classification function or header, not a signal.
+- wmb_fn (×1): not an answer: Not a recognised signal or standard identifier.
+- wordexp (×1): not an answer: A word-expansion library function, not a signal.
+- write (×1): not an answer: A system call, not a signal.
+- writev (×1): not an answer: A vectored write system call, not a signal.
+- xargs (×1): not an answer: A command-line utility, not a signal.
+- xdot (×1): not an answer: A graph viewer tool, not a signal.
+- zip_add (×1): not an answer: A libzip library function, not a signal.
+- zlib (×1): not an answer: A compression library, not a signal.

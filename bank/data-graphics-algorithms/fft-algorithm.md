@@ -3,7 +3,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm for computing the discrete Fourier transform fast, including radix, prime-factor and convolution-based variants.
 
 ## Off-by-one
-- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm (auto)
+- Cooley-Tukey | Cooley–Tukey FFT algorithm | radix-2 FFT | radix-2 | Cooley-Tukey FFT | Cooley-Tukey algorithm | Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm | Danielson-Lanczos | Danielson (auto)
 - decimation-in-time FFT | DIT FFT (auto)
 
 ## Works on my machine
@@ -11,8 +11,14 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 ## Null pointer exception
 - FFTW | Fastest Fourier Transform in the West (auto)
 
+## Memory leak
+- Radix-3 (auto)
+- Split-radix (auto)
+
 ## Race condition
 - Goertzel algorithm (auto)
+- Sparse FFT | SFFT (auto)
+- cache-oblivious FFT | cache-oblivious (auto)
 
 ## Heisenbug
 - Bailey's FFT algorithm | four-step FFT | Bailey's FFT (auto)
@@ -33,7 +39,7 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - Nussbaumer-Quandalle polynomial transform (auto)
 - FFTW codelets (auto)
 - Pollard's finite-field FFT (auto)
-- Bluestein's algorithm | Bluestein FFT | chirp z-transform | Bluestein | Bluestein's FFT | CZT (auto)
+- Bluestein's algorithm | Bluestein FFT | chirp z-transform | Bluestein | Bluestein's FFT | CZT | Chirp-z algorithm (auto)
 - Rader's algorithm | Rader's FFT algorithm | Rader (auto)
 - Stockham autosort FFT | Stockham algorithm | Stockham FFT (auto)
 - radix-4 FFT | radix-4 (auto)
@@ -67,18 +73,13 @@ id: fft-algorithm · domain: data-graphics-algorithms · status: approved
 - cyclotomic fast Fourier transform (auto)
 - irrational base discrete weighted transform | IBDWT (auto)
   note: Crandall and Fagin's 1994 IBDWT does multiplication modulo a Mersenne number without zero-padding, and it is the FFT at the heart of GIMPS's Prime95, which has found every record Mersenne prime since 1996.
+- Bruun's algorithm (auto)
+- Hexagonal fast Fourier transform (auto)
 
 ## Bit Flip
 - Danielson-Lanczos algorithm | Danielson-Lanczos FFT
   note: Danielson and Lanczos published a recursive halving FFT in 1942 for X-ray crystallography computations, 23 years before Cooley and Tukey's 1965 paper.
 
 ## Inbox
-- Bruun's algorithm (suggested: heisenbug)
-- FFTPACK (suggested: leak)
 - Group FFT | Group FFTs (suggested: race)
-- Hexagonal fast Fourier transform (suggested: heisenbug)
-- Quantum Fourier transform | QFT (suggested: leak)
-- Quantum FFT | Quantum FFTs (suggested: leak)
 - Radix-2 decimation in frequency FFT | Radix-2 Decimation in Frequency FFT Algorithm (suggested: leak)
-- Radix-2 decimation in time FFT | Radix-2 Decimation in Time FFT Algorithm (suggested: npe)
-- Sparse FFT | SFFT (suggested: race)

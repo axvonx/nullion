@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_performance_analysis_tools",
+   "why": "Wikipedia's main list of profilers and performance analysis tools, grouped by language and platform: gprof, Valgrind, perf, OProfile, VTune, AMD uProf, Instruments, Windows Performance Toolkit, JVisualVM and others"
+  },
+  {
+   "url": "https://github.com/mhansen/profilerpedia",
+   "why": "Profilerpedia, a maintained catalogue of profilers, profile data formats, converters and profile viewers. Its content/en/_index.md file has a table of tools that a script can read"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1cVcHofphkQqk1yGeuBPVTit8HQ0oa5SlRM6gkHIagtw/edit",
+   "why": "Spreadsheet that the search results connected to Profilerpedia, listing profilers in table form. Check that it is the right sheet before harvesting"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Profilers",
+   "why": "Wikipedia category page that lists articles about named profilers, current and historical. URL not seen in search results"
+  },
+  {
+   "url": "https://github.com/msaroufim/awesome-profiling",
+   "why": "Curated awesome-list of about 71 profiling tools, grouped into general, continuous profiling, Python, Ruby, Java, C++, PyTorch and GPU sections"
+  },
+  {
+   "url": "https://github.com/adriannovegil/awesome-profiling",
+   "why": "Another awesome-list of profilers, grouped into system, runtime platform and application sections (includes Bytehound and gprof2dot). Last updated 2022"
+  }
+ ]
+}

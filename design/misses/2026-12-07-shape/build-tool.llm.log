@@ -1,0 +1,148 @@
+--- gemini call, 14s, exit 0, prompt 1585 chars, stdout 4465 chars
+e, "name": "CC-BY-SA-4.0", "tier": "heisenbug", "why": "This is a Creative Commons license identifier, not a build tool."},
+  {"guess": "CWEB", "member": false, "name": "CWEB", "tier": "heisenbug", "why": "CWEB is a literate programming system, not a build tool."},
+  {"guess": "Cargo The Rust package manager and Build tool", "member": true, "name": "Cargo", "tier": "npe", "why": "Cargo is the official Rust build system and package manager."},
+  {"guess": "Chuwi CoreBook Air Plus laptop", "member": false, "name": "Chuwi CoreBook Air Plus laptop", "tier": "heisenbug", "why": "This is a laptop hardware product, not a build tool."},
+  {"guess": "Collective Knowledge", "member": false, "name": "Collective Knowledge", "tier": "heisenbug", "why": "Collective Knowledge is a framework for reproducible research and benchmarking, not a build tool."},
+  {"guess": "Collective Knowledge Framework", "member": false, "name": "Collective Knowledge Framework", "tier": "heisenbug", "why": "Collective Knowledge Framework is a research and benchmarking framework, not a build tool."},
+  {"guess": "Comparison of continuous integration software", "member": false, "name": "Comparison of continuous integration software", "tier": "heisenbug", "why": "This is a Wikipedia article title, not a build tool."},
+  {"guess": "Configure script", "member": false, "name": "Configure script", "tier": "heisenbug", "why": "This is a generic term for configuration scripts rather than a specific named build tool."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1589 chars, stdout 4478 chars
+
+  {
+    "guess": "Link us",
+    "member": false,
+    "name": "Link us",
+    "tier": "",
+    "why": "Website navigation text, not a build tool."
+  },
+  {
+    "guess": "List of Kotlin software and tools",
+    "member": false,
+    "name": "List of Kotlin software and tools",
+    "tier": "",
+    "why": "A list article title, not a build tool."
+  },
+  {
+    "guess": "List of build automation software",
+    "member": false,
+    "name": "List of build automation software",
+    "tier": "",
+    "why": "A list article title, not a build tool."
+  },
+  {
+    "guess": "List of software package management systems",
+    "member": false,
+    "name": "List of software package management systems",
+    "tier": "",
+    "why": "A list article title, not a build tool."
+  },
+  {
+    "guess": "List of version-control software",
+    "member": false,
+    "name": "List of version-control software",
+    "tier": "",
+    "why": "A list article title, not a build tool."
+  },
+  {
+    "guess": "Maintainers",
+    "member": false,
+    "name": "Maintainers",
+    "tier": "",
+    "why": "A generic role or page title, not a build tool."
+  },
+  {
+    "guess": "Meson build system",
+    "member": true,
+    "name": "Meson",
+    "tier": "npe",
+    "why": "Meson is a widely used build system that generates build files for backends like Ninja."
+  },
+  {
+    "guess": "Minisforum AI X1 Pro",
+    "member": false,
+    "name": "Minisforum AI X1 Pro",
+    "tier": "",
+    "why": "Mini PC hardware, not a build tool."
+  }
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1578 chars, stdout 4392 chars
+heisenbug", "why": "Webpage link text rather than a build tool."},
+  {"guess": "SAS", "member": false, "name": "SAS", "tier": "heisenbug", "why": "A statistical analysis software suite and language, not a build tool."},
+  {"guess": "Security 0", "member": false, "name": "Security 0", "tier": "heisenbug", "why": "GitHub navigation tab text rather than a build tool."},
+  {"guess": "Software configuration management", "member": false, "name": "Software configuration management", "tier": "heisenbug", "why": "A software engineering discipline, not a specific build tool."},
+  {"guess": "Sources", "member": false, "name": "Sources", "tier": "heisenbug", "why": "A generic term and UI label, not a build tool."},
+  {"guess": "Stabilization 6", "member": false, "name": "Stabilization 6", "tier": "heisenbug", "why": "Web interface status text rather than a build tool."},
+  {"guess": "Steve Emms on 7 Excellent Free Books to Learn X86 Assembly", "member": false, "name": "Steve Emms on 7 Excellent Free Books to Learn X86 Assembly", "tier": "heisenbug", "why": "An article title and author byline, not a build tool."},
+  {"guess": "Suggest a program", "member": false, "name": "Suggest a program", "tier": "heisenbug", "why": "Webpage link text rather than a build tool."},
+  {"guess": "Team Foundation Server", "member": false, "name": "Team Foundation Server", "tier": "heisenbug", "why": "An application lifecycle management and version control server rather than a standalone build tool."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1616 chars, stdout 4650 chars
+a general software engineering concept, not a named build tool."},
+  {"guess": "category", "member": false, "name": "category", "tier": "", "why": "This is a generic word, not a build tool."},
+  {"guess": "checkinstall", "member": false, "name": "checkinstall", "tier": "", "why": "CheckInstall tracks installation commands to create OS packages rather than driving builds from a dependency description."},
+  {"guess": "curated lists of great free programming books", "member": false, "name": "curated lists of great free programming books", "tier": "", "why": "This is a description of a book list, not a build tool."},
+  {"guess": "dev-build", "member": false, "name": "dev-build", "tier": "", "why": "This is a Gentoo package category name, not a build tool."},
+  {"guess": "dev-build/autoconf", "member": false, "name": "dev-build/autoconf", "tier": "", "why": "This is a Gentoo package atom path rather than the name of the build tool itself."},
+  {"guess": "dev-build/automake", "member": false, "name": "dev-build/automake", "tier": "", "why": "This is a Gentoo package atom path rather than the name of the build tool itself."},
+  {"guess": "dev-build/cmake", "member": false, "name": "dev-build/cmake", "tier": "", "why": "This is a Gentoo package atom path rather than the name of the build tool itself."},
+  {"guess": "dev-build/make", "member": false, "name": "dev-build/make", "tier": "", "why": "This is a Gentoo package atom path rather than the name of the build tool itself."}
+]
+```
+
+
+--- gemini call, 17s, exit 0, prompt 1679 chars, stdout 4292 chars
+RL for the Ninja build system."},
+  {"guess": "https://premake.github.io", "member": true, "name": "Premake", "tier": "race", "why": "Official website URL for Premake, a build configuration generator."},
+  {"guess": "https://www.gnu.org/software/autoconf/autoconf.html", "member": true, "name": "Autoconf", "tier": "npe", "why": "Official page for GNU Autoconf, a standard Unix build-configuration tool."},
+  {"guess": "https://www.gnu.org/software/automake/", "member": true, "name": "Automake", "tier": "npe", "why": "Official page for GNU Automake, a tool for generating GNU-compliant Makefiles."},
+  {"guess": "https://www.gnu.org/software/make/make.html", "member": true, "name": "GNU Make", "tier": "off-by-one", "why": "Official page for GNU Make, the quintessential Unix build tool."},
+  {"guess": "integrated development environments", "member": false, "name": "integrated development environments", "tier": "off-by-one", "why": "A broad software category rather than a named build tool."},
+  {"guess": "meson-format-array", "member": false, "name": "meson-format-array", "tier": "off-by-one", "why": "A helper utility rather than a build tool itself."},
+  {"guess": "netsurf-buildsystem", "member": true, "name": "netsurf-buildsystem", "tier": "heisenbug", "why": "The shared Makefile-based build system used by the NetSurf project."},
+  {"guess": "open source", "member": false, "name": "open source", "tier": "off-by-one", "why": "A licensing and development model, not a build tool."}
+]
+
+
+--- gemini call, 9s, exit 0, prompt 1111 chars, stdout 796 chars
+[
+  {
+    "guess": "programming",
+    "member": false,
+    "name": "programming",
+    "tier": "off-by-one",
+    "why": "Programming is a general discipline, not a named build tool."
+  },
+  {
+    "guess": "recent announcement",
+    "member": false,
+    "name": "recent announcement",
+    "tier": "off-by-one",
+    "why": "This is a generic phrase rather than a named build tool."
+  },
+  {
+    "guess": "recommended applications",
+    "member": false,
+    "name": "recommended applications",
+    "tier": "off-by-one",
+    "why": "This is a generic phrase rather than a named build tool."
+  },
+  {
+    "guess": "version control",
+    "member": false,
+    "name": "version control",
+    "tier": "off-by-one",
+    "why": "Version control is a general software category, not a named build tool."
+  }
+]
+
+

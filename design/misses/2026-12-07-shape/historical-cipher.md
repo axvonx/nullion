@@ -1,0 +1,343 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## historical-cipher · Name a historical cipher
+- 11B-X-1371 · ×1
+- 1400s · ×1
+- 1500s · ×1
+- 1600s · ×1
+- 17th Century Silver disk by Nicolas Bion · ×1
+- 17th century · ×1
+- 90si · ×1
+- AN/CSZ-6 · ×1
+- AN/CYZ-10 · ×1
+- AN/PSQ-188 · ×1
+- AN/UXC-10 · ×1
+- ANTSEC 2001 · ×1
+- ASAM 5 · ×1
+- Algorithms · ×1
+- Allied · ×1
+- Auctioneer · ×1
+- AuthenTec · ×1
+- Authenticated encryption · ×1
+- BID/08/2 · ×1
+- BID/08/3 · ×1
+- BID/08/5 · ×1
+- BID/08/6 · ×1
+- BID/08/7 · ×1
+- BID/08/8 · ×1
+- BID/1100 · ×1
+- BID/1650 · ×1
+- BID/2200 · ×1
+- BID/2510 · ×1
+- BID/2510/16 · ×1
+- BLACKJACK · ×1
+- Backgrounds · ×1
+- Bletchley Park Enigma Event 2009 · ×1
+- Bletchley Park Enigma Event 2009 Exhibits and exhibitors · ×1
+- Bob Lord's Crypto Pages · ×1
+- Brooke Clarke's Crypto Machines · ×1
+- Burst Encoders · ×1
+- Butterscotch · ×1
+- C 3 · ×1
+- CAST-128 · ×1
+- CAST-256 · ×1
+- CCD-8045 · ×1
+- CCM/SIGABA · ×1
+- CCM/Typex · ×1
+- CIPHER MACHINES AND CRYPTOLOGY · ×1
+- CIPHERUNICORN-A · ×1
+- CIPHERUNICORN-E · ×1
+- CRYPTOMATIC · ×1
+- CRYPTREC · ×1
+- CSA-7000 · ×1
+- CSA-8000 · ×1
+- CSD-4100 · ×1
+- CSP-1500 · ×1
+- CSP-1600 · ×1
+- CSP-1700 · ×1
+- CSP-2900 · ×1
+- CSP-888/889 · ×1
+- CVAS III · ×1
+- CX-52/30 · ×1
+- Carpentier · ×1
+- Categories · ×1
+- Cipher Machines · ×1
+- Cipher Machines Timeline · ×1
+- Cipher Machines and Cryptology · ×1
+- Code Books · ×1
+- Code International Lugagne · ×1
+- Code Tables · ×1
+- Code Tables Still in use · ×1
+- Codebooks · ×1
+- Colossus · ×1
+- Compumatica · ×1
+- Concord-Eracom · ×1
+- Criptograph · ×1
+- Cryptanalysis · ×1
+- Cryptanalysis with Hollerith Cards · ×1
+- Cryptauphyl · ×1
+- Crypto Machines · ×1
+- Crypto Pages · ×1
+- CryptoCellarCryptology and Its History · ×1
+- CryptoMuseum · ×1
+- Cryptocom · ×1
+- Cryptogram of Olivier Levasseur · ×1
+- Cryptograph-CR · ×1
+- Cryptographic hash function · ×1
+- Cryptographic protocol Authentication protocol · ×1
+- Cryptographically secure pseudorandom number generator · ×1
+- Cryptomatic · ×1
+- Cryptophone · ×1
+- Cryptrol · ×1
+- Cyclometer · ×1
+- Cyrillic · ×1
+- Czechoslovakia · ×1
+- DCE-8045 · ×1
+- DSP-9000 · ×1
+- DTD-7962-T2 · ×1
+- DWBST 55 · ×1
+- David Hamer's Cryptologic Pages · ×1
+- Dirk Rijmenants' Cipher Machines and Cryptology · ×1
+- Disk & Strip Ciphers · ×1
+- ECIES-KEM · ×1
+- ED 6/2 · ×1
+- ELCRO-family · ×1
+- EX 1-4D · ×1
+- Electronic · ×1
+- Electronic Message Units · ×1
+- Elonka Dunin 's list of famous unsolved codes and ciphers · ×1
+- Encrypted Post-Cards & Letters · ×1
+- Enigma Power Supply Unit · ×1
+- Ertel-Werk · ×1
+- FCU-8045 · ×1
+- FIPS PUB 113 · ×1
+- Fascinator · ×1
+- Fibonacci shift registers · ×1
+- Fox-Crypto · ×1
+- Frank Byron Rowlett Papers · ×1
+- Frequency Changer No. 6AC/3 · ×1
+- Frode Weierud's CryptoCellarCryptology and Its History · ×1
+- GCD-Φ 2000 · ×1
+- GE STU-III/LCT · ×1
+- Geheimschreiber · ×1
+- Giddings Field Message Book · ×1
+- Glossary · ×1
+- Gretacoder · ×1
+- Grilles · ×1
+- HAVEQUICK · ×1
+- HAVEQUICK SAVILLE SCIP SKIPJACK WALBURN · ×1
+- Hagelin Machines · ×1
+- Hardware Security Modules · ×1
+- Hash function Cryptographic hash function · ×1
+- Hitlermühle · ×1
+- Hotlines · ×1
+- IDEA NXT · ×1
+- ISO/IEC 9797-1 · ×1
+- Image of the Month · ×1
+- Indictor · ×1
+- InfoGuard · ×1
+- Information-theoretic security · ×1
+- Jerry Proc's Crypto Machines · ×1
+- KED-3400 · ×1
+- KL-51 RACE · ×1
+- KRIPTO System Beyer · ×1
+- KRISTALL · ×1
+- KRYAPP-301 · ×1
+- KVL-3000 · ×1
+- KY-6127/M · ×1
+- KY-879/P · ×1
+- Key Gun · ×1
+- Key Guns · ×1
+- Kongsberg · ×1
+- Kryptofon · ×1
+- Kryptos · ×1
+- LILI-128 · ×1
+- LOKI89/91 · ×1
+- Lamberton · ×1
+- LanGuard · ×1
+- Lawrence Secret Code-Maker · ×1
+- Learn how and when to remove this message · ×1
+- Lehmkuhl · ×1
+- Little Orphan Annie Decoder · ×1
+- Lorenz SZ42 machine cipher · ×1
+- Lorenz Schlüsselzusatz SZ-40/42 · ×1
+- MA-4014B · ×1
+- MDL-4100 · ×1
+- MDT-9100 · ×1
+- MDT-project · ×1
+- MSC-2001 · ×1
+- MTM-5000 · ×1
+- MULTI-S01 · ×1
+- MX-18290 · ×1
+- MYK-185A · ×1
+- Main crypto page Glossary Manufacturers index · ×1
+- Manufacturers · ×1
+- Message authentication code · ×1
+- Miniflex · ×1
+- Moscow-Washington Hotline · ×1
+- Motorola · ×1
+- Motorola STU-III / SECTEL · ×1
+- Mykotronx · ×1
+- Myosotis · ×1
+- NBSV 45 · ×1
+- National Cryptologic Museum · ×1
+- Netherlands · ×1
+- OA-8990/P · ×1
+- OMI-Nistri · ×1
+- One-Time-Tape Devices · ×1
+- PARKHILL · ×1
+- PDLX-6141 · ×1
+- PGEb-96-2 · ×1
+- PRC-6515 · ×1
+- PRM-4515 · ×1
+- PRM-4735 · ×1
+- PSEC-KEM · ×1
+- PX-1000Cr · ×1
+- Palladium · ×1
+- Paper Alphabets · ×1
+- Paravant Computer Systems Inc · ×1
+- Parolen- und Gesprächstabelle · ×1
+- Paul Reuvers & Marc Simons CryptoMuseum · ×1
+- Picoflex · ×1
+- Pijnenburg · ×1
+- Polyalphabetic Ciphers · ×1
+- Post-quantum cryptography · ×1
+- Quantum key distribution · ×1
+- RCA STU-III · ×1
+- RIPEMD-160 · ×1
+- RSA-OAEP · ×1
+- Radio Orphan Annie Decoder · ×1
+- Random Key Generators · ×1
+- Random number generation · ×1
+- Raytheon · ×1
+- Ricky McCormick's encrypted notes · ×1
+- Rotors · ×1
+- Rotors The heart of the maze which scrambles alphabets · ×1
+- SA 5030 · ×1
+- SA 5063/0 · ×1
+- SA 5063/1 · ×1
+- SAUTERNE · ×1
+- SCIMITAR · ×1
+- SECTEL 1500 · ×1
+- SECTEL 2500 · ×1
+- SECTEL 3500 · ×1
+- SECTEL 9600 · ×1
+- SHACAL-1 · ×1
+- SHACAL-2 · ×1
+- SIGJINGS · ×1
+- SKIPJACK · ×1
+- STU-II/B · ×1
+- STU-III/A · ×1
+- STU-III/MPT · ×1
+- STU-III/R · ×1
+- STURGEON · ×1
+- SZ-40 TUNNY · ×1
+- SZ-40/42 · ×1
+- Satcolex · ×1
+- Schreibende Enigma · ×1
+- Schreibmax · ×1
+- Secraphone · ×1
+- Securealink · ×1
+- Securenet · ×1
+- Sentyron · ×1
+- Signalbuch · ×1
+- Silk Covert One-Time-Pads · ×1
+- Simulations · ×1
+- Simulators · ×1
+- Snom 870 CryptoPhone Edition · ×1
+- Soviet Machines · ×1
+- Spectrum · ×1
+- Swiss NEMA · ×1
+- Swiss NEMA An improved version of the German Enigma · ×1
+- Switzerland · ×1
+- T-1000-CA · ×1
+- T-1285-CA · ×1
+- T-2000/II · ×1
+- T-3000/II · ×1
+- TCE-621/B · ×1
+- TCE-621/M · ×1
+- TDS-2003 · ×1
+- TDS-2004 · ×1
+- TDS-2004M · ×1
+- TGC-5578 · ×1
+- TP-845-A · ×1
+- TS-21 BLACKJACK · ×1
+- TSD-3600 · ×1
+- TSEC/KL-7 · ×1
+- TST-1221 · ×1
+- TST-1530 · ×1
+- TST-3010 · ×1
+- TST-3550 · ×1
+- TST-4043 · ×1
+- TST-7595 · ×1
+- TST-7700 · ×1
+- TST-7790 · ×1
+- TST-9667 · ×1
+- TST-9669 · ×1
+- TVC-9000 · ×1
+- TVC-9001 · ×1
+- TVC-9003 · ×1
+- TVC-9004 · ×1
+- TX-1020C · ×1
+- Telefunken · ×1
+- Telekrypton · ×1
+- Telephone Manufacturing Company · ×1
+- Telephones · ×1
+- Telestar · ×1
+- The Adventure of the Dancing Men · ×1
+- The Cook Cryptograph · ×1
+- The Hebern Code Machine · ×1
+- The Magic Words are Squeamish Ossifrage · ×1
+- Tom Perera's Cipher Machines · ×1
+- Toys & Related Items · ×1
+- Transpositeur · ×1
+- Transvertex · ×1
+- Undeciphered writing systems · ×1
+- Underwood Code Machine · ×1
+- Wahllückenwalze · ×1
+- Washington-Moscow Hotline · ×1
+- X Lai · ×1
+- Yugoslavia · ×1
+- Zellweger · ×1
+- algorithms · ×1
+- brute force attack · ×1
+- cellular phone · ×1
+- chosen-ciphertext attacks · ×1
+- chosen-plaintext attacks · ×1
+- ciphertext · ×1
+- ciphertext-only attack · ×1
+- ciphertexts · ×1
+- computer science · ×1
+- concealment ciphers · ×1
+- contact · ×1
+- cryptograms · ×1
+- cryptography · ×1
+- decryption · ×1
+- discrete logarithm · ×1
+- donation · ×1
+- electronic commerce · ×1
+- engineering · ×1
+- export of cryptography · ×1
+- fr · ×1
+- frequency analysis · ×1
+- general references · ×1
+- improve this article · ×1
+- information · ×1
+- inline citations · ×1
+- introducing · ×1
+- known-plaintext attacks · ×1
+- list of famous unsolved codes and ciphers · ×1
+- main crypto page · ×1
+- mathematics · ×1
+- outline · ×1
+- plaintext · ×1
+- polyalphabetic substitution cipher · ×1
+- sister projects · ×1
+- sponge function · ×1
+- stream ciphers · ×1
+- strong cryptography · ×1
+- substitution ciphers · ×1
+- transposition ciphers · ×1
+- v t e Classical cryptography · ×1
+- website · ×1
+

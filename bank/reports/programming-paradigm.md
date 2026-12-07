@@ -194,3 +194,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/programming-paradigm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (16): Agent-oriented programming, Applicative programming, Automatic mutual exclusion, Class-based, Distributed programming, Higher-order programming, Unstructured programming, Object-based programming, Parallel programming model, Partitioned global address space, Production system, Rule-based programming, Service-oriented programming, Visual programming, Attribute-oriented programming, Invariant-based.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 5.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:17 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Point-free style, von Neumann languages, Attribute-oriented, Programming by demonstration, Programming by example.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/programming-paradigm.md: 1.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).

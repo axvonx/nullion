@@ -1,0 +1,1401 @@
+# Missed-guess triage: elliptic-curve.md (2026-12-07)
+
+## elliptic-curve · Name an elliptic curve
+
+- ANSSI FRP256v1 (×1): already in the bank
+- / crypto (×1): not an answer: A path fragment, not the name of any elliptic curve.
+- / ec (×1): not an answer: A path fragment, not the name of any elliptic curve.
+- 0x00,0x00 (×1): not an answer: Reserved value in the TLS supported-groups registry, not a named curve.
+- 0x00,0x01 (×1): the model's name 'sect163k1' is already in the bank: TLS named-curve ID 1 in RFC 4492 is sect163k1, a binary-field Koblitz curve.
+- 0x00,0x02 (×1): **to the Inbox** as sect163r1 (heisenbug): TLS named-curve ID 2 in RFC 4492 is sect163r1, a binary-field curve.
+- 0x00,0x03 (×1): the model's name 'sect163r2' is already in the bank: TLS named-curve ID 3 in RFC 4492 is sect163r2, a binary-field curve (NIST B-163).
+- 0x00,0x04 (×1): the model's name 'sect193r1' is already in the bank: TLS named-curve ID 4 in RFC 4492 is sect193r1, a binary-field curve.
+- 0x00,0x05 (×1): the model's name 'sect193r2' is already in the bank: TLS named-curve ID 5 in RFC 4492 is sect193r2, a binary-field curve.
+- 0x00,0x06 (×1): the model's name 'sect233k1' is already in the bank: TLS named-curve ID 6 in RFC 4492 is sect233k1, a binary-field Koblitz curve (NIST K-233).
+- 0x00,0x07 (×1): the model's name 'sect233r1' is already in the bank: TLS named-curve ID 7 in RFC 4492 is sect233r1, a binary-field curve (NIST B-233).
+- 0x00,0x08 (×1): the model's name 'sect239k1' is already in the bank: TLS named-curve ID 8 in RFC 4492 is sect239k1, a binary-field Koblitz curve.
+- 0x00,0x09 (×1): the model's name 'sect283k1' is already in the bank: TLS named-curve ID 9 in RFC 4492 is sect283k1, a binary-field Koblitz curve (NIST K-283).
+- 0x00,0x0A (×1): the model's name 'sect283r1' is already in the bank: TLS named-curve ID 10 in RFC 4492 is sect283r1, a binary-field curve (NIST B-283).
+- 0x00,0x0B (×1): the model's name 'sect409k1' is already in the bank: TLS named-curve ID 11 in RFC 4492 is sect409k1, a binary-field Koblitz curve (NIST K-409).
+- 0x00,0x0C (×1): the model's name 'sect409r1' is already in the bank: TLS named-curve ID 12 in RFC 4492 is sect409r1, a binary-field curve (NIST B-409).
+- 0x00,0x0D (×1): the model's name 'sect571k1' is already in the bank: TLS named-curve ID 13 in RFC 4492 is sect571k1, a binary-field Koblitz curve (NIST K-571).
+- 0x00,0x0E (×1): the model's name 'sect571r1' is already in the bank: TLS named-curve ID 14 in RFC 4492 is sect571r1, a binary-field curve (NIST B-571).
+- 0x00,0x0F (×1): **to the Inbox** as secp160k1 (heisenbug): TLS named-curve ID 15 in RFC 4492 is secp160k1, a prime-field Koblitz curve (SEC 2).
+- 0x00,0x10 (×1): **to the Inbox** as secp160r1 (heisenbug): TLS named-curve ID 16 in RFC 4492 is secp160r1, a prime-field curve defined in SEC 2.
+- 0x00,0x11 (×1): **to the Inbox** as secp160r2 (heisenbug): TLS named-curve ID 17 in RFC 4492 is secp160r2, a prime-field curve defined in SEC 2.
+- 0x00,0x12 (×1): the model's name 'secp192k1' is already in the bank: TLS named-curve ID 18 in RFC 4492 is secp192k1, a prime-field Koblitz curve (SEC 2).
+- 0x00,0x13 (×1): the model's name 'secp192r1' is already in the bank: TLS named-curve ID 19 in RFC 4492 is secp192r1, the NIST P-192 curve.
+- 0x00,0x14 (×1): the model's name 'secp224k1' is already in the bank: TLS named-curve ID 20 in RFC 4492 is secp224k1, a prime-field Koblitz curve (SEC 2).
+- 0x00,0x15 (×1): the model's name 'secp224r1' is already in the bank: TLS named-curve ID 21 in RFC 4492 is secp224r1, the NIST P-224 curve.
+- 0x00,0x16 (×1): the model's name 'secp256k1' is already in the bank: TLS named-curve ID 22 in RFC 4492 is secp256k1, the Koblitz curve used by Bitcoin and other systems.
+- 0x00,0x17 (×1): the model's name 'secp256r1' is already in the bank: IANA TLS supported groups codepoint 0x0017 is secp256r1 (NIST P-256), defined in RFC 8422.
+- 0x00,0x18 (×1): the model's name 'secp384r1' is already in the bank: IANA TLS supported groups codepoint 0x0018 is secp384r1 (NIST P-384), defined in RFC 8422.
+- 0x00,0x19 (×1): the model's name 'secp521r1' is already in the bank: IANA TLS supported groups codepoint 0x0019 is secp521r1 (NIST P-521), defined in RFC 8422.
+- 0x00,0x1A (×1): **to the Inbox** as brainpoolP256r1tls13 (race): IANA TLS supported groups codepoint 0x001A is brainpoolP256r1tls13, defined in RFC 8734.
+- 0x00,0x1B (×1): **to the Inbox** as brainpoolP384r1tls13 (race): IANA TLS supported groups codepoint 0x001B is brainpoolP384r1tls13, defined in RFC 8734.
+- 0x00,0x1C-1D (×1): **to the Inbox** as x25519 (npe): Range covers 0x001C (brainpoolP512r1tls13, RFC 8734) and 0x001D, which is x25519 from RFC 7748.
+- 0x00,0x1E (×1): **to the Inbox** as x448 (leak): IANA TLS supported groups codepoint 0x001E is x448, defined in RFC 7748.
+- 0x00,0x1F (×1): **to the Inbox** (judge unsure) as 0x00,0x1F (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x20 (×1): **to the Inbox** (judge unsure) as 0x00,0x20 (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x21 (×1): **to the Inbox** (judge unsure) as 0x00,0x21 (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x22 (×1): **to the Inbox** as GC256A (heisenbug): TLS supported groups codepoint 0x0022 is GC256A, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x23 (×1): **to the Inbox** as GC256B (heisenbug): TLS supported groups codepoint 0x0023 is GC256B, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x24 (×1): **to the Inbox** as GC256C (heisenbug): TLS supported groups codepoint 0x0024 is GC256C, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x25 (×1): **to the Inbox** as GC256D (heisenbug): TLS supported groups codepoint 0x0025 is GC256D, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x26 (×1): **to the Inbox** as GC512A (heisenbug): TLS supported groups codepoint 0x0026 is GC512A, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x27 (×1): **to the Inbox** as GC512B (heisenbug): TLS supported groups codepoint 0x0027 is GC512B, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x28 (×1): **to the Inbox** as GC512C (heisenbug): TLS supported groups codepoint 0x0028 is GC512C, a GOST R 34.10-2012 curve from the Russian TLS GOST draft.
+- 0x00,0x29 (×1): **to the Inbox** as curveSM2 (race): TLS supported groups codepoint 0x0029 is curveSM2, the Chinese SM2 elliptic curve from GB/T 32918.
+- 0x00,0x2A (×1): **to the Inbox** (judge unsure) as 0x00,0x2A (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x2B (×1): **to the Inbox** (judge unsure) as 0x00,0x2B (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x2C (×1): **to the Inbox** (judge unsure) as 0x00,0x2C (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x2D (×1): **to the Inbox** (judge unsure) as 0x00,0x2D (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x2E (×1): **to the Inbox** (judge unsure) as 0x00,0x2E (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x2F (×1): **to the Inbox** (judge unsure) as 0x00,0x2F (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x30 (×1): **to the Inbox** (judge unsure) as 0x00,0x30 (heisenbug): I cannot confirm a named curve at this TLS supported groups codepoint.
+- 0x00,0x31 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x32 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x33 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x34 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x35 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x36 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x37 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x38 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x39 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3A (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3B (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3C (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3D (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3E (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x3F (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x40 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x41 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x42 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x43 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x44 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x45 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x46 (×1): not an answer: Raw two-byte hex value, not a named elliptic curve.
+- 0x00,0x47-4F (×1): not an answer: Hex range of byte values, not a named elliptic curve.
+- 0x00,0x50-58 (×1): not an answer: Hex range of byte values, not a named elliptic curve.
+- 0x00,0x59-5C (×1): not an answer: Hex range of byte values, not a named elliptic curve.
+- 0x00,0x5D-5F (×1): not an answer: A TLS cipher suite code point range, not a named elliptic curve.
+- 0x00,0x60-66 (×1): not an answer: A TLS cipher suite code point range, not a named elliptic curve.
+- 0x00,0x67 (×1): not an answer: A TLS cipher suite code point (TLS_DHE_RSA_WITH_AES_128_CBC_SHA256), not an elliptic curve.
+- 0x00,0x68 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x69 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x6A (×1): not an answer: A TLS cipher suite code point (TLS_DHE_DSS_WITH_AES_256_CBC_SHA256), not an elliptic curve.
+- 0x00,0x6B (×1): not an answer: A TLS cipher suite code point (TLS_DHE_RSA_WITH_AES_256_CBC_SHA256), not an elliptic curve.
+- 0x00,0x6C (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x6D (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x6E (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x6F (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x70 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x71 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x72 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x73 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x74-83 (×1): not an answer: A TLS cipher suite code point range, not a named elliptic curve.
+- 0x00,0x84 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x85 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x86 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x87 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x88 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x89 (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x8A (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x8B (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x8C (×1): not an answer: A TLS cipher suite code point, not an elliptic curve.
+- 0x00,0x8D (×1): **to the Inbox** (judge unsure) as 0x00,0x8D (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x8E (×1): **to the Inbox** (judge unsure) as 0x00,0x8E (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x8F (×1): **to the Inbox** (judge unsure) as 0x00,0x8F (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x90 (×1): **to the Inbox** (judge unsure) as 0x00,0x90 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x91 (×1): **to the Inbox** (judge unsure) as 0x00,0x91 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x92 (×1): **to the Inbox** (judge unsure) as 0x00,0x92 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x93 (×1): **to the Inbox** (judge unsure) as 0x00,0x93 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x94 (×1): **to the Inbox** (judge unsure) as 0x00,0x94 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x95 (×1): **to the Inbox** (judge unsure) as 0x00,0x95 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x96 (×1): **to the Inbox** (judge unsure) as 0x00,0x96 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x97 (×1): **to the Inbox** (judge unsure) as 0x00,0x97 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x98 (×1): **to the Inbox** (judge unsure) as 0x00,0x98 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x99 (×1): **to the Inbox** (judge unsure) as 0x00,0x99 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9A (×1): **to the Inbox** (judge unsure) as 0x00,0x9A (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9B (×1): **to the Inbox** (judge unsure) as 0x00,0x9B (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9C (×1): **to the Inbox** (judge unsure) as 0x00,0x9C (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9D (×1): **to the Inbox** (judge unsure) as 0x00,0x9D (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9E (×1): **to the Inbox** (judge unsure) as 0x00,0x9E (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0x9F (×1): **to the Inbox** (judge unsure) as 0x00,0x9F (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA0 (×1): **to the Inbox** (judge unsure) as 0x00,0xA0 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA1 (×1): **to the Inbox** (judge unsure) as 0x00,0xA1 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA2 (×1): **to the Inbox** (judge unsure) as 0x00,0xA2 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA3 (×1): **to the Inbox** (judge unsure) as 0x00,0xA3 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA4 (×1): **to the Inbox** (judge unsure) as 0x00,0xA4 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA5 (×1): **to the Inbox** (judge unsure) as 0x00,0xA5 (heisenbug): A hex byte code, not a recognised curve name; it may be a registry ID but I cannot confirm which curve, if any.
+- 0x00,0xA6 (×1): **to the Inbox** (judge unsure) as 0x00,0xA6 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xA7 (×1): **to the Inbox** (judge unsure) as 0x00,0xA7 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xA8 (×1): **to the Inbox** (judge unsure) as 0x00,0xA8 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xA9 (×1): **to the Inbox** (judge unsure) as 0x00,0xA9 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAA (×1): **to the Inbox** (judge unsure) as 0x00,0xAA (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAB (×1): **to the Inbox** (judge unsure) as 0x00,0xAB (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAC (×1): **to the Inbox** (judge unsure) as 0x00,0xAC (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAD (×1): **to the Inbox** (judge unsure) as 0x00,0xAD (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAE (×1): **to the Inbox** (judge unsure) as 0x00,0xAE (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xAF (×1): **to the Inbox** (judge unsure) as 0x00,0xAF (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB0 (×1): **to the Inbox** (judge unsure) as 0x00,0xB0 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB1 (×1): **to the Inbox** (judge unsure) as 0x00,0xB1 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB2 (×1): **to the Inbox** (judge unsure) as 0x00,0xB2 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB3 (×1): **to the Inbox** (judge unsure) as 0x00,0xB3 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB4 (×1): **to the Inbox** (judge unsure) as 0x00,0xB4 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB5 (×1): **to the Inbox** (judge unsure) as 0x00,0xB5 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB6 (×1): **to the Inbox** (judge unsure) as 0x00,0xB6 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB7 (×1): **to the Inbox** (judge unsure) as 0x00,0xB7 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB8 (×1): **to the Inbox** (judge unsure) as 0x00,0xB8 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xB9 (×1): **to the Inbox** (judge unsure) as 0x00,0xB9 (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBA (×1): **to the Inbox** (judge unsure) as 0x00,0xBA (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBB (×1): **to the Inbox** (judge unsure) as 0x00,0xBB (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBC (×1): **to the Inbox** (judge unsure) as 0x00,0xBC (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBD (×1): **to the Inbox** (judge unsure) as 0x00,0xBD (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBE (×1): **to the Inbox** (judge unsure) as 0x00,0xBE (heisenbug): Raw hex code rather than a curve name; it may map to a registry ID, so a reviewer should check.
+- 0x00,0xBF (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC0 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC1 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC2 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC3 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC4 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC5 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC6 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC7 (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x00,0xC8-FE (×1): not an answer: A byte range, not a named elliptic curve.
+- 0x00,0xFF (×1): not an answer: A raw byte pair, not a named elliptic curve.
+- 0x0000 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0000-0x0200 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0000-0xfeff (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0001 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0002 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0003-0xfeff (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x01-09,* (×1): not an answer: A wildcard pattern, not a named elliptic curve.
+- 0x0201 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0202 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0203 (×1): not an answer: A hex value, not a named elliptic curve.
+- 0x0204-0x0400 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0401 (×1): not an answer: TLS signature scheme rsa_pkcs1_sha256, not an elliptic curve.
+- 0x0402 (×1): not an answer: A TLS signature-algorithm code point, not an elliptic curve.
+- 0x0403 (×1): not an answer: TLS signature scheme ecdsa_secp256r1_sha256, not an elliptic curve.
+- 0x0404-0x041F (×1): not an answer: A hex range, not a single named curve.
+- 0x0420 (×1): **to the Inbox** (judge unsure) as 0x0420 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0421-0x0500 (×1): not an answer: A hex range, not a single named curve.
+- 0x0501 (×1): **to the Inbox** (judge unsure) as 0x0501 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0502 (×1): **to the Inbox** (judge unsure) as 0x0502 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0503 (×1): **to the Inbox** (judge unsure) as 0x0503 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0504-0x051F (×1): not an answer: A hex range, not a single named curve.
+- 0x0520 (×1): **to the Inbox** (judge unsure) as 0x0520 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0521-0x0600 (×1): not an answer: A hex range, not a single named curve.
+- 0x0601 (×1): **to the Inbox** (judge unsure) as 0x0601 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0602 (×1): **to the Inbox** (judge unsure) as 0x0602 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0603 (×1): **to the Inbox** (judge unsure) as 0x0603 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0604-0x061F (×1): not an answer: A hex range, not a single named curve.
+- 0x0620 (×1): **to the Inbox** (judge unsure) as 0x0620 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0621-0x0703 (×1): not an answer: A hex range, not a single named curve.
+- 0x0704 (×1): **to the Inbox** (judge unsure) as 0x0704 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0705 (×1): **to the Inbox** (judge unsure) as 0x0705 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0706 (×1): **to the Inbox** (judge unsure) as 0x0706 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0707 (×1): **to the Inbox** (judge unsure) as 0x0707 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0708 (×1): **to the Inbox** (judge unsure) as 0x0708 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x0709 (×1): **to the Inbox** (judge unsure) as 0x0709 (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x070A (×1): **to the Inbox** (judge unsure) as 0x070A (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x070B (×1): **to the Inbox** (judge unsure) as 0x070B (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x070C (×1): **to the Inbox** (judge unsure) as 0x070C (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x070D (×1): **to the Inbox** (judge unsure) as 0x070D (heisenbug): Bare hex code; I cannot tell whether it maps to a named curve, so a reviewer should check the source.
+- 0x070E (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x070F (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0710 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0711 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0712 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0713-0x07FF (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x0800-0x0803 (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x0804 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0805 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0806 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0807 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0808 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0809 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x080A (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x080B (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x080C-0x0819 (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x081A (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x081B (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x081C (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x081D-0x083F (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x0840 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0841 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0842-0x08FF (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x0900-0x0903 (×1): not an answer: A hex range, not the name of a named elliptic curve.
+- 0x0904 (×1): not an answer: A bare hex code, not the name of a named elliptic curve.
+- 0x0905 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0906 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0907-0x0910 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0911 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0912 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0913 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0914 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0915 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0916 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0917 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0918 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x0919 (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x091A (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x091B (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x091C (×1): not an answer: A hex code point, not a named elliptic curve.
+- 0x091D-0x09FF (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0A,0x00-09 (×1): not an answer: A byte pattern, not a named elliptic curve.
+- 0x0A,0x0A (×1): not an answer: A byte pattern, not a named elliptic curve.
+- 0x0A,0x0B-FF (×1): not an answer: A byte pattern, not a named elliptic curve.
+- 0x0A00-0x0A03 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0A04-0x0AFF (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0B-12,* (×1): not an answer: A byte pattern with a wildcard, not a named elliptic curve.
+- 0x0B00-0x0B03 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0B04-0x0BFF (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0C00-0x0C03 (×1): not an answer: A hex range, not a named elliptic curve.
+- 0x0C04-0x0CFF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0D00-0x0D03 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0D04-0x0DFF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0E00-0x0E03 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0E04-0x0EFF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0F00-0x0F03 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x0F04-0x0FFF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1000-0x1003 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1004-0x10FF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1100-0x1103 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1104-0x11FF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1200-0x1203 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1204-0x12FF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x13,0x00 (×1): not an answer: A two-byte TLS-style code point, not a named elliptic curve.
+- 0x13,0x01 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x02 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x03 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x04 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x05 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x06 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x07 (×1): not an answer: A two-byte TLS-style code point (a cipher suite id), not a named elliptic curve.
+- 0x13,0x08-FF (×1): not an answer: A range of two-byte TLS-style code points, not a named elliptic curve.
+- 0x1300-0x1303 (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x1304-0x13FF (×1): not an answer: A hex code-point range, not a named elliptic curve.
+- 0x14-19,* (×1): not an answer: A wildcard range of record-type code points, not a named elliptic curve.
+- 0x1400-0x1403 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1404-0x14FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1500-0x1503 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1504-0x15FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1600-0x1603 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1604-0x16FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1700-0x1703 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1704-0x17FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1800-0x1803 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1804-0x18FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1900-0x1903 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1904-0x19FF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1A,0x00-19 (×1): not an answer: A hex byte pattern, not the name of an elliptic curve.
+- 0x1A,0x1A (×1): not an answer: A hex byte pair, not the name of an elliptic curve.
+- 0x1A,0x1B-FF (×1): not an answer: A hex byte pattern, not the name of an elliptic curve.
+- 0x1A00-0x1A03 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1A04-0x1AFF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1B-29,* (×1): not an answer: A wildcard hex pattern, not the name of an elliptic curve.
+- 0x1B00-0x1B03 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1B04-0x1BFF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1C00-0x1C03 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1C04-0x1CFF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1D00-0x1D03 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1D04-0x1DFF (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1E00-0x1E03 (×1): not an answer: A hex range, not the name of an elliptic curve.
+- 0x1E04-0x1EFF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x1F00-0x1F03 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x1F04-0x1FFF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2000-0x2003 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2004-0x20FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2100-0x2103 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2104-0x21FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2200-0x2203 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2204-0x22FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2300-0x2303 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2304-0x23FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2400-0x2403 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2404-0x24FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2500-0x2503 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2504-0x25FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2600-0x2603 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2604-0x26FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2700-0x2703 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2704-0x27FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2800-0x2803 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2804-0x28FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2900-0x2903 (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2904-0x29FF (×1): not an answer: A hexadecimal address range, not a named elliptic curve.
+- 0x2A,0x00-29 (×1): not an answer: Malformed hexadecimal byte sequence, not a named elliptic curve.
+- 0x2A,0x2A (×1): not an answer: Hexadecimal byte pair, not a named elliptic curve.
+- 0x2A,0x2B-FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2A00-0x2A03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2A04-0x2AFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2B-39,* (×1): not an answer: A hex pattern with wildcard, not an elliptic curve name.
+- 0x2B00-0x2B03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2B04-0x2BFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2C00-0x2C03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2C04-0x2CFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2D00-0x2D03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2D04-0x2DFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2E00-0x2E03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2E04-0x2EFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2F00-0x2F03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x2F04-0x2FFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3000-0x3003 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3004-0x30FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3100-0x3103 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3104-0x31FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3200-0x3203 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3204-0x32FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3300-0x3303 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3304-0x33FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3400-0x3403 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3404-0x34FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3500-0x3503 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x3504-0x35FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3600-0x3603 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3604-0x36FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3700-0x3703 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3704-0x37FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3800-0x3803 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3804-0x38FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3900-0x3903 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3904-0x39FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3A,0x00-39 (×1): not an answer: A hex byte range pattern, not a named elliptic curve.
+- 0x3A,0x3A (×1): not an answer: A pair of hex bytes, not a named elliptic curve.
+- 0x3A,0x3B-FF (×1): not an answer: A hex byte range pattern, not a named elliptic curve.
+- 0x3A00-0x3A03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3A04-0x3AFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3B-49,* (×1): not an answer: A wildcard hex pattern, not a named elliptic curve.
+- 0x3B00-0x3B03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3B04-0x3BFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3C00-0x3C03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3C04-0x3CFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3D00-0x3D03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3D04-0x3DFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3E00-0x3E03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3E04-0x3EFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3F00-0x3F03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x3F04-0x3FFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4000-0x4003 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4004-0x40FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4100-0x4103 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4104-0x41FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4200-0x4203 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4204-0x42FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4300-0x4303 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4304-0x43FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4400-0x4403 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4404-0x44FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4500-0x4503 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4504-0x45FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4600-0x4603 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4604-0x46FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4700-0x4703 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4704-0x47FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4800-0x4803 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4804-0x48FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4900-0x4903 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4904-0x49FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4A,0x00-49 (×1): not an answer: A byte-range fragment, not a named elliptic curve.
+- 0x4A,0x4A (×1): not an answer: A pair of hex bytes, not a named elliptic curve.
+- 0x4A,0x4B-FF (×1): not an answer: A byte-range fragment, not a named elliptic curve.
+- 0x4A00-0x4A03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4A04-0x4AFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4B-55,* (×1): not an answer: Looks like a byte or address pattern, not a named elliptic curve.
+- 0x4B00-0x4B03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4B04-0x4BFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4C00-0x4C03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4C04-0x4CFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4D00-0x4D03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4D04-0x4DFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4E00-0x4E03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4E04-0x4EFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4F00-0x4F03 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x4F04-0x4FFF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5000-0x5003 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5004-0x50FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5100-0x5103 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5104-0x51FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5200-0x5203 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5204-0x52FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5300-0x5303 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5304-0x53FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5400-0x5403 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5404-0x54FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5500-0x5503 (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x5504-0x55FF (×1): not an answer: A hex address range, not a named elliptic curve.
+- 0x56,0x00 (×1): not an answer: A byte pair, not a named elliptic curve.
+- 0x56,0x01-FF (×1): not an answer: A byte range, not a named elliptic curve.
+- 0x5600-0x5603 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5604-0x56FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x57-59,* (×1): not an answer: A hex byte-range pattern, not the name of an elliptic curve.
+- 0x5700-0x5703 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5704-0x57FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5800-0x5803 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5804-0x58FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5900-0x5903 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5904-0x59FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5A,0x00-59 (×1): not an answer: A hex byte-range pattern, not the name of an elliptic curve.
+- 0x5A,0x5A (×1): not an answer: A pair of hex byte values, not the name of an elliptic curve.
+- 0x5A,0x5B-FF (×1): not an answer: A hex byte-range pattern, not the name of an elliptic curve.
+- 0x5A00-0x5A03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5A04-0x5AFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5B-69,* (×1): not an answer: A hex byte-range pattern, not the name of an elliptic curve.
+- 0x5B00-0x5B03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5B04-0x5BFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5C00-0x5C03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5C04-0x5CFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5D00-0x5D03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5D04-0x5DFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5E00-0x5E03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5E04-0x5EFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5F00-0x5F03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x5F04-0x5FFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0x6000-0x6003 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6004-0x60FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6100-0x6103 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6104-0x61FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6200-0x6203 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6204-0x62FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6300-0x6303 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6304-0x63FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6400-0x6403 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6404-0x64FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6500-0x6503 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6504-0x65FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6600-0x6603 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6604-0x66FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6700-0x6703 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6704-0x67FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6800-0x6803 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6804-0x68FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6900-0x6903 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6904-0x69FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6A,0x00-69 (×1): not an answer: Hex byte fragment, not a named elliptic curve.
+- 0x6A,0x6A (×1): not an answer: Hex byte pair, not a named elliptic curve.
+- 0x6A,0x6B-FF (×1): not an answer: Hex byte fragment, not a named elliptic curve.
+- 0x6A00-0x6A03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6A04-0x6AFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6B-79,* (×1): not an answer: Malformed hex notation, not a named elliptic curve.
+- 0x6B00-0x6B03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6B04-0x6BFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6C00-0x6C03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6C04-0x6CFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6D00-0x6D03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6D04-0x6DFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6E00-0x6E03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6E04-0x6EFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6F00-0x6F03 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x6F04-0x6FFF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7000-0x7003 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7004-0x70FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7100-0x7103 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7104-0x71FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7200-0x7203 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7204-0x72FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7300-0x7303 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7304-0x73FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7400-0x7403 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7404-0x74FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7500-0x7503 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7504-0x75FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7600-0x7603 (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7604-0x76FF (×1): not an answer: Hex address range, not a named elliptic curve.
+- 0x7700-0x7703 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7704-0x77FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7800-0x7803 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7804-0x78FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7900-0x7903 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7904-0x79FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7A,0x00-79 (×1): not an answer: A hex byte range, not an elliptic curve name.
+- 0x7A,0x7A (×1): not an answer: A pair of hex bytes, not an elliptic curve name.
+- 0x7A,0x7B-FF (×1): not an answer: A hex byte range, not an elliptic curve name.
+- 0x7A00-0x7A03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7A04-0x7AFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7B-89,* (×1): not an answer: A hex byte pattern with a wildcard, not an elliptic curve name.
+- 0x7B00-0x7B03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7B04-0x7BFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7C00-0x7C03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7C04-0x7CFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7D00-0x7D03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7D04-0x7DFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7E00-0x7E03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7E04-0x7EFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7F00-0x7F03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x7F04-0x7FFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x8000-0x8003 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x8004-0x80FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x8100-0x8103 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0x8104-0x81FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8200-0x8203 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8204-0x82FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8300-0x8303 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8304-0x83FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8400-0x8403 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8404-0x84FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8500-0x8503 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8504-0x85FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8600-0x8603 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8604-0x86FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8700-0x8703 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8704-0x87FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8800-0x8803 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8804-0x88FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8900-0x8903 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8904-0x89FF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8A,0x00-89 (×1): not an answer: A byte-pair pattern, not a named elliptic curve.
+- 0x8A,0x8A (×1): not an answer: A byte pair, not a named elliptic curve.
+- 0x8A,0x8B-FF (×1): not an answer: A byte-pair pattern, not a named elliptic curve.
+- 0x8A00-0x8A03 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8A04-0x8AFF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8B-99,* (×1): not an answer: A wildcard pattern, not a named elliptic curve.
+- 0x8B00-0x8B03 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8B04-0x8BFF (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0x8C00-0x8C03 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8C04-0x8CFF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8D00-0x8D03 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8D04-0x8DFF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8E00-0x8E03 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8E04-0x8EFF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8F00-0x8F03 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x8F04-0x8FFF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9000-0x9003 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9004-0x90FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9100-0x9103 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9104-0x91FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9200-0x9203 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9204-0x92FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9300-0x9303 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9304-0x93FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9400-0x9403 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9404-0x94FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9500-0x9503 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9504-0x95FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9600-0x9603 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9604-0x96FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9700-0x9703 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9704-0x97FF (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9800-0x9803 (×1): not an answer: This is a hexadecimal address range, not an elliptic curve name.
+- 0x9804-0x98FF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9900-0x9903 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9904-0x99FF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9A,0x00-99 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0x9A,0x9A (×1): not an answer: A pair of hex bytes, not a named elliptic curve.
+- 0x9A,0x9B-FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0x9A00-0x9A03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9A04-0x9AFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9B-A9,* (×1): not an answer: A hex range with a wildcard, not a named elliptic curve.
+- 0x9B00-0x9B03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9B04-0x9BFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9C00-0x9C03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9C04-0x9CFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9D00-0x9D03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9D04-0x9DFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9E00-0x9E03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9E04-0x9EFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9F00-0x9F03 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0x9F04-0x9FFF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA000-0xA003 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA004-0xA0FF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA100-0xA103 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA104-0xA1FF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA200-0xA203 (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA204-0xA2FF (×1): not an answer: A hex range of values, not a named elliptic curve.
+- 0xA300-0xA303 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA304-0xA3FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA400-0xA403 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA404-0xA4FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA500-0xA503 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA504-0xA5FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA600-0xA603 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA604-0xA6FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA700-0xA703 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA704-0xA7FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA800-0xA803 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA804-0xA8FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA900-0xA903 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xA904-0xA9FF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAA,0x00-A9 (×1): not an answer: A hex byte sequence or range, not a named elliptic curve.
+- 0xAA,0xAA (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xAA,0xAB-FF (×1): not an answer: A hex byte sequence or range, not a named elliptic curve.
+- 0xAA00-0xAA03 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAA04-0xAAFF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAB-B9,* (×1): not an answer: A hex byte range with a wildcard, not a named elliptic curve.
+- 0xAB00-0xAB03 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAB04-0xABFF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAC00-0xAC03 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAC04-0xACFF (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAD00-0xAD03 (×1): not an answer: A hex address or byte range, not a named elliptic curve.
+- 0xAD04-0xADFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xAE00-0xAE03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xAE04-0xAEFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xAF00-0xAF03 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xAF04-0xAFFF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB000-0xB003 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB004-0xB0FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB100-0xB103 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB104-0xB1FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB200-0xB203 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB204-0xB2FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB300-0xB303 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB304-0xB3FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB400-0xB403 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB404-0xB4FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB500-0xB503 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB504-0xB5FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB600-0xB603 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB604-0xB6FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB700-0xB703 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB704-0xB7FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB800-0xB803 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB804-0xB8FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB900-0xB903 (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xB904-0xB9FF (×1): not an answer: A hex address range, not an elliptic curve name.
+- 0xBA,0x00-B9 (×1): not an answer: A hex byte range, not the name of an elliptic curve.
+- 0xBA,0xBA (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xBA,0xBB-FF (×1): not an answer: A hex byte range, not the name of an elliptic curve.
+- 0xBA00-0xBA03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBA04-0xBAFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBB-BF,* (×1): not an answer: A hex range with a wildcard, not the name of an elliptic curve.
+- 0xBB00-0xBB03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBB04-0xBBFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBC00-0xBC03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBC04-0xBCFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBD00-0xBD03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBD04-0xBDFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBE00-0xBE03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBE04-0xBEFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBF00-0xBF03 (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xBF04-0xBFFF (×1): not an answer: A hex code range, not the name of an elliptic curve.
+- 0xC0,0x00 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x01 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x02 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x03 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x04 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x05 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x06 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x07 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x08 (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xC0,0x09 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0A (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0B (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0C (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0D (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0E (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x0F (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x10 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x11 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x12 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x13 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x14 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x15 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x16 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x17 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x18 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x19 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1A (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1B (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1C (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1D (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1E (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x1F (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x20 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x21 (×1): not an answer: TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x22 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x23 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x24 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x25 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x26 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x27 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x28 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x29 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2A (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2B (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2C (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2D (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2E (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x2F (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x30 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x31 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x32 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x33 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x34 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x35 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x36 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x37 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x38 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x39 (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x3A (×1): not an answer: This is a TLS cipher suite code point, not an elliptic curve.
+- 0xC0,0x3B (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x3C (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x3D (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x3E (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x3F (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x40 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x41 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x42 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x43 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x44 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x45 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x46 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x47 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x48 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x49 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4A (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4B (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4C (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4D (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4E (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x4F (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x50 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x51 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x52 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x53 (×1): not an answer: A hex byte pair is not a named elliptic curve.
+- 0xC0,0x54 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x55 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x56 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x57 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x58 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x59 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5A (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5B (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5C (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5D (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5E (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x5F (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x60 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x61 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x62 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x63 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x64 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x65 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x66 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x67 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x68 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x69 (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x6A (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x6B (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x6C (×1): not an answer: A hex TLS cipher-suite code point, not a named elliptic curve.
+- 0xC0,0x6D (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x6E (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x6F (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x70 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x71 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x72 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x73 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x74 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x75 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x76 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x77 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x78 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x79 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7A (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7B (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7C (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7D (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7E (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x7F (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x80 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x81 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x82 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x83 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x84 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x85 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0x86 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x87 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x88 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x89 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8A (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8B (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8C (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8D (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8E (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x8F (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x90 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x91 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x92 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x93 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x94 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x95 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x96 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x97 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x98 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x99 (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9A (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9B (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9C (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9D (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9E (×1): not an answer: Hex byte pair, not a named elliptic curve; it resembles a TLS cipher suite code point.
+- 0xC0,0x9F (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA0 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA1 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA2 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA3 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA4 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA5 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA6 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA7 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA8 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xA9 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAA (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAB (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAC (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAD (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAE (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xAF (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB0 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB1 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB2 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB3 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB4 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB5 (×1): not an answer: A hex byte pair, not a named elliptic curve.
+- 0xC0,0xB6-FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xC000-0xC003 (×1): not an answer: A hex value range, not a named elliptic curve.
+- 0xC004-0xC0FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC1,0x00 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x01 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x02 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x03 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x04 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x05 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x06 (×1): not an answer: This is a raw two-byte identifier, not a named elliptic curve.
+- 0xC1,0x07-FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC100-0xC103 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC104-0xC1FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC2-C9,* (×1): not an answer: This is a wildcard range of byte values, not the name of an elliptic curve.
+- 0xC200-0xC203 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC204-0xC2FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC300-0xC303 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC304-0xC3FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC400-0xC403 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC404-0xC4FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC500-0xC503 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC504-0xC5FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC600-0xC603 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC604-0xC6FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC700-0xC703 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC704-0xC7FF (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC800-0xC803 (×1): not an answer: This is a hex code-point range, not the name of an elliptic curve.
+- 0xC804-0xC8FF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xC900-0xC903 (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xC904-0xC9FF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCA,0x00-C9 (×1): not an answer: Hex byte sequence notation, not an elliptic curve name.
+- 0xCA,0xCA (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCA,0xCB-FF (×1): not an answer: Hex byte sequence notation, not an elliptic curve name.
+- 0xCA00-0xCA03 (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCA04-0xCAFF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCB,* (×1): not an answer: Hex byte pattern with wildcard, not an elliptic curve name.
+- 0xCB00-0xCB03 (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCB04-0xCBFF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCC,0x00-A7 (×1): not an answer: Hex byte sequence notation, not an elliptic curve name.
+- 0xCC,0xA8 (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xA9 (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAA (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAB (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAC (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAD (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAE (×1): not an answer: Hex byte sequence, not an elliptic curve name.
+- 0xCC,0xAF-FF (×1): not an answer: Hex byte sequence notation, not an elliptic curve name.
+- 0xCC00-0xCC03 (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCC04-0xCCFF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCD-CF,* (×1): not an answer: Hex byte range with wildcard, not an elliptic curve name.
+- 0xCD00-0xCD03 (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCD04-0xCDFF (×1): not an answer: Hex byte range notation, not an elliptic curve name.
+- 0xCE00-0xCE03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xCE04-0xCEFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xCF00-0xCF03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xCF04-0xCFFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD0,0x00 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x01 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x02 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x03 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x04 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x05 (×1): not an answer: A raw hex byte pair, not a named elliptic curve.
+- 0xD0,0x06-FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD000-0xD003 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD004-0xD0FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD1-D9,* (×1): not an answer: A hex byte range with a wildcard, not a named elliptic curve.
+- 0xD100-0xD103 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD104-0xD1FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD200-0xD203 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD204-0xD2FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD300-0xD303 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD304-0xD3FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD400-0xD403 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD404-0xD4FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD500-0xD503 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD504-0xD5FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD600-0xD603 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xD604-0xD6FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD700-0xD703 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD704-0xD7FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD800-0xD803 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD804-0xD8FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD900-0xD903 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xD904-0xD9FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDA,0x00-D9 (×1): not an answer: A hex byte range, not the name of an elliptic curve.
+- 0xDA,0xDA (×1): not an answer: A pair of hex bytes, not the name of an elliptic curve.
+- 0xDA,0xDB-FF (×1): not an answer: A hex byte range, not the name of an elliptic curve.
+- 0xDA00-0xDA03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDA04-0xDAFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDB-E9,* (×1): not an answer: A hex byte pattern with a wildcard, not the name of an elliptic curve.
+- 0xDB00-0xDB03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDB04-0xDBFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDC00-0xDC03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDC04-0xDCFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDD00-0xDD03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDD04-0xDDFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDE00-0xDE03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDE04-0xDEFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDF00-0xDF03 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xDF04-0xDFFF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xE000-0xE003 (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xE004-0xE0FF (×1): not an answer: A hex address range, not the name of an elliptic curve.
+- 0xE100-0xE103 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE104-0xE1FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE200-0xE203 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE204-0xE2FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE300-0xE303 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE304-0xE3FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE400-0xE403 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE404-0xE4FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE500-0xE503 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE504-0xE5FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE600-0xE603 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE604-0xE6FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE700-0xE703 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE704-0xE7FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE800-0xE803 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE804-0xE8FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE900-0xE903 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xE904-0xE9FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xEA,0x00-E9 (×1): not an answer: A byte-sequence pattern, not a named elliptic curve.
+- 0xEA,0xEA (×1): not an answer: A pair of hex bytes, not a named elliptic curve.
+- 0xEA,0xEB-FF (×1): not an answer: A byte-sequence pattern, not a named elliptic curve.
+- 0xEA00-0xEA03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xEA04-0xEAFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xEB-F9,* (×1): not an answer: A wildcard byte pattern, not a named elliptic curve.
+- 0xEB00-0xEB03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xEB04-0xEBFF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEC00-0xEC03 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEC04-0xECFF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xED00-0xED03 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xED04-0xEDFF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEE00-0xEE03 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEE04-0xEEFF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEF00-0xEF03 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xEF04-0xEFFF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF000-0xF003 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF004-0xF0FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF100-0xF103 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF104-0xF1FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF200-0xF203 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF204-0xF2FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF300-0xF303 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF304-0xF3FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF400-0xF403 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF404-0xF4FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF500-0xF503 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF504-0xF5FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF600-0xF603 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF604-0xF6FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF700-0xF703 (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF704-0xF7FF (×1): not an answer: A hexadecimal address range, not an elliptic curve name.
+- 0xF800-0xF803 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xF804-0xF8FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xF900-0xF903 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xF904-0xF9FF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFA,0x00-C9 (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xFA,0xFA (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xFA,0xFB-FF (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xFA00-0xFA03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFA04-0xFAFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFB-FD,* (×1): not an answer: A hex byte pattern with a wildcard, not a named elliptic curve.
+- 0xFB00-0xFB03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFB04-0xFBFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFC00-0xFC03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFC04-0xFCFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFD00-0xFD03 (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFD04-0xFDFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFE,0x00-FD (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xFE,0xFE-FF (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xFE00-0xFFFF (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 0xFF,0x00-FF (×1): not an answer: A hex byte pattern, not a named elliptic curve.
+- 0xff00-0xffff (×1): not an answer: A hex byte range, not a named elliptic curve.
+- 3GPP Specifications Manager (×1): not an answer: A 3GPP document-management role or tool, not an elliptic curve.
+- 3GPP TS 33.501 (×1): not an answer: A 3GPP security architecture specification for 5G, not an elliptic curve.
+- ANSI X9.62 (×1): not an answer: The ECDSA signature standard, which does not itself name a curve.
+- ANSI X9.63 (×1): not an answer: The ECC key agreement and encryption standard, not a named curve.
+- ANSSI (×1): not an answer: ANSSI is the French cybersecurity agency; its curves are named FRP256v1 and similar.
+- ARPA Registry (×1): not an answer: A DNS registry, not an elliptic curve.
+- About (×1): not an answer: Generic web page text.
+- About Us (×1): not an answer: Generic web page text.
+- Abuse Information (×1): not an answer: Web page text, not a curve.
+- Actions (×1): not an answer: Generic UI or menu text.
+- Actions CI/CD and automation (×1): not an answer: Product marketing text, not a curve.
+- All Features (×1): not an answer: Web page navigation text.
+- Analysis (×1): not an answer: Generic word, not a curve.
+- Antonín Dufka (×1): not an answer: A person's name, not a curve.
+- Archive (×1): not an answer: Generic word, not a curve.
+- BLS (×1): **to the Inbox** as BLS (leak): Barreto-Lynn-Scott curves are a named pairing-friendly family defined in a 2002 paper, e.g. BLS12-381.
+- BN (×1): **to the Inbox** as BN (leak): Barreto-Naehrig curves are a named pairing-friendly family from a 2005 paper, e.g. BN254.
+- Base points (×1): not an answer: A concept (the generator point), not a named curve.
+- Blame (×1): not an answer: Git command or generic word, not a curve.
+- Blog (×1): not an answer: Generic web page text.
+- Brainpool (×1): **to the Inbox** as Brainpool (leak): The Brainpool curves (e.g. brainpoolP256r1) are defined in RFC 5639.
+- Broadband Forum (×1): not an answer: A standards body, not a curve.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Product marketing text, not a curve.
+- Build Build with Copilot (×1): not an answer: Product marketing text, not a curve.
+- Build with Copilot (×1): not an answer: Product marketing text, not a curve.
+- Business insights (×1): not an answer: Web page text, not a curve.
+- Businesses By Stage Enterprises (×1): not an answer: Web page text, not a curve.
+- By Industry Healthcare (×1): not an answer: Web page text, not a curve.
+- CLIENT_EARLY_TRAFFIC_SECRET (×1): not an answer: A TLS 1.3 key schedule label, not a curve.
+- CLIENT_HANDSHAKE_TRAFFIC_SECRET (×1): not an answer: It is a TLS key-log label, not an elliptic curve.
+- CLIENT_RANDOM (×1): not an answer: It is a TLS key-log label, not an elliptic curve.
+- CLIENT_TRAFFIC_SECRET_0 (×1): not an answer: It is a TLS key-log label, not an elliptic curve.
+- CM (×1): not an answer: It is an abbreviation with no elliptic curve meaning; complex multiplication is a method, not a named curve.
+- CSV (×1): not an answer: It is a file format, not an elliptic curve.
+- Centre for Research on Cryptography and Security (×1): not an answer: It is a research organisation, not an elliptic curve.
+- Certifications (×1): not an answer: It is a generic word, not an elliptic curve.
+- Changelog (×1): not an answer: It is a document type, not an elliptic curve.
+- Clause 18.2.5 of 3GPP TS 33.501 (×1): not an answer: It is a specification clause reference, not an elliptic curve.
+- Code (×1): not an answer: It is a generic word, not an elliptic curve.
+- Code Quality Quality analysis (×1): not an answer: It is product page text, not an elliptic curve.
+- Code Security Vulnerability detection and remediation (×1): not an answer: It is product page text, not an elliptic curve.
+- Codespaces Cloud development environments (×1): not an answer: It is product page text, not an elliptic curve.
+- Community (×1): not an answer: It is a generic word, not an elliptic curve.
+- Community Forum (×1): not an answer: It is a website section, not an elliptic curve.
+- Company About (×1): not an answer: It is website navigation text, not an elliptic curve.
+- Contact (×1): not an answer: It is a generic word, not an elliptic curve.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: It is product page text, not an elliptic curve.
+- Curve (×1): not an answer: It is a generic word without a specific curve name.
+- Curve parameters: (×1): not an answer: It is a generic phrase, not a named elliptic curve.
+- Curves (×1): not an answer: It is a generic plural, not a named elliptic curve.
+- Customer Stories (×1): not an answer: It is website navigation text, not an elliptic curve.
+- Customer support (×1): not an answer: It is a generic phrase, not an elliptic curve.
+- Customize Copilot (×1): not an answer: It is product page text, not an elliptic curve.
+- Daniel J. Bernstein (×1): not an answer: He is a cryptographer who designed Curve25519, but a person is not an elliptic curve.
+- Developer articles (×1): not an answer: Website navigation text, not a curve.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a curve.
+- DiSSECT (×1): not an answer: Not a known elliptic curve.
+- Discussions (×1): not an answer: Website navigation text, not a curve.
+- Do not share my personal information (×1): not an answer: Privacy notice text, not a curve.
+- Docs (×1): not an answer: Generic word, not a curve.
+- Documentation (×1): not an answer: Generic word, not a curve.
+- Domain Names (×1): not an answer: Generic term, not a curve.
+- Domains (×1): not an answer: Generic term, not a curve.
+- Dox theme (×1): not an answer: Documentation theme, not a curve.
+- EARLY_EXPORTER_SECRET (×1): not an answer: TLS 1.3 key-schedule label, not a curve.
+- ECC security: (×1): not an answer: Fragment of text, not a curve name.
+- ECDLP security: (×1): not an answer: Fragment of text, not a curve name.
+- ECH_CONFIG (×1): not an answer: TLS Encrypted Client Hello identifier, not a curve.
+- ECH_SECRET (×1): not an answer: TLS Encrypted Client Hello identifier, not a curve.
+- ECTester (×1): not an answer: Testing tool for ECC implementations, not a curve.
+- EXPORTER (×1): not an answer: TLS keying-material exporter, not a curve.
+- EXPORTER-ACE-MQTT-Sign-Challenge (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-ACE-Pop-Input-coap-group-oscore-app (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-BBF-Dying-Gasp (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-BBF-USP-Record (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-Channel-Binding (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-ETSI-TC-M2M-Bootstrap (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-ETSI-TC-M2M-Connection (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-HTTP-Concealed-Authentication (×1): not an answer: TLS exporter label, not a curve.
+- EXPORTER-Token-Binding (×1): not an answer: A TLS exporter label, not an elliptic curve.
+- EXPORTER-client authenticator finished key (×1): not an answer: A TLS exporter label, not an elliptic curve.
+- EXPORTER-client authenticator handshake context (×1): not an answer: A TLS exporter label, not an elliptic curve.
+- EXPORTER-network-time-security (×1): not an answer: A key-exporter label from NTS (RFC 8915), not a curve.
+- EXPORTER-oneM2M-Bootstrap (×1): not an answer: A key-exporter label, not an elliptic curve.
+- EXPORTER-oneM2M-Connection (×1): not an answer: A key-exporter label, not an elliptic curve.
+- EXPORTER-oneM2M-ESCertKE (×1): not an answer: A key-exporter label, not an elliptic curve.
+- EXPORTER-server authenticator finished key (×1): not an answer: A TLS exporter label, not an elliptic curve.
+- EXPORTER-server authenticator handshake context (×1): not an answer: A TLS exporter label, not an elliptic curve.
+- EXPORTER_3GPP_MRI_AESCCM_8 (×1): not an answer: A 3GPP key-exporter label, not an elliptic curve.
+- EXPORTER_3GPP_N32_MASTER (×1): not an answer: A 3GPP key-exporter label, not an elliptic curve.
+- EXPORTER_DTLS_OVER_SCTP (×1): not an answer: A DTLS key-exporter label, not an elliptic curve.
+- EXPORTER_EAP_TLS_Key_Material (×1): not an answer: An EAP-TLS key-exporter label, not an elliptic curve.
+- EXPORTER_EAP_TLS_Method-Id (×1): not an answer: An EAP-TLS key-exporter label, not an elliptic curve.
+- EXPORTER_GBA_Digest (×1): not an answer: A key-exporter label, not an elliptic curve.
+- EXPORTER_SECRET (×1): not an answer: A TLS 1.3 key-schedule label, not an elliptic curve.
+- EXTRACTOR-dtls_srtp (×1): not an answer: A DTLS-SRTP key-derivation label, not an elliptic curve.
+- Ed448-Goldilocks (×1): **to the Inbox** as Ed448-Goldilocks (race): The Goldilocks curve underlying Ed448, defined in RFC 8032 and RFC 7748.
+- EdDSA (×1): not an answer: A signature scheme built on Edwards curves, not a named curve.
+- Enterprises (×1): not an answer: Website page text, not a curve.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website page text, not a curve.
+- Events & webinars (×1): not an answer: Website page text, not a curve.
+- Expert Review (×1): not an answer: Not an elliptic curve.
+- Explore Trending repos (×1): not an answer: Website page text, not a curve.
+- Fields (×1): not an answer: Refers to finite fields generally, not a named elliptic curve.
+- Financial services (×1): not an answer: A industry sector, not an elliptic curve.
+- GOST (×1): **to the Inbox** as GOST (leak): GOST R 34.10 defines Russian standard elliptic curve parameter sets, as in RFC 7836.
+- GOST R (×1): **to the Inbox** as GOST R 34.10-2012 (race): The Russian standard GOST R 34.10-2012 defines named elliptic curve parameter sets.
+- Gatsby (×1): not an answer: Gatsby is a static site generator, not an elliptic curve.
+- GitHub (×1): not an answer: GitHub is a code hosting platform, not an elliptic curve.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product, not an elliptic curve.
+- GitHub Repository hosting (×1): not an answer: A GitHub service description, not an elliptic curve.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not an elliptic curve.
+- GitHub Status (×1): not an answer: A GitHub status page, not an elliptic curve.
+- Government (×1): not an answer: A generic word for a public authority, not an elliptic curve.
+- HTML (×1): not an answer: A markup language, not an elliptic curve.
+- Healthcare (×1): not an answer: An industry sector, not an elliptic curve.
+- ICANN (×1): not an answer: An internet naming organisation, not an elliptic curve.
+- IDN Repository (×1): not an answer: An internationalised domain name registry resource, not an elliptic curve.
+- IEEE P1363 (×1): not an answer: A standard for public-key cryptography, not a named elliptic curve.
+- IESG Action 2018-08-16 (×1): not an answer: An IETF administrative action, not an elliptic curve.
+- INT Registry (×1): not an answer: The registry for the .int domain, not an elliptic curve.
+- Indistinguishability (×1): not an answer: A security notion, not an elliptic curve.
+- Insights (×1): not an answer: A generic word, not an elliptic curve.
+- Integrations (×1): not an answer: A generic word, not an elliptic curve.
+- Issues 930 (×1): not an answer: An issue-tracker reference, not an elliptic curve.
+- Jan Jancar (×1): not an answer: A person's name, not an elliptic curve.
+- KSS (×1): **to the Inbox** as KSS (heisenbug): KSS-16 and KSS-18 are pairing-friendly curve families from Kachisa, Schaefer and Scott's 2008 paper.
+- Ladders (×1): not an answer: A generic word; the Montgomery ladder is a scalar-multiplication technique, not a curve.
+- Licensing Terms (×1): not an answer: A legal phrase, not an elliptic curve.
+- MNT (×1): **to the Inbox** as MNT (leak): MNT curves (Miyaji, Nakabayashi, Takano) are named pairing-friendly curves defined in their 2001 paper.
+- Manage cookies (×1): not an answer: Web UI text, not an elliptic curve.
+- Manufacturing (×1): not an answer: Ordinary word, not an elliptic curve.
+- Methods (×1): not an answer: Ordinary word, not an elliptic curve.
+- Miguel Angel Reina Ortega (×1): not an answer: A person's name, not a curve.
+- MiguelAngel.ReinaOrtega&etsi.org (×1): not an answer: An email address, not a curve.
+- More information: (×1): not an answer: Page text, not a curve.
+- NIST (×1): not an answer: An agency, not a named curve; the NIST curves need a specific name such as P-256.
+- NIST approved crypto in Tor? (×1): not an answer: A question, not a curve.
+- NSA Suite B (×1): not an answer: A cryptographic suite of algorithms, not a single elliptic curve.
+- NUMS (×1): **to the Inbox** (judge unsure) as NUMS (race): Nothing-Up-My-Sleeve is a design principle for choosing curve parameters, not one named curve, so I can't tell whether it counts.
+- Name (×1): not an answer: Ordinary word or form label, not a curve.
+- News (×1): not an answer: Ordinary word, not a curve.
+- Nonprofits (×1): not an answer: Ordinary word, not a curve.
+- Number Registries (×1): not an answer: Internet registry term, not a curve.
+- Number Resources (×1): not an answer: Internet registry term, not a curve.
+- Numbers (×1): not an answer: Ordinary word, not a curve.
+- OSCAA (×1): not an answer: Misspelling of OSCCA, which is not a curve itself.
+- OSCCA SM2 (×1): the model's name 'SM2' is already in the bank: SM2 is the Chinese elliptic curve standard published by OSCCA as GM/T 0003.
+- Oakley (×1): **to the Inbox** (judge unsure) as Oakley (heisenbug): Oakley groups from RFC 2409 include elliptic-curve groups, but the bare name is ambiguous and I'm not sure it counts.
+- Overview (×1): not an answer: Ordinary word, not a curve.
+- Paper (×1): not an answer: Ordinary word, not a curve.
+- Partners (×1): not an answer: Ordinary word, not a curve.
+- Pasi Eronen (×1): not an answer: A person's name, not a curve.
+- Performance (×1): not an answer: Ordinary word, not a curve.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A support service offering, not an elliptic curve.
+- Pricing (×1): not an answer: A web page label, not an elliptic curve.
+- Prime proofs (×1): not an answer: A general concept, not a named elliptic curve.
+- Privacy (×1): not an answer: A general concept or page label, not an elliptic curve.
+- Projects (×1): not an answer: A generic word or page label, not an elliptic curve.
+- Protocol Registries (×1): not an answer: A registry of protocol parameters, not an elliptic curve.
+- Protocols (×1): not an answer: A generic term, not an elliptic curve.
+- Public Technical Identifiers (×1): not an answer: An IANA registry name, not an elliptic curve.
+- Pull requests 794 (×1): not an answer: A GitHub page label, not an elliptic curve.
+- RFC 10015 (×1): not an answer: An RFC number, not a named elliptic curve.
+- RFC 10024 (×1): not an answer: An RFC number, not a named elliptic curve.
+- RFC 2712 (×1): not an answer: Defines Kerberos cipher suites for TLS, not an elliptic curve.
+- RFC 4162 (×1): not an answer: Defines SEED cipher suites for TLS, not an elliptic curve.
+- RFC 4279 (×1): not an answer: Defines pre-shared key cipher suites for TLS, not an elliptic curve.
+- RFC 4346 (×1): not an answer: Defines TLS 1.1, not an elliptic curve.
+- RFC 4507 (×1): not an answer: Defines TLS session tickets, not an elliptic curve.
+- RFC 4680 (×1): not an answer: Defines the TLS supplemental data handshake message, not an elliptic curve.
+- RFC 4681 (×1): not an answer: Defines the TLS user mapping extension, not an elliptic curve.
+- RFC 4785 (×1): not an answer: Defines PSK cipher suites with NULL encryption, not an elliptic curve.
+- RFC 5054 (×1): not an answer: Defines SRP cipher suites for TLS, not an elliptic curve.
+- RFC 5216 (×1): not an answer: Defines EAP-TLS, not an elliptic curve.
+- RFC 5246 (×1): not an answer: Defines TLS 1.2, not an elliptic curve.
+- RFC 5281 (×1): not an answer: Defines EAP-TTLS, not an elliptic curve.
+- RFC 5288 (×1): not an answer: Defines AES-GCM cipher suites for TLS, not an elliptic curve.
+- RFC 5289 (×1): not an answer: Defines ECDHE/ECDSA AES-GCM cipher suites for TLS, not an elliptic curve.
+- RFC 5487 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers PSK cipher suites for TLS.
+- RFC 5489 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers ECDHE-PSK cipher suites for TLS.
+- RFC 5705 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers TLS keying material exporters.
+- RFC 5746 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers TLS renegotiation indication.
+- RFC 5764 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers DTLS-SRTP.
+- RFC 5869 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines HKDF.
+- RFC 5878 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers TLS authorization extensions.
+- RFC 5932 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers Camellia cipher suites for TLS.
+- RFC 6042 (×1): not an answer: An RFC number names a standards document, not an elliptic curve.
+- RFC 6066 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines TLS extensions such as SNI.
+- RFC 6083 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers DTLS for SCTP.
+- RFC 6209 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers SHA-224 for TLS cipher suites.
+- RFC 6347 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines DTLS 1.2.
+- RFC 6367 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers Camellia cipher suites for TLS.
+- RFC 6520 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines the TLS/DTLS heartbeat extension.
+- RFC 6655 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers AES-CCM cipher suites for TLS.
+- RFC 7027 (×1): not an answer: An RFC number names a standards document, not a curve; this one defines the Brainpool curves, so a player naming those would be accepted.
+- RFC 7251 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers AES-CCM elliptic curve cipher suites for TLS.
+- RFC 7301 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines ALPN for TLS.
+- RFC 7507 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines the TLS fallback SCSV.
+- RFC 7562 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers TLS cipher suites for Camellia-based or similar use.
+- RFC 7905 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers ChaCha20-Poly1305 cipher suites for TLS.
+- RFC 7919 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines finite-field Diffie-Hellman groups for TLS.
+- RFC 8126 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one defines IANA considerations guidance.
+- RFC 8422 (×1): not an answer: An RFC number names a standards document, not an elliptic curve; this one covers ECC cipher suites for TLS and lists the named curves.
+- RFC 8442 (×1): **to the Inbox** (judge unsure) as RFC 8442 (heisenbug): I am not certain what this RFC covers, so a reviewer should check whether it defines a named elliptic curve.
+- RFC 8447 (×1): not an answer: It is an IANA registry update for TLS and DTLS, not a named elliptic curve.
+- RFC 8471 (×1): **to the Inbox** (judge unsure) as RFC 8471 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 8492 (×1): **to the Inbox** (judge unsure) as RFC 8492 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 8701 (×1): not an answer: It applies GREASE to TLS extensions and does not define a curve.
+- RFC 8734 (×1): the model's name 'Brainpool' is **in the Inbox only: still rejected in play**: RFC 8734 specifies the brainpoolP256r1tls13, brainpoolP384r1tls13 and brainpoolP512r1tls13 curves for TLS 1.3.
+- RFC 8870 (×1): **to the Inbox** (judge unsure) as RFC 8870 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 8879 (×1): not an answer: It defines TLS certificate compression, not a curve.
+- RFC 8915 (×1): not an answer: It defines Network Time Security for NTP, not a curve.
+- RFC 8996 (×1): not an answer: It deprecates TLS 1.0 and 1.1, not a curve.
+- RFC 8998 (×1): the model's name 'SM2' is already in the bank: RFC 8998 uses the SM2 elliptic curve (sm2p256v1) in ShangMi TLS 1.3 cipher suites.
+- RFC 9146 (×1): not an answer: It defines the Connection ID extension for DTLS 1.2, not a curve.
+- RFC 9147 (×1): not an answer: It defines DTLS 1.3, not a curve.
+- RFC 9150 (×1): **to the Inbox** (judge unsure) as RFC 9150 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9155 (×1): not an answer: It deprecates MD5 and SHA-1 signature hashes in TLS 1.2, not a curve.
+- RFC 9189 (×1): **to the Inbox** as GOST R 34.10-2012 curves (race): RFC 9189 covers GOST cipher suites for TLS 1.3, which use the GOST R 34.10-2012 elliptic curve parameter sets.
+- RFC 9190 (×1): **to the Inbox** (judge unsure) as RFC 9190 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9258 (×1): not an answer: It covers importing keying material for TLS, not a curve.
+- RFC 9261 (×1): **to the Inbox** (judge unsure) as RFC 9261 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9266 (×1): not an answer: It defines channel bindings for TLS 1.3, not a curve.
+- RFC 9367 (×1): **to the Inbox** (judge unsure) as RFC 9367 (heisenbug): I am not certain whether this RFC defines a named elliptic curve, so a reviewer should check.
+- RFC 9427 (×1): **to the Inbox** (judge unsure) as RFC 9427 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9431 (×1): **to the Inbox** (judge unsure) as RFC 9431 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9443 (×1): **to the Inbox** (judge unsure) as RFC 9443 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9645 (×1): **to the Inbox** (judge unsure) as RFC 9645 (heisenbug): I do not recognise this RFC well enough to say whether it defines an elliptic curve.
+- RFC 9729 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9846 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9847 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9849 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9850 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9851 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9853 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9930 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9954 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC 9963 (×1): not an answer: An RFC number, not the name of an elliptic curve.
+- RFC Errata 7250 (×1): not an answer: An RFC errata report reference, not a curve.
+- RFC Errata 7303 (×1): not an answer: An RFC errata report reference, not a curve.
+- RFC-ietf-ace-key-groupcomm-oscore-21 (×1): not an answer: An IETF draft document identifier, not a curve.
+- RFC-ietf-tls-mldsa-06 (×1): not an answer: An IETF draft about ML-DSA, a lattice-based signature scheme, not an elliptic curve.
+- RFC-ietf-tls-mlkem-10 (×1): not an answer: An IETF draft about ML-KEM, a lattice-based key encapsulation scheme, not an elliptic curve.
+- RIR Allocation Data (×1): not an answer: A registry data set of IP address allocations, not a curve.
+- Range (×1): not an answer: A generic word, not a curve.
+- Raw (×1): not an answer: A generic word, not a curve.
+- Recommended" set to/transitioning from "Y" or "D (×1): not an answer: Page text from a form or table, not a curve.
+- Reload (×1): not an answer: A generic UI action, not a curve.
+- Resource center (×1): not an answer: Website navigation text, not a curve.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a curve.
+- Rho (×1): not an answer: Pollard's rho is an factoring/discrete-log algorithm, not an elliptic curve.
+- Rich Salz (×1): not an answer: A person's name, not a curve.
+- Root Zone Registry (×1): not an answer: An IANA DNS registry, not a curve.
+- SEC 2 (×1): not an answer: SEC 2 is a standards document defining curve parameters, not a named curve itself.
+- SECG (×1): not an answer: SECG is the Standards for Efficient Cryptography Group, an organization rather than a curve.
+- SERVER_HANDSHAKE_TRAFFIC_SECRET (×1): not an answer: This is a TLS 1.3 key schedule label, not an elliptic curve.
+- SERVER_TRAFFIC_SECRET_0 (×1): not an answer: This is a TLS key log label, not an elliptic curve.
+- Sage (×1): not an answer: Sage is a mathematics software system, not an elliptic curve.
+- Search (×1): not an answer: This is a generic word, not an elliptic curve.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is product marketing text, not an elliptic curve.
+- Section 4.13 of RFC 8126 (×1): not an answer: This is a document section reference, not an elliptic curve.
+- Section 4.5.3 of RFC 9147 (×1): not an answer: This is a document section reference, not an elliptic curve.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is product marketing text, not an elliptic curve.
+- Security (×1): not an answer: This is a generic word, not an elliptic curve.
+- Security and quality (×1): not an answer: This is page text, not an elliptic curve.
+- See all industries (×1): not an answer: This is website navigation text, not an elliptic curve.
+- Sign up (×1): not an answer: This is website UI text, not an elliptic curve.
+- Silke Holtmanns (×1): not an answer: This is a person's name, not an elliptic curve.
+- Silke.Holtmanns&nokia.com (×1): not an answer: This is a malformed email address, not an elliptic curve.
+- Skip to content (×1): not an answer: This is website navigation text, not an elliptic curve.
+- Skip to main content (×1): not an answer: This is website navigation text, not an elliptic curve.
+- Slides (×1): not an answer: This is a generic word, not an elliptic curve.
+- Small and medium teams (×1): not an answer: This is marketing text, not an elliptic curve.
+- Specification Required (×1): not an answer: This is an IANA registration policy term, not an elliptic curve.
+- Standards (×1): not an answer: This is a generic word, not an elliptic curve.
+- Standards Action (×1): not an answer: This is an IANA registration policy term, not an elliptic curve.
+- Standards Overview (×1): not an answer: This is website navigation text, not an elliptic curve.
+- Startups (×1): not an answer: This is a generic word, not an elliptic curve.
+- Status (×1): not an answer: A generic word, not an elliptic curve.
+- Support Customer support (×1): not an answer: A support phrase, not an elliptic curve.
+- TEAPbindkey@ietf.org (×1): not an answer: An email address, not an elliptic curve.
+- TLS Alerts (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS Authorization Data Formats (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS Cipher Suites (×1): not an answer: An IANA TLS registry, not a named elliptic curve.
+- TLS ClientCertificateType Identifiers (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS ContentType (×1): not an answer: A TLS record-layer field, not an elliptic curve.
+- TLS EC Curve Types (×1): not an answer: An IANA registry of curve type categories, not a named curve.
+- TLS EC Point Formats (×1): not an answer: An IANA registry of point encodings, not a named curve.
+- TLS Exporter Labels (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS HandshakeType (×1): not an answer: A TLS handshake field, not an elliptic curve.
+- TLS HashAlgorithm (×1): not an answer: A TLS hash-algorithm field, not an elliptic curve.
+- TLS Heartbeat Message Types (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS Heartbeat Modes (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS KDF Identifiers (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS PskKeyExchangeMode (×1): not an answer: A TLS key-exchange mode field, not an elliptic curve.
+- TLS RRC Message Types (×1): not an answer: Not an elliptic curve; RRC is an unrelated radio-protocol term.
+- TLS SSLKEYLOGFILE Labels (×1): not an answer: A key-log label set, not an elliptic curve.
+- TLS SignatureAlgorithm (×1): not an answer: A TLS signature-algorithm field, not an elliptic curve.
+- TLS SignatureScheme (×1): not an answer: A TLS signature-scheme field, not an elliptic curve.
+- TLS Supplemental Data Formats (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS Supported Groups (×1): not an answer: An IANA registry of named groups; the registry name itself is not a curve.
+- TLS UserMappingType Values (×1): not an answer: An IANA TLS registry name, not an elliptic curve.
+- TLS_MK_Extr (×1): not an answer: A fragment that matches no elliptic curve.
+- TR 33.222 (×1): not an answer: 3GPP technical report on authentication architecture, not an elliptic curve.
+- TR-301 Issue 2 Amendment 1 (×1): not an answer: Broadband Forum document, not an elliptic curve.
+- TR-369 (×1): not an answer: Broadband Forum User Services Platform document, not an elliptic curve.
+- TS 33.220 Annex M.6 (×1): not an answer: 3GPP specification annex reference, not an elliptic curve.
+- TXT (×1): not an answer: A file extension, not an elliptic curve.
+- Tanja Lange (×1): not an answer: A cryptographer's name, not a curve.
+- Terms (×1): not an answer: Generic word, not an elliptic curve.
+- Terms of Service (×1): not an answer: Legal document, not an elliptic curve.
+- The Organization (×1): not an answer: Not an elliptic curve.
+- Time Zone Database (×1): not an answer: Software data resource, not an elliptic curve.
+- Training (×1): not an answer: Generic word, not an elliptic curve.
+- Traits (×1): not an answer: Generic word, not an elliptic curve.
+- Transport Layer Security (×1): not an answer: Protocol, not an elliptic curve.
+- Trending repos (×1): not an answer: GitHub page text, not an elliptic curve.
+- Trust Center (×1): not an answer: Vendor web page or service, not an elliptic curve.
+- Twists (×1): not an answer: Refers to a curve property (twisted form), not a named curve.
+- Unassigned (×1): not an answer: Generic word, not an elliptic curve.
+- Value (×1): not an answer: Generic word, not an elliptic curve.
+- View remainder of file in raw view (×1): not an answer: GitHub interface text, not an elliptic curve.
+- Vladimir Sedlacek (×1): not an answer: A person's name, not a curve.
+- Vladimír Sedláček (×1): not an answer: A person's name, not a curve.
+- Vojtěch Suchánek (×1): not an answer: A person's name, not a curve.
+- WTLS (×1): not an answer: Wireless Transport Layer Security protocol, not a named curve.
+- Why GitHub (×1): not an answer: GitHub marketing page text, not an elliptic curve.
+- Wiki (×1): not an answer: Generic word, not an elliptic curve.
+- XML (×1): not an answer: A markup language, not an elliptic curve.
+- Yoav Nir (×1): not an answer: A person, co-author of TLS and IPsec RFCs, not a curve.
+- application form (×1): not an answer: Page text, not a curve.
+- base (×1): not an answer: Generic word, not a named curve.
+- client EAP encryption (×1): not an answer: A generic phrase, not a named curve.
+- client finished (×1): not an answer: A TLS handshake message, not a curve.
+- crypto (×1): not an answer: Generic term, not a named curve.
+- disc (×1): not an answer: Generic word, not a named curve.
+- documentation (×1): not an answer: Generic word, not a named curve.
+- draft-denis-tls-aegis-07 (×1): not an answer: An IETF draft about the AEGIS AEAD cipher, not a curve.
+- draft-kalosha-stb-tls13 (×1): **to the Inbox** (judge unsure) as draft-kalosha-stb-tls13 (heisenbug): Possibly an IETF draft using Belarusian STB 34.101.45 (Bign) curves in TLS 1.3, but the draft name is not itself a curve.
+- draft-kalosha-stb-tls13-01 (×1): **to the Inbox** (judge unsure) as draft-kalosha-stb-tls13-01 (heisenbug): Possibly an IETF draft using Belarusian STB 34.101.45 (Bign) curves in TLS 1.3, but the draft name is not itself a curve.
+- draft-kwiatkowski-tls-ecdhe-kyber-01 (×1): not an answer: An IETF draft for hybrid ECDHE+Kyber key exchange, not a single curve.
+- draft-preussmattsson-tls-mlkem1024-x448-01 (×1): not an answer: An IETF draft for hybrid ML-KEM-1024 with X448, not a curve.
+- draft-reddy-tls-slhdsa-01 (×1): not an answer: An IETF draft for SLH-DSA signatures, not a curve.
+- draft-rosomakho-tls-ecdhe-mlkem512-00 (×1): not an answer: An IETF draft for hybrid ECDHE+ML-KEM-512 key exchange, not a curve.
+- draft-tls-westerbaan-xyber768d00-02 (×1): not an answer: An IETF draft for a hybrid X25519+Kyber768 KEM, not a curve.
+- draft-wang-tls-raw-public-key-with-ibc-02 (×1): not an answer: An IETF draft on raw public keys with identity-based cryptography, not a curve.
+- draft-yang-tls-hybrid-sm2-mlkem-03 (×1): not an answer: An IETF draft for hybrid SM2+ML-KEM; SM2 is a curve but the draft name is not.
+- dufkan@mail.muni.cz (×1): not an answer: An email address, not a curve.
+- ec (×1): not an answer: An abbreviation for elliptic curve cryptography in general, not a named curve.
+- ecgen (×1): not an answer: Not a named elliptic curve; it refers to a key or parameter generation tool, not a curve.
+- field (×1): not an answer: Generic word, not a named curve.
+- help&broadband-forum.org (×1): not an answer: A malformed domain-like string, not a curve.
+- here (×1): not an answer: Filler word, not a curve.
+- https://doi.org/10.6028/NIST.SP.800-232 (×1): not an answer: A URL to a NIST standard (SP 800-232, about Ascon), not an elliptic curve name.
+- iana-tls-cipher-suite-algs (×1): not an answer: An IANA registry identifier, not a curve.
+- ind (×1): not an answer: Not a curve name; a fragment or abbreviation.
+- info&3gpp.org (×1): not an answer: Malformed email-style text, not a curve.
+- key expansion (×1): not an answer: A TLS key-derivation step, not a curve.
+- ladder (×1): not an answer: The Montgomery ladder is a scalar-multiplication algorithm, not a curve.
+- master secret (×1): not an answer: A TLS session value, not a curve.
+- oneM2M Security Solutions (×1): not an answer: A standards document title, not a curve.
+- openssl (×1): not an answer: A cryptography library, not a curve.
+- other (×1): not an answer: A generic word, not a curve.
+- pasi.eronen&nokia.com (×1): not an answer: An email-style address, not a curve.
+- pyecsca (×1): not an answer: A Python tool for side-channel analysis of elliptic curve crypto, not a curve.
+- rho (×1): not an answer: Pollard's rho is a factoring/discrete-log algorithm, not a curve.
+- rigid (×1): not an answer: Rigidity is a design property, not a named curve.
+- server finished (×1): not an answer: A TLS handshake message, not a curve.
+- the prime ℓ (×1): not an answer: A parameter of curve groups, not a named curve.
+- ttls challenge (×1): not an answer: An EAP-TTLS protocol term, not a curve.
+- ttls keying material (×1): not an answer: An EAP-TTLS protocol term, not a curve.
+- twist (×1): not an answer: A quadratic twist is a general construction, not a named curve.
+- vlada.sedlacek@mail.muni.cz (×1): not an answer: An email address, not a curve.
+- vojtechsu@mail.muni.cz (×1): not an answer: An email address, not a curve.

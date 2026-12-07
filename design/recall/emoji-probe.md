@@ -1,0 +1,178 @@
+# Head-recall probe: emoji (Name an emoji)
+
+Head (17 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 80%. All depths: 118 of 159 real probe answers are playable (74%); 0 only in the Inbox; 41 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- animals and nature: leafless tree, orca
+- faces and emotion: pleading face, saluting face, shaking face, face with bags under eyes
+- flags: pirate flag, rainbow flag, flag: European Union, flag: United Nations, flag: Scotland, flag: Wales, flag: Antarctica, transgender flag, flag: Sark, flag: Åland Islands, flag: Bouvet Island, flag: Clipperton Island, flag: Diego Garcia, flag: Ascension Island, flag: Tristan da Cunha, flag: Ceuta & Melilla, flag: Canary Islands, flag: Svalbard & Jan Mayen
+- food and drink: root vegetable
+- objects: shovel, harp, splatter, trombone
+- people and gestures: technologist, fingerprint, rightwards pushing hand
+- places, travel and activities: video game, ringed planet, world map, playground slide, wheel
+- symbols: radioactive, yin yang, wavy dash, transgender symbol
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- pleading face (×1): **to the Inbox** as pleading face 🥺 (npe): Emoji 🥺 with CLDR name pleading face, very widely used.
+- saluting face (×1): **to the Inbox** as saluting face 🫡 (leak): Emoji 🫡 (Emoji 14.0) with CLDR name saluting face.
+- shaking face (×1): **to the Inbox** as shaking face 🫨 (leak): Emoji 🫨 (Emoji 15.0), listed as a leak example.
+- face with bags under eyes (×1): **to the Inbox** as face with bags under eyes 🫩 (heisenbug): Emoji 🫩 (Emoji 16.0) with that CLDR name; very new and obscure.
+- technologist (×1): **to the Inbox** as technologist 🧑‍💻 (race): CLDR name of 🧑‍💻, named in the spec.
+- fingerprint (×1): **to the Inbox** as fingerprint 🫆 (heisenbug): Emoji 🫆 (Emoji 16.0), listed as heisenbug example.
+- rightwards pushing hand (×1): **to the Inbox** as rightwards pushing hand 🫸 (heisenbug): Emoji 🫸 (Emoji 15.0) with that CLDR name; rarely known.
+- leafless tree (×1): **to the Inbox** as leafless tree 🪾 (heisenbug): Emoji 🪾 (Emoji 16.0), listed as heisenbug example.
+- orca (×1): **to the Inbox** as orca 🫍 (heisenbug): Emoji 🫍 orca (Emoji 17.0), released September 2025, very obscure.
+- root vegetable (×1): **to the Inbox** as root vegetable 🫜 (heisenbug): Emoji 🫜 (Emoji 15.0) with CLDR name root vegetable.
+- video game (×1): **to the Inbox** as video game 🎮 (npe): Emoji 🎮 with CLDR name video game.
+- ringed planet (×1): **to the Inbox** as ringed planet 🪐 (leak): Emoji 🪐 (Emoji 12.0) with CLDR name ringed planet.
+- world map (×1): **to the Inbox** as world map 🗺️ (leak): Emoji 🗺️ with CLDR name world map.
+- playground slide (×1): **to the Inbox** as playground slide 🛝 (race): Emoji 🛝 (Emoji 14.0) with that CLDR name.
+- wheel (×1): **to the Inbox** as wheel 🛞 (race): Emoji 🛞 (Emoji 14.0) with CLDR name wheel.
+- shovel (×1): **to the Inbox** as shovel 🪏 (race): Emoji 🪏 (Emoji 15.0), named in the spec.
+- harp (×1): **to the Inbox** as harp 🪉 (heisenbug): Emoji 🪉 (Emoji 16.0), listed as heisenbug example.
+- splatter (×1): **to the Inbox** as splatter 🫟 (heisenbug): Emoji 🫟 splatter (Emoji 16.0), very new and obscure.
+- trombone (×1): **to the Inbox** as trombone 🪊 (heisenbug): Emoji 🪊 trombone (Emoji 17.0), very new and obscure.
+- radioactive (×1): **to the Inbox** as radioactive ☢️ (leak): Emoji ☢️ with CLDR name radioactive.
+- yin yang (×1): **to the Inbox** as yin yang ☯️ (leak): Emoji ☯️ with CLDR name yin yang.
+- wavy dash (×1): **to the Inbox** as wavy dash 〰️ (race): Emoji 〰️ with CLDR name wavy dash.
+- transgender symbol (×1): **to the Inbox** as transgender symbol ⚧️ (race): Emoji ⚧️ (Emoji 13.0) with that CLDR name.
+- pirate flag (×1): **to the Inbox** as pirate flag 🏴‍☠️ (leak): Emoji 🏴‍☠️ with CLDR name pirate flag, named in the spec.
+- rainbow flag (×1): **to the Inbox** as rainbow flag 🏳️‍🌈 (npe): Emoji 🏳️‍🌈 with CLDR name rainbow flag, widely used.
+- flag: European Union (×1): **to the Inbox** as flag: European Union (npe): 🇪🇺 is a Unicode flag emoji with this CLDR name.
+- flag: United Nations (×1): **to the Inbox** as flag: United Nations (leak): 🇺🇳 is a Unicode flag emoji (Emoji 4.0).
+- flag: Scotland (×1): **to the Inbox** as flag: Scotland (leak): The Scotland subdivision flag is a tag-sequence emoji (RGI) with this CLDR name.
+- flag: Wales (×1): **to the Inbox** as flag: Wales (leak): The Wales subdivision flag is a tag-sequence emoji (RGI) with this CLDR name.
+- flag: Antarctica (×1): **to the Inbox** as flag: Antarctica (leak): 🇦🇶 is a regional-indicator flag emoji.
+- transgender flag (×1): **to the Inbox** as transgender flag (leak): 🏳️‍⚧️ is an RGI ZWJ emoji (Emoji 13.0) with this CLDR name.
+- flag: Sark (×1): **to the Inbox** as flag: Sark (heisenbug): 🇨🇶 is a regional-indicator flag emoji, and the spec lists it explicitly.
+- flag: Åland Islands (×1): **to the Inbox** as flag: Åland Islands (race): 🇦🇽 is a regional-indicator flag emoji.
+- flag: Bouvet Island (×1): **to the Inbox** as flag: Bouvet Island (heisenbug): 🇧🇻 is a regional-indicator flag emoji.
+- flag: Clipperton Island (×1): **to the Inbox** as flag: Clipperton Island (heisenbug): 🇨🇵 is a regional-indicator flag emoji.
+- flag: Diego Garcia (×1): **to the Inbox** as flag: Diego Garcia (heisenbug): 🇩🇬 is a regional-indicator flag emoji.
+- flag: Ascension Island (×1): **to the Inbox** as flag: Ascension Island (race): 🇦🇨 is a regional-indicator flag emoji.
+- flag: Tristan da Cunha (×1): **to the Inbox** as flag: Tristan da Cunha (heisenbug): 🇹🇦 is a regional-indicator flag emoji.
+- flag: Ceuta & Melilla (×1): **to the Inbox** as flag: Ceuta & Melilla (heisenbug): 🇪🇦 is a regional-indicator flag emoji.
+- flag: Canary Islands (×1): **to the Inbox** as flag: Canary Islands (race): 🇮🇨 is a regional-indicator flag emoji.
+- flag: Svalbard & Jan Mayen (×1): **to the Inbox** as flag: Svalbard & Jan Mayen (race): 🇸🇯 is a regional-indicator flag emoji.
+
+## Covered
+- face with tears of joy
+- grinning face
+- loudly crying face
+- pile of poo
+- skull
+- smiling face with heart-eyes
+- thinking face
+- winking face
+- smiling face with sunglasses
+- face with rolling eyes
+- melting face
+- face holding back tears
+- nerd face
+- face with diagonal mouth
+- face with open eyes and hand over mouth
+- face with peeking eye
+- dotted line face
+- thumbs up
+- folded hands
+- clapping hands
+- waving hand
+- flexed biceps
+- eyes
+- handshake
+- heart hands
+- people hugging
+- anatomical heart
+- ninja
+- hand with index finger and thumb crossed
+- leftwards pushing hand
+- index pointing at the viewer
+- fire
+- snake
+- see-no-evil monkey
+- unicorn
+- dog face
+- cat face
+- rainbow
+- cactus
+- octopus
+- butterfly
+- four leaf clover
+- goose
+- moose
+- jellyfish
+- wing
+- pizza
+- hamburger
+- eggplant
+- banana
+- hot beverage
+- avocado
+- taco
+- bubble tea
+- blueberries
+- olive
+- fondue
+- flatbread
+- pea pod
+- ginger root
+- jar
+- rocket
+- party popper
+- soccer ball
+- house
+- trophy
+- airplane
+- direct hit
+- jack-o-lantern
+- flying saucer
+- hamsa
+- nazar amulet
+- laptop
+- moai
+- light bulb
+- mobile phone
+- floppy disk
+- bomb
+- keyboard
+- computer mouse
+- gear
+- magnifying glass tilted left
+- wireless
+- low battery
+- banjo
+- hair pick
+- folding hand fan
+- maracas
+- identification card
+- red heart
+- check mark button
+- warning
+- cross mark
+- hundred points
+- no entry
+- recycling symbol
+- biohazard
+- infinity
+- atom symbol
+- peace symbol
+- curly loop
+- khanda
+- trident emblem
+- flag: United States
+- flag: France
+- flag: Japan
+- flag: Germany
+- flag: United Kingdom
+- chequered flag
+- keycap 1
+- keycap 2
+- keycap 3
+- keycap 10
+- keycap 0
+- keycap number sign
+- keycap asterisk
+- keycap 8
+- keycap 9

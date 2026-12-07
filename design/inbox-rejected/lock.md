@@ -6,3 +6,13 @@ Lines removed as not types of lock. Move one back to the bank's Inbox to rescue 
 
 - priority inheritance (was: Bit Flip, owner-confirmed) — a scheduling protocol applied to a mutex's holder, not a lock; it entered through "protocol" in the Accepts line (owner, 2026-12-05). Its Mars Pathfinder note was the Bit Flip's story.
 - priority ceiling protocol (was: Heisenbug, auto) — the same kind: a priority-inversion protocol, not a lock (owner, 2026-12-05).
+
+## 2026-12-07
+
+- BUF_LOCK (suggested: heisenbug) — Macro/API for locking a buffer, not a named lock type.
+- Futex Requeue PI (suggested: race) — Futex requeue operation for PI; an operation/API, not a lock type.
+- Linux kernel locks Spinlocks rwlock_t (suggested: race) — Page heading fragment concatenating several names, not an answer.
+- Priority Ceiling Protocol | Setting the Mutex Attribute's Priority Ceiling (suggested: race) — Priority-inversion protocol, explicitly out of scope.
+- Priority Inheritance Protocol | Setting the Mutex Attribute's Protocol (suggested: race) — Priority-inversion protocol, explicitly out of scope.
+- mutex/rw (suggested: race) — Heading fragment combining mutex and rw, not a single answer.
+- rw_sleep (suggested: heisenbug) — FreeBSD function that sleeps on an rwlock; an API call.

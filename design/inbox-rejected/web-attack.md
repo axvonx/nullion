@@ -1,0 +1,17 @@
+# Rejected from the web-attack Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Brute force attack (suggested: off-by-one) — Generic attack, not web-specific; scope excludes brute force.
+- Buffer overflow | Buffer Overflow Attack (suggested: off-by-one) — Generic attack, not web-specific; scope excludes buffer overflow.
+- Injection | Injection exploits (suggested: off-by-one) — Generic category name, not a specific attack.
+- MCP tool poisoning (suggested: heisenbug) — LLM tool protocol attack, not web/HTTP attack as scoped.
+- Prompt injection (suggested: npe) — LLM attack, not attack on web apps or HTTP per scope.
+
+## 2026-12-07
+
+- CPLINK (suggested: heisenbug) — Windows shortcut (.lnk) exploit, not a web attack.
+- Log4Shell (suggested: npe) — Single named vulnerability (CVE), excluded by scope.
+- Shellshock (suggested: npe) — Single named bug (Bash CVE), excluded by scope.

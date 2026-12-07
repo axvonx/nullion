@@ -1,0 +1,1159 @@
+# Missed-guess triage: system-on-chip.md (2026-12-06)
+
+## system-on-chip · Name a system on a chip
+
+- 2-in-1 PC (×1): not an answer: A device category, not a chip.
+- 2G GSM/CDMA (×1): not an answer: Cellular standards, not a chip.
+- 2Gbps/316Mbps 7·3CA / VoLTE, (×1): not an answer: A cellular capability description, not a chip.
+- 2× larger L2 cache (×1): not an answer: A cache property, not a named chip.
+- 4+4 KB L0 (×1): not an answer: A cache size description, not a named chip.
+- 48gII (×1): not an answer: No known chip by this name.
+- 5G (×1): not an answer: A cellular standard, not a chip.
+- 6s 4G Gen 1/2 (×1): not an answer: Not a recognised chip name; unsure.
+- 720G (×1): the model's name 'Snapdragon 720G' is already in the bank: Qualcomm mid-range SoC, obscure to most players.
+- 750G (×1): the model's name 'Snapdragon 750G' is already in the bank: Qualcomm mid-range SoC, obscure to most players.
+- 778G (×1): the model's name 'Snapdragon 778G' is already in the bank: Qualcomm mid-range SoC, obscure to most players.
+- 7s/7+ Gen 3 (×1): **to the Inbox** as Snapdragon 7s Gen 3 / 7+ Gen 3 (heisenbug): Both are real Qualcomm SoCs, very rarely named by players.
+- A12X/A12Z (×1): **to the Inbox** as Apple A12X/A12Z (race): Real Apple SoCs used in iPad Pro models, fairly obscure.
+- A133 (×1): the model's name 'Allwinner A133' is already in the bank: Real Allwinner tablet SoC, very rarely recalled.
+- A16 (×1): the model's name 'Apple A16 Bionic' is already in the bank: Real Apple iPhone SoC, fairly rare as a recalled answer.
+- A17 (×1): the model's name 'Apple A17 Pro' is already in the bank: Real Apple iPhone SoC, fairly rare as a recalled answer.
+- A1x (×1): not an answer: A placeholder pattern, not a named chip.
+- A2x (×1): not an answer: A placeholder pattern, not a named chip.
+- A333 (×1): **to the Inbox** as Allwinner A333 (heisenbug): Real Allwinner tablet SoC, very rarely recalled.
+- A4 (×1): the model's name 'Apple A4' is already in the bank: Real Apple SoC from the iPhone 4 era, fairly rare as a recalled answer.
+- A5 (×1): the model's name 'Apple A5' is already in the bank: Real Apple SoC from the iPad 2 era, fairly rare as a recalled answer.
+- A5X (×1): the model's name 'Apple A5X' is already in the bank: Real Apple iPad SoC, rare as a recalled answer.
+- A6 (×1): the model's name 'Apple A6' is already in the bank: Real Apple SoC from the iPhone 5 era, fairly rare as a recalled answer.
+- A6X (×1): the model's name 'Apple A6X' is already in the bank: Real Apple iPad SoC, rare as a recalled answer.
+- A7 (×1): the model's name 'Apple A7' is already in the bank: Real Apple SoC, the first 64-bit iPhone chip, fairly rare as a recalled answer.
+- A733 (×1): **to the Inbox** as Allwinner A733 (race): Allwinner's 2024 Arm-based SoC for tablets and embedded devices.
+- A8 (×1): the model's name 'Apple A8' is already in the bank: Apple's 2014 iPhone 6 and iPad mini 4 SoC, widely known.
+- A80 (×1): not an answer: No SoC by this name that I can confirm.
+- A8X (×1): the model's name 'Apple A8X' is already in the bank: Apple's 2014 iPad Air 2 SoC, a triple-core variant of the A8.
+- A9 (×1): the model's name 'Apple A9' is already in the bank: Apple's 2015 iPhone 6s SoC.
+- A9X (×1): the model's name 'Apple A9X' is already in the bank: Apple's 2015 iPad Pro SoC, a variant of the A9.
+- A9home (×1): not an answer: No SoC by this name that I can confirm.
+- AI accelerator (×1): not an answer: A generic device category, not a named chip.
+- AM1x (×1): not an answer: AM1 is a socket/platform name, not a named SoC I can confirm as AM1x.
+- AMD (×1): not an answer: A company, not a named chip.
+- AMD Opteron A1100-series (×1): the model's name 'AMD Opteron A1100' is already in the bank: AMD's 2016 Arm-based server SoC, codenamed Seattle.
+- AMI (×1): not an answer: American Megatrends, a firmware company, not a chip.
+- AML8726 (×1): **to the Inbox** as Amlogic AML8726-M (race): Amlogic's Arm-based SoC for Android tablets and set-top devices.
+- AMPS (×1): not an answer: Advanced Mobile Phone System, a cellular standard, not a chip.
+- APQ8017 [ 366 ] (×1): **to the Inbox** as Qualcomm APQ8017 (race): Qualcomm's Snapdragon-class SoC variant for embedded and IoT devices.
+- APQ8026 [ 49 ] (×1): **to the Inbox** as Qualcomm APQ8026 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8028 [ 49 ] (×1): **to the Inbox** as Qualcomm APQ8028 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8030 [ 32 ] (×1): **to the Inbox** as Qualcomm APQ8030 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8053 [ 374 ] (×1): **to the Inbox** as Qualcomm APQ8053 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8055 [ 22 ] (×1): **to the Inbox** as Qualcomm APQ8055 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8060 [ 22 ] (×1): **to the Inbox** as Qualcomm APQ8060 (race): Qualcomm Snapdragon-class SoC variant for mobile and embedded devices.
+- APQ8060A [ 32 ] (×1): **to the Inbox** as Qualcomm APQ8060A (race): Qualcomm Snapdragon-class SoC variant of the APQ8060.
+- APQ8064-1AA (×1): **to the Inbox** as Qualcomm APQ8064-1AA (race): Qualcomm APQ8064 (Krait-based) SoC variant with a suffix.
+- APQ8064AB (×1): **to the Inbox** as Qualcomm APQ8064AB (race): Qualcomm APQ8064 (Krait-based) SoC variant.
+- APQ8064M (×1): **to the Inbox** as Qualcomm APQ8064M (race): Qualcomm APQ8064 (Krait-based) SoC variant.
+- APQ8064T (×1): **to the Inbox** as APQ8064T (race): Qualcomm Snapdragon 600-class SoC variant of the APQ8064 family, integrating CPU, GPU, and memory controllers on one die.
+- APQ8074AA (×1): **to the Inbox** as APQ8074AA (race): Qualcomm Snapdragon 800-class SoC variant with CPU, GPU, and I/O subsystems on one chip.
+- APQ8074AB v3 (×1): **to the Inbox** as APQ8074AB (race): Revision of the Qualcomm Snapdragon 800-class APQ8074 SoC; the 'v3' is a revision suffix, not part of the name.
+- APQ8084 (×1): **to the Inbox** as APQ8084 (heisenbug): Qualcomm Snapdragon 800-series application processor SoC variant.
+- AR (×1): not an answer: Ambiguous abbreviation (e.g. augmented reality), not a named system-on-chip.
+- ARM C-series (×1): not an answer: Not a recognised named Arm chip or chip family.
+- ARM Cortex-A (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM Cortex-M (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM Cortex-R (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM Holdings (×1): not an answer: A company, not a chip.
+- ARM architecture family (×1): not an answer: An instruction set architecture, not a chip.
+- ARM11 (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM1136J-S (×1): not an answer: A bare CPU core, which the prompt excludes.
+- ARM1136JF-S (×1): not an answer: A bare CPU core, which the prompt excludes.
+- ARM7 (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM7TDMI (×1): not an answer: A bare CPU core, which the prompt excludes.
+- ARM9 (×1): not an answer: A bare CPU core family, which the prompt excludes.
+- ARM920T (×1): not an answer: A bare CPU core, which the prompt excludes.
+- ARM926EJ-S (×1): not an answer: A bare CPU core, which the prompt excludes.
+- ARMv2a compatible (×1): not an answer: An architecture version, not a chip.
+- ARMv4 (×1): not an answer: An architecture version, not a chip.
+- ARMv4 compatible (×1): not an answer: An architecture version, not a chip.
+- ARMv5 (×1): not an answer: An architecture version, not a chip.
+- ARMv5TE compatible (×1): not an answer: An architecture version, not a chip.
+- ARMv6 (×1): not an answer: An architecture version, not a chip.
+- ARMv7 (×1): not an answer: ARMv7 is an instruction set architecture version, not a chip or chip family.
+- ARMv7-A (×1): not an answer: ARMv7-A is a processor profile of the ARM instruction set architecture, not a system on a chip.
+- ARMv7-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8 (×1): not an answer: ARMv8 is an instruction set architecture version, not a chip or chip family.
+- ARMv8-A (×1): not an answer: ARMv8-A is an architecture profile, not a system on a chip.
+- ARMv8-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.1-A (×1): not an answer: ARMv8.1-A is an architecture revision, not a chip or chip family.
+- ARMv8.1-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.2 (×1): not an answer: ARMv8.2 is an instruction set architecture revision, not a chip or chip family.
+- ARMv8.2-A (×1): not an answer: ARMv8.2-A is an architecture revision, not a chip or chip family.
+- ARMv8.2-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.3-A (×1): not an answer: ARMv8.3-A is an architecture revision, not a chip or chip family.
+- ARMv8.3-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.4-A (×1): not an answer: ARMv8.4-A is an architecture revision, not a chip or chip family.
+- ARMv8.4-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.5-A (×1): not an answer: ARMv8.5-A is an architecture revision, not a chip or chip family.
+- ARMv8.5-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.6-A (×1): not an answer: ARMv8.6-A is an architecture revision, not a chip or chip family.
+- ARMv8.6-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv8.7-A (×1): not an answer: ARMv8.7-A is an architecture revision, not a chip or chip family.
+- ARMv8.7-A compatible (×1): not an answer: This describes an architecture compatibility level, not a named chip or chip family.
+- ARMv9 (×1): not an answer: ARMv9 is an instruction set architecture generation, not a chip or chip family.
+- ARMv9-A (×1): not an answer: ARMv9-A is an architecture profile, not a system on a chip.
+- ARMv9.0-A (×1): not an answer: ARMv9.0-A is an architecture revision, not a chip or chip family.
+- ARMv9.2-A (×1): not an answer: ARMv9.2-A is an architecture revision, not a chip or chip family.
+- ARMv9.2-A compatible (×1): not an answer: ARMv9.2-A is an architecture specification, not a named chip or chip family.
+- ARMv9.3-A (×1): not an answer: ARMv9.3-A is an architecture specification, not a named chip or chip family.
+- ASR 8661 (×1): not an answer: I am unsure this is a real named SoC.
+- AT91CAP7 (×1): **to the Inbox** as AT91CAP7 (heisenbug): Atmel's AT91CAP7 is an ARM-based customizable system-on-chip family, though it is obscure.
+- AT91CAP9 (×1): **to the Inbox** as AT91CAP9 (heisenbug): Atmel's AT91CAP9 is an ARM926-based customizable system-on-chip, though it is obscure.
+- ATM702 x (×1): **to the Inbox** as ATM702x (heisenbug): Actions Semiconductor's ATM702x is a media SoC family; the typed space is a typo for the family name.
+- AWS (×1): not an answer: AWS is a cloud company, not a chip; its chips are named Graviton.
+- AWS Graviton2 (×1): **to the Inbox** as AWS Graviton2 (leak): Amazon's Arm-based Graviton2 is a server SoC with CPU, memory controllers and I/O on one package.
+- AWS Graviton3 (×1): **to the Inbox** as AWS Graviton3 (leak): Amazon's Arm-based Graviton3 is a server SoC integrating CPU, memory and I/O.
+- AWS Graviton4 (×1): **to the Inbox** as AWS Graviton4 (leak): Amazon's Arm-based Graviton4 is a server SoC integrating CPU, memory and I/O.
+- AWS Graviton5 (×1): **to the Inbox** as AWS Graviton5 (race): Amazon's Graviton5 is a newer Arm-based server SoC, so fewer players would know it.
+- Acer (×1): not an answer: Acer is a device maker, not a chip.
+- Actel (×1): not an answer: Actel is a semiconductor company, not a named chip or chip family.
+- Actel SmartFusion (×1): **to the Inbox** as Actel SmartFusion (race): SmartFusion is a family of SoC FPGAs combining an ARM Cortex-M3 with memory and analog blocks on one die.
+- Actions (×1): not an answer: Actions is a company name, not a named chip.
+- Actions ATM702 x (×1): **to the Inbox** as Actions ATM702x (heisenbug): Actions Semiconductor's ATM702x is a media SoC family; the typed space is a typo.
+- Actions ATM702x (×1): already added to the Inbox earlier in this run: Actions Semiconductor's ATM702x is a media SoC family.
+- Actions GT7 (×1): not an answer: I am unsure this is a real named SoC.
+- Adreno (×1): not an answer: Adreno is a GPU line, not a system on chip.
+- Adreno 305 Up to 1080p screen (×1): not an answer: This describes an Adreno GPU, not a system on chip.
+- Adreno 615 (×1): not an answer: Adreno 615 is a GPU, not a system on chip.
+- Adreno 650 (×1): not an answer: Adreno 650 is a GPU, not a system on chip.
+- Adreno 740 (×1): not an answer: Adreno 740 is a GPU, not a system on chip.
+- Alexa (×1): not an answer: Alexa is a voice assistant, not a chip.
+- Alibaba (×1): not an answer: Alibaba is a company, not a named chip.
+- Alif Semiconductor Ensemble (×1): **to the Inbox** as Alif Semiconductor Ensemble (race): Alif's Ensemble family integrates Arm Cortex-M cores, an NPU, and memory and I/O on one chip.
+- Allwinner A2x (×1): not an answer: A2x is a vague wildcard, not a specific named chip or family.
+- Allwinner A333 (×1): already added to the Inbox earlier in this run: A333 is a typo of the Allwinner A33, a quad-core Cortex-A7 SoC with memory controller and I/O.
+- Allwinner A733 (×1): already added to the Inbox earlier in this run: The Allwinner A733 is a named Arm-based SoC with CPU cores, NPU, and memory and I/O subsystems.
+- Altera Cyclone V (×1): **to the Inbox** as Altera Cyclone V (leak): The Cyclone V SoC family pairs dual Cortex-A9 cores with FPGA fabric and memory controllers on one die.
+- Altera Stratix 10 (×1): **to the Inbox** as Altera Stratix 10 (race): The Stratix 10 SX SoC variant integrates a quad-core Arm Cortex-A53 hard processor system with FPGA logic.
+- Alternatives (×1): not an answer: Not a chip name; it is a generic word.
+- Amazon (×1): not an answer: A company name, not a named chip or chip family.
+- Amber (×1): not an answer: Amber is an open-source ARM-compatible CPU core, which is excluded as a bare core.
+- Amlogic (×1): not an answer: A company name, not a named chip or chip family.
+- Amlogic AML8726 (×1): **to the Inbox** as Amlogic AML8726 (heisenbug): The AML8726 is a named Amlogic SoC used in e-readers and tablets, with CPU and integrated peripherals.
+- Amlogic M805 (×1): **to the Inbox** as Amlogic M805 (heisenbug): The M805 is a named Amlogic media SoC with an integrated Arm CPU and peripherals.
+- Amlogic S9 Family (×1): **to the Inbox** as Amlogic S9 Family (race): The Amlogic S9 family (such as S905X3 and S922X) are named Arm SoCs for set-top boxes and TV devices.
+- Ampere (×1): not an answer: Ambiguous; it names the company and brand rather than a specific chip.
+- Ampere Computing (×1): not an answer: A company name, not a named chip or chip family.
+- Ampere Computing AmpereOne (×1): **to the Inbox** as Ampere Computing AmpereOne (race): AmpereOne is a named server Arm processor family integrating many cores with memory controllers and I/O on one die.
+- Ampere eMAG (×1): **to the Inbox** as Ampere eMAG (heisenbug): The eMAG is a named Armv8 server SoC with many cores and integrated memory and I/O controllers.
+- Analog Devices (×1): not an answer: A company name, not a named chip or chip family.
+- Analog Devices ADUCM4 (×1): **to the Inbox** as Analog Devices ADuCM4x50 (heisenbug): The ADuCM4x50 is a named Analog Devices microcontroller family with an Arm Cortex-M core and integrated peripherals.
+- Analog Devices ADuCM300 (×1): **to the Inbox** as Analog Devices ADuCM300 (heisenbug): The ADuCM300 is a named Analog Devices Arm Cortex-M microcontroller with integrated peripherals.
+- Apple (×1): not an answer: A company name, not a named chip or chip family.
+- Apple Inc (×1): not an answer: A company name, not a named chip or chip family.
+- Application (×1): not an answer: A generic word, not a chip name.
+- Application ARM-based chips (×1): not an answer: A generic category, not a named chip or family.
+- Application processors (×1): not an answer: A generic category of chips, not a named chip or family.
+- Applied Micro (×1): not an answer: Applied Micro is a company name, not a named chip or chip family.
+- Architecture and classification (×1): not an answer: This is a generic phrase, not a chip.
+- Arm (×1): not an answer: Arm is a company and CPU architecture, not a chip.
+- Aspeed AST2400 (×1): **to the Inbox** as ASPEED AST2400 (heisenbug): A BMC system-on-chip combining an ARM9 core with memory controller, video, and I/O on one package.
+- Atmel SAMA5D3 (×1): **to the Inbox** as Atmel SAMA5D3 (heisenbug): An embedded microprocessor family with a Cortex-A5 core, DDR controller, and on-chip peripherals.
+- Augmented reality (×1): not an answer: This is a technology concept, not a chip.
+- BCM21xxx (×1): **to the Inbox** as BCM21xxx (race): A Broadcom baseband and application processor family integrating ARM cores with memory and I/O on one chip.
+- BCM2836 (×1): **to the Inbox** as BCM2836 (race): The Raspberry Pi 2 SoC, with quad Cortex-A7 cores, GPU, and memory interface in one package.
+- BLE Audio (×1): not an answer: BLE Audio is a Bluetooth audio specification, not a chip.
+- Badge for the 7 Series (×1): not an answer: This is not a recognizable chip name.
+- BeiDou (×1): not an answer: BeiDou is a satellite navigation system, not a chip.
+- Beidou (×1): not an answer: Beidou is a satellite navigation system, not a chip.
+- Bluetooth (×1): not an answer: Bluetooth is a wireless standard, not a chip.
+- Bluetooth 4.0 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Bluetooth 4.1 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Bluetooth 5 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Bluetooth 5.2 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Bluetooth 5.3 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Bluetooth 6.0 (×1): not an answer: This is a version of the Bluetooth standard, not a chip.
+- Broadcom (×1): not an answer: Broadcom is a company, not a named chip or family.
+- Broadcom BCM21xxx (×1): **to the Inbox** as Broadcom BCM21xxx (race): A Broadcom baseband and application processor family integrating ARM cores with memory and I/O on one chip.
+- Broadcom BCM2711 (×1): **to the Inbox** as Broadcom BCM2711 (leak): The Raspberry Pi 4 SoC, with quad Cortex-A72 cores, GPU, and memory controller in one package.
+- Broadcom BCM2836 (×1): **to the Inbox** as Broadcom BCM2836 (race): The Raspberry Pi 2 SoC, with quad Cortex-A7 cores, GPU, and memory interface in one package.
+- Broadcom BCM2837 (×1): **to the Inbox** as Broadcom BCM2837 (leak): The Raspberry Pi 3 SoC, with quad Cortex-A53 cores, GPU, and memory interface in one package.
+- Broadcom Brahma-B15 (×1): not an answer: Brahma-B15 is a bare CPU core design, which the prompt excludes.
+- C1-Nano (×1): not an answer: Arm C1-Nano is a bare CPU core, not a system on a chip.
+- C1-Premium (×1): not an answer: Arm C1-Premium is a bare CPU core, not a system on a chip.
+- C1-Pro (×1): not an answer: Arm C1-Pro is a bare CPU core, not a system on a chip.
+- C1-Ultra (×1): not an answer: Arm C1-Ultra is a bare CPU core, not a system on a chip.
+- C2-Pro (×1): not an answer: Arm C2-Pro is a bare CPU core, not a system on a chip.
+- C2-Ultra (×1): not an answer: Arm C2-Ultra is a bare CPU core, not a system on a chip.
+- CDMA (×1): not an answer: CDMA is a cellular air-interface standard, not a chip.
+- CDMA2000 (×1): not an answer: CDMA2000 is a cellular standard, not a chip.
+- CPU (×1): not an answer: CPU is a generic term, not a named chip or family.
+- CSR (×1): not an answer: CSR is an abbreviation for a company, not a specific named chip family.
+- Carmel (×1): not an answer: Carmel is an NVIDIA CPU core microarchitecture, not a system on a chip.
+- Cat 9 (×1): not an answer: Cat 9 refers to Cisco Catalyst 9 switches, which are devices, not chips.
+- Cavium (×1): not an answer: Cavium is a company name, not a named chip or family.
+- Cavium CNS3xxx (×1): **to the Inbox** as Cavium CNS3xxx (heisenbug): CNS3xxx is a Cavium Networks ARM11-based networking SoC family supported in the Linux kernel.
+- Cavium Networks (×1): not an answer: Cavium Networks is a company name, not a named chip or family.
+- Cirrus Logic (×1): not an answer: Cirrus Logic is a company name, not a named chip or family.
+- Cirrus Logic EP9xxx (×1): **to the Inbox** as Cirrus Logic EP93xx (heisenbug): EP93xx is Cirrus Logic's ARM9-based SoC family with integrated memory controller and peripherals.
+- Cirrus Logic PS7xxx (×1): **to the Inbox** as Cirrus Logic PS7000 series (heisenbug): PS7000 series is Cirrus Logic's ARM7-based SoC family, used in devices like the Psion Series 5.
+- Classic processors (×1): not an answer: This is a generic phrase, not a named chip or family.
+- Comparison of ARM processors (×1): not an answer: This is a Wikipedia article title, not a chip.
+- Components (×1): not an answer: Components is a generic term, not a named chip.
+- Concurrent CPU (×1): not an answer: Concurrent CPU is a generic phrase, not a named chip or family.
+- Conexant (×1): not an answer: Conexant is a company name, not a named chip or family.
+- Cores (×1): not an answer: Cores is a generic term for bare CPU cores, which are excluded.
+- Cortex-A12 (×1): not an answer: Cortex-A12 is an Arm bare CPU core, which is excluded.
+- Cortex-A15 (×1): not an answer: Arm's Cortex-A15 is a bare CPU core design, which the prompt excludes.
+- Cortex-A17 (×1): not an answer: Arm's Cortex-A17 is a bare CPU core design, which the prompt excludes.
+- Cortex-A32 (×1): not an answer: Arm's Cortex-A32 is a bare CPU core design, which the prompt excludes.
+- Cortex-A34 (×1): not an answer: Arm's Cortex-A34 is a bare CPU core design, which the prompt excludes.
+- Cortex-A35 (×1): not an answer: Arm's Cortex-A35 is a bare CPU core design, which the prompt excludes.
+- Cortex-A5 (×1): not an answer: Arm's Cortex-A5 is a bare CPU core design, which the prompt excludes.
+- Cortex-A510 (×1): not an answer: Arm's Cortex-A510 is a bare CPU core design, which the prompt excludes.
+- Cortex-A520 (×1): not an answer: Arm's Cortex-A520 is a bare CPU core design, which the prompt excludes.
+- Cortex-A53 (×1): not an answer: Arm's Cortex-A53 is a bare CPU core design, which the prompt excludes.
+- Cortex-A55 (×1): not an answer: Arm's Cortex-A55 is a bare CPU core design, which the prompt excludes.
+- Cortex-A57 (×1): not an answer: Arm's Cortex-A57 is a bare CPU core design, which the prompt excludes.
+- Cortex-A7 (×1): not an answer: Arm's Cortex-A7 is a bare CPU core design, which the prompt excludes.
+- Cortex-A710 (×1): not an answer: Arm's Cortex-A710 is a bare CPU core design, which the prompt excludes.
+- Cortex-A715 (×1): not an answer: Arm's Cortex-A715 is a bare CPU core design, which the prompt excludes.
+- Cortex-A72 (×1): not an answer: Arm's Cortex-A72 is a bare CPU core design, which the prompt excludes.
+- Cortex-A720 (×1): not an answer: Arm's Cortex-A720 is a bare CPU core design, which the prompt excludes.
+- Cortex-A725 (×1): not an answer: Arm's Cortex-A725 is a bare CPU core design, which the prompt excludes.
+- Cortex-A73 (×1): not an answer: Arm's Cortex-A73 is a bare CPU core design, which the prompt excludes.
+- Cortex-A75 (×1): not an answer: Arm's Cortex-A75 is a bare CPU core design, which the prompt excludes.
+- Cortex-A76 (×1): not an answer: Arm's Cortex-A76 is a bare CPU core design, which the prompt excludes.
+- Cortex-A77 (×1): not an answer: Arm's Cortex-A77 is a bare CPU core design, which the prompt excludes.
+- Cortex-A78 (×1): not an answer: Arm's Cortex-A78 is a bare CPU core design, which the prompt excludes.
+- Cortex-A78C (×1): not an answer: Arm's Cortex-A78C is a bare CPU core design, which the prompt excludes.
+- Cortex-A8 (×1): not an answer: Arm's Cortex-A8 is a bare CPU core design, which the prompt excludes.
+- Cortex-A9 (×1): not an answer: Arm's Cortex-A9 is a bare CPU core design, which the prompt excludes.
+- Cortex-M0 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M0+ (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M1 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M23 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M3 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M33F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M35P (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M4 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M4F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M55 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M55F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M7F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-M85F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-R4F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-R52+F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-R52F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-R5F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-R7F (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-X1 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-X2 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-X3 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-X4 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortex-X925 (×1): not an answer: An Arm CPU core design, not a chip that integrates memory controllers and I/O on one die.
+- Cortina Systems (×1): not an answer: A semiconductor company name, not a named chip or chip family.
+- Cypress 6200 (×1): not an answer: Not a recognised named chip; the Cypress PSoC 6 family is the closest real match and is not this name.
+- Cypress PSoC 4000 (×1): **to the Inbox** as Cypress PSoC 4000 (race): PSoC 4000 is a Cypress PSoC family microcontroller combining an Arm Cortex-M0 core with analog and digital programmable subsystems on one die.
+- Cypress PSoC 4000S (×1): **to the Inbox** as Cypress PSoC 4000S (heisenbug): PSoC 4000S is a variant of the Cypress PSoC 4000 family, integrating programmable analog and digital blocks with a Cortex-M0 core.
+- Cypress PSoC 5000 (×1): not an answer: No PSoC 5000 chip is known; the PSoC 5 family is named PSoC 5LP.
+- DC-HSPA+ (×1): not an answer: Dual-carrier HSPA+ is a cellular radio standard, not a chip.
+- DDR3L (×1): not an answer: DDR3L is a memory standard, not a system on chip.
+- DEC/Intel StrongARM (×1): not an answer: StrongARM is primarily a CPU core family, which the prompt excludes, and its SoC status is unclear.
+- DM38x (×1): **to the Inbox** as TI DM38x (heisenbug): TI DM38x (DM385/DM388 Sitara-family) is a Texas Instruments SoC with Arm cores and video/imaging subsystems.
+- DSP (×1): not an answer: DSP is a generic category of processor, not a named chip.
+- DSP features Hexagon QDSP5 at 256 MHz (×1): not an answer: This is a feature description, not a named chip or chip family.
+- DSP features Hexagon QDSP6 (×1): not an answer: This is a feature description, not a named chip or chip family.
+- DSP features Up to 20 MP or 13.5 MP camera (×1): not an answer: This is a feature description, not a named chip or chip family.
+- DaVinci (×1): **to the Inbox** as TI DaVinci (leak): TI DaVinci is a Texas Instruments family of video-focused SoCs combining ARM and DSP cores with peripherals.
+- Defender2 3D (×1): not an answer: No known chip by this name.
+- Defender3 3D (×1): not an answer: No known chip by this name.
+- Denver (×1): not an answer: Nvidia Denver is a custom CPU core, which the prompt excludes.
+- Denver2 (×1): not an answer: Nvidia Denver2 is a custom CPU core, which the prompt excludes.
+- Designed by (×1): not an answer: This is a phrase fragment, not a chip name.
+- Devices using Qualcomm Snapdragon processors § SQ (×1): not an answer: This is a page section heading, not a chip name.
+- Devices using Qualcomm Snapdragon processors § Snapdragon S1 (×1): not an answer: This is a page section heading, not a chip name.
+- Devices using Qualcomm Snapdragon processors § Snapdragon S2 (×1): not an answer: This is a page section heading, not a chip name.
+- Devices using Qualcomm Snapdragon processors § Snapdragon S3 (×1): not an answer: This is a page section heading, not a chip name.
+- Dialog DA1469x (×1): **to the Inbox** as Dialog DA1469x (heisenbug): Dialog (now Renesas) DA1469x is a Bluetooth Low Energy SoC family with an Arm Cortex-M33 core and integrated radio.
+- Dimensity 7200 (×1): **to the Inbox** as MediaTek Dimensity 7200 (race): MediaTek Dimensity 7200 is a mobile SoC integrating CPU, GPU, and modem on one chip.
+- Dimensity 7500 (×1): **to the Inbox** as MediaTek Dimensity 7500 (race): MediaTek Dimensity 7500 is a mobile SoC integrating CPU, GPU, and modem on one chip.
+- Dimensity 9000/9000+ (×1): **to the Inbox** as MediaTek Dimensity 9000/9000+ (leak): MediaTek Dimensity 9000 and 9000+ are flagship mobile SoCs integrating CPU, GPU, and modem on one chip.
+- Dimensity 9200 (×1): **to the Inbox** as Dimensity 9200 (leak): MediaTek flagship smartphone SoC with integrated CPU, GPU, memory controllers and modem.
+- Dimensity 9400 (×1): **to the Inbox** as Dimensity 9400 (leak): MediaTek flagship smartphone SoC combining CPU, GPU, memory controllers and modem on one chip.
+- Dimensity 9500 (×1): **to the Inbox** as Dimensity 9500 (leak): MediaTek flagship smartphone SoC integrating CPU, GPU, memory controllers and modem.
+- Dimensity 9600 Pro (×1): not an answer: Unsure this named variant exists.
+- Direct Draw (×1): not an answer: DirectDraw is a Windows graphics API, not a chip.
+- Direct3D Mobile (×1): not an answer: Direct3D Mobile is a graphics API, not a chip.
+- Direct3D feature level 9.0 (×1): not an answer: A Direct3D feature level is an API capability tier, not a chip.
+- Download (×1): not an answer: Generic word, not a chip.
+- EDGE (×1): not an answer: EDGE is a cellular data standard, not a chip.
+- EFM32 Tiny (×1): **to the Inbox** as EFM32 Tiny Gecko (race): Silicon Labs Tiny Gecko microcontroller family with CPU, flash, RAM and peripherals on one chip.
+- EV-DO (×1): not an answer: EV-DO is a cellular data standard, not a chip.
+- EZchip (×1): not an answer: EZchip is a company name, not a named chip or family.
+- EZchip TILE-Mx100 (×1): **to the Inbox** as EZchip TILE-Mx100 (heisenbug): Tilera/EZchip 100-core processor chip with memory controllers and I/O on one die.
+- Embedded (×1): not an answer: Generic term, not a named chip.
+- Embedded microcontrollers (×1): not an answer: A category, not a named chip or family.
+- Espressif (×1): not an answer: Espressif is a company name, not a named chip family.
+- Exynos 1080 (×1): **to the Inbox** as Exynos 1080 (race): Samsung mobile SoC with CPU, GPU, memory controllers and modem on one chip.
+- Exynos 1580 (×1): **to the Inbox** as Exynos 1580 (race): Samsung mid-range mobile SoC integrating CPU, GPU, memory controllers and modem.
+- Exynos 2500 (×1): **to the Inbox** as Exynos 2500 (leak): Samsung flagship mobile SoC integrating CPU, GPU, memory controllers and modem.
+- Exynos 4 421 x (×1): not an answer: Unclear designation; not clearly a real named chip as typed.
+- Exynos 5 52 xx (×1): not an answer: Unclear designation; not clearly a real named chip as typed.
+- Exynos 7 5433 (×1): not an answer: Mixes series prefixes; the real chip is Exynos 5433, not a Exynos 7 model.
+- Exynos 7570 (×1): **to the Inbox** as Exynos 7570 (race): Samsung low-end Exynos 7 Series SoC with CPU, GPU, memory controllers and modem.
+- Exynos 7872 (×1): **to the Inbox** as Exynos 7872 (race): Samsung mid-range Exynos 7 Series SoC integrating CPU, GPU and memory controllers.
+- Exynos 880 (×1): **to the Inbox** as Exynos 880 (race): Samsung mid-range mobile SoC with CPU, GPU, memory controllers and modem.
+- Exynos 9820 (×1): **to the Inbox** as Exynos 9820 (leak): Samsung's Exynos 9820 is a real smartphone SoC used in the Galaxy S10 line.
+- FDD·TDD Cat.20 (×1): not an answer: This is an LTE modem category designation, not a named system on a chip.
+- Fab (×1): not an answer: 'Fab' refers to a semiconductor fabrication facility, not a chip.
+- Falkor (×1): not an answer: Falkor is Qualcomm's custom CPU core design, which the prompt excludes as a bare core.
+- Faraday (×1): not an answer: Faraday Technology is a company name, not a named chip.
+- Faraday FA526 (×1): not an answer: The FA526 is a bare ARM-compatible CPU core, which the prompt excludes.
+- Faraday FA606TE (×1): not an answer: The FA606TE is a bare CPU core, which the prompt excludes.
+- Features of the Snapdragon S1 series (×1): **to the Inbox** as Snapdragon S1 (race): Snapdragon S1 is a real early Qualcomm mobile SoC family; the guess is a descriptive phrase for it.
+- Features of the Snapdragon S2 series (×1): **to the Inbox** as Snapdragon S2 (race): Snapdragon S2 is a real early Qualcomm mobile SoC family; the guess is a descriptive phrase for it.
+- Features of the Snapdragon S3 series (×1): **to the Inbox** as Snapdragon S3 (race): Snapdragon S3 is a real Qualcomm mobile SoC family; the guess is a descriptive phrase for it.
+- Features of the Snapdragon S4 Plus series (×1): **to the Inbox** as Snapdragon S4 Plus (leak): Snapdragon S4 Plus is a real Qualcomm mobile SoC family; the guess is a descriptive phrase for it.
+- Features of the Snapdragon S4 Pro series (×1): **to the Inbox** as Snapdragon S4 Pro (leak): Snapdragon S4 Pro is a real Qualcomm mobile SoC family; the guess is a descriptive phrase for it.
+- Freescale (×1): not an answer: Freescale is a company name, not a named chip.
+- Freescale i.MX1x (×1): **to the Inbox** as Freescale i.MX1x (race): The i.MX1 family is a real Freescale application processor line with integrated peripherals.
+- Freescale i.MX3x (×1): **to the Inbox** as Freescale i.MX3x (race): The i.MX31 and i.MX35 family is a real Freescale SoC line.
+- Freescale i.MX5 (×1): **to the Inbox** as Freescale i.MX5 (leak): The i.MX51 and related i.MX5 processors are real Freescale SoCs.
+- Freescale i.MX6 (×1): **to the Inbox** as Freescale i.MX6 (npe): The i.MX6 family is a widely used Freescale/NXP embedded SoC line.
+- Fujifilm (×1): not an answer: Fujifilm is a company name, not a named chip.
+- Fujitsu FM3 (×1): **to the Inbox** as Fujitsu FM3 (race): The FM3 is a real Fujitsu microcontroller family with integrated peripherals.
+- G/H (×1): not an answer: This is an ambiguous label that does not name any chip.
+- G1 Gen 1 [ 402 ] (×1): not an answer: The name is unclear and carries a citation artifact, so it cannot be confirmed as a named chip.
+- G1 Gen 2 [ 403 ] (×1): not an answer: The name is unclear and carries a citation artifact, so it cannot be confirmed as a named chip.
+- G2 Gen 1 [ 404 ] (×1): not an answer: The name is unclear and carries a citation artifact, so it cannot be confirmed as a named chip.
+- G2 Gen 2 [ 405 ] (×1): not an answer: The name is unclear and carries a citation artifact, so it cannot be confirmed as a named chip.
+- G3 Gen 3 [ 409 ] (×1): not an answer: The name is unclear and carries a citation artifact, so it cannot be confirmed as a named chip.
+- G3x Gen 1 [ 406 ] (×1): not an answer: Garmin G3X is an avionics display system, not a chip.
+- G3x Gen 2 [ 407 ] [ 408 ] (×1): not an answer: Garmin G3X is an avionics display system, not a chip.
+- GDI (×1): not an answer: GDI is a Windows graphics API or gasoline direct injection, not a chip.
+- GLONASS (×1): not an answer: GLONASS is a satellite navigation system.
+- GPRS (×1): not an answer: GPRS is a cellular data protocol.
+- GPS (×1): not an answer: GPS is a satellite navigation system.
+- GPU (×1): not an answer: A GPU is a processor type, not a named system on a chip.
+- GPU features Adreno 225 Up to 1080p screen (×1): not an answer: This is a feature description, not a named chip.
+- GPU features Adreno 320 Support OpenGL ES 3.0 (×1): not an answer: This is a feature description, not a named chip.
+- GSM (×1): not an answer: GSM is a cellular network standard.
+- GT7 (×1): not an answer: GT7 is best known as Gran Turismo 7, a game, not a chip.
+- Galaxy (×1): not an answer: Galaxy is Samsung's device brand, not a chip family.
+- Galileo (×1): not an answer: Galileo is the EU satellite navigation system.
+- General information (×1): not an answer: This is not a chip name.
+- Getac (×1): not an answer: Getac is a rugged device maker, not a chip.
+- GigaDevice CD32E2xx (×1): **to the Inbox** as GigaDevice GD32E2xx (race): Misspelling of the GigaDevice GD32E2 Cortex-M23 microcontroller family, which integrates CPU, memory and peripherals on one die.
+- GigaDevice GD32E5 (×1): **to the Inbox** as GigaDevice GD32E5 (race): GigaDevice GD32E5 is a real microcontroller series integrating CPU, memory and peripherals on one chip.
+- Glonass (×1): not an answer: GLONASS is a satellite navigation system.
+- Gobi (×1): not an answer: Gobi is Qualcomm's cellular modem brand, and I am unsure it fits as a system on a chip.
+- Google (×1): not an answer: Google is a company, not a chip.
+- Google Assistant (×1): not an answer: Google Assistant is a software assistant.
+- Google Fast Pair (×1): not an answer: Google Fast Pair is a Bluetooth pairing protocol.
+- Google Tensor G2 (×1): **to the Inbox** as Google Tensor G2 (leak): Google Tensor G2 is a real phone SoC that integrates CPU, GPU, TPU and memory controllers.
+- Google Tensor G3 (×1): **to the Inbox** as Google Tensor G3 (leak): Google Tensor G3 is a real phone SoC that integrates CPU, GPU, TPU and memory controllers.
+- Google Tensor G4 (×1): **to the Inbox** as Google Tensor G4 (leak): Google Tensor G4 is a real phone SoC that integrates CPU, GPU, TPU and memory controllers.
+- Google Tensor G5 (×1): **to the Inbox** as Google Tensor G5 (leak): Google's Pixel 10 SoC, combining Arm CPU cores, GPU, memory controllers, and I/O on one chip.
+- Google Tensor G6 (×1): not an answer: Unsure whether this chip has been confirmed as released.
+- Graviton5 (×1): **to the Inbox** as Graviton5 (race): AWS's Arm-based server processor family, a system on chip with cores, memory controllers, and I/O.
+- H1930 (×1): not an answer: Not a chip I can identify.
+- H1937 (×1): not an answer: Not a chip I can identify.
+- H1940 (×1): not an answer: Not a chip I can identify.
+- HSDPA (×1): not an answer: A mobile data protocol, not a chip.
+- HSPA (×1): not an answer: A mobile data protocol family, not a chip.
+- HSPA+ (×1): not an answer: A mobile data protocol, not a chip.
+- HSUPA (×1): not an answer: A mobile data protocol, not a chip.
+- HTC Vive Focus 3 (×1): not an answer: A VR headset, which is a device that uses a chip, not the chip itself.
+- Hexagon (×1): not an answer: A Qualcomm DSP/NPU architecture, not a system on chip by itself.
+- Hexagon 685 (×1): not an answer: A DSP block inside Snapdragon chips, not a standalone system on chip.
+- Hexagon 698 (×1): not an answer: A DSP block inside Snapdragon chips, not a standalone system on chip.
+- HiSilicon K3V2 (×1): **to the Inbox** as HiSilicon K3V2 (heisenbug): Huawei's early ARM-based mobile SoC with CPU, GPU, and modem on one chip.
+- HiSilicon K3V3 (×1): **to the Inbox** as HiSilicon K3V3 (heisenbug): Huawei's mobile SoC successor to the K3V2, integrating CPU and peripherals on one chip.
+- HiSilicon Kirin 620 (×1): **to the Inbox** as HiSilicon Kirin 620 (race): Huawei's mid-range phone SoC integrating CPU, GPU, and modem.
+- HiSilicon Kirin 710 (×1): **to the Inbox** as HiSilicon Kirin 710 (leak): Huawei's mid-range phone SoC integrating CPU, GPU, and I/O.
+- HiSilicon Kirin 8000A (×1): not an answer: Unsure this model designation exists.
+- HiSilicon Kirin 810 (×1): **to the Inbox** as HiSilicon Kirin 810 (race): Huawei's phone SoC with CPU, GPU, and NPU on one chip.
+- HiSilicon Kirin 9010S (×1): **to the Inbox** as HiSilicon Kirin 9010S (race): Huawei's recent flagship-line phone SoC integrating CPU, GPU, and I/O.
+- HiSilicon Kirin 950 (×1): **to the Inbox** as HiSilicon Kirin 950 (leak): Huawei's 2015 flagship phone SoC with CPU, GPU, modem, and I/O on one chip.
+- HiSilicon Kirin Hi1610 and Hi1612 (×1): **to the Inbox** as HiSilicon Hi1610 (heisenbug): Hi1610 is a real HiSilicon server SoC, and Hi1612 is a real sibling, though the Kirin label is wrong.
+- HiSilicon TaiShan v110 (×1): not an answer: TaiShan V110 is a CPU core design, which the prompt excludes.
+- Holtek HT32F (×1): **to the Inbox** as Holtek HT32F (leak): A Holtek microcontroller family with CPU, flash, and peripherals on one chip.
+- Holtek HT32F52000 (×1): **to the Inbox** as Holtek HT32F52000 (heisenbug): Holtek's HT32F52000 is a real 32-bit microcontroller series with CPU, memory and peripherals on one chip.
+- IS-95 (×1): not an answer: IS-95 is a CDMA air-interface standard, not a chip.
+- ISP (×1): not an answer: ISP is a generic image signal processor component, not a named integrated chip family.
+- ISP features Hexagon QDSP6 (×1): not an answer: This is a feature description, not a named chip.
+- ISP features Up to 12 MP camera (×1): not an answer: This is a feature description, not a named chip.
+- ISP features Up to 16 MP camera (×1): not an answer: This is a feature description, not a named chip.
+- ISP features Up to 20 MP camera (×1): not an answer: This is a feature description, not a named chip.
+- IZat Gen8A (×1): not an answer: IZat is a location and GNSS platform, not a CPU-plus-subsystems system on chip.
+- Image processor (×1): not an answer: This is a generic component type, not a named chip.
+- Imageon (×1): not an answer: Imageon was a mobile media and graphics processor line, and I am unsure it fits as a full system on chip.
+- Infineon (×1): not an answer: Infineon is a company name, not a named chip or chip family.
+- Infineon PSoC Edge (×1): **to the Inbox** as Infineon PSoC Edge (heisenbug): PSoC Edge is a real Infineon microcontroller family integrating Arm Cortex-M55 cores with an NPU and peripherals on one chip.
+- Infineon XMC1000 (×1): **to the Inbox** as Infineon XMC1000 (race): XMC1000 is a real Infineon Arm Cortex-M0 microcontroller family with integrated peripherals.
+- Infineon XMC4000 (×1): **to the Inbox** as Infineon XMC4000 (race): XMC4000 is a real Infineon Arm Cortex-M4 microcontroller family with integrated peripherals.
+- InfoTM iMAPx820 (×1): **to the Inbox** as InfoTM iMAPx820 (heisenbug): The iMAPx820 is a real InfoTM application processor SoC used in e-readers and tablets.
+- InfoTM iMAPx912 (×1): **to the Inbox** as InfoTM iMAPx912 (heisenbug): The iMAPx912 is a real InfoTM application processor SoC.
+- Infotmic IMAPX210/220 (×1): **to the Inbox** as InfoTM iMAPx210/220 (heisenbug): The iMAPx210 and iMAPx220 are real InfoTM SoCs; the guess misspells the company name.
+- Instruction set (×1): not an answer: An instruction set is an architecture concept, not a chip.
+- Insyde (×1): not an answer: Insyde is a firmware vendor, not a chip.
+- Intel/Marvell XScale (×1): not an answer: XScale names a CPU core microarchitecture, which the prompt excludes.
+- InvenSense (×1): not an answer: InvenSense is a sensor company, not a system on chip.
+- K1 (×1): the model's name 'Tegra K1' is already in the bank: K1 is the short name for NVIDIA's Tegra K1, a real SoC combining CPU, GPU and memory controllers.
+- K3V2 (×1): the model's name 'HiSilicon K3V2' is **in the Inbox only: still rejected in play**: The K3V2 is a real HiSilicon (Huawei) mobile SoC with CPU, GPU and modem subsystems.
+- K3V3 (×1): the model's name 'HiSilicon K3V3' is **in the Inbox only: still rejected in play**: The K3V3 is a real HiSilicon mobile SoC, the precursor to the Kirin 920.
+- Kirin 620 (×1): the model's name 'HiSilicon Kirin 620' is **in the Inbox only: still rejected in play**: The Kirin 620 is a real HiSilicon mobile SoC integrating CPU, GPU and modem.
+- Kirin 710 (×1): **to the Inbox** as Kirin 710 (leak): HiSilicon Kirin 710 is a real phone SoC combining CPU, GPU, memory controller and I/O.
+- Kirin 8000A (×1): not an answer: Not a recognised Kirin part; unsure it exists.
+- Kirin 810 (×1): **to the Inbox** as Kirin 810 (leak): HiSilicon Kirin 810 is a real phone SoC integrating CPU, GPU and I/O on one package.
+- Kirin 9010S (×1): not an answer: Unsure whether this exact designation exists.
+- Kirin 950 (×1): **to the Inbox** as Kirin 950 (leak): HiSilicon Kirin 950 is a real flagship phone SoC with integrated CPU, GPU and memory controller.
+- Kirin Hi1610 and Hi1612 (×1): **to the Inbox** as HiSilicon Hi1610 and Hi1612 (race): Both are real HiSilicon ARM server SoCs, though they carry the Hi prefix rather than Kirin.
+- Kompanio 540 (×1): **to the Inbox** as MediaTek Kompanio 540 (race): MediaTek Kompanio 540 is a real Chromebook SoC integrating CPU, GPU and I/O.
+- Krait (×1): not an answer: Krait is a Qualcomm CPU core microarchitecture, not a system on a chip.
+- Kryo (×1): not an answer: Kryo is Qualcomm's CPU core family, which is excluded as bare cores.
+- Kryo 240 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 240 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 250 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 250 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 260 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 260 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 265 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 265 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 280 (×1): not an answer: A bare CPU core name, not a system on a chip.
+- Kryo 360 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 360 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 385 (×1): not an answer: A bare CPU core name, not a system on a chip.
+- Kryo 460 (×1): not an answer: A bare CPU core name, not a system on a chip.
+- Kryo 460 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 460 Silver (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 465 Gold (×1): not an answer: A bare CPU core cluster name, not a system on a chip.
+- Kryo 465 Silver (×1): not an answer: Kryo is Qualcomm's CPU core brand, and this names a single core design, which the prompt excludes.
+- Kryo 468 (×1): not an answer: This names a CPU core design, not a system-on-chip that integrates a CPU with other subsystems.
+- Kryo 470 Gold (×1): not an answer: This names a CPU core cluster, not a chip that combines a CPU with memory controllers and I/O.
+- Kryo 470 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 475 Gold (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 475 Prime (×1): not an answer: This names a CPU core, which the prompt excludes.
+- Kryo 475 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 485 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo 490 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo 495 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo 560 Gold (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 560 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 570 Gold (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 570 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 585 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo 660 Gold (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 660 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 670 Gold (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 670 Prime (×1): not an answer: This names a CPU core, which the prompt excludes.
+- Kryo 670 Silver (×1): not an answer: This names a CPU core cluster, not a system-on-chip.
+- Kryo 680 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo 680 Prime (×1): not an answer: This names a CPU core, which the prompt excludes.
+- Kryo 695 (×1): not an answer: This names a CPU core design, which the prompt excludes.
+- Kryo Gold (×1): not an answer: This is a core cluster label for Kryo CPU cores, not a system-on-chip.
+- Kryo Silver (×1): not an answer: This is a core cluster label for Kryo CPU cores, not a system-on-chip.
+- Kunpeng 916 (×1): **to the Inbox** as Kunpeng 916 (race): Huawei's ARM server SoC (HiSilicon Hi1616) integrating CPU cores, memory controllers and I/O on one package.
+- L1 (×1): not an answer: L1 is a cache level, not a named chip or system on a chip.
+- L1 cache (×1): not an answer: A cache level within a CPU, not a named system on a chip.
+- L2 (×1): not an answer: L2 is a cache level, not a named chip or system on a chip.
+- L2 cache (×1): not an answer: A cache level within a CPU, not a named system on a chip.
+- LC1810 (×1): not an answer: Unsure whether this is a real named chip.
+- LC1813 (×1): not an answer: Unsure whether this is a real named chip.
+- LPC1100 (×1): **to the Inbox** as LPC1100 (race): NXP LPC1100 is a Cortex-M microcontroller series with flash, SRAM and peripherals on one chip.
+- LPC1300 (×1): **to the Inbox** as LPC1300 (race): NXP LPC1300 is a Cortex-M3 microcontroller series integrating memory and peripherals on one chip.
+- LPC2100 (×1): **to the Inbox** as LPC2100 (leak): NXP LPC2100 is an ARM7-based microcontroller series with on-chip flash, RAM and peripherals.
+- LPC2900 (×1): **to the Inbox** as LPC2900 (race): NXP LPC2900 is an automotive ARM microcontroller series with integrated memory and peripherals.
+- LPC3000 (×1): **to the Inbox** as LPC3000 (race): NXP LPC3000 is an ARM9-based microcontroller series with integrated memory and peripherals.
+- LPC4000 (×1): **to the Inbox** as LPC4000 (race): NXP LPC4000 is a Cortex-M4 microcontroller series with on-chip flash, RAM and peripherals.
+- LPC5500 (×1): **to the Inbox** as LPC5500 (race): NXP LPC5500 is a Cortex-M33 microcontroller series integrating memory and peripherals on one chip.
+- LPC800 (×1): **to the Inbox** as LPC800 (race): NXP LPC800 is a low-cost Cortex-M0+ microcontroller series with on-chip flash, RAM and peripherals.
+- LPDDR (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR2 (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR3 (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR4 (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR4X (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR5 (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR5X (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LPDDR6 (×1): not an answer: A DRAM memory standard, not a system on a chip.
+- LSI Corporation (×1): not an answer: A semiconductor company, not a chip or chip family.
+- LTE (×1): not an answer: A cellular radio standard, not a system on a chip.
+- Lahaina (×1): **to the Inbox** as Lahaina (heisenbug): Codename for Qualcomm's Snapdragon 888 system-on-chip.
+- Launched (×1): not an answer: A word from a page heading, not a chip name.
+- Leadcore LC1810 (×1): **to the Inbox** as Leadcore LC1810 (heisenbug): Leadcore Technology cellular baseband system-on-chip.
+- Leadcore LC1813 (×1): **to the Inbox** as Leadcore LC1813 (heisenbug): Leadcore Technology cellular baseband system-on-chip.
+- List of ARM Cortex-M development tools (×1): not an answer: A Wikipedia list of tools, not a chip.
+- List of ARM cores (×1): not an answer: A Wikipedia list page, not a chip.
+- List of ARM processors (×1): not an answer: A Wikipedia list page, not a chip.
+- List of MediaTek systems on chips (×1): not an answer: A Wikipedia list page, not a single named chip.
+- List of Qualcomm systems on chips (×1): not an answer: A Wikipedia list page, not a single named chip.
+- List of UNISOC systems on chips (×1): not an answer: A Wikipedia list page, not a single named chip.
+- List of products using ARM processors (×1): not an answer: A Wikipedia list of devices, not a chip.
+- M5 (×1): the model's name 'Apple M5' is already in the bank: Apple's M5 system-on-chip for Mac and iPad.
+- M805 (×1): not an answer: Unable to identify a chip by this name.
+- MBMS (×1): not an answer: Multimedia Broadcast Multicast Service, a network protocol, not a chip.
+- MHz (×1): not an answer: A unit of frequency, not a chip.
+- MSM1 (×1): not an answer: No confidently identified Qualcomm chip by this exact name.
+- MSM2 (×1): not an answer: No confidently identified chip by this exact name.
+- MSM2300 (×1): **to the Inbox** as MSM2300 (race): Qualcomm MSM-series baseband system-on-chip for early phones.
+- MSM2310 (×1): **to the Inbox** as MSM2310 (heisenbug): Qualcomm MSM-series baseband system-on-chip for feature phones.
+- MSM2xxx [ 3 ] (×1): not an answer: A wiki table-row footnote artifact, not a chip.
+- MSM3000 (×1): **to the Inbox** as MSM3000 (heisenbug): Qualcomm MSM-series CDMA baseband system-on-chip.
+- MSM3100 (×1): **to the Inbox** as MSM3100 (heisenbug): Qualcomm MSM-series CDMA baseband system-on-chip.
+- MSM3300 (×1): **to the Inbox** as MSM3300 (race): Qualcomm MSM-series baseband system-on-chip.
+- MSM3xxx [ 3 ] (×1): not an answer: A wiki table-row footnote artifact, not a chip.
+- MSM5000 (×1): **to the Inbox** as MSM5000 (heisenbug): Qualcomm MSM-series CDMA baseband system-on-chip.
+- MSM5100 [ 11 ] (×1): **to the Inbox** as MSM5100 (leak): Qualcomm integrated CDMA baseband chip combining an ARM CPU, DSP, and peripherals on one die.
+- MSM5105 (×1): **to the Inbox** as MSM5105 (race): Real Qualcomm MSM-series integrated baseband SoC from the early CDMA era.
+- MSM5200 (×1): **to the Inbox** as MSM5200 (race): Real Qualcomm MSM-series integrated baseband SoC.
+- MSM5500 (×1): **to the Inbox** as MSM5500 (race): Real Qualcomm MSM-series integrated baseband SoC.
+- MSM5xxx [ 3 ] (×1): not an answer: A wildcard placeholder pattern, not a named chip.
+- MSM6000 [ 12 ] (×1): **to the Inbox** as MSM6000 (leak): Qualcomm MSM6000 is a real integrated mobile SoC family member.
+- MSM6025 (×1): **to the Inbox** as MSM6025 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6050 (×1): **to the Inbox** as MSM6050 (race): Real Qualcomm MSM-series mobile SoC.
+- MSM6100 (×1): **to the Inbox** as MSM6100 (leak): Real Qualcomm MSM-series mobile SoC used in early smartphones.
+- MSM6125 (×1): **to the Inbox** as MSM6125 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6150 (×1): **to the Inbox** as MSM6150 (race): Real Qualcomm MSM-series mobile SoC.
+- MSM6175 (×1): **to the Inbox** as MSM6175 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6200 (×1): **to the Inbox** as MSM6200 (race): Real Qualcomm MSM-series mobile SoC.
+- MSM6225 (×1): **to the Inbox** as MSM6225 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6245 (×1): **to the Inbox** as MSM6245 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6246 (×1): **to the Inbox** as MSM6246 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6250 (×1): **to the Inbox** as MSM6250 (race): Real Qualcomm MSM-series mobile SoC.
+- MSM6250A (×1): **to the Inbox** as MSM6250A (heisenbug): Real Qualcomm MSM-series mobile SoC variant.
+- MSM6255A (×1): **to the Inbox** as MSM6255A (heisenbug): Real Qualcomm MSM-series mobile SoC variant.
+- MSM6260 (×1): **to the Inbox** as MSM6260 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6275 (×1): **to the Inbox** as MSM6275 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6280 (×1): **to the Inbox** as MSM6280 (race): Real Qualcomm MSM-series mobile SoC.
+- MSM6280A (×1): **to the Inbox** as MSM6280A (heisenbug): Real Qualcomm MSM-series mobile SoC variant.
+- MSM6290 (×1): **to the Inbox** as MSM6290 (heisenbug): Real Qualcomm MSM-series mobile SoC.
+- MSM6300 (×1): **to the Inbox** as MSM6300 (leak): Real Qualcomm MSM-series mobile SoC.
+- MSM6500 [ 13 ] (×1): **to the Inbox** as MSM6500 (leak): Real Qualcomm MSM SoC with integrated ARM CPU and baseband I/O on one package.
+- MSM6550 (×1): **to the Inbox** as MSM6550 (race): Real Qualcomm MSM system-on-chip from the MSM6xxx line.
+- MSM6550A (×1): **to the Inbox** as MSM6550A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM6550.
+- MSM6575 (×1): **to the Inbox** as MSM6575 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM6xxx line.
+- MSM6800 (×1): **to the Inbox** as MSM6800 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM6xxx line.
+- MSM6800A (×1): **to the Inbox** as MSM6800A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM6800.
+- MSM6xxx [ 3 ] (×1): not an answer: Wildcard placeholder notation, not a named chip or family.
+- MSM7200A (×1): **to the Inbox** as MSM7200A (leak): Real Qualcomm MSM system-on-chip used in early smartphones.
+- MSM7201 (×1): **to the Inbox** as MSM7201 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM7200 line.
+- MSM7201A (×1): **to the Inbox** as MSM7201A (race): Real Qualcomm MSM system-on-chip from the MSM7200 line.
+- MSM7225 [ 22 ] (×1): **to the Inbox** as MSM7225 (race): Real Qualcomm MSM system-on-chip with integrated CPU and peripherals.
+- MSM7225A [ 22 ] (×1): **to the Inbox** as MSM7225A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7225.
+- MSM7227 [ 22 ] (×1): **to the Inbox** as MSM7227 (race): Real Qualcomm MSM system-on-chip from the MSM7225 family.
+- MSM7227A [ 22 ] (×1): **to the Inbox** as MSM7227A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7227.
+- MSM7230 [ 22 ] (×1): **to the Inbox** as MSM7230 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM7200 family.
+- MSM7500 (×1): **to the Inbox** as MSM7500 (leak): Real Qualcomm MSM system-on-chip with integrated CPU and baseband.
+- MSM7500A (×1): **to the Inbox** as MSM7500A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7500.
+- MSM7600 (×1): **to the Inbox** as MSM7600 (leak): Real Qualcomm MSM system-on-chip from the MSM7500 family.
+- MSM7600A (×1): **to the Inbox** as MSM7600A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7600.
+- MSM7625 [ 22 ] (×1): **to the Inbox** as MSM7625 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM7625 family.
+- MSM7625A [ 22 ] (×1): **to the Inbox** as MSM7625A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7625.
+- MSM7627 [ 22 ] (×1): **to the Inbox** as MSM7627 (heisenbug): Real Qualcomm MSM system-on-chip from the MSM7627 family.
+- MSM7627A [ 22 ] (×1): **to the Inbox** as MSM7627A (heisenbug): Real Qualcomm MSM system-on-chip variant of the MSM7627.
+- MSM7850 (×1): **to the Inbox** as MSM7850 (heisenbug): Real Qualcomm MSM system-on-chip with integrated CPU and I/O.
+- MSM7xxx (×1): not an answer: Wildcard placeholder notation, not a named chip or family.
+- MSM8208 [ 42 ] (×1): **to the Inbox** as MSM8208 (heisenbug): Qualcomm MSM-series mobile SoC with integrated CPU, modem, and I/O.
+- MSM8225 [ 32 ] (×1): **to the Inbox** as MSM8225 (heisenbug): Qualcomm MSM-series mobile SoC (Snapdragon S4 family) with integrated CPU, modem, and I/O.
+- MSM8225Q [ 38 ] (×1): **to the Inbox** as MSM8225Q (heisenbug): Qualcomm MSM8225 variant SoC with integrated CPU, modem, and I/O.
+- MSM8226 [ 49 ] (×1): **to the Inbox** as MSM8226 (leak): Qualcomm Snapdragon 400-class mobile SoC, widely used in phones.
+- MSM8227 [ 32 ] (×1): **to the Inbox** as MSM8227 (heisenbug): Qualcomm MSM-series mobile SoC with integrated CPU, modem, and I/O.
+- MSM8228 [ 49 ] (×1): **to the Inbox** as MSM8228 (leak): Qualcomm Snapdragon 400-class mobile SoC, a variant of MSM8226.
+- MSM8230 [ 32 ] (×1): **to the Inbox** as MSM8230 (heisenbug): Qualcomm MSM-series mobile SoC with integrated CPU, modem, and I/O.
+- MSM8230 [ 49 ] (×1): the model's name 'MSM8230' is **in the Inbox only: still rejected in play**: Qualcomm MSM-series mobile SoC with integrated CPU, modem, and I/O.
+- MSM8255 [ 22 ] (×1): **to the Inbox** as MSM8255 (race): Qualcomm Snapdragon S1-era mobile SoC with integrated CPU, modem, and I/O.
+- MSM8255T [ 22 ] (×1): **to the Inbox** as MSM8255T (race): Qualcomm MSM8255 variant SoC with integrated CPU, modem, and I/O.
+- MSM8260 [ 22 ] (×1): **to the Inbox** as MSM8260 (race): Qualcomm Snapdragon S2-era mobile SoC with integrated CPU, modem, and I/O.
+- MSM8260A Pro [ 32 ] (×1): not an answer: Not a recognised distinct part; the 'Pro' suffix is unverified.
+- MSM8260A [ 32 ] (×1): **to the Inbox** as MSM8260A (race): Qualcomm MSM8260 variant SoC with integrated CPU, modem, and I/O.
+- MSM8274AA (×1): **to the Inbox** as MSM8274AA (heisenbug): Qualcomm Snapdragon 800-family MSM8274 variant SoC.
+- MSM8274AB (×1): **to the Inbox** as MSM8274AB (heisenbug): Qualcomm Snapdragon 800-family MSM8274 variant SoC.
+- MSM8274AC v3 (×1): **to the Inbox** as MSM8274AC (heisenbug): Qualcomm Snapdragon 800-family MSM8274AC variant SoC; the 'v3' suffix is a revision tag.
+- MSM8625 [ 32 ] (×1): **to the Inbox** as MSM8625 (heisenbug): Qualcomm Snapdragon 410-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8625Q [ 38 ] (×1): **to the Inbox** as MSM8625Q (heisenbug): Qualcomm MSM8625 variant SoC with integrated CPU, modem, and I/O.
+- MSM8626 [ 49 ] (×1): **to the Inbox** as MSM8626 (heisenbug): Qualcomm Snapdragon 400-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8627 [ 32 ] (×1): **to the Inbox** as MSM8627 (heisenbug): Qualcomm Snapdragon 400-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8628 [ 49 ] (×1): **to the Inbox** as MSM8628 (heisenbug): Qualcomm Snapdragon 400-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8630 [ 32 ] (×1): **to the Inbox** as MSM8630 (heisenbug): Qualcomm Snapdragon S4-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8630 [ 49 ] (×1): the model's name 'MSM8630' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon S4-family mobile SoC with integrated CPU, modem, and I/O.
+- MSM8655 [ 22 ] (×1): **to the Inbox** as MSM8655 (race): Qualcomm Snapdragon S1-era mobile SoC with integrated CPU, modem, and I/O.
+- MSM8655T [ 22 ] (×1): **to the Inbox** as MSM8655T (race): Qualcomm MSM8655 variant SoC with integrated CPU, modem, and I/O.
+- MSM8660 [ 22 ] (×1): **to the Inbox** as MSM8660 (race): Qualcomm Snapdragon S3-era SoC combining CPU, modem, and GPU on one chip.
+- MSM8660A [ 32 ] (×1): **to the Inbox** as MSM8660A (race): Revised Qualcomm MSM8660 SoC with integrated CPU, memory controllers, and I/O.
+- MSM8674AA (×1): **to the Inbox** as MSM8674AA (heisenbug): Qualcomm Snapdragon 800-family SoC variant.
+- MSM8674AB v3 (×1): **to the Inbox** as MSM8674AB (heisenbug): Qualcomm Snapdragon 800-family SoC variant; v3 is a revision suffix.
+- MSM8905 [ 40 ] (×1): **to the Inbox** as MSM8905 (heisenbug): Qualcomm Snapdragon 400-series SoC with integrated CPU, modem, and I/O.
+- MSM8909 [ 44 ] (×1): **to the Inbox** as MSM8909 (race): Qualcomm Snapdragon 210-series entry-level SoC.
+- MSM8909w [ 323 ] (×1): **to the Inbox** as MSM8909W (heisenbug): Qualcomm Snapdragon 210-series SoC variant with integrated Wi-Fi.
+- MSM8916 [ 52 ] (×1): the model's name 'MSM8916' is already in the bank: Qualcomm Snapdragon 410 SoC, widely used in budget phones.
+- MSM8916 v2 [ 53 ] (×1): **to the Inbox** as MSM8916 v2 (race): Revised Qualcomm Snapdragon 410 SoC (MSM8916 v2 variant).
+- MSM8917 [ 56 ] (×1): the model's name 'MSM8917' is already in the bank: Qualcomm Snapdragon 425-series SoC.
+- MSM8920 [ 58 ] (×1): **to the Inbox** as MSM8920 (heisenbug): Qualcomm Snapdragon 427-series SoC.
+- MSM8926 [ 49 ] (×1): **to the Inbox** as MSM8926 (heisenbug): Qualcomm Snapdragon 400-series SoC variant.
+- MSM8928 [ 49 ] (×1): **to the Inbox** as MSM8928 (heisenbug): Qualcomm Snapdragon 400-series SoC variant.
+- MSM8929 [ 54 ] (×1): **to the Inbox** as MSM8929 (heisenbug): Qualcomm Snapdragon 400-series SoC variant.
+- MSM8930 [ 32 ] (×1): **to the Inbox** as MSM8930 (race): Qualcomm Snapdragon S4 Plus SoC with integrated CPU, GPU, and modem.
+- MSM8930 [ 49 ] (×1): the model's name 'MSM8930' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon S4 Plus SoC with integrated CPU, GPU, and modem.
+- MSM8936 (×1): **to the Inbox** as MSM8936 (heisenbug): Qualcomm Snapdragon 615-family SoC variant.
+- MSM8937 [ 61 ] (×1): the model's name 'MSM8937' is already in the bank: Qualcomm Snapdragon 430-series SoC.
+- MSM8939 v2 (×1): **to the Inbox** as MSM8939 v2 (heisenbug): Revised Qualcomm Snapdragon 615-family SoC.
+- MSM8940 [ 63 ] (×1): **to the Inbox** as MSM8940 (heisenbug): Qualcomm Snapdragon 435-series SoC.
+- MSM8952 (×1): **to the Inbox** as MSM8952 (heisenbug): Qualcomm Snapdragon 617-series SoC.
+- MSM8953 Pro (×1): **to the Inbox** as MSM8953 Pro (heisenbug): Qualcomm Snapdragon 625-series SoC (Pro variant).
+- MSM8960T Pro [ 32 ] [ 35 ] (×1): **to the Inbox** as MSM8960T Pro (race): Qualcomm Snapdragon S4 Pro-family SoC variant.
+- MSM8960T [ 32 ] (×1): **to the Inbox** as MSM8960T (race): Qualcomm Snapdragon S4 Pro-family SoC variant.
+- MSM8974AA (×1): **to the Inbox** as MSM8974AA (race): Qualcomm Snapdragon 800-family SoC variant.
+- MSM8974AA v3 (×1): the model's name 'MSM8974AA' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon 800-series SoC revision, a niche variant of MSM8974.
+- MSM8974AB v3 (×1): **to the Inbox** as MSM8974AB (heisenbug): Qualcomm Snapdragon 800-series SoC revision, a niche variant of MSM8974.
+- MSM8974AC v3 (×1): **to the Inbox** as MSM8974AC (heisenbug): Qualcomm Snapdragon 801 SoC, a niche MSM8974 variant.
+- MSM8976 Pro (×1): **to the Inbox** as MSM8976 Pro (race): Qualcomm Snapdragon 653-class SoC variant of the MSM8976 family.
+- MSM8994 v1 [ 204 ] [ 197 ] (×1): the model's name 'MSM8994' is already in the bank: Qualcomm Snapdragon 810 SoC, with the revision and citation markers stripped.
+- MSM8994 v2 [ 207 ] (×1): the model's name 'MSM8994' is already in the bank: Qualcomm Snapdragon 810 SoC, with the revision and citation markers stripped.
+- MSM8994 v2.1 [ 208 ] (×1): the model's name 'MSM8994' is already in the bank: Qualcomm Snapdragon 810 SoC, with the revision and citation markers stripped.
+- MSM8996 Lite (×1): not an answer: Not confidently a named Qualcomm MSM8996 variant.
+- MSM8996 Pro-AB (×1): **to the Inbox** as MSM8996 Pro-AB (race): Qualcomm Snapdragon 821 SoC variant of the MSM8996 family.
+- MSM8996 Pro-AC (×1): **to the Inbox** as MSM8996 Pro-AC (heisenbug): Qualcomm Snapdragon 820-family SoC variant, a niche revision.
+- MSMx [ 3 ] (×1): not an answer: A placeholder pattern, not a named chip.
+- MSP432 (×1): **to the Inbox** as MSP432 (race): Texas Instruments Arm Cortex-M4F microcontroller family with integrated memory and peripherals.
+- MStar (×1): not an answer: A company name, not a named chip or chip family.
+- MStar 6A928 (×1): **to the Inbox** as MStar 6A928 (heisenbug): MStar TV system-on-chip used in smart TVs.
+- MStar 6A938 (×1): **to the Inbox** as MStar 6A938 (heisenbug): MStar TV system-on-chip used in smart TVs.
+- MT673 x (×1): **to the Inbox** as MT673x (heisenbug): MediaTek MT673x is a shorthand family name for a set of MT6730-series SoCs.
+- MT675 x (×1): **to the Inbox** as MT675x (heisenbug): MediaTek MT675x is a shorthand family name for a set of MT6750-series SoCs.
+- MT6761V (×1): **to the Inbox** as MT6761V (race): MediaTek Helio A22 system-on-chip variant.
+- MT6762 (×1): **to the Inbox** as MT6762 (race): MediaTek Helio P22 system-on-chip.
+- MT6763T (×1): **to the Inbox** as MT6763T (race): MediaTek Helio P23 system-on-chip variant.
+- MT6765 (×1): **to the Inbox** as MT6765 (race): MediaTek Helio P35 system-on-chip.
+- MT6768 (×1): **to the Inbox** as MT6768 (race): MediaTek Helio P65 / G85-class system-on-chip.
+- MT6769H/T/V/Z (×1): **to the Inbox** as MT6769 (race): MediaTek Helio G70-class system-on-chip, with the suffix variants stripped.
+- MT6771/V (×1): the model's name 'MT6771' is already in the bank: MediaTek Helio P60 system-on-chip.
+- MT6781 (×1): **to the Inbox** as MT6781 (race): MediaTek Helio G88-class system-on-chip.
+- MT6797/D/T/X (×1): **to the Inbox** as MediaTek MT6797 (race): MediaTek Helio X20/X23/X25 family SoC, a real integrated chip with CPU, memory controller and I/O.
+- MT6833V/P (×1): **to the Inbox** as MediaTek MT6833 (race): MediaTek Dimensity 700 SoC, a real integrated phone chip.
+- MT6873 (×1): **to the Inbox** as MediaTek MT6873 (leak): MediaTek Dimensity 800 SoC, a real integrated phone chip.
+- MT6877 (×1): **to the Inbox** as MediaTek MT6877 (race): MediaTek Dimensity 900 SoC, a real integrated phone chip.
+- MT6879 (×1): **to the Inbox** as MediaTek MT6879 (race): MediaTek Dimensity 920 SoC, a real integrated phone chip.
+- MT8135/V (×1): **to the Inbox** as MediaTek MT8135 (race): MediaTek MT8135 tablet SoC, a real integrated chip.
+- MT8161 (×1): **to the Inbox** as MediaTek MT8161 (race): MediaTek MT8161 SoC, a real integrated chip for tablets and embedded devices.
+- MT8189 (×1): not an answer: Not confident this is a real MediaTek chip designation.
+- MT8781 (×1): not an answer: Not confident this is a real MediaTek chip designation.
+- Marvell (×1): not an answer: A company name, not a named chip or chip family.
+- Marvell Armada 1500 mini (×1): **to the Inbox** as Marvell Armada 1500 Mini (race): Marvell Armada 1500 Mini, a real integrated SoC family for embedded and set-top devices.
+- Marvell Armada 1500 mini plus (×1): **to the Inbox** as Marvell Armada 1500 Mini Plus (race): Marvell Armada 1500 Mini Plus, a real integrated SoC.
+- Marvell Armada PXA1928 (×1): **to the Inbox** as Marvell Armada PXA1928 (race): Marvell PXA1928, a real integrated smartphone SoC.
+- Marvell P4J (×1): not an answer: Not a real chip; the closest real name, PJ4, is a bare CPU core.
+- Marvell Sheeva (×1): not an answer: Sheeva is a bare CPU core design, not a system on a chip.
+- Marvell ThunderX3 (×1): **to the Inbox** as Marvell ThunderX3 (leak): ThunderX3 is a real server system-on-chip from Cavium, now Marvell.
+- Media processor (×1): not an answer: A generic term, not a named chip or family.
+- MediaTek (×1): not an answer: A company name, not a named chip or chip family.
+- MediaTek Dimensity 7500 (×1): already added to the Inbox earlier in this run: A real MediaTek Dimensity SoC for phones.
+- MediaTek Dimensity 9000/9000+ (×1): the model's name 'MediaTek Dimensity 9000' is already in the bank: A real MediaTek flagship Dimensity SoC, with the 9000+ variant also real.
+- MediaTek Dimensity 9200 (×1): **to the Inbox** as MediaTek Dimensity 9200 (leak): A real MediaTek flagship Dimensity SoC for phones.
+- MediaTek Dimensity 9400 (×1): **to the Inbox** as MediaTek Dimensity 9400 (leak): A real MediaTek flagship Dimensity SoC for phones.
+- MediaTek Dimensity 9500 (×1): **to the Inbox** as MediaTek Dimensity 9500 (race): A real MediaTek flagship Dimensity SoC for phones.
+- MediaTek Dimensity 9600 Pro (×1): not an answer: Not confident a Dimensity 9600 Pro is a real chip.
+- MediaTek MT65xx (×1): **to the Inbox** as MediaTek MT65xx (race): MT65xx is a real MediaTek chip family designation covering MT65-series SoCs.
+- MediaTek MT6769H/T/V/Z (×1): **to the Inbox** as MediaTek MT6769 (race): Real MediaTek Helio G70-class phone SoC family with CPU, memory controller and I/O on one chip.
+- MediaTek MT6771/V (×1): **to the Inbox** as MediaTek MT6771 (race): Real MediaTek Helio P60/P70-class phone SoC family, integrated on one chip.
+- MediaTek MT6797/D/T/X (×1): the model's name 'MediaTek MT6797' is **in the Inbox only: still rejected in play**: Real MediaTek Helio X20/X23/X25/X27 SoC family with integrated CPU and subsystems.
+- MediaTek MT6799 (×1): **to the Inbox** as MediaTek MT6799 (race): Real MediaTek Helio X30 mobile SoC.
+- MediaTek MT8135/V (×1): the model's name 'MediaTek MT8135' is **in the Inbox only: still rejected in play**: Real MediaTek tablet SoC with integrated CPU, GPU and I/O.
+- Mediatek MT62xx (×1): **to the Inbox** as MediaTek MT62xx (race): Real MediaTek MT62xx feature-phone SoC series, integrated on one chip.
+- Memory (×1): not an answer: A generic component type, not a named system on a chip.
+- Memory technology (×1): not an answer: A generic technology category, not a named chip.
+- Meta Quest 2 (×1): not an answer: A VR headset that uses a chip, not the chip itself.
+- Meta Quest 3 (×1): not an answer: A VR headset that uses a chip, not the chip itself.
+- Meta Quest Pro (×1): not an answer: A VR headset that uses a chip, not the chip itself.
+- Microchip (×1): not an answer: A company name, not a named chip.
+- Microchip CEC1302 (×1): **to the Inbox** as Microchip CEC1302 (race): Real Microchip embedded controller SoC with an Arm Cortex-M4 core and integrated peripherals.
+- Microcontroller (×1): not an answer: A generic device category, not a named chip.
+- Microprocessor (×1): not an answer: A generic device category, not a named chip.
+- Microsemi (×1): not an answer: A company name, not a named chip.
+- Microsoft Azure (×1): not an answer: A cloud platform, not a chip.
+- Microsoft Azure Cobalt 200 (×1): **to the Inbox** as Microsoft Azure Cobalt 200 (heisenbug): Real Arm-based server CPU chip designed by Microsoft for Azure with integrated memory and I/O.
+- Microsoft SQ3 [ 299 ] [ 300 ] (×1): the model's name 'Microsoft SQ3' is already in the bank: Real Microsoft-branded Snapdragon-based SoC used in Surface devices.
+- Mindspeed (×1): not an answer: A company name, not a named chip.
+- Mindspeed Comcerto 1000 (×1): **to the Inbox** as Mindspeed Comcerto 1000 (heisenbug): Real Mindspeed LTE/small-cell system-on-chip with integrated ARM cores and peripherals.
+- Model number (×1): not an answer: A product identifier concept, not a chip.
+- Modem (×1): not an answer: A generic device category, not a named chip.
+- Modem and Wireless features Integrated Bluetooth 4.0 (×1): not an answer: A feature description, not a named chip.
+- NFC (×1): not an answer: A wireless technology standard, not a chip.
+- NPU (×1): not an answer: A generic term for a neural processing unit, not a named chip or chip family.
+- NXP (×1): not an answer: A semiconductor company, not a named chip or chip family.
+- NXP ARM S32 (×1): **to the Inbox** as NXP S32 (race): The NXP S32 automotive processor family (e.g., S32K, S32G) integrates CPU, memory and I/O on one chip.
+- NXP LPC1100 (×1): **to the Inbox** as NXP LPC1100 (race): An NXP LPC microcontroller family with CPU, flash, RAM and peripherals on one chip.
+- NXP LPC1300 (×1): **to the Inbox** as NXP LPC1300 (race): An NXP LPC microcontroller family with CPU, flash, RAM and peripherals on one chip.
+- NXP LPC2100 (×1): **to the Inbox** as NXP LPC2100 (race): An NXP LPC microcontroller family (ARM7-based) with integrated memory and peripherals.
+- NXP LPC2900 (×1): **to the Inbox** as NXP LPC2900 (heisenbug): An NXP LPC microcontroller series with integrated CPU, memory and peripherals, though rarely recalled.
+- NXP LPC4000 (×1): **to the Inbox** as NXP LPC4000 (race): An NXP LPC microcontroller series (e.g., LPC43xx/LPC43xx dual-core) with integrated subsystems.
+- NXP LPC5500 (×1): **to the Inbox** as NXP LPC5500 (race): An NXP LPC55 microcontroller series with CPU, memory and peripherals on one chip.
+- NXP LPC800 (×1): **to the Inbox** as NXP LPC800 (race): An NXP LPC800 microcontroller series with CPU, flash, RAM and peripherals on one chip.
+- NXP QorIQ LS20xx (×1): **to the Inbox** as NXP QorIQ LS2 (heisenbug): The QorIQ Layerscape LS2 family (e.g., LS2080A) is a multi-subsystem SoC line, though niche.
+- NXP S32Z (×1): **to the Inbox** as NXP S32Z (heisenbug): An NXP S32Z automotive real-time processor family integrating CPU and subsystems on one chip, though niche.
+- NXP i.MX7 (×1): **to the Inbox** as NXP i.MX 7 (leak): The NXP i.MX 7 applications processor family is an SoC with CPU, memory controllers and I/O on one die.
+- NXP i.MX8X (×1): **to the Inbox** as NXP i.MX 8X (leak): The NXP i.MX 8X applications processor is an SoC integrating CPU, memory controllers and I/O.
+- NavIC (×1): not an answer: An Indian satellite navigation system, not a chip.
+- Navigon (×1): not an answer: A navigation device and software brand, not a chip.
+- Navman (×1): not an answer: A navigation device brand, not a chip.
+- Neoverse E1 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse N1 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse N2 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse N3 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse V1 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse V2 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Neoverse V3 (×1): not an answer: An Arm CPU core design, which is excluded as a bare CPU core.
+- Nexperia PNX4008 (×1): **to the Inbox** as Nexperia PNX4008 (heisenbug): A Nexperia (ex-Philips/NXP) ARM-based multimedia SoC, though very obscure.
+- Nomadik STn881x (×1): **to the Inbox** as Nomadik STn8815 (heisenbug): STMicro's Nomadik STn8815 is a real mobile SoC pairing an ARM core with integrated peripherals and memory interfaces.
+- Nomadik STn882x (×1): **to the Inbox** as Nomadik STn8820 (heisenbug): STMicro's Nomadik STn8820 is a real SoC integrating an ARM core with on-chip I/O and memory controllers.
+- Nordic nRF51 (×1): **to the Inbox** as Nordic nRF51 (leak): Nordic's nRF51 series is a real BLE SoC combining an ARM Cortex-M0 core with radio, flash, and RAM on one die.
+- Nordic nRF52 (×1): **to the Inbox** as Nordic nRF52 (npe): Nordic's nRF52 series is a widely used BLE SoC with an ARM Cortex-M4 core, radio, and integrated memory on one chip.
+- Nordic nRF91 (×1): **to the Inbox** as Nordic nRF91 (race): Nordic's nRF91 series (such as nRF9160) is a real cellular IoT SoC integrating a Cortex-M33 core, LTE modem, and memory.
+- NuSmart 2816M (×1): **to the Inbox** as Nufront NuSmart 2816M (heisenbug): Nufront's NuSmart 2816M is a real cellular SoC integrating application processor cores with a modem and I/O.
+- Nufront NuSmart 2816M (×1): already added to the Inbox earlier in this run: Nufront's NuSmart 2816M is a real cellular SoC integrating application processor cores with a modem and I/O.
+- Nuvoton M23xx family (×1): **to the Inbox** as Nuvoton M23xx (race): Nuvoton's M23xx (such as M2351) is a real Cortex-M23 microcontroller family with integrated memory and peripherals.
+- Nuvoton NUC900 (×1): **to the Inbox** as Nuvoton NUC900 (heisenbug): Nuvoton's NUC900 is a real ARM9-based SoC integrating the CPU with memory controllers and peripherals.
+- Nvidia (×1): not an answer: This is a company name, not a named chip or chip family.
+- Nvidia GB10 Superchip (×1): **to the Inbox** as Nvidia GB10 Superchip (race): NVIDIA's GB10 Grace Blackwell Superchip is a real SoC pairing an Arm CPU and GPU with memory on one package.
+- Nvidia Tegra 4 (×1): **to the Inbox** as Nvidia Tegra 4 (leak): NVIDIA's Tegra 4 is a real mobile SoC combining CPU, GPU, memory controllers, and I/O on one die.
+- Nvidia Tegra APX (×1): **to the Inbox** as Nvidia Tegra APX (heisenbug): The Tegra APX 2500 is a real early NVIDIA mobile SoC in the Tegra family, integrating CPU, GPU, and I/O.
+- Nvidia Tegra K1 (×1): **to the Inbox** as Nvidia Tegra K1 (leak): NVIDIA's Tegra K1 is a real mobile SoC integrating an ARM CPU, Kepler GPU, and memory controllers on one chip.
+- Nvidia Tegra Xavier (×1): **to the Inbox** as Nvidia Tegra Xavier (leak): NVIDIA's Xavier is a real automotive/robotics SoC integrating CPU, GPU, accelerators, and memory controllers.
+- ON RSL15 (×1): **to the Inbox** as ON Semiconductor RSL15 (heisenbug): ON Semiconductor's RSL15 is a real Bluetooth SoC integrating an Arm Cortex-M33 core with radio and memory.
+- ON Semiconductor Q32M210 (×1): not an answer: I am unsure this is a real ON Semiconductor chip.
+- Official website (×1): not an answer: This is a generic phrase, not a named chip.
+- Open-Silicon (×1): not an answer: This is an ASIC design services company, not a named chip.
+- OpenGL ES (×1): not an answer: This is a graphics API, not a chip.
+- OpenGL ES 2.0 (×1): not an answer: This is a graphics API version, not a chip.
+- OpenVG (×1): not an answer: This is a vector graphics API, not a chip.
+- OpenVG 1.0 (×1): not an answer: This is a vector graphics API version, not a chip.
+- OpenVG 1.1 (×1): not an answer: This is a vector graphics API version, not a chip.
+- Opteron A1100-series (×1): the model's name 'AMD Opteron A1100' is already in the bank: AMD's Opteron A1100 is a real ARM64 server SoC integrating CPU cores, memory controllers, and I/O on one package.
+- Oryon (×1): not an answer: Oryon is Qualcomm's CPU core design, which the prompt excludes as a bare core.
+- Others (×1): not an answer: Not a chip or chip family.
+- Philips Nexperia PNX4008 (×1): **to the Inbox** as Philips Nexperia PNX4008 (heisenbug): A real Nexperia (ex-Philips) media SoC with an ARM core and integrated peripherals on one die.
+- Physical specifications (×1): not an answer: A generic phrase, not a chip.
+- Pico 4 (×1): not an answer: A VR headset, which is a device that uses a chip, not a chip.
+- Pico 4 Ultra (×1): not an answer: A VR headset, which is a device that uses a chip, not a chip.
+- PowerVR (×1): not an answer: A GPU IP brand from Imagination Technologies, not a system on a chip.
+- Processor (×1): not an answer: A generic term, not a named chip.
+- Product name (×1): not an answer: A generic label, not a chip.
+- QCC3001 [ 418 ] (×1): **to the Inbox** as QCC3001 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3002 [ 419 ] (×1): **to the Inbox** as QCC3002 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3003 [ 420 ] (×1): **to the Inbox** as QCC3003 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3004 [ 421 ] (×1): **to the Inbox** as QCC3004 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3005 [ 422 ] (×1): **to the Inbox** as QCC3005 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3020 [ 423 ] (×1): **to the Inbox** as QCC3020 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3021 [ 424 ] (×1): **to the Inbox** as QCC3021 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3024 [ 425 ] (×1): **to the Inbox** as QCC3024 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3026 [ 426 ] (×1): **to the Inbox** as QCC3026 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3031 [ 427 ] (×1): **to the Inbox** as QCC3031 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3034 [ 428 ] (×1): **to the Inbox** as QCC3034 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3040 [ 429 ] (×1): **to the Inbox** as QCC3040 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC3046 [ 430 ] (×1): **to the Inbox** as QCC3046 (heisenbug): A Qualcomm true-wireless audio SoC part with CPU, DSP and radio on one package.
+- QCC5120 [ 431 ] (×1): the model's name 'QCC5120' is already in the bank: A Qualcomm Bluetooth audio SoC part integrating CPU, DSP and radio on one package.
+- QCC5121 [ 432 ] (×1): **to the Inbox** as QCC5121 (heisenbug): A Qualcomm Bluetooth audio SoC part integrating CPU, DSP and radio on one package.
+- QCC5124 [ 433 ] (×1): **to the Inbox** as QCC5124 (heisenbug): A Qualcomm Bluetooth audio SoC part integrating CPU, DSP and radio on one package.
+- QCC5125 [ 434 ] (×1): **to the Inbox** as QCC5125 (heisenbug): Qualcomm Bluetooth audio SoC integrating CPU, DSP, radio and memory on one package.
+- QCC5141 [ 435 ] (×1): **to the Inbox** as QCC5141 (heisenbug): Qualcomm Bluetooth audio SoC in the QCC514x family with integrated CPU, radio and memory.
+- QCC5144 [ 436 ] (×1): **to the Inbox** as QCC5144 (heisenbug): Qualcomm Bluetooth audio SoC in the QCC514x family with integrated CPU, radio and memory.
+- QCS403 [ 376 ] (×1): **to the Inbox** as QCS403 (race): Qualcomm Snapdragon IoT SoC integrating CPU, memory controllers and I/O on one chip.
+- QCS404 [ 377 ] (×1): the model's name 'QCS404' is already in the bank: Qualcomm Snapdragon IoT SoC integrating CPU, memory controllers and I/O on one chip.
+- QCS405 [ 378 ] (×1): **to the Inbox** as QCS405 (race): Qualcomm Snapdragon IoT SoC integrating CPU, memory controllers and I/O on one chip.
+- QCS407 [ 379 ] (×1): **to the Inbox** as QCS407 (race): Qualcomm Snapdragon IoT SoC integrating CPU, memory controllers and I/O on one chip.
+- QCS603 [ 364 ] (×1): **to the Inbox** as QCS603 (race): Qualcomm Snapdragon IoT/automotive SoC integrating CPU, memory controllers and I/O on one chip.
+- QCS605 [ 365 ] (×1): the model's name 'QCS605' is already in the bank: Qualcomm Snapdragon IoT/automotive SoC integrating CPU, memory controllers and I/O on one chip.
+- QM215 [ 47 ] (×1): **to the Inbox** as QM215 (leak): Qualcomm Snapdragon 215 mobile SoC, an integrated phone platform also known as MSM8917.
+- QSC (×1): not an answer: Incomplete prefix, not a named chip.
+- QSC1100 (×1): not an answer: Not a chip I can verify as a named instance.
+- QSC1105 (×1): not an answer: Not a chip I can verify as a named instance.
+- QSC1110 (×1): not an answer: Not a chip I can verify as a named instance.
+- QSC1215 (×1): not an answer: Not a chip I can verify as a named instance.
+- QSC1xxx [ 3 ] (×1): not an answer: Placeholder pattern, not a specific named chip.
+- QSC6010 [ 5 ] (×1): **to the Inbox** as QSC6010 (heisenbug): Qualcomm single-chip CDMA baseband in the QSC60xx series, integrating CPU and modem on one die.
+- QSC6020 (×1): not an answer: Not confident this is a named Qualcomm chip.
+- QSC6030 (×1): not an answer: Not confident this is a named Qualcomm chip.
+- QSC6055 [ 6 ] (×1): **to the Inbox** as QSC6055 (heisenbug): Qualcomm single-chip CDMA baseband in the QSC60xx series, integrating CPU and modem on one die.
+- QSC6065 (×1): not an answer: Not confident this is a named Qualcomm chip.
+- QSC6075 [ 7 ] (×1): **to the Inbox** as QSC6075 (heisenbug): Qualcomm single-chip CDMA baseband in the QSC60xx series, integrating CPU and modem on one die.
+- QSC6085 (×1): not an answer: Not confident this is a named Qualcomm chip.
+- QSC6155 [ 8 ] (×1): **to the Inbox** as QSC6155 (heisenbug): Qualcomm single-chip CDMA baseband in the QSC61xx/60xx series, integrating CPU and modem on one die.
+- QSC6165 (×1): not an answer: Not confident this is a named Qualcomm chip.
+- QSC6175 (×1): **to the Inbox** as QSC6175 (heisenbug): Qualcomm single-chip feature-phone SoC integrating ARM core, memory, and peripherals.
+- QSC6185 (×1): **to the Inbox** as QSC6185 (heisenbug): Qualcomm single-chip feature-phone SoC with CPU and integrated subsystems.
+- QSC6195 (×1): **to the Inbox** as QSC6195 (heisenbug): Qualcomm single-chip feature-phone SoC integrating CPU and peripherals.
+- QSC6240 (×1): **to the Inbox** as QSC6240 (heisenbug): Qualcomm single-chip feature-phone SoC with integrated CPU and subsystems.
+- QSC6245-1 (×1): not an answer: Base QSC6245 may exist, but the -1 variant designation is not confirmed.
+- QSC6260-1 (×1): not an answer: The -1 variant designation is not confirmed as a named chip.
+- QSC6270 [ 9 ] (×1): **to the Inbox** as QSC6270 (heisenbug): Qualcomm single-chip feature-phone SoC; the bracketed text is a citation artifact.
+- QSC6295 (×1): **to the Inbox** as QSC6295 (heisenbug): Qualcomm single-chip feature-phone SoC with integrated CPU and subsystems.
+- QSC6695 (×1): **to the Inbox** as QSC6695 (heisenbug): Qualcomm dual-mode single-chip SoC integrating CPU and peripherals.
+- QSC6xxx [ 3 ] (×1): not an answer: A wildcard family placeholder, not a named chip.
+- QSC7230 (×1): **to the Inbox** as QSC7230 (heisenbug): Qualcomm single-chip SoC for feature phones with integrated CPU and subsystems.
+- QSD8250 [ 22 ] (×1): the model's name 'QSD8250' is already in the bank: Qualcomm Snapdragon SoC integrating CPU, memory interface, and peripherals; the bracket is a citation artifact.
+- QSD8650 [ 22 ] (×1): **to the Inbox** as QSD8650 (race): Qualcomm Snapdragon SoC integrating CPU, memory interface, and peripherals; the bracket is a citation artifact.
+- QZSS (×1): not an answer: Quasi-Zenith Satellite System is a navigation satellite system, not a chip.
+- QorIQ LS1028A (×1): **to the Inbox** as QorIQ LS1028A (race): NXP Layerscape SoC integrating Arm CPU cores, memory controllers, and I/O.
+- QorIQ LS1046A (×1): **to the Inbox** as QorIQ LS1046A (race): NXP Layerscape SoC integrating CPU cores, memory controllers, and networking I/O.
+- QorIQ LS1088 (×1): **to the Inbox** as QorIQ LS1088A (race): NXP Layerscape SoC integrating CPU cores, memory controllers, and networking I/O.
+- QorIQ LS10xx (×1): not an answer: A wildcard family placeholder, not a named chip.
+- QorIQ LS2088 (×1): **to the Inbox** as QorIQ LS2088A (race): NXP Layerscape SoC integrating CPU cores, memory controllers, and networking I/O.
+- QorIQ LS20xx (×1): not an answer: A wildcard family placeholder, not a named chip.
+- QorIQ LX2160A (×1): **to the Inbox** as QorIQ LX2160A (heisenbug): NXP Layerscape SoC integrating many CPU cores, memory controllers, and networking I/O.
+- Qualcomm (×1): not an answer: A company name, not a chip.
+- Qualcomm Hexagon (×1): not an answer: A DSP architecture used as an IP block, not a system-on-chip.
+- Qualcomm Kryo (×1): not an answer: A CPU core microarchitecture, which the prompt excludes as a bare core.
+- Qualcomm MSM7000 (×1): **to the Inbox** as Qualcomm MSM7000 (race): Qualcomm MSM7000-series system-on-chip family integrating CPU, memory, and peripherals.
+- Qualcomm Oryon (×1): not an answer: Oryon is a CPU core microarchitecture, which the prompt excludes as a bare CPU core.
+- Qualcomm Oryon CPU (×1): not an answer: Oryon is a CPU core design, which the prompt excludes as a bare CPU core.
+- Qualcomm Snapdragon 200 (×1): **to the Inbox** as Qualcomm Snapdragon 200 (leak): Snapdragon 200 is a real low-end SoC family from Qualcomm.
+- Qualcomm Snapdragon 650 (×1): **to the Inbox** as Qualcomm Snapdragon 650 (leak): Snapdragon 650 is a real mid-range SoC from Qualcomm.
+- Qualcomm Snapdragon 670 (×1): **to the Inbox** as Qualcomm Snapdragon 670 (leak): Snapdragon 670 is a real mid-range SoC from Qualcomm.
+- Qualcomm Snapdragon 690 (×1): **to the Inbox** as Qualcomm Snapdragon 690 (leak): Snapdragon 690 is a real 5G mid-range SoC from Qualcomm.
+- Qualcomm Snapdragon 7 Gen 3 (×1): **to the Inbox** as Qualcomm Snapdragon 7 Gen 3 (race): Snapdragon 7 Gen 3 is a real 2023 mid-range SoC from Qualcomm.
+- Qualcomm Snapdragon 7+ Gen 3 (×1): **to the Inbox** as Qualcomm Snapdragon 7+ Gen 3 (race): Snapdragon 7+ Gen 3 is a real 2023 mid-range SoC from Qualcomm.
+- Qualcomm Snapdragon 7s/7+ Gen 2 (×1): **to the Inbox** as Qualcomm Snapdragon 7s/7+ Gen 2 (race): Snapdragon 7s Gen 2 and 7+ Gen 2 are real 2023 mid-range SoCs from Qualcomm.
+- Qualcomm Snapdragon 8 Gen 2 (×1): **to the Inbox** as Qualcomm Snapdragon 8 Gen 2 (npe): Snapdragon 8 Gen 2 is a real flagship SoC from Qualcomm.
+- Qualcomm Snapdragon 808 and 810 (×1): **to the Inbox** as Qualcomm Snapdragon 808 and 810 (leak): Snapdragon 808 and 810 are real high-end SoCs from Qualcomm, and the 810 is the better-known of the two.
+- Qualcomm Snapdragon 888 (×1): **to the Inbox** as Qualcomm Snapdragon 888 (npe): Snapdragon 888 is a real flagship SoC from Qualcomm.
+- Qualcomm Snapdragon S4 Play (×1): **to the Inbox** as Qualcomm Snapdragon S4 Play (race): Snapdragon S4 Play is a real low-cost SoC from Qualcomm's S4 family.
+- Quick Charge (×1): not an answer: Quick Charge is a fast-charging protocol, not a chip.
+- RDA RDA8810PL (×1): not an answer: Unsure whether this specific part number is a real RDA Micro chip.
+- RK27xx (×1): **to the Inbox** as Rockchip RK27xx (race): Rockchip's RK27xx series (e.g. RK2708) is a real family of SoCs.
+- RK291x (×1): **to the Inbox** as Rockchip RK291x (race): The RK291x family (e.g. RK2918, RK2919) is a real set of Rockchip SoCs.
+- RK292 x (×1): **to the Inbox** as Rockchip RK292x (race): The RK292x family (e.g. RK2928) is a real set of Rockchip SoCs.
+- Razer Edge (×1): not an answer: Razer Edge is a gaming tablet device, which the prompt excludes.
+- Real-time (×1): not an answer: This is a generic term, not a named chip.
+- Real-time microprocessors (×1): not an answer: This is a generic category, not a named chip or family.
+- Reality Elite [ 393 ] (×1): not an answer: This is not a recognised chip name.
+- Redpine Signals (×1): not an answer: Redpine Signals is a company name, not a named chip or family.
+- Renesas (×1): not an answer: Renesas is a company name, not a named chip or family.
+- Renesas EMMA EV2 (×1): **to the Inbox** as Renesas EMMA EV2 (heisenbug): Renesas EMMA EV2 appears to be a real Renesas SoC from the EMMA family, though I am not certain.
+- Renesas R-Car H2 (×1): **to the Inbox** as Renesas R-Car H2 (race): Automotive SoC combining Arm CPU cores with memory controllers and I/O on one package.
+- Renesas RA4 (×1): **to the Inbox** as Renesas RA4 (leak): Arm Cortex-M33 microcontroller family with on-chip memory and peripherals.
+- Renesas RA4W1 (×1): **to the Inbox** as Renesas RA4W1 (race): Wireless microcontroller that integrates a Bluetooth LE radio with the Cortex-M33 core and peripherals.
+- Renesas RA8 (×1): **to the Inbox** as Renesas RA8 (leak): Arm Cortex-M85 microcontroller family with integrated memory and peripherals.
+- Renesas RZ/G2E (×1): **to the Inbox** as Renesas RZ/G2E (race): Arm-based microprocessor SoC for automotive and industrial use with integrated memory controllers and I/O.
+- Renesas RZ/N2L (×1): **to the Inbox** as Renesas RZ/N2L (race): Industrial Ethernet SoC combining Arm cores with networking and I/O subsystems.
+- Renesas RZ/T1 (×1): **to the Inbox** as Renesas RZ/T1 (race): Motor-control microcontroller with Arm Cortex-R4 cores and integrated peripherals.
+- Renesas RZ/V2M (×1): **to the Inbox** as Renesas RZ/V2M (race): AI-focused SoC pairing Arm CPUs with an accelerator, memory controllers and I/O.
+- Renesas S1JA (×1): not an answer: Not confidently identifiable as a real named system-on-chip.
+- Renesas Synergy S1 (×1): **to the Inbox** as Renesas Synergy S1 (leak): Synergy microcontroller family (Cortex-M23) with integrated memory and peripherals.
+- Renesas Synergy S3 (×1): **to the Inbox** as Renesas Synergy S3 (leak): Synergy microcontroller family (Cortex-M4) with integrated memory and peripherals.
+- Rockchip RK27xx (×1): not an answer: Too generic a pattern; no specific named chip or family is confidently identified.
+- Rockchip RK291x (×1): already added to the Inbox earlier in this run: Refers to the RK2918/RK2919 Arm-based tablet SoC family with integrated memory and I/O.
+- Rockchip RK292 x (×1): already added to the Inbox earlier in this run: Typo of the RK292x family (RK2926/RK2928), an Arm SoC with integrated memory controllers and I/O.
+- Rockchip RK3126 (×1): **to the Inbox** as Rockchip RK3126 (leak): Quad-core Arm Cortex-A7 SoC with integrated memory controllers and I/O.
+- Ruselectronics (×1): not an answer: A company name, not a chip.
+- S1 (×1): not an answer: Ambiguous; not a specific named chip.
+- S1P (×1): not an answer: Ambiguous; not a specific named chip.
+- S2 (×1): not an answer: Ambiguous; not a specific named chip.
+- S3 (×1): not an answer: Ambiguous; not a specific named chip.
+- S3C24xx (×1): **to the Inbox** as Samsung S3C24xx (leak): ARM9-based Samsung SoC family (S3C2410, S3C2440) with integrated memory controllers and I/O.
+- S3C64xx (×1): **to the Inbox** as Samsung S3C64xx (leak): Samsung ARM1176-based SoC family (S3C6410) with integrated memory controllers and I/O.
+- S4 (×1): not an answer: Ambiguous; not a specific named chip.
+- S4 Play (×1): not an answer: Not a recognised named chip.
+- S5 (×1): not an answer: Ambiguous; not a specific named chip.
+- S512 (×1): not an answer: I don't recognise this as a named system-on-chip.
+- S5L8720 (×1): **to the Inbox** as Apple S5L8720 (heisenbug): Apple's ARM11-era SoC used in the iPod touch 2G, integrating CPU, GPU and I/O on one package.
+- S5P6422 (×1): **to the Inbox** as Samsung S5P6422 (heisenbug): Samsung's ARM11-based SoC for portable devices, integrating CPU, memory interface and peripherals.
+- S5P6442 (×1): **to the Inbox** as Samsung S5P6442 (heisenbug): Samsung's Cortex-A8-class SoC for portable devices, integrating CPU, memory controller and peripherals.
+- S6 (×1): **to the Inbox** as Apple S6 (race): Apple Watch Series 6 system-in-package, combining CPU, memory and I/O in one package.
+- S7 (×1): **to the Inbox** as Apple S7 (race): Apple Watch Series 7 system-in-package, combining CPU, memory and I/O in one package.
+- S713 (×1): not an answer: I don't recognise this as a named system-on-chip.
+- S715 (×1): not an answer: I don't recognise this as a named system-on-chip.
+- S8 (×1): **to the Inbox** as Apple S8 (race): Apple Watch Series 8 system-in-package, combining CPU, memory and I/O in one package.
+- S9 Family (×1): the model's name 'Apple S9' is already in the bank: Apple Watch Series 9 system-in-package family, combining CPU, memory and I/O in one package.
+- SA4155P (×1): **to the Inbox** as Qualcomm SA4155P (heisenbug): Qualcomm automotive SoC for instrument clusters, integrating CPU, GPU and I/O on one package.
+- SA6145P (×1): **to the Inbox** as Qualcomm SA6145P (heisenbug): Qualcomm automotive SoC in the Snapdragon Automotive family, integrating CPU, GPU and I/O on one package.
+- SA6150P (×1): **to the Inbox** as Qualcomm SA6150P (heisenbug): Qualcomm automotive SoC in the Snapdragon Automotive family, integrating CPU, GPU and I/O on one package.
+- SA6155 (×1): **to the Inbox** as Qualcomm SA6155 (heisenbug): Qualcomm automotive SoC variant of the SA6155P, integrating CPU, GPU and I/O on one package.
+- SA6155P • (×1): **to the Inbox** as Qualcomm SA6155P (heisenbug): Qualcomm automotive SoC in the Snapdragon Automotive family, integrating CPU, GPU and I/O on one package.
+- SA7255P (×1): **to the Inbox** as Qualcomm SA7255P (heisenbug): Qualcomm automotive SoC in the Snapdragon Automotive family, integrating CPU, GPU and I/O on one package.
+- SA8145P (×1): **to the Inbox** as Qualcomm SA8145P (race): Qualcomm automotive cockpit SoC in the Snapdragon Automotive family, integrating CPU, GPU and I/O on one package.
+- SA8150P (×1): **to the Inbox** as Qualcomm SA8150P (race): Qualcomm automotive SoC based on the Snapdragon 855, integrating CPU, GPU and I/O on one package.
+- SA8155 (×1): **to the Inbox** as Qualcomm SA8155 (race): Qualcomm automotive cockpit SoC variant of the SA8155P, integrating CPU, GPU and I/O on one package.
+- SA8195P • (×1): **to the Inbox** as Qualcomm SA8195P (heisenbug): Qualcomm automotive SoC for driver assistance, integrating CPU, GPU and I/O on one package.
+- SA8255P (×1): **to the Inbox** as Qualcomm SA8255P (heisenbug): Qualcomm automotive SoC in the Snapdragon Ride family, integrating CPU, GPU and I/O on one package.
+- SA8255P • (×1): already added to the Inbox earlier in this run: Qualcomm automotive SoC in the Snapdragon Ride family, integrating CPU, GPU and I/O on one package.
+- SA8620P (×1): not an answer: I am not confident this is a real named Qualcomm part.
+- SA8650P (×1): **to the Inbox** as Qualcomm SA8650P (heisenbug): Qualcomm automotive SoC in the Snapdragon Ride family, integrating CPU, GPU and I/O on one package.
+- SA8770P (×1): **to the Inbox** as Qualcomm SA8770P (heisenbug): Qualcomm automotive SoC in the Snapdragon Ride Flex family, integrating CPU, GPU and I/O on one package.
+- SA9000P • AI Accelerator (×1): not an answer: Unsure this is a real named SoC, and the 'AI Accelerator' suffix is not part of a chip name.
+- SAM (×1): **to the Inbox** as Atmel SAM (leak): Atmel's SAM family is a named line of microcontrollers with memory and peripherals integrated on one chip.
+- SAM7L (×1): **to the Inbox** as AT91SAM7L (race): Atmel ARM7-based microcontroller with flash, SRAM and USB integrated on one die.
+- SAM9G (×1): **to the Inbox** as AT91SAM9G (race): Atmel ARM9 processor series with memory controllers and peripherals integrated on one chip.
+- SAMA5D3 (×1): **to the Inbox** as SAMA5D3 (race): Atmel Cortex-A5 SoC integrating a DDR controller and I/O subsystems on one chip.
+- SBAS (×1): not an answer: SBAS is the Satellite-Based Augmentation System, not a chip.
+- SC7180P (×1): **to the Inbox** as SC7180P (race): Qualcomm Snapdragon 7c-class SoC model used in Chromebooks.
+- SC7731 (×1): **to the Inbox** as SC7731 (race): Spreadtrum (UNISOC) feature-phone SoC integrating CPU, memory interface and peripherals.
+- SC8180 (×1): **to the Inbox** as SC8180 (race): Qualcomm Snapdragon 8cx-family SoC model for Windows and Chromebook laptops.
+- SC8180XP (×1): **to the Inbox** as SC8180XP (heisenbug): Qualcomm Snapdragon 8cx-family SoC variant for laptops.
+- SC8280 (×1): **to the Inbox** as SC8280 (race): Qualcomm Snapdragon 8cx Gen 3-family SoC model for Windows laptops.
+- SC9820E (×1): **to the Inbox** as SC9820E (heisenbug): Spreadtrum (UNISOC) smartphone SoC with CPU, GPU and modem on one chip.
+- SC9832E (×1): **to the Inbox** as SC9832E (heisenbug): Spreadtrum (UNISOC) low-end smartphone SoC with integrated CPU and peripherals.
+- SC9863/A (×1): **to the Inbox** as SC9863A (heisenbug): UNISOC SC9863A smartphone SoC with integrated CPU, GPU and modem.
+- SDA660 (×1): **to the Inbox** as SDA660 (race): Qualcomm Snapdragon 660-derived automotive SoC for infotainment.
+- SDM429 [ 64 ] (×1): **to the Inbox** as SDM429 (race): Qualcomm Snapdragon 429 smartphone SoC.
+- SDM429w (×1): **to the Inbox** as SDM429W (heisenbug): Qualcomm Snapdragon 429 wearable/IoT variant SoC.
+- SDM439 [ 66 ] (×1): **to the Inbox** as SDM439 (race): Qualcomm Snapdragon 439 smartphone SoC.
+- SDM450 [ 67 ] (×1): the model's name 'SDM450' is already in the bank: Qualcomm Snapdragon 450 smartphone SoC.
+- SDM710 [ 139 ] (×1): **to the Inbox** as SDM710 (leak): Qualcomm Snapdragon 710 smartphone SoC.
+- SDM712 [ 141 ] (×1): **to the Inbox** as SDM712 (race): Qualcomm Snapdragon 712 smartphone SoC.
+- SM4350 [ 71 ] (×1): **to the Inbox** as SM4350 (heisenbug): Qualcomm Snapdragon 480-class smartphone SoC.
+- SM4375 [ 75 ] (×1): **to the Inbox** as SM4375 (heisenbug): Qualcomm Snapdragon 4-series smartphone SoC.
+- SM4450 [ 77 ] (×1): the model's name 'SM4450' is already in the bank: Qualcomm Snapdragon 4 Gen 2 smartphone SoC.
+- SM4635 [ 80 ] (×1): **to the Inbox** as SM4635 (heisenbug): Qualcomm Snapdragon 4-series smartphone SoC.
+- SM4850 [ 83 ] (×1): not an answer: Unsure whether SM4850 is a real Qualcomm SoC designation.
+- SM6150 (×1): **to the Inbox** as SM6150 (leak): Qualcomm Snapdragon 712 SoC, with CPU, memory controllers and I/O on one package.
+- SM6150- AC (×1): **to the Inbox** as SM6150-AC (leak): A variant suffix of the Qualcomm Snapdragon 712 SoC (SM6150).
+- SM6225 (×1): **to the Inbox** as SM6225 (leak): Qualcomm Snapdragon 680 SoC.
+- SM6225- AD (×1): **to the Inbox** as SM6225-AD (leak): A variant suffix of the Qualcomm Snapdragon 680 SoC (SM6225).
+- SM6450 [ 129 ] (×1): **to the Inbox** as SM6450 (leak): Qualcomm Snapdragon 6 Gen 1 SoC; the bracketed number is extra text.
+- SM6475Q (×1): **to the Inbox** as SM6475 (leak): Qualcomm mid-range SoC in the SM6475 family; the Q suffix is a variant marker.
+- SM6650 [ 134 ] (×1): not an answer: Unsure whether SM6650 is a real Qualcomm SoC designation.
+- SM6850 [ 137 ] (×1): not an answer: Unsure whether SM6850 is a real Qualcomm SoC designation.
+- SM7125 [ 143 ] (×1): the model's name 'SM7125' is already in the bank: Qualcomm Snapdragon 720G SoC; the bracketed number is extra text.
+- SM7225 [ 149 ] (×1): the model's name 'SM7225' is already in the bank: Qualcomm Snapdragon 750G SoC; the bracketed number is extra text.
+- SM7325 [ 157 ] (×1): the model's name 'SM7325' is already in the bank: Qualcomm Snapdragon 778G SoC; the bracketed number is extra text.
+- SM7635 [ 179 ] (×1): not an answer: Unsure whether SM7635 is a real Qualcomm SoC designation.
+- SM8150-AC (×1): **to the Inbox** as SM8150-AC (npe): A variant suffix of the Qualcomm Snapdragon 855 SoC (SM8150).
+- SM8150P (×1): **to the Inbox** as SM8150P (npe): Qualcomm Snapdragon 855+ SoC.
+- SM8250-AB (×1): **to the Inbox** as SM8250-AB (npe): A variant suffix of the Qualcomm Snapdragon 865 SoC (SM8250).
+- SM8250-AC (×1): **to the Inbox** as SM8250-AC (npe): A variant suffix of the Qualcomm Snapdragon 865 SoC (SM8250).
+- SM8350-AC (×1): **to the Inbox** as SM8350-AC (npe): A variant suffix of the Qualcomm Snapdragon 888 SoC (SM8350).
+- SM8425 (×1): not an answer: Unsure whether SM8425 is a real Qualcomm SoC designation.
+- SM8475 (×1): **to the Inbox** as SM8475 (npe): Qualcomm Snapdragon 8+ Gen 1 SoC.
+- SM8550-AB (×1): **to the Inbox** as SM8550-AB (off-by-one): A variant suffix of the Qualcomm Snapdragon 8 Gen 2 SoC (SM8550).
+- SM8550-AC (×1): **to the Inbox** as SM8550-AC (off-by-one): A variant suffix of the Qualcomm Snapdragon 8 Gen 2 SoC (SM8550).
+- SM8635 (×1): **to the Inbox** as SM8635 (leak): Qualcomm Snapdragon 8s Gen 3 SoC.
+- SM8650-AA (×1): **to the Inbox** as SM8650-AA (off-by-one): A variant suffix of the Qualcomm Snapdragon 8 Gen 3 SoC (SM8650).
+- SM8650-AB (×1): **to the Inbox** as SM8650-AB (off-by-one): A variant suffix of the Qualcomm Snapdragon 8 Gen 3 SoC (SM8650).
+- SM8650-AC (×1): the model's name 'SM8650' is already in the bank: Ordering-code variant of the Qualcomm SM8650 (Snapdragon 8 Gen 3) SoC.
+- SM8650-Q-AA (×1): the model's name 'SM8650' is already in the bank: Variant ordering code of the Qualcomm SM8650 (Snapdragon 8 Gen 3) SoC.
+- SM8650-Q-AB (×1): the model's name 'SM8650' is already in the bank: Variant ordering code of the Qualcomm SM8650 (Snapdragon 8 Gen 3) SoC.
+- SM8735 (×1): not an answer: Not a chip I can confirm as a named Qualcomm SoC.
+- SM8750-3-AB (×1): the model's name 'SM8750' is already in the bank: Variant ordering code of the Qualcomm SM8750 (Snapdragon 8 Elite) SoC.
+- SM8750-AB (×1): the model's name 'SM8750' is already in the bank: Variant ordering code of the Qualcomm SM8750 (Snapdragon 8 Elite) SoC.
+- SM8750-AC (×1): the model's name 'SM8750' is already in the bank: Variant ordering code of the Qualcomm SM8750 (Snapdragon 8 Elite) SoC.
+- SM8845 (×1): not an answer: Not a chip I can confirm as a named Qualcomm SoC.
+- SM8850-1-AB (×1): **to the Inbox** as SM8850 (heisenbug): Variant ordering code of the Qualcomm SM8850 (Snapdragon 8 Elite Gen 5) SoC.
+- SM8850-1-AD (×1): the model's name 'SM8850' is **in the Inbox only: still rejected in play**: Variant ordering code of the Qualcomm SM8850 (Snapdragon 8 Elite Gen 5) SoC.
+- SM8850-5-AC (×1): the model's name 'SM8850' is **in the Inbox only: still rejected in play**: Variant ordering code of the Qualcomm SM8850 (Snapdragon 8 Elite Gen 5) SoC.
+- SM8850-AC (×1): the model's name 'SM8850' is **in the Inbox only: still rejected in play**: Variant ordering code of the Qualcomm SM8850 (Snapdragon 8 Elite Gen 5) SoC.
+- SM8950 (×1): not an answer: Not a chip I can confirm as a named Qualcomm SoC.
+- SM8975 (×1): not an answer: Not a chip I can confirm as a named Qualcomm SoC.
+- SMIC (×1): not an answer: Semiconductor Manufacturing International Corporation is a foundry, not a chip or chip family.
+- ST STM32 C5 (×1): **to the Inbox** as STM32C5 (race): STMicroelectronics STM32C5 Arm Cortex-M33 microcontroller family.
+- ST STM32 N6 (×1): **to the Inbox** as STM32N6 (race): STMicroelectronics STM32N6 microcontroller with an integrated NPU.
+- ST STM32 V8 (×1): not an answer: Not a STM32 family I can confirm.
+- ST-Ericsson (×1): not an answer: A joint company, not a named chip or chip family.
+- ST-NXP Wireless Nomadik STn882x (×1): **to the Inbox** as ST-NXP Wireless Nomadik STn8820 (heisenbug): Nomadik STn8820 is a real ST-NXP Wireless multimedia SoC in the STn882x family.
+- STMicroelectronics Nomadik STn881x (×1): **to the Inbox** as Nomadik STn8810 (heisenbug): Nomadik STn8810 is a real STMicroelectronics SoC in the STn881x family.
+- STMicroelectronics ST33K (×1): **to the Inbox** as ST33K (heisenbug): STMicroelectronics ST33K is a secure microcontroller family for smart cards and secure elements.
+- STMicroelectronics STM32 F0 (×1): **to the Inbox** as STM32F0 (leak): STMicroelectronics STM32F0 Arm Cortex-M0 microcontroller family.
+- STMicroelectronics STM32 F1 (×1): **to the Inbox** as STM32F1 (npe): STMicroelectronics STM32F1 Arm Cortex-M3 microcontroller family, one of the most widely used.
+- STMicroelectronics STM32 F3 (×1): **to the Inbox** as STM32F3 (leak): STMicroelectronics STM32F3 Arm Cortex-M4 microcontroller family.
+- STMicroelectronics STM32 F7 (×1): **to the Inbox** as STM32F7 (leak): STM32F7 is a real STMicroelectronics microcontroller family with a Cortex-M7 core and on-chip memory and peripherals.
+- STMicroelectronics STM32 L0 (×1): **to the Inbox** as STM32L0 (race): STM32L0 is a real low-power STMicroelectronics microcontroller family with integrated memory and peripherals.
+- STMicroelectronics STR7 (×1): **to the Inbox** as STR7 (heisenbug): STR7 is a real STMicroelectronics ARM7-based microcontroller family with integrated peripherals.
+- STMicroelectronics STR9 (×1): **to the Inbox** as STR9 (heisenbug): STR9 is a real STMicroelectronics ARM9-based microcontroller family with integrated peripherals.
+- STMicroelectronics Stellar G (×1): **to the Inbox** as Stellar G (heisenbug): Stellar G is a real STMicroelectronics automotive microcontroller family.
+- SVGT 1.2 [ 27 ] (×1): not an answer: Not a chip I can identify; it looks like a citation fragment rather than a chip name.
+- SW5100 (×1): not an answer: Not a chip I can confidently identify as a real named system-on-chip.
+- SW6100 SW6100P (×1): **to the Inbox** as SW6100 (heisenbug): SW6100 is a real Sunway (ShenWei) processor with integrated memory controllers and I/O.
+- Samsung (×1): not an answer: A company name, not a named chip or chip family.
+- Samsung Exynos 1080 (×1): the model's name 'Exynos 1080' is **in the Inbox only: still rejected in play**: Exynos 1080 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 1580 (×1): the model's name 'Exynos 1580' is **in the Inbox only: still rejected in play**: Exynos 1580 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 2100 (×1): the model's name 'Exynos 2100' is already in the bank: Exynos 2100 is a real Samsung flagship mobile system-on-chip.
+- Samsung Exynos 2200 (×1): the model's name 'Exynos 2200' is already in the bank: Exynos 2200 is a real Samsung flagship mobile system-on-chip.
+- Samsung Exynos 2400 (×1): the model's name 'Exynos 2400' is already in the bank: Exynos 2400 is a real Samsung flagship mobile system-on-chip.
+- Samsung Exynos 2500 (×1): the model's name 'Exynos 2500' is **in the Inbox only: still rejected in play**: Exynos 2500 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 2600 (×1): the model's name 'Exynos 2600' is already in the bank: Exynos 2600 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 3110 (×1): the model's name 'Exynos 3110' is already in the bank: Exynos 3110 is a real older Samsung system-on-chip.
+- Samsung Exynos 4 421 x (×1): not an answer: No real Exynos chip matches this garbled model number.
+- Samsung Exynos 5 52 xx (×1): not an answer: The 'xx' is a wildcard, not a specific named chip.
+- Samsung Exynos 7 5433 (×1): the model's name 'Exynos 5433' is already in the bank: Likely a mislabelled Exynos 5433, a real Samsung system-on-chip; the '7' is wrong.
+- Samsung Exynos 7570 (×1): the model's name 'Exynos 7570' is **in the Inbox only: still rejected in play**: Exynos 7570 is a real Samsung budget mobile system-on-chip.
+- Samsung Exynos 7872 (×1): the model's name 'Exynos 7872' is **in the Inbox only: still rejected in play**: Exynos 7872 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 850 (×1): the model's name 'Exynos 850' is already in the bank: Exynos 850 is a real Samsung budget mobile system-on-chip.
+- Samsung Exynos 880 (×1): the model's name 'Exynos 880' is **in the Inbox only: still rejected in play**: Exynos 880 is a real Samsung mobile system-on-chip.
+- Samsung Exynos 9820 (×1): the model's name 'Exynos 9820' is **in the Inbox only: still rejected in play**: Exynos 9820 is a real Samsung flagship mobile system-on-chip.
+- Samsung Exynos 990 (×1): **to the Inbox** as Samsung Exynos 990 (npe): Real Samsung mobile SoC used in the Galaxy S20 line.
+- Samsung Exynos M1 (×1): not an answer: Exynos M1 is a CPU core microarchitecture, not a system on a chip.
+- Samsung Exynos M3 (×1): not an answer: Exynos M3 is a CPU core microarchitecture, not a system on a chip.
+- Samsung Galaxy XR (×1): not an answer: It is a headset device that uses a chip, not a chip.
+- Samsung S3C24xx (×1): already added to the Inbox earlier in this run: Real ARM9-based SoC family from Samsung, such as the S3C2410 and S3C2440.
+- Samsung S3C64xx (×1): already added to the Inbox earlier in this run: Real ARM1176-based SoC family from Samsung, such as the S3C6410.
+- Scaleo OLEA (×1): not an answer: Unsure whether this is a real named chip family.
+- Scorpion (×1): not an answer: Scorpion is a Qualcomm CPU core design, not a system on a chip.
+- Sigma Designs (×1): not an answer: This is a company name, not a named chip or chip family.
+- SigmaTel (×1): not an answer: This is a company name, not a named chip or chip family.
+- Silicon Labs (×1): not an answer: This is a company name, not a named chip or chip family.
+- Silicon Labs Precision32 (×1): **to the Inbox** as Silicon Labs Precision32 (leak): Real 32-bit ARM Cortex-M microcontroller family, which counts as a system on a chip here.
+- Silicon Labs Wireless Gecko Series 2 (×1): **to the Inbox** as Silicon Labs Wireless Gecko Series 2 (race): Real Series 2 wireless microcontroller family (EFR32) with integrated radio.
+- Silicon Motion (×1): not an answer: This is a company name, not a named chip or chip family.
+- Sitara AM3xxx (×1): **to the Inbox** as TI Sitara AM3xxx (leak): Real Texas Instruments Sitara family, such as the AM335x SoCs.
+- Sitara AM4xxx (×1): **to the Inbox** as TI Sitara AM4xxx (race): Real Texas Instruments Sitara family, such as the AM437x SoCs.
+- Sitara AM5xxx (×1): **to the Inbox** as TI Sitara AM5xxx (race): Real Texas Instruments Sitara family, such as the AM57x SoCs.
+- Sitara AM6xxx (×1): **to the Inbox** as TI Sitara AM6xxx (race): Real Texas Instruments Sitara family, such as the AM62x and AM64x SoCs.
+- Snapdragon 4 Gen 1/4/5 (×1): **to the Inbox** as Qualcomm Snapdragon 4 Gen 1 (npe): Refers to real Qualcomm Snapdragon 4-series SoC generations.
+- Snapdragon 4 Gen 2 Accelerated Edition [ a ] (×1): **to the Inbox** as Qualcomm Snapdragon 4 Gen 2 Accelerated Edition (leak): Real Qualcomm mobile SoC variant; the footnote marker is an artifact of copying.
+- Snapdragon 410E [ 356 ] (×1): **to the Inbox** as Qualcomm Snapdragon 410E (race): Real Qualcomm embedded SoC variant; the bracketed number is a citation artifact.
+- Snapdragon 480 (×1): **to the Inbox** as Qualcomm Snapdragon 480 (npe): Real Qualcomm 5G mobile SoC from 2021.
+- Snapdragon 6 Gen 4 (×1): **to the Inbox** as Qualcomm Snapdragon 6 Gen 4 (leak): Real Qualcomm mid-range mobile SoC in the Snapdragon 6 series.
+- Snapdragon 600E [ 357 ] (×1): **to the Inbox** as Qualcomm Snapdragon 600E (race): Real Qualcomm embedded SoC variant; the bracketed number is a citation artifact.
+- Snapdragon 602A [ 346 ] (×1): **to the Inbox** as Qualcomm Snapdragon 602A (race): Real Qualcomm embedded SoC variant; the bracketed number is a citation artifact.
+- Snapdragon 7 Gen 1/3 (×1): **to the Inbox** as Snapdragon 7 Gen 1 (leak): Snapdragon 7 Gen 1 is a real mobile SoC; the slash form is ambiguous, so the name uses the Gen 1 part.
+- Snapdragon 7 Gen 3 (×1): **to the Inbox** as Snapdragon 7 Gen 3 (leak): Snapdragon 7 Gen 3 is a real mobile SoC from Qualcomm.
+- Snapdragon 7+ Gen 3 (×1): **to the Inbox** as Snapdragon 7+ Gen 3 (leak): Snapdragon 7+ Gen 3 is a real mobile SoC from Qualcomm.
+- Snapdragon 7s/7+ Gen 2 (×1): **to the Inbox** as Snapdragon 7+ Gen 2 (leak): Snapdragon 7+ Gen 2 is a real mobile SoC; the slash form also names the 7s Gen 2, so the name uses the 7+ part.
+- Snapdragon 800E [ 358 ] (×1): **to the Inbox** as Snapdragon 800E (race): Snapdragon 800E is a real embedded-variant SoC listed in Qualcomm's Snapdragon lineup.
+- Snapdragon 808 and 810 (×1): the model's name 'Snapdragon 810' is already in the bank: Snapdragon 810 is a real mobile SoC, and the Snapdragon 808 is also a real SoC; the name uses the more widely known 810.
+- Snapdragon 810E [ 359 ] (×1): **to the Inbox** as Snapdragon 810E (race): Snapdragon 810E is a real embedded-variant SoC in the Snapdragon 810 family.
+- Snapdragon 820AM [ 347 ] (×1): **to the Inbox** as Snapdragon 820Am (race): Snapdragon 820Am is a real automotive variant of the Snapdragon 820 SoC.
+- Snapdragon 820E [ 360 ] (×1): **to the Inbox** as Snapdragon 820E (race): Snapdragon 820E is a real embedded-variant SoC in the Snapdragon 820 family.
+- Snapdragon 855A [ 350 ] [ 351 ] (×1): **to the Inbox** as Snapdragon 855A (race): Snapdragon 855A is a real automotive variant of the Snapdragon 855 SoC.
+- Snapdragon 860 (×1): **to the Inbox** as Snapdragon 860 (leak): Snapdragon 860 is a real mobile SoC from Qualcomm.
+- Snapdragon Digital Chassis (×1): not an answer: It is a Qualcomm automotive platform umbrella brand, not a single named chip or chip family.
+- Snapdragon S1 (×1): already added to the Inbox earlier in this run: Snapdragon S1 is a real early Qualcomm feature-phone SoC from around 2009.
+- Snapdragon X Elite [ 311 ] [ 309 ] (×1): the model's name 'Snapdragon X Elite' is already in the bank: Snapdragon X Elite is a real Windows-laptop SoC from Qualcomm.
+- Snapdragon X Plus [ 308 ] [ 309 ] (×1): the model's name 'Snapdragon X Plus' is already in the bank: Snapdragon X Plus is a real Windows-laptop SoC from Qualcomm.
+- Snapdragon X [ 305 ] (×1): the model's name 'Snapdragon X' is already in the bank: Snapdragon X is the real name of Qualcomm's Windows-on-Arm PC chip family.
+- Snapdragon X2 Elite Extreme [ 315 ] (×1): **to the Inbox** as Snapdragon X2 Elite Extreme (leak): Snapdragon X2 Elite Extreme is a real Qualcomm laptop SoC from the X2 Elite generation.
+- Snapdragon X2 Elite [ 315 ] (×1): the model's name 'Snapdragon X2 Elite' is already in the bank: Snapdragon X2 Elite is a real Qualcomm laptop SoC.
+- Snapdragon X2 Plus [ 314 ] (×1): **to the Inbox** as Snapdragon X2 Plus (leak): Snapdragon X2 Plus is a real Qualcomm laptop SoC.
+- SoC (×1): not an answer: It is a generic category term, not a named chip or chip family.
+- SoCs (×1): not an answer: It is a generic plural category term, not a named chip or chip family.
+- Socionext (×1): not an answer: It is a semiconductor company, not a named chip or chip family.
+- SolidRun (×1): not an answer: It is a company that makes boards and modules, not a named chip or chip family.
+- Sonix SN32F700 (×1): **to the Inbox** as Sonix SN32F700 (heisenbug): The SN32F700 is a real Sonix Cortex-M0 microcontroller with integrated peripherals.
+- Spreadtrum (×1): not an answer: It is a company name, not a named chip or chip family.
+- Stargate 3D (×1): not an answer: I can't identify a known chip or chip family by this name.
+- StrongARM (×1): not an answer: It is mainly a CPU core family, and I am unsure it qualifies as an integrated system-on-chip.
+- T740 (×1): not an answer: I can't identify a known chip with this name.
+- TCC8803 (×1): **to the Inbox** as TCC8803 (race): A Telechips automotive and infotainment SoC with CPU, memory and I/O on one die.
+- TCC892x (×1): **to the Inbox** as TCC892x (race): The Telechips TCC892x series is a family of integrated SoCs for automotive and multimedia use.
+- TSMC (×1): not an answer: It is a chip foundry, not a chip or chip family.
+- Telechips (×1): not an answer: It is a company, not a named chip or chip family.
+- Telechips TCC70xx (×1): not an answer: I am unsure a Telechips TCC70xx chip family exists.
+- Telechips TCC8803 (×1): **to the Inbox** as Telechips TCC8803 (race): A Telechips automotive and infotainment SoC with CPU, memory and I/O on one die.
+- Telechips TCC8902 (×1): **to the Inbox** as Telechips TCC8902 (heisenbug): A Telechips SoC for automotive and multimedia use that integrates CPU and peripherals.
+- Telechips TCC892x (×1): **to the Inbox** as Telechips TCC892x (race): The Telechips TCC892x series is a family of integrated SoCs for automotive and multimedia use.
+- Tensilica (×1): not an answer: It licenses processor cores and is not itself a chip or chip family.
+- Texas Instruments (×1): not an answer: It is a company, not a named chip or chip family.
+- Texas Instruments F28 (×1): **to the Inbox** as TMS320F28xx (race): The C2000 F28xx series is a family of microcontrollers integrating CPU, flash, and peripherals on one die.
+- Texas Instruments LM4F/TM4C (×1): **to the Inbox** as Tiva TM4C (race): The LM4F/TM4C family is a set of Cortex-M4F microcontrollers with on-chip memory and peripherals.
+- Texas Instruments OMAP 1 (×1): **to the Inbox** as OMAP1 (leak): OMAP1 is an early TI mobile SoC family that combined an ARM core with DSP and peripherals on one chip.
+- Texas Instruments OMAP 2 (×1): **to the Inbox** as OMAP2 (leak): OMAP2 is a TI mobile SoC family combining ARM and DSP logic with peripherals on one chip.
+- Texas Instruments OMAP 3 (×1): **to the Inbox** as OMAP3 (leak): OMAP3 is a well-known TI SoC used in Nokia N900 and BeagleBoard designs.
+- Texas Instruments OMAP 4 (×1): **to the Inbox** as OMAP4 (leak): OMAP4 is a TI mobile SoC family with ARM cores, GPU, and memory controllers on one package.
+- Texas Instruments OMAP 5 (×1): **to the Inbox** as OMAP5 (race): OMAP5 is a TI SoC family for mobile and automotive use with integrated CPU, GPU, and memory controllers.
+- Texas Instruments RM4 (×1): **to the Inbox** as Hercules RM4x (race): The RM4x Hercules family is a set of Cortex-R4F safety microcontrollers with integrated subsystems.
+- Texas Instruments RM57 (×1): **to the Inbox** as RM57x (heisenbug): The RM57x Hercules line is a Cortex-R5F safety microcontroller family with on-chip memory and peripherals.
+- Texas Instruments Sitara AM6xxx (×1): **to the Inbox** as Sitara AM6x (race): The Sitara AM6x family is a set of TI processors integrating Arm cores, memory controllers, and I/O on one chip.
+- TomTom (×1): not an answer: It is a navigation device company, not a chip or chip family.
+- Toshiba TX00 (×1): not an answer: I am unsure a Toshiba TX00 chip exists.
+- Toshiba TX03 (×1): **to the Inbox** as Toshiba TX03 (heisenbug): A Toshiba mobile SoC that combines CPU with memory and I/O on one chip.
+- Toshiba TX04 (×1): **to the Inbox** as Toshiba TX04 (heisenbug): A later Toshiba mobile SoC in the same line, integrating CPU and peripherals on one chip.
+- Transmeta (×1): not an answer: A company name, not a named chip or chip family.
+- UEFI/BIOS (×1): not an answer: Firmware specifications, not a chip.
+- UFS (×1): not an answer: Universal Flash Storage, a storage interface standard.
+- UMTS (×1): not an answer: A cellular telecommunications standard, not a chip.
+- UNISOC S715 (×1): not an answer: Not confidently identified as a real UNISOC chip.
+- UNISOC SC7731 (×1): **to the Inbox** as UNISOC SC7731 (heisenbug): A Spreadtrum/UNISOC feature-phone SoC integrating CPU and peripherals on one chip.
+- UNISOC SC9820E (×1): **to the Inbox** as UNISOC SC9820E (heisenbug): A Spreadtrum/UNISOC mobile SoC with CPU and integrated subsystems on one die.
+- UNISOC SC9863/A (×1): **to the Inbox** as UNISOC SC9863A (heisenbug): A UNISOC mobile SoC integrating CPU, memory controller and I/O on one chip.
+- USB4 (×1): not an answer: A USB interface standard, not a chip.
+- Unified memory (×1): not an answer: A memory architecture concept, not a named chip.
+- Unified shader model (×1): not an answer: A GPU shader design concept, not a chip.
+- Unified shader model 5-way VLIW (×1): not an answer: A GPU shader architecture description, not a system on a chip.
+- Up to 1080p screen (×1): not an answer: A display resolution, not a chip.
+- Up to 2 times faster than Adreno 200 [ 25 ] (×1): not an answer: A performance claim with citation marker, not a chip.
+- Up to 24 ALU (×1): not an answer: A count of arithmetic units, not a chip.
+- Up to 256K L2 cache (×1): not an answer: A cache size specification, not a chip.
+- Up to 32 ALU (×1): not an answer: A count of arithmetic units, not a chip.
+- Up to 32K+32K L1 cache (×1): not an answer: A cache size specification, not a chip.
+- Up to 384K L2 (×1): not an answer: A cache size specification, not a chip.
+- Up to 6 times faster than Adreno 200 [ 25 ] (×1): not an answer: A performance claim with citation marker, not a chip.
+- Up to 64 ALU (×1): not an answer: A count of arithmetic units, not a chip.
+- Up to 720p screen (×1): not an answer: A display resolution, not a chip.
+- Up to WXGA+ (×1): not an answer: A display resolution, not a chip.
+- Up to XGA (×1): not an answer: XGA is a display resolution, not a system on a chip.
+- Up to eMMC 4.4/4.41 (×1): not an answer: eMMC is a storage interface standard, not a system on a chip.
+- Upload (×1): not an answer: Upload is a generic action, not a chip.
+- VIA WonderMedia WM8505/8650 (×1): **to the Inbox** as VIA WonderMedia WM8505/8650 (heisenbug): WonderMedia WM8505 and WM8650 are real VIA ARM SoCs with integrated CPU, GPU, and I/O for media devices.
+- VIA WonderMedia WM87x0 (×1): **to the Inbox** as VIA WonderMedia WM87x0 (heisenbug): The WM87x0 family (e.g. WM8750, WM8850) is a real line of VIA WonderMedia SoCs.
+- VIA WonderMedia WM88x0 (×1): **to the Inbox** as VIA WonderMedia WM88x0 (heisenbug): The WM88x0 family (e.g. WM8850, WM8880) is a real line of VIA WonderMedia SoCs.
+- VLIW (×1): not an answer: VLIW is a processor architecture style, not a system on a chip.
+- Virage Logic (×1): not an answer: Virage Logic was a semiconductor IP vendor, not a chip.
+- Virtual reality (×1): not an answer: Virtual reality is a technology concept, not a chip.
+- Vorago VA108x0 (×1): **to the Inbox** as Vorago VA108x0 (heisenbug): The VA10800/VA10820 are real radiation-hardened ARM Cortex-M0 SoCs from Vorago Technologies.
+- W-CDMA (×1): not an answer: W-CDMA is a cellular radio standard, not a chip.
+- W5+ Gen 1 [ 337 ] (×1): **to the Inbox** as Snapdragon W5+ Gen 1 (race): Snapdragon W5+ Gen 1 is a real Qualcomm wearable SoC; the bracketed citation is noise.
+- W5+ Gen 2 (×1): **to the Inbox** as Snapdragon W5+ Gen 2 (race): Snapdragon W5+ Gen 2 is a real Qualcomm wearable SoC.
+- W5/W5+ Gen 2 [ 338 ] [ 339 ] (×1): **to the Inbox** as Snapdragon W5/W5+ Gen 2 (race): Qualcomm's Snapdragon W5 Gen 2 and W5+ Gen 2 are real wearable SoCs; the citations are noise.
+- WCDMA (×1): not an answer: WCDMA is a cellular radio standard, not a chip.
+- WM8505/8650 (×1): the model's name 'VIA WonderMedia WM8505/8650' is **in the Inbox only: still rejected in play**: WM8505 and WM8650 are real VIA WonderMedia SoCs; the vendor prefix is implied.
+- WM87x0 (×1): the model's name 'VIA WonderMedia WM87x0' is **in the Inbox only: still rejected in play**: The WM87x0 family is a real line of VIA WonderMedia SoCs; the vendor prefix is implied.
+- WM88x0 (×1): the model's name 'VIA WonderMedia WM88x0' is **in the Inbox only: still rejected in play**: The WM88x0 family is a real line of VIA WonderMedia SoCs; the vendor prefix is implied.
+- Wear 1200 [ 320 ] (×1): **to the Inbox** as Snapdragon Wear 1200 (race): Snapdragon Wear 1200 is a real Qualcomm wearable SoC; the citation is noise.
+- Wear 2500 [ 327 ] (×1): **to the Inbox** as Snapdragon Wear 2500 (race): Snapdragon Wear 2500 is a real Qualcomm wearable SoC; the citation is noise.
+- Wear 3100 [ 329 ] (×1): the model's name 'Snapdragon Wear 3100' is already in the bank: Snapdragon Wear 3100 is a real Qualcomm wearable SoC; the citation is noise.
+- Wear 4100+ [ 334 ] (×1): the model's name 'Snapdragon Wear 4100+' is already in the bank: Snapdragon Wear 4100+ is a real Qualcomm wearable SoC; the citation is noise.
+- Wi-Fi 5 (×1): not an answer: Wi-Fi 5 is a wireless standard, not a chip.
+- Wi-Fi 6 (×1): not an answer: Wi-Fi 6 is a wireless standard, not a chip.
+- Wi-Fi 6E (×1): not an answer: Wi-Fi 6E is a wireless standard, not a chip.
+- Wi-Fi 7 (×1): not an answer: Wi-Fi 7 is a wireless standard, not a system on a chip.
+- Wireless (×1): not an answer: A generic term, not a named chip or chip family.
+- WonderMedia (×1): not an answer: A vendor name, not a named chip or chip family, and unsure of a specific SoC match.
+- X1-26-101 (×1): not an answer: Unsure this Snapdragon X designation exists; the known one is X1-26-100.
+- X1E-00-1DE (×1): **to the Inbox** as Snapdragon X1E-00-1DE (race): A Qualcomm Snapdragon X Elite laptop SoC model.
+- X1E-84-100 (×1): **to the Inbox** as Snapdragon X1E-84-100 (race): A Qualcomm Snapdragon X Elite laptop SoC model.
+- X1P-46-100 (×1): **to the Inbox** as Snapdragon X1P-46-100 (race): A Qualcomm Snapdragon X Plus laptop SoC model.
+- X1P-66-100 (×1): **to the Inbox** as Snapdragon X1P-66-100 (race): A Qualcomm Snapdragon X Plus laptop SoC model.
+- X2E-80-100 (×1): **to the Inbox** as Snapdragon X2E-80-100 (race): A Qualcomm Snapdragon X2 Elite laptop SoC model.
+- X2E-84-100 (×1): **to the Inbox** as Snapdragon X2E-84-100 (race): A Qualcomm Snapdragon X2 Elite laptop SoC model.
+- X2E-88-100 (×1): **to the Inbox** as Snapdragon X2E-88-100 (race): A Qualcomm Snapdragon X2 Elite laptop SoC model.
+- X2E-90-100 (×1): not an answer: Unsure this Snapdragon X2 Elite designation exists.
+- X2E-96-100 (×1): **to the Inbox** as Snapdragon X2E-96-100 (race): A Qualcomm Snapdragon X2 Elite Extreme laptop SoC model.
+- X2P-64-100 (×1): **to the Inbox** as Snapdragon X2P-64-100 (race): A Qualcomm Snapdragon X2 Plus laptop SoC model.
+- X53 5G/LTE (×1): not an answer: A Qualcomm modem, not a system on a chip with a CPU.
+- X55 5G/LTE (×1): not an answer: A Qualcomm modem, not a system on a chip with a CPU.
+- X62 5G/LTE (×1): not an answer: A Qualcomm modem, not a system on a chip with a CPU.
+- X65 5G/LTE (×1): not an answer: A Qualcomm modem, not a system on a chip with a CPU.
+- XGA (×1): not an answer: A display resolution standard, not a chip.
+- XMC1000 (×1): the model's name 'Infineon XMC1000' is **in the Inbox only: still rejected in play**: An Infineon Arm Cortex-M0 microcontroller family with integrated peripherals.
+- XMC4000 (×1): the model's name 'Infineon XMC4000' is **in the Inbox only: still rejected in play**: An Infineon Arm Cortex-M4 microcontroller family with integrated peripherals.
+- XR1 [ 387 ] (×1): the model's name 'Snapdragon XR1' is already in the bank: A Qualcomm AR/VR system on a chip; the bracketed number is a stray reference marker.
+- XR2 Gen 2 [ 390 ] (×1): **to the Inbox** as Snapdragon XR2 Gen 2 (race): A Qualcomm AR/VR system on a chip; the bracketed number is a stray reference marker.
+- XR2 [ 388 ] (×1): the model's name 'Snapdragon XR2' is already in the bank: A Qualcomm AR/VR system on a chip; the bracketed number is a stray reference marker.
+- XR2+ Gen 1 [ 389 ] (×1): **to the Inbox** as Snapdragon XR2+ Gen 1 (race): A Qualcomm AR/VR system on a chip; the bracketed number is a stray reference marker.
+- XR2+ Gen 2 [ 392 ] (×1): **to the Inbox** as Snapdragon XR2+ Gen 2 (leak): Qualcomm's XR2+ Gen 2 is a real SoC for XR headsets; the bracketed number looks like a stray citation.
+- XScale (×1): not an answer: XScale is Intel's ARM core brand, so it names a bare CPU core family rather than an SoC.
+- Xiaomi (×1): not an answer: Xiaomi is a device and phone maker, not a named chip.
+- Xiaomi Xring O1 (×1): **to the Inbox** as Xiaomi XRING O1 (leak): Xiaomi's XRING O1 is a real 3nm mobile SoC launched in 2025.
+- Xiaomi Xring O3 (×1): not an answer: I cannot confirm that an XRING O3 chip exists, so I am not sure it is real.
+- Xilinx FPGAs Spartan-3 (×1): not an answer: Spartan-3 is a plain FPGA family with no CPU on the die.
+- Xilinx Zynq-7000 (×1): **to the Inbox** as Xilinx Zynq-7000 (leak): Zynq-7000 is a real SoC pairing dual ARM Cortex-A9 cores with FPGA logic and memory controllers.
+- Xilinx ZynqMP (×1): **to the Inbox** as Xilinx Zynq UltraScale+ MPSoC (leak): ZynqMP is the common shorthand for the real Zynq UltraScale+ MPSoC family, which integrates ARM CPUs with memory and I/O.
+- ZMS-05 (×1): **to the Inbox** as ZiiLABS ZMS-05 (race): ZMS-05 is a real ZiiLABS StemCell media system-on-chip with an ARM core and media engines.
+- ZMS-08 (×1): **to the Inbox** as ZiiLABS ZMS-08 (race): ZMS-08 is a real ZiiLABS StemCell media system-on-chip with an ARM core and media engines.
+- ZMS-20 (×1): **to the Inbox** as ZiiLABS ZMS-20 (race): ZMS-20 is a real ZiiLABS StemCell media system-on-chip with an ARM core and media engines.
+- ZiiLABS ZMS-05 (×1): already added to the Inbox earlier in this run: ZiiLABS ZMS-05 is a real StemCell media system-on-chip with an ARM core and media engines.
+- ZiiLABS ZMS-08 (×1): already added to the Inbox earlier in this run: ZiiLABS ZMS-08 is a real StemCell media system-on-chip with an ARM core and media engines.
+- ZiiLABS ZMS-20 (×1): already added to the Inbox earlier in this run: ZiiLABS ZMS-20 is a real StemCell media system-on-chip with an ARM core and media engines.
+- ZynqRF (×1): **to the Inbox** as Xilinx Zynq RFSoC (leak): ZynqRF is shorthand for the real Zynq RFSoC family, which combines ARM CPUs with RF converters and FPGA logic.
+- cdmaOne (×1): not an answer: cdmaOne is a 2G mobile standard, not a chip.
+- eMMC (×1): not an answer: eMMC is a flash storage standard, not a system on a chip.
+- i.MX1x (×1): **to the Inbox** as i.MX1 (race): The i.MX1 series is a real NXP/Freescale ARM application-processor SoC family.
+- i.MX3x (×1): **to the Inbox** as i.MX3x (race): The i.MX3x family (such as i.MX31 and i.MX35) is a real line of ARM SoCs from Freescale.
+- i.MX5 (×1): **to the Inbox** as i.MX5 (leak): The i.MX5 family (such as i.MX51 and i.MX53) is a real line of ARM SoCs from Freescale.
+- i.MX6 (×1): **to the Inbox** as i.MX6 (leak): The i.MX6 family is a real line of ARM SoCs from NXP and Freescale.
+- i.MX6UL (×1): **to the Inbox** as i.MX6UL (race): The i.MX6UL is a real low-cost ARM Cortex-A7 SoC from NXP.
+- i.MX7 (×1): **to the Inbox** as i.MX7 (leak): The i.MX7 family is a real line of low-power ARM SoCs from NXP.
+- i.MX8 (×1): **to the Inbox** as i.MX8 (leak): The i.MX8 family is a real line of ARM application-processor SoCs from NXP.
+- i.MX8M (×1): **to the Inbox** as i.MX8M (leak): The i.MX8M family is a real line of ARM multimedia SoCs from NXP.
+- i.MX8X (×1): **to the Inbox** as i.MX 8X (leak): NXP's i.MX 8X is a named application processor family combining Arm cores with memory controllers and I/O on one package.
+- iMAPx820 (×1): not an answer: Unsure whether this is a real named chip, so it is marked false.
+- iMAPx912 (×1): not an answer: Unsure whether this is a real named chip, so it is marked false.
+- iPAQ (×1): not an answer: The iPAQ is a Compaq handheld device that uses a chip, not a system-on-chip itself.
+- nuvoTon NuMicro (×1): **to the Inbox** as Nuvoton NuMicro (race): Nuvoton NuMicro is a real named microcontroller family with integrated memory, I/O and peripherals on one chip.

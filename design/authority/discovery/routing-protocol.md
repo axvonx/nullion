@@ -1,0 +1,12 @@
+# Authority discovery: routing-protocol (Name a routing protocol)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Category:Routing_protocols: head 15/24, bank 20/76, 46 list items. Wikipedia category page that links to articles on individual routing protocols: wired, wireless and historic (RIP, OSPF, IS-IS, EIGRP, BGP, Babel and others)
+  - new to the bank (examples): Routing protocol, Acknowledgement, Backhaul Adaptation Protocol, Constrained Shortest Path First, Diffusing update algorithm, Distance-vector routing protocol, Geographic routing, Holddown, Interior gateway protocol, Link-state routing protocol, Lollipop sequence numbering, Longest prefix match, Next Hop Resolution Protocol, Path-vector routing protocol, Resource Public Key Infrastructure, SCION, Split horizon route advertisement, Tinc, Virtual Router Redundancy Protocol, Virtual Switch Redundancy Protocol
+- ★ candidate https://en.wikipedia.org/wiki/Routing_protocol: head 14/24, bank 14/76, 74 list items. Wikipedia overview article with sections listing interior gateway protocols (RIP, OSPF, IS-IS, EIGRP, IGRP) and exterior gateway protocols (EGP, BGP)
+  - new to the bank (examples): BGP runs over the Transmission Control Protocol, Hierarchical state routing, CTP, CSPF, General, Defunct, Routing, RFCs, Interior gateway protocols, Exterior gateway protocols, Autonomous Systems, IPv4, IPv6, User Datagram Protocol, Transmission Control Protocol, Bird Internet routing daemon, Quagga, XORP, Internet Protocol, Internetwork Packet Exchange
+- · https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols: head 6/24, bank 13/76, 37 list items. Wikipedia 'List of' page for ad hoc and mesh routing protocols. It groups them as on-demand, table-driven, hybrid and hierarchical (AODV, DSR, OLSR, ZRP, ZHLS, 
+- · https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols: head 6/24, bank 13/76, 36 list items. Mirror copy of the ad hoc routing protocol list, a fallback or cross-check for the Wikipedia page
+- · https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview: head 4/24, bank 23/76, 119 list items. Humboldt University overview listing many mesh and ad hoc routing protocols; the page itself says many entries are outdated
+- ✗ https://grok.openbmc.org/xref/openbmc/linux/include/uapi/linux/rtnetlink.h?r=eb431351: HTTPError: HTTP Error 404: 

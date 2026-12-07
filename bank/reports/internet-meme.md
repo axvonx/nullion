@@ -389,3 +389,14 @@ Bit Flip:
 | precision | done | 14 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (24): Hide the Pain Harold, Change My Mind, Philosoraptor, Condescending Wonka, Salt Bae, Big Chungus, Ermahgerd, Cash Me Outside, Hello Fellow Kids, Numa Numa, Trololo, Epic Sax Guy, Bobby Tables, Rewrite it in Rust, I'd just like to interject, Wat, Rust Evangelism Strike Force, Do a barrel roll, Press X to doubt, Fus Ro Dah, Hey Listen, Grimace Shake, Tung Tung Tung Sahur, Pedro Pedro Pedro.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/internet-meme.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

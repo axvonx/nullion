@@ -1,0 +1,565 @@
+# Missed-guess triage: computer-port.md (2026-12-06)
+
+## computer-port · Name a computer port or connector
+
+- 10BASE2 (×1): not an answer: A thin-Ethernet cabling standard, not a port or connector itself.
+- 10BASE5 (×1): not an answer: A thick-Ethernet cabling standard, not a port or connector itself.
+- 13W3 (×1): **to the Inbox** as 13W3 (race): A real multi-pin video connector used on Sun and DEC workstations.
+- 16-bit computer (×1): not an answer: A type of computer, not a port or connector.
+- 19-pin [ a ] (×1): not an answer: Too vague to identify a specific named connector.
+- 23-pin [ a ] (×1): not an answer: Too vague to identify a specific named connector.
+- 25 pin D-SUB male connector diagram and applications (×1): the model's name 'DB-25' is already in the bank: This describes the male DB-25 (D-SUB 25) connector, commonly used for parallel ports.
+- 3Com (×1): not an answer: A networking company, not a port or connector.
+- 3D model of a UDI connector (×1): not an answer: A 3D model description, not a named connector I can confirm.
+- 3DO Interactive Multiplayer (×1): not an answer: A games console, not a port or connector.
+- 4-40 bolts (×1): not an answer: Hardware fasteners, not a port or connector.
+- 480i (×1): not an answer: A video scan format, not a port or connector.
+- 576i (×1): not an answer: A video scan format, not a port or connector.
+- 6P2C (×1): **to the Inbox** as 6P2C (race): The technical designation for the RJ11 modular plug (6 positions, 2 contacts).
+- 8-pin DIN (×1): **to the Inbox** as 8-pin DIN (leak): A real DIN-series connector form factor with eight pins.
+- 8P8C modular connector (×1): the model's name '8P8C' is already in the bank: The technical designation for the RJ45 modular connector used in Ethernet.
+- 9 pin D-SUB female connector diagram and applications (×1): the model's name 'DE-9' is already in the bank: This describes the female DE-9 (D-SUB 9) connector, commonly used for serial ports.
+- AES (×1): not an answer: An organisation (Audio Engineering Society), not a connector.
+- AES3 (×1): not an answer: A digital audio signal standard rather than a physical port or plug.
+- AES59 (×1): not an answer: Unsure what this names as a physical connector.
+- AGP (×1): not an answer: An internal graphics bus slot, which is out of scope.
+- AI (×1): not an answer: Artificial intelligence, not a port or connector.
+- AM4 socket (×1): not an answer: An internal CPU socket, not an external port or connector.
+- AMC (×1): not an answer: An internal mezzanine card standard, which is an internal bus slot and out of scope.
+- APC-7 (×1): not an answer: A precision RF connector for microwave equipment, not a computer port.
+- AUI (×1): **to the Inbox** as AUI (npe): Attachment Unit Interface, a 15-pin DE-15 Ethernet port on older networking hardware.
+- AV Multi (×1): **to the Inbox** as AV Multi (leak): Sony's multi-pin AV connector used on consoles and some computers.
+- Acorn Archimedes (×1): not an answer: It is a computer, not a port or connector.
+- Adaptor (×1): not an answer: A generic term, not a named port or connector.
+- Add TechSpot (×1): not an answer: Not a port, connector, or interface; it looks like spam.
+- Advent Vega (×1): not an answer: It is a handheld computer, not a port.
+- Amber (×1): not an answer: It is a monochrome display colour, not a port.
+- Amiga (×1): not an answer: It is a computer family, not a port.
+- Amiga video (×1): not an answer: Too vague to name a specific port.
+- Amstrad CPC (×1): not an answer: It is a computer, not a port.
+- Analog (×1): not an answer: A generic term, not a named port or connector.
+- Analog audio (×1): not an answer: A generic signal type, not a named connector.
+- Analog audio jack (×1): not an answer: A generic description, not a specific named connector.
+- Analog video connectors (×1): not an answer: A generic category, not a named connector.
+- Anderson connector (×1): not an answer: A real named DC power connector, but not a computer port.
+- Apple AudioVision 14 Display (×1): not an answer: It is a monitor product, not a port.
+- Apple Computer (×1): not an answer: It is a company, not a port.
+- Apple II (×1): not an answer: It is a computer, not a port.
+- Apple III (×1): not an answer: It is a computer, not a port.
+- Apple IIc (×1): not an answer: It is a computer, not a port.
+- Apple IIe (×1): not an answer: It is a computer, not a port.
+- Apple Inc (×1): not an answer: It is a company, not a port.
+- Apple Macintosh (×1): not an answer: It is a computer, not a port.
+- Apple's Lightning (×1): the model's name 'Lightning' is already in the bank: Apple's reversible 8-pin connector for iPhones and iPads.
+- Apple-AAUI (×1): **to the Inbox** as Apple AAUI (heisenbug): Apple's proprietary 15-pin variant of AUI on some older Macs.
+- Archived (×1): not an answer: Not a port or connector.
+- Atari 5200 (×1): not an answer: A games console, not a port or connector.
+- Atari 7800 (×1): not an answer: A games console, not a port or connector.
+- Atari 8-bit computers (×1): not an answer: A computer family, not a port or connector.
+- Atari Falcon (×1): not an answer: A computer, not a port or connector.
+- Atari Jaguar (×1): not an answer: A games console, not a port or connector.
+- Atari ST (×1): not an answer: A computer, not a port or connector.
+- Atari STe (×1): not an answer: A computer, not a port or connector.
+- Atari Video Computer System (×1): not an answer: The original name of the Atari 2600 console, not a port or connector.
+- Atari joystick ports (×1): the model's name 'Atari joystick port' is already in the bank: A named family of DE-9 joystick ports on Atari machines, though the guess is generic.
+- Audio and video (×1): not an answer: A general category, not a named port or connector.
+- Audio and video connector (×1): not an answer: A generic category, not a named connector.
+- Audio and video connectors (×1): not an answer: A generic category, not a named connector.
+- Audio and video interfaces and connectors (×1): not an answer: A generic category, not a named connector.
+- Audio only (×1): not an answer: Not a port or connector.
+- BIOS (×1): not an answer: Firmware, not a port or connector.
+- BNC connectors (×1): the model's name 'BNC' is already in the bank: BNC is a named coaxial connector type used in computer video and test equipment.
+- Balanced audio (×1): not an answer: A signalling method, not a named connector.
+- Balanced audio connectors (×1): not an answer: A generic category, not a named connector.
+- Bandwidth (×1): not an answer: A measure of data capacity, not a port or connector.
+- BeBox (×1): not an answer: A computer, not a port or connector.
+- Bell 103 (×1): not an answer: A modem modulation standard, not a port or connector.
+- Belling-Lee (×1): **to the Inbox** as Belling-Lee (heisenbug): A named RF coaxial connector (IEC 169-2) used on TV and tuner-card antenna inputs.
+- Belling-Lee/IEC 169-2 connector (×1): the model's name 'Belling-Lee' is **in the Inbox only: still rejected in play**: The same named RF coaxial connector, also standardised as IEC 169-2.
+- Benchmarks (×1): not an answer: Performance tests, not a port or connector.
+- Best CPUs (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best GPUs (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best Laptops (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best Monitors (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best Mouse (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best PC Games (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best Phones (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best SSD (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Best iPads (×1): not an answer: A product-ranking phrase, not a port or connector.
+- Binding post (×1): not an answer: A general electrical terminal on test and audio gear, not a computer port or interface plug.
+- Blu-ray (×1): not an answer: An optical disc format, not a port or connector.
+- Blue or magenta (×1): not an answer: Not a computer port or connector; it reads as a joke or unrelated phrase.
+- Boeing Black (×1): not an answer: A joke or unrelated phrase, not a port or connector.
+- Breakout box (×1): not an answer: A test device for inspecting connections, not itself a port or connector.
+- Bus (×1): not an answer: A generic term for internal signal paths, which the prompt excludes.
+- C connector (×1): not an answer: Too generic to name a specific connector; unsure which one is meant.
+- C128 (×1): not an answer: Refers to the Commodore 128 computer, not a port or connector.
+- CD (×1): not an answer: An optical disc format, not a port or connector.
+- CECBs (×1): not an answer: Not a recognisable named port or connector.
+- CGA (×1): **to the Inbox** as CGA (npe): The Color Graphics Adapter's 9-pin DE-9 video port is a named, common retro display connector.
+- CPU (×1): not an answer: The processor, which is an internal component rather than a port or connector.
+- Cable (×1): not an answer: Too generic; it names no specific port or connector.
+- Cannon (×1): the model's name 'XLR' is already in the bank: The Cannon connector is the older name for the XLR audio plug family.
+- Category:Electrical connectors (×1): not an answer: A wiki category title, not a connector.
+- Central processing unit (×1): not an answer: The processor, which is an internal component rather than a port or connector.
+- Central processing unit Microprocessor (×1): not an answer: A CPU is an internal chip, not a port or connector.
+- Centronics port (×1): **to the Inbox** as Centronics port (leak): A real parallel printer port (Centronics 36-pin connector) used on many PCs.
+- CoaXPress (×1): **to the Inbox** as CoaXPress (race): A physical high-speed camera interface standard using coaxial cable and BNC-style connectors.
+- ColecoVision (×1): not an answer: A video game console, not a port.
+- Color codes (×1): not an answer: Resistor or wire color codes, not a connector.
+- Comments (×1): not an answer: Source code annotations, not a port.
+- Commodore 128 (×1): not an answer: A computer model, not a port.
+- Commodore 64 (×1): not an answer: A computer model, not a port.
+- Commodore bus (×1): **to the Inbox** as Commodore serial bus (race): A real named serial port on Commodore machines, using a 6-pin DIN-style connector.
+- Component (×1): not an answer: Too generic; does not name a specific port.
+- Component RGB (×1): not an answer: Names a color signal format, not a named connector.
+- Component YPbPr (×1): not an answer: Names a color signal format, not a named connector.
+- Component connectors (×1): **to the Inbox** as Component video (leak): Refers to the component video connector set (three color-coded RCA jacks).
+- Component video (×1): already added to the Inbox earlier in this run: Component video is carried over a real multi-jack connector set.
+- Composite (×1): not an answer: Too generic on its own; does not clearly name a single connector.
+- Composite connectors (×1): **to the Inbox** as Composite video (npe): Refers to the composite video RCA jack connector.
+- Composite video (×1): already added to the Inbox earlier in this run: Composite video uses the familiar yellow RCA jack.
+- Computer case (×1): not an answer: The enclosure, not a port.
+- Computer connectors (×1): not an answer: Too generic; does not name a specific port.
+- Computer display standard (×1): not an answer: Generic category, not a named port.
+- Computer port (×1): not an answer: Too generic; restates the prompt without naming a port.
+- Computer port" hardware (×1): not an answer: Too generic and malformed; does not name a specific port.
+- Consumer electronics (×1): not an answer: A product category, not a port.
+- Controller Area Networks (×1): not an answer: CAN is a network protocol, not a physical port or connector.
+- Creative Labs (×1): not an answer: A company name, not a port.
+- Current (×1): not an answer: A bare word with no port meaning; the only related term, current loop, is a teleprinter interface, not a named port.
+- D-Sub (×1): **to the Inbox** as D-Sub (off-by-one): D-subminiature is the standard connector family, commonly used for serial and VGA ports.
+- D-Subminiature Connectors Explained (×1): not an answer: This is an article title rather than the name of a specific connector.
+- D-sub (×1): already added to the Inbox earlier in this run: D-sub is the common short name for the D-subminiature connector family.
+- D-sub 9 Connector Pinout (×1): the model's name 'DE-9' is already in the bank: This is a pinout reference for the 9-pin D-sub, which is the DE-9 connector.
+- DA-15 (×1): **to the Inbox** as DA-15 (leak): DA-15 is a standard 15-pin D-subminiature shell size, used for AUI ports.
+- DA-15 connectors (×1): the model's name 'DA-15' is **in the Inbox only: still rejected in play**: DA-15 is a standard 15-pin D-subminiature shell size, used for AUI ports.
+- DA15F (×1): the model's name 'DA-15' is **in the Inbox only: still rejected in play**: DA15F is the female version of the DA-15 15-pin D-subminiature connector.
+- DB-15 (×1): **to the Inbox** as DB-15 (leak): DB-15 is a standard 15-pin D-subminiature shell size.
+- DB-19 (×1): **to the Inbox** as DB-19 (race): DB-19 is a standard 19-pin D-subminiature shell size, though rarely encountered.
+- DB-25 connectors (×1): the model's name 'DB-25' is already in the bank: DB-25 is the classic 25-pin D-sub connector used for parallel printer ports.
+- DC-37 (×1): **to the Inbox** as DC-37 (leak): DC-37 is a standard 37-pin D-subminiature shell size.
+- DC-37 connectors (×1): the model's name 'DC-37' is **in the Inbox only: still rejected in play**: DC-37 is a standard 37-pin D-subminiature shell size.
+- DD-50 connectors (×1): the model's name 'DD-50' is already in the bank: DD-50 is a standard 50-pin D-subminiature shell size, used for SCSI connections.
+- DDC (×1): not an answer: DDC is a display communication protocol carried over existing connector pins, not a port itself.
+- DE-15 high-density (×1): the model's name 'DE-15' is already in the bank: DE-15, also called HD-15, is the high-density 15-pin D-sub used for VGA.
+- DE-9 connectors (×1): the model's name 'DE-9' is already in the bank: DE-9 is the standard 9-pin D-subminiature connector used for serial ports.
+- DIN (×1): **to the Inbox** as DIN (npe): DIN is a standard family of circular connectors used on older computer ports.
+- DIN 5-pin (×1): **to the Inbox** as DIN 5-pin (leak): The 5-pin DIN connector was used for keyboard and MIDI ports.
+- DIN Mini-DIN (×1): the model's name 'Mini-DIN' is already in the bank: Mini-DIN is a smaller DIN-family connector used for PS/2 and S-Video.
+- DIN-style (×1): not an answer: This describes a general style of connector rather than a specific named instance.
+- DIP switches (×1): not an answer: DIP switches are configuration switches on boards, not ports or connectors.
+- DMA (×1): not an answer: DMA is a data transfer mechanism, not a physical port or connector.
+- DOTW (×1): not an answer: DOTW is not a computer port or connector.
+- DVD (×1): not an answer: DVD is an optical disc format, not a port or connector.
+- DVI Mini-DVI (×1): the model's name 'Mini-DVI' is already in the bank: Mini-DVI is a real, smaller Apple-era variant of the DVI video connector.
+- DVI connectors (×1): the model's name 'DVI' is already in the bank: DVI is a named, widely known video connector standard.
+- DVI port (×1): the model's name 'DVI' is already in the bank: DVI is a named, widely known video port.
+- DVI-A (×1): **to the Inbox** as DVI-A (leak): DVI-A is a real DVI variant carrying only analog signals on its connector.
+- Data storage (×1): not an answer: A general category of storage, not a port or connector.
+- Data storage HDD (×1): not an answer: A storage device type, not a port or connector.
+- Decompilation (×1): not an answer: A software process, not a port or connector.
+- Dell (×1): not an answer: A company name, not a port or connector.
+- Dell Streak (×1): not an answer: A mobile device, not a port or connector.
+- Digital (×1): not an answer: Too vague to name a specific port or connector.
+- Digital Flat Panel (×1): not an answer: A general interface concept rather than a specific named connector; unsure.
+- Digital and analog (×1): not an answer: A general description, not a named port or connector.
+- Digital audio (×1): not an answer: A general category of signal, not a named port or connector.
+- Digital display connectors (×1): not an answer: A generic category, not a named connector.
+- DiiVA (×1): **to the Inbox** as DiiVA (heisenbug): DiiVA was a real short-lived video and audio connector standard.
+- Disk pack (×1): not an answer: A storage medium, not a port or connector.
+- Display Data Channel (×1): not an answer: A signalling protocol carried over connector pins, not a port itself.
+- DisplayPort cable (×1): the model's name 'DisplayPort' is already in the bank: DisplayPort is a named video connector; the cable is the same interface.
+- DisplayPort connectors (×1): the model's name 'DisplayPort' is already in the bank: DisplayPort is a named, widely known video connector.
+- DisplayPort mDP (×1): the model's name 'Mini DisplayPort' is already in the bank: Mini DisplayPort (mDP) is a real, smaller DisplayPort connector.
+- District Council 37 (×1): not an answer: A labour union, not a port or connector.
+- Dolby AC-3 (×1): not an answer: An audio codec, not a port or connector.
+- Downloads (×1): not an answer: A folder or activity, not a port or connector.
+- Dreamcast (×1): not an answer: A video game console, not a port or connector.
+- EGA (×1): not an answer: A display standard; its DE-9 connector is the port, but EGA itself is not one.
+- EIA (×1): **to the Inbox** as EIA-232 (npe): EIA-232 (formerly RS-232) is a serial port standard using the DE-9 or DB-25 connector.
+- Electrical connector (×1): not an answer: A generic category, not a specific named port or connector.
+- Enterprise and Data Center Standard Form Factor (×1): not an answer: A server drive form factor for SSDs, not a physical port or connector.
+- Ethernet (×1): **to the Inbox** as Ethernet (off-by-one): The RJ-45 jack is the familiar Ethernet port found on nearly every computer.
+- Ethernet cables (×1): not an answer: Cables are not ports or connectors themselves.
+- Euroblock (×1): **to the Inbox** as Euroblock (leak): Euroblock is a pluggable screw-terminal connector used in industrial electronics.
+- European (×1): not an answer: Not a named port or connector.
+- Expansion card (×1): not an answer: An internal add-in board, which the prompt excludes as an internal bus slot.
+- Explainers (×1): not an answer: Not a computer port or connector.
+- F-type (×1): the model's name 'F-type connector' is already in the bank: The F-type coaxial connector is widely used for cable TV and satellite antenna plugs.
+- FM Towns (×1): not an answer: A Fujitsu computer model, not a port or connector.
+- FME (×1): **to the Inbox** as FME (race): FME is a miniature snap-on RF coaxial connector used in some GPS and antenna applications.
+- Facebook (×1): not an answer: A social media company, not a port or connector.
+- Fairchild Channel F System II (×1): not an answer: A video game console, not a port or connector.
+- Family Computer (×1): not an answer: A Nintendo console (Famicom), not a port or connector.
+- Fax modem (×1): not an answer: A device type, not a port or connector.
+- Features (×1): not an answer: Not a computer port or connector.
+- Female Micro-DVI port (×1): not an answer: Micro-DVI is a real connector, but this is a descriptive phrase rather than a named port; treated as unsure.
+- Female port (×1): not an answer: A generic gender description, not a named port or connector.
+- Flash memory (×1): not an answer: A storage technology, not a port or connector.
+- Flash memory Memory card (×1): not an answer: A storage medium, not a port or connector.
+- Floppy disk (×1): not an answer: A storage medium, not a port or connector.
+- Future PLC (×1): not an answer: A publishing company, not a port or connector.
+- G92 (×1): not an answer: A GPU codename, not a port or connector.
+- GPMI (×1): **to the Inbox** as GPMI (race): GPMI (General Purpose Media Interface) is a parallel NAND flash interface, though it is an internal chip interface rather than an external port.
+- GPU (×1): not an answer: A processor type, not a port or connector.
+- GR (×1): not an answer: Ambiguous; the only real GR connectors are lab-instrument coaxials, not computer ports.
+- GR connector (×1): not an answer: Refers to General Radio GR-874 instrument connectors, not computer ports.
+- Game controller (×1): not an answer: A device category, not a named port or connector.
+- GeekPort (×1): not an answer: Not a recognised named computer port or connector.
+- General Radio 874 connectors (×1): not an answer: Test-instrument coaxial connectors, not computer ports or connectors.
+- General-purpose (×1): not an answer: Generic wording with no named connector.
+- Genlock (×1): not an answer: A video sync technique, not a connector.
+- Gigabit Video Interface (×1): **to the Inbox** as Gigabit Video Interface (race): A named digital video interface standard with its own connector, though rarely recalled.
+- Graphics (×1): not an answer: Generic term, not a named port.
+- Graphics card (×1): not an answer: An expansion board, not a port.
+- Graphics card GPU (×1): not an answer: A processor on an expansion board, not a port.
+- Graphics tablet (×1): not an answer: An input device, not a port or connector.
+- Green (×1): not an answer: A colour, not a port or connector.
+- HDBaseT (×1): **to the Inbox** as HDBaseT (race): A named wired AV interface standard carried over RJ-45 connectors.
+- HDBaseT connectors (×1): the model's name 'HDBaseT' is **in the Inbox only: still rejected in play**: Refers to the HDBaseT standard, which uses RJ-45 connectors.
+- HDCP (×1): not an answer: A content-protection protocol, not a connector.
+- HDD (×1): not an answer: A storage drive, not a port or connector.
+- HDI-45 (×1): **to the Inbox** as HDI-45 (heisenbug): A named 45-pin high-density connector used in some networking and telecom equipment.
+- HDMI connectors (×1): the model's name 'HDMI' is already in the bank: The most common video port on modern computers and TVs.
+- HGC (×1): not an answer: A graphics card standard, not a port.
+- HP (×1): not an answer: A company name, not a port or connector.
+- Hardware (×1): not an answer: Generic term, not a named port.
+- Hercules (×1): not an answer: A graphics card maker and card line, not a port.
+- High definition (×1): not an answer: A display resolution term, not a port.
+- High-bandwidth Digital Content Protection (×1): not an answer: HDCP is a content-protection scheme that runs over HDMI/DVI ports, not a port or connector itself.
+- Hirose W.FL (×1): **to the Inbox** as Hirose W.FL (race): A real, named micro-coaxial RF board-mount connector series made by Hirose.
+- History of computing hardware (×1): not an answer: A topic, not a port or connector.
+- Hz (×1): not an answer: A unit of frequency, not a port.
+- I/O plate (×1): not an answer: The rear panel or shield that holds ports, not a port or connector itself.
+- IBM (×1): not an answer: A company, not a port or connector.
+- IBM PC compatibles (×1): not an answer: A class of computers, not a port.
+- IBM compatible (×1): not an answer: A class of computers, not a port.
+- IDC (×1): **to the Inbox** as IDC (leak): Insulation displacement connector, a named ribbon-cable connector type used on boards and headers.
+- IP67 (×1): not an answer: An ingress protection rating, not a port or connector.
+- IPX (×1): not an answer: A network protocol, not a port or connector.
+- ISDN (×1): not an answer: A telecom network standard, not a physical port or connector.
+- Image (×1): not an answer: Too generic to name a port or connector.
+- Image scanner (×1): not an answer: A device, not a port or connector.
+- Ingram Micro (×1): not an answer: A distributor company, not a port or connector.
+- Input devices (×1): not an answer: A category of devices, not a port.
+- Insulation displacement (×1): not an answer: A termination method, not a named connector.
+- Intel (×1): not an answer: A company, not a port or connector.
+- Interface Ports I/O form PC (×1): not an answer: A vague phrase, not a named port or connector.
+- Intergraph (×1): not an answer: A company, not a port or connector.
+- International Laser Display Association (×1): not an answer: An industry association, not a port or connector.
+- JSTOR (×1): not an answer: A digital library, not a port or connector.
+- JVC (×1): not an answer: A company, not a port or connector.
+- Japan (×1): not an answer: A country, not a port or connector.
+- Jensen Huang (×1): not an answer: A person, not a port or connector.
+- KVM Splitter (×1): not an answer: A KVM splitter is a device that shares peripherals, not a port or connector type.
+- KVM switch (×1): not an answer: A KVM switch is a peripheral-sharing device, not a port or connector.
+- Keyboard (×1): not an answer: A keyboard is an input device, not a port or connector.
+- Kick harness (×1): not an answer: Not a recognised computer port or connector.
+- LFH (×1): **to the Inbox** as LFH (heisenbug): LFH (Low Force Helix) is a real 60-pin connector family used in computing equipment.
+- LVDS (×1): not an answer: LVDS is a low-voltage signalling standard, not a physical port or connector.
+- LapLink cable (×1): not an answer: A LapLink cable is a branded transfer cable product, not a named port or connector standard.
+- LaserDisc (×1): not an answer: LaserDisc is a storage medium, not a port or connector.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia boilerplate text, not a connector.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia boilerplate text, not a connector.
+- Legends of Tech (×1): not an answer: Not a computer port or connector.
+- Lenovo (×1): not an answer: Lenovo is a company, not a port or connector.
+- Light pen (×1): not an answer: A light pen is an input device, not a port or connector.
+- List of computer video standards and connectors pinouts (×1): not an answer: This is an article title, not a connector.
+- List of pioneers in computer science (×1): not an answer: This is an article title, not a connector.
+- List of video connectors (×1): not an answer: This is an article title, not a connector.
+- Load comments… (×1): not an answer: This is website interface text, not a connector.
+- Login now (×1): not an answer: This is website interface text, not a connector.
+- M.2 (×1): not an answer: M.2 is an internal expansion slot, which the prompt excludes.
+- MDA (×1): not an answer: MDA is a video display standard and adapter card, not a port or connector.
+- MHF (×1): **to the Inbox** as MHF (race): MHF is a real miniature RF connector used on computer boards and antenna leads.
+- MHV (×1): not an answer: MHV is a high-voltage test connector, not specifically a computer port.
+- MIDI (×1): **to the Inbox** as MIDI (leak): MIDI is a real 5-pin DIN interface found on computer sound hardware.
+- MMCX (×1): **to the Inbox** as MMCX (heisenbug): MMCX is a real miniature RF connector used in computer wireless antennas.
+- MOSFET (×1): not an answer: A MOSFET is a transistor, not a port or connector.
+- MOSFET Power MOSFET (×1): not an answer: A transistor, not a port or connector.
+- MPU-401 (×1): not an answer: A MIDI interface card for an internal bus slot, which the prompt excludes.
+- MSX (×1): not an answer: A home computer standard, not a port.
+- Mac Mini (×1): not an answer: A computer, not a port.
+- Mac-II (×1): not an answer: A computer, not a port.
+- Mac-II / Quadra DA15F (×1): the model's name 'DA-15' is **in the Inbox only: still rejected in play**: The female DA-15 connector used on Macintosh II and Quadra machines.
+- MacBook Air (×1): not an answer: A computer, not a port.
+- Machine vision (×1): not an answer: A field of computing, not a port.
+- Macintosh (×1): not an answer: A computer line, not a port.
+- Macintosh 512K (×1): not an answer: A computer, not a port.
+- Macintosh Centris (×1): not an answer: A computer, not a port.
+- Macintosh IIci (×1): not an answer: A computer, not a port.
+- Malachi Brooks (×1): not an answer: A person's name, not a port.
+- Male Mini DisplayPort plug (×1): the model's name 'Mini DisplayPort' is already in the bank: The Mini DisplayPort connector, whose male plug is the same connector.
+- Master System (×1): not an answer: A games console, not a port.
+- Medium Attachment Unit (×1): not an answer: An external Ethernet transceiver device, not the port or plug itself.
+- Medium Attachment Units (×1): not an answer: An external Ethernet transceiver device, not the port or plug itself.
+- Mega Drive (×1): not an answer: A games console, not a port.
+- Mega Drive/Genesis (×1): not an answer: A games console, not a port.
+- Megapixel Display (×1): not an answer: A display type, not a port.
+- Memory (×1): not an answer: A general concept, not a port.
+- Memory RAM (×1): not an answer: A memory type, not a port.
+- Memory card (×1): not an answer: A removable storage medium, not a port or connector.
+- Microdot (×1): not an answer: A microphotography term, not a port.
+- Microphone (×1): not an answer: A transducer device, not a port or connector.
+- Microprocessor (×1): not an answer: A CPU chip, not a port or connector.
+- Minecraft (×1): not an answer: A video game, not a port or connector.
+- Mini-UHF (×1): not an answer: Unsure whether this is a recognised computer port or connector.
+- Minijack (×1): **to the Inbox** as Mini-jack (npe): The 3.5 mm mini-jack audio connector, common on computers.
+- Monitor (×1): not an answer: A display device, not a port.
+- Monitor Ports (×1): not an answer: A generic category, not a single named port.
+- Monitor Screen (×1): not an answer: A display surface, not a port or connector.
+- Monitors (×1): not an answer: Display devices, not a port or connector.
+- Most Popular (×1): not an answer: A website heading, not a port or connector.
+- Motherboard (×1): not an answer: The main circuit board, not a port.
+- Motorola (×1): not an answer: A company name, not a port or connector.
+- Mouse (×1): not an answer: An input device, not a port.
+- Mouse Optical (×1): not an answer: A device type, not a port or connector.
+- Multimedia extension connector (×1): not an answer: Not a recognised named connector.
+- Musa (×1): not an answer: A plant genus, not a port or connector.
+- Must Reads (×1): not an answer: A website heading, not a port or connector.
+- NEC (×1): not an answer: A company name, not a port or connector.
+- NGFF (×1): not an answer: An internal M.2 card form factor, which falls under the excluded internal slots.
+- NTSC (×1): not an answer: A TV colour standard, not a port or connector.
+- NVM Express (×1): not an answer: A storage protocol specification, not a physical port.
+- NVMe (×1): not an answer: A storage protocol specification, not a physical port.
+- Name (×1): not an answer: Not a port or connector.
+- Network interface controller (×1): not an answer: A card or chip, not a port, and the port itself is not named here.
+- New Forum Posts (×1): not an answer: A website heading, not a port or connector.
+- News Archive (×1): not an answer: A website heading, not a port or connector.
+- Nick Evanson (×1): not an answer: A person's name, not a port or connector.
+- Normal density (×1): not an answer: A floppy disk recording density, not a port.
+- Obsolete (×1): not an answer: An adjective, not a named port.
+- Old or seldom used EIA GR LEMO 00 Musa (×1): not an answer: A garbled mix of phrases that does not name a single real connector.
+- OpenLDI (×1): not an answer: A flat-panel display signalling standard rather than a named physical port or plug.
+- Optical (×1): not an answer: A generic category, not a named port.
+- Optical disc (×1): not an answer: A storage medium, not a port.
+- Optical disc CD (×1): not an answer: A storage medium, not a port.
+- Optical trackpad (×1): not an answer: An input device, not a port or connector.
+- Other (×1): not an answer: A generic placeholder, not a named port.
+- Our promise (×1): not an answer: Not a computing term.
+- Output devices (×1): not an answer: A generic category of hardware, not a port.
+- Outstanding (×1): not an answer: An adjective, not a port.
+- P&D (×1): **to the Inbox** as P&D (heisenbug): Plug and Display, a rare VESA display connector from the late 1990s.
+- PAL (×1): not an answer: A TV colour encoding system, not a connector.
+- PC Buying Guide (×1): not an answer: A document, not a port.
+- PC Graphics standard overview (×1): not an answer: A document, not a port.
+- PC System Design Guide (×1): not an answer: A document, not a port.
+- PC System Design Guide connectors (×1): not an answer: A document reference, not a single named port.
+- PC System Design Guides (×1): not an answer: A set of documents, not a port.
+- PC-88 (×1): not an answer: A NEC computer line, not a port.
+- PC-98 (×1): not an answer: A NEC computer line, not a port.
+- PCB (×1): not an answer: A circuit board, not a port.
+- PCI (×1): not an answer: An internal bus slot, which the rules exclude.
+- PCI Express (×1): not an answer: An internal bus standard, which the rules exclude.
+- PDMI (×1): not an answer: Not a recognised computer port or connector name.
+- PGC (×1): not an answer: Not a recognised computer port or connector name.
+- PS/2 connector (×1): the model's name 'PS/2' is already in the bank: PS/2 is the familiar Mini-DIN keyboard and mouse connector.
+- PS3 Firmware (×1): not an answer: Software, not a port or connector.
+- PSU (×1): not an answer: A power supply unit is a component, not a port.
+- PanelLink (×1): not an answer: A signalling standard rather than a physical connector, so unsure, treated as non-member.
+- Parallel ports (×1): the model's name 'Parallel port' is already in the bank: The parallel port (LPT, DB-25) is a real, named computer interface.
+- Pastel green (×1): not an answer: A colour, not a port or connector.
+- Pastel pink (×1): not an answer: A colour, not a port or connector.
+- Pinouts by Connector (×1): not an answer: A reference website about connectors, not a connector itself.
+- PlayStation (×1): not an answer: A games console, not a port.
+- PlayStation 2 (×1): not an answer: A games console, not a port.
+- PlayStation 3 (×1): not an answer: A games console, not a port.
+- Plotter (×1): not an answer: An output device, not a port.
+- Plug-and-play (×1): not an answer: A concept, not a port or connector.
+- Pointing devices (×1): not an answer: A category of input devices, not a port.
+- Pointing stick (×1): not an answer: An input device, not a port.
+- Popular Apps (×1): not an answer: Software, not a port or connector.
+- Port (×1): not an answer: A generic word, not a named instance.
+- Port expander (×1): not an answer: A chip that adds I/O lines, not a port.
+- Ports (×1): not an answer: A generic word, not a named instance.
+- Power MOSFET (×1): not an answer: A transistor component, not a port.
+- Power Macintosh G3 (×1): not an answer: A computer, not a port.
+- Power supply (×1): not an answer: A component, not a port.
+- Power supply SMPS (×1): not an answer: A component, not a port.
+- Printer (×1): not an answer: A device, not a port or connector.
+- Printer Plotter (×1): not an answer: A device, not a port or connector.
+- Product Finder (×1): not an answer: Not a computer port or connector.
+- Proprietary (×1): not an answer: An adjective, not a port or connector.
+- QLS (×1): not an answer: Not a recognized port or connector.
+- QMA/QN (×1): not an answer: Not a recognized port or connector.
+- Quadra (×1): not an answer: An Apple computer line, not a port or connector.
+- R-BUS (×1): not an answer: Not a recognized external port or connector; unsure.
+- RAM (×1): not an answer: Memory, not a port or connector.
+- RCA connectors (×1): the model's name 'RCA connector' is already in the bank: The RCA (phono) plug is a well-known audio/video connector.
+- RCA jacks (×1): the model's name 'RCA jack' is already in the bank: The RCA jack is the socket form of the RCA phono connector.
+- RF connectors (×1): **to the Inbox** as RF connector (leak): RF connectors are a named class of physical connectors (e.g. BNC, F-type, SMA).
+- RF modulators (×1): not an answer: A device, not a port or connector.
+- RG-59 (×1): not an answer: A coaxial cable type, not a connector.
+- RG-6 (×1): not an answer: A coaxial cable type, not a connector.
+- RG58 (×1): not an answer: A coaxial cable type, not a connector.
+- RG59 (×1): not an answer: A coaxial cable type, not a connector.
+- RG6 (×1): not an answer: A coaxial cable type, not a connector.
+- RG62 (×1): not an answer: A coaxial cable type, not a connector.
+- RGB (×1): not an answer: A video signal format, not a port or connector.
+- RGBHV (×1): not an answer: A video signal format, not a port or connector.
+- RGBI (×1): not an answer: A video signal format, not a port or connector.
+- RGBS (×1): not an answer: A video signal format, not a port or connector.
+- RGsB (×1): not an answer: A video signal format, not a port or connector.
+- ROM cartridge (×1): not an answer: Removable media, not a port or connector.
+- RP-SMA (×1): **to the Inbox** as RP-SMA (leak): Reverse-polarity SMA is a real RF connector common on Wi-Fi cards and antennas.
+- RP-TNC (×1): **to the Inbox** as RP-TNC (race): Reverse-polarity TNC is a real RF connector used on some wireless equipment and antennas.
+- RS-232 (×1): **to the Inbox** as RS-232 (npe): RS-232 is the classic serial port, usually implemented with DE-9 or DB-25 connectors.
+- RS-422 (×1): **to the Inbox** as RS-422 (race): RS-422 is a serial interface that older Macs exposed on their mini-DIN-8 printer and modem ports.
+- RSS (×1): not an answer: RSS is a web feed format, not a port or connector.
+- RV670 (×1): not an answer: RV670 is an AMD GPU chip, not a port or connector.
+- Rackmount KVM (×1): not an answer: A rackmount KVM is a console switch device, not a port or connector.
+- Radio frequency (×1): not an answer: Radio frequency is a physical quantity, not a named port or connector.
+- Radio spectrum (×1): not an answer: Radio spectrum is a range of frequencies, not a port or connector.
+- Raspberry Pi (×1): not an answer: Raspberry Pi is a single-board computer, not a port or connector.
+- Refreshable braille display (×1): not an answer: A refreshable braille display is an assistive peripheral device, not a port or connector.
+- Related (×1): not an answer: This is not a recognised port or connector name.
+- Removable data storage (×1): not an answer: This is a generic category of storage media, not a port or connector.
+- Roland (×1): not an answer: Roland is a music-equipment company, not a port or connector.
+- S-VHS (×1): not an answer: S-VHS is a videotape format, not a port or connector.
+- S-Video connectors (×1): the model's name 'S-Video' is already in the bank: S-Video is a common analog video connector found on many computers and TVs.
+- S/PDIF (×1): **to the Inbox** as S/PDIF (npe): S/PDIF is a digital audio interface carried over coaxial RCA or optical TOSLINK connectors.
+- S/PDIF connectors (×1): the model's name 'S/PDIF' is **in the Inbox only: still rejected in play**: S/PDIF is a digital audio interface carried over coaxial RCA or optical TOSLINK connectors.
+- SCSI (×1): **to the Inbox** as SCSI (npe): SCSI is a parallel interface that uses dedicated external ports such as DB-25 and HD-50.
+- SCSI cables (×1): not an answer: SCSI cables are cables rather than a port or connector.
+- SCSI ports (×1): the model's name 'SCSI' is **in the Inbox only: still rejected in play**: SCSI ports are the external connectors for the SCSI interface, such as DB-25 and HD-50.
+- SD cards (×1): not an answer: SD cards are removable storage media, not a port or connector.
+- SECAM (×1): not an answer: SECAM is a colour television encoding standard, not a port or connector.
+- SG-1000 (×1): not an answer: SG-1000 is a Sega video game console, not a port or connector.
+- SHV (×1): **to the Inbox** as SHV (heisenbug): SHV (Safe High Voltage) is a real shielded connector used in laboratory and test equipment.
+- SMA (×1): **to the Inbox** as SMA (leak): SubMiniature version A is a real coaxial RF physical connector.
+- SMB (×1): **to the Inbox** as SMB (race): SubMiniature version B is a real coaxial RF connector, though SMB is better known as a file-sharing protocol.
+- SMC (×1): **to the Inbox** as SMC (heisenbug): SubMiniature version C is a real miniature coaxial RF connector.
+- SMPS (×1): not an answer: Switched-mode power supply is a power circuit type, not a port or connector.
+- SO-DIMM (×1): not an answer: Small-outline DIMM is an internal memory module form factor, not an external port.
+- SSD (×1): not an answer: Solid-state drive is a storage device, not a connector.
+- SSHD (×1): not an answer: Solid-state hybrid drive is a storage device, not a connector.
+- SVGA (×1): not an answer: SVGA is a display resolution standard; its connector is the VGA port, not SVGA itself.
+- Saturn (×1): not an answer: Sega Saturn is a video game console, not a port or connector.
+- Screen (×1): not an answer: A display panel is an output device, not a port or connector.
+- Serial digital interface (×1): **to the Inbox** as SDI (race): Serial Digital Interface is a real broadcast video standard using BNC connectors.
+- Serial ports (×1): not an answer: Serial port is a generic category rather than a specific named connector.
+- Shown on a hard-drive dock (×1): not an answer: A descriptive phrase rather than a named port or connector.
+- Signal standard name (×1): not an answer: A placeholder phrase, not a named port or connector.
+- Silicon Graphics (×1): not an answer: Silicon Graphics is a computer company, not a port or connector.
+- Single-link DVI-D male plug. Dual-link DVI-D male plug (×1): the model's name 'DVI-D' is already in the bank: DVI-D is a real digital video connector, available in single-link and dual-link male plug forms.
+- SnapN (×1): not an answer: Not a recognized port, connector, or interface.
+- Softcam (×1): not an answer: Softcam is a software smart-card emulator, not a port or connector.
+- Software (×1): not an answer: Software is not a physical port or connector.
+- Sony (×1): not an answer: Sony is a company, not a port or connector.
+- Sound Blaster (×1): not an answer: Sound Blaster is a sound card product line that uses an internal bus slot, not a port.
+- Sound card (×1): not an answer: A sound card is an internal expansion card, not a port or connector.
+- Sound card Sound chip (×1): not an answer: Sound card and sound chip are internal components, not ports or connectors.
+- Sound chip (×1): not an answer: A sound chip is an internal component, not a port or connector.
+- SpaceWire networks (×1): **to the Inbox** as SpaceWire (heisenbug): SpaceWire is a real spacecraft data-link standard that uses physical 9-pin micro-D style connectors.
+- Speaker spring terminal (×1): not an answer: A generic description of a speaker terminal, not a named port or connector.
+- Speakers (×1): not an answer: Output devices, not ports or connectors.
+- Standard and device-specific video interfaces pinouts (×1): not an answer: A general topic about pinouts, not a named connector.
+- SubD (×1): the model's name 'D-subminiature' is already in the bank: D-subminiature is the connector family behind DE-9 and DB-25, and SubD is its common shorthand.
+- Sun (×1): not an answer: Refers to a company, not a port or connector.
+- Sun Microsystems (×1): not an answer: A company, not a port or connector.
+- Sun-3 (×1): not an answer: A computer workstation line, not a port or connector.
+- Super NES (×1): not an answer: A console; its controller port is not a named standard connector.
+- TASCAM (×1): not an answer: A brand name, not a port or connector.
+- TDIF (×1): **to the Inbox** as TDIF (race): TDIF (TASCAM Digital Interface Format) is a 25-pin D-sub digital audio connector.
+- TNC (×1): **to the Inbox** as TNC (leak): TNC (Threaded Neill–Concelman) is a threaded RF coaxial connector.
+- TR4 socket (×1): not an answer: Not a connector I can confidently identify as a named instance.
+- TRRS connector (×1): **to the Inbox** as TRRS connector (npe): TRRS (tip-ring-ring-sleeve) is the 3.5 mm four-conductor headset jack.
+- TRS (×1): **to the Inbox** as TRS connector (npe): TRS (tip-ring-sleeve) is the standard 3.5 mm and 1/4 inch audio jack.
+- TRS connector (×1): already added to the Inbox earlier in this run: TRS (tip-ring-sleeve) is the standard 3.5 mm and 1/4 inch audio jack.
+- TRS phone connectors (×1): **to the Inbox** as TRS phone connector (npe): Refers to the TRS (tip-ring-sleeve) phone jack family.
+- TV Aerial Plug (×1): the model's name 'Belling-Lee' is **in the Inbox only: still rejected in play**: The Belling-Lee (IEC 169-2) coaxial plug is the standard UK TV aerial connector.
+- TV aerial plug (×1): the model's name 'Belling-Lee' is **in the Inbox only: still rejected in play**: The Belling-Lee (IEC 169-2) coaxial plug is the standard UK TV aerial connector.
+- TVicHW32 (×1): not an answer: A software driver/library name, not a port or connector.
+- Tech Culture (×1): not an answer: A topic, not a port or connector.
+- Tech News (×1): not an answer: A topic, not a port or connector.
+- Telephone plug (×1): not an answer: A generic description; no specific named connector is clearly meant.
+- Teletype Model 33 (×1): not an answer: A teleprinter terminal, not a port or connector.
+- Television antenna (×1): not an answer: A generic device, not a named port or connector.
+- Terms of Use (×1): not an answer: Legal text, not a port or connector.
+- The Best (×1): not an answer: Not a port or connector; it reads as a fragment of a list title.
+- The Best CPUs (×1): not an answer: A processor list heading, not a port or connector.
+- The Best GPUs (×1): not an answer: A graphics card list heading, not a port or connector.
+- The Best Phones (×1): not an answer: A phone list heading, not a port or connector.
+- This list may not reflect recent changes (×1): not an answer: A page disclaimer, not a port or connector.
+- Threaded Neill-Concelman connector (×1): the model's name 'TNC connector' is already in the bank: A real threaded coaxial RF connector, the threaded version of BNC.
+- Thunderbolt 3 and later (×1): the model's name 'Thunderbolt' is already in the bank: A real interface that uses the USB-C connector from Thunderbolt 3 onward.
+- Token Ring (×1): not an answer: A LAN protocol, not a physical port or connector.
+- Touchpad (×1): not an answer: An input device, not a port or connector.
+- Touchscreen (×1): not an answer: A display input technology, not a port or connector.
+- Trackball (×1): not an answer: A pointing device, not a port or connector.
+- Trending (×1): not an answer: A web page label, not a port or connector.
+- Trending AI (×1): not an answer: A web page label, not a port or connector.
+- Triax (×1): **to the Inbox** as Triax (race): A real triaxial coaxial connector used in broadcast and test equipment.
+- Triaxial (×1): **to the Inbox** as Triaxial (race): A real triaxial coaxial connector, the same as Triax.
+- Twin BNC (×1): **to the Inbox** as Twin BNC (race): A real connector pairing two BNC connectors in one housing.
+- Twin-lead (×1): not an answer: A parallel antenna wire type, not a computer port or connector.
+- Twinax (×1): **to the Inbox** as Twinax (race): A real twinaxial connector, used for IBM 5250 terminals and some high-speed links.
+- UDI (×1): not an answer: Too ambiguous to confirm as a named computer port or connector.
+- UHF (×1): the model's name 'UHF connector' is already in the bank: A real RF coaxial connector, the PL-259 and SO-239 pair.
+- UHF / Mini-UHF (×1): **to the Inbox** as Mini-UHF (race): A real smaller variant of the UHF RF coaxial connector.
+- USB Cables (×1): not an answer: Refers to cables rather than a single named port or connector.
+- USB On-The-Go (×1): **to the Inbox** as USB On-The-Go (leak): A real USB specification for devices with host-capable ports, commonly shortened to USB OTG.
+- USB Ports (×1): the model's name 'USB' is already in the bank: Refers to the real USB port type, though phrased as a generic plural.
+- USB flash drive (×1): not an answer: A storage device, not a port or connector.
+- USB revisions (×1): not an answer: Refers to a set of USB standard versions, not one named port or connector.
+- Unified Display Interface (×1): **to the Inbox** as Unified Display Interface (heisenbug): UDI was a real digital display connector standard, though it saw little adoption.
+- Unified Thread Standard (×1): not an answer: Thread is a wireless mesh networking standard, which the prompt excludes.
+- VCR (×1): not an answer: A video recorder device, not a port or connector.
+- VESA Plug and Display (×1): not an answer: A VESA display-identification standard, not a physical connector.
+- VGA Mini-VGA (×1): not an answer: A mashed-together pair of terms rather than one clearly named connector.
+- VGA connectors (×1): the model's name 'VGA' is already in the bank: VGA is a famous 15-pin analogue video connector.
+- VGA port (×1): the model's name 'VGA' is already in the bank: VGA is a famous 15-pin analogue video port.
+- VIC-20 (×1): not an answer: A home computer, not a port.
+- VIVO (×1): **to the Inbox** as VIVO (heisenbug): VIVO is the video-in/video-out connector found on some graphics cards and capture devices.
+- VRM (×1): not an answer: A voltage regulator module, an internal power component rather than a port.
+- Video (×1): not an answer: Too generic to name a specific port or connector.
+- Video and audio (×1): not an answer: A generic description, not a named connector.
+- Video only (×1): not an answer: A generic description, not a named connector.
+- Video-in video-out (×1): the model's name 'VIVO' is **in the Inbox only: still rejected in play**: Video-in video-out is the descriptive name for the VIVO connector.
+- Visual charts (×1): not an answer: Refers to data visualisations, not hardware.
+- Walkman (×1): not an answer: A Sony portable audio player, not a port.
+- Webcam (×1): not an answer: A camera device, not a port or connector.
+- Webcam Softcam (×1): not an answer: Software and a camera, not a port or connector.
+- Wikipedia (×1): not an answer: An online encyclopedia, not hardware.
+- Wire wrap (×1): not an answer: A wiring technique, not a port or connector.
+- X68000 (×1): not an answer: A Sharp home computer, not a port.
+- XGA (×1): not an answer: A display resolution standard, not a connector.
+- YUV (×1): not an answer: A colour encoding scheme, not a physical connector.
+- ZX Interface 2 (×1): not an answer: A Sinclair add-on peripheral, not a standard port or connector.
+- ZX Spectrum (×1): not an answer: A computer, not a port or connector.
+- baluns (×1): not an answer: A balun is a transformer device, not a port or connector.
+- cable (×1): not an answer: Generic term, not a named port or connector.
+- citation needed (×1): not an answer: A joke, not a connector.
+- computer mouse (×1): not an answer: An input device, not a port or connector.
+- current ratings (×1): not an answer: Not a port or connector.
+- digital video (×1): not an answer: Generic term, not a named connector.
+- discuss (×1): not an answer: Not a port or connector.
+- dubious (×1): not an answer: Not a port or connector.
+- female RP-SMA (×1): the model's name 'RP-SMA' is **in the Inbox only: still rejected in play**: Reverse-polarity SMA is a real RF connector; the gender is just a variant of it.
+- floppy disk (×1): not an answer: A storage medium, not a port or connector.
+- game controller (×1): not an answer: An input device, not a port or connector.
+- game ports (×1): the model's name 'Game port' is already in the bank: The DE-9 joystick/MIDI game port is a real physical port.
+- graphics tablet (×1): not an answer: An input device, not a port or connector.
+- home computers (×1): not an answer: A category of computers, not a port.
+- iPhone 5 (×1): not an answer: A phone; its Lightning port is the connector, not the phone.
+- kΩ (×1): not an answer: A unit of resistance, not a connector.
+- laptop (×1): not an answer: A computer, not a port or connector.
+- laptops (×1): not an answer: A computer, not a port or connector.
+- laser printer (×1): not an answer: An output device, not a port or connector.
+- light pen (×1): not an answer: An input device, not a port or connector.
+- linear encoders (×1): not an answer: A sensor type, not a port or connector.
+- miniature DIN (×1): the model's name 'Mini-DIN' is already in the bank: Mini-DIN is a real connector family, used for PS/2 and S-Video.
+- patch panels (×1): not an answer: A panel of ports, not a single named port or connector.
+- phone jacks (×1): the model's name 'RJ-11' is already in the bank: The phone jack is the RJ-11 connector, a real named connector.
+- plug and play (×1): not an answer: Plug and Play is a hardware configuration standard, not a physical port or connector.
+- px (×1): not an answer: PX is a pixel unit or a CSS unit, not a computer port or connector.
+- ribbon cable (×1): not an answer: A ribbon cable is a generic cable type, not a named port or connector.
+- screened cables (×1): not an answer: Screened cables is a generic description of shielded cabling, not a named connector.
+- serial console (×1): not an answer: A serial console is a management use of a serial interface, not a specific named port or connector.
+- sound card (×1): not an answer: A sound card is an expansion card, not a port or connector.
+- stereo (×1): not an answer: Stereo describes audio channels, not a named port or connector.
+- superMHL (×1): **to the Inbox** as SuperMHL (heisenbug): SuperMHL is a real MHL-consortium video connector standard (2015) using a USB-C-style plug, though very obscure.
+- surface mount (×1): not an answer: Surface mount is a component assembly technique, not a port or connector.
+- the original (×1): not an answer: This is not the name of any computer port or connector.
+- voltage (×1): not an answer: Voltage is an electrical quantity, not a port or connector.

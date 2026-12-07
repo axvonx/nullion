@@ -1,0 +1,208 @@
+# Missed-guess triage: texture-compression-format.md (2026-12-06)
+
+## texture-compression-format · Name a texture compression format
+
+- $k=L_W (×1): not an answer: Not a texture compression format or any recognizable named thing.
+- 3D computer graphics (×1): not an answer: A broad field, not a texture compression format.
+- AB (×1): not an answer: No texture compression format is named AB.
+- ABR (×1): not an answer: Adaptive bitrate is a streaming concept, not a texture format.
+- ACELP (×1): not an answer: A speech codec, not a texture format.
+- ACES (×1): not an answer: A color management system, not a texture compression format.
+- ADPCM (×1): not an answer: An audio coding method, not a texture format.
+- AL0 (×1): not an answer: Not a recognized texture compression format.
+- Adaptive scalable texture compression § Universal ASTC (×1): the model's name 'ASTC' is already in the bank: Adaptive Scalable Texture Compression is a block-based GPU texture format standardized by Khronos.
+- Animation computer (×1): not an answer: Not a texture compression format.
+- Asymmetric numeral systems (×1): not an answer: An entropy coding method, not a texture format.
+- BC/DXT (×1): **to the Inbox** as BC/DXT (npe): The BC (Block Compression) family, also called DXT/S3TC, is a standard GPU texture format set.
+- BC1-5 (×1): **to the Inbox** as BC1-5 (leak): BC1 through BC5 are named block compression formats used by GPUs.
+- BL0 (×1): not an answer: Not a recognized texture compression format.
+- BLACK (×1): not an answer: Not a texture compression format.
+- BT.1700 (×1): not an answer: An ITU broadcast recommendation, not a texture format.
+- BT.1886 (×1): not an answer: A display transfer function standard, not a texture format.
+- BT.2020 (×1): not an answer: A color gamut standard, not a texture format.
+- BT.2043 (×1): not an answer: An ITU broadcast recommendation, not a texture format.
+- BT.2100 (×1): not an answer: An HDR video standard, not a texture format.
+- BT.601 (×1): not an answer: A video color standard, not a texture format.
+- BT.709 (×1): not an answer: A video color standard, not a texture format.
+- BWT (×1): not an answer: The Burrows-Wheeler transform is a data transform, not a texture format.
+- Basic (×1): not an answer: A programming language, not a texture format.
+- Bit (×1): not an answer: A unit of information, not a texture format.
+- Black (×1): not an answer: A colour, not a texture compression format.
+- Block Truncation Coding (×1): not an answer: A general image coding method that no GPU or game engine uses as a texture format.
+- Byte (×1): not an answer: A unit of data, not a compression format.
+- Byte-pair encoding (×1): not an answer: A text and token compression algorithm, not a texture format.
+- CB (×1): not an answer: Not a recognised texture compression format.
+- CBR (×1): not an answer: Constant bitrate, a encoding mode rather than a texture format.
+- CELP (×1): not an answer: A speech codec family, not a texture format.
+- CEM (×1): not an answer: Not a texture format; it is only an internal colour-endpoint mode within ETC.
+- CM (×1): not an answer: Not a recognised texture compression format.
+- CSEL (×1): not an answer: Not a recognised texture compression format.
+- CTW (×1): not an answer: Context Tree Weighting, a data compression method, not a texture format.
+- Chroma subsampling (×1): not an answer: A colour-sampling technique in video and image coding, not a texture format.
+- Coding tree unit (×1): not an answer: A block structure in HEVC video coding, not a texture format.
+- Color Cell Compression (×1): not an answer: An early image compression method that no GPU or game engine uses as a texture format.
+- Compressed data structures (×1): not an answer: A general topic in data structures, not a texture format.
+- Compressed data structures Compressed suffix array (×1): not an answer: A data structure from string indexing, not a texture format.
+- Compressed suffix array (×1): not an answer: A string indexing data structure, not a texture format.
+- Compression artifact (×1): not an answer: A visual defect caused by compression, not a format.
+- Compression ratio (×1): not an answer: A metric, not a format.
+- Computer-aided design (×1): not an answer: A field of software use, not a texture format.
+- Computer-generated imagery (×1): not an answer: A general term for rendered imagery, not a format.
+- Coords (×1): not an answer: Short for coordinates, not a texture format.
+- Crowd simulation (×1): not an answer: A simulation technique, not a texture format.
+- DCT (×1): not an answer: Discrete cosine transform, a signal transform used in JPEG, not a GPU texture format.
+- DM (×1): not an answer: Not a recognised texture compression format.
+- DMC (×1): not an answer: DMC is not a texture compression format.
+- DPCM (×1): not an answer: DPCM is a signal-coding technique, not a GPU or engine texture format.
+- DST (×1): not an answer: DST is the discrete sine transform, a math transform rather than a texture format.
+- DWT (×1): not an answer: DWT is the discrete wavelet transform, a technique rather than a named texture format.
+- Data compression (×1): not an answer: This is a general concept, not a named texture compression format.
+- David A. Huffman (×1): not an answer: This is a person, not a texture compression format.
+- Deblocking filter (×1): not an answer: A deblocking filter is a post-processing step in video codecs, not a texture format.
+- Delta Incremental (×1): not an answer: This is not a recognized texture compression format.
+- Discrete cosine transform (×1): not an answer: The DCT is a mathematical transform, not a named texture compression format.
+- Discrete cosine transform DCT (×1): not an answer: The DCT is a mathematical transform, not a named texture compression format.
+- Display resolution (×1): not an answer: Display resolution has nothing to do with texture compression.
+- E4M3FN (×1): not an answer: E4M3FN is an FP8 number format, not a texture compression format.
+- EOTF (×1): not an answer: EOTF is the electro-optical transfer function, a display concept, not a texture format.
+- EPB (×1): not an answer: EPB is not a texture compression format.
+- ETC1B (×1): not an answer: ETC1 is real, but 'ETC1B' is not a named format.
+- ETC1D (×1): not an answer: ETC1 is real, but 'ETC1D' is not a named format.
+- ETC1G (×1): not an answer: ETC1 is real, but 'ETC1G' is not a named format.
+- ETC1I (×1): not an answer: ETC1 is real, but 'ETC1I' is not a named format.
+- ETC1R (×1): not an answer: ETC1 is real, but 'ETC1R' is not a named format.
+- EZW (×1): not an answer: EZW is an image coding algorithm, not a GPU or engine texture format.
+- Extra (×1): not an answer: This is not a texture compression format.
+- FFT (×1): not an answer: The FFT is a transform algorithm, not a texture compression format.
+- FT (×1): not an answer: FT is not a recognized texture compression format.
+- False (×1): not an answer: This is not a texture compression format.
+- GL0 (×1): not an answer: GL0 is not a texture compression format.
+- Global illumination (×1): not an answer: A rendering technique, not a texture compression format.
+- HLG (×1): not an answer: Hybrid Log-Gamma is an HDR video transfer function, not a texture compression format.
+- Huffman Adaptive (×1): not an answer: An general-purpose entropy coding method, not a GPU texture format.
+- IB (×1): not an answer: No recognised texture compression format uses this name.
+- ISB (×1): not an answer: No recognised texture compression format uses this name.
+- ITU (×1): not an answer: The International Telecommunication Union is an standards body, not a format.
+- Image resolution (×1): not an answer: A property of images, not a compression format.
+- Information theory (×1): not an answer: A mathematical field, not a texture compression format.
+- Information theory Timeline (×1): not an answer: A historical overview of a field, not a texture compression format.
+- JFIF3 (×1): not an answer: No such format exists; JFIF is a file container for JPEG images, not a GPU texture format.
+- JPEG (×1): not an answer: A general image codec not used as a GPU block texture format.
+- KLT (×1): not an answer: The Karhunen-Loève transform is a signal processing method, not a texture format.
+- Kolmogorov complexity (×1): not an answer: A theoretical measure of information, not a texture compression format.
+- LAR (×1): not an answer: A speech-coding term (Log Area Ratio), not a texture compression format.
+- LDCT (×1): not an answer: Low-dose CT is a medical imaging technique, not a texture format.
+- LDR (×1): not an answer: Low dynamic range describes image range, not a compression format.
+- LHA/LZH (×1): not an answer: A file archiver format, not a GPU texture compression format.
+- LL0 (×1): not an answer: No recognised texture compression format uses this name.
+- LP (×1): not an answer: Linear prediction is a signal method; LP is not a texture format.
+- LPC (×1): not an answer: Linear predictive coding is an audio/speech method, not a texture format.
+- LSP (×1): not an answer: Line spectral pairs are a speech coding representation, not a texture format.
+- LZ4 (×1): not an answer: A general-purpose lossless compressor, not a GPU texture format.
+- LZ77 + Huffman + ANS Zstandard (×1): not an answer: Zstandard is a general-purpose compressor, not a texture compression format.
+- LZ77 + Huffman + context Brotli (×1): not an answer: Brotli is a general-purpose compressor, not a texture compression format.
+- LZ77 + Huffman Deflate (×1): not an answer: Deflate is a general-purpose compressor, not a texture compression format.
+- LZ77 + Range LZMA (×1): not an answer: A general-purpose compression scheme, not a GPU or engine texture format.
+- LZFSE (×1): not an answer: Apple's general-purpose data compressor, not a texture format.
+- LZJB (×1): not an answer: A general-purpose LZ-family compressor used in ZFS, not a texture format.
+- LZMA (×1): not an answer: A general-purpose compression algorithm, not a texture format.
+- LZO (×1): not an answer: A general-purpose compression library, not a texture format.
+- LZRW (×1): not an answer: A general-purpose LZ-family compression algorithm, not a texture format.
+- LZS (×1): not an answer: A general-purpose data compression algorithm, not a texture format.
+- LZSS (×1): not an answer: A general-purpose LZ77 variant, not a texture format.
+- LZSS + Huffman LHA/LZH (×1): not an answer: A general-purpose archive compression scheme, not a texture format.
+- LZW (×1): not an answer: A general-purpose compression algorithm used in GIF and TIFF, not a GPU texture format.
+- LZWL (×1): not an answer: Not a recognised texture compression format.
+- LZX (×1): not an answer: A general-purpose compression algorithm, not a texture format.
+- Lapped transform (×1): not an answer: A signal-processing technique, not a texture format.
+- MDCT (×1): not an answer: A transform used in audio codecs, not a texture format.
+- MODE (×1): not an answer: Not a texture compression format.
+- MSB (×1): not an answer: Means most significant bit, not a texture format.
+- MTF (×1): not an answer: Move-to-front transform used in data compression, not a texture format.
+- Mode (×1): not an answer: Not a texture compression format.
+- Modeling Scanning Rendering Printing (×1): not an answer: A 3D-pipeline phrase, not a texture format.
+- Motion Compensation (×1): not an answer: A video coding technique, not a texture format.
+- NS (×1): not an answer: Not a recognised texture compression format.
+- NTSC (×1): not an answer: A analogue TV colour encoding standard, not a texture format.
+- Nyquist–Shannon theorem (×1): not an answer: A sampling theorem from signal processing, not a texture format.
+- OETF (×1): not an answer: An opto-electronic transfer function used in colour pipelines, not a texture format.
+- OOTF (×1): not an answer: An opto-optical transfer function used in colour pipelines, not a texture format.
+- Op (×1): not an answer: Not a texture compression format.
+- PAQ (×1): not an answer: A general-purpose lossless data compressor family, not a texture format.
+- PAT (×1): not an answer: No known texture compression format by this name.
+- PB (×1): not an answer: Not a texture compression format.
+- PNG (×1): not an answer: A lossless image file format, not a GPU texture compression format.
+- PPM (×1): not an answer: A simple image file format, not a texture compression format.
+- PQ (×1): not an answer: A perceptual quantizer transfer function for HDR, not texture compression.
+- PSNR (×1): not an answer: An image quality metric, not a compression format.
+- Part (×1): not an answer: Not a texture compression format.
+- Plane (×1): not an answer: Not a texture compression format.
+- Psychoacoustic model (×1): not an answer: An audio perception model, not a texture format.
+- R (×1): not an answer: Not a texture compression format.
+- RB (×1): not an answer: Not a texture compression format.
+- RGB (×1): not an answer: A color model, not a compression format.
+- RL0 (×1): not an answer: Not a texture compression format.
+- RLE (×1): not an answer: A generic run-length encoding scheme, not a named texture format.
+- RLE + BWT + MTF + Huffman bzip2 (×1): not an answer: A general-purpose file compression pipeline, not a texture format.
+- Range (×1): not an answer: Not a texture compression format.
+- S-Log (×1): not an answer: A camera log gamma curve, not a compression format.
+- S-Log2 (×1): not an answer: A camera log gamma curve, not a compression format.
+- S3 Texture Compression § Data preconditioning (×1): not an answer: A section heading from the S3TC article, not a named format itself.
+- SPB (×1): not an answer: Not a texture compression format.
+- SPIHT (×1): not an answer: A wavelet image coding algorithm, not a GPU or engine texture format.
+- ST-240 (×1): not an answer: A SMPTE video standard, not a texture format.
+- ST240 (×1): not an answer: A SMPTE video standard, not a texture format.
+- Sample (×1): not an answer: A generic word for a digital audio or data sample, not a texture compression format.
+- Silence compression (×1): not an answer: A speech or audio technique that removes silent gaps, not a texture format.
+- Smallest grammar problem (×1): not an answer: A theoretical problem in string compression, not a texture format.
+- Standard test image (×1): not an answer: A generic term for benchmark images like Lena, not a compression format.
+- Texture compression (×1): not an answer: The general concept, not a named format.
+- True (×1): not an answer: A boolean value, not a texture compression format.
+- Universal Exp-Golomb (×1): not an answer: An entropy coding method for video syntax elements, not a texture format.
+- VBR (×1): not an answer: Variable bitrate, an encoding mode rather than a texture format.
+- Value (×1): not an answer: A generic word with no texture compression meaning.
+- Vector quantization (×1): not an answer: A general quantization technique, not a named texture format.
+- Video characteristics (×1): not an answer: A generic phrase about video properties, not a texture format.
+- Virtual cinematography (×1): not an answer: A filmmaking technique in 3D graphics, not a texture format.
+- Virtual engineering (×1): not an answer: A simulation-based engineering practice, not a texture format.
+- Volume rendering (×1): not an answer: A rendering technique, not a texture compression format.
+- WLPC (×1): not an answer: A wavelet-based linear predictive audio or speech coding acronym, not a texture format.
+- Wavelet Daubechies (×1): not an answer: A wavelet family used in signal processing, not a texture compression format.
+- Weight (×1): not an answer: A generic word with no texture compression meaning.
+- Width (×1): not an answer: A generic dimension term, not a texture format.
+- Wire-frame model (×1): not an answer: A 3D modelling representation, not a texture format.
+- XR (×1): not an answer: Extended reality, an umbrella term rather than a texture format.
+- YUV (×1): not an answer: A colour space and pixel layout, not a texture compression format.
+- Y′ (×1): not an answer: A luma notation from colour science, not a texture format.
+- apg_bmp.c (×1): not an answer: A source file name, not a texture compression format.
+- apg_bmp.h (×1): not an answer: A header file name, not a texture compression format.
+- appveyor.yml (×1): not an answer: A CI configuration file, not a texture compression format.
+- basisu.sln (×1): not an answer: A Visual Studio solution file, not a texture compression format.
+- basisu.vcxproj (×1): not an answer: A Visual Studio project file, not a texture compression format.
+- basisu_bc7enc.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_comp.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- basisu_comp.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_enc.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- basisu_enc.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_etc.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- basisu_etc.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_miniz.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_ssim.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- basisu_ssim.h (×1): not an answer: A C header file, not a texture compression format.
+- basisu_tool.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- bc7enc16 (×1): not an answer: An encoder library for the BC7 format, not a format itself.
+- build_clang.sh (×1): not an answer: A shell script, not a texture compression format.
+- contrib/ (×1): not an answer: A directory path, not a texture compression format.
+- emscripten (×1): not an answer: A compiler toolchain, not a texture compression format.
+- external (×1): not an answer: A generic directory name, not a texture compression format.
+- format.sh (×1): not an answer: A shell script, not a texture compression format.
+- github.com (×1): not an answer: A website domain, not a texture compression format.
+- gitignore (×1): not an answer: A Git configuration file, not a texture compression format.
+- jpgd.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- lodepng.cpp (×1): not an answer: A C++ source file, not a texture compression format.
+- lodepng.h (×1): not an answer: A C header file, not a texture compression format.
+- sRGB (×1): not an answer: A color space, not a texture compression format.
+- sYCC (×1): not an answer: It is a color encoding standard (IEC 61966-2-1), not a texture compression format.
+- scRGB (×1): not an answer: It is a color space standard for high dynamic range imaging, not a texture compression format.
+- transcoder/ (×1): not an answer: It is a path-like string, not a named texture compression format.
+- travis.yml (×1): not an answer: It is a configuration file name for the Travis CI service, not a texture compression format.

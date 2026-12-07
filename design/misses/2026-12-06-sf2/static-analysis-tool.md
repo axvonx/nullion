@@ -1,0 +1,1004 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## static-analysis-tool · Name a static analysis tool
+- 9,403 Commits · ×1
+- @coffelint/cli · ×1
+- ABAP · ×1
+- ABASH · ×1
+- AGENTS.md · ×1
+- AI Guard · ×1
+- AI-generated code · ×1
+- AST Metrics · ×1
+- About · ×1
+- About Us · ×1
+- AbsInt · ×1
+- Abstract interpreter · ×1
+- Accessibility · ×1
+- Actions · ×1
+- Active Record Doctor · ×1
+- Activity · ×1
+- Ada · ×1
+- AdaCode · ×1
+- AdaCore · ×1
+- AdaCore CodeSonar · ×1
+- Advanced communications · ×1
+- After the Deadline ⚠️ · ×1
+- Agent Skills · ×1
+- All Features · ×1
+- All Topics · ×1
+- Android · ×1
+- Android Lint · ×1
+- Android Studio · ×1
+- Angular ESLint · ×1
+- Ansible · ×1
+- Apache Velocity · ×1
+- AppChecker · ×1
+- AppChecker ©️ · ×1
+- AppScan · ×1
+- AppSec Santa · ×1
+- Application Inspector · ×1
+- ArchUnit · ×1
+- ArchUnitNET · ×1
+- Archive · ×1
+- Assembly · ×1
+- AttackFlow · ×1
+- Automated code review · ×1
+- Awards · ×1
+- Awk · ×1
+- Axivion Bauhaus Suite · ×1
+- Axivion Suite · ×1
+- Azure Resource Manager · ×1
+- BOON · ×1
+- BSD · ×1
+- BSD License · ×1
+- BSD-like · ×1
+- Bearer · ×1
+- Benchmark · ×1
+- Best Coding Practices · ×1
+- Better Code Hub · ×1
+- BinSkim · ×1
+- Binaries · ×1
+- Binary Code Scanners · ×1
+- Bioscience · ×1
+- Black · ×1
+- Black Duck · ×1
+- BlockWatch · ×1
+- Blog · ×1
+- Blogs · ×1
+- Bootlint · ×1
+- Bootlint ⚠️ · ×1
+- Branches · ×1
+- Budget & Planning · ×1
+- Bugs Framework · ×1
+- Build tools · ×1
+- Build with Copilot · ×1
+- Bullet · ×1
+- Business insights · ×1
+- By Industry Healthcare · ×1
+- Byte Code Scanners · ×1
+- Bytebase · ×1
+- C# · ×1
+- C++ · ×1
+- C++/CLI · ×1
+- C++/CX · ×1
+- C/C++test® · ×1
+- C2Rust · ×1
+- CAST · ×1
+- CAST Highlight · ×1
+- CC0 · ×1
+- CCR · ×1
+- CLAUDE.md · ×1
+- CMetrics ⚠️ · ×1
+- CNST NanoFab · ×1
+- COBOL · ×1
+- CODESYS · ×1
+- CONTRIBUTING.md · ×1
+- CPD · ×1
+- CQual · ×1
+- CRUD matrix · ×1
+- CSS Stats ⚠️ · ×1
+- CScout · ×1
+- Calibration Services · ×1
+- Call trees · ×1
+- Careers · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Checkmarx CxSAST · ×1
+- Chemistry · ×1
+- Chemistry WebBook · ×1
+- Clang · ×1
+- Clang's · ×1
+- ClassGraph · ×1
+- Clayton · ×1
+- Clean code linters · ×1
+- Clojure · ×1
+- Closure Compiler · ×1
+- Cloud · ×1
+- Cobra · ×1
+- Codacy · ×1
+- Codacy ©️ · ×1
+- Code · ×1
+- Code Climate · ×1
+- Code Pathfinder · ×1
+- Code-Graph-RAG · ×1
+- CodeCenter · ×1
+- CodeDepends · ×1
+- CodeFactor · ×1
+- CodeFlow · ×1
+- CodeNarc · ×1
+- CodeQue · ×1
+- CodeRabbit · ×1
+- CodeRush · ×1
+- CodeScan · ×1
+- CodeSecure · ×1
+- CodeThreat · ×1
+- CodeValor · ×1
+- Codeac · ×1
+- Codecov · ×1
+- Codiga · ×1
+- CoffeeScript · ×1
+- ColdFusion · ×1
+- Commerce.gov · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Config Files · ×1
+- Contact · ×1
+- Containers · ×1
+- Continuous Integration · ×1
+- Contributing · ×1
+- Copyright & Disclaimers · ×1
+- Corgea · ×1
+- Credential Digger · ×1
+- Crystal · ×1
+- Csur · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- CyberTest · ×1
+- D-scanner · ×1
+- DAST · ×1
+- Damian Conway · ×1
+- Dart · ×1
+- Data · ×1
+- Data Chemistry WebBook · ×1
+- Dataflow Framework · ×1
+- DeepScan · ×1
+- DeepSource · ×1
+- DeepSource Corp · ×1
+- DefenseCode · ×1
+- DefenseCode ThunderScan · ×1
+- Delphi · ×1
+- DelphiLint · ×1
+- Deno · ×1
+- DepWarden · ×1
+- Depends · ×1
+- DerScanner · ×1
+- DerSecur Ltd · ×1
+- Designed by Freepik · ×1
+- Designite · ×1
+- DesigniteJava · ×1
+- Dev Quality Gates · ×1
+- DevSkim · ×1
+- Developer articles · ×1
+- Diffblue · ×1
+- Dlang · ×1
+- Dlint · ×1
+- Docker image · ×1
+- Dockerfile · ×1
+- Dockle · ×1
+- Docs · ×1
+- Documentation · ×1
+- Doop · ×1
+- DoubleCheck · ×1
+- DrNim · ×1
+- Duplicate code · ×1
+- EPL · ×1
+- ERB Lint · ×1
+- ESBMC · ×1
+- ESC/Java2 · ×1
+- Eclipse · ×1
+- Educational Resources · ×1
+- Electronics · ×1
+- Elixir · ×1
+- Elm · ×1
+- Embedded · ×1
+- Embedded Ruby · ×1
+- Embold · ×1
+- Energy · ×1
+- Enforster AI · ×1
+- Engineering Laboratory · ×1
+- Enlightn · ×1
+- Enterprises · ×1
+- Environment · ×1
+- Environmental Policy · ×1
+- Erlang · ×1
+- Error Prone · ×1
+- Events · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- F# · ×1
+- FOIA · ×1
+- FSharpLint · ×1
+- Facebook · ×1
+- Fallow · ×1
+- Fasterer ⚠️ · ×1
+- Feature Stories · ×1
+- Feedback · ×1
+- Financial services · ×1
+- Find Security Bugs · ×1
+- FindSecBugs · ×1
+- Fire · ×1
+- Fix Insight · ×1
+- Fixinator · ×1
+- Flawnter · ×1
+- FlowDroid · ×1
+- Fluid Attacks · ×1
+- Forensic science · ×1
+- Fork 1.5k · ×1
+- Fortitude · ×1
+- Fortran · ×1
+- Foundeo · ×1
+- Frame · ×1
+- Free software · ×1
+- Freeplane Code Explorer · ×1
+- Frink · ×1
+- GCC · ×1
+- GPL · ×1
+- GPLv2 · ×1
+- Gherkin · ×1
+- Ghidra · ×1
+- Giphy · ×1
+- GitGalaxy · ×1
+- GitGuardian · ×1
+- GitGuardian ggshield · ×1
+- GitHub · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitLab · ×1
+- GitLab SAST · ×1
+- GitStats · ×1
+- Gitleaks · ×1
+- Go · ×1
+- Goblint · ×1
+- Goodcheck · ×1
+- Government · ×1
+- GraphMyCSS.com ⚠️ · ×1
+- Graudit · ×1
+- Green Hills Software · ×1
+- Griffe · ×1
+- Groovy · ×1
+- GrumPHP · ×1
+- Grype · ×1
+- GuardLink · ×1
+- HCL AppScan Source · ×1
+- HCL AppScan Source ©️ · ×1
+- HCL Security AppScan · ×1
+- HCL Software · ×1
+- HLint · ×1
+- HP · ×1
+- HP Code Advisor · ×1
+- HTML · ×1
+- HTML-Validate · ×1
+- HTMLHint · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Haxe Checkstyle · ×1
+- Health · ×1
+- Healthcare · ×1
+- Hopper · ×1
+- Hound CI · ×1
+- ICS · ×1
+- IDA Free · ×1
+- IDA Free ©️ · ×1
+- Image Gallery · ×1
+- Imagix 4D · ×1
+- Impact Analysis · ×1
+- Information technology · ×1
+- Infrastructure · ×1
+- Inkog · ×1
+- Insights · ×1
+- Instagram · ×1
+- Integrations · ×1
+- IntelliJ IDEA · ×1
+- IntrO TO SAMATE · ×1
+- Issues · ×1
+- JBMC · ×1
+- JEB Decompiler · ×1
+- JET · ×1
+- JFrog · ×1
+- JFrog SAST · ×1
+- JLiSA · ×1
+- JSLint ℹ️ · ×1
+- JSON · ×1
+- JSP · ×1
+- JSPrime ⚠️ · ×1
+- JVM · ×1
+- JVM languages · ×1
+- Jakarta · ×1
+- Java · ×1
+- Java Modeling Language · ×1
+- JavaScript · ×1
+- Jlint · ×1
+- Julia · ×1
+- KLEE · ×1
+- Kimün · ×1
+- Kin · ×1
+- Kiuwan · ×1
+- Kotlin · ×1
+- KubeLinter · ×1
+- Kubernetes · ×1
+- Kubeval · ×1
+- LDRA · ×1
+- LDRA Testbed · ×1
+- LGPL · ×1
+- LGPL v2.1 · ×1
+- LGPL v3.0 · ×1
+- LGTM · ×1
+- LICENSE · ×1
+- LaTeX · ×1
+- Laboratories · ×1
+- Languages supported · ×1
+- Laravel · ×1
+- Leadership · ×1
+- LiSA · ×1
+- License & Patents · ×1
+- LinkedIn · ×1
+- LintLang · ×1
+- Linter for dart ⚠️ · ×1
+- Lintian · ×1
+- Linux · ×1
+- Lua · ×1
+- Luanalysis ⚠️ · ×1
+- Lucent Sky · ×1
+- Lucent Sky AVM · ×1
+- Lyra · ×1
+- M Squared Technologies · ×1
+- MATLAB · ×1
+- MISRA · ×1
+- MIT · ×1
+- MIT license · ×1
+- MOPSA · ×1
+- MSBuild · ×1
+- Mailing List · ×1
+- Major Programs · ×1
+- Makefile · ×1
+- Makefiles · ×1
+- Malcat · ×1
+- Manage cookies · ×1
+- Manalyze · ×1
+- Manufacturing · ×1
+- Manufacturing USA · ×1
+- Mariana Trench · ×1
+- Markdown · ×1
+- Materials · ×1
+- MathWorks · ×1
+- Matthias Endler · ×1
+- Media Contacts · ×1
+- Mega-Linter · ×1
+- MemBrowse · ×1
+- Memory safety · ×1
+- Metalinter · ×1
+- Metrology · ×1
+- Micro Focus · ×1
+- Microsoft · ×1
+- Microsoft Research · ×1
+- Mobb · ×1
+- Mobile · ×1
+- MonkeyType · ×1
+- Moose · ×1
+- Ms-PL · ×1
+- Multiple Languages · ×1
+- MythX · ×1
+- NET · ×1
+- NET Analyzers · ×1
+- NET Compiler Platform · ×1
+- NIST Digital Archives · ×1
+- NIST In Focus · ×1
+- NIST Museum · ×1
+- NIST Research Library · ×1
+- NIST and the Nobel · ×1
+- Nagelfar · ×1
+- Name · ×1
+- Nanotechnology · ×1
+- Nauz File Detector · ×1
+- Neurolint-CLI · ×1
+- Neutron research · ×1
+- News · ×1
+- News & Events News · ×1
+- Nim · ×1
+- Nix · ×1
+- No Fear Act Policy · ×1
+- Node.js · ×1
+- NodeJSScan · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nu Html Checker · ×1
+- O'Reilly Media · ×1
+- OSV-Scanner · ×1
+- OWASP Noir · ×1
+- ObjectCenter · ×1
+- Objective-C · ×1
+- Ocaml · ×1
+- Offensive 360 · ×1
+- Offensive360 · ×1
+- Opa · ×1
+- Open Collective · ×1
+- OpenRewrite · ×1
+- OpenSCAP · ×1
+- OpenTaint · ×1
+- Organization Structure · ×1
+- Other · ×1
+- Our Other Offices · ×1
+- Oversecured · ×1
+- Oversecured Inc · ×1
+- PC-lint Plus · ×1
+- PHP · ×1
+- PHP Architecture Tester · ×1
+- PHP Assumptions ⚠️ · ×1
+- PHP Insights · ×1
+- PHP-CS-Fixer · ×1
+- PHP-Parser · ×1
+- PHP-Sat · ×1
+- PHPArkitect · ×1
+- PHPMD · ×1
+- PHPQA · ×1
+- PHPStan · ×1
+- PHP_CodeSniffer · ×1
+- PL/SQL · ×1
+- PLSQLScanner 2008 · ×1
+- PREfix and PREfast · ×1
+- Pa11y · ×1
+- Packages · ×1
+- Packaging · ×1
+- Padre · ×1
+- Parasoft · ×1
+- Parfait · ×1
+- Parker ⚠️ · ×1
+- Parse ⚠️ · ×1
+- Partners · ×1
+- Pascal Analyzer · ×1
+- Pascal Expert · ×1
+- Password Model · ×1
+- Perforce · ×1
+- Performance excellence · ×1
+- Perl · ×1
+- Perl Best Practices · ×1
+- PerlTidy · ×1
+- Phasar · ×1
+- Php Inspections · ×1
+- PhpMetrics · ×1
+- Physical Reference Data · ×1
+- Physics · ×1
+- Pixee · ×1
+- Polyspace Bug Finder · ×1
+- Polyspace Code Prover · ×1
+- Polyspace for Ada · ×1
+- Positive Technologies · ×1
+- PostCSS · ×1
+- PowerBuilder · ×1
+- Precaution · ×1
+- Prettier · ×1
+- Pretty Diff · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Privacy Program · ×1
+- Progpilot · ×1
+- Programming Languages · ×1
+- Project Wallace · ×1
+- Prometheus · ×1
+- Pronto · ×1
+- Protocol Buffers · ×1
+- Psalm · ×1
+- Public safety · ×1
+- Publications · ×1
+- Pull requests · ×1
+- PullRequest · ×1
+- Puma Scan · ×1
+- Puppet · ×1
+- Putout · ×1
+- PyCharm · ×1
+- PyDev · ×1
+- Pyra · ×1
+- Pyre · ×1
+- Python · ×1
+- QPL · ×1
+- Quality System · ×1
+- Qualitychecker · ×1
+- Querly ⚠️ · ×1
+- Qwiet AI · ×1
+- R Language Server · ×1
+- R package · ×1
+- REA · ×1
+- README · ×1
+- README.md · ×1
+- RIGS IT GmbH · ×1
+- RIPS Tech · ×1
+- RSS Feed · ×1
+- RStudio Addin · ×1
+- Rails · ×1
+- ReSharper · ×1
+- Readme · ×1
+- Recx · ×1
+- RefactorFirst · ×1
+- Reflection · ×1
+- Regal · ×1
+- Rego · ×1
+- Reload · ×1
+- Report repository · ×1
+- Repowise · ×1
+- Research Projects · ×1
+- Research Test Beds · ×1
+- Reshift · ×1
+- Resilience · ×1
+- Resource center · ×1
+- Resources · ×1
+- Rev-dep · ×1
+- Reviewdog · ×1
+- Roslyn Security Guard · ×1
+- Roslynator · ×1
+- Rpmlint · ×1
+- Ruby · ×1
+- Ruby Advisory Database · ×1
+- Rudra · ×1
+- Rust · ×1
+- RustViz · ×1
+- SAMATE Home · ×1
+- SAP · ×1
+- SARD · ×1
+- SAST · ×1
+- SAST Online · ×1
+- SATE · ×1
+- SLAM project · ×1
+- SPARK Examiner · ×1
+- SPARK Toolset · ×1
+- SPARK tool set · ×1
+- SQL · ×1
+- SQLFluff · ×1
+- STL · ×1
+- SVF · ×1
+- SafeQL · ×1
+- Safety · ×1
+- Saikuro ⚠️ · ×1
+- Scala · ×1
+- Science.gov · ×1
+- Scientific Integrity · ×1
+- SecureAssist · ×1
+- Security · ×1
+- Security Reviewer · ×1
+- Security and quality · ×1
+- Security/SAST · ×1
+- See all industries · ×1
+- Seeker · ×1
+- Semgrep Supply Chain · ×1
+- Sentar · ×1
+- Shell · ×1
+- Sider · ×1
+- Sigrid · ×1
+- Similarity Tester · ×1
+- Site Privacy · ×1
+- Skip to content · ×1
+- Skip to main content · ×1
+- Skunk · ×1
+- Skylos · ×1
+- Small and medium teams · ×1
+- Smart Contracts · ×1
+- Snyk Limited · ×1
+- Software · ×1
+- Software Security Group · ×1
+- Software metrics · ×1
+- Software research · ×1
+- Software testing · ×1
+- SonarDelphi · ×1
+- SonarLint · ×1
+- SonarQube Cloud · ×1
+- SonarQube Server · ×1
+- SonarQube for IDE · ×1
+- SonarSource · ×1
+- Sonatype · ×1
+- Sorbet · ×1
+- Soto Platform · ×1
+- Sotoarc · ×1
+- SourceMeter · ×1
+- Sourcetrail · ×1
+- Sparrow · ×1
+- Sparrow SAST · ×1
+- Sparrow SAST SaaS · ×1
+- Specificity Graph ⚠️ · ×1
+- Spectral · ×1
+- Spoon · ×1
+- Squale · ×1
+- Squore · ×1
+- Stan · ×1
+- Standard Reference Data · ×1
+- Standard Ruby · ×1
+- Standards · ×1
+- Standards.gov · ×1
+- Star 14.9k · ×1
+- Startups · ×1
+- Static Code Analyzer · ×1
+- Static Reviewer · ×1
+- StaticLint · ×1
+- StaticReviewer · ×1
+- Status · ×1
+- Steampunk Spotter · ×1
+- Steep · ×1
+- Storefront · ×1
+- Student programs · ×1
+- Stylelint · ×1
+- Super intelligence · ×1
+- Super-Linter · ×1
+- Support · ×1
+- Svace · ×1
+- Svace ©️ · ×1
+- Swift · ×1
+- SwiftFormat · ×1
+- SwiftLint · ×1
+- Symfony Insight · ×1
+- Synopsys · ×1
+- T-SQL · ×1
+- TBmisra · ×1
+- TBmisra Testbed · ×1
+- TDK · ×1
+- TOAD · ×1
+- Tags · ×1
+- TangleGuard · ×1
+- Tcl · ×1
+- TeXLab · ×1
+- Teamscale · ×1
+- Terms · ×1
+- Terraform · ×1
+- Testbed · ×1
+- The absence of panics · ×1
+- ThreatMapper · ×1
+- Time Services · ×1
+- Tool · ×1
+- Tool Survey · ×1
+- Tools & Instruments · ×1
+- Training · ×1
+- Transact-SQL · ×1
+- Translation · ×1
+- Transportation · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- TrustInSoft · ×1
+- TrustInSoft Analyzer · ×1
+- Twiggy · ×1
+- TypeScript · ×1
+- TypeScript ESLint · ×1
+- UNO · ×1
+- USA.gov · ×1
+- Understand · ×1
+- Unibeautify · ×1
+- University of Maryland · ×1
+- Upsource · ×1
+- User Facilities · ×1
+- Uses LLM/model · ×1
+- VB.NET · ×1
+- VeriFast · ×1
+- Verilator · ×1
+- Vet · ×1
+- Video Gallery · ×1
+- View all files · ×1
+- Vim Script · ×1
+- Violations Lib · ×1
+- Visit · ×1
+- Visual Basic · ×1
+- Visual Expert · ×1
+- Visual Studio · ×1
+- Visual Studio Code · ×1
+- Vote.gov · ×1
+- Vue.js · ×1
+- Vuls · ×1
+- WALA · ×1
+- WAP · ×1
+- Wakaru · ×1
+- WartRemover · ×1
+- WebAssembly · ×1
+- Webmaster · ×1
+- Weeder · ×1
+- What We Do All Topics · ×1
+- Why GitHub · ×1
+- Wikipedia · ×1
+- Work with NIST · ×1
+- Wotan ⚠️ · ×1
+- Writing · ×1
+- X.com · ×1
+- XCode · ×1
+- XML · ×1
+- XSS · ×1
+- Xanitizer · ×1
+- Xcode · ×1
+- Xygeni · ×1
+- YAML · ×1
+- YouTube · ×1
+- ZPA · ×1
+- _config.yml · ×1
+- abapOpenChecks · ×1
+- abaplint · ×1
+- actionlint · ×1
+- ale · ×1
+- alex · ×1
+- aligncheck · ×1
+- ameba · ×1
+- analysis · ×1
+- angr · ×1
+- ansible-lint · ×1
+- autocorrect · ×1
+- autoflake · ×1
+- autopep8 · ×1
+- awesome-lint · ×1
+- awesome-linters · ×1
+- awesome-list · ×1
+- axe-core · ×1
+- bashate · ×1
+- black · ×1
+- bloaty · ×1
+- bodyclose · ×1
+- bootlint · ×1
+- buf · ×1
+- bugScout · ×1
+- bundler-audit · ×1
+- caramelomartins · ×1
+- cargo-audit · ×1
+- cargo-deny · ×1
+- cargo-expand · ×1
+- cargo-geiger · ×1
+- cargo-show-asm · ×1
+- cfn-lint · ×1
+- chart-testing · ×1
+- checkov · ×1
+- churn-php · ×1
+- ci · ×1
+- ck · ×1
+- clair · ×1
+- clang-format · ×1
+- clinton · ×1
+- clusterlint · ×1
+- code-quality · ×1
+- codechecker · ×1
+- codespell · ×1
+- commitlint · ×1
+- compose-lint · ×1
+- cookstyle · ×1
+- credo · ×1
+- crystal · ×1
+- csscomb · ×1
+- csslint · ×1
+- csvlint.rb · ×1
+- cursorrules · ×1
+- cwe_checker · ×1
+- data · ×1
+- deadnix · ×1
+- deleaker · ×1
+- dennis · ×1
+- deno_lint · ×1
+- deptrac · ×1
+- detect-secrets · ×1
+- dialyxir · ×1
+- diesel-guard · ×1
+- diff.rs · ×1
+- djLint · ×1
+- doc8 · ×1
+- dockerfile_lint · ×1
+- dotTEST™ · ×1
+- dotenv-linter · ×1
+- dupl · ×1
+- dylint · ×1
+- elm-review · ×1
+- elvis · ×1
+- emerge · ×1
+- env · ×1
+- errcheck · ×1
+- everyone · ×1
+- fantomas · ×1
+- fb-contrib · ×1
+- fixit · ×1
+- flay · ×1
+- flen · ×1
+- flog · ×1
+- flowR · ×1
+- forbidden-apis · ×1
+- fprettify · ×1
+- free · ×1
+- fta · ×1
+- git · ×1
+- github · ×1
+- gitignore · ×1
+- glsec · ×1
+- go-critic · ×1
+- go-tools · ×1
+- go/ast · ×1
+- goast · ×1
+- goconst · ×1
+- gocyclo · ×1
+- gofumpt · ×1
+- goimports · ×1
+- golint · ×1
+- gometalinter · ×1
+- goodpractice · ×1
+- gotype · ×1
+- graudit · ×1
+- hacktoberfest · ×1
+- haml-lint · ×1
+- haxe-checkstyle · ×1
+- hlint · ×1
+- holistic · ×1
+- html-validate · ×1
+- htmlbeautifier · ×1
+- htmlhint · ×1
+- ie8linter · ×1
+- jQAssistant · ×1
+- jedi · ×1
+- jinjalint · ×1
+- jscpd · ×1
+- keploy · ×1
+- kics · ×1
+- krane · ×1
+- ktfmt · ×1
+- ktlint · ×1
+- kube-hunter · ×1
+- kube-linter · ×1
+- kube-score · ×1
+- kubeconform · ×1
+- lacheck · ×1
+- languagetool · ×1
+- larastan · ×1
+- linter · ×1
+- linters · ×1
+- lintian · ×1
+- lintr · ×1
+- lizard · ×1
+- lockbud · ×1
+- lockfile-lint · ×1
+- luacheck · ×1
+- lualint · ×1
+- lycheeignore · ×1
+- mago · ×1
+- markdownlint · ×1
+- mbake · ×1
+- mccabe · ×1
+- mdl · ×1
+- mdsf · ×1
+- mlint · ×1
+- nestjs-doctor · ×1
+- njsscan · ×1
+- npm · ×1
+- npm-groovy-lint · ×1
+- oclint · ×1
+- oelint-adv · ×1
+- oxc · ×1
+- packj · ×1
+- parallel-lint · ×1
+- parasoft · ×1
+- pdepend · ×1
+- perltidy · ×1
+- pfff · ×1
+- pgspot · ×1
+- phan · ×1
+- php-speller · ×1
+- phpDocumentor · ×1
+- phplint · ×1
+- phpmnd · ×1
+- phpqa · ×1
+- pip-audit · ×1
+- polylint · ×1
+- portlint · ×1
+- pre-commit · ×1
+- prealloc · ×1
+- prettier · ×1
+- promformat · ×1
+- proselint · ×1
+- prospector · ×1
+- protolint · ×1
+- pug-lint · ×1
+- puppet-lint · ×1
+- putout · ×1
+- pyanalyze · ×1
+- pyflakes · ×1
+- pyre-check · ×1
+- pyrefly · ×1
+- pyroma · ×1
+- pyscn · ×1
+- pyupgrade · ×1
+- quick-lint-js · ×1
+- qulice · ×1
+- r2c · ×1
+- radon · ×1
+- rector · ×1
+- redex · ×1
+- reek · ×1
+- refurb · ×1
+- regal · ×1
+- relint · ×1
+- remark-lint · ×1
+- reshift · ×1
+- retire.js · ×1
+- revive · ×1
+- rhabdomancer · ×1
+- rpmlint · ×1
+- rubycritic · ×1
+- ruff · ×1
+- rufo · ×1
+- rust-analyzer · ×1
+- rust-audit · ×1
+- rust-clippy · ×1
+- rustfmt · ×1
+- salt-lint · ×1
+- sass-lint · ×1
+- sast · ×1
+- scalastyle · ×1
+- scan-build · ×1
+- scapegoat · ×1
+- scorecard · ×1
+- scss-lint · ×1
+- scythe · ×1
+- sem · ×1
+- sh · ×1
+- shellharden · ×1
+- shfmt · ×1
+- skillsaw · ×1
+- slim-lint · ×1
+- solhint · ×1
+- speccy · ×1
+- spectral · ×1
+- sqlfluff · ×1
+- sqlint · ×1
+- sqlvet · ×1
+- squawk · ×1
+- squirrelscan · ×1
+- standard · ×1
+- static-analysis · ×1
+- statix · ×1
+- structcheck · ×1
+- style-linter · ×1
+- stylelint · ×1
+- styler · ×1
+- svls · ×1
+- swiftlint · ×1
+- sysdig · ×1
+- tclchecker · ×1
+- tern · ×1
+- test · ×1
+- textlint · ×1
+- tflint · ×1
+- tfsec · ×1
+- thailint · ×1
+- tidyall · ×1
+- todocheck · ×1
+- trentclaw · ×1
+- trivy · ×1
+- trufflehog · ×1
+- trunk · ×1
+- tslint · ×1
+- tsqllint · ×1
+- ty · ×1
+- unconvert · ×1
+- uncrustify · ×1
+- unimport · ×1
+- unlicense · ×1
+- unparam · ×1
+- vale · ×1
+- varcheck · ×1
+- vastlint · ×1
+- violations-lib · ×1
+- vscode · ×1
+- vulture · ×1
+- weave · ×1
+- wily · ×1
+- windsurfrules · ×1
+- wsl · ×1
+- xg++ · ×1
+- xo · ×1
+- yala · ×1
+- yamllint · ×1
+- zanadir · ×1
+- zarn · ×1
+- zod · ×1
+- zydis · ×1
+- ⚙️ Configurable · ×1
+- ⚡ Performant · ×1
+- ✨ Compatible · ×1
+- 🍰 Easy-to-use · ×1
+- 🕸️ Lightweight · ×1

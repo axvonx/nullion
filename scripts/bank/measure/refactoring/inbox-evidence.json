@@ -1,0 +1,328 @@
+{
+ "Change Bidirectional Association to Unidirectional": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Change Bidirectional Association to Unidirectional",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Change Bidirectional Association to Unidirectional",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Change Unidirectional Association to Bidirectional": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Change Unidirectional Association to Bidirectional",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Change Unidirectional Association to Bidirectional",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Compose Method": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Compose Method",
+   "via": "authority-finds.py (refactoring.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Duplicate Observed Data": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Duplicate Observed Data",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Duplicate Observed Data",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Encapsulate Classes with Factory": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Encapsulate Classes With Factory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Encapsulate Composite with Builder": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Encapsulate Composite With Builder",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Encapsulate Downcast": [
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Encapsulate Downcast",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Encapsulate Table with View": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Extract Adapter": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Extract Adapter",
+   "via": "authority-finds.py (refactoring.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hide Method": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Hide Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Hide Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Inline Singleton": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Inline Singleton",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Introduce Foreign Key": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Introduce Foreign Method": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Introduce Foreign Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Introduce Foreign Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Introduce Local Extension": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Introduce Local Extension",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Introduce Local Extension",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Introduce Polymorphic Creation with Factory Method": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Introduce Polymorphic Creation With Factory Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Move Accumulation to Collecting Parameter": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Move Accumulation To Collecting Parameter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Move Accumulation to Visitor": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Move Accumulation To Visitor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Move Column": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Move Creation Knowledge to Factory": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Move Creation Knowledge To Factory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Move Embellishment to Decorator": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Move Embellishment To Decorator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Array with Object": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Replace Array with Object",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Replace Array with Object",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Conditional Dispatcher with Command": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Conditional Dispatcher With Command",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Conditional Logic with Strategy": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Conditional Logic With Strategy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Constructors with Creation Methods": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Constructors With Creation Methods",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Delegation with Inheritance": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Replace Delegation with Inheritance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Replace Delegation with Inheritance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Hard-Coded Notification with Observer": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Hard-Coded Notifications with Observer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Implicit Language with Interpreter": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Implicit Language With Interpreter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Implicit Tree with Composite": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace Implicit Tree With Composite",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace One/Many Distinctions with Composite": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace One/Many Distinctions With Composite",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Parameter with Method": [
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Replace Parameter with Method",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace Parameter with Method Call": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Replace Parameter with Method Call",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replace State-Altering Conditionals with State": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Replace State-Altering Conditionals with State",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Split Temporary Variable": [
+  {
+   "source": "https://refactoring.guru/refactoring/techniques",
+   "text": "Split Temporary Variable",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "text": "Split Temporary Variable",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Unify Interfaces with Adapter": [
+  {
+   "source": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "text": "Unify Interfaces With Adapter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

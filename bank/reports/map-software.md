@@ -713,3 +713,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): GeoNames (A geographical database (gazetteer dataset) with web services rather than a map program; it is data, not software, so it falls outside the scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (71): Google Street View, RoboGEO, SIMDIS, Traccar, A/B Street, sp, stars, featureserver, SYMAP, Intergraph MGE, Pelias, OpenTripPlanner, Maperitive, Tilemaker, QField, Avenza Maps, Sygic, CoPilot, Magic Earth, TileServer GL, Mapsforge, ArcGlobe, Nominatim, Gaia GPS, Survey123, ArcGIS Engine, ArcGIS Urban, AutoNavi, Baato Maps, Boeing Spatial Query Server, Cadcorp SIS, Canadian Geographic Information System, Daum Maps, DAVE-G, Digimap, Ecosystem Management Decision Support (EMDS), Eniro, FME Cloud, GeoMedia WebMap, Google Maps JavaScript API, HERE Maps JavaScript API, INSPIRE Geoportal, Kalypso, EOS Landviewer, Leica Photogrammetry Suite, Longdo Map, MapFan, Mappls, MetaCarta, Bing Geocode Dataflow API, Naver Maps, OS Maps, OneMap, Overpass API, RegioGraph, Roadtrippers, Seznam Mapy.com, Sogou Map, Stadia Maps, TerraServer-USA, The National Map, Thunderforest, US Census Geocoder, Whitebox GAT, Windows Maps, Yahoo! Japan Maps, AfriGIS Maps, Bahrain Locator, Dragon/ips, Mapcreator, NOSTRA Map.
+- Folded into an existing answer as an alias (5): QGIS Server -> QGIS, Google Earth Plugin -> Google Earth, HERE -> Here WeGo, HERE Maps -> Here WeGo, gvSIG Desktop -> gvSIG.
+- Rejected to design/inbox-rejected/map-software.md: 1.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Panoramio, sits, Balad, DeLorme, Geosoft, GfK GeoMarketing, Naver Map, Yandex Navigator, pycsw, search.ch/map.
+- Folded into an existing answer as an alias (1): Garmin -> Garmin BaseCamp.
+- Rejected to design/inbox-rejected/map-software.md: 1.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).

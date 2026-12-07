@@ -1,0 +1,293 @@
+# Missed-guess triage: bluetooth-profile.md (2026-12-07)
+
+## bluetooth-profile · Name a Bluetooth profile
+
+- Bluetooth® Electronic Shelf Labels (×1): already in the bank
+- Bluetooth® Networked Lighting Control (×1): **in the Inbox only: still rejected in play until promoted**
+- + link.label + (×1): not an answer: A template or JavaScript expression artifact, not a Bluetooth profile.
+- A3 E-tron (×1): not an answer: An Audi car model, not a Bluetooth profile.
+- AT command (×1): not an answer: A modem/serial command used by profiles like HFP, not a Bluetooth profile itself.
+- AT commands (×1): not an answer: Modem/serial commands used by profiles like HFP, not a Bluetooth profile.
+- AURACAST (×1): not an answer: A Bluetooth LE Audio broadcast feature/brand rather than a Bluetooth SIG profile specification.
+- About Bluetooth security (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- About Bluetooth® LE Audio (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- About Bluetooth® Mesh Networking (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- About us Expand Who we are (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Accessibility (×1): not an answer: A general concept or website link, not a Bluetooth profile.
+- Account Member login (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Acura (×1): not an answer: An automobile brand, not a Bluetooth profile.
+- Acura TL (×1): not an answer: An automobile model, not a Bluetooth profile.
+- Alcatel (×1): not an answer: A mobile phone brand, not a Bluetooth profile.
+- All WM models (×1): not an answer: A reference to Windows Mobile device models, not a Bluetooth profile.
+- Android (×1): not an answer: A mobile operating system, not a Bluetooth profile.
+- Annual reports (×1): not an answer: A document category or website link, not a Bluetooth profile.
+- Apple Inc (×1): not an answer: A technology company, not a Bluetooth profile.
+- Assigned Numbers (×1): not an answer: A Bluetooth SIG reference specification for identifiers, not a Bluetooth profile.
+- Assigned Numbers Document (×1): not an answer: A Bluetooth SIG reference document, not a Bluetooth profile.
+- Assigned Numbers Repository (×1): not an answer: A Bluetooth SIG reference repository, not a Bluetooth profile.
+- Assigned numbers support (×1): not an answer: Website support text, not a Bluetooth profile.
+- Astra J (×1): not an answer: An Opel/Vauxhall car model, not a Bluetooth profile.
+- Asus (×1): not an answer: A hardware/electronics company, not a Bluetooth profile.
+- Audi (×1): not an answer: An automobile brand, not a Bluetooth profile.
+- Audi A8 (×1): not an answer: A car model, not a Bluetooth SIG profile.
+- Auracast ™ broadcast audio (×1): not an answer: A Bluetooth LE Audio feature and trademark rather than a profile specification.
+- Automotive blueprint (×1): not an answer: A webpage or marketing resource, not a Bluetooth profile.
+- Awards and recognition (×1): not an answer: A website navigation item, not a Bluetooth profile.
+- Basic search capabilities (×1): not an answer: A website UI feature, not a Bluetooth profile.
+- Bentley (×1): not an answer: An automotive brand, not a Bluetooth profile.
+- Blog posts (×1): not an answer: A website section, not a Bluetooth profile.
+- Bluetooth Qualification Program website (×1): not an answer: A website for product qualification, not a Bluetooth profile.
+- Bluetooth SIG (×1): not an answer: The standards organization that oversees Bluetooth, not a profile.
+- Bluetooth enforcement program (×1): not an answer: A compliance program, not a Bluetooth profile.
+- Bluetooth mesh networking (×1): not an answer: A general networking technology/architecture rather than a specific profile name.
+- Bluetooth range (×1): not an answer: A physical characteristic and informational topic, not a Bluetooth profile.
+- Bluetooth reliability (×1): not an answer: A general characteristic and informational topic, not a Bluetooth profile.
+- Bluetooth security Expand (×1): not an answer: A scraped website navigation item, not a Bluetooth profile.
+- Bluetooth security Expand About Bluetooth security (×1): not an answer: A scraped website navigation item, not a Bluetooth profile.
+- Bluetooth technology overview (×1): not an answer: An informational webpage, not a Bluetooth profile.
+- Bluetooth® Channel Sounding (×1): not an answer: A ranging feature/specification, not a Bluetooth profile.
+- Bluetooth® High Data Throughput (×1): not an answer: A Bluetooth feature/project, not a Bluetooth profile.
+- Bluetooth® LE Audio Expand About Bluetooth® LE Audio (×1): not an answer: A scraped website navigation item, not a Bluetooth profile.
+- Bluetooth® LE Audio resources for developers (×1): not an answer: A developer resource webpage, not a Bluetooth profile.
+- Bluetooth® LE Audio specifications (×1): not an answer: A collection of specifications rather than a single Bluetooth profile.
+- Bluetooth® Mesh Networking FAQs (×1): not an answer: An FAQ webpage, not a Bluetooth profile.
+- Bluetooth® Mesh Networking glossary of terms (×1): not an answer: A glossary webpage, not a Bluetooth profile.
+- Bluetooth® NLC to DALI Gateway (×1): not an answer: A lighting gateway/application topic, not a Bluetooth SIG profile.
+- Bluetooth® market dashboard (×1): not an answer: A market data webpage, not a Bluetooth profile.
+- Board of directors (×1): not an answer: Corporate governance webpage text, not a Bluetooth SIG profile.
+- Bold 9000 (×1): not an answer: A BlackBerry smartphone model, not a Bluetooth SIG profile.
+- Brand your product Expand (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Brand your product Expand Overview (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Build your product Expand (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Build your product Expand Overview (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Canon (×1): not an answer: An imaging and electronics company, not a Bluetooth SIG profile.
+- Careers (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Case studies (×1): not an answer: Website section title, not a Bluetooth SIG profile.
+- Citroën (×1): not an answer: An automobile manufacturer, not a Bluetooth SIG profile.
+- Citroën C5 (×1): not an answer: An automobile model, not a Bluetooth SIG profile.
+- Citroën C6 (×1): not an answer: An automobile model, not a Bluetooth SIG profile.
+- Communicating Bluetooth® functionality (×1): not an answer: A webpage heading or branding guideline, not a Bluetooth SIG profile.
+- Company information Who we are (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Contact (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Continental GT (×1): not an answer: A Bentley automobile model, not a Bluetooth SIG profile.
+- Continue (×1): not an answer: A UI button label, not a Bluetooth SIG profile.
+- Convenience (×1): not an answer: A general noun or webpage category, not a Bluetooth SIG profile.
+- Copyright policy (×1): not an answer: Website legal link text, not a Bluetooth SIG profile.
+- Core specification overviews (×1): not an answer: A documentation section, not a Bluetooth SIG profile.
+- Creating a better world Expand Accessibility (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Curve 8520 (×1): not an answer: A BlackBerry smartphone model, not a Bluetooth SIG profile.
+- Curve 8900 (×1): not an answer: A BlackBerry smartphone model, not a Bluetooth SIG profile.
+- Deutsch (×1): not an answer: A language selector label, not a Bluetooth SIG profile.
+- Developer forums (×1): not an answer: Website navigation text, not a Bluetooth SIG profile.
+- Device Properties (×1): not an answer: Not a Bluetooth SIG profile; this is a generic term or GATT characteristic.
+- Documents (×1): not an answer: Generic website or file category, not a Bluetooth profile.
+- Documents and resources (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- European Telecommunications Standards Institute (×1): not an answer: ETSI is a standards organization, not a Bluetooth profile.
+- Events (×1): not an answer: Generic term or website section, not a Bluetooth profile.
+- Executive team (×1): not an answer: Corporate webpage section, not a Bluetooth profile.
+- Expert talks (×1): not an answer: Website content category, not a Bluetooth profile.
+- Extended service discovery profile (×1): **to the Inbox** as Extended Service Discovery Profile (heisenbug): ESDP is a Bluetooth SIG profile for discovering UPnP devices over Bluetooth.
+- Facebook (×1): not an answer: A social media platform, not a Bluetooth profile.
+- Feature enhancements Expand Overview (×1): not an answer: Scraped website UI text, not a Bluetooth profile.
+- Features in development (×1): not an answer: Website section heading, not a Bluetooth profile.
+- Ferrari (×1): not an answer: An automotive manufacturer, not a Bluetooth profile.
+- GATT Specification Supplement (×1): not an answer: A Bluetooth SIG specification document rather than a Bluetooth profile.
+- GT-B7610 (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-I9105P Galaxy S II Plus (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- GT-I9305 Galaxy S III LTE (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- GT-M3200 (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- Galaxy Note (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- Galaxy Note II (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- Galaxy S (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- Galaxy S II (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- Galaxy S III (×1): not an answer: A Samsung smartphone model, not a Bluetooth profile.
+- Galaxy Tab (×1): not an answer: A Samsung tablet model, not a Bluetooth profile.
+- Garmin (×1): not an answer: A GPS and wearables company, not a Bluetooth profile.
+- Generic Attribute Profile (×1): **to the Inbox** as Generic Attribute Profile (npe): GATT is a core Bluetooth SIG profile for Bluetooth Low Energy communication.
+- Gitiles (×1): not an answer: Gitiles is a web interface for Git repositories, not a Bluetooth profile.
+- Google (×1): not an answer: Google is a technology company, not a Bluetooth profile.
+- Governing documents (×1): not an answer: Website navigation text for organizational documents, not a Bluetooth profile.
+- Groups and committees Expand Overview (×1): not an answer: Website navigation UI text, not a Bluetooth profile.
+- HB620t (×1): not an answer: The LG HB620t is a mobile phone model, not a Bluetooth profile.
+- HID devices (×1): not an answer: Refers to hardware devices rather than the Human Interface Device (HID) profile name or abbreviation.
+- Headset (×1): the model's name 'Headset Profile' is already in the bank: The Headset Profile (HSP) is a core Bluetooth SIG profile for wireless headsets.
+- Health (×1): not an answer: Too generic; the Bluetooth SIG profile is the Health Device Profile (HDP).
+- Health plan disclosures (×1): not an answer: Legal/benefits webpage text, not a Bluetooth profile.
+- Healthcare & wellness blueprint (×1): not an answer: A Bluetooth SIG industry use-case blueprint, not a profile specification.
+- Hi-Fi (×1): not an answer: An audio fidelity term, not a Bluetooth profile.
+- IOP test events (×1): not an answer: Bluetooth SIG interoperability testing events, not a profile.
+- Industrial & manufacturing blueprint (×1): not an answer: A Bluetooth SIG industry use-case blueprint, not a profile specification.
+- Infiniti G35 (×1): not an answer: An automobile model, not a Bluetooth profile.
+- Infographics (×1): not an answer: A media category on a website, not a Bluetooth profile.
+- Informational publications (×1): not an answer: A website document category, not a Bluetooth profile.
+- Interoperability tools (×1): not an answer: Testing utilities/website section, not a Bluetooth profile.
+- IrMC (×1): **to the Inbox** as IrMC Synchronization Profile (heisenbug): IrMC (Infrared Mobile Communications) Synchronization is a legacy Bluetooth SIG profile specification.
+- Join Us (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Join the SIG Expand (×1): not an answer: Website navigation UI text, not a Bluetooth profile.
+- Key attributes Expand (×1): not an answer: Website navigation UI text, not a Bluetooth profile.
+- Key attributes Expand Bluetooth range (×1): not an answer: Website navigation UI text, not a Bluetooth profile.
+- Kodak (×1): not an answer: A photography and imaging company, not a Bluetooth profile.
+- LG G2 (×1): not an answer: A smartphone model, not a Bluetooth profile.
+- LG G3 [ 35 ] (×1): not an answer: A smartphone model with a citation marker, not a Bluetooth profile.
+- LG G4 (×1): not an answer: A smartphone model, not a Bluetooth profile.
+- Lancia (×1): not an answer: An automobile manufacturer, not a Bluetooth profile.
+- Lancia Delta (×1): not an answer: A car model, not a Bluetooth profile.
+- Layer 3 (×1): not an answer: The network layer in the OSI model, not a Bluetooth profile.
+- Learn about Bluetooth Expand Bluetooth technology overview (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Learn more (×1): not an answer: Generic website link text, not a Bluetooth profile.
+- Lexus (×1): not an answer: An automobile brand, not a Bluetooth profile.
+- Linkedin (×1): not an answer: A social networking platform, not a Bluetooth profile.
+- List of codecs § Bluetooth (×1): not an answer: A Wikipedia section reference, not a Bluetooth profile.
+- MFi license (×1): not an answer: Apple's hardware licensing program, not a Bluetooth profile.
+- MPEG-1 Part 3 (×1): not an answer: An audio coding standard, not a Bluetooth profile.
+- MPEG-2 Part 3 (×1): not an answer: An audio coding standard, not a Bluetooth profile.
+- MPEG-4 Part 3 (×1): not an answer: An audio coding standard, not a Bluetooth profile.
+- Maemo (×1): not an answer: A mobile operating system, not a Bluetooth profile.
+- Market blueprints Expand Overview (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Media center (×1): not an answer: A generic software or device category, not a Bluetooth profile.
+- MeeGo (×1): not an answer: A mobile operating system, not a Bluetooth profile.
+- Member benefits (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Member directory (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Member promotion program (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Member support (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Meriva B (×1): not an answer: A car model, not a Bluetooth profile.
+- Mio A701 (×1): not an answer: A smartphone/PDA device, not a Bluetooth profile.
+- Mitac (×1): not an answer: An electronics manufacturer, not a Bluetooth profile.
+- New use cases Expand Auracast ™ broadcast audio (×1): not an answer: Website navigation text, not a Bluetooth profile specification.
+- Nexus 5X (×1): not an answer: Nexus 5X is a smartphone, not a Bluetooth profile.
+- Nexus 6P (×1): not an answer: Nexus 6P is a smartphone, not a Bluetooth profile.
+- Nissan (×1): not an answer: Nissan is an automobile manufacturer, not a Bluetooth profile.
+- Nokia (×1): not an answer: Nokia is a telecommunications company, not a Bluetooth profile.
+- Novero (×1): not an answer: Novero is an automotive electronics company, not a Bluetooth profile.
+- OBject EXchange (×1): **to the Inbox** as Object Exchange (race): Object Exchange (OBEX) is a Bluetooth SIG protocol/profile specification for exchanging binary objects.
+- Opel (×1): not an answer: Opel is an automobile manufacturer, not a Bluetooth profile.
+- Opel Ampera (×1): not an answer: Opel Ampera is a car model, not a Bluetooth profile.
+- Origin of the name (×1): not an answer: Origin of the name is a Wikipedia section heading, not a Bluetooth profile.
+- Overview (×1): not an answer: Overview is a generic section heading, not a Bluetooth profile.
+- PTS test coverage (×1): not an answer: PTS test coverage refers to Bluetooth Profile Tuning Suite testing, not a Bluetooth profile.
+- Palm (×1): not an answer: Palm is a handheld device company, not a Bluetooth profile.
+- Papers (×1): not an answer: Papers is a generic word, not a Bluetooth profile.
+- Parrot SA (×1): not an answer: Parrot SA is a wireless hardware company, not a Bluetooth profile.
+- Peiker acustic (×1): not an answer: Peiker acustic is an automotive communications company, not a Bluetooth profile.
+- Personal Information Manager (×1): not an answer: Personal Information Manager is a software category, not a Bluetooth profile.
+- Pixel (×1): not an answer: Pixel is a smartphone, not a Bluetooth profile.
+- Pixel 2 (×1): not an answer: Pixel 2 is a smartphone, not a Bluetooth profile.
+- Pixel 2XL (×1): not an answer: Pixel 2XL is a smartphone, not a Bluetooth profile.
+- Pixel Xl (×1): not an answer: Pixel XL is a smartphone, not a Bluetooth profile.
+- PlayStation 3 (×1): not an answer: PlayStation 3 is a video game console, not a Bluetooth profile.
+- Porsche (×1): not an answer: Porsche is an automobile manufacturer, not a Bluetooth profile.
+- Privacy (×1): not an answer: Privacy is a general concept or feature, not a Bluetooth profile.
+- Product testing (×1): not an answer: Product testing is a generic process, not a Bluetooth profile.
+- Productivity (×1): not an answer: Productivity is a generic concept, not a Bluetooth profile.
+- Profile Tuning Suite (×1): not an answer: Profile Tuning Suite is a Bluetooth SIG qualification testing software tool, not a Bluetooth profile.
+- Qualification Process quick start guide (×1): not an answer: This is a documentation page title from the Bluetooth SIG website, not a Bluetooth profile.
+- Qualification consultants (×1): not an answer: This is a navigation link from the Bluetooth SIG website, not a Bluetooth profile.
+- Qualification test facilities (×1): not an answer: This is a navigation link from the Bluetooth SIG website, not a Bluetooth profile.
+- Qualification test tools Expand (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- Qualification test tools Expand Profile Tuning Suite (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- Qualified products (×1): not an answer: This is a navigation link from the Bluetooth SIG website, not a Bluetooth profile.
+- Qualify your product Expand (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- Qualify your product Expand Overview (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- RFCOMM (×1): not an answer: RFCOMM is a Bluetooth transport protocol for serial port emulation, not a Bluetooth profile (such as SPP).
+- Real cutz (×1): not an answer: This is not a Bluetooth profile.
+- Reporting security vulnerabilities (×1): not an answer: This is a website navigation link, not a Bluetooth profile.
+- Reports (×1): not an answer: This is a generic website navigation link, not a Bluetooth profile.
+- Resources Expand (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- Resources Expand Blog posts (×1): not an answer: This is website navigation UI text, not a Bluetooth profile.
+- SDO collaboration (×1): not an answer: This is a website navigation link referring to Standards Development Organization collaboration, not a Bluetooth profile.
+- SGH-D900 (×1): not an answer: SGH-D900 is a Samsung mobile phone model, not a Bluetooth profile.
+- SGH-G400 (×1): not an answer: SGH-G400 is a Samsung mobile phone model, not a Bluetooth profile.
+- SGH-L170 (×1): not an answer: SGH-L170 is a Samsung mobile phone model, not a Bluetooth profile.
+- SGH-U700 (×1): not an answer: SGH-U700 is a Samsung mobile phone model, not a Bluetooth profile.
+- SIM card (×1): not an answer: A SIM card is a physical smart card for mobile devices, not a Bluetooth profile.
+- Samsung (×1): not an answer: Samsung is an electronics company, not a Bluetooth profile.
+- Scroll to top (×1): not an answer: This is website UI text, not a Bluetooth profile.
+- Security (×1): not an answer: This is a general topic and website navigation link, not a specific Bluetooth profile.
+- Skip to content (×1): not an answer: This is website accessibility UI text, not a Bluetooth profile.
+- Sony Ericsson (×1): not an answer: Sony Ericsson is a mobile phone manufacturer, not a Bluetooth profile.
+- Specification development process (×1): not an answer: This is a Bluetooth SIG website section describing how specs are developed, not a profile.
+- Specifications Expand Specifications and documents (×1): not an answer: This is navigation text from the Bluetooth SIG website, not a Bluetooth profile.
+- Specifications and documents (×1): not an answer: This is a website navigation label, not a Bluetooth profile.
+- Storm 9500 (×1): not an answer: The BlackBerry Storm 9500 is a smartphone model, not a Bluetooth profile.
+- Study guides (×1): not an answer: Study guides are educational materials on the Bluetooth SIG site, not a profile.
+- Submit an idea for a specification (×1): not an answer: This is a website link for submitting proposals, not a Bluetooth profile.
+- Suggested user interface formats (×1): not an answer: This is not a Bluetooth SIG profile.
+- Support for Absolute volume (×1): not an answer: Absolute volume is a feature within AVRCP rather than a standalone Bluetooth profile.
+- Support for hearing assistance (×1): not an answer: This is a generic feature description rather than a named Bluetooth SIG profile.
+- Sustainability (×1): not an answer: Sustainability is a general topic/page, not a Bluetooth profile.
+- Symbian Belle (×1): not an answer: Symbian Belle is a mobile operating system, not a Bluetooth profile.
+- Symbian Belle based models (×1): not an answer: This refers to phone models running Symbian Belle, not a Bluetooth profile.
+- SyncML (×1): not an answer: SyncML is a data synchronization standard rather than a Bluetooth SIG profile.
+- Terms (×1): not an answer: This is a generic website footer link, not a Bluetooth profile.
+- Terms of use (×1): not an answer: This is a legal terms page, not a Bluetooth profile.
+- Test Case Reference List (×1): not an answer: This is a Bluetooth SIG qualification document, not a Bluetooth profile.
+- Torch 9800 (×1): not an answer: The BlackBerry Torch 9800 is a smartphone model, not a Bluetooth profile.
+- Toyota Camry (×1): not an answer: The Toyota Camry is a car model, not a Bluetooth profile.
+- Toyota Prius (×1): not an answer: The Toyota Prius is a car model, not a Bluetooth profile.
+- Training videos (×1): not an answer: Training videos are website resources, not a Bluetooth profile.
+- Treo Pro (×1): not an answer: The Palm Treo Pro is a smartphone model, not a Bluetooth profile.
+- Typ 8K (×1): not an answer: Typ 8K is a vehicle platform designation, not a Bluetooth profile.
+- URI schemes and formats (×1): not an answer: This is a specification/documentation topic, not a Bluetooth profile.
+- USB HID (×1): not an answer: USB HID is a USB device class specification, not a Bluetooth SIG profile.
+- Unrestricted digital information (×1): not an answer: UDI is an ISDN bearer capability, not a Bluetooth SIG profile.
+- VPA III compact (×1): not an answer: A smartphone/PDA model, not a Bluetooth profile.
+- Validated & recognized test systems (×1): not an answer: A testing program category rather than a Bluetooth profile.
+- Versa (×1): not an answer: A product name (such as a smartwatch or car), not a Bluetooth profile.
+- Videos (×1): not an answer: A generic media category, not a Bluetooth profile.
+- Visteon Corp (×1): not an answer: An automotive electronics supplier, not a Bluetooth profile.
+- Volvo (×1): not an answer: An automobile manufacturer, not a Bluetooth profile.
+- Wayback Machine (×1): not an answer: An Internet Archive web service, not a Bluetooth profile.
+- Webinars (×1): not an answer: A generic website section, not a Bluetooth profile.
+- Who we are (×1): not an answer: A website navigation label, not a Bluetooth profile.
+- Wii (×1): not an answer: A video game console, not a Bluetooth profile.
+- Windows Phone (×1): not an answer: A mobile operating system, not a Bluetooth profile.
+- Wireless Application Protocol (×1): not an answer: WAP is a mobile web protocol suite, not a Bluetooth SIG profile.
+- Working Group events calendar (×1): not an answer: An events calendar label, not a Bluetooth profile.
+- XPERIA X1 (×1): not an answer: A Sony Ericsson smartphone model, not a Bluetooth profile.
+- YouTube (×1): not an answer: A video-sharing platform, not a Bluetooth profile.
+- Zafira Tourer (×1): not an answer: An Opel/Vauxhall car model, not a Bluetooth profile.
+- a-law (×1): not an answer: An audio companding algorithm, not a Bluetooth profile.
+- aptX (×1): not an answer: An audio codec used over A2DP, not a Bluetooth profile itself.
+- bluetooth (×1): not an answer: The wireless standard itself, not a specific Bluetooth profile.
+- bt-common (×1): not an answer: A software package name, not a Bluetooth SIG profile.
+- codecs (×1): not an answer: A generic term for media codecs, not a Bluetooth profile.
+- continuously variable slope delta modulation (×1): not an answer: CVSD is an audio modulation scheme, not a Bluetooth profile.
+- cordless phones (×1): not an answer: A device category rather than the Cordless Telephony Profile (CTP) name or abbreviation.
+- dial-up (×1): not an answer: A generic networking term rather than the Dial-Up Networking (DUN) profile name or abbreviation.
+- digital camera (×1): not an answer: A device category rather than a Bluetooth SIG profile.
+- digital cameras (×1): not an answer: A device category rather than a Bluetooth SIG profile.
+- digital rights management (×1): not an answer: A content protection concept, not a Bluetooth SIG profile.
+- drivers (×1): not an answer: Software components rather than a Bluetooth SIG profile.
+- f0543ccfa816e5b4ccb963aa5bcd33ef4057188d (×1): not an answer: A hexadecimal hash string, not a Bluetooth SIG profile.
+- file (×1): not an answer: Too generic; not a Bluetooth SIG profile name or abbreviation.
+- headset (×1): the model's name 'Headset Profile' is already in the bank: Headset Profile (HSP) is a core Bluetooth SIG profile for mono audio headsets.
+- iOS (×1): not an answer: An operating system, not a Bluetooth SIG profile.
+- infrared (×1): not an answer: A different wireless technology, not a Bluetooth SIG profile.
+- joysticks (×1): not an answer: A device category (covered by HID), not a Bluetooth SIG profile.
+- json (×1): not an answer: A data interchange format, not a Bluetooth SIG profile.
+- keyboards (×1): not an answer: A device category (covered by HID), not a Bluetooth SIG profile.
+- landline (×1): not an answer: A wired telephone network term, not a Bluetooth SIG profile.
+- laptop (×1): not an answer: A device category rather than a Bluetooth SIG profile.
+- latency (×1): not an answer: A performance metric, not a Bluetooth SIG profile.
+- mice (×1): not an answer: A device category (covered by HID), not a Bluetooth SIG profile.
+- mobile phone (×1): not an answer: A device category rather than a Bluetooth SIG profile.
+- mobile phones (×1): not an answer: A device category rather than a Bluetooth SIG profile.
+- modem (×1): not an answer: A device category (dial-up is covered by DUN), not a Bluetooth SIG profile.
+- monaural (×1): not an answer: An audio channel description, not a Bluetooth SIG profile.
+- mono audio (×1): not an answer: An audio mode description, not a Bluetooth SIG profile.
+- nüvifone M10 (×1): not an answer: A smartphone model, not a Bluetooth SIG profile.
+- printers (×1): not an answer: A device category (covered by BPP/HCRP), not a Bluetooth SIG profile.
+- remote control (×1): not an answer: A generic function rather than the Bluetooth SIG profile name (AVRCP).
+- rust (×1): not an answer: A programming language, not a Bluetooth SIG profile.
+- src (×1): not an answer: Not a Bluetooth SIG profile; refers to source or an A2DP/AVRCP role rather than a profile specification.
+- stack (×1): not an answer: Refers to the Bluetooth protocol stack in general, not a specific Bluetooth SIG profile.
+- synchronization (×1): the model's name 'Synchronization Profile' is already in the bank: The Synchronization Profile (SYNCH) is a Bluetooth SIG profile for synchronizing personal information manager data.
+- txt (×1): not an answer: A plain text file extension, not a Bluetooth SIG profile.
+- uuids (×1): not an answer: UUIDs are identifiers used by Bluetooth services and profiles, not a profile themselves.
+- vCards (×1): not an answer: vCard is a contact data format transferred by profiles like OPP or PBAP, not a Bluetooth profile.
+- video projector (×1): not an answer: A device type rather than a defined Bluetooth SIG profile.
+- videoconferencing (×1): not an answer: A general use case rather than a defined Bluetooth SIG profile.
+- walkie-talkie (×1): not an answer: A device or communication style, not a Bluetooth SIG profile.
+- when? (×1): not an answer: Not a Bluetooth SIG profile.
+- Škoda (×1): not an answer: An automobile manufacturer, not a Bluetooth SIG profile.
+- μ-law (×1): not an answer: An audio companding algorithm, not a Bluetooth SIG profile.

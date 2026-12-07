@@ -1,0 +1,460 @@
+# Missed-guess triage: online-shopping-site.md (2026-12-06)
+
+## online-shopping-site · Name an online shopping site
+
+- 3Com (×1): not an answer: 3Com is a networking hardware company, not an online shop.
+- 3D printing marketplace (×1): not an answer: This is a generic category, not a named site.
+- 88DB.com Philippines (×1): not an answer: I cannot confirm this as a notable online store.
+- ASOS.com (×1): the model's name 'ASOS' is **in the Inbox only: still rejected in play**: ASOS is a large online fashion retailer that sells goods online.
+- AboveNet (×1): not an answer: AboveNet was a fiber network provider, not a shop.
+- Actua Corporation (×1): not an answer: Actua was a holding company, not an online store.
+- Adobe (×1): not an answer: Adobe is a software company with no notable online store for goods.
+- Aeroxchange (×1): not an answer: I cannot confirm this as a notable consumer or goods marketplace.
+- Airbnb (×1): not an answer: Airbnb is a lodging booking platform and does not sell goods.
+- Airspan Networks (×1): not an answer: Airspan Networks makes wireless network equipment, not an online shop.
+- Akamai (×1): not an answer: Akamai is a content delivery network company, not a shop.
+- Akamai Technologies (×1): not an answer: Akamai Technologies is a content delivery network company, not a shop.
+- Alexa (×1): not an answer: Alexa is Amazon's voice assistant, not an online store.
+- Alibaba Cloud (×1): not an answer: Alibaba Cloud is a cloud computing service, not a shopping site.
+- Alphabet (×1): not an answer: Alphabet is Google's parent holding company, not a shop.
+- Alphabet Google (×1): not an answer: This refers to Google's parent company, not a shop.
+- AltaVista (×1): not an answer: AltaVista was a search engine, not a shop.
+- Alteon WebSystems (×1): not an answer: Alteon WebSystems made networking equipment, not an online shop.
+- Andrew Filipowski (×1): not an answer: This is a person, not an online shopping site.
+- Angi (×1): not an answer: Angi is a home services marketplace and sells services, not goods.
+- Angi Inc (×1): not an answer: Angi Inc is a home services marketplace and sells services, not goods.
+- Apartment List (×1): not an answer: Apartment List is a rental listings site and does not sell goods.
+- Apple (×1): **to the Inbox** as Apple (npe): Apple operates the Apple Online Store, which sells goods online.
+- Apple iCloud (×1): not an answer: iCloud is a cloud storage service, not a shop.
+- ArtFido (×1): not an answer: I cannot confirm this as a notable online store.
+- Artizone (×1): not an answer: Not a clearly identifiable online shop, so unsure.
+- Artprice (×1): not an answer: An art-market price database, not a shop.
+- Artspace (×1): **to the Inbox** as Artspace (leak): Online marketplace for buying and selling art.
+- Artsy (×1): **to the Inbox** as Artsy (leak): Online art marketplace where people buy artworks.
+- Ask.com (×1): not an answer: A search engine, not a shopping site.
+- Auction (×1): not an answer: A generic word, not a named site.
+- Auctionata (×1): **to the Inbox** as Auctionata (heisenbug): Defunct German online auction marketplace for art and collectibles.
+- Autotrader.com (×1): **to the Inbox** as Autotrader.com (race): Online car classifieds marketplace where people buy vehicles.
+- Avvo (×1): not an answer: A legal services directory, not a shopping site.
+- BMC Software (×1): not an answer: An enterprise software company, not a shopping site.
+- Baidu (×1): not an answer: A search engine, not a notable shopping site.
+- Bandmix (×1): not an answer: A music social network, not a shopping site.
+- Barnebys (×1): not an answer: An auction search aggregator, not a shop.
+- BeatStars (×1): **to the Inbox** as BeatStars (race): Online marketplace where producers sell and license beats.
+- Beenz.com (×1): not an answer: A defunct digital currency and loyalty scheme, not a shop.
+- Beezid (×1): **to the Inbox** as Beezid (heisenbug): Defunct early-2000s online auction site.
+- Beijing (×1): not an answer: A city, not a shopping site.
+- Bellevue (×1): not an answer: A city, not a shopping site.
+- Berlin (×1): not an answer: A city, not a shopping site.
+- BernieSez (×1): not an answer: A political merchandise store without clear notability as an online shop.
+- Bertelsmann Music Group (×1): not an answer: A media company, not an online shop.
+- Besomebody (×1): not an answer: A services marketplace, not a goods shop, and not clearly notable.
+- Bet365 (×1): not an answer: A gambling site, not a shopping site.
+- Beyond (×1): not an answer: Ambiguous; it could mean Beyond.com but the guess does not clearly name it.
+- Bezar (×1): not an answer: Not a recognisable online shop, so unsure.
+- Bid on the City (×1): not an answer: Not a recognised online shopping site.
+- Blazetrak (×1): not an answer: Not a recognised online shopping site.
+- Block (×1): not an answer: Block Inc. is a payments company (Square, Cash App), which is excluded.
+- Bloomberg (×1): not an answer: Financial news and data company, not a shopping site.
+- Bloomberg L.P (×1): not an answer: Financial news and data company, not a shopping site.
+- Blucora (×1): not an answer: Financial and tax software company, not a shopping site.
+- Blue Coat Systems (×1): not an answer: Network security vendor, not a shopping site.
+- Blue Yonder (×1): not an answer: Supply chain software vendor, not a shopping site.
+- Bob Shop (×1): not an answer: Not a recognised online shopping site.
+- BookFinder.com (×1): not an answer: A book price-comparison aggregator, which is excluded.
+- BookScouter.com (×1): not an answer: A textbook price-comparison site, which is excluded.
+- Booking (×1): not an answer: Travel and accommodation booking, not goods shopping.
+- Booksy (×1): not an answer: Appointment booking for beauty and wellness services, not goods shopping.
+- Boston (×1): not an answer: A city, not an online shopping site.
+- Bridge US (×1): not an answer: Not a recognised online shopping site.
+- Brighter (×1): not an answer: Not a recognised online shopping site.
+- Broadband Sports (×1): not an answer: Not a confidently recognised online shopping site.
+- Broadcast.com (×1): not an answer: Streaming media service, not a shopping site.
+- Burlington (×1): **to the Inbox** as Burlington (leak): Burlington is a retailer with an online store, though players would more often think of the city.
+- BuzzFeed (×1): not an answer: Digital media company, not a shopping site.
+- ByteDance (×1): not an answer: Parent company of TikTok, not a shopping site itself.
+- CDK Global (×1): not an answer: Automotive dealership software vendor, not a shopping site.
+- California (×1): not an answer: A US state, not an online shopping site.
+- Cambridge (×1): not an answer: A city, not an online shopping site.
+- CarGurus (×1): **to the Inbox** as CarGurus (leak): CarGurus is an online automotive marketplace and classifieds site for buying and selling cars.
+- Cars.com (×1): **to the Inbox** as Cars.com (leak): Major US online car marketplace and classifieds site where people buy vehicles online.
+- Carvana (×1): **to the Inbox** as Carvana (npe): Well-known online-only used car retailer.
+- Cary (×1): not an answer: A town in North Carolina, not a website.
+- Catawiki (×1): **to the Inbox** as Catawiki (race): Online auction marketplace for collectibles and antiques.
+- Chemdex.com (×1): the model's name 'Chemdex' is already in the bank: Defunct dot-com era online marketplace for laboratory chemicals and supplies.
+- Chicago (×1): not an answer: A city, not a website.
+- Cisco (×1): not an answer: A networking hardware company, not an online shop.
+- CitizenShipper (×1): not an answer: Not a recognised notable online shopping site.
+- Cloud computing (×1): not an answer: A computing model, not a shopping site.
+- Company (×1): not an answer: A generic word, not a named website.
+- Compass (×1): not an answer: A real estate brokerage, not an online store for goods.
+- Coolblue (×1): **to the Inbox** as Coolblue (race): Dutch online retailer of electronics and appliances.
+- Copart (×1): **to the Inbox** as Copart (leak): Online auction marketplace for salvage and used vehicles.
+- Covad (×1): not an answer: A DSL internet service provider, not a shopping site.
+- Credible (×1): not an answer: A loan comparison marketplace, not a shopping site for goods.
+- Crowdspring (×1): not an answer: A crowdsourced design services platform, not a marketplace for goods.
+- Cumberland (×1): not an answer: A place name, not a website.
+- Dallas (×1): not an answer: A city, not a website.
+- DanCenter (×1): not an answer: Not a recognised notable online shopping site.
+- Dania Beach (×1): not an answer: A city in Florida, not a website.
+- Delaware (×1): not an answer: A US state, not a website.
+- Denver (×1): not an answer: A city, not a website.
+- Digex (×1): not an answer: A web hosting company, not a shopping site.
+- Divine (×1): not an answer: An internet services firm, not an online shop.
+- DocuSign (×1): not an answer: An electronic signature service, not a shopping site.
+- DoneDeal (×1): **to the Inbox** as DoneDeal (leak): Irish online classifieds and marketplace for buying and selling goods.
+- DoorDash (×1): **to the Inbox** as DoorDash (npe): App where people order groceries and retail goods online for delivery.
+- Doorstep (×1): not an answer: Not a clearly identifiable online shopping site.
+- DoubleClick (×1): not an answer: Google's ad-serving platform, not a shopping site.
+- Dropbox (×1): not an answer: File storage and sync service, not a shopping site.
+- Dublin (×1): not an answer: A city, not a website or app.
+- E-commerce (×1): not an answer: A general concept, not a named online shopping site.
+- ERowz (×1): not an answer: Not a recognised online shopping site.
+- Employees (×1): not an answer: Not a website or app.
+- Euronext Amsterdam (×1): not an answer: A stock exchange, not a shopping site.
+- EverQuote (×1): not an answer: Insurance quote comparison and lead-generation service, not a shopping site.
+- Excite (×1): not an answer: Web portal and search engine, not primarily a shopping site.
+- Exec (×1): not an answer: Not a website or app.
+- Expedia (×1): not an answer: Travel booking site, not a site for buying goods.
+- Facebook (×1): not an answer: Social network; only its Marketplace feature sells goods, and the main site is not a shopping site.
+- FanSnap (×1): not an answer: Unsure of its scope as a shopping site.
+- Farfetch (×1): **to the Inbox** as Farfetch (leak): Online marketplace for luxury fashion from boutiques worldwide.
+- Farmigo (×1): **to the Inbox** as Farmigo (race): Defunct online marketplace for local food from farms.
+- Fees charged to campers (×1): not an answer: A fee type, not a website or app.
+- Fees charged to renter (×1): not an answer: A fee type, not a website or app.
+- Fees charged to sellers (×1): not an answer: A fee type, not a website or app.
+- Field Nation (×1): not an answer: Marketplace for freelance technicians' services, not goods.
+- Firstpex (×1): not an answer: Not a recognised online shopping site.
+- Fiverr (×1): not an answer: Freelance services marketplace, not a marketplace for goods.
+- Flashnotes (×1): not an answer: Not a recognised online shopping site.
+- Flexport (×1): not an answer: Freight forwarding and logistics company, not a site for buying goods.
+- FlipKey (×1): not an answer: Vacation rental booking site, not a shopping site.
+- Flooz.com (×1): not an answer: Defunct online currency for buying gifts, not a shopping site itself.
+- Forcepoint (×1): not an answer: Cybersecurity company, not a shopping site.
+- Fort Lauderdale (×1): not an answer: A city in Florida.
+- Freeads.co.uk (×1): **to the Inbox** as Freeads.co.uk (heisenbug): UK online classifieds site, and classifieds are accepted.
+- Freei (×1): not an answer: Not a known online shopping site.
+- Freelancer (×1): not an answer: Freelance services marketplace for hiring, not for buying goods.
+- Freightos (×1): not an answer: Freight booking marketplace, not a goods shopping site.
+- G-Market (×1): **to the Inbox** as Gmarket (race): Major South Korean online marketplace.
+- Gadzoox (×1): not an answer: Former storage networking company, not a shopping site.
+- GameTZ.com (×1): not an answer: Not a known notable online shopping site.
+- Gametime (×1): not an answer: Event ticket app, and tickets are not goods.
+- Geebo (×1): **to the Inbox** as Geebo (heisenbug): Online classifieds site, and classifieds are accepted.
+- Geeknet (×1): not an answer: Company that owned ThinkGeek, not itself a buying website.
+- GeoCities (×1): not an answer: Defunct web hosting service, not a shopping site.
+- Getaround (×1): not an answer: Peer-to-peer car rental platform, not a goods shopping site.
+- Go.com (×1): not an answer: Former Disney web portal, not a shopping site.
+- GoDaddy (×1): not an answer: Domain registrar and web hosting company.
+- GoTo (×1): not an answer: Indonesian ride-hailing and fintech company, not itself a shopping site.
+- Google (×1): not an answer: Search engine, not an online shopping site.
+- Grab (×1): not an answer: Ride-hailing and delivery super app, not primarily a shopping site.
+- GreenPal (×1): not an answer: Lawn care booking app, not a goods shopping site.
+- GreenXchange (×1): not an answer: Platform for licensing sustainable intellectual property, not goods.
+- GroupPrice (×1): not an answer: Not a known notable online shopping site.
+- Grubhub (×1): **to the Inbox** as Grubhub (leak): Food-ordering app where users buy meals online, though it is delivery rather than goods shopping.
+- Gumroad (×1): **to the Inbox** as Gumroad (race): Online marketplace where creators sell digital products directly to buyers.
+- Guru.com (×1): not an answer: Freelance services marketplace, not a site for buying goods.
+- GuruWalk (×1): not an answer: Booking platform for free walking tours, not goods shopping.
+- Hamburg (×1): not an answer: A city, not an online shopping site.
+- Handspring (×1): not an answer: Handheld computer maker, not an online shop.
+- Hangzhou (×1): not an answer: A city, not an online shopping site.
+- Headquarters (×1): not an answer: Generic word, not a named online shop.
+- HealthCare.gov (×1): not an answer: Government health insurance marketplace, not a shop for goods.
+- Healtheon (×1): not an answer: Early name of a health information company, not a shop.
+- Hepsiburada (×1): **to the Inbox** as Hepsiburada (race): Turkish e-commerce marketplace selling a wide range of goods online.
+- Her-Age (×1): not an answer: No known online shopping site by this name.
+- Hipcamp (×1): not an answer: Campsite and land booking platform, not goods shopping.
+- HomeAdvisor (×1): not an answer: Platform for booking home-repair professionals, not goods shopping.
+- HomeAway (×1): not an answer: Vacation rental booking platform, not goods shopping.
+- Houston (×1): not an answer: A city, not an online shopping site.
+- Houzz (×1): **to the Inbox** as Houzz (leak): Home goods and furniture marketplace with an online shop.
+- Huione Group (×1): not an answer: Fintech and payment group; its marketplace is secondary and it is not a clear shopping site.
+- Huuto.net (×1): **to the Inbox** as Huuto.net (race): Finnish online auction and classifieds marketplace.
+- Illinois (×1): not an answer: A US state, not an online shopping site.
+- InSoil (×1): not an answer: No known online shopping site by this name.
+- IndieBox (×1): **to the Inbox** as IndieBox (heisenbug): Former online retailer and subscription box service for indie games.
+- Infor (×1): not an answer: Enterprise software company, not an online shop.
+- Infoseek (×1): not an answer: Defunct search engine and portal, not a shopping site.
+- Inside.com (×1): not an answer: News app, not an online shop.
+- Instacart (×1): **to the Inbox** as Instacart (leak): Online grocery marketplace where customers order goods from partner stores for delivery.
+- Intel (×1): not an answer: Semiconductor manufacturer, not an online store.
+- Internet (×1): not an answer: A network, not a named shopping site.
+- Internet America (×1): not an answer: Internet service provider, not a shopping site.
+- Irving (×1): not an answer: A city in Texas.
+- Italic (×1): not an answer: A typeface style, not a website.
+- J2 Global (×1): not an answer: Cloud communications and fax services company, not a shopping site.
+- Jacksonville (×1): not an answer: A city in Florida.
+- Jakarta (×1): not an answer: A city, the capital of Indonesia.
+- Jeju City (×1): not an answer: A city on Jeju Island, South Korea.
+- Jetsuite (×1): not an answer: Private jet charter company, not an online shop for goods.
+- Julie Wainwright (×1): not an answer: A person, not a website.
+- Juno Online Services (×1): not an answer: Defunct internet service provider, not a shopping site.
+- Kakao (×1): not an answer: Korean messaging and internet platform company, not primarily an online shop.
+- Kaleil Isaza Tuzman (×1): not an answer: A person, not a website.
+- Kaplan (×1): not an answer: Education and test-preparation company, not an online shop.
+- Ken Fox (×1): not an answer: A person, not a website.
+- Key reseller (×1): not an answer: A generic term, not a named site.
+- Kiss (×1): not an answer: A rock band and a beauty brand, not an online shop.
+- Klarna (×1): not an answer: A payment and buy-now-pay-later system, which is excluded.
+- Kuaishou (×1): not an answer: Primarily a short-video social app, not an online shop.
+- Kuala Lumpur (×1): not an answer: A city, the capital of Malaysia.
+- Kwai (×1): not an answer: A short-video app operated by Kuaishou, not an online shop.
+- Lastminute.com (×1): not an answer: Primarily a travel booking site, not a shop for goods.
+- LegalMatch (×1): not an answer: A legal services matching platform, not a shopping site.
+- LendingTree (×1): not an answer: A loan-comparison marketplace, not a site for buying goods.
+- LexShares (×1): not an answer: A litigation-finance platform, not a shopping site.
+- Linux (×1): not an answer: An operating system kernel, not a shopping site.
+- LiquidSpace (×1): not an answer: An office-space booking marketplace, not a site for buying goods.
+- Liquidity Services (×1): **to the Inbox** as Liquidity Services (race): Operated online surplus-goods auction marketplaces such as GovDeals and Liquidation.com.
+- Lisbon (×1): not an answer: A city.
+- LivingSocial (×1): **to the Inbox** as LivingSocial (npe): A well-known daily-deals and online shopping site, now defunct as a standalone service.
+- Lixtor (×1): not an answer: Not a recognised online shopping site.
+- LogMeIn (×1): not an answer: Remote-access software, not a shopping site.
+- London (×1): not an answer: A city.
+- LookSmart (×1): not an answer: A search and advertising company, not a shopping site.
+- Los Angeles (×1): not an answer: A city.
+- Los Gatos (×1): not an answer: A town.
+- Lucent Technologies (×1): not an answer: A telecom equipment maker, not a shopping site.
+- Lycos (×1): not an answer: A search portal, not primarily a shopping site.
+- Lyft (×1): not an answer: A ride-hailing service, not a shopping site.
+- MFG.com (×1): **to the Inbox** as MFG.com (race): A B2B online marketplace for buying manufactured parts and services.
+- MadBid (×1): **to the Inbox** as MadBid (race): An online bidding marketplace for consumer goods, now defunct.
+- Maker's Row (×1): not an answer: A sourcing platform connecting brands with manufacturers, not a shopping site.
+- Manion's (×1): not an answer: Not a recognised online shopping site.
+- MarchFirst (×1): not an answer: An internet consultancy, not a shopping site.
+- Market cap (×1): not an answer: A financial term, not a site.
+- MarketAxess (×1): not an answer: A bond-trading platform, not a shopping site.
+- Marketspace (×1): not an answer: Not a recognised online shopping site.
+- Match Group (×1): not an answer: A dating-app company, not a shopping site.
+- Mattel (×1): not an answer: Toy company, not an online shopping site.
+- Media (×1): not an answer: A generic word, not a named online shopping site.
+- Meituan (×1): **to the Inbox** as Meituan (race): Chinese platform whose Meituan Mall and group-buying services are a notable online marketplace.
+- Menlo Park (×1): not an answer: A city in California.
+- Meta (×1): not an answer: Parent company of Facebook, not an online shopping site.
+- Meta Facebook (×1): not an answer: Not a clean named instance; social network, not a shopping site.
+- Michael J. Saylor (×1): not an answer: A person, not a website.
+- Michael Loren Mauldin (×1): not an answer: A person, not a website.
+- MicroStrategy (×1): not an answer: Business intelligence software company.
+- Microsoft (×1): not an answer: Software company, not an online shopping site.
+- Microsoft Azure (×1): not an answer: Cloud computing platform, not a shopping site.
+- Midvale (×1): not an answer: A place name, not a website.
+- Modo (×1): not an answer: Not a recognised online shopping site.
+- Monster.com (×1): not an answer: Job board, not a shopping site.
+- Moscow (×1): not an answer: A city, not a website.
+- Mountain View (×1): not an answer: A city in California, not a website.
+- Move Loot (×1): not an answer: Not a recognised online shopping site.
+- Name (×1): not an answer: A generic word, not a named website.
+- Nanjing (×1): not an answer: A city in China, not a website.
+- Naver (×1): **to the Inbox** as Naver (race): Korean portal whose Naver Shopping and Smart Store are notable online marketplaces.
+- Net2Phone (×1): not an answer: VoIP telephony service, not a shopping site.
+- NetBank (×1): not an answer: Online bank, not a shopping site.
+- NetEase (×1): **to the Inbox** as NetEase (heisenbug): Chinese internet company whose Yanxuan and Kaola were notable online shops.
+- NetZero (×1): not an answer: Former internet service provider, not a shopping site.
+- Netflix (×1): not an answer: Streaming service, not a shopping site.
+- Netscape (×1): not an answer: A web browser company, not a shopping site.
+- Network Solutions (×1): not an answer: A domain registrar and web hosting provider, not a shop.
+- New York (×1): not an answer: A place, not an online shopping site.
+- New York City (×1): not an answer: A place, not an online shopping site.
+- Newtown (×1): not an answer: A place, not an online shopping site.
+- NexTag (×1): not an answer: A price-comparison site, which the prompt excludes.
+- Nomad Health (×1): not an answer: A healthcare staffing platform, not a shop.
+- Norwalk (×1): not an answer: A place, not an online shopping site.
+- Notehall (×1): not an answer: Unsure whether it was a notable online store, so not counted.
+- Offers.com (×1): not an answer: A coupon and deals site rather than a store.
+- Online auction websites (×1): not an answer: A generic category, not a named site.
+- Online brokerages (×1): not an answer: A generic category of financial firms, not a named site.
+- Online marketplace (×1): not an answer: A generic category, not a named site.
+- Oodle (×1): **to the Inbox** as Oodle (race): A classifieds marketplace, which the prompt includes.
+- Openbay (×1): not an answer: Unsure of a notable online store by this name, so not counted.
+- Opendoor (×1): not an answer: A home-buying company, not a shop for goods.
+- Ottawa (×1): not an answer: A city, not an online shopping site.
+- Otto Group (×1): the model's name 'Otto' is **in the Inbox only: still rejected in play**: Otto.de is a major German online retailer run by the Otto Group.
+- Outgrow.me (×1): not an answer: A content and quiz-builder platform, not a shop.
+- Outschool (×1): not an answer: An online learning platform, not a shop for goods.
+- PDD Holdings (×1): not an answer: A holding company; its shop is Temu, which is the site to name.
+- PFSweb (×1): not an answer: An e-commerce fulfillment service provider, not a shop.
+- Palm (×1): not an answer: A handheld computer maker, not an online shop.
+- Patch of Land (×1): not an answer: A land and real estate listing site, not a goods shop.
+- PayPal (×1): not an answer: A payment system, which the prompt excludes.
+- Pickle (×1): not an answer: Not an online shopping site.
+- Pinterest (×1): not an answer: Primarily a visual social discovery platform, not a shopping site.
+- Pixelon (×1): not an answer: A video streaming service, not a shopping site.
+- Pleasanton (×1): not an answer: A city in California.
+- Polyvore (×1): **to the Inbox** as Polyvore (race): Defunct fashion site where users built collages of products linked for purchase.
+- Porch (×1): not an answer: A home services and insurance platform, not a goods shopping site.
+- Preply (×1): not an answer: A language tutoring marketplace, not a goods shopping site.
+- Prodigy (×1): not an answer: An education game or ISP, not a shopping site.
+- PropSwap (×1): not an answer: A real estate swap platform, not a goods shopping site.
+- Prosper Marketplace (×1): not an answer: A peer-to-peer lending platform, not a shopping site.
+- Pseudo.com (×1): not an answer: A video and social media site, not a shopping site.
+- Public Square (×1): not an answer: A fintech and social platform, not a shopping site.
+- Public exchange (×1): not an answer: A generic term, not a named shopping site.
+- Puls (×1): not an answer: No known notable online shopping site by this name.
+- Qualcomm (×1): not an answer: A semiconductor company, not a shopping site.
+- Quartzy (×1): not an answer: Lab management software, not a consumer shopping site.
+- Quicksales (×1): not an answer: No known notable online shopping site by this name.
+- Rackspace (×1): not an answer: A cloud hosting provider, not a shopping site.
+- Radvision (×1): not an answer: A videoconferencing company, not a shopping site.
+- Raise.com (×1): **to the Inbox** as Raise (heisenbug): A marketplace for buying discounted gift cards online.
+- Rank (×1): not an answer: A generic word, not a named shopping site.
+- Razorfish (×1): not an answer: A digital advertising agency, not a shopping site.
+- Real estate in Pakistan (×1): not an answer: A general market, not a named site.
+- RealSelf (×1): not an answer: A cosmetic procedure review site, not a shopping site.
+- Rebrickable (×1): not an answer: A LEGO parts inventory and planning tool, not a shop.
+- Redback Networks (×1): not an answer: A networking hardware company, not an online store.
+- Redwood City (×1): not an answer: A city in California.
+- Register.com (×1): not an answer: A domain registrar and web hosting provider, not a shopping site.
+- Reissued.com (×1): not an answer: No notable online store is known under this name.
+- Rent.com (×1): **to the Inbox** as Rent.com (race): A defunct online classifieds site for rental listings, which the category includes.
+- Reston (×1): not an answer: A town in Virginia.
+- Revenue (×1): not an answer: A financial term, not a website.
+- Riders Share (×1): not an answer: A carpool and ridesharing service, not a shopping site.
+- Ridesharing companies (×1): not an answer: A generic category of transport services, not a named shopping site.
+- Right Media (×1): not an answer: An online advertising exchange, not a shopping site.
+- Rio de Janeiro (×1): not an answer: A city in Brazil.
+- Ritmoteca.com (×1): not an answer: No notable online store is known under this name.
+- RoomSync (×1): not an answer: A roommate-matching service, not a shopping site.
+- Rotterdam (×1): not an answer: A city in the Netherlands.
+- Rubrikk Group (×1): not an answer: No notable online store is known under this name.
+- Salesforce (×1): not an answer: A CRM software company, not an online store.
+- Salesforce.com (×1): not an answer: A CRM software company, not an online store.
+- San Antonio (×1): not an answer: A city in Texas.
+- San Francisco (×1): not an answer: A city in California.
+- San Jose (×1): not an answer: A city in California.
+- San Mateo (×1): not an answer: A city in California.
+- Santa Clara (×1): not an answer: A city in California.
+- Santa Monica (×1): not an answer: A city in California.
+- Savvis (×1): not an answer: A data center and hosting company, not an online store.
+- Science Exchange (×1): not an answer: A marketplace for research services rather than goods, so it is not a shopping site.
+- Scientist.com (×1): not an answer: It is a marketplace for outsourced research services, not goods.
+- Scottsdale (×1): not an answer: It is a city in Arizona.
+- Scout Electromedia (×1): not an answer: It is a digital marketing company, not a shopping site.
+- Scripted (×1): not an answer: It is a freelance content marketplace, not a shopping site.
+- Sea Limited (×1): not an answer: It is a holding company; its shopping site, Shopee, is the answer rather than the parent.
+- Seattle (×1): not an answer: It is a city in Washington state.
+- SelectQuote (×1): not an answer: It is an insurance comparison and brokerage service.
+- Seongnam (×1): not an answer: It is a city in South Korea.
+- Seoul (×1): not an answer: It is a city in South Korea.
+- ServiceNow (×1): not an answer: It is an enterprise software company.
+- Shanghai (×1): not an answer: It is a city in China.
+- Shenzhen (×1): not an answer: It is a city in China.
+- Shift Technologies (×1): **to the Inbox** as Shift Technologies (leak): Shift was an online used-car retailer that sold vehicles through its website before it collapsed in 2023.
+- Shiftgig (×1): not an answer: It is a gig-work staffing app, not a shopping site.
+- ShopStyle (×1): not an answer: It is a fashion shopping search and aggregator site, which is excluded like a price-comparison service.
+- Shopify (×1): not an answer: It is an e-commerce platform for merchants, not a shop buyers purchase from.
+- Shoptiques (×1): **to the Inbox** as Shoptiques (race): Shoptiques was an online marketplace for independent boutique fashion.
+- Shpoonkle (×1): not an answer: It is not a recognised shopping site.
+- Shustir (×1): not an answer: I cannot identify it as a real shopping site.
+- Sina Corp (×1): not an answer: It is a Chinese internet portal company, not primarily a shopping site.
+- Singapore (×1): not an answer: It is a country.
+- Sittercity.com (×1): not an answer: It is a childcare booking marketplace, not a shopping site.
+- Skillshare (×1): not an answer: It is an online learning platform.
+- Skroutz (×1): not an answer: It is a Greek price-comparison site, which is excluded.
+- Snap (×1): not an answer: It is the company behind Snapchat, not a shopping site.
+- Snapwire (×1): not an answer: Not a known online shopping site.
+- SoHo (×1): not an answer: A Manhattan neighborhood, not an online shop.
+- Software Advice (×1): not an answer: A software review and comparison site that sells no goods.
+- Soko Glam (×1): **to the Inbox** as Soko Glam (race): A Korean beauty retailer that sold its products mainly through its online store.
+- Southlake (×1): not an answer: A city in Texas.
+- SpareFoot (×1): not an answer: A marketplace for booking self-storage units, not goods.
+- Spotify (×1): not an answer: A music streaming service, not a shop.
+- StarTimes GO (×1): not an answer: A TV service app, not a shopping site.
+- Startup.com (×1): not an answer: A documentary about a dot-com startup, not a shop.
+- Steady (×1): not an answer: A gig and income platform, not a shopping site.
+- Stitch Fix (×1): **to the Inbox** as Stitch Fix (leak): An online clothing retailer with personal styling and subscription boxes.
+- Stockholm (×1): not an answer: A city in Sweden.
+- Stoke-on-Trent (×1): not an answer: A city in England.
+- Stringr (×1): not an answer: No known shopping site by this name.
+- Stripe (×1): not an answer: A payment system, which is excluded.
+- StubHub (×1): **to the Inbox** as StubHub (leak): A ticket resale marketplace where people buy tickets, which count as goods, online.
+- Student.com (×1): not an answer: A student housing booking platform, not goods.
+- Subvert (×1): not an answer: Not a shopping site; it is a word.
+- Sun Microsystems (×1): not an answer: A computer hardware and software company, not an online shop.
+- Suning.com (×1): **to the Inbox** as Suning.com (race): A major Chinese online retailer.
+- Sunnyvale (×1): not an answer: A city in California.
+- SwoopThat.com (×1): not an answer: No notable shopping site by this name is known.
+- Swoopo (×1): **to the Inbox** as Swoopo (heisenbug): A defunct penny auction site where people bid on goods online.
+- Taskrabbit (×1): not an answer: A marketplace for hiring people for tasks, which are services rather than goods.
+- Telefónica (×1): not an answer: A telecommunications company, not an online shop.
+- Tempe (×1): not an answer: A city in Arizona, not an online shop.
+- Tencent (×1): not an answer: A tech conglomerate without a notable online store of its own.
+- Texas (×1): not an answer: A US state, not an online shop.
+- The Bash (×1): not an answer: Not a real online shopping site.
+- The Grommet (×1): **to the Inbox** as Grommet (race): Grommet was a US online gift shop (grommet.com).
+- The Learning Company (×1): not an answer: A educational software publisher, not an online store.
+- The Stars Group (×1): not an answer: A gambling company, not an online shop.
+- The Who (×1): not an answer: A rock band.
+- TheFind.com (×1): not an answer: A price-comparison site, which the prompt excludes.
+- Thomas Register (×1): not an answer: An industrial supplier directory rather than a shop where people buy online.
+- Thrilling (×1): not an answer: An adjective, not a site.
+- Thumbtack (×1): not an answer: A services marketplace for hiring professionals, not for buying goods.
+- TickPick (×1): **to the Inbox** as TickPick (race): TickPick is an online ticket marketplace, which counts as a marketplace.
+- TicketIQ (×1): not an answer: A ticket price-comparison search engine, which the prompt excludes.
+- TodayTix (×1): **to the Inbox** as TodayTix (race): TodayTix is an online app for buying discounted theatre tickets.
+- Tokyo (×1): not an answer: A city in Japan.
+- Toptal (×1): not an answer: A freelancer talent network for services, not goods.
+- Toronto (×1): not an answer: A city in Canada.
+- Tradegood (×1): not an answer: No known notable online shopping site by this name.
+- Tradera (×1): **to the Inbox** as Tradera (race): Tradera is a Swedish online auction and marketplace site.
+- Tradeweb (×1): not an answer: A financial trading platform, not a shop.
+- Tradex Technologies (×1): not an answer: B2B procurement software, not an online shop.
+- Tradus (×1): **to the Inbox** as Tradus (race): Tradus is an Indian B2B online marketplace for goods.
+- Transmeta (×1): not an answer: A former chip designer, not an online shop.
+- Travelport (×1): not an answer: A travel booking distribution system, not a goods shop.
+- Travelzoo (×1): not an answer: A travel-deals publisher and aggregator that links to merchants rather than running a goods shop.
+- Trip.com (×1): not an answer: An online travel agency for flights and hotels, not a goods marketplace.
+- Tripadvisor (×1): not an answer: A travel review and booking site that sells no goods.
+- Turo (×1): not an answer: A peer-to-peer car-rental marketplace, which rents vehicles rather than selling goods.
+- Twice (×1): not an answer: Not a clearly identifiable online shopping site.
+- Twilio (×1): not an answer: A cloud communications API platform, not a shop.
+- Twitter (×1): not an answer: A social network with no online store.
+- USWeb (×1): not an answer: A 1990s web-services agency, not a shop.
+- USell (×1): not an answer: Not a clearly identifiable online shopping site.
+- UShip (×1): not an answer: A freight-shipping marketplace that moves goods but does not sell them.
+- Uber (×1): not an answer: A ride-hailing and delivery platform, not an online shop.
+- Udemy (×1): not an answer: An online course platform that sells no goods.
+- Unbabel (×1): not an answer: A translation service, not a shop.
+- UpCounsel (×1): not an answer: A legal-services marketplace, not a goods shop.
+- Upstart Holdings (×1): not an answer: A lending and AI-credit company, not a shop.
+- Upwork (×1): not an answer: A freelance services marketplace that sells no goods.
+- Usinternetworking Inc (×1): not an answer: A 1990s application-hosting provider, not a shop.
+- VWorker (×1): not an answer: Not a clearly identifiable online shopping site.
+- Vacatia (×1): not an answer: A vacation-ownership resale and travel company, not a goods shop.
+- VarageSale (×1): **to the Inbox** as VarageSale (race): A real local buy-and-sell marketplace app for used goods.
+- Verbling (×1): not an answer: A language tutoring platform, not a shop.
+- Verio (×1): not an answer: A web-hosting provider, not a shop.
+- Verisign (×1): not an answer: A domain-registry and security company with no online store.
+- Verizon (×1): **to the Inbox** as Verizon (leak): A telecom carrier with a notable online store selling phones and devices.
+- Vetster (×1): not an answer: A telehealth service for veterinary consultations, not a shop.
+- Vignette Corporation (×1): not an answer: Enterprise content-management software company, not a shopping site.
+- VoIP (×1): not an answer: A voice-over-internet technology, not a shopping site.
+- VolunteerMatch (×1): not an answer: Volunteer-matching service, not a shopping site.
+- Vrbo (×1): not an answer: Vacation-rental booking platform for lodging, not a marketplace for goods.
+- Vroom.com (×1): the model's name 'Vroom' is already in the bank: Vroom was a real online-only used car retailer.
+- WabiSabiLabi (×1): not an answer: Not a recognised online shopping site.
+- WebMD (×1): not an answer: Health information website, not a shopping site.
+- Whop.com (×1): not an answer: Creator platform for digital products; unsure it qualifies as a notable online store.
+- Wolves of Freeport (×1): not an answer: Not a recognised online shopping site.
+- Workday (×1): not an answer: Enterprise HR and finance software, not a shopping site.
+- Working Not Working (×1): not an answer: Not a recognised online shopping site.
+- Xceed (×1): not an answer: Not a recognised online shopping site.
+- Yahoo (×1): **to the Inbox** as Yahoo Shopping (leak): Yahoo Shopping and Yahoo Auctions were real Yahoo online stores, though Yahoo itself is a portal.
+- Yahoo! (×1): already added to the Inbox earlier in this run: Yahoo Shopping and Yahoo Auctions were real Yahoo online stores, though Yahoo itself is a portal.
+- Yandex (×1): **to the Inbox** as Yandex Market (race): Yandex Market is a real Russian online marketplace run by Yandex.
+- Yardsellr (×1): **to the Inbox** as Yardsellr (heisenbug): Yardsellr is a real online yard-sale and classifieds marketplace.
+- Yellowpages.com (×1): not an answer: Business directory, not a shopping site.
+- Yoogi's Closet (×1): not an answer: Not a recognised online shopping site.
+- Zillow (×1): not an answer: Real-estate listings site, not a shopping site for goods.
+- ZipRecruiter (×1): not an answer: Job-search site, not a shopping site.
+- Zocdoc (×1): not an answer: Doctor-booking service, not a shopping site.
+- Zoom Video (×1): not an answer: Video-conferencing software, not a shopping site.
+- Zumper.com (×1): not an answer: Rental-listings site, not a shopping site for goods.
+- Zwaggle (×1): not an answer: Not a recognised online shopping site.
+- Zynga (×1): not an answer: Video game developer, not a shopping site.
+- eGain (×1): not an answer: eGain is a customer engagement software company, not an online shopping site.
+- govWorks (×1): not an answer: govWorks is a government services portal, not an online shop.
+- iTunes (×1): **to the Inbox** as iTunes (leak): Apple's iTunes Store sold music, movies, and apps online, though most players would not think of it as a shopping site.
+- iVillage (×1): not an answer: iVillage was primarily a women's content portal, and its shopping section is not notable enough to count.
+- iWon (×1): not an answer: iWon was a search portal and prize-giveaway site, not a shopping site.
+- theGlobe.com (×1): not an answer: theGlobe.com was an early web community and portal, not a notable online store.

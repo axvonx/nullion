@@ -11,7 +11,7 @@
   "name": "Borg",
   "aliases": [
    "BorgBackup",
-   "borg backup"
+   "Borg Backup"
   ],
   "sub_kind": "file and directory backup tools",
   "depth": "common"
@@ -27,36 +27,27 @@
  {
   "name": "Duplicity",
   "aliases": [
-   "duplicity backup"
+   "duply"
   ],
   "sub_kind": "file and directory backup tools",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "rsnapshot",
-  "aliases": [
-   "rsnapshot backup"
-  ],
+  "aliases": [],
   "sub_kind": "file and directory backup tools",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Duplicati",
   "aliases": [],
   "sub_kind": "file and directory backup tools",
-  "depth": "common"
- },
- {
-  "name": "Kopia",
-  "aliases": [],
-  "sub_kind": "file and directory backup tools",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "rdiff-backup",
   "aliases": [
-   "rdiff backup",
-   "rdiffbackup"
+   "rdiff backup"
   ],
   "sub_kind": "file and directory backup tools",
   "depth": "mid"
@@ -64,7 +55,7 @@
  {
   "name": "BackupPC",
   "aliases": [
-   "backup pc"
+   "Backup PC"
   ],
   "sub_kind": "file and directory backup tools",
   "depth": "mid"
@@ -81,33 +72,27 @@
   "name": "Déjà Dup",
   "aliases": [
    "Deja Dup",
-   "dejadup"
+   "deja-dup"
   ],
-  "sub_kind": "file and directory backup tools",
-  "depth": "mid"
- },
- {
-  "name": "Vorta",
-  "aliases": [],
   "sub_kind": "file and directory backup tools",
   "depth": "mid"
  },
  {
   "name": "UrBackup",
   "aliases": [
-   "ur backup"
+   "Ur Backup"
   ],
   "sub_kind": "file and directory backup tools",
   "depth": "mid"
  },
  {
-  "name": "Tarsnap",
+  "name": "Kopia",
   "aliases": [],
   "sub_kind": "file and directory backup tools",
   "depth": "deep"
  },
  {
-  "name": "Duplicacy",
+  "name": "Vorta",
   "aliases": [],
   "sub_kind": "file and directory backup tools",
   "depth": "deep"
@@ -123,15 +108,7 @@
  {
   "name": "Attic",
   "aliases": [
-   "attic backup"
-  ],
-  "sub_kind": "file and directory backup tools",
-  "depth": "deep"
- },
- {
-  "name": "Burp",
-  "aliases": [
-   "burp backup"
+   "Attic backup"
   ],
   "sub_kind": "file and directory backup tools",
   "depth": "deep"
@@ -144,23 +121,23 @@
  },
  {
   "name": "ZBackup",
+  "aliases": [
+   "zbackup"
+  ],
+  "sub_kind": "file and directory backup tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Burp",
+  "aliases": [
+   "Burp backup"
+  ],
+  "sub_kind": "file and directory backup tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Duplicacy",
   "aliases": [],
-  "sub_kind": "file and directory backup tools",
-  "depth": "deep"
- },
- {
-  "name": "dar",
-  "aliases": [
-   "Disk ARchive"
-  ],
-  "sub_kind": "file and directory backup tools",
-  "depth": "deep"
- },
- {
-  "name": "Areca Backup",
-  "aliases": [
-   "Areca"
-  ],
   "sub_kind": "file and directory backup tools",
   "depth": "deep"
  },
@@ -173,9 +150,17 @@
   "depth": "deep"
  },
  {
+  "name": "HashBackup",
+  "aliases": [
+   "Hash Backup"
+  ],
+  "sub_kind": "file and directory backup tools",
+  "depth": "deep"
+ },
+ {
   "name": "Bacula",
   "aliases": [
-   "bacula backup"
+   "Bacula Community"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "common"
@@ -192,8 +177,7 @@
  {
   "name": "Acronis",
   "aliases": [
-   "Acronis Cyber Protect",
-   "Acronis Backup"
+   "Acronis Cyber Protect"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "common"
@@ -202,35 +186,10 @@
   "name": "Amanda",
   "aliases": [
    "AMANDA",
-   "Advanced Maryland Automatic Network Disk Archiver"
+   "Zmanda"
   ],
   "sub_kind": "enterprise backup suites and services",
-  "depth": "common"
- },
- {
-  "name": "Veritas NetBackup",
-  "aliases": [
-   "NetBackup",
-   "Symantec NetBackup"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "common"
- },
- {
-  "name": "Commvault",
-  "aliases": [
-   "Commvault Backup"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "common"
- },
- {
-  "name": "Cohesity",
-  "aliases": [
-   "Cohesity DataProtect"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Bareos",
@@ -239,11 +198,46 @@
   "depth": "mid"
  },
  {
+  "name": "Veritas NetBackup",
+  "aliases": [
+   "NetBackup",
+   "Symantec NetBackup"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Commvault",
+  "aliases": [
+   "Commvault Backup",
+   "Simpana"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "mid"
+ },
+ {
   "name": "IBM Spectrum Protect",
   "aliases": [
-   "Tivoli Storage Manager",
    "TSM",
-   "IBM TSM"
+   "Tivoli Storage Manager"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Dell NetWorker",
+  "aliases": [
+   "NetWorker",
+   "EMC NetWorker",
+   "Legato NetWorker"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "mid"
+ },
+ {
+  "name": "Cohesity",
+  "aliases": [
+   "Cohesity DataProtect"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "mid"
@@ -255,45 +249,50 @@
   "depth": "mid"
  },
  {
-  "name": "AWS Backup",
-  "aliases": [
-   "Amazon Backup"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "mid"
- },
- {
-  "name": "Azure Backup",
-  "aliases": [
-   "Microsoft Azure Backup"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "mid"
- },
- {
-  "name": "Dell EMC NetWorker",
-  "aliases": [
-   "NetWorker",
-   "Legato NetWorker",
-   "Dell Networker"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "deep"
- },
- {
   "name": "Veritas Backup Exec",
   "aliases": [
    "Backup Exec",
    "Symantec Backup Exec"
   ],
   "sub_kind": "enterprise backup suites and services",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Arcserve",
   "aliases": [
-   "ARCserve Backup",
+   "ARCserve",
    "CA ARCserve"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "deep"
+ },
+ {
+  "name": "HYCU",
+  "aliases": [],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "deep"
+ },
+ {
+  "name": "Dell Avamar",
+  "aliases": [
+   "Avamar",
+   "EMC Avamar"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "deep"
+ },
+ {
+  "name": "Druva",
+  "aliases": [
+   "Druva inSync"
+  ],
+  "sub_kind": "enterprise backup suites and services",
+  "depth": "deep"
+ },
+ {
+  "name": "Retrospect",
+  "aliases": [
+   "EMC Retrospect"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "deep"
@@ -308,40 +307,18 @@
   "depth": "deep"
  },
  {
-  "name": "Dell EMC Avamar",
+  "name": "NAKIVO Backup & Replication",
   "aliases": [
-   "Avamar"
+   "NAKIVO",
+   "Nakivo Backup"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "deep"
  },
  {
-  "name": "Druva",
+  "name": "Barracuda Backup",
   "aliases": [
-   "Druva inSync"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "deep"
- },
- {
-  "name": "Unitrends",
-  "aliases": [],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "deep"
- },
- {
-  "name": "Nakivo",
-  "aliases": [
-   "NAKIVO Backup & Replication"
-  ],
-  "sub_kind": "enterprise backup suites and services",
-  "depth": "deep"
- },
- {
-  "name": "Quest NetVault",
-  "aliases": [
-   "NetVault Backup",
-   "NetVault"
+   "Barracuda"
   ],
   "sub_kind": "enterprise backup suites and services",
   "depth": "deep"
@@ -349,7 +326,8 @@
  {
   "name": "Clonezilla",
   "aliases": [
-   "clonezilla live"
+   "Clonezilla Live",
+   "Clonezilla SE"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "common"
@@ -357,8 +335,7 @@
  {
   "name": "Acronis True Image",
   "aliases": [
-   "True Image",
-   "Acronis Cyber Protect Home Office"
+   "True Image"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "common"
@@ -378,7 +355,7 @@
    "Macrium"
   ],
   "sub_kind": "disk imaging and cloning tools",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Partclone",
@@ -393,25 +370,19 @@
   "depth": "mid"
  },
  {
-  "name": "AOMEI Backupper",
-  "aliases": [
-   "AOMEI"
-  ],
-  "sub_kind": "disk imaging and cloning tools",
-  "depth": "mid"
- },
- {
   "name": "EaseUS Todo Backup",
   "aliases": [
-   "EaseUS",
-   "Todo Backup"
+   "Todo Backup",
+   "EaseUS"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "mid"
  },
  {
   "name": "Partimage",
-  "aliases": [],
+  "aliases": [
+   "PartImage"
+  ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
  },
@@ -424,24 +395,18 @@
   "depth": "deep"
  },
  {
-  "name": "Redo Rescue",
+  "name": "Ghost for Linux",
   "aliases": [
-   "Redo Backup",
-   "Redo Backup and Recovery"
+   "g4l"
   ],
-  "sub_kind": "disk imaging and cloning tools",
-  "depth": "deep"
- },
- {
-  "name": "ntfsclone",
-  "aliases": [],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
  },
  {
   "name": "Mondo Rescue",
   "aliases": [
-   "Mondorescue"
+   "Mondo Archive",
+   "mondoarchive"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
@@ -450,15 +415,23 @@
   "name": "Relax-and-Recover",
   "aliases": [
    "ReaR",
-   "relax and recover"
+   "Relax and Recover"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
  },
  {
-  "name": "StorageCraft ShadowProtect",
+  "name": "SystemImager",
   "aliases": [
-   "ShadowProtect"
+   "System Imager"
+  ],
+  "sub_kind": "disk imaging and cloning tools",
+  "depth": "deep"
+ },
+ {
+  "name": "AOMEI Backupper",
+  "aliases": [
+   "AOMEI"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
@@ -467,7 +440,7 @@
   "name": "Paragon Hard Disk Manager",
   "aliases": [
    "Paragon Backup & Recovery",
-   "Paragon Drive Backup"
+   "Paragon"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
@@ -481,19 +454,32 @@
   "depth": "deep"
  },
  {
-  "name": "FOG Project",
+  "name": "ShadowProtect",
   "aliases": [
-   "FOG",
-   "FOG Server"
+   "StorageCraft ShadowProtect"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
  },
  {
-  "name": "g4l",
+  "name": "Redo Rescue",
   "aliases": [
-   "Ghost for Linux",
-   "Ghost4Linux"
+   "Redo Backup and Recovery",
+   "Redo Backup"
+  ],
+  "sub_kind": "disk imaging and cloning tools",
+  "depth": "deep"
+ },
+ {
+  "name": "ntfsclone",
+  "aliases": [],
+  "sub_kind": "disk imaging and cloning tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Drive Snapshot",
+  "aliases": [
+   "DriveSnapshot"
   ],
   "sub_kind": "disk imaging and cloning tools",
   "depth": "deep"
@@ -517,16 +503,16 @@
   "depth": "common"
  },
  {
-  "name": "Timeshift",
-  "aliases": [],
-  "sub_kind": "OS-integrated backup and snapshot systems",
-  "depth": "common"
- },
- {
   "name": "File History",
   "aliases": [
    "Windows File History"
   ],
+  "sub_kind": "OS-integrated backup and snapshot systems",
+  "depth": "common"
+ },
+ {
+  "name": "Timeshift",
+  "aliases": [],
   "sub_kind": "OS-integrated backup and snapshot systems",
   "depth": "common"
  },
@@ -538,7 +524,7 @@
    "Backup and Restore (Windows 7)"
   ],
   "sub_kind": "OS-integrated backup and snapshot systems",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Volume Shadow Copy Service",
@@ -548,12 +534,20 @@
    "Shadow Copy"
   ],
   "sub_kind": "OS-integrated backup and snapshot systems",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Snapper",
   "aliases": [
-   "SUSE Snapper"
+   "openSUSE Snapper"
+  ],
+  "sub_kind": "OS-integrated backup and snapshot systems",
+  "depth": "mid"
+ },
+ {
+  "name": "NTBackup",
+  "aliases": [
+   "Windows NT Backup"
   ],
   "sub_kind": "OS-integrated backup and snapshot systems",
   "depth": "mid"
@@ -565,22 +559,6 @@
   ],
   "sub_kind": "OS-integrated backup and snapshot systems",
   "depth": "mid"
- },
- {
-  "name": "NTBackup",
-  "aliases": [
-   "ntbackup.exe"
-  ],
-  "sub_kind": "OS-integrated backup and snapshot systems",
-  "depth": "deep"
- },
- {
-  "name": "wbadmin",
-  "aliases": [
-   "wbadmin.exe"
-  ],
-  "sub_kind": "OS-integrated backup and snapshot systems",
-  "depth": "deep"
  },
  {
   "name": "btrbk",
@@ -597,6 +575,12 @@
   "depth": "deep"
  },
  {
+  "name": "ZnapZend",
+  "aliases": [],
+  "sub_kind": "OS-integrated backup and snapshot systems",
+  "depth": "deep"
+ },
+ {
   "name": "zfs-auto-snapshot",
   "aliases": [
    "zfs auto snapshot"
@@ -605,17 +589,15 @@
   "depth": "deep"
  },
  {
-  "name": "TimeVault",
-  "aliases": [
-   "Time Vault"
-  ],
+  "name": "wbadmin",
+  "aliases": [],
   "sub_kind": "OS-integrated backup and snapshot systems",
   "depth": "deep"
  },
  {
-  "name": "Previous Versions",
+  "name": "Proxmox Backup Server",
   "aliases": [
-   "Windows Previous Versions"
+   "PBS"
   ],
   "sub_kind": "OS-integrated backup and snapshot systems",
   "depth": "deep"
@@ -624,7 +606,7 @@
   "name": "Backblaze",
   "aliases": [
    "Backblaze Personal Backup",
-   "Backblaze Computer Backup"
+   "Backblaze B2"
   ],
   "sub_kind": "consumer and cloud backup services",
   "depth": "common"
@@ -635,31 +617,15 @@
    "Code42 CrashPlan"
   ],
   "sub_kind": "consumer and cloud backup services",
-  "depth": "common"
- },
- {
-  "name": "Carbonite",
-  "aliases": [],
-  "sub_kind": "consumer and cloud backup services",
-  "depth": "common"
- },
- {
-  "name": "iCloud Backup",
-  "aliases": [
-   "iCloud",
-   "Apple iCloud Backup"
-  ],
-  "sub_kind": "consumer and cloud backup services",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Carbon Copy Cloner",
   "aliases": [
-   "CCC",
-   "Bombich Carbon Copy Cloner"
+   "CCC"
   ],
   "sub_kind": "consumer and cloud backup services",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "SuperDuper!",
@@ -671,19 +637,16 @@
   "depth": "mid"
  },
  {
-  "name": "Arq",
+  "name": "iCloud Backup",
   "aliases": [
-   "Arq Backup"
+   "iCloud"
   ],
   "sub_kind": "consumer and cloud backup services",
   "depth": "mid"
  },
  {
-  "name": "Retrospect",
-  "aliases": [
-   "EMC Retrospect",
-   "Dantz Retrospect"
-  ],
+  "name": "Carbonite",
+  "aliases": [],
   "sub_kind": "consumer and cloud backup services",
   "depth": "mid"
  },
@@ -700,6 +663,30 @@
   "aliases": [
    "Google Backup",
    "Google One"
+  ],
+  "sub_kind": "consumer and cloud backup services",
+  "depth": "mid"
+ },
+ {
+  "name": "AWS Backup",
+  "aliases": [
+   "Amazon Backup"
+  ],
+  "sub_kind": "consumer and cloud backup services",
+  "depth": "mid"
+ },
+ {
+  "name": "Azure Backup",
+  "aliases": [
+   "Microsoft Azure Backup"
+  ],
+  "sub_kind": "consumer and cloud backup services",
+  "depth": "mid"
+ },
+ {
+  "name": "Arq Backup",
+  "aliases": [
+   "Arq"
   ],
   "sub_kind": "consumer and cloud backup services",
   "depth": "mid"
@@ -722,10 +709,15 @@
   "depth": "deep"
  },
  {
-  "name": "MSP360",
+  "name": "Tarsnap",
+  "aliases": [],
+  "sub_kind": "consumer and cloud backup services",
+  "depth": "deep"
+ },
+ {
+  "name": "Jungle Disk",
   "aliases": [
-   "CloudBerry Backup",
-   "CloudBerry"
+   "JungleDisk"
   ],
   "sub_kind": "consumer and cloud backup services",
   "depth": "deep"
@@ -737,33 +729,29 @@
   "depth": "deep"
  },
  {
-  "name": "ElephantDrive",
-  "aliases": [],
-  "sub_kind": "consumer and cloud backup services",
-  "depth": "deep"
- },
- {
   "name": "Zoolz",
   "aliases": [],
   "sub_kind": "consumer and cloud backup services",
   "depth": "deep"
  },
  {
-  "name": "ChronoSync",
+  "name": "Backupify",
   "aliases": [],
   "sub_kind": "consumer and cloud backup services",
   "depth": "deep"
  },
  {
-  "name": "Get Backup Pro",
-  "aliases": [],
+  "name": "Spanning Backup",
+  "aliases": [
+   "Spanning"
+  ],
   "sub_kind": "consumer and cloud backup services",
   "depth": "deep"
  },
  {
   "name": "mysqldump",
   "aliases": [
-   "mysql dump"
+   "MySQL dump"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "common"
@@ -771,8 +759,8 @@
  {
   "name": "pg_dump",
   "aliases": [
-   "pgdump",
-   "pg dump"
+   "pg_dumpall",
+   "pgdump"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "mid"
@@ -796,7 +784,7 @@
  {
   "name": "Barman",
   "aliases": [
-   "pgbarman",
+   "pg barman",
    "Backup and Recovery Manager"
   ],
   "sub_kind": "database and VM backup tools",
@@ -806,7 +794,7 @@
   "name": "Percona XtraBackup",
   "aliases": [
    "XtraBackup",
-   "xtrabackup"
+   "innobackupex"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "mid"
@@ -814,42 +802,39 @@
  {
   "name": "Velero",
   "aliases": [
-   "Heptio Velero",
-   "Ark"
+   "Heptio Ark"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "mid"
  },
  {
-  "name": "RMAN",
+  "name": "Oracle RMAN",
   "aliases": [
-   "Oracle Recovery Manager",
+   "RMAN",
    "Recovery Manager"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "mid"
  },
  {
-  "name": "Proxmox Backup Server",
-  "aliases": [
-   "PBS",
-   "Proxmox Backup"
-  ],
-  "sub_kind": "database and VM backup tools",
-  "depth": "mid"
- },
- {
   "name": "mongodump",
-  "aliases": [
-   "mongo dump"
-  ],
+  "aliases": [],
   "sub_kind": "database and VM backup tools",
   "depth": "mid"
  },
  {
-  "name": "Mydumper",
+  "name": "mydumper",
   "aliases": [
-   "mydumper"
+   "Mydumper"
+  ],
+  "sub_kind": "database and VM backup tools",
+  "depth": "deep"
+ },
+ {
+  "name": "VMware Data Protection",
+  "aliases": [
+   "VDP",
+   "vSphere Data Protection"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "deep"
@@ -879,36 +864,9 @@
   "depth": "deep"
  },
  {
-  "name": "VMware Data Protection",
-  "aliases": [
-   "vSphere Data Protection",
-   "VDP"
-  ],
-  "sub_kind": "database and VM backup tools",
-  "depth": "deep"
- },
- {
-  "name": "vzdump",
-  "aliases": [
-   "Proxmox vzdump"
-  ],
-  "sub_kind": "database and VM backup tools",
-  "depth": "deep"
- },
- {
   "name": "Kasten K10",
   "aliases": [
-   "Kasten",
-   "K10"
-  ],
-  "sub_kind": "database and VM backup tools",
-  "depth": "deep"
- },
- {
-  "name": "MySQL Enterprise Backup",
-  "aliases": [
-   "MEB",
-   "mysqlbackup"
+   "Kasten"
   ],
   "sub_kind": "database and VM backup tools",
   "depth": "deep"
@@ -922,16 +880,35 @@
   "depth": "deep"
  },
  {
-  "name": "Litestream",
-  "aliases": [],
+  "name": "vzdump",
+  "aliases": [
+   "Proxmox vzdump"
+  ],
+  "sub_kind": "database and VM backup tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Medusa for Apache Cassandra",
+  "aliases": [
+   "cassandra-medusa",
+   "Cassandra Medusa"
+  ],
+  "sub_kind": "database and VM backup tools",
+  "depth": "deep"
+ },
+ {
+  "name": "Trilio",
+  "aliases": [
+   "TrilioVault"
+  ],
   "sub_kind": "database and VM backup tools",
   "depth": "deep"
  },
  {
   "name": "tar",
   "aliases": [
-   "tape archive",
-   "GNU tar"
+   "GNU tar",
+   "tape archive"
   ],
   "sub_kind": "classic Unix dump utilities",
   "depth": "common"
@@ -940,8 +917,8 @@
   "name": "dump",
   "aliases": [
    "dump/restore",
-   "dump and restore",
-   "restore"
+   "restore",
+   "BSD dump"
   ],
   "sub_kind": "classic Unix dump utilities",
   "depth": "common"
@@ -949,10 +926,10 @@
  {
   "name": "cpio",
   "aliases": [
-   "copy in copy out"
+   "GNU cpio"
   ],
   "sub_kind": "classic Unix dump utilities",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "ufsdump",
@@ -960,7 +937,7 @@
    "ufsrestore"
   ],
   "sub_kind": "classic Unix dump utilities",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "xfsdump",
@@ -968,7 +945,7 @@
    "xfsrestore"
   ],
   "sub_kind": "classic Unix dump utilities",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "AFIO",
@@ -979,43 +956,29 @@
   "depth": "deep"
  },
  {
-  "name": "star",
-  "aliases": [
-   "schily star",
-   "Schily tar"
-  ],
-  "sub_kind": "classic Unix dump utilities",
-  "depth": "deep"
- },
- {
-  "name": "pax",
-  "aliases": [
-   "portable archive exchange"
-  ],
+  "name": "mksysb",
+  "aliases": [],
   "sub_kind": "classic Unix dump utilities",
   "depth": "deep"
  },
  {
   "name": "BRU",
   "aliases": [
-   "Backup and Restore Utility",
-   "bru backup"
-  ],
-  "sub_kind": "classic Unix dump utilities",
-  "depth": "deep"
- },
- {
-  "name": "vdump",
-  "aliases": [
-   "vrestore"
+   "Backup and Restore Utility"
   ],
   "sub_kind": "classic Unix dump utilities",
   "depth": "deep"
  },
  {
   "name": "fbackup",
+  "aliases": [],
+  "sub_kind": "classic Unix dump utilities",
+  "depth": "deep"
+ },
+ {
+  "name": "rdump",
   "aliases": [
-   "HP-UX fbackup"
+   "rrestore"
   ],
   "sub_kind": "classic Unix dump utilities",
   "depth": "deep"

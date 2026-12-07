@@ -1,0 +1,405 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## social-network · Name a social network, current or dead
+- /m/06h0c8 · ×1
+- 0294035-internetove-socialni-site · ×1
+- 0e181e21-dcb8-4972-8db4-63cbe5a87dfa · ×1
+- 2channel · ×1
+- 360voice · ×1
+- 8tracks.com · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ACM Classification Code · ×1
+- Algorithmic amplification · ×1
+- Algorithmic radicalization · ×1
+- Amansan nkitahodie dwumadie · ×1
+- Animal Crossing Plaza · ×1
+- Art & Architecture Thesaurus ID · ×1
+- BBC News topic ID · ×1
+- BBC Things · ×1
+- BBC Things ID · ×1
+- C2988957881 · ×1
+- Categoria:Redes sociais · ×1
+- Category:Social networking services · ×1
+- Collaborative consumption · ×1
+- Commons category · ×1
+- Comparison of free blog hosting services · ×1
+- Comparison of microblogging and similar services · ×1
+- Comparison of social networking software · ×1
+- Conservatism in the United States · ×1
+- Cultureel Woordenboek ID · ×1
+- Cybersectarianism · ×1
+- Decentralized Social Networking Protocol · ×1
+- Defunct social networking services · ×1
+- Distributed Social Networking Protocol · ×1
+- Distributed social network · ×1
+- Društvena mreža · ×1
+- Dịch vụ mạng xã hội · ×1
+- Encyclopædia Britannica Online ID · ×1
+- English · ×1
+- Enterprise social networking · ×1
+- Enterprise social software · ×1
+- FAST ID · ×1
+- FFFFOUND! · ×1
+- FOLDOC ID · ×1
+- Freebase ID · ×1
+- French Wikipedia · ×1
+- Geosocial networking · ×1
+- GitLab.com topic ID · ×1
+- Gossipreport.com · ×1
+- Great Russian Encyclopedia Online ID · ×1
+- Great Russian Encyclopedia portal ID · ×1
+- Gwasanaeth rhwydweithio cymdeithasol · ×1
+- Hospitality exchange service · ×1
+- Hospitality exchange services · ×1
+- IAB code · ×1
+- IATE entry ID · ×1
+- INAPP Thesaurus ID · ×1
+- Ijtimoiy tarmoq · ×1
+- Influence-for-hire · ×1
+- Intercpunetfull4.gif · ×1
+- Internet · ×1
+- Iowa State University Library Vocabularies ID · ×1
+- Issues relating to social networking services · ×1
+- J9U entity ID · ×1
+- JSTOR topic ID · ×1
+- L'Humanité topic ID · ×1
+- LBRY · ×1
+- LGBTQ social networking services · ×1
+- Language · ×1
+- Layanan jejaring sosial · ×1
+- Learn how and when to remove this message · ×1
+- Library of Congress Authorities ID · ×1
+- List of defunct social networking services · ×1
+- List of most popular social platforms · ×1
+- List of most-played mobile games by player count · ×1
+- List of social bookmarking websites · ×1
+- List of social gaming networks · ×1
+- List of social networking services · ×1
+- List of virtual communities · ×1
+- List of virtual communities with more than 1 million users · ×1
+- MOSH · ×1
+- Microblogging services · ×1
+- Mobile social software · ×1
+- Mtandao wa kijamii · ×1
+- NDL Authority ID · ×1
+- NL CR AUT ID · ×1
+- Name as of Special:PermanentLink/9033 · ×1
+- National Library of Israel · ×1
+- National Library of Spain SpMaBN ID · ×1
+- Nettsamfunn · ×1
+- Networking social · ×1
+- New York Post topic ID · ×1
+- Online dating comparison · ×1
+- Online dating services · ×1
+- Online health communities · ×1
+- OpenAlex · ×1
+- OpenAlex ID · ×1
+- Organizational network analysis · ×1
+- Out tag ID · ×1
+- Oxford Reference overview ID · ×1
+- Perkhidmatan rangkaian sosial · ×1
+- Personal knowledge networking · ×1
+- Pixiv Encyclopedia ID · ×1
+- Platteforma social · ×1
+- Privacy concerns with social networking services · ×1
+- Problematic social media use · ×1
+- Q3198 · ×1
+- Quora topic ID · ×1
+- Rede social virtual · ×1
+- Ret social · ×1
+- ReverbNation.com · ×1
+- Réseau social · ×1
+- Réseaux sociaux · ×1
+- SNS · ×1
+- SVKKL authority ID · ×1
+- Sare sozialak · ×1
+- ScienceDirect topic ID · ×1
+- Semantically Interlinked Online Communities · ×1
+- Servei de xarxa social · ×1
+- Servicio de red social · ×1
+- Servis za društveno umrežavanje · ×1
+- Servìsio de rete sociałe · ×1
+- Serwis społecznościowy · ×1
+- Shazoo tag ID · ×1
+- Shërbimi i rrjeteve shoqërore · ×1
+- Six degrees of separation · ×1
+- Siā-kûn bāng-chām · ×1
+- Sociaalnetwerksite · ×1
+- Social aspects of television · ×1
+- Social bookmarking · ×1
+- Social cataloging applications · ×1
+- Social media and psychology · ×1
+- Social media and suicide · ×1
+- Social media intelligence · ×1
+- Social media optimization · ×1
+- Social network · ×1
+- Social network advertising · ×1
+- Social network analysis software · ×1
+- Social network hosting service · ×1
+- Social network service · ×1
+- Social networking language-learning websites · ×1
+- Social networking mobile apps · ×1
+- Social networking potential · ×1
+- Social networking service · ×1
+- Social networking service stubs · ×1
+- Social networking services · ×1
+- Social networking services.jpg · ×1
+- Social networking websites · ×1
+- Social networks for social change · ×1
+- Social nätverkstjänst · ×1
+- Social planning websites · ×1
+- Social-Media-Platforms · ×1
+- Socialine verk · ×1
+- Socialinis tinklas · ×1
+- Sociallıq tarmaq · ×1
+- Sociálna sieť · ×1
+- Sociální sítě · ×1
+- Sociální síť · ×1
+- Sosial nettverkstjeneste · ×1
+- Sosial şəbəkə · ×1
+- Sosial şəbəkə xidmətləri · ×1
+- Sosial şəbəkələr · ×1
+- Sosyal ağ hizmeti · ×1
+- Soziale Netzweak-Portale · ×1
+- Soziales Netzwerk · ×1
+- Special:PermanentLink/9033 · ×1
+- Spletno družbeno omrežje · ×1
+- Suhtlusvõrgustik · ×1
+- Suicide and the Internet · ×1
+- TDKIV Wikibase ID · ×1
+- TDKIV term ID · ×1
+- Template:Online social networking · ×1
+- Template:Triller · ×1
+- The Guardian topic ID · ×1
+- This list may not reflect recent changes · ×1
+- Tiešsaistes sociālais tīkls · ×1
+- Travel Companion Exchange · ×1
+- Treccani ID · ×1
+- UOL K · ×1
+- User profile Online identity · ×1
+- Vampirefreaks.com · ×1
+- Vikidia article ID · ×1
+- Virtual collective consciousness · ×1
+- Virtual reality communities · ×1
+- Virtual world communities · ×1
+- Web 2.0 Suicide Machine · ×1
+- Wellcome Collection concept ID · ×1
+- White-label services Ning · ×1
+- Wikibase TDKIV · ×1
+- Wikimedia import URL · ×1
+- WriteAPrisoner.com · ×1
+- XHTML Friends Network · ×1
+- XX4790535 · ×1
+- Yhteisöpalvelu · ×1
+- Zhihu topic ID · ×1
+- adding citations to reliable sources · ×1
+- animal rights · ×1
+- anwiki Ret social · ×1
+- archive URL · ×1
+- archive date · ×1
+- arwiki خدمة شبكة اجتماعية · ×1
+- arzwiki مواقع التواصل الاجتماعى · ×1
+- author name string · ×1
+- azwiki Sosial şəbəkə xidmətləri · ×1
+- azwikibooks Sosial şəbəkələr · ×1
+- azwikiquote Sosial şəbəkə · ×1
+- baby boomers · ×1
+- barwiki Soziale Netzweak-Portale · ×1
+- based on · ×1
+- be_x_oldwiki Сацыяльная сетка · ×1
+- bewiki Сацыяльная сетка · ×1
+- bgwiki Онлайн социална мрежа · ×1
+- bianca.com · ×1
+- bicycle touring · ×1
+- c06zd0703kwt · ×1
+- category · ×1
+- cawiki Servei de xarxa social · ×1
+- cebwiki Social network service · ×1
+- citation needed · ×1
+- ckbwiki خزمەتگوزاریی تۆڕە کۆمەڵایەتییەکان · ×1
+- comparison · ×1
+- computer-science/social-network-site · ×1
+- computer-science/social-networking-site · ×1
+- concept/2e317329-9ef2-4c63-9ee0-8f7ff3ab96f4 · ×1
+- cryptocurrency · ×1
+- cswiki Sociální síť · ×1
+- cswikiquote Sociální sítě · ×1
+- cywiki Gwasanaeth rhwydweithio cymdeithasol · ×1
+- default for all languages · ×1
+- dewiki Soziales Netzwerk · ×1
+- different from · ×1
+- enwiki Social networking service · ×1
+- es:Red_social · ×1
+- eswiki Servicio de red social · ×1
+- etwiki Suhtlusvõrgustik · ×1
+- euwiki Sare sozialak · ×1
+- fawiki خدمات شبکه‌های اجتماعی · ×1
+- fiwiki Yhteisöpalvelu · ×1
+- fr:Réseau_social · ×1
+- frwiki Réseau social · ×1
+- frwikiquote Réseaux sociaux · ×1
+- has part · ×1
+- hewiki רשת חברתית מקוונת · ×1
+- hewikiquote רשת חברתית מקוונת · ×1
+- hiwiki सामाजिक नेटवर्किंग सेवाएं · ×1
+- hospitality · ×1
+- hrwiki Društvena mreža · ×1
+- https://bereal.com/ · ×1
+- https://divine.video/ · ×1
+- https://splus.ir/ · ×1
+- https://www.baratikor.com/ · ×1
+- hywiki Սոցիալական ցանց · ×1
+- iawiki Platteforma social · ×1
+- idwiki Layanan jejaring sosial · ×1
+- image · ×1
+- imported from Wikimedia project · ×1
+- improve this article · ×1
+- inferred from · ×1
+- interested in · ×1
+- italki.com · ×1
+- itwiki Social network · ×1
+- jawiki ソーシャル・ネットワーキング・サービス · ×1
+- jet set · ×1
+- kaawiki Sociallıq tarmaq · ×1
+- kkwiki Әлеуметтік желі · ×1
+- knowledge market · ×1
+- knwiki ಸಾಮಾಜಿಕ ತಾಣ · ×1
+- kowiki 소셜 네트워크 서비스 · ×1
+- kywiki Социалдык тармак · ×1
+- legal age · ×1
+- lip syncing · ×1
+- ltwiki Socialinis tinklas · ×1
+- lvwiki Tiešsaistes sociālais tīkls · ×1
+- media/sociale-netwerksite · ×1
+- media/socialnetworking · ×1
+- micro.blog · ×1
+- mkwiki Социјално вмрежување · ×1
+- mnwiki Сошиал сүлжээ үйлчилгээ · ×1
+- mobikade · ×1
+- more citations · ×1
+- mrwiki सोशल नेटवर्किंग · ×1
+- mswiki Perkhidmatan rangkaian sosial · ×1
+- newspapers · ×1
+- nlwiki Sociaalnetwerksite · ×1
+- nnwikiquote Nettsamfunn · ×1
+- nowiki Sosial nettverkstjeneste · ×1
+- official app · ×1
+- online dating services · ×1
+- open source software · ×1
+- part of · ×1
+- partially coincident with · ×1
+- pawiki ਸਮਾਜਿਕ ਮੇਲ-ਜੋਲ ਸੇਵਾ · ×1
+- ph553933 · ×1
+- plwiki Serwis społecznościowy · ×1
+- post · ×1
+- poster · ×1
+- properties for this type · ×1
+- pswiki د ټولنیزو شبکو خدمتونه · ×1
+- psychology/social-networking-site · ×1
+- ptwiki Rede social virtual · ×1
+- ptwikinews Categoria:Redes sociais · ×1
+- quarterlife · ×1
+- reason for deprecated rank · ×1
+- reference URL · ×1
+- reseaux-sociaux · ×1
+- retrieved · ×1
+- rowiki Networking social · ×1
+- ruwiki Социальная сеть · ×1
+- ruwikinews Категория:Социальные сети · ×1
+- sahwiki Түмэт-ситим · ×1
+- schematic · ×1
+- service on Internet · ×1
+- sh2006006990 · ×1
+- shwiki Servis za društveno umrežavanje · ×1
+- simplewiki Social network service · ×1
+- siwiki සමාජ ජාල සේවා · ×1
+- skwiki Sociálna sieť · ×1
+- slwiki Spletno družbeno omrežje · ×1
+- social bookmarking · ×1
+- social media · ×1
+- social media account · ×1
+- social media analytics · ×1
+- social media marketer · ×1
+- social media platform · ×1
+- social media site · ×1
+- social media website · ×1
+- social network · ×1
+- social network platform · ×1
+- social network service · ×1
+- social network services · ×1
+- social network site · ×1
+- social network website · ×1
+- social networking platform · ×1
+- social networking service · ×1
+- social networking services · ×1
+- social networking site · ×1
+- social networking website · ×1
+- social relationships · ×1
+- social+network · ×1
+- social+network+site · ×1
+- social+networks · ×1
+- social-network · ×1
+- social-networking · ×1
+- social-networks · ×1
+- socnet · ×1
+- sotsial-nye-seti-2c7a27 · ×1
+- sqwiki Shërbimi i rrjeteve shoqërore · ×1
+- srwiki Услуга друштвеног умрежавања · ×1
+- stated in · ×1
+- studied by · ×1
+- subclass of · ×1
+- subject named as · ×1
+- svwiki Social nätverkstjänst · ×1
+- swwiki Mtandao wa kijamii · ×1
+- tawiki சமூக வலைத் தளம் · ×1
+- tgwiki Хадамоти шабакаҳои иҷтимоӣ · ×1
+- thwiki บริการเครือข่ายสังคม · ×1
+- tlwiki Social networking service · ×1
+- topic has template · ×1
+- topic's main category · ×1
+- topic/social-network · ×1
+- tribe.net · ×1
+- trwiki Sosyal ağ hizmeti · ×1
+- twwiki Amansan nkitahodie dwumadie · ×1
+- ukwiki Соціальна мережа · ×1
+- ukwikiquote Соціальна мережа · ×1
+- urwiki سماجی رابطہ کاری خدمات · ×1
+- used by · ×1
+- user-generated content platform · ×1
+- uzwiki Ijtimoiy tarmoq · ×1
+- vecwiki Servìsio de rete sociałe · ×1
+- vepwiki Socialine verk · ×1
+- video games · ×1
+- virtual communities · ×1
+- virtual community · ×1
+- viwiki Dịch vụ mạng xã hội · ×1
+- w35zdk25 · ×1
+- wag008 · ×1
+- webmasters · ×1
+- website · ×1
+- wikipedia:ar:ملحق:قائمة مواقع شبكات اجتماعية · ×1
+- wikipedia:bn:সামাজিক যোগাযোগ মাধ্যমের তালিকা · ×1
+- wikipedia:en:List of social networking websites · ×1
+- wikipedia:fa:فهرست خدمات شبکه‌های اجتماعی · ×1
+- wikipedia:hi:सामाजिक नेट्वर्किंग साइट्स की सूची · ×1
+- wikipedia:hr:Motivacija za priključivanje virtualnom društvu · ×1
+- wikipedia:hu:Közösségi portálok listája · ×1
+- wikipedia:hy:Սոցիալական ցանցերի ցանկ · ×1
+- wikipedia:id:Daftar situs jaringan sosial · ×1
+- wikipedia:ja:ソーシャル・ネットワーキング・サービスの一覧 · ×1
+- wikipedia:ko:소셜 네트워크 서비스 목록 · ×1
+- wikipedia:ml:സാമൂഹ്യക്കൂട്ടായ്മ വെബ്‌സൈറ്റുകളുടെ പട്ടിക · ×1
+- wikipedia:ms:Senarai laman perangkaian sosial · ×1
+- wikipedia:pt:Anexo:Lista de redes sociais · ×1
+- wikipedia:ru:Список социальных сетей · ×1
+- wikipedia:uk:Список соціальних мереж · ×1
+- wikipedia:zh:社交网络网站列表 · ×1
+- wuuwiki 社交网络服务 · ×1
+- xmfwiki სოციალური რშვილი · ×1
+- zh_classicalwiki 交遊網絡 · ×1
+- zh_min_nanwiki Siā-kûn bāng-chām · ×1
+- zh_yuewiki 社交網絡服務 · ×1
+- zhwiki 社交網路服務 · ×1
+- ‎ComputerLanguage.com definition · ×1
+- ‎Yale LUX ID · ×1
+

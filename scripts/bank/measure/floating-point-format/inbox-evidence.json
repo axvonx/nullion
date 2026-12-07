@@ -1,0 +1,330 @@
+{
+ "Double-extended": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "double-extended format",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Extended precision": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "Extended precision",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Minifloat",
+   "text": "Extended precision",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 11",
+   "text": "Extended precision",
+   "under": "Wikipedia Category:Floating point (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 50",
+   "text": "Extended precision",
+   "under": "Wikipedia Category:Floating point types (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Extended precision (long double)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minifloat",
+   "text": "Extended precision Long double",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FP16 half precision (HIP_R_16F)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_16F",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP32 single precision (HIP_R_32F)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_32F",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP4": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "float4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FP4 E2M1 (HIP_R_4F_E2M1)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_4F_E2M1",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP6": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "float6",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FP6 E2M3 (HIP_R_6F_E2M3)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_6F_E2M3",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP6 E3M2 (HIP_R_6F_E3M2)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_6F_E3M2",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP64 double precision (HIP_R_64F)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_64F",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP8 E4M3": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "__hip_fp8_e4m3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FP8 E4M3 (HIP_R_8F_E4M3)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_8F_E4M3",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_8F_E4M3_FNUZ",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP8 E5M2": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "__hip_fp8_e5m2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FP8 E5M2 (HIP_R_8F_E5M2)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_8F_E5M2",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_8F_E5M2_FNUZ",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 754 binary32 (single precision)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "32-bit floating point",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IEEE 754 double-precision (binary64)": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754 double-precision",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IEEE 754 single-precision (binary32)": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754 single-precision",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IEEE 754-2008 binary256": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754-2008 binary256",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Largenum": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "Largenum",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Minifloat": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "Minifloat",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Minifloat",
+   "text": "Minifloat",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 29",
+   "text": "Minifloat",
+   "under": "Wikipedia Category:Floating point (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 54",
+   "text": "Minifloat",
+   "under": "Wikipedia Category:Floating point types (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PMBus Linear-11": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minifloat",
+   "text": "PMBus Linear-11",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "bfloat16 (HIP_R_16BF)": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "HIP_R_16BF",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "binary128": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Minifloat",
+   "text": "Quadruple precision",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "Quadruple",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754-2008 binary128",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "binary16": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "float16",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754-2008 binary16",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "binary32": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "float32",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "binary64": [
+  {
+   "source": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "text": "float64",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "decimal32": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754r decimal32",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "decimal64": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "IEEE 754r decimal64",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "s10e5": [
+  {
+   "source": "https://mrob.com/pub/math/floatformats.html",
+   "text": "s10e5 C++ class",
+   "via": "authority-finds.py (floating-point-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "x87 extended": [
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "80x87",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/IEEE_754",
+   "text": "extended",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

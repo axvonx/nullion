@@ -1,0 +1,1092 @@
+{
+ "arcade-game": [
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Puck Man"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pac-Man"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Super Pac-Man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pac-Land",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pac-Mania",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jr. Pac-Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Professor Pac-Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galaga",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xevious",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dig Dug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mappy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bosconian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warp & Warp",
+   "aliases": [
+    "Warp Warp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radar Scope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Pong",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakout (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [
+    "Asteroids (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Space Duel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Battlezone",
+   "aliases": [
+    "Battlezone (1980 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gravitar",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [
+    "Lunar Lander (1979 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tempest",
+   "aliases": [
+    "Tempest (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [
+    "Centipede (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Missile Command",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Frogger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zaxxon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Star Wars",
+   "aliases": [
+    "Star Wars (1983 video game)",
+    "Star Wars (1983)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [
+    "Paperboy (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pole Position",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Daytona USA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OutRun",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ridge Racer",
+   "aliases": [
+    "Ridge Racer (1993 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [
+    "Virtua Fighter (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tekken",
+   "aliases": [
+    "Tekken (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Time Crisis",
+   "aliases": [
+    "Time Crisis (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The House of the Dead",
+   "aliases": [
+    "The House of the Dead (video game)",
+    "House of the Dead"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Tapper",
+   "aliases": [
+    "Tapper (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rampart",
+   "aliases": [
+    "Rampart (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rolling Thunder",
+   "aliases": [
+    "Rolling Thunder (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [
+    "Golden Axe (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shinobi",
+   "aliases": [
+    "Shinobi (1987 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Spirit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tank Battalion",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pong",
+   "aliases": [
+    "Pong (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakout (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Warlords",
+   "aliases": [
+    "Warlords (1981 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windjammers",
+   "aliases": [
+    "Windjammers (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [
+    "Asteroids (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Asteroids Deluxe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Berzerk",
+   "aliases": [
+    "Berzerk (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [
+    "Black Widow (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Bosconian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Gravitar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mine Storm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robotron: 2084",
+   "aliases": [
+    "Robotron 2084"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rip Off",
+   "aliases": [
+    "Rip Off (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Smash TV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Duel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Castle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sinistar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tank Battalion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Pilot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Pilot '84",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Total Carnage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vindicators",
+   "aliases": [
+    "Vindicators (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warp Warp",
+   "aliases": [
+    "Warp & Warp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Zektor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crash 'N Score",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hi-way",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indy 800",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monaco GP",
+   "aliases": [
+    "Monaco GP (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [
+    "Outlaw (1976 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Race",
+   "aliases": [
+    "Space Race (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Area 51",
+   "aliases": [
+    "Area 51 (1995 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Galaxy Force",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ghost Squad",
+   "aliases": [
+    "Ghost Squad (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gunblade NY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lethal Enforcers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lethal Enforcers 3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mad Dog McCree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Operation Thunderbolt",
+   "aliases": [
+    "Operation Thunderbolt (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Silent Scope",
+   "aliases": [
+    "Silent Scope (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Silent Scope 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Starblade",
+   "aliases": [
+    "Starblade (1991 game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis",
+   "aliases": [
+    "Time Crisis (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis 4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [
+    "Virtua Cop (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "House of the Dead",
+   "aliases": [
+    "The House of the Dead",
+    "The House of the Dead (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "The House of the Dead 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Ocean Hunter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zombie Revenge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Revolution X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crisis Zone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terminator 2: Judgment Day",
+   "aliases": [
+    "Terminator 2: Judgment Day (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beatmania",
+   "aliases": [
+    "Beatmania (European video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Beatmania IIDX",
+   "aliases": [
+    "Beatmania IIDX (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beatmania III",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution",
+   "aliases": [
+    "Dance Dance Revolution (1998 video game)",
+    "DDR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dance Dance Revolution 2ndMix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution 4thMix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution SuperNova",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DDRMAX Dance Dance Revolution 6thMix",
+   "aliases": [
+    "DDRMAX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GuitarFreaks and DrumMania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Keyboardmania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jubeat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Para Para Paradise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pop'n Music",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reflec Beat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sound Voltex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Street Fighter II Turbo",
+   "aliases": [
+    "Street Fighter 2 Turbo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Street Fighter II: Champion Edition",
+   "aliases": [
+    "Street Fighter 2: Champion Edition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter III: 3rd Strike",
+   "aliases": [
+    "Street Fighter 3: 3rd Strike"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter Alpha",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter: The Movie (arcade game)",
+   "aliases": [
+    "Street Fighter: The Movie"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Street Smart",
+   "aliases": [
+    "Street Smart (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mortal Kombat",
+   "aliases": [
+    "Mortal Kombat (1992 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mortal Kombat 3",
+   "aliases": [
+    "Mortal Kombat III"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultimate Mortal Kombat 3",
+   "aliases": [
+    "UMK3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Killer Instinct",
+   "aliases": [
+    "Killer Instinct (1994 video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Killer Instinct 2",
+   "aliases": [
+    "Killer Instinct II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tekken",
+   "aliases": [
+    "Tekken (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tekken 2",
+   "aliases": [
+    "Tekken II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tekken 3",
+   "aliases": [
+    "Tekken III"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tekken Tag Tournament",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [
+    "Virtua Fighter (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Virtua Fighter 2",
+   "aliases": [
+    "Virtua Fighter II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Soul Edge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dead or Alive",
+   "aliases": [
+    "Dead or Alive (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dead or Alive 2",
+   "aliases": [
+    "Dead or Alive II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Darkstalkers",
+   "aliases": [
+    "Darkstalkers: The Night Warriors"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Night Warriors: Darkstalkers' Revenge",
+   "aliases": [
+    "Darkstalkers 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vampire Savior",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Shodown",
+   "aliases": [
+    "Samurai Shodown (1993 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Samurai Shodown II",
+   "aliases": [
+    "Samurai Shodown 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fatal Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real Bout Fatal Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Art of Fighting",
+   "aliases": [
+    "Art of Fighting (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters '94",
+   "aliases": [
+    "King of Fighters '94"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters '95",
+   "aliases": [
+    "King of Fighters '95"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guilty Gear",
+   "aliases": [
+    "Guilty Gear (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Guilty Gear X2",
+   "aliases": [
+    "Guilty Gear X2 updated versions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Power Stone",
+   "aliases": [
+    "Power Stone (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Primal Rage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fighting Vipers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Heroes",
+   "aliases": [
+    "World Heroes (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rival Schools: United by Fate",
+   "aliases": [
+    "Rival Schools"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SpikeOut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mace: The Dark Age",
+   "aliases": [
+    "Mace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warrior",
+   "aliases": [
+    "Warrior (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mutant Fighter",
+   "aliases": [
+    "Mutant Fighter (arcade game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvel Super Heroes",
+   "aliases": [
+    "Marvel Super Heroes (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvel vs. Capcom: Clash of Super Heroes",
+   "aliases": [
+    "Marvel vs. Capcom"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "X-Men: Children of the Atom",
+   "aliases": [
+    "X-Men Children of the Atom",
+    "X-Men: Children of the Atom (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Battle Arena Toshinden",
+   "aliases": [
+    "Battle Arena Toshinden (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bloody Roar",
+   "aliases": [
+    "Bloody Roar (video game)"
+   ],
+   "judge": "race"
+  }
+ ]
+}

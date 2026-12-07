@@ -1,0 +1,219 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## time-series-database · Name a time-series database
+- @apavlo · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Apache License 2.0 · ×1
+- Apache Pinot · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CMU DB · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Content License · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Creative Commons Attribution 4.0 International License · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Delta encoding Differential backup · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Differential backup · ×1
+- Do not share my personal information · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Feeling Responsive · ×1
+- Financial services · ×1
+- Fork 81 · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Github topic · ×1
+- Icons by Daniel Bruce · ×1
+- Informix TimeSeries · ×1
+- Issues 22 · ×1
+- Jekyll Compress HTML · ×1
+- Kx kdb+ · ×1
+- List of Time Series Databases · ×1
+- List of Time Series Databases by Preetam Jinka · ×1
+- M3 · ×1
+- Manage cookies · ×1
+- NoSQL Wide Column Stores · ×1
+- OnDataEngineering · ×1
+- Open Source Time Series DB Comparison · ×1
+- Operational historian · ×1
+- Pinglei Guo · ×1
+- Preetam Jinka · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Privacy and Cookie Policy · ×1
+- Pull requests 10 · ×1
+- README · ×1
+- RSS · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Server Side Public License · ×1
+- Sign up · ×1
+- Site Info · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 888 · ×1
+- Support Customer support · ×1
+- Tech Categories · ×1
+- Tech Vendors · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Ultimate-TSDB-Comparison · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- action.yml · ×1
+- anomaly detection · ×1
+- awesome · ×1
+- awesome big data · ×1
+- awesome db · ×1
+- awesome-list · ×1
+- awesome-time-series-database · ×1
+- compression algorithms · ×1
+- data · ×1
+- data historians · ×1
+- data retention · ×1
+- data science · ×1
+- database · ×1
+- database engine · ×1
+- dbdb.io · ×1
+- deep learning · ×1
+- delta encoding · ×1
+- docs · ×1
+- editorconfig · ×1
+- eslintrc.js · ×1
+- github · ×1
+- gitignore · ×1
+- hack · ×1
+- here · ×1
+- http://akumuli.org/ · ×1
+- http://basho.com/products/riak-ts/ · ×1
+- http://blueflood.io/ · ×1
+- http://gnocchi.xyz/ · ×1
+- http://opennms.github.io/newts/ · ×1
+- http://siridb.net/ · ×1
+- http://www.chronix.io/ · ×1
+- http://www.hawkular.org/ · ×1
+- http://www.infiniflux.com/machbase/ · ×1
+- http://www.sitewhere.com/ · ×1
+- http://www.sitewhere.org/ · ×1
+- http://www.warp10.io/ · ×1
+- https://aws.amazon.com/cloudwatch/ · ×1
+- https://axibase.com/ · ×1
+- https://dalmatiner.io/ · ×1
+- https://db-engines.com/en/ranking/time+series+dbms · ×1
+- https://github.com/BTrDB/btrdb-server · ×1
+- https://github.com/ChronixDB/chronix.server · ×1
+- https://github.com/Cistern/catena · ×1
+- https://github.com/ClickHouse/ClickHouse · ×1
+- https://github.com/NationalSecurityAgency/timely · ×1
+- https://github.com/Netflix/atlas · ×1
+- https://github.com/Netflix/atlas/wiki/Overview · ×1
+- https://github.com/OpenNMS/newts/ · ×1
+- https://github.com/OpenTSDB/opentsdb · ×1
+- https://github.com/SiriDB/siridb-server · ×1
+- https://github.com/VictoriaMetrics/VictoriaMetrics · ×1
+- https://github.com/afcowie/vaultaire · ×1
+- https://github.com/akumuli/Akumuli · ×1
+- https://github.com/apache/incubator-iotdb · ×1
+- https://github.com/apache/incubator-pinot · ×1
+- https://github.com/citusdata/citus · ×1
+- https://github.com/cortexproject/cortex · ×1
+- https://github.com/crate/crate · ×1
+- https://github.com/criteo/biggraphite · ×1
+- https://github.com/dalmatinerdb/dalmatinerdb · ×1
+- https://github.com/digitalocean/vulcan · ×1
+- https://github.com/dustin/seriesly · ×1
+- https://github.com/facebookarchive/beringei · ×1
+- https://github.com/facebookincubator/beringei · ×1
+- https://github.com/filodb/FiloDB · ×1
+- https://github.com/gnocchixyz/gnocchi · ×1
+- https://github.com/grafana/metrictank · ×1
+- https://github.com/griddb/griddb · ×1
+- https://github.com/hawkular/hawkular-metrics · ×1
+- https://github.com/influxdata/influxdb · ×1
+- https://github.com/kairosdb/kairosdb · ×1
+- https://github.com/khronus/khronus · ×1
+- https://github.com/lindb/lindb · ×1
+- https://github.com/m3db/m3 · ×1
+- https://github.com/man-group/arctic · ×1
+- https://github.com/mattbostock/timbala · ×1
+- https://github.com/mixer/uts · ×1
+- https://github.com/pinusdb/pinusdb · ×1
+- https://github.com/pipelinedb/pipelinedb · ×1
+- https://github.com/prometheus/prometheus · ×1
+- https://github.com/questdb/questdb · ×1
+- https://github.com/rackerlabs/blueflood · ×1
+- https://github.com/richardartoul/tsdb-layer · ×1
+- https://github.com/salesforce/Argus · ×1
+- https://github.com/senx/warp10-platform · ×1
+- https://github.com/spotify/heroic · ×1
+- https://github.com/srotya/sidewinder · ×1
+- https://github.com/taosdata/TDengine · ×1
+- https://github.com/tgres/tgres · ×1
+- https://github.com/thanos-io/thanos · ×1
+- https://github.com/timescale/timescaledb · ×1
+- https://github.com/traildb/traildb · ×1
+- https://github.com/twosigma/flint · ×1
+- https://github.com/xephonhq/xephon-k · ×1
+- https://graphiteapp.org/ · ×1
+- https://iotdb.apache.org/ · ×1
+- https://kairosdb.github.io/ · ×1
+- https://kx.com/discover/#time-series-database · ×1
+- https://my-netdata.io/ · ×1
+- https://oss.oetiker.ch/rrdtool/ · ×1
+- https://oss.redislabs.com/redistimeseries · ×1
+- https://prometheus.io/ · ×1
+- https://signalfx.com · ×1
+- https://www.circonus.com · ×1
+- https://www.circonus.com/solutions/time-series-database/ · ×1
+- https://www.datadoghq.com/ · ×1
+- https://www.icinga.com/ · ×1
+- https://www.librato.com/ · ×1
+- https://www.outlyer.com/ · ×1
+- https://www.serverdensity.com/ · ×1
+- https://www.tempoiq.com/ · ×1
+- https://www.timescale.com/ · ×1
+- https://www.vividcortex.com/ · ×1
+- https://www.wavefront.com/ · ×1
+- internet of things · ×1
+- missing-value recovery · ×1
+- name · ×1
+- package.json · ×1
+- pattern matching · ×1
+- relational databases · ×1
+- tech categories · ×1
+- time series · ×1
+- time series databases · ×1
+- time-series · ×1
+- timeseries-database · ×1
+- travis.yml · ×1
+- tsdb · ×1
+- tsdb-layer · ×1
+- view · ×1
+- xephonhq · ×1
+- xephonhq.github.io/awesome-time-series-database/ · ×1
+- yarn.lock · ×1
+- μts · ×1
+

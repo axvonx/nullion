@@ -1,0 +1,33 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## conflict-free-replicated-data-type · Name a conflict-free replicated data type
+- About CRDTs · ×1
+- Apollo database · ×1
+- CRDT Glossary · ×1
+- CRDT Plugin · ×1
+- CRDT support · ×1
+- CRDT.Cm · ×1
+- CRDT.Cv · ×1
+- Circonus IRONdb · ×1
+- Create issue · ×1
+- Dart CRDT · ×1
+- Diamond Types · ×1
+- Docsy Jekyll · ×1
+- Edit this page · ×1
+- Fluid Framework · ×1
+- IETF draft · ×1
+- LWW · ×1
+- Lasp system · ×1
+- Nimbus Note · ×1
+- Notes app · ×1
+- Riak database · ×1
+- Serenity Notes · ×1
+- TwoPSet · ×1
+- VeriFx language · ×1
+- Weaveworks Mesh · ×1
+- Xi text editor · ×1
+- based on CRDTs · ×1
+- several CRDTs · ×1
+- use CRDTs · ×1
+- uses CRDTs · ×1
+- using CRDTs · ×1

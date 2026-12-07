@@ -6,169 +6,176 @@
     {
      "name": "Stockfish",
      "aliases": [
-      "stockfish chess",
-      "sf"
+      "SF",
+      "Stockfish chess"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Komodo",
      "aliases": [
-      "komodo chess"
+      "Komodo chess"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Fritz",
      "aliases": [
-      "fritz chess",
-      "fritz engine"
+      "Deep Fritz",
+      "Fritz chess"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Rybka",
      "aliases": [
-      "rybka chess"
+      "Rybka chess"
      ],
      "depth": "npe"
     },
     {
      "name": "Houdini",
      "aliases": [
-      "houdini chess"
+      "Houdini chess"
      ],
      "depth": "npe"
     },
     {
      "name": "Crafty",
      "aliases": [
-      "crafty chess"
+      "Crafty chess"
      ],
      "depth": "npe"
     },
     {
      "name": "GNU Chess",
      "aliases": [
-      "gnuchess",
-      "gnu-chess"
+      "GNUChess",
+      "gnuchess"
      ],
      "depth": "npe"
     },
     {
      "name": "Fruit",
      "aliases": [
-      "fruit chess",
-      "fruit 2.1"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Shredder",
-     "aliases": [
-      "shredder chess"
+      "Fruit chess",
+      "Fruit 2.1"
      ],
      "depth": "npe"
     },
     {
      "name": "Hiarcs",
      "aliases": [
-      "hiarcs chess"
+      "HIARCS"
      ],
-     "depth": "npe"
+     "depth": "mid"
+    },
+    {
+     "name": "Shredder",
+     "aliases": [
+      "Shredder chess"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Junior",
      "aliases": [
-      "deep junior",
-      "junior chess"
+      "Deep Junior",
+      "Junior chess"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Ethereal",
      "aliases": [
-      "ethereal chess"
+      "Ethereal chess"
      ],
      "depth": "mid"
     },
     {
      "name": "Berserk",
      "aliases": [
-      "berserk chess"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Komodo Dragon",
-     "aliases": [
-      "dragon by komodo",
-      "komodo dragon chess"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Glaurung",
-     "aliases": [
-      "glaurung chess"
+      "Berserk chess"
      ],
      "depth": "mid"
     },
     {
      "name": "Rebel",
      "aliases": [
-      "rebel chess",
-      "rebel decade"
+      "Rebel chess",
+      "Rebel Century"
      ],
      "depth": "mid"
     },
     {
-     "name": "Chess Tiger",
+     "name": "Arasan",
      "aliases": [
-      "tiger chess",
-      "chess tiger engine"
+      "Arasan chess"
      ],
      "depth": "mid"
     },
     {
-     "name": "Senpai",
+     "name": "Toga",
      "aliases": [
-      "senpai chess"
+      "Toga II",
+      "Toga chess"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Glaurung",
+     "aliases": [
+      "Glaurung chess"
      ],
      "depth": "deep"
     },
     {
-     "name": "Igel",
+     "name": "Spike",
      "aliases": [
-      "igel chess"
+      "Spike chess"
      ],
      "depth": "deep"
     },
     {
-     "name": "Koivisto",
+     "name": "Zappa",
      "aliases": [
-      "koivisto chess"
+      "Zappa chess"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Critter",
+     "aliases": [
+      "Critter chess"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gull",
+     "aliases": [
+      "Gull chess",
+      "Gull 3"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Laser",
+     "aliases": [
+      "Laser chess engine"
      ],
      "depth": "deep"
     },
     {
      "name": "Texel",
      "aliases": [
-      "texel chess"
+      "Texel chess"
      ],
      "depth": "deep"
     },
     {
-     "name": "Arasan",
+     "name": "Koivisto",
      "aliases": [
-      "arasan chess"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Viridithas",
-     "aliases": [
-      "viridithas chess"
+      "Koivisto chess"
      ],
      "depth": "deep"
     }
@@ -177,7 +184,7 @@
     {
      "kind": "wiki",
      "ref": "Category:Chess engines",
-     "why": "Wikipedia list of chess engines"
+     "why": "direct list of chess engines"
     },
     {
      "kind": "url",
@@ -197,82 +204,94 @@
     {
      "name": "Leela Chess Zero",
      "aliases": [
-      "lc0",
-      "leela",
-      "lczero"
+      "Lc0",
+      "Leela",
+      "LCZero",
+      "Leela Chess"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "AlphaZero",
      "aliases": [
-      "alpha zero",
-      "deepmind alphazero"
+      "Alpha Zero",
+      "DeepMind AlphaZero"
      ],
      "depth": "npe"
     },
     {
      "name": "Stockfish NNUE",
      "aliases": [
-      "nnue",
-      "stockfish 12"
+      "NNUE",
+      "Stockfish 12"
      ],
      "depth": "mid"
     },
     {
      "name": "Maia",
      "aliases": [
-      "maia chess"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Fat Fritz",
-     "aliases": [
-      "fatfritz"
+      "Maia Chess",
+      "Maia chess engine"
      ],
      "depth": "mid"
     },
     {
      "name": "Allie",
      "aliases": [
-      "allie chess"
+      "Allie chess",
+      "Allie engine"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Giraffe",
      "aliases": [
-      "giraffe chess"
+      "Giraffe chess",
+      "Giraffe engine"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Stoofvlees",
+     "aliases": [
+      "Stoofvlees II"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fat Fritz",
+     "aliases": [
+      "Fat Fritz 2"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Komodo Dragon",
+     "aliases": [
+      "Dragon by Komodo",
+      "Dragon chess"
      ],
      "depth": "deep"
     },
     {
      "name": "Torch",
      "aliases": [
-      "torch chess"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Fat Fritz 2",
-     "aliases": [
-      "fatfritz2",
-      "fat fritz two"
+      "Torch chess",
+      "Torch engine"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://www.chessprogramming.org/Engines",
-     "why": "CPW engine index includes NN engines"
+     "kind": "wiki",
+     "ref": "Category:Applied machine learning",
+     "why": "ML chess engines listed in pipeline"
     },
     {
-     "kind": "url",
-     "ref": "https://computerchess.org.uk/ccrl/4040/rating_list_all.html",
-     "why": "CCRL list includes NN engines"
+     "kind": "wiki",
+     "ref": "Category:Computer chess",
+     "why": "covers neural engines too"
     }
    ]
   },
@@ -280,87 +299,82 @@
    "name": "historical programs and early machines",
    "answers": [
     {
-     "name": "Sargon",
+     "name": "Turochamp",
      "aliases": [
-      "sargon chess"
+      "Turing chess program",
+      "Turing's paper machine"
      ],
      "depth": "npe"
     },
     {
      "name": "Kaissa",
      "aliases": [
-      "kaissa chess"
+      "Kaissa chess",
+      "Каисса"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "Turochamp",
-     "aliases": [
-      "turing chess program",
-      "turing paper machine"
-     ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Mac Hack",
      "aliases": [
-      "mac hack vi",
-      "machack",
-      "mac hack 6"
+      "Mac Hack VI",
+      "MacHack",
+      "Greenblatt's program"
      ],
      "depth": "mid"
     },
     {
      "name": "Chess 4.x",
      "aliases": [
-      "chess 4.5",
-      "chess 4.7",
-      "chess 4.0"
+      "Chess 4.5",
+      "Chess 4.7",
+      "CHESS 4.6"
      ],
      "depth": "mid"
     },
     {
-     "name": "Cray Blitz",
+     "name": "Sargon",
      "aliases": [
-      "crayblitz"
+      "SARGON",
+      "Sargon chess"
      ],
      "depth": "mid"
     },
     {
      "name": "Los Alamos chess",
      "aliases": [
-      "maniac chess",
-      "los alamos"
+      "MANIAC chess",
+      "Los Alamos chess program"
      ],
      "depth": "deep"
     },
     {
      "name": "Bernstein's program",
      "aliases": [
-      "bernstein chess",
-      "alex bernstein program"
+      "Bernstein chess program",
+      "Bernstein chess"
      ],
      "depth": "deep"
     },
     {
      "name": "Kotok-McCarthy program",
      "aliases": [
-      "kotok mccarthy",
-      "mccarthy chess program"
+      "Kotok-McCarthy",
+      "Kotok chess program"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cray Blitz",
+     "aliases": [
+      "CrayBlitz"
      ],
      "depth": "deep"
     },
     {
      "name": "Duchess",
      "aliases": [
-      "duchess chess"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ostrich",
-     "aliases": [
-      "ostrich chess"
+      "Duchess chess"
      ],
      "depth": "deep"
     }
@@ -369,12 +383,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Computer chess",
-     "why": "Wikipedia computer chess history"
+     "why": "early computer chess programs"
     },
     {
      "kind": "wiki",
      "ref": "Category:Chess software",
-     "why": "Wikipedia chess software category"
+     "why": "software including historical programs"
     }
    ]
   },
@@ -384,105 +398,92 @@
     {
      "name": "Deep Blue",
      "aliases": [
-      "ibm deep blue",
-      "deepblue"
+      "IBM Deep Blue",
+      "Deeper Blue"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Deep Thought",
      "aliases": [
-      "deepthought"
+      "Deep Thought chess"
      ],
      "depth": "npe"
     },
     {
      "name": "Belle",
      "aliases": [
-      "belle chess",
-      "ken thompson belle"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Chess Challenger",
-     "aliases": [
-      "fidelity chess challenger",
-      "sensory chess challenger"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Mephisto",
-     "aliases": [
-      "mephisto chess",
-      "mephisto chess computer"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Hydra",
-     "aliases": [
-      "hydra chess",
-      "hydra machine"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Deeper Blue",
-     "aliases": [
-      "deeper blue chess"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Deep Fritz",
-     "aliases": [
-      "deepfritz"
+      "Belle chess machine",
+      "Belle chess"
      ],
      "depth": "npe"
     },
     {
      "name": "Hitech",
      "aliases": [
-      "hi-tech",
-      "hitech chess"
+      "HiTech",
+      "Hi-Tech chess"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "Mephisto",
+     "aliases": [
+      "Mephisto chess computer",
+      "Mephisto Modular"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chess Challenger",
+     "aliases": [
+      "Fidelity Chess Challenger",
+      "Sensory Chess Challenger"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Fidelity Excel",
      "aliases": [
-      "fidelity chess excel",
-      "excel chess computer"
+      "Excel chess computer",
+      "Designer Fidelity",
+      "Fidelity Chess Excel"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "ChipTest",
      "aliases": [
-      "chip test"
+      "Chip Test"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Hydra",
+     "aliases": [
+      "Hydra chess",
+      "Hydra chess machine"
      ],
      "depth": "deep"
     },
     {
      "name": "Brutus",
      "aliases": [
-      "brutus chess"
+      "Brutus chess"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://www.chessprogramming.org/Dedicated_Chess_Computers",
-     "why": "CPW dedicated chess computers list"
-    },
-    {
      "kind": "wiki",
      "ref": "Category:Chess computers",
-     "why": "Wikipedia chess computers"
+     "why": "dedicated chess machines"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.chessprogramming.org/Dedicated_Chess_Computers",
+     "why": "CPW dedicated machines page"
     }
    ]
   },
@@ -492,16 +493,16 @@
     {
      "name": "TSCP",
      "aliases": [
-      "tom kerrigan's simple chess program",
-      "simple chess program"
+      "Tom Kerrigan's Simple Chess Program",
+      "Tom Kerrigan chess"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Sunfish",
      "aliases": [
-      "sunfish python chess",
-      "sunfish chess"
+      "Sunfish chess",
+      "Sunfish python"
      ],
      "depth": "mid"
     },
@@ -509,44 +510,32 @@
      "name": "micro-Max",
      "aliases": [
       "micromax",
-      "micro max"
+      "Micro Max",
+      "µ-Max"
      ],
      "depth": "deep"
     },
     {
      "name": "Vice",
      "aliases": [
-      "vice chess",
-      "video instructional chess engine"
+      "Vice chess",
+      "Video Instructional Chess Engine"
      ],
      "depth": "deep"
     },
     {
      "name": "CPW-Engine",
      "aliases": [
-      "cpw engine",
-      "cpw chess engine"
+      "CPW Engine",
+      "CPW chess engine"
      ],
      "depth": "deep"
     },
     {
-     "name": "Fairy-Stockfish",
+     "name": "Lozza",
      "aliases": [
-      "fairy stockfish"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Mediocre Chess",
-     "aliases": [
-      "mediocre"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Zurichess",
-     "aliases": [
-      "zurichess chess"
+      "Lozza chess",
+      "Lozza engine"
      ],
      "depth": "deep"
     }
@@ -555,12 +544,12 @@
     {
      "kind": "url",
      "ref": "https://www.chessprogramming.org/Engines",
-     "why": "CPW engine index with tiny engines"
+     "why": "CPW index includes hobby engines"
     },
     {
      "kind": "url",
      "ref": "https://computerchess.org.uk/ccrl/4040/rating_list_all.html",
-     "why": "CCRL rating list of hobby engines"
+     "why": "CCRL list includes small engines"
     }
    ]
   }

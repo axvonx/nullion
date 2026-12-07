@@ -1,0 +1,768 @@
+# Missed-guess triage: matrix-factorization.md (2026-12-07)
+
+## matrix-factorization · Name a matrix factorization
+
+- LDLt (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.1007/bf01449770 (×1): not an answer: A DOI identifier, not the name of a matrix factorization.
+- 10.1007/bf02421317 (×1): not an answer: A DOI identifier, not the name of a matrix factorization.
+- 10.1098/rspa.2014.0585 (×1): not an answer: A DOI identifier, not the name of a matrix factorization.
+- 2014RSPSA.47140585T (×1): not an answer: An ADS bibcode identifier, not the name of a matrix factorization.
+- AI Access (×1): not an answer: Wolfram website navigation text, not a matrix factorization.
+- AI Access Use with Mathematica and Wolfram|One (×1): not an answer: Wolfram product page text, not a matrix factorization.
+- About Wolfram (×1): not an answer: Wolfram website navigation text, not a matrix factorization.
+- AbstractMatrix (×1): not an answer: A generic matrix concept, not a named factorization.
+- AdjointFactorization (×1): not an answer: Not a recognised named matrix factorization; it reads as a generic label.
+- Adjugate (×1): not an answer: The adjugate is a matrix operation, not a factorization.
+- Advanced Matrix Operations (×1): not an answer: A generic category phrase, not a named factorization.
+- AgTech (×1): not an answer: Agricultural technology, unrelated to matrix factorizations.
+- Agent One API (×1): not an answer: A product API name, not a matrix factorization.
+- All Products (×1): not an answer: Website navigation text, not a matrix factorization.
+- All Sites & Resources (×1): not an answer: Website navigation text, not a matrix factorization.
+- Application Server (×1): not an answer: A software category, not a matrix factorization.
+- Archived (×1): not an answer: A status label, not a matrix factorization.
+- ArgTools (×1): not an answer: A tooling name unrelated to matrix factorizations.
+- Arrays (×1): not an answer: A generic data structure, not a factorization.
+- Artifacts (×1): not an answer: A generic term, not a matrix factorization.
+- Artificial Intelligence (×1): not an answer: A broad field, not a matrix factorization.
+- Automotive Engineering (×1): not an answer: An engineering field, not a matrix factorization.
+- BLAS functions (×1): not an answer: BLAS is a routine library, not a named matrix factorization.
+- BLAS.set_num_threads (×1): not an answer: A Julia function for threading, not a matrix factorization.
+- Base Essentials (×1): not an answer: A generic phrase, not a matrix factorization.
+- Base.:* (×1): not an answer: Julia's multiplication operator method, a product operation rather than a matrix decomposition.
+- Base.:/ (×1): not an answer: Julia's division operator method, not a matrix decomposition.
+- Base.:\ (×1): not an answer: Julia's backslash operator for solving linear systems, not a factorization.
+- Base.:^ (×1): not an answer: Julia's power operator method, not a matrix decomposition.
+- Base.Cartesian (×1): not an answer: Julia's module for generating loop-unrolling code, not a matrix factorization.
+- Base.Math.acot (×1): not an answer: Inverse cotangent scalar function, not a matrix factorization.
+- Base.Math.acoth (×1): not an answer: Inverse hyperbolic cotangent scalar function, not a matrix factorization.
+- Base.Math.acsc (×1): not an answer: Inverse cosecant scalar function, not a matrix factorization.
+- Base.Math.acsch (×1): not an answer: Inverse hyperbolic cosecant scalar function, not a matrix factorization.
+- Base.Math.asec (×1): not an answer: Inverse secant scalar function, not a matrix factorization.
+- Base.Math.asech (×1): not an answer: Inverse hyperbolic secant scalar function, not a matrix factorization.
+- Base.Math.cbrt (×1): not an answer: Cube root scalar function, not a matrix factorization.
+- Base.Math.cot (×1): not an answer: Cotangent scalar function, not a matrix factorization.
+- Base.Math.coth (×1): not an answer: Hyperbolic cotangent scalar function, not a matrix factorization.
+- Base.Math.csc (×1): not an answer: Cosecant scalar function, not a matrix factorization.
+- Base.Math.csch (×1): not an answer: Hyperbolic cosecant scalar function, not a matrix factorization.
+- Base.Math.sec (×1): not an answer: Secant scalar function, not a matrix factorization.
+- Base.Math.sech (×1): not an answer: Hyperbolic secant scalar function, not a matrix factorization.
+- Base.Math.sincos (×1): not an answer: Function returning sine and cosine of a scalar, not a matrix factorization.
+- Base.acos (×1): not an answer: Inverse cosine scalar function, not a matrix factorization.
+- Base.acosh (×1): not an answer: Inverse hyperbolic cosine scalar function, not a matrix factorization.
+- Base.adjoint (×1): not an answer: Conjugate transpose operation, not a matrix factorization.
+- Base.asin (×1): not an answer: Inverse sine scalar function, not a matrix factorization.
+- Base.asinh (×1): not an answer: Inverse hyperbolic sine scalar function, not a matrix factorization.
+- Base.atan (×1): not an answer: Inverse tangent scalar function, not a matrix factorization.
+- Base.atanh (×1): not an answer: A Julia Base function for inverse hyperbolic tangent, not a matrix factorization.
+- Base.cis (×1): not an answer: A Julia Base function computing exp(i*x), not a matrix factorization.
+- Base.copy (×1): not an answer: A Julia Base function that copies a value, not a matrix factorization.
+- Base.cos (×1): not an answer: A Julia Base function for cosine, not a matrix factorization.
+- Base.cosh (×1): not an answer: A Julia Base function for hyperbolic cosine, not a matrix factorization.
+- Base.exp (×1): not an answer: A Julia Base function for exponential, not a matrix factorization.
+- Base.inv (×1): not an answer: A Julia Base function for inverse, not a matrix factorization.
+- Base.kron (×1): not an answer: A Julia Base function for the Kronecker product, not a matrix factorization.
+- Base.kron! (×1): not an answer: A Julia Base in-place Kronecker product function, not a matrix factorization.
+- Base.log (×1): not an answer: A Julia Base function for logarithm, not a matrix factorization.
+- Base.sin (×1): not an answer: A Julia Base function for sine, not a matrix factorization.
+- Base.sinh (×1): not an answer: A Julia Base function for hyperbolic sine, not a matrix factorization.
+- Base.sqrt (×1): not an answer: A Julia Base function for square root, not a matrix factorization.
+- Base.tan (×1): not an answer: A Julia Base function for tangent, not a matrix factorization.
+- Base.tanh (×1): not an answer: A Julia Base function for hyperbolic tangent, not a matrix factorization.
+- Base.transpose (×1): not an answer: A Julia Base function for transposing, not a matrix factorization.
+- Base64 (×1): not an answer: A binary-to-text encoding scheme, not a matrix factorization.
+- Basis (×1): not an answer: A generic linear algebra term for a vector set, not a named matrix factorization.
+- Bibcode (×1): not an answer: An astronomy literature identifier, not a matrix factorization.
+- Bidiagonal (×1): **to the Inbox** (judge unsure) as Bidiagonal (leak): Names a matrix structure, but a bidiagonal factorization (e.g. Golub-Kahan bidiagonalization) may be a real named decomposition.
+- Bischof1987 (×1): not an answer: Looks like a bibliography citation key, not a matrix factorization name.
+- Bivector (×1): not an answer: A geometric algebra object, not a matrix factorization.
+- Blog News (×1): not an answer: Not a matrix factorization; page or website text.
+- Books (×1): not an answer: Not a matrix factorization; a generic word.
+- Bounds checking (×1): not an answer: A programming safety technique, not a matrix factorization.
+- Building Julia (×1): not an answer: Refers to building the Julia language, not a matrix factorization.
+- Bunch1977 (×1): not an answer: A bare year-suffixed citation key, not the name of a factorization.
+- BunchKaufman (×1): **to the Inbox** as Bunch-Kaufman (leak): The Bunch-Kaufman factorization is a symmetric LDL^T decomposition with diagonal pivoting, used in LAPACK's sytrf.
+- C Interface (×1): not an answer: An API or language binding, not a matrix factorization.
+- CAG Component APIs (×1): not an answer: Software component APIs, not a matrix factorization.
+- CRC32c (×1): not an answer: A checksum algorithm, not a matrix decomposition.
+- Career Center (×1): not an answer: Not a matrix factorization.
+- Careers (×1): not an answer: Not a matrix factorization.
+- Category (×1): not an answer: A general term, not a matrix factorization.
+- Cholesky (×1): **to the Inbox** as Cholesky (off-by-one): The Cholesky decomposition writes a symmetric positive-definite matrix as L times L-transpose.
+- CholeskyPivoted (×1): **to the Inbox** as Pivoted Cholesky (leak): The pivoted Cholesky decomposition is a standard variant that adds diagonal pivoting, as in LAPACK's pstrf.
+- Civil Engineering (×1): not an answer: A engineering discipline, not a matrix factorization.
+- Code Loading (×1): not an answer: A programming concept, not a matrix factorization.
+- Code changes (×1): not an answer: Not a matrix factorization.
+- Colleges & Teaching Universities (×1): not an answer: An educational institution category, not a matrix factorization.
+- Comment (×1): not an answer: Not a matrix factorization.
+- Community Learn (×1): not an answer: Not a matrix factorization.
+- Community Paclet Repository (×1): not an answer: A Wolfram software repository, not a matrix factorization.
+- Company (×1): not an answer: Not a matrix factorization.
+- Complex Systems (×1): not an answer: A field of study, not a matrix factorization.
+- ComplexF32 (×1): not an answer: A Julia numeric type, not a factorization.
+- ComplexF64 (×1): not an answer: A Julia numeric type, not a factorization.
+- Component (×1): not an answer: A general term, not a matrix factorization.
+- Computable Data (×1): not an answer: Not a matrix factorization.
+- Computational Adventures (×1): not an answer: Not a matrix factorization.
+- Computational Thinking (×1): not an answer: A general problem-solving concept, not a matrix factorization.
+- Compute Services (×1): not an answer: A Wolfram product or service category, not a matrix factorization.
+- Compute Services Use with Mathematica and Wolfram|One (×1): not an answer: A Wolfram licensing or service page title, not a matrix factorization.
+- Computer-Based Math (×1): not an answer: A book and educational approach, not a matrix factorization.
+- Connect & Follow (×1): not an answer: A website navigation or social prompt, not a matrix factorization.
+- Constants (×1): not an answer: A generic programming concept, not a matrix factorization.
+- Constructors (×1): not an answer: An object-oriented programming concept, not a matrix factorization.
+- Consulting & Solutions (×1): not an answer: A business services page, not a matrix factorization.
+- Contact (×1): not an answer: A website page label, not a matrix factorization.
+- Contact Support (×1): not an answer: A website page label, not a matrix factorization.
+- Control Flow (×1): not an answer: A programming concept, not a matrix factorization.
+- Core.Builtins (×1): not an answer: A Julia module namespace, not a matrix factorization.
+- Daily Study Groups (×1): not an answer: A Wolfram community event, not a matrix factorization.
+- Data Repository (×1): not an answer: A generic data storage concept, not a matrix factorization.
+- Data Science (×1): not an answer: A broad field, not a matrix factorization.
+- Dates (×1): not an answer: A calendar or data-type concept, not a matrix factorization.
+- DavisHager2009 (×1): not an answer: A citation key for a Davis and Hager 2009 paper on sparse Cholesky updates, not a named matrix factorization.
+- Delimited Files (×1): not an answer: A file format concept, not a matrix factorization.
+- Demonstrations Project (×1): not an answer: A Wolfram website project, not a matrix factorization.
+- Demonstrations related to Matrix Decompositions (×1): not an answer: A page listing interactive demonstrations, not a matrix factorization.
+- Determinant (×1): not an answer: A scalar function of a matrix, not a matrix factorization.
+- Diagonal (×1): not an answer: A matrix structure type, not a named decomposition.
+- Diagonal matrix (×1): not an answer: A matrix structure, not a factorization.
+- Documentation (×1): not an answer: A generic documentation label, not a matrix factorization.
+- Documenter.jl (×1): not an answer: A Julia documentation generator package, not a matrix factorization.
+- Dongarra (×1): not an answer: Jack Dongarra is a person associated with LINPACK, not a named matrix factorization.
+- Downloads (×1): not an answer: Not a matrix factorization.
+- Dynamic Linker (×1): not an answer: A system component (ld.so), not a matrix factorization.
+- Educational Programs (×1): not an answer: Not a matrix factorization.
+- Eigen (×1): not an answer: Eigen is a C++ linear algebra library, not a factorization.
+- Eigenvalue (×1): not an answer: An eigenvalue is a concept; the factorization is the eigendecomposition.
+- Embedding Julia (×1): not an answer: Refers to embedding the Julia runtime in C programs, not a matrix factorization.
+- English (×1): not an answer: A natural language, not a matrix factorization.
+- Enterprise Private Cloud (×1): not an answer: A cloud product name, not a matrix factorization.
+- Environmental Science (×1): not an answer: A field of study, not a matrix factorization.
+- EscapeAnalysis (×1): not an answer: A compiler optimization pass, not a matrix factorization.
+- Essentials (×1): not an answer: Not a matrix factorization.
+- Events (×1): not an answer: Not a matrix factorization.
+- F.Lt (×1): **to the Inbox** (judge unsure) as F.Lt (heisenbug): I cannot identify this abbreviation as a named factorization.
+- F.d (×1): **to the Inbox** (judge unsure) as F.d (heisenbug): I cannot identify this abbreviation as a named factorization.
+- F.p (×1): **to the Inbox** (judge unsure) as F.p (heisenbug): I cannot identify this abbreviation as a named factorization.
+- Factorization (×1): not an answer: A generic term for the category, not a named decomposition.
+- Fast Intro for Math Students (×1): not an answer: Documentation page title, not a matrix factorization.
+- Fast Intro for Programmers (×1): not an answer: Documentation page title, not a matrix factorization.
+- Fast Introduction for Math Students (×1): not an answer: Documentation page title, not a matrix factorization.
+- Fast Introduction for Programmers (×1): not an answer: Documentation page title, not a matrix factorization.
+- File Events (×1): not an answer: Not a matrix factorization.
+- Filesystem (×1): not an answer: Not a matrix factorization.
+- Finance Platform (×1): not an answer: Not a matrix factorization.
+- Flat (×1): not an answer: Not a matrix factorization.
+- Float32 (×1): not an answer: A floating-point number format, not a matrix decomposition.
+- Float64 (×1): not an answer: A floating-point number format, not a matrix decomposition.
+- Food Science (×1): not an answer: Unrelated field of study.
+- For AIs (×1): not an answer: Not a matrix factorization.
+- Fredholm (×1): not an answer: Names an integral equation theory and operators, not a matrix factorization.
+- FreeBSD (×1): not an answer: An operating system.
+- Function Repository (×1): not an answer: Wolfram documentation page text, not a factorization.
+- Functions (×1): not an answer: Generic word, not a factorization.
+- Functions BunchKaufmanDecomposition (×1): not an answer: Documentation breadcrumb page text; the real name is only embedded in it.
+- Future (×1): not an answer: Not a matrix factorization.
+- General square (×1): not an answer: Describes a matrix shape, not a decomposition.
+- Generalized SVD (×1): the model's name 'Generalized singular value decomposition' is already in the bank: Real named decomposition (GSVD) factoring a pair of matrices into structured factors.
+- GeneralizedEigen (×1): **to the Inbox** as Generalized eigendecomposition (race): Real factorization A = B V Λ V⁻¹ for the generalized eigenproblem.
+- GeneralizedSVD (×1): the model's name 'Generalized singular value decomposition' is already in the bank: Same real decomposition as Generalized SVD (GSVD).
+- GeneralizedSchur (×1): the model's name 'Generalized Schur decomposition' is **in the Inbox only: still rejected in play**: Real named decomposition (QZ form) from numerical linear algebra.
+- Getting Started (×1): not an answer: Documentation page heading, not a factorization.
+- Glossary (×1): not an answer: Documentation page, not a factorization.
+- GraphLab (×1): not an answer: A graph-processing software framework, not a factorization.
+- Group & Organizational Licensing (×1): not an answer: Software licensing page text.
+- Hermitian (×1): not an answer: A matrix property; the Hermitian part split is a sum, not a product of structured matrices.
+- Hessenberg (×1): the model's name 'Hessenberg decomposition' is already in the bank: Real decomposition A = Q H Q* into a unitary matrix and a Hessenberg matrix.
+- High School Research Program (×1): not an answer: Educational program, not a factorization.
+- High Schools (×1): not an answer: Educational institutions, not a factorization.
+- Highlighted Core Areas (×1): not an answer: Page text, not a factorization.
+- Hilbert (×1): not an answer: Names a special matrix or space, not a factorization.
+- History of Mathematics Project (×1): not an answer: A MacTutor history-of-mathematics site, not a matrix factorization.
+- I/O and Network (×1): not an answer: A general computing topic, not a matrix factorization.
+- ISBN (×1): not an answer: A book identifier standard, not a matrix factorization.
+- InexactError (×1): not an answer: A Julia exception type, not a matrix factorization.
+- Inference (×1): not an answer: A general concept, not a matrix factorization.
+- Installation (×1): not an answer: A generic setup step, not a matrix factorization.
+- Int32 (×1): not an answer: A 32-bit integer type, not a matrix factorization.
+- Int64 (×1): not an answer: A 64-bit integer type, not a matrix factorization.
+- Interfaces (×1): not an answer: A generic programming concept, not a matrix factorization.
+- Introduction for Programmers (×1): not an answer: A documentation page title, not a matrix factorization.
+- Introductory Book (×1): not an answer: A generic book reference, not a matrix factorization.
+- Inverse (×1): not an answer: A matrix inverse is an operation, not a factorization.
+- Jobs Using Wolfram Language (×1): not an answer: A web page title, not a matrix factorization.
+- Julia + MMTk (×1): not an answer: A garbage-collector integration project, not a matrix factorization.
+- Julia ASTs (×1): not an answer: Julia abstract syntax trees, not a matrix factorization.
+- Julia Functions (×1): not an answer: A generic language feature, not a matrix factorization.
+- Key (×1): not an answer: A generic term, not a matrix factorization.
+- LAPACK library (×1): not an answer: A numerical library that implements factorizations, not a factorization itself.
+- Lawson (×1): not an answer: A surname tied to least-squares methods, not a named matrix factorization.
+- Lazy Artifacts (×1): not an answer: A Julia packaging concept, not a matrix factorization.
+- Learn how (×1): not an answer: Page text, not a matrix factorization.
+- Learning & Support (×1): not an answer: Page text, not a matrix factorization.
+- Legal (×1): not an answer: Page text, not a matrix factorization.
+- LibCURL (×1): not an answer: A networking library, not a matrix factorization.
+- LibGit2 (×1): not an answer: A Git library, not a matrix factorization.
+- Lifting scheme (×1): **to the Inbox** (judge unsure) as Lifting scheme (race): Daubechies and Sweldens factor wavelet polyphase matrices into lifting steps, but this is signal processing rather than numerical linear algebra, so it is borderline.
+- Linear Algebra (×1): not an answer: This names a field of mathematics, not a matrix factorization.
+- Linear Systems (×1): not an answer: This names a class of problems, not a matrix factorization.
+- LinearAlgebra.Adjoint (×1): not an answer: This is a Julia wrapper type for the adjoint of a matrix, not a factorization.
+- LinearAlgebra.AdjointFactorization (×1): not an answer: This is a Julia wrapper type for the adjoint of a factorization object, not a named factorization itself.
+- LinearAlgebra.BLAS (×1): not an answer: This is a Julia module for BLAS bindings, not a factorization.
+- LinearAlgebra.BLAS.asum (×1): not an answer: This BLAS routine sums absolute values of a vector and is not a factorization.
+- LinearAlgebra.BLAS.blascopy! (×1): not an answer: This BLAS routine copies vector data and is not a factorization.
+- LinearAlgebra.BLAS.dot (×1): not an answer: This BLAS routine computes a dot product and is not a factorization.
+- LinearAlgebra.BLAS.dotc (×1): not an answer: This BLAS routine computes a conjugated dot product and is not a factorization.
+- LinearAlgebra.BLAS.dotu (×1): not an answer: This BLAS routine computes an unconjugated dot product and is not a factorization.
+- LinearAlgebra.BLAS.gbmv (×1): not an answer: This BLAS routine multiplies a banded matrix by a vector and is not a factorization.
+- LinearAlgebra.BLAS.gbmv! (×1): not an answer: This in-place BLAS routine multiplies a banded matrix by a vector and is not a factorization.
+- LinearAlgebra.BLAS.gemm (×1): not an answer: This BLAS routine multiplies two matrices and is not a factorization.
+- LinearAlgebra.BLAS.gemm! (×1): not an answer: This in-place BLAS routine multiplies two matrices and is not a factorization.
+- LinearAlgebra.BLAS.gemmt (×1): not an answer: This BLAS routine computes a triangular part of a matrix product and is not a factorization.
+- LinearAlgebra.BLAS.gemmt! (×1): not an answer: This in-place BLAS routine computes a triangular part of a matrix product and is not a factorization.
+- LinearAlgebra.BLAS.gemv (×1): not an answer: This BLAS routine multiplies a matrix by a vector and is not a factorization.
+- LinearAlgebra.BLAS.gemv! (×1): not an answer: This in-place BLAS routine multiplies a matrix by a vector and is not a factorization.
+- LinearAlgebra.BLAS.ger! (×1): not an answer: This BLAS routine performs a rank-one update and is not a factorization.
+- LinearAlgebra.BLAS.geru! (×1): not an answer: This BLAS routine performs an unconjugated complex rank-one update and is not a factorization.
+- LinearAlgebra.BLAS.get_num_threads (×1): not an answer: This BLAS utility returns the thread count and is not a factorization.
+- LinearAlgebra.BLAS.hemm (×1): not an answer: This BLAS routine multiplies a Hermitian matrix and is not a factorization.
+- LinearAlgebra.BLAS.hemm! (×1): not an answer: This in-place BLAS routine multiplies a Hermitian matrix and is not a factorization.
+- LinearAlgebra.BLAS.hemv (×1): not an answer: This BLAS routine multiplies a Hermitian matrix by a vector and is not a factorization.
+- LinearAlgebra.BLAS.hemv! (×1): not an answer: In-place Hermitian matrix-vector multiply, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.her! (×1): not an answer: Hermitian rank-1 update, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.her2k (×1): not an answer: Hermitian rank-2k update, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.her2k! (×1): not an answer: In-place Hermitian rank-2k update, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.herk (×1): not an answer: Hermitian rank-k update, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.herk! (×1): not an answer: In-place Hermitian rank-k update, a BLAS routine rather than a matrix factorization.
+- LinearAlgebra.BLAS.hpmv! (×1): not an answer: In-place Hermitian packed-storage matrix-vector multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.iamax (×1): not an answer: Returns the index of the largest-magnitude vector element, a BLAS utility rather than a factorization.
+- LinearAlgebra.BLAS.nrm2 (×1): not an answer: Computes the Euclidean norm of a vector, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.rot! (×1): not an answer: Applies a plane (Givens) rotation to vectors, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.sbmv (×1): not an answer: Symmetric band matrix-vector product, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.sbmv! (×1): not an answer: In-place symmetric band matrix-vector product, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.scal (×1): not an answer: Scales a vector by a scalar, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.scal! (×1): not an answer: In-place vector scaling, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.set_num_threads (×1): not an answer: Sets the BLAS thread count, a runtime configuration call rather than a factorization.
+- LinearAlgebra.BLAS.spmv! (×1): not an answer: In-place symmetric packed matrix-vector multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.spr! (×1): not an answer: Symmetric packed rank-1 update, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.symm (×1): not an answer: Symmetric matrix-matrix multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.symm! (×1): not an answer: In-place symmetric matrix-matrix multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.symv (×1): not an answer: Symmetric matrix-vector multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.symv! (×1): not an answer: In-place symmetric matrix-vector multiply, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.syr! (×1): not an answer: Symmetric rank-1 update, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.syr2k (×1): not an answer: Symmetric rank-2k update, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.syr2k! (×1): not an answer: In-place symmetric rank-2k update, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.syrk (×1): not an answer: Symmetric rank-k update, a BLAS routine rather than a factorization.
+- LinearAlgebra.BLAS.syrk! (×1): not an answer: A BLAS symmetric rank-k update routine, not a factorization.
+- LinearAlgebra.BLAS.trmm (×1): not an answer: A BLAS triangular matrix-multiply routine, not a factorization.
+- LinearAlgebra.BLAS.trmm! (×1): not an answer: The in-place variant of a BLAS triangular matrix-multiply routine, not a factorization.
+- LinearAlgebra.BLAS.trmv (×1): not an answer: A BLAS triangular matrix-vector multiply routine, not a factorization.
+- LinearAlgebra.BLAS.trmv! (×1): not an answer: The in-place variant of a BLAS triangular matrix-vector multiply routine, not a factorization.
+- LinearAlgebra.BLAS.trsm (×1): not an answer: A BLAS triangular solve with multiple right-hand sides, not a factorization.
+- LinearAlgebra.BLAS.trsm! (×1): not an answer: The in-place variant of a BLAS triangular multi-RHS solve, not a factorization.
+- LinearAlgebra.BLAS.trsv (×1): not an answer: A BLAS triangular solve with a single right-hand side, not a factorization.
+- LinearAlgebra.BLAS.trsv! (×1): not an answer: The in-place variant of a BLAS triangular vector solve, not a factorization.
+- LinearAlgebra.Bidiagonal (×1): not an answer: A Julia structured matrix type, not a factorization.
+- LinearAlgebra.BunchKaufman (×1): the model's name 'Bunch-Kaufman' is **in the Inbox only: still rejected in play**: The Bunch-Kaufman factorization, a symmetric indefinite LDL^T-style decomposition with pivoting.
+- LinearAlgebra.Cholesky (×1): the model's name 'Cholesky' is **in the Inbox only: still rejected in play**: The Cholesky decomposition, writing a positive-definite matrix as L L^T.
+- LinearAlgebra.CholeskyPivoted (×1): the model's name 'Pivoted Cholesky' is **in the Inbox only: still rejected in play**: The pivoted Cholesky decomposition, a variant of Cholesky with row/column permutation.
+- LinearAlgebra.ColumnNorm (×1): not an answer: A Julia pivoting-strategy argument for QR, not a factorization itself.
+- LinearAlgebra.Diagonal (×1): not an answer: A Julia structured matrix type, not a factorization.
+- LinearAlgebra.Eigen (×1): the model's name 'Eigendecomposition' is already in the bank: The eigendecomposition A = VDV^-1, a named matrix factorization.
+- LinearAlgebra.Factorization (×1): not an answer: An abstract Julia supertype, not a named factorization.
+- LinearAlgebra.GeneralizedEigen (×1): the model's name 'Generalized eigendecomposition' is **in the Inbox only: still rejected in play**: The generalized eigendecomposition for a matrix pair (A, B), a named factorization.
+- LinearAlgebra.GeneralizedSVD (×1): **to the Inbox** as Generalized SVD (heisenbug): The generalized singular value decomposition (Van Loan / Paige-Saunders) of a matrix pair.
+- LinearAlgebra.GeneralizedSchur (×1): **to the Inbox** as Generalized Schur (QZ) (race): The generalized Schur decomposition, also called the QZ decomposition.
+- LinearAlgebra.Givens (×1): not an answer: A Julia rotation object used inside factorizations, not a factorization itself.
+- LinearAlgebra.Hermitian (×1): not an answer: A Julia structured matrix type, not a factorization.
+- LinearAlgebra.Hessenberg (×1): the model's name 'Hessenberg decomposition' is already in the bank: The Hessenberg decomposition A = QHQ*, a named unitary similarity factorization.
+- LinearAlgebra.I (×1): not an answer: Julia's UniformScaling identity object, not a factorization.
+- LinearAlgebra.LAPACK (×1): not an answer: A Julia module of LAPACK bindings, not a factorization.
+- LinearAlgebra.LAPACK.bdsdc! (×1): **to the Inbox** as SVD of bidiagonal matrix (bdsdc) (heisenbug): LAPACK routine computing the singular value decomposition of a bidiagonal matrix, a named factorization.
+- LinearAlgebra.LAPACK.bdsqr! (×1): **to the Inbox** as SVD of bidiagonal matrix (bdsqr) (heisenbug): LAPACK routine computing the SVD of a bidiagonal matrix, a named factorization.
+- LinearAlgebra.LAPACK.gbtrf! (×1): **to the Inbox** as banded LU (gbtrf) (heisenbug): LAPACK LU factorization for general banded matrices.
+- LinearAlgebra.LAPACK.gbtrs! (×1): not an answer: Solves banded systems using an existing LU factorization; it is a solver, not a decomposition.
+- LinearAlgebra.LAPACK.gebak! (×1): not an answer: Back-transforms eigenvectors after balancing; not a factorization.
+- LinearAlgebra.LAPACK.gebal! (×1): not an answer: Matrix balancing via permutation and scaling; a preconditioning step, not a named decomposition.
+- LinearAlgebra.LAPACK.gebrd! (×1): **to the Inbox** as bidiagonal reduction (gebrd) (heisenbug): LAPACK routine reducing a general matrix to bidiagonal form A = QBP^T.
+- LinearAlgebra.LAPACK.gecon! (×1): not an answer: Estimates the condition number from an existing LU factorization; not a decomposition.
+- LinearAlgebra.LAPACK.gees! (×1): **to the Inbox** as Schur decomposition (gees) (race): LAPACK routine computing the real or complex Schur decomposition A = QTQ^H.
+- LinearAlgebra.LAPACK.geev! (×1): **to the Inbox** as eigendecomposition (geev) (race): LAPACK routine computing the eigendecomposition of a general matrix.
+- LinearAlgebra.LAPACK.geevx! (×1): **to the Inbox** as eigendecomposition, expert driver (geevx) (heisenbug): Expert LAPACK driver computing the eigendecomposition with balancing and condition estimates.
+- LinearAlgebra.LAPACK.gehrd! (×1): **to the Inbox** as Hessenberg reduction (gehrd) (heisenbug): LAPACK routine reducing a general matrix to upper Hessenberg form, a named similarity factorization.
+- LinearAlgebra.LAPACK.gelqf! (×1): **to the Inbox** as LQ decomposition (gelqf) (race): LAPACK routine computing the LQ factorization A = LQ.
+- LinearAlgebra.LAPACK.gels! (×1): not an answer: Least-squares driver that solves systems; not itself a decomposition.
+- LinearAlgebra.LAPACK.gelsd! (×1): not an answer: SVD-based least-squares solver driver; it solves rather than decomposes.
+- LinearAlgebra.LAPACK.gelsy! (×1): not an answer: Least-squares solver driver using complete orthogonal factorization; a solver, not a named decomposition.
+- LinearAlgebra.LAPACK.gemqrt! (×1): not an answer: Applies a block reflector from QR to a matrix; an operation, not a factorization.
+- LinearAlgebra.LAPACK.geqlf! (×1): **to the Inbox** as QL decomposition (geqlf) (heisenbug): LAPACK routine computing the QL factorization A = QL.
+- LinearAlgebra.LAPACK.geqp3! (×1): **to the Inbox** as QR with column pivoting (geqp3) (race): LAPACK routine computing a QR factorization with column pivoting, AP = QR.
+- LinearAlgebra.LAPACK.geqrf! (×1): **to the Inbox** as QR decomposition (geqrf) (leak): LAPACK routine computing the QR factorization A = QR.
+- LinearAlgebra.LAPACK.geqrt! (×1): **to the Inbox** as blocked QR (geqrt) (heisenbug): LAPACK routine computing a blocked QR factorization in compact WY form.
+- LinearAlgebra.LAPACK.geqrt3! (×1): **to the Inbox** as recursive QR (geqrt3) (heisenbug): LAPACK routine computing a QR factorization recursively in compact WY form.
+- LinearAlgebra.LAPACK.gerqf! (×1): **to the Inbox** as RQ decomposition (gerqf) (heisenbug): LAPACK routine computing the RQ factorization A = RQ.
+- LinearAlgebra.LAPACK.gesdd! (×1): **to the Inbox** as singular value decomposition (gesdd) (race): LAPACK divide-and-conquer routine computing the SVD A = UΣV^T.
+- LinearAlgebra.LAPACK.gesv! (×1): not an answer: Linear system solver driver that uses LU internally; it solves systems rather than being a named decomposition.
+- LinearAlgebra.LAPACK.gesvd! (×1): the model's name 'Singular value decomposition' is already in the bank: gesvd computes the SVD A = U Σ Vᵀ of a general matrix.
+- LinearAlgebra.LAPACK.gesvx! (×1): not an answer: Expert driver for solving linear systems, not a decomposition.
+- LinearAlgebra.LAPACK.getrf! (×1): the model's name 'LU decomposition' is already in the bank: getrf computes the LU factorization with partial pivoting.
+- LinearAlgebra.LAPACK.getri! (×1): not an answer: Computes a matrix inverse from LU factors, not a decomposition.
+- LinearAlgebra.LAPACK.getrs! (×1): not an answer: Solves a linear system using LU factors, not a decomposition.
+- LinearAlgebra.LAPACK.gges! (×1): the model's name 'Generalized Schur decomposition' is **in the Inbox only: still rejected in play**: gges computes the generalized (QZ) Schur form of a matrix pair.
+- LinearAlgebra.LAPACK.gges3! (×1): the model's name 'Generalized Schur decomposition' is **in the Inbox only: still rejected in play**: gges3 is the blocked variant of gges computing the generalized Schur form.
+- LinearAlgebra.LAPACK.ggev! (×1): not an answer: Generalized eigenvalue solver that returns eigenpairs, not a factorization.
+- LinearAlgebra.LAPACK.ggev3! (×1): not an answer: Blocked generalized eigenvalue solver, not a factorization.
+- LinearAlgebra.LAPACK.gglse! (×1): not an answer: Solves a constrained least squares problem, not a decomposition.
+- LinearAlgebra.LAPACK.ggsvd! (×1): the model's name 'Generalized singular value decomposition' is already in the bank: ggsvd computes the generalized SVD of a matrix pair.
+- LinearAlgebra.LAPACK.ggsvd3! (×1): the model's name 'Generalized singular value decomposition' is already in the bank: ggsvd3 is the blocked variant computing the generalized SVD.
+- LinearAlgebra.LAPACK.gtsv! (×1): not an answer: Solves a tridiagonal linear system, not a decomposition.
+- LinearAlgebra.LAPACK.gttrf! (×1): **to the Inbox** as LU decomposition (tridiagonal) (heisenbug): gttrf computes the LU factorization of a tridiagonal matrix.
+- LinearAlgebra.LAPACK.gttrs! (×1): not an answer: Solves with tridiagonal LU factors, not a decomposition.
+- LinearAlgebra.LAPACK.hesv! (×1): not an answer: Hermitian linear solver driver, not a factorization.
+- LinearAlgebra.LAPACK.hetrf! (×1): the model's name 'Bunch-Kaufman factorization' is already in the bank: hetrf computes the Bunch-Kaufman LDL^H factorization of a Hermitian matrix.
+- LinearAlgebra.LAPACK.hetri! (×1): not an answer: Computes an inverse from Bunch-Kaufman factors, not a decomposition.
+- LinearAlgebra.LAPACK.hetrs! (×1): not an answer: Solves a system with Bunch-Kaufman factors, not a decomposition.
+- LinearAlgebra.LAPACK.hseqr! (×1): the model's name 'Schur decomposition' is already in the bank: hseqr computes the Schur form of an upper Hessenberg matrix.
+- LinearAlgebra.LAPACK.orghr! (×1): not an answer: Generates the orthogonal matrix from a Hessenberg reduction, not a factorization itself.
+- LinearAlgebra.LAPACK.orglq! (×1): not an answer: Generates the orthogonal factor from an LQ factorization, not a factorization itself.
+- LinearAlgebra.LAPACK.orgql! (×1): not an answer: Generates the orthogonal factor from a QL factorization, not a factorization itself.
+- LinearAlgebra.LAPACK.orgqr! (×1): not an answer: Generates the orthogonal factor from a QR factorization, not a factorization itself.
+- LinearAlgebra.LAPACK.orgrq! (×1): not an answer: Generates the orthogonal factor from an RQ factorization, not a factorization itself.
+- LinearAlgebra.LAPACK.ormlq! (×1): not an answer: A LAPACK routine that applies the Q factor from an LQ factorization, not a named decomposition.
+- LinearAlgebra.LAPACK.ormql! (×1): not an answer: A LAPACK routine that applies the Q factor from a QL factorization, not a named decomposition.
+- LinearAlgebra.LAPACK.ormqr! (×1): not an answer: A LAPACK routine that applies the Q factor from a QR factorization, not a named decomposition.
+- LinearAlgebra.LAPACK.ormrq! (×1): not an answer: A LAPACK routine that applies the Q factor from an RQ factorization, not a named decomposition.
+- LinearAlgebra.LAPACK.ormrz! (×1): not an answer: A LAPACK routine that applies the Q factor from an RZ factorization, not a named decomposition.
+- LinearAlgebra.LAPACK.posv! (×1): not an answer: A LAPACK driver that solves symmetric positive-definite linear systems, not a decomposition.
+- LinearAlgebra.LAPACK.potrf! (×1): not an answer: A LAPACK routine that computes a Cholesky factorization; the routine name is not itself the named decomposition.
+- LinearAlgebra.LAPACK.potri! (×1): not an answer: A LAPACK routine that inverts a matrix from its Cholesky factor, not a decomposition.
+- LinearAlgebra.LAPACK.potrs! (×1): not an answer: A LAPACK routine that solves systems using a Cholesky factor, not a decomposition.
+- LinearAlgebra.LAPACK.pstrf! (×1): not an answer: A LAPACK routine for pivoted Cholesky factorization; a routine name, not the named decomposition.
+- LinearAlgebra.LAPACK.ptsv! (×1): not an answer: A LAPACK driver that solves symmetric positive-definite tridiagonal systems, not a decomposition.
+- LinearAlgebra.LAPACK.pttrf! (×1): not an answer: A LAPACK routine that factors a symmetric positive-definite tridiagonal matrix; a routine name, not the named decomposition.
+- LinearAlgebra.LAPACK.pttrs! (×1): not an answer: A LAPACK routine that solves tridiagonal systems from a factored form, not a decomposition.
+- LinearAlgebra.LAPACK.stebz! (×1): not an answer: A LAPACK routine that computes eigenvalues of a symmetric tridiagonal matrix by bisection, not a decomposition.
+- LinearAlgebra.LAPACK.stegr! (×1): not an answer: A LAPACK routine that computes eigenpairs of a symmetric tridiagonal matrix, not a named decomposition.
+- LinearAlgebra.LAPACK.stein! (×1): not an answer: A LAPACK routine that computes eigenvectors of a tridiagonal matrix by inverse iteration, not a decomposition.
+- LinearAlgebra.LAPACK.stev! (×1): not an answer: A LAPACK driver for eigenvalues of a symmetric tridiagonal matrix, not a named decomposition.
+- LinearAlgebra.LAPACK.syconv! (×1): not an answer: A LAPACK routine that converts storage formats of symmetric indefinite factors, not a decomposition.
+- LinearAlgebra.LAPACK.syev! (×1): not an answer: A LAPACK driver for the symmetric eigenproblem; a routine name, not the named decomposition.
+- LinearAlgebra.LAPACK.syevd! (×1): not an answer: A LAPACK divide-and-conquer driver for the symmetric eigenproblem; a routine name, not a named decomposition.
+- LinearAlgebra.LAPACK.syevr! (×1): not an answer: A LAPACK driver for the symmetric eigenproblem using MRRR; a routine name, not a named decomposition.
+- LinearAlgebra.LAPACK.sygvd! (×1): not an answer: A LAPACK driver for generalized symmetric-definite eigenproblems; a routine name, not a named decomposition.
+- LinearAlgebra.LAPACK.sysv! (×1): not an answer: A LAPACK driver that solves symmetric indefinite linear systems, not a decomposition.
+- LinearAlgebra.LAPACK.sytrf! (×1): not an answer: A LAPACK routine that computes a Bunch-Kaufman factorization; the routine name is not itself the named decomposition.
+- LinearAlgebra.LAPACK.sytri! (×1): not an answer: A LAPACK routine that inverts a matrix from its Bunch-Kaufman factor, not a decomposition.
+- LinearAlgebra.LAPACK.sytrs! (×1): not an answer: Solves linear systems using an existing factorization; it is a solver routine, not a decomposition.
+- LinearAlgebra.LAPACK.tgsen! (×1): not an answer: Reorders eigenvalues in a generalized Schur form; it is a utility routine, not a factorization.
+- LinearAlgebra.LAPACK.trcon! (×1): not an answer: Estimates the condition number of a triangular matrix; it computes no decomposition.
+- LinearAlgebra.LAPACK.trevc! (×1): not an answer: Computes eigenvectors of a triangular or Schur form; it is not a factorization.
+- LinearAlgebra.LAPACK.trexc! (×1): not an answer: Reorders a Schur factorization in place; it is a utility routine, not a named decomposition.
+- LinearAlgebra.LAPACK.trrfs! (×1): not an answer: Computes error bounds for triangular solves; it is not a factorization.
+- LinearAlgebra.LAPACK.trsen! (×1): not an answer: Reorders eigenvalues in a Schur form; it is a utility routine, not a factorization.
+- LinearAlgebra.LAPACK.trsyl! (×1): not an answer: Solves a Sylvester matrix equation; it is not a factorization.
+- LinearAlgebra.LAPACK.trtri! (×1): not an answer: Inverts a triangular matrix in place; it is not a factorization.
+- LinearAlgebra.LAPACK.trtrs! (×1): not an answer: Solves triangular linear systems; it is a solver, not a decomposition.
+- LinearAlgebra.LAPACK.tzrzf! (×1): **to the Inbox** as RZ factorization (heisenbug): LAPACK's RZ factorization reduces an upper trapezoidal matrix to triangular form using orthogonal transformations.
+- LinearAlgebra.LAPACKException (×1): not an answer: A Julia exception type, not a factorization.
+- LinearAlgebra.LDLt (×1): the model's name 'LDLᵀ factorization' is already in the bank: A symmetric factorization writing a matrix as L·D·Lᵀ with unit lower-triangular L and diagonal D.
+- LinearAlgebra.LQ (×1): **to the Inbox** as LQ factorization (race): Writes a matrix as a lower-triangular times an orthogonal matrix; the row-wise counterpart of QR.
+- LinearAlgebra.LU (×1): the model's name 'LU decomposition' is already in the bank: Writes a matrix as a product of lower and upper triangular matrices, usually with pivoting.
+- LinearAlgebra.LowerTriangular (×1): not an answer: A Julia matrix wrapper type, not a factorization.
+- LinearAlgebra.NoPivot (×1): not an answer: A Julia pivoting-strategy option for LU, not a factorization.
+- LinearAlgebra.PosDefException (×1): not an answer: A Julia exception type raised on failed positive-definite factorization, not a factorization.
+- LinearAlgebra.QR (×1): the model's name 'QR decomposition' is already in the bank: Writes a matrix as an orthogonal times an upper-triangular matrix.
+- LinearAlgebra.QRCompactWY (×1): **to the Inbox** (judge unsure) as QR compact WY (heisenbug): Appears to be a compact WY storage format for QR rather than a distinct decomposition, which I can't confirm.
+- LinearAlgebra.QRPivoted (×1): **to the Inbox** as pivoted QR decomposition (leak): QR factorization with column pivoting, used for rank-revealing decompositions.
+- LinearAlgebra.RankDeficientException (×1): not an answer: A Julia exception type, not a factorization.
+- LinearAlgebra.RowMaximum (×1): not an answer: A Julia pivoting-strategy option for LU, not a factorization.
+- LinearAlgebra.RowNonZero (×1): not an answer: A Julia pivoting-strategy option for LU, not a factorization.
+- LinearAlgebra.SVD (×1): the model's name 'singular value decomposition' is already in the bank: Writes a matrix as U·Σ·Vᵀ with orthogonal U and V and diagonal Σ.
+- LinearAlgebra.Schur (×1): the model's name 'Schur decomposition' is already in the bank: Schur decomposition A = QTQ* is a standard named matrix factorization.
+- LinearAlgebra.SingularException (×1): not an answer: This is an exception type, not a factorization.
+- LinearAlgebra.SymTridiagonal (×1): not an answer: This is a structured matrix type, not a factorization.
+- LinearAlgebra.Symmetric (×1): not an answer: This is a matrix wrapper type, not a factorization.
+- LinearAlgebra.Transpose (×1): not an answer: This is a lazy transpose wrapper type, not a factorization.
+- LinearAlgebra.TransposeFactorization (×1): not an answer: This is a wrapper type for transposing a factorization, not a named factorization itself.
+- LinearAlgebra.Tridiagonal (×1): not an answer: This is a structured matrix type, not a factorization.
+- LinearAlgebra.UniformScaling (×1): not an answer: This is a scalar-multiple-of-identity type, not a factorization.
+- LinearAlgebra.UnitLowerTriangular (×1): not an answer: This is a matrix wrapper type, not a factorization.
+- LinearAlgebra.UnitUpperTriangular (×1): not an answer: This is a matrix wrapper type, not a factorization.
+- LinearAlgebra.UpperHessenberg (×1): not an answer: This is a structured matrix type, not a factorization.
+- LinearAlgebra.UpperTriangular (×1): not an answer: This is a matrix wrapper type, not a factorization.
+- LinearAlgebra.ZeroPivotException (×1): not an answer: This is an exception type, not a factorization.
+- LinearAlgebra.adjoint! (×1): not an answer: This is an in-place adjoint operation, not a factorization.
+- LinearAlgebra.axpby! (×1): not an answer: This is a vector update operation, not a factorization.
+- LinearAlgebra.axpy! (×1): not an answer: This is a vector update operation, not a factorization.
+- LinearAlgebra.bunchkaufman (×1): the model's name 'Bunch–Kaufman factorization' is already in the bank: Bunch–Kaufman is a named symmetric indefinite LDLᵀ-style factorization with pivoting.
+- LinearAlgebra.bunchkaufman! (×1): the model's name 'Bunch–Kaufman factorization' is already in the bank: This is the in-place form of the Bunch–Kaufman factorization, so it names the same decomposition.
+- LinearAlgebra.checksquare (×1): not an answer: This is a utility that checks matrix squareness, not a factorization.
+- LinearAlgebra.cholesky (×1): the model's name 'Cholesky decomposition' is already in the bank: Cholesky decomposition writes a symmetric positive-definite matrix as LLᵀ (or RᵀR), a standard named factorization.
+- LinearAlgebra.cholesky! (×1): the model's name 'Cholesky decomposition' is already in the bank: This is the in-place form of the Cholesky decomposition, so it names the same factorization.
+- LinearAlgebra.cond (×1): not an answer: This computes a condition number, not a factorization.
+- LinearAlgebra.condskeel (×1): not an answer: This computes a Skeel condition number, not a factorization.
+- LinearAlgebra.copy_adjoint! (×1): not an answer: This is a copy operation, not a factorization.
+- LinearAlgebra.copy_transpose! (×1): not an answer: This is a copy operation, not a factorization.
+- LinearAlgebra.cross (×1): not an answer: Cross product of vectors, not a matrix factorization.
+- LinearAlgebra.det (×1): not an answer: Determinant, a scalar function rather than a factorization.
+- LinearAlgebra.diag (×1): not an answer: Extracts the diagonal of a matrix; not a factorization.
+- LinearAlgebra.diagind (×1): not an answer: Returns diagonal indices, not a factorization.
+- LinearAlgebra.diagm (×1): not an answer: Constructs a diagonal matrix from vectors; not a factorization.
+- LinearAlgebra.dot (×1): not an answer: Dot product, not a factorization.
+- LinearAlgebra.eigen (×1): the model's name 'Eigendecomposition' is already in the bank: Factors a diagonalizable matrix as A = VΛV⁻¹, a standard named factorization.
+- LinearAlgebra.eigen! (×1): not an answer: In-place variant of eigen; the same eigendecomposition, not a distinct one.
+- LinearAlgebra.eigmax (×1): not an answer: Returns the largest eigenvalue, not a factorization.
+- LinearAlgebra.eigmin (×1): not an answer: Returns the smallest eigenvalue, not a factorization.
+- LinearAlgebra.eigvals (×1): not an answer: Returns eigenvalues only, not a factorization.
+- LinearAlgebra.eigvals! (×1): not an answer: In-place eigenvalue routine, not a factorization.
+- LinearAlgebra.eigvecs (×1): not an answer: Returns eigenvectors only, not a factorization.
+- LinearAlgebra.factorize (×1): not an answer: Generic dispatcher that picks a factorization; not a named decomposition.
+- LinearAlgebra.givens (×1): not an answer: Computes a single Givens rotation, not a full named factorization.
+- LinearAlgebra.haszero (×1): not an answer: Checks for zero type elements; not a factorization.
+- LinearAlgebra.hermitianpart (×1): not an answer: Additive splitting (A+A†)/2, not a product factorization.
+- LinearAlgebra.hermitianpart! (×1): not an answer: In-place additive Hermitian part; not a product factorization.
+- LinearAlgebra.hessenberg (×1): the model's name 'Hessenberg decomposition' is already in the bank: Writes A = QHQ* with unitary Q and upper Hessenberg H, a named factorization.
+- LinearAlgebra.hessenberg! (×1): not an answer: In-place variant of hessenberg; the same decomposition, not a distinct one.
+- LinearAlgebra.isdiag (×1): not an answer: Boolean test for diagonal matrices; not a factorization.
+- LinearAlgebra.ishermitian (×1): not an answer: Boolean test for Hermitian matrices; not a factorization.
+- LinearAlgebra.isposdef (×1): not an answer: Boolean test for positive definiteness; not a factorization.
+- LinearAlgebra.isposdef! (×1): not an answer: In-place positive-definiteness test; not a factorization.
+- LinearAlgebra.issuccess (×1): not an answer: Checks whether a factorization succeeded; not a factorization itself.
+- LinearAlgebra.issymmetric (×1): not an answer: A predicate that tests symmetry, not a factorization.
+- LinearAlgebra.istril (×1): not an answer: A predicate that tests lower triangularity, not a factorization.
+- LinearAlgebra.istriu (×1): not an answer: A predicate that tests upper triangularity, not a factorization.
+- LinearAlgebra.jl#1387 (×1): not an answer: An issue reference, not a factorization.
+- LinearAlgebra.ldiv! (×1): not an answer: An in-place linear solve operation, not a factorization.
+- LinearAlgebra.ldlt (×1): the model's name 'LDL^T decomposition' is already in the bank: Factors a symmetric matrix as L D L^T with unit lower-triangular L and diagonal D.
+- LinearAlgebra.ldlt! (×1): the model's name 'LDL^T decomposition' is already in the bank: In-place variant of the LDL^T factorization.
+- LinearAlgebra.lmul! (×1): not an answer: An in-place multiplication operation, not a factorization.
+- LinearAlgebra.logabsdet (×1): not an answer: Computes the log of the absolute determinant, not a factorization.
+- LinearAlgebra.logdet (×1): not an answer: Computes the log determinant, not a factorization.
+- LinearAlgebra.lowrankdowndate (×1): not an answer: A low-rank update to an existing factorization, not a factorization itself.
+- LinearAlgebra.lowrankdowndate! (×1): not an answer: An in-place low-rank downdate, not a factorization.
+- LinearAlgebra.lowrankupdate (×1): not an answer: A low-rank update to an existing factorization, not a factorization itself.
+- LinearAlgebra.lowrankupdate! (×1): not an answer: An in-place low-rank update, not a factorization.
+- LinearAlgebra.lq (×1): the model's name 'LQ decomposition' is already in the bank: Factors a matrix as a lower-triangular L times an orthogonal Q.
+- LinearAlgebra.lq! (×1): the model's name 'LQ decomposition' is already in the bank: In-place variant of the LQ factorization.
+- LinearAlgebra.lu (×1): the model's name 'LU decomposition' is already in the bank: Factors a matrix as a product of lower- and upper-triangular matrices, with pivoting.
+- LinearAlgebra.lu! (×1): the model's name 'LU decomposition' is already in the bank: In-place variant of the LU factorization.
+- LinearAlgebra.lyap (×1): not an answer: Solves a Lyapunov equation, not a factorization.
+- LinearAlgebra.matprod_dest (×1): not an answer: A helper for allocating matrix product destinations, not a factorization.
+- LinearAlgebra.mul! (×1): not an answer: An in-place matrix multiplication, not a factorization.
+- LinearAlgebra.norm (×1): not an answer: Computes a vector or matrix norm, not a factorization.
+- LinearAlgebra.normalize (×1): not an answer: Scales a vector to unit norm, not a factorization.
+- LinearAlgebra.normalize! (×1): not an answer: In-place vector normalization, not a factorization.
+- LinearAlgebra.nullspace (×1): not an answer: Computes a basis for the null space, not a factorization.
+- LinearAlgebra.opnorm (×1): not an answer: Computes an operator norm, not a matrix factorization.
+- LinearAlgebra.ordschur (×1): not an answer: Reorders an existing Schur factorization; it is a helper, not a decomposition itself.
+- LinearAlgebra.ordschur! (×1): not an answer: In-place reordering of a Schur factorization; a helper, not a decomposition itself.
+- LinearAlgebra.peakflops (×1): not an answer: A floating-point benchmark function, not a factorization.
+- LinearAlgebra.pinv (×1): not an answer: Computes the pseudoinverse; it is not a factorization.
+- LinearAlgebra.qr (×1): the model's name 'QR decomposition' is already in the bank: Factors a matrix into an orthogonal matrix times an upper-triangular matrix.
+- LinearAlgebra.qr! (×1): the model's name 'QR decomposition' is already in the bank: In-place variant of the QR decomposition.
+- LinearAlgebra.rank (×1): not an answer: Computes the matrix rank, not a factorization.
+- LinearAlgebra.rdiv! (×1): not an answer: In-place right division, not a factorization.
+- LinearAlgebra.reflect! (×1): not an answer: Applies a Householder reflection; it is an operation, not a factorization.
+- LinearAlgebra.rmul! (×1): not an answer: In-place right multiplication, not a factorization.
+- LinearAlgebra.rotate! (×1): not an answer: Applies a Givens rotation; it is an operation, not a factorization.
+- LinearAlgebra.schur (×1): the model's name 'Schur decomposition' is already in the bank: Factors a square matrix as a unitary times an upper-triangular times the adjoint of the unitary.
+- LinearAlgebra.schur! (×1): the model's name 'Schur decomposition' is already in the bank: In-place variant of the Schur decomposition.
+- LinearAlgebra.stride1 (×1): not an answer: Returns the stride of an array, not a factorization.
+- LinearAlgebra.svd (×1): the model's name 'Singular value decomposition' is already in the bank: Factors a matrix into two orthogonal matrices and a diagonal matrix of singular values.
+- LinearAlgebra.svd! (×1): the model's name 'Singular value decomposition' is already in the bank: In-place variant of the singular value decomposition.
+- LinearAlgebra.svdvals (×1): not an answer: Returns only the singular values, not a factorization.
+- LinearAlgebra.svdvals! (×1): not an answer: Returns only the singular values, not a factorization.
+- LinearAlgebra.sylvester (×1): not an answer: Solves the Sylvester equation; it is not a factorization.
+- LinearAlgebra.tr (×1): not an answer: Computes the trace, not a factorization.
+- LinearAlgebra.transpose! (×1): not an answer: In-place transpose, not a factorization.
+- LinearAlgebra.tril (×1): not an answer: Extracts the lower triangle, not a factorization.
+- LinearAlgebra.tril! (×1): not an answer: In-place lower-triangle extraction, not a factorization.
+- LinearAlgebra.triu (×1): not an answer: Extracts the upper triangle, not a factorization.
+- LinearAlgebra.triu! (×1): not an answer: This is a Julia function that extracts the upper triangular part of a matrix, not a factorization.
+- LinearAlgebra.uplo (×1): not an answer: This is a BLAS/LAPACK-style upper/lower flag parameter, not a factorization.
+- Linguistic Understanding (×1): not an answer: This is a Wolfram product or feature name, unrelated to matrix decompositions.
+- Linux (×1): not an answer: This is an operating system kernel, not a matrix factorization.
+- Logging (×1): not an answer: This is a software practice, not a matrix factorization.
+- Logging » (×1): not an answer: This is page navigation text, not a matrix factorization.
+- LowerTriangular (×1): not an answer: This is a Julia matrix wrapper type for triangular structure, not a factorization.
+- Markdown (×1): not an answer: This is a markup language, not a matrix factorization.
+- Mathematica The original technical computing environment (×1): not an answer: This is a software product description, not a matrix factorization.
+- Mathematics (×1): not an answer: This is a broad field name, not a named matrix factorization.
+- Matrices (×1): not an answer: This is a general category of objects, not a named factorization.
+- Matrix (×1): not an answer: This is a generic term for the object being factorized, not a factorization.
+- Matrix type (×1): not an answer: This is a generic programming concept, not a named factorization.
+- Matrix-Based Minimization (×1): not an answer: This describes an optimization approach, not a named matrix decomposition.
+- Metaprogramming (×1): not an answer: This is a programming technique, not a matrix factorization.
+- Methods (×1): not an answer: This is a generic term, not a named matrix factorization.
+- Middle School Camp (×1): not an answer: This is not a computing or mathematical term.
+- Minor (×1): not an answer: A matrix minor is a determinant concept, not a factorization.
+- Missing Values (×1): not an answer: This is a data-handling concept, not a matrix factorization.
+- Mobile Apps (×1): not an answer: This is a product category, not a matrix factorization.
+- Module loading (×1): not an answer: This is a software loading mechanism, not a matrix factorization.
+- More Solutions for Education (×1): not an answer: This is page text from a product site, not a matrix factorization.
+- More Wolfram Solutions (×1): not an answer: This is page text from a product site, not a matrix factorization.
+- More mobile apps (×1): not an answer: This is page text, not a matrix factorization.
+- Multi-Threading (×1): not an answer: This is a concurrency technique, not a matrix factorization.
+- Multivector (×1): not an answer: A geometric-algebra object, not a matrix factorization.
+- Navigation Menu (×1): not an answer: Web UI text, not a matrix factorization.
+- Network Options (×1): not an answer: Settings label, not a matrix factorization.
+- Neural Net Repository (×1): not an answer: A model-hosting site, not a matrix factorization.
+- Next-Gen EdTech (×1): not an answer: Marketing phrase, not a matrix factorization.
+- Notebook Archive (×1): not an answer: Not a matrix factorization.
+- Numbers (×1): not an answer: Generic word or spreadsheet app, not a matrix factorization.
+- Online & In-Person Events (×1): not an answer: Page text, not a matrix factorization.
+- Organization Access (×1): not an answer: Access-control term, not a matrix factorization.
+- Orientation (×1): not an answer: A general concept, not a named matrix factorization.
+- Orthogonality (×1): not an answer: A property of matrices, not a factorization.
+- Outline (×1): not an answer: Not a matrix factorization.
+- PMC (×1): not an answer: PubMed Central, a literature database, not a matrix factorization.
+- PMID (×1): not an answer: PubMed identifier, not a matrix factorization.
+- Package Images (×1): not an answer: Not a matrix factorization.
+- Pfaffian (×1): not an answer: A scalar function of a skew-symmetric matrix, not a factorization.
+- Pivoted (×1): **to the Inbox** (judge unsure) as Pivoted (npe): Fragment that may be a partial of pivoted LU or pivoted QR, but not a complete name on its own.
+- Pkg (×1): not an answer: Package-manager shorthand, not a matrix factorization.
+- Positive- (×1): not an answer: Incomplete fragment, not a named factorization.
+- Printf (×1): not an answer: A C library function, not a matrix factorization.
+- Product Downloads (×1): not an answer: Page text, not a matrix factorization.
+- Profiling (×1): not an answer: A performance-analysis activity, not a matrix factorization.
+- Projection (×1): not an answer: A projection matrix is a type of matrix, not a named factorization.
+- Prompt Repository (×1): not an answer: Not a matrix factorization.
+- Properties of A (×1): not an answer: Generic phrase, not a named factorization.
+- Pseudoinverse (×1): not an answer: The Moore-Penrose pseudoinverse is a generalized inverse, not a factorization, though SVD can compute it.
+- Punctuation (×1): not an answer: Not a matrix concept at all.
+- QRCompactWY (×1): already added to the Inbox earlier in this run: LAPACK's compact WY form stores the Householder Q of a QR factorization in blocked form.
+- QRPivoted (×1): **to the Inbox** as QR with column pivoting (leak): QR with column pivoting (rank-revealing QR) is a named variant of QR decomposition.
+- Quadric (×1): not an answer: A quadric is a geometric surface, not a factorization.
+- Quantum Computation (×1): not an answer: A computing field, not a matrix factorization.
+- Random Numbers (×1): not an answer: Not a matrix factorization.
+- Rank (×1): not an answer: Matrix rank is a property of a matrix, not a named decomposition.
+- Real Estate (×1): not an answer: Not a matrix factorization.
+- Related Guides (×1): not an answer: Page navigation text, not an answer.
+- Related Guides Structured Matrices (×1): not an answer: Page text copied from a documentation sidebar, not an answer.
+- Research Universities (×1): not an answer: Not a matrix factorization.
+- Resources for Software Developers (×1): not an answer: Page text, not an answer.
+- Resources for Students (×1): not an answer: Page text, not an answer.
+- Rs (×1): not an answer: Not a recognised factorization name.
+- SIAM (×1): not an answer: The Society for Industrial and Applied Mathematics, an organization, not a factorization.
+- SIMD Support (×1): not an answer: A CPU instruction-set feature, not a matrix factorization.
+- Schmidt (×1): **to the Inbox** (judge unsure) as Schmidt decomposition (heisenbug): A real decomposition equivalent to SVD of a state's coefficient matrix, but its origin is quantum information, so scope is unclear.
+- Schreiber1989 (×1): not an answer: A BibTeX-style citation key, not a factorization name.
+- Schur (×1): the model's name 'Schur decomposition' is already in the bank: Schur decomposition writes A as a unitary times upper-triangular times the conjugate transpose, a standard numerical linear algebra factorization.
+- Scoped Values (×1): not an answer: A Java language feature, not a matrix factorization.
+- Search (×1): not an answer: Not a matrix factorization.
+- Serialization (×1): not an answer: A data-encoding concept, not a matrix factorization.
+- Server Deployment Options (×1): not an answer: Page text, not an answer.
+- Shared Arrays (×1): not an answer: A programming concept, not a matrix factorization.
+- SingularException (×1): not an answer: A runtime exception type, not a matrix factorization.
+- Social and Behavioral Sciences (×1): not an answer: A research field name, not a matrix factorization.
+- Sockets (×1): not an answer: A networking concept, not a matrix factorization.
+- Sparse Arrays (×1): not an answer: A storage format for data, not a factorization that writes a matrix as a product.
+- Sparse Matrices (×1): not an answer: A class of matrices, not a named factorization.
+- SparseMatrixCSC (×1): not an answer: A Julia data type for compressed sparse columns, not a factorization.
+- Spectrum (×1): not an answer: A bare term; not a named decomposition on its own.
+- Stack Traces (×1): not an answer: A debugging output, not a matrix factorization.
+- StackTraces (×1): not an answer: A debugging output, not a matrix factorization.
+- Statistics (×1): not an answer: A broad field, not a matrix factorization.
+- Stephen Wolfram Livestreams (×1): not an answer: Media content, not a matrix factorization.
+- Stephen Wolfram's Writings (×1): not an answer: Written works, not a matrix factorization.
+- Stewart (×1): **to the Inbox** (judge unsure) as Stewart (heisenbug): Likely a person's name (G. W. Stewart worked on decompositions), but I do not recognise a specific named Stewart factorization.
+- Store (×1): not an answer: A generic word, not a matrix factorization.
+- Strings (×1): not an answer: A data type, not a matrix factorization.
+- Structured Matrices (×1): not an answer: A broad class of matrices, not a named factorization; it echoes the prompt's wording.
+- Structured Matrices » (×1): not an answer: Same as 'Structured Matrices', a class of matrices rather than a named factorization, with stray page text.
+- Structures (×1): not an answer: A generic term, not a matrix factorization.
+- Student Ambassador Initiative (×1): not an answer: A programme name, not a matrix factorization.
+- Student Opportunities (×1): not an answer: Not a matrix factorization.
+- Style Guide (×1): not an answer: A document type, not a matrix factorization.
+- StyledStrings (×1): not an answer: A string-formatting concept, not a matrix factorization.
+- SubArrays (×1): not an answer: A view of array data, not a matrix factorization.
+- SuiteSparse (×1): not an answer: A sparse-matrix library suite that contains factorization codes, but the suite itself is not a named factorization.
+- Summer School (×1): not an answer: An educational event, not a matrix factorization.
+- Support FAQ (×1): not an answer: Page text from a support site, not a matrix factorization.
+- Support FAQs (×1): not an answer: Page text from a support site, not a matrix factorization.
+- Sustainable Energy (×1): not an answer: Unrelated to linear algebra.
+- SymTridiagonal (×1): not an answer: A Julia LinearAlgebra matrix type for symmetric tridiagonal matrices, not a named factorization.
+- Symmetric (×1): not an answer: A matrix structure (and Julia wrapper type), not a named factorization.
+- System Modeler (×1): not an answer: A Wolfram modeling product, not a matrix factorization.
+- Tar (×1): not an answer: An archive tool, not a matrix factorization.
+- Tasks (×1): not an answer: Not a matrix factorization.
+- Tech Notes (×1): not an answer: Documentation page text, not a matrix factorization.
+- Tech Notes Advanced Matrix Operations (×1): not an answer: Documentation page title, not a named factorization.
+- Tensor (×1): not an answer: A generic object; specific tensor decompositions like CP or Tucker have their own names.
+- Tensors (×1): not an answer: A generic plural noun, not a named factorization.
+- The Julia REPL (×1): not an answer: A Julia interactive shell, not a matrix factorization.
+- Trace (×1): not an answer: The sum of diagonal entries, not a factorization.
+- Transpose (×1): not an answer: A matrix operation that swaps rows and columns, not a factorization.
+- TransposeFactorization (×1): not an answer: Not a recognised named factorization; the Julia Transpose type is a lazy wrapper.
+- Triangular (×1): not an answer: A matrix structure; triangular factorization is generic, and named forms such as LU are the real answers.
+- Tridiagonal (×1): **to the Inbox** (judge unsure) as Tridiagonal (race): Names a matrix structure, but tridiagonal reduction A = QTQᵀ is a real decomposition, so a reviewer should judge the bare word.
+- Twitch (×1): not an answer: A streaming platform, not a matrix factorization.
+- Type (×1): not an answer: A generic word, not a factorization.
+- Types (×1): not an answer: A generic word, not a factorization.
+- UUIDs (×1): not an answer: Identifiers, not a matrix factorization.
+- Unicode (×1): not an answer: A character encoding standard, not a factorization.
+- Unicode Input (×1): not an answer: Not a matrix factorization.
+- UniformScaling (×1): not an answer: A Julia LinearAlgebra type for scalar multiples of the identity, not a factorization.
+- Unit Testing (×1): not an answer: Software testing practice, not a matrix factorization.
+- Unit diagonal (×1): not an answer: A property of a matrix's diagonal, not a named factorization.
+- UnitLowerTriangular (×1): not an answer: A matrix structure type (wrapper), not a factorization.
+- UnitRange (×1): not an answer: A range or index type in Julia, not a matrix factorization.
+- UnitUpperTriangular (×1): not an answer: A matrix structure type (wrapper), not a factorization.
+- UpperHessenberg (×1): not an answer: Names a matrix structure, not a decomposition, though the Hessenberg decomposition itself is real.
+- UpperTriangular (×1): not an answer: A matrix structure type, not a named factorization.
+- User Portal (×1): not an answer: Web portal page text, not a matrix factorization.
+- Variables (×1): not an answer: A programming concept, not a matrix factorization.
+- Volume & Site Licensing (×1): not an answer: Software licensing page text, not a matrix factorization.
+- WOLFRAM (×1): not an answer: A company or product name, not a matrix factorization.
+- Webinars & Training (×1): not an answer: Website page text, not a matrix factorization.
+- Windows (×1): not an answer: An operating system, not a matrix factorization.
+- Winter School (×1): not an answer: An educational event, not a matrix factorization.
+- Wolfram (×1): not an answer: A company or product name, not a matrix factorization.
+- Wolfram AI Ecosystem (×1): not an answer: A Wolfram product or marketing name, not a matrix factorization.
+- Wolfram Blog (×1): not an answer: A website section, not a matrix factorization.
+- Wolfram Challenges (×1): not an answer: A Wolfram website feature, not a matrix factorization.
+- Wolfram Cloud (×1): not an answer: A Wolfram cloud service, not a matrix factorization.
+- Wolfram Cloud App (×1): not an answer: A Wolfram software product, not a matrix factorization.
+- Wolfram Cloud MCP (×1): not an answer: A Wolfram software product, not a matrix factorization.
+- Wolfram Community (×1): not an answer: A Wolfram forum site, not a matrix factorization.
+- Wolfram Consulting (×1): not an answer: A Wolfram business service, not a matrix factorization.
+- Wolfram Data Drop (×1): not an answer: A Wolfram data service, not a matrix factorization.
+- Wolfram Data Repository (×1): not an answer: A Wolfram data service, not a matrix factorization.
+- Wolfram Demonstrations Project (×1): not an answer: A Wolfram Research collection of interactive demos, not a matrix factorization.
+- Wolfram Engine (×1): not an answer: A Wolfram Research computation engine, not a matrix factorization.
+- Wolfram Foundation (×1): not an answer: The Wolfram Foundation is an organization, not a matrix factorization.
+- Wolfram Foundation Tool (×1): not an answer: A Wolfram software tool, not a matrix factorization.
+- Wolfram Function Repository (×1): not an answer: A repository of Wolfram Language functions, not a matrix factorization.
+- Wolfram GitHub (×1): not an answer: Wolfram's GitHub presence, not a matrix factorization.
+- Wolfram Language (×1): not an answer: A programming language, not a matrix factorization.
+- Wolfram Language & System Documentation Center (×1): not an answer: A documentation resource, not a matrix factorization.
+- Wolfram Language Documentation (×1): not an answer: A documentation resource, not a matrix factorization.
+- Wolfram Language Example Repository (×1): not an answer: A code example resource, not a matrix factorization.
+- Wolfram Language Introduction (×1): not an answer: An introductory text, not a matrix factorization.
+- Wolfram Language Products (×1): not an answer: A product line, not a matrix factorization.
+- Wolfram Local MCP (×1): not an answer: A local server integration, not a matrix factorization.
+- Wolfram MathWorld (×1): not an answer: An online math encyclopedia, not a matrix factorization.
+- Wolfram Media (×1): not an answer: A publisher, not a matrix factorization.
+- Wolfram Media Publishing (×1): not an answer: A publisher, not a matrix factorization.
+- Wolfram Notebooks (×1): not an answer: A document format, not a matrix factorization.
+- Wolfram Player (×1): not an answer: A document viewer, not a matrix factorization.
+- Wolfram Player App (×1): not an answer: A document viewer app, not a matrix factorization.
+- Wolfram Problem Generator (×1): not an answer: A tool for generating problems, not a matrix factorization.
+- Wolfram Schools and Programs (×1): not an answer: An education program, not a matrix factorization.
+- Wolfram Science (×1): not an answer: A book and science project, not a matrix factorization.
+- Wolfram Tech | Books (×1): not an answer: A Wolfram bookstore, not a matrix factorization.
+- Wolfram U (×1): not an answer: An online education platform, not a matrix factorization.
+- Wolfram U Courses in computing (×1): not an answer: Online courses, not a matrix factorization.
+- Wolfram Web Engine (×1): not an answer: A Wolfram product name, not a matrix factorization.
+- Wolfram for Startups (×1): not an answer: A Wolfram program name, not a matrix factorization.
+- Wolfram in STEM (×1): not an answer: A Wolfram product or page title, not a matrix factorization.
+- Wolfram|Alpha APIs (×1): not an answer: A Wolfram|Alpha product offering, not a matrix factorization.
+- Wolfram|Alpha Notebook Edition (×1): not an answer: A Wolfram|Alpha product edition, not a matrix factorization.
+- Wolfram|Alpha Pro (×1): not an answer: A Wolfram|Alpha subscription product, not a matrix factorization.
+- Wolfram|Alpha Website (×1): not an answer: A Wolfram|Alpha website name, not a matrix factorization.
+- Workflow Tips (×1): not an answer: Page text, not a matrix factorization.
+- Writing tests (×1): not an answer: Page text, not a matrix factorization.
+- YouTube (×1): not an answer: A video platform, not a matrix factorization.
+- Your Account (×1): not an answer: Page text, not a matrix factorization.
+- adding missing information (×1): not an answer: Page text, not a matrix factorization.
+- algorithms (×1): not an answer: A generic word, not a named matrix factorization.
+- arXiv (×1): not an answer: A preprint repository, not a matrix factorization.
+- bidiagonal matrix (×1): not an answer: A matrix structure, not a factorization.
+- bunchkaufman (×1): already added to the Inbox earlier in this run: The Bunch-Kaufman factorization is a symmetric indefinite LDL^T decomposition with pivoting.
+- category (×1): not an answer: A generic word, not a named matrix factorization.
+- cholesky (×1): already added to the Inbox earlier in this run: The Cholesky decomposition writes a positive definite matrix as L L^T with L triangular.
+- circular matrix (×1): not an answer: A matrix structure, not a factorization.
+- copy_adjoint! (×1): not an answer: A code function name, not a matrix factorization.
+- dA (×1): not an answer: Not a named matrix factorization.
+- diag / dX (×1): not an answer: Not a named matrix factorization.
+- diagonal matrix (×1): not an answer: A matrix structure, not a factorization.
+- doi (×1): not an answer: A identifier scheme, not a matrix factorization.
+- doi:10.1016/0024-3795 (×1): not an answer: A DOI prefix for a journal, not a matrix factorization.
+- doi:10.1109/29.1585 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/0905030 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/090768539 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/0908009 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/0910005 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/1.9781611971484 (×1): not an answer: A DOI link to a book or paper, not the name of a matrix factorization.
+- doi:10.1137/110852553 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/120885991 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1137/S0895479801392697 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1145/1391989.1391995 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1145/1462173.1462176 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1145/2513109.2513116 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- doi:10.1145/992200.992206 (×1): not an answer: A DOI link to a paper, not the name of a matrix factorization.
+- eigenvalues (×1): not an answer: A spectral concept, not a named matrix factorization.
+- eigenvectors (×1): not an answer: A spectral concept, not a named matrix factorization.
+- element type (×1): not an answer: A generic data-type term, not a matrix factorization.
+- factorization (×1): not an answer: A generic term with no specific named decomposition.
+- factorizations (×1): not an answer: A generic plural term with no specific named decomposition.
+- factorize (×1): not an answer: A verb, not a named matrix factorization.
+- floating point (×1): not an answer: A number representation, not a matrix factorization.
+- gdb debugging tips (×1): not an answer: A debugging topic, not a matrix factorization.
+- generalized SVD (×1): the model's name 'Generalized singular value decomposition' is already in the bank: A named generalization of the SVD writing a pair of matrices as products of structured factors (GSVD).
+- generalized eigenvalue problem (×1): not an answer: A problem formulation (Ax = λBx), not a named decomposition.
+- get_num_threads (×1): not an answer: An OpenMP runtime function, not a matrix factorization.
+- getindex (×1): not an answer: An indexing function in Julia/MATLAB, not a matrix factorization.
+- getproperty (×1): not an answer: A Julia property accessor for factorization objects, not a decomposition.
+- hermitian (×1): not an answer: A matrix property (Hermitian), not a factorization.
+- hermitianpart (×1): not an answer: Computes (A+A^H)/2, which is a matrix operation rather than a factorization.
+- hermitianpart! (×1): not an answer: In-place version of the Hermitian part operation, not a factorization.
+- hessenberg (×1): the model's name 'Hessenberg decomposition' is already in the bank: A = Q H Q* with H in upper Hessenberg form is a named decomposition in numerical linear algebra.
+- https://doi.org/10.1137/16M1057577 (×1): not an answer: A URL to a paper, not a named factorization.
+- https://www.netlib.org/lapack/explore-html/ (×1): not an answer: A URL to LAPACK documentation, not a factorization.
+- identity matrix (×1): not an answer: A special matrix, not a decomposition of a matrix.
+- ishermitian (×1): not an answer: A predicate testing whether a matrix is Hermitian, not a factorization.
+- isposdef (×1): not an answer: A predicate testing positive definiteness, not a factorization.
+- isposdef! (×1): not an answer: A predicate testing positive definiteness, not a factorization.
+- issuccess (×1): not an answer: A Julia check of factorization status, not a factorization.
+- issymmetric (×1): not an answer: A predicate testing symmetry, not a factorization.
+- linear algebra (×1): not an answer: The broad field, not a named decomposition.
+- logabsdet (×1): not an answer: Computes the log absolute determinant, not a factorization.
+- lowrankdowndate (×1): not an answer: A routine that updates an existing factorization, not a decomposition itself.
+- lowrankdowndate! (×1): not an answer: In-place routine that updates an existing factorization, not a decomposition.
+- lowrankupdate (×1): not an answer: A routine that updates an existing factorization, not a decomposition itself.
+- lowrankupdate! (×1): not an answer: In-place routine that updates an existing factorization, not a decomposition.
+- macOS (×1): not an answer: An operating system, not a matrix factorization.
+- mathematical (×1): not an answer: An adjective, not a named decomposition.
+- matrix (×1): not an answer: A generic object, not a named factorization.
+- matrix factorization (×1): not an answer: The general category itself, not a named instance.
+- matrix factorization of a polynomial (×1): not an answer: Not a named decomposition; polynomial matrix forms like Smith or Popov are separate, named objects.
+- matrix factorizations (×1): not an answer: Plural of the general category, not a named instance.
+- normal matrix (×1): not an answer: A matrix type defined by a property, not a matrix factorization.
+- normalize (×1): not an answer: A generic vector or matrix operation (e.g. Julia's normalize), not a factorization.
+- normalize! (×1): not an answer: The in-place form of normalize, not a factorization.
+- numerical range (×1): not an answer: The field of values, a spectral concept rather than a factorization.
+- obtain all solutions of the linear system (×1): not an answer: A task description, not a named factorization.
+- online documentation (×1): not an answer: Not a mathematical term or factorization.
+- ordschur (×1): not an answer: A Julia routine that reorders a Schur factorization; a function name, not a named decomposition.
+- orthogonal (×1): not an answer: An adjective describing matrices, not a factorization.
+- permutedims (×1): not an answer: A Julia function that permutes array dimensions, not a factorization.
+- pivot element (×1): not an answer: A Gaussian elimination concept, not a factorization.
+- pivoting (×1): not an answer: A row-swapping technique used within factorizations, not a factorization itself.
+- positive definite (×1): not an answer: A matrix property, not a factorization.
+- positive-definite (×1): not an answer: A matrix property, not a factorization.
+- rank (×1): not an answer: A matrix invariant; the concept alone does not name a factorization.
+- rank deficient (×1): not an answer: A matrix property, not a factorization.
+- set_num_threads (×1): not an answer: A threading configuration function, not a factorization.
+- singular values (×1): not an answer: A spectral quantity that appears in SVD, not a factorization.
+- skew-Hermitian (×1): not an answer: A matrix type, not a factorization.
+- skew-symmetric (×1): not an answer: A matrix type, not a factorization.
+- square (×1): not an answer: A matrix shape, not a factorization.
+- square matrices (×1): not an answer: A matrix shape, not a factorization.
+- square matrix (×1): not an answer: A matrix shape, not a factorization.
+- symmetric (×1): not an answer: A matrix property, not a factorization.
+- system of linear equations (×1): not an answer: The problem setting, not a factorization.
+- tA (×1): not an answer: Notation for the transpose of A, not a factorization.
+- tM (×1): not an answer: Not a named matrix factorization; no such decomposition is known in numerical linear algebra.
+- trans / tX (×1): not an answer: Refers to a transpose flag or operation, not a factorization.
+- transpose (×1): not an answer: A matrix operation, not a decomposition into structured factors.
+- transposition (×1): not an answer: A matrix operation, not a decomposition into structured factors.
+- triangular (×1): not an answer: Describes a matrix shape; it is not a named factorization on its own.
+- triangular matrix (×1): not an answer: Describes a matrix shape; it is not a named factorization.
+- unitary (×1): not an answer: Describes a matrix property; it is not a named factorization.
+- unitary matrix (×1): not an answer: Describes a matrix property; it is not a named factorization.
+- uplo / ul (×1): not an answer: A LAPACK/BLAS parameter selecting upper or lower triangle, not a factorization.
+- wolframscript (×1): not an answer: A Wolfram Language command-line tool, not a matrix factorization.
+- xGGSVD3 (×1): **to the Inbox** as Generalized singular value decomposition (GGSVD3) (race): LAPACK driver routine computing the generalized SVD, which factors a matrix pair into structured matrices.
+- « LibGit2 (×1): not an answer: A Git library, not a matrix factorization.
+-  GitHub (×1): not an answer: A code-hosting platform (the leading glyph is an icon), not a matrix factorization.

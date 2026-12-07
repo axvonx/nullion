@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+   "why": "Wikipedia 'List of' page for ad hoc and mesh routing protocols. It groups them as on-demand, table-driven, hybrid and hierarchical (AODV, DSR, OLSR, ZRP, ZHLS, ABR and more); this is the URL the search mirrors pointed to"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Routing_protocols",
+   "why": "Wikipedia category page that links to articles on individual routing protocols: wired, wireless and historic (RIP, OSPF, IS-IS, EIGRP, BGP, Babel and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Routing_protocol",
+   "why": "Wikipedia overview article with sections listing interior gateway protocols (RIP, OSPF, IS-IS, EIGRP, IGRP) and exterior gateway protocols (EGP, BGP)"
+  },
+  {
+   "url": "https://grok.openbmc.org/xref/openbmc/linux/include/uapi/linux/rtnetlink.h?r=eb431351",
+   "why": "Linux kernel source table of RTPROT_* constants. It lists route-originating protocols such as ZEBRA, BIRD, DNROUTED, BABEL, BGP, ISIS, OSPF, RIP and EIGRP; some entries are daemons rather than protocols, so filtering is needed"
+  },
+  {
+   "url": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+   "why": "Humboldt University overview listing many mesh and ad hoc routing protocols; the page itself says many entries are outdated"
+  },
+  {
+   "url": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+   "why": "Mirror copy of the ad hoc routing protocol list, a fallback or cross-check for the Wikipedia page"
+  }
+ ]
+}

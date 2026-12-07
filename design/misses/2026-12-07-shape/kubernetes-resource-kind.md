@@ -1,0 +1,706 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## kubernetes-resource-kind · Name a Kubernetes resource kind
+- --api-group string · ×1
+- --as string · ×1
+- --as-group strings · ×1
+- --as-uid string · ×1
+- --as-user-extra strings · ×1
+- --cached · ×1
+- --categories strings · ×1
+- --certificate-authority string · ×1
+- --client-certificate string · ×1
+- --client-key string · ×1
+- --cluster string · ×1
+- --context string · ×1
+- --disable-compression · ×1
+- --insecure-skip-tls-verify · ×1
+- --kubeconfig string · ×1
+- --kuberc string · ×1
+- --match-server-version · ×1
+- --namespaced Default · ×1
+- --no-headers · ×1
+- --password string · ×1
+- --proxy-url string · ×1
+- --show-managed-fields · ×1
+- --sort-by string · ×1
+- --storage-driver-secure · ×1
+- --tls-server-name string · ×1
+- --token string · ×1
+- --user string · ×1
+- --username string · ×1
+- --verbs strings · ×1
+- --version version[=true] · ×1
+- --warnings-as-errors · ×1
+- -h · ×1
+- -n · ×1
+- -o · ×1
+- -s · ×1
+- AI · ×1
+- API Access Control · ×1
+- API-initiated Eviction · ×1
+- APIGroup · ×1
+- APIGroup array · ×1
+- APIResource · ×1
+- APIResource array · ×1
+- APIVersions · ×1
+- About Deepak Sood · ×1
+- About Me · ×1
+- Accessing Clusters · ×1
+- Administer a Cluster · ×1
+- Admission Control · ×1
+- Advanced contributing · ×1
+- Apps ControllerRevision · ×1
+- Assign Pods to Nodes · ×1
+- Assigning Pods to Nodes · ×1
+- Audit Annotations · ×1
+- Autoscaling Workloads · ×1
+- Bahasa Indonesia · ×1
+- BasicDevice · ×1
+- Blog article mirroring · ×1
+- Book Summaries · ×1
+- CC BY 4.0 · ×1
+- CSI Volume Cloning · ×1
+- Click here to print · ×1
+- Client Authentication · ×1
+- Client Libraries · ×1
+- Cloud · ×1
+- Cloud Native Security · ×1
+- Cluster Administration · ×1
+- Cluster Architecture · ×1
+- Cluster Management · ×1
+- Cluster Networking · ×1
+- Command line tool · ×1
+- Community · ×1
+- CompositePodGroup API · ×1
+- Computer Science · ×1
+- Condition · ×1
+- Configuration APIs · ×1
+- Configure Liveness · ×1
+- Container Environment · ×1
+- Container Runtimes · ×1
+- Containers Images · ×1
+- Content organization · ×1
+- Coordination Lease · ×1
+- Core ComponentStatus · ×1
+- Create a Cluster · ×1
+- Create static Pods · ×1
+- Custom Hugo Shortcodes · ×1
+- Custom Resources · ×1
+- Customizing DNS Service · ×1
+- Data Structures · ×1
+- Data Warehouses · ×1
+- Debug Init Containers · ×1
+- Debug Running Pods · ×1
+- Debug a StatefulSet · ×1
+- Declare Network Policy · ×1
+- Deep Notes · ×1
+- Delete a StatefulSet · ×1
+- DeleteOptions · ×1
+- DevOps · ×1
+- DeviceCounterConsumption array · ×1
+- DeviceTaint array · ×1
+- Discovery EndpointSlice · ×1
+- Docs smoke test page · ×1
+- Documentation · ×1
+- Economics & Finance · ×1
+- Edit this page · ×1
+- English 中文 · ×1
+- Ephemeral Containers · ×1
+- Ephemeral Volumes · ×1
+- EventSource · ×1
+- Eviction · ×1
+- Explore Your App · ×1
+- Extend Kubernetes · ×1
+- Extending Kubernetes · ×1
+- Extension Points · ×1
+- FieldSelectorAttributes · ×1
+- FieldSelectorRequirement · ×1
+- FieldSelectorRequirement array · ×1
+- FieldsV1 · ×1
+- Flowcontrol FlowSchema · ×1
+- Français · ×1
+- Garbage Collection · ×1
+- GitHub · ×1
+- GitHub Repository · ×1
+- GroupResource · ×1
+- GroupVersionForDiscovery · ×1
+- GroupVersionForDiscovery array · ×1
+- Helm · ×1
+- IPv4/IPv6 dual-stack · ×1
+- Ideas · ×1
+- Image Policy API · ×1
+- Implementation details · ×1
+- Ingress Controllers · ×1
+- Installing Addons · ×1
+- Installing kubeadm · ×1
+- Introduction to KEDA · ×1
+- Introduction to kubectl · ×1
+- Italiano · ×1
+- JSONPath Support · ×1
+- Jobs and Cronjobs · ×1
+- Kubelet Checkpoint API · ×1
+- Kubelet Configuration · ×1
+- Kubelet Pods API · ×1
+- Kubelet Summary API · ×1
+- Kubelet Sync Loop · ×1
+- Kubernetes API Concepts · ×1
+- Kubernetes Blog · ×1
+- Kubernetes Components · ×1
+- Kubernetes Metrics · ×1
+- Kubernetes Scheduler · ×1
+- Kubernetes Self-Healing · ×1
+- Kubernetes Services · ×1
+- Kubernetes z-pages · ×1
+- LLM Notes · ×1
+- LabelSelector · ×1
+- LabelSelectorAttributes · ×1
+- LabelSelectorRequirement · ×1
+- LabelSelectorRequirement array · ×1
+- Labels and Selectors · ×1
+- Learn Kubernetes Basics · ×1
+- Learning environment · ×1
+- Lifecycle Eviction · ×1
+- ListMeta · ×1
+- Local ephemeral storage · ×1
+- LocalObjectReference · ×1
+- LocalSubjectAccessReview · ×1
+- Logging Architecture · ×1
+- Logging in Kubernetes · ×1
+- Manage Cluster Daemons · ×1
+- Manage HugePages · ×1
+- ManagedFieldsEntry · ×1
+- ManagedFieldsEntry array · ×1
+- Managing Secrets · ×1
+- Managing Workloads · ×1
+- MatchCondition · ×1
+- MatchResources · ×1
+- MicroTime · ×1
+- Mixed Version Proxy · ×1
+- Monitor Node Health · ×1
+- NamedRuleWithOperations · ×1
+- NamedRuleWithOperations array · ×1
+- Namespaces Walkthrough · ×1
+- Native Histograms · ×1
+- Network Policies · ×1
+- Networking IPAddress · ×1
+- Networking Reference · ×1
+- Networking on Windows · ×1
+- NoSQL Databases · ×1
+- Node Autoscaling · ×1
+- Node Declared Features · ×1
+- Node RuntimeClass · ×1
+- Node metrics data · ×1
+- Node-pressure Eviction · ×1
+- NodeSelector · ×1
+- NodeSelectorRequirement array · ×1
+- NodeSelectorTerm · ×1
+- NodeSelectorTerm array · ×1
+- NonResourceAttributes · ×1
+- NonResourceRule · ×1
+- NonResourceRule array · ×1
+- Object Names and IDs · ×1
+- ObjectMeta · ×1
+- ObjectReference · ×1
+- Objects In Kubernetes · ×1
+- Opening a pull request · ×1
+- Operator pattern · ×1
+- Outline · ×1
+- OwnerReference · ×1
+- OwnerReference array · ×1
+- Owners and Dependents · ×1
+- Page content types · ×1
+- ParamKind · ×1
+- ParamRef · ×1
+- Partners · ×1
+- Persistent Volumes · ×1
+- Pod Security Admission · ×1
+- Pod Security Policies · ×1
+- Pod Security Standards · ×1
+- PodGroup Lifecycle · ×1
+- PodGroup Scheduling · ×1
+- Pods · ×1
+- Policies Limit Ranges · ×1
+- PolicyRule · ×1
+- Ports and Protocols · ×1
+- Português · ×1
+- Preconditions · ×1
+- Previewing locally · ×1
+- Print entire section · ×1
+- Production environment · ×1
+- Projected Volumes · ×1
+- Protocols for Services · ×1
+- Proxies in Kubernetes · ×1
+- Python · ×1
+- Quantity · ×1
+- Rbac ClusterRole · ×1
+- Recommended Labels · ×1
+- Reference Glossary · ×1
+- Release Information · ×1
+- Release generation · ×1
+- Resource Bin Packing · ×1
+- Resource DeviceClass · ×1
+- Resource Management · ×1
+- Resource Types · ×1
+- Resource managers · ×1
+- Resource type · ×1
+- ResourceAttributes · ×1
+- ResourceRule · ×1
+- ResourceRule array · ×1
+- Return to the regular view of this page · ×1
+- Reviewing changes · ×1
+- Reviewing pull requests · ×1
+- Roles · ×1
+- RuleWithOperations · ×1
+- Run Applications · ×1
+- Running ZooKeeper · ×1
+- SQL Databases · ×1
+- Safely Drain a Node · ×1
+- Scale a StatefulSet · ×1
+- ScaleSpec · ×1
+- ScaleStatus · ×1
+- Scheduler Configuration · ×1
+- Scheduling Framework · ×1
+- Scheduling Group · ×1
+- Scheduling Policies · ×1
+- Seccomp and Kubernetes · ×1
+- Securing a Cluster · ×1
+- Security Checklist · ×1
+- SelfSubjectAccessReview · ×1
+- SelfSubjectAccessReviewSpec · ×1
+- SelfSubjectReview · ×1
+- SelfSubjectReviewStatus · ×1
+- SelfSubjectRulesReview · ×1
+- SelfSubjectRulesReviewSpec · ×1
+- Server-Side Apply · ×1
+- ServerAddressByClientCIDR · ×1
+- ServerAddressByClientCIDR array · ×1
+- Service Accounts · ×1
+- ServiceReference · ×1
+- Set Up DRA in a Cluster · ×1
+- ShardInfo · ×1
+- Sidecar Containers · ×1
+- Skip to main content · ×1
+- Stateful Applications · ×1
+- StatefulSet Basics · ×1
+- Stateless Applications · ×1
+- StatusCause · ×1
+- StatusCause array · ×1
+- StatusDetails · ×1
+- Storage CSIDriver · ×1
+- Storage Capacity · ×1
+- Storage Reference · ×1
+- Storage Versions · ×1
+- SubjectAccessReview · ×1
+- SubjectAccessReviewSpec · ×1
+- SubjectAccessReviewStatus · ×1
+- SubjectRulesReviewStatus · ×1
+- Swap memory management · ×1
+- TLS · ×1
+- TLS bootstrapping · ×1
+- Taints and Tolerations · ×1
+- Termination of Pods · ×1
+- Terms of Service · ×1
+- The Kubernetes API · ×1
+- Tiếng Việt · ×1
+- TokenReview · ×1
+- TokenReviewSpec · ×1
+- TokenReviewStatus · ×1
+- Toleration · ×1
+- Topology Aware Routing · ×1
+- Training · ×1
+- Troubleshooting kubeadm · ×1
+- Troubleshooting kubectl · ×1
+- Turnkey Cloud Solutions · ×1
+- TypedLocalObjectReference · ×1
+- Upgrade A Cluster · ×1
+- Upgrading Linux nodes · ×1
+- Upgrading Windows nodes · ×1
+- Use Custom Resources · ×1
+- User Impersonation · ×1
+- UserInfo · ×1
+- Validate node setup · ×1
+- Variable · ×1
+- Versions · ×1
+- Versions Release Information · ×1
+- Viewing Pods and Nodes · ×1
+- Viewing Site Analytics · ×1
+- Volume Snapshot Classes · ×1
+- Volume Snapshots · ×1
+- VolumeHealthCondition · ×1
+- WatchEvent · ×1
+- WebhookClientConfig · ×1
+- Well-Known Labels · ×1
+- Windows debugging tips · ×1
+- Windows in Kubernetes · ×1
+- Workload Management · ×1
+- Writing a new topic · ×1
+- admissionregistration.k8s.io · ×1
+- aggregation layer · ×1
+- allNodes boolean · ×1
+- allowMultipleAllocations boolean · ×1
+- allowed * boolean · ×1
+- annotations object · ×1
+- apiGroup string · ×1
+- apiGroups string array · ×1
+- apiVersion * string · ×1
+- apiVersion string · ×1
+- apiVersions string array · ×1
+- apiextensions.k8s.io · ×1
+- apiregistration.k8s.io · ×1
+- application/json · ×1
+- apps · ×1
+- attributes object · ×1
+- audiences string array · ×1
+- authenticated boolean · ×1
+- authentication.k8s.io · ×1
+- authorization.k8s.io · ×1
+- autoscaling · ×1
+- batch · ×1
+- bindingConditions string array · ×1
+- bindingFailureConditions string array · ×1
+- bindsToNode boolean · ×1
+- blockOwnerDeletion boolean · ×1
+- caBundle string · ×1
+- capacity object · ×1
+- categories string array · ×1
+- causes StatusCause array · ×1
+- certificates.k8s.io · ×1
+- cicd · ×1
+- client libraries · ×1
+- clientCIDR * string · ×1
+- cls-1{fill:#fff}.cls-2{fill:#326ce5} Kubernetes · ×1
+- code integer · ×1
+- component string · ×1
+- consumesCounters DeviceCounterConsumption array · ×1
+- continue string · ×1
+- control plane · ×1
+- controller boolean · ×1
+- coordination.k8s.io · ×1
+- core · ×1
+- creationTimestamp Time · ×1
+- deleteOptions DeleteOptions · ×1
+- deletionGracePeriodSeconds integer · ×1
+- deletionTimestamp Time · ×1
+- denied boolean · ×1
+- details StatusDetails · ×1
+- discovery document · ×1
+- discovery.k8s.io · ×1
+- dryRun string array · ×1
+- effect string · ×1
+- enabled or disabled · ×1
+- error string · ×1
+- etcd · ×1
+- evaluationError string · ×1
+- events · ×1
+- events.k8s.io · ×1
+- excludeResourceRules NamedRuleWithOperations array · ×1
+- expression * string · ×1
+- extra object · ×1
+- field string · ×1
+- fieldPath string · ×1
+- fieldSelector FieldSelectorAttributes · ×1
+- fieldsType string · ×1
+- fieldsV1 FieldsV1 · ×1
+- finalizers string array patch strategy · ×1
+- flowcontrol.apiserver.k8s.io · ×1
+- generateName string · ×1
+- generation integer · ×1
+- gracePeriodSeconds integer · ×1
+- group * string · ×1
+- group string · ×1
+- groupVersion * string · ×1
+- groups * APIGroup array · ×1
+- groups string array · ×1
+- host string · ×1
+- https://lfprojects.org/policies/ · ×1
+- ignoreStoreReadErrorWithClusterBreakingPotential boolean · ×1
+- incomplete * boolean · ×1
+- internal.apiserver.k8s.io · ×1
+- jobs · ×1
+- k8s.io/client-go/openapi3 · ×1
+- key * string · ×1
+- key string · ×1
+- kind * string · ×1
+- kind string · ×1
+- kube-apiserver · ×1
+- kube-controller-manager · ×1
+- kube-proxy · ×1
+- kube-scheduler · ×1
+- kubeadm · ×1
+- kubeadm Configuration · ×1
+- kubeadm alpha · ×1
+- kubeadm certs · ×1
+- kubeadm config · ×1
+- kubeadm init · ×1
+- kubeadm init phase · ×1
+- kubeadm join · ×1
+- kubeadm join phase · ×1
+- kubeadm kubeconfig · ×1
+- kubeadm reset · ×1
+- kubeadm reset phase · ×1
+- kubeadm token · ×1
+- kubeadm upgrade · ×1
+- kubeadm upgrade phases · ×1
+- kubeadm version · ×1
+- kubeconfig · ×1
+- kubectl · ×1
+- kubectl Commands · ×1
+- kubectl Quick Reference · ×1
+- kubectl alpha · ×1
+- kubectl alpha kubectl alpha kuberc · ×1
+- kubectl alpha kuberc · ×1
+- kubectl alpha kuberc set · ×1
+- kubectl alpha kuberc view · ×1
+- kubectl annotate · ×1
+- kubectl api-resources · ×1
+- kubectl api-versions · ×1
+- kubectl apply · ×1
+- kubectl apply edit-last-applied · ×1
+- kubectl apply kubectl apply edit-last-applied · ×1
+- kubectl apply set-last-applied · ×1
+- kubectl apply view-last-applied · ×1
+- kubectl attach · ×1
+- kubectl auth · ×1
+- kubectl auth can-i · ×1
+- kubectl auth kubectl auth can-i · ×1
+- kubectl auth reconcile · ×1
+- kubectl auth whoami · ×1
+- kubectl autoscale · ×1
+- kubectl certificate · ×1
+- kubectl certificate approve · ×1
+- kubectl certificate deny · ×1
+- kubectl certificate kubectl certificate approve · ×1
+- kubectl cluster-info · ×1
+- kubectl cluster-info dump · ×1
+- kubectl cluster-info kubectl cluster-info dump · ×1
+- kubectl completion · ×1
+- kubectl config · ×1
+- kubectl config current-context · ×1
+- kubectl config delete-cluster · ×1
+- kubectl config delete-context · ×1
+- kubectl config delete-user · ×1
+- kubectl config get-clusters · ×1
+- kubectl config get-contexts · ×1
+- kubectl config get-users · ×1
+- kubectl config kubectl config current-context · ×1
+- kubectl config rename-context · ×1
+- kubectl config set · ×1
+- kubectl config set-cluster · ×1
+- kubectl config set-context · ×1
+- kubectl config set-credentials · ×1
+- kubectl config unset · ×1
+- kubectl config use-context · ×1
+- kubectl config view · ×1
+- kubectl cordon · ×1
+- kubectl cp · ×1
+- kubectl create · ×1
+- kubectl create clusterrole · ×1
+- kubectl create clusterrolebinding · ×1
+- kubectl create configmap · ×1
+- kubectl create cronjob · ×1
+- kubectl create deployment · ×1
+- kubectl create ingress · ×1
+- kubectl create job · ×1
+- kubectl create kubectl create clusterrole · ×1
+- kubectl create namespace · ×1
+- kubectl create poddisruptionbudget · ×1
+- kubectl create priorityclass · ×1
+- kubectl create quota · ×1
+- kubectl create role · ×1
+- kubectl create rolebinding · ×1
+- kubectl create secret · ×1
+- kubectl create secret docker-registry · ×1
+- kubectl create secret generic · ×1
+- kubectl create secret tls · ×1
+- kubectl create service · ×1
+- kubectl create service clusterip · ×1
+- kubectl create service externalname · ×1
+- kubectl create service loadbalancer · ×1
+- kubectl create service nodeport · ×1
+- kubectl create serviceaccount · ×1
+- kubectl create token · ×1
+- kubectl debug · ×1
+- kubectl delete · ×1
+- kubectl describe · ×1
+- kubectl diff · ×1
+- kubectl drain · ×1
+- kubectl edit · ×1
+- kubectl events · ×1
+- kubectl exec · ×1
+- kubectl explain · ×1
+- kubectl expose · ×1
+- kubectl get · ×1
+- kubectl kuberc · ×1
+- kubectl kuberc kubectl kuberc set · ×1
+- kubectl kuberc set · ×1
+- kubectl kuberc view · ×1
+- kubectl kustomize · ×1
+- kubectl label · ×1
+- kubectl logs · ×1
+- kubectl options · ×1
+- kubectl patch · ×1
+- kubectl plugin · ×1
+- kubectl plugin kubectl plugin list · ×1
+- kubectl plugin list · ×1
+- kubectl port-forward · ×1
+- kubectl proxy · ×1
+- kubectl reference · ×1
+- kubectl reference kubectl · ×1
+- kubectl replace · ×1
+- kubectl rollout · ×1
+- kubectl rollout history · ×1
+- kubectl rollout kubectl rollout history · ×1
+- kubectl rollout pause · ×1
+- kubectl rollout restart · ×1
+- kubectl rollout resume · ×1
+- kubectl rollout status · ×1
+- kubectl rollout undo · ×1
+- kubectl run · ×1
+- kubectl scale · ×1
+- kubectl set · ×1
+- kubectl set env · ×1
+- kubectl set image · ×1
+- kubectl set kubectl set env · ×1
+- kubectl set resources · ×1
+- kubectl set selector · ×1
+- kubectl set serviceaccount · ×1
+- kubectl set subject · ×1
+- kubectl taint · ×1
+- kubectl top · ×1
+- kubectl top kubectl top node · ×1
+- kubectl top node · ×1
+- kubectl top pod · ×1
+- kubectl uncordon · ×1
+- kubectl version · ×1
+- kubectl wait · ×1
+- kubelet · ×1
+- kuberc · ×1
+- labelSelector LabelSelectorAttributes · ×1
+- labels object · ×1
+- lastTransitionTime * Time · ×1
+- latest version · ×1
+- lifecycle.k8s.io · ×1
+- managedFields ManagedFieldsEntry array · ×1
+- manager string · ×1
+- matchExpressions LabelSelectorRequirement array · ×1
+- matchExpressions NodeSelectorRequirement array · ×1
+- matchFields NodeSelectorRequirement array · ×1
+- matchLabels object · ×1
+- matchPolicy string · ×1
+- message * string · ×1
+- message string · ×1
+- metadata ListMeta · ×1
+- metadata ObjectMeta · ×1
+- name * string · ×1
+- name string · ×1
+- namespace * string · ×1
+- namespace string · ×1
+- namespaceSelector LabelSelector · ×1
+- namespaced * boolean · ×1
+- networking.k8s.io · ×1
+- node.k8s.io · ×1
+- nodeAllocatableResources object · ×1
+- nodeName string · ×1
+- nodeSelector NodeSelector · ×1
+- nodeSelectorTerms * NodeSelectorTerm array · ×1
+- nodes · ×1
+- nonResourceAttributes NonResourceAttributes · ×1
+- nonResourceRules * NonResourceRule array · ×1
+- nonResourceURLs string array · ×1
+- object * · ×1
+- objectSelector LabelSelector · ×1
+- observedGeneration integer · ×1
+- operation string · ×1
+- operations string array · ×1
+- operator * string · ×1
+- operator string · ×1
+- orphanDependents boolean · ×1
+- parameterNotFoundAction string · ×1
+- path string · ×1
+- pods · ×1
+- policy · ×1
+- port integer · ×1
+- preconditions Preconditions · ×1
+- preferredVersion GroupVersionForDiscovery · ×1
+- propagationPolicy string · ×1
+- rawSelector string · ×1
+- rbac.authorization.k8s.io · ×1
+- reason * string · ×1
+- reason string · ×1
+- remainingItemCount integer · ×1
+- replicas * integer · ×1
+- replicas integer · ×1
+- report a problem · ×1
+- requirements FieldSelectorRequirement array · ×1
+- requirements LabelSelectorRequirement array · ×1
+- resource * string · ×1
+- resource string · ×1
+- resource.k8s.io · ×1
+- resourceAttributes ResourceAttributes · ×1
+- resourceNames string array · ×1
+- resourceRules * ResourceRule array · ×1
+- resourceRules NamedRuleWithOperations array · ×1
+- resourceVersion string · ×1
+- resources * APIResource array · ×1
+- resources string array · ×1
+- retryAfterSeconds integer · ×1
+- roles · ×1
+- scheduling.k8s.io · ×1
+- scope string · ×1
+- secrets · ×1
+- selector * string · ×1
+- selector LabelSelector · ×1
+- selector string · ×1
+- selfLink string · ×1
+- serverAddress * string · ×1
+- serverAddressByClientCIDRs * ServerAddressByClientCIDR array · ×1
+- serverAddressByClientCIDRs ServerAddressByClientCIDR array · ×1
+- service ServiceReference · ×1
+- shardInfo ShardInfo · ×1
+- shortNames string array · ×1
+- singularName * string · ×1
+- spec * SelfSubjectAccessReviewSpec · ×1
+- spec * SelfSubjectRulesReviewSpec · ×1
+- spec * SubjectAccessReviewSpec · ×1
+- spec * TokenReviewSpec · ×1
+- spec ScaleSpec · ×1
+- status * string · ×1
+- status ScaleStatus · ×1
+- status SelfSubjectReviewStatus · ×1
+- status SubjectAccessReviewStatus · ×1
+- status SubjectRulesReviewStatus · ×1
+- status TokenReviewStatus · ×1
+- status string · ×1
+- storage.k8s.io · ×1
+- storageVersionHash string · ×1
+- storagemigration.k8s.io · ×1
+- subresource string · ×1
+- suggest an improvement · ×1
+- taints DeviceTaint array · ×1
+- target * ObjectReference · ×1
+- time Time · ×1
+- token * string · ×1
+- tolerationSeconds integer · ×1
+- type * string · ×1
+- uid * string · ×1
+- uid string · ×1
+- url string · ×1
+- user UserInfo · ×1
+- user string · ×1
+- userInfo UserInfo · ×1
+- username string · ×1
+- v1.33 · ×1
+- v1.34 · ×1
+- v1.35 · ×1
+- v1.36 · ×1
+- v1.37 · ×1
+- value string · ×1
+- values string array · ×1
+- verb string · ×1
+- verbs * string array · ×1
+- version * string · ×1
+- version string · ×1
+- versions * GroupVersionForDiscovery array · ×1
+- versions * string array · ×1
+

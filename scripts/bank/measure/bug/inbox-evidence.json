@@ -1,0 +1,26 @@
+{
+ "Freeze": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+   "text": "freeze",
+   "via": "authority-finds.py (bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "phase-of-the-moon bug": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "thundering herd": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

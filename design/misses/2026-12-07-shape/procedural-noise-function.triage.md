@@ -1,0 +1,5284 @@
+# Missed-guess triage: procedural-noise-function.md (2026-12-07)
+
+## procedural-noise-function · Name a procedural noise function
+
+- 10.1111/j.1467-8659.2010.01827.x (×1): not an answer: This is a DOI string, not a noise function.
+- 2D (×1): not an answer: A bare dimension label, not a noise function.
+- 2D Introduction to 2D 2D workspace Main toolbar (×1): not an answer: This is page text from editor documentation, not a noise function.
+- 2D Parallax (×1): not an answer: Parallax is a scrolling/rendering effect, not a noise function.
+- 2D Parallax Introduction (×1): not an answer: This is a documentation heading, not a noise function.
+- 2D Particles (×1): not an answer: Particle systems are not noise functions.
+- 2D Skeletal deform (×1): not an answer: Skeletal deformation is an animation technique, not a noise function.
+- 2D Viewport (×1): not an answer: A viewport is a display region, not a noise function.
+- 2D and 3D NavigationServer differences (×1): not an answer: This is a documentation topic, not a noise function.
+- 2D and 3D physics interpolation (×1): not an answer: Physics interpolation is not a noise function.
+- 2D and 3D physics interpolation 2D Particles (×1): not an answer: This is concatenated page text, not a noise function.
+- 2D and 3D rendering separation (×1): not an answer: A rendering architecture topic, not a noise function.
+- 2D antialiasing (×1): not an answer: Antialiasing is a rendering technique, not a noise function.
+- 2D antialiasing Introduction (×1): not an answer: This is a documentation heading, not a noise function.
+- 2D coordinate systems and 2D transforms (×1): not an answer: A geometry topic, not a noise function.
+- 2D coordinate systems and 2D transforms Introduction (×1): not an answer: This is a documentation heading, not a noise function.
+- 2D graphics (×1): not an answer: A broad category, not a noise function.
+- 2D in 3D (×1): not an answer: A rendering or scene topic, not a noise function.
+- 2D lights and shadows (×1): not an answer: A lighting topic, not a noise function.
+- 2D meshes (×1): not an answer: Meshes are geometry, not noise functions.
+- 2D meshes Introduction (×1): not an answer: This is a documentation heading, not a noise function.
+- 2D movement overview (×1): not an answer: A movement topic, not a noise function.
+- 2D navigation overview (×1): not an answer: A pathfinding topic, not a noise function.
+- 2D nodes (×1): not an answer: Scene graph nodes are not noise functions.
+- 2D particle systems (×1): not an answer: Particle systems are not noise functions.
+- 2D particle systems Intro (×1): not an answer: Documentation heading for a particle system topic, not a noise function.
+- 2D physics (×1): not an answer: General physics topic, not a noise function.
+- 2D rendering techniques (×1): not an answer: Broad rendering topic, not a noise function.
+- 2D skeletons (×1): not an answer: Animation rigging topic, not a noise function.
+- 2D skeletons Introduction (×1): not an answer: Documentation heading for an animation rigging topic, not a noise function.
+- 2D sprite animation (×1): not an answer: Animation technique, not a noise function.
+- 2D sprite animation Introduction (×1): not an answer: Documentation heading for an animation topic, not a noise function.
+- 2D tools (×1): not an answer: Generic tooling label, not a noise function.
+- 2D workspace (×1): not an answer: Editor UI term, not a noise function.
+- 3D (×1): not an answer: Bare dimension label, not a noise function.
+- 3D Introduction to 3D 3D workspace Main toolbar (×1): not an answer: Page text from an editor manual, not a noise function.
+- 3D Model Import (×1): not an answer: Asset pipeline topic, not a noise function.
+- 3D Optimizing 3D performance Culling (×1): not an answer: Page text about rendering optimization, not a noise function.
+- 3D Particle attractors (×1): not an answer: Particle system feature, not a noise function.
+- 3D Particle collisions (×1): not an answer: Particle system feature, not a noise function.
+- 3D Particle system properties (×1): not an answer: Documentation heading for particle settings, not a noise function.
+- 3D Particle trails (×1): not an answer: Particle system feature, not a noise function.
+- 3D antialiasing (×1): not an answer: Rendering technique, not a noise function.
+- 3D antialiasing Introduction (×1): not an answer: Documentation heading for a rendering technique, not a noise function.
+- 3D asset direction conventions (×1): not an answer: Asset orientation convention, not a noise function.
+- 3D content (×1): not an answer: Generic content label, not a noise function.
+- 3D gizmo plugins (×1): not an answer: Editor plugin topic, not a noise function.
+- 3D gizmo plugins Introduction (×1): not an answer: Documentation heading for an editor plugin topic, not a noise function.
+- 3D graphics (×1): not an answer: Broad graphics field, not a noise function.
+- 3D lights and shadows (×1): not an answer: Lighting topic, not a noise function.
+- 3D lights and shadows Introduction (×1): not an answer: Godot documentation page title, not a noise function.
+- 3D navigation overview (×1): not an answer: Godot documentation page title, not a noise function.
+- 3D navigation overview Setup for 3D scene (×1): not an answer: Godot documentation section heading, not a noise function.
+- 3D nodes (×1): not an answer: Godot engine concept, not a noise function.
+- 3D physics (×1): not an answer: General engine topic, not a noise function.
+- 3D ray casting from screen (×1): not an answer: Rendering technique for picking, not a noise function.
+- 3D rendering limitations (×1): not an answer: Documentation page title, not a noise function.
+- 3D rendering techniques (×1): not an answer: Documentation page title, not a noise function.
+- 3D rendering techniques Reverse Z (×1): not an answer: Depth-buffer technique section, not a noise function.
+- 3D scenes (×1): not an answer: General engine topic, not a noise function.
+- 3D text (×1): not an answer: Rendering feature, not a noise function.
+- 3D text Introduction (×1): not an answer: Documentation section heading, not a noise function.
+- 3D tools (×1): not an answer: Editor UI topic, not a noise function.
+- 3D workspace (×1): not an answer: Editor UI topic, not a noise function.
+- 8-way movement (×1): not an answer: Input/movement scheme, not a noise function.
+- @GDScript (×1): not an answer: Godot annotation or language reference, not a noise function.
+- @GlobalScope (×1): not an answer: Godot documentation class, not a noise function.
+- @GlobalScope Description (×1): not an answer: Godot documentation section, not a noise function.
+- @deprecated and @experimental tags (×1): not an answer: Documentation annotation tags, not a noise function.
+- @export_custom (×1): not an answer: GDScript export annotation, not a noise function.
+- @export_storage (×1): not an answer: GDScript export annotation, not a noise function.
+- @export_tool_button (×1): not an answer: GDScript export annotation, not a noise function.
+- A basic class (×1): not an answer: Generic programming concept, not a noise function.
+- A better XR start script (×1): not an answer: Documentation tutorial title, not a noise function.
+- A better XR start script Signals for our script (×1): not an answer: Documentation tutorial section, not a noise function.
+- A brief look at static typing (×1): not an answer: A phrase about type systems, not a noise function.
+- A custom dock (×1): not an answer: A UI panel phrase, not a noise function.
+- A custom node (×1): not an answer: A generic scene or graph phrase, not a noise function.
+- A demo project (×1): not an answer: A generic phrase, not a noise function.
+- A practical example (×1): not an answer: A generic phrase, not a noise function.
+- A wrapper API (×1): not an answer: A generic software pattern, not a noise function.
+- AABB (×1): not an answer: Axis-aligned bounding box, a collision primitive, not noise.
+- AABB Description (×1): not an answer: Documentation text for AABB, not a noise function.
+- AESContext (×1): not an answer: A cryptography context type, not a noise function.
+- AESContext Description (×1): not an answer: Documentation text for AESContext, not a noise function.
+- ALICE (×1): not an answer: An LHC experiment or a programming-language acronym, not a noise function.
+- AM2I-UL (×1): **to the Inbox** (judge unsure) as AM2I-UL (heisenbug): I do not recognise this as a noise function, so it goes to review.
+- AMD FidelityFX Super Resolution 2.2 (×1): not an answer: An upscaling technique for rendering, not a noise function.
+- API (×1): not an answer: A generic interface term, not a noise function.
+- AR (×1): not an answer: Augmented reality, not a noise function.
+- AR / Passthrough (×1): not an answer: An augmented reality display mode, not a noise function.
+- AR / Passthrough Environment blend modes (×1): not an answer: An augmented reality rendering setting, not a noise function.
+- AStar2D (×1): not an answer: A 2D pathfinding class in Godot, not a noise function.
+- AStar2D Description (×1): not an answer: Documentation text for AStar2D, not a noise function.
+- AStar3D (×1): not an answer: A 3D pathfinding class in Godot, not a noise function.
+- AStar3D Description (×1): not an answer: Documentation text for AStar3D, not a noise function.
+- AStarGrid2D (×1): not an answer: A grid pathfinding class in Godot, not a noise function.
+- AStarGrid2D Description (×1): not an answer: Documentation text for AStarGrid2D, not a noise function.
+- AVI (×1): not an answer: A video container format, not a noise function.
+- About (×1): not an answer: A generic UI label, not a noise function.
+- About Godot Engine (×1): not an answer: Godot documentation page heading, not a noise function.
+- About Introduction Before you start (×1): not an answer: Documentation page text, not a noise function.
+- About docs.rs (×1): not an answer: Documentation site page heading, not a noise function.
+- About godot-cpp (×1): not an answer: Documentation page heading, not a noise function.
+- About plugins (×1): not an answer: Documentation page heading, not a noise function.
+- About the Asset Library (×1): not an answer: Documentation page heading, not a noise function.
+- About the Asset Store (×1): not an answer: Documentation page heading, not a noise function.
+- About this documentation (×1): not an answer: Documentation page heading, not a noise function.
+- Absolute luminance values (×1): not an answer: A colour science term, not a noise function.
+- Absolute luminance values Reference white luminance (×1): not an answer: Colour science page text, not a noise function.
+- Accelerations (×1): not an answer: A physics quantity, not a noise function.
+- Accelerometer (×1): not an answer: A motion sensor, not a noise function.
+- AcceptDialog (×1): not an answer: A Godot UI class, not a noise function.
+- AcceptDialog Description (×1): not an answer: Godot class documentation text, not a noise function.
+- AccessibilityServer (×1): not an answer: A Godot accessibility class, not a noise function.
+- AccessibilityServer Methods (×1): not an answer: Godot class documentation text, not a noise function.
+- Accessibilité (×1): not an answer: French word for accessibility, not a noise function.
+- Accessing data or logic from an object (×1): not an answer: Documentation page text, not a noise function.
+- Accessing fields (×1): not an answer: Programming concept phrase, not a noise function.
+- Accessing files in the project folder (×1): not an answer: Documentation page text, not a noise function.
+- Accessing it (×1): not an answer: Fragment of text, not a noise function.
+- Accessing persistent user data (×1): not an answer: Documentation page text, not a noise function.
+- Accessing space (×1): not an answer: Phrase with no noise function meaning.
+- Accessing vector members (×1): not an answer: Documentation page text, not a noise function.
+- Accompanying file (×1): not an answer: Phrase with no noise function meaning.
+- Accéder directement au contenu (×1): not an answer: This is French web-page text (a 'skip to content' link), not a noise function.
+- Acquiring object references (×1): not an answer: This is a documentation heading about object references, not a noise function.
+- Actes de colloque (×1): not an answer: This is French for 'conference proceedings', not a noise function.
+- Action sets (×1): not an answer: This is a general input or game-control concept, not a noise function.
+- Actions (×1): not an answer: This is a generic word, not a noise function.
+- Active development considerations (×1): not an answer: This is a documentation section title, not a noise function.
+- Adding a composition layer (×1): not an answer: This is a how-to heading, not a noise function.
+- Adding a floor (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding a track (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding an animation (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding an interface to edit properties (×1): not an answer: This is a tutorial heading, not a noise function.
+- Adding break iterator data to exported project (×1): not an answer: This is a build or localisation task heading, not a noise function.
+- Adding collision (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding control points (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding custom editor icons (×1): not an answer: This is a tutorial heading, not a noise function.
+- Adding documentation (×1): not an answer: This is a documentation heading, not a noise function.
+- Adding documentation Writing and styling documentation (×1): not an answer: This is a documentation page title, not a noise function.
+- Adding effects (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding files to the project (×1): not an answer: This is a how-to heading, not a noise function.
+- Adding music (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding nodes and changing properties (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding our player body (×1): not an answer: This is a tutorial step, not a noise function.
+- Adding properties (×1): not an answer: This is a generic programming task, not a noise function.
+- Adding suffixes and handling degrees/radians (×1): not an answer: This is a units-handling heading, not a noise function.
+- Adding unit tests (×1): not an answer: This is a testing task, not a noise function.
+- Adding vectors (×1): not an answer: A basic vector operation, not a noise function.
+- Address sanitizer (×1): not an answer: A memory-error detection tool, not a noise function.
+- Adjust collision shapes (×1): not an answer: A physics editing task, not a noise function.
+- Adjust joints and constraints (×1): not an answer: A physics editing task, not a noise function.
+- Adjusting the pivot (×1): not an answer: A transform editing task, not a noise function.
+- Advanced Import Settings (×1): not an answer: Documentation heading, not a noise function.
+- Advanced chat demo (×1): not an answer: A demo title, not a noise function.
+- Advanced effects (×1): not an answer: A generic category, not a noise function.
+- Advanced exports (×1): not an answer: A generic category, not a noise function.
+- Advanced features (×1): not an answer: A generic category, not a noise function.
+- Advanced font features (×1): not an answer: A typography topic, not a noise function.
+- Advanced import settings (×1): not an answer: Documentation heading, not a noise function.
+- Advanced physics interpolation (×1): not an answer: A physics topic, not a noise function.
+- Advanced post-processing (×1): not an answer: A rendering topic, not a noise function.
+- Advanced post-processing Introduction (×1): not an answer: Documentation page title, not a noise function.
+- Advanced project settings (×1): not an answer: Documentation heading, not a noise function.
+- Advanced topics (×1): not an answer: A generic category, not a noise function.
+- Advanced topics OpenXR Settings General settings (×1): not an answer: Documentation page text, not a noise function.
+- Advanced vector math (×1): not an answer: A math topic, not a noise function.
+- Advanced vector math Planes Distance to plane (×1): not an answer: Documentation page text, not a noise function.
+- Advantages (×1): not an answer: A generic word, not a noise function.
+- Advantages of upgrading (×1): not an answer: A generic phrase, not a noise function.
+- AimModifier3D (×1): not an answer: A Godot skeleton modifier node, not a noise function.
+- AimModifier3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Albedo (×1): not an answer: A material surface property, not a noise function.
+- All classes (×1): not an answer: Generic phrase, not a noise function.
+- All recommended profilers (×1): not an answer: Profiling-tool phrase, not a noise function.
+- All recommended profilers Hotspot (×1): not an answer: Profiling-tool phrase, not a noise function.
+- All-inclusive package (×1): not an answer: Generic phrase, not a noise function.
+- Allocating memory (×1): not an answer: Programming activity, not a noise function.
+- Alternative approach (×1): not an answer: Generic phrase, not a noise function.
+- Alternatives (×1): not an answer: Generic word, not a noise function.
+- Ambient Occlusion (×1): not an answer: Rendering shading technique, not a noise function.
+- Amplify (×1): not an answer: Shader editor or generic verb, not a noise function.
+- An optimization (×1): not an answer: Generic phrase, not a noise function.
+- Anatomy of an InputEvent (×1): not an answer: Documentation page title, not a noise function.
+- Anchor Presets (×1): not an answer: UI layout feature, not a noise function.
+- Android (×1): not an answer: Operating system, not a noise function.
+- Android Studio (×1): not an answer: IDE, not a noise function.
+- Android Studio project layout (×1): not an answer: IDE topic, not a noise function.
+- Android devices support (×1): not an answer: Platform topic, not a noise function.
+- Android editor (×1): not an answer: Development tool, not a noise function.
+- Android in-app purchases (×1): not an answer: Monetisation feature, not a noise function.
+- Android in-app purchases Usage (×1): not an answer: Monetisation docs heading, not a noise function.
+- Android plugin (×1): not an answer: Engine plugin, not a noise function.
+- AndroidRuntime plugin (×1): not an answer: Engine plugin, not a noise function.
+- AnimatableBody2D (×1): not an answer: Physics node class, not a noise function.
+- AnimatableBody2D Description (×1): not an answer: Docs section heading, not a noise function.
+- AnimatableBody3D (×1): not an answer: Physics node class, not a noise function.
+- AnimatableBody3D Description (×1): not an answer: Docs section heading, not a noise function.
+- Animated Velocity (×1): not an answer: Not a noise function; it reads like a Godot animation or physics term.
+- AnimatedSprite2D (×1): not an answer: A Godot node for frame-based 2D sprite animation, not a noise function.
+- AnimatedSprite2D Description (×1): not an answer: Page text from Godot's AnimatedSprite2D docs, not a noise function.
+- AnimatedSprite3D (×1): not an answer: A Godot node for frame-based 3D sprite animation, not a noise function.
+- AnimatedSprite3D Description (×1): not an answer: Page text from Godot's AnimatedSprite3D docs, not a noise function.
+- AnimatedTexture (×1): not an answer: A Godot texture resource that cycles through frames, not a noise function.
+- AnimatedTexture Description (×1): not an answer: Page text from Godot's AnimatedTexture docs, not a noise function.
+- Animating the mobs (×1): not an answer: A game-development phrase, not a named noise function.
+- Animating thousands of fish with MultiMeshInstance3D (×1): not an answer: Tutorial-style text about rendering instances, not a noise function.
+- Animating thousands of objects (×1): not an answer: A generic phrase about animation performance, not a noise function.
+- Animating with TIME (×1): not an answer: Refers to a shader time variable used for animation, not a noise function.
+- Animation (×1): not an answer: A general term for motion over time, not a noise function.
+- Animation Description (×1): not an answer: Page text from Godot's Animation docs, not a noise function.
+- Animation Markers (×1): not an answer: An animation-editor feature, not a noise function.
+- Animation Playback Track (×1): not an answer: An animation track type in Godot, not a noise function.
+- Animation Track types (×1): not an answer: Page text about animation track categories, not a noise function.
+- Animation Track types Property Track (×1): not an answer: Page text about an animation track type, not a noise function.
+- Animation and skinning (×1): not an answer: Describes character animation and mesh deformation, not a noise function.
+- Animation loop (×1): not an answer: A general animation concept, not a noise function.
+- Animation options (×1): not an answer: Page text about animation settings, not a noise function.
+- Animation tips (×1): not an answer: Page text with animation advice, not a noise function.
+- Animation tips Setting keyframes and excluding properties (×1): not an answer: Page text about keyframe editing, not a noise function.
+- AnimationLibrary (×1): not an answer: A Godot resource that groups animations, not a noise function.
+- AnimationLibrary Description (×1): not an answer: Page text from Godot's AnimationLibrary docs, not a noise function.
+- AnimationMixer (×1): not an answer: A Godot base class for blending animations, not a noise function.
+- AnimationMixer Description (×1): not an answer: This is a Godot animation API class description, not a procedural noise function.
+- AnimationNode (×1): not an answer: AnimationNode is a Godot animation base class, not a noise function.
+- AnimationNode Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeAdd2 (×1): not an answer: AnimationNodeAdd2 is a Godot animation blending node, not a noise function.
+- AnimationNodeAdd2 Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeAdd3 (×1): not an answer: AnimationNodeAdd3 is a Godot animation blending node, not a noise function.
+- AnimationNodeAdd3 Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeAnimation (×1): not an answer: AnimationNodeAnimation is a Godot animation playback node, not a noise function.
+- AnimationNodeAnimation Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeBlend2 (×1): not an answer: AnimationNodeBlend2 is a Godot animation blending node, not a noise function.
+- AnimationNodeBlend2 Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeBlend3 (×1): not an answer: AnimationNodeBlend3 is a Godot animation blending node, not a noise function.
+- AnimationNodeBlend3 Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeBlendSpace1D (×1): not an answer: AnimationNodeBlendSpace1D is a Godot animation blending node, not a noise function.
+- AnimationNodeBlendSpace1D Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeBlendSpace2D (×1): not an answer: AnimationNodeBlendSpace2D is a Godot animation blending node, not a noise function.
+- AnimationNodeBlendSpace2D Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeBlendTree (×1): not an answer: AnimationNodeBlendTree is a Godot animation graph node, not a noise function.
+- AnimationNodeBlendTree Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeExtension (×1): not an answer: AnimationNodeExtension is a Godot animation API class, not a noise function.
+- AnimationNodeExtension Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeOneShot (×1): not an answer: AnimationNodeOneShot is a Godot animation playback node, not a noise function.
+- AnimationNodeOneShot Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeOutput (×1): not an answer: AnimationNodeOutput is a Godot animation graph node, not a noise function.
+- AnimationNodeOutput Description (×1): not an answer: This is documentation text for a Godot animation class, not a noise function.
+- AnimationNodeStateMachine (×1): not an answer: A Godot animation-graph class, not a noise function.
+- AnimationNodeStateMachine Description (×1): not an answer: Page text for a Godot animation class, not a noise function.
+- AnimationNodeStateMachinePlayback (×1): not an answer: A Godot animation playback class, not a noise function.
+- AnimationNodeStateMachinePlayback Description (×1): not an answer: Page text for a Godot animation class, not a noise function.
+- AnimationNodeStateMachineTransition (×1): not an answer: A Godot animation transition class, not a noise function.
+- AnimationNodeStateMachineTransition Description (×1): not an answer: Page text for a Godot animation class, not a noise function.
+- AnimationNodeSub2 (×1): not an answer: A Godot animation blend node, not a noise function.
+- AnimationNodeSub2 Description (×1): not an answer: Page text for a Godot animation node, not a noise function.
+- AnimationNodeSync (×1): not an answer: A Godot animation node, not a noise function.
+- AnimationNodeSync Description (×1): not an answer: Page text for a Godot animation node, not a noise function.
+- AnimationNodeTimeScale (×1): not an answer: A Godot animation time node, not a noise function.
+- AnimationNodeTimeScale Description (×1): not an answer: Page text for a Godot animation node, not a noise function.
+- AnimationNodeTimeSeek (×1): not an answer: A Godot animation seek node, not a noise function.
+- AnimationNodeTimeSeek Description (×1): not an answer: Page text for a Godot animation node, not a noise function.
+- AnimationNodeTransition (×1): not an answer: A Godot animation node, not a noise function.
+- AnimationNodeTransition Description (×1): not an answer: Page text for a Godot animation node, not a noise function.
+- AnimationPlayer (×1): not an answer: A Godot node for playing animations, not a noise function.
+- AnimationPlayer Description (×1): not an answer: Page text for a Godot node, not a noise function.
+- AnimationRootNode (×1): not an answer: A base Godot animation-graph class, not a noise function.
+- AnimationRootNode Description (×1): not an answer: Page text for a Godot animation class, not a noise function.
+- AnimationTree (×1): not an answer: A Godot node for animation blending, not a noise function.
+- AnimationTree Description (×1): not an answer: Page text for a Godot node, not a noise function.
+- AnimationTree and AnimationPlayer (×1): not an answer: A phrase naming two Godot animation nodes, not a noise function.
+- Anisotropy (×1): not an answer: A rendering property (direction-dependent filtering or reflectance), not a noise function.
+- Annotations (×1): not an answer: A metadata mechanism in programming, not a noise function.
+- Anonymous types (×1): not an answer: Anonymous types are a programming-language feature, not a noise function.
+- Antialiased drawing (×1): not an answer: Antialiased drawing is a rendering technique, not a noise function.
+- Antialiasing (×1): not an answer: Antialiasing is an edge-smoothing technique, not a noise function.
+- Antialiasing property in Line2D and custom drawing (×1): not an answer: This is a Godot drawing property description, not a noise function.
+- App Sandbox Entitlement (×1): not an answer: This is a macOS security entitlement, not a noise function.
+- App is not signed (×1): not an answer: This is a code-signing status phrase, not a noise function.
+- App is signed (×1): not an answer: This is a code-signing status phrase, not a noise function.
+- Appendix (×1): not an answer: An appendix is a document section, not a noise function.
+- Applications (×1): not an answer: This is a generic term, not a noise function.
+- Applying formatting automatically (×1): not an answer: This describes an editor action, not a noise function.
+- Applying object-oriented principles in Godot (×1): not an answer: This is a Godot design topic, not a noise function.
+- Applying the projection matrix (×1): not an answer: This is a graphics transform operation, not a noise function.
+- Applying the texture (×1): not an answer: This is a texturing operation, not a noise function.
+- Applying transforms onto transforms (×1): not an answer: This is a generic transform operation, not a noise function.
+- Approach (×1): not an answer: This is a generic word, not a noise function.
+- Architecture (×1): not an answer: This is a generic word, not a noise function.
+- Area influence (×1): not an answer: This is a Godot area-node property, not a noise function.
+- Area influence Point gravity (×1): not an answer: This is a Godot physics area setting, not a noise function.
+- Area light (×1): not an answer: An area light is a lighting type, not a noise function.
+- Area properties (×1): not an answer: This is a generic property list, not a noise function.
+- Area2D (×1): not an answer: Area2D is a Godot physics node, not a noise function.
+- Area2D Description (×1): not an answer: This is a Godot documentation section, not a noise function.
+- Area3D (×1): not an answer: Area3D is a Godot physics node, not a noise function.
+- Area3D Description (×1): not an answer: This is a Godot documentation section, not a noise function.
+- Area3D and SoftBody3D (×1): not an answer: These are Godot physics nodes, not a noise function.
+- AreaLight3D (×1): not an answer: A Godot 3D light node, not a noise function.
+- AreaLight3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Ares Lagae (×1): not an answer: A researcher's name, not a noise function.
+- Array (×1): not an answer: A generic data structure, not a noise function.
+- Array Description (×1): not an answer: Documentation page text, not a noise function.
+- Array vs. Dictionary vs. Object (×1): not an answer: A comparison of data types, not a noise function.
+- ArrayMesh (×1): not an answer: A Godot mesh resource, not a noise function.
+- ArrayMesh Description (×1): not an answer: Documentation page text, not a noise function.
+- ArrayMesh resource compatibility breakage (×1): not an answer: A changelog-style topic, not a noise function.
+- ArrayOccluder3D (×1): not an answer: A Godot occlusion resource, not a noise function.
+- ArrayOccluder3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Arrays (×1): not an answer: A generic data structure, not a noise function.
+- AspectRatioContainer (×1): not an answer: A Godot UI container, not a noise function.
+- AspectRatioContainer Description (×1): not an answer: Documentation page text, not a noise function.
+- Assert keyword (×1): not an answer: A programming language construct, not a noise function.
+- Assertions (×1): not an answer: A programming concept, not a noise function.
+- Asset Library (×1): not an answer: A Godot asset repository, not a noise function.
+- Asset Library About the Asset Library Types of assets (×1): not an answer: Documentation page text, not a noise function.
+- Asset Store (×1): not an answer: A marketplace for game assets, not a noise function.
+- Asset Store About the Asset Store Overview (×1): not an answer: Documentation page text, not a noise function.
+- Asset submission questions (×1): not an answer: A documentation topic, not a noise function.
+- Asset submission questions Can I charge money for my assets? (×1): not an answer: Documentation page text, not a noise function.
+- Assets pipeline (×1): not an answer: A game asset workflow, not a noise function.
+- Assets pipeline Import process Importing assets in Godot (×1): not an answer: Documentation page text, not a noise function.
+- Assigning custom metadata to the TileSet's tiles (×1): not an answer: Documentation page text, not a noise function.
+- Assigning properties to multiple tiles at once (×1): not an answer: This is a phrase about tilemap editing, not a noise function.
+- AtlasTexture (×1): not an answer: This is a Godot texture class, not a noise function.
+- AtlasTexture Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- Audience (×1): not an answer: This is a generic word, not a noise function.
+- Audio (×1): not an answer: This is a general term, not a noise function.
+- Audio Audio buses Introduction (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Audio Playback Track (×1): not an answer: This is an audio playback concept, not a noise function.
+- Audio buses (×1): not an answer: This is an audio mixing concept, not a noise function.
+- Audio effects (×1): not an answer: This is an audio processing concept, not a noise function.
+- Audio effects Amplify (×1): not an answer: This is an audio effect, not a noise function.
+- Audio playback (×1): not an answer: This is an audio concept, not a noise function.
+- Audio streams (×1): not an answer: This is an audio data concept, not a noise function.
+- Audio streams Introduction (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Audio/video files (×1): not an answer: This is a file format category, not a noise function.
+- AudioBusLayout (×1): not an answer: This is a Godot audio class, not a noise function.
+- AudioBusLayout Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- AudioEffect (×1): not an answer: This is a Godot audio class, not a noise function.
+- AudioEffect Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- AudioEffectAmplify (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectAmplify Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- AudioEffectBandLimitFilter (×1): not an answer: This is a Godot audio filter class, not a noise function.
+- AudioEffectBandLimitFilter Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- AudioEffectBandPassFilter (×1): not an answer: This is a Godot audio filter class, not a noise function.
+- AudioEffectBandPassFilter Description (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- AudioEffectCapture (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectCapture Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectChorus (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectChorus Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectCompressor (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectCompressor Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectDelay (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectDelay Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectDistortion (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectDistortion Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectEQ (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectEQ Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectEQ10 (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectEQ10 Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectEQ21 (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectEQ21 Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectEQ6 (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectEQ6 Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectFilter (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectFilter Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectHardLimiter (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectHardLimiter Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectHighPassFilter (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectHighPassFilter Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectHighShelfFilter (×1): not an answer: This is a Godot audio effect class, not a noise function.
+- AudioEffectHighShelfFilter Description (×1): not an answer: This is a Godot audio effect class description, not a noise function.
+- AudioEffectInstance (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectInstance Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectLimiter (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectLimiter Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectLowPassFilter (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectLowPassFilter Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectLowShelfFilter (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectLowShelfFilter Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectNotchFilter (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectNotchFilter Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectPanner (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectPanner Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectPhaser (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectPhaser Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectPitchShift (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectPitchShift Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectRecord (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectRecord Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectReverb (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectReverb Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectSpectrumAnalyzer (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectSpectrumAnalyzer Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectSpectrumAnalyzerInstance (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectSpectrumAnalyzerInstance Description (×1): not an answer: Documentation page heading, not a noise function.
+- AudioEffectStereoEnhance (×1): not an answer: Godot audio effect class, not a noise function.
+- AudioEffectStereoEnhance Description (×1): not an answer: This is documentation text from Godot's audio effect class, not a noise function.
+- AudioListener2D (×1): not an answer: This is a Godot node class for 2D audio listening, not a noise function.
+- AudioListener2D Description (×1): not an answer: This is documentation text from Godot's AudioListener2D class, not a noise function.
+- AudioListener3D (×1): not an answer: This is a Godot node class for 3D audio listening, not a noise function.
+- AudioListener3D Description (×1): not an answer: This is documentation text from Godot's AudioListener3D class, not a noise function.
+- AudioSample (×1): not an answer: This is a Godot audio resource class for stored samples, not a noise function.
+- AudioSample Description (×1): not an answer: This is documentation text from Godot's AudioSample class, not a noise function.
+- AudioSamplePlayback (×1): not an answer: This is a Godot class for playback state of an audio sample, not a noise function.
+- AudioSamplePlayback Description (×1): not an answer: This is documentation text from Godot's AudioSamplePlayback class, not a noise function.
+- AudioServer (×1): not an answer: This is Godot's global audio bus manager, not a noise function.
+- AudioServer Description (×1): not an answer: This is documentation text from Godot's AudioServer class, not a noise function.
+- AudioStream (×1): not an answer: This is Godot's base audio resource class, not a noise function.
+- AudioStream Description (×1): not an answer: This is documentation text from Godot's AudioStream class, not a noise function.
+- AudioStreamGenerator (×1): not an answer: This is a Godot class for feeding audio buffers from code, not a noise function.
+- AudioStreamGenerator Description (×1): not an answer: This is documentation text from Godot's AudioStreamGenerator class, not a noise function.
+- AudioStreamGeneratorPlayback (×1): not an answer: This is Godot's playback class for AudioStreamGenerator, not a noise function.
+- AudioStreamGeneratorPlayback Description (×1): not an answer: This is documentation text from Godot's AudioStreamGeneratorPlayback class, not a noise function.
+- AudioStreamInteractive (×1): not an answer: This is a Godot class for interactive music streams, not a noise function.
+- AudioStreamInteractive Description (×1): not an answer: This is documentation text from Godot's AudioStreamInteractive class, not a noise function.
+- AudioStreamMP3 (×1): not an answer: This is a Godot class for MP3 audio streams, not a noise function.
+- AudioStreamMP3 Description (×1): not an answer: This is documentation text from Godot's AudioStreamMP3 class, not a noise function.
+- AudioStreamMicrophone (×1): not an answer: This is a Godot class for microphone input streams, not a noise function.
+- AudioStreamMicrophone Description (×1): not an answer: This is documentation text from Godot's AudioStreamMicrophone class, not a noise function.
+- AudioStreamOggVorbis (×1): not an answer: This is a Godot class for Ogg Vorbis audio streams, not a noise function.
+- AudioStreamOggVorbis Description (×1): not an answer: This is documentation text from Godot's AudioStreamOggVorbis class, not a noise function.
+- AudioStreamPlayback (×1): not an answer: Godot audio playback class, not a noise function.
+- AudioStreamPlayback Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackInteractive (×1): not an answer: Godot audio playback class, not a noise function.
+- AudioStreamPlaybackInteractive Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackOggVorbis (×1): not an answer: Godot Ogg Vorbis audio playback class, not a noise function.
+- AudioStreamPlaybackOggVorbis Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackPlaylist (×1): not an answer: Godot audio playlist playback class, not a noise function.
+- AudioStreamPlaybackPlaylist Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackPolyphonic (×1): not an answer: Godot polyphonic audio playback class, not a noise function.
+- AudioStreamPlaybackPolyphonic Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackResampled (×1): not an answer: Godot resampled audio playback class, not a noise function.
+- AudioStreamPlaybackResampled Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlaybackSynchronized (×1): not an answer: Godot synchronized audio playback class, not a noise function.
+- AudioStreamPlaybackSynchronized Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlayer (×1): not an answer: Godot audio node class, not a noise function.
+- AudioStreamPlayer Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlayer2D (×1): not an answer: Godot 2D audio node class, not a noise function.
+- AudioStreamPlayer2D Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlayer3D (×1): not an answer: Godot 3D audio node class, not a noise function.
+- AudioStreamPlayer3D Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPlayer3D Reverb buses (×1): not an answer: Godot documentation section heading for an audio class, not a noise function.
+- AudioStreamPlaylist (×1): not an answer: Godot audio resource class, not a noise function.
+- AudioStreamPlaylist Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamPolyphonic (×1): not an answer: Godot polyphonic audio stream class, not a noise function.
+- AudioStreamPolyphonic Description (×1): not an answer: Documentation text for a Godot audio class, not a noise function.
+- AudioStreamRandomizer (×1): not an answer: Godot audio resource that picks streams at random, not a noise function.
+- AudioStreamRandomizer Description (×1): not an answer: Documentation page for the Godot audio randomizer class, not a noise function.
+- AudioStreamSynchronized (×1): not an answer: Godot audio resource for playing synchronized streams, not a noise function.
+- AudioStreamSynchronized Description (×1): not an answer: Documentation page for the Godot synchronized audio class, not a noise function.
+- AudioStreamWAV (×1): not an answer: Godot audio resource for WAV data, not a noise function.
+- AudioStreamWAV Description (×1): not an answer: Documentation page for the Godot WAV audio class, not a noise function.
+- AuréHAL (×1): not an answer: Refers to the HAL French open-archive platform, not a noise function.
+- Auteur (×1): not an answer: French word meaning author, not a noise function.
+- Authentication (×1): not an answer: Generic security concept, not a noise function.
+- Autoload (×1): not an answer: Godot feature for globally loaded singleton scripts, not a noise function.
+- Autoloads versus regular nodes (×1): not an answer: Godot documentation section on scene design, not a noise function.
+- Autoloads versus regular nodes The cutting audio issue (×1): not an answer: Godot documentation section heading, not a noise function.
+- Automatic bus disabling (×1): not an answer: Godot audio bus feature, not a noise function.
+- Automatic generation using the editor (×1): not an answer: Documentation heading about editor tooling, not a noise function.
+- Automatic mesh LOD (×1): not an answer: Level-of-detail mesh technique for rendering, not a noise function.
+- Automatic reimport (×1): not an answer: Godot asset import behaviour, not a noise function.
+- Automatically reloading your changes (×1): not an answer: Documentation heading about hot reloading, not a noise function.
+- Automatically renamed nodes and resources (×1): not an answer: Documentation heading about Godot node naming, not a noise function.
+- Automatically setting a language (×1): not an answer: Documentation heading about locale selection, not a noise function.
+- Autoplay on load (×1): not an answer: Audio or video playback setting, not a noise function.
+- Autorisation HAL (×1): not an answer: Refers to HAL French archive authorization, not a noise function.
+- Available 3D formats (×1): not an answer: Documentation heading about 3D import formats, not a noise function.
+- Available scripting languages (×1): not an answer: Documentation heading about Godot scripting options, not a noise function.
+- AwaitTweener (×1): not an answer: Godot tween-related helper for awaiting animations, not a noise function.
+- AwaitTweener Description (×1): not an answer: Documentation page for the tween helper, not a noise function.
+- Away from the origin (×1): not an answer: A Godot docs section on floating-point precision far from the origin, not a noise function.
+- Axis order (×1): not an answer: A coordinate-convention topic, not a noise function.
+- BBCode and class reference (×1): not an answer: A Godot documentation page title, not a noise function.
+- BBCode in RichTextLabel (×1): not an answer: A text-markup feature of a UI control, not a noise function.
+- BPM (×1): not an answer: A tempo unit, not a noise function.
+- Back Lighting (×1): not an answer: A lighting technique, not a noise function.
+- Back and forth (×1): not an answer: A generic motion phrase, not a noise function.
+- Back-buffer logic (×1): not an answer: A rendering concept, not a noise function.
+- BackBufferCopy (×1): not an answer: A Godot node for copying the screen buffer, not a noise function.
+- BackBufferCopy Description (×1): not an answer: A documentation section for a rendering node, not a noise function.
+- Backend access (×1): not an answer: A generic software-architecture phrase, not a noise function.
+- Background (×1): not an answer: A generic term, not a noise function.
+- Background loading (×1): not an answer: A resource-loading technique, not a noise function.
+- Background processing (×1): not an answer: A generic computing concept, not a noise function.
+- Badges (×1): not an answer: A UI or achievement concept, not a noise function.
+- Bake lighting (×1): not an answer: A rendering process, not a noise function.
+- Baking a navigation mesh with a NavigationRegion (×1): not an answer: A Godot pathfinding procedure, not a noise function.
+- Baking a navigation mesh with the NavigationServer (×1): not an answer: A Godot pathfinding procedure, not a noise function.
+- Baking navigation mesh chunks for large worlds (×1): not an answer: A navigation-mesh workflow, not a noise function.
+- Balancing performance and quality (×1): not an answer: A generic tradeoff, not a noise function.
+- Balancing quality and file size (×1): not an answer: A generic tradeoff, not a noise function.
+- BandLimitFilter (×1): **to the Inbox** (judge unsure) as BandLimitFilter (heisenbug): I don't recognise this as a named noise function, though it sounds like a signal filter, so it needs review.
+- BandPassFilter (×1): not an answer: A signal-processing filter, not a noise function.
+- Bar Beats (×1): not an answer: A musical timing notation, not a noise function.
+- Base size (×1): not an answer: A generic measurement term, not a noise function.
+- BaseButton (×1): not an answer: A Godot UI button class, not a noise function.
+- BaseButton Description (×1): not an answer: A documentation heading, not a noise function.
+- BaseMaterial 3D settings (×1): not an answer: A documentation heading about material settings, not a noise function.
+- BaseMaterial3D (×1): not an answer: A Godot 3D material class, not a noise function.
+- BaseMaterial3D Description (×1): not an answer: A documentation heading, not a noise function.
+- Basic Tutorial (×1): not an answer: A generic tutorial title, not a noise function.
+- Basic Usage (×1): not an answer: A generic documentation heading, not a noise function.
+- Basic XR Locomotion (×1): not an answer: A Godot XR documentation topic, not a noise function.
+- Basic XR Locomotion Adding our player body (×1): not an answer: A documentation section title, not a noise function.
+- Basic hands (×1): not an answer: A generic XR documentation heading, not a noise function.
+- Basic rectangle blitting (×1): not an answer: A graphics operation heading, not a noise function.
+- Basic setup (×1): not an answer: A generic setup heading, not a noise function.
+- Basic usage (×1): not an answer: A generic documentation heading, not a noise function.
+- Basic use (×1): not an answer: A generic phrase, not a noise function.
+- Basics of themes (×1): not an answer: A documentation heading about UI themes, not a noise function.
+- Basis (×1): not an answer: A generic word, not a noise function.
+- Basis Description (×1): not an answer: A documentation heading, not a noise function.
+- Basis of the transformation matrix (×1): not an answer: A linear algebra concept, not a noise function.
+- Batching and instancing (×1): not an answer: A rendering optimisation topic, not a noise function.
+- Baumgarte stabilization (×1): not an answer: A physics constraint-stabilisation technique, not a noise function.
+- Beat Count (×1): not an answer: A music or rhythm term, not a noise function.
+- Becoming active" by entering the Scene Tree (×1): not an answer: A documentation sentence fragment, not a noise function.
+- Before you start (×1): not an answer: A generic documentation heading, not a noise function.
+- Behavior changes (×1): not an answer: A generic release-notes heading, not a noise function.
+- Behavior changes Android (×1): not an answer: A release-notes heading, not a noise function.
+- Behavior changes Core (×1): not an answer: A documentation section heading, not a noise function.
+- Behavior changes Rendering (×1): not an answer: A documentation section heading, not a noise function.
+- Behavior changes TileMapLayer (×1): not an answer: A documentation section heading about a Godot node, not a noise function.
+- Behind the scenes (×1): not an answer: A generic phrase, not a noise function.
+- Benchmarking startup/shutdown times (×1): not an answer: A documentation page title about performance measurement, not a noise function.
+- Bent normal map (×1): not an answer: A rendering texture type, not a noise function.
+- Best practices (×1): not an answer: A generic documentation heading, not a noise function.
+- Best practices Introduction (×1): not an answer: A documentation page heading, not a noise function.
+- Best practices Use appropriate quality settings (×1): not an answer: A documentation tip heading, not a noise function.
+- Better" randomness using shuffle bags (×1): not an answer: A tutorial title about shuffle bags, which is a randomisation technique rather than a noise function.
+- Beyond controls (×1): not an answer: A generic phrase, not a noise function.
+- Bezier Curve Track (×1): not an answer: A track or curve construct, not a noise function.
+- Beziers (×1): not an answer: Parametric curves, not a noise function.
+- BibTeX (×1): not an answer: A bibliography format, not a noise function.
+- Bidirectional text and UI mirroring (×1): not an answer: A documentation topic about text layout, not a noise function.
+- Billboard (×1): not an answer: A rendering technique, not a noise function.
+- Binary serialization (×1): not an answer: A data-storage concept, not a noise function.
+- Binary serialization API (×1): not an answer: A data-storage API, not a noise function.
+- Binary serialization API Introduction (×1): not an answer: A documentation page heading, not a noise function.
+- Bind methods (×1): not an answer: A scripting-binding concept, not a noise function.
+- Binding Modifiers (×1): not an answer: A documentation heading about bindings, not a noise function.
+- Binding properties using _set / _get / _get_property_list (×1): not an answer: A Godot documentation heading about property accessors, not a noise function.
+- Binding to external libraries (×1): not an answer: A documentation topic about interop, not a noise function.
+- Binding to external libraries Modules (×1): not an answer: A documentation heading about interop modules, not a noise function.
+- Binding virtual methods (×1): not an answer: A documentation topic about method binding, not a noise function.
+- BitMap (×1): not an answer: A bitmap is a pixel-grid data structure, not a noise function.
+- BitMap Description (×1): not an answer: A documentation page for a bitmap class, not a noise function.
+- Bitmap fonts (×1): not an answer: A font rendering format, not a noise function.
+- Bitwise functions (×1): not an answer: Bit-level operations, not a noise function.
+- Blank lines (×1): not an answer: Whitespace in text, not a noise function.
+- Blend Shape Track (×1): not an answer: An animation track type for morph targets, not a noise function.
+- Blend modes and texture blit shaders (×1): not an answer: Graphics compositing and shader techniques, not a noise function.
+- Blend tree (×1): not an answer: An animation mixing structure, not a noise function.
+- Blend tree Blend2 / Blend3 (×1): not an answer: Animation blend nodes, not a noise function.
+- Blend2 / Blend3 (×1): not an answer: Animation blend nodes, not a noise function.
+- BlendSpace2D and BlendSpace1D (×1): not an answer: Animation blend space types, not a noise function.
+- BlendSpace2D and BlendSpace1D Sync mode (×1): not an answer: A sync setting for animation blend spaces, not a noise function.
+- Blender ESCN exporter (×1): not an answer: A 3D asset export tool, not a noise function.
+- Blit built-ins (×1): not an answer: GPU blit operations, not a noise function.
+- BlitMaterial (×1): not an answer: A material for blitting textures, not a noise function.
+- BlitMaterial Description (×1): not an answer: A documentation page for a blit material, not a noise function.
+- Bone Map (×1): not an answer: A skeleton retargeting mapping, not a noise function.
+- Bone Renamer (×1): not an answer: A tool for renaming skeleton bones, not a noise function.
+- Bone2D (×1): not an answer: A 2D skeleton node, not a noise function.
+- Bone2D Description (×1): not an answer: A documentation page for a 2D bone node, not a noise function.
+- BoneAttachment3D (×1): not an answer: A node that attaches to a 3D skeleton bone, not a noise function.
+- BoneAttachment3D Description (×1): not an answer: A documentation page for a bone attachment node, not a noise function.
+- BoneConstraint3D (×1): not an answer: A skeleton constraint node, not a noise function.
+- BoneConstraint3D Description (×1): not an answer: A documentation page for a bone constraint node, not a noise function.
+- BoneMap (×1): not an answer: A skeleton retargeting resource, not a noise function.
+- BoneMap Description (×1): not an answer: Looks like a section heading from Godot's class docs, not a noise function.
+- BoneTwistDisperser3D (×1): not an answer: A Godot 3D skeleton node class, not a noise function.
+- BoneTwistDisperser3D Description (×1): not an answer: Docs section heading for a Godot skeleton node, not a noise function.
+- Boolean node (×1): not an answer: A generic node or logic-operator concept, not a noise function.
+- Bouncing/reflecting (×1): not an answer: Describes a physics or boundary behaviour, not a noise function.
+- BoxContainer (×1): not an answer: A Godot UI layout container class, not a noise function.
+- BoxContainer Description (×1): not an answer: Docs section heading for a Godot UI container, not a noise function.
+- BoxMesh (×1): not an answer: A Godot primitive mesh class, not a noise function.
+- BoxMesh Description (×1): not an answer: Docs section heading for a Godot mesh class, not a noise function.
+- BoxOccluder3D (×1): not an answer: A Godot occlusion-culling shape class, not a noise function.
+- BoxOccluder3D Description (×1): not an answer: Docs section heading for a Godot occluder class, not a noise function.
+- BoxShape3D (×1): not an answer: A Godot physics collision shape class, not a noise function.
+- BoxShape3D Description (×1): not an answer: Docs section heading for a Godot collision shape, not a noise function.
+- Breakdown of an asset (×1): not an answer: Reads as a documentation or asset-pipeline heading, not a noise function.
+- Breaking changes (×1): not an answer: Release-notes page text, not a noise function.
+- Brief Description (×1): not an answer: Generic docs section heading, not a noise function.
+- Browser support (×1): not an answer: Docs page text about platform support, not a noise function.
+- Build queue (×1): not an answer: A build-system concept, not a noise function.
+- Build system (×1): not an answer: A general build-tooling term, not a noise function.
+- Build system Main build system (×1): not an answer: Docs heading about build tooling, not a noise function.
+- Building & debugging the app module (×1): not an answer: Docs page title about building a module, not a noise function.
+- Building & debugging the editor module (×1): not an answer: Docs page title about building a module, not a noise function.
+- Building a v2 Android plugin (×1): not an answer: Docs page title about Android plugins, not a noise function.
+- Building export templates (×1): not an answer: Docs page title about engine export templates, not a noise function.
+- Building from source (×1): not an answer: Docs page title about compiling software, not a noise function.
+- Building the Godot editor (×1): not an answer: A build procedure for the Godot editor, not a noise function.
+- Building the editor (×1): not an answer: A build procedure, not a noise function.
+- Building the export templates (×1): not an answer: A build procedure for Godot export templates, not a noise function.
+- Building the managed libraries (×1): not an answer: A build procedure, not a noise function.
+- Builds (×1): not an answer: A generic term for build outputs, not a noise function.
+- Buildsystem (×1): not an answer: A generic term for build tooling, not a noise function.
+- Built-in defines (×1): not an answer: Preprocessor or engine definitions, not a noise function.
+- Built-in file logging (×1): not an answer: A logging feature, not a noise function.
+- Built-in functions (×1): not an answer: A generic category of language functions, not a specific noise function.
+- Built-in shader functions (×1): not an answer: A generic category of shader functions, not a specific noise function.
+- Built-in shader functions Trigonometric functions (×1): not an answer: Trigonometric shader functions such as sin and cos, not a noise function.
+- Built-in types (×1): not an answer: A generic category of data types, not a noise function.
+- Built-in variables (×1): not an answer: A generic category of variables, not a noise function.
+- Built-ins (×1): not an answer: A generic term for built-in features, not a noise function.
+- Bus rearrangement (×1): not an answer: An audio bus layout operation, not a noise function.
+- Button (×1): not an answer: A UI control, not a noise function.
+- Button Description (×1): not an answer: A documentation page about buttons, not a noise function.
+- ButtonGroup (×1): not an answer: A UI class for grouping buttons, not a noise function.
+- ButtonGroup Description (×1): not an answer: A documentation page about button groups, not a noise function.
+- C# (×1): not an answer: A programming language, not a noise function.
+- C# API differences to GDScript (×1): not an answer: A documentation topic about language APIs, not a noise function.
+- C# Variant (×1): not an answer: A Godot data type for C# interop, not a noise function.
+- C# basics (×1): not an answer: A programming topic, not a noise function.
+- C# collections (×1): not an answer: A programming topic about data structures, not a noise function.
+- C# diagnostics (×1): not an answer: A programming topic about compiler diagnostics, not a noise function.
+- C# exported properties (×1): not an answer: A Godot docs topic about C# property exports, not a noise function.
+- C# global classes (×1): not an answer: A C# language concept, not a noise function.
+- C# language features (×1): not an answer: A general C# topic, not a noise function.
+- C# language features Type conversion and casting (×1): not an answer: A C# docs section on type conversion, not a noise function.
+- C# platform support (×1): not an answer: A C# platform topic, not a noise function.
+- C# signals (×1): not an answer: Godot signals in C#, not a noise function.
+- C# style guide (×1): not an answer: A coding style document, not a noise function.
+- C# style guide Language specification (×1): not an answer: A C# style/spec document, not a noise function.
+- C#/.NET (×1): not an answer: A language and platform, not a noise function.
+- C#/.NET C# basics Introduction (×1): not an answer: A C# introduction page, not a noise function.
+- C++ (×1): not an answer: A programming language, not a noise function.
+- C++ via GDExtension (×1): not an answer: A Godot C++ integration topic, not a noise function.
+- CCDIK3D (×1): not an answer: A Godot inverse kinematics node, not a noise function.
+- CCDIK3D Description (×1): not an answer: Docs text for the CCDIK3D inverse kinematics node, not a noise function.
+- CCSD (×1): not an answer: An acronym for a space data standards body, not a noise function.
+- CIMS (×1): not an answer: An acronym for a manufacturing or information system, not a noise function.
+- CLion (×1): not an answer: JetBrains' C/C++ IDE, not a noise function.
+- CLion Importing the project (×1): not an answer: A CLion how-to topic, not a noise function.
+- CNRS (×1): not an answer: The French national research centre, not a noise function.
+- CPU (×1): not an answer: A processor, not a noise function.
+- CPU CPU optimization Measuring performance (×1): not an answer: A CPU performance docs topic, not a noise function.
+- CPU optimization (×1): not an answer: A performance topic, not a noise function.
+- CPU profilers (×1): not an answer: Performance tools, not a noise function.
+- CPUParticles2D (×1): not an answer: A Godot particle emitter node, not a noise function.
+- CPUParticles2D Description (×1): not an answer: Docs text for the CPUParticles2D node, not a noise function.
+- CPUParticles3D (×1): not an answer: It is a Godot particle-emitter node, not a noise function.
+- CPUParticles3D Description (×1): not an answer: It is page text for a Godot particle node, not a noise function.
+- CSG (×1): not an answer: Constructive solid geometry is a modelling technique, not a noise function.
+- CSGBox3D (×1): not an answer: It is a Godot CSG box primitive, not a noise function.
+- CSGBox3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGCombiner3D (×1): not an answer: It is a Godot CSG combiner node, not a noise function.
+- CSGCombiner3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGCylinder3D (×1): not an answer: It is a Godot CSG cylinder primitive, not a noise function.
+- CSGCylinder3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGMesh3D (×1): not an answer: It is a Godot CSG mesh node, not a noise function.
+- CSGMesh3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGPolygon3D (×1): not an answer: It is a Godot CSG polygon node, not a noise function.
+- CSGPolygon3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGPrimitive3D (×1): not an answer: It is a Godot CSG base class, not a noise function.
+- CSGPrimitive3D Description (×1): not an answer: It is page text for a Godot CSG class, not a noise function.
+- CSGShape3D (×1): not an answer: It is a Godot CSG base class, not a noise function.
+- CSGShape3D Description (×1): not an answer: It is page text for a Godot CSG class, not a noise function.
+- CSGSphere3D (×1): not an answer: It is a Godot CSG sphere primitive, not a noise function.
+- CSGSphere3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSGTorus3D (×1): not an answer: It is a Godot CSG torus primitive, not a noise function.
+- CSGTorus3D Description (×1): not an answer: It is page text for a Godot CSG node, not a noise function.
+- CSV importer (×1): not an answer: It is a data-import tool or format handler, not a noise function.
+- CSharpScript (×1): not an answer: It is a Godot C# scripting resource, not a noise function.
+- CSharpScript Description (×1): not an answer: It is page text for a Godot scripting class, not a noise function.
+- Caches (×1): not an answer: It is a general storage concept, not a noise function.
+- Calculating normals (×1): not an answer: A generic mesh-shading task, not a named noise function.
+- Call Method Track (×1): not an answer: A Godot animation track type, not a noise function.
+- Call reset_physics_interpolation (×1): not an answer: A Godot method call, not a noise function.
+- Callable (×1): not an answer: A Godot class for wrapping functions, not a noise function.
+- Callable Description (×1): not an answer: Documentation page text, not a noise function.
+- CallbackTweener (×1): not an answer: A Godot animation helper class, not a noise function.
+- CallbackTweener Description (×1): not an answer: Documentation page text, not a noise function.
+- Callbacks (×1): not an answer: A general programming concept, not a noise function.
+- Calling methods (×1): not an answer: A general programming concept, not a noise function.
+- Camera attribute options (×1): not an answer: A set of camera settings, not a noise function.
+- Camera attributes (×1): not an answer: A set of camera settings, not a noise function.
+- Camera2D (×1): not an answer: A Godot 2D camera node, not a noise function.
+- Camera2D Description (×1): not an answer: Documentation page text, not a noise function.
+- Camera3D (×1): not an answer: A Godot 3D camera node, not a noise function.
+- Camera3D Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraAttributes (×1): not an answer: A Godot camera settings resource, not a noise function.
+- CameraAttributes Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraAttributesPhysical (×1): not an answer: A Godot camera settings resource, not a noise function.
+- CameraAttributesPhysical Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraAttributesPractical (×1): not an answer: A Godot camera settings resource, not a noise function.
+- CameraAttributesPractical Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraFeed (×1): not an answer: A Godot class for camera input feeds, not a noise function.
+- CameraFeed Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraServer (×1): not an answer: A Godot server for camera access, not a noise function.
+- CameraServer Description (×1): not an answer: Documentation page text, not a noise function.
+- CameraTexture (×1): not an answer: A Godot resource for camera feeds, not a noise function.
+- CameraTexture Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- Cameras (×1): not an answer: A generic word with no matching noise function.
+- Can I charge money for my assets? (×1): not an answer: A Godot asset library FAQ question, which is page text.
+- Can I submit an addon that only works in Godot 3? (×1): not an answer: A Godot asset library FAQ question, which is page text.
+- Can I upload AI generated assets or code? (×1): not an answer: A Godot asset library FAQ question, which is page text.
+- Can I use my favorite library? (×1): not an answer: A Godot asset library FAQ question, which is page text.
+- Can paid assets be uploaded to the asset library? (×1): not an answer: A Godot asset library FAQ question, which is page text.
+- Canvas layers (×1): not an answer: A Godot rendering concept, not a noise function.
+- Canvas layers Viewport and Canvas items (×1): not an answer: A Godot documentation heading, not a noise function.
+- Canvas transform (×1): not an answer: A Godot rendering concept, not a noise function.
+- CanvasGroup (×1): not an answer: A Godot node type, not a noise function.
+- CanvasGroup Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- CanvasItem (×1): not an answer: A Godot base class, not a noise function.
+- CanvasItem Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- CanvasItem shaders (×1): not an answer: A Godot shader documentation topic, not a noise function.
+- CanvasItem shaders Render modes (×1): not an answer: A Godot shader documentation heading, not a noise function.
+- CanvasItemMaterial (×1): not an answer: A Godot material resource, not a noise function.
+- CanvasItemMaterial Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- CanvasLayer (×1): not an answer: A Godot node type, not a noise function.
+- CanvasLayer Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- CanvasLayers (×1): not an answer: A plural of a Godot node type, not a noise function.
+- CanvasModulate (×1): not an answer: A Godot node for tinting canvas rendering, not a noise function.
+- CanvasModulate Description (×1): not an answer: A Godot documentation heading, not a noise function.
+- CanvasTexture (×1): not an answer: A Godot texture resource, not a noise function.
+- CanvasTexture Description (×1): not an answer: This is a Godot documentation section heading for a texture class, not a noise function.
+- CapsuleMesh (×1): not an answer: CapsuleMesh is a Godot primitive mesh class, not a noise function.
+- CapsuleMesh Description (×1): not an answer: This is a Godot documentation heading for a mesh class, not a noise function.
+- CapsuleShape2D (×1): not an answer: CapsuleShape2D is a Godot physics collision shape, not a noise function.
+- CapsuleShape2D Description (×1): not an answer: This is a Godot documentation heading for a collision shape, not a noise function.
+- CapsuleShape3D (×1): not an answer: CapsuleShape3D is a Godot physics collision shape, not a noise function.
+- CapsuleShape3D Description (×1): not an answer: This is a Godot documentation heading for a collision shape, not a noise function.
+- Capture (×1): not an answer: A generic word for recording or seizing something, not a noise function.
+- Capturing actions (×1): not an answer: A generic phrase about capturing, not a noise function.
+- Case sensitivity (×1): not an answer: A general programming concept, not a noise function.
+- Cases where you can't specify types (×1): not an answer: This is page text from documentation, not a noise function.
+- Caveats and Other Information (×1): not an answer: This is documentation section text, not a noise function.
+- Caveats of upgrading (×1): not an answer: This is documentation section text, not a noise function.
+- CellularDistanceFunction (×1): not an answer: This is a Godot FastNoiseLite setting enum for cellular noise, not a noise function itself.
+- CellularDistanceFunction get_cellular_distance_function (×1): not an answer: This is a getter method reference for a noise setting, not a noise function.
+- CellularReturnType (×1): not an answer: This is a Godot FastNoiseLite setting enum for cellular output, not a noise function itself.
+- CellularReturnType get_cellular_return_type (×1): not an answer: This is a getter method reference for a noise setting, not a noise function.
+- CenterContainer (×1): not an answer: CenterContainer is a Godot UI layout container, not a noise function.
+- CenterContainer Description (×1): not an answer: This is a Godot documentation heading for a UI container, not a noise function.
+- Centering a control (×1): not an answer: This is a UI how-to phrase, not a noise function.
+- CentraleSupélec (×1): not an answer: This is a French engineering school, not a noise function.
+- Centre Inria d'Université Côte d'Azur (×1): not an answer: This is a research centre name, not a noise function.
+- Centre Inria de l'Université de Lorraine (×1): not an answer: This is a research centre name, not a noise function.
+- ChainIK3D (×1): not an answer: ChainIK3D is a Godot inverse-kinematics node, not a noise function.
+- ChainIK3D Description (×1): not an answer: This is a Godot documentation heading for an IK node, not a noise function.
+- Champ de recherche par défaut (×1): not an answer: French UI text meaning 'default search field', not a noise function.
+- Change scenes manually (×1): not an answer: Documentation page title about scene switching, not a noise function.
+- Changed defaults (×1): not an answer: Generic documentation heading, not a noise function.
+- Changed defaults 3D (×1): not an answer: Documentation heading about 3D defaults, not a noise function.
+- Changed defaults Animation (×1): not an answer: Documentation heading about animation defaults, not a noise function.
+- Changing a node's properties (×1): not an answer: Editor task description, not a noise function.
+- Changing current scene (×1): not an answer: Editor task description, not a noise function.
+- Changing default import parameters (×1): not an answer: Asset import task description, not a noise function.
+- Changing import parameters (×1): not an answer: Asset import task description, not a noise function.
+- Changing import resource type (×1): not an answer: Asset import task description, not a noise function.
+- Changing import type (×1): not an answer: Asset import task description, not a noise function.
+- Changing project settings (×1): not an answer: Editor task description, not a noise function.
+- Changing the display server setting (×1): not an answer: Configuration task description, not a noise function.
+- Changing the executable icon (×1): not an answer: Task description about OS icons, not a noise function.
+- Changing the file icon (×1): not an answer: Task description about OS icons, not a noise function.
+- Changing the taskbar icon (×1): not an answer: Task description about OS icons, not a noise function.
+- Channels (×1): not an answer: Generic term for communication or audio channels, not a noise function.
+- CharFXTransform (×1): not an answer: Godot text effect class for per-character transforms, not a noise function.
+- CharFXTransform Description (×1): not an answer: Documentation section for the CharFXTransform text effect, not a noise function.
+- Character animation (×1): not an answer: General animation topic, not a noise function.
+- Character animation Using the animation editor (×1): not an answer: Tutorial heading about the animation editor, not a noise function.
+- Character body centric solution (×1): not an answer: Physics or movement design phrase, not a noise function.
+- Character collision response (×1): not an answer: Physics documentation phrase, not a noise function.
+- CharacterBody2D (×1): not an answer: Godot physics node class, not a noise function.
+- CharacterBody2D Character collision response (×1): not an answer: Godot documentation heading about collision response, not a noise function.
+- CharacterBody2D Description (×1): not an answer: Godot 2D node documentation heading, not a procedural noise function.
+- CharacterBody3D (×1): not an answer: Godot 3D physics node class, not a procedural noise function.
+- CharacterBody3D Description (×1): not an answer: Godot 3D node documentation heading, not a procedural noise function.
+- CheckBox (×1): not an answer: GUI checkbox control, not a procedural noise function.
+- CheckBox Description (×1): not an answer: GUI control documentation heading, not a procedural noise function.
+- CheckButton (×1): not an answer: GUI toggle control, not a procedural noise function.
+- CheckButton Description (×1): not an answer: GUI control documentation heading, not a procedural noise function.
+- Checking Environment settings (×1): not an answer: Instructional page text about settings, not a noise function.
+- Checking project settings (×1): not an answer: Instructional page text about project settings, not a noise function.
+- Checking the validity of a PO file or template (×1): not an answer: Gettext localization task, not a noise function.
+- Choose a physics tick rate (×1): not an answer: Page text about physics timing, not a noise function.
+- Choosing a node tree structure (×1): not an answer: Page text about scene design, not a noise function.
+- Choosing a renderer (×1): not an answer: Page text about rendering backends, not a noise function.
+- Choosing a renderer Switching between renderers (×1): not an answer: Page text about rendering backends, not a noise function.
+- Choosing an output format (×1): not an answer: Page text about export formats, not a noise function.
+- Choosing an output format OGV (×1): not an answer: Page text about video export formats, not a noise function.
+- Choosing animations (×1): not an answer: Page text about animation, not a noise function.
+- Chorus (×1): not an answer: Audio effect for modulating sound, not a procedural noise function.
+- Chroma Key Videos (×1): not an answer: Page text about green-screen video, not a noise function.
+- Chroma Key Videos Scene Setup (×1): not an answer: Page text about video scene setup, not a noise function.
+- CircleShape2D (×1): not an answer: Godot 2D collision shape class, not a procedural noise function.
+- CircleShape2D Description (×1): not an answer: Godot collision shape documentation heading, not a procedural noise function.
+- Clamp a value (×1): not an answer: Basic math operation, not a procedural noise function.
+- Class reference primer (×1): not an answer: Documentation page text, not a noise function.
+- ClassDB (×1): not an answer: Godot engine class registry, not a procedural noise function.
+- ClassDB Description (×1): not an answer: A Godot class-database documentation page, not a noise function.
+- Classes (×1): not an answer: A generic programming concept, not a noise function.
+- Classification (×1): not an answer: A generic term for sorting items into categories, not a noise function.
+- Clean up and optimize the skeleton (×1): not an answer: A phrase about animation rigs, not a noise function.
+- Cleaning generated files (×1): not an answer: A build-maintenance task, not a noise function.
+- Clearcoat (×1): not an answer: A shading or material layer term, not a noise function.
+- Click-and-move (×1): not an answer: A UI input interaction, not a noise function.
+- Clipboard (×1): not an answer: An OS data-transfer facility, not a noise function.
+- Clippy Documentation (×1): not an answer: Documentation for a Rust linter, not a noise function.
+- Cloak simulation (×1): not an answer: A game mechanic or simulation, not a noise function.
+- Code checkpoint (×1): not an answer: A version-control or saving concept, not a noise function.
+- Code order (×1): not an answer: A generic phrase about sequencing code, not a noise function.
+- Code order Local variables (×1): not an answer: A code-style topic about variable ordering, not a noise function.
+- Code regions (×1): not an answer: An editor folding feature, not a noise function.
+- Code signing (×1): not an answer: A software security practice, not a noise function.
+- Code signing Setup (×1): not an answer: A setup guide for code signing, not a noise function.
+- Code signing and notarization (×1): not an answer: A macOS distribution process, not a noise function.
+- Code style configuration (×1): not an answer: A formatting-settings topic, not a noise function.
+- Code::Blocks (×1): not an answer: A C/C++ IDE, not a noise function.
+- Code::Blocks Creating a new project (×1): not an answer: An IDE tutorial heading, not a noise function.
+- CodeEdit (×1): not an answer: A Godot text-editor control, not a noise function.
+- CodeEdit Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- CodeHighlighter (×1): not an answer: A Godot syntax-highlighting class, not a noise function.
+- CodeHighlighter Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- Coding the player (×1): not an answer: A game-development tutorial phrase, not a noise function.
+- Coding the player Choosing animations (×1): not an answer: This is a tutorial-style phrase about animation, not a noise function.
+- Collection HAL (×1): not an answer: This is not a noise function; it reads as a made-up or unrelated name.
+- Collision (×1): not an answer: A collision is a physics concept, not a coherent noise function.
+- Collision Mask (×1): not an answer: A collision mask is a physics filtering concept, not a noise function.
+- Collision detection in 3D (×1): not an answer: This is a general physics topic, not a named noise function.
+- Collision exceptions (×1): not an answer: This is a physics setting, not a noise function.
+- Collision layer and mask (×1): not an answer: This is a physics filtering concept, not a noise function.
+- Collision layers and masks (×1): not an answer: This is a physics filtering concept, not a noise function.
+- Collision margins (×1): not an answer: This is a physics setting, not a noise function.
+- Collision objects (×1): not an answer: This is a physics object category, not a noise function.
+- Collision results in bumps when an object moves across tiles (×1): not an answer: This is a descriptive sentence about a physics bug, not a noise function name.
+- Collision shapes (×1): not an answer: Collision shapes are physics geometry, not a noise function.
+- CollisionObject2D (×1): not an answer: This is a 2D physics node class, not a noise function.
+- CollisionObject2D Description (×1): not an answer: This is documentation page text for a physics class, not a noise function.
+- CollisionObject3D (×1): not an answer: This is a 3D physics node class, not a noise function.
+- CollisionObject3D Description (×1): not an answer: This is documentation page text for a physics class, not a noise function.
+- CollisionPolygon2D (×1): not an answer: This is a 2D physics shape class, not a noise function.
+- CollisionPolygon2D Description (×1): not an answer: This is documentation page text for a physics shape class, not a noise function.
+- CollisionPolygon3D (×1): not an answer: This is a 3D physics shape class, not a noise function.
+- CollisionPolygon3D Description (×1): not an answer: This is documentation page text for a physics shape class, not a noise function.
+- CollisionShape2D (×1): not an answer: This is a 2D physics shape node, not a noise function.
+- CollisionShape2D Description (×1): not an answer: This is documentation page text for a physics shape node, not a noise function.
+- CollisionShape3D (×1): not an answer: This is a 3D physics shape node, not a noise function.
+- CollisionShape3D Description (×1): not an answer: This is documentation page text for a physics shape node, not a noise function.
+- Collisions (×1): not an answer: This is a general physics topic, not a named noise function.
+- Colloque (×1): not an answer: French for 'colloquium', not a noise function.
+- Color (×1): not an answer: A generic colour term, not a noise function.
+- Color Description (×1): not an answer: Documentation text, not a noise function.
+- Color banding (×1): not an answer: A display artifact, not a noise function.
+- Color conversion for light editor themes (×1): not an answer: Page title, not a noise function.
+- ColorPalette (×1): not an answer: A UI class, not a noise function.
+- ColorPalette Description (×1): not an answer: Documentation text, not a noise function.
+- ColorPicker (×1): not an answer: A UI control, not a noise function.
+- ColorPicker Description (×1): not an answer: Documentation text, not a noise function.
+- ColorPickerButton (×1): not an answer: A UI control, not a noise function.
+- ColorPickerButton Description (×1): not an answer: Documentation text, not a noise function.
+- ColorRect (×1): not an answer: A UI node, not a noise function.
+- ColorRect Description (×1): not an answer: Documentation text, not a noise function.
+- Coloring the planet (×1): not an answer: Page text, not a noise function.
+- Colors (×1): not an answer: A generic term, not a noise function.
+- Comité de lecture (×1): not an answer: French for 'reading committee', not a noise function.
+- Command line reference (×1): not an answer: Documentation title, not a noise function.
+- Command line tutorial (×1): not an answer: Documentation title, not a noise function.
+- Command line usage (×1): not an answer: Documentation title, not a noise function.
+- Command-line options (×1): not an answer: Documentation title, not a noise function.
+- Comment spacing (×1): not an answer: A formatting concept, not a noise function.
+- Comments (×1): not an answer: A generic term, not a noise function.
+- Common (×1): not an answer: A generic word, not a noise function.
+- Common General optimization tips Introduction (×1): not an answer: Page text, not a noise function.
+- Common engine methods and macros (×1): not an answer: Documentation text, not a noise function.
+- Common engine methods and macros Print text (×1): not an answer: Documentation heading about printing text, not a noise function.
+- Common functions and macros (×1): not an answer: Generic documentation heading, not a noise function.
+- Common light properties (×1): not an answer: Documentation heading about lighting, not a noise function.
+- Common pitfalls (×1): not an answer: Generic documentation heading, not a noise function.
+- Common unsafe operations and their safe counterparts (×1): not an answer: Documentation heading about safety, not a noise function.
+- Common use case scenarios (×1): not an answer: Generic documentation heading, not a noise function.
+- Common use case scenarios Desktop game (×1): not an answer: Documentation heading about desktop games, not a noise function.
+- Communicating with the NavigationServer (×1): not an answer: Documentation heading about Godot's navigation server, not a noise function.
+- Community channels (×1): not an answer: Documentation heading about community links, not a noise function.
+- Community channels Language-based communities (×1): not an answer: Documentation heading about community channels, not a noise function.
+- Community tutorials (×1): not an answer: Documentation heading about tutorials, not a noise function.
+- Community-driven (×1): not an answer: Generic phrase, not a noise function.
+- Comparing mesh LOD visuals and performance (×1): not an answer: Documentation heading about mesh level of detail, not a noise function.
+- Comparison functions (×1): not an answer: Generic category of functions, not a noise function.
+- Compatibility (×1): not an answer: Generic documentation heading, not a noise function.
+- Compiling (×1): not an answer: Generic documentation heading about building, not a noise function.
+- Compiling Godot for iPhone (×1): not an answer: Documentation heading about building the engine, not a noise function.
+- Compiling a module externally (×1): not an answer: Documentation heading about building modules, not a noise function.
+- Compiling and debugging the project (×1): not an answer: Documentation heading about build and debug, not a noise function.
+- Compiling for Android (×1): not an answer: Documentation heading about building for Android, not a noise function.
+- Compiling for Android Note (×1): not an answer: Documentation heading with a note, not a noise function.
+- Compiling for Linux (×1): not an answer: Documentation heading about building for Linux, not a noise function.
+- Compiling for Windows (×1): not an answer: Documentation heading about building for Windows, not a noise function.
+- Compiling for Windows Requirements (×1): not an answer: Documentation heading about build requirements, not a noise function.
+- Compiling for iOS (×1): not an answer: Documentation heading about building for iOS, not a noise function.
+- Compiling for iOS Requirements (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling for macOS (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling for macOS Requirements (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling for the Web (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling for the Web Requirements (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling for visionOS (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling the plugin (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with .NET (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with .NET Requirements (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with ANGLE support (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with AccessKit support (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with PCK encryption key (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with PCK encryption key Step by step (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with WinRT support (×1): not an answer: A build-documentation heading, not a noise function.
+- Compiling with link-time optimization (×1): not an answer: A compiler build option, not a noise function.
+- Complete script (×1): not an answer: Generic phrase, not a noise function.
+- Complete script example (×1): not an answer: Generic phrase, not a noise function.
+- Completing the skeleton (×1): not an answer: Page text, not a noise function.
+- Complex emission shapes (×1): not an answer: A particle-emitter documentation heading, not a noise function.
+- Complying with licenses (×1): not an answer: Page text, not a noise function.
+- Complying with licenses What are licenses? (×1): not an answer: Page text, not a noise function.
+- Compositor (×1): not an answer: A rendering class, not a noise function.
+- Compositor Description (×1): not an answer: Page text, not a noise function.
+- Compositor effects (×1): not an answer: A rendering feature, not a noise function.
+- CompositorEffect (×1): not an answer: A rendering class, not a noise function.
+- CompositorEffect Description (×1): not an answer: Godot class documentation page, not a noise function.
+- Compress > Channel Pack (×1): not an answer: Godot import menu option, not a noise function.
+- Compress > HDR Compression (×1): not an answer: Godot import menu option, not a noise function.
+- Compress > High Quality (×1): not an answer: Godot import menu option, not a noise function.
+- Compress > Mode (×1): not an answer: Godot import menu option, not a noise function.
+- Compress > Normal Map (×1): not an answer: Godot import menu option, not a noise function.
+- CompressedCubemap (×1): not an answer: Godot texture class, not a noise function.
+- CompressedCubemap Description (×1): not an answer: Godot class documentation page, not a noise function.
+- CompressedCubemapArray (×1): not an answer: Godot texture class, not a noise function.
+- CompressedCubemapArray Description (×1): not an answer: Godot class documentation page, not a noise function.
+- CompressedTexture2D (×1): not an answer: Godot texture class, not a noise function.
+- CompressedTexture2D Description (×1): not an answer: Godot class documentation page, not a noise function.
+- CompressedTexture2DArray (×1): not an answer: Godot texture class, not a noise function.
+- CompressedTexture2DArray Description (×1): not an answer: Godot class documentation page, not a noise function.
+- CompressedTexture3D (×1): not an answer: Godot texture class, not a noise function.
+- CompressedTexture3D Description (×1): not an answer: Godot class documentation page, not a noise function.
+- CompressedTextureLayered (×1): not an answer: Godot texture class, not a noise function.
+- CompressedTextureLayered Description (×1): not an answer: Godot class documentation page, not a noise function.
+- Compressor (×1): not an answer: Audio dynamics processor or generic device, not a noise function.
+- Computer animation relies on keyframes (×1): not an answer: A sentence, not a noise function.
+- Computer displays (×1): not an answer: A phrase about hardware, not a noise function.
+- Concave or trimesh collision shapes (×1): not an answer: Page text describing physics shapes, not a noise function.
+- ConcavePolygonShape2D (×1): not an answer: Godot physics shape class, not a noise function.
+- ConcavePolygonShape2D Description (×1): not an answer: Godot class documentation page, not a noise function.
+- ConcavePolygonShape3D (×1): not an answer: Godot physics shape class, not a noise function.
+- ConcavePolygonShape3D Description (×1): not an answer: Godot class documentation heading for a collision shape, not a noise function.
+- Conclusion (×1): not an answer: Generic section heading, not a noise function.
+- ConeTwistJoint3D (×1): not an answer: Physics joint class, not a noise function.
+- ConeTwistJoint3D Description (×1): not an answer: Physics joint documentation heading, not a noise function.
+- ConfigFile (×1): not an answer: Godot class for reading config files, not a noise function.
+- ConfigFile Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- Configuration (×1): not an answer: Generic term, not a noise function.
+- Configuration files (×1): not an answer: Generic term, not a noise function.
+- Configuration section (×1): not an answer: Documentation section heading, not a noise function.
+- Configuration tips (×1): not an answer: Generic advice heading, not a noise function.
+- Configuring IntelliSense (×1): not an answer: IDE setup page title, not a noise function.
+- Configuring an IDE (×1): not an answer: IDE setup page title, not a noise function.
+- Configuring an external editor (×1): not an answer: Editor setup page title, not a noise function.
+- Configuring game embedding (×1): not an answer: Documentation page title, not a noise function.
+- Configuring mesh LOD performance and quality (×1): not an answer: Documentation page title about mesh LOD, not a noise function.
+- Configuring pseudolocalization at runtime (×1): not an answer: Localization setup page title, not a noise function.
+- Configuring the build (×1): not an answer: Build setup heading, not a noise function.
+- Configuring the environment (×1): not an answer: Setup heading, not a noise function.
+- Configuring the imported translation (×1): not an answer: Localization setup heading, not a noise function.
+- Configuring the run (×1): not an answer: Setup heading, not a noise function.
+- Configuring your background (×1): not an answer: Generic phrase, not a noise function.
+- ConfirmationDialog (×1): not an answer: Godot UI class, not a noise function.
+- ConfirmationDialog Description (×1): not an answer: Godot UI class documentation heading, not a noise function.
+- Conformité RGAA (×1): not an answer: French accessibility compliance term (RGAA), not a noise function.
+- Conférence invitée (×1): not an answer: French for 'invited lecture', not a noise function.
+- Connectez-vous pour contacter le contributeur (×1): not an answer: This is French interface text, not a noise function.
+- Connecting HUD to Main (×1): not an answer: This is a tutorial heading, not a noise function.
+- Connecting a signal in the editor (×1): not an answer: This is a documentation heading, not a noise function.
+- Connecting a signal via code (×1): not an answer: This is a documentation heading, not a noise function.
+- Connecting navigation meshes (×1): not an answer: This is a documentation heading about pathfinding, not a noise function.
+- Connecting to signals (×1): not an answer: This is a documentation heading, not a noise function.
+- Considerations (×1): not an answer: This is a generic section heading, not a noise function.
+- Constants (×1): not an answer: This is a generic section heading, not a noise function.
+- Constructing a plane in 2D (×1): not an answer: This is a documentation heading about geometry, not a noise function.
+- Constructor Descriptions (×1): not an answer: This is a documentation heading, not a noise function.
+- Constructors (×1): not an answer: This is a generic programming term, not a noise function.
+- Contact impulses (×1): not an answer: This is a physics term, not a noise function.
+- Contact reporting (×1): not an answer: This is a physics term, not a noise function.
+- Container (×1): not an answer: This is a generic UI or node type, not a noise function.
+- Container Description (×1): not an answer: This is a documentation heading, not a noise function.
+- Container layout (×1): not an answer: This is a UI layout term, not a noise function.
+- Container types (×1): not an answer: This is a generic category heading, not a noise function.
+- Containers (×1): not an answer: This is a generic category heading, not a noise function.
+- Containers Relocation safety (×1): not an answer: This is a documentation heading, not a noise function.
+- Contents Setting up the project Organizing the project (×1): not an answer: This is a copied table of contents, not a noise function.
+- Contributing (×1): not an answer: This is a generic documentation heading, not a noise function.
+- Control (×1): not an answer: This is a generic UI node name, not a noise function.
+- Control Description (×1): not an answer: This is a documentation heading, not a noise function.
+- Control node gallery (×1): not an answer: This is a documentation heading, not a noise function.
+- Control node tutorials (×1): not an answer: This is a documentation heading, not a noise function.
+- Control node tutorials BBCode in RichTextLabel Introduction (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controller features (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controller features LED color (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controllers (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controlling from code (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controlling physics interactions (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Controlling thousands of fish with Particles (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Convert an integer or float to a string (×1): not an answer: This is a programming task description, not a noise function.
+- ConvertTransformModifier3D (×1): not an answer: This is a Godot node class, not a noise function.
+- ConvertTransformModifier3D Description (×1): not an answer: This is a Godot documentation section, not a noise function.
+- Converting GLSL to Godot shaders (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting GLSL to Godot shaders GLSL Shader programs (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting OGV/AVI video to MP4 (×1): not an answer: This is a video conversion task, not a noise function.
+- Converting PNG image sequence + WAV audio to a video (×1): not an answer: This is a media conversion task, not a noise function.
+- Converting Sprite2Ds to 2D meshes (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting keys to text (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting keys to text Placeholders (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting paths to absolute paths or "local" paths (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting positions between transforms (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Converting to MeshInstance3D (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Convex collision shapes (×1): not an answer: This is a physics concept, not a noise function.
+- ConvexPolygonShape2D (×1): not an answer: This is a Godot physics shape class, not a noise function.
+- ConvexPolygonShape2D Description (×1): not an answer: This is a Godot documentation section, not a noise function.
+- ConvexPolygonShape3D (×1): not an answer: This is a Godot physics shape class, not a noise function.
+- ConvexPolygonShape3D Description (×1): not an answer: This is a Godot documentation section, not a noise function.
+- Coordinate system (×1): not an answer: A general geometry concept, not a noise function.
+- Coordinate systems (×1): not an answer: A general geometry concept, not a noise function.
+- Coordinates (×1): not an answer: A generic term, not a noise function.
+- Coordinates and line width alignment (×1): not an answer: Page text about layout, not a noise function.
+- CopyTransformModifier3D (×1): not an answer: A Godot 3D skeleton modifier class, not a noise function.
+- CopyTransformModifier3D Description (×1): not an answer: Documentation page text for a Godot class, not a noise function.
+- Copyright concerns (×1): not an answer: A legal topic, not a noise function.
+- Core (×1): not an answer: A generic word, not a noise function.
+- Core features (×1): not an answer: Documentation heading text, not a noise function.
+- Core features How to read the Godot API Inheritance (×1): not an answer: Godot documentation page text, not a noise function.
+- Core functions and types (×1): not an answer: Documentation heading text, not a noise function.
+- Core functions and types Common functions and macros (×1): not an answer: Documentation page text, not a noise function.
+- Core rendering classes architecture (×1): not an answer: Rendering architecture documentation, not a noise function.
+- Core shaders (×1): not an answer: A shader category, not a noise function.
+- Core types (×1): not an answer: A general programming concept, not a noise function.
+- Core types Allocating memory (×1): not an answer: Documentation page text, not a noise function.
+- Crash backtraces (×1): not an answer: A debugging concept, not a noise function.
+- Crate (×1): not an answer: A Rust compilation unit, not a noise function.
+- Create Occluder (×1): not an answer: Documentation page text about occluders, not a noise function.
+- Create a VehicleBody (×1): not an answer: Godot tutorial text, not a noise function.
+- Create a VehicleWheel (×1): not an answer: Godot tutorial text, not a noise function.
+- Create a local RenderingDevice (×1): not an answer: Godot tutorial text, not a noise function.
+- Create an AnimationPlayer node (×1): not an answer: Godot tutorial text, not a noise function.
+- Create an AudioStream (×1): not an answer: Godot tutorial text, not a noise function.
+- Create an AudioStream References: (×1): not an answer: Documentation page text with a trailing References label, not a noise function.
+- Create an AudioStreamPlayback (×1): not an answer: Godot tutorial page title about audio playback, not a noise function.
+- Create an AudioStreamPlayback Resampling (×1): not an answer: Godot tutorial page title about audio resampling, not a noise function.
+- Create collisions (×1): not an answer: Generic task phrase, not a noise function.
+- Create navigation (×1): not an answer: Generic task phrase, not a noise function.
+- Creating Windows export templates (×1): not an answer: Godot build/export tutorial title, not a noise function.
+- Creating a 2D RigidBody and moving a sprite with it (×1): not an answer: Godot physics tutorial title, not a noise function.
+- Creating a 3D particle system (×1): not an answer: Godot tutorial title about particles, not a noise function.
+- Creating a C# script (×1): not an answer: Godot scripting tutorial title, not a noise function.
+- Creating a Godot server (×1): not an answer: Godot architecture tutorial title, not a noise function.
+- Creating a MeshLibrary (×1): not an answer: Godot asset tutorial title, not a noise function.
+- Creating a ResourceFormatLoader (×1): not an answer: Godot resource-loading tutorial title, not a noise function.
+- Creating a ResourceFormatSaver (×1): not an answer: Godot resource-saving tutorial title, not a noise function.
+- Creating a Thread (×1): not an answer: Generic threading task phrase, not a noise function.
+- Creating a UI theme (×1): not an answer: Godot UI tutorial title, not a noise function.
+- Creating a VisualShader (×1): not an answer: Godot shader tutorial title, not a noise function.
+- Creating a basic path query (×1): not an answer: Generic task phrase about pathfinding, not a noise function.
+- Creating a custom ICO file (×1): not an answer: Icon-file task phrase, not a noise function.
+- Creating a custom platform port (×1): not an answer: Godot porting tutorial title, not a noise function.
+- Creating a messages file from a PO template (×1): not an answer: Localization task phrase, not a noise function.
+- Creating a new TileSet (×1): not an answer: Godot tilemap tutorial title, not a noise function.
+- Creating a new module (×1): not an answer: Generic task phrase, not a noise function.
+- Creating a new project (×1): not an answer: Generic task phrase, not a noise function.
+- Creating a new script (×1): not an answer: Generic task phrase, not a noise function.
+- Creating a plugin (×1): not an answer: Generic task phrase, not a noise function.
+- Creating a profile (×1): not an answer: Generic task phrase, not a noise function.
+- Creating a project (×1): not an answer: This is a generic phrase about making a project, not a noise function.
+- Creating a rest pose (×1): not an answer: A rest pose is an animation or rigging term, not a noise function.
+- Creating a simple plugin (×1): not an answer: This describes a plugin-building task, not a noise function.
+- Creating a single-executable distribution (×1): not an answer: This describes a packaging task, not a noise function.
+- Creating a sprite (×1): not an answer: A sprite is a graphics asset, not a noise function.
+- Creating a theme (×1): not an answer: This describes theming work, not a noise function.
+- Creating a tree (×1): not an answer: This is a generic action phrase, not a noise function.
+- Creating a type variation (×1): not an answer: This describes typography or type design work, not a noise function.
+- Creating a vendor runtime module (×1): not an answer: This describes module creation, not a noise function.
+- Creating a vendor runtime module Generating export templates (×1): not an answer: This is page text about module and template generation, not a noise function.
+- Creating alternative tiles (×1): not an answer: This describes tile creation, not a noise function.
+- Creating an iOS plugin (×1): not an answer: This describes plugin development for iOS, not a noise function.
+- Creating and importing projects (×1): not an answer: This describes project management, not a noise function.
+- Creating applications (×1): not an answer: This is a generic activity phrase, not a noise function.
+- Creating content (×1): not an answer: This is a generic phrase, not a noise function.
+- Creating custom Containers (×1): not an answer: This describes container creation, not a noise function.
+- Creating custom data types (×1): not an answer: This describes defining data types, not a noise function.
+- Creating custom data types Considerations (×1): not an answer: This is page text about data types, not a noise function.
+- Creating custom loggers (×1): not an answer: This describes logging setup, not a noise function.
+- Creating iOS plugins (×1): not an answer: This describes plugin development for iOS, not a noise function.
+- Creating icons (×1): not an answer: This describes icon design, not a noise function.
+- Creating input actions (×1): not an answer: This describes input mapping, not a noise function.
+- Creating installers (×1): not an answer: This describes packaging, not a noise function.
+- Creating instances (×1): not an answer: This is a generic object-creation phrase, not a noise function.
+- Creating instances In practice (×1): not an answer: This is page text about creating instances, not a noise function.
+- Creating movies (×1): not an answer: A documentation heading about making movies, not a noise function.
+- Creating movies Enabling Movie Maker mode Command line usage (×1): not an answer: Concatenated documentation headings about movie recording, not a noise function.
+- Creating new navigation maps (×1): not an answer: A documentation heading about pathfinding maps, not a noise function.
+- Creating new navigation regions (×1): not an answer: A documentation heading about navigation regions, not a noise function.
+- Creating nodes (×1): not an answer: A generic documentation heading, not a noise function.
+- Creating our spatial manager (×1): not an answer: A tutorial step title, not a noise function.
+- Creating physical bones (×1): not an answer: A documentation heading about skeletal physics, not a noise function.
+- Creating portable applications (×1): not an answer: A documentation heading about export builds, not a noise function.
+- Creating script templates (×1): not an answer: A documentation heading about editor templates, not a noise function.
+- Creating script templates Locating the templates (×1): not an answer: Concatenated documentation headings about editor templates, not a noise function.
+- Creating terrain sets (×1): not an answer: A documentation heading about tile terrain setup, not a noise function.
+- Creating the PO template (×1): not an answer: A documentation heading about a template, not a noise function.
+- Creating the enemy (×1): not an answer: A tutorial step title, not a noise function.
+- Creating the enemy Node setup (×1): not an answer: Concatenated tutorial headings, not a noise function.
+- Creating the export presets (×1): not an answer: A documentation heading about export settings, not a noise function.
+- Creating the player scene (×1): not an answer: A tutorial step title, not a noise function.
+- Creating the player scene Node structure (×1): not an answer: Concatenated tutorial headings, not a noise function.
+- Creating the polygons (×1): not an answer: A documentation heading about polygon creation, not a noise function.
+- Creating the skeleton (×1): not an answer: A documentation heading about skeletons, not a noise function.
+- Creating the spawn path (×1): not an answer: A tutorial step title, not a noise function.
+- Creating the wrapper editor plugin (×1): not an answer: A documentation heading about editor plugins, not a noise function.
+- Creating your first scene (×1): not an answer: A tutorial heading, not a noise function.
+- Creating your first script (×1): not an answer: A tutorial heading, not a noise function.
+- Creating your first script Project setup (×1): not an answer: Concatenated tutorial headings, not a noise function.
+- Creating your own resources (×1): not an answer: A documentation heading about custom resources, not a noise function.
+- Creation and usage (×1): not an answer: Generic documentation heading, not a noise function.
+- Credits screen (×1): not an answer: A game UI screen, not a noise function.
+- Cross product (×1): not an answer: A vector operation, not a noise function.
+- Cross product Calculating normals (×1): not an answer: Page text about vector normals, not a noise function.
+- Cross-compiling for RISC-V devices (×1): not an answer: A build topic, not a noise function.
+- Cross-compiling for Windows from other operating systems (×1): not an answer: A build topic, not a noise function.
+- Cross-compiling for iOS on Linux (×1): not an answer: A build topic, not a noise function.
+- Cross-compiling for iOS on Linux Disclaimer (×1): not an answer: Page text about cross-compiling, not a noise function.
+- Cross-compiling for macOS from Linux (×1): not an answer: A build topic, not a noise function.
+- Cross-language scripting (×1): not an answer: A programming technique, not a noise function.
+- Cross-language scripting Instantiating nodes (×1): not an answer: Page text about scripting, not a noise function.
+- Crypto (×1): not an answer: Cryptography, not a noise function.
+- Crypto Description (×1): not an answer: Page text about cryptography, not a noise function.
+- CryptoKey (×1): not an answer: A Web Crypto API type, not a noise function.
+- CryptoKey Description (×1): not an answer: Page text about CryptoKey, not a noise function.
+- Cryptographically secure pseudorandom number generation (×1): not an answer: A random-number technique, not coherent noise used for procedural content.
+- Cubemap (×1): not an answer: A texture type, not a noise function.
+- Cubemap Description (×1): not an answer: Page text about cubemaps, not a noise function.
+- CubemapArray (×1): not an answer: A texture type, not a noise function.
+- CubemapArray Description (×1): not an answer: Page text about cubemap arrays, not a noise function.
+- Cubic Bezier (×1): not an answer: A curve type, not a noise function.
+- Culling (×1): not an answer: A rendering technique, not a noise function.
+- Current gotchas and known issues (×1): not an answer: Documentation heading, not a noise function.
+- Cursor list (×1): not an answer: A UI or list term, not a noise function.
+- Curve (×1): not an answer: A generic geometric term, not a noise function.
+- Curve Description (×1): not an answer: A Godot documentation page about curve resources, not a noise function.
+- Curve2D (×1): not an answer: A Godot class for 2D bezier paths, not a noise function.
+- Curve2D Description (×1): not an answer: A Godot documentation page about the Curve2D class, not a noise function.
+- Curve3D (×1): not an answer: A Godot class for 3D bezier paths, not a noise function.
+- Curve3D Description (×1): not an answer: A Godot documentation page about the Curve3D class, not a noise function.
+- CurveTexture (×1): not an answer: A Godot resource that bakes a Curve into a texture, not a noise function.
+- CurveTexture Description (×1): not an answer: A Godot documentation page about CurveTexture, not a noise function.
+- CurveXYZTexture (×1): not an answer: A Godot resource that bakes three curves into a texture, not a noise function.
+- CurveXYZTexture Description (×1): not an answer: A Godot documentation page about CurveXYZTexture, not a noise function.
+- Custom (×1): not an answer: A generic word, not a noise function.
+- Custom AudioStreams (×1): not an answer: A Godot documentation topic about audio streams, not a noise function.
+- Custom AudioStreams Introduction References: (×1): not an answer: Page text from a Godot documentation section, not a noise function.
+- Custom BBCode tags and text effects (×1): not an answer: A Godot documentation topic about text markup, not a noise function.
+- Custom FogVolume shaders (×1): not an answer: A Godot documentation topic about shaders, not a noise function.
+- Custom GUI controls (×1): not an answer: A Godot documentation topic about UI controls, not a noise function.
+- Custom GUI controls So many controls (×1): not an answer: Page text from a Godot documentation section, not a noise function.
+- Custom Godot servers (×1): not an answer: A Godot documentation topic about servers, not a noise function.
+- Custom Godot servers Introduction References (×1): not an answer: Page text from a Godot documentation section, not a noise function.
+- Custom HTML page for Web export (×1): not an answer: A Godot documentation topic about web export, not a noise function.
+- Custom HTML page for Web export Setup (×1): not an answer: Page text from a Godot documentation section, not a noise function.
+- Custom drawing in 2D (×1): not an answer: A Godot documentation topic about 2D drawing, not a noise function.
+- Custom drawing in 2D Introduction (×1): not an answer: Page text from a Godot documentation section, not a noise function.
+- Custom features (×1): not an answer: A generic phrase, not a noise function.
+- Custom iterators (×1): not an answer: A programming concept, not a noise function.
+- Custom managed resource data (×1): not an answer: A generic phrase, not a noise function.
+- Custom managed resource data References (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- Custom methods (×1): not an answer: A generic programming phrase, not a noise function.
+- Custom modules (×1): not an answer: A generic phrase, not a noise function.
+- Custom modules in C++ (×1): not an answer: A Godot documentation heading, not a noise function.
+- Custom performance monitors (×1): not an answer: A Godot documentation heading, not a noise function.
+- Custom platform ports (×1): not an answer: A Godot documentation heading, not a noise function.
+- Custom platform ports Official platform ports (×1): not an answer: Concatenated Godot documentation page text, not a noise function.
+- Custom post-processing (×1): not an answer: A rendering topic heading, not a noise function.
+- Custom post-processing Introduction (×1): not an answer: Concatenated documentation page text, not a noise function.
+- Custom properties (×1): not an answer: A generic programming phrase, not a noise function.
+- Custom resource format loaders (×1): not an answer: A Godot documentation heading, not a noise function.
+- Custom resource format loaders Introduction References (×1): not an answer: Concatenated Godot documentation page text, not a noise function.
+- Custom scene switcher (×1): not an answer: A game-development topic, not a noise function.
+- Custom signals (×1): not an answer: A generic programming phrase, not a noise function.
+- Customizing a control (×1): not an answer: A UI documentation heading, not a noise function.
+- Customizing a project (×1): not an answer: A documentation heading, not a noise function.
+- Customizing editor layouts (×1): not an answer: A documentation heading, not a noise function.
+- Customizing editor settings (×1): not an answer: A documentation heading, not a noise function.
+- Customizing module types initialization (×1): not an answer: A documentation heading, not a noise function.
+- Customizing the behavior (×1): not an answer: A generic documentation heading, not a noise function.
+- Customizing the build (×1): not an answer: A documentation heading, not a noise function.
+- Customizing the interface (×1): not an answer: A documentation heading, not a noise function.
+- Customizing the interface Moving and resizing docks (×1): not an answer: Concatenated documentation page text, not a noise function.
+- Customizing the mouse cursor (×1): not an answer: A documentation heading, not a noise function.
+- Customizing the mouse cursor Using project settings (×1): not an answer: Concatenated documentation page text, not a noise function.
+- Customizing the presentation (×1): not an answer: Godot documentation page title, not a noise function.
+- Customizing the process material (×1): not an answer: Godot documentation page title, not a noise function.
+- Cutout animation (×1): not an answer: An animation technique, not a noise function.
+- Cutout animation What is it? (×1): not an answer: Page text about cutout animation, not a noise function.
+- Cutout animation in Godot (×1): not an answer: Tutorial title about cutout animation, not a noise function.
+- Cutting video (×1): not an answer: A video editing task, not a noise function.
+- Cylinder collision shapes are unstable (×1): not an answer: A sentence about physics, not a noise function.
+- CylinderMesh (×1): not an answer: Godot mesh class, not a noise function.
+- CylinderMesh Description (×1): not an answer: Godot doc section text, not a noise function.
+- CylinderShape3D (×1): not an answer: Godot physics shape class, not a noise function.
+- CylinderShape3D Description (×1): not an answer: Godot doc section text, not a noise function.
+- DC Terms (×1): not an answer: Dublin Core metadata terms, not a noise function.
+- DCS (×1): not an answer: An acronym for unrelated systems, not a noise function.
+- DISTANCE_EUCLIDEAN (×1): not an answer: A distance-metric constant used by cellular noise, not a noise function itself.
+- DISTANCE_MANHATTAN (×1): not an answer: A distance-metric constant used by cellular noise, not a noise function itself.
+- DOI (×1): not an answer: Digital Object Identifier, not a noise function.
+- DPITexture (×1): not an answer: Godot texture class, not a noise function.
+- DPITexture Description (×1): not an answer: Godot doc section text, not a noise function.
+- DTLSServer (×1): not an answer: Godot networking class, not a noise function.
+- DTLSServer Description (×1): not an answer: Godot doc section text, not a noise function.
+- DampedSpringJoint2D (×1): not an answer: Godot physics joint class, not a noise function.
+- DampedSpringJoint2D Description (×1): not an answer: Godot doc section text, not a noise function.
+- Data directory (×1): not an answer: A filesystem folder, not a noise function.
+- Data preferences (×1): not an answer: A settings page, not a noise function.
+- Data preferences Array vs. Dictionary vs. Object (×1): not an answer: Page text about data structures, not a noise function.
+- Data types (×1): not an answer: A generic programming concept, not a noise function.
+- DataCite (×1): not an answer: A DOI registration and metadata service, not a noise function.
+- Date d'écriture (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de dépôt (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de mise en ligne (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de modification du dépôt (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de production (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de publication (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- Date de publication électronique (×1): not an answer: A French bibliographic metadata label, not a noise function.
+- David S. Ebert (×1): not an answer: A person (co-author of the procedural texturing book), not a noise function.
+- Dead zone (×1): not an answer: An input-device term, not a noise function.
+- Debug (×1): not an answer: A generic debugging term, not a noise function.
+- Debug Overview of debugging tools (×1): not an answer: Documentation page text, not a noise function.
+- Debug edge connections (×1): not an answer: Godot editor feature text, not a noise function.
+- Debug navigation mesh polygons (×1): not an answer: Godot editor feature text, not a noise function.
+- Debug performance (×1): not an answer: Generic debugging text, not a noise function.
+- Debug visualizers (×1): not an answer: Generic debugging tooling, not a noise function.
+- Debugger panel (×1): not an answer: An IDE/editor UI element, not a noise function.
+- Debugging (×1): not an answer: A generic programming activity, not a noise function.
+- Debugging Godot editor (×1): not an answer: Godot documentation text, not a noise function.
+- Debugging Using sanitizers What are sanitizers? (×1): not an answer: Documentation page text, not a noise function.
+- Debugging exported project (×1): not an answer: Godot documentation text, not a noise function.
+- Debugging on macOS (×1): not an answer: Platform documentation text, not a noise function.
+- Debugging on macOS Debugging Godot editor (×1): not an answer: Concatenated documentation text, not a noise function.
+- Debugging symbols (×1): not an answer: A compiler/debugger concept, not a noise function.
+- Debugging the editor (×1): not an answer: This is an editor-workflow phrase, not a noise function.
+- Debugging the project (×1): not an answer: This is a development task, not a noise function.
+- Decal (×1): not an answer: A decal is a rendering technique for projecting textures onto surfaces, not a noise function.
+- Decal Description (×1): not an answer: This is documentation wording about decals, not a noise function.
+- Decal node properties (×1): not an answer: This refers to properties of a scene node, not a noise function.
+- Decal rendering order (×1): not an answer: This describes draw ordering for decals, not a noise function.
+- Decibel scale (×1): not an answer: A decibel scale is a logarithmic unit for sound level, not a noise function.
+- Default behavior and overriding it (×1): not an answer: This is a general programming concept, not a noise function.
+- Default bus layout (×1): not an answer: This refers to an audio bus configuration, not a noise function.
+- Default features (×1): not an answer: This is a generic configuration phrase, not a noise function.
+- Default navigation maps (×1): not an answer: This refers to pathfinding navigation data, not a noise function.
+- Default overrides (×1): not an answer: This is a generic configuration phrase, not a noise function.
+- Default template (×1): not an answer: This is a generic project or file template, not a noise function.
+- Defining a compute pipeline (×1): not an answer: This describes a GPU pipeline setup, not a noise function.
+- Deforming the polygons (×1): not an answer: This describes a mesh operation, not a named noise function.
+- Delay (×1): not an answer: Delay is an audio or timing effect, not a noise function.
+- Delta encoding (×1): not an answer: Delta encoding is a data compression technique, not a noise function.
+- Demo project (×1): not an answer: This is a sample project, not a noise function.
+- Dependencies (×1): not an answer: This is a generic software term, not a noise function.
+- Dependencies section (×1): not an answer: This refers to a document section, not a noise function.
+- Deploying to Android (×1): not an answer: This is a build and deployment task, not a noise function.
+- Deploying to Android Setup (×1): not an answer: This is a deployment setup task, not a noise function.
+- Depth buffer precision (×1): not an answer: This is a rendering setting, not a noise function.
+- Depth of field (×1): not an answer: Depth of field is a camera blur effect, not a noise function.
+- Depth texture (×1): not an answer: A depth texture is a rendering buffer, not a noise function.
+- Description (×1): not an answer: A generic documentation heading, not a noise function.
+- Designing for HDR output (×1): not an answer: A documentation page title about HDR rendering, not a noise function.
+- Designing for HDR output Using output max linear value (×1): not an answer: Documentation section text about HDR output, not a noise function.
+- Designing the mob scene (×1): not an answer: A tutorial page title about game scenes, not a noise function.
+- Designing the mob scene Removing monsters off-screen (×1): not an answer: Tutorial section text about removing enemies, not a noise function.
+- Desktop game (×1): not an answer: A generic phrase for a kind of game, not a noise function.
+- Desktop or laptop PC (×1): not an answer: A hardware category, not a noise function.
+- Detail (×1): not an answer: A generic word, not a noise function.
+- Detect 3D (×1): not an answer: Documentation text about 3D detection, not a noise function.
+- Detect 3D > Compress To (×1): not an answer: Menu path or import setting text, not a noise function.
+- Detecting collisions (×1): not an answer: A generic collision-detection topic, not a noise function.
+- Detective work (×1): not an answer: A non-technical phrase, not a noise function.
+- Dev build (×1): not an answer: A build type, not a noise function.
+- Development (×1): not an answer: A generic word, not a noise function.
+- Development and production aliases (×1): not an answer: Configuration or documentation text about build environments, not a noise function.
+- Development in Visual Studio (×1): not an answer: An IDE workflow topic, not a noise function.
+- Development tips (×1): not an answer: A generic documentation heading, not a noise function.
+- Dictionaries (×1): not an answer: A data-structure topic, not a noise function.
+- Dictionary (×1): not an answer: A data-structure type, not a noise function.
+- Dictionary Description (×1): not an answer: Class documentation heading for a data structure, not a noise function.
+- Differences between godot-cpp and C++ modules (×1): not an answer: A documentation page title about engine bindings, not a noise function.
+- Differences between keyboard/mouse and controller input (×1): not an answer: An input-handling topic, not a noise function.
+- DirAccess (×1): not an answer: A class for directory access, not a noise function.
+- DirAccess Description (×1): not an answer: Class documentation heading for directory access, not a noise function.
+- Direct movement (×1): not an answer: A generic phrase about motion, not a noise function.
+- Direct3D 12 (×1): not an answer: It is Microsoft's graphics API, not a noise function.
+- Directeur de thèse (×1): not an answer: It is French for thesis supervisor, not a noise function.
+- Directional light (×1): not an answer: It is a lighting concept in rendering, not a noise function.
+- DirectionalLight2D (×1): not an answer: It is a Godot node for 2D lighting, not a noise function.
+- DirectionalLight2D Description (×1): not an answer: It is a documentation page title, not a noise function.
+- DirectionalLight3D (×1): not an answer: It is a Godot node for 3D lighting, not a noise function.
+- DirectionalLight3D Description (×1): not an answer: It is a documentation page title, not a noise function.
+- Directives (×1): not an answer: It is a generic term for compiler or markup instructions, not a noise function.
+- Directory structure (×1): not an answer: It is a filesystem organisation concept, not a noise function.
+- Disabling 3D (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disabling advanced GUI objects (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disabling advanced text server (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disabling libdecor loading (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disabling physics engines (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disabling unwanted modules (×1): not an answer: It is a build or configuration instruction, not a noise function.
+- Disadvantages (×1): not an answer: It is a generic word, not a noise function.
+- Disadvantages of upgrading (×1): not an answer: It is a documentation section heading, not a noise function.
+- Discarding (×1): not an answer: It is a generic programming action, not a noise function.
+- Disclaimer (×1): not an answer: It is a generic legal notice, not a noise function.
+- Display (×1): not an answer: It is a generic hardware or software term, not a noise function.
+- DisplayServer (×1): not an answer: It is a Godot display-management class, not a noise function.
+- DisplayServer Description (×1): not an answer: It is a documentation page title, not a noise function.
+- Displaying 3D nodes in 2D (×1): not an answer: It is a documentation topic about rendering, not a noise function.
+- Displaying a video on a 3D surface (×1): not an answer: It is a documentation topic about rendering, not a noise function.
+- Displaying documentation on hover (×1): not an answer: It is a UI feature description, not a noise function.
+- Distance to plane (×1): not an answer: A geometric distance function, not a noise function.
+- Distinguishing between jitter and stutter (×1): not an answer: A phrase about timing artifacts, not a noise function.
+- Distortion (×1): not an answer: A generic term, not a named noise function.
+- Distributing a custom platform port (×1): not an answer: A software distribution task, not a noise function.
+- Distro-specific one-liners (×1): not an answer: Linux distribution shell commands, not a noise function.
+- Docs.rs (×1): not an answer: A documentation website for Rust crates, not a noise function.
+- Documentation (×1): not an answer: A generic term, not a noise function.
+- Documentation changelog (×1): not an answer: A documentation record, not a noise function.
+- Documentation changelog New pages since version 4.6 Editor (×1): not an answer: Page text from Godot docs, not a noise function.
+- Documentation comments (×1): not an answer: Code comments, not a noise function.
+- Documenting a script (×1): not an answer: A documentation activity, not a noise function.
+- Documenting script members (×1): not an answer: A documentation activity, not a noise function.
+- Does Godot use an ECS (×1): not an answer: A question about Godot's architecture, not a noise function.
+- DomainWarpFractalType (×1): not an answer: An enum setting in Godot's FastNoiseLite for domain warp fractals, not a noise function itself.
+- DomainWarpFractalType get_domain_warp_fractal_type (×1): not an answer: A getter method in Godot's FastNoiseLite, not a noise function.
+- DomainWarpType (×1): not an answer: An enum setting in Godot's FastNoiseLite for domain warp variants, not a noise function itself.
+- DomainWarpType get_domain_warp_type (×1): not an answer: A getter method in Godot's FastNoiseLite, not a noise function.
+- Domaine primaire (×1): not an answer: French for primary domain, not a noise function.
+- Domaine racine (×1): not an answer: French for root domain, not a noise function.
+- Domaines (×1): not an answer: French for domains, not a noise function.
+- Données personnelles (×1): not an answer: French for personal data, not a noise function.
+- Doppler (×1): not an answer: The Doppler effect is a physics concept, not a noise function.
+- Dot product (×1): not an answer: A vector math operation, not a noise function, though gradient noise uses it.
+- Dot product Facing (×1): not an answer: A vector math phrase, not a noise function.
+- Download (×1): not an answer: A generic action, not a noise function.
+- Download the Android SDK (×1): not an answer: A download instruction, not a noise function.
+- Downloading Godot's source (×1): not an answer: A download activity, not a noise function.
+- Downloading and installing assets (×1): not an answer: A general activity, not a noise function.
+- Downloading demos and templates (×1): not an answer: A download activity, not a noise function.
+- Downloading files (×1): not an answer: A generic activity, not a noise function.
+- Downloading the Godot source code (×1): not an answer: A download activity, not a noise function.
+- Draw calls (×1): not an answer: A rendering concept, not a noise function.
+- DrawableTexture2D (×1): not an answer: A Godot texture class, not a noise function.
+- DrawableTexture2D Description (×1): not an answer: A documentation page for a texture class, not a noise function.
+- Drawbacks (×1): not an answer: A generic word, not a noise function.
+- Drawing (×1): not an answer: A generic activity, not a noise function.
+- Drawing parameters (×1): not an answer: A rendering concept, not a noise function.
+- Drivers / Platform Interface (×1): not an answer: A software layer, not a noise function.
+- Dublin Core (×1): not an answer: A metadata standard, not a noise function.
+- Duck typing (×1): not an answer: A programming concept, not a noise function.
+- Dynamic avoidance obstacles (×1): not an answer: A Godot navigation feature, not a noise function.
+- Dynamic casting (×1): not an answer: A programming concept, not a noise function.
+- Dynamic fonts (×1): not an answer: A text rendering feature, not a noise function.
+- Dynamic nature (×1): not an answer: A generic phrase, not a noise function.
+- Déposer (×1): not an answer: A French word meaning to deposit or drop, not a noise function.
+- ENetConnection (×1): not an answer: A networking class, not a noise function.
+- ENetConnection Description (×1): not an answer: A documentation page for a networking class, not a noise function.
+- ENetMultiplayerPeer (×1): not an answer: A networking class, not a noise function.
+- ENetMultiplayerPeer Description (×1): not an answer: A documentation page for a networking class, not a noise function.
+- ENetPacketPeer (×1): not an answer: A networking class, not a noise function.
+- ENetPacketPeer Description (×1): not an answer: This is a documentation heading for the ENetPacketPeer class, not a noise function.
+- EQ (×1): not an answer: An equalizer abbreviation from audio processing, not a noise function.
+- EQ6 (×1): not an answer: Not a noise function; it does not name any procedural noise algorithm.
+- Echo" events (×1): not an answer: A fragment of event-handling text, not a noise function.
+- Edit > Loop Mode (×1): not an answer: A menu path from audio-editor UI, not a noise function.
+- Edit > Normalize (×1): not an answer: A menu path for audio normalization, not a noise function.
+- Edit > Trim (×1): not an answer: A menu path for trimming audio, not a noise function.
+- Edit keyframes (×1): not an answer: Animation UI page text, not a noise function.
+- Editing and running a project (×1): not an answer: Documentation page title, not a noise function.
+- Editing scenes and instances (×1): not an answer: Documentation page title, not a noise function.
+- Editing variables (×1): not an answer: Documentation page title, not a noise function.
+- Editor (×1): not an answer: A generic software term, not a noise function.
+- Editor > Convert Colors With Editor Theme (×1): not an answer: A menu path from editor UI, not a noise function.
+- Editor > Scale With Editor Scale (×1): not an answer: A menu path from editor UI, not a noise function.
+- Editor data paths (×1): not an answer: Documentation heading about file paths, not a noise function.
+- Editor data paths Self-contained mode (×1): not an answer: Documentation heading about file paths, not a noise function.
+- Editor dependencies in scene/ files (×1): not an answer: Documentation heading about scene files, not a noise function.
+- Editor development (×1): not an answer: Documentation heading about developing an editor, not a noise function.
+- Editor icons (×1): not an answer: Documentation heading about UI icons, not a noise function.
+- Editor icons Creating icons (×1): not an answer: Documentation heading about UI icons, not a noise function.
+- Editor introduction (×1): not an answer: Documentation heading, not a noise function.
+- Editor plugins (×1): not an answer: Documentation heading about editor plugins, not a noise function.
+- Editor versus export template (×1): not an answer: Documentation heading about build templates, not a noise function.
+- Editor's interface (×1): not an answer: Documentation heading about the UI, not a noise function.
+- Editor-only (×1): not an answer: A label for editor-only features, not a noise function.
+- Editor-only EditorCommandPalette Description (×1): not an answer: This is Godot editor class documentation page text, not a noise function.
+- EditorCommandPalette (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorCommandPalette Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorContextMenuPlugin (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorContextMenuPlugin Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorDebuggerPlugin (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorDebuggerPlugin Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorDebuggerSession (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorDebuggerSession Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorDock (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorDock Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorExportPlatform (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatform Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorExportPlatformAndroid (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformAndroid Tutorials (×1): not an answer: This is Godot documentation section heading text, not a noise function.
+- EditorExportPlatformAppleEmbedded (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformAppleEmbedded Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorExportPlatformExtension (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformExtension Description (×1): not an answer: This is Godot class documentation heading text, not a noise function.
+- EditorExportPlatformIOS (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformIOS Tutorials (×1): not an answer: This is Godot documentation section heading text, not a noise function.
+- EditorExportPlatformLinuxBSD (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformLinuxBSD Tutorials (×1): not an answer: This is Godot documentation section heading text, not a noise function.
+- EditorExportPlatformMacOS (×1): not an answer: This is a Godot Engine editor class, not a noise function.
+- EditorExportPlatformMacOS Tutorials (×1): not an answer: This is Godot documentation section heading text, not a noise function.
+- EditorExportPlatformPC (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPlatformPC Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorExportPlatformVisionOS (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPlatformVisionOS Tutorials (×1): not an answer: Documentation page text, not a noise function.
+- EditorExportPlatformWeb (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPlatformWeb Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorExportPlatformWindows (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPlatformWindows Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorExportPlugin (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPlugin Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorExportPreset (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorExportPreset Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorFeatureProfile (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorFeatureProfile Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorFileDialog (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorFileDialog Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorFileSystem (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorFileSystem Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorFileSystemDirectory (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorFileSystemDirectory Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorFileSystemImportFormatSupportQuery (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorFileSystemImportFormatSupportQuery Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorImportPlugin (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorImportPlugin Description (×1): not an answer: Documentation page text, not a noise function.
+- EditorInspector (×1): not an answer: A Godot editor class name, not a noise function.
+- EditorInspector Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorInspectorPlugin (×1): not an answer: Godot Engine editor plugin class, not a noise function.
+- EditorInspectorPlugin Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorInterface (×1): not an answer: Godot Engine editor API class, not a noise function.
+- EditorInterface Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorNode3DGizmo (×1): not an answer: Godot Engine editor gizmo class, not a noise function.
+- EditorNode3DGizmo Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorNode3DGizmoPlugin (×1): not an answer: Godot Engine editor plugin class, not a noise function.
+- EditorNode3DGizmoPlugin Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorPaths (×1): not an answer: Godot Engine editor path-access class, not a noise function.
+- EditorPaths Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorPlugin (×1): not an answer: Godot Engine editor plugin base class, not a noise function.
+- EditorPlugin Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorProperty (×1): not an answer: Godot Engine editor UI control class, not a noise function.
+- EditorProperty Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorResourceConversionPlugin (×1): not an answer: Godot Engine editor plugin class, not a noise function.
+- EditorResourceConversionPlugin Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorResourcePicker (×1): not an answer: Godot Engine editor UI control class, not a noise function.
+- EditorResourcePicker Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorResourcePreview (×1): not an answer: Godot Engine editor resource-preview class, not a noise function.
+- EditorResourcePreview Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorResourcePreviewGenerator (×1): not an answer: Godot Engine editor preview-generator class, not a noise function.
+- EditorResourcePreviewGenerator Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorResourceTooltipPlugin (×1): not an answer: Godot Engine editor plugin class, not a noise function.
+- EditorResourceTooltipPlugin Description (×1): not an answer: Godot Engine documentation page for an editor class, not a noise function.
+- EditorSceneFormatImporter (×1): not an answer: A Godot Engine editor class for importing scene formats, not a noise function.
+- EditorSceneFormatImporter Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSceneFormatImporterBlend (×1): not an answer: A Godot Engine editor class for importing Blender files, not a noise function.
+- EditorSceneFormatImporterBlend Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSceneFormatImporterFBX2GLTF (×1): not an answer: A Godot Engine editor class for importing FBX via FBX2glTF, not a noise function.
+- EditorSceneFormatImporterFBX2GLTF Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSceneFormatImporterGLTF (×1): not an answer: A Godot Engine editor class for importing glTF, not a noise function.
+- EditorSceneFormatImporterUFBX (×1): not an answer: A Godot Engine editor class for importing FBX via ufbx, not a noise function.
+- EditorSceneFormatImporterUFBX Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorScenePostImport (×1): not an answer: A Godot Engine editor class for post-import scene processing, not a noise function.
+- EditorScenePostImport Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorScenePostImportPlugin (×1): not an answer: A Godot Engine editor class for scene post-import plugins, not a noise function.
+- EditorScenePostImportPlugin Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorScript (×1): not an answer: A Godot Engine class for running editor scripts, not a noise function.
+- EditorScript Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorScriptPicker (×1): not an answer: A Godot Engine editor UI control for picking scripts, not a noise function.
+- EditorScriptPicker Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSelection (×1): not an answer: A Godot Engine editor class for node selection, not a noise function.
+- EditorSelection Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSettings (×1): not an answer: A Godot Engine class for editor settings, not a noise function.
+- EditorSettings Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSpinSlider (×1): not an answer: A Godot Engine editor UI control for numeric input, not a noise function.
+- EditorSpinSlider Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorSyntaxHighlighter (×1): not an answer: A Godot Engine editor class for syntax highlighting, not a noise function.
+- EditorSyntaxHighlighter Description (×1): not an answer: Page text heading from Godot's docs, not a noise function.
+- EditorToaster (×1): not an answer: A Godot editor class for toast notifications, not a noise function.
+- EditorToaster Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- EditorTranslationParserPlugin (×1): not an answer: A Godot editor plugin class, not a noise function.
+- EditorTranslationParserPlugin Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- EditorUndoRedoManager (×1): not an answer: A Godot editor class for undo and redo, not a noise function.
+- EditorUndoRedoManager Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- EditorVCSInterface (×1): not an answer: A Godot editor class for version control integration, not a noise function.
+- EditorVCSInterface Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- Embedding Godot in existing Android projects (×1): not an answer: A Godot documentation page about Android integration, not a noise function.
+- Emission (×1): not an answer: A particle system term, not a noise function.
+- Emission Shapes (×1): not an answer: A particle system term, not a noise function.
+- Enable the .NET module (×1): not an answer: A Godot build setup instruction, not a noise function.
+- Enabling HDR output in your project (×1): not an answer: A Godot documentation page about display settings, not a noise function.
+- Enabling Movie Maker mode (×1): not an answer: A Godot documentation page about rendering output, not a noise function.
+- Enabling a plugin (×1): not an answer: A Godot documentation page about plugins, not a noise function.
+- Enabling and configuring pseudolocalization (×1): not an answer: A Godot documentation page about localization testing, not a noise function.
+- Enabling large world coordinates (×1): not an answer: A Godot documentation page about precision settings, not a noise function.
+- Enabling navigation debug (×1): not an answer: A Godot documentation page about debugging, not a noise function.
+- Enabling the gradle build and exporting (×1): not an answer: A Godot documentation page about Android export, not a noise function.
+- EncodedObjectAsID (×1): not an answer: A Godot class for object serialization, not a noise function.
+- EncodedObjectAsID Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- Encoding and special characters (×1): not an answer: A text encoding topic, not a noise function.
+- EndNote (×1): not an answer: A citation management program, not a noise function.
+- Ending the game (×1): not an answer: A game-design or tutorial phrase, not a noise function.
+- Enemy script (×1): not an answer: A game script, not a noise function.
+- Engine (×1): not an answer: A generic word for software, not a named procedural noise function.
+- Engine Description (×1): not an answer: Page text or a heading, not a noise function.
+- Engine architecture (×1): not an answer: A general topic, not a named noise function.
+- Engine configuration (×1): not an answer: A general topic, not a named noise function.
+- Engine development (×1): not an answer: A general topic, not a named noise function.
+- Engine extension APIs (×1): not an answer: A documentation section, not a noise function.
+- Engine extension APIs Custom modules in C++ Modules (×1): not an answer: Documentation page text, not a noise function.
+- EngineDebugger (×1): not an answer: A debugging class name, not a noise function.
+- EngineDebugger Description (×1): not an answer: Page text, not a noise function.
+- EngineProfiler (×1): not an answer: A profiling tool name, not a noise function.
+- EngineProfiler Description (×1): not an answer: Page text, not a noise function.
+- Entitlements (×1): not an answer: A macOS security concept, not a noise function.
+- Entitlements Hardened Runtime Entitlements (×1): not an answer: Documentation text about macOS security, not a noise function.
+- Entries inside the file (×1): not an answer: Generic text, not a noise function.
+- Enumerations (×1): not an answer: A programming construct, not a noise function.
+- Environment (×1): not an answer: A generic term, not a noise function.
+- Environment Description (×1): not an answer: Page text, not a noise function.
+- Environment Preview environment and light (×1): not an answer: Documentation text about rendering, not a noise function.
+- Environment and post-processing (×1): not an answer: A rendering topic, not a noise function.
+- Environment and post-processing Environment (×1): not an answer: Documentation text, not a noise function.
+- Environment blend modes (×1): not an answer: A graphics topic, not a noise function.
+- Environment options (×1): not an answer: A configuration topic, not a noise function.
+- Environment variables (×1): not an answer: A shell concept, not a noise function.
+- Episciences (×1): not an answer: A scholarly publishing platform, not a noise function.
+- Erasing a scene (×1): not an answer: A scene-editing action, not a noise function.
+- Error macros (×1): not an answer: Describes a C/C++ preprocessor topic, not a noise function.
+- Escape sequence (×1): not an answer: A character-encoding concept, not a noise function.
+- Evaluating (×1): not an answer: A generic verb, not a noise function.
+- Evaluating expressions (×1): not an answer: A generic programming topic, not a noise function.
+- Evaluating expressions Basic usage (×1): not an answer: Documentation page text, not a noise function.
+- Events versus polling (×1): not an answer: A programming design topic, not a noise function.
+- Example (×1): not an answer: A generic word, not a noise function.
+- Example 1 (×1): not an answer: Page heading text, not a noise function.
+- Example 2 (×1): not an answer: Page heading text, not a noise function.
+- Example lobby implementation (×1): not an answer: Page text about multiplayer lobbies, not a noise function.
+- Example of GDScript (×1): not an answer: Page text about a scripting language, not a noise function.
+- Example project (×1): not an answer: Page text, not a noise function.
+- Example script (×1): not an answer: Page text, not a noise function.
+- Example shader (×1): not an answer: Page text about shaders, not a noise function.
+- Examples (×1): not an answer: A generic word, not a noise function.
+- Examples Movement and walls (×1): not an answer: Page heading text about movement, not a noise function.
+- Exceptions to automatic physics interpolation (×1): not an answer: Page heading text about physics, not a noise function.
+- Excluding or including regions (×1): not an answer: Page text about regions, not a noise function.
+- Execute a compute shader (×1): not an answer: A how-to instruction, not a noise function.
+- Exploring the manual (×1): not an answer: Page text, not a noise function.
+- Exponential and math functions (×1): not an answer: A category of math functions, not a named procedural noise function.
+- Export (×1): not an answer: A generic word, not a noise function.
+- Export Exporting projects Why export? On PC (×1): not an answer: Documentation page text, not a noise function.
+- Export a Godot project to Xcode (×1): not an answer: A how-to instruction, not a noise function.
+- Export approaches (×1): not an answer: Generic page text, not a noise function.
+- Export file name (×1): not an answer: A generic UI label, not a noise function.
+- Export menu (×1): not an answer: A UI menu, not a noise function.
+- Export menu Export templates (×1): not an answer: A Godot editor menu path, not a noise function.
+- Export options (×1): not an answer: A generic UI label, not a noise function.
+- Export options Thread and extension support (×1): not an answer: A Godot export settings heading, not a noise function.
+- Export templates (×1): not an answer: A Godot export concept, not a noise function.
+- Exported Godot project (×1): not an answer: A Godot build artifact, not a noise function.
+- Exported Godot project Desktop or laptop PC (×1): not an answer: A Godot documentation heading, not a noise function.
+- Exporting (×1): not an answer: A generic action, not a noise function.
+- Exporting 3D scenes (×1): not an answer: A Godot documentation topic, not a noise function.
+- Exporting 3D scenes Overview (×1): not an answer: A Godot documentation heading, not a noise function.
+- Exporting DAE files from Blender (×1): not an answer: A file-export workflow, not a noise function.
+- Exporting a project for a dedicated server (×1): not an answer: A Godot deployment topic, not a noise function.
+- Exporting arrays (×1): not an answer: A data-exchange topic, not a noise function.
+- Exporting as a Progressive Web App (×1): not an answer: A web deployment topic, not a noise function.
+- Exporting as glTF (×1): not an answer: A 3D file format export, not a noise function.
+- Exporting bit flags (×1): not an answer: A data-exchange topic, not a noise function.
+- Exporting considerations (×1): not an answer: A generic phrase, not a noise function.
+- Exporting enums (×1): not an answer: A data-exchange topic, not a noise function.
+- Exporting for Android (×1): not an answer: A Godot platform export topic, not a noise function.
+- Exporting for Android Install OpenJDK 17 (×1): not an answer: A Godot setup heading, not a noise function.
+- Exporting for Google Play Store (×1): not an answer: A distribution topic, not a noise function.
+- Exporting for Linux (×1): not an answer: A platform export topic, not a noise function.
+- Exporting for Linux Architecture (×1): not an answer: A Godot documentation heading, not a noise function.
+- Exporting for Windows (×1): not an answer: A platform export topic, not a noise function.
+- Exporting for Windows Architecture (×1): not an answer: A documentation heading about export settings, not a noise function.
+- Exporting for dedicated servers (×1): not an answer: A documentation heading about server export, not a noise function.
+- Exporting for iOS (×1): not an answer: A documentation heading about iOS export, not a noise function.
+- Exporting for iOS Requirements (×1): not an answer: A documentation heading about iOS export requirements, not a noise function.
+- Exporting for macOS (×1): not an answer: A documentation heading about macOS export, not a noise function.
+- Exporting for macOS Requirements (×1): not an answer: A documentation heading about macOS export requirements, not a noise function.
+- Exporting for the Web (×1): not an answer: A documentation heading about web export, not a noise function.
+- Exporting for the Web Export file name (×1): not an answer: A documentation heading about web export file names, not a noise function.
+- Exporting for visionOS (×1): not an answer: A documentation heading about visionOS export, not a noise function.
+- Exporting from the command line (×1): not an answer: A documentation heading about command-line export, not a noise function.
+- Exporting glTF 2.0 files from Blender (×1): not an answer: A how-to heading about asset export from Blender, not a noise function.
+- Exporting packs (×1): not an answer: A documentation heading about pack export, not a noise function.
+- Exporting projects (×1): not an answer: A documentation heading about project export, not a noise function.
+- Exporting textures separately (×1): not an answer: A documentation heading about texture export, not a noise function.
+- Exporting the MeshLibrary (×1): not an answer: A documentation heading about MeshLibrary export, not a noise function.
+- Exports (×1): not an answer: A generic word for exported output, not a noise function.
+- Expression (×1): not an answer: A general programming term, not a procedural noise function.
+- Expression Description (×1): not an answer: A documentation heading about expressions, not a noise function.
+- Expression node (×1): not an answer: A shader or editor node type, not a noise function.
+- Extensions (×1): not an answer: A generic term for add-ons or file extensions, not a noise function.
+- External profilers (×1): not an answer: A documentation heading about profiling tools, not a noise function.
+- External resources (×1): not an answer: A documentation heading about resource loading, not a noise function.
+- External vs built-in (×1): not an answer: A comparison heading about resource types, not a noise function.
+- ExternalTexture (×1): not an answer: A GPU texture-binding type, not a noise function.
+- ExternalTexture Description (×1): not an answer: A documentation heading about ExternalTexture, not a noise function.
+- Extracting localizable strings from GDScript files (×1): not an answer: This is a Godot editor workflow, not a noise function.
+- Extracting materials to separate files (×1): not an answer: This is an asset-pipeline task, not a noise function.
+- FABRIK3D (×1): not an answer: FABRIK is an inverse kinematics solver, not a noise function.
+- FABRIK3D Description (×1): not an answer: This is documentation page text, not a noise function.
+- FBXDocument (×1): not an answer: This is a Godot class for FBX import, not a noise function.
+- FBXDocument Description (×1): not an answer: This is documentation page text, not a noise function.
+- FBXState (×1): not an answer: This is a Godot FBX import state class, not a noise function.
+- FBXState Description (×1): not an answer: This is documentation page text, not a noise function.
+- FFmpeg (×1): not an answer: This is a multimedia toolkit, not a noise function.
+- FR Français (×1): not an answer: This is a language label, not a noise function.
+- Facing (×1): not an answer: This is a generic word, not a noise function.
+- Faking global illumination (×1): not an answer: This is a rendering technique description, not a noise function.
+- Faking volumetric fog using quads (×1): not an answer: This is a rendering technique description, not a noise function.
+- Fast approximate antialiasing (×1): not an answer: This is an antialiasing method, not a noise function.
+- FastNoiseLite (×1): **to the Inbox** as FastNoiseLite (leak): A noise library bundled with Godot that provides Perlin, simplex and cellular noise for procedural content.
+- FastNoiseLite Description (×1): not an answer: This is documentation page text, not a noise function.
+- Fbm::new (×1): the model's name 'fBm' is already in the bank: Fractal Brownian motion, a layered coherent noise sum that the Rust noise-rs crate exposes as Fbm::new.
+- Feature comparison (×1): not an answer: This is a documentation section title, not a noise function.
+- Feature comparison Overall comparison (×1): not an answer: This is documentation page text, not a noise function.
+- Feature flags (×1): not an answer: This is a build configuration concept, not a noise function.
+- Feature tags (×1): not an answer: This is a labelling concept, not a noise function.
+- Feature tags Introduction (×1): not an answer: This is documentation page text, not a noise function.
+- Features (×1): not an answer: This is a generic word, not a noise function.
+- Feeding custom input events (×1): not an answer: This is an input handling task, not a noise function.
+- Field of view scaling (×1): not an answer: This is a camera projection concept, not a noise function.
+- File and data I/O (×1): not an answer: This is a Godot documentation section heading about file handling, not a noise function.
+- File and data I/O Background loading Using ResourceLoader (×1): not an answer: This is Godot documentation page text about resource loading, not a noise function.
+- File formats (×1): not an answer: This is a generic topic heading about file formats, not a noise function.
+- File logging (×1): not an answer: This describes a logging technique, not a noise function.
+- File paths in Godot projects (×1): not an answer: This is Godot documentation page text about paths, not a noise function.
+- File paths in Godot projects Path separators (×1): not an answer: This is Godot documentation page text about path separators, not a noise function.
+- File structure (×1): not an answer: This is a generic heading about file layout, not a noise function.
+- File system (×1): not an answer: This is a general computing term for file storage, not a noise function.
+- File system Introduction (×1): not an answer: This is documentation section text about file systems, not a noise function.
+- FileAccess (×1): not an answer: This is a Godot class for file access, not a noise function.
+- FileAccess Description (×1): not an answer: This is Godot class documentation text, not a noise function.
+- FileDialog (×1): not an answer: This is a Godot UI class for file selection, not a noise function.
+- FileDialog Description (×1): not an answer: This is Godot class documentation text, not a noise function.
+- FileSystemDock (×1): not an answer: This is a Godot editor dock for browsing files, not a noise function.
+- FileSystemDock Description (×1): not an answer: This is Godot editor documentation text, not a noise function.
+- Files generated (×1): not an answer: This is a generic phrase about generated files, not a noise function.
+- Files to exclude from VCS (×1): not an answer: This is version-control documentation text, not a noise function.
+- Filter (×1): not an answer: This is a generic term for a signal or data filter, not a named noise function.
+- Filtering tests (×1): not an answer: This refers to test selection, not a noise function.
+- Financement (×1): not an answer: This is the French word for financing, not a noise function.
+- Finding plugins (×1): not an answer: This is Godot documentation page text about plugins, not a noise function.
+- Finishing up (×1): not an answer: This is a generic phrase, not a noise function.
+- Finishing up Background (×1): not an answer: This is tutorial page text, not a noise function.
+- First look at Godot's editor (×1): not an answer: This is Godot documentation page text, not a noise function.
+- First look at Godot's interface (×1): not an answer: This is Godot documentation page text, not a noise function.
+- First look at Godot's interface The Project Manager (×1): not an answer: This is a Godot documentation page title about the editor, not a noise function.
+- Fixing jitter (×1): not an answer: This is a generic phrase about removing jitter, not a noise function.
+- Fixing the project after running the project upgrade tool (×1): not an answer: This is a Godot documentation page title about project upgrades, not a noise function.
+- Floating-point numbers (×1): not an answer: This is a numeric representation concept, not a noise function.
+- Floats with easing hint (×1): not an answer: This is a Godot property-hint term for editor UI, not a noise function.
+- Flow control (×1): not an answer: This is a programming control-flow concept, not a noise function.
+- FlowContainer (×1): not an answer: This is a Godot UI layout container, not a noise function.
+- FlowContainer Description (×1): not an answer: This is a Godot documentation section heading for a UI container, not a noise function.
+- Fog built-ins (×1): not an answer: This is a Godot shader documentation heading about fog, not a noise function.
+- Fog shaders (×1): not an answer: This is a Godot documentation heading about rendering shaders, not a noise function.
+- Fog shaders Built-ins (×1): not an answer: This is a Godot documentation heading about fog shader built-ins, not a noise function.
+- FogMaterial (×1): not an answer: This is a Godot rendering material class, not a noise function.
+- FogMaterial Description (×1): not an answer: This is a Godot documentation section heading for a fog material, not a noise function.
+- FogVolume (×1): not an answer: This is a Godot rendering node class, not a noise function.
+- FogVolume Description (×1): not an answer: This is a Godot documentation section heading for a fog volume, not a noise function.
+- FogVolume properties (×1): not an answer: This is a Godot documentation section heading for a fog volume, not a noise function.
+- FoldableContainer (×1): not an answer: This is a Godot UI container class, not a noise function.
+- FoldableContainer Description (×1): not an answer: This is a Godot documentation section heading for a UI container, not a noise function.
+- FoldableGroup (×1): not an answer: This is a Godot UI class for grouping foldable containers, not a noise function.
+- FoldableGroup Description (×1): not an answer: This is a Godot documentation section heading for a UI group, not a noise function.
+- Fonction (×1): not an answer: This is the French word for 'function', not a named noise function.
+- Font (×1): not an answer: This is a typography resource, not a noise function.
+- Font Description (×1): not an answer: This is a Godot documentation section heading about fonts, not a noise function.
+- Font and image oversampling (×1): not an answer: This is a Godot documentation heading about rendering quality, not a noise function.
+- Font outlines and shadows (×1): not an answer: This is a Godot documentation heading about text styling, not a noise function.
+- FontFile (×1): not an answer: A font file format, not a noise function.
+- FontFile Description (×1): not an answer: Not a noise function; it is page text.
+- FontVariation (×1): not an answer: A font-rendering concept, not a noise function.
+- FontVariation Description (×1): not an answer: Not a noise function; it is page text.
+- Fonts (×1): not an answer: Typography, not a noise function.
+- For & while (×1): not an answer: Loop constructs, not a noise function.
+- For better blending (×1): not an answer: Page text, not a noise function.
+- For new format: (×1): not an answer: Page text, not a noise function.
+- For old format: (×1): not an answer: Page text, not a noise function.
+- Force > 8 Bit (×1): not an answer: Page text, not a noise function.
+- Force > Max Rate (×1): not an answer: Page text, not a noise function.
+- Force > Mono (×1): not an answer: Page text, not a noise function.
+- Format a string (×1): not an answer: String formatting, not a noise function.
+- Format specifiers (×1): not an answer: String formatting, not a noise function.
+- Format strings (×1): not an answer: String formatting, not a noise function.
+- Formation (×1): not an answer: Not a noise function.
+- Formatting (×1): not an answer: Not a noise function.
+- Formatting code blocks (×1): not an answer: Not a noise function; it is documentation text.
+- Formatting notes and warnings (×1): not an answer: Not a noise function; it is documentation text.
+- Formatting text (×1): not an answer: Not a noise function.
+- Forward+ (×1): not an answer: A rendering technique, not a noise function.
+- FractalType (×1): not an answer: A configuration enum in noise libraries, not a noise function itself.
+- FractalType get_fractal_type (×1): not an answer: A getter for a noise parameter, not a noise function.
+- Fragment built-ins (×1): not an answer: GLSL shader built-ins, not a noise function.
+- Fragment processor (×1): not an answer: A GPU pipeline stage, not a noise function.
+- FramebufferCacheRD (×1): not an answer: A Godot rendering-internal class name, not a noise function.
+- FramebufferCacheRD Description (×1): not an answer: Documentation text about a rendering class, not a noise function.
+- Framerate drops when an object touches another object (×1): not an answer: A performance observation sentence, not a noise function.
+- Freeing memory (×1): not an answer: A general memory-management action, not a noise function.
+- Freeing resources (×1): not an answer: A general resource-management action, not a noise function.
+- Frequently asked questions (×1): not an answer: A documentation section heading, not a noise function.
+- Fresnel node (×1): not an answer: A shading node based on the Fresnel optics effect, not a noise function.
+- Full Objects vs Object instance IDs (×1): not an answer: A comparison of engine object concepts, not a noise function.
+- Full code (×1): not an answer: Generic phrase, not a noise function.
+- Full screen and mouse capture (×1): not an answer: A windowing and input topic, not a noise function.
+- Full screen quad (×1): not an answer: A rendering technique for covering the screen, not a noise function.
+- Functions (×1): not an answer: Too generic a term and not a named noise function.
+- Functions and variables (×1): not an answer: A general programming topic, not a noise function.
+- Further reading (×1): not an answer: A documentation section heading, not a noise function.
+- Further suggestions for improvements (×1): not an answer: Page text, not a noise function.
+- GD0101 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0102 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0103 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0104 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0105 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0108 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0110 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GD0402 (×1): not an answer: A Godot diagnostic or error code, not a noise function.
+- GDExtension (×1): not an answer: Godot's native extension system, not a noise function.
+- GDExtension C example (×1): not an answer: A code example for Godot's extension system, not a noise function.
+- GDExtension C example Introduction (×1): not an answer: Godot documentation page heading, not a noise function.
+- GDExtension Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDExtensionManager (×1): not an answer: Godot engine class for managing extensions, not a noise function.
+- GDExtensionManager Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDScript (×1): not an answer: Godot's scripting language, not a noise function.
+- GDScript Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDScript arrays and dictionaries (×1): not an answer: Godot documentation page title about data types, not a noise function.
+- GDScript documentation comments (×1): not an answer: Godot documentation page title about code comments, not a noise function.
+- GDScript documentation comments Documenting a script (×1): not an answer: Godot documentation page text, not a noise function.
+- GDScript exported properties (×1): not an answer: Godot documentation page title about script features, not a noise function.
+- GDScript exported properties Basic use (×1): not an answer: Godot documentation page text, not a noise function.
+- GDScript format strings (×1): not an answer: Godot documentation page title about string formatting, not a noise function.
+- GDScript format strings Format strings (×1): not an answer: Godot documentation page text, not a noise function.
+- GDScript reference (×1): not an answer: Godot documentation title, not a noise function.
+- GDScript style guide (×1): not an answer: Godot documentation title about coding conventions, not a noise function.
+- GDScript style guide Formatting (×1): not an answer: Godot documentation page text, not a noise function.
+- GDScript warning system (×1): not an answer: Godot documentation title about compiler warnings, not a noise function.
+- GDScriptLanguageProtocol (×1): not an answer: Godot editor class implementing the language server protocol, not a noise function.
+- GDScriptLanguageProtocol Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDScriptSyntaxHighlighter (×1): not an answer: Godot editor class for syntax highlighting, not a noise function.
+- GDScriptSyntaxHighlighter Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDScriptTextDocument (×1): not an answer: Godot editor class for text document handling, not a noise function.
+- GDScriptTextDocument Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GDScriptWorkspace (×1): not an answer: Godot editor class for workspace handling, not a noise function.
+- GDScriptWorkspace Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- GLSL (×1): not an answer: OpenGL Shading Language, a shader language, not a noise function.
+- GLTF (×1): not an answer: glTF is a 3D asset file format, not a noise function.
+- GLTFAccessor (×1): not an answer: A Godot class for reading glTF data, not a noise function.
+- GLTFAccessor Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFAnimation (×1): not an answer: A Godot glTF animation class, not a noise function.
+- GLTFAnimation Tutorials (×1): not an answer: Documentation page text, not a noise function.
+- GLTFBufferView (×1): not an answer: A Godot glTF buffer class, not a noise function.
+- GLTFBufferView Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFCamera (×1): not an answer: A Godot glTF camera class, not a noise function.
+- GLTFCamera Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFDocument (×1): not an answer: A Godot glTF import/export class, not a noise function.
+- GLTFDocument Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFDocumentExtension (×1): not an answer: A Godot glTF extension class, not a noise function.
+- GLTFDocumentExtension Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFDocumentExtensionConvertImporterMesh (×1): not an answer: A Godot glTF mesh-conversion class, not a noise function.
+- GLTFDocumentExtensionConvertImporterMesh Tutorials (×1): not an answer: Documentation page text, not a noise function.
+- GLTFLight (×1): not an answer: A Godot glTF light class, not a noise function.
+- GLTFLight Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFMesh (×1): not an answer: A Godot glTF mesh class, not a noise function.
+- GLTFMesh Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFNode (×1): not an answer: A Godot glTF scene-node class, not a noise function.
+- GLTFNode Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFObjectModelProperty (×1): not an answer: A Godot glTF property class, not a noise function.
+- GLTFObjectModelProperty Description (×1): not an answer: Documentation page text, not a noise function.
+- GLTFPhysicsBody (×1): not an answer: A Godot glTF physics class, not a noise function.
+- GLTFPhysicsBody Description (×1): not an answer: Page text from Godot's GLTF docs, not a noise function.
+- GLTFPhysicsShape (×1): not an answer: Godot GLTF physics class, not a noise function.
+- GLTFPhysicsShape Description (×1): not an answer: Page text from Godot's GLTF docs, not a noise function.
+- GLTFSkeleton (×1): not an answer: Godot GLTF skeleton class, not a noise function.
+- GLTFSkeleton Tutorials (×1): not an answer: Documentation section heading, not a noise function.
+- GLTFSkin (×1): not an answer: Godot GLTF skin class, not a noise function.
+- GLTFSkin Tutorials (×1): not an answer: Documentation section heading, not a noise function.
+- GLTFSpecGloss (×1): not an answer: Godot GLTF material extension class, not a noise function.
+- GLTFSpecGloss Description (×1): not an answer: Page text from Godot's GLTF docs, not a noise function.
+- GLTFState (×1): not an answer: Godot GLTF state class, not a noise function.
+- GLTFState Description (×1): not an answer: Page text from Godot's GLTF docs, not a noise function.
+- GLTFTexture (×1): not an answer: Godot GLTF texture class, not a noise function.
+- GLTFTexture Tutorials (×1): not an answer: Documentation section heading, not a noise function.
+- GLTFTextureSampler (×1): not an answer: Godot GLTF texture sampler class, not a noise function.
+- GLTFTextureSampler Description (×1): not an answer: Page text from Godot's GLTF docs, not a noise function.
+- GPU (×1): not an answer: Hardware processor, not a noise function.
+- GPU GPU optimization Introduction (×1): not an answer: Documentation heading text, not a noise function.
+- GPU optimization (×1): not an answer: Performance topic, not a noise function.
+- GPUParticles2D (×1): not an answer: Godot particle system node, not a noise function.
+- GPUParticles2D Description (×1): not an answer: Page text from Godot's docs, not a noise function.
+- GPUParticles3D (×1): not an answer: Godot particle system node, not a noise function.
+- GPUParticles3D Description (×1): not an answer: Page text from Godot's docs, not a noise function.
+- GPUParticlesAttractor3D (×1): not an answer: Godot particle attractor node, not a noise function.
+- GPUParticlesAttractor3D Description (×1): not an answer: Page text from Godot's docs, not a noise function.
+- GPUParticlesAttractorBox3D (×1): not an answer: Godot particle attractor box node, not a noise function.
+- GPUParticlesAttractorBox3D Description (×1): not an answer: Godot documentation heading for a particle attractor node, not a noise function.
+- GPUParticlesAttractorSphere3D (×1): not an answer: Godot particle attractor node class, not a noise function.
+- GPUParticlesAttractorSphere3D Description (×1): not an answer: Godot documentation heading for a particle attractor node, not a noise function.
+- GPUParticlesAttractorVectorField3D (×1): not an answer: Godot particle attractor node class, not a noise function.
+- GPUParticlesAttractorVectorField3D Description (×1): not an answer: Godot documentation heading for a particle attractor node, not a noise function.
+- GPUParticlesCollision3D (×1): not an answer: Godot particle collision node class, not a noise function.
+- GPUParticlesCollision3D Description (×1): not an answer: Godot documentation heading for a particle collision node, not a noise function.
+- GPUParticlesCollisionBox3D (×1): not an answer: Godot particle collision node class, not a noise function.
+- GPUParticlesCollisionBox3D Description (×1): not an answer: Godot documentation heading for a particle collision node, not a noise function.
+- GPUParticlesCollisionHeightField3D (×1): not an answer: Godot particle collision node class, not a noise function.
+- GPUParticlesCollisionHeightField3D Description (×1): not an answer: Godot documentation heading for a particle collision node, not a noise function.
+- GPUParticlesCollisionSDF3D (×1): not an answer: Godot particle collision node class, not a noise function.
+- GPUParticlesCollisionSDF3D Description (×1): not an answer: Godot documentation heading for a particle collision node, not a noise function.
+- GPUParticlesCollisionSphere3D (×1): not an answer: Godot particle collision node class, not a noise function.
+- GPUParticlesCollisionSphere3D Description (×1): not an answer: Godot documentation heading for a particle collision node, not a noise function.
+- GUI (×1): not an answer: Abbreviation for graphical user interface, not a noise function.
+- GUI nodes (×1): not an answer: Godot documentation topic about interface nodes, not a noise function.
+- GUI skinning and themes (×1): not an answer: Godot documentation topic about interface styling, not a noise function.
+- GUI system (×1): not an answer: Generic interface term, not a noise function.
+- Game embedding (×1): not an answer: Godot documentation topic about embedding games, not a noise function.
+- Game embedding Configuring game embedding (×1): not an answer: Godot documentation page heading, not a noise function.
+- Gamepads (×1): not an answer: Input devices, not a noise function.
+- Games and internationalization (×1): not an answer: Godot documentation topic about localisation, not a noise function.
+- General definition (×1): not an answer: Generic phrase from documentation text, not a noise function.
+- General differences between C# and GDScript (×1): not an answer: Godot documentation page title about languages, not a noise function.
+- General optimization tips (×1): not an answer: A generic phrase about optimization, not a noise function.
+- General settings (×1): not an answer: A generic phrase about configuration, not a noise function.
+- General store questions (×1): not an answer: A generic phrase about shopping, not a noise function.
+- Generate a self-signed certificate (×1): not an answer: A task description for TLS certificates, not a noise function.
+- Generate the glue (×1): not an answer: A phrase with no connection to noise functions.
+- Generated geometry (×1): not an answer: A generic phrase about 3D geometry, not a noise function.
+- Generating PCK files (×1): not an answer: A Godot export task, not a noise function.
+- Generating Patch PCK files (×1): not an answer: A Godot export task, not a noise function.
+- Generating a rectangle (×1): not an answer: A geometry task, not a noise function.
+- Generating a sphere (×1): not an answer: A geometry task, not a noise function.
+- Generating accumulation motion blur with FFmpeg (×1): not an answer: A video-effects tutorial title, not a noise function.
+- Generating export templates (×1): not an answer: A Godot documentation topic, not a noise function.
+- Generating mesh LOD (×1): not an answer: A level-of-detail task, not a noise function.
+- Generic6DOFJoint3D (×1): not an answer: A Godot physics joint class, not a noise function.
+- Generic6DOFJoint3D Description (×1): not an answer: A Godot documentation section, not a noise function.
+- Geometric functions (×1): not an answer: A generic maths category, not a named noise function.
+- Geometry2D (×1): not an answer: A Godot utility class, not a noise function.
+- Geometry2D Description (×1): not an answer: A Godot documentation section, not a noise function.
+- Geometry3D (×1): not an answer: A Godot utility class, not a noise function.
+- Geometry3D Description (×1): not an answer: A Godot documentation section, not a noise function.
+- GeometryInstance3D (×1): not an answer: A Godot node class, not a noise function.
+- GeometryInstance3D Description (×1): not an answer: A Godot documentation section, not a noise function.
+- George Drettakis (×1): not an answer: A person, a computer graphics researcher, not a noise function.
+- Get a random array element (×1): not an answer: A programming task, not a noise function.
+- Get a random dictionary value (×1): not an answer: A programming task, not a noise function.
+- Get project/editor settings (×1): not an answer: A Godot documentation page title, not a noise function.
+- Getting Native Debug symbols for custom builds (×1): not an answer: A Godot documentation page title about debugging builds, not a noise function.
+- Getting Native Debug symbols for official templates (×1): not an answer: A Godot documentation page title about debugging templates, not a noise function.
+- Getting a random number (×1): not an answer: A Godot documentation page title about random number generation, not a named noise function.
+- Getting data from the servers (×1): not an answer: A networking topic, not a noise function.
+- Getting nodes (×1): not an answer: A Godot scene-tree topic, not a noise function.
+- Getting notified when arrays or dictionaries change (×1): not an answer: A Godot documentation page title about change notifications, not a noise function.
+- Getting notified when resources change (×1): not an answer: A Godot documentation page title about change notifications, not a noise function.
+- Getting started (×1): not an answer: A generic documentation heading, not a noise function.
+- Getting started Workflow overview (×1): not an answer: A documentation page heading, not a noise function.
+- Getting the source (×1): not an answer: A build or download instruction, not a noise function.
+- Ghost collisions (×1): not an answer: A physics or game-development problem, not a noise function.
+- Git LFS (×1): not an answer: A Git extension for large files, not a noise function.
+- Global Illumination (×1): not an answer: A rendering lighting technique, not a noise function.
+- Global built-ins (×1): not an answer: A Godot scripting topic, not a noise function.
+- Global canvas transform (×1): not an answer: A 2D rendering transform, not a noise function.
+- Global illumination (×1): not an answer: A rendering lighting technique, not a noise function.
+- Global illumination Introduction to global illumination (×1): not an answer: A documentation page title about lighting, not a noise function.
+- Global scope (×1): not an answer: A programming scope concept, not a noise function.
+- Global scope versus RandomNumberGenerator class (×1): not an answer: A documentation page title comparing scopes and a class, not a noise function.
+- Globals (×1): not an answer: A generic term for global variables, not a noise function.
+- Globals @GDScript Description (×1): not an answer: A Godot documentation page heading, not a noise function.
+- Godot 2D coordinate systems (×1): not an answer: A Godot documentation topic, not a noise function.
+- Godot API for C# (×1): not an answer: A Godot documentation topic, not a noise function.
+- Godot API for C# C# API differences to GDScript (×1): not an answer: A Godot documentation page title, not a noise function.
+- Godot Android library (×1): not an answer: Refers to a Godot engine software component, not a noise function.
+- Godot Android plugins (×1): not an answer: Refers to Godot engine extensions, not a noise function.
+- Godot Android plugins Introduction (×1): not an answer: Documentation page title from the Godot manual, not a noise function.
+- Godot Engine (×1): not an answer: Name of a game engine, not a noise function.
+- Godot Engine 4.7 documentation in English (×1): not an answer: Documentation title, not a noise function.
+- Godot OpenXR vendor plugin (×1): not an answer: Godot XR plugin, not a noise function.
+- Godot XR Tools (×1): not an answer: Godot VR toolkit, not a noise function.
+- Godot XR Tools Introducing XR tools Installing XR Tools (×1): not an answer: Documentation page text, not a noise function.
+- Godot editor (×1): not an answer: Godot engine application component, not a noise function.
+- Godot file formats (×1): not an answer: Godot documentation topic, not a noise function.
+- Godot interfaces (×1): not an answer: Godot documentation topic, not a noise function.
+- Godot interfaces Acquiring object references (×1): not an answer: Documentation page text, not a noise function.
+- Godot notifications (×1): not an answer: Godot engine messaging feature, not a noise function.
+- Godot release policy (×1): not an answer: Godot project policy document, not a noise function.
+- Godot release policy Godot versioning (×1): not an answer: Documentation page text, not a noise function.
+- Godot versioning (×1): not an answer: Godot version numbering topic, not a noise function.
+- Godot's architecture overview (×1): not an answer: Godot documentation page, not a noise function.
+- Godot's design philosophy (×1): not an answer: Godot documentation page, not a noise function.
+- GodotInstance (×1): not an answer: Godot embedding API class, not a noise function.
+- GodotInstance Description (×1): not an answer: API documentation text, not a noise function.
+- Going beyond (×1): not an answer: Documentation page text, not a noise function.
+- Going further (×1): not an answer: Documentation page text, not a noise function.
+- Going further Exploring the manual (×1): not an answer: Documentation page text, not a noise function.
+- Gradient (×1): the model's name 'Gradient noise' is already in the bank: Bare category term; it could mean gradient noise, but it names no specific function, so a reviewer should decide.
+- Gradient Description (×1): not an answer: Documentation text, not a noise function.
+- GradientTexture1D (×1): not an answer: A Godot texture class that stores a color gradient, not a noise function.
+- GradientTexture1D Description (×1): not an answer: Documentation page text, not a noise function.
+- GradientTexture2D (×1): not an answer: A Godot texture class for 2D color gradients, not a noise function.
+- GradientTexture2D Description (×1): not an answer: Documentation page text, not a noise function.
+- Gradle Android build (×1): not an answer: A build process for Android apps, not a noise function.
+- Gradle builds for Android (×1): not an answer: A build process for Android apps, not a noise function.
+- GraphEdit (×1): not an answer: A Godot UI control for node graphs, not a noise function.
+- GraphEdit Description (×1): not an answer: Documentation page text, not a noise function.
+- GraphElement (×1): not an answer: A Godot UI node class for graph elements, not a noise function.
+- GraphElement Description (×1): not an answer: Documentation page text, not a noise function.
+- GraphFrame (×1): not an answer: A Godot UI node class for grouping graph nodes, not a noise function.
+- GraphFrame Description (×1): not an answer: Documentation page text, not a noise function.
+- GraphNode (×1): not an answer: A Godot UI node class for graph nodes, not a noise function.
+- GraphNode Description (×1): not an answer: Documentation page text, not a noise function.
+- GridContainer (×1): not an answer: A Godot layout container class, not a noise function.
+- GridContainer Description (×1): not an answer: Documentation page text, not a noise function.
+- GridMap (×1): not an answer: A Godot 3D grid-based tile node, not a noise function.
+- GridMap Description (×1): not an answer: Documentation page text, not a noise function.
+- GridMapEditorPlugin (×1): not an answer: A Godot editor plugin class, not a noise function.
+- GridMapEditorPlugin Description (×1): not an answer: Documentation page text, not a noise function.
+- GrooveJoint2D (×1): not an answer: A Godot 2D physics joint class, not a noise function.
+- GrooveJoint2D Description (×1): not an answer: Documentation page text, not a noise function.
+- Grouping exports (×1): not an answer: A Godot editor feature for organizing exported properties, not a noise function.
+- Groups (×1): not an answer: A general scene-organization concept, not a noise function.
+- Groups Managing groups (×1): not an answer: Documentation page text, not a noise function.
+- Grow (×1): not an answer: A generic verb, not a named noise function.
+- Gyroscope (×1): not an answer: A sensor device, not a noise function.
+- HAL (×1): not an answer: An acronym or fictional computer, not a noise function.
+- HAL Id (×1): not an answer: An identifier for the HAL open archive, not a noise function.
+- HAL SHS (×1): not an answer: A HAL open-archive collection for human and social sciences, not a noise function.
+- HAL Thèses (×1): not an answer: A HAL open-archive collection of theses, not a noise function.
+- HAL science ouverte (×1): not an answer: The name of the HAL open-science archive, not a noise function.
+- HBoxContainer (×1): not an answer: A Godot UI layout container, not a noise function.
+- HBoxContainer Description (×1): not an answer: Documentation page text for a Godot UI container, not a noise function.
+- HDR output (×1): not an answer: A display rendering feature, not a noise function.
+- HDR output Enabling HDR output in your project (×1): not an answer: Documentation page text about HDR output, not a noise function.
+- HDR output fundamentals (×1): not an answer: Documentation page text about HDR output, not a noise function.
+- HDR output in the Godot editor (×1): not an answer: Documentation page text about HDR output, not a noise function.
+- HFlowContainer (×1): not an answer: A Godot UI layout container, not a noise function.
+- HFlowContainer Description (×1): not an answer: Documentation page text for a Godot UI container, not a noise function.
+- HMACContext (×1): not an answer: A cryptographic message-authentication context, not a noise function.
+- HMACContext Description (×1): not an answer: Documentation page text for an HMAC context, not a noise function.
+- HScrollBar (×1): not an answer: A Godot UI scrollbar control, not a noise function.
+- HScrollBar Description (×1): not an answer: Documentation page text for a Godot scrollbar, not a noise function.
+- HSeparator (×1): not an answer: A Godot UI separator control, not a noise function.
+- HSeparator Description (×1): not an answer: Documentation page text for a Godot separator, not a noise function.
+- HSlider (×1): not an answer: A Godot UI slider control, not a noise function.
+- HSlider Description (×1): not an answer: Documentation page text for a Godot slider, not a noise function.
+- HSplitContainer (×1): not an answer: A Godot UI split container, not a noise function.
+- HSplitContainer Description (×1): not an answer: Documentation page text for a Godot split container, not a noise function.
+- HTC Tracker support (×1): not an answer: A VR hardware tracking feature, not a noise function.
+- HTML5 (×1): not an answer: A web markup standard, not a noise function.
+- HTML5 and WebSocket (×1): not an answer: Web platform technologies, not a noise function.
+- HTML5 shell class reference (×1): not an answer: A Godot documentation page title, not a noise function.
+- HTML5 shell class reference Engine (×1): not an answer: A Godot documentation page title, not a noise function.
+- HTTP client class (×1): not an answer: A networking class concept, not a noise function.
+- HTTP requests in Godot (×1): not an answer: A Godot documentation topic, not a noise function.
+- HTTPClient (×1): not an answer: A Godot networking class, not a noise function.
+- HTTPClient Description (×1): not an answer: A Godot documentation section, not a noise function.
+- HTTPRequest (×1): not an answer: A Godot networking node, not a noise function.
+- HTTPRequest Description (×1): not an answer: A Godot documentation section, not a noise function.
+- Hal Monitor (×1): not an answer: A monitoring tool or process name, not a noise function.
+- Handling aspect ratios (×1): not an answer: A display-handling documentation topic, not a noise function.
+- Handling compatibility breakages (×1): not an answer: A documentation topic about version upgrades, not a noise function.
+- Handling compatibility breakages A practical example (×1): not an answer: A documentation section title, not a noise function.
+- Handling missing tiles (×1): not an answer: A tilemap documentation topic, not a noise function.
+- Handling quit requests (×1): not an answer: A documentation topic about application exit, not a noise function.
+- Handling quit requests Quitting (×1): not an answer: A documentation section title, not a noise function.
+- Handling resizing and different aspect ratios (×1): not an answer: A display-handling documentation topic, not a noise function.
+- Handling the notification (×1): not an answer: A documentation topic about event notifications, not a noise function.
+- Handling tile connections automatically using terrains (×1): not an answer: A tilemap documentation topic, not a noise function.
+- Handling user input (×1): not an answer: A generic input-handling topic, not a noise function.
+- Handling user input safely (×1): not an answer: A security or input-handling topic, not a noise function.
+- HardLimiter (×1): not an answer: An audio dynamics processor, not a noise function.
+- Hardened Runtime Entitlements (×1): not an answer: A macOS code-signing concept, not a noise function.
+- Hardware display coordinates (×1): not an answer: A display-space coordinate concept, not a noise function.
+- Hardware support (×1): not an answer: Generic phrase about hardware, not a noise function.
+- Hardware/OS-specific (×1): not an answer: Describes platform dependence, not a noise function.
+- HashingContext (×1): not an answer: A Godot class for cryptographic hashing, not procedural noise.
+- HashingContext Description (×1): not an answer: Documentation heading for the HashingContext class, not a noise function.
+- Header (×1): not an answer: Generic term for a page or file header, not a noise function.
+- Heads up display (×1): not an answer: A UI overlay concept, not a noise function.
+- Heads up display ScoreLabel (×1): not an answer: A UI label in a HUD, not a noise function.
+- Height (×1): not an answer: A dimension property, not a noise function.
+- HeightMapShape3D (×1): not an answer: A Godot collision shape built from height data, not a noise function.
+- HeightMapShape3D Description (×1): not an answer: Documentation heading for HeightMapShape3D, not a noise function.
+- Hello (×1): not an answer: A greeting, not a noise function.
+- High dynamic range lighting (×1): not an answer: A rendering technique, not a noise function.
+- High dynamic range lighting Introduction (×1): not an answer: Documentation heading for an HDR lighting topic, not a noise function.
+- High dynamic range support (×1): not an answer: Refers to HDR display or rendering capability, not a noise function.
+- High-level multiplayer (×1): not an answer: A networking API concept, not a noise function.
+- High-level vs low-level API (×1): not an answer: A general API design comparison, not a noise function.
+- HighPassFilter (×1): not an answer: An audio filter, not a procedural noise function.
+- HighShelfFilter (×1): not an answer: An audio equalizer filter, not a procedural noise function.
+- HingeJoint3D (×1): not an answer: A Godot physics joint, not a noise function.
+- HingeJoint3D Description (×1): not an answer: Documentation heading for HingeJoint3D, not a noise function.
+- Hitbox with the Area node (×1): not an answer: A collision setup tutorial topic, not a noise function.
+- Hole punching (×1): not an answer: A NAT traversal networking technique, not a noise function.
+- Homepage (×1): not an answer: A web page term, not a noise function.
+- Host file system (×1): not an answer: An OS or virtualization storage concept, not a noise function.
+- Hosting considerations (×1): not an answer: A hosting-topic phrase, not a noise function.
+- Hotspot (×1): not an answer: A networking or memory term, not a noise function.
+- How can I extend Godot? (×1): not an answer: A documentation question, not a noise function.
+- How can I support Godot development or contribute? (×1): not an answer: A documentation question, not a noise function.
+- How does it all work in 3D? (×1): not an answer: A documentation question, not a noise function.
+- How does it work and look? (×1): not an answer: A page heading, not a noise function.
+- How does it work? (×1): not an answer: A generic question, not a noise function.
+- How it works (×1): not an answer: A generic phrase, not a noise function.
+- How large world coordinates work (×1): not an answer: A documentation topic, not a noise function.
+- How occlusion culling works in Godot (×1): not an answer: A documentation topic, not a noise function.
+- How pausing works (×1): not an answer: A documentation topic, not a noise function.
+- How scripts work in the engine (×1): not an answer: A documentation topic, not a noise function.
+- How to build relationships effectively (×1): not an answer: A self-help phrase, not a noise function.
+- How to control a rigid body (×1): not an answer: A physics how-to, not a noise function.
+- How to edit class XML (×1): not an answer: A documentation how-to, not a noise function.
+- How to read the Godot API (×1): not an answer: A documentation how-to, not a noise function.
+- How to use @tool (×1): not an answer: A documentation how-to, not a noise function.
+- How to use static typing (×1): not an answer: A programming how-to, not a noise function.
+- I found a bug in the store website (×1): not an answer: A bug report sentence, not a noise function.
+- I have a great idea for Godot. How can I share it? (×1): not an answer: A community question, not a noise function.
+- I would like to contribute! How can I get started? (×1): not an answer: A community question, not a noise function.
+- I/O (×1): not an answer: Input/output, not a noise function.
+- IK chains (×1): not an answer: Inverse kinematics chains, not a noise function.
+- IKModifier3D (×1): not an answer: A Godot inverse kinematics class, not a noise function.
+- IKModifier3D Description (×1): not an answer: A Godot class docs heading, not a noise function.
+- INRIA (×1): not an answer: INRIA is a French research institute, not a noise function.
+- INRIA2 (×1): not an answer: INRIA2 is not a noise function or any recognised noise name.
+- IP (×1): not an answer: IP usually means the Internet Protocol, not a noise function.
+- IP Description (×1): not an answer: This is page text, not a noise function.
+- ISBN (×1): not an answer: ISBN is a book identifier standard, not a noise function.
+- Icon optimization (×1): not an answer: This is a documentation heading, not a noise function.
+- Icons section (×1): not an answer: This is a documentation heading, not a noise function.
+- IdHAL (×1): not an answer: IdHAL is a HAL repository identifier, not a noise function.
+- Identifiant DOI (×1): not an answer: This is a French phrase for a DOI identifier, not a noise function.
+- Identifiant HAL du dépôt (×1): not an answer: This is a French repository-identifier phrase, not a noise function.
+- Identifiant interne du contributeur/déposant (×1): not an answer: This is a French form-field label, not a noise function.
+- Identifiers (×1): not an answer: This is a generic word, not a noise function.
+- Identify persistent objects (×1): not an answer: This is a documentation phrase, not a noise function.
+- Idle and Physics Processing (×1): not an answer: This is Godot documentation page text, not a noise function.
+- If node (×1): not an answer: This is a logic or visual-scripting node, not a noise function.
+- If you do not have an Apple Developer ID Certificate (×1): not an answer: This is documentation page text, not a noise function.
+- Ignoring object and library files (×1): not an answer: This is a version-control instruction, not a noise function.
+- Ignoring specific folders (×1): not an answer: This is a version-control instruction, not a noise function.
+- Image (×1): not an answer: Image is a generic word, not a noise function.
+- Image Description (×1): not an answer: This is page text, not a noise function.
+- ImageFormatLoader (×1): not an answer: This is a Godot image-loading class, not a noise function.
+- ImageFormatLoader Description (×1): not an answer: This is documentation page text, not a noise function.
+- ImageFormatLoaderExtension (×1): not an answer: This is a Godot image-loader class, not a noise function.
+- ImageFormatLoaderExtension Description (×1): not an answer: This is documentation page text, not a noise function.
+- ImageTexture (×1): not an answer: This is a Godot texture class, not a noise function.
+- ImageTexture Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- ImageTexture3D (×1): not an answer: This is a Godot texture class, not a noise function.
+- ImageTexture3D Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- ImageTextureLayered (×1): not an answer: This is a Godot texture class, not a noise function.
+- ImageTextureLayered Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Images (×1): not an answer: This is a generic word for picture files, not a noise function.
+- Immediate geometry (×1): not an answer: This is a rendering concept or documentation heading, not a noise function.
+- ImmediateMesh (×1): not an answer: This is a Godot mesh class, not a noise function.
+- ImmediateMesh Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Implementation (×1): not an answer: This is a generic word for a realisation of something, not a noise function.
+- Implicitly typed local variables (×1): not an answer: This is a programming-language feature, not a noise function.
+- Import (×1): not an answer: This is a generic term for loading data, not a noise function.
+- Import configuration (×1): not an answer: This is a generic software or documentation heading, not a noise function.
+- Import configuration Import workflows (×1): not an answer: This is a documentation page heading, not a noise function.
+- Import options (×1): not an answer: This is a generic software or documentation heading, not a noise function.
+- Import options Compress > Mode (×1): not an answer: This is a documentation UI path, not a noise function.
+- Import options for custom icons (×1): not an answer: This is a documentation heading, not a noise function.
+- Import options for custom icons Scaling for hiDPI displays (×1): not an answer: This is a documentation heading, not a noise function.
+- Import plugins (×1): not an answer: This is a generic software feature heading, not a noise function.
+- Import plugins Introduction (×1): not an answer: This is a documentation page heading, not a noise function.
+- Import process (×1): not an answer: This is a generic term for a data-loading procedure, not a noise function.
+- Import workflows (×1): not an answer: This is a generic documentation heading, not a noise function.
+- Important information (×1): not an answer: This is generic page text, not a noise function.
+- ImporterMesh (×1): not an answer: This is a Godot mesh class, not a noise function.
+- ImporterMesh Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- ImporterMeshInstance3D (×1): not an answer: This is a Godot 3D node class for importing meshes, not a noise function.
+- ImporterMeshInstance3D Properties (×1): not an answer: This is a Godot documentation section about a mesh importer node, not a noise function.
+- Importing (×1): not an answer: This is a generic word about asset import, not a noise function.
+- Importing .blend files directly within Godot (×1): not an answer: This is a Godot asset-import how-to heading, not a noise function.
+- Importing 3D scenes (×1): not an answer: This is a Godot asset-import topic, not a noise function.
+- Importing FBX files in Godot (×1): not an answer: This is a Godot asset-import how-to heading, not a noise function.
+- Importing Ignoring specific folders (×1): not an answer: This is a Godot import-settings heading, not a noise function.
+- Importing OBJ files in Godot (×1): not an answer: This is a Godot asset-import how-to heading, not a noise function.
+- Importing SVG images with text (×1): not an answer: This is a Godot asset-import topic, not a noise function.
+- Importing a project (×1): not an answer: This is a generic project-import action, not a noise function.
+- Importing assets in Godot (×1): not an answer: This is a generic Godot asset-import topic, not a noise function.
+- Importing audio samples (×1): not an answer: This is a Godot asset-import topic, not a noise function.
+- Importing audio samples Supported audio formats (×1): not an answer: This is a Godot documentation heading about audio formats, not a noise function.
+- Importing images (×1): not an answer: This is a generic asset-import topic, not a noise function.
+- Importing images Supported image formats (×1): not an answer: This is a Godot documentation heading about image formats, not a noise function.
+- Importing textures (×1): not an answer: This is a Godot asset-import topic, not a noise function.
+- Importing textures Changing import type (×1): not an answer: This is a Godot documentation heading about import settings, not a noise function.
+- Importing the project (×1): not an answer: This is a generic project-import action, not a noise function.
+- Importing translations (×1): not an answer: This is a Godot localization topic, not a noise function.
+- Importing translations Games and internationalization (×1): not an answer: This is a Godot documentation heading about localization, not a noise function.
+- Improve formatting with BBCode style tags (×1): not an answer: This is a text-formatting instruction, not a noise function.
+- Improving the shader (×1): not an answer: This is a generic shader-optimization phrase, not a noise function.
+- In practice (×1): not an answer: This is a generic phrase, not a noise function.
+- In the editor (×1): not an answer: This is a generic phrase about the Godot editor, not a noise function.
+- Inclusion (×1): not an answer: This is a generic word, not a noise function.
+- Inclusion Credits screen (×1): not an answer: A UI screen name, not a noise function.
+- Indentation (×1): not an answer: A code-formatting concept, not a noise function.
+- Individual images with AnimatedSprite2D (×1): not an answer: Godot documentation text about sprite animation, not a noise function.
+- Infinite repeat (×1): not an answer: A loop or animation setting, not a noise function.
+- Infrastructure de recherche (×1): not an answer: French for 'research infrastructure', not a noise function.
+- Inheritance (×1): not an answer: An object-oriented programming concept, not a noise function.
+- Inheritance class tree (×1): not an answer: Godot documentation heading, not a noise function.
+- Inheritance class tree Object (×1): not an answer: Godot documentation page text, not a noise function.
+- Initializing the extension (×1): not an answer: Documentation phrase about setup, not a noise function.
+- Initializing the network (×1): not an answer: Documentation phrase about networking setup, not a noise function.
+- Initializing the plugin (×1): not an answer: Documentation phrase about setup, not a noise function.
+- Input (×1): not an answer: A general concept for user input, not a noise function.
+- Input Description (×1): not an answer: Documentation heading, not a noise function.
+- Input actions (×1): not an answer: A Godot input-mapping concept, not a noise function.
+- Input events (×1): not an answer: A general input concept, not a noise function.
+- Input examples (×1): not an answer: Documentation heading, not a noise function.
+- Input examples Introduction (×1): not an answer: Documentation page text, not a noise function.
+- Input handling (×1): not an answer: A general input concept, not a noise function.
+- Input handling Using InputEvent What is it? (×1): not an answer: Documentation page text, not a noise function.
+- Input lag (×1): not an answer: A latency problem, not a noise function.
+- Input lag Project configuration (×1): not an answer: Documentation text, not a noise function.
+- InputEvent (×1): not an answer: A Godot input class, not a noise function.
+- InputEvent Description (×1): not an answer: Godot documentation text, not a noise function.
+- InputEventAction (×1): not an answer: A Godot input class, not a noise function.
+- InputEventAction Description (×1): not an answer: Godot documentation text, not a noise function.
+- InputEventFromWindow (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventFromWindow Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventGesture (×1): not an answer: A Godot input event base class, not a noise function.
+- InputEventGesture Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventJoypadButton (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventJoypadButton Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventJoypadMotion (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventJoypadMotion Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventKey (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventKey Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventMIDI (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventMIDI Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventMagnifyGesture (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventMagnifyGesture Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventMouse (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventMouse Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventMouseButton (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventMouseButton Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventMouseMotion (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventMouseMotion Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventPanGesture (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventPanGesture Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventScreenDrag (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventScreenDrag Description (×1): not an answer: Documentation page text for a Godot input event class, not a noise function.
+- InputEventScreenTouch (×1): not an answer: A Godot input event class, not a noise function.
+- InputEventScreenTouch Description (×1): not an answer: Godot docs page for an input class, not a noise function.
+- InputEventShortcut (×1): not an answer: Godot input-event class, not a noise function.
+- InputEventShortcut Description (×1): not an answer: Godot docs page for an input class, not a noise function.
+- InputEventWithModifiers (×1): not an answer: Godot input-event class, not a noise function.
+- InputEventWithModifiers Description (×1): not an answer: Godot docs page for an input class, not a noise function.
+- InputMap (×1): not an answer: Godot input-mapping class, not a noise function.
+- InputMap Capturing actions (×1): not an answer: Godot docs section on input actions, not a noise function.
+- InputMap Description (×1): not an answer: Godot docs page for an input class, not a noise function.
+- Inputs (×1): not an answer: Generic term for input handling, not a noise function.
+- Inspector Dock (×1): not an answer: Godot editor UI panel, not a noise function.
+- Inspector Dock Usage (×1): not an answer: Godot editor docs page, not a noise function.
+- Inspector plugins (×1): not an answer: Godot editor plugin topic, not a noise function.
+- Inspector plugins Setting up your plugin (×1): not an answer: Godot editor plugin setup guide, not a noise function.
+- Install OpenJDK 17 (×1): not an answer: Software installation step, not a noise function.
+- Installing Direct3D 12 requirements (×1): not an answer: Installation instruction, not a noise function.
+- Installing XR Tools (×1): not an answer: Installation instruction, not a noise function.
+- Installing a plugin (×1): not an answer: Generic installation instruction, not a noise function.
+- Installing gettext tools (×1): not an answer: Installation instruction, not a noise function.
+- Installing plugins (×1): not an answer: Generic installation instruction, not a noise function.
+- Installing the Godot editor APK (×1): not an answer: Installation instruction, not a noise function.
+- Installing the vendors plugin (×1): not an answer: Installation instruction, not a noise function.
+- InstancePlaceholder (×1): not an answer: Godot scene-placeholder class, not a noise function.
+- InstancePlaceholder Description (×1): not an answer: Godot docs page for a scene class, not a noise function.
+- Instancing scenes (×1): not an answer: Godot docs topic on scenes, not a noise function.
+- Instancing with signals (×1): not an answer: Godot docs topic on scenes and signals, not a noise function.
+- Instancing with signals Shooting example (×1): not an answer: A Godot tutorial page title, not a noise function.
+- Instantiating a Mesh into 3D space (×1): not an answer: A rendering or scene operation, not a noise function.
+- Instantiating nodes (×1): not an answer: A scene-graph operation, not a noise function.
+- Instruments (×1): not an answer: A generic term or profiling tool, not a noise function.
+- Integrated class reference (×1): not an answer: A documentation section name, not a noise function.
+- Integrating and sharing the icons (×1): not an answer: A documentation phrase, not a noise function.
+- Integrating with Android APIs (×1): not an answer: A platform integration topic, not a noise function.
+- Integration tests for GDScript (×1): not an answer: A testing topic, not a noise function.
+- Interacting with JavaScript (×1): not an answer: A web-integration topic, not a noise function.
+- Interacting with light (×1): not an answer: A rendering concept, not a noise function.
+- Interacting with the browser and JavaScript (×1): not an answer: A web-integration topic, not a noise function.
+- Interacting with the inspector (×1): not an answer: An editor usage topic, not a noise function.
+- Interface (×1): not an answer: A generic programming term, not a noise function.
+- Internal rendering architecture (×1): not an answer: A documentation section name, not a noise function.
+- Internal rendering architecture Rendering methods Forward+ (×1): not an answer: A documentation page heading, not a noise function.
+- Internal resources (×1): not an answer: A generic engine concept, not a noise function.
+- Internal vertices (×1): not an answer: A mesh or geometry term, not a noise function.
+- Internationalization (×1): not an answer: A localisation concept, not a noise function.
+- Internationalization Internationalizing games Introduction (×1): not an answer: A documentation page heading, not a noise function.
+- Internationalize a string (×1): not an answer: A localisation task, not a noise function.
+- Internationalizing games (×1): not an answer: A localisation topic, not a noise function.
+- Interpolating with quaternions (×1): not an answer: A rotation technique, not a noise function.
+- Interpolation (×1): not an answer: A general numerical technique, not a named noise function.
+- Interpolation Vector interpolation (×1): not an answer: A documentation heading about interpolation, not a noise function.
+- Interpolation qualifiers (×1): not an answer: GLSL shader qualifiers, not a noise function.
+- IntervalTweener (×1): not an answer: It is a Godot tweening class, not a noise function.
+- IntervalTweener Description (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Intro (×1): not an answer: It is a generic word, not a noise function.
+- Introducing XR tools (×1): not an answer: It is Godot documentation page text, not a noise function.
+- Introducing transforms (×1): not an answer: It is Godot documentation page text, not a noise function.
+- Introducing transforms Manipulating transforms (×1): not an answer: It is Godot documentation page text, not a noise function.
+- Introduction (×1): not an answer: It is a generic word, not a noise function.
+- Introduction Introduction to Godot What is Godot? (×1): not an answer: It is Godot documentation page text, not a noise function.
+- Introduction Physics ticks and rendered frames (×1): not an answer: It is Godot documentation page text, not a noise function.
+- Introduction to 2D (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to 3D (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to CSG nodes (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to GUI skinning (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to Godot (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to editor development (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to global illumination (×1): not an answer: It is a rendering topic heading, not a noise function.
+- Introduction to shaders (×1): not an answer: It is a documentation heading, not a noise function.
+- Introduction to the XR system in Godot (×1): not an answer: It is a Godot documentation heading, not a noise function.
+- Introduction to the animation features (×1): not an answer: It is a documentation heading, not a noise function.
+- Introduction to the buildsystem (×1): not an answer: It is a documentation heading, not a noise function.
+- Introduction to the buildsystem Using multi-threading (×1): not an answer: It is documentation page text, not a noise function.
+- Inverting a transformation matrix (×1): not an answer: It is a linear algebra operation, not a noise function.
+- Is it possible to use Godot as a library? (×1): not an answer: It is an FAQ question, not a noise function.
+- Is it possible to use Godot to create non-game applications? (×1): not an answer: It is an FAQ question, not a noise function.
+- Is the Godot editor a portable application? (×1): not an answer: It is an FAQ question, not a noise function.
+- Is there a size limit? (×1): not an answer: A question, not a noise function.
+- ItemList (×1): not an answer: Godot UI control class, not a noise function.
+- ItemList Description (×1): not an answer: Godot documentation page text, not a noise function.
+- IterateIK3D (×1): not an answer: Godot inverse-kinematics class, not a noise function.
+- IterateIK3D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- J.P. Lewis (×1): not an answer: A researcher's name; he is not a noise function.
+- JNISingleton (×1): not an answer: Godot Android plugin class, not a noise function.
+- JNISingleton Description (×1): not an answer: Godot documentation page text, not a noise function.
+- JSON (×1): not an answer: A data format, not a noise function.
+- JSON Description (×1): not an answer: Page text, not a noise function.
+- JSON limitations (×1): not an answer: A topic about a data format, not a noise function.
+- JSON vs binary serialization (×1): not an answer: A comparison topic, not a noise function.
+- JSON vs binary serialization JSON limitations (×1): not an answer: Concatenated topic text, not a noise function.
+- JSONRPC (×1): not an answer: A remote procedure call protocol, not a noise function.
+- JSONRPC Description (×1): not an answer: Page text, not a noise function.
+- JacobianIK3D (×1): not an answer: Godot inverse-kinematics class, not a noise function.
+- JacobianIK3D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- JavaClass (×1): not an answer: A Java language concept, not a noise function.
+- JavaClass Description (×1): not an answer: Page text, not a noise function.
+- JavaClassWrapper (×1): not an answer: Godot Android/Java bridge class, not a noise function.
+- JavaClassWrapper Description (×1): not an answer: Godot documentation page text, not a noise function.
+- JavaObject (×1): not an answer: Godot Java bridge class, not a noise function.
+- JavaObject Description (×1): not an answer: Godot documentation page text, not a noise function.
+- JavaScriptBridge (×1): not an answer: Godot web-export bridge class, not a noise function.
+- JavaScriptBridge Description (×1): not an answer: Godot documentation page text, not a noise function.
+- JavaScriptObject (×1): not an answer: A JavaScript-interop type in Haxe/GWT-style code, not a noise function.
+- JavaScriptObject Description (×1): not an answer: Documentation-style page text, not a noise function.
+- Je publie (×1): not an answer: French for 'I publish', which is page text and not a noise function.
+- JetBrains Rider (×1): not an answer: A .NET IDE, not a noise function.
+- JetBrains Rider Importing the project (×1): not an answer: Documentation page text about an IDE, not a noise function.
+- Jisc (×1): not an answer: A UK education and research technology organisation, not a noise function.
+- Jitter (×1): not an answer: A generic term for small timing or position variation, not a named noise function.
+- Joint nodes (×1): not an answer: Physics or scene-graph node types in game engines, not a noise function.
+- Joint properties (×1): not an answer: Physics joint configuration settings, not a noise function.
+- Joint2D (×1): not an answer: A 2D physics joint class in game engines, not a noise function.
+- Joint2D Description (×1): not an answer: Documentation page text about a physics joint, not a noise function.
+- Joint3D (×1): not an answer: A 3D physics joint class in game engines, not a noise function.
+- Joint3D Description (×1): not an answer: Documentation page text about a physics joint, not a noise function.
+- JointLimitation3D (×1): not an answer: A physics joint constraint class, not a noise function.
+- JointLimitation3D Description (×1): not an answer: Documentation page text about a physics constraint, not a noise function.
+- JointLimitationCone3D (×1): not an answer: A physics joint constraint class, not a noise function.
+- JointLimitationCone3D Description (×1): not an answer: Documentation page text about a physics constraint, not a noise function.
+- Jumping (×1): not an answer: A character action or game mechanic, not a noise function.
+- Jumping and squashing monsters (×1): not an answer: A game-design topic, not a noise function.
+- KDevelop (×1): not an answer: A KDE IDE, not a noise function.
+- KDevelop Importing the project (×1): not an answer: Documentation page text about an IDE, not a noise function.
+- Keeping track of the score (×1): not an answer: A game-programming task description, not a noise function.
+- Ken Perlin (×1): not an answer: The computer scientist who invented Perlin noise, so he is a person and not a noise function.
+- Keyboard events (×1): not an answer: A UI input concept, not a noise function.
+- Keyboard events Keyboard modifiers (×1): not an answer: Documentation page text about input events, not a noise function.
+- Keyboard modifiers (×1): not an answer: Input-device key modifiers, not a noise function.
+- Keyboard shortcut (×1): not an answer: UI input concept, not a noise function.
+- Keyboard/Controller Navigation and Focus (×1): not an answer: UI navigation topic, not a noise function.
+- Keyboard/Controller Navigation and Focus Node settings (×1): not an answer: Documentation section heading, not a noise function.
+- Keyframes for other properties (×1): not an answer: Animation documentation text, not a noise function.
+- Keyframing IK chains (×1): not an answer: Animation technique, not a noise function.
+- Keywords (×1): not an answer: Generic term, not a noise function.
+- Killing the player (×1): not an answer: Game-design phrase, not a noise function.
+- Killing the player Hitbox with the Area node (×1): not an answer: Game-engine tutorial text, not a noise function.
+- Kinematic RigidBody3D contacts (×1): not an answer: Physics engine topic, not a noise function.
+- Kinematic character (×1): not an answer: Physics controller concept, not a noise function.
+- KinematicCollision2D (×1): not an answer: Godot engine class, not a noise function.
+- KinematicCollision2D Description (×1): not an answer: Godot class documentation text, not a noise function.
+- KinematicCollision3D (×1): not an answer: Godot engine class, not a noise function.
+- KinematicCollision3D Description (×1): not an answer: Godot class documentation text, not a noise function.
+- Known incompatibilities (×1): not an answer: Documentation heading, not a noise function.
+- Known issues (×1): not an answer: Documentation heading, not a noise function.
+- LED color (×1): not an answer: Hardware lighting property, not a noise function.
+- LORIA (×1): not an answer: French research lab, not a noise function.
+- LORIA-ALGO (×1): not an answer: Research-lab-related term, not a noise function.
+- LSP/DAP support (×1): not an answer: Editor/debugger protocol feature, not a noise function.
+- Label (×1): not an answer: UI widget term, not a noise function.
+- Label Description (×1): not an answer: Documentation text, not a noise function.
+- Label3D (×1): not an answer: Godot 3D node, not a noise function.
+- Label3D Advantages (×1): not an answer: Documentation text, not a noise function.
+- Label3D Description (×1): not an answer: Godot documentation page heading for the Label3D node, not a noise function.
+- LabelSettings (×1): not an answer: Godot resource class for label text styling, not a noise function.
+- LabelSettings Description (×1): not an answer: Godot documentation page text for LabelSettings, not a noise function.
+- Language specification (×1): not an answer: Generic term for a language definition, not a noise function.
+- Language-based communities (×1): not an answer: Community-organisation phrase, not a noise function.
+- Langue du document (×1): not an answer: French UI label for document language, not a noise function.
+- Large levels (×1): not an answer: Game-design phrase, not a noise function.
+- Large world coordinates (×1): not an answer: Godot concept for precision of world positions, not a noise function.
+- Large world coordinates Why use large world coordinates? (×1): not an answer: Godot documentation page text, not a noise function.
+- Large worlds (×1): not an answer: Generic game-world phrase, not a noise function.
+- Leak sanitizer (×1): not an answer: LeakSanitizer is a memory-error tool, not a noise function.
+- Learn in your browser with the GDScript app (×1): not an answer: Godot documentation page text, not a noise function.
+- Learn to code with GDScript (×1): not an answer: Godot documentation page text, not a noise function.
+- Learning new features (×1): not an answer: Documentation section heading, not a noise function.
+- Learning new features Making the most of this manual (×1): not an answer: Documentation page text, not a noise function.
+- Learning to think like a programmer (×1): not an answer: Book or course title, not a noise function.
+- Learning with the community (×1): not an answer: Documentation page text, not a noise function.
+- Legal (×1): not an answer: Documentation section heading, not a noise function.
+- Level of detail (×1): not an answer: Rendering concept (LOD), not a noise function.
+- Libraries section (×1): not an answer: Documentation section heading, not a noise function.
+- Licence (×1): not an answer: Legal term, not a noise function.
+- Licenses screen (×1): not an answer: UI screen name, not a noise function.
+- Light (×1): not an answer: Generic rendering term, not a noise function.
+- Light built-ins (×1): not an answer: Documentation page text, not a noise function.
+- Light interaction with volumetric fog (×1): not an answer: Rendering feature description, not a noise function.
+- Light nodes (×1): not an answer: Generic lighting topic heading, not a noise function.
+- Light number limits (×1): not an answer: Documentation section about rendering limits, not a noise function.
+- Light processor (×1): not an answer: Not a noise function; no such named procedural noise exists.
+- Light2D (×1): not an answer: Godot 2D light node class, not a noise function.
+- Light2D Description (×1): not an answer: Documentation page text for a lighting node, not a noise function.
+- Light3D (×1): not an answer: Godot 3D light node class, not a noise function.
+- Light3D Description (×1): not an answer: Documentation page text for a lighting node, not a noise function.
+- LightOccluder2D (×1): not an answer: Godot 2D shadow-occluder node class, not a noise function.
+- LightOccluder2D Description (×1): not an answer: Documentation page text for an occluder node, not a noise function.
+- Lighting considerations (×1): not an answer: Documentation section heading, not a noise function.
+- LightmapGI (×1): not an answer: Godot baked global illumination node, not a noise function.
+- LightmapGI Description (×1): not an answer: Documentation page text for a lightmap node, not a noise function.
+- LightmapGIData (×1): not an answer: Godot lightmap resource class, not a noise function.
+- LightmapGIData Description (×1): not an answer: Documentation page text for a lightmap resource, not a noise function.
+- LightmapProbe (×1): not an answer: Godot lightmap probe node, not a noise function.
+- LightmapProbe Description (×1): not an answer: Documentation page text for a lightmap probe, not a noise function.
+- Lightmapper (×1): not an answer: Lightmap baking tool category, not a noise function.
+- Lightmapper Description (×1): not an answer: Documentation page text for the lightmapper, not a noise function.
+- LightmapperRD (×1): not an answer: Godot GPU lightmapper class, not a noise function.
+- LightmapperRD Description (×1): not an answer: Documentation page text for the GPU lightmapper, not a noise function.
+- Lightmaps (×1): not an answer: Generic lighting topic, not a noise function.
+- Lights (×1): not an answer: Generic lighting topic, not a noise function.
+- Lights and shadows (×1): not an answer: Documentation section heading, not a noise function.
+- LimitAngularVelocityModifier3D (×1): not an answer: Godot 3D skeleton modifier class, not a noise function.
+- LimitAngularVelocityModifier3D Description (×1): not an answer: Documentation page text for a skeleton modifier, not a noise function.
+- Limitations (×1): not an answer: A section heading, not a noise function.
+- Limitations & known issues (×1): not an answer: Documentation heading, not a noise function.
+- Limitations Using cookies for data persistence (×1): not an answer: Documentation page title, not a noise function.
+- Limiter (×1): not an answer: An audio dynamics effect, not a noise function.
+- Limiting editor input ranges (×1): not an answer: Documentation page title, not a noise function.
+- Line breaks and blank lines (×1): not an answer: Text formatting topic, not a noise function.
+- Line continuation (×1): not an answer: Syntax concept, not a noise function.
+- Line length (×1): not an answer: Code style metric, not a noise function.
+- Line2D (×1): not an answer: A 2D drawing node class, not a noise function.
+- Line2D Description (×1): not an answer: Documentation heading, not a noise function.
+- LineEdit (×1): not an answer: A text input widget, not a noise function.
+- LineEdit Description (×1): not an answer: Documentation heading, not a noise function.
+- Link to the license (×1): not an answer: Page text, not a noise function.
+- LinkButton (×1): not an answer: A UI button widget, not a noise function.
+- LinkButton Description (×1): not an answer: Documentation heading, not a noise function.
+- Linking (×1): not an answer: Generic term, not a noise function.
+- Linking vector values together (×1): not an answer: Documentation page title, not a noise function.
+- Links (×1): not an answer: Generic term, not a noise function.
+- Linting class reference XML files (×1): not an answer: Documentation page title, not a noise function.
+- Linux (×1): not an answer: An operating system kernel, not a noise function.
+- List of features (×1): not an answer: Documentation heading, not a noise function.
+- List of features Platforms (×1): not an answer: Documentation heading, not a noise function.
+- List of supported country codes (×1): not an answer: Reference list, not a noise function.
+- List of supported language codes (×1): not an answer: Reference list, not a noise function.
+- List of supported script codes (×1): not an answer: Reference list, not a noise function.
+- List of template placeholders (×1): not an answer: Describes a documentation list topic, not a noise function.
+- List of variant types (×1): not an answer: Refers to Godot's Variant type list, which is not a noise function.
+- Listener (×1): not an answer: A generic event or audio term, not a procedural noise function.
+- Listening to player input (×1): not an answer: A generic input-handling phrase, not a noise function.
+- Listening to player input Moving when pressing "up (×1): not an answer: A tutorial heading about input handling, not a noise function.
+- Literals (×1): not an answer: A generic programming term for fixed values, not a noise function.
+- Loading a font file (×1): not an answer: A resource-loading task, not a noise function.
+- Loading a messages file in Godot (×1): not an answer: A Godot localization task, not a noise function.
+- Loading and using an existing plugin (×1): not an answer: A plugin-usage instruction, not a noise function.
+- Loading it on GDScript (×1): not an answer: A GDScript loading instruction, not a noise function.
+- Loading resources from code (×1): not an answer: A resource-loading topic, not a noise function.
+- Loading scenes (×1): not an answer: A scene-management topic, not a noise function.
+- Loading the CSV file as a translation (×1): not an answer: A Godot translation-import task, not a noise function.
+- Loading vs. preloading (×1): not an answer: A comparison of Godot resource loading methods, not a noise function.
+- Local signaling example (×1): not an answer: A signal-handling example, not a noise function.
+- Local variables (×1): not an answer: A generic programming concept, not a noise function.
+- Locale codes (×1): not an answer: A localization identifier concept, not a noise function.
+- Locale codes List of supported language codes (×1): not an answer: A documentation list of language codes, not a noise function.
+- Locale vs. language (×1): not an answer: A localization concept comparison, not a noise function.
+- Localization using gettext (×1): not an answer: A translation-workflow topic, not a noise function.
+- Localization using spreadsheets (×1): not an answer: A translation-workflow topic, not a noise function.
+- Localizing icons and images (×1): not an answer: A localization task for assets, not a noise function.
+- Localizing numbers (×1): not an answer: A number-formatting localization topic, not a noise function.
+- Localizing resources (×1): not an answer: A localization topic, not a noise function.
+- Locating the templates (×1): not an answer: A file-location instruction, not a noise function.
+- Logger (×1): not an answer: A logging utility, not a noise function.
+- Logger Description (×1): not an answer: Page text about logging, not a noise function.
+- Logging (×1): not an answer: A general programming practice, not a noise function.
+- Logging Printing messages (×1): not an answer: Describes printing log messages, not a noise function.
+- Logic preferences (×1): not an answer: Not a noise function.
+- Loi pour une République numérique (×1): not an answer: A French digital law, not a noise function.
+- LookAtModifier3D (×1): not an answer: A Godot 3D node that rotates objects to face a target, not a noise function.
+- LookAtModifier3D Description (×1): not an answer: Page text about a Godot node, not a noise function.
+- Loop (×1): not an answer: A general control-flow construct, not a noise function.
+- Loop Offset (×1): not an answer: Not a noise function.
+- Looping a video (×1): not an answer: A media task, not a noise function.
+- LowPassFilter (×1): not an answer: An audio signal filter, not a noise function.
+- LowShelfFilter (×1): not an answer: An audio equalizer filter, not a noise function.
+- Macros (×1): not an answer: A general programming construct, not a noise function.
+- Main (×1): not an answer: Too generic and not a noise function.
+- Main build system (×1): not an answer: Not a noise function.
+- Main screen scene (×1): not an answer: A game scene concept, not a noise function.
+- Main script (×1): not an answer: Not a noise function.
+- Main toolbar (×1): not an answer: A UI element, not a noise function.
+- MainLoop (×1): not an answer: A Godot engine loop class, not a noise function.
+- MainLoop Description (×1): not an answer: Page text about MainLoop, not a noise function.
+- Making HTTP requests (×1): not an answer: A networking task, not a noise function.
+- Making HTTP requests Why use HTTP? (×1): not an answer: Page text about HTTP, not a noise function.
+- Making an ocean (×1): not an answer: A tutorial-style phrase, not a noise function.
+- Making controls resizable (×1): not an answer: A UI task, not a noise function.
+- Making main screen plugins (×1): not an answer: This is a documentation page title, not a noise function.
+- Making main screen plugins What this tutorial covers (×1): not an answer: This is documentation page text, not a noise function.
+- Making of GBot (×1): not an answer: This is a project or documentation title, not a noise function.
+- Making plugins (×1): not an answer: This is a generic phrase, not a noise function.
+- Making plugins About plugins (×1): not an answer: This is documentation page text, not a noise function.
+- Making the interface work (×1): not an answer: This is a phrase, not a noise function.
+- Making the most of this manual (×1): not an answer: This is manual text, not a noise function.
+- Making the planet texture (×1): not an answer: This is a tutorial step, not a named noise function.
+- Making trees (×1): not an answer: This is a tutorial title about trees, not a noise function.
+- Making trees Start with a tree (×1): not an answer: This is tutorial page text, not a noise function.
+- Manage and import items (×1): not an answer: This is a UI instruction, not a noise function.
+- Management pages (×1): not an answer: This is a documentation heading, not a noise function.
+- Management pages Overview (×1): not an answer: This is documentation page text, not a noise function.
+- Managing animation libraries (×1): not an answer: This is a phrase about animation, not a noise function.
+- Managing connections (×1): not an answer: This is a generic phrase, not a noise function.
+- Managing editor features (×1): not an answer: This is a documentation heading, not a noise function.
+- Managing groups (×1): not an answer: This is a generic phrase, not a noise function.
+- Managing projects with tags (×1): not an answer: This is a documentation heading, not a noise function.
+- Managing shared functionality or data (×1): not an answer: This is a generic phrase, not a noise function.
+- Manipulating transforms (×1): not an answer: This describes an operation on transforms, not a noise function.
+- Manual creation (×1): not an answer: This is a generic phrase, not a noise function.
+- Manual memory management (×1): not an answer: This is a memory management concept, not a noise function.
+- Manually Symbolicating Crash Logs (×1): not an answer: This is a debugging task, not a noise function.
+- Manually authored models (×1): not an answer: This describes hand-made 3D models, not a noise function.
+- Manually changing application icon for Windows (×1): not an answer: This is a how-to task, not a noise function.
+- Manually editing project.godot (×1): not an answer: This is a Godot config-file task, not a noise function.
+- Manually renaming methods (×1): not an answer: This describes a refactoring action, not a noise function.
+- Manually timing functions (×1): not an answer: This describes profiling by hand, not a noise function.
+- MarginContainer (×1): not an answer: This is a Godot UI container class, not a noise function.
+- MarginContainer Description (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Marker tracking (×1): not an answer: This is a motion-capture or tracking concept, not a noise function.
+- Marker2D (×1): not an answer: This is a Godot 2D node class, not a noise function.
+- Marker2D Description (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Marker3D (×1): not an answer: This is a Godot 3D node class, not a noise function.
+- Marker3D Description (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Marking API as deprecated/experimental (×1): not an answer: This is an API documentation practice, not a noise function.
+- Marshalls (×1): not an answer: This is a Godot utility class for encoding data, not a noise function.
+- Marshalls Description (×1): not an answer: This is Godot documentation page text, not a noise function.
+- Material (×1): not an answer: This is a rendering concept or class, not a noise function.
+- Material Description (×1): not an answer: This is documentation page text, not a noise function.
+- Material Settings (×1): not an answer: This is a settings page label, not a noise function.
+- Material alpha (×1): not an answer: This is a rendering property, not a noise function.
+- Material vertex color (×1): not an answer: This is a rendering property, not a noise function.
+- Materials (×1): not an answer: This is a general rendering concept, not a noise function.
+- Math (×1): not an answer: This is a broad field name, not a specific noise function.
+- Math Vector math Introduction (×1): not an answer: This is documentation page text, not a noise function.
+- Math types (×1): not an answer: This is a documentation section heading, not a noise function.
+- Matrices and transforms (×1): not an answer: This is a linear algebra topic, not a noise function.
+- Matrix components and the Identity matrix (×1): not an answer: This is a linear algebra topic, not a noise function.
+- Matthias Zwicker (×1): not an answer: This is a person's name, not a noise function.
+- Maximum luminance (×1): not an answer: A display or colour term, not a noise function.
+- Measuring performance (×1): not an answer: A general activity, not a noise function.
+- Media (×1): not an answer: A general term, not a noise function.
+- Member access (×1): not an answer: An object-oriented programming concept, not a noise function.
+- Member variables (×1): not an answer: An object-oriented programming concept, not a noise function.
+- Memory management (×1): not an answer: A systems concept, not a noise function.
+- Memory sanitizer (×1): not an answer: A debugging tool, not a noise function.
+- Memory usage (×1): not an answer: A general measurement, not a noise function.
+- Mentions légales (×1): not an answer: French for legal notices, a web page section, not a noise function.
+- MenuBar (×1): not an answer: A GUI widget, not a noise function.
+- MenuBar Description (×1): not an answer: Documentation text for a GUI widget, not a noise function.
+- MenuButton (×1): not an answer: A GUI widget, not a noise function.
+- MenuButton Description (×1): not an answer: Documentation text for a GUI widget, not a noise function.
+- Merging several atlases into a single atlas (×1): not an answer: A texture-packing task description, not a noise function.
+- Mesh (×1): not an answer: A 3D geometry structure, not a noise function.
+- Mesh Description (×1): not an answer: Documentation text for a mesh, not a noise function.
+- Mesh Emitter (×1): not an answer: A particle-emission component, not a noise function.
+- Mesh level of detail (×1): not an answer: A rendering technique, not a noise function.
+- MeshConvexDecompositionSettings (×1): not an answer: A physics mesh-processing settings class, not a noise function.
+- MeshConvexDecompositionSettings Description (×1): not an answer: Documentation text for a mesh settings class, not a noise function.
+- MeshDataTool (×1): not an answer: A mesh-manipulation class, not a noise function.
+- MeshDataTool Description (×1): not an answer: Documentation text for a mesh class, not a noise function.
+- MeshInstance2D (×1): not an answer: A 2D rendering node, not a noise function.
+- MeshInstance2D Description (×1): not an answer: Documentation text for a rendering node, not a noise function.
+- MeshInstance3D (×1): not an answer: A 3D rendering node, not a noise function.
+- MeshInstance3D Description (×1): not an answer: This is a Godot documentation page title for a node class, not a noise function.
+- MeshLibrary (×1): not an answer: This is a Godot resource type for storing meshes, not a noise function.
+- MeshLibrary Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- MeshLibrary format (×1): not an answer: This refers to a file format for Godot mesh libraries, not a noise function.
+- MeshTexture (×1): not an answer: This is a Godot texture resource class, not a noise function.
+- MeshTexture Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Message (×1): not an answer: This is a generic term for a communication unit, not a noise function.
+- MessageQueue (×1): not an answer: This is a messaging data structure, not a noise function.
+- MessageQueue References: (×1): not an answer: This is documentation page text about a messaging queue, not a noise function.
+- Metadata (×1): not an answer: This is a general term for data about data, not a noise function.
+- Metal (×1): not an answer: This is Apple's graphics API or a material, not a noise function.
+- Metallic (×1): not an answer: This is a material property in shading, not a noise function.
+- Method Descriptions (×1): not an answer: This is a documentation section heading, not a noise function.
+- MethodTweener (×1): not an answer: This is a Godot animation helper class, not a noise function.
+- MethodTweener Description (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Methods (×1): not an answer: This is a generic term for functions in code, not a named noise function.
+- Microbenchmarking (×1): not an answer: This is a performance-testing practice, not a noise function.
+- Mid- and post-processing effects (×1): not an answer: This is a rendering category description, not a named noise function.
+- Mid-level abstraction (×1): not an answer: This is a general software design concept, not a noise function.
+- Migrating (×1): not an answer: This is a general process or documentation heading, not a noise function.
+- Migrating to a new version (×1): not an answer: This is a documentation heading about upgrades, not a noise function.
+- Minimal client example (×1): not an answer: This is a code example title, not a noise function.
+- Minimal connection example (×1): not an answer: This is a code example title, not a noise function.
+- Minimal server example (×1): not an answer: This is a code example title, not a noise function.
+- Mipmaps > Generate (×1): not an answer: This is a texture-filtering menu path, not a noise function.
+- Mipmaps > Limit (×1): not an answer: Mipmapping is a texture-filtering technique, not a noise function.
+- Mir@bel (×1): not an answer: Not a recognised noise function; looks like a typed name or joke.
+- Miscellaneous (×1): not an answer: A generic category word, not a noise function.
+- MissingNode (×1): not an answer: A Godot-style class name, not a noise function.
+- MissingNode Description (×1): not an answer: Documentation page text, not a noise function.
+- MissingResource (×1): not an answer: A Godot-style class name, not a noise function.
+- MissingResource Description (×1): not an answer: Documentation page text, not a noise function.
+- Mobile (×1): not an answer: A platform word, not a noise function.
+- Mobile considerations (×1): not an answer: Documentation page text, not a noise function.
+- Mobile device (×1): not an answer: A hardware category, not a noise function.
+- Mobile game in landscape mode (×1): not an answer: Documentation page text, not a noise function.
+- Mobile game in portrait mode (×1): not an answer: Documentation page text, not a noise function.
+- Mobile/tiled renderers (×1): not an answer: A GPU rendering architecture, not a noise function.
+- MobileVRInterface (×1): not an answer: A Godot-style class name, not a noise function.
+- MobileVRInterface Description (×1): not an answer: Documentation page text, not a noise function.
+- Modding considerations (×1): not an answer: Documentation page text, not a noise function.
+- Model export considerations (×1): not an answer: Documentation page text, not a noise function.
+- Model export considerations 3D asset direction conventions (×1): not an answer: Documentation page text, not a noise function.
+- ModifierBoneTarget3D (×1): not an answer: A Godot-style class name, not a noise function.
+- ModifierBoneTarget3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Modifying rotation only (×1): not an answer: Documentation page text, not a noise function.
+- More advanced movement features (×1): not an answer: Documentation page text, not a noise function.
+- More information (×1): not an answer: Generic page text, not a noise function.
+- Motion sensors (×1): not an answer: A hardware category, not a noise function.
+- Mots-clés (×1): not an answer: French for 'keywords', not a noise function.
+- Mouse and input coordinates (×1): not an answer: A documentation topic about input handling, not a noise function.
+- Mouse and input coordinates About (×1): not an answer: Page heading text with a stray word, not a noise function.
+- Mouse buttons (×1): not an answer: An input device feature, not a noise function.
+- Mouse events (×1): not an answer: An input event concept, not a noise function.
+- Mouse events Mouse buttons (×1): not an answer: Concatenated page text about input, not a noise function.
+- Mouse motion (×1): not an answer: An input event type, not a noise function.
+- Movement (×1): not an answer: A generic game-mechanics term, not a noise function.
+- Movement and collision (×1): not an answer: A physics/gameplay topic, not a noise function.
+- Movement and collision move_and_collide (×1): not an answer: A Godot physics method and tutorial text, not a noise function.
+- Movement and walls (×1): not an answer: A gameplay topic, not a noise function.
+- MovieWriter (×1): not an answer: A Godot engine class for recording movies, not a noise function.
+- MovieWriter Description (×1): not an answer: Docs page text for the MovieWriter class, not a noise function.
+- Moving an object relative to itself (×1): not an answer: A transform/gameplay phrase, not a noise function.
+- Moving and resizing docks (×1): not an answer: An editor UI topic, not a noise function.
+- Moving forward (×1): not an answer: A movement phrase, not a noise function.
+- Moving the kinematic character (×1): not an answer: A character controller tutorial topic, not a noise function.
+- Moving the player with code (×1): not an answer: A tutorial heading, not a noise function.
+- Moving the player with code Testing our player's movement (×1): not an answer: Tutorial page text, not a noise function.
+- Moving when pressing "up (×1): not an answer: An input-handling phrase, not a noise function.
+- Multi-pass post-processing (×1): not an answer: A rendering technique, not a noise function.
+- Multi-platform advice (×1): not an answer: A general development topic, not a noise function.
+- Multi-threading (×1): not an answer: A concurrency concept, not a noise function.
+- MultiMesh (×1): not an answer: A Godot rendering class for instanced meshes, not a noise function.
+- MultiMesh Description (×1): not an answer: Docs page text for the MultiMesh class, not a noise function.
+- MultiMesh settings (×1): not an answer: A settings topic for a rendering class, not a noise function.
+- MultiMeshInstance2D (×1): not an answer: Godot node for instanced 2D rendering, not a noise function.
+- MultiMeshInstance2D Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiMeshInstance3D (×1): not an answer: Godot node for instanced 3D rendering, not a noise function.
+- MultiMeshInstance3D Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiMeshes (×1): not an answer: Rendering technique for instanced geometry, not a noise function.
+- Multimesh example (×1): not an answer: Example page text, not a noise function.
+- Multiplayer (×1): not an answer: General networking concept, not a noise function.
+- MultiplayerAPI (×1): not an answer: Godot networking class, not a noise function.
+- MultiplayerAPI Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiplayerAPIExtension (×1): not an answer: Godot networking extension class, not a noise function.
+- MultiplayerAPIExtension Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiplayerPeer (×1): not an answer: Godot networking peer class, not a noise function.
+- MultiplayerPeer Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiplayerPeerExtension (×1): not an answer: Godot networking extension class, not a noise function.
+- MultiplayerPeerExtension Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiplayerSpawner (×1): not an answer: Godot networking node for spawning objects, not a noise function.
+- MultiplayerSpawner Description (×1): not an answer: Documentation page text, not a noise function.
+- MultiplayerSynchronizer (×1): not an answer: Godot networking node for state sync, not a noise function.
+- MultiplayerSynchronizer Description (×1): not an answer: Documentation page text, not a noise function.
+- Multiple TileMapLayers and settings (×1): not an answer: Documentation page title, not a noise function.
+- Multiple placeholders (×1): not an answer: Generic phrase, not a noise function.
+- Multiple resolutions (×1): not an answer: Generic phrase, not a noise function.
+- Multiple resolutions The problem of multiple resolutions (×1): not an answer: Page text, not a noise function.
+- Multisample antialiasing (×1): not an answer: Real graphics technique for edge smoothing, not a noise function.
+- Multithreading / Concurrency (×1): not an answer: General programming concept, not a noise function.
+- Mutex (×1): not an answer: A mutual-exclusion lock for concurrency, not a noise function.
+- Mutex Description (×1): not an answer: Phrase that is not a noise function name.
+- Mutexes (×1): not an answer: Plural of a concurrency primitive, not a noise function.
+- My controller has incorrectly mapped buttons or axes (×1): not an answer: A troubleshooting sentence, not a noise function.
+- My controller isn't recognized by Godot (×1): not an answer: A troubleshooting sentence, not a noise function.
+- MédiHAL (×1): **to the Inbox** (judge unsure) as MédiHAL (heisenbug): I do not recognise this name as any noise function.
+- NET / C# (×1): not an answer: A programming platform and language, not a noise function.
+- NYU (×1): not an answer: New York University, not a noise function.
+- Named types (×1): not an answer: A type-system concept, not a noise function.
+- Naming conventions (×1): not an answer: A coding-style topic, not a noise function.
+- Naming conventions Functions and variables (×1): not an answer: A coding-style topic, not a noise function.
+- NativeMenu (×1): not an answer: A Godot UI class, not a noise function.
+- NativeMenu Description (×1): not an answer: Documentation text for a UI class, not a noise function.
+- Navigating the 3D environment (×1): not an answer: A Godot docs page title, not a noise function.
+- Navigation (×1): not an answer: A general Godot topic, not a noise function.
+- Navigation 2D navigation overview Setup for 2D scene (×1): not an answer: A Godot docs heading, not a noise function.
+- Navigation debug settings (×1): not an answer: A Godot docs topic, not a noise function.
+- Navigation debug tools (×1): not an answer: A Godot docs topic, not a noise function.
+- Navigation debug tools Enabling navigation debug (×1): not an answer: A Godot docs heading, not a noise function.
+- Navigation link script templates (×1): not an answer: A Godot docs topic, not a noise function.
+- Navigation mesh baking common problems (×1): not an answer: A Godot docs troubleshooting topic, not a noise function.
+- Navigation mesh script templates (×1): not an answer: A Godot docs topic, not a noise function.
+- NavigationAgent Avoidance (×1): not an answer: A Godot node feature, not a noise function.
+- NavigationAgent Pathfinding (×1): not an answer: A Godot node feature, not a noise function.
+- NavigationAgent Pathfollowing (×1): not an answer: A Godot node feature, not a noise function.
+- NavigationAgent Pathfollowing Pathfollowing common problems (×1): not an answer: This is a Godot navigation documentation page title, not a noise function.
+- NavigationAgent Script Templates (×1): not an answer: This is a Godot navigation documentation page title, not a noise function.
+- NavigationAgent2D (×1): not an answer: This is a Godot engine node class for 2D pathfinding, not a noise function.
+- NavigationAgent2D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationAgent3D (×1): not an answer: This is a Godot engine node class for 3D pathfinding, not a noise function.
+- NavigationAgent3D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationLink2D (×1): not an answer: This is a Godot engine node class for 2D navigation links, not a noise function.
+- NavigationLink2D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationLink3D (×1): not an answer: This is a Godot engine node class for 3D navigation links, not a noise function.
+- NavigationLink3D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationMesh (×1): not an answer: This is a Godot navigation resource class for walkable area meshes, not a noise function.
+- NavigationMesh Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationMeshGenerator (×1): not an answer: This is a Godot navigation class for baking navigation meshes, not a noise function.
+- NavigationMeshGenerator Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationMeshSourceGeometryData2D (×1): not an answer: This is a Godot navigation class for 2D source geometry, not a noise function.
+- NavigationMeshSourceGeometryData2D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationMeshSourceGeometryData3D (×1): not an answer: This is a Godot navigation class for 3D source geometry, not a noise function.
+- NavigationMeshSourceGeometryData3D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationMeshes (×1): not an answer: This is a plural Godot navigation topic name, not a noise function.
+- NavigationObstacle2D (×1): not an answer: This is a Godot engine node class for 2D navigation obstacles, not a noise function.
+- NavigationObstacle2D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationObstacle3D (×1): not an answer: This is a Godot engine node class for 3D navigation obstacles, not a noise function.
+- NavigationObstacle3D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationPathQueryParameters2D (×1): not an answer: This is a Godot navigation class for 2D path query settings, not a noise function.
+- NavigationPathQueryParameters2D Description (×1): not an answer: This is a Godot documentation section heading, not a noise function.
+- NavigationPathQueryParameters3D (×1): not an answer: Godot navigation API class, not a noise function.
+- NavigationPathQueryParameters3D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationPathQueryResult2D (×1): not an answer: Godot navigation API class, not a noise function.
+- NavigationPathQueryResult2D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationPathQueryResult3D (×1): not an answer: Godot navigation API class, not a noise function.
+- NavigationPathQueryResult3D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationPolygon (×1): not an answer: Godot navigation resource class, not a noise function.
+- NavigationPolygon Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationRegion2D (×1): not an answer: Godot navigation node class, not a noise function.
+- NavigationRegion2D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationRegion3D (×1): not an answer: Godot navigation node class, not a noise function.
+- NavigationRegion3D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationServer2D (×1): not an answer: Godot navigation server class, not a noise function.
+- NavigationServer2D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationServer2DManager (×1): not an answer: Godot navigation API name, not a noise function.
+- NavigationServer2DManager Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationServer3D (×1): not an answer: Godot navigation server class, not a noise function.
+- NavigationServer3D Description (×1): not an answer: Godot class doc page text, not a noise function.
+- NavigationServer3DManager (×1): not an answer: Godot navigation API name, not a noise function.
+- NavigationServer3DManager Description (×1): not an answer: Godot class doc page text, not a noise function.
+- Necessary code (×1): not an answer: Generic phrase, not a noise function.
+- Networking (×1): not an answer: Broad field of computing, not a noise function.
+- New pages since version 3.0 (×1): not an answer: Documentation page heading, not a noise function.
+- New pages since version 3.0 Step by step (×1): not an answer: Documentation page heading, not a noise function.
+- New pages since version 3.1 (×1): not an answer: Documentation page heading, not a noise function.
+- New pages since version 3.1 Project workflow (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.2 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.2 3D (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.3 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.3 GDScript (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.4 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.4 3D (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.5 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.6 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 3.6 2D (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.0 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.0 Development (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.1 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.1 C# (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.2 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.2 About (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.3 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.3 2D (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.4 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.4 Editor (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.5 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.5 Input (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- New pages since version 4.6 (×1): not an answer: This is Godot documentation changelog page text, not a noise function.
+- Next (×1): not an answer: This is a generic word, not a named procedural noise function.
+- Next Pass (×1): not an answer: This is a Unity shader material-pass term, not a procedural noise function.
+- Next steps (×1): not an answer: Generic page heading, not a noise function.
+- NinePatchRect (×1): not an answer: Godot UI node class for stretchable textures, not a noise function.
+- NinePatchRect Description (×1): not an answer: Documentation section heading, not a noise function.
+- Node (×1): not an answer: Generic scene-graph term, not a noise function.
+- Node Description (×1): not an answer: Documentation section heading, not a noise function.
+- Node paths (×1): not an answer: Documentation topic about scene-tree paths, not a noise function.
+- Node settings (×1): not an answer: UI or documentation phrase, not a noise function.
+- Node setup (×1): not an answer: Generic phrase, not a noise function.
+- Node structure (×1): not an answer: Generic phrase about scene structure, not a noise function.
+- Node transforms (×1): not an answer: Generic phrase about transforms, not a noise function.
+- Node type customization using name suffixes (×1): not an answer: Godot documentation heading, not a noise function.
+- Node type customization using name suffixes Opting out (×1): not an answer: Godot documentation heading, not a noise function.
+- Node2D (×1): not an answer: Godot 2D node class, not a noise function.
+- Node2D Description (×1): not an answer: Documentation section heading, not a noise function.
+- Node2D and Control node (×1): not an answer: Documentation heading comparing Godot node classes, not a noise function.
+- Node3D (×1): not an answer: Godot 3D node class, not a noise function.
+- Node3D Description (×1): not an answer: Documentation section heading, not a noise function.
+- Node3D node (×1): not an answer: Godot node class reference, not a noise function.
+- Node3DGizmo (×1): not an answer: Godot editor gizmo class, not a noise function.
+- Node3DGizmo Description (×1): not an answer: Documentation section heading, not a noise function.
+- NodePath (×1): not an answer: Godot variant type for scene-tree paths, not a noise function.
+- NodePath Description (×1): not an answer: Documentation section heading, not a noise function.
+- Nodes (×1): not an answer: Generic term for scene-graph nodes, not a noise function.
+- Nodes Node Description (×1): not an answer: Documentation heading, not a noise function.
+- Nodes and Scenes (×1): not an answer: Documentation topic heading, not a noise function.
+- Nodes and resources (×1): not an answer: Godot documentation heading, not a noise function.
+- Nodes and scene instances (×1): not an answer: Godot documentation heading, not a noise function.
+- Nodes and scene instances Getting nodes (×1): not an answer: Godot documentation heading, not a noise function.
+- Noise (×1): not an answer: Generic term for the category, not a named noise function.
+- Noise Description (×1): not an answer: Documentation section heading, not a noise function.
+- Noise heightmap (×1): not an answer: A heightmap produced from noise, not a named noise function.
+- NoiseTexture2D (×1): not an answer: Godot texture resource class that wraps a noise generator, not itself a noise function.
+- NoiseTexture2D Description (×1): not an answer: Documentation section heading, not a noise function.
+- NoiseTexture3D (×1): not an answer: Godot texture resource class that wraps a noise generator, not itself a noise function.
+- NoiseTexture3D Description (×1): not an answer: Documentation section heading, not a noise function.
+- NoiseType (×1): not an answer: Enum of noise kinds in Godot's FastNoiseLite, not a noise function.
+- NoiseType get_noise_type (×1): not an answer: Getter method that returns the noise type, not a noise function.
+- Nom complet du contributeur/déposant (×1): not an answer: French form field label, not a noise function.
+- Non-game application (×1): not an answer: Phrase unrelated to noise functions.
+- Normal and specular maps (×1): not an answer: Texture maps used in shading, not noise functions.
+- Normal map (×1): not an answer: Texture used for shading detail, not a noise function.
+- Normal-roughness texture (×1): not an answer: Rendering texture, not a noise function.
+- Normalization (×1): not an answer: General mathematical operation, not a noise function.
+- Not all screens are equal (×1): not an answer: Phrase unrelated to noise functions.
+- Notable differences to Godot Physics (×1): not an answer: Documentation heading, not a noise function.
+- Notable differences to Godot Physics Joint properties (×1): not an answer: Documentation heading, not a noise function.
+- Notable differences to the Godot Jolt extension (×1): not an answer: Documentation heading, not a noise function.
+- Notarization Options (×1): not an answer: Apple code-signing setting, not a noise function.
+- NotchFilter (×1): not an answer: Signal-processing filter, not a procedural noise function.
+- Note (×1): not an answer: Generic word, not a noise function.
+- Notes (×1): not an answer: A generic word for written records, not a noise function.
+- Notifications (×1): not an answer: A messaging concept, not a noise function.
+- Numéro (×1): not an answer: A French word for number, not a noise function.
+- OAI-PMH (×1): not an answer: A metadata harvesting protocol, not a noise function.
+- OGV (×1): not an answer: The Ogg Theora video file extension, not a noise function.
+- ORCID (×1): not an answer: A researcher identifier system, not a noise function.
+- ORMMaterial3D (×1): not an answer: A Godot 3D material class, not a noise function.
+- ORMMaterial3D Description (×1): not an answer: A documentation fragment for a Godot material class, not a noise function.
+- OS (×1): not an answer: Operating system, not a noise function.
+- OS Description (×1): not an answer: A documentation fragment about operating systems, not a noise function.
+- Object (×1): not an answer: A generic programming term, not a noise function.
+- Object Description (×1): not an answer: A documentation fragment, not a noise function.
+- Object class (×1): not an answer: A general programming concept, not a noise function.
+- Object class General definition References: (×1): not an answer: Page text from a documentation entry, not a noise function.
+- Object ownership and casting (×1): not an answer: A memory and type-system topic, not a noise function.
+- Object ownership and casting Manual memory management (×1): not an answer: Page text from a memory management topic, not a noise function.
+- Object-oriented design and composition (×1): not an answer: A software design topic, not a noise function.
+- Objects are passing through each other at high speeds (×1): not an answer: A physics bug description, not a noise function.
+- Obstacles and agent avoidance (×1): not an answer: A pathfinding topic heading, not a noise function.
+- Obstacles and agent avoidance Static avoidance obstacles (×1): not an answer: Page text from a pathfinding topic, not a noise function.
+- Obstacles and navigation mesh (×1): not an answer: A pathfinding topic, not a noise function.
+- Obtain a certificate from a certificate authority (×1): not an answer: A security procedure, not a noise function.
+- Obtaining a NavigationPath (×1): not an answer: A pathfinding API usage phrase, not a noise function.
+- Obtaining information (×1): not an answer: Generic phrase, not a noise function.
+- Occluder3D (×1): not an answer: A Godot occlusion class, not a noise function.
+- Occluder3D Description (×1): not an answer: This is a Godot class documentation heading for a 3D occluder, not a procedural noise function.
+- OccluderInstance3D (×1): not an answer: This is a Godot node class for occlusion culling, not a procedural noise function.
+- OccluderInstance3D Description (×1): not an answer: This is a Godot class documentation heading for an occlusion node, not a procedural noise function.
+- OccluderPolygon2D (×1): not an answer: This is a Godot resource class for 2D occluders, not a procedural noise function.
+- OccluderPolygon2D Description (×1): not an answer: This is a Godot class documentation heading for a 2D occluder, not a procedural noise function.
+- Occlusion culling (×1): not an answer: This is a rendering optimisation technique, not a procedural noise function.
+- Occlusion culling Why use occlusion culling (×1): not an answer: This is a documentation heading about a rendering technique, not a procedural noise function.
+- Official Git plugin (×1): not an answer: This refers to an editor plugin, not a procedural noise function.
+- Official editor plugins (×1): not an answer: This refers to a category of editor plugins, not a procedural noise function.
+- Official platform ports (×1): not an answer: This refers to engine platform ports, not a procedural noise function.
+- OfflineMultiplayerPeer (×1): not an answer: This is a Godot networking class, not a procedural noise function.
+- OfflineMultiplayerPeer Description (×1): not an answer: This is a Godot class documentation heading for a networking class, not a procedural noise function.
+- OggPacketSequence (×1): not an answer: This is an Ogg audio stream class, not a procedural noise function.
+- OggPacketSequence Description (×1): not an answer: This is a documentation heading for an Ogg audio class, not a procedural noise function.
+- OggPacketSequencePlayback (×1): not an answer: This is an Ogg audio playback class, not a procedural noise function.
+- Omni light (×1): not an answer: This is a lighting type, not a procedural noise function.
+- OmniLight3D (×1): not an answer: This is a Godot 3D light node class, not a procedural noise function.
+- OmniLight3D Description (×1): not an answer: This is a documentation heading for a light node, not a procedural noise function.
+- On PC (×1): not an answer: This is a platform phrase, not a procedural noise function.
+- On focussed state (×1): not an answer: This is a UI state phrase, not a procedural noise function.
+- On mobile (×1): not an answer: This is a platform phrase, not a procedural noise function.
+- On mobile devices (×1): not an answer: This is a platform phrase, not a procedural noise function.
+- On pose recentered (×1): not an answer: This is a VR event phrase, not a procedural noise function.
+- On session begun (×1): not an answer: This is an event phrase, not a procedural noise function.
+- On stopping state (×1): not an answer: This is a state phrase, not a procedural noise function.
+- On the website (×1): not an answer: Ordinary phrase, not a noise function.
+- On visible state (×1): not an answer: Ordinary phrase, not a noise function.
+- One size fits all (×1): not an answer: Idiom, not a noise function.
+- One statement per line (×1): not an answer: Coding style rule, not a noise function.
+- One-click deploy (×1): not an answer: Deployment concept, not a noise function.
+- One-click deploy What is one-click deploy? (×1): not an answer: Page text, not a noise function.
+- OneShot (×1): not an answer: Game title, not a noise function.
+- Onion Skinning (×1): not an answer: Animation technique, not a noise function.
+- Open source (×1): not an answer: Licensing concept, not a noise function.
+- OpenGL (×1): not an answer: Graphics API, not a noise function.
+- OpenXR (×1): not an answer: VR/AR standard, not a noise function.
+- OpenXR Render Models (×1): not an answer: OpenXR feature, not a noise function.
+- OpenXR Render Models OpenXR Render models node (×1): not an answer: OpenXR documentation text, not a noise function.
+- OpenXR Render models node (×1): not an answer: OpenXR documentation node, not a noise function.
+- OpenXR Settings (×1): not an answer: OpenXR configuration, not a noise function.
+- OpenXR body tracking (×1): not an answer: OpenXR feature, not a noise function.
+- OpenXR body tracking HTC Tracker support (×1): not an answer: OpenXR documentation text, not a noise function.
+- OpenXR composition layers (×1): not an answer: OpenXR feature, not a noise function.
+- OpenXR composition layers Introduction (×1): not an answer: OpenXR documentation text, not a noise function.
+- OpenXR hand tracking (×1): not an answer: OpenXR feature, not a noise function.
+- OpenXR hand tracking Introduction (×1): not an answer: OpenXR documentation text, not a noise function.
+- OpenXR spatial entities (×1): not an answer: OpenXR feature, not a noise function.
+- OpenXR spatial entities Setup (×1): not an answer: OpenXR documentation text, not a noise function.
+- OpenXR specific (×1): not an answer: Phrase, not a noise function.
+- OpenXRAPIExtension (×1): not an answer: Software API extension name, not a noise function.
+- OpenXRAPIExtension Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAction (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAction Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionBindingModifier (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionBindingModifier Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionMap (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionMap Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionSet (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRActionSet Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAnalogThresholdModifier (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAnalogThresholdModifier Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAnchorTracker (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAnchorTracker Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAndroidThreadSettingsExtension (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRAndroidThreadSettingsExtension Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRBindingModifier (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRBindingModifier Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRBindingModifierEditor (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRBindingModifierEditor Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayer (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayer Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayerCylinder (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayerCylinder Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayerEquirect (×1): not an answer: Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayerEquirect Description (×1): not an answer: Label for an Unreal Engine OpenXR plugin class, not a procedural noise function.
+- OpenXRCompositionLayerQuad (×1): not an answer: An OpenXR/engine API class for quad composition layers, not a procedural noise function.
+- OpenXRCompositionLayerQuad Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRDpadBindingModifier (×1): not an answer: An OpenXR input binding modifier class, not a procedural noise function.
+- OpenXRDpadBindingModifier Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRExtensionWrapper (×1): not an answer: An OpenXR extension wrapper class, not a procedural noise function.
+- OpenXRExtensionWrapper Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRExtensionWrapperExtension (×1): not an answer: An OpenXR extension-related class name, not a procedural noise function.
+- OpenXRExtensionWrapperExtension Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRFrameSynthesisExtension (×1): not an answer: An OpenXR frame-synthesis extension class, not a procedural noise function.
+- OpenXRFrameSynthesisExtension Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRFutureExtension (×1): not an answer: An OpenXR future-handling extension class, not a procedural noise function.
+- OpenXRFutureExtension Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRFutureResult (×1): not an answer: An OpenXR future-result class, not a procedural noise function.
+- OpenXRFutureResult Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRHand (×1): not an answer: An OpenXR hand-tracking class, not a procedural noise function.
+- OpenXRHand Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRHapticBase (×1): not an answer: An OpenXR haptics base class, not a procedural noise function.
+- OpenXRHapticBase Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRHapticVibration (×1): not an answer: An OpenXR haptic vibration class, not a procedural noise function.
+- OpenXRHapticVibration Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRIPBinding (×1): not an answer: An OpenXR input-binding class, not a procedural noise function.
+- OpenXRIPBinding Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRIPBindingModifier (×1): not an answer: An OpenXR input-binding modifier class, not a procedural noise function.
+- OpenXRIPBindingModifier Description (×1): not an answer: Documentation-style suffix on a non-noise API name, not a noise function.
+- OpenXRInteractionProfile (×1): not an answer: An OpenXR interaction-profile name, not a procedural noise function.
+- OpenXRInteractionProfile Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRInteractionProfileEditor (×1): not an answer: This is an OpenXR editor class name, not a noise function.
+- OpenXRInteractionProfileEditor Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRInteractionProfileEditorBase (×1): not an answer: This is an OpenXR editor base class name, not a noise function.
+- OpenXRInteractionProfileEditorBase Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRInteractionProfileMetadata (×1): not an answer: This is an OpenXR metadata class name, not a noise function.
+- OpenXRInteractionProfileMetadata Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRInterface (×1): not an answer: This is an OpenXR interface class name, not a noise function.
+- OpenXRInterface Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRMarkerTracker (×1): not an answer: This is an OpenXR tracker class name, not a noise function.
+- OpenXRMarkerTracker Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRPlaneTracker (×1): not an answer: This is an OpenXR tracker class name, not a noise function.
+- OpenXRPlaneTracker Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRRenderModel (×1): not an answer: This is an OpenXR render-model class name, not a noise function.
+- OpenXRRenderModel Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRRenderModelExtension (×1): not an answer: This is an OpenXR render-model extension class name, not a noise function.
+- OpenXRRenderModelExtension Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRRenderModelManager (×1): not an answer: This is an OpenXR render-model manager class name, not a noise function.
+- OpenXRRenderModelManager Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRSpatialAnchorCapability (×1): not an answer: This is an OpenXR spatial-anchor capability class name, not a noise function.
+- OpenXRSpatialAnchorCapability Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAnchor (×1): not an answer: This is an OpenXR spatial-capability configuration class name, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAnchor Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAprilTag (×1): not an answer: This is an OpenXR spatial-capability configuration class name, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAprilTag Description (×1): not an answer: This is an OpenXR class-documentation label, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAruco (×1): not an answer: An OpenXR spatial-entities API identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationAruco Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationBaseHeader (×1): not an answer: An OpenXR spatial-entities API identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationBaseHeader Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationMicroQrCode (×1): not an answer: An OpenXR spatial-entities API identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationMicroQrCode Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationPlaneTracking (×1): not an answer: An OpenXR spatial-entities API identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationQrCode (×1): not an answer: An OpenXR spatial-entities API identifier, not a noise function.
+- OpenXRSpatialCapabilityConfigurationQrCode Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities identifier, not a noise function.
+- OpenXRSpatialComponentAnchorList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentAnchorList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentBounded2DList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentBounded2DList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentBounded3DList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentBounded3DList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentData (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentData Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentMarkerList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentMarkerList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentMesh2DList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentMesh2DList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentMesh3DList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentMesh3DList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentParentList (×1): not an answer: An OpenXR spatial-entities component type, not a noise function.
+- OpenXRSpatialComponentParentList Description (×1): not an answer: Descriptive text for an OpenXR spatial-entities component, not a noise function.
+- OpenXRSpatialComponentPersistenceList (×1): not an answer: An OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPersistenceList Description (×1): not an answer: A description label for an OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPlaneAlignmentList (×1): not an answer: An OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPlaneAlignmentList Description (×1): not an answer: A description label for an OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPlaneSemanticLabelList (×1): not an answer: An OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPlaneSemanticLabelList Description (×1): not an answer: A description label for an OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPolygon2DList (×1): not an answer: An OpenXR spatial API type, not a noise function.
+- OpenXRSpatialComponentPolygon2DList Description (×1): not an answer: A description label for an OpenXR spatial API type, not a noise function.
+- OpenXRSpatialContextPersistenceConfig (×1): not an answer: An OpenXR spatial API type, not a noise function.
+- OpenXRSpatialContextPersistenceConfig Description (×1): not an answer: A description label for an OpenXR spatial API type, not a noise function.
+- OpenXRSpatialEntityExtension (×1): not an answer: An OpenXR spatial API extension, not a noise function.
+- OpenXRSpatialEntityExtension Description (×1): not an answer: A description label for an OpenXR extension, not a noise function.
+- OpenXRSpatialEntityTracker (×1): not an answer: An OpenXR spatial tracking type, not a noise function.
+- OpenXRSpatialEntityTracker Description (×1): not an answer: A description label for an OpenXR tracking type, not a noise function.
+- OpenXRSpatialMarkerTrackingCapability (×1): not an answer: An OpenXR spatial capability, not a noise function.
+- OpenXRSpatialMarkerTrackingCapability Description (×1): not an answer: A description label for an OpenXR capability, not a noise function.
+- OpenXRSpatialPlaneTrackingCapability (×1): not an answer: An OpenXR spatial capability, not a noise function.
+- OpenXRSpatialPlaneTrackingCapability Description (×1): not an answer: A description label for an OpenXR capability, not a noise function.
+- OpenXRSpatialQueryResultData (×1): not an answer: An OpenXR spatial data structure, not a noise function.
+- OpenXRSpatialQueryResultData Description (×1): not an answer: A description label for an OpenXR data structure, not a noise function.
+- OpenXRStructureBase (×1): not an answer: An OpenXR base structure type, not a noise function.
+- OpenXRStructureBase Description (×1): not an answer: A description label for an OpenXR base structure, not a noise function.
+- OpenXRVisibilityMask (×1): not an answer: An OpenXR rendering mask type, not a noise function.
+- OpenXRVisibilityMask Description (×1): not an answer: A description label for an OpenXR rendering mask, not a noise function.
+- Opening PCK or ZIP files at runtime (×1): not an answer: A file-handling task, not a noise function.
+- Opening PCK or ZIP files at runtime Troubleshooting (×1): not an answer: This is a documentation section heading about loading packed files, not a noise function.
+- Opening and importing projects (×1): not an answer: This is a documentation section heading about editor workflows, not a noise function.
+- Opening the TileMap editor (×1): not an answer: This is a documentation heading about an editor task, not a noise function.
+- Operator Descriptions (×1): not an answer: This is a documentation heading for operators, not a noise function.
+- Operators (×1): not an answer: This is a generic term for language or expression operators, not a noise function.
+- Optimization (×1): not an answer: This is a general computing term, not a named noise function.
+- Optimization Using MultiMeshInstance3D Introduction (×1): not an answer: This is a documentation heading about rendering optimization, not a noise function.
+- Optimization level (×1): not an answer: This refers to a compiler setting, not a noise function.
+- Optimization using MultiMeshes (×1): not an answer: This is a documentation heading about rendering optimization, not a noise function.
+- Optimization using MultiMeshes MultiMeshes (×1): not an answer: This is a duplicated documentation heading, not a noise function.
+- Optimization using Servers (×1): not an answer: This is a documentation heading about engine servers, not a noise function.
+- Optimization using Servers Servers (×1): not an answer: This is a duplicated documentation heading, not a noise function.
+- OptimizedTranslation (×1): not an answer: This is a Godot resource class for translations, not a noise function.
+- OptimizedTranslation Description (×1): not an answer: This is a Godot class documentation heading, not a noise function.
+- Optimizing 3D performance (×1): not an answer: This is a documentation heading about performance, not a noise function.
+- Optimizing Navigation Performance (×1): not an answer: This is a documentation heading about navigation performance, not a noise function.
+- Optimizing a build for size (×1): not an answer: This is a documentation heading about build size, not a noise function.
+- Optimizing a build for size Rationale (×1): not an answer: This is a documentation heading about build size, not a noise function.
+- Optimizing distribution size (×1): not an answer: This is a documentation phrase about package size, not a noise function.
+- Optimizing for size instead of speed (×1): not an answer: This is a general compiler trade-off phrase, not a noise function.
+- Optimizing pixels drawn (×1): not an answer: This is a rendering performance phrase, not a noise function.
+- Optimizing the distribution of your project (×1): not an answer: This is a documentation heading about exporting, not a noise function.
+- Optimizing the file size (×1): not an answer: This is a general phrase about file size, not a noise function.
+- Opting out (×1): not an answer: This is a generic phrase about declining a choice, not a noise function.
+- OptionButton (×1): not an answer: This is a Godot UI dropdown control, not a noise function.
+- OptionButton Description (×1): not an answer: A Godot-style UI class documentation heading, not a noise function.
+- Optional features of a platform port (×1): not an answer: A phrase about porting software, not a noise function.
+- Options and presets (×1): not an answer: A generic settings phrase, not a noise function.
+- Options for Retargeting (×1): not an answer: An animation-tool documentation heading, not a noise function.
+- Options for Retargeting Bone Map (×1): not an answer: An animation-tool documentation heading, not a noise function.
+- Organization (×1): not an answer: A generic word, not a noise function.
+- Organization of the documentation (×1): not an answer: A documentation section title, not a noise function.
+- Organizing the project (×1): not an answer: A phrase about project structure, not a noise function.
+- Origin centric solution (×1): not an answer: A phrase about a coordinate approach, not a noise function.
+- Origine (×1): not an answer: The French word for origin, not a noise function.
+- Other (×1): not an answer: A generic word, not a noise function.
+- Other build options (×1): not an answer: A build-settings phrase, not a noise function.
+- Other considerations (×1): not an answer: A generic phrase, not a noise function.
+- Other features (×1): not an answer: A generic phrase, not a noise function.
+- Other languages (×1): not an answer: A generic phrase, not a noise function.
+- Other objects (×1): not an answer: A generic phrase, not a noise function.
+- Other objects Object Description (×1): not an answer: A documentation heading, not a noise function.
+- Our first controller binding (×1): not an answer: A tutorial heading, not a noise function.
+- Our updated ready function (×1): not an answer: A tutorial heading about game code, not a noise function.
+- Output log (×1): not an answer: An IDE or console panel name, not a noise function.
+- Output max linear value in practice (×1): not an answer: A phrase about audio levels, not a noise function.
+- Output panel (×1): not an answer: A UI panel name, not a noise function.
+- Overall comparison (×1): not an answer: A generic phrase, not a noise function.
+- Overall structure (×1): not an answer: A generic phrase, not a noise function.
+- Overlap detection (×1): not an answer: A collision-checking concept, not a noise function.
+- Overridable functions (×1): not an answer: Describes a programming concept about overriding methods, not a noise function.
+- Overriding project settings (×1): not an answer: A Godot configuration topic, not a noise function.
+- Overview (×1): not an answer: A generic heading with no noise function named.
+- Overview of Godot's key concepts (×1): not an answer: A Godot documentation page title, not a noise function.
+- Overview of Godot's key concepts Scenes (×1): not an answer: A Godot documentation page title, not a noise function.
+- Overview of PCK/ZIP files (×1): not an answer: A Godot documentation page on pack file formats, not a noise function.
+- Overview of debugging tools (×1): not an answer: A documentation heading about debugging, not a noise function.
+- Overview of renderers (×1): not an answer: A documentation heading about rendering backends, not a noise function.
+- Owners (×1): not an answer: A generic term with no connection to noise functions.
+- PCK embedding (×1): not an answer: Refers to embedding Godot pack files, not a noise function.
+- PCK versus ZIP pack file formats (×1): not an answer: A comparison of archive formats, not a noise function.
+- PCKPacker (×1): not an answer: A Godot class for writing pack files, not a noise function.
+- PCKPacker Description (×1): not an answer: A Godot class documentation section, not a noise function.
+- PNG (×1): not an answer: An image file format, not a noise function.
+- POT generation custom plugin (×1): not an answer: Refers to translation template tooling, not a noise function.
+- Packaging a v2 Android plugin (×1): not an answer: A Godot Android plugin topic, not a noise function.
+- PackedByteArray (×1): not an answer: A Godot array data type, not a noise function.
+- PackedByteArray Description (×1): not an answer: A Godot class documentation section, not a noise function.
+- PackedColorArray (×1): not an answer: A Godot array data type, not a noise function.
+- PackedColorArray Description (×1): not an answer: A Godot class documentation section, not a noise function.
+- PackedDataContainer (×1): not an answer: A Godot resource class for packed data, not a noise function.
+- PackedDataContainer Description (×1): not an answer: A Godot class documentation section, not a noise function.
+- PackedDataContainerRef (×1): not an answer: A Godot reference class for packed data, not a noise function.
+- PackedDataContainerRef Description (×1): not an answer: A Godot class documentation section, not a noise function.
+- PackedFloat32Array (×1): not an answer: A Godot array data type, not a noise function.
+- PackedFloat32Array Description (×1): not an answer: Godot documentation heading for a array type, not a noise function.
+- PackedFloat64Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedFloat64Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedInt32Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedInt32Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedInt64Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedInt64Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedScene (×1): not an answer: Godot resource class for scenes, not a noise function.
+- PackedScene Description (×1): not an answer: Godot documentation heading for a scene class, not a noise function.
+- PackedStringArray (×1): not an answer: Godot array data type, not a noise function.
+- PackedStringArray Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedVector2Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedVector2Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedVector3Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedVector3Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- PackedVector4Array (×1): not an answer: Godot array data type, not a noise function.
+- PackedVector4Array Description (×1): not an answer: Godot documentation heading for an array type, not a noise function.
+- Packet specification (×1): not an answer: A networking document or term, not a noise function.
+- Packet specification 0 (×1): not an answer: Not a noise function; a networking term with a stray number.
+- PacketPeer (×1): not an answer: Godot networking class, not a noise function.
+- PacketPeer Description (×1): not an answer: Godot documentation heading for a networking class, not a noise function.
+- PacketPeerDTLS (×1): not an answer: Godot networking class for DTLS, not a noise function.
+- PacketPeerDTLS Description (×1): not an answer: Godot documentation heading for a networking class, not a noise function.
+- PacketPeerExtension (×1): not an answer: Godot networking class, not a noise function.
+- PacketPeerExtension Methods (×1): not an answer: Godot documentation heading for a networking class, not a noise function.
+- PacketPeerStream (×1): not an answer: Godot networking class for stream peers, not a noise function.
+- PacketPeerStream Description (×1): not an answer: Documentation section heading, not a noise function.
+- PacketPeerUDP (×1): not an answer: Godot UDP networking class, not a noise function.
+- PacketPeerUDP Description (×1): not an answer: Documentation section heading, not a noise function.
+- Packing and unpacking functions (×1): not an answer: Generic data serialization concept, not a noise function.
+- Padding (×1): not an answer: Layout spacing concept, not a noise function.
+- Paint with vertex colors (×1): not an answer: 3D painting technique, not a noise function.
+- Painting modes and tools (×1): not an answer: Editor documentation topic, not a noise function.
+- Painting randomly using scattering (×1): not an answer: Content-placement technique, not a noise function.
+- Panel (×1): not an answer: UI control node, not a noise function.
+- Panel Description (×1): not an answer: Documentation section heading, not a noise function.
+- PanelContainer (×1): not an answer: UI container node, not a noise function.
+- PanelContainer Description (×1): not an answer: Documentation section heading, not a noise function.
+- Panner (×1): not an answer: UV-offset shader node, not a noise function.
+- PanoramaSkyMaterial (×1): not an answer: Godot sky material resource, not a noise function.
+- PanoramaSkyMaterial Description (×1): not an answer: Documentation section heading, not a noise function.
+- Parallax2D (×1): not an answer: Godot 2D parallax scrolling node, not a noise function.
+- Parallax2D Description (×1): not an answer: Documentation section heading, not a noise function.
+- ParallaxBackground (×1): not an answer: Godot parallax container node, not a noise function.
+- ParallaxBackground Description (×1): not an answer: Documentation section heading, not a noise function.
+- ParallaxLayer (×1): not an answer: Godot parallax layer node, not a noise function.
+- ParallaxLayer Description (×1): not an answer: Documentation section heading, not a noise function.
+- Parameters of HDR (×1): not an answer: Documentation heading about HDR settings, not a noise function.
+- Particle Flags (×1): not an answer: Particle material option heading, not a noise function.
+- Particle Process Material Settings (×1): not an answer: Particle material settings heading, not a noise function.
+- Particle flags (×1): not an answer: Godot documentation topic about particle properties, not a noise function.
+- Particle shaders (×1): not an answer: A particle rendering topic, not a noise function.
+- Particle shaders Render modes (×1): not an answer: A documentation section heading about particle shader render modes, not a noise function.
+- Particle sub-emitters (×1): not an answer: A particle effect feature, not a noise function.
+- Particle systems (×1): not an answer: A general particle-effects concept, not a noise function.
+- Particle turbulence (×1): not an answer: Turbulence here is a particle force setting, not a named noise function.
+- ParticleProcessMaterial (×1): not an answer: A Godot class for particle behaviour, not a noise function.
+- ParticleProcessMaterial 2D Usage (×1): not an answer: A documentation page title, not a noise function.
+- ParticleProcessMaterial 2D Usage Process material properties (×1): not an answer: Page text from documentation, not a noise function.
+- ParticleProcessMaterial Description (×1): not an answer: Documentation page text, not a noise function.
+- Passing variables to an expression (×1): not an answer: A documentation heading about expressions, not a noise function.
+- Patch PCK files (×1): not an answer: Godot packaging file format topic, not a noise function.
+- Patch PCK files Generating Patch PCK files (×1): not an answer: Documentation page text about packaging, not a noise function.
+- Path (×1): not an answer: A general term for a file or geometric path, not a noise function.
+- Path clipping and limits (×1): not an answer: A documentation heading about path operations, not a noise function.
+- Path delimiter (×1): not an answer: A string-separator concept, not a noise function.
+- Path metadata (×1): not an answer: A file-metadata concept, not a noise function.
+- Path postprocessing options (×1): not an answer: Documentation text about path tooling options, not a noise function.
+- Path separators (×1): not an answer: A file-path syntax concept, not a noise function.
+- Path simplification (×1): not an answer: A geometry operation, not a noise function.
+- Path2D (×1): not an answer: A Godot node for 2D curves, not a noise function.
+- Path2D Description (×1): not an answer: Documentation page text for Path2D, not a noise function.
+- Path3D (×1): not an answer: A Godot node for 3D curves, not a noise function.
+- Path3D Description (×1): not an answer: Documentation page text for Path3D, not a noise function.
+- PathFollow2D (×1): not an answer: A Godot node that moves along a path, not a noise function.
+- PathFollow2D Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- PathFollow3D (×1): not an answer: Godot scene node for path-following, not a noise function.
+- PathFollow3D Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- Pathfollowing common problems (×1): not an answer: Documentation page title about pathfinding, not a noise function.
+- Pause menu example (×1): not an answer: Tutorial page title, not a noise function.
+- Pausing games and process mode (×1): not an answer: Godot documentation page title, not a noise function.
+- Pausing games and process mode Introduction (×1): not an answer: Godot documentation section heading, not a noise function.
+- Pays (×1): not an answer: Not a noise function; it is an ordinary word.
+- Perfetto (×1): not an answer: Google's tracing and profiling tool, not a noise function.
+- Performance (×1): not an answer: Generic term, not a noise function.
+- Performance Description (×1): not an answer: Documentation section heading, not a noise function.
+- Performance Introduction (×1): not an answer: Documentation section heading, not a noise function.
+- Performance caveats (×1): not an answer: Documentation heading about performance, not a noise function.
+- Performance considerations (×1): not an answer: Documentation heading about performance, not a noise function.
+- Performance of C# in Godot (×1): not an answer: Godot documentation page title, not a noise function.
+- Performance of Script vs PackedScene (×1): not an answer: Godot documentation heading, not a noise function.
+- Performance problems with NavigationAgent path queries (×1): not an answer: Godot documentation heading, not a noise function.
+- Performance problems with navigation map synchronization (×1): not an answer: Godot documentation heading, not a noise function.
+- Performance problems with navigation mesh baking (×1): not an answer: Godot documentation heading, not a noise function.
+- Performance problems with parsing scene tree nodes (×1): not an answer: Godot documentation heading, not a noise function.
+- Performance problems with the actual path search (×1): not an answer: Godot documentation heading, not a noise function.
+- Performing common tasks (×1): not an answer: Generic documentation heading, not a noise function.
+- Perlin::new (×1): the model's name 'Perlin noise' is already in the bank: Constructor for Perlin gradient noise in the Rust noise crate, so it names the Perlin noise function.
+- PersonId (×1): not an answer: Identifier type name, not a noise function.
+- Phaser (×1): not an answer: HTML5 game framework, not a noise function.
+- Physical light and camera units (×1): not an answer: Godot docs page on rendering units, not a noise function.
+- PhysicalBone2D (×1): not an answer: Godot physics node class, not a noise function.
+- PhysicalBone2D Description (×1): not an answer: Godot docs section heading, not a noise function.
+- PhysicalBone3D (×1): not an answer: Godot physics node class, not a noise function.
+- PhysicalBone3D Description (×1): not an answer: Godot docs section heading, not a noise function.
+- PhysicalBoneSimulator3D (×1): not an answer: Godot skeleton physics class, not a noise function.
+- PhysicalBoneSimulator3D Description (×1): not an answer: Godot docs section heading, not a noise function.
+- PhysicalSkyMaterial (×1): not an answer: Godot sky material class, not a noise function.
+- PhysicalSkyMaterial Description (×1): not an answer: Godot docs section heading, not a noise function.
+- Physics (×1): not an answer: Generic physics topic, not a noise function.
+- Physics Interpolation (×1): not an answer: Godot physics concept, not a noise function.
+- Physics Interpolation Quick start guide (×1): not an answer: Godot docs guide title, not a noise function.
+- Physics and movement (×1): not an answer: Godot docs topic heading, not a noise function.
+- Physics and movement 2D movement overview Introduction (×1): not an answer: Godot docs page text, not a noise function.
+- Physics engine considerations (×1): not an answer: Godot docs topic, not a noise function.
+- Physics introduction (×1): not an answer: Godot docs topic, not a noise function.
+- Physics material (×1): not an answer: Physics surface property, not a noise function.
+- Physics process (×1): not an answer: Game loop callback, not a noise function.
+- Physics process callback (×1): not an answer: Game loop callback, not a noise function.
+- Physics ticks and rendered frames (×1): not an answer: Godot docs topic on timing, not a noise function.
+- PhysicsBody2D (×1): not an answer: Godot physics node class, not a noise function.
+- PhysicsBody2D Description (×1): not an answer: Godot docs section heading, not a noise function.
+- PhysicsBody3D (×1): not an answer: Godot physics node class, not a noise function.
+- PhysicsBody3D Description (×1): not an answer: Godot docs section heading, not a noise function.
+- PhysicsDirectBodyState2D (×1): not an answer: Godot physics state class, not a noise function.
+- PhysicsDirectBodyState2D Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectBodyState2DExtension (×1): not an answer: This is a Godot physics extension class, not a noise function.
+- PhysicsDirectBodyState2DExtension Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectBodyState3D (×1): not an answer: This is a Godot 3D physics class, not a noise function.
+- PhysicsDirectBodyState3D Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectBodyState3DExtension (×1): not an answer: This is a Godot 3D physics extension class, not a noise function.
+- PhysicsDirectBodyState3DExtension Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectSpaceState2D (×1): not an answer: This is a Godot 2D physics class, not a noise function.
+- PhysicsDirectSpaceState2D Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectSpaceState2DExtension (×1): not an answer: This is a Godot 2D physics extension class, not a noise function.
+- PhysicsDirectSpaceState2DExtension Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectSpaceState3D (×1): not an answer: This is a Godot 3D physics class, not a noise function.
+- PhysicsDirectSpaceState3D Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsDirectSpaceState3DExtension (×1): not an answer: This is a Godot 3D physics extension class, not a noise function.
+- PhysicsDirectSpaceState3DExtension Description (×1): not an answer: This is a Godot physics class's documentation page title, not a noise function.
+- PhysicsMaterial (×1): not an answer: This is a Godot physics material resource, not a noise function.
+- PhysicsMaterial Description (×1): not an answer: This is a Godot class's documentation page title, not a noise function.
+- PhysicsPointQueryParameters2D (×1): not an answer: This is a Godot 2D physics query parameters class, not a noise function.
+- PhysicsPointQueryParameters2D Description (×1): not an answer: This is a Godot class's documentation page title, not a noise function.
+- PhysicsPointQueryParameters3D (×1): not an answer: This is a Godot 3D physics query parameters class, not a noise function.
+- PhysicsPointQueryParameters3D Description (×1): not an answer: This is a Godot class's documentation page title, not a noise function.
+- PhysicsRayQueryParameters2D (×1): not an answer: This is a Godot 2D physics query parameters class, not a noise function.
+- PhysicsRayQueryParameters2D Description (×1): not an answer: This is a Godot class's documentation page title, not a noise function.
+- PhysicsRayQueryParameters3D (×1): not an answer: This is a Godot 3D physics query parameters class, not a noise function.
+- PhysicsRayQueryParameters3D Description (×1): not an answer: This is a Godot class's documentation page title, not a noise function.
+- PhysicsServer2D (×1): not an answer: A Godot engine physics server class, not a noise function.
+- PhysicsServer2D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer2DExtension (×1): not an answer: A Godot engine physics class for extensions, not a noise function.
+- PhysicsServer2DExtension Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer2DManager (×1): not an answer: A Godot engine physics class for managing servers, not a noise function.
+- PhysicsServer2DManager Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer3D (×1): not an answer: A Godot engine 3D physics server class, not a noise function.
+- PhysicsServer3D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer3DExtension (×1): not an answer: A Godot engine 3D physics class for extensions, not a noise function.
+- PhysicsServer3DExtension Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer3DManager (×1): not an answer: A Godot engine 3D physics class for managing servers, not a noise function.
+- PhysicsServer3DManager Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsServer3DRenderingServerHandler (×1): not an answer: A Godot engine class for physics-to-rendering sync, not a noise function.
+- PhysicsServer3DRenderingServerHandler Methods (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsShapeQueryParameters2D (×1): not an answer: A Godot engine 2D physics query parameters class, not a noise function.
+- PhysicsShapeQueryParameters2D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsShapeQueryParameters3D (×1): not an answer: A Godot engine 3D physics query parameters class, not a noise function.
+- PhysicsShapeQueryParameters3D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsTestMotionParameters2D (×1): not an answer: A Godot engine 2D motion-test parameters class, not a noise function.
+- PhysicsTestMotionParameters2D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsTestMotionParameters3D (×1): not an answer: A Godot engine 3D motion-test parameters class, not a noise function.
+- PhysicsTestMotionParameters3D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsTestMotionResult2D (×1): not an answer: A Godot engine 2D motion-test result class, not a noise function.
+- PhysicsTestMotionResult2D Description (×1): not an answer: Documentation section heading text, not a noise function.
+- PhysicsTestMotionResult3D (×1): not an answer: A Godot engine 3D motion-test result class, not a noise function.
+- PhysicsTestMotionResult3D Description (×1): not an answer: Looks like a Godot class documentation heading, not a noise function.
+- Pied de page (×1): not an answer: French for 'footer', which is page text, not a noise function.
+- PinJoint2D (×1): not an answer: A Godot 2D physics joint node, not a noise function.
+- PinJoint2D Description (×1): not an answer: Godot documentation heading for a physics joint, not a noise function.
+- PinJoint3D (×1): not an answer: A Godot 3D physics joint node, not a noise function.
+- PinJoint3D Description (×1): not an answer: Godot documentation heading for a physics joint, not a noise function.
+- Pipeline precompilation features (×1): not an answer: A graphics-pipeline topic phrase, not a noise function.
+- Pipeline precompilation instancing (×1): not an answer: A graphics-pipeline topic phrase, not a noise function.
+- Pipeline precompilation monitors (×1): not an answer: A graphics-pipeline topic phrase, not a noise function.
+- PitchShift (×1): not an answer: An audio effect class (Godot's PitchShift), not a noise function.
+- Pixar Animation Studios (×1): not an answer: A film studio, not a noise function.
+- Pixel cost versus vertex cost (×1): not an answer: A rendering performance comparison, not a noise function.
+- Pixel/fragment shaders and fill rate (×1): not an answer: A rendering performance topic, not a noise function.
+- PlaceholderCubemap (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderCubemap Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderCubemapArray (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderCubemapArray Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderMaterial (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderMaterial Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderMesh (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderMesh Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderTexture2D (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderTexture2D Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderTexture2DArray (×1): not an answer: A Godot placeholder resource class, not a noise function.
+- PlaceholderTexture2DArray Description (×1): not an answer: Godot documentation heading for a placeholder resource, not a noise function.
+- PlaceholderTexture3D (×1): not an answer: It is a Godot engine resource class for 3D textures, not a noise function.
+- PlaceholderTexture3D Description (×1): not an answer: It is a documentation page title for a Godot texture class, not a noise function.
+- PlaceholderTextureLayered (×1): not an answer: It is a Godot engine resource class for layered textures, not a noise function.
+- PlaceholderTextureLayered Description (×1): not an answer: It is a documentation page title for a Godot texture class, not a noise function.
+- Placeholders (×1): not an answer: It is a generic word for stand-in values, not a noise function.
+- Plain text and binary files (×1): not an answer: It is a file-format description, not a noise function.
+- Plane (×1): not an answer: It is a geometric primitive, not a noise function.
+- Plane Description (×1): not an answer: It is a documentation page title for a geometric primitive, not a noise function.
+- Plane tracking (×1): not an answer: It is an augmented-reality technique, not a noise function.
+- PlaneMesh (×1): not an answer: It is a Godot class for a flat mesh, not a noise function.
+- PlaneMesh Description (×1): not an answer: It is a documentation page title for a mesh class, not a noise function.
+- Planes (×1): not an answer: It is a plural geometric term, not a noise function.
+- Platform (×1): not an answer: It is a general term for a computing platform, not a noise function.
+- Platform and target support (×1): not an answer: It is a documentation heading about build targets, not a noise function.
+- Platform i686-apple-darwin (×1): not an answer: It is a Rust target triple, not a noise function.
+- Platform selection (×1): not an answer: It is a general configuration concept, not a noise function.
+- Platform variants and generated files (×1): not an answer: It is a build-system topic, not a noise function.
+- Platform-specific (×1): not an answer: It is an adjective describing code, not a noise function.
+- Platform-specific Linux Wayland/X11 Overview (×1): not an answer: It is a documentation heading about windowing systems, not a noise function.
+- Platform-specific sanitizers (×1): not an answer: It is a debugging-tool topic, not a noise function.
+- Platformer movement (×1): not an answer: It is a game-mechanics topic, not a noise function.
+- Platforms (×1): not an answer: It is a plural general term, not a noise function.
+- Playback limitations (×1): not an answer: It is a media-playback topic, not a noise function.
+- Playback of audio through a bus (×1): not an answer: It is an audio-routing topic, not a noise function.
+- Player scene and input actions (×1): not an answer: It is a game-engine setup topic, not a noise function.
+- Player scene and input actions Creating input actions (×1): not an answer: This is a documentation section heading, not a noise function.
+- Playing videos (×1): not an answer: This is a documentation page title, not a noise function.
+- Playing videos Supported playback formats (×1): not an answer: This is documentation page text, not a noise function.
+- Plugins (×1): not an answer: This refers to software extensions, not a noise function.
+- Plugins Editor plugins Installing plugins Finding plugins (×1): not an answer: This is documentation page text, not a noise function.
+- Plugins for iOS (×1): not an answer: This refers to iOS software extensions, not a noise function.
+- Pluralization (×1): not an answer: This is a linguistic term, not a noise function.
+- Point gravity (×1): not an answer: This is a physics concept, not a noise function.
+- Point lights (×1): not an answer: This is a lighting concept, not a noise function.
+- PointLight2D (×1): not an answer: This is a Godot lighting node, not a noise function.
+- PointLight2D Description (×1): not an answer: This is documentation text, not a noise function.
+- PointMesh (×1): not an answer: This is a Godot mesh resource, not a noise function.
+- PointMesh Description (×1): not an answer: This is documentation text, not a noise function.
+- Pointing to a target (×1): not an answer: This is a general phrase, not a noise function.
+- Pointing toward a target (×1): not an answer: This is a general phrase, not a noise function.
+- Polygon2D (×1): not an answer: This is a Godot 2D drawing node, not a noise function.
+- Polygon2D Description (×1): not an answer: This is documentation text, not a noise function.
+- PolygonOccluder3D (×1): not an answer: This is a Godot occlusion class, not a noise function.
+- PolygonOccluder3D Description (×1): not an answer: This is documentation text, not a noise function.
+- PolygonPathFinder (×1): not an answer: This is a pathfinding class, not a noise function.
+- PolygonPathFinder Methods (×1): not an answer: This is documentation text, not a noise function.
+- Popup (×1): not an answer: This is a UI window concept, not a noise function.
+- Popup Description (×1): not an answer: This is documentation text, not a noise function.
+- PopupMenu (×1): not an answer: This is a UI control, not a noise function.
+- PopupMenu Description (×1): not an answer: This is documentation text, not a noise function.
+- PopupPanel (×1): not an answer: A UI panel class, not a noise function.
+- PopupPanel Description (×1): not an answer: Documentation section text, not a noise function.
+- PortableCompressedTexture2D (×1): not an answer: A texture resource class, not a noise function.
+- PortableCompressedTexture2D Description (×1): not an answer: Documentation section text, not a noise function.
+- Portails institutionnels (×1): not an answer: French page text (institutional portals), not a noise function.
+- Porting editor settings (×1): not an answer: Documentation heading, not a noise function.
+- Position 3D / Rotation 3D / Scale 3D Track (×1): not an answer: Animation track types, not a noise function.
+- Post-processing steps (×1): not an answer: Generic documentation heading, not a noise function.
+- Post-processing steps Converting OGV/AVI video to MP4 (×1): not an answer: Video conversion instructions, not a noise function.
+- Power saving prevention (×1): not an answer: OS power management topic, not a noise function.
+- Practical applications (×1): not an answer: Generic documentation heading, not a noise function.
+- Practical applications Movement (×1): not an answer: Documentation heading, not a noise function.
+- Practical applications of transforms (×1): not an answer: Documentation heading about transforms, not a noise function.
+- Precision (×1): not an answer: A general numeric concept, not a noise function.
+- Precision errors (×1): not an answer: A floating-point concept, not a noise function.
+- Preparing before the upgrade (×1): not an answer: Documentation heading, not a noise function.
+- Preparing for collisions (×1): not an answer: Documentation heading, not a noise function.
+- Preparing the scene (×1): not an answer: Documentation heading, not a noise function.
+- Preprocessor defines (×1): not an answer: A C/C++ build concept, not a noise function.
+- Preprocessor directives (×1): not an answer: A C/C++ build concept, not a noise function.
+- Prerequisites (×1): not an answer: Generic documentation heading, not a noise function.
+- Preview environment and light (×1): not an answer: Documentation heading about rendering previews, not a noise function.
+- Previewing in the editor (×1): not an answer: Documentation heading, not a noise function.
+- Previewing occlusion culling (×1): not an answer: Documentation heading about rendering, not a noise function.
+- Previous (×1): not an answer: Navigation link text, not a noise function.
+- Pricing (×1): not an answer: A business term, not a noise function.
+- Primitive collision shapes (×1): not an answer: A physics topic, not a noise function.
+- PrimitiveMesh (×1): not an answer: A Godot mesh class, not a noise function.
+- PrimitiveMesh Description (×1): not an answer: A documentation section, not a noise function.
+- Principles (×1): not an answer: A general word, not a noise function.
+- Print text (×1): not an answer: A generic printing action, not a noise function.
+- Printed manual (×1): not an answer: A physical document, not a noise function.
+- Printing messages (×1): not an answer: A generic output action, not a noise function.
+- PrismMesh (×1): not an answer: A Godot mesh class, not a noise function.
+- PrismMesh Description (×1): not an answer: A documentation section, not a noise function.
+- Problems of Euler angles (×1): not an answer: A rotation-math topic, not a noise function.
+- Problems of Euler angles Axis order (×1): not an answer: A rotation-math subtopic, not a noise function.
+- Procedural geometry (×1): not an answer: A general technique, not a named noise function.
+- Procedural obstacles (×1): not an answer: A game-design concept, not a noise function.
+- ProceduralSkyMaterial (×1): not an answer: A Godot material class, not a noise function.
+- ProceduralSkyMaterial Description (×1): not an answer: A documentation section, not a noise function.
+- Process > Fix Alpha Border (×1): not an answer: An image import option, not a noise function.
+- Process > HDR Clamp Exposure (×1): not an answer: An image import option, not a noise function.
+- Process > HDR as sRGB (×1): not an answer: An image import option, not a noise function.
+- Process > Normal Map Invert Y (×1): not an answer: An image import option, not a noise function.
+- Process > Premult Alpha (×1): not an answer: An image import option, not a noise function.
+- Process > Size Limit (×1): not an answer: An image import option, not a noise function.
+- Process Modes (×1): not an answer: A generic processing concept, not a noise function.
+- Process built-ins (×1): not an answer: A generic programming term, not a noise function.
+- Process functions (×1): not an answer: A generic programming term, not a noise function.
+- Process material properties (×1): not an answer: This is a settings or documentation page title, not a noise function.
+- Profilers (×1): not an answer: Profilers are performance-analysis tools, not noise functions.
+- Profiles (×1): not an answer: This is a generic word, not a noise function.
+- Profiling (×1): not an answer: Profiling is a performance-analysis activity, not a noise function.
+- Profiling your C# code (×1): not an answer: This is a documentation page title about performance profiling, not a noise function.
+- Programming languages (×1): not an answer: This is a category of software languages, not a noise function.
+- ProgressBar (×1): not an answer: A ProgressBar is a UI widget, not a noise function.
+- ProgressBar Description (×1): not an answer: This is a UI widget documentation heading, not a noise function.
+- Project Settings (×1): not an answer: This is an IDE or engine settings panel, not a noise function.
+- Project Settings Changing project settings (×1): not an answer: This is documentation page text about project settings, not a noise function.
+- Project configuration (×1): not an answer: This is a generic software project concept, not a noise function.
+- Project organization (×1): not an answer: This is a generic software project concept, not a noise function.
+- Project organization Introduction (×1): not an answer: This is documentation page text about project layout, not a noise function.
+- Project settings (×1): not an answer: This is an IDE or engine settings panel, not a noise function.
+- Project setup (×1): not an answer: This is a generic setup task, not a noise function.
+- Project setup and workflow (×1): not an answer: This is documentation page text about project workflow, not a noise function.
+- Project workflow (×1): not an answer: This is a generic development process, not a noise function.
+- ProjectSettings (×1): not an answer: This is a settings class name, not a noise function.
+- ProjectSettings Description (×1): not an answer: This is documentation text about a settings class, not a noise function.
+- Projected Label node (×1): not an answer: This is a scene or UI node type, not a noise function.
+- Projection (×1): not an answer: Projection is a geometric or mathematical mapping, not a noise function.
+- Projection Description (×1): not an answer: This is documentation text about projection, not a noise function.
+- Projet ADEME (×1): not an answer: This is a French environmental agency project, not a noise function.
+- Projet ANR (×1): not an answer: This is a French research funding project, not a noise function.
+- Projet ANSES (×1): not an answer: This is a French food and health agency project, not a noise function.
+- Projet INCa (×1): not an answer: A French research-project label, not a noise function.
+- Projet européen (×1): not an answer: A generic phrase meaning 'European project', not a noise function.
+- Projets ANR (×1): not an answer: Refers to French National Research Agency projects, not a noise function.
+- Projets européens (×1): not an answer: Refers to European projects, not a noise function.
+- Properties (×1): not an answer: A generic term for object attributes, not a noise function.
+- Property Descriptions (×1): not an answer: Documentation-style page title, not a noise function.
+- Property Track (×1): not an answer: Not a noise function; looks like a UI or animation track name.
+- PropertyTweener (×1): not an answer: An animation tweening class, not a noise function.
+- PropertyTweener Description (×1): not an answer: Documentation page for a tweening class, not a noise function.
+- Prototyping a level (×1): not an answer: A level-design tutorial heading, not a noise function.
+- Prototyping levels with CSG (×1): not an answer: A level-design tutorial heading about CSG, not a noise function.
+- Provide input data (×1): not an answer: A generic instruction phrase, not a noise function.
+- Providing launcher icons (×1): not an answer: A documentation heading about app icons, not a noise function.
+- Proximity and Distance Fade (×1): not an answer: A rendering effect description, not a noise function.
+- Pseudolocalization (×1): not an answer: A localization testing technique, not a noise function.
+- Pseudolocalization Introduction (×1): not an answer: A documentation heading about localization testing, not a noise function.
+- Pseudolocalization configurations (×1): not an answer: Refers to localization testing settings, not a noise function.
+- Publishing documentation online (×1): not an answer: A documentation task heading, not a noise function.
+- Purdue University [West Lafayette] (×1): not an answer: A university name, not a noise function.
+- Putting it all together (×1): not an answer: A generic tutorial phrase, not a noise function.
+- Putting it together (×1): not an answer: A generic tutorial phrase, not a noise function.
+- Qt Creator (×1): not an answer: The Qt IDE, not a noise function.
+- Qt Creator Importing the project (×1): not an answer: An IDE setup heading, not a noise function.
+- QuadMesh (×1): not an answer: A mesh type, not a noise function.
+- QuadMesh Description (×1): not an answer: Documentation for a mesh type, not a noise function.
+- QuadOccluder3D (×1): not an answer: A Godot scene class for occlusion culling, not a noise function.
+- QuadOccluder3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Quadratic Bezier (×1): not an answer: A curve interpolation formula, not a noise function.
+- Quaternion (×1): not an answer: A rotation number system, not a noise function.
+- Quaternion Description (×1): not an answer: Documentation page text, not a noise function.
+- Quick start guide (×1): not an answer: A generic documentation title, not a noise function.
+- Quitting (×1): not an answer: A generic action or documentation heading, not a noise function.
+- Quitting Movie Maker mode (×1): not an answer: A how-to heading about a Godot editor mode, not a noise function.
+- RDAccelerationStructureGeometry (×1): not an answer: A Godot RenderingDevice ray-tracing class, not a noise function.
+- RDAccelerationStructureGeometry Description (×1): not an answer: Documentation page text, not a noise function.
+- RDAccelerationStructureInstance (×1): not an answer: A Godot RenderingDevice ray-tracing class, not a noise function.
+- RDAccelerationStructureInstance Description (×1): not an answer: Documentation page text, not a noise function.
+- RDAttachmentFormat (×1): not an answer: A Godot RenderingDevice framebuffer class, not a noise function.
+- RDAttachmentFormat Description (×1): not an answer: Documentation page text, not a noise function.
+- RDFramebufferPass (×1): not an answer: A Godot RenderingDevice render-pass class, not a noise function.
+- RDFramebufferPass Description (×1): not an answer: Documentation page text, not a noise function.
+- RDHitGroup (×1): not an answer: A Godot RenderingDevice ray-tracing class, not a noise function.
+- RDHitGroup Description (×1): not an answer: Documentation page text, not a noise function.
+- RDPipelineColorBlendState (×1): not an answer: A Godot RenderingDevice pipeline-state class, not a noise function.
+- RDPipelineColorBlendState Description (×1): not an answer: Documentation page text, not a noise function.
+- RDPipelineColorBlendStateAttachment (×1): not an answer: A Godot RenderingDevice pipeline-state class, not a noise function.
+- RDPipelineColorBlendStateAttachment Description (×1): not an answer: Documentation page text, not a noise function.
+- RDPipelineDepthStencilState (×1): not an answer: A Godot RenderingDevice pipeline-state class, not a noise function.
+- RDPipelineDepthStencilState Description (×1): not an answer: Documentation page text, not a noise function.
+- RDPipelineMultisampleState (×1): not an answer: A Godot RenderingDevice pipeline-state class, not a noise function.
+- RDPipelineMultisampleState Description (×1): not an answer: A Godot RenderingDevice pipeline class, not a noise function.
+- RDPipelineRasterizationState (×1): not an answer: A Godot RenderingDevice pipeline class, not a noise function.
+- RDPipelineRasterizationState Description (×1): not an answer: A Godot RenderingDevice pipeline class description, not a noise function.
+- RDPipelineShader (×1): not an answer: A Godot RenderingDevice pipeline class, not a noise function.
+- RDPipelineShader Description (×1): not an answer: A Godot RenderingDevice pipeline class description, not a noise function.
+- RDPipelineSpecializationConstant (×1): not an answer: A Godot RenderingDevice pipeline class, not a noise function.
+- RDPipelineSpecializationConstant Description (×1): not an answer: A Godot RenderingDevice pipeline class description, not a noise function.
+- RDSamplerState (×1): not an answer: A Godot RenderingDevice sampler class, not a noise function.
+- RDSamplerState Description (×1): not an answer: A Godot RenderingDevice sampler class description, not a noise function.
+- RDShaderFile (×1): not an answer: A Godot RenderingDevice shader resource, not a noise function.
+- RDShaderFile Description (×1): not an answer: A Godot RenderingDevice shader resource description, not a noise function.
+- RDShaderSPIRV (×1): not an answer: A Godot RenderingDevice SPIR-V shader class, not a noise function.
+- RDShaderSPIRV Description (×1): not an answer: A Godot RenderingDevice SPIR-V shader class description, not a noise function.
+- RDShaderSource (×1): not an answer: A Godot RenderingDevice shader source class, not a noise function.
+- RDShaderSource Description (×1): not an answer: A Godot RenderingDevice shader source class description, not a noise function.
+- RDTextureFormat (×1): not an answer: A Godot RenderingDevice texture format class, not a noise function.
+- RDTextureFormat Description (×1): not an answer: A Godot RenderingDevice texture format class description, not a noise function.
+- RDTextureView (×1): not an answer: A Godot RenderingDevice texture view class, not a noise function.
+- RDTextureView Description (×1): not an answer: A Godot RenderingDevice texture view class description, not a noise function.
+- RDUniform (×1): not an answer: A Godot RenderingDevice uniform class, not a noise function.
+- RDUniform Description (×1): not an answer: A Godot RenderingDevice uniform class description, not a noise function.
+- RDVertexAttribute (×1): not an answer: A Godot RenderingDevice vertex attribute class, not a noise function.
+- RDVertexAttribute Description (×1): not an answer: A Godot RenderingDevice vertex attribute class description, not a noise function.
+- REVES (×1): **to the Inbox** (judge unsure) as REVES (heisenbug): I don't recognise this as a named noise function, so it needs reviewer checking.
+- RID (×1): not an answer: Godot's resource ID handle type, not a noise function.
+- RID Description (×1): not an answer: Godot's RID (resource ID) type, not a noise function.
+- RIDs (×1): not an answer: Plural of resource IDs, a handle concept, not a noise function.
+- Ragdoll system (×1): not an answer: Physics-based character animation system, not a noise function.
+- Ragdoll system Introduction (×1): not an answer: Documentation heading about ragdoll physics, not a noise function.
+- Random noise (×1): not an answer: A generic concept, not a named noise function.
+- Random number generation (×1): not an answer: A general topic, not a named noise function.
+- Random seed and internal state (×1): not an answer: A description of RNG state, not a noise function.
+- RandomNumberGenerator (×1): not an answer: Godot's RNG class, not a coherent noise function.
+- RandomNumberGenerator Description (×1): not an answer: Documentation text for the RNG class, not a noise function.
+- Range (×1): not an answer: A generic term, not a named noise function.
+- Range Description (×1): not an answer: Documentation text, not a noise function.
+- Rationale (×1): not an answer: Not a computing term for a noise function.
+- Ray-cast face index (×1): not an answer: A geometry query result, not a noise function.
+- Ray-casting (×1): not an answer: A rendering/geometry technique, not a noise function.
+- Ray-casting Introduction (×1): not an answer: Documentation heading about ray-casting, not a noise function.
+- RayCast2D (×1): not an answer: Godot 2D physics node, not a noise function.
+- RayCast2D Description (×1): not an answer: Documentation text for a physics node, not a noise function.
+- RayCast3D (×1): not an answer: Godot 3D physics node, not a noise function.
+- RayCast3D Description (×1): not an answer: Documentation text for a physics node, not a noise function.
+- Raycast query (×1): not an answer: A physics query concept, not a noise function.
+- Razaekel/noise-rs 1095 134 37 (×1): not an answer: Pasted GitHub page text; noise-rs is a library containing noise functions, not a function itself.
+- Read the Docs (×1): not an answer: A documentation hosting service, not a noise function.
+- Reading an exported variable's value early on (×1): not an answer: A Godot scripting tip, not a noise function.
+- Reading project settings (×1): not an answer: A Godot documentation topic, not a noise function.
+- Recherche (×1): not an answer: The German word for 'search', not a noise function.
+- Recommendations (×1): not an answer: A generic word, not a noise function.
+- Recommended Theora encoding settings (×1): not an answer: A documentation section about video encoding, not a noise function.
+- Recommended project settings (×1): not an answer: A documentation heading about project configuration, not a noise function.
+- Record (×1): not an answer: A generic word, not a noise function.
+- Recording with microphone (×1): not an answer: A documentation topic about audio capture, not a noise function.
+- Recording with microphone The structure of the demo (×1): not an answer: Page text about a demo, not a noise function.
+- Recovery Mode (×1): not an answer: A system or device mode, not a noise function.
+- Rect2 (×1): not an answer: A Godot rectangle data type, not a noise function.
+- Rect2 Description (×1): not an answer: Documentation text for the Rect2 type, not a noise function.
+- Rect2i (×1): not an answer: A Godot integer rectangle data type, not a noise function.
+- Rect2i Description (×1): not an answer: Documentation text for the Rect2i type, not a noise function.
+- RectangleShape2D (×1): not an answer: A Godot physics collision shape, not a noise function.
+- RectangleShape2D Description (×1): not an answer: Documentation text for a collision shape, not a noise function.
+- Redefining screen textures (×1): not an answer: A documentation topic about shaders, not a noise function.
+- Reducing aliasing on downsampling (×1): not an answer: A rendering technique description, not a noise function.
+- Reducing framerate (×1): not an answer: A performance topic, not a noise function.
+- Reducing stutter from shader (×1): not an answer: A performance topic about shaders, not a noise function.
+- RefCounted (×1): not an answer: A Godot reference-counting class, not a noise function.
+- RefCounted Description (×1): not an answer: Documentation text for the RefCounted class, not a noise function.
+- RefCounted memory management (×1): not an answer: A memory management topic, not a noise function.
+- Reference (×1): not an answer: A generic term, not a noise function.
+- Reference implementations (×1): not an answer: A generic term, not a noise function.
+- Reference white luminance (×1): not an answer: A colour and display term, not a noise function.
+- ReferenceRect (×1): not an answer: A Godot UI control, not a noise function.
+- ReferenceRect Description (×1): not an answer: Documentation text for a UI control, not a noise function.
+- References: (×1): not an answer: Page heading text, not a noise function.
+- Reflection (×1): not an answer: A programming concept (runtime type inspection), not a noise function.
+- Reflection probes (×1): not an answer: A rendering technique for reflections, not a noise function.
+- ReflectionProbe (×1): not an answer: A Unity rendering component, not a noise function.
+- ReflectionProbe Description (×1): not an answer: Documentation text, not a noise function.
+- Refraction (×1): not an answer: An optics or rendering effect, not a noise function.
+- RegEx (×1): not an answer: A pattern-matching language, not a noise function.
+- RegEx Description (×1): not an answer: Documentation text, not a noise function.
+- RegExMatch (×1): not an answer: A regex operation in GDScript, not a noise function.
+- RegExMatch Description (×1): not an answer: Documentation text, not a noise function.
+- Registering Object classes (×1): not an answer: A documentation heading, not a noise function.
+- Registering Object classes Registering bindings (×1): not an answer: Documentation text, not a noise function.
+- Registering and emitting a signal (×1): not an answer: A programming task, not a noise function.
+- Registering and logging in (×1): not an answer: A user account action, not a noise function.
+- Registering autoloads/singletons in plugins (×1): not an answer: A Godot plugin task, not a noise function.
+- Registering bindings (×1): not an answer: Documentation text, not a noise function.
+- Registering the class in GDScript (×1): not an answer: A programming task, not a noise function.
+- Registering the class in GDScript Bind methods (×1): not an answer: Documentation text, not a noise function.
+- Registering the new file format (×1): not an answer: A programming task, not a noise function.
+- Registering the new file format References (×1): not an answer: Documentation text, not a noise function.
+- Reimporting multiple assets (×1): not an answer: A asset pipeline task, not a noise function.
+- Release support timeline (×1): not an answer: A software lifecycle term, not a noise function.
+- Relocation safety (×1): not an answer: A software engineering concept, not a noise function.
+- Remote procedure calls (×1): not an answer: A networking concept, not a noise function.
+- Remote signaling with WebSocket (×1): not an answer: A networking task, not a noise function.
+- RemoteTransform2D (×1): not an answer: A Godot scene node that moves another node's transform, not a noise function.
+- RemoteTransform2D Description (×1): not an answer: A Godot node documentation page, not a noise function.
+- RemoteTransform2D node (×1): not an answer: A Godot scene node, not a noise function.
+- RemoteTransform3D (×1): not an answer: A Godot 3D scene node, not a noise function.
+- RemoteTransform3D Description (×1): not an answer: A Godot node documentation page, not a noise function.
+- Remove Tracks (×1): not an answer: An animation editing action, not a noise function.
+- Remove nodes and animations (×1): not an answer: A phrase describing an action, not a noise function.
+- Removing monsters off-screen (×1): not an answer: A game-design phrase, not a noise function.
+- Removing old creeps (×1): not an answer: A game-design phrase, not a noise function.
+- Removing the Editor binaries (×1): not an answer: A cleanup instruction, not a noise function.
+- Render model node (×1): not an answer: A rendering scene node concept, not a noise function.
+- Render modes (×1): not an answer: A shader or rendering setting category, not a noise function.
+- Render modes Vertex processor (×1): not an answer: A rendering pipeline phrase, not a noise function.
+- Render priority (×1): not an answer: A rendering ordering property, not a noise function.
+- Render target (×1): not an answer: A GPU rendering destination, not a noise function.
+- RenderData (×1): not an answer: A Godot rendering data class, not a noise function.
+- RenderData Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- RenderDataExtension (×1): not an answer: A Godot rendering extension class, not a noise function.
+- RenderDataExtension Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- RenderDataRD (×1): not an answer: A Godot rendering data class, not a noise function.
+- RenderDataRD Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- RenderSceneBuffers (×1): not an answer: A Godot rendering buffer class, not a noise function.
+- RenderSceneBuffers Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- RenderSceneBuffersConfiguration (×1): not an answer: A Godot rendering configuration class, not a noise function.
+- RenderSceneBuffersConfiguration Description (×1): not an answer: A Godot class documentation page, not a noise function.
+- RenderSceneBuffersExtension (×1): not an answer: A rendering-related class name, not a procedural noise function.
+- RenderSceneBuffersExtension Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- RenderSceneBuffersRD (×1): not an answer: A rendering-engine class name, not a noise function.
+- RenderSceneBuffersRD Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- RenderSceneData (×1): not an answer: A rendering-engine class name, not a noise function.
+- RenderSceneData Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- RenderSceneDataExtension (×1): not an answer: A rendering-engine class name, not a noise function.
+- RenderSceneDataExtension Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- RenderSceneDataRD (×1): not an answer: A rendering-engine class name, not a noise function.
+- RenderSceneDataRD Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- Renderers (×1): not an answer: A general graphics term, not a named noise function.
+- Rendering (×1): not an answer: A general graphics process, not a named noise function.
+- Rendering 2D lights and shadows Introduction (×1): not an answer: Documentation page title about lighting, not a noise function.
+- Rendering 3D rendering limitations Introduction (×1): not an answer: Documentation page title about rendering limits, not a noise function.
+- Rendering at a higher resolution than the screen resolution (×1): not an answer: A rendering technique phrase, not a named noise function.
+- Rendering drivers (×1): not an answer: A graphics-software topic, not a noise function.
+- Rendering drivers Vulkan (×1): not an answer: A graphics API driver topic, not a noise function.
+- Rendering methods (×1): not an answer: A general graphics topic, not a named noise function.
+- RenderingDevice (×1): not an answer: A rendering-engine class name, not a noise function.
+- RenderingDevice Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- RenderingDevice abstraction (×1): not an answer: A rendering architecture concept, not a noise function.
+- RenderingServer (×1): not an answer: A rendering-engine server class, not a noise function.
+- RenderingServer Description (×1): not an answer: Documentation-style page text for a rendering class, not a noise function.
+- Repeat times (×1): not an answer: A generic phrase about repetition, not a named noise function.
+- Reporting jitter (×1): not an answer: Refers to timing variation in reports, not a noise function.
+- Reporting node configuration warnings (×1): not an answer: A phrase about reporting configuration warnings, not a noise function.
+- Representing rotation in 3D (×1): not an answer: A topic about 3D rotation representations, not a noise function.
+- Required features of a platform port (×1): not an answer: A phrase about porting requirements, not a noise function.
+- Requirements (×1): not an answer: A generic word, not a noise function.
+- Requirements for functionality (×1): not an answer: A generic phrase, not a noise function.
+- Requirements for functionality Distro-specific one-liners (×1): not an answer: Documentation-style page text, not a noise function.
+- Reroute node (×1): not an answer: A visual-scripting or node-editor element, not a noise function.
+- Resampling (×1): not an answer: A signal-processing technique, not a named noise function.
+- Resizing (×1): not an answer: A generic image or window operation, not a noise function.
+- Resizing video (×1): not an answer: A video processing operation, not a noise function.
+- Resolution scaling (×1): not an answer: A rendering technique, not a noise function.
+- Resolution scaling Why use resolution scaling? (×1): not an answer: Documentation-style page text, not a noise function.
+- Resolution scaling options (×1): not an answer: A settings-menu phrase, not a noise function.
+- Resolving crashes on Android (×1): not an answer: A troubleshooting phrase, not a noise function.
+- Resource (×1): not an answer: A generic word, not a noise function.
+- Resource Description (×1): not an answer: Documentation-style page text, not a noise function.
+- Resource loading (×1): not an answer: A generic engine operation, not a noise function.
+- Resource options (×1): not an answer: A generic settings phrase, not a noise function.
+- Resource path (×1): not an answer: A file-path concept, not a noise function.
+- Resource saving (×1): not an answer: A generic engine operation, not a noise function.
+- ResourceFormatLoader (×1): not an answer: A Godot engine class for loading resources, not a noise function.
+- ResourceFormatLoader Description (×1): not an answer: Documentation-style page text, not a noise function.
+- ResourceFormatSaver (×1): not an answer: A Godot engine class for saving resources, not a noise function.
+- ResourceFormatSaver Description (×1): not an answer: Documentation-style page text, not a noise function.
+- ResourceImporter (×1): not an answer: A Godot engine class for importing assets, not a noise function.
+- ResourceImporter Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the ResourceImporter class.
+- ResourceImporterBMFont (×1): not an answer: A Godot engine resource importer for BMFont files, not a noise function.
+- ResourceImporterBMFont Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the BMFont importer.
+- ResourceImporterBitMap (×1): not an answer: A Godot engine resource importer for bitmaps, not a noise function.
+- ResourceImporterBitMap Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the BitMap importer.
+- ResourceImporterCSVTranslation (×1): not an answer: A Godot engine resource importer for CSV translations, not a noise function.
+- ResourceImporterCSVTranslation Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the CSV translation importer.
+- ResourceImporterDynamicFont (×1): not an answer: A Godot engine resource importer for dynamic fonts, not a noise function.
+- ResourceImporterDynamicFont Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the DynamicFont importer.
+- ResourceImporterImage (×1): not an answer: A Godot engine resource importer for images, not a noise function.
+- ResourceImporterImage Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the Image importer.
+- ResourceImporterImageFont (×1): not an answer: A Godot engine resource importer for image fonts, not a noise function.
+- ResourceImporterImageFont Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the ImageFont importer.
+- ResourceImporterLayeredTexture (×1): not an answer: A Godot engine resource importer for layered textures, not a noise function.
+- ResourceImporterLayeredTexture Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the LayeredTexture importer.
+- ResourceImporterMP3 (×1): not an answer: A Godot engine resource importer for MP3 audio, not a noise function.
+- ResourceImporterMP3 Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the MP3 importer.
+- ResourceImporterOBJ (×1): not an answer: A Godot engine resource importer for OBJ meshes, not a noise function.
+- ResourceImporterOBJ Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the OBJ importer.
+- ResourceImporterOggVorbis (×1): not an answer: A Godot engine resource importer for Ogg Vorbis audio, not a noise function.
+- ResourceImporterOggVorbis Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the OggVorbis importer.
+- ResourceImporterSVG (×1): not an answer: A Godot engine resource importer for SVG files, not a noise function.
+- ResourceImporterSVG Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the SVG importer.
+- ResourceImporterScene (×1): not an answer: A Godot engine resource importer for scenes, not a noise function.
+- ResourceImporterScene Description (×1): not an answer: Not a noise function; it reads as Godot documentation text for the Scene importer.
+- ResourceImporterShaderFile (×1): not an answer: A Godot importer class, not a procedural noise function.
+- ResourceImporterShaderFile Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceImporterTexture (×1): not an answer: A Godot importer class, not a procedural noise function.
+- ResourceImporterTexture Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceImporterTextureAtlas (×1): not an answer: A Godot importer class, not a procedural noise function.
+- ResourceImporterTextureAtlas Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceImporterWAV (×1): not an answer: A Godot audio importer class, not a procedural noise function.
+- ResourceImporterWAV Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceLoader (×1): not an answer: A Godot class for loading resources, not a noise function.
+- ResourceLoader Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourcePreloader (×1): not an answer: A Godot class for preloading resources, not a noise function.
+- ResourcePreloader Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceSaver (×1): not an answer: A Godot class for saving resources, not a noise function.
+- ResourceSaver Description (×1): not an answer: Godot documentation page text, not a noise function.
+- ResourceUID (×1): not an answer: A Godot resource identifier concept, not a noise function.
+- ResourceUID Description (×1): not an answer: Godot documentation page text, not a noise function.
+- Resources (×1): not an answer: A generic word or heading, not a noise function.
+- Resources External resources (×1): not an answer: Documentation page heading text, not a noise function.
+- Resources Nodes and resources (×1): not an answer: Documentation page heading text, not a noise function.
+- Resources References: (×1): not an answer: Documentation page text, not a noise function.
+- Resources Resource Description (×1): not an answer: Documentation page text, not a noise function.
+- Rest Fixer (×1): not an answer: Not a procedural noise function or any recognised named function.
+- Resulting binary (×1): not an answer: A generic phrase about compiled output, not a noise function.
+- RetargetModifier3D (×1): not an answer: A Godot 3D animation retargeting class, not a noise function.
+- RetargetModifier3D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- Retargeting 3D Skeletons (×1): not an answer: An animation technique for mapping motion between skeletons, not a noise function.
+- Retrieving results (×1): not an answer: Generic phrase, not a noise function.
+- Retrying the game (×1): not an answer: Player action phrase, not a noise function.
+- Reverb (×1): not an answer: An audio effect, not a noise function.
+- Reverb buses (×1): not an answer: Audio mixing routing, not a noise function.
+- Reverse Z (×1): not an answer: A depth-buffer precision technique, not a noise function.
+- Revue (×1): not an answer: A word meaning a review or revue show, not a noise function.
+- Revues (×1): not an answer: Plural of a non-computing word, not a noise function.
+- RibbonTrailMesh (×1): not an answer: A Godot mesh class for trails, not a noise function.
+- RibbonTrailMesh Description (×1): not an answer: Documentation text, not a noise function.
+- RichTextEffect (×1): not an answer: A Godot text-effect class, not a noise function.
+- RichTextEffect Description (×1): not an answer: Documentation text, not a noise function.
+- RichTextLabel (×1): not an answer: A Godot UI control class, not a noise function.
+- RichTextLabel Description (×1): not an answer: Documentation text, not a noise function.
+- Rigid Body (×1): not an answer: A physics concept, not a noise function.
+- RigidBody2D (×1): not an answer: A Godot 2D physics node, not a noise function.
+- RigidBody2D Description (×1): not an answer: Documentation text, not a noise function.
+- RigidBody2D Using RigidBody2D (×1): not an answer: Documentation text, not a noise function.
+- RigidBody3D (×1): not an answer: A Godot 3D physics node, not a noise function.
+- RigidBody3D Description (×1): not an answer: Documentation text, not a noise function.
+- Rim (×1): not an answer: Usually rim lighting in shading, not a noise function.
+- Rob Cook (×1): not an answer: A graphics researcher known for shading and ray tracing work, not a noise function.
+- Room scale in XR (×1): not an answer: A VR tracking concept, not a noise function.
+- Room scale in XR Origin centric solution (×1): not an answer: A VR tracking concept, not a noise function.
+- Root motion (×1): not an answer: An animation technique, not a noise function.
+- Root viewport (×1): not an answer: A UI or scene-tree term, not a noise function.
+- RootMotionView (×1): not an answer: A Godot node class for root motion, not a noise function.
+- RootMotionView Description (×1): not an answer: A documentation heading for a Godot node, not a noise function.
+- Rotating the transformation matrix (×1): not an answer: A graphics operation, not a named noise function.
+- Rotation + movement (×1): not an answer: A description of motion, not a noise function.
+- Roughness (×1): not an answer: A PBR material property, not a noise function.
+- Roughness > Mode (×1): not an answer: A material settings path, not a noise function.
+- Roughness > Src Normal (×1): not an answer: A material settings path, not a noise function.
+- Run (×1): not an answer: A generic command or verb, not a noise function.
+- Run the animation (×1): not an answer: A user instruction, not a noise function.
+- Running Godot apps on macOS (×1): not an answer: A how-to topic, not a noise function.
+- Running a headless/server build (×1): not an answer: A build-usage topic, not a noise function.
+- Running a script (×1): not an answer: A generic action, not a noise function.
+- Running code in the editor (×1): not an answer: A development how-to, not a noise function.
+- Running code in the editor What is @tool ? (×1): not an answer: A documentation heading about Godot's @tool annotation, not a noise function.
+- Running on your device from the Godot editor (×1): not an answer: A deployment how-to, not a noise function.
+- Running one-off scripts using EditorScript (×1): not an answer: A Godot editor scripting topic, not a noise function.
+- Running tests (×1): not an answer: A testing activity, not a noise function.
+- Running tests Filtering tests (×1): not an answer: A testing documentation heading, not a noise function.
+- Running the editor (×1): not an answer: A generic action, not a noise function.
+- Running the export locally shows another project instead (×1): not an answer: A bug report or support note, not a noise function.
+- Running the game (×1): not an answer: A generic action, not a noise function.
+- Running the project upgrade tool (×1): not an answer: A Godot maintenance task, not a noise function.
+- Running the project upgrade tool Using the Project Manager (×1): not an answer: A Godot documentation heading, not a noise function.
+- Running the scene (×1): not an answer: A generic action, not a noise function.
+- Runtime Permissions (×1): not an answer: Refers to a mobile OS permission model, not a noise function.
+- Runtime file loading and saving (×1): not an answer: A file I/O topic, not a noise function.
+- Runtime file loading and saving Plain text and binary files (×1): not an answer: Page text about file I/O, not a noise function.
+- Rust (×1): not an answer: A programming language, not a noise function.
+- Rust Rust website (×1): not an answer: Page text naming a website, not a noise function.
+- Rust by Example (×1): not an answer: A Rust learning resource, not a noise function.
+- Rust website (×1): not an answer: A website for a programming language, not a noise function.
+- Rustdoc JSON (×1): not an answer: A Rust documentation output format, not a noise function.
+- Référence interne (×1): not an answer: French for 'internal reference', not a noise function.
+- Résumé (×1): not an answer: A document type, not a noise function.
+- SDF functions (×1): not an answer: Signed distance functions are used in procedural modelling but are not noise functions.
+- SVG > Scale (×1): not an answer: A graphics-format scaling topic, not a noise function.
+- Same-scene limitation (×1): not an answer: A rendering constraint phrase, not a noise function.
+- Sampling (×1): not an answer: A general signal-processing term, not a named noise function.
+- Sampling profilers (×1): not an answer: Performance-analysis tools, not noise functions.
+- Saving (×1): not an answer: A generic action, not a noise function.
+- Saving and loading premade tile placements using patterns (×1): not an answer: A tile-map feature description, not a noise function.
+- Saving and reading data (×1): not an answer: A data persistence topic, not a noise function.
+- Saving games (×1): not an answer: A game feature, not a noise function.
+- Saving games Introduction (×1): not an answer: Page text about saving games, not a noise function.
+- Say no to Euler angles (×1): not an answer: A rotation-representation phrase, not a noise function.
+- Scalar multiplication (×1): not an answer: A linear algebra operation, not a noise function.
+- Scale & stretching (×1): not an answer: An animation or transform concept, not a noise function.
+- Scaling 2D and 3D elements differently (×1): not an answer: A UI scaling topic, not a noise function.
+- Scaling for hiDPI displays (×1): not an answer: A display scaling topic, not a noise function.
+- Scaling the transformation matrix (×1): not an answer: A linear-algebra operation, not a noise function.
+- Scene Layer (×1): not an answer: A scene-graph or compositing term, not a noise function.
+- Scene Setup (×1): not an answer: A generic scene-setup phrase, not a noise function.
+- Scene Unique Nodes (×1): not an answer: A Godot scene-editor feature, not a noise function.
+- Scene Unique Nodes Introduction (×1): not an answer: A documentation page title about scene nodes, not a noise function.
+- Scene inheritance (×1): not an answer: A scene-composition concept, not a noise function.
+- Scene instances as a design language (×1): not an answer: A design-guide heading, not a noise function.
+- Scene linear & asset pipelines (×1): not an answer: A colour-workflow term, not a noise function.
+- Scene organization (×1): not an answer: A general project-structure phrase, not a noise function.
+- Scene organization How to build relationships effectively (×1): not an answer: A documentation heading, not a noise function.
+- Scene setup (×1): not an answer: A generic scene-setup phrase, not a noise function.
+- Scene tree (×1): not an answer: A Godot node hierarchy, not a noise function.
+- SceneMultiplayer (×1): not an answer: A Godot networking class, not a noise function.
+- SceneMultiplayer Description (×1): not an answer: A documentation section for a networking class, not a noise function.
+- SceneReplicationConfig (×1): not an answer: A Godot networking resource, not a noise function.
+- SceneReplicationConfig Methods (×1): not an answer: A documentation section for a networking resource, not a noise function.
+- SceneState (×1): not an answer: A Godot class for packed scene data, not a noise function.
+- SceneState Description (×1): not an answer: A documentation section for a scene class, not a noise function.
+- SceneTree (×1): not an answer: A Godot class for the node hierarchy, not a noise function.
+- SceneTree Description (×1): not an answer: A documentation section for SceneTree, not a noise function.
+- SceneTreeTimer (×1): not an answer: A Godot timer class, not a noise function.
+- SceneTreeTimer Description (×1): not an answer: A documentation section for SceneTreeTimer, not a noise function.
+- Scenes (×1): not an answer: A generic term for game scenes, not a noise function.
+- Sciencesconf (×1): not an answer: A conference-management software name, not a noise function.
+- Score and replay (×1): not an answer: A game-feature phrase, not a noise function.
+- Score and replay Creating a UI theme (×1): not an answer: This is a tutorial page title about UI theming, not a noise function.
+- ScoreLabel (×1): not an answer: This is a UI label class, not a noise function.
+- Screen texture (×1): not an answer: This is a rendering concept about sampling the screen, not a noise function.
+- Screen texture example (×1): not an answer: This is an example page title about screen textures, not a noise function.
+- Screen-reading shaders (×1): not an answer: This is a shader technique category, not a noise function.
+- Screen-reading shaders Introduction (×1): not an answer: This is a documentation page title, not a noise function.
+- Screen-space effects (×1): not an answer: This is a rendering effects category, not a noise function.
+- Screen-space roughness limiter (×1): not an answer: This is a rendering technique for specular roughness, not a noise function.
+- Script (×1): not an answer: This is a general programming term, not a noise function.
+- Script Description (×1): not an answer: This is a documentation section title, not a noise function.
+- Script Editor (×1): not an answer: This is an IDE tool, not a noise function.
+- Script Editor Introduction (×1): not an answer: This is a documentation page title, not a noise function.
+- Script backtraces (×1): not an answer: This is a debugging feature, not a noise function.
+- ScriptBacktrace (×1): not an answer: This is a debugging class, not a noise function.
+- ScriptBacktrace Description (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptCreateDialog (×1): not an answer: This is an editor dialog class, not a noise function.
+- ScriptCreateDialog Description (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptEditor (×1): not an answer: This is an editor class, not a noise function.
+- ScriptEditor Description (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptEditorBase (×1): not an answer: This is an editor base class, not a noise function.
+- ScriptEditorBase Description (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptExtension (×1): not an answer: This is an engine extension class, not a noise function.
+- ScriptExtension Methods (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptLanguage (×1): not an answer: This is a scripting-language interface class, not a noise function.
+- ScriptLanguage Enumerations (×1): not an answer: This is a documentation section title, not a noise function.
+- ScriptLanguageExtension (×1): not an answer: This is a Godot engine class name for scripting language extensions, not a noise function.
+- ScriptLanguageExtension Methods (×1): not an answer: This is a documentation heading from Godot's scripting API, not a noise function.
+- Scripting (×1): not an answer: This is a general programming term, not a noise function.
+- Scripting GDScript GDScript reference History (×1): not an answer: This is page text from Godot's documentation, not a noise function.
+- Scripting languages (×1): not an answer: This is a general category of programming languages, not a noise function.
+- Scripting languages Available scripting languages (×1): not an answer: This is page text from documentation, not a noise function.
+- Scripting the request (×1): not an answer: This is a phrase about HTTP request scripting, not a noise function.
+- Scroll offset (×1): not an answer: This is a UI scrolling concept, not a noise function.
+- Scroll scale (×1): not an answer: This is a UI scrolling concept, not a noise function.
+- ScrollBar (×1): not an answer: This is a GUI widget, not a noise function.
+- ScrollBar Description (×1): not an answer: This is documentation page text for a GUI widget, not a noise function.
+- ScrollContainer (×1): not an answer: This is a GUI container class, not a noise function.
+- ScrollContainer Description (×1): not an answer: This is documentation page text for a GUI container, not a noise function.
+- Se connecter (×1): not an answer: This is French for 'log in', not a noise function.
+- Searching (×1): not an answer: This is a general algorithmic term, not a noise function.
+- Secondary build system (×1): not an answer: This is a software build concept, not a noise function.
+- Secure multiplayer design (×1): not an answer: This is a networking design topic, not a noise function.
+- Security concerns (×1): not an answer: This is a general security topic, not a noise function.
+- SegmentShape2D (×1): not an answer: This is a Godot physics shape class, not a noise function.
+- SegmentShape2D Description (×1): not an answer: This is documentation page text for a physics shape, not a noise function.
+- Selecting tiles to use for painting (×1): not an answer: This is a tilemap editor instruction, not a noise function.
+- Self-contained mode (×1): not an answer: This is a general software mode, not a noise function.
+- Semaphore (×1): not an answer: This is a concurrency primitive, not a noise function.
+- Semaphore Description (×1): not an answer: This is documentation page text for a concurrency primitive, not a noise function.
+- Semaphores (×1): not an answer: This is a concurrency primitive, not a noise function.
+- Sending data to the server (×1): not an answer: A generic phrase about networking, not a noise function.
+- Sending your own quit notification (×1): not an answer: A phrase about quit notifications, not a noise function.
+- Separate 2D and 3D engines (×1): not an answer: A phrase about engine architecture, not a noise function.
+- SeparationRayShape2D (×1): not an answer: A Godot physics shape class, not a noise function.
+- SeparationRayShape2D Description (×1): not an answer: Documentation text for a Godot physics shape, not a noise function.
+- SeparationRayShape3D (×1): not an answer: A Godot physics shape class, not a noise function.
+- SeparationRayShape3D Description (×1): not an answer: Documentation text for a Godot physics shape, not a noise function.
+- Separator (×1): not an answer: A generic term, not a named noise function.
+- Separator Description (×1): not an answer: Documentation text, not a noise function.
+- Serializing (×1): not an answer: A general programming process, not a noise function.
+- Server Avoidance Callbacks (×1): not an answer: A navigation server concept, not a noise function.
+- Server Layer (×1): not an answer: A generic architecture term, not a noise function.
+- Servers (×1): not an answer: A generic term, not a noise function.
+- Serving the files (×1): not an answer: A phrase about file serving, not a noise function.
+- Set up the gradle build environment (×1): not an answer: A build setup instruction, not a noise function.
+- Setting a base instance for the expression (×1): not an answer: A phrase about expression setup, not a noise function.
+- Setting custom HTTP headers (×1): not an answer: A networking task, not a noise function.
+- Setting easing curves for multiple keys (×1): not an answer: An animation editing task, not a noise function.
+- Setting exported variables from a tool script (×1): not an answer: A Godot scripting task, not a noise function.
+- Setting information (×1): not an answer: A generic phrase, not a noise function.
+- Setting it up in Godot (×1): not an answer: A setup instruction, not a noise function.
+- Setting keyframes and excluding properties (×1): not an answer: An animation editing task, not a noise function.
+- Setting the main scene (×1): not an answer: A Godot project setting task, not a noise function.
+- Setting the project path (×1): not an answer: A project configuration task, not a noise function.
+- Setting up (×1): not an answer: A bare phrase, not a noise function.
+- Setting up Godot (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up SCons (×1): not an answer: A build-tool setup phrase, not a noise function.
+- Setting up VideoStreamPlayer (×1): not an answer: Refers to a Godot node setup, not a noise function.
+- Setting up XR (×1): not an answer: An XR setup phrase, not a noise function.
+- Setting up occlusion culling (×1): not an answer: A rendering setup topic, not a noise function.
+- Setting up physical camera units (×1): not an answer: A camera configuration topic, not a noise function.
+- Setting up physical light units (×1): not an answer: A lighting configuration topic, not a noise function.
+- Setting up shadows (×1): not an answer: A rendering setup topic, not a noise function.
+- Setting up the ArrayMesh (×1): not an answer: Refers to a mesh setup task, not a noise function.
+- Setting up the SubViewport (×1): not an answer: Refers to a viewport setup task, not a noise function.
+- Setting up the XR scene (×1): not an answer: A scene setup phrase, not a noise function.
+- Setting up the buildsystem (×1): not an answer: A build setup phrase, not a noise function.
+- Setting up the game area (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up the nodes (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up the playable area (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up the project (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up the ragdoll (×1): not an answer: A physics setup phrase, not a noise function.
+- Setting up the ragdoll Creating physical bones (×1): not an answer: A physics tutorial heading, not a noise function.
+- Setting up the rig (×1): not an answer: An animation setup phrase, not a noise function.
+- Setting up the scene (×1): not an answer: A generic setup phrase, not a noise function.
+- Setting up the spring arm and camera (×1): not an answer: A camera setup phrase, not a noise function.
+- Setting up visibility range (×1): not an answer: A rendering setup topic, not a noise function.
+- Setting up your plugin (×1): not an answer: A generic setup phrase, not a noise function.
+- Settings (×1): not an answer: A menu word, not a noise function.
+- Setup (×1): not an answer: A generic word, not a noise function.
+- Setup for 2D scene (×1): not an answer: Page heading from Godot's shader docs, not a noise function.
+- Setup for 3D scene (×1): not an answer: Page heading from Godot's shader docs, not a noise function.
+- Shader (×1): not an answer: A GPU program category, not a procedural noise function.
+- Shader Description (×1): not an answer: Godot class-doc section text, not a noise function.
+- Shader baker (×1): not an answer: A tool for precompiling shaders, not a noise function.
+- Shader features (×1): not an answer: Generic shader-feature wording, not a noise function.
+- Shader magic (×1): not an answer: Informal phrase, not a noise function.
+- Shader preprocessor (×1): not an answer: A shader build stage, not a noise function.
+- Shader preprocessor Why use a shader preprocessor? (×1): not an answer: Page text from documentation, not a noise function.
+- Shader programs (×1): not an answer: Generic term for GPU programs, not a noise function.
+- Shader types (×1): not an answer: Generic category wording, not a noise function.
+- ShaderGlobalsOverride (×1): not an answer: A Unity-style class for shader globals, not a noise function.
+- ShaderGlobalsOverride Description (×1): not an answer: Documentation section text, not a noise function.
+- ShaderInclude (×1): not an answer: A Godot shader include resource, not a noise function.
+- ShaderInclude Description (×1): not an answer: Documentation section text, not a noise function.
+- ShaderIncludeDB (×1): not an answer: An internal shader include database, not a noise function.
+- ShaderIncludeDB Description (×1): not an answer: Documentation section text, not a noise function.
+- ShaderMaterial (×1): not an answer: A material class that wraps a shader, not a noise function.
+- ShaderMaterial Description (×1): not an answer: Documentation section text, not a noise function.
+- Shaders (×1): not an answer: Generic plural term, not a noise function.
+- Shaders Introduction to shaders Shaders in Godot (×1): not an answer: Page text from documentation, not a noise function.
+- Shaders in Godot (×1): not an answer: Documentation title, not a noise function.
+- Shaders style guide (×1): not an answer: A coding style document, not a noise function.
+- Shadertoy (×1): not an answer: A website for shader sharing, not a noise function.
+- Shadertoy Types (×1): not an answer: Page text about shader types, not a noise function.
+- Shading (×1): not an answer: A rendering concept, not a noise function.
+- Shading language (×1): not an answer: A category of GPU programming language, not a noise function.
+- Shading reference (×1): not an answer: Documentation title, not a noise function.
+- Shading reference Shading language Introduction (×1): not an answer: Page text, not a noise function.
+- Shadow atlas (×1): not an answer: A rendering texture technique, not a noise function.
+- Shadow mapping (×1): not an answer: A rendering technique, not a noise function.
+- Shadow to opacity (×1): not an answer: A Godot shader-style conversion name, not a noise function.
+- Shadows (×1): not an answer: A rendering effect, not a noise function.
+- Shape2D (×1): not an answer: A Godot physics class, not a noise function.
+- Shape2D Description (×1): not an answer: Documentation page text, not a noise function.
+- Shape3D (×1): not an answer: A Godot physics class, not a noise function.
+- Shape3D Description (×1): not an answer: Documentation page text, not a noise function.
+- ShapeCast2D (×1): not an answer: A Godot physics class, not a noise function.
+- ShapeCast2D Description (×1): not an answer: Documentation page text, not a noise function.
+- ShapeCast3D (×1): not an answer: A Godot physics class, not a noise function.
+- ShapeCast3D Description (×1): not an answer: Documentation page text, not a noise function.
+- Sharing a profile (×1): not an answer: A general action, not a noise function.
+- Sharing the finished game with others (×1): not an answer: A general action, not a noise function.
+- Shearing the transformation matrix (×1): not an answer: A matrix operation, not a noise function.
+- Shooting example (×1): not an answer: Not a noise function.
+- Shortcut (×1): not an answer: A generic UI term, not a noise function.
+- Shortcut Description (×1): not an answer: Documentation page text, not a noise function.
+- Shorthand URLs (×1): not an answer: A web concept, not a noise function.
+- Should I upgrade my project to use new Godot versions? (×1): not an answer: A question, not a noise function.
+- Should I upgrade my project to use new engine versions? (×1): not an answer: A question, not a noise function.
+- Should I upgrade to Godot 4? (×1): not an answer: A question about a game engine version, not a noise function.
+- Should I use Label3D (×1): not an answer: A question about a Godot node, not a noise function.
+- Signal (×1): not an answer: A Godot or general programming concept, not a noise function.
+- Signal Description (×1): not an answer: Godot documentation page text, not a noise function.
+- Signal Handling (×1): not an answer: A programming topic, not a noise function.
+- Signals (×1): not an answer: A Godot or general programming concept, not a noise function.
+- Signals for our script (×1): not an answer: A phrase about scripting, not a noise function.
+- Signed distance field global illumination (×1): not an answer: A rendering technique (SDFGI), not a noise function.
+- Signing Options (×1): not an answer: An export or build setting, not a noise function.
+- Simple approach (×1): not an answer: A vague phrase, not a noise function.
+- Simulate the ragdoll (×1): not an answer: A physics task, not a noise function.
+- Simulate the ragdoll Collision layer and mask (×1): not an answer: Godot documentation text about physics layers, not a noise function.
+- Single pass post-processing (×1): not an answer: A rendering technique, not a noise function.
+- Single-body joints (×1): not an answer: A physics constraint type, not a noise function.
+- Singletons (×1): not an answer: A programming pattern, not a noise function.
+- Size and anchors (×1): not an answer: A UI layout concept, not a noise function.
+- Sizing (×1): not an answer: A single vague word, not a noise function.
+- Sizing options (×1): not an answer: A UI setting, not a noise function.
+- Skeleton2D (×1): not an answer: A Godot node for 2D animation, not a noise function.
+- Skeleton2D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- Skeleton3D (×1): not an answer: A Godot node for 3D animation, not a noise function.
+- Skeleton3D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- SkeletonIK3D (×1): not an answer: A Godot animation node, not a noise function.
+- SkeletonIK3D Description (×1): not an answer: Godot documentation page text, not a noise function.
+- SkeletonModification2D (×1): not an answer: A Godot animation class, not a noise function.
+- SkeletonModification2D Description (×1): not an answer: Godot docs page heading for a skeleton class, not a noise function.
+- SkeletonModification2DCCDIK (×1): not an answer: Godot skeleton IK modifier class, not a noise function.
+- SkeletonModification2DCCDIK Description (×1): not an answer: Godot docs page text for a skeleton IK class, not a noise function.
+- SkeletonModification2DFABRIK (×1): not an answer: Godot skeleton IK modifier class, not a noise function.
+- SkeletonModification2DFABRIK Description (×1): not an answer: Godot docs page text for a skeleton IK class, not a noise function.
+- SkeletonModification2DJiggle (×1): not an answer: Godot skeleton physics modifier class, not a noise function.
+- SkeletonModification2DJiggle Description (×1): not an answer: Godot docs page text for a skeleton physics class, not a noise function.
+- SkeletonModification2DLookAt (×1): not an answer: Godot skeleton modifier class, not a noise function.
+- SkeletonModification2DLookAt Description (×1): not an answer: Godot docs page text for a skeleton modifier class, not a noise function.
+- SkeletonModification2DPhysicalBones (×1): not an answer: Godot skeleton modifier class, not a noise function.
+- SkeletonModification2DPhysicalBones Description (×1): not an answer: Godot docs page text for a skeleton modifier class, not a noise function.
+- SkeletonModification2DStackHolder (×1): not an answer: Godot skeleton modifier class, not a noise function.
+- SkeletonModification2DStackHolder Description (×1): not an answer: Godot docs page text for a skeleton modifier class, not a noise function.
+- SkeletonModification2DTwoBoneIK (×1): not an answer: Godot skeleton IK modifier class, not a noise function.
+- SkeletonModification2DTwoBoneIK Description (×1): not an answer: Godot docs page text for a skeleton IK class, not a noise function.
+- SkeletonModificationStack2D (×1): not an answer: Godot skeleton modifier stack class, not a noise function.
+- SkeletonModificationStack2D Description (×1): not an answer: Godot docs page text for a skeleton class, not a noise function.
+- SkeletonModifier3D (×1): not an answer: Godot 3D skeleton modifier base class, not a noise function.
+- SkeletonModifier3D Description (×1): not an answer: Godot docs page text for a skeleton class, not a noise function.
+- SkeletonProfile (×1): not an answer: Godot skeleton resource class, not a noise function.
+- SkeletonProfile Description (×1): not an answer: Godot docs page text for a skeleton class, not a noise function.
+- SkeletonProfileHumanoid (×1): not an answer: Godot skeleton resource class, not a noise function.
+- SkeletonProfileHumanoid Description (×1): not an answer: Godot docs page text for a skeleton class, not a noise function.
+- Skeletons (×1): not an answer: Generic plural term for animation rigs, not a noise function.
+- Skin (×1): not an answer: Mesh-binding or appearance term, not a noise function.
+- Skin Methods (×1): not an answer: Refers to Godot's skeleton skin API, not a noise function.
+- SkinReference (×1): not an answer: Godot class for skeletal skinning, not a noise function.
+- SkinReference Description (×1): not an answer: Page text about a skinning class, not a noise function.
+- Sky (×1): not an answer: Godot rendering resource for environment skies, not a noise function.
+- Sky Description (×1): not an answer: Page text about a sky resource, not a noise function.
+- Sky built-ins (×1): not an answer: Refers to built-in shader functions for skies, not a noise function.
+- Sky rendering (×1): not an answer: A rendering topic, not a noise function.
+- Sky shaders (×1): not an answer: A shader topic, not a noise function.
+- Sky shaders Render modes (×1): not an answer: Shader render-mode documentation, not a noise function.
+- Slider (×1): not an answer: A UI control widget, not a noise function.
+- Slider Description (×1): not an answer: Page text about a slider control, not a noise function.
+- SliderJoint3D (×1): not an answer: A Godot physics joint, not a noise function.
+- SliderJoint3D Description (×1): not an answer: Page text about a physics joint, not a noise function.
+- Smoothing motion (×1): not an answer: A motion-smoothing concept, not a noise function.
+- So many controls (×1): not an answer: Phrase with no connection to noise functions.
+- SocketServer (×1): not an answer: A networking class, not a noise function.
+- SocketServer Description (×1): not an answer: Page text about a networking class, not a noise function.
+- SoftBody3D (×1): not an answer: A Godot physics body, not a noise function.
+- SoftBody3D Description (×1): not an answer: Page text about a physics body, not a noise function.
+- Some examples of planes (×1): not an answer: Sentence about planes, not a noise function.
+- Some notes (×1): not an answer: Generic phrase, not a noise function.
+- Sound effects (×1): not an answer: An audio concept, not a noise function.
+- Source (×1): not an answer: Generic word or engine name, not a noise function.
+- Sous-domaine niveau 1 (×1): not an answer: French for 'subdomain level 1', not a noise function.
+- Sous-domaine niveau 2 (×1): not an answer: French for 'subdomain level 2', not a noise function.
+- Sous-domaine niveau 3 (×1): not an answer: French phrase for 'level 3 subdomain', not a noise function.
+- Sous-titre (×1): not an answer: French word for 'subtitle', not a noise function.
+- Sous-type de document (×1): not an answer: French phrase for 'document subtype', not a noise function.
+- Space (×1): not an answer: A generic word, not a named noise function.
+- Space and manipulation gizmos (×1): not an answer: A Godot editor documentation heading, not a noise function.
+- Spatial anchors (×1): not an answer: An AR/XR concept for fixed positions in space, not a noise function.
+- Spatial shaders (×1): not an answer: A Godot shader type, not a noise function.
+- Spatial shaders Render modes (×1): not an answer: A Godot documentation heading about shader render modes, not a noise function.
+- Spawn (×1): not an answer: A generic word for creating objects, not a noise function.
+- Spawning mobs (×1): not an answer: A game-design activity, not a noise function.
+- Spawning monsters (×1): not an answer: A game-design activity, not a noise function.
+- Spawning monsters Creating the spawn path (×1): not an answer: A tutorial heading about monster spawning, not a noise function.
+- Spawning monsters randomly (×1): not an answer: A game-design activity, not a noise function.
+- Special tags in test case names (×1): not an answer: A testing convention, not a noise function.
+- Specifying plural forms (×1): not an answer: A localization topic, not a noise function.
+- Specifying the TileSet in the TileMapLayer (×1): not an answer: A Godot documentation heading, not a noise function.
+- Specifying translation contexts (×1): not an answer: A localization topic, not a noise function.
+- SpectrumAnalyzer (×1): not an answer: An audio effect class in Godot, not a noise function.
+- SphereMesh (×1): not an answer: A Godot class for sphere geometry, not a noise function.
+- SphereMesh Description (×1): not an answer: A Godot documentation heading for SphereMesh, not a noise function.
+- SphereOccluder3D (×1): not an answer: A Godot class for occlusion culling, not a noise function.
+- SphereOccluder3D Description (×1): not an answer: A Godot documentation heading for SphereOccluder3D, not a noise function.
+- SphereShape3D (×1): not an answer: A Godot class for collision shapes, not a noise function.
+- SphereShape3D Description (×1): not an answer: A Godot documentation heading for SphereShape3D, not a noise function.
+- Sphinx (×1): not an answer: A documentation generator, not a noise function.
+- SpinBox (×1): not an answer: A UI number-entry control, not a noise function.
+- SpinBox Description (×1): not an answer: Documentation text for a UI control, not a noise function.
+- SplineIK3D (×1): not an answer: A 3D skeletal animation node, not a noise function.
+- SplineIK3D Description (×1): not an answer: Documentation text for a 3D animation node, not a noise function.
+- Split screen (×1): not an answer: A display layout for multiplayer views, not a noise function.
+- SplitContainer (×1): not an answer: A UI layout container, not a noise function.
+- SplitContainer Description (×1): not an answer: Documentation text for a UI container, not a noise function.
+- Splitting the script or shader editor to its own window (×1): not an answer: A description of an editor feature, not a noise function.
+- Spot light (×1): not an answer: A lighting type, not a noise function.
+- SpotLight3D (×1): not an answer: A 3D light node, not a noise function.
+- SpotLight3D Description (×1): not an answer: Documentation text for a light node, not a noise function.
+- Spring arm with a camera (×1): not an answer: A camera rig description, not a noise function.
+- SpringArm3D (×1): not an answer: A 3D camera-collision node, not a noise function.
+- SpringArm3D Description (×1): not an answer: Documentation text for a camera node, not a noise function.
+- SpringBoneCollision3D (×1): not an answer: A physics collider node for spring bones, not a noise function.
+- SpringBoneCollision3D Description (×1): not an answer: Documentation text for a physics collider node, not a noise function.
+- SpringBoneCollisionCapsule3D (×1): not an answer: A capsule physics collider node, not a noise function.
+- SpringBoneCollisionCapsule3D Description (×1): not an answer: Documentation text for a capsule collider node, not a noise function.
+- SpringBoneCollisionPlane3D (×1): not an answer: A plane physics collider node, not a noise function.
+- SpringBoneCollisionPlane3D Description (×1): not an answer: Documentation text for a plane collider node, not a noise function.
+- SpringBoneCollisionSphere3D (×1): not an answer: A sphere physics collider node, not a noise function.
+- SpringBoneCollisionSphere3D Description (×1): not an answer: Documentation text for a sphere collider node, not a noise function.
+- SpringBoneSimulator3D (×1): not an answer: A 3D secondary-motion simulator node, not a noise function.
+- SpringBoneSimulator3D Description (×1): not an answer: Documentation text for a simulator node, not a noise function.
+- Sprite animation (×1): not an answer: A 2D animation technique, not a noise function.
+- Sprite sheet with AnimatedSprite2D (×1): not an answer: A Godot docs topic about animated sprites, not a noise function.
+- Sprite sheet with AnimationPlayer (×1): not an answer: A Godot docs topic about sprite animation, not a noise function.
+- Sprite2D (×1): not an answer: A Godot node class for 2D images, not a noise function.
+- Sprite2D Description (×1): not an answer: Godot docs page text for the Sprite2D class, not a noise function.
+- Sprite3D (×1): not an answer: A Godot node class for 3D sprites, not a noise function.
+- Sprite3D Description (×1): not an answer: Godot docs page text for the Sprite3D class, not a noise function.
+- SpriteBase3D (×1): not an answer: A Godot base class for 3D sprite nodes, not a noise function.
+- SpriteBase3D Description (×1): not an answer: Godot docs page text for the SpriteBase3D class, not a noise function.
+- SpriteFrames (×1): not an answer: A Godot resource for animation frames, not a noise function.
+- SpriteFrames Description (×1): not an answer: Godot docs page text for the SpriteFrames resource, not a noise function.
+- Squashing monsters (×1): not an answer: A game-design phrase or joke, not a noise function.
+- Stacked objects are unstable and wobbly (×1): not an answer: A descriptive sentence about physics, not a noise function.
+- Standard Library API Reference (×1): not an answer: Documentation page title, not a noise function.
+- Standard Material 3D and ORM Material 3D (×1): not an answer: Godot material types and docs title, not a noise function.
+- Standard Material 3D and ORM Material 3D Introduction (×1): not an answer: Godot docs introduction page title, not a noise function.
+- StandardMaterial features (×1): not an answer: A docs heading about material features, not a noise function.
+- StandardMaterial3D (×1): not an answer: A Godot 3D material class, not a noise function.
+- StandardMaterial3D Description (×1): not an answer: Godot docs page text for the StandardMaterial3D class, not a noise function.
+- Start and Process built-ins (×1): not an answer: Godot script callback names, not a noise function.
+- Start built-ins (×1): not an answer: Godot script callback names, not a noise function.
+- Start with a tree (×1): not an answer: A phrase about scene setup, not a noise function.
+- StartButton (×1): not an answer: A UI button name, not a noise function.
+- Starting the dedicated server (×1): not an answer: A docs or instruction phrase about servers, not a noise function.
+- Starting the project (×1): not an answer: A generic instruction phrase, not a noise function.
+- StateMachine (×1): not an answer: A design pattern or class name, not a noise function.
+- Statements and control flow (×1): not an answer: A programming-language topic, not a noise function.
+- Static avoidance obstacles (×1): not an answer: A game AI or pathfinding concept, not a noise function.
+- Static typing (×1): not an answer: A type-system concept, not a noise function.
+- Static typing in GDScript (×1): not an answer: A Godot scripting topic, not a noise function.
+- Static typing in GDScript A brief look at static typing (×1): not an answer: Documentation page text, not a noise function.
+- StaticBody2D (×1): not an answer: A Godot physics node, not a noise function.
+- StaticBody2D Description (×1): not an answer: Documentation page text, not a noise function.
+- StaticBody3D (×1): not an answer: A Godot physics node, not a noise function.
+- StaticBody3D Description (×1): not an answer: Documentation page text, not a noise function.
+- StatusIndicator (×1): not an answer: A UI component name, not a noise function.
+- StatusIndicator Properties (×1): not an answer: Documentation page text, not a noise function.
+- Statut du document (×1): not an answer: French page text, not a noise function.
+- Stencil (×1): not an answer: A graphics buffer or technique, not a noise function.
+- Stencil modes (×1): not an answer: A graphics state setting, not a noise function.
+- Step 1 (×1): not an answer: Tutorial heading text, not a noise function.
+- Step 2 (×1): not an answer: Tutorial heading text, not a noise function.
+- Step 3 (×1): not an answer: Tutorial heading text, not a noise function.
+- Step by step (×1): not an answer: Page text, not a noise function.
+- Step by step Nodes and Scenes Nodes (×1): not an answer: Documentation page text, not a noise function.
+- Steps to link a Godot project folder to Xcode (×1): not an answer: A how-to instruction, not a noise function.
+- StereoEnhance (×1): not an answer: An audio effect name, not a noise function.
+- Stratégie de non-cession des droits (×1): not an answer: French legal page text, not a noise function.
+- StreamPeer (×1): not an answer: A Godot I/O class, not a noise function.
+- StreamPeer Description (×1): not an answer: Documentation page text, not a noise function.
+- StreamPeerBuffer (×1): not an answer: A Godot I/O class, not a noise function.
+- StreamPeerBuffer Description (×1): not an answer: Page text from Godot's StreamPeerBuffer class docs, which is a stream class, not a noise function.
+- StreamPeerExtension (×1): not an answer: A Godot stream-peer class for extending stream I/O, not a noise function.
+- StreamPeerExtension Methods (×1): not an answer: Godot documentation text about StreamPeerExtension methods, not a noise function.
+- StreamPeerGZIP (×1): not an answer: A Godot stream-peer class for GZIP compression, not a noise function.
+- StreamPeerGZIP Description (×1): not an answer: Godot documentation text for StreamPeerGZIP, not a noise function.
+- StreamPeerSocket (×1): not an answer: A Godot stream-peer class for sockets, not a noise function.
+- StreamPeerSocket Description (×1): not an answer: Godot documentation text for StreamPeerSocket, not a noise function.
+- StreamPeerTCP (×1): not an answer: A Godot stream-peer class for TCP networking, not a noise function.
+- StreamPeerTCP Description (×1): not an answer: Godot documentation text for StreamPeerTCP, not a noise function.
+- StreamPeerTLS (×1): not an answer: A Godot stream-peer class for TLS connections, not a noise function.
+- StreamPeerTLS Description (×1): not an answer: Godot documentation text for StreamPeerTLS, not a noise function.
+- StreamPeerUDS (×1): not an answer: Not a noise function; it is a Unix-domain-socket stream class in Godot.
+- StreamPeerUDS Description (×1): not an answer: Documentation text for a stream class, not a noise function.
+- Stretch Aspect (×1): not an answer: A Godot display setting for window scaling, not a noise function.
+- Stretch Mode (×1): not an answer: A Godot display setting for window stretching, not a noise function.
+- Stretch Scale (×1): not an answer: A display scaling setting, not a noise function.
+- Stretch Scale Mode (×1): not an answer: A display scaling setting, not a noise function.
+- Stretch settings (×1): not an answer: Display configuration, not a noise function.
+- Stretch settings Stretch Mode (×1): not an answer: Display configuration text, not a noise function.
+- Stretch transform (×1): not an answer: A geometric transform concept, not a noise function.
+- String (×1): not an answer: A basic text data type, not a noise function.
+- String Description (×1): not an answer: Documentation text for the String type, not a noise function.
+- String concatenation (×1): not an answer: A string operation, not a noise function.
+- String format method (×1): not an answer: A string formatting operation, not a noise function.
+- StringName (×1): not an answer: A Godot type for interned strings, not a noise function.
+- StringName Description (×1): not an answer: Page-heading text from Godot docs, not a noise function.
+- Strings as input actions (×1): not an answer: A Godot input-handling topic, not a noise function.
+- Strings as paths (×1): not an answer: A file-path or string-handling topic, not a noise function.
+- Stripping BBCode tags (×1): not an answer: A text-processing task, not a noise function.
+- Stripping binaries (×1): not an answer: A build or release task, not a noise function.
+- Structs (×1): not an answer: A data-type concept, not a noise function.
+- Structure (×1): not an answer: Too generic a term and not a noise function.
+- Structure/institution (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structure/laboratoire (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structure/regroupement d'institutions (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structure/regroupement d'équipes (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structure/regroupement de laboratoires (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structure/équipe de recherche (×1): not an answer: A French research-organisation taxonomy label, not a noise function.
+- Structured text BiDi override (×1): not an answer: A Unicode bidirectional-text control, not a noise function.
+- Stutter (×1): not an answer: A performance or audio glitch term, not a noise function.
+- Stutter Windows (×1): not an answer: A performance-glitch phrase, not a noise function.
+- Style guide (×1): not an answer: A documentation concept, not a noise function.
+- StyleBox (×1): not an answer: A Godot UI styling class, not a noise function.
+- StyleBox Description (×1): not an answer: Godot docs page text, not a noise function.
+- StyleBoxEmpty (×1): not an answer: A Godot UI styling class, not a noise function.
+- StyleBoxEmpty Description (×1): not an answer: Godot docs page text, not a noise function.
+- StyleBoxFlat (×1): not an answer: A Godot UI styling class, not a noise function.
+- StyleBoxFlat Description (×1): not an answer: Godot docs page text, not a noise function.
+- StyleBoxLine (×1): not an answer: A Godot UI styling class, not a noise function.
+- StyleBoxLine Description (×1): not an answer: Godot docs page text, not a noise function.
+- StyleBoxTexture (×1): not an answer: A Godot UI styling class for textured boxes, not a noise function.
+- StyleBoxTexture Description (×1): not an answer: Page text from the Godot docs for a UI styling class, not a noise function.
+- Sub-emitter (×1): not an answer: A particle-system concept for spawning secondary particles, not a noise function.
+- Sub-pixel Morphological Antialiasing (×1): not an answer: A post-process antialiasing technique (SMAA), not a noise function.
+- SubViewport (×1): not an answer: A Godot node for rendering to a texture, not a noise function.
+- SubViewport Description (×1): not an answer: Page text from the Godot docs for a rendering node, not a noise function.
+- SubViewportContainer (×1): not an answer: A Godot container node for displaying a SubViewport, not a noise function.
+- SubViewportContainer Description (×1): not an answer: Page text from the Godot docs for a container node, not a noise function.
+- Subcases (×1): not an answer: A generic word for subdivided cases, not a noise function.
+- Submission guidelines (×1): not an answer: Generic documentation heading, not a noise function.
+- Submission guidelines Requirements (×1): not an answer: Generic documentation heading, not a noise function.
+- Submitting (×1): not an answer: A generic verb with no link to noise functions.
+- Submitting for review (×1): not an answer: Generic process text, not a noise function.
+- Submitting to the Asset Library (×1): not an answer: Page text about publishing assets, not a noise function.
+- Submitting to the Asset Library Introduction (×1): not an answer: Page text about publishing assets, not a noise function.
+- Submitting to the Asset Store (×1): not an answer: Page text about publishing assets, not a noise function.
+- Submitting to the Asset Store Introduction (×1): not an answer: Page text about publishing assets, not a noise function.
+- Subsurface Scattering (×1): not an answer: A rendering technique for light passing through materials, not a noise function.
+- SubtweenTweener (×1): not an answer: No such known noise function; it looks like a garbled or invented name.
+- SubtweenTweener Description (×1): not an answer: Page text for an unrecognised, non-noise name.
+- Summary (×1): not an answer: A generic word for a document section, not a noise function.
+- Summary of rendering drivers/methods (×1): not an answer: Page text about rendering backends, not a noise function.
+- Summing it up (×1): not an answer: A generic phrase with no link to noise functions.
+- Summing it up Notes (×1): not an answer: Generic page text, not a noise function.
+- Summing up (×1): not an answer: A generic phrase with no link to noise functions.
+- Supersample antialiasing (×1): not an answer: Antialiasing technique, not a noise function.
+- Support (×1): not an answer: Generic word, not a noise function.
+- Support different actor area access (×1): not an answer: Page text, not a noise function.
+- Support different actor locomotion (×1): not an answer: Page text, not a noise function.
+- Support different actor types (×1): not an answer: Page text, not a noise function.
+- Supported audio formats (×1): not an answer: Page text, not a noise function.
+- Supported formats (×1): not an answer: Page text, not a noise function.
+- Supported image formats (×1): not an answer: Page text, not a noise function.
+- Supported platforms (×1): not an answer: Page text, not a noise function.
+- Supported playback formats (×1): not an answer: Page text, not a noise function.
+- Supporting universal input (×1): not an answer: Page text, not a noise function.
+- Surface array (×1): not an answer: Generic data structure, not a noise function.
+- SurfaceTool (×1): not an answer: Mesh-building API class, not a noise function.
+- SurfaceTool Description (×1): not an answer: Documentation heading, not a noise function.
+- Surfaces (×1): not an answer: Generic word, not a noise function.
+- Switch node (×1): not an answer: Control-flow or shader node, not a noise function.
+- Switching between renderers (×1): not an answer: Page text, not a noise function.
+- Sylvain Lefebvre (×1): not an answer: Person's name, not a noise function.
+- Sync mode (×1): not an answer: Generic term, not a noise function.
+- Sync the gameplay with audio and music (×1): not an answer: Page text, not a noise function.
+- Sync the gameplay with audio and music Introduction (×1): not an answer: Page heading, not a noise function.
+- SyntaxHighlighter (×1): not an answer: Code-display tool, not a noise function.
+- SyntaxHighlighter Description (×1): not an answer: Documentation heading, not a noise function.
+- Synthèse d'image et réalité virtuelle [cs.GR] (×1): not an answer: arXiv category title, not a noise function.
+- System requirements (×1): not an answer: Page text, not a noise function.
+- SystemFont (×1): not an answer: Godot UI class for system fonts, not a noise function.
+- SystemFont Description (×1): not an answer: Docs page heading, not a noise function.
+- TCPServer (×1): not an answer: Godot networking class, not a noise function.
+- TCPServer Description (×1): not an answer: Docs page heading, not a noise function.
+- TLS/SSL certificates (×1): not an answer: Security topic, not a noise function.
+- TLS/SSL certificates Introduction (×1): not an answer: Docs page heading, not a noise function.
+- TLSOptions (×1): not an answer: Godot networking class, not a noise function.
+- TLSOptions Description (×1): not an answer: Docs page heading, not a noise function.
+- TSCN file format (×1): not an answer: Godot scene file format, not a noise function.
+- TYPE_PERLIN (×1): **to the Inbox** as TYPE_PERLIN (npe): Godot FastNoiseLite constant selecting Perlin noise, a named noise function.
+- TYPE_SIMPLEX (×1): **to the Inbox** as TYPE_SIMPLEX (leak): Godot FastNoiseLite constant selecting simplex noise, a named noise function.
+- TYPE_VALUE (×1): **to the Inbox** as TYPE_VALUE (leak): Godot FastNoiseLite constant selecting value noise, a named noise function.
+- TabBar (×1): not an answer: Godot UI control class, not a noise function.
+- TabBar Description (×1): not an answer: Docs page heading, not a noise function.
+- TabContainer (×1): not an answer: Godot UI control class, not a noise function.
+- TabContainer Description (×1): not an answer: Docs page heading, not a noise function.
+- Target (×1): not an answer: Generic term, not a noise function.
+- Technical choices (×1): not an answer: Generic phrase, not a noise function.
+- Teleport (×1): not an answer: Game mechanic term, not a noise function.
+- Temporal antialiasing (×1): not an answer: Rendering technique, not a noise function.
+- Test tools (×1): not an answer: Generic phrase, not a noise function.
+- Testing and debugging tips (×1): not an answer: Docs page text, not a noise function.
+- Testing failure paths (×1): not an answer: Page text, not a noise function.
+- Testing our player's movement (×1): not an answer: Page text, not a noise function.
+- Testing signals (×1): not an answer: Page text, not a noise function.
+- Testing the result (×1): not an answer: Phrase, not a noise function.
+- Testing the scene (×1): not an answer: Phrase, not a noise function.
+- Testing translations (×1): not an answer: Phrase, not a noise function.
+- Text (×1): not an answer: Generic word, not a noise function.
+- Text effects (×1): not an answer: Generic phrase, not a noise function.
+- Text to speech (×1): not an answer: Speech technology, not a noise function.
+- Text to speech Basic Usage (×1): not an answer: Documentation heading, not a noise function.
+- Text tutorials (×1): not an answer: Documentation topic, not a noise function.
+- TextEdit (×1): not an answer: Godot UI text control class, not a noise function.
+- TextEdit Description (×1): not an answer: Documentation heading, not a noise function.
+- TextLine (×1): not an answer: Godot text layout class, not a noise function.
+- TextLine Description (×1): not an answer: Documentation heading, not a noise function.
+- TextMesh (×1): not an answer: Godot 3D text mesh class, not a noise function.
+- TextMesh Advantages (×1): not an answer: Documentation heading, not a noise function.
+- TextMesh Description (×1): not an answer: Documentation heading, not a noise function.
+- TextParagraph (×1): not an answer: Godot text layout class, not a noise function.
+- TextParagraph Description (×1): not an answer: Documentation heading, not a noise function.
+- TextServer (×1): not an answer: Godot text shaping server class, not a noise function.
+- TextServer Description (×1): not an answer: Documentation heading, not a noise function.
+- TextServerAdvanced (×1): not an answer: Godot text server class, not a noise function.
+- TextServerAdvanced Description (×1): not an answer: Documentation heading, not a noise function.
+- TextServerDummy (×1): not an answer: Godot text server class, not a noise function.
+- TextServerDummy Description (×1): not an answer: Documentation heading, not a noise function.
+- TextServerExtension (×1): not an answer: Godot text server class, not a noise function.
+- TextServerExtension Description (×1): not an answer: Documentation heading, not a noise function.
+- TextServerFallback (×1): not an answer: A Godot text-rendering class, not a noise function.
+- TextServerFallback Description (×1): not an answer: A documentation page for a Godot text-rendering class, not a noise function.
+- TextServerManager (×1): not an answer: A Godot text-server management class, not a noise function.
+- TextServerManager Description (×1): not an answer: A documentation page for a Godot text-server class, not a noise function.
+- Texte intégral indexé des documents PDF (×1): not an answer: French page text meaning full-text indexed PDF documents, not a noise function.
+- Texture (×1): not an answer: Refers to image mapping data, not a noise function.
+- Texture Description (×1): not an answer: A documentation page about textures, not a noise function.
+- Texture blit shaders (×1): not an answer: Shaders for copying textures, not a noise function.
+- Texture blit shaders Render modes (×1): not an answer: A documentation heading about texture blit shader modes, not a noise function.
+- Texture functions (×1): not an answer: A generic shader term for texture sampling, not a noise function.
+- Texture roughness limiter on import (×1): not an answer: An import setting for textures, not a noise function.
+- Texture size limits (×1): not an answer: A texture dimension constraint, not a noise function.
+- Texture2D (×1): not an answer: A Godot 2D texture resource class, not a noise function.
+- Texture2D Description (×1): not an answer: A documentation page for a 2D texture class, not a noise function.
+- Texture2DArray (×1): not an answer: A Godot array-of-2D-textures class, not a noise function.
+- Texture2DArray Description (×1): not an answer: A documentation page for a texture array class, not a noise function.
+- Texture2DArrayRD (×1): not an answer: A Godot rendering-device texture array class, not a noise function.
+- Texture2DArrayRD Description (×1): not an answer: A documentation page for a rendering-device texture array class, not a noise function.
+- Texture2DRD (×1): not an answer: A Godot rendering-device 2D texture class, not a noise function.
+- Texture2DRD Description (×1): not an answer: A documentation page for a rendering-device 2D texture class, not a noise function.
+- Texture3D (×1): not an answer: A Godot 3D texture resource class, not a noise function.
+- Texture3D Description (×1): not an answer: A documentation page for a 3D texture class, not a noise function.
+- Texture3DRD (×1): not an answer: A Godot rendering-device 3D texture class, not a noise function.
+- Texture3DRD Description (×1): not an answer: A documentation page for a rendering-device 3D texture class, not a noise function.
+- TextureButton (×1): not an answer: A Godot UI button control, not a noise function.
+- TextureButton Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureCubemapArrayRD (×1): not an answer: Godot rendering texture class, not a noise function.
+- TextureCubemapArrayRD Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureCubemapRD (×1): not an answer: Godot rendering texture class, not a noise function.
+- TextureCubemapRD Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureLayered (×1): not an answer: Godot texture class, not a noise function.
+- TextureLayered Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureLayeredRD (×1): not an answer: Godot rendering texture class, not a noise function.
+- TextureLayeredRD Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureProgressBar (×1): not an answer: Godot UI control class, not a noise function.
+- TextureProgressBar Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- TextureRect (×1): not an answer: Godot UI control class, not a noise function.
+- TextureRect Description (×1): not an answer: Godot class documentation section heading, not a noise function.
+- The "look at" method (×1): not an answer: A method description phrase, not a noise function.
+- The .gdextension file (×1): not an answer: Godot configuration file, not a noise function.
+- The .gdextension file Introduction (×1): not an answer: Godot documentation page heading, not a noise function.
+- The Book (×1): not an answer: Generic phrase, not a noise function.
+- The Book of Shaders (×1): not an answer: A shader tutorial book, not a noise function, though it covers noise.
+- The Book of Shaders Types (×1): not an answer: Section of a shader tutorial book, not a noise function.
+- The C interface JSON file (×1): not an answer: A generated file format description, not a noise function.
+- The C interface JSON file Overall structure (×1): not an answer: Documentation section heading, not a noise function.
+- The Cargo Guide (×1): not an answer: Rust package manager documentation, not a noise function.
+- The Compositor (×1): not an answer: Compositing component or software concept, not a noise function.
+- The Compositor Compositor effects (×1): not an answer: Documentation section heading about compositing, not a noise function.
+- The EditorImportPlugin class (×1): not an answer: Godot editor class, not a noise function.
+- The EditorNode3DGizmoPlugin (×1): not an answer: A Godot editor class for 3D gizmos, not a noise function.
+- The GDExtension system (×1): not an answer: A Godot mechanism for native extensions, not a noise function.
+- The Godot editor is a Godot game (×1): not an answer: A joke statement, not a noise function.
+- The Hand Tracking API (×1): not an answer: An XR input API, not a noise function.
+- The JavaScriptBridge singleton (×1): not an answer: A Godot web-export singleton, not a noise function.
+- The Profiler (×1): not an answer: A performance tool, not a noise function.
+- The Project Manager (×1): not an answer: A Godot launcher screen, not a noise function.
+- The XR action map (×1): not an answer: An XR input binding structure, not a noise function.
+- The XR action map The default action map (×1): not an answer: An input mapping phrase, not a noise function.
+- The cutting audio issue (×1): not an answer: A description of an audio problem, not a noise function.
+- The default action map (×1): not an answer: An input mapping concept, not a noise function.
+- The editor or project appears overly sharp or blurry (×1): not an answer: A description of a display problem, not a noise function.
+- The editor or project takes a very long time to start (×1): not an answer: A description of a startup problem, not a noise function.
+- The eval interface (×1): not an answer: Not a named noise function.
+- The five main screens (×1): not an answer: Page text about interface screens, not a noise function.
+- The float animation (×1): not an answer: An animation effect, not a noise function.
+- The hand tracking data source (×1): not an answer: An XR input data source, not a noise function.
+- The import method (×1): not an answer: A generic asset import concept, not a noise function.
+- The main game scene (×1): not an answer: A game scene reference, not a noise function.
+- The main game scene Spawning mobs (×1): not an answer: A description of a game scene task, not a noise function.
+- The old Asset library (×1): not an answer: A former Godot asset repository, not a noise function.
+- The problem of multiple resolutions (×1): not an answer: A description of a display problem, not a noise function.
+- The scene tree (×1): not an answer: A Godot node hierarchy, not a noise function.
+- The scene tree NodePath (×1): not an answer: A Godot node reference path, not a noise function.
+- The second keyframe (×1): not an answer: An animation keyframe reference, not a noise function.
+- The simple controller (×1): not an answer: Page heading or text, not a noise function.
+- The structure of the demo (×1): not an answer: Page heading or text, not a noise function.
+- Theme (×1): not an answer: A general word or doc heading, not a noise function.
+- Theme Description (×1): not an answer: Documentation section title, not a noise function.
+- Theme Properties (×1): not an answer: Documentation section title, not a noise function.
+- Theme Property Descriptions (×1): not an answer: Documentation section title, not a noise function.
+- Theme editor overview (×1): not an answer: Documentation section title, not a noise function.
+- Theme type variations (×1): not an answer: Documentation section title, not a noise function.
+- Theme type variations Creating a type variation (×1): not an answer: Documentation page text, not a noise function.
+- ThemeDB (×1): not an answer: A class name in a game engine, not a noise function.
+- ThemeDB Description (×1): not an answer: Documentation section title, not a noise function.
+- Thin objects are wobbly when resting on the floor (×1): not an answer: Physics troubleshooting text, not a noise function.
+- Third-party licenses (×1): not an answer: Documentation or legal section title, not a noise function.
+- Third-person camera with spring arm (×1): not an answer: Tutorial title about cameras, not a noise function.
+- Third-person camera with spring arm Introduction (×1): not an answer: Tutorial page text about cameras, not a noise function.
+- Thread (×1): not an answer: A general programming term, not a noise function.
+- Thread Description (×1): not an answer: Documentation section title, not a noise function.
+- Thread and extension support (×1): not an answer: Documentation section title, not a noise function.
+- Thread safety (×1): not an answer: A concurrency concept, not a noise function.
+- Thread sanitizer (×1): not an answer: A debugging tool, not a noise function.
+- Thread-safe APIs (×1): not an answer: Documentation section title, not a noise function.
+- Thread-safe APIs Threads (×1): not an answer: Documentation page text, not a noise function.
+- Threading and Synchronization (×1): not an answer: A concurrency topic, not a noise function.
+- Threads (×1): not an answer: A general programming term, not a noise function.
+- Threads Using multiple threads Threads (×1): not an answer: Documentation page text, not a noise function.
+- TileData (×1): not an answer: Godot engine class name, not a procedural noise function.
+- TileData Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileMap (×1): not an answer: Godot engine node class, not a procedural noise function.
+- TileMap Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileMapLayer (×1): not an answer: Godot engine node class, not a procedural noise function.
+- TileMapLayer Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileMapPattern (×1): not an answer: Godot engine class name, not a procedural noise function.
+- TileMapPattern Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileSet (×1): not an answer: Godot engine resource class, not a procedural noise function.
+- TileSet Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileSetAtlasSource (×1): not an answer: Godot engine class name, not a procedural noise function.
+- TileSetAtlasSource Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileSetScenesCollectionSource (×1): not an answer: Godot engine class name, not a procedural noise function.
+- TileSetScenesCollectionSource Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- TileSetSource (×1): not an answer: Godot engine class name, not a procedural noise function.
+- TileSetSource Description (×1): not an answer: Documentation heading for a Godot class, not a noise function.
+- Time (×1): not an answer: Generic term, not a procedural noise function.
+- Time Description (×1): not an answer: Documentation heading, not a procedural noise function.
+- Time parameters (×1): not an answer: Generic phrase, not a procedural noise function.
+- TimeScale (×1): not an answer: Timing property name, not a procedural noise function.
+- TimeSeek (×1): not an answer: Playback seek method name, not a procedural noise function.
+- Timer (×1): not an answer: Generic timing class, not a procedural noise function.
+- Timer Description (×1): not an answer: Documentation heading, not a procedural noise function.
+- Tips & Tricks (×1): not an answer: Page heading text, not a procedural noise function.
+- Tips and Guidelines (×1): not an answer: Page heading text, not a procedural noise function.
+- Titre de l'ouvrage (×1): not an answer: French for 'book title', not a noise function.
+- Titre du volume (×1): not an answer: French for 'volume title', not a noise function.
+- Titres (×1): not an answer: Plural word 'titles', not a noise function.
+- To share animations among multiple Skeletons (×1): not an answer: A Godot documentation heading about animation, not a noise function.
+- Tony Derose (×1): not an answer: A computer graphics researcher, not a noise function.
+- Tool mode (×1): not an answer: Godot's @tool script mode, not a noise function.
+- Tools (×1): not an answer: Generic word, not a noise function.
+- Tools ArrayMesh (×1): not an answer: Godot documentation text about ArrayMesh, not a noise function.
+- Tools Prototyping levels with CSG Introduction to CSG nodes (×1): not an answer: Godot documentation text about CSG, not a noise function.
+- Tools Using TileSets Introduction (×1): not an answer: Godot documentation text about TileSets, not a noise function.
+- TorusMesh (×1): not an answer: Godot mesh class for a torus shape, not a noise function.
+- TorusMesh Description (×1): not an answer: Godot documentation text, not a noise function.
+- Touch events (×1): not an answer: Input handling concept, not a noise function.
+- TouchScreenButton (×1): not an answer: Godot UI node class, not a noise function.
+- TouchScreenButton Description (×1): not an answer: Godot documentation text, not a noise function.
+- Tous les identifiants du document (×1): not an answer: French for 'all identifiers of the document', not a noise function.
+- Tracing profilers (×1): not an answer: Profiling category, not a noise function.
+- Track settings (×1): not an answer: Animation settings topic, not a noise function.
+- Tracy (×1): not an answer: A profiler, not a noise function.
+- Transform (×1): not an answer: Geometric transformation concept, not a noise function.
+- Transform functions (×1): not an answer: Generic transform concept, not a noise function.
+- Transform interpolation (×1): not an answer: Animation/motion technique, not a noise function.
+- Transform order (×1): not an answer: Matrix operation ordering concept, not a noise function.
+- Transform2D (×1): not an answer: Godot 2D transform class, not a noise function.
+- Transform2D Description (×1): not an answer: Godot documentation text, not a noise function.
+- Transform3D (×1): not an answer: A Godot 3D transform class, not a noise function.
+- Transform3D Description (×1): not an answer: Page text for a transform class, not a noise function.
+- Transforms are your friend (×1): not an answer: A phrase, not a noise function.
+- Transition (×1): not an answer: A generic term, not a noise function.
+- Translating the project name (×1): not an answer: A localisation task phrase, not a noise function.
+- Translating the transformation matrix (×1): not an answer: A linear algebra phrase, not a noise function.
+- Translation (×1): not an answer: A geometric or linguistic term, not a noise function.
+- Translation Description (×1): not an answer: Page text, not a noise function.
+- Translation contexts (×1): not an answer: A localisation concept, not a noise function.
+- TranslationDomain (×1): not an answer: A Godot localisation class, not a noise function.
+- TranslationDomain Description (×1): not an answer: Page text, not a noise function.
+- TranslationServer (×1): not an answer: A Godot localisation singleton, not a noise function.
+- TranslationServer Description (×1): not an answer: Page text, not a noise function.
+- Transparency (×1): not an answer: A rendering property, not a noise function.
+- Transparency and blending (×1): not an answer: A rendering topic, not a noise function.
+- Transparency sorting (×1): not an answer: A rendering technique, not a noise function.
+- Transparent objects (×1): not an answer: A rendering concept, not a noise function.
+- Traversal (×1): not an answer: A graph or tree algorithm term, not a noise function.
+- Tree (×1): not an answer: A data structure, not a noise function.
+- Tree Description (×1): not an answer: Page text, not a noise function.
+- Tree order (×1): not an answer: A data structure ordering, not a noise function.
+- TreeItem (×1): not an answer: A Godot UI class, not a noise function.
+- TreeItem Description (×1): not an answer: Page text, not a noise function.
+- TriangleMesh (×1): not an answer: A geometry type, not a noise function.
+- TriangleMesh Description (×1): not an answer: Page text, not a noise function.
+- Trigonometric functions (×1): not an answer: Sine, cosine and similar functions are math, not coherent noise functions.
+- Troubleshooting (×1): not an answer: A generic documentation heading, not a noise function.
+- Troubleshooting Android (×1): not an answer: A documentation page heading, not a noise function.
+- Troubleshooting My controller isn't recognized by Godot (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Troubleshooting physics issues (×1): not an answer: A documentation heading, not a noise function.
+- Troubleshooting xcode-select points at wrong SDK location (×1): not an answer: A build error or troubleshooting note, not a noise function.
+- Try @tool out (×1): not an answer: Godot tutorial text about the @tool annotation, not a noise function.
+- Try the plugin (×1): not an answer: Instructional page text, not a noise function.
+- Trying the plugin (×1): not an answer: Instructional page text, not a noise function.
+- TubeTrailMesh (×1): not an answer: A Godot mesh class for trails, not a noise function.
+- TubeTrailMesh Description (×1): not an answer: A class documentation section heading, not a noise function.
+- Turn on the physics interpolation setting (×1): not an answer: Instructional text about a physics setting, not a noise function.
+- Turning around (×1): not an answer: Documentation or tutorial text, not a noise function.
+- Turning around Moving forward (×1): not an answer: Tutorial text about character movement, not a noise function.
+- Tutorial (×1): not an answer: A generic word for a learning resource, not a noise function.
+- Tutorials (×1): not an answer: A generic word for learning resources, not a noise function.
+- Tutorials and resources (×1): not an answer: A documentation section heading, not a noise function.
+- Tutorials and resources Where to start (×1): not an answer: A documentation section heading, not a noise function.
+- Tweaking performance and quality (×1): not an answer: A documentation heading about settings, not a noise function.
+- Tween (×1): not an answer: A Godot animation class for interpolating values, not a noise function.
+- Tween Description (×1): not an answer: A class documentation section heading, not a noise function.
+- Tweener (×1): not an answer: A helper class for Tween animations, not a noise function.
+- Tweener Description (×1): not an answer: A class documentation section heading, not a noise function.
+- TwoBoneIK3D (×1): not an answer: A Godot inverse kinematics node, not a noise function.
+- TwoBoneIK3D Description (×1): not an answer: A class documentation section heading, not a noise function.
+- Type conversion and casting (×1): not an answer: A programming concept about changing types, not a noise function.
+- Type de document (×1): not an answer: French for 'document type', not a noise function.
+- Type de dépôt (×1): not an answer: French for 'deposit type', not a noise function.
+- Typed or dynamic (×1): not an answer: Describes typing discipline in languages, not a noise function.
+- Types (×1): not an answer: Too generic and not a noise function.
+- Types of assets (×1): not an answer: Game or content category, not a noise function.
+- Télécharger le fichier (×1): not an answer: French UI text for 'download the file', not a noise function.
+- Télécharger pour visualiser (×1): not an answer: French UI text for 'download to view', not a noise function.
+- UDPServer (×1): not an answer: A networking server component, not a noise function.
+- UDPServer Description (×1): not an answer: Documentation text about a networking server, not a noise function.
+- UDSServer (×1): not an answer: A networking server component, not a noise function.
+- UDSServer Description (×1): not an answer: Documentation text about a networking server, not a noise function.
+- UI Controls (×1): not an answer: Interface widgets, not a noise function.
+- UI building blocks (×1): not an answer: Generic interface term, not a noise function.
+- UL (×1): not an answer: An abbreviation for an unrelated term, not a noise function.
+- UNIV-COTEDAZUR (×1): not an answer: A university identifier, not a noise function.
+- UNIV-LORRAINE (×1): not an answer: A university identifier, not a noise function.
+- UPNP (×1): not an answer: A networking protocol (Universal Plug and Play), not a noise function.
+- UPNP Description (×1): not an answer: Documentation text about a networking protocol, not a noise function.
+- UPNPDevice (×1): not an answer: A networking device abstraction, not a noise function.
+- UPNPDevice Description (×1): not an answer: Documentation text about a networking device, not a noise function.
+- UV1 and UV2 (×1): not an answer: Texture coordinate sets, not a noise function.
+- Undefined behavior sanitizer (×1): not an answer: A compiler debugging tool, not a noise function.
+- UndoRedo (×1): not an answer: An editor undo/redo pattern, not a noise function.
+- UndoRedo Description (×1): not an answer: Documentation text about undo/redo, not a noise function.
+- UniformSetCacheRD (×1): not an answer: A Godot rendering class, not a noise function.
+- UniformSetCacheRD Description (×1): not an answer: Documentation heading for a rendering class, not a noise function.
+- Uniforms (×1): not an answer: A shader concept, not a noise function.
+- Unit testing (×1): not an answer: A software testing practice, not a noise function.
+- Unit testing Platform and target support (×1): not an answer: Page text about testing platforms, not a noise function.
+- Unit vectors (×1): not an answer: A mathematical concept used inside gradient noise, not a noise function itself.
+- Unit vectors Normalization (×1): not an answer: Page text about vector normalization, not a noise function.
+- Update the plugin script (×1): not an answer: An instruction phrase, not a noise function.
+- Updating (×1): not an answer: A generic word, not a noise function.
+- Updating PO files (×1): not an answer: Localization file maintenance, not a noise function.
+- Updating message files to follow the PO template (×1): not an answer: Localization file maintenance, not a noise function.
+- Updating shaders (×1): not an answer: A shader maintenance task, not a noise function.
+- Updating version control settings (×1): not an answer: A version control task, not a noise function.
+- Updating your GDExtension for 4.1 (×1): not an answer: Godot extension upgrade guidance, not a noise function.
+- Upgrading from Godot 3 to Godot 4 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.0 to Godot 4.1 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.0 to Godot 4.1 Breaking changes Core (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.1 to Godot 4.2 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.1 to Godot 4.2 Breaking changes Core (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.2 to Godot 4.3 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.3 to Godot 4.4 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.3 to Godot 4.4 Breaking changes Core (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.4 to Godot 4.5 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.4 to Godot 4.5 Breaking changes Core (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.5 to Godot 4.6 (×1): not an answer: Godot migration guide heading, not a noise function.
+- Upgrading from Godot 4.5 to Godot 4.6 Breaking changes Core (×1): not an answer: This is a Godot documentation page title about engine upgrades, not a noise function.
+- Upgrading from Godot 4.6 to Godot 4.7 (×1): not an answer: This is a Godot documentation page title about engine upgrades, not a noise function.
+- Upgrading from Godot 4.6 to Godot 4.7 Breaking changes Core (×1): not an answer: This is a Godot documentation page title about engine upgrades, not a noise function.
+- Uploading Symbols to Google Play Console (×1): not an answer: This is a process for uploading crash symbols, not a noise function.
+- Usage (×1): not an answer: This is a generic section heading, not a noise function.
+- Use appropriate quality settings (×1): not an answer: This is performance advice, not a noise function.
+- Use appropriate texture sizes in 3D (×1): not an answer: This is performance advice, not a noise function.
+- Use cases (×1): not an answer: This is a generic section heading, not a noise function.
+- Use real-time audio effects to reduce file size (×1): not an answer: This is audio optimisation advice, not a noise function.
+- User Interface (×1): not an answer: This is a generic UI topic, not a noise function.
+- User interface (×1): not an answer: This is a generic UI topic, not a noise function.
+- User path (×1): not an answer: This is a file-system or URL concept, not a noise function.
+- User-contributed notes policy (×1): not an answer: This is a documentation policy, not a noise function.
+- Using 3D transforms (×1): not an answer: This is a Godot documentation page title about 3D transforms, not a noise function.
+- Using 3D transforms Introduction (×1): not an answer: This is a Godot documentation page title about 3D transforms, not a noise function.
+- Using AnimationTree (×1): not an answer: This is a Godot documentation page title about animation, not a noise function.
+- Using AnimationTree Introduction (×1): not an answer: This is a Godot documentation page title about animation, not a noise function.
+- Using Area2D (×1): not an answer: This is a Godot documentation page title about a physics node, not a noise function.
+- Using Area2D Introduction (×1): not an answer: This is a Godot documentation page title about a physics node, not a noise function.
+- Using BBCode (×1): not an answer: This is a Godot documentation page title about text markup, not a noise function.
+- Using Blender-style transform shortcuts (×1): not an answer: This is an editor shortcut guide, not a noise function.
+- Using C++ profilers (×1): not an answer: This is a Godot documentation page title about profiling, not a noise function.
+- Using C++ profilers Sampling profilers Setting up Godot (×1): not an answer: This is a Godot documentation page title about profiling, not a noise function.
+- Using CharacterBody2D/3D (×1): not an answer: This is a Godot documentation page title about a physics node, not a noise function.
+- Using CharacterBody2D/3D Introduction (×1): not an answer: This is a Godot documentation page title about a physics node, not a noise function.
+- Using Clang and LLD for faster development (×1): not an answer: This is a Godot documentation page title about build tooling, not a noise function.
+- Using Containers (×1): not an answer: This is a Godot documentation section heading about UI containers, not a noise function.
+- Using Containers Container layout (×1): not an answer: This is Godot documentation page text about container layout, not a noise function.
+- Using DrawableTextures (×1): not an answer: This is a Godot documentation heading about drawing textures, not a noise function.
+- Using DrawableTextures Basic rectangle blitting (×1): not an answer: This is Godot documentation page text about blitting rectangles, not a noise function.
+- Using External Editor in Debugger (×1): not an answer: This is a Godot documentation heading about debugger setup, not a noise function.
+- Using Fonts (×1): not an answer: This is a Godot documentation heading about fonts, not a noise function.
+- Using Fonts Dynamic fonts (×1): not an answer: This is Godot documentation page text about dynamic fonts, not a noise function.
+- Using GridMap (×1): not an answer: This is a Godot documentation heading about the GridMap node, not a noise function.
+- Using GridMap in code (×1): not an answer: This is a Godot documentation heading about scripting GridMap, not a noise function.
+- Using GridMaps (×1): not an answer: This is a Godot documentation heading about GridMaps, not a noise function.
+- Using GridMaps Introduction (×1): not an answer: This is Godot documentation page text introducing GridMaps, not a noise function.
+- Using HDR output in Godot (×1): not an answer: This is a Godot documentation heading about HDR display output, not a noise function.
+- Using HDR output in Godot HDR output in the Godot editor (×1): not an answer: This is Godot documentation page text about HDR in the editor, not a noise function.
+- Using ImmediateMesh (×1): not an answer: This is a Godot documentation heading about the ImmediateMesh class, not a noise function.
+- Using InputEvent (×1): not an answer: This is a Godot documentation heading about input events, not a noise function.
+- Using Jolt Physics (×1): not an answer: This is a Godot documentation heading about the Jolt physics engine, not a noise function.
+- Using Jolt Physics Introduction (×1): not an answer: This is Godot documentation page text introducing Jolt Physics, not a noise function.
+- Using Lightmap global illumination (×1): not an answer: This is a Godot documentation heading about lightmap lighting, not a noise function.
+- Using MultiMeshInstance3D (×1): not an answer: This is a Godot documentation heading about a node type, not a noise function.
+- Using NavigationAgents (×1): not an answer: This is a Godot documentation heading about navigation agents, not a noise function.
+- Using NavigationAgents NavigationAgent Pathfinding (×1): not an answer: This is Godot documentation page text about pathfinding, not a noise function.
+- Using NavigationLayers (×1): not an answer: This is a Godot documentation heading about navigation layers, not a noise function.
+- Using NavigationLinks (×1): not an answer: This is a Godot documentation heading about navigation links, not a noise function.
+- Using NavigationLinks Navigation link script templates (×1): not an answer: This is Godot documentation page text about script templates, not a noise function.
+- Using NavigationMaps (×1): not an answer: Godot docs heading for navigation maps, not a noise function.
+- Using NavigationMaps Default navigation maps (×1): not an answer: Godot docs section text about navigation, not a noise function.
+- Using NavigationObstacles (×1): not an answer: Godot docs heading for navigation obstacles, not a noise function.
+- Using NavigationObstacles Obstacles and navigation mesh (×1): not an answer: Godot docs section text about navigation meshes, not a noise function.
+- Using NavigationPathQueryObjects (×1): not an answer: Godot docs heading for path query objects, not a noise function.
+- Using NavigationPathQueryObjects Creating a basic path query (×1): not an answer: Godot docs section text about path queries, not a noise function.
+- Using NavigationPaths (×1): not an answer: Godot docs heading for navigation paths, not a noise function.
+- Using NavigationPaths Obtaining a NavigationPath (×1): not an answer: Godot docs section text about navigation paths, not a noise function.
+- Using NavigationRegions (×1): not an answer: Godot docs heading for navigation regions, not a noise function.
+- Using NavigationRegions Creating new navigation regions (×1): not an answer: Godot docs section text about navigation regions, not a noise function.
+- Using NavigationServer (×1): not an answer: Godot docs heading for the navigation server, not a noise function.
+- Using NuGet packages in Godot (×1): not an answer: Godot docs page on NuGet packages, not a noise function.
+- Using RESET tracks (×1): not an answer: Godot docs heading about animation RESET tracks, not a noise function.
+- Using ResourceLoader (×1): not an answer: Godot docs heading for the resource loader class, not a noise function.
+- Using RigidBody (×1): not an answer: Godot docs heading for the rigid body node, not a noise function.
+- Using RigidBody What is a rigid body? (×1): not an answer: Godot docs section text about rigid bodies, not a noise function.
+- Using RigidBody2D (×1): not an answer: Godot docs heading for the 2D rigid body node, not a noise function.
+- Using SceneTree (×1): not an answer: Godot docs heading for the scene tree, not a noise function.
+- Using SceneTree Introduction (×1): not an answer: Godot docs section text about the scene tree, not a noise function.
+- Using SoftBody3D (×1): not an answer: Godot docs heading for the soft body node, not a noise function.
+- Using SoftBody3D Physics engine considerations (×1): not an answer: Godot docs section text about soft body physics, not a noise function.
+- Using TileMaps (×1): not an answer: Godot docs heading for tile maps, not a noise function.
+- Using TileMaps Introduction (×1): not an answer: Godot docs section text about tile maps, not a noise function.
+- Using TileSets (×1): not an answer: Godot docs heading for tile sets, not a noise function.
+- Using Tonemapping (×1): not an answer: Godot docs heading about tonemapping, not a noise function.
+- Using Viewports (×1): not an answer: Godot documentation page heading, not a noise function.
+- Using Viewports Introduction (×1): not an answer: Godot documentation section heading, not a noise function.
+- Using VisualShaders (×1): not an answer: Godot documentation page heading, not a noise function.
+- Using VisualShaders Creating a VisualShader (×1): not an answer: Godot documentation section heading, not a noise function.
+- Using Voxel global illumination (×1): not an answer: Godot documentation heading about a lighting technique, not a noise function.
+- Using WebRTC in Godot (×1): not an answer: Godot documentation page heading, not a noise function.
+- Using WebRTC in Godot Minimal connection example (×1): not an answer: Godot documentation section heading, not a noise function.
+- Using WebSocket in Godot (×1): not an answer: Godot documentation page heading, not a noise function.
+- Using WebSocket in Godot Minimal client example (×1): not an answer: Godot documentation section heading, not a noise function.
+- Using WebSockets (×1): not an answer: Documentation-style heading about networking, not a noise function.
+- Using WebSockets HTML5 and WebSocket (×1): not an answer: Documentation-style heading about networking, not a noise function.
+- Using a SubViewport as a texture (×1): not an answer: Godot documentation page heading, not a noise function.
+- Using a SubViewport as a texture Introduction (×1): not an answer: Godot documentation section heading, not a noise function.
+- Using a script (×1): not an answer: Generic documentation heading, not a noise function.
+- Using a type variation (×1): not an answer: Generic documentation heading, not a noise function.
+- Using a v2 Android plugin (×1): not an answer: Documentation heading about plugins, not a noise function.
+- Using additive sprites as a faster alternative to 2D lights (×1): not an answer: Documentation heading about lighting, not a noise function.
+- Using an external text editor (×1): not an answer: Documentation heading about editors, not a noise function.
+- Using binary MO files (×1): not an answer: Documentation heading about translation files, not a noise function.
+- Using compute shaders (×1): not an answer: Documentation heading about GPU shaders, not a noise function.
+- Using compute shaders Create a local RenderingDevice (×1): not an answer: Documentation section heading, not a noise function.
+- Using context (×1): not an answer: Generic documentation heading, not a noise function.
+- Using cookies for data persistence (×1): not an answer: Documentation-style heading about web storage, not a noise function.
+- Using decals (×1): not an answer: Documentation heading about rendering decals, not a noise function.
+- Using decals Use cases (×1): not an answer: Documentation section heading, not a noise function.
+- Using fog volumes for local volumetric fog (×1): not an answer: A rendering technique for fog, not a noise function.
+- Using high-quality graphics settings (×1): not an answer: A graphics configuration choice, not a noise function.
+- Using imported meshes (×1): not an answer: An asset-pipeline practice, not a noise function.
+- Using mesh LOD with MultiMesh and particles (×1): not an answer: A rendering optimisation, not a noise function.
+- Using mold for faster development (×1): not an answer: Refers to the mold linker, not a noise function.
+- Using multi-threading (×1): not an answer: A concurrency technique, not a noise function.
+- Using multiple blits in a single texture (×1): not an answer: A texture operation, not a noise function.
+- Using multiple threads (×1): not an answer: A concurrency technique, not a noise function.
+- Using navigation meshes (×1): not an answer: A pathfinding data structure, not a noise function.
+- Using one-click deploy (×1): not an answer: A deployment workflow, not a noise function.
+- Using output max linear value (×1): not an answer: A parameter setting, not a noise function.
+- Using physics interpolation (×1): not an answer: A physics-rendering technique, not a noise function.
+- Using project settings (×1): not an answer: An engine configuration area, not a noise function.
+- Using prototype textures (×1): not an answer: Placeholder art, not a noise function.
+- Using push_[tag] (×1): not an answer: A code pattern or method placeholder, not a noise function.
+- Using sanitizers (×1): not an answer: A debugging tool category, not a noise function.
+- Using sanitizers on Godot (×1): not an answer: A debugging practice applied to an engine, not a noise function.
+- Using signals (×1): not an answer: An event-messaging mechanism, not a noise function.
+- Using signals Scene setup (×1): not an answer: An event-messaging setup, not a noise function.
+- Using sub-plugins (×1): not an answer: A plugin architecture concept, not a noise function.
+- Using system libraries for faster development (×1): not an answer: A build practice, not a noise function.
+- Using the Advanced Import Settings dialog (×1): not an answer: An editor UI element, not a noise function.
+- Using the Android editor (×1): not an answer: An editor/platform tool, not a noise function.
+- Using the ArrayMesh (×1): not an answer: A mesh data class, not a noise function.
+- Using the Asset Library (×1): not an answer: An asset repository, not a noise function.
+- Using the Asset Library On the website Overview (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Asset Store Website (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Asset Store Website Overview (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Asset Store in the Engine (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Asset Store in the Engine Accessing it (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the GDExtension module (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Godot Android library (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the MeshDataTool (×1): not an answer: This is a Godot documentation page heading; MeshDataTool is a mesh class, not a noise function.
+- Using the ObjectDB profiler (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Project Manager (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the SurfaceTool (×1): not an answer: This is a Godot documentation page heading; SurfaceTool is a mesh class, not a noise function.
+- Using the Visual Shader Editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the Web editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the XR editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the animation editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the command line (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the engine compilation configuration editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the export templates (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the module (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the sound hardware clock to sync (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the system clock to sync (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the theme editor (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using the theme editor Creating a theme (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using variable rate shading in Godot (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Using volumetric fog as a volumetric lighting solution (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- VBoxContainer (×1): not an answer: A Godot UI layout container node, not a noise function.
+- VBoxContainer Description (×1): not an answer: Page text for a Godot UI container, not a noise function.
+- VFlowContainer (×1): not an answer: A Godot UI layout container node, not a noise function.
+- VFlowContainer Description (×1): not an answer: Page text for a Godot UI container, not a noise function.
+- VR (×1): not an answer: Virtual reality, not a noise function.
+- VScrollBar (×1): not an answer: A Godot UI scrollbar node, not a noise function.
+- VScrollBar Description (×1): not an answer: Page text for a Godot UI scrollbar, not a noise function.
+- VSeparator (×1): not an answer: A Godot UI separator node, not a noise function.
+- VSeparator Description (×1): not an answer: Page text for a Godot UI separator, not a noise function.
+- VSlider (×1): not an answer: A Godot UI slider node, not a noise function.
+- VSlider Description (×1): not an answer: Page text for a Godot UI slider, not a noise function.
+- VSplitContainer (×1): not an answer: A Godot UI split container node, not a noise function.
+- VSplitContainer Description (×1): not an answer: Page text for a Godot UI split container, not a noise function.
+- Validation layers (×1): not an answer: Graphics API debugging layers, such as Vulkan's, not a noise function.
+- Variable rate shading (×1): not an answer: A GPU rendering technique, not a noise function.
+- Variable rate shading What is variable rate shading? (×1): not an answer: Page text for a GPU rendering technique, not a noise function.
+- Variables (×1): not an answer: A generic programming concept, not a noise function.
+- Variables for our script (×1): not an answer: Page text about script variables, not a noise function.
+- Variant (×1): not an answer: The Godot Variant data type, not a noise function.
+- Variant class (×1): not an answer: A Godot Variant class reference, not a noise function.
+- Variant class About References (×1): not an answer: Page text for the Godot Variant class, not a noise function.
+- Variant types (×1): not an answer: Godot Variant type documentation, not a noise function.
+- Variant types Variant Description (×1): not an answer: Page text for Godot Variant types, not a noise function.
+- Varyings (×1): not an answer: Shader interpolated variables, not a noise function.
+- Vector interpolation (×1): not an answer: A general interpolation concept, not a named noise function.
+- Vector math (×1): not an answer: A generic math topic, not a named noise function.
+- Vector operations (×1): not an answer: A generic math topic, not a named noise function.
+- Vector operations Member access (×1): not an answer: Page text from API docs, not a noise function.
+- Vector2 (×1): not an answer: A 2D vector type, not a noise function.
+- Vector2 Description (×1): not an answer: Page text, not a noise function.
+- Vector2i (×1): not an answer: An integer 2D vector type, not a noise function.
+- Vector2i Description (×1): not an answer: Page text, not a noise function.
+- Vector3 (×1): not an answer: A 3D vector type, not a noise function.
+- Vector3 Description (×1): not an answer: Page text, not a noise function.
+- Vector3 get_offset (×1): not an answer: A method-style name, not a noise function.
+- Vector3i (×1): not an answer: An integer 3D vector type, not a noise function.
+- Vector3i Description (×1): not an answer: Page text, not a noise function.
+- Vector4 (×1): not an answer: A 4D vector type, not a noise function.
+- Vector4 Description (×1): not an answer: Page text, not a noise function.
+- Vector4i (×1): not an answer: An integer 4D vector type, not a noise function.
+- Vector4i Description (×1): not an answer: Page text, not a noise function.
+- VehicleBody3D (×1): not an answer: A physics vehicle node in Godot, not a noise function.
+- VehicleBody3D Description (×1): not an answer: Page text, not a noise function.
+- VehicleWheel3D (×1): not an answer: A vehicle wheel node in Godot, not a noise function.
+- VehicleWheel3D Description (×1): not an answer: Page text, not a noise function.
+- Vendor Runtime Module (×1): not an answer: Not a noise function; it is a software component, not a noise algorithm.
+- Vendor Runtime Module What for? (×1): not an answer: Page text, not a noise function.
+- Version compatibility (×1): not an answer: A general software concept, not a noise function.
+- Version control plugins (×1): not an answer: A category of tooling, not a noise function.
+- Version control plugins Official Git plugin (×1): not an answer: Page text about a Git plugin, not a noise function.
+- Version control systems (×1): not an answer: A category of software tools, not a procedural noise function.
+- Version control systems Introduction (×1): not an answer: A documentation page title, not a noise function.
+- Version du document (×1): not an answer: French for 'document version', not a noise function.
+- Versions (×1): not an answer: A generic word, not a noise function.
+- Vertex Color (×1): not an answer: A rendering attribute, not a noise function.
+- Vertex attributes (×1): not an answer: A graphics pipeline concept, not a noise function.
+- Vertex built-ins (×1): not an answer: Shader built-in variables, not a noise function.
+- Vertex processor (×1): not an answer: A GPU pipeline stage, not a noise function.
+- VerySleepy (×1): not an answer: A profiler tool, not a noise function.
+- Vibration (×1): not an answer: A physical phenomenon, not a noise function.
+- Video decoding conditions and recommended resolutions (×1): not an answer: A documentation heading, not a noise function.
+- Video tutorials (×1): not an answer: Learning material, not a noise function.
+- VideoStream (×1): not an answer: A Godot engine class, not a noise function.
+- VideoStream Description (×1): not an answer: A documentation section, not a noise function.
+- VideoStreamPlayback (×1): not an answer: A Godot engine class, not a noise function.
+- VideoStreamPlayback Description (×1): not an answer: A documentation section, not a noise function.
+- VideoStreamPlayer (×1): not an answer: A Godot engine class, not a noise function.
+- VideoStreamPlayer Description (×1): not an answer: A documentation section, not a noise function.
+- VideoStreamTheora (×1): not an answer: A Godot engine class, not a noise function.
+- VideoStreamTheora Description (×1): not an answer: A documentation section, not a noise function.
+- View menu of viewport (×1): not an answer: A UI menu, not a noise function.
+- Viewport (×1): not an answer: A display-area concept, not a noise function.
+- Viewport Container (×1): not an answer: A Godot UI node, not a noise function.
+- Viewport Description (×1): not an answer: A documentation section, not a noise function.
+- Viewport and Canvas items (×1): not an answer: A documentation topic, not a noise function.
+- Viewport and canvas transforms (×1): not an answer: This is a Godot documentation page title, not a noise function.
+- Viewport and canvas transforms Introduction (×1): not an answer: This is a Godot documentation page heading, not a noise function.
+- Viewport display coordinates (×1): not an answer: This is a display concept from graphics programming, not a noise function.
+- ViewportTexture (×1): not an answer: This is a Godot class for rendering viewports to textures, not a noise function.
+- ViewportTexture Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- Viewports (×1): not an answer: This is a general graphics concept, not a noise function.
+- Ville (×1): not an answer: This is a word meaning town, not a noise function.
+- VirtualJoystick (×1): not an answer: This is a Godot input control class, not a noise function.
+- VirtualJoystick Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- Visibility range (×1): not an answer: This is a Godot rendering feature, not a noise function.
+- Visibility range properties (×1): not an answer: This is a Godot documentation heading, not a noise function.
+- Visibility ranges (×1): not an answer: This is a Godot rendering feature, not a noise function.
+- VisibleOnScreenEnabler2D (×1): not an answer: This is a Godot node class, not a noise function.
+- VisibleOnScreenEnabler2D Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- VisibleOnScreenEnabler3D (×1): not an answer: This is a Godot node class, not a noise function.
+- VisibleOnScreenEnabler3D Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- VisibleOnScreenNotifier2D (×1): not an answer: This is a Godot node class, not a noise function.
+- VisibleOnScreenNotifier2D Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- VisibleOnScreenNotifier3D (×1): not an answer: This is a Godot node class, not a noise function.
+- VisibleOnScreenNotifier3D Description (×1): not an answer: This is a Godot documentation section label, not a noise function.
+- Visual Shader node interface (×1): not an answer: This is a Godot shader editor concept, not a noise function.
+- Visual Shader nodes (×1): not an answer: This is a Godot shader editor concept, not a noise function.
+- Visual Shader nodes Expression node (×1): not an answer: This is a Godot shader node type, not a noise function.
+- Visual Shader plugins (×1): not an answer: This is a Godot shader editor extension concept, not a noise function.
+- Visual Studio (×1): not an answer: This is an IDE from Microsoft, not a noise function.
+- Visual Studio Code (×1): not an answer: An IDE from Microsoft, not a noise function.
+- Visual Studio Code Importing the project (×1): not an answer: Page text about importing a project in an IDE, not a noise function.
+- Visual Studio Importing the project (×1): not an answer: Page text about importing a project in an IDE, not a noise function.
+- Visual comparison (×1): not an answer: Generic phrase, not a noise function.
+- VisualInstance3D (×1): not an answer: A Godot scene class for 3D rendering, not a noise function.
+- VisualInstance3D Description (×1): not an answer: Documentation page text for a Godot rendering class, not a noise function.
+- VisualShader (×1): not an answer: A Godot shader graph resource, not a noise function.
+- VisualShader Description (×1): not an answer: Documentation page text for a Godot shader class, not a noise function.
+- VisualShaderNode (×1): not an answer: A base class for shader graph nodes, not a noise function.
+- VisualShaderNode Description (×1): not an answer: Documentation page text for a shader node base class, not a noise function.
+- VisualShaderNodeBillboard (×1): not an answer: A shader node for billboard transforms, not a noise function.
+- VisualShaderNodeBillboard Description (×1): not an answer: Documentation page text for a billboard shader node, not a noise function.
+- VisualShaderNodeBooleanConstant (×1): not an answer: A shader node holding a constant boolean, not a noise function.
+- VisualShaderNodeBooleanConstant Description (×1): not an answer: Documentation page text for a boolean constant shader node, not a noise function.
+- VisualShaderNodeBooleanParameter (×1): not an answer: A shader node for a boolean uniform parameter, not a noise function.
+- VisualShaderNodeBooleanParameter Description (×1): not an answer: Documentation page text for a boolean parameter shader node, not a noise function.
+- VisualShaderNodeClamp (×1): not an answer: A shader node that clamps values, not a noise function.
+- VisualShaderNodeClamp Description (×1): not an answer: Documentation page text for a clamp shader node, not a noise function.
+- VisualShaderNodeColorConstant (×1): not an answer: A shader node holding a constant color, not a noise function.
+- VisualShaderNodeColorConstant Description (×1): not an answer: Documentation page text for a color constant shader node, not a noise function.
+- VisualShaderNodeColorFunc (×1): not an answer: A shader node for color conversion functions, not a noise function.
+- VisualShaderNodeColorFunc Description (×1): not an answer: Documentation page text for a color function shader node, not a noise function.
+- VisualShaderNodeColorOp (×1): not an answer: A shader node for color blend operations, not a noise function.
+- VisualShaderNodeColorOp Description (×1): not an answer: Documentation page text for a color operation shader node, not a noise function.
+- VisualShaderNodeColorParameter (×1): not an answer: A shader node for a color uniform parameter, not a noise function.
+- VisualShaderNodeColorParameter Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeComment (×1): not an answer: Godot visual shader comment node, not a noise function.
+- VisualShaderNodeComment Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCompare (×1): not an answer: Godot visual shader comparison node, not a noise function.
+- VisualShaderNodeCompare Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeConstant (×1): not an answer: Godot visual shader constant node, not a noise function.
+- VisualShaderNodeConstant Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCubemap (×1): not an answer: Godot visual shader cubemap sampling node, not a noise function.
+- VisualShaderNodeCubemap Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCubemapParameter (×1): not an answer: Godot visual shader cubemap uniform node, not a noise function.
+- VisualShaderNodeCubemapParameter Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCurveTexture (×1): not an answer: Godot visual shader curve texture node, not a noise function.
+- VisualShaderNodeCurveTexture Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCurveXYZTexture (×1): not an answer: Godot visual shader XYZ curve texture node, not a noise function.
+- VisualShaderNodeCurveXYZTexture Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeCustom (×1): not an answer: Godot base class for user-scripted visual shader nodes, not a noise function.
+- VisualShaderNodeCustom Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeDerivativeFunc (×1): not an answer: Godot visual shader derivative node, not a noise function.
+- VisualShaderNodeDerivativeFunc Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeDeterminant (×1): not an answer: Godot visual shader matrix determinant node, not a noise function.
+- VisualShaderNodeDeterminant Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeDistanceFade (×1): not an answer: Godot visual shader distance fade node, not a noise function.
+- VisualShaderNodeDistanceFade Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeDotProduct (×1): not an answer: Godot visual shader dot product node, not a noise function.
+- VisualShaderNodeDotProduct Description (×1): not an answer: Godot documentation section heading, not a noise function.
+- VisualShaderNodeExpression (×1): not an answer: This is a Godot shader-graph node class, not a noise function.
+- VisualShaderNodeExpression Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFaceForward (×1): not an answer: This is a Godot shader-graph node class for the faceforward vector operation, not a noise function.
+- VisualShaderNodeFaceForward Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFloatConstant (×1): not an answer: This is a Godot shader-graph node class for a float constant, not a noise function.
+- VisualShaderNodeFloatConstant Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFloatFunc (×1): not an answer: This is a Godot shader-graph node class for float math functions, not a noise function.
+- VisualShaderNodeFloatFunc Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFloatOp (×1): not an answer: This is a Godot shader-graph node class for float arithmetic, not a noise function.
+- VisualShaderNodeFloatOp Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFloatParameter (×1): not an answer: This is a Godot shader-graph node class for a float uniform, not a noise function.
+- VisualShaderNodeFloatParameter Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFrame (×1): not an answer: This is a Godot shader-graph node class for a comment frame, not a noise function.
+- VisualShaderNodeFrame Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeFresnel (×1): not an answer: This is a Godot shader-graph node class for the Fresnel lighting effect, not a noise function.
+- VisualShaderNodeFresnel Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeGlobalExpression (×1): not an answer: This is a Godot shader-graph node class for global shader code, not a noise function.
+- VisualShaderNodeGlobalExpression Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeGroupBase (×1): not an answer: This is a Godot shader-graph base class for node groups, not a noise function.
+- VisualShaderNodeGroupBase Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeIf (×1): not an answer: This is a Godot shader-graph node class for a conditional, not a noise function.
+- VisualShaderNodeIf Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeInput (×1): not an answer: This is a Godot shader-graph node class for shader inputs, not a noise function.
+- VisualShaderNodeInput Description (×1): not an answer: This is documentation page text, not a noise function name.
+- VisualShaderNodeIntConstant (×1): not an answer: This is a Godot shader-graph node class for an integer constant, not a noise function.
+- VisualShaderNodeIntConstant Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeIntFunc (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeIntFunc Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeIntOp (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeIntOp Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeIntParameter (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeIntParameter Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeIs (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeIs Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeLinearSceneDepth (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeLinearSceneDepth Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeMix (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeMix Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeMultiplyAdd (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeMultiplyAdd Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeOuterProduct (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeOuterProduct Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeOutput (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeOutput Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeParameter (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeParameter Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeParameterRef (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeParameterRef Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeParticleAccelerator (×1): not an answer: Godot visual shader node class, not a noise function.
+- VisualShaderNodeParticleAccelerator Description (×1): not an answer: Documentation heading text, not a noise function.
+- VisualShaderNodeParticleBoxEmitter (×1): not an answer: Godot particle shader node class for box emission, not a noise function.
+- VisualShaderNodeParticleBoxEmitter Description (×1): not an answer: Documentation text for a Godot particle emitter node, not a noise function.
+- VisualShaderNodeParticleConeVelocity (×1): not an answer: Godot particle shader node class for cone velocity, not a noise function.
+- VisualShaderNodeParticleConeVelocity Description (×1): not an answer: Documentation text for a Godot particle velocity node, not a noise function.
+- VisualShaderNodeParticleEmit (×1): not an answer: Godot particle shader node class for emitting particles, not a noise function.
+- VisualShaderNodeParticleEmit Description (×1): not an answer: Documentation text for a Godot particle emit node, not a noise function.
+- VisualShaderNodeParticleEmitter (×1): not an answer: Godot particle shader node base class for emitters, not a noise function.
+- VisualShaderNodeParticleEmitter Description (×1): not an answer: Documentation text for a Godot particle emitter base node, not a noise function.
+- VisualShaderNodeParticleMeshEmitter (×1): not an answer: Godot particle shader node class for mesh-surface emission, not a noise function.
+- VisualShaderNodeParticleMeshEmitter Description (×1): not an answer: Documentation text for a Godot particle mesh emitter node, not a noise function.
+- VisualShaderNodeParticleMultiplyByAxisAngle (×1): not an answer: Godot particle shader node for axis-angle rotation, not a noise function.
+- VisualShaderNodeParticleMultiplyByAxisAngle Description (×1): not an answer: Documentation text for a Godot particle rotation node, not a noise function.
+- VisualShaderNodeParticleOutput (×1): not an answer: Godot particle shader output node class, not a noise function.
+- VisualShaderNodeParticleOutput Description (×1): not an answer: Documentation text for a Godot particle output node, not a noise function.
+- VisualShaderNodeParticleRandomness (×1): not an answer: Godot particle shader node for random variation, not a coherent noise function.
+- VisualShaderNodeParticleRandomness Description (×1): not an answer: Documentation text for a Godot particle randomness node, not a noise function.
+- VisualShaderNodeParticleRingEmitter (×1): not an answer: Godot particle shader node class for ring emission, not a noise function.
+- VisualShaderNodeParticleRingEmitter Description (×1): not an answer: Documentation text for a Godot particle ring emitter node, not a noise function.
+- VisualShaderNodeParticleSphereEmitter (×1): not an answer: Godot particle shader node class for sphere emission, not a noise function.
+- VisualShaderNodeParticleSphereEmitter Description (×1): not an answer: Documentation text for a Godot particle sphere emitter node, not a noise function.
+- VisualShaderNodeProximityFade (×1): not an answer: Godot shader node class for depth-based fading, not a noise function.
+- VisualShaderNodeProximityFade Description (×1): not an answer: Documentation text for a Godot proximity fade node, not a noise function.
+- VisualShaderNodeRandomRange (×1): not an answer: Godot shader node producing uniform random values in a range, not coherent noise.
+- VisualShaderNodeRandomRange Description (×1): not an answer: Documentation text for a Godot random range node, not a noise function.
+- VisualShaderNodeRemap (×1): not an answer: Godot shader node class for remapping value ranges, not a noise function.
+- VisualShaderNodeRemap Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeReroute (×1): not an answer: Godot visual shader node class for wire rerouting, not a noise function.
+- VisualShaderNodeReroute Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeResizableBase (×1): not an answer: Godot visual shader base node class, not a noise function.
+- VisualShaderNodeResizableBase Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeRotationByAxis (×1): not an answer: Godot visual shader node for axis rotation, not a noise function.
+- VisualShaderNodeRotationByAxis Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeSDFRaymarch (×1): not an answer: Godot visual shader node for SDF raymarching, not a noise function.
+- VisualShaderNodeSDFRaymarch Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeSDFToScreenUV (×1): not an answer: Godot visual shader node for SDF-to-screen conversion, not a noise function.
+- VisualShaderNodeSDFToScreenUV Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeSample3D (×1): not an answer: Godot visual shader node for 3D sampling, not a noise function.
+- VisualShaderNodeSample3D Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeScreenNormalWorldSpace (×1): not an answer: Godot visual shader node for screen normals, not a noise function.
+- VisualShaderNodeScreenNormalWorldSpace Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeScreenUVToSDF (×1): not an answer: Godot visual shader node for screen-UV-to-SDF conversion, not a noise function.
+- VisualShaderNodeScreenUVToSDF Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeSmoothStep (×1): not an answer: Godot visual shader node for the smoothstep math function, not a noise function.
+- VisualShaderNodeSmoothStep Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeStep (×1): not an answer: Godot visual shader node for the step math function, not a noise function.
+- VisualShaderNodeStep Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeSwitch (×1): not an answer: Godot visual shader node for boolean switching, not a noise function.
+- VisualShaderNodeSwitch Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeTexture (×1): not an answer: Godot visual shader node for texture sampling, not a noise function.
+- VisualShaderNodeTexture Description (×1): not an answer: Doc-page text for a Godot shader node, not a noise function.
+- VisualShaderNodeTexture2DArray (×1): not an answer: Godot shader node class for sampling 2D texture arrays, not a noise function.
+- VisualShaderNodeTexture2DArray Description (×1): not an answer: Godot documentation text for a texture-array shader node, not a noise function.
+- VisualShaderNodeTexture2DArrayParameter (×1): not an answer: Godot shader node class for an exposed 2D texture-array uniform, not a noise function.
+- VisualShaderNodeTexture2DArrayParameter Description (×1): not an answer: Godot documentation text for a texture-array parameter node, not a noise function.
+- VisualShaderNodeTexture2DParameter (×1): not an answer: Godot shader node class for an exposed 2D texture uniform, not a noise function.
+- VisualShaderNodeTexture2DParameter Description (×1): not an answer: Godot documentation text for a 2D texture parameter node, not a noise function.
+- VisualShaderNodeTexture3D (×1): not an answer: Godot shader node class for sampling 3D textures, not a noise function.
+- VisualShaderNodeTexture3D Description (×1): not an answer: Godot documentation text for a 3D texture shader node, not a noise function.
+- VisualShaderNodeTexture3DParameter (×1): not an answer: Godot shader node class for an exposed 3D texture uniform, not a noise function.
+- VisualShaderNodeTexture3DParameter Description (×1): not an answer: Godot documentation text for a 3D texture parameter node, not a noise function.
+- VisualShaderNodeTextureParameter (×1): not an answer: Godot shader node class for an exposed texture uniform, not a noise function.
+- VisualShaderNodeTextureParameter Description (×1): not an answer: Godot documentation text for a texture parameter node, not a noise function.
+- VisualShaderNodeTextureParameterTriplanar (×1): not an answer: Godot shader node class for triplanar texture uniform mapping, not a noise function.
+- VisualShaderNodeTextureParameterTriplanar Description (×1): not an answer: Godot documentation text for a triplanar texture parameter node, not a noise function.
+- VisualShaderNodeTextureSDF (×1): not an answer: Godot shader node class for sampling signed distance fields, not a noise function.
+- VisualShaderNodeTextureSDF Description (×1): not an answer: Godot documentation text for an SDF texture node, not a noise function.
+- VisualShaderNodeTextureSDFNormal (×1): not an answer: Godot shader node class for computing normals from an SDF texture, not a noise function.
+- VisualShaderNodeTextureSDFNormal Description (×1): not an answer: Godot documentation text for an SDF normal node, not a noise function.
+- VisualShaderNodeTransformCompose (×1): not an answer: Godot shader node class for composing transforms from vectors, not a noise function.
+- VisualShaderNodeTransformCompose Description (×1): not an answer: Godot documentation text for a transform compose node, not a noise function.
+- VisualShaderNodeTransformConstant (×1): not an answer: Godot shader node class for a constant transform value, not a noise function.
+- VisualShaderNodeTransformConstant Description (×1): not an answer: Godot documentation text for a constant transform node, not a noise function.
+- VisualShaderNodeTransformDecompose (×1): not an answer: Godot shader node class for splitting a transform into vectors, not a noise function.
+- VisualShaderNodeTransformDecompose Description (×1): not an answer: Godot documentation text for a transform decompose node, not a noise function.
+- VisualShaderNodeTransformFunc (×1): not an answer: Godot shader node class for transform functions such as inverse or transpose, not a noise function.
+- VisualShaderNodeTransformFunc Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeTransformOp (×1): not an answer: Godot shader node class for transform operations, not a noise function.
+- VisualShaderNodeTransformOp Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeTransformParameter (×1): not an answer: Godot shader node class for a transform uniform, not a noise function.
+- VisualShaderNodeTransformParameter Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeTransformVecMult (×1): not an answer: Godot shader node class for transform-vector multiplication, not a noise function.
+- VisualShaderNodeTransformVecMult Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUIntConstant (×1): not an answer: Godot shader node class for an unsigned integer constant, not a noise function.
+- VisualShaderNodeUIntConstant Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUIntFunc (×1): not an answer: Godot shader node class for unsigned integer functions, not a noise function.
+- VisualShaderNodeUIntFunc Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUIntOp (×1): not an answer: Godot shader node class for unsigned integer operations, not a noise function.
+- VisualShaderNodeUIntOp Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUIntParameter (×1): not an answer: Godot shader node class for an unsigned integer uniform, not a noise function.
+- VisualShaderNodeUIntParameter Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUVFunc (×1): not an answer: Godot shader node class for UV functions, not a noise function.
+- VisualShaderNodeUVFunc Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeUVPolarCoord (×1): not an answer: Godot shader node class for polar UV coordinates, not a noise function.
+- VisualShaderNodeUVPolarCoord Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeVarying (×1): not an answer: Godot shader node class for varyings, not a noise function.
+- VisualShaderNodeVarying Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeVaryingGetter (×1): not an answer: Godot shader node class for reading a varying, not a noise function.
+- VisualShaderNodeVaryingGetter Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeVaryingSetter (×1): not an answer: Godot shader node class for writing a varying, not a noise function.
+- VisualShaderNodeVaryingSetter Description (×1): not an answer: Page text from Godot docs, not a noise function.
+- VisualShaderNodeVec2Constant (×1): not an answer: Godot visual shader class for a constant vec2 value, not a noise function.
+- VisualShaderNodeVec2Constant Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVec2Parameter (×1): not an answer: Godot visual shader class for a vec2 uniform parameter, not a noise function.
+- VisualShaderNodeVec2Parameter Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVec3Constant (×1): not an answer: Godot visual shader class for a constant vec3 value, not a noise function.
+- VisualShaderNodeVec3Constant Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVec3Parameter (×1): not an answer: Godot visual shader class for a vec3 uniform parameter, not a noise function.
+- VisualShaderNodeVec3Parameter Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVec4Constant (×1): not an answer: Godot visual shader class for a constant vec4 value, not a noise function.
+- VisualShaderNodeVec4Constant Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVec4Parameter (×1): not an answer: Godot visual shader class for a vec4 uniform parameter, not a noise function.
+- VisualShaderNodeVec4Parameter Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorBase (×1): not an answer: Godot base class for vector shader nodes, not a noise function.
+- VisualShaderNodeVectorBase Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorCompose (×1): not an answer: Godot visual shader class that builds a vector from scalars, not a noise function.
+- VisualShaderNodeVectorCompose Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorDecompose (×1): not an answer: Godot visual shader class that splits a vector into scalars, not a noise function.
+- VisualShaderNodeVectorDecompose Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorDistance (×1): not an answer: Godot visual shader class that computes distance between vectors, not a noise function.
+- VisualShaderNodeVectorDistance Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorFunc (×1): not an answer: Godot visual shader class for generic vector functions, not a noise function.
+- VisualShaderNodeVectorFunc Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorLen (×1): not an answer: Godot visual shader class that computes vector length, not a noise function.
+- VisualShaderNodeVectorLen Description (×1): not an answer: Documentation page text for a Godot shader node class, not a noise function.
+- VisualShaderNodeVectorOp (×1): not an answer: Godot visual shader class for vector arithmetic operations, not a noise function.
+- VisualShaderNodeVectorOp Description (×1): not an answer: A Godot shader node documentation page, not a noise function.
+- VisualShaderNodeVectorRefract (×1): not an answer: A Godot shader node for refraction vectors, not a noise function.
+- VisualShaderNodeVectorRefract Description (×1): not an answer: A Godot documentation page for a refraction node, not a noise function.
+- VisualShaderNodeWorldPositionFromDepth (×1): not an answer: A Godot shader node that reconstructs world position from depth, not a noise function.
+- VisualShaderNodeWorldPositionFromDepth Description (×1): not an answer: A Godot documentation page for a depth reconstruction node, not a noise function.
+- Visually move a sprite behind its parent (×1): not an answer: A how-to phrase about draw order, not a noise function.
+- Volumetric fog (×1): not an answer: A rendering effect, not a noise function.
+- Volumetric fog and fog volumes (×1): not an answer: A rendering feature heading, not a noise function.
+- Volumetric fog and fog volumes Volumetric fog properties (×1): not an answer: Page text from a rendering docs section, not a noise function.
+- Volumetric fog properties (×1): not an answer: A rendering settings heading, not a noise function.
+- VoxelGI (×1): not an answer: A global illumination node in Godot, not a noise function.
+- VoxelGI Description (×1): not an answer: A documentation page for a global illumination node, not a noise function.
+- VoxelGIData (×1): not an answer: A Godot resource for baked global illumination, not a noise function.
+- VoxelGIData Description (×1): not an answer: A documentation page for a global illumination resource, not a noise function.
+- Vulgarisation (×1): not an answer: A French word meaning popularisation, not a noise function.
+- Vulkan (×1): not an answer: A graphics API, not a noise function.
+- Vulkan Validation layers (×1): not an answer: A Vulkan debugging feature, not a noise function.
+- Waiting for synchronization (×1): not an answer: A general concurrency phrase, not a noise function.
+- Warning system (×1): not an answer: A generic phrase, not a noise function.
+- Wayland/X11 (×1): not an answer: Linux display server protocols, not a noise function.
+- WeakRef (×1): not an answer: A Godot class for weak references, not a noise function.
+- WeakRef Description (×1): not an answer: A documentation page for a weak reference class, not a noise function.
+- Web (×1): not an answer: A generic term, not a noise function.
+- Web editor (×1): not an answer: A editor product name, not a noise function.
+- Web editor Using the Web editor Browser support (×1): not an answer: Page text from a web editor docs section, not a noise function.
+- WebGL version (×1): not an answer: A graphics API version string, not a noise function.
+- WebRTC (×1): not an answer: A real-time communication standard, not a noise function.
+- WebRTC HTML5 (×1): not an answer: A web communication API, not a noise function.
+- WebRTCDataChannel (×1): not an answer: A Godot networking class, not a noise function.
+- WebRTCDataChannel Properties (×1): not an answer: Page text about a networking class, not a noise function.
+- WebRTCDataChannelExtension (×1): not an answer: A Godot networking class, not a noise function.
+- WebRTCDataChannelExtension Methods (×1): not an answer: Page text about a networking class, not a noise function.
+- WebRTCMultiplayerPeer (×1): not an answer: A Godot networking class, not a noise function.
+- WebRTCMultiplayerPeer Description (×1): not an answer: Page text about a networking class, not a noise function.
+- WebRTCPeerConnection (×1): not an answer: A web networking API, not a noise function.
+- WebRTCPeerConnection Description (×1): not an answer: Page text about a networking API, not a noise function.
+- WebRTCPeerConnectionExtension (×1): not an answer: A Godot networking class, not a noise function.
+- WebRTCPeerConnectionExtension Methods (×1): not an answer: Page text about a networking class, not a noise function.
+- WebSocket (×1): not an answer: A network protocol, not a noise function.
+- WebSocketMultiplayerPeer (×1): not an answer: A Godot networking class, not a noise function.
+- WebSocketMultiplayerPeer Description (×1): not an answer: Page text about a networking class, not a noise function.
+- WebSocketPeer (×1): not an answer: A Godot networking class, not a noise function.
+- WebSocketPeer Description (×1): not an answer: Page text about a networking class, not a noise function.
+- WebXRInterface (×1): not an answer: A Godot XR interface class, not a noise function.
+- WebXRInterface Description (×1): not an answer: Page text about an XR interface, not a noise function.
+- Weighted random probability (×1): not an answer: A probability concept, not a named noise function.
+- Weta (×1): not an answer: Incomplete name with no noise function meaning.
+- Weta Digital (×1): not an answer: A visual effects company, not a noise function.
+- What 3D model formats does Godot support? (×1): not an answer: A question, not a noise function.
+- What a Mesh is (×1): not an answer: A definition question, not a noise function.
+- What a Mesh is Surfaces (×1): not an answer: Page text about meshes, not a noise function.
+- What are licenses? (×1): not an answer: A question about licensing, not a noise function.
+- What are sanitizers? (×1): not an answer: A question about sanitizers, not a noise function.
+- What can the engine do? (×1): not an answer: A generic question, not a noise function.
+- What can we do about frames and ticks being out of sync? (×1): not an answer: A question about timing sync, not a noise function.
+- What do I need to know to use Godot? (×1): not an answer: A tutorial-style question, not a noise function.
+- What for? (×1): not an answer: A sentence fragment with no referent.
+- What is @tool ? (×1): not an answer: A Godot script annotation, not a noise function.
+- What is GDExtension? (×1): not an answer: Godot's native extension mechanism, not a noise function.
+- What is GDScript and why should I use it? (×1): not an answer: Godot's scripting language question, not a noise function.
+- What is Godot? (×1): not an answer: The Godot game engine, not a noise function.
+- What is a Mesh? (×1): not an answer: A 3D geometry data structure, not a noise function.
+- What is a character body? (×1): not an answer: A Godot CharacterBody node, not a noise function.
+- What is a rigid body? (×1): not an answer: A physics body concept, not a noise function.
+- What is a spring arm? (×1): not an answer: A Godot SpringArm camera node, not a noise function.
+- What is an area? (×1): not an answer: A generic term or Godot Area node, not a noise function.
+- What is geometry? (×1): not an answer: A branch of mathematics, not a noise function.
+- What is it? (×1): not an answer: A question with no referent, not a noise function.
+- What is jitter (×1): not an answer: A timing or signal variation concept, not a named noise function.
+- What is one-click deploy? (×1): not an answer: A deployment feature, not a noise function.
+- What is variable rate shading? (×1): not an answer: A GPU rendering technique, not a noise function.
+- What not? (×1): not an answer: A sentence fragment, not a noise function.
+- What not? References (×1): not an answer: Page text fragment, not a noise function.
+- What this tutorial covers (×1): not an answer: Page text heading, not a noise function.
+- What user interface toolkit does Godot use? (×1): not an answer: A question about Godot's UI system, not a noise function.
+- What were the motivations behind creating GDScript? (×1): not an answer: A question about Godot's scripting language, not a procedural noise function.
+- When and how to avoid using nodes for everything (×1): not an answer: A design-advice phrase about Godot's node system, not a noise function.
+- When is the next release of Godot out? (×1): not an answer: A release-date question about the Godot engine, not a noise function.
+- When is the next release out? (×1): not an answer: A release-date question, not a procedural noise function.
+- When the player walks to somewhere they shouldn't (×1): not an answer: A gameplay phrase, not a noise function.
+- When to use Wayland (×1): not an answer: A question about the Wayland display protocol, not a noise function.
+- When to use scenes versus scripts (×1): not an answer: A Godot design question, not a noise function.
+- When to use scenes versus scripts Anonymous types (×1): not an answer: A Godot design question with stray text, not a noise function.
+- When you should use an Autoload (×1): not an answer: A Godot usage question about autoloads, not a noise function.
+- Where are my project files? (×1): not an answer: A question about file locations, not a noise function.
+- Where to assign my material (×1): not an answer: A Godot usage question about materials, not a noise function.
+- Where to go from here (×1): not an answer: A generic learning phrase, not a noise function.
+- Where to go from here Godot OpenXR vendor plugin (×1): not an answer: Refers to a Godot OpenXR plugin, not a procedural noise function.
+- Where to start (×1): not an answer: A generic phrase, not a noise function.
+- Which Godot version should I use for a new project? (×1): not an answer: A version-choice question, not a noise function.
+- Which Input singleton method should I use? (×1): not an answer: A question about a Godot API method, not a noise function.
+- Which Renderer to use (×1): not an answer: A Godot renderer choice question, not a noise function.
+- Which antialiasing technique should I use? (×1): not an answer: A rendering question about antialiasing, not a noise function.
+- Which language should I use? (×1): not an answer: A generic language-choice question, not a noise function.
+- Which language should I use? GDScript (×1): not an answer: A language-choice question naming GDScript, not a noise function.
+- Which movement method to use? (×1): not an answer: A question about character movement, not a noise function.
+- Which one should I use? (×1): not an answer: A vague question with no noise function named.
+- Which platforms are supported by Godot? (×1): not an answer: A question about Godot platform support, not a noise function.
+- Which programming language is fastest? (×1): not an answer: A general programming question, not a noise function.
+- Which programming languages are supported in Godot? (×1): not an answer: A question about Godot's supported languages, not a noise function.
+- Which version should I use for a new project? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- While (×1): not an answer: A programming keyword, not a noise function.
+- Whitespace (×1): not an answer: A text-formatting concept, not a noise function.
+- Who are large world coordinates for? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Who is working on Godot? How can I contact you? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why does Godot aim to keep its core feature set small? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why does Godot not use STL (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why does Godot not use exceptions? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why does Godot use the SCons build system? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why export? (×1): not an answer: A question about exporting, not a noise function.
+- Why not deferred rendering? (×1): not an answer: A rendering design question, not a noise function.
+- Why not mix output max linear value with other techniques? (×1): not an answer: A Godot documentation question, not a noise function.
+- Why use HTTP? (×1): not an answer: A networking question, not a noise function.
+- Why use a shader preprocessor? (×1): not an answer: A shader design question, not a noise function.
+- Why use large world coordinates? (×1): not an answer: A Godot documentation FAQ question, not a noise function.
+- Why use occlusion culling (×1): not an answer: A rendering optimization question, not a noise function.
+- Why use physical light and camera units? (×1): not an answer: A Godot documentation question, not a noise function.
+- Why use resolution scaling? (×1): not an answer: A rendering design question, not a noise function.
+- Window (×1): not an answer: A GUI concept, not a noise function.
+- Window Description (×1): not an answer: A Godot documentation section title, not a noise function.
+- Window focus (×1): not an answer: A windowing concept, not a noise function.
+- Window transform (×1): not an answer: A windowing concept, not a noise function.
+- Windowing and OS integration (×1): not an answer: A Godot documentation section title, not a noise function.
+- Windows (×1): not an answer: An operating system, not a noise function.
+- WorkerThreadPool (×1): not an answer: A Godot threading class, not a noise function.
+- WorkerThreadPool Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- Workflow overview (×1): not an answer: Documentation page title, not a noise function.
+- Working with Git on Windows (×1): not an answer: Git guide title, not a noise function.
+- World2D (×1): not an answer: Godot 2D physics world class, not a noise function.
+- World2D Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- World3D (×1): not an answer: Godot 3D world class, not a noise function.
+- World3D Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- WorldBoundaryShape2D (×1): not an answer: Godot physics shape class, not a noise function.
+- WorldBoundaryShape2D Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- WorldBoundaryShape3D (×1): not an answer: Godot physics shape class, not a noise function.
+- WorldBoundaryShape3D Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- WorldEnvironment (×1): not an answer: Godot environment node class, not a noise function.
+- WorldEnvironment Description (×1): not an answer: Godot class documentation heading, not a noise function.
+- Worlds (×1): not an answer: Plain word, not a noise function.
+- Worley::new (×1): the model's name 'Worley noise' is already in the bank: Worley noise is a named cellular noise function (Steven Worley, 1996), and this is a constructor form of it.
+- Write a custom shader for the leaves (×1): not an answer: Tutorial step, not a noise function.
+- Writing and styling documentation (×1): not an answer: Documentation page title, not a noise function.
+- Writing custom documentation (×1): not an answer: Documentation page title, not a noise function.
+- Writing custom unit tests (×1): not an answer: Testing guide title, not a noise function.
+- Writing tests (×1): not an answer: Testing guide title, not a noise function.
+- Writing tests Subcases (×1): not an answer: Testing docs heading, not a noise function.
+- Writing the Custom Shader (×1): not an answer: Tutorial heading, not a noise function.
+- X509Certificate (×1): not an answer: .NET certificate class, not a noise function.
+- X509Certificate Description (×1): not an answer: Class documentation heading, not a noise function.
+- XML-TEI (×1): not an answer: Text encoding markup standard, not a noise function.
+- XMLParser (×1): not an answer: An XML parsing library or class, not a noise function.
+- XMLParser Description (×1): not an answer: Documentation page text, not a noise function.
+- XR (×1): not an answer: Extended reality, a display and interaction category, not a noise function.
+- XR Terminology (×1): not an answer: Documentation page text, not a noise function.
+- XR Toolkits (×1): not an answer: Extended reality software kits, not a noise function.
+- XR XR Terminology XR (×1): not an answer: Repeated page-title text, not a noise function.
+- XR devices support (×1): not an answer: Documentation page text, not a noise function.
+- XR editor (×1): not an answer: An extended reality editing tool, not a noise function.
+- XR editor Using the XR editor XR devices support (×1): not an answer: Concatenated documentation page text, not a noise function.
+- XR full screen effects (×1): not an answer: Extended reality rendering documentation, not a noise function.
+- XR full screen effects Applying the projection matrix (×1): not an answer: Documentation page text, not a noise function.
+- XR support (×1): not an answer: Documentation page text, not a noise function.
+- XRAnchor3D (×1): not an answer: A Godot XR node class for tracked positions, not a noise function.
+- XRAnchor3D Description (×1): not an answer: Documentation page text, not a noise function.
+- XRBodyModifier3D (×1): not an answer: A Godot XR node class for body tracking, not a noise function.
+- XRBodyModifier3D Description (×1): not an answer: Documentation page text, not a noise function.
+- XRBodyTracker (×1): not an answer: A Godot XR body tracking class, not a noise function.
+- XRBodyTracker Description (×1): not an answer: Documentation page text, not a noise function.
+- XRCamera3D (×1): not an answer: A Godot XR camera node class, not a noise function.
+- XRCamera3D Description (×1): not an answer: Documentation page text, not a noise function.
+- XRController3D (×1): not an answer: A Godot XR controller node class, not a noise function.
+- XRController3D Description (×1): not an answer: Documentation page text, not a noise function.
+- XRControllerTracker (×1): not an answer: A Godot XR controller tracking class, not a noise function.
+- XRControllerTracker Description (×1): not an answer: Documentation page text, not a noise function.
+- XRFaceModifier3D (×1): not an answer: A Godot XR face tracking class, not a noise function.
+- XRFaceModifier3D Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRFaceTracker (×1): not an answer: Godot XR tracking class, not a noise function.
+- XRFaceTracker Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRHandModifier3D (×1): not an answer: Godot XR hand-tracking class, not a noise function.
+- XRHandModifier3D Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRHandTracker (×1): not an answer: Godot XR hand-tracking class, not a noise function.
+- XRHandTracker Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRInterface (×1): not an answer: Godot XR interface class, not a noise function.
+- XRInterface Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRInterfaceExtension (×1): not an answer: Godot XR extension class, not a noise function.
+- XRInterfaceExtension Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRNode3D (×1): not an answer: Godot XR 3D node class, not a noise function.
+- XRNode3D Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XROrigin3D (×1): not an answer: Godot XR origin node class, not a noise function.
+- XROrigin3D Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRPose (×1): not an answer: Godot XR pose class, not a noise function.
+- XRPose Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRPositionalTracker (×1): not an answer: Godot XR tracker class, not a noise function.
+- XRPositionalTracker Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRServer (×1): not an answer: Godot XR server class, not a noise function.
+- XRServer Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRTracker (×1): not an answer: Godot XR tracker class, not a noise function.
+- XRTracker Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- XRVRS (×1): not an answer: Godot XR variable-rate shading class, not a noise function.
+- XRVRS Description (×1): not an answer: Godot XR class documentation page title, not a noise function.
+- Xcode (×1): not an answer: Xcode is Apple's IDE, not a noise function.
+- Xcode Importing the project (×1): not an answer: This is an IDE tutorial heading, not a noise function.
+- Your first 2D game (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first 2D game Prerequisites (×1): not an answer: This is a Godot tutorial section heading, not a noise function.
+- Your first 2D shader (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first 3D game (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first 3D shader (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first 3D shader Where to assign my material (×1): not an answer: This is a Godot tutorial section heading, not a noise function.
+- Your first CanvasItem shader (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first fragment function (×1): not an answer: This is a tutorial page title, not a noise function.
+- Your first shader (×1): not an answer: This is a tutorial page title, not a noise function.
+- Your first shader Your first 2D shader Introduction (×1): not an answer: This is a Godot tutorial page heading, not a noise function.
+- Your first spatial fragment function (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your first vertex function (×1): not an answer: This is a tutorial page title, not a noise function.
+- Your second 3D shader (×1): not an answer: This is a Godot tutorial page title, not a noise function.
+- Your second 3D shader Your first spatial fragment function (×1): not an answer: This is a Godot tutorial page heading, not a noise function.
+- ZIP archives (×1): not an answer: ZIP archives are a file format, not a noise function.
+- ZIPPacker (×1): not an answer: ZIPPacker is a Godot file-compression class, not a noise function.
+- ZIPPacker Description (×1): not an answer: This is a Godot class-docs heading, not a noise function.
+- ZIPReader (×1): not an answer: ZIPReader is a Godot file-decompression class, not a noise function.
+- ZIPReader Description (×1): not an answer: This is a Godot class-docs heading, not a noise function.
+- _init vs. initialization vs. export (×1): not an answer: This is a comparison of Godot initialization concepts, not a noise function.
+- _process vs. _physics_process vs. *_input (×1): not an answer: This is a comparison of Godot callback methods, not a noise function.
+- _ready vs. _enter_tree vs. NOTIFICATION_PARENTED (×1): not an answer: This is a comparison of Godot lifecycle callbacks, not a noise function.
+- adding missing information (×1): not an answer: This is page text, not a noise function.
+- bool (×1): not an answer: A primitive type name, not a noise function.
+- bool Description (×1): not an answer: Documentation page text, not a noise function.
+- bool is_domain_warp_enabled (×1): not an answer: A boolean configuration accessor, not a noise function.
+- cellular_distance_function (×1): not an answer: A parameter of cellular noise, not a noise function itself.
+- cellular_jitter (×1): not an answer: A parameter of cellular noise, not a noise function itself.
+- cellular_return_type (×1): not an answer: A parameter of cellular noise, not a noise function itself.
+- docs.rs (×1): not an answer: A documentation website, not a noise function.
+- docs.rs About docs.rs (×1): not an answer: Website page text, not a noise function.
+- domain_warp_amplitude (×1): not an answer: A domain warp parameter, not a named noise function.
+- domain_warp_enabled (×1): not an answer: A domain warp configuration flag, not a noise function.
+- domain_warp_fractal_gain (×1): not an answer: A domain warp fractal parameter, not a noise function.
+- domain_warp_fractal_lacunarity (×1): not an answer: A domain warp fractal parameter, not a noise function.
+- domain_warp_fractal_octaves (×1): not an answer: A domain warp fractal parameter, not a noise function.
+- domain_warp_fractal_type (×1): not an answer: A domain warp fractal parameter, not a noise function.
+- domain_warp_frequency (×1): not an answer: A domain warp parameter, not a named noise function.
+- domain_warp_type (×1): not an answer: A domain warp configuration parameter, not a noise function.
+- float (×1): not an answer: A primitive type name, not a noise function.
+- float Description (×1): not an answer: Documentation page text, not a noise function.
+- float get_cellular_jitter (×1): not an answer: A getter method signature, not a noise function.
+- float get_domain_warp_amplitude (×1): not an answer: A getter method signature, not a noise function.
+- float get_domain_warp_fractal_gain (×1): not an answer: A getter method signature, not a noise function.
+- float get_domain_warp_fractal_lacunarity (×1): not an answer: A getter method signature, not a noise function.
+- float get_domain_warp_frequency (×1): not an answer: A getter method signature, not a noise function.
+- float get_fractal_gain (×1): not an answer: A getter method signature, not a noise function.
+- float get_fractal_lacunarity (×1): not an answer: A getter method signature, not a noise function.
+- float get_fractal_ping_pong_strength (×1): not an answer: A fractal parameter accessor, not a noise function.
+- float get_fractal_weighted_strength (×1): not an answer: A fractal parameter accessor, not a noise function.
+- float get_frequency (×1): not an answer: A generic parameter accessor, not a noise function.
+- fractal_gain (×1): not an answer: A fractal setting, not a noise function.
+- fractal_lacunarity (×1): not an answer: A fractal setting, not a noise function.
+- fractal_octaves (×1): not an answer: A fractal setting, not a noise function.
+- fractal_ping_pong_strength (×1): not an answer: A fractal setting, not a noise function.
+- fractal_type (×1): not an answer: A fractal setting, not a noise function.
+- fractal_weighted_strength (×1): not an answer: A fractal setting, not a noise function.
+- frequency (×1): not an answer: A generic parameter, not a noise function.
+- further explanation needed (×1): not an answer: Placeholder page text, not a noise function.
+- george-drettakis (×1): not an answer: A person's name, not a noise function.
+- gl_Position (×1): not an answer: A GLSL built-in variable, not a noise function.
+- gradients (×1): not an answer: A generic plural term, not a named noise function.
+- graphics software (×1): not an answer: A generic category, not a noise function.
+- hiDPI support (×1): not an answer: A display feature, not a noise function.
+- i686-apple-darwin (×1): not an answer: A compiler target triple, not a noise function.
+- i686-pc-windows-gnu (×1): not an answer: A compiler target triple, not a noise function.
+- i686-pc-windows-msvc (×1): not an answer: A compiler target triple, not a noise function.
+- i686-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a noise function.
+- iOS (×1): not an answer: An operating system, not a noise function.
+- iOS plugins (×1): not an answer: A generic category, not a noise function.
+- image ^0.12 normal (×1): not an answer: A Cargo dependency specifier, not a noise function.
+- int (×1): not an answer: A type keyword, not a noise function.
+- int Description (×1): not an answer: Documentation field text, not a noise function.
+- int get_domain_warp_fractal_octaves (×1): not an answer: A Godot FastNoiseLite getter method, not a named noise function.
+- int get_fractal_octaves (×1): not an answer: A Godot FastNoiseLite getter method, not a named noise function.
+- int get_seed (×1): not an answer: A Godot FastNoiseLite getter method, not a named noise function.
+- macOS (×1): not an answer: An operating system, not a noise function.
+- mainImage (×1): not an answer: The Shadertoy fragment shader entry point, not a noise function.
+- move_and_collide (×1): not an answer: A Godot physics method, not a noise function.
+- move_and_slide (×1): not an answer: A Godot physics method, not a noise function.
+- noise (×1): not an answer: A generic word for the concept, not a named noise function.
+- noise_type (×1): not an answer: A Godot FastNoiseLite property name, not a named noise function.
+- num-traits ^0.1 normal (×1): not an answer: A Rust crate dependency string, not a noise function.
+- offset (×1): not an answer: A generic parameter name, not a noise function.
+- procedural texture (×1): not an answer: The output a noise function produces, not a noise function itself.
+- project.godot (×1): not an answer: A Godot project configuration file, not a noise function.
+- pseudorandom (×1): not an answer: A generic property of random number generators, not a named noise function.
+- rand ^0.3 normal (×1): not an answer: A Rust crate dependency string, not a noise function.
+- seed (×1): not an answer: A generic input to noise functions, not a named noise function.
+- stub (×1): not an answer: A placeholder code term, not a noise function.
+- sylefeb (×1): not an answer: A GitHub username, not a noise function.
+- theme (×1): not an answer: A generic UI term, not a noise function.
+- value2 (×1): not an answer: Not a recognised noise function name; the real one is simply value noise.
+- value3 (×1): not an answer: Not a recognised noise function name; the real one is simply value noise.
+- value4 (×1): not an answer: Not a recognised noise function name; the real one is simply value noise.
+- version 1 (×1): not an answer: A version string, not a noise function.
+- void set_cellular_jitter (×1): not an answer: A Godot FastNoiseLite setter method signature, not a noise function.
+- void set_cellular_return_type (×1): not an answer: A Godot FastNoiseLite setter method signature, not a noise function.
+- void set_domain_warp_amplitude (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_enabled (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_fractal_gain (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_fractal_lacunarity (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_fractal_octaves (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_frequency (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_domain_warp_type (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_gain (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_lacunarity (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_octaves (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_ping_pong_strength (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_type (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_fractal_weighted_strength (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_frequency (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_noise_type (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_offset (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- void set_seed (×1): not an answer: A configuration setter from a noise library's API, not a named noise function.
+- x86_64-apple-darwin (×1): not an answer: A compiler target triple, not a noise function.
+- x86_64-pc-windows-gnu (×1): not an answer: A compiler target triple, not a noise function.
+- x86_64-pc-windows-msvc (×1): not an answer: A compiler target triple, not a noise function.
+- x86_64-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a noise function.
+- xcode-select points at wrong SDK location (×1): not an answer: An error message from Xcode tooling, not a noise function.
+- À paraître (×1): not an answer: French page text meaning 'forthcoming', not a noise function.
+- À propos (×1): not an answer: French page text meaning 'about', not a noise function.
+- Éditeur (×1): not an answer: French page text meaning 'publisher' or 'editor', not a noise function.
+- Éditeur de la série (×1): not an answer: French for 'publisher of the series', a bibliographic role rather than a noise function.
+- Éditeur scientifique (×1): not an answer: French for 'scientific editor', a publishing role rather than a noise function.
+- Ø build duration (×1): not an answer: A build-time metric phrase with a symbol, not a noise function.
+- ⟨10.1111/j.1467-8659.2010.01827.x⟩ (×1): not an answer: A DOI citation string, which names a paper rather than a noise function.
+- ⟨hal-00920177⟩ (×1): not an answer: A HAL archive identifier, which names a document rather than a noise function.

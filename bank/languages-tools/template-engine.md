@@ -3,23 +3,23 @@ id: template-engine · domain: languages-tools · status: approved
 > Any named library that renders text or HTML by filling a template with data, in any programming language.
 
 ## Off-by-one
-- Mustache | mustache.js | Mustache templates (auto)
+- Mustache | mustache.js | Mustache templates | GRMustache.swift | JMustache | Mustache.go | Mustache.java | Mustache.php (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
-- Twig | Twig templates | Twig PHP (auto)
+- Twig | Twig templates | Twig PHP | Twig.js (auto)
 - Thymeleaf | Thymeleaf templates | Thymeleaf engine (auto)
-- Velocity | Apache Velocity | Velocity templates (auto)
+- Velocity | Apache Velocity | Velocity templates | Velocity.js (auto)
 - Razor | ASP.NET Razor | Razor templates | Razor syntax (auto)
 - Go templates | Go template | golang templates (auto)
-- Django templates | DTL | Django Template Language (auto)
-- Jinja | Jinja2 (auto)
-- Handlebars | handlebars.js | hbs (auto)
-- Liquid | Liquid templates | Shopify Liquid (auto)
-- Pug (auto)
+- Django templates | DTL | Django Template Language | Django (auto)
+- Jinja | Jinja2 | Jinja2Cpp (auto)
+- Handlebars | handlebars.js | hbs | Handlebars-rust | Handlebars.Net | Handlebars.java | Handlebars.scala (auto)
+- Liquid | Liquid templates | Shopify Liquid | liquid-rust | LiquidJS (auto)
+- Pug | Pug4J (auto)
 - EJS | Embedded JavaScript (auto)
-- Blade (auto)
+- Blade | Laravel Blade | Blade One (auto)
 - Dust | dustjs (auto)
 - eco | Embedded CoffeeScript (auto)
 - eRuby | ERB | Embedded Ruby (auto)
@@ -29,7 +29,7 @@ id: template-engine · domain: languages-tools · status: approved
 - Haml (auto)
 
 ## Memory leak
-- FreeMarker | FTL (auto)
+- FreeMarker | FTL | Apache FreeMarker (auto)
 - Nunjucks (auto)
 - Template Toolkit | Text Template Transformation Toolkit | T4 (auto)
 - marko (auto)
@@ -39,6 +39,8 @@ id: template-engine · domain: languages-tools · status: approved
 - Genshi (auto)
 - Closure Templates | Google Closure Templates (auto)
 - Emblem.js (auto)
+- Maud (auto)
+- Volt (auto)
 
 ## Race condition
 - MiniJinja (auto)
@@ -54,6 +56,24 @@ id: template-engine · domain: languages-tools · status: approved
 - Selmer (auto)
 - Embperl (auto)
 - Askama (auto)
+- Tornado templates (auto)
+- Stencil (auto)
+- art-template (auto)
+- Carbone (auto)
+- DotLiquid (auto)
+- Nevow (auto)
+- RainTPL | RainTPL 3 (auto)
+- RazorLight (auto)
+- Rocker (auto)
+- rust-mustache (auto)
+- Savant (auto)
+- Scalate (auto)
+- Scriban (auto)
+- Soy (auto)
+- TinyButStrong (auto)
+- Trimou (auto)
+- Whisker (auto)
+- Consolidate.js (auto)
 
 ## Heisenbug
 - Open Power Template (auto)
@@ -81,10 +101,32 @@ id: template-engine · domain: languages-tools · status: approved
 - Chameleon (auto)
 - Plates (auto)
 - Squirrelly (auto)
+- Beard (auto)
+- CTPP (auto)
+- Chevron (auto)
+- Dwoo (auto)
+- ECT (auto)
+- Epsilon Generation Language | Epsilon Generation Language [ 1 ] (auto)
+- Fenom (auto)
+- GoRazor (auto)
+- Hamlit (auto)
+- Kajiki (auto)
+- Kid (auto)
+- Qentem (auto)
+- Stubble (auto)
+- Fluid (auto)
+- JStachio (auto)
+- Hepek (auto)
+- Hero (auto)
+- Raymond (auto)
+- lua-resty-template (auto)
+- mstch (auto)
 
 ## Bit Flip
 - WebMacro
 
 ## Inbox
-- Tornado templates (suggested: race)
-- Stencil (suggested: race)
+- Barber (suggested: heisenbug)
+- PHP Text Template (suggested: leak)
+- XSLT (suggested: race)
+- Manifold | manifold-systems (suggested: race)

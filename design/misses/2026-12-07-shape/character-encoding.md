@@ -1,0 +1,603 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## character-encoding · Name a character encoding
+- 7-bit · ×1
+- 8-bit · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ANSI · ×1
+- ARPA Registry · ×1
+- ASCII byte · ×1
+- ASCII case-insensitive · ×1
+- ASCII code point · ×1
+- ASCII lowercased · ×1
+- ASCII whitespace · ×1
+- ASCII-lowercasing · ×1
+- About Us · ×1
+- Abuse Information · ×1
+- Adobe PS · ×1
+- Aivosto · ×1
+- Aivosto Oy · ×1
+- Alexander Uskov · ×1
+- Alexei Veremeev · ×1
+- Alexey.Veremeev&oracle.com · ×1
+- AllowSharedBufferSource · ×1
+- Anne van Kesteren · ×1
+- Appendix H Code Pages · ×1
+- Apple · ×1
+- Articles · ×1
+- Availability · ×1
+- BOM · ×1
+- BOM seen · ×1
+- BOM sniff · ×1
+- BOM sniffing · ×1
+- BOM_BE · ×1
+- BOM_LE · ×1
+- BOM_UTF16 · ×1
+- BOM_UTF16_BE · ×1
+- BOM_UTF16_LE · ×1
+- BSD 3-Clause License · ×1
+- Big5 decoder · ×1
+- Big5 encoder · ×1
+- Big5 leading · ×1
+- Binary Data Services · ×1
+- Binary Data Services » · ×1
+- Binary Transforms · ×1
+- Borgendale · ×1
+- Browser UI · ×1
+- CCITT · ×1
+- Category:Encodings · ×1
+- Character sets · ×1
+- Chat on Matrix · ×1
+- Chris Wendt · ×1
+- Code Pages · ×1
+- Code page identifiers · ×1
+- Codec · ×1
+- Codec Base Classes · ×1
+- Codec Interface · ×1
+- CodecInfo · ×1
+- Coded character set identifiers · ×1
+- Copyright · ×1
+- Creative Commons Attribution 4.0 International License · ×1
+- DEC · ×1
+- Data Types · ×1
+- Domain Names · ×1
+- ECMA · ×1
+- ECMAScript Language Specification · ×1
+- EUC-JP decoder · ×1
+- EUC-JP encoder · ×1
+- EUC-JP jis0212 · ×1
+- EUC-JP leading · ×1
+- EUC-KR decoder · ×1
+- EUC-KR encoder · ×1
+- EUC-KR leading · ×1
+- Encodings and Unicode · ×1
+- Error Handlers · ×1
+- Expert Review · ×1
+- Extensible Markup Language · ×1
+- Florian Weimer · ×1
+- Font X · ×1
+- For each · ×1
+- Found a bug · ×1
+- GBK decoder · ×1
+- GBK encoder · ×1
+- GOST · ×1
+- GenericTransformStream · ×1
+- GitHub whatwg/encoding · ×1
+- GitHub whatwg/encoding/commits · ×1
+- HP · ×1
+- HTML Standard · ×1
+- Hank Nussbacher · ×1
+- History and License · ×1
+- Hybrix · ×1
+- I/O queue · ×1
+- I/O queues · ×1
+- IANA Character Sets registry · ×1
+- IANA-CHARSET-MIB · ×1
+- IBM · ×1
+- IBM i Globalization · ×1
+- IDL Index · ×1
+- IDN Repository · ×1
+- INT Registry · ×1
+- ISO registry · ×1
+- ISO-2022-JP decoder · ×1
+- ISO-2022-JP decoder ASCII · ×1
+- ISO-2022-JP decoder Roman · ×1
+- ISO-2022-JP decoder escape · ×1
+- ISO-2022-JP decoder escape start · ×1
+- ISO-2022-JP decoder katakana · ×1
+- ISO-2022-JP decoder leading byte · ×1
+- ISO-2022-JP decoder output state · ×1
+- ISO-2022-JP decoder state · ×1
+- ISO-2022-JP decoder trailing byte · ×1
+- ISO-2022-JP encoder · ×1
+- ISO-2022-JP encoder ASCII · ×1
+- ISO-2022-JP encoder Roman · ×1
+- ISO-2022-JP encoder jis0208 · ×1
+- ISO-2022-JP encoder state · ×1
+- ISO-2022-JP leading · ×1
+- ISO-2022-JP output · ×1
+- Implementation considerations · ×1
+- Improve this page · ×1
+- Incremental Encoding and Decoding · ×1
+- Incremental Encoding and Decoding IncrementalEncoder Objects · ×1
+- IncrementalDecoder · ×1
+- IncrementalDecoder Objects · ×1
+- IncrementalEncoder · ×1
+- IncrementalEncoder Objects · ×1
+- Index gb18030 · ×1
+- Index gb18030 ranges · ×1
+- Index single-byte · ×1
+- IndexError · ×1
+- Infra Standard · ×1
+- Intellectual property rights · ×1
+- Internet Assigned Numbers Authority · ×1
+- Jun Murai · ×1
+- Katya Lazhintseva · ×1
+- Keld Simonsen · ×1
+- Keld.Simonsen&rap.dk · ×1
+- Kreative · ×1
+- Kuppuswamy Kalyanasundaram · ×1
+- Legacy miscellaneous encodings · ×1
+- Legacy multi-byte Chinese · ×1
+- Legacy multi-byte Japanese encodings · ×1
+- Legacy multi-byte Korean encodings · ×1
+- Legacy single-byte encodings · ×1
+- Lib/codecs.py · ×1
+- Licensing Terms · ×1
+- Lietuvybė · ×1
+- Likit · ×1
+- Living Standard Review Draft · ×1
+- LookupError · ×1
+- Mac OS · ×1
+- Mailing list interface · ×1
+- Maltese/Esperanto · ×1
+- Mark Davis · ×1
+- Markus Scherer · ×1
+- Martin Dürst · ×1
+- Masataka Ohta · ×1
+- Nicky Yick · ×1
+- Non-Normative References · ×1
+- Normative References · ×1
+- Number Registries · ×1
+- Number Resources · ×1
+- PCL 5 Comparison Guide · ×1
+- PDF · ×1
+- PEP 383 · ×1
+- PEP 393 · ×1
+- Plain text version · ×1
+- Please donate · ×1
+- Preferred MIME Name · ×1
+- Process a queue · ×1
+- Protocol Registries · ×1
+- Public Technical Identifiers · ×1
+- Python · ×1
+- Python Specific Encodings · ×1
+- Python Specific Encodings Text Encodings · ×1
+- Python » · ×1
+- RFC 1489 · ×1
+- RFC 2319 · ×1
+- RFC 3490 · ×1
+- RFC 3491 · ×1
+- RFC 3492 · ×1
+- RFC 5891 · ×1
+- RFC 5895 · ×1
+- RIR Allocation Data · ×1
+- Range · ×1
+- RedTitan · ×1
+- Report a bug · ×1
+- Reuel Robrigado · ×1
+- Rick Pond · ×1
+- Root Zone Registry · ×1
+- Sairan M. Kikkarin · ×1
+- Samuel Thibault · ×1
+- Sanders · ×1
+- Section 5.1.3 of RFC 3501 · ×1
+- Set up · ×1
+- Set up a text decoder stream · ×1
+- Shawn Steele · ×1
+- Shawn.Steele&microsoft.com · ×1
+- Shift_JIS decoder · ×1
+- Shift_JIS encoder · ×1
+- Shift_JIS leading · ×1
+- Shift_JIS visualization · ×1
+- Show source · ×1
+- Single-byte encodings · ×1
+- Site map · ×1
+- Snapshot as of this commit · ×1
+- Sphinx · ×1
+- Standalone Codec Functions · ×1
+- Standard Encodings · ×1
+- Stateless Encoding and Decoding · ×1
+- Stream Encoding and Decoding · ×1
+- Stream Encoding and Decoding StreamWriter Objects · ×1
+- StreamReader · ×1
+- StreamReader Objects · ×1
+- StreamReaderWriter · ×1
+- StreamReaderWriter Objects · ×1
+- StreamRecoder · ×1
+- StreamRecoder Objects · ×1
+- StreamWriter · ×1
+- StreamWriter Objects · ×1
+- Streams Standard · ×1
+- Table of Contents · ×1
+- Tachyon · ×1
+- Tamer Mahdi · ×1
+- Terms defined by reference · ×1
+- Terms defined by this specification · ×1
+- Terms of Service · ×1
+- Text Encodings · ×1
+- Text Transforms · ×1
+- TextDecodeOptions · ×1
+- TextDecoderCommon · ×1
+- TextDecoderOptions · ×1
+- TextDecoderStream · ×1
+- TextEncoderCommon · ×1
+- TextEncoderEncodeIntoResult · ×1
+- TextEncoderStream · ×1
+- The Encoding · ×1
+- The Organization · ×1
+- The Python standard library · ×1
+- The Python standard library » · ×1
+- The Unicode Standard · ×1
+- Theme Auto Light Dark | · ×1
+- Time Zone Database · ×1
+- Toby Phipps · ×1
+- Trin Tantsetthi · ×1
+- TypeError · ×1
+- U-00000000 … U-0000007F · ×1
+- U-00000080 … U-000007FF · ×1
+- U-00000800 … U-0000FFFF · ×1
+- U-00010000 … U-0010FFFF · ×1
+- URL Standard · ×1
+- UTF-16 leading byte · ×1
+- UTF-16 leading surrogate · ×1
+- UTF-16BE decoder · ×1
+- UTF-16LE decoder · ×1
+- UTF-8 bytes needed · ×1
+- UTF-8 bytes seen · ×1
+- UTF-8 code point · ×1
+- UTF-8 decode · ×1
+- UTF-8 decode without BOM · ×1
+- UTF-8 decode without BOM or fail · ×1
+- UTF-8 decoder · ×1
+- UTF-8 encode · ×1
+- UTF-8 encoder · ×1
+- UTF-8 lower boundary · ×1
+- UTF-8 upper boundary · ×1
+- UnicodeDecodeError · ×1
+- UnicodeEncodeError · ×1
+- UnicodeError · ×1
+- UnicodeTranslateError · ×1
+- VT100 · ×1
+- Value · ×1
+- ValueError · ×1
+- Ventura · ×1
+- Vladas Tumasonis · ×1
+- Web IDL Standard · ×1
+- Wikipedia · ×1
+- Woohyong Choi · ×1
+- Yui Naruse · ×1
+- a number of code pages · ×1
+- according to whom? · ×1
+- adding missing items · ×1
+- an IBM EBCDIC code page · ×1
+- an IBM PC code page · ×1
+- an ISO 8859 codeset · ×1
+- annevk@annevk.nl · ×1
+- apocryphal · ×1
+- attribute for TextDecoderCommon · ×1
+- attribute for TextEncoderCommon · ×1
+- auskov&idc.kz · ×1
+- background · ×1
+- backslashreplace · ×1
+- backslashreplace_errors · ×1
+- base64.decodebytes · ×1
+- base64.encodebytes · ×1
+- base64_codec [ 1 ] · ×1
+- big-endian · ×1
+- binascii.a2b_hex · ×1
+- binascii.b2a_hex · ×1
+- buffer-compatible object · ×1
+- byte length · ×1
+- byte sequence · ×1
+- bytes-like object · ×1
+- bytes-like objects · ×1
+- category · ×1
+- character encoding · ×1
+- character encodings · ×1
+- characters · ×1
+- christw&microsoft.com · ×1
+- clarification needed · ×1
+- cliac&itsd.gcn.gov.hk · ×1
+- code pages · ×1
+- code point · ×1
+- code unit · ×1
+- code units · ×1
+- codecs.CodecInfo · ×1
+- computer science · ×1
+- computing · ×1
+- constructor for TextDecoder · ×1
+- constructor for TextDecoderStream · ×1
+- constructor for TextEncoder · ×1
+- constructor for TextEncoderStream · ×1
+- convert code unit to scalar value · ×1
+- copy of · ×1
+- create a Uint8Array object · ×1
+- creating a Uint8Array object · ×1
+- decode and enqueue a chunk · ×1
+- definition of · ×1
+- dfn for I/O queue · ×1
+- dfn for TextDecoderCommon · ×1
+- dfn for TextEncoderStream · ×1
+- dfn for from I/O queue · ×1
+- dfn for to I/O queue · ×1
+- dict-member for TextDecoderOptions · ×1
+- dict-member for TextEncoderEncodeIntoResult · ×1
+- do not flush · ×1
+- encode and enqueue a chunk · ×1
+- encode and flush · ×1
+- encode or fail · ×1
+- encodings.utf_8_sig · ×1
+- error mode · ×1
+- escape start · ×1
+- euro · ×1
+- event loop · ×1
+- flush and enqueue · ×1
+- fw&deneb.enyo.de · ×1
+- gb18030 decoder · ×1
+- gb18030 encoder · ×1
+- gb18030 first · ×1
+- gb18030 second · ×1
+- gb18030 third · ×1
+- get an encoder · ×1
+- get an encoding · ×1
+- get an output encoding · ×1
+- getting an encoder · ×1
+- getting an encoding · ×1
+- hank&vm.tau.ac.il · ×1
+- http://www.amiga.ultranet.ru/Amiga-1251.html · ×1
+- http://www.unicode.org/notes/tn6/ · ×1
+- http://www.unicode.org/unicode/reports/tr19/ · ×1
+- http://www.unicode.org/unicode/reports/tr26 · ×1
+- https://html.spec.whatwg.org/multipage/ · ×1
+- https://infra.spec.whatwg.org/ · ×1
+- https://streams.spec.whatwg.org/ · ×1
+- https://tc39.es/ecma262/multipage/ · ×1
+- https://url.spec.whatwg.org/ · ×1
+- https://webidl.spec.whatwg.org/ · ×1
+- https://www.iana.org/assignments/charset-reg/BRF · ×1
+- https://www.iana.org/assignments/charset-reg/Big5-HKSCS · ×1
+- https://www.iana.org/assignments/charset-reg/CP50220 · ×1
+- https://www.iana.org/assignments/charset-reg/CP51932 · ×1
+- https://www.iana.org/assignments/charset-reg/GB18030 · ×1
+- https://www.iana.org/assignments/charset-reg/GBK · ×1
+- https://www.iana.org/assignments/charset-reg/IBM00858 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM00924 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01140 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01141 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01142 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01143 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01144 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01145 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01146 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01147 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01148 · ×1
+- https://www.iana.org/assignments/charset-reg/IBM01149 · ×1
+- https://www.iana.org/assignments/charset-reg/ISO-11548-1 · ×1
+- https://www.iana.org/assignments/charset-reg/ISO-8859-13 · ×1
+- https://www.iana.org/assignments/charset-reg/ISO-8859-14 · ×1
+- https://www.iana.org/assignments/charset-reg/ISO-8859-15 · ×1
+- https://www.iana.org/assignments/charset-reg/KOI7-switched · ×1
+- https://www.iana.org/assignments/charset-reg/KZ-1048 · ×1
+- https://www.iana.org/assignments/charset-reg/PTCP154 · ×1
+- https://www.iana.org/assignments/charset-reg/SCSU · ×1
+- https://www.iana.org/assignments/charset-reg/TSCII · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1250 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1251 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1252 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1253 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1254 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1255 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1256 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1257 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-1258 · ×1
+- https://www.iana.org/assignments/charset-reg/windows-874 · ×1
+- https://www.iso.org/standard/28245.html · ×1
+- https://www.iso.org/standard/4777.html · ×1
+- https://www.unicode.org/versions/latest/ · ×1
+- https://www.w3.org/TR/xml/ · ×1
+- iana&iana.org · ×1
+- ignore BOM · ×1
+- in parallel · ×1
+- incomplete · ×1
+- index Big5 · ×1
+- index Big5 BMP coverage · ×1
+- index Big5 pointer · ×1
+- index Big5 visualization · ×1
+- index EUC-KR · ×1
+- index EUC-KR BMP coverage · ×1
+- index EUC-KR visualization · ×1
+- index IBM866 BMP coverage · ×1
+- index IBM866 visualization · ×1
+- index ISO-2022-JP katakana · ×1
+- index ISO-8859-10 BMP coverage · ×1
+- index ISO-8859-10 visualization · ×1
+- index ISO-8859-13 BMP coverage · ×1
+- index ISO-8859-13 visualization · ×1
+- index ISO-8859-14 BMP coverage · ×1
+- index ISO-8859-14 visualization · ×1
+- index ISO-8859-15 BMP coverage · ×1
+- index ISO-8859-15 visualization · ×1
+- index ISO-8859-16 BMP coverage · ×1
+- index ISO-8859-16 visualization · ×1
+- index ISO-8859-2 BMP coverage · ×1
+- index ISO-8859-2 visualization · ×1
+- index ISO-8859-3 BMP coverage · ×1
+- index ISO-8859-3 visualization · ×1
+- index ISO-8859-4 BMP coverage · ×1
+- index ISO-8859-4 visualization · ×1
+- index ISO-8859-5 BMP coverage · ×1
+- index ISO-8859-5 visualization · ×1
+- index ISO-8859-6 BMP coverage · ×1
+- index ISO-8859-6 visualization · ×1
+- index ISO-8859-7 BMP coverage · ×1
+- index ISO-8859-7 visualization · ×1
+- index ISO-8859-8 BMP coverage · ×1
+- index ISO-8859-8 visualization · ×1
+- index KOI8-R BMP coverage · ×1
+- index KOI8-R visualization · ×1
+- index KOI8-U BMP coverage · ×1
+- index KOI8-U visualization · ×1
+- index Shift_JIS pointer · ×1
+- index code point · ×1
+- index gb18030 · ×1
+- index gb18030 BMP coverage · ×1
+- index gb18030 ranges · ×1
+- index gb18030 ranges code point · ×1
+- index gb18030 ranges pointer · ×1
+- index gb18030 visualization · ×1
+- index jis0208 · ×1
+- index jis0208 BMP coverage · ×1
+- index jis0208 visualization · ×1
+- index jis0212 · ×1
+- index jis0212 BMP coverage · ×1
+- index jis0212 visualization · ×1
+- index macintosh BMP coverage · ×1
+- index macintosh visualization · ×1
+- index pointer · ×1
+- index single-byte · ×1
+- index windows-1250 BMP coverage · ×1
+- index windows-1250 visualization · ×1
+- index windows-1251 BMP coverage · ×1
+- index windows-1251 visualization · ×1
+- index windows-1252 BMP coverage · ×1
+- index windows-1252 visualization · ×1
+- index windows-1253 BMP coverage · ×1
+- index windows-1253 visualization · ×1
+- index windows-1254 BMP coverage · ×1
+- index windows-1254 visualization · ×1
+- index windows-1255 BMP coverage · ×1
+- index windows-1255 visualization · ×1
+- index windows-1256 BMP coverage · ×1
+- index windows-1256 visualization · ×1
+- index windows-1257 BMP coverage · ×1
+- index windows-1257 visualization · ×1
+- index windows-1258 BMP coverage · ×1
+- index windows-1258 visualization · ×1
+- index windows-874 BMP coverage · ×1
+- index windows-874 visualization · ×1
+- index x-mac-cyrillic BMP coverage · ×1
+- index x-mac-cyrillic visualization · ×1
+- index-euc-kr.txt · ×1
+- index-gb18030-ranges.txt · ×1
+- index-gb18030.txt · ×1
+- index-ibm866.txt · ×1
+- index-iso-2022-jp-katakana.txt · ×1
+- index-iso-8859-10.txt · ×1
+- index-iso-8859-13.txt · ×1
+- index-iso-8859-14.txt · ×1
+- index-iso-8859-15.txt · ×1
+- index-iso-8859-16.txt · ×1
+- index-iso-8859-2.txt · ×1
+- index-iso-8859-3.txt · ×1
+- index-iso-8859-4.txt · ×1
+- index-iso-8859-5.txt · ×1
+- index-iso-8859-6.txt · ×1
+- index-iso-8859-7.txt · ×1
+- index-iso-8859-8.txt · ×1
+- index-jis0208.txt · ×1
+- index-jis0212.txt · ×1
+- index-koi8-r.txt · ×1
+- index-koi8-u.txt · ×1
+- index-macintosh.txt · ×1
+- index-windows-1250.txt · ×1
+- index-windows-1251.txt · ×1
+- index-windows-1252.txt · ×1
+- index-windows-1253.txt · ×1
+- index-windows-1254.txt · ×1
+- index-windows-1255.txt · ×1
+- index-windows-1256.txt · ×1
+- index-windows-1257.txt · ×1
+- index-windows-1258.txt · ×1
+- index-windows-874.txt · ×1
+- index-x-mac-cyrillic.txt · ×1
+- is GBK · ×1
+- is UTF-16BE decoder · ×1
+- is empty · ×1
+- is not empty · ×1
+- isomorphic decoding · ×1
+- jun&wide.ad.jp · ×1
+- kalyan.geo&yahoo.com · ×1
+- katyal&microsoft.com · ×1
+- leading byte · ×1
+- leading surrogate · ×1
+- little-endian · ×1
+- mailto:ietf-charsets-join@iana.org · ×1
+- mainframe computers · ×1
+- mark&unicode.org · ×1
+- markus.scherer&jtcsv.com · ×1
+- modules | · ×1
+- mohta&cc.titech.ac.jp · ×1
+- namereplace_errors · ×1
+- naruse&airemix.jp · ×1
+- new issue · ×1
+- next page · ×1
+- next | · ×1
+- non-printable · ×1
+- normalize_encoding · ×1
+- ongoing work · ×1
+- open issues · ×1
+- original equipment manufacturers · ×1
+- previous | · ×1
+- process a queue · ×1
+- process an item · ×1
+- processing a queue · ×1
+- processing an item · ×1
+- raw_unicode_escape · ×1
+- readable stream · ×1
+- relevant realm · ×1
+- replacement decoder · ×1
+- replacement error returned · ×1
+- reuelr&ca.ibm.com · ×1
+- rickpond&vnet.ibm.com · ×1
+- sairan&sci.kz · ×1
+- samuel.thibault&ens-lyon.org · ×1
+- scalar value · ×1
+- scalar value from surrogates · ×1
+- scalar value string · ×1
+- scalar values · ×1
+- section 1.4 of Unicode Technical Standard #22 · ×1
+- section 3.1 of RFC 3490 · ×1
+- serialize I/O queue · ×1
+- set up a text decoder stream · ×1
+- sets · ×1
+- shared UTF-16 decoder · ×1
+- single-byte decoder · ×1
+- single-byte encoder · ×1
+- single-byte encoding · ×1
+- single-byte encodings · ×1
+- starts with · ×1
+- surrogateescape · ×1
+- tamer&ca.ibm.com · ×1
+- terminate-and-stay-resident · ×1
+- text encoding · ×1
+- text encodings · ×1
+- the range · ×1
+- tphipps&peoplesoft.com · ×1
+- trademark symbol · ×1
+- trailing byte · ×1
+- trailing surrogate · ×1
+- transformAlgorithm · ×1
+- trin&mozart.inet.co.th · ×1
+- unsigned long long · ×1
+- vladas.tumasonis&maf.vu.lt · ×1
+- warning for SharedArrayBuffer objects · ×1
+- web-platform-tests encoding/ · ×1
+- whatwg/infra issue #319 · ×1
+- whchoi&cosmos.kaist.ac.kr · ×1
+- writable stream · ×1
+- x-user-defined decoder · ×1
+- x-user-defined encoder · ×1
+- xmlcharrefreplace · ×1
+- xmlcharrefreplace_errors · ×1
+

@@ -6,7 +6,12 @@
  "RSA problem": "RSA problem cryptographic assumption",
  "ECDLP": "elliptic curve discrete logarithm problem ECDLP",
  "elliptic curve Diffie-Hellman problem": "elliptic curve Diffie-Hellman problem ECDH",
+ "Decisional Diffie–Hellman problem": "decisional Diffie-Hellman problem cryptography",
+ "Decisional linear assumption": "decisional linear assumption cryptography",
+ "NTRU": "NTRU lattice cryptography problem",
  "subset sum problem": "subset sum problem cryptographic hardness",
+ "Planted clique": "planted clique problem random graph",
+ "XDH": "XDH external Diffie-Hellman assumption pairing",
  "decisional composite residuosity": "decisional composite residuosity assumption",
  "higher residuosity problem": "higher residuosity problem cryptography",
  "k-linear assumption": "k-Linear assumption cryptography",
@@ -61,5 +66,6 @@
  "quadratic residuosity problem": "quadratic residuosity problem cryptography",
  "square root modulo n problem (SQROOT)": "SQROOT square root modulo n problem cryptography",
  "sub-group hiding": "subgroup hiding assumption composite order pairing",
+ "co-DDH": "co-decisional Diffie-Hellman pairing assumption",
  "computational supersingular isogeny problem": "computational supersingular isogeny problem cryptography"
 }

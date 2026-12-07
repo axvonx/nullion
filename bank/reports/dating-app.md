@@ -203,3 +203,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:15 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): True, Pure, Thursday, Inner Circle, Hater, LOVOO, OurTime, SilverSingles, Date.com, Parship, ElitePartner, Growlr, Wapa, Chispa, BlackPeopleMeet, Salams, Farmers Only, CatholicMatch, Muslima, Minder, Aisle, TrulyMadly, Dil Mil, Zhenai, Jiayuan, Luxy, Fling, Yahoo! Personals, Matchmaker.com, Kiss.com, American Singles.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dating-app.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name, 0 the matcher can't key: none).

@@ -165,3 +165,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/architectural-pattern.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:11 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): API Gateway, Backend for Frontends, Client-side UI composition, Client-side discovery, Competing Consumers, Database per Service, Decompose by business capability, Decompose by subdomain, Deployment Stamps, Remote Procedure Invocation, Server-side discovery, Server-side page fragment composition, Serverless deployment, Shared database, Time-Triggered Architecture.
+- Folded into an existing answer as an alias (2): Client–server model -> client-server, Pipes and Filters -> pipe and filter.
+- Rejected to design/inbox-rejected/architectural-pattern.md: 2.
+- Left for you in the Inbox: 24 (24 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Publisher-Subscriber -> publish–subscribe.
+- Rejected to design/inbox-rejected/architectural-pattern.md: 1.
+- Left for you in the Inbox: 43 (43 unsure, 0 titles to name, 0 clash with a tiered name).

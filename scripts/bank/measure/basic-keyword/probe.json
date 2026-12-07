@@ -1,0 +1,503 @@
+[
+ {
+  "name": "PRINT",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "GOTO",
+  "aliases": [
+   "GO TO"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "IF",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "FOR",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "LET",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "NEXT",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "GOSUB",
+  "aliases": [
+   "GO SUB"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "INPUT",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "REM",
+  "aliases": [
+   "REMARK"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "DIM",
+  "aliases": [
+   "DIMENSION"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "END",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "common"
+ },
+ {
+  "name": "DATA",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "READ",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "WHILE",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "mid"
+ },
+ {
+  "name": "STOP",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "RESTORE",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "WEND",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "DEF FN",
+  "aliases": [
+   "DEF",
+   "DEFFN"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "SWAP",
+  "aliases": [],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "RANDOMIZE",
+  "aliases": [
+   "RANDOMISE"
+  ],
+  "sub_kind": "statements and control flow",
+  "depth": "deep"
+ },
+ {
+  "name": "THEN",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "common"
+ },
+ {
+  "name": "ELSE",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "mid"
+ },
+ {
+  "name": "TO",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "mid"
+ },
+ {
+  "name": "STEP",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "mid"
+ },
+ {
+  "name": "AND",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "mid"
+ },
+ {
+  "name": "OR",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "deep"
+ },
+ {
+  "name": "NOT",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "deep"
+ },
+ {
+  "name": "XOR",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "deep"
+ },
+ {
+  "name": "MOD",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "deep"
+ },
+ {
+  "name": "EQV",
+  "aliases": [],
+  "sub_kind": "clause words",
+  "depth": "deep"
+ },
+ {
+  "name": "RUN",
+  "aliases": [],
+  "sub_kind": "immediate-mode commands",
+  "depth": "common"
+ },
+ {
+  "name": "LIST",
+  "aliases": [],
+  "sub_kind": "immediate-mode commands",
+  "depth": "common"
+ },
+ {
+  "name": "NEW",
+  "aliases": [],
+  "sub_kind": "immediate-mode commands",
+  "depth": "common"
+ },
+ {
+  "name": "LOAD",
+  "aliases": [],
+  "sub_kind": "immediate-mode commands",
+  "depth": "mid"
+ },
+ {
+  "name": "SAVE",
+  "aliases": [],
+  "sub_kind": "immediate-mode commands",
+  "depth": "mid"
+ },
+ {
+  "name": "CONT",
+  "aliases": [
+   "CONTINUE"
+  ],
+  "sub_kind": "immediate-mode commands",
+  "depth": "deep"
+ },
+ {
+  "name": "RENUM",
+  "aliases": [
+   "RENUMBER"
+  ],
+  "sub_kind": "immediate-mode commands",
+  "depth": "deep"
+ },
+ {
+  "name": "TRON",
+  "aliases": [
+   "TROFF"
+  ],
+  "sub_kind": "immediate-mode commands",
+  "depth": "deep"
+ },
+ {
+  "name": "LEN",
+  "aliases": [
+   "LENGTH"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "common"
+ },
+ {
+  "name": "RND",
+  "aliases": [
+   "RANDOM"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "common"
+ },
+ {
+  "name": "CHR$",
+  "aliases": [
+   "CHR"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "common"
+ },
+ {
+  "name": "LEFT$",
+  "aliases": [
+   "LEFT"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "mid"
+ },
+ {
+  "name": "MID$",
+  "aliases": [
+   "MID"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "mid"
+ },
+ {
+  "name": "RIGHT$",
+  "aliases": [
+   "RIGHT"
+  ],
+  "sub_kind": "built-in functions",
+  "depth": "mid"
+ },
+ {
+  "name": "INT",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "mid"
+ },
+ {
+  "name": "ASC",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "deep"
+ },
+ {
+  "name": "VAL",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "deep"
+ },
+ {
+  "name": "INSTR",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "deep"
+ },
+ {
+  "name": "SGN",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "deep"
+ },
+ {
+  "name": "ATN",
+  "aliases": [],
+  "sub_kind": "built-in functions",
+  "depth": "deep"
+ },
+ {
+  "name": "POKE",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "common"
+ },
+ {
+  "name": "PEEK",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "common"
+ },
+ {
+  "name": "SYS",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "mid"
+ },
+ {
+  "name": "USR",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "BLOAD",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "BSAVE",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "WAIT",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "VARPTR",
+  "aliases": [],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "DEF SEG",
+  "aliases": [
+   "DEFSEG"
+  ],
+  "sub_kind": "machine and memory access",
+  "depth": "deep"
+ },
+ {
+  "name": "SCREEN",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "mid"
+ },
+ {
+  "name": "CLS",
+  "aliases": [
+   "CLEAR SCREEN"
+  ],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "mid"
+ },
+ {
+  "name": "LOCATE",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "mid"
+ },
+ {
+  "name": "COLOR",
+  "aliases": [
+   "COLOUR"
+  ],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "mid"
+ },
+ {
+  "name": "PLOT",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "SOUND",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "BEEP",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "HGR",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "HPLOT",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "PSET",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "GCOL",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "VDU",
+  "aliases": [],
+  "sub_kind": "screen, sound and graphics words",
+  "depth": "deep"
+ },
+ {
+  "name": "SUB",
+  "aliases": [],
+  "sub_kind": "QBasic structure words",
+  "depth": "mid"
+ },
+ {
+  "name": "DO",
+  "aliases": [],
+  "sub_kind": "QBasic structure words",
+  "depth": "mid"
+ },
+ {
+  "name": "LOOP",
+  "aliases": [],
+  "sub_kind": "QBasic structure words",
+  "depth": "mid"
+ },
+ {
+  "name": "FUNCTION",
+  "aliases": [],
+  "sub_kind": "QBasic structure words",
+  "depth": "deep"
+ },
+ {
+  "name": "SELECT CASE",
+  "aliases": [
+   "SELECT"
+  ],
+  "sub_kind": "QBasic structure words",
+  "depth": "deep"
+ },
+ {
+  "name": "DECLARE",
+  "aliases": [],
+  "sub_kind": "QBasic structure words",
+  "depth": "deep"
+ }
+]

@@ -1,0 +1,758 @@
+# Missed-guess triage: social-network.md (2026-12-06)
+
+## social-network · Name a social network, current or dead
+
+- 23snaps (×1): not an answer: Not a social network I can confirm as a real named service.
+- 4chan (×1): not an answer: It is an anonymous imageboard, which is forum software and so out of scope.
+- AIM (×1): not an answer: AOL Instant Messenger is messaging-only, which is out of scope.
+- AT Protocol (×1): not an answer: It is a protocol, not a social networking service.
+- About.me (×1): **to the Inbox** as About.me (race): A defunct personal profile and social networking service that shut down in 2021.
+- Account verification (×1): not an answer: It is a generic concept, not a social network.
+- Activity stream (×1): not an answer: It is a data format or feed concept, not a social network.
+- ActivityPub (×1): not an answer: It is a protocol, not a social networking service.
+- Adolescent (×1): not an answer: It is not a named social network.
+- Adult FriendFinder (×1): **to the Inbox** as Adult FriendFinder (race): A real social and dating network for adults, operating since the early 2000s.
+- Advogato (×1): **to the Inbox** as Advogato (heisenbug): A early trust-based social network for open-source developers, now largely defunct.
+- Affinity fraud (×1): not an answer: It is a type of fraud, not a social network.
+- Aggregation (×1): not an answer: It is a generic concept, not a social network.
+- Aggregators (×1): not an answer: It is a generic category of services, not a named social network.
+- Alexa (×1): not an answer: It is Amazon's voice assistant, not a social network.
+- Ambient awareness (×1): not an answer: It is a concept, not a social network.
+- Amen (×1): not an answer: Not a social network I can confirm.
+- Amie Street (×1): not an answer: It was a music marketplace, not a social network.
+- Amiguinhos (×1): not an answer: Unsure whether this was a real named social network.
+- Amikumu (×1): not an answer: Unsure whether this was a real named social network.
+- Amina (×1): not an answer: Unsure whether this was a real named social network.
+- Analysis software (×1): not an answer: It is a generic category of software, not a social network.
+- Anime (×1): not an answer: It is an animation genre, not a social network.
+- Anonymous (×1): not an answer: It is a hacktivist collective or an adjective, not a social network.
+- Anphabe.com (×1): not an answer: Unsure whether this was a real named social network.
+- App.net (×1): **to the Inbox** as App.net (race): App.net was a paid, ad-free social network launched in 2012 and shut down in 2017.
+- Applications (×1): not an answer: A generic word, not a named social network.
+- Are.na (×1): not an answer: It is mainly a visual curation and knowledge platform, and it is unclear whether it counts as a social network.
+- Argentina (×1): not an answer: A country, not a social network.
+- Asian Americans (×1): not an answer: A demographic group, not a social network.
+- AsianAve (×1): **to the Inbox** as AsianAve (race): AsianAve was a social networking site launched in 2003 for Asian Americans.
+- Assortative mixing (×1): not an answer: A sociological and network-science concept, not a service.
+- Athlinks (×1): not an answer: A race-results and athletic community site, not primarily a social network.
+- Attention economy (×1): not an answer: An economic concept, not a service.
+- Attention inequality (×1): not an answer: A research concept, not a service.
+- Audimated (×1): not an answer: Not a known social network.
+- Avaaz (×1): not an answer: An online advocacy and petition organisation, not a social network.
+- Avatars United (×1): not an answer: Not a known social network.
+- BDSM (×1): not an answer: A set of sexual practices, not a social network.
+- BIGADDA (×1): not an answer: Unsure whether this is a real social network.
+- Baidu Space [ 1 ] (×1): the model's name 'Baidu Space' is already in the bank: Baidu Space was a Chinese blogging and social networking service run by Baidu.
+- Band (×1): not an answer: Ambiguous: it is mainly a group messaging and community app, and the word is too generic to count.
+- Baratikor.com (×1): not an answer: Not a known social network.
+- Beltrano (×1): not an answer: A placeholder name, not a social network.
+- BharatMatrimony (×1): not an answer: A matrimonial site, not a social network.
+- BigTent (×1): not an answer: Unsure whether this is a real social network.
+- Biip (×1): **to the Inbox** as Biip (race): Biip was a Norwegian social networking service.
+- Biip.no (×1): the model's name 'Biip' is **in the Inbox only: still rejected in play**: Biip.no is the Norwegian social networking service Biip.
+- BitClout (×1): **to the Inbox** as BitClout (leak): BitClout was a blockchain-based social network launched in 2021 and later renamed DeSo.
+- Black Twitter (×1): not an answer: A cultural community term, not a platform.
+- Blacksky (×1): **to the Inbox** as Blacksky (race): A community-run social app built on the AT Protocol that Bluesky uses.
+- Blauk (×1): not an answer: No known social network by this name.
+- Blaving (×1): not an answer: No known social network by this name.
+- Blind (×1): **to the Inbox** as Blind (leak): Anonymous workplace social network run by Teamblind.
+- Blip.fm (×1): **to the Inbox** as Blip.fm (race): Music-sharing social network that ran from the late 2000s to the mid-2010s.
+- Blip.no (×1): not an answer: Not a social network I can confidently identify.
+- Blockmodeling (×1): not an answer: A social network analysis technique, not a network.
+- Blog (×1): not an answer: A generic type of website, not a named social network.
+- Blogger (×1): not an answer: A blog publishing platform rather than a social network.
+- Bolt (×1): not an answer: Too generic to identify a specific social network.
+- Bolt.com (×1): **to the Inbox** as Bolt.com (heisenbug): A teen-focused social networking site from the late 2000s.
+- Boredat (×1): not an answer: Not confidently identified as a social network.
+- Brainly (×1): not an answer: A homework Q&A and learning platform, not a social network.
+- BranchOut (×1): **to the Inbox** as BranchOut (race): A professional networking app that ran as a Facebook-integrated social network.
+- Brand page (×1): not an answer: A Facebook feature type, not a social network.
+- Brazil (×1): not an answer: A country, not a social network.
+- Broadcaster.com (×1): not an answer: Not confidently identified as a social network.
+- Bulletin board system (×1): not an answer: Forum-style software, which is out of scope.
+- Busuu (×1): not an answer: A language-learning app, not primarily a social network.
+- Buzznet (×1): **to the Inbox** as Buzznet (leak): A music and photo social network active in the 2000s.
+- CafeMom (×1): **to the Inbox** as CafeMom (race): A social network for mothers that is still operating.
+- Cake Financial (×1): not an answer: A financial company, not a social network.
+- CallApp (×1): not an answer: A caller ID app, not a social network.
+- Canada (×1): not an answer: A country, not a social network.
+- Canadian (×1): not an answer: An adjective, not a social network.
+- Capazoo (×1): **to the Inbox** as Capazoo (heisenbug): A kids' social networking site with virtual pets that operated in the late 2000s.
+- Care2 (×1): **to the Inbox** as Care2 (leak): A social action network for people sharing and supporting social causes.
+- CaringBridge (×1): **to the Inbox** as CaringBridge (race): A nonprofit social network that lets patients and families share health updates.
+- Catster (×1): **to the Inbox** as Catster (race): A social network for cat owners and lovers, part of the Dogster network.
+- Causecast (×1): **to the Inbox** as Causecast (heisenbug): A social network for discovering and sharing volunteering and cause-based activities.
+- Cellufun (×1): not an answer: Not a recognised social network I can confirm.
+- Central Africa (×1): not an answer: A geographic region, not a social network.
+- Change detection (×1): not an answer: A computing technique, not a social network.
+- Chechen (×1): not an answer: A language and people, not a social network.
+- Chess.com (×1): not an answer: A chess platform whose primary identity is games, not a social network.
+- Chictopia (×1): **to the Inbox** as Chictopia (heisenbug): A fashion-focused social networking site where users posted outfit photos.
+- Chinese language (×1): not an answer: A language, not a social network.
+- CityStrides (×1): not an answer: Not a recognised social network I can confirm.
+- Clapper (×1): not an answer: Not a recognised social network I can confirm.
+- Classical Lounge (×1): not an answer: Not a recognised social network I can confirm.
+- Clique (×1): not an answer: Not a recognised social network I can confirm.
+- Clique Adolescent (×1): not an answer: Not a recognised social network; appears to be a made-up or garbled name.
+- Cohost (×1): **to the Inbox** as Cohost (race): A social network launched in 2022 for sharing posts in a Tumblr-like format.
+- Collaboration graph (×1): not an answer: A data-structure concept, not a social network.
+- Collaborative finance (×1): not an answer: A financial concept, not a social network.
+- College Tonight (×1): not an answer: Not a recognised social network I can confirm.
+- Colnect (×1): not an answer: A collectibles catalogue site, not clearly a social network.
+- Community recognition (×1): not an answer: A general concept, not a social network.
+- Complex contagion (×1): not an answer: A social-science concept, not a social network.
+- Computer addiction (×1): not an answer: A behavioural concept, not a social network.
+- Concepts (×1): not an answer: Not a social networking service.
+- Concepts and theories (×1): not an answer: A generic phrase, not a named service.
+- Confessions page (×1): not an answer: A generic type of website, not a named social network.
+- Consequential strangers (×1): not an answer: A sociological concept, not a social network.
+- Convoz (×1): not an answer: Not confidently identified as a social network.
+- Corporate social media (×1): not an answer: A generic category, not a named instance.
+- CouchSurfing (×1): **to the Inbox** as CouchSurfing (race): Hospitality social networking service for travellers, still operating.
+- CozyCot (×1): **to the Inbox** as CozyCot (heisenbug): Defunct online social network for women, though recall is uncertain.
+- Co–Star (×1): not an answer: An astrology app whose social features are incidental, not a social network.
+- Creator economy (×1): not an answer: An economic concept, not a social network.
+- Cross.tv (×1): not an answer: Not confidently identified as a social network.
+- Cucumbertown (×1): not an answer: A recipe-sharing community site; not confidently a social network.
+- DXY.cn (×1): not an answer: A professional online community and forum, which is excluded.
+- DailyBooth (×1): **to the Inbox** as DailyBooth (race): Defunct photo-sharing social network from the late 2000s and early 2010s.
+- DailyStrength (×1): **to the Inbox** as DailyStrength (heisenbug): Health-support social network, now defunct.
+- Dailymotion (×1): not an answer: Primarily a video-hosting platform rather than a social network.
+- Dayviews (×1): **to the Inbox** as Dayviews (heisenbug): Early photo-sharing social network, now defunct.
+- Dead Runners Society (×1): not an answer: Not confidently identified as a social network.
+- Decayenne (×1): not an answer: Not a recognised social network.
+- Defunct (×1): not an answer: A word meaning no longer operating, not a named service.
+- Delicious (×1): not an answer: A social bookmarking service, not generally classed as a social network.
+- Diary.ru (×1): **to the Inbox** as Diary.ru (heisenbug): Russian social diary and social networking site.
+- Diaspora* (×1): **to the Inbox** as Diaspora* (race): Decentralised, federated social network.
+- Disaboom (×1): **to the Inbox** as Disaboom (heisenbug): Defunct social network for people with disabilities.
+- Discord (×1): not an answer: Primarily a messaging and voice chat app, which is excluded.
+- Display (×1): not an answer: A generic word, not a social network.
+- Dispo (×1): not an answer: Not a recognised social network.
+- Disqus (×1): not an answer: A commenting plugin, which is forum-style software and out of scope.
+- Divine (×1): not an answer: Not a social network.
+- Dogolachan (×1): not an answer: An imageboard, which is forum software and out of scope.
+- Dogster (×1): **to the Inbox** as Dogster (race): A pet-owner social network launched in 2005 alongside Catster.
+- Dois Amores (×1): not an answer: Not a recognised social network.
+- DontStayIn (×1): not an answer: Not a recognised social network.
+- Draugiem.lv (×1): **to the Inbox** as Draugiem.lv (race): A Latvian social networking site founded in 2004.
+- Dreamwidth (×1): **to the Inbox** as Dreamwidth (race): A LiveJournal-derived social journaling site with friend networks.
+- Dudu (×1): not an answer: Not a recognised social network.
+- Dulwich (×1): not an answer: A place name, not a social network.
+- Dulwich OnView (×1): not an answer: An art-gallery database, not a social network.
+- Duolingo (×1): not an answer: A language-learning app, not a social network.
+- Dvach (×1): not an answer: An imageboard, which is forum software and out of scope.
+- East Asian (×1): not an answer: Not a social network.
+- Ebah (×1): not an answer: Uncertain whether this is a recognised social network.
+- Economics (×1): not an answer: Not a social network.
+- Edmodo (×1): **to the Inbox** as Edmodo (race): A education-focused social network for teachers and students, launched in 2008.
+- EgoNet (×1): not an answer: A network-analysis research tool, not a social network.
+- Ekiga (×1): not an answer: A VoIP softphone, not a social network.
+- Electronic dance music (×1): not an answer: A music genre, not a social network.
+- Elfster (×1): not an answer: A gift-exchange site, not primarily a social network.
+- Elftown (×1): **to the Inbox** as Elftown (heisenbug): A fantasy-art social networking community from the 2000s.
+- Elfwood (×1): not an answer: An fantasy art gallery site, not primarily a social network.
+- Elgg (×1): not an answer: Elgg is social networking engine software, not a social networking service, so it falls under the excluded software category.
+- Elixio (×1): not an answer: Not a recognised social network.
+- Emojli (×1): not an answer: Not a recognised social network or a known misspelling of one.
+- Employment website (×1): not an answer: A generic category, not a named service.
+- English (×1): not an answer: A natural language, not a social network.
+- Epernicus (×1): not an answer: Not a recognised social network.
+- Ethereum (×1): not an answer: A blockchain platform, not a social network.
+- Eurekster (×1): not an answer: Eurekster was a social search engine rather than a social networking service, so it is uncertain and treated as a non-member.
+- Europe (×1): not an answer: A continent, not a social network.
+- Everloop (×1): not an answer: Not confidently recognised as a social network.
+- Experience Project (×1): **to the Inbox** as Experience Project (race): Experience Project was a real social networking site launched in 2007 where users shared life experiences.
+- Experts Exchange (×1): not an answer: A Q&A and forum-style site, which is excluded as forum software.
+- Exploroo (×1): not an answer: Not a recognised social network.
+- ExpoTV (×1): not an answer: Not a recognised social network.
+- Eyegroove (×1): not an answer: A music discovery site, not primarily a social networking service.
+- Ezboard (×1): not an answer: A web forum hosting service, which is excluded as forum software.
+- FaceGlat (×1): not an answer: Not a recognised social network.
+- Faceparty (×1): **to the Inbox** as Faceparty (race): Faceparty was a real UK social networking site from the early 2000s.
+- Faces (×1): not an answer: Too generic to identify a specific social network.
+- Faces.com (×1): not an answer: Faces.com was a face-recognition company, not a social network.
+- Fandom (×1): not an answer: Primarily a wiki hosting platform rather than a social networking service.
+- Fark (×1): not an answer: A news aggregator and community forum, not a social networking service.
+- Fediverse (×1): not an answer: A federation concept covering many servers, not a single named social network.
+- Fetlife (×1): **to the Inbox** as FetLife (race): FetLife is a real, current social networking site for the kink community.
+- FictionCity (×1): not an answer: Not a recognised social network.
+- Fieldoo (×1): not an answer: Not a social network I can confidently identify.
+- Filipino (×1): not an answer: A demonym, not a social network.
+- Fillos de Galicia (×1): not an answer: Not a social network I can confidently identify.
+- FilmAffinity (×1): **to the Inbox** as FilmAffinity (race): A film-rating community with social features, often described as a social network for film fans.
+- Filmow (×1): **to the Inbox** as Filmow (race): A Brazilian social network for film enthusiasts.
+- Firefox (×1): not an answer: A web browser, not a social network.
+- Fishbrain (×1): **to the Inbox** as Fishbrain (race): A social network for anglers sharing catches and fishing spots.
+- Fishing (×1): not an answer: An activity, not a social network.
+- FitFinder (×1): not an answer: Not a social network I can confidently identify.
+- Fitlads (×1): not an answer: Not a social network I can confidently identify.
+- Fitocracy (×1): **to the Inbox** as Fitocracy (race): A fitness social network with friends, groups and activity feeds.
+- FledgeWing (×1): not an answer: Not a social network I can confidently identify.
+- Flickchart (×1): not an answer: A movie-ranking site, not primarily a social network.
+- Flixster (×1): **to the Inbox** as Flixster (leak): A movie social network with friends, reviews and Facebook integration, now defunct.
+- Focus.com (×1): not an answer: Not a social network I can confidently identify.
+- Folkdirect (×1): not an answer: Not a social network I can confidently identify.
+- Foodie.fm (×1): not an answer: Not a social network I can confidently identify.
+- Foodily.com (×1): not an answer: A recipe site, not a social network.
+- Formspring (×1): **to the Inbox** as Formspring (leak): A question-and-answer social network, now defunct.
+- Fotki (×1): **to the Inbox** as Fotki (race): A photo-sharing community with social networking features.
+- Foursquare City Guide (×1): not an answer: A recommendations app from Foursquare rather than a separate social network.
+- Foursquare Swarm (×1): **to the Inbox** as Foursquare Swarm (race): A social check-in app where users follow friends and see their activity.
+- Free software (×1): not an answer: A software movement or licensing concept, not a social network.
+- Friend of a friend (×1): not an answer: A social-network concept, not a named service.
+- Friending and following (×1): not an answer: A feature description, not a named social network.
+- Friendship paradox (×1): not an answer: A statistical observation about degree distributions, not a social network.
+- Friendship recession (×1): not an answer: A sociological trend, not a social networking service.
+- Frype.com (×1): not an answer: Not a recognised social network; too unsure to accept.
+- Frühstückstreff (×1): not an answer: Not a recognised social network; too unsure to accept.
+- FullCircle (×1): not an answer: Not a recognised social network; too ambiguous to accept.
+- Fyuse (×1): not an answer: A 3D photo app, not primarily a social networking service.
+- GEnie (×1): not an answer: A 1980s online service with bulletin boards, better classed as an online service than a social network.
+- GNU social (×1): **to the Inbox** as GNU social (race): A real federated social networking platform, successor to StatusNet.
+- Galicia (×1): not an answer: A region, not a social network.
+- GameFAQs (×1): not an answer: A video game FAQ and forum site, not a social network.
+- GameTZ.com (×1): not an answer: Not recognised with enough confidence to accept.
+- GamerDNA (×1): **to the Inbox** as GamerDNA (heisenbug): A gaming-focused social network that existed in the late 2000s.
+- Gapo (×1): **to the Inbox** as Gapo (heisenbug): A Vietnamese social networking service.
+- Gapyear.com (×1): not an answer: A gap-year travel community, not a social network.
+- Gas (×1): **to the Inbox** as Gas (heisenbug): A teen social app for anonymous compliments that operated as a social network.
+- Gay (×1): not an answer: A word, not a named social network.
+- Gays.com (×1): not an answer: Not recognised with enough confidence to accept.
+- Gaysir (×1): **to the Inbox** as Gaysir (heisenbug): A gay social networking and dating site.
+- Gazzag (×1): not an answer: Not recognised with enough confidence to accept.
+- Geni.com (×1): **to the Inbox** as Geni (race): A genealogy-focused social network and family tree site.
+- Gentlemint (×1): not an answer: Not recognised with enough confidence to accept.
+- Geosocial networking (×1): not an answer: A general category, not a named service.
+- Germany (×1): not an answer: A country, not a social network.
+- GetGlue (×1): **to the Inbox** as GetGlue (race): A social check-in network for TV, film and music that is now defunct.
+- Giant Global Graph (×1): not an answer: A phrase for a concept of linked data, not a social network.
+- GitHub (×1): not an answer: A code-hosting and developer platform, not usually classed as a social network.
+- Glee.com (×1): not an answer: Not confidently identifiable as a social networking service.
+- GoPets (×1): not an answer: A virtual pet website with social features, not a social network.
+- Gogoyoko (×1): **to the Inbox** as Gogoyoko (race): A music-focused social network launched in Spain in 2008.
+- Goodwizz (×1): not an answer: Not confidently identifiable as a social networking service.
+- Google (×1): not an answer: A company name; its social network was Google+, not Google itself.
+- Google Buzz [ 3 ] (×1): the model's name 'Google Buzz' is already in the bank: Google's 2010 social networking and microblogging service, shut down in 2011.
+- Google Currents (×1): not an answer: A news and magazine reader app, not a social network.
+- GovLoop (×1): **to the Inbox** as GovLoop (race): A social networking community for government employees.
+- GrabCAD (×1): not an answer: A CAD collaboration and file-sharing platform, not a social network.
+- Green (×1): not an answer: Too vague to name a specific social networking service.
+- Green movement (×1): not an answer: A political or social movement, not a social networking service.
+- Grindr (×1): **to the Inbox** as Grindr (leak): A location-based social networking app, primarily for gay and bisexual men.
+- Groups (×1): not an answer: A generic word and a feature name, not a specific social network.
+- HCL Connections (×1): **to the Inbox** as HCL Connections (heisenbug): An enterprise social networking platform for business collaboration.
+- HER (×1): not an answer: Primarily a dating app, so unclear whether it counts as a social network.
+- HR.com (×1): not an answer: An HR community and forum site, which falls under forum software.
+- Hallol (×1): not an answer: Not confidently identifiable as a social networking service.
+- Hashtag (×1): not an answer: A metadata convention used on social networks, not a service itself.
+- Heello (×1): **to the Inbox** as Heello (heisenbug): A social networking service that operated around 2009 to 2014.
+- HeiaHeia (×1): **to the Inbox** as HeiaHeia (heisenbug): A Finnish social network for sports and health enthusiasts.
+- Highlight (×1): **to the Inbox** as Highlight (race): A proximity-based social discovery app that connected nearby people.
+- Hive (×1): the model's name 'Hive Social' is already in the bank: A social networking app launched around 2019 as a Twitter-like platform.
+- Homestays (×1): not an answer: A travel accommodation concept, not a social network.
+- Horizon Worlds (×1): **to the Inbox** as Horizon Worlds (leak): Meta's social virtual reality platform, where users meet and interact.
+- Hospex (×1): not an answer: No known social network by this name.
+- Hospitality Club (×1): not an answer: A hospitality-exchange community, not clearly a social networking service, so unsure.
+- Hotlist (×1): not an answer: No confident match to a social network by this name.
+- Houseparty (×1): **to the Inbox** as Houseparty (leak): Epic Games' social video app with friend networks (2016-2021), defunct.
+- Hub Culture (×1): not an answer: No confident match to a social network by this name.
+- Hubski (×1): **to the Inbox** as Hubski (heisenbug): Link-sharing social news community with a follow system, running since 2014.
+- Huddles (×1): not an answer: A collaboration/messaging tool, not a social network.
+- Human resources (×1): not an answer: A business function, not a social network.
+- Hungarian (×1): not an answer: A language or nationality, not a social network.
+- Hungary (×1): not an answer: A country, not a social network.
+- I Had Cancer (×1): **to the Inbox** as I Had Cancer (heisenbug): Social network for cancer patients and survivors, operating in the 2010s.
+- IA (×1): not an answer: An abbreviation with no social network match.
+- ICQ (×1): not an answer: Primarily an instant messaging service, which is excluded.
+- IGTV (×1): not an answer: A video feature within Instagram, not a standalone social network.
+- IMVU (×1): **to the Inbox** as IMVU (race): 3D avatar social network and chat community, operating since 2004.
+- IMedix (×1): not an answer: No confident match to a social network by this name.
+- IRC-Galleria (×1): not an answer: An image gallery site for IRC users, not a social network.
+- IdeaPlane (×1): not an answer: No confident match to a social network by this name.
+- Idka (×1): not an answer: No confident match to a social network by this name.
+- Imageboard (×1): not an answer: A generic type of forum software, not a named instance.
+- Imgur (×1): **to the Inbox** as Imgur (leak): Image-sharing community with social features, commonly classed as social media.
+- Implications (×1): not an answer: A word, not a social network.
+- Indaba Music (×1): **to the Inbox** as Indaba Music (heisenbug): Online social network for musicians and music collaboration, active around 2008-2013.
+- India (×1): not an answer: A country, not a social network.
+- Influencer marketing (×1): not an answer: A marketing practice, not a social network.
+- Influenster (×1): **to the Inbox** as Influenster (race): Influenster is a real social community for product reviews and influencers, a defunct or current social network.
+- Information overload (×1): not an answer: A concept, not a social network.
+- Inspire (×1): not an answer: Too ambiguous to identify as a named social network.
+- Instant messaging (×1): not an answer: A category of messaging software, not a named social network.
+- InterNations (×1): **to the Inbox** as InterNations (race): InterNations is a real social networking site for expatriates.
+- Internet addiction (×1): not an answer: A behavioural condition, not a social network.
+- Internet forums (×1): not an answer: Forum software is explicitly excluded, and this is a category.
+- Internet portal (×1): not an answer: A category of website, not a named social network.
+- Interpersonal bridge (×1): not an answer: A social-science term, not a named social network.
+- Invite-only (×1): not an answer: An access policy, not a social network.
+- Issues (×1): not an answer: A generic word for issue tracking, not a social network.
+- Itsmy (×1): not an answer: Unsure whether this is a real named social network.
+- Ivoox (×1): not an answer: A podcast and audio platform rather than a social network.
+- JSTOR (×1): not an answer: An academic journal archive, not a social network.
+- Jack'd (×1): **to the Inbox** as Jack'd (heisenbug): Jack'd is a real social networking and dating app aimed at gay men.
+- Jamaica (×1): not an answer: A country, not a social network.
+- JamiiForums (×1): not an answer: It is a forum, and forum software is excluded.
+- Jammer Direct (×1): not an answer: Unknown and not identifiable as a social network.
+- Japan (×1): not an answer: A country, not a social network.
+- Jappy (×1): **to the Inbox** as Jappy (heisenbug): Jappy was a real German social networking site, now defunct.
+- Josh (×1): **to the Inbox** as Josh (race): Josh is a real short-video social app popular in India.
+- JuiceCaster (×1): not an answer: Unknown and not identifiable as a social network.
+- Juvenation (×1): not an answer: An anti-aging supplement company, not a social network.
+- Kactoos (×1): not an answer: Unsure whether this is a real named social network.
+- KakaoStory (×1): **to the Inbox** as KakaoStory (race): KakaoStory is a real social network run by Kakao in South Korea.
+- Kaltura (×1): not an answer: It is a video platform, not a social network.
+- Kaveris (×1): not an answer: I can't identify it as a social network.
+- Kibop (×1): not an answer: I'm unsure it was a social network.
+- Kik (×1): not an answer: It is a messaging-only app, which is out of scope.
+- Kiwibox (×1): **to the Inbox** as Kiwibox (race): Kiwibox was a teen social networking site.
+- KizlarSoruyor (×1): not an answer: I'm unsure it was a social network.
+- Known (×1): not an answer: It is mainly a blogging and publishing platform, not clearly a social network.
+- Kobo (×1): not an answer: It is an e-reader and bookstore company.
+- Koofers (×1): **to the Inbox** as Koofers (race): Koofers was a social network for college students.
+- Kroogi (×1): **to the Inbox** as Kroogi (race): Kroogi was an early social networking site.
+- Kumu (×1): not an answer: It is primarily a live video platform, not a social network.
+- LAGbook (×1): not an answer: I can't identify it as a social network.
+- LGBTQ (×1): not an answer: It is an acronym for identities, not a social network.
+- LINE (×1): not an answer: It is primarily a messaging app, which is out of scope.
+- Lafango (×1): not an answer: I can't confirm it as a social network.
+- LaiBhaari (×1): not an answer: I can't identify it as a social network.
+- LambdaMOO (×1): not an answer: It is a text-based virtual world, not a social network.
+- Laneros (×1): not an answer: I can't identify it as a social network.
+- Lateral communication (×1): not an answer: It is an organizational term, not a social network.
+- Latin America (×1): not an answer: It is a region, not a social network.
+- Latvia (×1): not an answer: It is a country, not a social network.
+- Lemmy (×1): **to the Inbox** as Lemmy (race): Lemmy is a federated social news platform in the fediverse.
+- Lemon8 (×1): **to the Inbox** as Lemon8 (leak): Lemon8 is a lifestyle social media app from ByteDance.
+- Libon (×1): not an answer: It is a calling and messaging app, which is out of scope.
+- LibraryThing (×1): not an answer: It is a book cataloguing service, not primarily a social network.
+- Lifecasting (×1): not an answer: A practice of livestreaming one's life, not a social networking service.
+- Lifeknot (×1): **to the Inbox** as Lifeknot (heisenbug): Lifeknot was a real, now-defunct social networking site from the mid-2000s.
+- Like button (×1): not an answer: A UI feature, not a social network.
+- Likee (×1): **to the Inbox** as Likee (race): Likee is a short-video social platform, formerly known as Like.
+- LinguaLeo (×1): not an answer: A language-learning platform, not primarily a social network.
+- LinkExpats (×1): **to the Inbox** as LinkExpats (heisenbug): LinkExpats was a real social networking site for expatriates.
+- Listography (×1): **to the Inbox** as Listography (heisenbug): Listography was a real social website where users shared lists, with social networking features.
+- Lists portal (×1): not an answer: A generic term, not a named social network.
+- Lithuania (×1): not an answer: A country, not a social network.
+- Livemocha (×1): not an answer: Primarily a language-learning community, not a general social network.
+- Loops (×1): not an answer: Not a recognised named social network.
+- Lovetropolis (×1): not an answer: A social game, not a social network.
+- Lunchclub (×1): not an answer: A professional networking and matchmaking service, not a social network.
+- Lysn (×1): not an answer: Not a recognised named social network.
+- MEETin (×1): not an answer: Not a recognised named social network.
+- MOG (×1): not an answer: A music streaming service, not a social network.
+- MOO (×1): not an answer: A text-based multi-user environment, not a social network.
+- MX TakaTak (×1): **to the Inbox** as MX TakaTak (race): MX TakaTak is a short-video social platform popular in India.
+- Makeoutclub (×1): **to the Inbox** as MakeOutClub (race): MakeOutClub was a real social networking site for flirting and dating.
+- Makeoutclub.com (×1): the model's name 'MakeOutClub' is **in the Inbox only: still rejected in play**: MakeOutClub was a real social networking site, here given with its domain.
+- Marco Polo (×1): not an answer: A video messaging app, and messaging-only apps are excluded.
+- Me2day (×1): **to the Inbox** as Me2day (heisenbug): Me2day was a real, now-defunct Korean microblogging social network.
+- MeWe (×1): **to the Inbox** as MeWe (leak): MeWe is a real social network that is still operating.
+- MeatballWiki (×1): not an answer: A wiki, not a social network.
+- Meebo (×1): not an answer: A messaging aggregator, and messaging-only apps are excluded.
+- Meerkat (×1): **to the Inbox** as Meerkat (race): Meerkat was a live-streaming social network from 2015 to 2016, now defunct.
+- Meetro (×1): not an answer: Not confidently identified as a named social network.
+- Meettheboss (×1): not an answer: Not confidently identified as a named social network.
+- Meetup (×1): **to the Inbox** as Meetup (leak): Meetup is a current social platform for organising in-person groups and events.
+- Meez (×1): **to the Inbox** as Meez (race): Meez was an avatar-based social network from the 2000s.
+- MeinVZ (×1): **to the Inbox** as MeinVZ (race): MeinVZ was a German social network in the VZ family, now defunct.
+- MemeStreams (×1): not an answer: Not confidently identified as a named social network.
+- Meta α (×1): not an answer: Not a recognised social network.
+- MetroMates (×1): not an answer: Not confidently identified as a named social network.
+- MiGente.com (×1): the model's name 'MiGente' is already in the bank: MiGente was a Latino-focused social network launched in 2007.
+- Miaopai (×1): **to the Inbox** as Miaopai (heisenbug): Miaopai is a Chinese short-video social platform run by Weibo.
+- Micro.blog (×1): **to the Inbox** as Micro.blog (heisenbug): Micro.blog is a current microblogging social network.
+- Microblogging (×1): not an answer: A generic term, not a named instance.
+- Micropub (×1): not an answer: A W3C publishing protocol, not a social network.
+- Microsoft FUSE Labs (×1): not an answer: A Microsoft research lab, not a social network.
+- Miiverse (×1): **to the Inbox** as Miiverse (race): Miiverse was Nintendo's social network for Wii U and 3DS, now defunct.
+- MillatFacebook (×1): **to the Inbox** as Millat Facebook (heisenbug): Millat Facebook was a Pakistani social network aimed at Muslim users.
+- Millonaire Cupid (×1): not an answer: Not confidently identified as a named social network.
+- Minds (×1): **to the Inbox** as Minds (race): Minds is an open-source social network.
+- Mingle (×1): not an answer: Too ambiguous to confirm as a named social network.
+- Mivasocial (×1): not an answer: Not confidently identified as a named social network.
+- MixBit (×1): **to the Inbox** as MixBit (heisenbug): MixBit was a collaborative short-video social app, now defunct.
+- MoSoSo (×1): not an answer: Not confidently identified as a named social network.
+- Mobile (×1): not an answer: Not a named instance of a social network.
+- Mobile social network (×1): not an answer: A generic category, not a named instance.
+- Mobilizon (×1): not an answer: A federated event-organising platform rather than a social networking service.
+- MocoSpace (×1): **to the Inbox** as MocoSpace (leak): A mobile-focused social network popular in the late 2000s, now defunct.
+- Models and processes (×1): not an answer: Not the name of any social network.
+- Moments (×1): not an answer: WeChat's photo-sharing feature, not a standalone social network.
+- Mongolia (×1): not an answer: A country, not a social network.
+- Monogatary.com (×1): not an answer: Unsure whether it qualifies as a social network rather than a writing community.
+- Moodle (×1): not an answer: A learning management system, not a social network.
+- MouthShut.com (×1): not an answer: A consumer review site, not primarily a social network.
+- Mouthshut (×1): not an answer: A consumer review site, not primarily a social network.
+- Mubi (×1): not an answer: A film streaming service, not a social network.
+- Mulu (×1): not an answer: Unable to identify a social network by this name.
+- Muxlim (×1): **to the Inbox** as Muxlim (heisenbug): A social network aimed at Muslim users, launched around 2012.
+- My Opera (×1): **to the Inbox** as My Opera (leak): Opera's community site with profiles, blogs and friend connections, now largely defunct.
+- My World@Mail.Ru (×1): **to the Inbox** as My World@Mail.Ru (race): Mail.Ru's Russian social network, launched in 2006.
+- MyAnimeList (×1): not an answer: Primarily an anime and manga list database rather than a social network.
+- MyChurch (×1): **to the Inbox** as MyChurch (heisenbug): A church-focused social networking site from the late 2000s.
+- MyHeritage (×1): not an answer: A genealogy service, not primarily a social network.
+- MyLOL (×1): not an answer: Unable to identify a social network by this name.
+- MyLife (×1): **to the Inbox** as MyLife (leak): A social networking site, formerly Reunion.com, that is still operating.
+- MyMFB (×1): not an answer: Unable to identify a social network by this name.
+- MySociety (×1): not an answer: A civic technology charity, not a social network.
+- MyVetwork (×1): **to the Inbox** as MyVetwork (heisenbug): A social network for military veterans launched around 2008.
+- NGO Post (×1): not an answer: Unable to identify a social network by this name.
+- NK.pl (×1): **to the Inbox** as NK.pl (race): Nasza-Klasa, Poland's major social network, now defunct.
+- Name (×1): not an answer: Not the name of any social network.
+- Narrowcasting (×1): not an answer: A broadcasting and advertising term, not a social networking service.
+- Natter (×1): not an answer: Not confidently identifiable as a named social networking service, so treated as not a member.
+- Natter Social Network (×1): not an answer: Not confidently identifiable as a named social networking service, so treated as not a member.
+- Nearby (×1): not an answer: A generic word and a device-proximity feature, not a named social network.
+- Nepal (×1): not an answer: A country.
+- Netherlands (×1): not an answer: A country.
+- Netropolitan Club (×1): not an answer: Not confidently identifiable as a named social networking service, so treated as not a member.
+- Networks (×1): not an answer: A generic term, not a named service.
+- Newgrounds (×1): not an answer: An art, game and animation community portal rather than a social networking service.
+- News aggregator (×1): not an answer: A generic category of software, not a social network.
+- Nexopia (×1): **to the Inbox** as Nexopia (race): A Canadian social networking site popular in the late 2000s, now defunct.
+- Ning (×1): **to the Inbox** as Ning (leak): A platform for building social networks, and a social networking service in its own right, now largely defunct.
+- Nintendo 3DS (×1): not an answer: A handheld games console.
+- Nintendo Network (×1): not an answer: An online gaming service for consoles, not a social network.
+- Nostr (×1): **to the Inbox** as Nostr (race): A decentralized social networking protocol with many client services.
+- Numbuster (×1): not an answer: A caller identification and spam-blocking app.
+- OStatus (×1): not an answer: A federation protocol rather than a social networking service.
+- OUTeverywhere (×1): not an answer: Not confidently identifiable as a named social networking service, so treated as not a member.
+- Odysee (×1): not an answer: A video sharing platform rather than a social network.
+- OkCupid (×1): **to the Inbox** as OkCupid (race): An online dating service with social networking features, widely classed as a social network.
+- Omegle (×1): not an answer: An anonymous chat service, effectively messaging-only, so out of scope.
+- Once (×1): not an answer: A dating app, not a social network.
+- OneClimate (×1): not an answer: A climate initiative, not a social network.
+- OneWorldTV (×1): not an answer: A television and film platform, not a social network.
+- Online dating (×1): not an answer: A generic category, not a named service.
+- Online identity (×1): not an answer: A generic concept, not a named social network.
+- Online petitions (×1): not an answer: A generic concept, not a named social network.
+- OpenAutonomy (×1): not an answer: Not a recognised social network.
+- OpenDesktop.org (×1): not an answer: A desktop theme and icon sharing site, not primarily a social network.
+- OpenFeint (×1): **to the Inbox** as OpenFeint (race): A defunct mobile gaming social network from the late 2000s and early 2010s.
+- OpenID (×1): not an answer: An identity protocol, not a social network.
+- OpenSocial (×1): not an answer: A specification for social app APIs, not a social network.
+- Opera Link (×1): not an answer: A browser bookmark and settings sync service, not a social network.
+- Overchoice (×1): not an answer: Not a recognised social network.
+- Overwolf (×1): not an answer: A gaming overlay and app platform, not a social network.
+- PEERtrainer (×1): not an answer: Not a recognised social network.
+- Palco Principal (×1): not an answer: Not confidently identified as a social network.
+- Par Perfeito (×1): not an answer: A dating site, not clearly a social network.
+- PartnerUp (×1): not an answer: Not a recognised social network.
+- Partyflock (×1): **to the Inbox** as Partyflock (heisenbug): A Dutch social network for party-goers, now largely inactive.
+- Passportstamp (×1): not an answer: Not a recognised social network.
+- PatientsLikeMe (×1): **to the Inbox** as PatientsLikeMe (race): A health-focused social network where patients share experiences.
+- Peeple (×1): not an answer: A people-review app, not a social network.
+- Peer pressure (×1): not an answer: A social phenomenon, not a named service.
+- PeerTube (×1): not an answer: A federated video hosting software, not a social network.
+- Periscope (×1): **to the Inbox** as Periscope (leak): A defunct live-streaming app with social follow and comment features, closed in 2021.
+- Persona (×1): not an answer: An identity verification product, not a social network.
+- Personal (×1): not an answer: A generic word, not a named social network.
+- Phenomena (×1): not an answer: A generic word, not a named social network.
+- Photo-sharing app (×1): not an answer: A generic category, not a named social network.
+- Pillowfort (×1): **to the Inbox** as Pillowfort (race): Pillowfort is a real, named social network for creative communities, launched in 2018.
+- Pincong (×1): **to the Inbox** as Pincong (heisenbug): Pincong is a real Chinese social networking platform, though it is obscure outside China.
+- Pingsta (×1): not an answer: I cannot identify a social network by this name.
+- Pixelfed (×1): **to the Inbox** as Pixelfed (race): Pixelfed is a real, federated photo-sharing social network in the fediverse.
+- Pixnet (×1): **to the Inbox** as PIXNET (heisenbug): PIXNET is a real Taiwanese blogging and social networking platform.
+- Planet Cancer (×1): not an answer: I cannot identify a social network by this name.
+- PlanetAll (×1): **to the Inbox** as PlanetAll (heisenbug): PlanetAll was a real early-2000s social networking and contact-management service.
+- Play.fm (×1): not an answer: I cannot confidently identify it as a social network.
+- Playahead (×1): not an answer: I cannot identify a social network by this name.
+- Playboy U (×1): not an answer: I cannot confidently identify it as a social network.
+- Player.me (×1): not an answer: I cannot confidently identify it as a social network.
+- Playfire (×1): **to the Inbox** as Playfire (heisenbug): Playfire was a real gaming-focused social network and video platform from around 2008 to 2014.
+- Playlist.com (×1): not an answer: It was a music service, not a social network.
+- Pleroma (×1): **to the Inbox** as Pleroma (heisenbug): Pleroma is a real federated microblogging server, parallel to Mastodon, that runs social networks.
+- Poland (×1): not an answer: Poland is a country, not a social network.
+- Polling (×1): not an answer: Polling is a generic term, not a social network.
+- Poparazzi (×1): **to the Inbox** as Poparazzi (heisenbug): Poparazzi was a real celebrity-focused social networking site from the late 2000s.
+- Portfolium (×1): **to the Inbox** as Portfolium (heisenbug): Portfolium is a real social network for students and creative professionals to share portfolios.
+- Portugal (×1): not an answer: Portugal is a country, not a social network.
+- Portuguese (×1): not an answer: Portuguese is a language, not a social network.
+- Postcrossing (×1): not an answer: It is a postcard-exchange project, not a social network.
+- Posterous (×1): **to the Inbox** as Posterous (race): Posterous was a real social blogging platform that shut down in 2013.
+- Poupéegirl (×1): not an answer: I cannot identify a social network by this name.
+- Pray.com (×1): not an answer: It is a prayer and meditation app, not a social network.
+- Present.ly (×1): not an answer: I cannot confidently identify it as a social network.
+- Privacy concerns (×1): not an answer: A privacy topic, not a social network.
+- Professional (×1): not an answer: A generic word, not a named service.
+- Promo.com (×1): not an answer: Not a recognised social network I can cite.
+- Protocols (×1): not an answer: A category of technical standards, not a service.
+- Qapacity (×1): not an answer: Unsure it is a real social networking service.
+- QuarantineChat (×1): not an answer: A messaging-only app, which is excluded.
+- Quechup (×1): **to the Inbox** as Quechup (leak): A UK social networking site from around 2010, notable for its contact-harvesting scandal.
+- Quora (×1): **to the Inbox** as Quora (npe): A question-and-answer social network that is widely known, though still active.
+- RSS (×1): not an answer: A web feed format, not a social network.
+- Raptr (×1): **to the Inbox** as Raptr (race): A gaming social network that shut down around 2015.
+- RateItAll (×1): **to the Inbox** as RateItAll (race): A social rating site where users reviewed people and things.
+- Ravelry (×1): **to the Inbox** as Ravelry (race): A social network for knitters and crocheters, still running.
+- Readgeek (×1): **to the Inbox** as Readgeek (heisenbug): A book-focused social cataloguing network that is now defunct.
+- RealCall (×1): not an answer: A calling app, not a social network.
+- Reblogging (×1): not an answer: A feature of blogging platforms, not a named service.
+- Rec Room (×1): not an answer: A social VR game platform, closer to a game than a social network.
+- Recipes (×1): not an answer: A generic word, not a named service.
+- Red Hat (×1): not an answer: A software company, not a social network.
+- RedNote (×1): **to the Inbox** as RedNote (race): The international name of Xiaohongshu, a social lifestyle platform.
+- Reddit (×1): **to the Inbox** as Reddit (off-by-one): A widely known social news and discussion network.
+- Registered (×1): not an answer: A generic word, not a named service.
+- Related topics (×1): not an answer: A generic phrase, not a named service.
+- Rentboy.com (×1): not an answer: An escort listing site, not a social network.
+- Reputation system (×1): not an answer: A generic concept, not a named service.
+- Researchers (×1): not an answer: A generic word, not a named service.
+- Reunion.com (×1): **to the Inbox** as Reunion.com (race): Defunct 2000s social networking site for reconnecting with schoolmates and old acquaintances.
+- Right-wing politics (×1): not an answer: A political ideology, not a social network.
+- Romania (×1): not an answer: A country, not a social network.
+- RoundMe (×1): not an answer: Unsure whether this is a social network; not confidently identified.
+- Running (×1): not an answer: An activity, not a social network.
+- Rupture (×1): not an answer: Not a recognised social network.
+- Sarahah (×1): not an answer: An anonymous messaging and feedback app, which falls under the messaging-only exclusion.
+- Schoology (×1): not an answer: A learning management system, not a social network.
+- ScienceStage (×1): **to the Inbox** as ScienceStage (heisenbug): A social network for scientists that shared research videos and presentations.
+- Scispace (×1): not an answer: A research literature search and writing platform, not a social network.
+- Scottish (×1): not an answer: An adjective, not a social network.
+- ScuttlePad (×1): not an answer: Not confidently identified as a social network.
+- Second Life (×1): not an answer: A 3D virtual world rather than a social networking service.
+- Seeking.com (×1): not an answer: A dating site, not a social network.
+- Semantic social network (×1): not an answer: A generic concept, not a named instance.
+- Services (×1): not an answer: Too generic to be a named social network.
+- Sexual (×1): not an answer: An adjective, not a social network.
+- Shaadi.com (×1): not an answer: A matrimonial site, not a social network.
+- Sharesome (×1): not an answer: Not confidently identified as a social network.
+- Sharing economy (×1): not an answer: An economic concept, not a social network.
+- Shelfari (×1): **to the Inbox** as Shelfari (race): Defunct social network for book lovers, later acquired and closed by Amazon.
+- Simply Local (×1): not an answer: Not confidently identified as a social network.
+- Skoob (×1): **to the Inbox** as Skoob (heisenbug): Brazilian social network for readers to catalogue and discuss books.
+- Skype (×1): not an answer: A voice and video calling and messaging service, which falls under the messaging-only exclusion.
+- Skype Qik (×1): not an answer: A mobile video-sharing service, not a social network.
+- Skyscrapercity (×1): not an answer: SkyscraperCity is a forum, and forums are excluded.
+- Small-world experiment (×1): not an answer: It is a sociology experiment, not a social networking service.
+- Small-world network (×1): not an answer: It is a graph-theory concept, not a named service.
+- Snip.it (×1): not an answer: Unsure whether it was a social networking service.
+- Snow (×1): not an answer: Too generic to identify a specific social networking service.
+- So.cl (×1): not an answer: Unsure whether it was a social networking service.
+- Social Life (×1): not an answer: Too generic to identify a specific social networking service.
+- Social Reader (×1): not an answer: It is a Facebook app category, not a standalone social network.
+- Social bot (×1): not an answer: It is an automated account type, not a service.
+- Social capital (×1): not an answer: It is a sociological concept.
+- Social commerce (×1): not an answer: It is a business model, not a service.
+- Social data revolution (×1): not an answer: It is a general trend, not a service.
+- Social exchange theory (×1): not an answer: It is a sociological theory.
+- Social graph (×1): not an answer: It is a data structure concept, not a service.
+- Social identity theory (×1): not an answer: It is a psychological theory.
+- Social invisibility (×1): not an answer: It is a sociological concept, not a service.
+- Social learning network (×1): not an answer: It is a generic category, not a named service.
+- Social media addiction (×1): not an answer: It is a behavioural phenomenon.
+- Social media analytics (×1): not an answer: It is a field of practice, not a service.
+- Social media mining (×1): not an answer: It is a field of practice, not a service.
+- Social network (×1): not an answer: It is a generic category, not a named instance.
+- Social network analysis (×1): not an answer: It is a research method.
+- Social network game (×1): not an answer: It is a game genre, not a service.
+- Social networks (×1): not an answer: It is a generic plural category, not a named instance.
+- Social news (×1): not an answer: It is a generic category, not a named service.
+- Social profiling (×1): not an answer: A data-analysis practice, not a social networking service.
+- Social search (×1): not an answer: A search technique, not a named social network.
+- Social sorting (×1): not an answer: A sociological concept, not a named social network.
+- Social television (×1): not an answer: A broadcasting concept, not a named social network.
+- Social web (×1): not an answer: A general term for web-based social interaction, not a named service.
+- Social-network game (×1): not an answer: A genre of game, not a social networking service.
+- SocialGO (×1): not an answer: A white-label platform for building social sites, not itself a social network, and I am unsure.
+- SocialVibe (×1): not an answer: A social advertising and rewards company, not a social network.
+- Sociogram (×1): not an answer: A diagram for mapping social relations, not a network service.
+- Something Awful (×1): not an answer: A humour website with forums, not a social networking service.
+- Soroush+ (×1): not an answer: A messaging app, and messaging-only apps are out.
+- Soup.io (×1): **to the Inbox** as Soup.io (race): A social blogging and microblogging network listed among social networking services.
+- South America (×1): not an answer: A continent, not a social network.
+- South Korea (×1): not an answer: A country, not a social network.
+- Southeast Asia (×1): not an answer: A geographic region, not a social network.
+- Southeast Asian (×1): not an answer: An adjective, not a social network.
+- Spain (×1): not an answer: A country, not a social network.
+- Spanish (×1): not an answer: A language or adjective, not a social network.
+- Spire (×1): not an answer: No well-known social network by this name that I can confirm, so unsure.
+- Spot.IM (×1): not an answer: A comment-hosting platform for publishers, not a social network.
+- Spotify Live (×1): not an answer: A live-streaming feature of a music service, not a social network.
+- Spring.me (×1): not an answer: I cannot confirm it as a named social network, so unsure.
+- Stack Overflow (×1): not an answer: A Q&A site for programmers, not a social networking service.
+- Stage 32 (×1): **to the Inbox** as Stage 32 (race): A social network for performing arts professionals, listed among social networking services.
+- Steam (×1): not an answer: A game distribution platform, not primarily a social network.
+- Steemit (×1): **to the Inbox** as Steemit (leak): Steemit is a blockchain-based social media platform that rewards posting and voting, so it is a real social network.
+- Stickam (×1): **to the Inbox** as Stickam (race): Stickam was a defunct live-streaming video social network with profiles and friend lists.
+- StockPickr (×1): not an answer: It was a stock-picking investment community, and I am not sure it counts as a social network.
+- Story (×1): not an answer: The word alone does not name a specific social networking service.
+- Streetlife (×1): **to the Inbox** as Streetlife (race): Streetlife was a UK hyperlocal community social network for neighbourhoods.
+- Structural cohesion (×1): not an answer: It is a social network analysis concept, not a named service.
+- Structural endogamy (×1): not an answer: It is a genetics and anthropology term, not a social network.
+- Students Circle Network (×1): **to the Inbox** as Students Circle Network (heisenbug): Students Circle Network was a social network for students, now defunct.
+- StumbleUpon (×1): **to the Inbox** as StumbleUpon (leak): StumbleUpon was a web discovery service with social friend and recommendation features, now defunct.
+- Supernova.com (×1): not an answer: I cannot confirm it as a real social networking service.
+- Surfbook (×1): not an answer: I cannot confirm it as a real social networking service.
+- Sweden (×1): not an answer: It is a country, not a social network.
+- TOTSE (×1): not an answer: It was a discussion board, and forum software is out of scope.
+- TV Time (×1): not an answer: It is a TV-tracking app with social features, not primarily a social network.
+- TV Tropes (×1): not an answer: It is a wiki, not a social network.
+- Taimi (×1): **to the Inbox** as Taimi (race): Taimi is a real LGBTQ+ social networking and dating platform.
+- Taiwan (×1): not an answer: It is a country, not a social network.
+- TakingITGlobal (×1): **to the Inbox** as TakingITGlobal (race): TakingITGlobal is a real online social network for young people focused on global issues.
+- Tal Canal (×1): not an answer: I cannot identify it as a real social networking service.
+- TalentTrove (×1): not an answer: I cannot confirm it as a real social networking service.
+- Talenthouse (×1): **to the Inbox** as Talenthouse (race): Talenthouse was a creative community social network where artists collaborated and showcased work.
+- Talkbits (×1): not an answer: I cannot confirm it as a real social networking service.
+- Talkbiznow (×1): not an answer: I am not sure it is a real social networking service.
+- Taltopia (×1): not an answer: I cannot confirm it as a real social networking service.
+- Tango Live (×1): not an answer: It is primarily a video calling and livestreaming app, not a social network.
+- Tanzania (×1): not an answer: A country, not a social network.
+- Tastebuds.fm (×1): **to the Inbox** as Tastebuds.fm (heisenbug): A music-taste social network from the 2000s.
+- Tawkers (×1): not an answer: Not confidently identified as a social network.
+- Tea (×1): **to the Inbox** as Tea (race): A women-focused social app for sharing and reviewing men, launched 2023.
+- Tea Party Community (×1): not an answer: Not identified as a social network; sounds like a political group or forum.
+- TeaOnHer (×1): **to the Inbox** as TeaOnHer (heisenbug): A companion app to Tea, launched 2025, with social review features.
+- TeachStreet (×1): not an answer: An tutoring marketplace, not a social network.
+- Tellonym (×1): **to the Inbox** as Tellonym (race): An anonymous social Q&A app with profiles and feeds, though largely messaging-based.
+- TermWiki (×1): not an answer: A wiki for terminology, not a social network.
+- Textboard (×1): not an answer: Imageboard or forum software, which is out of scope.
+- Thailand (×1): not an answer: A country, not a social network.
+- The Sphere (×1): not an answer: Not identified as a social network.
+- Third Voice (×1): not an answer: A 1990s web annotation tool, not a social network.
+- Thirst trap (×1): not an answer: Slang, not a named social network.
+- Tools (×1): not an answer: Not a named social network.
+- Total Recut (×1): not an answer: Not identified as a social network.
+- Tout (×1): not an answer: Not confidently identified as a social network.
+- TradingView (×1): not an answer: A charting platform with social features, not primarily a social network.
+- TravBuddy.com (×1): **to the Inbox** as TravBuddy (heisenbug): A travel-focused social networking site from the 2000s.
+- Travellerspoint (×1): **to the Inbox** as Travellerspoint (race): A travel community and blogging social network.
+- Tribe (×1): **to the Inbox** as Tribe.net (race): A 2004-era social networking and dating site.
+- Triller Inc (×1): the model's name 'Triller' is already in the bank: A short-video social network, operated by Triller Inc.
+- Triposo (×1): not an answer: A travel guide app, not a social network.
+- Trombi.com (×1): **to the Inbox** as Trombi (heisenbug): A French social network for school and work contacts.
+- TrueX (×1): not an answer: Not identified as a social network.
+- Truecaller (×1): not an answer: It is a caller-ID and spam-blocking app, not a social networking service.
+- Trump (×1): not an answer: A person's surname, not a social network.
+- Trust Café (×1): not an answer: No known social networking service by this name.
+- Tsu (×1): **to the Inbox** as Tsu (race): Tsu was a social network launched in 2017 that shared ad revenue with users.
+- Tsuita (×1): not an answer: No known social networking service by this name.
+- Turkey (×1): not an answer: A country.
+- Twister (×1): not an answer: Known as a party game, not a social network.
+- Twoo.com (×1): **to the Inbox** as Twoo (race): Twoo was a social and dating website, launched in 2010.
+- Tylted (×1): not an answer: No known social networking service by this name.
+- Types (×1): not an answer: A generic word, not a social network.
+- Universe (×1): not an answer: Not a social network; the name refers to the cosmos or to an unrelated event platform.
+- UpScrolled (×1): not an answer: Unable to verify it as a social network.
+- Use in investigations (×1): not an answer: A phrase, not a social network.
+- Use in politics (×1): not an answer: A phrase, not a social network.
+- User interface (×1): not an answer: A computing concept, not a social network.
+- User profile (×1): not an answer: A computing concept, not a social network.
+- User sex differences (×1): not an answer: A phrase, not a social network.
+- V2V (×1): not an answer: Vehicle-to-vehicle communication, not a social network.
+- Value (×1): not an answer: A generic word, not a social network.
+- Ven (×1): not an answer: Unable to verify it as a social network.
+- Viddy (×1): **to the Inbox** as Viddy (leak): Viddy was a social video-sharing app launched around 2011 and later defunct.
+- Video chatting (×1): not an answer: A activity, not a social network.
+- Video games (×1): not an answer: A category of entertainment, not a social network.
+- Vietnam (×1): not an answer: A country.
+- Vingle (×1): **to the Inbox** as Vingle (race): Vingle was an interest-based social community network app launched in Japan.
+- Viral marketing (×1): not an answer: A marketing technique, not a social networking service.
+- Viral messages (×1): not an answer: A generic concept, not a named social network.
+- Viral phenomenon (×1): not an answer: A generic concept, not a named social network.
+- Virb (×1): **to the Inbox** as Virb (race): Virb was an artist-focused social networking site launched around 2006 and later shut down.
+- Virtual community (×1): not an answer: A generic concept, not a named social network.
+- Virtual community list (×1): not an answer: A generic phrase, not a named social network.
+- Virtual reality (×1): not an answer: A technology category, not a social network.
+- Virtual world (×1): not an answer: A category of software, not a named social network.
+- Voat (×1): **to the Inbox** as Voat (race): Voat was a Reddit-style social news site that operated from 2014 until it shut down in 2020.
+- Voobly.com (×1): not an answer: Primarily a multiplayer gaming platform rather than a social networking service, so unsure.
+- Vox (×1): **to the Inbox** as Vox (race): Six Apart's Vox was a blogging service with social networking features from about 2005 to 2009.
+- VyRT (×1): not an answer: Not a social network I can confidently identify.
+- WAYN (×1): **to the Inbox** as WAYN (race): WAYN (Where Are You Now?) was a UK social networking site launched in 2003 and later defunct.
+- Wakie (×1): not an answer: Primarily a voice-chat app, which falls under the excluded messaging-only category, and unsure.
+- Wakoopa (×1): not an answer: Mainly a software-usage tracking service, and unsure whether it counts as a social network.
+- Wallop (×1): not an answer: Not a social network I can confidently identify.
+- Warm Showers (×1): not an answer: A cyclist hospitality exchange community, and unsure whether it counts as a social network.
+- Wasabi (×1): not an answer: A food ingredient, not a social network.
+- Wattpad (×1): **to the Inbox** as Wattpad (race): Wattpad is a current social storytelling and reading network.
+- Wcite (×1): not an answer: A web citation service, not a social network.
+- We Heart It (×1): **to the Inbox** as We Heart It (race): We Heart It is a current visual social network for sharing images and collections.
+- WeOurFamily (×1): **to the Inbox** as WeOurFamily (heisenbug): WeOurFamily was a family-oriented social network that has since shut down.
+- Web 2.0 Suicide Machine (×1): not an answer: A tool for deleting online accounts, not a social network.
+- WebBiographies (×1): not an answer: Not a social network I can confidently identify.
+- WebID (×1): not an answer: An identity standard, not a social network.
+- Wellwer (×1): not an answer: Not a recognized social network; unsure it exists.
+- Wepolls.com (×1): not an answer: Not a recognized social network; unsure it exists.
+- Wer-kennt-wen (×1): **to the Inbox** as Wer-kennt-wen (race): German social network launched in 2006, once large and later defunct or diminished.
+- Werkenntwen (×1): already added to the Inbox earlier in this run: Misspelled spelling of the German social network Wer-kennt-wen.
+- Weverse (×1): **to the Inbox** as Weverse (race): HYBE's fan community platform with social networking features for K-pop fans.
+- WhatsApp (×1): not an answer: Messaging-only app, which the prompt excludes.
+- White-label services (×1): not an answer: A generic category, not a named social network.
+- Wii U (×1): not an answer: A video game console, not a social network.
+- Wiki (×1): not an answer: A generic type of collaborative website, not a named social network.
+- WikiWikiWeb (×1): not an answer: The first wiki site, which is not a social network.
+- Wikipedia (×1): not an answer: An online encyclopedia, not a social network.
+- Windows Live Messenger (×1): not an answer: Messaging-only app, which the prompt excludes.
+- Windows Live Spaces (×1): **to the Inbox** as Windows Live Spaces (race): Microsoft's social blogging network, which is now defunct.
+- Wiser.org (×1): not an answer: Not a recognized social network; unsure it exists.
+- Woo Media (×1): not an answer: Not a recognized social network; unsure it exists.
+- Wooxie (×1): not an answer: Not a recognized social network; unsure it exists.
+- Woozworld (×1): not an answer: A virtual world site for teens; unsure it counts as a social network.
+- WordPress (×1): not an answer: Blogging and content management software, not a social network.
+- Worknet (×1): not an answer: Not a recognized social network; unsure it exists.
+- WorldFriends (×1): not an answer: Not a recognized social network; unsure it exists.
+- WorldWideWeb (×1): not an answer: The first web browser and editor, not a social network.
+- WriteFreely (×1): not an answer: Blogging software, not a social network.
+- Wykop.pl (×1): **to the Inbox** as Wykop.pl (race): Polish social news and link-sharing network.
+- XMPP (×1): not an answer: A messaging protocol, not a social network.
+- Xt3 (×1): not an answer: Not confidently recognized as a social network; unsure.
+- YTMND (×1): not an answer: Primarily a user-generated meme-hosting site, not clearly a social network, so unsure.
+- Ya.ru (×1): not an answer: Yandex's portal and search domain, not a social network.
+- Yahoo! Answers (×1): not an answer: A question-and-answer community, which is closer to forum software.
+- Yahoo! GeoCities (×1): not an answer: A web-hosting service with community neighborhoods, not a social network.
+- Yahoo! Kickstart (×1): not an answer: A Yahoo search and discovery tool, not a social network.
+- Yahoo! Mash (×1): **to the Inbox** as Yahoo! Mash (race): Yahoo's 2008 social media network for sharing content, now defunct.
+- Yahoo! Meme (×1): **to the Inbox** as Yahoo! Meme (leak): Yahoo's 2007 social microblogging network, shut down in 2012.
+- Yahoo! Messenger (×1): not an answer: A messaging-only app, which is excluded.
+- Yammer (×1): **to the Inbox** as Yammer (leak): An enterprise social network for workplaces, later absorbed into Microsoft.
+- Yelp (×1): not an answer: Primarily a review platform, not a social network.
+- Yo (×1): not an answer: A messaging-only app, which is excluded.
+- Yookos (×1): **to the Inbox** as Yookos (race): A Spanish social networking site from the 2000s, now defunct.
+- Youmeo (×1): not an answer: Unsure whether this is a real social network.
+- YuBliss (×1): not an answer: Unsure whether this is a real social network.
+- Zalo (×1): not an answer: Primarily a messaging app, which is excluded.
+- Zembly (×1): not an answer: A developer platform for building social apps, not a social network.
+- Zhura (×1): not an answer: Unsure whether this is a real social network.
+- Zoo.gr (×1): not an answer: Unsure whether this is a real social network.
+- Zooppa (×1): not an answer: A crowdsourced advertising platform, not a social network.
+- Zoopy (×1): not an answer: Unsure whether this is a real social network.
+- ZunZuneo (×1): **to the Inbox** as ZunZuneo (heisenbug): A covert SMS-based Cuban social network funded by USAID, now defunct.
+- Zune Social (×1): **to the Inbox** as Zune Social (race): Microsoft's 2008 social network for Zune users, now defunct.
+- aSmallWorld (×1): **to the Inbox** as aSmallWorld (leak): A members-only social network for wealthy, well-connected users, launched in 2002.
+- books (×1): not an answer: A generic word, not a social network.
+- display (×1): not an answer: A generic word, not a social network.
+- dol2day (×1): not an answer: I cannot confirm this as a named social networking service.
+- eConozco (×1): **to the Inbox** as eConozco (heisenbug): A Spanish social networking site from the 2000s, though obscure.
+- eToro (×1): not an answer: Primarily an online brokerage and social trading platform, not a social network.
+- eWorld (×1): not an answer: Apple's 1990s online service, better described as a proprietary online service than a social network.
+- fubar (×1): **to the Inbox** as Fubar (race): Fubar was a 2000s social networking site, though the word is also a common joke term.
+- iNaturalist (×1): not an answer: Primarily a citizen science biodiversity platform rather than a social networking service.
+- iTunes Ping (×1): **to the Inbox** as iTunes Ping (leak): Apple's defunct music-focused social network built into iTunes, 2010 to 2012.
+- iTunes Ping [ 4 ] (×1): the model's name 'iTunes Ping' is **in the Inbox only: still rejected in play**: Same defunct Apple social network; the bracketed footnote is a citation artifact.
+- iTwixie (×1): not an answer: I cannot confirm this as a named social networking service.
+- italki (×1): not an answer: A language learning marketplace and tutoring platform, not primarily a social network.
+- itsmy (×1): not an answer: I cannot confirm this as a named social networking service.
+- kaioo (×1): not an answer: I cannot confirm this as a named social networking service.
+- koottam (×1): not an answer: I cannot confirm this as a named social networking service.
+- list (×1): not an answer: A generic word, not a social network.
+- manga (×1): not an answer: A comics format, not a social network.
+- mewe (×1): already added to the Inbox earlier in this run: A current social network launched in 2016 with a privacy-focused positioning.
+- myVIP (×1): not an answer: I cannot confirm this as a named social networking service.
+- myYearbook (×1): **to the Inbox** as myYearbook (leak): A US social network from 2005 that shut down in 2014.
+- news (×1): not an answer: A generic word, not a social network.
+- nk.pl (×1): already added to the Inbox earlier in this run: Polish social network formerly known as Nasza-Klasa, a Polish school-friends site.
+- reddit (×1): already added to the Inbox earlier in this run: A social news and discussion service often classed as a social network, not just forum software.
+- removed (×1): not an answer: A generic word, not a social network.
+- scholar (×1): not an answer: Google Scholar is a academic search tool, not a social network.
+- tbh (×1): not an answer: An internet abbreviation, not a social network.
+- today (×1): not an answer: A generic word, not a social network.
+- tvtag (×1): not an answer: Unsure whether this is a real social network; I can't cite a reference for it.
+- weRead (×1): not an answer: WeRead (Tencent's reading app) is primarily an e-book platform, not a social networking service.
+- zoo.gr (×1): not an answer: Unsure whether this is a real social network; I can't cite a reference for it.
+- İnci Sözlük (×1): not an answer: It is a user-written online dictionary and forum-style community, which falls outside social networks as defined here.

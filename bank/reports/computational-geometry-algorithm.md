@@ -178,3 +178,21 @@ Bit Flip:
 | links | done | 32 |
 | precision | done | 28 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 6/10; flagged (stayed in the Inbox): Kabsch algorithm (Kabsch computes the optimal rotation aligning two point sets (RMSD), and is listed under Computational geometry on Wikipedia. It operates on point sets, so it is a member. Tier: known to bioinformatics/graphics people, so Leak is a bit high but plausible.); Warnock algorithm (Warnock is a hidden-surface/visibility rendering algorithm using area subdivision; it is a graphics rendering method, not computational geometry as scoped.); Newell's algorithm (Newell's algorithm is a painter's-style hidden-surface rendering method; it is a graphics visibility algorithm, out of scope despite the list placement.); Beam tracing (Beam tracing is a rendering/acoustics method for propagating beams, a graphics algorithm rather than a computational geometry method on points, segments or polygons; out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Nicholl–Lee–Nicholl algorithm, marching cubes, marching squares, marching tetrahedra, Jump-and-Walk algorithm, Sweep and prune.
+- Folded into an existing answer as an alias (1): Cohen–Sutherland line clipping -> Cohen–Sutherland algorithm.
+- Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 21.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 12:23 UTC (Sonnet; precision check 4/10; flagged (stayed in the Inbox): Newell's algorithm (Painter's-style hidden-surface rendering algorithm; graphics visibility, out of scope.); Beam tracing (Graphics rendering technique (Wikipedia Computer graphics algorithms category); not a geometric computation on points/segments/polygons per scope; raster/shading-adjacent.); Best bin first (Approximate nearest-neighbour search over kd-trees (used in SIFT); not a geometric algorithm on points/polygons as scoped, mostly a data-structure search without geometry-algorithm standing.); Warnock algorithm (Hidden-surface/area subdivision rendering algorithm; raster/graphics visibility, not a computational geometry algorithm per scope.); Kirkpatrick's point location algorithm (Kirkpatrick's hierarchy is a real point location method (scope sub-kind), but this entry's evidence is the hull listing 'Kirkpatrick' and Kirkpatrick–Seidel; duplicates/conflates with the Kirkpatrick–Seidel entry and the alias is a bare surname.); Kabsch algorithm (Optimal rotation alignment of point sets (RMSD); listed under Wikipedia computational geometry list, but it is point set registration, borderline. Accepting as a method on points: treat as member is arguable; judged out as not a classic geometric problem.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Graham–Yao algorithm, Monotone polygon triangulation, Snap Rounding, Kirkpatrick–Seidel convex hull algorithm.
+- Folded into an existing answer as an alias (1): Vatti clipping algorithm -> Vatti clipping.
+- Rejected to design/inbox-rejected/computational-geometry-algorithm.md: 140.
+- Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).

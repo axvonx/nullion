@@ -3,14 +3,14 @@ id: web-server · domain: languages-tools · status: approved
 > Any named software that accepts and answers HTTP requests, current or historical.
 
 ## Off-by-one
-- nginx | nginx-devel | nginx-full | nginx-lite | Engine X (auto)
+- nginx | nginx-devel | nginx-full | nginx-lite | Engine X | Tengine (auto)
 - Apache httpd | apache24 | Apache | Apache HTTP Server | apache2 | httpd (auto)
 
 ## Works on my machine
 
 ## Null pointer exception
 - Caddy | caddy-custom | Caddy Server (auto)
-- IIS | Internet Information Services | Microsoft IIS | Internet Information Server (auto)
+- IIS | Internet Information Services | Microsoft IIS | Internet Information Server | IIS Express (auto)
 - Jetty | jetty10 | jetty12 | Eclipse Jetty | Jetty Server (auto)
 - Apache Tomcat | Tomcat | Tomcat Server (auto)
 - Gunicorn | Green Unicorn (auto)
@@ -18,6 +18,8 @@ id: web-server · domain: languages-tools · status: approved
 - LiteSpeed Web Server | LiteSpeed | LSWS (auto)
 - Phusion Passenger | Passenger (auto)
 - Uvicorn | Uvicorn Server (auto)
+- WebLogic Server | WebLogic (auto)
+- WebSphere Application Server | WebSphere (auto)
 
 ## Memory leak
 - OpenResty (auto)
@@ -36,6 +38,11 @@ id: web-server · domain: languages-tools · status: approved
 - HTTP.sys (auto)
 - Mongoose | Cesanta Mongoose | Mongoose Web Server (auto)
 - Cherokee | Cherokee Web Server (auto)
+- WildFly (auto)
+- Zope (auto)
+- IBM WebSphere Application Server (auto)
+- Oracle WebLogic Server (auto)
+- Windows httpd | Windows httpd 1.4 (auto)
 
 ## Race condition
 - CivetWeb (auto)
@@ -47,6 +54,18 @@ id: web-server · domain: languages-tools · status: approved
 - Yaws | Yaws Web Server (auto)
 - darkhttpd (auto)
 - Starman (auto)
+- BusyBox httpd (auto)
+- GlassFish (auto)
+- HFS (auto)
+- Helicon Ape (auto)
+- Navisoft (auto)
+- NetDynamics Application Server (auto)
+- Netscape Application Server (auto)
+- OpenBSD httpd (auto)
+- Orion Application Server (auto)
+- SAP NetWeaver Application Server (auto)
+- IBM WebSphere Application Server Community Edition (auto)
+- Twisted Web (auto)
 
 ## Heisenbug
 - micro_httpd (auto)
@@ -102,7 +121,34 @@ id: web-server · domain: languages-tools · status: approved
 - Jigsaw | W3C Jigsaw (auto)
 - O'Reilly WebSite | WebSite (auto)
 - bozohttpd (auto)
+- Caudium (auto)
+- Granian (auto)
+- JEUS (auto)
+- JOnAS (auto)
+- Jexus (auto)
+- Kore (auto)
+- Plexus (auto)
+- pshs (auto)
+- HTTP for VM (auto)
+- phttpd | Phttpd server (auto)
+- Purveyor (auto)
+- WN (auto)
 
 ## Bit Flip
 - khttpd
   note: khttpd was a web server that ran inside the Linux kernel itself; it shipped in the 2.4 kernel and was removed during the 2.5 development series.
+
+## Inbox
+- SAP NetWeaver | NetWeaver (suggested: race)
+- OpenLink Virtuoso (suggested: race)
+- Perlbal (suggested: heisenbug)
+- Twisted (suggested: race)
+- Wt (suggested: heisenbug)
+- XAMPP (suggested: npe)
+- Planet (suggested: heisenbug)
+- Virtuoso Universal Server (suggested: race)
+- Eventlet (suggested: leak)
+- eventlet.wsgi (suggested: race)
+- gevent (suggested: leak)
+- gevent.pywsgi (suggested: race)
+- Netius (suggested: heisenbug)

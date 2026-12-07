@@ -1,0 +1,5546 @@
+{
+ "lock": {
+  "A description of what robust futexes are": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A description of what robust futexes are"
+   }
+  ],
+  "About Manpages": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Manpages"
+   }
+  ],
+  "About Stacks": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Stacks"
+   }
+  ],
+  "About the Thread Pool Example": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About the Thread Pool Example"
+   }
+  ],
+  "Access the Signal Mask of the Calling Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Access the Signal Mask of the Calling Thread"
+   }
+  ],
+  "Access to Oracle Support": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Access to Oracle Support"
+   }
+  ],
+  "Accessing the Signal Mask of the Calling Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accessing the Signal Mask of the Calling Thread"
+   }
+  ],
+  "Acquiring a Non-Blocking Read Lock on a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring a Non-Blocking Read Lock on a Read-Write Lock"
+   }
+  ],
+  "Acquiring a Non-Blocking Spin Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring a Non-Blocking Spin Lock"
+   }
+  ],
+  "Acquiring a Non-blocking Write Lock on a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring a Non-blocking Write Lock on a Read-Write Lock"
+   }
+  ],
+  "Acquiring the Read Lock on Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring the Read Lock on Read-Write Lock"
+   }
+  ],
+  "Acquiring the Thread Identifier": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring the Thread Identifier"
+   }
+  ],
+  "Acquiring the Write Lock on a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acquiring the Write Lock on a Read-Write Lock"
+   }
+  ],
+  "Administration": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   }
+  ],
+  "Alabaster 0.7.16": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   }
+  ],
+  "Alarms": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alarms"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "Allocating Stack Space for Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Allocating Stack Space for Threads"
+   }
+  ],
+  "Alternate Threads Library": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alternate Threads Library"
+   }
+  ],
+  "Alternatives to getc and putc": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alternatives to getc and putc"
+   }
+  ],
+  "Appendix A Extended Example": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Appendix A Extended Example"
+   }
+  ],
+  "Async-Signal-Safe Functions in Oracle Solaris Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Async-Signal-Safe Functions in Oracle Solaris Threads"
+   }
+  ],
+  "Asynchronous I/O Operations": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Asynchronous I/O Operations"
+   }
+  ],
+  "BUF_LOCK": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BUF_LOCK"
+   }
+  ],
+  "BUGS": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BUGS"
+   }
+  ],
+  "BUS_SETUP_INTR": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BUS_SETUP_INTR"
+   }
+  ],
+  "Back to top": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Back to top"
+   }
+  ],
+  "Benefiting From Multithreading": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Benefiting From Multithreading"
+   }
+  ],
+  "Block on a Semaphore Count": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block on a Semaphore Count"
+   }
+  ],
+  "Blocking For a Specified Interval": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blocking For a Specified Interval"
+   }
+  ],
+  "Blocking Until a Specified Time": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blocking Until a Specified Time"
+   }
+  ],
+  "Blocking on a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blocking on a Condition Variable"
+   }
+  ],
+  "Blocking on a Semaphore Count": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blocking on a Semaphore Count"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "CPU Local Locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU Local Locks"
+   }
+  ],
+  "CPU Local Locks local_lock_t": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU Local Locks local_lock_t"
+   }
+  ],
+  "CPU affinity": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU affinity"
+   }
+  ],
+  "CPU architectures": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   }
+  ],
+  "CPU local locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU local locks"
+   }
+  ],
+  "Cache Allocation Technology": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache Allocation Technology"
+   }
+  ],
+  "Calling an Initialization Routine for a Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Calling an Initialization Routine for a Thread"
+   }
+  ],
+  "Cancel a Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cancel a Thread"
+   }
+  ],
+  "Chapter 1 Covering Multithreading Basics": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 1 Covering Multithreading Basics"
+   }
+  ],
+  "Chapter 2 Basic Threads Programming": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 2 Basic Threads Programming"
+   }
+  ],
+  "Chapter 3 Thread Attributes": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 3 Thread Attributes"
+   }
+  ],
+  "Chapter 4 Programming with Synchronization Objects": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 4 Programming with Synchronization Objects"
+   }
+  ],
+  "Chapter 5 Programming With the Oracle Solaris Software": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 5 Programming With the Oracle Solaris Software"
+   }
+  ],
+  "Chapter 6 Programming With Oracle Solaris Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 6 Programming With Oracle Solaris Threads"
+   }
+  ],
+  "Chapter 7 Safe and Unsafe Interfaces": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 7 Safe and Unsafe Interfaces"
+   }
+  ],
+  "Chapter 8 Compiling and Debugging": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 8 Compiling and Debugging"
+   }
+  ],
+  "Chapter 9 Programming Guidelines": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chapter 9 Programming Guidelines"
+   }
+  ],
+  "Chinese": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chinese"
+   }
+  ],
+  "Choosing Oracle Solaris or POSIX Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Choosing Oracle Solaris or POSIX Threads"
+   }
+  ],
+  "Code Examples of Mutex Locking": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Examples of Mutex Locking"
+   }
+  ],
+  "Code Locking": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Locking"
+   }
+  ],
+  "Code of conduct": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   }
+  ],
+  "Combining Threads and RPC": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Combining Threads and RPC"
+   }
+  ],
+  "Common Oversights in Multithreaded Programs": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Common Oversights in Multithreaded Programs"
+   }
+  ],
+  "Comparing APIs for Oracle Solaris Threads and POSIX Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparing APIs for Oracle Solaris Threads and POSIX Threads"
+   }
+  ],
+  "Compiling a Multithreaded Application": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiling a Multithreaded Application"
+   }
+  ],
+  "Compiling and Linking a Multithreaded Program": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiling and Linking a Multithreaded Program"
+   }
+  ],
+  "Compiling and Linking in a Mixed Threads Environment": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiling and Linking in a Mixed Threads Environment"
+   }
+  ],
+  "Compiling and Linking in the POSIX Threads Environment": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiling and Linking in the POSIX Threads Environment"
+   }
+  ],
+  "Conclusion": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conclusion"
+   }
+  ],
+  "Concurrency and Parallelism": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Concurrency and Parallelism"
+   }
+  ],
+  "Condition Variable Attributes": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Condition Variable Attributes"
+   }
+  ],
+  "Condition Variables With Interprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Condition Variables With Interprocess Scope"
+   }
+  ],
+  "Condition Variables With Intraprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Condition Variables With Intraprocess Scope"
+   }
+  ],
+  "Configure CPUs for real-time processing": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Configure CPUs for real-time processing"
+   }
+  ],
+  "Context:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Context:"
+   }
+  ],
+  "Continuing a Suspended Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Continuing a Suspended Thread"
+   }
+  ],
+  "Contribute to this page": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contribute to this page"
+   }
+  ],
+  "Converted to HTML:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Converted to HTML:"
+   }
+  ],
+  "Core API": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   }
+  ],
+  "Counting Semaphores Overview": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Counting Semaphores Overview"
+   }
+  ],
+  "Create a Real-time Ubuntu Core image": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Create a Real-time Ubuntu Core image"
+   }
+  ],
+  "Create a Real-time Ubuntu VM using KVM": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Create a Real-time Ubuntu VM using KVM"
+   }
+  ],
+  "Creating a Cancellation Point": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating a Cancellation Point"
+   }
+  ],
+  "Creating a Default Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating a Default Thread"
+   }
+  ],
+  "Creating a Key for Thread-Specific Data": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating a Key for Thread-Specific Data"
+   }
+  ],
+  "Creating a Thread With a Specified Priority": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating a Thread With a Specified Priority"
+   }
+  ],
+  "Creating a Thread-Specific Data Key": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating a Thread-Specific Data Key"
+   }
+  ],
+  "Creating and Using Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creating and Using Threads"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "Data Locking": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Locking"
+   }
+  ],
+  "Deadlocks Related to Scheduling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deadlocks Related to Scheduling"
+   }
+  ],
+  "Debugging a Multithreaded Program": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging a Multithreaded Program"
+   }
+  ],
+  "Decrement a Semaphore Count": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Decrement a Semaphore Count"
+   }
+  ],
+  "Decrementing a Semaphore Count": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Decrementing a Semaphore Count"
+   }
+  ],
+  "Deleting the Thread-Specific Data Key": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deleting the Thread-Specific Data Key"
+   }
+  ],
+  "Destroy a Mutex": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroy a Mutex"
+   }
+  ],
+  "Destroy the Semaphore State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroy the Semaphore State"
+   }
+  ],
+  "Destroying a Barrier Attributes Object": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Barrier Attributes Object"
+   }
+  ],
+  "Destroying a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Condition Variable"
+   }
+  ],
+  "Destroying a Mutex Attribute Object": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Mutex Attribute Object"
+   }
+  ],
+  "Destroying a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Read-Write Lock"
+   }
+  ],
+  "Destroying a Read-Write Lock Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Read-Write Lock Attribute"
+   }
+  ],
+  "Destroying a Synchronization Barrier": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying a Synchronization Barrier"
+   }
+  ],
+  "Destroying the Condition Variable State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying the Condition Variable State"
+   }
+  ],
+  "Destroying the Read-Write Lock State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying the Read-Write Lock State"
+   }
+  ],
+  "Destroying the Semaphore State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Destroying the Semaphore State"
+   }
+  ],
+  "Detecting Data Races and Deadlocks Using Thread Analyzer": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Detecting Data Races and Deadlocks Using Thread Analyzer"
+   }
+  ],
+  "Development process": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   }
+  ],
+  "Development tools": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   }
+  ],
+  "Download Real-time Ubuntu kernel source code": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download Real-time Ubuntu kernel source code"
+   }
+  ],
+  "Driver APIs": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   }
+  ],
+  "Enable Real-time Ubuntu": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enable Real-time Ubuntu"
+   }
+  ],
+  "Enabling or Disabling Cancellation": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enabling or Disabling Cancellation"
+   }
+  ],
+  "Example of Creating a Prioritized Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Example of Creating a Prioritized Thread"
+   }
+  ],
+  "Example of Nested Locking With a Circularly-Linked List": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Example of Nested Locking With a Circularly-Linked List"
+   }
+  ],
+  "Example of Producer and Consumer Problem": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Example of Producer and Consumer Problem"
+   }
+  ],
+  "Examples of Threads Programs": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examples of Threads Programs"
+   }
+  ],
+  "Examples of Using Lock Hierarchies": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examples of Using Lock Hierarchies"
+   }
+  ],
+  "Examples of Using Nested Locking With a Singly-Linked List": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examples of Using Nested Locking With a Singly-Linked List"
+   }
+  ],
+  "Exit Print View": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exit Print View"
+   }
+  ],
+  "Explanation": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explanation"
+   }
+  ],
+  "Explanation Linux kernel schedulers": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explanation Linux kernel schedulers"
+   }
+  ],
+  "Extending Traditional Signals": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extending Traditional Signals"
+   }
+  ],
+  "Fault injection": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   }
+  ],
+  "Feedback": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feedback"
+   }
+  ],
+  "Finishing Up": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Finishing Up"
+   }
+  ],
+  "Firmware": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   }
+  ],
+  "Firmware and Devicetree": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   }
+  ],
+  "Fixed Priority Scheduling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fixed Priority Scheduling"
+   }
+  ],
+  "Fork-All Model": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fork-All Model"
+   }
+  ],
+  "Fork-One Model": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fork-One Model"
+   }
+  ],
+  "Fork-One Safety Problem and Solution": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fork-One Safety Problem and Solution"
+   }
+  ],
+  "Forking Issues in Process Creation": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forking Issues in Process Creation"
+   }
+  ],
+  "Forking Safely": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forking Safely"
+   }
+  ],
+  "FreeBSD": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FreeBSD"
+   }
+  ],
+  "Function Comparison Table": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Function Comparison Table"
+   }
+  ],
+  "Further Reading": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Further Reading"
+   }
+  ],
+  "Futex Requeue PI": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Futex Requeue PI"
+   }
+  ],
+  "Generic Mutex Subsystem": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Generic Mutex Subsystem"
+   }
+  ],
+  "Getting Thread-Specific Data": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting Thread-Specific Data"
+   }
+  ],
+  "Getting a Barrier Process-Shared Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting a Barrier Process-Shared Attribute"
+   }
+  ],
+  "Getting a Read-Write Lock Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting a Read-Write Lock Attribute"
+   }
+  ],
+  "Getting the Clock Selection Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Clock Selection Condition Variable"
+   }
+  ],
+  "Getting the Detach State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Detach State"
+   }
+  ],
+  "Getting the Inherited Scheduling Policy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Inherited Scheduling Policy"
+   }
+  ],
+  "Getting the Minimal Stack Size": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Minimal Stack Size"
+   }
+  ],
+  "Getting the Mutex Attribute's Priority Ceiling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Mutex Attribute's Priority Ceiling"
+   }
+  ],
+  "Getting the Mutex Attribute's Protocol": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Mutex Attribute's Protocol"
+   }
+  ],
+  "Getting the Mutex Type Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Mutex Type Attribute"
+   }
+  ],
+  "Getting the Mutex's Priority Ceiling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Mutex's Priority Ceiling"
+   }
+  ],
+  "Getting the Mutex's Robust Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Mutex's Robust Attribute"
+   }
+  ],
+  "Getting the Scheduling Parameters": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Scheduling Parameters"
+   }
+  ],
+  "Getting the Scheduling Policy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Scheduling Policy"
+   }
+  ],
+  "Getting the Scope of a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Scope of a Condition Variable"
+   }
+  ],
+  "Getting the Scope of a Mutex": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Scope of a Mutex"
+   }
+  ],
+  "Getting the Stack Address and Size": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Stack Address and Size"
+   }
+  ],
+  "Getting the Stack Guard Size": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Stack Guard Size"
+   }
+  ],
+  "Getting the Thread Concurrency Level": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Thread Concurrency Level"
+   }
+  ],
+  "Getting the Thread Identifier": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Thread Identifier"
+   }
+  ],
+  "Getting the Thread Policy and Scheduling Parameters": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Thread Policy and Scheduling Parameters"
+   }
+  ],
+  "Getting the Thread-Specific Data Value": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting the Thread-Specific Data Value"
+   }
+  ],
+  "Giant must be locked before other non-sleepable locks": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Giant must be locked before other non-sleepable locks"
+   }
+  ],
+  "Global and Private Thread-Specific Data Example": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global and Private Thread-Specific Data Example"
+   }
+  ],
+  "Hacking guide": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   }
+  ],
+  "Hardware Spinlock Framework": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Spinlock Framework"
+   }
+  ],
+  "How-to guides": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How-to guides"
+   }
+  ],
+  "How-to guides Enable Real-time Ubuntu": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How-to guides Enable Real-time Ubuntu"
+   }
+  ],
+  "I/O Issues": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I/O Issues"
+   }
+  ],
+  "I/O as a Remote Procedure Call": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I/O as a Remote Procedure Call"
+   }
+  ],
+  "INTERACTIONS": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INTERACTIONS"
+   }
+  ],
+  "Improving Application Responsiveness": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Improving Application Responsiveness"
+   }
+  ],
+  "Improving Program Structure": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Improving Program Structure"
+   }
+  ],
+  "Including <thread.h> or <pthread.h>": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Including <thread.h> or <pthread.h>"
+   }
+  ],
+  "Incrementing a Semaphore": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Incrementing a Semaphore"
+   }
+  ],
+  "Index A": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index A"
+   }
+  ],
+  "Index B": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index B"
+   }
+  ],
+  "Index C": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index C"
+   }
+  ],
+  "Index D": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index D"
+   }
+  ],
+  "Index E": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index E"
+   }
+  ],
+  "Index F": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index F"
+   }
+  ],
+  "Index G": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index G"
+   }
+  ],
+  "Index I": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index I"
+   }
+  ],
+  "Index J": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index J"
+   }
+  ],
+  "Index K": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index K"
+   }
+  ],
+  "Index L": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index L"
+   }
+  ],
+  "Index M": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index M"
+   }
+  ],
+  "Index N": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index N"
+   }
+  ],
+  "Index Numbers and Symbols": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index Numbers and Symbols"
+   }
+  ],
+  "Index P": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index P"
+   }
+  ],
+  "Index R": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index R"
+   }
+  ],
+  "Index S": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index S"
+   }
+  ],
+  "Index T": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index T"
+   }
+  ],
+  "Index U": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index U"
+   }
+  ],
+  "Index V": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index V"
+   }
+  ],
+  "Index W": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index W"
+   }
+  ],
+  "Index X": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index X"
+   }
+  ],
+  "Initialize a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initialize a Condition Variable"
+   }
+  ],
+  "Initialize a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initialize a Read-Write Lock"
+   }
+  ],
+  "Initializing Read-Write Locks With Interprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing Read-Write Locks With Interprocess Scope"
+   }
+  ],
+  "Initializing Read-Write Locks With Intraprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing Read-Write Locks With Intraprocess Scope"
+   }
+  ],
+  "Initializing Semaphores With Interprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing Semaphores With Interprocess Scope"
+   }
+  ],
+  "Initializing Semaphores With Intraprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing Semaphores With Intraprocess Scope"
+   }
+  ],
+  "Initializing a Barrier Attributes Object": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Barrier Attributes Object"
+   }
+  ],
+  "Initializing a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Condition Variable"
+   }
+  ],
+  "Initializing a Condition Variable Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Condition Variable Attribute"
+   }
+  ],
+  "Initializing a Mutex Attribute Object": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Mutex Attribute Object"
+   }
+  ],
+  "Initializing a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Read-Write Lock"
+   }
+  ],
+  "Initializing a Read-Write Lock Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Read-Write Lock Attribute"
+   }
+  ],
+  "Initializing a Semaphore": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Semaphore"
+   }
+  ],
+  "Initializing a Spin Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Spin Lock"
+   }
+  ],
+  "Initializing a Synchronization Barrier": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initializing a Synchronization Barrier"
+   }
+  ],
+  "Install real-time kernel on Ubuntu Core": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Install real-time kernel on Ubuntu Core"
+   }
+  ],
+  "Interrupted Waits on Condition Variables": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interrupted Waits on Condition Variables"
+   }
+  ],
+  "Isolate CPUs from general execution with cpusets": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Isolate CPUs from general execution with cpusets"
+   }
+  ],
+  "It is recursive": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "It is recursive"
+   }
+  ],
+  "Italian": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Italian"
+   }
+  ],
+  "July 5": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "July 5"
+   }
+  ],
+  "Kernel Lock Torture Test Operation": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel Lock Torture Test Operation"
+   }
+  ],
+  "Kernel boot parameters": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel boot parameters"
+   }
+  ],
+  "Kernel command-line parameters": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel command-line parameters"
+   }
+  ],
+  "Kernel configuration options": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kernel configuration options"
+   }
+  ],
+  "LOCKING": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LOCKING"
+   }
+  ],
+  "LOCK_PROFILING": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LOCK_PROFILING"
+   }
+  ],
+  "LWPs and Scheduling Classes": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LWPs and Scheduling Classes"
+   }
+  ],
+  "Legal Notices": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legal Notices"
+   }
+  ],
+  "Licensing rules": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   }
+  ],
+  "Lightweight PI-futexes": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lightweight PI-futexes"
+   }
+  ],
+  "Linking With -lrt for POSIX Semaphores": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linking With -lrt for POSIX Semaphores"
+   }
+  ],
+  "Linux kernel locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel locks"
+   }
+  ],
+  "Linux kernel locks Spinlocks rwlock_t": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel locks Spinlocks rwlock_t"
+   }
+  ],
+  "Linux kernel schedulers": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux kernel schedulers"
+   }
+  ],
+  "Livepatching": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   }
+  ],
+  "Lock Statistics": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lock Statistics"
+   }
+  ],
+  "Lock types and their rules": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lock types and their rules"
+   },
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lock types and their rules"
+   }
+  ],
+  "Locking": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   }
+  ],
+  "Locking Lock types and their rules": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking Lock types and their rules"
+   }
+  ],
+  "Locking a Mutex": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking a Mutex"
+   }
+  ],
+  "Locking a Mutex Before a Specified Absolute Time": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking a Mutex Before a Specified Absolute Time"
+   }
+  ],
+  "Locking a Mutex Within a Specified Time Interval": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking a Mutex Within a Specified Time Interval"
+   }
+  ],
+  "Locking a Mutex Without Blocking": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking a Mutex Without Blocking"
+   }
+  ],
+  "Locking lessons": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking lessons"
+   }
+  ],
+  "Locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locks"
+   }
+  ],
+  "MANPAGES": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES"
+   }
+  ],
+  "MANPAGES Skip Quicknav Index": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES Skip Quicknav Index"
+   }
+  ],
+  "MT Interface Safety Levels": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT Interface Safety Levels"
+   }
+  ],
+  "MT Safety Levels for Libraries": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT Safety Levels for Libraries"
+   }
+  ],
+  "Maintainer handbook": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   }
+  ],
+  "Making a Mutex Consistent": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Making a Mutex Consistent"
+   }
+  ],
+  "Manage your tracker settings": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage your tracker settings"
+   }
+  ],
+  "Measure maximum latency": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Measure maximum latency"
+   }
+  ],
+  "Modify kernel boot parameters": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Modify kernel boot parameters"
+   }
+  ],
+  "More resources": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "More resources"
+   }
+  ],
+  "Multithreaded Programming Guide": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multithreaded Programming Guide"
+   }
+  ],
+  "Multithreading Structure": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multithreading Structure"
+   }
+  ],
+  "Mutexes With Interprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mutexes With Interprocess Scope"
+   }
+  ],
+  "Mutexes With Interprocess Scope-Robust": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mutexes With Interprocess Scope-Robust"
+   }
+  ],
+  "Mutexes With Intraprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mutexes With Intraprocess Scope"
+   }
+  ],
+  "Mutual Exclusion Lock Attributes": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mutual Exclusion Lock Attributes"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "Named and Unnamed Semaphores": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Named and Unnamed Semaphores"
+   }
+  ],
+  "New System Calls For Reliable Multithreaded Programming": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "New System Calls For Reliable Multithreaded Programming"
+   }
+  ],
+  "Next": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Next"
+   }
+  ],
+  "Next Priority inversion and inheritance": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Next Priority inversion and inheritance"
+   }
+  ],
+  "Nonlocal Goto": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nonlocal Goto"
+   }
+  ],
+  "Optimizing real-time performance on Intel CPUs": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Optimizing real-time performance on Intel CPUs"
+   }
+  ],
+  "Optimizing real-time performance on Intel CPUs Preparation": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Optimizing real-time performance on Intel CPUs Preparation"
+   }
+  ],
+  "Oracle Solaris 11.2 Information Library": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oracle Solaris 11.2 Information Library"
+   }
+  ],
+  "Oracle Solaris Multithreading Libraries and Standards": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Oracle Solaris Multithreading Libraries and Standards"
+   }
+  ],
+  "Page source": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   }
+  ],
+  "Parallelizing a Loop on a Shared-Memory Parallel Computer": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallelizing a Loop on a Shared-Memory Parallel Computer"
+   }
+  ],
+  "Percpu rw semaphores": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Percpu rw semaphores"
+   }
+  ],
+  "Placing Cancellation Points": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Placing Cancellation Points"
+   }
+  ],
+  "Preparation": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preparation"
+   }
+  ],
+  "Preparing for Compilation": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preparing for Compilation"
+   }
+  ],
+  "Previous": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Previous"
+   }
+  ],
+  "Previous Linux kernel schedulers": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Previous Linux kernel schedulers"
+   }
+  ],
+  "Priority inversion and inheritance": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Priority inversion and inheritance"
+   }
+  ],
+  "Producer and Consumer Problem": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Producer and Consumer Problem"
+   }
+  ],
+  "Producer and Consumer Problem Example": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Producer and Consumer Problem Example"
+   }
+  ],
+  "Producer and Consumer Problem Using Semaphores": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Producer and Consumer Problem Using Semaphores"
+   }
+  ],
+  "Product Documentation Library": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Product Documentation Library"
+   }
+  ],
+  "Profiling a Multithreaded Program": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Profiling a Multithreaded Program"
+   }
+  ],
+  "Profiling with Performance Analyzer": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Profiling with Performance Analyzer"
+   }
+  ],
+  "Programming with Synchronization Objects": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Programming with Synchronization Objects"
+   }
+  ],
+  "Providing for Static Local Variables": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Providing for Static Local Variables"
+   }
+  ],
+  "Pulling a Handler Off the Stack": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pulling a Handler Off the Stack"
+   }
+  ],
+  "Pushing a Handler Onto the Stack": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pushing a Handler Onto the Stack"
+   }
+  ],
+  "RT-mutex implementation design": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RT-mutex implementation design"
+   }
+  ],
+  "RT-mutex subsystem with PI support": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RT-mutex subsystem with PI support"
+   }
+  ],
+  "Read-Write Lock Attributes": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read-Write Lock Attributes"
+   }
+  ],
+  "Read-mostly": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read-mostly"
+   }
+  ],
+  "Real-time Ubuntu": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Real-time Ubuntu"
+   }
+  ],
+  "Real-time Ubuntu documentation": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Real-time Ubuntu documentation"
+   }
+  ],
+  "Real-time Ubuntu releases": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Real-time Ubuntu releases"
+   }
+  ],
+  "Reduce latency on Real-time Ubuntu": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reduce latency on Real-time Ubuntu"
+   }
+  ],
+  "Reentrant Functions for Unsafe Interfaces": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reentrant Functions for Unsafe Interfaces"
+   }
+  ],
+  "Reference": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reference"
+   }
+  ],
+  "Reference Tools for measuring real-time metrics": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reference Tools for measuring real-time metrics"
+   }
+  ],
+  "Removing a Condition Variable Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Removing a Condition Variable Attribute"
+   }
+  ],
+  "Reporting issues": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   }
+  ],
+  "Resource Limits": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource Limits"
+   }
+  ],
+  "Rethinking Global Variables": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rethinking Global Variables"
+   }
+  ],
+  "Runtime locking correctness validator": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Runtime locking correctness validator"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "SMP systems": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMP systems"
+   }
+  ],
+  "Scroll to navigation": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll to navigation"
+   }
+  ],
+  "Semaphores With Interprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Semaphores With Interprocess Scope"
+   }
+  ],
+  "Semaphores With Intraprocess Scope": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Semaphores With Intraprocess Scope"
+   }
+  ],
+  "Send a Signal to a Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Send a Signal to a Thread"
+   }
+  ],
+  "Sending a Signal to a Specific Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sending a Signal to a Specific Thread"
+   }
+  ],
+  "Sending a Signal to a Thread": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sending a Signal to a Thread"
+   }
+  ],
+  "Sequence counters and sequential locks": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sequence counters and sequential locks"
+   }
+  ],
+  "Service Information": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Service Information"
+   }
+  ],
+  "Setting Cancellation Type": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting Cancellation Type"
+   }
+  ],
+  "Setting Thread-Specific Data": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting Thread-Specific Data"
+   }
+  ],
+  "Setting a Barrier Process-Shared Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting a Barrier Process-Shared Attribute"
+   }
+  ],
+  "Setting a Read-Write Lock Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting a Read-Write Lock Attribute"
+   }
+  ],
+  "Setting the Clock Selection Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Clock Selection Condition Variable"
+   }
+  ],
+  "Setting the Inherited Scheduling Policy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Inherited Scheduling Policy"
+   }
+  ],
+  "Setting the Mutex Attribute's Priority Ceiling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Mutex Attribute's Priority Ceiling"
+   }
+  ],
+  "Setting the Mutex Attribute's Protocol": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Mutex Attribute's Protocol"
+   }
+  ],
+  "Setting the Mutex Type Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Mutex Type Attribute"
+   }
+  ],
+  "Setting the Mutex's Priority Ceiling": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Mutex's Priority Ceiling"
+   }
+  ],
+  "Setting the Mutex's Robust Attribute": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Mutex's Robust Attribute"
+   }
+  ],
+  "Setting the Scheduling Parameters": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Scheduling Parameters"
+   }
+  ],
+  "Setting the Scheduling Policy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Scheduling Policy"
+   }
+  ],
+  "Setting the Scope of a Condition Variable": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Scope of a Condition Variable"
+   }
+  ],
+  "Setting the Scope of a Mutex": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Scope of a Mutex"
+   }
+  ],
+  "Setting the Stack Address and Size": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Stack Address and Size"
+   }
+  ],
+  "Setting the Stack Guard Size": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Stack Guard Size"
+   }
+  ],
+  "Setting the Thread Concurrency Level": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Thread Concurrency Level"
+   }
+  ],
+  "Setting the Thread Policy and Scheduling Parameters": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Thread Policy and Scheduling Parameters"
+   }
+  ],
+  "Setting the Thread Priority": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Thread Priority"
+   }
+  ],
+  "Setting the Thread's Signal Mask": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Thread's Signal Mask"
+   }
+  ],
+  "Setting the Thread-Specific Data Value": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Setting the Thread-Specific Data Value"
+   }
+  ],
+  "Shared I/O and New I/O System Calls": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shared I/O and New I/O System Calls"
+   }
+  ],
+  "Shared-Memory Multiprocessors": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shared-Memory Multiprocessors"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Signal Handlers and Async-Signal Safety": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Signal Handlers and Async-Signal Safety"
+   }
+  ],
+  "Similar Oracle Solaris Threads Functions": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Similar Oracle Solaris Threads Functions"
+   }
+  ],
+  "Similar Synchronization Functions": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Similar Synchronization Functions"
+   }
+  ],
+  "Single-Threaded Strategy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single-Threaded Strategy"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Sleeping locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sleeping locks"
+   }
+  ],
+  "Snap your real-time app": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snap your real-time app"
+   }
+  ],
+  "Solution": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Solution"
+   }
+  ],
+  "Some Basic Guidelines for Threaded Code": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Some Basic Guidelines for Threaded Code"
+   }
+  ],
+  "Source file:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source file:"
+   }
+  ],
+  "Source last updated:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source last updated:"
+   }
+  ],
+  "Special Issues for fork and Oracle Solaris Threads": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special Issues for fork and Oracle Solaris Threads"
+   }
+  ],
+  "Speed Shift for edge computing": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Speed Shift for edge computing"
+   }
+  ],
+  "Sphinx 5.3.0": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   }
+  ],
+  "Spinlocks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spinlocks"
+   }
+  ],
+  "Spinning locks": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spinning locks"
+   }
+  ],
+  "Submitting patches": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   }
+  ],
+  "Subsystems": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   }
+  ],
+  "Suspending Thread Execution": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Suspending Thread Execution"
+   }
+  ],
+  "Switch from real-time to generic kernel": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Switch from real-time to generic kernel"
+   }
+  ],
+  "Synchronization Across Process Boundaries": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synchronization Across Process Boundaries"
+   }
+  ],
+  "Synchronization With Semaphores": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synchronization With Semaphores"
+   }
+  ],
+  "Synchronizing Across Process Boundaries": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synchronizing Across Process Boundaries"
+   }
+  ],
+  "Task schedulers": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Task schedulers"
+   }
+  ],
+  "Testing guide": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   }
+  ],
+  "The Linux Kernel": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   }
+  ],
+  "The Linux Kernel Driver Interface": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel Driver Interface"
+   }
+  ],
+  "The robust futex ABI": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The robust futex ABI"
+   }
+  ],
+  "The test application": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The test application"
+   }
+  ],
+  "Thread Pool Code Examples": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thread Pool Code Examples"
+   }
+  ],
+  "Thread Safety": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thread Safety"
+   }
+  ],
+  "Time Coordinated Computing mode": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time Coordinated Computing mode"
+   }
+  ],
+  "Timers": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Timers"
+   }
+  ],
+  "Tools for measuring real-time metrics": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tools for measuring real-time metrics"
+   }
+  ],
+  "Tracing": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   }
+  ],
+  "Tracing and Debugging With the TNF Utilities": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing and Debugging With the TNF Utilities"
+   }
+  ],
+  "Tracing and Debugging with DTrace": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing and Debugging with DTrace"
+   }
+  ],
+  "Translations": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   }
+  ],
+  "Trying to Acquire a Mutex": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trying to Acquire a Mutex"
+   }
+  ],
+  "Trying to Acquire a Read Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trying to Acquire a Read Lock"
+   }
+  ],
+  "Trying to Acquire a Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trying to Acquire a Write Lock"
+   }
+  ],
+  "Tune IRQ affinity": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tune IRQ affinity"
+   }
+  ],
+  "Tutorials": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tutorials"
+   }
+  ],
+  "Unique Oracle Solaris Threads Functions": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unique Oracle Solaris Threads Functions"
+   }
+  ],
+  "Unlock a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unlock a Read-Write Lock"
+   }
+  ],
+  "Unlocking a Read-Write Lock": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unlocking a Read-Write Lock"
+   }
+  ],
+  "Unreliable Guide To Locking": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unreliable Guide To Locking"
+   }
+  ],
+  "Unsorted documentation": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   }
+  ],
+  "User-Level Threads State": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User-Level Threads State"
+   }
+  ],
+  "Userspace API": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   }
+  ],
+  "Userspace tools": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   }
+  ],
+  "Using Barrier Synchronization": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Barrier Synchronization"
+   }
+  ],
+  "Using Condition Variables": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Condition Variables"
+   }
+  ],
+  "Using Fewer System Resources": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Fewer System Resources"
+   }
+  ],
+  "Using Multiprocessors Efficiently": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Multiprocessors Efficiently"
+   }
+  ],
+  "Using Mutual Exclusion Locks": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using Mutual Exclusion Locks"
+   }
+  ],
+  "Using This Documentation": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using This Documentation"
+   }
+  ],
+  "Using dbx": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using dbx"
+   }
+  ],
+  "Using mdb": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using mdb"
+   }
+  ],
+  "Using the 64-bit Architecture": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the 64-bit Architecture"
+   }
+  ],
+  "Using truss": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using truss"
+   }
+  ],
+  "VFS": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VFS"
+   }
+  ],
+  "Wait for Thread Termination": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wait for Thread Termination"
+   }
+  ],
+  "Wait for an Absolute Time": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wait for an Absolute Time"
+   }
+  ],
+  "Waiting for I/O Operation to Complete": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for I/O Operation to Complete"
+   }
+  ],
+  "Waiting for Specified Signal Within a Given Time": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for Specified Signal Within a Given Time"
+   }
+  ],
+  "Waiting for Thread Termination": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for Thread Termination"
+   }
+  ],
+  "Waiting for Threads to Synchronize at a Barrier": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for Threads to Synchronize at a Barrier"
+   }
+  ],
+  "Waiting for a Specified Signal": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for a Specified Signal"
+   }
+  ],
+  "Waiting for a Time Interval": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waiting for a Time Interval"
+   }
+  ],
+  "What the Thread Pool Example Shows": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What the Thread Pool Example Shows"
+   }
+  ],
+  "Working With Multiprocessors": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Working With Multiprocessors"
+   }
+  ],
+  "Wound/Wait Deadlock-Proof Mutex Design": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wound/Wait Deadlock-Proof Mutex Design"
+   }
+  ],
+  "Writing documentation": [
+   {
+    "source": "https://docs.kernel.org/locking/index.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   }
+  ],
+  "Yielding Thread Execution": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yielding Thread Execution"
+   }
+  ],
+  "You have:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You have:"
+   }
+  ],
+  "You want:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "You want:"
+   }
+  ],
+  "Your first Real-time Ubuntu application": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Your first Real-time Ubuntu application"
+   }
+  ],
+  "bus_setup_intr": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bus_setup_intr"
+   }
+  ],
+  "callout:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "callout:"
+   }
+  ],
+  "cond_broadcast Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_broadcast Return Values"
+   }
+  ],
+  "cond_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_destroy Return Values"
+   }
+  ],
+  "cond_reltimedwait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_reltimedwait Return Values"
+   }
+  ],
+  "cond_reltimedwait Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_reltimedwait Syntax"
+   }
+  ],
+  "cond_signal Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_signal Return Values"
+   }
+  ],
+  "cond_timedwait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cond_timedwait Return Values"
+   }
+  ],
+  "context switching": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "context switching"
+   }
+  ],
+  "direct callout:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "direct callout:"
+   }
+  ],
+  "freebsd-manpages": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "freebsd-manpages"
+   }
+  ],
+  "freebsd-manpages 12.2-2": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "freebsd-manpages 12.2-2"
+   }
+  ],
+  "include/linux/local_lock_internal.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/local_lock_internal.h"
+   }
+  ],
+  "include/linux/mutex_types.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/mutex_types.h"
+   }
+  ],
+  "include/linux/percpu-rwsem.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/percpu-rwsem.h"
+   }
+  ],
+  "include/linux/rwlock_types.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/rwlock_types.h"
+   }
+  ],
+  "include/linux/semaphore.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/semaphore.h"
+   }
+  ],
+  "include/linux/spinlock.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/spinlock.h"
+   }
+  ],
+  "include/linux/spinlock_types.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/spinlock_types.h"
+   }
+  ],
+  "include/linux/spinlock_types_raw.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/spinlock_types_raw.h"
+   }
+  ],
+  "include/linux/ww_mutex.h": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include/linux/ww_mutex.h"
+   }
+  ],
+  "interrupt filter:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "interrupt filter:"
+   }
+  ],
+  "interrupt thread:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "interrupt thread:"
+   }
+  ],
+  "kernel space": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel space"
+   }
+  ],
+  "language-indep link": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "language-indep link"
+   }
+  ],
+  "msleep_spin": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "msleep_spin"
+   }
+  ],
+  "mtx_pool": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mtx_pool"
+   }
+  ],
+  "mtx_sleep": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mtx_sleep"
+   }
+  ],
+  "mutex/rw": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex/rw"
+   }
+  ],
+  "mutex_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_destroy Return Values"
+   }
+  ],
+  "mutex_init": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_init"
+   }
+  ],
+  "mutex_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_init Return Values"
+   }
+  ],
+  "mutex_lock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_lock Return Values"
+   }
+  ],
+  "mutex_trylock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_trylock Return Values"
+   }
+  ],
+  "mutex_unlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mutex_unlock Return Values"
+   }
+  ],
+  "oracle home": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "oracle home"
+   }
+  ],
+  "package tracker": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "package tracker"
+   }
+  ],
+  "priority inversion": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "priority inversion"
+   }
+  ],
+  "pthread_atfork Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_atfork Return Values"
+   }
+  ],
+  "pthread_attr_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_destroy Return Values"
+   }
+  ],
+  "pthread_attr_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_destroy Syntax"
+   }
+  ],
+  "pthread_attr_getdetachstate Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getdetachstate Return Values"
+   }
+  ],
+  "pthread_attr_getdetachstate Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getdetachstate Syntax"
+   }
+  ],
+  "pthread_attr_getguardsize Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getguardsize Return Values"
+   }
+  ],
+  "pthread_attr_getguardsize Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getguardsize Syntax"
+   }
+  ],
+  "pthread_attr_getinheritsched Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getinheritsched Return Values"
+   }
+  ],
+  "pthread_attr_getinheritsched Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getinheritsched Syntax"
+   }
+  ],
+  "pthread_attr_getschedparam Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getschedparam Return Values"
+   }
+  ],
+  "pthread_attr_getschedparam Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getschedparam Syntax"
+   }
+  ],
+  "pthread_attr_getschedpolicy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getschedpolicy Return Values"
+   }
+  ],
+  "pthread_attr_getschedpolicy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getschedpolicy Syntax"
+   }
+  ],
+  "pthread_attr_getscope Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getscope Return Values"
+   }
+  ],
+  "pthread_attr_getscope Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getscope Syntax"
+   }
+  ],
+  "pthread_attr_getstack Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getstack Return Values"
+   }
+  ],
+  "pthread_attr_getstack Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getstack Syntax"
+   }
+  ],
+  "pthread_attr_getstacksize Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getstacksize Return Values"
+   }
+  ],
+  "pthread_attr_getstacksize Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_getstacksize Syntax"
+   }
+  ],
+  "pthread_attr_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_init Return Values"
+   }
+  ],
+  "pthread_attr_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_init Syntax"
+   }
+  ],
+  "pthread_attr_setdetachstate": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setdetachstate"
+   }
+  ],
+  "pthread_attr_setdetachstate Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setdetachstate Return Values"
+   }
+  ],
+  "pthread_attr_setguardsize": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setguardsize"
+   }
+  ],
+  "pthread_attr_setguardsize Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setguardsize Return Values"
+   }
+  ],
+  "pthread_attr_setinheritsched Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setinheritsched Return Values"
+   }
+  ],
+  "pthread_attr_setinheritsched Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setinheritsched Syntax"
+   }
+  ],
+  "pthread_attr_setschedparam Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setschedparam Return Values"
+   }
+  ],
+  "pthread_attr_setschedparam Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setschedparam Syntax"
+   }
+  ],
+  "pthread_attr_setschedpolicy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setschedpolicy"
+   }
+  ],
+  "pthread_attr_setschedpolicy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setschedpolicy Return Values"
+   }
+  ],
+  "pthread_attr_setscope Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setscope Return Values"
+   }
+  ],
+  "pthread_attr_setscope Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setscope Syntax"
+   }
+  ],
+  "pthread_attr_setstack": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setstack"
+   }
+  ],
+  "pthread_attr_setstacksize Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setstacksize Return Values"
+   }
+  ],
+  "pthread_attr_setstacksize Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_attr_setstacksize Syntax"
+   }
+  ],
+  "pthread_barrier_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_destroy Return Values"
+   }
+  ],
+  "pthread_barrier_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_destroy Syntax"
+   }
+  ],
+  "pthread_barrier_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_init Return Values"
+   }
+  ],
+  "pthread_barrier_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_init Syntax"
+   }
+  ],
+  "pthread_barrier_wait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_wait Return Values"
+   }
+  ],
+  "pthread_barrier_wait Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrier_wait Syntax"
+   }
+  ],
+  "pthread_barrierattr_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_destroy Return Values"
+   }
+  ],
+  "pthread_barrierattr_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_destroy Syntax"
+   }
+  ],
+  "pthread_barrierattr_getpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_getpshared Return Values"
+   }
+  ],
+  "pthread_barrierattr_getpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_getpshared Syntax"
+   }
+  ],
+  "pthread_barrierattr_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_init Return Values"
+   }
+  ],
+  "pthread_barrierattr_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_init Syntax"
+   }
+  ],
+  "pthread_barrierattr_setpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_setpshared Return Values"
+   }
+  ],
+  "pthread_barrierattr_setpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_barrierattr_setpshared Syntax"
+   }
+  ],
+  "pthread_cancel Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cancel Return Values"
+   }
+  ],
+  "pthread_cleanup_pop Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cleanup_pop Return Values"
+   }
+  ],
+  "pthread_cleanup_pop Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cleanup_pop Syntax"
+   }
+  ],
+  "pthread_cleanup_push Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cleanup_push Return Values"
+   }
+  ],
+  "pthread_cleanup_push Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cleanup_push Syntax"
+   }
+  ],
+  "pthread_cond_broadcast Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_broadcast Return Values"
+   }
+  ],
+  "pthread_cond_broadcast Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_broadcast Syntax"
+   }
+  ],
+  "pthread_cond_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_destroy Return Values"
+   }
+  ],
+  "pthread_cond_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_destroy Syntax"
+   }
+  ],
+  "pthread_cond_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_init Return Values"
+   }
+  ],
+  "pthread_cond_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_init Syntax"
+   }
+  ],
+  "pthread_cond_reltimedwait_np Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_reltimedwait_np Return Values"
+   }
+  ],
+  "pthread_cond_reltimedwait_np Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_reltimedwait_np Syntax"
+   }
+  ],
+  "pthread_cond_signal Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_signal Return Values"
+   }
+  ],
+  "pthread_cond_signal Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_signal Syntax"
+   }
+  ],
+  "pthread_cond_timedwait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_timedwait Return Values"
+   }
+  ],
+  "pthread_cond_timedwait Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_timedwait Syntax"
+   }
+  ],
+  "pthread_cond_wait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_wait Return Values"
+   }
+  ],
+  "pthread_cond_wait Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_cond_wait Syntax"
+   }
+  ],
+  "pthread_condattr_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_destroy Return Values"
+   }
+  ],
+  "pthread_condattr_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_destroy Syntax"
+   }
+  ],
+  "pthread_condattr_getclock Returns": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_getclock Returns"
+   }
+  ],
+  "pthread_condattr_getclock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_getclock Syntax"
+   }
+  ],
+  "pthread_condattr_getpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_getpshared Return Values"
+   }
+  ],
+  "pthread_condattr_getpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_getpshared Syntax"
+   }
+  ],
+  "pthread_condattr_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_init Return Values"
+   }
+  ],
+  "pthread_condattr_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_init Syntax"
+   }
+  ],
+  "pthread_condattr_setclock Returns": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_setclock Returns"
+   }
+  ],
+  "pthread_condattr_setclock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_setclock Syntax"
+   }
+  ],
+  "pthread_condattr_setpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_setpshared Return Values"
+   }
+  ],
+  "pthread_condattr_setpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_condattr_setpshared Syntax"
+   }
+  ],
+  "pthread_create Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_create Return Values"
+   }
+  ],
+  "pthread_detach Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_detach Return Values"
+   }
+  ],
+  "pthread_equal Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_equal Return Values"
+   }
+  ],
+  "pthread_exit Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_exit Return Values"
+   }
+  ],
+  "pthread_getconcurrency Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getconcurrency Return Values"
+   }
+  ],
+  "pthread_getconcurrency Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getconcurrency Syntax"
+   }
+  ],
+  "pthread_getschedparam Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getschedparam Return Values"
+   }
+  ],
+  "pthread_getschedparam Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getschedparam Syntax"
+   }
+  ],
+  "pthread_getspecific Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getspecific Return Values"
+   }
+  ],
+  "pthread_getspecific Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_getspecific Syntax"
+   }
+  ],
+  "pthread_join Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_join Return Values"
+   }
+  ],
+  "pthread_key_create Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_key_create Return Values"
+   }
+  ],
+  "pthread_key_create Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_key_create Syntax"
+   }
+  ],
+  "pthread_key_delete Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_key_delete Return Values"
+   }
+  ],
+  "pthread_key_delete Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_key_delete Syntax"
+   }
+  ],
+  "pthread_kill Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_kill Return Values"
+   }
+  ],
+  "pthread_mutex_consistent_np Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_consistent_np Return Values"
+   }
+  ],
+  "pthread_mutex_consistent_np Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_consistent_np Syntax"
+   }
+  ],
+  "pthread_mutex_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_destroy Return Values"
+   }
+  ],
+  "pthread_mutex_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_destroy Syntax"
+   }
+  ],
+  "pthread_mutex_getprioceiling Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_getprioceiling Return Values"
+   }
+  ],
+  "pthread_mutex_getprioceiling Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_getprioceiling Syntax"
+   }
+  ],
+  "pthread_mutex_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_init Return Values"
+   }
+  ],
+  "pthread_mutex_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_init Syntax"
+   }
+  ],
+  "pthread_mutex_lock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_lock Return Values"
+   }
+  ],
+  "pthread_mutex_lock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_lock Syntax"
+   }
+  ],
+  "pthread_mutex_reltimedlock_np Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_reltimedlock_np Return Values"
+   }
+  ],
+  "pthread_mutex_reltimedlock_np Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_reltimedlock_np Syntax"
+   }
+  ],
+  "pthread_mutex_setprioceiling Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_setprioceiling Return Values"
+   }
+  ],
+  "pthread_mutex_setprioceiling Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_setprioceiling Syntax"
+   }
+  ],
+  "pthread_mutex_timedlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_timedlock Return Values"
+   }
+  ],
+  "pthread_mutex_timedlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_timedlock Syntax"
+   }
+  ],
+  "pthread_mutex_trylock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_trylock Return Values"
+   }
+  ],
+  "pthread_mutex_trylock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_trylock Syntax"
+   }
+  ],
+  "pthread_mutex_unlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_unlock Return Values"
+   }
+  ],
+  "pthread_mutex_unlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutex_unlock Syntax"
+   }
+  ],
+  "pthread_mutexattr_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_destroy Return Values"
+   }
+  ],
+  "pthread_mutexattr_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_destroy Syntax"
+   }
+  ],
+  "pthread_mutexattr_getprioceiling Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getprioceiling Return Values"
+   }
+  ],
+  "pthread_mutexattr_getprioceiling Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getprioceiling Syntax"
+   }
+  ],
+  "pthread_mutexattr_getprotocol Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getprotocol Return Values"
+   }
+  ],
+  "pthread_mutexattr_getprotocol Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getprotocol Syntax"
+   }
+  ],
+  "pthread_mutexattr_getpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getpshared Return Values"
+   }
+  ],
+  "pthread_mutexattr_getpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getpshared Syntax"
+   }
+  ],
+  "pthread_mutexattr_getrobust_np Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getrobust_np Return Values"
+   }
+  ],
+  "pthread_mutexattr_getrobust_np Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_getrobust_np Syntax"
+   }
+  ],
+  "pthread_mutexattr_gettype Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_gettype Return Values"
+   }
+  ],
+  "pthread_mutexattr_gettype Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_gettype Syntax"
+   }
+  ],
+  "pthread_mutexattr_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_init Return Values"
+   }
+  ],
+  "pthread_mutexattr_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_init Syntax"
+   }
+  ],
+  "pthread_mutexattr_setprioceiling Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setprioceiling Return Values"
+   }
+  ],
+  "pthread_mutexattr_setprioceiling Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setprioceiling Syntax"
+   }
+  ],
+  "pthread_mutexattr_setprotocol Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setprotocol Return Values"
+   }
+  ],
+  "pthread_mutexattr_setprotocol Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setprotocol Syntax"
+   }
+  ],
+  "pthread_mutexattr_setpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setpshared Return Values"
+   }
+  ],
+  "pthread_mutexattr_setpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setpshared Syntax"
+   }
+  ],
+  "pthread_mutexattr_setrobust_np Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setrobust_np Return Values"
+   }
+  ],
+  "pthread_mutexattr_setrobust_np Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_setrobust_np Syntax"
+   }
+  ],
+  "pthread_mutexattr_settype Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_settype Return Values"
+   }
+  ],
+  "pthread_mutexattr_settype Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_mutexattr_settype Syntax"
+   }
+  ],
+  "pthread_once Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_once Return Values"
+   }
+  ],
+  "pthread_rwlock_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_destroy Return Values"
+   }
+  ],
+  "pthread_rwlock_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_destroy Syntax"
+   }
+  ],
+  "pthread_rwlock_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_init Return Values"
+   }
+  ],
+  "pthread_rwlock_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_init Syntax"
+   }
+  ],
+  "pthread_rwlock_rdlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_rdlock Return Values"
+   }
+  ],
+  "pthread_rwlock_rdlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_rdlock Syntax"
+   }
+  ],
+  "pthread_rwlock_timedrdlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_timedrdlock Return Values"
+   }
+  ],
+  "pthread_rwlock_timedrdlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_timedrdlock Syntax"
+   }
+  ],
+  "pthread_rwlock_timedwrlock Returns": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_timedwrlock Returns"
+   }
+  ],
+  "pthread_rwlock_timedwrlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_timedwrlock Syntax"
+   }
+  ],
+  "pthread_rwlock_tryrdlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_tryrdlock Return Values"
+   }
+  ],
+  "pthread_rwlock_tryrdlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_tryrdlock Syntax"
+   }
+  ],
+  "pthread_rwlock_trywrlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_trywrlock Return Values"
+   }
+  ],
+  "pthread_rwlock_trywrlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_trywrlock Syntax"
+   }
+  ],
+  "pthread_rwlock_unlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_unlock Return Values"
+   }
+  ],
+  "pthread_rwlock_unlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_unlock Syntax"
+   }
+  ],
+  "pthread_rwlock_wrlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_wrlock Return Values"
+   }
+  ],
+  "pthread_rwlock_wrlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlock_wrlock Syntax"
+   }
+  ],
+  "pthread_rwlockattr_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_destroy Return Values"
+   }
+  ],
+  "pthread_rwlockattr_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_destroy Syntax"
+   }
+  ],
+  "pthread_rwlockattr_getpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_getpshared Return Values"
+   }
+  ],
+  "pthread_rwlockattr_getpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_getpshared Syntax"
+   }
+  ],
+  "pthread_rwlockattr_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_init Return Values"
+   }
+  ],
+  "pthread_rwlockattr_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_init Syntax"
+   }
+  ],
+  "pthread_rwlockattr_setpshared Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_setpshared Return Values"
+   }
+  ],
+  "pthread_rwlockattr_setpshared Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_rwlockattr_setpshared Syntax"
+   }
+  ],
+  "pthread_self Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_self Return Values"
+   }
+  ],
+  "pthread_setcancelstate Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setcancelstate Return Values"
+   }
+  ],
+  "pthread_setcancelstate Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setcancelstate Syntax"
+   }
+  ],
+  "pthread_setcanceltype Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setcanceltype Return Values"
+   }
+  ],
+  "pthread_setcanceltype Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setcanceltype Syntax"
+   }
+  ],
+  "pthread_setconcurrency Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setconcurrency Return Values"
+   }
+  ],
+  "pthread_setconcurrency Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setconcurrency Syntax"
+   }
+  ],
+  "pthread_setschedparam Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setschedparam Return Values"
+   }
+  ],
+  "pthread_setschedparam Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setschedparam Syntax"
+   }
+  ],
+  "pthread_setschedprio Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setschedprio Return Values"
+   }
+  ],
+  "pthread_setschedprio Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setschedprio Syntax"
+   }
+  ],
+  "pthread_setspecific Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setspecific Return Values"
+   }
+  ],
+  "pthread_setspecific Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_setspecific Syntax"
+   }
+  ],
+  "pthread_sigmask Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_sigmask Return Values"
+   }
+  ],
+  "pthread_spin_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_destroy Return Values"
+   }
+  ],
+  "pthread_spin_destroy Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_destroy Syntax"
+   }
+  ],
+  "pthread_spin_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_init Return Values"
+   }
+  ],
+  "pthread_spin_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_init Syntax"
+   }
+  ],
+  "pthread_spin_lock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_lock Return Values"
+   }
+  ],
+  "pthread_spin_lock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_lock Syntax"
+   }
+  ],
+  "pthread_spin_trylock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_trylock Return Values"
+   }
+  ],
+  "pthread_spin_trylock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_trylock Syntax"
+   }
+  ],
+  "pthread_spin_unlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_unlock Return Values"
+   }
+  ],
+  "pthread_spin_unlock Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_spin_unlock Syntax"
+   }
+  ],
+  "pthread_testcancel Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_testcancel Return Values"
+   }
+  ],
+  "pthread_testcancel Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_testcancel Syntax"
+   }
+  ],
+  "race conditions": [
+   {
+    "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "race conditions"
+   }
+  ],
+  "raw man page": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw man page"
+   }
+  ],
+  "reader/writer": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reader/writer"
+   }
+  ],
+  "rw_sleep": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rw_sleep"
+   }
+  ],
+  "rw_tryrdlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rw_tryrdlock Return Values"
+   }
+  ],
+  "rw_trywrlock Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rw_trywrlock Return Values"
+   }
+  ],
+  "rwlock_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rwlock_destroy Return Values"
+   }
+  ],
+  "rwlock_init Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rwlock_init Return Values"
+   }
+  ],
+  "sched_yield Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_yield Return Values"
+   }
+  ],
+  "sem_destroy Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sem_destroy Return Values"
+   }
+  ],
+  "sem_init Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sem_init Syntax"
+   }
+  ],
+  "sem_post Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sem_post Syntax"
+   }
+  ],
+  "sem_trywait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sem_trywait Return Values"
+   }
+  ],
+  "sem_wait Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sem_wait Syntax"
+   }
+  ],
+  "sema_destroy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sema_destroy"
+   }
+  ],
+  "sema_timedwait": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sema_timedwait"
+   }
+  ],
+  "sema_trywait Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sema_trywait Return Values"
+   }
+  ],
+  "sema_wait": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sema_wait"
+   }
+  ],
+  "sleep rm": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sleep rm"
+   }
+  ],
+  "spin mtx": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "spin mtx"
+   }
+  ],
+  "sx_sleep": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sx_sleep"
+   }
+  ],
+  "system call:": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "system call:"
+   }
+  ],
+  "testing 12.2-2": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "testing 12.2-2"
+   }
+  ],
+  "thr_continue Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_continue Return Values"
+   }
+  ],
+  "thr_create Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_create Return Values"
+   }
+  ],
+  "thr_exit Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_exit Syntax"
+   }
+  ],
+  "thr_getprio Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_getprio Return Values"
+   }
+  ],
+  "thr_getspecific Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_getspecific Return Values"
+   }
+  ],
+  "thr_join": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_join"
+   }
+  ],
+  "thr_join Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_join Syntax"
+   }
+  ],
+  "thr_keycreate Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_keycreate Return Values"
+   }
+  ],
+  "thr_kill Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_kill Syntax"
+   }
+  ],
+  "thr_min_stack Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_min_stack Return Values"
+   }
+  ],
+  "thr_pool.c File": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool.c File"
+   }
+  ],
+  "thr_pool.h File": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool.h File"
+   }
+  ],
+  "thr_pool_create": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool_create"
+   }
+  ],
+  "thr_pool_destroy": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool_destroy"
+   }
+  ],
+  "thr_pool_queue": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool_queue"
+   }
+  ],
+  "thr_pool_wait": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_pool_wait"
+   }
+  ],
+  "thr_self Syntax": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_self Syntax"
+   }
+  ],
+  "thr_setprio Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_setprio Return Values"
+   }
+  ],
+  "thr_setspecific Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_setspecific Return Values"
+   }
+  ],
+  "thr_sigsetmask Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_sigsetmask Return Values"
+   }
+  ],
+  "thr_suspend Return Values": [
+   {
+    "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "thr_suspend Return Values"
+   }
+  ],
+  "trixie 12.2-2": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trixie 12.2-2"
+   }
+  ],
+  "unstable": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable"
+   }
+  ],
+  "unstable 12.2-2": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable 12.2-2"
+   }
+  ],
+  "wakeup_one": [
+   {
+    "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+    "via": "authority-finds.py (lock.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wakeup_one"
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+# Rejected from the color-space Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- ANPA (suggested: race) — ANPA is a news/ink color standard body; ANPA colors are a palette, not clearly a color space
+- HLG (suggested: race) — HLG is a transfer function, not a color space
+- ICC profile (suggested: leak) — ICC profile is a file format describing color, not a named color space
+- MAC (suggested: heisenbug) — MAC is not a color space; Mac disambiguation
+
+## 2026-12-07
+
+- ISO/IEC 23001-8:2016 (suggested: heisenbug) — ISO standard document identifier, not a color space.
+- ISO/IEC 23091-1:2018 (suggested: heisenbug) — ISO standard document identifier, not a color space.
+- ISO/IEC 23091-2:2019 (suggested: heisenbug) — ISO standard document identifier, not a color space.
+- ISO/IEC 23091-2:2021 (suggested: heisenbug) — ISO standard document identifier, not a color space.
+- ITU-T H.273 (suggested: heisenbug) — ITU-T specification identifier, not a color space.
+- Standard RGB color spaces (suggested: npe) — Generic page title, not a specific color space.
+- colimg (suggested: heisenbug) — colimg is a V4L2 doc label, not a color space.
+- colour.models.exponent_function_monitor_curve (suggested: heisenbug) — Python function name, not a colour space.
+- colour.models.log_decoding_Log2 (suggested: heisenbug) — Generic function name, not an identifiable colour space.
+- Log2 | colour.models.log_encoding_Log2 (suggested: heisenbug) — Log2 is binary logarithm, not a color space.
+- Basic Logarithmic Function | colour.models.logarithmic_function_basic (suggested: heisenbug) — Generic logarithmic function, not a color space.
+- Camera Logarithmic Function | colour.models.logarithmic_function_camera (suggested: heisenbug) — Generic camera log function family, not a named color space.
+- Quasilog | colour.models.logarithmic_function_quasilog (suggested: heisenbug) — Generic quasilog function, not a color space.
+- BT.2020 OETF | colour.models.oetf_BT2020 (suggested: race) — An OETF function, not a color space.
+- BT.601 OETF | colour.models.oetf_BT601 (suggested: leak) — An OETF function, not a color space.
+- BT.709 OETF | colour.models.oetf_BT709 (suggested: npe) — An OETF function, not a color space.
+- H.273 IEC 61966-2 OETF | colour.models.oetf_H273_IEC61966_2 (suggested: heisenbug) — An OETF function, not a color space.
+- H.273 Log OETF | colour.models.oetf_H273_Log (suggested: heisenbug) — An OETF function, not a color space.
+- H.273 LogSqrt OETF | colour.models.oetf_H273_LogSqrt (suggested: heisenbug) — An OETF function, not a color space.
+- SMPTE 240M OETF | colour.models.oetf_SMPTE240M (suggested: heisenbug) — An OETF function, not a color space.
+- Inverse ARIB STD-B67 OETF | colour.models.oetf_inverse_ARIBSTDB67 (suggested: race) — Inverse function, not a color space.
+- Inverse BT.2020 OETF | colour.models.oetf_inverse_BT2020 (suggested: leak) — Inverse function, not a color space.
+- Inverse BT.2100 HLG OETF | colour.models.oetf_inverse_BT2100_HLG (suggested: race) — Inverse function, not a color space.
+- Inverse BT.2100 PQ OETF | colour.models.oetf_inverse_BT2100_PQ (suggested: race) — Inverse function, not a color space.
+- Inverse BT.601 OETF | colour.models.oetf_inverse_BT601 (suggested: leak) — Inverse function, not a color space.
+- Inverse BT.709 OETF | colour.models.oetf_inverse_BT709 (suggested: npe) — Inverse function, not a color space.
+- Inverse Blackmagic Film Generation 5 OETF | colour.models.oetf_inverse_BlackmagicFilmGeneration5 (suggested: heisenbug) — Inverse function, not a color space.
+- Inverse DaVinci Intermediate OETF | colour.models.oetf_inverse_DaVinciIntermediate (suggested: race) — Inverse function, not a color space.
+- Inverse H.273 IEC 61966-2 OETF | colour.models.oetf_inverse_H273_IEC61966_2 (suggested: heisenbug) — Inverse function, not a color space.
+- Inverse H.273 Log OETF | colour.models.oetf_inverse_H273_Log (suggested: heisenbug) — Inverse function, not a color space.
+- Inverse H.273 LogSqrt OETF | colour.models.oetf_inverse_H273_LogSqrt (suggested: heisenbug) — Inverse function, not a color space.
+- BT.2100 HLG OOTF | colour.models.ootf_BT2100_HLG (suggested: race) — An OOTF function, not a color space.
+- BT.2100 PQ OOTF | colour.models.ootf_BT2100_PQ (suggested: race) — An OOTF function, not a color space.
+- Inverse BT.2100 HLG OOTF | colour.models.ootf_inverse_BT2100_HLG (suggested: race) — Inverse OOTF function, not a color space.
+- Inverse BT.2100 PQ OOTF | colour.models.ootf_inverse_BT2100_PQ (suggested: race) — Inverse OOTF function, not a color space.

@@ -5,20 +5,21 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 ## Off-by-one
 - array | dynamic array | vector | FBVector | ArrayList | std::vector | Vec | growable array | resizable array | arrays | Array (data structure) | Array (data type) | Array data structure
 - list | lists | List (abstract data type)
-- hash table | hash map | hashmap | map | dictionary | dict | associative array | StringMap | unordered_map | concurrent_hash_map | HashSet | Concurrent hash table
+- hash table | hash map | hashmap | map | dictionary | dict | associative array | StringMap | unordered_map | concurrent_hash_map | HashSet | Concurrent hash table | Scatter storage
 - set | Set (abstract data type)
-- tree | trees | Tree (abstract data type) | Tree (data structure) | Tree structure | red-black tree | rb tree | rbtree | TreeMap | TreeSet | RBT | radix tree | patricia tree | patricia trie | compact prefix tree | rax | rax tree
-- stack | call stack | LifoQueue | LIFO | Stack (abstract data type)
+- tree | trees | Tree (abstract data type) | Tree (data structure) | Tree structure | red-black tree | rb tree | rbtree | TreeMap | TreeSet | RBT | radix tree | patricia tree | patricia trie | compact prefix tree | rax | rax tree | Compact trie | symmetric binary B-tree
+- stack | call stack | LifoQueue | LIFO | Stack (abstract data type) | pushdown store
 - queue | fifo queue | ConcurrentLinkedQueue | LinkedBlockingQueue | ArrayBlockingQueue | SimpleQueue | FIFO | Queue (abstract data type)
-- graph | DirectedGraph | graphs | Graph (abstract data type) | Graph (data structure)
+- graph | DirectedGraph | graphs | Graph (abstract data type) | Graph (data structure) | digraph
 - tuple
+- String (auto)
 
 ## Null pointer exception
 - linked list | singly linked list | single-linked list | Non-blocking linked list
 - binary tree | BT | Left-child right-sibling binary tree
 - heap | binary heap | heap queue | Heap (data structure)
 - priority queue | PriorityBlockingQueue | PQ
-- trie | prefix tree
+- trie | prefix tree | digital tree
 - B-tree | btree | b-tree index | btree_map | btree_set
 - B+ tree | b+tree | bplus tree
 - bit array | bitmap | bitset | bit vector | write-intent bitmap
@@ -35,7 +36,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - matrix | 2D array (auto)
 - sorted array (auto)
 - parse tree (auto)
-- self-balancing binary search tree (auto)
+- self-balancing binary search tree | Balanced binary search tree | Balanced binary tree | Balanced tree | height-balanced tree (auto)
 - linked data structure (auto)
 - search tree (auto)
 - edge list (auto)
@@ -47,6 +48,16 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
   note: The probabilistic set everyone reaches for to sound clever — which is why everyone says it.
 - bit field (auto)
 - circular linked list (auto)
+- Complete binary tree (auto)
+- full binary tree (auto)
+- ordered array (auto)
+- ordered linked list (auto)
+- ordered tree (auto)
+- Struct (auto)
+- Undirected graph (auto)
+- Weighted graph (auto)
+- perfect binary tree (auto)
+- Rooted tree (auto)
 
 ## Memory leak
 - doubly linked list | double linked list | list_head | IntrusiveList | DLL
@@ -61,7 +72,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - suffix array
 - splay tree
 - k-d tree | kd tree | kd-tree
-- quadtree
+- quadtree | quadtrie
 - octree
 - R-tree | rtree | r-tree index
 - interval tree
@@ -72,7 +83,7 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - cuckoo filter
 - count-min sketch
 - HyperLogLog
-- DAWG | directed acyclic word graph
+- DAWG | directed acyclic word graph | Compact DAWG
 - scatter-gather list | scatter list | scatter-gather table | sg list | gather list
 - partition table
 - free list
@@ -92,22 +103,39 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - ternary tree (auto)
 - binary space partitioning tree | BSP tree (auto)
 - scene graph (auto)
-- binary decision diagram (auto)
+- binary decision diagram | ROBDD (auto)
 - sparse matrix (auto)
 - bitboard (auto)
 - MinHash (auto)
 - routing table (auto)
 - file allocation table (auto)
+- Collection (auto)
+- Bag (auto)
+- Binomial tree (auto)
+- Extended binary tree (auto)
+- Separate chaining | external chaining (auto)
+- forward index (auto)
+- multiway search tree (auto)
+- multiway tree (auto)
+- jagged array | ragged matrix (auto)
+- Sorted list (auto)
+- Succinct data structure (auto)
+- Dynamic hash table (auto)
+- Labeled graph (auto)
+- persistent data structure | persistant data structure (auto)
+- Right-threaded binary tree | right-threaded tree (auto)
+- Robin Hood hashing (auto)
+- Sparse array (auto)
 
 ## Race condition
 - Fenwick tree | binary indexed tree | BIT
 - rope | Rope (data structure)
-- treap
+- treap | randomized search tree
 - Fibonacci heap
-- binomial heap
+- binomial heap | Binomial queue
 - pairing heap
 - leftist heap
-- d-ary heap
+- d-ary heap | k-ary heap
 - hash array mapped trie | hamt
 - XArray
   note: The Linux kernel's resizable-array replacement for the radix tree.
@@ -157,6 +185,25 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - distributed hash table (auto)
 - expression tree (auto)
 - perfect hash table (auto)
+- d-left hashing | 2-left hashing (auto)
+- Fibonacci tree (auto)
+- SSTable (auto)
+- calendar queue (auto)
+- digital search tree (auto)
+- grid file (auto)
+- hB-tree (auto)
+- inverse suffix array (auto)
+- inversion list (auto)
+- k²-tree (auto)
+- linear quadtree (auto)
+- monotone priority queue (auto)
+- orthogonal list | orthogonal lists (auto)
+- Ordered Binary Decision Diagram | OBDD (auto)
+- Forest (auto)
+- Fully inverted index | full inverted index (auto)
+- k-way tree (auto)
+- Oriented tree (auto)
+- perfect hashing (auto)
 
 ## Heisenbug
 - skew heap
@@ -347,6 +394,36 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - alternating decision tree (auto)
 - inverted page table (auto)
 - inode table (auto)
+- BANG file (auto)
+- BV-tree (auto)
+- EXCELL (auto)
+- IBLT (auto)
+- PLOP-hashing (auto)
+- SBB tree (auto)
+- Always-go-left hashing (auto)
+- Blind trie (auto)
+- buddy tree (auto)
+- cactus stack (auto)
+- confluently persistent data structure (auto)
+- discrete interval encoding tree (auto)
+- multilayer grid file (auto)
+- Saguaro stack (auto)
+- Spiral storage (auto)
+- Twin grid file (auto)
+- Two-level grid file (auto)
+- 2-way chaining (auto)
+- Bottom-up skew heap | Bottom-up skew (auto)
+- Kinetic data structures (auto)
+- LCFS hashing (auto)
+- Partition refinement (auto)
+- Random-access list (auto)
+- Rank-pairing heap | Rank-pairing [ 16 ] (auto)
+- Suffix automaton | SAM (auto)
+- Order-preserving minimal perfect hashing (auto)
+- partially persistent data structure (auto)
+- perfect k-ary tree (auto)
+- Reduced Ordered Binary Decision Diagram (auto)
+- Topology tree (auto)
 
 ## Bit Flip
 - fusion tree
@@ -358,86 +435,27 @@ id: data-structure · domain: data-graphics-algorithms · status: approved
 - PQ tree (suggested: heisenbug)
 - SPQR tree (suggested: heisenbug)
 - Enfilade (Xanadu) (suggested: heisenbug)
-- d-left hashing | 2-left hashing (suggested: race)
-- Aho-Corasick automaton | Aho-Corasick (suggested: leak)
-- BANG file (suggested: heisenbug)
-- BV-tree (suggested: heisenbug)
 - Blockchain (suggested: npe)
-- Collection (suggested: leak)
-- EXCELL (suggested: heisenbug)
-- Fibonacci tree (suggested: race)
-- IBLT (suggested: heisenbug)
-- P-tree (suggested: heisenbug)
-- PLOP-hashing (suggested: heisenbug)
-- ROBDD (suggested: heisenbug)
-- Rapidly-exploring random tree (suggested: heisenbug)
-- SBB tree (suggested: heisenbug)
-- SSTable (suggested: race)
-- Always-go-left hashing (suggested: heisenbug)
-- Bag (suggested: leak)
-- Balanced binary search tree (suggested: npe)
-- Balanced binary tree (suggested: npe)
-- Balanced tree (suggested: npe)
-- Binomial queue (suggested: race)
-- Binomial tree (suggested: leak)
-- Blind trie (suggested: heisenbug)
 - Block addressing index (suggested: heisenbug)
 - Boundary representation | boundary-based representation (suggested: heisenbug)
 - bounded queue (suggested: leak)
 - bounded stack (suggested: leak)
 - bucket array (suggested: race)
-- buddy tree (suggested: heisenbug)
-- cactus stack (suggested: heisenbug)
-- calendar queue (suggested: race)
-- Compact DAWG (suggested: race)
-- Compact trie (suggested: leak)
-- Complete binary tree (suggested: npe)
 - Complete k-ary tree (suggested: race)
-- concurrent data structure (suggested: race)
-- confluently persistent data structure (suggested: heisenbug)
-- digital search tree (suggested: race)
-- digital tree (suggested: race)
-- digraph (suggested: leak)
-- discrete interval encoding tree (suggested: heisenbug)
 - Dyadic tree (suggested: heisenbug)
-- Extended binary tree (suggested: leak)
-- Separate chaining | external chaining (suggested: leak)
-- forward index (suggested: leak)
-- full binary tree (suggested: npe)
-- grid file (suggested: race)
-- hB-tree (suggested: race)
-- height-balanced tree (suggested: leak)
-- inverse suffix array (suggested: race)
-- inversion list (suggested: race)
 - jump list (suggested: race)
-- k-ary heap (suggested: leak)
-- k²-tree (suggested: race)
-- linear quadtree (suggested: race)
-- monotone priority queue (suggested: race)
-- multilayer grid file (suggested: heisenbug)
-- multiway search tree (suggested: leak)
-- multiway tree (suggested: leak)
-- ordered array (suggested: npe)
-- ordered linked list (suggested: npe)
-- ordered tree (suggested: npe)
-- oriented graph (suggested: leak)
-- orthogonal list | orthogonal lists (suggested: race)
 - proper binary tree (suggested: leak)
-- property list (suggested: race)
-- quadtrie (suggested: race)
-- jagged array | ragged matrix (suggested: leak)
-- randomized search tree (suggested: race)
-- Saguaro stack (suggested: heisenbug)
-- Scatter storage (suggested: race)
-- Sorted list (suggested: leak)
-- Spiral storage (suggested: heisenbug)
 - Square matrix (suggested: npe)
-- Strictly lower triangular matrix (suggested: heisenbug)
-- Strictly upper triangular matrix (suggested: heisenbug)
-- String (suggested: off-by-one)
-- Struct (suggested: npe)
-- Twin grid file (suggested: heisenbug)
-- Two-level grid file (suggested: heisenbug)
-- Undirected graph (suggested: npe)
 - Upper triangular matrix (suggested: heisenbug)
-- Weighted graph (suggested: npe)
+- Edge-weighted graph (suggested: leak)
+- oblivious binary decision diagram (suggested: heisenbug)
+- point access method (suggested: heisenbug)
+- weighted digraph (suggested: leak)
+- fixed-grid method (suggested: heisenbug)
+- Interval union-split-find (suggested: race)
+- LCRS binary tree (suggested: race)
+- Last-Come First-Served Hashing (suggested: race)
+- MODIFIND (suggested: heisenbug)
+- Oblivious data structure (suggested: race)
+- Unbalanced binary search tree (suggested: npe)
+- invertible Bloom lookup table (suggested: race)

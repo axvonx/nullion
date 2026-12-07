@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.wikipedia.org/wiki/Category:Game_artificial_intelligence",
+   "why": "Wikipedia category for game AI, with 54 pages and 10 subcategories. It names techniques such as behavior trees, GOAP, Monte Carlo tree search, A*, and the AI director."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_video_games",
+   "why": "Main Wikipedia article on game AI. Its sections list and link the main NPC techniques: FSMs, pathfinding, behavior trees, MCTS, dynamic difficulty adjustment, and procedural generation."
+  },
+  {
+   "url": "https://www.gameaipro.com/",
+   "why": "Index of every chapter in the Game AI Pro books, each naming an engine or industry technique. Examples are utility AI, HTN planning, influence maps, tactical position selection, and GOAP variants."
+  },
+  {
+   "url": "https://github.com/404area/awesome-game-ai",
+   "why": "Curated 'awesome' list of game AI resources, grouped by technique: pathfinding, decision making, planning, learning, and others."
+  },
+  {
+   "url": "https://andrewaltimit.github.io/Documentation/docs/ai-ml/game-ai.html",
+   "why": "Reference page covering many game AI systems: FSMs, behavior trees, GOAP, utility AI, steering, pathfinding, influence maps, and more."
+  },
+  {
+   "url": "https://www.academia.edu/71145504/Behavior_Selection_Algorithms_An_Overview",
+   "why": "Survey chapter by Dawe et al. that lists the main behavior-selection techniques used for NPCs: FSMs, HFSMs, behavior trees, utility systems, GOAP, and HTN."
+  }
+ ]
+}

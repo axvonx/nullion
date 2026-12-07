@@ -1,0 +1,448 @@
+{
+ "Best-Bin-First": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+   "text": "best bin first",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cluster with Auctions for Vector Search": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Cluster with Auctions for Vector Search",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dolphinn": [
+  {
+   "source": "https://github.com/erikbern/ann-benchmarks",
+   "text": "DolphinnPy",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EMVB": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Efficient Multi-vector Dense Retrieval with Bit Vectors",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Elastiknn": [
+  {
+   "source": "https://github.com/erikbern/ann-benchmarks",
+   "text": "Elastiknn",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/currentslab/awesome-vector-search",
+   "text": "Elastiknn",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Elastiknn L2LSH": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "elastiknn-l2lsh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FAISS IVF": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "faiss-ivf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Faiss + Intel SVS": [
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "CPU Faiss + Intel SVS",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Faiss with NVIDIA cuVS": [
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "GPU Faiss + NVIDIA cuVS",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GNAT": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Glass": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HNSW": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "luceneknn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hora": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IVF-PQ": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "faiss-ivfpqfs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IVF-SQ": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IVFADC": [
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "IVFADC",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IVFADC+R": [
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "IVFADC+R",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IVFPQR": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Intel SVS": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JVector": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Knowhere": [
+  {
+   "source": "https://github.com/erikbern/ann-benchmarks",
+   "text": "Knowhere",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LEANN": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LSH": [
+  {
+   "source": "batch-00.txt line 38",
+   "text": "IndexLSH",
+   "under": "facebookresearch/faiss/faiss (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "Binary LSH codes",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LeanVec": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MRPT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MinHash": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Nearest_neighbor_search",
+   "text": "MinHash",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Multiscale Quantization": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Multiscale quantization for fast similarity search",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "N2": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/currentslab/awesome-vector-search",
+   "text": "TOROS N2",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NGT-ONNG": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NGT-PANNG": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NGT-qg": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "NGT-qg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NearPy": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PDX": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PilotANN": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "PilotANN",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Practical near neighbor search via group testing": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Practical near neighbor search via group testing",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Projective Clustering Product Quantization": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Projective Clustering Product Quantization",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PyNNDescent": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "pynndescent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RAFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RPForest": [
+  {
+   "source": "https://github.com/erikbern/ann-benchmarks",
+   "text": "RPForest",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Residual Quantization": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Residual Quantization with Implicit Neural Codebooks": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Residual Quantization with Implicit Neural Codebooks",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SW-graph": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Scalable Nearest Neighbor Search with Compact Codes": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Scalable Nearest Neighbor Search with Compact Codes",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scalar Quantizer": [
+  {
+   "source": "https://github.com/facebookresearch/faiss/wiki/Faiss-indexes",
+   "text": "Scalar quantizer",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Unsupervised Online Hashing with Multi-Bit Quantization": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Unsupervised Online Hashing with Multi-Bit Quantization",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VQLite": [
+  {
+   "source": "https://github.com/currentslab/awesome-vector-search",
+   "text": "VQLite",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "VSAG": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vald": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Voy": [
+  {
+   "source": "https://github.com/currentslab/awesome-vector-search",
+   "text": "Voy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Voyager": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WoW": [
+  {
+   "source": "https://github.com/dangkhoasdc/awesome-vector-database",
+   "text": "Approximate Nearest Neighbor Search with Window Filters",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "arroy": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "cuVS": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "datasketch": [
+  {
+   "source": "https://ann-benchmarks.com/",
+   "text": "datasketch",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "nanopq": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pgvectorscale": [
+  {
+   "source": "https://github.com/erikbern/ann-benchmarks",
+   "text": "PGVectorScale",
+   "via": "authority-finds.py (approximate-nearest-neighbor-index.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

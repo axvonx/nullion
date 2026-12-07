@@ -713,6 +713,8 @@ id: well-known-port · domain: os-systems · status: draft
 - 9418 | git (auto)
 - 8554 | rtsp-alt (auto)
 - 9090 | websm | zeus-admin (auto)
+- 901 | samba-swat | SWAT (auto)
+- 126 | unitary (auto)
 
 ## Bit Flip
 - 33434 | traceroute
@@ -734,10 +736,7 @@ id: well-known-port · domain: os-systems · status: draft
 - 3493 | NUT | Network UPS Tools (suggested: heisenbug)
 - 5351 | NAT-PMP (suggested: heisenbug)
 - 5631 | pcanywheredata | pcAnywhere (suggested: heisenbug)
-- 5632 | pcanywherestat (suggested: heisenbug)
 - 9001 | tor-orport (suggested: heisenbug)
-- 901 | samba-swat | SWAT (suggested: heisenbug)
-- 126 | unitary (suggested: heisenbug)
 - 300 | tacacss (suggested: heisenbug)
 - 3301 | tarantool (suggested: heisenbug)
 - 8000 (HTTP alternate) | 8000 (suggested: leak)

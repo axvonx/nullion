@@ -308,3 +308,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/computational-model.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): Artificial neural network, Recurrent neural network, Abstract rewriting system, Accumulator machine, Communicating X-machine, Deterministic Büchi automaton, External memory model, General recursive functions, Generalized Büchi automaton, Linear context-free rewriting systems, Membrane computing, Multidimensional Turing machine, Nondeterministic Büchi automaton, Nondeterministic pushdown automaton, Oblivious RAM, One-instruction set computer, Parity automaton, Partial combinatory algebra, Positive range concatenation grammar, Post machine, Rabin automaton, Semi-deterministic Büchi automaton, Streett automaton, Topological quantum computer, Transition system, Visibly pushdown automaton, Weak Büchi automaton, Alternating automaton, Deterministic automaton, range concatenation grammar, sequential machine, Peptide computing.
+- Folded into an existing answer as an alias (3): Deterministic Turing machine -> Turing machine, quantum finite automata -> quantum finite automaton, two-way finite automata -> two-way finite automaton.
+- Rejected to design/inbox-rejected/computational-model.md: 2.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:30 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): log-space transducer (It is a transducer used to define log-space reductions, not a standalone model of computation; the only article found is about log-space reduction, which falls under complexity results.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Abstract machine, Augmented marked graph, Counter-free automaton, P′′, ω-automaton.
+- Folded into an existing answer as an alias (1): Deterministic context-free automaton -> pushdown automaton.
+- Rejected to design/inbox-rejected/computational-model.md: 1.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).

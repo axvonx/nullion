@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders",
+   "why": "Wikipedia comparison tables naming many bootloaders and boot managers (GRUB, LILO, SYSLINUX, U-Boot, rEFInd, systemd-boot, NTLDR, BOOTMGR, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Boot_loaders",
+   "why": "Wikipedia category listing boot loader articles (16 pages, plus the 'Free boot loaders' subcategory of 17)"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Arch_boot_process",
+   "why": "ArchWiki boot loader feature comparison table, one row per Linux boot loader"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Category:Boot_loaders",
+   "why": "ArchWiki category of boot loader pages (about 12, e.g. GRUB, Limine, rEFInd, Syslinux, systemd-boot)"
+  },
+  {
+   "url": "https://wiki.gentoo.org/wiki/Category:Bootloaders",
+   "why": "Gentoo Wiki category of bootloader pages (about 86 pages, which include translations and subpages)"
+  },
+  {
+   "url": "https://wiki.osdev.org/Bootloaders",
+   "why": "OSDev wiki category of bootloader pages (about 37), including hobby-OS loaders"
+  }
+ ]
+}

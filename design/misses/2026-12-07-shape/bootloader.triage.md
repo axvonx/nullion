@@ -1,0 +1,177 @@
+# Missed-guess triage: bootloader.md (2026-12-07)
+
+## bootloader · Name a bootloader
+
+- OpeniBoot (×1): already in the bank
+- /boot partition (×1): not an answer: A disk partition that stores boot files, not a bootloader program.
+- Acronis International GmbH (×1): not an answer: A software company, not a bootloader.
+- American Megatrends AMIBIOS (×1): not an answer: A BIOS firmware implementation rather than a bootloader.
+- Arch boot process#Boot loader (×1): not an answer: A wiki section heading, not a named bootloader.
+- Boot Camp (×1): not an answer: Apple's dual-boot setup utility rather than a bootloader.
+- Boot loaders (×1): not an answer: A generic plural noun, not a specific named bootloader.
+- Booting process of Android devices (×1): not an answer: A description of a boot process, not a bootloader.
+- Bootloader (×1): not an answer: The generic category name, not a specific bootloader.
+- Btrfs multi-device file system (×1): not an answer: A filesystem feature, not a bootloader.
+- Common Firmware Environment (×1): **to the Inbox** as Common Firmware Environment (heisenbug): Broadcom's firmware and bootloader used on embedded MIPS and ARM systems.
+- Comparison of bootloaders (×1): not an answer: A reference article title, not a bootloader.
+- Compatibility Support Module (×1): not an answer: A UEFI component providing legacy BIOS compatibility, not a bootloader.
+- Do not confuse with Linux firmware (×1): not an answer: A disambiguation note, not a bootloader.
+- Démarrage sécurisé (×1): not an answer: French for Secure Boot, a firmware security feature rather than a bootloader.
+- EFI stub (×1): not an answer: A Linux kernel feature for direct UEFI booting, not a standalone bootloader.
+- EFI stub/en (×1): not an answer: A localized wiki subpage, not a bootloader.
+- EFI stub/es (×1): not an answer: A localized wiki subpage, not a bootloader.
+- EFI stub/hu (×1): not an answer: A localized wiki subpage, not a bootloader.
+- EFI stub/ja (×1): not an answer: A localized wiki subpage, not a bootloader.
+- Early Userspace in Arch Linux (×1): not an answer: A wiki article about initramfs and early userspace, not a bootloader.
+- Embedded Handbook/Bootloaders (×1): not an answer: A wiki page title, not a bootloader.
+- Embedded Handbook/Bootloaders/Das U-Boot (×1): not an answer: A wiki page path rather than the bootloader name itself.
+- Embedded Handbook/Bootloaders/NeTTrom (×1): not an answer: A wiki page path rather than the bootloader name itself.
+- Embedded Handbook/Bootloaders/RedBoot (×1): not an answer: A wiki page path rather than the bootloader name itself.
+- Embedded Handbook/Bootloaders/SH-LILO (×1): not an answer: A wiki page path rather than the bootloader name itself.
+- FS#21733 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#38750 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#46856 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#51879 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#58137 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#59047 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- FS#79857 (×1): not an answer: An Arch Linux Flyspray bug tracker issue ID, not a bootloader.
+- Flicker Free Boot (×1): not an answer: A Linux boot-experience feature/topic rather than a named bootloader program.
+- GPL-2.0-or-later (×1): not an answer: An SPDX software license identifier, not a bootloader.
+- GPL-3.0-or-later (×1): not an answer: An SPDX software license identifier, not a bootloader.
+- GPT partition automounting (×1): not an answer: A partitioning/systemd feature rather than a bootloader.
+- GRUB Error Reference (×1): not an answer: A documentation page title, not a bootloader program.
+- GRUB on Open Firmware (×1): not an answer: A documentation page title, not a bootloader program.
+- GRUB/Advanced storage (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB/Chainloading (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB/Configuration variables (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB/EFI examples (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB/Tips and tricks (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB/Troubleshooting (×1): not an answer: A wiki subpage title about GRUB, not a bootloader.
+- GRUB2 Migration/cs (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/en (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/es (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/fr (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/hu (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/ja (×1): not an answer: A translated wiki page title, not a bootloader.
+- GRUB2 Migration/ko (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Migration/pl (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Migration/pt-br (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Migration/ru (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Migration/zh-cn (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/de (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/en (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/es (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/fr (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/hu (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/ja (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/ko (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/pt-br (×1): not an answer: Documentation page title, not a named bootloader program.
+- GRUB2 Quick Start/ru (×1): not an answer: Documentation page title, not a named bootloader program.
+- Hybrid firmware bootloader (×1): not an answer: Generic descriptive phrase rather than a named bootloader program.
+- Hybrid partition table (×1): not an answer: Disk partitioning scheme, not a bootloader.
+- IBM PC (×1): not an answer: Personal computer hardware platform, not a bootloader.
+- ISO 9660 (×1): not an answer: Optical disc filesystem standard, not a bootloader.
+- Inside the Linux boot process (×1): not an answer: Article title, not a named bootloader program.
+- LGPL-2.1-or-later (×1): not an answer: Software license identifier, not a bootloader.
+- LGPL-3.0-or-later (×1): not an answer: Software license identifier, not a bootloader.
+- LVM or encryption can not be used for root volume (×1): not an answer: Error or documentation message, not a bootloader.
+- Learn how and when to remove these messages (×1): not an answer: Wiki maintenance banner text, not a bootloader.
+- Learn how and when to remove this message (×1): not an answer: Wiki maintenance banner text, not a bootloader.
+- Modern CPUs have a backstage cast (×1): not an answer: This is a descriptive sentence rather than a named bootloader.
+- MultiProcessor Specification (×1): not an answer: This is a hardware specification, not a bootloader program.
+- PC Boot Process (×1): not an answer: This describes the boot process in general rather than a named bootloader.
+- Persistent block device naming (×1): not an answer: This is a storage naming convention, not a bootloader.
+- Preboot Execution Environment (×1): not an answer: PXE is a network booting specification/environment rather than a specific bootloader program.
+- Preboot Execution Environment gPXE (×1): the model's name 'gPXE' is already in the bank: gPXE is an open-source PXE network bootloader (the predecessor to iPXE).
+- QEMU/Guest/CLI approach (×1): not an answer: This is a documentation page title, not a bootloader.
+- Remote Initial Program Load (×1): not an answer: RIPL is a network boot protocol rather than a named bootloader program.
+- Run-Time Abstraction Services (×1): not an answer: RTAS is a PowerPC firmware abstraction interface, not a bootloader.
+- SCSI/SATA/AHCI (×1): not an answer: These are storage bus and controller standards, not bootloaders.
+- Secure Boot (×1): not an answer: Secure Boot is a UEFI security standard, not a bootloader.
+- Secure Boot/GRUB (×1): not an answer: This is a documentation subpage title rather than the name of a bootloader.
+- Supports loading UEFI file system drivers (×1): not an answer: This is a feature description, not a bootloader.
+- Systemd/systemd-boot (×1): the model's name 'systemd-boot' is already in the bank: systemd-boot is a widely used UEFI boot manager included with systemd.
+- The actual boot loader is launched (×1): not an answer: This is a prose sentence rather than a named bootloader.
+- The words BIOS and UEFI are often used instead of firmware (×1): not an answer: This is a prose sentence rather than a named bootloader.
+- This list may not reflect recent changes (×1): not an answer: This is a wiki notice banner, not a bootloader.
+- Trimslice U-Boot (×1): not an answer: This refers to a device-specific page for U-Boot rather than a distinct bootloader.
+- UEFI Dual boot with Windows 7/8 (×1): not an answer: This is a tutorial title, not a bootloader.
+- UEFI file system drivers (×1): not an answer: These are firmware drivers, not a bootloader.
+- UEFI specification version 2.11 (×1): not an answer: This is a firmware specification, not a bootloader.
+- Unified Extensible Firmware Interface (×1): not an answer: UEFI is a firmware interface specification, not a bootloader.
+- Unified kernel image (×1): not an answer: A UKI is a combined kernel/initrd executable image format, not a bootloader.
+- User:Egberts/Drafts/Libvirt/QEMU guest (×1): not an answer: This is a wiki user draft page title, not a bootloader.
+- User:Pietinger/Tutorials/Boot kernel via UEFI (×1): not an answer: This is a wiki user tutorial page title, not a bootloader.
+- User:Vaukai/EFI stub (×1): not an answer: A wiki user subpage title rather than a named bootloader program.
+- Wikipedia:Booting process of Linux (×1): not an answer: A Wikipedia article title rather than a bootloader.
+- Wikipedia:Comparison of boot loaders (×1): not an answer: A Wikipedia article title rather than a bootloader.
+- Wikipedia:Kernel (×1): not an answer: A Wikipedia article title rather than a bootloader.
+- Wikipedia:initramfs (×1): not an answer: A Wikipedia article title rather than a bootloader.
+- archlinux/packaging/packages/grub#7 (×1): not an answer: A GitLab issue reference for Arch Linux packaging rather than a bootloader.
+- bashrc (×1): not an answer: A Bash shell configuration script, not a bootloader.
+- booster (×1): not an answer: An initramfs generator for Linux rather than a bootloader.
+- boot code from the Master Boot Record (×1): not an answer: A generic description of MBR boot code rather than a named bootloader.
+- boot loader (×1): not an answer: The generic category name rather than a specific bootloader.
+- boot loaders (×1): not an answer: The plural generic category name rather than a specific bootloader.
+- boot manager (×1): not an answer: A generic term for boot-selection software rather than a named bootloader.
+- bootloader (×1): not an answer: The generic category name rather than a specific bootloader.
+- bootup (×1): not an answer: A generic term for the system startup process, not a bootloader.
+- category (×1): not an answer: A generic word, not a bootloader.
+- causes issues (×1): not an answer: A descriptive phrase, not a bootloader.
+- chain loading (×1): not an answer: A booting technique rather than a named bootloader program.
+- cpio (×1): not an answer: An archive utility and file format, not a bootloader.
+- desktop environment (×1): not an answer: A type of graphical user interface, not a bootloader.
+- device mapper (×1): not an answer: A Linux kernel framework for block devices, not a bootloader.
+- display manager (×1): not an answer: A graphical login manager, not a bootloader.
+- dracut (×1): not an answer: An initramfs generator rather than a bootloader.
+- español (×1): not an answer: A language name, not a bootloader.
+- français (×1): not an answer: A language name, not a bootloader.
+- fsck (×1): not an answer: A filesystem consistency check utility, not a bootloader.
+- fscrypt (×1): not an answer: fscrypt is a Linux filesystem encryption tool and kernel feature, not a bootloader.
+- fstab (×1): not an answer: fstab is a Unix configuration file for filesystem mounts, not a bootloader.
+- getty (×1): not an answer: getty is a Unix program that manages terminal lines for login, not a bootloader.
+- improve it (×1): not an answer: This is a generic wiki maintenance phrase, not a bootloader.
+- init (×1): not an answer: init is the first userspace process started by the kernel after boot, not a bootloader.
+- inline citations (×1): not an answer: This is a Wikipedia editing term, not a bootloader.
+- installed to (×1): not an answer: This is a generic phrase, not a bootloader.
+- instructions or advice (×1): not an answer: This is a Wikipedia guideline phrase, not a bootloader.
+- kernel (×1): not an answer: The kernel is the operating system core loaded by a bootloader, not a bootloader itself.
+- kernel parameter (×1): not an answer: A kernel parameter is a boot-time configuration argument, not a bootloader.
+- kernel parameters (×1): not an answer: Kernel parameters are boot-time configuration arguments, not a bootloader.
+- lead section (×1): not an answer: This is a Wikipedia article structure term, not a bootloader.
+- listed sources (×1): not an answer: This is a Wikipedia editing phrase, not a bootloader.
+- login (×1): not an answer: login is a Unix program for authenticating users, not a bootloader.
+- magyar (×1): not an answer: Magyar is the Hungarian language name, not a bootloader.
+- mdadm (×1): not an answer: mdadm is a Linux utility for managing software RAID arrays, not a bootloader.
+- microcode in separate initramfs files (×1): not an answer: This is a descriptive phrase about microcode loading, not a named bootloader.
+- officially supported kernels (×1): not an answer: This is a descriptive phrase, not a bootloader.
+- original research (×1): not an answer: This is a Wikipedia policy term, not a bootloader.
+- pam (×1): not an answer: PAM (Pluggable Authentication Modules) is an authentication framework, not a bootloader.
+- persistent block device names (×1): not an answer: This is a descriptive phrase for storage device naming, not a bootloader.
+- pinning (×1): not an answer: Pinning refers to package or memory pinning, not a bootloader.
+- polski (×1): not an answer: Polski is the Polish language name, not a bootloader.
+- power-on self-test (×1): not an answer: POST is a firmware hardware diagnostic routine run before the bootloader, not a bootloader.
+- provide an accessible overview (×1): not an answer: This is a Wikipedia editing phrase, not a bootloader.
+- rewrite such content (×1): not an answer: A generic text fragment, not a bootloader.
+- rootfs (×1): not an answer: The root filesystem, not a bootloader.
+- runtime configuration file (×1): not an answer: A generic configuration file concept, not a bootloader.
+- shell (×1): not an answer: A command-line interpreter, not a bootloader.
+- startx (×1): not an answer: A script that starts an X Window System session, not a bootloader.
+- systemd (×1): not an answer: An init system and service manager, not a bootloader.
+- systemd service file (×1): not an answer: A unit configuration file for systemd, not a bootloader.
+- systemd-boot / Gummiboot (×1): the model's name 'systemd-boot' is already in the bank: A UEFI boot manager (formerly Gummiboot) that loads operating system kernels.
+- systemd-gpt-auto-generator (×1): not an answer: A systemd generator for discovering GPT partitions, not a bootloader.
+- systemd-modules-load (×1): not an answer: A systemd service that loads kernel modules, not a bootloader.
+- talk page (×1): not an answer: A wiki discussion page, not a bootloader.
+- the Master Boot Record bootstrap code area (×1): not an answer: A generic disk region rather than a named bootloader program.
+- udev (×1): not an answer: A device manager for the Linux kernel, not a bootloader.
+- unified kernel images (×1): not an answer: An executable image format combining kernel and initrd, not a named bootloader.
+- verifiably mention (×1): not an answer: A generic phrase, not a bootloader.
+- virtio (×1): not an answer: A virtualization I/O interface standard, not a bootloader.
+- virtual terminal (×1): not an answer: A console abstraction, not a bootloader.
+- vmlinux image (×1): not an answer: The Linux kernel executable itself, not a bootloader.
+- volume boot record (×1): not an answer: A generic partition boot sector rather than a named bootloader program.
+- window manager (×1): not an answer: A GUI component that manages application windows, not a bootloader.
+- xinit (×1): not an answer: A program that initializes the X Window System, not a bootloader.
+- xinitrc (×1): not an answer: A startup configuration script for xinit, not a bootloader.

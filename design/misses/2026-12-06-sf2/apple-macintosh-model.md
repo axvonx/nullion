@@ -1,0 +1,716 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## apple-macintosh-model · Name an Apple Macintosh model
+- 20th Anniversary · ×1
+- 20th Anniversary Macintosh · ×1
+- 3G · ×1
+- 3GS · ×1
+- 4S · ×1
+- 512Ke · ×1
+- 5C · ×1
+- 5S · ×1
+- 660AV · ×1
+- 68k Macs · ×1
+- 6S / 6S Plus · ×1
+- 750CXe · ×1
+- 840AV · ×1
+- A18 Pro · ×1
+- AMD Ryzen · ×1
+- ASICs · ×1
+- Address width · ×1
+- Air · ×1
+- AirPods · ×1
+- AirPods Pro · ×1
+- AirPort · ×1
+- AirPort Express · ×1
+- AirTag · ×1
+- All Mac Q&As · ×1
+- AltiVec · ×1
+- Answers · ×1
+- Apple · ×1
+- Apple A18 · ×1
+- Apple Displays · ×1
+- Apple History · ×1
+- Apple HomeView · ×1
+- Apple I · ×1
+- Apple II · ×1
+- Apple II II · ×1
+- Apple II family · ×1
+- Apple II serial cards · ×1
+- Apple III · ×1
+- Apple Inc · ×1
+- Apple Lisa · ×1
+- Apple M1 · ×1
+- Apple M2 · ×1
+- Apple M3 · ×1
+- Apple M4 · ×1
+- Apple M5 · ×1
+- Apple M6 · ×1
+- Apple Network Server · ×1
+- Apple Network Server 500 · ×1
+- Apple Network Server 700/150 · ×1
+- Apple Network Server 700/150 [ a ] · ×1
+- Apple Network Server 700/200 · ×1
+- Apple Silicon · ×1
+- Apple TV · ×1
+- Apple Vision · ×1
+- Apple Watch · ×1
+- Apple Watch SE · ×1
+- Apple Watch Ultra · ×1
+- Apple silicon · ×1
+- AppleCD · ×1
+- AppleColor Composite IIe · ×1
+- AppleColor High-Resolution RGB · ×1
+- April 10 · ×1
+- April 13 · ×1
+- April 14 · ×1
+- April 15 · ×1
+- April 19 · ×1
+- April 21 · ×1
+- April 22 · ×1
+- April 24 · ×1
+- April 26 · ×1
+- April 27 · ×1
+- April 28 · ×1
+- April 29 · ×1
+- April 7 · ×1
+- Audio · ×1
+- AudioVision 14 · ×1
+- August 1 · ×1
+- August 13 · ×1
+- August 15 · ×1
+- August 16 · ×1
+- August 27 · ×1
+- August 28 · ×1
+- August 3 · ×1
+- August 31 · ×1
+- August 4 · ×1
+- August 7 · ×1
+- August 8 · ×1
+- August 9 · ×1
+- Bandai · ×1
+- Beats · ×1
+- Beats Pill · ×1
+- Beddit · ×1
+- By Capability · ×1
+- By Year · ×1
+- CPU registers · ×1
+- Cascade Lake · ×1
+- Case Type · ×1
+- Centris · ×1
+- Cinema · ×1
+- Classic · ×1
+- Click wheel · ×1
+- Clock speed · ×1
+- Coffee Lake · ×1
+- Color · ×1
+- Color LaserWriter · ×1
+- ColorSync 750 · ×1
+- Comet Lake · ×1
+- Communication Slot · ×1
+- Compact · ×1
+- Compact 128K · ×1
+- Compare · ×1
+- Computer Profiles · ×1
+- Contact · ×1
+- Core · ×1
+- Core 2 Duo · ×1
+- Core 2 Duo CULV · ×1
+- Core 2 Extreme · ×1
+- Core Duo · ×1
+- Core M · ×1
+- Core Penryn · ×1
+- Core Solo · ×1
+- Core i3 · ×1
+- Core i5 · ×1
+- Core i5 CULV · ×1
+- Core i5 ULT · ×1
+- Core i7 · ×1
+- Core i7 CULV · ×1
+- Core i7 ULT · ×1
+- Core i9 · ×1
+- Core m3 · ×1
+- Crofton · ×1
+- Current · ×1
+- Current Devices · ×1
+- Current Macs · ×1
+- DOS/PC Compatibility Cards · ×1
+- Data path width · ×1
+- December 10 · ×1
+- December 14 · ×1
+- December 19 · ×1
+- Desktop Bus · ×1
+- Developer Transition Kit · ×1
+- Devices · ×1
+- Disk II · ×1
+- Dot Matrix Printer · ×1
+- Drives · ×1
+- Duo · ×1
+- Duo 210 · ×1
+- EarPods · ×1
+- Express · ×1
+- Extreme · ×1
+- February 10 · ×1
+- February 14 · ×1
+- February 22 · ×1
+- February 26 · ×1
+- February 28 · ×1
+- February 3 · ×1
+- February 4 · ×1
+- Full support for the SSE4 instruction set · ×1
+- G3 · ×1
+- G4 · ×1
+- G5 · ×1
+- GeoPort · ×1
+- Glen Sanford · ×1
+- Hard Disk 20 · ×1
+- Hard Disk 20SC · ×1
+- Hardware lists Macs · ×1
+- Hardware lists Macs iPhones iPads List of Apple products · ×1
+- Haswell · ×1
+- Haswell Broadwell · ×1
+- Headphones EarPods · ×1
+- Home · ×1
+- HomePod · ×1
+- HomePod Mini · ×1
+- ID Help · ×1
+- II · ×1
+- II Plus · ×1
+- II family · ×1
+- II family II · ×1
+- IIGS · ×1
+- IIc · ×1
+- IIc Plus · ×1
+- IIcx · ×1
+- IIe · ×1
+- IIe Card · ×1
+- IIvi · ×1
+- IIx · ×1
+- Ian Page and contributors · ×1
+- Ice Lake · ×1
+- Input · ×1
+- Intel · ×1
+- Intel 64 · ×1
+- Intel HD Graphics · ×1
+- Intel Macs · ×1
+- Intel Quick Sync Video · ×1
+- Intel Turbo Boost · ×1
+- Interactive Television Box · ×1
+- Ivy Bridge · ×1
+- January 15 · ×1
+- January 24 · ×1
+- January 29 · ×1
+- January 9 · ×1
+- July 15 · ×1
+- July 18 · ×1
+- July 19 · ×1
+- July 20 · ×1
+- July 26 · ×1
+- July 27 · ×1
+- July 29 · ×1
+- July 5 · ×1
+- July 9 · ×1
+- June 10 · ×1
+- June 13 · ×1
+- June 15 · ×1
+- June 18 · ×1
+- June 19 · ×1
+- June 21 · ×1
+- June 22 · ×1
+- June 23 · ×1
+- June 24 · ×1
+- June 27 · ×1
+- June 28 · ×1
+- June 5 · ×1
+- June 6 · ×1
+- June 7 · ×1
+- June 8 · ×1
+- June 9 · ×1
+- Kaby Lake · ×1
+- Keyboards Extended · ×1
+- Kyle Media LLC · ×1
+- L1 cache · ×1
+- L2 cache · ×1
+- L3 cache · ×1
+- L4 cache · ×1
+- LC · ×1
+- LC 500 series · ×1
+- LC 630 · ×1
+- LC family · ×1
+- LC family LC · ×1
+- Laptops · ×1
+- Letter Quality Printer · ×1
+- Lisa · ×1
+- Lisa 2 · ×1
+- Lisa 2 [ a ] [ 2 ] [ 3 ] · ×1
+- Lisa Macintosh XL · ×1
+- List of Apple products · ×1
+- List of Intel Core processors · ×1
+- List of Intel Xeon processors · ×1
+- List of Mac models · ×1
+- List of Mac models grouped by CPU type · ×1
+- Lookup · ×1
+- M1 Max · ×1
+- M1 Pro · ×1
+- M1 Ultra · ×1
+- M2 Max · ×1
+- M2 Pro · ×1
+- M2 Ultra · ×1
+- M3 Max · ×1
+- M3 Pro · ×1
+- M3 Ultra · ×1
+- M4 Max · ×1
+- M4 Pro · ×1
+- M5 Max · ×1
+- M5 Pro · ×1
+- M5 Ultra · ×1
+- Mac · ×1
+- Mac Benchmarks · ×1
+- Mac Centris · ×1
+- Mac Clones · ×1
+- Mac Mini Server · ×1
+- Mac NC · ×1
+- Mac Performa · ×1
+- Mac Pro Tower · ×1
+- Mac Quadra · ×1
+- Mac Server G3 · ×1
+- Mac Specs · ×1
+- Mac Systems · ×1
+- Mac WGS · ×1
+- Mac mini G4 · ×1
+- Mac mini Server · ×1
+- Mac processor comparison · ×1
+- MacBook · ×1
+- MacBook 12 · ×1
+- MacBook 13 · ×1
+- MacBook 2006–2012 · ×1
+- MacBook Air 11 · ×1
+- MacBook Air 13 · ×1
+- MacBook Air 15 · ×1
+- MacBook Air Intel · ×1
+- MacBook Air Tapered Unibody · ×1
+- MacBook Air Unibody · ×1
+- MacBook Aluminum Unibody · ×1
+- MacBook Neo · ×1
+- MacBook Polycarbonate · ×1
+- MacBook Polycarbonate Unibody · ×1
+- MacBook Polycarbonate White · ×1
+- MacBook Pro 13 · ×1
+- MacBook Pro 14 · ×1
+- MacBook Pro 15 · ×1
+- MacBook Pro 16 · ×1
+- MacBook Pro 17 · ×1
+- MacBook Pro Aluminum · ×1
+- MacBook Pro Aluminum 15 · ×1
+- MacBook Pro Aluminum 17 · ×1
+- MacBook Pro Intel · ×1
+- MacBook Pro Unibody · ×1
+- MacBook Pro Unibody 15 · ×1
+- MacBook Pro with Touch Bar · ×1
+- Macintosh 512K [ 5 ] · ×1
+- Macintosh 512Ke [ e ] · ×1
+- Macintosh Centris 610 · ×1
+- Macintosh Centris 650 · ×1
+- Macintosh Centris 660AV Macintosh Quadra 660AV · ×1
+- Macintosh Centris/Quadra 610 · ×1
+- Macintosh Centris/Quadra 650 · ×1
+- Macintosh Centris/Quadra 660AV · ×1
+- Macintosh Classic II [ 9 ] Performa 200 · ×1
+- Macintosh Classic [ 6 ] [ 7 ] [ 8 ] · ×1
+- Macintosh Color Classic Performa 250 Performa 275 · ×1
+- Macintosh IIcx · ×1
+- Macintosh IIvi · ×1
+- Macintosh IIx · ×1
+- Macintosh LC 500 series · ×1
+- Macintosh LC 520 · ×1
+- Macintosh LC 550 · ×1
+- Macintosh LC 550 Performa 550 Performa 560 · ×1
+- Macintosh LC 575 · ×1
+- Macintosh LC 580 · ×1
+- Macintosh LC 580 Performa 580CD Performa 588CD · ×1
+- Macintosh LC 630 · ×1
+- Macintosh LC III Performa 450 · ×1
+- Macintosh LC III+ · ×1
+- Macintosh LC III+ Performa 460 Performa 466 Performa 467 · ×1
+- Macintosh Performa · ×1
+- Macintosh Plus [ d ] · ×1
+- Macintosh Quadra 610 · ×1
+- Macintosh Quadra 650 · ×1
+- Macintosh Quadra 660AV · ×1
+- Macintosh Quadra 800 Workgroup Server 80 · ×1
+- Macintosh Quadra 840AV · ×1
+- Macintosh Quadra 900 · ×1
+- Macintosh SE FDHD · ×1
+- Macintosh Server G3 · ×1
+- Macintosh Server G3 Blue and White · ×1
+- Macintosh XL [ c ] · ×1
+- Macintosh [ b ] [ 4 ] · ×1
+- Macs · ×1
+- Magic · ×1
+- Magic Trackpad · ×1
+- March 14 · ×1
+- March 2 · ×1
+- March 20 · ×1
+- March 22 · ×1
+- March 3 · ×1
+- March 5 · ×1
+- March 7 · ×1
+- Max · ×1
+- May 1 · ×1
+- May 10 · ×1
+- May 14 · ×1
+- May 16 · ×1
+- May 18 · ×1
+- May 19 · ×1
+- May 20 · ×1
+- May 21 · ×1
+- May 27 · ×1
+- May 3 · ×1
+- May 4 · ×1
+- May 6 · ×1
+- May 8 · ×1
+- Merom · ×1
+- Merom XE · ×1
+- Mice and trackpads · ×1
+- Mice and trackpads USB · ×1
+- Mighty · ×1
+- Mini · ×1
+- Monitor II · ×1
+- Monitor III · ×1
+- Motorola 68000 · ×1
+- Motorola 68020 · ×1
+- Motorola 68030 · ×1
+- Motorola 68040 · ×1
+- Motorola 68851 · ×1
+- Multiple Scan 14 · ×1
+- Nano · ×1
+- Nehalem · ×1
+- Nehalem Westmere · ×1
+- Network Server · ×1
+- Network Server 500 · ×1
+- Network Server 500 [ h ] · ×1
+- Network Server 700 · ×1
+- Network Server 700 [ h ] · ×1
+- Newton · ×1
+- Newton MessagePad · ×1
+- November 1 · ×1
+- November 10 · ×1
+- November 12 · ×1
+- November 13 · ×1
+- November 15 · ×1
+- November 17 · ×1
+- November 18 · ×1
+- November 20 · ×1
+- November 30 · ×1
+- November 6 · ×1
+- November 7 · ×1
+- November 8 · ×1
+- October 10 · ×1
+- October 12 · ×1
+- October 13 · ×1
+- October 14 · ×1
+- October 15 · ×1
+- October 16 · ×1
+- October 18 · ×1
+- October 19 · ×1
+- October 20 · ×1
+- October 21 · ×1
+- October 22 · ×1
+- October 23 · ×1
+- October 24 · ×1
+- October 26 · ×1
+- October 27 · ×1
+- October 30 · ×1
+- October 5 · ×1
+- Other · ×1
+- Paladin · ×1
+- Pencil · ×1
+- Penryn · ×1
+- Pentium M ULV · ×1
+- Performa 200 · ×1
+- Performa 250 · ×1
+- Performa 275 · ×1
+- Performa 400 · ×1
+- Performa 405 · ×1
+- Performa 410 · ×1
+- Performa 430 · ×1
+- Performa 450 · ×1
+- Performa 460 · ×1
+- Performa 466 · ×1
+- Performa 467 · ×1
+- Performa 476 · ×1
+- Performa 5200CD · ×1
+- Performa 5210CD · ×1
+- Performa 5215CD · ×1
+- Performa 5220CD · ×1
+- Performa 5260CD · ×1
+- Performa 5270CD · ×1
+- Performa 5280CD · ×1
+- Performa 5300CD · ×1
+- Performa 5320CD · ×1
+- Performa 5400CD · ×1
+- Performa 5410CD · ×1
+- Performa 5420CD · ×1
+- Performa 5430CD · ×1
+- Performa 5440CD · ×1
+- Performa 550 · ×1
+- Performa 560 · ×1
+- Performa 575 · ×1
+- Performa 576 · ×1
+- Performa 577 · ×1
+- Performa 578 · ×1
+- Performa 580CD · ×1
+- Performa 588CD · ×1
+- Performa 600/600CD · ×1
+- Performa 6110CD · ×1
+- Performa 6112CD · ×1
+- Performa 6115CD · ×1
+- Performa 6116CD · ×1
+- Performa 6117CD · ×1
+- Performa 6118CD · ×1
+- Performa 6200CD · ×1
+- Performa 6205CD · ×1
+- Performa 6210CD · ×1
+- Performa 6214CD · ×1
+- Performa 6216CD · ×1
+- Performa 6218CD · ×1
+- Performa 6220CD · ×1
+- Performa 6230CD · ×1
+- Performa 6260CD · ×1
+- Performa 6290CD · ×1
+- Performa 630 · ×1
+- Performa 6300CD · ×1
+- Performa 630CD · ×1
+- Performa 6310CD · ×1
+- Performa 631CD · ×1
+- Performa 6320 · ×1
+- Performa 635CD · ×1
+- Performa 636 · ×1
+- Performa 6360 · ×1
+- Performa 6360 [ g ] · ×1
+- Performa 636CD · ×1
+- Performa 637CD · ×1
+- Performa 638CD · ×1
+- Performa 640CD · ×1
+- Performa 6410 · ×1
+- Performa 6420 · ×1
+- Pill · ×1
+- Pippin · ×1
+- Pippin Bandai · ×1
+- Plus · ×1
+- Power Mac · ×1
+- Power Mac G4 Graphite · ×1
+- Power Mac G4 Quicksilver · ×1
+- Power Macintosh · ×1
+- Power Macintosh 4400 · ×1
+- Power Macintosh 4400 Power Macintosh 7220 · ×1
+- Power Macintosh 4400 and 7220 · ×1
+- Power Macintosh 5200 LC · ×1
+- Power Macintosh 5260 · ×1
+- Power Macintosh 5300 LC · ×1
+- Power Macintosh 5400 · ×1
+- Power Macintosh 5500 · ×1
+- Power Macintosh 6200 · ×1
+- Power Macintosh 6300 · ×1
+- Power Macintosh 6300/120 · ×1
+- Power Macintosh 6300/120 Performa 6320 · ×1
+- Power Macintosh 6400 · ×1
+- Power Macintosh 6500 · ×1
+- Power Macintosh 7200 · ×1
+- Power Macintosh 7220 · ×1
+- Power Macintosh 7300 · ×1
+- Power Macintosh 7600 · ×1
+- Power Macintosh 8200 · ×1
+- Power Macintosh 8500 · ×1
+- Power Macintosh 8500 [ 10 ] · ×1
+- Power Macintosh 9600 · ×1
+- Power Macintosh G3 AIO · ×1
+- Power Macintosh G3 minitower · ×1
+- Power Macintosh series · ×1
+- PowerBook 100 [ 9 ] · ×1
+- PowerBook 100 series 100 · ×1
+- PowerBook 140 · ×1
+- PowerBook 140 [ 9 ] · ×1
+- PowerBook 1400c/cs · ×1
+- PowerBook 145 · ×1
+- PowerBook 145B · ×1
+- PowerBook 150 · ×1
+- PowerBook 160 · ×1
+- PowerBook 165 · ×1
+- PowerBook 165c · ×1
+- PowerBook 170 [ 9 ] · ×1
+- PowerBook 180 · ×1
+- PowerBook 180c · ×1
+- PowerBook 190 · ×1
+- PowerBook 190cs · ×1
+- PowerBook 2400 · ×1
+- PowerBook 3400 · ×1
+- PowerBook 3400c · ×1
+- PowerBook 500 · ×1
+- PowerBook 500 series · ×1
+- PowerBook 520 · ×1
+- PowerBook 520/c · ×1
+- PowerBook 520c · ×1
+- PowerBook 5300c/ce/cs · ×1
+- PowerBook 540 · ×1
+- PowerBook 540/c · ×1
+- PowerBook 540c · ×1
+- PowerBook 550 · ×1
+- PowerBook 550c · ×1
+- PowerBook Duo · ×1
+- PowerBook Duo 210 · ×1
+- PowerBook Duo 2300c · ×1
+- PowerBook Duo 250 · ×1
+- PowerBook Duo 270c · ×1
+- PowerBook Duo 280 · ×1
+- PowerBook FireWire · ×1
+- PowerBook G3 · ×1
+- PowerBook G3 [ 11 ] · ×1
+- PowerBook G4 · ×1
+- PowerBook G4 Aluminum 17 · ×1
+- PowerCD · ×1
+- PowerPC · ×1
+- PowerPC 600 · ×1
+- PowerPC 601 · ×1
+- PowerPC 604e · ×1
+- PowerPC 7xx · ×1
+- PowerPC 970 · ×1
+- PowerPC G4 · ×1
+- PowerPC Macs · ×1
+- Pro · ×1
+- Pro Display XDR · ×1
+- ProFile · ×1
+- Process · ×1
+- Processor family · ×1
+- Product Specifications · ×1
+- Quadra · ×1
+- Quadra 610 · ×1
+- Quick Sync · ×1
+- Remote · ×1
+- Remote Siri Remote · ×1
+- SE · ×1
+- SE/30 · ×1
+- Sandy Bridge · ×1
+- Sandy Bridge Ivy Bridge · ×1
+- Scanner · ×1
+- Scanner OneScanner · ×1
+- Search · ×1
+- September 10 · ×1
+- September 13 · ×1
+- September 16 · ×1
+- September 20 · ×1
+- September 22 · ×1
+- September 24 · ×1
+- September 27 · ×1
+- September 6 · ×1
+- September 8 · ×1
+- Servers · ×1
+- Shuffle · ×1
+- Simultaneous multithreading · ×1
+- Siri Remote · ×1
+- Skylake · ×1
+- Socket AM4 · ×1
+- Sort · ×1
+- Sources [ edit ] Specifications · ×1
+- Speakers iPod Hi-Fi · ×1
+- Studio 1998–2004 · ×1
+- Sunny Cove · ×1
+- Support for Intel Turbo Boost · ×1
+- Tape Drive 40SC · ×1
+- Terms of Use · ×1
+- Time Capsule · ×1
+- Timeline of Apple Inc. products · ×1
+- Timeline of the Apple II series · ×1
+- Touch · ×1
+- Touch 1st · ×1
+- USB · ×1
+- USB Modem · ×1
+- Ultimate Mac Timeline at EveryMac.com · ×1
+- Ultra · ×1
+- VT-x · ×1
+- Vision Pro · ×1
+- W.A.L.T · ×1
+- WebMate · ×1
+- What's New? · ×1
+- Which Mac processor? Apple processor comparison · ×1
+- Workgroup Server · ×1
+- Workgroup Server 60 · ×1
+- Workgroup Server 6150 · ×1
+- Workgroup Server 7250 · ×1
+- Workgroup Server 7350 · ×1
+- Workgroup Server 8150 · ×1
+- Workgroup Server 8550 · ×1
+- Workgroup Server 9150 · ×1
+- Workgroup Server 95 [ f ] · ×1
+- Workgroup Server 9650 · ×1
+- XD bit · ×1
+- XR · ×1
+- XS / XS Max · ×1
+- Xeon 3500 · ×1
+- Xeon 3600 · ×1
+- Xeon 5100 · ×1
+- Xeon 5300 · ×1
+- Xeon 5400 · ×1
+- Xeon 5500 · ×1
+- Xeon 5600 · ×1
+- Xeon E5 v2 · ×1
+- Xeon W · ×1
+- Xserve G4 · ×1
+- Xserve G4 Cluster Node · ×1
+- Xserve G5 · ×1
+- Xserve G5 Cluster Node · ×1
+- Xserve RAID · ×1
+- Year · ×1
+- Yonah · ×1
+- eMac G4/1.0 · ×1
+- eMac G4/800 · ×1
+- eMate · ×1
+- eMate 300 · ×1
+- iBook · ×1
+- iBook G3 "Snow" 14 · ×1
+- iBook G3 Dual USB · ×1
+- iBook SE · ×1
+- iMac 17 · ×1
+- iMac 20 · ×1
+- iMac 21.5 · ×1
+- iMac 24 · ×1
+- iMac 27 · ×1
+- iMac Aluminum · ×1
+- iMac G3 266 · ×1
+- iMac G3 Slot Loading · ×1
+- iMac G4 1.0 17 · ×1
+- iMac G4 17 · ×1
+- iMac G5 Ambient Light Sensor · ×1
+- iPad · ×1
+- iPad Air · ×1
+- iPad Air 1st · ×1
+- iPad Mini · ×1
+- iPad Mini 1st · ×1
+- iPad Pro · ×1
+- iPad Pro 9.7 / 12.9 · ×1
+- iPad accessories · ×1
+- iPad accessories Pencil · ×1
+- iPad mini · ×1
+- iPads · ×1
+- iPhone · ×1
+- iPhone "e · ×1
+- iPhone Air · ×1
+- iPhone Duo · ×1
+- iPhone Plus · ×1
+- iPhone Pro · ×1
+- iPhone Pro Max · ×1
+- iPhone SE · ×1
+- iPhone SE 1st · ×1
+- iPhone mini · ×1
+- iPhones · ×1
+- iPod · ×1
+- iPod Hi-Fi · ×1
+- iPod classic · ×1
+- iPod mini · ×1
+- iPod nano · ×1
+- iPod shuffle · ×1
+- iPod touch · ×1
+- iSight · ×1
+- macOS · ×1
+- macOS version history · ×1
+- original G3 · ×1

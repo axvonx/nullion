@@ -1,0 +1,115 @@
+# Head-recall probe: java-exception (Name a Java exception or error)
+
+Head (9 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 97 of 102 real probe answers are playable (95%); 0 only in the Inbox; 5 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- checked exceptions: LambdaConversionException
+- package-specific exceptions: BufferOverflowException, BufferUnderflowException, UnsupportedTemporalTypeException, ZoneRulesException
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- LambdaConversionException (×1): **to the Inbox** as LambdaConversionException (heisenbug): Public checked exception in java.lang.invoke thrown when lambda metafactory conversion fails.
+- BufferOverflowException (×1): **to the Inbox** as BufferOverflowException (race): Public java.nio RuntimeException thrown when a relative put exceeds a buffer's limit.
+- BufferUnderflowException (×1): **to the Inbox** as BufferUnderflowException (race): Public java.nio RuntimeException thrown when a relative get exceeds a buffer's limit.
+- UnsupportedTemporalTypeException (×1): **to the Inbox** as UnsupportedTemporalTypeException (heisenbug): Public java.time.temporal DateTimeException subclass for unsupported fields or units.
+- ZoneRulesException (×1): **to the Inbox** as ZoneRulesException (heisenbug): Public java.time.zone DateTimeException subclass thrown when zone rules cannot be found.
+
+## Covered
+- NullPointerException
+- ArrayIndexOutOfBoundsException
+- IllegalArgumentException
+- ClassCastException
+- ArithmeticException
+- IllegalStateException
+- NumberFormatException
+- IndexOutOfBoundsException
+- StringIndexOutOfBoundsException
+- UnsupportedOperationException
+- RuntimeException
+- NegativeArraySizeException
+- ArrayStoreException
+- SecurityException
+- IllegalMonitorStateException
+- IllegalThreadStateException
+- TypeNotPresentException
+- EnumConstantNotPresentException
+- LayerInstantiationException
+- WrongThreadException
+- MatchException
+- IOException
+- Exception
+- FileNotFoundException
+- InterruptedException
+- ClassNotFoundException
+- SQLException
+- Throwable
+- TimeoutException
+- CloneNotSupportedException
+- InstantiationException
+- IllegalAccessException
+- NoSuchMethodException
+- NoSuchFieldException
+- InvocationTargetException
+- EOFException
+- URISyntaxException
+- ReflectiveOperationException
+- GeneralSecurityException
+- UnsupportedEncodingException
+- NotSerializableException
+- InvalidClassException
+- UTFDataFormatException
+- OutOfMemoryError
+- StackOverflowError
+- NoClassDefFoundError
+- AssertionError
+- Error
+- UnsatisfiedLinkError
+- ExceptionInInitializerError
+- LinkageError
+- VirtualMachineError
+- InternalError
+- NoSuchMethodError
+- ClassFormatError
+- VerifyError
+- AbstractMethodError
+- UnsupportedClassVersionError
+- ThreadDeath
+- NoSuchFieldError
+- ClassCircularityError
+- BootstrapMethodError
+- IncompatibleClassChangeError
+- UnknownError
+- ConcurrentModificationException
+- NoSuchElementException
+- ExecutionException
+- CancellationException
+- RejectedExecutionException
+- BrokenBarrierException
+- CompletionException
+- EmptyStackException
+- InputMismatchException
+- MissingResourceException
+- IllegalFormatException
+- UnknownFormatConversionException
+- FormatterClosedException
+- TooManyListenersException
+- UncheckedIOException
+- SocketTimeoutException
+- DateTimeParseException
+- SSLException
+- UnknownHostException
+- MalformedURLException
+- ConnectException
+- SocketException
+- NoSuchFileException
+- DateTimeException
+- SSLHandshakeException
+- SQLTimeoutException
+- BatchUpdateException
+- PatternSyntaxException
+- InvalidPathException
+- SQLIntegrityConstraintViolationException
+- ClosedWatchServiceException
+- AtomicMoveNotSupportedException
+- DirectoryNotEmptyException

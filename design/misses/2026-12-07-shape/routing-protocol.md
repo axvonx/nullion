@@ -1,0 +1,95 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## routing-protocol · Name a routing protocol
+- AMRoute · ×1
+- Ad hoc protocols implementations · ×1
+- Babel RFC 6126 · ×1
+- Cisco protocols · ×1
+- Dynamic routing · ×1
+- EN.Wikipedia:Ad_hoc_protocol_list · ×1
+- Fuzzy routing · ×1
+- GNU Zebra · ×1
+- GeoGRID · ×1
+- GeoTORA · ×1
+- IP networks · ×1
+- Internet · ×1
+- OpenBGPD · ×1
+- OpenOSPFD · ×1
+- Original Edit History · ×1
+- RFC 3561 · ×1
+- RFC 3626 · ×1
+- RFC 4728 · ×1
+- RFC 6126 · ×1
+- RFC 7181 · ×1
+- Read more · ×1
+- Route poisoning · ×1
+- Special-purpose · ×1
+- Static routing · ×1
+- Terminode Routing · ×1
+- Vendor-driven · ×1
+- autonomous systems · ×1
+- computer network · ×1
+- data packets · ×1
+- distance-vector routing protocols · ×1
+- fault tolerance · ×1
+- high availability · ×1
+- http://citeseer.ist.psu.edu/ · ×1
+- http://dart.cs.ucr.edu · ×1
+- http://tools.ietf.org/html/draft-grace-manet-mmrp-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-amris-spec-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-cbrp-spec-01 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-cedar-spec-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-ddm-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-dsrflow-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-fsr-03 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-imep-spec-01 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-maodv-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-odmrp-04 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-simple-mbcast-01 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-star-00 · ×1
+- http://tools.ietf.org/html/draft-ietf-manet-tora-spec-04 · ×1
+- http://tools.ietf.org/html/draft-jeong-manet-maodv6-00 · ×1
+- http://tools.ietf.org/html/draft-oneill-li-hsr-00 · ×1
+- http://tools.ietf.org/html/draft-talpade-manet-amroute-00 · ×1
+- http://tools.ietf.org/html/draft-tschudin-manet-lunar-00 · ×1
+- http://tools.ietf.org/html/draft-yi-manet-odmrp-00 · ×1
+- http://tools.ietf.org/html/rfc3561 · ×1
+- http://tools.ietf.org/html/rfc3626 · ×1
+- http://tools.ietf.org/html/rfc3684 · ×1
+- http://tools.ietf.org/html/rfc4728 · ×1
+- http://web.archive.org · ×1
+- http://www.adhoc-nets.de · ×1
+- http://www.cs.pdx.edu/singh/ftp/pamas.ps.gz · ×1
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/jsac99.ps.gz · ×1
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/odmrp-wcnc99.ps.gz · ×1
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/wsu-gc99.ps.gz · ×1
+- http://www.cs.umd.edu/projects/mcml/papers/pcm97.ps · ×1
+- http://www.docs.uu.se/selnet/lunar/ · ×1
+- http://www.eurecom.fr/~nikaeinn/ddr.ps · ×1
+- http://www.eurecom.fr/~nikaeinn/harp.ps · ×1
+- http://www.geocities.com/ray_gng/bsr.pdf · ×1
+- http://www.geocities.com/ray_gng/gd.pdf · ×1
+- http://www.icr.a-star.edu.sg/~cwcpub/zfiles/fqmm.pdf · ×1
+- http://www.ieee-infocom.org/2003/papers/07_02.PDF · ×1
+- http://www.ietf.org · ×1
+- http://www.ir.bbn.com/documents/techmemos/TM1301.pdf · ×1
+- http://www.mitre.org/work/tech_transfer/mobilemesh/ · ×1
+- internet layer · ×1
+- link-state routing protocols · ×1
+- mobile ad hoc network · ×1
+- mobile ad-hoc network · ×1
+- multicast · ×1
+- network layer · ×1
+- nodes · ×1
+- packets · ×1
+- path-vector routing protocol · ×1
+- protocol · ×1
+- route · ×1
+- routers · ×1
+- routing convergence · ×1
+- routing domain · ×1
+- scalability · ×1
+- technical standards documents · ×1
+- topology · ×1
+- topology of the network · ×1
+

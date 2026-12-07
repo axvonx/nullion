@@ -1,0 +1,382 @@
+[
+ {
+  "name": "reversed",
+  "a": {
+   "name": "reversed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "reversed (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  "b": {
+   "name": "reversed",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "reversed (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "anext",
+  "a": {
+   "name": "anext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BytesWarning",
+  "a": {
+   "name": "BytesWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BytesWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "BytesWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BytesWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ImportWarning",
+  "a": {
+   "name": "ImportWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImportWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ImportWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ImportWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FutureWarning",
+  "a": {
+   "name": "FutureWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FutureWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "FutureWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FutureWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SyntaxWarning",
+  "a": {
+   "name": "SyntaxWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SyntaxWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "SyntaxWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SyntaxWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UnicodeWarning",
+  "a": {
+   "name": "UnicodeWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnicodeWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "UnicodeWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnicodeWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UnicodeTranslateError",
+  "a": {
+   "name": "UnicodeTranslateError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnicodeTranslateError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "UnicodeTranslateError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnicodeTranslateError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConnectionAbortedError",
+  "a": {
+   "name": "ConnectionAbortedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionAbortedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ConnectionAbortedError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectionAbortedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConnectionResetError",
+  "a": {
+   "name": "ConnectionResetError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionResetError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ConnectionResetError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectionResetError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ConnectionRefusedError",
+  "a": {
+   "name": "ConnectionRefusedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionRefusedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ConnectionRefusedError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectionRefusedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BrokenPipeError",
+  "a": {
+   "name": "BrokenPipeError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BrokenPipeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "BrokenPipeError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BrokenPipeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ChildProcessError",
+  "a": {
+   "name": "ChildProcessError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChildProcessError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ChildProcessError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ChildProcessError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ProcessLookupError",
+  "a": {
+   "name": "ProcessLookupError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProcessLookupError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "ProcessLookupError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ProcessLookupError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "InterruptedError",
+  "a": {
+   "name": "InterruptedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InterruptedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "InterruptedError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "InterruptedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "BlockingIOError",
+  "a": {
+   "name": "BlockingIOError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlockingIOError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "BlockingIOError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BlockingIOError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IsADirectoryError",
+  "a": {
+   "name": "IsADirectoryError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IsADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "IsADirectoryError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IsADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "NotADirectoryError",
+  "a": {
+   "name": "NotADirectoryError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "NotADirectoryError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "NotADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "FloatingPointError",
+  "a": {
+   "name": "FloatingPointError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FloatingPointError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "FloatingPointError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FloatingPointError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "IndentationError",
+  "a": {
+   "name": "IndentationError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndentationError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "IndentationError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "IndentationError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "SystemError",
+  "a": {
+   "name": "SystemError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SystemError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "SystemError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SystemError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "EOFError",
+  "a": {
+   "name": "EOFError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EOFError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "b": {
+   "name": "EOFError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "EOFError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "any",
+  "a": null,
+  "b": {
+   "name": "any",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Any type (Wikipedia Category:Data types (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "all",
+  "a": null,
+  "b": {
+   "name": "all",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "all (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "OverflowError",
+  "a": null,
+  "b": {
+   "name": "OverflowError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "OverflowError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

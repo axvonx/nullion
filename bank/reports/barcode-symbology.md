@@ -172,3 +172,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Nintendo e-Reader dot code, Boxing barcode, Trioptic Code, SuperCode, VeriCode, Deutsche Post Leitcode, Deutsche Post Identcode, CPC Binary.
+- Folded into an existing answer as an alias (1): GS1 DataBar Stacked -> GS1 DataBar.
+- Rejected to design/inbox-rejected/barcode-symbology.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

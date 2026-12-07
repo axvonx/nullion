@@ -81,3 +81,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/complexity-class.md: 0.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:11 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (192): ⊕SAC^0, AvgE, CFL, CSL, DCFL, DisNP, NQP, AC^0[2], AM_EXP, BPEXP, BPP^NP, BQL, EQP, EXP/poly, FOLL, FPT, Few, FewEXP, FewL, FewP, FewUL, HVPZK, HVSZK, HeurBPP, HeurDTIME_δ, HeurNTIME_δ, IP[polylog], LFew, LH, LIN, LogSNP, LWPP, L^DET, LogFew, LogFewNL, MMSNP, ModkL, ModkP, ModPH, Mod_3P, Mod_5P, NAuxPDA, NC^0, NC^1, NC^2, NE/poly, NEE, NEEE, NEEXP, NEXPSPACE, NEXP^NP, NIPZK, NL/poly, NLINSPACE, NP ∩ coNP, NP/log, O_2P, P_CTC, P^NP, P^NP[k], P^NP[log], P^NP[log^2], P^QMA[log], P parallel NP, P parallel QMA, P-Sel, P/log, PCP, PZK, P^{#P[1]}, P^{FewP}, P^{QMA}, PromiseBPP, PromiseBQP, PromiseP, PromiseRP, PromiseUP, QAC0, QAC_f^0, QACC^0, QMA+, QMA(1), QMA(log), QMAM, QNC, QNC^0, QNC^0/qpoly, QNC^1, QNC_f^0, QPSPACE, REG, RNC, RNC^1, RP^NP, S_2E, SAC, SNP, SPARSE, Σ3P, TALLY, TC^1, TC^0/poly, TreeBQP, UL, UL/poly, UP_cc, W*[t], W[*], W[1], W[P], W[SAT], W[t], XNL, XP, ZPP^NP, ZQP, βP, β₂P, coAM_{EXP}, coCFL, coCZK, coC=L, coFewL, coFewP, coFewUL, coMA_E, coMIP, coNEE, coNEEE, coNEEXP, coNISZK, coNLIN, coNP/log, coPZK, coQMA, coQMIP, coQMIP_{ne}, coRBQP, coRL, coRNC, coRPE, coRP^NP, coRQP, coSAC^0, coSBP, coUL, coβ₂P, UE, US, k-EQBP, k-PBP, mNC^1, mNL, mNP, mP/poly, mTC^0, para-NL, Θ2P, Π2P, HeurBPTIME, HeurP, MA^cc, MIP^ns, ModL, NPI, PDQP, PrSPACE, QAC0[m], QPH, RQP, SE, UCFL, ZBQP, coNIQSZK, coQAM, coQCMA, coQIP[2], Π3P, coβP, C=AC0, PQP, StoqMA, XNLP, ZPTIME, para-L, SpanL, SpanP, BP H SPACE, MA POLYLOG, QPIP, R H SPACE, SKC.
+- Folded into an existing answer as an alias (1): coIP -> IP.
+- Rejected to design/inbox-rejected/complexity-class.md: 18.
+- Left for you in the Inbox: 56 (53 unsure, 1 titles to name, 2 clash with a tiered name).
+
+### 2026-12-07 13:17 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): EXPH, TOWER, coA_0PP, coMIP*, coNEXP^{NP}, Σ2P, frIP, para-NL[f(k) log n], coTALLY, coNP/one, coUAM, coUSBP, coUWAPP.
+- Folded into an existing answer as an alias (9): coΣ2P -> Π2P, coΣ3P -> Π3P, coNP-complete -> coNP, coRE-complete -> coRE, NL-complete -> NL, NP-complete -> NP, P-complete -> P, PSPACE-complete -> PSPACE, RE-complete -> RE.
+- Rejected to design/inbox-rejected/complexity-class.md: 2.
+- Left for you in the Inbox: 42 (39 unsure, 1 titles to name, 2 clash with a tiered name).

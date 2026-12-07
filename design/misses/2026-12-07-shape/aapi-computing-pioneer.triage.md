@@ -1,0 +1,1496 @@
+# Missed-guess triage: aapi-computing-pioneer.md (2026-12-07)
+
+## aapi-computing-pioneer · Name an Asian American or Pacific Islander computing pioneer
+
+- 14th Connecticut Infantry Regiment (×1): not an answer: A U.S. Civil War military regiment, not a person.
+- 1945–present (×1): not an answer: A date range, not a person.
+- 1945–present Retreat to Taiwan (×1): not an answer: A historical period heading, not a person.
+- 20% of the computing workforce (×1): not an answer: A demographic statistic, not a person.
+- 2PM (×1): not an answer: A South Korean boy band, not a computing pioneer.
+- 3M (×1): not an answer: A multinational corporation, not a person.
+- 5.7% of the U.S. population is AAPI (×1): not an answer: A demographic statistic, not a person.
+- A Shot at Love with Tila Tequila (×1): not an answer: A reality television series, not a person.
+- ABC (×1): not an answer: A broadcasting network or acronym, not a person.
+- AIDS (×1): not an answer: A medical condition, not a person.
+- About Us (×1): not an answer: A website navigation label, not a person.
+- Academy Awards for cinematography (×1): not an answer: A film award category, not a person.
+- Actresses (×1): not an answer: A plural occupation noun, not a specific person.
+- Administrative divisions (×1): not an answer: A Wikipedia section heading, not a person.
+- Administrative divisions Special municipalities (×1): not an answer: A Wikipedia section heading, not a person.
+- Advertise (×1): not an answer: A website navigation label, not a person.
+- Advertising Disclosure (×1): not an answer: A website policy label, not a person.
+- Afghan (×1): not an answer: A nationality or demonym, not a person.
+- Africa (×1): not an answer: A continent, not a person.
+- Afro-Asian (×1): not an answer: A demographic or geographic term, not a person.
+- Agriculture (×1): not an answer: An industry and academic field, not a person.
+- Akito Y. Kawahara (×1): not an answer: An Asian American entomologist and evolutionary biologist, not a computing pioneer.
+- Albanian (×1): not an answer: A nationality or language, not a person.
+- Alex (×1): not an answer: Just a first name, not an identifiable computing pioneer.
+- Alexander Wu Chao (×1): not an answer: A Taiwanese-American accelerator physicist, not a computing pioneer.
+- Algeria (×1): not an answer: Algeria is a country, not a person.
+- Algerian (×1): not an answer: Algerian is a nationality/demonym, not a person.
+- All-China Federation of Returned Overseas Chinese (×1): not an answer: This is an organization, not a person.
+- Allergan (×1): not an answer: Allergan is a pharmaceutical company, not a person.
+- Alphabet (×1): not an answer: Alphabet is a technology holding company, not a person.
+- Amerasian (×1): not an answer: Amerasian is a demographic term, not a person.
+- America (×1): not an answer: America is a country/continent, not a person.
+- America's Best Dance Crew (×1): not an answer: This is a television series, not a person.
+- America's Got Talent season 20 (×1): not an answer: This is a television series season, not a person.
+- America's Next Top Model (×1): not an answer: This is a television series, not a person.
+- American Airlines Flight 11 (×1): not an answer: This is an airline flight, not a person.
+- American Association for the Advancement of Science (×1): not an answer: This is a scientific organization, not a person.
+- American Canadian (×1): not an answer: This is a nationality/demographic term, not a person.
+- American Chinese cuisine (×1): not an answer: This is a style of cuisine, not a person.
+- American Film Foundation (×1): not an answer: This is a film organization, not a person.
+- American Physical Society (×1): not an answer: This is a scientific organization, not a person.
+- American social scientists of Asian descent (×1): not an answer: This is a demographic group/category, not an individual computing pioneer.
+- Americas (×1): not an answer: The Americas are continents, not a person.
+- Amis (×1): not an answer: The Amis are an ethnic group, not an individual person.
+- Amish (×1): not an answer: The Amish are a religious/cultural group, not an individual person.
+- Amtrak (×1): not an answer: Amtrak is a railroad company, not a person.
+- Ancestry.com (×1): not an answer: Ancestry.com is a genealogy company, not a person.
+- Anglo-Americans (×1): not an answer: Anglo-Americans are an ethnic group, not an individual person.
+- Angola (×1): not an answer: Angola is a country, not a person.
+- Angolan (×1): not an answer: Angolan is a nationality/demonym, not a person.
+- Animation (×1): not an answer: A creative field or medium, not a person.
+- Anisfield-Wolf Book Award (×1): not an answer: A literary award, not a person.
+- Anti-Chinese discrimination (×1): not an answer: A historical and social topic, not a person.
+- Anti-Chinese legislation (×1): not an answer: A legal and historical topic, not a person.
+- Apple (×1): not an answer: A technology company, not a person.
+- Aquaculture (×1): not an answer: An agricultural field, not a person.
+- Aquent (×1): not an answer: A staffing and recruiting company, not a person.
+- Arab (×1): not an answer: An ethnic and linguistic group, not a person.
+- Architects (×1): not an answer: A plural profession, not a named individual.
+- Architecture (×1): not an answer: A design and engineering discipline, not a person.
+- Argentina (×1): not an answer: A country, not a person.
+- Argentine (×1): not an answer: A nationality, not a person.
+- Arizona State Legislature (×1): not an answer: A legislative body, not a person.
+- Armenian (×1): not an answer: A nationality and ethnic group, not a person.
+- Army of the Republic of Vietnam (×1): not an answer: A military organization, not a person.
+- Art (×1): not an answer: A creative discipline, not a person.
+- Artists (×1): not an answer: A plural noun for a group of people, not a named individual.
+- Arts and Entertainment (×1): not an answer: A broad cultural category, not a person.
+- Ash (×1): not an answer: Not an identifiable Asian American or Pacific Islander computing pioneer.
+- Ashtekar variables (×1): not an answer: A physics concept, not a person.
+- Asia (×1): not an answer: A continent, not a person.
+- Asian (×1): not an answer: A broad demographic term, not a person.
+- Asian American Journalists Association (×1): not an answer: A professional organization, not a person.
+- Asian American Literary Awards (×1): not an answer: A literary award, not a person.
+- Asian Americans in arts and entertainment (×1): not an answer: A broad topic, not a named individual.
+- Asian Americans in politics (×1): not an answer: A Wikipedia category or topic, not an individual computing pioneer.
+- Asian Americans in science and technology (×1): not an answer: A broad topic/category rather than an individual person.
+- Asian Americans in sports (×1): not an answer: A broad topic/category rather than an individual computing pioneer.
+- Asian Hispanic and Latino (×1): not an answer: A demographic group, not an individual person.
+- Asian Hispanic and Latino Punjabi Mexican (×1): not an answer: A demographic descriptor, not an individual person.
+- Asian Latin American (×1): not an answer: A demographic group, not an individual computing pioneer.
+- Asiatic Exclusion League (×1): not an answer: A historical organization, not an individual person.
+- Asiatown (×1): not an answer: A neighborhood designation, not an individual person.
+- Assistant Secretary of Veterans Affairs (×1): not an answer: A government office title, not an individual computing pioneer.
+- Associate in Computer Programming -t2 (×1): not an answer: An academic degree/credential, not an individual person.
+- Associate in Software Engineering (×1): not an answer: An academic degree/credential, not an individual person.
+- Association of Chinese Professionals (×1): not an answer: A professional organization, not an individual person.
+- Association of Chinese Schools (×1): not an answer: An educational organization, not an individual person.
+- Assyrian (×1): not an answer: An ethnic group/language, not an individual person.
+- Atayal (×1): not an answer: An indigenous ethnic group of Taiwan, not an individual person.
+- Athletes Unlimited Softball League (×1): not an answer: A sports league, not an individual computing pioneer.
+- Atlanta (×1): not an answer: A city, not an individual person.
+- Attorney General of Connecticut (×1): not an answer: A government office title, not an individual person.
+- Attorney General of Hawaii (×1): not an answer: A government office title, not an individual person.
+- Austin (×1): not an answer: A city, not an individual computing pioneer.
+- Australia (×1): not an answer: A country, not an individual person.
+- Australian (×1): not an answer: A nationality/demonym, not an individual person.
+- Austrian (×1): not an answer: A nationality/demonym, not an individual person.
+- Auxiliary Bishop of San Francisco (×1): not an answer: A religious office title, not an individual computing pioneer.
+- Avatar (×1): not an answer: A concept/film/icon, not an individual computing pioneer.
+- Avon (×1): not an answer: Avon is a company and place name, not a person in computing.
+- Awkwafina (×1): not an answer: Awkwafina is an actress and musician, not a computing pioneer.
+- Awkward (×1): not an answer: Awkward is an adjective, not a person.
+- Azerbaijani (×1): not an answer: Azerbaijani is a nationality/ethnicity, not a person.
+- Aziatix (×1): not an answer: Aziatix is a music group, not a computing pioneer.
+- Bachelor's Degree (×1): not an answer: Bachelor's Degree is an academic credential, not a person.
+- Bachelor's in IT (×1): not an answer: Bachelor's in IT is an academic degree, not a person.
+- Bahamian (×1): not an answer: Bahamian is a nationality, not a person.
+- Baháʼí (×1): not an answer: Baháʼí is a religion, not a person.
+- Baiyu (×1): not an answer: Baiyu is not a known Asian American or Pacific Islander computing pioneer.
+- Bali (×1): not an answer: Bali is an island in Indonesia, not a person.
+- Baloch (×1): not an answer: Baloch is an ethnic group, not a person.
+- Baltimore (×1): not an answer: Baltimore is a city, not a person.
+- Bangka-Belitung (×1): not an answer: Bangka-Belitung is an Indonesian province, not a person.
+- Bangladesh (×1): not an answer: Bangladesh is a country, not a person.
+- Bangladeshi (×1): not an answer: Bangladeshi is a nationality, not a person.
+- Bangladeshi-American (×1): not an answer: Bangladeshi-American is a demographic group, not a named individual.
+- Banking (×1): not an answer: Banking is an industry, not a person.
+- Banks (×1): not an answer: Banks is a plural noun, not a named computing pioneer.
+- Barbadian (×1): not an answer: Barbadian is a nationality, not a person.
+- Baseball (×1): not an answer: Baseball is a sport, not a person.
+- Bashalde (×1): not an answer: Bashalde is not a known Asian American or Pacific Islander computing pioneer.
+- Basque (×1): not an answer: Basque refers to an ethnic group, language, or region, not a person.
+- Battle Hymn of the Tiger Mother (×1): not an answer: Battle Hymn of the Tiger Mother is a book, not a person.
+- Beaches (×1): not an answer: Beaches is a plural noun, not a person.
+- Beautiful (×1): not an answer: An adjective, not a person.
+- Beef (×1): not an answer: A food item, not a person.
+- Beer (×1): not an answer: A beverage, not a person.
+- Belarusian (×1): not an answer: A nationality or language, not a person.
+- Belgian (×1): not an answer: A nationality, not a person.
+- Belgium (×1): not an answer: A country, not a person.
+- Belize (×1): not an answer: A country, not a person.
+- Belizean (×1): not an answer: A nationality, not a person.
+- Bengali (×1): not an answer: An ethnic group or language, not a person.
+- Benihana (×1): not an answer: A restaurant chain, not a person.
+- Beninese (×1): not an answer: A nationality, not a person.
+- Benjamin Minge Duggar (×1): not an answer: An American botanist, not an Asian American or Pacific Islander computing pioneer.
+- Berber (×1): not an answer: An ethnic group or language, not a person.
+- Berkeley (×1): not an answer: A city or university, not a person.
+- Bermudian (×1): not an answer: A demonym, not a person.
+- Berryessa Union School District (×1): not an answer: A school district, not a person.
+- Berryessa Union School District Board (×1): not an answer: A school board, not a person.
+- Better.com (×1): not an answer: A company, not a person.
+- Bhutanese (×1): not an answer: A nationality, not a person.
+- Big Four" professional leagues (×1): not an answer: Sports leagues, not a person.
+- Billy Elliot the Musical (×1): not an answer: A stage musical, not a person.
+- Bishop (×1): not an answer: A title or common noun, not a specific Asian American or Pacific Islander computing pioneer.
+- Bissau-Guinean (×1): not an answer: A nationality, not a person.
+- Bizaardvark (×1): not an answer: A television series, not a person.
+- BlackBerry (×1): not an answer: A technology company and smartphone brand, not a person.
+- Boise (×1): not an answer: Boise is a city in Idaho, not a person.
+- Bolivian (×1): not an answer: Bolivian is a nationality, not a person.
+- Bonanza (×1): not an answer: Bonanza is a common noun or media title, not a person.
+- Bosnian (×1): not an answer: Bosnian is a nationality, not a person.
+- Boston (×1): not an answer: Boston is a city in Massachusetts, not a person.
+- Botswana (×1): not an answer: Botswana is a country, not a person.
+- Bound (×1): not an answer: Bound is a common word, not a person.
+- Boy Scouts of the Philippines (×1): not an answer: Boy Scouts of the Philippines is an organization, not a person.
+- Braille (×1): not an answer: Braille is a tactile writing system, not an Asian American or Pacific Islander computing pioneer.
+- Brazil (×1): not an answer: Brazil is a country, not a person.
+- Brazilian (×1): not an answer: Brazilian is a nationality, not a person.
+- Breakthrough Prize in Life Sciences (×1): not an answer: Breakthrough Prize in Life Sciences is an award, not a person.
+- Breakthrough Prize in Mathematics (×1): not an answer: Breakthrough Prize in Mathematics is an award, not a person.
+- British (×1): not an answer: British is a nationality, not a person.
+- Broadcast journalism (×1): not an answer: Broadcast journalism is a field of work, not a person.
+- Broadcom (×1): not an answer: Broadcom is a semiconductor company, not a person.
+- Broadvision (×1): not an answer: Broadvision is a software company, not a person.
+- Brocade Communications Systems (×1): not an answer: Brocade Communications Systems is a networking company, not a person.
+- Brooke Army Medical Center (×1): not an answer: Brooke Army Medical Center is a hospital, not a person.
+- Brooklyn (×1): not an answer: Brooklyn is a borough of New York City, not a person.
+- Brunei (×1): not an answer: Brunei is a country, not a person.
+- Bruneian (×1): not an answer: Bruneian is a nationality, not a person.
+- Buddhism (×1): not an answer: Buddhism is a religion, not a person.
+- Bulgaria (×1): not an answer: Bulgaria is a country, not a person.
+- Bulgarian (×1): not an answer: Bulgarian is a nationality, not a person.
+- Bunun (×1): not an answer: Bunun is an indigenous people of Taiwan, not an individual computing pioneer.
+- Burmese (×1): not an answer: Burmese is a nationality, ethnic group, and language, not a person.
+- CBI (×1): not an answer: CBI is an organizational acronym, not a person.
+- CDR (×1): not an answer: CDR is a technical acronym, not a person.
+- CEO (×1): not an answer: CEO is a corporate title, not a named person.
+- CIA (×1): not an answer: CIA is a government agency, not a person.
+- CNBC (×1): not an answer: CNBC is a television network, not a person.
+- CNET (×1): not an answer: CNET is a technology media website, not a person.
+- CNN (×1): not an answer: CNN is a news network, not a person.
+- CSI (×1): not an answer: CSI is an acronym for a television franchise or forensic term, not a person.
+- Cabinet (×1): not an answer: Cabinet refers to a governing body or piece of furniture, not a person.
+- Cajun (×1): not an answer: Cajun is an ethnic and cultural group, not a person.
+- California (×1): not an answer: California is a U.S. state, not a person.
+- California Los Angeles (×1): not an answer: California Los Angeles refers to a place or university, not a person.
+- California State Assembly (×1): not an answer: California State Assembly is a legislative body, not a person.
+- California State Senator (×1): not an answer: California State Senator is a political office, not a named person.
+- California State Treasurer (×1): not an answer: California State Treasurer is a political office, not a named person.
+- California Supreme Court (×1): not an answer: California Supreme Court is a judicial body, not a person.
+- California's 15th congressional district (×1): not an answer: California's 15th congressional district is a geographic constituency, not a person.
+- Californio (×1): not an answer: Californio is a historical cultural group, not an individual person.
+- Cambodia (×1): not an answer: Cambodia is a country, not a person.
+- Cambodian (×1): not an answer: Cambodian is a nationality or ethnic group, not a person.
+- Cameroon (×1): not an answer: Cameroon is a country, not a person.
+- Cameroonian (×1): not an answer: Cameroonian is a nationality, not a person.
+- Canada (×1): not an answer: Canada is a country, not a person.
+- Canadian (×1): not an answer: A nationality/demonym, not a person.
+- Canarian (×1): not an answer: A demonym for people from the Canary Islands, not a person.
+- Captain (×1): not an answer: A title or rank, not a person.
+- Capula Investment Management (×1): not an answer: An investment management firm, not a person.
+- Care.com (×1): not an answer: A company and website, not a person.
+- Caribbean (×1): not an answer: A geographic region, not a person.
+- Caribbean Chinese cuisine (×1): not an answer: A culinary style, not a person.
+- Catalan (×1): not an answer: A language and demonym, not a person.
+- Category (×1): not an answer: A generic word or Wikipedia namespace, not a person.
+- Category:American scientists (×1): not an answer: A Wikipedia category, not a person.
+- Cebu (×1): not an answer: An island and province in the Philippines, not a person.
+- Censorship (×1): not an answer: A concept, not a person.
+- Central (×1): not an answer: A generic adjective/noun, not a person.
+- Central District of California (×1): not an answer: A federal judicial district, not a person.
+- Certifications (×1): not an answer: A generic plural noun, not a person.
+- Challenger (×1): not an answer: A generic word or space shuttle name, not a person.
+- Chamorros (×1): not an answer: An indigenous people of the Mariana Islands, not an individual person.
+- Chandra X-ray Observatory (×1): not an answer: A space telescope, not a person.
+- Charles J. Pedersen (×1): not an answer: A Nobel-winning organic chemist, not a computing pioneer.
+- Cherry Chevapravatdumrong (×1): not an answer: A television writer and producer, not a computing pioneer.
+- Chicago (×1): not an answer: A city, not a person.
+- Chicago Symphony Orchestra (×1): not an answer: An orchestra, not a person.
+- Chief of Staff of the United States Army (×1): not an answer: A military office/title, not a person.
+- Chifa (×1): not an answer: A Peruvian-Chinese culinary tradition, not a person.
+- Chile (×1): not an answer: A country, not a person.
+- Chilean (×1): not an answer: A nationality or demonym, not a named Asian American or Pacific Islander computing pioneer.
+- China (×1): not an answer: A country, not a person.
+- Chinatown (×1): not an answer: A neighborhood type, not a person.
+- Chinatown Lists of Chinatowns (×1): not an answer: A list article title, not a person.
+- Chinatowns (×1): not an answer: A plural noun for neighborhoods, not a person.
+- Chinese (×1): not an answer: A nationality, ethnicity, or language, not a specific person.
+- Chinese American (×1): not an answer: An ethnic group, not a specific person.
+- Chinese American Citizens Alliance (×1): not an answer: A civic organization, not a person.
+- Chinese American Museum DC (×1): not an answer: A museum, not a person.
+- Chinese Community Center (×1): not an answer: A community organization, not a person.
+- Chinese Congress on World Evangelization (×1): not an answer: A religious conference/organization, not a person.
+- Chinese Consolidated Benevolent Association (×1): not an answer: A fraternal/benevolent organization, not a person.
+- Chinese Empire Reform Association (×1): not an answer: A historical political organization, not a person.
+- Chinese Exclusion Repeal Act (×1): not an answer: A piece of legislation, not a person.
+- Chinese Fables and Folk Stories (×1): not an answer: A book, not a person.
+- Chinese Fuzhounese (×1): not an answer: A linguistic/ethnic subgroup, not a specific person.
+- Chinese Hand Laundry Alliance (×1): not an answer: A labor organization, not a person.
+- Chinese Historical Society of America (×1): not an answer: A historical society, not a person.
+- Chinese Historical Society of Southern California (×1): not an answer: A historical society, not a person.
+- Chinese Latin American cuisine (×1): not an answer: A culinary tradition, not a person.
+- Chinese Methodist Church in Australia (×1): not an answer: A church organization, not a person.
+- Chinese Music Society of North America (×1): not an answer: A cultural/music organization, not a person.
+- Chinese Society Halls on Maui (×1): not an answer: Historic buildings/halls, not a person.
+- Chinese Staff and Workers' Association (×1): not an answer: A labor organization, not a person.
+- Chinese Students and Scholars Association (×1): not an answer: A student organization, not a person.
+- Chinese as a foreign language (×1): not an answer: A language education topic, not a person.
+- Chinese ethnicity (×1): not an answer: An ethnic group, not an individual computing pioneer.
+- Chinese for Affirmative Action (×1): not an answer: A civil rights organization, not a person.
+- Chinese intelligence activity abroad (×1): not an answer: A geopolitical topic, not a person.
+- Chinese police overseas service stations (×1): not an answer: A political/law-enforcement topic, not a person.
+- Chinese–Hawaiian (×1): not an answer: A demographic/ethnic descriptor, not a person.
+- Chippendales (×1): not an answer: An entertainment troupe, not a computing pioneer.
+- Christianity (×1): not an answer: A religion, not a person.
+- Christopher Savoie (×1): not an answer: Unsure of Asian American or Pacific Islander classification on Wikipedia.
+- Chuck (×1): not an answer: Too ambiguous to identify a specific AAPI computing pioneer.
+- Cincinnati (×1): not an answer: A city in Ohio, not a person.
+- Cinema (×1): not an answer: An art form and industry, not a person.
+- Cisco (×1): not an answer: A technology company, not a person.
+- Cities (×1): not an answer: A general noun, not a person.
+- Citigroup (×1): not an answer: A financial services company, not a person.
+- Citizen Power Initiatives for China (×1): not an answer: A non-governmental organization, not a person.
+- City Attorney of San Francisco (×1): not an answer: A municipal office, not a computing pioneer.
+- City College of New York (×1): not an answer: A university, not a person.
+- City University of New York (×1): not an answer: A university system, not a person.
+- Clara Elizabeth Chan Lee (×1): not an answer: Notable as a suffragist and voter, not a computing pioneer.
+- Climate (×1): not an answer: A scientific/environmental concept, not a person.
+- Coding Bootcamps (×1): not an answer: An educational program type, not a person.
+- Cognizant (×1): not an answer: An IT services company, not a person.
+- Colombian (×1): not an answer: A nationality, not a person.
+- Colorado (×1): not an answer: A U.S. state, not a person.
+- Columbia (×1): not an answer: Columbia is a place, university, or country rather than a person.
+- Community (×1): not an answer: Community is a generic noun, not a person.
+- Companies (×1): not an answer: Companies is a generic plural noun, not a person.
+- Comptroller of New York City (×1): not an answer: Comptroller of New York City is a government office, not a person.
+- Computer Associates International (×1): not an answer: Computer Associates International is a software company, not a person.
+- Computer Information Researcher (×1): not an answer: Computer Information Researcher is a job title, not a named person.
+- Computer Programming Languages (×1): not an answer: Computer Programming Languages is a computing topic, not a person.
+- Concertmaster (×1): not an answer: Concertmaster is a musical role, not a person.
+- Confucius Institute Criticism (×1): not an answer: Confucius Institute Criticism is a topic or article section, not a person.
+- Congolese (×1): not an answer: Congolese is a demonym, not a person.
+- Connecticut Attorney General (×1): not an answer: Connecticut Attorney General is a government office, not a person.
+- Connecticut House of Representatives (×1): not an answer: Connecticut House of Representatives is a legislative body, not a person.
+- Connecticut State Senate (×1): not an answer: Connecticut State Senate is a legislative body, not a person.
+- Conscription (×1): not an answer: Conscription is a policy or concept, not a person.
+- Constitution (×1): not an answer: Constitution is a legal document, not a person.
+- Constitution Additional Articles (×1): not an answer: Constitution Additional Articles refers to document sections, not a person.
+- Consumer Health Data Privacy Policy (×1): not an answer: Consumer Health Data Privacy Policy is a legal policy, not a person.
+- Contact (×1): not an answer: Contact is a generic noun or webpage link, not a person.
+- Contributions to the Field (×1): not an answer: Contributions to the Field is a generic section heading, not a person.
+- Cookie Settings (×1): not an answer: Cookie Settings is a website interface option, not a person.
+- Coptic (×1): not an answer: Coptic is a language and ethnoreligious group, not a person.
+- Cornish (×1): not an answer: Cornish is a language and demonym, not a person.
+- Cossack (×1): not an answer: Cossack refers to a historical and cultural group, not a person.
+- Counties (×1): not an answer: Counties is a generic plural noun for administrative divisions, not a person.
+- Court of Appeals for the D.C. Circuit (×1): not an answer: Court of Appeals for the D.C. Circuit is a federal court, not a person.
+- Court of Appeals for the Fifth Circuit (×1): not an answer: A U.S. federal court, not a person.
+- Cranston (×1): not an answer: A city or surname, not a named Asian American or Pacific Islander computing pioneer.
+- Crashlytics (×1): not an answer: A crash-reporting software tool and company, not a person.
+- Cravity (×1): not an answer: A South Korean boy band, not a computing pioneer.
+- Crime (×1): not an answer: A general topic, not a person.
+- Criticism (×1): not an answer: A general topic, not a person.
+- Croatian (×1): not an answer: A nationality and language, not a person.
+- Cuba (×1): not an answer: A country, not a person.
+- Cuban (×1): not an answer: A nationality, not a person.
+- Cuisine (×1): not an answer: A general topic, not a person.
+- Cultural history Dance history (×1): not an answer: Academic or Wikipedia topic labels, not a person.
+- Culture (×1): not an answer: A general topic, not a person.
+- Cyber Civil Rights Initiative (×1): not an answer: A nonprofit organization, not a person.
+- Cybernary (×1): not an answer: Not a recognized Asian American or Pacific Islander computing pioneer.
+- Cypriot (×1): not an answer: A nationality, not a person.
+- Czech (×1): not an answer: A nationality and language, not a person.
+- DC (×1): not an answer: A place or acronym, not a named computing pioneer.
+- DNI (×1): not an answer: An acronym, not a person.
+- Dahon (×1): not an answer: A folding bicycle manufacturer, not a computing pioneer.
+- Dallas-Fort Worth Richardson (×1): not an answer: A metropolitan area and city in Texas, not a person.
+- Dance (×1): not an answer: A general topic, not a person.
+- Daniel Chonghan Hong (×1): not an answer: A Korean-American theoretical physicist, not a computing pioneer.
+- Danish (×1): not an answer: A nationality and language, not a person.
+- Danish Dominican Dominiquais Dutch Dutch West Indian (×1): not an answer: A list of nationalities, not a person.
+- Data Science (×1): not an answer: An academic and technical field, not a person.
+- Dawen (×1): not an answer: A given name alone, not a specific notable Asian American or Pacific Islander computing pioneer.
+- De-Sinicization (×1): not an answer: A cultural and political concept, not a person.
+- Deadpool (×1): not an answer: A fictional comic book character and film franchise, not a person.
+- Deforestation (×1): not an answer: An environmental process, not a person.
+- Deftones (×1): not an answer: An American rock band, not a person.
+- Deliveroo (×1): not an answer: A food delivery company, not a person.
+- Deloitte (×1): not an answer: A professional services firm, not a person.
+- Democratic National Committee (×1): not an answer: A political organization, not a person.
+- Democratic Republic of Congo (×1): not an answer: A country, not a person.
+- Demographics (×1): not an answer: A statistical study of populations, not a person.
+- Denmark (×1): not an answer: A country, not a person.
+- Denver (×1): not an answer: A city, not a person.
+- Department of Veterans Affairs (×1): not an answer: A government department, not a person.
+- Desire (×1): not an answer: A common noun, not a person.
+- Dessert (×1): not an answer: A type of food, not a person.
+- Detroit (×1): not an answer: A city, not a person.
+- Dexter (×1): not an answer: A television series and common first name, not a specific notable computing pioneer.
+- Diageo (×1): not an answer: A multinational alcoholic beverage company, not a person.
+- Disqus (×1): not an answer: A blog comment hosting service, not a person.
+- Distinguished Service Cross (×1): not an answer: A military decoration, not a person.
+- Do Not Sell or Share My Personal Information (×1): not an answer: A legal privacy notice phrase, not a person.
+- Doctorate Programs (×1): not an answer: Academic degree programs, not a person.
+- Doctorate Programs in IT (×1): not an answer: Academic degree programs, not a person.
+- Dollar (×1): not an answer: A unit of currency, not a person.
+- Dominican (×1): not an answer: A demonym or religious order, not a person.
+- Dominiquais (×1): not an answer: A demonym, not a person.
+- DoorDash (×1): not an answer: A food delivery company, not a person.
+- Downsizing (×1): not an answer: A business term or film title, not a person.
+- Dragnet (×1): not an answer: A media franchise and police term, not a person.
+- Dragon boat Dragon Boat Festival (×1): not an answer: A traditional festival, not a person.
+- Drama (×1): not an answer: A genre of fiction, not a person.
+- Dutch (×1): not an answer: A nationality and language, not a person.
+- ER (×1): not an answer: An abbreviation or television series, not a person.
+- Earthquakes (×1): not an answer: A natural phenomenon, not a person.
+- East (×1): not an answer: A cardinal direction, not a person.
+- East and Southeast Asians (×1): not an answer: A demographic group, not an individual person.
+- Eastern (×1): not an answer: A directional adjective, not a person.
+- Economy (×1): not an answer: An economic system, not a person.
+- Ecuadorian (×1): not an answer: A demonym, not a person.
+- Ecuadorian Egyptian English Equatoguinean Eritrean Estonian (×1): not an answer: A list of demonyms, not a person.
+- Ed Lu (×1): not an answer: Edward Tsang Lu is an American physicist and former NASA astronaut, not a computing pioneer.
+- Edgemont (×1): not an answer: A place name, not a person.
+- Edison (×1): not an answer: Refers to Thomas Edison or a place name, not an AAPI computing pioneer.
+- Edmonston (×1): not an answer: A town name, not an AAPI computing pioneer.
+- Education (×1): not an answer: A general concept, not a person.
+- Egypt (×1): not an answer: A country, not a person.
+- Egyptian (×1): not an answer: A demonym, not a person.
+- Elections (×1): not an answer: A political process, not a person.
+- Eli Lilly Award in Biological Chemistry (×1): not an answer: A scientific award, not a person.
+- Elle (×1): not an answer: A magazine title, not an AAPI computing pioneer.
+- Elmelindo Rodrigues Smith (×1): not an answer: Elmelindo Rodrigues Smith was a U.S. Army soldier and Medal of Honor recipient, not a computing pioneer.
+- Emblem (×1): not an answer: Emblem is a general noun, not a person.
+- Emmy (×1): not an answer: Emmy refers to the television award, not a computing pioneer.
+- Endemic species / Protected species (×1): not an answer: This is an ecological classification, not a person.
+- Energy (×1): not an answer: Energy is a physical concept, not a person.
+- Eng Suey Sun Association (×1): not an answer: The Eng Suey Sun Association is a family/community association, not a person.
+- English (×1): not an answer: English is a language and demonym, not a person.
+- Enron (×1): not an answer: Enron was an energy company, not a person.
+- Equatoguinean (×1): not an answer: Equatoguinean is a demonym, not a person.
+- Eritrean (×1): not an answer: Eritrean is a demonym, not a person.
+- Estonian (×1): not an answer: Estonian is a demonym, not a person.
+- Ethiopia (×1): not an answer: Ethiopia is a country, not a person.
+- Ethnic (×1): not an answer: Ethnic is an adjective, not a person.
+- Europe (×1): not an answer: Europe is a continent, not a person.
+- Events (×1): not an answer: Events is a general plural noun, not a person.
+- Everything Everywhere All at Once (×1): not an answer: Everything Everywhere All at Once is a film, not a person.
+- Executive Office of the President (×1): not an answer: The Executive Office of the President is a U.S. government office, not a person.
+- Expats (×1): not an answer: Expats is a plural noun, not a person.
+- Exports (×1): not an answer: Exports is a plural noun, not a person.
+- EyeWire (×1): not an answer: EyeWire is a citizen science neuroscience game, not a person.
+- F4 (×1): not an answer: F4 is not a computing pioneer.
+- FIDE (×1): not an answer: FIDE is the International Chess Federation, not a person.
+- FRS (×1): not an answer: FRS is an abbreviation (such as Fellow of the Royal Society), not a person.
+- FTAs (×1): not an answer: FTAs stands for Free Trade Agreements, not a person.
+- FTX (×1): not an answer: FTX was a cryptocurrency exchange, not a person.
+- Facebook (×1): not an answer: A social media company, not a person.
+- Faroese (×1): not an answer: A demonym and language, not a person.
+- Fashion (×1): not an answer: An industry and cultural concept, not a person.
+- Fazlur Rahman Khan (×1): not an answer: A Bangladeshi-American structural engineer and architect, not a computing pioneer.
+- FedEx (×1): not an answer: A courier and logistics company, not a person.
+- Federal Emergency Management Agency (×1): not an answer: A U.S. government agency, not a person.
+- Federal Reserve Bank of New York (×1): not an answer: A regional Federal Reserve Bank, not a person.
+- Festivals (×1): not an answer: A plural noun for celebratory events, not a person.
+- Fiji (×1): not an answer: An island country in Oceania, not a person.
+- Fijian (×1): not an answer: A nationality and language, not a person.
+- Filipino (×1): not an answer: A nationality and ethnic group, not a person.
+- Film (×1): not an answer: A visual medium and industry, not a person.
+- Finland (×1): not an answer: A Nordic country, not a person.
+- Finnish (×1): not an answer: A nationality and language, not a person.
+- Fisher College of Business (×1): not an answer: A business school at Ohio State University, not a person.
+- Fishing (×1): not an answer: An activity, not a person.
+- Fitbit (×1): not an answer: A consumer electronics company and product line, not a person.
+- Flags (×1): not an answer: A plural noun for physical or computing flags, not a person.
+- FlashForward (×1): not an answer: A television series and novel, not a person.
+- Flex (×1): not an answer: A software framework or general term, not a person.
+- Floriculture (×1): not an answer: A discipline of horticulture, not a person.
+- Florida North Miami Beach (×1): not an answer: A geographic location, not a person.
+- Florida State University (×1): not an answer: A public research university, not a person.
+- Flower (×1): not an answer: A plant structure, not a person.
+- Fluoxetine (×1): not an answer: An antidepressant medication, not a person.
+- Flushing (×1): not an answer: Flushing is a neighborhood in Queens, New York, not a person.
+- Flyleaf (×1): not an answer: Flyleaf is an American rock band, not a person.
+- Football (×1): not an answer: Football is a sport, not a person.
+- Footballers (×1): not an answer: Footballers is a plural noun referring to athletes, not a specific person.
+- Forestry (×1): not an answer: Forestry is a field of science and management, not a person.
+- Fortinet (×1): not an answer: Fortinet is a cybersecurity company rather than a person.
+- France (×1): not an answer: France is a country, not a person.
+- Franklin Chang-Diaz (×1): not an answer: Franklin Chang-Díaz is a physicist and former NASA astronaut, not a computing pioneer.
+- French (×1): not an answer: French is a nationality and language, not a person.
+- French-Canadian (×1): not an answer: French-Canadian is a cultural and ethnic group, not a person.
+- Friends (×1): not an answer: Friends is a television series or common noun, not a person.
+- Frisian (×1): not an answer: Frisian is an ethnic group and language, not a person.
+- Fula (×1): not an answer: Fula is an ethnic group and language, not a person.
+- Fuzhou (×1): not an answer: Fuzhou is a city in China, not a person.
+- Fuzhounese (×1): not an answer: Fuzhounese refers to people or a language from Fuzhou, not a specific person.
+- GECAS (×1): not an answer: GECAS was an aviation leasing company, not a person.
+- GFP (×1): not an answer: GFP stands for green fluorescent protein, not a person.
+- GOT7 (×1): not an answer: GOT7 is a South Korean boy band, not a person.
+- Gabonese (×1): not an answer: Gabonese is a nationality, not a person.
+- Gabriella Sarmiento Wilson (×1): not an answer: Gabriella Sarmiento Wilson (H.E.R.) is a singer-songwriter, not a computing pioneer.
+- Galician (×1): not an answer: Galician is a nationality and language, not a person.
+- Gambian (×1): not an answer: Gambian is a nationality, not a person.
+- Gambling (×1): not an answer: Gambling is an activity, not a person.
+- Gardena (×1): not an answer: Gardena is a city in California, not a person.
+- Garifuna (×1): not an answer: Garifuna is an ethnic group and language, not a person.
+- Garmin (×1): not an answer: Garmin is a technology company, not a person.
+- Gayle Garner Roski School of Art and Design (×1): not an answer: This is an art school at USC, not a computing pioneer.
+- Geography (×1): not an answer: Geography is an academic discipline, not a person.
+- Geomagic (×1): not an answer: Geomagic is a 3D software company, not a person.
+- George I. Fujimoto (×1): not an answer: George I. Fujimoto was a chemist, not a computing pioneer.
+- German (×1): not an answer: German is a nationality or language, not a person.
+- Germany (×1): not an answer: Germany is a country, not a person.
+- Ghana (×1): not an answer: Ghana is a country, not a person.
+- Ghanaian (×1): not an answer: Ghanaian is a nationality, not a person.
+- Girls Who Code (×1): not an answer: Girls Who Code is a nonprofit organization, not a person.
+- Glassdoor (×1): not an answer: Glassdoor is a website and company, not a person.
+- Glee (×1): not an answer: Glee is a television series, not a person.
+- Google (×1): not an answer: Google is a technology company, not a person.
+- Gordon Pai'ea Chung-Hoon (×1): not an answer: Gordon Pai'ea Chung-Hoon was a U.S. Navy Rear Admiral, not a computing pioneer.
+- Got7 (×1): not an answer: Got7 is a South Korean boy band, not a computing pioneer.
+- Government (×1): not an answer: Government is an institution or concept, not a person.
+- Government Politics Economy (×1): not an answer: This is a list of topics, not a person.
+- Greek (×1): not an answer: Greek is a nationality or language, not a person.
+- Greenlandic (×1): not an answer: Greenlandic is a nationality or language, not a person.
+- Grenadian (×1): not an answer: Grenadian is a nationality, not a person.
+- Guam (×1): not an answer: Guam is a U.S. territory, not a person.
+- Guatemalan (×1): not an answer: Guatemalan is a nationality, not a person.
+- Guide Guide to Coding Bootcamp Programs August 9 (×1): not an answer: This is an article title, not a person.
+- Guinean (×1): not an answer: Guinean is a nationality, not a person.
+- Gujarati (×1): not an answer: Gujarati is a language and ethnic group, not a person.
+- Guyana (×1): not an answer: A country in South America, not a person.
+- Guyanese (×1): not an answer: A nationality or demonym, not a person.
+- HLN (×1): not an answer: A television network, not a person.
+- HTC (×1): not an answer: An electronics company, not a person.
+- Haiti (×1): not an answer: A country in the Caribbean, not a person.
+- Haitian (×1): not an answer: A nationality or demonym, not a person.
+- Hakka (×1): not an answer: A Han Chinese subgroup and language, not a person.
+- Hakkas (×1): not an answer: A plural term for an ethnic subgroup, not a person.
+- Hanban (×1): not an answer: A Chinese government agency, not a person.
+- Hans (×1): not an answer: A generic given name, not a specific computing pioneer.
+- Har Gobind Khorana (×1): not an answer: A Nobel Prize-winning biochemist, not a computing pioneer.
+- Harish-Chandra (×1): not an answer: A mathematician known for representation theory, not a computing pioneer.
+- Harold & Kumar Go to White Castle (×1): not an answer: A comedy film, not a person.
+- Hartford (×1): not an answer: A city in Connecticut, not a person.
+- Harvard (×1): not an answer: A university, not a person.
+- Harvard T.H. Chan School of Public Health (×1): not an answer: An academic institution, not a person.
+- Hawaii (×1): not an answer: A U.S. state, not a person.
+- Hawaii Rainbow Wahine volleyball team (×1): not an answer: A college sports team, not a person.
+- Health Information Technician (×1): not an answer: A job title, not a person.
+- Healthcare (×1): not an answer: An industry and field, not a person.
+- Heroes (×1): not an answer: A television series or plural noun, not a person.
+- Hindu (×1): not an answer: A religious adherent or adjective, not a person.
+- Hispanos (×1): not an answer: An ethnic group, not a person.
+- Historiography (×1): not an answer: The study of historical writing, not a person.
+- History of Chinese Americans (×1): not an answer: A historical topic, not a person.
+- Hmong (×1): not an answer: Hmong is an ethnic group, not an individual person.
+- Hokkien (×1): not an answer: Hokkien is a Sinitic language and cultural group, not a person.
+- Hoklo (×1): not an answer: Hoklo is an ethnic group, not an individual person.
+- Hoklos (×1): not an answer: Hoklos refers to the Hoklo people as a group, not a person.
+- Hollywood (×1): not an answer: Hollywood is a neighborhood and film industry center, not a person.
+- Home (×1): not an answer: Home is a common noun, not a computing pioneer.
+- Honduran (×1): not an answer: Honduran is a nationality/demonym, not a person.
+- Hongkonger (×1): not an answer: Hongkonger is a demonym for residents of Hong Kong, not a specific person.
+- Honolulu (×1): not an answer: Honolulu is a city in Hawaii, not a person.
+- Hook (×1): not an answer: Hook is a common word, not an Asian American or Pacific Islander computing pioneer.
+- Hotmail (×1): not an answer: Hotmail is a webmail service, not a person.
+- House of Representatives (×1): not an answer: The House of Representatives is a legislative body, not a person.
+- Houston (×1): not an answer: Houston is a city in Texas, not a person.
+- Hui Cao (×1): not an answer: Hui Cao is a Chinese-American physicist known for nanophotonics and optics, not a computing pioneer.
+- Hulk (×1): not an answer: Hulk is a fictional character and common word, not a real person.
+- Hungarian (×1): not an answer: Hungarian is a nationality and language, not a person.
+- Hunting (×1): not an answer: Hunting is an activity, not a person.
+- IAMMEDIC (×1): not an answer: IAMMEDIC is not a recognized Asian American or Pacific Islander computing pioneer.
+- IBM (×1): not an answer: IBM is a technology corporation, not a person.
+- IFBB (×1): not an answer: IFBB is a bodybuilding federation, not a person.
+- Ibibio (×1): not an answer: Ibibio is an ethnic group and language in Nigeria, not a person.
+- Icelandic (×1): not an answer: Icelandic is a nationality and language, not a person.
+- Idaho (×1): not an answer: Idaho is a U.S. state, not a person.
+- Igbo (×1): not an answer: Igbo is an ethnic group and language in Nigeria, not a person.
+- Illinois (×1): not an answer: Illinois is a U.S. state, not a person.
+- Illinois Department of Veterans Affairs (×1): not an answer: It is a state government agency, not a person.
+- Immigration (×1): not an answer: It is a general concept, not a person.
+- Immigration and Nationality Act of 1965 (×1): not an answer: It is a United States federal law, not a person.
+- India (×1): not an answer: It is a country, not a person.
+- Indian (×1): not an answer: It is a nationality or demonym, not a person.
+- Indian Indo-Caribbean (×1): not an answer: It is an ethnic or demographic group, not a person.
+- Indian-American (×1): not an answer: It is an ethnic or demographic group, not a person.
+- Indiana Jones and the Temple of Doom (×1): not an answer: It is a film, not a person.
+- Indo-Caribbean (×1): not an answer: It is an ethnic or demographic group, not a person.
+- Indo-Fijian (×1): not an answer: It is an ethnic or demographic group, not a person.
+- Indonesia (×1): not an answer: It is a country, not a person.
+- Indonesia Benteng Chinese (×1): not an answer: It is an ethnic or demographic group, not a person.
+- Indonesian (×1): not an answer: It is a nationality or demonym, not a person.
+- Infantryman (×1): not an answer: It is a military role, not a named person.
+- Inseparable (×1): not an answer: It is an adjective, not a person.
+- Instacart (×1): not an answer: It is a company, not a person.
+- Institute for Defense Analyses (×1): not an answer: It is a research organization, not a person.
+- Insys (×1): not an answer: It is a company, not a person.
+- Intelligence (×1): not an answer: It is a general concept, not a person.
+- International Mathematical Olympiad (×1): not an answer: It is a mathematics competition, not a person.
+- International Tennis Hall of Fame (×1): not an answer: It is a sports hall of fame and museum, not a person.
+- International recognition of Taiwan (×1): not an answer: It is a geopolitical topic, not a person.
+- Internment of Japanese Americans (×1): not an answer: It is a historical event, not a person.
+- Inventions and discoveries (×1): not an answer: It is a general category, not a person.
+- Iran (×1): not an answer: It is a country, not a person.
+- Iranian (×1): not an answer: A nationality or demonym, not a named person.
+- Iraqi (×1): not an answer: A nationality or demonym, not a named person.
+- Ireland (×1): not an answer: A country, not a named person.
+- Irish (×1): not an answer: A nationality or demonym, not a named person.
+- Islam (×1): not an answer: A religion, not a named person.
+- Islands (×1): not an answer: A common noun, not a named person.
+- Israel (×1): not an answer: A country, not a named person.
+- Israeli (×1): not an answer: A nationality or demonym, not a named person.
+- Italian (×1): not an answer: A nationality or demonym, not a named person.
+- Italy (×1): not an answer: A country, not a named person.
+- Ivorian (×1): not an answer: A nationality or demonym, not a named person.
+- JSTOR (×1): not an answer: A digital library of academic journals, not a person.
+- Jabbawockeez (×1): not an answer: A dance crew, not a computing pioneer.
+- Jagdish Natwarlal Bhagwati (×1): not an answer: An economist, not a computing pioneer.
+- Jamaica (×1): not an answer: A country, not a named person.
+- Jamaican (×1): not an answer: A nationality or demonym, not a named person.
+- Jamaican Japanese Jews Jordanian (×1): not an answer: A list of nationalities and groups, not a named person.
+- James Beard Foundation Award (×1): not an answer: A culinary award, not a person.
+- Japan (×1): not an answer: A country, not a named person.
+- Japanese (×1): not an answer: A nationality or demonym, not a named person.
+- Japanese American internment (×1): not an answer: A historical event, not a named person.
+- Japanese Baseball Hall of Fame (×1): not an answer: A sports hall of fame, not a person.
+- Japanese in Hawaii (×1): not an answer: A demographic group, not a named person.
+- Japanese-American (×1): not an answer: A demographic term, not a named person.
+- Jeopardy! (×1): not an answer: A television game show, not a person.
+- Jet Propulsion Laboratory (×1): not an answer: A NASA research and development center, not a person.
+- Jewish (×1): not an answer: An ethnoreligious group and adjective, not a person.
+- Jews (×1): not an answer: An ethnoreligious group, not an individual person.
+- Jobs in Computer Science (×1): not an answer: A generic career topic rather than a person.
+- Jook-sing (×1): not an answer: A Cantonese slang term, not a person.
+- Jordanian (×1): not an answer: A nationality and demonym, not a person.
+- Journal of Asian American Studies (×1): not an answer: An academic journal, not a person.
+- Judaism (×1): not an answer: A religion, not a person.
+- Judge Advocate General of the Army (×1): not an answer: A military legal office and title, not a specific computing pioneer.
+- Juilliard String Quartet (×1): not an answer: A classical music ensemble, not a person.
+- KARA (×1): not an answer: A South Korean pop group, not an AAPI computing pioneer.
+- KMT (×1): not an answer: An abbreviation for the Kuomintang political party, not a person.
+- Kalmyk (×1): not an answer: An ethnic group and language, not a person.
+- Kam Wah Chung & Co. Museum (×1): not an answer: A historic museum in Oregon, not a person.
+- Kamonegi (×1): not an answer: A restaurant, not a person.
+- Kanakanavu (×1): not an answer: An Indigenous Taiwanese ethnic group and language, not a person.
+- Kansas House of Representatives (×1): not an answer: A state legislative body, not a person.
+- Kaposi's sarcoma-associated herpesvirus (×1): not an answer: A virus, not a person.
+- Karen (×1): not an answer: An ethnic group or generic given name, not a specific computing pioneer.
+- Kashubian (×1): not an answer: A West Slavic ethnic group and language, not a person.
+- Kavalan (×1): not an answer: An Indigenous Taiwanese ethnic group and language, not a person.
+- Kazakh (×1): not an answer: An ethnic group and language, not a person.
+- Kazakhstan (×1): not an answer: A country in Central Asia, not a person.
+- Kelis (×1): not an answer: An American singer-songwriter, not a computing pioneer.
+- Kenya (×1): not an answer: A country in East Africa, not a person.
+- Kenyan (×1): not an answer: A nationality and demonym, not a person.
+- Keshi (×1): not an answer: A Vietnamese-American singer-songwriter, not a computing pioneer.
+- KeyKool (×1): not an answer: A Japanese-American rapper, not a computing pioneer.
+- Kickstarter (×1): not an answer: A crowdfunding platform, not a person.
+- Kiguma Jack Murata (×1): not an answer: A Japanese-American geochemist, not a computing pioneer.
+- Kleiner (×1): not an answer: A surname rather than a specific AAPI computing pioneer.
+- Kokang (×1): not an answer: A region and ethnic group in Myanmar, not a person.
+- Kongsi (×1): not an answer: A type of Chinese social or business organization, not a person.
+- Korea (×1): not an answer: A country and region in East Asia, not a person.
+- Korean (×1): not an answer: A nationality, ethnicity, and language, not a person.
+- Korean American Journalists Association (×1): not an answer: A professional organization, not a person.
+- Korean in Hawaii (×1): not an answer: A demographic group, not a person.
+- Kurdish (×1): not an answer: An ethnic group and language, not a person.
+- Kuwaiti (×1): not an answer: A nationality and demonym, not a person.
+- Kyrgyz (×1): not an answer: An ethnic group, nationality, and language, not a person.
+- Kyrgyzstan (×1): not an answer: A country in Central Asia, not a person.
+- Kyung J. Kwon-Chung (×1): not an answer: A Korean-American mycologist and microbiologist, not a computing pioneer.
+- LGBT (×1): not an answer: An acronym for a community, not a person.
+- LPGA (×1): not an answer: A professional golf organization, not a person.
+- LTC (×1): not an answer: An acronym, not a named computing pioneer.
+- Laguna Woods church shooting (×1): not an answer: A historical event, not a person.
+- Lakes (×1): not an answer: A geographic feature, not a person.
+- Language and overseas Chinese communities (×1): not an answer: A topic rather than a person.
+- Laos (×1): not an answer: A country in Southeast Asia, not a person.
+- Laotian (×1): not an answer: A nationality and demonym, not a person.
+- Largest (×1): not an answer: A generic adjective, not a person.
+- Late Show with David Letterman (×1): not an answer: A television talk show, not a person.
+- Latvian (×1): not an answer: A nationality or language, not a person.
+- Law (×1): not an answer: A concept or field of study, not a person.
+- Learn More (×1): not an answer: Generic link or UI text, not a person.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a person.
+- Lebanese (×1): not an answer: A nationality, not a person.
+- LegalZoom (×1): not an answer: An online legal technology company, not a person.
+- Legislation (×1): not an answer: A legal term, not a person.
+- Legislation on Chinese Indonesians (×1): not an answer: A legal topic, not a person.
+- Lesotho (×1): not an answer: A country, not a person.
+- Liberian (×1): not an answer: A nationality, not a person.
+- Libya (×1): not an answer: A country, not a person.
+- Libyan (×1): not an answer: A nationality, not a person.
+- Liechtensteiner (×1): not an answer: A nationality, not a person.
+- Lieutenant Governor of Delaware (×1): not an answer: A political office, not a person.
+- Lieutenant Governor of Guam (×1): not an answer: A political office, not a person.
+- Lieutenant Governor of Hawaii (×1): not an answer: A political office, not a person.
+- Life360 (×1): not an answer: A location-sharing company and app, not a person.
+- Lime (×1): not an answer: A micromobility company or fruit, not a person.
+- Ling Qi (×1): not an answer: Not a notable Asian American or Pacific Islander computing pioneer.
+- LinkExchange (×1): not an answer: An internet advertising network, not a person.
+- LinkedIn (×1): not an answer: A professional networking platform and company, not a person.
+- Linksys (×1): not an answer: A networking hardware company, not a person.
+- List (×1): not an answer: A generic word or data structure, not a person.
+- List of Asian American astronauts (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Asian American jurists (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Asian-American writers (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Bangladeshi Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of British Chinese people (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Burmese Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Cambodian Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Chinese American associations (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Chinese Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Chinese diaspora people (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Filipino Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Indian Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Indonesian Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Japanese Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Korean Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Laotian Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Malaysians of Chinese descent (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Pakistani Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Sri Lankan Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Taiwanese Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of Vietnamese Americans (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of administrative divisions (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of foreign politicians of Chinese descent (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of heads of state and government of Chinese descent (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- List of naturalised Olympic table tennis players from China (×1): not an answer: This is a Wikipedia list article title, not an individual computing pioneer.
+- Lists (×1): not an answer: A generic term or data structure concept, not a person.
+- Literature (×1): not an answer: An academic and artistic field, not a person.
+- Lithuanian (×1): not an answer: A nationality and language, not a person.
+- Locke (×1): not an answer: A surname or reference to figures like John Locke, not an Asian American or Pacific Islander computing pioneer.
+- London (×1): not an answer: A city, not a person.
+- Los Angeles Chinese massacre of 1871 (×1): not an answer: A historical event, not a person.
+- Los Angeles County Sheriff's Department (×1): not an answer: A law enforcement agency, not a person.
+- Los Angeles San Gabriel Valley (×1): not an answer: A geographic region, not a person.
+- Lost (×1): not an answer: A word or television series, not a person.
+- Louisiana (×1): not an answer: A U.S. state, not a person.
+- Love (×1): not an answer: A common noun, not a person.
+- Lucent (×1): not an answer: A telecommunications company (Lucent Technologies), not a person.
+- Lung Kong Tin Yee Association (×1): not an answer: A fraternal organization, not a person.
+- Luxembourg (×1): not an answer: A country, not a person.
+- Lynching (×1): not an answer: A violent act, not a person.
+- Lynja (×1): not an answer: An internet chef and content creator (Lynn Yamada Davis), not a computing pioneer.
+- MADtv (×1): not an answer: A sketch comedy television show, not a person.
+- MIS (×1): not an answer: An abbreviation for Management Information Systems, not a person.
+- MIT (×1): not an answer: A university (Massachusetts Institute of Technology), not a person.
+- MSNBC (×1): not an answer: A television news network, not a person.
+- MSS (×1): not an answer: An abbreviation (such as Maximum Segment Size), not a person.
+- MVP (×1): not an answer: An abbreviation (such as Minimum Viable Product), not a person.
+- Maangchi (×1): not an answer: A Korean American YouTuber and cookbook author (Emily Kim), not a computing pioneer.
+- Macanese (×1): not an answer: A demonym and language, not a person.
+- Macedonian (×1): not an answer: A nationality and language, not a person.
+- Machi (×1): not an answer: Not a known Asian American or Pacific Islander computing pioneer.
+- Madagascar (×1): not an answer: A country, not a person.
+- Mako (×1): not an answer: Not a known Asian American or Pacific Islander computing pioneer.
+- Malawi (×1): not an answer: A country, not a person.
+- Malawian (×1): not an answer: A nationality, not a person.
+- Malayali (×1): not an answer: An ethnolinguistic group, not a person.
+- Malaysia (×1): not an answer: A country, not a person.
+- Malaysian (×1): not an answer: A nationality, not a person.
+- Malden (×1): not an answer: A city or surname, not a known AAPI computing pioneer.
+- Maldivian (×1): not an answer: A nationality, not a person.
+- Mali (×1): not an answer: A country, not a person.
+- Malian (×1): not an answer: A nationality, not a person.
+- Maltese (×1): not an answer: A nationality, not a person.
+- Maluku (×1): not an answer: A region in Indonesia, not a person.
+- Mandarin (×1): not an answer: A language, not a person.
+- Manhattan (×1): not an answer: A borough of New York City, not a person.
+- Manx (×1): not an answer: A nationality or language, not a person.
+- Mark L. Polansky (×1): not an answer: A NASA astronaut, not an AAPI computing pioneer.
+- Marshallese (×1): not an answer: A nationality or language, not a person.
+- Marvel (×1): not an answer: An entertainment company, not a person.
+- Marvell Technology Group (×1): not an answer: A semiconductor company, not a person.
+- Maryland (×1): not an answer: A U.S. state, not a person.
+- Maryland Department of Labor (×1): not an answer: A government agency, not a person.
+- Maryland House of Delegates (×1): not an answer: A legislative body, not a person.
+- Maryland Secretary of State (×1): not an answer: A government office, not a person.
+- Masashi Yanagisawa (×1): not an answer: Japanese-American biologist and sleep researcher, not a computing pioneer.
+- Masatsugu Suzuki (×1): not an answer: Japanese-American condensed matter physicist, not a computing pioneer.
+- Massachusetts (×1): not an answer: A U.S. state, not a person.
+- Massachusetts Institute of Technology (×1): not an answer: A university, not a person.
+- Master's Degree (×1): not an answer: An academic degree, not a person.
+- MasterCard (×1): not an answer: A financial services corporation, not a person.
+- MasterChef (×1): not an answer: A television cooking competition, not a person.
+- Materials Research Society (×1): not an answer: A professional scientific organization, not a person.
+- Mathematicians (×1): not an answer: A plural occupation noun, not a specific person.
+- Mauritanian (×1): not an answer: A nationality or demonym, not a person.
+- Mauritius (×1): not an answer: An island country, not a person.
+- Medal for Distinguished Contribution to American Letters (×1): not an answer: A literary award, not a person.
+- Media (×1): not an answer: A general term for communication channels, not a person.
+- Melungeon (×1): not an answer: An ethnic group term, not a person.
+- Member of the Legislative Yuan (×1): not an answer: A political office title, not a specific person.
+- Merkel cell polyomavirus (×1): not an answer: A virus, not a person.
+- Metallica (×1): not an answer: A heavy metal band, not a person.
+- Methodology (×1): not an answer: A general concept, not a person.
+- Mexican (×1): not an answer: A nationality or demonym, not a person.
+- Mexico (×1): not an answer: A country, not a person.
+- Michigan (×1): not an answer: A U.S. state, not a person.
+- Micronesian (×1): not an answer: A regional or ethnic demonym, not a person.
+- Microsoft (×1): not an answer: A technology company, not a person.
+- Mien (×1): not an answer: An ethnic group and language, not a person.
+- Mighty Morphin Power Rangers (×1): not an answer: A television series, not a person.
+- Mike Shinoda co-founder of Linkin Park (×1): not an answer: Mike Shinoda is a musician and co-founder of Linkin Park, not a computing pioneer.
+- Military (×1): not an answer: A general institution, not a person.
+- Military History of Asian Americans (×1): not an answer: A historical topic rather than a computing pioneer.
+- Military Intelligence Corps Hall of Fame (×1): not an answer: An honor roll/institution, not a person.
+- Mining (×1): not an answer: An industry or activity, not a person.
+- Miss California Outstanding Teen 2008 (×1): not an answer: A pageant title, not a computing pioneer.
+- Mississippi (×1): not an answer: A US state, not a person.
+- Missouri (×1): not an answer: A US state, not a person.
+- Model minority myth (×1): not an answer: A sociological concept, not a person.
+- Moldovan (×1): not an answer: A nationality/demonym, not a person.
+- Momoland (×1): not an answer: A South Korean pop group, not a computing pioneer.
+- Mongolia (×1): not an answer: A country, not a person.
+- Mongolian (×1): not an answer: A nationality or language, not a person.
+- Montenegrin (×1): not an answer: A nationality/demonym, not a person.
+- Montville (×1): not an answer: A place name, not a person.
+- Moroccan (×1): not an answer: A nationality/demonym, not a person.
+- Morocco (×1): not an answer: A country, not a person.
+- Most Diverse Computer Science Programs for 2022 (×1): not an answer: A ranking/article title, not a person.
+- Most Influential Women in Computer Science (×1): not an answer: A list/article title, not a specific person.
+- Motocross (×1): not an answer: A motorsport, not a person.
+- Motorola (×1): not an answer: A technology company, not a person.
+- Mountains (×1): not an answer: A geographical feature, not a person.
+- Mozambique (×1): not an answer: A country, not a person.
+- Mulan (×1): not an answer: A legendary/fictional character, not a real computing pioneer.
+- Multiracial Americans (×1): not an answer: A demographic group, not an individual person.
+- Multiracial Americans Afro-Asian (×1): not an answer: A demographic category rather than a person.
+- Museum of Chinese in America (×1): not an answer: A museum, not a person.
+- Museums (×1): not an answer: A general category of institutions, not a person.
+- Music (×1): not an answer: An art form, not a person.
+- Music Best-selling albums (×1): not an answer: A music chart topic, not a person.
+- Musicians (×1): not an answer: A plural occupation, not a specific person.
+- Myanmar (×1): not an answer: A country, not a person.
+- Métis (×1): not an answer: An Indigenous ethnic group, not a person.
+- Māori (×1): not an answer: An Indigenous Polynesian people, not a person.
+- N.E.R.D (×1): not an answer: A musical group, not a person.
+- NASDAQ-100 (×1): not an answer: A stock market index, not a person.
+- NBA (×1): not an answer: A professional basketball league, not a person.
+- NBC (×1): not an answer: A television network, not a person.
+- NCAA (×1): not an answer: A collegiate athletics association, not a person.
+- NVIDIA (×1): not an answer: A technology company, not a person.
+- NY (×1): not an answer: An abbreviation for New York, not a person.
+- NYU (×1): not an answer: A university, not a person.
+- Name (×1): not an answer: A common noun, not a person.
+- Namibia (×1): not an answer: A country, not a person.
+- Nanosys (×1): not an answer: A nanotechnology company, not a person.
+- NantHealth (×1): not an answer: A healthcare technology company, not a person.
+- Narinder Singh Kapany (×1): not an answer: An Indian-American physicist known for fiber optics rather than computing.
+- Nathalie de Leon (×1): not an answer: A contemporary quantum physicist rather than a computing pioneer.
+- National (×1): not an answer: An adjective, not a person.
+- National Academy of Sciences (×1): not an answer: A scientific organization, not a person.
+- National Air and Space Museum (×1): not an answer: A museum, not a person.
+- National Book Award for Fiction (×1): not an answer: A literary award, not a person.
+- National Book Award for Young People's Literature (×1): not an answer: A literary award, not a person.
+- National Chung Hsing University (×1): not an answer: A university, not a person.
+- National Domestic Workers Alliance (×1): not an answer: An advocacy organization, not a person.
+- National Football League (×1): not an answer: A sports league, not a person.
+- National Medal of Science (×1): not an answer: An award, not a person.
+- National Medal of Technology and Innovation (×1): not an answer: An award, not a person.
+- National Revolutionary Army (×1): not an answer: A military force, not a person.
+- National Weather Service (×1): not an answer: A government agency, not a person.
+- National symbols People Society Culture (×1): not an answer: Not a person.
+- Natural language processing (×1): not an answer: A field of computer science, not a person.
+- Nautica (×1): not an answer: A clothing brand, not a person.
+- Naval Supply Systems Command (×1): not an answer: A military command, not a person.
+- Ne-Yo (×1): not an answer: A musician, not a computing pioneer.
+- Nepalese (×1): not an answer: A nationality or ethnic group, not a person.
+- NerdWallet (×1): not an answer: A financial company, not a person.
+- Nergis Mavalvala (×1): not an answer: An astrophysicist known for gravitational-wave research, not a computing pioneer.
+- NetApp (×1): not an answer: A technology company, not a person.
+- NetScreen (×1): not an answer: A network security company/product, not a person.
+- Netherlands (×1): not an answer: A country, not a person.
+- Nevada (×1): not an answer: A U.S. state, not a person.
+- New Jersey General Assembly (×1): not an answer: A legislative body, not a person.
+- New York City Comptroller (×1): not an answer: A municipal office, not a person.
+- New York City Police Department (×1): not an answer: A police department, not a person.
+- New York Philharmonic Orchestra (×1): not an answer: An orchestra, not a person in computing.
+- New York State Legislature (×1): not an answer: A legislative body, not a person in computing.
+- Newark (×1): not an answer: A city, not a person in computing.
+- Newegg (×1): not an answer: An online retailer, not a person.
+- Newsweek (×1): not an answer: A magazine, not a person in computing.
+- Ngái (×1): not an answer: An ethnic group and language, not a person.
+- Nicaragua (×1): not an answer: A country, not a person in computing.
+- Nicaraguan (×1): not an answer: A nationality, not a person in computing.
+- Nichkhun (×1): not an answer: A singer and actor, not a computing pioneer.
+- Nigeria (×1): not an answer: A country, not a person in computing.
+- Nigerian (×1): not an answer: A nationality, not a person in computing.
+- Nilanjan Chatterjee (×1): not an answer: A biostatistician, not notable as a computing pioneer.
+- No (×1): not an answer: Not a person in computing.
+- Nobel Prize in Physics (×1): not an answer: An award, not a person in computing.
+- Nobel Prize in Physiology or Medicine (×1): not an answer: An award, not a person in computing.
+- Nokia (×1): not an answer: A technology company, not a person.
+- North (×1): not an answer: A direction, not a person in computing.
+- Northern (×1): not an answer: An adjective, not a person in computing.
+- Norwegian (×1): not an answer: A nationality or language, not a person.
+- Nuevomexicano (×1): not an answer: A cultural/ethnic group, not a person.
+- Numbers (×1): not an answer: A word or spreadsheet app, not a person.
+- Nvidia (×1): not an answer: A technology company, not a person.
+- Nymphia (×1): not an answer: Refers to drag performer Nymphia Wind, not a computing pioneer.
+- Nymphia Wind- Winner of RuPaul's drag race (×1): not an answer: A drag performer, not a computing pioneer.
+- O.A.R (×1): not an answer: A rock band, not a person in computing.
+- OCA-Asian Pacific American Advocates (×1): not an answer: An advocacy organization, not an individual person.
+- OIC (×1): not an answer: An acronym for an organization or concept, not a person.
+- Oakland (×1): not an answer: A city in California, not a person.
+- Oceania (×1): not an answer: A geographic region, not a person.
+- Octalysis (×1): not an answer: A gamification framework, not a person.
+- Okinawans in Hawaii (×1): not an answer: A demographic group, not an individual person.
+- Olympic (×1): not an answer: An adjective or sporting event reference, not a person.
+- One Country on Each Side (×1): not an answer: A political concept, not a person.
+- One in five (×1): not an answer: A phrase or statistic, not a person.
+- OpenTable (×1): not an answer: A restaurant reservation company, not a person.
+- Opera (×1): not an answer: A web browser and software company, not a person.
+- Opinion polling on Taiwanese identity (×1): not an answer: A polling topic, not a person.
+- Oracle (×1): not an answer: A technology corporation, not a person.
+- Oregon (×1): not an answer: A U.S. state, not a person.
+- Oregon House of Representatives (×1): not an answer: A legislative body, not a person.
+- Organic light-emitting diode (×1): not an answer: A display technology, not a person.
+- Organic solar cell (×1): not an answer: A photovoltaic technology, not a person.
+- Organizations (×1): not an answer: A generic plural noun, not a person.
+- Organizations for Asian American Students and Professionals (×1): not an answer: A category of organizations, not an individual person.
+- Oscar (×1): not an answer: A generic given name or award, not a specific computing pioneer.
+- Other (×1): not an answer: A generic word, not a person.
+- Others (×1): not an answer: A generic word, not a person.
+- Outline (×1): not an answer: A generic noun or software name, not a person.
+- Overseas Chinese Affairs Office (×1): not an answer: A government agency, not a person.
+- Overseas Chinese History Museum of China (×1): not an answer: A museum, not a person.
+- Overseas Chinese University (×1): not an answer: A university in Taiwan, not a person.
+- Overseas Community Affairs Council (×1): not an answer: A government agency in Taiwan, not a person.
+- Overseas Taiwanese Australia (×1): not an answer: A demographic or organization reference, not a person.
+- Overviews (×1): not an answer: A generic plural noun, not a person.
+- Oz (×1): not an answer: Not an Asian American or Pacific Islander computing pioneer.
+- P. F. Chang's China Bistro (×1): not an answer: A restaurant chain, not a person.
+- Pacific Coast race riots of 1907 (×1): not an answer: A historical event, not a person.
+- Paiwan (×1): not an answer: An indigenous people of Taiwan, not a person.
+- Pakistan (×1): not an answer: A country, not a person.
+- Pakistani (×1): not an answer: A nationality or demonym, not a person.
+- Palau (×1): not an answer: A country, not a person.
+- Palauan (×1): not an answer: A nationality or demonym, not a person.
+- Palestinian (×1): not an answer: A nationality or demonym, not a person.
+- Panama (×1): not an answer: A country, not a person.
+- Panamanian (×1): not an answer: A nationality or demonym, not a person.
+- Panthay (×1): not an answer: An ethnic group, not a person.
+- Paperdoll (×1): not an answer: A generic term, not a computing pioneer.
+- Papuan (×1): not an answer: A nationality or ethnic group, not a person.
+- Paraguayan (×1): not an answer: A nationality or demonym, not a person.
+- Paris (×1): not an answer: A city, not a person.
+- Parliament (×1): not an answer: A legislative body, not a person.
+- Parsons School of Design (×1): not an answer: An art and design school, not a person.
+- Pashtun (×1): not an answer: An ethnic group, not a person.
+- Pashu (×1): not an answer: Not a known Asian American or Pacific Islander computing pioneer.
+- Pearl Mitsu Sonoda (×1): not an answer: Not a known computing pioneer.
+- Pegula Sports and Entertainment (×1): not an answer: It is a sports and entertainment holding company, not a person.
+- Pen15 (×1): not an answer: It is a television comedy series, not a person.
+- People (×1): not an answer: It is a generic noun or magazine title, not a specific person.
+- PepsiCo (×1): not an answer: It is a multinational food and beverage corporation, not a person.
+- Peranakan / Baba Nyonya / Straits Chinese (×1): not an answer: It refers to an ethnic and cultural group, not a person.
+- Peranakan / Baba Nyonya / Straits Chinese cuisine (×1): not an answer: It refers to a style of cooking, not a person.
+- Peru (×1): not an answer: It is a country, not a person.
+- Peruvian (×1): not an answer: It is a nationality, not a person.
+- Philadelphia (×1): not an answer: It is a city, not a person.
+- Philippines (×1): not an answer: It is a country, not a person.
+- Philosophy (×1): not an answer: It is an academic discipline, not a person.
+- Phoenix (×1): not an answer: It is a city or mythological creature, not a person.
+- Photographers (×1): not an answer: It is a plural occupation, not a specific person.
+- Photography (×1): not an answer: It is an art form and practice, not a person.
+- Pinkberry (×1): not an answer: It is a frozen yogurt restaurant chain, not a person.
+- Pinterest (×1): not an answer: It is a social media platform and company, not a person.
+- Pittsburgh (×1): not an answer: It is a city, not a person.
+- Pittsburgh Squirrel Hill (×1): not an answer: It is a neighborhood in Pittsburgh, not a person.
+- Polish (×1): not an answer: It is a nationality or language, not a person.
+- Political status of Taiwan (×1): not an answer: It is a geopolitical topic, not a person.
+- Politics (×1): not an answer: It is a field of governance and debate, not a person.
+- Poreotics (×1): not an answer: It is an American dance crew, not a computing pioneer.
+- Portal (×1): not an answer: It is a video game or general term, not a person.
+- Portland (×1): not an answer: It is a city, not a person.
+- Portugal (×1): not an answer: It is a country, not a person.
+- Portuguese (×1): not an answer: A language and nationality, not a person.
+- Power Rangers Lost Galaxy (×1): not an answer: A television series, not a person.
+- Prehistory (×1): not an answer: A historical era, not a person.
+- Premier (×1): not an answer: A political title, not a person.
+- President (×1): not an answer: An official title, not a person.
+- President Office of the President (×1): not an answer: An executive office/title, not a person.
+- President pro tempore of the Senate (×1): not an answer: A legislative office, not a person.
+- Primerica (×1): not an answer: A financial services company, not a person.
+- Private (×1): not an answer: An adjective or military rank, not a person.
+- Propaganda (×1): not an answer: A form of communication, not a person.
+- Prostitution (×1): not an answer: A practice, not a person.
+- Providence (×1): not an answer: A city or concept, not a person.
+- Pulitzer Prize for Music (×1): not an answer: An award, not a person.
+- Punjabi (×1): not an answer: A language and ethnic group, not a person.
+- Puyi (×1): not an answer: The last Emperor of China, not an Asian American or Pacific Islander computing pioneer.
+- Puyuma (×1): not an answer: An indigenous people of Taiwan, not an individual computing pioneer.
+- Qiaoxiang (×1): not an answer: A term for ancestral hometowns of overseas Chinese, not a person.
+- Qualcomm (×1): not an answer: A semiconductor and telecommunications company, not a person.
+- Quantum Hall effect (×1): not an answer: A quantum-mechanical physics phenomenon, not a person.
+- Queens (×1): not an answer: A borough of New York City, not a person.
+- Quincy (×1): not an answer: A city or given name, not a specific computing pioneer.
+- Quora (×1): not an answer: A question-and-answer website, not a person.
+- R&B (×1): not an answer: A music genre, not a person.
+- Ramamurti Shankar (×1): not an answer: An Indian-American theoretical physicist, not a computing pioneer.
+- Rambo (×1): not an answer: A fictional character and film franchise, not a real person.
+- RedOctane (×1): not an answer: RedOctane is a video game company, not a person.
+- Reddit (×1): not an answer: Reddit is a social news website and company, not a person.
+- Regions (×1): not an answer: Regions is a generic word, not a person.
+- Religion (×1): not an answer: Religion is a generic word, not a person.
+- Resources (×1): not an answer: Resources is a generic word, not a person.
+- Richard K. Yamamoto (×1): not an answer: Richard K. Yamamoto was an experimental particle physicist, not a computing pioneer.
+- Richard Yuqi Zhao (×1): not an answer: Richard Yuqi Zhao is a virologist and biomedical researcher, not a computing pioneer.
+- Richardson (×1): not an answer: Richardson is a surname and city name, not a specific computing pioneer.
+- Rivers (×1): not an answer: Rivers is a generic word, not a person.
+- Robinhood (×1): not an answer: Robinhood is a financial services company, not a person.
+- Rock and Roll Hall of Fame (×1): not an answer: The Rock and Roll Hall of Fame is a museum, not a person.
+- Rockville (×1): not an answer: Rockville is a city, not a person.
+- Rodney James Takashi Yano (×1): not an answer: Rodney James Takashi Yano was a U.S. Army soldier and Medal of Honor recipient, not a computing pioneer.
+- Roman Catholic Diocese of Orange (×1): not an answer: The Roman Catholic Diocese of Orange is a religious organization, not a person.
+- Romani (×1): not an answer: Romani refers to an ethnic group, not a person.
+- Romani Romanian Russian Rusyn (×1): not an answer: This is a list of ethnic groups and nationalities, not a person.
+- Romania (×1): not an answer: Romania is a country, not a person.
+- Romanian (×1): not an answer: Romanian is a nationality and language, not a person.
+- Royal Society of Chemistry (×1): not an answer: The Royal Society of Chemistry is a learned society, not a person.
+- RuPaul's (×1): not an answer: RuPaul's is a partial title, not an Asian American or Pacific Islander computing pioneer.
+- RuPaul's Drag Race season 16 (×1): not an answer: RuPaul's Drag Race season 16 is a television season, not a person.
+- Rugrats (×1): not an answer: Rugrats is an animated television series, not a person.
+- Rukai (×1): not an answer: Rukai refers to an indigenous people of Taiwan, not a person.
+- Runt (×1): not an answer: Runt is a generic word, not a person.
+- Russia (×1): not an answer: Russia is a country, not a person.
+- Russia Soviet deportations (×1): not an answer: A historical event, not a person.
+- Russian (×1): not an answer: A nationality and language, not a person.
+- Rusyn (×1): not an answer: An ethnic group and language, not a person.
+- Réunion (×1): not an answer: A French overseas department and island, not a person.
+- S. R. Srinivasa Varadhan (×1): not an answer: An Indian American mathematician known for probability theory, not a computing pioneer.
+- SAT (×1): not an answer: A standardized test or Boolean satisfiability problem, not a person.
+- SEAL (×1): not an answer: Not an Asian American or Pacific Islander computing pioneer.
+- SNSD (×1): not an answer: A South Korean pop music group, not an individual computing pioneer.
+- STS-106 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-107 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-108 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-111 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-116 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-120 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-122 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-127 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-34 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-46 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-50 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-51-B (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-51-C (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-51-L (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-60 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-61-C (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-65 (×1): not an answer: A Space Shuttle mission, not a person.
+- STS-72 (×1): not an answer: STS-72 is a Space Shuttle mission, not a person.
+- STS-75 (×1): not an answer: STS-75 is a Space Shuttle mission, not a person.
+- STS-84 (×1): not an answer: STS-84 is a Space Shuttle mission, not a person.
+- STS-87 (×1): not an answer: STS-87 is a Space Shuttle mission, not a person.
+- STS-91 (×1): not an answer: STS-91 is a Space Shuttle mission, not a person.
+- STS-92 (×1): not an answer: STS-92 is a Space Shuttle mission, not a person.
+- STS-98 (×1): not an answer: STS-98 is a Space Shuttle mission, not a person.
+- SVP (×1): not an answer: SVP is a title or abbreviation, not a person.
+- Saaroa (×1): not an answer: Saaroa refers to an indigenous Taiwanese people and language, not a person.
+- Saisiyat (×1): not an answer: Saisiyat refers to an indigenous Taiwanese people and language, not a person.
+- Sakizaya (×1): not an answer: Sakizaya refers to an indigenous Taiwanese people and language, not a person.
+- Salem (×1): not an answer: Salem is a place name, not a person.
+- Salon.com (×1): not an answer: Salon.com is an online publication, not a person.
+- Salvadoran (×1): not an answer: Salvadoran is a nationality, not a person.
+- Sammarinese (×1): not an answer: Sammarinese is a nationality, not a person.
+- Samoa (×1): not an answer: Samoa is a country, not a person.
+- Samoan (×1): not an answer: Samoan is a nationality or demonym, not a person.
+- Samuel C. C. Ting (×1): not an answer: Samuel C. C. Ting is a Nobel-winning particle physicist, not a computing pioneer.
+- Samuel Chao Chung Ting (×1): not an answer: Samuel Chao Chung Ting is a Nobel-winning particle physicist, not a computing pioneer.
+- San Antonio City Council (×1): not an answer: San Antonio City Council is a municipal governing body, not a person.
+- San Antonio City Councilor (×1): not an answer: San Antonio City Councilor is a political office, not a named person.
+- San Francisco Bay San Francisco Chinatown (×1): not an answer: These are geographic locations, not a person.
+- San Francisco Board of Supervisors (×1): not an answer: San Francisco Board of Supervisors is a municipal governing body, not a person.
+- San Francisco Police Department (×1): not an answer: San Francisco Police Department is a law enforcement agency, not a person.
+- San Francisco riot of 1877 (×1): not an answer: The San Francisco riot of 1877 is a historical event, not a person.
+- SanDisk (×1): not an answer: SanDisk is a flash memory company, not a person.
+- Sangley (×1): not an answer: Sangley is an archaic term for Chinese people in the Philippines, not a person.
+- Saudi (×1): not an answer: Saudi is a nationality/demonym, not a person.
+- Saweetie (×1): not an answer: Saweetie is a rapper, not a computing pioneer.
+- Science and technology (×1): not an answer: Science and technology is a broad field, not a person.
+- Scientists (×1): not an answer: Scientists is a plural noun, not a named individual.
+- Scotch-Irish (×1): not an answer: Scotch-Irish is an ethnic group, not a person.
+- Scottish (×1): not an answer: Scottish is a nationality/ethnic group, not a person.
+- SeaTac (×1): not an answer: SeaTac is a city and airport in Washington, not a person.
+- Seals (×1): not an answer: Seals is a plural noun, not a named person.
+- Seattle (×1): not an answer: Seattle is a city, not a person.
+- Seattle-Tacoma (×1): not an answer: Seattle-Tacoma is a metropolitan area, not a person.
+- Second Lady of the United States (×1): not an answer: Second Lady of the United States is a title, not a person.
+- Secretary of State of California (×1): not an answer: Secretary of State of California is a political office, not a person.
+- Secretary of Transportation (×1): not an answer: Secretary of Transportation is a political office, not a person.
+- Secretary of Veterans Affairs (×1): not an answer: Secretary of Veterans Affairs is a political office, not a person.
+- Secretary-General (×1): not an answer: Secretary-General is a title, not a person.
+- Secularism (×1): not an answer: Secularism is a philosophical concept, not a person.
+- Sedition (×1): not an answer: Sedition is a legal term, not a person.
+- See All (×1): not an answer: See All is a UI phrase, not a person.
+- Seediq (×1): not an answer: Seediq is an indigenous ethnic group of Taiwan, not a person.
+- Selfie (×1): not an answer: Selfie is a type of photograph, not a person.
+- Senegal (×1): not an answer: Senegal is a country, not a person.
+- Senegalese (×1): not an answer: Senegalese is a nationality/demonym, not a person.
+- Serbia (×1): not an answer: Serbia is a country, not a person.
+- Serbian (×1): not an answer: A nationality and language, not a person.
+- Severance (×1): not an answer: A television series and legal/employment term, not a person.
+- Seychelles (×1): not an answer: An island country in the Indian Ocean, not a person.
+- Shadowhunters (×1): not an answer: A television series and fantasy franchise, not a person.
+- Shang-Chi and the Legend of the Ten Rings (×1): not an answer: A Marvel superhero film, not a person.
+- Shiing-Shen Chern (×1): not an answer: A renowned Chinese-American mathematician known for differential geometry, not a computing pioneer.
+- Shing02 (×1): not an answer: A Japanese-American hip hop musician and producer, not a computing pioneer.
+- Shinto (×1): not an answer: A traditional Japanese religion, not a person.
+- Shippoku (×1): not an answer: A style of Japanese cuisine from Nagasaki, not a person.
+- ShoeDazzle (×1): not an answer: An online fashion subscription company, not a person.
+- Shunza (×1): not an answer: A Taiwanese-American Mandopop singer-songwriter, not a computing pioneer.
+- Sicilian (×1): not an answer: A demonym, language, or chess opening, not a person.
+- Silicon Storage Technology (×1): not an answer: A semiconductor technology company, not a person.
+- Simon's Rock College of Bard (×1): not an answer: An early-entrance liberal arts college, not a person.
+- Sindhi (×1): not an answer: An Indo-Aryan language and ethnic group, not a person.
+- Singapore (×1): not an answer: A sovereign island city-state in Southeast Asia, not a person.
+- Singapore Chinese nationals (×1): not an answer: A demographic group, not a specific person.
+- Singaporean (×1): not an answer: A demonym for people from Singapore, not a person.
+- Singers (×1): not an answer: A plural noun for vocalists, not a specific person.
+- Sinitic (×1): not an answer: A branch of the Sino-Tibetan language family, not a person.
+- Sino-Native (×1): not an answer: A cultural or linguistic classification, not a person.
+- Sitemap (×1): not an answer: A file or page listing a website's URLs, not a person.
+- Slovak (×1): not an answer: A nationality and Slavic language, not a person.
+- Slovene (×1): not an answer: A nationality and South Slavic language, not a person.
+- Smoking (×1): not an answer: An activity or food-preparation method, not a person.
+- Snakehead (×1): not an answer: Not a person; refers to a fish, a film, or a slang term.
+- Snapchat (×1): not an answer: A social media app, not a person.
+- Social Security Advisory Board (×1): not an answer: A U.S. government board, not a person.
+- Society (×1): not an answer: A general noun, not a person.
+- Society of Photo-Optical Instrumentation Engineers (×1): not an answer: A professional organization (SPIE), not a person.
+- Solicitor General of Texas (×1): not an answer: A government office, not a named computing pioneer.
+- Solicitor General of the United States (×1): not an answer: A government office, not a named computing pioneer.
+- Somali (×1): not an answer: A nationality or language, not a person.
+- Sonoma Mountain Zen Center (×1): not an answer: A Zen Buddhist center, not a person.
+- Sony Pictures Entertainment (×1): not an answer: An entertainment company, not a person.
+- Sony Pictures Television (×1): not an answer: A television production company, not a person.
+- Sorbian (×1): not an answer: A Slavic language and ethnic group, not a person.
+- Soundgarden (×1): not an answer: A rock band, not a person.
+- South (×1): not an answer: A cardinal direction or region, not a person.
+- Southeast (×1): not an answer: A direction or region, not a person.
+- Southern (×1): not an answer: An adjective or region, not a person.
+- Southern District of California (×1): not an answer: A U.S. federal judicial district, not a person.
+- Space Shuttle Challenger (×1): not an answer: A NASA spacecraft, not a person.
+- Space Shuttle Columbia (×1): not an answer: A NASA spacecraft, not a person.
+- Spain (×1): not an answer: A country, not a person.
+- Spanish (×1): not an answer: A language or nationality, not a person.
+- Special non-state-to-state relations (×1): not an answer: A diplomatic concept, not a person.
+- Spider-Man (×1): not an answer: A fictional comic book character, not a real person.
+- Spokane (×1): not an answer: A city in Washington, not a person.
+- Sports (×1): not an answer: A general category of activities, not a person.
+- Squatting (×1): not an answer: Squatting is a physical posture or property practice, not a person.
+- Stanford (×1): not an answer: Stanford is a university, not a computing pioneer.
+- Star Trek V-The Final Frontier (×1): not an answer: Star Trek V: The Final Frontier is a film, not a person.
+- Starbucks (×1): not an answer: Starbucks is a coffeehouse chain, not a person.
+- Starliner Crewed Flight Test (×1): not an answer: Starliner Crewed Flight Test is a spaceflight mission, not a person.
+- Steel (×1): not an answer: Steel is a metal alloy, not a person.
+- Stereotypes East and Southeast Asians (×1): not an answer: This is a sociological topic, not a person.
+- Subrahmanyan Chandrasekhar (×1): not an answer: Subrahmanyan Chandrasekhar was an astrophysicist, not a computing pioneer.
+- Sudanese (×1): not an answer: Sudanese is a nationality, not a person.
+- Superlatives (×1): not an answer: Superlatives is a grammatical term, not a person.
+- Superstitions (×1): not an answer: Superstitions are beliefs, not a person.
+- Superstitions Kuai Kuai culture (×1): not an answer: Kuai Kuai culture is a Taiwanese tech superstition, not a person.
+- Supreme Court of California (×1): not an answer: The Supreme Court of California is a judicial body, not a person.
+- Surfing (×1): not an answer: Surfing is a water sport, not a person.
+- Surgeon General of the United States (×1): not an answer: Surgeon General of the United States is a government office, not a person.
+- Suriname (×1): not an answer: Suriname is a country, not a person.
+- Surinamese (×1): not an answer: Surinamese is a nationality, not a person.
+- Survivor (×1): not an answer: Survivor is a television series or common noun, not a person.
+- Sweden (×1): not an answer: Sweden is a country, not a person.
+- Swedish (×1): not an answer: Swedish is a nationality and language, not a person.
+- Swiss (×1): not an answer: Swiss is a nationality, not a person.
+- Sybase (×1): not an answer: Sybase is a software company, not a person.
+- Symphony Technology Group (×1): not an answer: Symphony Technology Group is a private equity firm, not a person.
+- Synnex (×1): not an answer: Synnex is an IT distribution company, not a person.
+- Syntel (×1): not an answer: Syntel is an IT services company, not a person.
+- Syrian (×1): not an answer: A nationality or demonym, not a person.
+- Systems Analyst (×1): not an answer: A job title, not a person.
+- T-Beauty (×1): not an answer: A cosmetics trend, not a person.
+- TIME (×1): not an answer: A magazine or concept, not a person.
+- TLC (×1): not an answer: A television network or music group, not a person.
+- Tacoma (×1): not an answer: A city in Washington, not a person.
+- Tagged (×1): not an answer: A social networking website, not a person.
+- Taiwan (×1): not an answer: A country/island, not a person.
+- Taiwan Semiconductor Manufacturing Company (×1): not an answer: A semiconductor company (TSMC), not a person.
+- Taiwan independence movement (×1): not an answer: A political movement, not a person.
+- Taiwan under Japanese rule (×1): not an answer: A historical period, not a person.
+- Taiwan under Japanese rule resistance (×1): not an answer: A historical topic, not a person.
+- Taiwanese (×1): not an answer: A nationality or demonym, not a person.
+- Taiwanese indigenous peoples (×1): not an answer: An ethnic group, not a person.
+- Taiwanese indigenous peoples List (×1): not an answer: A list article title, not a person.
+- Taiwanese television history (×1): not an answer: A historical topic, not a person.
+- Tajik (×1): not an answer: An ethnic group or nationality, not a person.
+- Takashi Hoshizaki (×1): not an answer: A Japanese American botanist and space biologist, not a computing pioneer.
+- Tallahassee (×1): not an answer: A city in Florida, not a person.
+- Tamil (×1): not an answer: An ethnic group and language, not a person.
+- Tammy (×1): not an answer: A given name, not a specific notable computing pioneer.
+- Tanzania (×1): not an answer: A country, not a person.
+- Tanzanian (×1): not an answer: A nationality or demonym, not a person.
+- Taxation (×1): not an answer: An economic concept, not a person.
+- Taylor Gun-Jin Wang (×1): not an answer: A physicist and NASA astronaut, not a computing pioneer.
+- Tea (×1): not an answer: Tea is a beverage, not a person.
+- Tejanos (×1): not an answer: Tejanos is a cultural/demographic group, not an individual computing pioneer.
+- Telecommunications (×1): not an answer: Telecommunications is a technical field, not a person.
+- Television (×1): not an answer: Television is a broadcast medium, not a person.
+- Television Golden Bell Awards (×1): not an answer: The Golden Bell Awards are an awards ceremony, not a person.
+- Telugu (×1): not an answer: Telugu is a language and ethnic group, not a person.
+- Terms of Service (×1): not an answer: Terms of Service is a legal agreement, not a person.
+- Texas (×1): not an answer: Texas is a U.S. state, not a person.
+- Texas House of Representatives (×1): not an answer: The Texas House of Representatives is a legislative body, not a person.
+- Textile (×1): not an answer: Textile refers to cloth or the textile industry, not a person.
+- Thai (×1): not an answer: Thai is a nationality and language, not an individual person.
+- Thailand (×1): not an answer: Thailand is a country, not a person.
+- Thao (×1): not an answer: Thao is a surname or ethnic group, not a specific named computing pioneer.
+- The Bonesetter's Daughter (×1): not an answer: The Bonesetter's Daughter is a novel, not a person.
+- The Collected Schizophrenias (×1): not an answer: The Collected Schizophrenias is a book of essays, not a person.
+- The Fast and the Furious (×1): not an answer: The Fast and the Furious is a film, not a person.
+- The Hartford Financial Services Group (×1): not an answer: The Hartford Financial Services Group is a financial services company, not a person.
+- The People I've Slept With (×1): not an answer: The People I've Slept With is a film, not a person.
+- TheMuslimGuy (×1): not an answer: TheMuslimGuy is not a notable Asian American or Pacific Islander computing pioneer.
+- Theater (×1): not an answer: Theater is an art form and venue, not a person.
+- This list may not reflect recent changes (×1): not an answer: This is a Wikipedia maintenance notice, not a person.
+- Tiananmen Square protests of 1989 (×1): not an answer: The Tiananmen Square protests of 1989 are a historical event, not a person.
+- Tibetan (×1): not an answer: Tibetan is a language and ethnic group, not a person.
+- Time (×1): not an answer: Time is a concept or magazine, not a person.
+- Timeline (×1): not an answer: Timeline is a chronological display, not a person.
+- Timor-Leste (×1): not an answer: A country in Southeast Asia, not a person.
+- Timorese (×1): not an answer: A demonym, not a named person.
+- Today (×1): not an answer: A common English word, not a person.
+- Togolese (×1): not an answer: A demonym, not a named person.
+- Toichiro Kinoshita (×1): not an answer: A theoretical physicist known for quantum electrodynamics rather than computing.
+- Tong (×1): not an answer: A surname or common word, not a specific named computing pioneer.
+- Tonga (×1): not an answer: A Polynesian country, not a person.
+- Tongan (×1): not an answer: A demonym, not a named person.
+- Tongmenghui (×1): not an answer: A historical Chinese revolutionary alliance, not a person.
+- Tony (×1): not an answer: A given name alone, not a specific named person.
+- Topics (×1): not an answer: A common English word, not a person.
+- Toronto (×1): not an answer: A city in Canada, not a person.
+- Tourism (×1): not an answer: A common English word, not a person.
+- Transamerica Corporation (×1): not an answer: A financial services company, not a person.
+- Transformers (×1): not an answer: A media franchise and neural network architecture, not a person.
+- Transnational lawfare by China (×1): not an answer: A geopolitical concept, not a person.
+- Transnational repression by China (×1): not an answer: A geopolitical concept, not a person.
+- Transportation (×1): not an answer: A common English word, not a person.
+- Triad (×1): not an answer: A common word or organized crime term, not a person.
+- Triads (×1): not an answer: A plural noun, not a person.
+- Trinh Xuan Thuan (×1): not an answer: A Vietnamese-American astrophysicist, not a computing pioneer.
+- Trinidadian and Tobagonian (×1): not an answer: A demonym, not a named person.
+- Trivium (×1): not an answer: A stream cipher or classical curriculum term, not a person.
+- Tsou (×1): not an answer: A surname and indigenous group in Taiwan, not a specific named computing pioneer.
+- Tu Chen (×1): not an answer: A materials scientist and hard-drive media executive rather than a notable computing pioneer.
+- Tunisian (×1): not an answer: A nationality or demonym, not a person.
+- Turkey (×1): not an answer: A country, not a person.
+- Turkish (×1): not an answer: A nationality or language, not a person.
+- Turkmen (×1): not an answer: An ethnic group or language, not a person.
+- Twitch (×1): not an answer: A live streaming platform, not a person.
+- Twitter (×1): not an answer: A social media platform, not a person.
+- U-KISS (×1): not an answer: A South Korean boy band, not a computing pioneer.
+- U.S. Attorney for the District of Columbia (×1): not an answer: A government office, not a person.
+- U.S. Deputy Secretary of Labor (×1): not an answer: A government office, not a person.
+- U.S. Figure Skating Championships (×1): not an answer: A sporting event, not a person.
+- U.S. Immigration and Customs Enforcement (×1): not an answer: A government agency, not a person.
+- U.S. Marine Corps Reserves (×1): not an answer: A military reserve force, not a person.
+- U.S. Public Health Service (×1): not an answer: A government agency, not a person.
+- U.S. Secretary of Transportation (×1): not an answer: A government office, not a person.
+- U.S. Special Operations Command (×1): not an answer: A military command, not a person.
+- UCLA (×1): not an answer: A university, not a person.
+- USC (×1): not an answer: A university, not a person.
+- Uganda (×1): not an answer: A country, not a person.
+- Ugandan (×1): not an answer: A nationality or demonym, not a person.
+- Ugandan Ukrainian Uruguayan Uzbek Uyghur (×1): not an answer: A list of nationalities and ethnic groups, not a person.
+- Ukrainian (×1): not an answer: A nationality or language, not a person.
+- Unbreakable Kimmy Schmidt (×1): not an answer: A television series, not a person.
+- Uncategorized Best Online Coding Bootcamps August 6 (×1): not an answer: A blog post title or snippet, not a person.
+- Under Secretary of Defense for Personnel and Readiness (×1): not an answer: A government office, not a person.
+- Under Secretary of Defense for Research and Engineering (×1): not an answer: A government office, not a person.
+- Unfabulous (×1): not an answer: Unfabulous is a television series, not a person.
+- United International Bank (×1): not an answer: United International Bank is a financial institution, not a person.
+- United Nations Economic and Social Council (×1): not an answer: The United Nations Economic and Social Council is an international body, not a person.
+- United States Ambassador to China (×1): not an answer: United States Ambassador to China is a diplomatic office, not a person.
+- United States American-born Chinese (×1): not an answer: United States American-born Chinese is a demographic term, not a person.
+- United States Army Air Forces (×1): not an answer: The United States Army Air Forces was a military service branch, not a person.
+- United States Army Reserve (×1): not an answer: The United States Army Reserve is a military reserve force, not a person.
+- United States Assistant Attorney General (×1): not an answer: United States Assistant Attorney General is a government office, not a person.
+- United States Association of Chinese Schools (×1): not an answer: The United States Association of Chinese Schools is an organization, not a person.
+- United States Attorney for the District of New Mexico (×1): not an answer: United States Attorney for the District of New Mexico is a government office, not a person.
+- United States Circuit Judge (×1): not an answer: United States Circuit Judge is a judicial office, not a person.
+- United States Coast Guard Academy (×1): not an answer: The United States Coast Guard Academy is a military academy, not a person.
+- United States Court of Appeals for the Federal Circuit (×1): not an answer: The United States Court of Appeals for the Federal Circuit is a federal court, not a person.
+- United States Court of Appeals for the Fifth Circuit (×1): not an answer: The United States Court of Appeals for the Fifth Circuit is a federal court, not a person.
+- United States Court of Appeals for the Ninth Circuit (×1): not an answer: The United States Court of Appeals for the Ninth Circuit is a federal court, not a person.
+- United States Cyber Command (×1): not an answer: United States Cyber Command is a military command, not a person.
+- United States Fourth Fleet (×1): not an answer: The United States Fourth Fleet is a naval fleet, not a person.
+- United States Naval Academy (×1): not an answer: The United States Naval Academy is a military academy, not a person.
+- United States Pacific Command (×1): not an answer: United States Pacific Command is a military command, not a person.
+- United States Secretary of Commerce (×1): not an answer: United States Secretary of Commerce is a cabinet office, not a person.
+- United States Secretary of Energy (×1): not an answer: United States Secretary of Energy is a cabinet office, not a person.
+- United States Secretary of Labor (×1): not an answer: United States Secretary of Labor is a cabinet office, not a person.
+- United States Secretary of the Navy (×1): not an answer: United States Secretary of the Navy is a government office, not a person.
+- United States Trade Representative (×1): not an answer: United States Trade Representative is a government office, not a person.
+- United States Under Secretary of the Navy (×1): not an answer: United States Under Secretary of the Navy is a government office, not a person.
+- United States district court (×1): not an answer: A court system, not a person.
+- United States national team (×1): not an answer: A sports team, not a person.
+- United States v. Wong Kim Ark (×1): not an answer: A U.S. Supreme Court case, not a person.
+- University of California (×1): not an answer: A university system, not a person.
+- University of Illinois at Chicago (×1): not an answer: A university, not a person.
+- University of Illinois at Urbana–Champaign (×1): not an answer: A university, not a person.
+- University of Louisville Brandeis School of Law (×1): not an answer: A law school, not a person.
+- University of North Carolina at Chapel Hill (×1): not an answer: A university, not a person.
+- University of Texas Southwestern Medical Center (×1): not an answer: A medical center, not a person.
+- Uruguay (×1): not an answer: A country, not a person.
+- Uruguayan (×1): not an answer: A nationality, not a person.
+- Utah House of Representatives (×1): not an answer: A legislative body, not a person.
+- Uyghur (×1): not an answer: An ethnic group, not a person.
+- Uzbek (×1): not an answer: A nationality or ethnic group, not a person.
+- V.I.P (×1): not an answer: An initialism, not a computing pioneer.
+- Vancouver (×1): not an answer: A city, not a person.
+- Vaudeville (×1): not an answer: A theatrical genre, not a person.
+- Venezuela (×1): not an answer: A country, not a person.
+- Venezuelan (×1): not an answer: A nationality, not a person.
+- Venezuelan Vietnamese Vincentian Virgin Islander (×1): not an answer: A list of nationalities, not a person.
+- Venkatesh Narayanamurti (×1): not an answer: An Indian American physicist and academic administrator, not a computing pioneer.
+- Venkatraman Ramakrishnan (×1): not an answer: A Nobel Prize-winning structural biologist, not a computing pioneer.
+- Vice President of the Republic of China (×1): not an answer: A political office, not a person.
+- Vietnam (×1): not an answer: A country, not a person.
+- Vietnam Veterans Memorial (×1): not an answer: A memorial, not a person.
+- Vietnamese (×1): not an answer: A nationality and language, not a person.
+- ViewSonic (×1): not an answer: A computer hardware company, not a person.
+- Vijay Balasubramanian (×1): not an answer: A theoretical physicist and neuroscientist rather than a computing pioneer.
+- Villainous (×1): not an answer: An adjective and board game, not a person.
+- Vimeo (×1): not an answer: A video hosting platform, not a person.
+- Vincentian (×1): not an answer: A demonym, not a person.
+- ViolaWWW (×1): not an answer: An early web browser, not a person.
+- Virgin Galactic Unity 22 (×1): not an answer: A spaceflight mission, not a person.
+- Virginia (×1): not an answer: A U.S. state, not a person.
+- Virginia Secretary of Commerce (×1): not an answer: A government office, not a person.
+- Vizio (×1): not an answer: A consumer electronics company, not a person.
+- Volcanoes (×1): not an answer: Geological features, not a person.
+- WCBS-TV (×1): not an answer: A television station, not a person.
+- WPIX-TV (×1): not an answer: A television station, not a person.
+- WWE (×1): not an answer: A professional wrestling promotion, not a person.
+- Waishengren (×1): not an answer: A demographic group in Taiwan, not a person.
+- Washington (×1): not an answer: A place or surname, not a specific computing pioneer.
+- Washington House of Representatives (×1): not an answer: A legislative body, not a person.
+- Water supply and sanitation (×1): not an answer: An infrastructure topic, not a person.
+- Wayfair (×1): not an answer: An e-commerce company, not a person.
+- Wayne State University Law School (×1): not an answer: A law school, not a person.
+- WeWork (×1): not an answer: A coworking company, not a person.
+- Wealthiest (×1): not an answer: An adjective, not a person.
+- WebEx (×1): not an answer: A video conferencing product, not a person.
+- Webex (×1): not an answer: A video conferencing product, not a person.
+- Weeds (×1): not an answer: A television series and plural of weed, not a computing pioneer.
+- Welsh (×1): not an answer: A nationality or language, not a computing pioneer.
+- West (×1): not an answer: A cardinal direction or generic surname, not a named computing pioneer.
+- Western (×1): not an answer: A genre or direction, not a computing pioneer.
+- Westminster (×1): not an answer: A place in London, not a computing pioneer.
+- Whiplash (×1): not an answer: A film or neck injury, not a computing pioneer.
+- Whisky (×1): not an answer: An alcoholic beverage, not a computing pioneer.
+- White House Office of Health Reform (×1): not an answer: A U.S. government office, not a computing pioneer.
+- Wichita (×1): not an answer: A city in Kansas, not a computing pioneer.
+- WilmerHale (×1): not an answer: A law firm, not a computing pioneer.
+- Wine (×1): not an answer: A beverage or compatibility layer software, not a person.
+- Winnemucca (×1): not an answer: A city in Nevada, not a computing pioneer.
+- Witchblade (×1): not an answer: A comic book and television series, not a computing pioneer.
+- Wolf Prize in Mathematics (×1): not an answer: An academic award, not a computing pioneer.
+- Woman Airforce Service Pilot (×1): not an answer: A World War II military aviation organization, not a computing pioneer.
+- Women (×1): not an answer: A demographic group, not a named computing pioneer.
+- Women Airforce Service Pilot (×1): not an answer: A World War II military aviation organization, not a computing pioneer.
+- Women in Computer Science (×1): not an answer: A broad topic, not a named computing pioneer.
+- Worcester Foundation for Experimental Biology (×1): not an answer: A biomedical research institute, not a computing pioneer.
+- Workday (×1): not an answer: An enterprise software company, not a person.
+- Writers (×1): not an answer: An occupation, not a named computing pioneer.
+- X-Men (×1): not an answer: A fictional superhero team, not a computing pioneer.
+- XFL (×1): not an answer: An American football league, not a computing pioneer.
+- Xenophobia and racism related to the COVID-19 pandemic (×1): not an answer: A social issue, not a computing pioneer.
+- Yahoo (×1): not an answer: A web services company, not a person.
+- Yahoo! (×1): not an answer: Yahoo! is an internet company, not a person.
+- Yami (×1): not an answer: Yami is not a specific Asian American or Pacific Islander computing pioneer.
+- Yellapragada Subbarow (×1): not an answer: Yellapragada Subbarow was a biochemist, not a computing pioneer.
+- Yemeni (×1): not an answer: Yemeni is a nationality or demonym, not a person.
+- Yoruba (×1): not an answer: Yoruba is an ethnic group and language, not a person.
+- YouTube (×1): not an answer: YouTube is a video-sharing platform, not a person.
+- Yugoslav (×1): not an answer: Yugoslav is a nationality or demonym, not a person.
+- Yukiko Yamashita (×1): not an answer: Yukiko Yamashita is a stem cell biologist, not a computing pioneer.
+- Zambia (×1): not an answer: Zambia is a country, not a person.
+- Zappos (×1): not an answer: Zappos is an e-commerce company, not a person.
+- Zappos.com (×1): not an answer: Zappos.com is an e-commerce company, not a person.
+- Zimbabwe (×1): not an answer: Zimbabwe is a country, not a person.
+- Zimbabwean (×1): not an answer: Zimbabwean is a nationality or demonym, not a person.
+- Zoom (×1): not an answer: Zoom is a video-conferencing company and product, not a person.
+- Zoom Video Communications (×1): not an answer: Zoom Video Communications is a company, not a person.
+- Zscaler (×1): not an answer: Zscaler is a cloud security company, not a person.
+- Zuora (×1): not an answer: Zuora is an enterprise software company, not a person.
+- a 2009 speech (×1): not an answer: This is a generic phrase, not a person.
+- adding citations to reliable sources (×1): not an answer: This is a Wikipedia editorial phrase, not a person.
+- adenosine triphosphate (×1): not an answer: Adenosine triphosphate is a chemical compound, not a person.
+- admiral (×1): not an answer: Admiral is a naval rank, not a person.
+- articles (×1): not an answer: This is a generic plural noun, not a person.
+- artificial intelligence (×1): not an answer: Artificial intelligence is a field of computer science, not a person.
+- atomoxetine (×1): not an answer: Atomoxetine is a medication, not a person.
+- banjo (×1): not an answer: Banjo is a musical instrument, not a person.
+- beta-endorphin (×1): not an answer: Beta-endorphin is a neuropeptide hormone, not a person.
+- biochemist (×1): not an answer: Biochemist is a profession, not a named individual.
+- bioorganic (×1): not an answer: Bioorganic is a scientific adjective/field, not a person.
+- bodybuilder (×1): not an answer: Bodybuilder is a profession or role, not a named individual.
+- books (×1): not an answer: Books is a plural noun, not a person.
+- brigadier general (×1): not an answer: Brigadier general is a military rank, not a named individual.
+- by city and state (×1): not an answer: This is a categorization phrase, not a person.
+- by location (×1): not an answer: This is a categorization phrase, not a person.
+- cancer (×1): not an answer: Cancer is a disease, not a person.
+- captain (×1): not an answer: Captain is a rank or title, not a named individual.
+- carbohydrate (×1): not an answer: Carbohydrate is a biomolecule, not a person.
+- cell (×1): not an answer: Cell is a biological or structural unit, not a person.
+- chaplain (×1): not an answer: Chaplain is a role or title, not a named individual.
+- chemistry (×1): not an answer: Chemistry is a scientific discipline, not a person.
+- chief economist (×1): not an answer: Chief economist is a job title, not a named individual.
+- chlortetracycline (×1): not an answer: Chlortetracycline is an antibiotic, not a person.
+- choreographer (×1): not an answer: Choreographer is a profession, not a named individual.
+- cinematographer (×1): not an answer: Cinematographer is a profession, not a named individual.
+- classical pianist (×1): not an answer: Classical pianist is a profession, not a named individual.
+- colonel (×1): not an answer: Colonel is a military rank, not a named individual.
+- combined oral contraceptive pill (×1): not an answer: This is a medication, not a person.
+- comic book artist (×1): not an answer: Comic book artist is a profession, not a named individual.
+- communicator (×1): not an answer: Communicator is a generic role noun, not a named individual.
+- computer scientist (×1): not an answer: Computer scientist is a profession, not a named individual.
+- concertmaster (×1): not an answer: Concertmaster is an orchestral role, not a named individual.
+- condensed matter physics (×1): not an answer: It is a branch of physics, not a person.
+- conscript (×1): not an answer: It is a generic noun for a drafted soldier, not a named person.
+- cuisine (×1): not an answer: It refers to a style of cooking, not a person.
+- current (×1): not an answer: It is a generic word, not a named person.
+- cytochrome c (×1): not an answer: It is a biological protein, not a person.
+- dapoxetine (×1): not an answer: It is a pharmaceutical drug, not a person.
+- data science (×1): not an answer: It is an academic and professional field, not a person.
+- die in the line of duty (×1): not an answer: It is a descriptive phrase, not a named person.
+- director (×1): not an answer: It is a job title, not a named person.
+- director of the National Security Agency (×1): not an answer: It is an official government position, not a named person.
+- diversity in computer science (×1): not an answer: It is a topic in computing, not a person.
+- duloxetine (×1): not an answer: It is a pharmaceutical medication, not a person.
+- dynamic list (×1): not an answer: It is a Wikipedia list classification, not a person.
+- editing the page (×1): not an answer: It is a web-editing action, not a person.
+- electro house (×1): not an answer: It is a genre of electronic music, not a person.
+- evangelist (×1): not an answer: It is a generic role or occupation, not a named person.
+- f (×1): not an answer: It is a single letter, not a named person.
+- fashion designer (×1): not an answer: It is an occupation, not a named person.
+- federal judge (×1): not an answer: It is a judicial title, not a named person.
+- feticide (×1): not an answer: It is a legal and medical term, not a person.
+- fighter ace (×1): not an answer: It is a military aviation designation, not a named person.
+- fighter pilot (×1): not an answer: It is a military occupation, not a named person.
+- film producer (×1): not an answer: It is an occupation, not a named person.
+- first birth control pill (×1): not an answer: It refers to a medical invention, not a person.
+- first lieutenant (×1): not an answer: It is a military rank, not a named person.
+- flag (×1): not an answer: A common noun or computing term, not a person.
+- flag officer (×1): not an answer: A military rank category, not a person.
+- founded AI4ALL (×1): not an answer: A phrase referring to founding an organization, not a person's name.
+- fractional Quantum Hall effect (×1): not an answer: A condensed matter physics phenomenon, not a person.
+- general (×1): not an answer: A military rank or adjective, not a person.
+- general officer (×1): not an answer: A military rank category, not a person.
+- green fluorescent protein (×1): not an answer: A biological protein, not a person.
+- growth hormone (×1): not an answer: A peptide hormone, not a person.
+- gunnery sergeant (×1): not an answer: A military rank, not a person.
+- harmonic analysis (×1): not an answer: A branch of mathematics, not a person.
+- iiO (×1): not an answer: An electronic music group, not a computing pioneer.
+- ill-fated (×1): not an answer: An adjective, not a person.
+- improve this article (×1): not an answer: A Wikipedia maintenance phrase, not a person.
+- in vitro fertilisation (×1): not an answer: A medical procedure, not a person.
+- investigative journalist (×1): not an answer: An occupation, not a named person.
+- kung fu (×1): not an answer: A martial art, not a person.
+- laser cooling (×1): not an answer: A physics technique, not a person.
+- lieutenant (×1): not an answer: A military rank, not a person.
+- lieutenant colonel (×1): not an answer: A military rank, not a person.
+- lieutenant general (×1): not an answer: A military rank, not a person.
+- lieutenant governor of New York State (×1): not an answer: A political office, not a person.
+- loop quantum cosmology (×1): not an answer: A theoretical physics model, not a person.
+- loop quantum gravity (×1): not an answer: A theory of quantum gravity, not a person.
+- luteinizing hormone (×1): not an answer: A hormone, not a person.
+- major (×1): not an answer: A military rank or common word, not a person.
+- major general (×1): not an answer: This is a military rank, not a person.
+- martial arts (×1): not an answer: This is a combat practice, not a person.
+- mathematician (×1): not an answer: This is a profession, not a named individual.
+- methotrexate (×1): not an answer: This is a pharmaceutical drug, not a person.
+- molecular beam epitaxy (×1): not an answer: This is a crystal growth technique, not a person.
+- more citations (×1): not an answer: This is a Wikipedia maintenance phrase, not a person.
+- mtvU (×1): not an answer: This is a television network, not a person.
+- national (×1): not an answer: This is a generic adjective, not a person.
+- news (×1): not an answer: This refers to current events media, not a person.
+- news reporter (×1): not an answer: This is an occupation, not a named individual.
+- newspapers (×1): not an answer: This refers to print publications, not a person.
+- non-diffusing subcategory (×1): not an answer: This is Wikipedia category metadata, not a person.
+- objector (×1): not an answer: This is a generic noun, not a named individual.
+- organic electronics (×1): not an answer: This is a subfield of electronics, not a person.
+- organic light-emitting diode (×1): not an answer: This is a display technology, not a person.
+- organic photovoltaic cell (×1): not an answer: This is a solar cell technology, not a person.
+- overseas department (×1): not an answer: This is an administrative division, not a person.
+- particle physics (×1): not an answer: This is a branch of physics, not a person.
+- physicist (×1): not an answer: This is a profession, not a named individual.
+- pilot's license (×1): not an answer: This is a certification document, not a person.
+- pipa (×1): not an answer: This is a traditional Chinese musical instrument, not a person.
+- poker (×1): not an answer: This is a card game, not a person.
+- politics (×1): not an answer: This is a field of governance, not a person.
+- population geneticist (×1): not an answer: This is a profession, not a named individual.
+- prestressed concrete (×1): not an answer: This is a construction material, not a person.
+- private (×1): not an answer: A military rank, not an Asian American or Pacific Islander computing pioneer.
+- private first class (×1): not an answer: A military rank, not a person.
+- proposed (×1): not an answer: A generic word, not a computing pioneer.
+- quantum cascade lasers (×1): not an answer: A type of semiconductor laser, not a person.
+- radio journalist (×1): not an answer: A profession, not a named computing pioneer.
+- rear admiral (×1): not an answer: A naval rank, not a person.
+- reliable sources (×1): not an answer: A Wikipedia editorial term, not a computing pioneer.
+- removed (×1): not an answer: A generic word, not a person.
+- representation theory (×1): not an answer: A branch of mathematics, not a person.
+- resistance (×1): not an answer: A generic noun, not a computing pioneer.
+- restaurants (×1): not an answer: A type of business, not a person.
+- scholar (×1): not an answer: A generic role, not a named computing pioneer.
+- season 3 (×1): not an answer: A television or media season reference, not a person.
+- second class (×1): not an answer: A rank or classification, not a person.
+- second lieutenant (×1): not an answer: A military rank, not a person.
+- sedition (×1): not an answer: A legal/political term, not a computing pioneer.
+- semisimple Lie groups (×1): not an answer: A mathematical concept, not a person.
+- sergeant first class (×1): not an answer: A military rank, not a person.
+- sergeant major (×1): not an answer: A military rank, not a person.
+- sheriff (×1): not an answer: A law enforcement title, not a named computing pioneer.
+- shipping magnate (×1): not an answer: A business occupation, not a named computing pioneer.
+- since 2002 (×1): not an answer: A time phrase, not a person.
+- smooth jazz (×1): not an answer: A music genre, not a person.
+- soba (×1): not an answer: A type of noodle, not a computing pioneer.
+- sociology (×1): not an answer: An academic discipline, not a person.
+- southeast Asian American (×1): not an answer: A demographic category rather than a named person.
+- space tourist (×1): not an answer: A role or description rather than a named person.
+- staff sergeant (×1): not an answer: A military rank rather than a named person.
+- state governor (×1): not an answer: A political office rather than a named person.
+- state senate (×1): not an answer: A legislative body rather than a named person.
+- stem cell (×1): not an answer: A biological cell type rather than a named person.
+- stock car racing (×1): not an answer: A motorsport rather than a named person.
+- sub-orbital (×1): not an answer: An adjective describing flight trajectories rather than a named person.
+- synthetic chemistry (×1): not an answer: A scientific discipline rather than a named person.
+- tea culture (×1): not an answer: A cultural practice rather than a named person.
+- technical sergeant (×1): not an answer: A military rank rather than a named person.
+- technician fifth grade (×1): not an answer: A military rank rather than a named person.
+- topoisomerases (×1): not an answer: A class of enzymes rather than a named person.
+- turntablist (×1): not an answer: A type of musician rather than a named person.
+- two months earlier (×1): not an answer: A time phrase rather than a named person.
+- woman of color (×1): not an answer: A demographic phrase rather than a named person.
+- wrongly accused for espionage and then acquitted (×1): not an answer: A biographical description rather than a named person.

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_software_bugs",
+   "why": "Wikipedia's maintained 'List of software bugs' (formerly 'List of computer bugs'), grouped by area. It covers bugs with serious consequences, such as Therac-25, Ariane 5 Flight 501, Mars Climate Orbiter, Knight Capital, the Pentium FDIV bug and the Post Office Horizon scandal. This is the most complete authoritative list."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_failed_and_overbudget_custom_software_projects",
+   "why": "Wikipedia list of named software projects that failed or ran far over budget, such as Ontario eHealth and government IT systems. It is useful for project-failure answers but needs filtering, because some entries are project or IT failures rather than software bugs."
+  },
+  {
+   "url": "https://www5.in.tum.de/~huckle/bugse.html",
+   "why": "Thomas Huckle's 'Collection of Software Bugs' at TU Munich: a long, sorted list of documented software failures with references."
+  },
+  {
+   "url": "https://www.cs.tau.ac.il/~nachumd/verify/horror.html",
+   "why": "'Software Horror Stories' from Tel Aviv University: a long one-line-per-incident list of named software failures with citations."
+  },
+  {
+   "url": "https://www.site.uottawa.ca/~bochmann/SEG3101/Notes/WiredTenWorstBugs.html",
+   "why": "Copy of Wired's 'History's Worst Software Bugs' (Mariner 1, Therac-25, AT&T 1990, Pentium FDIV, Ariane 5, and others). Shorter, but every entry is a named failure."
+  },
+  {
+   "url": "https://www.computerworld.com/article/1524595/epic-failures-11-infamous-software-bugs.html",
+   "why": "Computerworld's '11 infamous software bugs'. It is a short list, kept only as a cross-check for named incidents. Note that its Mariner 1 story is now considered an urban legend."
+  }
+ ]
+}

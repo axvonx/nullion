@@ -3,7 +3,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 > Any named software system for recording, assigning, and tracking defect reports or issues, hosted or self-hosted, current or historical.
 
 ## Off-by-one
-- GitHub Issues | GitHub issue tracker | GH issues (auto)
+- GitHub Issues | GitHub issue tracker | GH issues | GitHub (auto)
 - Jira | Atlassian Jira | Jira Software (auto)
 
 ## Null pointer exception
@@ -11,7 +11,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Redmine (auto)
 - YouTrack | JetBrains YouTrack (auto)
 - Launchpad Bugs | Launchpad (auto)
-- GitLab Issues | GitLab issue tracker (auto)
+- GitLab Issues | GitLab issue tracker | GitLab (auto)
 - Azure Boards | Azure DevOps | Azure DevOps Boards | VSTS (auto)
 - Team Foundation Server | TFS | Team Foundation (auto)
 - FogBugz (auto)
@@ -22,6 +22,7 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Bitbucket Issues | Bitbucket (auto)
 - SourceForge trackers (auto)
 - Remedy | BMC Remedy (auto)
+- Azure DevOps Server (auto)
 
 ## Memory leak
 - Request Tracker | RT (auto)
@@ -36,6 +37,9 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Polarion | Siemens Polarion (auto)
 - Axosoft OnTime | OnTime (auto)
 - Linear (auto)
+- Forgejo (auto)
+- OpenProject (auto)
+- Phabricator (auto)
 
 ## Race condition
 - Phabricator Maniphest | Maniphest (auto)
@@ -43,6 +47,10 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Phorge (auto)
 - Google Issue Tracker | Buganizer (auto)
 - Debbugs | Debian Bug Tracking System (auto)
+- Apache Bloodhound (auto)
+- Axosoft (auto)
+- Fossil (auto)
+- Assembla Tickets (auto)
 
 ## Heisenbug
 - GNATS (auto)
@@ -71,9 +79,27 @@ id: bug-tracker · domain: languages-tools · status: approved
 - Lighthouse (auto)
 - Shortcut (auto)
 - Codebase | Codebase HQ (auto)
+- FusionForge (auto)
+- Helix ALM (auto)
+- Endeavour Software Project Management (auto)
+- TrackerSuite.Net (auto)
 
 ## Bit Flip
 - TicGit
 
 ## Inbox
 - Targetprocess (suggested: heisenbug)
+- Azure DevOps Services (suggested: npe)
+- Faveo Helpdesk (suggested: heisenbug)
+- GLPI (suggested: leak)
+- Gitee (suggested: race)
+- HP Quality Center (suggested: race)
+- OTRS (suggested: race)
+- OpenText Quality Center (suggested: race)
+- SourceForge (suggested: npe)
+- StarTeam (suggested: leak)
+- TeamForge (suggested: heisenbug)
+- Networked Help Desk (suggested: heisenbug)
+- HP Application Lifecycle Management (suggested: race)
+- OTOBO (suggested: heisenbug)
+- Zammad (suggested: race)

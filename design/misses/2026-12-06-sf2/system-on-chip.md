@@ -1,0 +1,1158 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## system-on-chip · Name a system on a chip
+- 2-in-1 PC · ×1
+- 2G GSM/CDMA · ×1
+- 2Gbps/316Mbps 7·3CA / VoLTE, · ×1
+- 2× larger L2 cache · ×1
+- 4+4 KB L0 · ×1
+- 48gII · ×1
+- 5G · ×1
+- 6s 4G Gen 1/2 · ×1
+- 720G · ×1
+- 750G · ×1
+- 778G · ×1
+- 7s/7+ Gen 3 · ×1
+- A12X/A12Z · ×1
+- A133 · ×1
+- A16 · ×1
+- A17 · ×1
+- A1x · ×1
+- A2x · ×1
+- A333 · ×1
+- A4 · ×1
+- A5 · ×1
+- A5X · ×1
+- A6 · ×1
+- A6X · ×1
+- A7 · ×1
+- A733 · ×1
+- A8 · ×1
+- A80 · ×1
+- A8X · ×1
+- A9 · ×1
+- A9X · ×1
+- A9home · ×1
+- AI accelerator · ×1
+- AM1x · ×1
+- AMD · ×1
+- AMD Opteron A1100-series · ×1
+- AMI · ×1
+- AML8726 · ×1
+- AMPS · ×1
+- APQ8017 [ 366 ] · ×1
+- APQ8026 [ 49 ] · ×1
+- APQ8028 [ 49 ] · ×1
+- APQ8030 [ 32 ] · ×1
+- APQ8053 [ 374 ] · ×1
+- APQ8055 [ 22 ] · ×1
+- APQ8060 [ 22 ] · ×1
+- APQ8060A [ 32 ] · ×1
+- APQ8064-1AA · ×1
+- APQ8064AB · ×1
+- APQ8064M · ×1
+- APQ8064T · ×1
+- APQ8074AA · ×1
+- APQ8074AB v3 · ×1
+- APQ8084 · ×1
+- AR · ×1
+- ARM C-series · ×1
+- ARM Cortex-A · ×1
+- ARM Cortex-M · ×1
+- ARM Cortex-R · ×1
+- ARM Holdings · ×1
+- ARM architecture family · ×1
+- ARM11 · ×1
+- ARM1136J-S · ×1
+- ARM1136JF-S · ×1
+- ARM7 · ×1
+- ARM7TDMI · ×1
+- ARM9 · ×1
+- ARM920T · ×1
+- ARM926EJ-S · ×1
+- ARMv2a compatible · ×1
+- ARMv4 · ×1
+- ARMv4 compatible · ×1
+- ARMv5 · ×1
+- ARMv5TE compatible · ×1
+- ARMv6 · ×1
+- ARMv7 · ×1
+- ARMv7-A · ×1
+- ARMv7-A compatible · ×1
+- ARMv8 · ×1
+- ARMv8-A · ×1
+- ARMv8-A compatible · ×1
+- ARMv8.1-A · ×1
+- ARMv8.1-A compatible · ×1
+- ARMv8.2 · ×1
+- ARMv8.2-A · ×1
+- ARMv8.2-A compatible · ×1
+- ARMv8.3-A · ×1
+- ARMv8.3-A compatible · ×1
+- ARMv8.4-A · ×1
+- ARMv8.4-A compatible · ×1
+- ARMv8.5-A · ×1
+- ARMv8.5-A compatible · ×1
+- ARMv8.6-A · ×1
+- ARMv8.6-A compatible · ×1
+- ARMv8.7-A · ×1
+- ARMv8.7-A compatible · ×1
+- ARMv9 · ×1
+- ARMv9-A · ×1
+- ARMv9.0-A · ×1
+- ARMv9.2-A · ×1
+- ARMv9.2-A compatible · ×1
+- ARMv9.3-A · ×1
+- ASR 8661 · ×1
+- AT91CAP7 · ×1
+- AT91CAP9 · ×1
+- ATM702 x · ×1
+- AWS · ×1
+- AWS Graviton2 · ×1
+- AWS Graviton3 · ×1
+- AWS Graviton4 · ×1
+- AWS Graviton5 · ×1
+- Acer · ×1
+- Actel · ×1
+- Actel SmartFusion · ×1
+- Actions · ×1
+- Actions ATM702 x · ×1
+- Actions ATM702x · ×1
+- Actions GT7 · ×1
+- Adreno · ×1
+- Adreno 305 Up to 1080p screen · ×1
+- Adreno 615 · ×1
+- Adreno 650 · ×1
+- Adreno 740 · ×1
+- Alexa · ×1
+- Alibaba · ×1
+- Alif Semiconductor Ensemble · ×1
+- Allwinner A2x · ×1
+- Allwinner A333 · ×1
+- Allwinner A733 · ×1
+- Altera Cyclone V · ×1
+- Altera Stratix 10 · ×1
+- Alternatives · ×1
+- Amazon · ×1
+- Amber · ×1
+- Amlogic · ×1
+- Amlogic AML8726 · ×1
+- Amlogic M805 · ×1
+- Amlogic S9 Family · ×1
+- Ampere · ×1
+- Ampere Computing · ×1
+- Ampere Computing AmpereOne · ×1
+- Ampere eMAG · ×1
+- Analog Devices · ×1
+- Analog Devices ADUCM4 · ×1
+- Analog Devices ADuCM300 · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Application · ×1
+- Application ARM-based chips · ×1
+- Application processors · ×1
+- Applied Micro · ×1
+- Architecture and classification · ×1
+- Arm · ×1
+- Aspeed AST2400 · ×1
+- Atmel SAMA5D3 · ×1
+- Augmented reality · ×1
+- BCM21xxx · ×1
+- BCM2836 · ×1
+- BLE Audio · ×1
+- Badge for the 7 Series · ×1
+- BeiDou · ×1
+- Beidou · ×1
+- Bluetooth · ×1
+- Bluetooth 4.0 · ×1
+- Bluetooth 4.1 · ×1
+- Bluetooth 5 · ×1
+- Bluetooth 5.2 · ×1
+- Bluetooth 5.3 · ×1
+- Bluetooth 6.0 · ×1
+- Broadcom · ×1
+- Broadcom BCM21xxx · ×1
+- Broadcom BCM2711 · ×1
+- Broadcom BCM2836 · ×1
+- Broadcom BCM2837 · ×1
+- Broadcom Brahma-B15 · ×1
+- C1-Nano · ×1
+- C1-Premium · ×1
+- C1-Pro · ×1
+- C1-Ultra · ×1
+- C2-Pro · ×1
+- C2-Ultra · ×1
+- CDMA · ×1
+- CDMA2000 · ×1
+- CPU · ×1
+- CSR · ×1
+- Carmel · ×1
+- Cat 9 · ×1
+- Cavium · ×1
+- Cavium CNS3xxx · ×1
+- Cavium Networks · ×1
+- Cirrus Logic · ×1
+- Cirrus Logic EP9xxx · ×1
+- Cirrus Logic PS7xxx · ×1
+- Classic processors · ×1
+- Comparison of ARM processors · ×1
+- Components · ×1
+- Concurrent CPU · ×1
+- Conexant · ×1
+- Cores · ×1
+- Cortex-A12 · ×1
+- Cortex-A15 · ×1
+- Cortex-A17 · ×1
+- Cortex-A32 · ×1
+- Cortex-A34 · ×1
+- Cortex-A35 · ×1
+- Cortex-A5 · ×1
+- Cortex-A510 · ×1
+- Cortex-A520 · ×1
+- Cortex-A53 · ×1
+- Cortex-A55 · ×1
+- Cortex-A57 · ×1
+- Cortex-A7 · ×1
+- Cortex-A710 · ×1
+- Cortex-A715 · ×1
+- Cortex-A72 · ×1
+- Cortex-A720 · ×1
+- Cortex-A725 · ×1
+- Cortex-A73 · ×1
+- Cortex-A75 · ×1
+- Cortex-A76 · ×1
+- Cortex-A77 · ×1
+- Cortex-A78 · ×1
+- Cortex-A78C · ×1
+- Cortex-A8 · ×1
+- Cortex-A9 · ×1
+- Cortex-M0 · ×1
+- Cortex-M0+ · ×1
+- Cortex-M1 · ×1
+- Cortex-M23 · ×1
+- Cortex-M3 · ×1
+- Cortex-M33F · ×1
+- Cortex-M35P · ×1
+- Cortex-M4 · ×1
+- Cortex-M4F · ×1
+- Cortex-M55 · ×1
+- Cortex-M55F · ×1
+- Cortex-M7F · ×1
+- Cortex-M85F · ×1
+- Cortex-R4F · ×1
+- Cortex-R52+F · ×1
+- Cortex-R52F · ×1
+- Cortex-R5F · ×1
+- Cortex-R7F · ×1
+- Cortex-X1 · ×1
+- Cortex-X2 · ×1
+- Cortex-X3 · ×1
+- Cortex-X4 · ×1
+- Cortex-X925 · ×1
+- Cortina Systems · ×1
+- Cypress 6200 · ×1
+- Cypress PSoC 4000 · ×1
+- Cypress PSoC 4000S · ×1
+- Cypress PSoC 5000 · ×1
+- DC-HSPA+ · ×1
+- DDR3L · ×1
+- DEC/Intel StrongARM · ×1
+- DM38x · ×1
+- DSP · ×1
+- DSP features Hexagon QDSP5 at 256 MHz · ×1
+- DSP features Hexagon QDSP6 · ×1
+- DSP features Up to 20 MP or 13.5 MP camera · ×1
+- DaVinci · ×1
+- Defender2 3D · ×1
+- Defender3 3D · ×1
+- Denver · ×1
+- Denver2 · ×1
+- Designed by · ×1
+- Devices using Qualcomm Snapdragon processors § SQ · ×1
+- Devices using Qualcomm Snapdragon processors § Snapdragon S1 · ×1
+- Devices using Qualcomm Snapdragon processors § Snapdragon S2 · ×1
+- Devices using Qualcomm Snapdragon processors § Snapdragon S3 · ×1
+- Dialog DA1469x · ×1
+- Dimensity 7200 · ×1
+- Dimensity 7500 · ×1
+- Dimensity 9000/9000+ · ×1
+- Dimensity 9200 · ×1
+- Dimensity 9400 · ×1
+- Dimensity 9500 · ×1
+- Dimensity 9600 Pro · ×1
+- Direct Draw · ×1
+- Direct3D Mobile · ×1
+- Direct3D feature level 9.0 · ×1
+- Download · ×1
+- EDGE · ×1
+- EFM32 Tiny · ×1
+- EV-DO · ×1
+- EZchip · ×1
+- EZchip TILE-Mx100 · ×1
+- Embedded · ×1
+- Embedded microcontrollers · ×1
+- Espressif · ×1
+- Exynos 1080 · ×1
+- Exynos 1580 · ×1
+- Exynos 2500 · ×1
+- Exynos 4 421 x · ×1
+- Exynos 5 52 xx · ×1
+- Exynos 7 5433 · ×1
+- Exynos 7570 · ×1
+- Exynos 7872 · ×1
+- Exynos 880 · ×1
+- Exynos 9820 · ×1
+- FDD·TDD Cat.20 · ×1
+- Fab · ×1
+- Falkor · ×1
+- Faraday · ×1
+- Faraday FA526 · ×1
+- Faraday FA606TE · ×1
+- Features of the Snapdragon S1 series · ×1
+- Features of the Snapdragon S2 series · ×1
+- Features of the Snapdragon S3 series · ×1
+- Features of the Snapdragon S4 Plus series · ×1
+- Features of the Snapdragon S4 Pro series · ×1
+- Freescale · ×1
+- Freescale i.MX1x · ×1
+- Freescale i.MX3x · ×1
+- Freescale i.MX5 · ×1
+- Freescale i.MX6 · ×1
+- Fujifilm · ×1
+- Fujitsu FM3 · ×1
+- G/H · ×1
+- G1 Gen 1 [ 402 ] · ×1
+- G1 Gen 2 [ 403 ] · ×1
+- G2 Gen 1 [ 404 ] · ×1
+- G2 Gen 2 [ 405 ] · ×1
+- G3 Gen 3 [ 409 ] · ×1
+- G3x Gen 1 [ 406 ] · ×1
+- G3x Gen 2 [ 407 ] [ 408 ] · ×1
+- GDI · ×1
+- GLONASS · ×1
+- GPRS · ×1
+- GPS · ×1
+- GPU · ×1
+- GPU features Adreno 225 Up to 1080p screen · ×1
+- GPU features Adreno 320 Support OpenGL ES 3.0 · ×1
+- GSM · ×1
+- GT7 · ×1
+- Galaxy · ×1
+- Galileo · ×1
+- General information · ×1
+- Getac · ×1
+- GigaDevice CD32E2xx · ×1
+- GigaDevice GD32E5 · ×1
+- Glonass · ×1
+- Gobi · ×1
+- Google · ×1
+- Google Assistant · ×1
+- Google Fast Pair · ×1
+- Google Tensor G2 · ×1
+- Google Tensor G3 · ×1
+- Google Tensor G4 · ×1
+- Google Tensor G5 · ×1
+- Google Tensor G6 · ×1
+- Graviton5 · ×1
+- H1930 · ×1
+- H1937 · ×1
+- H1940 · ×1
+- HSDPA · ×1
+- HSPA · ×1
+- HSPA+ · ×1
+- HSUPA · ×1
+- HTC Vive Focus 3 · ×1
+- Hexagon · ×1
+- Hexagon 685 · ×1
+- Hexagon 698 · ×1
+- HiSilicon K3V2 · ×1
+- HiSilicon K3V3 · ×1
+- HiSilicon Kirin 620 · ×1
+- HiSilicon Kirin 710 · ×1
+- HiSilicon Kirin 8000A · ×1
+- HiSilicon Kirin 810 · ×1
+- HiSilicon Kirin 9010S · ×1
+- HiSilicon Kirin 950 · ×1
+- HiSilicon Kirin Hi1610 and Hi1612 · ×1
+- HiSilicon TaiShan v110 · ×1
+- Holtek HT32F · ×1
+- Holtek HT32F52000 · ×1
+- IS-95 · ×1
+- ISP · ×1
+- ISP features Hexagon QDSP6 · ×1
+- ISP features Up to 12 MP camera · ×1
+- ISP features Up to 16 MP camera · ×1
+- ISP features Up to 20 MP camera · ×1
+- IZat Gen8A · ×1
+- Image processor · ×1
+- Imageon · ×1
+- Infineon · ×1
+- Infineon PSoC Edge · ×1
+- Infineon XMC1000 · ×1
+- Infineon XMC4000 · ×1
+- InfoTM iMAPx820 · ×1
+- InfoTM iMAPx912 · ×1
+- Infotmic IMAPX210/220 · ×1
+- Instruction set · ×1
+- Insyde · ×1
+- Intel/Marvell XScale · ×1
+- InvenSense · ×1
+- K1 · ×1
+- K3V2 · ×1
+- K3V3 · ×1
+- Kirin 620 · ×1
+- Kirin 710 · ×1
+- Kirin 8000A · ×1
+- Kirin 810 · ×1
+- Kirin 9010S · ×1
+- Kirin 950 · ×1
+- Kirin Hi1610 and Hi1612 · ×1
+- Kompanio 540 · ×1
+- Krait · ×1
+- Kryo · ×1
+- Kryo 240 Gold · ×1
+- Kryo 240 Silver · ×1
+- Kryo 250 Gold · ×1
+- Kryo 250 Silver · ×1
+- Kryo 260 Gold · ×1
+- Kryo 260 Silver · ×1
+- Kryo 265 Gold · ×1
+- Kryo 265 Silver · ×1
+- Kryo 280 · ×1
+- Kryo 360 Gold · ×1
+- Kryo 360 Silver · ×1
+- Kryo 385 · ×1
+- Kryo 460 · ×1
+- Kryo 460 Gold · ×1
+- Kryo 460 Silver · ×1
+- Kryo 465 Gold · ×1
+- Kryo 465 Silver · ×1
+- Kryo 468 · ×1
+- Kryo 470 Gold · ×1
+- Kryo 470 Silver · ×1
+- Kryo 475 Gold · ×1
+- Kryo 475 Prime · ×1
+- Kryo 475 Silver · ×1
+- Kryo 485 · ×1
+- Kryo 490 · ×1
+- Kryo 495 · ×1
+- Kryo 560 Gold · ×1
+- Kryo 560 Silver · ×1
+- Kryo 570 Gold · ×1
+- Kryo 570 Silver · ×1
+- Kryo 585 · ×1
+- Kryo 660 Gold · ×1
+- Kryo 660 Silver · ×1
+- Kryo 670 Gold · ×1
+- Kryo 670 Prime · ×1
+- Kryo 670 Silver · ×1
+- Kryo 680 · ×1
+- Kryo 680 Prime · ×1
+- Kryo 695 · ×1
+- Kryo Gold · ×1
+- Kryo Silver · ×1
+- Kunpeng 916 · ×1
+- L1 · ×1
+- L1 cache · ×1
+- L2 · ×1
+- L2 cache · ×1
+- LC1810 · ×1
+- LC1813 · ×1
+- LPC1100 · ×1
+- LPC1300 · ×1
+- LPC2100 · ×1
+- LPC2900 · ×1
+- LPC3000 · ×1
+- LPC4000 · ×1
+- LPC5500 · ×1
+- LPC800 · ×1
+- LPDDR · ×1
+- LPDDR2 · ×1
+- LPDDR3 · ×1
+- LPDDR4 · ×1
+- LPDDR4X · ×1
+- LPDDR5 · ×1
+- LPDDR5X · ×1
+- LPDDR6 · ×1
+- LSI Corporation · ×1
+- LTE · ×1
+- Lahaina · ×1
+- Launched · ×1
+- Leadcore LC1810 · ×1
+- Leadcore LC1813 · ×1
+- List of ARM Cortex-M development tools · ×1
+- List of ARM cores · ×1
+- List of ARM processors · ×1
+- List of MediaTek systems on chips · ×1
+- List of Qualcomm systems on chips · ×1
+- List of UNISOC systems on chips · ×1
+- List of products using ARM processors · ×1
+- M5 · ×1
+- M805 · ×1
+- MBMS · ×1
+- MHz · ×1
+- MSM1 · ×1
+- MSM2 · ×1
+- MSM2300 · ×1
+- MSM2310 · ×1
+- MSM2xxx [ 3 ] · ×1
+- MSM3000 · ×1
+- MSM3100 · ×1
+- MSM3300 · ×1
+- MSM3xxx [ 3 ] · ×1
+- MSM5000 · ×1
+- MSM5100 [ 11 ] · ×1
+- MSM5105 · ×1
+- MSM5200 · ×1
+- MSM5500 · ×1
+- MSM5xxx [ 3 ] · ×1
+- MSM6000 [ 12 ] · ×1
+- MSM6025 · ×1
+- MSM6050 · ×1
+- MSM6100 · ×1
+- MSM6125 · ×1
+- MSM6150 · ×1
+- MSM6175 · ×1
+- MSM6200 · ×1
+- MSM6225 · ×1
+- MSM6245 · ×1
+- MSM6246 · ×1
+- MSM6250 · ×1
+- MSM6250A · ×1
+- MSM6255A · ×1
+- MSM6260 · ×1
+- MSM6275 · ×1
+- MSM6280 · ×1
+- MSM6280A · ×1
+- MSM6290 · ×1
+- MSM6300 · ×1
+- MSM6500 [ 13 ] · ×1
+- MSM6550 · ×1
+- MSM6550A · ×1
+- MSM6575 · ×1
+- MSM6800 · ×1
+- MSM6800A · ×1
+- MSM6xxx [ 3 ] · ×1
+- MSM7200A · ×1
+- MSM7201 · ×1
+- MSM7201A · ×1
+- MSM7225 [ 22 ] · ×1
+- MSM7225A [ 22 ] · ×1
+- MSM7227 [ 22 ] · ×1
+- MSM7227A [ 22 ] · ×1
+- MSM7230 [ 22 ] · ×1
+- MSM7500 · ×1
+- MSM7500A · ×1
+- MSM7600 · ×1
+- MSM7600A · ×1
+- MSM7625 [ 22 ] · ×1
+- MSM7625A [ 22 ] · ×1
+- MSM7627 [ 22 ] · ×1
+- MSM7627A [ 22 ] · ×1
+- MSM7850 · ×1
+- MSM7xxx · ×1
+- MSM8208 [ 42 ] · ×1
+- MSM8225 [ 32 ] · ×1
+- MSM8225Q [ 38 ] · ×1
+- MSM8226 [ 49 ] · ×1
+- MSM8227 [ 32 ] · ×1
+- MSM8228 [ 49 ] · ×1
+- MSM8230 [ 32 ] · ×1
+- MSM8230 [ 49 ] · ×1
+- MSM8255 [ 22 ] · ×1
+- MSM8255T [ 22 ] · ×1
+- MSM8260 [ 22 ] · ×1
+- MSM8260A Pro [ 32 ] · ×1
+- MSM8260A [ 32 ] · ×1
+- MSM8274AA · ×1
+- MSM8274AB · ×1
+- MSM8274AC v3 · ×1
+- MSM8625 [ 32 ] · ×1
+- MSM8625Q [ 38 ] · ×1
+- MSM8626 [ 49 ] · ×1
+- MSM8627 [ 32 ] · ×1
+- MSM8628 [ 49 ] · ×1
+- MSM8630 [ 32 ] · ×1
+- MSM8630 [ 49 ] · ×1
+- MSM8655 [ 22 ] · ×1
+- MSM8655T [ 22 ] · ×1
+- MSM8660 [ 22 ] · ×1
+- MSM8660A [ 32 ] · ×1
+- MSM8674AA · ×1
+- MSM8674AB v3 · ×1
+- MSM8905 [ 40 ] · ×1
+- MSM8909 [ 44 ] · ×1
+- MSM8909w [ 323 ] · ×1
+- MSM8916 [ 52 ] · ×1
+- MSM8916 v2 [ 53 ] · ×1
+- MSM8917 [ 56 ] · ×1
+- MSM8920 [ 58 ] · ×1
+- MSM8926 [ 49 ] · ×1
+- MSM8928 [ 49 ] · ×1
+- MSM8929 [ 54 ] · ×1
+- MSM8930 [ 32 ] · ×1
+- MSM8930 [ 49 ] · ×1
+- MSM8936 · ×1
+- MSM8937 [ 61 ] · ×1
+- MSM8939 v2 · ×1
+- MSM8940 [ 63 ] · ×1
+- MSM8952 · ×1
+- MSM8953 Pro · ×1
+- MSM8960T Pro [ 32 ] [ 35 ] · ×1
+- MSM8960T [ 32 ] · ×1
+- MSM8974AA · ×1
+- MSM8974AA v3 · ×1
+- MSM8974AB v3 · ×1
+- MSM8974AC v3 · ×1
+- MSM8976 Pro · ×1
+- MSM8994 v1 [ 204 ] [ 197 ] · ×1
+- MSM8994 v2 [ 207 ] · ×1
+- MSM8994 v2.1 [ 208 ] · ×1
+- MSM8996 Lite · ×1
+- MSM8996 Pro-AB · ×1
+- MSM8996 Pro-AC · ×1
+- MSMx [ 3 ] · ×1
+- MSP432 · ×1
+- MStar · ×1
+- MStar 6A928 · ×1
+- MStar 6A938 · ×1
+- MT673 x · ×1
+- MT675 x · ×1
+- MT6761V · ×1
+- MT6762 · ×1
+- MT6763T · ×1
+- MT6765 · ×1
+- MT6768 · ×1
+- MT6769H/T/V/Z · ×1
+- MT6771/V · ×1
+- MT6781 · ×1
+- MT6797/D/T/X · ×1
+- MT6833V/P · ×1
+- MT6873 · ×1
+- MT6877 · ×1
+- MT6879 · ×1
+- MT8135/V · ×1
+- MT8161 · ×1
+- MT8189 · ×1
+- MT8781 · ×1
+- Marvell · ×1
+- Marvell Armada 1500 mini · ×1
+- Marvell Armada 1500 mini plus · ×1
+- Marvell Armada PXA1928 · ×1
+- Marvell P4J · ×1
+- Marvell Sheeva · ×1
+- Marvell ThunderX3 · ×1
+- Media processor · ×1
+- MediaTek · ×1
+- MediaTek Dimensity 7500 · ×1
+- MediaTek Dimensity 9000/9000+ · ×1
+- MediaTek Dimensity 9200 · ×1
+- MediaTek Dimensity 9400 · ×1
+- MediaTek Dimensity 9500 · ×1
+- MediaTek Dimensity 9600 Pro · ×1
+- MediaTek MT65xx · ×1
+- MediaTek MT6769H/T/V/Z · ×1
+- MediaTek MT6771/V · ×1
+- MediaTek MT6797/D/T/X · ×1
+- MediaTek MT6799 · ×1
+- MediaTek MT8135/V · ×1
+- Mediatek MT62xx · ×1
+- Memory · ×1
+- Memory technology · ×1
+- Meta Quest 2 · ×1
+- Meta Quest 3 · ×1
+- Meta Quest Pro · ×1
+- Microchip · ×1
+- Microchip CEC1302 · ×1
+- Microcontroller · ×1
+- Microprocessor · ×1
+- Microsemi · ×1
+- Microsoft Azure · ×1
+- Microsoft Azure Cobalt 200 · ×1
+- Microsoft SQ3 [ 299 ] [ 300 ] · ×1
+- Mindspeed · ×1
+- Mindspeed Comcerto 1000 · ×1
+- Model number · ×1
+- Modem · ×1
+- Modem and Wireless features Integrated Bluetooth 4.0 · ×1
+- NFC · ×1
+- NPU · ×1
+- NXP · ×1
+- NXP ARM S32 · ×1
+- NXP LPC1100 · ×1
+- NXP LPC1300 · ×1
+- NXP LPC2100 · ×1
+- NXP LPC2900 · ×1
+- NXP LPC4000 · ×1
+- NXP LPC5500 · ×1
+- NXP LPC800 · ×1
+- NXP QorIQ LS20xx · ×1
+- NXP S32Z · ×1
+- NXP i.MX7 · ×1
+- NXP i.MX8X · ×1
+- NavIC · ×1
+- Navigon · ×1
+- Navman · ×1
+- Neoverse E1 · ×1
+- Neoverse N1 · ×1
+- Neoverse N2 · ×1
+- Neoverse N3 · ×1
+- Neoverse V1 · ×1
+- Neoverse V2 · ×1
+- Neoverse V3 · ×1
+- Nexperia PNX4008 · ×1
+- Nomadik STn881x · ×1
+- Nomadik STn882x · ×1
+- Nordic nRF51 · ×1
+- Nordic nRF52 · ×1
+- Nordic nRF91 · ×1
+- NuSmart 2816M · ×1
+- Nufront NuSmart 2816M · ×1
+- Nuvoton M23xx family · ×1
+- Nuvoton NUC900 · ×1
+- Nvidia · ×1
+- Nvidia GB10 Superchip · ×1
+- Nvidia Tegra 4 · ×1
+- Nvidia Tegra APX · ×1
+- Nvidia Tegra K1 · ×1
+- Nvidia Tegra Xavier · ×1
+- ON RSL15 · ×1
+- ON Semiconductor Q32M210 · ×1
+- Official website · ×1
+- Open-Silicon · ×1
+- OpenGL ES · ×1
+- OpenGL ES 2.0 · ×1
+- OpenVG · ×1
+- OpenVG 1.0 · ×1
+- OpenVG 1.1 · ×1
+- Opteron A1100-series · ×1
+- Oryon · ×1
+- Others · ×1
+- Philips Nexperia PNX4008 · ×1
+- Physical specifications · ×1
+- Pico 4 · ×1
+- Pico 4 Ultra · ×1
+- PowerVR · ×1
+- Processor · ×1
+- Product name · ×1
+- QCC3001 [ 418 ] · ×1
+- QCC3002 [ 419 ] · ×1
+- QCC3003 [ 420 ] · ×1
+- QCC3004 [ 421 ] · ×1
+- QCC3005 [ 422 ] · ×1
+- QCC3020 [ 423 ] · ×1
+- QCC3021 [ 424 ] · ×1
+- QCC3024 [ 425 ] · ×1
+- QCC3026 [ 426 ] · ×1
+- QCC3031 [ 427 ] · ×1
+- QCC3034 [ 428 ] · ×1
+- QCC3040 [ 429 ] · ×1
+- QCC3046 [ 430 ] · ×1
+- QCC5120 [ 431 ] · ×1
+- QCC5121 [ 432 ] · ×1
+- QCC5124 [ 433 ] · ×1
+- QCC5125 [ 434 ] · ×1
+- QCC5141 [ 435 ] · ×1
+- QCC5144 [ 436 ] · ×1
+- QCS403 [ 376 ] · ×1
+- QCS404 [ 377 ] · ×1
+- QCS405 [ 378 ] · ×1
+- QCS407 [ 379 ] · ×1
+- QCS603 [ 364 ] · ×1
+- QCS605 [ 365 ] · ×1
+- QM215 [ 47 ] · ×1
+- QSC · ×1
+- QSC1100 · ×1
+- QSC1105 · ×1
+- QSC1110 · ×1
+- QSC1215 · ×1
+- QSC1xxx [ 3 ] · ×1
+- QSC6010 [ 5 ] · ×1
+- QSC6020 · ×1
+- QSC6030 · ×1
+- QSC6055 [ 6 ] · ×1
+- QSC6065 · ×1
+- QSC6075 [ 7 ] · ×1
+- QSC6085 · ×1
+- QSC6155 [ 8 ] · ×1
+- QSC6165 · ×1
+- QSC6175 · ×1
+- QSC6185 · ×1
+- QSC6195 · ×1
+- QSC6240 · ×1
+- QSC6245-1 · ×1
+- QSC6260-1 · ×1
+- QSC6270 [ 9 ] · ×1
+- QSC6295 · ×1
+- QSC6695 · ×1
+- QSC6xxx [ 3 ] · ×1
+- QSC7230 · ×1
+- QSD8250 [ 22 ] · ×1
+- QSD8650 [ 22 ] · ×1
+- QZSS · ×1
+- QorIQ LS1028A · ×1
+- QorIQ LS1046A · ×1
+- QorIQ LS1088 · ×1
+- QorIQ LS10xx · ×1
+- QorIQ LS2088 · ×1
+- QorIQ LS20xx · ×1
+- QorIQ LX2160A · ×1
+- Qualcomm · ×1
+- Qualcomm Hexagon · ×1
+- Qualcomm Kryo · ×1
+- Qualcomm MSM7000 · ×1
+- Qualcomm Oryon · ×1
+- Qualcomm Oryon CPU · ×1
+- Qualcomm Snapdragon 200 · ×1
+- Qualcomm Snapdragon 650 · ×1
+- Qualcomm Snapdragon 670 · ×1
+- Qualcomm Snapdragon 690 · ×1
+- Qualcomm Snapdragon 7 Gen 3 · ×1
+- Qualcomm Snapdragon 7+ Gen 3 · ×1
+- Qualcomm Snapdragon 7s/7+ Gen 2 · ×1
+- Qualcomm Snapdragon 8 Gen 2 · ×1
+- Qualcomm Snapdragon 808 and 810 · ×1
+- Qualcomm Snapdragon 888 · ×1
+- Qualcomm Snapdragon S4 Play · ×1
+- Quick Charge · ×1
+- RDA RDA8810PL · ×1
+- RK27xx · ×1
+- RK291x · ×1
+- RK292 x · ×1
+- Razer Edge · ×1
+- Real-time · ×1
+- Real-time microprocessors · ×1
+- Reality Elite [ 393 ] · ×1
+- Redpine Signals · ×1
+- Renesas · ×1
+- Renesas EMMA EV2 · ×1
+- Renesas R-Car H2 · ×1
+- Renesas RA4 · ×1
+- Renesas RA4W1 · ×1
+- Renesas RA8 · ×1
+- Renesas RZ/G2E · ×1
+- Renesas RZ/N2L · ×1
+- Renesas RZ/T1 · ×1
+- Renesas RZ/V2M · ×1
+- Renesas S1JA · ×1
+- Renesas Synergy S1 · ×1
+- Renesas Synergy S3 · ×1
+- Rockchip RK27xx · ×1
+- Rockchip RK291x · ×1
+- Rockchip RK292 x · ×1
+- Rockchip RK3126 · ×1
+- Ruselectronics · ×1
+- S1 · ×1
+- S1P · ×1
+- S2 · ×1
+- S3 · ×1
+- S3C24xx · ×1
+- S3C64xx · ×1
+- S4 · ×1
+- S4 Play · ×1
+- S5 · ×1
+- S512 · ×1
+- S5L8720 · ×1
+- S5P6422 · ×1
+- S5P6442 · ×1
+- S6 · ×1
+- S7 · ×1
+- S713 · ×1
+- S715 · ×1
+- S8 · ×1
+- S9 Family · ×1
+- SA4155P · ×1
+- SA6145P · ×1
+- SA6150P · ×1
+- SA6155 · ×1
+- SA6155P • · ×1
+- SA7255P · ×1
+- SA8145P · ×1
+- SA8150P · ×1
+- SA8155 · ×1
+- SA8195P • · ×1
+- SA8255P · ×1
+- SA8255P • · ×1
+- SA8620P · ×1
+- SA8650P · ×1
+- SA8770P · ×1
+- SA9000P • AI Accelerator · ×1
+- SAM · ×1
+- SAM7L · ×1
+- SAM9G · ×1
+- SAMA5D3 · ×1
+- SBAS · ×1
+- SC7180P · ×1
+- SC7731 · ×1
+- SC8180 · ×1
+- SC8180XP · ×1
+- SC8280 · ×1
+- SC9820E · ×1
+- SC9832E · ×1
+- SC9863/A · ×1
+- SDA660 · ×1
+- SDM429 [ 64 ] · ×1
+- SDM429w · ×1
+- SDM439 [ 66 ] · ×1
+- SDM450 [ 67 ] · ×1
+- SDM710 [ 139 ] · ×1
+- SDM712 [ 141 ] · ×1
+- SM4350 [ 71 ] · ×1
+- SM4375 [ 75 ] · ×1
+- SM4450 [ 77 ] · ×1
+- SM4635 [ 80 ] · ×1
+- SM4850 [ 83 ] · ×1
+- SM6150 · ×1
+- SM6150- AC · ×1
+- SM6225 · ×1
+- SM6225- AD · ×1
+- SM6450 [ 129 ] · ×1
+- SM6475Q · ×1
+- SM6650 [ 134 ] · ×1
+- SM6850 [ 137 ] · ×1
+- SM7125 [ 143 ] · ×1
+- SM7225 [ 149 ] · ×1
+- SM7325 [ 157 ] · ×1
+- SM7635 [ 179 ] · ×1
+- SM8150-AC · ×1
+- SM8150P · ×1
+- SM8250-AB · ×1
+- SM8250-AC · ×1
+- SM8350-AC · ×1
+- SM8425 · ×1
+- SM8475 · ×1
+- SM8550-AB · ×1
+- SM8550-AC · ×1
+- SM8635 · ×1
+- SM8650-AA · ×1
+- SM8650-AB · ×1
+- SM8650-AC · ×1
+- SM8650-Q-AA · ×1
+- SM8650-Q-AB · ×1
+- SM8735 · ×1
+- SM8750-3-AB · ×1
+- SM8750-AB · ×1
+- SM8750-AC · ×1
+- SM8845 · ×1
+- SM8850-1-AB · ×1
+- SM8850-1-AD · ×1
+- SM8850-5-AC · ×1
+- SM8850-AC · ×1
+- SM8950 · ×1
+- SM8975 · ×1
+- SMIC · ×1
+- ST STM32 C5 · ×1
+- ST STM32 N6 · ×1
+- ST STM32 V8 · ×1
+- ST-Ericsson · ×1
+- ST-NXP Wireless Nomadik STn882x · ×1
+- STMicroelectronics Nomadik STn881x · ×1
+- STMicroelectronics ST33K · ×1
+- STMicroelectronics STM32 F0 · ×1
+- STMicroelectronics STM32 F1 · ×1
+- STMicroelectronics STM32 F3 · ×1
+- STMicroelectronics STM32 F7 · ×1
+- STMicroelectronics STM32 L0 · ×1
+- STMicroelectronics STR7 · ×1
+- STMicroelectronics STR9 · ×1
+- STMicroelectronics Stellar G · ×1
+- SVGT 1.2 [ 27 ] · ×1
+- SW5100 · ×1
+- SW6100 SW6100P · ×1
+- Samsung · ×1
+- Samsung Exynos 1080 · ×1
+- Samsung Exynos 1580 · ×1
+- Samsung Exynos 2100 · ×1
+- Samsung Exynos 2200 · ×1
+- Samsung Exynos 2400 · ×1
+- Samsung Exynos 2500 · ×1
+- Samsung Exynos 2600 · ×1
+- Samsung Exynos 3110 · ×1
+- Samsung Exynos 4 421 x · ×1
+- Samsung Exynos 5 52 xx · ×1
+- Samsung Exynos 7 5433 · ×1
+- Samsung Exynos 7570 · ×1
+- Samsung Exynos 7872 · ×1
+- Samsung Exynos 850 · ×1
+- Samsung Exynos 880 · ×1
+- Samsung Exynos 9820 · ×1
+- Samsung Exynos 990 · ×1
+- Samsung Exynos M1 · ×1
+- Samsung Exynos M3 · ×1
+- Samsung Galaxy XR · ×1
+- Samsung S3C24xx · ×1
+- Samsung S3C64xx · ×1
+- Scaleo OLEA · ×1
+- Scorpion · ×1
+- Sigma Designs · ×1
+- SigmaTel · ×1
+- Silicon Labs · ×1
+- Silicon Labs Precision32 · ×1
+- Silicon Labs Wireless Gecko Series 2 · ×1
+- Silicon Motion · ×1
+- Sitara AM3xxx · ×1
+- Sitara AM4xxx · ×1
+- Sitara AM5xxx · ×1
+- Sitara AM6xxx · ×1
+- Snapdragon 4 Gen 1/4/5 · ×1
+- Snapdragon 4 Gen 2 Accelerated Edition [ a ] · ×1
+- Snapdragon 410E [ 356 ] · ×1
+- Snapdragon 480 · ×1
+- Snapdragon 6 Gen 4 · ×1
+- Snapdragon 600E [ 357 ] · ×1
+- Snapdragon 602A [ 346 ] · ×1
+- Snapdragon 7 Gen 1/3 · ×1
+- Snapdragon 7 Gen 3 · ×1
+- Snapdragon 7+ Gen 3 · ×1
+- Snapdragon 7s/7+ Gen 2 · ×1
+- Snapdragon 800E [ 358 ] · ×1
+- Snapdragon 808 and 810 · ×1
+- Snapdragon 810E [ 359 ] · ×1
+- Snapdragon 820AM [ 347 ] · ×1
+- Snapdragon 820E [ 360 ] · ×1
+- Snapdragon 855A [ 350 ] [ 351 ] · ×1
+- Snapdragon 860 · ×1
+- Snapdragon Digital Chassis · ×1
+- Snapdragon S1 · ×1
+- Snapdragon X Elite [ 311 ] [ 309 ] · ×1
+- Snapdragon X Plus [ 308 ] [ 309 ] · ×1
+- Snapdragon X [ 305 ] · ×1
+- Snapdragon X2 Elite Extreme [ 315 ] · ×1
+- Snapdragon X2 Elite [ 315 ] · ×1
+- Snapdragon X2 Plus [ 314 ] · ×1
+- SoC · ×1
+- SoCs · ×1
+- Socionext · ×1
+- SolidRun · ×1
+- Sonix SN32F700 · ×1
+- Spreadtrum · ×1
+- Stargate 3D · ×1
+- StrongARM · ×1
+- T740 · ×1
+- TCC8803 · ×1
+- TCC892x · ×1
+- TSMC · ×1
+- Telechips · ×1
+- Telechips TCC70xx · ×1
+- Telechips TCC8803 · ×1
+- Telechips TCC8902 · ×1
+- Telechips TCC892x · ×1
+- Tensilica · ×1
+- Texas Instruments · ×1
+- Texas Instruments F28 · ×1
+- Texas Instruments LM4F/TM4C · ×1
+- Texas Instruments OMAP 1 · ×1
+- Texas Instruments OMAP 2 · ×1
+- Texas Instruments OMAP 3 · ×1
+- Texas Instruments OMAP 4 · ×1
+- Texas Instruments OMAP 5 · ×1
+- Texas Instruments RM4 · ×1
+- Texas Instruments RM57 · ×1
+- Texas Instruments Sitara AM6xxx · ×1
+- TomTom · ×1
+- Toshiba TX00 · ×1
+- Toshiba TX03 · ×1
+- Toshiba TX04 · ×1
+- Transmeta · ×1
+- UEFI/BIOS · ×1
+- UFS · ×1
+- UMTS · ×1
+- UNISOC S715 · ×1
+- UNISOC SC7731 · ×1
+- UNISOC SC9820E · ×1
+- UNISOC SC9863/A · ×1
+- USB4 · ×1
+- Unified memory · ×1
+- Unified shader model · ×1
+- Unified shader model 5-way VLIW · ×1
+- Up to 1080p screen · ×1
+- Up to 2 times faster than Adreno 200 [ 25 ] · ×1
+- Up to 24 ALU · ×1
+- Up to 256K L2 cache · ×1
+- Up to 32 ALU · ×1
+- Up to 32K+32K L1 cache · ×1
+- Up to 384K L2 · ×1
+- Up to 6 times faster than Adreno 200 [ 25 ] · ×1
+- Up to 64 ALU · ×1
+- Up to 720p screen · ×1
+- Up to WXGA+ · ×1
+- Up to XGA · ×1
+- Up to eMMC 4.4/4.41 · ×1
+- Upload · ×1
+- VIA WonderMedia WM8505/8650 · ×1
+- VIA WonderMedia WM87x0 · ×1
+- VIA WonderMedia WM88x0 · ×1
+- VLIW · ×1
+- Virage Logic · ×1
+- Virtual reality · ×1
+- Vorago VA108x0 · ×1
+- W-CDMA · ×1
+- W5+ Gen 1 [ 337 ] · ×1
+- W5+ Gen 2 · ×1
+- W5/W5+ Gen 2 [ 338 ] [ 339 ] · ×1
+- WCDMA · ×1
+- WM8505/8650 · ×1
+- WM87x0 · ×1
+- WM88x0 · ×1
+- Wear 1200 [ 320 ] · ×1
+- Wear 2500 [ 327 ] · ×1
+- Wear 3100 [ 329 ] · ×1
+- Wear 4100+ [ 334 ] · ×1
+- Wi-Fi 5 · ×1
+- Wi-Fi 6 · ×1
+- Wi-Fi 6E · ×1
+- Wi-Fi 7 · ×1
+- Wireless · ×1
+- WonderMedia · ×1
+- X1-26-101 · ×1
+- X1E-00-1DE · ×1
+- X1E-84-100 · ×1
+- X1P-46-100 · ×1
+- X1P-66-100 · ×1
+- X2E-80-100 · ×1
+- X2E-84-100 · ×1
+- X2E-88-100 · ×1
+- X2E-90-100 · ×1
+- X2E-96-100 · ×1
+- X2P-64-100 · ×1
+- X53 5G/LTE · ×1
+- X55 5G/LTE · ×1
+- X62 5G/LTE · ×1
+- X65 5G/LTE · ×1
+- XGA · ×1
+- XMC1000 · ×1
+- XMC4000 · ×1
+- XR1 [ 387 ] · ×1
+- XR2 Gen 2 [ 390 ] · ×1
+- XR2 [ 388 ] · ×1
+- XR2+ Gen 1 [ 389 ] · ×1
+- XR2+ Gen 2 [ 392 ] · ×1
+- XScale · ×1
+- Xiaomi · ×1
+- Xiaomi Xring O1 · ×1
+- Xiaomi Xring O3 · ×1
+- Xilinx FPGAs Spartan-3 · ×1
+- Xilinx Zynq-7000 · ×1
+- Xilinx ZynqMP · ×1
+- ZMS-05 · ×1
+- ZMS-08 · ×1
+- ZMS-20 · ×1
+- ZiiLABS ZMS-05 · ×1
+- ZiiLABS ZMS-08 · ×1
+- ZiiLABS ZMS-20 · ×1
+- ZynqRF · ×1
+- cdmaOne · ×1
+- eMMC · ×1
+- i.MX1x · ×1
+- i.MX3x · ×1
+- i.MX5 · ×1
+- i.MX6 · ×1
+- i.MX6UL · ×1
+- i.MX7 · ×1
+- i.MX8 · ×1
+- i.MX8M · ×1
+- i.MX8X · ×1
+- iMAPx820 · ×1
+- iMAPx912 · ×1
+- iPAQ · ×1
+- nuvoTon NuMicro · ×1

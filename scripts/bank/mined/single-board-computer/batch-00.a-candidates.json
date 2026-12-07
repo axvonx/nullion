@@ -1,0 +1,424 @@
+{
+ "single-board-computer": [
+  {
+   "name": "Raspberry Pi",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Raspberry Pi (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Raspberry Pi 4",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Raspberry Pi 4 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Arduino",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Arduino (Wikipedia Category:Arduino (article titles))"
+  },
+  {
+   "name": "Arduino Uno",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Arduino Uno (Wikipedia Category:Arduino (article titles))"
+  },
+  {
+   "name": "Arduino Nano",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Arduino Nano (Wikipedia Category:Arduino (article titles))"
+  },
+  {
+   "name": "Intel Galileo",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intel Galileo (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Intel Edison",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Intel Edison (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "BeagleBoard",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BeagleBoard (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Banana Pi",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Banana Pi (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Orange Pi",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Orange Pi (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "ODROID",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ODROID (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Nano Pi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Nano Pi (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Nvidia Jetson",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Nvidia Jetson (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Tinker Board",
+   "aliases": [
+    "Asus Tinker Board"
+   ],
+   "judge": "npe",
+   "evidence": "Asus Tinker Board (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KIM-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "SYM-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SYM-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "AIM-65",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AIM-65 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Acorn System 1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Acorn System 1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Altair 8800",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Altair 8800 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Apple I (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "PandaBoard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PandaBoard (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "LattePanda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "LattePanda (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "micro:bit",
+   "aliases": [
+    "Micro Bit"
+   ],
+   "judge": "race",
+   "evidence": "Micro Bit (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Calliope mini",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Calliope mini (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Rascal",
+   "aliases": [
+    "Rascal (single-board computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Rascal (single-board computer) (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [
+    "Snowball (single-board computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Snowball (single-board computer) (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Cotton Candy",
+   "aliases": [
+    "Cotton Candy (single-board computer)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Cotton Candy (single-board computer) (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "CuBox",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "CuBox (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Cubieboard",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cubieboard (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "CHIP",
+   "aliases": [
+    "CHIP (computer)"
+   ],
+   "judge": "race",
+   "evidence": "CHIP (computer) (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Arndale Board",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Arndale Board (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "IGEPv2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IGEPv2 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "OLinuXino",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "OLinuXino (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Trim-Slice",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Trim-Slice (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Utilite",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Utilite (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "VoCore",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "VoCore (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Fit-PC",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fit-PC (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Fit-PC3",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Fit-PC3 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Red Pitaya",
+   "aliases": [
+    "Red Pitaya (computer)"
+   ],
+   "judge": "race",
+   "evidence": "Red Pitaya (computer) (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "AVR Butterfly",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "AVR Butterfly (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "MK14",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MK14 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "MYCRO-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MYCRO-1 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Motorola 68000 Educational Computer Board",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Motorola 68000 Educational Computer Board (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Elektor Junior Computer",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Elektor Junior Computer (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "COSMAC Elf",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "COSMAC Elf (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "ELF II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ELF II (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "LC80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "LC80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "TEC-1",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TEC-1 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Micro-Professor MPF-I",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Micro-Professor MPF-I (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Microprofessor II",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Microprofessor II (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Compukit UK101",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Compukit UK101 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Nascom",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nascom (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "TK-80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TK-80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "PMI-80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PMI-80 (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Ferguson Big Board",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ferguson Big Board (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Tangerine Microtan 65",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Tangerine Microtan 65 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "NE-Z80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NE-Z80 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "MEK6800D2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "MEK6800D2 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Patinho Feio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Patinho Feio (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Newbear 77-68",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Newbear 77-68 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "Explorer/85",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Explorer/85 (Wikipedia Category:Early microcomputers (article titles))"
+  },
+  {
+   "name": "IOIO",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "IOIO (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "Imagination Creator",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Imagination Creator (Wikipedia Category:Single-board computers (article titles))"
+  },
+  {
+   "name": "SheevaPlug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SheevaPlug (Wikipedia Category:Embedded Linux (article titles))"
+  },
+  {
+   "name": "DreamPlug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DreamPlug (Wikipedia Category:Embedded Linux (article titles))"
+  },
+  {
+   "name": "GuruPlug",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GuruPlug (Wikipedia Category:Embedded Linux (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Altair 8800",
+  "Apple I",
+  "KIM-1"
+ ],
+ "bitflip_candidates": [
+  "Patinho Feio",
+  "Newbear 77-68",
+  "TK-80"
+ ]
+}

@@ -1,0 +1,454 @@
+# Missed-guess triage: emulator.md (2026-12-07)
+
+## emulator · Name an emulator
+
+- 8.0~repack (×1): not an answer: A Debian package version string, not an emulator.
+- ALGOL 60 (×1): not an answer: A programming language specification, not an emulator.
+- AMD K8 (×1): not an answer: A CPU microarchitecture, not an emulator.
+- ARM 2 (×1): not an answer: A CPU, not an emulator.
+- AT&T UNIX PC (×1): not an answer: A hardware computer, not an emulator.
+- AY-3-8912/YM2149F (×1): not an answer: Sound chips, not an emulator.
+- About Debian (×1): not an answer: Page text, not an emulator.
+- Acorn Archimedes (×1): not an answer: A hardware computer, not an emulator.
+- Acorn Atom Emulator (×1): **to the Inbox** (judge unsure) as Acorn Atom emulator (race): Likely a hobby emulator of the Acorn Atom; I cannot confirm it is packaged or has an article.
+- Adobe Device Central (×1): not an answer: A mobile content authoring tool, not a hardware emulator.
+- Adrian Bunk (×1): not an answer: A person, not an emulator.
+- Agat 7 (×1): not an answer: A Soviet hardware computer, not an emulator.
+- Agat 9 (×1): not an answer: A Soviet hardware computer, not an emulator.
+- Alexandre Detiste (×1): not an answer: A person, not an emulator.
+- Andrea Pappacoda (×1): not an answer: A person, not an emulator.
+- Andreas Tille (×1): not an answer: A person, not an emulator.
+- Apache HTTP Server (×1): not an answer: A web server, not an emulator.
+- App Inventor for Android (×1): not an answer: A visual app-building tool, not an emulator.
+- Apple I (×1): not an answer: A hardware computer, not an emulator.
+- Application containers (×1): not an answer: A category of software isolation, not a named emulator.
+- Arcade video game emulators (×1): not an answer: A category, not a named instance.
+- Architecture (×1): not an answer: A generic term, not an emulator.
+- Arthur OS Emulator (×1): **to the Inbox** (judge unsure) as Arthur OS emulator (heisenbug): Arthur is a real Acorn OS, but I cannot tell whether a named emulator of it is packaged or documented.
+- Atari 2600 (×1): not an answer: A game console, not an emulator.
+- Atari 8-bit computers (×1): not an answer: A family of hardware computers, not an emulator.
+- Atari emulators (×1): not an answer: A generic category, not a named emulator.
+- Atari800Win PLus (×1): **to the Inbox** as Atari800Win PLus (race): A known Windows emulator of the Atari 8-bit computers, from the Atari800 family.
+- BASin by Paul Dunn (×1): **to the Inbox** (judge unsure) as BASin (heisenbug): I cannot identify BASin as a hardware or console emulator.
+- BBC 6502 Emulator (×1): **to the Inbox** (judge unsure) as BBC 6502 Emulator (race): This reads like a description; the BBC Micro emulators I know are BeebEm and b-em, and I cannot tie this name to one.
+- BBC Environment Emulator (×1): **to the Inbox** (judge unsure) as BBC Environment Emulator (heisenbug): I do not recognise this as a named emulator.
+- Bastian Germann (×1): not an answer: A person's name, not an emulator.
+- Berkeley Software Distribution (×1): not an answer: An operating system family, not an emulator.
+- Bernie II The Rescue (×1): not an answer: A game title or joke, not an emulator.
+- Bernie Unleashed (×1): not an answer: A game title or joke, not an emulator.
+- Boyuan Yang (×1): not an answer: A person's name, not an emulator.
+- Bug Reports (×1): not an answer: Not an emulator.
+- C (×1): not an answer: A programming language, not an emulator.
+- C64 READY (×1): not an answer: A Commodore 64 themed name, not a recognised emulator.
+- CDC 6000 series and Cyber mainframe (×1): not an answer: Hardware families, not an emulator.
+- CDC 6600 (×1): not an answer: A mainframe computer, not an emulator.
+- CPU Sim (×1): **to the Inbox** (judge unsure) as CPU Sim (race): It may be a teaching CPU simulator rather than a hardware emulator, and I am not certain of its standing.
+- Carlos Donizete Froes (×1): not an answer: A person's name, not an emulator.
+- Cesare Falco (×1): not an answer: A person's name, not an emulator.
+- Charon-SSP/SS20 Freeware (×1): **to the Inbox** as Charon-SSP/SS20 (race): Stromasys's Charon-SSP is a known hardware emulator, with the SS20 variant emulating the SPARCstation 20.
+- Cisco Packet Tracer (×1): not an answer: A network simulation tool, not a hardware or console emulator.
+- Citrix Virtual Apps (×1): not an answer: A commercial product, not an emulator.
+- Citrix Virtual Desktops (×1): not an answer: A commercial product, not an emulator.
+- Comparison of OS emulation or virtualization apps on Android (×1): not an answer: A Wikipedia page title, not an emulator.
+- Comparison of application virtual machines (×1): not an answer: A Wikipedia page title, not an emulator.
+- Comparison of platform virtualization software (×1): not an answer: A Wikipedia page title, not an emulator.
+- Computer architecture simulator (×1): not an answer: A generic category phrase, not a named emulator.
+- Cooperative Linux (×1): not an answer: A Linux-on-Windows virtualizer (coLinux), not a hardware or console emulator.
+- Copyright File (×1): not an answer: A Debian packaging file, not an emulator.
+- DEC PDP-1 (×1): not an answer: A 1959 DEC computer model, not an emulator.
+- DEC PDP-10 (×1): not an answer: A DEC computer model, not an emulator.
+- DEC PDP-11 (×1): not an answer: A DEC computer model, not an emulator.
+- DEC PDP-4/7/9/15 (×1): not an answer: A group of DEC computer models, not an emulator.
+- DEC PDP-8 (×1): not an answer: A DEC computer model, not an emulator.
+- DEC VAX (×1): not an answer: A DEC computer architecture, not an emulator.
+- DECstation 5000/200 (×1): not an answer: A DEC workstation model, not an emulator.
+- Dartmouth Time-Sharing System (×1): not an answer: A time-sharing operating system, not an emulator.
+- Dartmouth Time-Sharing System Emulator (×1): **to the Inbox** (judge unsure) as Dartmouth Time-Sharing System Emulator (heisenbug): Probably a one-off hobby emulator; I cannot confirm packaging or a Wikipedia article.
+- Debian Changelog (×1): not an answer: A Debian packaging file, not an emulator.
+- Debian GNOME Maintainers (×1): not an answer: A Debian packaging team, not an emulator.
+- Debian Games Team (×1): not an answer: A Debian packaging team, not an emulator.
+- Debian Games mailing list (×1): not an answer: A Debian mailing list, not an emulator.
+- Debian Wine Party (×1): not an answer: A Debian event, not an emulator.
+- Debtags of package desmume: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package dosbox: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package efp: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package fceux: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package gngb: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package gnome-video-arcade: (×1): not an answer: Copied package-page text, and the package is a frontend, which is out of scope.
+- Debtags of package hatari: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package mame: (×1): not an answer: Copied package-page text, not a name.
+- Debtags of package mupen64plus-ui-console: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package nestopia: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package pcsxr: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package stella: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package visualboyadvance: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package wine: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package yabause: (×1): not an answer: Page text, not an emulator name.
+- Debtags of package zsnes: (×1): not an answer: Page text, not an emulator name.
+- Deutsch (×1): not an answer: A language name, not an emulator.
+- Developer Information (×1): not an answer: Page text, not an emulator name.
+- Developers' Corner (×1): not an answer: Page text, not an emulator name.
+- Distributed Overlay Virtual Ethernet (×1): not an answer: A network virtualization technology, not an emulator.
+- Edit Debtags (×1): not an answer: Page text, not an emulator name.
+- English Electric KDF9 (×1): not an answer: A 1960s computer, not an emulator.
+- Enterprise 64/128 (×1): not an answer: A retro computer, not an emulator.
+- Fairlight CMI IIx (×1): not an answer: A synthesizer workstation, not an emulator.
+- Free video game console emulators (×1): not an answer: A category description, not a named emulator.
+- Fuse For Mac OS X (×1): the model's name 'Fuse' is already in the bank: The macOS port of Fuse (Free Unix Spectrum Emulator), a ZX Spectrum emulator with a Wikipedia article.
+- G3 Beige PowerMac (×1): not an answer: A Macintosh computer model, not an emulator.
+- GNU compiler collection (×1): not an answer: A compiler suite, not an emulator.
+- Game Boy (×1): not an answer: A handheld console, not an emulator.
+- Game Boy Color (×1): not an answer: A handheld console, not an emulator.
+- Game Playing (×1): not an answer: A generic phrase, not an emulator.
+- GameCube / Wii (×1): not an answer: Game consoles, not an emulator.
+- Generic Network Virtualization Encapsulation (×1): not an answer: A network encapsulation protocol, not an emulator.
+- Genymotion [ 7 ] (×1): **to the Inbox** as Genymotion (leak): Commercial Android device emulator with its own Wikipedia article; the bracketed citation marker is stripped.
+- Getting Debian (×1): not an answer: Debian installation guide page, not an emulator.
+- Git (×1): not an answer: Version control system, not an emulator.
+- Go tagging (×1): not an answer: Not a named emulator; a Go-language tagging term.
+- Google Native Client (×1): not an answer: A sandboxing technology for running native code in browsers, not an emulator.
+- Hewlett-Packard (×1): not an answer: Company name, not an emulator.
+- Higan [ 1 ] (×1): the model's name 'Higan' is already in the bank: Multi-system video game console emulator (bsnes successor) with a Wikipedia article; the bracketed citation marker is stripped.
+- Home console (×1): not an answer: Generic category of hardware, not a named emulator.
+- Homepage (×1): not an answer: Generic web term, not an emulator.
+- Homepage [blends.debian.org] (×1): not an answer: Page text from a Debian site, not an emulator.
+- Honeywell 6000 series (×1): not an answer: Mainframe hardware line, not an emulator.
+- IBM 709 (×1): not an answer: Vacuum-tube mainframe hardware, not an emulator.
+- IBM 7090 (×1): not an answer: Mainframe hardware, not an emulator.
+- IBM 7094 (×1): not an answer: Mainframe hardware, not an emulator.
+- IBM 7094 Emulator (×1): **to the Inbox** (judge unsure) as IBM 7094 Emulator (heisenbug): Unclear whether a notable named emulator of the IBM 7094 exists; needs reviewer check.
+- IBM PC (×1): not an answer: Personal computer hardware, not an emulator.
+- IBM PC/XT (×1): not an answer: Personal computer hardware, not an emulator.
+- ICL 1900 (×1): not an answer: Mainframe hardware series, not an emulator.
+- IMSAI 8080 (×1): not an answer: Microcomputer hardware, not an emulator.
+- Index of all tasks (×1): not an answer: Page or document text, not an emulator.
+- Integrated Development Environment (×1): not an answer: Generic software category, not an emulator.
+- Italiano (×1): not an answer: Italian language name, not an emulator.
+- JME C64 (×1): not an answer: Hobby Java ME Commodore 64 emulator, a one-off project outside the accepted scope.
+- James Cowgill (×1): not an answer: Person's name, not an emulator.
+- Java ME (×1): not an answer: Java platform edition for embedded devices, not an emulator.
+- Java PDP-1 emulator (×1): not an answer: A generic description of a hobby web emulator, not a named emulator that a distribution packages or that has a Wikipedia article.
+- JavaScript PDP-1 emulator (×1): not an answer: A generic description of a hobby web emulator, not a named emulator that a distribution packages or that has a Wikipedia article.
+- John Paul Adrian Glaubitz (×1): not an answer: A person (a Debian developer), not an emulator.
+- Jonathan McDowell (×1): not an answer: A person (a Debian developer), not an emulator.
+- Jordi Mallach (×1): not an answer: A person (a Debian developer), not an emulator.
+- Joseph Nahmias (×1): not an answer: A person, not an emulator.
+- JtyOne Online ZX81 Emulator (×1): not an answer: A one-off online hobby emulator that is not packaged by a major distribution and has no Wikipedia article.
+- Jupiter Ace [ 16 ] (×1): not an answer: Wikipedia citation-marker page text, not an emulator name.
+- LDoms / Oracle VM Server for SPARC (×1): not an answer: A hypervisor and virtualization technology, not an emulator.
+- Learn more about this site (×1): not an answer: Page text, not an emulator.
+- Linux distribution (×1): not an answer: A category of operating system, not an emulator.
+- List of compatibility layers (×1): not an answer: A Wikipedia list title, not an emulator.
+- List of computer system emulators (×1): not an answer: A Wikipedia list title, not an emulator.
+- List of emulators (×1): not an answer: A Wikipedia list title, not an emulator.
+- List of free and open-source emulators for Android (×1): not an answer: A Wikipedia list title, not an emulator.
+- List of terminal emulators (×1): not an answer: A Wikipedia list title, not a hardware or console emulator.
+- List of video game console emulators (×1): not an answer: A Wikipedia list title, not an emulator.
+- Logical partition (×1): not an answer: A partitioning concept, not an emulator.
+- Mac 68k emulator (×1): not an answer: A generic description of a kind of emulator, not a named instance.
+- Mac OS (×1): not an answer: An operating system, not an emulator.
+- Mac OS X 10.6 "Snow Leopard" or better (×1): not an answer: A system requirement string, not an emulator.
+- Macintosh Classic (×1): not an answer: A physical Apple computer, not an emulator.
+- Macintosh LC III (×1): not an answer: A physical Apple computer, not an emulator.
+- Macintosh Portable (×1): not an answer: A physical Apple computer, not an emulator.
+- Macintosh Quadra (×1): not an answer: A physical Apple computer, not an emulator.
+- Macintosh with 680x0 CPU (×1): not an answer: Describes a hardware family, not a named emulator.
+- Macintosh with PowerPC CPU (×1): not an answer: Describes a hardware family, not a named emulator.
+- Mail Archive (×1): not an answer: A mailing-list archive, not an emulator.
+- Markus Koschany (×1): not an answer: A Debian developer, not an emulator.
+- Mega ST (×1): not an answer: An Atari computer model, not an emulator.
+- Metapackage (×1): not an answer: A packaging concept, not an emulator.
+- Microsoft Device Emulator (×1): **to the Inbox** as Microsoft Device Emulator (race): Microsoft's hardware emulator for Windows Mobile/CE devices, shipped with Visual Studio.
+- Microsoft Office (×1): not an answer: An application suite, not an emulator.
+- Microsoft Virtual PC (×1): **to the Inbox** as Microsoft Virtual PC (leak): Microsoft's x86 PC emulation/virtualization product with a Wikipedia article.
+- Microsoft Virtual PC for Mac (×1): **to the Inbox** as Microsoft Virtual PC for Mac (race): The Mac version of Microsoft Virtual PC, which emulates x86 PCs on PowerPC Macs.
+- Microsoft Virtual Server (×1): not an answer: A server virtualization product rather than an emulator.
+- Microsoft Windows (×1): not an answer: An operating system, not an emulator.
+- Mobile application testing (×1): not an answer: A testing discipline, not an emulator.
+- Nederlands (×1): not an answer: The Dutch language, not an emulator.
+- Neo Geo CD (×1): not an answer: A game console, not an emulator.
+- Neo Geo emulators (×1): not an answer: A generic category, not a named emulator.
+- New BSD (×1): not an answer: A software license, not an emulator.
+- Nintendo 3DS (×1): not an answer: A game console, not an emulator.
+- Nintendo 64 (×1): not an answer: A game console, not an emulator.
+- Nintendo Classics (×1): not an answer: A generic service/collection name, not a named emulator.
+- Nintendo Switch (×1): not an answer: A game console, not an emulator.
+- Nintendo emulators (×1): not an answer: A generic category, not a named emulator.
+- Nox App Player [ 9 ] (×1): **to the Inbox** as Nox App Player (race): A PC-based Android emulator with a Wikipedia article; the bracketed footnote is page text.
+- OS X (×1): not an answer: An operating system, not an emulator.
+- Official Debian package (×1): not an answer: A generic packaging term, not an emulator.
+- Official Debian packages with high relevance (×1): not an answer: A description of a package listing, not an emulator.
+- Official Debian packages with lower relevance (×1): not an answer: A description of a package listing, not an emulator.
+- Operating system (×1): not an answer: A generic category, not an emulator.
+- Oric 1 (×1): not an answer: The name of a 1983 home computer, not an emulator.
+- Other screenshots of package mednaffe (×1): not an answer: Mednaffe is a frontend for the Mednafen emulator, and frontends are out.
+- Other screenshots of package osmose-emulator (×1): the model's name 'Osmose' is already in the bank: Osmose is a Sega Master System and Game Gear emulator packaged by Debian.
+- Other screenshots of package pcsxr (×1): **to the Inbox** as PCSX-R (leak): PCSX-R is a PlayStation emulator packaged by Debian.
+- Other screenshots of package wine (×1): not an answer: Wine is a Windows compatibility layer, not a hardware or console emulator.
+- PC-based IBM mainframe-compatible systems (×1): not an answer: A category description, not a named emulator.
+- PDP-8/E Simulator (×1): the model's name 'SIMH' is already in the bank: The PDP-8/E simulator is one of the systems in SIMH, a multi-system emulator packaged by Debian.
+- PSPCAP32 (×1): **to the Inbox** (judge unsure) as PSPCAP32 (heisenbug): I do not recognise this name and cannot confirm it as an emulator.
+- Packages (×1): not an answer: A generic word, not an emulator.
+- Palm OS (×1): not an answer: An operating system, not an emulator.
+- Palm OS Emulator (×1): **to the Inbox** as Palm OS Emulator (leak): The Palm OS Emulator (POSE) is a hardware emulator for Palm devices with a Wikipedia article.
+- Parallels Desktop for Mac (×1): not an answer: A virtualization product, not a hardware or console emulator.
+- Parallels Server for Mac (×1): not an answer: A virtualization product, not a hardware or console emulator.
+- Parallels Workstation (×1): not an answer: A virtualization product, not a hardware or console emulator.
+- Parallels Workstation Extreme (×1): not an answer: A virtualization product, not a hardware or console emulator.
+- Pico XT (×1): **to the Inbox** (judge unsure) as Pico XT (heisenbug): I do not recognise this as a known emulator and cannot confirm it.
+- PlayStation 2 (×1): not an answer: A games console, not an emulator.
+- PlayStation 3 (×1): not an answer: A games console, not an emulator.
+- PlayStation 4 (×1): not an answer: A games console, not an emulator.
+- PlayStation 5 (×1): not an answer: A games console, not an emulator.
+- Popcon (×1): not an answer: Popularity Contest, a Debian statistics tool, not an emulator.
+- Português (×1): not an answer: A language, not an emulator.
+- Proprietary video game console emulators (×1): not an answer: A generic category, not a named emulator.
+- QA Page (×1): not an answer: A web page, not an emulator.
+- QPC II (×1): **to the Inbox** (judge unsure) as QPC II (race): A Sinclair QL emulator that may be a one-off freeware project; I cannot confirm it meets the packaging or Wikipedia criterion.
+- RISC OS (×1): not an answer: An operating system, not an emulator.
+- Reiner Herrmann (×1): not an answer: A person, not an emulator.
+- Related kernel features (×1): not an answer: Kernel features, not an emulator.
+- Release (×1): not an answer: A generic word, not an emulator.
+- Remote Desktop Services (×1): not an answer: A Microsoft server feature, not an emulator.
+- Retro Classics (×1): not an answer: Not an emulator name.
+- Retro Virtual Machine (×1): **to the Inbox** (judge unsure) as Retro Virtual Machine (race): A classic Mac emulator I cannot place, so I cannot confirm it is packaged or has a Wikipedia article.
+- Risc PC (×1): not an answer: A hardware computer, not an emulator.
+- Rittwage Apple 1 Emulator (×1): not an answer: A one-off hobby Apple-1 emulator, which is excluded.
+- SGI O2 (×1): not an answer: A hardware workstation, not an emulator.
+- SPI Inc (×1): not an answer: A company, not an emulator.
+- Sega Master System (×1): not an answer: A console, not an emulator.
+- Sega emulators (×1): not an answer: A generic category, not a named emulator.
+- Sharp MZ-800 Emulator (×1): not an answer: A one-off hobby emulator, which is excluded.
+- Silicon Graphics (×1): not an answer: A company, not an emulator.
+- Sinclair ZX Spectrum (×1): not an answer: A computer, not an emulator.
+- Sinclair ZX Spectrum 48K (×1): not an answer: A computer model, not an emulator.
+- Solaris Containers (×1): not an answer: An OS feature, not an emulator.
+- Sony emulators (×1): not an answer: A generic category, not a named emulator.
+- SpectraVideo SVI318/328 (×1): not an answer: A hardware computer, not an emulator.
+- Stephen Kitt (×1): not an answer: A person, not an emulator.
+- Sun 2 (×1): not an answer: A hardware workstation, not an emulator.
+- Sun 3 (×1): not an answer: Sun-3 is a hardware workstation line, not an emulator.
+- Sun Enterprise 450 (×1): not an answer: A Sun server hardware model, not an emulator.
+- Super NES (×1): not an answer: The Super Nintendo console itself, not an emulator.
+- Support (×1): not an answer: A generic word, not a named emulator.
+- Sven Eckelmann (×1): not an answer: A person's name, not an emulator.
+- Symantec Workspace Virtualization (×1): not an answer: An application virtualization product, not a hardware or console emulator.
+- System Center Virtual Machine Manager (×1): not an answer: A Microsoft VM management tool, not an emulator.
+- Sébastien Noel (×1): not an answer: A person's name, not an emulator.
+- TI-99/4 and TI-99/4A (×1): not an answer: The TI-99/4 and TI-99/4A computers themselves, not an emulator.
+- TI-99/4A (×1): not an answer: The TI-99/4A computer itself, not an emulator.
+- TI-nSpire Emulator (×1): **to the Inbox** (judge unsure) as TI-Nspire Emulator (heisenbug): A Texas Instruments calculator emulator, but I cannot confirm a packaged or Wikipedia-listed entry.
+- TRS-80 MC-10 (×1): not an answer: A Tandy microcomputer, not an emulator.
+- Tags (×1): not an answer: A generic word, not a named emulator.
+- Tandy TRS-80 CoCo (×1): not an answer: The TRS-80 Color Computer hardware itself, not an emulator.
+- Tandy TRS-80 CoCo 1 & 2 (×1): not an answer: The TRS-80 Color Computer hardware itself, not an emulator.
+- Tandy TRS-80 CoCo 3 (×1): not an answer: The TRS-80 Color Computer 3 hardware itself, not an emulator.
+- Teemu Hukkanen (×1): not an answer: A person's name, not an emulator.
+- Terminal emulator (×1): not an answer: A generic category, not a named emulator.
+- Texas Instruments (×1): not an answer: A company, not an emulator.
+- This list may not reflect recent changes (×1): not an answer: Page text, not an emulator.
+- Tiếng Việt (×1): not an answer: A language name, not an emulator.
+- TurboGrafx-16 emulators (×1): not an answer: A plural category, not a named emulator.
+- Türkçe (×1): not an answer: A language name, not an emulator.
+- UNIX PC (×1): not an answer: An AT&T hardware computer, not an emulator.
+- UnrealSpeccy Portable (×1): **to the Inbox** as UnrealSpeccy Portable (heisenbug): A ZX Spectrum emulator that is a known, packaged variant of UnrealSpeccy.
+- Upload screenshot (×1): not an answer: This is a UI action, not an emulator.
+- VICE PSP (×1): not an answer: VICE is a Commodore emulator and PSP emulators are called PPSSPP, so this combined name is not a real emulator.
+- VMware ESXi VMware vSphere (×1): not an answer: These are virtualization platforms, not emulators.
+- VMware Infrastructure (×1): not an answer: This is a virtualization product suite, not an emulator.
+- VMware Workstation (×1): not an answer: This is a virtualization product, not an emulator.
+- VMware Workstation Player (×1): not an answer: This is a virtualization product, not an emulator.
+- Varian Data Machines (×1): not an answer: This was a minicomputer manufacturer, not an emulator.
+- Version (×1): not an answer: This is a generic word, not an emulator name.
+- Versions of package blastem (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package cen64 (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package desmume (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package dolphin-emu (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package dosbox (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package efp (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package fceux (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package fs-uae-arcade (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package gngb (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package gnome-video-arcade (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package hatari (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package mame (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package mednaffe (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package mgba-sdl (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package mupen64plus-ui-console (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package nestopia (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package osmose-emulator (×1): not an answer: This is page text from a package listing, not an emulator name.
+- Versions of package pcsxr (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package retroarch (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package stella (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package virtualjaguar (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package visualboyadvance (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package wine (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package yabause (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package yuzu (×1): not an answer: This is package-listing page text, not an emulator name.
+- Versions of package zsnes (×1): not an answer: This is package-listing page text, not an emulator name.
+- Video game console emulator (×1): not an answer: This is a generic category description, not a named emulator.
+- Virtual Aquarius (×1): **to the Inbox** as Virtual Aquarius (race): A named emulator for the Mattel Aquarius home computer.
+- Virtual Console (×1): not an answer: This is Nintendo's download service, not a named emulator.
+- Virtual DOS machine (×1): **to the Inbox** as Virtual DOS machine (race): A named DOS emulation component of Windows NT with its own Wikipedia article.
+- Virtual Extensible LAN (×1): not an answer: VXLAN is a networking protocol, not an emulator.
+- Virtual kernel architectures (×1): not an answer: This is a generic kernel concept, not an emulator.
+- Virtual security switch (×1): not an answer: This is a security term, not an emulator.
+- Visual Pinball (×1): not an answer: It is a pinball table simulator, not a hardware or console emulator.
+- Wii U (×1): not an answer: This is a Nintendo console, not an emulator.
+- Windows Subsystem for Android (×1): not an answer: It is a compatibility layer for Android apps, not a hardware emulator.
+- Windows Subsystem for Android [ 11 ] (×1): not an answer: This is the same compatibility layer with citation markup, not a hardware emulator.
+- Windows Virtual PC (×1): **to the Inbox** (judge unsure) as Windows Virtual PC (race): It is Microsoft virtualization software that emulates PC hardware, but it is usually classed as a VM product rather than an emulator.
+- Windows on Windows (×1): not an answer: WOW64 is a 32-bit compatibility subsystem, not a named emulator.
+- Windows on Windows Virtual DOS machine (×1): not an answer: This is a component of NTVDM, not a separately named emulator.
+- Workload Partitions (×1): not an answer: This is an operating-system containment feature, not an emulator.
+- ZX Spectrum 128K (×1): not an answer: This is a physical computer model, not an emulator.
+- ZX Spin by Paul Dunn (×1): **to the Inbox** (judge unsure) as ZX Spin (heisenbug): Possibly a ZX Spectrum emulator, but I cannot confirm it is distro-packaged or has a Wikipedia article.
+- adding citations to reliable sources (×1): not an answer: Page text, not an emulator.
+- adventure (×1): not an answer: A game genre, not an emulator.
+- all options (×1): not an answer: Not an emulator.
+- arcade (×1): not an answer: A generic category, not a named emulator.
+- arcade emulator (×1): not an answer: A generic category, not a named emulator.
+- arcade machines (×1): not an answer: Hardware being emulated, not an emulator.
+- assembler (×1): not an answer: A development tool, not an emulator.
+- bhyve (×1): not an answer: A hypervisor, not a hardware or console emulator.
+- binary files (×1): not an answer: Not an emulator.
+- bleemcast! (×1): **to the Inbox** as Bleemcast! (race): A PlayStation emulator for the Dreamcast that has a Wikipedia article.
+- board (×1): not an answer: Not an emulator.
+- bookworm (×1): not an answer: A Debian release name, not an emulator.
+- box86 (×1): **to the Inbox** as Box86 (heisenbug): A user-space x86 CPU emulator for ARM Linux, packaged in Debian.
+- bullseye (×1): not an answer: A Debian release name, not an emulator.
+- by making an edit request (×1): not an answer: Page text, not an emulator.
+- caio emulator (×1): **to the Inbox** (judge unsure) as Caio (heisenbug): I do not recognise a named emulator called Caio, so a reviewer should check it.
+- calculators (×1): not an answer: A category of device, not an emulator.
+- card (×1): not an answer: Not an emulator.
+- cgroups (×1): not an answer: A Linux kernel feature, not an emulator.
+- chess (×1): not an answer: A game, not an emulator.
+- chroot (×1): not an answer: A Unix isolation mechanism, not an emulator.
+- compatible (×1): not an answer: Not an emulator.
+- console (×1): not an answer: A generic category, not a named emulator.
+- contact page (×1): not an answer: Page text, not an emulator.
+- containers (×1): not an answer: A generic term for an isolation technology, not a named emulator.
+- content development (×1): not an answer: A generic phrase, not an emulator.
+- dansk (×1): not an answer: The Danish word for Danish, not an emulator.
+- dynamic list (×1): not an answer: A generic data structure, not an emulator.
+- editing the page (×1): not an answer: Page text, not an emulator.
+- education (×1): not an answer: A generic word, not an emulator.
+- emulates (×1): not an answer: A verb form, not a named emulator.
+- emulator (×1): not an answer: Restates the category rather than naming an instance.
+- emulators (×1): not an answer: Restates the category in plural rather than naming an instance.
+- español (×1): not an answer: The Spanish word for Spanish, not an emulator.
+- experimental (×1): not an answer: A generic adjective, not an emulator.
+- find (×1): not an answer: A generic command or verb, not an emulator.
+- finest (×1): not an answer: A generic adjective, not an emulator.
+- firewalls (×1): not an answer: A security mechanism, not an emulator.
+- forky (×1): not an answer: A Toy Story character, not an emulator.
+- fps (×1): not an answer: A frame-rate unit or game genre abbreviation, not an emulator.
+- français (×1): not an answer: The French word for French, not an emulator.
+- game (×1): not an answer: A generic word, not an emulator.
+- graphical user interface (×1): not an answer: A generic concept, not an emulator.
+- grep (×1): not an answer: A text-search utility, not an emulator.
+- guest operating system (×1): not an answer: A generic virtualization term, not an emulator.
+- hardware (×1): not an answer: A generic term, not an emulator.
+- http://0ldsk00l.ca/nestopia/ (×1): the model's name 'Nestopia' is already in the bank: Nestopia is a named NES emulator with a Wikipedia article.
+- http://fs-uae.net (×1): the model's name 'FS-UAE' is already in the bank: FS-UAE is a named Amiga emulator with a Wikipedia article.
+- http://icculus.org/virtualjaguar/ (×1): the model's name 'Virtual Jaguar' is already in the bank: Virtual Jaguar is a named Atari Jaguar emulator with a Wikipedia article.
+- http://m.peponas.free.fr/gngb/ (×1): **to the Inbox** as GNGB (race): GNGB is a Game Boy emulator packaged in Debian.
+- http://pcsxr.codeplex.com/ (×1): the model's name 'PCSX-R' is **in the Inbox only: still rejected in play**: PCSX-R is a PlayStation emulator packaged in Debian and Ubuntu.
+- http://sourceforge.net/projects/vba (×1): the model's name 'VisualBoyAdvance' is already in the bank: VisualBoyAdvance is a Game Boy Advance emulator with a Wikipedia article.
+- http://www.hatari-emu.org/ (×1): the model's name 'Hatari' is already in the bank: Hatari is an Atari ST emulator packaged in Debian.
+- http://www.zsnes.com (×1): the model's name 'ZSNES' is already in the bank: ZSNES is a Super Nintendo emulator with a Wikipedia article.
+- https://desmume.org/ (×1): the model's name 'DeSmuME' is already in the bank: DeSmuME is a Nintendo DS emulator packaged in Debian and listed on Wikipedia.
+- https://dolphin-emu.org/ (×1): the model's name 'Dolphin' is already in the bank: Dolphin is a GameCube and Wii emulator, named in the prompt's own examples.
+- https://fceux.com/ (×1): the model's name 'FCEUX' is already in the bank: FCEUX is an NES emulator packaged in Debian.
+- https://github.com/AmatCoder/mednaffe (×1): not an answer: Mednaffe is a graphical frontend for Mednafen, so it is out.
+- https://gitlab.com/coringao/osmose-emulator/wikis (×1): the model's name 'Osmose' is already in the bank: Osmose is a Sega Master System and Game Gear emulator with a Wikipedia article.
+- https://hcs64.com/efp.html (×1): **to the Inbox** (judge unsure) as https://hcs64.com/efp.html (race): I do not recognise this as a named emulator, so it needs review.
+- https://mamedev.org/ (×1): the model's name 'MAME' is already in the bank: MAME is a multi-system arcade and computer emulator named in the prompt's examples.
+- https://mgba.io/ (×1): the model's name 'mGBA' is already in the bank: mGBA is a Game Boy Advance emulator packaged in Debian.
+- https://mupen64plus.org/ (×1): the model's name 'Mupen64Plus' is already in the bank: Mupen64Plus is a Nintendo 64 emulator packaged in Debian and listed on Wikipedia.
+- https://screenshots.debian.net/screenshot/mednaffe/16376 (×1): not an answer: Mednaffe is a graphical frontend for Mednafen, so it is out.
+- https://screenshots.debian.net/screenshot/pcsxr/8172 (×1): the model's name 'PCSX-R' is **in the Inbox only: still rejected in play**: PCSX-R is a PlayStation emulator packaged in Debian and Ubuntu.
+- https://screenshots.debian.net/screenshot/wine/15484 (×1): not an answer: Wine is a Windows compatibility layer, not a hardware or console emulator.
+- https://screenshots.debian.net/screenshot/wine/23217 (×1): not an answer: Wine is a Windows compatibility layer, not a hardware or console emulator.
+- https://stella-emu.github.io (×1): the model's name 'Stella' is already in the bank: Stella is an Atari 2600 emulator packaged in Debian.
+- https://wiki.gnome.org/GnomeVideoArcade (×1): not an answer: GNOME Video Arcade is a frontend for MAME, so it is out.
+- https://www.cen64.com/ (×1): **to the Inbox** as CEN64 (heisenbug): CEN64 is a Nintendo 64 emulator with a Wikipedia article.
+- https://www.dosbox.com/ (×1): the model's name 'DOSBox' is already in the bank: DOSBox is a DOS emulator named in the prompt's examples.
+- https://www.libretro.com/ (×1): not an answer: Libretro is a frontend API and RetroArch project, not an emulator.
+- https://www.retrodev.com/blastem (×1): the model's name 'BlastEm' is already in the bank: BlastEm is a Sega Genesis emulator packaged in Debian and listed on Wikipedia.
+- https://www.winehq.org (×1): not an answer: Wine is a Windows compatibility layer, not a hardware or console emulator.
+- https://yabause.org/ (×1): the model's name 'Yabause' is already in the bank: Yabause is a Sega Saturn emulator with its own Wikipedia article.
+- https://yuzu-emu.org (×1): the model's name 'yuzu' is already in the bank: yuzu is a Nintendo Switch emulator with a Wikipedia article.
+- hypervisors (×1): not an answer: A generic category of virtualisation software, not an emulator.
+- improve this article (×1): not an answer: Wikipedia page text, not an emulator.
+- interface (×1): not an answer: A generic computing term, not an emulator.
+- java development (×1): not an answer: A general activity, not an emulator.
+- laserdisc video games (×1): not an answer: A category of games, not an emulator.
+- libraries (×1): not an answer: A generic term, not an emulator.
+- license terms (×1): not an answer: Not an emulator.
+- list of files (×1): not an answer: Not an emulator.
+- lmctfy (×1): not an answer: Let Me Contain That For You is a Linux container project, not an emulator.
+- locate (×1): not an answer: A Unix file-search command, not an emulator.
+- magyar (×1): not an answer: The Hungarian word for Hungarian, not an emulator.
+- mame-doc (×1): not an answer: A documentation package for MAME, not an emulator in its own right.
+- mess-desktop-entries (×1): not an answer: A desktop-entry package for MESS, not an emulator itself.
+- minesweeper (×1): not an answer: A puzzle game, not an emulator.
+- more citations (×1): not an answer: Wikipedia page text, not an emulator.
+- mud (×1): not an answer: A multi-user dungeon game genre, not an emulator.
+- namespaces (×1): not an answer: A Linux kernel isolation feature, not an emulator.
+- newspapers (×1): not an answer: Not an emulator.
+- ns-2 (×1): not an answer: Network Simulator 2 is a network simulator, not an emulator.
+- operating systems (×1): not an answer: A general category, not an emulator.
+- package manager (×1): not an answer: A generic category of software, not an emulator.
+- perl development (×1): not an answer: A general activity, not an emulator.
+- platform (×1): not an answer: A generic term, not an emulator.
+- plus4emu (×1): **to the Inbox** as plus4emu (race): Open-source Commodore Plus/4 emulator that is packaged in Debian.
+- polski (×1): not an answer: Polish word, not an emulator.
+- portable application (×1): not an answer: Generic software category, not an emulator.
+- productivity software (×1): not an answer: Generic software category, not an emulator.
+- programming (×1): not an answer: Activity, not an emulator.
+- puzzle (×1): not an answer: Game genre, not an emulator.
+- python3 development (×1): not an answer: Activity involving a language, not an emulator.
+- racing (×1): not an answer: Game genre, not an emulator.
+- reliable sources (×1): not an answer: Wikipedia policy phrase, not an emulator.
+- rkt (×1): not an answer: Rkt is a container runtime, not an emulator.
+- rogue (×1): not an answer: Roguelike game, not an emulator.
+- role (×1): not an answer: Generic word, not an emulator.
+- rpg (×1): not an answer: Game genre, not an emulator.
+- scope (×1): not an answer: Generic word, not an emulator.
+- seccomp (×1): not an answer: Linux syscall filtering facility, not an emulator.
+- shoot 'em up (×1): not an answer: Game genre, not an emulator.
+- sibling (×1): not an answer: Generic word, not an emulator.
+- sid (×1): not an answer: SID is a Commodore 64 sound chip, not an emulator.
+- simulation (×1): not an answer: Software category, not an emulator.
+- skip the navigation (×1): not an answer: Website page text, not an emulator.
+- skip the navigation Packages About Debian (×1): not an answer: Scraped page text, not an emulator.
+- slovensky (×1): not an answer: Slovak word, not an emulator.
+- source code (×1): not an answer: Generic term, not an emulator.
+- sport (×1): not an answer: Generic word, not an emulator.
+- strategy (×1): not an answer: Game genre, not an emulator.
+- suomi (×1): not an answer: Finnish word for Finland or the Finnish language, not an emulator.
+- svenska (×1): not an answer: Swedish word for Swedish, not an emulator.
+- sysjail (×1): not an answer: A system-call sandboxing tool, not a hardware or console emulator.
+- talk page (×1): not an answer: A Wikipedia page-type term, not an emulator.
+- tetris (×1): not an answer: A video game, not an emulator.
+- the default document language (×1): not an answer: Page text or a generic phrase, not an emulator.
+- toys (×1): not an answer: A generic word, not an emulator.
+- trixie (×1): not an answer: Debian's codename for release 13, not an emulator.
+- typing (×1): not an answer: A generic word, not an emulator.
+- uitoolkit (×1): not an answer: A generic term for GUI libraries, not an emulator.
+- upstream (×1): not an answer: A generic term for source projects, not an emulator.
+- use (×1): not an answer: A generic word, not an emulator.
+- vic20emu (×1): **to the Inbox** (judge unsure) as vic20emu (heisenbug): Plausibly a Commodore VIC-20 emulator, but I cannot confirm it is packaged or has a Wikipedia article.
+- video game console emulators (×1): not an answer: A category of emulators, not a named instance.
+- video games (×1): not an answer: A generic category, not an emulator.
+- virtualizer (×1): not an answer: A generic term for a virtualization tool, not a named emulator.
+- vkernel (×1): not an answer: DragonFly BSD's virtual kernel is a virtualization feature, not a hardware or console emulator.
+- word length (×1): not an answer: A computing concept, not an emulator.
+- works-with (×1): not an answer: Not an emulator; a generic phrase.
+- x11 (×1): not an answer: The X Window System, not an emulator.
+- x86 PC (×1): not an answer: A hardware platform, not a named emulator.
+- x86 architecture (×1): not an answer: A CPU architecture, not an emulator.
+- x86 platforms (×1): not an answer: A category of hardware platforms, not an emulator.
+- x86-64 platforms (×1): not an answer: A category of hardware platforms, not an emulator.
+- česky (×1): not an answer: Czech word meaning 'in Czech', not an emulator.

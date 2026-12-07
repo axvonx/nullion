@@ -1,0 +1,31 @@
+--- gemini call, 2s, exit 0, prompt 1735 chars, stdout 0 chars
+
+stderr: warning: run ended with no output and no recorded error
+
+!!! attempt 1 rejected: ValueError: no JSON found in the reply
+--- gemini call, 2s, exit 3, prompt 1864 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"f36eeb60-9cdc-42d6-91de-f8c6b4373a66-1-2008"}
+
+!!! attempt 2 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"f36eeb60-9cdc-42d6-91de-f8c6b4373a66-1-2008"}
+--- haiku call, 13s, exit 0, prompt 1664 chars, stdout 1580 chars
+ump and dump", "tier": null, "why": "A stock-fraud term, not a tech product or vaporware."},
+{"guess": "puzzle", "member": false, "unsure": false, "name": "puzzle", "tier": null, "why": "A generic word for a game type, not a named product."},
+{"guess": "real-time strategy", "member": false, "unsure": false, "name": "real-time strategy", "tier": null, "why": "A game genre, not a named instance."},
+{"guess": "reboot", "member": false, "unsure": false, "name": "reboot", "tier": null, "why": "A generic term for restarting a system, not a named product."},
+{"guess": "remake", "member": false, "unsure": false, "name": "remake", "tier": null, "why": "A generic term for a rebuilt game, not a named product."},
+{"guess": "road shows", "member": false, "unsure": false, "name": "road shows", "tier": null, "why": "Not a known named vaporware product."},
+{"guess": "series", "member": false, "unsure": false, "name": "series", "tier": null, "why": "A generic term for a group of related products, not a named instance."},
+{"guess": "software", "member": false, "unsure": false, "name": "software", "tier": null, "why": "A generic category, not a named product."},
+{"guess": "tactical shooter", "member": false, "unsure": false, "name": "tactical shooter", "tier": null, "why": "A game genre, not a named instance."},
+{"guess": "the novel of the same name", "member": false, "unsure": false, "name": "the novel of the same name", "tier": null, "why": "A joke or filler phrase, not a product name."}]
+```
+stderr: usage: 10304 in, 1182 out
+--- haiku call, 14s, exit 0, prompt 1939 chars, stdout 3840 chars
+uess": "greenlit", "member": false, "unsure": false, "name": "greenlit", "tier": null, "why": "Refers to Steam Greenlight approval, a process rather than a product."},{"guess": "hardware", "member": false, "unsure": false, "name": "hardware", "tier": null, "why": "A generic category, not a named product."},{"guess": "high fidelity", "member": false, "unsure": false, "name": "high fidelity", "tier": null, "why": "A quality descriptor, not a product."},{"guess": "initial development", "member": false, "unsure": false, "name": "initial development", "tier": null, "why": "A general process phase, not a product."},{"guess": "intellectual property", "member": false, "unsure": false, "name": "intellectual property", "tier": null, "why": "A legal concept, not a product."},{"guess": "list", "member": false, "unsure": false, "name": "list", "tier": null, "why": "A generic word, not a product."},{"guess": "modding", "member": false, "unsure": false, "name": "modding", "tier": null, "why": "An activity, not a product."},{"guess": "ninth-generation", "member": false, "unsure": false, "name": "ninth-generation", "tier": null, "why": "A console generation label, not a product."},{"guess": "office suite", "member": false, "unsure": false, "name": "office suite", "tier": null, "why": "A software category, not a specific product."},{"guess": "product development", "member": false, "unsure": false, "name": "product development", "tier": null, "why": "A general process concept, not a product."}]
+stderr: usage: 2442 in, 2060 out
+--- haiku call, 21s, exit 0, prompt 2082 chars, stdout 4166 chars
+r": null, "why": "A licensing or payment model, not a product."}, {"guess": "Permissive software license", "member": false, "unsure": false, "name": "Permissive software license", "tier": null, "why": "A license category, not a product."}, {"guess": "Potentially unwanted program", "member": false, "unsure": false, "name": "Potentially unwanted program", "tier": null, "why": "A malware category, not a product."}, {"guess": "S.T.A.L.K.E.R", "member": true, "unsure": false, "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl", "tier": "leak", "why": "The sequel was announced in 2010 and notoriously delayed until 2024."}, {"guess": "Second Battle of Fallujah", "member": false, "unsure": false, "name": "Second Battle of Fallujah", "tier": null, "why": "A military battle, not a product."}, {"guess": "Shaq Fu", "member": false, "unsure": false, "name": "Shaq Fu", "tier": null, "why": "Shipped on time in 1994 and flopped, so it is not vaporware."}, {"guess": "Software based on their license", "member": false, "unsure": false, "name": "Software based on their license", "tier": null, "why": "Vague phrase, not a product."}, {"guess": "Software license manager", "member": false, "unsure": false, "name": "Software license manager", "tier": null, "why": "A generic software category, not a specific product."}, {"guess": "Software protection dongle", "member": false, "unsure": false, "name": "Software protection dongle", "tier": null, "why": "A generic hardware category, not a specific product."}]
+stderr: usage: 10478 in, 3361 out

@@ -1,0 +1,81 @@
+# Missed-guess triage: compiler.md (2026-12-07)
+
+## compiler · Name a compiler
+
+- CodeWarrior (×1): already in the bank
+- PathScale (×1): already in the bank
+- 100+ Graph Algorithms and Techniques (×1): not an answer: A book or article title, not a compiler.
+- 8cc 8cc [ 7 ] (×1): not an answer: Page text with a citation marker; the underlying program 8cc is not named cleanly here.
+- A Beginner's Guide to Kubernetes (×1): not an answer: A guide title, not a compiler.
+- AI and Machine Learning in Automated Cross Browser Testing (×1): not an answer: A topic phrase, not a compiler.
+- Age of All Programming Languages (×1): not an answer: A phrase about language history, not a compiler.
+- Auto-Parallelizer (×1): not an answer: A generic compiler feature or concept, not a named program.
+- BASIC-PLUS (×1): **to the Inbox** (judge unsure) as BASIC-PLUS (race): A DEC BASIC dialect that had a compiler (BASIC-PLUS-2), but I cannot confirm this name refers to a compiler.
+- Backed by companies but failed to get users (×1): not an answer: A descriptive phrase, not a compiler.
+- Blockchain Nodes Demystified (×1): not an answer: A title, not a compiler.
+- C Program to find Length of a String using Pointer (×1): not an answer: A tutorial title, not a compiler.
+- C Program to read last N characters from file (×1): not an answer: A tutorial title, not a compiler.
+- C program to find Twin Prime Numbers (×1): not an answer: A tutorial title, not a compiler.
+- COBOL-85 (×1): not an answer: A language standard, not a compiler program.
+- Campus Ambassador (×1): not an answer: Not a compiler.
+- Comparing Different Programming Languages (×1): not an answer: A topic phrase, not a compiler.
+- Compiler (×1): not an answer: The generic term itself, not a named program.
+- Credit Card Checker in C (×1): not an answer: A project title, not a compiler.
+- Discussions (×1): not an answer: Not a compiler.
+- Experimental projects by a small group of developers (×1): not an answer: A descriptive phrase, not a compiler.
+- Exploring <string.h> Library in C [22 member functions] (×1): not an answer: An article title about a C header, not a compiler.
+- Fibonacci sequence in C (×1): not an answer: A programming exercise, not a compiler.
+- Find Perimeter and Area of rectangle in C Programming (×1): not an answer: A tutorial title, not a compiler.
+- GW-BASIC (×1): not an answer: Microsoft's BASIC is an interpreter, not a compiler.
+- How Do No-Code AI Tools Build Scalable Web Applications? (×1): not an answer: A question title, not a compiler.
+- How to earn by filing Patents? (×1): not an answer: A question title, not a compiler.
+- How to earn money online as a Programmer? (×1): not an answer: A question about earning money, not a compiler.
+- How to get Developer Job in Japan? (×1): not an answer: A career question, not a compiler.
+- Hоw Dо Yоu Justify the Vаlue оf Sоftwаre Testing tо Clients? (×1): not an answer: Page text headline, not a compiler.
+- INTEGRITY (×1): not an answer: Green Hills INTEGRITY is a real-time operating system, not a compiler.
+- Introduction to C Programming (×1): not an answer: A tutorial title, not a compiler.
+- Join our Internship 🎓 (×1): not an answer: Page text, not a compiler.
+- LabWindows (×1): not an answer: LabWindows/CVI is an IDE for ANSI C development, not primarily a compiler.
+- Light as a Feather (×1): not an answer: A party game, not a compiler.
+- LinkedIn (×1): not an answer: A social network, not a compiler.
+- List of 100+ Dynamic Programming Problems (×1): not an answer: A list title, not a compiler.
+- List of 50+ Array Problems (×1): not an answer: A list title, not a compiler.
+- List of 50+ Binary Tree Problems (×1): not an answer: A list title, not a compiler.
+- List of 50+ Linked List Problems (×1): not an answer: A list title, not a compiler.
+- Most Dangerous Line of Code 💀 (×1): not an answer: A page heading, not a compiler.
+- OpenGenus Tech Review Team (×1): not an answer: A team name, not a compiler.
+- Operating systems plays to significant role in execution (×1): not an answer: A sentence about operating systems, not a compiler.
+- Position of India at ICPC World Finals (×1): not an answer: A contest result, not a compiler.
+- Practice Interview Questions (×1): not an answer: Page text, not a compiler.
+- Richest Programmers in the World (×1): not an answer: A list title, not a compiler.
+- Scholarship (×1): not an answer: Page text, not a compiler.
+- See all 1279 posts → (×1): not an answer: Page navigation text, not a compiler.
+- Selection sort in C (×1): not an answer: An algorithm tutorial, not a compiler.
+- Software Engineering (×1): not an answer: A discipline, not a compiler.
+- Subscribe (×1): not an answer: Page text, not a compiler.
+- TI-99/4A (×1): not an answer: A home computer, not a compiler.
+- The Integration of Security to DevOps (×1): not an answer: Article title, not a compiler.
+- Top Competitive Programmers (×1): not an answer: Page heading, not a compiler.
+- Top patent holders in India (×1): not an answer: Page text, not a compiler.
+- Track your progress (×1): not an answer: Interface text, not a compiler.
+- Trie in C Programming Language (×1): not an answer: A data structure tutorial, not a compiler.
+- University research projects (×1): not an answer: Generic phrase, not a compiler.
+- Unleashing the Power of .td Files (×1): not an answer: Article title; .td files are TableGen inputs, not a compiler.
+- Unsolved Problems in Algorithms (×1): not an answer: Article title, not a compiler.
+- Using time.h Header File in C in depth (×1): not an answer: Tutorial title about a header file, not a compiler.
+- Write at Opengenus IQ (×1): not an answer: Page text, not a compiler.
+- Write through and write back (×1): not an answer: Cache policy terms, not a compiler.
+- a particular Hardware system (×1): not an answer: Generic placeholder, not a named compiler.
+- a particular Operating System (×1): not an answer: Generic placeholder, not a named compiler.
+- adding citations to reliable sources (×1): not an answer: Wiki maintenance text, not a compiler.
+- adding missing items (×1): not an answer: Wiki maintenance text, not a compiler.
+- better source needed (×1): not an answer: Wiki maintenance text, not a compiler.
+- ciforth [ 83 ] [ 84 ] [ 85 ] (×1): **to the Inbox** as ciforth (heisenbug): Real Forth system by Albert Nijhof that compiles Forth source; the bracketed citation markers are page debris.
+- citation needed (×1): not an answer: Wiki maintenance text, not a compiler.
+- cproc [ 9 ] [ 10 ] (×1): the model's name 'cproc' is already in the bank: Real small C11 compiler by Michael Forney; the bracketed citation markers are page debris.
+- free/libre and open source (×1): not an answer: Licensing description, not a named compiler.
+- improve this article (×1): not an answer: Wiki maintenance text, not a compiler.
+- more citations (×1): not an answer: Wiki maintenance text, not a compiler.
+- setjmp.h and Non-Local Jumps in C [setjmp (×1): not an answer: C library topic, not a compiler.
+- team@opengenus.org (×1): not an answer: Email address, not a compiler.
+- unreliable source? (×1): not an answer: Wiki maintenance text, not a compiler.

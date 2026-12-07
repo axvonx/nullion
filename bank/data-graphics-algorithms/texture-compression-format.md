@@ -3,7 +3,7 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 > Any named block or transcodable texture compression format used by GPUs or game engines.
 
 ## Off-by-one
-- DXT1 | BC1 | S3TC DXT1 | DXT (auto)
+- DXT1 | BC1 | S3TC DXT1 | DXT | BC1 with no alpha | 18.1. BC1 with no alpha | BC1 with alpha | 18.2. BC1 with alpha | Block Compression (BC/S3TC) | Texture Block Compression in Direct3D 11 (auto)
 - DXT5 | DXT5nm (auto)
 
 ## Works on my machine
@@ -12,14 +12,15 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - BC3 (auto)
 - BC7 | BPTC (auto)
 - ETC1 | Ericsson Texture Compression | ETC (auto)
-- ASTC | Adaptive scalable texture compression | ASTC HDR (auto)
+- ASTC | Adaptive scalable texture compression | ASTC HDR | ASTC 5x5 SFLOAT | VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK | ASTC 5x5 SRGB | VK_FORMAT_ASTC_5x5_SRGB_BLOCK | ASTC 5x5 UNORM | VK_FORMAT_ASTC_5x5_UNORM_BLOCK | ASTC 5x5x4 SFLOAT | VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT | ASTC 5x5x4 SRGB | VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT | ASTC 5x5x4 UNORM | VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT | ASTC 5x5x5 SFLOAT | VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT | ASTC 5x5x5 SRGB | VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT | ASTC 5x5x5 UNORM | VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT | ASTC 6x5 SFLOAT | VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK | ASTC 6x5 SRGB | VK_FORMAT_ASTC_6x5_SRGB_BLOCK | ASTC 6x5 UNORM | VK_FORMAT_ASTC_6x5_UNORM_BLOCK | ASTC 6x5x5 SFLOAT | VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT | ASTC 6x5x5 SRGB | VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT | ASTC 6x5x5 UNORM | VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT | ASTC 6x6 SFLOAT | VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK | ASTC 6x6 SRGB | VK_FORMAT_ASTC_6x6_SRGB_BLOCK | ASTC 6x6 UNORM | VK_FORMAT_ASTC_6x6_UNORM_BLOCK | ASTC 6x6x5 SFLOAT | VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT | ASTC 6x6x5 SRGB | VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT | ASTC 6x6x5 UNORM | VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT | ASTC 6x6x6 SFLOAT | VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT | ASTC 6x6x6 SRGB | VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT | ASTC 6x6x6 UNORM | VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT | ASTC 8x5 SFLOAT | VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK (auto)
 - S3TC | S3 Texture Compression (auto)
 
 ## Memory leak
-- PVRTC | PowerVR Texture Compression (auto)
+- PVRTC | PowerVR Texture Compression | PVRTC2 (auto)
 
 ## Race condition
 - Basis Universal | BasisU (auto)
+- DXT5 YCoCg (auto)
 
 ## Heisenbug
 - S2TC (auto)
@@ -29,12 +30,12 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 - RGBM (auto)
 - ETC1S (auto)
 - Neural Texture Compression | NTC (auto)
-- ETC2 (auto)
+- ETC2 | RGB ETC2 | 22.1. Format RGB ETC2 | sRGB RGB ETC2 | 22.2. Format RGB ETC2 with sRGB encoding | RGBA ETC2 | 22.3. Format RGBA ETC2 | sRGB RGBA ETC2 | 22.4. Format RGBA ETC2 with sRGB encoding | RGB ETC2 with punchthrough alpha | 22.9. Format RGB ETC2 with punchthrough alpha | ETC2 RGBA8 | RGBA Compressed ETC2 (auto)
 - ATC | ATITC | Adreno Texture Compression | ATI Texture Compression (auto)
 - DXT3 | BC2 (auto)
-- EAC | EAC RG11 (auto)
-- BC4 | ATI1N | LATC1 (auto)
-- BC5 | ATI2N (auto)
+- EAC | EAC RG11 | Unsigned R11 EAC | 22.5. Format Unsigned R11 EAC | Unsigned RG11 EAC | 22.6. Format Unsigned RG11 EAC | Signed R11 EAC | 22.7. Format Signed R11 EAC | Signed RG11 EAC | 22.8. Format Signed RG11 EAC | EAC R11 | R Compressed EAC 4 bit (auto)
+- BC4 | ATI1N | LATC1 | BC4 unsigned | 19.1. BC4 unsigned | BC4 signed | 19.2. BC4 signed (auto)
+- BC5 | ATI2N | BC5 unsigned | 19.3. BC5 unsigned | BC5 signed | 19.4. BC5 signed (auto)
 - BC6H | BPTC float (auto)
 - QTC (auto)
 - UASTC (auto)
@@ -55,6 +56,10 @@ id: texture-compression-format · domain: data-graphics-algorithms · status: ap
 
 ## Inbox
 - Block linear (suggested: heisenbug)
-- DXT5 YCoCg (suggested: race)
-- PVRTC2 (suggested: race)
 - VQ texture (suggested: race)
+- ETC2 RGB8A1 (punch-through alpha) | RGB + 1-bit Alpha Compressed ETC2 4 bits (suggested: race)
+- Crunch (DXT1) | RGB Crunched DXT1 (suggested: race)
+- Crunch (ETC1) | RGB Crunched ETC (suggested: race)
+- Crunch (DXT5) | RGBA Crunched DXT5 (suggested: race)
+- Crunch (ETC2A) | RGBA Crunched ETC2 (suggested: heisenbug)
+- UASTC PAT (suggested: heisenbug)

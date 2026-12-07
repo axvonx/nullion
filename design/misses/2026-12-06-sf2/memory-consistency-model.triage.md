@@ -1,0 +1,154 @@
+# Missed-guess triage: memory-consistency-model.md (2026-12-06)
+
+## memory-consistency-model · Name a memory consistency model
+
+- A = flag1 = flag2 = 0 (×1): not an answer: This is a litmus-test outcome, not a named memory consistency model.
+- A Proposal for a UPC Memory Consistency Model (×1): **to the Inbox** as UPC memory consistency model (race): This is the title of a paper proposing the named UPC memory consistency model for Unified Parallel C.
+- A5B (×1): not an answer: This is not a memory consistency model.
+- After a period of time t (×1): not an answer: This is a phrase describing a timing condition, not a named model.
+- Algorithms (×1): not an answer: This is a general computing topic, not a named memory consistency model.
+- All-pairs shortest path (×1): not an answer: This is a graph problem, not a memory consistency model.
+- Analysis of parallel algorithms (×1): not an answer: This is a field of study, not a memory consistency model.
+- Application checkpointing (×1): not an answer: This is a fault-tolerance technique, not a memory consistency model.
+- Architecture (×1): not an answer: This is too generic to be a named memory consistency model.
+- Array processing (×1): not an answer: This is a data-processing style, not a memory consistency model.
+- Associative processing (×1): not an answer: This is a parallel-processing style, not a memory consistency model.
+- Atomic operations (×1): not an answer: These are primitives, not a named memory consistency model.
+- Atomicity (×1): not an answer: This is a property, not a named memory consistency model.
+- Automatic parallelization (×1): not an answer: This is a compiler technique, not a memory consistency model.
+- Breadth-first search (×1): not an answer: This is a graph traversal algorithm, not a memory consistency model.
+- C++11 (×1): the model's name 'C++11 memory model' is already in the bank: The C++11 memory model is a named model defining orderings for atomic operations across threads.
+- CPU (×1): not an answer: This is a hardware component, not a memory consistency model.
+- Cache invalidation (×1): not an answer: This is a cache mechanism, not a named memory consistency model.
+- Category (×1): not an answer: This is too generic to be a named memory consistency model.
+- Causal+ consistency [ 21 ] [ 22 ] (×1): **to the Inbox** as Causal+ consistency (race): Causal+ consistency is a named model from the distributed-systems literature (Lloyd et al.) that specifies allowed orderings of replica updates.
+- Clustered multi-thread (×1): not an answer: This is a processing description, not a named memory consistency model.
+- Command-line (×1): not an answer: This is an interface type, not a memory consistency model.
+- Computer cluster (×1): not an answer: This is a hardware system, not a memory consistency model.
+- Computer cluster Beowulf cluster (×1): not an answer: This is a hardware system, not a memory consistency model.
+- Computer network (×1): not an answer: This is a communications system, not a memory consistency model.
+- Concurrency (×1): not an answer: A broad area of computing, not a named memory consistency model.
+- Consistency (×1): not an answer: A generic term, not a specific named model.
+- Consistency model (×1): not an answer: This is the generic category, not a named model.
+- Control-plane API (×1): not an answer: A networking/infrastructure concept, not a memory model.
+- Cooperative (×1): not an answer: Not a named memory consistency model; it is a scheduling or multitasking term.
+- Coordination (×1): not an answer: A generic distributed-systems term, not a named model.
+- Cross-Client Monotonicity [ 23 ] (×1): not an answer: Unsure whether this is an established named model; the citation marker suggests copied text.
+- Dashboard (×1): not an answer: A UI or monitoring panel, not a memory model.
+- Dataflow architecture (×1): not an answer: A processor design style, not a memory consistency model.
+- Dataflow programming (×1): not an answer: A programming paradigm, not a memory consistency model.
+- Deadlock (×1): not an answer: A concurrency failure condition, not a consistency model.
+- Delta consistency (×1): **to the Inbox** as Delta consistency (race): Named timed model (Δ-consistency) from distributed systems literature that bounds replica staleness.
+- Deployment (×1): not an answer: A software release process, not a memory model.
+- Deterministic algorithm (×1): not an answer: A general algorithm class, not a memory consistency model.
+- Developer (×1): not an answer: A person or role, not a memory model.
+- Distributed computing (×1): not an answer: A broad field, not a named consistency model.
+- Distributed shared memory (×1): not an answer: An abstraction for shared memory across nodes, not a named ordering model.
+- Elements (×1): not an answer: Not a memory consistency model.
+- Embarrassingly parallel (×1): not an answer: A workload category, not a memory consistency model.
+- Eventual consistency (×1): **to the Inbox** as Eventual consistency (npe): Well-known replica consistency model guaranteeing convergence absent new writes.
+- Explicit parallelism (×1): not an answer: A programming style, not a memory consistency model.
+- Flynn's taxonomy (×1): not an answer: A classification of computer architectures, not a memory consistency model.
+- Flynn's taxonomy SISD (×1): not an answer: A Flynn's taxonomy category, not a memory consistency model.
+- Fork consistency (×1): **to the Inbox** as Fork consistency (race): Named consistency model for untrusted storage (Mazières and Shasha) that detects forked views.
+- Formal definitions (×1): not an answer: Not a named memory consistency model.
+- Formalization and Verification of Shared Memory (×1): not an answer: This is a research topic or paper title, not a named memory consistency model.
+- GCC (×1): not an answer: GCC is a compiler suite, not a memory consistency model.
+- Geo-distributed demand (×1): not an answer: This is a generic phrase about workload distribution, not a named model.
+- GigaPaxos (×1): not an answer: GigaPaxos is a consensus and replication system, not a memory consistency model.
+- Hardware (×1): not an answer: This is a generic word, not a named memory consistency model.
+- Hardware acceleration (×1): not an answer: This is a general computing technique, not a named memory consistency model.
+- High-level languages (×1): not an answer: This is a category of programming languages, not a named memory consistency model.
+- High-performance computing (×1): not an answer: This is a field of computing, not a named memory consistency model.
+- How the models relate (×1): not an answer: This is a phrase about comparing models, not a named model.
+- IA (×1): not an answer: IA is too vague an abbreviation and does not name a memory consistency model.
+- Implicit parallelism (×1): not an answer: This is a general concept about automatic parallelization, not a named memory consistency model.
+- Indivisibility (×1): not an answer: This describes atomicity as a property, not a named memory consistency model.
+- Instruction (×1): not an answer: This is a generic term, not a named memory consistency model.
+- Instruction window (×1): not an answer: This is a processor pipeline structure, not a memory consistency model.
+- Intel C++ Compiler (×1): not an answer: This is a compiler product, not a memory consistency model.
+- JEPSEN (×1): not an answer: Jepsen is a distributed-systems testing tool, not a consistency model.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a memory consistency model.
+- Karp–Flatt metric (×1): not an answer: This is a parallel performance metric, not a memory consistency model.
+- Learn how and when to remove this message (×1): not an answer: This is a Wikipedia maintenance banner, not a memory consistency model.
+- MIPS (×1): not an answer: MIPS is an instruction set architecture, not a named memory consistency model, and the answer is unclear.
+- Manycore processor (×1): not an answer: This is a processor category, not a named memory consistency model.
+- MapReduce (×1): not an answer: MapReduce is a programming model for data processing, not a memory consistency model.
+- Massively parallel (×1): not an answer: This is a generic description, not a named memory consistency model.
+- Massively parallel computer (×1): not an answer: This is a class of hardware, not a named memory consistency model.
+- Material for MkDocs (×1): not an answer: This is a documentation theme for MkDocs, not a memory consistency model.
+- Matrix multiplication (×1): not an answer: An arithmetic operation, not a memory consistency model.
+- Memory Consistency Models (×1): not an answer: This is the general category, not a single named model.
+- Memory Ordering in Modern Microprocessors (×1): not an answer: A paper title (Adve and Gharachorloo), not a named model.
+- Memory coherence (×1): not an answer: A general concept, not a specifically named model.
+- Memory ordering (×1): not an answer: A general concept, not a specifically named model.
+- Memory semantics (×1): not an answer: A general term, not a specifically named model.
+- Microsoft Visual C++ (×1): not an answer: A compiler and IDE, not a memory model.
+- Minimum spanning trees (×1): not an answer: A graph-theory concept unrelated to memory models.
+- Models Implicit parallelism (×1): not an answer: Garbled; implicit parallelism is a programming concept, not a consistency model.
+- Multiprocessing (×1): not an answer: A system-level concept, not a memory consistency model.
+- Multiprocessor (×1): not an answer: A hardware architecture, not a memory consistency model.
+- Multiprocessor symmetric (×1): not an answer: Garbled; refers to symmetric multiprocessing, an architecture, not a consistency model.
+- Multithreading (×1): not an answer: An execution technique, not a memory consistency model.
+- Next Service Properties (×1): not an answer: Not a recognised memory consistency model.
+- Non-blocking algorithm (×1): not an answer: A concurrency design category, not a memory consistency model.
+- Non-uniform memory access (×1): not an answer: A memory architecture (NUMA), not a consistency model.
+- One-copy serializability (×1): **to the Inbox** as One-copy serializability (race): A named correctness criterion for replicated data (Bernstein and Goodman) that constrains the orderings of operations across replicas.
+- OpenHMPP (×1): not an answer: A hybrid parallel programming directive model, not a memory consistency model.
+- Overview (×1): not an answer: Not a named model; a generic heading.
+- Parallel Extensions (×1): not an answer: A Microsoft .NET parallel programming library, not a memory model.
+- Parallel algorithm (×1): not an answer: A general algorithm category, not a memory consistency model.
+- Parallel computing (×1): not an answer: A broad field, not a memory consistency model.
+- Parallel slowdown (×1): not an answer: A performance phenomenon, not a memory consistency model.
+- Performance (×1): not an answer: A generic term, not a memory consistency model.
+- Pipeline (×1): not an answer: A processor design technique, not a memory consistency model.
+- Pipelined processing (×1): not an answer: A processor pipelining technique, not a named memory consistency model.
+- Pipelined processor (×1): not an answer: A processor design, not a named memory consistency model.
+- Preemptive (×1): not an answer: A scheduling adjective, not a named memory consistency model.
+- Previous Overview (×1): not an answer: Not a recognised term in memory consistency.
+- Problems (×1): not an answer: Too generic to name any memory consistency model.
+- Programming (×1): not an answer: A general activity, not a named memory consistency model.
+- RISC-V (×1): not an answer: An instruction set architecture; its memory model is RVWMO, but RISC-V itself is not a consistency model.
+- Read to read and read to write program orders (×1): not an answer: A descriptive phrase about relaxed orderings, not a named model.
+- SIMD Array processing (×1): not an answer: A parallel processing style, not a memory consistency model.
+- SMP (×1): not an answer: Symmetric multiprocessing is an architecture class, not a consistency model.
+- Scalability (×1): not an answer: A general system property, not a named memory consistency model.
+- Sequence (×1): not an answer: Incomplete; the model is 'sequential consistency', but 'Sequence' alone is not a named model.
+- Serializability (×1): not an answer: A database transaction isolation property, not a memory consistency model.
+- Service Properties (×1): not an answer: Not a named memory consistency model.
+- Service name inference (×1): not an answer: Not a named memory consistency model.
+- Session guarantees (×1): **to the Inbox** as Session guarantees (race): Terry et al.'s named client-centric guarantees (read-your-writes, monotonic reads, etc.) constrain read and write ordering across replicas within a session.
+- Shared Memory Consistency Models (×1): not an answer: A generic phrase naming the whole field, not one specific model.
+- Simultaneous (×1): not an answer: Not a named memory consistency model.
+- Simultaneous and heterogenous (×1): not an answer: Not a named memory consistency model.
+- Single-source shortest path (×1): not an answer: A graph algorithm problem, not a memory consistency model.
+- Slowdown (×1): not an answer: Not a named memory consistency model.
+- Software lockout (×1): not an answer: A concurrency problem, not a named memory consistency model.
+- Speculative (×1): not an answer: Describes speculative execution, not a named memory consistency model.
+- Stanford DASH multiprocessor system (×1): not an answer: A hardware system that used release consistency, not a consistency model itself.
+- Starvation (×1): not an answer: A scheduling failure mode, not a memory consistency model.
+- Stream processing (×1): not an answer: A data-processing paradigm, not a memory consistency model.
+- Strong consistency (×1): **to the Inbox** as Strong consistency (npe): A named consistency model in distributed systems that constrains read and write ordering across replicas.
+- Superscalar processor (×1): not an answer: A processor microarchitecture, not a consistency model.
+- Synchronization (×1): not an answer: A general concept, not a named memory consistency model.
+- Temporal (×1): not an answer: Not a named memory consistency model on its own.
+- The client A writes row X to node M (×1): not an answer: An example scenario, not a named model.
+- Vector processor (×1): not an answer: A processor architecture, not a consistency model.
+- Vector-field consistency (×1): **to the Inbox** as Vector-field consistency (heisenbug): A named per-object replication consistency model from the distributed-systems literature (Veiga and Ferreira).
+- WMO (×1): **to the Inbox** as Weak Memory Ordering (WMO) (race): A named weak memory model, as in the RISC-V RVWMO family and hardware literature.
+- Weak consistency (×1): **to the Inbox** as Weak consistency (npe): A named consistency model in distributed systems that permits relaxed ordering of reads and writes.
+- Write to read program order (×1): not an answer: An ordering constraint, not a named model.
+- Write to write program order (×1): not an answer: An ordering constraint, not a named model.
+- clarify the article (×1): not an answer: A request to the game, not an answer.
+- computer science (×1): not an answer: A field of study, not a memory consistency model.
+- confusing or unclear (×1): not an answer: A complaint about the question, not an answer.
+- critical section (×1): not an answer: A synchronization concept, not a consistency model.
+- cs.DC/0208027 (×1): not an answer: An arXiv identifier, not a model.
+- distributed shared (×1): not an answer: Incomplete; distributed shared memory is a system, not a consistency model.
+- distributed systems (×1): not an answer: A broad field, not a memory consistency model.
+- eventual consistency (×1): already added to the Inbox earlier in this run: A well-known distributed-systems consistency model guaranteeing convergence without ordering guarantees.
+- memory semantics (×1): not an answer: A general phrase, not a named model.
+- memory-mapped I/O (×1): not an answer: An I/O technique, not a consistency model.
+- optimistic replication (×1): not an answer: A replication strategy family, not a named consistency model.
+- order of operations (×1): not an answer: A general concept, not a named model.
+- special → special (×1): not an answer: Not a named model; it reads as a note about special operations.

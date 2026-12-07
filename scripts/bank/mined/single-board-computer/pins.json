@@ -1,0 +1,78 @@
+{
+ "bitflip": {
+  "name": "COSMAC VIP",
+  "why": "first: Joseph Weisbecker created the CHIP-8 interpreted language for the RCA COSMAC VIP in 1977, and CHIP-8 is still a standard first project for people writing emulators."
+ },
+ "womm": [],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "MK14",
+    "why": "first: The MK14, sold by Clive Sinclair's Science of Cambridge, was Sinclair's first computer and came before the ZX80."
+   },
+   {
+    "name": "TK-80",
+    "why": "other: NEC's TK-80 kit of 1976 sold far beyond its engineering audience and is credited with starting Japan's personal-computer boom, which led to NEC's PC-8001."
+   }
+  ],
+  "womm": [
+   {
+    "name": "Altair 8800",
+    "kind": "insider",
+    "why": "Typing it signals history knowledge, but it is famous enough that many players would give it sincerely, so it fails the sincere-answer test."
+   },
+   {
+    "name": "Apple I",
+    "kind": "insider",
+    "why": "Typing it signals Woz-lineage knowledge, but it is too widely known to signal anything beyond the obvious answer."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": false,
+   "member_why": "Patinho Feio (1972, Escola Politécnica, University of São Paulo) was a rack-mounted minicomputer built from many circuit boards, not a computer on one board, so it is not a single-board computer.",
+   "verdict": "fail",
+   "kind": "first",
+   "famous_for": "Patinho Feio ('Ugly Duckling'), finished in 1972 at the University of São Paulo, was the first computer designed and built in Brazil.",
+   "why": "It is rare and has a real 'first' story, but it is a multi-board minicomputer. A non-member fails however good its story."
+  },
+  "contenders": [
+   {
+    "name": "COSMAC VIP",
+    "member": true,
+    "member_why": "RCA's 1977 single-board hobbyist computer, built on the CDP1802 processor.",
+    "kind": "first",
+    "famous_for": "Joseph Weisbecker created the CHIP-8 interpreted language for the RCA COSMAC VIP in 1977, and CHIP-8 is still a standard first project for people writing emulators.",
+    "why": "Players type Raspberry Pi or Arduino, not a 1977 RCA board. Emulator fans will recognise the CHIP-8 link once it is revealed."
+   },
+   {
+    "name": "MK14",
+    "member": true,
+    "member_why": "A 1978 single-board computer kit from Science of Cambridge, built on the National Semiconductor SC/MP processor.",
+    "kind": "first",
+    "famous_for": "The MK14, sold by Clive Sinclair's Science of Cambridge, was Sinclair's first computer and came before the ZX80.",
+    "why": "The Sinclair line is famous, but this cheap kit trainer is almost never named. Its link to the ZX80 makes it satisfying to reveal."
+   },
+   {
+    "name": "TK-80",
+    "member": true,
+    "member_why": "NEC's 1976 single-board training kit for its µPD8080A processor.",
+    "kind": "other",
+    "famous_for": "NEC's TK-80 kit of 1976 sold far beyond its engineering audience and is credited with starting Japan's personal-computer boom, which led to NEC's PC-8001.",
+    "why": "Outside Japan it is almost unknown and nobody types it. Its role in starting a national PC industry gives it a story."
+   }
+  ],
+  "recommended": "COSMAC VIP",
+  "tricky": false
+ },
+ "womm_dropped": [
+  {
+   "name": "KIM-1",
+   "kind": "insider",
+   "why": "Players who know the 6502 lineage type it to show they know the cheap MOS trainer that launched the hobby era, not a textbook answer.",
+   "sceptic": "Strongest case it is just normal: it is a well-documented 1976 MOS/Commodore board that retro-computing hobbyists would type sincerely as a known single-board computer, and it has no in-joke or shibboleth reputation of its own, only the specialist fact that it launched hobby 6502 computing, so it fails test 3; the pick does not hold."
+  }
+ ],
+ "womm_none": "the sceptic dropped every proposed pick (below)"
+}

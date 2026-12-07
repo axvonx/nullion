@@ -1,0 +1,338 @@
+# Missed-guess triage: stream-processing-system.md (2026-12-06)
+
+## stream-processing-system · Name a stream processing system
+
+- + Submit a List (×1): not an answer: A UI button label, not a stream processing system.
+- Abductive logic (×1): not an answer: A reasoning formalism, not a stream processing system.
+- About (×1): not an answer: A generic word, not a stream processing system.
+- Actions (×1): not an answer: A generic word, not a stream processing system.
+- Activity (×1): not an answer: A generic word, not a stream processing system.
+- Aeron (×1): not an answer: A messaging transport, not a stream processing system.
+- Akka (×1): the model's name 'Akka Streams' is already in the bank: Akka's reactive stream processing library, though Akka itself is better known as an actor toolkit.
+- Algebraic modeling (×1): not an answer: A mathematical modelling concept, not a stream processing system.
+- All Features (×1): not an answer: A UI label, not a stream processing system.
+- All-pairs shortest path (×1): not an answer: A graph algorithm, not a stream processing system.
+- Amazon Kinesis Streams (×1): **to the Inbox** as Amazon Kinesis Data Streams (npe): AWS's managed service for continuous ingestion and processing of data streams, under its former name Kinesis Streams.
+- Amazon Web Services (×1): not an answer: A cloud provider, not a stream processing system.
+- Amdahl's law (×1): not an answer: A parallel speedup law, not a stream processing system.
+- Amiga blitter (×1): not an answer: A graphics coprocessor, not a stream processing system.
+- Anonymous function (×1): not an answer: A programming language construct, not a stream processing system.
+- Answer set (×1): not an answer: A logic programming concept, not a stream processing system.
+- Apache Edgent (×1): **to the Inbox** as Apache Edgent (heisenbug): An Apache project for streaming analytics at the edge, formerly named Quarks.
+- Apache Flume (×1): **to the Inbox** as Apache Flume (race): An Apache system for collecting and moving streaming log and event data, though it is more an ingestion tool than a processing framework.
+- Apache Kafka (×1): **to the Inbox** as Apache Kafka (off-by-one): A widely used distributed event streaming platform.
+- Apache Kafka Streams (×1): the model's name 'Kafka Streams' is already in the bank: Kafka's client library for continuous stream processing of Kafka topics.
+- Apache NiFi (×1): **to the Inbox** as Apache NiFi (leak): An Apache dataflow system for routing and processing data streams.
+- Apache Pekko (×1): **to the Inbox** as Apache Pekko (heisenbug): The Apache fork of Akka, which includes the Pekko Streams stream processing library.
+- Apache Pulsar (×1): **to the Inbox** as Apache Pulsar (race): A distributed messaging and streaming platform with Pulsar Functions for stream processing.
+- Apache RocketMQ (×1): **to the Inbox** as Apache RocketMQ (heisenbug): A distributed messaging system with a RocketMQ Streams module for stream processing, though it is primarily a message broker.
+- Apache SAMOA (×1): **to the Inbox** as Apache SAMOA (heisenbug): An Apache framework for distributed streaming machine learning on unbounded data streams.
+- Apache Samoa (×1): already added to the Inbox earlier in this run: Apache SAMOA is a distributed streaming machine learning framework that runs on top of stream processing engines.
+- Apache Spark Streaming (×1): **to the Inbox** as Apache Spark Streaming (npe): Spark Streaming is Apache Spark's stream processing extension, widely used for micro-batch processing of data streams.
+- Apache StormCrawler (×1): not an answer: It is a web crawling framework built on Apache Storm, not a stream processing system itself.
+- Apache StreamPipes (×1): **to the Inbox** as Apache StreamPipes (race): Apache StreamPipes is an Apache project for self-service IoT data stream processing and analytics.
+- Applications and Tools (×1): not an answer: This is a generic phrase, not a named system.
+- ArkFlow (×1): **to the Inbox** as ArkFlow (heisenbug): ArkFlow is an open-source, Rust-based high-performance stream processing engine.
+- Array processing (×1): not an answer: This is a general computing concept, not a named system.
+- Associative processing (×1): not an answer: This is a general computing concept, not a named system.
+- Ateji PX (×1): not an answer: Ateji PX is a parallel programming extension for Java, not a stream processing system.
+- AthenaX (×1): **to the Inbox** as AthenaX (race): AthenaX is Uber's SQL-based streaming analytics platform built on Apache Flink.
+- AutoMQ (×1): not an answer: AutoMQ is a Kafka-compatible streaming message storage system rather than a stream processing framework.
+- Benchmark (×1): not an answer: This is a generic term, not a named system.
+- Benchmarks (×1): not an answer: This is a generic term, not a named system.
+- Benthos (×1): **to the Inbox** as Benthos (leak): Benthos is an open-source stream processor for data pipelines, later known as Bento and Redpanda Connect.
+- Beowulf cluster (×1): not an answer: A Beowulf cluster is a parallel computing architecture, not a stream processing system.
+- Blog (×1): not an answer: This is not a computing system.
+- Branches (×1): not an answer: This is a generic term, not a named system.
+- Breadth-first search (×1): not an answer: This is a graph algorithm, not a stream processing system.
+- Brooklin (×1): **to the Inbox** as Brooklin (race): Brooklin is LinkedIn's open-source distributed service for streaming data between systems in near real time.
+- Bruin (×1): not an answer: Bruin is a data pipeline and transformation tool, not a stream processing system.
+- Build with Copilot (×1): not an answer: This is a generic phrase, not a named system.
+- Business insights (×1): not an answer: This is a generic phrase, not a named system.
+- By Industry Healthcare (×1): not an answer: This is a web navigation label, not a named system.
+- CAL Actor Language (×1): not an answer: CAL is a dataflow programming language, not a stream processing system.
+- CONTRIBUTING.md (×1): not an answer: This is a documentation filename, not a computing system.
+- Cache coherence (×1): not an answer: A hardware/memory consistency concept, not a stream processing system.
+- Cache invalidation (×1): not an answer: A caching technique, not a stream processing system.
+- Cache stampede (×1): not an answer: A caching failure mode, not a stream processing system.
+- Camus (×1): not an answer: LinkedIn's Kafka-to-HDFS batch loader, not a continuous stream processor.
+- CapyMOA (×1): **to the Inbox** as CapyMOA (heisenbug): A Python framework for online learning over unbounded data streams.
+- Cell Broadband Engine (×1): not an answer: A multicore processor architecture, not a stream processing system.
+- Cell processor (×1): not an answer: A hardware processor, not a stream processing system.
+- Certifications (×1): not an answer: Not a named computing system or framework.
+- Changelog (×1): not an answer: A release-notes document, not a stream processing system.
+- Clink (×1): not an answer: A Windows command-line enhancer, not a stream processing system.
+- Closed Source (×1): not an answer: A software licensing model, not a system.
+- Cloud computing (×1): not an answer: A general computing model, not a named stream processing system.
+- Clustered multi-thread (×1): not an answer: A generic concurrency concept, not a named system.
+- Coarray Fortran (×1): not an answer: A parallel programming feature of Fortran, not a stream processing system.
+- CocoIndex (×1): not an answer: An incremental data transformation framework, not clearly a stream processing system.
+- Code (×1): not an answer: Too generic to be a named system.
+- Community (×1): not an answer: Not a computing system or framework.
+- Community Forum (×1): not an answer: Not a stream processing system.
+- Company About (×1): not an answer: Not a computing system or framework.
+- Computer cluster (×1): not an answer: A hardware arrangement, not a stream processing system.
+- Computer network (×1): not an answer: A communications concept, not a stream processing system.
+- Concord (×1): not an answer: A workflow orchestration platform, not a stream processing system.
+- Concurrent OO (×1): not an answer: A programming paradigm, not a stream processing system.
+- Concurrent logic (×1): not an answer: A programming paradigm, not a stream processing system.
+- Constraint logic (×1): not an answer: A programming paradigm, not a stream processing system.
+- Contact (×1): not an answer: A website page label, not a stream processing system.
+- Context Awesome (×1): not an answer: Not a known stream processing system or framework.
+- Contributing (×1): not an answer: A documentation page label, not a system.
+- Cost efficiency (×1): not an answer: A general concept, not a named system.
+- Customer Stories (×1): not an answer: A website page label, not a system.
+- Customer support (×1): not an answer: Not a computing system.
+- Customize Copilot (×1): not an answer: A settings action, not a stream processing system.
+- DSL (×1): not an answer: A general kind of language, not a stream processing system.
+- Daggy (×1): not an answer: Not a recognised stream processing system.
+- Data Pipeline (×1): not an answer: A generic term, not a named system.
+- Data stream mining (×1): not an answer: A research field, not a named processing system.
+- DataSketches (×1): not an answer: A sketching library for approximate analytics rather than a continuous stream processing system.
+- DataSketches [Java] (×1): not an answer: Same sketching library as DataSketches; not a stream processing system.
+- Databus (×1): **to the Inbox** as Databus (race): LinkedIn's Databus is a named change-data-capture system that streams database changes to consumers.
+- Dataflow architecture (×1): not an answer: A general architectural style, not a named system.
+- Dataflow programming (×1): not an answer: A programming paradigm, not a named system.
+- Dependent types (×1): not an answer: A type-system concept, unrelated to stream processing.
+- Design by contract (×1): not an answer: A software design methodology, unrelated to stream processing.
+- Deterministic algorithm (×1): not an answer: A general concept, not a named system.
+- Developer articles (×1): not an answer: A website section label, not a system.
+- Dimension reduction (×1): not an answer: A statistical technique, not a stream processing system.
+- Discussions (×1): not an answer: A website section label, not a system.
+- Distributed computing (×1): not an answer: A broad field, not a named system.
+- Docs (×1): not an answer: A website section label, not a system.
+- Documentation (×1): not an answer: A website section label, not a system.
+- Embarrassingly parallel (×1): not an answer: A parallel-computing concept, not a named stream processing system.
+- Engines and Platforms (×1): not an answer: A generic phrase, not a named system.
+- Enterprises (×1): not an answer: Not a computing system or framework.
+- Events & webinars (×1): not an answer: Not a computing system or framework.
+- Eventum (×1): not an answer: A PHP issue tracker, not a stream processing system.
+- Explicit parallelism (×1): not an answer: A programming concept, not a named system.
+- Explore Trending repos (×1): not an answer: A GitHub UI page, not a stream processing system.
+- FS2 (×1): **to the Inbox** as FS2 (leak): Functional Streams for Scala, a library for processing unbounded streams.
+- FastStream (×1): **to the Inbox** as FastStream (race): A Python framework for building event-stream processing services on Kafka, RabbitMQ and NATS.
+- Filament (×1): not an answer: Known as a PHP admin panel and a rendering engine, not a stream processor.
+- Financial services (×1): not an answer: Not a computing system or framework.
+- Flotilla (×1): not an answer: No known stream processing system by this name.
+- Flow-based programming (×1): not an answer: A programming paradigm, not a named system.
+- Fluvio (×1): **to the Inbox** as Fluvio (race): A Rust-based streaming platform for real-time data processing.
+- Flynn's taxonomy (×1): not an answer: A classification of computer architectures, not a stream processing system.
+- Flynn's taxonomy SISD (×1): not an answer: A category in Flynn's taxonomy, not a stream processing system.
+- Fork 335 (×1): not an answer: Not a recognised named system.
+- Functional logic (×1): not an answer: A programming paradigm, not a named system.
+- Functional reactive (×1): not an answer: A paradigm (FRP), not a single named system.
+- Gazette (×1): **to the Inbox** as Gazette (heisenbug): A Go streaming broker for real-time journals, from Estuary and LiveRamp.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a stream processing system.
+- GitHub Status (×1): not an answer: GitHub's status page, not a stream processing system.
+- Global Arrays (×1): not an answer: A parallel programming toolkit for distributed arrays, not a stream processor.
+- Government (×1): not an answer: Not a computing system or framework.
+- Graph rewriting (×1): not an answer: A computation model, not a named stream processing system.
+- Grid computer (×1): not an answer: A grid computer is a distributed compute architecture, not a named stream processing system.
+- Gustafson's law (×1): not an answer: It is a law of parallel computing performance, not a system or framework.
+- HStreamDB (×1): **to the Inbox** as HStreamDB (race): HStreamDB is a streaming database built for continuous processing of event streams.
+- Halmstad University (×1): not an answer: It is a university, not a computing system.
+- Hardware acceleration (×1): not an answer: It is a general technique, not a named stream processing system.
+- Hardware scout (×1): not an answer: It is a processor prefetching technique, not a stream processing system.
+- Healthcare (×1): not an answer: It is an application domain, not a computing system.
+- Immutable object (×1): not an answer: It is a programming concept, not a stream processing system.
+- Implicit parallelism (×1): not an answer: It is a programming concept, not a named stream processing system.
+- Inductive logic (×1): not an answer: It is a logic and reasoning concept, not a computing system.
+- Insights (×1): not an answer: It is too generic to identify a named stream processing system.
+- Instruction window (×1): not an answer: It is a CPU pipeline structure, not a stream processing system.
+- Integrations (×1): not an answer: It is a generic term, not a named stream processing system.
+- Intel Ct (×1): not an answer: It was a parallel programming framework for throughput computing, not for unbounded data streams.
+- Interface description (×1): not an answer: It is a generic software design term, not a stream processing system.
+- IoT (×1): not an answer: It is a broad category of devices, not a stream processing system.
+- Issues 6 (×1): not an answer: It is not a recognizable stream processing system.
+- Jackson structures (×1): not an answer: It is a program design method, not a stream processing system.
+- Java virtual machine (×1): not an answer: It is a general runtime, not a stream processing system.
+- Jubatus (×1): **to the Inbox** as Jubatus (heisenbug): Jubatus is a distributed framework for online machine learning over streaming data.
+- KSQL [Java] (×1): the model's name 'ksqlDB' is already in the bank: ksqlDB, formerly KSQL, is a SQL stream processing engine built on Kafka.
+- Kahn process networks (×1): not an answer: It is a theoretical model of computation, not a named system or framework.
+- Karp–Flatt metric (×1): not an answer: It is a parallel performance metric, not a stream processing system.
+- Kzmlabs StateFun Actors (×1): not an answer: I cannot identify this as a known stream processing system; StateFun is a Flink project, not a Kzmlabs one.
+- LaminarDB (×1): **to the Inbox** as LaminarDB (race): LaminarDB is a streaming database for continuous SQL over event streams.
+- Libraries (×1): not an answer: A generic word, not a named stream processing system.
+- LightSaber (×1): not an answer: A joke or unrelated term, not a stream processing system.
+- List comprehension (×1): not an answer: A programming language construct, not a stream processing system.
+- LogDevice (×1): not an answer: A distributed log storage system, not a stream processing system.
+- Maki Nage (×1): **to the Inbox** as Maki Nage (heisenbug): A real Python framework for distributed stream processing.
+- Manage cookies (×1): not an answer: A web browser task, not a stream processing system.
+- Manufacturing (×1): not an answer: A generic word, not a named stream processing system.
+- Manycore processor (×1): not an answer: A hardware type, not a stream processing system.
+- Massively parallel (×1): not an answer: A computing concept, not a named stream processing system.
+- Matrix multiplication (×1): not an answer: A mathematical operation, not a stream processing system.
+- MediaPipe (×1): not an answer: An ML pipeline framework, not primarily a stream processing system.
+- Memory coherence (×1): not an answer: A hardware concept, not a stream processing system.
+- Memory shared (×1): not an answer: A computing concept, not a stream processing system.
+- Metaq (×1): not an answer: A message queue (RocketMQ's predecessor), not a stream processing system.
+- Minimum spanning trees (×1): not an answer: A graph algorithm, not a stream processing system.
+- Monix (×1): not an answer: A Scala async and reactive programming library, not a named stream processing system.
+- Multitier programming (×1): not an answer: A programming paradigm, not a stream processing system.
+- NATS Streaming (×1): **to the Inbox** as NATS Streaming (race): A named persistent streaming system from the NATS project, comparable to Kafka.
+- NATS streaming (×1): already added to the Inbox earlier in this run: A named persistent streaming system from the NATS project, comparable to Kafka.
+- NATS streaming [Go] (×1): the model's name 'NATS Streaming' is **in the Inbox only: still rejected in play**: The Go implementation of the NATS Streaming system.
+- NSQ (×1): **to the Inbox** as NSQ (race): A named realtime distributed messaging platform used for streaming data.
+- NVIDIA DeepStream SDK (×1): **to the Inbox** as NVIDIA DeepStream SDK (race): A named SDK for building streaming analytics pipelines over video streams.
+- Name (×1): not an answer: A generic word, not a named stream processing system.
+- Natural language (×1): not an answer: A linguistic concept, not a stream processing system.
+- NebulaStream (×1): **to the Inbox** as NebulaStream (heisenbug): A named research stream processing engine for IoT and edge data.
+- Nested function (×1): not an answer: A programming language construct, not a stream processing system.
+- Non-blocking algorithm (×1): not an answer: A concurrency design concept, not a named system.
+- Nonprofits (×1): not an answer: Organisations, not a computing system.
+- Notifications (×1): not an answer: A generic messaging feature, not a named system.
+- Numaflow (×1): **to the Inbox** as Numaflow (race): A Kubernetes-native stream processing platform from the Numaproj project, with public docs and a GitHub repo.
+- Numalogic (×1): not an answer: A real-time ML library for anomaly detection built on Numaflow, not primarily a stream processing system.
+- Nussknacker (×1): **to the Inbox** as Nussknacker (heisenbug): A low-code platform for designing and running real-time stream processing scenarios, with its own documentation and GitHub repo.
+- OLake (×1): not an answer: A data ingestion and replication tool for lakehouses, not primarily a stream processing system.
+- Online Machine Learning (×1): not an answer: A learning paradigm, not a named system.
+- Onyx (×1): **to the Inbox** as Onyx (heisenbug): A Clojure distributed data processing framework that supports streaming workloads, documented by the onyx-platform project.
+- Organic computing (×1): not an answer: A research field, not a named system.
+- PEM model (×1): not an answer: A theoretical machine model (Parallel External Memory), not a stream processing system.
+- PRAM model (×1): not an answer: A theoretical parallel machine model, not a stream processing system.
+- Page description (×1): not an answer: A printing or document concept, not a stream processing system.
+- Parallel Extensions (×1): not an answer: A .NET parallel programming library, not designed for unbounded stream processing.
+- Parallel algorithm (×1): not an answer: A generic algorithm concept, not a named system.
+- Parallel computing (×1): not an answer: A broad field, not a named system.
+- Parallel slowdown (×1): not an answer: A performance phenomenon, not a system.
+- Partial application (×1): not an answer: A functional programming technique, not a system.
+- Partners (×1): not an answer: Not a computing system.
+- Pipelined processing (×1): not an answer: A general technique, not a named system.
+- Pipelined processor (×1): not an answer: A CPU architecture concept, not a stream processing system.
+- Pipes and filters (×1): not an answer: A generic architectural pattern, not a named system.
+- Point-free style (×1): not an answer: A programming style, not a system.
+- Pricing (×1): not an answer: Not a computing system.
+- Privacy (×1): not an answer: A general concept, not a stream processing system.
+- Probabilistic logic (×1): not an answer: A field of logic, not a system.
+- Program synthesis (×1): not an answer: A programming technique, not a stream processing system.
+- Programming paradigms (×1): not an answer: A general concept, not a system.
+- Projects (×1): not an answer: Not a named system.
+- Proton (×1): not an answer: Valve's Windows compatibility layer, unrelated to stream processing.
+- Pull requests (×1): not an answer: A Git hosting feature, not a stream processing system.
+- Pull requests 3 (×1): not an answer: Not a valid answer.
+- Pulsar (×1): the model's name 'Apache Pulsar' is **in the Inbox only: still rejected in play**: A distributed streaming platform with Pulsar Functions for continuous stream processing.
+- Purely functional (×1): not an answer: A programming style, not a system.
+- PySAD (×1): **to the Inbox** as PySAD (heisenbug): A Python framework for streaming anomaly detection over unbounded data streams, with a published paper.
+- Quix Streams (×1): **to the Inbox** as Quix Streams (race): A Python library for stream processing on Kafka.
+- README (×1): not an answer: A documentation file, not a system.
+- README.md (×1): not an answer: A documentation file, not a system.
+- Race condition (×1): not an answer: A concurrency bug, not a system.
+- Readings (×1): not an answer: Not a system.
+- Readme (×1): not an answer: A documentation file, not a system.
+- Real Time Analytics (×1): not an answer: A generic term, not a named system.
+- Real-time computing (×1): not an answer: A general field, not a named system.
+- Redpanda (×1): **to the Inbox** as Redpanda (race): A Kafka-API-compatible streaming data platform.
+- Redpanda Connect (×1): **to the Inbox** as Redpanda Connect (heisenbug): A stream processing and data pipeline tool, formerly Benthos.
+- Reload (×1): not an answer: Not a system.
+- Report repository (×1): not an answer: Not a stream processing system.
+- Resource center (×1): not an answer: Not a system.
+- River (×1): not an answer: An online machine learning library, not clearly a stream processing system.
+- RudderStack (×1): **to the Inbox** as RudderStack (race): Open-source customer data pipeline that routes real-time event streams, though it is less commonly thought of as a stream processor.
+- SABER (×1): **to the Inbox** as SABER (heisenbug): Research system for window-based hybrid stream processing on heterogeneous architectures (SIGMOD 2016, Imperial College).
+- SAT solvers (×1): not an answer: A class of Boolean satisfiability tools, not a stream processing system.
+- SIMD Array processing (×1): not an answer: A generic hardware-level technique, not a named stream processing system.
+- SIMD within a register (×1): not an answer: A programming technique (SWAR), not a named stream processing system.
+- SPQR (×1): not an answer: A graph decomposition algorithm (SPQR trees), not a stream processing system.
+- SQLFlow (×1): not an answer: A SQL-driven machine learning tool, not a stream processing system.
+- Scramjet C++ (×1): not an answer: No known separate C++ stream processing system by this name; unsure, so not a member.
+- Scramjet Cloud Platform (×1): **to the Inbox** as Scramjet Cloud Platform (heisenbug): Commercial cloud platform for running Scramjet, the Node.js stream processing framework.
+- Scramjet Python (×1): not an answer: No known separate Python stream processing system by this name; unsure, so not a member.
+- Scramjet TypeScript (×1): not an answer: Not a distinct named system; TypeScript is only a language for the Scramjet framework, so not a member.
+- Security (×1): not an answer: A general concept, not a named stream processing system.
+- Security and quality (×1): not an answer: A general software-quality topic, not a stream processing system.
+- See all industries (×1): not an answer: A website navigation link, not a stream processing system.
+- Self-modifying code (×1): not an answer: A programming concept, not a stream processing system.
+- SensorBee (×1): **to the Inbox** as SensorBee (heisenbug): Open-source lightweight stream processing engine for IoT sensor data.
+- Separation of concerns (×1): not an answer: A design principle, not a stream processing system.
+- Skip to content (×1): not an answer: A web accessibility link label, not a stream processing system.
+- Skip to main content (×1): not an answer: A web accessibility link label, not a stream processing system.
+- Small and medium teams (×1): not an answer: A marketing phrase, not a stream processing system.
+- Software lockout (×1): not an answer: A licensing or access concept, not a stream processing system.
+- Squall (×1): **to the Inbox** as Squall (heisenbug): Research system for scalable real-time analytics and joins on Apache Storm (VLDB 2016).
+- Stanford University (×1): not an answer: An institution, not a stream processing system.
+- Startups (×1): not an answer: A general business term, not a stream processing system.
+- Status (×1): not an answer: A generic word or page label, not a stream processing system.
+- StormCV (×1): **to the Inbox** as StormCV (race): A research framework for distributed video stream processing built on Apache Storm.
+- Stream Ops (×1): not an answer: Generic phrase, not a named system.
+- Stream Processors (×1): not an answer: Generic plural term, not a named system.
+- Stream processing (×1): not an answer: The general concept itself, not a named system.
+- StreamAlert (×1): **to the Inbox** as StreamAlert (race): Airbnb's open-source serverless framework for real-time analysis of log streams.
+- StreamCQL (×1): not an answer: Not confidently identifiable as a named stream processing system.
+- StreamFlow (×1): not an answer: The known StreamFlow is a workflow manager, not a stream processor.
+- StreamPulse (×1): not an answer: Not confidently identifiable as a real stream processing system.
+- Streamdal (×1): not an answer: Not confidently identified as a stream processing system.
+- Streaming Application (×1): not an answer: Generic phrase, not a named system.
+- Streaming Engine (×1): not an answer: Generic phrase, not a named system.
+- Streaming Library (×1): not an answer: Generic phrase, not a named system.
+- Streaming SQL (×1): not an answer: A category of query language, not a named system.
+- Streaming algorithm (×1): not an answer: A class of algorithms, not a named system.
+- StreamingBandit (×1): not an answer: Not confidently identifiable as a real named system.
+- Streamline (×1): **to the Inbox** as Streamline (race): Apache Streamline, a streaming analytics project for IoT and stream processing.
+- Streamparse (×1): **to the Inbox** as Streamparse (race): Parse.ly's Python library for writing and running Apache Storm topologies.
+- Streamz (×1): **to the Inbox** as Streamz (race): A Python library for building streaming data pipelines.
+- Structured concurrency (×1): not an answer: A programming paradigm, not a stream processing system.
+- Substation (×1): not an answer: Not confidently identifiable as a stream processing system.
+- Summingbird (×1): **to the Inbox** as Summingbird (race): Twitter's library for unified batch and streaming MapReduce-style processing.
+- Superscalar processor (×1): not an answer: A CPU architecture, not a stream processing system.
+- Suro (×1): **to the Inbox** as Suro (heisenbug): Netflix's data pipeline service for streaming event and log data.
+- Swave (×1): **to the Inbox** as Swave (heisenbug): A Scala library implementing reactive streams.
+- Systolic array (×1): not an answer: A hardware computing architecture, not a stream processing system.
+- Tags (×1): not an answer: A generic word, not a stream processing system.
+- Teknek (×1): not an answer: Unsure whether it is a real stream processing framework, so marked false.
+- Terms (×1): not an answer: A generic word, not a stream processing system.
+- Texas Instruments (×1): not an answer: A semiconductor company, not a stream processing system.
+- The world beyond batch (×1): not an answer: A talk or article title, not a system.
+- Tigon (×1): **to the Inbox** as Tigon (race): Tigon was a real open-source real-time stream processing framework built on Hadoop, though it is obscure.
+- Toolkit (×1): not an answer: A generic word, not a named system.
+- Training (×1): not an answer: A generic word, not a stream processing system.
+- Trending repos (×1): not an answer: A GitHub page, not a stream processing system.
+- Tributary (×1): not an answer: Unsure of any stream processing system by this name, so marked false.
+- Trust Center (×1): not an answer: A website section, not a stream processing system.
+- Turbine (×1): not an answer: Unsure of any stream processing system by this name, so marked false.
+- University of Denver (×1): not an answer: A university, not a stream processing system.
+- University of Waterloo (×1): not an answer: A university, not a stream processing system.
+- Vector processor (×1): not an answer: A hardware architecture, not a stream processing system.
+- View all files (×1): not an answer: A UI label, not a stream processing system.
+- Wally (×1): not an answer: Not a known stream processing system.
+- Why GitHub (×1): not an answer: A web page title, not a stream processing system.
+- Wiki (×1): not an answer: A generic word, not a stream processing system.
+- WindFlow (×1): **to the Inbox** as WindFlow (race): WindFlow is a real C++ parallel stream processing library from the University of Pisa, though it is niche.
+- Wingfoil (×1): not an answer: Unsure of any stream processing system by this name, so marked false.
+- Yurita (×1): not an answer: Not a known stream processing system.
+- aalhour (×1): not an answer: A GitHub username, not a stream processing system.
+- aeron (×1): not an answer: Aeron is a messaging transport, not a stream processing system.
+- akka (×1): the model's name 'Akka Streams' is already in the bank: Akka Streams is the stream processing library within the Akka toolkit, and most players would think of it.
+- brooklin (×1): already added to the Inbox earlier in this run: LinkedIn's open-source distributed system for streaming data between heterogeneous sources.
+- camus (×1): not an answer: LinkedIn's Kafka-to-HDFS loader is a batch-oriented ETL job, not a stream processing system.
+- camus [Java] (×1): not an answer: Same as 'camus': a batch-oriented Kafka-to-HDFS loader, not a stream processing system.
+- coast (×1): not an answer: No known named stream processing system matches this.
+- concord (×1): not an answer: Concord is a process orchestration platform, not stream processing.
+- databus (×1): already added to the Inbox earlier in this run: LinkedIn's change data capture system that streams database changes continuously to consumers.
+- eKuiper (×1): **to the Inbox** as eKuiper (leak): LF Edge's lightweight streaming SQL processing engine for IoT edge devices.
+- flotilla (×1): not an answer: No known named stream processing system matches this.
+- flume (×1): the model's name 'Apache Flume' is **in the Inbox only: still rejected in play**: Apache's distributed system for collecting and streaming log and event data.
+- hailstorm (×1): not an answer: No known named stream processing system matches this.
+- heron (×1): **to the Inbox** as Heron (leak): Twitter's real-time stream processing system, designed as a successor to Storm.
+- inGestr (×1): not an answer: No known named stream processing system matches this.
+- jubatus (×1): already added to the Inbox earlier in this run: Distributed online machine learning framework that processes streaming data continuously.
+- metaq (×1): not an answer: Taobao's message queue, not a stream processing system.
+- monix (×1): not an answer: A Scala async/reactive programming library, not a stream processing system for unbounded data.
+- mupd8 (×1): **to the Inbox** as MUPD8 (heisenbug): Research and production MapUpdate framework for processing fast data streams, built on Muppet.
+- nsq (×1): not an answer: A realtime distributed messaging queue, not a stream processing system.
+- pulsar (×1): the model's name 'Apache Pulsar' is **in the Inbox only: still rejected in play**: Apache's messaging and streaming platform with Pulsar Functions for stream processing.
+- samza-luwak (×1): not an answer: An integration component for Samza, not a standalone stream processing system.
+- sensorbee (×1): already added to the Inbox earlier in this run: Open-source lightweight stream processing engine for sensor data.
+- squall (×1): already added to the Inbox earlier in this run: Research system for scalable real-time stream analytics built on Storm.
+- storm-benchmark (×1): not an answer: A benchmark suite for Storm, not a stream processing system.
+- storm-crawler (×1): not an answer: A web crawler built on Storm, not a stream processing system itself.
+- storm-perf-test (×1): not an answer: A performance testing tool for Storm, not a stream processing system.
+- straw (×1): not an answer: No known named stream processing system matches this.
+- streamDM (×1): **to the Inbox** as StreamDM (race): Huawei's open-source streaming machine learning library built on Spark Streaming.
+- streaming (×1): not an answer: A generic word, not a named system.
+- summingbird (×1): already added to the Inbox earlier in this run: Twitter's library for writing streaming and batch jobs that compile to Storm and other back ends.
+- suro (×1): not an answer: Netflix's Suro is an event-collection pipeline, and it is unclear whether it counts as stream processing.
+- tech-blog (×1): not an answer: A type of website, not a computing system.
+- tigon (×1): already added to the Inbox earlier in this run: A distributed stream processing system from AT&T research, descended from Gigascope.
+- travis.yml (×1): not an answer: A CI configuration file, not a system.
+- trident-ml (×1): **to the Inbox** as Trident-ML (heisenbug): An online machine learning library built on Storm's Trident streaming API.
+- yurita (×1): not an answer: No known stream processing system by this name.

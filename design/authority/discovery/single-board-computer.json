@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_single-board_computers",
+   "why": "Wikipedia's main 'List of' page for single-board computers, covering historical boards (KIM-1 and others) and modern ones (Raspberry Pi, BeagleBone, Orange Pi, ODROID, Jetson). The search only turned up mirrors of it, such as en.everybodywiki.com/List_of_single-board_computers."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_single-board_computers",
+   "why": "Wikipedia's comparison tables of current single-board computers, one row per named board. The EverybodyWiki mirror links to it."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems",
+   "why": "Tables of official Arduino boards, Arduino shield-compatible boards and other compatible development boards."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_single-board_microcontrollers",
+   "why": "Table of single-board microcontroller development boards (Arduino, Teensy and others). These are boards, not bare chips."
+  },
+  {
+   "url": "https://hackerboards.com/",
+   "why": "HackerBoards Single Board Computer Database: a maintained, open-source (CC BY-SA) registry with more than 450 SBCs, modules and development boards. Its data is in a GitLab repository."
+  },
+  {
+   "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers",
+   "why": "TechInfoDepot wiki's list of single-board computers by board name, with a linked comparison table at /List_of_Single-board_computers/Comparison."
+  }
+ ]
+}

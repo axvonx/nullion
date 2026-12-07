@@ -1,0 +1,152 @@
+# Missed-guess triage: copy-protection.md (2026-12-07)
+
+## copy-protection · Name a DRM or copy-protection scheme
+
+- self-protecting digital content (×1): already in the bank
+- 3× DVD (×1): not an answer: 3× DVD is a disc format/speed specification, not a DRM or copy-protection scheme.
+- ATRAC CD (×1): not an answer: ATRAC CD is a compressed audio CD format, not a DRM or copy-protection scheme.
+- Against DRM license (×1): not an answer: The Against DRM license is an anti-DRM copyleft license, not a DRM scheme.
+- AudioLock (×1): not an answer: AudioLock is an anti-piracy monitoring and takedown service rather than a DRM or copy-protection scheme.
+- Broadcast encryption (×1): **to the Inbox** as Broadcast encryption (race): Broadcast encryption is a cryptographic scheme specifically designed for conditional access and DRM systems such as AACS.
+- Bus encryption (×1): not an answer: Bus encryption is a general hardware security technique rather than a named DRM or copy-protection scheme.
+- CD Case (×1): not an answer: A CD case is physical packaging, not a DRM or copy-protection scheme.
+- CD rot (×1): not an answer: CD rot is physical degradation of optical discs, not a copy-protection scheme.
+- CEG TEK International (×1): not an answer: CEG TEK International is a copyright enforcement company, not a DRM or copy-protection scheme.
+- Code Morphing (×1): not an answer: Code Morphing is Transmeta's dynamic binary translation technology, not a DRM scheme.
+- Conditional access (×1): **to the Inbox** as Conditional access (leak): Conditional access is the standard access-control and copy-protection architecture used in pay-TV and digital broadcasting.
+- DEF CON (×1): not an answer: DEF CON is a security conference, not a DRM or copy-protection scheme.
+- DIVX (×1): **to the Inbox** as DIVX (leak): DIVX (Digital Video Express) was a pay-per-view optical disc format with built-in time-limited DRM.
+- DIY Kindle Scanner (×1): not an answer: A DIY Kindle Scanner is a tool for bypassing DRM, which is excluded.
+- DVD rot (×1): not an answer: DVD rot is physical degradation of optical discs, not a copy-protection scheme.
+- DVD+R DL (×1): not an answer: DVD+R DL is a recordable optical disc format, not a DRM scheme.
+- DVD+R DS (×1): not an answer: DVD+R DS is a recordable optical disc format, not a DRM scheme.
+- DVD-R DL (×1): not an answer: DVD-R DL is a recordable optical disc format, not a DRM scheme.
+- DVD-R DS (×1): not an answer: DVD-R DS is a recordable optical disc format, not a DRM scheme.
+- Defective by Design (×1): not an answer: Defective by Design is an anti-DRM advocacy campaign by the Free Software Foundation, not a DRM scheme.
+- Digital distribution (×1): not an answer: Digital distribution is a delivery model, not a DRM or copy-protection scheme.
+- Digital watermarking (×1): not an answer: Digital watermarking is a general forensic technique rather than a named DRM or copy-protection scheme.
+- EA App (×1): not an answer: EA App is a digital storefront and game launcher rather than a DRM scheme itself.
+- Floppy Disk (×1): not an answer: A floppy disk is a storage medium, not a DRM or copy-protection scheme.
+- GNU AGPL (×1): not an answer: The GNU AGPL is a free software license, not a DRM or copy-protection scheme.
+- GNU GPL (×1): not an answer: A copyleft free-software license, not a DRM or copy-protection scheme.
+- GNU LGPL (×1): not an answer: A permissive/weak-copyleft software license, not a DRM or copy-protection scheme.
+- Gold CD (×1): not an answer: An archival recordable CD using a gold reflective layer, not a copy-protection scheme.
+- HD DVD (×1): not an answer: An optical disc media format rather than the DRM scheme (AACS) used on it.
+- Hardware restrictions (×1): not an answer: A generic phrase rather than a named DRM or copy-protection technology.
+- Hardware/software/content (×1): not an answer: A generic category label, not a named DRM or copy-protection scheme.
+- ISO 13490 (×1): not an answer: An optical disc filesystem standard, not a DRM or copy-protection scheme.
+- ISO 9660 (×1): not an answer: A standard filesystem for optical discs, not a DRM or copy-protection scheme.
+- ML DVD (×1): not an answer: A multi-layer optical disc format, not a DRM or copy-protection scheme.
+- MP3 CD (×1): not an answer: A compact disc containing MP3 audio files, not a copy-protection scheme.
+- Mac OS (×1): not an answer: An operating system, not a DRM or copy-protection scheme.
+- Media Key Block (×1): **to the Inbox** as Media Key Block (heisenbug): The key-revocation data structure used in AACS and CPRM DRM schemes to block compromised players.
+- Mini CD (×1): not an answer: A smaller physical form factor of compact disc, not a copy-protection scheme.
+- NTSC-C (×1): not an answer: Not a recognized DRM or copy-protection scheme.
+- Open Music Initiative (×1): not an answer: An industry consortium for music rights metadata interoperability, not a DRM scheme.
+- Open Rights Group (×1): not an answer: A UK digital rights advocacy organization that campaigns against DRM, not a DRM scheme.
+- Orange-Book-Standard (×1): not an answer: The Rainbow Books specification for recordable and rewritable CDs, not a DRM scheme.
+- Perpetual access (×1): not an answer: A licensing or purchasing model term, not a DRM or copy-protection scheme.
+- Product Activation (×1): **to the Inbox** as Product activation (npe): A widely used software copy-protection mechanism requiring online or phone verification of a license.
+- Product key (×1): **to the Inbox** as Product key (off-by-one): An alphanumeric code used to verify a software license and prevent unauthorized copying.
+- Rightscorp (×1): not an answer: A copyright-enforcement and anti-piracy tracking company, not a DRM or copy-protection technology.
+- S-63 (×1): **to the Inbox** as S-63 (heisenbug): The International Hydrographic Organization's data protection and copy-protection standard for Electronic Navigational Charts.
+- Secure cryptoprocessor (×1): not an answer: General-purpose security hardware for cryptographic operations rather than a DRM scheme itself.
+- Smart cow problem (×1): not an answer: A humorous internet adage about unproductive debates, not a DRM scheme.
+- TPB AFK (×1): not an answer: A documentary film about The Pirate Bay, not a DRM or copy-protection scheme.
+- Television encryption (×1): not an answer: Generic category of broadcast scrambling rather than a named DRM or copy-protection scheme.
+- The Right to Read (×1): not an answer: A 1997 dystopian short story by Richard Stallman about DRM, not a DRM technology itself.
+- Trace vector decoder (×1): not an answer: Not a recognized DRM or copy-protection scheme.
+- Traitor Tracing (×1): **to the Inbox** as Traitor tracing (heisenbug): A named cryptographic copy-protection scheme used in broadcast encryption and DRM (such as AACS) to identify the source of leaked keys.
+- Trusted computing (×1): not an answer: A general hardware-backed security paradigm rather than a specific DRM or copy-protection scheme.
+- Trymedia (×1): **to the Inbox** as Trymedia (heisenbug): A commercial PC game DRM and digital distribution system (ActiveMARK) used to prevent unauthorized copying.
+- WIPO Copyright Treaty (×1): not an answer: An international copyright treaty rather than a technical DRM or copy-protection scheme.
+- a security vulnerability (×1): not an answer: A generic security flaw, not a DRM or copy-protection scheme.
+- acts prescribed by regulation (×1): not an answer: A legal/regulatory phrase, not a DRM or copy-protection scheme.
+- adding citations to reliable sources (×1): not an answer: An editorial instruction, not a DRM or copy-protection scheme.
+- analog (×1): not an answer: A generic adjective rather than a named DRM or copy-protection scheme.
+- art (×1): not an answer: Not a DRM or copy-protection scheme.
+- artistic controls (×1): not an answer: Not a named DRM or copy-protection scheme.
+- assistive technologies (×1): not an answer: Accessibility hardware or software, not a DRM or copy-protection scheme.
+- attaches itself to the files served (×1): not an answer: A descriptive phrase rather than a named DRM or copy-protection scheme.
+- biological (×1): not an answer: Not a DRM or copy-protection scheme.
+- books (×1): not an answer: Not a DRM or copy-protection scheme.
+- category (×1): not an answer: Not a DRM or copy-protection scheme.
+- checksum (×1): not an answer: A general data-integrity mechanism rather than a DRM or copy-protection scheme.
+- chromatography (×1): not an answer: A chemical separation technique, not a DRM or copy-protection scheme.
+- code obfuscation (×1): not an answer: A general reverse-engineering deterrence technique rather than a named DRM or copy-protection scheme.
+- coffeemakers (×1): not an answer: Not a DRM or copy-protection scheme.
+- content management (×1): not an answer: A generic term for managing digital content, not a named DRM or copy-protection scheme.
+- contests (×1): not an answer: Not a DRM or copy-protection scheme.
+- copy protection (×1): not an answer: The generic concept asked for by the prompt rather than a specific named scheme.
+- copyright infringement (×1): not an answer: A legal concept, not a DRM or copy-protection scheme.
+- copyrighted (×1): not an answer: A legal status, not a named DRM technology or product.
+- cosplay (×1): not an answer: Unrelated to DRM or copy protection.
+- cracking (×1): not an answer: The act of bypassing copy protection, not a DRM scheme itself.
+- crowdfunding (×1): not an answer: A funding model, not a DRM or copy-protection scheme.
+- digital (×1): not an answer: A generic adjective, not a named DRM scheme.
+- digital audio player (×1): not an answer: A hardware device category, not a DRM or copy-protection scheme.
+- digital rights management (×1): not an answer: The general category name rather than a specific named scheme or product.
+- disabling access to private information (×1): not an answer: A generic phrase rather than a named DRM technology.
+- e-books (×1): not an answer: A media format, not a DRM or copy-protection scheme.
+- e-publishers (×1): not an answer: Publishing entities, not a DRM or copy-protection scheme.
+- electronic books (×1): not an answer: A media format, not a DRM or copy-protection scheme.
+- enabling interoperability with copyrighted software (×1): not an answer: A legal exemption/purpose, not a named DRM scheme.
+- encryption (×1): not an answer: General encryption is explicitly excluded.
+- encryption algorithm (×1): not an answer: A general cryptographic concept, not a named DRM scheme.
+- encryption research (×1): not an answer: A research activity/exemption, not a DRM or copy-protection scheme.
+- entertainment industry (×1): not an answer: An industry sector, not a DRM or copy-protection scheme.
+- fiction (×1): not an answer: A literary/media genre, not a DRM scheme.
+- file-sharing (×1): not an answer: A distribution method, not a DRM or copy-protection scheme.
+- films (×1): not an answer: A media format, not a DRM or copy-protection scheme.
+- free-to-view (×1): not an answer: An access/broadcasting model, not a DRM or copy-protection scheme.
+- games (×1): not an answer: A software/media category, not a DRM or copy-protection scheme.
+- hardware (×1): not an answer: A generic computing category, not a named DRM scheme.
+- improve this article (×1): not an answer: Wiki maintenance boilerplate, not a DRM scheme.
+- improve this section (×1): not an answer: Wiki maintenance boilerplate, not a DRM scheme.
+- injunction (×1): not an answer: A legal remedy, not a DRM or copy-protection technology.
+- intellectual property (×1): not an answer: A legal concept rather than a named DRM or copy-protection scheme.
+- keygen (×1): not an answer: A tool used to bypass or crack copy protection, which is excluded.
+- lead-out (×1): not an answer: A structural area on an optical disc, not a DRM or copy-protection scheme.
+- library acquisition decisions (×1): not an answer: An administrative process, not a DRM or copy-protection scheme.
+- library.nu (×1): not an answer: A defunct shadow library website, not a DRM or copy-protection scheme.
+- licensing agreements (×1): not an answer: Legal contracts rather than a named technical DRM or copy-protection scheme.
+- list (×1): not an answer: A generic word, not a named DRM or copy-protection scheme.
+- malware (×1): not an answer: Malicious software, not a DRM or copy-protection scheme.
+- metadata (×1): not an answer: Descriptive data, not a DRM or copy-protection scheme.
+- monitor (×1): not an answer: A generic term, not a named DRM or copy-protection scheme.
+- music (×1): not an answer: A type of media, not a DRM or copy-protection scheme.
+- national security or law enforcement (×1): not an answer: Not a DRM or copy-protection scheme.
+- news (×1): not an answer: A generic word, not a DRM or copy-protection scheme.
+- newspapers (×1): not an answer: A type of media, not a DRM or copy-protection scheme.
+- novel (×1): not an answer: A type of media, not a DRM or copy-protection scheme.
+- ombudsmen (×1): not an answer: An organizational role, not a DRM or copy-protection scheme.
+- online (×1): not an answer: A generic adjective, not a named DRM or copy-protection scheme.
+- personal property (×1): not an answer: A legal concept, not a DRM or copy-protection scheme.
+- pre-order (×1): not an answer: A purchasing model, not a DRM or copy-protection scheme.
+- private property (×1): not an answer: A legal concept, not a DRM or copy-protection scheme.
+- proprietary hardware (×1): not an answer: A generic hardware category rather than a named DRM or copy-protection scheme.
+- public relations disaster (×1): not an answer: Not a DRM or copy-protection scheme.
+- removed (×1): not an answer: A generic word, not a DRM or copy-protection scheme.
+- repairs (×1): not an answer: A generic word, not a DRM or copy-protection scheme.
+- rip (×1): not an answer: Ripping is the act of copying media, not a DRM or copy-protection scheme.
+- rootkit (×1): not an answer: A rootkit is a class of stealth software rather than a named DRM or copy-protection scheme.
+- scholar (×1): not an answer: Not a DRM or copy-protection scheme.
+- secure electronic delivery service (×1): not an answer: A generic description rather than a specific, well-known named DRM or copy-protection scheme.
+- security testing (×1): not an answer: Security testing is an evaluation practice, not a DRM or copy-protection scheme.
+- social networking service (×1): not an answer: Not a DRM or copy-protection scheme.
+- software (×1): not an answer: Too broad; software itself is not a named DRM or copy-protection scheme.
+- software patent debate (×1): not an answer: A policy debate, not a DRM or copy-protection scheme.
+- steganographically (×1): not an answer: An adverb describing steganography, not a named DRM or copy-protection scheme.
+- stifling innovation and competition (×1): not an answer: A criticism of DRM rather than a DRM or copy-protection scheme.
+- streaming services (×1): not an answer: Streaming services are platforms, not a DRM or copy-protection scheme.
+- subscription (×1): not an answer: A billing or licensing model rather than a named DRM or copy-protection technology.
+- superdistribution (×1): not an answer: A content distribution concept rather than a specific named DRM or copy-protection scheme.
+- table of contents (×1): not an answer: Not a DRM or copy-protection scheme.
+- time-shifting (×1): not an answer: Time-shifting is a recording practice, not a DRM or copy-protection scheme.
+- torrents (×1): not an answer: Torrents are a file-sharing protocol/format, not a DRM or copy-protection scheme.
+- tractors (×1): not an answer: Tractors are farm machinery, not a DRM or copy-protection scheme.
+- trolling (×1): not an answer: Not a DRM or copy-protection scheme.
+- vidding (×1): not an answer: Vidding is a fan-video practice, not a DRM or copy-protection scheme.
+- videos (×1): not an answer: Not a DRM or copy-protection scheme.
+- webcomic (×1): not an answer: Not a DRM or copy-protection scheme.
+- zlib (×1): not an answer: zlib is a data compression library, not a DRM or copy-protection scheme.

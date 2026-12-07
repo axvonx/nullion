@@ -251,3 +251,28 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (90): DraftSight, CadQuery, build123d, ImplicitCAD, BlenderBIM, Allegro, CGAL, Manifold, FeatureCAM, HSMWorks, Civil 3D, SmartPlant 3D, PADL-2, Moi3D, CAD Sketcher, Modelur, Creo Elements/Direct Drafting, progeCAD, CoCreate, CQ-editor, OpenJSCAD, Vectorworks Architect, Revit Structure, LibrePCB, Horizon EDA, Cadence Virtuoso, truck, SMLib, Abaqus/CAE, PowerMill, SolidCAM, AutoCAD Map 3D, OpenRoads, AVEVA E3D, IGDS, Plasticity, Salome, TransMagic, ABViewer, libfive, GibbsCAM, OpenRoads Designer, AutoCAD Plant 3D, ANVIL, SelfCAD, ADEM, Ashlar-Vellum, AutoCAD Electrical, AutoTURN, BAZIS, BoardStation, BrickLink Studio, C3D Modeler, CAESES, Creo Elements/Direct, FREE!ship, IRIT, K3 kernel, K3-Furniture, Kubotek Kosmos, LIRA, LEGO Digital Designer, Micro-Cap, NTP Truboprovod, Oregano, PSpice, Protel, QUCS, Renga, SOLIDS++, SOLIDWORKS Electrical, Valentina, XTrackCAD, ZW3D, gCAD3D, KTechLab, nanoCAD, LIRA-CAD, 123D Circuits, Flux.ai, KOMPAS-3D, Live Home 3D, MagicPlan, OpenROAD, PCon.planner, Silvaco, WorkNC-CAD, Xpedition, atopile, CircuitLogix.
+- Folded into an existing answer as an alias (2): Fusion 360 CAM -> Fusion 360, CATIA V4 -> CATIA.
+- Rejected to design/inbox-rejected/cad-software.md: 2.
+- Left for you in the Inbox: 30 (29 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:07 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Design Compiler (Synopsys logic synthesis tool with no CAD front end; scope excludes synthesis flows without a CAD front end.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Computervision, Applicon, COMOS, Cadence Innovus, FreeRouting, Mecabricks, Motor-CAD, Quartus Prime, Vivado, Xilinx ISE.
+- Folded into an existing answer as an alias (1): CATIA V1 -> CATIA.
+- Rejected to design/inbox-rejected/cad-software.md: 0.
+- Left for you in the Inbox: 19 (18 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:12 UTC (Sonnet; precision check 3/6; flagged (stayed in the Inbox): CLO3D (CLO3D is a 3D garment/fashion design tool (CLO, Marvelous Designer); not engineering CAD of precise physical models in the spec's sub-kinds, closer to art/animation. No source line; judged from memory.); ZEISS Reverse Engineering (Reverse-engineering/inspection software for scan-to-CAD; not clearly a CAD program and no source evidence; unsure it exists as a distinct product name.); Qucs-S (Qucs-S is a circuit simulator GUI for SPICE engines (Quite Universal Circuit Simulator); spec excludes pure simulation tools, though it has a schematic editor. Listed in EDA comparison, but primarily simulation.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): TINA, NI Ultiboard and Multisim, tscircuit.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cad-software.md: 0.
+- Left for you in the Inbox: 20 (19 unsure, 1 titles to name, 0 clash with a tiered name).

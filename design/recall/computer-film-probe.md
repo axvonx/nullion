@@ -1,0 +1,162 @@
+# Head-recall probe: computer-film (Name a film or TV series about computers or hackers)
+
+Head (72 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 76% playable, bar 80%. All depths: 100 of 109 real probe answers are playable (92%); 9 only in the Inbox; 0 new ones added to the Inbox; 36 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- AI and machine-mind stories: Maniac, WALL-E, Mission: Impossible - Dead Reckoning, Star Trek: The Next Generation
+- animated computer stories: Digimon: The Movie, Wreck-It Ralph, Perfect Blue, Beyond the Boundary, Lain, Cowboy Bebop, Mega Man Star Force, Code Geass, Steins;Gate, Mobile Suit Gundam, Technotise, Rise of the Robots, Fly Me to the Moon
+- hacker and cybercrime stories: The Girl with the Dragon Tattoo, Algorithm, Hackers Wanted, Compiler
+- tech-industry and computing-history biopics: Air, Nerds and Geeks, Zero Days, The Social Dilemma, Miracle Workers, Bad Blood, Jobs and Gates, The Pirates of Silicon Valley, The Last Days of Lehman Brothers
+- tech-industry fiction and workplace comedy or drama: Zero Day, Startup, Chuck, Dilbert, The Intern, Server, Girlboss, Industry Tech Show, Computer Chronicles, Gen V, Sandylands, Burn Notice, Stalker, Command Line Hero, Mad Men
+- virtual-world and simulation stories: Digimon Adventure, Pixels
+
+## Inbox only (rejected in play until promoted)
+- The Girl with the Dragon Tattoo
+- Algorithm
+- Digimon Adventure
+- Maniac
+- Zero Day
+- Startup
+- Chuck
+- Dilbert
+- Digimon: The Movie
+
+## Judged
+- Hackers Wanted (×1): not an answer: Not a film or series I can confirm as a real titled work, so unsure.
+- Compiler (×1): not an answer: No real film or series by this name is known; it reads as a computing term.
+- Pixels (×1): not an answer: The 2015 film is about arcade video game invaders, not computers or hacking as the central story.
+- WALL-E (×1): not an answer: The robot protagonist's story is about environment and romance, not AI or computing as the central subject.
+- Mission: Impossible - Dead Reckoning (×1): not an answer: A separately named sequel instance, which the scope excludes, though its rogue AI is central.
+- Star Trek: The Next Generation (×1): not an answer: Computers such as the holodeck are backdrop; the series is about space exploration.
+- Air (×1): not an answer: The 2023 film is about a Nike sneaker deal, not technology.
+- Nerds and Geeks (×1): not an answer: No real film or series by this name is known.
+- Zero Days (×1): not an answer: The Stuxnet film is a documentary, which the category excludes.
+- The Social Dilemma (×1): not an answer: A documentary about social media effects, which the scope excludes.
+- Miracle Workers (×1): not an answer: A comedy about God and heaven with no computing subject.
+- Bad Blood (×1): not an answer: The Theranos account is nonfiction, not a film or series about computing.
+- Jobs and Gates (×1): not an answer: No confirmed real film or series by this name, so unsure.
+- The Pirates of Silicon Valley (×1): the model's name 'Pirates of Silicon Valley' is already in the bank: A 1999 biopic about the founders of Apple and Microsoft, which the scope lists as an example.
+- The Last Days of Lehman Brothers (×1): not an answer: A financial crisis drama with no computing or tech-industry subject.
+- The Intern (×1): not an answer: The startup is only a setting; the story is about generational workplace relations, not computing.
+- Server (×1): not an answer: No confirmed real film or series by this name, so unsure.
+- Girlboss (×1): not an answer: A fashion-retail business drama rather than computing or tech.
+- Industry Tech Show (×1): not an answer: Not a real titled work, so unsure.
+- Computer Chronicles (×1): not an answer: A tech-news programme, which the scope excludes.
+- Gen V (×1): not an answer: A superhero spin-off series with no computing subject.
+- Sandylands (×1): not an answer: No confirmed real film or series by this name, so unsure.
+- Burn Notice (×1): not an answer: A spy-action series in which surveillance tech is backdrop, not the central subject.
+- Stalker (×1): not an answer: Tarkovsky's 1979 film is about a zone and a quest, with no computing subject.
+- Command Line Hero (×1): not an answer: A podcast series, not a film or TV series.
+- Mad Men (×1): not an answer: A drama about advertising, with no computing or tech-industry core.
+- Wreck-It Ralph (×1): not an answer: An animated film about video game characters; computing is backdrop, not the central subject.
+- Perfect Blue (×1): not an answer: A psychological thriller about an idol's identity; the internet is a theme, not the central subject.
+- Beyond the Boundary (×1): not an answer: An anime about a fighting club and monsters, with no computing core.
+- Lain (×1): the model's name 'Serial Experiments Lain' is already in the bank: An anime whose story is centred on a computer network and the Wired.
+- Cowboy Bebop (×1): not an answer: A space bounty-hunter anime with no computing core.
+- Mega Man Star Force (×1): not an answer: A video game adaptation about cyber-elves; the cyber-world is not clearly computing-central.
+- Code Geass (×1): not an answer: An alternate-history mecha anime about rebellion and politics.
+- Steins;Gate (×1): not an answer: Time travel drives the story; the computing elements are secondary.
+- Mobile Suit Gundam (×1): not an answer: A mecha war anime with no computing core.
+- Technotise (×1): not an answer: Not confidently identifiable as a computing-centred film or series.
+- Rise of the Robots (×1): not an answer: A 1994 video game, which the scope excludes.
+- Fly Me to the Moon (×1): not an answer: A romantic comedy about marketing and the Apollo 11 mission, not computing.
+
+## Covered
+- WarGames
+- Hackers
+- Mr. Robot
+- Sneakers
+- Swordfish
+- Who Am I
+- Blackhat
+- The Net
+- Live Free or Die Hard
+- Takedown
+- Antitrust
+- Firewall
+- Untraceable
+- Hacker
+- Cyberpunk Edgerunners
+- CSI: Cyber
+- The Matrix
+- Tron
+- The Thirteenth Floor
+- eXistenZ
+- Ready Player One
+- Free Guy
+- Summer Wars
+- Sword Art Online
+- .hack//Sign
+- Welt am Draht
+- Code Lyoko
+- Upload
+- Tron: Uprising
+- Johnny Mnemonic
+- Lawnmower Man
+- Virtuosity
+- Dennou Coil
+- Avalon
+- 2001: A Space Odyssey
+- Ex Machina
+- Her
+- Westworld
+- Blade Runner
+- A.I. Artificial Intelligence
+- I, Robot
+- Colossus: The Forbin Project
+- Person of Interest
+- Short Circuit
+- Chappie
+- Eagle Eye
+- Transcendence
+- Humans
+- Real Humans
+- Demon Seed
+- Alphaville
+- The Machine
+- Automata
+- Superintelligence
+- The Creator
+- Moon
+- WarGames: The Dead Code
+- Knight Rider
+- Almost Human
+- The Social Network
+- The Imitation Game
+- Steve Jobs
+- Pirates of Silicon Valley
+- Snowden
+- Jobs
+- The Internship
+- BlackBerry
+- Hidden Figures
+- The Dropout
+- WeCrashed
+- Super Pumped
+- Breaking the Code
+- Micro Men
+- Valley of the Boom
+- Tetris
+- The Billion Dollar Code
+- Silicon Valley
+- The IT Crowd
+- Halt and Catch Fire
+- Devs
+- Betas
+- Better Than Us
+- Scorpion
+- Mythic Quest
+- Code Monkeys
+- Cyberchase
+- Ghost in the Shell
+- Serial Experiments Lain
+- ReBoot
+- Ralph Breaks the Internet
+- Megaman NT Warrior
+- Psycho-Pass
+- Paprika
+- Ergo Proxy
+- Cyberpunk: Edgerunners
+- The Mitchells vs. the Machines
+- Ghost in the Shell: Stand Alone Complex
+- Net Ghost PiPoPa

@@ -1,0 +1,221 @@
+# Missed-guess triage: git-hosting-service.md (2026-12-06)
+
+## git-hosting-service · Name a git hosting service
+
+- 2.1. Overview (×1): not an answer: A section heading, not a git hosting service.
+- 2.2. GitHub (×1): the model's name 'GitHub' is already in the bank: GitHub is the most widely known git hosting service.
+- 2.3. GitLab (×1): the model's name 'GitLab' is already in the bank: GitLab is a major git hosting platform, both hosted and self-managed.
+- 2.6. UZH GitHub (×1): **to the Inbox** as UZH GitHub (heisenbug): The University of Zurich's self-hosted GitHub Enterprise instance hosts git repositories.
+- 3.3.1. Issues (×1): not an answer: A section heading, not a git hosting service.
+- 3.3.4. Labels (×1): not an answer: A section heading, not a git hosting service.
+- 4.2.1. Workflow (×1): not an answer: A section heading, not a git hosting service.
+- 8. Exercise (×1): not an answer: A section heading, not a git hosting service.
+- A2Hosting (×1): not an answer: A web hosting provider, not a git hosting service.
+- AGPLv3+ (×1): not an answer: A software license, not a git hosting service.
+- AccuRev SCM (×1): not an answer: A centralized version control system, not a git hosting service.
+- Ad-supported (×1): not an answer: A business model term, not a git hosting service.
+- Advocacy (×1): not an answer: Not a git hosting service.
+- Alioth/Git (×1): the model's name 'Alioth' is already in the bank: Alioth was Debian's self-hosted platform that hosted git repositories.
+- Android apps (×1): not an answer: Not a git hosting service.
+- Apache (×1): not an answer: A web server and foundation, not a git hosting service.
+- Arch (×1): not an answer: Arch Linux is a Linux distribution, not a git hosting service.
+- Artistic (×1): not an answer: A software license, not a git hosting service.
+- Atlassian (×1): not an answer: A company, not a named git hosting service; its git host is Bitbucket.
+- Audio (×1): not an answer: Not a git hosting service.
+- Azure DevOps (×1): **to the Inbox** as Azure DevOps (npe): Microsoft's Azure DevOps offers Azure Repos, a hosted git service.
+- Baseline (×1): not an answer: Not a recognizable git hosting service.
+- Bazaar (×1): not an answer: A version control system (bzr), not a git hosting service.
+- Beerware (×1): not an answer: A software license, not a git hosting service.
+- BerliOS (×1): not an answer: A historical software forge, but unsure it hosted git repositories.
+- Betavine (×1): not an answer: Betavine was a Google-run hub for API and open-source projects, not a git hosting service.
+- Bioinformatics (×1): not an answer: A scientific field, not a hosting service.
+- BitKeeper (×1): not an answer: A proprietary distributed version control system, not a git hosting service.
+- Branch (×1): not an answer: A generic version-control term, not a named service.
+- Branch Trunk (×1): not an answer: A generic version-control concept, not a named service.
+- Breezy (×1): not an answer: A version control client (a Bazaar fork), not a hosting service.
+- Buddy (×1): not an answer: Buddy is a CI/CD and deployment tool, not a git hosting service.
+- Canonical (×1): not an answer: The company behind Ubuntu, not itself a git hosting service.
+- Category (×1): not an answer: A generic term, not a named service.
+- Challenges (×1): not an answer: Not a named service.
+- Changeset (×1): not an answer: A generic version-control concept, not a named service.
+- CiviHosting (×1): not an answer: Not a known git hosting service.
+- ClearCase (×1): not an answer: An IBM version control system, not a git hosting service.
+- Client–server (×1): not an answer: A generic architecture term, not a named service.
+- CloudForge (×1): **to the Inbox** as CloudForge (race): A historical hosted SCM service by CollabNet that supported Git repositories.
+- Code Co-op (×1): not an answer: A source control tool, not a git hosting service.
+- CodeHaus (×1): **to the Inbox** as Codehaus (leak): A historical open-source project hosting site that hosted Git repositories.
+- Codecs (×1): not an answer: Audio and video encoding software, not a hosting service.
+- Codesion (×1): not an answer: Unsure whether it was a git hosting service.
+- CollabNet (×1): **to the Inbox** as CollabNet (race): Company whose TeamForge self-hosted platform hosts Git repositories.
+- Commercial (×1): not an answer: A generic term, not a named service.
+- Commit (×1): not an answer: A generic version-control term, not a named service.
+- Commit Gated (×1): not an answer: Not a named git hosting service.
+- Community (×1): not an answer: A generic term, not a named service.
+- Comparison (×1): not an answer: A generic term, not a named service.
+- Comparison of licenses (×1): not an answer: A licensing topic, not a git hosting service.
+- Comunes Collective (×1): not an answer: Not a git hosting service that I can identify.
+- Concepts (×1): not an answer: A generic word, not a named git hosting service.
+- Confluence (×1): not an answer: Atlassian's wiki product, not a git hosting service.
+- Copyleft (×1): not an answer: A licensing concept, not a service.
+- Creative Commons (×1): not an answer: A licensing organisation, not a git hosting service.
+- Darcs (×1): not an answer: A version control system, not a git hosting service.
+- Debian (×1): not an answer: A Linux distribution, not a git hosting service.
+- Debian Wiki (×1): not an answer: A wiki, not a git hosting service.
+- Delta compression (×1): not an answer: A compression technique, not a service.
+- Dimensions CM (×1): not an answer: A configuration management system, not a git hosting service.
+- Distributed (×1): not an answer: A generic term, not a named service.
+- Drivers Graphics (×1): not an answer: Not a git hosting service.
+- Drupal (×1): not an answer: A content management system, not a git hosting service.
+- E-commerce (×1): not an answer: A business category, not a service.
+- Events (×1): not an answer: A generic word, not a service.
+- Fedora Hosted (×1): **to the Inbox** as Fedora Hosted (leak): Fedora's historical project hosting platform (fedorahosted.org) that hosted git repositories before Pagure.
+- Fedora Project (×1): not an answer: A Linux distribution project, not a git hosting service.
+- File comparison (×1): not an answer: A general concept, not a service.
+- Forge (×1): not an answer: A generic term for hosting platforms, not a named instance.
+- Fork (×1): not an answer: A generic git concept, not a service.
+- Forking (×1): not an answer: A generic git concept, not a service.
+- Formerly open-source (×1): not an answer: Not a named service.
+- Formerly proprietary (×1): not an answer: Not a named service.
+- Fossil (×1): not an answer: A distributed version control system with built-in web UI, but it stores Fossil repositories, not git repositories.
+- Free (×1): not an answer: A generic word, not a git hosting service.
+- Free Software (×1): not an answer: A movement or concept, not a hosting service.
+- Free license (×1): not an answer: A software licensing term, not a hosting service.
+- Free software (×1): not an answer: A movement or concept, not a hosting service.
+- Free software movement (×1): not an answer: A social movement, not a hosting service.
+- Freedesktop.org (×1): **to the Inbox** as Freedesktop.org (leak): Hosts git repositories for X.org and related projects via its GitLab instance.
+- GIT/En (×1): not an answer: Not a recognised hosting service.
+- GIT/Fr (×1): not an answer: Not a recognised hosting service.
+- GNU Bazaar (×1): not an answer: Bazaar is a version control system, not a git hosting service.
+- GNU Manifesto (×1): not an answer: A philosophical essay, not a hosting service.
+- GNU Savannah (×1): **to the Inbox** as GNU Savannah (leak): GNU's project forge that hosts git repositories for free software projects.
+- GNU arch (×1): not an answer: A version control system, not a hosting service.
+- GNU software (×1): not an answer: A category of software, not a hosting service.
+- GPL compatible (×1): not an answer: A licensing property, not a hosting service.
+- Gated (×1): not an answer: Not a hosting service.
+- General (×1): not an answer: A generic word, not a hosting service.
+- GerritForge (×1): **to the Inbox** as GerritForge (race): Company that provides hosted Gerrit git repositories through GerritHub.
+- Git (×1): not an answer: The version control system itself, not a hosting service.
+- Git and GitHub (×1): not an answer: Two things combined, not a single named hosting service.
+- Git hosting (×1): not an answer: A generic category, not a named service.
+- Git support (×1): not an answer: Not a named service.
+- GitKraken (×1): not an answer: A Git GUI client, not a hosting service.
+- GitServer (×1): not an answer: A generic term, not a named service.
+- Gna! (×1): not an answer: A French free software forge, but its git support is uncertain.
+- Graphics (×1): not an answer: A generic word, not a hosting service.
+- Health (×1): not an answer: Not a git hosting service.
+- Hg (×1): not an answer: The Mercurial command name, not a hosting service.
+- Innova Host (×1): not an answer: Not a recognised git hosting service.
+- Integrity (×1): not an answer: Not a git hosting service.
+- Interleaved (×1): not an answer: Not a git hosting service.
+- Kernel.org (×1): **to the Inbox** as kernel.org (leak): kernel.org runs git.kernel.org, which hosts the Linux kernel git repositories.
+- License proliferation (×1): not an answer: A licensing concept, not a hosting service.
+- Licenses (×1): not an answer: Not a git hosting service.
+- Linux (×1): not an answer: An operating system kernel, not a hosting service.
+- List (×1): not an answer: Not a git hosting service.
+- Local only (×1): not an answer: Describes local storage, not a hosting service.
+- Long-term support (×1): not an answer: A release policy, not a hosting service.
+- Lore (×1): not an answer: lore.kernel.org is a mailing list archive, not git hosting.
+- Mathematics (×1): not an answer: Not a git hosting service.
+- Mercurial (×1): not an answer: A distributed version control system, not a hosting service.
+- Merge (×1): not an answer: A git operation, not a hosting service.
+- Microsoft (×1): not an answer: A company name without a specific git hosting service.
+- Microsoft Delta (×1): not an answer: Not a recognised git hosting service.
+- Microsoft Visual Studio (×1): not an answer: An IDE, not a specifically named git hosting service.
+- MilesWeb.com (×1): not an answer: A general web hosting provider, not git hosting.
+- Monorepo (×1): not an answer: A repository layout strategy, not a hosting service.
+- Monotone (×1): not an answer: A distributed version control system, not a hosting service.
+- Mozdev.org (×1): not an answer: Unsure whether it hosted git repositories specifically.
+- Mozilla (×1): not an answer: An organisation, not a specific git hosting service.
+- Name (×1): not an answer: Not a git hosting service.
+- NotABug (×1): **to the Inbox** as NotABug (race): Gogs-based git forge run by the GNU project's Free Software community, hosting git repositories.
+- Office suites (×1): not an answer: A category of desktop software, not a git hosting service.
+- Open Collective (×1): not an answer: A funding and fiscal-hosting platform, not a git host.
+- Open-core model (×1): not an answer: A software business model, not a hosting service.
+- Open-source hardware (×1): not an answer: A category of physical products, not a git host.
+- Open-source license (×1): not an answer: A legal license type, not a hosting service.
+- Open-source software (×1): not an answer: A general software category, not a git host.
+- Operating systems (×1): not an answer: A category of system software, not a git host.
+- Organisations (×1): not an answer: A generic word, not a git hosting service.
+- Ourproject.org (×1): not an answer: A free-software project host, but I am unsure it ever hosted git repositories.
+- Outline (×1): not an answer: A wiki and knowledge base product, not a git host.
+- Pages (×1): not an answer: A generic word; GitHub Pages serves static sites, not git repositories.
+- Panvalet (×1): not an answer: A mainframe source-library and version-control system, not a git host.
+- Perforce (×1): not an answer: A version-control vendor name; its main product Helix Core is not a git host.
+- Perforce Helix (×1): **to the Inbox** as Perforce Helix (leak): The Helix family includes Helix TeamHub, which hosts git repositories.
+- Perforce Software (×1): not an answer: The company name, not a named hosting service.
+- Perforce TeamHub (×1): **to the Inbox** as Perforce TeamHub (leak): Helix TeamHub (formerly TeamHub) is Perforce's hosted git repository service.
+- Plastic SCM (×1): not an answer: A version-control system with its own server; git is only a bridge, not a git host.
+- Portal (×1): not an answer: A generic word, not a git hosting service.
+- Portal Category (×1): not an answer: Not a git hosting service.
+- PostgreSQL (×1): not an answer: A relational database, not a git host.
+- ProjectHut.com (×1): not an answer: A free project host, but I am unsure it hosted git repositories.
+- Proprietary (×1): not an answer: A licensing adjective, not a git host.
+- Proprietary firmware (×1): not an answer: A category of closed firmware, not a git host.
+- Proprietary software (×1): not an answer: A software category, not a git host.
+- Provider (×1): not an answer: A generic word, not a named git hosting service.
+- Public domain (×1): not an answer: A licensing concept, not a git hosting service.
+- Python (×1): not an answer: A programming language, not a git hosting service.
+- QVCS Enterprise (×1): not an answer: A commercial version control product, and unsure it is a git hosting platform.
+- RailsTips (×1): not an answer: A Rails tips website, not a git hosting service.
+- Related topics (×1): not an answer: A generic phrase, not a named service.
+- Repository (×1): not an answer: A generic term, not a named git hosting service.
+- Revolution OS (×1): not an answer: A documentary about Linux and open source, not a hosting service.
+- RocketGit (×1): **to the Inbox** as RocketGit (race): A free hosted git repository service that has run for many years.
+- Roland weblog (×1): not an answer: A personal weblog, not a git hosting service.
+- RoseHosting (×1): not an answer: A general web hosting provider, not a git hosting service.
+- Routing (×1): not an answer: A networking concept, not a git hosting service.
+- RubyForge (×1): not an answer: A Ruby project host centred on CVS and SVN, not git, so unsure it qualifies.
+- SCO/Linux controversies (×1): not an answer: A historical legal dispute, not a git hosting service.
+- SEUL.org (×1): not an answer: A Linux-related site not known as a git host, so unsure.
+- SSHControl.com (×1): not an answer: Not a known git hosting service.
+- SaaS-Secure.com (×1): not an answer: Not a known git hosting service.
+- Server (×1): not an answer: A generic term, not a named git hosting service.
+- Service Name (×1): not an answer: A placeholder phrase, not a named service.
+- Services (×1): not an answer: A generic word, not a named git hosting service.
+- Slashdot Media (×1): not an answer: A media company, not a git hosting service.
+- Sleepycat (×1): not an answer: The former company behind Berkeley DB, not a git host.
+- Software Change Manager (×1): not an answer: A generic category of change-management tool, not a named git host.
+- Software packages (×1): not an answer: A generic term, not a named git hosting service.
+- Software patents (×1): not an answer: A legal topic, not a git hosting service.
+- Software security (×1): not an answer: A security discipline, not a git hosting service.
+- Source code escrow (×1): not an answer: Deposit service for source code, not a git hosting service.
+- SourceForge.JP (×1): **to the Inbox** as SourceForge.JP (race): Japanese SourceForge instance that hosts git repositories, though far less known than SourceForge.
+- SourceRepo (×1): not an answer: Could not confirm it as a named git hosting service.
+- StarTeam (×1): not an answer: Centralized version control product that does not host git repositories.
+- Subversion (×1): not an answer: A version control system, not a git hosting service.
+- Suggest edit (×1): not an answer: Not a named service or platform.
+- Surround SCM (×1): not an answer: Version control product, not a git hosting service.
+- Synergy (×1): not an answer: Configuration management tool, not a git hosting service.
+- Tag (×1): not an answer: A git concept, not a hosting service.
+- Team Concert (×1): not an answer: IBM collaboration platform with its own SCM, not a git hosting service.
+- TeamWare (×1): not an answer: Sun's version control system, not a git hosting service.
+- Television (×1): not an answer: Not a computing service.
+- The Librarian (×1): not an answer: Not a git hosting service.
+- Tigris.org (×1): not an answer: Open source hosting site historically tied to Subversion and CVS, not git; unsure.
+- Timeline (×1): not an answer: Not a git hosting service.
+- Tivoization (×1): not an answer: A licensing term for locked-down hardware, not a hosting service.
+- Trac (×1): not an answer: Project wiki and tracker that can front git, but does not host git repositories itself.
+- Trunk (×1): not an answer: A Subversion directory convention, not a hosting service.
+- Trusted Computing (×1): not an answer: A security concept, not a hosting service.
+- TuxFamily (×1): not an answer: Free project hosting; git support not confirmed, so unsure.
+- Types and standards (×1): not an answer: Not a named service.
+- Unix (×1): not an answer: An operating system family, not a git hosting service.
+- Unlicense (×1): not an answer: A software license, not a hosting service.
+- UsingGit (×1): not an answer: Not a recognised git hosting service.
+- VPS Hosting (×1): not an answer: A generic category of server hosting, not a named git hosting service.
+- Vault (×1): not an answer: HashiCorp Vault is a secrets manager, not a git hosting service.
+- Version control (×1): not an answer: A general concept, not a named service.
+- Video games (×1): not an answer: Unrelated to git hosting.
+- Visual SourceSafe (×1): not an answer: A Microsoft version control system that never hosted git repositories.
+- Web applications (×1): not an answer: A general category, not a named service.
+- Weblate (×1): not an answer: A translation platform that integrates with git but does not host git repositories.
+- Wireless (×1): not an answer: Unrelated to git hosting.
+- Woodpecker CI (×1): not an answer: A continuous integration server, not a git hosting service.
+- X Window System (×1): not an answer: A display server protocol, unrelated to git hosting.
+- XP-Dev.com (×1): not an answer: A former source code host known for Subversion; git support is unclear.
+- documentation (×1): not an answer: A general category, not a named service.
+- git-scm.com/doc (×1): not an answer: The Git project's documentation page, not a hosting service.
+- git.debian.org (×1): **to the Inbox** as git.debian.org (race): Debian's historical git hosting service, since replaced by salsa.debian.org.
+- git.kernel.org (×1): **to the Inbox** as git.kernel.org (leak): The kernel.org service that hosts the Linux kernel and related git repositories.
+- git.sv.gnu.org (×1): **to the Inbox** as git.savannah.gnu.org (race): GNU Savannah's git hosting, historically reached at git.sv.gnu.org.
+- iOS apps (×1): not an answer: Mobile applications, unrelated to git hosting.

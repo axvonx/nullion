@@ -1,0 +1,1806 @@
+# Missed-guess triage: hispanic-latino-computing-pioneer.md (2026-12-07)
+
+## hispanic-latino-computing-pioneer · Name a Hispanic or Latino computing pioneer
+
+- Richard A. Tapia (×1): already in the bank
+- 1991– present (×1): not an answer: A date range, not a person.
+- 2016–present (×1): not an answer: A date range, not a person.
+- 2Slimey (×1): not an answer: A music artist, not a computing figure.
+- 51-star flag (×1): not an answer: A hypothetical flag design, not a person.
+- A. B. Quintanilla III (×1): not an answer: A Tejano music producer, not a computing figure.
+- APA International Humanitarian Award (×1): not an answer: An award, not a person.
+- ASL (×1): not an answer: American Sign Language, not a person.
+- ATF (×1): not an answer: A US federal agency, not a person.
+- AZ (×1): not an answer: The abbreviation for the state of Arizona, not a person.
+- Abortion (×1): not an answer: A medical topic, not a person.
+- Adelita Grijalva (×1): not an answer: A US politician, not a computing figure.
+- Adolfo Fernández Cavada (×1): not an answer: A 19th-century Cuban-born Union Army officer, not a computing figure.
+- Adolfo Figueroa-Viñas (×1): **to the Inbox** (judge unsure) as Adolfo Figueroa-Viñas (heisenbug): I do not recognise this name as a computing figure, so it goes to review.
+- Adriano Espaillat (×1): not an answer: A US congressman, not a computing figure.
+- Advanced Micro Devices (×1): not an answer: A company, not a person.
+- Affluence (×1): not an answer: A concept, not a person.
+- Afghan (×1): not an answer: A nationality, not a person.
+- African (×1): not an answer: A continental or ethnic descriptor, not a person.
+- African American (×1): not an answer: An ethnic descriptor, not a person.
+- African Americans (×1): not an answer: An ethnic descriptor, not a person.
+- African-American (×1): not an answer: An ethnic descriptor, not a person.
+- African-American Jews (×1): not an answer: A group descriptor, not a person.
+- Afroboricua (×1): not an answer: An identity term, not a person.
+- Aging (×1): not an answer: A biological process, not a person.
+- Agriculture (×1): not an answer: A field of human activity, not a person.
+- Agriculture commissioner (×1): not an answer: A job title, not a person.
+- Agustín Stahl (×1): **to the Inbox** (judge unsure) as Agustín Stahl (heisenbug): Not recognised as a computing figure, so it needs review.
+- Air Force (×1): not an answer: A military branch, not a person.
+- Albania (×1): not an answer: A country.
+- Albanian (×1): not an answer: A nationality, not a person.
+- Albert Hammond Jr (×1): not an answer: A musician known for The Strokes, not computing.
+- Albita Rodríguez (×1): not an answer: A Cuban-American singer, not computing.
+- Alexander Argüelles (×1): **to the Inbox** (judge unsure) as Alexander Argüelles (race): Not recognised as a computing figure, so it needs review.
+- Alexandria (×1): not an answer: A city.
+- Alexandria Ocasio-Cortez (×1): not an answer: A politician, not computing.
+- Alfonso Gomez-Rejon (×1): not an answer: A film director, not computing.
+- Alfredo Quiñones-Hinojosa (×1): not an answer: A neurosurgeon, not computing.
+- Algerian (×1): not an answer: A nationality, not a person.
+- Algerian computer scientists (×1): not an answer: A category, not a named individual.
+- Ali (×1): not an answer: A given name with no specific identified person.
+- Ali Guarneros Luna (×1): **to the Inbox** (judge unsure) as Ali Guarneros Luna (heisenbug): Not recognised as a computing figure, so it needs review.
+- Amber L. Hollibaugh (×1): not an answer: A sociologist and activist, not computing.
+- Ambrosio José Gonzales (×1): not an answer: A Cuban-born military figure, not computing.
+- America's Next Top Model (×1): not an answer: A television show.
+- American Century (×1): not an answer: A period or phrase, not a person.
+- American Chemical Society (×1): not an answer: An organisation.
+- American Civil War (×1): not an answer: A historical war.
+- American Dream (×1): not an answer: An ideal, not a person.
+- American English (×1): not an answer: A language variety.
+- American Psychological Association (×1): not an answer: An organisation.
+- American Red Cross (×1): not an answer: An organization, not a person.
+- American Revolution (×1): not an answer: A historical event, not a person.
+- American Revolution War (×1): not an answer: A historical event, not a person.
+- American Southwest (×1): not an answer: A geographic region, not a person.
+- American computer scientists (×1): not an answer: A category, not a named person.
+- American frontier (×1): not an answer: A historical concept, not a person.
+- Americana (×1): not an answer: A cultural term, not a person.
+- Amish (×1): not an answer: A religious community, not a person.
+- Amri Hernandez-Pellerano (×1): **to the Inbox** (judge unsure) as Amri Hernández-Pellerano (heisenbug): I do not recognise this name as a Hispanic computing figure, so it needs review.
+- Amri Hernández-Pellerano (×1): already added to the Inbox earlier in this run: I do not recognise this name as a Hispanic computing figure, so it needs review.
+- Anacani (×1): **to the Inbox** (judge unsure) as Anacani (heisenbug): I do not recognise this name, so it needs review.
+- Andrew Jolivétte (×1): not an answer: He is a sociologist known for work on race and Creole identity, not computing.
+- Angel G. Luévano (×1): **to the Inbox** (judge unsure) as Angel G. Luévano (heisenbug): I do not recognise this name, so it needs review.
+- Angel M. Marchand (×1): **to the Inbox** (judge unsure) as Angel M. Marchand (heisenbug): I do not recognise this name, so it needs review.
+- Anglo-Americans (×1): not an answer: An ethnic group, not a person.
+- Angolan (×1): not an answer: A nationality, not a person.
+- Anjelica Gonzalez (×1): **to the Inbox** (judge unsure) as Anjelica Gonzalez (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Anna Paulina Luna (×1): not an answer: She is a US politician, not a computing figure.
+- Anthony D'Esposito (×1): not an answer: He is a US politician, not a computing figure.
+- Anti-Americanism (×1): not an answer: A political attitude, not a person.
+- Antiguan and Barbudan (×1): not an answer: A nationality, not a person.
+- Antonia Coello Novello (×1): not an answer: She is a physician and former Surgeon General, not a computing figure.
+- Antonio A. Mignucci-Giannoni (×1): **to the Inbox** (judge unsure) as Antonio A. Mignucci-Giannoni (heisenbug): I am not certain of his field, so it needs review.
+- Antonio Fernós-Isern (×1): not an answer: He is a Puerto Rican politician, not a computing figure.
+- Antonio Martínez (×1): **to the Inbox** (judge unsure) as Antonio Martínez (heisenbug): The name is too generic for me to place, so it needs review.
+- Antonio Villaraigosa (×1): not an answer: Mexican-American politician and former Los Angeles mayor, not a computing figure.
+- Antonio de la Torre (×1): not an answer: Spanish actor, not a computing figure.
+- Appalachian (×1): not an answer: Adjective or region name, not a person.
+- Aquatic (×1): not an answer: Adjective, not a person.
+- Arab (×1): not an answer: Ethnicity term, not a person and not Hispanic or Latino.
+- Aracely Quispe Neira (×1): **to the Inbox** (judge unsure) as Aracely Quispe Neira (heisenbug): Name not recognised; cannot confirm computing notability or Wikipedia's Hispanic or Latino classification.
+- Archbishop (×1): not an answer: Ecclesiastical title, not a person.
+- Architecture (×1): not an answer: Field or art form, not a person.
+- Arecibo Observatory (×1): not an answer: Radio observatory in Puerto Rico, a place rather than a person.
+- Argentina (×1): not an answer: Country, not a person.
+- Argentine (×1): not an answer: Nationality adjective, not a named person.
+- Argentine American (×1): not an answer: Ethnic category, not a named person.
+- Argentine Americans (×1): not an answer: Group category, not a named person.
+- Argentine computer scientists (×1): not an answer: Category of people, not a single named instance.
+- Ariel Lugo (×1): not an answer: Notable Ariel Lugo is a Puerto Rican ecologist, not a computing figure.
+- Arkansas (×1): not an answer: US state, not a person.
+- Armed Forces (×1): not an answer: Military institution, not a person.
+- Armed Forces Army (×1): not an answer: Military organisation, not a person.
+- Armenian (×1): not an answer: Nationality or ethnicity, not a person and not Hispanic or Latino.
+- Army (×1): not an answer: Military organisation, not a person.
+- Army Dental Corps (×1): not an answer: Military unit, not a person.
+- Articles of Confederation (×1): not an answer: Historical document, not a person.
+- Articles of Confederation Perpetual Union (×1): not an answer: Historical document title, not a person.
+- Artificial intelligence researchers by nationality (×1): not an answer: Wikipedia category page, not a named person.
+- Asian (×1): not an answer: Continental or ethnic term, not a person and not Hispanic or Latino.
+- Asian Americans (×1): not an answer: An ethnic group, not a person.
+- Asian Hispanic and Latino Americans (×1): not an answer: A demographic group, not a person.
+- Assassination of John F. Kennedy (×1): not an answer: A historical event, not a person.
+- Associate Justices (×1): not an answer: A judicial role, not a person.
+- Association of Hispanic Arts (×1): not an answer: An arts organization, not a person.
+- Assyrian (×1): not an answer: An ethnic group, not a person.
+- Atlanta (×1): not an answer: A city, not a person.
+- Atlanta Silverbacks (×1): not an answer: A soccer team, not a person.
+- Atlético Morelia (×1): not an answer: A football club, not a person.
+- Attack on Pearl Harbor (×1): not an answer: A historical event, not a person.
+- Attack on Pearl Harbor World War II (×1): not an answer: A historical event, not a person.
+- Attorney general (×1): not an answer: A government office, not a person.
+- Auditor/Comptroller (×1): not an answer: An official role, not a person.
+- Augie & Margo Rodriguez (×1): **to the Inbox** (judge unsure) as Augie & Margo Rodriguez (heisenbug): Two named people not recognised as computing figures; needs review.
+- Augusto Rodríguez (×1): **to the Inbox** (judge unsure) as Augusto Rodríguez (heisenbug): Name not recognised as a computing figure; common name needs review.
+- Australia (×1): not an answer: A country, not a person.
+- Australian (×1): not an answer: A nationality, not a person.
+- Australian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Austria (×1): not an answer: A country, not a person.
+- Austrian (×1): not an answer: A nationality, not a person.
+- Austrian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Automotive industry (×1): not an answer: An industry, not a person.
+- Aventura (×1): not an answer: A city in Florida, not a person.
+- Aviation (×1): not an answer: A field, not a person.
+- Azerbaijan (×1): not an answer: A country, not a person.
+- Azerbaijani (×1): not an answer: A nationality, not a person.
+- Azerbaijani computer scientists (×1): not an answer: A category label, not a named person.
+- Añasco (×1): not an answer: A municipality in Puerto Rico, not a person.
+- B-Real (×1): not an answer: Stage name of a rapper, not a computing figure.
+- Babel (×1): not an answer: A JavaScript compiler or Tower of Babel, not a person.
+- Bahamian (×1): not an answer: A nationality, not a person.
+- Baldemar Velasquez (×1): not an answer: A labour leader known for farmworker organising, not computing.
+- Baloch (×1): not an answer: An ethnic group, not a person.
+- Bangladesh (×1): not an answer: A country, not a person.
+- Bangladeshi (×1): not an answer: A nationality, not a person.
+- Bangladeshi computer scientists (×1): not an answer: A category label, not a named person.
+- Banking (×1): not an answer: A financial industry, not a person.
+- Barbadian (×1): not an answer: A nationality, not a person.
+- Bashalde (×1): **to the Inbox** (judge unsure) as Bashalde (heisenbug): Not recognised as a known Hispanic or Latino computing figure, so referred for review.
+- Basque (×1): not an answer: An ethnic group or language, not a person.
+- Battery (×1): not an answer: An electrical device, not a person.
+- Bay of Pigs Invasion (×1): not an answer: A historical military event, not a person.
+- Bayamón (×1): not an answer: A city in Puerto Rico, not a person.
+- Before 1890 (×1): not an answer: A time period, not a person.
+- Before 1890 1890–1945 1946–1991 1991– present (×1): not an answer: A list of time periods, not a person.
+- Belarusian (×1): not an answer: A nationality, not a person.
+- Belarusian computer scientists (×1): not an answer: A category label, not a named person.
+- Belgian (×1): not an answer: A nationality, not a person.
+- Belgian computer scientists (×1): not an answer: A category label, not a named person.
+- Belizean (×1): not an answer: A nationality, not a person.
+- Bengali (×1): not an answer: A language and ethnic group, not a person.
+- Beninese (×1): not an answer: A demonym for people from Benin, not a named individual.
+- Benjamin Alire Sáenz (×1): not an answer: A Mexican American novelist and poet, not notable in computing.
+- Berber (×1): not an answer: An ethnic group of North Africa, not a person.
+- Bermudian (×1): not an answer: A demonym for people from Bermuda, not a named individual.
+- Bhutanese (×1): not an answer: A demonym for people from Bhutan, not a named individual.
+- Big Pun (×1): not an answer: A Puerto Rican American rapper, not notable in computing.
+- Bill of Rights (×1): not an answer: A document of rights, not a person.
+- Bill of Rights civil liberties (×1): not an answer: A phrase about legal rights, not a person.
+- Biochemistry Laboratory (×1): not an answer: A place or institution type, not a person.
+- Biography portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Biology (×1): not an answer: A field of science, not a person.
+- Birth control (×1): not an answer: A medical and social topic, not a person.
+- Bishop (×1): not an answer: A church office, not a named computing pioneer.
+- Bissau-Guinean (×1): not an answer: A demonym for people from Guinea-Bissau, not a named individual.
+- Black Hispanic and Latino Americans (×1): not an answer: A demographic group, not a person.
+- Blanco 4m (×1): **to the Inbox** (judge unsure) as Blanco 4m (heisenbug): Not recognised as a named computing pioneer; needs review.
+- Blaxican (×1): not an answer: A term for Black Mexican identity, not a person.
+- Bolivian (×1): not an answer: A demonym for people from Bolivia, not a named individual.
+- Bolivian American (×1): not an answer: A demonym for a national-origin group, not a named individual.
+- Bolivian Americans (×1): not an answer: A demographic group, not a named individual.
+- Bosnian (×1): not an answer: A demonym for people from Bosnia, not a named individual.
+- Brazil (×1): not an answer: A country, not a person.
+- Brazilian (×1): not an answer: A demonym for people from Brazil, not a named individual.
+- Brazilian American (×1): not an answer: A demonym for a national-origin group, not a named individual.
+- Brazilian Americans (×1): not an answer: A demonym category, not a named person.
+- Brazilian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Britain (×1): not an answer: A country, not a person.
+- Britain England (×1): not an answer: Place names, not a person.
+- British (×1): not an answer: A nationality, not a person.
+- British computer scientists (×1): not an answer: A category of people, not a named individual.
+- Brokeback Mountain (×1): not an answer: A film title.
+- Brooklyn (×1): not an answer: A borough of New York City, not a person.
+- Bulgarian (×1): not an answer: A nationality, not a person.
+- Burmese (×1): not an answer: A nationality or language, not a person.
+- By country or region (×1): not an answer: A category heading, not a person.
+- By event (×1): not an answer: A category heading, not a person.
+- By nationality (×1): not an answer: A category heading, not a person.
+- By occupation (×1): not an answer: A category heading, not a person.
+- By period (×1): not an answer: A category heading, not a person.
+- By sector (×1): not an answer: A category heading, not a person.
+- By sector Agriculture (×1): not an answer: A category heading, not a person.
+- By topic (×1): not an answer: A category heading, not a person.
+- Byzantine Empire (×1): not an answer: A historical state, not a person.
+- C.D. Guadalajara (×1): not an answer: A Mexican football club, not a person.
+- CBP (×1): not an answer: Abbreviation for U.S. Customs and Border Protection, an agency, not a person.
+- CBP USBP (×1): not an answer: U.S. Border Patrol, a government agency, not a person.
+- CERN (×1): not an answer: A research organization, not a person.
+- CIA (×1): not an answer: An intelligence agency, not a person.
+- CMS experiment (×1): not an answer: A particle physics experiment, not a person.
+- CNN (×1): not an answer: A news network, not a person.
+- COVID-19 pandemic (×1): not an answer: A health event, not a person.
+- Cabinet (×1): not an answer: A government body or furniture, not a person.
+- Cajun (×1): not an answer: An ethnic and cultural group, not a person.
+- California (×1): not an answer: A U.S. state, not a person.
+- California State University (×1): not an answer: A university system, not a person.
+- Californio (×1): not an answer: A historical group of people, not a named individual.
+- Cambodian (×1): not an answer: A nationality, not a named person.
+- Cameroonian (×1): not an answer: A nationality, not a named person.
+- Canada (×1): not an answer: A country, not a person.
+- Canadian (×1): not an answer: A nationality, not a named person.
+- Canadian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Canarian (×1): not an answer: A regional identity, not a named person.
+- Candice Michelle (×1): not an answer: A professional wrestler and actress, not known for computing.
+- Capital punishment (×1): not an answer: A legal penalty, not a person.
+- Capitol Police (×1): not an answer: A police force, not a person.
+- Caribbean (×1): not an answer: A geographic region, not a person.
+- Carlos A. Giménez (×1): not an answer: A Miami-Dade politician, not known for computing.
+- Carlos Albizu Miranda (×1): not an answer: A Puerto Rican psychologist and educator, not known for computing.
+- Carlos Albizu University (×1): not an answer: A university, not a person.
+- Carlos Bocanegra (×1): not an answer: A soccer player, not known for computing.
+- Carlos Del Castillo (×1): **to the Inbox** (judge unsure) as Carlos Del Castillo (heisenbug): I do not recognise a computing figure by this name, so a reviewer should check.
+- Carlos E. Chardón (×1): not an answer: A Puerto Rican agronomist, not known for computing.
+- Carlos I. Noriega (×1): **to the Inbox** (judge unsure) as Carlos I. Noriega (heisenbug): I do not recognise a computing figure by this name, so a reviewer should check.
+- Carlos López Estrada (×1): not an answer: A film director, not known for computing.
+- Carmen Contreras-Bozak (×1): **to the Inbox** (judge unsure) as Carmen Contreras-Bozak (race): I do not recognise this name as a computing figure, so a reviewer should check it.
+- Carmen Dominicci (×1): **to the Inbox** (judge unsure) as Carmen Dominicci (race): I do not recognise this name as a computing figure, so a reviewer should check it.
+- Carmen M. Pursifull (×1): **to the Inbox** (judge unsure) as Carmen M. Pursifull (race): I do not recognise this name as a computing figure, so a reviewer should check it.
+- Carolina Herrera (×1): not an answer: Fashion designer, not a computing figure.
+- Carolina RailHawks (×1): not an answer: Soccer club, not a person.
+- Case Western (×1): not an answer: University, not a person.
+- Catalan (×1): not an answer: Language or demonym, not a person.
+- Category (×1): not an answer: Wikipedia navigation term, not a person.
+- Category:American scientists (×1): not an answer: Wikipedia category page, not a person.
+- Category:American scientists by state or territory (×1): not an answer: Wikipedia category page, not a person.
+- Category:American women scientists (×1): not an answer: Wikipedia category page, not a person.
+- Category:Hispanic and Latino American scientists (×1): not an answer: Wikipedia category page, not a person.
+- Category:People by occupation (×1): not an answer: Wikipedia category page, not a person.
+- Category:Scientists by field and nationality (×1): not an answer: Wikipedia category page, not a person.
+- Catherine Cortez Masto (×1): not an answer: US senator, not a computing figure.
+- Catherine Espaillat (×1): not an answer: US politician, not a computing figure.
+- Cayey (×1): not an answer: Puerto Rican municipality, not a person.
+- Cedric Bixler-Zavala (×1): not an answer: Musician, not a computing figure.
+- Celia Alvarez Muñoz (×1): not an answer: Visual artist, not a computing figure.
+- Central (×1): not an answer: Generic term, not a person.
+- Central Intelligence Agency (×1): not an answer: Government agency, not a person.
+- Cesar A. Perales (×1): not an answer: New York politician, not a computing figure.
+- Chamorros (×1): not an answer: Ethnic group, not a person.
+- Charlie Valencia (×1): **to the Inbox** (judge unsure) as Charlie Valencia (race): I do not recognise this name as a computing figure, so a reviewer should check it.
+- Charlie Villanueva (×1): not an answer: NBA player, not a computing figure.
+- Charter (×1): not an answer: A document, not a person.
+- Chavo Guerrero Jr (×1): not an answer: Professional wrestler, not a computing figure.
+- Chayanne (×1): not an answer: Singer and actor, not a computing figure.
+- Chi Chi Rodriguez (×1): not an answer: Professional golfer, not a computing figure.
+- Chicano (×1): not an answer: A cultural identity term, not a person.
+- Chicano Blaxican (×1): not an answer: A identity term, not a person.
+- Chicano Movement (×1): not an answer: A historical social movement, not a person.
+- Chief Justice (×1): not an answer: A judicial title, not a person.
+- Chief justices (×1): not an answer: A judicial title in the plural, not a named person.
+- Chile (×1): not an answer: A country, not a person.
+- Chilean (×1): not an answer: A demonym, not a named person.
+- Chilean American (×1): not an answer: A demographic group, not a named person.
+- Chilean Americans (×1): not an answer: A demographic group, not a named person.
+- Chilean computer scientists (×1): not an answer: A category, not a named individual.
+- China (×1): not an answer: A country, not a person.
+- China inventions (×1): not an answer: A topic, not a person.
+- Chinese (×1): not an answer: A demonym, not a named person.
+- Chinese computer scientists (×1): not an answer: A category, not a named individual.
+- Christian Jimenez (×1): **to the Inbox** (judge unsure) as Christian Jimenez (heisenbug): I do not recognise a notable computing figure by this name.
+- Christianne Meneses Jacobs (×1): **to the Inbox** (judge unsure) as Christianne Meneses Jacobs (heisenbug): I do not recognise a notable computing figure by this name.
+- Christina Aguilera (×1): not an answer: Singer, not a computing figure.
+- Christina Hernández (×1): **to the Inbox** (judge unsure) as Christina Hernández (heisenbug): I do not recognise a notable computing figure by this name.
+- Christina Milian (×1): not an answer: Singer and actress, not a computing figure.
+- Christopher Badano (×1): **to the Inbox** (judge unsure) as Christopher Badano (heisenbug): I do not recognise a notable computing figure by this name.
+- Christopher Columbus (×1): not an answer: Explorer, not a computing figure.
+- Christopher Loria (×1): **to the Inbox** (judge unsure) as Christopher Loria (heisenbug): I don't recognise a computing pioneer by this name, so it goes to review.
+- Christy Turlington (×1): not an answer: She is a supermodel, not a computing figure.
+- Ciencia Puerto Rico (×1): not an answer: It is a science organisation or publication, not a person.
+- Cinema (×1): not an answer: This is a film term, not a person.
+- Cinema Major film studios (×1): not an answer: This is a category of film companies, not a person.
+- Cities (×1): not an answer: This is a generic noun, not a person.
+- City commission government (×1): not an answer: This is a form of municipal government, not a person.
+- City council (×1): not an answer: This is a governing body, not a person.
+- City manager (×1): not an answer: This is a municipal government role, not a person.
+- Civil War (×1): not an answer: This is a historical conflict, not a person.
+- Civil rights movement 1865–1896 (×1): not an answer: This is a historical movement, not a person.
+- Civil service (×1): not an answer: This is a government employment system, not a person.
+- Classification (×1): not an answer: This is a generic concept, not a person.
+- Claudia Benitez-Nelson (×1): not an answer: She is a marine geochemist, not a computing pioneer.
+- Clerk (×1): not an answer: This is a job title, not a person.
+- Climate change (×1): not an answer: This is a scientific phenomenon, not a person.
+- Coast Guard (×1): not an answer: This is a military service, not a person.
+- Coco Lopez (×1): not an answer: This is a brand of cream of coconut, not a person.
+- Coconut industry (×1): not an answer: This is an industry, not a person.
+- Code of Federal Regulations (×1): not an answer: This is a legal reference work, not a person.
+- Cold War (×1): not an answer: This is a historical conflict, not a person.
+- Cold War Korean War (×1): not an answer: This is a pair of historical conflicts, not a person.
+- Colombia (×1): not an answer: This is a country, not a person.
+- Colombian (×1): not an answer: This is an adjective, not a person.
+- Colombian American (×1): not an answer: This is a demonym, not a person.
+- Colombian Americans (×1): not an answer: Wikipedia category for an ethnic group, not a person.
+- Colonial era (×1): not an answer: A historical period, not a person.
+- Colonial era Stamp Act Congress (×1): not an answer: A 1765 historical body, not a person.
+- Colorado (×1): not an answer: A US state, not a person.
+- Columbia (×1): not an answer: A place name or spacecraft, not a person.
+- Columbia University (×1): not an answer: An institution, not a person.
+- Communications (×1): not an answer: A general field or concept, not a person.
+- Communities (×1): not an answer: A generic term, not a person.
+- Communities with Latino majority (×1): not an answer: A category of places, not a person.
+- Companies (×1): not an answer: A generic term, not a person.
+- Comparison of governments (×1): not an answer: A political-science article, not a person.
+- Computer scientists by country (×1): not an answer: A Wikipedia list category, not a person.
+- Computer scientists from Mexico (×1): not an answer: A Wikipedia category, not a person.
+- Computer specialists by nationality (×1): not an answer: A Wikipedia list category, not a person.
+- Confederate Army (×1): not an answer: A historical military force, not a person.
+- Confederation period (×1): not an answer: A historical period, not a person.
+- Congolese (×1): not an answer: A demonym for people from the Congo, not a specific person.
+- Congressional Budget Office (×1): not an answer: A US government agency, not a person.
+- Congressional Hispanic Caucus (×1): not an answer: A US legislative group, not a person.
+- Congressional Hispanic Conference (×1): not an answer: A US legislative group, not a person.
+- Conquistador (×1): not an answer: A historical term for Spanish conquerors, not a computing pioneer.
+- Conquistadores (×1): not an answer: A historical term, not a person.
+- Conquistadors (×1): not an answer: A historical term, not a person.
+- Consolidated city-county (×1): not an answer: A type of local government, not a person.
+- Constitution (×1): not an answer: A governing document, not a person.
+- Constitution drafting and ratification (×1): not an answer: A historical process, not a person.
+- Constitution federalism (×1): not an answer: A political concept, not a person.
+- Contiguous United States (×1): not an answer: A geographic term, not a person.
+- Continental Association (×1): not an answer: A historical body, not a person.
+- Continental Congress (×1): not an answer: A historical body, not a person.
+- Coptic (×1): not an answer: A language or people, not a person.
+- Cornish (×1): not an answer: A language or people, not a person.
+- Corruption (×1): not an answer: An abstract concept, not a person.
+- Corsican immigration to Puerto Rico (×1): not an answer: A historical migration topic, not a person.
+- Cossack (×1): not an answer: A group of people, not a person.
+- Costa Rican American (×1): not an answer: A demonym category, not a named person.
+- Costa Rican Americans (×1): not an answer: A demonym category, not a named person.
+- Coterminous municipality (×1): not an answer: A governmental concept, not a person.
+- Cotton industry (×1): not an answer: An economic sector, not a person.
+- Council–manager government (×1): not an answer: A form of government, not a person.
+- Countries portal (×1): not an answer: A Wikipedia portal page, not a person.
+- County (×1): not an answer: A geographic division, not a person.
+- County executive (×1): not an answer: A government office, not a person.
+- County police departments (×1): not an answer: Organizations, not a person.
+- Courts of appeals (×1): not an answer: A court system, not a person.
+- Courts of appeals list of judges (×1): not an answer: A list page, not a person.
+- Cretaceous-Tertiary extinction event (×1): not an answer: A geological event, not a person.
+- Crime (×1): not an answer: An abstract concept, not a person.
+- Crime incarceration (×1): not an answer: A topic phrase, not a person.
+- Cristina Saralegui (×1): not an answer: Cuban-American television host, not notable in computing.
+- Criticism of government (×1): not an answer: A political concept, not a person.
+- Croatia (×1): not an answer: A country.
+- Croatian (×1): not an answer: A demonym, not a person.
+- Crossing Borders (×1): not an answer: A title or phrase, not a person.
+- Crossover Dreams (×1): not an answer: A title, not a person.
+- Crypto-Judaism (×1): not an answer: A religious practice, not a person.
+- Cuauhtemoc Blanco (×1): not an answer: A footballer and politician, not notable in computing.
+- Cuba (×1): not an answer: A country.
+- Cuban (×1): not an answer: A demonym, not a person.
+- Cuisine (×1): not an answer: A general concept, not a person.
+- Cultural diversity in Puerto Rico (×1): not an answer: A topic, not a person.
+- Culture (×1): not an answer: A general concept, not a person.
+- Currency (×1): not an answer: A general concept, not a person.
+- Cynthia de las Fuentes (×1): **to the Inbox** (judge unsure) as Cynthia de las Fuentes (heisenbug): I do not recognise this name as a computing figure.
+- Cypriot (×1): not an answer: A demonym, not a person.
+- Czech (×1): not an answer: A demonym, not a person.
+- Czech Republic (×1): not an answer: A country.
+- Czech computer scientists (×1): not an answer: A category, not a named person.
+- Cóbana Negra (×1): **to the Inbox** (judge unsure) as Cóbana Negra (heisenbug): I cannot tell whether this is a person or a computing figure.
+- D.C. National Guard (×1): not an answer: A military organisation.
+- DEA (×1): not an answer: The Drug Enforcement Administration, an agency.
+- DJ Kane (×1): not an answer: A music DJ, not notable in computing.
+- DNA (×1): not an answer: A molecule, not a person.
+- Dance (×1): not an answer: An art form, not a person.
+- Daniel Hernandez (×1): **to the Inbox** (judge unsure) as Daniel Hernandez (heisenbug): A common name; I cannot identify a specific notable computing figure.
+- Danish (×1): not an answer: Demonym for a nationality, not a person.
+- Danish Dominican Dominiquais Dutch Dutch West Indian (×1): not an answer: A string of nationality and ethnicity words, not a person.
+- Danish computer scientists (×1): not an answer: A category phrase, not a named person.
+- Dawn of the Dead (×1): not an answer: A horror film title.
+- Declaration of Independence (×1): not an answer: A historical document.
+- Deftones (×1): not an answer: An American rock band.
+- Democratic (×1): not an answer: An adjective or political party term, not a person.
+- Democratic National Committee (×1): not an answer: A political organisation.
+- Democratic backsliding (×1): not an answer: A political science concept, not a person.
+- Demographic (×1): not an answer: An adjective or noun about population groups, not a person.
+- Demographics (×1): not an answer: A statistical concept, not a person.
+- Denmark (×1): not an answer: A country.
+- Development (×1): not an answer: A general term, not a person.
+- Devendra Banhart (×1): not an answer: A singer-songwriter, not notable in computing.
+- Diego E. Hernández (×1): **to the Inbox** (judge unsure) as Diego E. Hernández (heisenbug): Name not recognised; cannot confirm a computing link or Hispanic classification.
+- Diego R. Solís (×1): **to the Inbox** (judge unsure) as Diego R. Solís (heisenbug): Name not recognised; cannot confirm a computing link or Hispanic classification.
+- Diplomatic Security (×1): not an answer: A US State Department bureau, not a person.
+- Director of National Intelligence (×1): not an answer: A US government office, not a person.
+- Disability (×1): not an answer: A general concept, not a person.
+- Discoveries (×1): not an answer: A general noun, not a person.
+- Discoveries chemistry (×1): not an answer: A phrase, not a person.
+- Discrimination (×1): not an answer: A general concept, not a person.
+- Discrimination affirmative action (×1): not an answer: A policy phrase, not a person.
+- District attorney (×1): not an answer: A legal office, not a person.
+- District attorney list (×1): not an answer: A phrase, not a person.
+- District courts (×1): not an answer: A court category, not a person.
+- District courts / Territorial courts list of courts (×1): not an answer: A list of courts, not a person.
+- Dominican (×1): not an answer: A demonym, not a person.
+- Dominican American (×1): not an answer: A demonym, not a person.
+- Dominican Americans (×1): not an answer: A demonym for a group, not a person.
+- Dominiquais (×1): not an answer: A French demonym, not a person.
+- Dr. Juan A. Rivero Zoo (×1): **to the Inbox** (judge unsure) as Juan A. Rivero Zoo (heisenbug): I do not recognise this name as a computing figure, so it goes to review.
+- Driving (×1): not an answer: A activity, not a person.
+- Dryden Flight Research Center (×1): not an answer: A NASA facility, not a person.
+- Dutch (×1): not an answer: A nationality, not a person.
+- Dutch West Indian (×1): not an answer: An ethnic label, not a person.
+- Dutch computer scientists (×1): not an answer: A group description, not a Hispanic or Latino person.
+- Earthquakes (×1): not an answer: A natural phenomenon, not a person.
+- East Coast (×1): not an answer: A geographic region, not a person.
+- Eastern (×1): not an answer: A direction or adjective, not a person.
+- Economic (×1): not an answer: An adjective, not a person.
+- Economic issues (×1): not an answer: A topic, not a person.
+- Economic issues affluence (×1): not an answer: A topic phrase, not a person.
+- Economy (×1): not an answer: A topic, not a person.
+- Ecuadorian (×1): not an answer: A demonym, not a person.
+- Ecuadorian American (×1): not an answer: A demonym, not a person.
+- Ecuadorian Americans (×1): not an answer: A demonym for a group, not a person.
+- Ecuadorian Egyptian English Equatoguinean Eritrean Estonian (×1): not an answer: A list of nationalities, not a person.
+- Edgar Eduardo Castillo (×1): **to the Inbox** (judge unsure) as Edgar Eduardo Castillo (heisenbug): I do not recognise this name as a computing figure, so it goes to review.
+- Eduardo Santiago Delpín (×1): **to the Inbox** (judge unsure) as Eduardo Santiago Delpín (heisenbug): I do not recognise this name as a computing figure, so it goes to review.
+- Education (×1): not an answer: A field of study, not a person.
+- Education attainment (×1): not an answer: A statistical concept, not a person.
+- Educational attainment (×1): not an answer: A statistical concept, not a person.
+- Edward James Olmos (×1): not an answer: An actor, not a computing figure.
+- Egypt (×1): not an answer: A country, not a person.
+- Egyptian (×1): not an answer: A nationality adjective, not a person.
+- Egyptian computer scientists (×1): not an answer: A category, not a named person.
+- Egyptian cotton (×1): not an answer: A textile, not a person.
+- El Paso (×1): not an answer: A city, not a person.
+- Elections (×1): not an answer: A political process, not a person.
+- Elections Electoral College (×1): not an answer: A political institution, not a person.
+- Electoral College (×1): not an answer: A political institution, not a person.
+- Elias Gabriel Galvan (×1): **to the Inbox** (judge unsure) as Elias Gabriel Galvan (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Elisa Marina Alvarado (×1): **to the Inbox** (judge unsure) as Elisa Marina Alvarado (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Elizabeth Avellán (×1): **to the Inbox** (judge unsure) as Elizabeth Avellán (heisenbug): I am not certain of this person's computing work or Wikipedia classification, so a reviewer should check.
+- Elizabeth Vargas (×1): not an answer: Known as a television journalist, not a computing figure.
+- Elmelindo Rodrigues Smith (×1): **to the Inbox** (judge unsure) as Elmelindo Rodrigues Smith (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Elsa Salazar Cade (×1): **to the Inbox** (judge unsure) as Elsa Salazar Cade (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Enectalí Figueroa-Feliciano (×1): **to the Inbox** (judge unsure) as Enectalí Figueroa-Feliciano (heisenbug): I am not certain of this person's computing work or Wikipedia classification, so a reviewer should check.
+- Energy (×1): not an answer: A physical quantity or sector, not a person.
+- Energy policy (×1): not an answer: A policy area, not a person.
+- England (×1): not an answer: A country, not a person.
+- English (×1): not an answer: A language or nationality adjective, not a person.
+- Environment (×1): not an answer: A concept, not a person.
+- Environmental issues (×1): not an answer: A topic, not a person.
+- Environmental issues Environmental movement (×1): not an answer: A topic heading from a Wikipedia page, not a person.
+- Environmental movement (×1): not an answer: A social movement, not a person.
+- Equatoguinean (×1): not an answer: A demonym, not a person.
+- Eritrean (×1): not an answer: A demonym, not a person.
+- Ernesto Gonzalez (×1): **to the Inbox** (judge unsure) as Ernesto Gonzalez (race): I do not recognise a computing pioneer by this name, so a reviewer should check.
+- Estelle Anna Lewis (×1): not an answer: She was a 19th-century American poet, not a computing figure.
+- Estonian (×1): not an answer: A demonym, not a person.
+- Estonian computer scientists (×1): not an answer: A category, not a named person.
+- Ethiopian computer scientists (×1): not an answer: A category, not a named person.
+- European Space Agency (×1): not an answer: An organisation, not a person.
+- Executive (×1): not an answer: A government branch term, not a person.
+- Executive Office (×1): not an answer: A government body, not a person.
+- Executive departments (×1): not an answer: A government category, not a person.
+- Explorer mission (×1): not an answer: A space mission, not a person.
+- Exports (×1): not an answer: An economic term, not a person.
+- External videos (×1): not an answer: A Wikipedia section heading, not a person.
+- Extreme points (×1): not an answer: A mathematical term, not a person.
+- FBI (×1): not an answer: An agency, not a person.
+- Fabolous (×1): not an answer: A rapper, not a computing pioneer.
+- Family (×1): not an answer: A generic word, not a person.
+- Faroese (×1): not an answer: A demonym or language name, not a person.
+- Fashion (×1): not an answer: A generic word, not a person.
+- Fat Joe (×1): not an answer: A rapper, not a computing pioneer.
+- Federal (×1): not an answer: A generic adjective, not a person.
+- Federal District (×1): not an answer: A place or administrative division, not a person.
+- Federal Reserve System (×1): not an answer: An institution, not a person.
+- Federal budget (×1): not an answer: A government fiscal plan, not a person.
+- Federal holidays (×1): not an answer: Days, not a person.
+- Federal law enforcement agencies (×1): not an answer: A category of agencies, not a person.
+- Federal law enforcement agencies ATF (×1): not an answer: An agency, not a person.
+- Federalist Era (×1): not an answer: A historical period, not a person.
+- Federally recognized Alaska Native tribes (×1): not an answer: A group of tribes, not a person.
+- Federally recognized tribes (×1): not an answer: A group of tribes, not a person.
+- Federico Fernández Cavada (×1): not an answer: Known as a 19th-century Cuban-born Union Army officer, not a computing figure.
+- Felix Soto Toro (×1): **to the Inbox** (judge unsure) as Félix Soto Toro (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Feminist Movement (×1): not an answer: A social movement, not a person.
+- Fergie (×1): not an answer: A singer, not a computing figure.
+- Fermín Tangüis (×1): not an answer: Known as a Puerto Rican agronomist and cotton breeder, not a computing figure.
+- Fernando Cabrera (×1): **to the Inbox** (judge unsure) as Fernando Cabrera (heisenbug): The name is too common to identify a specific computing figure, so a reviewer should check.
+- Fernando Caldeiro (×1): **to the Inbox** (judge unsure) as Fernando Caldeiro (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Fernando E. Rodríguez Vargas (×1): **to the Inbox** (judge unsure) as Fernando E. Rodríguez Vargas (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Fernando López Tuero (×1): **to the Inbox** (judge unsure) as Fernando López Tuero (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Fijian (×1): not an answer: An ethnic or national adjective, not a person.
+- Filipino (×1): not an answer: A nationality, not a person.
+- Financial position (×1): not an answer: An accounting concept, not a person.
+- Finnish (×1): not an answer: A nationality, not a person.
+- Finnish computer scientists (×1): not an answer: A group, not a single person.
+- Flag (×1): not an answer: A symbol or object, not a person.
+- Flag list (×1): not an answer: A list, not a person.
+- Floridanos (×1): not an answer: A group term for people, not a named individual.
+- Folklore (×1): not an answer: A genre of traditional stories, not a person.
+- Food safety (×1): not an answer: A topic, not a person.
+- Foreign relations (×1): not an answer: A topic, not a person.
+- Foreign relations foreign policy (×1): not an answer: A topic phrase, not a person.
+- Founding Fathers (×1): not an answer: A historical group, not a computing figure.
+- France (×1): not an answer: A country.
+- France A. Córdova (×1): not an answer: A Mexican-American astrophysicist and NSF director, not a computing pioneer.
+- Francisco García (×1): **to the Inbox** (judge unsure) as Francisco García (heisenbug): Too generic a name to identify a specific computing pioneer without the reviewer's source.
+- Francisco Goldman (×1): not an answer: A novelist and writer, not a computing figure.
+- Franck de Las Mercedes (×1): **to the Inbox** (judge unsure) as Franck de Las Mercedes (heisenbug): I do not recognise this name as a computing pioneer.
+- Franklin Chang-Diaz (×1): not an answer: A Costa Rican-American astronaut and plasma physicist, not a computing pioneer.
+- Fray Angelico Chavez (×1): not an answer: A Franciscan friar and painter, not a computing figure.
+- Frederick Lois Riefkohl (×1): **to the Inbox** (judge unsure) as Frederick Lois Riefkohl (heisenbug): I do not recognise this name as a computing pioneer.
+- French (×1): not an answer: A language or nationality, not a person.
+- French Polynesian (×1): not an answer: A demonym, not a person.
+- French computer scientists (×1): not an answer: A category, not a named person.
+- French immigration to Puerto Rico (×1): not an answer: A historical topic, not a person.
+- French-Canadian (×1): not an answer: A demonym, not a person.
+- Frisian (×1): not an answer: A language or people, not a person.
+- From Dusk till Dawn (×1): not an answer: A film title.
+- Fula (×1): not an answer: An ethnic group and language, not a person.
+- Fusarium vasinfectum (×1): not an answer: A fungal species, not a person.
+- Fuzhou (×1): not an answer: A city in China.
+- Félix Enríquez Alcalá (×1): **to the Inbox** (judge unsure) as Félix Enríquez Alcalá (heisenbug): I do not recognise this name as a computing pioneer.
+- G-Unit (×1): not an answer: A hip-hop group.
+- Gabonese (×1): not an answer: A nationality, not a person.
+- Gabriel Traversari (×1): **to the Inbox** (judge unsure) as Gabriel Traversari (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Gabrieleño (×1): not an answer: The Gabrieleño are a Native American people of California, not a computing figure.
+- Galician (×1): not an answer: A demonym for people from Galicia, not a person.
+- Gambian (×1): not an answer: A demonym for people from The Gambia, not a person.
+- Garifuna (×1): not an answer: An ethnic group, not a person.
+- Genaro Hernandez (×1): not an answer: Known as a boxer, not a computing figure.
+- Geography (×1): not an answer: A academic field, not a person.
+- George A. Romero (×1): not an answer: A film director, not a computing figure, and not Hispanic or Latino.
+- George Santayana (×1): not an answer: A philosopher, not a computing figure.
+- Georgina Garcia Riedel (×1): **to the Inbox** (judge unsure) as Georgina García Riedel (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Geovanny Vicente (×1): **to the Inbox** (judge unsure) as Geovanny Vicente (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Gerard Roland Vela (×1): **to the Inbox** (judge unsure) as Gerard Roland Vela (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- German (×1): not an answer: A demonym, not a person.
+- German computer scientists (×1): not an answer: A category of people, not a named individual.
+- German immigration to Puerto Rico (×1): not an answer: A historical topic, not a person.
+- Germany (×1): not an answer: A country, not a person.
+- Ghanaian (×1): not an answer: A demonym, not a person.
+- Ghanaian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Giannina Braschi (×1): not an answer: Known as a writer, not a computing figure.
+- Gilbert Melendez (×1): not an answer: Known as a mixed martial artist, not a computing figure.
+- Gilberto Santa Rosa (×1): not an answer: Known as a salsa singer, not a computing figure.
+- Gilded Age (×1): not an answer: A historical period, not a person.
+- Girlicious (×1): not an answer: A music group, not a computing figure.
+- Giselle Fernández (×1): not an answer: Known as a television host, not a computing figure.
+- Glenn Research Center (×1): not an answer: A NASA facility, not a person.
+- Goddard Space Flight Center (×1): not an answer: A NASA facility, not a person.
+- Government Accountability Office (×1): not an answer: A federal agency, not a person.
+- Government Publishing Office (×1): not an answer: A federal agency, not a person.
+- Government of Puerto Rico (×1): not an answer: A government body, not a person.
+- Governor (×1): not an answer: A job title, not a named person.
+- Governor list (×1): not an answer: A list of officeholders, not a person.
+- Governor of Maryland (×1): not an answer: A political office, not a person.
+- Governor of Nevada (×1): not an answer: A political office, not a person.
+- Governor of New Mexico (×1): not an answer: A political office, not a person.
+- Grammy (×1): not an answer: A music award, not a person.
+- Great Depression (×1): not an answer: A historical event, not a person.
+- Great Plains (×1): not an answer: A geographic region, not a person.
+- Great Recession (×1): not an answer: An economic event, not a person.
+- Greece (×1): not an answer: A country, not a person.
+- Greek (×1): not an answer: A demonym or language, not a person.
+- Greek computer scientists (×1): not an answer: A category, not a named individual.
+- Greenhouse gas emissions by the United States (×1): not an answer: A topic, not a person.
+- Greenlandic (×1): not an answer: A language or demonym, not a person.
+- Grenadian (×1): not an answer: A demonym, not a person.
+- Groo the Wanderer (×1): not an answer: A comic book character, not a real person.
+- Gualberto Ruaño (×1): **to the Inbox** (judge unsure) as Gualberto Ruaño (heisenbug): A named person I cannot place in computing, so a reviewer should check.
+- Guatemalan (×1): not an answer: A demonym, not a person.
+- Guatemalan American (×1): not an answer: An ethnic group label, not a person.
+- Guatemalan Americans (×1): not an answer: An ethnic group label, not a person.
+- Guatemalan computer scientists (×1): not an answer: A category of people, not a named individual.
+- Guillermina Lozano (×1): **to the Inbox** (judge unsure) as Guillermina Lozano (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Guillermo Linares (×1): **to the Inbox** (judge unsure) as Guillermo Linares (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Guillermo Rigondeaux (×1): not an answer: A Cuban boxer, not a computing figure.
+- Guinean (×1): not an answer: A nationality adjective, not a person.
+- Gujarati (×1): not an answer: A language and ethnic group, not a person.
+- Gulf (×1): not an answer: A geographic feature, not a person.
+- Gulf War (×1): not an answer: A historical military conflict, not a person.
+- Gun politics (×1): not an answer: A political topic, not a person.
+- Gustavo C. Garcia (×1): **to the Inbox** (judge unsure) as Gustavo C. Garcia (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Gustavo Santaolalla (×1): not an answer: An Argentine composer and musician, not a computing figure.
+- Guyanese (×1): not an answer: A nationality adjective, not a person.
+- HI-SEAS (×1): not an answer: A Hawaii space-analogue habitat project, not a person.
+- Haitian (×1): not an answer: A nationality adjective, not a person.
+- Hakka (×1): not an answer: An ethnic group, not a person.
+- Hale–Bopp Comet (×1): not an answer: An astronomical object, not a person.
+- Halifax Resolves (×1): not an answer: A historical document, not a person.
+- Hampton (×1): not an answer: A place name, not a person.
+- Hawaiian home land (×1): not an answer: A legal land category, not a person.
+- Health (×1): not an answer: A general concept, not a person.
+- Health Aging (×1): not an answer: A topic, not a person.
+- Health care finance (×1): not an answer: A topic, not a person.
+- Health care finance Health insurance costs (×1): not an answer: A topic phrase, not a person.
+- Health care prices (×1): not an answer: A topic, not a person.
+- Health insurance (×1): not an answer: A topic, not a person.
+- Health insurance costs (×1): not an answer: A topic, not a person.
+- Healthcare (×1): not an answer: A topic, not a person.
+- Healthcare Abortion (×1): not an answer: A topic, not a person.
+- Hector P. Garcia (×1): not an answer: Héctor P. García was a physician and civil rights activist, not a computing figure.
+- Helen Arteaga Landaverde (×1): **to the Inbox** (judge unsure) as Helen Arteaga Landaverde (heisenbug): I do not recognise this name as a computing figure, so it goes to review.
+- Helen Rodríguez Trías (×1): not an answer: She was a pediatrician and public health leader, not a computing figure.
+- Helen Rodríguez-Trías (×1): not an answer: She was a pediatrician and public health leader, not a computing figure.
+- Hispanic (×1): not an answer: An ethnic label, not a person.
+- Hispanic and Latino (×1): not an answer: An ethnic label, not a person.
+- Hispanic and Latino Admirals in the United States Navy (×1): not an answer: A Wikipedia category, not a person.
+- Hispanic and Latino American physicists (×1): not an answer: A Wikipedia category, not a person.
+- Hispanic and Latino American social scientists (×1): not an answer: A Wikipedia category, not a person.
+- Hispanic and Latino American women scientists (×1): not an answer: A Wikipedia category, not a person.
+- Hispanic and Latino American writers (×1): not an answer: A Wikipedia category, not a person.
+- Hispanic and Latino Americans (×1): not an answer: An ethnic group, not a person.
+- Hispanics and Latinos in the American Civil War (×1): not an answer: A Wikipedia category, not a person.
+- Hispanics and Latinos in the United States Air Force (×1): not an answer: A Wikipedia category, not a person.
+- Hispanics and Latinos in the United States Coast Guard (×1): not an answer: A Wikipedia category, not a person.
+- Hispanics and Latinos in the United States Marine Corps (×1): not an answer: A Wikipedia category, not a person.
+- Hispanics and Latinos in the United States Navy (×1): not an answer: A Wikipedia category, not a person.
+- Hispanos (×1): not an answer: A term for Hispanic New Mexicans, not a person.
+- Historic inventions (×1): not an answer: A topic, not a person.
+- Historic inventions Sub-Saharan African (×1): not an answer: A topic, not a person.
+- History of Mexican Americans (×1): not an answer: A topic, not a person.
+- History of United States patent law (×1): not an answer: A topic, not a person.
+- History of women in Puerto Rico (×1): not an answer: A historical topic, not a person.
+- Hmong (×1): not an answer: An ethnic group, not a person.
+- Hoklo (×1): not an answer: An ethnic group, not a person.
+- Holidays (×1): not an answer: A general concept, not a person.
+- Holidays Federal holidays (×1): not an answer: A general concept, not a person.
+- Homelessness (×1): not an answer: A social condition, not a person.
+- Homeownership (×1): not an answer: A social concept, not a person.
+- Honduran (×1): not an answer: A demonym, not a named person.
+- Honduran American (×1): not an answer: A demonym category, not a named person.
+- Honduran Americans (×1): not an answer: A demonym category, not a named person.
+- Hongkonger (×1): not an answer: A demonym, not a named person.
+- Hospice care (×1): not an answer: A medical service, not a person.
+- House of Representatives (×1): not an answer: A legislative body, not a person.
+- House of Representatives current members (×1): not an answer: A list of politicians, not a computing pioneer.
+- Household income (×1): not an answer: An economic measure, not a person.
+- Housing (×1): not an answer: A general concept, not a person.
+- Human rights (×1): not an answer: A general concept, not a person.
+- Humbert Roque Versace (×1): **to the Inbox** (judge unsure) as Humbert Roque Versace (race): A possible Puerto Rican-born computing figure I cannot verify, so it goes to a reviewer.
+- Hungarian (×1): not an answer: A demonym, not a named person.
+- Hungarian computer scientists (×1): not an answer: A category, not a named person.
+- Hunger (×1): not an answer: A general concept, not a person.
+- Hutchinson (×1): not an answer: A bare surname with no known Hispanic computing pioneer behind it.
+- Héctor Andrés Negroni (×1): **to the Inbox** (judge unsure) as Héctor Andrés Negroni (race): A name I do not recognise in computing, so it goes to a reviewer.
+- Héctor Santiago-Colón (×1): **to the Inbox** (judge unsure) as Héctor Santiago-Colón (race): A name I do not recognise in computing, so it goes to a reviewer.
+- IBF (×1): not an answer: An abbreviation for a boxing organisation, not a person.
+- ICE (×1): not an answer: An agency or acronym, not a person.
+- Ibibio (×1): not an answer: An ethnic group in Nigeria, not a person.
+- Icelandic (×1): not an answer: A nationality or language, not a person.
+- Icelandic computer scientists (×1): not an answer: A category of people, not a named individual.
+- Ideologies (×1): not an answer: A general concept, not a person.
+- Ideologies Anti-Americanism (×1): not an answer: A political concept, not a person.
+- Igbo (×1): not an answer: An ethnic group in Nigeria, not a person.
+- Immigrant health care (×1): not an answer: A policy topic, not a person.
+- Immigration (×1): not an answer: A social process, not a person.
+- Immigration illegal (×1): not an answer: A policy topic, not a person.
+- Imperial presidency (×1): not an answer: A political concept, not a person.
+- Imperialism (×1): not an answer: A political concept, not a person.
+- Income inequality (×1): not an answer: An economic concept, not a person.
+- Independent Spirit John Cassavetes Award (×1): not an answer: A film award, not a person.
+- Independent agencies (×1): not an answer: A government institution type, not a person.
+- Independent city (×1): not an answer: A type of municipality, not a person.
+- India (×1): not an answer: A country, not a person.
+- Indian (×1): not an answer: A demonym or ethnicity, not a named person.
+- Indian Wars (×1): not an answer: Historical conflicts, not a person.
+- Indian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Indian reservation (×1): not an answer: A land designation, not a person.
+- Indian reservation list (×1): not an answer: A list article, not a person.
+- Indian reservations (×1): not an answer: Land designations, not a person.
+- Indigenous languages (×1): not an answer: A linguistic category, not a person.
+- Indigenous languages of Latin America (×1): not an answer: A linguistic category, not a person.
+- Indo-Caribbean (×1): not an answer: An ethnic group, not a person.
+- Indo-Fijian (×1): not an answer: An ethnic group, not a person.
+- Indonesia (×1): not an answer: A country, not a person.
+- Indonesian (×1): not an answer: A demonym, not a person.
+- Indonesian computer scientists (×1): not an answer: A category, not a named person.
+- Indus Valley (×1): not an answer: A place, not a person.
+- Information theorists by nationality (×1): not an answer: A Wikipedia category, not a named person.
+- Ingrid Montes (×1): **to the Inbox** (judge unsure) as Ingrid Montes (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Inspectors general (×1): not an answer: A government role, not a named person.
+- Institute of Electrical and Electronics Engineers (×1): not an answer: An organisation, not a person.
+- Insurance (×1): not an answer: An industry, not a person.
+- Insurance commissioner (×1): not an answer: A government role, not a person.
+- Intelligence Community (×1): not an answer: A group of agencies, not a person.
+- Intelligence Community Director of National Intelligence (×1): not an answer: A government office, not a person.
+- International Council on Systems Engineering (×1): not an answer: An organisation, not a person.
+- International Federation of the Red Cross (×1): not an answer: An organisation, not a person.
+- International Space Station (×1): not an answer: A spacecraft, not a person.
+- Intocable (×1): not an answer: A music band, not a person.
+- Inventions (×1): not an answer: A category of things, not a person.
+- Inventors (×1): not an answer: A category, not a named person.
+- Iranian (×1): not an answer: A demonym, not a person.
+- Iranian computer scientists (×1): not an answer: A category, not a named person.
+- Iraq War (×1): not an answer: A conflict, not a person.
+- Iraqi (×1): not an answer: A demonym, not a person.
+- Ireland (×1): not an answer: A country, not a person.
+- Irish (×1): not an answer: Nationality or ethnicity term, not a person.
+- Irish Travellers (×1): not an answer: An ethnic group, not a person.
+- Irish computer scientists (×1): not an answer: A category, not a named person.
+- Irish immigration to Puerto Rico (×1): not an answer: A historical topic, not a person.
+- Isaac González Martínez (×1): **to the Inbox** (judge unsure) as Isaac González Martínez (heisenbug): Unrecognised as a computing figure, so it needs review.
+- Islamophobia (×1): not an answer: A concept, not a person.
+- Islands (×1): not an answer: A geographic term, not a person.
+- Isleño (×1): not an answer: An ethnic term, not a named person.
+- Isleños of Louisiana (×1): not an answer: An ethnic group, not a person.
+- Ismael Valenzuela (×1): **to the Inbox** (judge unsure) as Ismael Valenzuela (heisenbug): Unrecognised as a computing figure, so it needs review.
+- Israeli (×1): not an answer: Nationality term, not Hispanic or Latino and not a person.
+- Israeli computer scientists (×1): not an answer: A category, not a named person.
+- Issues (×1): not an answer: Not a person.
+- Italian (×1): not an answer: Nationality term, not Hispanic or Latino and not a person.
+- Italian computer scientists (×1): not an answer: A category, not a named person.
+- Italy (×1): not an answer: A country, not a person.
+- Iu Mien (×1): not an answer: An ethnic group, not a person.
+- Ivorian (×1): not an answer: Nationality term, not a person.
+- Iván González Cancel (×1): **to the Inbox** (judge unsure) as Iván González Cancel (heisenbug): Unrecognised as a computing figure, so it needs review.
+- JSTOR (×1): not an answer: A digital library service, not a person.
+- Jacqueline Alemany (×1): **to the Inbox** (judge unsure) as Jacqueline Alemany (heisenbug): Unrecognised as a computing figure, so it needs review.
+- Jamaica (×1): not an answer: A country, not a person.
+- Jamaican (×1): not an answer: Nationality term, not Hispanic or Latino and not a person.
+- Jamaican Japanese Jews Jordanian (×1): not an answer: A run of unrelated nationality and ethnic terms, not a person.
+- Jane's Addiction (×1): not an answer: A rock band, not a person.
+- Japan (×1): not an answer: A country, not a person.
+- Japanese (×1): not an answer: A nationality, not a person, and not Hispanic or Latino.
+- Japanese computer scientists (×1): not an answer: A category, not a named person, and not Hispanic or Latino.
+- Jaslene Gonzalez (×1): **to the Inbox** (judge unsure) as Jaslene Gonzalez (heisenbug): I do not recognise a computing figure by this name.
+- Jaume Collet-Serra (×1): not an answer: A film director, not a computing pioneer.
+- Jean-Michel Basquiat (×1): not an answer: An artist, not a computing pioneer.
+- Jeannie Ortega singer (×1): not an answer: A singer, not a computing pioneer.
+- Jennifer Fuentes (×1): **to the Inbox** (judge unsure) as Jennifer Fuentes (heisenbug): I do not recognise a computing figure by this name.
+- Jennifer Holmgren (×1): **to the Inbox** (judge unsure) as Jennifer Holmgren (heisenbug): I do not recognise a computing figure by this name.
+- Jessica Hagedorn (×1): not an answer: A writer and performer, not a computing pioneer.
+- Jesús Salvador Treviño (×1): not an answer: A filmmaker and television director, not a computing pioneer.
+- Jews (×1): not an answer: A religious and ethnic group, not a person.
+- Jimmy Santiago Baca (×1): not an answer: A poet and writer, not a computing pioneer.
+- Jo-Ann Feigofsky Burdian (×1): **to the Inbox** (judge unsure) as Jo-Ann Feigofsky Burdian (heisenbug): I do not recognise a computing figure by this name, and it does not suggest a Hispanic or Latino person.
+- John August Swanson (×1): not an answer: An artist, not a computing pioneer.
+- Johnson Space Center (×1): not an answer: A NASA facility, not a person.
+- Jonathan Bornstein (×1): not an answer: A soccer player, not a computing pioneer.
+- Jordanian (×1): not an answer: A nationality, not a person, and not Hispanic or Latino.
+- Jose "Pepi" Diaz (×1): **to the Inbox** (judge unsure) as Jose "Pepi" Diaz (heisenbug): I do not recognise a computing figure by this name.
+- Jose "Piculin" Ortiz (×1): **to the Inbox** (judge unsure) as Jose "Piculin" Ortiz (heisenbug): I do not recognise a computing figure by this name.
+- Jose Burciaga Jr (×1): **to the Inbox** (judge unsure) as Jose Burciaga Jr (heisenbug): I do not recognise him as a computing figure.
+- Jose Diaz-Balart (×1): not an answer: A television journalist and news anchor, not a computing pioneer.
+- Jose Luis Valenzuela (×1): **to the Inbox** (judge unsure) as Jose Luis Valenzuela (heisenbug): I do not recognise a computing figure by this name.
+- Joseline Peña-Melnyk (×1): **to the Inbox** (judge unsure) as Joseline Peña-Melnyk (heisenbug): I do not recognise a computing figure by this name.
+- Joseph A. Unanue (×1): not an answer: A food-company executive, not a computing pioneer.
+- Joseph B. Avilés (×1): **to the Inbox** (judge unsure) as Joseph B. Avilés (heisenbug): Not recognised as a computing figure; needs review.
+- Joseph H. De Castro (×1): **to the Inbox** (judge unsure) as Joseph H. De Castro (heisenbug): Not recognised as a computing figure; needs review.
+- Joseph M. Acaba (×1): not an answer: Known as a NASA astronaut, not a computing pioneer.
+- Joseph O. Prewitt Díaz (×1): **to the Inbox** (judge unsure) as Joseph O. Prewitt Díaz (heisenbug): Possibly a Puerto Rican computing researcher, but not confirmed; needs review.
+- José Agustín Quintero (×1): **to the Inbox** (judge unsure) as José Agustín Quintero (heisenbug): Not recognised as a computing figure; needs review.
+- José Antonio Páez (×1): not an answer: Known as a Venezuelan independence general and president, not computing.
+- José F. Cordero (×1): **to the Inbox** (judge unsure) as José F. Cordero (heisenbug): Not recognised as a computing figure; needs review.
+- José Francisco Torres (×1): **to the Inbox** (judge unsure) as José Francisco Torres (heisenbug): Not recognised as a computing figure; needs review.
+- José Leandro Montalvo Guenard (×1): **to the Inbox** (judge unsure) as José Leandro Montalvo Guenard (heisenbug): Not recognised as a computing figure; needs review.
+- José Luis Jair Soria (×1): **to the Inbox** (judge unsure) as José Luis Jair Soria (heisenbug): Not recognised as a computing figure; needs review.
+- José M. Cabanillas (×1): **to the Inbox** (judge unsure) as José M. Cabanillas (heisenbug): Not recognised as a computing figure; needs review.
+- José Manuel Hernández (×1): **to the Inbox** (judge unsure) as José Manuel Hernández (heisenbug): Common name, not recognised as a computing figure; needs review.
+- Juan A. Rivero (×1): **to the Inbox** (judge unsure) as Juan A. Rivero (heisenbug): Not recognised as a computing figure; needs review.
+- Juan Manuel Lopez (×1): **to the Inbox** (judge unsure) as Juan Manuel Lopez (heisenbug): Common name, not recognised as a computing figure; needs review.
+- Juan Pablo Montoya (×1): not an answer: Known as a racing driver, not computing.
+- Juan Ponce de León (×1): not an answer: Known as a 16th-century Spanish explorer, not computing.
+- Juan Ponce de León II (×1): not an answer: Not a computing figure; a historical Spanish-colonial name.
+- Juan R. Cruz (×1): **to the Inbox** (judge unsure) as Juan R. Cruz (heisenbug): Not recognised as a computing figure; needs review.
+- Juanes (×1): not an answer: Known as a Colombian musician, not computing.
+- Judicial (×1): not an answer: A common adjective, not a person.
+- Judith Ortiz Cofer (×1): not an answer: Known as a Puerto Rican-American writer, not computing.
+- Julio Hernández Cordón (×1): **to the Inbox** (judge unsure) as Julio Hernández Cordón (heisenbug): Not recognised as a computing figure; needs review.
+- Julissa Ferreras (×1): not an answer: Known as a New York politician, not computing.
+- Julius Peter Garesché (×1): not an answer: Known as a 19th-century US Army officer, not Hispanic or computing.
+- Kalmyk (×1): not an answer: An ethnic group and language, not a person.
+- Karen (×1): not an answer: A common first name, not a notable computing figure.
+- Karl-Anthony Towns (×1): not an answer: A professional basketball player, not a computing figure.
+- Kashubian (×1): not an answer: A Slavic ethnic group and language, not a person.
+- Kazakh (×1): not an answer: An ethnic group, not a person.
+- Kellie Ann Jurado (×1): **to the Inbox** (judge unsure) as Kellie Ann Jurado (race): I do not recognise this as a notable computing figure, so it needs review.
+- Kellogg Foundation National Fellowship (×1): not an answer: A grant programme, not a person.
+- Kenyan (×1): not an answer: A nationality, not a person.
+- Kenyan computer scientists (×1): not an answer: A category, not a named individual.
+- Killed by their own invention (×1): not an answer: A phrase or joke, not a named person.
+- Kimberly Guilfoyle (×1): not an answer: A political commentator, not a computing figure.
+- Kittian and Nevisian (×1): not an answer: A demonym for people of Saint Kitts and Nevis, not a person.
+- Korea (×1): not an answer: A country or region, not a person.
+- Korea North Korea (×1): not an answer: Page text, not a person.
+- Korean (×1): not an answer: A nationality, not a person.
+- Korean War (×1): not an answer: A historical war, not a person.
+- Kumbia All Starz (×1): not an answer: A music group, not a computing figure.
+- Kurdish (×1): not an answer: An ethnic group and language, not a person.
+- Kuwaiti (×1): not an answer: A nationality, not a person.
+- Kyrgyz (×1): not an answer: An ethnic group, not a person.
+- LGBTQ Movement (×1): not an answer: A social movement, not a person.
+- LGBTQ rights (×1): not an answer: A social cause, not a person.
+- LHC (×1): not an answer: The Large Hadron Collider, a machine, not a person.
+- LIDOM (×1): not an answer: The Dominican professional baseball league, not a person.
+- LULAC (×1): not an answer: An advocacy organisation, not a person.
+- LVBP (×1): not an answer: The Venezuelan professional baseball league, not a person.
+- La Lupe (×1): not an answer: A Cuban singer, not a computing figure.
+- Labor unions (×1): not an answer: An organisation type, not a person.
+- Lactobacillus (×1): not an answer: A genus of bacteria.
+- Ladrón que roba a ladrón (×1): not an answer: A Spanish proverb, not a person.
+- Langley Research Center (×1): not an answer: A NASA facility, not a person.
+- Languages American English (×1): not an answer: Not a person; a malformed phrase.
+- Laotian (×1): not an answer: A nationality adjective, not a person.
+- Latin music in the United States (×1): not an answer: A music topic, not a person.
+- Latino American politics (×1): not an answer: A political topic, not a person.
+- Latino Americans (×1): not an answer: A demographic group, not an individual.
+- Latvian (×1): not an answer: A nationality adjective, not a person.
+- Latvian computer scientists (×1): not an answer: A category, not a named individual.
+- Laurie Hernandez (×1): not an answer: A gymnast, not a computing figure.
+- Law (×1): not an answer: A general concept, not a person.
+- Lawrence (×1): not an answer: A given name or place, not a named computing pioneer.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate text.
+- Lebanese (×1): not an answer: A nationality adjective, not a person.
+- Lebanese computer scientists (×1): not an answer: A category, not a named individual.
+- Lee Resolution (×1): not an answer: A historical resolution, not a person.
+- Legislative (×1): not an answer: An adjective, not a person.
+- Leidos (×1): not an answer: A company, not a person.
+- Lemelson Foundation (×1): not an answer: A foundation, not a person.
+- Lemelson–MIT Prize (×1): not an answer: A prize, not a person.
+- Lester Martínez López (×1): **to the Inbox** (judge unsure) as Lester Martínez López (race): I don't recognise this name well enough to confirm a computing link, so it goes to review.
+- Liberian (×1): not an answer: A nationality adjective, not a person.
+- Libraries (×1): not an answer: A generic term for collections of books, not a person.
+- Library of Congress (×1): not an answer: An institution, not a person.
+- Libyan (×1): not an answer: A nationality, not a person.
+- Liechtensteiner (×1): not an answer: A nationality, not a person.
+- Lieutenant Governor of Florida (×1): not an answer: A political office, not a person.
+- Lieutenant Governor of New Mexico (×1): not an answer: A political office, not a person.
+- Lieutenant Governor of New York (×1): not an answer: A political office, not a person.
+- Lieutenant Governor of Rhode Island (×1): not an answer: A political office, not a person.
+- Lieutenant governor (×1): not an answer: A political office, not a person.
+- Lieutenant governor list (×1): not an answer: A list page, not a person.
+- Life expectancy (×1): not an answer: A demographic concept, not a person.
+- Lil Rob (×1): not an answer: A rapper, not a computing pioneer.
+- Linda Chavez-Thompson (×1): not an answer: A labour leader, not a computing pioneer.
+- Linda García Cubero (×1): **to the Inbox** (judge unsure) as Linda García Cubero (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Lissette Martinez (×1): **to the Inbox** (judge unsure) as Lissette Martinez (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- List of African American inventors and scientists (×1): not an answer: A list page, not a person.
+- List of Argentine Americans (×1): not an answer: A list page, not a person.
+- List of Bolivian Americans (×1): not an answer: A list page, not a person.
+- List of Brazilian Americans (×1): not an answer: A list page, not a person.
+- List of Colombian Americans (×1): not an answer: A list page, not a person.
+- List of Cuban Americans (×1): not an answer: A list page, not a person.
+- List of Dominican Americans (×1): not an answer: A list page, not a person.
+- List of Hispanic and Latin American Britons (×1): not an answer: A list page, not a person.
+- List of Hispanic and Latino American actors (×1): not an answer: A list page, not a person.
+- List of Hispanic and Latino Americans (×1): not an answer: A list page, not a person.
+- List of Hispanic and Latino Medal of Honor recipients (×1): not an answer: A Wikipedia list page, not a person.
+- List of Latin Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Major League Baseball players from Puerto Rico (×1): not an answer: A Wikipedia list page, not a person.
+- List of Mexican Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Nicaraguan Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Puerto Ricans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Puerto Ricans in the United States Space Program (×1): not an answer: A Wikipedia list page, not a person.
+- List of Salvadoran Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Spanish Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of Stateside Puerto Ricans (×1): not an answer: A list title, not a person.
+- List of Venezuelan Americans (×1): not an answer: A Wikipedia list page, not a person.
+- List of counties and county equivalents (×1): not an answer: A list page, not a person.
+- List of inventors killed by their own inventions (×1): not an answer: A list page, not a person.
+- List of legislators (×1): not an answer: A list page, not a person.
+- List of legislatures (×1): not an answer: A list page, not a person.
+- List of prolific inventors (×1): not an answer: A list page, not a person.
+- Lists of Americans (×1): not an answer: A list page, not a person.
+- Literature (×1): not an answer: A common noun, not a person.
+- Lithuanian (×1): not an answer: A nationality adjective, not a person.
+- Lithuanian American (×1): not an answer: An ethnic-group label, not a person.
+- Lloyd Monserratt (×1): **to the Inbox** (judge unsure) as Lloyd Monserratt (heisenbug): I do not recognise this name as a computing figure, so a reviewer should check.
+- Local (×1): not an answer: A generic word, not a person.
+- Longest rivers Arkansas (×1): not an answer: A phrase about geography, not a person.
+- Loreta Janeta Velazquez (×1): not an answer: A Cuban-American 19th-century soldier and author, not a computing figure.
+- Lori Chavez-DeRemer (×1): not an answer: A US politician (Labor Secretary), not a computing figure.
+- Lorraine Cortés-Vázquez (×1): **to the Inbox** (judge unsure) as Lorraine Cortés-Vázquez (race): I cannot confirm she is a computing pioneer or how Wikipedia classifies her.
+- Los Lonely Boys R&B (×1): not an answer: A band, not a person in computing.
+- Lost inventions (×1): not an answer: A phrase, not a person.
+- Louisiana Creole (×1): not an answer: A language and cultural group, not a person.
+- Louisiana Isleños (×1): not an answer: An ethnic group, not a person.
+- Louisiana State University (×1): not an answer: A university, not a person.
+- Lourdes Portillo (×1): not an answer: A filmmaker, not a computing pioneer.
+- Lowrider (×1): not an answer: A car culture term, not a person.
+- Luis Walter Alvarez (×1): **to the Inbox** (judge unsure) as Luis Walter Alvarez (race): A physicist of Spanish descent, but I cannot tell whether he counts as a computing pioneer.
+- Luis de la Garza (×1): **to the Inbox** (judge unsure) as Luis de la Garza (race): I do not recognise him as a computing pioneer.
+- Lumidee (×1): not an answer: A singer, not a computing pioneer.
+- Lunar Module Eagle (×1): not an answer: A spacecraft, not a person.
+- Luxembourg (×1): not an answer: A country, not a person.
+- Lydia Villa-Komaroff (×1): not an answer: A molecular biologist, not a computing pioneer.
+- M. Angélica Salazar Aguilar (×1): **to the Inbox** (judge unsure) as M. Angélica Salazar Aguilar (heisenbug): I do not recognise her as a computing pioneer.
+- MALDEF (×1): not an answer: An advocacy organisation, not a person.
+- MEChA (×1): not an answer: A student organisation, not a person.
+- MLB (×1): not an answer: An abbreviation for a sports league, not a person.
+- MLS (×1): not an answer: An abbreviation for a sports league, not a person.
+- MacArthur Fellow (×1): not an answer: An award title, not a person.
+- Macedonian (×1): not an answer: A nationality, not a person.
+- Magdalena Bezanilla (×1): not an answer: A plant cell biologist, not a computing pioneer.
+- Maggie Rodriguez (×1): not an answer: A television journalist, not a computing pioneer.
+- Maggie Rodriguez television journalist (×1): not an answer: A television journalist, not a computing pioneer.
+- Major League Soccer (×1): not an answer: A sports league, not a person.
+- Major film studios (×1): not an answer: A category of companies, not a person.
+- Malawian (×1): not an answer: A nationality, not a named person.
+- Malawian computer scientists (×1): not an answer: A category, not a named person.
+- Malayali (×1): not an answer: An ethnic group, not a named person.
+- Malaysia (×1): not an answer: A country, not a person.
+- Malaysian (×1): not an answer: A nationality, not a named person.
+- Maldivian (×1): not an answer: A nationality, not a named person.
+- Maldivian computer scientists (×1): not an answer: A category, not a named person.
+- Malian (×1): not an answer: A nationality, not a named person.
+- Maltese (×1): not an answer: A nationality, not a named person.
+- Manuel Martínez Maldonado (×1): **to the Inbox** (judge unsure) as Manuel Martínez Maldonado (race): Possibly a Spanish-speaking learning-analytics researcher, but I cannot confirm a computing role or Wikipedia classification.
+- Manufacturing (×1): not an answer: An industry, not a person.
+- Manx (×1): not an answer: A people or language of the Isle of Man, not a person.
+- Margaret Werner-Washburne (×1): not an answer: Known as a microbiologist, not a computing pioneer.
+- Margaret Zoila Dominguez (×1): **to the Inbox** (judge unsure) as Margaret Zoila Dominguez (race): I do not recognise this name as a computing figure, so I cannot confirm membership.
+- Maria Elena Lagomasino (×1): not an answer: Known as a banker and financial executive, not a computing pioneer.
+- Maria Elvira Salazar (×1): not an answer: Known as a U.S. politician and journalist, not a computing pioneer.
+- Maria Vizcarrondo-De Soto (×1): **to the Inbox** (judge unsure) as Maria Vizcarrondo-De Soto (heisenbug): I do not recognise this name as a computing figure, so I cannot confirm membership.
+- Mariana J. Kaplan (×1): **to the Inbox** (judge unsure) as Mariana J. Kaplan (heisenbug): I do not recognise this name as a computing figure, so I cannot confirm membership.
+- Mariani family (×1): not an answer: A family, not a computing pioneer.
+- Mariano A. Garcia-Blanco (×1): not an answer: Known as a biomedical researcher, not a computing pioneer.
+- Marie Gluesenkamp Perez (×1): not an answer: A U.S. politician, not a computing pioneer.
+- Marine Corps (×1): not an answer: A military branch, not a person.
+- Mario Díaz-Balart (×1): not an answer: A U.S. politician, not a computing pioneer.
+- Marion Frederic Ramírez de Arellano (×1): **to the Inbox** (judge unsure) as Marion Frederic Ramírez de Arellano (heisenbug): I do not recognise this name as a computing figure, so I cannot confirm membership.
+- Maritza Sáenz Ryan (×1): **to the Inbox** (judge unsure) as Maritza Sáenz Ryan (heisenbug): I do not recognise this name as a computing pioneer, so it goes to review.
+- Marshallese (×1): not an answer: A demonym for people of the Marshall Islands, not a person.
+- Marshals (×1): not an answer: Refers to law enforcement officers such as the US Marshals, not a computing pioneer.
+- Martha E. Bernal (×1): not an answer: Known as a clinical psychologist, not a computing figure.
+- Martika (×1): not an answer: A singer, not a computing figure.
+- Maryland House of Delegates (×1): not an answer: A legislative body, not a person.
+- María Antonieta Collins (×1): not an answer: A Mexican television host, not a computing figure.
+- María Celeste Arrarás (×1): not an answer: A Puerto Rican television journalist, not a computing figure.
+- María Cordero Hardy (×1): **to the Inbox** (judge unsure) as María Cordero Hardy (heisenbug): I do not recognise this name as a computing pioneer, so it goes to review.
+- María Elena Salinas (×1): not an answer: A journalist known for broadcasting, not computing.
+- María Elvira Salazar (×1): not an answer: A US congresswoman, not a computing figure.
+- María Inés Ortiz (×1): **to the Inbox** (judge unsure) as María Inés Ortiz (heisenbug): I do not recognise this name as a computing pioneer, so it goes to review.
+- Mass shootings (×1): not an answer: An event type, not a person.
+- Massachusetts House of Representatives (×1): not an answer: A legislative body, not a person.
+- Matthew Randazzo V (×1): not an answer: A writer, not a computing figure.
+- Mauritanian (×1): not an answer: A demonym for people of Mauritania, not a person.
+- Mayagüez (×1): not an answer: A city in Puerto Rico, not a person.
+- Mayda Velasco (×1): **to the Inbox** (judge unsure) as Mayda Velasco (heisenbug): I am not sure of this name's field, so it goes to review.
+- Mayor (×1): not an answer: A public office, not a person.
+- Mayor–council government (×1): not an answer: A system of local government, not a person.
+- McDonald's (×1): not an answer: A restaurant company, not a person.
+- McDonnell Douglas (×1): not an answer: An aerospace company, not a person.
+- McKelvey School of Engineering (×1): not an answer: A university school, not a person.
+- Media (×1): not an answer: A general term, not a person.
+- Media journalism (×1): not an answer: A field of work, not a person.
+- Medical deserts (×1): not an answer: A geographic/health concept, not a person.
+- Medieval Islamic (×1): not an answer: A historical period descriptor, not a person.
+- Medium (×1): not an answer: A common word, not a person.
+- Melanie Iglesias (×1): **to the Inbox** (judge unsure) as Melanie Iglesias (heisenbug): Name not recognised as a Hispanic computing figure, so it goes to review.
+- Melba J. T. Vasquez (×1): not an answer: Known as a psychologist, not a computing figure.
+- Melolonthinae (×1): not an answer: A taxonomic subfamily of beetles.
+- Melungeon (×1): not an answer: An Appalachian ethnic group, not a person.
+- Mercedes (×1): not an answer: A given name only, not a specific person.
+- Mercedes O. Cubria (×1): **to the Inbox** (judge unsure) as Mercedes O. Cubria (heisenbug): Name not recognised as a Hispanic computing figure, so it goes to review.
+- Mercedes Reaves (×1): **to the Inbox** (judge unsure) as Mercedes Reaves (heisenbug): Name not recognised as a Hispanic computing figure, so it goes to review.
+- Mercedes de Acosta (×1): not an answer: Known as a writer and poet, not a computing figure.
+- MetOp (×1): not an answer: A meteorological satellite programme, not a person.
+- Metallica (×1): not an answer: A heavy metal band, not a person.
+- Metropolitan Museum of Art (×1): not an answer: An art museum, not a person.
+- Mexican (×1): not an answer: A demonym, not a specific person.
+- Mexican American (×1): not an answer: An ethnic demonym, not a specific person.
+- Mexican Americans (×1): not an answer: A demographic group, not a specific person.
+- Mexican computer programmers (×1): not an answer: A category, not a named individual.
+- Mexican computer scientists (×1): not an answer: A category, not a named individual.
+- Mexican women computer scientists (×1): not an answer: A category, not a named individual.
+- Mexican-American War (×1): not an answer: A 19th-century military conflict, not a person.
+- Mexican–American War (×1): not an answer: A 19th-century military conflict, not a person.
+- Mexico (×1): not an answer: A country, not a person.
+- Miami (×1): not an answer: A city, not a person.
+- Michael Carbajal (×1): not an answer: Known as a boxer, not a computing figure.
+- Michael Orozco Fiscal (×1): **to the Inbox** (judge unsure) as Michael Orozco Fiscal (heisenbug): I don't recognise this person as a computing figure or confirm a Hispanic classification.
+- Michelle Lujan Grisham (×1): not an answer: She is a New Mexico politician and governor, not a computing pioneer.
+- Michelle Rodriguez (×1): not an answer: She is an actress, not a computing pioneer.
+- Microbial (×1): not an answer: This is an adjective for microbes, not a person.
+- Microbiologist (×1): not an answer: This is an occupation, not a named person.
+- Micronesian (×1): not an answer: This is a Pacific islander ethnonym, not a Hispanic or Latino person.
+- Mid-Atlantic (×1): not an answer: This is a US region, not a person.
+- Middle class (×1): not an answer: This is a social class, not a person.
+- Midwestern (×1): not an answer: This is a US regional adjective, not a person.
+- Miguel A. De La Torre (×1): not an answer: He is a religious studies scholar and theologian, not a computing pioneer.
+- Miguel del Aguila (×1): **to the Inbox** (judge unsure) as Miguel del Aguila (heisenbug): I don't recognise this name as a computing pioneer.
+- Military (×1): not an answer: This is a general term, not a person.
+- Military history of Puerto Rico (×1): not an answer: This is a Wikipedia article topic, not a person.
+- Mining (×1): not an answer: This is an industry, not a person.
+- Minor divisions (×1): not an answer: This is a generic term, not a person.
+- Miriam Rodon-Naveira (×1): **to the Inbox** (judge unsure) as Miriam Rodon-Naveira (heisenbug): I don't recognise this name or confirm a computing role or Hispanic classification.
+- Mississippi (×1): not an answer: This is a US state, not a person.
+- Missouri (×1): not an answer: This is a US state, not a person.
+- Moctezuma Esparza (×1): not an answer: He is a film producer, not a computing pioneer.
+- Moderate Resolution Imaging Spectroradiometer (×1): not an answer: This is a NASA satellite instrument, not a person.
+- Moldovan (×1): not an answer: This is a Moldovan nationality, not a Hispanic or Latino person.
+- Moldovan computer scientists (×1): not an answer: This is a category, not a named person, and is not Hispanic or Latino.
+- Mongolian (×1): not an answer: This is a nationality, not a Hispanic or Latino person.
+- Monica De La Cruz (×1): not an answer: She is a Texas congresswoman, not a computing pioneer.
+- Monica Ponce de Leon (×1): **to the Inbox** (judge unsure) as Monica Ponce de Leon (heisenbug): I'm not certain of a computing role or a Hispanic classification for this person.
+- Monserrate Román (×1): **to the Inbox** (judge unsure) as Monserrate Román (heisenbug): I do not recognise this person, so a reviewer should check whether they are a notable Hispanic or Latino computing figure.
+- Montenegrin (×1): not an answer: This is a nationality adjective, not a named person.
+- Monterrey (×1): not an answer: This is a city in Mexico, not a person.
+- Moroccan (×1): not an answer: This is a nationality adjective, not a named person.
+- Moroccan computer scientists (×1): not an answer: This is a generic group description, not a named individual.
+- Mount Rushmore (×1): not an answer: This is a monument in South Dakota, not a person.
+- Mountains (×1): not an answer: This is a generic geographic term, not a person.
+- Mountains peaks (×1): not an answer: This is a generic geographic phrase, not a person.
+- Multiracial Hispanic and Latino Americans (×1): not an answer: This is a census-style demographic category, not a named person.
+- Municipal and local police departments (×1): not an answer: This is a generic category of organisations, not a person.
+- Municipal and local police departments list (×1): not an answer: This is a generic category of organisations, not a person.
+- Music (×1): not an answer: This is a general subject, not a person.
+- Métis (×1): not an answer: This is an Indigenous people of Canada, not a Hispanic or Latino person.
+- Māori (×1): not an answer: This is an Indigenous people of New Zealand, not a Hispanic or Latino person.
+- N.O.R.E (×1): not an answer: This is a rapper, not a computing figure.
+- NALEO (×1): not an answer: This is an organisation, the National Association of Latino Elected and Appointed Officials, not a person.
+- NALFO (×1): not an answer: This is an organisation, the National Association of Latino Fraternal Organizations, not a person.
+- NASA (×1): not an answer: This is a government agency, not a person.
+- NASA spin-off technologies (×1): not an answer: This is a category of technologies, not a person.
+- NASA spinoff (×1): not an answer: This is a category of technologies, not a person.
+- NASCAR (×1): not an answer: This is a motorsport organisation, not a person.
+- NBA (×1): not an answer: This is a basketball league, not a person.
+- NFL (×1): not an answer: This is a football league, not a person.
+- NOAA Corps (×1): not an answer: This is a uniformed service of an agency, not a person.
+- NPB (×1): not an answer: This is Nippon Professional Baseball, a league, not a person.
+- NSHMBA (×1): not an answer: An acronym for an organisation (National Society of Hispanic MBAs), not a person.
+- Names (×1): not an answer: A generic word, not a person.
+- Namibian computer scientists (×1): not an answer: A Wikipedia category, not a person.
+- Nanette Barragán (×1): not an answer: A US politician, not a computing pioneer.
+- National Council of La Raza (×1): not an answer: An advocacy organisation, not a person.
+- National Design Award (×1): not an answer: An award, not a person.
+- National Exposure Research Laboratory (×1): not an answer: A government laboratory, not a person.
+- National Guard (×1): not an answer: A military reserve force, not a person.
+- National Hispanic Institute (×1): not an answer: A leadership training organisation, not a person.
+- National Institute for Latino Policy (×1): not an answer: A policy organisation, not a person.
+- National Institutes of Health (×1): not an answer: A US health research agency, not a person.
+- National Inventors Hall of Fame (×1): not an answer: A hall of fame organisation, not a person.
+- National Oceanic and Atmospheric Administration (×1): not an answer: A US government agency, not a person.
+- National Park Service (×1): not an answer: A US government agency, not a person.
+- National Park Service National Parks (×1): not an answer: Page text about parks, not a person.
+- National Parks (×1): not an answer: A category of places, not a person.
+- National Reconnaissance Office (×1): not an answer: A US intelligence agency, not a person.
+- National Register of Historic Places listings in Puerto Rico (×1): not an answer: A list of heritage sites, not a person.
+- National Science Board (×1): not an answer: A governing body, not a person.
+- National Science Foundation (×1): not an answer: A US funding agency, not a person.
+- National Security Agency (×1): not an answer: A US intelligence agency, not a person.
+- National anthem (×1): not an answer: A song or concept, not a person.
+- National security (×1): not an answer: A concept, not a person.
+- National security Terrorism (×1): not an answer: A topic, not a person.
+- National symbols (×1): not an answer: A category of symbols, not a person.
+- National symbols Columbia (×1): not an answer: Not a person; it reads as a phrase about national symbols.
+- Nationalist (×1): not an answer: A political label, not a person.
+- Native American (×1): not an answer: An ethnic group, not a named person.
+- Native American contributions (×1): not an answer: A topic phrase, not a person.
+- Native American recognition in the United States (×1): not an answer: A topic phrase, not a person.
+- Native Americans (×1): not an answer: An ethnic group, not a named person.
+- Native genocide (×1): not an answer: A historical concept, not a person.
+- Navy (×1): not an answer: An organization or branch, not a person.
+- Neil deGrasse Tyson (×1): not an answer: A real astrophysicist, but not Hispanic or Latino and not a computing pioneer.
+- Nepalese (×1): not an answer: A nationality adjective, not a person.
+- Netherlands (×1): not an answer: A country, not a person.
+- Netherlands inventions (×1): not an answer: A topic phrase, not a person.
+- New Age (×1): not an answer: A cultural movement, not a person.
+- New England (×1): not an answer: A region, not a person.
+- New England Revolution (×1): not an answer: A sports club, not a person.
+- New World (×1): not an answer: A geographic term, not a person.
+- New York City Council (×1): not an answer: A government body, not a person.
+- New York Film Festival (×1): not an answer: A film festival, not a person.
+- New York State Assembly (×1): not an answer: A legislative body, not a person.
+- New Zealand (×1): not an answer: A country, not a person.
+- New Zealand computer scientists (×1): not an answer: A group description, not a named person.
+- Nicaraguan (×1): not an answer: A nationality adjective, not a person.
+- Nicaraguan American (×1): not an answer: An ethnic group label, not a named person.
+- Nicaraguan Americans (×1): not an answer: An ethnic group label, not a named person.
+- Nicole Malliotakis (×1): not an answer: A US congresswoman of Greek-American background, not a Hispanic computing pioneer.
+- Nigerian (×1): not an answer: A nationality, not a named person.
+- Nigerian computer scientists (×1): not an answer: A category, not a named person.
+- Night of the Living Dead (×1): not an answer: A 1968 film, not a person.
+- Nitza Margarita Cintrón (×1): **to the Inbox** (judge unsure) as Nitza Margarita Cintrón (heisenbug): I cannot confirm this person as a computing figure.
+- Nomar Garciaparra (×1): not an answer: A baseball player, not known for computing.
+- North American (×1): not an answer: A demonym, not a named person.
+- North Carolina Central University School of Law (×1): not an answer: An institution, not a person.
+- North Carolina State University (×1): not an answer: An institution, not a person.
+- North Korea (×1): not an answer: A country, not a person.
+- Northeastern (×1): not an answer: A regional term, not a person.
+- Northern (×1): not an answer: A regional term, not a person.
+- Northwestern (×1): not an answer: A regional term or institution, not a person.
+- Northwestern University (×1): not an answer: An institution, not a person.
+- Norwegian (×1): not an answer: A nationality, not a named person.
+- Norwegian computer scientists (×1): not an answer: A category, not a named person.
+- Nuevomexicano (×1): not an answer: An ethnic group term, not a person.
+- Nuyorican (×1): not an answer: A cultural term, not a person.
+- Nuyorican Poets Café (×1): not an answer: A venue, not a person.
+- Obesity (×1): not an answer: A medical condition, not a person.
+- Oceanic and Aboriginal (×1): not an answer: A descriptive category, not a person.
+- Odón Betanzos Palacios (×1): **to the Inbox** (judge unsure) as Odón Betanzos Palacios (heisenbug): I cannot confirm this person as a computing figure.
+- Ohio Women's Hall of Fame (×1): not an answer: An organisation, not a person.
+- Olga D. González-Sanabria (×1): **to the Inbox** (judge unsure) as Olga D. González-Sanabria (race): I am not certain of this person's computing work or Hispanic identity.
+- Omar Quintanilla (×1): **to the Inbox** (judge unsure) as Omar Quintanilla (heisenbug): I cannot confirm this person as a computing figure.
+- Omar Rodríguez-López (×1): not an answer: A musician, not known for computing.
+- Opioid epidemic (×1): not an answer: A public health crisis, not a person.
+- Origins and communities National origins (×1): not an answer: A census or demographic topic heading, not a person.
+- Orlando Canizales (×1): **to the Inbox** (judge unsure) as Orlando Canizales (heisenbug): I do not recognise this person as a computing figure, so a reviewer should check.
+- Orlando Figueroa (×1): **to the Inbox** (judge unsure) as Orlando Figueroa (heisenbug): I do not recognise this person as a computing figure, so a reviewer should check.
+- Orrin Hatch (×1): not an answer: A US senator, not a computing figure.
+- Oscar (×1): not an answer: A given name or award nickname, not a specific computing pioneer.
+- Oscar De La Hoya (×1): not an answer: A boxer, not a computing figure.
+- Oscar de la Renta (×1): not an answer: A fashion designer, not a computing figure.
+- Oscars (×1): not an answer: The Academy Awards, not a person.
+- Other tribunals (×1): not an answer: A generic phrase, not a person.
+- Outline (×1): not an answer: A generic word or document type, not a person.
+- Outline Category Portal (×1): not an answer: A Wikipedia navigation page, not a person.
+- Outline of Puerto Rico (×1): not an answer: A Wikipedia outline article, not a person.
+- Outline of U.S. history (×1): not an answer: A Wikipedia outline article, not a person.
+- P.O.D (×1): not an answer: A rock band, not a computing figure.
+- Pablo Clemente-Colon (×1): **to the Inbox** (judge unsure) as Pablo Clemente-Colon (heisenbug): I do not recognise this person as a computing figure, so a reviewer should check.
+- Pachuca (×1): not an answer: A city in Mexico, not a person.
+- Pachuco (×1): not an answer: A 1940s subculture term, not a person.
+- Pacific (×1): not an answer: An ocean, not a person.
+- Pakistan (×1): not an answer: A country, not a person.
+- Pakistani (×1): not an answer: A nationality adjective, not a person.
+- Pakistani computer scientists (×1): not an answer: A Wikipedia category, not a person.
+- Palauan (×1): not an answer: A nationality adjective, not a person.
+- Palestinian (×1): not an answer: A nationality adjective, not a person.
+- Panamanian (×1): not an answer: A nationality adjective, not a person.
+- Panamanian American (×1): not an answer: A nationality label, not a named person.
+- Panamanian Americans (×1): not an answer: A group label, not a named person.
+- Papuan (×1): not an answer: An ethnic group from New Guinea, not a Hispanic or Latino person.
+- Paraguayan (×1): not an answer: A nationality label, not a named person.
+- Paraguayan American (×1): not an answer: A nationality label, not a named person.
+- Paraguayan Americans (×1): not an answer: A group label, not a named person.
+- Part of a series on (×1): not an answer: Page text, not a person.
+- Parties (×1): not an answer: A generic word, not a named person.
+- Parties Democratic (×1): not an answer: Not a named person.
+- Pashtun (×1): not an answer: An ethnic group from Afghanistan and Pakistan, not Hispanic or Latino.
+- Passaic (×1): not an answer: A New Jersey city, not a person.
+- Patricia Santos Marcantonio (×1): **to the Inbox** (judge unsure) as Patricia Santos Marcantonio (race): I do not recognise a computing pioneer by this name, so it needs review.
+- Patricio G. Espinoza (×1): **to the Inbox** (judge unsure) as Patricio G. Espinoza (heisenbug): I do not recognise a computing figure by this name, so it needs review.
+- Patrick Valenzuela (×1): **to the Inbox** (judge unsure) as Patrick Valenzuela (race): I do not recognise a computing figure by this name, so it needs review.
+- Paul Rodriguez Jr (×1): **to the Inbox** (judge unsure) as Paul Rodríguez Jr. (heisenbug): Known as an actor and comedian, not a computing figure, but I cannot rule out a computing namesake.
+- Pedro Albizu Campos (×1): not an answer: A Puerto Rican nationalist and lawyer, not a computing pioneer.
+- Pedro Beauchamp (×1): **to the Inbox** (judge unsure) as Pedro Beauchamp (heisenbug): I do not recognise a computing figure by this name, so it needs review.
+- Pedro Rodríguez (×1): **to the Inbox** (judge unsure) as Pedro Rodríguez (race): The name is too common for me to identify a specific computing pioneer, so it needs review.
+- Pee Wee (×1): not an answer: A nickname, not a named person.
+- People (×1): not an answer: A generic word, not a named person.
+- Perpetual Union (×1): not an answer: Not a named person.
+- Personal income (×1): not an answer: An economic term, not a person.
+- Peru (×1): not an answer: A country, not a person.
+- Peruvian (×1): not an answer: A nationality label, not a named person.
+- Peruvian American (×1): not an answer: A nationality label, not a named person.
+- Peruvian Americans (×1): not an answer: A demonym for a national-origin group, not a named person.
+- Peter John Ramos (×1): **to the Inbox** (judge unsure) as Peter John Ramos (heisenbug): I don't recognise a computing pioneer by this name, so a reviewer should check it.
+- Philippines (×1): not an answer: A country, not a person.
+- Philosophy (×1): not an answer: A field of study, not a person.
+- Phyllophaga (×1): not an answer: A genus of beetles, not a person.
+- Physician shortage (×1): not an answer: A social or medical issue, not a person.
+- Pitbull (×1): not an answer: A rapper or a dog breed, not a computing pioneer.
+- Piñero (×1): **to the Inbox** (judge unsure) as Piñero (heisenbug): A surname I can't link to a computing pioneer, so a reviewer should check it.
+- Playboy (×1): not an answer: A magazine, not a person.
+- Poetry (×1): not an answer: A literary form, not a person.
+- Poland (×1): not an answer: A country, not a person.
+- Polish (×1): not an answer: An adjective or language, not a person.
+- Polish computer scientists (×1): not an answer: A category, not a named person.
+- Political ideologies (×1): not an answer: A category of ideas, not a person.
+- Politics (×1): not an answer: A field of activity, not a person.
+- Ponce (×1): not an answer: A city in Puerto Rico or a historical figure, not a computing pioneer.
+- Porsche (×1): not an answer: A car company, not a person.
+- Portal (×1): not an answer: A video game or web term, not a person.
+- Portugal (×1): not an answer: A country, not a person.
+- Portugal inventions (×1): not an answer: A category, not a named person.
+- Portuglish (×1): not an answer: A joke portmanteau, not a person.
+- Portuguese (×1): not an answer: An adjective or language, not a person.
+- Portuguese computer scientists (×1): not an answer: A category, not a named person.
+- Post-Cold War (×1): not an answer: A historical period, not a person.
+- Postal (×1): not an answer: An adjective or a video game, not a person.
+- Poverty (×1): not an answer: A social condition, not a person.
+- Poverty and health (×1): not an answer: A topic, not a person.
+- Pre-colonial era (×1): not an answer: A historical period, not a person.
+- Prenatal care (×1): not an answer: A medical service, not a person.
+- Prescription drug prices (×1): not an answer: An economic topic, not a person.
+- President (×1): not an answer: A generic office title, not a named person.
+- President of Venezuela (×1): not an answer: An office title, not a named person.
+- President of the United States (×1): not an answer: An office title, not a named person.
+- President pro tempore (×1): not an answer: A Senate office title, not a named person.
+- Presidential Citizen's Medal (×1): not an answer: A US award, not a person.
+- Prima J (×1): **to the Inbox** (judge unsure) as Prima J (heisenbug): I do not recognise this as a computing figure, so it needs review.
+- Primera Division de Mexico (×1): not an answer: A football league, not a person.
+- Prince and The Revolution (×1): not an answer: A music band, not a computing figure.
+- Princeton University (×1): not an answer: An institution, not a person.
+- Pro Football Hall of Fame (×1): not an answer: A museum, not a person.
+- Progressive Era (×1): not an answer: A historical period, not a person.
+- Providence (×1): not an answer: A city or concept, not a person.
+- Provisional Government of Cuba (×1): not an answer: A government body, not a person.
+- Psychology (×1): not an answer: A field of study, not a person.
+- Public Health Service Commissioned Corps (×1): not an answer: A uniformed service, not a person.
+- Public Health Service Corps (×1): not an answer: An organisation, not a person.
+- Public debt (×1): not an answer: An economic concept, not a person.
+- Public policy (×1): not an answer: A governance concept, not a person.
+- Public transportation (×1): not an answer: A service category, not a person.
+- Public utilities commission (×1): not an answer: A regulatory body, not a person.
+- Puerto Rican (×1): not an answer: An adjective for a nationality, not a person.
+- Puerto Rican Americans (×1): not an answer: A population group, not a person.
+- Puerto Rican Americans Afroboricua (×1): not an answer: A group or identity label, not a person.
+- Puerto Rican Flag (×1): not an answer: A national symbol, not a person.
+- Puerto Rican Jews (×1): not an answer: A population group, not a person.
+- Puerto Rican citizenship (×1): not an answer: A legal status, not a person.
+- Puerto Rican women scientists (×1): not an answer: A category, not a person.
+- Puerto Ricans (×1): not an answer: A population group, not a person.
+- Puerto Rico (×1): not an answer: A place, not a person.
+- Puerto Rico portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Punjabi (×1): not an answer: A language or ethnic group, not a person.
+- Punjabi Chicanos (×1): not an answer: A group label, not a person.
+- Purdue University (×1): not an answer: An institution, not a person.
+- Queen of the South (×1): not an answer: A television series, not a person.
+- Question Mark & the Mysterians (×1): not an answer: A rock band, not a person.
+- RNHA (×1): not an answer: An acronym for an organization, not a person.
+- Race (×1): not an answer: A social concept, not a person.
+- Race and health (×1): not an answer: A research topic, not a person.
+- Rachel Campos-Duffy (×1): not an answer: A television personality and politician, not a computing pioneer.
+- Racial achievement gap (×1): not an answer: A social concept, not a person.
+- Racial inequality (×1): not an answer: A social concept, not a person.
+- Racial inequality Racial achievement gap (×1): not an answer: Two social concepts run together, not a person.
+- Racial wage gap (×1): not an answer: An economic concept, not a person.
+- Rafael Celestino Benítez (×1): **to the Inbox** (judge unsure) as Rafael Celestino Benítez (heisenbug): I do not recognise this name as a computing pioneer, so a reviewer should check it.
+- Rafael L. Bras (×1): not an answer: A hydrology and civil engineering researcher, not a computing pioneer.
+- Rafael O'Ferrall (×1): **to the Inbox** (judge unsure) as Rafael O'Ferrall (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Rage Against the Machine (×1): not an answer: A rock band, not a person.
+- Rail transportation (×1): not an answer: A transport topic, not a person.
+- Ramón E. López (×1): **to the Inbox** (judge unsure) as Ramón E. López (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Ramón López Irizarry (×1): **to the Inbox** (judge unsure) as Ramón López Irizarry (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Ramón M. Suárez Calderon (×1): **to the Inbox** (judge unsure) as Ramón M. Suárez Calderón (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Rationing (×1): not an answer: An economic policy, not a person.
+- Raul J. Fernandez (×1): **to the Inbox** (judge unsure) as Raúl J. Fernández (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Read Only Memory (×1): not an answer: A memory technology, not a person.
+- Reconstruction era (×1): not an answer: A historical period, not a person.
+- Red (×1): not an answer: A colour, not a person.
+- Red states and blue states (×1): not an answer: A political term, not a person.
+- Regions (×1): not an answer: A generic word, not a person.
+- Regions East Coast (×1): not an answer: Not a person or a named computing thing.
+- Regis University (×1): not an answer: An institution, not a person.
+- Religion (×1): not an answer: A concept, not a person.
+- Republican (×1): not an answer: A political affiliation, not a person.
+- Rhode Island House of Representatives (×1): not an answer: A legislative body, not a person.
+- Ricardo Alegría (×1): not an answer: Known as an archaeologist and anthropologist, not a computing figure.
+- Richard Velazquez (×1): **to the Inbox** (judge unsure) as Richard Velázquez (heisenbug): Not recognised as a computing figure, so it goes to review.
+- Rio Grande (×1): not an answer: A river, not a person.
+- Roaring Twenties (×1): not an answer: A historical period, not a person.
+- Robert Rodríguez (×1): not an answer: Known as a film director, not a computing figure.
+- Roberto Clemente (×1): not an answer: Known as a baseball player, not a computing figure.
+- Roberto Goizueta (×1): not an answer: Known as a Coca-Cola executive, not a computing figure.
+- Roberto Guerrero (×1): **to the Inbox** (judge unsure) as Roberto Guerrero (race): Not recognised as a computing pioneer; most known people by this name are not in computing.
+- Roboticists by nationality (×1): not an answer: A Wikipedia category, not a person.
+- Rocky (×1): not an answer: Not a person; a film or nickname.
+- Rodolfo (×1): not an answer: A first name only, not a named individual.
+- Rodolfo Gonzales (×1): not an answer: Known as a Chicano civil rights activist and poet, not a computing pioneer.
+- Rolando Blackman (×1): not an answer: A basketball player, not a computing figure.
+- Romani (×1): not an answer: An ethnic group, not a person.
+- Romani Romanian Russian Rusyn (×1): not an answer: A list of ethnicities or languages, not a person.
+- Romanian (×1): not an answer: A nationality, not a person.
+- Romanian computer scientists (×1): not an answer: A Wikipedia category, not a person.
+- Romany (×1): not an answer: An ethnic group, not a person.
+- Ronald "Ron" Rivera (×1): not an answer: A football coach, not a computing figure.
+- Rosa Gumataotao Rios (×1): not an answer: Known as a Chamorro educator and politician from Guam, not a computing pioneer.
+- Rosa Maria Calles (×1): **to the Inbox** (judge unsure) as Rosa Maria Calles (heisenbug): Not recognised as a computing pioneer, so the reviewer should check.
+- Royal Decree of Graces of 1815 (×1): not an answer: A historical decree, not a person.
+- Rudolph W. Riefkohl (×1): **to the Inbox** (judge unsure) as Rudolph W. Riefkohl (heisenbug): Possibly a Puerto Rican engineer, but not confidently recognised as a computing pioneer.
+- Russia (×1): not an answer: A country, not a person.
+- Russian (×1): not an answer: A nationality, not a person.
+- Russian computer scientists (×1): not an answer: A Wikipedia category, not a person.
+- Rusyn (×1): not an answer: An ethnic group, not a person.
+- Río Piedras (×1): not an answer: A place in Puerto Rico, not a person.
+- S. J. Main Muñoz (×1): **to the Inbox** (judge unsure) as S. J. Main Muñoz (heisenbug): Not recognised as a computing pioneer, so the reviewer should check.
+- SHPE (×1): not an answer: An organisation (Society of Hispanic Professional Engineers), not a person.
+- STS-119 (×1): not an answer: A Space Shuttle mission, not a person.
+- Salvador E. Felices (×1): **to the Inbox** (judge unsure) as Salvador E. Felices (heisenbug): Not recognised as a computing pioneer, so the reviewer should check.
+- Salvadoran (×1): not an answer: A nationality adjective, not a person.
+- Salvadoran American (×1): not an answer: A demonym for a group, not a named individual.
+- Salvadoran Americans (×1): not an answer: A plural ethnic group, not a named individual.
+- Sammarinese (×1): not an answer: A demonym for the people of San Marino, not a person.
+- Samoan (×1): not an answer: A demonym for Samoan people, not a person, and not Hispanic or Latino.
+- San German (×1): not an answer: A town in Puerto Rico, not a person.
+- San Jose Earthquakes (×1): not an answer: A soccer club, not a person.
+- San Juan (×1): not an answer: A city in Puerto Rico, not a person.
+- Sandra Diaz-Twine (×1): not an answer: A reality-TV contestant (Survivor), not a computing pioneer.
+- Santa Clara County Board of Supervisors (×1): not an answer: A government body, not a person.
+- Santurce (×1): not an answer: A district of San Juan, Puerto Rico, not a person.
+- Saudi (×1): not an answer: A nationality adjective, not a person, and not Hispanic or Latino.
+- Scandals (×1): not an answer: A plural noun, not a person.
+- Scarlin Hernandez (×1): **to the Inbox** (judge unsure) as Scarlin Hernandez (heisenbug): I do not recognise this name as a computing pioneer, so a reviewer should check.
+- School district (×1): not an answer: An administrative unit, not a person.
+- School district list (×1): not an answer: A list page, not a person.
+- School of Tropical Medicine (×1): not an answer: An institution, not a person.
+- School of Tropical Medicine of Puerto Rico (×1): not an answer: An institution, not a person.
+- Science (×1): not an answer: A general field, not a person.
+- Science and technology (×1): not an answer: A general field, not a person.
+- Science and technology in the United States (×1): not an answer: A topic page, not a person.
+- Science and technology of the United States of America (×1): not an answer: A topic page, not a person.
+- Science portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Scientists (×1): not an answer: A plural category, not a named person.
+- Scotch-Irish (×1): not an answer: An ethnic label, not a person, and not Hispanic or Latino.
+- Scotland (×1): not an answer: A country, not a person.
+- Scottish (×1): not an answer: An adjective, not a person.
+- Secret Service (×1): not an answer: A government agency, not a person.
+- Secretary of State of New York (×1): not an answer: A government office, not a person.
+- Secretary of state (×1): not an answer: A government office, not a person.
+- Sedgwick Memorial Medal (×1): not an answer: An award, not a person.
+- Selena (×1): not an answer: A singer, not a computing pioneer.
+- Senate (×1): not an answer: A legislative body, not a person.
+- Senate current members (×1): not an answer: A group description, not a named person.
+- Senegalese (×1): not an answer: A nationality adjective, not a person.
+- Senegalese computer scientists (×1): not an answer: A category, not a named person.
+- Separation of church and state (×1): not an answer: A political principle, not a person.
+- September 11 attacks (×1): not an answer: An event, not a person.
+- Serbia (×1): not an answer: A country, not a person.
+- Serbian (×1): not an answer: A nationality adjective, not a person.
+- Serbian computer scientists (×1): not an answer: A category, not a named person.
+- Serena Auñón-Chancellor (×1): not an answer: A NASA astronaut and physician, not a computing pioneer.
+- Sexuality (×1): not an answer: A concept, not a person.
+- Shakira (×1): not an answer: A singer, not a computing pioneer.
+- Sheriff's offices (×1): not an answer: Law enforcement offices, not a person.
+- Sheriff's offices County police departments (×1): not an answer: Law enforcement bodies, not a person.
+- Siberian (×1): not an answer: An adjective, not a person.
+- Sicilian (×1): not an answer: An adjective, not a person.
+- Sidney M. Gutierrez (×1): not an answer: A NASA astronaut and Air Force pilot, not a computing pioneer.
+- Sierra Nevada (×1): not an answer: A mountain range, not a person.
+- Silicon Valley (×1): not an answer: A place, not a person.
+- Sindhi (×1): not an answer: An ethnic group and language, not a person.
+- Singapore (×1): not an answer: A country, not a person.
+- Singaporean (×1): not an answer: A demonym, not a person.
+- Singaporean computer scientists (×1): not an answer: A category, not a named person.
+- Sixto González (×1): **to the Inbox** (judge unsure) as Sixto González (race): I cannot confirm a notable computing figure by this name; the well-known Sixto Rodríguez is a musician.
+- Slayer (×1): not an answer: A thrash metal band.
+- Slovak (×1): not an answer: A demonym, not a person.
+- Slovak computer scientists (×1): not an answer: A category, not a named person.
+- Slovene (×1): not an answer: A language and demonym, not a person.
+- Slovenian computer scientists (×1): not an answer: A category, not a named person.
+- Smoking (×1): not an answer: A activity, not a person.
+- Social class (×1): not an answer: A sociological concept, not a person.
+- Social welfare programs (×1): not an answer: Policies, not a person.
+- Society (×1): not an answer: A general concept, not a person.
+- Somali (×1): not an answer: A demonym and language, not a person.
+- Sonny Guadarrama (×1): **to the Inbox** (judge unsure) as Sonny Guadarrama (race): I do not recognise a notable computing figure by this name, so it needs review.
+- Sonny Sandoval lead singer of P.O.D (×1): not an answer: Sonny Sandoval is a rock singer, not a computing figure.
+- Soraida Martinez (×1): **to the Inbox** (judge unsure) as Soraida Martinez (race): I do not recognise a notable computing figure by this name, so it needs review.
+- Sorbian (×1): not an answer: A Slavic people and language, not a person.
+- South Africa (×1): not an answer: A country, not a person.
+- South African computer scientists (×1): not an answer: A category, not a named person.
+- South Asia tsunami (×1): not an answer: A disaster event, not a person.
+- South Korea (×1): not an answer: A country, not a person.
+- South Korean computer scientists (×1): not an answer: A category, not a named person.
+- South Park Mexican (×1): not an answer: A Houston rapper, not a computing figure.
+- Southeastern (×1): not an answer: A regional adjective, not a person.
+- Southern (×1): not an answer: A regional adjective, not a person.
+- Southern Hemisphere (×1): not an answer: A geographic region, not a person.
+- Southwestern (×1): not an answer: A regional adjective, not a person.
+- Soviet computer scientists (×1): not an answer: A group description, not a named individual, and not Hispanic or Latino.
+- Space Age (×1): not an answer: A historical period, not a person.
+- Space Force (×1): not an answer: A military branch, not a person.
+- Space Lab 2 (×1): not an answer: A spacecraft mission, not a person.
+- Space Race (×1): not an answer: A historical rivalry, not a person.
+- Space Shuttle (×1): not an answer: A spacecraft program, not a person.
+- Space Shuttle Challenger (×1): not an answer: A spacecraft, not a person.
+- Space Shuttle Columbia (×1): not an answer: A spacecraft, not a person.
+- Space Shuttle Discovery (×1): not an answer: A spacecraft, not a person.
+- Spain (×1): not an answer: A country, not a person.
+- Spanglish (×1): not an answer: A language mixture, not a person.
+- Spanish (×1): not an answer: A language or nationality, not a person.
+- Spanish American (×1): not an answer: A demonym category, not a named person.
+- Spanish Americans (×1): not an answer: A demographic group, not a named person.
+- Spanish colonial government (×1): not an answer: A historical institution, not a person.
+- Spanish colonization of the Americas (×1): not an answer: A historical process, not a person.
+- Spanish computer scientists (×1): not an answer: A group description, not a named individual.
+- Spanish–American War (×1): not an answer: A historical war, not a person.
+- Speaker (×1): not an answer: A generic office title, not a named person.
+- Speaker of the California State Assembly (×1): not an answer: A political office, not a person.
+- Special district (×1): not an answer: A type of local government body, not a person.
+- Sports (×1): not an answer: A general topic, not a person.
+- Sports history (×1): not an answer: A field of study, not a person.
+- Spurious inventions (×1): not an answer: A phrase, not a person.
+- Sri Lankan computer scientists (×1): not an answer: A category of people, not a single named person, and not Hispanic or Latino.
+- St. John's University (×1): not an answer: An institution, not a person.
+- Stahlia (×1): not an answer: Not a person; it is a fictional or invented place name.
+- Stamp Act Congress (×1): not an answer: A 1765 colonial assembly, not a person.
+- Standard of living (×1): not an answer: An economic concept, not a person.
+- State (×1): not an answer: A generic term, not a person.
+- State constitutions (×1): not an answer: Legal documents, not a person.
+- State police and highway patrol (×1): not an answer: A type of law enforcement agency, not a person.
+- State police and highway patrol list (×1): not an answer: A list of agencies, not a person.
+- State-recognized tribes (×1): not an answer: A category of Native American tribes, not a person.
+- Stateside Puerto Ricans (×1): not an answer: A group of people, not a single named person.
+- Stateside Puerto Ricans Nuyorican (×1): not an answer: A group label, not a single named person.
+- Statue of Liberty (×1): not an answer: A monument, not a person.
+- Statutory codes (×1): not an answer: Legal compilations, not a person.
+- Stephen Vincent Benét (×1): not an answer: American poet and writer, not a computing figure and not Hispanic or Latino.
+- Steven C. Melendez (×1): **to the Inbox** (judge unsure) as Steven C. Melendez (heisenbug): I do not recognise this name as a known computing figure, so it goes to review.
+- Studies (×1): not an answer: A generic term, not a person.
+- Sub-Saharan African (×1): not an answer: A geographic and ethnic descriptor, not a person.
+- Sudanese (×1): not an answer: A nationality, not a person.
+- Sugar industry (×1): not an answer: An economic sector, not a person.
+- Suomi-NPP (×1): not an answer: A weather satellite, not a person.
+- Supreme Court (×1): not an answer: A court of law, not a person.
+- Supreme Court Chief Justice (×1): not an answer: A judicial office, not a computing pioneer.
+- Supreme courts (×1): not an answer: Plural of courts, not a person.
+- Supreme courts Chief justices (×1): not an answer: Judicial offices, not a person.
+- Surgeon General of the United States (×1): not an answer: A government office, not a computing pioneer.
+- Surinamese (×1): not an answer: A nationality, not a person.
+- Survivor (×1): not an answer: A television show, not a person.
+- Swedish (×1): not an answer: A nationality, not a person.
+- Swedish computer scientists (×1): not an answer: A group description, not a named person.
+- Swiss (×1): not an answer: A nationality, not a person.
+- Swiss computer scientists (×1): not an answer: A group description, not a named person.
+- Switzerland (×1): not an answer: A country, not a person.
+- Syrian (×1): not an answer: A nationality, not a person.
+- Syrian computer scientists (×1): not an answer: A group description, not a named person.
+- T-Bone (×1): not an answer: A cut of steak, not a person.
+- TSA (×1): not an answer: An agency, not a person.
+- Taboo (×1): not an answer: A word or game, not a person.
+- Taiwan (×1): not an answer: A country, not a person.
+- Taiwanese computer scientists (×1): not an answer: A group description, not a named person.
+- Tajik (×1): not an answer: A nationality or ethnicity, not a person.
+- Tamil (×1): not an answer: An ethnic group or language, not a person.
+- Tanzanian (×1): not an answer: A nationality, not a person.
+- Taxation (×1): not an answer: A concept, not a person.
+- Taínos (×1): not an answer: An indigenous people, not a person.
+- Technological and industrial (×1): not an answer: A phrase, not a person.
+- Technological and industrial history (×1): not an answer: A field of study, not a person.
+- Technological and industrial history of the United States (×1): not an answer: A field of study, not a person.
+- Tejano (×1): not an answer: An ethnic or cultural group, not a person.
+- Tejanos (×1): not an answer: An ethnic or cultural group, not a person.
+- Telugu (×1): not an answer: A language, not a person.
+- Teresa Leger Fernandez (×1): not an answer: A New Mexico congresswoman, not known for computing.
+- Territorial (×1): not an answer: A legal or historical term, not a person.
+- Territorial courts (×1): not an answer: A legal institution, not a person.
+- Territorial evolution (×1): not an answer: A historical concept, not a person.
+- Territory (×1): not an answer: A generic term, not a person.
+- Territory Contiguous United States (×1): not an answer: A geographic term, not a person.
+- Terrorism (×1): not an answer: A concept, not a person.
+- Thai (×1): not an answer: A nationality or language, not a person.
+- Thai computer scientists (×1): not an answer: A category, not a named person.
+- Thailand (×1): not an answer: A country, not a person.
+- Thalía (×1): not an answer: A Mexican singer and actress, not known for computing.
+- The Amazing Race 11 (×1): not an answer: A TV season, not a person.
+- The Amazing Race 2 (×1): not an answer: A TV season, not a person.
+- The Blair Witch Project (×1): not an answer: A film, not a person.
+- The Celebrity Apprentice (×1): not an answer: A TV show, not a person.
+- The House on Mango Street (×1): not an answer: A novel by Sandra Cisneros, not a computing figure.
+- The Incredible Hulk (×1): not an answer: A comic or film character, not a person.
+- The Lunar Module Eagle ascending from the Moon in July 1969 (×1): not an answer: A spacecraft event, not a person.
+- The Sugar Babies (×1): not an answer: A stage show, not a person.
+- The Walt Disney Company (×1): not an answer: A company, not a person.
+- Theater (×1): not an answer: A place or art form, not a person.
+- Theresa A. Maldonado (×1): **to the Inbox** (judge unsure) as Theresa A. Maldonado (heisenbug): Unfamiliar name; cannot confirm a computing role or Wikipedia classification as Hispanic or Latino.
+- Third parties (×1): not an answer: A political concept, not a person.
+- Thirteen Colonies (×1): not an answer: A historical group of colonies, not a person.
+- This article is part of a series on the (×1): not an answer: Wikipedia page text, not a person.
+- This list may not reflect recent changes (×1): not an answer: Wikipedia page text, not a person.
+- Tibetan (×1): not an answer: An ethnic group, not a person.
+- Time (×1): not an answer: A concept, not a person.
+- Timeline (×1): not an answer: A concept, not a person.
+- Timeline of United States discoveries (×1): not an answer: A Wikipedia list article, not a person.
+- Timeline of United States inventions (×1): not an answer: A Wikipedia list article, not a person.
+- Timorese (×1): not an answer: A nationality, not a person.
+- Togolese (×1): not an answer: A nationality, not a person.
+- Tongan (×1): not an answer: A nationality, not a person.
+- Tourism (×1): not an answer: An industry, not a person.
+- Town meeting (×1): not an answer: A form of governance, not a person.
+- Township (×1): not an answer: A geographic division, not a person.
+- Trade (×1): not an answer: An economic activity, not a person.
+- Transformers (×1): not an answer: A media franchise, not a person.
+- Transport (×1): not an answer: A concept, not a person.
+- Transport Aviation (×1): not an answer: A category, not a person.
+- Transportation (×1): not an answer: A concept, not a person.
+- Transportation Automotive industry (×1): not an answer: An industry category, not a person.
+- Transportation policy (×1): not an answer: A policy topic, not a person.
+- Transportation safety (×1): not an answer: A topic, not a person.
+- Treasurer (×1): not an answer: A job title, not a person.
+- Treasurer of the United States (×1): not an answer: A government office, not a person.
+- Treaty of Paris (×1): not an answer: A historical treaty, not a person.
+- Tribal (×1): not an answer: An adjective, not a person.
+- Tribal sovereignty (×1): not an answer: A legal concept, not a person.
+- Trinidadian and Tobagonian (×1): not an answer: A nationality, not a person.
+- Trucking industry (×1): not an answer: An industry, not a person.
+- Tucson (×1): not an answer: A city, not a person.
+- Tunisian (×1): not an answer: A nationality, not a person.
+- Turkish (×1): not an answer: A nationality or language, not a person.
+- Turkish computer scientists (×1): not an answer: A category, not a named person.
+- Turkmen (×1): not an answer: An ethnic group or nationality, not a person.
+- U.S. Army (×1): not an answer: A military branch, not a person.
+- U.S. Secretary of Housing and Urban Development (×1): not an answer: A government office, not a person.
+- U.S. Secretary of Labor (×1): not an answer: A government office, not a person.
+- U.S. Secretary of State (×1): not an answer: A government office, not a person.
+- U.S. Secretary of the Interior (×1): not an answer: A government office, not a person.
+- U.S. attorney (×1): not an answer: A legal role, not a person.
+- UFC (×1): not an answer: A sports organization, not a person.
+- UFW (×1): not an answer: A labor union (United Farm Workers), not a person.
+- UK English (×1): not an answer: A language variety, not a person.
+- UNICEF (×1): not an answer: A UN agency, not a person.
+- US African-American (×1): not an answer: A demographic group, not a named person.
+- US Army (×1): not an answer: A military branch, not a person.
+- US ethnic groups (×1): not an answer: A category, not a named person.
+- USAID (×1): not an answer: USAID is a US government agency, not a person.
+- USBP (×1): not an answer: USBP is the US Border Patrol, an agency, not a person.
+- USHCC (×1): not an answer: USHCC is the US Hispanic Chamber of Commerce, an organization, not a person.
+- USL First Division (×1): not an answer: A defunct US soccer league, not a person.
+- USL Premier Development League (×1): not an answer: A US soccer league, not a person.
+- Ugandan (×1): not an answer: Ugandan is a nationality adjective, not a person.
+- Ugandan Ukrainian Uruguayan Uzbek Uyghur (×1): not an answer: A list of nationality adjectives, not a person.
+- Ukrainian (×1): not an answer: Ukrainian is a nationality adjective, not a person.
+- Ukrainian computer scientists (×1): not an answer: A category of people, not a named individual.
+- Uncle Sam (×1): not an answer: Uncle Sam is a national personification, not a real computing pioneer.
+- Unemployment (×1): not an answer: Unemployment is an economic concept, not a person.
+- Uniform act (×1): not an answer: A type of legislation, not a person.
+- Uniformed (×1): not an answer: An adjective, not a person.
+- United Colonies (×1): not an answer: The pre-independence American colonies, not a person.
+- United Farm Workers (×1): not an answer: A labor union, not a person.
+- United Methodist Church (×1): not an answer: A religious denomination, not a person.
+- United Nations' Appropriate Technology Handbook (×1): not an answer: A publication, not a person.
+- United States (×1): not an answer: A country, not a person.
+- United States Army (×1): not an answer: A military branch, not a person.
+- United States Coast Guard (×1): not an answer: A military branch, not a person.
+- United States Code (×1): not an answer: A compilation of US federal law, not a person.
+- United States Navy (×1): not an answer: A military branch, not a person.
+- United States Patent and Trademark Office (×1): not an answer: A government office, not a person.
+- United States Senate (×1): not an answer: A legislative body, not a person.
+- United States Spanish (×1): not an answer: A language variety, not a person.
+- United States inventions before 1890 (×1): not an answer: A topic heading, not a named person.
+- United States patent law (×1): not an answer: A legal topic, not a person.
+- United States portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Universidad de Puerto Rico (×1): not an answer: An institution, not a person.
+- University of Louisville (×1): not an answer: An institution, not a person.
+- University of Pittsburgh (×1): not an answer: An institution, not a person.
+- University of Puerto Rico (×1): not an answer: An institution, not a person.
+- University of Puerto Rico at Mayagüez (×1): not an answer: An institution, not a person.
+- Uruguayan (×1): not an answer: A nationality adjective, not a named person.
+- Uruguayan American (×1): not an answer: A demonym, not a named person.
+- Uruguayan Americans (×1): not an answer: A demonym group, not a named person.
+- Uruguayan computer scientists (×1): not an answer: A category description, not a named person.
+- Uyghur (×1): not an answer: An ethnic group, not a named person.
+- Uzbek (×1): not an answer: A nationality or language, not a named person.
+- V. Ashley Villar (×1): not an answer: A астрономer known for astronomy and machine-learning work, not a computing pioneer.
+- Valentina L. Garza (×1): **to the Inbox** (judge unsure) as Valentina L. Garza (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Venezuelan (×1): not an answer: A nationality adjective, not a named person.
+- Venezuelan American (×1): not an answer: A demonym, not a named person.
+- Venezuelan Americans (×1): not an answer: A demonym group, not a named person.
+- Venezuelan Vietnamese Vincentian Virgin Islander (×1): not an answer: A string of nationality words, not a named person.
+- Venezuelan computer scientists (×1): not an answer: A category description, not a named person.
+- Veronica Escobar (×1): not an answer: A US congresswoman known for politics, not computing.
+- Vice President (×1): not an answer: A political office, not a person.
+- Vicente Gonzalez (×1): **to the Inbox** (judge unsure) as Vicente Gonzalez (heisenbug): The name is too common to place confidently, so a reviewer should check which person is meant.
+- Victor Manuel Blanco (×1): **to the Inbox** (judge unsure) as Victor Manuel Blanco (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Victoria DeFrancesco Soto (×1): **to the Inbox** (judge unsure) as Victoria DeFrancesco Soto (race): Possibly a Puerto Rican computer scientist, but I cannot confirm her Wikipedia classification.
+- Video games (×1): not an answer: A medium, not a person.
+- Vietnam (×1): not an answer: A country, not a person.
+- Vietnam War (×1): not an answer: A historical conflict, not a person.
+- Vietnamese (×1): not an answer: A demonym, not a person.
+- Vincentian (×1): not an answer: A demonym for Saint Vincent, not a person.
+- Virgil Rasmuss Miller (×1): **to the Inbox** (judge unsure) as Virgil Rasmuss Miller (heisenbug): I do not recognise this name and cannot verify a computing link or Hispanic classification.
+- Virginia (×1): not an answer: A US state, not a person.
+- Visible Infrared Imaging Radiometer Suite (×1): not an answer: A NASA satellite instrument, not a person.
+- Visual art (×1): not an answer: An art form, not a person.
+- Voices of Theory (×1): not an answer: Not a person; a title or phrase.
+- WNBA (×1): not an answer: A sports league, not a person.
+- WWE (×1): not an answer: A wrestling company, not a person.
+- Wales (×1): not an answer: A country, not a person.
+- Wall Street (×1): not an answer: A street and financial district, not a person.
+- Wallops Flight Facility (×1): not an answer: A NASA facility, not a person.
+- Walter Clement Alvarez (×1): not an answer: A physician known for gastroenterology, not computing.
+- War (×1): not an answer: A concept, not a person.
+- War in Afghanistan (×1): not an answer: A historical conflict, not a person.
+- War of 1812 (×1): not an answer: A historical conflict, not a person.
+- War on Terror (×1): not an answer: A policy campaign, not a person.
+- War on Terror War in Afghanistan (×1): not an answer: A concatenation of conflict names, not a person.
+- Washington Capitals (×1): not an answer: A hockey team, not a person.
+- Washington Mystics (×1): not an answer: A basketball team, not a person.
+- Washington University in St. Louis (×1): not an answer: A university, not a person.
+- Washington Wizards (×1): not an answer: A sports team, not a person.
+- Water supply and sanitation (×1): not an answer: A topic, not a person.
+- Welsh (×1): not an answer: A demonym, not a person.
+- West Coast (×1): not an answer: A region, not a person.
+- West Indian manatee (×1): not an answer: An animal species.
+- West Lafayette (×1): not an answer: A city, not a person.
+- Western (×1): not an answer: A genre or adjective, not a person.
+- White Hispanic and Latino Americans (×1): not an answer: A demographic category, not a person.
+- William A. Fraker (×1): not an answer: Known as a cinematographer, not a Hispanic or Latino computing pioneer.
+- William Douglas Lansford (×1): **to the Inbox** (judge unsure) as William Douglas Lansford (heisenbug): Cannot place this name in computing or Hispanic/Latino classification.
+- William Lantigua (×1): **to the Inbox** (judge unsure) as William Lantigua (heisenbug): Cannot confirm a computing role or Hispanic/Latino classification for this name.
+- William Richard Cumpiano (×1): **to the Inbox** (judge unsure) as William Richard Cumpiano (heisenbug): Cannot confirm a computing role or Hispanic/Latino classification for this name.
+- William S. Rosecrans (×1): not an answer: A 19th-century Union general, not a computing pioneer.
+- Women computer scientists by nationality (×1): not an answer: A Wikipedia category, not a person.
+- Women's reproductive health (×1): not an answer: A topic, not a person.
+- Women's suffrage (×1): not an answer: A historical movement, not a person.
+- World Heritage Sites (×1): not an answer: A UNESCO designation, not a person.
+- World War I (×1): not an answer: A historical event, not a person.
+- World War II (×1): not an answer: A historical event, not a person.
+- Worldwide (×1): not an answer: An adjective, not a person.
+- Worldwide Killed by their own invention (×1): not an answer: Page text or a joke, not a person.
+- Xbox (×1): not an answer: A product, not a person.
+- Xenophobia (×1): not an answer: A concept, not a person.
+- Yajaira Sierra Sastre (×1): **to the Inbox** (judge unsure) as Yajaira Sierra Sastre (heisenbug): Cannot confirm a computing role or Hispanic/Latino classification for this name.
+- Yankee ingenuity (×1): not an answer: A phrase, not a person.
+- Yauco (×1): not an answer: Yauco is a town in Puerto Rico, not a person.
+- Ydanis Rodríguez (×1): not an answer: He is a Dominican-American New York City politician, not a computing pioneer.
+- Yemeni (×1): not an answer: This is a nationality adjective, not a named person.
+- Yemeni Yoruba Yugoslav (×1): not an answer: This is a string of ethnic and national terms, not a named person.
+- Yemeni computer scientists (×1): not an answer: This is a category, not a named instance.
+- Yoruba (×1): not an answer: This is an ethnic group, not a person.
+- Yugoslav (×1): not an answer: This is a nationality adjective, not a person.
+- Yukon (×1): not an answer: Yukon is a Canadian territory, not a person.
+- Yuriorkis Gamboa (×1): not an answer: He is a Cuban boxer, not a computing pioneer.
+- Zack de la Rocha (×1): not an answer: He is a musician, the vocalist of Rage Against the Machine, not a computing pioneer.
+- Zimbabwean (×1): not an answer: This is a nationality adjective, not a person.
+- acronym (×1): not an answer: This is a common noun, not a person.
+- activist (×1): not an answer: This is a common noun, not a person.
+- affirmative action (×1): not an answer: This is a policy concept, not a person.
+- affluence (×1): not an answer: This is a common noun, not a person.
+- after 1991 (×1): not an answer: This is a time phrase, not a person.
+- agronomist (×1): not an answer: This is a profession, not a named person.
+- allergy (×1): not an answer: This is a medical condition, not a person.
+- amphibians (×1): not an answer: This is a biological class, not a person.
+- anemia (×1): not an answer: This is a medical condition, not a person.
+- anthropology (×1): not an answer: This is an academic field, not a person.
+- anti-war (×1): not an answer: This is an adjective describing a stance, not a person.
+- antisemitism (×1): not an answer: This is a social concept, not a person.
+- archeologist (×1): not an answer: This is a profession, not a named person.
+- arthritis (×1): not an answer: This is a medical condition, not a person.
+- asteroid-impact (×1): not an answer: An astronomical event, not a person.
+- astronaut (×1): not an answer: A job title, not a named person.
+- attainment (×1): not an answer: A common noun, not a named person.
+- bacteriology (×1): not an answer: A field of biology, not a named person.
+- beetles (×1): not an answer: An insect group, not a named person.
+- before 1890 (×1): not an answer: A date phrase, not a named person.
+- better source needed (×1): not an answer: Wikipedia maintenance text, not a person.
+- bilharzia (×1): not an answer: A parasitic disease, not a computing pioneer.
+- biodegradable (×1): not an answer: An adjective, not a named person.
+- biography of a living person (×1): not an answer: Wikipedia maintenance text, not a person.
+- books (×1): not an answer: A common noun, not a named person.
+- braille (×1): not an answer: A writing system named after Louis Braille, not a person who is a computing pioneer.
+- by state (×1): not an answer: A phrase, not a named person.
+- cane sugar (×1): not an answer: A food product, not a named person.
+- cardiologist (×1): not an answer: A job title, not a named person.
+- cataracts (×1): not an answer: An eye condition, not a named person.
+- category (×1): not an answer: A common noun, not a named person.
+- chafers (×1): not an answer: A beetle group, not a named person.
+- chef (×1): not an answer: A job title, not a named person.
+- chemical bonds (×1): not an answer: A chemistry concept, not a named person.
+- chemical education (×1): not an answer: A field of study, not a named person.
+- chemist (×1): not an answer: A job title, not a named person.
+- chemistry (×1): not an answer: A scientific field, not a named person.
+- cinematographer (×1): not an answer: A job title, not a named person.
+- citation needed (×1): not an answer: Wikipedia maintenance text, not a person.
+- citations (×1): not an answer: A common word for references, not a person.
+- civil liberties (×1): not an answer: A concept in law and politics, not a person.
+- civil rights (×1): not an answer: A concept in law and politics, not a person.
+- colonel (×1): not an answer: A military rank, not a person.
+- computer science (×1): not an answer: A academic field, not a person.
+- computer scientists (×1): not an answer: A plural category of people, not a named individual.
+- container category (×1): not an answer: A generic term from category theory or software, not a person.
+- cosmic (×1): not an answer: An adjective, not a person.
+- cosmology (×1): not an answer: A branch of astronomy, not a person.
+- cotton gin (×1): not an answer: A machine invention, not a person.
+- counties (×1): not an answer: A type of administrative division, not a person.
+- covalent (×1): not an answer: A chemistry adjective, not a person.
+- cuatro (×1): not an answer: A musical instrument, not a person.
+- current members (×1): not an answer: A generic phrase, not a named person.
+- dark matter (×1): not an answer: A physics concept, not a person.
+- dental caries (×1): not an answer: A medical condition, not a person.
+- discoveries (×1): not an answer: A plural noun, not a person.
+- drafting and ratification (×1): not an answer: A historical process, not a person.
+- dynamic list (×1): not an answer: A data structure term, not a person.
+- eclipse (×1): not an answer: An astronomical event, not a person.
+- editing the page (×1): not an answer: A phrase describing an action, not a person.
+- editor (×1): not an answer: A generic software or publishing term, not a person.
+- electrocardiography (×1): not an answer: A medical testing technique, not a person.
+- electronics engineer (×1): not an answer: A job title, not a named person.
+- environmental issues (×1): not an answer: A generic topic, not a person.
+- epidemiologist (×1): not an answer: A job title, not a named person.
+- ethnology (×1): not an answer: A field of study, not a named person.
+- eviction (×1): not an answer: A housing term, not a named person.
+- exceptionalism (×1): not an answer: An abstract concept, not a named person.
+- explorations (×1): not an answer: A plural noun, not a named person.
+- eye lens (×1): not an answer: An anatomical object, not a named person.
+- eye surgeons (×1): not an answer: A job category, not a named person.
+- federal district (×1): not an answer: A political division, not a named person.
+- federal enclaves (×1): not an answer: A legal/political term, not a named person.
+- federalism (×1): not an answer: A political system concept, not a named person.
+- film director (×1): not an answer: A job title, not a named person.
+- flag officer (×1): not an answer: A military rank category, not a named person.
+- foreign policy (×1): not an answer: A political concept, not a named person.
+- freak folk (×1): not an answer: A music genre, not a named person.
+- gay icon (×1): not an answer: A cultural label, not a named person.
+- genus (×1): not an answer: A biological taxonomic rank, not a named person.
+- germination (×1): not an answer: A biological process, not a named person.
+- ginger (×1): not an answer: A spice or plant, not a named person.
+- global warming (×1): not an answer: A climate phenomenon, not a named person.
+- goalkeeper (×1): not an answer: A sports position, not a named person.
+- heart rheumatism (×1): not an answer: A medical condition, not a named person.
+- heart transplant (×1): not an answer: A medical procedure, not a named person.
+- here (×1): not an answer: An adverb, not a named person.
+- homeownership (×1): not an answer: A housing concept, not a named person.
+- household income (×1): not an answer: An economic measure, not a named person.
+- https://hispanicexecutive.com/latina-scientists/ (×1): not an answer: A URL to a web page, not a named person.
+- hydroclimatology (×1): not an answer: A field of study, not a person.
+- hydrogeologist (×1): not an answer: A job title, not a named person.
+- hydrometeorology (×1): not an answer: A field of science, not a person.
+- illegal (×1): not an answer: An adjective, not a person.
+- illegally entering the country (×1): not an answer: A phrase describing an act, not a person.
+- immunology (×1): not an answer: A field of biomedical science, not a person.
+- in vitro fertilization (×1): not an answer: A medical procedure, not a person.
+- in-vitro (×1): not an answer: A term for a laboratory method, not a person.
+- incarceration (×1): not an answer: A concept, not a person.
+- income inequality (×1): not an answer: An economic concept, not a person.
+- independent film (×1): not an answer: A film category, not a person.
+- insular zones (×1): not an answer: A geographic or legal category, not a person.
+- internet (×1): not an answer: A technology, not a person.
+- intersex rights (×1): not an answer: A social-rights topic, not a person.
+- inventions (×1): not an answer: A plural noun for creations, not a person.
+- journalism (×1): not an answer: A profession or field, not a person.
+- leprosy (×1): not an answer: A disease, not a person.
+- libelous (×1): not an answer: An adjective, not a person.
+- list (×1): not an answer: A generic word, not a person.
+- list of courts (×1): not an answer: A list, not a person.
+- list of judges (×1): not an answer: A list, not a single named person.
+- literacy (×1): not an answer: A concept, not a person.
+- lithium silver vanadium oxide batteries (×1): not an answer: A battery product type, not a person.
+- lute (×1): not an answer: A musical instrument, not a person.
+- luthiery (×1): not an answer: Misspelling of 'luthier', a violin-maker, not a person.
+- macromolecule (×1): not an answer: A chemical concept, not a person.
+- major general (×1): not an answer: A military rank, not a person.
+- mechanical engineer (×1): not an answer: A profession, not a person.
+- medical technology (×1): not an answer: A field, not a person.
+- microbes (×1): not an answer: Organisms, not a person.
+- middle class (×1): not an answer: A social class, not a person.
+- military history (×1): not an answer: A field of study, not a person.
+- minor outlying islands (×1): not an answer: US territories, not a person.
+- mixed martial arts (×1): not an answer: A sport, not a person.
+- molecule (×1): not an answer: A chemical concept, not a person.
+- mucous membranes (×1): not an answer: Anatomical tissue, not a person.
+- multiple discoveries (×1): not an answer: A phrase, not a person.
+- nationalism (×1): not an answer: An ideology, not a person.
+- nationality (×1): not an answer: A concept of citizenship, not a person.
+- nephrologist (×1): not an answer: A profession, not a person.
+- news (×1): not an answer: A general term, not a person.
+- newspapers (×1): not an answer: A publication type, not a person.
+- non-diffusing subcategory (×1): not an answer: Not a person; not a recognised term.
+- odontologist (×1): not an answer: A profession, not a person.
+- organometallic chemistry (×1): not an answer: A field of chemistry, not a person.
+- parasitology (×1): not an answer: A field of biology, not a person.
+- peaks (×1): not an answer: Geographic features, not a person.
+- perfect game (×1): not an answer: A baseball term, not a person.
+- personal income (×1): not an answer: An economic measure, not a person.
+- plastics (×1): not an answer: A material category, not a person.
+- polymers (×1): not an answer: A chemical substance class, not a person.
+- populated places (×1): not an answer: A geographic category, not a person.
+- poverty (×1): not an answer: A social condition, not a person.
+- powers (×1): not an answer: A generic word, not a person.
+- preemption (×1): not an answer: A legal or computing concept, not a person.
+- proteins (×1): not an answer: A biological molecule class, not a person.
+- punk rock (×1): not an answer: A music genre, not a person.
+- racism (×1): not an answer: A social concept, not a person.
+- radiation (×1): not an answer: A physics phenomenon, not a person.
+- radio (×1): not an answer: A technology term, not a person.
+- radio frequency antennas (×1): not an answer: An engineering device category, not a person.
+- radio telescope (×1): not an answer: An instrument type, not a person.
+- radioisotope (×1): not an answer: A nuclear physics term, not a person.
+- ranges (×1): not an answer: A generic word, not a person.
+- rechargeable (×1): not an answer: An adjective describing batteries, not a person.
+- reliable sources (×1): not an answer: A Wikipedia editorial term, not a person.
+- remote sensing (×1): not an answer: A measurement technique, not a person.
+- resident commissioner (×1): not an answer: A political office title, not a person.
+- rivers (×1): not an answer: A geographic feature, not a person.
+- rocket scientist (×1): not an answer: A job description, not a named person.
+- rubella (×1): not an answer: A disease, not a person.
+- satellite (×1): not an answer: A spacecraft type, not a person.
+- scarab (×1): not an answer: An insect or ancient amulet, not a person.
+- scholar (×1): not an answer: A generic role noun, not a named person.
+- science (×1): not an answer: A field of study, not a named person.
+- screenwriter (×1): not an answer: An occupation, not a named person.
+- separation of powers (×1): not an answer: A political-science concept, not a named person.
+- soft drink (×1): not an answer: A beverage, not a named person.
+- solar sail (×1): not an answer: A spacecraft propulsion device, not a named person.
+- spina bifida (×1): not an answer: A medical condition, not a named person.
+- standard of living (×1): not an answer: An economic concept, not a named person.
+- states (×1): not an answer: A generic plural noun, not a named person.
+- structural units (×1): not an answer: A generic phrase, not a named person.
+- subcategories (×1): not an answer: A generic plural noun, not a named person.
+- sugar canes (×1): not an answer: A plant type, not a named person.
+- taxa (×1): not an answer: A biology term (plural of taxon), not a named person.
+- television (×1): not an answer: A technology, not a named person.
+- the National Aeronautics and Space Administration (×1): not an answer: An organization, not a person.
+- treasure buried (×1): not an answer: A phrase with no referent as a named person.
+- typhoid fever (×1): not an answer: A disease, not a named person.
+- urologist (×1): not an answer: A medical occupation, not a named person.
+- v t e (×1): not an answer: Wikipedia navigation page text, not a person.
+- verification (×1): not an answer: A generic computing or logic term, not a named person.
+- wealth (×1): not an answer: An economic concept, not a named person.
+- when? (×1): not an answer: A question fragment, not a named person.
+- white grub (×1): not an answer: An insect larva, not a named person.
+- working class (×1): not an answer: A social class, not a named person.
+- zoologist (×1): not an answer: An occupation, not a named person.
+- zoology (×1): not an answer: A field of study, not a named person.
+- Ángel Rivero Méndez (×1): **to the Inbox** (judge unsure) as Ángel Rivero Méndez (heisenbug): I do not recognise this name as a computing pioneer, so a reviewer should check whether he is a notable Hispanic or Latino figure in computing.

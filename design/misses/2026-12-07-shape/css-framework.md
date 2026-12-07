@@ -1,0 +1,126 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## css-framework · Name a CSS framework
+- AI · ×1
+- Actions CI/CD and automation · ×1
+- Apache License · ×1
+- Awesome-CSS-Frameworks-and-UI-Libraries · ×1
+- Base / Reset / Normalize · ×1
+- BaseResetNormalize · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CC0 1.0 · ×1
+- CSS framework · ×1
+- Cascading Style Sheets · ×1
+- Class-light Barrel.css · ×1
+- Classless CSS Classless Almond.CSS · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Drop-in switcher for previewing minimal CSS frameworks · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explaining what "classless" is · ×1
+- Explore Trending repos · ×1
+- FONG · ×1
+- Financial services · ×1
+- Fork 61 · ×1
+- Fork 9 · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- Grid · ×1
+- JavaScript frameworks · ×1
+- LICENSE · ×1
+- Learn how and when to remove this message · ×1
+- NoLongerMaintained · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- README · ×1
+- Report repository · ×1
+- Resources Learn & Connect Documentation · ×1
+- SASS-ZERO · ×1
+- SPCSS · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- See also Components · ×1
+- Sign up · ×1
+- Small and medium teams · ×1
+- SpecializedEmail · ×1
+- SpecializedGridSystems · ×1
+- SpecializedReact · ×1
+- Support Customer support · ×1
+- This list may not reflect recent changes · ×1
+- YUI CSS grids · ×1
+- accordion · ×1
+- adding citations to reliable sources · ×1
+- awesome-css-frameworks · ×1
+- awesome-list · ×1
+- books · ×1
+- buttons · ×1
+- category · ×1
+- collection · ×1
+- contribute · ×1
+- css · ×1
+- css-framework · ×1
+- dummy.css · ×1
+- editorconfig · ×1
+- equalizer to create equal height content · ×1
+- forms · ×1
+- framework · ×1
+- frameworks · ×1
+- frontaid.ch/web/ui/libraries.html · ×1
+- gabrielizalo · ×1
+- gen-screenshot.ts · ×1
+- github · ×1
+- gitignore · ×1
+- graphical user interfaces · ×1
+- grid · ×1
+- icons · ×1
+- improve this article · ×1
+- libraries · ×1
+- media · ×1
+- minireset.css · ×1
+- modal windows · ×1
+- modern-css-reset · ×1
+- modern-normalize · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- normalize.css · ×1
+- often-used CSS helper classes · ×1
+- package-lock.json · ×1
+- react virtualized · ×1
+- readme.md · ×1
+- removed · ×1
+- render-template.ts · ×1
+- reset style sheet · ×1
+- responsive web design · ×1
+- sanitize.css · ×1
+- scholar · ×1
+- screenshot-page.html · ×1
+- set of icons in sprites or icon fonts · ×1
+- shadcn-classless · ×1
+- shadcn/ui · ×1
+- software library · ×1
+- sprites · ×1
+- styling for tooltips · ×1
+- tabs · ×1
+- tooltips · ×1
+- troxler / awesome-css-frameworks · ×1
+- ui · ×1
+- ui-library · ×1
+- version · ×1
+- web typography · ×1
+

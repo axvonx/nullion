@@ -1,0 +1,1512 @@
+# Missed-guess triage: terminal-emulator.md (2026-12-06)
+
+## terminal-emulator · Name a terminal emulator
+
+- #GUI builders (×1): not an answer: Not a terminal emulator.
+- 3mux (×1): not an answer: A terminal multiplexer, not a terminal emulator in a graphical desktop.
+- 9mount (×1): not an answer: A Plan 9 mount utility, not a terminal emulator.
+- AGESA (×1): not an answer: AMD firmware, not a terminal emulator.
+- AI (×1): not an answer: Not a named terminal emulator.
+- ANTLR (×1): not an answer: A parser generator, not a terminal emulator.
+- About (×1): not an answer: Not a named program.
+- AbsoluteTelnet (×1): **to the Inbox** as AbsoluteTelnet (race): A Windows telnet/SSH client with a GUI terminal emulator, rarely recalled.
+- Accenture (×1): not an answer: A consulting company, not a program.
+- Actions (×1): not an answer: Not a named terminal emulator.
+- Activity (×1): not an answer: Not a named terminal emulator.
+- Advisories (×1): not an answer: Not a program.
+- AgentBox (×1): not an answer: Unsure of any terminal emulator by this name.
+- Alef (×1): not an answer: A programming language, not a terminal emulator.
+- All Features (×1): not an answer: Not a named program.
+- All services (×1): not an answer: Not a named program.
+- Allegro (×1): not an answer: A game library, not a terminal emulator.
+- AlphaCom (×1): not an answer: A BBS system, not a terminal emulator.
+- Alpine (×1): not an answer: A text-mode email client, not a terminal emulator.
+- Amiga (×1): not an answer: A computer platform, not a terminal emulator.
+- AnderShell 3000 (×1): not an answer: Unsure of any terminal emulator by this name.
+- Android (×1): not an answer: A mobile operating system, not a terminal emulator.
+- Android Studio (×1): not an answer: An IDE, not a terminal emulator.
+- Android Terminal (×1): not an answer: A generic description, not a specific named program.
+- Anjuta (×1): not an answer: A GNOME IDE, not a terminal emulator.
+- Ansible (×1): not an answer: Ansible is an automation tool, not a terminal emulator.
+- Apache Ant (×1): not an answer: Apache Ant is a Java build tool.
+- Apache Maven (×1): not an answer: Apache Maven is a Java build and dependency tool.
+- Arca (×1): not an answer: Arca is a file archiver, not a terminal emulator.
+- Archives (×1): not an answer: Archives is a generic term, not a named terminal emulator.
+- ArgoUML (×1): not an answer: ArgoUML is a UML modelling tool.
+- Ark (×1): not an answer: Ark is a KDE archiving tool, not a terminal emulator.
+- Arqiver (×1): not an answer: Arqiver is an archive manager, not a terminal emulator.
+- Avkon (×1): not an answer: Avkon is a Symbian UI framework, not a terminal emulator.
+- Awesome (×1): not an answer: Awesome is a tiling window manager, not a terminal emulator.
+- Baloo (×1): not an answer: Baloo is KDE's file indexer, not a terminal emulator.
+- Bash-Snippets (×1): not an answer: Bash-Snippets is a collection of shell scripts, not a terminal emulator.
+- Bazel (×1): not an answer: Bazel is a build system, not a terminal emulator.
+- Become a sponsor (×1): not an answer: This is a web link text, not a terminal emulator.
+- Berkeley Yacc (×1): not an answer: Berkeley Yacc is a parser generator, not a terminal emulator.
+- Biblioteca (×1): not an answer: Biblioteca is a generic word, not a terminal emulator.
+- BleachBit (×1): not an answer: BleachBit is a disk cleaner, not a terminal emulator.
+- Bless (×1): not an answer: Bless is a hex editor, not a terminal emulator.
+- Blink Shell (×1): **to the Inbox** as Blink Shell (race): Blink Shell is a real terminal emulator and SSH client for iPad and Mac.
+- Block (×1): not an answer: Block is a generic word or a company name, not a terminal emulator.
+- Blog (×1): not an answer: Blog is a generic word, not a terminal emulator.
+- BlueJ (×1): not an answer: BlueJ is a Java IDE for teaching, not a terminal emulator.
+- Bluefish (×1): not an answer: Bluefish is a text editor, not a terminal emulator.
+- Bobcat (×1): not an answer: Bobcat is not a known terminal emulator.
+- Borg (×1): not an answer: BorgBackup is a backup tool, not a terminal emulator.
+- Branches (×1): not an answer: A git concept for diverging lines of development, not a terminal emulator.
+- Breezy (×1): not an answer: A version control tool, not a terminal emulator.
+- Bugzilla (×1): not an answer: A bug tracker, not a terminal emulator.
+- Build with Copilot (×1): not an answer: A phrase about AI-assisted development, not a terminal emulator.
+- Builder (×1): not an answer: A generic word for a build tool, not a named terminal emulator.
+- Bulky (×1): not an answer: Not a recognised terminal emulator.
+- Business insights (×1): not an answer: A business analytics concept, not a terminal emulator.
+- By Industry Healthcare (×1): not an answer: A market-segment label, not a terminal emulator.
+- Byobu (×1): not an answer: A terminal multiplexer that runs inside a terminal, not a terminal emulator.
+- C#Useful tools (×1): not an answer: Not a named terminal emulator.
+- CBterm/C64 (×1): not an answer: Not a confidently identified terminal emulator.
+- CHCP (×1): not an answer: A Windows command for changing the console code page, not a terminal emulator.
+- CIFS (×1): not an answer: A network file-sharing protocol, not a terminal emulator.
+- CLion (×1): not an answer: A JetBrains C/C++ IDE that has an embedded terminal, not a terminal emulator.
+- CMake (×1): not an answer: A build-system generator, not a terminal emulator.
+- COM port (×1): not an answer: A serial hardware interface, not a terminal emulator.
+- CPU-X (×1): not an answer: A system information monitor, not a terminal emulator.
+- CVS (×1): not an answer: A version control system, not a terminal emulator.
+- Cachegrind (×1): not an answer: A cache profiler from Valgrind, not a terminal emulator.
+- Caja (×1): not an answer: The MATE desktop file manager, not a terminal emulator.
+- Callgrind (×1): not an answer: A call-graph profiler from Valgrind, not a terminal emulator.
+- Cambalache (×1): not an answer: A GTK user interface builder, not a terminal emulator.
+- Cascadia Code (×1): not an answer: A monospaced programming font, not a terminal emulator.
+- Cathode (×1): not an answer: Not confidently identified as a terminal emulator.
+- Catppuccin (×1): not an answer: A colour theme family, not a terminal emulator.
+- CellWriter (×1): not an answer: Handwriting input software, not a terminal emulator.
+- Certifications (×1): not an answer: A generic term, not a terminal emulator.
+- Changelog (×1): not an answer: A document type, not a terminal emulator.
+- Character (×1): not an answer: A generic term, not a terminal emulator.
+- Chef (×1): not an answer: A configuration management tool, not a terminal emulator.
+- Clapgrep (×1): not an answer: A graphical grep front-end, not a terminal emulator.
+- Classic Mac OS (×1): not an answer: An operating system, not a terminal emulator.
+- Clex (×1): not an answer: Not a recognised terminal emulator.
+- Code (×1): not an answer: Too generic; not a named terminal emulator.
+- Code::Blocks (×1): not an answer: An IDE, not a terminal emulator.
+- CodeLite (×1): not an answer: An IDE, not a terminal emulator.
+- Collectd (×1): not an answer: A system statistics daemon, not a terminal emulator.
+- Color Schemes 7 (×1): not an answer: Not a terminal emulator.
+- Columbia University (×1): not an answer: A university, not a terminal emulator.
+- Commits (×1): not an answer: A version control concept, not a terminal emulator.
+- Commodore 64 (×1): not an answer: A home computer, not a terminal emulator.
+- Community (×1): not an answer: Too generic; not a terminal emulator.
+- Community Forum (×1): not an answer: Not a terminal emulator.
+- Company About (×1): not an answer: Not a terminal emulator.
+- Conky (×1): not an answer: A system monitor, not a terminal emulator.
+- Console (×1): the model's name 'GNOME Console' is already in the bank: GNOME Console (kgx) is a real GNOME terminal emulator.
+- ConsoleZ (×1): **to the Inbox** as ConsoleZ (heisenbug): ConsoleZ is a real Windows console-window replacement that hosts text terminals in a GUI.
+- Contact (×1): not an answer: Not a terminal emulator.
+- Conterm (×1): not an answer: Unsure whether this is a real terminal emulator, so not a member.
+- Cron (×1): not an answer: A job scheduler, not a terminal emulator.
+- Customer Stories (×1): not an answer: A GitHub marketing section, not a terminal program.
+- Customer support (×1): not an answer: A support service, not a terminal program.
+- Customize Copilot (×1): not an answer: A GitHub Copilot setting, not a terminal program.
+- CuteCom (×1): **to the Inbox** as CuteCom (heisenbug): A graphical serial-terminal program for Linux that emulates a text terminal on serial lines.
+- Cygwin (×1): not an answer: A POSIX compatibility layer for Windows, not a terminal emulator itself.
+- D-Bus#Debugging (×1): not an answer: A wiki section about D-Bus, not a terminal program.
+- Darcs (×1): not an answer: A version control system, not a terminal emulator.
+- Darktile (×1): **to the Inbox** as Darktile (leak): A GPU-accelerated terminal emulator for Linux and macOS.
+- Darling (×1): not an answer: A macOS compatibility layer, not a terminal emulator.
+- Dashboards (×1): not an answer: Generic monitoring views, not a terminal program.
+- Debian:pmount (×1): not an answer: A Debian package for mounting removable media, not a terminal emulator.
+- Deepin (×1): not an answer: A desktop environment name; its terminal is 'Deepin Terminal', so the bare name is not a terminal program.
+- Dependabot (×1): not an answer: A GitHub dependency-update bot, not a terminal emulator.
+- Dependency Parser (×1): not an answer: A natural-language or compiler tool concept, not a terminal emulator.
+- Dependency Resolver (×1): not an answer: A package-management concept, not a terminal emulator.
+- Dev Toolbox (×1): not an answer: A generic developer utility collection, not a terminal emulator.
+- Developer articles (×1): not an answer: Documentation content, not a terminal program.
+- Devhelp (×1): not an answer: A GNOME API documentation browser, not a terminal emulator.
+- Dialog (×1): not an answer: A text-mode dialog-box utility, not a terminal emulator.
+- Diff (×1): not an answer: A file-comparison tool, not a terminal emulator.
+- Digest (×1): not an answer: A generic term for a hash or summary, not a terminal program.
+- Dired (×1): not an answer: An Emacs directory editor, not a terminal emulator.
+- Disk cloning (×1): not an answer: A disk-imaging task, not a terminal program.
+- DocFetcher (×1): not an answer: A desktop document search tool, not a terminal emulator.
+- Docker (×1): not an answer: A container platform, not a terminal emulator.
+- Docs (×1): not an answer: Generic word for documentation, not a terminal emulator.
+- Documentation (×1): not an answer: Generic word for documentation, not a terminal emulator.
+- Documents (×1): not an answer: Generic word for files, not a terminal emulator.
+- Dolphin (×1): not an answer: KDE file manager; it can embed a terminal panel but is not a terminal emulator.
+- Doom Emacs (×1): not an answer: Emacs configuration framework, not a terminal emulator.
+- Dracula (×1): not an answer: Colour theme, not a program.
+- Drop-down terminal (×1): not an answer: A generic category description, not a named program.
+- Duplicati (×1): not an answer: Backup software, not a terminal emulator.
+- Duply (×1): not an answer: Backup front-end for duplicity, not a terminal emulator.
+- EasySSH (×1): not an answer: SSH client; unsure it qualifies as a terminal emulator, so not counted.
+- Eclipse (×1): not an answer: IDE; terminal views are plugins, not a terminal emulator.
+- Ecosyste.ms (×1): not an answer: Open-source metadata service, not a terminal emulator.
+- Edit template data (×1): not an answer: Not a program name.
+- Electerm (×1): **to the Inbox** as Electerm (leak): Electron-based GUI terminal and SSH client with a terminal emulator at its core.
+- Electron (×1): not an answer: Application framework, not a terminal emulator.
+- Elvish (×1): not an answer: Shell language, not a terminal emulator.
+- Emacs (×1): not an answer: Text editor; its term/ansi-term modes emulate a terminal, but Emacs is not itself a terminal emulator.
+- Emote (×1): not an answer: Emoji picker, not a terminal emulator.
+- Engrampa (×1): not an answer: Archive manager, not a terminal emulator.
+- Enlightenment (×1): not an answer: Window manager; its terminal is Terminology, but Enlightenment itself is not a terminal emulator.
+- Enso (×1): not an answer: Not identifiable as a terminal emulator, so not counted.
+- Enterprises (×1): not an answer: Generic word, not a program.
+- Eric (×1): not an answer: Python IDE, not a terminal emulator.
+- Events & webinars (×1): not an answer: Generic phrase, not a program.
+- Everforest (×1): not an answer: Colour scheme, not a program.
+- Evisum (×1): not an answer: Not a terminal emulator; it is not a known terminal program.
+- Explore Trending repos (×1): not an answer: Not a terminal emulator; it is a phrase from a code-hosting site, not a program.
+- Extraterm (×1): **to the Inbox** as Extraterm (race): Extraterm is a real Electron-based terminal emulator with a graphical desktop interface.
+- FLUID (×1): not an answer: FLUID is a GUI designer for the FLTK toolkit, not a terminal emulator.
+- FOX toolkit (×1): not an answer: FOX is a C++ GUI toolkit, not a terminal emulator.
+- Farol (×1): not an answer: Not a known terminal emulator.
+- Fbpad (×1): not an answer: Fbpad is a framebuffer console terminal, not one that runs inside a graphical desktop, and I am unsure of the fit.
+- FcronQ (×1): not an answer: Not a terminal emulator; it is not a known program of that kind.
+- Fig (×1): not an answer: Fig was a terminal autocomplete tool, not a terminal emulator.
+- File Roller (×1): not an answer: File Roller is an archive manager, not a terminal emulator.
+- Filelight (×1): not an answer: Filelight is a disk usage visualiser, not a terminal emulator.
+- Financial services (×1): not an answer: Not a computing program at all.
+- Fira Code (×1): not an answer: Fira Code is a monospaced programming font, not a terminal emulator.
+- Flyspray (×1): not an answer: Flyspray is a bug tracker, not a terminal emulator.
+- Font Downloader (×1): not an answer: A generic font tool, not a terminal emulator.
+- Forgejo (×1): not an answer: Forgejo is a self-hosted git forge, not a terminal emulator.
+- Fork 244 (×1): not an answer: Not a recognisable program name.
+- Formatter (×1): not an answer: A generic term for code-formatting tools, not a named terminal emulator.
+- Fossil (×1): not an answer: Fossil is a version control system, not a terminal emulator.
+- FreeFileSync (×1): not an answer: FreeFileSync is a folder synchronisation tool, not a terminal emulator.
+- Funds (×1): not an answer: Not a terminal emulator.
+- Fyne Terminal (×1): **to the Inbox** as Fyne Terminal (heisenbug): fyne-io/terminal is a real Go terminal emulator widget built on the Fyne GUI toolkit.
+- GCC (×1): not an answer: GCC is a compiler collection, not a terminal emulator.
+- GCM (×1): not an answer: Git Credential Manager is not a terminal emulator.
+- GDB (×1): not an answer: GDB is a debugger, not a terminal emulator.
+- GKrellM (×1): not an answer: It is a system monitor, not a terminal emulator.
+- GNOME (×1): not an answer: It is a desktop environment, not a terminal emulator.
+- GNOME Files (×1): not an answer: It is a file manager, not a terminal emulator.
+- GNOME Fonts (×1): not an answer: It is a font viewer, not a terminal emulator.
+- GNOME Logs (×1): not an answer: It is a log viewer, not a terminal emulator.
+- GNOME Terminator (×1): the model's name 'Terminator' is already in the bank: It is a mashup of GNOME and Terminator, and Terminator is a real GTK-based terminal emulator.
+- GNU (×1): not an answer: It is a project and operating system family, not a terminal emulator.
+- GNU Bash (×1): not an answer: It is a shell, not a terminal emulator.
+- GNU Bison (×1): not an answer: It is a parser generator, not a terminal emulator.
+- GNU Screen (×1): not an answer: It is a terminal multiplexer that runs inside a text terminal, not a GUI terminal emulator.
+- GNU make (×1): not an answer: It is a build tool, not a terminal emulator.
+- GNU screen (×1): not an answer: It is a terminal multiplexer that runs inside a text terminal, not a GUI terminal emulator.
+- GPRename (×1): not an answer: It is a batch file renamer, not a terminal emulator.
+- GTK (×1): not an answer: It is a GUI toolkit, not a terminal emulator.
+- Gambas (×1): not an answer: It is a BASIC-like development environment, not a terminal emulator.
+- GammaRay (×1): not an answer: It is a Qt introspection tool, not a terminal emulator.
+- Gaphor (×1): not an answer: It is a UML modeling tool, not a terminal emulator.
+- Geany (×1): not an answer: It is a text editor and IDE, not a terminal emulator.
+- Gentoo (×1): not an answer: It is a Linux distribution, not a terminal emulator.
+- Git (×1): not an answer: It is a version control system, not a terminal emulator.
+- GitHub (×1): not an answer: It is a code hosting platform, not a terminal emulator.
+- GitHub Sponsors (×1): not an answer: It is a funding feature of GitHub, not a terminal emulator.
+- GitHub Status (×1): not an answer: It is a status page for GitHub, not a terminal emulator.
+- GitLab (×1): not an answer: It is a code hosting platform, not a terminal emulator.
+- Gitea (×1): not an answer: It is a self-hosted Git service, not a terminal emulator.
+- Glade (×1): not an answer: Glade is a GTK UI designer, not a terminal emulator.
+- Gnome Commander (×1): not an answer: Gnome Commander is a dual-pane file manager, not a terminal emulator.
+- Go2Shell (×1): not an answer: Go2Shell is a Finder extension that opens the system Terminal at a folder, not an emulator itself.
+- Godot (×1): not an answer: Godot is a game engine.
+- Gogs (×1): not an answer: Gogs is a self-hosted Git service.
+- Government (×1): not an answer: Government is not a computing term.
+- Gradle (×1): not an answer: Gradle is a build automation tool.
+- Gruvbox (×1): not an answer: Gruvbox is a colour scheme, not a terminal emulator.
+- Guix (×1): not an answer: GNU Guix is a package manager and operating system.
+- Hack (×1): not an answer: Hack is a monospaced programming font.
+- Healthcare (×1): not an answer: Healthcare is not a computing term.
+- Heaptrack (×1): not an answer: Heaptrack is a heap memory profiler.
+- IBM Plex Mono (×1): not an answer: IBM Plex Mono is a monospaced font.
+- ISDN (×1): not an answer: ISDN is a telecommunications network standard.
+- Image Burner (×1): not an answer: Image Burner is a disc-burning utility, not a terminal emulator.
+- Input method (×1): not an answer: An input method is a text-entry mechanism, not a terminal emulator.
+- Insights (×1): not an answer: Insights is a generic term, not a terminal emulator.
+- Inspector (×1): not an answer: Inspector is a generic term for a debugging or inspection tool, not a terminal emulator.
+- Integrations (×1): not an answer: Integrations is a generic term, not a terminal emulator.
+- IntelliJ IDEA (×1): not an answer: IntelliJ IDEA is an IDE that includes an embedded terminal, not a terminal emulator.
+- Internet (×1): not an answer: The Internet is a network, not a terminal emulator.
+- Iosevka (×1): not an answer: Iosevka is a monospaced programming font.
+- Issues (×1): not an answer: Issues is a generic term, not a terminal emulator.
+- Issues 3 (×1): not an answer: Issues 3 is not a recognised terminal emulator.
+- JSON representation (×1): not an answer: JSON representation is a data format concept, not a terminal emulator.
+- JavaScript 1 (×1): not an answer: Not a terminal emulator; it is a programming-language version reference.
+- JetBrains Mono (×1): not an answer: A monospaced font, not a terminal emulator.
+- Jujutsu (×1): not an answer: A version control system, not a terminal emulator.
+- KDE (×1): not an answer: A desktop environment; it bundles the Konsole terminal but is not itself a terminal emulator.
+- KDevelop (×1): not an answer: An IDE, not a terminal emulator.
+- KInfoCenter (×1): not an answer: A KDE system information utility, not a terminal emulator.
+- KRename (×1): not an answer: A batch file renaming tool, not a terminal emulator.
+- KRunner (×1): not an answer: A KDE launcher and search tool, not a terminal emulator.
+- Kaku (×1): not an answer: Unsure whether this is a real terminal emulator, so marked false.
+- Kanagawa (×1): not an answer: A colour scheme, not a terminal emulator.
+- Kermit 95 (×1): **to the Inbox** as Kermit 95 (race): K95 was a Windows communications program with a GUI-windowed VT-style terminal emulator.
+- Klogg (×1): not an answer: A log file viewer, not a terminal emulator.
+- Komodo Edit (×1): not an answer: A code editor, not a terminal emulator.
+- Konqueror (×1): not an answer: A file manager and web browser; it embeds a terminal part but is not a terminal emulator.
+- Kopia UI (×1): not an answer: A graphical front end for a backup tool, not a terminal emulator.
+- Krokiet (×1): not an answer: An image duplicate finder, not a terminal emulator.
+- Krusader (×1): not an answer: A dual-pane file manager with an embedded terminal panel, not a terminal emulator.
+- LAT (×1): not an answer: Not a recognised terminal emulator.
+- LLDB (×1): not an answer: A debugger, not a terminal emulator.
+- LLVM (×1): not an answer: A compiler infrastructure, not a terminal emulator.
+- LPeg (×1): not an answer: A Lua pattern-matching library, not a terminal emulator.
+- LXDE (×1): not an answer: A desktop environment, not a terminal emulator.
+- LXQt (×1): not an answer: A desktop environment, not a terminal emulator.
+- LXTask (×1): not an answer: A task manager for LXDE, not a terminal emulator.
+- La Terminal (×1): not an answer: Not a recognised name for a terminal emulator; a Spanish translation of 'Terminal' at most.
+- Lazarus (×1): not an answer: Lazarus is a Pascal IDE, not a terminal emulator.
+- Lex (×1): not an answer: Lex is a lexer generator, not a terminal emulator.
+- Libvirt#Client (×1): not an answer: Libvirt is a virtualization API and its client is not a terminal emulator.
+- License Parser (×1): not an answer: Not a terminal emulator.
+- Lint (×1): not an answer: Lint is a family of static analysis tools, not a terminal emulator.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a terminal emulator.
+- Linux console (×1): not an answer: The Linux console is a text-mode virtual terminal that runs without a graphical desktop.
+- Liri Files (×1): not an answer: Liri Files is a file manager, not a terminal emulator.
+- Liri Terminal (×1): **to the Inbox** as Liri Terminal (heisenbug): Liri Terminal is a Qt-based terminal emulator for the Liri desktop.
+- LiteIDE (×1): not an answer: LiteIDE is a Go IDE, not a terminal emulator.
+- LÖVE (×1): not an answer: LÖVE is a 2D game framework, not a terminal emulator.
+- MATE (×1): not an answer: MATE is a desktop environment, though it bundles a terminal, so the name itself is not a terminal emulator.
+- MATE System Log (×1): not an answer: MATE System Log is a log viewer, not a terminal emulator.
+- MODE (×1): not an answer: Not a terminal emulator.
+- MOLTamp (×1): not an answer: Not a recognised terminal emulator.
+- MPLAB (×1): not an answer: MPLAB is Microchip's embedded IDE, not a terminal emulator.
+- MS-DOS (×1): not an answer: MS-DOS is an operating system, not a terminal emulator.
+- MSYS2 (×1): not an answer: MSYS2 is a software distribution and build environment; its bundled mintty is the terminal, not MSYS2 itself.
+- MacTerm (×1): **to the Inbox** as MacTerm (leak): MacTerm was a classic Mac OS terminal emulator from the 1980s and 1990s.
+- MacTerminal (×1): **to the Inbox** as MacTerminal (race): Apple's MacTerminal was an early Macintosh terminal emulator for connecting to mainframes and minicomputers.
+- MacWise (×1): not an answer: Not confidently identified as a terminal emulator.
+- Manage cookies (×1): not an answer: A browser settings action, not a terminal emulator.
+- MantisBT (×1): not an answer: MantisBT is a bug tracker, not a terminal emulator.
+- Manufacturing (×1): not an answer: Not a terminal emulator.
+- Meld (×1): not an answer: Meld is a visual diff and merge tool, not a terminal emulator.
+- Mercurial (×1): not an answer: It is a version control system, not a terminal emulator.
+- Meson (×1): not an answer: It is a build system, not a terminal emulator.
+- MesonFE (×1): not an answer: It is a frontend for the Meson build system, not a terminal emulator.
+- Minicom (×1): not an answer: It is a text-mode serial communication program that runs inside a terminal, not a terminal emulator in a graphical desktop.
+- Mobile SSH (×1): not an answer: It is an SSH client app, not a terminal emulator.
+- Modelio (×1): not an answer: It is a modeling tool, not a terminal emulator.
+- Mosh (×1): not an answer: It is a remote shell roaming tool, not a terminal emulator inside a graphical desktop.
+- Multi-platform (×1): not an answer: It is a generic phrase, not a named program.
+- Multimedia (×1): not an answer: It is a generic term, not a named program.
+- Murex (×1): not an answer: It is a shell, not a terminal emulator.
+- Muxly (×1): not an answer: I do not recognise it as a terminal emulator.
+- NComm (×1): not an answer: I do not recognise it as a terminal emulator.
+- Namazu (×1): not an answer: It is a full-text search engine, not a terminal emulator.
+- Name (×1): not an answer: It is not a named program.
+- Nemiver (×1): not an answer: It is a graphical debugger, not a terminal emulator.
+- Nemo (×1): not an answer: It is a file manager, not a terminal emulator.
+- Neovim (×1): not an answer: It is a text editor, not a terminal emulator.
+- Nerd Fonts (×1): not an answer: It is a font collection, not a terminal emulator.
+- NetBSD (×1): not an answer: It is an operating system, not a terminal emulator.
+- Netbeans (×1): not an answer: It is an IDE, not a terminal emulator.
+- Ninja-IDE (×1): not an answer: It is an IDE, not a terminal emulator.
+- Nix (×1): not an answer: It is a package manager, not a terminal emulator.
+- Nonprofits (×1): not an answer: It is a generic word, not a named program.
+- Nord (×1): not an answer: I do not recognise it as a terminal emulator.
+- Notifications (×1): not an answer: It is a generic word, not a named program.
+- Notty (×1): not an answer: Notty is an OCaml library for terminal output, not a terminal emulator.
+- Nterm (×1): not an answer: No well-known terminal emulator by this name that I can confirm.
+- Nu Shell (×1): not an answer: Nu is a shell, not a terminal emulator.
+- OdyTTY (×1): not an answer: No terminal emulator by this name that I can confirm.
+- Oils (×1): not an answer: Oils is a shell project (OSH/YSH), not a terminal emulator.
+- Onepilot (×1): not an answer: No terminal emulator by this name that I can confirm.
+- Open Collective (×1): not an answer: Open Collective is a funding platform, not software.
+- Open-source (×1): not an answer: A licensing term, not a named program.
+- OpenBSD (×1): not an answer: OpenBSD is an operating system.
+- Other (×1): not an answer: Not a named program.
+- PCManFM (×1): not an answer: PCManFM is a file manager, not a terminal emulator.
+- PCManFM -Qt (×1): not an answer: PCManFM-Qt is a file manager, not a terminal emulator.
+- PComm (×1): not an answer: Unsure whether this is a terminal emulator, so not counted.
+- Packages (×1): not an answer: Not a named program.
+- Pantheon Files (×1): not an answer: Pantheon Files is a file manager, not a terminal emulator.
+- Papers (×1): not an answer: Papers is a document viewer, not a terminal emulator.
+- Papyrus (×1): not an answer: Papyrus is a Skyrim scripting language, not a terminal emulator.
+- Paramano (×1): not an answer: No such program that I can confirm.
+- Parameter (×1): not an answer: Not a named program.
+- Partners (×1): not an answer: Not a named program.
+- PathFinder (×1): not an answer: PathFinder is a macOS file manager, not a terminal emulator.
+- PeaZip (×1): not an answer: PeaZip is an archiver, not a terminal emulator.
+- Perl extensions (×1): not an answer: A category of software, not a named program.
+- Phing (×1): not an answer: Phing is a PHP build tool, not a terminal emulator.
+- PhpStorm (×1): not an answer: PhpStorm is an IDE with an embedded terminal, not a terminal emulator.
+- PlantUML (×1): not an answer: A diagramming tool, not a terminal emulator.
+- Postman (×1): not an answer: An API client, not a terminal emulator.
+- PowerShell (×1): not an answer: A shell, not a terminal emulator.
+- Pricing (×1): not an answer: Not a software program.
+- Privacy (×1): not an answer: Not a software program.
+- ProTERM (×1): not an answer: Unsure whether this is a named terminal emulator, so not counted.
+- Processing (×1): not an answer: A creative-coding environment, not a terminal emulator.
+- Projects (×1): not an answer: A generic word, not a named program.
+- Pull requests 79 (×1): not an answer: Not a program; refers to a code-review item.
+- Puppet (×1): not an answer: A configuration-management tool, not a terminal emulator.
+- PyCharm (×1): not an answer: A Python IDE, not a terminal emulator.
+- PyDev (×1): not an answer: A Python plugin for Eclipse, not a terminal emulator.
+- Python 4 (×1): not an answer: Not an existing release; Python 4 has not shipped.
+- QMLKonsole (×1): not an answer: Unsure whether this is a named terminal emulator, so not counted.
+- QVKbd (×1): not an answer: A virtual keyboard, not a terminal emulator.
+- Qarma (×1): not an answer: A dialog-display tool, not a terminal emulator.
+- Qmodem (×1): not an answer: A DOS-era communications program, not a terminal emulator inside a graphical desktop.
+- Qmodem Pro (×1): not an answer: A communications program, not a terminal emulator inside a graphical desktop.
+- Qt (×1): not an answer: A GUI framework, not a terminal emulator.
+- Qt Creator (×1): not an answer: An IDE, not a terminal emulator.
+- Quartz (×1): not an answer: A macOS graphics layer, not a terminal emulator.
+- README (×1): not an answer: A documentation file, not a program.
+- README.md (×1): not an answer: A documentation file, not a program.
+- Radicle (×1): not an answer: A peer-to-peer code-collaboration tool, not a terminal emulator.
+- Ranger (×1): not an answer: A terminal file manager, not a terminal emulator.
+- ReactOS (×1): not an answer: It is an operating system, not a terminal emulator.
+- Readme (×1): not an answer: It is a generic documentation file, not a program.
+- Recoll (×1): not an answer: It is a desktop full-text search tool, not a terminal emulator.
+- Red Ryder (×1): **to the Inbox** as Red Ryder (race): It was a classic Macintosh communications program that included VT100-style terminal emulation.
+- Redmine (×1): not an answer: It is a web-based project management application.
+- Related 3 (×1): not an answer: It is not a recognised program name.
+- Related programs (×1): not an answer: It is a generic phrase, not a program.
+- Reload (×1): not an answer: It is a generic term, not a terminal emulator.
+- Report repository (×1): not an answer: It is a generic phrase, not a program.
+- Repositories (×1): not an answer: It is a generic term, not a program.
+- Resource center (×1): not an answer: It is a generic phrase, not a program.
+- Restic (×1): not an answer: It is a backup tool, not a terminal emulator.
+- Royal TSX (×1): not an answer: It is a remote connection manager rather than a terminal emulator, and I am unsure it qualifies.
+- Ruby (×1): not an answer: It is a programming language.
+- Rust (×1): not an answer: It is a programming language.
+- SBOM Parser (×1): not an answer: It is a generic tool description, not a terminal emulator.
+- SDL (×1): not an answer: It is a multimedia library, not a terminal emulator.
+- SNA (×1): not an answer: It is a networking architecture, not a program.
+- SSH (×1): not an answer: It is a network protocol, not a terminal emulator.
+- Saltstack (×1): not an answer: It is a configuration management tool, not a terminal emulator.
+- Science (×1): not an answer: It is a generic word, not a program.
+- Scratch (×1): not an answer: It is a visual programming language.
+- Screen (×1): not an answer: GNU Screen is a text-mode terminal multiplexer, not a graphical terminal emulator.
+- Security (×1): not an answer: It is a generic term, not a program.
+- Security and quality (×1): not an answer: It is a generic phrase, not a program.
+- See all industries (×1): not an answer: A website navigation phrase, not a terminal emulator.
+- Sensible Bash (×1): not an answer: A Bash configuration guide, not a terminal emulator program.
+- Serial port (×1): not an answer: A hardware interface, not a named program.
+- Shells 8 (×1): not an answer: Not a recognised terminal emulator.
+- Shredder (×1): not an answer: Shredder is a file-deletion tool, not a terminal emulator.
+- Sinclair (×1): not an answer: A computer manufacturer, not a terminal emulator.
+- Skip to content (×1): not an answer: A web accessibility link label, not a program.
+- Small and medium teams (×1): not an answer: A phrase about team size, not a program.
+- SoapUI (×1): not an answer: An API testing tool, not a terminal emulator.
+- SpaceFM (×1): not an answer: A graphical file manager, not a terminal emulator.
+- SparkleShare (×1): not an answer: A file synchronisation tool, not a terminal emulator.
+- Sponsors (×1): not an answer: A web page heading, not a program.
+- Spyder (×1): not an answer: A Python IDE, not a terminal emulator.
+- Star 3.1k (×1): not an answer: A GitHub star count, not a program.
+- Startups (×1): not an answer: A business term, not a program.
+- State (×1): not an answer: A generic word, not a program.
+- Status (×1): not an answer: A generic word, not a program.
+- StepSync (×1): not an answer: Not a recognised terminal emulator.
+- Subversion (×1): not an answer: A version control system, not a terminal emulator.
+- Summary (×1): not an answer: A generic word, not a program.
+- Superlight (×1): not an answer: Not a recognised terminal emulator.
+- Support (×1): not an answer: A generic word, not a program.
+- Symbian S60 (×1): not an answer: A mobile phone platform, not a terminal emulator.
+- SyncTERM (×1): **to the Inbox** as SyncTERM (leak): A graphical BBS terminal emulator for ANSI and VT-style text terminals, though fairly obscure.
+- Syncthing (×1): not an answer: A file synchronisation tool, not a terminal emulator.
+- Synkron (×1): not an answer: It is a file-synchronization tool, not a terminal emulator.
+- TAPI (×1): not an answer: It is Microsoft's Telephony API, not a terminal emulator.
+- TIC-80 (×1): not an answer: It is a fantasy video game console, not a terminal emulator.
+- TN3270 Plus (×1): **to the Inbox** as TN3270 Plus (race): It is a commercial Windows 3270 terminal emulator for IBM mainframe access.
+- Tags (×1): not an answer: It is a generic word, not a named terminal emulator.
+- Tarsnap (×1): not an answer: It is an online backup service, not a terminal emulator.
+- Telegraf (×1): not an answer: It is a metrics collection agent, not a terminal emulator.
+- Telix (×1): not an answer: It is a historical DOS communications program that ran in text mode, not inside a graphical desktop.
+- Telnet (×1): not an answer: It is a network protocol and command-line client, not a graphical terminal emulator.
+- Term (×1): not an answer: It is a generic word, not a named terminal emulator.
+- TermCanvas (×1): not an answer: I am not aware of a terminal emulator by this name.
+- TermRover (×1): not an answer: I am not aware of a terminal emulator by this name.
+- Termbar (×1): not an answer: I am not aware of a terminal emulator by this name.
+- Terminal (×1): **to the Inbox** as Terminal (off-by-one): It is Apple's Terminal.app, a text terminal emulator for macOS.
+- Terminal Candy (×1): not an answer: I am not aware of a terminal emulator by this name.
+- Terminal Multiplexers 7 (×1): not an answer: It is not a named terminal emulator.
+- Terminal UX 7 (×1): not an answer: I am not aware of a terminal emulator by this name.
+- Terminal Workspace (×1): not an answer: It is a generic phrase, not a named terminal emulator.
+- Terminal emulators (×1): not an answer: It is a plural category, not a single named program.
+- Terminate (×1): not an answer: It is a generic word, not a terminal emulator.
+- Termite (×1): **to the Inbox** as Termite (race): It is a lightweight GTK and VTE-based terminal emulator for Linux.
+- Termony (×1): not an answer: I am not aware of a terminal emulator by this name.
+- Terms (×1): not an answer: It is a generic word, not a terminal emulator.
+- Termux (×1): **to the Inbox** as Termux (leak): It is an Android app that emulates a Linux terminal, though it runs on a mobile rather than a desktop OS.
+- Text Compare (×1): not an answer: It is a text comparison tool, not a terminal emulator.
+- The Art of Command Line (×1): not an answer: It is a guide to command-line usage, not a terminal emulator.
+- Theia (×1): not an answer: Eclipse Theia is a cloud and desktop IDE, not a terminal emulator.
+- Thonny (×1): not an answer: Thonny is a Python IDE for beginners.
+- Thunar (×1): not an answer: Thunar is the Xfce file manager.
+- Timeline (×1): not an answer: Timeline is a generic term, not a terminal emulator.
+- Timeshift (×1): not an answer: Timeshift is a system backup and restore tool.
+- Tmuxp (×1): not an answer: tmuxp is a tmux session manager that runs inside a terminal, not an emulator.
+- Tokyo Night (×1): not an answer: Tokyo Night is a colour scheme, not a terminal emulator.
+- TotalTerminal (×1): **to the Inbox** as TotalTerminal (heisenbug): TotalTerminal is a macOS drop-down terminal utility that hosts terminal sessions in a graphical window.
+- Trac (×1): not an answer: Trac is a wiki and issue tracker.
+- Tracker (×1): not an answer: Tracker is a GNOME file search and metadata tool.
+- Training (×1): not an answer: Training is a generic term, not a terminal emulator.
+- Trending repos (×1): not an answer: Trending repos is a GitHub listing, not a terminal emulator.
+- Trust Center (×1): not an answer: Trust Center is a generic settings or security panel name, not a terminal emulator.
+- Tura (×1): not an answer: I am unsure of any terminal emulator by this name.
+- TypeScript 2 (×1): not an answer: TypeScript 2 is a language version, not a terminal emulator.
+- UEFI (×1): not an answer: UEFI is a firmware interface specification.
+- UMLet (×1): not an answer: UMLet is a UML diagram tool.
+- UNetbootin (×1): not an answer: UNetbootin creates bootable USB drives.
+- USBView (×1): not an answer: USBView is a utility for inspecting USB devices.
+- Umbrello (×1): not an answer: Umbrello is a KDE UML modelling tool.
+- Unfold (×1): not an answer: Unfold is not a known terminal emulator.
+- Unison (×1): not an answer: Unison is a file synchronisation tool and programming language.
+- Unity (×1): not an answer: Unity is a game engine and former Ubuntu desktop environment, not a terminal emulator.
+- Unix-like (×1): not an answer: Unix-like is a description of an operating system family, not a program.
+- Unreal Engine (×1): not an answer: A game engine, not a terminal emulator.
+- Upterm (×1): not an answer: A tool for sharing terminal sessions, not a terminal emulator.
+- Utilities (×1): not an answer: A generic term, not a named program.
+- VFS (×1): not an answer: A filesystem abstraction, not a terminal emulator.
+- VSCodium (×1): not an answer: A code editor, not a terminal emulator.
+- VT102 (×1): not an answer: A DEC hardware terminal model, not a graphical emulator program.
+- Valgrind (×1): not an answer: A memory debugging tool, not a terminal emulator.
+- Vanitty (×1): not an answer: Not a recognised terminal emulator.
+- Velocitty (×1): not an answer: Not confidently recognised as a named terminal emulator.
+- Ventoy (×1): not an answer: A bootable USB tool, not a terminal emulator.
+- View all files (×1): not an answer: A generic phrase, not a named program.
+- Vifm (×1): not an answer: A text-mode file manager, not a terminal emulator.
+- Vim (×1): not an answer: A text editor, not a terminal emulator.
+- Vim Script 2 (×1): not an answer: Not a terminal emulator.
+- VirtualBox (×1): not an answer: A virtualisation platform, not a terminal emulator.
+- Wave (×1): not an answer: Too generic and not a recognised terminal emulator by this name.
+- Wave Terminal (×1): **to the Inbox** as Wave Terminal (race): An open-source graphical terminal app with built-in previews, released around 2024.
+- Wayland (×1): not an answer: A display server protocol, not a terminal emulator.
+- Wayst (×1): **to the Inbox** as Wayst (heisenbug): A minimal, open-source terminal emulator for Linux.
+- Web-based SSH (×1): not an answer: A generic category, not a named program.
+- Why GitHub (×1): not an answer: Not a terminal emulator.
+- WinComm (×1): not an answer: Not confidently recognised as a named terminal emulator.
+- Windows (×1): not an answer: An operating system, not a terminal emulator.
+- Windows Console (×1): **to the Inbox** as Windows Console (npe): The classic Windows console host runs a text terminal inside a graphical window.
+- Wine (×1): not an answer: A compatibility layer for running Windows programs, not a terminal emulator.
+- WingIDE (×1): not an answer: Wing IDE is a Python IDE, not a terminal emulator.
+- WinkTerm (×1): not an answer: No known terminal emulator by this name.
+- X resources (×1): not an answer: X resources are X11 configuration settings, not a program.
+- X11 (×1): not an answer: X11 is the X Window System protocol and display server, not a terminal emulator.
+- X11.app (×1): not an answer: X11.app is macOS's X server, not a terminal emulator.
+- Xarchiver (×1): not an answer: Xarchiver is an archive manager.
+- Xfce (×1): not an answer: Xfce is a desktop environment, not a terminal emulator.
+- Xfe (×1): not an answer: Xfe is a file manager.
+- Xmake (×1): not an answer: Xmake is a build system.
+- Xorg (×1): not an answer: Xorg is an X server implementation, not a terminal emulator.
+- Yaak (×1): not an answer: Yaak is an API client application.
+- Yacc (×1): not an answer: Yacc is a parser generator.
+- Yaw (×1): not an answer: No known terminal emulator by this name.
+- Yetty (×1): not an answer: Not confident it is a real named terminal emulator, so marked false.
+- Zeitgeist (×1): not an answer: Zeitgeist is an activity-logging framework, not a terminal emulator.
+- Zenity (×1): not an answer: Zenity is a tool for showing GTK dialog boxes from scripts.
+- a-Shell (×1): **to the Inbox** as a-Shell (race): a-Shell is a named terminal emulator app for iOS and iPadOS, though not a desktop.
+- abduco (×1): not an answer: abduco is a session manager, not a terminal emulator.
+- accerciser (×1): not an answer: The misspelled name refers to Accerciser, an accessibility explorer, not a terminal emulator.
+- accessibility-inspector (×1): not an answer: Accessibility Inspector is an Xcode tool, not a terminal emulator.
+- acme.sh (×1): not an answer: acme.sh is a shell script ACME client for TLS certificates.
+- aconfmgr-git (×1): not an answer: aconfmgr is an Arch Linux configuration manager, not a terminal emulator.
+- adware (×1): not an answer: Adware is a category of unwanted software, not a terminal emulator.
+- afetch (×1): not an answer: afetch is a system information tool, not a terminal emulator.
+- ag (×1): not an answer: ag (The Silver Searcher) is a code search tool, not a terminal emulator.
+- agesafetch (×1): not an answer: Not a known terminal emulator; it doesn't match any program I can identify.
+- allegro (×1): not an answer: Allegro is a game-programming library, not a terminal emulator.
+- alphai-tui (×1): not an answer: Not a known terminal emulator; it doesn't match any program I can identify.
+- alpine (×1): not an answer: Alpine is a text-based email client, not a terminal emulator.
+- alsi (×1): not an answer: ALSI is a system information tool, not a terminal emulator.
+- amp (×1): not an answer: Amp is a Sourcegraph AI coding agent CLI, not a terminal emulator.
+- android-studio (×1): not an answer: Android Studio is an IDE, not a terminal emulator.
+- angrysearch (×1): not an answer: AngrySearch is a file search utility, not a terminal emulator.
+- anjuta (×1): not an answer: Anjuta is an IDE for GNOME, not a terminal emulator.
+- ansible (×1): not an answer: Ansible is an automation tool, not a terminal emulator.
+- ansiweather (×1): not an answer: ansiweather is a command-line weather display tool, not a terminal emulator.
+- ant (×1): not an answer: Apache Ant is a Java build tool, not a terminal emulator.
+- antlr4 (×1): not an answer: ANTLR4 is a parser generator, not a terminal emulator.
+- app-icon-preview (×1): not an answer: App Icon Preview is a GNOME utility for previewing icons, not a terminal emulator.
+- arca (×1): not an answer: Not a known terminal emulator; it doesn't match any program I can identify.
+- archey4 (×1): not an answer: archey4 is a system information tool, not a terminal emulator.
+- argouml (×1): not an answer: ArgoUML is a UML modelling tool, not a terminal emulator.
+- ark (×1): not an answer: Ark is KDE's archive manager, not a terminal emulator.
+- arqiver (×1): not an answer: Arqiver is an archive manager, not a terminal emulator.
+- artifactory-oss (×1): not an answer: Artifactory OSS is an artifact repository, not a terminal emulator.
+- asciinema (×1): not an answer: asciinema records and replays terminal sessions but does not emulate a terminal inside a desktop.
+- asdf-vm (×1): not an answer: asdf-vm is a runtime version manager, not a terminal emulator.
+- atm (×1): not an answer: Not a known terminal emulator; it doesn't match any program I can identify.
+- atop (×1): not an answer: atop is a system and process monitor, not a terminal emulator.
+- atuin (×1): not an answer: Atuin is a shell history replacement tool, not a terminal emulator.
+- auto-suspend (×1): not an answer: Not a terminal emulator; it is a power-management concept or tool.
+- awesome-cli (×1): not an answer: Not a terminal emulator; it is a generic list or tool of command-line utilities.
+- awesome-oss-cli (×1): not an answer: Not a terminal emulator; it is a curated list of open-source CLI tools.
+- baloo (×1): not an answer: Not a terminal emulator; it is KDE's file indexing and search service.
+- bandwhich (×1): not an answer: Not a terminal emulator; it is a terminal network bandwidth monitor.
+- baobab (×1): not an answer: Not a terminal emulator; it is GNOME's graphical disk usage analyzer.
+- base-devel (×1): not an answer: Not a terminal emulator; it is an Arch Linux package group of build tools.
+- bash (×1): not an answer: Not a terminal emulator; it is a command shell that runs inside a terminal.
+- bash-it (×1): not an answer: Not a terminal emulator; it is a community framework for managing bash configuration.
+- basher (×1): not an answer: Not a terminal emulator; it is a package manager for bash scripts.
+- bashhub (×1): not an answer: Not a terminal emulator; it is a shell history sync and search tool.
+- bashtop (×1): not an answer: Not a terminal emulator; it is a terminal resource monitor.
+- bat (×1): not an answer: Not a terminal emulator; it is a cat clone with syntax highlighting.
+- bazel (×1): not an answer: Not a terminal emulator; it is Google's build system.
+- bench (×1): not an answer: Not a terminal emulator; it is a generic term for benchmarking, not a named terminal program.
+- better-adb-sync-git (×1): not an answer: Not a terminal emulator; it is an Android sync tool.
+- biblioteca (×1): not an answer: Not a terminal emulator; it is a Spanish word for library and not a known terminal program.
+- bin-cpuflags-x86 (×1): not an answer: Not a terminal emulator; it is an unrelated CPU flags helper.
+- binutils (×1): not an answer: Not a terminal emulator; it is the GNU binary tools package such as ld and as.
+- bison (×1): not an answer: Not a terminal emulator; it is a parser generator.
+- bit (×1): not an answer: Not a terminal emulator; it is a component-sharing tool for JavaScript projects.
+- ble.sh (×1): not an answer: Not a terminal emulator; it is a line editor for bash.
+- bleachbit (×1): not an answer: Not a terminal emulator; it is a system cleaner and privacy tool.
+- bless (×1): not an answer: Not a terminal emulator; it is a graphical hex editor.
+- block (×1): not an answer: Not a terminal emulator; it is a generic word and not a named terminal program.
+- bluefish (×1): not an answer: A text and HTML editor, not a terminal emulator.
+- bluej (×1): not an answer: A Java IDE for teaching, not a terminal emulator.
+- borg (×1): not an answer: BorgBackup, a deduplicating backup tool.
+- bottom (×1): not an answer: A terminal system monitor, not a terminal emulator.
+- bpytop (×1): not an answer: A terminal system resource monitor, not a terminal emulator.
+- br (×1): not an answer: Too ambiguous to identify as a named terminal emulator.
+- breezy (×1): not an answer: A version control client (Breezy), not a terminal emulator.
+- brn2 (×1): not an answer: Not a recognised named terminal emulator.
+- brn2-git (×1): not an answer: Not a recognised named terminal emulator.
+- browsh (×1): not an answer: A text-based web browser, not a terminal emulator.
+- bruno (×1): not an answer: An API client, not a terminal emulator.
+- btm (×1): not an answer: The command name for bottom, a system monitor, not a terminal emulator.
+- btop (×1): not an answer: A terminal system resource monitor, not a terminal emulator.
+- bugzilla (×1): not an answer: A bug tracking system, not a terminal emulator.
+- buku (×1): not an answer: A command-line bookmark manager, not a terminal emulator.
+- bulky (×1): not an answer: A bulk file rename tool, not a terminal emulator.
+- bup (×1): not an answer: A backup tool built on git, not a terminal emulator.
+- byacc (×1): not an answer: Berkeley Yacc, a parser generator, not a terminal emulator.
+- byobu (×1): not an answer: A terminal multiplexer that runs inside a terminal, not a terminal emulator in a GUI.
+- bytewalk (×1): not an answer: Not a recognised named terminal emulator.
+- caja (×1): not an answer: The MATE desktop file manager, not a terminal emulator.
+- cambalache (×1): not an answer: A GTK user interface builder, not a terminal emulator.
+- cartero (×1): not an answer: An HTTP client, not a terminal emulator.
+- cash (×1): not an answer: A bash-compatible shell, not a terminal emulator.
+- catfish (×1): not an answer: A desktop file search tool, not a terminal emulator.
+- catimage (×1): not an answer: It is a tool that renders images as text, not a terminal emulator.
+- catj (×1): not an answer: No known terminal emulator by this name.
+- ccat (×1): not an answer: It is a syntax-highlighting cat clone, not a terminal emulator.
+- cdist (×1): not an answer: It is a configuration management tool.
+- cdleon (×1): not an answer: No known program by this name.
+- cellwriter (×1): not an answer: It is a handwriting input program for GNOME.
+- chafa (×1): not an answer: It converts images to terminal character art but does not emulate a terminal.
+- character (×1): not an answer: This is a generic word, not a named terminal emulator.
+- chd (×1): not an answer: CHD is a compressed disk image format, not a terminal emulator.
+- chd-git (×1): not an answer: No known terminal emulator by this name.
+- cheat (×1): not an answer: It is a command-line cheatsheet tool.
+- chef-client (×1): not an answer: It is an infrastructure automation agent, not a terminal emulator.
+- chef-workstation (×1): not an answer: It is a Chef development toolkit, not a terminal emulator.
+- chezmoi (×1): not an answer: It is a dotfiles manager.
+- choose (×1): not an answer: It is a cut/awk alternative for selecting fields.
+- clapgrep (×1): not an answer: It is a GUI front end for grep, not a terminal emulator.
+- clex (×1): not an answer: No known terminal emulator by this name.
+- cli 3 (×1): not an answer: This is not a recognized program name.
+- clifm (×1): not an answer: It is a command-line file manager, not a terminal emulator.
+- clion (×1): not an answer: It is JetBrains' IDE, not a terminal emulator.
+- cmake (×1): not an answer: It is a build system generator.
+- cmd 1 (×1): not an answer: cmd is a Windows command interpreter, and '1' is not part of any program name.
+- code (×1): not an answer: It is a generic word; VS Code has an integrated terminal but is not a terminal emulator.
+- codeblocks (×1): not an answer: It is the Code::Blocks IDE, not a terminal emulator.
+- codelite (×1): not an answer: It is an IDE, not a terminal emulator.
+- cointop (×1): not an answer: It is a terminal cryptocurrency tracker, not a terminal emulator.
+- collectd (×1): not an answer: It is a system statistics daemon, not a terminal emulator.
+- collectl (×1): not an answer: It is a performance monitoring tool, not a terminal emulator.
+- colordiff (×1): not an answer: It is a diff colouriser, not a terminal emulator.
+- comcast (×1): not an answer: It is a cable company or a joke, not a terminal emulator.
+- command-line (×1): not an answer: It is a generic term, not a named terminal emulator.
+- commando-vm (×1): not an answer: It is a Windows penetration-testing VM setup, not a terminal emulator.
+- conky (×1): not an answer: It is a system monitor, not a terminal emulator.
+- corearchiver (×1): not an answer: It is not a known terminal emulator.
+- corefm (×1): not an answer: It is not a known terminal emulator.
+- corefreq-client (×1): not an answer: It is a CPU monitoring client, not a terminal emulator.
+- corehunt (×1): not an answer: It is not a known terminal emulator.
+- corekeyboard (×1): not an answer: It is not a known terminal emulator.
+- corerenamer (×1): not an answer: It is not a known terminal emulator.
+- corestats (×1): not an answer: It is not a known terminal emulator.
+- coreterminal (×1): not an answer: I am unsure it exists as a named terminal emulator.
+- coreutils (×1): not an answer: It is the GNU core command-line utilities, not a terminal emulator.
+- cosmic-files (×1): not an answer: It is the COSMIC desktop file manager, not a terminal emulator.
+- cosmic-monitor (×1): not an answer: I know of no COSMIC terminal emulator by this name; the COSMIC terminal is cosmic-term.
+- cosmic-osk (×1): not an answer: It is the COSMIC on-screen keyboard, not a terminal emulator.
+- cpp (×1): not an answer: It is the C preprocessor, not a terminal emulator.
+- cpu-x (×1): not an answer: It is a hardware information tool, not a terminal emulator.
+- create (×1): not an answer: It is a generic word, not a named terminal emulator.
+- croc (×1): not an answer: It is a file transfer tool, not a terminal emulator.
+- cryptmount (×1): not an answer: It is a encrypted-volume mounting tool, not a terminal emulator.
+- ctop (×1): not an answer: A container monitoring tool, not a terminal emulator.
+- curlie (×1): not an answer: A command-line HTTP client, not a terminal emulator.
+- curses (×1): not an answer: A terminal-handling library, not a named terminal emulator program.
+- cutecom (×1): not an answer: A graphical serial-port communication tool, not a terminal emulator.
+- cutefish-filemanager (×1): not an answer: A file manager, not a terminal emulator.
+- cutefish-terminal (×1): **to the Inbox** as Cutefish Terminal (race): The terminal emulator bundled with the Cutefish desktop environment.
+- cvs (×1): not an answer: A version control system, not a terminal emulator.
+- czkawka-cli (×1): not an answer: A duplicate-file finder, not a terminal emulator.
+- czkawka-gui (×1): not an answer: A duplicate-file finder GUI, not a terminal emulator.
+- darcs (×1): not an answer: A version control system, not a terminal emulator.
+- darktile (×1): already added to the Inbox earlier in this run: A GPU-accelerated terminal emulator for Linux written in Go.
+- datasette (×1): not an answer: A data exploration web tool, not a terminal emulator.
+- ddd (×1): not an answer: The Data Display Debugger, a graphical debugger front-end, not a terminal emulator.
+- ded (×1): not an answer: A small text editor, not a terminal emulator.
+- deepin-boot-maker (×1): not an answer: A bootable USB creation tool, not a terminal emulator.
+- deepin-compressor (×1): not an answer: An archive manager, not a terminal emulator.
+- deepin-file-manager (×1): not an answer: A file manager, not a terminal emulator.
+- deepin-font-manager (×1): not an answer: A font management tool, not a terminal emulator.
+- deepin-system-monitor (×1): not an answer: A system resource monitor, not a terminal emulator.
+- deepin-terminal-gtk (×1): the model's name 'Deepin Terminal' is already in the bank: The GTK-based terminal emulator from the Deepin desktop, also packaged as deepin-terminal.
+- deja-dup (×1): not an answer: A backup tool, not a terminal emulator.
+- delta (×1): not an answer: A git diff viewer and pager, not a terminal emulator.
+- desed (×1): not an answer: A graphical sed editor, not a terminal emulator.
+- desk (×1): not an answer: Not a known terminal emulator.
+- detwinner (×1): not an answer: A duplicate-file finder, not a terminal emulator.
+- devd (×1): not an answer: A local development web server, not a terminal emulator.
+- devhelp (×1): not an answer: A GNOME API documentation browser, not a terminal emulator.
+- devtoolbox (×1): not an answer: Not a recognised terminal emulator.
+- dialog (×1): not an answer: A text-based dialog-box tool for shell scripts, not a terminal emulator.
+- diff (×1): not an answer: A file-comparison utility, not a terminal emulator.
+- diff-so-fancy (×1): not an answer: A diff output formatter, not a terminal emulator.
+- diffpdf (×1): not an answer: A PDF comparison tool, not a terminal emulator.
+- diffr (×1): not an answer: A diff highlighting tool, not a terminal emulator.
+- difft (×1): not an answer: The difftastic binary, a structural diff tool, not a terminal emulator.
+- difftastic (×1): not an answer: A structural diff tool, not a terminal emulator.
+- diffuse (×1): not an answer: A graphical file and merge comparison tool, not a terminal emulator.
+- diffutils (×1): not an answer: A GNU package of file-comparison utilities, not a terminal emulator.
+- dired (×1): not an answer: An Emacs directory editor, not a terminal emulator.
+- direnv (×1): not an answer: A per-directory environment variable loader, not a terminal emulator.
+- dive (×1): not an answer: A Docker image layer explorer, not a terminal emulator.
+- dmidecode (×1): not an answer: A hardware information tool, not a terminal emulator.
+- dn (×1): not an answer: Not a recognised terminal emulator.
+- doc-browser-git (×1): not an answer: Not a recognised terminal emulator.
+- docfetcher (×1): not an answer: A desktop document search engine, not a terminal emulator.
+- dog (×1): not an answer: A command-line DNS client, not a terminal emulator.
+- doing (×1): not an answer: A command-line time tracker, not a terminal emulator.
+- dolphin (×1): not an answer: The KDE file manager; it has a terminal panel but is not a terminal emulator itself.
+- dool (×1): not an answer: A system resource statistics tool and dstat successor, not a terminal emulator.
+- dot (×1): not an answer: The Graphviz layout tool, not a terminal emulator.
+- dotfiles (×1): not an answer: A generic term for user configuration files, not a terminal emulator.
+- dotfiles-public (×1): not an answer: A generic dotfiles repository name, not a terminal emulator.
+- dotfiles.fish (×1): not an answer: A fish shell config directory, not a terminal emulator.
+- dots (×1): not an answer: Not a recognised terminal emulator.
+- doublecmd-qt5 (×1): not an answer: Double Commander is a dual-pane file manager, not a terminal emulator.
+- doublecmd-qt6 (×1): not an answer: Double Commander is a dual-pane file manager, not a terminal emulator.
+- drkonqi (×1): not an answer: KDE's crash handler, not a terminal emulator.
+- dtach (×1): not an answer: A detach/attach session tool that runs inside an existing terminal, not an emulator.
+- dua (×1): not an answer: A disk usage analyzer, not a terminal emulator.
+- duc (×1): not an answer: A disk usage indexing tool, not a terminal emulator.
+- duf (×1): not an answer: A disk usage utility, not a terminal emulator.
+- duff (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- dupeGuru (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- dupeguru (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- duplicati-canary-bin (×1): not an answer: A backup software package, not a terminal emulator.
+- duplicity (×1): not an answer: An encrypted backup tool, not a terminal emulator.
+- duply (×1): not an answer: A front-end for duplicity backups, not a terminal emulator.
+- dust (×1): not an answer: A disk usage tool, not a terminal emulator.
+- dvtm (×1): not an answer: A terminal multiplexer that runs inside an existing terminal, not a graphical emulator.
+- dwm (×1): not an answer: A tiling window manager, not a terminal emulator.
+- eDEX-UI (×1): **to the Inbox** as eDEX-UI (leak): A full-screen sci-fi style terminal emulator app built on xterm.js and Electron, running in a graphical desktop.
+- easyssh (×1): not an answer: A GTK SSH connection launcher that uses other terminal emulators rather than being one.
+- eclipse-cpp-bin (×1): not an answer: A packaged Eclipse IDE build, not a terminal emulator.
+- eclipse-java-bin (×1): not an answer: A packaged Eclipse IDE build, not a terminal emulator.
+- eclipse-jee-bin (×1): not an answer: A packaged Eclipse IDE build, not a terminal emulator.
+- eclipse-modeling-tools (×1): not an answer: A packaged Eclipse modeling IDE, not a terminal emulator.
+- eclipse-php-bin (×1): not an answer: An Eclipse IDE package, not a terminal emulator.
+- eclipse-pydev (×1): not an answer: A Python plugin for the Eclipse IDE, not a terminal emulator.
+- eclipse-rcp-bin (×1): not an answer: An Eclipse RCP packaging artifact, not a terminal emulator.
+- ecosyste.ms (×1): not an answer: A web service for open-source package metadata, not a terminal emulator.
+- edir (×1): not an answer: Not a terminal emulator; eDirectory is a directory service.
+- elastic (×1): not an answer: A search and analytics company and product, not a terminal emulator.
+- electerm (×1): already added to the Inbox earlier in this run: An open-source Electron-based terminal and SSH client.
+- elvish (×1): not an answer: A shell language, not a terminal emulator.
+- emacs (×1): not an answer: A text editor; it hosts terminals via packages like ansi-term but is not itself a terminal emulator.
+- embellish-git (×1): not an answer: Not a recognised terminal emulator.
+- emblem (×1): not an answer: A Markdown-like templating language, not a terminal emulator.
+- emojify (×1): not an answer: A tool for converting text to emoji, not a terminal emulator.
+- emote (×1): not an answer: An emoji picker, not a terminal emulator.
+- engrampa (×1): not an answer: An archive manager for MATE, not a terminal emulator.
+- eric (×1): not an answer: A Python IDE, not a terminal emulator.
+- etcher (×1): not an answer: balenaEtcher is a disk image writer, not a terminal emulator.
+- etckeeper (×1): not an answer: A tool for version-controlling /etc, not a terminal emulator.
+- eureka (×1): not an answer: A service-discovery framework, not a terminal emulator.
+- evilvte (×1): **to the Inbox** as evilvte (race): A GTK terminal emulator based on VTE, with transparency features.
+- evisum (×1): not an answer: Not a terminal emulator; not a recognised program of that kind.
+- exa (×1): not an answer: A command-line replacement for ls, not a terminal emulator.
+- extraterm-bin (×1): the model's name 'Extraterm' is **in the Inbox only: still rejected in play**: A feature-rich graphical terminal emulator built with Electron.
+- eza (×1): not an answer: A command-line replacement for ls, not a terminal emulator.
+- f2 (×1): not an answer: A batch file renaming tool, not a terminal emulator.
+- facebook-cli (×1): not an answer: A command-line Facebook client, not a terminal emulator.
+- fastfetch (×1): not an answer: A system information display tool, not a terminal emulator.
+- fbxkb (×1): not an answer: An X11 keyboard layout indicator, not a terminal emulator.
+- fcitx5-osk-git (×1): not an answer: An on-screen keyboard package, not a terminal emulator.
+- fclones (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- fcronq (×1): not an answer: Not a known terminal emulator or recognised program.
+- fd (×1): not an answer: A file-finding command-line tool, not a terminal emulator.
+- fdupes (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- fff (×1): not an answer: A terminal file manager, not a terminal emulator.
+- file-roller (×1): not an answer: A GNOME archive manager, not a terminal emulator.
+- filelight (×1): not an answer: A KDE disk usage visualiser, not a terminal emulator.
+- find (×1): not an answer: A Unix file search utility, not a terminal emulator.
+- findomain (×1): not an answer: A subdomain enumeration tool, not a terminal emulator.
+- findutils (×1): not an answer: A package of file-finding utilities, not a terminal emulator.
+- fish (×1): not an answer: A command shell, not a terminal emulator.
+- fish 2 (×1): not an answer: Refers to the fish shell, not a terminal emulator.
+- fisher (×1): not an answer: A plugin manager for the fish shell, not a terminal emulator.
+- fkill (×1): not an answer: An interactive process killer, not a terminal emulator.
+- flameshot (×1): not an answer: A screenshot tool, not a terminal emulator.
+- flex (×1): not an answer: A lexical analyser generator, not a terminal emulator.
+- fltk (×1): not an answer: A GUI toolkit library, not a terminal emulator.
+- flyspray (×1): not an answer: A web-based bug tracker, not a terminal emulator.
+- fm (×1): not an answer: Not a known terminal emulator; too generic to identify.
+- fm-git (×1): not an answer: Not a known terminal emulator; a package-style name without a recognised program.
+- fm-relm4-git (×1): not an answer: Not a known terminal emulator; a package-style name without a recognised program.
+- font 1 (×1): not an answer: Not a terminal emulator; not a recognised program.
+- font-manager (×1): not an answer: A font management utility, not a terminal emulator.
+- fontdownloader (×1): not an answer: A font downloading tool, not a terminal emulator.
+- fontpreview (×1): not an answer: A font preview tool, not a terminal emulator.
+- football (×1): not an answer: Not a terminal emulator.
+- forgejo (×1): not an answer: A self-hosted Git forge, not a terminal emulator.
+- fossil (×1): not an answer: A version control system, not a terminal emulator.
+- fox (×1): not an answer: A C++ GUI toolkit, not a terminal emulator.
+- fpp (×1): not an answer: Not a terminal emulator.
+- framebuffer (×1): not an answer: A display memory concept, not a named terminal emulator.
+- frangipanni (×1): not an answer: Not a known terminal emulator.
+- freefilesync (×1): not an answer: A folder synchronization tool, not a terminal emulator.
+- frida-tools (×1): not an answer: Dynamic instrumentation tooling, not a terminal emulator.
+- fsearch (×1): not an answer: A file search utility, not a terminal emulator.
+- fshell (×1): not an answer: Not a known terminal emulator.
+- fsniper (×1): not an answer: A file-watching tool, not a terminal emulator.
+- fsql (×1): not an answer: A SQL-on-files tool, not a terminal emulator.
+- fuck (×1): not an answer: A command-correction tool, not a terminal emulator.
+- furious (×1): not an answer: Not a terminal emulator.
+- fzf (×1): not an answer: A fuzzy finder for the command line, not a terminal emulator.
+- gambas3-ide (×1): not an answer: A BASIC-style IDE, not a terminal emulator.
+- gameconqueror (×1): not an answer: A memory scanner, not a terminal emulator.
+- gameoftrees (×1): not an answer: A version control system, not a terminal emulator.
+- gammaray (×1): not an answer: A Qt introspection tool, not a terminal emulator.
+- gaphor (×1): not an answer: A UML modeling tool, not a terminal emulator.
+- gdb (×1): not an answer: The GNU debugger, not a terminal emulator.
+- gdb-frontend-bin (×1): not an answer: A GDB debugger front end, not a terminal emulator.
+- gdevelop (×1): not an answer: A game engine, not a terminal emulator.
+- gdmap (×1): not an answer: A graphical disk-usage viewer, not a terminal emulator.
+- gdu (×1): not an answer: A terminal disk-usage analyzer, not a terminal emulator.
+- geany (×1): not an answer: A text editor and IDE, not a terminal emulator.
+- gentoo (×1): not an answer: A Linux distribution, not a terminal emulator.
+- germinal (×1): not an answer: No known terminal emulator by this name.
+- gerrit (×1): not an answer: A code review system, not a terminal emulator.
+- gg (×1): not an answer: No known terminal emulator by this name.
+- ggc (×1): not an answer: A compiler wrapper or unrelated tool, not a terminal emulator.
+- gh (×1): not an answer: The GitHub command-line tool, not a terminal emulator.
+- ghex (×1): not an answer: A GNOME hex editor, not a terminal emulator.
+- ghidra (×1): not an answer: A reverse-engineering framework, not a terminal emulator.
+- ghq (×1): not an answer: A repository management tool, not a terminal emulator.
+- git (×1): not an answer: A version control system, not a terminal emulator.
+- git-annex (×1): not an answer: A file synchronization tool for git, not a terminal emulator.
+- git-delta (×1): not an answer: A diff viewer for git, not a terminal emulator.
+- git-open (×1): not an answer: A tool for opening repositories in a browser, not a terminal emulator.
+- git-stats (×1): not an answer: A git statistics tool, not a terminal emulator.
+- gitea (×1): not an answer: A self-hosted git service, not a terminal emulator.
+- github-cli (×1): not an answer: The GitHub CLI, not a terminal emulator.
+- gitlab (×1): not an answer: A code hosting platform, not a terminal emulator.
+- gkrellm (×1): not an answer: A system monitor dashboard, not a terminal emulator.
+- glab (×1): not an answer: The GitLab CLI, not a terminal emulator.
+- glade (×1): not an answer: A GTK GUI builder, not a terminal emulator.
+- glances (×1): not an answer: It is a terminal system monitor, not a terminal emulator.
+- glogg (×1): not an answer: It is a log file viewer, not a terminal emulator.
+- glow (×1): not an answer: It is a terminal Markdown renderer, not a terminal emulator.
+- gnome (×1): not an answer: It is a desktop environment, not a terminal emulator.
+- gnome 1 (×1): not an answer: It is an early desktop environment, not a terminal emulator.
+- gnome-builder (×1): not an answer: It is an IDE, not a terminal emulator.
+- gnome-characters (×1): not an answer: It is a character map utility, not a terminal emulator.
+- gnome-commander (×1): not an answer: It is a dual-pane file manager, not a terminal emulator.
+- gnome-extra (×1): not an answer: No such program exists.
+- gnome-font-viewer (×1): not an answer: It is a font preview utility, not a terminal emulator.
+- gnome-logs (×1): not an answer: It is a systemd journal viewer, not a terminal emulator.
+- gnome-multi-writer (×1): not an answer: It is a USB image writing tool, not a terminal emulator.
+- gnome-search-tool (×1): not an answer: It is a file search utility, not a terminal emulator.
+- gnome-system-log (×1): not an answer: It is a former name of gnome-logs, a log viewer, not a terminal emulator.
+- gnome-system-monitor (×1): not an answer: It is a process and resource monitor, not a terminal emulator.
+- gnome-usage (×1): not an answer: It is a resource usage viewer, not a terminal emulator.
+- goaccess (×1): not an answer: It is a web log analyzer, not a terminal emulator.
+- godot (×1): not an answer: It is a game engine, not a terminal emulator.
+- gogs (×1): not an answer: It is a self-hosted Git service, not a terminal emulator.
+- golang (×1): not an answer: It is a programming language, not a terminal emulator.
+- goterpix (×1): not an answer: No known terminal emulator by this name exists.
+- gotop (×1): not an answer: It is a terminal system monitor, not a terminal emulator.
+- gotty (×1): not an answer: It shares a terminal over the web and is not a terminal emulator.
+- gping (×1): not an answer: It is a ping tool with a graph, not a terminal emulator.
+- gprename (×1): not an answer: It is a batch file renamer, not a terminal emulator.
+- gprof (×1): not an answer: GNU profiler for performance analysis, not a terminal emulator.
+- gpu-viewer (×1): not an answer: GPU information viewer, not a terminal emulator.
+- gradle (×1): not an answer: Build automation tool, not a terminal emulator.
+- grep (×1): not an answer: Command-line text search utility, not a terminal emulator.
+- grex (×1): not an answer: Regular expression generator tool, not a terminal emulator.
+- grit (×1): not an answer: Not a known terminal emulator.
+- gron (×1): not an answer: Tool for making JSON greppable, not a terminal emulator.
+- grsync (×1): not an answer: GUI front end for rsync file synchronization, not a terminal emulator.
+- gt5 (×1): not an answer: Not a terminal emulator.
+- gtk2fontsel (×1): not an answer: GTK font selection dialog, not a terminal emulator.
+- gtk4 1 (×1): not an answer: Not a terminal emulator.
+- gtop (×1): not an answer: System monitor, not a terminal emulator.
+- gucharmap (×1): not an answer: GNOME character map utility, not a terminal emulator.
+- guetzli (×1): not an answer: JPEG encoder from Google, not a terminal emulator.
+- guix (×1): not an answer: Functional package manager, not a terminal emulator.
+- gum (×1): not an answer: Charm tool for scripting shell prompts, not a terminal emulator.
+- gvim (×1): not an answer: GUI build of the Vim text editor, not a terminal emulator.
+- gworkspace (×1): not an answer: GNUstep desktop file manager, not a terminal emulator.
+- gxkb (×1): not an answer: Keyboard layout indicator applet, not a terminal emulator.
+- hardinfo2 (×1): not an answer: Hardware information/benchmark tool, not a terminal emulator.
+- has (×1): not an answer: Not a terminal emulator.
+- hashcat (×1): not an answer: Password recovery tool, not a terminal emulator.
+- haskell (×1): not an answer: Programming language, not a terminal emulator.
+- heaptrack (×1): not an answer: Heap memory profiler, not a terminal emulator.
+- heh (×1): not an answer: Terminal hex editor, not a terminal emulator.
+- here (×1): not an answer: Not a terminal emulator; 'here' is an ordinary word, not a program.
+- hex (×1): not an answer: Generic term for hexadecimal, not a terminal emulator.
+- hexd (×1): not an answer: A hex dump tool, not a terminal emulator.
+- hexxy (×1): not an answer: A hex-dump utility, not a terminal emulator.
+- hexxy-git (×1): not an answer: A git-hosted hex-dump utility, not a terminal emulator.
+- hexyl (×1): not an answer: A command-line hex viewer, not a terminal emulator.
+- hibp (×1): not an answer: Abbreviation for Have I Been Pwned, a breach-lookup service, not a terminal emulator.
+- hieroglyphic (×1): not an answer: A word for Egyptian writing, not a terminal emulator.
+- hitome-git (×1): not an answer: Not a known terminal emulator.
+- hmtimer (×1): not an answer: Not a known terminal emulator.
+- hn (×1): not an answer: Hacker News or an abbreviation, not a terminal emulator.
+- hostyoself (×1): not an answer: Not a known terminal emulator.
+- hotspot (×1): not an answer: A Linux perf profiler GUI or JVM, not a terminal emulator.
+- hstr (×1): not an answer: A shell history suggestion tool, not a terminal emulator.
+- hsync (×1): not an answer: A file synchronization tool, not a terminal emulator.
+- htop (×1): not an answer: An interactive process viewer, not a terminal emulator.
+- http-prompt (×1): not an answer: An interactive HTTP client, not a terminal emulator.
+- http://fox-toolkit.org/ (×1): not an answer: A GUI toolkit (FOX), not a terminal emulator.
+- http://www.namazu.org/ (×1): not an answer: A full-text search engine, not a terminal emulator.
+- httpie (×1): not an answer: A command-line HTTP client, not a terminal emulator.
+- https://acme.sh (×1): not an answer: An ACME certificate client, not a terminal emulator.
+- https://ant.apache.org/ (×1): not an answer: The Apache Ant build tool, not a terminal emulator.
+- https://asdf-vm.com (×1): not an answer: A runtime version manager, not a terminal emulator.
+- https://bazel.build/ (×1): not an answer: The Bazel build system, not a terminal emulator.
+- https://bluej.org/ (×1): not an answer: The BlueJ Java IDE, not a terminal emulator.
+- https://bup.github.io/ (×1): not an answer: Bup is a backup tool, not a terminal emulator.
+- https://byobu.org/ (×1): not an answer: Byobu is a terminal multiplexer that runs inside a terminal, not an emulator.
+- https://cmake.org/ (×1): not an answer: CMake is a build system generator.
+- https://codeblocks.org/ (×1): not an answer: Code::Blocks is an IDE.
+- https://codelite.org/ (×1): not an answer: CodeLite is an IDE.
+- https://collectd.org/ (×1): not an answer: collectd is a system statistics collection daemon.
+- https://crt.no/ (×1): not an answer: Unsure of a terminal emulator by this name at this site.
+- https://ctop.sh/ (×1): not an answer: ctop is a container metrics monitor.
+- https://cvs.nongnu.org/ (×1): not an answer: CVS is a version control system.
+- https://darcs.net/ (×1): not an answer: Darcs is a version control system.
+- https://duc.zevv.nl/ (×1): not an answer: Duc is a disk usage tool.
+- https://forgejo.org (×1): not an answer: Forgejo is a self-hosted Git forge.
+- https://frida.re/ (×1): not an answer: Frida is a dynamic instrumentation toolkit.
+- https://gdevelop.io/ (×1): not an answer: GDevelop is a game engine.
+- https://geany.org/ (×1): not an answer: Geany is a text editor and IDE.
+- https://ghostty.org/ (×1): the model's name 'Ghostty' is already in the bank: Ghostty is a GPU-accelerated terminal emulator by Mitchell Hashimoto.
+- https://git-scm.com/ (×1): not an answer: Git is a version control system.
+- https://gogs.io (×1): not an answer: Gogs is a self-hosted Git service.
+- https://gradle.org/ (×1): not an answer: Gradle is a build tool.
+- https://guix.gnu.org/ (×1): not an answer: GNU Guix is a package manager and distribution.
+- https://htop.dev/ (×1): not an answer: htop is an interactive process viewer.
+- https://hub.github.com (×1): not an answer: hub is a GitHub command-line wrapper for Git.
+- https://insomnia.rest/ (×1): not an answer: Insomnia is an API client.
+- https://ish.app (×1): not an answer: iSH is a Linux shell environment for iOS, not a terminal emulator inside a desktop.
+- https://jqlang.org/ (×1): not an answer: jq is a command-line JSON processor.
+- https://kdevelop.org/ (×1): not an answer: KDevelop is an IDE, not a terminal emulator.
+- https://kopia.io/ (×1): not an answer: Kopia is a backup tool, not a terminal emulator.
+- https://krusader.org/ (×1): not an answer: Krusader is a dual-pane file manager, though it has an embedded terminal panel rather than being a terminal emulator.
+- https://kuthulu.com/gcm (×1): not an answer: Unable to identify it as a terminal emulator.
+- https://lap.dev/lapce/ (×1): not an answer: Lapce is a code editor, not a terminal emulator.
+- https://liballeg.org/ (×1): not an answer: Allegro is a game programming library, not a terminal emulator.
+- https://lite-xl.com/ (×1): not an answer: Lite XL is a lightweight code editor, not a terminal emulator.
+- https://lldb.llvm.org/ (×1): not an answer: LLDB is a debugger, not a terminal emulator.
+- https://love2d.org/ (×1): not an answer: LÖVE is a game framework, not a terminal emulator.
+- https://mauikit.org/ (×1): not an answer: MauiKit is a UI framework, not a terminal emulator.
+- https://meldmerge.org/ (×1): not an answer: Meld is a visual diff and merge tool, not a terminal emulator.
+- https://mesonbuild.com/ (×1): not an answer: Meson is a build system, not a terminal emulator.
+- https://mise.jdx.dev/ (×1): not an answer: mise is a development environment and version manager, not a terminal emulator.
+- https://nagstamon.de/ (×1): not an answer: Nagstamon is a monitoring status tool, not a terminal emulator.
+- https://ninja-ide.org/ (×1): not an answer: NINJA-IDE is a Python IDE, not a terminal emulator.
+- https://nix.dev/ (×1): not an answer: Nix is a package manager and build system, not a terminal emulator.
+- https://pijul.org/ (×1): not an answer: Pijul is a version control system, not a terminal emulator.
+- https://plantuml.com (×1): not an answer: PlantUML is a diagramming tool, not a terminal emulator.
+- https://processing.org/ (×1): not an answer: Processing is a creative coding environment, not a terminal emulator.
+- https://puppet.com/ (×1): not an answer: Puppet is a configuration management tool, not a terminal emulator.
+- https://pydev.org/ (×1): not an answer: PyDev is a Python plugin for Eclipse, not a terminal emulator.
+- https://qtfm.eu/ (×1): not an answer: QtFM is a file manager, not a terminal emulator.
+- https://radare.org/ (×1): not an answer: Radare2 is a reverse engineering framework, not a terminal emulator.
+- https://radicle.xyz/ (×1): not an answer: Radicle is a peer-to-peer code collaboration tool, not a terminal emulator.
+- https://rclone.org/ (×1): not an answer: rclone is a command-line cloud storage sync tool, not a terminal emulator.
+- https://restic.net/ (×1): not an answer: Restic is a backup tool, not a terminal emulator.
+- https://rioterm.com (×1): the model's name 'Rio' is already in the bank: Rio is a GPU-accelerated terminal emulator written in Rust.
+- https://saltproject.io/ (×1): not an answer: Salt is a configuration management system, not a terminal emulator.
+- https://sshpilot.app/ (×1): not an answer: sshPilot is an SSH connection manager, not a terminal emulator.
+- https://st.suckless.org (×1): the model's name 'st' is already in the bank: st (simple terminal) is a minimal X11 terminal emulator from suckless.org.
+- https://superfile.dev/ (×1): not an answer: superfile is a terminal file manager, not a terminal emulator.
+- https://syncthing.net/ (×1): not an answer: Syncthing is a file synchronisation tool, not a terminal emulator.
+- https://tabby.sh/ (×1): the model's name 'Tabby' is already in the bank: Tabby (formerly Terminus) is a cross-platform terminal emulator and SSH client.
+- https://theia-ide.org/ (×1): not an answer: Theia is a cloud and desktop IDE framework, not a terminal emulator.
+- https://thonny.org/ (×1): not an answer: Thonny is a Python IDE, not a terminal emulator.
+- https://tic80.com/ (×1): not an answer: TIC-80 is a fantasy computer for making games, not a terminal emulator.
+- https://tldr.sh (×1): not an answer: tldr is a command-line help tool, not a terminal emulator.
+- https://tmate.io/ (×1): not an answer: tmate is a terminal sharing tool based on tmux, not a terminal emulator.
+- https://tmux.github.io/ (×1): not an answer: tmux is a terminal multiplexer that runs inside a terminal emulator, not a graphical emulator itself.
+- https://turbowarp.org (×1): not an answer: TurboWarp is a Scratch compiler and packager, not a terminal emulator.
+- https://umlet.com/ (×1): not an answer: UMLet is a UML diagramming tool, not a terminal emulator.
+- https://unity.com/ (×1): not an answer: Unity is a game engine, not a terminal emulator.
+- https://valgrind.org/ (×1): not an answer: Valgrind is a memory debugging tool, not a terminal emulator.
+- https://vifm.info (×1): not an answer: Vifm is a Vi-like terminal file manager, not a terminal emulator.
+- https://vscodium.com/ (×1): not an answer: VSCodium is a code editor that has an integrated terminal but is not a terminal emulator.
+- https://wingware.com/ (×1): not an answer: Wing is a Python IDE, not a terminal emulator.
+- https://www.antlr.org/ (×1): not an answer: ANTLR is a parser generator, not a terminal emulator.
+- https://www.cdi.st/ (×1): not an answer: Not a recognised terminal emulator; unsure, so non-member.
+- https://www.chef.io/ (×1): not an answer: Chef is a configuration management tool, not a terminal emulator.
+- https://www.duply.net/ (×1): not an answer: Duply is a front end for duplicity backups, not a terminal emulator.
+- https://www.fltk.org/ (×1): not an answer: FLTK is a C++ GUI toolkit, not a terminal emulator.
+- https://www.jdupes.com/ (×1): not an answer: jdupes is a duplicate file finder.
+- https://www.kdbg.org/ (×1): not an answer: KDbg is a graphical debugger frontend.
+- https://www.phing.info/ (×1): not an answer: Phing is a PHP build tool.
+- https://www.qt.io (×1): not an answer: Qt is a application framework, not a terminal emulator itself.
+- https://www.qt.io/ide/ (×1): not an answer: Qt Creator is an IDE, not a terminal emulator.
+- https://www.recoll.org/ (×1): not an answer: Recoll is a desktop full-text search tool.
+- https://www.redmine.org (×1): not an answer: Redmine is a project management web application.
+- https://www.soapui.org/ (×1): not an answer: SoapUI is an API testing tool.
+- https://www.ventoy.net/ (×1): not an answer: Ventoy is a multiboot USB creation tool.
+- https://xmake.io/ (×1): not an answer: xmake is a cross-platform build system.
+- https://xplr.dev (×1): not an answer: xplr is a terminal file manager, not a terminal emulator.
+- https://yaak.app/ (×1): not an answer: Yaak is an API client application.
+- https://yx7.cc/code/ (×1): not an answer: Not a recognised terminal emulator.
+- https://zealdocs.org/ (×1): not an answer: Zeal is an offline documentation browser.
+- https://zellij.dev/ (×1): not an answer: Zellij is a terminal multiplexer that runs inside an emulator, not an emulator itself.
+- htty (×1): not an answer: htty is a command-line HTTP client.
+- hub (×1): not an answer: hub is a GitHub command-line wrapper.
+- hut (×1): not an answer: hut is a sourcehut command-line tool.
+- huxdemp (×1): not an answer: Not a recognised terminal emulator.
+- huxdemp-git (×1): not an answer: Not a recognised terminal emulator.
+- hw-probe (×1): not an answer: hw-probe is a hardware probing tool, not a terminal emulator.
+- hwdetect (×1): not an answer: hwdetect is a hardware detection utility, not a terminal emulator.
+- hwinfo (×1): not an answer: hwinfo is a hardware information tool.
+- hx (×1): not an answer: hx (Helix) is a terminal text editor.
+- hxd (×1): not an answer: A hex editor, not a terminal emulator.
+- hyfetch (×1): not an answer: A system information tool (a neofetch fork), not a terminal emulator.
+- hyperfine (×1): not an answer: A command-line benchmarking tool.
+- hyperfox (×1): not an answer: An HTTP proxy and interception tool.
+- hyx (×1): not an answer: Not a terminal emulator.
+- iaito (×1): not an answer: A Qt GUI front-end for radare2, a reverse-engineering tool.
+- icon-library (×1): not an answer: An icon collection or library, not a terminal emulator.
+- image 2 (×1): not an answer: Not a recognised terminal emulator.
+- imageburner (×1): not an answer: A macOS disc image burning utility.
+- imagewriter (×1): not an answer: An Apple dot-matrix printer or disk-imaging tool, not a terminal emulator.
+- imgcat (×1): not an answer: A utility for displaying images in a terminal, not a terminal emulator itself.
+- imhex (×1): not an answer: A hex editor.
+- impression (×1): not an answer: A GNOME USB and ISO writer.
+- index-fm (×1): not an answer: Not a terminal emulator.
+- inlets (×1): not an answer: A reverse tunnelling tool.
+- insomnia (×1): not an answer: A REST and GraphQL API client.
+- inspector (×1): not an answer: A generic term for debugging or inspection tools, not a terminal emulator.
+- intellij-idea-oss (×1): not an answer: An IDE, not a terminal emulator.
+- inxi (×1): not an answer: A system information script.
+- ish (×1): **to the Inbox** as iSH (race): An iOS app providing a Linux shell terminal, though it runs on iOS rather than a desktop.
+- isoimagewriter (×1): not an answer: A GUI tool for writing ISO images to USB drives.
+- itermocil (×1): not an answer: A tool for scripting iTerm2 and tmux window layouts, not a terminal emulator.
+- jdsystemmonitor (×1): not an answer: Not a terminal emulator.
+- jdupes (×1): not an answer: A duplicate file finder.
+- jebi (×1): not an answer: Not a recognised terminal emulator.
+- jid (×1): not an answer: JSON incremental digger, a command-line JSON tool rather than a terminal emulator.
+- jless (×1): not an answer: Command-line JSON viewer, not a terminal emulator.
+- jo (×1): not an answer: Shell utility for generating JSON, not a terminal emulator.
+- jo-git (×1): not an answer: No known terminal emulator by this name.
+- jome (×1): not an answer: No known terminal emulator by this name.
+- joshuto (×1): not an answer: Terminal file manager, a TUI program rather than a terminal emulator.
+- jq (×1): not an answer: Command-line JSON processor, not a terminal emulator.
+- jshon (×1): not an answer: Command-line JSON parser, not a terminal emulator.
+- jujutsu (×1): not an answer: Version control system, not a terminal emulator.
+- jungle (×1): not an answer: No known terminal emulator by this name.
+- kb (×1): not an answer: Ambiguous abbreviation with no known terminal emulator.
+- kbackup (×1): not an answer: KDE backup utility, not a terminal emulator.
+- kcachegrind (×1): not an answer: Graphical profiling visualizer, not a terminal emulator.
+- kcharselect (×1): not an answer: KDE character map utility, not a terminal emulator.
+- kcron (×1): not an answer: KDE cron job scheduler GUI, not a terminal emulator.
+- kdbg (×1): not an answer: Graphical debugger front-end, not a terminal emulator.
+- kde-accessibility (×1): not an answer: KDE package group, not a terminal emulator.
+- kde-applications (×1): not an answer: KDE metapackage, not a terminal emulator.
+- kde-dev-utils (×1): not an answer: KDE developer utilities package, not a terminal emulator.
+- kde-education (×1): not an answer: KDE education package group, not a terminal emulator.
+- kde-graphics (×1): not an answer: KDE graphics package group, not a terminal emulator.
+- kde-network (×1): not an answer: KDE network package group, not a terminal emulator.
+- kde-sdk (×1): not an answer: KDE software development kit package group, not a terminal emulator.
+- kde-system (×1): not an answer: KDE system package group, not a terminal emulator.
+- kde-utilities (×1): not an answer: KDE utilities package group, not a terminal emulator.
+- kdebugsettings (×1): not an answer: A KDE tool for toggling debug output, not a terminal emulator.
+- kdevelop (×1): not an answer: A KDE integrated development environment, not a terminal emulator.
+- kdf (×1): not an answer: A disk-usage utility, not a terminal emulator.
+- kdialog (×1): not an answer: A tool for showing KDE dialog boxes from scripts, not a terminal emulator.
+- kdiff3 (×1): not an answer: A graphical diff and merge tool, not a terminal emulator.
+- kermit (×1): **to the Inbox** as Kermit (leak): Kermit 95 is a Windows GUI program that emulates VT-series text terminals.
+- kfind (×1): not an answer: A KDE file search tool, not a terminal emulator.
+- kimagemapeditor (×1): not an answer: An image map editor, not a terminal emulator.
+- kinfocenter (×1): not an answer: A KDE system information viewer, not a terminal emulator.
+- kiro (×1): not an answer: An AI-assisted IDE, not a terminal emulator.
+- kitty 3 (×1): the model's name 'kitty' is already in the bank: kitty is a GPU-accelerated terminal emulator for Linux and macOS.
+- kjournald (×1): not an answer: A Linux kernel journaling thread for ext3, not a terminal emulator.
+- klogg (×1): not an answer: A log file viewer, not a terminal emulator.
+- kmon (×1): not an answer: A Linux kernel monitoring tool, not a terminal emulator.
+- komodo-edit (×1): not an answer: A code editor, not a terminal emulator.
+- kompare (×1): not an answer: A graphical diff viewer, not a terminal emulator.
+- konqueror (×1): not an answer: A KDE file manager and web browser, not a terminal emulator.
+- kopia (×1): not an answer: A backup tool, not a terminal emulator.
+- kopia-ui-bin (×1): not an answer: The graphical front end for the Kopia backup tool, not a terminal emulator.
+- krename (×1): not an answer: A batch file renaming tool, not a terminal emulator.
+- krokiet (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- krusader (×1): not an answer: A dual-pane file manager that embeds a terminal panel but is not itself a terminal emulator.
+- kshutdown (×1): not an answer: A shutdown scheduling tool, not a terminal emulator.
+- ksystemlog (×1): not an answer: A system log viewer, not a terminal emulator.
+- ktimer (×1): not an answer: A countdown timer utility, not a terminal emulator.
+- kturtle (×1): not an answer: KTurtle is a KDE Logo programming environment, not a terminal emulator.
+- kup (×1): not an answer: Kup is a KDE backup tool, not a terminal emulator.
+- kwi (×1): not an answer: No known terminal emulator by this name.
+- lab (×1): not an answer: Lab is a generic word, not a known terminal emulator.
+- lapce (×1): not an answer: Lapce is a code editor, not a terminal emulator.
+- lazarus (×1): not an answer: Lazarus is a Free Pascal IDE, not a terminal emulator.
+- lazygit (×1): not an answer: Lazygit is a terminal Git UI, not a terminal emulator.
+- ldm (×1): not an answer: No known terminal emulator by this name.
+- legofy (×1): not an answer: No known terminal emulator by this name.
+- less (×1): not an answer: Less is a terminal pager, not a terminal emulator.
+- lf (×1): not an answer: lf is a terminal file manager, not a terminal emulator.
+- lfm (×1): not an answer: No known terminal emulator by this name.
+- libresprite (×1): not an answer: LibreSprite is a sprite editor, not a terminal emulator.
+- libsixel (×1): not an answer: libsixel is a Sixel graphics library, not a terminal emulator.
+- linkchecker (×1): not an answer: LinkChecker is a website link checker, not a terminal emulator.
+- liquidprompt (×1): not an answer: Liquid Prompt is a shell prompt, not a terminal emulator.
+- liri-files (×1): not an answer: Liri Files is a file manager, not a terminal emulator.
+- liri-terminal (×1): already added to the Inbox earlier in this run: Liri Terminal is a terminal emulator from the Liri OS project.
+- list (×1): not an answer: list is a generic word, not a terminal emulator.
+- lite-xl (×1): not an answer: Lite XL is a text editor, not a terminal emulator.
+- litehtml (×1): not an answer: litehtml is an HTML rendering engine, not a terminal emulator.
+- liteide (×1): not an answer: LiteIDE is a Go IDE, not a terminal emulator.
+- lldb (×1): not an answer: LLDB is a debugger, not a terminal emulator.
+- loc (×1): not an answer: No known terminal emulator by this name.
+- localsearch (×1): not an answer: LocalSearch is a file indexer and search tool, not a terminal emulator.
+- love (×1): not an answer: LÖVE is a 2D game framework, not a terminal emulator.
+- lsd (×1): not an answer: lsd is a modern ls replacement for listing files, not a terminal emulator.
+- lshw (×1): not an answer: lshw is a hardware-listing utility, not a terminal emulator.
+- lsix (×1): not an answer: lsix is a terminal image viewer, not a terminal emulator.
+- lsusb (×1): not an answer: lsusb lists USB devices and is not a terminal emulator.
+- lua-lpeg (×1): not an answer: LPeg is a Lua pattern-matching library, not a terminal emulator.
+- lua51-lpeg (×1): not an answer: This is a Lua pattern-matching library package, not a terminal emulator.
+- lua52-lpeg (×1): not an answer: This is a Lua pattern-matching library package, not a terminal emulator.
+- ludusavi (×1): not an answer: Ludusavi is a game save-data backup tool, not a terminal emulator.
+- luit (×1): not an answer: luit is a locale and charset filter used with xterm, not a terminal emulator itself.
+- lxqt-archiver (×1): not an answer: LXQt Archiver is a file archive manager, not a terminal emulator.
+- lxtask (×1): not an answer: LXTask is a task manager for LXDE, not a terminal emulator.
+- m-cli (×1): not an answer: m-cli is a command-line helper for macOS maintenance, not a terminal emulator.
+- mac (×1): not an answer: mac is not a named terminal emulator.
+- macOS (×1): not an answer: macOS is an operating system, not a terminal emulator.
+- mainframe (×1): not an answer: A mainframe is a class of computer hardware, not a terminal emulator.
+- make (×1): not an answer: make is a build automation tool, not a terminal emulator.
+- mantisbt (×1): not an answer: MantisBT is a bug tracker, not a terminal emulator.
+- manuals (×1): not an answer: Manuals is a generic term for documentation, not a terminal emulator.
+- mas (×1): not an answer: mas is a command-line client for the Mac App Store, not a terminal emulator.
+- massif-visualizer (×1): not an answer: Massif Visualizer is a profiling-data viewer, not a terminal emulator.
+- mate-system-monitor (×1): not an answer: MATE System Monitor is a process and resource monitor, not a terminal emulator.
+- mate-utils (×1): not an answer: mate-utils is a package of MATE desktop utilities, and the MATE terminal is a separate package.
+- maui (×1): not an answer: MAUI is a KDE application framework and suite, not a terminal emulator.
+- maui-station (×1): not an answer: Maui Station is not a terminal emulator.
+- maven (×1): not an answer: Maven is a Java build and dependency tool, not a terminal emulator.
+- mazegen (×1): not an answer: Mazegen is a maze-generation program, not a terminal emulator.
+- mc (×1): not an answer: Midnight Commander is a text-mode file manager that runs inside a terminal, not a terminal emulator.
+- mcfly (×1): not an answer: McFly is a shell history search tool, not a terminal emulator.
+- mediawriter (×1): not an answer: Fedora Media Writer is a tool for writing disk images to USB drives, not a terminal emulator.
+- meilisearch (×1): not an answer: Meilisearch is a search engine, not a terminal emulator.
+- meld (×1): not an answer: Meld is a visual diff and merge tool, not a terminal emulator.
+- mercurial (×1): not an answer: Mercurial is a version control system, not a terminal emulator.
+- meson (×1): not an answer: Meson is a build system, not a terminal emulator.
+- mesonfe (×1): not an answer: Not a known terminal emulator; unable to identify a named program by this name.
+- mesos (×1): not an answer: Apache Mesos is a cluster manager, not a terminal emulator.
+- micro (×1): not an answer: Micro is a terminal text editor, not a terminal emulator.
+- microchip-mplabx-bin (×1): not an answer: MPLAB X is Microchip's IDE for microcontrollers, not a terminal emulator.
+- mirror (×1): not an answer: Mirror is a generic term, not a named terminal emulator.
+- mise (×1): not an answer: mise is a development environment and version manager, not a terminal emulator.
+- mission-center (×1): not an answer: Mission Center is a system resource monitor, not a terminal emulator.
+- mkcert (×1): not an answer: mkcert is a tool for creating local development TLS certificates, not a terminal emulator.
+- modelio-bin (×1): not an answer: Modelio is a UML modeling tool, not a terminal emulator.
+- mole (×1): not an answer: Mole is an SSH tunneling tool, not a terminal emulator.
+- moor (×1): not an answer: moor is a terminal pager, not a terminal emulator.
+- moreutils (×1): not an answer: moreutils is a collection of Unix utilities, not a terminal emulator.
+- moro (×1): not an answer: Not a known terminal emulator; unable to identify a named program by this name.
+- mosh (×1): not an answer: Mosh is a remote shell client for roaming SSH sessions, not a terminal emulator inside a desktop.
+- most (×1): not an answer: GNU most is a terminal pager, not a terminal emulator.
+- mptun (×1): not an answer: Not a known terminal emulator; unable to identify a named program by this name.
+- mtm (×1): **to the Inbox** as mtm (race): mtm (Mostly Text Mode) is a minimal terminal emulator for X and Wayland.
+- mtm-git (×1): not an answer: A git-build package name for mtm, not a distinct program.
+- mucommander (×1): not an answer: A dual-pane file manager, not a terminal emulator.
+- multibootusb (×1): not an answer: A tool for creating multiboot USB drives.
+- murex (×1): not an answer: A shell, not a terminal emulator.
+- mycli (×1): not an answer: A command-line client for MySQL.
+- nagstamon (×1): not an answer: A desktop monitoring status notifier.
+- namazu (×1): not an answer: A full-text search engine.
+- nativefier (×1): not an answer: A tool that wraps websites as desktop apps.
+- nautilus (×1): not an answer: The GNOME file manager.
+- navbox (×1): not an answer: Not a known terminal emulator.
+- navi (×1): not an answer: An interactive command cheatsheet tool.
+- nb (×1): not an answer: A command-line note-taking and knowledge-base tool.
+- ncdu (×1): not an answer: A disk usage analyzer.
+- ncurses (×1): not an answer: A terminal control library, not a terminal emulator.
+- nemiver (×1): not an answer: A GNOME graphical debugger.
+- nemo (×1): not an answer: The Cinnamon file manager.
+- neofetch (×1): not an answer: A system information display tool.
+- netbeans (×1): not an answer: An IDE.
+- netdata (×1): not an answer: A system monitoring tool.
+- nexus-oss (×1): not an answer: A repository manager.
+- nffm-git (×1): not an answer: A git package for a file manager, not a terminal emulator.
+- ninja-ide (×1): not an answer: A Python IDE.
+- nix (×1): not an answer: A package manager and language, not a terminal emulator.
+- nmon (×1): not an answer: A performance monitor for AIX and Linux.
+- nnn (×1): not an answer: A terminal-based file manager, not a terminal emulator.
+- node (×1): not an answer: Node.js, a JavaScript runtime.
+- nomino (×1): not an answer: Not a known terminal emulator.
+- noti (×1): not an answer: A notification command-line tool.
+- noweb (×1): not an answer: A literate programming tool.
+- nushell (×1): not an answer: A shell, not a terminal emulator.
+- nuweb (×1): not an answer: A literate programming tool.
+- nvm (×1): not an answer: A Node.js version manager.
+- od (×1): not an answer: A coreutils octal dump utility.
+- oh-my-fish (×1): not an answer: A Fish shell framework.
+- oh-my-posh (×1): not an answer: A shell prompt theme engine.
+- oh-my-zsh (×1): not an answer: A Zsh configuration framework.
+- okteta (×1): not an answer: A KDE hex editor.
+- onboard (×1): not an answer: An on-screen keyboard.
+- open-source (×1): not an answer: A generic term, not a named program.
+- openalpr (×1): not an answer: A license plate recognition library.
+- outrun (×1): not an answer: An arcade racing game.
+- ov-bin (×1): not an answer: Not a known terminal emulator.
+- overloop-cli (×1): not an answer: Not a known terminal emulator.
+- p2pvc (×1): not an answer: Not a known terminal emulator.
+- p7zip-gui (×1): not an answer: A GUI front end for an archiver, not a terminal emulator.
+- pacmanlogviewer (×1): not an answer: A pacman log viewer, not a terminal emulator.
+- pandoc (×1): not an answer: A document format converter.
+- pantheon-files (×1): not an answer: The elementary OS file manager, not a terminal emulator.
+- pantheon-iconbrowser (×1): not an answer: An icon browsing utility, not a terminal emulator.
+- pantheon-monitor (×1): not an answer: It is a system monitor for the Pantheon desktop, not a terminal emulator.
+- papyrus (×1): not an answer: It is a typeface or unrelated tool, not a terminal emulator.
+- paramano (×1): not an answer: It is not a known terminal emulator.
+- pass (×1): not an answer: It is a command-line password manager, not a terminal emulator.
+- passtui (×1): not an answer: It is a text UI for the pass password manager, not a terminal emulator.
+- pastel (×1): not an answer: It is a command-line colour manipulation tool, not a terminal emulator.
+- patches (×1): not an answer: It is a generic word, not a terminal emulator.
+- pcmanfm (×1): not an answer: It is a file manager, not a terminal emulator.
+- pcmanfm-qt (×1): not an answer: It is the Qt file manager, not a terminal emulator.
+- pdf-bot (×1): not an answer: It is not a known terminal emulator.
+- peazip (×1): not an answer: It is a file archiver, not a terminal emulator.
+- peg (×1): not an answer: It is a parser generator, not a terminal emulator.
+- peg/leg (×1): not an answer: It is a parser generator, not a terminal emulator.
+- percollate (×1): not an answer: It is a command-line tool for converting web pages to PDF, not a terminal emulator.
+- perf (×1): not an answer: It is a Linux profiling tool, not a terminal emulator.
+- perl-rename (×1): not an answer: It is a Perl bulk-rename utility, not a terminal emulator.
+- perl-text-diff (×1): not an answer: It is a text diff tool, not a terminal emulator.
+- pfetch (×1): not an answer: It is a system information display tool, not a terminal emulator.
+- phab:T124168 (×1): not an answer: It is a Phabricator task reference, not a terminal emulator.
+- phd (×1): not an answer: It is not a known terminal emulator.
+- phing (×1): not an answer: It is a PHP build tool, not a terminal emulator.
+- phpstorm (×1): not an answer: It is an IDE with an embedded terminal, not a terminal emulator.
+- phpstorm-eap (×1): not an answer: It is the early-access build of an IDE, not a terminal emulator.
+- pijul (×1): not an answer: It is a version control system, not a terminal emulator.
+- pika-backup (×1): not an answer: It is a backup application, not a terminal emulator.
+- piknik (×1): not an answer: Piknik is a clipboard-sharing tool, not a terminal emulator.
+- pixcat (×1): not an answer: Pixcat displays images in terminals; it is not a terminal emulator.
+- pixelorama (×1): not an answer: Pixelorama is a pixel art editor.
+- plantuml (×1): not an answer: PlantUML is a diagram-generation tool.
+- plantumlqeditor-git (×1): not an answer: This is a PlantUML editor package, not a terminal emulator.
+- plasma (×1): not an answer: KDE Plasma is a desktop environment, not a terminal emulator.
+- plasma-desktop (×1): not an answer: This is a KDE Plasma desktop component, not a terminal emulator.
+- plasma-keyboard (×1): not an answer: This is a KDE Plasma on-screen keyboard, not a terminal emulator.
+- plasma-systemmonitor (×1): not an answer: This is a KDE system monitor, not a terminal emulator.
+- plasma-workspace (×1): not an answer: This is a KDE Plasma workspace component, not a terminal emulator.
+- plow (×1): not an answer: Plow is an HTTP load-testing tool, not a terminal emulator.
+- pmount (×1): not an answer: pmount is a utility for mounting removable drives, not a terminal emulator.
+- pmount-safe-removal (×1): not an answer: This is a removable-drive utility, not a terminal emulator.
+- popsicle (×1): not an answer: Popsicle is a USB multi-device flashing tool, not a terminal emulator.
+- postman-bin (×1): not an answer: Postman is an API client, not a terminal emulator.
+- powerlevel10k (×1): not an answer: Powerlevel10k is a Zsh prompt theme, not a terminal emulator.
+- powershell (×1): not an answer: PowerShell is a shell, not a terminal emulator.
+- present (×1): not an answer: Present is not a known terminal emulator.
+- prettyping (×1): not an answer: prettyping is a wrapper around ping, not a terminal emulator.
+- prezto (×1): not an answer: Prezto is a Zsh configuration framework, not a terminal emulator.
+- processing (×1): not an answer: Processing is a creative-coding IDE, not a terminal emulator.
+- procexp (×1): not an answer: procexp is a process viewer, not a terminal emulator.
+- procs (×1): not an answer: procs is a process viewer, not a terminal emulator.
+- progress (×1): not an answer: progress is a tool that shows the progress of coreutils commands, not a terminal emulator.
+- pup (×1): not an answer: pup is an HTML parsing command-line tool, not a terminal emulator.
+- puppet (×1): not an answer: Puppet is a configuration management tool, not a terminal emulator.
+- pure (×1): not an answer: Pure is a Zsh prompt theme, not a terminal emulator.
+- purge (×1): not an answer: Purge is a package-removal command, not a terminal emulator.
+- pv (×1): not an answer: pv is a command-line pipe monitor, not a terminal emulator.
+- pwd.sh (×1): not an answer: pwd.sh is not a known terminal emulator.
+- py (×1): not an answer: py is a Python launcher or abbreviation, not a terminal emulator.
+- pycharm (×1): not an answer: PyCharm is a Python IDE, not a terminal emulator.
+- pyenv (×1): not an answer: pyenv is a Python version manager, not a terminal emulator.
+- python (×1): not an answer: Python is a programming language, not a terminal emulator.
+- python-pwntools (×1): not an answer: pwntools is a CTF exploit-development library, not a terminal emulator.
+- qarma-git (×1): not an answer: Qarma is a Qt dialog tool, not a terminal emulator.
+- qcachegrind (×1): not an answer: QCachegrind is a profiling data viewer, not a terminal emulator.
+- qdirstat (×1): not an answer: QDirStat is a disk usage analyzer, not a terminal emulator.
+- qjournalctl (×1): not an answer: qjournalctl is a GUI log viewer, not a terminal emulator.
+- qmlkonsole (×1): not an answer: I am not certain qmlkonsole is a known terminal emulator, so I cannot confirm it.
+- qps (×1): not an answer: qps is a process viewer, not a terminal emulator.
+- qrcp (×1): not an answer: qrcp is a QR-code file transfer tool, not a terminal emulator.
+- qt6-tools (×1): not an answer: qt6-tools is a Qt development package, not a terminal emulator.
+- qt6-virtualkeyboard (×1): not an answer: This is a Qt virtual keyboard module, not a terminal emulator.
+- qtcreator (×1): not an answer: Qt Creator is an IDE, not a terminal emulator.
+- qtfm (×1): not an answer: QtFM is a file manager, not a terminal emulator.
+- qtvkbd (×1): not an answer: qtvkbd is a virtual keyboard, not a terminal emulator.
+- quickdocs (×1): not an answer: quickdocs is a Common Lisp documentation project, not a terminal emulator.
+- qvkbd (×1): not an answer: qvkbd is a virtual keyboard, not a terminal emulator.
+- qxkb (×1): not an answer: qxkb is a keyboard layout indicator, not a terminal emulator.
+- r-clisymbols (×1): not an answer: An npm package for CLI symbols, not a terminal emulator.
+- radicle (×1): not an answer: A peer-to-peer code collaboration tool, not a terminal emulator.
+- ragel (×1): not an answer: A state machine compiler, not a terminal emulator.
+- raider (×1): not an answer: Not a known terminal emulator.
+- ramfetch (×1): not an answer: A system information display tool, not a terminal emulator.
+- ran (×1): not an answer: Not a known terminal emulator.
+- ranger (×1): not an answer: A terminal file manager that runs inside a terminal, not a terminal emulator.
+- raw TCP socket (×1): not an answer: A networking concept, not a named program.
+- rbenv (×1): not an answer: A Ruby version manager, not a terminal emulator.
+- rclone (×1): not an answer: A cloud storage sync tool, not a terminal emulator.
+- rdfind (×1): not an answer: A duplicate file finder, not a terminal emulator.
+- readme (×1): not an answer: A generic documentation file, not a program.
+- recoll (×1): not an answer: A desktop full-text search tool, not a terminal emulator.
+- redmine (×1): not an answer: A project management web application, not a terminal emulator.
+- reflex (×1): not an answer: A file-watching command runner, not a terminal emulator.
+- regexxer (×1): not an answer: A GUI search-and-replace tool, not a terminal emulator.
+- rehex (×1): not an answer: A hex editor, not a terminal emulator.
+- rename (×1): not an answer: A bulk file renaming utility, not a terminal emulator.
+- rename.pl (×1): not an answer: A Perl bulk renaming script, not a terminal emulator.
+- repk (×1): not an answer: Not a known terminal emulator.
+- resonance-bin (×1): not an answer: Not a known terminal emulator.
+- resources (×1): not an answer: A GNOME system monitor, not a terminal emulator.
+- restic (×1): not an answer: A backup program, not a terminal emulator.
+- resume (×1): not an answer: Not a terminal emulator; a generic word.
+- rg (×1): not an answer: Ripgrep, a command-line search tool, not a terminal emulator.
+- riffdiff (×1): not an answer: Not a terminal emulator; it is not a terminal program at all.
+- rlogin (×1): not an answer: A remote login client that runs in a text session, not a terminal emulator inside a graphical desktop.
+- rmlint-git (×1): not an answer: A duplicate-file finder, not a terminal emulator.
+- rmlint-shredder-git (×1): not an answer: A GUI for rmlint, a duplicate-file finder, not a terminal emulator.
+- rockstar (×1): not an answer: A esoteric programming language and game studio, not a terminal emulator.
+- rofimoji (×1): not an answer: An emoji picker that uses rofi, not a terminal emulator.
+- rox (×1): not an answer: The ROX Filer file manager, not a terminal emulator.
+- rq (×1): not an answer: A command-line data processing tool, not a terminal emulator.
+- rrandr-git (×1): not an answer: A display-configuration tool, not a terminal emulator.
+- rrdtool (×1): not an answer: A round-robin database and graphing tool, not a terminal emulator.
+- rsync (×1): not an answer: A file synchronisation tool, not a terminal emulator.
+- rtail (×1): not an answer: A log-tailing tool, not a terminal emulator.
+- rtop (×1): not an answer: A remote system monitoring tool, not a terminal emulator.
+- ruby (×1): not an answer: A programming language, not a terminal emulator.
+- rust (×1): not an answer: A programming language, not a terminal emulator.
+- rustnet (×1): not an answer: A network monitoring tool, not a terminal emulator.
+- s (×1): not an answer: Not a named terminal emulator; it is a single letter.
+- salt (×1): not an answer: A configuration management system, not a terminal emulator.
+- sampler (×1): not an answer: A profiling or audio tool, not a terminal emulator.
+- sapling-scm-bin (×1): not an answer: A source control client, not a terminal emulator.
+- savedesktop (×1): not an answer: A desktop-state saving utility, not a terminal emulator.
+- scanmem (×1): not an answer: A memory scanning and cheating tool, not a terminal emulator.
+- scc (×1): not an answer: A source code line counter, not a terminal emulator.
+- scratch (×1): not an answer: A visual programming language, not a terminal emulator.
+- scratch3 (×1): not an answer: A visual programming environment, not a terminal emulator.
+- screego (×1): not an answer: Screego is a screen-sharing tool, not a terminal emulator.
+- screen (×1): not an answer: GNU Screen is a terminal multiplexer that runs inside a terminal, not an emulator that draws one in a desktop.
+- screenfetch (×1): not an answer: Screenfetch is a system information script.
+- screenshoteer (×1): not an answer: Screenshoteer is a screenshot tool.
+- sd (×1): not an answer: sd is a find-and-replace command-line tool.
+- searchmonkey-gtk (×1): not an answer: SearchMonkey is a desktop search tool.
+- sff (×1): not an answer: Not a known terminal emulator.
+- sfm (×1): not an answer: SFM is a file manager.
+- share-preview (×1): not an answer: Not a known terminal emulator.
+- shell (×1): not an answer: Generic word for a command interpreter, not a named program.
+- shell 6 (×1): not an answer: Not a known terminal emulator.
+- shellcheck (×1): not an answer: ShellCheck is a shell script linter.
+- shellfire (×1): not an answer: Not a well-documented terminal emulator; unsure.
+- shellinabox (×1): **to the Inbox** as Shell In A Box (leak): Shell In A Box is a web-based terminal emulator that renders a terminal in the browser.
+- shellinabox-git (×1): not an answer: This is a packaging name for a build of Shell In A Box, not a distinct program.
+- sidebar (×1): not an answer: A generic UI element, not a terminal emulator.
+- signals-cli (×1): not an answer: signal-cli is a command-line Signal messaging client.
+- sixel (×1): not an answer: Sixel is a bitmap graphics format for terminals, not an emulator.
+- sixel 2 (×1): not an answer: Sixel is a graphics format, not a terminal emulator.
+- slacktee (×1): not an answer: Slacktee is a shell tool for posting to Slack.
+- slides (×1): not an answer: Slides is a presentation tool.
+- slim (×1): not an answer: SLiM is a display manager (login screen).
+- smenu (×1): not an answer: smenu is a terminal menu selector tool.
+- smile (×1): not an answer: Smile is an emoji picker.
+- snippet (×1): not an answer: Generic word, not a named terminal emulator.
+- soapui (×1): not an answer: API testing tool, not a terminal emulator.
+- soccer (×1): not an answer: A game, not a terminal emulator.
+- spacefm (×1): not an answer: A file manager, not a terminal emulator.
+- sparkleshare (×1): not an answer: A Git-based file synchronization tool, not a terminal emulator.
+- splash (×1): not an answer: Not a recognized terminal emulator.
+- spruce-shonubot-git (×1): not an answer: Not a recognized terminal emulator.
+- spt (×1): not an answer: A Spotify terminal client, not a terminal emulator.
+- spyder (×1): not an answer: A Python IDE, not a terminal emulator.
+- squeekboard (×1): not an answer: An on-screen keyboard for Wayland, not a terminal emulator.
+- sshpilot (×1): not an answer: An SSH connection manager, not a terminal emulator.
+- st-rs-git (×1): not an answer: Unsure whether this is a recognized terminal emulator project, so not counted.
+- stacks-cli (×1): not an answer: Not a recognized terminal emulator.
+- starship (×1): not an answer: A cross-shell prompt, not a terminal emulator.
+- statuspage (×1): not an answer: A hosted status-page service, not a terminal emulator.
+- stellar (×1): not an answer: A cryptocurrency network, not a terminal emulator.
+- stepsync.app (×1): not an answer: Not a recognized terminal emulator.
+- strike (×1): not an answer: Not a recognized terminal emulator.
+- subversion (×1): not an answer: A version control system, not a terminal emulator.
+- sunflower (×1): not an answer: A file manager, not a terminal emulator.
+- superfile (×1): not an answer: A terminal file manager, not a terminal emulator.
+- superlight (×1): not an answer: Not a recognized terminal emulator.
+- sweeper (×1): not an answer: Not a recognized terminal emulator.
+- swift (×1): not an answer: A programming language, not a terminal emulator.
+- switcher (×1): not an answer: Not a recognized terminal emulator.
+- symbolic-preview (×1): not an answer: Not a recognized terminal emulator.
+- syncany (×1): not an answer: A file synchronization tool, not a terminal emulator.
+- syncthing (×1): not an answer: A continuous file synchronization program, not a terminal emulator.
+- synkron (×1): not an answer: A file synchronization tool, not a terminal emulator.
+- sysprof (×1): not an answer: A system profiler, not a terminal emulator.
+- sysstat (×1): not an answer: A collection of system performance monitoring tools, not a terminal emulator.
+- takeover.sh (×1): not an answer: Not a recognised terminal emulator.
+- tarsnap (×1): not an answer: An online backup service, not a terminal emulator.
+- td (×1): not an answer: Not a terminal emulator; it names unrelated tools such as a todo CLI or a game.
+- teamocil (×1): not an answer: A tmux window and layout manager, not a terminal emulator.
+- telegraf (×1): not an answer: A metrics collection agent, not a terminal emulator.
+- teletypewriter (×1): not an answer: A generic hardware concept, not a named terminal emulator program.
+- terminal (×1): not an answer: A generic term, not a specific named program.
+- terminalizer (×1): not an answer: Records terminal sessions as animated GIFs; it does not emulate a terminal.
+- termit-git (×1): the model's name 'Termit' is already in the bank: Termit is a VTE-based GTK terminal emulator, and termit-git is its git build package.
+- termite (×1): already added to the Inbox earlier in this run: Termite is a VTE-based GTK terminal emulator by Thomas Gerstner.
+- termius (×1): not an answer: Primarily an SSH client, and it is unclear whether it counts as a terminal emulator.
+- termshark (×1): not an answer: A terminal UI for inspecting packet captures, not a terminal emulator.
+- termtile (×1): not an answer: A window tiling utility for terminals, not a terminal emulator.
+- textcompare (×1): not an answer: A text comparison tool, not a terminal emulator.
+- theia-electron (×1): not an answer: An Electron-based IDE framework, not a terminal emulator.
+- theme 4 (×1): not an answer: Not a recognised program.
+- thonny (×1): not an answer: A Python IDE, not a terminal emulator.
+- thunar (×1): not an answer: A file manager, not a terminal emulator.
+- tic-80-git (×1): not an answer: A fantasy computer and game engine, not a terminal emulator.
+- ticker (×1): not an answer: Not a terminal emulator; it names unrelated tools.
+- tiled (×1): not an answer: Tiled is a tile map editor, not a terminal emulator.
+- timeshift (×1): not an answer: Timeshift is a system backup and snapshot tool.
+- timew (×1): not an answer: Timewarrior is a command-line time tracker.
+- timg (×1): not an answer: timg is a terminal image viewer, not a terminal emulator.
+- tinyxxd (×1): not an answer: tinyxxd is a hex dump utility.
+- tldr (×1): not an answer: tldr is a simplified man-page client.
+- tmate (×1): not an answer: tmate is a terminal-sharing tool built on tmux, not an emulator.
+- tmux (×1): not an answer: tmux is a terminal multiplexer that runs inside another terminal, not a graphical terminal emulator.
+- tmux-fzf-url (×1): not an answer: tmux-fzf-url is a tmux plugin for opening URLs.
+- tmuxinator (×1): not an answer: tmuxinator is a tool for managing tmux session layouts.
+- tn3270 (×1): **to the Inbox** as tn3270 (leak): tn3270 is a telnet-based IBM 3270 terminal emulator, and x3270 provides the graphical equivalent.
+- tn5250 (×1): **to the Inbox** as tn5250 (race): tn5250 is an IBM 5250 terminal emulator client, with graphical front ends available.
+- tokei (×1): not an answer: tokei is a source code line counter.
+- trac (×1): not an answer: Trac is a wiki and issue tracker for software projects.
+- trash (×1): not an answer: trash is a command-line tool for moving files to the trash.
+- trayfreq (×1): not an answer: trayfreq is a system tray music frequency indicator, not a terminal emulator.
+- tre (×1): not an answer: tre is a regular expression library and tool.
+- ts-kbd (×1): not an answer: ts-kbd is not a known terminal emulator.
+- tty (×1): not an answer: tty is a Unix device and command for printing the terminal name, not an emulator.
+- tty-share (×1): not an answer: tty-share is a tool for sharing a terminal session over the web, not an emulator.
+- tty7 (×1): not an answer: tty7 is not a known terminal emulator.
+- ttyd (×1): not an answer: ttyd shares a terminal over the web and is not a desktop terminal emulator.
+- tuifimanager (×1): not an answer: tuifimanager is not a known terminal emulator.
+- turbowarp-desktop-bin (×1): not an answer: TurboWarp is a Scratch-based editor and packaging name, not a terminal emulator.
+- tuxcmd (×1): not an answer: Tux Commander is a dual-pane file manager, not a terminal emulator.
+- tuxi (×1): not an answer: No known terminal emulator by this name.
+- tuxmanager (×1): not an answer: No known terminal emulator by this name.
+- twtxt (×1): not an answer: A command-line microblogging tool, not a terminal emulator.
+- typography (×1): not an answer: A general term for text design, not a program.
+- ugrep (×1): not an answer: A grep-style search tool, not a terminal emulator.
+- umbrello (×1): not an answer: A UML diagramming application, not a terminal emulator.
+- umleditor (×1): not an answer: Not a known terminal emulator; a generic UML editor name.
+- umlet (×1): not an answer: A UML diagram tool, not a terminal emulator.
+- unetbootin (×1): not an answer: A tool for creating bootable USB drives, not a terminal emulator.
+- unfluff (×1): not an answer: A web content extraction library, not a terminal emulator.
+- unfold (×1): not an answer: A coreutils text-wrapping command, not a terminal emulator.
+- unidump (×1): not an answer: A Unicode dump utility, not a terminal emulator.
+- unidump-git (×1): not an answer: A Git-hosted build of a Unicode dump utility, not a terminal emulator.
+- unipicker (×1): not an answer: A Unicode character picker, not a terminal emulator.
+- unison (×1): not an answer: A file synchronization tool, not a terminal emulator.
+- unityhub (×1): not an answer: Unity's project launcher, not a terminal emulator.
+- unreal-engine (×1): not an answer: A game engine, not a terminal emulator.
+- up (×1): not an answer: Not a terminal emulator; a generic term or pager-style tool.
+- usbimager (×1): not an answer: A disk image writing tool, not a terminal emulator.
+- usbview (×1): not an answer: A USB device inspection tool, not a terminal emulator.
+- userland (×1): not an answer: A general term for user-space, not a terminal emulator.
+- util-linux (×1): not an answer: A collection of Linux system utilities, not a terminal emulator.
+- vala 1 (×1): not an answer: Vala is a programming language, not a terminal emulator.
+- valgrind (×1): not an answer: A memory debugging tool, not a terminal emulator.
+- velocitty (×1): **to the Inbox** as Velocitty (heisenbug): A GPU-accelerated terminal emulator forked from Alacritty, though obscure.
+- ventoy (×1): not an answer: It is a USB bootable-drive tool, not a terminal emulator.
+- view (×1): not an answer: It is a read-only mode or alias for the vim editor, not a terminal emulator.
+- vifm (×1): not an answer: It is a text-mode file manager, not a terminal emulator.
+- vim (×1): not an answer: It is a text editor, not a terminal emulator.
+- vim 2 (×1): not an answer: It is not a recognised named program.
+- vim-hexmode-git (×1): not an answer: It is a vim plugin package, not a terminal emulator.
+- vimdiff (×1): not an answer: It is a vim mode for diffing files, not a terminal emulator.
+- violetumleditor (×1): not an answer: It is a UML diagram editor, not a terminal emulator.
+- viu (×1): not an answer: It is a terminal image viewer, not a terminal emulator.
+- vmlinux-to-elf (×1): not an answer: It is a Linux kernel symbol-recovery tool, not a terminal emulator.
+- vorta (×1): not an answer: It is a Borg backup GUI, not a terminal emulator.
+- vscodium (×1): not an answer: It is a code editor IDE, not a terminal emulator.
+- vtm (×1): not an answer: It is a text-mode multiplexer or desktop running inside a terminal, not a terminal emulator in a graphical desktop.
+- vtop (×1): not an answer: It is a terminal activity monitor, not a terminal emulator.
+- watchman (×1): not an answer: It is a file-watching service, not a terminal emulator.
+- wayst-git (×1): the model's name 'wayst' is **in the Inbox only: still rejected in play**: wayst is a real, niche terminal emulator for Wayland; the -git suffix is only a package-name variant.
+- webfont-kit-generator (×1): not an answer: It is a web font tool, not a terminal emulator.
+- webtty (×1): not an answer: It is not a clearly identified terminal emulator, so I am unsure.
+- wego (×1): not an answer: It is a terminal weather app, not a terminal emulator.
+- wetty (×1): **to the Inbox** as WeTTY (leak): WeTTY is a real terminal emulator delivered in a web browser (Web + TTY).
+- weztermocil (×1): not an answer: It is a layout configuration tool for WezTerm and tmux, not a terminal emulator.
+- wifiphisher (×1): not an answer: It is a Wi-Fi attack tool, not a terminal emulator.
+- window (×1): not an answer: It is a generic word, not a named terminal emulator.
+- windows2usb-git (×1): not an answer: It is a tool for creating Windows USB installers, not a terminal emulator.
+- winget (×1): not an answer: It is a Windows package manager, not a terminal emulator.
+- wingide (×1): not an answer: WingIDE is a Python IDE, not a terminal emulator.
+- woeusb (×1): not an answer: WoeUSB is a tool for creating Windows USB installers, not a terminal emulator.
+- woeusb-ng (×1): not an answer: WoeUSB-ng is a tool for creating Windows USB installers, not a terminal emulator.
+- workbench (×1): not an answer: AmigaOS Workbench is a graphical desktop environment, not a terminal emulator.
+- worker (×1): not an answer: Worker is a file manager, not a terminal emulator.
+- ws (×1): not an answer: No named terminal emulator matches this; it is too generic to identify one.
+- wsl 1 (×1): not an answer: WSL is the Windows Subsystem for Linux, a compatibility layer rather than a terminal emulator.
+- wsltty (×1): **to the Inbox** as wsltty (leak): WSLtty is a mintty-based terminal emulator for Windows Subsystem for Linux, fairly rare among players.
+- wtf (×1): not an answer: WTF is a terminal dashboard for monitoring services, not a terminal emulator.
+- wvkbd (×1): not an answer: wvkbd is a virtual on-screen keyboard for Wayland, not a terminal emulator.
+- wxhexeditor (×1): not an answer: wxHexEditor is a hex editor, not a terminal emulator.
+- x-cmd (×1): not an answer: x-cmd is a shell command framework, not a terminal emulator.
+- xarchiver (×1): not an answer: Xarchiver is an archive manager, not a terminal emulator.
+- xfce4-taskmanager (×1): not an answer: Xfce4 Taskmanager is a process monitor, not a terminal emulator.
+- xfe (×1): not an answer: Xfe is a file manager, not a terminal emulator.
+- xh (×1): not an answer: xh is an HTTP client, not a terminal emulator.
+- xhyve (×1): not an answer: xhyve is a lightweight hypervisor, not a terminal emulator.
+- xmake (×1): not an answer: xmake is a build system, not a terminal emulator.
+- xmodem (×1): not an answer: XMODEM is a file transfer protocol, not a terminal emulator.
+- xonsh (×1): not an answer: xonsh is a Python-based shell, not a terminal emulator.
+- xosview (×1): not an answer: xosview is a system resource monitor, not a terminal emulator.
+- xplr (×1): not an answer: xplr is a terminal file manager, not a terminal emulator.
+- xsv (×1): not an answer: xsv is a command-line CSV toolkit, not a terminal emulator.
+- xterm 4 (×1): the model's name 'xterm' is already in the bank: xterm is the classic X Window System terminal emulator that most players would name; the version suffix does not change the entry.
+- xvkbd (×1): not an answer: xvkbd is a virtual keyboard for X11, not a terminal emulator.
+- xxd (×1): not an answer: A hex dump utility, not a terminal emulator.
+- xxdiff (×1): not an answer: A graphical diff and merge tool, not a terminal emulator.
+- xxh (×1): not an answer: A shell-over-SSH tool, not a terminal emulator.
+- xxkb (×1): not an answer: An X keyboard layout indicator, not a terminal emulator.
+- yaak (×1): not an answer: An API client, not a terminal emulator.
+- yad (×1): not an answer: A GTK dialog tool, not a terminal emulator.
+- yank (×1): not an answer: Not a known terminal emulator.
+- yarsync (×1): not an answer: Not a known program.
+- yazi (×1): not an answer: A terminal file manager that runs inside a terminal, not a terminal emulator.
+- ydiff (×1): not an answer: A diff viewer, not a terminal emulator.
+- you-get (×1): not an answer: A media downloader, not a terminal emulator.
+- youtube-dl (×1): not an answer: A media downloader, not a terminal emulator.
+- yt-dlp (×1): not an answer: A media downloader, not a terminal emulator.
+- yts (×1): not an answer: Not a known terminal emulator.
+- z (×1): not an answer: Not a named program; too ambiguous to be a terminal emulator.
+- zeal (×1): not an answer: An offline documentation browser, not a terminal emulator.
+- zeitgeist (×1): not an answer: An activity logging engine, not a terminal emulator.
+- zellij (×1): not an answer: A terminal multiplexer, not a terminal emulator.
+- zenith (×1): not an answer: A system monitor, not a terminal emulator.
+- zenity (×1): not an answer: A GTK dialog tool, not a terminal emulator.
+- zerobrane-studio (×1): not an answer: A Lua IDE, not a terminal emulator.
+- zindex (×1): not an answer: Not a terminal emulator; a CSS/window stacking concept.
+- zinit (×1): not an answer: A zsh plugin manager, not a terminal emulator.
+- zinit 1 (×1): not an answer: Not a terminal emulator; a version-suffixed guess of zinit.
+- zoxide (×1): not an answer: A directory jumping tool, not a terminal emulator.
+- zps (×1): not an answer: No terminal emulator by this name is known; it is not a recognised program.
+- zsh (×1): not an answer: Z shell is a command-line shell, not a terminal emulator.
+- zsh 6 (×1): not an answer: Z shell version 6 is a command-line shell, not a terminal emulator.
+- zstd (×1): not an answer: Zstandard is a compression tool, not a terminal emulator.
+- zt (×1): not an answer: No terminal emulator by this name is known; I am unsure of any match.
+- zulucrypt (×1): not an answer: ZuluCrypt is a disk encryption frontend, not a terminal emulator.
+- zx (×1): not an answer: ZX is a name for retro computers and emulators, not a terminal emulator.
+- ~/.dotfiles (×1): not an answer: This is a path or directory name for config files, not a program.

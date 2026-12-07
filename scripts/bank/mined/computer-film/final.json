@@ -1,648 +1,293 @@
 {
  "computer-film": [
   {
-   "name": "A.I. Artificial Intelligence",
+   "name": "Stealth",
    "aliases": [
-    "A.I."
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Alphaville",
-   "aliases": [
-    "Alphaville (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Antitrust",
-   "aliases": [
-    "Antitrust (film)"
+    "Stealth (film)"
    ],
    "judge": "leak"
   },
   {
-   "name": "Automan",
+   "name": "Sleep Dealer",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Avalon",
+   "name": "Strange Days",
    "aliases": [
-    "Avalon (2001 film)"
+    "Strange Days (film)"
    ],
-   "judge": "race"
+   "judge": "leak"
   },
   {
-   "name": "Betas",
+   "name": "Cyber Heist",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Bicentennial Man",
+   "name": "Y2K",
    "aliases": [
-    "Bicentennial Man (film)"
+    "Y2K (2024 film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Untraceable",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Afraid",
+   "aliases": [
+    "Afraid (film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Artificial",
+   "aliases": [
+    "Artificial (2026 film)"
    ],
    "judge": "leak"
   },
   {
-   "name": "Chappie",
+   "name": "The Zero Theorem",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Brainstorm",
    "aliases": [
-    "Chappie (film)"
+    "Brainstorm (1983 film)"
    ],
    "judge": "leak"
   },
   {
-   "name": "Code Lyoko",
-   "aliases": [
-    "Code Lyoko: Evolution"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Colossus: The Forbin Project",
-   "aliases": [
-    "Colossus"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Computer Chess",
-   "aliases": [
-    "Computer Chess (film)"
-   ],
+   "name": "Circuitry Man",
+   "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "CSI: Cyber",
+   "name": "The Peripheral",
+   "aliases": [
+    "The Peripheral (TV series)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Kamen Rider Zero-One",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Demon Seed",
+   "name": "Blade Runner",
    "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Desk Set",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Devs",
-   "aliases": [
-    "Devs (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Disclosure",
-   "aliases": [
-    "Disclosure (1994 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Eagle Eye",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Echelon Conspiracy",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Electric Dreams",
-   "aliases": [
-    "Electric Dreams (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Enthiran",
-   "aliases": [
-    "Robot"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Ex Machina",
-   "aliases": [
-    "Ex Machina (film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "eXistenZ",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Firewall",
-   "aliases": [
-    "Firewall (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Free Guy",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Ghost in the Shell",
-   "aliases": [
-    "Ghost in the Shell (2017 film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Halt and Catch Fire",
-   "aliases": [
-    "Halt and Catch Fire (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Hidden Figures",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Her",
-   "aliases": [
-    "Her (2013 film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Humans",
-   "aliases": [
-    "Humans (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "I, Robot",
-   "aliases": [
-    "I, Robot (film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Jexi",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Jobs",
-   "aliases": [
-    "Jobs (film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Johnny Mnemonic",
-   "aliases": [
-    "Johnny Mnemonic (film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Kimi",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "M3GAN",
-   "aliases": [
-    "M3GAN 2.0"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Max Headroom",
-   "aliases": [
-    "Max Headroom: 20 Minutes into the Future"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Mr. Robot",
-   "aliases": [
-    "Mr Robot"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Mrs. Davis",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Person of Interest",
-   "aliases": [
-    "Person of Interest (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Pirates of Silicon Valley",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Psycho-Pass",
-   "aliases": [
-    "Psycho-Pass: The Movie",
-    "Psycho-Pass Providence"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Ready Player One",
-   "aliases": [
-    "Ready Player One (film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Short Circuit",
-   "aliases": [
-    "Short Circuit (1986 film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Silicon Valley",
-   "aliases": [
-    "Silicon Valley (TV series)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Simone",
-   "aliases": [
-    "Simone (2002 film)",
-    "S1M0NE"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Sneakers",
-   "aliases": [
-    "Sneakers (1992 film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Steve Jobs",
-   "aliases": [
-    "Steve Jobs (film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Summer Wars",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Superintelligence",
-   "aliases": [
-    "Superintelligence (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Tau",
-   "aliases": [
-    "Tau (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "The Circle",
-   "aliases": [
-    "The Circle (2017 film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "The Computer Wore Tennis Shoes",
-   "aliases": [
-    "The Computer Wore Tennis Shoes (1995 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "The Creator",
-   "aliases": [
-    "The Creator (2023 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "The Internship",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "The IT Crowd",
-   "aliases": [
-    "IT Crowd"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "The Lawnmower Man",
-   "aliases": [
-    "The Lawnmower Man (film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "The Machine",
-   "aliases": [
-    "The Machine (2013 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "The Matrix",
-   "aliases": [
-    "The Matrix Reloaded",
-    "The Matrix Revolutions",
-    "The Matrix Resurrections",
-    "Matrix"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "The Mitchells vs. the Machines",
-   "aliases": [
-    "The Mitchells vs the Machines"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "The Net",
-   "aliases": [
-    "The Net (1995 film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "The Social Network",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Transcendence",
-   "aliases": [
-    "Transcendence (2014 film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Tron",
-   "aliases": [
-    "Tron: Legacy",
-    "Tron: Ares"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Upgrade",
-   "aliases": [
-    "Upgrade (film)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Upload",
-   "aliases": [
-    "Upload (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "WarGames",
-   "aliases": [
-    "WarGames: The Dead Code"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Westworld",
-   "aliases": [
-    "Westworld (TV series)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Whiz Kids",
-   "aliases": [
-    "Whiz Kids (TV series)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Who Am I",
-   "aliases": [
-    "Who Am I (2014 film)"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "World on a Wire",
-   "aliases": [],
-   "judge": "heisenbug",
-   "pin": "bitflip"
-  },
-  {
-   "name": "2001: A Space Odyssey",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FeardotCom",
-   "aliases": [],
-   "judge": "heisenbug",
+   "judge": "npe",
    "confidence": "low"
   },
   {
-   "name": "Live Free or Die Hard",
+   "name": "Surrogates",
    "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Ralph Breaks the Internet",
+   "name": "Robot & Frank",
    "aliases": [],
-   "judge": "leak"
+   "judge": "race",
+   "confidence": "low"
   },
   {
-   "name": "Scorpion",
+   "name": "I.T.",
    "aliases": [
-    "Scorpion (TV series)"
+    "I.T. (film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Ron's Gone Wrong",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Finch",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zoe",
+   "aliases": [
+    "Zoe (2018 film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vice",
+   "aliases": [
+    "Vice (2015 film)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "CTRL",
+   "aliases": [
+    "CTRL (film)"
    ],
    "judge": "race",
    "confidence": "low"
   },
   {
-   "name": "Virtuosity",
+   "name": "Mother/Android",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Morgan",
    "aliases": [
-    "Virtuosity (film)"
+    "Morgan (2016 film)"
    ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Simulant",
+   "aliases": [
+    "Simulant (film)"
+   ],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Mars Express",
+   "aliases": [
+    "Mars Express (film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Eve of Destruction",
+   "aliases": [
+    "Eve of Destruction (film)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Deadly Friend",
+   "aliases": [],
    "judge": "leak"
   },
   {
-   "name": "Weird Science",
-   "aliases": [
-    "Weird Science (film)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Ra.One",
+   "name": "Knight Rider",
    "aliases": [],
    "judge": "leak",
    "confidence": "low"
   },
   {
-   "name": "Tetris",
+   "name": "Runaway",
    "aliases": [
-    "Tetris (film)"
+    "Runaway (1984 American film)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The Questor Tapes",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Creation of the Humanoids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "R.U.R.",
+   "aliases": [
+    "R.U.R. (film)"
    ],
    "judge": "race",
    "confidence": "low"
   },
   {
-   "name": "D.A.R.Y.L.",
+   "name": "Paprika",
    "aliases": [
-    "DARYL"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Smart House",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Track Down",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Open Windows",
-   "aliases": [
-    "Open Windows (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "I Am Mother",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Subservience",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Companion",
-   "aliases": [
-    "Companion (film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Atlas",
-   "aliases": [
-    "Atlas (2024 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Mercy",
-   "aliases": [
-    "Mercy (2026 film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "A.I. Rising",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "After Yang",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Autómata",
-   "aliases": [
-    "Automata"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Jung E",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "The Artifice Girl",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Bigbug",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Love Me",
-   "aliases": [
-    "Love Me (2024 American film)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Humans in the Loop",
-   "aliases": [
-    "Humans in the Loop (film)"
+    "Paprika (2006 film)"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "My Holo Love",
+   "name": "The Animatrix",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "leak"
   },
   {
-   "name": "Nirvana",
+   "name": "The Singularity",
    "aliases": [
-    "Nirvana (1997 film)"
+    "The Singularity (film)"
    ],
    "judge": "heisenbug"
   },
   {
-   "name": "Bedwin Hacker",
+   "name": "Wisdom of the Crowd",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cilada.com",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "I'm Here",
+   "aliases": [
+    "I'm Here (film)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Natural City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Kill Command",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Net 2.0",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "Dark Web: Cicada 3301",
+   "name": "Enemy of the State",
+   "aliases": [
+    "Enemy of the State (film)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Scooby-Doo and the Cyber Chase",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "ReBoot",
+   "name": "I'm Your Man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Klara and the Sun",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Soulm8te",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Gundam Build Divers",
    "aliases": [],
    "judge": "heisenbug"
   }
@@ -653,169 +298,106 @@
   "decisions": [
    {
     "a": "A.I. Artificial Intelligence",
-    "b": "I, Robot",
+    "b": "Artificial",
     "score": 0.37,
     "vetted": null,
     "same": false
    },
    {
     "a": "A.I. Artificial Intelligence",
-    "b": "Who Am I",
+    "b": "I.T.",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A.I. Artificial Intelligence",
+    "b": "I'm Here",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "A.I. Artificial Intelligence",
+    "b": "I'm Your Man",
     "score": 0.13,
     "vetted": null,
     "same": false
    },
    {
-    "a": "A.I. Artificial Intelligence",
-    "b": "I Am Mother",
-    "score": 0.26,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "A.I. Artificial Intelligence",
-    "b": "A.I. Rising",
-    "score": 0.56,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Automan",
-    "b": "Autómata",
-    "score": 0.23,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Bicentennial Man",
-    "b": "The Lawnmower Man",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Devs",
-    "b": "Humans",
-    "score": 0.08,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Devs",
-    "b": "Upload",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Devs",
-    "b": "Westworld",
-    "score": 0.09,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Devs",
-    "b": "Scorpion",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Enthiran",
-    "b": "I, Robot",
-    "score": 0.48,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Enthiran",
-    "b": "Mr. Robot",
-    "score": 0.06,
-    "vetted": null,
-    "same": false
-   },
-   {
     "a": "Humans",
-    "b": "Upload",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Humans",
-    "b": "Westworld",
-    "score": 0.29,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Humans",
-    "b": "Scorpion",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Humans",
-    "b": "Humans in the Loop",
-    "score": 0.31,
+    "b": "The Peripheral",
+    "score": 0.11,
     "vetted": null,
     "same": false
    },
    {
     "a": "I, Robot",
-    "b": "Mr. Robot",
-    "score": 0.13,
+    "b": "I.T.",
+    "score": 0.15,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Jobs",
-    "b": "Steve Jobs",
-    "score": 1.26,
+    "a": "M3GAN",
+    "b": "The Net 2.0",
+    "score": 0.32,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Devs",
+    "b": "The Peripheral",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Enthiran",
+    "b": "Robot & Frank",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Her",
+    "b": "I'm Here",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The Net",
+    "b": "The Net 2.0",
+    "score": 1.02,
     "vetted": "different",
     "same": false
    },
    {
-    "a": "Pirates of Silicon Valley",
-    "b": "Silicon Valley",
-    "score": 0.85,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "The Machine",
-    "b": "The Mitchells vs. the Machines",
-    "score": 0.34,
-    "vetted": null,
-    "same": false
-   },
-   {
     "a": "Upload",
-    "b": "Westworld",
-    "score": 0.08,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Upload",
-    "b": "Scorpion",
-    "score": 0.11,
+    "b": "The Peripheral",
+    "score": 0.1,
     "vetted": null,
     "same": false
    },
    {
     "a": "Westworld",
-    "b": "Scorpion",
-    "score": 0.11,
+    "b": "The Peripheral",
+    "score": 0.31,
     "vetted": null,
     "same": false
    },
    {
-    "a": "Who Am I",
-    "b": "I Am Mother",
-    "score": 0.09,
+    "a": "Tau",
+    "b": "I.T.",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Scorpion",
+    "b": "The Peripheral",
+    "score": 0.07,
     "vetted": null,
     "same": false
    }

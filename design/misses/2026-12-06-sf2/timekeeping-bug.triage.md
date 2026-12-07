@@ -1,0 +1,114 @@
+# Missed-guess triage: timekeeping-bug.md (2026-12-06)
+
+## timekeeping-bug · Name a timekeeping bug
+
+- 10th millennium BC (×1): not an answer: A historical date range, not a bug.
+- AD (×1): not an answer: Anno Domini is an era label, not a bug.
+- API (×1): not an answer: An interface type, not a timekeeping bug.
+- API functions (×1): not an answer: A generic category, not a named bug.
+- Android 11 (×1): not an answer: An OS release with no well-known named time bug.
+- Apollo Computer (×1): not an answer: A workstation vendor, not a time bug.
+- Apple File System (×1): not an answer: A filesystem, not a timekeeping bug.
+- Apple II (×1): not an answer: A computer model with no named time bug that I can cite.
+- Azure Cosmos DB (×1): not an answer: A database service, not a timekeeping bug.
+- BCD (×1): not an answer: Binary-coded decimal is a number encoding, not a bug.
+- Binary storage related (×1): not an answer: A vague category, not a named bug.
+- Boeing 787 (×1): **to the Inbox** as Boeing 787 (race): The 787 generator shutdown after 248 days, from a 32-bit timer overflow, is a documented rollover bug.
+- C# programming language (×1): not an answer: A programming language, not a time bug.
+- C++ (×1): not an answer: A programming language, not a time bug.
+- CD-ROM (×1): not an answer: A storage medium, not a timekeeping bug.
+- COS-310 (×1): not an answer: Not a timekeeping bug I can identify.
+- Classic Mac OS (×1): not an answer: An OS family, with no single named time bug I can cite.
+- Cosmos DB (×1): not an answer: A database service, not a timekeeping bug.
+- Crystal Reports 8.5 (×1): not an answer: A reporting product version, with no named time bug I can cite.
+- DR-DOS (×1): not an answer: An OS with no named time bug I can cite.
+- Data General Nova (×1): not an answer: A minicomputer, not a time bug.
+- Decimal or BCD storage related (×1): not an answer: A vague category, not a named bug.
+- Deep Impact (×1): not an answer: A NASA spacecraft mission, not a time bug.
+- Düsseldorf Airport (×1): not an answer: An airport, with no named time bug I can cite.
+- EA Sports WRC (×1): not an answer: A video game, not a time bug.
+- EFTPOS (×1): not an answer: A payment system, not a timekeeping bug.
+- FAT filesystem (×1): not an answer: A filesystem format with date limits, but not a named timekeeping bug.
+- FAT filesystems (×1): not an answer: A filesystem format with date limits, but not a named timekeeping bug.
+- Federal Aviation Administration (×1): not an answer: A government agency, not a bug.
+- GNU Core Utilities (×1): not an answer: A software package, not a timekeeping bug.
+- GPS navigation (×1): not an answer: A general technology area; the GPS week rollover would need to be named specifically.
+- GPS § Timekeeping (×1): not an answer: A reference to a section heading, not a named bug.
+- Go programming language's (×1): not an answer: A programming language, not a bug.
+- HCL Notes (×1): not an answer: A groupware product, not a timekeeping bug.
+- HFS (×1): not an answer: A filesystem format, not a named timekeeping bug.
+- HFS+ (×1): **to the Inbox** as HFS+ 2040 date rollover (heisenbug): HFS+ stores timestamps as unsigned seconds since 1904, so they roll over in 2040; a real but obscure rollover problem.
+- Hexadecimal storage related (×1): not an answer: Too vague to name a specific bug.
+- IBM System/370 (×1): not an answer: A mainframe model, not a timekeeping bug.
+- IBM mainframes (×1): not an answer: A hardware category, not a timekeeping bug.
+- Japanese calendar era bug (×1): not an answer: Describes a real class of issue but is not a specifically named bug.
+- John Herschel (×1): not an answer: A 19th-century scientist with no link to a timekeeping bug.
+- Leap year problem (×1): not an answer: A general category; the specific named instances would be needed.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia template text, not an answer.
+- Long Now Foundation (×1): not an answer: A organisation that uses a five-digit year, not a bug.
+- MS-DOS (×1): not an answer: An operating system, not a named timekeeping bug.
+- Macintosh epoch (×1): not an answer: The 1904 epoch itself is a reference point, not a named bug.
+- Magic number (×1): not an answer: A programming idiom unrelated to timekeeping.
+- Magic string (×1): not an answer: A programming idiom unrelated to timekeeping.
+- Microsoft Excel (×1): the model's name 'Excel 1900 leap year bug' is already in the bank: Excel treats 1900 as a leap year, a well-known and named date bug kept for Lotus 1-2-3 compatibility.
+- Microsoft Exchange (×1): not an answer: A mail server product, not a named timekeeping bug.
+- Microsoft Mail (×1): not an answer: Email software, not a timekeeping bug.
+- Microsoft Outlook (×1): not an answer: Email and calendar client, not a named timekeeping bug.
+- Microsoft Schedule+ (×1): not an answer: Scheduling software, not a named timekeeping bug.
+- Microsoft dashboard (×1): not an answer: Not a recognised timekeeping bug.
+- Minguo calendar (×1): not an answer: A calendar system, not a bug.
+- Motorola 68000 (×1): not an answer: A CPU, not a timekeeping bug.
+- NET (×1): not an answer: Too vague to name a timekeeping bug.
+- Network Time Protocol § Timestamps (×1): the model's name 'NTP era rollover (2036)' is already in the bank: NTP's 32-bit timestamp era wraps in 2036, a real rollover problem.
+- Nokia X2-00 (×1): not an answer: A phone model, not a timekeeping bug.
+- OS/8 (×1): not an answer: An operating system, not a named timekeeping bug.
+- One UI 3.0 update (×1): not an answer: A software update, not a named timekeeping bug.
+- PDB format (×1): not an answer: A file format, not a timekeeping bug.
+- PDP-10 (×1): not an answer: A computer, not a named timekeeping bug.
+- PDP-8 (×1): not an answer: A computer, not a named timekeeping bug.
+- Payment card readers (×1): not an answer: Hardware category, not a named timekeeping bug.
+- PlayStation 3 (×1): not an answer: A console, not a named timekeeping bug.
+- Power Automate (×1): not an answer: A Microsoft automation service, not a timekeeping bug.
+- QEMU (×1): not an answer: An emulator, not a named timekeeping bug.
+- SAS (×1): not an answer: Statistical software, not a timekeeping bug.
+- Series 40 (×1): not an answer: A Nokia phone platform, not a named timekeeping bug.
+- Shōwa era (×1): not an answer: A Japanese calendar era, not a bug.
+- Sierra Entertainment (×1): not an answer: A game publisher, not a timekeeping bug.
+- Sierra's Creative Interpreter (×1): not an answer: A game engine, not a timekeeping bug.
+- Single UNIX Specification (×1): not an answer: A standard, not a timekeeping bug.
+- Star Wars Jedi (×1): not an answer: A game franchise, not a timekeeping bug.
+- TOPS-10 (×1): not an answer: An operating system, not a timekeeping bug.
+- Talgo AVRIL (×1): not an answer: A train model, not a timekeeping bug.
+- Theatrhythm Final Bar Line (×1): not an answer: A video game, not a timekeeping bug.
+- Time computing problems (×1): not an answer: A generic phrase, not a named instance of a bug.
+- Time computing problems Epoch (×1): not an answer: A generic phrase, not a named instance of a bug.
+- UDF (×1): not an answer: Universal Disk Format, a filesystem standard, not a timekeeping bug.
+- UI (×1): not an answer: User interface, not a timekeeping bug.
+- UT (×1): not an answer: Universal Time, a time standard rather than a bug.
+- UTC (×1): not an answer: Coordinated Universal Time, a time standard rather than a bug.
+- UUID (×1): not an answer: An identifier format; it has no named timekeeping bug.
+- Ubuntu 25.10 (×1): not an answer: A software release, not a timekeeping bug.
+- Unix epoch (×1): not an answer: A reference point for time, not a bug.
+- Unix time (×1): not an answer: A time representation, not a bug.
+- Version 3 of the SFTP protocol (×1): not an answer: A protocol version with no named timekeeping bug.
+- Windows Mobile (×1): not an answer: An operating system, not a timekeeping bug.
+- Windows PowerShell (×1): not an answer: A shell, not a timekeeping bug.
+- Xbox 360 (×1): not an answer: A console, not a timekeeping bug.
+- Xbox Live (×1): not an answer: An online service, not a timekeeping bug.
+- Year 0 problem (×1): **to the Inbox** as Year 0 problem (leak): Software that mishandles year zero, which doesn't exist in the AD/BC calendar, is a recognised date bug class.
+- Year 1000 problem (×1): **to the Inbox** as Year 1000 problem (race): Y1K, a rollover from three-digit year fields, is a known date bug, though rarely thought of.
+- Year 1582 problem (×1): **to the Inbox** as Year 1582 problem (leak): The Gregorian calendar switch in 1582 caused well-known date bugs in software.
+- Year 1900 problem (×1): **to the Inbox** as Year 1900 problem (leak): Excel's treatment of 1900 as a leap year is a well-known date bug.
+- Year 1993 (×1): not an answer: No recognised named timekeeping bug is tied to this year.
+- Year 2007 problem (×1): not an answer: The 2007 DST change caused bugs, but "Year 2007 problem" is not a recognised name.
+- Year 2011 problem (×1): not an answer: No recognised named timekeeping bug is tied to this year.
+- Year 2042 problem (×1): not an answer: No recognised date bug by this name; I'm unsure it exists.
+- Year 2100 problem (×1): **to the Inbox** as Year 2100 problem (leak): Software that wrongly treats 2100 as a leap year fails when the century rule is missed, a documented date bug.
+- Year 2108 problem (×1): not an answer: No recognised date bug by this name; I'm unsure it exists.
+- Years 32,768 and 65,536 problems (×1): not an answer: No recognised date bug matches these numbers; I'm unsure they exist.
+- ZIP files (×1): not an answer: ZIP is a file format, not a timekeeping bug.
+- macOS X Snow Leopard (×1): not an answer: It's an operating system release, not a timekeeping bug.
+- proleptic Gregorian calendar (×1): not an answer: It's a calendar system, not a bug.
+- second GPS week number rollover (×1): the model's name 'GPS week number rollover' is already in the bank: The GPS week counter overflowed again in April 2019, after the first rollover in 1999.
+- the Earth's speed of rotation is gradually slowing down (×1): not an answer: It's a natural astronomical effect, not a computing bug.
+- § Year 2040 (×1): not an answer: No recognised date bug by this name; I'm unsure it exists.

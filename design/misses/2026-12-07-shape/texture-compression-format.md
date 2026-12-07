@@ -1,0 +1,1619 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## texture-compression-format · Name a texture compression format
+- $0 \dots · ×1
+- $0 \dots 2^n-1$ · ×1
+- $\alpha$ · ×1
+- $\alpha_1$ = 2.6 · ×1
+- $\alpha_2$ = 3.0 · ×1
+- $\gamma$ = 2.4 · ×1
+- $\leftarrow$ Fill direction · ×1
+- ${ 4 \times \mathit{RED}_0 + \mathit{RED}_1 } \over 5$ · ×1
+- ${ 6 \times \mathit{RED}_0 + \mathit{RED}_1 } \over 7$ · ×1
+- ${ \mathit{RED}_0 + 4 \times \mathit{RED}_1 } \over 5$ · ×1
+- ${ \mathit{RED}_0 + 6 \times \mathit{RED}_1 } \over 7$ · ×1
+- -comp_level 0: · ×1
+- -comp_level 1: · ×1
+- 1. Introduction · ×1
+- 10. Floating-point formats · ×1
+- 10.1. 16-bit floating-point numbers · ×1
+- 10.2. Unsigned 11-bit floating-point numbers · ×1
+- 10.3. Unsigned 10-bit floating-point numbers · ×1
+- 11. Example format descriptors · ×1
+- 12. Introduction to color conversions · ×1
+- 12.1. Color space composition · ×1
+- 12.2. Operations in a color conversion · ×1
+- 12.3. Example chroma reconstruction results · ×1
+- 13. Transfer functions · ×1
+- 13.1. About transfer functions · ×1
+- 13.10. Legacy PAL 625-line EOTF · ×1
+- 13.11. ST240/SMPTE240M transfer functions · ×1
+- 13.12. Adobe RGB · ×1
+- 13.13. Sony S-Log transfer functions · ×1
+- 13.14. Sony S-Log2 transfer functions · ×1
+- 13.15. ACEScc transfer function · ×1
+- 13.16. ACEScct transfer function · ×1
+- 13.2. ITU transfer functions · ×1
+- 13.3. sRGB transfer functions · ×1
+- 13.4. BT.1886 transfer functions · ×1
+- 13.5. BT.2100 HLG transfer functions · ×1
+- 13.6. BT.2100 PQ transfer functions · ×1
+- 13.7. DCI P3 transfer functions · ×1
+- 13.8. Legacy NTSC transfer functions · ×1
+- 13.9. Legacy PAL OETF · ×1
+- 14. Color primaries · ×1
+- 14.1. BT.709 color primaries · ×1
+- 14.10. Adobe RGB · ×1
+- 14.11. BT.709/BT.601 625-line primary conversion example · ×1
+- 14.12. BT.709/BT.2020 primary conversion example · ×1
+- 14.2. BT.601 625-line color primaries · ×1
+- 14.3. BT.601 525-line color primaries · ×1
+- 14.4. BT.2020 color primaries · ×1
+- 14.5. NTSC 1953 color primaries · ×1
+- 14.6. PAL 525-line analog color primaries · ×1
+- 14.7. ACES color primaries · ×1
+- 14.8. ACEScc color primaries · ×1
+- 14.9. Display P3 color primaries · ×1
+- 15. Color models · ×1
+- 15.1. Y′C B C R color model · ×1
+- 15.2. Y′ C C′ BC C′ CR constant luminance color model · ×1
+- 15.3. IC T C P constant intensity color model · ×1
+- 16-bit floating point · ×1
+- 16. Quantization schemes · ×1
+- 16.1. “Narrow range” encoding · ×1
+- 16.2. “Full range” encoding · ×1
+- 16.3. Legacy “full range” encoding · ×1
+- 16.4. Combined dequantization and Y′C B C R · ×1
+- 17. Compressed Texture Image Formats · ×1
+- 17.1. Terminology · ×1
+- 18. S3TC Compressed Texture Image Formats · ×1
+- 18.1. BC1 with no alpha · ×1
+- 18.2. BC1 with alpha · ×1
+- 18.3. BC2 · ×1
+- 18.4. BC3 · ×1
+- 19. RGTC Compressed Texture Image Formats · ×1
+- 19.1. BC4 unsigned · ×1
+- 19.2. BC4 signed · ×1
+- 19.3. BC5 unsigned · ×1
+- 19.4. BC5 signed · ×1
+- 2. Formats and texel access · ×1
+- 2.1. 1-D texel addressing · ×1
+- 2.2. Simple 2-D texel addressing · ×1
+- 2.3. More complex 2-D texel addressing · ×1
+- 2.4. 3-dimensional texel addressing · ×1
+- 2.5. Downsampled channels · ×1
+- 20. BPTC Compressed Texture Image Formats · ×1
+- 20.1. BC7 · ×1
+- 20.2. BC6H · ×1
+- 21. ETC1 Compressed Texture Image Formats · ×1
+- 21.1. ETC1S · ×1
+- 22. ETC2 Compressed Texture Image Formats · ×1
+- 22.1. Format RGB ETC2 · ×1
+- 22.2. Format RGB ETC2 with sRGB encoding · ×1
+- 22.3. Format RGBA ETC2 · ×1
+- 22.4. Format RGBA ETC2 with sRGB encoding · ×1
+- 22.5. Format Unsigned R11 EAC · ×1
+- 22.6. Format Unsigned RG11 EAC · ×1
+- 22.7. Format Signed R11 EAC · ×1
+- 22.8. Format Signed RG11 EAC · ×1
+- 22.9. Format RGB ETC2 with punchthrough alpha · ×1
+- 23. ASTC Compressed Texture Image Formats · ×1
+- 23.1. What is ASTC? · ×1
+- 23.10. Block Mode · ×1
+- 23.11. Color Endpoint Mode · ×1
+- 23.12. Integer Sequence Encoding · ×1
+- 23.13. Endpoint Unquantization · ×1
+- 23.14. Endpoint Interpretation · ×1
+- 23.15. Weight Decoding · ×1
+- 23.16. Weight Unquantization · ×1
+- 23.17. Weight Infill · ×1
+- 23.18. Weight Application · ×1
+- 23.19. Dual-Plane Decoding · ×1
+- 23.2. Design Goals · ×1
+- 23.20. Partition Pattern Generation · ×1
+- 23.21. Data Size Determination · ×1
+- 23.22. Void-Extent Blocks · ×1
+- 23.23. Illegal Encodings · ×1
+- 23.24. LDR Profile Support · ×1
+- 23.25. HDR Profile Support · ×1
+- 23.3. Basic Concepts · ×1
+- 23.4. Block Encoding · ×1
+- 23.5. sRGB · ×1
+- 23.6. Configuration Summary · ×1
+- 23.7. Decode Procedure · ×1
+- 23.8. Block Determination and Bit Rates · ×1
+- 23.9. Block Layout · ×1
+- 24. PVRTC Compressed Texture Image Formats · ×1
+- 24.1. PVRTC Overview · ×1
+- 24.2. Format PVRTC1 4bpp · ×1
+- 24.3. Format PVRTC1 2bpp · ×1
+- 24.4. Format PVRTC2 4bpp · ×1
+- 24.5. Format PVRTC2 2bpp · ×1
+- 25. Universal ASTC Compressed Texture Images · ×1
+- 25.1. Introduction · ×1
+- 25.2. Bitstream format · ×1
+- 25.3. Mode Index · ×1
+- 25.4. Solid color blocks · ×1
+- 25.5. Interpolated blocks · ×1
+- 25.6. UASTC mode encoding summary · ×1
+- 25.7. Decoding process · ×1
+- 25.8. Transcoding UASTC blocks to other compressed formats · ×1
+- 26. External references · ×1
+- 27. Contributors · ×1
+- 2D game development · ×1
+- 2D texture arrays · ×1
+- 2D textures only · ×1
+- 2D void-extent blocks must be supported · ×1
+- 3. The Khronos Data Format Descriptor overview · ×1
+- 3.1. Texel blocks in the Khronos Data Format Descriptor · ×1
+- 3.2. Planes in the Khronos Data Format Specification · ×1
+- 3.3. Bit pattern interpretation and samples · ×1
+- 3.4. Canonical representation · ×1
+- 3.5. Related concepts outside the “format · ×1
+- 3.6. Translation to API-specific representations · ×1
+- 3D display · ×1
+- 3D models · ×1
+- 3D textures · ×1
+- 3f0c27ea3612f9ace3f5ebc0aabe432353de84b6 · ×1
+- 4. Khronos Data Format Descriptor · ×1
+- 4.1. Descriptor block · ×1
+- 5. Khronos Basic Data Format Descriptor Block · ×1
+- 5.1. vendorId · ×1
+- 5.10. texelBlockDimension[0..3] · ×1
+- 5.11. bytesPlane[0..7] · ×1
+- 5.12. Sample information · ×1
+- 5.13. Sample bitOffset · ×1
+- 5.14. Sample bitLength · ×1
+- 5.15. Sample channelType · ×1
+- 5.16. samplePosition[0..3] · ×1
+- 5.17. sampleLower and sampleUpper · ×1
+- 5.18. Paletted formats · ×1
+- 5.19. Unsized formats · ×1
+- 5.2. descriptorType · ×1
+- 5.20. Non-standard floating point formats · ×1
+- 5.21. C99 struct mapping · ×1
+- 5.3. versionNumber · ×1
+- 5.4. descriptorBlockSize · ×1
+- 5.5. colorModel · ×1
+- 5.6. colorModel for compressed formats · ×1
+- 5.7. colorPrimaries · ×1
+- 5.8. transferFunction · ×1
+- 5.9. flags · ×1
+- 6. Extension for more complex formats · ×1
+- 7. Additional planes descriptor block · ×1
+- 766627a43e234b6faa088fda518adf46dc525914 · ×1
+- 8-bit data stored as individual bit planes · ×1
+- 8. Additional dimensions descriptor block · ×1
+- 9. Frequently Asked Questions · ×1
+- 9.3. Why have a descriptive format? · ×1
+- 9.4. Why describe this standard within Khronos? · ×1
+- 9.7. Can this descriptor be used for text content? · ×1
+- A 2 A 1 A 0 becomes A 2 A 1 A 0 0 · ×1
+- A 2×2×2×2 4-D texel block in a linear layout · ×1
+- A Method for Load-Time Conversion of DXTC Assets to ATC · ×1
+- A buffer of simple type · ×1
+- A-law · ×1
+- ALPHA_STRAIGHT · ×1
+- API Boilerplate · ×1
+- ASTC Endpoint Unquantization · ×1
+- ASTC Partition Index · ×1
+- ASTC Weights Unquantization · ×1
+- ASTC block footprint note · ×1
+- ASTC block format · ×1
+- ASTC multi-point part and quint decode typo fixes · ×1
+- Academy Color Encoding System · ×1
+- Academy S-2016-001 · ×1
+- Acceleration Structures · ×1
+- Accessibility · ×1
+- Achromatic colors · ×1
+- Adaptive · ×1
+- Adaptive coding · ×1
+- Added KHR_DF_SAMPLE_DATATYPE_LINEAR · ×1
+- Added clarification · ×1
+- Added color conversion formulae and extra options · ×1
+- Added definitions of compressed texture formats · ×1
+- Added definitions of floating point formats · ×1
+- Additional Capabilities · ×1
+- Additional resources: · ×1
+- Adobe RGB · ×1
+- All endpoint modes must be supported · ×1
+- All pixel indices 4 · ×1
+- Alpha 8 · ×1
+- Alpha value · ×1
+- Analog 525-line PAL systems · ×1
+- Android drawElements Quality Program · ×1
+- Animation · ×1
+- Arithmetic · ×1
+- Assets and media · ×1
+- Audio · ×1
+- BASISD_SUPPORT_ASTC · ×1
+- BASISD_SUPPORT_ASTC_HIGHER_OPAQUE_QUALITY · ×1
+- BASISD_SUPPORT_ATC · ×1
+- BASISD_SUPPORT_BC7 · ×1
+- BASISD_SUPPORT_BC7_MODE5 · ×1
+- BASISD_SUPPORT_DXT1 · ×1
+- BASISD_SUPPORT_DXT5A · ×1
+- BASISD_SUPPORT_ETC2_EAC_A8 · ×1
+- BASISD_SUPPORT_ETC2_EAC_RG11 · ×1
+- BASISD_SUPPORT_FXT1 · ×1
+- BASISD_SUPPORT_PVRTC1 · ×1
+- BASISD_SUPPORT_PVRTC2 · ×1
+- BASISD_SUPPORT_UASTC · ×1
+- BC1 code · ×1
+- BC7 Mode · ×1
+- BC7 modes · ×1
+- BC7 partition index · ×1
+- BC7 subset order · ×1
+- BC7 weight · ×1
+- BT.2020 BT.2100 · ×1
+- BT.2020 OETF · ×1
+- BT.2020 color primaries · ×1
+- BT.2100 HLG · ×1
+- BT.2100-2 · ×1
+- BT.470-6 · ×1
+- BT.472-6 · ×1
+- BT.601 525-line · ×1
+- BT.601 625-line · ×1
+- BT.601 EBU color primaries · ×1
+- BT.601 SMPTE color primaries · ×1
+- BT.709 color primaries · ×1
+- BT.709 sRGB · ×1
+- BT.709 sRGB sYCC · ×1
+- Back to top · ×1
+- Base codeword 255 · ×1
+- Base codeword Copy from A UASTC field · ×1
+- Base color 1 B · ×1
+- Base color 1 R · ×1
+- Base color B · ×1
+- Base color R · ×1
+- Basic descriptor block · ×1
+- Best practice guides · ×1
+- BinomialLLC · ×1
+- Bit mask of value · ×1
+- Bit rate · ×1
+- Bit rate ABR · ×1
+- Bits 31-0 · ×1
+- Bits 63-32 · ×1
+- Bits 64..32 · ×1
+- Bits per texel block · ×1
+- Bits per… · ×1
+- Bitstream format · ×1
+- Block Footprint · ×1
+- Block color A component 15..0 · ×1
+- Block color B component 15..0 · ×1
+- Block color G component 15..0 · ×1
+- Block color R component 15..0 · ×1
+- Block dimension · ×1
+- Block footprint size · ×1
+- Bradford color adaptation transform · ×1
+- Brotli · ×1
+- Building and publishing · ×1
+- C B · ×1
+- C R · ×1
+- CIE 1931 · ×1
+- CIE 1931 XYZ · ×1
+- CIE 1931 XYZ color space · ×1
+- CIE 1931 xyY · ×1
+- CMakeLists.txt · ×1
+- Cameras · ×1
+- Canonical · ×1
+- Careers · ×1
+- Chain code · ×1
+- Channel number · ×1
+- Channel ordering standardized · ×1
+- Channel rearrangement · ×1
+- Choose a GPU texture format by platform · ×1
+- Clarification and typography · ×1
+- Clarifications for 1.0 release · ×1
+- Clarified KHR_DF_SAMPLE_DATATYPE_LINEAR · ×1
+- Clear Commands · ×1
+- Cluster Culling Shading · ×1
+- Codec · ×1
+- Codec parts · ×1
+- Color A · ×1
+- Color B · ×1
+- Color and High Dynamic Range · ×1
+- Color endpoint data · ×1
+- Color endpoint modes · ×1
+- Color models · ×1
+- Color primaries · ×1
+- Color space · ×1
+- Command Buffers · ×1
+- Community · ×1
+- Companding · ×1
+- Compensation · ×1
+- Compressed Image Formats · ×1
+- Compressed triangle data · ×1
+- Compressonator · ×1
+- Concepts · ×1
+- Convolution · ×1
+- Cookies · ×1
+- Copy Commands · ×1
+- Core Revisions · ×1
+- CppProperties.json · ×1
+- Credits · ×1
+- Cubemaps · ×1
+- Custom shaders · ×1
+- Custom textures · ×1
+- D P · ×1
+- DCI P3 · ×1
+- DPCM ADPCM · ×1
+- Data format descriptor · ×1
+- Data format descriptor Descriptor block 1 · ×1
+- Data graphs · ×1
+- Data specific to the extension follows · ×1
+- Daubechies · ×1
+- Debugging · ×1
+- Decode mode · ×1
+- Decoding from a HDR endpoint results in the error color · ×1
+- Deferred Host Operations · ×1
+- Defined in · ×1
+- Deflate · ×1
+- Delta · ×1
+- Descriptor Buffers · ×1
+- Descriptor Heaps · ×1
+- Descriptor Sets · ×1
+- Descriptor block · ×1
+- Descriptor block 2 · ×1
+- Descriptor body · ×1
+- Developer Forum · ×1
+- Device-Generated Commands · ×1
+- Devices and Queues · ×1
+- Dictionary · ×1
+- DirectX YUV · ×1
+- Dispatching Commands · ×1
+- Display P3 · ×1
+- Display P3 color space · ×1
+- Distance index · ×1
+- Do Not Sell or Share My Personal Information · ×1
+- Documentation · ×1
+- Documentation Terms of Use · ×1
+- Download Unity · ×1
+- Drawing Commands · ×1
+- Dual-weight mode is enabled for a block with 4 partitions · ×1
+- Dynamic range · ×1
+- E R0 7..0 · ×1
+- E R1 7..0 · ×1
+- E R2 7..0 · ×1
+- E R3 7..0 · ×1
+- E R4 7..0 · ×1
+- E R5 7..0 · ×1
+- E4M3FNUZ · ×1
+- E5M2FNUZ · ×1
+- EOTF -1 · ×1
+- ETC1 with A8 · ×1
+- ETC1D Color mode · ×1
+- ETC1F Flip bit · ×1
+- ETC1S Pixel index value to use for all 16 pixels · ×1
+- ETC2 legibility and table typo fix · ×1
+- ETC2T Table index · ×1
+- ETCI0 Table codeword 1 · ×1
+- ETCI1 Table codeword 2 · ×1
+- EXT_texture_compression_s3tc · ×1
+- EXT_texture_norm16 · ×1
+- Email Developer Support · ×1
+- Endpoint decoding precision · ×1
+- Entropy · ×1
+- Enumerant · ×1
+- Equation 1 · ×1
+- Equation 10 · ×1
+- Equation 11 · ×1
+- Equation 12 · ×1
+- Equation 2 · ×1
+- Equation 3 · ×1
+- Equation 4 · ×1
+- Equation 5 · ×1
+- Equation 6 · ×1
+- Equation 7 · ×1
+- Equation 8 · ×1
+- Equation 9 · ×1
+- Estimation · ×1
+- Examples of Using the PVRTexTool Library · ×1
+- Except on Android devices with Imagination PowerVR GPUs · ×1
+- Except on Apple A7 chip devices · ×1
+- Execution Graphs · ×1
+- Exp-Golomb · ×1
+- Extending Vulkan · ×1
+- Extending the Unity Editor · ×1
+- Extension descriptor block · ×1
+- External Compute Queues · ×1
+- FM-index · ×1
+- FT FFT · ×1
+- Fabian “ryg” Giesen’s blog · ×1
+- Features · ×1
+- Fibonacci · ×1
+- Figure 1 · ×1
+- Figure 11 · ×1
+- Figure 12 · ×1
+- Figure 13 · ×1
+- Figure 14 · ×1
+- Figure 15 · ×1
+- Figure 16 · ×1
+- Figure 17 · ×1
+- Figure 18 · ×1
+- Figure 19 · ×1
+- Figure 20 · ×1
+- Figure 21 · ×1
+- Figure 22 · ×1
+- Figure 23 · ×1
+- Figure 24 · ×1
+- Figure 25 · ×1
+- Figure 26 · ×1
+- Figure 27 · ×1
+- Figure 28 · ×1
+- Figure 29 · ×1
+- Figure 30 · ×1
+- Figure 31 · ×1
+- Figure 46 · ×1
+- Figure 47 · ×1
+- Figure 48 · ×1
+- Figure 49 · ×1
+- Figure 5 · ×1
+- Figure 50 · ×1
+- Figure 51 · ×1
+- Figure 52 · ×1
+- Figure 53 · ×1
+- Figure 54 · ×1
+- Figure 55 · ×1
+- Figure 56 · ×1
+- Figure 57 · ×1
+- Figure 58 · ×1
+- Figure 59 · ×1
+- Figure 60 · ×1
+- Figure 61 · ×1
+- Figure 62 · ×1
+- Figure 63 · ×1
+- Figure 64 · ×1
+- First descriptor block · ×1
+- Fixed typo in sRGB conversion · ×1
+- Fixed-Function Vertex Post-Processing · ×1
+- Fixed-Function Vertex Processing · ×1
+- Float value · ×1
+- Footprint · ×1
+- Format · ×1
+- Format-specific data · ×1
+- Formats · ×1
+- Fractal · ×1
+- Fragment Density Map Operations · ×1
+- Fragment Operations · ×1
+- Frame · ×1
+- Frame rate · ×1
+- Frame types · ×1
+- Fundamentals · ×1
+- Furo · ×1
+- Further cleanup · ×1
+- G h · ×1
+- GLSL · ×1
+- GLSL Extensions · ×1
+- GL_3DFX_texture_compression_FXT1 · ×1
+- GL_AMD_compressed_ATC_texture · ×1
+- GL_EXT_texture_compression_s3tc · ×1
+- GL_KHR_texture_compression_astc_hdr · ×1
+- GL_KHR_texture_compression_astc_ldr · ×1
+- GPU Performance API Interface · ×1
+- GPU texture format fundamentals · ×1
+- GPU texture formats reference · ×1
+- GameObjects · ×1
+- Gameplay programming · ×1
+- Gamma · ×1
+- Geometry Shading · ×1
+- Get started · ×1
+- Get started with textures · ×1
+- Gitiles · ×1
+- Glossary · ×1
+- Golomb · ×1
+- Grammar · ×1
+- Grammar Re-Pair · ×1
+- Graphic design · ×1
+- HDR endpoint mode results · ×1
+- HDR profile · ×1
+- HLG OETF · ×1
+- HLSL · ×1
+- Home · ×1
+- Huffman · ×1
+- Hutter Prize · ×1
+- Hybrid · ×1
+- IB 2 · ×1
+- ICC XYZ · ×1
+- ITU BT.2087 · ×1
+- ITU OETF · ×1
+- ITU Rec.2020 · ×1
+- ITU Rec.2100 · ×1
+- ITU Rec.601 · ×1
+- ITU Rec.709 · ×1
+- ITU transfer function · ×1
+- ITU-R BT.1700 · ×1
+- ITU-R BT.2020 specification · ×1
+- ITU-R BT.2043 · ×1
+- ITU-R BT.2390 · ×1
+- ITU-R BT.470-6 · ×1
+- ITU-R BT.472 · ×1
+- ITU-R BT.601 specification · ×1
+- ITU-R BT.709 specification · ×1
+- ITU-T BT.1886 · ×1
+- ITU-T BT.470-6 · ×1
+- ITU-T BT.709 · ×1
+- ITU-T Rec. BT.2020 · ×1
+- ITU-T Rec. BT.2100 · ×1
+- ITU-T Rec. BT.709 · ×1
+- ITU-T Rec.601 · ×1
+- Identical to PVRTC1 2bpp · ×1
+- Identical to PVRTC1 4bpp · ×1
+- Identical to PVRTC2 4bpp · ×1
+- Image · ×1
+- Images · ×1
+- Imagination Technologies · ×1
+- Import a texture · ×1
+- Incremental · ×1
+- Initial sharing · ×1
+- Initialization · ×1
+- Input · ×1
+- Interlace · ×1
+- Introduction · ×1
+- Introduction to PVRTexTool · ×1
+- Introduction to textures · ×1
+- Invariance · ×1
+- JFIF specification · ×1
+- KHR_DF_CHANNEL_ASTC_DATA · ×1
+- KHR_DF_CHANNEL_BC1A_ALPHA · ×1
+- KHR_DF_CHANNEL_BC1A_ALPHAPRESENT · ×1
+- KHR_DF_CHANNEL_BC1A_COLOR · ×1
+- KHR_DF_CHANNEL_BC2_ALPHA · ×1
+- KHR_DF_CHANNEL_BC2_COLOR · ×1
+- KHR_DF_CHANNEL_BC3_ALPHA · ×1
+- KHR_DF_CHANNEL_BC3_COLOR · ×1
+- KHR_DF_CHANNEL_BC4_DATA · ×1
+- KHR_DF_CHANNEL_BC5_G · ×1
+- KHR_DF_CHANNEL_BC5_GREEN · ×1
+- KHR_DF_CHANNEL_BC5_R · ×1
+- KHR_DF_CHANNEL_BC5_RED · ×1
+- KHR_DF_CHANNEL_BC6H_COLOR · ×1
+- KHR_DF_CHANNEL_BC6H_DATA · ×1
+- KHR_DF_CHANNEL_BC7_COLOR · ×1
+- KHR_DF_CHANNEL_BC7_DATA · ×1
+- KHR_DF_CHANNEL_DXT1A_ALPHA · ×1
+- KHR_DF_CHANNEL_DXT1A_ALPHAPRESENT · ×1
+- KHR_DF_CHANNEL_DXT1A_COLOR · ×1
+- KHR_DF_CHANNEL_DXT2_ALPHA · ×1
+- KHR_DF_CHANNEL_DXT2_COLOR · ×1
+- KHR_DF_CHANNEL_DXT3_ALPHA · ×1
+- KHR_DF_CHANNEL_DXT3_COLOR · ×1
+- KHR_DF_CHANNEL_DXT4_ALPHA · ×1
+- KHR_DF_CHANNEL_DXT4_COLOR · ×1
+- KHR_DF_CHANNEL_DXT5_ALPHA · ×1
+- KHR_DF_CHANNEL_DXT5_COLOR · ×1
+- KHR_DF_CHANNEL_ETC1S_AAA · ×1
+- KHR_DF_CHANNEL_ETC1S_GGG · ×1
+- KHR_DF_CHANNEL_ETC1S_RGB · ×1
+- KHR_DF_CHANNEL_ETC1S_RRR · ×1
+- KHR_DF_CHANNEL_ETC1_COLOR · ×1
+- KHR_DF_CHANNEL_ETC1_DATA · ×1
+- KHR_DF_CHANNEL_ETC2_A · ×1
+- KHR_DF_CHANNEL_ETC2_ALPHA · ×1
+- KHR_DF_CHANNEL_ETC2_COLOR · ×1
+- KHR_DF_CHANNEL_ETC2_G · ×1
+- KHR_DF_CHANNEL_ETC2_GREEN · ×1
+- KHR_DF_CHANNEL_ETC2_R · ×1
+- KHR_DF_CHANNEL_ETC2_RED · ×1
+- KHR_DF_CHANNEL_PVRTC2_COLOR · ×1
+- KHR_DF_CHANNEL_PVRTC2_DATA · ×1
+- KHR_DF_CHANNEL_PVRTC_COLOR · ×1
+- KHR_DF_CHANNEL_PVRTC_DATA · ×1
+- KHR_DF_CHANNEL_UASTC_RG · ×1
+- KHR_DF_CHANNEL_UASTC_RGB · ×1
+- KHR_DF_CHANNEL_UASTC_RGBA · ×1
+- KHR_DF_CHANNEL_UASTC_RRR · ×1
+- KHR_DF_CHANNEL_UASTC_RRRG · ×1
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION1 · ×1
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION2 · ×1
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION3 · ×1
+- KHR_DF_SHIFT_BYTESPLANE1 · ×1
+- KHR_DF_SHIFT_BYTESPLANE2 · ×1
+- KHR_DF_SHIFT_BYTESPLANE3 · ×1
+- KHR_DF_SHIFT_BYTESPLANE4 · ×1
+- KHR_DF_SHIFT_BYTESPLANE5 · ×1
+- KHR_DF_SHIFT_BYTESPLANE6 · ×1
+- KHR_DF_SHIFT_BYTESPLANE7 · ×1
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION1 · ×1
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION2 · ×1
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION3 · ×1
+- KHR_DF_WORD_BYTESPLANE[4..7] · ×1
+- KHR_DF_WORD_BYTESPLANE[4..7] + 1 · ×1
+- Khronos Data Format Specification · ×1
+- Khronos Vulkan Tutorial · ×1
+- Khronos Vulkan Tutorial latest · ×1
+- L = screen luminance in cd/m 2 · ×1
+- LDR profile · ×1
+- LICENSE · ×1
+- LPC ACELP · ×1
+- LZ77 + ANS LZFSE · ×1
+- Latency · ×1
+- Layers & Extensions · ×1
+- Legacy and Superseded Functionality · ×1
+- Legal · ×1
+- Lempel–Ziv · ×1
+- Lempel–Ziv 842 · ×1
+- Less significant pixel index bits · ×1
+- Levenshtein · ×1
+- Lexicon · ×1
+- Lighting · ×1
+- Limits · ×1
+- Localization · ×1
+- Lossless · ×1
+- Lossless type · ×1
+- Lossy · ×1
+- Lossy type · ×1
+- Macroblock · ×1
+- Mali Texture Compression Tool · ×1
+- Manage cookie preferences · ×1
+- Mapping from encoding to linear intensity · ×1
+- Mapping from linear intensity to encoding · ×1
+- Mark Adler · ×1
+- Mastodon · ×1
+- Materials · ×1
+- Materials and shaders · ×1
+- Materials and shaders Materials · ×1
+- Maximum color difference value · ×1
+- Memory Allocation · ×1
+- Memory Decompression · ×1
+- Memory Model · ×1
+- Menu Bar in PVRTexTool · ×1
+- Mesh Shading · ×1
+- Methods · ×1
+- Micromap · ×1
+- Min r coord 1..0 · ×1
+- Minimum color difference value · ×1
+- Minimum s coordinate 3..0 · ×1
+- Minimum t coordinate 3..0 · ×1
+- Mipmaps · ×1
+- Mode 0 · ×1
+- Mode 1 · ×1
+- Mode 2 · ×1
+- Mode 3 · ×1
+- Mode 4 · ×1
+- Mode 5 · ×1
+- Mode 6 · ×1
+- Mode 7 · ×1
+- Mode Bits · ×1
+- Mode Index · ×1
+- Mode Index ∈ 0-7 · ×1
+- Mode Index ∈ 6,11,13,17 i ∈ anchor_indices · ×1
+- Mode Index ∈ 6,11,13,17 i ∉ anchor_indices · ×1
+- Mode Number · ×1
+- Mode number · ×1
+- Modeling · ×1
+- Modified · ×1
+- Modifier · ×1
+- Modulation bits · ×1
+- Modulation flag M · ×1
+- Modulation flag value M · ×1
+- More Info at Vulkan.org · ×1
+- More significant pixel index bits · ×1
+- Motion capture · ×1
+- Multiplayer · ×1
+- Multiplier 1 · ×1
+- NTSC 1953 · ×1
+- NV Internal Handles · ×1
+- Narrow-range encoding · ×1
+- Next PVR File Format · ×1
+- Note that padding is independent of the “format · ×1
+- Number of partitions · ×1
+- Number of planes · ×1
+- Nvidia · ×1
+- OES_compressed_ETC1_RGB8_texture · ×1
+- OES_texture_compression_astc · ×1
+- Offering portability of data between APIs · ×1
+- On this page · ×1
+- Only those block sizes listed in Table 155 are supported · ×1
+- OpenGL 4.5 Core Profile · ×1
+- OpenGL Shading Language Extensions · ×1
+- OpenGL Shading Language Extensions latest · ×1
+- OpenGL Shading Language Specification · ×1
+- OpenGL Shading Language Specification latest · ×1
+- Optical Flow · ×1
+- Optimization · ×1
+- Other · ×1
+- PVR File Format · ×1
+- PVR Texture Compression Exploration · ×1
+- PVR Thumbnail Plugin · ×1
+- PVRTC Specification and User Guide · ×1
+- PVRTC1 4bpp RGB opaque is slightly higher quality · ×1
+- PVRTexTool · ×1
+- PVRTexTool Command Line · ×1
+- PVRTexTool Command Line Options · ×1
+- PVRTexTool GUI · ×1
+- PVRTexTool Library · ×1
+- PVRTexTool Plugins · ×1
+- PVRTexTool User Manual · ×1
+- Packages and package management · ×1
+- Partition index · ×1
+- Partition pattern index · ×1
+- Peak brightness · ×1
+- People · ×1
+- Phil Katz · ×1
+- Physics · ×1
+- Pipelines · ×1
+- Pixel · ×1
+- Pixel index value · ×1
+- Pixel/texel data · ×1
+- Plane-to-channel assignment · ×1
+- Platform development · ×1
+- Plugin for Autodesk 3ds Max · ×1
+- Plugin for Autodesk Maya · ×1
+- Post-processing · ×1
+- PowerVR Docs · ×1
+- PowerVR Documentation · ×1
+- PowerVR SDK EULA · ×1
+- PowerVR SDK on GitHub · ×1
+- PowerVR Tools Downloads · ×1
+- PowerVR Tools EULA · ×1
+- Preamble · ×1
+- Prebuilt materials and shaders · ×1
+- Predictive · ×1
+- Prefix code · ×1
+- Previous Introduction to PVRTexTool · ×1
+- Primary uses · ×1
+- Printing · ×1
+- Privacy · ×1
+- Private Data · ×1
+- Psychoacoustic · ×1
+- PvrTcCompressor · ×1
+- Q 6 · ×1
+- Quantization · ×1
+- Queries · ×1
+- R 16 bit · ×1
+- R 8 · ×1
+- R Compressed BC4 · ×1
+- R Compressed EAC 4 bit · ×1
+- R Float · ×1
+- R value · ×1
+- README.md · ×1
+- RED 0 · ×1
+- RED 1 · ×1
+- RED max · ×1
+- RED min · ×1
+- RG 32 bit · ×1
+- RG Compressed BC5 · ×1
+- RG Compressed EAC 8 bit · ×1
+- RG Float · ×1
+- RGB + 1-bit Alpha Compressed ETC2 4 bits · ×1
+- RGB 0 · ×1
+- RGB 1 · ×1
+- RGB 16 bit · ×1
+- RGB 24 bit · ×1
+- RGB 48 bit · ×1
+- RGB Compressed BC6H · ×1
+- RGB Compressed DXT1 · ×1
+- RGB Compressed ETC · ×1
+- RGB Compressed ETC2 · ×1
+- RGB Crunched DXT1 · ×1
+- RGB Crunched ETC · ×1
+- RGB9e5 32 Bit Shared Exponent Float · ×1
+- RGBA 16 bit · ×1
+- RGBA 32 bit · ×1
+- RGBA 64 bit · ×1
+- RGBA Compressed DXT5 · ×1
+- RGBA Compressed ETC2 · ×1
+- RGBA Crunched DXT5 · ×1
+- RGBA Crunched ETC2 · ×1
+- RGBA Float · ×1
+- RGBA Half · ×1
+- Range · ×1
+- Range expansion · ×1
+- Rasterization · ×1
+- Rate–distortion · ×1
+- Ray Tracing · ×1
+- Ray Traversal · ×1
+- Re-Pair · ×1
+- Rec. T.871 · ×1
+- Rec.2020 · ×1
+- Reddit · ×1
+- Redundancy · ×1
+- Related topics · ×1
+- Render Pass · ×1
+- Render pipelines · ×1
+- Rendering · ×1
+- Rendering to a texture · ×1
+- Report a Problem · ×1
+- Requires EXT_texture_norm16 extension and WebGL 2 · ×1
+- Requires WEBGL_compressed_texture_astc extension · ×1
+- Resource Creation · ×1
+- Resource Descriptors · ×1
+- Revision 0.1 · ×1
+- Revision 0.2 · ×1
+- Revision 0.3 · ×1
+- Revision 0.4 · ×1
+- Revision 0.5 · ×1
+- Revision 1.0 rev 1 · ×1
+- Revision 1.0 rev 2 · ×1
+- Revision 1.0 rev 3 · ×1
+- Revision 1.0 rev 4 · ×1
+- Revision 1.0 rev 5 · ×1
+- Revision 1.1 rev 1 · ×1
+- Revision 1.1 rev 2 · ×1
+- Revision 1.1 rev 3 · ×1
+- Revision 1.1 rev 4 · ×1
+- Revision 1.1 rev 5 · ×1
+- Revision 1.1 rev 6 · ×1
+- Revision 1.1 rev 7 · ×1
+- Revision 1.1 rev 8 · ×1
+- Revision 1.1 rev 9 · ×1
+- Revision 1.2 rev 0 · ×1
+- Revision 1.2 rev 1 · ×1
+- Revision 1.3 · ×1
+- Revision 1.3.1 · ×1
+- Revision 1.4.0 · ×1
+- Revision History · ×1
+- Row in Table 172 · ×1
+- S-Log 2 description from archive.org · ×1
+- S-Log description from archive.org · ×1
+- S-Log3 description · ×1
+- S3TConv · ×1
+- SMPTE 170M · ×1
+- SMPTE 170M-2004 · ×1
+- SMPTE 170m · ×1
+- SMPTE EG 432-1 · ×1
+- SMPTE ST 2065-1 · ×1
+- SMPTE store · ×1
+- SMPTE-170M · ×1
+- SMPTE-170m · ×1
+- SMPTE170m · ×1
+- ST240 transfer function · ×1
+- Sample information for the first sample · ×1
+- Sample information for the second sample · ×1
+- Samplers · ×1
+- Sampling · ×1
+- Scanning · ×1
+- Scenes · ×1
+- Script Reference · ×1
+- Second descriptor block · ×1
+- Section 10 · ×1
+- Section 10.1 · ×1
+- Section 12 · ×1
+- Section 12.3 · ×1
+- Section 13 · ×1
+- Section 13.10 · ×1
+- Section 13.11 · ×1
+- Section 13.12 · ×1
+- Section 13.13 · ×1
+- Section 13.14 · ×1
+- Section 13.15 · ×1
+- Section 13.16 · ×1
+- Section 13.2 · ×1
+- Section 13.2.1 · ×1
+- Section 13.2.2 · ×1
+- Section 13.3 · ×1
+- Section 13.3.1 · ×1
+- Section 13.3.2 · ×1
+- Section 13.3.4 · ×1
+- Section 13.4 · ×1
+- Section 13.5 · ×1
+- Section 13.5.1 · ×1
+- Section 13.5.2 · ×1
+- Section 13.5.3 · ×1
+- Section 13.5.4 · ×1
+- Section 13.5.8 · ×1
+- Section 13.5.9 · ×1
+- Section 13.6 · ×1
+- Section 13.6.1 · ×1
+- Section 13.6.2 · ×1
+- Section 13.6.4 · ×1
+- Section 13.6.6 · ×1
+- Section 13.7 · ×1
+- Section 13.8 · ×1
+- Section 13.9 · ×1
+- Section 14 · ×1
+- Section 14.1 · ×1
+- Section 14.10 · ×1
+- Section 14.2 · ×1
+- Section 14.3 · ×1
+- Section 14.4 · ×1
+- Section 14.5 · ×1
+- Section 14.6 · ×1
+- Section 14.7 · ×1
+- Section 14.8 · ×1
+- Section 14.9 · ×1
+- Section 15.1 · ×1
+- Section 15.1.1 · ×1
+- Section 15.1.2 · ×1
+- Section 15.1.3 · ×1
+- Section 15.1.4 · ×1
+- Section 15.2 · ×1
+- Section 15.3 · ×1
+- Section 16 · ×1
+- Section 16.1 encoding · ×1
+- Section 18 · ×1
+- Section 18.1 · ×1
+- Section 18.2 · ×1
+- Section 18.3 · ×1
+- Section 18.4 · ×1
+- Section 19.1 · ×1
+- Section 19.3 · ×1
+- Section 2.3 · ×1
+- Section 20.1 · ×1
+- Section 20.2 · ×1
+- Section 21 · ×1
+- Section 21.1 · ×1
+- Section 22 · ×1
+- Section 22.1 · ×1
+- Section 22.3 · ×1
+- Section 22.5 · ×1
+- Section 22.6 · ×1
+- Section 22.7 · ×1
+- Section 22.9 · ×1
+- Section 23 · ×1
+- Section 23.12 · ×1
+- Section 23.13 · ×1
+- Section 23.15 · ×1
+- Section 23.18 · ×1
+- Section 23.22 · ×1
+- Section 23.24 · ×1
+- Section 23.25 · ×1
+- Section 24.2.3 · ×1
+- Section 24.2.5 · ×1
+- Section 25 · ×1
+- Section 25.7.2.4 · ×1
+- Section 25.7.2.8 · ×1
+- Section 3.4 · ×1
+- Section 5.18 · ×1
+- Section 5.19 · ×1
+- Section 5.20 · ×1
+- Section 5.20.4 · ×1
+- Section 5.6 · ×1
+- Section a · ×1
+- Sequitur · ×1
+- Shader Import Settings window reference · ×1
+- Shader Interfaces · ×1
+- Shaders · ×1
+- Shannon · ×1
+- Shannon–Fano · ×1
+- Shannon–Fano–Elias · ×1
+- Slang · ×1
+- Snappy · ×1
+- Sound quality · ×1
+- Sparse Resources · ×1
+- Speech coding · ×1
+- Sphinx · ×1
+- Stack Overflow · ×1
+- Standard bilinear · ×1
+- Start bit within word · ×1
+- Stereo planar R · ×1
+- Sub-band coding · ×1
+- Submission for 1.0 release · ×1
+- Supported Compressed Texture Formats in PVRTexTool · ×1
+- Supported texture formats · ×1
+- Supported texture formats in Web · ×1
+- Symmetry · ×1
+- Synchronization and Cache Control · ×1
+- Table 100 · ×1
+- Table 101 · ×1
+- Table 102 · ×1
+- Table 103 · ×1
+- Table 105 · ×1
+- Table 106 · ×1
+- Table 107 · ×1
+- Table 108 · ×1
+- Table 117 · ×1
+- Table 118 · ×1
+- Table 119 · ×1
+- Table 120 · ×1
+- Table 121 · ×1
+- Table 122 · ×1
+- Table 123 · ×1
+- Table 124 · ×1
+- Table 125 · ×1
+- Table 126 · ×1
+- Table 127 · ×1
+- Table 128 · ×1
+- Table 129 · ×1
+- Table 130 · ×1
+- Table 131 · ×1
+- Table 132 · ×1
+- Table 133 · ×1
+- Table 134 · ×1
+- Table 135 · ×1
+- Table 136 · ×1
+- Table 137 · ×1
+- Table 138 · ×1
+- Table 139 · ×1
+- Table 140 · ×1
+- Table 141 · ×1
+- Table 142 · ×1
+- Table 143 · ×1
+- Table 144 · ×1
+- Table 145 · ×1
+- Table 146 · ×1
+- Table 147 · ×1
+- Table 148 · ×1
+- Table 149 · ×1
+- Table 15 · ×1
+- Table 150 · ×1
+- Table 151 · ×1
+- Table 152 · ×1
+- Table 153 · ×1
+- Table 154 · ×1
+- Table 155 · ×1
+- Table 156 · ×1
+- Table 157 · ×1
+- Table 158 · ×1
+- Table 159 · ×1
+- Table 16 · ×1
+- Table 160 · ×1
+- Table 161 · ×1
+- Table 162 · ×1
+- Table 163 · ×1
+- Table 164 · ×1
+- Table 165 · ×1
+- Table 166 · ×1
+- Table 167 · ×1
+- Table 168 · ×1
+- Table 169 · ×1
+- Table 17 · ×1
+- Table 170 · ×1
+- Table 171 · ×1
+- Table 172 · ×1
+- Table 173 · ×1
+- Table 174 · ×1
+- Table 175 · ×1
+- Table 176 · ×1
+- Table 177 · ×1
+- Table 178 · ×1
+- Table 179 · ×1
+- Table 18 · ×1
+- Table 180 · ×1
+- Table 181 · ×1
+- Table 182 · ×1
+- Table 183 · ×1
+- Table 184 · ×1
+- Table 185 · ×1
+- Table 186 · ×1
+- Table 19 · ×1
+- Table 190 · ×1
+- Table 199 · ×1
+- Table 2 · ×1
+- Table 20 · ×1
+- Table 200 · ×1
+- Table 201 · ×1
+- Table 202 · ×1
+- Table 203 · ×1
+- Table 204 · ×1
+- Table 205 · ×1
+- Table 206 · ×1
+- Table 207 · ×1
+- Table 208 · ×1
+- Table 209 · ×1
+- Table 21 · ×1
+- Table 210 · ×1
+- Table 215 · ×1
+- Table 216 · ×1
+- Table 217 · ×1
+- Table 218 · ×1
+- Table 219 · ×1
+- Table 22 · ×1
+- Table 220 · ×1
+- Table 221 · ×1
+- Table 222 · ×1
+- Table 223 · ×1
+- Table 224 · ×1
+- Table 225 · ×1
+- Table 226 · ×1
+- Table 227 · ×1
+- Table 228 · ×1
+- Table 229 · ×1
+- Table 23 · ×1
+- Table 230 · ×1
+- Table 231 · ×1
+- Table 232 · ×1
+- Table 233 · ×1
+- Table 234 · ×1
+- Table 235 · ×1
+- Table 237 · ×1
+- Table 24 · ×1
+- Table 25 · ×1
+- Table 28 · ×1
+- Table 29 · ×1
+- Table 3 · ×1
+- Table 30 · ×1
+- Table 31 · ×1
+- Table 32 · ×1
+- Table 33 · ×1
+- Table 36 · ×1
+- Table 39 · ×1
+- Table 4 · ×1
+- Table 42 · ×1
+- Table 46 · ×1
+- Table 49 · ×1
+- Table 5 · ×1
+- Table 51 · ×1
+- Table 53 · ×1
+- Table 6 · ×1
+- Table 61 · ×1
+- Table 64 · ×1
+- Table 67 · ×1
+- Table 7 · ×1
+- Table 70 · ×1
+- Table 73 · ×1
+- Table 79 · ×1
+- Table 8 · ×1
+- Table 82 · ×1
+- Table 88 · ×1
+- Table 90 · ×1
+- Table 93 · ×1
+- Table 96 · ×1
+- Table 98 · ×1
+- Table 99 · ×1
+- Table codeword · ×1
+- Table index · ×1
+- Table index 13 · ×1
+- Tensor Operations · ×1
+- Terms · ×1
+- Tessellation · ×1
+- Texel block · ×1
+- Texel value · ×1
+- Texel weight data · ×1
+- Texel weight grid size · ×1
+- Texel weight range · ×1
+- Texel weight values · ×1
+- Texture Block Compression in Direct3D 11 · ×1
+- Texture Comparison with PVRTexTool · ×1
+- Texture Compression Techniques · ×1
+- Texture Compression format in Android · ×1
+- Texture Compression using Low-Frequency Signal Modulation · ×1
+- Texture Creation and Loading in PVRTexTool · ×1
+- Texture Encoding in PVRTexTool · ×1
+- Texture Inspector window reference · ×1
+- Texture Pre-Processing with PVRTexTool · ×1
+- Texture compression in Web · ×1
+- Texture format · ×1
+- Texture formats · ×1
+- Texture formats in memory · ×1
+- Texture formats in memory GPU texture format fundamentals · ×1
+- Texture mapping · ×1
+- Texture optimization · ×1
+- Texture types · ×1
+- Textures reference · ×1
+- The Framebuffer · ×1
+- The Khronos Group · ×1
+- Theory · ×1
+- Three-dimensional · ×1
+- Timeline · ×1
+- Transcoding to BC1 · ×1
+- Transcoding to ETC · ×1
+- Transfer functions · ×1
+- Transform · ×1
+- Troubleshooting · ×1
+- Tunstall · ×1
+- Typo fixes and much reformatting · ×1
+- Typos and clarification · ×1
+- UASTC 1-bit · ×1
+- UASTC 1-bit weight indices to BC1 codes · ×1
+- UASTC 2-bit · ×1
+- UASTC 2-bit weight indices to BC1 codes · ×1
+- UASTC 3-bit · ×1
+- UASTC 3-bit weight indices to BC1 codes · ×1
+- UASTC 4-bit weight indices to BC1 codes · ×1
+- UASTC 5-bit · ×1
+- UASTC 5-bit weight indices to BC1 codes · ×1
+- UASTC Mode Index · ×1
+- UASTC PAT · ×1
+- UASTC compressed texture format · ×1
+- UASTC weight · ×1
+- UI systems · ×1
+- Unary · ×1
+- Unity 6.7 Beta User Manual · ×1
+- Unity Building Blocks · ×1
+- Unity Editor interface · ×1
+- Unity Engine Documentation · ×1
+- Unity Engine documentation · ×1
+- Unity Services · ×1
+- Unity programming environment · ×1
+- Unity's AI · ×1
+- Universal · ×1
+- Upgrade Unity · ×1
+- User Manual · ×1
+- V = input signal normalized to [0..1] · ×1
+- VK_FORMAT_ASTC_10x10_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_10x10_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_10x10_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_10x5_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_10x5_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_10x5_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_10x6_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_10x6_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_10x6_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_10x8_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_10x8_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_10x8_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_12x10_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_12x10_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_12x10_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_12x12_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_12x12_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_12x12_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_3x3x3_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_3x3x3_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_3x3x3_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x3x3_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x3x3_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x3x3_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_4x4_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_4x4_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_4x4x3_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4x3_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4x3_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4x4_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4x4_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_4x4x4_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x4_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_5x4_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_5x4_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_5x4x4_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x4x4_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x4x4_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_5x5_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_5x5_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_6x5_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_6x5_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_6x6_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_6x6_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT · ×1
+- VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_8x5_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_8x5_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_8x6_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_8x6_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_8x6_UNORM_BLOCK · ×1
+- VK_FORMAT_ASTC_8x8_SFLOAT_BLOCK · ×1
+- VK_FORMAT_ASTC_8x8_SRGB_BLOCK · ×1
+- VK_FORMAT_ASTC_8x8_UNORM_BLOCK · ×1
+- VK_FORMAT_BC1_RGBA_SRGB_BLOCK · ×1
+- VK_FORMAT_BC1_RGBA_UNORM_BLOCK · ×1
+- VK_FORMAT_BC1_RGB_SRGB_BLOCK · ×1
+- VK_FORMAT_BC1_RGB_UNORM_BLOCK · ×1
+- VK_FORMAT_BC2_SRGB_BLOCK · ×1
+- VK_FORMAT_BC2_UNORM_BLOCK · ×1
+- VK_FORMAT_BC3_SRGB_BLOCK · ×1
+- VK_FORMAT_BC3_UNORM_BLOCK · ×1
+- VK_FORMAT_BC4_SNORM_BLOCK · ×1
+- VK_FORMAT_BC4_UNORM_BLOCK · ×1
+- VK_FORMAT_BC5_SNORM_BLOCK · ×1
+- VK_FORMAT_BC5_UNORM_BLOCK · ×1
+- VK_FORMAT_BC6H_SFLOAT_BLOCK · ×1
+- VK_FORMAT_BC6H_UFLOAT_BLOCK · ×1
+- VK_FORMAT_BC7_SRGB_BLOCK · ×1
+- VK_FORMAT_BC7_UNORM_BLOCK · ×1
+- VK_FORMAT_E5B9G9R9_UFLOAT_PACK32 · ×1
+- VK_FORMAT_EAC_R11G11_SNORM_BLOCK · ×1
+- VK_FORMAT_EAC_R11G11_UNORM_BLOCK · ×1
+- VK_FORMAT_EAC_R11_SNORM_BLOCK · ×1
+- VK_FORMAT_EAC_R11_UNORM_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8A1_SRGB_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8A1_UNORM_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8A8_SRGB_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8A8_UNORM_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8_SRGB_BLOCK · ×1
+- VK_FORMAT_ETC2_R8G8B8_UNORM_BLOCK · ×1
+- VK_FORMAT_PVRTC1_2BPP_SRGB_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC1_2BPP_UNORM_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC1_4BPP_SRGB_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC1_4BPP_UNORM_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC2_2BPP_SRGB_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC2_2BPP_UNORM_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC2_4BPP_SRGB_BLOCK_IMG · ×1
+- VK_FORMAT_PVRTC2_4BPP_UNORM_BLOCK_IMG · ×1
+- VK_FORMAT_R16G16B16A16_SFLOAT · ×1
+- VK_FORMAT_R8G8B8A8_UNORM · ×1
+- Value / 159 · ×1
+- Value / 191 · ×1
+- Value / 255 · ×1
+- Value / 39 · ×1
+- Value / 47 · ×1
+- Value /11 · ×1
+- Value /255 · ×1
+- Value range · ×1
+- Vector · ×1
+- Vertex data · ×1
+- Video · ×1
+- Video Coding · ×1
+- Video and cutscenes · ×1
+- Video games · ×1
+- Video quality · ×1
+- Virtual reality · ×1
+- Visual effects · ×1
+- Visualization · ×1
+- VkFormat · ×1
+- Void-extent maximum r coordinate 8..0 · ×1
+- Void-extent maximum s coordinate 5..0 · ×1
+- Void-extent maximum t coordinate 12..0 · ×1
+- Void-extent minimum s coordinate 5..0 · ×1
+- Void-extent minimum t coordinate 9..0 · ×1
+- Vulcan YUV · ×1
+- Vulkan API · ×1
+- Vulkan API Reference Pages · ×1
+- Vulkan API Reference Pages latest · ×1
+- Vulkan Discord · ×1
+- Vulkan Environment for SPIR-V · ×1
+- Vulkan Feature Descriptions · ×1
+- Vulkan Feature Descriptions latest · ×1
+- Vulkan Guide · ×1
+- Vulkan Guide latest · ×1
+- Vulkan Reference Pages · ×1
+- Vulkan Roadmap Milestones · ×1
+- Vulkan Samples · ×1
+- Vulkan Samples latest · ×1
+- Vulkan Specification · ×1
+- Vulkan Specification latest · ×1
+- Vulkan Tutorial · ×1
+- W 13,2 · ×1
+- WEBGL_compressed_texture_astc · ×1
+- Wavelet · ×1
+- Weight range · ×1
+- What's new in Unity · ×1
+- Window System Integration · ×1
+- Word offset into basic descriptor block · ×1
+- Word offset into descriptor · ×1
+- Word offset relative to start of sample · ×1
+- World building · ×1
+- Write all computed values to the ETC2/EAC Alpha block · ×1
+- Write the subblock color and the delta to the ETC1 block · ×1
+- Write the updated subblock colors to the ETC1 block · ×1
+- Y Low = $\left\lfloor{{y-2}\over 4}\right\rfloor$ · ×1
+- YouTube · ×1
+- Your Privacy Choices · ×1
+- Y′ plane 1 · ×1
+- Y′ plane 2 · ×1
+- Zstandard · ×1
+- a 3-bit channel · ×1
+- a 4-bit channel · ×1
+- a = 0.17883277 · ×1
+- a = user gain · ×1
+- a α 2 · ×1
+- a) Bit layout in bits 63 through 32 if diff bit = 0 · ×1
+- a) Bit layout in bits 63 through 48 · ×1
+- a) Location of bits for mode selection · ×1
+- above · ×1
+- alpha 0 · ×1
+- alpha 1 · ×1
+- anchor_indices · ×1
+- anisotropic filtering · ×1
+- apg_bmp · ×1
+- b = $1 · ×1
+- b = 0.28466892 · ×1
+- b = black level lift · ×1
+- b) Bit layout for bits 63 through 32 for ‘differential’ mode · ×1
+- b) Bit layout for bits 63 through 32 for ‘individual’ mode · ×1
+- b) Bit layout in bits 63 through 32 if diff bit = 1 · ×1
+- base codeword · ×1
+- basic descriptor block · ×1
+- basisu.vcxproj.filters · ×1
+- basisu_astc_decomp.cpp · ×1
+- basisu_astc_decomp.h · ×1
+- basisu_backend.cpp · ×1
+- basisu_backend.h · ×1
+- basisu_basis_file.cpp · ×1
+- basisu_basis_file.h · ×1
+- basisu_bc7enc.cpp · ×1
+- basisu_frontend.cpp · ×1
+- basisu_frontend.h · ×1
+- basisu_global_selector_palette_helpers.cpp · ×1
+- basisu_global_selector_palette_helpers.h · ×1
+- basisu_gpu_texture.cpp · ×1
+- basisu_gpu_texture.h · ×1
+- basisu_pvrtc1_4.cpp · ×1
+- basisu_pvrtc1_4.h · ×1
+- basisu_resample_filters.cpp · ×1
+- basisu_resampler.cpp · ×1
+- basisu_resampler.h · ×1
+- basisu_resampler_filters.h · ×1
+- basisu_uastc_enc.cpp · ×1
+- basisu_uastc_enc.h · ×1
+- below · ×1
+- bestPbit P-bit value · ×1
+- bestPbits[2] P-bits to pack into BC7 output · ×1
+- bias UASTC ETCBI field value · ×1
+- bin/ · ×1
+- blockColor[3] Biased subblock color value · ×1
+- blockColor[3] Quantized average subblock RGB color · ×1
+- broadcast · ×1
+- bump maps · ×1
+- bytesPlane0 · ×1
+- bytesPlane1 · ×1
+- bytesPlane3 · ×1
+- bytesPlane7 · ×1
+- bzip2 · ×1
+- c = $0.5 · ×1
+- c = 0.55991073 · ×1
+- c) Bit layout for bits 63 through 32 for ‘T’ mode · ×1
+- c) Bit layout for bits 63 through 32 for ‘differential’ mode · ×1
+- c) Bit layout in bits 31 through 0 · ×1
+- citation needed · ×1
+- color model · ×1
+- color primaries · ×1
+- colorModel · ×1
+- compressed texture video · ×1
+- computer · ×1
+- conditional replenisment · ×1
+- corresponding · ×1
+- corresponding legacy OETF · ×1
+- d) Bit layout for bits 63 through 32 for ‘H’ mode · ×1
+- d) Bit layout for bits 63 through 32 for ‘T’ mode · ×1
+- data format descriptor · ×1
+- decode_float16 · ×1
+- decode_rgb9e5 · ×1
+- decode_unorm8 · ×1
+- descriptor blocks · ×1
+- descriptorBlockSize · ×1
+- descriptorBlockSize = 24 + 16 × #samples · ×1
+- descriptorType · ×1
+- descriptorType = 0 · ×1
+- diff · ×1
+- different · ×1
+- differential · ×1
+- downsampled channels · ×1
+- e) Bit layout for bits 63 through 32 for ‘H’ mode · ×1
+- e-CFR title 47 section 73.682 · ×1
+- encoder_lvl_vs_perf.png · ×1
+- f s > f t · ×1
+- f α 1 · ×1
+- f) Bit layout for bits 63 through 0 for ‘planar’ mode · ×1
+- flags · ×1
+- for · ×1
+- full · ×1
+- g) Bit layout for bits 63 through 0 for ‘planar’ mode · ×1
+- good intro · ×1
+- graphics pipeline · ×1
+- graphics processing units · ×1
+- here · ×1
+- http://www.color.org/chardata/rgb/scrgb.xalter · ×1
+- http://www.color.org/sycc.pdf · ×1
+- http://www.itu.int/rec/R-REC-BT.2020/en · ×1
+- http://www.itu.int/rec/R-REC-BT.2087/en · ×1
+- http://www.itu.int/rec/R-REC-BT.2100/en · ×1
+- http://www.itu.int/rec/R-REC-BT.472/en · ×1
+- http://www.itu.int/rec/R-REC-BT.601/en · ×1
+- http://www.poynton.com/PDFs/TIDV/Gamma.pdf · ×1
+- http://www.w3.org/Graphics/Color/srgb · ×1
+- https://doi.org/10.1109/IEEESTD.2019.8766229 · ×1
+- https://gamma.cs.unc.edu/GST/ · ×1
+- https://pub.smpte.org/pub/st170/st0170-2004_stable2010.pdf · ×1
+- https://pub.smpte.org/pub/st260/st0260-1999_stable2004.pdf · ×1
+- https://webstore.iec.ch/publication/6169 · ×1
+- https://www.adobe.com/digitalimag/adobergb.html · ×1
+- https://www.adobe.com/digitalimag/pdfs/AdobeRGB1998.pdf · ×1
+- https://www.iso.org/standard/35876.html · ×1
+- https://www.iso.org/standard/74165.html · ×1
+- https://www.iso.org/standard/80985.html · ×1
+- https://www.itu.int/pub/R-REP-BT.2390-11-2023 · ×1
+- https://www.itu.int/rec/R-REC-BT.1700/en · ×1
+- https://www.itu.int/rec/R-REC-BT.1886/en · ×1
+- https://www.itu.int/rec/R-REC-BT.470/en · ×1
+- https://www.itu.int/rec/R-REC-BT.709/en · ×1
+- https://www.itu.int/rec/T-REC-T.871/en · ×1
+- https://www.normsplash.com/SMPTE/146382533/SMPTE-ST-240 · ×1
+- https://www.w3.org/Graphics/JPEG/jfif3.pdf · ×1
+- image compression · ×1
+- individual · ×1
+- jpgd.h · ×1
+- json · ×1
+- k α 0 · ×1
+- latest · ×1
+- linear rendering · ×1
+- lodepng · ×1
+- log · ×1
+- lossy · ×1
+- m 2 · ×1
+- mipmap · ×1
+- mipmaps · ×1
+- model conversion · ×1
+- more info here · ×1
+- msb · ×1
+- narrow · ×1
+- neural network · ×1
+- normalized formulae · ×1
+- num_ebits · ×1
+- num_wbits · ×1
+- p 0 · ×1
+- p 1 · ×1
+- part a · ×1
+- part b · ×1
+- part c · ×1
+- quantization schemes · ×1
+- random access · ×1
+- rate–distortion optimization · ×1
+- run-length encoding · ×1
+- sRGB EOTF · ×1
+- sRGB and linear LDR operation modes only · ×1
+- sRGB specification · ×1
+- sRGB transfer function · ×1
+- sampleLower · ×1
+- samplePosition3 · ×1
+- sampleUpper · ×1
+- section a · ×1
+- section b · ×1
+- section c · ×1
+- section d · ×1
+- section e · ×1
+- section f · ×1
+- section g · ×1
+- skeletal · ×1
+- skia · ×1
+- spec/ · ×1
+- spec/basis_spec.txt · ×1
+- squaref · ×1
+- squish library · ×1
+- subblock Subblock index. Either 0 or 1 · ×1
+- supercompressed · ×1
+- surface normal maps · ×1
+- table · ×1
+- tcuAstcUtil.cpp · ×1
+- texelBlockDimension0 · ×1
+- texelBlockDimension1 · ×1
+- texelBlockDimension2 · ×1
+- texelBlockDimension3 · ×1
+- texels · ×1
+- texture maps · ×1
+- the legacy PAL EOTF · ×1
+- their guidance on 8-bit YUV · ×1
+- their recommendations for 8-bit YUV · ×1
+- totalSize · ×1
+- transfer function · ×1
+- txt · ×1
+- uint16_t sample0Pos0 · ×1
+- uint16_t sample0Pos1 · ×1
+- uint32_t · ×1
+- uint32_t bit · ×1
+- uint32_t texelBlockDimension0 · ×1
+- uint32_t texelBlockDimension1 · ×1
+- unnormalized HLG OETF · ×1
+- v 0 · ×1
+- v 1 · ×1
+- v 2 · ×1
+- v 3 · ×1
+- v 4 · ×1
+- v 5 · ×1
+- v 6 · ×1
+- v 7 · ×1
+- variant with the range normalized to [0..1] · ×1
+- vector quantization · ×1
+- very wide variety · ×1
+- webgl/ · ×1
+- webgl_videotest/ · ×1
+- x010101 · ×1
+- x100101 · ×1
+- x110101 · ×1
+- xx00011 · ×1
+- xx00111 · ×1
+- xx01011 · ×1
+- xx01101 · ×1
+- xx01111 · ×1
+- xx10011 · ×1
+- xx10111 · ×1
+- xx11011 · ×1
+- xx11101 · ×1
+- xx11111 · ×1
+- xxx0001 · ×1
+- xxx1001 · ×1
+- xxxx010 · ×1
+- xxxx110 · ×1
+- xxxxx00 · ×1
+- zzuf · ×1
+- μ-law · ×1
+

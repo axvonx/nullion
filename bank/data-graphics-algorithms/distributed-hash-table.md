@@ -18,11 +18,16 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 
 ## Memory leak
 - Voldemort | Project Voldemort (auto)
+- P-Grid (auto)
+- Kad network (auto)
 
 ## Race condition
 - OpenDHT (auto)
 - Hyperswarm (auto)
 - rendezvous hashing (auto)
+- ScyllaDB (auto)
+- BATON | BATON Overlay (auto)
+- TomP2P (auto)
 
 ## Heisenbug
 - Symphony (auto)
@@ -72,6 +77,7 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 - Cassandra token ring (auto)
 - Maglev hashing | Maglev (auto)
 - Kelips (auto)
+- OpenStack Swift ring (auto)
 
 ## Bit Flip
 - Overnet
@@ -79,19 +85,18 @@ id: distributed-hash-table · domain: data-graphics-algorithms · status: approv
 
 ## Inbox
 - Vivaldi (suggested: heisenbug)
-- ScyllaDB (suggested: race)
-- OpenStack Swift ring (suggested: heisenbug)
-- BATON | BATON Overlay (suggested: race)
 - BitTorrent (suggested: npe)
 - Freenet (suggested: npe)
 - GNUnet (suggested: race)
-- Gnutella (suggested: leak)
 - I2P (suggested: race)
 - IPFS (suggested: npe)
 - JXTA (suggested: leak)
 - LBRY (suggested: race)
-- LimeWire (suggested: race)
-- P-Grid (suggested: leak)
-- TomP2P (suggested: race)
 - Tox (suggested: race)
 - YaCy (suggested: race)
+- Chimera (suggested: race)
+- Simple Sloppy Semantic Database (suggested: heisenbug)
+- Osiris (suggested: heisenbug)
+- Tuotu (suggested: heisenbug)
+- Prefix hash tree (suggested: race)
+- etree (suggested: heisenbug)

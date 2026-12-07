@@ -1,0 +1,24 @@
+# Rejected from the testing-technique Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Dogfooding (suggested: leak) — Dogfooding is a general product practice, not a defect-finding test technique.
+- Code coverage (suggested: npe) — Code coverage is a metric, excluded by scope.
+- Given-When-Then (suggested: leak) — Given-When-Then is a specification template, not a technique itself.
+- Microsoft Reaction Card Method (suggested: heisenbug) — Usability feedback method, not a software defect-finding technique.
+- Partial concurrent thinking aloud (suggested: heisenbug) — Usability-testing think-aloud protocol, not a software testing technique here.
+- Service virtualization (suggested: race) — Service virtualization emulates dependencies; it is tooling/test double approach, not a technique.
+
+## 2026-12-07
+
+- Fagan inspection (suggested: leak) — Fagan inspection is a static review process, not exercising software.
+- Software reviews | Software review (suggested: leak) — Software review is static examination, not exercising software; the scope requires exercising it.
+- Domain-to-range ratio (suggested: heisenbug) — Domain-to-range ratio is a metric, not a technique.
+- Semantic decision table (suggested: heisenbug) — Semantic decision table is a knowledge-modelling format, not a testing technique.
+
+## 2026-12-07
+
+- Aspect-oriented (suggested: heisenbug) — Aspect-oriented is a programming paradigm, not a testing technique by itself.
+- Search (suggested: leak) — Bare 'Search' is too generic; it is not a technique name.

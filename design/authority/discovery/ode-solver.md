@@ -1,0 +1,14 @@
+# Authority discovery: ode-solver (Name an ODE solver)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/: head 20/26, bank 38/73, 419 list items. Older versioned snapshot of the same SciML ODE solver list; includes wrapped legacy solvers (ODEInterface dopri5/dop853/seulex/odex, Sundials, ODEPACK)
+  - new to the bank (examples): Neuroblox, Dynamical, DiffEqOperators, Specifying, TsitPap8, Feagin10, Feagin12, Feagin14, Hairer42, RosShamp4, Ros4LStab, ROS34PW1a, ROS34PW1b, LawsonEuler, EPIRK4s3A, EPIRK4s3B, EXPRB53s3, AutoTsit5, AutoVern6, AutoVern7
+- ★ candidate https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/: head 19/26, bank 38/73, 445 list items. DifferentialEquations.jl ODE solver index: hundreds of named algorithms (Tsit5, Vern7, Rodas4, BS3, DP8, CVODE_BDF, LSODA, radau, Feagin, extrapolation methods)
+  - new to the bank (examples): Neuroblox, Dynamical, Specifying, I/O, SteadyStateDiffEq.jl, BoundaryValueDiffEq.jl, DiffEqCallbacks.jl, SimpleDiffEq.jl, DASSL.jl, DASKR.jl, LSODA.jl, ODEInterfaceDiffEq.jl, OrdinaryDiffEqVerner, OrdinaryDiffEqAdamsBashforthMoulton, OrdinaryDiffEqLowStorageRK, OrdinaryDiffEqSSPRK, OrdinaryDiffEqLowOrderRK, OrdinaryDiffEqHighOrderRK, OrdinaryDiffEqFeagin, OrdinaryDiffEqPRK
+- ★ candidate https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods: head 14/26, bank 14/73, 60 list items. Wikipedia list of named Runge–Kutta methods: explicit (Euler, RK4, 3/8 rule, Ralston, Heun, SSPRK3), embedded (RKF45, Bogacki–Shampine, Cash–Karp, Dormand–Princ
+  - new to the bank (examples): Backward Euler, List of Runge–Kutta methods, Numerical methods for partial differential equations, Butcher tableau, trapezoid rule, Fehlberg method, Runge–Kutta–Fehlberg method, Gauss–Legendre quadrature, cubic equation, Rehuel Lobatto, Numerical methods for ordinary differential equations
+- ★ candidate https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html: head 13/26, bank 11/73, 35 list items. R deSolve table of named RK methods (euler, rk2, rk4, rk23bs, rk45dp7, rk45ck, rk78f, irk3r, radau etc.)
+  - new to the bank (examples): method, "rk2", "rk23", "rk34f", "rk45f", "rk45e", "rk78f", varstep, b1, b2, stage, nknots, alpha, beta, rk, ode
+- · https://en.wikipedia.org/wiki/Linear_multistep_method: head 12/26, bank 9/73, 105 list items. Multistep families: Adams–Bashforth, Adams–Moulton, BDF, Nyström, Milne–Simpson, with orders
+- · https://math.ivanovo.ac.ru/dalgebra/Khashin/rk/sh_rk.html: head 2/26, bank 1/73, 36 list items. List of known Runge–Kutta method families with names and orders

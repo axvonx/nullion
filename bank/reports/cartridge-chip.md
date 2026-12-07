@@ -148,3 +148,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Sega mapper (Generic description rather than a named chip; the scope mentions the Sega mapper for Super Street Fighter II only as a sub-kind description, not an entry name (it is also known as SSF2 mapper). A bare label like this is not a name experts use for a specific kind.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): BNROM, Taito TC0190, Taito X1-005, Bandai LZ93D50, Irem G-101, Irem H-3001, Camerica BF9093, MBC5, MBC2, MBC7, HuC-1, HuC-3, MMM01, MBC6, TAMA5, SVP, DPC.
+- Folded into an existing answer as an alias (1): MBC30 -> MBC3.
+- Rejected to design/inbox-rejected/cartridge-chip.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

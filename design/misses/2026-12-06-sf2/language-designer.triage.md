@@ -1,0 +1,1470 @@
+# Missed-guess triage: language-designer.md (2026-12-06)
+
+## language-designer · Name a programming language designer
+
+- 3D Studio (×1): not an answer: A 3D modelling product, not a person or design group.
+- A+ (×1): not an answer: A programming language name, not a designer.
+- A-0 (×1): not an answer: The name of Grace Hopper's early language, not a designer.
+- ABAP (×1): not an answer: A programming language name, not a designer.
+- ABB (×1): not an answer: A company, not a designer.
+- ABC (×1): not an answer: A programming language name, not a designer.
+- ACM Fellow (×1): not an answer: A professional honour, not a designer.
+- ALGAE (×1): not an answer: Not a recognised language designer or designer group.
+- ALGOL (×1): not an answer: A programming language name, not a designer.
+- ALGOL 68 transput (×1): not an answer: A language feature (I/O system), not a designer.
+- ALGOL Simula (×1): not an answer: Language names, not a designer.
+- AMPL (×1): not an answer: A programming language name, not a designer.
+- ANS Forth (×1): not an answer: A language standard, not a designer.
+- ANSI (×1): not an answer: A standards organisation, not a designer.
+- APL (×1): not an answer: A programming language name, not a designer.
+- APL implementers (×1): not an answer: Unnamed implementers, not a named design group.
+- APT (×1): not an answer: A programming language name, not a designer.
+- ARC/Birkbeck Assembler (×1): not an answer: An assembler system, not a designer.
+- ARM architecture (×1): not an answer: A processor architecture, not a designer.
+- AWK (×1): not an answer: A programming language name, not a designer.
+- Aaron Swartz (×1): not an answer: Known for web and internet work, not for designing a programming language.
+- Abraham Karplus (×1): not an answer: Unsure of a language design credit, so not marked as a member.
+- Acorn Computers (×1): not an answer: A computer company, not a designer.
+- Acorn RISC Machine (×1): not an answer: A processor design, not a designer.
+- ActionScript (×1): not an answer: A programming language name, not a designer.
+- Active contour model (×1): not an answer: It is an image-processing model, not a person or design group.
+- Actor (×1): not an answer: It is a concurrency concept, not a person or language designer.
+- Actor Model (×1): not an answer: It is a concurrency model, not a person or language designer.
+- Ada (×1): not an answer: It is a programming language, not a designer; the language was led by Jean Ichbiah's team.
+- Ada 2005 (×1): not an answer: It is a language revision, not a person or design group.
+- Ada 2012 (×1): not an answer: It is a language revision, not a person or design group.
+- Ada 2022 (×1): not an answer: It is a language revision, not a person or design group.
+- Ada ISO 8652:1987 (×1): not an answer: It is a language standard identifier, not a person or design group.
+- Ada Lovelace (×1): not an answer: She wrote an early algorithm but did not design a programming language.
+- Ada compiler (×1): not an answer: It is a tool, not a person or design group.
+- AdaCore (×1): not an answer: It is a company that builds Ada tooling, not a language designer.
+- Adam Back (×1): not an answer: He is known for Hashcash and cryptography, not language design.
+- Adam Dunkels (×1): not an answer: He is known for Contiki and lwIP, which are software systems, not languages.
+- Address programming language (×1): not an answer: I know of no such language, and it is not a person.
+- Adele Goldstine (×1): not an answer: She was an ENIAC programmer, not a language designer.
+- Adi Shamir (×1): not an answer: He is a cryptographer known for RSA, not language design.
+- Adrian Holovaty (×1): not an answer: He co-created the Django framework, which is excluded.
+- Agda (×1): not an answer: It is a language, not a person or design group.
+- AgentSheets (×1): not an answer: It is an educational programming environment, not a person or design group.
+- Agile Manifesto (×1): not an answer: It is a software development document, not a person or language designer.
+- Akinori Yonezawa (×1): **to the Inbox** as Akinori Yonezawa (heisenbug): He led the design of concurrent object-oriented languages such as ABCL.
+- Alan Cooper (×1): **to the Inbox** as Alan Cooper (race): He is credited as the creator of Visual Basic.
+- Alan Cox (×1): not an answer: He is a Linux kernel developer, not a language designer.
+- Alan Mycroft (×1): not an answer: He is known for program analysis research, not for designing a language.
+- Alan Turing (×1): not an answer: He defined the Turing machine but did not design a programming language.
+- Alef (×1): not an answer: Alef is a programming language, not a person who designed one.
+- Alexander Dewdney (×1): not an answer: Known for the Core War and recreational-math columns, not for designing a programming language.
+- Alexander Repenning (×1): not an answer: Known for AgentSheets and visual programming environments, not a recognised language designer; unsure.
+- Alexander Stepanov (×1): not an answer: Created the C++ Standard Template Library, which is a library, not a language.
+- Alexandr Wang (×1): not an answer: Known as a Scale AI executive, not a programming language designer.
+- Alexey Andreevich Lyapunov (×1): not an answer: Known for mathematical stability theory and early cybernetics, not for designing a programming language.
+- Alexey Pajitnov (×1): not an answer: Creator of the game Tetris, not a programming language designer.
+- Algol 60 (×1): not an answer: A programming language, not a person.
+- Algol 68 (×1): not an answer: A programming language, not a person.
+- Algorithms (×1): not an answer: A general concept, not a person.
+- Alick Glennie (×1): **to the Inbox** as Alick Glennie (race): Created Autocode, an early programming language for the Manchester Mark 1 in 1952.
+- Allaire (×1): not an answer: A software company, not a person, and it did not design a language as a named designer.
+- Allan Alcorn (×1): not an answer: Designer of the video game Pong, not a programming language.
+- Allen Holub (×1): not an answer: Known as an author on software design, not a language designer.
+- Allen Newell (×1): **to the Inbox** as Allen Newell (race): Co-designed the Information Processing Language (IPL) with Shaw and Simon in the 1950s.
+- Alloy (×1): not an answer: A specification language, not a person or design group.
+- Alloy Analyzer (×1): not an answer: A tool for the Alloy language, not a person or language designer.
+- Alma-0 (×1): not an answer: A programming language, not a person.
+- Alonzo Church (×1): not an answer: Developed the lambda calculus, a formal system, but did not design a programming language.
+- Alphabet Blocks (×1): not an answer: Not a person or a programming language designer.
+- Alphabetical (×1): not an answer: Not a person or a programming language designer.
+- Alphabetical Categorical Chronological Generational (×1): not an answer: Not a person or a programming language designer.
+- Alsys (×1): not an answer: A company that made Ada compilers, not a person or language designer.
+- Altair BASIC (×1): not an answer: A BASIC implementation, not a person.
+- Amir Pnueli (×1): not an answer: Known for temporal logic and program verification, not for designing a programming language.
+- Amir Taaki (×1): not an answer: Known for Bitcoin and Dark Wallet work, not for designing a programming language.
+- Analytical Engine (×1): not an answer: A mechanical computer designed by Babbage, not a person or design group who designed a language.
+- Andi Gutmans (×1): not an answer: Co-created the Zend Engine for PHP, an implementation rather than the language design, so this is excluded as a compiler or engine author.
+- Andre LaMothe (×1): not an answer: Known as a game programming author, not a language designer.
+- Andrei Alexandrescu (×1): **to the Inbox** as Andrei Alexandrescu (leak): Co-designed the D programming language with Walter Bright.
+- Andrej Karpathy (×1): not an answer: Known for deep learning education and research, not language design.
+- Andrew Appel (×1): not an answer: Known as a compiler author and textbook writer, not a language designer.
+- Andrew Braybrook (×1): not an answer: Known as a video game developer, such as Uridium.
+- Andrew Fluegelman (×1): not an answer: Known as the author of the PC-Talk communications program.
+- Andrew Gordon (×1): not an answer: Too ambiguous to identify a specific programming language designer.
+- Andrew Koenig (×1): not an answer: Known as a C++ expert and writer, not a language designer.
+- Andrew Phillips (×1): not an answer: Too ambiguous to identify a specific programming language designer.
+- Andrew R. Koenig (×1): not an answer: Known as a C++ expert and writer, not a language designer.
+- Andrew Tanenbaum (×1): not an answer: Known for MINIX and operating systems work, not for designing a programming language.
+- Andrew Tridgell (×1): not an answer: Known for Samba and rsync, not language design.
+- Andries Brouwer (×1): not an answer: Known for Linux man pages and documentation, not language design.
+- Andy Hertzfeld (×1): not an answer: Known for early Macintosh system software, not language design.
+- Andy Rubin (×1): not an answer: Known as a co-founder of Android, not a language designer.
+- Andy Wellings (×1): not an answer: Known as an academic in real-time systems, not a language designer.
+- Anne Veling (×1): not an answer: Not a recognised programming language designer.
+- Antonio Maschio (×1): not an answer: Not a recognised programming language designer.
+- Apache HTTP Server (×1): not an answer: A web server, not a person or design group who designed a language.
+- Apache Hadoop (×1): not an answer: A distributed computing framework, not a person or language designer.
+- Apache Lucene (×1): not an answer: A search library, not a person or language designer.
+- Apache Nutch (×1): not an answer: A web crawler project, not a person or language designer.
+- Apache Spark (×1): not an answer: Apache Spark is a data-processing framework, not a programming language.
+- Apollo program (×1): not an answer: The Apollo program was a NASA spaceflight effort, not a programming language or a language design group.
+- Apple Computer (×1): not an answer: A company that sponsored some language work does not count as a named design group for a language.
+- Apple III Microsoft BASIC (×1): not an answer: This is a garbled mix of hardware and a language product, not a designer.
+- Apple Inc (×1): not an answer: A company that sponsored some language work does not count as a named design group for a language.
+- AppleScript (×1): not an answer: AppleScript is a programming language, not a designer.
+- Applesoft BASIC (×1): not an answer: Applesoft BASIC is a programming language, not a designer.
+- Applesoft II BASIC (×1): not an answer: Applesoft II BASIC is a programming language, not a designer.
+- Applesoft III (×1): not an answer: Applesoft III is a programming language, not a designer.
+- Argonne National Laboratory (×1): not an answer: A research laboratory, not a named language design group.
+- ArkTS (×1): not an answer: ArkTS is a programming language, not a designer.
+- Armin Ronacher (×1): not an answer: Known for Flask and Jinja, not for designing a programming language.
+- Arthur Burks (×1): not an answer: Known for computer architecture work, not for designing a programming language.
+- Artificial Intelligence (×1): not an answer: A field of study, not a programming language designer.
+- Artificial intelligence (×1): not an answer: A field of study, not a programming language designer.
+- Arvind Mithal (×1): the model's name 'Arvind' is already in the bank: Arvind (Arvind Mithal) co-designed the dataflow languages Id and pH at MIT.
+- AspectJ (×1): not an answer: AspectJ is an aspect-oriented language extension, not a designer.
+- Assembly (×1): not an answer: Assembly is a family of low-level languages, not a designer.
+- AssemblyScript (×1): not an answer: AssemblyScript is a programming language, not a designer.
+- AtScript (×1): not an answer: AtScript is a programming language, not a designer.
+- Ateji (×1): not an answer: Ateji PX is a programming language, not a designer.
+- Atlas Autocode (×1): not an answer: Atlas Autocode is a programming language, not a designer.
+- Audrey "Autrijus" Tang (×1): not an answer: Known for Perl 6 implementation work, but her role as a language designer is not clearly established.
+- Autocode (×1): not an answer: Autocode is a family of programming languages, not a designer.
+- Avie Tevanian (×1): not an answer: Known for the Mach kernel and Apple OS work, not for designing a programming language.
+- BACAIC (×1): not an answer: Unsure whether this is a real named language with a designer I can cite.
+- BASIC (×1): not an answer: BASIC is a language, not a person or design group.
+- BASIC Visual Basic classic (×1): not an answer: This names a language or product, not a designer.
+- BBN (×1): not an answer: BBN is a company, not a named design group for a language.
+- BCPL (×1): not an answer: BCPL is a language, not a designer.
+- BLISS (×1): not an answer: BLISS is a language, not a designer.
+- Baby Modula-3 (×1): not an answer: This is a language or dialect, not a designer.
+- Backus–Naur form (×1): not an answer: This is a notation, not a person or design group.
+- Ballerina (×1): not an answer: Ballerina is a language, not a designer.
+- Barbara G. Ryder (×1): not an answer: She is known for program analysis and compiler research, not for designing a language.
+- Bard's Tale III (×1): not an answer: This is a video game.
+- Barry J. Mailloux (×1): **to the Inbox** as Barry J. Mailloux (race): He was a principal designer of ALGOL 68 in the IFIP Working Group 2.1 team.
+- Bash (×1): not an answer: Bash is a shell, not a designer.
+- Basic Assembly Language (×1): not an answer: This is a language, not a designer.
+- Bauer–Fike theorem (×1): not an answer: This is a mathematical theorem.
+- Bayesian filter (×1): not an answer: This is a statistical technique.
+- Before 1950 (×1): not an answer: This is a date, not a person.
+- Begriffsschrift (×1): not an answer: This is Frege's notation, a work rather than a person.
+- Bell Laboratories (×1): not an answer: This is an organisation rather than a named design group for a language.
+- Bell Labs (×1): not an answer: This is an organisation rather than a named design group for a language.
+- Ben Horowitz (×1): not an answer: He is a venture capitalist, not a language designer.
+- Ben Rudiak-Gould (×1): not an answer: Unsure of any language he designed.
+- Ben Russell (×1): not an answer: Unsure of any language he designed.
+- Benjamin C. Pierce (×1): **to the Inbox** as Benjamin C. Pierce (race): He co-designed the Pict language with David Turner and is a leading type-systems researcher.
+- Benjamin Fry (×1): **to the Inbox** as Benjamin Fry (race): He co-created the Processing language with Casey Reas.
+- Beowulf clustering (×1): not an answer: A parallel-computing technique, not a person or group who designed a language.
+- Bernard Vauquois (×1): not an answer: A computational linguist known for machine translation, not a programming language designer.
+- Bert Bos (×1): not an answer: Co-creator of CSS, a style sheet language rather than a programming language.
+- Bert Sutherland (×1): not an answer: Computer scientist not known for designing a programming language.
+- Beta (×1): not an answer: A language itself, not a person or design group.
+- Betty Holberton (×1): not an answer: Early ENIAC and UNIVAC programmer known for sort-merge tools, not for designing a language.
+- Bill Atkinson (×1): not an answer: Creator of QuickDraw and HyperCard, which are not programming languages he designed.
+- Bill Gates (×1): not an answer: Co-wrote Microsoft BASIC's interpreter, which counts as implementation rather than language design.
+- Bill Gosper (×1): not an answer: Known for HAKMEM and symbolic math work, not for designing a programming language.
+- Bill Joy (×1): **to the Inbox** as Bill Joy (race): Designed the C shell (csh), a scripting language, though he is better known for vi and BSD Unix.
+- Bill Schelter (×1): not an answer: Maxima and GCL developer, not a language designer.
+- Binary prefixes (×1): not an answer: A units convention, not a person or group.
+- Bird–Meertens formalism (×1): not an answer: A theory of program derivation, not a person or group.
+- Blake Ross (×1): not an answer: Firefox co-creator, not a language designer.
+- Blizzard Entertainment (×1): not an answer: A game company, not a language designer.
+- Bloomberg L.P (×1): not an answer: A financial data company, not a person or group that designed a programming language.
+- BlueJ (×1): not an answer: A teaching IDE, not a language designer.
+- Bo Jangeborg (×1): not an answer: Not reliably known as a programming language designer.
+- Bob Bemer (×1): **to the Inbox** as Bob Bemer (race): Contributed to COBOL's design and standardization, alongside his ASCII work.
+- Bob Frankston (×1): not an answer: VisiCalc co-creator, not a language designer.
+- Bob Kahn (×1): not an answer: TCP/IP co-designer, not a language designer.
+- Bob Miner (×1): not an answer: Oracle co-founder, not a language designer.
+- Bob Sabiston (×1): not an answer: Rotoscoping software developer, not a language designer.
+- Bob Scheifler (×1): not an answer: X Window System developer, not a language designer.
+- Bob Sproull (×1): not an answer: Xerox PARC graphics researcher, not a language designer.
+- Bob Truel (×1): not an answer: No known programming language designer by this name.
+- Bob Wallace (×1): not an answer: No known programming language designer by this name.
+- Boehm unnamed coding system (×1): **to the Inbox** as Corrado Böhm (race): Böhm designed early languages such as P'' in his 1951 work, though the guess names only an unnamed system.
+- Boo (×1): not an answer: Boo is a language, not a person, and the guess names no designer.
+- Borland (×1): not an answer: Borland is a company, not a person or named design group that designed a language.
+- Borland Pascal (×1): not an answer: This is a language product, not a designer.
+- Bosque (×1): not an answer: Bosque is a language, not a designer.
+- Bourne Shell (×1): not an answer: This is a shell, not a designer; the designer is Stephen Bourne.
+- Bourne shell (×1): not an answer: This is a shell, not a designer; the designer is Stephen Bourne.
+- Boyd Munro (×1): not an answer: No known programming language designer by this name.
+- Brad A. Myers (×1): not an answer: Known for HCI and programming-tool research, not as a language designer.
+- Brad Fitzpatrick (×1): not an answer: Known for LiveJournal and memcached, not for designing a language.
+- Brainfuck (×1): not an answer: Brainfuck is a language, not a designer; its designer is Urban Müller.
+- Bram Cohen (×1): not an answer: Known for BitTorrent, not for designing a programming language.
+- Bram Moolenaar (×1): not an answer: Known for Vim, which is an editor, not a language he designed.
+- Brendan Gregg (×1): not an answer: Known for performance analysis tools, not language design.
+- Bri Holt (×1): not an answer: No known programming language designer by this name.
+- Brian Behlendorf (×1): not an answer: Known for Apache web server work, not language design.
+- Brian Cantwell Smith (×1): **to the Inbox** as Brian Cantwell Smith (heisenbug): He designed the reflective Lisp dialect 3-Lisp.
+- Brian Fox (×1): **to the Inbox** as Brian Fox (race): He wrote GNU Bash, a shell scripting language.
+- Brian Harris (×1): not an answer: No known programming language designer by this name.
+- Brian Randell (×1): not an answer: Known for computing history and Colossus research, not language design.
+- Brian Silverman (×1): **to the Inbox** as Brian Silverman (race): He co-led the MIT team that designed the Scratch programming language.
+- Brian Thompson (×1): not an answer: No known programming language designer by this name.
+- Bright Star Technology (×1): not an answer: This is a company name, not a person or design group.
+- Bruce Arden (×1): not an answer: Known for Michigan computing administration, not for designing a programming language.
+- Bruce Artwick (×1): not an answer: Known for creating Microsoft Flight Simulator, not a programming language.
+- Bruce Nelson (×1): not an answer: No well-known programming language design credit for a person by this name.
+- Bruce Perens (×1): not an answer: Known for open-source licensing and Debian work, not language design.
+- Bruce Wilcox (×1): not an answer: Known for the ChatScript chatbot engine, not a programming language.
+- Bézier curve (×1): not an answer: A mathematical curve, not a person who designed a language.
+- Bézier surface (×1): not an answer: A mathematical surface, not a person who designed a language.
+- Böhm's language (×1): the model's name 'Corrado Böhm' is **in the Inbox only: still rejected in play**: Names Corrado Böhm, who designed the P'' language, though the guess is phrased as a language.
+- C Traps and Pitfalls (×1): not an answer: A book by Andrew Koenig about C, not a language designer.
+- C with Classes (×1): not an answer: An early name for C++, which is a language rather than a designer.
+- C# (×1): not an answer: A programming language, not a person who designed one.
+- C++ (×1): not an answer: A programming language, not a person who designed one.
+- C++03 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C++11 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C++14 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C++17 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C++20 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C++23 (×1): not an answer: A C++ standard revision, not a person who designed a language.
+- C11 (×1): not an answer: A C standard revision, not a person who designed a language.
+- C17 (×1): not an answer: A C standard revision, not a person who designed a language.
+- C23 (×1): not an answer: A C standard revision, not a person who designed a language.
+- C90 (×1): not an answer: A C standard revision, not a person who designed a language.
+- C99 (×1): not an answer: A C standard revision, not a person who designed a language.
+- CBASIC (×1): not an answer: A BASIC implementation, not a person who designed a language.
+- CII Honeywell Bull (×1): not an answer: A computer company and hardware line, not a language designer.
+- CL (×1): not an answer: Common Lisp is a language, not a person or design group.
+- CLIPPER (×1): not an answer: Clipper is a dBase compiler and language, not a designer.
+- CLU (×1): not an answer: CLU is a language; its designers (e.g., Barbara Liskov) are not named here.
+- COBOL (×1): not an answer: COBOL is a programming language, not a designer.
+- COMAL (×1): not an answer: COMAL is a programming language, not a designer.
+- COMIT (×1): not an answer: COMIT is a programming language, not a designer.
+- COMPOOL (×1): not an answer: COMPOOL is a data-definition language, not a designer.
+- COMTRAN (×1): not an answer: COMTRAN is a programming language, not a designer.
+- CORAL (×1): not an answer: CORAL is a programming language, not a designer.
+- COWSEL (×1): not an answer: COWSEL is a programming language, not a designer.
+- CSS (×1): not an answer: CSS is a style sheet language, not a programming language, and not a person.
+- CUDA (×1): not an answer: CUDA is a parallel computing platform, not a designer.
+- CYK parsing algorithm (×1): not an answer: It is an algorithm, not a person or design group who designed a language.
+- Cadence Design Systems (×1): not an answer: It is a company, and not clearly a named design group for a language.
+- California Institute of Technology (×1): not an answer: It is an institution, not a person or design group.
+- Calvin Mooers (×1): **to the Inbox** as Calvin Mooers (race): He designed the TRAC and COMIT string-processing languages.
+- Caml (×1): not an answer: Caml is a programming language, not a designer.
+- Camlp4 (×1): not an answer: Camlp4 is a preprocessor tool, not a designer.
+- Cangjie (×1): not an answer: Cangjie is a programming language (and an input method), not a designer.
+- Canon Cat (×1): not an answer: Canon Cat is a computer product, not a designer.
+- Carbon (×1): not an answer: Carbon is a programming language, not a designer.
+- Cardano (×1): not an answer: Cardano is a blockchain platform, not a language designer.
+- Carl Adam Petri (×1): not an answer: He is known for Petri nets, not for designing a programming language.
+- Carnegie Mellon University (×1): not an answer: It is an institution, not a person or design group.
+- Carroll Morgan (×1): not an answer: He is known for refinement calculus, and I am not confident he led a programming language design.
+- Cascading Style Sheets (×1): not an answer: CSS is a style sheet language, not a person or design group.
+- Casey Reas (×1): **to the Inbox** as Casey Reas (race): Co-designed the Processing programming language with Ben Fry.
+- Categorical (×1): not an answer: Not a person or design group.
+- Category (×1): not an answer: Not a person or design group.
+- Category:Programming language researchers (×1): not an answer: A Wikipedia category, not a person or design group.
+- Catmull–Rom spline (×1): not an answer: A mathematical curve, not a person or design group.
+- Cecil (×1): not an answer: Cecil is a programming language, not a designer; its designer is Craig Chambers.
+- Centrum Wiskunde & Informatica (×1): not an answer: A research institute; not a named design group for a specific language.
+- Ceylon (×1): not an answer: A programming language, not a person or design group.
+- Chan's algorithm (×1): not an answer: A convex hull algorithm, not a person or design group.
+- Chapel (×1): not an answer: A programming language, not a person or design group.
+- Charles Babbage (×1): not an answer: Designed the Analytical Engine but not a named programming language.
+- Charles Babbages (×1): not an answer: Misspelling of Charles Babbage, who is not a named language designer.
+- Charles H. Lindsey (×1): not an answer: Known for ALGOL 68 work, but his design role is unclear.
+- Charles Katz (×1): not an answer: Not a known programming language designer.
+- Charles Petzold (×1): not an answer: Known as a writer on Windows programming, not a language designer.
+- Charles Simonyi (×1): not an answer: Known for Hungarian notation and software tools, not a programming language design.
+- Chase Roycroft (×1): not an answer: Not a known programming language designer.
+- Cher Scarlett (×1): not an answer: Known as a developer advocate, not a language designer.
+- Chris Barker (×1): not an answer: Not a known programming language designer.
+- Chris Sawyer (×1): not an answer: Known for RollerCoaster Tycoon, not a language designer.
+- Chris Tomic (×1): not an answer: Not a known programming language designer.
+- Chris Wanstrath (×1): not an answer: Co-founder of GitHub, not a language designer.
+- Chronological (×1): not an answer: Not a person or design group.
+- Cicely Popplewell (×1): not an answer: Associated with ALGOL 68 standards work, but her design role is unclear.
+- City College (×1): not an answer: An educational institution, not a person or design group who designed a language.
+- Claire (×1): not an answer: Not a recognised programming language designer.
+- Clarion (×1): not an answer: A programming language, not a person or design group.
+- Clascal (×1): not an answer: A language name, not a designer, and not a known language.
+- Claude Shannon (×1): not an answer: Known for information theory, not for designing a programming language.
+- Clean (×1): not an answer: A programming language name, not a person or design group.
+- Cliff Jones (×1): not an answer: Known for VDM and formal methods, but I am unsure he led the design of a programming language.
+- Cliff L. Biffle (×1): not an answer: Not known as the designer of a programming language.
+- Cliff Shaw (×1): **to the Inbox** as Cliff Shaw (heisenbug): J. Clifford Shaw co-designed IPL with Newell and Simon and co-created JOSS.
+- Clive Gifford (×1): not an answer: A children's non-fiction author, not a language designer.
+- Clojure (×1): not an answer: A programming language name, not a person or design group.
+- Cobra (×1): not an answer: A programming language name, not a person or design group.
+- CoffeeScript (×1): not an answer: A programming language name, not a person or design group.
+- ColdFusion (×1): not an answer: A programming language or platform name, not a person or design group.
+- Colin Simpson (×1): not an answer: Not a recognised programming language designer.
+- Colossal Cave Adventure (×1): not an answer: A text adventure game, not a person or design group.
+- Columbia University (×1): not an answer: An institution, not a person or design group.
+- Combined Programming Language (×1): not an answer: A programming language, not a person or design group.
+- Commodore BASIC (×1): not an answer: A language implementation, not a person or design group.
+- Common Lisp (×1): not an answer: A programming language name, not a person or design group.
+- Comparison (×1): not an answer: Not a programming language designer.
+- Comparison Timeline History (×1): not an answer: Not a programming language designer.
+- Compiler Description Language (×1): not an answer: A language name, not a person or design group.
+- Component Pascal (×1): not an answer: A programming language name, not a person or design group.
+- Computer Pioneer Award (×1): not an answer: An award, not a person or design group.
+- Computer science (×1): not an answer: A field of study, not a person or design group.
+- Computer-aided design (×1): not an answer: A category of software, not a person.
+- Computing (×1): not an answer: A broad field, not a person.
+- Concrete Mathematics (×1): not an answer: A textbook by Graham, Knuth and Patashnik, not a language designer.
+- Concurrent Haskell (×1): not an answer: An extension of a language, not a person.
+- Concurrent Pascal (×1): not an answer: A programming language, not a person.
+- Constantin Sotiropoulos (×1): not an answer: Not a known programming language designer.
+- CorVision (×1): not an answer: A product name, not a language designer.
+- Corbin Simpson (×1): not an answer: Known for PyPy-related work, not as a language designer.
+- Cordell Green (×1): not an answer: Known for program synthesis and theorem proving, not for designing a language.
+- Cornelis H. A. Koster (×1): **to the Inbox** as Cornelis H. A. Koster (race): Co-designed ALGOL 68 and designed the CDL compiler-description language.
+- Cornelis H.A. Koster (×1): already added to the Inbox earlier in this run: Same person as Cornelis H. A. Koster, co-designer of ALGOL 68 and creator of CDL.
+- Corrado Böhm (×1): already added to the Inbox earlier in this run: Designed the P'' language used in the Böhm–Jacopini structured programming result.
+- Courant Institute of Mathematical Sciences (×1): not an answer: A research institution, not a person.
+- Craig Federighi (×1): not an answer: Apple executive associated with Swift, but not its designer.
+- Craig McClanahan (×1): not an answer: Known for Apache Struts and Tomcat work, not a language.
+- Craig Reynolds (×1): not an answer: Known for boids and computer animation, not a language.
+- Cray (×1): not an answer: A supercomputer company, not a person.
+- Cryptography (×1): not an answer: A field of study, not a person.
+- Cryptol (×1): not an answer: A programming language, not a person.
+- Crystal (×1): not an answer: A programming language, not a person.
+- Cuneiform (×1): not an answer: An ancient writing system, not a person.
+- Curl (×1): not an answer: A programming language, not a person.
+- Cyclone (×1): not an answer: A programming language, not a person.
+- Cython (×1): not an answer: A programming language, not a person.
+- D. Richard Hipp (×1): not an answer: Known for SQLite, a database engine, not for designing a programming language.
+- D.G. Jones (×1): not an answer: No known programming language designer by this name.
+- DCL (×1): not an answer: A command language (DIGITAL Command Language), not a person or design group.
+- DEC (×1): not an answer: A company (Digital Equipment Corporation), not a person or named design group.
+- DIBOL (×1): not an answer: A programming language, not a person.
+- DOM Inspector (×1): not an answer: A Firefox developer tool, not a person or language designer.
+- DOS family (×1): not an answer: A family of operating systems, not a person.
+- DSSSL (×1): not an answer: A document style specification standard, not a person.
+- Dafny (×1): not an answer: A programming language, not a person.
+- Dahl–Nygaard Prize (×1): not an answer: An award, not a person.
+- Damien Doligez (×1): not an answer: Known for OCaml runtime and garbage collector work, not as a principal language designer; unsure.
+- Dan Bricklin (×1): not an answer: Co-created VisiCalc, a spreadsheet, not a programming language.
+- Dan Farmer (×1): not an answer: Known for security tools such as SATAN, not language design.
+- Dan Ingalls (×1): **to the Inbox** as Dan Ingalls (race): Principal designer and implementer of Smalltalk at Xerox PARC.
+- Daniel B. Cristofani (×1): not an answer: Esolang documenter, not the designer of brainfuck or another language.
+- Daniel Bobrow (×1): **to the Inbox** as Daniel G. Bobrow (race): Lisp designer involved in Interlisp, CommonLoops and the Common Lisp Object System.
+- Daniel Brockman (×1): not an answer: No known programming language designer by this name.
+- Daniel D. McCracken (×1): not an answer: Known as a textbook author on Fortran and programming, not a language designer.
+- Daniel G. Bobrow (×1): already added to the Inbox earlier in this run: Lisp designer involved in Interlisp, CommonLoops and the Common Lisp Object System.
+- Daniel Ha (×1): not an answer: No known programming language designer by this name.
+- Daniel J. Bernstein (×1): not an answer: Known for cryptography and qmail, not for designing a programming language.
+- Daniel Jackson (×1): **to the Inbox** as Daniel Jackson (race): Designed the Alloy modelling language at MIT.
+- Daniel P. Friedman (×1): not an answer: Known for Scheme textbooks and papers; not clearly a language designer, so unsure.
+- Daniel Siewiorek (×1): not an answer: Known for computer architecture and reliability research, not language design.
+- Danielle Bunten Berry (×1): not an answer: Known as a video game designer (M.U.L.E.), not a programming language designer.
+- DarkBASIC (×1): not an answer: A BASIC-derived product from Dark Basic Software, not a person or named design group.
+- Dart (×1): not an answer: Dart is a programming language, not a person or design group.
+- Dartmouth College (×1): not an answer: An institution; the BASIC designers were individuals at Dartmouth, not the college itself.
+- Dataflow programming (×1): not an answer: A programming paradigm, not a person or design group.
+- Dave Cutler (×1): not an answer: Led Windows NT and VMS work, not a programming language design.
+- Dave Hyatt (×1): not an answer: Known for WebKit and Safari, not for designing a programming language.
+- Dave Winer (×1): not an answer: Known for outliners, RSS and XML-RPC, not for designing a programming language.
+- David A. Huffman (×1): not an answer: Known for Huffman coding, not for designing a programming language.
+- David A. Moon (×1): **to the Inbox** as David A. Moon (race): Co-designed Lisp Machine Lisp and was a major contributor to Common Lisp.
+- David Bradley (×1): not an answer: No known programming language design associated with this name.
+- David Canfield Smith (×1): not an answer: Created Pygmalion, a visual programming system, but unsure it counts as a language design.
+- David Chaum (×1): not an answer: Known for cryptography such as digital cash, not programming language design.
+- David Filo (×1): not an answer: Yahoo co-founder, not a programming language designer.
+- David Gries (×1): not an answer: Known for programming methodology texts, not for designing a programming language.
+- David J. Wheeler (×1): not an answer: Known for EDSAC subroutine work, not clearly for designing a programming language.
+- David Kuck (×1): not an answer: Known for parallel computing tools, not clearly for designing a programming language.
+- David Luckham (×1): **to the Inbox** as David Luckham (race): Designed the Rapide architecture description language at Stanford.
+- David Madore (×1): not an answer: A mathematician, not a programming language designer.
+- David May (×1): **to the Inbox** as David May (race): Led the design of the occam language at Inmos alongside the transputer.
+- David Park (×1): not an answer: Known for concurrency theory, not for designing a programming language.
+- David Parnas (×1): not an answer: Known for information hiding and modularity, not for designing a programming language.
+- David Roberts (×1): not an answer: Too generic a name with no known programming language design.
+- David Sayre (×1): not an answer: Associated with Fortran work at IBM, but not clearly as a language designer.
+- David Warren (×1): **to the Inbox** as David H. D. Warren (race): Designed the Warren Abstract Machine and was a key figure in Edinburgh Prolog.
+- David Wheeler (×1): not an answer: Known for EDSAC initial orders and subroutines, not clearly for designing a programming language.
+- Davie Janeway (×1): not an answer: Not a known programming language designer.
+- Delphi (×1): not an answer: A language and IDE, not a person or design group.
+- Design Patterns (×1): not an answer: A book about software design, not a person.
+- Dexter Kozen (×1): not an answer: Known for theoretical computer science work, not for designing a programming language.
+- Diagram & history of programming languages (×1): not an answer: A reference diagram or document, not a person.
+- Dick Lathwell (×1): not an answer: Not a recognised programming language designer.
+- Digital Mars (×1): not an answer: A compiler vendor, not a language designer.
+- Digital Research (×1): not an answer: A software company known for CP/M, not a language designer.
+- Dijkstra Prizes (×1): not an answer: An award, not a person or design group.
+- Dijkstra's algorithm (×1): not an answer: A graph algorithm, not a person.
+- Dines Bjørner (×1): **to the Inbox** as Dines Bjørner (heisenbug): Co-led design of the VDM and RAISE formal specification languages.
+- Direct functions (×1): not an answer: Not a person or design group.
+- Donald Becker (×1): not an answer: Known for Linux network drivers, not language design.
+- Donald D. Chamberlin (×1): **to the Inbox** as Donald D. Chamberlin (leak): Co-designed SEQUEL, the precursor of SQL.
+- Donald E. Knuth (×1): the model's name 'Donald Knuth' is already in the bank: Designed the MIX and MMIX assembly languages and the WEB literate programming system.
+- Donald Haderle (×1): not an answer: Known for IBM database work, not language design.
+- Donald R. Woods (×1): not an answer: Not a recognised programming language designer.
+- Doug Bell (×1): not an answer: Not a recognised programming language designer.
+- Doug Cutting (×1): not an answer: Created Lucene and Hadoop, not a programming language.
+- Doug Lea (×1): not an answer: Known for concurrency libraries, not language design.
+- Douglas Engelbart (×1): not an answer: Known for the mouse and NLS, not a programming language.
+- Douglas McIlroy (×1): not an answer: Known for Unix pipes and the M4 macro processor, not language design.
+- Douglas T. Ross (×1): **to the Inbox** as Douglas T. Ross (heisenbug): Designed the APT and AED programming languages.
+- Draco (×1): not an answer: A domain-specific language, not a person.
+- Dragon Book (×1): not an answer: A compilers textbook, not a person.
+- Dragon Wars (×1): not an answer: A video game, not a person or design group.
+- Dries Buytaert (×1): not an answer: Created the Drupal CMS, not a programming language.
+- Duke Nukem 3D (×1): not an answer: A video game.
+- Dungeon Master (×1): not an answer: A video game.
+- Dwarf Fortress (×1): not an answer: A video game.
+- Dylan (×1): not an answer: Names a language rather than a designer.
+- E-Toys (×1): not an answer: Names an educational programming environment rather than a designer.
+- EATCS award (×1): not an answer: An award, not a person or design group.
+- ECMA (×1): not an answer: A standards body that standardised languages, not a language design group.
+- ECMAScript (×1): not an answer: Names a language rather than a designer.
+- EDSAC Initial Orders (×1): not an answer: A loader routine, not a designer.
+- ENIAC Short Code (×1): not an answer: Names a language rather than a designer.
+- ENIAC coding system (×1): not an answer: Names a system rather than a designer.
+- ESPOL (×1): not an answer: Names a language rather than a designer.
+- EXAPT (×1): not an answer: Names a language rather than a designer.
+- Ed Oates (×1): not an answer: Not a known programming language designer.
+- Edgar F. Codd (×1): **to the Inbox** as Edgar F. Codd (race): Designed the ALPHA data sublanguage, though he is best known for the relational model.
+- Edinburgh IMP (×1): not an answer: Names a system rather than a designer.
+- Edinburgh University (×1): not an answer: An institution, not a person or design group.
+- Editing Generator (×1): not an answer: Not a recognised programming language designer.
+- Edward Snowden (×1): not an answer: Not a programming language designer.
+- Edwin Catmull (×1): not an answer: Known for computer graphics, not language design.
+- Eiffel (×1): not an answer: Names a language rather than a designer.
+- Eiiti Wada (×1): not an answer: Unsure of a language design role, so not accepted.
+- Electronika 60 (×1): not an answer: A computer, not a designer.
+- Elixir (×1): not an answer: Elixir is a programming language, not a person or design group.
+- Elizabeth Rather (×1): not an answer: She is known for Forth implementation and standardization work, not for designing the language.
+- Elm (×1): not an answer: Elm is a programming language, not a designer.
+- Elon Gasper (×1): not an answer: No known language designer by this name; appears to be a misspelling or joke.
+- Elon Musk (×1): not an answer: Not a programming language designer.
+- Emily Short (×1): not an answer: Interactive fiction author, not a programming language designer.
+- Emina Torlak (×1): **to the Inbox** as Emina Torlak (heisenbug): Co-designed Rosette, a solver-aided programming language built on Racket.
+- Epic Games (×1): not an answer: A company rather than a named design group, and unclear as a designer of Verse.
+- Epigram (×1): not an answer: Epigram is a programming language, not a designer.
+- Eqn (×1): not an answer: A troff preprocessor for typesetting equations, not a programming language designer.
+- Eric Allman (×1): not an answer: Known for sendmail and syslog, not for designing a programming language.
+- Eric Bina (×1): not an answer: Co-creator of the Mosaic browser, not a language designer.
+- Eric Hehner (×1): not an answer: Known for programming theory work; no clear language design credit.
+- Eric S. Raymond (×1): not an answer: Open-source advocate, not a programming language designer.
+- Eric Schmidt (×1): not an answer: Business executive, not a programming language designer.
+- Erich Gamma (×1): not an answer: Known for design patterns and Eclipse, not for designing a programming language.
+- Ericsson (×1): not an answer: A company where Erlang was developed, not a named design group.
+- Erik Meijer (×1): **to the Inbox** as Erik Meijer (race): Co-designed the Cω (C-omega) programming language.
+- Erlang (×1): not an answer: Erlang is a programming language, not a designer.
+- Erlang Elixir (×1): not an answer: Not a person or design group; a mashup of two language names.
+- Ethereum (×1): not an answer: A blockchain platform, not a programming language designer.
+- Ettore Marmo (×1): not an answer: No known programming language design credit.
+- EuLisp (×1): not an answer: EuLisp is a programming language, not a designer.
+- Euclid (×1): not an answer: The ancient mathematician, not a programming language designer.
+- Euler (×1): not an answer: The mathematician Leonhard Euler, not a programming language designer.
+- Euphoria (×1): not an answer: A programming language, not a person or design group who designed one.
+- Evan Williams (×1): not an answer: Known for Blogger and Twitter, not for designing a programming language.
+- Evans & Sutherland (×1): not an answer: A computer graphics company, not a language designer.
+- Excel formulas (×1): not an answer: A spreadsheet feature, not a person or design group.
+- Extreme programming (×1): not an answer: A software development methodology, not a person or language designer.
+- F# (×1): not an answer: A programming language, not a person or design group.
+- F* (×1): not an answer: A programming language, not a person or design group.
+- FACT (×1): not an answer: A programming language, not a person or design group.
+- FARGO (×1): not an answer: A programming language, not a person or design group.
+- FORTRAN (×1): not an answer: A programming language, not a person or design group.
+- FP (×1): not an answer: A programming language, not a person or design group.
+- Fabrice Bellard (×1): not an answer: Created TCC, QEMU and FFmpeg, but no programming language.
+- Facebook (×1): not an answer: A company, not a person or design group who designed a language.
+- Factor (×1): not an answer: A programming language, not a person or design group.
+- Fantom (×1): not an answer: A programming language, not a person or design group.
+- Fernando J. Corbató (×1): not an answer: Led CTSS and Multics, but did not design a programming language.
+- Flapjax (×1): not an answer: A programming language, not a person or design group.
+- Fletcher R. Jones (×1): not an answer: No known connection to designing a programming language.
+- Forth (×1): not an answer: A programming language, not a person or design group, though Charles Moore designed it.
+- Fortran (×1): not an answer: A programming language, not a person or design group.
+- Fortran 2008 (×1): not an answer: A language standard revision, not a person or design group.
+- Fortran 2018 (×1): not an answer: A language standard revision, not a person or design group.
+- Fortran 2023 (×1): not an answer: A language standard revision, not a person or design group.
+- Fortran 77 (×1): not an answer: A language standard revision, not a person or design group.
+- Fortress (×1): not an answer: A programming language, not a person or design group.
+- Frances Allen (×1): not an answer: Computer scientist known for compiler optimization work, not for designing a programming language.
+- Frances Spence (×1): not an answer: ENIAC programmer, not a programming language designer.
+- Frank Ostrowski (×1): not an answer: No known programming language design by this person.
+- Franz Lisp (×1): not an answer: A Lisp implementation, not a person or design group.
+- François Lionet (×1): not an answer: Not reliably known as a programming language designer.
+- Fred B. Schneider (×1): not an answer: Computer security researcher, not a language designer.
+- Freddy II (×1): not an answer: Not a recognised programming language designer.
+- Fredrik Neij (×1): not an answer: Co-founder of The Pirate Bay, not a language designer.
+- Free and open-source software (×1): not an answer: A software category, not a person or design group.
+- FreeBASIC (×1): not an answer: A programming language, not a person or design group.
+- FreeBSD Jails (×1): not an answer: An OS containment feature, not a person or design group.
+- Freedom Scientific (×1): not an answer: A company making assistive technology, not a language designer.
+- Freiburger Code [ 11 ] [ 12 ] (×1): not an answer: A code or cipher reference, not a person or design group.
+- Fritz Bauer (×1): the model's name 'Friedrich L. Bauer' is already in the bank: German computer scientist who was a key member of the ALGOL 58/60 design committee.
+- GDScript (×1): not an answer: A programming language, not a person or design group.
+- GEORGE (×1): not an answer: An Elliott computer system, not a person or design group.
+- GNOME (×1): not an answer: A desktop environment, not a person or design group.
+- GNU Common Lisp (×1): not an answer: A Common Lisp implementation, not a person or design group.
+- GNU Compiler Collection (×1): not an answer: A compiler suite, not a person or design group.
+- GNU Debugger (×1): not an answer: A debugging tool, not a person or design group.
+- GNU Maxima (×1): not an answer: A computer algebra system, not a person or design group.
+- GPSS (×1): not an answer: A simulation language, not a person or design group.
+- GRASS (×1): not an answer: A GIS software package, not a person or design group.
+- GScript (×1): not an answer: Not a recognised person or design group.
+- Gabor de Mooij (×1): not an answer: Known for PHP libraries, not for designing a programming language.
+- Gabriella Gonzalez (×1): not an answer: Known for Haskell libraries such as Dhall and Turtle, not for designing a programming language.
+- Gambas (×1): not an answer: A BASIC-dialect language name, not a person or design group.
+- Game Maker (×1): not an answer: A game engine and IDE, not a language designer.
+- Game Maker Language (×1): not an answer: A language name, not a person or design group.
+- Gang of Four (×1): not an answer: Authors of Design Patterns, not language designers.
+- Gary Kildall (×1): **to the Inbox** as Gary Kildall (race): Designed PL/M at Intel, though he is better known for CP/M.
+- Gavin Wood (×1): **to the Inbox** as Gavin Wood (leak): Originally designed Solidity, the Ethereum smart-contract language.
+- Geir Ivarsøy (×1): not an answer: Not a known programming language designer.
+- General Magic (×1): not an answer: A company, not a person or named design group.
+- Generational (×1): not an answer: Not a person or a language.
+- Generics in Java (×1): not an answer: A language feature, not a person.
+- Gennady Korotkevich (×1): not an answer: A competitive programmer, not a language designer.
+- George Boole (×1): not an answer: Originated Boolean algebra but did not design a programming language.
+- George N. Baird (×1): not an answer: Not a known programming language designer.
+- George Necula (×1): not an answer: Known for CIL and program analysis tools, which the prompt excludes.
+- George Radin (×1): not an answer: Not confidently a programming language designer.
+- Gernot Heiser (×1): not an answer: An operating systems researcher, not a language designer.
+- Gerson Kurz (×1): not an answer: Not a known programming language designer.
+- Gilad Bracha (×1): **to the Inbox** as Gilad Bracha (leak): Co-designed Java generics (Generic Java) and designed the Newspeak language.
+- Gilles Kahn (×1): not an answer: Known for Kahn process networks; language design role not confidently established.
+- Gleam (×1): not an answer: A language name, not a person or design group.
+- Glennie Autocode (×1): not an answer: A language name; its designer is Alick Glennie, not the guess itself.
+- Go (×1): not an answer: A language name, not a person or design group.
+- Godot (×1): not an answer: A game engine, not a person or language designer.
+- Google (×1): not an answer: A company, not a person or named design group.
+- Google Chrome (×1): not an answer: A web browser, not a person or a programming language designer.
+- Gordon Eubanks (×1): not an answer: Known as a software executive (Symantec), not a programming language designer.
+- Gordon Letwin (×1): not an answer: Known for OS/2 and Microsoft systems architecture, not for designing a programming language.
+- Gordon Plotkin (×1): not an answer: Known for semantics research, not for designing a named programming language.
+- Gosling Emacs (×1): not an answer: An Emacs editor implementation, not a programming language or a person.
+- Gosu (×1): not an answer: A programming language, not a person who designed one.
+- Gottfrid Svartholm (×1): not an answer: Known as a Pirate Bay co-founder, not a language designer.
+- Gottlob Frege (×1): not an answer: A logician whose Begriffsschrift is a logical notation, not a programming language.
+- Grady Booch (×1): not an answer: Co-created UML, a modeling language, not a programming language.
+- Graham Nelson (×1): **to the Inbox** as Graham Nelson (leak): Designed the Inform language for interactive fiction.
+- Grant Sanderson (×1): not an answer: Known as the maths educator behind 3Blue1Brown, not a language designer.
+- Grap (×1): not an answer: A graph-drawing language, not a person who designed a language.
+- Greg Morrisett (×1): **to the Inbox** as Greg Morrisett (race): Co-led the design of the Cyclone programming language.
+- Gregor Richards (×1): not an answer: Known for JavaScript analysis research, not for designing a programming language.
+- Greibach normal form (×1): not an answer: A grammar normal form named after Sheila Greibach, not a person who designed a language.
+- Groovy (×1): not an answer: A programming language, not a person who designed one.
+- Gul Agha (×1): not an answer: Known for actor-model research, not clearly for designing a named programming language.
+- Gérard Huet (×1): **to the Inbox** as Gérard Huet (heisenbug): Helped design the CAML language at INRIA and co-designed the Coq proof assistant.
+- HAL/S (×1): not an answer: A programming language, not a person who designed one.
+- HPF (×1): not an answer: High Performance Fortran is a language, not a person who designed one.
+- Hack (×1): not an answer: A programming language, not a person who designed one.
+- Hal Abelson (×1): **to the Inbox** as Hal Abelson (race): Contributed to the design of Scheme and edited its reports.
+- Hal Finney (×1): not an answer: Known as a cryptographer and early Bitcoin figure, not a language designer.
+- Hamilton C shell (×1): not an answer: A shell for the Amiga, not a person who designed a programming language.
+- Hans Peter Luhn (×1): not an answer: Known for the Luhn algorithm and KWIC indexing, not for designing a programming language.
+- Hans Reiser (×1): not an answer: Known for the ReiserFS filesystem, not for designing a programming language.
+- Happy Hacking Keyboard (×1): not an answer: A keyboard product, not a person or design group.
+- Harlan Mills (×1): not an answer: Known for structured programming methodology, not for leading a language design.
+- Harold Lawson (×1): not an answer: Known for computing work on pointers and systems, not as a designer of a named language.
+- Harvard Mark I (×1): not an answer: An early electromechanical computer, not a designer.
+- Harvard Medical School (×1): not an answer: A medical school, not related to language design.
+- Harvard University (×1): not an answer: A university, not a language design group.
+- Haskell (×1): not an answer: A programming language itself, not a designer.
+- Haxe (×1): not an answer: A programming language itself, not a designer.
+- Heinz Zemanek (×1): not an answer: Austrian computing pioneer, but unsure whether he led the design of a language.
+- Henri Bal (×1): **to the Inbox** as Henri Bal (race): Dutch computer scientist who co-designed the Orca parallel programming language.
+- Henry Spencer (×1): not an answer: Known for a regex library and C-News, not for designing a language.
+- Herb Sutter (×1): not an answer: C++ expert and committee chair, not a designer of a language.
+- Herbrand Award (×1): not an answer: An award for automated deduction, not a person.
+- Herman Goldstine (×1): not an answer: Mathematician known for ENIAC work and flowcharts, not a language designer.
+- Hermes (×1): not an answer: A programming language, not a person or design group.
+- Hewlett-Packard (×1): not an answer: A hardware company, not a language design group.
+- History of computing hardware (×1): not an answer: An article topic, not a person or group.
+- History of programming languages (×1): not an answer: An article topic, not a person or group.
+- HolyC (×1): not an answer: A programming language itself, not a designer.
+- Hope (×1): not an answer: A programming language itself, not a designer.
+- Hope+ (×1): not an answer: A language variant, not a designer.
+- Hopscotch (×1): not an answer: A programming language itself, not a designer.
+- Huawei (×1): not an answer: A company; unsure whether it counts as a named design group for its language work.
+- Huffman coding (×1): not an answer: A compression algorithm, not a person or group.
+- Hungarian notation (×1): not an answer: It is a naming convention, not a language or a person who designed one.
+- Hy (×1): not an answer: It names a Lisp dialect, not a designer.
+- HyperCard (×1): not an answer: It is an application, not a language or a designer.
+- HyperTalk (×1): not an answer: It names a language, not a person or design group.
+- Hypertext technology (×1): not an answer: It is a general concept, not a designer.
+- Håkon Wium Lie (×1): not an answer: He is known for CSS, a style sheet language, not a programming language.
+- I. P. Sharp Associates (×1): not an answer: It was a services firm around APL, not clearly a designer of a language.
+- IBM (×1): **to the Inbox** as IBM (npe): IBM's design teams led FORTRAN and PL/I, so it qualifies as a named design group.
+- IBM Laboratory Vienna (×1): not an answer: It is known for formal definitions of PL/I, and it is unclear it led a language design.
+- IDL (×1): not an answer: It is an ambiguous name for interface or data languages, not a designer.
+- IEEE Computer Society (×1): not an answer: It is a standards body, not a language designer.
+- IFIP (×1): **to the Inbox** as IFIP (leak): Its Working Group 2.1 designed ALGOL 68 and revised ALGOL 60.
+- IITRAN (×1): not an answer: I cannot confirm a named designer for it.
+- INMOS (×1): **to the Inbox** as INMOS (race): INMOS designed the occam language for its transputer hardware.
+- INRIA (×1): **to the Inbox** as INRIA (race): INRIA's researchers designed the Caml family, including OCaml.
+- ISLISP (×1): not an answer: It is a Lisp standard, not a person or design group.
+- ISWIM (×1): not an answer: It names a language designed by Peter Landin, not a designer.
+- IT (×1): not an answer: It is a generic abbreviation, not a designer.
+- Ian Goldberg (×1): not an answer: He is a cryptographer, not a programming language designer.
+- Ian Osgood (×1): not an answer: I cannot confirm he designed a programming language.
+- Icon (×1): not an answer: It names a language designed by Ralph Griswold, not a designer.
+- Idris (×1): not an answer: It names a language, not a designer.
+- Ilya Sergey (×1): **to the Inbox** as Ilya Sergey (heisenbug): He led the design of the Scilla smart contract language.
+- Infer Static Analyzer (×1): not an answer: It is a static analysis tool, not a language or designer.
+- Informatics (×1): not an answer: It is a broad field, not a designer.
+- Informix (×1): not an answer: Informix is a database company and product, not a language designer.
+- Informix-4GL (×1): not an answer: Informix-4GL is a fourth-generation language, not a person.
+- Integer BASIC (×1): not an answer: Integer BASIC is a language, not a person who designed one.
+- InterPress (×1): not an answer: InterPress is a page-description format from Xerox, not a person.
+- Interactive fiction (×1): not an answer: Interactive fiction is a genre of games, not a designer.
+- Interference freedom (×1): not an answer: Interference freedom is a concurrency-verification concept, not a person.
+- Interlisp (×1): not an answer: Interlisp is a Lisp dialect, not a person.
+- Intermediate Programming Language (×1): not an answer: This is a generic term for IR-style languages, not a named designer.
+- Internet (×1): not an answer: The Internet is a network, not a language designer.
+- Internet Relay Chat (×1): not an answer: IRC is a chat protocol, not a person.
+- Internet conflicts (×1): not an answer: This is not a named person or design group.
+- Io (×1): not an answer: Io is a programming language, not a person.
+- Isai Scheinberg (×1): not an answer: I am unsure he designed any programming language.
+- Ivan Sutherland (×1): not an answer: Sutherland is known for Sketchpad and graphics, not for designing a programming language.
+- J operator (×1): not an answer: A J operator is a language construct, not a person.
+- J. Eliot B. Moss (×1): not an answer: Moss is known for garbage-collection research, not for designing a programming language.
+- J. Halcombe Laning (×1): **to the Inbox** as J. Halcombe Laning (race): Laning co-designed the Laning and Zierler algebraic language for MIT's Whirlwind computer in 1954.
+- J. J. Horning (×1): not an answer: I am unsure he designed a programming language rather than specification tools.
+- J. Presper Eckert (×1): not an answer: Eckert co-designed ENIAC hardware, not a programming language.
+- JAWS screen reader (×1): not an answer: JAWS is an assistive software product, not a person.
+- JOSS (×1): not an answer: JOSS is a language, not a person.
+- JOVIAL (×1): not an answer: JOVIAL is a language, not a person.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a designer.
+- JUnit (×1): not an answer: JUnit is a testing framework, not a language.
+- Jaap A. Zonneveld (×1): not an answer: I am unsure he designed a programming language.
+- Jacek Sieka (×1): not an answer: Not a known programming language designer; unsure of any language credit.
+- Jack Dorsey (×1): not an answer: Known for Twitter and Square, not for designing a programming language.
+- Jack Eisenmann (×1): not an answer: Not a recognised programming language designer.
+- Jack Elton Bresenham (×1): not an answer: Known for Bresenham's line algorithm, not for designing a language.
+- Jack Tramiel (×1): not an answer: Commodore and Atari executive, not a language designer.
+- Jacquard loom (×1): not an answer: A weaving machine, not a person or language designer.
+- Jacquard machine (×1): not an answer: A weaving machine, not a person or language designer.
+- Jai (×1): not an answer: Names a programming language, not a designer.
+- Jakarta Struts (×1): not an answer: A web framework, which the prompt excludes.
+- James Clark (×1): not an answer: Known for SGML/XML tools and Expat, not for designing a programming language.
+- James Cordy (×1): **to the Inbox** as James Cordy (race): Designed the TXL transformation programming language.
+- James H. Morris (×1): not an answer: Not clearly known as a programming language designer.
+- James M. Lyon (×1): not an answer: Not a recognised programming language designer.
+- James Noble (×1): **to the Inbox** as James Noble (race): Co-designed the Grace programming language.
+- James Strachan (×1): **to the Inbox** as James Strachan (leak): Created the Groovy programming language.
+- Jamie Zawinski (×1): not an answer: Netscape and XEmacs developer, not a language designer.
+- Jannis Harder (×1): not an answer: Not a recognised programming language designer.
+- Jarkko Oikarinen (×1): not an answer: Known for creating IRC, not for designing a language.
+- Java (×1): not an answer: A programming language, not a designer.
+- Java 5.0 (×1): not an answer: A release of the Java language, not a designer.
+- Java Hotspot (×1): not an answer: A JVM component, not a designer.
+- Java Memory Model (×1): not an answer: A specification, not a designer.
+- Java generics (×1): not an answer: A language feature, not a designer.
+- JavaScript (×1): not an answer: A programming language, not a designer.
+- Jawed Karim (×1): not an answer: YouTube co-founder, not a language designer.
+- Jayadev Misra (×1): **to the Inbox** as Jayadev Misra (race): Co-designed the Orc concurrent programming language with William Cook.
+- Jean Bartik (×1): not an answer: ENIAC programmer, not a programming language designer.
+- Jean-Raymond Abrial (×1): not an answer: Known for Z and B formal specification notations, not programming languages.
+- Jeanne Ferrante (×1): not an answer: Compiler optimization researcher, not a language designer.
+- Jeannette Wing (×1): not an answer: Known for computational thinking, not language design.
+- Jef Raskin (×1): not an answer: Led the Macintosh and Canon Cat interface designs, not a programming language.
+- Jeff Dean (×1): not an answer: Google engineer behind MapReduce and protobuf, not a language designer.
+- Jeff Minter (×1): not an answer: Video game developer, not a language designer.
+- Jeff Rulifson (×1): **to the Inbox** as Jeff Rulifson (heisenbug): Co-created the Leap programming language at SRI and Stanford.
+- Jeffrey Peterson (×1): not an answer: Not a known programming language designer.
+- Jeffrey Ullman (×1): not an answer: Compiler textbook author, not a language designer.
+- Jeffry Johnston (×1): not an answer: Not a known programming language designer.
+- Jennifer Widom (×1): not an answer: Database researcher, not a language designer.
+- Jensen's device (×1): not an answer: A programming technique named after Jensen, not a language or designer.
+- Jeremy Gibbons (×1): not an answer: Functional programming researcher, not a language designer.
+- Jerry Yang (×1): not an answer: Yahoo co-founder, not a language designer.
+- Jet Set Willy (×1): not an answer: A video game, not a language designer.
+- JetBrains (×1): **to the Inbox** as JetBrains (npe): Company whose team designed the Kotlin programming language.
+- Jim Blinn (×1): not an answer: Computer graphics researcher, not a language designer.
+- Jim Gettys (×1): not an answer: X Window System developer, not a language designer.
+- Jim Hall (×1): not an answer: FreeDOS developer, not a language designer.
+- Jim Knopf (×1): not an answer: Fictional character, not a language designer.
+- Jim Weirich (×1): not an answer: Created Rake, a Ruby build tool, not the Ruby language.
+- Jochen Liedtke (×1): not an answer: Operating system kernel researcher, not a language designer.
+- Joe Hewitt (×1): not an answer: Created Firebug and worked on iOS apps, not a language designer.
+- Joel Spolsky (×1): not an answer: Known for Stack Overflow and essays on software, not for designing a programming language.
+- John Bridges (×1): not an answer: No known connection to designing a programming language.
+- John C. Mitchell (×1): not an answer: Known for programming language theory and security research, not for leading the design of a language.
+- John Carmack (×1): not an answer: Game programmer known for id Software engines, not a language designer.
+- John Cocke (×1): not an answer: Known for compiler and RISC architecture work, which the prompt excludes.
+- John Colagioia (×1): not an answer: No known connection to designing a programming language.
+- John Darlington (×1): not an answer: Known for program transformation research, not for designing a programming language.
+- John E. L. Peck (×1): **to the Inbox** as John E. L. Peck (heisenbug): Was an editor of the ALGOL 68 Revised Report, so he took part in designing that language.
+- John George Kemeny (×1): the model's name 'John Kemeny' is already in the bank: Co-designed BASIC with Thomas Kurtz at Dartmouth.
+- John Gilmore (×1): not an answer: Free software activist and EFF co-founder, not a language designer.
+- John Graham-Cumming (×1): not an answer: Known for Cloudflare work and writing, not for designing a programming language.
+- John Guttag (×1): not an answer: Known for abstract data types and the Larch specification language, not a programming language.
+- John Henry Holland (×1): not an answer: Known for genetic algorithms and complex adaptive systems, not language design.
+- John Horton Conway (×1): **to the Inbox** as John Horton Conway (race): Created the esoteric programming language FRACTRAN.
+- John Kelly (×1): not an answer: Too generic a name with no known programming language design connection.
+- John Mashey (×1): not an answer: Known for MIPS architecture and early Unix work, not language design.
+- John Reif (×1): not an answer: Known for algorithms and complexity theory, not language design.
+- John Resig (×1): not an answer: Known for jQuery and Processing.js, which are libraries rather than languages.
+- John Romero (×1): not an answer: Game designer and co-founder of id Software, not a language designer.
+- John Vincent Atanasoff (×1): not an answer: Built the ABC computer, a hardware machine rather than a programming language.
+- John Vlissides (×1): not an answer: Co-author of Design Patterns, not a programming language designer.
+- John W. Backus (×1): the model's name 'John Backus' is already in the bank: Led the design of Fortran and co-developed ALGOL 58/60 and BNF.
+- John Walker (×1): not an answer: Co-founder of Autodesk, not a language designer.
+- John von Neumann (×1): not an answer: Known for computer architecture and mathematics, not for designing a programming language.
+- Join Java (×1): not an answer: Not a person; it is a typo-like phrase unrelated to a language designer.
+- Jordan Dehmel (×1): not an answer: Not known as a programming language designer.
+- Joseph Kruskal (×1): not an answer: Known for Kruskal's algorithm, not for designing a language.
+- Joseph Marie Jacquard (×1): not an answer: Loom inventor whose punched cards predate programming languages, not a language designer.
+- Joseph Weizenbaum (×1): **to the Inbox** as Joseph Weizenbaum (race): Designed the SLIP list-processing language, though he is better known for ELIZA.
+- Joshua Bloch (×1): not an answer: Known for Java libraries and Effective Java, not for designing a language.
+- Joy (×1): not an answer: Joy is a programming language, not a person or design group.
+- Jude Milhon (×1): not an answer: Cypherpunk activist, not a language designer.
+- Jules Schwartz (×1): **to the Inbox** as Jules Schwartz (heisenbug): Led the design of the JOVIAL programming language at SDC.
+- Julia (×1): not an answer: Julia is a programming language, not a person or design group.
+- Julian Assange (×1): not an answer: WikiLeaks founder, not a language designer.
+- Juraj Borza (×1): not an answer: Not known as a programming language designer.
+- Juris Hartmanis (×1): not an answer: Known for computational complexity theory, not for designing a language.
+- Jussef Swissen (×1): not an answer: No such known programming language designer.
+- Jørn Jensen (×1): not an answer: Not known as a programming language designer.
+- K. Mani Chandy (×1): not an answer: Known for distributed systems work, not for designing a language.
+- KRL (×1): not an answer: KRL is a knowledge representation language, not a person or design group.
+- Karl Glazebrook (×1): not an answer: Astronomer, not a language designer.
+- Kathleen Antonelli (×1): not an answer: ENIAC programmer, not a language designer.
+- Kathryn S. McKinley (×1): not an answer: Known for compiler and memory management research, not language design.
+- Kees Koster (×1): **to the Inbox** as Kees Koster (heisenbug): Designed the Compiler Description Language (CDL) in the Van Wijngaarden grammar line.
+- Keith Bostic (×1): not an answer: Known for BSD and Berkeley DB work, not language design.
+- Keith Cooper (×1): not an answer: Compiler researcher, not a language designer.
+- Keith Packard (×1): not an answer: Known for X Window System work, not language design.
+- Ken Kennedy (×1): not an answer: Known for compiler and parallel computing research, not as a language designer.
+- Ken Silverman (×1): not an answer: Known for game engines like Build, not language design.
+- Ken Williams (×1): not an answer: Sierra On-Line co-founder and game designer, not a programming language designer.
+- Kenner Gordon (×1): not an answer: No known programming language design work.
+- Keno Fischer (×1): not an answer: Compiler contributor to Julia, not a language designer.
+- Kent Beck (×1): not an answer: Known for Extreme Programming and Smalltalk testing, not for designing a language.
+- Kent Pitman (×1): not an answer: Common Lisp standardization figure, but not clearly a designer, so unsure.
+- Keshav K Pingali (×1): not an answer: Parallel computing and compiler researcher, not a language designer.
+- Khaled Mardam-Bey (×1): not an answer: Author of the mIRC chat client, not a language designer.
+- Kim Bruce (×1): not an answer: Object-oriented languages theorist, but not clearly a designer of a named language, so unsure.
+- King's Quest (×1): not an answer: A video game series, not a person.
+- Klára Dán von Neumann (×1): not an answer: Mathematician and early programmer, not a language designer.
+- Koenig lookup (×1): not an answer: A C++ name-lookup rule, not a designer.
+- KornShell (×1): not an answer: A Unix shell, and not a person or design group.
+- Kotlin (×1): not an answer: A programming language, not a designer.
+- Krishna Palem (×1): not an answer: Probabilistic computing researcher, not a language designer.
+- Krzysztof Apt (×1): not an answer: Logician known for verification work, not a language designer.
+- Krzysztof R. Apt (×1): not an answer: Same person as Krzysztof Apt, not a language designer.
+- L. Peter Deutsch (×1): not an answer: Ghostscript author and Smalltalk implementer, not a language designer.
+- LEXX editor (×1): not an answer: Not a person or a programming language designer.
+- LF logical framework (×1): not an answer: A logical framework, not a person.
+- LIS (×1): not an answer: A programming language, not a designer.
+- LISP (×1): not an answer: A programming language, not a designer.
+- LOLCODE (×1): not an answer: A programming language, not a designer.
+- LPC (×1): not an answer: A programming language, not a designer.
+- LabVIEW (×1): not an answer: A programming environment, not a designer.
+- Lambda calculus (×1): not an answer: A formal system, not a designer.
+- Lambert Meertens (×1): **to the Inbox** as Lambert Meertens (race): Co-designed the ABC programming language at CWI.
+- Language People (×1): not an answer: A generic phrase, not a named person or design group.
+- Laning and Zierler system (×1): not an answer: An early algebraic system, more an implementation than a named language designer, and I am unsure.
+- Larch (×1): not an answer: Larch is a family of specification languages, not a person.
+- Larch Prover (×1): not an answer: A theorem prover, not a person and not a language designer.
+- Larch family (×1): not an answer: A family of specification languages, not a person.
+- Larry Breed (×1): not an answer: Not a known programming language designer.
+- Larry Ellison (×1): not an answer: Oracle co-founder, not a language designer.
+- Larry Masinter (×1): not an answer: Known for web standards like URI and HTTP, not for designing a programming language.
+- Larry Page (×1): not an answer: Google co-founder, not a language designer.
+- Larry Tesler (×1): not an answer: Known for cut/copy/paste and UI work; his role in Smalltalk is not clearly a language design lead.
+- Lars Pensjö (×1): not an answer: Not a known programming language designer.
+- Lasso (×1): not an answer: A programming language, not a person.
+- Laurie Hendren (×1): not an answer: Known as a compiler researcher, not a language designer.
+- Lawrence Paulson (×1): not an answer: Known for Isabelle and LCF-style provers, a framework rather than a language design.
+- Laxmikant Kale (×1): not an answer: Parallel computing researcher behind Charm++, and I am unsure whether that counts as a language design.
+- Lean (×1): not an answer: A proof assistant and language, not a person.
+- Learn how and when to remove these messages (×1): not an answer: A Wikipedia maintenance message, not a designer.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance message, not a designer.
+- Lee E. McMahon (×1): not an answer: Not a known programming language designer.
+- Leisure Suit Larry (×1): not an answer: A video game, not a person.
+- Lennart Augustsson (×1): **to the Inbox** as Lennart Augustsson (race): Designed the Cayenne dependently typed language and wrote the Haskell compiler hbc.
+- Leonard Adleman (×1): not an answer: Known for RSA and DNA computing, not language design.
+- Les Earnest (×1): not an answer: Stanford AI lab figure, not a language designer.
+- Leslie Lamport (×1): not an answer: Known for LaTeX and TLA+, which are typesetting and specification tools rather than programming languages.
+- Limbo (×1): not an answer: A programming language, not a designer.
+- Linköping University (×1): not an answer: A university, not a person.
+- Linus Torvalds (×1): not an answer: Created Linux and Git, not a programming language.
+- Linux (×1): not an answer: An operating system kernel, not a person.
+- Linux kernel (×1): not an answer: An operating system kernel, not a person.
+- Lisp (×1): not an answer: A programming language, not a designer.
+- Lisp machine (×1): not an answer: Hardware, not a person.
+- List of computer books (×1): not an answer: A list, not a person.
+- List of programmers (×1): not an answer: A list, not a person.
+- List of programming language researchers (×1): not an answer: A list, not a person.
+- Lists (×1): not an answer: A data structure, not a person.
+- Little b (×1): not an answer: A programming language, not a designer.
+- LiveCode Transcript (×1): not an answer: A software product, not a designer.
+- LiveScript (×1): not an answer: A programming language, not a designer.
+- Lode Vandevenne (×1): not an answer: Wrote compression tools like Zopfli, not a language designer.
+- Logo (×1): not an answer: A programming language, not a designer.
+- Logtalk (×1): not an answer: A programming language, not a designer.
+- Lois Haibt (×1): **to the Inbox** as Lois Haibt (race): Member of IBM's FORTRAN design and development team.
+- Loki library (×1): not an answer: A C++ library, not a person.
+- Lotus 1-2-3 (×1): not an answer: A spreadsheet program, not a designer.
+- Lou Montulli (×1): not an answer: Created web cookies, not a language designer.
+- Louis Hodes (×1): not an answer: Not a known programming language designer.
+- Lua (×1): not an answer: A programming language, not a designer.
+- Lucid Emacs (×1): not an answer: A text editor, not a designer.
+- Ludvig Strigeus (×1): not an answer: Not known as a programming language designer.
+- Lynne Jolitz (×1): not an answer: Known for porting BSD to the 386 and co-authoring 386BSD, not for designing a programming language.
+- MAD (×1): not an answer: A programming language (Michigan Algorithm Decoder), not a person or design group.
+- MAD/I (×1): not an answer: A programming language, not a person or design group.
+- MAPPER (×1): not an answer: A programming language or system, not a person or design group.
+- MATLAB (×1): not an answer: A commercial product and language, not a person or design group.
+- MESM (×1): not an answer: A Soviet early computer, not a language designer.
+- MIMIC (×1): not an answer: Not a recognised person or design group; not a clear programming language designer.
+- MIT (×1): not an answer: An institution, not a person or named design group that designed a specific language.
+- ML (×1): not an answer: A family of programming languages, not a person or design group.
+- ML Caml OCaml (×1): not an answer: Programming languages, not a person or design group.
+- MUMPS (×1): not an answer: A programming language, not a person or design group.
+- Mach kernel (×1): not an answer: An operating system kernel, not a language or designer.
+- Machine learning (×1): not an answer: A field of study, not a person or design group.
+- Mads Tofte (×1): **to the Inbox** as Mads Tofte (race): Co-designed Standard ML with Robin Milner, Robert Harper and David MacQueen.
+- Magik (×1): not an answer: A programming language, not a person or design group.
+- Magnus Manske (×1): not an answer: Known for Wikipedia tools, not for designing a programming language.
+- Malcolm Ryan (×1): not an answer: Not a recognised programming language designer; unsure.
+- Malware (×1): not an answer: Malicious software, not a person or language designer.
+- Manchester Mark 1 (×1): not an answer: An early computer, not a language designer.
+- Manchester University (×1): not an answer: An institution, not a person or named design group that designed a language.
+- Manfred Paul (×1): not an answer: Not confidently recognised as a programming language designer; unsure.
+- Manfred von Thun (×1): **to the Inbox** as Manfred von Thun (heisenbug): Designed the Joy concatenative functional programming language.
+- Manic Miner (×1): not an answer: A video game, not a person or language designer.
+- Marc Andreessen (×1): not an answer: Known for Mosaic and Netscape, not for designing a programming language.
+- Marc Blank (×1): not an answer: Known for co-creating Zork; unsure of a language design role, so not accepted.
+- Marc Ewing (×1): not an answer: Co-founder of Red Hat, not a programming language designer.
+- Marc McDonald (×1): not an answer: Not known as a programming language designer.
+- Margaret Burnett (×1): **to the Inbox** as Margaret Burnett (heisenbug): Led the design of Forms/3, a research visual programming language.
+- Margaret Hamilton (×1): not an answer: Known for Apollo guidance software and software engineering, not for designing a language.
+- Mark C. Chu-Carroll (×1): not an answer: Blogger and writer, not a language designer.
+- Mark Crispin (×1): not an answer: Created the IMAP protocol, not a programming language.
+- Mark I Autocode (×1): not an answer: A language itself, not a person or design group.
+- Mark Overmars (×1): **to the Inbox** as Mark Overmars (race): Created GameMaker and its scripting language GML.
+- Mark Russinovich (×1): not an answer: Known for Sysinternals and Windows internals, not language design.
+- Mark S. Miller (×1): **to the Inbox** as Mark S. Miller (race): Co-designed the E programming language and its object-capability successors.
+- Mark Wegman (×1): not an answer: Known for compiler optimization work (SSA), not for designing a language.
+- Mark Zuckerberg (×1): not an answer: Facebook co-founder, not a language designer.
+- Mark-IV (×1): not an answer: A data management product, not a person or design group.
+- Markus Persson (×1): not an answer: Creator of Minecraft, not a language designer.
+- Marlowe (×1): not an answer: Christopher Marlowe, a playwright, not a language designer.
+- Marlyn Meltzer (×1): not an answer: ENIAC programmer, not a language designer.
+- Marshall Kirk McKusick (×1): not an answer: Known for BSD filesystem work, not language design.
+- Martin Dougiamas (×1): not an answer: Founder of Moodle, not a language designer.
+- Martin Fowler (×1): not an answer: Author on refactoring and UML, not a language designer.
+- Martin Vechev (×1): not an answer: Researcher in machine learning and program analysis, not a language designer.
+- Martín Abadi (×1): not an answer: Known for TensorFlow and theory work, with no clear language design credit.
+- Marvin Zelkowitz (×1): not an answer: Software engineering researcher, not a language designer.
+- Mary Kenneth Keller (×1): **to the Inbox** as Mary Kenneth Keller (race): Co-developed the original Dartmouth BASIC language.
+- Mary Lou Soffa (×1): not an answer: Known for compiler research, not language design.
+- Massachusetts General Hospital (×1): not an answer: A hospital, not a person or design group.
+- Matei Zaharia (×1): not an answer: Known for Apache Spark, a framework, not for designing a programming language.
+- Mathematica (×1): not an answer: A software product, not a person or design group.
+- Matt Dillon (×1): not an answer: Known for DragonFly BSD and related software, not for designing a programming language.
+- Matt Mullenweg (×1): not an answer: Co-founder of WordPress, not a programming language designer.
+- Matthew Smith (×1): not an answer: Video game developer, known for Manic Miner, not a language designer.
+- Maurice Herlihy (×1): not an answer: Concurrency researcher, not known for designing a programming language.
+- Maurice Ling (×1): not an answer: Not a recognised programming language designer.
+- Maurice Nivat (×1): not an answer: Known for formal language theory and ALGOL-related work, not clearly as a language designer.
+- Max (×1): not an answer: Ambiguous, not a named person or design group.
+- Max Demian (×1): not an answer: Not a recognised programming language designer.
+- Max Levchin (×1): not an answer: PayPal co-founder, not a programming language designer.
+- McDowell Award (×1): not an answer: An award, not a person or design group.
+- Mel Kaye (×1): not an answer: Not a recognised programming language designer.
+- Mercury (×1): not an answer: A programming language itself, not a person or design group.
+- Merkle tree (×1): not an answer: A hash-based data structure, not a designer.
+- Merkle's puzzles (×1): not an answer: A cryptographic protocol, not a designer.
+- Mesa (×1): not an answer: A programming language name, not a person or design group.
+- Michael Abrash (×1): not an answer: Game programmer and author, not a language designer.
+- Michael Guy (×1): not an answer: Not a recognised programming language designer.
+- Michael Kass (×1): not an answer: Graphics researcher, not a language designer.
+- Michael Kölling (×1): **to the Inbox** as Michael Kölling (race): Co-designed the Blue teaching language with John Rosenberg, alongside the BlueJ environment.
+- Michael Lesk (×1): not an answer: Unix researcher who co-wrote lex, a tool rather than a language designed by him.
+- Michael Stonebraker (×1): not an answer: Database researcher, not a language designer.
+- Michael Tiemann (×1): not an answer: Open-source figure linked to GCC and Red Hat, not a language designer.
+- Microsoft (×1): not an answer: A company, not a named design group, though it sponsored languages such as C#.
+- Microsoft Power Fx (×1): not an answer: A language, not a person or design group.
+- Microsoft Research (×1): not an answer: A research organisation whose language-design role is too unclear to accept.
+- Microsoft Windows (×1): not an answer: An operating system, not a language designer.
+- Microsoft Word (×1): not an answer: A word processor, not a language designer.
+- Miguel de Icaza (×1): not an answer: Known for GNOME and Mono, but did not design a programming language.
+- Mike Little (×1): not an answer: No known programming language design work.
+- Mike Muuss (×1): not an answer: Author of the ping utility, not a language designer.
+- Mike Paterson (×1): not an answer: Known for algorithms research, not for designing a language.
+- Mike Shaver (×1): not an answer: Mozilla developer, not a language designer.
+- Miller Puckette (×1): **to the Inbox** as Miller Puckette (heisenbug): Designed the visual programming languages Max and Pure Data.
+- Milly Koss (×1): not an answer: No known programming language design work.
+- Milner Award (×1): not an answer: An award, not a person.
+- Miranda (×1): not an answer: A programming language, not a person.
+- Mitch Kapor (×1): not an answer: Known for Lotus 1-2-3 and Lotus Development, not for designing a language.
+- Mitchel Resnick (×1): **to the Inbox** as Mitchel Resnick (leak): Led the design of the Scratch visual programming language at MIT.
+- Mitchell Wand (×1): not an answer: A Scheme and programming-language researcher, but no clear language design credit.
+- Modula (×1): not an answer: A programming language, not a person.
+- Modula-2 (×1): not an answer: A programming language, not a person.
+- Modula-3 (×1): not an answer: A programming language, not a person.
+- Mojo (×1): not an answer: A programming language, not a person.
+- Molly White (×1): not an answer: Known for Wikipedia commentary, not language design.
+- Mongrel Web Server (×1): not an answer: A web server, not a language designer.
+- Monica S. Lam (×1): not an answer: Compiler and program analysis researcher, not known for designing a language.
+- Moonshot AI (×1): not an answer: An AI company, not a language designer.
+- Moore (×1): not an answer: Too ambiguous to identify a specific person; Charles Moore (Forth) is possible but unclear.
+- Mortal Kombat (×1): not an answer: A video game, not a programming language designer.
+- Mosaic web browser (×1): not an answer: A web browser, not a programming language designer.
+- Mozilla (×1): not an answer: A software organization that did not lead the design of a programming language.
+- Mozilla Firefox (×1): not an answer: A web browser, not a programming language designer.
+- Mozilla Organization (×1): not an answer: A software organization that did not lead the design of a programming language.
+- Muni Sakya (×1): not an answer: Not a known programming language designer.
+- NEMESIS Go Master (×1): not an answer: Not a real programming language designer.
+- NET (×1): not an answer: A software framework, not a person or group who designed a language.
+- Nancy Leveson (×1): not an answer: A safety engineering researcher, not a programming language designer.
+- Nantucket (×1): not an answer: Unsure whether this names a design group rather than a product.
+- Napier88 (×1): not an answer: A programming language name, not a designer.
+- Nathan van Doorn (×1): not an answer: Not a known programming language designer.
+- National Instruments (×1): **to the Inbox** as National Instruments (leak): Company that led the design of the G graphical programming language used in LabVIEW.
+- Neil D. Jones (×1): not an answer: Known for partial evaluation research, not as a language designer.
+- Neil J. Gunther (×1): not an answer: A performance analyst, not a programming language designer.
+- Nemerle (×1): not an answer: A programming language name, not a designer.
+- NetRexx (×1): not an answer: A programming language name, not a designer.
+- Netscape (×1): **to the Inbox** as Netscape (leak): Company whose team, led by Brendan Eich, designed JavaScript (originally LiveScript).
+- Netscape Navigator (×1): not an answer: A web browser, not a programming language designer.
+- Netwide Assembler (×1): not an answer: An assembler tool, not a programming language designer.
+- Newsqueak (×1): not an answer: A programming language name, not a designer.
+- NewtonScript (×1): not an answer: A programming language name, not a designer.
+- Nick Frosst (×1): not an answer: An AI company co-founder, not a programming language designer.
+- Nico Habermann (×1): not an answer: Unsure of any language design role, so not accepted.
+- Nikita Ayzikovsky (×1): not an answer: Not a known programming language designer.
+- Nim (×1): not an answer: Nim is a programming language, not a person or design group who designed one.
+- Nix (×1): not an answer: Nix is a package manager and functional configuration language, not a designer.
+- Nobuo Yoneda (×1): not an answer: I cannot confirm he designed a programming language.
+- Norcroft C compiler (×1): not an answer: A compiler, which the prompt excludes.
+- Norsk Regnesentral (×1): not an answer: A research institute, not a named design group; it is the setting where Simula was developed, not the designer.
+- Norton Utilities (×1): not an answer: A software utility suite, not a designer.
+- Notable cypherpunks (×1): not an answer: A list of people in a topic area, not a single designer.
+- Notable people (×1): not an answer: A generic phrase, not a named person or group.
+- OCaml (×1): not an answer: OCaml is a programming language, not a designer.
+- OO programming (×1): not an answer: A programming paradigm, not a person or group.
+- OPL (×1): not an answer: A programming language, not a designer.
+- Oberon (×1): not an answer: A programming language, not a designer.
+- Oberon-07 (×1): not an answer: A programming language revision, not a designer.
+- Oberon-2 (×1): not an answer: A programming language, not a designer.
+- Object Oberon (×1): not an answer: A programming language, not a designer.
+- Object Pascal (×1): not an answer: A programming language, not a designer.
+- Object REXX (×1): not an answer: A programming language, not a designer.
+- Objective-C (×1): not an answer: A programming language, not a designer.
+- Octave (×1): not an answer: A numerical computing language, not a designer.
+- Olivetti (×1): not an answer: A company, not a person or named design group for a language.
+- Olivier Danvy (×1): not an answer: A computer science researcher, not known as a language designer.
+- One Laptop per Child (×1): not an answer: A non-profit initiative, not a design group for a programming language.
+- Online Historical Encyclopaedia of Programming Languages (×1): not an answer: A reference website, not a designer.
+- Opa (×1): not an answer: A programming language, not a designer.
+- Open Source Initiative (×1): not an answer: An organization promoting open source, not a language designer.
+- Open Source movement (×1): not an answer: A broad movement, not a person or design group that created a programming language.
+- Operating systems (×1): not an answer: A category of software, not a language designer.
+- Operating systems DOS family (×1): not an answer: A category of operating systems, not a language designer.
+- Operator programming (×1): not an answer: A programming concept, not a language designer.
+- OptimJ (×1): not an answer: The name of a Java-based modelling language, not a designer.
+- Oracle Corporation (×1): not an answer: A company, not a named design group for a language, and the link is unclear.
+- Oracle Database (×1): not an answer: A database product, not a language designer.
+- Orc (×1): not an answer: The name of a concurrent language, not a designer.
+- Oscar Nierstrasz (×1): not an answer: A Smalltalk and Pharo researcher, but I am unsure he led the design of a programming language.
+- Oxygene (×1): not an answer: The name of an Object Pascal dialect, not a designer.
+- Oz (×1): not an answer: The name of a language, not a designer.
+- P. J. Hyett (×1): not an answer: I cannot confirm this person as a language designer.
+- P4 (×1): not an answer: The name of a packet-processing language, not a designer.
+- P4.org (×1): **to the Inbox** as P4.org (race): The P4.org consortium led the design and specification of the P4 packet-processing language.
+- PARADOX (×1): not an answer: Paradox is a database product, not a language designer.
+- PHP (×1): not an answer: The name of a language, not a designer.
+- PILOT (×1): not an answer: The name of a language, not a designer.
+- PL/I (×1): not an answer: The name of a language, not a designer.
+- PL/M (×1): not an answer: The name of a language, not a designer.
+- PL/S (×1): not an answer: The name of a language, not a designer.
+- PL360 (×1): not an answer: The name of a language, not a designer.
+- PLEX (×1): not an answer: The name of a language, not a designer.
+- POP-1 (×1): not an answer: The name of a language, not a designer.
+- POP-2 (×1): not an answer: The name of a language, not a designer.
+- PRINT (×1): not an answer: A statement keyword, not a designer.
+- PROMAL (×1): not an answer: Not a person or design group; it names a language, not its designer.
+- PROSE modeling language (×1): not an answer: A modeling language, not a person or design group.
+- PWB shell (×1): not an answer: A Unix shell, not a person or design group.
+- Panu Kalliokoski (×1): not an answer: Not known as a programming language designer.
+- Parasail (×1): not an answer: A programming language, not a person or design group.
+- Pascal (×1): not an answer: A programming language, not a person or design group.
+- Pascal Object Pascal (×1): not an answer: A programming language, not a person or design group.
+- Pat Ambler (×1): not an answer: Not known as a programming language designer.
+- Pat Villani (×1): not an answer: Not known as a programming language designer.
+- Patrick Cousot (×1): not an answer: Known for abstract interpretation theory, not for designing a programming language.
+- Patrick Volkerding (×1): not an answer: Creator of the Slackware Linux distribution, not a language designer.
+- Paul Allen (×1): not an answer: Co-wrote Altair BASIC, but is not primarily known as a language designer.
+- Paul Buchheit (×1): not an answer: Known for Gmail and FriendFeed, not for designing a programming language.
+- Paul Jardetzky (×1): not an answer: Not confidently known as a programming language designer.
+- Paul Vixie (×1): not an answer: Known for BIND and cron, not for designing a programming language.
+- Paulo Jorente (×1): not an answer: Not known as a programming language designer.
+- Pavel Durov (×1): not an answer: Telegram founder, not a programming language designer.
+- PayPal Mafia (×1): not an answer: An informal group of entrepreneurs, not a language design group.
+- Pedro Gimeno Fortea (×1): not an answer: Not known as a programming language designer.
+- Pei-Yuan Wei (×1): not an answer: Not known as a programming language designer.
+- Perl (×1): not an answer: A programming language, not a person or design group.
+- Perl Data Language (×1): not an answer: A Perl extension for numerical data, not a person or design group.
+- Perl Raku (×1): not an answer: A programming language, not a person or design group.
+- Peter J. Landin (×1): **to the Inbox** as Peter J. Landin (race): Designed ISWIM, an influential functional language, in the 1960s.
+- Peter Larsen (×1): not an answer: Not known as a programming language designer.
+- Peter Lee (×1): not an answer: Known for systems and research work at Microsoft and CMU, not for designing a programming language.
+- Peter Lucas (×1): not an answer: Worked on the Vienna Definition Language, a metalanguage for formal semantics, but is not a recognised designer of a programming language.
+- Peter Mattis (×1): not an answer: Co-creator of GIMP and CockroachDB, not a programming language designer.
+- Peter Müller (×1): not an answer: Known for verification tools such as Viper, which are infrastructure rather than programming languages.
+- Peter Norton (×1): not an answer: Known for the Norton Utilities software, not for designing a programming language.
+- Peter Norvig (×1): not an answer: Known for AI textbooks and work at Google, not for designing a programming language.
+- Peter O'Hearn (×1): not an answer: Known for separation logic and the Infer static analyser, not for designing a programming language.
+- Peter Wegner (×1): not an answer: Known for writing on programming language theory and object orientation, not for designing a language.
+- Petr Mitrichev (×1): not an answer: A competitive programmer, not a language designer.
+- Petri net (×1): not an answer: A mathematical modelling formalism, not a person or group who designed a programming language.
+- Phil Katz (×1): not an answer: Creator of PKZIP and the ZIP archive format, which is a data format rather than a language.
+- Phil Zimmermann (×1): not an answer: Creator of PGP, a cryptography tool, not a programming language designer.
+- Philip Rubin (×1): not an answer: A researcher at Haskins Laboratories, not a programming language designer.
+- Philip Woodward (×1): not an answer: Not a recognised programming language designer.
+- Philipp Winterberg (×1): not an answer: Known as an author on C++ and programming topics, not as a language designer.
+- Phyllis Fox (×1): not an answer: Known for Bell Labs numerical software such as the PORT library, not for designing a programming language.
+- Pic (×1): not an answer: Pic is a picture-description language, and the guess names a language rather than a designer.
+- Pierre Bézier (×1): not an answer: Known for Bézier curves and the UNISURF CAD system, not for designing a programming language.
+- Plan 9 from Bell Labs (×1): not an answer: An operating system, not a person or group who designed a programming language.
+- Plankalkül (×1): not an answer: A programming language designed by Konrad Zuse, so the guess names a language rather than a designer.
+- Polish Academy of Sciences (×1): not an answer: A research institution, not a named design group for a programming language.
+- Polymorphic Programming Language (×1): not an answer: A programming language, so the guess names a language rather than a designer.
+- Polyphonic C# (×1): not an answer: A research language extending C#, so the guess names a language rather than a designer.
+- Pony (×1): not an answer: A programming language, so the guess names a language rather than a designer.
+- Poplog (×1): not an answer: A programming environment and language system, so the guess names a system rather than a designer.
+- PostScript (×1): not an answer: A page description language, not a person or design group.
+- Poul-Henning Kamp (×1): not an answer: A FreeBSD and Varnish developer, not known for designing a programming language.
+- PowerBASIC (×1): not an answer: A programming language product, not a person or design group.
+- PowerShell (×1): not an answer: A shell and scripting language, not a person or design group.
+- Pratt parsing (×1): not an answer: A parsing technique named after Vaughan Pratt, not a language designer.
+- Pretty Good Privacy (×1): not an answer: An encryption software package, not a person or design group.
+- Princeton University (×1): not an answer: An institution, not a person or named design group.
+- Processing (×1): not an answer: A programming language, not a person or design group.
+- Programming language (×1): not an answer: A general concept, not a designer.
+- Programming language designers (×1): not an answer: A plural category, not a single named designer.
+- Programming language lists (×1): not an answer: A generic term for lists, not a designer.
+- Programming languages (×1): not an answer: A generic category, not a designer.
+- Project Whirlwind (×1): not an answer: An early MIT computer project, not a language design group.
+- Prolog (×1): not an answer: A programming language, not a person or design group.
+- Psion (×1): not an answer: A hardware company whose OPL language is a product, not a named designer.
+- Pure (×1): not an answer: A programming language, not a person or design group.
+- Pure Data (×1): not an answer: A visual programming environment, not a person or design group.
+- PureBasic (×1): not an answer: A programming language product, not a person or design group.
+- PureScript (×1): not an answer: A programming language, not a person or design group.
+- Puzzle Quest (×1): not an answer: A video game, not a designer.
+- Python (×1): not an answer: A programming language, not a person; its designer is Guido van Rossum.
+- P′′ (×1): not an answer: Not a recognisable designer or named thing.
+- Q# (×1): not an answer: A programming language, not a person or design group.
+- QB64 (×1): not an answer: A BASIC compiler and IDE, not a person or design group.
+- Quantum computing and communication (×1): not an answer: A research field, not a designer.
+- Quentin Stafford-Fraser (×1): not an answer: Known for the Trojan Room coffee pot webcam, not for designing a programming language.
+- QuickBASIC (×1): not an answer: A language product, not a person or design group.
+- RAND (×1): not an answer: The RAND Corporation is an organisation, not a language designer.
+- RAPID (×1): not an answer: An ABB robot programming language, not a person or design group.
+- RAPT (×1): not an answer: Not a person or design group, and not a recognised language designer.
+- REBOL (×1): not an answer: A programming language, not a person or design group.
+- REFAL (×1): not an answer: A programming language, not a person or design group.
+- REXX (×1): not an answer: A programming language, not a person or design group.
+- REXX and NetRexx (×1): not an answer: Programming languages, not a person or design group.
+- RPG (×1): not an answer: A programming language, not a person or design group.
+- RPL (×1): not an answer: A calculator programming language, not a person or design group.
+- RWTH Aachen University (×1): not an answer: A university, not a known programming language designer.
+- Racket (×1): not an answer: A programming language, not a person or design group.
+- Radboud University Nijmegen (×1): not an answer: A university, not a known programming language designer.
+- Radhia Cousot (×1): not an answer: Known for abstract interpretation, not for designing a programming language.
+- Railroad Tycoon (×1): not an answer: A video game, not a programming language designer.
+- Raku (×1): not an answer: A programming language, not a person or design group.
+- Ralph Johnson (×1): not an answer: Known for design patterns, not for designing a programming language.
+- Ralph Merkle (×1): not an answer: A cryptographer, not a programming language designer.
+- Ralph-Johan Back (×1): not an answer: Known for refinement calculus, not as a designer of a programming language, and unsure.
+- Randal L. Schwartz (×1): not an answer: A Perl author and trainer, not a language designer.
+- Rapira (×1): not an answer: A programming language, not a person or design group.
+- Ratfor (×1): not an answer: A programming language, not a person or design group.
+- Rational Software (×1): not an answer: A software company, not a person or language designer.
+- Ravi Sethi (×1): not an answer: Co-author of the Dragon book on compilers, not a known language designer.
+- ReScript (×1): not an answer: A programming language, not a person or design group.
+- Real Programmer (×1): not an answer: A humorous essay persona, not a language designer.
+- Reason (×1): not an answer: A programming language (ReasonML), not a person or design group.
+- Rebecca Heineman (×1): not an answer: A video game programmer, not known for designing a programming language.
+- Rebol (×1): not an answer: A programming language, not a person or design group.
+- Red (×1): not an answer: A programming language, not a person or design group.
+- Red Hat Linux (×1): not an answer: A Linux distribution, not a language designer.
+- Redcode (×1): not an answer: An assembly-like language for Core War, not a person or design group.
+- Reinder van de Riet (×1): not an answer: Unsure of a language design credit for this name.
+- RemObjects Software (×1): not an answer: A software company known mainly for compilers and frameworks, not a named language design group.
+- Ric Holt (×1): **to the Inbox** as Richard C. Holt (race): Co-designed the Turing programming language with James Cordy.
+- Ric Weiland (×1): not an answer: Unsure of any programming language design credit.
+- Rice University (×1): not an answer: A university, not a person or named design group.
+- Rich Skrenta (×1): not an answer: Known for Topica and Blekko, not for designing a programming language.
+- Richard Bartle (×1): not an answer: Known for co-creating MUD, not for designing a programming language.
+- Richard Brodie (×1): not an answer: Known for Forth books and Microsoft Word work, not for designing Forth.
+- Richard Burton (×1): not an answer: Unsure of any programming language design credit.
+- Richard Greenblatt (×1): not an answer: Known as a Lisp machine and MacLisp implementor, not clearly a language designer.
+- Richard H. Lathwell (×1): not an answer: Unsure of any programming language design credit.
+- Richard Merrill (×1): not an answer: Unsure of any programming language design credit.
+- Richard P. Gabriel (×1): not an answer: Known as a Lisp writer and implementor, not clearly a language designer.
+- Richard Stallman (×1): not an answer: Known for GNU and Emacs, not for designing a programming language.
+- Richard W. Conway (×1): **to the Inbox** as Richard W. Conway (heisenbug): Co-created the PL/C programming language at Cornell.
+- Robby Findler (×1): **to the Inbox** as Robby Findler (race): Co-designed and leads the design of the Racket programming language.
+- Robert Bernecky (×1): **to the Inbox** as Robert Bernecky (heisenbug): Designed the A+ array programming language, an APL dialect.
+- Robert C. Martin (×1): not an answer: Known as an author and software-craftsmanship writer, not a programming language designer.
+- Robert Dewar (×1): **to the Inbox** as Robert Dewar (race): Co-designed the SETL language with Jacob Schwartz and led the GNAT Ada compiler work.
+- Robert France (×1): not an answer: No known connection to designing a programming language.
+- Robert Graham (×1): not an answer: Known as a security researcher and author of the masscan tool, not a language designer.
+- Robert Harper (×1): **to the Inbox** as Robert Harper (race): Co-designed Standard ML and designed the LF and Twelf type-theory languages.
+- Robert K. Jung (×1): not an answer: No known programming language design credit.
+- Robert Love (×1): not an answer: Known as a Linux kernel developer and author, not a language designer.
+- Robert M. Graham (×1): not an answer: No reliable record of leading the design of a programming language.
+- Robert W. Floyd (×1): not an answer: Known for algorithms and program verification, not for leading a language design.
+- Robert Watson (×1): not an answer: Known for FreeBSD security work, not language design.
+- Rocq (×1): not an answer: A proof assistant (formerly Coq), not a person or design group.
+- Rod Johnson (×1): not an answer: Creator of the Spring framework, which the question excludes.
+- Roger D. Moore (×1): not an answer: No known programming language design credit.
+- Roger Moore (×1): not an answer: Not a programming language designer; the name matches an actor and no language credit is known.
+- Roland Backhouse (×1): not an answer: Known for program-construction research, not for designing a programming language.
+- Roland Carl Backhouse (×1): not an answer: Same person as Roland Backhouse; not a programming language designer.
+- RollerCoaster Tycoon (×1): not an answer: A video game, not a person or design group.
+- Ron Rivest (×1): not an answer: Known as a cryptographer (RSA), not a language designer.
+- Ronald Kaplan (×1): not an answer: Known for computational linguistics and LFG, not programming language design.
+- Roy Nutt (×1): not an answer: Co-founder of Computer Sciences Corporation, not a language designer.
+- Roy Trubshaw (×1): not an answer: Known for writing the MUD1 game, not for designing a programming language.
+- Royal McBee (×1): not an answer: A computer company name, not a person who designed a language.
+- Ruby (×1): not an answer: A programming language, not a designer; its designer is Yukihiro Matsumoto.
+- Ruby on Rails (×1): not an answer: A web framework, which the question excludes.
+- Rune Berge (×1): not an answer: No known programming language design credit.
+- Rust (×1): not an answer: Rust is a programming language, not a person or design group.
+- Rusty Russell (×1): not an answer: Known for Linux kernel work, not for designing a programming language.
+- Ruth A. Weiss (×1): not an answer: No known role in designing a programming language.
+- Ruth Teitelbaum (×1): not an answer: Known as an early ENIAC programmer, not as a language designer, so unsure.
+- Ryan C. Gordon (×1): not an answer: Known for SDL and game-porting work, not for designing a language.
+- Ryan Dahl (×1): not an answer: Created Node.js and Deno, which are runtimes, not a programming language.
+- Ryan Kusnery (×1): not an answer: No known role in designing a programming language.
+- S-Lang (×1): not an answer: A programming language, not a person or design group.
+- S. R. Farmer (×1): not an answer: No known role in designing a programming language.
+- SAIL (×1): not an answer: A programming language, not a person or design group.
+- SAKO (×1): not an answer: Not a recognised programming language designer.
+- SAS (×1): not an answer: A programming language and product, not a person or design group.
+- SAS Institute (×1): not an answer: A company that developed SAS, not clearly a named design group, so unsure.
+- SASL (×1): not an answer: A programming language, not a person or design group.
+- SDC (×1): not an answer: System Development Corporation, a company rather than a language designer, so unsure.
+- SECD machine (×1): not an answer: An abstract machine, not a person or design group.
+- SETL (×1): not an answer: A programming language, not a person or design group.
+- SGML (×1): not an answer: A markup and data format standard, not a person or design group.
+- SHARE (×1): not an answer: A user group, not clearly a language design group, so unsure.
+- SKILL (×1): not an answer: A scripting language used in Cadence tools, not a person or design group.
+- SLD resolution (×1): not an answer: An inference procedure, not a person or design group.
+- SMALL (×1): not an answer: No clear programming language designer by this name, so unsure.
+- SNOBOL (×1): not an answer: A programming language, not a person or design group.
+- SP/k (×1): not an answer: No clear programming language designer by this name, so unsure.
+- SPARK (×1): not an answer: A programming language, not a person or design group.
+- SQL (×1): not an answer: A language name, not a designer; its designers were Chamberlin and Boyce.
+- Sam Lantinga (×1): not an answer: Known for the SDL multimedia library, not language design.
+- Samson Abramsky (×1): not an answer: Known for logic and semantics research, not language design.
+- Samuel J. Leffler (×1): not an answer: Known for BSD UNIX and sockets work, not language design.
+- Sather (×1): not an answer: A language name, not a designer; its designer was Stephen Omohundro.
+- Satoshi Nakamoto (×1): not an answer: Pseudonymous creator of Bitcoin, not a language designer.
+- Scala (×1): not an answer: A language name, not a designer or design group.
+- Scale AI (×1): not an answer: An AI data company, not a language designer.
+- Scheme (×1): not an answer: A language name, not a designer; its designers were Steele and Sussman.
+- Scientific (×1): not an answer: Not a person or design group.
+- Scott A. McGregor (×1): not an answer: Not known as a programming language designer.
+- Scott Adams (×1): not an answer: Creator of text adventure games, not a language designer.
+- Scott Fahlman (×1): not an answer: Known for AI and neural network research, not language design.
+- Scott Feeney (×1): not an answer: Not a known programming language designer.
+- Scott Forstall (×1): not an answer: Former iOS software executive, not a language designer.
+- Scott Guthrie (×1): not an answer: Led .NET and ASP.NET development, not language design.
+- Scratch (×1): not an answer: A language name, not a designer or design group.
+- Sean Heber (×1): not an answer: Not a known programming language designer.
+- SecPAL (×1): not an answer: A language name, not a designer.
+- Seed7 (×1): not an answer: A language name, not a designer.
+- Self (×1): not an answer: A language name, not a designer.
+- Semyon Korsakov (×1): not an answer: Not a known programming language designer.
+- Sergey Brin (×1): not an answer: Google co-founder, not a language designer.
+- Seymour Ginsburg (×1): not an answer: Formal language theorist, not a programming language designer.
+- Shakespeare Programming Language (×1): not an answer: A language name, not a designer.
+- Sheila Greibach (×1): not an answer: She is known for Greibach normal form in formal language theory, not for designing a programming language.
+- Shell (×1): not an answer: This is a generic name for a command interpreter, not a person or design group.
+- Short Code (×1): not an answer: This is the name of an early language, not a designer.
+- Shriram Krishnamurthi (×1): **to the Inbox** as Shriram Krishnamurthi (heisenbug): He co-designed the Pyret programming language at Brown.
+- Sid Meier (×1): not an answer: He is a video game designer, not a programming language designer.
+- Sierra Entertainment (×1): not an answer: This is a video game publisher, not a language designer.
+- Simon Marlow (×1): not an answer: He is known as a GHC maintainer and Haskell report editor rather than a designer of the language.
+- Simon Tatham (×1): not an answer: He is known for PuTTY, not for designing a programming language.
+- Simon Thompson (×1): not an answer: He is a functional programming educator and author, not a language designer.
+- Simon Willison (×1): not an answer: He is known for Django co-creation and Datasette, not for designing a programming language.
+- Simula (×1): not an answer: This is a language name, not a designer.
+- Slava Pestov (×1): **to the Inbox** as Slava Pestov (heisenbug): He created the Factor programming language.
+- Smalltalk (×1): not an answer: This is a language name, not a designer.
+- Smallworld (×1): not an answer: It is ambiguous, usually referring to a GIS product, and too unclear to confirm as a design group.
+- Software (×1): not an answer: This is a generic word, not a named designer.
+- Solidity (×1): not an answer: This is a language name, not a designer.
+- Sophia Drossopoulou (×1): not an answer: She is a type-systems researcher, not a known designer of a programming language.
+- Sophie Wilson (×1): **to the Inbox** as Sophie Wilson (leak): She designed BBC BASIC.
+- Sort Merge Generator (×1): not an answer: This is an IBM utility program, not a language designer.
+- Speakeasy-2 (×1): not an answer: This is a language version name, not a designer.
+- Speakeasy-3 (×1): not an answer: This is a language version name, not a designer.
+- Speakeasy-IV (×1): not an answer: This is a language version name, not a designer.
+- Spec# (×1): not an answer: This is a language name, not a designer.
+- Speedcoding (×1): not an answer: This is a language name, not a designer.
+- Spencer Kimball (×1): not an answer: He is known as a GIMP co-creator, not a language designer.
+- Spring Framework (×1): not an answer: A Java framework, not a person or design group.
+- Squeak (×1): not an answer: A Smalltalk-based language and environment, not a person.
+- Squirrel (×1): not an answer: A scripting language, not a person.
+- Stack Overflow (×1): not an answer: A Q&A website, not a person or language.
+- Stagecast Creator (×1): not an answer: A visual programming environment, not a person.
+- Stan Kelly-Bootle (×1): not an answer: A writer on computing, not a known language designer.
+- Standard C++ (×1): not an answer: A language standard, not a person or design group.
+- Standard ML (×1): not an answer: A programming language, not a person.
+- Standard MUMPS (×1): not an answer: A language standard, not a person.
+- Stanford University (×1): not an answer: An institution, not a named design group.
+- Stanislaus (×1): not an answer: Not a recognised language designer.
+- StarLogo (×1): not an answer: A programming language, not a person.
+- Stefan Karpinski (×1): **to the Inbox** as Stefan Karpinski (race): Co-created the Julia programming language.
+- Stephanie Weirich (×1): not an answer: A Haskell researcher, but not a recognised language designer.
+- Stephen C. Johnson (×1): not an answer: Wrote yacc and lint, which are tools rather than languages he designed.
+- Stephen Cook (×1): not an answer: Known for complexity theory, not for designing a programming language.
+- Stephen Dolan (×1): **to the Inbox** as Stephen Dolan (heisenbug): Created the jq query language.
+- Steve Capps (×1): not an answer: A Macintosh interface developer, not a language designer.
+- Steve Chen (×1): not an answer: A YouTube co-founder, not a language designer.
+- Steve Fawkner (×1): not an answer: Not a recognised language designer.
+- Steve Gibson (×1): not an answer: Known for SpinRite and security software, not languages.
+- Steve Omohundro (×1): **to the Inbox** as Steve Omohundro (race): Designed the Sather programming language.
+- Steve Russell (×1): not an answer: Implemented the first Lisp, but did not design the language.
+- Steve Wozniak (×1): not an answer: Wrote the Apple II BASIC interpreter, which is an implementation rather than a language design.
+- Steven Pemberton (×1): **to the Inbox** as Steven Pemberton (heisenbug): Was a key member of the team that designed the ABC language.
+- Stuart Feldman (×1): not an answer: Known for Make and the f77 compiler work, not for designing a programming language.
+- Subtext (×1): not an answer: A language name, not a person or design group; its designer is Jonathan Edwards.
+- Sultan's daughter (×1): not an answer: Not a real designer or language.
+- Sun Microsystems (×1): not an answer: A company, not a named design group, though Java was built there.
+- Superplan (×1): not an answer: Unsure of a named designer for this language.
+- Susan B. Horwitz (×1): not an answer: Known for program slicing and analysis, not language design.
+- Susan G. Bond (×1): not an answer: No known programming language design work.
+- Susan Graham (×1): not an answer: Known for compiler and code generation work, not language design.
+- Susan Owicki (×1): not an answer: Known for concurrency verification logic, not language design.
+- Swift (×1): not an answer: A language name, not a person; its designer is Chris Lattner.
+- T. V. Raman (×1): not an answer: Known for accessibility software like Emacspeak, not language design.
+- TCP Wrapper (×1): not an answer: A network access-control tool, not a programming language.
+- TELCOMP (×1): not an answer: Unsure of a named designer; not a recognized person.
+- TI Extended BASIC (×1): not an answer: A product name, not a person or design group.
+- TRAC (×1): not an answer: A language name, not a person; its designer is Calvin Mooers.
+- TTM (×1): not an answer: A language name, not a person or design group.
+- TU Berlin (×1): not an answer: A university, not a named designer.
+- TUTOR (×1): not an answer: A language name for PLATO, not a person or design group.
+- Tarn Adams (×1): not an answer: Creator of Dwarf Fortress, not a programming language designer.
+- Tartan (×1): not an answer: A name tied to a company and Ada compiler work, not a person or design group.
+- Tartan Laboratories (×1): not an answer: A company known for compilers, not a language design group.
+- Tcl (×1): not an answer: A language name, not a person; its designer is John Ousterhout.
+- Tea (×1): not an answer: Not a recognized programming language designer.
+- Ted Henter (×1): not an answer: No known programming language design work.
+- Ted Kaehler (×1): **to the Inbox** as Ted Kaehler (race): Co-designed Smalltalk at Xerox PARC with Alan Kay, Dan Ingalls, and Adele Goldberg.
+- Terry Winograd (×1): not an answer: Known for AI and HCI work such as SHRDLU, not for designing a programming language.
+- Texas Instruments (×1): not an answer: A company, not a person or named design group that designed a language.
+- The Game Creators (×1): **to the Inbox** as The Game Creators (race): The company behind Dark BASIC, a BASIC dialect it designed and developed.
+- The Pirate Bay (×1): not an answer: A file-sharing website, not a programming language designer.
+- The Rakudo Team (×1): not an answer: They built the Rakudo compiler for Raku; they did not design the language.
+- The Unreal engine (×1): not an answer: A game engine, not a person or design group.
+- The Witness (×1): not an answer: A video game, not a programming language designer.
+- Theo de Raadt (×1): not an answer: Known as the OpenBSD founder, not as a language designer.
+- Thierry Coquand (×1): not an answer: A type theory researcher (Calculus of Constructions, Coq), not clearly a programming language designer.
+- This list may not reflect recent changes (×1): not an answer: A boilerplate phrase, not a person.
+- Thomas A. DeFanti (×1): not an answer: Known for computer graphics and visualization work such as the CAVE, not language design.
+- Thomas Eugene Kurtz (×1): the model's name 'Thomas E. Kurtz' is already in the bank: Co-designed the BASIC programming language with John Kemeny at Dartmouth.
+- Thomas Henzinger (×1): not an answer: A formal methods researcher, not known as a programming language designer.
+- Thomas W. Reps (×1): not an answer: Known for program analysis research, not language design.
+- Tim Paterson (×1): not an answer: Created 86-DOS, not a programming language.
+- Tim Peters (×1): not an answer: A Python core developer who wrote Timsort and The Zen of Python, but did not design Python.
+- Tim Sweeney (×1): not an answer: Epic Games founder, not clearly credited as a language designer.
+- Tim Teitelbaum (×1): not an answer: Known for the Synthesizer Generator tools, not as a language designer.
+- Timeline (×1): not an answer: A word, not a person or design group.
+- Timeline of computing (×1): not an answer: A list article, not a person or design group.
+- Timeline of programming language theory (×1): not an answer: A list article, not a person or design group.
+- Timeline of programming languages (×1): not an answer: A list article, not a person or design group.
+- Timelines of computing (×1): not an answer: A list article, not a person or design group.
+- Timothy C. May (×1): not an answer: A cypherpunk and crypto writer, not a language designer.
+- Timothy M. Chan (×1): not an answer: An algorithms researcher, not a language designer.
+- Tk (×1): not an answer: Tk is a GUI toolkit, not a person or design group.
+- Tom Hudson (×1): not an answer: Not known as a programming language designer.
+- Tom Knight (×1): not an answer: Known for hardware and AI work, not for designing a programming language.
+- Tom Lane (×1): not an answer: Known as a PostgreSQL contributor, not a language designer.
+- Tom Murphy VII (×1): not an answer: Known for esoteric programs and research, not a recognized language design.
+- Tom Preston-Werner (×1): not an answer: Known for GitHub and TOML, and TOML is a data format, which is excluded.
+- Tomcat Catalina (×1): not an answer: Tomcat is a server, not a person or design group.
+- Ton Roosendaal (×1): not an answer: Known as the creator of Blender, not a programming language.
+- Tony Brooker (×1): **to the Inbox** as Tony Brooker (race): Co-designed the Atlas Autocode programming language with Dan Edwards at Manchester.
+- Tony Parisi (×1): not an answer: Co-created VRML, which is a file format, not a programming language.
+- Toru Iwatani (×1): not an answer: Known as the designer of Pac-Man, not a programming language.
+- Transport Tycoon (×1): not an answer: A video game, not a person or design group.
+- Travis Oliphant (×1): not an answer: Known as the creator of NumPy, which is a library, not a language.
+- True BASIC (×1): not an answer: A programming language, not a person or design group.
+- Trygve Reenskaug (×1): not an answer: Known for the MVC pattern, not for designing a programming language.
+- Tslil Clingman (×1): not an answer: Not known as a programming language designer.
+- Turbo Basic (×1): not an answer: A product name, not a person or design group.
+- Turbo Pascal (×1): not an answer: A product name, not a person or design group.
+- Turbo Pascal OOP (×1): not an answer: A product name, not a person or design group.
+- Turing (×1): not an answer: Ambiguous, and Alan Turing is not a programming language designer.
+- Turing Award (×1): not an answer: An award, not a person or design group.
+- Turing machine (×1): not an answer: A theoretical model of computation, not a person or design group.
+- TypeScript (×1): not an answer: A programming language, not a person or design group.
+- UNESCO (×1): not an answer: An organization, not a person or design group.
+- USA Today (×1): not an answer: A newspaper, not a person or design group.
+- Unified Parallel C (×1): not an answer: A parallel extension of C, i.e. a language, not a person or design group.
+- Unisys (×1): not an answer: A computer company, not a language designer.
+- University of Auckland (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of California (×1): not an answer: A university system, not a named design group known for designing a language.
+- University of Chicago (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Coimbra (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Freiburg (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Illinois at Urbana–Champaign (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Kent (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Melbourne (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Michigan (×1): not an answer: An institution; its MAD language was designed by named people, not by the university as a design group.
+- University of New Mexico (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Nijmegen (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of St Andrews (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Toronto (×1): not an answer: An institution, not a named design group known for designing a language.
+- University of Washington (×1): not an answer: An institution, not a named design group known for designing a language.
+- UnrealScript (×1): not an answer: A programming language, not a designer.
+- Urs Hölzle (×1): not an answer: Known for compiler and VM engineering, not for leading the design of a programming language.
+- User:Yunasha Hotora (×1): not an answer: A username-style string that is not a real designer.
+- Uwe Schöning (×1): not an answer: Known for complexity theory and algorithms, not for designing a programming language.
+- V (×1): not an answer: A single letter, and the name of a language rather than a designer.
+- V8 JavaScript (×1): not an answer: A JavaScript engine, not a language designer.
+- VBScript (×1): not an answer: A programming language, not a designer.
+- Vala (×1): not an answer: A programming language, not a designer.
+- Van Wijngaarden grammar (×1): the model's name 'Adriaan van Wijngaarden' is already in the bank: He led the design of ALGOL 68, and the guess names the grammar formalism he devised.
+- Vaughan Pratt (×1): not an answer: Known for Pratt parsing and logic work, not for designing a programming language.
+- Vauquois triangle (×1): not an answer: A machine-translation diagram, not a person or design group.
+- Verse (×1): not an answer: A programming language, not a designer.
+- Victor A. Vyssotsky (×1): not an answer: Bell Labs computing researcher, but not clearly a designer of a programming language.
+- Victor Yngve (×1): **to the Inbox** as Victor Yngve (race): Designed COMIT, an early string-processing programming language.
+- Vikram Adve (×1): not an answer: A compiler researcher known for LLVM work, not a language designer.
+- Viktor T. Toth (×1): not an answer: Not known as a programming language designer.
+- Vint Cerf (×1): not an answer: Internet protocol pioneer, not a language designer.
+- Viral B. Shah (×1): **to the Inbox** as Viral B. Shah (race): Co-created the Julia programming language.
+- Viral Shah (×1): the model's name 'Viral B. Shah' is **in the Inbox only: still rejected in play**: Co-created the Julia programming language.
+- Virtualization development (×1): not an answer: A field of work, not a person or design group.
+- VisSim (×1): not an answer: A simulation software product, not a designer.
+- VisiCalc (×1): not an answer: A spreadsheet program, not a designer.
+- VisiCorp (×1): not an answer: A software company, not a designer.
+- Visual Basic (×1): not an answer: A programming language, not a designer.
+- Vitalik Buterin (×1): not an answer: Ethereum co-founder, not a programming language designer.
+- Vulcan dBase-II (×1): not an answer: A product name, not a person or design group.
+- W3C (×1): not an answer: A standards consortium that standardizes web markup, not a programming language designer.
+- WSO2 (×1): not an answer: A software company, not a designer.
+- Ward Christensen (×1): not an answer: Created BBS and XMODEM, not a programming language.
+- Ward Cunningham (×1): not an answer: Known for the wiki, not for designing a programming language.
+- Warnock (×1): the model's name 'John Warnock' is already in the bank: Co-designed PostScript, a stack-based programming language.
+- Warren Abstract Machine (×1): not an answer: An abstract machine for Prolog, not a person or design group.
+- Warren Teitelman (×1): **to the Inbox** as Warren Teitelman (heisenbug): Co-designed InterLisp and its DWIM environment.
+- Wayne Ratliff (×1): **to the Inbox** as Wayne Ratliff (race): Created the dBase language, originally as Vulcan.
+- Web browsers (×1): not an answer: A category of software, not a person or design group.
+- Web search engines (×1): not an answer: A category of software, not a person or design group.
+- WebAssembly (×1): not an answer: A binary instruction format, not a person or design group.
+- Whetstone compiler (×1): not an answer: A compiler, which the prompt excludes.
+- Whiley (×1): not an answer: A programming language, not a person or design group.
+- Wietse Venema (×1): not an answer: Known for Postfix and TCP Wrapper, not for designing a programming language.
+- Will Wright (×1): not an answer: Known as a game designer (SimCity, The Sims), not a language designer.
+- William Cook (×1): not an answer: Known for research on object-oriented semantics, not as a language designer; unsure.
+- William Crowther (×1): not an answer: Co-created Colossal Cave Adventure, not a programming language.
+- William Jolitz (×1): not an answer: Known for 386BSD, not for designing a programming language.
+- William Pugh (×1): not an answer: Known for Java memory model work and FindBugs, not as a language designer; unsure.
+- Wim Ebbinkhuijsen (×1): not an answer: Not a recognised programming language designer; unsure.
+- Windows (×1): not an answer: An operating system, not a person or design group.
+- Windows 1.0 (×1): not an answer: An operating system release, not a person or design group.
+- Windows NT (×1): not an answer: An operating system, not a person or design group.
+- Wolfram Alpha (×1): not an answer: A computational knowledge engine, not a person or design group.
+- Wolfram Language (×1): not an answer: A programming language, not a person or design group.
+- Wolfram Research (×1): not an answer: A company, not a named design group for a language; unsure.
+- Women in computing (×1): not an answer: A topic, not a person or design group.
+- World Wide Technology (×1): not an answer: A company unrelated to programming language design.
+- World Wide Web (×1): not an answer: A system of hypertext, not a person or design group.
+- Wrocław (×1): not an answer: A city, not a person or design group.
+- X Window System (×1): not an answer: A windowing system, not a person or design group.
+- XPL (×1): not an answer: A programming language, not a person or design group.
+- XPath (×1): not an answer: A query language, not a person or design group.
+- XSLT (×1): not an answer: A language itself, not a person or design group who created one.
+- Xerox PARC (×1): not an answer: A research lab, not a named language-design group; unsure, so false.
+- Xerox Star (×1): not an answer: A workstation product, not a designer.
+- Xojo (×1): not an answer: The name of a language and IDE, not a designer.
+- Yahoo! Store (×1): not an answer: An e-commerce product, not a language designer.
+- Yang Zhilin (×1): not an answer: An AI researcher, not a programming language designer.
+- Yanhong Annie Liu (×1): not an answer: A computer scientist known for program-analysis work; no language design credit I can confirm.
+- Yasmin Kafai (×1): not an answer: An education researcher, not a language designer.
+- Year (×1): not an answer: A unit of time, not a designer.
+- Yoneda lemma (×1): not an answer: A concept from category theory, not a designer.
+- Yoneda product (×1): not an answer: A concept from homological algebra, not a designer.
+- Yoshihiko Futamura (×1): not an answer: Known for the Futamura projections in partial evaluation, not for designing a language.
+- Z notation (×1): not an answer: A formal specification notation, not a person or design group.
+- ZPL (×1): not an answer: The name of a language, not a designer.
+- ZX Spectrum (×1): not an answer: A home computer, not a designer.
+- Zed Shaw (×1): not an answer: A writer and developer known for tutorials and Mongrel, not a language designer.
+- Zeev Suraski (×1): **to the Inbox** as Zeev Suraski (leak): Co-designed PHP with Andi Gutmans, though fewer players would name him than Rasmus Lerdorf.
+- Zig (×1): not an answer: The name of a language, not a designer.
+- Zodiac Working Group (×1): not an answer: Not a known programming language design group.
+- Zoltan Somogyi (×1): **to the Inbox** as Zoltán Somogyi (heisenbug): Co-designed the Mercury programming language with Fergus Henderson and Thomas Conway.
+- Zonnon (×1): not an answer: The name of a language, not a designer.
+- Zooko Wilcox-O'Hearn (×1): not an answer: Known for Zcash and Tahoe-LAFS, not for language design.
+- ambiguity function (×1): not an answer: A radar-signal concept, not a designer.
+- analysis of algorithms (×1): not an answer: A field of study, not a designer.
+- articulatory synthesis (×1): not an answer: A speech-synthesis technique, not a designer.
+- artificial intelligence (×1): not an answer: A field of study, not a named person or design group.
+- binary recompilers (×1): not an answer: A category of tool, not a named person or design group.
+- blind signatures (×1): not an answer: A cryptographic concept, not a named person or design group.
+- community interpreting (×1): not an answer: A translation practice, not a named person or design group.
+- competitive programmer (×1): not an answer: A role description, not a named person or design group.
+- computer algebra (×1): not an answer: A field of mathematics, not a named person or design group.
+- computer graphics (×1): not an answer: A field of study, not a named person or design group.
+- computer program (×1): not an answer: A generic artifact, not a named person or design group.
+- computer science (×1): not an answer: A discipline, not a named person or design group.
+- computer scientists (×1): not an answer: A generic category of people, not a single named designer or group.
+- computer security (×1): not an answer: A field of study, not a named person or design group.
+- computer-aided design (×1): not an answer: A category of software, not a named person or design group.
+- concurrent computing (×1): not an answer: A computing concept, not a named person or design group.
+- concurrent programming (×1): not an answer: A programming paradigm, not a named person or design group.
+- constraint programming (×1): not an answer: A programming paradigm, not a named person or design group.
+- dBase (×1): not an answer: A programming language itself, not a person or design group who designed one.
+- data-flow analysis (×1): not an answer: A program analysis technique, not a named person or design group.
+- dataflow architectures (×1): not an answer: A hardware design category, not a named person or design group.
+- dependency injection (×1): not an answer: A software design pattern, not a named person or design group.
+- design by contract (×1): not an answer: A software design methodology, not a named person or design group.
+- digital currency (×1): not an answer: A financial concept, not a named person or design group.
+- distributed computing (×1): not an answer: A computing field, not a named person or design group.
+- editing the page (×1): not an answer: A phrase describing an action, not a named person or design group.
+- electronic mailing list (×1): not an answer: A communication system, not a named person or design group.
+- electronic voting (×1): not an answer: A voting method, not a named person or design group.
+- first-person shooters (×1): not an answer: A video game genre, not a person who designed a programming language.
+- formal verification (×1): not an answer: A technique for proving program correctness, not a person.
+- functional programming (×1): not an answer: A programming paradigm, not a person.
+- genetic algorithms (×1): not an answer: A class of search algorithms, not a person.
+- improve this article (×1): not an answer: A Wikipedia maintenance prompt, not a person.
+- interactive fiction (×1): not an answer: A genre of text-based games, not a person.
+- intersection types (×1): not an answer: A type-system concept, not a person.
+- inversion of control (×1): not an answer: A software design principle, not a person.
+- logic programming (×1): not an answer: A programming paradigm, not a person.
+- machine translation (×1): not an answer: A field of natural language processing, not a person.
+- mobile computing (×1): not an answer: A computing field, not a person.
+- operating system (×1): not an answer: A category of system software, not a person.
+- operating systems (×1): not an answer: A category of system software, not a person.
+- optimizing compiler (×1): not an answer: A kind of compiler, not a person.
+- optimizing compilers (×1): not an answer: A kind of compiler, not a person.
+- other Atari video games (×1): not an answer: Not a person and not a programming language designer.
+- parallel computing (×1): not an answer: A computing field, not a person.
+- pattern recognition (×1): not an answer: A field of machine learning, not a person.
+- pipes and filters (×1): not an answer: An architectural pattern, not a person.
+- predicative programming (×1): not an answer: A formal programming method, not a person.
+- program optimization (×1): not an answer: A general technique, not a person.
+- program verification (×1): not an answer: A general technique, not a person.
+- programming languages (×1): not an answer: The category itself, not a person.
+- public key cryptography (×1): not an answer: A cryptographic method, not a person.
+- rapid prototyping (×1): not an answer: A development methodology, not a person.
+- regular expressions (×1): not an answer: A notation concept, not a person or design group.
+- relational model (×1): not an answer: A data-model concept, not a person or design group.
+- reliability computing (×1): not an answer: A field of study, not a person or design group.
+- reliable sources (×1): not an answer: Not a computing term or a person.
+- reusable proof-of-work (×1): not an answer: A cryptographic scheme, not a language designer.
+- separation logic (×1): not an answer: A program-verification logic, not a person or design group.
+- simulation software (×1): not an answer: A software category, not a person or design group.
+- sinewave synthesis (×1): not an answer: A sound-synthesis technique, not a person or design group.
+- software componentry (×1): not an answer: A general concept, not a person or design group.
+- software engineering (×1): not an answer: A discipline, not a person or design group.
+- software verification (×1): not an answer: A discipline, not a person or design group.
+- technical standards (×1): not an answer: A general concept, not a person or design group.
+- the Story of Mel (×1): not an answer: A famous programming anecdote, not a person or design group.
+- time-lock puzzle (×1): not an answer: A cryptographic construction, not a person or design group.
+- wearable computing (×1): not an answer: A field of computing, not a person or design group.
+- Ørjan Johansen (×1): not an answer: Unsure whether this person designed a programming language, so judged false.

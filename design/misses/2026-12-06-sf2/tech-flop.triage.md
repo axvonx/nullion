@@ -1,0 +1,481 @@
+# Missed-guess triage: tech-flop.md (2026-12-06)
+
+## tech-flop · Name a tech product flop
+
+- 10:10 Games (×1): not an answer: A game studio, not a product.
+- 2nd Impact (×1): not an answer: Not a recognised tech product.
+- 3Com (×1): not an answer: A company, not a product.
+- 3Com Audrey (×1): **to the Inbox** as 3Com Audrey (race): A 1999 internet appliance widely regarded as a commercial failure.
+- 3D platformer (×1): not an answer: A genre, not a product.
+- 3rd Strike (×1): not an answer: A successful fighting game, not a commercial failure.
+- 7th Level (×1): not an answer: A game developer, not a product.
+- AC power outlet (×1): not an answer: Ordinary hardware, not a flop.
+- APB (×1): **to the Inbox** as APB (leak): The 2011 MMO APB: All Points Bulletin, widely called a commercial failure.
+- APIs (×1): not an answer: A generic concept, not a named product.
+- Activision (×1): not an answer: A company, not a product.
+- Adam Osborne (×1): not an answer: A person, not a product.
+- Adobe Flash (×1): not an answer: Widely used software, not generally called a commercial failure.
+- Advanced Micro Devices (×1): not an answer: A company, not a product.
+- Afro Samurai (×1): not an answer: Not widely called a commercial failure.
+- Afro Samurai 2 (×1): not an answer: Poorly received but not widely called a commercial failure.
+- Alamogordo (×1): not an answer: A place, not a product.
+- AlphaDream (×1): not an answer: A developer, not a product.
+- Amaterasu (×1): not an answer: A deity, not a tech product.
+- Amazon (×1): not an answer: A company, not a product.
+- Amazon Game Studios (×1): not an answer: A studio, not a product.
+- Amazon Prime (×1): not an answer: A successful service, not a flop.
+- Amperex Technology (×1): not an answer: A company, not a product.
+- Anarchy Reigns (×1): not an answer: A poor seller, but not widely called a commercial failure.
+- Andrew Wilson (×1): not an answer: A person, not a product.
+- Android (×1): not an answer: Android is one of the most successful mobile operating systems, not a flop.
+- Anthem (×1): **to the Inbox** as Anthem (npe): EA and BioWare's 2019 online shooter is widely regarded as a commercial and critical failure.
+- Apex Legends (×1): not an answer: Apex Legends was a major commercial success.
+- Apple (×1): not an answer: Apple is a company, not a product.
+- Apple Computer (×1): not an answer: Apple Computer is a former company name, not a product.
+- Apple II (×1): not an answer: The Apple II was a commercial success.
+- Apple III Plus (×1): not an answer: The flop is the original Apple III; the III Plus is a revision not generally known as a failure in its own right.
+- Apple Inc (×1): not an answer: Apple Inc is a company, not a product.
+- Arc Raiders (×1): not an answer: Arc Raiders was a successful release.
+- Art Nouveau (×1): not an answer: Art Nouveau is an art movement, not a tech product.
+- Artifact (×1): **to the Inbox** as Artifact (npe): Valve's 2018 digital card game is widely cited as a commercial flop.
+- Atari (×1): not an answer: Atari is a company name, not a product.
+- Atari Corporation (×1): not an answer: Atari Corporation is a company, not a product.
+- Atari had buried the unsold cartridges (×1): not an answer: This is a sentence about an event, not a named product.
+- Atsushi Inaba (×1): not an answer: Atsushi Inaba is a person, not a product.
+- Automobiles (×1): not an answer: Automobiles is a generic category, not a named product.
+- Babylon's Fall (×1): **to the Inbox** as Babylon's Fall (race): PlatinumGames' 2023 action game is widely described as a commercial flop.
+- Baer (×1): not an answer: Baer alone is a surname, not a named product.
+- Bandai Namco (×1): not an answer: Bandai Namco is a company, not a product.
+- Banjo-Kazooie (×1): not an answer: Banjo-Kazooie was a well-regarded commercial success.
+- Batman (×1): not an answer: Batman is a fictional character, not a tech product.
+- Battlecruiser 3000AD (×1): **to the Inbox** as Battlecruiser 3000AD (race): The 1996 space sim is notorious as a rushed commercial failure that shipped in poor condition.
+- Battlefield 1942 (×1): not an answer: Battlefield 1942 was a successful game.
+- Battlefield 2 (×1): not an answer: Battlefield 2 was a successful game.
+- Battlefield 6 (×1): not an answer: Battlefield 6 was a commercially successful release.
+- Bayonetta (×1): not an answer: A successful video game franchise, not a commercial failure.
+- Belo Corporation (×1): not an answer: A media company, not a product.
+- Best Buy (×1): not an answer: A retailer, not a product.
+- Beyond Good & Evil (×1): **to the Inbox** as Beyond Good & Evil (race): A 2003 video game that sold poorly and is often described as a commercial failure.
+- Beyond Good & Evil 2 (×1): not an answer: Long in development and not shipped, so it counts as vaporware, which is excluded.
+- Big Huge Games (×1): not an answer: A game developer, not a product.
+- Bill Atkinson (×1): not an answer: A person, not a product.
+- BioShock (×1): not an answer: A commercially successful video game franchise.
+- BioWare (×1): not an answer: A game developer, not a product.
+- Bloomberg News (×1): not an answer: A news organisation, not a failed product.
+- Broderbund (×1): not an answer: A software publisher, not a product.
+- Brütal Legend (×1): **to the Inbox** as Brütal Legend (leak): A 2009 video game widely described as a commercial disappointment and flop.
+- Buck Rogers (×1): not an answer: Too vague to identify a specific tech product flop.
+- Bungie (×1): not an answer: A game developer, not a product.
+- Byte (×1): not an answer: A computing magazine, not a commercial failure.
+- CEO (×1): not an answer: A job title, not a product.
+- COVID-19 pandemic (×1): not an answer: A public health event, not a product.
+- CP System III (×1): not an answer: An arcade board, but not widely called a commercial failure, so unsure.
+- Call of Duty (×1): not an answer: A commercially successful video game franchise.
+- Capcom (×1): not an answer: A game company, not a product.
+- Chun-Li (×1): not an answer: A fictional character, not a product.
+- Cinematronics (×1): not an answer: An arcade manufacturer, not a product.
+- Clippy (×1): **to the Inbox** as Clippy (npe): Microsoft Office Assistant, a widely ridiculed and withdrawn feature often cited as a failure.
+- Clover Studio (×1): not an answer: A game developer, not a product.
+- Coleco (×1): not an answer: A company name, not a specific product.
+- Comic Sans (×1): not an answer: A typeface, not a tech product or service, and not a commercial failure.
+- Command & Conquer (×1): not an answer: A successful game franchise, not a commercial failure.
+- Commodore 64 (×1): not an answer: One of the best-selling home computers, not a flop.
+- Commodore International (×1): not an answer: A company, not a product or service.
+- Commodore SX-64 (×1): **to the Inbox** as Commodore SX-64 (race): Commodore's portable colour computer, a well-known commercial failure.
+- Complex (×1): not an answer: A media brand, not a tech product flop.
+- Conker (×1): not an answer: A game series, not a recognised commercial failure.
+- Conker's Bad Fur Day (×1): not an answer: A well-received game that sold reasonably, not widely called a flop.
+- Cortana (×1): not an answer: Unsure whether it is widely called a commercial failure rather than just a lagging product.
+- Crackdown (×1): not an answer: A game that was reasonably successful, not a widely known flop.
+- Creative Computing (×1): not an answer: A magazine, not a tech product.
+- Crystal Dynamics (×1): not an answer: A game studio, not a product.
+- Crytek UK (×1): not an answer: A game studio, not a product.
+- CueCat (×1): **to the Inbox** as CueCat (leak): Digital Convergence's barcode scanner, a famous consumer hardware flop.
+- Curt Schilling (×1): not an answer: A person, not a product.
+- Cyan Worlds (×1): not an answer: A game studio, not a product.
+- DC Universe (×1): not an answer: Ambiguous between a successful online game and a streaming service, so not clearly a flop.
+- Daikatana (×1): **to the Inbox** as Daikatana (npe): Ion Storm's heavily hyped 2000 shooter, a well-known commercial failure.
+- Danger (×1): not an answer: A company name, not a product.
+- Danny Bilson (×1): not an answer: A person, not a product.
+- Dante (×1): not an answer: An audio networking protocol or a historical person, neither a flop.
+- David Jones (×1): not an answer: A person, not a product.
+- David Pogue (×1): not an answer: A journalist, not a product.
+- Dell (×1): not an answer: A company, not a specific product or service.
+- Derek Smart (×1): not an answer: A person, not a product.
+- Destiny (×1): not an answer: Bungie's game franchise was a commercial success, not a widely called flop.
+- Destiny 2 (×1): not an answer: A commercially successful game, not a widely called flop.
+- Devil May Cry (×1): not an answer: A popular, successful action game franchise.
+- Digital Illusions CE (×1): not an answer: A game studio, not a product.
+- Disney Interactive Studios (×1): not an answer: A publisher division, not a product.
+- Dominion (×1): not an answer: Ambiguous and not known as a commercial flop tech product.
+- Don Estridge (×1): not an answer: A person, not a product.
+- Donkey Kong (×1): not an answer: A hugely successful game franchise.
+- Donkey Kong 64 (×1): not an answer: A well-selling game, not widely called a flop.
+- Doom (×1): not an answer: A famously successful game franchise.
+- DotEmu (×1): not an answer: A publisher and porting studio, not a product.
+- Dota 2 (×1): not an answer: A hugely popular game, not a flop.
+- Double Fine (×1): not an answer: A game studio, not a product.
+- Double Fine Productions (×1): not an answer: A game studio, not a product.
+- Dragon Age (×1): not an answer: A successful RPG franchise; individual entries underperforming does not make it a widely called flop.
+- Dragon Ball FighterZ (×1): not an answer: A popular, successful fighting game.
+- EA Los Angeles (×1): not an answer: A game studio, not a product.
+- Electronic Arts (×1): not an answer: A company, not a product.
+- Elite Beat Agents (×1): not an answer: A modest but not widely called flop game.
+- Epic Games (×1): not an answer: A company, not a product.
+- Epic Mickey (×1): not an answer: A moderately selling game, not widely called a commercial failure.
+- Epic Mickey 2 (×1): not an answer: A moderately selling game, not widely called a commercial failure.
+- Evo 2018 (×1): not an answer: A fighting game tournament event, not a product.
+- Facts On File (×1): not an answer: A reference book publisher, not a tech product.
+- Famitsu (×1): not an answer: A games magazine, not a flop.
+- Fantastic Four (×1): not an answer: A superhero film and comic franchise, not a tech product.
+- Farhad Manjoo (×1): not an answer: A journalist, not a product.
+- Films 20th century (×1): not an answer: Not a recognised tech product; it looks like a fragment of a studio name.
+- Final Fight (×1): not an answer: A successful arcade and SNES video game, not a commercial failure.
+- Five Nights at Freddy's (×1): not an answer: A commercially successful horror game franchise.
+- Focal Press (×1): not an answer: A publisher of technical books, not a product.
+- Forbes (×1): not an answer: A business magazine, not a tech product.
+- Frank Miller (×1): not an answer: A comics creator, not a product.
+- Frontier Developments (×1): not an answer: A game studio, not a product.
+- Frontlines (×1): not an answer: Its commercial failure is not widely enough recognised to accept with confidence.
+- Frostbite Engine (×1): not an answer: A successful game engine widely used by EA and others.
+- Funko Fusion (×1): **to the Inbox** as Funko Fusion (race): A 2025 video game by Funko that sold poorly and was widely reported as a commercial failure.
+- G-Nome (×1): not an answer: No recognised tech product by this name.
+- Gabe Newell (×1): not an answer: A person, not a product.
+- Galaxy Note (×1): not an answer: The Samsung phone series was successful; only the Note 7 is a famous flop, and that is not what was typed.
+- Gamasutra (×1): not an answer: A games industry website, not a commercial failure.
+- Game of Thrones (×1): not an answer: A successful TV series, not a tech product.
+- GameSpot (×1): not an answer: A successful games website, not a commercial failure.
+- GameSpy (×1): not an answer: A defunct online service, but not widely called a commercial flop.
+- Gartner (×1): not an answer: A research and advisory firm, not a product.
+- Gartner Group (×1): not an answer: A research and advisory firm, not a product.
+- Geoff Keighley (×1): not an answer: A person, not a product.
+- Giant Bomb (×1): not an answer: A games website, not a commercial failure.
+- Google (×1): not an answer: A company, not a specific product flop.
+- Grand Theft Auto (×1): not an answer: A highly successful video game series.
+- Grim Fandango (×1): **to the Inbox** as Grim Fandango (leak): LucasArts adventure game often cited as a commercial disappointment despite critical acclaim.
+- Guinness World Record (×1): not an answer: A record title, not a tech product.
+- Guinness World Records Gamer's Edition (×1): not an answer: Not widely known as a commercial failure.
+- HPE Integrity Superdome (×1): not an answer: Enterprise server line not widely called a flop.
+- Half-Life (×1): not an answer: Hugely successful, not a flop.
+- Half-Life 2 (×1): not an answer: Hugely successful, not a flop.
+- Hardsuit Labs (×1): not an answer: A studio, not a product.
+- Harebrained Schemes (×1): not an answer: A studio, not a product.
+- Harry Potter (×1): not an answer: A fictional franchise, not a tech product.
+- Hearthstone (×1): not an answer: Successful online card game, not a flop.
+- Herzog Zwei (×1): not an answer: Not widely called a commercial failure.
+- Hideki Kamiya (×1): not an answer: A person, not a product.
+- Highguard (×1): **to the Inbox** as Highguard (race): 2026 Wildlight Entertainment shooter widely reported as a rapid commercial flop with layoffs, though my confidence is moderate.
+- Homefront (×1): **to the Inbox** as Homefront (leak): THQ shooter widely called a commercial disappointment in 2011.
+- HotSync (×1): not an answer: Palm sync software, not called a flop.
+- Humble Bundle (×1): not an answer: Successful online store, not a flop.
+- I (×1): not an answer: Not a named product.
+- IBM PC-compatible (×1): not an answer: A product class, not a named flop.
+- IGN (×1): not an answer: Successful games website, not a flop.
+- Intel (×1): not an answer: A company, not a product.
+- Intel 8088 (×1): not an answer: Successful chip, not a flop.
+- Intel Atom (×1): **to the Inbox** as Intel Atom (leak): Atom-based smartphones are widely cited as a failed mobile push that Intel abandoned.
+- Internet appliance (×1): not an answer: A product category, not a named instance.
+- Ion Storm (×1): not an answer: A studio, not a product.
+- Irrational Games (×1): not an answer: A studio, not a product.
+- Itanium (×1): **to the Inbox** as Itanium (npe): Intel and HP's 64-bit IA-64 processor line is widely cited as a commercial failure.
+- J Allard (×1): not an answer: A Microsoft executive, a person rather than a product.
+- J. C. Penney (×1): not an answer: A department store chain, not a tech product.
+- Jack Black (×1): not an answer: An actor, not a product.
+- Jack and the Beanstalk (×1): not an answer: A fairy tale, not a product.
+- Jack the Giantkiller (×1): not an answer: A fairy tale character, not a product.
+- Japan (×1): not an answer: A country, not a product.
+- Jason Schreier (×1): not an answer: A journalist, not a product.
+- Jazz Jackrabbit 2 (×1): not an answer: A video game not widely known as a commercial failure.
+- Jazz Jackrabbit 3 (×1): not an answer: A video game not widely known as a commercial failure.
+- Jef Raskin (×1): not an answer: A person (Apple Macintosh and Canon Cat designer), not a product.
+- Joe Belfiore (×1): not an answer: A Microsoft executive, a person rather than a product.
+- John Couch (×1): not an answer: A person, not a product.
+- John Romero (×1): not an answer: A game developer, a person rather than a product.
+- John Sculley (×1): not an answer: A former Apple CEO, a person rather than a product.
+- Jony Ive (×1): not an answer: A designer, a person rather than a product.
+- JooJoo (×1): **to the Inbox** as JooJoo (race): Fusion Garage's 2010 tablet, widely reported as a commercial flop.
+- Jordan Mechner (×1): not an answer: A game developer, a person rather than a product.
+- Joseph Nocera (×1): not an answer: A journalist, not a product.
+- Jovan Hutton Pulitzer (×1): not an answer: A person, not a product.
+- Junction Point Studios (×1): not an answer: A game studio, not a product.
+- K2 Network (×1): not an answer: Not a recognised tech product flop; unsure.
+- Kaos Studios (×1): not an answer: A game studio, not a product.
+- Keiichi Yano (×1): not an answer: A person, not a product.
+- Ken (×1): not an answer: Ambiguous name, not a identifiable product.
+- Kickstarter (×1): not an answer: A crowdfunding platform that is not widely regarded as a commercial failure.
+- King of Meat (×1): **to the Inbox** as King of Meat (race): A 2018 PlayStation 4 brawler widely cited as a commercial flop that was quickly abandoned.
+- Kingdoms of Amalur (×1): **to the Inbox** as Kingdoms of Amalur: Reckoning (leak): A 2012 action RPG whose poor sales contributed to 38 Studios' collapse.
+- Kmart (×1): not an answer: A retail chain, not a tech product.
+- Lemmy Kilmister (×1): not an answer: A musician, not a tech product.
+- Leonsis (×1): not an answer: A person's surname (Ted Leonsis), not a tech product.
+- Limited Run Games (×1): not an answer: A game publisher, not a product, and not a known flop.
+- Linux (×1): not an answer: A widely successful operating system kernel, not a flop.
+- List of best-selling video games (×1): not an answer: A list article, not a single product.
+- List of commercial failures in computing (×1): not an answer: A list article, not a single product.
+- List of commercial failures in video game consoles (×1): not an answer: A list article, not a single product.
+- List of films considered the worst (×1): not an answer: A list article about films, not a tech product.
+- List of television shows notable for negative reception (×1): not an answer: A list article about television, not a tech product.
+- List of video games listed among the best (×1): not an answer: A list article, not a single product.
+- List of video games notable for negative reception (×1): not an answer: A list article, not a single product.
+- Lita Ford (×1): not an answer: A musician, not a tech product.
+- Looking Glass Studios (×1): not an answer: A game developer, not a product.
+- Lotus 1-2-3 (×1): not an answer: A once-dominant spreadsheet, not a commercial failure.
+- Lotus Symphony (×1): not an answer: A free office suite whose failure is not widely called a commercial flop, so unsure.
+- LucasArts (×1): not an answer: A game studio, not a product.
+- MHz (×1): not an answer: A unit of frequency, not a product.
+- MIDI (×1): not an answer: A music protocol standard, not a product or flop.
+- Mac (×1): not an answer: A successful product line, not a flop.
+- Mac Mini (×1): not an answer: A successful computer, not a flop.
+- Mac OS X (×1): not an answer: A successful operating system, not a flop.
+- Macintosh Portable (×1): **to the Inbox** as Macintosh Portable (leak): Apple's 1989 laptop was widely regarded as a commercial failure due to its high price and weight.
+- Macintosh XL (×1): **to the Inbox** as Macintosh XL (heisenbug): Apple's rebadged Lisa 2 from 1985 is a little-known computing flop.
+- MadWorld (×1): not an answer: A Wii game without a widely recognized reputation as a commercial failure.
+- Magic (×1): not an answer: Too generic to identify a specific tech product flop.
+- Majesco (×1): not an answer: A video game publisher, not a product.
+- Manhunt 2 (×1): not an answer: Known for its controversy and ratings troubles, not as a widely called commercial failure.
+- Marathon (×1): not an answer: Not widely identified as a commercial flop, and its recent status is unclear.
+- Marathon trilogy (×1): not an answer: A game series not widely identified as a commercial failure.
+- Mario (×1): not an answer: A successful franchise, not a flop.
+- Mario & Luigi (×1): not an answer: A successful RPG series, not a flop.
+- Marvel (×1): not an answer: A media brand, not a specific product.
+- Marvel vs. Capcom (×1): not an answer: A well-regarded fighting game series, not a flop.
+- Marvel vs. Capcom 2 (×1): not an answer: A well-regarded fighting game, not a flop.
+- Marvel's Avengers (×1): **to the Inbox** as Marvel's Avengers (npe): Square Enix's 2020 game is widely called a commercial failure after weak sales and a rapid decline in players.
+- Mass Effect 3 (×1): not an answer: A critically and commercially successful game, not a flop.
+- Massachusetts (×1): not an answer: A US state, not a tech product.
+- Mattel Aquarius (×1): **to the Inbox** as Mattel Aquarius (race): Mattel's 1983 home computer is a known commercial flop from the early home computing era.
+- Maximum PC (×1): not an answer: A computing magazine, not a flop.
+- Mega Man (×1): not an answer: A successful franchise, not a flop.
+- Metacritic (×1): not an answer: A review aggregator website, not a commercial failure.
+- Metal Gear Solid (×1): not an answer: A highly successful game series, not a flop.
+- Metro (×1): not an answer: Ambiguous, and no specific tech product flop is clearly meant.
+- Michael Arrington (×1): not an answer: A person, not a product.
+- Microsoft (×1): not an answer: A company, not a product.
+- Microsoft Excel (×1): not an answer: A widely successful spreadsheet product, not a flop.
+- Microsoft Office (×1): not an answer: A successful product suite, not a commercial failure.
+- Microsoft Windows (×1): not an answer: The Windows line is a major commercial success overall, though individual releases like Vista and ME flopped.
+- Mitch Kapor (×1): not an answer: A person, not a product.
+- Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 (×1): not an answer: A video game not widely called a commercial failure.
+- Mortal Kombat (×1): not an answer: A successful fighting game franchise.
+- Motorola 68000 (×1): not an answer: A CPU, not a commercial failure.
+- Motorola 68HC000 (×1): not an answer: A microcontroller, not a commercial failure.
+- MultiVersus (×1): **to the Inbox** as MultiVersus (leak): Warner Bros.' free-to-play crossover fighter flopped at launch in 2024 and its servers were shut down in 2025.
+- Music (×1): not an answer: A generic word, not a named product.
+- Myst series (×1): not an answer: A successful adventure game series.
+- NPD Group (×1): not an answer: A market research firm, not a product.
+- New York (×1): not an answer: A place, not a product.
+- Nier (×1): not an answer: A well-regarded video game series, not a widely called flop.
+- Nintendo (×1): not an answer: A company, not a product.
+- Nintendo 3DS (×1): not an answer: A commercially successful handheld, not widely called a flop.
+- Nintendo 64 (×1): not an answer: A commercially successful console.
+- Nintendo Life (×1): not an answer: A games news website, not a failed product.
+- Nintendo Switch (×1): not an answer: A very successful console.
+- No More Heroes (×1): not an answer: A video game series, not widely called a commercial failure.
+- No Starch Press (×1): not an answer: A book publisher, not a product.
+- Nokia (×1): not an answer: A company, not a product.
+- Nokia Lumia (×1): **to the Inbox** as Nokia Lumia (leak): Nokia's Windows Phone line is widely remembered as a commercial failure.
+- Nokia Lumia 1020 (×1): not an answer: A camera-focused phone that was not widely called a commercial failure.
+- Nokia Lumia 520 (×1): not an answer: A budget Lumia that sold very well, so not a flop.
+- Nvidia Ion (×1): not an answer: A modest netbook graphics platform, not widely called a commercial failure.
+- Opteron (×1): not an answer: AMD server CPU line that was a successful product, not a commercial failure.
+- Origin Systems (×1): not an answer: Game developer company, not a product.
+- Osborne 1 (×1): **to the Inbox** as Osborne 1 (npe): Early portable computer whose maker's sales collapsed, making it a famous commercial flop and the namesake of the Osborne effect.
+- Osborne Executive (×1): **to the Inbox** as Osborne Executive (leak): Failed 1983 follow-up to the Osborne 1 that helped sink the company.
+- Osborne effect (×1): not an answer: A marketing phenomenon, not a product.
+- Osu! Tatakae! Ouendan (×1): not an answer: Well-regarded rhythm game, not a commercial failure.
+- Overkill Software (×1): not an answer: Game developer company, not a product.
+- Overkill's The Walking Dead (×1): **to the Inbox** as Overkill's The Walking Dead (race): 2015 game that was poorly received and widely cited as a commercial disappointment.
+- Ozzy Osbourne (×1): not an answer: A person, not a tech product.
+- PC (×1): not an answer: Generic product category, not a specific flop.
+- PC Magazine (×1): not an answer: Publication, not a tech product.
+- PC World (×1): not an answer: Publication and retailer, not a flopped product.
+- PCjr (×1): the model's name 'IBM PCjr' is **in the Inbox only: still rejected in play**: IBM's 1984 home computer, widely remembered as a commercial flop.
+- PCjr Magazine (×1): not an answer: Publication, not a tech product.
+- PCjr World (×1): not an answer: Publication, not a tech product.
+- PEEK and POKE (×1): not an answer: BASIC commands, not a product.
+- PS/2 port (×1): not an answer: Hardware connector standard, not a commercial failure.
+- PSN (×1): not an answer: PlayStation Network, a successful online service.
+- Palm (×1): not an answer: Brand name, not a specific flopped product.
+- Paradox Interactive (×1): not an answer: Publisher company, not a product.
+- Pat Gelsinger (×1): not an answer: A person, not a tech product.
+- Payday (×1): not an answer: Successful game series, not a commercial failure.
+- Payday 2 (×1): not an answer: Successful game, not a commercial failure.
+- Phoenix (×1): not an answer: Ambiguous name with no clearly identified flopped product.
+- PlatinumGames (×1): not an answer: Game developer company, not a product.
+- PlayStation (×1): not an answer: A successful brand, not a product widely called a commercial failure.
+- PlayStation 3 (×1): not an answer: Slow start, but commercially successful and not widely called a flop.
+- PlayStation 4 (×1): not an answer: Commercially successful console, not a flop.
+- PlayStation 5 (×1): not an answer: Commercially successful console, not a flop.
+- PlayStation Network (×1): not an answer: Successful online service; outages are excluded and it is not called a flop.
+- Pocket PC (×1): not an answer: A platform line that was not widely called a commercial failure.
+- Polygon (×1): not an answer: A games website, not a flop.
+- Poqet (×1): **to the Inbox** as Poqet PC (heisenbug): The Poqet PAD palmtop PC (1990s) is a well-known commercial failure.
+- Ports (×1): not an answer: Not a product.
+- Power Mac G4 (×1): not an answer: The G4 line was successful; the flop is the G4 Cube, not this line.
+- Prince of Persia (×1): not an answer: A well-regarded game series, not a flop.
+- Program Manager (×1): not an answer: A Windows shell component, not widely called a flop.
+- Project MyWorld (×1): not an answer: Unsure it is a real, named product with a known flop reputation.
+- Psychonauts (×1): **to the Inbox** as Psychonauts (leak): The 2005 game sold poorly and is often cited as a commercial failure despite critical acclaim.
+- Psychonauts 2 (×1): not an answer: Not widely called a commercial failure.
+- Public Investment Fund (×1): not an answer: A state investment fund, not a tech product.
+- Puyo Puyo (×1): not an answer: A popular puzzle game series, not a flop.
+- Puyo Puyo Chronicle (×1): not an answer: A game not widely called a commercial failure.
+- Puyo Puyo Tetris 2 (×1): not an answer: A game not widely called a commercial failure.
+- Puyo Puyo! 15th Anniversary (×1): not an answer: A game not widely called a commercial failure.
+- Puyo Puyo!! 20th Anniversary (×1): not an answer: A game not widely called a commercial failure.
+- Puyopuyo!! Quest (×1): not an answer: A mobile game not widely called a flop.
+- QR codes (×1): not an answer: A widely used technology, not a flop.
+- RF output (×1): not an answer: A signal output type, not a product.
+- RPG (×1): not an answer: A game genre, not a product.
+- Radar Scope (×1): **to the Inbox** as Radar Scope (race): Nintendo's 1980 arcade game was a notorious US commercial flop that left unsold cabinets, prompting the Donkey Kong conversion.
+- Rare (×1): not an answer: Rare is a game developer, not a product.
+- Realtime Worlds (×1): not an answer: Realtime Worlds is a company; its flop APB is the product, not the name typed.
+- Resident Evil (×1): not an answer: Resident Evil is a commercially successful franchise.
+- Respawn Entertainment (×1): not an answer: Respawn Entertainment is a company, not a product.
+- Rhode Island (×1): not an answer: Rhode Island is a US state.
+- Richard Garfield (×1): not an answer: Richard Garfield is a game designer, not a product.
+- Riven (×1): not an answer: Riven was a critically and commercially successful Myst sequel.
+- Rob Halford (×1): not an answer: Rob Halford is a musician, not a product.
+- Rocksteady Studios (×1): not an answer: Rocksteady Studios is a developer, not a product.
+- Rust (×1): not an answer: Rust is a successful game and programming language, not widely called a flop.
+- Ryu (×1): not an answer: Ryu is a Street Fighter character, not a product.
+- Samsung (×1): not an answer: Samsung is a company, not a product.
+- Samsung Galaxy Note 7 (×1): **to the Inbox** as Samsung Galaxy Note 7 (npe): Battery-fire recall led to Samsung discontinuing the phone, widely cited as a major product failure.
+- Samsung SDI (×1): not an answer: Samsung SDI is a battery manufacturer, not a product.
+- Sanzaru Games (×1): not an answer: Sanzaru Games is a developer, not a product.
+- Sega (×1): not an answer: Sega is a company, not a product.
+- Shenmue (×1): **to the Inbox** as Shenmue (race): Sega's game was a costly commercial disappointment that sold poorly against its budget.
+- Shenmue II (×1): **to the Inbox** as Shenmue II (race): The sequel to Shenmue also sold poorly and is cited as a commercial failure.
+- Shigeru Miyamoto (×1): not an answer: Shigeru Miyamoto is a designer, not a product.
+- Sierra Entertainment (×1): not an answer: Sierra Entertainment is a company, not a product.
+- Silicon Graphics (×1): not an answer: Silicon Graphics is a company, not a product.
+- Sin City (×1): not an answer: Sin City is a comic and film, not a tech product.
+- Skybound Entertainment (×1): not an answer: Skybound Entertainment is a company, not a product.
+- Smoking Car Productions (×1): not an answer: Smoking Car Productions is a company, not a product.
+- Solaris (×1): not an answer: Sun's Unix OS, not widely called a commercial flop.
+- Sonic Boom (×1): **to the Inbox** as Sonic Boom (leak): The 2014 Sonic Boom games were widely panned and sold poorly, though fans rarely cite them as a flop.
+- Sonic Runners (×1): not an answer: Obscure mobile game; not clearly known as a flop.
+- Sonic Team (×1): not an answer: A development studio, not a product.
+- Sonic the Hedgehog (×1): not an answer: A successful franchise, not a flop.
+- Sony Interactive Entertainment (×1): not an answer: A company, not a product.
+- Square Enix (×1): not an answer: A company, not a product.
+- Starbreeze Studios (×1): not an answer: A studio, not a product.
+- Start screen (×1): not an answer: A UI element, not a product.
+- Steam (×1): not an answer: A successful platform, not a flop.
+- Steam Spy (×1): not an answer: A third-party stats site, not a flop.
+- Stephen Manes (×1): not an answer: A person, not a product.
+- Steve Jobs (×1): not an answer: A person, not a product.
+- Steve Wozniak (×1): not an answer: A person, not a product.
+- Steven Spielberg (×1): not an answer: A person, not a product.
+- Street Fighter (×1): not an answer: A successful franchise, not a flop.
+- Street Fighter Alpha (×1): not an answer: A successful game, not a flop.
+- Street Fighter II (×1): not an answer: A hugely successful game, not a flop.
+- Street Fighter III (×1): not an answer: Slow initially but not widely called a flop.
+- Street Fighter IV (×1): not an answer: A successful game, not a flop.
+- Suicide Squad (×1): not an answer: Ambiguous; the well-known one is a 2016 film, not a tech product.
+- Sun Microsystems (×1): not an answer: A company, not a product.
+- Sundance (×1): not an answer: A film festival or institute, not a tech product.
+- Sunset (×1): not an answer: Too ambiguous to identify a specific tech product.
+- Super Street Fighter II Turbo (×1): not an answer: A successful game, not a flop.
+- Swype (×1): not an answer: Real keyboard software, but it isn't widely called a commercial failure.
+- System Shock (×1): not an answer: A video game, not a tech product widely called a flop.
+- System Shock 2 (×1): not an answer: A video game, not a tech product widely called a flop.
+- T-Mobile Sidekick (×1): not an answer: A popular phone; its notable failure was a 2009 data-loss outage, which is excluded.
+- THQ (×1): not an answer: A game publisher, not a product.
+- THQ Nordic AB (×1): not an answer: A game publisher, not a product.
+- Takashi Okazaki (×1): not an answer: A manga artist, not a product.
+- Take-Two Interactive (×1): not an answer: A game publisher, not a product.
+- Tale of Tales (×1): not an answer: A game developer, not a product.
+- TechRadar (×1): not an answer: A tech news website, not a product flop.
+- Tekken (×1): not an answer: A successful fighting game franchise.
+- Television shows (×1): not an answer: A generic category, not a named instance.
+- Tencent (×1): not an answer: A company, not a product.
+- Texas Instruments (×1): not an answer: A company, not a product.
+- Texas Monthly (×1): not an answer: A magazine, not a product flop.
+- The Chinese Room (×1): not an answer: A game developer, not a product.
+- The Coca-Cola Company (×1): not an answer: A company, not a tech product.
+- The Daily Telegraph (×1): not an answer: A newspaper, not a tech product.
+- The Dumbest 25 moments in gaming (×1): not an answer: A list article, not a product.
+- The Dumbest 25 moments in gaming from GameSpy (×1): not an answer: A list article, not a product.
+- The Game Awards 2024 (×1): not an answer: An awards event, not a product.
+- The Game Awards 2025 (×1): not an answer: An awards event, not a product.
+- The Guardian (×1): not an answer: A newspaper, not a tech product.
+- The Lamplighters League (×1): not an answer: A game not widely called a commercial failure.
+- The Last Express (×1): **to the Inbox** as The Last Express (race): Jordan Mechner's 1997 adventure game is widely cited as a commercial flop despite critical acclaim.
+- The Learning Company (×1): not an answer: A software publisher, not a specific product, and not widely called a product flop.
+- The Legend of Zelda (×1): not an answer: A successful game franchise, not a commercial failure.
+- The New York Times (×1): not an answer: A newspaper, not a tech product flop.
+- The Path (×1): not an answer: A small indie game not widely known as a commercial failure.
+- The Silicon Valley 10 & 1 06.16.10 (×1): not an answer: Not a real named product; appears to be a joke or nonsense entry.
+- The Verge (×1): not an answer: A tech news website, not a flop.
+- The Walking Dead (×1): not an answer: A successful TV series and game franchise, not a flop.
+- The Wall Street Journal (×1): not an answer: A newspaper, not a tech product flop.
+- Thief (×1): **to the Inbox** as Thief (leak): The 2014 Thief reboot sold poorly and is often cited as a commercial flop.
+- TiMi Studio Group (×1): not an answer: A game studio, not a product.
+- Tim Curry (×1): not an answer: A person (actor), not a product.
+- Tim Schafer (×1): not an answer: A person (game designer), not a product.
+- Time (×1): not an answer: A magazine, not a tech product flop.
+- Tom Clancy's Splinter Cell (×1): not an answer: A successful game franchise, not a commercial failure.
+- Trash (×1): not an answer: Too generic and not a specific named product.
+- Trauma Studios (×1): not an answer: A game studio, not a product.
+- Trip Hawkins (×1): not an answer: A person (3DO founder), not a product.
+- Troika Games (×1): not an answer: A game studio, not a product.
+- Twitch (×1): not an answer: A successful live-streaming service, not a flop.
+- Ubisoft (×1): not an answer: A game company, not a product.
+- Ultimate Marvel vs. Capcom 3 (×1): not an answer: A well-received fighting game, not a flop.
+- Uncharted 2 (×1): not an answer: A critically acclaimed, successful game, not a flop.
+- Universal Combat (×1): not an answer: Not a well-known product widely called a commercial failure.
+- Universal Pictures (×1): not an answer: A film studio, not a tech product.
+- Unreal Engine (×1): not an answer: A successful game engine, not a flop.
+- Uru (×1): not an answer: Uru: Ages Beyond Myst is a niche game that underperformed, but it isn't widely called a commercial failure.
+- Valve Corporation (×1): not an answer: A company, not a tech product.
+- Vampire (×1): not an answer: Too vague to name a specific product.
+- Verizon Wireless (×1): not an answer: A carrier and company, not a product widely called a flop.
+- Versus Evil (×1): not an answer: A publisher, not a product.
+- Video games (×1): not an answer: A generic category, not a named product.
+- Video games commercial failures (×1): not an answer: A category description, not a named product.
+- Virtua Fighter (×1): not an answer: A successful fighting game franchise, not a flop.
+- Vivendi Games (×1): not an answer: A company, not a product.
+- Vixen (×1): not an answer: No identifiable tech product by this name.
+- Walt Mossberg (×1): not an answer: A technology journalist, not a product.
+- Warcraft (×1): not an answer: A highly successful game franchise, not a flop.
+- Warhammer Age of Sigmar (×1): not an answer: A tabletop wargame, not a tech product, and not a known flop.
+- Warner Bros (×1): not an answer: A company, not a product.
+- Warner Bros. Discovery (×1): not an answer: A media company, not a product.
+- Warner Bros. Games (×1): not an answer: A game publishing division, not a product.
+- White Wolf Publishing (×1): not an answer: A publisher, not a product.
+- Wii (×1): not an answer: A commercially successful console; the Wii U is the flop, not the Wii.
+- Windows (×1): not an answer: A hugely successful operating system family, not a flop.
+- Windows 3.x (×1): not an answer: A successful release that built the mainstream PC market.
+- Windows 8 (×1): **to the Inbox** as Windows 8 (npe): Widely cited as a commercial and reception flop, mainly over the removed Start menu and touch-first design.
+- Windows 95 (×1): not an answer: A landmark commercial success, not a flop.
+- Windows CE (×1): not an answer: An embedded OS with niche use, not widely called a flop.
+- Windows Mobile (×1): **to the Inbox** as Windows Mobile (leak): Widely called a failed smartphone platform that lost to iOS and Android.
+- Windows NT kernel (×1): not an answer: A core OS component that succeeded, not a flop.
+- Windows XP (×1): not an answer: A successful, widely used operating system, not a commercial failure.
+- Wired (×1): not an answer: A technology magazine, not a tech product flop.
+- World of Darkness (×1): not an answer: A tabletop RPG line, not a tech product flop.
+- World of Warcraft (×1): not an answer: A hugely successful online game, not a flop.
+- X-Men (×1): not an answer: A comic book franchise, not a tech product.
+- XIII (×1): not an answer: Ambiguous and not a clearly identifiable tech product flop.
+- Xbox (×1): not an answer: A commercially successful console line, not widely called a flop.
+- Xbox 360 (×1): not an answer: A commercially successful console, not widely called a flop.
+- Xbox One (×1): not an answer: Had a rocky launch but sold well overall, so not widely called a commercial failure.
+- Xbox Series X/S (×1): not an answer: A successful current console, not a flop.
+- Xerox Alto (×1): not an answer: An influential research workstation, unsure whether it is widely called a commercial failure.
+- Xerox PARC (×1): not an answer: A research lab, not a product.
+- Yellow Peril (×1): not an answer: A historical racist term, not a tech product.
+- Zilog Z80A (×1): not an answer: A successful microprocessor, not a flop.
+- dynamic RAM (×1): not an answer: A memory technology category, not a named product.
+- iNiS Corporation (×1): not an answer: A game developer company, not a product.
+- iOS (×1): not an answer: A successful mobile operating system, not a flop.
+- iPad (×1): not an answer: A hugely successful tablet, not a flop.
+- iPhone (×1): not an answer: A hugely successful phone, not a flop.
+- iPhone 6s (×1): not an answer: A successful phone model, not a flop.
+- iPod (×1): not an answer: A successful music player, not a flop.
+- mAh (×1): not an answer: A unit of charge capacity, not a product.
+- microSD (×1): not an answer: A memory card format, not a flop product.
+- multi-core CPUs (×1): not an answer: A processor design category, not a named product.
+- with a 0% rating on Rotten Tomatoes (×1): not an answer: A joke that is not a tech product.
+- Ōkami (×1): not an answer: A critically acclaimed cult game that sold modestly, not a widely recognized commercial failure of a tech product.
+- Ōkamiden (×1): not an answer: A DS sequel to Ōkami, praised by critics and a modest seller, not widely called a commercial flop.

@@ -1,0 +1,393 @@
+# Missed-guess triage: approximate-nearest-neighbor-index.md (2026-12-07)
+
+## approximate-nearest-neighbor-index · Name an approximate nearest neighbor index
+
+- Datasketch (×1): already in the bank
+- OpenSearch KNN (×1): **in the Inbox only: still rejected in play until promoted**
+- PyNNDescent (×1): already in the bank
+- 1,586 Commits (×1): not an answer: GitHub repository UI text, not an index or algorithm.
+- 10.1016/j.is.2019.02.006 (×1): **to the Inbox** (judge unsure) as 10.1016/j.is.2019.02.006 (heisenbug): A DOI with no visible name, so I cannot tell which paper or method it refers to.
+- A Dockerfile named Dockerfile (×1): not an answer: A joke, not an index or algorithm.
+- A Survey on Query Processing in Vector Databases (×1): not an answer: A survey paper title, not a named index or algorithm.
+- A set of hyper-parameters in config.yml (×1): not an answer: A generic description, not a named index.
+- A small Python wrapper in module.py (×1): not an answer: A generic description, not a named index.
+- ANN Benchmarks (×1): not an answer: A benchmarking suite for ANN methods, not an index or algorithm itself.
+- ANN Benchmarks [ Paper ] (×1): not an answer: Page text, and the benchmarking suite is not an index or algorithm.
+- About (×1): not an answer: GitHub repository UI text.
+- Accelerating vector search on the GPU with RAPIDS RAFT (×1): not an answer: A talk or paper title, not a named index or algorithm.
+- Actions (×1): not an answer: GitHub repository UI text.
+- Actions CI/CD and automation (×1): not an answer: GitHub repository UI text.
+- Activity (×1): not an answer: GitHub repository UI text.
+- Additive quantizers (×1): the model's name 'Additive Quantization' is already in the bank: Additive quantization is a named vector-quantization method for ANN search (Babenko and Lempitsky), also in Faiss.
+- Alexander Faithfull (×1): not an answer: A person's name, not an index or algorithm.
+- All Features (×1): not an answer: GitHub UI text.
+- Approximate Nearest Neighbor Search in Recommender Systems (×1): not an answer: A paper or survey title, not a named index.
+- Approximate Nearest Neighbor Search with Window Filters (×1): **to the Inbox** as WoW (heisenbug): The paper by Engels et al. (2024) introduces the WoW window-filter index for ANN search.
+- Aquila DB (×1): **to the Inbox** (judge unsure) as Aquila DB (heisenbug): I do not recognise this as a named vector index or algorithm.
+- ArcadeDB (×1): not an answer: A multi-model database, not a named index or algorithm.
+- Artifacts (×1): not an answer: GitHub UI text.
+- Ascent Similarity Caching With Approximate Indexes (×1): not an answer: A paper title about caching, not a named index or algorithm.
+- At query time (×1): not an answer: A generic phrase, not an index.
+- Autofaiss (×1): not an answer: A tool that selects Faiss index parameters, not an index or algorithm itself.
+- Awesome Papers on Learning to Hash (×1): not an answer: A GitHub list of papers, not an index or algorithm.
+- Awesome Vector Search Engine (×1): not an answer: A curated GitHub list of vector search tools, not an index or algorithm.
+- BK-tree (×1): not an answer: A metric tree for exact range queries over discrete metrics, not an approximate nearest neighbour index over vectors.
+- Basic indexes (×1): not an answer: A generic phrase, not a named index.
+- Beginner Guide (×1): not an answer: Page text, not an index.
+- Billion-scale ANNS Benchmarks (×1): not an answer: A benchmark suite, not an index or algorithm.
+- Billion-scale ANNS Benchmarks 2021 Result (×1): not an answer: A benchmark results page, not an index or algorithm.
+- Billion-scale similarity search with GPUs (×1): not an answer: A paper title (the Faiss GPU paper), not the name of an index.
+- Binary Embedding-based Retrieval at Tencent (×1): not an answer: A paper title describing a system, not a named index or algorithm.
+- Binary Indexes (×1): not an answer: A generic category, not a named index.
+- Binary LSH codes (×1): **to the Inbox** as Binary LSH (leak): Locality-sensitive hashing with binary codes is a named ANN technique, a Hamming-space variant of LSH.
+- Binary code based hash embedding for web-scale applications (×1): not an answer: A paper title, not the name of an index or algorithm.
+- Binary indexes (×1): not an answer: A generic category, not a named index.
+- Blog (×1): not an answer: Page navigation text.
+- Branches (×1): not an answer: Page navigation text.
+- Bregman divergence (×1): not an answer: A divergence measure, not an index; Bregman ball trees are the index, not this term alone.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub page text, not an index.
+- Build Build with Copilot (×1): not an answer: GitHub page text, not an index.
+- Build with Copilot (×1): not an answer: GitHub page text, not an index.
+- Business insights (×1): not an answer: Page text, not an index.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not an index.
+- By Industry Healthcare (×1): not an answer: Page text, not an index.
+- CC0-1.0 license (×1): not an answer: A licence, not an index.
+- COCO-I2I (×1): not an answer: A dataset task label, not an index or algorithm.
+- COCO-T2I (×1): not an answer: A dataset task label, not an index or algorithm.
+- CPU Faiss + Intel SVS (×1): **to the Inbox** as Faiss + Intel SVS (heisenbug): Faiss paired with Intel's Scalable Vector Search, which provides a Vamana graph index for ANN search.
+- Case studies (×1): not an answer: Website navigation text, not an ANN index.
+- Cell-probe methods (×1): not an answer: A theoretical model class for lower bounds, not a named index or algorithm.
+- Certifications (×1): not an answer: Not an ANN index.
+- Changelog (×1): not an answer: Not an ANN index.
+- Chemical similarity (×1): not an answer: A general concept, not a named ANN index.
+- Choosing the best model for semantic search (×1): not an answer: Article title, not an ANN index.
+- Class Notes (×1): not an answer: Not an ANN index.
+- Clone the repo (×1): not an answer: Instruction text, not an ANN index.
+- Cluster analysis (×1): not an answer: A general data-mining concept, not a named ANN index.
+- Cluster with Auctions for Vector Search (×1): **to the Inbox** (judge unsure) as Cluster with Auctions for Vector Search (race): Unrecognised; reads like an article title, so unclear whether it names an ANN method.
+- Code (×1): not an answer: Navigation text, not an ANN index.
+- Code Quality Quality analysis (×1): not an answer: Product feature text, not an ANN index.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Product feature text, not an ANN index.
+- Codespaces Cloud development environments (×1): not an answer: Product description, not an ANN index.
+- Collaborative filtering (×1): not an answer: A recommendation technique, not an ANN index.
+- Common Pitfalls To Avoid When Using Vector Databases (×1): not an answer: Article title, not an ANN index.
+- Community (×1): not an answer: Navigation text, not an ANN index.
+- Community Forum (×1): not an answer: Navigation text, not an ANN index.
+- Company About (×1): not an answer: Navigation text, not an ANN index.
+- Comparing GPU vs CPU (×1): not an answer: Article title, not an ANN index.
+- Comparison with LSH (×1): not an answer: Article heading that mentions LSH, not a named ANN index itself.
+- Composite indexes (×1): not an answer: A general database concept, not an ANN index.
+- Computational geometry (×1): not an answer: A field of study, not a named ANN index.
+- Contact (×1): not an answer: Navigation text, not an ANN index.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Product marketing text, not an ANN index.
+- Cracking Vector Search Indexes (×1): not an answer: Looks like an article or talk title, not a named index or algorithm.
+- Cryptanalysis (×1): not an answer: A general field of study, not an ANN index.
+- Curse of dimensionality (×1): not an answer: A problem concept, not an index or algorithm.
+- Custom properties (×1): not an answer: Generic UI or config text, not an index.
+- Customer Stories (×1): not an answer: Website navigation text.
+- Customer support (×1): not an answer: Generic page text, not an index.
+- Customize Copilot (×1): not an answer: A UI or settings phrase, not an index.
+- Data compression (×1): not an answer: A general technique category, not a named ANN index.
+- DataStax Astra Vector (×1): not an answer: A commercial database product feature, not a named index or algorithm.
+- Databases (×1): not an answer: A generic category, not an index.
+- Deep Learning for Search (×1): not an answer: A book title, not an ANN index.
+- Denser Retriever (×1): not an answer: A retrieval framework rather than a named ANN index or algorithm.
+- Descartes (×1): not an answer: A person's name, not an ANN index.
+- Developer articles (×1): not an answer: Website navigation text.
+- Developers Learn Documentation (×1): not an answer: Website navigation text.
+- Dimension reduction (×1): not an answer: A general technique, not a named index.
+- Discussions (×1): not an answer: Website navigation text.
+- Disk-Resident Vector Similarity Search (×1): not an answer: A descriptive phrase or paper title, not a named index.
+- Do not share my personal information (×1): not an answer: Page text, not an index.
+- Do proper train/test set of index data and query points (×1): not an answer: A benchmarking tip, not an index.
+- Do we really need a specialized vector database? (×1): not an answer: An article title, not an index.
+- Docs (×1): not an answer: Website navigation text.
+- Documentation (×1): not an answer: Website navigation text.
+- DolphinnPy (×1): **to the Inbox** (judge unsure) as Dolphinn (heisenbug): Possibly a Python port of the Dolphinn hashing-based ANN algorithm, but I cannot confirm it.
+- Efficient Multi-vector Dense Retrieval with Bit Vectors (×1): **to the Inbox** (judge unsure) as EMVB (heisenbug): Likely a paper title for EMVB, a multi-vector retrieval method; unclear whether it counts as an ANN index.
+- Elasticsearch (×1): **to the Inbox** as Elasticsearch (npe): Elasticsearch offers approximate kNN search over dense vectors using HNSW.
+- Elastiknn (×1): **to the Inbox** as Elastiknn (race): Elastiknn is an Elasticsearch plugin providing exact and approximate nearest neighbour search, including LSH.
+- Enterprises (×1): not an answer: Navigation text from a website, not an index or algorithm.
+- Erik Bernhardsson (×1): not an answer: A person (creator of Annoy), not an index or algorithm.
+- Euclidean distance (×1): not an answer: A distance metric, not a named ANN index or algorithm.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website page text.
+- Events & webinars (×1): not an answer: Website page text.
+- Exact Search for L2 (×1): not an answer: A Faiss documentation heading describing exact (not approximate) search.
+- Explore Trending repos (×1): not an answer: Website page text.
+- Faiss building blocks (×1): not an answer: A Faiss documentation heading, not a named index.
+- Faiss code structure (×1): not an answer: A Faiss documentation heading, not a named index.
+- Faiss indexes (×1): not an answer: A generic documentation heading; the named indexes are the specific Faiss index types.
+- Faiss on the GPU (×1): not an answer: A Faiss documentation heading about GPU usage, not an index.
+- Fashion-MNIST (×1): not an answer: An image dataset used for benchmarking, not an index or algorithm.
+- Fast Search on Binary Codes by Weighted Hamming Distance (×1): not an answer: A paper title describing a method, not a named index or algorithm.
+- Faster search (×1): not an answer: A generic phrase, not a named index or algorithm.
+- Financial services (×1): not an answer: Website navigation text.
+- Flat indexes (×1): not an answer: A generic term for brute-force exact search, not an approximate index.
+- Fork 136 (×1): not an answer: GitHub UI text.
+- Fork 51 (×1): not an answer: GitHub UI text.
+- Fork 911 (×1): not an answer: GitHub UI text.
+- Foundations of Multidimensional and Metric Data Structures (×1): not an answer: A book title (Samet), a reference work rather than a named index or algorithm.
+- Foundations of Vector Retrieval (×1): not an answer: A monograph title (Bruch), a reference work rather than a named index or algorithm.
+- Fourier analysis (×1): not an answer: A mathematical field, not a nearest neighbour index or algorithm.
+- From Vespa (×1): not an answer: Website page text.
+- GPU Faiss + NVIDIA cuVS (×1): **to the Inbox** as Faiss with NVIDIA cuVS (leak): Faiss is an ANN library, and its GPU build can use the cuVS backend for vector indexes.
+- GPU Faiss with cuVS (×1): the model's name 'Faiss with NVIDIA cuVS' is **in the Inbox only: still rejected in play**: Faiss is an ANN library, and its GPU build can use the cuVS backend for vector indexes.
+- GPU k means example (×1): not an answer: This is a k-means clustering example, not an ANN index or algorithm.
+- GPU overview (×1): not an answer: This is a generic documentation heading, not a named ANN index.
+- GPU versus CPU (×1): not an answer: This is a comparison topic, not a named ANN index.
+- Getting Started With Vector Databases (×1): not an answer: This is a page or article title, not an index.
+- Getting started (×1): not an answer: This is a generic documentation heading, not an index.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is GitHub product marketing text, unrelated to ANN search.
+- GitHub Repository hosting (×1): not an answer: This is a description of GitHub, unrelated to ANN search.
+- GitHub Sponsors (×1): not an answer: This is a GitHub feature, unrelated to ANN search.
+- GitHub Status (×1): not an answer: This is GitHub's status page, unrelated to ANN search.
+- Go Version (×1): not an answer: This refers to the Go language version, not an ANN index.
+- Google Vector Search (×1): **to the Inbox** (judge unsure) as Google Vector Search (leak): This is a Google managed vector search service, built on ScaNN, but it is a product rather than a named index or algorithm.
+- Government (×1): not an answer: This is a generic word, not an ANN index.
+- Graph based nearest neighbor search (×1): not an answer: This describes a family of methods, not a single named index.
+- Graph-based Approximate NN Search (×1): not an answer: This describes a family of methods, not a single named index.
+- Haystack (×1): not an answer: Haystack is an NLP and RAG framework from deepset, not an ANN index.
+- Healthcare (×1): not an answer: This is a generic industry word, not an ANN index.
+- Home (×1): not an answer: This is a generic navigation label, not an index.
+- Homepage (×1): not an answer: This is a generic navigation label, not an index.
+- How to choose your vector database in 2023? (×1): not an answer: This is a blog post title, not an index.
+- IVFADC (×1): **to the Inbox** as IVFADC (race): IVFADC (inverted file with asymmetric distance computation) is a named ANN method from Jégou et al.'s 2011 product quantization paper.
+- IVFADC+R (×1): **to the Inbox** as IVFADC+R (heisenbug): IVFADC+R is the re-ranking variant of IVFADC introduced in Jégou et al.'s 2011 product quantization paper.
+- Image Retrieval in the Wild (×1): not an answer: This is a general topic or paper title, not a named ANN index.
+- Implementation notes (×1): not an answer: This is a generic documentation heading, not an index.
+- Index IO (×1): not an answer: Generic file/IO wording, not a named ANN index or algorithm.
+- IndexHNSW variants (×1): **to the Inbox** as IndexHNSW (leak): Refers to Faiss's IndexHNSW family (IndexHNSWFlat, IndexHNSWPQ, etc.), an HNSW-based ANN index.
+- Indexing 1G vectors (×1): not an answer: Benchmark-scale description, not a named index or algorithm.
+- Indexing 1M vectors (×1): not an answer: Benchmark-scale description, not a named index or algorithm.
+- Indexing 1T vectors (×1): not an answer: Benchmark-scale description, not a named index or algorithm.
+- Insights (×1): not an answer: Page text, not an ANN index.
+- Installing Faiss (×1): not an answer: Installation instructions, not a named index or algorithm.
+- Instance-based learning (×1): not an answer: General ML paradigm, not a named ANN index or algorithm.
+- Integrations (×1): not an answer: Page text, not an ANN index.
+- IntelLabs's Vector Search Datasets (×1): not an answer: A dataset collection, not an index or search algorithm.
+- Internet marketing (×1): not an answer: Unrelated to computing or ANN search.
+- Intrinsic dimension (×1): not an answer: A geometric concept, not a named ANN index or algorithm.
+- Introduction to Information Retrieval (×1): not an answer: A textbook title, not an ANN index or algorithm.
+- Is instance search a solved problem? [ Slides (×1): not an answer: Page text / talk title, not an ANN index.
+- Issues 2 (×1): not an answer: Page text from a repository tab, not an ANN index.
+- Issues 254 (×1): not an answer: Page text from a repository tab, not an ANN index.
+- Issues 5 (×1): not an answer: Page text from a repository tab, not an ANN index.
+- Issues 94 (×1): not an answer: Page text from a repository tab, not an ANN index.
+- Julia Code (×1): not an answer: Generic programming-language wording, not an ANN index.
+- Julia Training/Inference (×1): not an answer: Generic ML wording, not an ANN index.
+- Jump to bottom (×1): not an answer: UI text, not an ANN index.
+- K-means clustering (×1): not an answer: A clustering algorithm used inside some indexes (e.g. IVF), but not itself a named ANN search index or algorithm.
+- Knowhere (×1): **to the Inbox** as Knowhere (race): Zilliz's open-source vector index engine used in Milvus, providing ANN indexes such as HNSW and IVF.
+- K‐means clustering (×1): not an answer: Same generic clustering method as above, not a named ANN index or algorithm.
+- Large-Scale Approximate k-NN Graph Construction on GPU (×1): not an answer: A paper title describing a task, not a named index or algorithm.
+- Learning Discrete Document Representations in Web Search (×1): not an answer: A paper title about document representations, not a named ANN index or algorithm.
+- Linear least squares (×1): not an answer: A regression method, not an ANN index or algorithm.
+- LlamaIndex (×1): not an answer: A RAG framework that wraps vector stores; it is not itself an ANN index or algorithm.
+- Low level benchmarks (×1): not an answer: Generic phrase, not a named index or algorithm.
+- Lower memory footprint (×1): not an answer: A property, not a named index or algorithm.
+- MIT license (×1): not an answer: A software license, not an ANN index.
+- Manage cookies (×1): not an answer: A web UI action, unrelated to ANN search.
+- Manhattan distance (×1): not an answer: A distance metric, not an index or search algorithm.
+- Manufacturing (×1): not an answer: Unrelated to ANN search.
+- Martin Aumüller (×1): not an answer: A person (co-author of ANN-Benchmarks), not an index or algorithm.
+- Matlab code (×1): not an answer: A generic phrase, not a named index or algorithm.
+- Meilisearch (×1): not an answer: A search engine product; it is not itself a named ANN index or algorithm.
+- Method (×1): not an answer: Generic word, not a named index or algorithm.
+- MinHash (×1): **to the Inbox** as MinHash (npe): MinHash with LSH is a named technique for approximate nearest neighbour search over sets and binary vectors.
+- MongoDB Atlas Vector Search (×1): **to the Inbox** as MongoDB Atlas Vector Search (race): A named vector search index in MongoDB Atlas that performs approximate nearest neighbour search.
+- Mount (×1): **to the Inbox** (judge unsure) as Mount (heisenbug): I may recall a MOUNT ANN method from the literature, but I cannot confirm it, so it needs review.
+- MovieLens-10M (×1): not an answer: A recommendation dataset, not an index or algorithm.
+- Multiscale quantization for fast similarity search (×1): **to the Inbox** as Multiscale Quantization (heisenbug): Title of a NeurIPS 2017 paper proposing a multiscale quantization method for fast ANN similarity search.
+- MyScale Vector Database Benchmark 🚀 (×1): not an answer: A benchmark report, not an index or algorithm.
+- MyScale's Vector Database Benchmark (×1): not an answer: A benchmark report, not an index or algorithm.
+- MyScaleDB (×1): **to the Inbox** as MyScaleDB (race): A named vector database product offering ANN vector search indexes.
+- NearestNeighbors.jl (×1): not an answer: A Julia package whose trees are exact nearest neighbour searches rather than approximate ones.
+- Neighbor joining (×1): not an answer: A phylogenetics tree-building algorithm, not ANN search.
+- Netanyahu (×1): not an answer: A surname, not an index or algorithm.
+- NeurIPS'21 Competition track (×1): not an answer: A conference track name, not a named index or algorithm.
+- Neural Search In Action (×1): **to the Inbox** (judge unsure) as Neural Search In Action (race): Unrecognised as an ANN index or algorithm; could be a product or talk title.
+- Nonprofits (×1): not an answer: Page navigation text, not an ANN index.
+- Notebook (×1): not an answer: Generic word or UI element, not an ANN index.
+- Notifications (×1): not an answer: Page UI text, not an ANN index.
+- OasysDB [ Notebook ] (×1): **to the Inbox** (judge unsure) as OasysDB [ Notebook ] (leak): OasysDB may be a real vector database, but the guess includes page text and is unclear as an index.
+- OneSparse (×1): **to the Inbox** (judge unsure) as OneSparse (heisenbug): Not recognised as a known ANN index or algorithm.
+- OpenSearch (×1): **to the Inbox** as OpenSearch (npe): OpenSearch's k-NN plugin provides approximate nearest neighbour indexes such as HNSW and IVF.
+- OpenSearch's AlibabaCloud (×1): not an answer: A cloud service fragment, not a named index or algorithm.
+- PGVectorScale (×1): **to the Inbox** as pgvectorscale (race): Timescale's Postgres extension with a DiskANN-inspired ANN index (StreamingDiskANN).
+- POLICY.md (×1): not an answer: A filename, not an ANN index.
+- Partners (×1): not an answer: Page navigation text, not an ANN index.
+- Pattern recognition (×1): not an answer: A broad field, not a named ANN index or algorithm.
+- PilotANN (×1): **to the Inbox** (judge unsure) as PilotANN (heisenbug): Possibly a recent research system, but I cannot confirm it.
+- Pinecone (×1): not an answer: A hosted vector database service, not a named index or algorithm from a paper or library.
+- Plagiarism detection (×1): not an answer: An application area, not an ANN index.
+- Please reload this page (×1): not an answer: Error page text, not an ANN index.
+- Practical near neighbor search via group testing (×1): **to the Inbox** as Practical near neighbor search via group testing (heisenbug): A published paper on near neighbour search using group testing.
+- Pre and post processing (×1): not an answer: A generic pipeline phrase, not an ANN index.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not an ANN index.
+- Pricing (×1): not an answer: Page navigation text, not an ANN index.
+- Privacy (×1): not an answer: Page footer text, not an ANN index.
+- Product quantizer (×1): the model's name 'Product quantization' is already in the bank: Product quantization (PQ) is a named vector compression method used in ANN search, as in IVF-PQ.
+- Projective Clustering Product Quantization (×1): **to the Inbox** as Projective Clustering Product Quantization (heisenbug): A published quantization method for approximate nearest neighbour search.
+- Projects (×1): not an answer: Page navigation text, not an ANN index.
+- Pull requests 169 (×1): not an answer: GitHub page text, not an ANN index.
+- Pull requests 25 (×1): not an answer: GitHub page text, not an index.
+- Pull requests 27 (×1): not an answer: GitHub page text, not an index.
+- Pull requests 37 (×1): not an answer: GitHub page text, not an index.
+- Python C code snippets (×1): not an answer: Describes code samples, not a named index.
+- Python code (×1): not an answer: Generic language reference, not a named index.
+- Python/C++ Inference (×1): not an answer: Describes a language and task, not a named index.
+- Qdrant Video tutorial (×1): not an answer: Tutorial page text, not an index.
+- Qdrant's Vector Database Benchmarks (×1): not an answer: Benchmark page title, not an index.
+- QdrantCloud (×1): not an answer: A hosted product, not an index or algorithm.
+- R* tree (×1): **to the Inbox** as R*-tree (race): A named spatial index often used for nearest-neighbour queries, though not approximate by design.
+- R-tree (×1): **to the Inbox** as R-tree (leak): A named spatial index often used for nearest-neighbour queries, though not approximate by design.
+- README.md (×1): not an answer: A filename, not an index.
+- RPForest (×1): **to the Inbox** as RPForest (race): A named random-projection-forest ANN library from Lyst.
+- Recommendation systems (×1): not an answer: A general application area, not a named index.
+- RediSearch (×1): **to the Inbox** as RediSearch (leak): Redis search module with HNSW and flat vector indexes.
+- RediSearch pg_embedding (×1): **to the Inbox** (judge unsure) as RediSearch pg_embedding (race): Mashes two separate projects into one guess, so a reviewer should check it.
+- Redis Cloud (×1): not an answer: A hosted product, not an index or algorithm.
+- Related projects (×1): not an answer: Website navigation text, not an index.
+- Reload (×1): not an answer: A generic UI action, not an index.
+- Report repository (×1): not an answer: GitHub page text, not an index.
+- Residual Quantization with Implicit Neural Codebooks (×1): **to the Inbox** (judge unsure) as Residual Quantization with Implicit Neural Codebooks (heisenbug): Reads like a paper title on vector quantization, but I cannot confirm it exists.
+- Resource center (×1): not an answer: Website navigation text, not an index.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not an index.
+- Results of the Big ANN (×1): not an answer: Competition page text, not a named index.
+- Retrieval Augmented Generation and Vespa [ Slides ] (×1): not an answer: Slide-deck page text, not an index.
+- Rivestack (×1): **to the Inbox** (judge unsure) as Rivestack (heisenbug): I do not recognise this as an approximate nearest neighbor index or algorithm.
+- Robotic (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Robotic sensing [ 6 ] (×1): not an answer: Page text with a citation marker, not an ANN index.
+- Run pip install -r requirements.txt (×1): not an answer: A shell command, not an ANN index.
+- Running on GPUs (×1): not an answer: A phrase about hardware, not an ANN index.
+- Rust Version (×1): not an answer: The Rust language version, not an ANN index.
+- SISAP Indexing Challenge (×1): not an answer: A benchmark competition, not an index or algorithm.
+- SISAP Indexing Challenge 2023 Competition (×1): not an answer: A benchmark competition, not an index or algorithm.
+- Samet (×1): not an answer: A person's surname, not a named ANN index.
+- Sample (×1): not an answer: A generic word, not an ANN index.
+- Scalable Nearest Neighbor Search with Compact Codes (×1): **to the Inbox** (judge unsure) as Scalable Nearest Neighbor Search with Compact Codes (race): This reads like a paper title, and I cannot confirm it names a specific index or algorithm.
+- Scalar quantizer (×1): **to the Inbox** as Scalar Quantizer (race): Scalar quantization is an ANN technique, implemented as IndexScalarQuantizer in FAISS.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product page text, not an ANN index.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product page text, not an ANN index.
+- Security (×1): not an answer: A generic word, not an ANN index.
+- Security and quality (×1): not an answer: Product page text, not an ANN index.
+- See all industries (×1): not an answer: Website navigation text, not an ANN index.
+- Show 42 more pages… (×1): not an answer: Website pagination text, not an ANN index.
+- Sign up (×1): not an answer: Website navigation text, not an ANN index.
+- Silverman (×1): not an answer: Refers to a person or a bandwidth rule, not an ANN index.
+- Similarity learning (×1): not an answer: A general machine learning concept, not a named ANN index.
+- Similarity scores (×1): not an answer: A general concept, not a named ANN index.
+- Skip to content (×1): not an answer: Website navigation text, not an ANN index.
+- Small and medium teams (×1): not an answer: Website page text, not an ANN index.
+- Star 1.6k (×1): not an answer: GitHub button text, not an ANN index.
+- Star 363 (×1): not an answer: A GitHub star count, not an ANN index or algorithm.
+- Star 5.8k (×1): not an answer: A GitHub star count, not an ANN index or algorithm.
+- Startups (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Statistical distance (×1): not an answer: A general statistics concept, not a named ANN index or algorithm.
+- Status (×1): not an answer: A generic word, not an ANN index or algorithm.
+- Summary of methods (×1): not an answer: Page text, not an ANN index or algorithm.
+- SuperDuperDB (×1): not an answer: An AI data framework that delegates vector search to other backends, not itself an ANN index or algorithm.
+- Supplement (×1): not an answer: Page text, not an ANN index or algorithm.
+- Support Customer support (×1): not an answer: Page text, not an ANN index or algorithm.
+- Supported encodings (×1): not an answer: Page text, not an ANN index or algorithm.
+- Supported operations (×1): not an answer: Page text, not an ANN index or algorithm.
+- TOROS N2 (×1): **to the Inbox** (judge unsure) as TOROS N2 (heisenbug): I am not certain this is a known ANN library, so it goes to review.
+- Taking two Birds with one k-NN Cache (×1): **to the Inbox** (judge unsure) as Taking two Birds with one k-NN Cache (heisenbug): This looks like a paper title on k-NN caching, but I cannot confirm it names an ANN index or algorithm.
+- Terms (×1): not an answer: Page text, not an ANN index or algorithm.
+- The index factory (×1): **to the Inbox** (judge unsure) as The index factory (race): This may be Faiss's index_factory, a builder for ANN indexes rather than an index itself, so it goes to review.
+- Training (×1): not an answer: Page text, not an ANN index or algorithm.
+- Trending repos (×1): not an answer: Page text, not an ANN index or algorithm.
+- Troubleshooting (×1): not an answer: Page text, not an ANN index or algorithm.
+- Trust Center (×1): not an answer: Page text, not an ANN index or algorithm.
+- Typesense (×1): not an answer: A search engine product that uses HNSW internally, not itself an ANN index or algorithm.
+- Typesense's Cloud (×1): not an answer: A hosting service, not an ANN index or algorithm.
+- Unsupervised Online Hashing with Multi-Bit Quantization (×1): **to the Inbox** (judge unsure) as Unsupervised Online Hashing with Multi-Bit Quantization (heisenbug): This looks like a hashing paper for ANN retrieval, but I cannot confirm the title, so it goes to review.
+- Vector DB Comparison by VectorHub (×1): not an answer: A comparison article, not an ANN index or algorithm.
+- Vector DB Feature Matrix (×1): not an answer: A comparison resource, not an ANN index or algorithm.
+- Vector Database Group @ NTU (×1): not an answer: A research group, not an ANN index or algorithm.
+- Vector Database and Spring IA (×1): not an answer: A page or article title, not an ANN index or algorithm.
+- Vector Databases (×1): not an answer: A generic product category, not a named index or algorithm.
+- Vector Quantization (×1): not an answer: A general family of techniques, not a specific named index.
+- Vector codec benchmarks (×1): not an answer: Describes benchmarking activity, not a named index.
+- Vector codecs (×1): not an answer: A generic category term, not a named index.
+- Vector database is not a separate database category (×1): not an answer: A sentence, not a named index or algorithm.
+- Vector databases (×1): not an answer: A generic product category, not a named index or algorithm.
+- Vector search with small radiuses (×1): not an answer: A descriptive phrase about a search query type, not a named index.
+- VectorDBBench (×1): not an answer: A benchmarking tool for vector databases, not an index or algorithm.
+- VectorDBZ (×1): not an answer: A GUI management tool for vector databases, not an index or algorithm.
+- VectorHub (×1): not an answer: A content hub or resource site, not an index or algorithm.
+- Vectors encodings (×1): not an answer: A generic phrase, not a named index or algorithm.
+- Video Lectures (×1): not an answer: Page text, not a computing index or algorithm.
+- Video tutorial (×1): not an answer: Page text, not a computing index or algorithm.
+- View all files (×1): not an answer: UI text, not an index or algorithm.
+- Wavelet (×1): not an answer: A signal transform concept, not an ANN index.
+- Weaviate (×1): not an answer: A vector database product rather than a named index or algorithm.
+- Weaviate [ Beginner Guide ] (×1): not an answer: A tutorial page title, not an index or algorithm.
+- What is a Vector Database? (×1): not an answer: A question from page text, not an index or algorithm.
+- What makes each one different? (×1): not an answer: A question from page text, not an index or algorithm.
+- Why GitHub (×1): not an answer: Page text, not an index or algorithm.
+- Wiki (×1): not an answer: A generic site type, not an index or algorithm.
+- Wu (×1): **to the Inbox** (judge unsure) as Wu (heisenbug): Not recognised as an ANN index or algorithm, so it goes to review.
+- Youtube Playlist (×1): not an answer: Page text, not an index or algorithm.
+- Zilliz Cloud (×1): not an answer: A managed vector database service, not an index or algorithm.
+- ann-benchmarks.com (×1): not an answer: A benchmarking website and suite, not an index or algorithm.
+- approximate-nearest-neighbor-search (×1): not an answer: The generic problem name, not a named index or algorithm.
+- available implementations (×1): not an answer: Page text, not a named index.
+- awesome-list (×1): not an answer: A generic name for a curated GitHub list format.
+- awesome-vector-database (×1): not an answer: A curated link list, not an index or algorithm.
+- awesome-vector-search (×1): not an answer: A curated link list, not an index or algorithm.
+- behavioral targeting (×1): not an answer: An advertising term, unrelated to nearest-neighbor search.
+- big-ann-benchmarks (×1): not an answer: A benchmark competition, not an index or algorithm.
+- body { padding-top (×1): not an answer: A CSS fragment, not an answer.
+- branch and bound (×1): not an answer: A general algorithm design paradigm, not a named ANN index.
+- cardinality (×1): not an answer: A general concept, not an ANN index or algorithm.
+- clarify the article (×1): not an answer: Page text, not an answer.
+- confusing or unclear (×1): not an answer: Page text, not an answer.
+- contextual advertising (×1): not an answer: An advertising term, unrelated to nearest-neighbor search.
+- convert_algos.py (×1): not an answer: A script filename, not an index or algorithm name.
+- create_dataset.py (×1): not an answer: A script filename, not an index or algorithm name.
+- create_website.py (×1): not an answer: A script filename, not an index or algorithm name.
+- currentslab (×1): **to the Inbox** (judge unsure) as currentslab (heisenbug): I do not recognise this as an ANN index or algorithm, so it needs review.
+- curse of dimensionality (×1): not an answer: A general concept, not a named index or algorithm.
+- doubling constant (×1): not an answer: A metric-space property used in analysis, not a named index.
+- eBay’s Blazingly Fast Billion-Scale Vector Similarity Engine (×1): **to the Inbox** (judge unsure) as eBay’s Blazingly Fast Billion-Scale Vector Similarity Engine (race): This reads like an article or talk title, and I cannot confirm a named engine behind it.
+- embedding-similarity (×1): not an answer: A generic description, not a named index or algorithm.
+- embeddings-similarity (×1): not an answer: A generic description, not a named index or algorithm.
+- entropy estimation (×1): not an answer: A statistics concept, not an ANN index or algorithm.
+- expansion constant (×1): not an answer: A metric property used in analysis, not a named index.
+- facebookresearch (×1): not an answer: This is a GitHub organisation that hosts Faiss, not an index or algorithm itself.
+- fashion-mnist-784-euclidean (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- gist-960-euclidean (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- github/ workflows (×1): not an answer: This is GitHub page text about CI workflows, not an index.
+- glove-100-angular (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- glove-25-angular (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- has a Dense Vector Search feature as of Solr 9.0 (×1): not an answer: This is a sentence fragment, not the name of an index.
+- http://ann-benchmarks.com (×1): not an answer: This is a benchmarking website that compares ANN algorithms, not an index itself.
+- http://arxiv.org/abs/2501.17788 (×1): **to the Inbox** (judge unsure) as http://arxiv.org/abs/2501.17788 (heisenbug): This is an arXiv URL that does not name an index, and I cannot tell from it whether the paper introduces one.
+- http://github.com/erikbern/ann-benchmarks/ (×1): not an answer: This is the ANN-benchmarks repository, a benchmarking tool rather than an index.
+- http://www.mit.edu/~andoni/LSH/ (×1): the model's name 'Locality-Sensitive Hashing' is already in the bank: This is Andoni's LSH resource page, and Locality-Sensitive Hashing is a named ANN algorithm.
+- knn-search (×1): not an answer: This is a generic description of k-nearest-neighbour search, not a named index or algorithm.
+- machine-learning (×1): not an answer: This is a broad field, not a named ANN index or algorithm.
+- matching (×1): not an answer: This is a generic term, not a named ANN index or algorithm.
+- nearest-neighbor-search (×1): not an answer: This is a generic description of the problem, not a named index or algorithm.
+- nearest-neighbors (×1): not an answer: This is a generic description of the problem, not a named index or algorithm.
+- nytimes-256-angular (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- optimization problem (×1): not an answer: This is a generic term, not an index or algorithm.
+- predictive analytics (×1): not an answer: This is a generic field, not an index or algorithm.
+- requirements.txt (×1): not an answer: This is a Python dependency file, not an index.
+- run_algorithm.py (×1): not an answer: This is a benchmark driver script, not an index or algorithm.
+- search-engine (×1): not an answer: This is a generic term, not a named ANN index or algorithm.
+- sift-128-euclidean (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- sift-256-hamming (×1): not an answer: This is an ANN-benchmarks dataset name, not an index or algorithm.
+- similarity-search (×1): not an answer: This is a generic problem description, not a named index or algorithm.
+- space-partitioning (×1): not an answer: A general family of methods (such as k-d trees), not a named index or algorithm.
+- test suite (×1): not an answer: A generic software-testing term, not an ANN index.
+- test_residual_quantizer.py (×1): not an answer: A test file name, not an ANN index or algorithm.
+- triangle inequality (×1): not an answer: A metric property sometimes used for pruning, not a named index.
+- vector-search (×1): not an answer: A generic description of the task, not a named index.
+- vector-search-engine (×1): not an answer: A generic category of software, not a named index.
+- word2bits-800-hamming (×1): not an answer: Looks like a benchmark or configuration label, not a named ANN index.
+- ⭐ Awesome Papers on Learning to Hash (×1): not an answer: A curated reading list about learning to hash, not an index or algorithm.
+- ⭐ Faiss Paper (×1): the model's name 'Faiss' is already in the bank: Faiss is a named ANN search library from Facebook AI Research, introduced in the 2017 GPU billion-scale paper.
+- ⭐ Image Retrieval in the Wild (×1): **to the Inbox** (judge unsure) as Image Retrieval in the Wild (heisenbug): Unrecognised; may be a paper or survey title rather than a named ANN index.
+- ⭐ 🥇 Vector DB Feature Matrix (×1): not an answer: A feature comparison table of vector databases, not an index or algorithm.

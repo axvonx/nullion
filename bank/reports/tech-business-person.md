@@ -494,3 +494,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:57 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Barry Diller, Jason Jiang, Dai Wei, Arnold Beckman, Edwin H. Land, Evan Spiegel, Dan Bricklin, Mitch Kapor, Gary Kildall, Philippe Kahn, Clive Sinclair, Bill Hewlett, Jack Tramiel, Jerry Sanders, Charles Sporck, Jim Barksdale, Brewster Kahle, Meg Whitman, John Sculley, Carly Fiorina, Gil Amelio, John Akers, Eckhard Pfeiffer, Lee Byung-chul, Stan Shih, Ken Kutaragi.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tech-business-person.md: 1.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).

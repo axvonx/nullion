@@ -1,0 +1,324 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## javascript-engine · Name a JavaScript engine
+- #mupdf · ×1
+- @akakist · ×1
+- @guest271314 · ×1
+- @paulocoghi · ×1
+- AArch64 · ×1
+- ASP.NET · ×1
+- ASP.NET Core · ×1
+- Ace · ×1
+- Ace Cloud9 IDE · ×1
+- ActionScript · ×1
+- Adobe Flash · ×1
+- Ajax · ×1
+- Ajax frameworks · ×1
+- Amazon · ×1
+- Amiga · ×1
+- Apache-2.0 · ×1
+- AppJet · ×1
+- Apple · ×1
+- ArkTS · ×1
+- AssemblyScript · ×1
+- AtScript · ×1
+- Atom · ×1
+- BSD · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- Babel · ×1
+- Babel.js · ×1
+- Backbone.js · ×1
+- BeRo1985 · ×1
+- Blink · ×1
+- Bosque · ×1
+- Brackets · ×1
+- Brendan Eich · ×1
+- Bun · ×1
+- C++ · ×1
+- CBOR · ×1
+- CLR · ×1
+- COM Interop · ×1
+- CSS · ×1
+- CTO-Ampla · ×1
+- Caja · ×1
+- Cappuccino · ×1
+- Category · ×1
+- Chaplin.js · ×1
+- Chrome · ×1
+- Chrome DevTools · ×1
+- Chromium · ×1
+- Client-side · ×1
+- ClojureScript · ×1
+- Cloud9 IDE · ×1
+- Code · ×1
+- Code analysis · ×1
+- CodeExamples · ×1
+- CodeMirror · ×1
+- CoffeeScript · ×1
+- CommonJS · ×1
+- Community · ×1
+- Concepts · ×1
+- Contact · ×1
+- Coroutines · ×1
+- CouchDB · ×1
+- DHTML · ×1
+- DOM · ×1
+- DOM support · ×1
+- Dart · ×1
+- Debuggers · ×1
+- Deno · ×1
+- Dialects · ×1
+- Doc generators · ×1
+- Docs · ×1
+- Dojo · ×1
+- Dynamic HTML · ×1
+- ECMAScript · ×1
+- ECMAScript 5 · ×1
+- ES2020 · ×1
+- ES4 · ×1
+- ES6 · ×1
+- ESLint · ×1
+- Echo · ×1
+- Edge.js · ×1
+- Editors · ×1
+- Electron · ×1
+- Elm · ×1
+- Emscripten · ×1
+- Engine · ×1
+- Engines · ×1
+- Escargot · ×1
+- Ethereum · ×1
+- Fabrice Bellard · ×1
+- Facebook · ×1
+- Firebug · ×1
+- Firefox · ×1
+- Frameworks · ×1
+- Functions · ×1
+- GC · ×1
+- GNU Guile · ×1
+- GOAL.md · ×1
+- GPL · ×1
+- GPL-2.0 · ×1
+- Gecko · ×1
+- Go · ×1
+- Google · ×1
+- Google Chrome · ×1
+- GraalVM · ×1
+- HTML · ×1
+- HTML5 · ×1
+- Haxe · ×1
+- ICU4X · ×1
+- ISC · ×1
+- InScript · ×1
+- Introspection · ×1
+- J2v8 · ×1
+- JDK · ×1
+- JIT · ×1
+- JS++ · ×1
+- JSDoc · ×1
+- JSGI · ×1
+- JSHint · ×1
+- JSLint · ×1
+- JSON · ×1
+- JSSS · ×1
+- JVM · ×1
+- JVM bytecode · ×1
+- Jasmine · ×1
+- Java · ×1
+- Java platform · ×1
+- JavaScript · ×1
+- Jaxer · ×1
+- Jest · ×1
+- Jinter · ×1
+- John Resig · ×1
+- Jsish · ×1
+- JägerMonkey · ×1
+- KDE Plasma · ×1
+- KDE Plasma 6 · ×1
+- KHTML · ×1
+- Kinoma · ×1
+- Kinoma Platform · ×1
+- Koding · ×1
+- Komodo IDE · ×1
+- Konqueror · ×1
+- LGPL · ×1
+- LLVM · ×1
+- Ladybird · ×1
+- Libraries · ×1
+- Light Table · ×1
+- Linear A · ×1
+- Linear B · ×1
+- Links · ×1
+- LiveScript · ×1
+- Lively Kernel · ×1
+- MIT · ×1
+- MPL-1.1 · ×1
+- MPL-2.0 · ×1
+- MSHTML · ×1
+- MicroQuickJS · ×1
+- Microsoft · ×1
+- Microsoft Edge · ×1
+- Minimal · ×1
+- MochiKit · ×1
+- Module bundlers · ×1
+- MongooseOS · ×1
+- MooTools · ×1
+- Morfik · ×1
+- Mozilla · ×1
+- MuPDF · ×1
+- Multiple · ×1
+- NET · ×1
+- NET Core · ×1
+- NET Framework · ×1
+- NILS.JS · ×1
+- NaCl · ×1
+- Napa.js · ×1
+- NetSurf · ×1
+- Netscape · ×1
+- Nim · ×1
+- Nitro · ×1
+- Node.js · ×1
+- Objective-J · ×1
+- Opa · ×1
+- Opera · ×1
+- Opera Dragonfly · ×1
+- Oracle · ×1
+- Orion · ×1
+- Other · ×1
+- Outline · ×1
+- People · ×1
+- PhpStorm · ×1
+- Privacy · ×1
+- Proprietary · ×1
+- Prototype · ×1
+- PureMVC · ×1
+- PureScript · ×1
+- Pyjs · ×1
+- QML · ×1
+- QUnit · ×1
+- Qt · ×1
+- Qt Quick · ×1
+- Qt's · ×1
+- Raw · ×1
+- ReScript · ×1
+- React Native · ×1
+- Read more · ×1
+- Reason · ×1
+- Reload · ×1
+- Rialto · ×1
+- Rico · ×1
+- Rust · ×1
+- Ryan Dahl · ×1
+- SWFAddress · ×1
+- SWFObject · ×1
+- Sable · ×1
+- Safari · ×1
+- Samsung · ×1
+- Scott Isaacs · ×1
+- Security · ×1
+- SerenityOS · ×1
+- Server-side · ×1
+- Servo · ×1
+- SmartClient · ×1
+- Solidity · ×1
+- Source · ×1
+- Source * · ×1
+- Sourcemaps · ×1
+- Spiderfire · ×1
+- SproutCore · ×1
+- Spry · ×1
+- Sputnik · ×1
+- Standard · ×1
+- StarlingMonkey · ×1
+- Status · ×1
+- Subsets · ×1
+- SunSpider · ×1
+- Terms · ×1
+- Testing · ×1
+- Tests · ×1
+- The Qt Company · ×1
+- TraceMonkey · ×1
+- Transcompilers · ×1
+- Transpilers · ×1
+- TypeScript · ×1
+- TypedArray · ×1
+- Underscore.js · ×1
+- Unit testing · ×1
+- Unlicense · ×1
+- V · ×1
+- V4 · ×1
+- VM · ×1
+- Variables · ×1
+- ViperJS · ×1
+- Visual Studio · ×1
+- Vite · ×1
+- Voyager · ×1
+- WASI · ×1
+- WASIX · ×1
+- WMLScript · ×1
+- Wakanda · ×1
+- WakandaDB · ×1
+- Wasm · ×1
+- Web Inspector · ×1
+- WebAssembly · ×1
+- WebAuthn · ×1
+- WebKit · ×1
+- WebSharper · ×1
+- Webpack · ×1
+- Wikibook · ×1
+- Windows · ×1
+- YouTube.js · ×1
+- Zig · ×1
+- akakist · ×1
+- aneryu/zjs · ×1
+- bdwgc · ×1
+- besen · ×1
+- compiled · ×1
+- danielweck · ×1
+- demo · ×1
+- discord · ×1
+- donejs · ×1
+- dquickts · ×1
+- dune · ×1
+- elsa · ×1
+- evolving · ×1
+- flymanzhao · ×1
+- forge-runtime · ×1
+- generational GC · ×1
+- goja_nodejs · ×1
+- gsw945 · ×1
+- guest271314 · ×1
+- hyper · ×1
+- iCab · ×1
+- isao · ×1
+- ishigo1987 · ×1
+- jQuery · ×1
+- js · ×1
+- jsrt · ×1
+- just · ×1
+- jz · ×1
+- libregexp · ×1
+- libuv · ×1
+- llrt · ×1
+- lo · ×1
+- lukasMega · ×1
+- me · ×1
+- mtjs · ×1
+- paulocoghi · ×1
+- performance.now · ×1
+- perry · ×1
+- popescun · ×1
+- porffor · ×1
+- quickjs-wasi · ×1
+- scriptc · ×1
+- spiderfire · ×1
+- subset · ×1
+- tabris.js · ×1
+- temporal_rs · ×1
+- twitter · ×1
+- txiki.js · ×1
+- wasmer/winterjs · ×1
+- winterjs · ×1
+- workerd · ×1
+- zjs · ×1

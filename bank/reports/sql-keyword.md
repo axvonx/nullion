@@ -585,3 +585,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (36): STRING, SQL, TOP, FETCH FIRST, QUALIFY, CONNECT BY, START WITH, PIVOT, UNPIVOT, ROWNUM, UNION ALL, MINUS, STRAIGHT_JOIN, CROSS APPLY, OUTER APPLY, ON CONFLICT, ON DUPLICATE KEY UPDATE, OUTPUT, LOW_PRIORITY, PRAGMA, AUTO_INCREMENT, INITIALLY DEFERRED, GENERATED ALWAYS, WITHOUT ROWID, IS DISTINCT FROM, GLOB, REGEXP, UNBOUNDED PRECEDING, WITHIN GROUP, NULLS FIRST, CURRENT ROW, START TRANSACTION, DENY, ISOLATION LEVEL, FOR UPDATE, LOOP.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sql-keyword.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

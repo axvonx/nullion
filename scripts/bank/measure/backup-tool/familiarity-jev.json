@@ -1,0 +1,590 @@
+{
+ "rsync": {
+  "score": 4.03,
+  "confidence": 0.49
+ },
+ "tar": {
+  "score": 4.07,
+  "confidence": 0.5
+ },
+ "Time Machine": {
+  "score": 3.78,
+  "confidence": 0.47
+ },
+ "Clonezilla": {
+  "score": 2.51,
+  "confidence": 0.68
+ },
+ "dump": {
+  "score": 2.26,
+  "confidence": 0.6
+ },
+ "Borg": {
+  "score": 2.71,
+  "confidence": 0.72
+ },
+ "restic": {
+  "score": 2.32,
+  "confidence": 0.68
+ },
+ "Bacula": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "Veeam": {
+  "score": 3.02,
+  "confidence": 0.78
+ },
+ "Acronis True Image": {
+  "score": 2.64,
+  "confidence": 0.68
+ },
+ "Windows Backup and Restore": {
+  "score": 2.92,
+  "confidence": 0.44
+ },
+ "iCloud Backup": {
+  "score": 3.08,
+  "confidence": 0.32
+ },
+ "cpio": {
+  "score": 2.04,
+  "confidence": 0.5
+ },
+ "Duplicity": {
+  "score": 2.37,
+  "confidence": 0.62
+ },
+ "rsnapshot": {
+  "score": 1.86,
+  "confidence": 0.54
+ },
+ "Amanda": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "Norton Ghost": {
+  "score": 2.92,
+  "confidence": 0.7
+ },
+ "Backblaze": {
+  "score": 3.39,
+  "confidence": 0.58
+ },
+ "rdiff-backup": {
+  "score": 2.02,
+  "confidence": 0.68
+ },
+ "Carbon Copy Cloner": {
+  "score": 2.23,
+  "confidence": 0.65
+ },
+ "CrashPlan": {
+  "score": 2.52,
+  "confidence": 0.66
+ },
+ "Carbonite": {
+  "score": 3.27,
+  "confidence": 0.56
+ },
+ "Mozy": {
+  "score": 2.11,
+  "confidence": 0.64
+ },
+ "Backup Exec": {
+  "score": 2.73,
+  "confidence": 0.76
+ },
+ "Veritas NetBackup": {
+  "score": 2.43,
+  "confidence": 0.64
+ },
+ "Commvault": {
+  "score": 2.07,
+  "confidence": 0.66
+ },
+ "Cohesity": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Rubrik": {
+  "score": 2.38,
+  "confidence": 0.64
+ },
+ "EMC NetWorker": {
+  "score": 1.7,
+  "confidence": 0.57
+ },
+ "IBM Spectrum Protect": {
+  "score": 1.78,
+  "confidence": 0.53
+ },
+ "Arcserve": {
+  "score": 2.0,
+  "confidence": 0.48
+ },
+ "File History": {
+  "score": 2.75,
+  "confidence": 0.51
+ },
+ "Volume Shadow Copy Service": {
+  "score": 2.25,
+  "confidence": 0.53
+ },
+ "System Restore": {
+  "score": 2.86,
+  "confidence": 0.41
+ },
+ "IDrive": {
+  "score": 2.62,
+  "confidence": 0.56
+ },
+ "mysqldump": {
+  "score": 3.42,
+  "confidence": 0.54
+ },
+ "dd": {
+  "score": 2.06,
+  "confidence": 0.43
+ },
+ "Windows Backup": {
+  "score": 1.89,
+  "confidence": 0.48
+ },
+ "BackupPC": {
+  "score": 2.07,
+  "confidence": 0.52
+ },
+ "Timeshift": {
+  "score": 2.38,
+  "confidence": 0.62
+ },
+ "Macrium Reflect": {
+  "score": 2.58,
+  "confidence": 0.69
+ },
+ "pgBackRest": {
+  "score": 1.32,
+  "confidence": 0.66
+ },
+ "Bareos": {
+  "score": 1.07,
+  "confidence": 0.68
+ },
+ "Back In Time": {
+  "score": 1.63,
+  "confidence": 0.63
+ },
+ "Déjà Dup": {
+  "score": 1.85,
+  "confidence": 0.53
+ },
+ "Vorta": {
+  "score": 1.2,
+  "confidence": 0.74
+ },
+ "Pika Backup": {
+  "score": 0.98,
+  "confidence": 0.67
+ },
+ "borgmatic": {
+  "score": 1.62,
+  "confidence": 0.61
+ },
+ "Snapper": {
+  "score": 1.87,
+  "confidence": 0.47
+ },
+ "dar": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "bup": {
+  "score": 1.2,
+  "confidence": 0.7
+ },
+ "Duplicati": {
+  "score": 1.75,
+  "confidence": 0.69
+ },
+ "luckyBackup": {
+  "score": 1.0,
+  "confidence": 0.74
+ },
+ "Tarsnap": {
+  "score": 2.0,
+  "confidence": 0.68
+ },
+ "Relax-and-Recover": {
+  "score": 1.37,
+  "confidence": 0.62
+ },
+ "Partclone": {
+  "score": 1.39,
+  "confidence": 0.67
+ },
+ "Retrospect": {
+  "score": 2.26,
+  "confidence": 0.58
+ },
+ "NTBackup": {
+  "score": 2.06,
+  "confidence": 0.43
+ },
+ "WBAdmin": {
+  "score": 1.69,
+  "confidence": 0.5
+ },
+ "Proxmox Backup Server": {
+  "score": 1.79,
+  "confidence": 0.56
+ },
+ "Percona XtraBackup": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "Barman": {
+  "score": 1.16,
+  "confidence": 0.62
+ },
+ "Velero": {
+  "score": 1.46,
+  "confidence": 0.64
+ },
+ "Cobian Backup": {
+  "score": 1.72,
+  "confidence": 0.62
+ },
+ "BackupAssist": {
+  "score": 1.43,
+  "confidence": 0.66
+ },
+ "SpiderOak": {
+  "score": 1.63,
+  "confidence": 0.65
+ },
+ "Jungle Disk": {
+  "score": 1.23,
+  "confidence": 0.75
+ },
+ "MSP360": {
+  "score": 1.86,
+  "confidence": 0.54
+ },
+ "NetVault Backup": {
+  "score": 1.58,
+  "confidence": 0.62
+ },
+ "OpenText Data Protector": {
+  "score": 1.43,
+  "confidence": 0.62
+ },
+ "System Center Data Protection Manager": {
+  "score": 1.68,
+  "confidence": 0.6
+ },
+ "UrBackup": {
+  "score": 1.92,
+  "confidence": 0.66
+ },
+ "SuperDuper!": {
+  "score": 1.84,
+  "confidence": 0.55
+ },
+ "pg_basebackup": {
+  "score": 1.15,
+  "confidence": 0.72
+ },
+ "SnapRAID": {
+  "score": 1.53,
+  "confidence": 0.64
+ },
+ "Rescuezilla": {
+  "score": 1.52,
+  "confidence": 0.67
+ },
+ "Dropsuite": {
+  "score": 1.0,
+  "confidence": 0.68
+ },
+ "Infinite Disk": {
+  "score": 1.07,
+  "confidence": 0.46
+ },
+ "Synology Cloud Station Backup": {
+  "score": 1.6,
+  "confidence": 0.66
+ },
+ "Syncovery": {
+  "score": 1.56,
+  "confidence": 0.67
+ },
+ "GoodSync": {
+  "score": 1.88,
+  "confidence": 0.68
+ },
+ "Remastersys": {
+  "score": 0.77,
+  "confidence": 0.73
+ },
+ "Windows Home Server": {
+  "score": 1.51,
+  "confidence": 0.68
+ },
+ "duply": {
+  "score": 2.39,
+  "confidence": 0.6
+ },
+ "Partimage": {
+  "score": 1.29,
+  "confidence": 0.72
+ },
+ "FSArchiver": {
+  "score": 1.22,
+  "confidence": 0.71
+ },
+ "AFIO": {
+  "score": 1.38,
+  "confidence": 0.53
+ },
+ "Kopia": {
+  "score": 1.58,
+  "confidence": 0.65
+ },
+ "btrbk": {
+  "score": 1.61,
+  "confidence": 0.6
+ },
+ "backupninja": {
+  "score": 1.33,
+  "confidence": 0.65
+ },
+ "Dirvish": {
+  "score": 0.94,
+  "confidence": 0.63
+ },
+ "Burp": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "Mondo Rescue": {
+  "score": 1.27,
+  "confidence": 0.66
+ },
+ "Redo Rescue": {
+  "score": 1.38,
+  "confidence": 0.7
+ },
+ "FOG Project": {
+  "score": 1.51,
+  "confidence": 0.61
+ },
+ "Apple Software Restore": {
+  "score": 1.23,
+  "confidence": 0.7
+ },
+ "mylvmbackup": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "Areca Backup": {
+  "score": 1.77,
+  "confidence": 0.58
+ },
+ "Box Backup": {
+  "score": 1.16,
+  "confidence": 0.7
+ },
+ "FlyBack": {
+  "score": 0.75,
+  "confidence": 0.63
+ },
+ "Bvckup 2": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "Genie Backup Manager": {
+  "score": 1.12,
+  "confidence": 0.74
+ },
+ "Livedrive": {
+  "score": 1.48,
+  "confidence": 0.54
+ },
+ "ElephantDrive": {
+  "score": 1.32,
+  "confidence": 0.7
+ },
+ "Yosemite Server Backup": {
+  "score": 0.8,
+  "confidence": 0.6
+ },
+ "Image for Windows": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "Catalogic DPX": {
+  "score": 0.81,
+  "confidence": 0.68
+ },
+ "Novabackup": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "Kleo Bare Metal Backup": {
+  "score": 0.84,
+  "confidence": 0.68
+ },
+ "FastBack": {
+  "score": 1.58,
+  "confidence": 0.6
+ },
+ "KeepVault": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "storeBackup": {
+  "score": 0.71,
+  "confidence": 0.64
+ },
+ "FSVS": {
+  "score": 0.35,
+  "confidence": 0.82
+ },
+ "hdup": {
+  "score": 0.76,
+  "confidence": 0.64
+ },
+ "rdup": {
+  "score": 1.52,
+  "confidence": 0.64
+ },
+ "pdumpfs": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "rdumpfs": {
+  "score": 0.62,
+  "confidence": 0.68
+ },
+ "rdedup": {
+  "score": 1.01,
+  "confidence": 0.67
+ },
+ "ccollect": {
+  "score": 1.22,
+  "confidence": 0.42
+ },
+ "Backup Manager": {
+  "score": 1.84,
+  "confidence": 0.5
+ },
+ "reoback": {
+  "score": 0.85,
+  "confidence": 0.58
+ },
+ "KBackup": {
+  "score": 0.76,
+  "confidence": 0.74
+ },
+ "Kup Backup System": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "Argentum Backup": {
+  "score": 0.59,
+  "confidence": 0.72
+ },
+ "Comodo Backup": {
+  "score": 1.28,
+  "confidence": 0.78
+ },
+ "Attix5 Online Backup": {
+  "score": 1.47,
+  "confidence": 0.63
+ },
+ "Backup Express": {
+  "score": 1.09,
+  "confidence": 0.66
+ },
+ "Mydumper": {
+  "score": 1.12,
+  "confidence": 0.72
+ },
+ "btar": {
+  "score": 2.08,
+  "confidence": 0.44
+ },
+ "dds2tar": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "Tonido Backup": {
+  "score": 0.68,
+  "confidence": 0.76
+ },
+ "btrfs-backup": {
+  "score": 1.12,
+  "confidence": 0.69
+ },
+ "consul-backinator": {
+  "score": 0.39,
+  "confidence": 0.82
+ },
+ "Dmailer Backup": {
+  "score": 0.53,
+  "confidence": 0.74
+ },
+ "UDPCast": {
+  "score": 0.26,
+  "confidence": 0.9
+ },
+ "Casync": {
+  "score": 1.09,
+  "confidence": 0.7
+ },
+ "InMage": {
+  "score": 0.68,
+  "confidence": 0.66
+ },
+ "star": {
+  "score": 3.13,
+  "confidence": 0.58
+ },
+ "zpaq": {
+  "score": 1.21,
+  "confidence": 0.7
+ },
+ "pax": {
+  "score": 1.52,
+  "confidence": 0.59
+ },
+ "cpdup": {
+  "score": 0.86,
+  "confidence": 0.56
+ },
+ "cdbackup": {
+  "score": 0.82,
+  "confidence": 0.61
+ },
+ "grsync": {
+  "score": 2.58,
+  "confidence": 0.59
+ },
+ "Diino": {
+  "score": 0.88,
+  "confidence": 0.6
+ },
+ "ghbackup": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "sarab": {
+  "score": 1.67,
+  "confidence": 0.16
+ },
+ "backuponcd": {
+  "score": 1.43,
+  "confidence": 0.58
+ }
+}

@@ -1,0 +1,286 @@
+# Missed-guess triage: ci-service.md (2026-12-06)
+
+## ci-service · Name a continuous integration service
+
+- 14-day Trial (×1): not an answer: A trial period, not a CI service.
+- About (×1): not an answer: A generic web-page label, not a CI service.
+- AccuRev (×1): not an answer: A version control system, not a CI service.
+- Actions (×1): the model's name 'GitHub Actions' is already in the bank: GitHub's hosted workflow system that builds and tests code on each push.
+- Actions CI/CD and automation (×1): the model's name 'GitHub Actions' is already in the bank: This is GitHub's tagline for its CI/CD workflow system, GitHub Actions.
+- Activity (×1): not an answer: A generic term, not a CI service.
+- All Features (×1): not an answer: A generic menu label, not a CI service.
+- Alpic (×1): not an answer: A hosting platform for MCP servers, not a CI service.
+- Android (×1): not an answer: A mobile operating system, not a CI service.
+- Android Studio (×1): not an answer: An IDE, not a CI service.
+- Ant (×1): not an answer: Apache Ant is a build tool, not a CI service.
+- Apache (×1): not an answer: Refers to the Apache Software Foundation or web server, not a CI service.
+- Appcircle.io (×1): the model's name 'Appcircle' is already in the bank: Appcircle is a mobile CI/CD platform that builds and tests app code automatically.
+- Assertible (×1): not an answer: Primarily an API testing and monitoring tool, not a CI service.
+- Azure AD (×1): not an answer: Microsoft's identity service, not a CI service.
+- Azure DevOps (×1): **to the Inbox** as Azure DevOps (npe): Microsoft's hosted suite whose Azure Pipelines component provides CI.
+- Azure Repos (×1): not an answer: Azure DevOps' source control hosting, not a CI service.
+- Bamboo by Atlassian (×1): the model's name 'Bamboo' is already in the bank: Atlassian's self-hosted or cloud CI/CD server.
+- Basecamp (×1): not an answer: A project management tool, not a CI service.
+- Bash (×1): not an answer: A shell, not a CI service.
+- Batch Script (×1): not an answer: A scripting format, not a CI service.
+- Bazel (×1): not an answer: A build system, not a CI service.
+- Betterscan (×1): not an answer: A security scanner, not a CI service, and unsure of its scope.
+- BitKeeper (×1): not an answer: A version control system, not a CI service.
+- Bitbucket (×1): **to the Inbox** as Bitbucket (leak): Atlassian's hosted platform whose Bitbucket Pipelines feature provides CI.
+- Blog (×1): not an answer: A blog is a website format, not a CI service.
+- Branches (×1): not an answer: Branches are version-control refs, not a CI service.
+- Bugzilla (×1): not an answer: Bugzilla is a bug tracker, not a CI service.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: This is a generic description, not a named system.
+- Build Build with Copilot (×1): not an answer: Garbled text that names no CI service.
+- Build with Copilot (×1): not an answer: GitHub Copilot is a coding assistant, not a CI service.
+- Builders (×1): not an answer: Generic word, not a named CI service.
+- Buildkite Agent (×1): the model's name 'Buildkite' is already in the bank: The Buildkite Agent is the self-hosted runner component of the Buildkite CI service.
+- Business insights (×1): not an answer: Not a CI service.
+- Businesses By Stage Enterprises (×1): not an answer: Not a CI service.
+- By Industry Healthcare (×1): not an answer: Not a CI service.
+- CA Harvest (×1): not an answer: Harvest is a change-management tool, not clearly a CI service.
+- CHANGELOG.md (×1): not an answer: A changelog file, not a CI service.
+- CICube (×1): not an answer: Unable to identify a known CI service by this name.
+- CMake (×1): not an answer: CMake is a build-system generator, not a CI service.
+- CONTRIBUTING.md (×1): not an answer: A contributor guide file, not a CI service.
+- Cachet (×1): not an answer: Cachet is status-page software, not a CI service.
+- Campfire (×1): not an answer: Campfire is a chat tool, not a CI service.
+- Capawesome Cloud (×1): **to the Inbox** as Capawesome Cloud (heisenbug): Capawesome Cloud provides hosted automated builds and deployments for Capacitor apps.
+- Certifications (×1): not an answer: Not a CI service.
+- Changelog (×1): not an answer: A changelog is a document, not a CI service.
+- Checkstyle (×1): not an answer: Checkstyle is a static-analysis linter, not a CI service.
+- Chrono CI (×1): not an answer: Unable to confirm this as a real CI service.
+- ClearCase (×1): not an answer: ClearCase is a version-control system, not a CI service.
+- Clojure (×1): not an answer: Clojure is a programming language, not a CI service.
+- Cloudbees (×1): **to the Inbox** as CloudBees (race): CloudBees CI is a commercial, Jenkins-based continuous integration server.
+- Cloudflare Pages (×1): not an answer: It is primarily a static hosting and deployment platform, not a general CI service.
+- Cloudflare Workers (×1): not an answer: It is a serverless compute runtime, not a CI service.
+- Clover (×1): not an answer: Atlassian Clover is a code coverage tool, not a CI service.
+- Codacy (×1): not an answer: It is a code quality and static analysis platform, not a CI service.
+- Code (×1): not an answer: It is too generic to name a specific CI service.
+- Code Climate (×1): not an answer: It is a code quality analysis platform, not a CI service.
+- Code Quality Quality analysis (×1): not an answer: It describes a GitHub code quality feature, not a CI service.
+- Code Security Vulnerability detection and remediation (×1): not an answer: It describes a GitHub security feature, not a CI service.
+- Codespaces Cloud development environments (×1): not an answer: GitHub Codespaces provides cloud development environments, not CI builds.
+- Community (×1): not an answer: It is a generic term, not a CI service.
+- Community Forum (×1): not an answer: It refers to a forum page, not a CI service.
+- Company About (×1): not an answer: It refers to a website page, not a CI service.
+- Completely Free (×1): not an answer: It is a pricing phrase, not a CI service.
+- Contact (×1): not an answer: It is a website page, not a CI service.
+- Continuous (×1): not an answer: It is a fragment of the question's wording, not a named service.
+- Contributing (×1): not an answer: It is a documentation topic, not a CI service.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: It describes GitHub Copilot's AI features, not a CI service.
+- Coveralls (×1): not an answer: It is a coverage reporting service that works alongside CI, not a CI service itself.
+- Coverity (×1): not an answer: Coverity is a static analysis tool, not a CI service.
+- Cross-platform (×1): not an answer: It is a general property, not a named CI service.
+- Cursor (×1): not an answer: Cursor is an AI code editor, not a CI service.
+- Custom (×1): not an answer: It is a generic word, not a named CI service.
+- Customer Stories (×1): not an answer: It refers to a marketing page, not a CI service.
+- Customer support (×1): not an answer: It refers to a support function, not a CI service.
+- Customize Copilot (×1): not an answer: A GitHub Copilot settings page, not a CI service.
+- Darcs (×1): not an answer: A distributed version control system, not a CI service.
+- Datadog (×1): not an answer: A monitoring and observability platform, not a CI service.
+- Debian (×1): not an answer: A Linux distribution, not a CI service.
+- Developer articles (×1): not an answer: Generic website text, not a named system.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a named system.
+- Do not share my personal information (×1): not an answer: Privacy notice text, not a named system.
+- Docker (×1): not an answer: A containerization platform, not a CI service.
+- Docs (×1): not an answer: Generic word for documentation, not a named system.
+- Documentation (×1): not an answer: Generic word, not a named system.
+- Drone.io (×1): the model's name 'Drone' is already in the bank: Drone is a named, self-hosted CI system that builds and tests on each commit.
+- Ebert (×1): not an answer: A surname, not a CI service.
+- Eclipse (×1): not an answer: An IDE, not a CI service.
+- Elixir (×1): not an answer: A programming language, not a CI service.
+- Email (×1): not an answer: A communication method, not a CI service.
+- Enterprises (×1): not an answer: Generic word, not a named system.
+- Erlang (×1): not an answer: A programming language, not a CI service.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a named system.
+- Events & webinars (×1): not an answer: Website navigation text, not a named system.
+- Evergreen (×1): not an answer: Not a known CI service.
+- Example Integrations (×1): not an answer: Generic website text, not a named system.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not a named system.
+- FinalBuilder (×1): **to the Inbox** as FinalBuilder (race): FinalBuilder (and FinalBuilder Server) is a named build automation tool that supports CI-style automated builds.
+- Financial services (×1): not an answer: Generic phrase, not a named system.
+- FindBugs (×1): not an answer: A static analysis tool, not a CI service.
+- FishEye (×1): not an answer: FishEye is Atlassian's code browser, not a build or test system.
+- Fork 320 (×1): not an answer: No known CI system goes by this name.
+- Free (×1): not an answer: A licence adjective, not a named CI service.
+- Free & Open Source (×1): not an answer: A licence description, not a named CI service.
+- Free Open Source (×1): not an answer: A licence description, not a named CI service.
+- Free and donation based (×1): not an answer: A pricing model, not a named CI service.
+- Free ebook (×1): not an answer: Not a CI service.
+- Free for Education (×1): not an answer: A pricing tier, not a named CI service.
+- Free with limitations (×1): not an answer: A pricing description, not a named CI service.
+- FxCop (×1): not an answer: FxCop is a .NET static analysis tool, not a CI system.
+- GNU Bazaar (×1): not an answer: Bazaar is a version control system, not a CI service.
+- Gerrit CI (×1): not an answer: Gerrit is a code review tool; there is no separately named Gerrit CI product.
+- Git (×1): not an answer: Git is a version control system, not a CI service.
+- GitGud (×1): not an answer: GitGud is a git forge, not a CI service.
+- GitHub (×1): the model's name 'GitHub Actions' is already in the bank: The bare name is a hosting platform, but GitHub's built-in CI is GitHub Actions.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A security product, not a CI service.
+- GitHub Repository hosting (×1): not an answer: Repository hosting alone is not a CI service.
+- GitHub Sponsors (×1): not an answer: A funding feature, not a CI service.
+- GitHub Status (×1): not an answer: GitHub's status page, not a CI service.
+- GitLab (×1): **to the Inbox** as GitLab (off-by-one): GitLab CI/CD is a built-in, widely known, self-hostable CI system.
+- Go (×1): not an answer: Go is a programming language; the CI server is GoCD, not Go.
+- Google Calendar (×1): not an answer: A calendar app, not a CI service.
+- Google Code (×1): not an answer: Google Code was a code hosting site with no CI system.
+- Google Talk (×1): not an answer: A messaging app, not a CI service.
+- Government (×1): not an answer: Not a computing product or CI service.
+- Gradle (×1): not an answer: A build automation tool, not a continuous integration service.
+- Grails (×1): not an answer: A web application framework for Groovy.
+- Groovy (×1): not an answer: A programming language.
+- Grunt (×1): not an answer: A JavaScript task runner.
+- Harness (×1): **to the Inbox** as Harness (leak): Harness is a hosted CI/CD platform with a CI module that builds and tests code on each change.
+- Haskell (×1): not an answer: A programming language.
+- Healthcare (×1): not an answer: Not a computing term or software product.
+- Helm (×1): not an answer: A Kubernetes package manager, not a CI service.
+- Heroku (×1): not an answer: A platform-as-a-service for deploying apps, not a CI service.
+- HipChat (×1): not an answer: A discontinued team chat application.
+- Hound CI (×1): not an answer: A code-review bot that runs linters on pull requests, not a service that builds and tests code.
+- IDEs (×1): not an answer: A generic category of development tools, not a named CI service.
+- Insights (×1): not an answer: Not a named CI service.
+- Integration (×1): not an answer: A generic term, not a named CI service.
+- Integrations (×1): not an answer: A generic term, not a named CI service.
+- IntelliJ IDEA (×1): not an answer: An IDE, not a CI service.
+- Issues (×1): not an answer: A generic term, not a named CI service.
+- Issues 24 (×1): not an answer: Not a named CI service.
+- Issues 6 (×1): not an answer: Not a named CI service.
+- Java (×1): not an answer: A programming language.
+- Jira (×1): not an answer: An issue tracker, not a CI service.
+- Kotlin (×1): not an answer: A programming language.
+- Kubernetes (×1): not an answer: A container orchestration system, not a CI service.
+- Laminar CI (×1): the model's name 'Laminar' is already in the bank: Laminar is a self-hosted continuous integration server that runs jobs on each commit.
+- Language (×1): not an answer: A generic term, not a named CI service.
+- Laravel (×1): not an answer: Laravel is a PHP web framework, not a CI service.
+- License (×1): not an answer: A license is a legal term, not a software system.
+- MIT license (×1): not an answer: The MIT license is a software license, not a CI service.
+- MSBuild (×1): not an answer: MSBuild is a build tool that does not automatically build and test on each change by itself.
+- Magnum CI (×1): **to the Inbox** as Magnum CI (race): Magnum CI was a real hosted continuous integration service for Ruby and other projects.
+- Make (×1): not an answer: Make is a build automation tool, not a CI service.
+- Manage cookies (×1): not an answer: Managing cookies is a web browser action, not a CI service.
+- Mantis (×1): not an answer: MantisBT is a bug tracker, not a CI service.
+- Manufacturing (×1): not an answer: Manufacturing is an industry, not a software system.
+- Maven (×1): not an answer: Apache Maven is a build and dependency tool, not a CI service.
+- Mercurial (×1): not an answer: Mercurial is a version control system, not a CI service.
+- Microsoft Teams (×1): not an answer: Microsoft Teams is a collaboration app, not a CI service.
+- NAnt (×1): not an answer: NAnt is a build tool, not a CI service.
+- NCover (×1): not an answer: NCover is a code coverage tool, not a CI service.
+- Name (×1): not an answer: Name is not a specific software system.
+- NetBeans (×1): not an answer: NetBeans is an IDE, not a CI service.
+- Netlify CI (×1): **to the Inbox** as Netlify CI (leak): Netlify CI is Netlify's hosted build and deploy system that builds code on each push.
+- Nimbleci.com (×1): **to the Inbox** as NimbleCI (heisenbug): NimbleCI was a real hosted continuous integration service at nimbleci.com.
+- Node.js (×1): not an answer: Node.js is a JavaScript runtime, not a CI service.
+- Nonprofits (×1): not an answer: Nonprofits are organizations, not software systems.
+- Notifications (×1): not an answer: Notifications is a generic term, not a named CI service.
+- Okta (×1): not an answer: Okta is an identity management service, not a CI service.
+- Open Source (×1): not an answer: Open source is a licensing model, not a CI service.
+- PandaCI (×1): not an answer: I am unsure PandaCI is a real CI service.
+- Partners (×1): not an answer: Partners is a generic term, not a software system.
+- Peakflow (×1): not an answer: Not a CI service I can identify.
+- Perforce (×1): not an answer: Perforce Helix Core is a version control system, not a CI service.
+- Perl (×1): not an answer: A programming language, not a CI service.
+- PhpStorm (×1): not an answer: A PHP IDE, not a CI service.
+- PikoCI (×1): not an answer: Not a CI service I can identify.
+- Pipelight (×1): not an answer: Not a CI service I can confidently identify.
+- Plastic (×1): not an answer: Plastic SCM is a version control system, not a CI service.
+- Platform (×1): not an answer: A generic term, not a named CI service.
+- PowerShell (×1): not an answer: A shell and scripting language, not a CI service.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A support tier description, not a CI service.
+- Previs (×1): not an answer: Not a CI service.
+- Pricing (×1): not an answer: A web page or concept, not a CI service.
+- Privacy (×1): not an answer: A web page or concept, not a CI service.
+- Probo.CI (×1): **to the Inbox** as Probo.CI (race): Probo.CI is a hosted service that builds preview environments and runs visual tests on pull requests.
+- Projects (×1): not an answer: A generic term, not a named CI service.
+- Proprietary (×1): not an answer: A license category, not a CI service.
+- Pull requests 2 (×1): not an answer: A GitHub feature label, not a CI service.
+- Pull requests 31 (×1): not an answer: A GitHub feature label, not a CI service.
+- PyCharm (×1): not an answer: A Python IDE, not a CI service.
+- Python (×1): not an answer: A programming language, not a CI service.
+- README.md (×1): not an answer: A documentation file, not a CI service.
+- RTC Jazz (×1): **to the Inbox** as IBM Rational Team Concert (heisenbug): IBM's Jazz-based team platform includes build management that automatically builds code, though it is rarely thought of as a CI service.
+- Rake (×1): not an answer: A Ruby build task runner, not a hosted or self-hosted CI service.
+- RazorOps (×1): not an answer: Not a CI service I can identify.
+- Readme (×1): not an answer: A documentation file or service, not a CI service.
+- Recidiv (×1): not an answer: Not a known CI service.
+- Redmine (×1): not an answer: A project management and issue tracker, not a CI system.
+- ReleaseHub (×1): not an answer: Not a recognised CI service; unsure.
+- Reload (×1): not an answer: Not a CI service.
+- Render (×1): not an answer: A hosting and deployment platform, not a CI service that builds and tests on each change.
+- Report repository (×1): not an answer: Not a CI service.
+- Resource center (×1): not an answer: Not a CI service.
+- Resources Learn & Connect Documentation (×1): not an answer: A documentation page heading, not a CI service.
+- Ruby (×1): not an answer: A programming language, not a CI service.
+- RubyMine (×1): not an answer: A JetBrains IDE, not a CI service.
+- Rust (×1): not an answer: A programming language, not a CI service.
+- SCons (×1): not an answer: A build tool, not a CI service.
+- Saucelabs (×1): not an answer: A cloud testing platform that runs tests but does not build code; not a CI service, unsure.
+- Scala (×1): not an answer: A programming language, not a CI service.
+- Screwdriver.cd (×1): the model's name 'Screwdriver' is **in the Inbox only: still rejected in play**: Open-source, self-hostable CI/CD build system originally developed at Yahoo, with the docs at screwdriver.cd.
+- Scrutinizer (×1): **to the Inbox** as Scrutinizer CI (race): Scrutinizer offers a hosted CI service that builds and tests on each commit, alongside its code analysis.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A GitHub security feature for secret scanning, not CI.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: A security scanning feature description, not CI.
+- Security (×1): not an answer: A generic word, not a CI service.
+- Security and quality (×1): not an answer: A generic phrase, not a CI service.
+- See all industries (×1): not an answer: A website navigation label, not a CI service.
+- See triggers-examples (×1): not an answer: A documentation link label, not a CI service.
+- Sergey Bronnikov (×1): not an answer: A person's name, not a CI service.
+- Shell script (×1): not an answer: A script type, not a CI service.
+- Sider (×1): not an answer: A code review and static analysis service, not a CI service.
+- Skip to content (×1): not an answer: A web page accessibility link, not a CI service.
+- Slack (×1): not an answer: A team chat application, not a CI service.
+- Small and medium teams (×1): not an answer: A phrase describing a market segment, not a named system.
+- Smalltalk (×1): not an answer: A programming language, not a CI service.
+- SonarQube (×1): not an answer: A code quality and static analysis platform, not a system that builds and tests code on each change.
+- Source code (×1): not an answer: A generic term, not a named system.
+- Sources (×1): not an answer: A generic term, not a named system.
+- Star 371 (×1): not an answer: A GitHub star count, not a system.
+- Star 4.2k (×1): not an answer: A GitHub star count, not a system.
+- StarTeam (×1): not an answer: A version control and change management tool, not a CI service.
+- Startups (×1): not an answer: A generic term, not a named system.
+- Status (×1): not an answer: A generic term, not a named system.
+- StyleCI (×1): not an answer: A code style fixer service, not a system that builds and tests code.
+- Subscribe (×1): not an answer: A generic web action, not a named system.
+- Subversion (×1): not an answer: A version control system, not a CI service.
+- Support Customer support (×1): not an answer: A generic phrase, not a named system.
+- SurplusCI (×1): not an answer: Unable to confirm it as a known CI service.
+- Surround (×1): not an answer: Surround SCM is a version control system, not a CI service.
+- Synergy (×1): not an answer: Telelogic Synergy is a configuration management system, not a CI service.
+- Systray (×1): not an answer: A desktop notification area term, not a CI service.
+- TFS Build (×1): **to the Inbox** as TFS Build (leak): Microsoft Team Foundation Server's build system, an automated build and test service for code changes.
+- Tags (×1): not an answer: A generic term, not a named system.
+- Team Concert (×1): the model's name 'IBM Rational Team Concert' is **in the Inbox only: still rejected in play**: IBM's ALM platform with a build engine that runs automated builds on code changes.
+- TeamCity by JetBrains (×1): the model's name 'TeamCity' is already in the bank: JetBrains' widely used self-hosted CI server that automatically builds and tests code.
+- Terms (×1): not an answer: A generic word, not a named system.
+- Thundra Foresight (×1): not an answer: It is a test-observability product, not a system that builds and tests code on each change.
+- Trac (×1): not an answer: Trac is a wiki and issue tracker, not a CI service.
+- Training (×1): not an answer: This is a generic word, not a named CI system.
+- Trending repos (×1): not an answer: This is a GitHub browsing page, not a CI service.
+- Trust Center (×1): not an answer: This is a security and compliance page, not a CI service.
+- Twitter (×1): not an answer: This is a social network, not a CI service.
+- Ubuntu (×1): not an answer: This is an operating system, not a CI service.
+- Vault (×1): not an answer: HashiCorp Vault manages secrets and is not a CI service.
+- Vercel (×1): not an answer: Vercel is primarily a build-and-deploy hosting platform and is not clearly a CI service that runs tests on each change.
+- View all files (×1): not an answer: This is a UI label, not a named CI system.
+- Visual Studio (×1): not an answer: This is an IDE, not a CI service.
+- Web container (×1): not an answer: This is a generic term for a server runtime, not a named CI system.
+- WebStorm (×1): not an answer: This is an IDE, not a CI service.
+- Why GitHub (×1): not an answer: This is a marketing page title, not a CI service.
+- Wiki (×1): not an answer: This is a generic documentation format, not a CI service.
+- Windows (×1): not an answer: This is an operating system, not a CI service.
+- Windows Azure (×1): not an answer: This is a cloud platform, not a CI service.
+- Woodpecker (×1): the model's name 'Woodpecker CI' is already in the bank: Woodpecker CI is a self-hostable, container-based CI system that runs builds and tests on each commit, forked from Drone.
+- Xcode (×1): not an answer: Xcode is Apple's IDE, though its separate Xcode Cloud product is a CI service.
+- _config.yml (×1): not an answer: This is a Jekyll configuration file, not a CI service.
+- awesome-ci (×1): not an answer: This is a curated list of CI resources, not a CI system.
+- ci-info Public Sponsor (×1): not an answer: This is a sponsorship label for the ci-info npm package, which detects CI environments and is not itself a CI service.
+- comparison (×1): not an answer: This is a generic word, not a named CI system.
+- developer-tools (×1): not an answer: This is a generic category label, not a named CI system.
+- development (×1): not an answer: This is a generic word, not a named CI system.
+- dispatch.sr.ht (×1): not an answer: A SourceHut service for integrations and webhooks, not a system that builds and tests code on each change.
+- dotCover (×1): not an answer: A JetBrains code coverage tool, not a CI service.
+- git.sr.ht (×1): not an answer: SourceHut's Git hosting service, not a CI service.
+- gitlab-ci-local (×1): not an answer: A local runner that emulates GitLab CI pipelines on a developer's machine, not a service that triggers on each change.
+- hg.sr.ht (×1): not an answer: SourceHut's Mercurial hosting service, not a CI service.
+- mvoCI (×1): not an answer: Unable to identify a real CI system by this name.
+- open-source (×1): not an answer: A licensing term, not a named CI service.

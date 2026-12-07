@@ -1,0 +1,211 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## chatbot · Name a chatbot or AI assistant
+- 10.1016/j.procs.2014.05.353 · ×1
+- 24x7 · ×1
+- 4chan · ×1
+- 8chan · ×1
+- Alexaphone · ×1
+- Applications of artificial intelligence · ×1
+- Artificial conversational entity · ×1
+- Artificial human companion · ×1
+- Artificial intelligence in government · ×1
+- Automatic identification and data capture · ×1
+- Automatic image annotation · ×1
+- Best AI Chatbots 2026 · ×1
+- CALO · ×1
+- Carnegie Mellon University · ×1
+- Compound-term processing · ×1
+- Computational linguistics · ×1
+- Computer facial animation · ×1
+- Computer-assisted · ×1
+- Computer-assisted reviewing · ×1
+- Deep linguistic processing · ×1
+- Demo video · ×1
+- Distributional semantics · ×1
+- Distributional semantics models · ×1
+- Explicit semantic analysis · ×1
+- Fictional virtual assistants · ×1
+- Free and open-source hardware · ×1
+- Friendly artificial intelligence · ×1
+- GLM · ×1
+- GLM 5.2 · ×1
+- Generative pre-trained transformer · ×1
+- Google Assistant Beats Alexa · ×1
+- History of artificial intelligence · ×1
+- Hybrid intelligent system · ×1
+- Intelligent personal assistant · ×1
+- Intelligent software assistants · ×1
+- Interactions Corporation · ×1
+- J.A.R.V.I.S · ×1
+- JIBO · ×1
+- Kolibri Has Landed · ×1
+- Künstlicher Intelligenz · ×1
+- Language model benchmark · ×1
+- Latent Dirichlet allocation · ×1
+- Latent semantic analysis · ×1
+- Linguistic Linked Open Data · ×1
+- M · ×1
+- MAD-SLIP · ×1
+- Machine-readable dictionary · ×1
+- Mensch und Maschine · ×1
+- Multi-document summarization · ×1
+- Multimodal sentiment analysis · ×1
+- Named-entity recognition · ×1
+- Natural Language Toolkit · ×1
+- Natural language generation · ×1
+- Natural language processing · ×1
+- Natural language understanding · ×1
+- Natural language user interface · ×1
+- NaturallySpeaking · ×1
+- Naver Corporation · ×1
+- Optical character recognition · ×1
+- Perplexity / PPL Sonar · ×1
+- Personal digital assistant · ×1
+- Pronunciation assessment · ×1
+- Quelltext bearbeiten · ×1
+- Quiddity · ×1
+- SGT STAR · ×1
+- SILVIA · ×1
+- Samsung Electronics · ×1
+- Simple Knowledge Organization System · ×1
+- Source-available · ×1
+- The Digital Village · ×1
+- The second result of this study is that: · ×1
+- Thinking Machines Lab · ×1
+- This list may not reflect recent changes · ×1
+- United States Department of Defense · ×1
+- University of California · ×1
+- Use Siri on all your Apple devices · ×1
+- Virtual assistant privacy · ×1
+- Virtual assistant privacy § Amazon Alexa · ×1
+- Virtual assistant privacy § Apple Siri · ×1
+- Virtual assistant privacy § Google Assistant · ×1
+- Virtual assistant privacy § Microsoft Cortana · ×1
+- Virtuālie asistenti</span>"}]]}'> Latvia · ×1
+- Vision–language–action model · ×1
+- Visual-linguistic · ×1
+- Weak artificial intelligence · ×1
+- What is Amazon Q Business? · ×1
+- Word-sense disambiguation · ×1
+- Yahooist Teil der Yahoo Markenfamilie · ×1
+- adversarial · ×1
+- ambient intelligence · ×1
+- artificial intelligence · ×1
+- audiobooks · ×1
+- automotive · ×1
+- avatar · ×1
+- call centre · ×1
+- category · ×1
+- chatbot · ×1
+- chatbots · ×1
+- citation needed · ×1
+- command line · ×1
+- communication channel · ×1
+- conversation · ×1
+- conversational interfaces · ×1
+- d:Q15897235 · ×1
+- d:Q25025241 · ×1
+- d:Q26884850 · ×1
+- d:Q28022144 · ×1
+- d:Q28518308 · ×1
+- d:Q29377049 · ×1
+- d:Q582159 · ×1
+- doi · ×1
+- e-commerce · ×1
+- e-mail · ×1
+- echo chambers · ×1
+- embodied agent · ×1
+- factoids · ×1
+- fake news · ×1
+- filter bubble · ×1
+- gender roles · ×1
+- generate · ×1
+- generative pre-trained transformers · ×1
+- https://docs.snips.ai/ · ×1
+- https://github.com/MycroftAI · ×1
+- https://github.com/NeonGeckoCom · ×1
+- https://github.com/NeonGeckoCom/skill-wikipedia · ×1
+- https://github.com/OpenVoiceOS · ×1
+- https://github.com/OpenVoiceOS/skill-ovos-wikipedia · ×1
+- https://github.com/SEPIA-Framework · ×1
+- https://github.com/SEPIA-Framework/sepia-assist-server · ×1
+- https://github.com/SEPIA-Framework/sepia-docs · ×1
+- https://github.com/TREE-Ind/Wiktionary-Skill · ×1
+- https://github.com/Ultchad/snips-skill-wikipedia · ×1
+- https://github.com/danielwine/wikiquote-skill · ×1
+- https://github.com/iamjake648/jasper-wiki · ×1
+- https://github.com/jasperproject · ×1
+- https://github.com/kalliope-project · ×1
+- https://github.com/mycroftai/skill-wiki · ×1
+- https://github.com/petergtz/alexa-wikipedia · ×1
+- https://github.com/rhasspy · ×1
+- https://github.com/slapbot/stephanie-va · ×1
+- https://ip-team3.intia.de/skills/skill-wiki.html · ×1
+- https://sepia-framework.github.io/ · ×1
+- https://slapbot.github.io/documentation/usage/#wikipedia · ×1
+- image processing · ×1
+- instant messaging · ×1
+- interactive voice response · ×1
+- labelled data · ×1
+- large · ×1
+- large language models · ×1
+- lisp-like representation · ×1
+- live chat · ×1
+- llama.cpp · ×1
+- machine learning · ×1
+- man-machine communication · ×1
+- metaverse · ×1
+- micro working · ×1
+- microwork · ×1
+- minimum wage · ×1
+- mobile operating system · ×1
+- n -gram · ×1
+- natural language · ×1
+- natural language processing · ×1
+- natural language understanding · ×1
+- natural-language programming · ×1
+- neural networks · ×1
+- newsgroups · ×1
+- non-primary source needed · ×1
+- online · ×1
+- online chat · ×1
+- pattern matching · ×1
+- personal assistant · ×1
+- phab:T231641 · ×1
+- phonemes · ×1
+- prose · ×1
+- remote control · ×1
+- retail · ×1
+- semantic · ×1
+- sick pay · ×1
+- small · ×1
+- smart speaker · ×1
+- smartphone · ×1
+- social media · ×1
+- social networks · ×1
+- sociologist · ×1
+- software · ×1
+- software agent · ×1
+- software development kit · ×1
+- spin-off · ×1
+- syntactic · ×1
+- telemarketers · ×1
+- variety of privacy concerns · ×1
+- virtual assistant · ×1
+- w:en:Amazon Alexa · ×1
+- w:en:Bixby · ×1
+- w:en:Cortana · ×1
+- w:en:Google Assistant · ×1
+- w:en:Mycroft · ×1
+- w:en:Siri · ×1
+- w:en:Smart speaker · ×1
+- washingtonpost.com · ×1
+- wearable technology · ×1
+- web · ×1
+- web app · ×1
+- wikitech:Analytics/Alexa · ×1
+- words per minute · ×1
+- ↑ LMArena Bewerten · ×1
+- ↑ LMArena Rangliste · ×1
+

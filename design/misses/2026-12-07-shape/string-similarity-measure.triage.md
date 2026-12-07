@@ -1,0 +1,68 @@
+# Missed-guess triage: string-similarity-measure.md (2026-12-07)
+
+## string-similarity-measure · Name a string similarity measure
+
+- Action (×1): not an answer: A generic word, not a string similarity measure.
+- Aho–Corasick (×1): not an answer: A multi-pattern exact string matching algorithm, not a similarity or distance measure.
+- BLAST (×1): **to the Inbox** (judge unsure) as BLAST (race): Basic Local Alignment Search Tool, a sequence search heuristic built on alignment scores; unclear whether it counts as a named measure.
+- DAFSA (×1): not an answer: Directed acyclic finite state automaton, a dictionary data structure, not a similarity measure.
+- Encoding issues (×1): not an answer: A category of problems, not a similarity measure.
+- FM-index (×1): not an answer: A compressed full-text index data structure, not a similarity measure.
+- JavaScript (×1): not an answer: A programming language, not a similarity measure.
+- Method name (×1): not an answer: A generic programming term, not a similarity measure.
+- Name (×1): not an answer: A generic word, not a similarity measure.
+- Object (×1): not an answer: A generic programming term, not a similarity measure.
+- Other (×1): not an answer: A generic word, not a similarity measure.
+- Package (×1): not an answer: A generic programming term, not a similarity measure.
+- Parsing (×1): not an answer: A process, not a similarity measure.
+- Rope (×1): not an answer: A string data structure, not a similarity measure.
+- Scala (×1): not an answer: A programming language, not a similarity measure.
+- Search (×1): not an answer: A generic term, not a named similarity measure.
+- Sorting (×1): not an answer: A generic algorithm category, not a similarity measure.
+- String (×1): not an answer: A generic data type, not a similarity measure.
+- Strings (×1): not an answer: A generic data type, not a similarity measure.
+- TFIDF (×1): not an answer: A term weighting scheme for documents, not a string similarity measure.
+- Tree (×1): not an answer: A generic data structure; bare 'Tree' names no similarity measure (tree edit distance would).
+- Trie (×1): not an answer: A prefix tree data structure, not a similarity measure.
+- Use (×1): not an answer: A generic word, not a similarity measure.
+- Van der Loo (×1): **to the Inbox** (judge unsure) as Van der Loo (heisenbug): Possibly a name tied to Mark van der Loo's stringdist work, but no clearly named measure is recognised.
+- approximate string matching (×1): not an answer: A problem category, not a named similarity measure.
+- computer science (×1): not an answer: A field of study, not a string similarity measure.
+- data deduplication (×1): not an answer: A data-processing task, not a string similarity measure.
+- data integration (×1): not an answer: A data-management task, not a string similarity measure.
+- data mining (×1): not an answer: A data-analysis field, not a string similarity measure.
+- database (×1): not an answer: A data store, not a string similarity measure.
+- distance (×1): not an answer: A generic term, not a named measure.
+- edit distance (×1): **to the Inbox** as Edit distance (npe): A family of string metrics, including Levenshtein distance, that count edit operations between strings.
+- fingerprint analysis (×1): not an answer: A biometric or forensic practice, not a string similarity measure.
+- fraud detection (×1): not an answer: An application area, not a string similarity measure.
+- fuzzy string searching (×1): not an answer: A task that uses similarity measures, not a named measure itself.
+- image analysis (×1): not an answer: Concerns images, not strings.
+- incremental search (×1): not an answer: A search interaction pattern, not a string similarity measure.
+- information integration (×1): not an answer: A data-management task, not a string similarity measure.
+- knowledge integration (×1): not an answer: A knowledge-management concept, not a string similarity measure.
+- m is the number of matching characters ; (×1): not an answer: A fragment of formula text from a description, not a named measure.
+- machine learning (×1): not an answer: A field of study, not a string similarity measure.
+- malware detection (×1): not an answer: A security application, not a string similarity measure.
+- mathematics (×1): not an answer: A broad field, not a string similarity measure.
+- metric (×1): not an answer: A generic term, not a named measure.
+- ontology merging (×1): not an answer: A knowledge-engineering task, not a string similarity measure.
+- org.apache.commons.text (×1): not an answer: A library package name, not a named similarity measure.
+- org.apache.commons.text.similarity (×1): not an answer: A package namespace containing measures, not a measure itself.
+- phonetic (×1): not an answer: An adjective describing a category of algorithms, not a specific named measure.
+- plagiarism detection (×1): not an answer: An application area, not a string similarity measure.
+- printable_ascii (×1): not an answer: A character-set identifier, not a similarity measure.
+- seq_amatch (×1): **to the Inbox** (judge unsure) as seq_amatch (heisenbug): Unrecognised name that may be a function or misspelling of an alignment-matching routine; needs reviewer check.
+- seq_dist (×1): **to the Inbox** (judge unsure) as seq_dist (heisenbug): Unrecognised name that may be a sequence-distance function in some library; needs reviewer check.
+- seq_distmatrix (×1): **to the Inbox** (judge unsure) as seq_distmatrix (heisenbug): Unrecognised name that may be a distance-matrix function in some library; needs reviewer check.
+- similarity (×1): not an answer: Generic word for the concept, not a named measure.
+- sitt e n → sitt i n (×1): not an answer: An edit example from page text, not a measure.
+- sittin → sittin g (×1): not an answer: An edit example from page text, not a measure.
+- string matching (×1): not an answer: Generic field name, not a specific named measure.
+- stringdist (×1): **to the Inbox** as stringdist (race): The R package stringdist by Mark van der Loo, a codebase computing many named string distances.
+- stringdist-encoding (×1): not an answer: Not a named measure; it does not correspond to a known distance.
+- stringdist-metrics {stringdist} (×1): not an answer: A help-page topic of the stringdist package listing its metrics, not a single measure.
+- stringdistmatrix (×1): not an answer: A function in the stringdist package that builds distance matrices, not a measure itself.
+- text strings (×1): not an answer: Generic description of the data, not a named measure.
+- token (×1): not an answer: Generic term for a unit of text, not a named measure.
+- triangle inequality (×1): not an answer: A property that metrics satisfy, not a similarity or distance measure.

@@ -1,0 +1,287 @@
+# Missed-guess triage: physics-engine.md (2026-12-07)
+
+## physics-engine · Name a physics engine
+
+- 01.RenderPipelines (×1): not an answer: Unity's rendering pipeline packages, not a physics engine.
+- 10.CG (×1): not an answer: Generic label for computer graphics, not a physics engine.
+- 2020-JoltPhysics (×1): the model's name 'Jolt Physics' is already in the bank: Jolt Physics is a real open-source multithreaded rigid-body physics engine by Jorrit Rouwe.
+- 2021-Rapier (×1): the model's name 'Rapier' is already in the bank: Rapier is a real Rust rigid-body physics engine from Dimforge.
+- 2021-Windows OCCT 构建 (×1): not an answer: Chinese page title about building Open CASCADE, a CAD kernel with no physics engine.
+- 2023-Draw Harness WASM 使用与构建 (×1): not an answer: Page title about the Draw Harness test tool for Open CASCADE, not a physics engine.
+- 2023-Open CASCADE Technology 概述 (×1): not an answer: Overview page for Open CASCADE Technology, a CAD kernel rather than a physics engine.
+- 2023-Parry (×1): not an answer: Parry is a Dimforge collision-detection library, not a rigid-body simulation engine.
+- 3D 知识卡牌 (×1): not an answer: Chinese phrase meaning '3D knowledge cards', not a physics engine.
+- 3D-CV (×1): not an answer: Name of a 3D computer vision resource list, not a physics engine.
+- 3D-CV-List (×1): not an answer: A 3D computer vision reading list, not a physics engine.
+- 3D-Design-List (×1): not an answer: A 3D design resource list, not a physics engine.
+- 3D-FeatureEngineering (×1): not an answer: A 3D feature engineering project, not a physics engine.
+- 3D-Format-List (×1): not an answer: A list of 3D file formats, not a physics engine.
+- 3D-Models-List (×1): not an answer: A list of 3D model resources, not a physics engine.
+- 3D-Reconstruction (×1): not an answer: The field of 3D reconstruction, not a physics engine.
+- 3D-Reconstruction-List (×1): not an answer: A 3D reconstruction resource list, not a physics engine.
+- 3DP-Slicer-OpenSource-List (×1): not an answer: A list of open-source 3D printing slicers, not a physics engine.
+- AMD (×1): not an answer: A chip company, not a physics engine.
+- Actions CI/CD and automation (×1): not an answer: GitHub Actions page text, not a physics engine.
+- Activity (×1): not an answer: GitHub page navigation text, not a physics engine.
+- All Features (×1): not an answer: GitHub page navigation text, not a physics engine.
+- All gists (×1): not an answer: GitHub page navigation text, not a physics engine.
+- Astrophysics (×1): not an answer: A field of science, not a physics engine.
+- Back (×1): not an answer: UI button text, not a physics engine.
+- Back to GitHub (×1): not an answer: This is GitHub page navigation text, not a physics engine.
+- Books (×1): not an answer: This is a generic word, not a physics engine.
+- Branches (×1): not an answer: This is a Git or GitHub UI term, not a physics engine.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: This is GitHub marketing page text, not a physics engine.
+- Build Build with Copilot (×1): not an answer: This is GitHub page text, not a physics engine.
+- Build with Copilot (×1): not an answer: This is GitHub page text, not a physics engine.
+- Business insights (×1): not an answer: This is generic page text, not a physics engine.
+- Businesses By Stage Enterprises (×1): not an answer: This is website navigation text, not a physics engine.
+- By Industry Healthcare (×1): not an answer: This is website navigation text, not a physics engine.
+- By Jimmy Song's Template (×1): not an answer: This is a template credit, not a physics engine.
+- CAD (×1): not an answer: CAD is computer-aided design, not a physics simulation engine.
+- CAD-List (×1): not an answer: This is a list heading for CAD tools, not a physics engine.
+- CAD-OpenSource-List (×1): not an answer: This is a list heading for open-source CAD tools, not a physics engine.
+- CAM (×1): not an answer: CAM is computer-aided manufacturing, not a physics engine.
+- CAM-OpenSource-List (×1): not an answer: This is a list heading for open-source CAM tools, not a physics engine.
+- CERN (×1): not an answer: CERN is a research organisation, not a physics engine.
+- CG-List (×1): not an answer: This is a list heading for computer graphics, not a physics engine.
+- CG-Math-List (×1): not an answer: This is a list heading for computer graphics math, not a physics engine.
+- CG-OpenSource-List (×1): not an answer: This is a list heading for open-source computer graphics, not a physics engine.
+- CGI (×1): not an answer: CGI is computer-generated imagery, not a physics engine.
+- CONTRIBUTING.md (×1): not an answer: This is a documentation filename, not a physics engine.
+- CUDA (×1): not an answer: CUDA is a GPU computing platform, not a physics engine.
+- Calculator Physics (×1): not an answer: This is a phrase, not a named physics engine.
+- Certifications (×1): not an answer: This is generic page text, not a physics engine.
+- Cesium-List (×1): not an answer: This is a list heading for Cesium, a geospatial platform, not a physics engine.
+- Changelog (×1): not an answer: A release-notes document, not a physics engine.
+- Clone via HTTPS Clone using the web URL (×1): not an answer: A GitHub UI instruction, not a physics engine.
+- Code (×1): not an answer: A generic word or GitHub navigation label, not a physics engine.
+- Code Quality Quality analysis (×1): not an answer: GitHub page text, not a physics engine.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product text, not a physics engine.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product text, not a physics engine.
+- CollisionDetect-List (×1): **to the Inbox** (judge unsure) as CollisionDetect-List (heisenbug): Not a name I recognise as a physics engine; it reads like a collision-detection list, so a reviewer should check.
+- Community (×1): not an answer: A generic word, not a physics engine.
+- Community Forum (×1): not an answer: A forum, not a physics engine.
+- Company About (×1): not an answer: Website navigation text, not a physics engine.
+- Condensed Matter Physics (×1): not an answer: A branch of physics, not a simulation engine.
+- Contact (×1): not an answer: Website navigation text, not a physics engine.
+- Contributing (×1): not an answer: A project-file or navigation label, not a physics engine.
+- CoolProp (×1): not an answer: A thermophysical property library, not a rigid- or soft-body physics engine.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub product text, not a physics engine.
+- Craft 方块世界 (×1): not an answer: A voxel game, not a physics engine.
+- Customer Stories (×1): not an answer: Website navigation text, not a physics engine.
+- Customer support (×1): not an answer: Website navigation text, not a physics engine.
+- Customize Copilot (×1): not an answer: GitHub product text, not a physics engine.
+- Developer articles (×1): not an answer: Website navigation text, not a physics engine.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a physics engine.
+- Do not share my personal information (×1): not an answer: A privacy-settings phrase, not a physics engine.
+- Docs (×1): not an answer: A generic word, not a physics engine.
+- Documentation (×1): not an answer: A generic word, not a physics engine.
+- Download ZIP (×1): not an answer: A GitHub button label, not a physics engine.
+- DualSPHysics (×1): not an answer: A real SPH fluid simulator, not a rigid-body or soft-body physics engine.
+- ENIAC (×1): not an answer: An early electronic general-purpose computer, not a physics engine.
+- ElectricFieldSimulation (×1): not an answer: A generic description of a simulation type, not a named physics engine.
+- Electromagnetism (×1): not an answer: A branch of physics, not a simulation library.
+- Embed Embed this gist in your website (×1): not an answer: GitHub page text, not a physics engine.
+- Enterprises (×1): not an answer: GitHub page text, not a physics engine.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub page text, not a physics engine.
+- Events & webinars (×1): not an answer: GitHub page text, not a physics engine.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a physics engine.
+- Financial services (×1): not an answer: GitHub page text, not a physics engine.
+- Fluid Mechanics (×1): not an answer: A field of physics, not a simulation library.
+- Fork 0 (×1): not an answer: GitHub page text, not a physics engine.
+- Fork 102 (×1): not an answer: GitHub page text, not a physics engine.
+- GPU (×1): not an answer: A hardware processor, not a physics engine.
+- GeometryProcess (×1): **to the Inbox** (judge unsure) as GeometryProcess (heisenbug): Unrecognised name that looks like a GitHub repository or list label, so a reviewer should check it.
+- GeometryProcess-List (×1): not an answer: A GitHub list label, not a physics engine.
+- GeometryProcess-OpenSource-List (×1): not an answer: A GitHub list label, not a physics engine.
+- Geophysics (×1): not an answer: A field of earth science, not a simulation library.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub page text, not a physics engine.
+- GitHub Repository hosting (×1): not an answer: GitHub page text, not a physics engine.
+- GitHub Sponsors (×1): not an answer: GitHub page text, not a physics engine.
+- GitHub Status (×1): not an answer: GitHub page text, not a physics engine.
+- Government (×1): not an answer: GitHub page text, not a physics engine.
+- Graphic-List (×1): not an answer: A GitHub list label, not a physics engine.
+- Graphic-OpenSource-List (×1): not an answer: A GitHub list label, not a physics engine.
+- GraphicsLibrary (×1): not an answer: Generic term for graphics code, not a named physics engine.
+- Gravisim (×1): not an answer: A gravity or N-body simulation tool, not a rigid-body or soft-body engine.
+- Gravity-Simulator (×1): not an answer: Generic description of a type of simulation, not a named engine.
+- Healthcare (×1): not an answer: A domain word, not a physics engine.
+- IOP (×1): not an answer: An acronym for a publisher or ophthalmic term, not a physics engine.
+- Insights (×1): not an answer: A generic word, not a physics engine.
+- Integrations (×1): not an answer: A generic word, not a physics engine.
+- Issues 1 (×1): not an answer: Page text, not a physics engine.
+- JSTOR (×1): not an answer: A digital library, not a physics engine.
+- Kinematics (×1): not an answer: A physics concept, not a named engine or library.
+- LANL (×1): not an answer: Los Alamos National Laboratory, not a physics engine.
+- LIGO (×1): not an answer: A gravitational-wave observatory, not a physics engine.
+- LLNL (×1): not an answer: Lawrence Livermore National Laboratory, not a physics engine.
+- Learn more about clone URLs (×1): not an answer: Page text, not a physics engine.
+- License (×1): not an answer: Page text, not a physics engine.
+- MPPMU (×1): **to the Inbox** (judge unsure) as MPPMU (heisenbug): Unrecognised acronym; I cannot tell whether it names a physics engine.
+- Manage cookies (×1): not an answer: Page text, not a physics engine.
+- Manufacturing (×1): not an answer: A domain word, not a physics engine.
+- Map-List (×1): not an answer: Not a physics engine.
+- Mechanical Waves (×1): not an answer: A physics topic, not a named engine.
+- Mechanics (×1): not an answer: A physics field, not a named engine.
+- Mzu-3D-Solar-System--Interactive-Solar-System-Simulator (×1): **to the Inbox** (judge unsure) as Mzu-3D-Solar-System--Interactive-Solar-System-Simulator (heisenbug): Unfamiliar repository name; it appears to be an orbital simulator, not a rigid-body or soft-body engine.
+- NIST (×1): not an answer: The National Institute of Standards and Technology, not a physics engine.
+- NREL (×1): not an answer: The National Renewable Energy Laboratory, not a physics engine.
+- NVIDIA (×1): not an answer: A company; its physics engine is PhysX, but the company name alone is not one.
+- NeRF-List (×1): not an answer: A list of neural radiance field resources, not a physics engine.
+- Next-gen Tech Edu (×1): not an answer: Page text, not a simulation library.
+- Nonprofits (×1): not an answer: Page text, not a simulation library.
+- Notifications (×1): not an answer: UI text, not a physics engine.
+- OCCT (×1): not an answer: Open CASCADE Technology is a CAD geometry kernel, not a physics engine.
+- OCCT WASM (×1): not an answer: A WebAssembly build of the OCCT CAD kernel, not a physics engine.
+- OCCT-List (×1): not an answer: A list page about the OCCT CAD kernel, not a physics engine.
+- ORNL (×1): not an answer: Oak Ridge National Laboratory is an institution, not a physics engine.
+- OpenFLUME (×1): **to the Inbox** (judge unsure) as OpenFLUME (race): I do not recognise this as a named physics engine, so it needs review.
+- OpenGL (×1): not an answer: A graphics API, not a physics engine.
+- OpenGL-List (×1): not an answer: A list page about OpenGL, not a physics engine.
+- OpenRelativity (×1): not an answer: A relativistic visualisation tool, not a rigid-body or soft-body simulator.
+- Organizations (×1): not an answer: Page text, not a simulation library.
+- Partners (×1): not an answer: Page text, not a simulation library.
+- PhotonCalc (×1): **to the Inbox** (judge unsure) as PhotonCalc (race): I do not recognise this as a named physics engine, so it needs review.
+- Physically-based (×1): not an answer: A general descriptive term, not a named engine.
+- PhysicsEngine (×1): not an answer: The generic term itself, not a named engine.
+- PhysicsEngine 搜索... / Back | Books (×1): not an answer: Page navigation text, not a physics engine.
+- PhysicsEngine-OpenSource-List (×1): not an answer: A list page, not a named physics engine.
+- PlasmaPy (×1): not an answer: A plasma physics Python package, not a rigid-body or soft-body engine.
+- PointCloud (×1): not an answer: A data structure concept, not a physics engine.
+- PointCloud-List (×1): not an answer: A list page, not a physics engine.
+- PointCloud-OpenSource-List (×1): not an answer: A list page, not a physics engine.
+- PositionBasedDynamics (×1): **to the Inbox** as Position Based Dynamics (race): A real soft-body and cloth simulation framework from Müller et al. and the InteractiveComputerGraphics group.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a physics engine.
+- Privacy (×1): not an answer: A GitHub page section heading, not a physics engine.
+- Projects (×1): not an answer: A GitHub navigation label, not a physics engine.
+- PtrMan (×1): not an answer: A developer's username, not a physics engine.
+- Pull requests 13 (×1): not an answer: GitHub page UI text with a count, not a physics engine.
+- Quantum Physics (×1): not an answer: A field of physics, not a named simulation engine.
+- QuantumOptics.jl (×1): not an answer: A Julia library for quantum optics, not a rigid-body or soft-body physics engine.
+- README (×1): not an answer: A generic documentation file name, not a physics engine.
+- README.md (×1): not an answer: A generic documentation file name, not a physics engine.
+- ROOT (×1): not an answer: CERN's data analysis framework, not a rigid-body or soft-body physics engine.
+- Raw (×1): not an answer: A generic word with no link to a physics engine.
+- Relativity (×1): not an answer: A physics theory, not a named simulation engine.
+- Reload (×1): not an answer: A generic action word, not a physics engine.
+- Report repository (×1): not an answer: GitHub page UI text, not a physics engine.
+- Resource center (×1): not an answer: Website navigation text, not a physics engine.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a physics engine.
+- Revisions 2 (×1): not an answer: GitHub page UI text with a count, not a physics engine.
+- Rigid Bodies and Physics Engines (×1): not an answer: A topic title, not a single named engine.
+- SLAC (×1): not an answer: SLAC National Accelerator Laboratory, not a physics engine.
+- SOFA (×1): **to the Inbox** as SOFA (race): SOFA (Simulation Open Framework Architecture) is an open-source framework for physics-based simulation, including deformable soft bodies.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub page text, not a physics engine.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub page text, not a physics engine.
+- Security (×1): not an answer: A generic word or page section, not a physics engine.
+- Security and quality (×1): not an answer: GitHub page text, not a physics engine.
+- See all industries (×1): not an answer: Website navigation text, not a physics engine.
+- SegmentFault (×1): not an answer: A developer Q&A website, not a physics engine.
+- Share Copy sharable link for this gist (×1): not an answer: This is GitHub gist UI text, not a physics engine.
+- Shut up and calculate (×1): not an answer: This is a physicists' saying (Mermin's), not a physics engine.
+- Sign in to comment (×1): not an answer: This is website UI text.
+- Sign up (×1): not an answer: This is website UI text.
+- Sign up for free (×1): not an answer: This is website UI text.
+- Skip to content (×1): not an answer: This is GitHub page navigation text.
+- Small and medium teams (×1): not an answer: This is a pricing or marketing phrase, not a physics engine.
+- Solid State Simulations (×1): **to the Inbox** (judge unsure) as Solid State Simulations (heisenbug): I don't recognise this as a named physics engine or library, so it needs review.
+- Star 0 (×1): not an answer: This is GitHub star-count UI text.
+- Star 663 (×1): not an answer: This is GitHub star-count UI text.
+- Startups (×1): not an answer: This is a page category label, not a physics engine.
+- Status (×1): not an answer: This is website navigation text.
+- Support Customer support (×1): not an answer: Website navigation text, not a physics engine.
+- TFG (×1): **to the Inbox** (judge unsure) as TFG (heisenbug): Unrecognised acronym; I cannot identify it as a physics engine.
+- Terms (×1): not an answer: Website page text, not a physics engine.
+- Thermodynamics (×1): not an answer: A physics field, not a simulation engine.
+- Three.js (×1): not an answer: A 3D rendering library, not a physics engine.
+- Three.js-List (×1): not an answer: Page text for a list, not a physics engine.
+- Three.js-OpenSource-List (×1): not an answer: Page text for a list, not a physics engine.
+- Training (×1): not an answer: Website navigation text, not a physics engine.
+- Trending repos (×1): not an answer: Website page text, not a physics engine.
+- Trust Center (×1): not an answer: Website page text, not a physics engine.
+- View all files (×1): not an answer: UI text, not a physics engine.
+- WERR (×1): **to the Inbox** (judge unsure) as WERR (heisenbug): Unrecognised acronym; I cannot identify it as a physics engine.
+- Waves and Acoustics (×1): not an answer: A physics topic or course title, not a simulation engine.
+- Web (×1): not an answer: A broad term for the web platform, not a physics engine.
+- WebGL-List (×1): not an answer: A list of WebGL resources, not a simulation library.
+- WebGPU (×1): not an answer: A graphics API, not a physics engine.
+- WebGPU-List (×1): not an answer: A list of WebGPU resources, not a physics engine.
+- WebGPU-OpenSource-List (×1): not an answer: A list of open-source WebGPU projects, not a physics engine.
+- Why GitHub (×1): not an answer: Page text, not a physics engine.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing text, not a physics engine.
+- adding missing information (×1): not an answer: Wikipedia editing text, not a physics engine.
+- artillery (×1): not an answer: A weapon category, not a named physics engine.
+- asset integration (×1): not an answer: A software-development process, not a physics engine.
+- books (×1): not an answer: Not a physics engine.
+- bounding box (×1): not an answer: A collision-detection concept, not a named engine.
+- citation needed (×1): not an answer: Wikipedia page text, not a physics engine.
+- classical dynamics (×1): not an answer: A physics subject, not a named simulation engine.
+- classical mechanics (×1): not an answer: A physics subject, not a named simulation engine.
+- collision detection (×1): not an answer: A technique, not a named engine.
+- collision response (×1): not an answer: A technique, not a named engine.
+- comments powered by Disqus (×1): not an answer: Website widget text, not a physics engine.
+- computational fluid dynamics (×1): not an answer: A field of study, not a named engine.
+- computer graphics (×1): not an answer: A field of study, not a physics engine.
+- computer software (×1): not an answer: A general category, not a physics engine.
+- constraint equations (×1): not an answer: A mathematical concept, not a named engine.
+- contribution guidelines (×1): not an answer: Repository documentation, not a physics engine.
+- control systems (×1): not an answer: An engineering field, not a physics engine.
+- convex hull (×1): not an answer: A geometry concept, not a named engine.
+- deformation shader (×1): not an answer: A shader technique, not a named physics engine.
+- dynamics simulation (×1): not an answer: A generic category, not a named library or engine.
+- electromagnetics (×1): not an answer: A field of physics, not a named engine.
+- engines (×1): not an answer: A generic plural, not a named engine.
+- finite element (×1): not an answer: A numerical method, not a named engine.
+- finite element analysis (×1): not an answer: A numerical method, not a named engine.
+- fluid dynamics (×1): not an answer: A field of physics, not a named engine.
+- fluid simulations (×1): not an answer: A generic category, not a named engine.
+- fluid-engine-dev (×1): not an answer: A real fluid-simulation library, but fluids are outside the rigid-body or soft-body scope.
+- force vectors (×1): not an answer: A physics concept, not an engine.
+- framerate (×1): not an answer: A performance metric, not an engine.
+- game physics (×1): not an answer: A generic topic, not a named engine.
+- gameplay (×1): not an answer: A game-design term, not an engine.
+- heat sinks (×1): not an answer: A hardware component, not an engine.
+- high-performance scientific simulation (×1): not an answer: A generic description, not a named engine.
+- https://github.com/idmillington/cyclone-physics (×1): **to the Inbox** as Cyclone Physics (race): Ian Millington's rigid-body physics engine, published alongside his Game Physics book.
+- https://github.com/jrouwe/JoltPhysics (×1): the model's name 'Jolt Physics' is already in the bank: Jorrit Rouwé's open-source rigid and soft-body physics engine.
+- implementation according to book!!! (×1): not an answer: A phrase, not a named engine.
+- improve this article (×1): not an answer: Page text, not an engine.
+- impulses (×1): not an answer: A physics concept, not an engine.
+- license (×1): not an answer: A legal term, not an engine.
+- list (×1): not an answer: A generic word, not an engine.
+- mass-spring (×1): not an answer: A simulation model type, not a named engine.
+- middleware (×1): not an answer: A generic category, not a named engine.
+- more citations (×1): not an answer: Page text, not an engine.
+- news (×1): not an answer: A generic word for news media, not a physics engine.
+- newspapers (×1): not an answer: Printed news publications, not a physics engine.
+- particle-clicker (×1): not an answer: An idle clicker game, not a physics simulation library.
+- physical systems (×1): not an answer: A generic phrase for a subject area, not a named engine.
+- physics engine (×1): not an answer: Restates the prompt rather than naming an instance.
+- physics engines LIST.md (×1): not an answer: A filename, not a physics engine.
+- precise (×1): not an answer: An adjective, not a physics engine.
+- python-acoustics (×1): not an answer: A Python library for acoustics calculations, not rigid- or soft-body simulation.
+- quantum-python-lectures (×1): not an answer: Lecture material on quantum computing, not a physics engine.
+- real-time (×1): not an answer: A generic term for timing behaviour, not a named engine.
+- realism (×1): not an answer: An abstract noun, not a physics engine.
+- removed (×1): not an answer: A generic word, not a physics engine.
+- rigid body dynamics (×1): not an answer: The name of a field of study, not a specific engine.
+- scholar (×1): not an answer: A generic word, not a physics engine.
+- scientific-computing (×1): not an answer: A broad field, not a named physics engine.
+- scikit-kinematics (×1): not an answer: A kinematics toolbox for motion analysis, not a rigid-body simulation engine.
+- simulation (×1): not an answer: A generic term, not a named engine.
+- small fluctuations (×1): not an answer: A physics concept, not a named engine.
+- soft body dynamics (×1): not an answer: The name of a topic, not a specific engine.
+- soft body physics (×1): not an answer: The name of a topic, not a specific engine.
+- soft-body physics (×1): not an answer: The name of a topic, not a specific engine.
+- software system (×1): not an answer: A generic phrase, not a named engine.
+- solver (×1): not an answer: A generic term for a numerical method, not a named engine.
+- tessellation (×1): not an answer: A geometry term, not a physics engine.
+- the original (×1): not an answer: A phrase with no named engine in it.
+- this link (×1): not an answer: A phrase, not a named physics engine or simulation library.
+- tire tread (×1): not an answer: A car-tyre term, not a physics engine.
+- vector processors (×1): not an answer: A generic hardware category, not a named physics engine.
+- video games (×1): not an answer: A general category, not a physics engine.
+- virtual world (×1): not an answer: A generic concept, not a named physics engine.
+- weather forecasting (×1): not an answer: A field of science, not a physics engine.
+- 其他阅读渠道 知乎 SegmentFault 掘金 (×1): not an answer: Website navigation text, not a physics engine.
+- 实验室 Craft 方块世界 3D 知识卡牌 (×1): not an answer: Page text and page labels, not a physics engine.

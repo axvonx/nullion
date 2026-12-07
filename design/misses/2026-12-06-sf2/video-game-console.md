@@ -1,0 +1,2157 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## video-game-console · Name a video game console
+- 106C Colour Video Sport · ×1
+- 12B 615-22 · ×1
+- 32X · ×1
+- 3D Gamate · ×1
+- 3D capable · ×1
+- 3D glasses · ×1
+- 3D spatial audio · ×1
+- 3DS 2DS · ×1
+- 3G · ×1
+- 406-6 Color TV Sports Video Game · ×1
+- 41N · ×1
+- 4A Video Game · ×1
+- 4A-8 · ×1
+- 4K · ×1
+- 4K resolution · ×1
+- 4K resolutions · ×1
+- 4X · ×1
+- 6IN · ×1
+- 7771-G · ×1
+- 7771-P · ×1
+- 7N TV game · ×1
+- 8K resolution · ×1
+- AAA · ×1
+- AC adapter · ×1
+- AC power · ×1
+- AI · ×1
+- AI boom · ×1
+- AMD · ×1
+- AMD Ryzen · ×1
+- APF · ×1
+- APF Electronics · ×1
+- APF TV Fun series · ×1
+- APF-M1000 · ×1
+- APUs · ×1
+- ASUS · ×1
+- AY-3-8500 · ×1
+- Ability to hook up to PC monitor or television. [ 88 ] · ×1
+- Acetronic · ×1
+- Action · ×1
+- Action Platformer · ×1
+- Action Soulslike · ×1
+- Activision · ×1
+- Adaptations · ×1
+- Adman Sportsvision TV Game Model 1000 · ×1
+- Adman TVG-2600 MK II · ×1
+- Advance · ×1
+- Advance SP · ×1
+- Advanced Pico Beena · ×1
+- Advanced topics · ×1
+- Adventure · ×1
+- Adventure Vision · ×1
+- Advergame · ×1
+- Adversary 370 · ×1
+- Africa · ×1
+- Ags TVG 101-4 · ×1
+- Air conditioner · ×1
+- Alan Miller · ×1
+- Alcatel · ×1
+- Algemene Bank Nederland · ×1
+- All Star · ×1
+- All-in-one · ×1
+- All-in-one Panel · ×1
+- AllGame · ×1
+- AllOrgan 3000 · ×1
+- Allan Alcorn · ×1
+- Allorgan 5000 · ×1
+- Amazon Fire TV · ×1
+- Amazon Luna · ×1
+- Americas · ×1
+- Amstrad GX4000 · ×1
+- Analogue · ×1
+- Analogue Pocket · ×1
+- Analogue electronics · ×1
+- Anbernic · ×1
+- Android · ×1
+- Android -based [ 72 ] · ×1
+- Angry Birds · ×1
+- Apollo 2001 Color Home Video Game · ×1
+- Apollo 2004 Color Home Video Game · ×1
+- App Store · ×1
+- Apple TV · ×1
+- Appliances · ×1
+- Applications · ×1
+- Arcade · ×1
+- Arcade Golden age · ×1
+- Arcade cabinet · ×1
+- Arcade games · ×1
+- Arcade games highest-grossing · ×1
+- Arcade video game · ×1
+- Arcade video games · ×1
+- Arcadia · ×1
+- Archived · ×1
+- Arena · ×1
+- Argentina · ×1
+- Art · ×1
+- Artillery · ×1
+- Artist · ×1
+- Asaflex 6 · ×1
+- Asia · ×1
+- Asteroids · ×1
+- Asus · ×1
+- Asus ROG Ally · ×1
+- At least 71 games are known to have been released. [ 21 ] · ×1
+- Atari · ×1
+- Atari Flashback series · ×1
+- Atari Inc · ×1
+- Atari Jaguar CD · ×1
+- Atari video game burial · ×1
+- Atomtronics · ×1
+- Audio · ×1
+- Audio equipment · ×1
+- Audio game · ×1
+- Audiosonic · ×1
+- Australia · ×1
+- Austria · ×1
+- Auto battler · ×1
+- Automotive electronics · ×1
+- Automático · ×1
+- Avionics · ×1
+- Ayaneo · ×1
+- Ayaneo 2 · ×1
+- BIOS · ×1
+- BN/CL-1010 · ×1
+- BTSTI + Rubin Ts1-205 · ×1
+- BTVG-JM888 · ×1
+- Backward compatibility · ×1
+- Bag-A-Tel Ep-800 · ×1
+- Bandai · ×1
+- Bandai's touchscreen handheld game console · ×1
+- Bang 1000 · ×1
+- Bangladesh · ×1
+- Based on Android operating system. [ 70 ] · ×1
+- Battery life of approximately 60+ hours on 4 AA batteries · ×1
+- Battle Command XK-1010 · ×1
+- Battle royale · ×1
+- Beat 'em up · ×1
+- Beat 'em up Hack and slash · ×1
+- Behavioral effects · ×1
+- Belgium · ×1
+- Bergamo · ×1
+- Best games · ×1
+- Best games Game of the Year · ×1
+- Best-selling games · ×1
+- Best-selling games franchises · ×1
+- Bi.Bip 100 · ×1
+- Bi.Bip 4 · ×1
+- Bi.Bip 6 · ×1
+- Bi.Bip 8 · ×1
+- Bildmeister Turnier FZ 2001 · ×1
+- Binatone · ×1
+- Bioelectronics · ×1
+- Bishōjo · ×1
+- Bit Corporation · ×1
+- Black Point 10 · ×1
+- Black Point FS 1003 · ×1
+- Black Point FS 2000 · ×1
+- Black Point Multicolor FS 1001 · ×1
+- Blade PC · ×1
+- Blade server · ×1
+- Blaupunkt · ×1
+- Block breaker · ×1
+- Blu-Ray · ×1
+- Blu-ray · ×1
+- Bluetooth · ×1
+- Bob Whitehead · ×1
+- Branches · ×1
+- Brazil · ×1
+- Breamcolor · ×1
+- Breamcross · ×1
+- British Hong Kong · ×1
+- Browser · ×1
+- Browser game · ×1
+- Bulgaria · ×1
+- Bullet hell · ×1
+- Business · ×1
+- Business Strategy · ×1
+- By console generation · ×1
+- By decade · ×1
+- By platform · ×1
+- By size · ×1
+- By use · ×1
+- C-2600 Colour · ×1
+- C-4010 · ×1
+- C-4016 · ×1
+- C. Lorenz AG · ×1
+- C4002 · ×1
+- C4003 · ×1
+- CD · ×1
+- CD-ROM · ×1
+- CD-ROM 2 /TurboGrafx-CD · ×1
+- CD-ROMs · ×1
+- CMOS · ×1
+- CMS · ×1
+- CPS Changer · ×1
+- CTX-2000 programmable video computer · ×1
+- CX-303 · ×1
+- CX-336 Game Cassette System · ×1
+- CX.302 · ×1
+- CX.306 Super 10 Color · ×1
+- CX.340 · ×1
+- Cabel · ×1
+- Cablestar · ×1
+- Calculator · ×1
+- Calculator watch · ×1
+- Camera · ×1
+- Can be mounted on a keychain · ×1
+- Can play multiplayer games with a link cable · ×1
+- Canada · ×1
+- Canadian Tire · ×1
+- Cancelled games · ×1
+- Capable of hybrid operation · ×1
+- Capcom Power System Changer · ×1
+- Cartridge based handheld · ×1
+- Casio · ×1
+- Casual · ×1
+- Casual Hypercasual · ×1
+- Category · ×1
+- Cell Broadband Engine · ×1
+- Central heating · ×1
+- Central processing unit · ×1
+- Checking Integrated Circuit · ×1
+- China · ×1
+- Christian · ×1
+- Chronology of video games · ×1
+- City-building · ×1
+- Clamshell design · ×1
+- ClickStart · ×1
+- Climate change · ×1
+- Clone · ×1
+- Clothes dryer · ×1
+- Cloud · ×1
+- Cloud gaming · ×1
+- Cloudbook · ×1
+- Club Exclusiv 2000 · ×1
+- Co-op · ×1
+- Coleco · ×1
+- Coleco Moves Out Of The Cabbage Patch · ×1
+- Coleco Sonic · ×1
+- Coleco Telstar series · ×1
+- Coleco Telstar series Arcade · ×1
+- Colombia · ×1
+- Color · ×1
+- Color C4016 Video Games · ×1
+- Color Game GMC-802 · ×1
+- Color Multi-Spiel 4006 · ×1
+- Color Multi-Spiel 4106 · ×1
+- Color TV Game Block Breaker · ×1
+- Color TV Game C-2500 UHF · ×1
+- Color TV Game C-2600 · ×1
+- Color TV Game CT-7600CG · ×1
+- Color TV Game PP-160 · ×1
+- Color TV Sport 406-6 · ×1
+- Color TV Sports TVG 406 · ×1
+- Color TV Sports TVG-406-6 · ×1
+- Color TV game 4000c · ×1
+- Color TV sports 406 · ×1
+- Color TV sports TVG-406-6 · ×1
+- Color TV-Game 15 · ×1
+- Color TV-Game 6 · ×1
+- Color TV-Game Racing 112 · ×1
+- Color TVG-409 · ×1
+- Color Tank-TV-Spiel · ×1
+- Color Video Attack S-560C · ×1
+- Color Video Game · ×1
+- Color Video Game BM-1000 · ×1
+- Color Video Game TVG-432 · ×1
+- Color-Multi-Spiel 4004 · ×1
+- Color-Multi-Spiel 4010 · ×1
+- Colorgame · ×1
+- Colormate de Luxe · ×1
+- Colorsport VIII · ×1
+- Colour 10 · ×1
+- Colour 10 TV Game · ×1
+- Colour 4 · ×1
+- Colour 6 · ×1
+- Colour 6 TV Game · ×1
+- Colour Cartridge · ×1
+- Colour Cartridge SD050 · ×1
+- Colour Match XK-500C · ×1
+- Colour Pistol TV Game · ×1
+- Colour Programagame · ×1
+- Colour Programmable SD070 · ×1
+- Colour T.V. Games TV 01 · ×1
+- Colour TV Game · ×1
+- Colour TV Game 4 plus 2 · ×1
+- Colour TV Game 8881 · ×1
+- Colour TV Game C-2300 · ×1
+- Colour TV Game H-906 · ×1
+- Colour TV Game MK 10 · ×1
+- Colour TV Game MK 6 · ×1
+- Colour Video Game · ×1
+- Colour Video Game 9012 · ×1
+- Colour Video Sport · ×1
+- Colour Video Sport 106C · ×1
+- Colour Video Sports Centre 4600 · ×1
+- Colour Video Sports Game TV 9006 · ×1
+- Colourscore · ×1
+- Colourscore II · ×1
+- Colourshot · ×1
+- Coloursports · ×1
+- Coloursports Programmable · ×1
+- Colourstars · ×1
+- Colourstars TV game · ×1
+- Combat · ×1
+- Combat Lunaire · ×1
+- Combat! · ×1
+- Combination PDA and handheld game console. [ 29 ] · ×1
+- Combination handheld game console and PDA . [ 1 ] [ 3 ] · ×1
+- Combination handheld game console and phone. [ 3 ] [ 40 ] · ×1
+- Comedy · ×1
+- Commander · ×1
+- Commander Mark III · ×1
+- Commodore · ×1
+- Commodore International · ×1
+- Commodore TV Game 2000K · ×1
+- Commodore TV Game 3000H · ×1
+- Company · ×1
+- Company History · ×1
+- Compu-Vision 440 · ×1
+- Computer · ×1
+- Computer / Notebook · ×1
+- Computer Space · ×1
+- Computer TV-Game · ×1
+- Computer sizes · ×1
+- Computerized Electronic Programmable Video Game 1010 · ×1
+- Computerized Ping Pong kit · ×1
+- Computers · ×1
+- Considered a commercial failure. [ 15 ] [ 3 ] · ×1
+- Considered a commercial failure. [ 18 ] · ×1
+- Considered a commercial failure. [ 18 ] [ 1 ] · ×1
+- Considered a commercial failure. [ 3 ] · ×1
+- Considered a commercial failure. [ 4 ] · ×1
+- Considered a commercial failure. [ 49 ] · ×1
+- Considered a commercial failure. [ 9 ] · ×1
+- Considered a critical and commercial failure. [ 3 ] [ 1 ] · ×1
+- Console · ×1
+- Console Crash of 1983 · ×1
+- Console [ note 1 ] · ×1
+- Console hardware · ×1
+- Console hardware by region · ×1
+- Console war · ×1
+- Consoles · ×1
+- Consumer electronics · ×1
+- Contains joystick and touchscreen [ 72 ] · ×1
+- Continental Edison · ×1
+- Control system · ×1
+- Convoy 7600 · ×1
+- Convoy 7706 · ×1
+- Cooker · ×1
+- Coprocessors · ×1
+- Could link to a television via a link cable. [ 22 ] · ×1
+- Cozy · ×1
+- Crash of 1983 · ×1
+- CreatiVision · ×1
+- Current · ×1
+- Cybiko Xtreme · ×1
+- Czech Republic · ×1
+- D-5614 · ×1
+- D-5996 Programmable TV Game Console · ×1
+- D-pads · ×1
+- DC power · ×1
+- DISCover · ×1
+- DS Lite · ×1
+- DS-2 · ×1
+- DVD · ×1
+- DX-503 · ×1
+- Daewoo · ×1
+- Data acquisition · ×1
+- Dating · ×1
+- Daughterboard · ×1
+- David Crane · ×1
+- Decca · ×1
+- Deck-building · ×1
+- Deck-building Roguelike deck-building · ×1
+- Dedicated · ×1
+- Dedicated console · ×1
+- Dedicated video game consoles · ×1
+- Delta III Videogame · ×1
+- Dendy · ×1
+- Denmark · ×1
+- Deportel · ×1
+- Design · ×1
+- Design Level design · ×1
+- Design Master Senshi · ×1
+- Design Master Senshi Mangajukuu · ×1
+- Designer · ×1
+- Deskside · ×1
+- Desktop · ×1
+- Desktop Deskside · ×1
+- Developer · ×1
+- Developer Designer · ×1
+- Development · ×1
+- Dick Smith · ×1
+- Digital Millennium Copyright Act · ×1
+- Digital collectible card · ×1
+- Digital distribution · ×1
+- Digital electronics · ×1
+- Digital tabletop · ×1
+- Digital wristwatch · ×1
+- Digital wristwatch Calculator watch · ×1
+- Dingoo A320 · ×1
+- DirectX · ×1
+- Discrete · ×1
+- Dishwasher · ×1
+- Disk System · ×1
+- Diskless node · ×1
+- Docking station · ×1
+- Donkey Kong · ×1
+- Doujin soft · ×1
+- Dungeon crawl · ×1
+- E-kara · ×1
+- E-reader · ×1
+- E.T. the Extra-Terrestrial · ×1
+- EACA · ×1
+- EP-460 · ×1
+- EP-500 · ×1
+- Early history · ×1
+- Early history of video games · ×1
+- Early mainframe games · ×1
+- Early units · ×1
+- Early units List · ×1
+- Educational · ×1
+- Eighth · ×1
+- Eighth generation · ×1
+- Eighth generation of video game consoles · ×1
+- Eksi-Video 01 · ×1
+- Eksi-Video 02 · ×1
+- El-tvg-01 · ×1
+- El-tvg-02c · ×1
+- Electrolux Italy · ×1
+- Electromagnetic warfare · ×1
+- Electronic Action TV Game Model 200 · ×1
+- Electronic Color TV Game Center · ×1
+- Electronic Color TV Game Q-376 · ×1
+- Electronic Color TV Game Q-476 · ×1
+- Electronic TV Game 777 · ×1
+- Electronic TV Game Centre Model 15 · ×1
+- Electronic TV Game Centre model 15 · ×1
+- Electronic TV Game Tele-sport 10 · ×1
+- Electronic engineering · ×1
+- Electronic equipment · ×1
+- Electronic game · ×1
+- Electronic game Audio game · ×1
+- Electronic handheld · ×1
+- Electronic organizer · ×1
+- Electronics · ×1
+- Electronics industry · ×1
+- Electronika · ×1
+- Electrosport Colour · ×1
+- Elektronikus TV játék · ×1
+- Elwro · ×1
+- Embedded system · ×1
+- Emergent · ×1
+- Emotion Engine · ×1
+- Emulator · ×1
+- Emulator Game Services History List Manufacturer · ×1
+- Endless runner · ×1
+- Engine · ×1
+- Entex · ×1
+- Entex Industries · ×1
+- Epic Games Store · ×1
+- Epoch · ×1
+- Epoch Co · ×1
+- Eroge · ×1
+- Escape room · ×1
+- Etch A Sketch Animator 2000 · ×1
+- Eureka · ×1
+- Europe · ×1
+- European Union · ×1
+- Extraction · ×1
+- EyeToy · ×1
+- F-8 · ×1
+- FMV · ×1
+- FPS · ×1
+- FS-204 Fernsehspiel · ×1
+- FS-404 · ×1
+- FS-Spiel TVG-204 · ×1
+- FS4 Fernsehspiel · ×1
+- Face Off · ×1
+- Failure of electronic components · ×1
+- Fairchild Video Entertainment System · ×1
+- Falling-sand · ×1
+- Famicom Disk System · ×1
+- Famicom Titler · ×1
+- Famicom/NES · ×1
+- Family Computer/Nintendo Entertainment System · ×1
+- Famitsu · ×1
+- Fan game · ×1
+- Farm life · ×1
+- Feature · ×1
+- Features Save States with original game cartridges · ×1
+- Federal 7620 · ×1
+- Fernseh Spiel TVG 2006 · ×1
+- Fifth · ×1
+- Fifth generation · ×1
+- Fifth generation of video game consoles · ×1
+- Fighting · ×1
+- Fighting Platform fighter · ×1
+- Final Fantasy VII · ×1
+- Finland · ×1
+- Finnish Museum of Games · ×1
+- First · ×1
+- First generation · ×1
+- First generation of video game consoles · ×1
+- First of the Game Boy line of handhelds. [ 1 ] · ×1
+- Fishing · ×1
+- Fitness · ×1
+- Fitness tracker · ×1
+- Fitness tracker Smart band · ×1
+- Flashback · ×1
+- Flexible electronics · ×1
+- Flextronics · ×1
+- Flight · ×1
+- Flight Combat · ×1
+- Focus on homebrew and emulation . [ 68 ] · ×1
+- Foldable · ×1
+- Form factor · ×1
+- Formula 500 · ×1
+- Forster 2011 · ×1
+- Fortnite · ×1
+- Fourth · ×1
+- Fourth generation · ×1
+- Fourth generation of video game consoles · ×1
+- Foxconn · ×1
+- France · ×1
+- Franchises · ×1
+- Freezer · ×1
+- Friendslop · ×1
+- Friwo Gerätebau GmbH · ×1
+- Fuji Electric · ×1
+- Functionality · ×1
+- Furtec 4 · ×1
+- Furtec 5 · ×1
+- Furtec 6 · ×1
+- GBA SP · ×1
+- GBA competitor · ×1
+- GD-1380 · ×1
+- GD-1999 · ×1
+- GM-402 · ×1
+- GND · ×1
+- GPD · ×1
+- GPD Win · ×1
+- GPD Win 2 · ×1
+- GPD Win 3 · ×1
+- GPD Win Max · ×1
+- GPH · ×1
+- GPS · ×1
+- GT-10C · ×1
+- GT-16C · ×1
+- GT-20C · ×1
+- GT-4N · ×1
+- GT-66C · ×1
+- GT-6N · ×1
+- GTA clone · ×1
+- Gacha · ×1
+- Gamasutra · ×1
+- Gamatic 7600 · ×1
+- Gamatic 7704 · ×1
+- Gamatic 7706 · ×1
+- Gamatic 8600 Programmable Video Game · ×1
+- Game · ×1
+- Game & Watch color screen · ×1
+- Game Boy & Game Boy Color · ×1
+- Game Boy Advance Advance SP · ×1
+- Game Boy Player · ×1
+- Game Boy Pocket · ×1
+- Game Boy line · ×1
+- Game Brain · ×1
+- Game Over · ×1
+- Game Park · ×1
+- Game Pocket Computer · ×1
+- Game cartridges contained an LCD · ×1
+- Game console · ×1
+- Game console Home console · ×1
+- Game consoles sales · ×1
+- Game controller · ×1
+- Game development kit · ×1
+- Game of the Year · ×1
+- GameKing consoles · ×1
+- GamePark Holdings · ×1
+- GamePop · ×1
+- GameSpy · ×1
+- Gamepad · ×1
+- Gaming · ×1
+- Gaming-History ID · ×1
+- General · ×1
+- General Instruments · ×1
+- Generation · ×1
+- Generations · ×1
+- Genres · ×1
+- German Democratic Republic · ×1
+- Germany · ×1
+- Geti-3220 · ×1
+- Ghana · ×1
+- Giant Bomb Wiki ID · ×1
+- Giocattolo TV Colour Game T-106C · ×1
+- Giochi TV 402 · ×1
+- Giochi TV ART.0400/0412 · ×1
+- Giochi TV4 401 · ×1
+- Giochi TV6 403 · ×1
+- Giochi Televisivi · ×1
+- Girls · ×1
+- Gizmondo 2 · ×1
+- God · ×1
+- Golden age · ×1
+- Golden age of arcade video games · ×1
+- Goldstar · ×1
+- Google Play · ×1
+- Gorenje · ×1
+- Government · ×1
+- Grand Prix · ×1
+- Grand strategy · ×1
+- Grandprix · ×1
+- Grandstand · ×1
+- Graphic adventure · ×1
+- Graphical processing unit · ×1
+- Graphics · ×1
+- Graphing · ×1
+- Greece · ×1
+- Grid · ×1
+- Groupe SEB · ×1
+- Grundig · ×1
+- Gunpei Yokoi · ×1
+- H-1 · ×1
+- H-5 Mini Color TV Game · ×1
+- HD era · ×1
+- HD resolutions · ×1
+- HD-DVD · ×1
+- HDMI · ×1
+- HIT-10 · ×1
+- HTC Vive · ×1
+- Hack and slash · ×1
+- Halbleiterwerk Frankfurt · ×1
+- Hammerstein TV Games · ×1
+- Handheld · ×1
+- Handheld Windows gaming PC using AMD Ryzen 7 processor · ×1
+- Handheld Windows gaming PC using AMD Ryzen processors · ×1
+- Handheld computer · ×1
+- Handheld computer Palmtop PC · ×1
+- Handheld console · ×1
+- Handheld electronic game · ×1
+- Handheld electronic games · ×1
+- Handheld game console · ×1
+- Handheld game consoles · ×1
+- Hanimex · ×1
+- Hanimex 666 · ×1
+- Hardware platforms · ×1
+- Hardware revision N-Gage QD released in 2004. [ 1 ] · ×1
+- Has 7 inch · ×1
+- Has 7-inch IPS · ×1
+- Has Radeon 680M integrated iGPU [ 97 ] · ×1
+- Has a 2.7-inch black and white display. [ 95 ] · ×1
+- Has a 3.5" 1600x1440 · ×1
+- Has a similar physical appearance to a Game Gear . [ 18 ] · ×1
+- Hasbro · ×1
+- Headsets · ×1
+- Hero · ×1
+- Heroic Tank · ×1
+- Hertz · ×1
+- Hidden object · ×1
+- Hide Away Colour TV game · ×1
+- Hide-Away TV Game · ×1
+- Hide-away TV Game · ×1
+- High-definition optical disc format war · ×1
+- History of Eastern role-playing video games · ×1
+- History of Sony Computer Entertainment · ×1
+- History of Western role-playing video games · ×1
+- History of arcade video games · ×1
+- History of browser games · ×1
+- History of cloud gaming · ×1
+- History of emulation · ×1
+- History of massively multiplayer online games · ×1
+- History of mobile games · ×1
+- History of multiplayer video games · ×1
+- History of online games · ×1
+- History of personal computer games · ×1
+- History of real-time strategy games · ×1
+- History of single-player video games · ×1
+- History of tactical role-playing games · ×1
+- History of video game consoles · ×1
+- History of video games · ×1
+- History of virtual reality games · ×1
+- Hitachi · ×1
+- Hobby Kit Video-Sport Super Master · ×1
+- Hobby-Kit Video-Sport · ×1
+- Hockey Pong · ×1
+- Home · ×1
+- Home Pong · ×1
+- Home T.V. Video Game TG-101 · ×1
+- Home TV Game · ×1
+- Home TV Game MK2 · ×1
+- Home TV Game MK3 · ×1
+- Home Video Game · ×1
+- Home appliance · ×1
+- Home appliance Consumer electronics · ×1
+- Home automation · ×1
+- Home cinema · ×1
+- Home console · ×1
+- Home robot · ×1
+- Home server · ×1
+- Home theater PC · ×1
+- Home video game console · ×1
+- Home video game console Microconsole · ×1
+- Home video game console generations · ×1
+- Home video game consoles · ×1
+- Home video game consoles Microconsoles · ×1
+- Home's TV Set PP-600 · ×1
+- Hong Kong · ×1
+- Horror · ×1
+- Horror Survival · ×1
+- Hudson Soft · ×1
+- Hungary · ×1
+- Hybrid · ×1
+- Hybrid video game console · ×1
+- Hypercasual · ×1
+- IC VG-8-C · ×1
+- ID@Xbox · ×1
+- IEEE · ×1
+- IGN · ×1
+- IPS · ×1
+- ISBN · ×1
+- Immersive sim · ×1
+- Impact of COVID-19 · ×1
+- Important Dates · ×1
+- In development · ×1
+- Incremental · ×1
+- India · ×1
+- Indie · ×1
+- Indie Doujin soft · ×1
+- Indonesia · ×1
+- Industrial · ×1
+- Information appliance · ×1
+- Information technology · ×1
+- Inno Hit · ×1
+- Integrated circuit · ×1
+- Intelligent terminal · ×1
+- Intellivision Sprint · ×1
+- Inter Electrónica · ×1
+- Interactive fiction · ×1
+- Interactive film · ×1
+- Interactive kiosk · ×1
+- International · ×1
+- Internet · ×1
+- Internet appliance · ×1
+- Interplay · ×1
+- Interton · ×1
+- Interton VC 4000 · ×1
+- Interton VC 4000 / 1292 Advanced Programmable Video System · ×1
+- Iran · ×1
+- Ireland · ×1
+- Israel · ×1
+- Italy · ×1
+- J. C. Penney · ×1
+- JSTOR · ×1
+- Jack Tramiel · ×1
+- Jaguar · ×1
+- Japan · ×1
+- Jeu TV · ×1
+- Jeu Video · ×1
+- Jeu Video Cassette Interchangeables Tele-sports III · ×1
+- Jeu Video JT 321 · ×1
+- Jeu Video JV 1T · ×1
+- Jeu Video JV 2T · ×1
+- Jeu Video JV1V · ×1
+- Jeu Video JV2V · ×1
+- Jeu Video JV402V · ×1
+- Jeu Video JV602V · ×1
+- Jeu Video SD-050S · ×1
+- Jeu electronic televise TO 2 · ×1
+- Jeu electronic televise TO 3 · ×1
+- Jeu-Tele Electronique Modèle 7771 · ×1
+- Jeux TV · ×1
+- Jeux Video JV-2701 · ×1
+- Jeux Video JV-2703 · ×1
+- Jeux Video JV-2705 · ×1
+- Jeux Video JV-2707 · ×1
+- Jeux video 3011 · ×1
+- Job · ×1
+- Joy-Con · ×1
+- Joystick · ×1
+- Juegos TV color · ×1
+- K-Mart SC Eight Thousand · ×1
+- K-Mart TV Electronic S Four Thousand S4000 · ×1
+- Kaizo · ×1
+- Kanal 34 · ×1
+- Kart racing · ×1
+- Kenya · ×1
+- Kickstarter · ×1
+- Kinect · ×1
+- Kodak Color Film · ×1
+- Koninklijke Philips NV · ×1
+- Korea · ×1
+- LCD · ×1
+- LCDs · ×1
+- LED · ×1
+- LED lights · ×1
+- Laptop · ×1
+- Large · ×1
+- Larry Kaplan · ×1
+- Latency · ×1
+- Latin America · ×1
+- Latin America Brazil · ×1
+- Leader · ×1
+- LeapFrog · ×1
+- Leapfrog · ×1
+- Leapster TV · ×1
+- Learn how and when to remove this message · ×1
+- Lem 2000 · ×1
+- Lenovo Legion Go · ×1
+- Less than 100 games released. [ 14 ] · ×1
+- Level design · ×1
+- Licensed · ×1
+- Life · ×1
+- Light Games · ×1
+- Light gun · ×1
+- Limited retail software. [ 53 ] · ×1
+- Linux · ×1
+- Linux -based on open source hardware . [ 67 ] · ×1
+- Linux based handheld · ×1
+- List · ×1
+- List of best-selling game consoles · ×1
+- List of best-selling game consoles by region · ×1
+- List of best-selling video games · ×1
+- List of commercial failures in video game consoles · ×1
+- List of dedicated consoles · ×1
+- List of emerging electronics · ×1
+- List of first generation home video game consoles · ×1
+- List of handheld game consoles · ×1
+- List of home video game consoles · ×1
+- List of microconsoles · ×1
+- List of retro style video game consoles · ×1
+- List of video game console emulators · ×1
+- List of video game consoles · ×1
+- List of video game consoles List of home video game consoles · ×1
+- List of video game genres · ×1
+- List of video games in development · ×1
+- Lists · ×1
+- Lists List of video games in development · ×1
+- Lite · ×1
+- Lithuania · ×1
+- Looter · ×1
+- Low-power electronics · ×1
+- Lunar Lander · ×1
+- MMO oriented handheld · ×1
+- MMORPG · ×1
+- MOBA · ×1
+- MP3 · ×1
+- MUD · ×1
+- Mac · ×1
+- Magnavox · ×1
+- Magnavox / Philips · ×1
+- Mainframe · ×1
+- Major appliance · ×1
+- Malaysia · ×1
+- Manufacturer · ×1
+- Marine electronics · ×1
+- Mario · ×1
+- Mark III/Master System · ×1
+- Mark IV · ×1
+- Mark V · ×1
+- Mark VI · ×1
+- Mark VII · ×1
+- Mark VIII · ×1
+- Marksman · ×1
+- Marumé 2000 · ×1
+- Masocore · ×1
+- Masocore Kaizo · ×1
+- Match Color · ×1
+- Match I · ×1
+- Match Junior/Robot · ×1
+- Match of the Day 2000 · ×1
+- Match-three · ×1
+- Mattel · ×1
+- Mattel Auto Race · ×1
+- Mattel Children's Discovery System · ×1
+- Mattel Electronics · ×1
+- Max · ×1
+- Maze · ×1
+- Mec TV Games TVG 1000 · ×1
+- Mega Drive/Genesis · ×1
+- Mega Drive/Genesis Mini · ×1
+- Mega Drive/Genesis Sega CD · ×1
+- Mega Duck/Cougar Boy · ×1
+- Mentor Colour TV Game · ×1
+- Mera-Elzab · ×1
+- Meta Quest 3 · ×1
+- Meta Quest 3 # · ×1
+- Metroidvania · ×1
+- Mexico · ×1
+- Micro · ×1
+- Micro 10 · ×1
+- Micro 14 14NT320 · ×1
+- Micro 5500 · ×1
+- Micro Genius · ×1
+- Microconsole · ×1
+- Microconsoles · ×1
+- Microcontroller · ×1
+- Microserver · ×1
+- Microsoft · ×1
+- Microsoft Windows · ×1
+- Microsoft Windows -based handheld and PC hybrid. [ 74 ] · ×1
+- Microwave oven · ×1
+- Microwave technology · ×1
+- Midrange · ×1
+- Military electronics · ×1
+- Milton Bradley · ×1
+- Milton Bradley Company · ×1
+- Milton Bradley Microvision · ×1
+- Milton-Bradley · ×1
+- Mini · ×1
+- Mini 300 · ×1
+- Mini PC · ×1
+- Mini TV Game · ×1
+- Minigame · ×1
+- Minisuper · ×1
+- Minor hardware revisions model "PCH-2000" released in 2013 · ×1
+- Mitsubishi · ×1
+- MoMA Eve · ×1
+- Mobile · ×1
+- Mobile data terminal · ×1
+- Mobile game · ×1
+- Mobile games · ×1
+- Mobile phone · ×1
+- Mobile phone Camera · ×1
+- Mobile workstation · ×1
+- MobyGames game ID · ×1
+- Mod · ×1
+- Mod.2 · ×1
+- Modell 64562 · ×1
+- Molecular electronics · ×1
+- Monochrome display · ×1
+- Monster-taming · ×1
+- Montgomery Ward · ×1
+- Monza · ×1
+- Moore's law · ×1
+- Most Exciting Home Video Game · ×1
+- Most Exciting Home Video Game D-5614 · ×1
+- Most Exciting Home Video Game PP-420 · ×1
+- Most Exciting Home Video Game TVG-201 · ×1
+- Most-played mobile games · ×1
+- Motherboard · ×1
+- Multi Color 777 · ×1
+- Multi-Play 3300 · ×1
+- Multi-Spiel Color · ×1
+- Multi-TV-Game HF344 · ×1
+- MultiMediaCards · ×1
+- Multimedia · ×1
+- Multiplayer · ×1
+- Multiplayer Co-op · ×1
+- Multisport TV Game · ×1
+- Music · ×1
+- Music Rhythm · ×1
+- MusicBrainz instrument · ×1
+- N-Gage QD · ×1
+- N-Gage service · ×1
+- N/a Custom printed circuit boards Second 1976–1992 Channel F · ×1
+- NEC · ×1
+- NEC PC Engine LT · ×1
+- NES-101 · ×1
+- NTL-600 Video T.V. Game · ×1
+- NTSC · ×1
+- NV1001 · ×1
+- NV404 video game · ×1
+- NVidia · ×1
+- Namco · ×1
+- Name · ×1
+- Name Of The Game · ×1
+- Name of the Game II · ×1
+- Nano · ×1
+- Nanoelectronics · ×1
+- National · ×1
+- National Semiconductor · ×1
+- Negative reception · ×1
+- Neo Geo MVS · ×1
+- Neo Geo Pocket & Neo Geo Pocket Color · ×1
+- Neo Geo Pocket Color · ×1
+- Neo Geo line · ×1
+- Nesa Pong · ×1
+- Netbook · ×1
+- Netherlands · ×1
+- Networking hardware · ×1
+- New 3DS · ×1
+- New Zealand · ×1
+- New games released once per week. [ 96 ] · ×1
+- New-Style NES · ×1
+- News · ×1
+- Nex Playground # · ×1
+- Nexus Player · ×1
+- Nicole 4A8 · ×1
+- Nigeria · ×1
+- Nim · ×1
+- Nintendo · ×1
+- Nintendo 3DS 2DS · ×1
+- Nintendo 3DS XL · ×1
+- Nintendo 3DS line · ×1
+- Nintendo 64DD · ×1
+- Nintendo Computer Mah-jong Yakuman · ×1
+- Nintendo DS DS Lite · ×1
+- Nintendo DSi XL · ×1
+- Nintendo Entertainment System NES-101 · ×1
+- Nintendo Game & Watch · ×1
+- Nintendo Network · ×1
+- Nintendo Switch # · ×1
+- Nintendo Switch 2 # · ×1
+- Nintendo Switch Lite · ×1
+- Nintendo Switch Online · ×1
+- Nintendo Television · ×1
+- Nintendo optical disc · ×1
+- Ninth · ×1
+- Ninth generation · ×1
+- Ninth generation of video game consoles · ×1
+- Nokia · ×1
+- Nolan Bushnell · ×1
+- Non-game · ×1
+- Nonlinear · ×1
+- Nonlinear Open world · ×1
+- Nonviolent · ×1
+- North Korea · ×1
+- Northbridge · ×1
+- Norway · ×1
+- Nose T' Nose · ×1
+- Notebook · ×1
+- NovoKit 2015 · ×1
+- Nuclear electronics · ×1
+- Nuon · ×1
+- Nvidia Shield · ×1
+- Nvidia Shield TV · ×1
+- OC 7000 Bataille de Tanks · ×1
+- OC4 · ×1
+- OLED · ×1
+- Occitel · ×1
+- Occitel 003 Jeu Video Modulaire · ×1
+- Oceania · ×1
+- Oculus · ×1
+- Oculus Go · ×1
+- Oculus Rift · ×1
+- Odyssee · ×1
+- Odyssey 100 · ×1
+- Odyssey 2 · ×1
+- Odyssey 200 · ×1
+- Odyssey 2000 · ×1
+- Odyssey 2001 · ×1
+- Odyssey 2100 · ×1
+- Odyssey 300 · ×1
+- Odyssey 3000 · ×1
+- Odyssey 400 · ×1
+- Odyssey 4000 · ×1
+- Odyssey 4305 · ×1
+- Odyssey 500 · ×1
+- Odyssey 5000 · ×1
+- Odyssey series · ×1
+- Olympian 2600 · ×1
+- Olympic Home T.V. Game · ×1
+- Olympic Home TV Game · ×1
+- OnLive · ×1
+- OnLive Game System · ×1
+- One · ×1
+- Online console gaming · ×1
+- Online game · ×1
+- Online game Browser game · ×1
+- Only 3 games released. [ 6 ] · ×1
+- Only 3 games released. [ 9 ] · ×1
+- Only 4 games released. [ 4 ] · ×1
+- Only 6 games released. [ 3 ] · ×1
+- Open source hardware · ×1
+- Open source hardware based on the Arduino hardware platform · ×1
+- Open source hardware handheld game console. [ 49 ] · ×1
+- Open source hardware handheld game console. [ 54 ] · ×1
+- Open source hardware handheld game console. [ 55 ] · ×1
+- Open world · ×1
+- Open-source hardware · ×1
+- Optical media · ×1
+- Optim 600 colour · ×1
+- Optim Sport · ×1
+- Optim Sport "T" TV Sport · ×1
+- Optim Sport T-338 · ×1
+- Optim TV Sport TVG-203 · ×1
+- Optim TV4+ Four-Way Video Game · ×1
+- Optoelectronics · ×1
+- Organic electronics · ×1
+- Originally [ note 1 ] · ×1
+- Other · ×1
+- Other generation · ×1
+- Other genres · ×1
+- Others · ×1
+- Otome · ×1
+- Overkal · ×1
+- Overview · ×1
+- Ośrodek Elektronizacji Gospodarki Narodowej · ×1
+- P/ECE · ×1
+- PAL · ×1
+- PC · ×1
+- PC Engine LT · ×1
+- PC Engine/TurboGrafx-16 · ×1
+- PC game · ×1
+- PC game Linux · ×1
+- PC-50x · ×1
+- PDA · ×1
+- PDAs · ×1
+- PG-7 Programmable TV Games · ×1
+- POC-POC 2007 · ×1
+- PP-150 · ×1
+- PP-2000 · ×1
+- PP-790 · ×1
+- PP-795 · ×1
+- PP-800 · ×1
+- PP-820 · ×1
+- PP-900 · ×1
+- PP-920 · ×1
+- PP-920C · ×1
+- PP-920D · ×1
+- PP-930 · ×1
+- PP-940 · ×1
+- PSP Go · ×1
+- PVP · ×1
+- Pac-Man · ×1
+- Paddle · ×1
+- Paddle IV · ×1
+- Paddle VI · ×1
+- Pakistan · ×1
+- Palestra 02 · ×1
+- Palmtex Portable Videogame System / Super Micro · ×1
+- Palmtop PC · ×1
+- Panasonic · ×1
+- Panasonic Q · ×1
+- Pandora · ×1
+- Panel · ×1
+- Panic · ×1
+- Parat TV Sport · ×1
+- Parat XY-4 · ×1
+- Paris Video Couleur CB-812 · ×1
+- Paris Video Sport FY 707 · ×1
+- Parker Brothers · ×1
+- Part of a series on the · ×1
+- Part of the Game Boy line of handheld consoles. [ 1 ] · ×1
+- Part of the Neo Geo family of consoles. [ 24 ] · ×1
+- Party · ×1
+- Pegasus · ×1
+- People's Republic of China · ×1
+- Personal · ×1
+- Personal Personal super · ×1
+- Personal computer · ×1
+- Personal digital assistant · ×1
+- Personal super · ×1
+- Personalized · ×1
+- Persuasive · ×1
+- Phablet · ×1
+- Philco · ×1
+- Philippines · ×1
+- Philips · ×1
+- Philips Tele-Game ES 2201 · ×1
+- Photography · ×1
+- Photonics · ×1
+- Picture Processing Unit · ×1
+- Piezotronics · ×1
+- Pinball · ×1
+- Pippin · ×1
+- Pistol TV Game-1160 · ×1
+- Pizza box · ×1
+- Planned obsolescence · ×1
+- Platform · ×1
+- Platform fighter · ×1
+- Platformer · ×1
+- Platformer Endless runner · ×1
+- Platforms · ×1
+- Play-O-Tronic · ×1
+- PlayStation 2 PSX · ×1
+- PlayStation 4 # · ×1
+- PlayStation 4 Pro · ×1
+- PlayStation 5 # · ×1
+- PlayStation 5 Digital Edition · ×1
+- PlayStation 5 Pro · ×1
+- PlayStation Move · ×1
+- PlayStation Network · ×1
+- PlayStation Now · ×1
+- PlayStation VR · ×1
+- Player modes · ×1
+- Playmaster · ×1
+- Plays · ×1
+- Plays MultiMediaCards · ×1
+- Plays ROM cartridges [ 1 ] · ×1
+- Plays ROM cartridges [ 14 ] · ×1
+- Plays ROM cartridges [ 17 ] · ×1
+- Plays SD cards . [ 48 ] · ×1
+- Plays a number of licensed Sega games · ×1
+- Plays digital games via internal memory or SD cards . [ 3 ] · ×1
+- Plays digital games via internet download from PC . [ 29 ] · ×1
+- Plays digital games via internet download. [ 56 ] · ×1
+- Plays digital games via internet download. [ 57 ] · ×1
+- Plays game downloaded through the Google Play store [ 72 ] · ×1
+- Plays games from ROM cartridges . [ 33 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 1 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 18 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 22 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 24 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 3 ] · ×1
+- Plays monochrome games from ROM cartridges [ 18 ] · ×1
+- Plays monochrome games from ROM cartridges [ 3 ] · ×1
+- Plovdiv · ×1
+- Plug · ×1
+- Plug It in & Play TV Games · ×1
+- Pocket · ×1
+- PocketStation · ×1
+- Poland · ×1
+- Polish People's Republic · ×1
+- Polistil · ×1
+- Polygame Tele-Match · ×1
+- Pong · ×1
+- Pong & Tank · ×1
+- Pong Doubles · ×1
+- Poppy 9015 · ×1
+- Portable · ×1
+- Portable data terminal · ×1
+- Portable media player · ×1
+- Portals · ×1
+- Power electronics · ×1
+- Power supply · ×1
+- PowerPC · ×1
+- Printed electronics · ×1
+- Pro-Sports TVG-1001 · ×1
+- Producer · ×1
+- Production · ×1
+- Professional eletronics · ×1
+- Program 2000 SD-05 · ×1
+- Programaster · ×1
+- Programaster 1125 · ×1
+- Programmable · ×1
+- Programmable 2003 · ×1
+- Programmable TV Game · ×1
+- Programmable TV Game 501 · ×1
+- Programmable TV Game Console Y-1160 · ×1
+- Programmable TV-Game Console SD-050 / SD-05 / SD-050S · ×1
+- Programmable TV-Game Console SD-090 · ×1
+- Programmable TV-game TVG-050C · ×1
+- Programmable TVGame SD-050C · ×1
+- Programmable Video Console XK-4000 · ×1
+- Programmable Video Game System · ×1
+- Programmable tele-sports III · ×1
+- Programmer · ×1
+- Programming · ×1
+- Programming Engine · ×1
+- Public · ×1
+- Puzzle · ×1
+- QD · ×1
+- QWERTY · ×1
+- Quantum electronics · ×1
+- Quest 2 · ×1
+- R-1800 · ×1
+- R-250 Color TV game · ×1
+- RCA · ×1
+- RCA Nuon · ×1
+- RDI Halcyon · ×1
+- RG351 · ×1
+- RG552 · ×1
+- ROG Ally · ×1
+- ROG Xbox Ally · ×1
+- ROM cartridge · ×1
+- ROM cartridges · ×1
+- ROM hack · ×1
+- ROM image · ×1
+- RTS · ×1
+- RTT · ×1
+- RX-78 · ×1
+- Racing · ×1
+- Racing Kart racing · ×1
+- Rack · ×1
+- Rack Blade server · ×1
+- Radar · ×1
+- Radar and Radio navigation · ×1
+- Radeon 680M · ×1
+- Radio · ×1
+- Radio electronics · ×1
+- Radio navigation · ×1
+- RadioShack · ×1
+- Radiola · ×1
+- Radofin · ×1
+- Rail · ×1
+- Rally · ×1
+- Rally IV · ×1
+- Rally X · ×1
+- Ralph H. Baer · ×1
+- Random-access memory · ×1
+- Razer Forge TV · ×1
+- Real-time · ×1
+- Reality Labs · ×1
+- Red Ring of Death · ×1
+- References [ edit ] Handheld game consoles Anbernic RG351 · ×1
+- Refrigerator · ×1
+- Related · ×1
+- Related Adaptations History Behavioral effects · ×1
+- Related technologies · ×1
+- Remake · ×1
+- Retro style console · ×1
+- Retro style video game consoles · ×1
+- Rhythm · ×1
+- Rich client · ×1
+- Richin Pong · ×1
+- Robot 4302 · ×1
+- Robot or Robot OC 5000 · ×1
+- Robotic vacuum cleaner · ×1
+- Roguelike · ×1
+- Roguelike deck-building · ×1
+- Role-playing · ×1
+- Role-playing Action · ×1
+- Roughly 1,500 games released. [ 33 ] · ×1
+- Roughly 10–12 games were released. [ 2 ] · ×1
+- Rugged · ×1
+- Rugged Rugged smartphone · ×1
+- Rugged smartphone · ×1
+- Russia · ×1
+- S60 · ×1
+- SD card · ×1
+- SD cards · ×1
+- SD-01 · ×1
+- SD-019 · ×1
+- SD-023C Tank Battle · ×1
+- SD-04 · ×1
+- SD-040F · ×1
+- SD-05 · ×1
+- SD-05 Programmable TV-game · ×1
+- SD-050 · ×1
+- SD-050 Programmable Video Game · ×1
+- SD-050F · ×1
+- SD-050S color · ×1
+- SD-061 · ×1
+- SD-062 TV-18 · ×1
+- SD-070 · ×1
+- SD-081 · ×1
+- SNK · ×1
+- SNK Neo Geo Pocket · ×1
+- SNK Playmore · ×1
+- SNS-101 · ×1
+- SP · ×1
+- SSD · ×1
+- Saft · ×1
+- Salora · ×1
+- Samsung Electronics · ×1
+- Samurai Shodown V Special · ×1
+- Sandbox · ×1
+- Sanders Associates · ×1
+- Sanyo · ×1
+- Sci-fi · ×1
+- Scientific · ×1
+- Sears · ×1
+- Secam Systeme Vidéo Cassettes · ×1
+- Second · ×1
+- Second generation · ×1
+- Second generation of video game consoles · ×1
+- See notes · ×1
+- Sega · ×1
+- Sega 's second and last traditional handheld · ×1
+- Sega 32X · ×1
+- Sega CD · ×1
+- Sega CD/Mega-CD · ×1
+- Sega Mark III/Master System · ×1
+- Sega Nomad · ×1
+- Select-A-Game · ×1
+- Select-A-Game Machine · ×1
+- Sennheiser · ×1
+- Series of low end handhelds · ×1
+- Serious · ×1
+- Serious Art · ×1
+- Server · ×1
+- Server Home server · ×1
+- Services · ×1
+- Seventh · ×1
+- Seventh generation · ×1
+- Seventh generation of video game consoles · ×1
+- Sexual · ×1
+- Sexual Eroge · ×1
+- Sharp · ×1
+- Sharp Corporation · ×1
+- Sheff · ×1
+- Sheff & Eddy 1999 · ×1
+- Shield Portable · ×1
+- Shield Tablet · ×1
+- Shoot 'em up · ×1
+- Shoot 'em up Bullet hell · ×1
+- Shooter · ×1
+- Side-scrolling · ×1
+- Siemens · ×1
+- Siftable · ×1
+- Sim racing · ×1
+- Simon · ×1
+- Simulation · ×1
+- Simulation Sports · ×1
+- Simulator · ×1
+- Singapore · ×1
+- Single-board · ×1
+- Single-board Computer-on-module · ×1
+- Single-player · ×1
+- Sixplay · ×1
+- Sixth · ×1
+- Sixth generation · ×1
+- Sixth generation of video game consoles · ×1
+- Slovenia · ×1
+- Small appliance · ×1
+- Small form factor · ×1
+- Small form factor Mini PC · ×1
+- Smart TV · ×1
+- Smart band · ×1
+- Smart ring · ×1
+- Smart speaker · ×1
+- SmartMedia · ×1
+- Smartbook · ×1
+- Smartdust · ×1
+- Smartglasses · ×1
+- Smartphone · ×1
+- Smartphone Foldable · ×1
+- Smartwatch · ×1
+- Snake · ×1
+- Social · ×1
+- Social network · ×1
+- Social-network game · ×1
+- Socrates · ×1
+- Sokoban-like · ×1
+- Solitaire · ×1
+- Sonic the Hedgehog · ×1
+- Sony · ×1
+- Sony Computer Entertainment · ×1
+- Soulslike · ×1
+- South Africa · ×1
+- South Korea · ×1
+- Southbridge · ×1
+- Soviet Union · ×1
+- Space · ×1
+- Space Invaders · ×1
+- Spacewar! · ×1
+- Spain · ×1
+- Spectrum 6 · ×1
+- Spintronics · ×1
+- Sport · ×1
+- Sport King Model-101 · ×1
+- Sport King Model-103 · ×1
+- Sport TG 20 · ×1
+- Sport TV Game Colour TG-0062 · ×1
+- Sport TV Game monochrome · ×1
+- Sport-Action TV Game · ×1
+- Sportfun TV game · ×1
+- Sportrama 8 · ×1
+- Sportron 101 · ×1
+- Sportronic · ×1
+- Sports · ×1
+- Sports Centre 5000 Colour · ×1
+- Sports Centre 6000 · ×1
+- Sports-Action TV Game 922 · ×1
+- Sportsman · ×1
+- Sportsman 2001 · ×1
+- Sportsman T101 · ×1
+- Sportstron TV-Game · ×1
+- Sportsworld · ×1
+- Sportwatch · ×1
+- Stadia · ×1
+- Stadium 4002 · ×1
+- Stadium BW-11 · ×1
+- Stadium C-4003 · ×1
+- Stadium Colour C-22 · ×1
+- Standard TV game · ×1
+- Star Fox · ×1
+- Starex 501 Jeux video · ×1
+- Starex 502 Jeux video · ×1
+- Static · ×1
+- Stealth · ×1
+- Steam · ×1
+- Steam Deck · ×1
+- Steam Machine · ×1
+- Steam Machines · ×1
+- Stick PC · ×1
+- Strategy · ×1
+- Strika · ×1
+- Strika 2 · ×1
+- Strong Sport TV Game · ×1
+- Submarine · ×1
+- Subnotebook · ×1
+- Subnotebook Netbook · ×1
+- Successor to the GP2X . [ 54 ] · ×1
+- Successor to the GP2X Wiz [ 57 ] · ×1
+- Successor to the GP32 · ×1
+- Super · ×1
+- Super Color Video X · ×1
+- Super Color Volley X · ×1
+- Super FX · ×1
+- Super Famicom Naizou TV SF1 · ×1
+- Super Famicom/Super NES · ×1
+- Super Famicom/Super Nintendo Entertainment System · ×1
+- Super Micro · ×1
+- Super NES CD-ROM · ×1
+- Super Nintendo Entertainment System SNS-101 · ×1
+- Super Pong · ×1
+- Super Pong PRO-AM · ×1
+- Super Pong PRO-AM Ten · ×1
+- Super Pong Ten · ×1
+- Super Pro · ×1
+- Super Tele-sport · ×1
+- SuperFX · ×1
+- Supermini · ×1
+- Superscore · ×1
+- Supersports TV game · ×1
+- Superstar · ×1
+- Surface · ×1
+- Survival · ×1
+- Survival Battle royale · ×1
+- Survival horror · ×1
+- Sweden · ×1
+- Switch Lite · ×1
+- Switzerland · ×1
+- T-106C · ×1
+- T-338 · ×1
+- T-338 TV game · ×1
+- T-800 · ×1
+- T-800C · ×1
+- T-800C colour TV game · ×1
+- T-802 · ×1
+- T-802C colour TV game · ×1
+- T-900 TV. GAME · ×1
+- T.U.G · ×1
+- T.V. Game · ×1
+- T.V. Games TVG-821 · ×1
+- T.V. Sport / Video Action · ×1
+- T1 Tank Heroique · ×1
+- TBS · ×1
+- TBT · ×1
+- TBT Artillery · ×1
+- TC 4000 Programmable video computer system · ×1
+- TECNO Pocket Go · ×1
+- TG-621 · ×1
+- TG100 · ×1
+- TJ-141 · ×1
+- TPS · ×1
+- TV 18 Color · ×1
+- TV 2018 Color · ×1
+- TV Action Color 100 · ×1
+- TV Action Color 200 · ×1
+- TV Baseball · ×1
+- TV Block · ×1
+- TV Bol · ×1
+- TV Challenger Series 2000 · ×1
+- TV Challenger Series 3000 · ×1
+- TV Colour Game PP-150C Giocattolo · ×1
+- TV Colour Game T-104C · ×1
+- TV Fun · ×1
+- TV Fun 301 · ×1
+- TV Fun 401 · ×1
+- TV Fun 401A · ×1
+- TV Fun 405a · ×1
+- TV Fun 406 · ×1
+- TV Fun 442 · ×1
+- TV Fun 444 · ×1
+- TV Fun 801 · ×1
+- TV Fun 901 · ×1
+- TV Fun Color Model 501 · ×1
+- TV Fun Color Model 601 · ×1
+- TV Fun Color Model 602 · ×1
+- TV Fun Color Model 701 · ×1
+- TV Fun Color Model 902 · ×1
+- TV Fun Match 405 · ×1
+- TV Fun Sportsarama 402 · ×1
+- TV Game · ×1
+- TV Game 2001 · ×1
+- TV Game AU-807 · ×1
+- TV Game Adman 2000 · ×1
+- TV Game C-2200 · ×1
+- TV Game C-3000 · ×1
+- TV Game Centre · ×1
+- TV Game EP 460 · ×1
+- TV Game EP460 · ×1
+- TV Game EP500 · ×1
+- TV Game EP800 · ×1
+- TV Game H-915 · ×1
+- TV Game H-925 · ×1
+- TV Game HVG-220 · ×1
+- TV Game PP-150 Giocattolo · ×1
+- TV Game Programmable · ×1
+- TV Game R-1800 · ×1
+- TV Game System 10 · ×1
+- TV Game T-338 · ×1
+- TV Game T-800 · ×1
+- TV Game TG-621 · ×1
+- TV Game TVG-621 · ×1
+- TV Game TVG-901 · ×1
+- TV Game TVG-96 Coleur · ×1
+- TV Game Y-1170 · ×1
+- TV Game-programmable SD-070 · ×1
+- TV Games · ×1
+- TV Games Model 100 TV Spiel · ×1
+- TV Games TVS-5 · ×1
+- TV Gaming Unit · ×1
+- TV JACK 1000 · ×1
+- TV JACK 1200 · ×1
+- TV JACK 1500 · ×1
+- TV JACK 2500 · ×1
+- TV JACK 3000 · ×1
+- TV JACK 5000 · ×1
+- TV Jogo 10 · ×1
+- TV Jogo 3 · ×1
+- TV Jogo 4 · ×1
+- TV Jogo Formula 1 · ×1
+- TV Master 4 plus 2 · ×1
+- TV Master MK 10 · ×1
+- TV Master MK 6 · ×1
+- TV Master MK 8 · ×1
+- TV Master Mark II · ×1
+- TV Master Mk IV · ×1
+- TV Multi-Spiel · ×1
+- TV Scoreboard · ×1
+- TV Scoreboard 60-3051 · ×1
+- TV Scoreboard 60-3052 · ×1
+- TV Scoreboard 60-3055 · ×1
+- TV Scoreboard 60-3056 · ×1
+- TV Scoreboard 60-3057 · ×1
+- TV Scoreboard 60-3060 · ×1
+- TV Scoreboard 60-3061 · ×1
+- TV Scoreboard 60-9001 · ×1
+- TV Scoreboard 60-9005 · ×1
+- TV Scoreboard 888G · ×1
+- TV Spel AU-807 · ×1
+- TV Spel T-338 · ×1
+- TV Spiel Color SD-050 · ×1
+- TV Sport · ×1
+- TV Sport 1004 · ×1
+- TV Sport 2002 · ×1
+- TV Sport 2004 · ×1
+- TV Sport 3006 · ×1
+- TV Sport 4010 · ×1
+- TV Sport 5010 · ×1
+- TV Sport 825 · ×1
+- TV Sport EP-800 · ×1
+- TV Sport Games EP800 · ×1
+- TV Sport mark I · ×1
+- TV Sports · ×1
+- TV Sports 812 · ×1
+- TV Sports DX-702 · ×1
+- TV Sports SD-04 46 · ×1
+- TV Sports SD-045 · ×1
+- TV Sports Star Model-105 · ×1
+- TV Sports TG-621 · ×1
+- TV Sports TG-721 · ×1
+- TV VADER · ×1
+- TV game · ×1
+- TV game AU-708 · ×1
+- TV game T-338 · ×1
+- TV game TV-9010-C · ×1
+- TV game color Adman 3000 · ×1
+- TV games · ×1
+- TV hra XD 8001 · ×1
+- TV with Pong console · ×1
+- TV-10 Color · ×1
+- TV-18 · ×1
+- TV-9005 · ×1
+- TV-9010 · ×1
+- TV-9010-C · ×1
+- TV-G · ×1
+- TV-Game Fernseh Spiel TVG-4 · ×1
+- TV-Games 007 · ×1
+- TV-Games LU-009 · ×1
+- TV-Jogo Canal 14 · ×1
+- TV-Multi Spiel 2004 · ×1
+- TV-Multi-Spiel · ×1
+- TV-Multi-Spiel 4014 · ×1
+- TV-Multi-spiel 2006 · ×1
+- TV-Ping-Pong · ×1
+- TV-Player 1 · ×1
+- TV-Player II · ×1
+- TV-Spiel 1004 · ×1
+- TV-Spiel Color 1 · ×1
+- TV-Spiel Color 2 · ×1
+- TV-Spill · ×1
+- TV-Sport 2001 · ×1
+- TV-Sport 6002 · ×1
+- TV-Sport GX4 · ×1
+- TV-Sports 77 · ×1
+- TV-Sports 801 · ×1
+- TV-Sports 802 · ×1
+- TV-Sports 813 · ×1
+- TV-Super Sport 1006 · ×1
+- TV-Tron · ×1
+- TV-game programmable SD-070C Sport · ×1
+- TV4+ Four-Way Video Game · ×1
+- TV8 Sports · ×1
+- TVG 070C · ×1
+- TVG 101-4 · ×1
+- TVG 102-4 · ×1
+- TVG 2006 TV Games · ×1
+- TVG 201-4 · ×1
+- TVG 202-4 · ×1
+- TVG 204-4 · ×1
+- TVG 268-8 · ×1
+- TVG 3000 · ×1
+- TVG 4010-6 · ×1
+- TVG 468-10 · ×1
+- TVG 4711-5 · ×1
+- TVG 846CP · ×1
+- TVG SD-1 · ×1
+- TVG-10 · ×1
+- TVG-1199 · ×1
+- TVG-201 · ×1
+- TVG-203 · ×1
+- TVG-204 · ×1
+- TVG-205 · ×1
+- TVG-205 colour · ×1
+- TVG-209 · ×1
+- TVG-209-4 · ×1
+- TVG-288A · ×1
+- TVG-3 · ×1
+- TVG-4 · ×1
+- TVG-406-6 · ×1
+- TVG-468-10 · ×1
+- TVG-500 · ×1
+- TVG-6 Color TV game · ×1
+- TVG-621 · ×1
+- TVG-801 · ×1
+- TVG-846CP · ×1
+- TVG-8610 · ×1
+- TVG-8610C · ×1
+- TVG-868 · ×1
+- TVG-872 · ×1
+- TVG-888 · ×1
+- TVG-SD-01 · ×1
+- TVG-SD-01-8 Color · ×1
+- TVS-4 Electronic · ×1
+- Tablet · ×1
+- Tabletop · ×1
+- Tactical · ×1
+- Tactical Extraction · ×1
+- Tactical RPG · ×1
+- Taiwan · ×1
+- Takatoku Toys · ×1
+- Talent TV & Pong set · ×1
+- Tampere · ×1
+- Tandy Corporation · ×1
+- Tandy Memorex Video Information System · ×1
+- Tandy/Radio Shack · ×1
+- Tank Battle · ×1
+- Tank Battle TV Game H-7 · ×1
+- Tank II · ×1
+- Technologically similar to the Game Boy . [ 18 ] · ×1
+- Technologically similar to the original Game Boy . [ 21 ] · ×1
+- Tecno Mobile · ×1
+- Tectoy · ×1
+- Ted Dabney · ×1
+- Tele Match 4 · ×1
+- Tele Pong · ×1
+- Tele Pong IV · ×1
+- Tele Spiel 1 · ×1
+- Tele jeu 6000 · ×1
+- Tele-Action mini GMT513 · ×1
+- Tele-Ball · ×1
+- Tele-Ball II · ×1
+- Tele-Ball III · ×1
+- Tele-Ball IV · ×1
+- Tele-Ball IX · ×1
+- Tele-Ball V · ×1
+- Tele-Ball VI · ×1
+- Tele-Ball VII · ×1
+- Tele-Ball VIII · ×1
+- Tele-Cassetten-Game Color · ×1
+- Tele-Games 80007 · ×1
+- Tele-Games Gunslinger II · ×1
+- Tele-Games Hockey-Jokari · ×1
+- Tele-Games Hockey-Pong · ×1
+- Tele-Games Hockey-Tennis · ×1
+- Tele-Games Hockey-Tennis II · ×1
+- Tele-Games Hockey-Tennis III · ×1
+- Tele-Games Motocross Sports Center IV · ×1
+- Tele-Games Pinball Breakaway · ×1
+- Tele-Games Pong · ×1
+- Tele-Games Pong IV · ×1
+- Tele-Games Pong Sports II · ×1
+- Tele-Games Pong Sports IV · ×1
+- Tele-Games Speedway · ×1
+- Tele-Games Speedway IV · ×1
+- Tele-Games Speedway S-100 · ×1
+- Tele-Games Super Pong · ×1
+- Tele-Games Super Pong IV · ×1
+- Tele-Jeux TJ-140 · ×1
+- Tele-Juego · ×1
+- Tele-Juego Color-10 · ×1
+- Tele-Juego Color-4 · ×1
+- Tele-Match · ×1
+- Tele-Match 4 · ×1
+- Tele-Match 4000 · ×1
+- Tele-Match 6000 · ×1
+- Tele-Match Cassette · ×1
+- Tele-Match Cassette 1 · ×1
+- Tele-Match Cassette 2 · ×1
+- Tele-Match Cassette 3 · ×1
+- Tele-Match Cassette 4 · ×1
+- Tele-Match Cassette B · ×1
+- Tele-Match Cassette C · ×1
+- Tele-Match Color · ×1
+- Tele-Match Color R · ×1
+- Tele-Match Concert Hall IV · ×1
+- Tele-Multi Play · ×1
+- Tele-Multiplay 4000 · ×1
+- Tele-Multiplay 6000 · ×1
+- Tele-Multiplay 8000 · ×1
+- Tele-Multiplay L · ×1
+- Tele-Multiplay R · ×1
+- Tele-Multiplay SR · ×1
+- Tele-Spiel ES 2201 · ×1
+- Tele-Spiel ES 2203 Las Vegas · ×1
+- Tele-Spiel ES 2204 · ×1
+- Tele-Spiel ES 2207 Travemünde · ×1
+- Tele-Spiel ES 2208 Las Vegas super color · ×1
+- Tele-Spiel ES 2218 Las Vegas · ×1
+- Tele-Sports · ×1
+- Tele-Sports 6 · ×1
+- Tele-Sports IV · ×1
+- Tele-Sports Mini · ×1
+- Tele-Tainment · ×1
+- Tele-Tainment II · ×1
+- Tele-spiel 9009 · ×1
+- Tele-sports IV · ×1
+- Tele-sports mini · ×1
+- Tele-sports mini TV Game · ×1
+- Teleball-Cassetten-System II · ×1
+- Teleclick · ×1
+- Telecourt HVG-110 · ×1
+- Telecourt HVG-220 · ×1
+- Teleflipper · ×1
+- Telegame 2001 · ×1
+- Telegame 4002 · ×1
+- Telegioca match 1 · ×1
+- Telegioco · ×1
+- Telegioco Color · ×1
+- Telegol · ×1
+- Telegol 2 · ×1
+- Telegun · ×1
+- Telejeu 6 jeux SD 017F · ×1
+- Telejeu SD-043 · ×1
+- Telejogo Super Motocross · ×1
+- Telejuego · ×1
+- Telelude NB2 · ×1
+- Telemaster T-1000 · ×1
+- Telemaster T-1200 · ×1
+- Telemaster T-800 · ×1
+- Telematch · ×1
+- Telematch Junior · ×1
+- Telematch Nuclear · ×1
+- Telematch TV Sports Color video game · ×1
+- Telephone · ×1
+- Teleplay · ×1
+- Telescore 751 · ×1
+- Telescore 752 · ×1
+- Telespiel TVS-6 · ×1
+- Telespo · ×1
+- Telespo Junior · ×1
+- Telesport · ×1
+- Telesport 10 · ×1
+- Telesport 5 juegos · ×1
+- Telesport Color 6 juegos · ×1
+- Telesport TV Games · ×1
+- Telestars · ×1
+- Teletenis Compact Color Video Game · ×1
+- Teletenis Mini · ×1
+- Teletenis Multijuegos · ×1
+- Teletenis compact · ×1
+- Teletrans TV Sport · ×1
+- Television · ×1
+- Television Computer Game 3300R · ×1
+- Television Interface Adaptor · ×1
+- Television Tennis · ×1
+- Televízny tenis · ×1
+- Telstar · ×1
+- Telstar Alpha · ×1
+- Telstar Arcade · ×1
+- Telstar Classic · ×1
+- Telstar Colormatic · ×1
+- Telstar Colortron · ×1
+- Telstar Deluxe · ×1
+- Telstar Galaxy · ×1
+- Telstar Gemini · ×1
+- Telstar Marksman · ×1
+- Telstar Ranger · ×1
+- Telstar Regent · ×1
+- Telstar Sportsman · ×1
+- Tengen · ×1
+- Terahertz technology · ×1
+- Tesla · ×1
+- Testing · ×1
+- Tetris · ×1
+- Texas Instruments · ×1
+- Text-based · ×1
+- Thailand · ×1
+- The 3DO Company · ×1
+- The Charger · ×1
+- The Legend of Zelda · ×1
+- The New York Times · ×1
+- The Rise And Fall Of The Dreamcast · ×1
+- The Sears Tele-Games version · ×1
+- The Slammer · ×1
+- The Video Games Museum system ID · ×1
+- The original version of Home PONG · ×1
+- Themes · ×1
+- Thin client · ×1
+- Third · ×1
+- Third generation · ×1
+- Third generation of video game consoles · ×1
+- Tic Tac Toe · ×1
+- Tiger · ×1
+- Tiger Electronics · ×1
+- Tiger Telematics · ×1
+- Tile-matching · ×1
+- Time management · ×1
+- Timeline · ×1
+- Timeline of arcade video game history · ×1
+- Tokyo Colour 4 · ×1
+- Tommo · ×1
+- Tomy · ×1
+- Toshiba · ×1
+- Total sales · ×1
+- Tournament 100 · ×1
+- Tournament 1000 · ×1
+- Tournament 102 · ×1
+- Tournament 150 · ×1
+- Tournament 200 · ×1
+- Tournament 2000 · ×1
+- Tournament 2501 · ×1
+- Tournament 6 Colour TV Game · ×1
+- Tournament Colour Programmable 5000 · ×1
+- Tournament Colour Programmable TV Game 2000 · ×1
+- Tournament II De Luxe · ×1
+- Tournament III · ×1
+- Tournament IV · ×1
+- Tournament Mini · ×1
+- Tournament TV Game Electronic · ×1
+- Tournament Ten · ×1
+- Tovertafel · ×1
+- Tower · ×1
+- Tower defense · ×1
+- Toys-to-life · ×1
+- Train · ×1
+- Triple Challenge 7701 · ×1
+- Turkey · ×1
+- Turn-based · ×1
+- Twin Famicom · ×1
+- Twin-stick · ×1
+- Twitch · ×1
+- Typing · ×1
+- Télélude · ×1
+- U.S. Dollars · ×1
+- UK · ×1
+- UMD · ×1
+- USA · ×1
+- USA by year · ×1
+- USB · ×1
+- USB-B · ×1
+- UVL game ID · ×1
+- Ukraine · ×1
+- Ultra Pong · ×1
+- Ultra Pong Doubles · ×1
+- Ultra-mobile PC · ×1
+- Unisonic · ×1
+- Unisonic Products Corporation · ×1
+- Unisonic series · ×1
+- United Arab Emirates · ×1
+- United Kingdom · ×1
+- United States · ×1
+- United States Census · ×1
+- Universal Media Disc · ×1
+- Universal Media Discs · ×1
+- Universal Tele-Play · ×1
+- Unlockable game · ×1
+- Used two hot swappable lithium-ion batteries · ×1
+- Uses Windows 11 operating system · ×1
+- Uses Windows 11 operating system [ 97 ] · ×1
+- V.Motion · ×1
+- V.Smile & V.Motion · ×1
+- V.Smile Pocket · ×1
+- VFD · ×1
+- VG-6512 BW · ×1
+- VMU · ×1
+- VR headset · ×1
+- VTech · ×1
+- Valve Corporation · ×1
+- Vanguard · ×1
+- Variety · ×1
+- Varius~Play · ×1
+- Vehicle · ×1
+- Vehicular combat · ×1
+- Venezuela · ×1
+- Vertically scrolling · ×1
+- Video 2000 · ×1
+- Video 2400 · ×1
+- Video Action · ×1
+- Video Action IV Indy 500 · ×1
+- Video Action TV Game 1000 · ×1
+- Video Action TVG-9000 Grand Prix 77 · ×1
+- Video Action VA-II · ×1
+- Video Action VA-III · ×1
+- Video Attack 7 · ×1
+- Video Attack TG-7800 · ×1
+- Video Ball Game Kit · ×1
+- Video Cassette Rock · ×1
+- Video Computer Games · ×1
+- Video Entertainment Unit · ×1
+- Video Esport · ×1
+- Video Game · ×1
+- Video Game D-5614 · ×1
+- Video Game HI-1012 · ×1
+- Video Game History Foundation Library subject ID · ×1
+- Video Game TVG 204-4 · ×1
+- Video Game TVG-202 · ×1
+- Video Game TVG-203 · ×1
+- Video Game TVG-204 · ×1
+- Video Game TVG-5000 · ×1
+- Video Game TVG-610 · ×1
+- Video Game TVG-8000 Champion 77 · ×1
+- Video Game Tank-Battle · ×1
+- Video Game VG-104 · ×1
+- Video Games V.G.2 · ×1
+- Video Gun · ×1
+- Video Juego Color · ×1
+- Video Match · ×1
+- Video Olympiad · ×1
+- Video Olympiad Colorama · ×1
+- Video Pinball · ×1
+- Video Pinball C-380 · ×1
+- Video Pinball series · ×1
+- Video Pinball-10 · ×1
+- Video Play · ×1
+- Video Raceway · ×1
+- Video SD-050 · ×1
+- Video Secam System 4-303 · ×1
+- Video Spiel TG-621 · ×1
+- Video Sport · ×1
+- Video Sport 104 · ×1
+- Video Sport 600 · ×1
+- Video Sport 7701 · ×1
+- Video Sport 7705 · ×1
+- Video Sport 7801 · ×1
+- Video Sport 900 Programmable Cartridge game in color · ×1
+- Video Sport Game · ×1
+- Video Sporter · ×1
+- Video Sporter CTX-4 Color · ×1
+- Video Sporter GXL-4 · ×1
+- Video Sporter XTL-4 · ×1
+- Video Sports · ×1
+- Video Sports 2000 · ×1
+- Video Sports 76 · ×1
+- Video Sports 76c · ×1
+- Video Sports 84-6072 · ×1
+- Video Sports VS-1 · ×1
+- Video Sports VS-5 · ×1
+- Video Sports VS-7 · ×1
+- Video System FD-3000W · ×1
+- Video Volley · ×1
+- Video World Of Sports · ×1
+- Video camera · ×1
+- Video game SD-01 · ×1
+- Video game clone · ×1
+- Video game console · ×1
+- Video game console Home console · ×1
+- Video game console emulator · ×1
+- Video game console § Market · ×1
+- Video game consoles · ×1
+- Video game crash of 1983 · ×1
+- Video game genres · ×1
+- Video game history by platform · ×1
+- Video game industry · ×1
+- Video games · ×1
+- Video games USA by year · ×1
+- Video-Pro · ×1
+- Video-Pro II · ×1
+- Video-Sport 100 · ×1
+- Video-Sports Color · ×1
+- VideoNow XP · ×1
+- Videoalvo · ×1
+- Videojeu N20 · ×1
+- Videojeu N30 · ×1
+- Videojuel · ×1
+- Videopac G7000 · ×1
+- Videopac+ G7400 · ×1
+- Videorama · ×1
+- Videoshoot · ×1
+- Videoshoot 2 · ×1
+- Videosport · ×1
+- Videosport 3 · ×1
+- Videosport 4000 · ×1
+- Videosport 4000 Color · ×1
+- Videosport 600 · ×1
+- Videosport 800 · ×1
+- Videosport Junior · ×1
+- Videosport-2 · ×1
+- Videosport-M · ×1
+- Videoton · ×1
+- Videotronic · ×1
+- Videotronic II · ×1
+- Virtual Console · ×1
+- Virtual pet · ×1
+- Virtual reality · ×1
+- Virtual reality game · ×1
+- Visiomatic 101 · ×1
+- Visionscore · ×1
+- Visual novel · ×1
+- Volley VI · ×1
+- WG-015 · ×1
+- Walking sim · ×1
+- Wargame · ×1
+- Wargame Grand strategy · ×1
+- Warner Communications · ×1
+- Washing machine · ×1
+- Water heater · ×1
+- Wave Race 64 · ×1
+- Wearable · ×1
+- West Germany · ×1
+- Wii Mini · ×1
+- Wii Remote · ×1
+- Wii U GamePad · ×1
+- Wikipedia · ×1
+- Windows 11 · ×1
+- Wired · ×1
+- Wired and Wireless Communications · ×1
+- Wireless · ×1
+- Wireless sensor network · ×1
+- Wiz · ×1
+- WonderSwan & WonderSwan Color · ×1
+- Workstation · ×1
+- X86 based handheld · ×1
+- XEGS · ×1
+- XK 410C Multi-Coloursport · ×1
+- XK 600B screenplay · ×1
+- XY-4 · ×1
+- Xbox 360 controller · ×1
+- Xbox Cloud Gaming · ×1
+- Xbox Live · ×1
+- Xbox One S · ×1
+- Xbox One S All-Digital Edition · ×1
+- Xbox One X · ×1
+- Xbox Series X/S · ×1
+- Xbox Series X/S # · ×1
+- Xbox network · ×1
+- Xperia Play · ×1
+- Y-1170 TV Game · ×1
+- YQ-1 · ×1
+- Zemmix · ×1
+- Zen 3 · ×1
+- Zhoushi TV · ×1
+- Zonk · ×1
+- herní konzole</span>"}]]}'> Czech Republic · ×1
+- home console version of Pong · ×1
+- iOS · ×1
+- iPhone · ×1
+- iPod Touch · ×1
+- jeu TV TVG-6 · ×1
+- miniDVD · ×1
+- old-computers.com ID · ×1
+- stereoscopic 3D · ×1
+- tariffs issued during Donald Trump's second term · ×1
+- tariffs placed by President Donald Trump · ×1
+- tele-sports III · ×1
+- the Coleco Telstar · ×1
+- uPlay · ×1
+- ← Ninth generation · ×1

@@ -1,0 +1,112 @@
+--- gemini call, 13s, exit 0, prompt 1384 chars, stdout 4572 chars
+tion."},
+  {"guess": "Clock", "member": false, "name": "Clock", "tier": "heisenbug", "why": "A clock is a timing mechanism in hardware or distributed systems, not a formal model of computation."},
+  {"guess": "Combinatorics", "member": false, "name": "Combinatorics", "tier": "heisenbug", "why": "Combinatorics is a branch of mathematics, not a computational model."},
+  {"guess": "Compiler", "member": false, "name": "Compiler", "tier": "heisenbug", "why": "A compiler is a program that translates source code, not a formal model of computation."},
+  {"guess": "Computation", "member": false, "name": "Computation", "tier": "heisenbug", "why": "Computation is the general concept of calculating or processing, not a specific formal model."},
+  {"guess": "Computational", "member": false, "name": "Computational", "tier": "heisenbug", "why": "Computational is an adjective, not a named model of computation."},
+  {"guess": "Concurrency", "member": false, "name": "Concurrency", "tier": "heisenbug", "why": "Concurrency is a property of systems with overlapping execution, not a specific formal model of computation."},
+  {"guess": "Conformal", "member": false, "name": "Conformal", "tier": "heisenbug", "why": "Conformal is a mathematical adjective, not a formal model of computation."},
+  {"guess": "Context-free", "member": false, "name": "Context-free", "tier": "heisenbug", "why": "Context-free is an adjective describing grammars or languages, not a complete named model of computation."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1341 chars, stdout 3792 chars
+cts, not a model of computation."},
+  {"guess": "E-commerce", "member": false, "name": "E-commerce", "tier": "", "why": "A commercial domain, not a model of computation."},
+  {"guess": "Effective", "member": false, "name": "Effective", "tier": "", "why": "An adjective (as in effective method), not a named model of computation."},
+  {"guess": "Exterior", "member": false, "name": "Exterior", "tier": "", "why": "Not a formal model of computation."},
+  {"guess": "FAST", "member": false, "name": "FAST", "tier": "", "why": "Not a recognized formal model of computation."},
+  {"guess": "Finite", "member": false, "name": "Finite", "tier": "", "why": "An adjective alone, too incomplete to name a specific model such as a finite automaton."},
+  {"guess": "Form", "member": false, "name": "Form", "tier": "", "why": "Not a formal model of computation."},
+  {"guess": "France", "member": false, "name": "France", "tier": "", "why": "A country, not a model of computation."},
+  {"guess": "GND", "member": false, "name": "GND", "tier": "", "why": "An electrical ground reference, not a model of computation."},
+  {"guess": "Gamification", "member": false, "name": "Gamification", "tier": "", "why": "A design technique, not a model of computation."},
+  {"guess": "Gauge", "member": false, "name": "Gauge", "tier": "", "why": "Not a formal model of computation."},
+  {"guess": "Geometric", "member": false, "name": "Geometric", "tier": "", "why": "An adjective, not a named formal model of computation."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1322 chars, stdout 4158 chars
+me": "Lagrangian", "tier": "off-by-one", "why": "Lagrangian refers to a mathematical/physics formulation, not a computational model."},
+  {"guess": "Latvia", "member": false, "name": "Latvia", "tier": "off-by-one", "why": "Latvia is a country, not a model of computation."},
+  {"guess": "Lean", "member": false, "name": "Lean", "tier": "off-by-one", "why": "Lean is a theorem prover and programming language, not a formal model of computation."},
+  {"guess": "Linear-bounded", "member": false, "name": "Linear-bounded", "tier": "off-by-one", "why": "Incomplete; 'Linear-bounded' alone is an adjective rather than the full model name (linear-bounded automaton)."},
+  {"guess": "MR", "member": false, "name": "MR", "tier": "off-by-one", "why": "Ambiguous abbreviation, not a standard named model of computation."},
+  {"guess": "Malware", "member": false, "name": "Malware", "tier": "off-by-one", "why": "Malware is malicious software, not a model of computation."},
+  {"guess": "Mathematics", "member": false, "name": "Mathematics", "tier": "off-by-one", "why": "Mathematics is a broad academic discipline, not a formal model of computation."},
+  {"guess": "Microarchitecture", "member": false, "name": "Microarchitecture", "tier": "off-by-one", "why": "Microarchitecture is hardware organization, not a formal model of computation."},
+  {"guess": "Middleware", "member": false, "name": "Middleware", "tier": "off-by-one", "why": "Middleware is a software layer, not a formal model of computation."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1345 chars, stdout 4101 chars
+"name": "Peripheral", "tier": "", "why": "A peripheral is a hardware device, not a formal model of computation."},
+  {"guess": "Processor", "member": false, "name": "Processor", "tier": "", "why": "A processor is a hardware component, not a named formal model of computation."},
+  {"guess": "Production", "member": false, "name": "Production", "tier": "", "why": "Too ambiguous on its own; production systems or Post production systems are models, but 'Production' alone is not."},
+  {"guess": "Psychology", "member": false, "name": "Psychology", "tier": "", "why": "Psychology is a scientific discipline, not a computational model."},
+  {"guess": "P′′", "member": true, "name": "P′′", "tier": "heisenbug", "why": "P′′ is a formal Turing-complete programming language and model of computation introduced by Corrado Böhm in 1964."},
+  {"guess": "Quantum", "member": false, "name": "Quantum", "tier": "", "why": "Too vague on its own; it does not name a specific model such as a quantum Turing machine or quantum circuit."},
+  {"guess": "Regular", "member": false, "name": "Regular", "tier": "", "why": "Regular refers to a class of formal languages or expressions, not a model of computation."},
+  {"guess": "Reinforcement", "member": false, "name": "Reinforcement", "tier": "", "why": "Reinforcement learning is a machine learning paradigm rather than a formal model of computation."},
+  {"guess": "Related", "member": false, "name": "Related", "tier": "", "why": "Not a computational model."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1316 chars, stdout 4300 chars
+ry", "tier": "", "why": "Supersymmetry is a theoretical physics concept, not a formal model of computation."},
+  {"guess": "Supervised", "member": false, "name": "Supervised", "tier": "", "why": "Supervised refers to a machine learning paradigm, not a formal model of computation."},
+  {"guess": "Syntax", "member": false, "name": "Syntax", "tier": "", "why": "Syntax is the grammatical structure of a language, not a formal model of computation."},
+  {"guess": "Tensor", "member": false, "name": "Tensor", "tier": "", "why": "A tensor is a mathematical object, not a formal model of computation."},
+  {"guess": "Topological", "member": false, "name": "Topological", "tier": "", "why": "Topological is a general mathematical adjective, not a named formal model of computation."},
+  {"guess": "Tree", "member": false, "name": "Tree", "tier": "", "why": "A tree is a data structure or graph, not a formal model of computation."},
+  {"guess": "Tree-adjoining", "member": true, "name": "Tree-adjoining grammar", "tier": "race", "why": "Tree-adjoining grammar (TAG) is a formal tree-rewriting system introduced by Aravind Joshi."},
+  {"guess": "Type-0", "member": true, "name": "Type-0 grammar", "tier": "leak", "why": "Type-0 (unrestricted) grammar is a formal rewriting system at the top of the Chomsky hierarchy."},
+  {"guess": "Type-1", "member": true, "name": "Type-1 grammar", "tier": "leak", "why": "Type-1 (context-sensitive) grammar is a formal rewriting system in the Chomsky hierarchy."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1394 chars, stdout 4358 chars
+": "books", "member": false, "name": "books", "tier": "heisenbug", "why": "A common noun, not a computational model."},
+  {"guess": "categories", "member": false, "name": "categories", "tier": "heisenbug", "why": "A general mathematical term, not a computational model."},
+  {"guess": "category", "member": false, "name": "category", "tier": "heisenbug", "why": "A general mathematical term, not a computational model."},
+  {"guess": "colimits", "member": false, "name": "colimits", "tier": "heisenbug", "why": "A concept from category theory, not a formal model of computation."},
+  {"guess": "computational complexity", "member": false, "name": "computational complexity", "tier": "heisenbug", "why": "A subfield of theoretical computer science, not a computational model."},
+  {"guess": "computational complexity theory", "member": false, "name": "computational complexity theory", "tier": "heisenbug", "why": "A subfield of theoretical computer science, not a computational model."},
+  {"guess": "computing", "member": false, "name": "computing", "tier": "heisenbug", "why": "A general activity and field, not a formal model of computation."},
+  {"guess": "concurrent systems", "member": false, "name": "concurrent systems", "tier": "heisenbug", "why": "A broad class of systems rather than a specific named formal model of computation."},
+  {"guess": "countable", "member": false, "name": "countable", "tier": "heisenbug", "why": "A mathematical property of sets, not a computational model."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1350 chars, stdout 4077 chars
+ "parsing", "tier": "off-by-one", "why": "A computational process or problem, not a formal model of computation."},
+  {"guess": "probability", "member": false, "name": "probability", "tier": "off-by-one", "why": "A mathematical concept, not a formal model of computation."},
+  {"guess": "q 0 ∈ Q", "member": false, "name": "q 0 ∈ Q", "tier": "off-by-one", "why": "Mathematical notation for an automaton's start state, not a model of computation."},
+  {"guess": "queue", "member": false, "name": "queue", "tier": "off-by-one", "why": "A data structure rather than a formal model of computation."},
+  {"guess": "quintuple", "member": false, "name": "quintuple", "tier": "off-by-one", "why": "A 5-tuple used in formal definitions, not a computational model itself."},
+  {"guess": "removed", "member": false, "name": "removed", "tier": "off-by-one", "why": "A generic word, not a formal model of computation."},
+  {"guess": "scholar", "member": false, "name": "scholar", "tier": "off-by-one", "why": "A generic word, not a formal model of computation."},
+  {"guess": "semigroup", "member": false, "name": "semigroup", "tier": "off-by-one", "why": "An algebraic structure, not a formal model of computation."},
+  {"guess": "single source", "member": false, "name": "single source", "tier": "off-by-one", "why": "Not a named formal model of computation."},
+  {"guess": "stack", "member": false, "name": "stack", "tier": "off-by-one", "why": "A data structure rather than a formal model of computation."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1175 chars, stdout 1957 chars
+ymbols are elements of an alphabet, not a formal model of computation."},
+  {"guess": "system", "member": false, "name": "system", "tier": "off-by-one", "why": "Too generic; it does not name a specific formal model of computation."},
+  {"guess": "tag machines", "member": true, "name": "Tag system", "tier": "heisenbug", "why": "Post's tag system (often called a tag machine) is a classic Turing-complete rewriting model of computation."},
+  {"guess": "theoretical computer science", "member": false, "name": "theoretical computer science", "tier": "off-by-one", "why": "It is an academic field of study rather than a formal model of computation."},
+  {"guess": "tools", "member": false, "name": "tools", "tier": "off-by-one", "why": "A generic term, not a named formal model of computation."},
+  {"guess": "transitions", "member": false, "name": "transitions", "tier": "off-by-one", "why": "Transitions are rules or edges within a state machine, not a computational model."},
+  {"guess": "virtual", "member": false, "name": "virtual", "tier": "off-by-one", "why": "An adjective, not a named formal model of computation."},
+  {"guess": "ω-automata", "member": true, "name": "ω-automaton", "tier": "race", "why": "An ω-automaton is a formal finite-state model of computation that operates on infinite words."},
+  {"guess": "ω-words", "member": false, "name": "ω-words", "tier": "off-by-one", "why": "ω-words are infinite sequences of symbols (inputs to ω-automata), not a computational model."}
+]
+```
+
+

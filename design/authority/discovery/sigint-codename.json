@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.electrospaces.net/p/nicknames-and-codewords.html",
+   "why": "A long, regularly updated alphabetical glossary of NSA nicknames and codewords, many of them from the Snowden documents. It also includes facility and classification names, so the script will need to filter those out."
+  },
+  {
+   "url": "https://christopher-parsons.com/nsa-codenames-covernames-and-suggested-use-implementation/",
+   "why": "A table of NSA codenames and covernames from the Snowden documents, each with its use. It also covers the 2016 Shadow Brokers tool names (e.g. EternalBlue-era exploits)."
+  },
+  {
+   "url": "https://christopher-parsons.com/writings/cse-summaries/gchq-covernames-programs-and-suggested-use-implementation/",
+   "why": "A table of GCHQ covernames and programs from the leaked documents, each with its use (e.g. Tempora, Optic Nerve, Muscular)."
+  },
+  {
+   "url": "https://Www.Wikipedia.org/wiki/ANT_catalog",
+   "why": "Wikipedia's article on the leaked NSA TAO ANT catalog. It includes a table of every tool codename (COTTONMOUTH, DEITYBOUNCE, IRONCHEF, etc.)."
+  },
+  {
+   "url": "https://projects.propublica.org/nsa-grid",
+   "why": "ProPublica's grid of leaked surveillance programs, with each program's codename, description and agency (NSA or GCHQ)."
+  },
+  {
+   "url": "https://snowden.glendon.yorku.ca/exhibits/show/glossary/important-terms-and-keywords",
+   "why": "The Snowden Digital Surveillance Archive's glossary of codewords and terms found in the leaked documents."
+  }
+ ]
+}

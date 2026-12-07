@@ -1,0 +1,102 @@
+{
+ "Smash Stack": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec's console game/save exploits and its leak tier example."
+ },
+ "Dirty COW": {
+  "member": true,
+  "tier_ok": true,
+  "why": "In scope as a named Android root method; race condition matches the scope's example tier."
+ },
+ "PPJailbreak": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia iOS jailbreaking list entry (PP Jailbreak); a niche tool, so heisenbug depth is plausible."
+ },
+ "Henkaku": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a PS Vita exploit; race condition matches the scope's example tier."
+ },
+ "Absinthe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as an iOS jailbreak tool and in the Wikipedia iOS jailbreaking list; npe suits a widely known tool."
+ },
+ "Fugu15": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Known iOS 15 jailbreak tool; not in the scope examples, but a specialist-level tier fits."
+ },
+ "Serotonin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Known iOS jailbreak tool (Wikipedia article exists); memory leak tier is plausible for a niche tool."
+ },
+ "palera1n": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope as an iOS jailbreak tool; the scope lists it as a leak example, but the answer is tiered heisenbug."
+ },
+ "LiberTV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia iOS jailbreaking list entry; a niche Apple TV jailbreak, so heisenbug depth is plausible."
+ },
+ "mtk-su": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named MediaTek Android root exploit, a named root method rather than a per-device bug; heisenbug is specialist depth."
+ },
+ "gspwn": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Known 3DS exploit by name; it is widely used in that scene, so memory leak is probably too deep a tier."
+ },
+ "ShofEL2": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Switch/Tegra RCM bootrom exploit; heisenbug fits deep low-level internals."
+ },
+ "evasi0n": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as an iOS jailbreak tool (evasi0n spelling is In); the scope example tier is off-by-one, not npe."
+ },
+ "Electra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia iOS jailbreaking list entry (Electra1112, Electra1131); npe suits a known jailbreak tool."
+ },
+ "Chimera": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Wikipedia iOS jailbreaking list entry for a well-known iOS 12 jailbreak tool; heisenbug is too deep for it."
+ },
+ "Unofficial sn0w": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Unsure it is a named jailbreak tool; the name looks like a redsn0w-related variant and no source confirms it."
+ },
+ "Exploid": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Unsure it exists as a named console or phone jailbreak exploit; no source line or article confirms it."
+ },
+ "Fusée Gelée": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in scope as a Switch boot exploit (fusee gelee spellings are In); the scope example tier is off-by-one, not npe."
+ },
+ "sighax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in scope as a PS3 firmware exploit; heisenbug matches the scope's example tier."
+ },
+ "PPPwn": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Known PS4 network-stack exploit by name; race condition is a plausible specialist tier."
+ }
+}

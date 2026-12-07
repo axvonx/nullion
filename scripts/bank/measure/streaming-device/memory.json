@@ -12,58 +12,75 @@
      "depth": "off-by-one"
     },
     {
-     "name": "Amazon Fire TV Stick",
+     "name": "Fire TV Stick",
      "aliases": [
-      "Fire Stick",
       "Firestick",
+      "Fire Stick",
       "Amazon Fire Stick",
-      "Fire TV Stick"
+      "Amazon Fire TV Stick"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Roku Streaming Stick",
      "aliases": [
-      "Roku Stick",
-      "Roku Streaming Stick+"
+      "Roku Stick"
      ],
      "depth": "npe"
     },
     {
-     "name": "Roku Express",
+     "name": "Fire TV Stick 4K",
      "aliases": [
-      "Roku Express 4K"
+      "Amazon Fire TV Stick 4K",
+      "Firestick 4K"
      ],
      "depth": "mid"
     },
     {
-     "name": "Roku Premiere",
+     "name": "Roku Streaming Stick+",
      "aliases": [
-      "Roku Premiere+"
+      "Roku Streaming Stick Plus",
+      "Roku Stick Plus"
      ],
      "depth": "mid"
     },
     {
-     "name": "Mi TV Stick",
+     "name": "Xiaomi Mi TV Stick",
      "aliases": [
-      "Xiaomi Mi TV Stick",
-      "Mi Stick"
+      "Mi TV Stick",
+      "Mi Stick",
+      "Xiaomi Mi Stick"
      ],
      "depth": "mid"
     },
     {
-     "name": "Onn Streaming Stick",
+     "name": "Chromecast Ultra",
      "aliases": [
-      "Walmart Onn stick",
-      "Onn Google TV stick"
+      "Google Chromecast Ultra"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fire TV Stick Lite",
+     "aliases": [
+      "Amazon Fire TV Stick Lite",
+      "Firestick Lite"
      ],
      "depth": "deep"
     },
     {
-     "name": "Matricom G-Stick",
+     "name": "Fire TV Stick 4K Max",
      "aliases": [
-      "G-Stick",
-      "Matricom GStick"
+      "Firestick 4K Max",
+      "Amazon Fire TV Stick 4K Max"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Now TV Smart Stick",
+     "aliases": [
+      "NOW Smart Stick",
+      "Now Smart Stick"
      ],
      "depth": "deep"
     }
@@ -72,12 +89,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Digital media players",
-     "why": "broad list of media player devices incl. sticks"
+     "why": "covers sticks and dongles"
     },
     {
      "kind": "wiki",
      "ref": "Category:Streaming media systems",
-     "why": "streaming systems and related hardware"
+     "why": "streaming device articles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Google hardware",
+     "why": "Chromecast generations"
     }
    ]
   },
@@ -87,17 +109,16 @@
     {
      "name": "Roku",
      "aliases": [
-      "Roku player",
-      "Roku box"
+      "Roku box",
+      "Roku player"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Apple TV",
      "aliases": [
-      "Apple TV 4K",
-      "Apple TV HD",
-      "AppleTV"
+      "AppleTV",
+      "Apple TV box"
      ],
      "depth": "off-by-one"
     },
@@ -105,10 +126,18 @@
      "name": "Amazon Fire TV",
      "aliases": [
       "Fire TV",
-      "Fire TV box",
-      "Amazon Fire TV box"
+      "Amazon Fire TV box",
+      "Fire TV box"
      ],
-     "depth": "off-by-one"
+     "depth": "npe"
+    },
+    {
+     "name": "Fire TV Cube",
+     "aliases": [
+      "Amazon Fire TV Cube",
+      "Echo Fire TV Cube"
+     ],
+     "depth": "npe"
     },
     {
      "name": "Roku Ultra",
@@ -118,26 +147,34 @@
      "depth": "npe"
     },
     {
-     "name": "Amazon Fire TV Cube",
+     "name": "Apple TV 4K",
      "aliases": [
-      "Fire TV Cube",
-      "Fire Cube"
+      "Apple TV 4K box"
      ],
      "depth": "npe"
     },
     {
-     "name": "TiVo Stream 4K",
+     "name": "Roku Express",
      "aliases": [
-      "TiVo Stream",
-      "Tivo Stream box"
+      "Roku Express 4K",
+      "Roku Express+"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "Apple TV HD",
+     "aliases": [
+      "Apple TV 4th generation",
+      "Apple TV 4"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Roku Netflix Player",
      "aliases": [
       "Netflix Player by Roku",
-      "Roku DVP"
+      "Roku DVP",
+      "Roku Digital Video Player"
      ],
      "depth": "deep"
     }
@@ -146,17 +183,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Roku",
-     "why": "Roku hardware and related articles"
+     "why": "Roku products"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Apple TV",
-     "why": "Apple TV hardware articles"
+     "ref": "Category:Digital media players",
+     "why": "set-top media players"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Microconsoles",
-     "why": "small streaming boxes"
+     "ref": "Category:Streaming media systems",
+     "why": "streaming boxes"
     }
    ]
   },
@@ -168,7 +205,7 @@
      "aliases": [
       "Nvidia Shield",
       "Shield TV",
-      "Shield Android TV",
+      "Shield Pro",
       "Nvidia Shield Pro"
      ],
      "depth": "npe"
@@ -185,17 +222,17 @@
      "aliases": [
       "Mi Box",
       "Mi Box S",
-      "Mi Box 4K"
+      "Xiaomi Mi Box S"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Chromecast with Google TV",
      "aliases": [
-      "Google TV Chromecast",
-      "Chromecast Google TV"
+      "Chromecast Google TV",
+      "Chromecast with Google TV 4K"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Nexus Player",
@@ -206,98 +243,33 @@
      "depth": "mid"
     },
     {
-     "name": "Onn Google TV Box",
+     "name": "Onn 4K Streaming Box",
      "aliases": [
-      "Onn 4K Pro",
-      "Onn 4K Plus",
-      "Walmart Onn box"
+      "Walmart onn",
+      "onn Google TV",
+      "onn 4K Pro"
      ],
      "depth": "mid"
     },
     {
-     "name": "Logitech Revue",
+     "name": "TiVo Stream 4K",
      "aliases": [
-      "Revue",
-      "Logitech Google TV"
+      "Tivo Stream"
      ],
      "depth": "mid"
+    },
+    {
+     "name": "Homatics Box R 4K Plus",
+     "aliases": [
+      "Homatics Box R",
+      "Homatics box"
+     ],
+     "depth": "deep"
     },
     {
      "name": "Razer Forge TV",
      "aliases": [
       "Forge TV"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Nokia Streaming Box 8000",
-     "aliases": [
-      "Nokia Streaming Box"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sony NSZ-GS7",
-     "aliases": [
-      "Sony Internet Player with Google TV",
-      "NSZ-GS7"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Vizio Co-Star",
-     "aliases": [
-      "Vizio Costar",
-      "Co-Star"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Hisense Pulse",
-     "aliases": [
-      "Hisense Pulse Google TV"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Asus Qube",
-     "aliases": [
-      "Asus Cube",
-      "Asus Qube Google TV"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Minix Neo",
-     "aliases": [
-      "Minix Neo U1",
-      "Minix Neo Z83"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Formuler Z",
-     "aliases": [
-      "Formuler Z8",
-      "Formuler Z11",
-      "Formuler"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Mecool",
-     "aliases": [
-      "Mecool KM7",
-      "Mecool KM2",
-      "Mecool KM6"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Homatics Box R 4K",
-     "aliases": [
-      "Homatics Box",
-      "Homatics"
      ],
      "depth": "deep"
     }
@@ -306,12 +278,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Android TV",
-     "why": "Android TV devices and software"
+     "why": "Android TV devices"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Microconsoles",
+     "why": "Shield and Android boxes"
     },
     {
      "kind": "wiki",
      "ref": "Category:Google hardware",
-     "why": "Google streaming hardware"
+     "why": "Google TV hardware"
     }
    ]
   },
@@ -322,26 +299,44 @@
      "name": "TiVo",
      "aliases": [
       "Tivo DVR",
-      "TiVo Roamio",
-      "TiVo Bolt",
-      "TiVo Premiere"
+      "TiVo box"
      ],
      "depth": "off-by-one"
     },
     {
-     "name": "ReplayTV",
+     "name": "TiVo Roamio",
      "aliases": [
-      "Replay TV",
-      "ReplayTV 5000"
+      "Roamio"
      ],
      "depth": "mid"
     },
     {
-     "name": "Moxi",
+     "name": "TiVo Bolt",
      "aliases": [
-      "Digeo Moxi",
-      "Moxi HD DVR",
-      "Moxi Mate"
+      "Bolt"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TiVo Edge",
+     "aliases": [
+      "Edge for cable",
+      "TiVo Edge for antenna"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ReplayTV",
+     "aliases": [
+      "Replay TV"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Fire TV Recast",
+     "aliases": [
+      "Amazon Fire TV Recast",
+      "Amazon Recast"
      ],
      "depth": "mid"
     },
@@ -354,59 +349,40 @@
      "depth": "mid"
     },
     {
-     "name": "Amazon Fire TV Recast",
+     "name": "TiVo Premiere",
      "aliases": [
-      "Fire TV Recast",
-      "Amazon Recast"
+      "Premiere"
      ],
-     "depth": "mid"
+     "depth": "deep"
+    },
+    {
+     "name": "TiVo Mini",
+     "aliases": [
+      "Mini"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Moxi",
+     "aliases": [
+      "Moxi HD DVR",
+      "Digeo Moxi",
+      "Moxi Mate"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sezmi",
+     "aliases": [
+      "Sezmi box"
+     ],
+     "depth": "deep"
     },
     {
      "name": "Channel Master DVR+",
      "aliases": [
       "Channel Master DVR",
-      "DVR Plus"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Sezmi",
-     "aliases": [
-      "Sezmi DVR",
-      "Sezmi box"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Simple.TV",
-     "aliases": [
-      "SimpleTV",
-      "Simple TV DVR"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "UltimateTV",
-     "aliases": [
-      "Ultimate TV",
-      "DirecTV UltimateTV"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "SageTV HD Theater",
-     "aliases": [
-      "SageTV",
-      "SageTV HD200",
-      "Sage HD200"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Neuros OSD",
-     "aliases": [
-      "Neuros Open Source Device",
-      "Neuros Link"
+      "DVR+"
      ],
      "depth": "deep"
     }
@@ -420,7 +396,7 @@
     {
      "kind": "wiki",
      "ref": "Category:TiVo",
-     "why": "TiVo hardware and related articles"
+     "why": "TiVo hardware"
     }
    ]
   },
@@ -431,17 +407,17 @@
      "name": "Slingbox",
      "aliases": [
       "Sling Box",
-      "Sling Media Slingbox",
-      "Slingbox Solo"
+      "Slingbox Pro",
+      "Slingbox M1",
+      "Slingbox 350"
      ],
      "depth": "npe"
     },
     {
      "name": "Boxee Box",
      "aliases": [
-      "Boxee",
       "D-Link Boxee Box",
-      "Boxee box by D-Link"
+      "Boxee"
      ],
      "depth": "mid"
     },
@@ -451,7 +427,8 @@
       "WD TV Live",
       "Western Digital TV Live",
       "WD TV Play",
-      "Western Digital WD TV"
+      "WD TV Mini",
+      "Western Digital TV"
      ],
      "depth": "mid"
     },
@@ -461,71 +438,57 @@
       "Kaleidescape Strato",
       "Kaleidescape Terra"
      ],
-     "depth": "mid"
+     "depth": "deep"
+    },
+    {
+     "name": "WD TV Live Hub",
+     "aliases": [
+      "Western Digital TV Live Hub"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Slingcatcher",
+     "aliases": [
+      "Sling Catcher"
+     ],
+     "depth": "deep"
     },
     {
      "name": "Popcorn Hour",
      "aliases": [
       "Syabas Popcorn Hour",
-      "Popcorn Hour A-110",
-      "Popcorn Hour C-200"
+      "Popcorn Hour A-200"
      ],
      "depth": "deep"
     },
     {
      "name": "Dune HD",
      "aliases": [
-      "Dune HD Max",
-      "Dune HD Pro",
-      "Dune HD Smart"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Mede8er",
-     "aliases": [
-      "Mede8er MED500X"
+      "Dune HD Max"
      ],
      "depth": "deep"
     },
     {
      "name": "Asus O!Play",
      "aliases": [
-      "Asus OPlay",
-      "O!Play"
+      "O!Play",
+      "Asus OPlay"
      ],
      "depth": "deep"
     },
     {
-     "name": "Iomega ScreenPlay",
+     "name": "Hauppauge MediaMVP",
      "aliases": [
-      "ScreenPlay",
-      "Iomega ScreenPlay HD"
+      "MediaMVP"
      ],
      "depth": "deep"
     },
     {
-     "name": "Seagate FreeAgent Theater",
+     "name": "SageTV HD200",
      "aliases": [
-      "FreeAgent Theater",
-      "Seagate FreeAgent Theater+"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "LocationFree",
-     "aliases": [
-      "Sony LocationFree",
-      "LocationFree TV",
-      "Sony LocationFree Base Station"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Zappiti",
-     "aliases": [
-      "Zappiti Pro",
-      "Zappiti Neo"
+      "SageTV Media Extender",
+      "Sage HD200"
      ],
      "depth": "deep"
     }
@@ -534,12 +497,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Digital media players",
-     "why": "includes WD TV, Boxee, Popcorn Hour and similar"
+     "why": "media player appliances"
     },
     {
      "kind": "wiki",
      "ref": "Category:Streaming media systems",
-     "why": "includes Slingbox and similar"
+     "why": "place-shifting devices"
     }
    ]
   },
@@ -547,77 +510,69 @@
    "name": "early and defunct network media players",
    "answers": [
     {
+     "name": "Logitech Revue",
+     "aliases": [
+      "Revue",
+      "Logitech Google TV"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Netgear NeoTV",
      "aliases": [
       "NeoTV",
-      "Netgear NeoTV Prime",
-      "NeoTV Max"
+      "NeoTV Prime",
+      "NTV300"
      ],
      "depth": "mid"
+    },
+    {
+     "name": "Nexus Q",
+     "aliases": [
+      "Google Nexus Q"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple TV (1st generation)",
+     "aliases": [
+      "Apple TV 1st gen",
+      "Apple TV 1",
+      "Apple TV Take Two",
+      "Apple TV original"
+     ],
+     "depth": "deep"
     },
     {
      "name": "Vudu Box",
      "aliases": [
       "Vudu",
-      "Vudu set-top box",
-      "Vudu HD box"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Hauppauge MediaMVP",
-     "aliases": [
-      "MediaMVP",
-      "Hauppauge MVP"
+      "Vudu Set Top Box",
+      "Vudu XL"
      ],
      "depth": "deep"
     },
     {
-     "name": "Netgear Digital Entertainer Elite",
+     "name": "Sony Internet Player with Google TV",
      "aliases": [
-      "Digital Entertainer Elite",
-      "Netgear EVA9150",
-      "EVA9150"
+      "Sony NSZ-GT1",
+      "NSZ-GT1",
+      "Sony Google TV box"
      ],
      "depth": "deep"
     },
     {
-     "name": "Philips Streamium",
+     "name": "Vizio Co-Star",
      "aliases": [
-      "Streamium"
+      "Co-Star",
+      "Vizio Costar"
      ],
      "depth": "deep"
     },
     {
-     "name": "Sony Bravia Internet Video Link",
+     "name": "Akimbo",
      "aliases": [
-      "Bravia Internet Video Link",
-      "Sony BRAVIA Internet Link",
-      "DMX-NV1"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Linksys DMA2100",
-     "aliases": [
-      "Linksys Media Center Extender",
-      "DMA2100"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Pinnacle ShowCenter",
-     "aliases": [
-      "ShowCenter",
-      "Pinnacle ShowCenter 200"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Buffalo LinkTheater",
-     "aliases": [
-      "LinkTheater",
-      "Buffalo Link Theater"
+      "Akimbo Player"
      ],
      "depth": "deep"
     }
@@ -626,12 +581,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Digital media players",
-     "why": "covers historic network media players"
+     "why": "includes defunct players"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Set-top box",
-     "why": "historic set-top boxes"
+     "ref": "Category:Streaming media systems",
+     "why": "defunct streaming systems"
     }
    ]
   }

@@ -1,0 +1,41 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## string-matching-algorithm · Name a string matching algorithm
+- BLAST · ×1
+- Christian.Charras · ×1
+- DAFSA · ×1
+- DAWG · ×1
+- DFA · ×1
+- Fischer · ×1
+- ISBN · ×1
+- Introduction · ×1
+- Large · ×1
+- Other · ×1
+- Parsing · ×1
+- Postscript · ×1
+- Rope · ×1
+- Set-BOM · ×1
+- Sorting · ×1
+- Strings · ×1
+- Thierry.Lecroq · ×1
+- Trie · ×1
+- algorithm · ×1
+- algorithms · ×1
+- alphabet · ×1
+- arrays · ×1
+- bioinformatics · ×1
+- category · ×1
+- deterministic finite automaton · ×1
+- diacritical marks · ×1
+- fuzzy string searching · ×1
+- fuzzy" searches · ×1
+- ligatures · ×1
+- maximal exact matching · ×1
+- non-coding · ×1
+- powerset construction · ×1
+- regular expression · ×1
+- regular expressions · ×1
+- tags · ×1
+- text · ×1
+- variable-width encoding · ×1
+

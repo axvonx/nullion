@@ -5,7 +5,7 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Off-by-one
 - coin change | minimum coin change | coin change problem | change-making problem | making change (auto)
 - longest common subsequence | LCS (auto)
-- knapsack problem | knapsack | 0/1 knapsack | 0-1 knapsack (auto)
+- knapsack problem | knapsack | 0/1 knapsack | 0-1 knapsack | 0/1 Knapsack Problem (auto)
 - edit distance | minimum edit distance | Levenshtein distance | Levenshtein | Wagner-Fischer algorithm | Weighted edit distance (auto)
 - longest increasing subsequence | LIS (auto)
 
@@ -17,10 +17,10 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - sequence alignment | sequence alignment problem (auto)
 - traveling salesman problem | travelling salesman problem | TSP | traveling salesman (auto)
 - maximum subarray problem | Kadane's algorithm | maximum subarray (auto)
-- rod cutting | cut rod | rod cutting problem (auto)
+- rod cutting | cut rod | rod cutting problem | Cut (auto)
 - unbounded knapsack | unbounded 0-1 knapsack | unbounded knapsack problem (auto)
 - Floyd–Warshall | Floyd–Warshall algorithm (auto)
-- Bellman–Ford | Bellman–Ford algorithm (auto)
+- Bellman–Ford | Bellman–Ford algorithm | SPFA | Bellman (auto)
 - word break | word break problem (auto)
 - longest palindromic subsequence (auto)
 - optimal binary search tree | optimal BST | OBST (auto)
@@ -39,12 +39,19 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 ## Memory leak
 - integer partition (auto)
 - Viterbi algorithm | Viterbi (auto)
+- Multiple sequence alignment (auto)
+- Minimum Cost Path (auto)
+- Minimum Number of Jumps to Reach End (auto)
 
 ## Race condition
 - dynamic time warping | DTW (auto)
 - Needleman–Wunsch | Needleman-Wunsch algorithm (auto)
 - Smith–Waterman | Smith-Waterman algorithm (auto)
 - Baum–Welch algorithm (auto)
+- Shortest path in a DAG (auto)
+- Longest Alternating Subsequence (auto)
+- Maximum Size Square Sub-matrix with All 1s (auto)
+- RNA secondary structure prediction | RNA structure prediction (auto)
 
 ## Heisenbug
 - optimal polygon triangulation (auto)
@@ -73,13 +80,24 @@ id: dynamic-programming-problem · domain: data-graphics-algorithms · status: a
 - Warshall's algorithm (auto)
 - word wrap problem (auto)
 - longest repeating subsequence (auto)
+- Seam carving (auto)
+- Count Number of Ways to Cover a Distance (auto)
+- Friends Pairing Problem (auto)
+- Gold Mine Problem (auto)
+- Maximum Sum Rectangle in a 2D Matrix (auto)
+- Minimum Insertions to Form a Palindrome (auto)
+- Ruzzo–Tompa algorithm (auto)
 
 ## Bit Flip
 - Knuth–Plass line breaking algorithm | Knuth–Plass algorithm
   note: Donald Knuth and Michael Plass's 1981 paper 'Breaking Paragraphs into Lines' describes TeX's total-fit algorithm, which uses dynamic programming to choose line breaks for a whole paragraph at once and still sets TeX's paragraphs today.
 
 ## Inbox
-- Multiple sequence alignment (suggested: leak)
 - Binomial coefficient (suggested: race)
-- Shortest path in a DAG (suggested: race)
-- Seam carving (suggested: heisenbug)
+- Approximate string matching (suggested: leak)
+- Fibonacci sequence (suggested: off-by-one)
+- Optimal stopping (suggested: race)
+- Shortest path problem (suggested: npe)
+- Shortest path (suggested: npe)
+- Wrapping (suggested: race)
+- Fibonacci numbers | fib (suggested: npe)

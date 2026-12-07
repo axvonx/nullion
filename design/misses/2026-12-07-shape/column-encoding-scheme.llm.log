@@ -1,0 +1,211 @@
+--- gemini call, 15s, exit 0, prompt 1460 chars, stdout 4204 chars
+", "member": false, "name": "Binary Protocol Extensions", "tier": "off-by-one", "why": "A protocol documentation heading, not a column encoding scheme."},
+  {"guess": "Binary encoding", "member": false, "name": "Binary encoding", "tier": "off-by-one", "why": "A generic data representation rather than a specific named column-store encoding scheme."},
+  {"guess": "Byte dictionary", "member": true, "name": "Byte dictionary", "tier": "race", "why": "Amazon Redshift's BYTEDICT column encoding that maps unique values to 1-byte indices."},
+  {"guess": "CHECK DATABASE", "member": false, "name": "CHECK DATABASE", "tier": "off-by-one", "why": "A SQL maintenance statement, not a column encoding scheme."},
+  {"guess": "CHECK GRANT", "member": false, "name": "CHECK GRANT", "tier": "off-by-one", "why": "A SQL statement, not a column encoding scheme."},
+  {"guess": "CHECK TABLE", "member": false, "name": "CHECK TABLE", "tier": "off-by-one", "why": "A SQL maintenance statement, not a column encoding scheme."},
+  {"guess": "CREATE Overview", "member": false, "name": "CREATE Overview", "tier": "off-by-one", "why": "A documentation heading, not a column encoding scheme."},
+  {"guess": "CREATE TABLE", "member": false, "name": "CREATE TABLE", "tier": "off-by-one", "why": "A SQL DDL statement, not a column encoding scheme."},
+  {"guess": "Choosing between LZ4", "member": false, "name": "Choosing between LZ4", "tier": "off-by-one", "why": "A documentation heading, not a column encoding scheme."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1530 chars, stdout 4281 chars
+ss": "Dev Develop", "member": false, "name": "Dev Develop", "tier": "", "why": "This is navigation/UI text, not a column encoding scheme."},
+  {"guess": "Developer Guide Sub-Projects", "member": false, "name": "Developer Guide Sub-Projects", "tier": "", "why": "This is a documentation heading, not a column encoding scheme."},
+  {"guess": "Direct", "member": true, "name": "Direct", "tier": "heisenbug", "why": "Direct encoding is a named integer encoding scheme in Apache ORC."},
+  {"guess": "Distributed DDL", "member": false, "name": "Distributed DDL", "tier": "", "why": "This is a distributed query execution feature, not a column encoding scheme."},
+  {"guess": "Doc Documentation", "member": false, "name": "Doc Documentation", "tier": "", "why": "This is navigation/UI text, not a column encoding scheme."},
+  {"guess": "Document Conventions", "member": false, "name": "Document Conventions", "tier": "", "why": "This is a documentation section, not a column encoding scheme."},
+  {"guess": "Documentation", "member": false, "name": "Documentation", "tier": "", "why": "This is a general term/navigation link, not a column encoding scheme."},
+  {"guess": "Documentation Overview Motivation", "member": false, "name": "Documentation Overview Motivation", "tier": "", "why": "This is a documentation heading, not a column encoding scheme."},
+  {"guess": "EXECUTE AS", "member": false, "name": "EXECUTE AS", "tier": "", "why": "This is a SQL clause/statement, not a column encoding scheme."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1613 chars, stdout 4642 chars
+FORMATION_SCHEMA", "member": false, "name": "INFORMATION_SCHEMA", "tier": "off-by-one", "why": "A SQL standard metadata schema, not a column encoding scheme."},
+  {"guess": "INSERT INTO", "member": false, "name": "INSERT INTO", "tier": "off-by-one", "why": "A SQL statement, not a column encoding scheme."},
+  {"guess": "INTEGER", "member": false, "name": "INTEGER", "tier": "off-by-one", "why": "A data type, not a column encoding scheme."},
+  {"guess": "INTEGER/INT", "member": false, "name": "INTEGER/INT", "tier": "off-by-one", "why": "A data type name, not a column encoding scheme."},
+  {"guess": "It allows readers to seek in to a stream", "member": false, "name": "It allows readers to seek in to a stream", "tier": "off-by-one", "why": "A sentence fragment from documentation rather than a named encoding scheme."},
+  {"guess": "It does not require padding the stream to the cipher length", "member": false, "name": "It does not require padding the stream to the cipher length", "tier": "off-by-one", "why": "A sentence fragment from documentation rather than a named encoding scheme."},
+  {"guess": "Join . Only supported the default compression", "member": false, "name": "Join . Only supported the default compression", "tier": "off-by-one", "why": "A documentation note fragment rather than a named encoding scheme."},
+  {"guess": "LZO", "member": false, "name": "LZO", "tier": "off-by-one", "why": "A general-purpose byte compressor, which is explicitly excluded by the prompt."}
+]
+```
+
+
+!!! attempt 1 rejected: ValueError: 'Encodings | Parquet Parquet Documentation': name must not contain '|'
+--- gemini call, 17s, exit 0, prompt 1786 chars, stdout 4289 chars
+Home", "tier": "", "why": "Navigation label rather than a column encoding scheme."},
+  {"guess": "INFORMATION_SCHEMA", "member": false, "name": "INFORMATION_SCHEMA", "tier": "", "why": "SQL metadata schema rather than a column encoding scheme."},
+  {"guess": "INSERT INTO", "member": false, "name": "INSERT INTO", "tier": "", "why": "SQL statement rather than a column encoding scheme."},
+  {"guess": "INTEGER", "member": false, "name": "INTEGER", "tier": "", "why": "Data type rather than a column encoding scheme."},
+  {"guess": "INTEGER/INT", "member": false, "name": "INTEGER/INT", "tier": "", "why": "Data type rather than a column encoding scheme."},
+  {"guess": "It allows readers to seek in to a stream", "member": false, "name": "It allows readers to seek in to a stream", "tier": "", "why": "Documentation sentence fragment rather than a column encoding scheme."},
+  {"guess": "It does not require padding the stream to the cipher length", "member": false, "name": "It does not require padding the stream to the cipher length", "tier": "", "why": "Documentation sentence fragment rather than a column encoding scheme."},
+  {"guess": "Join . Only supported the default compression", "member": false, "name": "Join . Only supported the default compression", "tier": "", "why": "Documentation sentence fragment rather than a column encoding scheme."},
+  {"guess": "LZO", "member": false, "name": "LZO", "tier": "", "why": "General-purpose byte compressor, which is excluded by the prompt."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1462 chars, stdout 4422 chars
+e", "member": false, "name": "Original data value", "tier": "off-by-one", "why": "A generic phrase, not a named column encoding scheme."},
+  {"guess": "Original value", "member": false, "name": "Original value", "tier": "off-by-one", "why": "A generic phrase, not a named column encoding scheme."},
+  {"guess": "PARALLEL WITH", "member": false, "name": "PARALLEL WITH", "tier": "off-by-one", "why": "A SQL syntax clause, not a column encoding scheme."},
+  {"guess": "Presentations Spark Summit 2020", "member": false, "name": "Presentations Spark Summit 2020", "tier": "off-by-one", "why": "A conference presentation listing, not a column encoding scheme."},
+  {"guess": "Privacy", "member": false, "name": "Privacy", "tier": "off-by-one", "why": "A general topic or policy page, not a column encoding scheme."},
+  {"guess": "Protocol Buffers", "member": false, "name": "Protocol Buffers", "tier": "off-by-one", "why": "A general-purpose data serialization format, not a column-store encoding scheme."},
+  {"guess": "REPLACE TABLE", "member": false, "name": "REPLACE TABLE", "tier": "off-by-one", "why": "A SQL DDL statement, not a column encoding scheme."},
+  {"guess": "RFC 8452", "member": false, "name": "RFC 8452", "tier": "off-by-one", "why": "An IETF specification for AES-GCM-SIV encryption, not a column encoding scheme."},
+  {"guess": "ROW POLICY", "member": false, "name": "ROW POLICY", "tier": "off-by-one", "why": "A SQL row-level security feature, not a column encoding scheme."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1530 chars, stdout 4332 chars
+tructured types", "tier": "", "why": "This is a data type category, not a column encoding scheme."},
+  {"guess": "Server Settings", "member": false, "name": "Server Settings", "tier": "", "why": "This is a documentation heading, not a column encoding scheme."},
+  {"guess": "Session Settings", "member": false, "name": "Session Settings", "tier": "", "why": "This is a documentation heading, not a column encoding scheme."},
+  {"guess": "Set . Only supported the default compression", "member": false, "name": "Set . Only supported the default compression", "tier": "", "why": "This is a sentence fragment from documentation, not a column encoding scheme."},
+  {"guess": "Short Repeat", "member": true, "name": "Short Repeat", "tier": "heisenbug", "why": "A named integer sub-encoding in Apache ORC's RLEv2 specification."},
+  {"guess": "Signed Original", "member": false, "name": "Signed Original", "tier": "", "why": "Not a recognized column encoding scheme."},
+  {"guess": "Skip to main content", "member": false, "name": "Skip to main content", "tier": "", "why": "This is a web accessibility navigation link, not a column encoding scheme."},
+  {"guess": "Special Data Types", "member": false, "name": "Special Data Types", "tier": "", "why": "This is a documentation heading, not a column encoding scheme."},
+  {"guess": "Specialized Codecs", "member": false, "name": "Specialized Codecs", "tier": "", "why": "This is a documentation category heading, not a specific column encoding scheme."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1543 chars, stdout 4462 chars
+e."},
+  {"guess": "United States of America", "member": false, "name": "United States of America", "tier": "heisenbug", "why": "A country, not a column encoding scheme."},
+  {"guess": "Unsigned Original", "member": false, "name": "Unsigned Original", "tier": "heisenbug", "why": "A table header or descriptive phrase rather than a named column encoding scheme."},
+  {"guess": "User Defined Functions", "member": false, "name": "User Defined Functions", "tier": "heisenbug", "why": "A database programmability feature rather than a column encoding scheme."},
+  {"guess": "Vector search with quantized codecs", "member": false, "name": "Vector search with quantized codecs", "tier": "heisenbug", "why": "A documentation or article title rather than a single named column encoding scheme."},
+  {"guess": "Venezuela", "member": false, "name": "Venezuela", "tier": "heisenbug", "why": "A country, not a column encoding scheme."},
+  {"guess": "View a markdown version of this page", "member": false, "name": "View a markdown version of this page", "tier": "heisenbug", "why": "Documentation UI action text rather than a column encoding scheme."},
+  {"guess": "View all formats", "member": false, "name": "View all formats", "tier": "heisenbug", "why": "Documentation UI action text rather than a column encoding scheme."},
+  {"guess": "Width in Bits", "member": false, "name": "Width in Bits", "tier": "heisenbug", "why": "A table column header or attribute rather than a named column encoding scheme."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1635 chars, stdout 4829 chars
+ "why": "This describes an encryption mode rather than a column encoding scheme."},
+  {"guess": "encryption", "member": false, "name": "encryption", "tier": "off-by-one", "why": "Encryption is a general security concept, not a column encoding scheme."},
+  {"guess": "encryption variant 1..N", "member": false, "name": "encryption variant 1..N", "tier": "off-by-one", "why": "This is a generic placeholder description, not a named column encoding scheme."},
+  {"guess": "footer", "member": false, "name": "footer", "tier": "off-by-one", "why": "A footer is a file format section, not a column encoding scheme."},
+  {"guess": "histogram_metric_log", "member": false, "name": "histogram_metric_log", "tier": "off-by-one", "why": "This is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "https://en.wikipedia.org/wiki/Incremental_encoding", "member": false, "name": "https://en.wikipedia.org/wiki/Incremental_encoding", "tier": "off-by-one", "why": "This is a URL rather than the name of a column encoding scheme."},
+  {"guess": "https://en.wikipedia.org/wiki/LEB128", "member": false, "name": "https://en.wikipedia.org/wiki/LEB128", "tier": "off-by-one", "why": "This is a URL rather than the name of a column encoding scheme."},
+  {"guess": "https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128)", "member": false, "name": "https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128)", "tier": "off-by-one", "why": "This is a URL rather than the name of a column encoding scheme."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1620 chars, stdout 4610 chars
+.asynchronous_loader", "member": false, "name": "system.asynchronous_loader", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.asynchronous_metric_log", "member": false, "name": "system.asynchronous_metric_log", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.asynchronous_metrics", "member": false, "name": "system.asynchronous_metrics", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.azure_queue_log", "member": false, "name": "system.azure_queue_log", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.azure_queue_metadata", "member": false, "name": "system.azure_queue_metadata", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.azure_queue_metadata_cache", "member": false, "name": "system.azure_queue_metadata_cache", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.azure_queue_settings", "member": false, "name": "system.azure_queue_settings", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.background_schedule_pool", "member": false, "name": "system.background_schedule_pool", "tier": "heisenbug", "why": "A ClickHouse system table, not a column encoding scheme."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1581 chars, stdout 4149 chars
+"member": false, "name": "system.crash_log", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.current_roles", "member": false, "name": "system.current_roles", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.dashboards", "member": false, "name": "system.dashboards", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.data_skipping_index_types", "member": false, "name": "system.data_skipping_index_types", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.data_skipping_indices", "member": false, "name": "system.data_skipping_indices", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.data_type_families", "member": false, "name": "system.data_type_families", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.database_engines", "member": false, "name": "system.database_engines", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.database_replicas", "member": false, "name": "system.database_replicas", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.databases", "member": false, "name": "system.databases", "tier": null, "why": "ClickHouse system table, not a column encoding scheme."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1641 chars, stdout 4192 chars
+ess": "system.enabled_roles", "member": false, "name": "system.enabled_roles", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.error_log", "member": false, "name": "system.error_log", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.errors", "member": false, "name": "system.errors", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.events", "member": false, "name": "system.events", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.fail_points", "member": false, "name": "system.fail_points", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.filesystem_cache", "member": false, "name": "system.filesystem_cache", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.filesystem_cache_log", "member": false, "name": "system.filesystem_cache_log", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.filesystem_cache_settings", "member": false, "name": "system.filesystem_cache_settings", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.filesystem_read_prefetches_log", "member": false, "name": "system.filesystem_read_prefetches_log", "tier": "", "why": "ClickHouse system table, not a column encoding scheme."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1630 chars, stdout 4232 chars
+e."},
+  {"guess": "system.kafka_consumers", "member": false, "name": "system.kafka_consumers", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.keeper_changelogs", "member": false, "name": "system.keeper_changelogs", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.keeper_cluster", "member": false, "name": "system.keeper_cluster", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.keeper_snapshots", "member": false, "name": "system.keeper_snapshots", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.keywords", "member": false, "name": "system.keywords", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.licenses", "member": false, "name": "system.licenses", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.macros", "member": false, "name": "system.macros", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.masking_policies", "member": false, "name": "system.masking_policies", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.merge_tree_settings", "member": false, "name": "system.merge_tree_settings", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1569 chars, stdout 3748 chars
+"member": false, "name": "system.primes", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.privileges", "member": false, "name": "system.privileges", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.processes", "member": false, "name": "system.processes", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.processors_profile_log", "member": false, "name": "system.processors_profile_log", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.projection_parts", "member": false, "name": "system.projection_parts", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.projection_parts_columns", "member": false, "name": "system.projection_parts_columns", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.projections", "member": false, "name": "system.projections", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.query_cache", "member": false, "name": "system.query_cache", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.query_condition_cache", "member": false, "name": "system.query_condition_cache", "why": "ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.query_log", "member": false, "name": "system.query_log", "why": "ClickHouse system table, not a column encoding scheme."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1605 chars, stdout 4170 chars
+policies", "member": false, "name": "system.row_policies", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.s3_queue_metadata", "member": false, "name": "system.s3_queue_metadata", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.s3_queue_settings", "member": false, "name": "system.s3_queue_settings", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.s3queue_log", "member": false, "name": "system.s3queue_log", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.s3queue_metadata_cache", "member": false, "name": "system.s3queue_metadata_cache", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.scheduler", "member": false, "name": "system.scheduler", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.schema_inference_cache", "member": false, "name": "system.schema_inference_cache", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.server_settings", "member": false, "name": "system.server_settings", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.session_log", "member": false, "name": "system.session_log", "tier": "", "why": "A ClickHouse system table, not a column encoding scheme."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1576 chars, stdout 4324 chars
+ce_log", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.transactions", "member": false, "name": "system.transactions", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.transactions_info_log", "member": false, "name": "system.transactions_info_log", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.unicode", "member": false, "name": "system.unicode", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.user_defined_functions", "member": false, "name": "system.user_defined_functions", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.user_directories", "member": false, "name": "system.user_directories", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.user_processes", "member": false, "name": "system.user_processes", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.users", "member": false, "name": "system.users", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."},
+  {"guess": "system.view_refreshes", "member": false, "name": "system.view_refreshes", "tier": null, "why": "It is a ClickHouse system table, not a column encoding scheme."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1494 chars, stdout 3359 chars
+ as a byte", "member": false, "name": "the bitwidth of each miniblock is stored as a byte", "tier": "off-by-one", "why": "It is a specification sentence fragment rather than a named column encoding scheme."},
+  {"guess": "the first value is stored as a zigzag ULEB128 int", "member": false, "name": "the first value is stored as a zigzag ULEB128 int", "tier": "off-by-one", "why": "It is a specification sentence fragment rather than a named column encoding scheme."},
+  {"guess": "the total value count is stored as a ULEB128 int", "member": false, "name": "the total value count is stored as a ULEB128 int", "tier": "off-by-one", "why": "It is a specification sentence fragment rather than a named column encoding scheme."},
+  {"guess": "unencrypted masked", "member": false, "name": "unencrypted masked", "tier": "off-by-one", "why": "It is not a named column encoding scheme."},
+  {"guess": "user_query_log", "member": false, "name": "user_query_log", "tier": "off-by-one", "why": "It is a database log table or setting name, not a column encoding scheme."},
+  {"guess": "vector_search_use_quantized_codes", "member": false, "name": "vector_search_use_quantized_codes", "tier": "off-by-one", "why": "It is a configuration setting flag, not a column encoding scheme."},
+  {"guess": "zxc compression algorithm", "member": false, "name": "zxc compression algorithm", "tier": "off-by-one", "why": "General-purpose compression algorithms are excluded and it is not a named column encoding scheme."}
+]
+
+

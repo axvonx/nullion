@@ -1,0 +1,77 @@
+# Missed-guess triage: sorting-algorithm.md (2026-12-07)
+
+## sorting-algorithm · Name a sorting algorithm
+
+- CPU (×1): not an answer: A processor, not a sorting algorithm.
+- Dictionary of Algorithms and Data Structures (×1): not an answer: A reference work (NIST), not a sorting algorithm.
+- ENIAC (×1): not an answer: An early computer, not a sorting algorithm.
+- Forgot CalNet ID or Passphrase? (×1): not an answer: Login page text, not a sorting algorithm.
+- Help desk information (×1): not an answer: Page text, not a sorting algorithm.
+- Hide HELP (×1): not an answer: Page text, not a sorting algorithm.
+- ISBN (×1): not an answer: A book identifier, not a sorting algorithm.
+- J sort (×1): **to the Inbox** (judge unsure) as J sort (heisenbug): I do not recognise a sorting algorithm by this name.
+- JDK1.3 (×1): not an answer: A Java version, not a sorting algorithm.
+- JDK7 (×1): not an answer: A Java version, not a sorting algorithm.
+- Manage my CalNet account (×1): not an answer: Page text, not a sorting algorithm.
+- NET (×1): not an answer: A framework or technology name, not a sorting algorithm.
+- PEB (×1): not an answer: The Windows Process Environment Block, not a sorting algorithm.
+- STL (×1): not an answer: The C++ Standard Template Library, a library rather than an algorithm.
+- Show HELP below (×1): not an answer: Page text, not a sorting algorithm.
+- Special Purpose Accounts (×1): not an answer: Page text, not a sorting algorithm.
+- Sponsored Guest Sign In (×1): not an answer: Page text, not a sorting algorithm.
+- String-searching (×1): not an answer: String search algorithms do not sort.
+- UNIVAC (×1): not an answer: An early computer, not a sorting algorithm.
+- algorithmic paradigms (×1): not an answer: A general category of algorithm design, not a sorting algorithm.
+- amount (×1): not an answer: Not a sorting algorithm.
+- approximate sorting (×1): **to the Inbox** (judge unsure) as Approximate sorting (race): A term from the literature on sorting problems, but I cannot tell whether it names a specific algorithm.
+- best (×1): not an answer: Not a sorting algorithm.
+- bottom-up merge sort (×1): **to the Inbox** as Bottom-up merge sort (race): A well-known iterative variant of merge sort.
+- comparison sorts (×1): not an answer: A category of sorting algorithms, not a single named algorithm.
+- computer science (×1): not an answer: A field of study, not a sorting algorithm.
+- decrease-and-conquer (×1): not an answer: A design paradigm, not a named sorting algorithm.
+- discuss (×1): not an answer: An ordinary verb, not an algorithm.
+- distributed algorithm (×1): not an answer: A broad category, not a specific sorting algorithm.
+- distribution sorts (×1): not an answer: A class of sorts, not a single named algorithm.
+- divide-and-conquer (×1): not an answer: A design paradigm, not a named sorting algorithm.
+- divide-and-conquer algorithm (×1): not an answer: A generic category, not a specific sorting algorithm.
+- divide-and-conquer algorithms (×1): not an answer: A generic category, not a specific sorting algorithm.
+- embedded systems (×1): not an answer: A type of computer system, not an algorithm.
+- external sorting (×1): not an answer: A class of problems and methods, not one named algorithm.
+- heap (×1): not an answer: A data structure; the sorting algorithm is heapsort.
+- heaps (×1): not an answer: A data structure, not a sorting algorithm.
+- https://www.nist.gov/dads/HTML/sort.html (×1): not an answer: A URL to a reference page, not an algorithm name.
+- hybrid (×1): not an answer: A generic adjective, not a named algorithm.
+- hybrid algorithm (×1): not an answer: A generic category, not a specific named sorting algorithm.
+- key (×1): not an answer: A generic term for sort keys, not an algorithm.
+- keys (×1): not an answer: A generic term for sort keys, not an algorithm.
+- least significant digit (×1): not an answer: A description of a technique used in radix sort, not a named algorithm.
+- lexicographical order (×1): not an answer: An ordering, not a sorting algorithm.
+- list (×1): not an answer: A data structure, not a sorting algorithm.
+- locality of reference (×1): not an answer: A memory-access concept, not a sorting algorithm.
+- loginProviders (×1): not an answer: A code identifier, not an algorithm.
+- loginSidePanel (×1): not an answer: A code identifier, not an algorithm.
+- longest increasing subsequences (×1): not an answer: A problem about subsequences, not a sorting algorithm.
+- median (×1): not an answer: A statistic; median-finding is selection, not sorting.
+- median of medians (×1): not an answer: It is a pivot-selection method for finding order statistics, not a sorting algorithm.
+- merge (×1): the model's name 'Merge sort' is already in the bank: Shorthand for merge sort, a standard comparison-based sorting algorithm.
+- most significant digit (×1): the model's name 'MSD radix sort' is already in the bank: Most significant digit radix sort is a named non-comparison sorting algorithm.
+- operating system kernels (×1): not an answer: A category of software, not a sorting algorithm.
+- order (×1): not an answer: A generic word for the result of sorting, not a named algorithm.
+- parallel machine (×1): not an answer: A computational model, not a sorting algorithm.
+- q sort (×1): the model's name 'Quicksort' is already in the bank: Common shorthand for quicksort, a standard sorting algorithm.
+- random-access machine (×1): not an answer: A computational model of computation, not a sorting algorithm.
+- randomized algorithms (×1): not an answer: A broad category of algorithms, not a named sorting algorithm.
+- relational database (×1): not an answer: A data storage system, not a sorting algorithm.
+- search (×1): not an answer: A general operation or problem class, not a sorting algorithm.
+- selection algorithm (×1): not an answer: A generic class of algorithms for finding the k-th element, not a named sort.
+- self-balancing binary search tree (×1): not an answer: A data structure, not a sorting algorithm, though it can be used for sorting.
+- sequential access (×1): not an answer: A data access pattern, not a sorting algorithm.
+- shuffling algorithm (×1): not an answer: A generic class of permutation algorithms; Fisher–Yates is a shuffle, not a sort.
+- sorting (×1): not an answer: The generic task, not a specific named algorithm.
+- sports (×1): not an answer: Unrelated to sorting algorithms.
+- stable (×1): not an answer: A property of sorting algorithms, not a named algorithm.
+- stable sorting algorithms (×1): not an answer: A category of sorting algorithms, not a single named instance.
+- swapping positions (×1): not an answer: An operation used by some sorts, not a named sorting algorithm.
+- time–space tradeoffs (×1): not an answer: A general complexity concept, not a sorting algorithm.
+- tournament system (×1): the model's name 'Tournament sort' is already in the bank: Tournament sort is a real heap-based sorting algorithm, but the guess says 'system', so a reviewer should decide.
+- upper and lower bounds (×1): not an answer: Complexity-analysis concept, not a sorting algorithm.

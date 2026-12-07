@@ -1,0 +1,714 @@
+# Missed-guess triage: acpi-table.md (2026-12-06)
+
+## acpi-table · Name an ACPI table
+
+- - MPST Platform Communication Channel Identifier (×1): the model's name 'MPST' is already in the bank: MPST (Memory Power State Table) is a real ACPI table, though the guess adds a field name.
+- - Memory Power Node Count (×1): not an answer: This is a field inside the MPST table, not a table.
+- - Memory Power Node Structure [Memory Power Node Count] (×1): not an answer: This is a structure inside the MPST table, not a table.
+- - Memory Power State Characteristics Count (×1): not an answer: This is a field inside the MPST table, not a table.
+- - Memory Power State Characteristics Structure [m] (×1): not an answer: This is a structure inside the MPST table, not a table.
+- - Number of PCC descriptors (×1): not an answer: This is a field count, not a table.
+- - Number of RAS2 Parameter Blocks (×1): not an answer: This is a field inside the RAS2 table, not a table.
+- - RAS2 Platform Communication Channel (×1): the model's name 'RAS2' is already in the bank: RAS2 is a real ACPI table, though the guess adds descriptive words.
+- - RASF Platform Communication Channel Identifier (×1): the model's name 'RASF' is already in the bank: RASF (RAS Feature Table) is a real ACPI table, though the guess adds descriptive words.
+- - Set RAS Capabilities Status (×1): not an answer: This is a RAS command or status, not a table.
+- 0x7F-Functional Fixed Hardware (×1): not an answer: This is an address space ID, not a table.
+- 10. Power Source and Power Meter Devices (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 12. ACPI Embedded Controller Interface Specification (×1): not an answer: This is a companion specification document, not a table.
+- 13. ACPI System Management Bus Interface Specification (×1): not an answer: This is a companion specification document, not a table.
+- 14. Platform Communications Channel (×1): the model's name 'PCCT' is already in the bank: PCCT (Platform Communications Channel Table) is a real ACPI table.
+- 15. System Address Map Interfaces (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 17. Non-Uniform Memory Access (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 18. ACPI Platform Error Interfaces (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 19. ACPI Source Language (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 2-PCI Configuration Space (×1): not an answer: This is a configuration space concept, not a table.
+- 20. ACPI Machine Language (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 21. ACPI Data Tables and Table Definition Language (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 4. ACPI Hardware Specification (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 5. ACPI Software Programming Model (×1): not an answer: This is a chapter of the ACPI specification, not a table.
+- 5.1. Overview of the System Description Table Architecture (×1): not an answer: This is a section of the ACPI specification, not a table.
+- 5.1.1. Address Space Translation (×1): not an answer: This is a spec section on address translation, not a table.
+- 5.2. ACPI System Description Tables (×1): not an answer: This is a section heading for a group of tables, not a single named table.
+- 5.2.1. Reserved Bits and Fields (×1): not an answer: This is a spec section on reserved bits, not a table.
+- 5.2.1.1. Reserved Bits and Software Components (×1): not an answer: This is a spec subsection on reserved bits, not a table.
+- 5.2.1.2. Reserved Values and Software Components (×1): not an answer: This is a spec subsection on reserved values, not a table.
+- 5.2.1.3. Reserved Hardware Bits and Software Components (×1): not an answer: This is a spec subsection on reserved hardware bits, not a table.
+- 5.2.1.4. Ignored Hardware Bits and Software Components (×1): not an answer: This is a spec subsection on ignored hardware bits, not a table.
+- 5.2.10. Firmware ACPI Control Structure (×1): the model's name 'FACS' is already in the bank: FACS is a real ACPI table identified by the signature FACS, though it is less often recalled than DSDT or FADT.
+- 5.2.11. Definition Blocks (×1): not an answer: This is a section heading for table types, not a single named table.
+- 5.2.11.1. Differentiated System Description Table (×1): the model's name 'DSDT' is already in the bank: DSDT is the main ACPI table with the signature DSDT and is the one most people would name.
+- 5.2.11.2. Secondary System Description Table (×1): the model's name 'SSDT' is already in the bank: SSDT is a real ACPI table with the signature SSDT, commonly known from ACPI material.
+- 5.2.11.3. Persistent System Description Table (×1): the model's name 'PSDT' is already in the bank: PSDT is a real but obscure ACPI table with the signature PSDT.
+- 5.2.12. Multiple APIC Description Table (×1): the model's name 'MADT' is already in the bank: MADT is a real ACPI table with the signature APIC, widely known among OS and firmware developers.
+- 5.2.12.10. Local SAPIC Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.11. Platform Interrupt Source Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.12. Processor Local x2APIC Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.13. Local x2APIC NMI Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.14. GIC CPU Interface (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.15. GIC Distributor (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.16. GIC MSI Frame Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.17. GIC Redistributor (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.18. GIC Interrupt Translation Service (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.19. Multiprocessor Wakeup Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.2. Processor Local APIC Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.3. I/O APIC Structure (×1): not an answer: This is a subtable entry within the MADT, not a standalone table.
+- 5.2.12.4. Platforms with APIC and Dual 8259 Support (×1): not an answer: A MADT flag description section, not a table with its own signature.
+- 5.2.12.5. Interrupt Source Override Structure (×1): not an answer: A MADT subtable structure, not a standalone table with a signature.
+- 5.2.12.6. Non-Maskable Interrupt (×1): not an answer: A MADT subtable section, not a table with a signature.
+- 5.2.12.7. Local APIC NMI Structure (×1): not an answer: A MADT subtable structure, not a standalone table with a signature.
+- 5.2.12.8. Local APIC Address Override Structure (×1): not an answer: A MADT subtable structure, not a standalone table with a signature.
+- 5.2.12.9. I/O SAPIC Structure (×1): not an answer: A MADT subtable structure, not a standalone table with a signature.
+- 5.2.13. Global System Interrupts (×1): not an answer: A concept section, not a table with a signature.
+- 5.2.14. Smart Battery Table (×1): **to the Inbox** as Smart Battery Table (heisenbug): A real ACPI table with signature SBST, rarely recalled by name.
+- 5.2.15. Embedded Controller Boot Resources Table (×1): **to the Inbox** as Embedded Controller Boot Resources Table (race): A real ACPI table with signature ECDT, known mainly to firmware specialists.
+- 5.2.16. System Resource Affinity Table (×1): the model's name 'System Resource Affinity Table' is already in the bank: A real ACPI table with signature SRAT, used for NUMA topology.
+- 5.2.16.1. Processor Local APIC/SAPIC Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.16.2. Memory Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.16.3. Processor Local x2APIC Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.16.4. GICC Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.16.6. Generic Initiator Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.16.7. Generic Port Affinity Structure (×1): not an answer: An SRAT subtable structure, not a standalone table with a signature.
+- 5.2.17. System Locality Information Table (×1): the model's name 'System Locality Information Table' is already in the bank: A real ACPI table with signature SLIT, used for NUMA distances.
+- 5.2.18. Corrected Platform Error Polling Table (×1): the model's name 'Corrected Platform Error Polling Table' is already in the bank: A real ACPI table with signature CPEP, a rarely known RAS table.
+- 5.2.19. Maximum System Characteristics Table (×1): the model's name 'Maximum System Characteristics Table' is already in the bank: A real ACPI table with signature MSCT, very rarely recalled.
+- 5.2.19.1. Maximum Proximity Domain Information Structure (×1): not an answer: An MSCT subtable structure, not a standalone table with a signature.
+- 5.2.20. ACPI RAS Feature Table (×1): **to the Inbox** as ACPI RAS Feature Table (race): A real ACPI table with signature RASF, rarely recalled.
+- 5.2.20.1. RASF PCC Sub Channel Identifier (×1): not an answer: A field description within RASF, not a table with a signature.
+- 5.2.20.2. Using PCC registers (×1): not an answer: A procedural section, not a table with a signature.
+- 5.2.20.3. RASF Communication Channel (×1): not an answer: A section describing a channel, not a table with a signature.
+- 5.2.20.4. Platform RAS Capabilities (×1): not an answer: A section describing capabilities, not a table with a signature.
+- 5.2.20.5. Parameter Block (×1): not an answer: This is a subsection heading of the spec, not a table with its own signature.
+- 5.2.21. ACPI RAS2 Feature Table (×1): the model's name 'RAS2 Feature Table' is already in the bank: The RAS2 table is a real ACPI table identified by the signature RAS2.
+- 5.2.21.1. Common Definitions (×1): not an answer: This is a subsection of the RAS2 chapter, not a table.
+- 5.2.21.2. Memory RAS Features (×1): not an answer: This is a subsection of the RAS2 chapter, not a table.
+- 5.2.22. Memory Power State Table (×1): the model's name 'Memory Power State Table' is already in the bank: MPST is a real ACPI table identified by the signature MPST.
+- 5.2.22.1. MPST PCC Sub Channel (×1): not an answer: This is a subsection about a communication channel, not a table.
+- 5.2.22.10. Interaction with Memory Hot Plug (×1): not an answer: This is a subsection of the MPST chapter, not a table.
+- 5.2.22.11. OS Memory Allocation Considerations (×1): not an answer: This is a subsection of the MPST chapter, not a table.
+- 5.2.22.12. Platform Memory Topology Table (×1): **to the Inbox** as Platform Memory Topology Table (heisenbug): PMTT is a real ACPI table identified by the signature PMTT.
+- 5.2.22.2. Memory Power State (×1): not an answer: This is a subsection describing a state concept, not a table.
+- 5.2.22.3. Action Sequence (×1): not an answer: This is a subsection describing a procedure, not a table.
+- 5.2.22.4. Memory Power Node (×1): not an answer: This is a structure within the MPST chapter, not a table.
+- 5.2.22.5. Memory Power State Structure (×1): not an answer: This is a structure within the MPST chapter, not a table.
+- 5.2.22.6. Memory Power State Characteristics structure (×1): not an answer: This is a structure within the MPST chapter, not a table.
+- 5.2.22.7. Autonomous Memory Power Management (×1): not an answer: This is a subsection describing a feature, not a table.
+- 5.2.22.8. Handling BIOS Reserved Memory (×1): not an answer: This is a subsection describing behaviour, not a table.
+- 5.2.23. Boot Graphics Resource Table (×1): the model's name 'Boot Graphics Resource Table' is already in the bank: BGRT is a real ACPI table identified by the signature BGRT.
+- 5.2.24. Firmware Performance Data Table (×1): the model's name 'Firmware Performance Data Table' is already in the bank: FPDT is a real ACPI table identified by the signature FPDT.
+- 5.2.24.1. Performance Record Format (×1): not an answer: This is a subsection describing a record format, not a table.
+- 5.2.24.2. FPDT Performance Record Types (×1): not an answer: This is a subsection listing record types, not a table.
+- 5.2.24.3. Runtime Performance Record Types (×1): not an answer: This is a subsection listing record types, not a table.
+- 5.2.24.5. S3 Performance Table Pointer Record (×1): not an answer: This is a record within FPDT, not a standalone table.
+- 5.2.24.6. Firmware Basic Boot Performance Table (×1): **to the Inbox** as Firmware Basic Boot Performance Table (heisenbug): FBPT is a real ACPI table identified by the signature FBPT.
+- 5.2.24.7. Firmware Basic Boot Performance Data Record (×1): not an answer: This is a record within FPDT, not a table.
+- 5.2.24.8. S3 Performance Table (×1): not an answer: This is an FPDT record structure referenced by a pointer record, not a standalone table with its own signature.
+- 5.2.25. Generic Timer Description Table (×1): the model's name 'Generic Timer Description Table' is already in the bank: GTDT is a real ACPI table with signature GTDT.
+- 5.2.25.1. GT Block Structure (×1): not an answer: A structure inside the GTDT, not a table with its own signature.
+- 5.2.25.2. Arm Generic Watchdog Structure (×1): not an answer: A structure inside the GTDT, not a table with its own signature.
+- 5.2.26. NVDIMM Firmware Interface Table (×1): the model's name 'NVDIMM Firmware Interface Table' is already in the bank: NFIT is a real ACPI table with signature NFIT.
+- 5.2.26.10. NVDIMM Representation Format (×1): not an answer: A format section of the NFIT spec, not a table.
+- 5.2.26.2. System Physical Address (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.3. NVDIMM Region Mapping Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.4. Interleave Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.5. SMBIOS Management Information Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.6. NVDIMM Control Region Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.7. NVDIMM Block Data Window Region Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.8. Flush Hint Address Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.26.9. Platform Capabilities Structure (×1): not an answer: A structure within the NFIT, not a table with its own signature.
+- 5.2.27.1. Secure Device Structures (×1): not an answer: A structure section of the spec, not a table with its own signature.
+- 5.2.28. Heterogeneous Memory Attribute Table (×1): the model's name 'Heterogeneous Memory Attribute Table' is already in the bank: HMAT is a real ACPI table with signature HMAT.
+- 5.2.28.2. Memory Side Cache Overview (×1): not an answer: An overview section of the HMAT spec, not a table.
+- 5.2.28.3. Memory Proximity Domain Attributes Structure (×1): not an answer: A structure within the HMAT, not a table with its own signature.
+- 5.2.28.5. Memory Side Cache Information Structure (×1): not an answer: A structure within the HMAT, not a table with its own signature.
+- 5.2.29. Platform Debug Trigger Table (×1): the model's name 'Platform Debug Trigger Table' is already in the bank: PDTT is a real ACPI table with signature PDTT.
+- 5.2.29.1. PDTT PCC Sub Channel (×1): not an answer: A structure within the PDTT, not a table with its own signature.
+- 5.2.29.2. PDTT PCC Trigger Order (×1): not an answer: A structure or section within the PDTT, not a table with its own signature.
+- 5.2.3. Address Format 5.2.3.1. Functional Fixed Hardware (×1): not an answer: A garbled section heading, not a table with its own signature.
+- 5.2.3.1. Functional Fixed Hardware (×1): not an answer: A section of the FADT spec, not a table with its own signature.
+- 5.2.3.2. Generic Address Structure (×1): not an answer: A structure used within ACPI tables, not a table with its own signature.
+- 5.2.30. Processor Properties Topology Table (×1): the model's name 'Processor Properties Topology Table' is already in the bank: PPTT is a real ACPI table with signature PPTT.
+- 5.2.30.1. Processor hierarchy node structure (×1): not an answer: A substructure inside the PPTT table, not a table itself.
+- 5.2.30.2. Cache Type Structure (×1): not an answer: A substructure inside the PPTT table, not a table itself.
+- 5.2.31. Platform Health Assessment Table (×1): the model's name 'Platform Health Assessment Table' is already in the bank: The PHAT table, signature PHAT, defined in the ACPI spec.
+- 5.2.31.1. Platform Health Assessment Record Format (×1): not an answer: A record format within PHAT, not a table.
+- 5.2.31.2. Platform Health Assessment Record Type Format (×1): not an answer: A record format within PHAT, not a table.
+- 5.2.31.3. Firmware Version Data Record Structure (×1): not an answer: A record structure within PHAT, not a table.
+- 5.2.31.4. Firmware Health Data Record Structure (×1): not an answer: A record structure within PHAT, not a table.
+- 5.2.31.5. Reset Reason Health Record (×1): not an answer: A record within PHAT, not a table.
+- 5.2.32. Virtual I/O Translation (×1): the model's name 'Virtual I/O Translation Table' is already in the bank: The VIOT table, signature VIOT, defined in the ACPI spec.
+- 5.2.32.1. Virtual I/O Translation (×1): the model's name 'Virtual I/O Translation Table' is already in the bank: Same VIOT table, signature VIOT, as the 5.2.32 entry.
+- 5.2.32.2. VIOT Node Structures (×1): not an answer: Node structures inside VIOT, not a table.
+- 5.2.32.3. PCI Range Node Structure (×1): not an answer: A node structure inside VIOT, not a table.
+- 5.2.32.4. Single MMIO Endpoint Node Structure (×1): not an answer: A node structure inside VIOT, not a table.
+- 5.2.32.5. virtio-iommu based on virtio-pci Node Structure (×1): not an answer: A node structure inside VIOT, not a table.
+- 5.2.32.6. virtio-iommu based on virtio-mmioNode Structure (×1): not an answer: A node structure inside VIOT, not a table.
+- 5.2.33. Miscellaneous GUIDed Table Entries (×1): not an answer: Not a named table I can confirm with a four-character signature.
+- 5.2.34. CC Event Log ACPI Table (×1): **to the Inbox** as CC Event Log Table (heisenbug): The CCEL table, signature CCEL, defined in the ACPI spec.
+- 5.2.35. Storage Volume Key Location Table (×1): **to the Inbox** as Storage Volume Key Location Table (heisenbug): The SVKL table, signature SVKL, defined in the ACPI spec.
+- 5.2.4. Universally Unique Identifiers (×1): not an answer: A general concept section, not a table.
+- 5.2.5. Root System Description Pointer (×1): not an answer: The RSDP is a structure with an eight-character signature, not a four-character table.
+- 5.2.5.1. Finding the RSDP on IA-PC Systems (×1): not an answer: A procedure section, not a table.
+- 5.2.5.2. Finding the RSDP on UEFI Enabled Systems (×1): not an answer: A procedure section, not a table.
+- 5.2.5.3. Root System Description Pointer (×1): not an answer: The RSDP structure, not a four-character table.
+- 5.2.6. System Description Table Header (×1): not an answer: A common header structure, not a table.
+- 5.2.7. Root System Description Table (×1): the model's name 'Root System Description Table' is already in the bank: The RSDT table, signature RSDT, defined in the ACPI spec.
+- 5.2.8. Extended System Description Table (×1): the model's name 'XSDT' is already in the bank: The ACPI spec's section 5.2.8 defines the Extended System Description Table (XSDT), signature XSDT.
+- 5.2.9. Fixed ACPI Description Table (×1): the model's name 'FADT' is already in the bank: The ACPI spec's section 5.2.9 defines the Fixed ACPI Description Table (FADT), signature FACP.
+- 5.2.9.1. Preferred PM Profile System Types (×1): not an answer: This is a field value list within the FADT section, not a table.
+- 5.2.9.2. System Type Attributes (×1): not an answer: This is a subsection describing FADT attributes, not a table.
+- 5.2.9.3. IA-PC Boot Architecture Flags (×1): not an answer: This is a flags field within the FADT, not a table.
+- 5.2.9.4. ARM Architecture Boot Flags (×1): not an answer: This is a flags field within the FADT, not a table.
+- 5.3. ACPI Namespace 5.3.1. Predefined Root Namespaces (×1): not an answer: This is a spec section on the ACPI namespace, not a table.
+- 5.3.1. Predefined Root Namespaces (×1): not an answer: This is a spec subsection on namespaces, not a table.
+- 5.4. Definition Block Encoding (×1): not an answer: This is a spec section on encoding, not a named table.
+- 5.4. Definition Block Encoding 5.4.1. AML Encoding (×1): not an answer: This is a spec section on AML encoding, not a table.
+- 5.4.2. Definition Block Loading (×1): not an answer: This is a spec section on loading, not a table.
+- 5.5. Control Methods and the ACPI Source Language (×1): not an answer: This is a spec section on language and methods, not a table.
+- 5.5.2. Control Method Execution (×1): not an answer: This is a spec section on execution, not a table.
+- 5.5.2. Control Method Execution 5.5.2.1. Arguments (×1): not an answer: This is a spec section on method arguments, not a table.
+- 5.5.2.2. Method Calling Convention (×1): not an answer: This is a spec section on calling convention, not a table.
+- 5.5.2.3. Local Variables and Locally Created Data Objects (×1): not an answer: This is a spec section on local variables, not a table.
+- 5.5.2.4. Access to Operation Regions (×1): not an answer: This is a spec section on operation regions, not a table.
+- 5.6. ACPI Event Programming Model (×1): not an answer: This is a spec section on event programming, not a table.
+- 5.6.1. ACPI Event Programming Model Components (×1): not an answer: This is a spec section on model components, not a table.
+- 5.6.10. Managing a Wake Event Using Device _PRW Objects (×1): not an answer: This is a spec section on wake events, not a table.
+- 5.6.2. Types of ACPI Events (×1): not an answer: This is a spec section on event types, not a table.
+- 5.6.3. Fixed Event Handling (×1): not an answer: This is a spec section on event handling, not a table.
+- 5.6.4. General-Purpose Event Handling (×1): not an answer: This is a spec section on event handling, not a table.
+- 5.6.4.2. GPE Wake Events (×1): not an answer: This is a spec section on wake events, not a table.
+- 5.6.5. GPIO-signaled ACPI Events (×1): not an answer: This is a spec section on events, not a table.
+- 5.6.5.1. Declaring GPIO Controller Devices (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.6.5.2. _AEI Object for GPIO-signaled Events (×1): not an answer: This is a section heading for a named object, not a table.
+- 5.6.6. Device Object Notifications (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.6.7. Device Class-Specific Objects (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.6.9. Interrupt-signaled ACPI events (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.6.9.1. Declaring Generic Event Device (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.6.9.2. _CRS Object for Interrupt-signaled Events (×1): not an answer: This is a section heading for a named object, not a table.
+- 5.6.9.4. GED Wake Events (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.7. Predefined Objects 5.7.1. \_GL (×1): not an answer: This is a section heading for a predefined object, not a table.
+- 5.8. System Configuration Objects (×1): not an answer: This is a section heading in the ACPI specification, not a table.
+- 5.8. System Configuration Objects 5.8.1. \_PIC Method (×1): not an answer: This is a section heading for a method, not a table.
+- 7. Power and Performance Management (×1): not an answer: This is a chapter title in the ACPI specification, not a table.
+- 8. Processor Configuration and Control (×1): not an answer: This is a chapter title in the ACPI specification, not a table.
+- 9. ACPI-Defined Devices and Device-Specific Objects (×1): not an answer: This is a chapter title in the ACPI specification, not a table.
+- ACPI AML code general-purpose event model (×1): not an answer: This is a concept from the specification, not a table.
+- ACPI Embedded Controller event model (×1): not an answer: This is a concept from the specification, not a table.
+- ACPI Hardware Specification (×1): not an answer: This is the name of a document, not a table.
+- ACPI Processor UID String (×1): not an answer: This is a field or object, not a table.
+- ACPI Processor UID Value (×1): not an answer: This is a field or object, not a table.
+- ACPI Specification 6.5 List of Tables (×1): not an answer: This is a section title in the specification, not a table.
+- ACPI device-specific model events (×1): not an answer: This is a concept from the specification, not a table.
+- APIC (×1): the model's name 'MADT' is already in the bank: The Multiple APIC Description Table is defined in the ACPI specification with signature APIC.
+- ASL Root and Secondary Terms (×1): not an answer: This is a glossary-style section heading, not a table.
+- AccessType must be set to BufferAcc (×1): not an answer: This is a rule about a field, not a table.
+- AccessType must be set to ByteAcc (×1): not an answer: This is a rule about a field, not a table.
+- Address Range Memory Mapping Attribute (×1): not an answer: This is a field or attribute, not a table with a four-character signature.
+- Address Translation Command (×1): not an answer: This is a command or register name, not an ACPI table.
+- All names are a fixed 32 bits (×1): not an answer: This is a statement, not a table name.
+- Architectural transactions (×1): not an answer: This is a generic term, not an ACPI table.
+- Average Power Consumed in MPS0 state (×1): not an answer: This is a power-metric field, not a table.
+- BDAT (×1): **to the Inbox** as BDAT (leak): BDAT (BIOS Data ACPI Table) is a real ACPI table with that signature, documented in its companion specification.
+- Beginning address of first block in Block Accessible Memory (×1): not an answer: This is a field description, not a table.
+- Bits 2:0 Function Number (×1): not an answer: This is a bit-field description, not a table.
+- Block Accessible Memory Capacity (×1): not an answer: This is a field name, not a table.
+- Block Data Window Start Offset (×1): not an answer: This is a field name, not a table.
+- CCEL (×1): **to the Inbox** as CCEL (race): CCEL is the Confidential Computing Event Log ACPI table, identified by that signature.
+- CENTURY (×1): not an answer: This is a FADT field giving the RTC century register index, not a table.
+- CPEP Processor Structure[n] (×1): not an answer: This names a structure inside the CPEP table, not the table itself.
+- CST_CNT (×1): not an answer: This is a register or field name, not a table.
+- CntControlBase Physical Address (×1): not an answer: This is a field name, not a table.
+- CntReadBase Physical Address (×1): not an answer: This is a field name, not a table.
+- Command Register Offset in Block Control Window (×1): not an answer: This is a register offset description, not a table.
+- Common Memory Device Header (×1): not an answer: This is a header structure name, not a table.
+- Configure Scrub Parameters (×1): not an answer: This is an operation or method, not a table.
+- Control Method Power Button (×1): not an answer: This is a FADT flag name, not a table.
+- DBGP (×1): **to the Inbox** as DBGP (leak): DBGP is the Debug Port Table, an ACPI table with that signature defined in Microsoft's debug port specification.
+- DCK_CAP (×1): not an answer: This is a capability register or field name, not a table.
+- DESCRIPTION_HEADER Fields (×1): not an answer: This refers to the fields of a common header, not a table.
+- DRTM (×1): **to the Inbox** as DRTM (race): DRTM is the Dynamic Root of Trust for Measurement ACPI table, identified by that signature.
+- DTPR (×1): not an answer: No ACPI table with this signature is known, so this is treated as unsure.
+- Declaring and Using a GenericSerialBus Data Buffer (×1): not an answer: This is an ACPI spec section title, not a table.
+- Declaring message fields within a PCC OperationRegion (×1): not an answer: This is an ACPI spec section title, not a table.
+- Definition Block Encoding (×1): not an answer: This is an ACPI spec section title, not a table.
+- Description Table Structures (×1): not an answer: This is an ACPI spec section title, not a table.
+- Device Identifier Length (×1): not an answer: This is a field name, not a table.
+- Device Identifier Offset (×1): not an answer: This is a field name, not a table.
+- Device-specific Data Offset (×1): not an answer: This is a field name, not a table.
+- Disables the interrupt source (×1): not an answer: This is a description of behavior, not a table.
+- Discovery Range Base Address (×1): not an answer: This is a field name, not a table.
+- EC_DATA (×1): not an answer: This is an Embedded Controller register name, not a table.
+- EC_ID (×1): not an answer: This is not an ACPI table.
+- ETDT (×1): **to the Inbox** as ETDT (heisenbug): ETDT is the Event Timer Description Table, a real but obsolete ACPI table with signature ETDT.
+- Embedded Controller Boot Resources Table (×1): the model's name 'ECDT' is already in the bank: This is the full name of the ECDT table, whose signature is ECDT.
+- Enable bits must be read/write (×1): not an answer: This is a spec rule, not a table.
+- Enables the interrupt source (×1): not an answer: This is a description of behavior, not a table.
+- Entry[0][Number of System Localities-1] (×1): not an answer: This is a table field reference, not a table.
+- Entry[0][Number of Target Proximity Domains -1] (×1): not an answer: This is a table field reference, not a table.
+- Entry[1][Number of Target Proximity Domains -1] (×1): not an answer: This is a table field reference, not a table.
+- Extended Address Space Descriptor (×1): not an answer: This is a structure definition, not a table.
+- FIX_RTC (×1): not an answer: This is a flag name, not a table.
+- Finding the RSDP on IA-PC Systems (×1): not an answer: This is an ACPI spec section title, not a table.
+- Finding the RSDP on UEFI Enabled Systems (×1): not an answer: This is an ACPI spec section title, not a table.
+- FreeBSD” <FeatureGroupString> (×1): not an answer: This is not a table name.
+- GICH (×1): not an answer: GICH is a MADT subtable (GIC Hypervisor Interface), not a standalone table.
+- GICV (×1): not an answer: GICV is a MADT subtable (GIC Virtual CPU Interface), not a standalone table.
+- GPE register blocks defined in GPE block devices (×1): not an answer: Describes register blocks, not an ACPI table with a four-character signature.
+- GPE0_BLK and GPE1_BLK register blocks (×1): not an answer: These are FADT fields for register blocks, not tables.
+- GPE_BIT (×1): not an answer: A bit within a GPE register, not a table.
+- GPEx_STS and GPEx_EN fixed registers (×1): not an answer: Hardware registers, not tables.
+- GPIO-signaled ACPI Events (×1): not an answer: An event category, not a table.
+- GT Block Physical address (×1): not an answer: A field within a table, not a table.
+- GT Block Timer Structure[] (×1): not an answer: A subtable structure inside GTDT, not a table with its own signature.
+- GTx Physical Timer Flags (×1): not an answer: A field within a timer structure, not a table.
+- General-Purpose Event Register Blocks (×1): not an answer: Hardware register blocks, not a table.
+- Generic Address Structure (×1): not an answer: A structure format used within tables, not a table.
+- Generic Communications Channel Status Field (×1): not an answer: A field within a table, not a table.
+- GenericSerialBus Connection Descriptors (×1): not an answer: Resource descriptors, not a table.
+- Global System Interrupt Base (×1): not an answer: A field value, not a table.
+- Global System Interrupts (×1): not an answer: A concept, not a table.
+- HMAT Table Structures[n] (×1): not an answer: Refers to the substructures inside HMAT, not the HMAT table itself.
+- HP-UX” <FeatureGroupString> (×1): not an answer: Not a recognisable ACPI table.
+- Hardware Identifier Length (×1): not an answer: A field length, not a table.
+- Hardware Identifier Offset (×1): not an answer: A field offset, not a table.
+- Hardware Revision Present (×1): not an answer: A flag or field, not a table.
+- Highest Valid Capability (×1): not an answer: A field or register concept, not a table.
+- Hypervisor Vendor Identity (×1): not an answer: A field within a hypervisor-related structure, not a table.
+- IBFT (×1): not an answer: iBFT is a real table with signature iBFT, but it is defined by the iSCSI Boot Firmware Table spec, not the ACPI specification.
+- IERS (×1): not an answer: Refers to the Earth rotation service, not an ACPI table.
+- Identical Implementation (×1): not an answer: Not an ACPI table.
+- Ignore all reserved bits that are read (×1): not an answer: A rule about register bits, not a table.
+- Initiator Proximity Domain List[0] (×1): not an answer: A field inside an ACPI structure, not a named table with a four-character signature.
+- Initiator Proximity Domain List[1] (×1): not an answer: A field inside an ACPI structure, not a named table with a four-character signature.
+- Initiator Proximity Domain List[s-1] (×1): not an answer: A field inside an ACPI structure, not a named table with a four-character signature.
+- Interaction with Memory Hot Plug (×1): not an answer: A descriptive topic, not an ACPI table.
+- Interleave Structure Index (×1): not an answer: A field within a CXL structure, not a table.
+- Interrupt Controller Structure[n] (×1): not an answer: A subtable array within MADT, not a table itself.
+- Interrupt-signaled ACPI events (×1): not an answer: A concept about event delivery, not a table.
+- KEYP (×1): not an answer: No ACPI table uses this signature.
+- Latency / bandwith values (×1): not an answer: Data values, not a table.
+- Links to ACPI-Related Documents (×1): not an answer: A documentation section, not a table.
+- Linux” <FeatureGroupString> (×1): not an answer: Not an ACPI table; looks like a malformed string.
+- Local Interrupt Controller Address (×1): not an answer: A field within MADT, not a table.
+- MCHI (×1): **to the Inbox** as MCHI (race): Management Controller Host Interface table, a reserved ACPI-related signature listed among ACPI tables.
+- MHSP (×1): not an answer: Not confidently a recognized ACPI table signature.
+- MISC (×1): not an answer: Not confidently a recognized ACPI table signature.
+- MPIDR (×1): not an answer: An ARM processor register, not an ACPI table.
+- Manufacturing Date byte 0 (×1): not an answer: A hardware identification field, not a table.
+- Manufacturing Date byte 1 (×1): not an answer: A hardware identification field, not a table.
+- Manufacturing Location byte (×1): not an answer: A hardware identification field, not a table.
+- Maximum Number of Clock Domains (×1): not an answer: A field value, not a table.
+- Maximum Number of Proximity Domains (×1): not an answer: A field value, not a table.
+- Maximum Physical Address (×1): not an answer: A hardware address concept, not a table.
+- Maximum Processor Capacity (×1): not an answer: A field value, not a table.
+- Memory Controller Identifier (×1): not an answer: A field within a structure, not a table.
+- Memory Device Structure [n] (×1): not an answer: A structure array notation, not a named table.
+- Memory Power State Characteristics (×1): not an answer: This is a substructure inside the MPST table, not a table itself.
+- Memory Power State Structure [n] (×1): not an answer: This is a substructure inside the MPST table, not a table itself.
+- NBFT (×1): **to the Inbox** as NBFT (heisenbug): The NVMe Boot Firmware Table is an ACPI table identified by the signature NBFT.
+- NVDIMM Control Region Flag (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- NVDIMM Control Region Structure Index (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- NVDIMM Physical Address Region Base (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- Non-Secure EL1 Timer Flags (×1): not an answer: This is a field within the GTDT table, not a table.
+- Non-Secure EL1 Timer GSIV (×1): not an answer: This is a field within the GTDT table, not a table.
+- Number of Block Control Windows (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- Number of Block Data Windows (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- Number of Flush Hint Addresses in this structure (×1): not an answer: This is a field within an NFIT substructure, not a table.
+- Number of Initiator Proximity Domains (×1): not an answer: This is a field within an HMAT structure, not a table.
+- Number of Lines Described (×1): not an answer: This is not an ACPI table or a named table field.
+- Number of Memory Devices (×1): not an answer: This is a field within a table structure, not a table.
+- Number of Physical Components (×1): not an answer: This is a field within a table structure, not a table.
+- Number of RASF Parameter blocks (×1): not an answer: This is a field within the RASF table, not a table.
+- Number of SMBIOS handles (×1): not an answer: This is a field within a table structure, not a table.
+- Number of System Localities (×1): not an answer: This is a field within the HMAT table, not a table.
+- Number of Target Proximity Domains (×1): not an answer: This is a field within the HMAT table, not a table.
+- Number of private resources (×1): not an answer: This is a field within a table structure, not a table.
+- OEMID (×1): not an answer: This is a header field present in every ACPI table, not a table.
+- OS Loader LoadImage Start (×1): not an answer: This is a field within a table structure, not a table.
+- OS Loader StartImage Start (×1): not an answer: This is a field within a table structure, not a table.
+- OSPM (×1): not an answer: OSPM is the operating system power management component, not a table.
+- OSPM rings the door bell by writing to Doorbell register (×1): not an answer: This is a sentence describing a register operation, not a table name.
+- Offset is ignored for the GeneralPurposeIO RegionSpace (×1): not an answer: This is a statement about ACPI region space behaviour, not a table.
+- Only ACPI 1 is supported (×1): not an answer: This is a sentence about ACPI versions, not a table.
+- OpenVMS” <FeatureGroupString> (×1): not an answer: This is malformed text and does not name an ACPI table.
+- Operating System Vendor String Prefix (×1): not an answer: This is an ACPI OS-identification string concept, not a table.
+- PCI-Compatible Base-Class (×1): not an answer: This is a device class field, not a table.
+- PCI-Compatible Programming Interface (×1): not an answer: This is a device class field, not a table.
+- PCI-Compatible Sub-Class (×1): not an answer: This is a device class field, not a table.
+- PDTT PCC Identifiers [0] (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PDTT PCC Identifiers [1] (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PDTT PCC Identifiers [2] (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PDTT PCC Identifiers [3] (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PDTT PCC Sub Channel Identifier (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PDTT Platform Communication Channel Identifiers [] (×1): not an answer: This is a field within the PDTT table, not a table itself.
+- PM1x_STS and PM1x_EN fixed registers (×1): not an answer: These are hardware registers, not a table.
+- PNP0A05 (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0A06 (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C08 (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C09 (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0A (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0B (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0C (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0D (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0E (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C0F (×1): not an answer: This is a PnP device ID, not a table.
+- PNP0C80 (×1): not an answer: This is a PnP device ID, not a table.
+- PRMT (×1): **to the Inbox** as PRMT (leak): Platform Runtime Mechanism Table, an ACPI table with signature PRMT, though fairly obscure.
+- PROC_C1 (×1): not an answer: Not an ACPI table; it is an idle-state name, not a table signature.
+- Parking Protocol Version (×1): not an answer: A field or version concept, not an ACPI table.
+- Performance Interrupt GSIV (×1): not an answer: A field describing an interrupt, not an ACPI table.
+- Performance Interrupt Mode (×1): not an answer: A field describing an interrupt mode, not an ACPI table.
+- Physical Component Identifier m (×1): not an answer: Not an ACPI table; it is a malformed field-style name.
+- Physical Component Identifier1 (×1): not an answer: Not an ACPI table; it is a malformed field-style name.
+- Platform Health Assessment Record Type (×1): not an answer: A record type inside the PHAT table, not a table itself.
+- Platform Interrupt Source Flags (×1): not an answer: A field in an interrupt structure, not an ACPI table.
+- Platform Memory Topology Table (×1): already added to the Inbox earlier in this run: A real ACPI table with signature PMTT, but rarely recalled.
+- Platform Returns Actual Address Range and Flags (×1): not an answer: Not an ACPI table; it reads like a field or behaviour description.
+- Platform Telemetry Records (×1): not an answer: Not a confirmed ACPI table name; it reads as a record or field.
+- Platform Timer Structure[] (×1): not an answer: A structure reference, not an ACPI table.
+- Power State Information Index (×1): not an answer: A field or index, not an ACPI table.
+- Power State Structure ID (×1): not an answer: A field or identifier, not an ACPI table.
+- Power management timer carry bit set (×1): not an answer: A status bit, not an ACPI table.
+- Processor Aggregator Device (×1): not an answer: An ACPI device object, not a table.
+- Processor Power Efficiency Class (×1): not an answer: A field or class concept, not an ACPI table.
+- Processor topology structure[N] (×1): not an answer: A structure within the PPTT table, not a table itself.
+- Proximity Domain for the Attached Initiator (×1): not an answer: A field within an ACPI table, not a table.
+- Proximity Domain for the Memory (×1): not an answer: A field within an ACPI table, not a table.
+- RTC_S4 (×1): not an answer: A wake or status flag, not an ACPI table.
+- RefreshFrame Physical Address (×1): not an answer: A field address, not an ACPI table.
+- Region Format Interface Code (×1): not an answer: A field or code, not an ACPI table.
+- RegionSpace must be set to PCC (×1): not an answer: A constraint on a field, not an ACPI table.
+- Relative Power Saving to MPS0 state (×1): not an answer: This is a power-state description, not a named ACPI table.
+- Root System Description Pointer and Table (×1): not an answer: The RSDP is a structure with a non-four-character signature, and the guess merges it with the RSDT.
+- Root System Description Table Fields (×1): not an answer: This refers to fields inside the RSDT, not a table itself.
+- Runtime Performance Record Type (×1): not an answer: This is a record type within the FPDT, not a table.
+- SBST (×1): **to the Inbox** as SBST (race): SBST is the Smart Battery Specification Table defined in the ACPI specification.
+- SCI_INT (×1): not an answer: SCI_INT is a field in the FADT, not a table.
+- SDEI (×1): **to the Inbox** as SDEI (race): SDEI is the Software Delegated Exception Interface table defined in the ACPI specification.
+- SMI_CMD (×1): not an answer: SMI_CMD is a field in the FADT, not a table.
+- SPA Range Structure Index (×1): not an answer: This is a field within the NFIT, not a table.
+- STAO (×1): **to the Inbox** as STAO (race): STAO is the _STA Override table defined in the ACPI specification.
+- SVKL (×1): not an answer: I cannot confirm SVKL as a named ACPI table, so I am unsure.
+- SWFT (×1): not an answer: I cannot confirm SWFT as a named ACPI table, so I am unsure.
+- Secure Access Components Length (×1): not an answer: This describes a field length, not a table.
+- Secure Access Components Offset (×1): not an answer: This describes a field offset, not a table.
+- Secure Device Structures [] (×1): not an answer: This is a generic description of structures, not a named table.
+- Set RAS Capabilities Status (×1): not an answer: This is a status value or method, not a table.
+- Size of Block Control Window (×1): not an answer: This is a field in the NFIT block structures, not a table.
+- Size of Block Data Window (×1): not an answer: This is a field in the NFIT block structures, not a table.
+- Size of Command Register in Block Control Windows (×1): not an answer: This is a field description, not a table.
+- Size of Status Register in Block Control Windows (×1): not an answer: This is a field description, not a table.
+- Static Resource Allocation Structure[n] (×1): not an answer: The SRAT is a table, but this guess describes its substructures with an array index, not a table name.
+- Status Register Offset in Block Control Window (×1): not an answer: This is a field offset, not a table.
+- Status bits must be latching (×1): not an answer: This is a specification requirement, not a table.
+- Subsystem Identifier Length (×1): not an answer: This describes a field length, not a table.
+- Subsystem Identifier Offset (×1): not an answer: This describes a field offset, not a table.
+- System Description Table Header (×1): not an answer: This is the common header structure shared by ACPI tables, not a table itself.
+- System Physical Address Range Base (×1): not an answer: This is a field inside the SRAT table, not a table.
+- System Physical Address Range Length (×1): not an answer: This is a field inside the SRAT table, not a table.
+- System bus master request (×1): not an answer: This is not an ACPI table name.
+- TCPA (×1): **to the Inbox** as TCPA (race): TCPA is the ACPI table with signature TCPA, the Trusted Computing Platform Alliance log table.
+- Target Proximity Domain List[0] (×1): not an answer: This is an array entry in a table structure, not a table.
+- Target Proximity Domain List[1] (×1): not an answer: This is an array entry in a table structure, not a table.
+- Target Proximity Domain List[t-1] (×1): not an answer: This is an array entry in a table structure, not a table.
+- The BIOS read-only memory space between 0E0000h and 0FFFFFh (×1): not an answer: This describes a memory address range, not an ACPI table.
+- The _OSI method is implemented within the operating system (×1): not an answer: This is a description of an ACPI method, not a table.
+- The concept of the ACPI Namespace is discussed (×1): not an answer: This refers to a concept, not a table.
+- Timer Interrupt polarity (×1): not an answer: This is a field property, not a table.
+- Trigger Identifier Array Offset (×1): not an answer: This is a field within a table, not a table.
+- UID (×1): not an answer: This is an ACPI object name (_UID), not a table.
+- VGIC Maintenance Interrupt Mode Flags (×1): not an answer: This is a field within a table, not a table.
+- VGIC Maintenance interrupt (×1): not an answer: This is an interrupt type, not a table.
+- Vendor Specific Reset Reason Entry[n] (×1): not an answer: This is an entry in a table, not a table.
+- Vendor specific data Length (×1): not an answer: This is a field within a table, not a table.
+- Vendor specific data Offset (×1): not an answer: This is a field within a table, not a table.
+- Vendor-specific data Length (×1): not an answer: This is a field within a table, not a table.
+- Vendor-specific data Offset (×1): not an answer: This is a field within a table, not a table.
+- WBINVD (×1): not an answer: This is an x86 instruction, not an ACPI table.
+- WDDT (×1): **to the Inbox** as WDDT (race): WDDT is the Watchdog Descriptor Table, an ACPI table with signature WDDT.
+- WatchdogControlFrame Physical Address (×1): not an answer: This is a field within the GTDT table, not a table.
+- Wikipedia entry for UUIDs (×1): not an answer: This is a web reference, not an ACPI table.
+- Windows” <FeatureGroupString> (×1): not an answer: This is a garbled string, not an ACPI table.
+- Write the command into the CMD field (×1): not an answer: This describes an ACPI register-access action, not a table.
+- Write zeros to reserved bits in write-only data items (×1): not an answer: This is a spec guideline phrase, not a table.
+- X Firmware Waking Vector (×1): not an answer: This is a field (X_FirmwareWakingVector) inside the FACS, not a table.
+- XENV (×1): not an answer: No ACPI table has this signature.
+- X_DSDT (×1): not an answer: This is a 64-bit pointer field in the FADT, not a table.
+- \_GL (×1): not an answer: This is a predefined namespace object (Global Lock), not a table.
+- \_GPE (×1): not an answer: This is a predefined namespace scope, not a table.
+- \_OS (×1): not an answer: This is a predefined namespace object, not a table.
+- \_OSI (×1): not an answer: This is a predefined control method, not a table.
+- \_PR (×1): not an answer: This is a predefined processor namespace scope, not a table.
+- \_REV (×1): not an answer: This is a predefined namespace object, not a table.
+- \_SB (×1): not an answer: This is the system bus namespace scope, not a table.
+- \_SI (×1): not an answer: This is the system indicators namespace scope, not a table.
+- \_TZ (×1): not an answer: This is the thermal zone namespace scope, not a table.
+- _ADR (×1): not an answer: This is a predefined device address object, not a table.
+- _AEI (×1): not an answer: This is a predefined control method, not a table.
+- _ALC (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ALI (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ALN (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ALP (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ALR (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ALT (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ART (×1): not an answer: This is a predefined thermal method, not a table.
+- _ASI (×1): not an answer: This is a predefined ACPI object, not a table.
+- _ASZ (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _ATT (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BAS (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BBN (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BCL (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BCM (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BCT (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BDN (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BIF (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BIX (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BLT (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BM (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BMA (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BMC (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BMD (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BMS (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BPC (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BPS (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BPT (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BQC (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BST (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BTH (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BTM (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _BTP (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _CBA (×1): not an answer: Underscore-prefixed names are ACPI object or method names, not table signatures.
+- _CBR (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CCA (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CDM (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CID (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CLS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CPC (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CRS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CRT (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CSD (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CST (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _CWS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DBT (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DCK (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DCS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DDC (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DDN (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DEC (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DEP (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DGS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DIS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DLM (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DMA (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DOD (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DOS (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DPL (×1): not an answer: An underscore-prefixed ACPI namespace object name, not a four-character table signature.
+- _DRS (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _DSD (×1): not an answer: A predefined ACPI namespace object (device properties), not a table.
+- _DSM (×1): not an answer: A device-specific method in the ACPI namespace, not a table.
+- _DSS (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _DSW (×1): not an answer: A device power-state method in the ACPI namespace, not a table.
+- _DTI (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _EC (×1): not an answer: Not a table; the embedded controller is a device, not a signature.
+- _EDL (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _EJD (×1): not an answer: A namespace method for dock ejection, not a table.
+- _END (×1): not an answer: Not a table; ACPI tables never use a leading underscore in their signature.
+- _EVT (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FDE (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FDI (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FDM (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FIF (×1): not an answer: A namespace object for fan information, not a table.
+- _FIT (×1): not an answer: The real FIT table is signed "FIT" without an underscore, so this is not a table signature.
+- _FIX (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FLC (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FPS (×1): not an answer: A namespace object for fan performance states, not a table.
+- _FSL (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _FST (×1): not an answer: A namespace object for fan status, not a table.
+- _GAI (×1): not an answer: Underscore-prefixed ACPI namespace name, not a table signature.
+- _GCP (×1): not an answer: A namespace method for GPE control, not a table.
+- _GHL (×1): not an answer: A namespace method for thermal hysteresis, not a table.
+- _GL (×1): not an answer: A namespace object for the global lock, not a table.
+- _GLK (×1): not an answer: Not an ACPI table; it is a control method name (global lock related, under the underscore-prefixed object namespace).
+- _GPD (×1): not an answer: Not an ACPI table; it is an ACPI object/method name, not a four-character table signature.
+- _GPE (×1): not an answer: Not an ACPI table; it names the General Purpose Event namespace scope, not a table.
+- _GRA (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _GRT (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _GSB (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _GTF (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _GTM (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _GWS (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _HE (×1): not an answer: Not an ACPI table; it is not a recognized ACPI name or table signature.
+- _HID (×1): not an answer: Not an ACPI table; it is the hardware ID object used for device enumeration.
+- _HMA (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _HOT (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _HPP (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _HPX (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _HRV (×1): not an answer: Not an ACPI table; it is an ACPI object name (hardware revision), not a table signature.
+- _IFT (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _INI (×1): not an answer: Not an ACPI table; it is a device initialization method name, not a table signature.
+- _INT (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _IOR (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _IRC (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _LCK (×1): not an answer: Not an ACPI table; it is a control method name, not a table signature.
+- _LEN (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _LID (×1): not an answer: Not an ACPI table; it is the lid-state control method, not a table signature.
+- _LIN (×1): not an answer: Not an ACPI table; it is an ACPI object name, not a table signature.
+- _LL (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _LPI (×1): not an answer: A low-power-idle namespace object, not a table; table signatures don't start with an underscore.
+- _LSI (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _LSR (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _LSW (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MAF (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MAX (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _MBM (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MEM (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MIF (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MIN (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _MLS (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MOD (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MSG (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _MSM (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MTL (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _MTP (×1): not an answer: Not a table signature defined by the ACPI specification.
+- _NTT (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _OFF (×1): not an answer: A namespace object name (power-state method), not a table; table signatures don't start with an underscore.
+- _ON (×1): not an answer: A namespace object name (power-state method), not a table; table signatures don't start with an underscore.
+- _OS (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _OSC (×1): not an answer: An ACPI control method (OS capabilities), not a table.
+- _OSI (×1): not an answer: An ACPI control method (OS interface query), not a table.
+- _OST (×1): not an answer: An ACPI control method (OSPM status indication), not a table.
+- _PAI (×1): not an answer: A namespace object name, not a table; table signatures don't start with an underscore.
+- _PAR (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PCL (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PCT (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PDC (×1): not an answer: Not an ACPI table signature; it is a control method, not a table.
+- _PDL (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PHA (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PIC (×1): not an answer: Not an ACPI table signature; it is a control method, not a table.
+- _PIF (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PIN (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PLD (×1): not an answer: Not an ACPI table signature; it is a control method, not a table.
+- _PMC (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PMD (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PMM (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _POL (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PPC (×1): not an answer: Not an ACPI table signature; it is a control method, not a table.
+- _PPE (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PPI (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PR (×1): not an answer: Not an ACPI table signature; it is a namespace scope name, not a table.
+- _PR0 (×1): not an answer: Not an ACPI table signature; it is a power-state control method, not a table.
+- _PR1 (×1): not an answer: Not an ACPI table signature; it is a power-state control method, not a table.
+- _PR2 (×1): not an answer: Not an ACPI table signature; it is a power-state control method, not a table.
+- _PR3 (×1): not an answer: Not an ACPI table signature; it is a power-state control method, not a table.
+- _PRE (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PRL (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PRR (×1): not an answer: Not an ACPI table signature; it is a namespace name, not a table.
+- _PRS (×1): not an answer: ACPI namespace method name (possible resource settings), not a table signature.
+- _PRT (×1): not an answer: ACPI namespace method name (PCI interrupt routing), not a table signature.
+- _PRW (×1): not an answer: ACPI namespace method name (power resources for wake), not a table signature.
+- _PS0 (×1): not an answer: ACPI namespace method name (enter D0 power state), not a table signature.
+- _PS1 (×1): not an answer: ACPI namespace method name (enter D1 power state), not a table signature.
+- _PS2 (×1): not an answer: ACPI namespace method name (enter D2 power state), not a table signature.
+- _PS3 (×1): not an answer: ACPI namespace method name (enter D3 power state), not a table signature.
+- _PSC (×1): not an answer: ACPI namespace method name (current power state), not a table signature.
+- _PSD (×1): not an answer: ACPI namespace method name (P-state dependencies), not a table signature.
+- _PSE (×1): not an answer: Not a defined ACPI table; ACPI namespace names use this form for methods/objects.
+- _PSL (×1): not an answer: ACPI namespace method name (passive cooling power limit), not a table signature.
+- _PSR (×1): not an answer: ACPI namespace method name (power source), not a table signature.
+- _PSS (×1): not an answer: ACPI namespace method name (supported performance states), not a table signature.
+- _PSV (×1): not an answer: ACPI namespace method name (passive cooling trip point), not a table signature.
+- _PSW (×1): not an answer: ACPI namespace method name (enable/disable wake), not a table signature.
+- _PTC (×1): not an answer: ACPI namespace method name (processor throttling control), not a table signature.
+- _PTP (×1): not an answer: Not a defined ACPI table; ACPI namespace names use this form for methods/objects.
+- _PTS (×1): not an answer: ACPI namespace method name (prepare to sleep), not a table signature.
+- _PUR (×1): not an answer: ACPI namespace method name (processor utilization request), not a table signature.
+- _PXM (×1): not an answer: ACPI namespace method name (proximity domain), not a table signature.
+- _RBO (×1): not an answer: Not a defined ACPI table; ACPI namespace names use this form for methods/objects.
+- _RBW (×1): not an answer: Not a defined ACPI table; ACPI namespace names use this form for methods/objects.
+- _RDI (×1): not an answer: Not a defined ACPI table; ACPI namespace names use this form for methods/objects.
+- _REG (×1): not an answer: ACPI namespace method name (operation region registration), not a table signature.
+- _REV (×1): not an answer: ACPI namespace object name (ACPI revision), not a table signature.
+- _RMV (×1): not an answer: An underscore-prefixed ACPI namespace method name (device removability), not a table signature.
+- _RNG (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _ROM (×1): not an answer: An ACPI namespace method name for device ROM data, not a table signature.
+- _RST (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _RT (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _RTV (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _RW (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _RXL (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S0 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _S0W (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S1 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _S1D (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S1W (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S2 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _S2D (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S2W (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S3 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _S3D (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S3W (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S4 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _S4D (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S4W (×1): not an answer: An underscore-prefixed name that is not a table signature in the ACPI specification.
+- _S5 (×1): not an answer: A predefined ACPI sleep-state namespace object, not a table signature.
+- _SB (×1): not an answer: The predefined ACPI System Bus namespace object, not a table signature.
+- _SBS (×1): not an answer: An ACPI namespace device name (Smart Battery Subsystem), not a table signature.
+- _SCP (×1): not an answer: _SCP is an ACPI control method (cooling policy), not a table signature.
+- _SDD (×1): not an answer: _SDD is an ACPI object name (device-specific data), not a table signature.
+- _SEG (×1): not an answer: _SEG is an ACPI object name (PCI segment group), not a table signature.
+- _SHL (×1): not an answer: _SHL is not a recognized ACPI table; it is at most a namespace name.
+- _SHR (×1): not an answer: _SHR is not a recognized ACPI table; it is at most a namespace name.
+- _SI (×1): not an answer: _SI is three characters and not an ACPI table signature.
+- _SIZ (×1): not an answer: _SIZ is not a recognized ACPI table; it is at most a namespace name.
+- _SLI (×1): not an answer: _SLI is not a recognized ACPI table; it is at most a namespace name.
+- _SLV (×1): not an answer: _SLV is not a recognized ACPI table; it is at most a namespace name.
+- _SPD (×1): not an answer: _SPD is not a recognized ACPI table; it is at most a namespace name.
+- _SPE (×1): not an answer: _SPE is not a recognized ACPI table; it is at most a namespace name.
+- _SRS (×1): not an answer: _SRS is an ACPI control method (set resource settings), not a table signature.
+- _SRT (×1): not an answer: _SRT is not a recognized ACPI table; it is at most a namespace name.
+- _SRV (×1): not an answer: _SRV is not a recognized ACPI table; it is at most a namespace name.
+- _SST (×1): not an answer: _SST is not a recognized ACPI table; it is at most a namespace name.
+- _STA (×1): not an answer: _STA is an ACPI control method (device status), not a table signature.
+- _STB (×1): not an answer: _STB is not a recognized ACPI table; it is at most a namespace name.
+- _STM (×1): not an answer: _STM is an ACPI object (timing info), not a table signature.
+- _STP (×1): not an answer: _STP is not a recognized ACPI table; it is at most a namespace name.
+- _STR (×1): not an answer: _STR is an ACPI object (device description string), not a table signature.
+- _STV (×1): not an answer: _STV is not a recognized ACPI table; it is at most a namespace name.
+- _SUB (×1): not an answer: _SUB is an ACPI object (subsystem ID), not a table signature.
+- _SUN (×1): not an answer: _SUN is an ACPI object (slot user number), not a table signature.
+- _SWS (×1): not an answer: _SWS is an ACPI object (wake source), not a table signature.
+- _TC1 (×1): not an answer: _TC1 is an ACPI object (thermal constant), not a table signature.
+- _TC2 (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TDL (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TFP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TIP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TIV (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TMP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TPC (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TPT (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TRA (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TRS (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TRT (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TSD (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TSF (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TSN (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TSP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TSS (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TST (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TTP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TTS (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TXL (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TYP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TZ (×1): not an answer: Underscore-prefixed ACPI namespace object name (thermal zone prefix), not a table signature.
+- _TZD (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TZM (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _TZP (×1): not an answer: Underscore-prefixed ACPI namespace method name, not a table signature.
+- _UID (×1): not an answer: _UID is an ACPI namespace object (unique device ID), not a table with a four-character signature.
+- _UPC (×1): not an answer: _UPC is an ACPI control method for USB port capabilities, not a table.
+- _UPD (×1): not an answer: _UPD is an ACPI control method (user presence detect), not a table.
+- _UPP (×1): not an answer: _UPP is an ACPI control method for USB power limits, not a table.
+- _VEN (×1): not an answer: _VEN is an ACPI control method for vendor-specific resource data, not a table.
+- _VPO (×1): not an answer: _VPO is an ACPI control method for video port output, not a table.
+- _WAK (×1): not an answer: _WAK is an ACPI control method run on wake from sleep, not a table.
+- _WPC (×1): not an answer: _WPC is an ACPI control method for wireless power capability, not a table.
+- _WPP (×1): not an answer: _WPP is an ACPI control method for wireless power parameters, not a table.
+- the PC-AT-compatible dual 8259 interrupt controller, (×1): not an answer: This describes the legacy PIC hardware, not an ACPI table, and is not a signature.

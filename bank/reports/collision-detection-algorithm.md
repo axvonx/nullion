@@ -172,3 +172,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Time of impact -> conservative advancement.
 - Rejected to design/inbox-rejected/collision-detection-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Gilbert–Johnson–Keerthi distance algorithm.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 4.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Dynamic Plane Shifting BSP Traversal.
+- Folded into an existing answer as an alias (1): Lin-Canny Closest Features Algorithm -> Lin–Canny.
+- Rejected to design/inbox-rejected/collision-detection-algorithm.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

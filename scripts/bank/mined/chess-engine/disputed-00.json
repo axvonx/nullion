@@ -1,25 +1,45 @@
 [
  {
-  "name": "Video Chess",
-  "a": {
-   "name": "Video Chess",
+  "name": "Pocket Fritz",
+  "a": null,
+  "b": {
+   "name": "Pocket Fritz",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Video Chess (Wikipedia Category:Chess software (article titles))"
+   "judge": "race",
+   "evidence": "Pocket Fritz (Wikipedia Category:Chess software (article titles))"
   },
-  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Fritz",
+  "name": "Chess (Dietrich Prinz)",
   "a": null,
   "b": {
-   "name": "Fritz",
-   "aliases": [
-    "X3D Fritz"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Fritz and Chesster (Wikipedia Category:Chess software (article titles))"
+   "name": "Chess (Dietrich Prinz)",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Chess (Dietrich Prinz) (Wikipedia Category:Chess software (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Brains in Bahrain",
+  "a": null,
+  "b": {
+   "name": "Brains in Bahrain",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Brains in Bahrain (Wikipedia Category:Computer chess (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Nolot",
+  "a": null,
+  "b": {
+   "name": "Nolot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nolot (Wikipedia Category:Computer chess (article titles))"
   },
   "batch": "batch-00.txt"
  }

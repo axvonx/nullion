@@ -72,3 +72,6 @@ id: linux-kernel-thread · domain: os-systems · status: approved
 ## Bit Flip
 - idle_inject | idle injection thread
   note: The idle_inject kernel threads (drivers/powercap/idle_inject.c) cool an overheating CPU by forcing it to run idle cycles, so their whole job is to make the CPU do nothing.
+
+## Inbox
+- cdrom (suggested: heisenbug)

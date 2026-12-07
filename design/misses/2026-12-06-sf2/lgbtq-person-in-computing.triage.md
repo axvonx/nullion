@@ -1,0 +1,115 @@
+# Missed-guess triage: lgbtq-person-in-computing.md (2026-12-06)
+
+## lgbtq-person-in-computing · Name an LGBTQ+ person in computing
+
+- A. W. Peet (×1): not an answer: No notable computing figure by this name is known to have publicly identified as LGBTQ+.
+- Abhik Ghosh (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Adam C. Levine (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Alan L. Hart (×1): not an answer: Known as a transgender physician and radiologist, not a computing figure.
+- Alex Hanna (×1): not an answer: Computing-adjacent sociologist, but not publicly identified as LGBTQ+ in her Wikipedia classification.
+- Alexia Massalin (×1): not an answer: Computer scientist, but not publicly identified as LGBTQ+.
+- Alfredo Corell (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Amanda Simpson (×1): **to the Inbox** as Amanda Simpson (race): Transgender woman and Nvidia executive with a tech career, classified as LGBTQ+ on Wikipedia.
+- Amita Kuttner (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Amy J. Ko (×1): not an answer: Computing education researcher, but I am unsure her public LGBTQ+ identification is documented as required.
+- Andrew Goodwin (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Andrew Mattison (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Angela Clayton (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Anne Lawrence (×1): not an answer: Transgender psychiatrist, not a computing figure.
+- Ashawna Hailey (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Autumn Kent (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Ben Barres (×1): not an answer: Transgender neurobiologist, not a computing figure.
+- Ben Britton (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Benjamin Neale (×1): not an answer: Geneticist, not a computing figure.
+- Bjørn Lomborg (×1): not an answer: Economist, not a known LGBTQ+ figure.
+- Bob Wong (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Brian Kennedy (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Brian Mustanski (×1): not an answer: LGBT health researcher, not a computing figure.
+- Brianna Titone (×1): not an answer: Colorado politician, not a computing figure.
+- Carlo Masi (×1): not an answer: Not a known LGBTQ+ figure in computing.
+- Chasing Coral (×1): not an answer: It is a documentary about coral reefs, not a person.
+- Christa Muth (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Clara Barker (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Claude Schwob (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Colin Turnbull (×1): not an answer: He was an anthropologist, not a figure notable in computing.
+- Dania Gutiérrez (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- David Hull (×1): not an answer: He is a philosopher of science, not a figure notable in computing known as LGBTQ+.
+- David K. Smith (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- David Smith (×1): not an answer: Too generic to identify a specific notable LGBTQ+ computing figure.
+- Dinesh Bhugra (×1): not an answer: He is a psychiatrist, not a figure notable in computing.
+- Elio Di Rupo (×1): not an answer: He is a Belgian politician, not a figure notable in computing.
+- Elke Mackenzie (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Emily Gorcenski (×1): **to the Inbox** as Emily Gorcenski (leak): She is a software engineer and data scientist who has publicly identified as a transgender woman.
+- Equality Act (×1): not an answer: It is a piece of legislation, not a person.
+- Eric Anderson (×1): not an answer: Too generic to identify a specific notable LGBTQ+ computing figure.
+- Evan Davis (×1): not an answer: He is a broadcaster, not a figure notable in computing.
+- Frank Kameny (×1): not an answer: He was an astronomer and gay rights activist, not notable in computing.
+- G.F. Laundon (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Gregg Gonsalves (×1): not an answer: He is an HIV/AIDS activist and public health academic, not notable in computing.
+- Hallard Croft (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- Hannah Cairo (×1): not an answer: She is a mathematician, and I know of no public LGBTQ+ identification.
+- Hiraga Gennai (×1): not an answer: He was an Edo-period polymath, not notable in computing or known as LGBTQ+.
+- IOP Publishing (×1): not an answer: It is a publisher, not a person.
+- Jack Andraka (×1): not an answer: He is an inventor and cancer researcher, with no public LGBTQ+ identification.
+- Jaia Syvitski (×1): not an answer: I cannot confirm a notable computing figure by this name who has publicly identified as LGBTQ+.
+- James Cantor (×1): not an answer: Sex researcher and psychologist, not a notable computing figure.
+- Jamie Raines (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Jan J. Eldridge (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Jase Daniels (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Jay Keasling (×1): not an answer: Synthetic biologist, not computing, and no known public LGBTQ+ identification.
+- Jeremy Yoder (×1): not an answer: Biologist and science writer, not computing, and no known public LGBTQ+ identification.
+- Jesse Bering (×1): not an answer: Psychologist and writer, not a computing figure.
+- Jessica Mink (×1): not an answer: Astronomy software developer, but not confirmed as a publicly identified LGBTQ+ person.
+- John Thorp (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Judith Juanhuix (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Julia Durzyńska (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Julia Serano (×1): not an answer: Trans activist and writer, not a notable computing figure.
+- Kei Koizumi (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- LGBT pride (×1): not an answer: A cultural movement or event, not a person.
+- LGBTQ history (×1): not an answer: A field of study, not a person.
+- LGBTQ people (×1): not an answer: A group, not a named individual.
+- Laud Humphreys (×1): not an answer: Sociologist, not a computing figure.
+- Lauren Esposito (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Lavender Scare (×1): not an answer: A historical event, not a person.
+- Lex Watson (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Lydia Lopokova (×1): not an answer: Ballet dancer, not a computing figure.
+- Manil Suri (×1): not an answer: Mathematician and novelist, not computing, and no public LGBTQ+ identification.
+- Mary Mallon (×1): not an answer: Historical figure known as Typhoid Mary, not computing or LGBTQ+.
+- Matilda Simon (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Megan Povey (×1): not an answer: No known notable computing role or public LGBTQ+ identification.
+- Michael Dillon (×1): not an answer: Transgender surgeon and endocrinology pioneer, not a computing figure.
+- Michael King (×1): not an answer: Too ambiguous to identify a computing figure with a publicly LGBTQ+ identity.
+- Mika Tosca (×1): not an answer: No known computing figure by this name.
+- Mona Lisa (×1): not an answer: Renaissance painting subject, not a computing person.
+- Nate Silver (×1): not an answer: Statistician and journalist; not publicly identified as LGBTQ+.
+- Neil Divine (×1): not an answer: No known computing figure by this name.
+- Nua Fuentes (×1): not an answer: No known computing figure by this name.
+- Olaf Sleijpen (×1): not an answer: No known computing figure by this name.
+- Oliver Sacks (×1): not an answer: Gay neurologist and author, not notable in computing.
+- Omer Blaes (×1): not an answer: No known computing figure by this name.
+- Out to Innovate (×1): not an answer: An organisation, not a person.
+- Paisley Currah (×1): not an answer: Political scientist working on transgender rights, not computing.
+- Paul Rosenfels (×1): not an answer: Gay psychologist, not notable in computing.
+- Penny Whetton (×1): not an answer: Climate scientist, not publicly identified as LGBTQ+.
+- Pride in STEM (×1): not an answer: An organisation, not a person.
+- R. H. Barlow (×1): not an answer: Gay writer and Lovecraft associate, not computing.
+- Rachael Padman (×1): not an answer: No known computing figure with a publicly LGBTQ+ identity.
+- Raewyn Connell (×1): not an answer: Trans sociologist of gender, not notable in computing.
+- Raphael Miranda (×1): not an answer: No known computing figure by this name.
+- Rebecca Allison (×1): not an answer: No known computing figure by this name.
+- Riley Black (×1): not an answer: Science writer on palaeontology, not computing.
+- Roger Brown (×1): not an answer: Psychologist, not notable in computing.
+- Royal Society (×1): not an answer: A scientific academy, not a person.
+- Ruth Gates (×1): not an answer: Marine biologist, not computing or publicly LGBTQ+.
+- Sally Ride (×1): not an answer: Physicist and astronaut, LGBTQ+ per Wikipedia, but not notable in computing.
+- Scott Gaudi (×1): not an answer: Astronomer with no known public LGBTQ+ identification or computing notability.
+- Sigmund Freud (×1): not an answer: Psychoanalyst, not LGBTQ+ as publicly identified, and not notable in computing.
+- Simon LeVay (×1): not an answer: Gay neuroscientist, but not notable in computing.
+- Sophie Zhang (×1): not an answer: Data scientist and whistleblower with no known public LGBTQ+ identification.
+- Steven Epstein (×1): not an answer: Gay sociologist of medicine and science, not notable in computing.
+- The Guardian (×1): not an answer: A newspaper, not a person.
+- Tom Boellstorff (×1): **to the Inbox** as Tom Boellstorff (race): Gay anthropologist whose work on virtual worlds such as Second Life gives him a computing-adjacent notability.
+- Uzi Even (×1): not an answer: Computer scientist with no known public LGBTQ+ identification.
+- Wayback Machine (×1): not an answer: A web archive service, not a person.
+- William Leap (×1): not an answer: Linguistic anthropologist, not notable in computing.
+- Wouter den Haan (×1): not an answer: Economist with no known public LGBTQ+ identification or computing notability.

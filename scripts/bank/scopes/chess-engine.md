@@ -10,6 +10,13 @@ A chess-playing program or machine that has a Chess Programming Wiki page or a C
 - dedicated hardware and chess machines: purpose-built or commercial machines, e.g. Deep Blue, Belle, Hitech, Deep Thought, Chess Challenger, Mephisto, Fidelity Excel
 - hobby, teaching and tiny engines: small open-source or minimalist engines on the wiki or CCRL list, e.g. TSCP, Sunfish, micro-Max, Vice, CPW-Engine, Stockfish-derived forks with their own rating
 
+## Main sources
+- Applied machine learning: covers machine-learning chess engines (107 names new to the bank)
+- Computer chess: covers early computer chess programs (98 names new to the bank)
+- Chess software: lists chess programs including classical engines (69 names new to the bank)
+- Chess computers: lists dedicated chess machines (2 names new to the bank)
+- Chess engines: lists chess engines directly (1 names new to the bank)
+
 ## In
 - Engines with a Chess Programming Wiki page or a CCRL rating, current or historical.
 - Dedicated chess machines and historical programs that the Chess Programming Wiki documents, even without a CCRL rating.

@@ -165,3 +165,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/image-filter.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Deriche edge detector, Frei–Chen operator, Laplacian, Log-Gabor filter, Phase stretch transform, Robinson compass mask, Scharr, Farid, Frangi filter, Meijering filter, Sato filter.
+- Folded into an existing answer as an alias (4): Unsharp masking -> unsharp mask, Minimum filter -> erosion, Prewitt filter -> Prewitt, Roberts filter -> Roberts cross.
+- Rejected to design/inbox-rejected/image-filter.md: 1.
+- Left for you in the Inbox: 12 (10 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:20 UTC (Sonnet; precision check 4/8; flagged (stayed in the Inbox): CIELAB transform (CIELAB is a colour space; the scope allows colour-space transforms, but this is a generic description of a space conversion, not a named filter, and no source evidence. Also tier too deep for a well-known space.); YCbCr transform (YCbCr is a colour space/encoding; the 'transform' name is a descriptive phrase, not a named filter, and there is no source evidence.); Mean shift filtering (Duplicate/variant of 'mean shift filter' (differs only by inflection); its alias is an API function signature, which is out.); Interleaved gradient noise (A noise function (Jimenez) used for dithering/sampling patterns, not clearly a named image filter; from memory only, no source. Unsure it fits.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Haralick edge detector, SUSAN, mean shift filter, geometric mean filter.
+- Folded into an existing answer as an alias (3): erode -> erosion, Equalize -> histogram equalization, Local gradient -> morphological gradient.
+- Rejected to design/inbox-rejected/image-filter.md: 30.
+- Left for you in the Inbox: 25 (23 unsure, 2 titles to name, 0 clash with a tiered name).

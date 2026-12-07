@@ -1,0 +1,249 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## web-framework · Name a web framework
+- 16,937 Commits · ×1
+- 2.0k forks · ×1
+- ALGOL 58's influence on ALGOL 60 · ×1
+- ALGOL 60 · ×1
+- ALGOL 68 · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Anatoliy Chakkaev · ×1
+- Base One Foundation Component Library · ×1
+- Basic Authentication · ×1
+- Blog · ×1
+- Branches · ×1
+- Brian Noguchi · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build the vagrant virtual machine $ vagrant up · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CODE_OF_CONDUCT.md · ×1
+- CSRF Protection · ×1
+- Certifications · ×1
+- Change directories $ cd FrameworkBenchmarks · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- ColdFusion Markup Language · ×1
+- Common Gateway Interface · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of C# and Java · ×1
+- Comparison of C# and Visual Basic .NET · ×1
+- Comparison of Java and C++ · ×1
+- Comparison of JavaScript-based web frameworks · ×1
+- Comparison of Object Pascal and C · ×1
+- Comparison of Pascal and Borland Delphi · ×1
+- Comparison of Pascal and C · ×1
+- Comparison of Visual Basic and Visual Basic .NET · ×1
+- Comparison of programming languages · ×1
+- Comparison of server-side web frameworks · ×1
+- Comparison of shopping cart software · ×1
+- Compatibility of C and C++ · ×1
+- Component-based Scalable Logical Architecture · ×1
+- CompoundJS · ×1
+- Compression · ×1
+- Computer programming portal · ×1
+- Contact · ×1
+- Content management system · ×1
+- Control flow Foreach loops · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discussions · ×1
+- Discussions tab · ×1
+- Do not share my personal information · ×1
+- Docker Toolbox · ×1
+- Docker for Windows · ×1
+- Dockerfile · ×1
+- Docs · ×1
+- Documentation · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Evaluation strategy List of "Hello World" programs · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Express.js Discussions page · ×1
+- Financial services · ×1
+- Flatiron · ×1
+- Fork 16 · ×1
+- Fork 2k · ×1
+- Framework · ×1
+- FrameworkBenchmarks · ×1
+- Freenode · ×1
+- GNU GPL · ×1
+- Git · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- Higher-order functions Filter · ×1
+- If not · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues 1 · ×1
+- Java view technologies and frameworks · ×1
+- LICENSE · ×1
+- Learn how and when to remove this message · ×1
+- License · ×1
+- List of "Hello World" programs · ×1
+- List of Python software § Web frameworks · ×1
+- List of content management systems · ×1
+- List of rich web application frameworks · ×1
+- List of web service frameworks · ×1
+- LoopBack · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mark Cavage · ×1
+- Matthew Eernisse · ×1
+- Meteor Development Group · ×1
+- Mike McNeil · ×1
+- Multipart Parsing · ×1
+- Name · ×1
+- Nate Smith · ×1
+- New BSD · ×1
+- Nodejitsu · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Null coalescing operators · ×1
+- Object-oriented constructors · ×1
+- Object-oriented programming · ×1
+- Operators Ternary conditional operator · ×1
+- Partners · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Prototype JavaScript Framework · ×1
+- Pull requests · ×1
+- Pylons Framework · ×1
+- Pylons project · ×1
+- Quick Start Guide using vagrant · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Routing - · ×1
+- Run a test $ vagrant ssh $ tfb --mode verify --test gemini · ×1
+- Run a test. $ ./tfb --mode verify --test gemini · ×1
+- Safe navigation operators · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- Security policy · ×1
+- See all industries · ×1
+- Sencha Labs · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 309 · ×1
+- Star 8.1k · ×1
+- Startups · ×1
+- Status · ×1
+- StrongLoop · ×1
+- Support Customer support · ×1
+- TFB documentation · ×1
+- TJ Holowaychuk · ×1
+- Tags · ×1
+- TechEmpower · ×1
+- TechEmpower Framework Benchmarks · ×1
+- Template::Toolkit · ×1
+- Template:Python web frameworks · ×1
+- Terms · ×1
+- Ternary conditional operator · ×1
+- This list may not reflect recent changes · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Twitter · ×1
+- Type systems Dependent types · ×1
+- View all files · ×1
+- Virtualbox · ×1
+- Walmart Labs · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- Zope 2 · ×1
+- benchmark · ×1
+- co · ×1
+- code reuse · ×1
+- consolidate · ×1
+- contribution guide · ×1
+- database · ×1
+- deployment/ vagrant · ×1
+- do that here · ×1
+- docker · ×1
+- domains · ×1
+- dustjs · ×1
+- dynamic websites · ×1
+- entrypoint.sh · ×1
+- fibers · ×1
+- file structure · ×1
+- framework · ×1
+- frameworkbenchmarks · ×1
+- frameworks · ×1
+- freeware · ×1
+- functional test · ×1
+- gitattributes · ×1
+- github · ×1
+- gitignore · ×1
+- handlebars · ×1
+- here · ×1
+- integration test · ×1
+- internal link · ×1
+- mailmap · ×1
+- me@jongleberry.com · ×1
+- memcached · ×1
+- node-frameworks · ×1
+- node-frameworks Public archive Sponsor · ×1
+- performance · ×1
+- pillarjs · ×1
+- plaintext results parser · ×1
+- role-based access control · ×1
+- script.aculo.us · ×1
+- scripts · ×1
+- session · ×1
+- session factory · ×1
+- set index article · ×1
+- sloc · ×1
+- software framework · ×1
+- static websites · ×1
+- suite · ×1
+- synthesis · ×1
+- talk page · ×1
+- techempower/tfb is the name of toolset container to run · ×1
+- template processing · ×1
+- test requirements section · ×1
+- tfb · ×1
+- tfb-status · ×1
+- toolset · ×1
+- vagrant · ×1
+- verifiably mention · ×1
+- web APIs · ×1
+- web applications · ×1
+- web development · ×1
+- web frameworks · ×1
+- web services · ×1
+- wiki · ×1
+- www.techempower.com/benchmarks/ · ×1
+

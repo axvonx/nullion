@@ -1,0 +1,459 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## online-shopping-site · Name an online shopping site
+- 3Com · ×1
+- 3D printing marketplace · ×1
+- 88DB.com Philippines · ×1
+- ASOS.com · ×1
+- AboveNet · ×1
+- Actua Corporation · ×1
+- Adobe · ×1
+- Aeroxchange · ×1
+- Airbnb · ×1
+- Airspan Networks · ×1
+- Akamai · ×1
+- Akamai Technologies · ×1
+- Alexa · ×1
+- Alibaba Cloud · ×1
+- Alphabet · ×1
+- Alphabet Google · ×1
+- AltaVista · ×1
+- Alteon WebSystems · ×1
+- Andrew Filipowski · ×1
+- Angi · ×1
+- Angi Inc · ×1
+- Apartment List · ×1
+- Apple · ×1
+- Apple iCloud · ×1
+- ArtFido · ×1
+- Artizone · ×1
+- Artprice · ×1
+- Artspace · ×1
+- Artsy · ×1
+- Ask.com · ×1
+- Auction · ×1
+- Auctionata · ×1
+- Autotrader.com · ×1
+- Avvo · ×1
+- BMC Software · ×1
+- Baidu · ×1
+- Bandmix · ×1
+- Barnebys · ×1
+- BeatStars · ×1
+- Beenz.com · ×1
+- Beezid · ×1
+- Beijing · ×1
+- Bellevue · ×1
+- Berlin · ×1
+- BernieSez · ×1
+- Bertelsmann Music Group · ×1
+- Besomebody · ×1
+- Bet365 · ×1
+- Beyond · ×1
+- Bezar · ×1
+- Bid on the City · ×1
+- Blazetrak · ×1
+- Block · ×1
+- Bloomberg · ×1
+- Bloomberg L.P · ×1
+- Blucora · ×1
+- Blue Coat Systems · ×1
+- Blue Yonder · ×1
+- Bob Shop · ×1
+- BookFinder.com · ×1
+- BookScouter.com · ×1
+- Booking · ×1
+- Booksy · ×1
+- Boston · ×1
+- Bridge US · ×1
+- Brighter · ×1
+- Broadband Sports · ×1
+- Broadcast.com · ×1
+- Burlington · ×1
+- BuzzFeed · ×1
+- ByteDance · ×1
+- CDK Global · ×1
+- California · ×1
+- Cambridge · ×1
+- CarGurus · ×1
+- Cars.com · ×1
+- Carvana · ×1
+- Cary · ×1
+- Catawiki · ×1
+- Chemdex.com · ×1
+- Chicago · ×1
+- Cisco · ×1
+- CitizenShipper · ×1
+- Cloud computing · ×1
+- Company · ×1
+- Compass · ×1
+- Coolblue · ×1
+- Copart · ×1
+- Covad · ×1
+- Credible · ×1
+- Crowdspring · ×1
+- Cumberland · ×1
+- Dallas · ×1
+- DanCenter · ×1
+- Dania Beach · ×1
+- Delaware · ×1
+- Denver · ×1
+- Digex · ×1
+- Divine · ×1
+- DocuSign · ×1
+- DoneDeal · ×1
+- DoorDash · ×1
+- Doorstep · ×1
+- DoubleClick · ×1
+- Dropbox · ×1
+- Dublin · ×1
+- E-commerce · ×1
+- ERowz · ×1
+- Employees · ×1
+- Euronext Amsterdam · ×1
+- EverQuote · ×1
+- Excite · ×1
+- Exec · ×1
+- Expedia · ×1
+- Facebook · ×1
+- FanSnap · ×1
+- Farfetch · ×1
+- Farmigo · ×1
+- Fees charged to campers · ×1
+- Fees charged to renter · ×1
+- Fees charged to sellers · ×1
+- Field Nation · ×1
+- Firstpex · ×1
+- Fiverr · ×1
+- Flashnotes · ×1
+- Flexport · ×1
+- FlipKey · ×1
+- Flooz.com · ×1
+- Forcepoint · ×1
+- Fort Lauderdale · ×1
+- Freeads.co.uk · ×1
+- Freei · ×1
+- Freelancer · ×1
+- Freightos · ×1
+- G-Market · ×1
+- Gadzoox · ×1
+- GameTZ.com · ×1
+- Gametime · ×1
+- Geebo · ×1
+- Geeknet · ×1
+- GeoCities · ×1
+- Getaround · ×1
+- Go.com · ×1
+- GoDaddy · ×1
+- GoTo · ×1
+- Google · ×1
+- Grab · ×1
+- GreenPal · ×1
+- GreenXchange · ×1
+- GroupPrice · ×1
+- Grubhub · ×1
+- Gumroad · ×1
+- Guru.com · ×1
+- GuruWalk · ×1
+- Hamburg · ×1
+- Handspring · ×1
+- Hangzhou · ×1
+- Headquarters · ×1
+- HealthCare.gov · ×1
+- Healtheon · ×1
+- Hepsiburada · ×1
+- Her-Age · ×1
+- Hipcamp · ×1
+- HomeAdvisor · ×1
+- HomeAway · ×1
+- Houston · ×1
+- Houzz · ×1
+- Huione Group · ×1
+- Huuto.net · ×1
+- Illinois · ×1
+- InSoil · ×1
+- IndieBox · ×1
+- Infor · ×1
+- Infoseek · ×1
+- Inside.com · ×1
+- Instacart · ×1
+- Intel · ×1
+- Internet · ×1
+- Internet America · ×1
+- Irving · ×1
+- Italic · ×1
+- J2 Global · ×1
+- Jacksonville · ×1
+- Jakarta · ×1
+- Jeju City · ×1
+- Jetsuite · ×1
+- Julie Wainwright · ×1
+- Juno Online Services · ×1
+- Kakao · ×1
+- Kaleil Isaza Tuzman · ×1
+- Kaplan · ×1
+- Ken Fox · ×1
+- Key reseller · ×1
+- Kiss · ×1
+- Klarna · ×1
+- Kuaishou · ×1
+- Kuala Lumpur · ×1
+- Kwai · ×1
+- Lastminute.com · ×1
+- LegalMatch · ×1
+- LendingTree · ×1
+- LexShares · ×1
+- Linux · ×1
+- LiquidSpace · ×1
+- Liquidity Services · ×1
+- Lisbon · ×1
+- LivingSocial · ×1
+- Lixtor · ×1
+- LogMeIn · ×1
+- London · ×1
+- LookSmart · ×1
+- Los Angeles · ×1
+- Los Gatos · ×1
+- Lucent Technologies · ×1
+- Lycos · ×1
+- Lyft · ×1
+- MFG.com · ×1
+- MadBid · ×1
+- Maker's Row · ×1
+- Manion's · ×1
+- MarchFirst · ×1
+- Market cap · ×1
+- MarketAxess · ×1
+- Marketspace · ×1
+- Match Group · ×1
+- Mattel · ×1
+- Media · ×1
+- Meituan · ×1
+- Menlo Park · ×1
+- Meta · ×1
+- Meta Facebook · ×1
+- Michael J. Saylor · ×1
+- Michael Loren Mauldin · ×1
+- MicroStrategy · ×1
+- Microsoft · ×1
+- Microsoft Azure · ×1
+- Midvale · ×1
+- Modo · ×1
+- Monster.com · ×1
+- Moscow · ×1
+- Mountain View · ×1
+- Move Loot · ×1
+- Name · ×1
+- Nanjing · ×1
+- Naver · ×1
+- Net2Phone · ×1
+- NetBank · ×1
+- NetEase · ×1
+- NetZero · ×1
+- Netflix · ×1
+- Netscape · ×1
+- Network Solutions · ×1
+- New York · ×1
+- New York City · ×1
+- Newtown · ×1
+- NexTag · ×1
+- Nomad Health · ×1
+- Norwalk · ×1
+- Notehall · ×1
+- Offers.com · ×1
+- Online auction websites · ×1
+- Online brokerages · ×1
+- Online marketplace · ×1
+- Oodle · ×1
+- Openbay · ×1
+- Opendoor · ×1
+- Ottawa · ×1
+- Otto Group · ×1
+- Outgrow.me · ×1
+- Outschool · ×1
+- PDD Holdings · ×1
+- PFSweb · ×1
+- Palm · ×1
+- Patch of Land · ×1
+- PayPal · ×1
+- Pickle · ×1
+- Pinterest · ×1
+- Pixelon · ×1
+- Pleasanton · ×1
+- Polyvore · ×1
+- Porch · ×1
+- Preply · ×1
+- Prodigy · ×1
+- PropSwap · ×1
+- Prosper Marketplace · ×1
+- Pseudo.com · ×1
+- Public Square · ×1
+- Public exchange · ×1
+- Puls · ×1
+- Qualcomm · ×1
+- Quartzy · ×1
+- Quicksales · ×1
+- Rackspace · ×1
+- Radvision · ×1
+- Raise.com · ×1
+- Rank · ×1
+- Razorfish · ×1
+- Real estate in Pakistan · ×1
+- RealSelf · ×1
+- Rebrickable · ×1
+- Redback Networks · ×1
+- Redwood City · ×1
+- Register.com · ×1
+- Reissued.com · ×1
+- Rent.com · ×1
+- Reston · ×1
+- Revenue · ×1
+- Riders Share · ×1
+- Ridesharing companies · ×1
+- Right Media · ×1
+- Rio de Janeiro · ×1
+- Ritmoteca.com · ×1
+- RoomSync · ×1
+- Rotterdam · ×1
+- Rubrikk Group · ×1
+- Salesforce · ×1
+- Salesforce.com · ×1
+- San Antonio · ×1
+- San Francisco · ×1
+- San Jose · ×1
+- San Mateo · ×1
+- Santa Clara · ×1
+- Santa Monica · ×1
+- Savvis · ×1
+- Science Exchange · ×1
+- Scientist.com · ×1
+- Scottsdale · ×1
+- Scout Electromedia · ×1
+- Scripted · ×1
+- Sea Limited · ×1
+- Seattle · ×1
+- SelectQuote · ×1
+- Seongnam · ×1
+- Seoul · ×1
+- ServiceNow · ×1
+- Shanghai · ×1
+- Shenzhen · ×1
+- Shift Technologies · ×1
+- Shiftgig · ×1
+- ShopStyle · ×1
+- Shopify · ×1
+- Shoptiques · ×1
+- Shpoonkle · ×1
+- Shustir · ×1
+- Sina Corp · ×1
+- Singapore · ×1
+- Sittercity.com · ×1
+- Skillshare · ×1
+- Skroutz · ×1
+- Snap · ×1
+- Snapwire · ×1
+- SoHo · ×1
+- Software Advice · ×1
+- Soko Glam · ×1
+- Southlake · ×1
+- SpareFoot · ×1
+- Spotify · ×1
+- StarTimes GO · ×1
+- Startup.com · ×1
+- Steady · ×1
+- Stitch Fix · ×1
+- Stockholm · ×1
+- Stoke-on-Trent · ×1
+- Stringr · ×1
+- Stripe · ×1
+- StubHub · ×1
+- Student.com · ×1
+- Subvert · ×1
+- Sun Microsystems · ×1
+- Suning.com · ×1
+- Sunnyvale · ×1
+- SwoopThat.com · ×1
+- Swoopo · ×1
+- Taskrabbit · ×1
+- Telefónica · ×1
+- Tempe · ×1
+- Tencent · ×1
+- Texas · ×1
+- The Bash · ×1
+- The Grommet · ×1
+- The Learning Company · ×1
+- The Stars Group · ×1
+- The Who · ×1
+- TheFind.com · ×1
+- Thomas Register · ×1
+- Thrilling · ×1
+- Thumbtack · ×1
+- TickPick · ×1
+- TicketIQ · ×1
+- TodayTix · ×1
+- Tokyo · ×1
+- Toptal · ×1
+- Toronto · ×1
+- Tradegood · ×1
+- Tradera · ×1
+- Tradeweb · ×1
+- Tradex Technologies · ×1
+- Tradus · ×1
+- Transmeta · ×1
+- Travelport · ×1
+- Travelzoo · ×1
+- Trip.com · ×1
+- Tripadvisor · ×1
+- Turo · ×1
+- Twice · ×1
+- Twilio · ×1
+- Twitter · ×1
+- USWeb · ×1
+- USell · ×1
+- UShip · ×1
+- Uber · ×1
+- Udemy · ×1
+- Unbabel · ×1
+- UpCounsel · ×1
+- Upstart Holdings · ×1
+- Upwork · ×1
+- Usinternetworking Inc · ×1
+- VWorker · ×1
+- Vacatia · ×1
+- VarageSale · ×1
+- Verbling · ×1
+- Verio · ×1
+- Verisign · ×1
+- Verizon · ×1
+- Vetster · ×1
+- Vignette Corporation · ×1
+- VoIP · ×1
+- VolunteerMatch · ×1
+- Vrbo · ×1
+- Vroom.com · ×1
+- WabiSabiLabi · ×1
+- WebMD · ×1
+- Whop.com · ×1
+- Wolves of Freeport · ×1
+- Workday · ×1
+- Working Not Working · ×1
+- Xceed · ×1
+- Yahoo · ×1
+- Yahoo! · ×1
+- Yandex · ×1
+- Yardsellr · ×1
+- Yellowpages.com · ×1
+- Yoogi's Closet · ×1
+- Zillow · ×1
+- ZipRecruiter · ×1
+- Zocdoc · ×1
+- Zoom Video · ×1
+- Zumper.com · ×1
+- Zwaggle · ×1
+- Zynga · ×1
+- eGain · ×1
+- govWorks · ×1
+- iTunes · ×1
+- iVillage · ×1
+- iWon · ×1
+- theGlobe.com · ×1

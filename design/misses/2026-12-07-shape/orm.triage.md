@@ -1,0 +1,501 @@
+# Missed-guess triage: orm.md (2026-12-07)
+
+## orm · Name an ORM
+
+- Drizzle ORM (×1): already in the bank
+- Enterprise Objects Framework (×1): already in the bank
+- django (×1): **in the Inbox only: still rejected in play until promoted**
+- ADO.NET Entity Framework (×1): the model's name 'Entity Framework' is already in the bank: Microsoft's .NET object-relational mapper, built on ADO.NET.
+- AGPL-3 (×1): not an answer: A software license, not an ORM.
+- AI and Agents 40 (×1): not an answer: Page text or category label, not an ORM.
+- API (×1): not an answer: Generic term, not a named ORM.
+- ASF (×1): not an answer: Apache Software Foundation, not an ORM.
+- ASP.NET 6 (×1): not an answer: A web framework, not an ORM.
+- AST 2 (×1): not an answer: Not an ORM.
+- About (×1): not an answer: Page text, not an ORM.
+- Actions (×1): not an answer: Page text, not an ORM.
+- Actions CI/CD and automation (×1): not an answer: Page text, not an ORM.
+- Activity (×1): not an answer: Page text, not an ORM.
+- Admin Panels 4 (×1): not an answer: Category label, not an ORM.
+- Admin Templates 2 (×1): not an answer: Category label, not an ORM.
+- Advisories (×1): not an answer: Page text, not an ORM.
+- Agile Development Tools 4 (×1): not an answer: Category label, not an ORM.
+- Algorithms and Design Patterns 5 (×1): not an answer: Category label, not an ORM.
+- All Features (×1): not an answer: Page text, not an ORM.
+- All services (×1): not an answer: Page text, not an ORM.
+- Application Servers 3 (×1): not an answer: Category label, not an ORM.
+- Archives (×1): not an answer: Page text, not an ORM.
+- Asynchronous Programming 9 (×1): not an answer: Category label, not an ORM.
+- Audio & Video Processing 8 (×1): not an answer: Category label, not an ORM.
+- Authentication 2 (×1): not an answer: Category label, not an ORM.
+- Authentication 7 (×1): not an answer: Category label, not an ORM.
+- Authorization 2 (×1): not an answer: Category label, not an ORM.
+- Automation 2 (×1): not an answer: Not an object-relational mapping library; it reads as page text.
+- Awesome (×1): not an answer: Not an ORM; it is a generic adjective or a curated-list convention.
+- BSD 68 (×1): not an answer: Not an ORM; it refers to an operating system version, not a database mapping library.
+- Base One Foundation Component Library (×1): **to the Inbox** (judge unsure) as Base One Foundation Component Library (race): Possibly a commercial data-access component library, but I cannot confirm it maps database rows to objects, so it goes to review.
+- Become a sponsor (×1): not an answer: Not an ORM; it is web page text.
+- Benchmarking 1 (×1): not an answer: Not an ORM; it is a generic term with a number.
+- Blog (×1): not an answer: Not an ORM; it is a web publishing term.
+- Blogging 2 (×1): not an answer: Not an ORM; it is a generic term with a number.
+- Branches (×1): not an answer: Not an ORM; it is a version-control term.
+- Brazilian Portuguese 3 (×1): not an answer: Not an ORM; it is a language name with a number.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Not an ORM; it is GitHub page text.
+- Build Build with Copilot (×1): not an answer: Not an ORM; it is GitHub page text.
+- Build Tools 4 (×1): not an answer: Not an ORM; it is a generic build-tooling term.
+- Build tools 9 (×1): not an answer: Not an ORM; it is a generic build-tooling term.
+- Build with Copilot (×1): not an answer: Not an ORM; it is GitHub page text.
+- Built-in Classes Enhancement 5 (×1): not an answer: Not an ORM; it is a generic phrase with a number.
+- Business Software (×1): not an answer: Not an ORM; it is a generic category.
+- Business insights (×1): not an answer: Not an ORM; it is marketing page text.
+- Businesses By Stage Enterprises (×1): not an answer: Not an ORM; it is page navigation text.
+- By Industry Healthcare (×1): not an answer: Not an ORM; it is page navigation text.
+- C 1 (×1): not an answer: Not an ORM; it refers to the C programming language with a number.
+- C 4 (×1): not an answer: Not an ORM; it refers to the C programming language with a number.
+- C 6 (×1): not an answer: Not an ORM; it refers to the C programming language with a number.
+- C# 1 (×1): not an answer: Not an ORM; it refers to the C# programming language with a number.
+- C# 43 (×1): not an answer: Not an ORM; it refers to the C# programming language with a number.
+- C++ 11 (×1): not an answer: A language version, not an ORM.
+- C++ 15 (×1): not an answer: A language version, not an ORM.
+- C++ 9 (×1): not an answer: A language version, not an ORM.
+- CC BY-SA 4.0 (×1): not an answer: A Creative Commons license, not an ORM.
+- CLI Development 13 (×1): not an answer: Page text or a category label, not an ORM.
+- CLI Tools 10 (×1): not an answer: Page text or a category label, not an ORM.
+- CMS 2 (×1): not an answer: A content-management category, not an ORM.
+- CRUD Generators 1 (×1): not an answer: Page text or a category label, not an ORM.
+- Caching 6 (×1): not an answer: Page text or a category label, not an ORM.
+- Certifications (×1): not an answer: Not an ORM.
+- Changelog (×1): not an answer: A document type, not an ORM.
+- Cheatsheets 3 (×1): not an answer: Page text or a category label, not an ORM.
+- Clear All Filters (×1): not an answer: UI button text, not an ORM.
+- Clear filters (×1): not an answer: UI button text, not an ORM.
+- Code (×1): not an answer: Too generic to be an ORM.
+- Code Analysis 20 (×1): not an answer: Page text or a category label, not an ORM.
+- Code Generators 15 (×1): not an answer: Page text or a category label, not an ORM.
+- Code Quality Quality analysis (×1): not an answer: Page text, not an ORM.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not an ORM.
+- Codespaces Cloud development environments (×1): not an answer: Page text for a GitHub product, not an ORM.
+- CoffeeScript 5 (×1): not an answer: A programming language, not an ORM.
+- Collaborative Development 1 (×1): not an answer: Page text or a category label, not an ORM.
+- Command-line apps 47 (×1): not an answer: Page text or a category label, not an ORM.
+- Command-line utilities 40 (×1): not an answer: Page text or a category label, not an ORM.
+- Commits (×1): not an answer: A version-control concept, not an ORM.
+- Community (×1): not an answer: A generic word for a group of people, not an ORM.
+- Community Forum (×1): not an answer: A discussion site, not an ORM.
+- Company About (×1): not an answer: A website page label, not an ORM.
+- Comparison of object–relational mapping software (×1): not an answer: A Wikipedia article title, which is page text rather than an ORM.
+- Compression 5 (×1): not an answer: A data-compression concept with a stray number, not an ORM.
+- Computer Vision 7 (×1): not an answer: A field of AI, not an ORM.
+- Computer-Aided Software Engineering (×1): not an answer: A category of software-development tools, not a named ORM.
+- Configuration Files 5 (×1): not an answer: A generic file category, not an ORM.
+- Contact (×1): not an answer: A website page label, not an ORM.
+- Content management systems 6 (×1): not an answer: A software category, not an ORM.
+- Control flow 10 (×1): not an answer: A programming concept, not an ORM.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A product marketing phrase, not an ORM.
+- Core Data by Apple for Mac OS X and iOS (×1): the model's name 'Core Data' is already in the bank: Apple's object graph and persistence framework maps objects to SQLite and other stores, so it counts as an ORM-style library.
+- Create a Project (×1): not an answer: A UI action label, not an ORM.
+- Creative Commons Attribution License 6 (×1): not an answer: A software licence, not an ORM.
+- Cross-platform integration 4 (×1): not an answer: A generic concept, not an ORM.
+- Cryptography 4 (×1): not an answer: A field of computer science, not an ORM.
+- Customer Stories (×1): not an answer: A website page label, not an ORM.
+- Customer support (×1): not an answer: A business function, not an ORM.
+- Customize Copilot (×1): not an answer: A UI action label, not an ORM.
+- Cython 3 (×1): not an answer: A Python-to-C compiler, not an ORM.
+- D 1 (×1): not an answer: The D programming language, not an ORM.
+- Dashboards (×1): not an answer: A UI pattern, not an ORM.
+- Data Analysis 3 (×1): not an answer: A generic activity, not an ORM.
+- Data Ingestion / ETL 6 (×1): not an answer: A data-pipeline process, not an ORM.
+- Data Validation 4 (×1): not an answer: A category label with a number, not an ORM.
+- Data Visualization 11 (×1): not an answer: A category label with a number, not an ORM.
+- Data validation 8 (×1): not an answer: A category label with a number, not an ORM.
+- Database 28 (×1): not an answer: A generic term with a number, not an ORM.
+- Database 6 (×1): not an answer: A generic term with a number, not an ORM.
+- Database Drivers 19 (×1): not an answer: A category label with a number, not an ORM.
+- Date 6 (×1): not an answer: A number, not an ORM.
+- Date and Time 5 (×1): not an answer: A category label with a number, not an ORM.
+- Debugging / Profiling 14 (×1): not an answer: A category label with a number, not an ORM.
+- Debugging Tools 12 (×1): not an answer: A category label with a number, not an ORM.
+- Deep Learning 7 (×1): not an answer: A category label with a number, not an ORM.
+- Dependabot (×1): not an answer: A GitHub dependency-update bot, not an ORM.
+- Dependency Parser (×1): not an answer: A natural-language or compiler tool, not an ORM.
+- Dependency Resolver (×1): not an answer: A package-management concept, not an ORM.
+- Desktop Operating Systems 5 (×1): not an answer: A category label with a number, not an ORM.
+- DevOps Tools 16 (×1): not an answer: A category label with a number, not an ORM.
+- Developer articles (×1): not an answer: Page text or a content category, not an ORM.
+- Developers Learn Documentation (×1): not an answer: Page text or a documentation site name, not an ORM.
+- Diff (×1): not an answer: A file-comparison concept, not an ORM.
+- Digest (×1): not an answer: A hash or summary concept, not an ORM.
+- Distributed Computing 5 (×1): not an answer: A category label with a number, not an ORM.
+- Distributed Tracing 1 (×1): not an answer: A category label with a number, not an ORM.
+- Distribution 5 (×1): not an answer: A number-suffixed generic term, not an ORM.
+- Do not share my personal information (×1): not an answer: Page text, not an ORM.
+- Docker (×1): not an answer: A container platform, not an ORM.
+- Docs (×1): not an answer: Page text, not an ORM.
+- Documentation (×1): not an answer: Page text, not an ORM.
+- Documentation 4 (×1): not an answer: Page text with a stray number, not an ORM.
+- Documentation 6 (×1): not an answer: Page text with a stray number, not an ORM.
+- ERP 1 (×1): not an answer: Enterprise resource planning category with a stray number, not an ORM.
+- Eclipse Distribution License (×1): not an answer: Software license, not an ORM.
+- Ecosyste.ms (×1): not an answer: Open-source metadata website, not an ORM.
+- Email 3 (×1): not an answer: Not an ORM.
+- Email 5 (×1): not an answer: Not an ORM.
+- Enterprises (×1): not an answer: Page text, not an ORM.
+- Environment Management 4 (×1): not an answer: Category label with a stray number, not an ORM.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text from GitHub, not an ORM.
+- Events & webinars (×1): not an answer: Page text, not an ORM.
+- Explore Trending repos (×1): not an answer: Page text from GitHub, not an ORM.
+- File Format Processing 19 (×1): not an answer: Category label with a stray number, not an ORM.
+- File Manipulation 18 (×1): not an answer: Category label with a stray number, not an ORM.
+- Filesystem 16 (×1): not an answer: Category label with a stray number, not an ORM.
+- Financial services (×1): not an answer: Not an ORM.
+- Fork 28 (×1): not an answer: GitHub UI text with a stray number, not an ORM.
+- Formats and Protocols 13 (×1): not an answer: Category label with a stray number, not an ORM.
+- Forum 1 (×1): not an answer: Not an ORM.
+- Functional Programming 5 (×1): not an answer: Category label with a stray number, not an ORM.
+- Functional programming 6 (×1): not an answer: Category label with a stray number, not an ORM.
+- Funds (×1): not an answer: Not an ORM.
+- GNU Lesser General Public License (×1): not an answer: Software license, not an ORM.
+- GUI Development 12 (×1): not an answer: A topic or category label, not an ORM library.
+- Game Development 7 (×1): not an answer: A topic or category label, not an ORM library.
+- Geolocation 3 (×1): not an answer: A topic or category label, not an ORM library.
+- GitHub (×1): not an answer: A code hosting platform, not an ORM.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product description, not an ORM.
+- GitHub Repository hosting (×1): not an answer: A description of a GitHub service, not an ORM.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not an ORM.
+- GitHub Status (×1): not an answer: A GitHub uptime status page, not an ORM.
+- Go 1 (×1): not an answer: The Go language release, not an ORM.
+- GoBatis (×1): **to the Inbox** as GoBatis (race): A real Go object-relational mapping library, a port of MyBatis's SQL-to-struct mapping approach.
+- Government (×1): not an answer: Not a software library or ORM.
+- HTML 2 (×1): not an answer: A markup language version, not an ORM.
+- HTML 4 (×1): not an answer: A markup language version, not an ORM.
+- HTML Manipulation 5 (×1): not an answer: A topic label, not an ORM.
+- HTTP 12 (×1): not an answer: A protocol version label, not an ORM.
+- HTTP Clients 6 (×1): not an answer: A category label, not an ORM.
+- Hardware 4 (×1): not an answer: A topic label, not an ORM.
+- Hardware 9 (×1): not an answer: A topic label, not an ORM.
+- Healthcare (×1): not an answer: A domain, not an ORM.
+- Humanize 5 (×1): not an answer: Not an ORM; a generic word with a number.
+- Image 8 (×1): not an answer: A topic label, not an ORM.
+- Image Processing 8 (×1): not an answer: A topic label, not an ORM.
+- Implementations 5 (×1): not an answer: A generic label, not an ORM.
+- Insights (×1): not an answer: A generic word or GitHub feature, not an ORM.
+- Integrated Development Environments (×1): not an answer: A category of tools, not an ORM.
+- Integrations (×1): not an answer: A generic word, not an ORM.
+- Interactive Interpreter 5 (×1): not an answer: Not an ORM.
+- Internationalization (×1): not an answer: A software concept, not an ORM.
+- Issues (×1): not an answer: Not an ORM.
+- Issues 4 (×1): not an answer: Not an ORM.
+- JOOQ Object Oriented Querying (×1): **to the Inbox** as jOOQ (leak): jOOQ (Java Object Oriented Querying) is a Java library listed among ORM software, though it is closer to a typed SQL builder.
+- JPA 2.0 (×1): **to the Inbox** as Java Persistence API (JPA) (npe): JPA is the Java ORM specification, and 2.0 is one of its versions.
+- JSON representation (×1): not an answer: A data format, not an ORM.
+- JSP 4 (×1): not an answer: JavaServer Pages is a templating technology, not an ORM.
+- JavaScript 358 (×1): not an answer: Not an ORM.
+- Job Schedulers 6 (×1): not an answer: Not an ORM.
+- Job queues 12 (×1): not an answer: Not an ORM.
+- Jupyter Notebook 2 (×1): not an answer: Not an ORM.
+- LICENSE (×1): not an answer: A file name, not an ORM.
+- Laravel Doctrine ORM (×1): the model's name 'Doctrine ORM' is already in the bank: Doctrine ORM is a real PHP object-relational mapper; the Laravel part names only the integration.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not an ORM.
+- License Parser (×1): not an answer: Not an ORM.
+- List of object–relational mapping software (×1): not an answer: A page title, not an ORM.
+- LiteSQL C++ Object Persistence Framework (×1): **to the Inbox** as LiteSQL (heisenbug): LiteSQL is a real C++ object-relational persistence library for SQLite and other databases.
+- Logging 4 (×1): not an answer: Not an ORM.
+- Logging 5 (×1): not an answer: Not an ORM.
+- MIT license (×1): not an answer: A software license, not an ORM.
+- Machine Learning 13 (×1): not an answer: Not an ORM.
+- Mad science 19 (×1): not an answer: Not an ORM.
+- Makefile (×1): not an answer: A build file, not an ORM.
+- Manage cookies (×1): not an answer: Page UI text, not an ORM.
+- Manufacturing (×1): not an answer: Category label, not an ORM.
+- Math 5 (×1): not an answer: Category label with a count, not an ORM.
+- Messaging 4 (×1): not an answer: Category label with a count, not an ORM.
+- Microsoft ADO.NET Entity Framework (×1): the model's name 'Entity Framework' is already in the bank: Microsoft's ORM for .NET that maps database rows to objects, commonly known as Entity Framework.
+- Microsoft Windows 4 (×1): not an answer: Not an ORM.
+- Minifiers 5 (×1): not an answer: Category label with a count, not an ORM.
+- Miscellaneous 2 (×1): not an answer: Category label with a count, not an ORM.
+- Miscellaneous 42 (×1): not an answer: Category label with a count, not an ORM.
+- Mobile Operating Systems 11 (×1): not an answer: Category label with a count, not an ORM.
+- More... Category filters (×1): not an answer: Page UI text, not an ORM.
+- More... OS filters (×1): not an answer: Page UI text, not an ORM.
+- More... Programming Language filters (×1): not an answer: Page UI text, not an ORM.
+- More... Status filters (×1): not an answer: Page UI text, not an ORM.
+- More... Translations filters (×1): not an answer: Page UI text, not an ORM.
+- Most Popular Most Popular (×1): not an answer: Page UI text, not an ORM.
+- Name (×1): not an answer: Generic word or page label, not an ORM.
+- Natural Language Processing 8 (×1): not an answer: Category label with a count, not an ORM.
+- Natural language processing 5 (×1): not an answer: Category label with a count, not an ORM.
+- Network 5 (×1): not an answer: Category label with a count, not an ORM.
+- Network Virtualization 3 (×1): not an answer: Category label with a count, not an ORM.
+- Newsletters 4 (×1): not an answer: Category label with a count, not an ORM.
+- Node.js management 5 (×1): not an answer: Category label with a count, not an ORM.
+- Nonprofits (×1): not an answer: Category label, not an ORM.
+- Notifications (×1): not an answer: Generic concept or page label, not an ORM.
+- Number 4 (×1): not an answer: Not an ORM; a stray number from page text.
+- ORM 8 (×1): not an answer: Not an ORM; the acronym with a page-count artifact.
+- OSI-Approved Open Source 199 (×1): not an answer: Page text with a count, not an ORM.
+- OST (×1): not an answer: Not an object-relational mapping library or framework.
+- Object Brokering 1 (×1): not an answer: Page text with a count, not an ORM.
+- Object Oriented 16 (×1): not an answer: Page text with a count, not an ORM.
+- Object-Relational Mapping (×1): not an answer: This is the general concept, not a named library or framework.
+- Object–relational mapping (×1): not an answer: This is the general concept, not a named library or framework.
+- Official 1 (×1): not an answer: Page text with a count, not an ORM.
+- Open Collective (×1): not an answer: A funding platform, not an ORM.
+- Open Source Software (×1): not an answer: A general concept, not an ORM.
+- PHP 34 (×1): not an answer: A language name with a count, not an ORM.
+- Package Management 8 (×1): not an answer: Page text with a count, not an ORM.
+- Package Repositories 3 (×1): not an answer: Page text with a count, not an ORM.
+- Packages (×1): not an answer: Page navigation text, not an ORM.
+- Packages 504 (×1): not an answer: Page text with a count, not an ORM.
+- Papers (×1): not an answer: Page navigation text, not an ORM.
+- Parser Generators 1 (×1): not an answer: Page text with a count, not an ORM.
+- Parsing 23 (×1): not an answer: Page text with a count, not an ORM.
+- Partners (×1): not an answer: Page navigation text, not an ORM.
+- Penetration Testing 5 (×1): not an answer: Page text with a count, not an ORM.
+- Podcasts 5 (×1): not an answer: Page text with a count, not an ORM.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not an ORM.
+- Pricing (×1): not an answer: Page navigation text, not an ORM.
+- Privacy (×1): not an answer: Page navigation text, not an ORM.
+- Process management 7 (×1): not an answer: Page text with a count; not an ORM.
+- Production/Stable 59 (×1): not an answer: PyPI-style classifier text with a count; not an ORM.
+- Project Name (×1): not an answer: Generic form label; not an ORM.
+- Projects (×1): not an answer: Generic UI word; not an ORM.
+- Projects 558 (×1): not an answer: Page text with a count; not an ORM.
+- Pull requests 3 (×1): not an answer: GitHub page text with a count; not an ORM.
+- Python 2 (×1): not an answer: Programming language version, not an ORM.
+- Python 458 (×1): not an answer: Page text with a count; not an ORM.
+- Quantum Computing 4 (×1): not an answer: Topic text with a count; not an ORM.
+- README (×1): not an answer: A documentation file name; not an ORM.
+- README.md (×1): not an answer: A documentation file name; not an ORM.
+- Readme (×1): not an answer: A documentation file name; not an ORM.
+- Real-time 10 (×1): not an answer: Topic text with a count; not an ORM.
+- Recommender Systems 3 (×1): not an answer: Topic text with a count; not an ORM.
+- Related lists 2 (×1): not an answer: Page text with a count; not an ORM.
+- Reload (×1): not an answer: A generic action word; not an ORM.
+- Report repository (×1): not an answer: GitHub page text; not an ORM.
+- Repositories (×1): not an answer: Generic UI word; not an ORM.
+- Resource center (×1): not an answer: Website page text; not an ORM.
+- Resources 10 (×1): not an answer: Page text with a count; not an ORM.
+- Resources 17 (×1): not an answer: Page text with a count; not an ORM.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text; not an ORM.
+- Ruby (×1): not an answer: Programming language; Ruby itself is not an ORM (ActiveRecord is one).
+- Rust 16 (×1): not an answer: Programming language text with a count; not an ORM.
+- Rust 5 (×1): not an answer: Programming language text with a count; not an ORM.
+- SBOM Parser (×1): not an answer: A software bill of materials tool, not an ORM.
+- Science 18 (×1): not an answer: Page navigation text, not an ORM.
+- Scientific/Engineering 3 (×1): not an answer: Page category text, not an ORM.
+- Search 5 (×1): not an answer: Page navigation text, not an ORM.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product feature marketing text, not an ORM.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product feature marketing text, not an ORM.
+- Security (×1): not an answer: A generic category word, not an ORM.
+- Security 6 (×1): not an answer: Page navigation text, not an ORM.
+- Security and quality (×1): not an answer: Page category text, not an ORM.
+- See all industries (×1): not an answer: Page link text, not an ORM.
+- Serialization 3 (×1): not an answer: Page navigation text, not an ORM.
+- Serialization 6 (×1): not an answer: Page navigation text, not an ORM.
+- Server Operating Systems 1 (×1): not an answer: Page category text, not an ORM.
+- Shell 4 (×1): not an answer: Page navigation text, not an ORM.
+- Sign up (×1): not an answer: Website button text, not an ORM.
+- Site Documentation (×1): not an answer: Website navigation text, not an ORM.
+- Skip to content (×1): not an answer: Website accessibility link text, not an ORM.
+- Small and medium teams (×1): not an answer: Marketing audience text, not an ORM.
+- Software Development (×1): not an answer: A generic category, not an ORM.
+- Software Development 222 Object-Relational Mapping (×1): not an answer: Page category listing text that names a concept, not a specific ORM.
+- Software Testing 1 (×1): not an answer: Page category text, not an ORM.
+- Source 1 (×1): not an answer: Page navigation text, not an ORM.
+- Source Code Analysis 1 (×1): not an answer: Page category text, not an ORM.
+- SourceForge Podcast (×1): not an answer: A website podcast, not an ORM.
+- SourceForge Reviews (×1): not an answer: A website section, not an ORM.
+- Sponsors (×1): not an answer: Page section heading, not an ORM.
+- Sponsors 2 (×1): not an answer: Page text with a numeric suffix, not an ORM.
+- Star 662 (×1): not an answer: GitHub star count text, not an ORM.
+- Startups (×1): not an answer: Generic page text, not an ORM.
+- Static Site Generators 2 (×1): not an answer: Category heading text, not an ORM.
+- Static site generators 3 (×1): not an answer: Category heading text, not an ORM.
+- Status (×1): not an answer: Generic page text, not an ORM.
+- Streams 13 (×1): not an answer: Page text with a numeric suffix, not an ORM.
+- Subscribe to our Newsletter (×1): not an answer: Website call-to-action text, not an ORM.
+- Summary (×1): not an answer: Generic page text, not an ORM.
+- Supply Chain Security 2 (×1): not an answer: Category heading text, not an ORM.
+- Support (×1): not an answer: Generic page text, not an ORM.
+- Support Customer support (×1): not an answer: Page text fragment, not an ORM.
+- TOPLink/Smalltalk (×1): **to the Inbox** as TopLink for Smalltalk (race): Cincom's TopLink object-relational mapping framework for Smalltalk.
+- Tags (×1): not an answer: Generic page text, not an ORM.
+- Task Queues 5 (×1): not an answer: Category heading text, not an ORM.
+- Template Engines 2 (×1): not an answer: Category heading text, not an ORM.
+- Templating 5 (×1): not an answer: Category heading text, not an ORM.
+- Terms (×1): not an answer: Generic page text, not an ORM.
+- Testing 22 (×1): not an answer: Category heading text, not an ORM.
+- Testing 27 (×1): not an answer: Category heading text, not an ORM.
+- Text 16 (×1): not an answer: Page text with a numeric suffix, not an ORM.
+- Text Processing 15 (×1): not an answer: Category heading text, not an ORM.
+- Timeline (×1): not an answer: Generic page text, not an ORM.
+- Tools 1 (×1): not an answer: Category heading text, not an ORM.
+- Top Downloaded Projects (×1): not an answer: Page text, not an ORM.
+- Training (×1): not an answer: Page text, not an ORM.
+- Trending repos (×1): not an answer: Page text, not an ORM.
+- Trust Center (×1): not an answer: Page text, not an ORM.
+- Tutorials 7 (×1): not an answer: Page text with a count, not an ORM.
+- TypeScript 106 (×1): not an answer: Language name with a count, not an ORM.
+- TypeScript 5 (×1): not an answer: Language name with a count, not an ORM.
+- UML 2 (×1): not an answer: Modeling language, not an ORM.
+- URL 7 (×1): not an answer: Web identifier with a count, not an ORM.
+- View 6446 business solutions (×1): not an answer: Page text, not an ORM.
+- View all files (×1): not an answer: Page text, not an ORM.
+- Visual Basic .NET 4 (×1): not an answer: Programming language, not an ORM.
+- Web APIs 11 (×1): not an answer: Page text with a count, not an ORM.
+- Web Asset Management 3 (×1): not an answer: Page text with a count, not an ORM.
+- Web Frameworks 11 (×1): not an answer: Category name with a count, not a specific ORM.
+- Web Scraping 8 (×1): not an answer: Page text with a count, not an ORM.
+- Web Security 4 (×1): not an answer: Page text with a count, not an ORM.
+- Web Servers 5 (×1): not an answer: Page text with a count, not an ORM.
+- Web frameworks 23 (×1): not an answer: Category name with a count, not a specific ORM.
+- WebSocket 5 (×1): not an answer: Protocol with a count, not an ORM.
+- Websites 1 (×1): not an answer: Page text with a count, not an ORM.
+- Weird 9 (×1): not an answer: Not an ORM; a word with a count.
+- Why GitHub (×1): not an answer: Page text, not an ORM.
+- XML Editor/Validator/Designer with CAMV (×1): not an answer: Description of a tool, not an ORM.
+- XSL (×1): not an answer: Stylesheet language, not an ORM.
+- You're on page 1 (×1): not an answer: Page text, not an ORM.
+- agents 11 (×1): not an answer: Generic word with a number, not an ORM.
+- ai 21 (×1): not an answer: Generic word with a number, not an ORM.
+- ai-agents 11 (×1): not an answer: Generic term with a number, not an ORM.
+- api 11 (×1): not an answer: Generic word with a number, not an ORM.
+- api 14 (×1): not an answer: Generic word with a number, not an ORM.
+- artificial-intelligence 7 (×1): not an answer: Generic term with a number, not an ORM.
+- async 8 (×1): not an answer: Generic word with a number, not an ORM.
+- asyncio 21 (×1): not an answer: Python's asyncio is a concurrency library, not an ORM.
+- awesome 9 (×1): not an answer: Generic word with a number, not an ORM.
+- awesome-go-orms (×1): not an answer: A curated list of Go ORMs, not an ORM itself.
+- awesome-list (×1): not an answer: Generic name for a curated list, not an ORM.
+- awesome-sqlalchemy (×1): not an answer: A curated list about SQLAlchemy, not an ORM itself.
+- beanie (×1): **to the Inbox** (judge unsure) as Beanie (leak): Python object-document mapper for MongoDB; it maps documents, not relational rows, so membership is borderline.
+- browser 12 (×1): not an answer: Generic word with a number, not an ORM.
+- cam editor (×1): not an answer: A CAM editor, not an ORM.
+- cli 20 (×1): not an answer: Generic word with a number, not an ORM.
+- cli 32 (×1): not an answer: Generic word with a number, not an ORM.
+- cli-app 8 (×1): not an answer: Generic term with a number, not an ORM.
+- code/schema generator (×1): not an answer: A description of a tool type, not a named ORM.
+- command-line 15 (×1): not an answer: Generic term with a number, not an ORM.
+- cross-platform 8 (×1): not an answer: Generic term with a number, not an ORM.
+- data 7 (×1): not an answer: Generic word with a number, not an ORM.
+- data-analysis 8 (×1): not an answer: Generic term with a number, not an ORM.
+- data-engineering 8 (×1): not an answer: Generic term with a number, not an ORM.
+- data-science 34 (×1): not an answer: A numbered phrase, not an ORM library.
+- data-visualization 8 (×1): not an answer: A numbered phrase, not an ORM library.
+- database 14 (×1): not an answer: Generic term with a number, not a named ORM.
+- database 9 (×1): not an answer: Generic term with a number, not a named ORM.
+- deep-learning 17 (×1): not an answer: A numbered phrase, not an ORM library.
+- developer-tools 8 (×1): not an answer: A numbered phrase, not an ORM library.
+- django 25 (×1): the model's name 'Django ORM' is already in the bank: Django's built-in ORM maps database rows to Python model objects.
+- ecosyste.ms (×1): not an answer: A web service for open-source package metadata, not an ORM.
+- ecosyste.ms All services Data Packages (×1): not an answer: Website page text, not an ORM.
+- electron 6 (×1): not an answer: A desktop app framework, not an ORM.
+- es6 7 (×1): not an answer: A JavaScript language version, not an ORM.
+- express 6 (×1): not an answer: A web server framework, not an ORM.
+- fastapi 8 (×1): not an answer: A web API framework, not an ORM.
+- fgt_vm64_kvm-v6-build0932-fortinet.out.kvm.qcow2 (×1): not an answer: A disk image filename, not an ORM.
+- flask 12 (×1): not an answer: Flask is a web framework; the ORM is a separate add-on like Flask-SQLAlchemy.
+- framework 10 (×1): not an answer: Generic term with a number, not a named ORM.
+- framework 11 (×1): not an answer: Generic term with a number, not a named ORM.
+- github/ workflows (×1): not an answer: A GitHub Actions feature, not an ORM.
+- gitignore (×1): not an answer: A Git configuration file, not an ORM.
+- go-firestorm (×1): **to the Inbox** (judge unsure) as go-firestorm (heisenbug): I don't recognise this Go library well enough to confirm it is an ORM for Firestore.
+- go-queryset (×1): **to the Inbox** as go-queryset (heisenbug): A Go library that generates type-safe ORM-style query code on top of GORM.
+- go-sqlbuilder (×1): not an answer: A Go SQL query builder, not an object-relational mapper.
+- go-store (×1): **to the Inbox** (judge unsure) as go-store (heisenbug): The name is too generic for me to tell whether it is an ORM.
+- golangci.yml (×1): not an answer: A configuration filename, not an ORM.
+- graphql 6 (×1): not an answer: A query language for APIs, not an ORM.
+- grimoire (×1): not an answer: A grimoire is a book of spells, not an ORM.
+- gui 8 (×1): not an answer: Not an ORM; a version-like string with no ORM name.
+- hibernate-orm-5.6.15 (×1): the model's name 'Hibernate ORM' is already in the bank: A versioned identifier for Hibernate ORM, the well-known Java ORM.
+- hibernate-release-5.6.15.final.zip (×1): the model's name 'Hibernate ORM' is already in the bank: A release archive name for Hibernate ORM, the well-known Java ORM.
+- hibernate-release-6.4.4 (×1): the model's name 'Hibernate ORM' is already in the bank: A versioned release identifier for Hibernate ORM, the well-known Java ORM.
+- html 6 (×1): not an answer: A markup language with a number; not an ORM.
+- http 12 (×1): not an answer: A protocol with a number; not an ORM.
+- http 15 (×1): not an answer: A protocol with a number; not an ORM.
+- https://gitea.com/xorm/xorm (×1): the model's name 'XORM' is already in the bank: A URL to XORM, a Go object-relational mapping library.
+- https://github.com/correia-jpv/fucking-awesome-nodejs (×1): not an answer: An awesome-list repository of Node.js resources, not an ORM.
+- https://github.com/vinta/awesome-python (×1): not an answer: An awesome-list repository of Python resources, not an ORM.
+- iBoxDB Resources (×1): **to the Inbox** (judge unsure) as iBoxDB Resources (heisenbug): Possibly iBoxDB, an embedded database with object-style access, but I don't recognise it well enough to confirm; the 'Resources' suffix looks like page text.
+- improve it (×1): not an answer: A phrase, not an ORM.
+- inline citations (×1): not an answer: A writing term, not an ORM.
+- iot 8 (×1): not an answer: Not an ORM; a term with a number.
+- javascript 149 (×1): not an answer: A language with a number; not an ORM.
+- js 7 (×1): not an answer: A language abbreviation with a number; not an ORM.
+- json 11 (×1): not an answer: A data format with a number; not an ORM.
+- json 14 (×1): not an answer: A data format with a number; not an ORM.
+- koa 6 (×1): not an answer: Koa is a web framework, not an ORM, and this has a number attached.
+- linter 11 (×1): not an answer: A tool type with a number; not an ORM.
+- linux 6 (×1): not an answer: An operating system with a number; not an ORM.
+- linux 7 (×1): not an answer: An operating system with a number; not an ORM.
+- list.txt (×1): not an answer: A filename, not an ORM.
+- llm 19 (×1): not an answer: A model type with a number; not an ORM.
+- machine-learning 31 (×1): not an answer: A field of study, not an ORM library or framework.
+- macos 6 (×1): not an answer: An operating system, not an ORM.
+- main_test.go (×1): not an answer: A Go test filename, not an ORM.
+- markdown 9 (×1): not an answer: A markup language, not an ORM.
+- microservices 6 (×1): not an answer: An architectural style, not an ORM.
+- mongodb 10 (×1): not an answer: A database, not an ORM library (though ODMs like Mongoose exist for it).
+- mysql 13 (×1): not an answer: A database, not an ORM.
+- net framework v4.0.30319 (×1): not an answer: A .NET Framework version string, not an ORM.
+- node 47 (×1): not an answer: A JavaScript runtime, not an ORM.
+- node-js 11 (×1): not an answer: A JavaScript runtime, not an ORM.
+- node-module 6 (×1): not an answer: A generic packaging term, not an ORM.
+- nodejs 171 (×1): not an answer: A JavaScript runtime, not an ORM.
+- npm 12 (×1): not an answer: A package manager, not an ORM.
+- npm-package 17 (×1): not an answer: A generic packaging term, not an ORM.
+- object–relational mapping (×1): not an answer: The general concept, not a named ORM library or framework.
+- open-source 8 (×1): not an answer: A software licensing concept, not an ORM.
+- openai 12 (×1): not an answer: An AI company, not an ORM.
+- original research (×1): not an answer: A publishing concept, not an ORM.
+- orm 8 (×1): not an answer: The generic abbreviation for the concept, not a named ORM.
+- ormeter.net (×1): not an answer: A website that compares ORMs, not an ORM itself.
+- ormeter.net .NET LINQ ORM Comparison (×1): not an answer: Page title text, not an ORM.
+- pandas 11 (×1): not an answer: A Python data-analysis library, not an ORM.
+- performance 7 (×1): not an answer: A general concept, not an ORM.
+- postgres 7 (×1): not an answer: A database, not an ORM.
+- postgresql 16 (×1): not an answer: A database, not an ORM.
+- prisma-client-go (×1): **to the Inbox** as Prisma Client Go (race): The Go client for the Prisma ORM, which maps database rows to Go structs.
+- promise 8 (×1): not an answer: Not an ORM; it is a version-suffixed term that names no object-relational mapping library.
+- pydantic 13 (×1): not an answer: Pydantic is a data validation library, not an object-relational mapper.
+- pypi 8 (×1): not an answer: PyPI is a package index, not an object-relational mapper.
+- python 359 (×1): not an answer: Python is a language, and this entry is not an ORM.
+- python3 30 (×1): not an answer: Python 3 is a language, and this entry is not an ORM.
+- pytorch 14 (×1): not an answer: PyTorch is a machine learning framework, not an ORM.
+- queue 6 (×1): not an answer: A queue is a data structure, not an ORM.
+- rag 8 (×1): not an answer: RAG is retrieval-augmented generation, not an ORM.
+- react 9 (×1): not an answer: React is a UI library, not an ORM.
+- redis 8 (×1): not an answer: Redis is a key-value database, and this entry is not an ORM.
+- redis 9 (×1): not an answer: Redis is a key-value database, and this entry is not an ORM.
+- relate (×1): **to the Inbox** (judge unsure) as relate (heisenbug): I do not recognise a specific ORM named Relate, so a reviewer should check it.
+- rest 8 (×1): not an answer: REST is an API style, not an ORM.
+- rest 9 (×1): not an answer: REST is an API style, not an ORM.
+- rust 13 (×1): not an answer: Rust is a programming language, not an ORM.
+- security 7 (×1): not an answer: Security is a general concept, not an ORM.
+- server 10 (×1): not an answer: A server is a general concept, not an ORM.
+- shell 8 (×1): not an answer: A shell is a command interpreter, not an ORM.
+- sql 11 (×1): not an answer: SQL is a query language, not an ORM.
+- sql 7 (×1): not an answer: SQL is a query language, not an ORM.
+- sqlboiler (×1): **to the Inbox** as SQLBoiler (heisenbug): A Go tool that generates ORM-style code from a database schema, documented in its project repository.
+- sqlite (×1): not an answer: SQLite is a database engine, not an ORM.
+- sqlite 11 (×1): not an answer: SQLite is a database engine, not an ORM.
+- stream 7 (×1): not an answer: A stream is a general concept, not an ORM.
+- swagger 7 (×1): not an answer: A version-numbered name, not an ORM.
+- synthesis (×1): not an answer: A general word, not an ORM.
+- talk page (×1): not an answer: Wiki page text, not an ORM.
+- terminal 10 (×1): not an answer: Not an ORM.
+- terminal 8 (×1): not an answer: Not an ORM.
+- test 6 (×1): not an answer: Not an ORM.
+- testing 14 (×1): not an answer: Not an ORM.
+- testing 15 (×1): not an answer: Not an ORM.
+- testing-tools 6 (×1): not an answer: Not an ORM.
+- typescript 47 (×1): not an answer: A language name with a version number, not an ORM.
+- verifiably mention (×1): not an answer: Phrase, not an ORM.
+- verifying (×1): not an answer: A general word, not an ORM.
+- web 8 (×1): not an answer: Not an ORM.
+- web 9 (×1): not an answer: Not an ORM.
+- web-scraping 7 (×1): not an answer: Not an ORM.
+- web2py (×1): **to the Inbox** as web2py (race): Its built-in DAL (Database Abstraction Layer) maps database records to Row objects, so it is an ORM-style framework.
+- windows 6 (×1): not an answer: Not an ORM.
+- wsgi 7 (×1): not an answer: A web interface standard, not an ORM.
+- wysiwyg web app builder (×1): not an answer: A generic description of a tool type, not an ORM.

@@ -1,0 +1,263 @@
+# Missed-guess triage: turing-award-winner.md (2026-12-07)
+
+## turing-award-winner · Name a Turing Award winner
+
+- ACM (×1): not an answer: An organisation, not a Turing Award laureate.
+- ACM A.M. Turing Award Centenary Celebration (×1): not an answer: An event, not a person.
+- ACM A.M. Turing Award Laureate Interviews (×1): not an answer: A video or interview series, not a person.
+- ACM Chronological listing of Turing Laureates (×1): not an answer: A list document, not a person.
+- ACM Doctoral Dissertation Award (×1): not an answer: An award, not a person.
+- ACM International Collegiate Programming Contest (×1): not an answer: A competition, not a person.
+- ACM Software System Award (×1): not an answer: An award, not a person.
+- ACM Student Research Competition (×1): not an answer: A competition, not a person.
+- ACM XRDS (×1): not an answer: A magazine, not a person.
+- ACM-AAAI Allen Newell Award (×1): not an answer: An award named after a person, not a person.
+- ACM-MM (×1): not an answer: A conference, not a person.
+- ACM-W (×1): not an answer: A committee, not a person.
+- AIES (×1): not an answer: A conference, not a person.
+- ALGOL 60 (×1): not an answer: A programming language, not a person.
+- ALGOL-W (×1): not an answer: A programming language, not a person.
+- APL (×1): not an answer: A programming language, not a person.
+- ASPLOS (×1): not an answer: A conference, not a person.
+- Alfred Aho / Jeffrey Ullman (×1): **to the Inbox** as Alfred Aho / Jeffrey Ullman (npe): Both were named co-recipients of the 2020 ACM A.M. Turing Award.
+- Allen Newell / Herbert A. Simon (×1): **to the Inbox** as Allen Newell / Herbert A. Simon (npe): Both were named co-recipients of the 1975 ACM A.M. Turing Award.
+- Amii (×1): not an answer: The Alberta Machine Intelligence Institute, not a person.
+- Andrew Barto / Richard S. Sutton (×1): **to the Inbox** as Andrew Barto / Richard S. Sutton (leak): Both were named co-recipients of the 2024 ACM A.M. Turing Award for reinforcement learning.
+- Association for Computing Machinery (×1): not an answer: An organisation, not a person.
+- Atos (×1): not an answer: A company, not a person.
+- Awards (×1): not an answer: A generic word, not a person.
+- Biographies (×1): not an answer: A generic word, not a person.
+- CHI (×1): not an answer: CHI is an ACM conference, not a person.
+- CNRI (×1): not an answer: CNRI is an organization, not a person.
+- CTSS (×1): not an answer: CTSS is an early operating system, not a person.
+- Carnegie Mellon University (×1): not an answer: A university, not a person.
+- Celebration of 50 Years of the ACM A.M. Turing Award (×1): not an answer: An event, not a person.
+- Charles H. Bennett / Gilles Brassard (×1): **to the Inbox** (judge unsure) as Charles H. Bennett / Gilles Brassard (race): Both are quantum cryptography pioneers, but I cannot confirm from memory that they received the Turing Award, so a reviewer should check ACM's list.
+- Communications of the ACM (×1): not an answer: An ACM publication, not a person.
+- Computers in Entertainment (×1): not an answer: An ACM journal, not a person.
+- Conferences (×1): not an answer: A generic word, not a person.
+- Country (×1): not an answer: A generic word, not a person.
+- Curves (×1): not an answer: A generic word, not a person.
+- DAC (×1): not an answer: Design Automation Conference, not a person.
+- Dennis Ritchie / Ken Thompson (×1): **to the Inbox** as Dennis Ritchie / Ken Thompson (npe): Jointly received the 1983 ACM A.M. Turing Award for UNIX and C.
+- Digital Equipment Corporation (×1): not an answer: A company, not a person.
+- EDSAC (×1): not an answer: An early computer, not a person.
+- EULER (×1): not an answer: An early programming language, not a person.
+- Ed Catmull / Pat Hanrahan (×1): **to the Inbox** as Ed Catmull / Pat Hanrahan (race): Jointly received the 2019 ACM A.M. Turing Award for computer graphics.
+- Edmund M. Clarke / E. Allen Emerson / Joseph Sifakis (×1): **to the Inbox** as Edmund M. Clarke / E. Allen Emerson / Joseph Sifakis (race): Jointly received the 2007 ACM A.M. Turing Award for model checking.
+- Edward Feigenbaum / Raj Reddy (×1): **to the Inbox** as Edward Feigenbaum / Raj Reddy (race): Jointly received the 1994 ACM A.M. Turing Award for artificial intelligence.
+- Eindhoven University of Technology (×1): not an answer: A university, not a person.
+- Ethernet (×1): not an answer: A networking technology, not a person.
+- FAccT (×1): not an answer: An ACM conference, not a person.
+- FCRC (×1): not an answer: A federated computing research conference, not a person.
+- FOGA (×1): not an answer: A conference on foundations of genetic algorithms, not a person.
+- FORTRAN (×1): not an answer: A programming language, not a person.
+- French National Centre for Scientific Research (×1): not an answer: It is an organization (CNRS), not a person.
+- GECCO (×1): not an answer: It is a conference (Genetic and Evolutionary Computation Conference), not a person.
+- GHC (×1): not an answer: It is a compiler and conference, not a person.
+- Google (×1): not an answer: It is a company, not a person.
+- Grace Murray Hopper Award (×1): not an answer: It is an ACM award named after Hopper, not a laureate of the Turing Award.
+- HOPL (×1): not an answer: It is a conference (History of Programming Languages), not a person.
+- HP (×1): not an answer: It is a company, not a person.
+- Home (×1): not an answer: It is generic page text, not a person.
+- Hypertext (×1): not an answer: It is a concept/conference, not a person.
+- ICFP (×1): not an answer: It is a conference, not a person.
+- IEEE John von Neumann Medal (×1): not an answer: It is an IEEE award, not a Turing Award laureate.
+- ISCA (×1): not an answer: It is a conference (International Symposium on Computer Architecture), not a person.
+- ISMM (×1): not an answer: It is a conference (International Symposium on Memory Management), not a person.
+- ISPD (×1): not an answer: It is a conference (International Symposium on Physical Design), not a person.
+- ISSAC (×1): not an answer: It is a conference (International Symposium on Symbolic and Algebraic Computation), not a person.
+- Institute for Advanced Study (×1): not an answer: It is an institution, not a person.
+- Intel (×1): not an answer: It is a company, not a person.
+- JCDL (×1): not an answer: It is a conference (Joint Conference on Digital Libraries), not a person.
+- John Hopcroft / Robert Tarjan (×1): **to the Inbox** as John Hopcroft / Robert Tarjan (race): Hopcroft and Tarjan were jointly named ACM Turing Award laureates for 1986.
+- John L. Hennessy / David Patterson (×1): **to the Inbox** as John L. Hennessy / David Patterson (race): Hennessy and Patterson were jointly named ACM Turing Award laureates for 2017.
+- Juris Hartmanis / Richard E. Stearns (×1): **to the Inbox** as Juris Hartmanis / Richard E. Stearns (race): Hartmanis and Stearns were jointly named ACM Turing Award laureates for 1993.
+- Labs (×1): not an answer: It is a generic word, not a person.
+- Leonard Adleman / Ron Rivest / Adi Shamir (×1): **to the Inbox** as Leonard Adleman / Ron Rivest / Adi Shamir (npe): Adleman, Rivest and Shamir were jointly named ACM Turing Award laureates for 2002 (RSA).
+- List of awards named after people (×1): not an answer: It is a Wikipedia list page, not a person.
+- List of computer science awards (×1): not an answer: It is a Wikipedia list page, not a person.
+- List of computer-related awards (×1): not an answer: A list of awards, not a person who received the Turing Award.
+- List of pioneers in computer science (×1): not an answer: A list article, not a person.
+- Logic of Computable Functions (×1): not an answer: A logical system (LCF), not a person.
+- MCI (×1): not an answer: An acronym for a company or telecom term, not a person.
+- MICRO (×1): not an answer: The IEEE/ACM microarchitecture symposium, not a person.
+- ML (×1): not an answer: A programming language family or field, not a person.
+- MODULA (×1): not an answer: A programming language (Modula), not a person.
+- Map (×1): not an answer: A generic data structure, not a person.
+- Massachusetts Institute of Technology (×1): not an answer: An institution, not a person.
+- Meta AI (×1): not an answer: A company research lab, not a person.
+- Michael O. Rabin / Dana Scott (×1): **to the Inbox** as Michael O. Rabin / Dana Scott (race): Both were jointly awarded the 1976 ACM Turing Award for nondeterministic automata.
+- Mila (×1): not an answer: An AI research institute in Montreal, not a person.
+- MobiCom (×1): not an answer: A mobile computing conference, not a person.
+- Multics (×1): not an answer: An operating system, not a person.
+- NP-completeness (×1): not an answer: A complexity-theory concept, not a person.
+- National Physical Laboratory (×1): not an answer: A UK government laboratory, not a person.
+- Nobel Prize of Computing (×1): not an answer: A nickname for the Turing Award, not a person.
+- Norwegian Computing Center (×1): not an answer: A research institution, not a person.
+- Oak Ridge National Laboratory (×1): not an answer: A US national laboratory, not a person.
+- Ole-Johan Dahl / Kristen Nygaard (×1): **to the Inbox** as Ole-Johan Dahl / Kristen Nygaard (race): Both were jointly awarded the 2001 ACM Turing Award for Simula.
+- PASCAL (×1): not an answer: The Pascal programming language, not a person; Blaise Pascal was not a Turing laureate.
+- PLDI (×1): not an answer: A programming language design conference, not a person.
+- PODC (×1): not an answer: A distributed computing conference, not a person.
+- PODS (×1): not an answer: A database systems symposium, not a person.
+- POPL (×1): not an answer: A programming languages conference, not a person.
+- Paris Kanellakis Theory and Practice Award (×1): not an answer: This is an ACM award, not a person who received the Turing Award.
+- Pixar (×1): not an answer: Pixar is an animation studio, not a person.
+- Publications (×1): not an answer: This is a generic word, not a person.
+- RecSys (×1): not an answer: RecSys is a conference series, not a person.
+- Reward (×1): not an answer: This is a generic word, not a person.
+- SC (×1): not an answer: SC is the Supercomputing conference, not a person.
+- SIAM/ACM Prize in Computational Science and Engineering (×1): not an answer: This is a prize, not a person.
+- SIGACCESS (×1): not an answer: SIGACCESS is an ACM special interest group, not a person.
+- SIGACT (×1): not an answer: SIGACT is an ACM special interest group, not a person.
+- SIGAI (×1): not an answer: SIGAI is an ACM special interest group, not a person.
+- SIGAPP (×1): not an answer: SIGAPP is an ACM special interest group, not a person.
+- SIGARCH (×1): not an answer: SIGARCH is an ACM special interest group, not a person.
+- SIGAda (×1): not an answer: SIGAda is an ACM special interest group, not a person.
+- SIGBED (×1): not an answer: SIGBED is an ACM special interest group, not a person.
+- SIGBio (×1): not an answer: SIGBio is an ACM special interest group, not a person.
+- SIGCAS (×1): not an answer: SIGCAS is an ACM special interest group, not a person.
+- SIGCHI (×1): not an answer: SIGCHI is an ACM special interest group, not a person.
+- SIGCOMM (×1): not an answer: SIGCOMM is an ACM special interest group, not a person.
+- SIGCSE (×1): not an answer: SIGCSE is an ACM special interest group, not a person.
+- SIGDA (×1): not an answer: SIGDA is an ACM special interest group, not a person.
+- SIGDOC (×1): not an answer: SIGDOC is an ACM special interest group, not a person.
+- SIGEVO (×1): not an answer: SIGEVO is an ACM special interest group, not a person.
+- SIGGRAPH (×1): not an answer: SIGGRAPH is an ACM special interest group and conference, not a person.
+- SIGHPC (×1): not an answer: SIGHPC is an ACM special interest group, not a person.
+- SIGIR (×1): not an answer: SIGIR is an ACM special interest group, not a person.
+- SIGITE (×1): not an answer: SIGITE is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGKDD (×1): not an answer: SIGKDD is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGLOG (×1): not an answer: SIGLOG is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMETRICS (×1): not an answer: SIGMETRICS is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMICRO (×1): not an answer: SIGMICRO is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMIS (×1): not an answer: SIGMIS is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMM (×1): not an answer: SIGMM is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMOBILE (×1): not an answer: SIGMOBILE is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGMOD (×1): not an answer: SIGMOD is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGOPS (×1): not an answer: SIGOPS is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGPLAN (×1): not an answer: SIGPLAN is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGSAC (×1): not an answer: SIGSAC is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGSAM (×1): not an answer: SIGSAM is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGSIM (×1): not an answer: SIGSIM is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGSOFT (×1): not an answer: SIGSOFT is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGSPATIAL (×1): not an answer: SIGSPATIAL is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGUCCS (×1): not an answer: SIGUCCS is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGWEB (×1): not an answer: SIGWEB is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGecom (×1): not an answer: SIGecom is an ACM Special Interest Group, not a person who received the Turing Award.
+- SIGs (×1): not an answer: SIGs is a generic term for ACM Special Interest Groups, not a named person who received the Turing Award.
+- SODA (×1): not an answer: SODA is an ACM-SIAM symposium on discrete algorithms, not a person who received the Turing Award.
+- SOSP (×1): not an answer: SOSP is the ACM Symposium on Operating Systems Principles, not a person who received the Turing Award.
+- SPAA (×1): not an answer: SPAA is the ACM Symposium on Parallelism in Algorithms and Architectures, not a person who received the Turing Award.
+- SPLASH (×1): not an answer: SPLASH is an ACM conference on programming languages and software, not a person who received the Turing Award.
+- STOC (×1): not an answer: STOC is the ACM Symposium on Theory of Computing, not a person who received the Turing Award.
+- Search (×1): not an answer: A search technique or concept, not a person who received the Turing Award.
+- Shafi Goldwasser / Silvio Micali (×1): **to the Inbox** as Shafi Goldwasser and Silvio Micali (race): Goldwasser and Micali jointly received the 2012 ACM A.M. Turing Award.
+- Sketchpad (×1): not an answer: Ivan Sutherland won the award for Sketchpad, but Sketchpad itself is a system, not a laureate.
+- Smalltalk (×1): not an answer: A programming language, not a person who received the Turing Award.
+- SoCG (×1): not an answer: The Symposium on Computational Geometry, a conference, not a person.
+- TAPIA (×1): not an answer: The TAPIA diversity conference, not a person.
+- TCP/IP (×1): not an answer: A protocol suite, not a person.
+- The Art of Computer Programming (×1): not an answer: Knuth's book; Knuth is a laureate, but the book is not a person.
+- Turing (×1): not an answer: Alan Turing is the award's namesake and is not a recipient of it.
+- UIST (×1): not an answer: The ACM UIST symposium, not a person.
+- UMAP (×1): not an answer: The User Modeling, Adaptation and Personalization conference, not a person.
+- UNIX (×1): not an answer: An operating system, not a person.
+- University of California (×1): not an answer: An institution, not a person.
+- University of Copenhagen (×1): not an answer: An institution, not a person.
+- University of Manchester (×1): not an answer: An institution, not a person.
+- University of Massachusetts Amherst (×1): not an answer: An institution, not a person.
+- University of North Carolina at Chapel Hill (×1): not an answer: An institution, not a person.
+- University of Southern California (×1): not an answer: An institution, not a person.
+- University of Texas at Austin (×1): not an answer: An institution, not a person.
+- VRIC (×1): not an answer: The Virtual Reality International Conference, an event, not a person.
+- Website (×1): not an answer: A generic web concept, not a person.
+- Weizmann Institute of Science (×1): not an answer: An institution, not a person.
+- Whitfield Diffie / Martin Hellman (×1): **to the Inbox** as Whitfield Diffie and Martin Hellman (leak): Diffie and Hellman jointly received the 2015 ACM A.M. Turing Award.
+- World Wide Web Consortium (×1): not an answer: An standards organization, not a person; Tim Berners-Lee is the laureate, not W3C.
+- Year (×1): not an answer: A unit of time, not a person.
+- Yoshua Bengio / Geoffrey Hinton / Yann LeCun (×1): **to the Inbox** as Yoshua Bengio / Geoffrey Hinton / Yann LeCun (npe): All three shared the 2018 ACM A.M. Turing Award, though the guess names three people where one is asked for.
+- algebraic computation (×1): not an answer: A field of study, not a person who received the Turing Award.
+- amturing .acm .org (×1): not an answer: A web domain fragment copied from page text, not a person.
+- analysis of algorithms (×1): not an answer: A subject area, not a person.
+- artificial intelligence (×1): not an answer: A field of study, not a person.
+- automatic parallel execution (×1): not an answer: A technique, not a person.
+- automatic program synthesis (×1): not an answer: A technique, not a person.
+- cache coherence (×1): not an answer: A hardware concept, not a person.
+- calculus of communicating systems (×1): not an answer: The name of Milner's process calculus, a work rather than a person.
+- cognition (×1): not an answer: A general concept, not a person.
+- combinatorial optimization (×1): not an answer: A field of study, not a person.
+- communication complexity (×1): not an answer: A theory topic, not a person.
+- compiler (×1): not an answer: A software tool, not a person.
+- compilers (×1): not an answer: A software tool, not a person.
+- computational complexity theory (×1): not an answer: A field of study, not a person.
+- computer architecture (×1): not an answer: A field of study, not a person.
+- computer graphics (×1): not an answer: A field of study, not a person.
+- computer programming (×1): not an answer: An activity, not a person.
+- computer science (×1): not an answer: A discipline, not a person.
+- computer-generated imagery (×1): not an answer: A graphics technique, not a person.
+- constant propagation (×1): not an answer: A compiler optimisation, not a person.
+- cryptanalysis (×1): not an answer: A field of study, not a person.
+- cryptography (×1): not an answer: A field of study, not a person.
+- data abstraction (×1): not an answer: A programming concept, not a person.
+- database (×1): not an answer: A data system, not a person.
+- dead code elimination (×1): not an answer: A compiler optimization technique, not a person who received the Turing Award.
+- deep neural networks (×1): not an answer: A machine learning model type, not a person.
+- denotational (×1): not an answer: An adjective describing semantics, not a person.
+- displays (×1): not an answer: A hardware category or verb, not a person.
+- distributed computing (×1): not an answer: A field of computing, not a person.
+- document publishing (×1): not an answer: An activity or process, not a person.
+- elimination of common subexpressions (×1): not an answer: A compiler optimization technique, not a person.
+- error-detecting and error-correcting codes (×1): not an answer: A coding theory topic, not a person.
+- fault tolerance (×1): not an answer: A system property or design concept, not a person.
+- floating-point computations (×1): not an answer: A numerical computing activity, not a person.
+- internetworking (×1): not an answer: A networking concept, not a person.
+- linear algebra (×1): not an answer: A branch of mathematics, not a person.
+- list processing (×1): not an answer: A programming paradigm, not a person.
+- local area networks (×1): not an answer: A type of computer network, not a person.
+- logical clocks (×1): not an answer: A concept in distributed systems, not a person.
+- microprocessor (×1): not an answer: A hardware component, not a person.
+- model checking (×1): not an answer: A verification technique, not a person.
+- network flow (×1): not an answer: A graph theory and optimization concept, not a person.
+- networks (×1): not an answer: A general category of computing systems, not a person.
+- nondeterministic machines (×1): not an answer: A theoretical computing model, not a person.
+- numerical analysis (×1): not an answer: A branch of mathematics, not a person.
+- numerical methods (×1): not an answer: A category of mathematical techniques, not a person.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a person.
+- operating systems (×1): not an answer: A category of system software, not a person.
+- operational (×1): not an answer: An adjective, not a person.
+- optimizing compilers (×1): not an answer: A compiler technique, not a person who received the ACM A.M. Turing Award.
+- parsing (×1): not an answer: A general process in language processing, not a person who received the ACM A.M. Turing Award.
+- polynomial-time computability (×1): not an answer: A complexity-theory concept, not a person who received the ACM A.M. Turing Award.
+- probably approximately correct (×1): not an answer: A learning-theory framework, not a person who received the ACM A.M. Turing Award.
+- program (×1): not an answer: A generic term for executable code, not a person who received the ACM A.M. Turing Award.
+- program checking (×1): not an answer: A verification concept, not a person who received the ACM A.M. Turing Award.
+- program libraries (×1): not an answer: A software artifact category, not a person who received the ACM A.M. Turing Award.
+- program verification (×1): not an answer: A formal-methods topic, not a person who received the ACM A.M. Turing Award.
+- programming language (×1): not an answer: A general category of notation, not a person who received the ACM A.M. Turing Award.
+- programming languages (×1): not an answer: A general category of notation, not a person who received the ACM A.M. Turing Award.
+- pseudorandom number generation (×1): not an answer: A computing technique, not a person who received the ACM A.M. Turing Award.
+- public-key cryptography (×1): not an answer: A cryptographic field, not a person who received the ACM A.M. Turing Award.
+- reader (×1): not an answer: A generic term for a person or program that reads, not a Turing Award laureate.
+- reduced instruction set computers (×1): not an answer: A processor design approach, not a person who received the ACM A.M. Turing Award.
+- reduction of operator strength (×1): not an answer: A compiler optimization technique, not a person who received the ACM A.M. Turing Award.
+- register allocation (×1): not an answer: A compiler optimization technique, not a person who received the ACM A.M. Turing Award.
+- reinforcement learning (×1): not an answer: A machine-learning paradigm, not a person who received the ACM A.M. Turing Award.
+- replicated state machines (×1): not an answer: A distributed-systems technique, not a person who received the ACM A.M. Turing Award.
+- safety and liveness (×1): not an answer: A pair of correctness properties, not a person who received the ACM A.M. Turing Award.
+- security (×1): not an answer: A broad field, not a person who received the ACM A.M. Turing Award.
+- semantics (×1): not an answer: A branch of language theory, not a person who received the ACM A.M. Turing Award.
+- sequential consistency (×1): not an answer: A memory-model concept, not a person who received the ACM A.M. Turing Award.
+- tablet personal computers (×1): not an answer: A hardware category, not a person who received the ACM A.M. Turing Award.
+- temporal logic (×1): not an answer: A logic formalism, not a person who received the ACM A.M. Turing Award.
+- their ingenious contribution (×1): not an answer: A vague phrase, not a named person who received the ACM A.M. Turing Award.
+- theoretical computer science (×1): not an answer: A field of study, not a person who received the Turing Award.
+- theory of computation (×1): not an answer: A field of study, not a person who received the Turing Award.
+- time-sharing (×1): not an answer: A computing technique, not a person who received the Turing Award.
+- transaction processing (×1): not an answer: A computing technique, not a person who received the Turing Award.
+- type inference (×1): not an answer: A programming-language concept, not a person who received the Turing Award.
+- type safety (×1): not an answer: A programming-language concept, not a person who received the Turing Award.
+- verification (×1): not an answer: A general concept, not a person who received the Turing Award.
+- web browser (×1): not an answer: A software application, not a person who received the Turing Award.
+- workstations (×1): not an answer: A class of computer hardware, not a person who received the Turing Award.

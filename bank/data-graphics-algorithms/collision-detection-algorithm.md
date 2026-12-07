@@ -22,12 +22,13 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 ## Memory leak
 - cell list | linked cell method (auto)
 - interval tree (auto)
+- Gilbert–Johnson–Keerthi distance algorithm (auto)
 
 ## Race condition
 - GJK | Gilbert-Johnson-Keerthi (auto)
 
 ## Heisenbug
-- Lin–Canny | Lin-Canny closest features | Lin-Canny (auto)
+- Lin–Canny | Lin-Canny closest features | Lin-Canny | Lin-Canny Closest Features Algorithm (auto)
 - V-Clip (auto)
 - RAPID (auto)
 - loose octree (auto)
@@ -60,10 +61,11 @@ id: collision-detection-algorithm · domain: data-graphics-algorithms · status:
 - Verlet list (auto)
 - Dobkin–Kirkpatrick hierarchy | Dobkin-Kirkpatrick hierarchy (auto)
 - PQP | Proximity Query Package (auto)
+- Dynamic Plane Shifting BSP Traversal (auto)
 
 ## Bit Flip
 - Tight-Inclusion CCD
   note: Its 2021 ACM TOG paper (Wang, Ferguson, Schneider, Jiang, Attene, Panozzo) built a large continuous-collision benchmark and showed that established CCD methods could miss real collisions; Tight-Inclusion was designed to guarantee no false negatives.
 
 ## Inbox
-- Bounding volume test tree (suggested: heisenbug)
+- Sweep line algorithm (suggested: npe)

@@ -43,45 +43,45 @@
    "Category:Computer display standards",
    "Category:Graphics standards",
    "Graphics display resolution",
-   "src/linux",
+   "kernel",
    "src/freebsd",
-   "kernel"
+   "src/linux"
   ],
   "VGA-family computer display standards": [
    "Category:Computer display standards",
-   "Category:VESA",
    "Category:Graphics standards",
+   "Category:VESA",
    "Graphics display resolution",
-   "src/linux",
+   "kernel",
    "src/freebsd",
+   "src/linux",
    "src/win32",
-   "src/windows-driver-docs",
-   "kernel"
+   "src/windows-driver-docs"
   ],
   "high-end computer display standards": [
    "Category:Computer display standards",
-   "Category:VESA",
    "Category:Graphics standards",
+   "Category:VESA",
    "Graphics display resolution",
    "src/linux",
    "src/windows-driver-docs"
   ],
   "HD video resolutions": [
-   "Category:Video formats",
    "Category:Television terminology",
+   "Category:Video formats",
    "Graphics display resolution",
+   "kernel",
    "src/linux",
-   "src/win32",
-   "kernel"
+   "src/win32"
   ],
   "UHD and K resolutions": [
-   "Category:Video formats",
    "Category:Television terminology",
+   "Category:Video formats",
    "Graphics display resolution",
+   "kernel",
    "src/linux",
    "src/win32",
-   "src/xnu",
-   "kernel"
+   "src/xnu"
   ]
  }
 }

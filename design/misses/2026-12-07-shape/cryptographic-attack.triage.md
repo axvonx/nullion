@@ -1,0 +1,199 @@
+# Missed-guess triage: cryptographic-attack.md (2026-12-07)
+
+## cryptographic-attack · Name a cryptographic attack
+
+- 10.1007/s12095-011-0061-3 (×1): not an answer: A DOI identifier for a paper, not a named cryptographic attack.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: An alphabetical index string, not a cryptographic attack.
+- AES (×1): not an answer: AES is a symmetric block cipher, not an attack.
+- AMD (×1): not an answer: AMD is a semiconductor company, not a cryptographic attack.
+- About docs.rs (×1): not an answer: A website navigation label, not a cryptographic attack.
+- BCP 188 (×1): not an answer: An IETF Best Current Practice document, not an attack.
+- BCP 78 (×1): not an answer: An IETF Best Current Practice document, not an attack.
+- BLAKE (×1): not an answer: BLAKE is a cryptographic hash function, not an attack.
+- BLAKE2 (×1): not an answer: BLAKE2 is a cryptographic hash function, not an attack.
+- BLAKE3 (×1): not an answer: BLAKE3 is a cryptographic hash function, not an attack.
+- Badges (×1): not an answer: A website UI term, not a cryptographic attack.
+- Bleichenbacher98 (×1): not an answer: A citation key for Bleichenbacher's 1998 paper rather than the name of the attack itself.
+- Bleichenbacher98.pdf (×1): not an answer: A PDF filename rather than a named cryptographic attack.
+- Browser-Exploit-Against-SSL-TLS.html (×1): not an answer: An HTML filename referring to BEAST rather than the attack name itself.
+- Brubaker2014using (×1): not an answer: A BibTeX citation key, not a named cryptographic attack.
+- Build queue (×1): not an answer: A CI/documentation website label, not a cryptographic attack.
+- Builds (×1): not an answer: A CI/documentation website label, not a cryptographic attack.
+- CBC-MAC (×1): not an answer: CBC-MAC is a message authentication code construction, not an attack.
+- CCM (×1): not an answer: CCM is an authenticated encryption mode of operation, not an attack.
+- CIPHER-SUITES (×1): not an answer: A configuration or documentation heading for cipher suites, not an attack.
+- CMAC (×1): not an answer: CMAC is a block-cipher-based message authentication code, not an attack.
+- CNSA (×1): not an answer: CNSA is a suite of cryptographic algorithms, not an attack.
+- CPU (×1): not an answer: CPU stands for Central Processing Unit, not a cryptographic attack.
+- CRYPTREC (×1): not an answer: CRYPTREC is a Japanese cryptography evaluation project, not an attack.
+- CWC (×1): not an answer: CWC is an authenticated encryption mode of operation, not an attack.
+- Category:Malware (×1): not an answer: A Wikipedia category name, not a cryptographic attack.
+- Clippy Documentation (×1): not an answer: Documentation for the Rust linter, not a cryptographic attack.
+- DAA (×1): not an answer: Refers to Direct Anonymous Attestation or Data Authentication Algorithm, not an attack.
+- Docs.rs (×1): not an answer: A Rust crate documentation hosting site, not a cryptographic attack.
+- Download (×1): not an answer: A generic computing term, not a cryptographic attack.
+- Duqu (×1): not an answer: A computer worm/malware, not a named cryptographic attack.
+- EAX (×1): not an answer: An authenticated encryption mode of operation, not an attack.
+- ECOH (×1): not an answer: Elliptic Curve Only Hash is a cryptographic hash function, not an attack.
+- EUROCRYPT/2850/2850.pdf (×1): not an answer: A file path/URL fragment for a paper, not a named cryptographic attack.
+- FFDHE-TLS (×1): not an answer: Finite Field Diffie-Hellman Ephemeral parameters for TLS, not an attack.
+- FSB (×1): not an answer: Fast Syndrome-Based hash is a cryptographic hash function, not an attack.
+- Feature flags (×1): not an answer: A software development technique, not a cryptographic attack.
+- Fluhrer (×1): not an answer: A cryptographer's surname (co-author of the FMS attack), not an attack name by itself.
+- GCM (×1): not an answer: Galois/Counter Mode is a block cipher mode of operation, not an attack.
+- GMAC (×1): not an answer: Galois Message Authentication Code is a MAC algorithm, not an attack.
+- GOST (×1): not an answer: A family of cryptographic standards and algorithms, not an attack.
+- HAS-160 (×1): not an answer: A cryptographic hash function, not an attack.
+- HAVAL (×1): not an answer: A cryptographic hash function, not an attack.
+- HKDF (×1): not an answer: HMAC-based Key Derivation Function is a KDF, not an attack.
+- HMAC (×1): not an answer: Hash-based Message Authentication Code is a MAC construction, not an attack.
+- HTTPS (×1): not an answer: A secure communication protocol, not a cryptographic attack.
+- IAPM (×1): not an answer: Integrity Aware Parallelizable Mode is an authenticated encryption mode, not an attack.
+- ISBN (×1): not an answer: International Standard Book Number, not a cryptographic attack.
+- JH (×1): not an answer: A cryptographic hash function, not an attack.
+- KDF1/KDF2 (×1): not an answer: Key derivation functions, not cryptographic attacks.
+- KEY-PINNING (×1): not an answer: Key pinning is a security defense mechanism, not a cryptographic attack.
+- Kiss (×1): not an answer: KISS is a design principle or a pseudorandom number generator, not a cryptographic attack.
+- Klima03 (×1): **to the Inbox** as Klima03 (heisenbug): The 2003 Klima-Pokorny-Rosa padding oracle attack against RSA in SSL/TLS.
+- LM hash (×1): not an answer: LM hash is a legacy password hashing algorithm, not a cryptographic attack.
+- LSH (×1): not an answer: LSH is a cryptographic hash function, not an attack.
+- Locky (×1): not an answer: Locky is a ransomware family, not a cryptographic attack.
+- MASH-1 (×1): not an answer: MASH-1 is a cryptographic hash function, not an attack.
+- MASH-2 (×1): not an answer: MASH-2 is a cryptographic hash function, not an attack.
+- MD2 (×1): not an answer: MD2 is a cryptographic hash function, not an attack.
+- MD4 (×1): not an answer: MD4 is a cryptographic hash function, not an attack.
+- MD5 (×1): not an answer: MD5 is a cryptographic hash function, not an attack.
+- MD6 (×1): not an answer: MD6 is a cryptographic hash function, not an attack.
+- MDC-2 (×1): not an answer: MDC-2 is a cryptographic hash function, not an attack.
+- MI5 (×1): not an answer: MI5 is a British intelligence agency, not a cryptographic attack.
+- Metadata (×1): not an answer: Metadata is data about data, not a named cryptographic attack.
+- NESSIE (×1): not an answer: NESSIE was a European cryptographic research project, not an attack.
+- NMAC (×1): not an answer: NMAC is a message authentication code construction, not an attack.
+- NOP (×1): not an answer: NOP is a CPU no-operation instruction, not a cryptographic attack.
+- NSA (×1): not an answer: The NSA is an intelligence agency, not a cryptographic attack.
+- OCB (×1): not an answer: OCB is an authenticated encryption mode, not a cryptographic attack.
+- OMAC (×1): not an answer: OMAC is a message authentication code algorithm, not an attack.
+- OMAC / CMAC (×1): not an answer: OMAC/CMAC is a message authentication code algorithm, not an attack.
+- PBKDF2 (×1): not an answer: PBKDF2 is a key derivation function, not a cryptographic attack.
+- PMAC (×1): not an answer: PMAC is a message authentication code algorithm, not an attack.
+- Platform (×1): not an answer: Platform is a generic computing term, not a cryptographic attack.
+- Platform x86_64-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a cryptographic attack.
+- Prohibiting RC4 Cipher Suites (×1): not an answer: The title of RFC 7465, a specification rather than an attack.
+- Pwdump (×1): not an answer: A Windows credential-dumping tool, not a cryptographic attack.
+- RFC 4347 (×1): not an answer: The DTLS 1.0 protocol specification, not an attack.
+- RFC 5246 (×1): not an answer: The TLS 1.2 protocol specification, not an attack.
+- RFC 5288 (×1): not an answer: An RFC defining AES-GCM cipher suites for TLS, not an attack.
+- RFC 5705 (×1): not an answer: An RFC for TLS keying material exporters, not an attack.
+- RFC 5746 (×1): not an answer: An RFC for the TLS Renegotiation Indication Extension, not an attack.
+- RFC 5929 (×1): not an answer: An RFC for TLS channel bindings, not an attack.
+- RFC 6347 (×1): not an answer: The DTLS 1.2 protocol specification, not an attack.
+- RFC 6797 (×1): not an answer: The HTTP Strict Transport Security (HSTS) specification, not an attack.
+- RFC 6989 (×1): not an answer: An RFC for Diffie-Hellman tests in IKEv2, not an attack.
+- RFC 7258 (×1): not an answer: An IETF best current practice document on pervasive monitoring, not a specific cryptographic attack.
+- RFC 7366 (×1): not an answer: An RFC for Encrypt-then-MAC in TLS and DTLS, not an attack.
+- RFC 7457 (×1): not an answer: An informational RFC summarizing TLS and DTLS attacks, not a named attack itself.
+- RIPEMD (×1): not an answer: A family of cryptographic hash functions, not an attack.
+- RSA (×1): not an answer: A public-key cryptosystem, not an attack.
+- Rootkit (×1): not an answer: A category of stealthy malware, not a cryptographic attack.
+- Rust (×1): not an answer: A systems programming language, not a cryptographic attack.
+- Rust Rust website (×1): not an answer: A website reference, not a cryptographic attack.
+- Rust by Example (×1): not an answer: A Rust programming tutorial, not a cryptographic attack.
+- Rust website (×1): not an answer: A website reference, not a cryptographic attack.
+- Rustdoc JSON (×1): not an answer: A documentation output format for Rust, not a cryptographic attack.
+- S2CID (×1): not an answer: A Semantic Scholar paper identifier, not a cryptographic attack.
+- SECURE-TLS (×1): not an answer: Not a recognized named cryptographic attack.
+- SEV (×1): not an answer: AMD Secure Encrypted Virtualization is a hardware memory-encryption feature, not an attack.
+- SHA-1 (×1): not an answer: SHA-1 is a cryptographic hash function, not an attack.
+- SHA-2 (×1): not an answer: SHA-2 is a family of cryptographic hash functions, not an attack.
+- SHA-3 (×1): not an answer: SHA-3 is a family of cryptographic hash functions, not an attack.
+- SIMD (×1): not an answer: SIMD is a parallel computing instruction paradigm, not a cryptographic attack.
+- SM3 (×1): not an answer: SM3 is a cryptographic hash function, not an attack.
+- SWIFFT (×1): not an answer: SWIFFT is a lattice-based cryptographic hash function, not an attack.
+- Section 2 (×1): not an answer: This is a generic document section heading, not a cryptographic attack.
+- Section 2 of RFC 5741 (×1): not an answer: This is a reference to a section of an RFC document, not a cryptographic attack.
+- Section 3 (×1): not an answer: This is a generic document section heading, not a cryptographic attack.
+- Shorthand URLs (×1): not an answer: This is a web-addressing concept, not a cryptographic attack.
+- Skip to main content (×1): not an answer: This is a web accessibility navigation link, not a cryptographic attack.
+- Standard Library API Reference (×1): not an answer: This is a documentation title, not a cryptographic attack.
+- Stuxnet (×1): not an answer: Stuxnet is a computer worm targeting industrial control systems, not a cryptographic attack.
+- TC/SP2013/papers/4977a526.pdf (×1): not an answer: This is a file path to a PDF paper, not a cryptographic attack.
+- TEMPEST (×1): **to the Inbox** as TEMPEST (leak): TEMPEST is a well-known side-channel attack that recovers secrets from electromagnetic emanations.
+- Tempest (×1): already added to the Inbox earlier in this run: TEMPEST is a well-known side-channel attack that recovers secrets from electromagnetic emanations.
+- The Book (×1): not an answer: This is a generic book title, not a cryptographic attack.
+- The Cargo Guide (×1): not an answer: This is a documentation title for Rust's package manager, not a cryptographic attack.
+- UMAC (×1): not an answer: UMAC is a message authentication code algorithm, not an attack.
+- VMAC (×1): not an answer: VMAC is a message authentication code algorithm, not an attack.
+- VSH (×1): not an answer: Very Smooth Hash (VSH) is a cryptographic hash function, not an attack.
+- Web 2.0 (×1): not an answer: Web 2.0 refers to a generation of web design and usage, not a cryptographic attack.
+- XOR (×1): not an answer: XOR is a bitwise logical operation, not a cryptographic attack.
+- acoustic (×1): not an answer: Incomplete name; acoustic cryptanalysis is the named attack.
+- algorithm (×1): not an answer: A generic computing term, not a named cryptographic attack.
+- algorithms (×1): not an answer: A generic computing term, not a named cryptographic attack.
+- bcrypt (×1): not an answer: A password-hashing function, not an attack.
+- bh-eu-13-a-perfect-crime-beery-wp.pdf (×1): not an answer: A whitepaper filename rather than the name of an attack.
+- black-box (×1): not an answer: A testing or threat model, not a named cryptographic attack.
+- bugs (×1): not an answer: A generic term, not a named cryptographic attack.
+- cache (×1): not an answer: A hardware or software component, not a named cryptographic attack.
+- cipher (×1): not an answer: A cryptographic algorithm for encryption, not an attack.
+- code (×1): not an answer: A generic term, not a named cryptographic attack.
+- crypt (×1): not an answer: A Unix hashing function, not a cryptographic attack.
+- cryptanalysis (×1): not an answer: The general study of breaking cryptography, not a specific named attack.
+- cryptographic (×1): not an answer: An adjective, not a named cryptographic attack.
+- cryptographic protocol (×1): not an answer: A category of protocols, not a cryptographic attack.
+- cryptosystem (×1): not an answer: A suite of cryptographic algorithms, not an attack.
+- docs.rs (×1): not an answer: A Rust documentation website, not a cryptographic attack.
+- docs.rs About docs.rs (×1): not an answer: A webpage title, not a cryptographic attack.
+- doi (×1): not an answer: A Digital Object Identifier, not a cryptographic attack.
+- draft-ietf-tls-negotiated-ff-dhe-05 (×1): not an answer: An IETF Internet-Draft identifier, not a cryptographic attack.
+- draft-ietf-tls-prohibiting-rc4-01 (×1): not an answer: An IETF Internet-Draft identifier, not a cryptographic attack.
+- draft-ietf-uta-tls-bcp-08 (×1): not an answer: An IETF Internet-Draft identifier, not a cryptographic attack.
+- draft-ietf-websec-key-pinning-21 (×1): not an answer: An IETF Internet-Draft identifier, not a cryptographic attack.
+- http://archiv.infsec.ethz.ch/education/fs08/secsem/ (×1): not an answer: A URL to a university course page, not a cryptographic attack.
+- http://breachattack.com/ (×1): not an answer: A URL rather than the name of the attack itself.
+- http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf (×1): not an answer: A URL to a research paper, not the name of an attack.
+- http://dblp.uni-trier.de/db/conf/sacrypt/ (×1): not an answer: A URL to conference proceedings, not a cryptographic attack.
+- http://doi.acm.org/10.1145/2382196.2382204 (×1): not an answer: A DOI URL, not a named cryptographic attack.
+- http://doi.acm.org/10.1145/2382196.2382206 (×1): not an answer: A DOI URL, not a named cryptographic attack.
+- http://packetstormsecurity.com/files/105499/ (×1): not an answer: A URL, not a named cryptographic attack.
+- http://saluc.engr.uconn.edu/refs/stream_cipher/ (×1): not an answer: A URL, not a named cryptographic attack.
+- http://trustee.ietf.org/license-info (×1): not an answer: A URL to IETF license information, not a named cryptographic attack.
+- http://www.crypto.com/papers/others/rc4_ksaproc.pdf (×1): not an answer: A URL to a paper, not a named cryptographic attack.
+- http://www.iacr.org/cryptodb/archive/2002/ (×1): not an answer: A URL to an archive, not a named cryptographic attack.
+- http://www.ieee-security.org/ (×1): not an answer: A website URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc4347 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc5246 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc5288 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc5705 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc5746 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc5929 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc6347 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc6797 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc6989 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc7258 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc7366 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.rfc-editor.org/info/rfc7457 (×1): not an answer: An RFC URL, not a named cryptographic attack.
+- http://www.thoughtcrime.org/software/sslstrip/ (×1): not an answer: A URL to a tool webpage, not a named cryptographic attack.
+- https://andyet.com/ (×1): not an answer: A website URL, not a named cryptographic attack.
+- https://bh.ht.vc/vhost_confusion.pdf (×1): not an answer: A URL to a paper, not a named cryptographic attack.
+- https://cve.mitre.org/ (×1): not an answer: A website URL, not a named cryptographic attack.
+- https://eprint.iacr.org/2003/052.pdf (×1): not an answer: A URL to a paper, not a named cryptographic attack.
+- https://media.blackhat.com/eu-13/briefings/Beery/ (×1): not an answer: A URL to a conference briefing, not a named cryptographic attack.
+- https://secure-resumption.com/tlsauth.pdf (×1): not an answer: A URL to a PDF document, not a named cryptographic attack.
+- https://www.cs.utexas.edu/~shmat/shmat_oak14.pdf (×1): not an answer: A URL to a research paper, not a named cryptographic attack.
+- https://www.isecpartners.com/media/106031/ (×1): not an answer: A URL, not a named cryptographic attack.
+- https://www.openssl.org/~bodo/ssl-poodle.pdf (×1): not an answer: A URL to a paper, not a named cryptographic attack.
+- https://www.usenix.org/conference/usenixsecurity13/ (×1): not an answer: A URL to a security conference, not a named cryptographic attack.
+- hypervisor (×1): not an answer: Virtualization software that manages virtual machines, not a cryptographic attack.
+- infrared (×1): not an answer: A type of electromagnetic radiation, not a cryptographic attack.
+- key management (×1): not an answer: The practice of handling cryptographic keys, not an attack.
+- mantin01attackRC4.pdf (×1): not an answer: A PDF filename, not a named cryptographic attack.
+- plaintexts (×1): not an answer: Unencrypted data, not a cryptographic attack.
+- protocols (×1): not an answer: A general term for communication rules, not a cryptographic attack.
+- rustls-0.23.48 (×1): not an answer: A specific version of the rustls TLS library, not a cryptographic attack.
+- sacrypt2007.html#PaulM07 (×1): not an answer: A webpage anchor reference, not a named cryptographic attack.
+- scrypt (×1): not an answer: A password-based key derivation function, not a cryptographic attack.
+- security-rc4-tls (×1): not an answer: A generic topic slug, not a named cryptographic attack.
+- software-as-a-service (×1): not an answer: A software delivery model, not a cryptographic attack.
+- ssl_attacks_survey.pdf (×1): not an answer: A PDF filename, not a named cryptographic attack.
+- x86_64-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a cryptographic attack.
+- yescrypt (×1): not an answer: A password-hashing and key derivation function, not a cryptographic attack.

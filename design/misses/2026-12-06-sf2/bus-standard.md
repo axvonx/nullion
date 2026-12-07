@@ -1,0 +1,924 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## bus-standard · Name a computer bus or peripheral interface standard
+- 100VG · ×1
+- 10G-PON · ×1
+- 10GbE · ×1
+- 12G-SDI · ×1
+- 15×EV-DO rev. B · ×1
+- 1×EV-DO rev. 0 · ×1
+- 1×EV-DO rev. A · ×1
+- 1×EV-DO rev. B · ×1
+- 25G AUI · ×1
+- 2G · ×1
+- 3G · ×1
+- 3G-SDI · ×1
+- 4×EV-DO Enhancements · ×1
+- 5G NR · ×1
+- 6G-SDI · ×1
+- AC'97 · ×1
+- ACCESS.bus · ×1
+- ADAT Lightpipe · ×1
+- ADSL · ×1
+- ADSL [ h ] · ×1
+- ADSL2 · ×1
+- ADSL2+ · ×1
+- AES/EBU · ×1
+- AES3 · ×1
+- AGP 1× · ×1
+- AGP 2× · ×1
+- AGP 4× · ×1
+- AGP 8× · ×1
+- AGP 8× 64-bit · ×1
+- AMD · ×1
+- AMD Horus · ×1
+- ANT · ×1
+- APbus · ×1
+- APbus 32-bit/25 · ×1
+- ARCNET · ×1
+- ARCnet Plus · ×1
+- ARINC 429 · ×1
+- ARINC 629 · ×1
+- AT Attachment · ×1
+- ATA PIO Mode 0 · ×1
+- ATA PIO Mode 1 · ×1
+- ATA PIO Mode 2 · ×1
+- ATA PIO Mode 3 · ×1
+- ATA PIO Mode 4 · ×1
+- Address bus · ×1
+- Address decoder · ×1
+- Advanced Mezzanine Card · ×1
+- Advanced Telecommunications Computing Architecture · ×1
+- Altair 8800 · ×1
+- Amiga · ×1
+- Amiga Zorro II · ×1
+- Amiga Zorro III · ×1
+- Amstrad CPC · ×1
+- Amstrad CPC tape · ×1
+- Analog Expansion Bus · ×1
+- AoE · ×1
+- AoE over 10GbE [ s ] · ×1
+- AoE over Fast Ethernet [ p ] · ×1
+- AoE over gigabit Ethernet · ×1
+- Apple II · ×1
+- Apple II cassette tape interface · ×1
+- Apple IIGS · ×1
+- AppleBus · ×1
+- Archived · ×1
+- Asus · ×1
+- Asus Media Bus · ×1
+- Atari SIO · ×1
+- Audio · ×1
+- Autoconfig · ×1
+- Automation protocols · ×1
+- BPL · ×1
+- BPON · ×1
+- Back-side bus · ×1
+- Backplane · ×1
+- Basic Rate Interface · ×1
+- Bell 101 · ×1
+- Bell 103 · ×1
+- Bell 212A · ×1
+- Bitrates in multimedia · ×1
+- Blu-ray Controller · ×1
+- Bluetooth 1.1 · ×1
+- Bluetooth 2.0+EDR · ×1
+- Bluetooth 3.0 · ×1
+- Bluetooth 4.0 · ×1
+- Bluetooth 5.0 · ×1
+- BnF data · ×1
+- Broadband · ×1
+- Burst mode · ×1
+- Bus · ×1
+- Bus analyzer · ×1
+- Bus and Tag · ×1
+- Bus contention · ×1
+- Bus encoding § Other examples of bus encoding · ×1
+- Bus error · ×1
+- Bus mastering · ×1
+- Bus network · ×1
+- Byteflight · ×1
+- C-Bus · ×1
+- C-Bus 16-bit/10 MHz · ×1
+- C2N Commodore Datasette 1530 cassette tape interface · ×1
+- CAMAC · ×1
+- CAPI · ×1
+- CAPI 2 · ×1
+- CBM Bus · ×1
+- CBM Bus max [ w ] [ 46 ] · ×1
+- CD Audio · ×1
+- CD Controller · ×1
+- CEBus · ×1
+- CGMII · ×1
+- COM · ×1
+- CPU · ×1
+- CRC · ×1
+- CSD · ×1
+- CSIRAC · ×1
+- CXL Specification 1.x · ×1
+- CXL Specification 1.x & 2.0 · ×1
+- CXL Specification 3.0 · ×1
+- CXL Specification 3.0 & 3.1 · ×1
+- CalDriCon · ×1
+- Camera Link · ×1
+- Camera Link Base · ×1
+- Camera Link full · ×1
+- Category · ×1
+- Central Office · ×1
+- Chaosnet · ×1
+- Chip select · ×1
+- Chip type · ×1
+- Classic WaveLAN · ×1
+- Clock port · ×1
+- CoaXPress · ×1
+- CoaXPress Base · ×1
+- CoaXPress full · ×1
+- Coherent Accelerator Processor Interface · ×1
+- Commodore Datasette · ×1
+- Commodore bus · ×1
+- Communication endpoint · ×1
+- Comparison of mobile phone standards · ×1
+- Computer Automated Measurement and Control · ×1
+- Computer bus · ×1
+- Computer buses · ×1
+- Computer port · ×1
+- Computer storage buses · ×1
+- Control Data Corporation · ×1
+- Control bus · ×1
+- CoreConnect · ×1
+- Count · ×1
+- Crossbar switch · ×1
+- Cyphal · ×1
+- DCB · ×1
+- DCEbus · ×1
+- DDR · ×1
+- DDR bus · ×1
+- DDR2 · ×1
+- DDR3 · ×1
+- DDR4 · ×1
+- DEC TURBOchannel 32-bit/12.5 MHz · ×1
+- DEC TURBOchannel 32-bit/25 MHz · ×1
+- DIN 41612 · ×1
+- DMA · ×1
+- DMX512-A · ×1
+- DMX512A · ×1
+- DOCSIS · ×1
+- DRAM · ×1
+- DS0 · ×1
+- DS1 · ×1
+- DS3 · ×1
+- DSSI · ×1
+- DVD Controller · ×1
+- Daisy chain · ×1
+- Data bus coupler · ×1
+- Data card · ×1
+- Device · ×1
+- Differential signalling · ×1
+- Digital Control Bus · ×1
+- Digital Equipment Corporation · ×1
+- Direct Media Interface · ×1
+- Direct Media Interface 2.0 · ×1
+- Direct Media Interface 3.0 · ×1
+- Direct memory access · ×1
+- DisplayPort 1.0 · ×1
+- DisplayPort 1.2 · ×1
+- DisplayPort 1.3 · ×1
+- DisplayPort 1.4/1.4a · ×1
+- DisplayPort 2.0/2.1 · ×1
+- DockPort · ×1
+- Double Data Rate · ×1
+- Double data rate · ×1
+- Dual High-Speed LVDS Display Interface · ×1
+- Dual independent bus · ×1
+- Dual link DVI · ×1
+- Dynamic random-access memory · ×1
+- D²B · ×1
+- E1 · ×1
+- E2 · ×1
+- E3 · ×1
+- EDGE · ×1
+- EDGE Evolution · ×1
+- EDO · ×1
+- EDSFF · ×1
+- EIA-422 · ×1
+- EISA 32-bit/8.33 MHz · ×1
+- EPON · ×1
+- ESCON · ×1
+- ESDI · ×1
+- EV-DO rev. C · ×1
+- Econet · ×1
+- Electronics portal · ×1
+- Embedded · ×1
+- Enterprise Southbridge Interface · ×1
+- Ethernet · ×1
+- Europe Card Bus · ×1
+- Europe Card Bus 8-Bit/10 MHz · ×1
+- Expansion buses · ×1
+- Expansion card · ×1
+- ExpressCard · ×1
+- ExpressCard 1.2 PCI Express mode · ×1
+- ExpressCard 1.2 USB 2.0 mode · ×1
+- ExpressCard 2.0 PCI Express mode · ×1
+- ExpressCard 2.0 USB 3.0 mode · ×1
+- ExpressCards · ×1
+- Extended ISA · ×1
+- Extended ISA or EISA · ×1
+- External Bus Interface · ×1
+- External PCI Express 2.0 ×1 · ×1
+- External PCI Express 2.0 ×16 · ×1
+- External PCI Express 2.0 ×2 · ×1
+- External PCI Express 2.0 ×4 · ×1
+- External PCI Express 2.0 ×8 · ×1
+- External PCIe · ×1
+- External links [ edit ] Interconnection Speeds Compared · ×1
+- FASTBUS · ×1
+- FBus · ×1
+- FCoE · ×1
+- FCoE over 100G Ethernet [ v ] · ×1
+- FCoE over 10GbE [ v ] · ×1
+- FDDI · ×1
+- FEC · ×1
+- FLIT · ×1
+- FPGA Mezzanine Card Plus · ×1
+- FPM · ×1
+- Fast Ethernet · ×1
+- Fast SCSI · ×1
+- Fast Wide SCSI · ×1
+- Feature connector · ×1
+- FeaturePak · ×1
+- Fibre Channel · ×1
+- Fibre Channel 1 Gb SCSI · ×1
+- Fibre Channel 16GFC · ×1
+- Fibre Channel 1GFC · ×1
+- Fibre Channel 2 Gb SCSI · ×1
+- Fibre Channel 2GFC · ×1
+- Fibre Channel 32GFC · ×1
+- Fibre Channel 4 Gb SCSI · ×1
+- Fibre Channel 4GFC · ×1
+- Fibre Channel 8GFC · ×1
+- Fireplane · ×1
+- Floppy Disk · ×1
+- Floppy connector · ×1
+- Floppy disk drive interface · ×1
+- France · ×1
+- Front Panel Data Port · ×1
+- Front-side bus · ×1
+- Futurebus · ×1
+- G.9804 · ×1
+- G.983 · ×1
+- G.984 · ×1
+- G.987 · ×1
+- G.989 · ×1
+- G.SHDSL · ×1
+- G.fast · ×1
+- G.fast ITU G.9701 · ×1
+- G.lite · ×1
+- GB · ×1
+- GDDR3 · ×1
+- GDDR4 · ×1
+- GDDR5 · ×1
+- GDDR5X · ×1
+- GDDR6 · ×1
+- GDDR6X · ×1
+- GIO · ×1
+- GIO 64 64-bit/40 MHz · ×1
+- GMII · ×1
+- GND · ×1
+- GPIB/HPIB · ×1
+- GPON · ×1
+- GPRS · ×1
+- GSC bus · ×1
+- GSC/HSC · ×1
+- GSM · ×1
+- GSM CSD · ×1
+- GT/s · ×1
+- Gang of Nine · ×1
+- Gbit/s · ×1
+- General · ×1
+- General-purpose input/output · ×1
+- Gigabit Ethernet · ×1
+- Gigabit MII · ×1
+- Gunning transceiver logic · ×1
+- HBM · ×1
+- HBM2 · ×1
+- HBM2e · ×1
+- HBM2e [ 59 ] · ×1
+- HBM3 · ×1
+- HBM3E · ×1
+- HBM4 · ×1
+- HD DVD Controller · ×1
+- HD-SDI · ×1
+- HDSL · ×1
+- HDSL ITU G.991.1 a.k.a. DS1 · ×1
+- HIL · ×1
+- HIO bus · ×1
+- HIPPI · ×1
+- HIPPI High Performance Parallel Interface · ×1
+- HMC · ×1
+- HMC2 · ×1
+- HP GSC bus · ×1
+- HP Precision Bus · ×1
+- HP-IL · ×1
+- HSCSD · ×1
+- HSP · ×1
+- HSPA · ×1
+- HSPA+ · ×1
+- Hard disk drive · ×1
+- Harvard architecture · ×1
+- High Density MFM Floppy Disk Controller · ×1
+- High Speed LAN Instrument Protocol · ×1
+- HomePlug AV · ×1
+- Host adapter · ×1
+- HyperTransport 2.0 · ×1
+- HyperTransport 3.0 · ×1
+- HyperTransport 3.1 · ×1
+- HyperTransport Consortium · ×1
+- HyperTransport Infinity Fabric · ×1
+- I/O · ×1
+- IBM · ×1
+- IBM 709 · ×1
+- IBM Elastic Interface · ×1
+- IBM PC · ×1
+- IBM PC Network · ×1
+- IBM clones · ×1
+- IDSL · ×1
+- IEEE 1355 · ×1
+- IEEE 1394 interface · ×1
+- IEEE 802.11a · ×1
+- IEEE 802.11ac · ×1
+- IEEE 802.11ad · ×1
+- IEEE 802.11ax · ×1
+- IEEE 802.11ay · ×1
+- IEEE 802.11b · ×1
+- IEEE 802.11be · ×1
+- IEEE 802.11bn · ×1
+- IEEE 802.11g · ×1
+- IEEE 802.11g with 125 High Speed Mode · ×1
+- IEEE 802.11g with 125 High Speed Mode by Broadcom · ×1
+- IEEE 802.11g with Nitro by Conexant · ×1
+- IEEE 802.11g with Super G · ×1
+- IEEE 802.11g with Super G by Atheros · ×1
+- IEEE 802.11n · ×1
+- IEEE-696 · ×1
+- IFSP · ×1
+- IP addresses · ×1
+- IPI · ×1
+- IRIG and related · ×1
+- ISA 16-Bit/8.33 MHz · ×1
+- ISA 8-Bit/4.77 MHz · ×1
+- ISA-16 · ×1
+- ISA-8 · ×1
+- ISDN · ×1
+- ISDN Basic Rate Interface · ×1
+- ISO 11992 · ×1
+- ISP-side text/image compression · ×1
+- Industry Standard Architecture or ISA · ×1
+- InfiniBand DDR 12× [ 25 ] · ×1
+- InfiniBand DDR 1× [ 25 ] · ×1
+- InfiniBand DDR 4× [ 25 ] · ×1
+- InfiniBand DDR 8× [ 25 ] · ×1
+- InfiniBand EDR 12× [ 26 ] · ×1
+- InfiniBand EDR 1× [ 26 ] · ×1
+- InfiniBand EDR 4× [ 26 ] · ×1
+- InfiniBand EDR 8× [ 26 ] · ×1
+- InfiniBand FDR 12× [ 26 ] · ×1
+- InfiniBand FDR 1× [ 26 ] · ×1
+- InfiniBand FDR 4× [ 26 ] · ×1
+- InfiniBand FDR 8× [ 26 ] · ×1
+- InfiniBand FDR-10 12× [ 26 ] · ×1
+- InfiniBand FDR-10 1× [ 26 ] · ×1
+- InfiniBand FDR-10 4× [ 26 ] · ×1
+- InfiniBand FDR-10 8× [ 26 ] · ×1
+- InfiniBand GDR 12× · ×1
+- InfiniBand GDR 1× · ×1
+- InfiniBand GDR 4× · ×1
+- InfiniBand GDR 8× · ×1
+- InfiniBand HDR 12× [ 27 ] · ×1
+- InfiniBand HDR 1× [ 27 ] · ×1
+- InfiniBand HDR 4× [ 27 ] · ×1
+- InfiniBand HDR 8× [ 27 ] · ×1
+- InfiniBand NDR 12× · ×1
+- InfiniBand NDR 1× · ×1
+- InfiniBand NDR 4× · ×1
+- InfiniBand NDR 8× · ×1
+- InfiniBand QDR 12× [ 25 ] · ×1
+- InfiniBand QDR 1× [ 25 ] · ×1
+- InfiniBand QDR 4× [ 25 ] · ×1
+- InfiniBand QDR 8× [ 25 ] · ×1
+- InfiniBand SDR 12× [ 25 ] · ×1
+- InfiniBand SDR 1× [ 25 ] · ×1
+- InfiniBand SDR 4× [ 25 ] · ×1
+- InfiniBand SDR 8× [ 25 ] · ×1
+- InfiniBand XDR 12× · ×1
+- InfiniBand XDR 1× · ×1
+- InfiniBand XDR 4× · ×1
+- InfiniBand XDR 8× · ×1
+- InfiniBand single 4× [ 25 ] · ×1
+- Infinity Fabric · ×1
+- Instabus · ×1
+- Instrument control · ×1
+- Intel 80486 · ×1
+- Intel 8080 · ×1
+- Intel HD Audio · ×1
+- Intel High Definition Audio · ×1
+- Intel High Definition Audio rev. 1.0 [ 62 ] · ×1
+- Intel Hub Architecture · ×1
+- Intel QuickPath Interconnect · ×1
+- Intel Ultra Path Interconnect · ×1
+- Inter-Chip USB · ×1
+- Interconnection Speeds Compared · ×1
+- Interface name · ×1
+- International · ×1
+- International Blinking Pattern Interpretation · ×1
+- Internet service providers · ×1
+- IrDA · ×1
+- IrDA -Control · ×1
+- IrDA -FIR · ×1
+- IrDA -Giga-IR · ×1
+- IrDA -SIR · ×1
+- IrDA -UFIR · ×1
+- IrDA -VFIR · ×1
+- Israel · ×1
+- JEDEC · ×1
+- JEIDA memory card · ×1
+- JSTOR · ×1
+- KNX · ×1
+- LOM port · ×1
+- LR-VDSL2 · ×1
+- LTE · ×1
+- LTE Cat 1 · ×1
+- LTE Cat 10 · ×1
+- LTE Cat 11 · ×1
+- LTE Cat 12 · ×1
+- LTE Cat 13 · ×1
+- LTE Cat 14 · ×1
+- LTE Cat 16 · ×1
+- LTE Cat 18 · ×1
+- LTE Cat 2 · ×1
+- LTE Cat 20 · ×1
+- LTE Cat 21 · ×1
+- LTE Cat 3 · ×1
+- LTE Cat 4 · ×1
+- LTE Cat 5 · ×1
+- LTE Cat 6 · ×1
+- LTE Cat 7 · ×1
+- LTE Cat 8 · ×1
+- LTE Cat 9 · ×1
+- LTE Categories 1 · ×1
+- LTE Categories 2 · ×1
+- LVDS Display Interface · ×1
+- LVDS Display Interface [ 63 ] · ×1
+- Learn how and when to remove this message · ×1
+- Legacy port · ×1
+- Line 21 · ×1
+- Line Replaceable Items/Units · ×1
+- List of Internet access technology bit rates · ×1
+- List of bus bandwidths · ×1
+- List of computer bus interfaces · ×1
+- List of device bandwidths · ×1
+- List of interface bit rates · ×1
+- List of network buses · ×1
+- List of wireless network protocols · ×1
+- Local Bus 98 · ×1
+- Local Bus 98 32-bit/33 MHz · ×1
+- Local area networks · ×1
+- Local bus · ×1
+- LocalTalk · ×1
+- Low Pin Count or LPC · ×1
+- Low-voltage differential signaling · ×1
+- M-PHY · ×1
+- M.2 · ×1
+- MAC · ×1
+- MADI · ×1
+- MBus · ×1
+- MCA 32-bit/10 MHz · ×1
+- MCA 32-bit/20 MHz · ×1
+- MFM · ×1
+- MFM hard disk · ×1
+- MGT · ×1
+- MHz · ×1
+- MIDI · ×1
+- MIL-STD-1553 · ×1
+- MIL-STD-1553B · ×1
+- MOST Bus · ×1
+- MSDSL · ×1
+- Macintosh II · ×1
+- Macintosh LC · ×1
+- Massbus · ×1
+- Master/slave · ×1
+- Mbit/s · ×1
+- McASP · ×1
+- Memory address · ×1
+- Memory types · ×1
+- Meter-Bus · ×1
+- MicroChannel or MCA · ×1
+- Microsecond Bus · ×1
+- MoCA · ×1
+- MoCA 1.0 [ 22 ] · ×1
+- MoCA 1.1 [ 22 ] · ×1
+- MoCa 2.0 · ×1
+- Modbus · ×1
+- Modem 110 baud · ×1
+- Modem 1200 · ×1
+- Modem 1200/75 · ×1
+- Modem 14.4 · ×1
+- Modem 2000 · ×1
+- Modem 2400 · ×1
+- Modem 28.8 · ×1
+- Modem 300 · ×1
+- Modem 33.6 · ×1
+- Modem 4800 · ×1
+- Modem 4800/75 · ×1
+- Modem 56k · ×1
+- Modem 9600 · ×1
+- Modem data compression · ×1
+- Module type · ×1
+- Moore's law · ×1
+- Morse code · ×1
+- Mostek · ×1
+- Motherboard expansion slot · ×1
+- Motorola 68000 · ×1
+- Multi-Vendor Integration Protocol · ×1
+- Multi-master bus · ×1
+- Multibus for industrial systems · ×1
+- Multidrop · ×1
+- Multidrop bus · ×1
+- Myri 10G · ×1
+- Myrinet 2000 · ×1
+- NESA · ×1
+- NESA 32-bit/8 MHz · ×1
+- NG-PON2 · ×1
+- NMEA 0183 · ×1
+- NMEA 2000 · ×1
+- NMEA OneNet · ×1
+- NTSC Line 21 closed captioning · ×1
+- NUMAlink · ×1
+- NUMAlink 2 · ×1
+- NUMAlink 3 · ×1
+- NUMAlink 4 · ×1
+- NUMAlink 5 · ×1
+- NUMAlink 6 · ×1
+- NUMAlink 7 · ×1
+- NUMAlink 8 · ×1
+- NVLink · ×1
+- NVLink 1.0 · ×1
+- NVLink 2.0 · ×1
+- NVLink 3.0 · ×1
+- NVLink 4.0 · ×1
+- NVLink 5.0 · ×1
+- NVM Express · ×1
+- NVMe over M.2 or U.2 · ×1
+- Narrowband · ×1
+- National · ×1
+- NeXT · ×1
+- Need for Speed · ×1
+- Network · ×1
+- Network on a chip · ×1
+- Network on chip · ×1
+- Normal human speech · ×1
+- NuBus 10 MHz · ×1
+- NuBus or IEEE 1196 · ×1
+- NuBus90 20 MHz · ×1
+- OC-12 · ×1
+- OC-1536 · ×1
+- OC-18 · ×1
+- OC-192 · ×1
+- OC-24 · ×1
+- OC-256 · ×1
+- OC-3 · ×1
+- OC-3072 · ×1
+- OC-36 · ×1
+- OC-48 · ×1
+- OC-768 · ×1
+- OC-9 · ×1
+- OC-96 · ×1
+- OFDM system comparison table · ×1
+- OPTi local bus · ×1
+- Omni-Path · ×1
+- Omninet · ×1
+- OpenVPX · ×1
+- OpenWebNet · ×1
+- Optical Carrier transmission rates · ×1
+- Orders of magnitude · ×1
+- Other · ×1
+- P2P · ×1
+- PAM-4 · ×1
+- PAM4 · ×1
+- PC · ×1
+- PC Card 16-bit 100 ns byte mode · ×1
+- PC Card 16-bit 100 ns word mode · ×1
+- PC Card 16-bit 255 ns byte mode · ×1
+- PC Card 16-bit 255 ns word mode · ×1
+- PC Card 32-bit · ×1
+- PC/104 · ×1
+- PC/104-Plus · ×1
+- PCI 32-bit/33 MHz · ×1
+- PCI 32-bit/66 MHz · ×1
+- PCI 64-bit/100 MHz · ×1
+- PCI 64-bit/33 MHz · ×1
+- PCI 64-bit/66 MHz · ×1
+- PCI Express 1.0 · ×1
+- PCI Express 2.0 · ×1
+- PCI Express 3.0 · ×1
+- PCI Express 4.0 · ×1
+- PCI Express 5.0 · ×1
+- PCI Express 6.0 · ×1
+- PCI Express 7.0 · ×1
+- PCI Express External Cabling · ×1
+- PCI Express or PCIe · ×1
+- PCI Extended · ×1
+- PCI bus · ×1
+- PCI-104 · ×1
+- PCI-X · ×1
+- PCI-X DDR 16-bit · ×1
+- PCI-X QDR 16-bit · ×1
+- PCI/104 · ×1
+- PCI/104-Express · ×1
+- PDP · ×1
+- PDP-11 · ×1
+- PDS · ×1
+- PHY · ×1
+- PIO · ×1
+- POTS · ×1
+- PXI · ×1
+- Palm Multi-Connector · ×1
+- Palm Serial · ×1
+- Palm Universal Connector · ×1
+- Parallel · ×1
+- Parallel SCSI · ×1
+- Parallel port · ×1
+- Peripheral · ×1
+- Peripheral Component Interconnect or Conventional PCI · ×1
+- Peripheral bus · ×1
+- Persistent binding · ×1
+- Pixar Image Computer · ×1
+- Plug and play · ×1
+- Plug-n-play · ×1
+- Portable · ×1
+- Posted write · ×1
+- Precision Bus · ×1
+- Primary Rate Interface · ×1
+- Processor technologies · ×1
+- Profibus · ×1
+- Programmable input/output · ×1
+- Q-bus 16-bit/async · ×1
+- QSGMII · ×1
+- QsNet · ×1
+- QsNet II · ×1
+- Quad data rate · ×1
+- Quad serial gigabit/s MII · ×1
+- Quadrics QsNet I · ×1
+- Quadrics QsNet II · ×1
+- QuickRing · ×1
+- RDRAM · ×1
+- RFM2 · ×1
+- RGMII · ×1
+- RJ11 · ×1
+- RLL · ×1
+- RLL hard disk · ×1
+- RMII · ×1
+- RONJA · ×1
+- RS-422 · ×1
+- RS-423 · ×1
+- RSGMII · ×1
+- RSGMII-PLUS · ×1
+- RapidIO Gen1 1× · ×1
+- RapidIO Gen1 4x · ×1
+- RapidIO Gen1 4× · ×1
+- RapidIO Gen2 16x · ×1
+- RapidIO Gen2 16× · ×1
+- RapidIO Gen2 1× · ×1
+- RapidIO Gen2 2x · ×1
+- RapidIO Gen2 2× · ×1
+- RapidIO Gen2 4x · ×1
+- RapidIO Gen2 4× · ×1
+- RapidIO Gen2 8x · ×1
+- RapidIO Gen4 1× · ×1
+- Reduced MII · ×1
+- Reduced Pin XAUI · ×1
+- Reduced gigabit/s MII · ×1
+- Reduced serial gigabit/s MII · ×1
+- Reduced serial gigabit/s MII plus · ×1
+- Reflected-wave switching · ×1
+- Reflective memory · ×1
+- Reflective memory or RFM2 · ×1
+- Riser card · ×1
+- Runway bus · ×1
+- S-100 · ×1
+- S-100 bus · ×1
+- S-100 bus 8-bit/10 MHz · ×1
+- S/PDIF · ×1
+- S/PDIF fs 48kHz · ×1
+- SAE J1939 · ×1
+- SATA Express · ×1
+- SATA Revision 2.0 · ×1
+- SATA Revision 2.0 [ u ] · ×1
+- SATA Revision 3.0 · ×1
+- SATA Revision 3.0 [ u ] · ×1
+- SATA revision 1.0 · ×1
+- SATA revision 1.0 [ u ] · ×1
+- SATAe · ×1
+- SBus or IEEE 1496 · ×1
+- SCSI Parallel · ×1
+- SD · ×1
+- SDHC/SDXC/SDUC · ×1
+- SDI · ×1
+- SDR · ×1
+- SDRAM · ×1
+- SDSL · ×1
+- SDSL [ g ] · ×1
+- SGMII · ×1
+- SHDSL · ×1
+- SLDRAM · ×1
+- SMD · ×1
+- SMII · ×1
+- SMPTE 2110 over 100 Gigabit Ethernet · ×1
+- SS-50 Bus · ×1
+- SS-50 Bus 8-bit/1 MHz · ×1
+- SS-50 bus · ×1
+- SSA · ×1
+- ST-506 · ×1
+- STANAG 3910 · ×1
+- STD Bus · ×1
+- STD-32 · ×1
+- STD-32 32-bit/8 MHz · ×1
+- STD-80 · ×1
+- STD-80 16-bit/8 MHz · ×1
+- STD-80 8-bit/8 MHz · ×1
+- STEbus · ×1
+- STEbus 8-Bit/16 MHz · ×1
+- STM-1 · ×1
+- STM-16 · ×1
+- STM-4 · ×1
+- STM-64 · ×1
+- SUMIT · ×1
+- Satellite Internet · ×1
+- Satellite Internet [ i ] · ×1
+- Sbus 32-bit/25 MHz · ×1
+- Sbus 64-bit/25 MHz · ×1
+- Scalable Coherent Interface · ×1
+- Serial 16550 UART max · ×1
+- Serial DMX512A · ×1
+- Serial EIA-422 max · ×1
+- Serial EIA-485 max · ×1
+- Serial FPDP · ×1
+- Serial MIDI · ×1
+- Serial MII · ×1
+- Serial RS-232 max · ×1
+- Serial Storage Architecture SSA · ×1
+- Serial UART max · ×1
+- Serial buses · ×1
+- Serial gigabit/s MII · ×1
+- Silicon Photonics Link · ×1
+- Simple Bus Architecture · ×1
+- Single Data Rate · ×1
+- Single Density 5.25-inch FM Floppy Disk Controller · ×1
+- Single Density 8-inch FM Floppy Disk Controller · ×1
+- Single link DVI · ×1
+- Smoke signals · ×1
+- Sneakernet · ×1
+- Socket 7 · ×1
+- Software bus · ×1
+- Solid-state drive · ×1
+- SpaceWire · ×1
+- Special input/output · ×1
+- Spectral efficiency comparison table · ×1
+- Standard · ×1
+- Standards · ×1
+- Stanford DASH/ NUMAlink 1 · ×1
+- Storage · ×1
+- Storage Module Device · ×1
+- Sun JBus · ×1
+- Synchronous Backplane Interconnect · ×1
+- System bus · ×1
+- System on module · ×1
+- T1 · ×1
+- T2 · ×1
+- T3 · ×1
+- T4 · ×1
+- T5 · ×1
+- TCNS · ×1
+- TOSLINK · ×1
+- TRS-80 · ×1
+- TRS-80 Model 1 Level 1 BASIC cassette tape interface · ×1
+- TTY · ×1
+- TURBOchannel · ×1
+- Technical · ×1
+- Technology · ×1
+- Teleprinter · ×1
+- Teletype Model 33 · ×1
+- Teletype Model 33 paper tape · ×1
+- Teletypewriter · ×1
+- Ten-bit interface · ×1
+- This list may not reflect recent changes · ×1
+- Thunderbolt 2 · ×1
+- Thunderbolt 3 two links · ×1
+- Thunderbolt 5 · ×1
+- Thunderbolt 5 Asymmetric · ×1
+- Thunderlink · ×1
+- Token Ring · ×1
+- Token Ring IEEE 802.5t · ×1
+- Token Ring IEEE 802.5v · ×1
+- U.2 · ×1
+- U.3 · ×1
+- UMB · ×1
+- UMTS · ×1
+- UMTS 3G · ×1
+- UNI/O · ×1
+- UPA · ×1
+- USB 1.0 · ×1
+- USB 1.0 full speed · ×1
+- USB 1.0 low speed · ×1
+- USB 10Gbps · ×1
+- USB 120Gbps · ×1
+- USB 2.0 Hi-Speed · ×1
+- USB 20Gbps · ×1
+- USB 40Gbps · ×1
+- USB 5Gbps · ×1
+- USB 80Gbps · ×1
+- USB Attached SCSI · ×1
+- USB communications · ×1
+- USB4 · ×1
+- USXGMII · ×1
+- UWB · ×1
+- Ultra DMA ATA 100 · ×1
+- Ultra DMA ATA 133 · ×1
+- Ultra DMA ATA 33 · ×1
+- Ultra DMA ATA 66 · ×1
+- Ultra Port Architecture · ×1
+- Ultra Wide SCSI · ×1
+- Ultra-2 SCSI 40 · ×1
+- Ultra-2 wide SCSI · ×1
+- Ultra-3 SCSI · ×1
+- Ultra-320 SCSI · ×1
+- Uncacheable speculative write combining · ×1
+- Uni-DSL · ×1
+- Unibus 16-bit/async · ×1
+- Unified Media Interface · ×1
+- Unified Media Interface 2.0 · ×1
+- United States · ×1
+- V-by-One HS · ×1
+- V.21 · ×1
+- V.22 · ×1
+- V.22bis · ×1
+- V.23 · ×1
+- V.27ter · ×1
+- V.32 · ×1
+- V.32bis · ×1
+- V.34 · ×1
+- V.44 · ×1
+- V.90 · ×1
+- V.92 · ×1
+- VAX · ×1
+- VAXBI · ×1
+- VDSL · ×1
+- VDSL2 · ×1
+- VDSL2 ITU G.993.2 Amendment 1 · ×1
+- VESA Local Bus or VLB or VL-bus · ×1
+- VME eXtensions for Instrumentation · ×1
+- VME64 · ×1
+- VME64 32-64bit · ×1
+- VPX · ×1
+- VXI · ×1
+- VXS · ×1
+- Vehicle Area Network · ×1
+- Vehicle bus · ×1
+- Versatile Service Engine · ×1
+- WUSB · ×1
+- Wayback Machine · ×1
+- WiDEN · ×1
+- WiMAX · ×1
+- Wide area networks · ×1
+- Wireless networks · ×1
+- Wireless personal area networks · ×1
+- Wishbone · ×1
+- Write combining · ×1
+- XAUI · ×1
+- XCP · ×1
+- XFI/SFI · ×1
+- XGMII · ×1
+- XGMII attachment unit interface · ×1
+- XGS-PON · ×1
+- XIO · ×1
+- XLGMII · ×1
+- XPDR · ×1
+- XSBI · ×1
+- Xylogics · ×1
+- Yale LUX · ×1
+- Zoomed video port · ×1
+- Zorro II · ×1
+- Zorro II 16-bit/7.14 MHz [ 31 ] · ×1
+- Zorro II and Zorro III · ×1
+- Zorro III · ×1
+- Zorro III 32-bit/ async · ×1
+- eSATA · ×1
+- iSCSI · ×1
+- iSCSI over 100G Ethernet [ t ] · ×1
+- iSCSI over 10GbE [ t ] · ×1
+- iSCSI over Fast Ethernet [ q ] · ×1
+- iSCSI over InfiniBand 4× · ×1
+- iSCSI over gigabit Ethernet · ×1
+- microcomputers--buses</span>"}]]}'> United States · ×1
+- serial SCSI buses · ×1
+- superMHL · ×1
+- { { Memory types } } · ×1

@@ -1,0 +1,302 @@
+--- gemini call, 16s, exit 0, prompt 1547 chars, stdout 3948 chars
+ Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "11.8.0-X", "member": false, "name": "11.8.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "2.0.0-X", "member": false, "name": "2.0.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "3.0.0-X", "member": false, "name": "3.0.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "32bits of actual console-unique TWLNAND keydata", "member": false, "name": "32bits of actual console-unique TWLNAND keydata", "tier": "", "why": "A descriptive phrase about encryption key data rather than a named exploit or tool."},
+  {"guess": "3DS key-generator", "member": false, "name": "3DS key-generator", "tier": "", "why": "A generic description rather than a named exploit or jailbreak tool."},
+  {"guess": "5.0.0-X", "member": false, "name": "5.0.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "9.0.0-X", "member": false, "name": "9.0.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "9.3.0-X", "member": false, "name": "9.3.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."},
+  {"guess": "9.5.0-X", "member": false, "name": "9.5.0-X", "tier": "", "why": "A Nintendo 3DS firmware version string rather than an exploit."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1849 chars, stdout 4786 chars
+"},
+  {"guess": "ARM9/ARM11 bootrom vectors point at uninitialized RAM", "member": false, "name": "ARM9/ARM11 bootrom vectors point at uninitialized RAM", "tier": "heisenbug", "why": "A hardware vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "AffinityMask/processorid validation", "member": false, "name": "AffinityMask/processorid validation", "tier": "heisenbug", "why": "A generic vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "Amfi interpose", "member": false, "name": "Amfi interpose", "tier": "heisenbug", "why": "A jailbreak technique rather than a named exploit or jailbreak tool."},
+  {"guess": "Amiibo", "member": false, "name": "Amiibo", "tier": "heisenbug", "why": "Nintendo's NFC figurine platform, not a jailbreak exploit."},
+  {"guess": "AppTapp Installer", "member": true, "name": "AppTapp Installer", "tier": "heisenbug", "why": "An early iPhone OS 1.x jailbreak and unsigned-app installer tool by Nullriver."},
+  {"guess": "AppendAudioInBuffer", "member": false, "name": "AppendAudioInBuffer", "tier": "heisenbug", "why": "An audio API function name, not a jailbreak exploit."},
+  {"guess": "AppendAudioOutBuffer", "member": false, "name": "AppendAudioOutBuffer", "tier": "heisenbug", "why": "An audio API function name, not a jailbreak exploit."},
+  {"guess": "Application", "member": false, "name": "Application", "tier": "heisenbug", "why": "A generic software term, not a jailbreak exploit."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1887 chars, stdout 4655 chars
+d jailbreak exploit."},
+  {"guess": "CECD TMP files parser multiple vulnerabilities", "member": false, "name": "CECD TMP files parser multiple vulnerabilities", "tier": "", "why": "A 3DS vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "CECD message box access", "member": false, "name": "CECD message box access", "tier": "", "why": "A 3DS vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "CECD packet type 0x32/0x34 stack-smashing", "member": false, "name": "CECD packet type 0x32/0x34 stack-smashing", "tier": "", "why": "A 3DS vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "CECD:ndm", "member": false, "name": "CECD:ndm", "tier": "", "why": "A Nintendo 3DS system service, not a jailbreak exploit."},
+  {"guess": "CECD:ndm SetNZoneMacFilter", "member": false, "name": "CECD:ndm SetNZoneMacFilter", "tier": "", "why": "A Nintendo 3DS service command, not a jailbreak exploit."},
+  {"guess": "CFG", "member": false, "name": "CFG", "tier": "", "why": "The Nintendo 3DS configuration system module, not a jailbreak exploit."},
+  {"guess": "CFG :CreateConfigInfoBlk integer underflow", "member": false, "name": "CFG :CreateConfigInfoBlk integer underflow", "tier": "", "why": "A 3DS vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "CFG11_GPUPROT", "member": false, "name": "CFG11_GPUPROT", "tier": "", "why": "A Nintendo 3DS hardware register, not a jailbreak exploit."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1678 chars, stdout 4724 chars
+tool."},
+  {"guess": "CreateStorage", "member": false, "name": "CreateStorage", "tier": "heisenbug", "why": "CreateStorage is a function name, not a jailbreak exploit or tool."},
+  {"guess": "Cryptosystem", "member": false, "name": "Cryptosystem", "tier": "heisenbug", "why": "Cryptosystem is a general cryptography term, not a jailbreak exploit."},
+  {"guess": "DLP", "member": false, "name": "DLP", "tier": "heisenbug", "why": "DLP refers to Nintendo Download Play, a system feature rather than an exploit."},
+  {"guess": "DSi / 3DS-TWL key-generator", "member": false, "name": "DSi / 3DS-TWL key-generator", "tier": "heisenbug", "why": "This is a key-generation utility/topic rather than a jailbreak exploit or tool."},
+  {"guess": "DSiWare_Exports", "member": false, "name": "DSiWare_Exports", "tier": "heisenbug", "why": "DSiWare_Exports is a Nintendo 3DS system module, not an exploit."},
+  {"guess": "DSiWare_Exports CTCert verification", "member": false, "name": "DSiWare_Exports CTCert verification", "tier": "heisenbug", "why": "This is a descriptive vulnerability summary rather than a named jailbreak exploit or tool."},
+  {"guess": "Dazzozo", "member": false, "name": "Dazzozo", "tier": "heisenbug", "why": "Dazzozo is a console homebrew developer/hacker, not an exploit."},
+  {"guess": "Def1nit3lyN0tAJa1lbr3akTool", "member": true, "name": "Def1nit3lyN0tAJa1lbr3akTool", "tier": "heisenbug", "why": "Def1nit3lyN0tAJa1lbr3akTool is a real semi-untethered iOS 16 jailbreak tool."}
+]
+```
+
+
+--- gemini call, 20s, exit 0, prompt 1685 chars, stdout 4552 chars
+    "name": "FUSE_DIS_PGM not written by package1",
+    "why": "A Nintendo Switch bootrom/package1 vulnerability description rather than a named exploit."
+  },
+  {
+    "guess": "Factory firmware is vulnerable to sighax",
+    "member": false,
+    "name": "Factory firmware is vulnerable to sighax",
+    "why": "A statement about firmware vulnerability rather than the named exploit itself."
+  },
+  {
+    "guess": "GMMU DMA attack",
+    "member": false,
+    "name": "GMMU DMA attack",
+    "why": "A general hardware attack class rather than a specific named console or phone jailbreak exploit."
+  },
+  {
+    "guess": "GPU",
+    "member": false,
+    "name": "GPU",
+    "why": "A hardware component, not a jailbreak exploit."
+  },
+  {
+    "guess": "GSP",
+    "member": false,
+    "name": "GSP",
+    "why": "A Nintendo 3DS GPU service name, not an exploit."
+  },
+  {
+    "guess": "GSPGPU:AcquireRight",
+    "member": false,
+    "name": "GSPGPU:AcquireRight",
+    "why": "A Nintendo 3DS GSPGPU service IPC command, not an exploit."
+  },
+  {
+    "guess": "GSPGPU:TriggerCmdReqQueue",
+    "member": false,
+    "name": "GSPGPU:TriggerCmdReqQueue",
+    "why": "A Nintendo 3DS GSPGPU service IPC command, not an exploit."
+  },
+  {
+    "guess": "Game",
+    "member": false,
+    "name": "Game",
+    "why": "Not a jailbreak exploit."
+  },
+  {
+    "guess": "Gamecard_Services_PXI",
+    "member": false,
+    "name": "Gamecard_Services_PXI",
+    "why": "A Nintendo 3DS system service name, not an exploit."
+  }
+]
+```
+
+
+--- gemini call, 19s, exit 0, prompt 1806 chars, stdout 4996 chars
+Ls", "member": false, "name": "Improper validation of DSiWare title SRLs", "tier": "heisenbug", "why": "This is a descriptive vulnerability summary rather than a named exploit or jailbreak tool."},
+  {"guess": "Infoleak in nvservices system module", "member": false, "name": "Infoleak in nvservices system module", "tier": "heisenbug", "why": "This is a descriptive vulnerability note rather than a named exploit or jailbreak tool."},
+  {"guess": "Infoleak with Joy-Con HidCommand PairingIn", "member": false, "name": "Infoleak with Joy-Con HidCommand PairingIn", "tier": "heisenbug", "why": "This is a descriptive vulnerability note rather than a named exploit or jailbreak tool."},
+  {"guess": "Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated", "member": false, "name": "Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated", "tier": "heisenbug", "why": "This is a descriptive vulnerability note rather than a named exploit or jailbreak tool."},
+  {"guess": "Initialize", "member": false, "name": "Initialize", "tier": "heisenbug", "why": "This is a generic function or method name, not a named exploit."},
+  {"guess": "Insecure encryption", "member": false, "name": "Insecure encryption", "tier": "heisenbug", "why": "This is a generic vulnerability class rather than a named exploit."},
+  {"guess": "Internet Browser", "member": false, "name": "Internet Browser", "tier": "heisenbug", "why": "This is a generic application name rather than a named jailbreak exploit."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1759 chars, stdout 4500 chars
+lbreak exploit or tool."},
+  {"guess": "Jailbreaks for iOS 7", "member": false, "name": "Jailbreaks for iOS 7", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for iOS 8", "member": false, "name": "Jailbreaks for iOS 8", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for iOS 9", "member": false, "name": "Jailbreaks for iOS 9", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for iPhone OS 1", "member": false, "name": "Jailbreaks for iPhone OS 1", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for iPhone OS 2", "member": false, "name": "Jailbreaks for iPhone OS 2", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for iPhone OS 3", "member": false, "name": "Jailbreaks for iPhone OS 3", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for tvOS 10", "member": false, "name": "Jailbreaks for tvOS 10", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."},
+  {"guess": "Jailbreaks for tvOS 11", "member": false, "name": "Jailbreaks for tvOS 11", "tier": "", "why": "A wiki category or list title, not a named jailbreak exploit or tool."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1847 chars, stdout 4866 chars
+ than a jailbreak exploit or tool."},
+  {"guess": "Leak of normal-key matching a key-generator key", "member": false, "name": "Leak of normal-key matching a key-generator key", "tier": "heisenbug", "why": "A description of a cryptographic leak rather than a named exploit or tool."},
+  {"guess": "Leak of normal-key matching a key-scrambler key", "member": false, "name": "Leak of normal-key matching a key-scrambler key", "tier": "heisenbug", "why": "A description of a cryptographic leak rather than a named exploit or tool."},
+  {"guess": "Legacy iOS Kit", "member": true, "name": "Legacy iOS Kit", "tier": "heisenbug", "why": "An all-in-one tool for jailbreaking, downgrading, and restoring legacy iOS devices."},
+  {"guess": "Load CRO into the target process using its handle", "member": false, "name": "Load CRO into the target process using its handle", "tier": "heisenbug", "why": "A description of an exploit step rather than a named exploit or tool."},
+  {"guess": "Loader", "member": false, "name": "Loader", "tier": "heisenbug", "why": "A generic system component name, not a named jailbreak exploit or tool."},
+  {"guess": "MP", "member": false, "name": "MP", "tier": "heisenbug", "why": "Nintendo's local wireless multiplayer protocol, not a jailbreak exploit or tool."},
+  {"guess": "MP cmd1 out-of-bounds handle read", "member": false, "name": "MP cmd1 out-of-bounds handle read", "tier": "heisenbug", "why": "A description of a vulnerability rather than a named exploit or tool."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1726 chars, stdout 4210 chars
+c storage component, not an exploit."},
+  {"guess": "NCCH", "member": false, "name": "NCCH", "tier": "", "why": "A 3DS content container file format, not an exploit."},
+  {"guess": "NCSD Header", "member": false, "name": "NCSD Header", "tier": "", "why": "A 3DS storage media file header format, not an exploit."},
+  {"guess": "NEWSS", "member": false, "name": "NEWSS", "tier": "", "why": "A 3DS notification system service, not an exploit."},
+  {"guess": "NEWSS service command notificationID validation failure", "member": false, "name": "NEWSS service command notificationID validation failure", "tier": "", "why": "A vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "NEWSS:SetNotificationHeader", "member": false, "name": "NEWSS:SetNotificationHeader", "tier": "", "why": "A 3DS system service command, not an exploit."},
+  {"guess": "NEX", "member": false, "name": "NEX", "tier": "", "why": "Nintendo's online networking library, not an exploit."},
+  {"guess": "NFC", "member": false, "name": "NFC", "tier": "", "why": "Near Field Communication, a wireless technology rather than an exploit."},
+  {"guess": "NFC module service command buf-overflows", "member": false, "name": "NFC module service command buf-overflows", "tier": "", "why": "A vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "NIM", "member": false, "name": "NIM", "tier": "", "why": "A 3DS installation manager system service, not an exploit."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1718 chars, stdout 4451 chars
+e, "name": "No RAM clearing on reboots", "tier": "heisenbug", "why": "A system behavior description rather than a named jailbreak exploit."},
+  {"guess": "Non-atomic mutexes", "member": false, "name": "Non-atomic mutexes", "tier": "heisenbug", "why": "A bug class description rather than a named jailbreak exploit."},
+  {"guess": "Normmatt", "member": false, "name": "Normmatt", "tier": "heisenbug", "why": "A homebrew developer, not a jailbreak exploit."},
+  {"guess": "Null-dereference in panic", "member": false, "name": "Null-dereference in panic", "tier": "heisenbug", "why": "A vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "OOB write in audio system module", "member": false, "name": "OOB write in audio system module", "tier": "heisenbug", "why": "A vulnerability description rather than a named jailbreak exploit."},
+  {"guess": "OTP", "member": false, "name": "OTP", "tier": "heisenbug", "why": "One-Time Programmable memory, not a jailbreak exploit."},
+  {"guess": "OTP data", "member": false, "name": "OTP data", "tier": "heisenbug", "why": "Data stored in One-Time Programmable memory, not a jailbreak exploit."},
+  {"guess": "One", "member": false, "name": "One", "tier": "heisenbug", "why": "A generic word, not a named jailbreak exploit."},
+  {"guess": "Optional Pia packet encryption", "member": false, "name": "Optional Pia packet encryption", "tier": "heisenbug", "why": "A protocol weakness description rather than a named jailbreak exploit."}
+]
+
+
+--- gemini call, 17s, exit 0, prompt 1828 chars, stdout 5096 chars
+er": false, "name": "Potential svcWaitForAddress thread use-after-free", "tier": "heisenbug", "why": "This is a vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "Press A -> select the bottom menu entry in the list", "member": false, "name": "Press A -> select the bottom menu entry in the list", "tier": "heisenbug", "why": "This is a UI instruction, not a named exploit or jailbreak tool."},
+  {"guess": "Profile Selector", "member": false, "name": "Profile Selector", "tier": "heisenbug", "why": "This is a system UI component name, not a named exploit or jailbreak tool."},
+  {"guess": "Profile Selector uninitialized input data", "member": false, "name": "Profile Selector uninitialized input data", "tier": "heisenbug", "why": "This is a vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "Profile_Selector", "member": false, "name": "Profile_Selector", "tier": "heisenbug", "why": "This is a system component or wiki page name, not a named exploit or jailbreak tool."},
+  {"guess": "Pseudocode of the function before it was fixed", "member": false, "name": "Pseudocode of the function before it was fixed", "tier": "heisenbug", "why": "This is a prose caption rather than a named exploit or jailbreak tool."},
+  {"guess": "Qwertyoruiop", "member": false, "name": "Qwertyoruiop", "tier": "heisenbug", "why": "Qwertyoruiop is the handle of iOS security researcher Luca Todesco, not an exploit or jailbreak tool."}
+]
+```
+
+
+--- gemini call, 18s, exit 0, prompt 1589 chars, stdout 4257 chars
+ a storage card format, not a named jailbreak exploit."},
+  {"guess": "SHA_HASH register", "member": false, "name": "SHA_HASH register", "tier": "", "why": "SHA_HASH is a hardware register, not a named jailbreak exploit."},
+  {"guess": "SM", "member": false, "name": "SM", "tier": "", "why": "SM is the Service Manager system module, not a named jailbreak exploit."},
+  {"guess": "SM-module", "member": false, "name": "SM-module", "tier": "", "why": "The SM module is a console system module rather than a named exploit."},
+  {"guess": "SMC", "member": false, "name": "SMC", "tier": "", "why": "SMC is the System Management Controller hardware component, not a named exploit."},
+  {"guess": "SPI", "member": false, "name": "SPI", "tier": "", "why": "SPI is a hardware serial communication bus, not a named jailbreak exploit."},
+  {"guess": "SPI service out-of-bounds write", "member": false, "name": "SPI service out-of-bounds write", "tier": "", "why": "This is a generic vulnerability description rather than a named exploit."},
+  {"guess": "SRL header", "member": false, "name": "SRL header", "tier": "", "why": "An SRL header is a Nintendo DS ROM header format, not a named exploit."},
+  {"guess": "SSL", "member": false, "name": "SSL", "tier": "", "why": "SSL is a cryptographic protocol, not a named jailbreak exploit."},
+  {"guess": "SSLoth", "member": true, "name": "SSLoth", "tier": "heisenbug", "why": "SSLoth is a named Nintendo 3DS SSL/browser exploit used for running unsigned code."}
+]
+
+
+--- gemini call, 20s, exit 0, prompt 1798 chars, stdout 4787 chars
+exploit or jailbreak tool."},
+  {"guess": "Summary", "member": false, "name": "Summary", "tier": "npe", "why": "Summary is a generic document heading, not a jailbreak exploit."},
+  {"guess": "Super Mario Party", "member": false, "name": "Super Mario Party", "tier": "npe", "why": "Super Mario Party is a video game, not a jailbreak exploit."},
+  {"guess": "Syscall Infoleaks", "member": false, "name": "Syscall Infoleaks", "tier": "npe", "why": "This is a generic vulnerability class rather than a named exploit or jailbreak tool."},
+  {"guess": "System modules vulnerable to selective downgrade attacks", "member": false, "name": "System modules vulnerable to selective downgrade attacks", "tier": "npe", "why": "This is a vulnerability description rather than a named exploit or jailbreak tool."},
+  {"guess": "TSEC", "member": false, "name": "TSEC", "tier": "npe", "why": "TSEC (Tegra Security Engine) is a hardware security processor, not a jailbreak exploit."},
+  {"guess": "TSEC has access to the secure kernel carveout", "member": false, "name": "TSEC has access to the secure kernel carveout", "tier": "npe", "why": "This describes a hardware/architecture property rather than a named exploit or jailbreak tool."},
+  {"guess": "TSEC signature validation design flaw leads to fake-signing", "member": false, "name": "TSEC signature validation design flaw leads to fake-signing", "tier": "npe", "why": "This is a vulnerability description rather than a named exploit or jailbreak tool."}
+]
+```
+
+
+--- gemini call, 3s, exit 3, prompt 1815 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"438030e3-d49c-4213-96c0-9cc41f7eec09-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"438030e3-d49c-4213-96c0-9cc41f7eec09-1-2008"}
+--- haiku call, 15s, exit 0, prompt 1894 chars, stdout 4198 chars
+ember": false, "unsure": false, "name": "11.8.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "2.0.0-X", "member": false, "unsure": false, "name": "2.0.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "3.0.0-X", "member": false, "unsure": false, "name": "3.0.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "32bits of actual console-unique TWLNAND keydata", "member": false, "unsure": false, "name": "32bits of actual console-unique TWLNAND keydata", "tier": null, "why": "A description of a key concept, not a named exploit or tool."}, {"guess": "3DS key-generator", "member": false, "unsure": false, "name": "3DS key-generator", "tier": null, "why": "A generic description of a key-generating tool, not a named jailbreak exploit."}, {"guess": "5.0.0-X", "member": false, "unsure": false, "name": "5.0.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "9.0.0-X", "member": false, "unsure": false, "name": "9.0.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "9.3.0-X", "member": false, "unsure": false, "name": "9.3.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}, {"guess": "9.5.0-X", "member": false, "unsure": false, "name": "9.5.0-X", "tier": null, "why": "A firmware version string, not a named exploit or tool."}]
+stderr: usage: 2598 in, 3522 out
+--- haiku call, 21s, exit 0, prompt 2196 chars, stdout 5110 chars
+xploit."},{"guess": "ARM9/ARM11 bootrom vectors point at uninitialized RAM", "member": false, "unsure": false, "name": "ARM9/ARM11 bootrom vectors point at uninitialized RAM", "tier": "", "why": "This is a vulnerability description rather than a named exploit."},{"guess": "AffinityMask/processorid validation", "member": false, "unsure": false, "name": "AffinityMask/processorid validation", "tier": "", "why": "This is a generic validation topic, not a named exploit."},{"guess": "Amfi interpose", "member": false, "unsure": true, "name": "Amfi interpose", "tier": "race", "why": "This may describe an AMFI bypass technique, but I can't confirm it is a named exploit or tool."},{"guess": "Amiibo", "member": false, "unsure": false, "name": "Amiibo", "tier": "", "why": "Amiibo are NFC figures, not an exploit."},{"guess": "AppTapp Installer", "member": false, "unsure": false, "name": "AppTapp Installer", "tier": "", "why": "This is an unofficial app installer for jailbroken iPhones, not a jailbreak exploit."},{"guess": "AppendAudioInBuffer", "member": false, "unsure": false, "name": "AppendAudioInBuffer", "tier": "", "why": "This is an audio API function, not an exploit."},{"guess": "AppendAudioOutBuffer", "member": false, "unsure": false, "name": "AppendAudioOutBuffer", "tier": "", "why": "This is an audio API function, not an exploit."},{"guess": "Application", "member": false, "unsure": false, "name": "Application", "tier": "", "why": "This is a generic term, not a named exploit."}]
+stderr: usage: 2689 in, 5216 out
+--- haiku call, 17s, exit 0, prompt 2234 chars, stdout 4723 chars
+on, not a named exploit."},{"guess": "CECD TMP files parser multiple vulnerabilities", "member": false, "unsure": false, "name": "CECD TMP files parser multiple vulnerabilities", "tier": "off-by-one", "why": "A bug description, not a named exploit."},{"guess": "CECD message box access", "member": false, "unsure": false, "name": "CECD message box access", "tier": "off-by-one", "why": "A bug description, not a named exploit."},{"guess": "CECD packet type 0x32/0x34 stack-smashing", "member": false, "unsure": false, "name": "CECD packet type 0x32/0x34 stack-smashing", "tier": "off-by-one", "why": "A bug description, not a named exploit."},{"guess": "CECD:ndm", "member": false, "unsure": false, "name": "CECD:ndm", "tier": "off-by-one", "why": "A 3DS service module name, not an exploit."},{"guess": "CECD:ndm SetNZoneMacFilter", "member": false, "unsure": false, "name": "CECD:ndm SetNZoneMacFilter", "tier": "off-by-one", "why": "A function name, not a named exploit."},{"guess": "CFG", "member": false, "unsure": false, "name": "CFG", "tier": "off-by-one", "why": "A 3DS configuration service name, not an exploit."},{"guess": "CFG :CreateConfigInfoBlk integer underflow", "member": false, "unsure": false, "name": "CFG :CreateConfigInfoBlk integer underflow", "tier": "off-by-one", "why": "A bug description, not a named exploit."},{"guess": "CFG11_GPUPROT", "member": false, "unsure": false, "name": "CFG11_GPUPROT", "tier": "off-by-one", "why": "A hardware register name, not an exploit."}]
+stderr: usage: 2676 in, 4224 out
+--- haiku call, 27s, exit 0, prompt 2025 chars, stdout 4464 chars
+t/response buffer overflow", "member": false, "unsure": false, "name": "Command request/response buffer overflow", "tier": "", "why": "Generic bug description, not a named exploit."}, {"guess": "CreateStorage", "member": false, "unsure": false, "name": "CreateStorage", "tier": "", "why": "Generic API-style name, not an exploit."}, {"guess": "Cryptosystem", "member": false, "unsure": false, "name": "Cryptosystem", "tier": "", "why": "Generic term, not an exploit."}, {"guess": "DLP", "member": false, "unsure": false, "name": "DLP", "tier": "", "why": "Not a known console or phone exploit name."}, {"guess": "DSi / 3DS-TWL key-generator", "member": false, "unsure": true, "name": "DSi / 3DS-TWL key-generator", "tier": "race", "why": "Describes a key-generation tool, and I can't tell if it is a named exploit."}, {"guess": "DSiWare_Exports", "member": false, "unsure": true, "name": "DSiWare_Exports", "tier": "leak", "why": "Possibly a DSi exploit name, but I can't verify it."}, {"guess": "DSiWare_Exports CTCert verification", "member": false, "unsure": true, "name": "DSiWare_Exports CTCert verification", "tier": "race", "why": "Describes a verification flaw, and I can't confirm a named exploit."}, {"guess": "Dazzozo", "member": false, "unsure": true, "name": "Dazzozo", "tier": "heisenbug", "why": "Unrecognised name."}, {"guess": "Def1nit3lyN0tAJa1lbr3akTool", "member": false, "unsure": false, "name": "Def1nit3lyN0tAJa1lbr3akTool", "tier": "", "why": "Joke string, not a real tool."}]
+stderr: usage: 2595 in, 6611 out
+--- haiku call, 20s, exit 0, prompt 2032 chars, stdout 4349 chars
+ten by package1", "member": false, "unsure": true, "name": "FUSE_DIS_PGM not written by package1", "tier": "heisenbug", "why": "Possibly a console boot-chain flaw, but I cannot confirm a named exploit."}, {"guess": "Factory firmware is vulnerable to sighax", "member": true, "unsure": false, "name": "sighax", "tier": "race", "why": "Refers to sighax, a named 3DS exploit that allowed unsigned code on factory firmware."}, {"guess": "GMMU DMA attack", "member": false, "unsure": true, "name": "GMMU DMA attack", "tier": "heisenbug", "why": "Possibly a GPU-memory DMA attack, but I cannot confirm a named console exploit."}, {"guess": "GPU", "member": false, "unsure": false, "name": "GPU", "tier": "", "why": "A hardware component, not an exploit."}, {"guess": "GSP", "member": false, "unsure": false, "name": "GSP", "tier": "", "why": "A 3DS GPU service, not an exploit."}, {"guess": "GSPGPU:AcquireRight", "member": false, "unsure": false, "name": "GSPGPU:AcquireRight", "tier": "", "why": "A 3DS service command, not a named exploit."}, {"guess": "GSPGPU:TriggerCmdReqQueue", "member": false, "unsure": false, "name": "GSPGPU:TriggerCmdReqQueue", "tier": "", "why": "A 3DS service command, not a named exploit."}, {"guess": "Game", "member": false, "unsure": false, "name": "Game", "tier": "", "why": "A generic word, not an exploit."}, {"guess": "Gamecard_Services_PXI", "member": false, "unsure": false, "name": "Gamecard_Services_PXI", "tier": "", "why": "A 3DS service name, not an exploit."}]
+stderr: usage: 2592 in, 4694 out
+--- haiku call, 14s, exit 0, prompt 2153 chars, stdout 4696 chars
+: "Instruction Tightly Coupled Memory is an ARM hardware term, not an exploit."}, {"guess": "Improper validation of DSiWare title SRLs", "member": false, "unsure": false, "name": "Improper validation of DSiWare title SRLs", "tier": null, "why": "This is a generic bug description, not a named exploit."}, {"guess": "Infoleak in nvservices system module", "member": false, "unsure": false, "name": "Infoleak in nvservices system module", "tier": null, "why": "This is a generic bug description, not a named exploit."}, {"guess": "Infoleak with Joy-Con HidCommand PairingIn", "member": false, "unsure": false, "name": "Infoleak with Joy-Con HidCommand PairingIn", "tier": null, "why": "This is a generic bug description, not a named exploit."}, {"guess": "Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated", "member": false, "unsure": false, "name": "Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated", "tier": null, "why": "This is a generic bug description, not a named exploit."}, {"guess": "Initialize", "member": false, "unsure": false, "name": "Initialize", "tier": null, "why": "This is a generic function name, not an exploit."}, {"guess": "Insecure encryption", "member": false, "unsure": false, "name": "Insecure encryption", "tier": null, "why": "This is a generic weakness category, not a named exploit."}, {"guess": "Internet Browser", "member": false, "unsure": false, "name": "Internet Browser", "tier": null, "why": "It is a console application, not an exploit."}]
+stderr: usage: 2627 in, 3477 out
+--- haiku call, 14s, exit 0, prompt 2106 chars, stdout 5398 chars
+re": false, "name": "Jailbreaks for iOS 8", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for iOS 9", "member": false, "unsure": false, "name": "Jailbreaks for iOS 9", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for iPhone OS 1", "member": false, "unsure": false, "name": "Jailbreaks for iPhone OS 1", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for iPhone OS 2", "member": false, "unsure": false, "name": "Jailbreaks for iPhone OS 2", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for iPhone OS 3", "member": false, "unsure": false, "name": "Jailbreaks for iPhone OS 3", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for tvOS 10", "member": false, "unsure": false, "name": "Jailbreaks for tvOS 10", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."},{"guess": "Jailbreaks for tvOS 11", "member": false, "unsure": false, "name": "Jailbreaks for tvOS 11", "tier": null, "why": "This is a generic category of jailbreaks for a version, not a single named exploit or tool."}]
+stderr: usage: 2677 in, 3750 out
+--- haiku call, 20s, exit 0, prompt 2194 chars, stdout 4352 chars
+l wireless protocol, not an exploit."}, {"guess": "LFCS", "member": false, "unsure": true, "name": "LFCS", "tier": "heisenbug", "why": "A console-scene acronym I cannot place, and it does not read as an exploit."}, {"guess": "Leak of normal-key matching a key-generator key", "member": false, "unsure": false, "name": "Leak of normal-key matching a key-generator key", "why": "A description of a key leak, not a named exploit."}, {"guess": "Leak of normal-key matching a key-scrambler key", "member": false, "unsure": false, "name": "Leak of normal-key matching a key-scrambler key", "why": "A description of a key leak, not a named exploit."}, {"guess": "Legacy iOS Kit", "member": true, "unsure": false, "name": "Legacy iOS Kit", "tier": "leak", "why": "A named toolkit that uses exploits to run custom code on older iOS devices."}, {"guess": "Load CRO into the target process using its handle", "member": false, "unsure": false, "name": "Load CRO into the target process using its handle", "why": "A description of a technique, not a named exploit."}, {"guess": "Loader", "member": false, "unsure": false, "name": "Loader", "why": "Too generic to be a named exploit or jailbreak tool."}, {"guess": "MP", "member": false, "unsure": false, "name": "MP", "why": "Too generic to be a named exploit or jailbreak tool."}, {"guess": "MP cmd1 out-of-bounds handle read", "member": false, "unsure": false, "name": "MP cmd1 out-of-bounds handle read", "why": "A description of a bug, not a named exploit."}]
+stderr: usage: 2651 in, 4686 out
+--- haiku call, 21s, exit 0, prompt 2073 chars, stdout 4864 chars
+at, not an exploit."},{"guess": "NCSD Header", "member": false, "unsure": false, "name": "NCSD Header", "tier": "", "why": "A 3DS file format header, not an exploit."},{"guess": "NEWSS", "member": false, "unsure": true, "name": "NEWSS", "tier": "heisenbug", "why": "Likely a 3DS system service name, and I cannot confirm it as a named exploit."},{"guess": "NEWSS service command notificationID validation failure", "member": false, "unsure": true, "name": "NEWSS service command notificationID validation failure", "tier": "heisenbug", "why": "Reads like a service bug description, and I cannot confirm it as a named exploit."},{"guess": "NEWSS:SetNotificationHeader", "member": false, "unsure": true, "name": "NEWSS:SetNotificationHeader", "tier": "heisenbug", "why": "Looks like a service function name, and I cannot confirm it as an exploit."},{"guess": "NEX", "member": false, "unsure": false, "name": "NEX", "tier": "", "why": "A networking protocol name, not a jailbreak exploit."},{"guess": "NFC", "member": false, "unsure": false, "name": "NFC", "tier": "", "why": "A generic technology term, not a named exploit."},{"guess": "NFC module service command buf-overflows", "member": false, "unsure": true, "name": "NFC module service command buf-overflows", "tier": "heisenbug", "why": "Reads like a bug description, and I cannot confirm it as a named exploit."},{"guess": "NIM", "member": false, "unsure": false, "name": "NIM", "tier": "", "why": "A system service name, not a named exploit."}]
+stderr: usage: 2577 in, 5102 out
+--- haiku call, 19s, exit 0, prompt 2065 chars, stdout 4400 chars
+, "tier": null, "why": "A key category, not a named exploit."}, {"guess": "No RAM clearing on reboots", "member": false, "unsure": false, "name": "No RAM clearing on reboots", "tier": null, "why": "A vulnerability description, not a named exploit."}, {"guess": "Non-atomic mutexes", "member": false, "unsure": false, "name": "Non-atomic mutexes", "tier": null, "why": "A general concurrency concept, not an exploit."}, {"guess": "Normmatt", "member": false, "unsure": false, "name": "Normmatt", "tier": null, "why": "A developer's handle, not an exploit."}, {"guess": "Null-dereference in panic", "member": false, "unsure": false, "name": "Null-dereference in panic", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "OOB write in audio system module", "member": false, "unsure": false, "name": "OOB write in audio system module", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "OTP", "member": false, "unsure": false, "name": "OTP", "tier": null, "why": "A 3DS memory type, not a named exploit."}, {"guess": "OTP data", "member": false, "unsure": false, "name": "OTP data", "tier": null, "why": "A data category, not a named exploit."}, {"guess": "One", "member": false, "unsure": false, "name": "One", "tier": null, "why": "Not an exploit name."}, {"guess": "Optional Pia packet encryption", "member": false, "unsure": false, "name": "Optional Pia packet encryption", "tier": null, "why": "A network feature description, not a named exploit."}]
+stderr: usage: 2631 in, 4630 out
+--- haiku call, 23s, exit 0, prompt 2175 chars, stdout 4568 chars
+e", "tier": null, "why": "Looks like a variable name, not an exploit."}, {"guess": "Potential svcWaitForAddress thread use-after-free", "member": false, "unsure": false, "name": "Potential svcWaitForAddress thread use-after-free", "tier": null, "why": "Vulnerability description without a name."}, {"guess": "Press A -> select the bottom menu entry in the list", "member": false, "unsure": false, "name": "Press A -> select the bottom menu entry in the list", "tier": null, "why": "Instruction text, not an exploit."}, {"guess": "Profile Selector", "member": false, "unsure": true, "name": "Profile Selector", "tier": "heisenbug", "why": "I cannot tell whether this is a named exploit or a module name."}, {"guess": "Profile Selector uninitialized input data", "member": false, "unsure": false, "name": "Profile Selector uninitialized input data", "tier": null, "why": "Vulnerability description without a name."}, {"guess": "Profile_Selector", "member": false, "unsure": true, "name": "Profile Selector", "tier": "heisenbug", "why": "Same unresolved name as Profile Selector, which I cannot tell is a named exploit."}, {"guess": "Pseudocode of the function before it was fixed", "member": false, "unsure": false, "name": "Pseudocode of the function before it was fixed", "tier": null, "why": "Description of code, not a named exploit."}, {"guess": "Qwertyoruiop", "member": false, "unsure": false, "name": "Qwertyoruiop", "tier": null, "why": "A hacker's handle, not an exploit or jailbreak tool."}]
+stderr: usage: 2621 in, 5751 out
+--- haiku call, 20s, exit 0, prompt 1936 chars, stdout 4148 chars
+y": "Unrecognised name; cannot tell whether it is a console or phone exploit."}, {"guess": "SD", "member": false, "unsure": false, "name": "SD", "tier": "", "why": "A storage card format, not an exploit."}, {"guess": "SHA_HASH register", "member": false, "unsure": false, "name": "SHA_HASH register", "tier": "", "why": "A hardware register, not an exploit."}, {"guess": "SM", "member": false, "unsure": false, "name": "SM", "tier": "", "why": "Too generic to be a named exploit."}, {"guess": "SM-module", "member": false, "unsure": false, "name": "SM-module", "tier": "", "why": "A system service module, not an exploit."}, {"guess": "SMC", "member": false, "unsure": false, "name": "SMC", "tier": "", "why": "A system management controller, not an exploit."}, {"guess": "SPI", "member": false, "unsure": false, "name": "SPI", "tier": "", "why": "A bus protocol, not an exploit."}, {"guess": "SPI service out-of-bounds write", "member": false, "unsure": false, "name": "SPI service out-of-bounds write", "tier": "", "why": "A bug description, not a named exploit."}, {"guess": "SRL header", "member": false, "unsure": false, "name": "SRL header", "tier": "", "why": "A file format header, not an exploit."}, {"guess": "SSL", "member": false, "unsure": false, "name": "SSL", "tier": "", "why": "A generic protocol, not an exploit."}, {"guess": "SSLoth", "member": false, "unsure": true, "name": "SSLoth", "tier": "heisenbug", "why": "Unrecognised name; cannot tell whether it is a console exploit."}]
+stderr: usage: 2526 in, 4798 out
+--- haiku call, 24s, exit 0, prompt 2145 chars, stdout 4549 chars
+ the Switch TSEC key exploit."}, {"guess": "Summary", "member": false, "unsure": false, "name": "Summary", "tier": "", "why": "Page text, not an exploit name."}, {"guess": "Super Mario Party", "member": false, "unsure": false, "name": "Super Mario Party", "tier": "", "why": "A video game, not an exploit."}, {"guess": "Syscall Infoleaks", "member": false, "unsure": true, "name": "Syscall Infoleaks", "tier": "race", "why": "Generic bug class; I cannot tell whether it names a specific console exploit."}, {"guess": "System modules vulnerable to selective downgrade attacks", "member": false, "unsure": true, "name": "System modules vulnerable to selective downgrade attacks", "tier": "race", "why": "Bug description; I cannot tell whether it names a specific console exploit."}, {"guess": "TSEC", "member": false, "unsure": true, "name": "TSEC", "tier": "race", "why": "Bare name of a Tegra security processor; may refer to the TSEC key exploit but is not itself named as one."}, {"guess": "TSEC has access to the secure kernel carveout", "member": false, "unsure": true, "name": "TSEC has access to the secure kernel carveout", "tier": "heisenbug", "why": "Describes a design weakness; I cannot tell whether it names a specific exploit."}, {"guess": "TSEC signature validation design flaw leads to fake-signing", "member": true, "unsure": false, "name": "TSEC key exploit", "tier": "heisenbug", "why": "Describes the TSEC signature flaw that enabled fake-signing in the Switch TSEC key exploit."}]
+stderr: usage: 2597 in, 5730 out
+--- haiku call, 22s, exit 0, prompt 2162 chars, stdout 4515 chars
+": "Untethered Jailbreaks", "tier": null, "why": "A category of jailbreak, not a named exploit."}, {"guess": "Useless SM off-by-one write", "member": false, "unsure": false, "name": "Useless SM off-by-one write", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "Using IPC input buffers as output buffers", "member": false, "unsure": false, "name": "Using IPC input buffers as output buffers", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "Vale", "member": false, "unsure": true, "name": "Vale", "tier": "heisenbug", "why": "I don't recognise this as a named console or phone exploit."}, {"guess": "Weak Security Engine context validation", "member": false, "unsure": false, "name": "Weak Security Engine context validation", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "Web-applets OpenSSL broken RNG", "member": false, "unsure": false, "name": "Web-applets OpenSSL broken RNG", "tier": null, "why": "A bug description, not a named exploit."}, {"guess": "WebApplet", "member": false, "unsure": true, "name": "WebApplet", "tier": "race", "why": "A system component name; I can't tell if it is a named exploit."}, {"guess": "Wii system flaws", "member": false, "unsure": false, "name": "Wii system flaws", "tier": null, "why": "A category of flaws, not a named exploit."}, {"guess": "WulfyStylez", "member": false, "unsure": false, "name": "WulfyStylez", "tier": null, "why": "A person's handle, not an exploit."}]
+stderr: usage: 2616 in, 5903 out
+--- haiku call, 24s, exit 0, prompt 2221 chars, stdout 4944 chars
+th bug description; unclear whether it counts as a named jailbreak exploit."},{"guess":"bluetooth EventInfo infoleak","member":false,"unsure":true,"name":"bluetooth EventInfo infoleak","tier":"leak","why":"Specific Switch Bluetooth info-leak description; unclear whether it counts as a named jailbreak exploit."},{"guess":"bluetooth stack buffer overflow with HID DATA packets","member":false,"unsure":true,"name":"bluetooth stack buffer overflow with HID DATA packets","tier":"heisenbug","why":"Specific Switch Bluetooth bug description; unclear whether it counts as a named jailbreak exploit."},{"guess":"bsd","member":false,"unsure":false,"name":"bsd","tier":null,"why":"Generic word, not an exploit name."},{"guess":"bsdsocket","member":false,"unsure":false,"name":"bsdsocket","tier":null,"why":"Service or API name, not an exploit name."},{"guess":"bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access","member":false,"unsure":true,"name":"bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access","tier":"heisenbug","why":"Specific Switch socket bug description; unclear whether it counts as a named jailbreak exploit."},{"guess":"bsdsockets","member":false,"unsure":false,"name":"bsdsockets","tier":null,"why":"Service or API name, not an exploit name."},{"guess":"bsdsockets ioctl SIOCGIFCONF infoleak","member":false,"unsure":true,"name":"bsdsockets ioctl SIOCGIFCONF infoleak","tier":"leak","why":"Specific Switch socket info-leak description; unclear whether it counts as a named jailbreak exploit."}]
+stderr: usage: 2676 in, 5887 out
+--- haiku call, 22s, exit 0, prompt 1985 chars, stdout 4489 chars
+it."}, {"guess": "handles", "member": false, "unsure": false, "name": "handles", "tier": "", "why": "A generic programming term, not a jailbreak exploit."}, {"guess": "handling", "member": false, "unsure": false, "name": "handling", "tier": "", "why": "Too generic to be a named exploit."}, {"guess": "hardware generated key", "member": false, "unsure": false, "name": "hardware generated key", "tier": "", "why": "A generic key description, not a named exploit."}, {"guess": "here", "member": false, "unsure": false, "name": "here", "tier": "", "why": "A filler word, not a jailbreak exploit."}, {"guess": "hexkyz", "member": false, "unsure": true, "name": "hexkyz", "tier": "heisenbug", "why": "Possibly a hacker or tool name in console research, but I can't confirm it is an exploit."}, {"guess": "hid:dbg", "member": false, "unsure": false, "name": "hid:dbg", "tier": "", "why": "A system service name, not a named jailbreak exploit."}, {"guess": "hid:sys", "member": false, "unsure": false, "name": "hid:sys", "tier": "", "why": "A system service name, not a named jailbreak exploit."}, {"guess": "hid:sys ButtonConfig s32 array-index not validated", "member": false, "unsure": false, "name": "hid:sys ButtonConfig s32 array-index not validated", "tier": "", "why": "A bug description with no exploit name attached."}, {"guess": "hidbus", "member": false, "unsure": true, "name": "hidbus", "tier": "heisenbug", "why": "I don't recognise this as a named exploit, so a reviewer should check it."}]
+stderr: usage: 2543 in, 5111 out
+--- haiku call, 20s, exit 0, prompt 1981 chars, stdout 4523 chars
+nstack", "tier": "heisenbug", "why": "I don't recognise this as a named console or phone exploit."}, {"guess": "mapped", "member": false, "unsure": false, "name": "mapped", "tier": null, "why": "A generic word, not an exploit."}, {"guess": "memchunk-headers", "member": false, "unsure": true, "name": "memchunk-headers", "tier": "race", "why": "Describes the memchunkhax heap-header technique rather than naming an exploit, so unclear."}, {"guess": "memchunkhax", "member": true, "unsure": false, "name": "memchunkhax", "tier": "race", "why": "memchunkhax is a named 3DS heap-chunk exploit that enables unsigned code."}, {"guess": "memchunkhax2", "member": true, "unsure": false, "name": "memchunkhax2", "tier": "race", "why": "memchunkhax2 is the named follow-up 3DS heap-chunk exploit."}, {"guess": "memchunkhax2.1", "member": false, "unsure": true, "name": "memchunkhax2.1", "tier": "race", "why": "A possible memchunkhax2 revision, but I can't confirm it as a separately named exploit."}, {"guess": "memchunkhdr", "member": false, "unsure": true, "name": "memchunkhdr", "tier": "race", "why": "Looks like a shorthand for the memchunkhax heap-header technique, not a confirmed exploit name."}, {"guess": "migration", "member": false, "unsure": false, "name": "migration", "tier": null, "why": "A generic word, not an exploit."}, {"guess": "motezazer", "member": false, "unsure": true, "name": "motezazer", "tier": "heisenbug", "why": "I don't recognise this as a named console or phone exploit."}]
+stderr: usage: 2556 in, 4773 out
+!!! attempt 1 rejected: ValueError: 'hthh': tier must be one of ['off-by-one', 'womm', 'npe', 'leak', 'race', 'heisenbug']
+--- haiku call, 20s, exit 0, prompt 2170 chars, stdout 4413 chars
+t."}, {"guess": "maconstack", "member": false, "unsure": true, "name": "maconstack", "tier": "heisenbug", "why": "I don't recognise this as a named exploit."}, {"guess": "mapped", "member": false, "unsure": false, "name": "mapped", "tier": "npe", "why": "A generic term, not an exploit."}, {"guess": "memchunk-headers", "member": false, "unsure": true, "name": "memchunk-headers", "tier": "heisenbug", "why": "Possibly a variant of the memchunkhax family, but I can't confirm it is a named exploit."}, {"guess": "memchunkhax", "member": true, "unsure": false, "name": "memchunkhax", "tier": "leak", "why": "memchunkhax is a named 3DS heap exploit that lets unsigned code run."}, {"guess": "memchunkhax2", "member": true, "unsure": false, "name": "memchunkhax2", "tier": "race", "why": "memchunkhax2 is a named 3DS heap exploit, the successor to memchunkhax."}, {"guess": "memchunkhax2.1", "member": false, "unsure": true, "name": "memchunkhax2.1", "tier": "heisenbug", "why": "I can't confirm whether this version name is a distinct named exploit."}, {"guess": "memchunkhdr", "member": false, "unsure": true, "name": "memchunkhdr", "tier": "heisenbug", "why": "I can't confirm whether this is a named exploit."}, {"guess": "migration", "member": false, "unsure": false, "name": "migration", "tier": "npe", "why": "A generic term, not an exploit."}, {"guess": "motezazer", "member": false, "unsure": true, "name": "motezazer", "tier": "heisenbug", "why": "I don't recognise this as a named exploit."}]
+stderr: usage: 2651 in, 4965 out
+--- haiku call, 21s, exit 0, prompt 1928 chars, stdout 4077 chars
+n console exploit research."},
+{"guess": "ovln:snd OpenSender unvalidated count", "member": true, "unsure": false, "name": "ovln:snd OpenSender unvalidated count", "tier": "race", "why": "A named Switch ovln:snd bug in the OpenSender call."},
+{"guess": "package1ldr", "member": false, "unsure": true, "name": "package1ldr", "tier": "race", "why": "A Switch boot component that exploits target; not confirmed as a named exploit."},
+{"guess": "pepsipu", "member": false, "unsure": true, "name": "pepsipu", "tier": "heisenbug", "why": "Unrecognised name; possibly a hacker's handle rather than an exploit."},
+{"guess": "pk1ldrhax", "member": false, "unsure": true, "name": "pk1ldrhax", "tier": "heisenbug", "why": "Unrecognised name; cannot confirm it is an exploit."},
+{"guess": "psc", "member": false, "unsure": false, "name": "psc", "tier": "", "why": "A bare abbreviation, not a named exploit."},
+{"guess": "pxips9 AES keyslot reuse", "member": false, "unsure": true, "name": "pxips9 AES keyslot reuse", "tier": "heisenbug", "why": "Unrecognised name; cannot confirm it is a named exploit."},
+{"guess": "qlutoo", "member": false, "unsure": false, "name": "qlutoo", "tier": "", "why": "A misspelling of plutoo, a hacker's handle rather than an exploit."},
+{"guess": "report", "member": false, "unsure": false, "name": "report", "tier": "", "why": "Not an exploit name."},
+{"guess": "ro", "member": false, "unsure": false, "name": "ro", "tier": "", "why": "A bare abbreviation, not a named exploit."}]
+stderr: usage: 2548 in, 5206 out
+--- haiku call, 20s, exit 0, prompt 1940 chars, stdout 4533 chars
+of a Switch system module, not a named exploit."}, {"guess": "srv:pm", "member": false, "unsure": true, "name": "srv:pm", "tier": "", "why": "A console service name, and I can't tell whether it is a named exploit."}, {"guess": "srv:pm\" process registration", "member": false, "unsure": true, "name": "srv:pm process registration", "tier": "", "why": "Describes a service-level technique, and I can't tell whether it is a named exploit."}, {"guess": "ssl", "member": false, "unsure": false, "name": "ssl", "tier": "", "why": "A generic abbreviation for the SSL protocol, not an exploit."}, {"guess": "ssl CVE-2021-43527", "member": false, "unsure": false, "name": "ssl CVE-2021-43527", "tier": "", "why": "A CVE for a general SSL library, not a console or phone jailbreak."}, {"guess": "ssl Certificate verification bypass", "member": false, "unsure": false, "name": "ssl Certificate verification bypass", "tier": "", "why": "A generic description of a bug class, not a named exploit."}, {"guess": "ssl broken RNG", "member": false, "unsure": false, "name": "ssl broken RNG", "tier": "", "why": "A generic description of a bug class, not a named exploit."}, {"guess": "superhax", "member": false, "unsure": true, "name": "superhax", "tier": "", "why": "I can't tell whether this is a named console exploit."}, {"guess": "svcBackdoor", "member": false, "unsure": true, "name": "svcBackdoor", "tier": "", "why": "Looks like a kernel SVC function name, and I can't tell whether it is a named exploit."}]
+stderr: usage: 2537 in, 4655 out
+!!! attempt 1 rejected: ValueError: 'sasbus': tier must be one of ['off-by-one', 'womm', 'npe', 'leak', 'race', 'heisenbug']
+--- haiku call, 20s, exit 0, prompt 2131 chars, stdout 4702 chars
+: false, "unsure": false, "name": "srv:pm", "tier": "heisenbug", "why": "A Switch system service name, not an exploit."}, {"guess": "srv:pm\" process registration", "member": false, "unsure": false, "name": "srv:pm\" process registration", "tier": "heisenbug", "why": "A system service and process-registration detail, not an exploit name."}, {"guess": "ssl", "member": false, "unsure": false, "name": "ssl", "tier": "heisenbug", "why": "A generic term for a TLS/SSL service, not a named exploit."}, {"guess": "ssl CVE-2021-43527", "member": false, "unsure": false, "name": "ssl CVE-2021-43527", "tier": "heisenbug", "why": "CVE-2021-43527 is a signature-verification bug in NSS, not a console jailbreak."}, {"guess": "ssl Certificate verification bypass", "member": false, "unsure": false, "name": "ssl Certificate verification bypass", "tier": "heisenbug", "why": "A generic description of a bug class, not a named console exploit."}, {"guess": "ssl broken RNG", "member": false, "unsure": false, "name": "ssl broken RNG", "tier": "heisenbug", "why": "A generic description of a bug class, not a named console exploit."}, {"guess": "superhax", "member": false, "unsure": true, "name": "superhax", "tier": "race", "why": "I may recognise this as a console exploit name, but I cannot confirm it."}, {"guess": "svcBackdoor", "member": false, "unsure": true, "name": "svcBackdoor", "tier": "heisenbug", "why": "Possibly a Switch kernel SVC technique name, but I cannot confirm it is a named exploit."}]
+stderr: usage: 2633 in, 4847 out
+--- haiku call, 17s, exit 0, prompt 2201 chars, stdout 5146 chars
+ble free when irqId = 15", "member": false, "unsure": true, "name": "svcUnbindInterrupt double free when irqId = 15", "tier": "heisenbug", "why": "This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to."},{"guess": "svcWaitForAddress", "member": false, "unsure": false, "name": "svcWaitForAddress", "tier": "", "why": "svcWaitForAddress is a kernel system call, not a named exploit."},{"guess": "syscalls", "member": false, "unsure": false, "name": "syscalls", "tier": "", "why": "This is a generic term for system calls, not a named exploit."},{"guess": "title-downgrading", "member": false, "unsure": false, "name": "title-downgrading", "tier": "", "why": "This is a general practice, not a named exploit or jailbreak tool."},{"guess": "transfermeme", "member": false, "unsure": false, "name": "transfermeme", "tier": "", "why": "This is not a real exploit name."},{"guess": "usbhs", "member": false, "unsure": true, "name": "usbhs", "tier": "heisenbug", "why": "I recognise it only as a console service name, not as a named jailbreak exploit."},{"guess": "usbhs uninitialized IClientEpSession", "member": false, "unsure": true, "name": "usbhs uninitialized IClientEpSession", "tier": "heisenbug", "why": "This describes a service bug, not a named exploit, and I cannot confirm a named exploit it belongs to."},{"guess": "version", "member": false, "unsure": false, "name": "version", "tier": "", "why": "This is a generic word, not a named exploit."}]
+stderr: usage: 2636 in, 4377 out
+--- haiku call, 9s, exit 0, prompt 1633 chars, stdout 1180 chars
+[{"guess": "veryslowpidhax", "member": false, "unsure": true, "name": "veryslowpidhax", "tier": "race", "why": "Possibly a named console exploit, but I cannot confirm it from memory."}, {"guess": "vtable", "member": false, "unsure": false, "name": "vtable", "tier": "", "why": "A C++ virtual dispatch table, not a console or phone exploit."}, {"guess": "warmboot binary", "member": false, "unsure": true, "name": "warmboot binary", "tier": "heisenbug", "why": "Sounds like a payload or binary name tied to a console boot exploit, not a clearly named exploit."}, {"guess": "wlan", "member": false, "unsure": false, "name": "wlan", "tier": "", "why": "A generic term for wireless LAN, not a named exploit."}, {"guess": "wlan SetMulticastList heap buffer overflow", "member": false, "unsure": true, "name": "wlan SetMulticastList heap buffer overflow", "tier": "heisenbug", "why": "A descriptive bug report for a wireless driver that may be real, but I cannot place it as a named jailbreak exploit."}, {"guess": "yellows8", "member": false, "unsure": true, "name": "yellows8", "tier": "race", "why": "Looks like a hacker's handle rather than an exploit name, and I am not certain."}]
+stderr: usage: 2367 in, 1688 out

@@ -1,0 +1,353 @@
+# Missed-guess triage: cad-software.md (2026-12-06)
+
+## cad-software · Name a CAD program
+
+- *BSD (×1): not an answer: Not a CAD program; it is an operating-system family name.
+- 123D Circuits (×1): **to the Inbox** as 123D Circuits (leak): Autodesk's browser-based electronics design and simulation tool, an electronic CAD program.
+- 20-sim (×1): not an answer: A multi-domain dynamic systems simulation tool rather than a CAD program for designing physical models or drawings.
+- 2D computer-aided design software (×1): not an answer: A generic category description, not a named program.
+- 3D graphics software (×1): not an answer: A generic category description, not a named program.
+- 3D modeling (×1): not an answer: A general technique, not a named program.
+- 3D scanning (×1): not an answer: A measurement process, not a program.
+- 3DM (×1): not an answer: The native Rhino file format, which the prompt excludes.
+- 4MCAD IntelliCAD (×1): the model's name 'IntelliCAD' is already in the bank: IntelliCAD is a DWG-compatible CAD program, though the typed 4MCAD prefix is not part of its usual name.
+- ADEM Group (×1): not an answer: A company name rather than a program.
+- ANSYS (×1): not an answer: A company and simulation suite (CAE), not a CAD program for designing models.
+- ANSYS Electronics (×1): not an answer: An electromagnetic simulation suite, not a design CAD program.
+- ANSYS HFSS (×1): not an answer: A high-frequency electromagnetic simulator, not a design CAD program.
+- ANSYS Maxwell (×1): not an answer: An electromagnetic field simulator, not a design CAD program.
+- ASCII Topo Survey (×1): not an answer: Not a recognised CAD program that I can confirm.
+- AVSnap (×1): not an answer: Not a CAD program; it is unrelated to designing physical models.
+- Adobe Atmosphere (×1): not an answer: A 3D virtual-world platform, not a CAD program.
+- Aldec (×1): not an answer: A company that makes EDA tools, not a program.
+- Altium Limited (×1): not an answer: A company name; its product Altium Designer would be the program.
+- Analog Devices (×1): not an answer: A semiconductor company, not a CAD program.
+- Ansys (×1): not an answer: A company and simulation suite (CAE), not a CAD program for designing models.
+- Ansys HFSS (×1): not an answer: A high-frequency electromagnetic simulator, not a design CAD program.
+- Architectural geometry (×1): not an answer: A field of study, not a named program.
+- Architecture Design and Assessment System (×1): not an answer: Not a recognised CAD program that I can confirm.
+- Arduino (×1): not an answer: A microcontroller platform, not a CAD program.
+- AutoLISP (×1): not an answer: It is a Lisp dialect for scripting AutoCAD, not a CAD program itself.
+- AutoShade (×1): not an answer: It was mainly a 3D rendering add-on for AutoCAD, and I am unsure it counts as a CAD program.
+- Autodesk Maya (×1): not an answer: It is a 3D animation and VFX art tool, not a CAD program.
+- Autodesk Vault (×1): not an answer: It is a product data management system, not a design program.
+- Autorouter (×1): not an answer: It is a generic term for PCB routing functionality, not a named program.
+- Aveva (×1): not an answer: It is a company name; its plant design products such as PDMS or E3D are the programs.
+- BSD-3-Clause (×1): not an answer: It is a software license, not a program.
+- Bitmap (×1): not an answer: It is a generic image format concept, not a named program.
+- Building information modeling (×1): not an answer: It is a design process and methodology, not a named program.
+- C to HDL (×1): not an answer: It is a generic term for high-level synthesis, not a named design program.
+- CAADRIA (×1): not an answer: It is a research association and conference, not a program.
+- CAD Overlay (×1): not an answer: It is a generic description, not a named program I can verify.
+- CATIA V4/V5 (×1): the model's name 'CATIA' is already in the bank: CATIA is Dassault Systèmes' well-known CAD system, and V5 is its major version.
+- CATIA v4 (×1): **to the Inbox** as CATIA V4 (leak): CATIA V4 is a real historical Dassault Systèmes CAD system, though fewer players would name that version.
+- CIS/2 (×1): not an answer: It is a STEP-based data exchange file format for structural steel, which the prompt excludes.
+- COMOS (×1): **to the Inbox** as COMOS (race): Siemens COMOS is a plant engineering platform with P&ID and 3D plant design drawing functions.
+- COMSOL Multiphysics (×1): not an answer: It is a finite-element simulation package, not a design program.
+- CR-5000 by Zuken (×1): the model's name 'CR-5000' is already in the bank: Zuken's CR-5000 is a real electronic design (PCB) CAD system.
+- CR-8000 by Zuken (×1): the model's name 'CR-8000' is already in the bank: Zuken's CR-8000 is a real electronic design (PCB) CAD system.
+- CST Studio Suite (×1): not an answer: It is an electromagnetic simulation suite, not a CAD design program.
+- CadSoft Computer (×1): not an answer: It is the company behind EAGLE, not a program.
+- Cadence Design Systems (×1): not an answer: It is a company name, not a program.
+- Cadence Innovus (×1): **to the Inbox** as Cadence Innovus (race): Innovus is a Cadence electronic design automation tool for chip physical layout.
+- Campaign Cartographer (×1): not an answer: It is a fantasy map-drawing tool, closer to an art tool.
+- Canoma (×1): not an answer: It is a photo-based 3D modelling tool and I am unsure it counts as CAD.
+- Catapult C (×1): not an answer: Catapult C is a high-level synthesis tool for chip design, not a CAD program for modelling physical things.
+- Category (×1): not an answer: A generic word, not a named CAD program.
+- Chief Architect Software (×1): the model's name 'Chief Architect' is already in the bank: Chief Architect is a real architectural CAD program for building design.
+- Chisel (×1): not an answer: Chisel is a hardware description language, not a CAD program.
+- ChromeOS (×1): not an answer: ChromeOS is an operating system, not a CAD program.
+- Cinema 4D (×1): not an answer: Cinema 4D is a 3D animation and motion-graphics art tool, which the prompt excludes.
+- Circuit design (×1): not an answer: A generic activity, not a named CAD program.
+- Circuit simulation (×1): not an answer: A generic activity, not a named CAD program.
+- CircuitLogix (×1): not an answer: Unsure whether this is a recognised named CAD product.
+- CircuitMaker by Altium (×1): the model's name 'CircuitMaker' is already in the bank: CircuitMaker was a real free electronic CAD tool from Altium.
+- Class A surface (×1): not an answer: A surface-quality term used in CAD, not a program.
+- Comparison of computer-aided design software (×1): not an answer: A Wikipedia-style article title, not a program.
+- Computer-aided architectural design (×1): not an answer: A generic category, not a named program.
+- Computer-aided design parametric software (×1): not an answer: A generic category, not a named program.
+- Computer-aided design software for Linux (×1): not an answer: A generic category, not a named program.
+- Computer-aided design software for Unix (×1): not an answer: A generic category, not a named program.
+- Computer-aided design software for Windows (×1): not an answer: A generic category, not a named program.
+- Computer-aided design stubs (×1): not an answer: A Wikipedia-style stub category, not a program.
+- Conferences (×1): not an answer: A generic word, not a CAD program.
+- Constraint (×1): not an answer: A generic CAD concept, not a named program.
+- Control (×1): not an answer: A generic word, not a CAD program.
+- DRC (×1): not an answer: Design rule check is a process, not a program.
+- DSTV (×1): not an answer: DSTV is a steel-structure file format, which the prompt excludes.
+- DWG 2.5 to 2018 (×1): not an answer: A file format version range, which the prompt excludes.
+- DWT (×1): not an answer: DWT is a drawing template file format, which the prompt excludes.
+- DXB (×1): not an answer: DXB is a file format (DXF's binary sibling), not a program.
+- David Laserscanner (×1): not an answer: It is a 3D scanning program for capturing shapes, not a tool for designing models.
+- Design Compiler (×1): **to the Inbox** as Design Compiler (race): It is Synopsys's logic synthesis tool for designing electronic chips, a form of electronic CAD.
+- Design and verification (×1): not an answer: It is a generic phrase describing a process, not a named program.
+- Design closure (×1): not an answer: It is a design-process concept, not a program.
+- Design flow (×1): not an answer: It is a design-process concept, not a program.
+- Design rule checking (×1): not an answer: It is a verification function within EDA tools, not a standalone program.
+- DipTrace by Novarm (×1): the model's name 'DipTrace' is already in the bank: DipTrace is a named PCB and schematic design program from Novarm.
+- DriveWorks (×1): not an answer: It is a design-automation add-on for existing CAD systems, and I am unsure it counts as a CAD program itself.
+- EDA companies (×1): not an answer: These are companies, not programs.
+- EDIF (×1): not an answer: EDIF is a netlist file format, not a program.
+- EEsof (×1): **to the Inbox** as EEsof (race): EEsof is a named electronic design automation suite (later part of Keysight).
+- EM (×1): not an answer: It is an ambiguous abbreviation, not a named program.
+- EMF/WMF (×1): not an answer: These are graphics file formats, not programs.
+- EMTP (×1): not an answer: EMTP is a power-system transient simulation program, not a design or drawing tool.
+- EMTP-RV (×1): not an answer: EMTP-RV is a power-system transient simulation program, not a design or drawing tool.
+- EMTPWorks (×1): not an answer: EMTPWorks is a power-system simulation environment, not a design or drawing tool.
+- EPSF (×1): not an answer: EPSF is a file format, not a program.
+- ETAP (×1): not an answer: ETAP is mainly power-system analysis software, and I am unsure it counts as CAD.
+- EXAPT (×1): not an answer: EXAPT is a CAM and NC-programming system, not a design tool.
+- Electrical engineering (×1): not an answer: This is a discipline, not a program.
+- Electronic design automation software (×1): not an answer: This is a generic category, not a named program.
+- Electronics (×1): not an answer: This is a field of study, not a program.
+- Eliplan (×1): not an answer: I cannot identify a named design program with this name, so I am unsure.
+- Elmer (×1): not an answer: Elmer is a multiphysics simulation solver, not a design tool.
+- Excellon (×1): not an answer: Excellon is a drill file format, not a program.
+- FEKO (×1): not an answer: FEKO is an electromagnetic simulation solver, not a design tool for physical models or drawings.
+- FPGA (×1): not an answer: An FPGA is a hardware chip, not a program.
+- FREE!ship [ uk ] (×1): the model's name 'FREE!ship' is **in the Inbox only: still rejected in play**: FREE!ship is a real free naval architecture program for precise ship hull design.
+- FabTrol (×1): not an answer: FabTrol is fabrication shop management and estimating software, not design CAD.
+- Flow to HDL (×1): not an answer: Not a recognised named CAD program.
+- Flux.ai (×1): **to the Inbox** as Flux.ai (race): Flux.ai is a real browser-based electronics design (EDA/PCB) CAD tool.
+- Formal verification (×1): not an answer: Formal verification is a technique, not a program.
+- Free computer-aided design software (×1): not an answer: This is a generic category description, not a named program.
+- FreeCAD#Optics Workbench (×1): the model's name 'FreeCAD' is already in the bank: FreeCAD is a real open-source parametric CAD program; the Optics Workbench is one of its add-ons.
+- FreeRouting (×1): **to the Inbox** as FreeRouting (heisenbug): FreeRouting is a real open-source PCB autorouter used within electronic CAD workflows.
+- Freeware (×1): not an answer: Freeware is a software licence category, not a program.
+- Freeware / Trialware (×1): not an answer: These are software licence categories, not a program.
+- Functional verification (×1): not an answer: Functional verification is a testing practice, not a program.
+- GDF (×1): not an answer: GDF is a geometry file format, not a program.
+- GDSII (×1): not an answer: GDSII is a file format for chip layouts, not a program.
+- GNU Octave (×1): not an answer: GNU Octave is a numerical computing environment, not a CAD program.
+- GNU Radio (×1): not an answer: GNU Radio is a software-defined radio toolkit, not a CAD program.
+- GPL (×1): not an answer: GPL is a software licence, not a program.
+- GPL-2.0-only (×1): not an answer: GPL-2.0-only is a licence identifier, not a program.
+- GPX (×1): not an answer: GPX is a GPS track file format, not a program.
+- Gerber (×1): not an answer: Gerber is a PCB file format, not a program.
+- Gerber format (×1): not an answer: Gerber format is a file format, not a program.
+- Gnucap (×1): not an answer: Gnucap is a circuit simulator, not a design tool for drawings or models.
+- GridLAB-D (×1): not an answer: GridLAB-D is a power distribution simulator, not a CAD program.
+- HDL simulators (×1): not an answer: A category of tool, not a named instance.
+- HOOPS Meta File (×1): not an answer: A file format, which the prompt excludes.
+- HTML (×1): not an answer: A markup language, not a CAD program.
+- Hardware emulation (×1): not an answer: A technique, not a named program.
+- High-level synthesis (×1): not an answer: A design methodology, not a named program.
+- History of CAD software (×1): not an answer: A topic, not a program.
+- Holobuilder (×1): not an answer: A construction progress and 360° capture platform, not a CAD tool for precise models.
+- HydroCAD (×1): not an answer: Stormwater and hydrology modelling software, not primarily a CAD program, so unsure.
+- HyperX and HyperSizer Software (×1): not an answer: Structural sizing software combined into one guess, and not CAD.
+- IC (×1): not an answer: An abbreviation for integrated circuit, not a program.
+- IC and FPGA (×1): not an answer: Hardware categories, not a program.
+- IOSO (×1): not an answer: An optimisation tool, not CAD.
+- Icarus Verilog (×1): not an answer: A Verilog simulator, not a tool for designing precise models or drawings.
+- InCa3D (×1): not an answer: Not a recognised CAD program, so unsure.
+- IntelliCAD Technology Consortium (×1): not an answer: An industry consortium, not a program.
+- JCMsuite (×1): not an answer: Electromagnetic simulation software, not CAD.
+- Java (×1): not an answer: A programming language, not CAD.
+- KML (×1): not an answer: A file format, which the prompt excludes.
+- KMZ (×1): not an answer: A file format, which the prompt excludes.
+- KOMPAS-3D (×1): **to the Inbox** as KOMPAS-3D (race): A real Russian 3D CAD system from ASCON, rarely thought of by players.
+- KOMPAS:24 (×1): not an answer: A version label rather than a distinct program name, so unsure.
+- Keysight Technologies (×1): not an answer: A company, not a program.
+- Kimeme (×1): not an answer: Not a recognised CAD program.
+- LWO (×1): not an answer: The LightWave Object file format, which the prompt excludes.
+- LabVIEW (×1): not an answer: A graphical programming environment for test and measurement, not CAD.
+- Languages and formats (×1): not an answer: A category phrase, not a named program.
+- Large file support (×1): not an answer: A feature description, not a named program.
+- Linear Technology (×1): not an answer: A semiconductor company, not a CAD program.
+- List (×1): not an answer: A generic word, not a named program.
+- List of 3D printing software (×1): not an answer: A request for a list, not a single program.
+- List of CAx companies (×1): not an answer: A request for a list of companies, not a program.
+- List of EDA companies (×1): not an answer: A request for a list of companies, not a program.
+- List of Lego computer-aided design programs (×1): not an answer: A request for a list, not a single program.
+- List of Maya plugins (×1): not an answer: A request for a list of plugins, not a program.
+- List of STEP (×1): not an answer: A request for a list, and STEP is a file format.
+- List of automotive engineering software (×1): not an answer: A request for a list, not a single program.
+- List of lighting design software (×1): not an answer: A request for a list, not a single program.
+- Lists (×1): not an answer: A generic word, not a named program.
+- Live Home 3D (×1): **to the Inbox** as Live Home 3D (leak): A real home and interior design program that produces precise floor plans and models of buildings.
+- Logic synthesis (×1): not an answer: A design technique, not a named program.
+- Lumion (×1): not an answer: A real architectural visualization and rendering tool, not a tool for designing precise models or drawings.
+- MATLAB (×1): not an answer: A numerical computing environment, not a CAD program.
+- MIT (×1): not an answer: A university, not a CAD program.
+- MIT License (×1): not an answer: A software license, not a CAD program.
+- MPB (×1): not an answer: Not a recognised CAD program.
+- MacOS computer-aided design software (×1): not an answer: A category phrase, not a named program.
+- Magicplan (×1): **to the Inbox** as MagicPlan (leak): A real app that creates precise architectural floor plans and room drawings.
+- MasterSpec (×1): not an answer: A construction specification system, not a design tool for models or drawings.
+- Materialise Mimics (×1): **to the Inbox** as Materialise Mimics (race): A real engineering program that builds precise 3D models from medical imaging data.
+- MathWorks (×1): not an answer: A software company, not a CAD program.
+- Mecabricks (×1): **to the Inbox** as Mecabricks (race): A browser-based 3D CAD tool for designing LEGO-compatible brick models.
+- Meep (×1): not an answer: MEEP is an electromagnetic FDTD simulator, not a CAD program for designing models.
+- Mental Images (×1): not an answer: A rendering-software company known for mental ray, not a design CAD program.
+- MeshInspector (×1): not an answer: Not a recognised CAD program; unsure.
+- MeshLab (×1): not an answer: A mesh processing and viewing tool, not a precise design CAD program.
+- MeshLib (×1): not an answer: A mesh processing library; unsure it qualifies as a design CAD program.
+- Microsoft Windows (×1): not an answer: An operating system, not a CAD program.
+- ModeFRONTIER (×1): not an answer: A design optimisation and process integration platform, not a CAD program.
+- ModelSim (×1): not an answer: An HDL simulator for verifying designs, not a CAD program for creating them.
+- Momentum (×1): **to the Inbox** as Momentum (race): Keysight's planar electromagnetic solver inside ADS, used for electronic circuit layout design.
+- Motor-CAD (×1): **to the Inbox** as Motor-CAD (leak): Motor Design's thermal and electromagnetic design tool for electric motors.
+- MyHDL (×1): not an answer: A Python hardware description library, not a CAD program for drawings or models.
+- NCSim (×1): not an answer: Cadence's Verilog simulator, not a CAD program for creating designs.
+- NEC (×1): not an answer: Ambiguous; a hardware company or an antenna simulation code, not a CAD program.
+- NL5 circuit simulator (×1): not an answer: A circuit simulator; unsure it is a real design CAD program.
+- Name (×1): not an answer: Not a program.
+- National Instruments (×1): not an answer: A company, not a program.
+- Nemetschek (×1): not an answer: A software company, not a program.
+- NetBSD (×1): not an answer: An operating system, not a CAD program.
+- Novarm (×1): not an answer: Not a recognised CAD program.
+- Nvidia RTX (×1): not an answer: A GPU rendering technology, not a CAD program.
+- ODB++ (×1): not an answer: A PCB data file format, which is excluded.
+- OFF (×1): not an answer: A 3D mesh file format, which is excluded.
+- Objet Geometries (×1): not an answer: A 3D printer company, not a program.
+- Open CASCADE is an open-source modeling kernel (×1): the model's name 'Open CASCADE Technology' is already in the bank: An open-source geometry modeling kernel, which the prompt explicitly accepts.
+- Open source (×1): not an answer: A licensing model, not a named CAD program.
+- Open-source software (×1): not an answer: A generic category, not a named CAD program.
+- OpenAccess (×1): not an answer: A chip-design database and interchange API, not a design tool for physical models or drawings.
+- OpenCores (×1): not an answer: A community hosting site for open hardware IP, not a CAD program.
+- OpenRISC (×1): not an answer: A processor architecture, not a CAD program.
+- OpenROAD (×1): **to the Inbox** as OpenROAD (heisenbug): An open-source RTL-to-layout physical design flow for chips, known mainly to EDA specialists.
+- OpenROAD Project (×1): the model's name 'OpenROAD' is **in the Inbox only: still rejected in play**: The OpenROAD Project is the open-source chip physical design flow, known mainly to EDA specialists.
+- OptiSLang (×1): not an answer: A design optimisation and sensitivity tool for simulation, not CAD.
+- OptiY (×1): not an answer: A design optimisation tool for engineering workflows, not CAD.
+- Optimus platform (×1): not an answer: Not a recognised CAD program.
+- Other (×1): not an answer: Not a program name.
+- PCB design (×1): not an answer: A generic activity, not a named program.
+- PCon.planner (×1): **to the Inbox** as PCon.planner (heisenbug): A real 3D CAD tool for furniture and kitchen planning, known mainly to woodworking and furniture specialists.
+- PIDO (×1): not an answer: A process integration and optimisation platform, not CAD.
+- PLECS (×1): not an answer: A power electronics simulator, not a tool for designing physical models or drawings.
+- PLate OPtimizer (×1): not an answer: Not a recognised CAD program.
+- POV (×1): not an answer: Ambiguous abbreviation, not a named CAD program.
+- POV-Ray (×1): not an answer: A ray tracer for rendering images, not a CAD program.
+- PS (×1): not an answer: Ambiguous abbreviation, not a CAD program.
+- PSIM (×1): not an answer: A power electronics simulator, not a tool for designing physical models or drawings.
+- PSS/E (×1): not an answer: A power system network simulator, not CAD.
+- PTC (×1): not an answer: A company name, not a program.
+- Parasolid is developed and licensed by Siemens (×1): the model's name 'Parasolid' is already in the bank: A geometry kernel used inside many CAD programs, rarely named by players directly.
+- Photogrammetry software (×1): not an answer: A generic category, not a named CAD program.
+- Physical design (×1): not an answer: A generic chip-design step, not a named program.
+- Pix4D (×1): not an answer: Pix4D is photogrammetry software for reconstructing models from images, not a tool for designing models or drawings.
+- Place and route (×1): not an answer: Place and route is a generic EDA design step, not a named program.
+- Portal (×1): not an answer: Portal is a name for unrelated products such as a video game, not a CAD program.
+- PostScript (×1): not an answer: PostScript is a page description language, not a design program.
+- Power (×1): not an answer: Power is too vague to name a specific CAD program.
+- Power systems CAD (×1): not an answer: This is a generic category, not a named program.
+- PowerEsim (×1): not an answer: I cannot confidently identify PowerEsim as a named CAD program.
+- Primavera (×1): not an answer: Oracle Primavera is project scheduling software, not CAD.
+- Prime Computer (×1): not an answer: Prime Computer was a minicomputer maker, not a CAD program.
+- PrimeTime (×1): not an answer: PrimeTime is a static timing analysis tool that verifies designs rather than creating them.
+- Printed circuit board (×1): not an answer: A printed circuit board is a physical object, not a program.
+- ProjectWise (×1): not an answer: ProjectWise is a document and project management system, not CAD.
+- Proprietary software (×1): not an answer: This is a licensing category, not a named program.
+- Pulsonix by WestDev Ltd (×1): the model's name 'Pulsonix' is already in the bank: Pulsonix is a real PCB design CAD suite from WestDev Ltd.
+- Quartus Prime (×1): **to the Inbox** as Quartus Prime (race): Quartus Prime is Intel's electronic design automation suite for FPGA and digital circuit design.
+- Qucs-S (×1): **to the Inbox** as Qucs-S (heisenbug): Qucs-S is an open-source circuit simulator with schematic capture for electronic design.
+- RF (×1): not an answer: RF is an abbreviation for radio frequency, not a named program.
+- RF and EM (×1): not an answer: This is a generic field description, not a named program.
+- RF microwave CAE CAD (×1): not an answer: This is a generic category, not a named program.
+- RFA (×1): not an answer: RFA is a Revit family file format, which is excluded.
+- RHEL (×1): not an answer: Red Hat Enterprise Linux is an operating system, not CAD.
+- RHEL [ 1 ] (×1): not an answer: This refers to Red Hat Enterprise Linux, an operating system, not CAD.
+- RVT/RFA (×1): not an answer: RVT and RFA are file formats, which are excluded.
+- Raspberry Pi (×1): not an answer: Raspberry Pi is a single-board computer, not a program.
+- RealityScan (×1): not an answer: RealityScan is photogrammetry software for capturing and scanning real objects, not a design tool.
+- Rhino 3DM (×1): the model's name 'Rhinoceros 3D' is already in the bank: Rhinoceros 3D is a well-known CAD program; 3DM is only its native file format, so the program is credited.
+- Rhinoceros 3D Grasshopper 3D (×1): the model's name 'Rhinoceros 3D' is already in the bank: Rhinoceros 3D is a real CAD program, and Grasshopper is its visual-scripting plugin, so the compound guess names a valid program.
+- Ribbon Soft (×1): not an answer: No known CAD program by this name.
+- Rockworks (×1): not an answer: RockWorks is a geology and hydrogeology modeling suite, not a CAD program for designing physical objects.
+- Romulus was a predecessor to Parasolid (×1): the model's name 'Romulus' is already in the bank: Romulus was a historical geometry kernel that preceded Parasolid and was used in CAD systems.
+- SHP (×1): not an answer: SHP is the Shapefile GIS format, not a CAD program.
+- SIGraDi (×1): not an answer: SIGraDi is a digital-graphics society and conference, not a software program.
+- SUSE Linux (×1): not an answer: SUSE Linux is an operating system, not a CAD program.
+- Saber (×1): not an answer: Saber is a multi-domain circuit and system simulator, not a CAD design program.
+- SaberRD (×1): not an answer: SaberRD is a simulation tool, not a CAD design program.
+- Scan2CAD (×1): **to the Inbox** as Scan2CAD (race): Scan2CAD is a real tool that converts 3D scans into CAD models of physical objects.
+- Schematic (×1): not an answer: Schematic is a generic term, not a named program.
+- Schematic capture (×1): not an answer: Schematic capture is a design technique, not a named program.
+- Schematic editor (×1): not an answer: Schematic editor is a generic product category, not a named program.
+- Scilab (×1): not an answer: Scilab is a numerical computing environment, not a CAD program.
+- Screenshots of CAD software (×1): not an answer: Screenshots are images, not a program.
+- Semiconductor IP core (×1): not an answer: An IP core is a reusable chip design block, not a program.
+- Sescoi (×1): not an answer: No known CAD program by this name.
+- Shape Data (×1): not an answer: Shape Data is a company name, not a program or geometry kernel.
+- Sieb & Meyer (×1): not an answer: Sieb & Meyer is a company name, not a program.
+- Siemens Calibre (×1): not an answer: Calibre is a chip physical-verification tool rather than a program for designing models or drawings.
+- Siemens EDA (×1): not an answer: Siemens EDA is a business division, not a single program.
+- Siemens Energy (×1): not an answer: Siemens Energy is an energy company, not a CAD program.
+- Siemens Questa (×1): not an answer: Questa is a chip functional-verification tool, not a program for designing models or drawings.
+- Signal processing (×1): not an answer: Signal processing is a field of study, not a program.
+- Sigrok (×1): not an answer: Sigrok is logic-analyzer and signal-analysis software, not a design tool for physical models or drawings.
+- Silicon compiler (×1): not an answer: A generic category of chip-generation tool rather than a named program.
+- Silvaco (×1): **to the Inbox** as Silvaco (race): Silvaco's Atlas and other TCAD/EDA tools are electronic CAD software for designing semiconductor devices.
+- Sim4Life/SEMCAD (×1): not an answer: These are electromagnetic and bioelectromagnetic simulation platforms rather than design tools for drawing physical models.
+- Simulia (×1): not an answer: Simulia is Dassault's simulation brand (e.g. Abaqus FEA), not a design CAD program.
+- Simulink (×1): not an answer: Simulink is a system-level block-diagram simulation environment, not a tool for precise geometric models of physical things.
+- SmartDO (×1): not an answer: I am not aware of a program by this name.
+- SmartDraw (×1): **to the Inbox** as SmartDraw (leak): SmartDraw is a drawing and diagramming tool with CAD-style floor plan and technical drawing features.
+- SmartGeometry Group (×1): not an answer: This is a computational design community and conference series, not a program.
+- SmartSpice (×1): not an answer: SmartSpice is a circuit simulator, not a tool for designing drawings or physical models.
+- Softree Technical Systems (×1): not an answer: This is a company name, not a program.
+- SolidWork (×1): the model's name 'SolidWorks' is already in the bank: SolidWorks is a widely used 3D mechanical CAD program; the guess is a misspelling of it.
+- Solidworks SLDPTR/SLDASM (×1): not an answer: These are SolidWorks file formats, which are excluded.
+- Spatial Corp (×1): not an answer: This is a company name, and its ACIS kernel is not named by it.
+- Spectre (×1): not an answer: Spectre is a circuit simulator rather than a design CAD program for drawings or physical models.
+- Static timing analysis (×1): not an answer: This is a verification technique, not a program.
+- SuSE (×1): not an answer: SuSE is a Linux distribution.
+- SuSE [ 1 ] (×1): not an answer: This is a Linux distribution name with a citation marker, not a CAD program.
+- SynchroTrace (×1): not an answer: SynchroTrace is a multithreaded trace-generation tool for architecture simulation, not CAD.
+- Synopsys (×1): not an answer: Synopsys is a company name, not a specific program.
+- SystemC (×1): not an answer: SystemC is a C++ modeling library and language for hardware system design, not a CAD program.
+- SystemVerilog (×1): not an answer: SystemVerilog is a hardware description language, not a CAD program.
+- T-FLEX (×1): the model's name 'T-FLEX CAD' is already in the bank: T-FLEX CAD is a parametric 2D and 3D mechanical CAD system.
+- T-Square (×1): not an answer: I am not certain of a CAD program by this name.
+- TECHTRAN (×1): not an answer: I am not certain of a CAD program by this name.
+- TINA (×1): **to the Inbox** as TINA (leak): TINA is a SPICE-based schematic capture and circuit simulation tool for electronic design.
+- TINA-TI (×1): **to the Inbox** as TINA-TI (heisenbug): TINA-TI is Texas Instruments' free SPICE-based circuit design and simulation program, a variant of TINA.
+- Technology CAD (×1): not an answer: This is a generic category name (TCAD), not a specific named program.
+- Tecnomatix (×1): **to the Inbox** as Tecnomatix (heisenbug): Siemens Tecnomatix is a 3D manufacturing and process design suite for modelling production cells and equipment.
+- Test points (×1): not an answer: This is an electronics testing concept, not a program.
+- This list may not reflect recent changes (×1): not an answer: This is a phrase, not a program.
+- Timing closure (×1): not an answer: This is a chip design process step, not a program.
+- Top Systems Ltd (×1): not an answer: This is a company name, not a program.
+- Trajpar (×1): not an answer: I am unsure this is a CAD program.
+- Trialware (×1): not an answer: This is a software distribution model, not a program.
+- Trimble (×1): not an answer: Trimble is a company, not a specific program.
+- Trimble Tekla (×1): the model's name 'Tekla Structures' is already in the bank: Tekla Structures, owned by Trimble, is a structural BIM CAD program for designing steel and concrete models.
+- US customary units (×1): not an answer: This is a system of measurement, not a program.
+- Universal File Format (×1): not an answer: This is a file format, which is excluded.
+- VCS (×1): **to the Inbox** as Synopsys VCS (heisenbug): Synopsys VCS is an electronic design simulator for verifying hardware designs, though the abbreviation is ambiguous.
+- VDA-FS (×1): not an answer: This is a surface data exchange file format, which is excluded.
+- VHDL (×1): not an answer: This is a hardware description language, not a program.
+- VLSI (×1): not an answer: This is a field of chip design, not a program.
+- VectorPict (×1): not an answer: I am unsure this is a CAD program.
+- Verilator (×1): **to the Inbox** as Verilator (heisenbug): Verilator is an open-source electronic design tool that compiles Verilog hardware models for simulation.
+- Verilog (×1): not an answer: This is a hardware description language, not a program.
+- Verilog-A (×1): not an answer: This is a hardware description language, not a program.
+- Verilog-AMS (×1): not an answer: This is a hardware description language, not a program.
+- Virtual home design software (×1): not an answer: This is a generic description, not a named program.
+- Visioncivil (×1): not an answer: I am unsure this is a CAD program.
+- Vivado (×1): **to the Inbox** as Vivado (race): AMD/Xilinx FPGA design suite, a real electronic design automation (electronic CAD) tool.
+- Web Application (×1): not an answer: A generic term for a kind of software, not a named CAD program.
+- Web application (×1): not an answer: A generic term for a kind of software, not a named CAD program.
+- Web application [ 6 ] (×1): not an answer: A generic term with a citation marker, not a named CAD program.
+- Windows [ 1 ] (×1): not an answer: An operating system, not a CAD program.
+- WorkNC-CAD Hybrid Modeling (×1): **to the Inbox** as WorkNC-CAD (heisenbug): WorkNC-CAD is a real Sescoi CAD product; "Hybrid Modeling" is only a feature name.
+- WorkXPlore 3D (×1): not an answer: A CAD viewer and markup tool, not a program used to design models.
+- XFdtd (×1): not an answer: An electromagnetic simulation package, not a CAD design program.
+- XML (×1): not an answer: A markup language, not a CAD program.
+- XSI (×1): not an answer: Softimage XSI is a 3D animation tool, which counts as an art tool.
+- XTrackCAD [ uk ] (×1): the model's name 'XTrackCAD' is **in the Inbox only: still rejected in play**: A real program for designing model railway track layouts, so it is CAD for physical things.
+- X_T (×1): not an answer: Parasolid's transmit file format, which is excluded as a file format.
+- Xilinx ISE (×1): **to the Inbox** as Xilinx ISE (heisenbug): A real, older Xilinx FPGA design toolchain, an electronic design automation tool.
+- Xpedition (×1): **to the Inbox** as Xpedition (race): Mentor (Siemens EDA) PCB and electronic design suite, which is electronic CAD.
+- Zuken (×1): not an answer: A company name, not a specific CAD program.
+- atopile (×1): **to the Inbox** as atopile (heisenbug): A real tool for designing electronics and PCBs in code, so it is electronic CAD.
+- drill (×1): not an answer: A generic tool or command, not a CAD program.
+- du (×1): not an answer: A Unix disk-usage command, not a CAD program.
+- gbXML (×1): not an answer: A building-data file format, which is excluded.
+- gem5 (×1): not an answer: A computer architecture simulator, not a CAD program.
+- lv (×1): not an answer: A Unix pager command, not a CAD program.
+- metric (×1): not an answer: A generic term, not a CAD program.
+- rattleCAD 4.0 (×1): the model's name 'RattleCAD' is already in the bank: A real bicycle frame design CAD program; "4.0" is only a version number.
+- tu (×1): not an answer: Not a CAD program or any recognisable named program.

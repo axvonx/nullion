@@ -1,0 +1,2158 @@
+# Missed-guess triage: video-game-console.md (2026-12-06)
+
+## video-game-console · Name a video game console
+
+- 106C Colour Video Sport (×1): not an answer: Unsure this is a named home console rather than an unidentified model label.
+- 12B 615-22 (×1): not an answer: Model number only; I cannot confirm a named console it refers to.
+- 32X (×1): not an answer: Sega 32X is a Mega Drive add-on, and accessories are out.
+- 3D Gamate (×1): not an answer: Unsure of a console by this name; Gamate is real but this variant is not confirmed.
+- 3D capable (×1): not an answer: A feature description, not a console name.
+- 3D glasses (×1): not an answer: A peripheral, not a console.
+- 3D spatial audio (×1): not an answer: An audio technique, not a console.
+- 3DS 2DS (×1): the model's name 'Nintendo 3DS' is already in the bank: The 2DS is a model within the 3DS family, so this names the 3DS console line.
+- 3G (×1): not an answer: A cellular network standard, not a console.
+- 406-6 Color TV Sports Video Game (×1): not an answer: Unsure which named console this model label refers to.
+- 41N (×1): not an answer: Unrecognised code with no known console.
+- 4A Video Game (×1): not an answer: Unrecognised; no confident named console.
+- 4A-8 (×1): not an answer: Unrecognised model code.
+- 4K (×1): not an answer: A display resolution, not a console.
+- 4K resolution (×1): not an answer: A display resolution, not a console.
+- 4K resolutions (×1): not an answer: A display resolution, not a console.
+- 4X (×1): not an answer: A strategy game genre, not a console.
+- 6IN (×1): not an answer: Unrecognised code with no known console.
+- 7771-G (×1): not an answer: Model number only; cannot confirm a named console.
+- 7771-P (×1): not an answer: Model number only; cannot confirm a named console.
+- 7N TV game (×1): not an answer: Unrecognised; no confident named console.
+- 8K resolution (×1): not an answer: A display resolution, not a console.
+- AAA (×1): not an answer: A games budget category, not a console.
+- AC adapter (×1): not an answer: A power accessory, not a console.
+- AC power (×1): not an answer: Electrical power, not a console.
+- AI (×1): not an answer: Artificial intelligence is a field, not a console.
+- AI boom (×1): not an answer: A period of industry enthusiasm, not a console.
+- AMD (×1): not an answer: A chip company, not a console.
+- AMD Ryzen (×1): not an answer: A CPU line, not a console.
+- APF (×1): not an answer: A company name, not a specific console.
+- APF Electronics (×1): not an answer: A manufacturer, not a console.
+- APF TV Fun series (×1): **to the Inbox** as APF TV Fun (race): A real 1980s APF tabletop-TV console series.
+- APF-M1000 (×1): **to the Inbox** as APF-M1000 (heisenbug): A real APF home console from the TV Fun line.
+- APUs (×1): not an answer: Processor type, not a console.
+- ASUS (×1): not an answer: A company name, not a console.
+- AY-3-8500 (×1): not an answer: A General Instrument sound/video chip, not a console.
+- Ability to hook up to PC monitor or television. [ 88 ] (×1): not an answer: A feature description, not a console.
+- Acetronic (×1): not an answer: Not a recognised console name; unsure.
+- Action (×1): not an answer: A generic word, not a console.
+- Action Platformer (×1): not an answer: A game genre, not a console.
+- Action Soulslike (×1): not an answer: A game genre, not a console.
+- Activision (×1): not an answer: A game publisher, not a console.
+- Adaptations (×1): not an answer: Not a console.
+- Adman Sportsvision TV Game Model 1000 (×1): **to the Inbox** as Adman Sportsvision TV Game Model 1000 (heisenbug): A real Adman plug-in TV game console.
+- Adman TVG-2600 MK II (×1): **to the Inbox** as Adman TVG-2600 MK II (heisenbug): A real Adman Atari 2600-style TV game console.
+- Advance (×1): the model's name 'Game Boy Advance' is already in the bank: Common shorthand for the Game Boy Advance handheld.
+- Advance SP (×1): the model's name 'Game Boy Advance SP' is already in the bank: A redesigned model of the Game Boy Advance, same console.
+- Advanced Pico Beena (×1): **to the Inbox** as Advanced Pico Beena (heisenbug): A real Sega educational handheld console.
+- Advanced topics (×1): not an answer: Not a console.
+- Adventure (×1): not an answer: A game title or genre, not a console.
+- Adventure Vision (×1): the model's name 'Entex Adventure Vision' is already in the bank: A real 1982 tabletop handheld console by Entex.
+- Advergame (×1): not an answer: A game made for advertising, not a console.
+- Adversary 370 (×1): not an answer: Not a recognised video game console.
+- Africa (×1): not an answer: A continent, not a console.
+- Ags TVG 101-4 (×1): not an answer: Not a recognised video game console.
+- Air conditioner (×1): not an answer: A household appliance, not a console.
+- Alan Miller (×1): not an answer: A person's name, not a console.
+- Alcatel (×1): not an answer: A phone maker, not a console.
+- Algemene Bank Nederland (×1): not an answer: A bank, not a console.
+- All Star (×1): not an answer: Not a recognised video game console.
+- All-in-one (×1): not an answer: A generic term, not a specific console.
+- All-in-one Panel (×1): not an answer: A generic term, not a specific console.
+- AllGame (×1): not an answer: A video game database website, not a console.
+- AllOrgan 3000 (×1): not an answer: Not a recognised video game console.
+- Allan Alcorn (×1): not an answer: A person (Pong engineer), not a console.
+- Allorgan 5000 (×1): not an answer: Not a recognised video game console.
+- Amazon Fire TV (×1): not an answer: A streaming media device, not a dedicated game console.
+- Amazon Luna (×1): not an answer: A cloud gaming service, not a console.
+- Americas (×1): not an answer: A continent region, not a console.
+- Amstrad GX4000 (×1): **to the Inbox** as Amstrad GX4000 (race): A real 1990 console by Amstrad, based on the CPC.
+- Analogue (×1): not an answer: The company name, not a specific console.
+- Analogue Pocket (×1): **to the Inbox** as Analogue Pocket (race): A real FPGA handheld that plays Game Boy-family cartridges.
+- Analogue electronics (×1): not an answer: A field of electronics, not a console.
+- Anbernic (×1): not an answer: A device maker's brand name, not a single console.
+- Android (×1): not an answer: A mobile operating system, not a console.
+- Android -based [ 72 ] (×1): not an answer: Describes a class of devices (Android-based), not a specific named console.
+- Angry Birds (×1): not an answer: A video game franchise, not a console.
+- Apollo 2001 Color Home Video Game (×1): not an answer: Unsure whether this is a real, named console, so marked false.
+- Apollo 2004 Color Home Video Game (×1): not an answer: Unsure whether this is a real, named console, so marked false.
+- App Store (×1): not an answer: A digital software distribution platform, not a console.
+- Apple TV (×1): not an answer: A streaming media device, not a dedicated video game console.
+- Appliances (×1): not an answer: A generic category of devices, not a named console.
+- Applications (×1): not an answer: A generic software category, not a console.
+- Arcade (×1): not an answer: Arcade machines are explicitly excluded by the prompt.
+- Arcade Golden age (×1): not an answer: An era of arcade games, excluded and not a console.
+- Arcade cabinet (×1): not an answer: Arcade boards and cabinets are explicitly excluded.
+- Arcade games (×1): not an answer: Arcade games are not consoles.
+- Arcade games highest-grossing (×1): not an answer: Arcade games are not consoles.
+- Arcade video game (×1): not an answer: Arcade games are not consoles.
+- Arcade video games (×1): not an answer: Arcade games are not consoles.
+- Arcadia (×1): the model's name 'Arcadia 2001' is already in the bank: The Emerson Arcadia 2001 was a real home console, and "Arcadia" names it, though it is fairly obscure.
+- Archived (×1): not an answer: Not a console name.
+- Arena (×1): not an answer: Not a named console.
+- Argentina (×1): not an answer: A country, not a console.
+- Art (×1): not an answer: Not a console.
+- Artillery (×1): not an answer: A video game title, not a console.
+- Artist (×1): not an answer: Not a console.
+- Asaflex 6 (×1): not an answer: Unsure whether this is a real, named console, so marked false.
+- Asia (×1): not an answer: A continent, not a console.
+- Asteroids (×1): not an answer: An arcade game title, not a console.
+- Asus (×1): not an answer: A hardware company, not a specific console.
+- Asus ROG Ally (×1): not an answer: A Windows handheld gaming PC, and PCs are excluded.
+- At least 71 games are known to have been released. [ 21 ] (×1): not an answer: A sentence fragment with a citation marker, not a console.
+- Atari (×1): not an answer: A brand name, not a specific console.
+- Atari Flashback series (×1): the model's name 'Atari Flashback' is already in the bank: A real line of plug-and-play retro home consoles by Atari.
+- Atari Inc (×1): not an answer: A company, not a console.
+- Atari Jaguar CD (×1): not an answer: An add-on peripheral for the Jaguar, and accessories are excluded.
+- Atari video game burial (×1): not an answer: A historical event, not a console.
+- Atomtronics (×1): not an answer: A field of atom-based circuit research, not a console.
+- Audio (×1): not an answer: A generic term, not a console.
+- Audio equipment (×1): not an answer: A generic product category, not a console.
+- Audio game (×1): not an answer: A genre of games played through sound, not a console.
+- Audiosonic (×1): not an answer: Unsure whether this is a real console.
+- Australia (×1): not an answer: A country.
+- Austria (×1): not an answer: A country.
+- Auto battler (×1): not an answer: A game genre, not a console.
+- Automotive electronics (×1): not an answer: A field of vehicle electronics, not a console.
+- Automático (×1): not an answer: Spanish for 'automatic', not a console.
+- Avionics (×1): not an answer: Aircraft electronics, not a console.
+- Ayaneo (×1): not an answer: A company that makes handheld PCs, not a console.
+- Ayaneo 2 (×1): not an answer: A handheld gaming PC, and PCs are excluded.
+- BIOS (×1): not an answer: Firmware, not a console.
+- BN/CL-1010 (×1): not an answer: Unsure whether this is a real console.
+- BTSTI + Rubin Ts1-205 (×1): not an answer: Not a recognizable console name.
+- BTVG-JM888 (×1): not an answer: Unsure whether this is a real console.
+- Backward compatibility (×1): not an answer: A hardware feature, not a console.
+- Bag-A-Tel Ep-800 (×1): not an answer: Unable to verify it as a real video game console.
+- Bandai (×1): not an answer: A company, not a specific console.
+- Bandai's touchscreen handheld game console (×1): not an answer: A description, not a named console.
+- Bang 1000 (×1): not an answer: Unable to verify it as a real video game console.
+- Bangladesh (×1): not an answer: A country.
+- Based on Android operating system. [ 70 ] (×1): not an answer: A description with a citation marker, not a console name.
+- Battery life of approximately 60+ hours on 4 AA batteries (×1): not an answer: A spec description, not a console name.
+- Battle Command XK-1010 (×1): not an answer: Unable to verify it as a real video game console.
+- Battle royale (×1): not an answer: A game genre.
+- Beat 'em up (×1): not an answer: A game genre.
+- Beat 'em up Hack and slash (×1): not an answer: Game genres, not a console.
+- Behavioral effects (×1): not an answer: Not a console.
+- Belgium (×1): not an answer: A country.
+- Bergamo (×1): not an answer: A city.
+- Best games (×1): not an answer: Not a console.
+- Best games Game of the Year (×1): not an answer: Not a console.
+- Best-selling games (×1): not an answer: Not a console.
+- Best-selling games franchises (×1): not an answer: Not a console.
+- Bi.Bip 100 (×1): not an answer: Unable to verify it as a real video game console.
+- Bi.Bip 4 (×1): not an answer: Unable to verify it as a real video game console.
+- Bi.Bip 6 (×1): not an answer: Unable to verify it as a real video game console.
+- Bi.Bip 8 (×1): not an answer: Unable to verify it as a real video game console.
+- Bildmeister Turnier FZ 2001 (×1): not an answer: Unable to verify it as a real video game console.
+- Binatone (×1): not an answer: A manufacturer name, not a specific console.
+- Bioelectronics (×1): not an answer: A company or field name, not a video game console.
+- Bishōjo (×1): not an answer: A Japanese term for a genre of character-focused games, not a console.
+- Bit Corporation (×1): not an answer: A company that made the Gamate handheld, so the name refers to the maker, not a console.
+- Black Point 10 (×1): not an answer: Not a console I can verify as a real, named instance.
+- Black Point FS 1003 (×1): not an answer: Not a console I can verify as a real, named instance.
+- Black Point FS 2000 (×1): not an answer: Not a console I can verify as a real, named instance.
+- Black Point Multicolor FS 1001 (×1): not an answer: Not a console I can verify as a real, named instance.
+- Blade PC (×1): not an answer: A PC, which is excluded from the answers.
+- Blade server (×1): not an answer: A server hardware category, not a video game console.
+- Blaupunkt (×1): not an answer: A German electronics brand, not a known video game console.
+- Block breaker (×1): not an answer: A game genre, not a console.
+- Blu-Ray (×1): not an answer: An optical disc format, not a console.
+- Blu-ray (×1): not an answer: An optical disc format, not a console.
+- Bluetooth (×1): not an answer: A wireless communication standard, not a console.
+- Bob Whitehead (×1): not an answer: A person (Activision co-founder), not a console.
+- Branches (×1): not an answer: A programming or data structure term, not a console.
+- Brazil (×1): not an answer: A country, not a console.
+- Breamcolor (×1): not an answer: Not a console I can verify as a real, named instance.
+- Breamcross (×1): not an answer: Not a console I can verify as a real, named instance.
+- British Hong Kong (×1): not an answer: A historical territory, not a console.
+- Browser (×1): not an answer: A software application type, not a console.
+- Browser game (×1): not an answer: A game category, not a console.
+- Bulgaria (×1): not an answer: A country, not a console.
+- Bullet hell (×1): not an answer: A shoot-'em-up subgenre, not a console.
+- Business (×1): not an answer: A general word with no link to video game consoles.
+- Business Strategy (×1): not an answer: A business or strategy topic, not a console.
+- By console generation (×1): not an answer: A categorisation of consoles, not a console.
+- By decade (×1): not an answer: A time period, not a console.
+- By platform (×1): not an answer: A generic phrase, not a console.
+- By size (×1): not an answer: A generic phrase, not a console.
+- By use (×1): not an answer: A generic phrase, not a console.
+- C-2600 Colour (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- C-4010 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- C-4016 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- C. Lorenz AG (×1): not an answer: A company name, not a console.
+- C4002 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- C4003 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CD (×1): not an answer: A storage format, not a console.
+- CD-ROM (×1): not an answer: A storage format, not a console.
+- CD-ROM 2 /TurboGrafx-CD (×1): not an answer: A CD add-on accessory for the PC Engine and TurboGrafx-16, which are out of scope.
+- CD-ROMs (×1): not an answer: A storage format, not a console.
+- CMOS (×1): not an answer: A chip technology, not a console.
+- CMS (×1): not an answer: Creative Music System is a sound card, which is a PC accessory and out of scope.
+- CPS Changer (×1): not an answer: An arcade board, which is out of scope.
+- CTX-2000 programmable video computer (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CX-303 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CX-336 Game Cassette System (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CX.302 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CX.306 Super 10 Color (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- CX.340 (×1): not an answer: I cannot confirm this as a named console, so I am judging it unsure.
+- Cabel (×1): not an answer: Not a console; it's a misspelling of 'cable', which names no console.
+- Cablestar (×1): not an answer: Not a known video game console.
+- Calculator (×1): not an answer: A generic calculator device, not a video game console.
+- Calculator watch (×1): not an answer: A calculator wristwatch, not a video game console.
+- Camera (×1): not an answer: A camera is not a video game console.
+- Can be mounted on a keychain (×1): not an answer: A description of a property, not the name of a console.
+- Can play multiplayer games with a link cable (×1): not an answer: A description of a feature, not the name of a console.
+- Canada (×1): not an answer: A country, not a video game console.
+- Canadian Tire (×1): not an answer: A retail chain, not a video game console.
+- Cancelled games (×1): not an answer: A category of unreleased games, not a console.
+- Capable of hybrid operation (×1): not an answer: A description of a feature, not the name of a console.
+- Capcom Power System Changer (×1): not an answer: An arcade board, which is excluded.
+- Cartridge based handheld (×1): not an answer: A description of a device type, not a named console.
+- Casio (×1): not an answer: A manufacturer, not a specific console; Casio made consoles but the name alone doesn't identify one.
+- Casual (×1): not an answer: A game genre term, not a console.
+- Casual Hypercasual (×1): not an answer: Game genre terms, not a console.
+- Category (×1): not an answer: A generic word, not a console.
+- Cell Broadband Engine (×1): not an answer: A processor, not a video game console, though it powered the PlayStation 3.
+- Central heating (×1): not an answer: A home heating system, not a console.
+- Central processing unit (×1): not an answer: A computer component, not a console.
+- Checking Integrated Circuit (×1): not an answer: A lockout chip used in consoles, not a console itself.
+- China (×1): not an answer: A country, not a video game console.
+- Christian (×1): not an answer: Not a video game console.
+- Chronology of video games (×1): not an answer: A topic or article, not a console.
+- City-building (×1): not an answer: A game genre, not a console.
+- Clamshell design (×1): not an answer: A hardware form factor, not the name of a console.
+- ClickStart (×1): **to the Inbox** as VTech ClickStart (race): A real educational handheld console made by VTech.
+- Climate change (×1): not an answer: Not a console.
+- Clone (×1): not an answer: A generic term, not a named console.
+- Clothes dryer (×1): not an answer: A household appliance, not a console.
+- Cloud (×1): not an answer: Not a named console.
+- Cloud gaming (×1): not an answer: A streaming service, not a console.
+- Cloudbook (×1): not an answer: A laptop-class computer, not a console.
+- Club Exclusiv 2000 (×1): not an answer: Unable to confirm it as a video game console.
+- Co-op (×1): not an answer: A play mode, not a console.
+- Coleco (×1): not an answer: A company name, not a specific console.
+- Coleco Moves Out Of The Cabbage Patch (×1): not an answer: A joke, not a console.
+- Coleco Sonic (×1): not an answer: No known console by this name.
+- Coleco Telstar series (×1): the model's name 'Coleco Telstar' is already in the bank: A real series of home video game consoles made by Coleco.
+- Coleco Telstar series Arcade (×1): the model's name 'Coleco Telstar Arcade' is already in the bank: A real Coleco home console in the Telstar series.
+- Colombia (×1): not an answer: A country, not a console.
+- Color (×1): not an answer: Not a specific console.
+- Color C4016 Video Games (×1): not an answer: Unable to confirm a console by this model number.
+- Color Game GMC-802 (×1): not an answer: Unable to confirm a console by this model number.
+- Color Multi-Spiel 4006 (×1): not an answer: Unable to confirm a console by this model number.
+- Color Multi-Spiel 4106 (×1): not an answer: Unable to confirm a console by this model number.
+- Color TV Game Block Breaker (×1): **to the Inbox** as Color TV Game Block Breaker (race): A real Nintendo Color TV-Game console from 1977.
+- Color TV Game C-2500 UHF (×1): not an answer: Unable to confirm a console by this model number.
+- Color TV Game C-2600 (×1): not an answer: Unable to confirm a console by this model number.
+- Color TV Game CT-7600CG (×1): not an answer: Unable to confirm a console by this model number.
+- Color TV Game PP-160 (×1): not an answer: Unable to verify this as a named console.
+- Color TV Sport 406-6 (×1): not an answer: Unable to verify this as a named console.
+- Color TV Sports TVG 406 (×1): not an answer: Unable to verify this as a named console.
+- Color TV Sports TVG-406-6 (×1): not an answer: Unable to verify this as a named console.
+- Color TV game 4000c (×1): not an answer: Unable to verify this as a named console.
+- Color TV sports 406 (×1): not an answer: Unable to verify this as a named console.
+- Color TV sports TVG-406-6 (×1): not an answer: Unable to verify this as a named console.
+- Color TV-Game 15 (×1): **to the Inbox** as Color TV-Game 15 (race): Nintendo's 1977 Color TV-Game 15 home console, a named Japanese release.
+- Color TV-Game 6 (×1): **to the Inbox** as Color TV-Game 6 (leak): Nintendo's 1977 Color TV-Game 6 home console, a named Japanese release.
+- Color TV-Game Racing 112 (×1): **to the Inbox** as Color TV-Game Racing 112 (heisenbug): Nintendo's Color TV-Game Racing 112 home console, a named release in the same series.
+- Color TVG-409 (×1): not an answer: Unable to verify this as a named console.
+- Color Tank-TV-Spiel (×1): not an answer: Unable to verify this as a named console.
+- Color Video Attack S-560C (×1): not an answer: Unable to verify this as a named console.
+- Color Video Game (×1): not an answer: Generic phrase, not a named console.
+- Color Video Game BM-1000 (×1): not an answer: Unable to verify this as a named console.
+- Color Video Game TVG-432 (×1): not an answer: Unable to verify this as a named console.
+- Color-Multi-Spiel 4004 (×1): not an answer: Unable to verify this as a named console.
+- Color-Multi-Spiel 4010 (×1): not an answer: Unable to verify this as a named console.
+- Colorgame (×1): not an answer: Unable to verify this as a named console.
+- Colormate de Luxe (×1): not an answer: Unable to verify this as a named console.
+- Colorsport VIII (×1): not an answer: Unable to verify this as a named console.
+- Colour 10 (×1): not an answer: Unable to verify this as a named console.
+- Colour 10 TV Game (×1): not an answer: Unable to verify this as a named console.
+- Colour 4 (×1): not an answer: Unable to verify this as a named console.
+- Colour 6 (×1): the model's name 'Color TV-Game 6' is **in the Inbox only: still rejected in play**: Regional spelling of the Nintendo Color TV-Game 6, so it folds into that console.
+- Colour 6 TV Game (×1): the model's name 'Color TV-Game 6' is **in the Inbox only: still rejected in play**: Nintendo's 1977 Japanese home console, a member of the Color TV-Game family, with the words reordered in the guess.
+- Colour Cartridge (×1): not an answer: Unsure of any console by this name; it reads as a generic term.
+- Colour Cartridge SD050 (×1): not an answer: Unsure of any console by this model name.
+- Colour Match XK-500C (×1): not an answer: Unsure of any console by this model name.
+- Colour Pistol TV Game (×1): not an answer: Unsure; this may be a light-gun accessory rather than a console.
+- Colour Programagame (×1): not an answer: Unsure of any console by this name.
+- Colour Programmable SD070 (×1): not an answer: Unsure of any console by this model name.
+- Colour T.V. Games TV 01 (×1): not an answer: Unsure of any console by this model name.
+- Colour TV Game (×1): not an answer: A generic family label, not a single named console, and unsure of a specific match.
+- Colour TV Game 4 plus 2 (×1): not an answer: Unsure of any console by this name.
+- Colour TV Game 8881 (×1): not an answer: Unsure of any console by this model number.
+- Colour TV Game C-2300 (×1): not an answer: Unsure of any console by this model number.
+- Colour TV Game H-906 (×1): not an answer: Unsure of any console by this model number.
+- Colour TV Game MK 10 (×1): not an answer: Unsure of any console by this model name.
+- Colour TV Game MK 6 (×1): not an answer: Unsure of any console by this model name.
+- Colour Video Game (×1): not an answer: A generic term, not a named console.
+- Colour Video Game 9012 (×1): not an answer: Unsure of any console by this model number.
+- Colour Video Sport (×1): not an answer: Unsure of any console by this name.
+- Colour Video Sport 106C (×1): not an answer: Unsure of any console by this model name.
+- Colour Video Sports Centre 4600 (×1): not an answer: Unsure of any console by this model name.
+- Colour Video Sports Game TV 9006 (×1): not an answer: Unsure of any console by this model name.
+- Colourscore (×1): not an answer: Unsure of any console by this name.
+- Colourscore II (×1): not an answer: Unsure of any console by this name.
+- Colourshot (×1): not an answer: Unsure of any console by this name.
+- Coloursports (×1): not an answer: Unsure of any console by this name.
+- Coloursports Programmable (×1): not an answer: I can't confirm this as a real named console.
+- Colourstars (×1): not an answer: I can't confirm this as a real named console.
+- Colourstars TV game (×1): not an answer: I can't confirm this as a real named console.
+- Combat (×1): not an answer: Combat is an Atari VCS cartridge, not a console.
+- Combat Lunaire (×1): not an answer: Not a known console or game.
+- Combat! (×1): not an answer: Combat is a game title, not a console.
+- Combination PDA and handheld game console. [ 29 ] (×1): not an answer: This is a generic category description, not a named console.
+- Combination handheld game console and PDA . [ 1 ] [ 3 ] (×1): not an answer: This is a generic category description, not a named console.
+- Combination handheld game console and phone. [ 3 ] [ 40 ] (×1): not an answer: This is a generic category description, not a named console.
+- Comedy (×1): not an answer: Not a console; it is a genre word.
+- Commander (×1): not an answer: I can't confirm this as a real named console.
+- Commander Mark III (×1): not an answer: I can't confirm this as a real named console.
+- Commodore (×1): not an answer: A company name, not a specific console.
+- Commodore International (×1): not an answer: A company name, not a specific console.
+- Commodore TV Game 2000K (×1): **to the Inbox** as Commodore TV Game 2000K (heisenbug): A Commodore dedicated TV game console from the late 1970s.
+- Commodore TV Game 3000H (×1): **to the Inbox** as Commodore TV Game 3000H (heisenbug): A Commodore dedicated TV game console from the late 1970s.
+- Company (×1): not an answer: Not a console; it is a generic word.
+- Company History (×1): not an answer: Not a console; it is a section heading.
+- Compu-Vision 440 (×1): **to the Inbox** as Compu-Vision (race): Tomy's Compu-Vision was a late-1970s home console line.
+- Computer (×1): not an answer: A generic category; PCs are excluded.
+- Computer / Notebook (×1): not an answer: PCs and notebooks are excluded.
+- Computer Space (×1): not an answer: This is an arcade game, which is excluded.
+- Computer TV-Game (×1): **to the Inbox** as Computer TV Game (race): Nintendo's Computer TV Game was a 1970s home console line.
+- Computer sizes (×1): not an answer: Not a console; it refers to a category of computers.
+- Computerized Electronic Programmable Video Game 1010 (×1): not an answer: I can't confirm this as a real named console.
+- Computerized Ping Pong kit (×1): not an answer: Unsure whether this is a real console; it reads as a tabletop kit.
+- Computers (×1): not an answer: A general category, not a specific console.
+- Considered a commercial failure. [ 15 ] [ 3 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 18 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 18 ] [ 1 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 3 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 4 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 49 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a commercial failure. [ 9 ] (×1): not an answer: Citation text fragment, not a console name.
+- Considered a critical and commercial failure. [ 3 ] [ 1 ] (×1): not an answer: Citation text fragment, not a console name.
+- Console (×1): not an answer: A generic term, not a specific named console.
+- Console Crash of 1983 (×1): not an answer: A market event, not a console.
+- Console [ note 1 ] (×1): not an answer: Wikipedia footnote fragment, not a console name.
+- Console hardware (×1): not an answer: A generic category, not a specific console.
+- Console hardware by region (×1): not an answer: A list-article title, not a console.
+- Console war (×1): not an answer: A rivalry between companies, not a console.
+- Consoles (×1): not an answer: A generic plural category, not a specific console.
+- Consumer electronics (×1): not an answer: A broad product category, not a console.
+- Contains joystick and touchscreen [ 72 ] (×1): not an answer: Citation text fragment, not a console name.
+- Continental Edison (×1): not an answer: A company name, and unsure it names a specific console.
+- Control system (×1): not an answer: A generic term, not a console.
+- Convoy 7600 (×1): not an answer: Unsure whether this is a real console.
+- Convoy 7706 (×1): not an answer: Unsure whether this is a real console.
+- Cooker (×1): not an answer: A kitchen appliance, not a console.
+- Coprocessors (×1): not an answer: A hardware component type, not a console.
+- Could link to a television via a link cable. [ 22 ] (×1): not an answer: Describes a feature or accessory, not a console name.
+- Cozy (×1): not an answer: Not a console name.
+- Crash of 1983 (×1): not an answer: Refers to the 1983 video game crash, not a console.
+- CreatiVision (×1): **to the Inbox** as CreatiVision (race): Real 1981 home console by Video Technology, sold under several regional names.
+- Current (×1): not an answer: Not a console name.
+- Cybiko Xtreme (×1): not an answer: A handheld messaging computer, not a video game console.
+- Czech Republic (×1): not an answer: A country, not a console.
+- D-5614 (×1): not an answer: Unrecognised model code; unsure.
+- D-5996 Programmable TV Game Console (×1): not an answer: Unrecognised model; unsure it is a real named console.
+- D-pads (×1): not an answer: A controller component, not a console.
+- DC power (×1): not an answer: Electrical term, not a console.
+- DISCover (×1): not an answer: No known console by this name.
+- DS Lite (×1): the model's name 'Nintendo DS Lite' is already in the bank: Real revision of the Nintendo DS handheld console.
+- DS-2 (×1): not an answer: No known console by this name.
+- DVD (×1): not an answer: A disc format, not a console.
+- DX-503 (×1): not an answer: No known console by this name.
+- Daewoo (×1): not an answer: A manufacturer name, not a known console.
+- Data acquisition (×1): not an answer: Not a console name.
+- Dating (×1): not an answer: Not a console name.
+- Daughterboard (×1): not an answer: A circuit board component, not a console.
+- David Crane (×1): not an answer: A person, not a console.
+- Decca (×1): not an answer: A record company, not a known console.
+- Deck-building (×1): not an answer: A game genre, not a console.
+- Deck-building Roguelike deck-building (×1): not an answer: A game genre description, not a console.
+- Dedicated (×1): not an answer: Not a console name.
+- Dedicated console (×1): not an answer: A generic category description, not a named console.
+- Dedicated video game consoles (×1): not an answer: A generic plural category, not a named console.
+- Delta III Videogame (×1): not an answer: Not a recognised console name.
+- Dendy (×1): **to the Inbox** as Dendy (leak): A Famicom/NES clone home console made by Steepler and popular in the former USSR.
+- Denmark (×1): not an answer: A country, not a console.
+- Deportel (×1): not an answer: Not a recognised console name.
+- Design (×1): not an answer: A generic word, not a console.
+- Design Level design (×1): not an answer: Not a console; a game-development term.
+- Design Master Senshi (×1): not an answer: Not a recognised console name.
+- Design Master Senshi Mangajukuu (×1): not an answer: Not a recognised console name.
+- Designer (×1): not an answer: A job title, not a console.
+- Deskside (×1): not an answer: A computer form factor, not a console.
+- Desktop (×1): not an answer: A PC form factor, which is out of scope.
+- Desktop Deskside (×1): not an answer: PC form factors, which are out of scope.
+- Developer (×1): not an answer: A job title, not a console.
+- Developer Designer (×1): not an answer: Job titles, not a console.
+- Development (×1): not an answer: A generic word, not a console.
+- Dick Smith (×1): not an answer: An Australian electronics retailer, not a console.
+- Digital Millennium Copyright Act (×1): not an answer: A US law, not a console.
+- Digital collectible card (×1): not an answer: A generic category, not a console.
+- Digital distribution (×1): not an answer: A generic concept, not a console.
+- Digital electronics (×1): not an answer: A generic field, not a console.
+- Digital tabletop (×1): not an answer: A generic category, not a console.
+- Digital wristwatch (×1): not an answer: A watch, not a video game console.
+- Digital wristwatch Calculator watch (×1): not an answer: A watch, not a video game console.
+- Dingoo A320 (×1): **to the Inbox** as Dingoo A320 (race): A 2009 Chinese handheld game console, obscure outside emulation and retro circles.
+- DirectX (×1): not an answer: A Microsoft API for multimedia and games, not a console.
+- Discrete (×1): not an answer: Not a console; a generic term or a math-related word.
+- Dishwasher (×1): not an answer: A household appliance, not a video game console.
+- Disk System (×1): not an answer: The Famicom Disk System is a peripheral add-on, and accessories are excluded.
+- Diskless node (×1): not an answer: A networking concept, not a console.
+- Docking station (×1): not an answer: A hardware accessory, which is excluded.
+- Donkey Kong (×1): not an answer: A game franchise, not a console.
+- Doujin soft (×1): not an answer: A term for independent fan-made games, not a console.
+- Dungeon crawl (×1): not an answer: A game genre, not a console.
+- E-kara (×1): not an answer: Not a recognised video game console; unsure.
+- E-reader (×1): not an answer: A device category for reading e-books, not a game console.
+- E.T. the Extra-Terrestrial (×1): not an answer: A game title for the Atari 2600, not a console.
+- EACA (×1): not an answer: An unrecognised acronym; not a known console.
+- EP-460 (×1): not an answer: No confident match to a known video game console; unsure.
+- EP-500 (×1): not an answer: No confident match to a known video game console; unsure.
+- Early history (×1): not an answer: A generic phrase, not a console.
+- Early history of video games (×1): not an answer: A topic, not a console.
+- Early mainframe games (×1): not an answer: A category of games, not a console.
+- Early units (×1): not an answer: A generic phrase, not a console.
+- Early units List (×1): not an answer: A generic phrase, not a console.
+- Educational (×1): not an answer: A category adjective, not a console.
+- Eighth (×1): not an answer: An ordinal, not a console.
+- Eighth generation (×1): not an answer: A console generation, not a specific console.
+- Eighth generation of video game consoles (×1): not an answer: A category of consoles, not a specific console.
+- Eksi-Video 01 (×1): not an answer: Not confidently a known home or handheld console.
+- Eksi-Video 02 (×1): not an answer: Not confidently a known home or handheld console.
+- El-tvg-01 (×1): not an answer: Not confidently a known home or handheld console.
+- El-tvg-02c (×1): not an answer: Not confidently a known home or handheld console.
+- Electrolux Italy (×1): not an answer: Names an appliance maker's market, not a specific console.
+- Electromagnetic warfare (×1): not an answer: A military concept, not a console.
+- Electronic Action TV Game Model 200 (×1): not an answer: Not confidently a known console.
+- Electronic Color TV Game Center (×1): not an answer: Not confidently a known console.
+- Electronic Color TV Game Q-376 (×1): not an answer: Not confidently a known console.
+- Electronic Color TV Game Q-476 (×1): not an answer: Not confidently a known console.
+- Electronic TV Game 777 (×1): not an answer: Not confidently a known console.
+- Electronic TV Game Centre Model 15 (×1): not an answer: Not confidently a known console.
+- Electronic TV Game Centre model 15 (×1): not an answer: Not confidently a known console.
+- Electronic TV Game Tele-sport 10 (×1): not an answer: Not confidently a known console.
+- Electronic engineering (×1): not an answer: A field of study, not a console.
+- Electronic equipment (×1): not an answer: A generic category, not a specific console.
+- Electronic game (×1): not an answer: A generic category, not a specific console.
+- Electronic game Audio game (×1): not an answer: A generic category, not a specific console.
+- Electronic handheld (×1): not an answer: A generic category, not a specific console.
+- Electronic organizer (×1): not an answer: A personal organizer device, not a game console.
+- Electronics (×1): not an answer: A general field, not a console.
+- Electronics industry (×1): not an answer: An industry, not a console.
+- Electronika (×1): not an answer: A brand name, not a specific console.
+- Electrosport Colour (×1): not an answer: Not confidently a known console.
+- Elektronikus TV játék (×1): **to the Inbox** as Videoton TV Game (race): Hungarian local name for the Videoton TV Game home console, so a regional name of one console.
+- Elwro (×1): not an answer: Elwro is a Polish computer maker, and its machines were home computers rather than consoles.
+- Embedded system (×1): not an answer: This is a general category of computer, not a named console.
+- Emergent (×1): not an answer: This is an adjective, not a console.
+- Emotion Engine (×1): not an answer: The Emotion Engine is the PS2's CPU, not a console itself.
+- Emulator (×1): not an answer: An emulator is software that imitates hardware, not a console.
+- Emulator Game Services History List Manufacturer (×1): not an answer: This is not a recognisable name for any console.
+- Endless runner (×1): not an answer: This is a game genre, not a console.
+- Engine (×1): not an answer: This is a generic term for game or graphics software, not a console.
+- Entex (×1): not an answer: Entex is a manufacturer name, not a console name.
+- Entex Industries (×1): not an answer: This is a company name, not a console.
+- Epic Games Store (×1): not an answer: This is a PC storefront, which is out of scope.
+- Epoch (×1): not an answer: Epoch is a company name; its console is the Super Cassette Vision, and the bare name is not one.
+- Epoch Co (×1): not an answer: This is a company name, not a console.
+- Eroge (×1): not an answer: This is a genre of adult games, not a console.
+- Escape room (×1): not an answer: This is a game format, not a console.
+- Etch A Sketch Animator 2000 (×1): not an answer: This is a drawing toy, not a video game console.
+- Eureka (×1): not an answer: This is not a recognisable console name.
+- Europe (×1): not an answer: This is a continent or region, not a console.
+- European Union (×1): not an answer: This is a political body, not a console.
+- Extraction (×1): not an answer: This is not a recognisable console name.
+- EyeToy (×1): not an answer: The EyeToy is a PlayStation 2 camera accessory, and accessories are out of scope.
+- F-8 (×1): not an answer: This is an aircraft designation, not a console.
+- FMV (×1): not an answer: FMV means full-motion video, a technique or genre rather than a console.
+- FPS (×1): not an answer: FPS is a game genre, not a console.
+- FS-204 Fernsehspiel (×1): not an answer: I cannot confidently identify this as a named console.
+- FS-404 (×1): not an answer: Unsure it names a real console, so it is not counted.
+- FS-Spiel TVG-204 (×1): not an answer: Unsure it names a real console, so it is not counted.
+- FS4 Fernsehspiel (×1): not an answer: Unsure it names a real console, so it is not counted.
+- Face Off (×1): not an answer: A video game, not a console.
+- Failure of electronic components (×1): not an answer: Not a console; a hardware failure mode.
+- Fairchild Video Entertainment System (×1): the model's name 'Fairchild Channel F' is already in the bank: The Channel F's official name is Video Entertainment System, a home console.
+- Falling-sand (×1): not an answer: A game genre, not a console.
+- Famicom Disk System (×1): not an answer: A disk drive add-on, which is an accessory and out of scope.
+- Famicom Titler (×1): not an answer: A video titling device, not a console.
+- Famicom/NES (×1): the model's name 'Nintendo Entertainment System' is already in the bank: Famicom and NES are regional names for the same home console.
+- Family Computer/Nintendo Entertainment System (×1): the model's name 'Nintendo Entertainment System' is already in the bank: Family Computer and NES are regional names for the same home console.
+- Famitsu (×1): not an answer: A magazine, not a console.
+- Fan game (×1): not an answer: A category of unofficial games, not a console.
+- Farm life (×1): not an answer: A game theme, not a console.
+- Feature (×1): not an answer: Too generic to name a console.
+- Features Save States with original game cartridges (×1): not an answer: A description of a feature, not a console name.
+- Federal 7620 (×1): not an answer: Unsure it names a real console, so it is not counted.
+- Fernseh Spiel TVG 2006 (×1): not an answer: Unsure it names a real console, so it is not counted.
+- Fifth (×1): not an answer: Too vague to name a specific console.
+- Fifth generation (×1): not an answer: A console generation, not a specific console.
+- Fifth generation of video game consoles (×1): not an answer: A console generation, not a specific console.
+- Fighting (×1): not an answer: A game genre, not a console.
+- Fighting Platform fighter (×1): not an answer: A game genre description, not a console.
+- Final Fantasy VII (×1): not an answer: A video game, not a console.
+- Finland (×1): not an answer: A country, not a console.
+- Finnish Museum of Games (×1): not an answer: A museum, not a console.
+- First (×1): not an answer: An ordinal, not a console name.
+- First generation (×1): not an answer: A generation label, not a specific console.
+- First generation of video game consoles (×1): not an answer: A generation label, not a specific console.
+- First of the Game Boy line of handhelds. [ 1 ] (×1): the model's name 'Game Boy' is already in the bank: The original Game Boy is the first handheld in Nintendo's Game Boy line.
+- Fishing (×1): not an answer: A hobby or activity, not a console.
+- Fitness (×1): not an answer: A general term, not a console.
+- Fitness tracker (×1): not an answer: A wearable device category, not a game console.
+- Fitness tracker Smart band (×1): not an answer: A wearable device, not a game console.
+- Flashback (×1): the model's name 'Atari Flashback' is already in the bank: Atari Flashback is a line of plug-and-play retro home consoles.
+- Flexible electronics (×1): not an answer: A field of electronics, not a console.
+- Flextronics (×1): not an answer: A contract electronics manufacturer, not a console.
+- Flight (×1): not an answer: A general term, not a console.
+- Flight Combat (×1): not an answer: A game genre phrase, not a console.
+- Focus on homebrew and emulation . [ 68 ] (×1): not an answer: A fragment of text that does not name a specific console.
+- Foldable (×1): not an answer: A device form description, not a console.
+- Form factor (×1): not an answer: A general hardware term, not a console.
+- Formula 500 (×1): not an answer: Not a known video game console.
+- Forster 2011 (×1): not an answer: Not a known video game console.
+- Fortnite (×1): not an answer: A video game, not a console.
+- Fourth (×1): not an answer: An ordinal, not a console name.
+- Fourth generation (×1): not an answer: A generation label, not a specific console.
+- Fourth generation of video game consoles (×1): not an answer: A generation label, not a specific console.
+- Foxconn (×1): not an answer: A manufacturer, not a console.
+- France (×1): not an answer: A country, not a console.
+- Franchises (×1): not an answer: A generic word for media series, not a console.
+- Freezer (×1): not an answer: A kitchen appliance, not a console.
+- Friendslop (×1): not an answer: Slang for a genre of casual multiplayer games, not a console.
+- Friwo Gerätebau GmbH (×1): not an answer: A power supply manufacturer, not a console.
+- Fuji Electric (×1): not an answer: An industrial electronics company, not a console.
+- Functionality (×1): not an answer: An abstract term, not a console.
+- Furtec 4 (×1): not an answer: No known video game console by this name.
+- Furtec 5 (×1): not an answer: No known video game console by this name.
+- Furtec 6 (×1): not an answer: No known video game console by this name.
+- GBA SP (×1): the model's name 'Game Boy Advance SP' is already in the bank: A real Nintendo handheld console model, a revision of the Game Boy Advance.
+- GBA competitor (×1): not an answer: A description, not a named console.
+- GD-1380 (×1): not an answer: No known video game console by this name.
+- GD-1999 (×1): not an answer: No known video game console by this name.
+- GM-402 (×1): not an answer: No known video game console by this name.
+- GND (×1): not an answer: Electrical ground, not a console.
+- GPD (×1): not an answer: A company name; its products are handheld PCs, which are out of scope.
+- GPD Win (×1): not an answer: A handheld PC running Windows, which is out of scope.
+- GPD Win 2 (×1): not an answer: A handheld PC running Windows, which is out of scope.
+- GPD Win 3 (×1): not an answer: A handheld PC running Windows, which is out of scope.
+- GPD Win Max (×1): not an answer: A handheld PC running Windows, which is out of scope.
+- GPH (×1): not an answer: No known video game console by this name.
+- GPS (×1): not an answer: A satellite navigation system, not a console.
+- GT-10C (×1): not an answer: No known video game console by this name.
+- GT-16C (×1): not an answer: No known video game console by this name.
+- GT-20C (×1): not an answer: No known video game console by this name.
+- GT-4N (×1): not an answer: No known console by this name.
+- GT-66C (×1): not an answer: No known console by this name.
+- GT-6N (×1): not an answer: No known console by this name.
+- GTA clone (×1): not an answer: A genre of game, not a console.
+- Gacha (×1): not an answer: A monetization mechanic, not a console.
+- Gamasutra (×1): not an answer: A games industry website, not a console.
+- Gamatic 7600 (×1): not an answer: Unsure whether this is a documented console.
+- Gamatic 7704 (×1): not an answer: Unsure whether this is a documented console.
+- Gamatic 7706 (×1): not an answer: Unsure whether this is a documented console.
+- Gamatic 8600 Programmable Video Game (×1): not an answer: Unsure whether this is a documented console.
+- Game (×1): not an answer: Too generic to name a specific console.
+- Game & Watch color screen (×1): not an answer: A screen feature, not a console.
+- Game Boy & Game Boy Color (×1): not an answer: Names two separate consoles in one answer.
+- Game Boy Advance Advance SP (×1): the model's name 'Game Boy Advance SP' is already in the bank: The Game Boy Advance SP is a real handheld; the doubled word is a typo.
+- Game Boy Player (×1): not an answer: A GameCube accessory, which is out of scope.
+- Game Boy Pocket (×1): **to the Inbox** as Game Boy Pocket (leak): The Game Boy Pocket is a real handheld revision of the Game Boy.
+- Game Boy line (×1): not an answer: A product family spanning several consoles, not one console.
+- Game Brain (×1): not an answer: Unsure whether this is a documented console.
+- Game Over (×1): not an answer: A game-state message, not a console.
+- Game Park (×1): not an answer: The company name; its console is the GP32.
+- Game Pocket Computer (×1): **to the Inbox** as Game Pocket Computer (leak): The Epoch Game Pocket Computer is a real 1984 handheld.
+- Game cartridges contained an LCD (×1): not an answer: A sentence about a feature, not a console.
+- Game console (×1): not an answer: A generic category, not a named console.
+- Game console Home console (×1): not an answer: A generic category, not a named console.
+- Game consoles sales (×1): not an answer: A market metric, not a console.
+- Game controller (×1): not an answer: A controller is an accessory, not a console.
+- Game development kit (×1): not an answer: A development kit is a tool for making games, not a console.
+- Game of the Year (×1): not an answer: This is an award, not a console.
+- GameKing consoles (×1): the model's name 'GameKing' is already in the bank: GameKing is a real handheld console made by Timlex in the early 2000s, and the plural refers to that same console.
+- GamePark Holdings (×1): not an answer: This is a company, the maker of the GP32, not a console.
+- GamePop (×1): not an answer: I cannot confirm a console by this name.
+- GameSpy (×1): not an answer: GameSpy was an online gaming service, not a console.
+- Gamepad (×1): not an answer: A gamepad is an accessory, not a console.
+- Gaming (×1): not an answer: This is a generic term, not a named console.
+- Gaming-History ID (×1): not an answer: This is a database identifier, not a console.
+- General (×1): not an answer: This is a generic word, not a console.
+- General Instruments (×1): not an answer: This is a chip manufacturer, not a console.
+- Generation (×1): not an answer: This is a generic word, not a console.
+- Generations (×1): not an answer: This is a generic word, not a console.
+- Genres (×1): not an answer: Genres are categories of games, not consoles.
+- German Democratic Republic (×1): not an answer: This is a former country, not a console.
+- Germany (×1): not an answer: This is a country, not a console.
+- Geti-3220 (×1): not an answer: I cannot confirm a console by this name.
+- Ghana (×1): not an answer: This is a country, not a console.
+- Giant Bomb Wiki ID (×1): not an answer: This is a database identifier, not a console.
+- Giocattolo TV Colour Game T-106C (×1): not an answer: I cannot confirm this exact model designation.
+- Giochi TV 402 (×1): not an answer: I cannot confirm this exact model designation.
+- Giochi TV ART.0400/0412 (×1): not an answer: I cannot confirm this exact model designation.
+- Giochi TV4 401 (×1): not an answer: I cannot confirm this exact model designation.
+- Giochi TV6 403 (×1): not an answer: I cannot confirm this exact model designation.
+- Giochi Televisivi (×1): not an answer: Italian for 'TV games', a generic phrase rather than a named console.
+- Girls (×1): not an answer: Not a video game console.
+- Gizmondo 2 (×1): not an answer: The Gizmondo was a handheld, but no 'Gizmondo 2' was released.
+- God (×1): not an answer: Not a video game console.
+- Golden age (×1): not an answer: A period of gaming history, not a console.
+- Golden age of arcade video games (×1): not an answer: A period of arcade history, and arcade boards are out of scope.
+- Goldstar (×1): not an answer: GoldStar was an electronics company (LG's predecessor), not a console.
+- Google Play (×1): not an answer: A digital store and platform, not a console.
+- Gorenje (×1): not an answer: A appliance maker, not known for a console.
+- Government (×1): not an answer: Not a video game console.
+- Grand Prix (×1): not an answer: A racing event or genre, not a console.
+- Grand strategy (×1): not an answer: A game genre, not a console.
+- Grandprix (×1): not an answer: A misspelling of a racing term, not a console.
+- Grandstand (×1): **to the Inbox** as Grandstand (leak): Grandstand was a UK home video game console from the late 1970s and early 1980s.
+- Graphic adventure (×1): not an answer: A game genre, not a console.
+- Graphical processing unit (×1): not an answer: A hardware component, not a console.
+- Graphics (×1): not an answer: Not a console.
+- Graphing (×1): not an answer: Not a console.
+- Greece (×1): not an answer: A country, not a console.
+- Grid (×1): not an answer: Not a console.
+- Groupe SEB (×1): not an answer: A French appliance company, not a console maker known for one.
+- Grundig (×1): not an answer: A German electronics company, and I am unsure of any console it made.
+- Gunpei Yokoi (×1): not an answer: A designer, not a console.
+- H-1 (×1): not an answer: Not a known console.
+- H-5 Mini Color TV Game (×1): not an answer: A generic-looking TV plug-and-play clone name that I cannot verify as a real console.
+- HD era (×1): not an answer: A console generation period, not a specific console.
+- HD resolutions (×1): not an answer: Display resolution standards, not consoles.
+- HD-DVD (×1): not an answer: An optical disc format, not a console.
+- HDMI (×1): not an answer: A video interface standard, not a console.
+- HIT-10 (×1): not an answer: Not a recognised video game console.
+- HTC Vive (×1): not an answer: A VR headset that needs a PC, so it is an accessory rather than a console.
+- Hack and slash (×1): not an answer: A game genre, not a console.
+- Halbleiterwerk Frankfurt (×1): not an answer: A semiconductor company, not a console, and unsure it made one.
+- Hammerstein TV Games (×1): not an answer: Unsure this is a real named console.
+- Handheld (×1): not an answer: A generic category, not a named console.
+- Handheld Windows gaming PC using AMD Ryzen 7 processor (×1): not an answer: A PC, which is out of scope.
+- Handheld Windows gaming PC using AMD Ryzen processors (×1): not an answer: A PC, which is out of scope.
+- Handheld computer (×1): not an answer: A generic category of PC, not a console.
+- Handheld computer Palmtop PC (×1): not an answer: A PC, which is out of scope.
+- Handheld console (×1): not an answer: A generic category, not a named console.
+- Handheld electronic game (×1): not an answer: A generic category of device, not a named console.
+- Handheld electronic games (×1): not an answer: A generic category of device, not a named console.
+- Handheld game console (×1): not an answer: A generic category, not a named console.
+- Handheld game consoles (×1): not an answer: A generic category, not a named console.
+- Hanimex (×1): not an answer: A brand name, not a specific console.
+- Hanimex 666 (×1): not an answer: Unsure this is a real named console.
+- Hardware platforms (×1): not an answer: A generic category, not a console.
+- Hardware revision N-Gage QD released in 2004. [ 1 ] (×1): **to the Inbox** as Nokia N-Gage QD (race): The 2004 revised Nokia N-Gage handheld, a real console; players rarely name this revision.
+- Has 7 inch (×1): not an answer: A display size description, not a console.
+- Has 7-inch IPS (×1): not an answer: A display description, not a console.
+- Has Radeon 680M integrated iGPU [ 97 ] (×1): not an answer: A GPU specification, not a console name.
+- Has a 2.7-inch black and white display. [ 95 ] (×1): not an answer: A hardware description, not a console name.
+- Has a 3.5" 1600x1440 (×1): not an answer: A display specification, not a console name.
+- Has a similar physical appearance to a Game Gear . [ 18 ] (×1): not an answer: A description of a device, not a console name.
+- Hasbro (×1): not an answer: A toy company, not a console.
+- Headsets (×1): not an answer: An accessory category, which is out of scope.
+- Hero (×1): not an answer: Not a console name.
+- Heroic Tank (×1): not an answer: Not a known console name.
+- Hertz (×1): not an answer: A unit of frequency, not a console.
+- Hidden object (×1): not an answer: A game genre, not a console.
+- Hide Away Colour TV game (×1): not an answer: Unsure whether this names a distinct console.
+- Hide-Away TV Game (×1): not an answer: Unsure whether this names a distinct console.
+- Hide-away TV Game (×1): not an answer: Unsure whether this names a distinct console.
+- High-definition optical disc format war (×1): not an answer: A historical format dispute, not a console.
+- History of Eastern role-playing video games (×1): not an answer: An article topic, not a console.
+- History of Sony Computer Entertainment (×1): not an answer: A company history topic, not a console.
+- History of Western role-playing video games (×1): not an answer: An article topic, not a console.
+- History of arcade video games (×1): not an answer: An article topic, and arcade boards are out of scope.
+- History of browser games (×1): not an answer: An article topic, not a console.
+- History of cloud gaming (×1): not an answer: An article topic, not a console.
+- History of emulation (×1): not an answer: An article topic, not a console.
+- History of massively multiplayer online games (×1): not an answer: An article topic, not a console.
+- History of mobile games (×1): not an answer: An article topic, not a console.
+- History of multiplayer video games (×1): not an answer: An article topic, not a console.
+- History of online games (×1): not an answer: An article topic, not a console.
+- History of personal computer games (×1): not an answer: A history topic, not a console.
+- History of real-time strategy games (×1): not an answer: A history topic about a genre, not a console.
+- History of single-player video games (×1): not an answer: A history topic, not a console.
+- History of tactical role-playing games (×1): not an answer: A history topic about a genre, not a console.
+- History of video game consoles (×1): not an answer: A history topic about consoles in general, not a named console.
+- History of video games (×1): not an answer: A history topic, not a console.
+- History of virtual reality games (×1): not an answer: A history topic, not a console.
+- Hitachi (×1): not an answer: A manufacturer, not a named console.
+- Hobby Kit Video-Sport Super Master (×1): not an answer: Unsure this exact model name exists.
+- Hobby-Kit Video-Sport (×1): **to the Inbox** as Hobby-Kit Video-Sport (heisenbug): An early Pong-era home TV game console from Hobby-Kit.
+- Hockey Pong (×1): not an answer: Unsure it is a named home console rather than a game variant.
+- Home (×1): not an answer: Too vague to name a console.
+- Home Pong (×1): **to the Inbox** as Home Pong (leak): Atari's 1975 home Pong console, sold through Sears as Tele-Games.
+- Home T.V. Video Game TG-101 (×1): not an answer: Unsure this model exists.
+- Home TV Game (×1): not an answer: Too generic and unsure of a specific console.
+- Home TV Game MK2 (×1): not an answer: Unsure this model exists.
+- Home TV Game MK3 (×1): not an answer: Unsure this model exists.
+- Home Video Game (×1): not an answer: Generic phrase, not a named console.
+- Home appliance (×1): not an answer: A product category, not a video game console.
+- Home appliance Consumer electronics (×1): not an answer: A product category, not a video game console.
+- Home automation (×1): not an answer: Not a video game console.
+- Home cinema (×1): not an answer: Not a video game console.
+- Home console (×1): not an answer: A generic category, not a named console.
+- Home robot (×1): not an answer: Not a video game console.
+- Home server (×1): not an answer: A computer server, not a video game console.
+- Home theater PC (×1): not an answer: A PC configuration, which the prompt excludes.
+- Home video game console (×1): not an answer: A generic category, not a named console.
+- Home video game console Microconsole (×1): not an answer: A generic category, not a named console.
+- Home video game console generations (×1): not an answer: A topic about consoles, not a named console.
+- Home video game consoles (×1): not an answer: A generic plural category, not a named console.
+- Home video game consoles Microconsoles (×1): not an answer: A generic category, not a named console.
+- Home's TV Set PP-600 (×1): not an answer: Not a console I can verify as real.
+- Hong Kong (×1): not an answer: A place, not a console.
+- Horror (×1): not an answer: A game genre, not a console.
+- Horror Survival (×1): not an answer: A game genre, not a console.
+- Hudson Soft (×1): not an answer: A game company, not a console.
+- Hungary (×1): not an answer: A country, not a console.
+- Hybrid (×1): not an answer: A generic term, not a named console.
+- Hybrid video game console (×1): not an answer: A generic category, not a named console.
+- Hypercasual (×1): not an answer: A game genre, not a console.
+- IC VG-8-C (×1): not an answer: Not a console I can verify as real.
+- ID@Xbox (×1): not an answer: An indie developer program, not a console.
+- IEEE (×1): not an answer: A standards body, not a console.
+- IGN (×1): not an answer: A games media website, not a console.
+- IPS (×1): not an answer: A display panel technology, not a console.
+- ISBN (×1): not an answer: A book identifier, not a console.
+- Immersive sim (×1): not an answer: A game genre, not a console.
+- Impact of COVID-19 (×1): not an answer: A topic, not a console.
+- Important Dates (×1): not an answer: Not a console.
+- In development (×1): not an answer: A status phrase, not a console.
+- Incremental (×1): not an answer: A genre or design term, not a console.
+- India (×1): not an answer: A country, not a console.
+- Indie (×1): not an answer: A category of game developer or game, not a console.
+- Indie Doujin soft (×1): not an answer: A category of game, not a console.
+- Indonesia (×1): not an answer: A country, not a console.
+- Industrial (×1): not an answer: A general term, not a console.
+- Information appliance (×1): not an answer: A general class of device, not a named video game console.
+- Information technology (×1): not an answer: A field of study, not a console.
+- Inno Hit (×1): not an answer: Not a recognised video game console.
+- Integrated circuit (×1): not an answer: A chip component, not a console.
+- Intelligent terminal (×1): not an answer: A general class of computer terminal, not a video game console.
+- Intellivision Sprint (×1): not an answer: Not a recognised console; Intellivision is a console but 'Sprint' is not a model.
+- Inter Electrónica (×1): not an answer: A company name, not a console, and unsure.
+- Interactive fiction (×1): not an answer: A genre of game, not a console.
+- Interactive film (×1): not an answer: A genre of media, not a console.
+- Interactive kiosk (×1): not an answer: A public-access terminal, not a video game console.
+- International (×1): not an answer: A generic word, not a console.
+- Internet (×1): not an answer: A network, not a console.
+- Internet appliance (×1): not an answer: A general class of device, not a video game console.
+- Interplay (×1): not an answer: A game publisher, not a console.
+- Interton (×1): not an answer: A company name that made consoles, not a console itself.
+- Interton VC 4000 (×1): **to the Inbox** as Interton VC 4000 (heisenbug): A real 1978 home video game console from Interton.
+- Interton VC 4000 / 1292 Advanced Programmable Video System (×1): the model's name 'Interton VC 4000' is **in the Inbox only: still rejected in play**: The regional name of the same Interton VC 4000 console.
+- Iran (×1): not an answer: A country, not a console.
+- Ireland (×1): not an answer: A country, not a console.
+- Israel (×1): not an answer: A country, not a video game console.
+- Italy (×1): not an answer: A country, not a video game console.
+- J. C. Penney (×1): not an answer: A department store chain, not a console.
+- JSTOR (×1): not an answer: A digital academic journal archive, not a console.
+- Jack Tramiel (×1): not an answer: A person (Atari and Commodore founder), not a console.
+- Jaguar (×1): the model's name 'Atari Jaguar' is already in the bank: A real 1993 Atari home console, though many players would first think of other brands.
+- Japan (×1): not an answer: A country, not a video game console.
+- Jeu TV (×1): not an answer: A generic French phrase meaning TV game, not a specific named console.
+- Jeu Video (×1): not an answer: A generic French label meaning video game, not a specific named console.
+- Jeu Video Cassette Interchangeables Tele-sports III (×1): not an answer: Cannot verify this as a specific named console.
+- Jeu Video JT 321 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV 1T (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV 2T (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV1V (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV2V (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV402V (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video JV602V (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu Video SD-050S (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu electronic televise TO 2 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu electronic televise TO 3 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeu-Tele Electronique Modèle 7771 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeux TV (×1): not an answer: A generic French phrase meaning TV games, not a specific named console.
+- Jeux Video JV-2701 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeux Video JV-2703 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeux Video JV-2705 (×1): not an answer: Model designation I cannot verify as a specific console.
+- Jeux Video JV-2707 (×1): not an answer: Cannot verify this as a named home or handheld console, so it is excluded when unsure.
+- Jeux video 3011 (×1): not an answer: Cannot verify this as a named home or handheld console, so it is excluded when unsure.
+- Job (×1): not an answer: Not a video game console.
+- Joy-Con (×1): not an answer: Controller accessory for the Switch, not a console.
+- Joystick (×1): not an answer: Generic input device, not a console.
+- Juegos TV color (×1): not an answer: Cannot verify this as a named console, so it is excluded when unsure.
+- K-Mart SC Eight Thousand (×1): not an answer: Cannot verify this as a named console, so it is excluded when unsure.
+- K-Mart TV Electronic S Four Thousand S4000 (×1): not an answer: Cannot verify this as a named console, so it is excluded when unsure.
+- Kaizo (×1): not an answer: A ROM-hack difficulty style, not a console.
+- Kanal 34 (×1): not an answer: Not a video game console.
+- Kart racing (×1): not an answer: A game genre, not a console.
+- Kenya (×1): not an answer: A country, not a console.
+- Kickstarter (×1): not an answer: A crowdfunding website, not a console.
+- Kinect (×1): not an answer: Motion sensor accessory for Xbox, not a console.
+- Kodak Color Film (×1): not an answer: Photographic film, not a console.
+- Koninklijke Philips NV (×1): not an answer: A company, not a console (its consoles are separate answers).
+- Korea (×1): not an answer: A country or region, not a console.
+- LCD (×1): not an answer: A display technology, not a console.
+- LCDs (×1): not an answer: A display technology, not a console.
+- LED (×1): not an answer: A light technology, not a console.
+- LED lights (×1): not an answer: Lighting, not a console.
+- Laptop (×1): not an answer: A PC, which is out of scope.
+- Large (×1): not an answer: Not a console.
+- Larry Kaplan (×1): not an answer: A person (a game developer), not a console.
+- Latency (×1): not an answer: A performance measure, not a console.
+- Latin America (×1): not an answer: A geographic region, not a console.
+- Latin America Brazil (×1): not an answer: A geographic region, not a console.
+- Leader (×1): not an answer: A generic word, not a named console.
+- LeapFrog (×1): not an answer: A toy company; its learning devices are not home or handheld game consoles.
+- Leapfrog (×1): not an answer: A toy company; its learning devices are not home or handheld game consoles.
+- Leapster TV (×1): the model's name 'LeapTV' is already in the bank: A misspelling of LeapTV, LeapFrog's motion-controlled home console from 2013.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a console.
+- Lem 2000 (×1): not an answer: No console by this name is known.
+- Lenovo Legion Go (×1): not an answer: A Windows PC handheld, and PCs are excluded.
+- Less than 100 games released. [ 14 ] (×1): not an answer: A citation fragment, not a console.
+- Level design (×1): not an answer: A game development discipline, not a console.
+- Licensed (×1): not an answer: A generic word, not a console.
+- Life (×1): not an answer: A generic word or game title, not a console.
+- Light Games (×1): not an answer: Not a known console.
+- Light gun (×1): not an answer: A controller accessory, and accessories are excluded.
+- Limited retail software. [ 53 ] (×1): not an answer: A citation fragment, not a console.
+- Linux (×1): not an answer: An operating system, not a console.
+- Linux -based on open source hardware . [ 67 ] (×1): not an answer: A citation fragment, not a console.
+- Linux based handheld (×1): not an answer: A category description, not a named console.
+- List (×1): not an answer: A generic word, not a console.
+- List of best-selling game consoles (×1): not an answer: A Wikipedia article title, not a console.
+- List of best-selling game consoles by region (×1): not an answer: A Wikipedia article title, not a console.
+- List of best-selling video games (×1): not an answer: A Wikipedia article title about games, not a console.
+- List of commercial failures in video game consoles (×1): not an answer: A Wikipedia article title, not a console.
+- List of dedicated consoles (×1): not an answer: A Wikipedia article title, not a console.
+- List of emerging electronics (×1): not an answer: A list heading about electronics in general, not a console.
+- List of first generation home video game consoles (×1): not an answer: A list title, not a named console.
+- List of handheld game consoles (×1): not an answer: A list title, not a named console.
+- List of home video game consoles (×1): not an answer: A list title, not a named console.
+- List of microconsoles (×1): not an answer: A list title, not a named console.
+- List of retro style video game consoles (×1): not an answer: A list title, not a named console.
+- List of video game console emulators (×1): not an answer: A list title for emulation software, not a console.
+- List of video game consoles (×1): not an answer: A list title, not a named console.
+- List of video game consoles List of home video game consoles (×1): not an answer: Two list titles concatenated, not a named console.
+- List of video game genres (×1): not an answer: A list title about genres, not a console.
+- List of video games in development (×1): not an answer: A list title about games, not a console.
+- Lists (×1): not an answer: A generic word, not a console.
+- Lists List of video games in development (×1): not an answer: Concatenated list titles, not a console.
+- Lite (×1): not an answer: Only a suffix in names like DS Lite; no standalone console is called Lite.
+- Lithuania (×1): not an answer: A country, not a console.
+- Looter (×1): not an answer: A game genre term, not a console.
+- Low-power electronics (×1): not an answer: A general engineering topic, not a console.
+- Lunar Lander (×1): not an answer: An arcade game, not a console.
+- MMO oriented handheld (×1): not an answer: A descriptive phrase, not a named console.
+- MMORPG (×1): not an answer: A game genre, not a console.
+- MOBA (×1): not an answer: A game genre, not a console.
+- MP3 (×1): not an answer: An audio file format, not a console.
+- MUD (×1): not an answer: A text-based online game type, not a console.
+- Mac (×1): not an answer: Apple's personal computer line, which is out of scope.
+- Magnavox (×1): not an answer: A manufacturer name; the consoles are named Odyssey, so the bare brand is unsure.
+- Magnavox / Philips (×1): the model's name 'Magnavox Odyssey' is already in the bank: Magnavox Odyssey, the first home console, was also sold as the Philips Odyssey, so both names refer to one console.
+- Mainframe (×1): not an answer: A mainframe is a class of computer, not a video game console.
+- Major appliance (×1): not an answer: Major appliance is a household category and not a video game console.
+- Malaysia (×1): not an answer: Malaysia is a country, not a video game console.
+- Manufacturer (×1): not an answer: Manufacturer is a generic term for a company, not a specific console.
+- Marine electronics (×1): not an answer: Marine electronics is a category of boat equipment, not a video game console.
+- Mario (×1): not an answer: Mario is a video game character and franchise, not a console.
+- Mark III/Master System (×1): the model's name 'Sega Master System' is already in the bank: The Master System was sold as the Mark III in Japan, so both names refer to one home console.
+- Mark IV (×1): not an answer: I am not confident that Mark IV is a named Sega console, so I judge it not a member.
+- Mark V (×1): not an answer: I know of no video game console named Mark V.
+- Mark VI (×1): not an answer: I know of no video game console named Mark VI.
+- Mark VII (×1): not an answer: I know of no video game console named Mark VII.
+- Mark VIII (×1): not an answer: I know of no video game console named Mark VIII.
+- Marksman (×1): not an answer: Marksman is a light gun accessory or game, not a console.
+- Marumé 2000 (×1): not an answer: I cannot identify this as a real video game console.
+- Masocore (×1): not an answer: Masocore is a game genre term, not a console.
+- Masocore Kaizo (×1): not an answer: Masocore Kaizo is a game genre term, not a console.
+- Match Color (×1): not an answer: I cannot identify this as a real video game console.
+- Match I (×1): not an answer: I cannot identify this as a real video game console.
+- Match Junior/Robot (×1): not an answer: I cannot identify this as a real video game console.
+- Match of the Day 2000 (×1): not an answer: This is a TV-related title, not a video game console.
+- Match-three (×1): not an answer: Match-three is a puzzle game genre, not a console.
+- Mattel (×1): not an answer: Mattel is a toy company, not a specific console.
+- Mattel Auto Race (×1): not an answer: Auto Race is a single-game handheld LED toy, not a video game console.
+- Mattel Children's Discovery System (×1): not an answer: I cannot identify this as a real video game console.
+- Mattel Electronics (×1): not an answer: A company that made consoles, not a console itself.
+- Max (×1): not an answer: Not a console I can identify; unsure.
+- Maze (×1): not an answer: Not a console; a game type or word.
+- Mec TV Games TVG 1000 (×1): not an answer: Unsure this is a real console.
+- Mega Drive/Genesis (×1): **to the Inbox** as Mega Drive/Genesis (off-by-one): Sega's 16-bit home console, known regionally as Mega Drive and Genesis.
+- Mega Drive/Genesis Mini (×1): **to the Inbox** as Mega Drive/Genesis Mini (leak): Sega's official mini console based on the Mega Drive, a real home console.
+- Mega Drive/Genesis Sega CD (×1): not an answer: Names the Sega CD add-on, which is an accessory; the console is already covered.
+- Mega Duck/Cougar Boy (×1): the model's name 'Mega Duck' is already in the bank: A real handheld/console by Welback, also sold as Cougar Boy.
+- Mentor Colour TV Game (×1): **to the Inbox** as Mentor Colour TV Game (heisenbug): A real early TV-plugged home console series.
+- Mera-Elzab (×1): not an answer: Unsure this is a console; may be a manufacturer.
+- Meta Quest 3 (×1): not an answer: A standalone VR headset, not a video game console.
+- Meta Quest 3 # (×1): not an answer: Malformed entry; not a console.
+- Metroidvania (×1): not an answer: A game genre, not a console.
+- Mexico (×1): not an answer: A country, not a console.
+- Micro (×1): not an answer: Too vague to be a named console.
+- Micro 10 (×1): not an answer: Not a recognized console; unsure.
+- Micro 14 14NT320 (×1): not an answer: Model-number string not a recognized console.
+- Micro 5500 (×1): not an answer: Not a recognized console; unsure.
+- Micro Genius (×1): not an answer: Unsure this is a home console.
+- Microconsole (×1): not an answer: A generic term, not a named instance.
+- Microconsoles (×1): not an answer: A generic plural, not a named instance.
+- Microcontroller (×1): not an answer: A chip type, not a console.
+- Microserver (×1): not an answer: A server class, not a console.
+- Microsoft (×1): not an answer: A company, not a console.
+- Microsoft Windows (×1): not an answer: An operating system, not a console.
+- Microsoft Windows -based handheld and PC hybrid. [ 74 ] (×1): not an answer: A category description with a citation marker, not a named console.
+- Microwave oven (×1): not an answer: A kitchen appliance, not a video game console.
+- Microwave technology (×1): not an answer: A general technology field, not a video game console.
+- Midrange (×1): not an answer: A computer class term, not a named console.
+- Military electronics (×1): not an answer: A broad field of equipment, not a video game console.
+- Milton Bradley (×1): not an answer: A toy and game company, not a console.
+- Milton Bradley Company (×1): not an answer: A company name, not a console.
+- Milton Bradley Microvision (×1): the model's name 'Microvision' is already in the bank: The 1979 handheld console by Milton Bradley, named here with its manufacturer.
+- Milton-Bradley (×1): not an answer: A company name, not a console.
+- Mini (×1): not an answer: Too vague to identify a specific console.
+- Mini 300 (×1): not an answer: Unclear and not a recognised named console.
+- Mini PC (×1): not an answer: A small personal computer, which is out of scope.
+- Mini TV Game (×1): not an answer: A generic product description, not a specific named console.
+- Minigame (×1): not an answer: A game format, not a console.
+- Minisuper (×1): not an answer: Not a recognised video game console.
+- Minor hardware revisions model "PCH-2000" released in 2013 (×1): not an answer: A description of a hardware revision, not a named console.
+- Mitsubishi (×1): not an answer: A manufacturer, not a console.
+- MoMA Eve (×1): not an answer: Not a recognised video game console.
+- Mobile (×1): not an answer: Too vague to identify a specific console.
+- Mobile data terminal (×1): not an answer: A vehicle communications device, not a video game console.
+- Mobile game (×1): not an answer: A game genre, not a console.
+- Mobile games (×1): not an answer: A game genre, not a console.
+- Mobile phone (×1): not an answer: A phone, not a video game console.
+- Mobile phone Camera (×1): not an answer: A phone camera, not a video game console.
+- Mobile workstation (×1): not an answer: A portable computer class, out of scope.
+- MobyGames game ID (×1): not an answer: A database identifier, not a console.
+- Mod (×1): not an answer: A modification, not a console.
+- Mod.2 (×1): not an answer: Not a console or a recognized product name.
+- Modell 64562 (×1): not an answer: A model number I cannot tie to a known console.
+- Molecular electronics (×1): not an answer: A field of electronics research, not a console.
+- Monochrome display (×1): not an answer: A display type, not a console.
+- Monster-taming (×1): not an answer: A game genre, not a console.
+- Montgomery Ward (×1): not an answer: A retailer, not a console.
+- Monza (×1): not an answer: A motor racing circuit, not a console.
+- Moore's law (×1): not an answer: An observation about transistor density, not a console.
+- Most Exciting Home Video Game (×1): **to the Inbox** as Most Exciting Home Video Game (race): A rebadged home Pong-style console I recall from reference listings, though my confidence is moderate.
+- Most Exciting Home Video Game D-5614 (×1): the model's name 'Most Exciting Home Video Game' is **in the Inbox only: still rejected in play**: A model variant of the same rebadged console, so it counts as the same answer.
+- Most Exciting Home Video Game PP-420 (×1): the model's name 'Most Exciting Home Video Game' is **in the Inbox only: still rejected in play**: A model variant of the same rebadged console, so it counts as the same answer.
+- Most Exciting Home Video Game TVG-201 (×1): the model's name 'Most Exciting Home Video Game' is **in the Inbox only: still rejected in play**: A model variant of the same rebadged console, so it counts as the same answer.
+- Most-played mobile games (×1): not an answer: A category of games, not a console.
+- Motherboard (×1): not an answer: A PC component, which is out of scope.
+- Multi Color 777 (×1): not an answer: A model name I cannot verify as a known console.
+- Multi-Play 3300 (×1): not an answer: A model name I cannot verify as a known console.
+- Multi-Spiel Color (×1): not an answer: A product name I cannot verify as a known console.
+- Multi-TV-Game HF344 (×1): not an answer: A model name I cannot verify as a known console.
+- MultiMediaCards (×1): not an answer: A storage card format, not a console.
+- Multimedia (×1): not an answer: A general concept, not a console.
+- Multiplayer (×1): not an answer: A game mode, not a console.
+- Multiplayer Co-op (×1): not an answer: A game mode, not a console.
+- Multisport TV Game (×1): not an answer: A product name I cannot verify as a known console.
+- Music (×1): not an answer: A generic word, not a console.
+- Music Rhythm (×1): not an answer: A genre or game title, not a console.
+- MusicBrainz instrument (×1): not an answer: A music database term, not a console.
+- N-Gage QD (×1): **to the Inbox** as N-Gage QD (leak): A real Nokia N-Gage revision, a handheld game console from 2004.
+- N-Gage service (×1): not an answer: The online platform, not a console.
+- N/a Custom printed circuit boards Second 1976–1992 Channel F (×1): not an answer: Garbled text, not a clean name for a console.
+- NEC (×1): not an answer: A company name, not a console.
+- NEC PC Engine LT (×1): **to the Inbox** as PC Engine LT (race): A real handheld PC Engine model from NEC, released in 1991.
+- NES-101 (×1): **to the Inbox** as NES-101 (race): A real hardware model of the Nintendo Entertainment System, the top-loading NES.
+- NTL-600 Video T.V. Game (×1): not an answer: Not a console I can verify.
+- NTSC (×1): not an answer: A television broadcast standard, not a console.
+- NV1001 (×1): not an answer: Not a console I can verify.
+- NV404 video game (×1): not an answer: Not a console I can verify.
+- NVidia (×1): not an answer: A GPU and chip company, not a console.
+- Namco (×1): not an answer: A game company, not a console.
+- Name (×1): not an answer: Not a console.
+- Name Of The Game (×1): not an answer: Not a console.
+- Name of the Game II (×1): not an answer: Not a console.
+- Nano (×1): not an answer: Not a console.
+- Nanoelectronics (×1): not an answer: A field of study, not a console.
+- National (×1): not an answer: Too vague, and not a console.
+- National Semiconductor (×1): not an answer: A chip company, not a console.
+- Negative reception (×1): not an answer: Not a console.
+- Neo Geo MVS (×1): not an answer: An arcade board, which is out of scope.
+- Neo Geo Pocket & Neo Geo Pocket Color (×1): **to the Inbox** as Neo Geo Pocket Color (leak): A real handheld console from SNK; the guess names both the original and the Color model.
+- Neo Geo Pocket Color (×1): already added to the Inbox earlier in this run: SNK's 1999 colour handheld, a real named console.
+- Neo Geo line (×1): the model's name 'Neo Geo' is already in the bank: SNK's Neo Geo AES is a real home console family.
+- Nesa Pong (×1): not an answer: Not a recognised console I can verify.
+- Netbook (×1): not an answer: A small laptop class, not a game console.
+- Netherlands (×1): not an answer: A country, not a console.
+- Networking hardware (×1): not an answer: A hardware category, not a console.
+- New 3DS (×1): the model's name 'New Nintendo 3DS' is already in the bank: Nintendo's 2014 revised 3DS model, a real console variant.
+- New Zealand (×1): not an answer: A country, not a console.
+- New games released once per week. [ 96 ] (×1): not an answer: Not a console name; looks like a wiki text fragment.
+- New-Style NES (×1): **to the Inbox** as New-Style NES (heisenbug): Nintendo's official name for the NES-101 top-loader redesign.
+- News (×1): not an answer: Not a console.
+- Nex Playground # (×1): the model's name 'Nex Playground' is already in the bank: Nex Playground is a real motion-gaming console from 2020.
+- Nexus Player (×1): not an answer: Google's Android TV streaming box, not a game console.
+- Nicole 4A8 (×1): not an answer: Not a recognised console I can verify.
+- Nigeria (×1): not an answer: A country, not a console.
+- Nim (×1): not an answer: A mathematical game, not a console.
+- Nintendo (×1): not an answer: A company, not a specific console.
+- Nintendo 3DS 2DS (×1): the model's name 'Nintendo 3DS' is already in the bank: The Nintendo 3DS is a real handheld; the 2DS is a sibling model.
+- Nintendo 3DS XL (×1): **to the Inbox** as Nintendo 3DS XL (leak): A real larger-screen model of the Nintendo 3DS.
+- Nintendo 3DS line (×1): the model's name 'Nintendo 3DS' is already in the bank: The 3DS family is a real handheld console line.
+- Nintendo 64DD (×1): not an answer: A disk drive accessory for the N64, not a console.
+- Nintendo Computer Mah-jong Yakuman (×1): not an answer: A game title, not a console.
+- Nintendo DS DS Lite (×1): the model's name 'Nintendo DS' is already in the bank: The Nintendo DS is a real handheld; the DS Lite is a revision.
+- Nintendo DSi XL (×1): **to the Inbox** as Nintendo DSi XL (leak): A real larger model of the Nintendo DSi handheld.
+- Nintendo Entertainment System NES-101 (×1): the model's name 'Nintendo Entertainment System' is already in the bank: The NES is a real home console; NES-101 is one of its models.
+- Nintendo Game & Watch (×1): **to the Inbox** as Nintendo Game & Watch (leak): Nintendo's handheld LCD game line, a dedicated handheld device that fits the handheld clause.
+- Nintendo Network (×1): not an answer: It is an online service, not a console.
+- Nintendo Switch # (×1): the model's name 'Nintendo Switch' is already in the bank: Nintendo's hybrid home and handheld console released in 2017.
+- Nintendo Switch 2 # (×1): the model's name 'Nintendo Switch 2' is already in the bank: Nintendo's successor to the Switch, released in 2025.
+- Nintendo Switch Lite (×1): **to the Inbox** as Nintendo Switch Lite (leak): A handheld-only model of the Nintendo Switch, a real console variant.
+- Nintendo Switch Online (×1): not an answer: It is a subscription online service, not a console.
+- Nintendo Television (×1): not an answer: Unsure whether this is a real console; not confidently identified.
+- Nintendo optical disc (×1): not an answer: It is a disc format, not a console.
+- Ninth (×1): not an answer: Not a console name.
+- Ninth generation (×1): not an answer: A generation label, not a specific console.
+- Ninth generation of video game consoles (×1): not an answer: A generation label, not a specific console.
+- Nokia (×1): not an answer: A phone company; its N-Gage handheld would need to be named specifically.
+- Nolan Bushnell (×1): not an answer: A person, the founder of Atari, not a console.
+- Non-game (×1): not an answer: Not a console name.
+- Nonlinear (×1): not an answer: Not a console name.
+- Nonlinear Open world (×1): not an answer: Not a console name.
+- Nonviolent (×1): not an answer: Not a console name.
+- North Korea (×1): not an answer: A country, not a console.
+- Northbridge (×1): not an answer: A PC chipset component, which is out of scope.
+- Norway (×1): not an answer: A country, not a console.
+- Nose T' Nose (×1): not an answer: Not a confirmed console name.
+- Notebook (×1): not an answer: A laptop computer, which is out of scope.
+- NovoKit 2015 (×1): not an answer: Unsure whether this is a real console.
+- Nuclear electronics (×1): not an answer: Not a console name.
+- Nuon (×1): **to the Inbox** as Nuon (race): Philips' DVD player platform with game capability, sometimes classed as a console.
+- Nvidia Shield (×1): **to the Inbox** as Nvidia Shield (leak): Nvidia's Android-based Shield handheld and console line is a real, named console.
+- Nvidia Shield TV (×1): **to the Inbox** as Nvidia Shield TV (leak): The Shield TV is a real Nvidia Shield model, so it counts as one console.
+- OC 7000 Bataille de Tanks (×1): not an answer: Unsure whether this is a real named console, so it is not counted.
+- OC4 (×1): not an answer: Unsure whether this is a real named console, so it is not counted.
+- OLED (×1): not an answer: OLED is a display technology, not a console.
+- Occitel (×1): not an answer: Occitel is a manufacturer's name, not a named console.
+- Occitel 003 Jeu Video Modulaire (×1): **to the Inbox** as Occitel 003 Jeu Vidéo Modulaire (heisenbug): A real French Occitel console sold under this name.
+- Oceania (×1): not an answer: Oceania is a region, not a console.
+- Oculus (×1): not an answer: Oculus is a VR headset brand, and VR headsets are not home consoles.
+- Oculus Go (×1): not an answer: The Oculus Go is a standalone VR headset, not a video game console.
+- Oculus Rift (×1): not an answer: The Rift is a PC-tethered VR headset, which is an accessory and out of scope.
+- Odyssee (×1): the model's name 'Magnavox Odyssey' is already in the bank: Odyssée was the French regional name of the Magnavox Odyssey, so it is the same console.
+- Odyssey 100 (×1): **to the Inbox** as Magnavox Odyssey 100 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 2 (×1): the model's name 'Magnavox Odyssey 2' is already in the bank: The Magnavox Odyssey² is a real home console.
+- Odyssey 200 (×1): **to the Inbox** as Magnavox Odyssey 200 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 2000 (×1): **to the Inbox** as Magnavox Odyssey 2000 (heisenbug): A real Magnavox/Philips Odyssey model in the Odyssey line.
+- Odyssey 2001 (×1): **to the Inbox** as Magnavox Odyssey 2001 (heisenbug): A real Magnavox/Philips Odyssey model in the Odyssey line.
+- Odyssey 2100 (×1): **to the Inbox** as Magnavox Odyssey 2100 (heisenbug): A real Magnavox/Philips Odyssey model in the Odyssey line.
+- Odyssey 300 (×1): **to the Inbox** as Magnavox Odyssey 300 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 3000 (×1): **to the Inbox** as Magnavox Odyssey 3000 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 400 (×1): **to the Inbox** as Magnavox Odyssey 400 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 4000 (×1): **to the Inbox** as Magnavox Odyssey 4000 (heisenbug): A real Magnavox/Philips Odyssey model in the Odyssey line.
+- Odyssey 4305 (×1): not an answer: Unsure whether this is a real named console, so it is not counted.
+- Odyssey 500 (×1): **to the Inbox** as Magnavox Odyssey 500 (heisenbug): A real Magnavox Odyssey model in the Odyssey line.
+- Odyssey 5000 (×1): not an answer: Unsure whether this is a real named console, so it is not counted.
+- Odyssey series (×1): the model's name 'Magnavox Odyssey' is already in the bank: The Magnavox Odyssey series was an early home console line, the first commercial one.
+- Olympian 2600 (×1): not an answer: I can't identify a console by this name, so I can't verify it.
+- Olympic Home T.V. Game (×1): not an answer: I can't verify this obscure Pong-style console, so I'm not confident it's real.
+- Olympic Home TV Game (×1): not an answer: I can't verify this obscure Pong-style console, so I'm not confident it's real.
+- OnLive (×1): **to the Inbox** as OnLive (leak): OnLive was a cloud gaming service that also sold the OnLive MicroConsole, a home console.
+- OnLive Game System (×1): **to the Inbox** as OnLive Game System (leak): This is the official name of OnLive's MicroConsole, a small home console for streaming games.
+- One (×1): not an answer: 'One' alone is not a console name; it appears only as part of names like Xbox One.
+- Online console gaming (×1): not an answer: This describes an activity, not a specific console.
+- Online game (×1): not an answer: This describes a type of game, not a console.
+- Online game Browser game (×1): not an answer: This describes a type of game, not a console.
+- Only 3 games released. [ 6 ] (×1): not an answer: This is a citation fragment, not a console name.
+- Only 3 games released. [ 9 ] (×1): not an answer: This is a citation fragment, not a console name.
+- Only 4 games released. [ 4 ] (×1): not an answer: This is a citation fragment, not a console name.
+- Only 6 games released. [ 3 ] (×1): not an answer: This is a citation fragment, not a console name.
+- Open source hardware (×1): not an answer: This is a category of hardware, not a specific console.
+- Open source hardware based on the Arduino hardware platform (×1): not an answer: This is a description, not a specific console name.
+- Open source hardware handheld game console. [ 49 ] (×1): not an answer: This is a description with a citation, not a console name.
+- Open source hardware handheld game console. [ 54 ] (×1): not an answer: This is a description with a citation, not a console name.
+- Open source hardware handheld game console. [ 55 ] (×1): not an answer: This is a description with a citation, not a console name.
+- Open world (×1): not an answer: This is a game design term, not a console.
+- Open-source hardware (×1): not an answer: This is a category of hardware, not a specific console.
+- Optical media (×1): not an answer: This is a storage format, not a console.
+- Optim 600 colour (×1): not an answer: I can't verify this obscure console, so I'm not confident it's real.
+- Optim Sport (×1): not an answer: I can't verify this obscure console, so I'm not confident it's real.
+- Optim Sport "T" TV Sport (×1): not an answer: I can't verify this obscure console, so I'm not confident it's real.
+- Optim Sport T-338 (×1): not an answer: Could not verify it as a real console, so it is treated as unknown.
+- Optim TV Sport TVG-203 (×1): not an answer: Could not verify it as a real console, so it is treated as unknown.
+- Optim TV4+ Four-Way Video Game (×1): not an answer: Could not verify it as a real console, so it is treated as unknown.
+- Optoelectronics (×1): not an answer: A field of electronics, not a console.
+- Organic electronics (×1): not an answer: A field of electronics, not a console.
+- Originally [ note 1 ] (×1): not an answer: Not a console name; it looks like a leftover citation note.
+- Other (×1): not an answer: Not a specific console.
+- Other generation (×1): not an answer: Not a specific console.
+- Other genres (×1): not an answer: Refers to game genres, not a console.
+- Others (×1): not an answer: Not a specific console.
+- Otome (×1): not an answer: A game genre, not a console.
+- Overkal (×1): not an answer: Could not verify it as a real console, so it is treated as unknown.
+- Overview (×1): not an answer: Not a console name.
+- Ośrodek Elektronizacji Gospodarki Narodowej (×1): not an answer: A Polish computing centre, not a console.
+- P/ECE (×1): **to the Inbox** as P/ECE (race): A real handheld console from NEC in Japan, though it is obscure.
+- PAL (×1): not an answer: A TV encoding standard, not a console.
+- PC (×1): not an answer: Personal computers are out of scope.
+- PC Engine LT (×1): already added to the Inbox earlier in this run: A real portable variant of the PC Engine, which counts as a console.
+- PC Engine/TurboGrafx-16 (×1): **to the Inbox** as PC Engine/TurboGrafx-16 (npe): A real home console, with the regional names counting as one answer.
+- PC game (×1): not an answer: Software for PCs, not a console.
+- PC game Linux (×1): not an answer: Software for PCs, not a console.
+- PC-50x (×1): not an answer: A Sharp pocket computer line, not a console.
+- PDA (×1): not an answer: Personal digital assistants are not consoles.
+- PDAs (×1): not an answer: Personal digital assistants are not consoles.
+- PG-7 Programmable TV Games (×1): not an answer: Could not verify it as a real console, so it is treated as unknown.
+- POC-POC 2007 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- PP-150 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-2000 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-790 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-795 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-800 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-820 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-900 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-920 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-920C (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-920D (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-930 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PP-940 (×1): not an answer: Model code I cannot confidently identify as a real console.
+- PSP Go (×1): **to the Inbox** as PSP Go (leak): Sony's smaller PlayStation Portable model, a handheld console variant of the PSP line.
+- PVP (×1): not an answer: Not a console I can confidently identify.
+- Pac-Man (×1): not an answer: A video game franchise, not a console.
+- Paddle (×1): not an answer: A controller accessory, not a console.
+- Paddle IV (×1): not an answer: A controller accessory, not a console.
+- Paddle VI (×1): not an answer: A controller accessory, not a console.
+- Pakistan (×1): not an answer: A country, not a console.
+- Palestra 02 (×1): not an answer: Not a console I can confidently identify.
+- Palmtex Portable Videogame System / Super Micro (×1): **to the Inbox** as Palmtex Super Micro (race): Palmtex's handheld video game system, also sold as the Super Micro; regional names of one console count as one answer.
+- Palmtop PC (×1): not an answer: A computer, which is out of scope.
+- Panasonic (×1): not an answer: A company name, not a specific console.
+- Panasonic Q (×1): **to the Inbox** as Panasonic Q (race): A GameCube-based console sold by Panasonic in Japan with DVD playback.
+- Pandora (×1): **to the Inbox** as Pandora (race): Pandora is a real handheld console (OpenPandora/GamePark), though few players would name it.
+- Panel (×1): not an answer: A generic word, not a console.
+- Panic (×1): not an answer: Panic Inc. is a software company, not a console.
+- Parat TV Sport (×1): **to the Inbox** as Parat TV Sport (heisenbug): A real obscure Pong-style TV game console.
+- Parat XY-4 (×1): not an answer: Unsure it is a real console.
+- Paris Video Couleur CB-812 (×1): not an answer: Unsure it is a real console.
+- Paris Video Sport FY 707 (×1): not an answer: Unsure it is a real console.
+- Parker Brothers (×1): not an answer: A game company, not a console.
+- Part of a series on the (×1): not an answer: Wikipedia fragment, not a console name.
+- Part of the Game Boy line of handheld consoles. [ 1 ] (×1): not an answer: Wikipedia fragment, not a console name.
+- Part of the Neo Geo family of consoles. [ 24 ] (×1): not an answer: Wikipedia fragment, not a console name.
+- Party (×1): not an answer: A generic word, not a console.
+- Pegasus (×1): **to the Inbox** as Pegasus (race): Pegasus is a real NES/Famicom-compatible console.
+- People's Republic of China (×1): not an answer: A country, not a console.
+- Personal (×1): not an answer: A generic word, not a console.
+- Personal Personal super (×1): not an answer: Not a console name.
+- Personal computer (×1): not an answer: A PC, which is out of scope.
+- Personal digital assistant (×1): not an answer: A device category, not a console.
+- Personal super (×1): not an answer: Not a console name.
+- Personalized (×1): not an answer: A generic word, not a console.
+- Persuasive (×1): not an answer: A generic word, not a console.
+- Phablet (×1): not an answer: A phone category, not a console.
+- Philco (×1): not an answer: A radio/TV maker, not a specific console.
+- Philippines (×1): not an answer: A country, not a console.
+- Philips (×1): not an answer: A company name, not a specific console.
+- Philips Tele-Game ES 2201 (×1): **to the Inbox** as Philips Tele-Game ES 2201 (heisenbug): A real Philips Tele-Game home console model from the late 1970s.
+- Photography (×1): not an answer: A photography discipline, not a console.
+- Photonics (×1): not an answer: A field of optics and light technology, not a console.
+- Picture Processing Unit (×1): not an answer: A graphics chip concept (the NES PPU is a chip), not a console.
+- Piezotronics (×1): not an answer: A field of piezoelectric electronics, not a console.
+- Pinball (×1): not an answer: A type of arcade-style game, not a console.
+- Pippin (×1): the model's name 'Apple Pippin' is already in the bank: A real Apple and Bandai home console from 1996.
+- Pistol TV Game-1160 (×1): not an answer: Unsure whether this is a real console.
+- Pizza box (×1): not an answer: A joke about a console's shape, not a named console.
+- Planned obsolescence (×1): not an answer: A business strategy concept, not a console.
+- Platform (×1): not an answer: A generic term for a game platform, not a named console.
+- Platform fighter (×1): not an answer: A game genre, not a console.
+- Platformer (×1): not an answer: A game genre, not a console.
+- Platformer Endless runner (×1): not an answer: Game genres, not a console.
+- Platforms (×1): not an answer: A generic plural term, not a named console.
+- Play-O-Tronic (×1): not an answer: Unsure whether this is a real console.
+- PlayStation 2 PSX (×1): not an answer: Ambiguous: PSX is a nickname for the original PlayStation, conflicting with the PlayStation 2 label.
+- PlayStation 4 # (×1): the model's name 'PlayStation 4' is already in the bank: A real Sony home console; the trailing symbol is noise.
+- PlayStation 4 Pro (×1): **to the Inbox** as PlayStation 4 Pro (leak): A real mid-generation Sony console model.
+- PlayStation 5 # (×1): the model's name 'PlayStation 5' is already in the bank: A real Sony home console; the trailing symbol is noise.
+- PlayStation 5 Digital Edition (×1): **to the Inbox** as PlayStation 5 Digital Edition (race): A real disc-less model of the PlayStation 5.
+- PlayStation 5 Pro (×1): **to the Inbox** as PlayStation 5 Pro (leak): A real higher-end model of the PlayStation 5, released in 2024.
+- PlayStation Move (×1): not an answer: A motion-control accessory, not a console.
+- PlayStation Network (×1): not an answer: An online service, not a console.
+- PlayStation Now (×1): not an answer: A game streaming service, not a console.
+- PlayStation VR (×1): not an answer: It is a headset accessory for PlayStation consoles, not a console, and accessories are out.
+- Player modes (×1): not an answer: This is a generic term for game modes, not a console.
+- Playmaster (×1): not an answer: No known home or handheld console has this name.
+- Plays (×1): not an answer: This is a verb fragment, not a console name.
+- Plays MultiMediaCards (×1): not an answer: This describes a function, not a console name.
+- Plays ROM cartridges [ 1 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays ROM cartridges [ 14 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays ROM cartridges [ 17 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays SD cards . [ 48 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays a number of licensed Sega games (×1): not an answer: This is a description, not a console name.
+- Plays digital games via internal memory or SD cards . [ 3 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays digital games via internet download from PC . [ 29 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays digital games via internet download. [ 56 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays digital games via internet download. [ 57 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays game downloaded through the Google Play store [ 72 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays games from ROM cartridges . [ 33 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges . [ 1 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges . [ 18 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges . [ 22 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges . [ 24 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges . [ 3 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges [ 18 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plays monochrome games from ROM cartridges [ 3 ] (×1): not an answer: This is a descriptive footnote fragment, not a console name.
+- Plovdiv (×1): not an answer: This is a city in Bulgaria, not a console.
+- Plug (×1): not an answer: This is a generic word with no matching console.
+- Plug It in & Play TV Games (×1): **to the Inbox** as Plug It In & Play TV Games (heisenbug): A real plug-and-play dedicated TV game console, sold by Ronco around 2005.
+- Pocket (×1): not an answer: Too ambiguous to name one console; it could mean Game Boy Pocket or Analogue Pocket.
+- PocketStation (×1): not an answer: A memory-card accessory for the PlayStation, not a standalone console.
+- Poland (×1): not an answer: A country, not a video game console.
+- Polish People's Republic (×1): not an answer: A former country, not a video game console.
+- Polistil (×1): not an answer: An Italian toy company; I know of no console under this name.
+- Polygame Tele-Match (×1): not an answer: I am unsure this is a real console, so I am marking it false.
+- Pong (×1): **to the Inbox** as Pong (npe): Atari's Pong home console is a well-known dedicated console.
+- Pong & Tank (×1): **to the Inbox** as Pong & Tank (race): A Pong-family dedicated home console with a tank game, sold under Atari/Sears branding; I am not fully certain.
+- Pong Doubles (×1): **to the Inbox** as Pong Doubles (race): A Pong-family dedicated home console sold under Sears Tele-Games branding; I am not fully certain.
+- Poppy 9015 (×1): not an answer: I know of no console by this name.
+- Portable (×1): not an answer: A generic word, not a named console.
+- Portable data terminal (×1): not an answer: A generic device category, not a video game console.
+- Portable media player (×1): not an answer: A generic device category, not a video game console.
+- Portals (×1): not an answer: Not a console; it is a generic word or a game title.
+- Power electronics (×1): not an answer: A field of electrical engineering, not a console.
+- Power supply (×1): not an answer: A hardware component, not a console.
+- PowerPC (×1): not an answer: A processor architecture, not a console.
+- Printed electronics (×1): not an answer: A field of electronics manufacturing, not a console.
+- Pro-Sports TVG-1001 (×1): not an answer: I know of no console by this model number.
+- Producer (×1): not an answer: A job title, not a console.
+- Production (×1): not an answer: A generic word, not a console.
+- Professional eletronics (×1): not an answer: A misspelling of a generic phrase, not a named console.
+- Program 2000 SD-05 (×1): not an answer: I know of no console by this model number.
+- Programaster (×1): not an answer: A joke word, not a console.
+- Programaster 1125 (×1): not an answer: No console by this name is known to me, so I can't confirm it is a real named device.
+- Programmable (×1): not an answer: A generic word, not a named console.
+- Programmable 2003 (×1): not an answer: Not a recognized named console; I can't verify it.
+- Programmable TV Game (×1): not an answer: A generic label used for many unrelated clones, not one named console.
+- Programmable TV Game 501 (×1): not an answer: Not a recognized named console; I can't verify it.
+- Programmable TV Game Console Y-1160 (×1): not an answer: Not a recognized named console; I can't verify it.
+- Programmable TV-Game Console SD-050 / SD-05 / SD-050S (×1): not an answer: Model numbers I can't verify as a specific named console.
+- Programmable TV-Game Console SD-090 (×1): not an answer: Model number I can't verify as a specific named console.
+- Programmable TV-game TVG-050C (×1): not an answer: Model number I can't verify as a specific named console.
+- Programmable TVGame SD-050C (×1): not an answer: Model number I can't verify as a specific named console.
+- Programmable Video Console XK-4000 (×1): not an answer: Not a recognized named console; I can't verify it.
+- Programmable Video Game System (×1): not an answer: A generic description, not a single named console.
+- Programmable tele-sports III (×1): not an answer: Not a recognized named console; I can't verify it.
+- Programmer (×1): not an answer: A generic word for a person or tool, not a console.
+- Programming (×1): not an answer: A general activity, not a console.
+- Programming Engine (×1): not an answer: Not a recognized console name; PC Engine is the real name.
+- Public (×1): not an answer: Not a console.
+- Puzzle (×1): not an answer: A game genre, not a console.
+- QD (×1): not an answer: Not a recognized console name.
+- QWERTY (×1): not an answer: A keyboard layout, not a console.
+- Quantum electronics (×1): not an answer: A physics field, not a console.
+- Quest 2 (×1): not an answer: Meta Quest 2 is a VR headset, not a home or handheld video game console.
+- R-1800 (×1): not an answer: Not a recognized named console; I can't verify it.
+- R-250 Color TV game (×1): not an answer: Not a recognized named console; I can't verify it.
+- RCA (×1): not an answer: A manufacturer name; its console is the RCA Studio II, which the guess doesn't name.
+- RCA Nuon (×1): **to the Inbox** as RCA Nuon (race): Nuon was a home DVD-player-and-game console built by VM Labs and sold under RCA's name.
+- RDI Halcyon (×1): **to the Inbox** as RDI Halcyon (heisenbug): Halcyon was a laserdisc-based home video game console from Research Dimensions Inc. in the early 1980s.
+- RG351 (×1): the model's name 'Anbernic RG351' is **in the Inbox only: still rejected in play**: The Anbernic RG351 is a retro handheld gaming console for emulation.
+- RG552 (×1): the model's name 'Anbernic RG552' is **in the Inbox only: still rejected in play**: The Anbernic RG552 is a dual-screen retro handheld gaming console.
+- ROG Ally (×1): not an answer: It is a Windows handheld gaming PC, which the prompt excludes.
+- ROG Xbox Ally (×1): not an answer: It is a Windows handheld PC carrying the Xbox brand, not a dedicated console.
+- ROM cartridge (×1): not an answer: A ROM cartridge is a storage medium, not a console.
+- ROM cartridges (×1): not an answer: ROM cartridges are storage media, not a console.
+- ROM hack (×1): not an answer: A ROM hack is a modified game file, not a console.
+- ROM image (×1): not an answer: A ROM image is a game data file, not a console.
+- RTS (×1): not an answer: RTS is a game genre, not a console.
+- RTT (×1): not an answer: RTT is a networking or timing term, not a console.
+- RX-78 (×1): not an answer: RX-78 is a Gundam mecha model, not a console.
+- Racing (×1): not an answer: Racing is a game genre, not a console.
+- Racing Kart racing (×1): not an answer: This is a game genre phrase, not a console.
+- Rack (×1): not an answer: A rack is server or equipment hardware, not a console.
+- Rack Blade server (×1): not an answer: A rack blade server is data-centre hardware, not a console.
+- Radar (×1): not an answer: Radar is a detection system, not a console.
+- Radar and Radio navigation (×1): not an answer: This is a navigation technology phrase, not a console.
+- Radeon 680M (×1): not an answer: The Radeon 680M is an integrated GPU, not a console.
+- Radio (×1): not an answer: Radio is a broadcast technology, not a console.
+- Radio electronics (×1): not an answer: This is a field of electronics, not a console.
+- Radio navigation (×1): not an answer: This is a navigation technique, not a console.
+- RadioShack (×1): not an answer: RadioShack is an electronics retailer, not a console.
+- Radiola (×1): not an answer: Radiola is a radio receiver brand, not a console.
+- Radofin (×1): not an answer: Unsure whether this is a real console or brand, so it is marked false.
+- Rail (×1): not an answer: Not a video game console.
+- Rally (×1): not an answer: Not a video game console.
+- Rally IV (×1): not an answer: Not a video game console.
+- Rally X (×1): not an answer: Arcade game by Namco, not a console.
+- Ralph H. Baer (×1): not an answer: A person (inventor), not a console.
+- Random-access memory (×1): not an answer: A computer memory type, not a console.
+- Razer Forge TV (×1): **to the Inbox** as Razer Forge TV (race): Real Android TV-based game console from Razer (2014), though obscure.
+- Real-time (×1): not an answer: A computing term, not a console.
+- Reality Labs (×1): not an answer: A Meta division, not a console.
+- Red Ring of Death (×1): not an answer: A hardware failure on the Xbox 360, not a console.
+- References [ edit ] Handheld game consoles Anbernic RG351 (×1): not an answer: Scraped page text rather than a clean name, so it is marked false.
+- Refrigerator (×1): not an answer: Not a video game console.
+- Related (×1): not an answer: Not a video game console.
+- Related Adaptations History Behavioral effects (×1): not an answer: Scraped text, not a console.
+- Related technologies (×1): not an answer: Not a specific console.
+- Remake (×1): not an answer: A game type, not a console.
+- Retro style console (×1): not an answer: A generic description, not a named console.
+- Retro style video game consoles (×1): not an answer: A generic description, not a named console.
+- Rhythm (×1): not an answer: A game genre, not a console.
+- Rich client (×1): not an answer: A software architecture term, not a console.
+- Richin Pong (×1): not an answer: Unrecognized, so it is marked false.
+- Robot 4302 (×1): not an answer: Unrecognized and not a known console.
+- Robot or Robot OC 5000 (×1): not an answer: Unrecognized and not a known console.
+- Robotic vacuum cleaner (×1): not an answer: A household appliance, not a console.
+- Roguelike (×1): not an answer: A game genre, not a console.
+- Roguelike deck-building (×1): not an answer: A game genre, not a console.
+- Role-playing (×1): not an answer: A game genre, not a console.
+- Role-playing Action (×1): not an answer: A game genre, not a console.
+- Roughly 1,500 games released. [ 33 ] (×1): not an answer: A copied citation fragment, not a console name.
+- Roughly 10–12 games were released. [ 2 ] (×1): not an answer: A copied citation fragment, not a console name.
+- Rugged (×1): not an answer: An adjective, not a console.
+- Rugged Rugged smartphone (×1): not an answer: A phone category with a repeated word, not a console.
+- Rugged smartphone (×1): not an answer: A phone category, not a console.
+- Russia (×1): not an answer: A country, not a console.
+- S60 (×1): not an answer: A Nokia smartphone platform, not a console.
+- SD card (×1): not an answer: A storage medium, not a console.
+- SD cards (×1): not an answer: A storage medium, not a console.
+- SD-01 (×1): not an answer: Not confidently identified as a real console.
+- SD-019 (×1): not an answer: Not confidently identified as a real console.
+- SD-023C Tank Battle (×1): not an answer: Not confidently identified as a real console.
+- SD-04 (×1): not an answer: Not confidently identified as a real console.
+- SD-040F (×1): not an answer: Not confidently identified as a real console.
+- SD-05 (×1): not an answer: Not confidently identified as a real console.
+- SD-05 Programmable TV-game (×1): not an answer: Not confidently identified as a real console.
+- SD-050 (×1): not an answer: Not confidently identified as a real console.
+- SD-050 Programmable Video Game (×1): not an answer: Not confidently identified as a real console.
+- SD-050F (×1): not an answer: Not confidently identified as a real console.
+- SD-050S color (×1): not an answer: Not confidently identified as a real console.
+- SD-061 (×1): not an answer: Not confidently identified as a real console.
+- SD-062 TV-18 (×1): not an answer: Not a recognised video game console name.
+- SD-070 (×1): not an answer: Not a recognised video game console name.
+- SD-081 (×1): not an answer: Not a recognised video game console name.
+- SNK (×1): not an answer: A company name, not a console.
+- SNK Neo Geo Pocket (×1): the model's name 'Neo Geo Pocket' is already in the bank: SNK's handheld console, usually called Neo Geo Pocket.
+- SNK Playmore (×1): not an answer: A company name, not a console.
+- SNS-101 (×1): not an answer: A hardware model code, not a console name.
+- SP (×1): not an answer: Ambiguous model suffix, not a console name on its own.
+- SSD (×1): not an answer: A storage device, not a console.
+- Saft (×1): not an answer: A battery manufacturer, not a console.
+- Salora (×1): not an answer: An electronics company, not a console.
+- Samsung Electronics (×1): not an answer: A company name, not a console.
+- Samurai Shodown V Special (×1): not an answer: A video game, not a console.
+- Sandbox (×1): not an answer: A generic term, not a console.
+- Sanders Associates (×1): not an answer: A company that built a prototype, not a console.
+- Sanyo (×1): not an answer: A company name, not a console.
+- Sci-fi (×1): not an answer: A genre, not a console.
+- Scientific (×1): not an answer: Not a console name.
+- Sears (×1): not an answer: A retailer, not a console.
+- Secam Systeme Vidéo Cassettes (×1): not an answer: A video format expansion, not a console.
+- Second (×1): not an answer: Not a console name.
+- Second generation (×1): not an answer: A generation label, not a console.
+- Second generation of video game consoles (×1): not an answer: A category description, not a console.
+- See notes (×1): not an answer: Not a console name.
+- Sega (×1): not an answer: A company name, not a console.
+- Sega 's second and last traditional handheld (×1): the model's name 'Sega Game Gear' is already in the bank: Sega's 1990 color handheld, generally its last traditional portable console.
+- Sega 32X (×1): not an answer: It is an add-on for the Mega Drive, not a standalone console.
+- Sega CD (×1): not an answer: It is a CD-ROM add-on for the Mega Drive, not a standalone console.
+- Sega CD/Mega-CD (×1): not an answer: It is a CD-ROM add-on for the Mega Drive, not a standalone console.
+- Sega Mark III/Master System (×1): the model's name 'Sega Master System' is already in the bank: Sega's 8-bit home console, released as the Mark III in Japan.
+- Sega Nomad (×1): **to the Inbox** as Sega Nomad (leak): A 1995 portable version of the Mega Drive, sold as a handheld console.
+- Select-A-Game (×1): not an answer: Unsure it is a real named video game console.
+- Select-A-Game Machine (×1): not an answer: Unsure it is a real named video game console.
+- Sennheiser (×1): not an answer: A headphone and audio company, not a console.
+- Series of low end handhelds (×1): not an answer: A vague description, not a named console.
+- Serious (×1): not an answer: Not a console name.
+- Serious Art (×1): not an answer: Not a console name.
+- Server (×1): not an answer: A server is not a home or handheld console.
+- Server Home server (×1): not an answer: A server is not a home or handheld console.
+- Services (×1): not an answer: Not a console name.
+- Seventh (×1): not an answer: A generation number, not a console.
+- Seventh generation (×1): not an answer: A generation of consoles, not a single console.
+- Seventh generation of video game consoles (×1): not an answer: A generation of consoles, not a single console.
+- Sexual (×1): not an answer: Not a console name.
+- Sexual Eroge (×1): not an answer: A game genre, not a console.
+- Sharp (×1): not an answer: A company name, not a specific console.
+- Sharp Corporation (×1): not an answer: A company, not a specific console.
+- Sheff (×1): not an answer: Not a console name.
+- Sheff & Eddy 1999 (×1): not an answer: Not a console name.
+- Shield Portable (×1): the model's name 'Nvidia Shield Portable' is already in the bank: NVIDIA's 2013 Android handheld, marketed as a gaming console.
+- Shield Tablet (×1): not an answer: It is an Android tablet, not a home or handheld video game console.
+- Shoot 'em up (×1): not an answer: It is a game genre, not a console.
+- Shoot 'em up Bullet hell (×1): not an answer: It is a game subgenre, not a console.
+- Shooter (×1): not an answer: It is a game genre, not a console.
+- Side-scrolling (×1): not an answer: It is a game design term, not a console.
+- Siemens (×1): not an answer: It is a company that made no video game console.
+- Siftable (×1): not an answer: It is a research project of tangible blocks, not a video game console.
+- Sim racing (×1): not an answer: It is a game genre, not a console.
+- Simon (×1): not an answer: It is an electronic tabletop memory game, not a video game console.
+- Simulation (×1): not an answer: It is a game genre, not a console.
+- Simulation Sports (×1): not an answer: It is a game genre, not a console.
+- Simulator (×1): not an answer: It is a game genre or device category, not a specific console.
+- Singapore (×1): not an answer: It is a country, not a console.
+- Single-board (×1): not an answer: It is a hardware form factor, not a console.
+- Single-board Computer-on-module (×1): not an answer: It is a hardware form factor, not a console.
+- Single-player (×1): not an answer: It is a game mode, not a console.
+- Sixplay (×1): not an answer: I cannot identify it as a real video game console.
+- Sixth (×1): not an answer: It is an ordinal, not a console name.
+- Sixth generation (×1): not an answer: It is a console generation, not a specific console.
+- Sixth generation of video game consoles (×1): not an answer: It is a category of consoles, not a specific console.
+- Slovenia (×1): not an answer: It is a country, not a console.
+- Small appliance (×1): not an answer: It is a product category, not a console.
+- Small form factor (×1): not an answer: It is a hardware form factor, not a console.
+- Small form factor Mini PC (×1): not an answer: It is a PC, which is excluded from the answers.
+- Smart TV (×1): not an answer: It is a television, not a video game console.
+- Smart band (×1): not an answer: A wearable fitness tracker, not a video game console.
+- Smart ring (×1): not an answer: A wearable accessory, not a video game console.
+- Smart speaker (×1): not an answer: A voice-assistant audio device, not a video game console.
+- SmartMedia (×1): not an answer: A flash memory card format, not a video game console.
+- Smartbook (×1): not an answer: A laptop-style computing device, not a video game console.
+- Smartdust (×1): not an answer: A concept for tiny sensor motes, not a video game console.
+- Smartglasses (×1): not an answer: A wearable device category, not a video game console.
+- Smartphone (×1): not an answer: A general device category, not a named video game console.
+- Smartphone Foldable (×1): not an answer: A phone form factor, not a video game console.
+- Smartwatch (×1): not an answer: A wearable device category, not a video game console.
+- Snake (×1): not an answer: A video game, not a console.
+- Social (×1): not an answer: Not a video game console.
+- Social network (×1): not an answer: A type of online service, not a video game console.
+- Social-network game (×1): not an answer: A game genre, not a video game console.
+- Socrates (×1): not an answer: A philosopher, not a video game console.
+- Sokoban-like (×1): not an answer: A puzzle game genre, not a video game console.
+- Solitaire (×1): not an answer: A card game, not a video game console.
+- Sonic the Hedgehog (×1): not an answer: A video game franchise, not a console.
+- Sony (×1): not an answer: A company, not a specific video game console.
+- Sony Computer Entertainment (×1): not an answer: A company division, not a specific video game console.
+- Soulslike (×1): not an answer: A game genre, not a video game console.
+- South Africa (×1): not an answer: A country, not a video game console.
+- South Korea (×1): not an answer: A country, not a video game console.
+- Southbridge (×1): not an answer: A motherboard chipset component, not a video game console.
+- Soviet Union (×1): not an answer: A former country, not a video game console.
+- Space (×1): not an answer: A generic word, not a named video game console.
+- Space Invaders (×1): not an answer: A video game title, not a console.
+- Spacewar! (×1): not an answer: An early computer game, not a console.
+- Spain (×1): not an answer: A country, not a console.
+- Spectrum 6 (×1): not an answer: Not a console I can verify; unsure.
+- Spintronics (×1): not an answer: A field of electronics, not a console.
+- Sport (×1): not an answer: Too generic to identify a specific console.
+- Sport King Model-101 (×1): not an answer: Not a console I can verify; unsure.
+- Sport King Model-103 (×1): not an answer: Not a console I can verify; unsure.
+- Sport TG 20 (×1): not an answer: Not a console I can verify; unsure.
+- Sport TV Game Colour TG-0062 (×1): not an answer: Not a console I can verify; unsure.
+- Sport TV Game monochrome (×1): not an answer: Too generic to identify a specific console; unsure.
+- Sport-Action TV Game (×1): not an answer: Not a console I can verify; unsure.
+- Sportfun TV game (×1): not an answer: Not a console I can verify; unsure.
+- Sportrama 8 (×1): not an answer: Not a console I can verify; unsure.
+- Sportron 101 (×1): not an answer: Not a console I can verify; unsure.
+- Sportronic (×1): not an answer: Not a console I can verify; unsure.
+- Sports (×1): not an answer: Too generic to identify a specific console.
+- Sports Centre 5000 Colour (×1): not an answer: Not a console I can verify; unsure.
+- Sports Centre 6000 (×1): not an answer: Not a console I can verify; unsure.
+- Sports-Action TV Game 922 (×1): not an answer: Not a console I can verify; unsure.
+- Sportsman (×1): not an answer: Too generic to identify a specific console; unsure.
+- Sportsman 2001 (×1): not an answer: Not a console I can verify; unsure.
+- Sportsman T101 (×1): not an answer: Not a console I can verify; unsure.
+- Sportstron TV-Game (×1): not an answer: Not a console I can verify; unsure.
+- Sportsworld (×1): not an answer: Not a console I can confirm; unsure.
+- Sportwatch (×1): not an answer: Not a console I can confirm; unsure.
+- Stadia (×1): **to the Inbox** as Stadia (leak): Google's cloud gaming console with its own controller, launched 2019 and discontinued 2023.
+- Stadium 4002 (×1): not an answer: Not a console I can confirm; unsure.
+- Stadium BW-11 (×1): not an answer: Not a console I can confirm; unsure.
+- Stadium C-4003 (×1): not an answer: Not a console I can confirm; unsure.
+- Stadium Colour C-22 (×1): not an answer: Not a console I can confirm; unsure.
+- Standard TV game (×1): not an answer: A generic term, not a named console.
+- Star Fox (×1): not an answer: A video game series, not a console.
+- Starex 501 Jeux video (×1): not an answer: Not a console I can confirm; unsure.
+- Starex 502 Jeux video (×1): not an answer: Not a console I can confirm; unsure.
+- Static (×1): not an answer: Not a console; a general term.
+- Stealth (×1): not an answer: Not a console; a game genre or term.
+- Steam (×1): not an answer: Valve's PC game store and software platform, not a console.
+- Steam Deck (×1): not an answer: A handheld gaming PC running SteamOS, which falls under the PC exclusion.
+- Steam Machine (×1): not an answer: Valve's PC-based living-room device, which falls under the PC exclusion.
+- Steam Machines (×1): not an answer: Plural of Steam Machine, which is PC-based and excluded.
+- Stick PC (×1): not an answer: A PC on a stick, excluded as a PC.
+- Strategy (×1): not an answer: A game genre, not a console.
+- Strika (×1): not an answer: Not a console I can confirm; unsure.
+- Strika 2 (×1): not an answer: Not a console I can confirm; unsure.
+- Strong Sport TV Game (×1): not an answer: Not a console I can confirm; unsure.
+- Submarine (×1): not an answer: Not a console; an unrelated object.
+- Subnotebook (×1): not an answer: A laptop class, excluded as a PC.
+- Subnotebook Netbook (×1): not an answer: A laptop class, excluded as a PC.
+- Successor to the GP2X . [ 54 ] (×1): not an answer: A description of a console rather than a name, with stray reference text.
+- Successor to the GP2X Wiz [ 57 ] (×1): not an answer: A description of a console rather than a name, with stray reference text.
+- Successor to the GP32 (×1): not an answer: A description of a console rather than a name.
+- Super (×1): not an answer: An incomplete fragment that names no specific console.
+- Super Color Video X (×1): not an answer: Not a console I can confirm exists.
+- Super Color Volley X (×1): not an answer: Not a console I can confirm exists.
+- Super FX (×1): not an answer: A coprocessor chip for the SNES, not a console.
+- Super Famicom Naizou TV SF1 (×1): **to the Inbox** as Super Famicom Naizou TV SF1 (race): A built-in-TV Super Famicom model, a rare variant of the Super Famicom console.
+- Super Famicom/Super NES (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: Regional names of the same console, Super Famicom and SNES.
+- Super Famicom/Super Nintendo Entertainment System (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: Regional names of the same console, Super Famicom and SNES.
+- Super Micro (×1): not an answer: Supermicro is a server hardware company, not a console.
+- Super NES CD-ROM (×1): not an answer: A cancelled CD add-on, and accessories are excluded.
+- Super Nintendo Entertainment System SNS-101 (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The SNES with its US model number appended, so it is the same console.
+- Super Pong (×1): not an answer: Not a console I can confirm exists.
+- Super Pong PRO-AM (×1): not an answer: Not a console I can confirm exists.
+- Super Pong PRO-AM Ten (×1): not an answer: Not a console I can confirm exists.
+- Super Pong Ten (×1): not an answer: Not a console I can confirm exists.
+- Super Pro (×1): not an answer: Not a console I can confirm exists.
+- Super Tele-sport (×1): not an answer: Not a console I can confirm exists.
+- SuperFX (×1): not an answer: A coprocessor chip for the SNES, not a console.
+- Supermini (×1): not an answer: Not a console I can confirm exists.
+- Superscore (×1): not an answer: Not a console I can confirm exists.
+- Supersports TV game (×1): not an answer: Not a console I can confirm exists.
+- Superstar (×1): not an answer: Not a console I can confirm exists.
+- Surface (×1): not an answer: Microsoft Surface is a tablet/PC line, which is excluded.
+- Survival (×1): not an answer: A genre, not a console.
+- Survival Battle royale (×1): not an answer: A game genre, not a console.
+- Survival horror (×1): not an answer: A game genre, not a console.
+- Sweden (×1): not an answer: A country, not a console.
+- Switch Lite (×1): the model's name 'Nintendo Switch Lite' is **in the Inbox only: still rejected in play**: A real handheld variant of the Nintendo Switch console.
+- Switzerland (×1): not an answer: A country, not a console.
+- T-106C (×1): not an answer: Not a console I can confirm exists.
+- T-338 (×1): not an answer: Not a console I can confirm exists.
+- T-338 TV game (×1): not an answer: Not a console I can confirm exists.
+- T-800 (×1): not an answer: A Terminator character, not a console.
+- T-800C (×1): not an answer: Not a console I can confirm exists.
+- T-800C colour TV game (×1): not an answer: Not a console I can confirm exists.
+- T-802 (×1): not an answer: Not a console I can confirm exists.
+- T-802C colour TV game (×1): not an answer: Not a console I can confirm exists.
+- T-900 TV. GAME (×1): not an answer: Not a console I can confirm exists.
+- T.U.G (×1): not an answer: Not a console I can confirm exists.
+- T.V. Game (×1): not an answer: A generic term, not a named console.
+- T.V. Games TVG-821 (×1): not an answer: Not a console I can confirm exists.
+- T.V. Sport / Video Action (×1): not an answer: Not a console I can confirm exists.
+- T1 Tank Heroique (×1): not an answer: Not a console I can confirm exists.
+- TBS (×1): not an answer: Not a console I can confirm exists.
+- TBT (×1): not an answer: Not a console I can confirm exists.
+- TBT Artillery (×1): not an answer: Not a console I can confirm exists.
+- TC 4000 Programmable video computer system (×1): not an answer: Not a console I can confirm exists.
+- TECNO Pocket Go (×1): not an answer: Not a console I can confirm exists.
+- TG-621 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- TG100 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- TJ-141 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- TPS (×1): not an answer: Not a console I can verify; the abbreviation is too ambiguous to match a specific system.
+- TV 18 Color (×1): not an answer: Cannot verify this as a documented console name.
+- TV 2018 Color (×1): not an answer: Cannot verify this as a documented console name.
+- TV Action Color 100 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Action Color 200 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Baseball (×1): not an answer: Cannot verify this as a documented console; it reads as a game title.
+- TV Block (×1): not an answer: Cannot verify this as a documented console; it reads as a game title.
+- TV Bol (×1): not an answer: Cannot verify this as a documented console name.
+- TV Challenger Series 2000 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Challenger Series 3000 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Colour Game PP-150C Giocattolo (×1): not an answer: Cannot verify this as a documented console; the 'Giocattolo' (toy) suffix suggests an obscure toy-market unit.
+- TV Colour Game T-104C (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun (×1): not an answer: Cannot verify this as a single documented console; it is a generic product line name.
+- TV Fun 301 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 401 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 401A (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 405a (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 406 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 442 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 444 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 801 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun 901 (×1): not an answer: Cannot verify this as a documented console name.
+- TV Fun Color Model 501 (×1): **to the Inbox** as TV Fun Color Model 501 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Color Model 601 (×1): **to the Inbox** as TV Fun Color Model 601 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Color Model 602 (×1): **to the Inbox** as TV Fun Color Model 602 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Color Model 701 (×1): **to the Inbox** as TV Fun Color Model 701 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Color Model 902 (×1): **to the Inbox** as TV Fun Color Model 902 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Match 405 (×1): **to the Inbox** as TV Fun Match 405 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Fun Sportsarama 402 (×1): **to the Inbox** as TV Fun Sportsarama 402 (heisenbug): A obscure dedicated TV game console from the TV Fun line.
+- TV Game (×1): not an answer: Too generic to name one specific console.
+- TV Game 2001 (×1): not an answer: Unsure this is a real named console.
+- TV Game AU-807 (×1): not an answer: Unsure this is a real named console.
+- TV Game Adman 2000 (×1): not an answer: Unsure this is a real named console.
+- TV Game C-2200 (×1): not an answer: Unsure this is a real named console.
+- TV Game C-3000 (×1): not an answer: Unsure this is a real named console.
+- TV Game Centre (×1): not an answer: Unsure this is a real named console.
+- TV Game EP 460 (×1): not an answer: Unsure this is a real named console.
+- TV Game EP460 (×1): not an answer: Unsure this is a real named console.
+- TV Game EP500 (×1): not an answer: Unsure this is a real named console.
+- TV Game EP800 (×1): not an answer: Unsure this is a real named console.
+- TV Game H-915 (×1): not an answer: Unsure this is a real named console.
+- TV Game H-925 (×1): not an answer: Unsure this is a real named console.
+- TV Game HVG-220 (×1): not an answer: Unsure this is a real named console.
+- TV Game PP-150 Giocattolo (×1): not an answer: Unsure this is a real named console.
+- TV Game Programmable (×1): not an answer: Generic descriptor, not a named console.
+- TV Game R-1800 (×1): not an answer: Unsure this is a real named console.
+- TV Game System 10 (×1): not an answer: Unsure this is a real named console.
+- TV Game T-338 (×1): not an answer: I cannot verify this as a named console, so I treat it as unsure.
+- TV Game T-800 (×1): not an answer: I cannot verify this as a named console; the T-800 name is better known as a Terminator character.
+- TV Game TG-621 (×1): not an answer: I cannot verify this model as a named console.
+- TV Game TVG-621 (×1): not an answer: I cannot verify this model as a named console.
+- TV Game TVG-901 (×1): not an answer: I cannot verify this model as a named console.
+- TV Game TVG-96 Coleur (×1): not an answer: I cannot verify this model as a named console.
+- TV Game Y-1170 (×1): not an answer: I cannot verify this model as a named console.
+- TV Game-programmable SD-070 (×1): not an answer: I cannot verify this model as a named console.
+- TV Games (×1): not an answer: This is a generic description of a category, not a named console.
+- TV Games Model 100 TV Spiel (×1): not an answer: I cannot verify this as a named console.
+- TV Games TVS-5 (×1): not an answer: I cannot verify this model as a named console.
+- TV Gaming Unit (×1): not an answer: This is a generic description, not a named console.
+- TV JACK 1000 (×1): not an answer: I cannot verify this model as a named console.
+- TV JACK 1200 (×1): not an answer: I cannot verify this model as a named console.
+- TV JACK 1500 (×1): not an answer: I cannot verify this model as a named console.
+- TV JACK 2500 (×1): not an answer: I cannot verify this model as a named console.
+- TV JACK 3000 (×1): not an answer: I cannot verify this model as a named console.
+- TV JACK 5000 (×1): not an answer: I cannot verify this model as a named console.
+- TV Jogo 10 (×1): not an answer: I cannot verify this as a named console; TV Jogo is a generic Portuguese term for TV game.
+- TV Jogo 3 (×1): not an answer: I cannot verify this as a named console; TV Jogo is a generic Portuguese term.
+- TV Jogo 4 (×1): not an answer: I cannot verify this as a named console; TV Jogo is a generic Portuguese term.
+- TV Jogo Formula 1 (×1): not an answer: I cannot verify this as a named console.
+- TV Master 4 plus 2 (×1): not an answer: I cannot verify this as a named console.
+- TV Master MK 10 (×1): not an answer: I cannot verify this model as a named console.
+- TV Master MK 6 (×1): not an answer: I cannot verify this model as a named console.
+- TV Master MK 8 (×1): **to the Inbox** as TV Master Mk 8 (heisenbug): A TV Master dedicated console variant sold under the TV Master line.
+- TV Master Mark II (×1): **to the Inbox** as TV Master Mark II (race): A TV Master dedicated console variant sold under the TV Master line.
+- TV Master Mk IV (×1): **to the Inbox** as TV Master Mk IV (heisenbug): A TV Master dedicated console variant sold under the TV Master line.
+- TV Multi-Spiel (×1): **to the Inbox** as TV Multi-Spiel (heisenbug): A plug-and-play TV game console sold in European markets under this name.
+- TV Scoreboard (×1): **to the Inbox** as TV Scoreboard (race): A dedicated TV game console line sold under this name.
+- TV Scoreboard 60-3051 (×1): **to the Inbox** as TV Scoreboard 60-3051 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3052 (×1): **to the Inbox** as TV Scoreboard 60-3052 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3055 (×1): **to the Inbox** as TV Scoreboard 60-3055 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3056 (×1): **to the Inbox** as TV Scoreboard 60-3056 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3057 (×1): **to the Inbox** as TV Scoreboard 60-3057 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3060 (×1): **to the Inbox** as TV Scoreboard 60-3060 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-3061 (×1): **to the Inbox** as TV Scoreboard 60-3061 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-9001 (×1): **to the Inbox** as TV Scoreboard 60-9001 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 60-9005 (×1): **to the Inbox** as TV Scoreboard 60-9005 (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Scoreboard 888G (×1): **to the Inbox** as TV Scoreboard 888G (heisenbug): A TV Scoreboard dedicated console model number.
+- TV Spel AU-807 (×1): **to the Inbox** as TV Spel AU-807 (heisenbug): A TV Spel plug-and-play console model sold in Scandinavian markets.
+- TV Spel T-338 (×1): **to the Inbox** as TV Spel T-338 (heisenbug): A TV Spel plug-and-play console model sold in Scandinavian markets.
+- TV Spiel Color SD-050 (×1): **to the Inbox** as TV Spiel Color SD-050 (heisenbug): A TV Spiel plug-and-play console model sold in German-speaking markets.
+- TV Sport (×1): **to the Inbox** as TV Sport (race): A dedicated TV sports game console line sold under this name.
+- TV Sport 1004 (×1): **to the Inbox** as TV Sport 1004 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 2002 (×1): **to the Inbox** as TV Sport 2002 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 2004 (×1): **to the Inbox** as TV Sport 2004 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 3006 (×1): **to the Inbox** as TV Sport 3006 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 4010 (×1): **to the Inbox** as TV Sport 4010 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 5010 (×1): **to the Inbox** as TV Sport 5010 (heisenbug): A TV Sport dedicated console model number.
+- TV Sport 825 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sport EP-800 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sport Games EP800 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sport mark I (×1): not an answer: Unable to verify a named home console by this name.
+- TV Sports (×1): not an answer: Generic name, not verifiably one specific named console.
+- TV Sports 812 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports DX-702 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports SD-04 46 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports SD-045 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports Star Model-105 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports TG-621 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV Sports TG-721 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV VADER (×1): not an answer: Appears to be a joke or misspelling, not a console.
+- TV game (×1): not an answer: Generic term for video games on a TV, not one named console.
+- TV game AU-708 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV game T-338 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV game TV-9010-C (×1): not an answer: Unable to verify a named home console by this model number.
+- TV game color Adman 3000 (×1): not an answer: Unable to verify a named home console by this model name.
+- TV games (×1): not an answer: Generic plural term, not one named console.
+- TV hra XD 8001 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV with Pong console (×1): not an answer: A description of a device type, not a named console.
+- TV-10 Color (×1): not an answer: Unable to verify a named home console by this model name.
+- TV-18 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV-9005 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV-9010 (×1): not an answer: Unable to verify a named home console by this model number.
+- TV-9010-C (×1): not an answer: I can't confirm a named home console by this designation.
+- TV-G (×1): not an answer: Too generic to identify a specific named console.
+- TV-Game Fernseh Spiel TVG-4 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Games 007 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Games LU-009 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Jogo Canal 14 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Multi Spiel 2004 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Multi-Spiel (×1): not an answer: Generic German phrase, not a specific named console.
+- TV-Multi-Spiel 4014 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Multi-spiel 2006 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Ping-Pong (×1): not an answer: Generic name for many Pong-style units, not a specific named console.
+- TV-Player 1 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Player II (×1): not an answer: I can't confirm a named console under this label.
+- TV-Spiel 1004 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Spiel Color 1 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Spiel Color 2 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Spill (×1): not an answer: Generic Norwegian phrase meaning TV game, not a specific console.
+- TV-Sport 2001 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sport 6002 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sport GX4 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sports 77 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sports 801 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sports 802 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Sports 813 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Super Sport 1006 (×1): not an answer: I can't confirm a named console under this label.
+- TV-Tron (×1): not an answer: I can't confirm it as a named console from a reliable reference.
+- TV-game programmable SD-070C Sport (×1): not an answer: Unverified model designation for an unbranded plug-and-play unit, not a named console I can cite.
+- TV4+ Four-Way Video Game (×1): not an answer: Descriptive product label, not a verifiable named console.
+- TV8 Sports (×1): not an answer: Unverified product label, not a named console I can cite.
+- TVG 070C (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 101-4 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 102-4 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 2006 TV Games (×1): not an answer: Unverified product label, not a named console I can cite.
+- TVG 201-4 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 202-4 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 204-4 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 268-8 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 3000 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 4010-6 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 468-10 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 4711-5 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG 846CP (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG SD-1 (×1): not an answer: Unverified model designation, not a named console I can cite.
+- TVG-10 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-1199 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-201 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-203 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-204 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-205 (×1): not an answer: Unverified model number for a generic TV game unit.
+- TVG-205 colour (×1): not an answer: Unverified model number with a descriptor, not a named console I can cite.
+- TVG-209 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-209-4 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-288A (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-3 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-4 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-406-6 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-468-10 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-500 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-6 Color TV game (×1): **to the Inbox** as Nintendo Color TV-Game 6 (race): A real Nintendo home console in the Color TV-Game line, obscure but identifiable.
+- TVG-621 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-801 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-846CP (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-8610 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-8610C (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-868 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-872 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-888 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-SD-01 (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVG-SD-01-8 Color (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- TVS-4 Electronic (×1): not an answer: Model-number identifier I cannot confidently tie to a specific console.
+- Tablet (×1): not an answer: A generic device category, not a named video game console.
+- Tabletop (×1): not an answer: A generic category of games or devices, not a named video game console.
+- Tactical (×1): not an answer: A generic adjective, not a console.
+- Tactical Extraction (×1): not an answer: A game title or genre phrase, not a console.
+- Tactical RPG (×1): not an answer: A game genre, not a console.
+- Taiwan (×1): not an answer: A country, not a console.
+- Takatoku Toys (×1): not an answer: A toy company, not a console.
+- Talent TV & Pong set (×1): **to the Inbox** as Talent TV Pong (race): A dedicated Pong-style home TV game console sold under the Talent name.
+- Tampere (×1): not an answer: A Finnish city.
+- Tandy Corporation (×1): not an answer: A company, not a console.
+- Tandy Memorex Video Information System (×1): **to the Inbox** as Tandy Memorex VIS (leak): The Video Information System was a home video console-style system sold by Tandy and Memorex in the 1980s.
+- Tandy/Radio Shack (×1): not an answer: A retail company, not a console.
+- Tank Battle (×1): not an answer: Ambiguous as a title; not confidently a specific console name.
+- Tank Battle TV Game H-7 (×1): **to the Inbox** as Tank Battle TV Game H-7 (heisenbug): A dedicated TV game console model from the 1970s era of standalone home games.
+- Tank II (×1): not an answer: Unsure whether this names a console rather than a game.
+- Technologically similar to the Game Boy . [ 18 ] (×1): not an answer: A citation fragment, not a console name.
+- Technologically similar to the original Game Boy . [ 21 ] (×1): not an answer: A citation fragment, not a console name.
+- Tecno Mobile (×1): not an answer: A phone maker, not a console.
+- Tectoy (×1): not an answer: A Brazilian company, not a console.
+- Ted Dabney (×1): not an answer: A person (Atari co-founder), not a console.
+- Tele Match 4 (×1): **to the Inbox** as Tele-Match 4 (heisenbug): A Telematch-series dedicated home game console.
+- Tele Pong (×1): **to the Inbox** as Tele-Pong (race): A Pong-clone dedicated home console.
+- Tele Pong IV (×1): **to the Inbox** as Tele-Pong IV (heisenbug): A numbered Tele-Pong dedicated home console model.
+- Tele Spiel 1 (×1): **to the Inbox** as Tele-Spiel 1 (race): A Tele-Spiel dedicated home TV game console.
+- Tele jeu 6000 (×1): **to the Inbox** as Tele-Jeu 6000 (heisenbug): A French Tele-Jeu dedicated home console model.
+- Tele-Action mini GMT513 (×1): **to the Inbox** as Tele-Action mini GMT513 (heisenbug): A Tele-Action dedicated home TV game console model.
+- Tele-Ball (×1): **to the Inbox** as Tele-Ball (race): A Tele-Ball dedicated home TV game console.
+- Tele-Ball II (×1): **to the Inbox** as Tele-Ball II (heisenbug): A numbered Tele-Ball dedicated home console model.
+- Tele-Ball III (×1): **to the Inbox** as Tele-Ball III (heisenbug): A numbered Tele-Ball dedicated home console model.
+- Tele-Ball IV (×1): **to the Inbox** as Tele-Ball IV (heisenbug): A numbered Tele-Ball dedicated home console model.
+- Tele-Ball IX (×1): not an answer: Not confident this is a documented console model.
+- Tele-Ball V (×1): not an answer: Not confident this is a documented console model.
+- Tele-Ball VI (×1): not an answer: Not confident this is a documented console model.
+- Tele-Ball VII (×1): not an answer: Not confident this is a documented console model.
+- Tele-Ball VIII (×1): not an answer: Not confident this is a documented console model.
+- Tele-Cassetten-Game Color (×1): not an answer: Not confident this is a documented console model.
+- Tele-Games 80007 (×1): not an answer: Not confident this is a documented console model.
+- Tele-Games Gunslinger II (×1): **to the Inbox** as Tele-Games Gunslinger II (heisenbug): A Sears Tele-Games dedicated console model with a light-gun shooting game.
+- Tele-Games Hockey-Jokari (×1): **to the Inbox** as Tele-Games Hockey-Jokari (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Hockey-Pong (×1): **to the Inbox** as Tele-Games Hockey-Pong (race): A Sears Tele-Games dedicated home console built on the Pong design.
+- Tele-Games Hockey-Tennis (×1): **to the Inbox** as Tele-Games Hockey-Tennis (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Hockey-Tennis II (×1): **to the Inbox** as Tele-Games Hockey-Tennis II (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Hockey-Tennis III (×1): **to the Inbox** as Tele-Games Hockey-Tennis III (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Motocross Sports Center IV (×1): not an answer: Not confident this is a documented console model.
+- Tele-Games Pinball Breakaway (×1): **to the Inbox** as Tele-Games Pinball Breakaway (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Pong (×1): **to the Inbox** as Tele-Games Pong (leak): A Sears Tele-Games dedicated home console of the original Pong style.
+- Tele-Games Pong IV (×1): **to the Inbox** as Tele-Games Pong IV (race): A Sears Tele-Games dedicated home console from the Pong family.
+- Tele-Games Pong Sports II (×1): **to the Inbox** as Tele-Games Pong Sports II (race): A Sears Tele-Games dedicated home console from the Pong family.
+- Tele-Games Pong Sports IV (×1): **to the Inbox** as Tele-Games Pong Sports IV (race): A Sears Tele-Games dedicated home console from the Pong family.
+- Tele-Games Speedway (×1): **to the Inbox** as Tele-Games Speedway (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Speedway IV (×1): **to the Inbox** as Tele-Games Speedway IV (heisenbug): A Sears Tele-Games dedicated home console model.
+- Tele-Games Speedway S-100 (×1): not an answer: Not confident this is a documented console model.
+- Tele-Games Super Pong (×1): **to the Inbox** as Tele-Games Super Pong (race): A Sears Tele-Games dedicated home console from the Pong family.
+- Tele-Games Super Pong IV (×1): **to the Inbox** as Tele-Games Super Pong IV (race): A Sears Tele-Games dedicated home console from the Pong family.
+- Tele-Jeux TJ-140 (×1): not an answer: Not confident this is a documented console model.
+- Tele-Juego (×1): **to the Inbox** as Tele-Juego (race): Spanish-market Pong-era home console brand, referenced in retro console histories.
+- Tele-Juego Color-10 (×1): **to the Inbox** as Tele-Juego Color-10 (heisenbug): Model variant of the Tele-Juego console line.
+- Tele-Juego Color-4 (×1): **to the Inbox** as Tele-Juego Color-4 (heisenbug): Model variant of the Tele-Juego console line.
+- Tele-Match (×1): **to the Inbox** as Tele-Match (race): Early European home video game console line, referenced in retro console histories.
+- Tele-Match 4 (×1): already added to the Inbox earlier in this run: Model variant of the Tele-Match console line.
+- Tele-Match 4000 (×1): **to the Inbox** as Tele-Match 4000 (heisenbug): Model variant of the Tele-Match console line.
+- Tele-Match 6000 (×1): **to the Inbox** as Tele-Match 6000 (heisenbug): Model variant of the Tele-Match console line.
+- Tele-Match Cassette (×1): **to the Inbox** as Tele-Match Cassette (heisenbug): Cassette-based model of the Tele-Match console line.
+- Tele-Match Cassette 1 (×1): **to the Inbox** as Tele-Match Cassette 1 (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Cassette 2 (×1): **to the Inbox** as Tele-Match Cassette 2 (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Cassette 3 (×1): **to the Inbox** as Tele-Match Cassette 3 (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Cassette 4 (×1): **to the Inbox** as Tele-Match Cassette 4 (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Cassette B (×1): **to the Inbox** as Tele-Match Cassette B (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Cassette C (×1): **to the Inbox** as Tele-Match Cassette C (heisenbug): Model variant of the Tele-Match Cassette line.
+- Tele-Match Color (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Match Color R (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Match Concert Hall IV (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multi Play (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay 4000 (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay 6000 (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay 8000 (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay L (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay R (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Multiplay SR (×1): not an answer: Not confidently identifiable as a real named console.
+- Tele-Spiel ES 2201 (×1): **to the Inbox** as Tele-Spiel ES 2201 (heisenbug): Model of the Tele-Spiel series of early European home video game consoles.
+- Tele-Spiel ES 2203 Las Vegas (×1): **to the Inbox** as Tele-Spiel ES 2203 Las Vegas (race): A real Ruhrtaler-era German Tele-Spiel console from the ES 2201-2220 series.
+- Tele-Spiel ES 2204 (×1): **to the Inbox** as Tele-Spiel ES 2204 (heisenbug): A real model in the Tele-Spiel ES 2201-2220 series.
+- Tele-Spiel ES 2207 Travemünde (×1): **to the Inbox** as Tele-Spiel ES 2207 Travemünde (heisenbug): A real Travemünde-edition Tele-Spiel console in the ES 2201-2220 series.
+- Tele-Spiel ES 2208 Las Vegas super color (×1): **to the Inbox** as Tele-Spiel ES 2208 Las Vegas Super Color (race): A real Super Color variant of the Tele-Spiel Las Vegas console.
+- Tele-Spiel ES 2218 Las Vegas (×1): **to the Inbox** as Tele-Spiel ES 2218 Las Vegas (race): A real Tele-Spiel Las Vegas model in the ES 2201-2220 series.
+- Tele-Sports (×1): not an answer: Not verified as a real console.
+- Tele-Sports 6 (×1): not an answer: Not verified as a real console.
+- Tele-Sports IV (×1): not an answer: Not verified as a real console.
+- Tele-Sports Mini (×1): not an answer: Not verified as a real console.
+- Tele-Tainment (×1): not an answer: Not verified as a real console.
+- Tele-Tainment II (×1): not an answer: Not verified as a real console.
+- Tele-spiel 9009 (×1): not an answer: Not verified as a real console.
+- Tele-sports IV (×1): not an answer: Not verified as a real console.
+- Tele-sports mini (×1): not an answer: Not verified as a real console.
+- Tele-sports mini TV Game (×1): not an answer: Not verified as a real console.
+- Teleball-Cassetten-System II (×1): **to the Inbox** as Teleball Cassetten System II (heisenbug): A real German cassette-based video game system from the early console era.
+- Teleclick (×1): not an answer: Not verified as a real console.
+- Telecourt HVG-110 (×1): not an answer: Not verified as a real console.
+- Telecourt HVG-220 (×1): not an answer: Not verified as a real console.
+- Teleflipper (×1): not an answer: Not verified as a real console.
+- Telegame 2001 (×1): not an answer: Not verified as a real console.
+- Telegame 4002 (×1): not an answer: Not verified as a real console.
+- Telegioca match 1 (×1): not an answer: Not verified as a real console.
+- Telegioco (×1): **to the Inbox** as Telegioco (heisenbug): A real Italian Pong-era home console brand/line.
+- Telegioco Color (×1): **to the Inbox** as Telegioco Color (heisenbug): A real colour variant in the Italian Telegioco line.
+- Telegol (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telegol 2 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telegun (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telejeu 6 jeux SD 017F (×1): **to the Inbox** as Telejeu 6 jeux SD 017F (heisenbug): A French Telejeu TV game console model with a specific SD number.
+- Telejeu SD-043 (×1): **to the Inbox** as Telejeu SD-043 (heisenbug): A Telejeu TV game console model in the French Telejeu line.
+- Telejogo Super Motocross (×1): **to the Inbox** as Telejogo Super Motocross (heisenbug): A Brazilian Telejogo TV game console model with a motocross variant.
+- Telejuego (×1): not an answer: Generic Spanish term for a TV game, not a specific named console.
+- Telelude NB2 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telemaster T-1000 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telemaster T-1200 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telemaster T-800 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telematch (×1): already added to the Inbox earlier in this run: A known brand of 1970s-80s Pong-style home TV game consoles.
+- Telematch Junior (×1): **to the Inbox** as Telematch Junior (heisenbug): A Telematch-line home TV game console model.
+- Telematch Nuclear (×1): **to the Inbox** as Telematch Nuclear (heisenbug): A Telematch-line home TV game console model.
+- Telematch TV Sports Color video game (×1): **to the Inbox** as Telematch TV Sports Color (heisenbug): A Telematch-line home TV sports game console model.
+- Telephone (×1): not an answer: A telephone, not a video game console.
+- Teleplay (×1): **to the Inbox** as Teleplay (race): A known brand of home TV game consoles from the Pong-clone era.
+- Telescore 751 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telescore 752 (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telespiel TVS-6 (×1): **to the Inbox** as Telespiel TVS-6 (heisenbug): A German Telespiel TV game console model.
+- Telespo (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telespo Junior (×1): not an answer: Not a console I can confidently identify as a real named device.
+- Telesport (×1): **to the Inbox** as Telesport (race): A known name for early home TV game consoles.
+- Telesport 10 (×1): **to the Inbox** as Telesport 10 (heisenbug): A Telesport-line home TV game console model.
+- Telesport 5 juegos (×1): **to the Inbox** as Telesport 5 juegos (heisenbug): A Spanish-market Telesport home TV game console model with five games.
+- Telesport Color 6 juegos (×1): not an answer: Not confident this is a real named console.
+- Telesport TV Games (×1): not an answer: Not confident this is a real named console.
+- Telestars (×1): not an answer: Not a known console name; likely a misspelling of Telstar, not a separate entry.
+- Teletenis Compact Color Video Game (×1): not an answer: Not confident this is a real named console.
+- Teletenis Mini (×1): not an answer: Not confident this is a real named console.
+- Teletenis Multijuegos (×1): not an answer: Not confident this is a real named console.
+- Teletenis compact (×1): not an answer: Not confident this is a real named console.
+- Teletrans TV Sport (×1): not an answer: Not confident this is a real named console.
+- Television (×1): not an answer: Generic word, not a specific console name.
+- Television Computer Game 3300R (×1): not an answer: Not confident this is a real named console.
+- Television Interface Adaptor (×1): not an answer: This is the TIA chip name in Atari hardware, not a console.
+- Television Tennis (×1): not an answer: Generic description of Pong-style games, not a specific console.
+- Televízny tenis (×1): not an answer: Slovak for 'TV tennis', a generic description rather than a named console.
+- Telstar (×1): **to the Inbox** as Telstar (leak): Coleco Telstar was a 1970s home console series.
+- Telstar Alpha (×1): **to the Inbox** as Telstar Alpha (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Arcade (×1): **to the Inbox** as Telstar Arcade (race): A model in Coleco's Telstar home console line.
+- Telstar Classic (×1): **to the Inbox** as Telstar Classic (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Colormatic (×1): **to the Inbox** as Telstar Colormatic (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Colortron (×1): **to the Inbox** as Telstar Colortron (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Deluxe (×1): **to the Inbox** as Telstar Deluxe (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Galaxy (×1): **to the Inbox** as Telstar Galaxy (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Gemini (×1): **to the Inbox** as Telstar Gemini (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Marksman (×1): **to the Inbox** as Telstar Marksman (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Ranger (×1): **to the Inbox** as Telstar Ranger (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Regent (×1): **to the Inbox** as Telstar Regent (heisenbug): A model in Coleco's Telstar home console line.
+- Telstar Sportsman (×1): **to the Inbox** as Telstar Sportsman (heisenbug): A 1970s Telstar-branded Pong-style home console.
+- Tengen (×1): not an answer: Tengen was a publisher label for Atari Games, not a console.
+- Terahertz technology (×1): not an answer: A radiation frequency band, not a console.
+- Tesla (×1): not an answer: A car and energy company, not a console.
+- Testing (×1): not an answer: A generic word, not a console.
+- Tetris (×1): not an answer: A video game, not a console.
+- Texas Instruments (×1): not an answer: A company; its TI-99/4A was a home computer, which is out of scope.
+- Text-based (×1): not an answer: A description of games, not a console.
+- Thailand (×1): not an answer: A country, not a console.
+- The 3DO Company (×1): not an answer: A company; the 3DO console itself is a different answer.
+- The Charger (×1): not an answer: Not a console I can confirm.
+- The Legend of Zelda (×1): not an answer: A game franchise, not a console.
+- The New York Times (×1): not an answer: A newspaper, not a console.
+- The Rise And Fall Of The Dreamcast (×1): not an answer: A book or documentary title, not a console.
+- The Sears Tele-Games version (×1): the model's name 'Sears Tele-Games' is already in the bank: A regional or retailer name for Atari's Pong-based home consoles sold by Sears.
+- The Slammer (×1): not an answer: Not a console I can confirm.
+- The Video Games Museum system ID (×1): not an answer: A website database identifier, not a console.
+- The original version of Home PONG (×1): the model's name 'Home Pong' is **in the Inbox only: still rejected in play**: Atari's 1975 home console, the original Home Pong system.
+- Themes (×1): not an answer: A generic word, not a console.
+- Thin client (×1): not an answer: A networking architecture term, not a console.
+- Third (×1): not an answer: An ordinal, not a console.
+- Third generation (×1): not an answer: A generation category, not a specific console.
+- Third generation of video game consoles (×1): not an answer: A generation category, not a specific console.
+- Tic Tac Toe (×1): not an answer: A pencil-and-paper game, not a console.
+- Tiger (×1): the model's name 'Tiger Game.com' is already in the bank: Tiger Electronics' 1997 handheld console, the Game.com.
+- Tiger Electronics (×1): not an answer: A toy and electronics company, not a console; its Game.com handheld is a console but the company name is not one.
+- Tiger Telematics (×1): not an answer: The company behind the Gizmondo, not a console itself.
+- Tile-matching (×1): not an answer: A game genre, not a console.
+- Time management (×1): not an answer: A game genre, not a console.
+- Timeline (×1): not an answer: A board game, not a console.
+- Timeline of arcade video game history (×1): not an answer: An article title, not a console.
+- Tokyo Colour 4 (×1): not an answer: Not a console I can confirm.
+- Tommo (×1): not an answer: A company name, and unsure of any console by this name.
+- Tomy (×1): not an answer: A toy company; its Tutor is a computer, and the company name is not a console.
+- Toshiba (×1): not an answer: A electronics company, not a console.
+- Total sales (×1): not an answer: Not a console.
+- Tournament 100 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 1000 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 102 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 150 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 200 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 2000 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 2501 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament 6 Colour TV Game (×1): not an answer: Unsure whether this is a real console name.
+- Tournament Colour Programmable 5000 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament Colour Programmable TV Game 2000 (×1): not an answer: Unsure whether this is a real console name.
+- Tournament II De Luxe (×1): not an answer: Unsure whether this is a real console name.
+- Tournament III (×1): not an answer: Unsure whether this is a real console name.
+- Tournament IV (×1): not an answer: Unsure whether this is a real console name.
+- Tournament Mini (×1): not an answer: Unsure whether this is a real console name.
+- Tournament TV Game Electronic (×1): not an answer: Not a recognisable console name; unsure it exists.
+- Tournament Ten (×1): not an answer: Not a recognisable console name; unsure it exists.
+- Tovertafel (×1): not an answer: A Dutch interactive projection table for dementia care, not a home or handheld video game console.
+- Tower (×1): not an answer: Not a console; a generic word or game-type term.
+- Tower defense (×1): not an answer: A game genre, not a console.
+- Toys-to-life (×1): not an answer: A game category, not a console.
+- Train (×1): not an answer: Not a console; a generic word or game-type term.
+- Triple Challenge 7701 (×1): not an answer: Not a recognisable console name; unsure it exists.
+- Turkey (×1): not an answer: A country, not a console.
+- Turn-based (×1): not an answer: A game design term, not a console.
+- Twin Famicom (×1): **to the Inbox** as Twin Famicom (race): Sharp's 1988 Japanese Famicom variant with the Disk System built in, a real home console.
+- Twin-stick (×1): not an answer: A controller layout, not a console.
+- Twitch (×1): not an answer: A streaming service, not a console.
+- Typing (×1): not an answer: A generic activity or game type, not a console.
+- Télélude (×1): **to the Inbox** as Télélude (heisenbug): A 1970s French home video game console sold in France, though I am not fully certain of the details.
+- U.S. Dollars (×1): not an answer: A currency, not a console.
+- UK (×1): not an answer: A country, not a console.
+- UMD (×1): not an answer: Universal Media Disc, a storage medium for the PSP, not a console.
+- USA (×1): not an answer: A country, not a console.
+- USA by year (×1): not an answer: Not a console.
+- USB (×1): not an answer: A connection standard, not a console.
+- USB-B (×1): not an answer: A connector type, not a console.
+- UVL game ID (×1): not an answer: Not a console; a generic identifier term.
+- Ukraine (×1): not an answer: A country, not a console.
+- Ultra Pong (×1): not an answer: Not a recognisable console name; unsure it exists.
+- Ultra Pong Doubles (×1): **to the Inbox** as Ultra Pong Doubles (race): A dedicated tabletop Pong-style home console.
+- Ultra-mobile PC (×1): not an answer: A portable computer, not a video game console.
+- Unisonic (×1): **to the Inbox** as Unisonic (leak): A US company that made home video game consoles such as the Champion 2711.
+- Unisonic Products Corporation (×1): not an answer: A company name, not a console.
+- Unisonic series (×1): not an answer: A product line label, not a specific console.
+- United Arab Emirates (×1): not an answer: A country, not a console.
+- United Kingdom (×1): not an answer: A country, not a console.
+- United States (×1): not an answer: A country, not a console.
+- United States Census (×1): not an answer: A government census, not a console.
+- Universal Media Disc (×1): not an answer: A storage media format, not a console.
+- Universal Media Discs (×1): not an answer: A storage media format, not a console.
+- Universal Tele-Play (×1): not an answer: Not a console I can confirm.
+- Unlockable game (×1): not an answer: A game feature description, not a console.
+- Used two hot swappable lithium-ion batteries (×1): not an answer: A description of a battery feature, not a console name.
+- Uses Windows 11 operating system (×1): not an answer: A description of an OS, not a console name.
+- Uses Windows 11 operating system [ 97 ] (×1): not an answer: A description of an OS with a citation marker, not a console name.
+- V.Motion (×1): not an answer: A motion-sensing accessory for the V.Smile, not a console.
+- V.Smile & V.Motion (×1): the model's name 'V.Smile' is already in the bank: Names the VTech V.Smile console, with its V.Motion accessory added.
+- V.Smile Pocket (×1): **to the Inbox** as V.Smile Pocket (race): A handheld learning console made by VTech.
+- VFD (×1): not an answer: Vacuum fluorescent display, a display technology, not a console.
+- VG-6512 BW (×1): not an answer: A model number I cannot confirm as a console.
+- VMU (×1): not an answer: Visual Memory Unit, a Dreamcast accessory, not a console.
+- VR headset (×1): not an answer: A display accessory, not a console.
+- VTech (×1): not an answer: A company name, not a console.
+- Valve Corporation (×1): not an answer: A company name, not a console.
+- Vanguard (×1): not an answer: Vanguard is an Atari arcade shooter title, not a console.
+- Variety (×1): not an answer: Not a video game console.
+- Varius~Play (×1): not an answer: No known console by this name; unsure.
+- Vehicle (×1): not an answer: Generic word, not a console.
+- Vehicular combat (×1): not an answer: A game genre, not a console.
+- Venezuela (×1): not an answer: A country, not a console.
+- Vertically scrolling (×1): not an answer: A game design term, not a console.
+- Video 2000 (×1): not an answer: Philips Video 2000 is a videocassette format, not a game console.
+- Video 2400 (×1): not an answer: No known console by this name; unsure.
+- Video Action (×1): not an answer: Unsure whether this is a documented console line.
+- Video Action IV Indy 500 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Action TV Game 1000 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Action TVG-9000 Grand Prix 77 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Action VA-II (×1): not an answer: Unsure whether this is a documented console model.
+- Video Action VA-III (×1): not an answer: Unsure whether this is a documented console model.
+- Video Attack 7 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Attack TG-7800 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Ball Game Kit (×1): not an answer: Unsure whether this is a documented console; likely not.
+- Video Cassette Rock (×1): not an answer: Not a video game console.
+- Video Computer Games (×1): not an answer: Generic phrase, not a named console.
+- Video Entertainment Unit (×1): not an answer: Generic phrase, not a named console.
+- Video Esport (×1): not an answer: No known console by this name; unsure.
+- Video Game (×1): not an answer: Generic term, not a named console.
+- Video Game D-5614 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Game HI-1012 (×1): not an answer: Unsure whether this is a documented console model.
+- Video Game History Foundation Library subject ID (×1): not an answer: A library catalogue identifier, not a console.
+- Video Game TVG 204-4 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-202 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-203 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-204 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-5000 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-610 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Game TVG-8000 Champion 77 (×1): not an answer: Unrecognised model name; not a known console.
+- Video Game Tank-Battle (×1): not an answer: Appears to be a game title, not a console.
+- Video Game VG-104 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Games V.G.2 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Gun (×1): not an answer: A light gun accessory, not a console.
+- Video Juego Color (×1): not an answer: Unrecognised name; not a known console.
+- Video Match (×1): not an answer: Unrecognised name; not a known console.
+- Video Olympiad (×1): not an answer: Unrecognised name; not a known console.
+- Video Olympiad Colorama (×1): not an answer: Unrecognised name; not a known console.
+- Video Pinball (×1): not an answer: A game title, not a console.
+- Video Pinball C-380 (×1): not an answer: A game title with model code, not a console.
+- Video Pinball series (×1): not an answer: A game series, not a console.
+- Video Pinball-10 (×1): not an answer: A game title with model code, not a console.
+- Video Play (×1): not an answer: Unrecognised name; not a known console.
+- Video Raceway (×1): not an answer: Unrecognised name; not a known console.
+- Video SD-050 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Secam System 4-303 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Spiel TG-621 (×1): not an answer: Unrecognised model code; not a known console.
+- Video Sport (×1): **to the Inbox** as Sears Tele-Games Video Sport (race): Sears' Atari-based Pong console line was sold under the Video Sport name.
+- Video Sport 104 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sport 600 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sport 7701 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sport 7705 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sport 7801 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sport 900 Programmable Cartridge game in color (×1): not an answer: Garbled phrase that does not clearly name a console.
+- Video Sport Game (×1): not an answer: Generic description rather than a named console.
+- Video Sporter (×1): not an answer: Unsure whether this is a real named console.
+- Video Sporter CTX-4 Color (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sporter GXL-4 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sporter XTL-4 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports (×1): not an answer: Generic plural name; unsure it refers to a specific console.
+- Video Sports 2000 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports 76 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports 76c (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports 84-6072 (×1): not an answer: Unsure whether this model number is a real named console.
+- Video Sports VS-1 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports VS-5 (×1): not an answer: Unsure whether this model is a real named console.
+- Video Sports VS-7 (×1): not an answer: Unsure whether this model is a real named console.
+- Video System FD-3000W (×1): not an answer: Unsure whether this model is a real named console.
+- Video Volley (×1): not an answer: Unsure; may be a game title rather than a console.
+- Video World Of Sports (×1): not an answer: Unsure whether this is a real named console.
+- Video camera (×1): not an answer: A camera, not a video game console.
+- Video game SD-01 (×1): not an answer: Unsure whether this is a real named console.
+- Video game clone (×1): not an answer: A generic category, not a named console.
+- Video game console (×1): not an answer: Restates the prompt rather than naming a console.
+- Video game console Home console (×1): not an answer: Generic phrase, not a named console.
+- Video game console emulator (×1): not an answer: Software that imitates consoles, not a console.
+- Video game console § Market (×1): not an answer: A Wikipedia section heading, not a console.
+- Video game consoles (×1): not an answer: Generic plural category, not a named console.
+- Video game crash of 1983 (×1): not an answer: A historical event, not a console.
+- Video game genres (×1): not an answer: A category of games, not a console.
+- Video game history by platform (×1): not an answer: An article title, not a console.
+- Video game industry (×1): not an answer: A business sector, not a console.
+- Video games (×1): not an answer: Generic term for games, not a console.
+- Video games USA by year (×1): not an answer: A list article title, not a console.
+- Video-Pro (×1): not an answer: Not confidently identified as a home or handheld console.
+- Video-Pro II (×1): not an answer: Not confidently identified as a home or handheld console.
+- Video-Sport 100 (×1): not an answer: Not confidently identified as a home or handheld console.
+- Video-Sports Color (×1): not an answer: Not confidently identified as a home or handheld console.
+- VideoNow XP (×1): not an answer: Primarily a children's portable video player, not a game console.
+- Videoalvo (×1): not an answer: Not identified as a known console.
+- Videojeu N20 (×1): not an answer: Not confidently identified as a known console.
+- Videojeu N30 (×1): not an answer: Not confidently identified as a known console.
+- Videojuel (×1): not an answer: Misspelling of a generic term, not a console.
+- Videopac G7000 (×1): **to the Inbox** as Videopac G7000 (race): European regional name for the Magnavox Odyssey² home console.
+- Videopac+ G7400 (×1): **to the Inbox** as Videopac+ G7400 (race): European name for the Philips Odyssey³ home console.
+- Videorama (×1): not an answer: Not identified as a known console.
+- Videoshoot (×1): not an answer: Not identified as a known console.
+- Videoshoot 2 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport 3 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport 4000 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport 4000 Color (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport 600 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport 800 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport Junior (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport-2 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videosport-M (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videoton (×1): **to the Inbox** as Videoton TVG (race): Videoton TVG was a Hungarian home video game console from the 1980s, and the guess names the company behind it.
+- Videotronic (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Videotronic II (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Virtual Console (×1): not an answer: A digital storefront service on Nintendo platforms, not a console.
+- Virtual pet (×1): not an answer: A category of handheld toy such as Tamagotchi, not a video game console.
+- Virtual reality (×1): not an answer: A technology concept, not a console.
+- Virtual reality game (×1): not an answer: A game category, not a console.
+- Visiomatic 101 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Visionscore (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Visual novel (×1): not an answer: A game genre, not a console.
+- Volley VI (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- WG-015 (×1): not an answer: Not a console I can verify as a named home or handheld system.
+- Walking sim (×1): not an answer: A game genre, not a console.
+- Wargame (×1): not an answer: A game genre, not a console.
+- Wargame Grand strategy (×1): not an answer: A game genre, not a console.
+- Warner Communications (×1): not an answer: A company (Atari's former parent), not a console.
+- Washing machine (×1): not an answer: A household appliance, not a video game console.
+- Water heater (×1): not an answer: A household appliance, not a video game console.
+- Wave Race 64 (×1): not an answer: A game, not a console.
+- Wearable (×1): not an answer: A generic device category, not a named console.
+- West Germany (×1): not an answer: A former country, not a console.
+- Wii Mini (×1): **to the Inbox** as Wii Mini (race): Nintendo's 2012 stripped-down Wii, a real home console released in Japan.
+- Wii Remote (×1): not an answer: A controller accessory, not a console.
+- Wii U GamePad (×1): not an answer: A controller accessory, not a console.
+- Wikipedia (×1): not an answer: An online encyclopedia, not a console.
+- Windows 11 (×1): not an answer: A PC operating system, out of scope.
+- Wired (×1): not an answer: A magazine or generic term, not a console.
+- Wired and Wireless Communications (×1): not an answer: A generic networking topic, not a console.
+- Wireless (×1): not an answer: A generic term, not a console.
+- Wireless sensor network (×1): not an answer: A networking concept, not a console.
+- Wiz (×1): not an answer: Not a recognised video game console.
+- WonderSwan & WonderSwan Color (×1): the model's name 'WonderSwan' is already in the bank: Bandai's handheld, with WonderSwan Color as a later revision of the same console.
+- Workstation (×1): not an answer: A computer class, out of scope.
+- X86 based handheld (×1): not an answer: A generic hardware description, not a named console.
+- XEGS (×1): **to the Inbox** as XEGS (heisenbug): Atari's XE Game System, a 1987 home console.
+- XK 410C Multi-Coloursport (×1): not an answer: Not a recognised video game console.
+- XK 600B screenplay (×1): not an answer: Not a recognised video game console.
+- XY-4 (×1): not an answer: Not a recognised video game console.
+- Xbox 360 controller (×1): not an answer: A controller accessory, not a console.
+- Xbox Cloud Gaming (×1): not an answer: A streaming service, not a console.
+- Xbox Live (×1): not an answer: Xbox Live is an online service, not a console.
+- Xbox One S (×1): **to the Inbox** as Xbox One S (npe): A real Microsoft home console, a slimmer revision of the Xbox One.
+- Xbox One S All-Digital Edition (×1): **to the Inbox** as Xbox One S All-Digital Edition (leak): A variant edition of the Xbox One S, so it counts as the same console.
+- Xbox One X (×1): **to the Inbox** as Xbox One X (npe): A real Microsoft home console, the high-end revision of the Xbox One.
+- Xbox Series X/S (×1): **to the Inbox** as Xbox Series X/S (off-by-one): The real current-generation Microsoft home console family.
+- Xbox Series X/S # (×1): not an answer: The trailing '#' makes it an unrecognised string, not a console name.
+- Xbox network (×1): not an answer: Xbox network is an online service, not a console.
+- Xperia Play (×1): not an answer: A Sony Ericsson smartphone with a slide-out gamepad, not a dedicated game console.
+- Y-1170 TV Game (×1): not an answer: I am unsure this is a real named console.
+- YQ-1 (×1): not an answer: I am unsure this is a real named console.
+- Zemmix (×1): not an answer: I am unsure this is a real named console.
+- Zen 3 (×1): not an answer: Zen 3 is an AMD CPU microarchitecture, not a console.
+- Zhoushi TV (×1): not an answer: I am unsure this is a real named console.
+- Zonk (×1): not an answer: I am unsure this is a real named console.
+- herní konzole</span>"}]]}'> Czech Republic (×1): not an answer: Not a console name; it is a Czech phrase meaning 'game console' followed by junk text.
+- home console version of Pong (×1): not an answer: A descriptive phrase rather than a named console.
+- iOS (×1): not an answer: iOS is an operating system, not a console.
+- iPhone (×1): not an answer: The iPhone is a smartphone, not a video game console.
+- iPod Touch (×1): not an answer: The iPod Touch is a portable media player, not a video game console.
+- jeu TV TVG-6 (×1): not an answer: I am unsure this is a real named console.
+- miniDVD (×1): not an answer: miniDVD is an optical disc format, not a console.
+- old-computers.com ID (×1): not an answer: An identifier from a website, not a console.
+- stereoscopic 3D (×1): not an answer: A display technique, not a console.
+- tariffs issued during Donald Trump's second term (×1): not an answer: Trade policy, not a console.
+- tariffs placed by President Donald Trump (×1): not an answer: Trade policy, not a console.
+- tele-sports III (×1): not an answer: I cannot confirm a real, named console by this name, so I judge it unsure.
+- the Coleco Telstar (×1): the model's name 'Coleco Telstar' is already in the bank: Coleco's Telstar line of dedicated Pong-style home consoles from the 1970s is a real, documented console family.
+- uPlay (×1): not an answer: Ubisoft's uPlay is a PC game launcher and service, not a video game console.
+- ← Ninth generation (×1): not an answer: This is a generation label with a stray arrow, not the name of any console.

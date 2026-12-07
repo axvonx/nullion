@@ -1,0 +1,602 @@
+# Missed-guess triage: woman-in-computing.md (2026-12-07)
+
+## woman-in-computing · Name a woman in computing
+
+- Kateryna Yushchenko (×1): already in the bank
+- 1980s (×1): not an answer: A decade, not a woman in computing.
+- 1990s (×1): not an answer: A decade, not a woman in computing.
+- 2000s (×1): not an answer: A decade, not a woman in computing.
+- 2010s (×1): not an answer: A decade, not a woman in computing.
+- 2020s (×1): not an answer: A decade, not a woman in computing.
+- A-0 (×1): not an answer: A compiler written by Grace Hopper, not a woman.
+- ACM Software System Award (×1): not an answer: An award, not a woman.
+- ACM Transactions of Database Systems (×1): not an answer: A journal, not a woman.
+- ACM-W (×1): not an answer: An ACM committee for women in computing, not a woman.
+- APE (×1): not an answer: Not a woman in computing.
+- Activision (×1): not an answer: A video game company, not a woman.
+- Ada Developers Academy (×1): not an answer: An organization, not a woman.
+- Address (×1): not an answer: A computing concept, not a woman.
+- Afghani (×1): not an answer: A currency, not a woman.
+- Afghanistan (×1): not an answer: A country, not a woman.
+- African-American women in computer science (×1): not an answer: A category, not a single woman.
+- Albania (×1): not an answer: A country, not a woman.
+- Alexandra Illmer Forsythe (×1): **to the Inbox** as Alexandra Illmer Forsythe (race): American computer scientist and early programmer, documented in reference works on women in computing.
+- Algeria (×1): not an answer: A country, not a woman.
+- Algorithms (×1): not an answer: A concept, not a woman.
+- Alicia Troncoso Lora (×1): **to the Inbox** (judge unsure) as Alicia Troncoso Lora (heisenbug): Name not recognised; cannot confirm she is a computing figure.
+- Allison Gardner (×1): **to the Inbox** (judge unsure) as Allison Gardner (heisenbug): Name not recognised; cannot confirm she is a computing figure.
+- American Federation of Information Processing Societies (×1): not an answer: An organization, not a woman.
+- American Society for Engineering Education (×1): not an answer: An organization, not a woman.
+- American women computer scientists (×1): not an answer: A category, not a single woman.
+- Amina Doumane (×1): **to the Inbox** (judge unsure) as Amina Doumane (heisenbug): I do not recognise this name well enough to confirm she is a computing figure.
+- Andorra (×1): not an answer: A country, not a woman.
+- Angola (×1): not an answer: A country, not a woman.
+- Ani Nenkova (×1): **to the Inbox** as Ani Nenkova (heisenbug): Computer scientist at the University of Pennsylvania known for natural language processing research.
+- Archeology (×1): not an answer: A field of study, not a woman.
+- Architecture (×1): not an answer: A field or discipline, not a woman.
+- Argentina (×1): not an answer: A country, not a woman.
+- Argentine women computer scientists (×1): not an answer: A Wikipedia category name, not a single named woman.
+- Armenia (×1): not an answer: A country, not a woman.
+- Art (×1): not an answer: A subject, not a woman.
+- Art history field Women's cinema (×1): not an answer: Page text fragment, not a woman.
+- Arts (×1): not an answer: A subject area, not a woman.
+- Association for Computing Machinery (×1): not an answer: A professional organisation, not a woman.
+- Association for Women in Computing (×1): not an answer: An organisation, not a woman.
+- Audrey Tang becomes "digital minister" in Taiwan. [ 168 ] (×1): not an answer: Sentence with a citation marker copied from page text, not a name.
+- Australia (×1): not an answer: A country, not a woman.
+- Australian women computer scientists (×1): not an answer: A Wikipedia category name, not a single named woman.
+- Austrian women computer scientists (×1): not an answer: A Wikipedia category name, not a single named woman.
+- Autodesk (×1): not an answer: A software company, not a woman.
+- Azerbaijan (×1): not an answer: A country, not a woman.
+- Azerbaijani women computer scientists (×1): not an answer: A Wikipedia category name, not a single named woman.
+- Bahrain (×1): not an answer: A country, not a woman.
+- Bangladesh (×1): not an answer: A country, not a woman.
+- Bangladeshi women computer scientists (×1): not an answer: A Wikipedia category name, not a single named woman.
+- Barking (×1): not an answer: A town in London, not a woman.
+- Baseball (×1): not an answer: A sport, not a woman.
+- Basketball (×1): not an answer: A sport, not a woman.
+- Bath (×1): not an answer: A city, not a woman.
+- Beatrice Cave-Brown-Cave (×1): **to the Inbox** (judge unsure) as Beatrice Cave-Brown-Cave (race): Possibly an early British woman in computing, but I cannot confirm her Wikipedia classification.
+- Belgian women computer scientists (×1): not an answer: A category name, not a named woman.
+- Belgium (×1): not an answer: A country, not a woman.
+- Belén Clarisa Velutini (×1): **to the Inbox** (judge unsure) as Belén Clarisa Velutini (heisenbug): I do not recognise this name as a woman notable in computing.
+- Benin (×1): not an answer: A country, not a woman.
+- Bhutan (×1): not an answer: A country, not a woman.
+- Bianca Schroeder (×1): **to the Inbox** as Bianca Schroeder (race): A computer scientist at the University of Toronto known for research on storage and system reliability.
+- Bible (×1): not an answer: A book, not a woman.
+- Biography portal (×1): not an answer: A Wikipedia portal page, not a woman.
+- Birmingham (×1): not an answer: A city, not a woman.
+- Black Girls Code (×1): not an answer: An organisation, not a woman.
+- Bolivia (×1): not an answer: A country, not a woman.
+- Bose Chaudhuri-Hocquenghem (×1): not an answer: The name of a error-correcting code family, named after men.
+- Bosnia (×1): not an answer: A country, not a woman.
+- Boxing (×1): not an answer: A sport, not a woman.
+- Bradford (×1): not an answer: A city, not a woman.
+- Brazil (×1): not an answer: A country, not a woman.
+- Brazilian women computer scientists (×1): not an answer: A category name, not a named woman.
+- British Computer Society (×1): not an answer: An organisation, not a woman.
+- British women computer scientists (×1): not an answer: A category name, not a named woman.
+- Brunei (×1): not an answer: A country, not a woman.
+- Buddhism (×1): not an answer: A religion, not a woman.
+- Bulgaria (×1): not an answer: A country, not a woman.
+- Business (×1): not an answer: A field of activity, not a person.
+- Business Female entrepreneurs (×1): not an answer: A Wikipedia category title, not a named woman.
+- CIO (×1): not an answer: A job title, not a named woman.
+- COBOL (×1): not an answer: A programming language.
+- Cambodia (×1): not an answer: A country, not a woman.
+- Cambridge (×1): not an answer: A place, not a woman.
+- Canadian women computer scientists (×1): not an answer: A Wikipedia category title, not a named woman.
+- Carly Fiorina starts as the CEO of Hewlett-Packard. [ 14 ] (×1): not an answer: Article sentence with a citation marker, not an answer.
+- Carnegie Mellon University (×1): not an answer: An institution, not a woman.
+- Carol Bartz becomes the CEO of Autodesk . [ 110 ] (×1): not an answer: Article sentence with a citation marker, not an answer.
+- Carol Bartz joins Yahoo! as CEO. [ 147 ] (×1): not an answer: Article sentence with a citation marker, not an answer.
+- Category:Computer scientists (×1): not an answer: A Wikipedia category, not a named woman.
+- Category:Computer scientists by nationality (×1): not an answer: A Wikipedia category, not a named woman.
+- Catherine Kiguru (×1): **to the Inbox** (judge unsure) as Catherine Kiguru (heisenbug): Possibly a Kenyan computer scientist and academic, but I can't confirm her Wikipedia notability in computing.
+- Catholicism (×1): not an answer: A religion, not a woman.
+- Cathy Edwards (×1): **to the Inbox** (judge unsure) as Cathy Edwards (race): Possibly a technology executive, but I can't confirm she is a notable woman in computing.
+- Center for Women and Information Technology (×1): not an answer: An organisation, not a woman.
+- Center for Women in Technology (×1): not an answer: An organisation, not a woman.
+- Chad (×1): not an answer: A country, not a woman.
+- Chemistry (×1): not an answer: A science, not a woman.
+- Chief technology officer (×1): not an answer: A job title, not a named woman.
+- Chile (×1): not an answer: A country, not a woman.
+- China (×1): not an answer: A country, not a woman.
+- Chinese women computer scientists (×1): not an answer: A Wikipedia category title, not a named woman.
+- Christianity (×1): not an answer: A religion, not a woman.
+- Christianity Catholicism (×1): not an answer: A religious tradition, not a woman.
+- Christine Paulin-Mohring (×1): **to the Inbox** as Christine Paulin-Mohring (race): French computer scientist and a core developer of the Coq proof assistant.
+- Cincinnati (×1): not an answer: A city, not a woman.
+- Code First Girls (×1): not an answer: A UK organisation, not a woman.
+- Colombia (×1): not an answer: A country, not a woman.
+- Combat (×1): not an answer: A word, not a woman.
+- Comics (×1): not an answer: A medium, not a woman.
+- Comics Portrayal in American comics (×1): not an answer: A Wikipedia article title, not a woman.
+- Comoros (×1): not an answer: A country, not a woman.
+- Computer Engineer Barbie (×1): not an answer: A fictional toy doll, not a real woman.
+- Computer science timeline (×1): not an answer: A timeline article, not a woman.
+- Computing (×1): not an answer: The field itself, not a woman.
+- Confidence Staveley (×1): **to the Inbox** (judge unsure) as Confidence Staveley (race): I cannot confirm a notable computing career for this name.
+- Cricket (×1): not an answer: A sport, not a woman.
+- Croatia (×1): not an answer: A country, not a woman.
+- Cryptography (×1): not an answer: A field, not a woman.
+- Cuba (×1): not an answer: A country, not a woman.
+- Curling (×1): not an answer: A sport, not a woman.
+- Cycling (×1): not an answer: A sport, not a woman.
+- Cyprus (×1): not an answer: A country, not a woman.
+- Czech women computer scientists (×1): not an answer: A category of people, not a single named woman.
+- Dame Rosie Stephenson-Goodknight (×1): **to the Inbox** (judge unsure) as Dame Rosie Stephenson-Goodknight (heisenbug): I do not recognise this name as a notable computing figure.
+- Dame Stephanie "Steve" Shirley (×1): **to the Inbox** as Stephanie Shirley (leak): British computing pioneer who founded the software firm F International (later Xansa).
+- Dames Making Games (×1): not an answer: A games-industry group, not a woman.
+- Dance (×1): not an answer: A dance form, not a woman in computing.
+- Danish women computer scientists (×1): not an answer: A Wikipedia category name, not a named person.
+- Denmark (×1): not an answer: A country, not a woman.
+- Diana Vicezar (×1): **to the Inbox** (judge unsure) as Diana Vicezar (heisenbug): I do not recognise this name as a computing figure, so it needs review.
+- Diversity (×1): not an answer: A concept, not a person.
+- Doctoral Dissertation Award (×1): not an answer: An award, not a woman.
+- Dorking (×1): not an answer: A town in England, not a woman.
+- Dortmund (×1): not an answer: A German city, not a woman.
+- Dutch women computer scientists (×1): not an answer: A Wikipedia category name, not a named person.
+- Dwana Franklin-Davis (×1): **to the Inbox** as Dwana Franklin-Davis (race): An American computer scientist and educator with a Wikipedia biography.
+- ELIXIR (×1): not an answer: A programming language and a bioinformatics infrastructure, not a woman.
+- ENIAC (×1): not an answer: An early computer, not a woman.
+- Ecuador (×1): not an answer: A country, not a woman.
+- Edinburgh University Settlement (×1): not an answer: A charity organisation, not a woman.
+- Education (×1): not an answer: A concept, not a person.
+- Egypt (×1): not an answer: A country, not a woman.
+- Egyptian women computer scientists (×1): not an answer: A Wikipedia category name, not a named person.
+- Elham Tabassi (×1): **to the Inbox** as Elham Tabassi (race): A computer scientist at NIST known for the AI Risk Management Framework.
+- Engineering (×1): not an answer: A discipline, not a woman.
+- Estonia (×1): not an answer: A country, not a woman.
+- Estonian women computer scientists (×1): not an answer: A Wikipedia category name, not a named person.
+- Ethiopia (×1): not an answer: A country, not a woman.
+- Ethiopian women computer scientists (×1): not an answer: A Wikipedia category name, not a named person.
+- Eva Tardos earns the Gödel Prize . [ 104 ] (×1): not an answer: Copied page text with a citation marker, not a name.
+- FLOWMATIC (×1): not an answer: An early programming language, not a woman.
+- FORMAC programming language (×1): not an answer: A programming language, not a woman.
+- Facebook (×1): not an answer: A company and website, not a woman.
+- Fareham (×1): not an answer: A town in England, not a woman.
+- Farida Bedwei co-founds Logiciel in Ghana . [ 149 ] [ 150 ] (×1): the model's name 'Farida Bedwei' is already in the bank: Ghanaian computer engineer who co-founded Logiciel; the trailing text is copied Wikipedia citation markup.
+- Fatmah Baothman (×1): **to the Inbox** as Fatmah Baothman (heisenbug): Saudi Arabian computer scientist listed among women in computing.
+- Female computer scientists (×1): not an answer: A category name, not a named woman.
+- Feminism (×1): not an answer: A social movement, not a woman.
+- Feminist (×1): not an answer: A label for a person, not a named woman.
+- Fereshteh Forough (×1): not an answer: Known as an Iranian poet, not for notability in computing.
+- Fermi-Pasta-Ulam-Tsingou problem (×1): not an answer: A physics problem, not a woman.
+- Fiji (×1): not an answer: A country, not a woman.
+- Film (×1): not an answer: A medium, not a woman.
+- Finland (×1): not an answer: A country, not a woman.
+- Finnish women computer scientists (×1): not an answer: A category name, not a named woman.
+- France (×1): not an answer: A country, not a woman.
+- Frances Elizabeth "Betty" Snyder (×1): **to the Inbox** as Betty Snyder Holberton (leak): Early ENIAC programmer, listed on Wikipedia as Betty Snyder Holberton.
+- Frankfurt (×1): not an answer: A city in Germany, not a woman.
+- Free and open-source software (×1): not an answer: A software category, not a woman.
+- French women computer scientists (×1): not an answer: A category name, not a named woman.
+- Gender disparity in computing (×1): not an answer: A topic, not a woman.
+- Gender representation in video games (×1): not an answer: A topic, not a woman.
+- Gender representation on corporate boards of directors (×1): not an answer: A topic, not a woman.
+- Geology (×1): not an answer: A science of the Earth, not a woman.
+- Georgia (×1): not an answer: A country, not a woman.
+- German women computer scientists (×1): not an answer: A category name, not a named woman.
+- Germany (×1): not an answer: A country, not a woman.
+- Ghana (×1): not an answer: A country, not a woman.
+- Ghanaian women computer scientists (×1): not an answer: A category of people, not a single named woman.
+- Girls Make Games (×1): not an answer: An organisation, not a woman.
+- Golf (×1): not an answer: A sport, not a woman.
+- Google's Ideological Echo Chamber (×1): not an answer: The title of a 2017 internal memo, not a woman.
+- Government (×1): not an answer: A concept, not a woman.
+- Government Conservatives in the US (×1): not an answer: A political group, not a woman.
+- Grace Hopper Celebration of Women in Computing (×1): not an answer: A conference, not a woman.
+- Grace Murray Hopper Award (×1): not an answer: An award named after a woman, not a woman.
+- Graffiti (×1): not an answer: A handwriting recognition system or street art, not a woman.
+- Greece (×1): not an answer: A country, not a woman.
+- Greek women computer scientists (×1): not an answer: A category of people, not a single named woman.
+- Guatemala (×1): not an answer: A country, not a woman.
+- Guyana (×1): not an answer: A country, not a woman.
+- Gymnastics (×1): not an answer: A sport, not a woman.
+- Haiti (×1): not an answer: A country, not a woman.
+- Halifax (×1): not an answer: A city, not a woman.
+- Handspring (×1): not an answer: A company, not a woman.
+- Heads of state or government (×1): not an answer: A category of office holders, not a single named woman.
+- Health (×1): not an answer: A concept, not a woman.
+- Hinduism (×1): not an answer: A religion, not a woman.
+- Honduras (×1): not an answer: A country, not a woman.
+- Honeywell (×1): not an answer: A company, not a woman.
+- Huawei (×1): not an answer: A company, not a woman.
+- Huddersfield (×1): not an answer: A English town, not a woman in computing.
+- Humanities (×1): not an answer: An academic field, not a person.
+- Hungarian women computer scientists (×1): not an answer: A category description, not a named woman.
+- INRIA (×1): not an answer: A French research institute, not a woman.
+- ISBN (×1): not an answer: A book identifier standard, not a woman.
+- Iceland (×1): not an answer: A country, not a woman.
+- Imams (×1): not an answer: A religious title, not a woman in computing.
+- India (×1): not an answer: A country, not a woman.
+- Indian women computer scientists (×1): not an answer: A category description, not a named woman.
+- Indonesia (×1): not an answer: A country, not a woman.
+- Institute for Computational Sustainability (×1): not an answer: An institute, not a woman.
+- Internet (×1): not an answer: A network concept, not a woman.
+- Internet Engineering Task Force (×1): not an answer: A standards body, not a woman.
+- Internet service provider (×1): not an answer: A type of business, not a woman.
+- Iran (×1): not an answer: A country, not a woman.
+- Iraq (×1): not an answer: A country, not a woman.
+- Irish women computer scientists (×1): not an answer: A category description, not a named woman.
+- Irma Wyman was the first Honeywell CIO . [ 97 ] (×1): not an answer: Copied page text with a citation marker, not a name.
+- Islam (×1): not an answer: A religion, not a woman.
+- Israel (×1): not an answer: A country, not a woman.
+- Israeli women computer scientists (×1): not an answer: A category description, not a named woman.
+- Italian women computer scientists (×1): not an answer: A category description, not a named woman.
+- Italy (×1): not an answer: A country, not a woman.
+- JSTOR (×1): not an answer: A digital library, not a woman.
+- Janie Tsao co-founds Linksys . [ 14 ] (×1): not an answer: Copied page text with a citation marker, not a name.
+- Japan (×1): not an answer: A country, not a woman.
+- Japanese women computer scientists (×1): not an answer: A category, not a named woman.
+- Jazz (×1): not an answer: A music genre, not a woman.
+- Jennie Si (×1): **to the Inbox** as Jennie Si (race): Arizona State University professor and IEEE Fellow known for neural network and control work.
+- Jet Propulsion Laboratory (×1): not an answer: An institution, not a woman.
+- Jordan (×1): not an answer: A country, not a woman.
+- Journalism (×1): not an answer: A profession, not a woman.
+- Judaism (×1): not an answer: A religion, not a woman.
+- Julia Lawall (×1): **to the Inbox** as Julia Lawall (race): Inria computer scientist known for the Coccinelle Linux kernel analysis tool.
+- Kathleen Booth creates Assembly Language . [ 35 ] (×1): not an answer: Copied page text with a citation marker, not a name.
+- Kay McNulty Mauchly Antonelli (×1): the model's name 'Kay McNulty' is **in the Inbox only: still rejected in play**: One of the ENIAC programmers, later known as Kathleen Antonelli.
+- Kazakhstan (×1): not an answer: A country, not a woman.
+- Kazakhstani women computer scientists (×1): not an answer: A category, not a named woman.
+- Kenya (×1): not an answer: A country, not a woman.
+- Kenyan women computer scientists (×1): not an answer: A category, not a named woman.
+- Kiribati (×1): not an answer: A country, not a woman.
+- Knight of the St. Sava Order of Diplomatic Pacifism (×1): not an answer: A joke title, not a woman.
+- Kode With Klossy (×1): not an answer: A coding program for girls, not a woman.
+- Kuwait (×1): not an answer: A country, not a woman.
+- Kyrgyzstan (×1): not an answer: A country, not a woman.
+- LEO (×1): not an answer: The Lyons Electronic Office computer, not a woman.
+- LINC (×1): not an answer: A computer, not a woman.
+- Lacrosse (×1): not an answer: A sport, not a woman.
+- Lancashire (×1): not an answer: A county, not a woman.
+- Laos (×1): not an answer: A country, not a woman.
+- Latafat Gardashova (×1): **to the Inbox** (judge unsure) as Latafat Gardashova (heisenbug): I do not recognise this name as a notable woman in computing.
+- Latifa Al-Abdulkarim (×1): **to the Inbox** (judge unsure) as Latifa Al-Abdulkarim (heisenbug): I do not recognise this name as a notable woman in computing.
+- Law (×1): not an answer: A field of study, not a woman.
+- Lebanon (×1): not an answer: A country, not a woman.
+- Leeds (×1): not an answer: A city, not a woman.
+- Legislators (×1): not an answer: A group of people who make laws, not a woman in computing.
+- Libya (×1): not an answer: A country, not a woman.
+- Linksys (×1): not an answer: A networking hardware brand, not a woman.
+- Linux (×1): not an answer: An operating system, not a woman.
+- LinuxChix (×1): not an answer: An organisation, not a woman.
+- Liskov substitution principle (×1): not an answer: A programming principle, not a woman.
+- List (×1): not an answer: A data structure, not a woman.
+- ListeriaBot (×1): not an answer: A software bot, not a woman.
+- Literature (×1): not an answer: A body of written works, not a woman.
+- Literature Science fiction (×1): not an answer: A genre, not a woman.
+- Lixia Zhang coined the term (×1): not an answer: This is page text, not a name; the person is Lixia Zhang, but the guess does not name her cleanly.
+- London (×1): not an answer: A city, not a woman.
+- Lourdes Muñoz Santamaría (×1): **to the Inbox** (judge unsure) as Lourdes Muñoz Santamaría (heisenbug): I do not recognise this name well enough to confirm notability in computing.
+- MANIAC I (×1): not an answer: An early computer, not a woman.
+- MIT Instrumentation Laboratory (×1): not an answer: An institution, not a woman.
+- MacWWW (×1): not an answer: A early web browser, not a woman.
+- Madagascar (×1): not an answer: A country, not a woman.
+- Mahr (×1): **to the Inbox** (judge unsure) as Mahr (heisenbug): I do not recognise this as a notable woman in computing.
+- Maja Matarić co-founds Embodied Robotics. [ 170 ] (×1): not an answer: This is page text with a citation marker, not a clean name, though it refers to a real roboticist.
+- Maja Vuković (×1): **to the Inbox** (judge unsure) as Maja Vuković (heisenbug): I am not certain of this person's notability in computing.
+- Malawian women computer scientists (×1): not an answer: A Wikipedia category, not a named woman.
+- Malaysia (×1): not an answer: A country.
+- Maldives (×1): not an answer: A country.
+- Mali (×1): not an answer: A country.
+- Malware (×1): not an answer: A kind of software, not a person.
+- Mariana Costa Checa (×1): **to the Inbox** (judge unsure) as Mariana Costa Checa (heisenbug): I cannot confirm she is a computer scientist with a Wikipedia entry.
+- Marie-France Sagot (×1): **to the Inbox** as Marie-France Sagot (race): French computer scientist known for algorithms and computational biology.
+- Marine Carpuat (×1): **to the Inbox** as Marine Carpuat (heisenbug): Computer scientist working on natural language processing at the University of Maryland.
+- Mark II (×1): not an answer: A computer (Harvard Mark II), not a woman.
+- María Cecilia Rivara (×1): **to the Inbox** as María Cecilia Rivara (heisenbug): Chilean computer scientist known for mesh refinement and algorithms.
+- María Dolores Gómez Castro (×1): **to the Inbox** (judge unsure) as María Dolores Gómez Castro (heisenbug): I do not recognise this name well enough to confirm she is a notable computing figure.
+- Massachusetts Institute of Technology (×1): not an answer: An institution, not a woman.
+- Mathematical Tables Project (×1): not an answer: A project, not a person.
+- Mauritania (×1): not an answer: A country.
+- Mauritius (×1): not an answer: A country.
+- Mead and Conway revolution (×1): not an answer: An event, not a woman.
+- Medicine (×1): not an answer: A field, not a woman.
+- Medicine dentistry in the United States (×1): not an answer: A page title, not a woman.
+- Meg Whitman becomes CEO of Hewlett-Packard. [ 14 ] (×1): not an answer: Sentence from page text with a citation marker, not a name.
+- Meg Whitman becomes the CEO of eBay . [ 14 ] (×1): not an answer: Sentence from page text with a citation marker, not a name.
+- Merseyside (×1): not an answer: A county in England.
+- Mexican women computer scientists (×1): not an answer: A Wikipedia category, not a named woman.
+- Mexico (×1): not an answer: A country.
+- Middlesbrough (×1): not an answer: A town in England.
+- Mihaela Ulieru (×1): **to the Inbox** as Mihaela Ulieru (heisenbug): Computer scientist known for multi-agent systems and cybersecurity research.
+- Military (×1): not an answer: A word for armed forces, not a woman in computing.
+- Mongolia (×1): not an answer: A country, not a woman in computing.
+- Montreal (×1): not an answer: A city, not a woman in computing.
+- Mormonism (×1): not an answer: A religion, not a woman in computing.
+- Morocco (×1): not an answer: A country, not a woman in computing.
+- Mother (×1): not an answer: A common noun, not a woman in computing.
+- Motherwell (×1): not an answer: A town in Scotland, not a woman in computing.
+- Music (×1): not an answer: A art form, not a woman in computing.
+- Myanmar (×1): not an answer: A country, not a woman in computing.
+- NASA (×1): not an answer: A space agency, not a woman in computing.
+- NLnet (×1): not an answer: A foundation, not a woman in computing.
+- Namibian women computer scientists (×1): not an answer: A category, not a named woman in computing.
+- National Advisory Committee for Aeronautics (×1): not an answer: A former agency, not a woman in computing.
+- National Center for Women & Information Technology (×1): not an answer: An organization, not a woman in computing.
+- Native Girls Code (×1): not an answer: An organization, not a woman in computing.
+- Nazanin Daneshvar (×1): **to the Inbox** (judge unsure) as Nazanin Daneshvar (heisenbug): I do not recognise this name well enough to confirm a computing connection.
+- NeXT (×1): not an answer: A company, not a woman in computing.
+- Nepal (×1): not an answer: A country, not a woman in computing.
+- Netball (×1): not an answer: A sport, not a woman in computing.
+- Newtownards (×1): not an answer: A town in Northern Ireland, not a woman in computing.
+- Nicola Dell (×1): **to the Inbox** as Nicola Dell (race): An HCI and computing researcher at Cornell Tech and the University of Washington.
+- Nicole-Reine Etable de la Brière Lepaute (×1): **to the Inbox** as Nicole-Reine Lepaute (leak): An 18th-century French mathematician who did large-scale orbital computation, often cited as an early human computer.
+- Niger (×1): not an answer: A country, not a woman in computing.
+- Nigeria (×1): not an answer: A country, not a woman in computing.
+- Nigerian women computer scientists (×1): not an answer: A category, not a named woman in computing.
+- North (×1): not an answer: A compass direction, not a woman.
+- Norwegian Computing Center (×1): not an answer: An organization, not a woman.
+- Norwegian women computer scientists (×1): not an answer: A category, not a named woman.
+- Norwich (×1): not an answer: A city, not a woman.
+- Office of Scientific Research and Development (×1): not an answer: A government agency, not a woman.
+- Ohio Scientific Instruments (×1): not an answer: A company, not a woman.
+- Oman (×1): not an answer: A country, not a woman.
+- Operating systems DOS family (×1): not an answer: A category of software, not a woman.
+- Organizations (×1): not an answer: A generic category, not a woman.
+- Oxford (×1): not an answer: A city, not a woman.
+- Pakistan (×1): not an answer: A country, not a woman.
+- Pakistani women computer scientists (×1): not an answer: A category, not a named woman.
+- Palau (×1): not an answer: A country, not a woman.
+- Palestine (×1): not an answer: A country or region, not a woman.
+- Palm (×1): not an answer: A company or device brand, not a woman.
+- Panama (×1): not an answer: A country, not a woman.
+- Paraguay (×1): not an answer: A country, not a woman.
+- Perl (×1): not an answer: A programming language, not a woman.
+- Peru (×1): not an answer: A country, not a woman.
+- Petra Isenberg (×1): **to the Inbox** as Petra Isenberg (race): A real computer scientist known for information visualization research.
+- Petrie multiplier (×1): not an answer: A technical term, not a woman.
+- Philippines (×1): not an answer: A country, not a woman.
+- Philosophy (×1): not an answer: A field of study, not a woman.
+- Philosophy Feminist philosophy (×1): not an answer: A field of study, not a woman.
+- Photographers (×1): not an answer: A generic occupation, not a woman.
+- Physics (×1): not an answer: A field of science, not a woman.
+- Pink Programming (×1): not an answer: Not a woman; no such notable computing figure.
+- Pioneering Women in Computer Science (×1): not an answer: A title or topic, not a named woman.
+- Piracy (×1): not an answer: A practice, not a woman.
+- Pixelles (×1): not an answer: A French association promoting women in digital fields, not a woman.
+- Poland (×1): not an answer: A country, not a woman.
+- Polish women computer scientists (×1): not an answer: A category, not a named woman.
+- Portrayal in American comics (×1): not an answer: A topic, not a woman.
+- Portugal (×1): not an answer: A country, not a woman.
+- Portuguese women computer scientists (×1): not an answer: A category, not a named woman.
+- Presentation-abstraction-control (×1): not an answer: A software architecture pattern, not a woman.
+- Programmed Inequality (×1): not an answer: A book by Marie Hicks, not a woman.
+- Programming Languages (×1): not an answer: A general category, not a woman.
+- Programming languages created by women (×1): not an answer: A category, not a named woman.
+- Pugs (×1): not an answer: A dog breed or a Perl 6 implementation, not a woman.
+- PyLadies (×1): not an answer: A community group, not a woman.
+- Python (×1): not an answer: A programming language, not a woman.
+- Qatar (×1): not an answer: A country, not a woman.
+- Quantum computing and communication (×1): not an answer: A field, not a woman.
+- RFID (×1): not an answer: A technology, not a woman.
+- Raku (×1): not an answer: A programming language, not a woman.
+- Red Hat (×1): not an answer: A company, not a woman.
+- Religion (×1): not an answer: A topic, not a woman.
+- Rocq (×1): not an answer: A proof assistant, formerly Coq, not a woman.
+- Rodeo (×1): not an answer: A sport, not a woman.
+- Romanian women computer scientists (×1): not an answer: A category name, not a specific woman.
+- Rowing (×1): not an answer: A sport, not a woman.
+- Russia (×1): not an answer: A country, not a woman.
+- Russian women computer scientists (×1): not an answer: A category name, not a specific woman.
+- Ruth M. Davis founds Pymatuning Group in Virginia. [ 88 ] (×1): not an answer: Copied page text with a citation marker, not a name.
+- S2CID (×1): not an answer: A citation-metadata identifier, not a woman.
+- SHA-1 (×1): not an answer: A hash algorithm, not a woman.
+- SPARQL (×1): not an answer: A query language, not a woman.
+- STEM (×1): not an answer: An educational acronym, not a woman.
+- Sara L. Uckelman (×1): **to the Inbox** (judge unsure) as Sara L. Uckelman (heisenbug): A logician whose notability in computing I cannot confirm.
+- Sarah Jamie Lewis (×1): **to the Inbox** as Sarah Jamie Lewis (race): Privacy researcher and cryptographer who founded Open Privacy.
+- Science (×1): not an answer: A field of study, not a woman.
+- Scientific (×1): not an answer: An adjective, not a woman.
+- Segregation (×1): not an answer: A social concept, not a woman.
+- Senegal (×1): not an answer: A country, not a woman.
+- Senegalese women computer scientists (×1): not an answer: A category name, not a specific woman.
+- Serbian women computer scientists (×1): not an answer: A category name, not a specific woman.
+- Sex segregation Feminist (×1): not an answer: Not a name; a phrase of concepts.
+- Seychelles (×1): not an answer: A country, not a woman.
+- Shawinigan (×1): not an answer: A Quebec city, not a woman.
+- Sheffield (×1): not an answer: A English city, not a woman.
+- Sihem Amer-Yahia (×1): **to the Inbox** as Sihem Amer-Yahia (heisenbug): Database and information-retrieval computer scientist and CNRS research director.
+- Sikhism (×1): not an answer: A religion, not a woman.
+- Singapore (×1): not an answer: A country, not a woman.
+- Singaporean women computer scientists (×1): not an answer: A category name, not a specific woman.
+- Sister Mary Kenneth Keller (×1): **to the Inbox** as Sister Mary Kenneth Keller (race): Nun who co-created the BASIC language and was the first American woman to earn a computer science PhD.
+- Slovak women computer scientists (×1): not an answer: A category label, not a named woman.
+- Slovenian women computer scientists (×1): not an answer: A category label, not a named woman.
+- Smalltalk (×1): not an answer: A programming language, not a woman.
+- Software (×1): not an answer: A general concept, not a woman.
+- Somalia (×1): not an answer: A country, not a woman.
+- South African women computer scientists (×1): not an answer: A category label, not a named woman.
+- South Korean women computer scientists (×1): not an answer: A category label, not a named woman.
+- Space (×1): not an answer: A general concept, not a woman.
+- Spain (×1): not an answer: A country, not a woman.
+- Spanish women computer scientists (×1): not an answer: A category label, not a named woman.
+- Sports (×1): not an answer: A general concept, not a woman.
+- Sri Lankan women computer scientists (×1): not an answer: A category label, not a named woman.
+- Stoke-on-Trent (×1): not an answer: A city, not a woman.
+- Stourbridge (×1): not an answer: A town, not a woman.
+- Sudan (×1): not an answer: A country, not a woman.
+- Surfing (×1): not an answer: A sport, not a woman.
+- Suriname (×1): not an answer: A country, not a woman.
+- Sweden (×1): not an answer: A country, not a woman.
+- Swedish women computer scientists (×1): not an answer: A category label, not a named woman.
+- Swimming (×1): not an answer: A sport, not a woman.
+- Swiss women computer scientists (×1): not an answer: A category label, not a named woman.
+- Symbolics Document Examiner (×1): not an answer: A piece of software, not a woman.
+- Syria (×1): not an answer: A country, not a woman.
+- Syrian women computer scientists (×1): not an answer: A category label, not a named woman.
+- Systers (×1): not an answer: Systers is an online community and mailing list for women in computing, not a woman.
+- TCP/IP (×1): not an answer: TCP/IP is a network protocol suite, not a woman.
+- TELCO (×1): not an answer: TELCO is a term for telecommunications companies, not a woman.
+- Taiwan (×1): not an answer: Taiwan is a country.
+- Taiwanese women computer scientists (×1): not an answer: This is a Wikipedia category name, not a single woman.
+- Tajikistan (×1): not an answer: Tajikistan is a country.
+- Taoism (×1): not an answer: Taoism is a philosophical and religious tradition, not a woman.
+- Technology (×1): not an answer: Technology is a general concept, not a woman.
+- Telegraphy (×1): not an answer: Telegraphy is a communication technology, not a woman.
+- Tennis (×1): not an answer: Tennis is a sport, not a woman.
+- Thai women computer scientists (×1): not an answer: This is a Wikipedia category name, not a single woman.
+- Thailand (×1): not an answer: Thailand is a country.
+- The Diana Initiative (×1): not an answer: The Diana Initiative is a conference for women in tech, not a woman.
+- This list may not reflect recent changes (×1): not an answer: This is Wikipedia boilerplate text, not a woman.
+- Time (×1): not an answer: Time is an abstract concept, not a woman.
+- Timeline of women in computing (×1): not an answer: This is a Wikipedia list article, not a woman.
+- Timeline of women in science (×1): not an answer: This is a Wikipedia list article, not a woman.
+- Timor-Leste (×1): not an answer: Timor-Leste is a country.
+- Tonga (×1): not an answer: Tonga is a country.
+- Top Secret Rosies (×1): not an answer: Top Secret Rosies refers to a group of women, not a single woman.
+- Transmission Control Protocol (×1): not an answer: Transmission Control Protocol is a network protocol, not a woman.
+- Tunisia (×1): not an answer: Tunisia is a country.
+- Turkey (×1): not an answer: Turkey is a country.
+- Turkish women computer scientists (×1): not an answer: This is a Wikipedia category name, not a single woman.
+- Turkmenistan (×1): not an answer: Turkmenistan is a country.
+- Tuvalu (×1): not an answer: Country, not a woman.
+- U.S. Nautical Almanac Office (×1): not an answer: Government office, not a woman.
+- USCTO (×1): not an answer: Organization acronym, not a woman.
+- Uganda (×1): not an answer: Country, not a woman.
+- Ukraine (×1): not an answer: Country, not a woman.
+- Ukrainian women computer scientists (×1): not an answer: Category name, not a single named woman.
+- United States of America (×1): not an answer: Country, not a woman.
+- University of Pennsylvania (×1): not an answer: Institution, not a woman.
+- Uruguay (×1): not an answer: Country, not a woman.
+- Uruguayan women computer scientists (×1): not an answer: Category name, not a single named woman.
+- Uzbekistan (×1): not an answer: Country, not a woman.
+- VLSI (×1): not an answer: Engineering field, not a woman.
+- Vanuatu (×1): not an answer: Country, not a woman.
+- Vegetarianism and veganism advocacy (×1): not an answer: Topic, not a woman.
+- Venezuela (×1): not an answer: Country, not a woman.
+- Venus (×1): not an answer: Planet, not a woman.
+- Video games Gender representation in video games (×1): not an answer: Topic, not a woman.
+- Vietnam (×1): not an answer: Country, not a woman.
+- Virtualization development (×1): not an answer: Activity, not a woman.
+- Volleyball (×1): not an answer: Sport, not a woman.
+- WEIZAC (×1): not an answer: Early computer, not a woman.
+- WW2 (×1): not an answer: Historical war, not a woman.
+- Wallasey (×1): not an answer: Town, not a woman.
+- Warlords (×1): not an answer: Video game or term, not a woman.
+- Washington (×1): not an answer: Place or surname alone, no identifiable woman in computing.
+- When Computers Were Human (×1): not an answer: A book by David Alan Grier, not a woman.
+- Wikidata (×1): not an answer: A knowledge base, not a woman.
+- Wikipedia (×1): not an answer: An online encyclopedia, not a woman.
+- Willow Run Research Center (×1): not an answer: A research centre, not a woman.
+- Windows (×1): not an answer: An operating system, not a woman.
+- Woman (×1): not an answer: A generic word, not a named woman.
+- Women bioinformaticians (×1): not an answer: A Wikipedia category, not a named woman.
+- Women computational biologists (×1): not an answer: A Wikipedia category, not a named woman.
+- Women computer scientists (×1): not an answer: A Wikipedia category, not a named woman.
+- Women computer scientists by nationality (×1): not an answer: A Wikipedia category, not a named woman.
+- Women in computing (×1): not an answer: A topic or category, not a named woman.
+- Women in computing in Canada (×1): not an answer: A topic or category, not a named woman.
+- Women in the video game industry (×1): not an answer: A topic or category, not a named woman.
+- Women roboticists (×1): not an answer: A Wikipedia category, not a named woman.
+- Women video game programmers (×1): not an answer: A Wikipedia category, not a named woman.
+- Womyn (×1): not an answer: A word, not a named woman.
+- Workforce (×1): not an answer: A generic term, not a named woman.
+- Xerox (×1): not an answer: A company, not a woman.
+- Yahoo! (×1): not an answer: A company, not a woman.
+- Yemen (×1): not an answer: A country, not a woman.
+- Ying Lu (×1): **to the Inbox** (judge unsure) as Ying Lu (heisenbug): Possibly a computing researcher, but I cannot verify this name.
+- Yorkshire (×1): not an answer: A place in England, not a woman.
+- Zoroastrianism (×1): not an answer: A religion, not a woman.
+- adviser (×1): not an answer: A generic word, not a named woman.
+- analysis of algorithms (×1): not an answer: A computing topic, not a named woman.
+- analytical engine (×1): not an answer: A mechanical computer design by Charles Babbage, not a woman.
+- archaeologist (×1): not an answer: A profession, not a named woman.
+- artificial intelligence researcher (×1): not an answer: A job title, not a named woman.
+- assembly language (×1): not an answer: A programming language category, not a woman.
+- ballistics (×1): not an answer: A field of physics, not a woman.
+- bioinformatician (×1): not an answer: A profession, not a named woman.
+- blogger (×1): not an answer: A role, not a named woman.
+- business informatician (×1): not an answer: A profession, not a named woman.
+- businessperson (×1): not an answer: A generic occupation, not a named woman.
+- category (×1): not an answer: A general term, not a named woman.
+- cepheid variable (×1): not an answer: A type of pulsating star from astronomy, not a woman.
+- chairperson (×1): not an answer: A role, not a named woman.
+- chemist (×1): not an answer: A profession, not a named woman.
+- classical archaeologist (×1): not an answer: A profession, not a named woman.
+- code of conduct (×1): not an answer: A governance document type, not a woman.
+- compiler (×1): not an answer: A software tool, not a woman.
+- computational biologist (×1): not an answer: A profession, not a named woman.
+- computational chemist (×1): not an answer: A profession, not a named woman.
+- computational linguist (×1): not an answer: A profession, not a named woman.
+- computational neuroscientist (×1): not an answer: A profession, not a named woman.
+- computational science (×1): not an answer: A field of study, not a woman.
+- computer and algorithmic arts (×1): not an answer: A field of art, not a woman.
+- computer science (×1): not an answer: An academic discipline, not a woman.
+- computer scientist (×1): not an answer: A profession, not a named woman.
+- computer security conference (×1): not an answer: An event type, not a woman.
+- computer-related crime (×1): not an answer: A category of offence, not a named woman.
+- computerized algebra (×1): not an answer: A field of mathematics, not a named woman.
+- container category (×1): not an answer: A mathematical concept, not a named woman.
+- cryptanalyst (×1): not an answer: A job title, not a named woman.
+- cryptographer (×1): not an answer: A job title, not a named woman.
+- dentistry (×1): not an answer: A medical profession, not a named woman.
+- desegregates (×1): not an answer: A verb, not a named woman.
+- differential analyzer (×1): not an answer: A type of analogue computer, not a named woman.
+- doi (×1): not an answer: An identifier scheme abbreviation, not a named woman.
+- eBay (×1): not an answer: A company, not a named woman.
+- electronic mailing list (×1): not an answer: A communication technology, not a named woman.
+- engineer (×1): not an answer: A job title, not a named woman.
+- entrepreneur (×1): not an answer: A job title, not a named woman.
+- executive (×1): not an answer: A job title, not a named woman.
+- expansion of the universe (×1): not an answer: An astronomical concept, not a named woman.
+- expert in archaeoinformatics (×1): not an answer: A role description, not a named woman.
+- facial recognition (×1): not an answer: A biometric technology, not a named woman.
+- famous textbook (×1): not an answer: A type of book, not a named woman.
+- frequency hopping (×1): not an answer: A radio technique, not a named woman.
+- graphical adventure games (×1): not an answer: A video game genre, not a named woman.
+- human computer interactions (×1): not an answer: A field of study, not a named woman.
+- human computers (×1): not an answer: A generic term for people who computed, not a named woman.
+- hypertext (×1): not an answer: A document concept, not a named woman.
+- information scientist (×1): not an answer: A job title, not a named woman.
+- interpreter (×1): not an answer: A program type, not a named woman.
+- inventor (×1): not an answer: A job category, not a named woman.
+- legal rights (×1): not an answer: A concept, not a person.
+- linguist (×1): not an answer: A job category, not a named woman.
+- manager (×1): not an answer: A job title, not a named woman.
+- mathematician (×1): not an answer: A job category, not a named woman.
+- middlebox (×1): not an answer: A networking device term, not a person.
+- minicomputer (×1): not an answer: A type of computer, not a person.
+- neuroscientist (×1): not an answer: A job category, not a named woman.
+- non-diffusing subcategory (×1): not an answer: A Wikipedia-style category label, not a person.
+- novelist (×1): not an answer: A job category, not a named woman.
+- numismatist (×1): not an answer: A job category, not a named woman.
+- open source (×1): not an answer: A software licensing concept, not a person.
+- opera singer (×1): not an answer: A job category, not a named woman.
+- packet switching (×1): not an answer: A networking technique, not a person.
+- pedagogue (×1): not an answer: A job category, not a named woman.
+- personal computers (×1): not an answer: A class of computers, not a person.
+- philanthropist (×1): not an answer: A job category, not a named woman.
+- philosopher (×1): not an answer: A job category, not a named woman.
+- poet (×1): not an answer: A job category, not a named woman.
+- pointers (×1): not an answer: A programming construct, not a person.
+- political scientist (×1): not an answer: A job category, not a named woman.
+- politician (×1): not an answer: A job category, not a named woman.
+- preservationist (×1): not an answer: A job category, not a named woman.
+- programmer (×1): not an answer: A job category, not a named woman.
+- psychologist (×1): not an answer: A job category, not a named woman.
+- quantum computer (×1): not an answer: A type of machine, not a named woman.
+- quantum physicist (×1): not an answer: A job title, not a named woman.
+- researcher (×1): not an answer: A generic role, not a named woman.
+- roboticist (×1): not an answer: A job title, not a named woman.
+- robust architecture (×1): not an answer: A design concept, not a named woman.
+- rootkit (×1): not an answer: A type of malware, not a named woman.
+- science fiction writer (×1): not an answer: A job title, not a named woman.
+- science writer (×1): not an answer: A job title, not a named woman.
+- scientist (×1): not an answer: A generic job title, not a named woman.
+- sociologist (×1): not an answer: A job title, not a named woman.
+- sort-merge generator (×1): not an answer: A technical term, not a named woman.
+- subcategories (×1): not an answer: A Wikipedia category term, not a named woman.
+- switching algebra (×1): not an answer: A mathematical topic, not a named woman.
+- teacher (×1): not an answer: A generic job title, not a named woman.
+- textbook (×1): not an answer: A book type, not a named woman.
+- timeline (×1): not an answer: A generic concept, not a named woman.
+- university teacher (×1): not an answer: A job title, not a named woman.
+- webmaster (×1): not an answer: A job title, not a named woman.
+- women in computing (×1): not an answer: A topic phrase, not a named woman.
+- women's rights activist (×1): not an answer: A job title, not a named woman.
+- writer (×1): not an answer: A generic job title, not a named woman.
+- x86 virtualization (×1): not an answer: A technology topic, not a named woman.

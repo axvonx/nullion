@@ -1,0 +1,319 @@
+# Missed-guess triage: neural-network-architecture.md (2026-12-06)
+
+## neural-network-architecture · Name a neural network architecture
+
+- A Logical Calculus of the Ideas Immanent in Nervous Activity (×1): not an answer: This is the title of the 1943 McCulloch-Pitts paper, not the name of an architecture.
+- ALOPEX (×1): not an answer: ALOPEX is a training algorithm, which is excluded.
+- ALU (×1): not an answer: An arithmetic logic unit is a hardware component, not a neural network.
+- Ablation (×1): not an answer: Ablation is an analysis technique, not an architecture.
+- Activation function (×1): not an answer: An activation function is a component within networks, not an architecture.
+- AlterEgo (×1): not an answer: AlterEgo is an MIT silent-speech wearable, not a neural network architecture.
+- Artificial Intelligence System (×1): not an answer: This is a generic term, not a named neural network architecture.
+- Artificial life (×1): not an answer: Artificial life is a research field, not an architecture.
+- Artificial neural network § Stochastic neural network (×1): not an answer: This is a Wikipedia section reference rather than a name for an architecture.
+- Artificial neural networks (×1): not an answer: This is the overall class of models, too generic to be a named architecture.
+- Artificial neuron (×1): not an answer: An artificial neuron is a single unit, not an architecture.
+- Artisto (×1): not an answer: Artisto is a style-transfer app, not a neural network architecture.
+- Attention Is All You Need (×1): not an answer: This is a paper title; the architecture it introduces is the Transformer.
+- Autoassociative memory (×1): not an answer: This is a memory concept rather than a specific named architecture.
+- BCPNN (×1): **to the Inbox** as BCPNN (heisenbug): BCPNN (Bayesian Confidence Propagation Neural Network) is a named neural network model, but few players would know it.
+- Backpropagation (×1): not an answer: Backpropagation is a training algorithm, which is excluded.
+- Backpropagation through structure (×1): not an answer: This is a training method, which is excluded.
+- Backpropagation through time (×1): not an answer: This is a training method, which is excluded.
+- Bayesian (×1): not an answer: This is an adjective, not an architecture name.
+- Bayesian models (×1): not an answer: This is a generic family of statistical models, not a named neural network architecture.
+- Bayesian network (×1): not an answer: A Bayesian network is a probabilistic graphical model, not a neural network.
+- Bayesian networks (×1): not an answer: A Bayesian network is a probabilistic graphical model, not a neural network.
+- Biologically inspired computing (×1): not an answer: This is a broad research field, not an architecture.
+- Blue brain (×1): not an answer: The Blue Brain Project is a neuroscience simulation effort, not a neural network architecture.
+- Brain.js (×1): not an answer: Brain.js is a JavaScript library, not a neural network architecture.
+- BrainChip (×1): not an answer: A chip company, not a neural network architecture.
+- COTSBot (×1): not an answer: A robot for controlling crown-of-thorns starfish, not an architecture.
+- CPU (×1): not an answer: A processor type, not a neural network architecture.
+- Capsule Neural Networks (×1): the model's name 'Capsule network' is already in the bank: Capsule networks (CapsNet) are a named neural network architecture from Hinton and colleagues.
+- Catastrophic interference (×1): not an answer: A learning phenomenon, not an architecture.
+- Category:Neural network software (×1): not an answer: A wiki category title, not an architecture.
+- Circuit (×1): not an answer: Too generic and not a named neural network architecture.
+- Class activation mapping (×1): not an answer: A visualization technique, not an architecture.
+- CoDi (×1): not an answer: A specific trained generative model, which the rules exclude.
+- Committee machine (×1): **to the Inbox** as Committee machine (race): A committee machine is a named neural network ensemble architecture listed in reference works.
+- Committee of Machines (×1): the model's name 'Committee machine' is **in the Inbox only: still rejected in play**: Alternative name for the committee machine neural network architecture.
+- Competitive learning (×1): not an answer: A learning paradigm, not an architecture.
+- Computational cybernetics (×1): not an answer: A research field, not an architecture.
+- Computational neurogenetic modeling (×1): not an answer: A modeling approach or field, not a named architecture.
+- Confabulation (×1): not an answer: Unsure whether this counts as a distinct named architecture rather than a theory.
+- Connectionist expert system (×1): not an answer: A general concept, not a specific named architecture.
+- Connectionist temporal classification (×1): not an answer: A loss function and training method, which the rules exclude.
+- Contrastive Hebbian learning (×1): not an answer: A learning method, which the rules exclude.
+- Contrastive language–image pre-training (×1): not an answer: A training method (as used in CLIP), which the rules exclude.
+- Convolutional layer (×1): not an answer: A single layer type, not a whole architecture.
+- Convolutional neural networks (×1): the model's name 'Convolutional neural network' is already in the bank: CNN is a standard, widely known named neural network architecture.
+- Cover's theorem (×1): not an answer: A mathematical theorem about pattern separability, not an architecture.
+- Decision tree (×1): not an answer: A non-neural machine learning model.
+- Deep lambertian networks (×1): **to the Inbox** as Deep Lambertian Networks (heisenbug): A named network architecture from a 2017 ICCV paper by Tan et al., though very obscure.
+- Deep learning (×1): not an answer: A broad field or paradigm, not a specific named architecture.
+- DeepDream (×1): not an answer: DeepDream is a image-generation technique and program, not a neural network architecture.
+- DeepNude (×1): not an answer: DeepNude is a deepfake application, not a neural network architecture.
+- DeepSeek (×1): not an answer: DeepSeek is a company and a family of trained models, which are out of scope.
+- Dehaene–Changeux model (×1): **to the Inbox** as Dehaene–Changeux model (race): It is a named neural network model of cortical working memory and global workspace dynamics from the literature.
+- Delta rule (×1): not an answer: The delta rule is a learning rule, which counts as a training method and is out of scope.
+- DexNet (×1): not an answer: Dex-Net is a grasping system and dataset family, not a neural network architecture.
+- Differentiable neural computers (×1): the model's name 'Differentiable neural computer' is already in the bank: The differentiable neural computer is a named memory-augmented neural network architecture from DeepMind (2016).
+- Early stopping (×1): not an answer: Early stopping is a regularization technique for training, not an architecture.
+- Electricity price forecasting (×1): not an answer: This is a forecasting task, not a neural network architecture.
+- Embedding (×1): not an answer: An embedding is a representation concept, not a named architecture.
+- European Neural Network Society (×1): not an answer: This is a professional society, not a neural network architecture.
+- Evolutionary algorithms and artificial neuronal networks (×1): not an answer: This is a broad research topic, not a named architecture.
+- Expert system (×1): not an answer: Expert systems are rule-based symbolic AI, not neural networks.
+- Extension neural network (×1): **to the Inbox** as Extension neural network (heisenbug): It is a named neural network model from extension theory in the literature, though obscure.
+- FaceNet (×1): not an answer: FaceNet is a specific trained face-recognition model, which is out of scope.
+- Features (×1): not an answer: Features are input attributes, not a neural network architecture.
+- Feed forward (×1): the model's name 'Feedforward neural network' is already in the bank: Feedforward neural networks are the most basic named neural network family; this is a spacing variant.
+- Feedforward neural networks (×1): the model's name 'Feedforward neural network' is already in the bank: Feedforward neural networks are the most basic named neural network family.
+- Frequency principle/spectral bias (×1): not an answer: This is a training phenomenon, not an architecture.
+- Gating mechanism (×1): not an answer: A gating mechanism is a component concept used within architectures, not a named architecture.
+- Gaussian functions (×1): not an answer: Gaussian functions are mathematical activation or basis functions, not a named architecture.
+- Generalized Hebbian algorithm (×1): not an answer: This is a learning algorithm, which counts as a training method and is out of scope.
+- Generative AI (×1): not an answer: Generative AI is a broad category, not a named architecture.
+- Generative pre-trained transformer (×1): **to the Inbox** as Generative pre-trained transformer (npe): Generative pre-trained transformer (GPT) is a named decoder-only transformer architecture family.
+- Generative topographic map (×1): **to the Inbox** as Generative topographic map (race): It is a named latent-variable neural network model, a probabilistic successor to self-organizing maps, from Bishop et al. (1998).
+- Genetic algorithm (×1): not an answer: An evolutionary optimization method, not a neural network architecture.
+- Google Neural Machine Translation (×1): **to the Inbox** as Google Neural Machine Translation (race): GNMT is a named sequence-to-sequence LSTM architecture with attention, described in Google's 2016 paper.
+- Growing self-organizing map (×1): **to the Inbox** as Growing self-organizing map (leak): A named growing variant of the Kohonen self-organizing map family.
+- HMM (×1): not an answer: Hidden Markov model is a statistical model, not a neural network.
+- Hard sigmoid (×1): not an answer: An activation function, not a network architecture.
+- Hebbian learning (×1): not an answer: A learning rule, which is a training method and so out of scope.
+- Hierarchical Bayesian (×1): not an answer: A Bayesian modelling approach, not a neural network architecture.
+- History of artificial neural networks (×1): not an answer: A historical topic, not an architecture.
+- Holographic associative memory (×1): **to the Inbox** as Holographic associative memory (heisenbug): A named associative memory neural network model from the holographic memory literature.
+- Hybrid Kohonen self-organizing map (×1): **to the Inbox** as Hybrid Kohonen self-organizing map (heisenbug): A named hybrid variant within the Kohonen self-organizing map family.
+- Hybrid neural network (×1): not an answer: A generic phrase, not a named architecture.
+- Hyperdimensional computing (×1): not an answer: A computing paradigm rather than a named neural network architecture, so unsure.
+- IBM Granite (×1): not an answer: A family of individual trained models, which are out of scope.
+- IPO underpricing algorithm (×1): not an answer: A finance application, not a named neural network architecture.
+- In Situ Adaptive Tabulation (×1): not an answer: A numerical tabulation method, not a neural network.
+- Infomax (×1): not an answer: An information-maximisation learning principle, not an architecture.
+- Instantaneously trained neural networks (×1): **to the Inbox** as Instantaneously trained neural networks (heisenbug): A named neural network family from Kak's work on fast-training networks.
+- JEL classification codes (×1): not an answer: Economics classification codes, unrelated to neural networks.
+- Jpred (×1): not an answer: A protein secondary structure prediction tool, not a neural network architecture.
+- K-means clustering (×1): not an answer: A clustering algorithm, not a neural network.
+- K-nearest neighbor (×1): not an answer: A non-parametric classifier, not a neural network.
+- Kernel Fisher discriminant analysis (×1): not an answer: A statistical discriminant method, not a neural network.
+- Kolmogorov–Gabor polynomials (×1): not an answer: A function class used in GMDH, not a named architecture, so unsure.
+- LSTM forget gates [ 79 ] (×1): not an answer: A component of LSTM with a citation marker, not an architecture.
+- Large Language Model (×1): not an answer: A generic category of trained models, not a named architecture.
+- Large memory storage and retrieval neural networks (×1): **to the Inbox** as LAMSTAR (race): LAMSTAR (Large Memory Storage and Retrieval) is a named neural network architecture from Graupe's work on memory-based networks.
+- Large width limits of neural networks (×1): not an answer: This describes a theoretical topic (infinite-width limits), not a named architecture.
+- Layer (×1): not an answer: A layer is a generic component of networks, not a named architecture.
+- Leabra (×1): **to the Inbox** as Leabra (heisenbug): Leabra is a named biologically based neural network framework and model developed by O'Reilly.
+- Learning rule (×1): not an answer: A learning rule is a training concept, not an architecture.
+- Learning to transduce with unbounded memory [ 82 ] (×1): not an answer: This is a paper title, not the name of an architecture.
+- Lernmatrix (×1): **to the Inbox** as Lernmatrix (heisenbug): Lernmatrix is Steinbuch's early 1961 associative-memory neural network.
+- Linde–Buzo–Gray algorithm (×1): not an answer: This is a vector quantization clustering algorithm, not a neural network.
+- Linear discriminant analysis (×1): not an answer: This is a statistical classification method, not a neural network architecture.
+- LipNet (×1): not an answer: LipNet is a specific trained lipreading model, which falls under the excluded individual models.
+- Liquid neural network (×1): **to the Inbox** as Liquid neural network (race): Liquid neural networks (liquid time-constant networks) are a named continuous-time neural architecture from MIT CSAIL.
+- Liquid-state machines (×1): the model's name 'Liquid state machine' is already in the bank: The liquid state machine is a named spiking reservoir-computing neural network model proposed by Maass.
+- LoRA (×1): not an answer: LoRA (Low-Rank Adaptation) is a fine-tuning method, which is a training method and excluded.
+- Logistic regression (×1): not an answer: Logistic regression is a statistical model, not usually classed as a neural network architecture.
+- Markov chain (×1): not an answer: A Markov chain is a probabilistic model, not a neural network.
+- Mathematics of neural networks in machine learning (×1): not an answer: This is an article topic title, not a named architecture.
+- McCulloch–Pitts neurons (×1): **to the Inbox** as McCulloch–Pitts neural network (leak): The McCulloch–Pitts model is a named early threshold-logic neural network model from 1943.
+- Memtransistor (×1): not an answer: A memtransistor is a hardware device, not a neural network architecture.
+- Multi-surface method (×1): not an answer: This is a pattern classification method, not a neural network.
+- Multimodal learning (×1): not an answer: Multimodal learning is a training paradigm, not an architecture.
+- NETtalk (×1): **to the Inbox** as NETtalk (race): NETtalk is a named neural network for text-to-speech by Sejnowski and Rosenberg (1987).
+- NVDLA (×1): not an answer: NVDLA is a hardware accelerator design, not a neural network architecture.
+- Neural Networks (×1): not an answer: This is the generic umbrella term, not a named architecture.
+- Neural cryptography (×1): not an answer: Neural cryptography is a research field, not a named architecture.
+- Neural field (×1): not an answer: A neural field is a modelling concept or representation, not a specific named architecture.
+- Neural network (×1): not an answer: Generic umbrella term, not a named architecture or family.
+- Neural network Gaussian process (×1): not an answer: A Gaussian process equivalence of infinite-width networks, i.e. a probabilistic model, not an architecture.
+- Neural network architectures (×1): not an answer: Generic plural referring to the category, not a specific named architecture.
+- Neural network data exchange formats (×1): not an answer: Describes file or interchange formats, not architectures.
+- Neural network software (×1): not an answer: Software tooling, not an architecture.
+- Neural scaling law (×1): not an answer: Empirical relationship between model size and performance, not an architecture.
+- Neuro-fuzzy (×1): **to the Inbox** as Neuro-fuzzy (leak): Neuro-fuzzy networks such as ANFIS are a named hybrid network architecture family.
+- Neuro-fuzzy systems (×1): the model's name 'Neuro-fuzzy' is **in the Inbox only: still rejected in play**: Same named neuro-fuzzy network family as Neuro-fuzzy.
+- NeuroEvolution of Augmented Topologies (×1): not an answer: NEAT is an evolutionary training method for networks, which is excluded.
+- Neuroevolution (×1): not an answer: A training method, which is excluded.
+- Ni1000 (×1): not an answer: A nickel resistance temperature sensor, unrelated to neural networks.
+- Ni1000 chip (×1): not an answer: A nickel resistance temperature sensor chip, unrelated to neural networks.
+- Oja's rule (×1): not an answer: A Hebbian learning rule, which is a training method.
+- Open weights (×1): not an answer: A model release concept, not an architecture.
+- Optical neural network (×1): not an answer: A hardware implementation paradigm rather than a named architecture, so unsure.
+- Outstar (×1): **to the Inbox** as Outstar (heisenbug): Grossberg's outstar is a named competitive network architecture, paired with the instar.
+- Particle swarm optimization (×1): not an answer: An optimization method, not an architecture.
+- Parzen window (×1): not an answer: A non-parametric density estimation method, not a neural network.
+- Physical neural network (×1): not an answer: A hardware implementation paradigm rather than a named architecture, so unsure.
+- Polysemanticity (×1): not an answer: An interpretability phenomenon, not an architecture.
+- Pooling layer (×1): not an answer: A layer type used within networks, not a named architecture.
+- Positional encoding (×1): not an answer: A technique for sequence inputs, not an architecture.
+- Predictive analytics (×1): not an answer: A general analytics field, not a neural network.
+- Principal components analysis (×1): not an answer: A classical statistical method, not a neural network.
+- Products of Experts (×1): not an answer: A probabilistic modelling framework rather than a named neural architecture, so unsure.
+- Promoter based genetic algorithm (×1): not an answer: It is an evolutionary search method, not a neural network architecture.
+- Pruning (×1): not an answer: It is a model compression technique, not an architecture.
+- Pulse-coupled networks (×1): **to the Inbox** as Pulse-coupled neural network (race): Pulse-coupled neural networks (PCNN, after Eckhorn) are a named neural network model.
+- Quantum neural network (×1): **to the Inbox** as Quantum neural network (leak): Quantum neural networks are a named model family in the literature.
+- Quickprop (×1): not an answer: It is a training algorithm, which the prompt excludes.
+- Radial basis function (×1): the model's name 'Radial basis function network' is already in the bank: The radial basis function network is a named architecture.
+- Real-Time Recurrent Learning (×1): not an answer: It is a gradient-based training algorithm, not an architecture.
+- Rectified linear unit (×1): not an answer: It is an activation function, not an architecture.
+- Recurrent neural networks (×1): the model's name 'Recurrent neural network' is already in the bank: Recurrent neural networks (RNN) are a standard named architecture family.
+- Reservoir computing (×1): **to the Inbox** as Reservoir computing (race): Reservoir computing names a family of recurrent architectures such as echo state networks and liquid state machines.
+- Rprop (×1): not an answer: It is a training algorithm, which the prompt excludes.
+- Semantic neural network (×1): not an answer: It is not a clearly established named architecture, so I am unsure.
+- Sentence embedding (×1): not an answer: It is a representation of text, not an architecture.
+- Seq2seq (×1): **to the Inbox** as Seq2seq (npe): Seq2seq (sequence-to-sequence) is a named encoder-decoder architecture family.
+- Sigmoid function (×1): not an answer: It is an activation function, not an architecture.
+- Simulated annealing (×1): not an answer: It is an optimization method, not an architecture.
+- Softmax function (×1): not an answer: It is an activation function, not an architecture.
+- Softplus (×1): not an answer: It is an activation function, not an architecture.
+- Spatial neural network (×1): not an answer: It is not a clearly established named architecture, so I am unsure.
+- Spiking neural networks (×1): the model's name 'Spiking neural network' is already in the bank: Spiking neural networks (SNN) are a named neural network family.
+- Stochastic Neural Analog Reinforcement Calculator (×1): **to the Inbox** as SNARC (heisenbug): SNARC was Minsky's 1951 neural network learning machine, a named historical architecture.
+- Swish function (×1): not an answer: It is an activation function, not an architecture.
+- Synaptic transistor (×1): not an answer: It is a hardware device, not a neural network architecture.
+- Synaptic weight (×1): not an answer: It is a model parameter, not an architecture.
+- Systolic array (×1): not an answer: It is a hardware compute layout, not a neural network architecture.
+- Teacher forcing (×1): not an answer: A training technique for sequence models, not a named architecture.
+- The Emotion Machine (×1): not an answer: A Minsky book on mind and cognition, not a neural network architecture.
+- The number of neurons in the hidden layer (×1): not an answer: A hyperparameter description, not a named architecture.
+- The radius (×1): not an answer: Not a named neural network architecture.
+- This list may not reflect recent changes (×1): not an answer: A meta-comment, not an answer.
+- Time-aware long short-term memory (×1): **to the Inbox** as Time-aware LSTM (race): A named LSTM variant (T-LSTM) from Baytas et al. 2017, but few players would think of it.
+- Transformers (×1): the model's name 'Transformer' is already in the bank: A named neural network architecture that most players would think of.
+- Triplet loss (×1): not an answer: A loss function, not an architecture.
+- Turing machine (×1): not an answer: A theoretical model of computation, not a neural network.
+- Types of artificial neural networks (×1): not an answer: A category description, not a named architecture.
+- U-matrix (×1): not an answer: A visualization for self-organizing maps, not an architecture.
+- Universal approximation theorem (×1): not an answer: A mathematical theorem, not an architecture.
+- Vanishing gradient problem (×1): not an answer: A training difficulty, not an architecture.
+- Weight initialization (×1): not an answer: A training step, not an architecture.
+- Weight-space programming (×1): not an answer: Not a recognized named architecture.
+- Winner-take-all (×1): not an answer: A competitive learning mechanism, not a clearly named architecture.
+- Word embedding (×1): not an answer: A representation technique, not an architecture.
+- Word2Vec (×1): not an answer: An embedding model and training method, not clearly a named architecture.
+- accuracy (×1): not an answer: An evaluation metric, not an architecture.
+- activation (×1): not an answer: A generic term, not a named architecture.
+- activation functions (×1): not an answer: A component category, not an architecture.
+- algorithm (×1): not an answer: A generic term, not a named architecture.
+- algorithmic (×1): not an answer: An adjective, not a named architecture.
+- artificial neural network (×1): not an answer: The generic umbrella term, not a specific named architecture.
+- associative (×1): not an answer: An incomplete or generic term, not a named architecture.
+- attention (×1): not an answer: A mechanism used inside architectures like the Transformer, not a named architecture itself.
+- backpropagation (×1): not an answer: A training method, which is excluded.
+- backpropagation through time (×1): not an answer: A training method, which is excluded.
+- bilinear mapping (×1): not an answer: A mathematical operation, not a named neural network architecture.
+- biomimetic (×1): not an answer: An adjective, not a named architecture.
+- bursting (×1): not an answer: A neuron firing pattern, not a named architecture.
+- categorical variables (×1): not an answer: A data type, not a neural network architecture.
+- clarification needed (×1): not an answer: Not a neural network architecture.
+- classification (×1): not an answer: A task type, not a named architecture.
+- closed-form solution (×1): not an answer: A mathematical concept, not a neural network architecture.
+- cognitive science (×1): not an answer: A field of study, not a neural network architecture.
+- composition (×1): not an answer: A generic term, not a neural network architecture.
+- computer architecture (×1): not an answer: A hardware design field, not a neural network architecture.
+- conditional model (×1): not an answer: A generic term, not a specifically named architecture.
+- content-addressable memory (×1): not an answer: A general memory concept; Hopfield networks implement it but the term is not an architecture name.
+- convex optimization problem (×1): not an answer: A mathematical optimization concept, not a neural network architecture.
+- convolution (×1): not an answer: A mathematical operation used by CNNs, not an architecture.
+- convolutional (×1): not an answer: An adjective; it does not name a specific architecture on its own.
+- convolutional network (×1): **to the Inbox** as Convolutional Neural Network (CNN) (off-by-one): A standard named neural network family that most players would think of.
+- convolutional neural networks (×1): the model's name 'Convolutional Neural Network (CNN)' is **in the Inbox only: still rejected in play**: A standard named neural network family that most players would think of.
+- covariance (×1): not an answer: A statistical measure, not a neural network architecture.
+- cross validation (×1): not an answer: A model evaluation technique, not an architecture.
+- datasets (×1): not an answer: Training data, not an architecture.
+- decoders (×1): not an answer: A component found in autoencoders and Transformers, not a named architecture.
+- deep Boltzmann machines (×1): the model's name 'Deep Boltzmann Machine' is already in the bank: A named deep generative network family that is rarely thought of compared with CNNs or Transformers.
+- deep stacking network (×1): **to the Inbox** as Deep Stacking Network (race): A named deep architecture from Deng and Yu built from stacked modules, but few players would recall it.
+- defuzzification (×1): not an answer: A fuzzy-logic step that converts fuzzy sets to crisp values, not a neural network architecture.
+- degree of freedom (×1): not an answer: A statistics and physics term, not a neural network architecture.
+- denoising autoencoders (×1): the model's name 'Denoising Autoencoder' is already in the bank: A named autoencoder variant that is a standard neural network architecture.
+- differentiable (×1): not an answer: An adjective describing a property of functions, not a named architecture.
+- difficulty with similarity (×1): not an answer: Not a named neural network architecture or family.
+- dimensionaliity (×1): not an answer: A misspelling of 'dimensionality', which is not a neural network architecture.
+- dimensionality reduction (×1): not an answer: A task category, not a named neural network architecture.
+- discriminative tasks (×1): not an answer: A task type, not a named neural network architecture.
+- dynamical system (×1): not an answer: A general mathematical concept, not a named neural network architecture.
+- efficient codings (×1): not an answer: A neuroscience principle, not a named neural network architecture.
+- evolutionary computation (×1): not an answer: A field of optimization methods, not a neural network architecture.
+- features (×1): not an answer: A generic term for input variables, not a neural network architecture.
+- fitness function (×1): not an answer: A concept in evolutionary search, not a neural network architecture.
+- fuzzification (×1): not an answer: A fuzzy-logic step mapping crisp values to fuzzy sets, not a neural network architecture.
+- generative model (×1): not an answer: A broad statistical category rather than a specifically named neural network architecture.
+- generative models (×1): not an answer: A broad statistical category rather than a specifically named neural network architecture.
+- geo-spatial datasets (×1): not an answer: Data, not a neural network architecture.
+- gradient descent (×1): not an answer: An optimization method, which is out of scope.
+- hierarchical Dirichlet process (×1): not an answer: A Bayesian nonparametric model, not a neural network.
+- homeostatic plasticity (×1): not an answer: A biological mechanism, not a neural network architecture.
+- hyper-parameter (×1): not an answer: A training configuration setting, not an architecture.
+- image and video recognition (×1): not an answer: An application task, not a neural network architecture.
+- inference (×1): not an answer: A generic process term, not a neural network architecture.
+- inference system (×1): not an answer: A generic term, often fuzzy logic, not a named neural network architecture.
+- integral neural operators (×1): **to the Inbox** as Integral neural operator (race): A named neural operator family whose layers are integral kernel operators, e.g. the Fourier and graph neural operators.
+- interquartile (×1): not an answer: A statistical measure of spread, not a neural network.
+- iteratively re-weighted least squares (×1): not an answer: A numerical optimization algorithm, not a network architecture.
+- joint distribution (×1): not an answer: A probability concept, not a neural network.
+- k-nearest neighbors (×1): not an answer: A non-neural classification algorithm.
+- kernel principal component analysis (×1): not an answer: A dimensionality-reduction method, not a neural network.
+- latent variables (×1): not an answer: A modelling concept, not a named architecture.
+- log-probability (×1): not an answer: A mathematical quantity, not a neural network.
+- logistic sigmoid (×1): not an answer: An activation function, not an architecture.
+- long-term memory (×1): not an answer: A generic concept; the named architecture is LSTM, not this phrase.
+- machine learning (×1): not an answer: A field of study, not a neural network architecture.
+- machine translation (×1): not an answer: A task, not a neural network architecture.
+- mathematical equations (×1): not an answer: Not a neural network architecture.
+- memristor (×1): not an answer: A hardware device, not a neural network architecture.
+- modular neural networks (×1): the model's name 'Modular neural network' is already in the bank: A recognised architecture family in the literature that splits a network into specialised sub-networks.
+- multilayer perceptrons (×1): the model's name 'Multilayer perceptron' is already in the bank: A standard named feedforward architecture (MLP), given here in plural form.
+- mutual information (×1): not an answer: An information-theoretic quantity, not a neural network.
+- natural language processing (×1): not an answer: A field of study, not a neural network architecture.
+- nearest neighbour (×1): not an answer: A non-neural algorithm (nearest-neighbour search).
+- negative feedback (×1): not an answer: A control-systems concept, not a neural network.
+- neocortex (×1): not an answer: A biological brain structure, not a computing architecture.
+- non-convex problem (×1): not an answer: An optimization problem class, not a network architecture.
+- non-linear relations (×1): not an answer: A generic mathematical description, not a named architecture.
+- non-parametric method (×1): not an answer: A statistical category, not a neural network architecture.
+- optical components (×1): not an answer: Hardware parts, not a named neural network architecture.
+- optical neural network (×1): **to the Inbox** as Optical neural network (race): A named family of hardware neural networks that compute with light, such as diffractive deep neural networks.
+- overfitting (×1): not an answer: A training phenomenon, not an architecture.
+- pattern recognition (×1): not an answer: A task or field, not an architecture.
+- pointers (×1): not an answer: A programming concept, not a neural network.
+- predictive (×1): not an answer: An adjective, not an architecture.
+- preprocessing (×1): not an answer: A data preparation step, not an architecture.
+- principal component (×1): not an answer: A statistical method (PCA), not a neural network architecture.
+- probability distribution (×1): not an answer: A statistical concept, not an architecture.
+- question answering (×1): not an answer: An application task, not an architecture.
+- random-access memory (×1): not an answer: A hardware component, not a neural network.
+- recommender systems (×1): not an answer: An application area, not an architecture.
+- registers (×1): not an answer: A CPU hardware concept, not a neural network.
+- regression (×1): not an answer: A task type, not an architecture.
+- regression analysis (×1): not an answer: A statistical method, not an architecture.
+- regression model (×1): not an answer: A generic model type, not a named architecture.
+- regularization (×1): not an answer: A training technique, not an architecture.
+- reinforcement learning (×1): not an answer: A learning paradigm, not an architecture.
+- reliability (×1): not an answer: A general quality concept, not an architecture.
+- ridge regression (×1): not an answer: A regression method, not a neural network architecture.
+- robot navigation (×1): not an answer: An application, not an architecture.
+- selective attention (×1): not an answer: A cognitive concept, not a named architecture.
+- shrinkage (×1): not an answer: A statistical estimation concept, not an architecture.
+- sigmoid function (×1): not an answer: An activation function, not an architecture.
+- sigmoid functions (×1): not an answer: An activation function family, not an architecture.
+- sigmoidal (×1): not an answer: An adjective describing a shape, not an architecture.
+- sparse distributed memory (×1): **to the Inbox** as Sparse Distributed Memory (leak): Kanerva's SDM (1988) is a named associative memory model usually classed as a neural-network-style architecture.
+- stacked generalization (×1): not an answer: Wolpert's stacking is an ensemble training method, not a neural network architecture.
+- statistics (×1): not an answer: A field of study, not a neural network architecture.
+- structured (×1): not an answer: An adjective with no named architecture behind it.
+- supervised (×1): not an answer: A training paradigm, which is excluded.
+- supervised learning (×1): not an answer: A training method, which is excluded.
+- supervised strategy (×1): not an answer: Not a recognised named architecture or method.
+- support vector machines (×1): not an answer: A non-neural classifier family, not a neural network architecture.
+- topology (×1): not an answer: A mathematical concept, not a named architecture.
+- unsupervised (×1): not an answer: A training paradigm, which is excluded.
+- unsupervised learning (×1): not an answer: A training method, which is excluded.
+- use a similar experience to form a local model (×1): not an answer: A description of a learning approach (lazy or local learning), not a named architecture.
+- utility function (×1): not an answer: A decision-theory concept, not a neural network architecture.
+- vanishing gradient problem (×1): not an answer: A training difficulty, not an architecture.
+- wireless sensor networks (×1): not an answer: A networking concept unrelated to neural network architectures.

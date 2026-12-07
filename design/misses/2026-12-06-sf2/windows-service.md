@@ -1,0 +1,262 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## windows-service · Name a Windows service
+- AI Disclaimer · ×1
+- AVCTP Service · ×1
+- ActiveX Installer · ×1
+- AeLookupSvc · ×1
+- Agent Activation runtime · ×1
+- AllJoyn Router Service · ×1
+- App Readiness · ×1
+- AppIDSvc · ×1
+- AppMgmt · ×1
+- AppX Deployment Service · ×1
+- Appinfo · ×1
+- Application Identity · ×1
+- Application Management · ×1
+- AssignedAccessManager Service · ×1
+- AudioEndpointBuilder · ×1
+- Auto Time Zone Updater · ×1
+- Automatically start when Windows starts · ×1
+- Automatically start when a user logs in · ×1
+- AxInstSV · ×1
+- BFE · ×1
+- Background on System Services · ×1
+- Base Filtering Engine · ×1
+- Block Level Backup Engine Service · ×1
+- Blog · ×1
+- Bluetooth Audio Gateway Service · ×1
+- Bluetooth User Support Service · ×1
+- BranchCache · ×1
+- CNG Key Isolation · ×1
+- COMSysApp · ×1
+- Capability Access Manager Service · ×1
+- Capture Service · ×1
+- Cellular Time · ×1
+- CertPropSvc · ×1
+- Client License Service · ×1
+- Cloud Backup and Restore Service · ×1
+- Configuring how System Services start · ×1
+- Connected Devices Platform User Service · ×1
+- ConsentUX · ×1
+- Consumer Health Privacy · ×1
+- Contact Data · ×1
+- Contribute · ×1
+- CscService · ×1
+- DPS · ×1
+- Dark · ×1
+- Data Sharing Service · ×1
+- Data Usage · ×1
+- DevQuery Background Discovery Broker · ×1
+- Device Association Broker · ×1
+- Device Association Service · ×1
+- Device Install Service · ×1
+- Device Management Enrollment Service · ×1
+- Device Setup Manager · ×1
+- DevicePicker · ×1
+- DevicesFlow · ×1
+- Diagnostic Execution Service · ×1
+- Diagnostic System Host · ×1
+- Dialog Blocking Service · ×1
+- Disabled by default · ×1
+- Display Enhancement Service · ×1
+- Display Policy Service · ×1
+- EapHost · ×1
+- Embedded Mode · ×1
+- Enterprise App Management Service · ×1
+- EventSystem · ×1
+- Extensible Authentication Protocol · ×1
+- FDResPub · ×1
+- File History Service · ×1
+- FontCache · ×1
+- FontCache3.0.0.0 · ×1
+- Function Discovery Provider Host · ×1
+- GameDVR and Broadcast User Service · ×1
+- GraphicsPerfSvc · ×1
+- Guidance on disabling system services on Windows Server · ×1
+- HV Host Service · ×1
+- High contrast · ×1
+- HomeGroupProvider · ×1
+- Hyper-V Data Exchange Service · ×1
+- Hyper-V Guest Service Interface · ×1
+- Hyper-V Guest Shutdown Service · ×1
+- Hyper-V Heartbeat Service · ×1
+- Hyper-V PowerShell Direct Service · ×1
+- Hyper-V Remote Desktop Virtualization Service · ×1
+- Hyper-V Time Synchronization Service · ×1
+- Hyper-V Volume Shadow Copy Requestor · ×1
+- IKE and AuthIP IPsec Keying Modules · ×1
+- IKEEXT · ×1
+- IP Translation Configuration Service · ×1
+- IPBusEnum · ×1
+- KeyIso · ×1
+- KtmRm · ×1
+- KtmRm for Distributed Transaction Coordinator · ×1
+- Language Experience Service · ×1
+- Last updated on 2026-06-24 · ×1
+- Light · ×1
+- Local Profile Assistance Service · ×1
+- Local Session Manager · ×1
+- MSCamSvc · ×1
+- MSiSCSI · ×1
+- Mcx2Svc · ×1
+- Messaging Service · ×1
+- Microsoft Account Sign-in Assistant · ×1
+- Microsoft App-V Client · ×1
+- Microsoft Edge Update Service · ×1
+- Microsoft Keyboard Filter · ×1
+- Microsoft Passport · ×1
+- Microsoft Passport Container · ×1
+- Microsoft Storage Spaces SMP · ×1
+- Microsoft Store Install Service · ×1
+- Microsoft Windows SMS Router Service · ×1
+- Microsoft iSCSI Initiator Service · ×1
+- Name · ×1
+- Natural Authentication · ×1
+- Net.Tcp Port Sharing Service · ×1
+- NetTcpPortSharing · ×1
+- Netman · ×1
+- Network Connected Devices Auto-Setup · ×1
+- Network Connection Broker · ×1
+- Network Connectivity Assistant · ×1
+- Network Setup Service · ×1
+- Network Store Interface Service · ×1
+- NlaSvc · ×1
+- Now Playing Session Manager · ×1
+- PNRP Machine Name Publication Service · ×1
+- PNRPAutoReg · ×1
+- PNRPsvc · ×1
+- Payments and NFC/SE Manager · ×1
+- PcaSvc · ×1
+- Peer Networking Grouping · ×1
+- Peer Networking Identity Manager · ×1
+- PeerDistSvc · ×1
+- Pen Service · ×1
+- Pen devices · ×1
+- Per User Services in Windows · ×1
+- Per-user Services · ×1
+- PerfHost · ×1
+- Performance Counter DLL Host · ×1
+- Performance Logs & Alerts · ×1
+- Phone Service · ×1
+- Plan 9 Redirector Service · ×1
+- Plan 9 from Bell Labs · ×1
+- PolicyAgent · ×1
+- Portable Device Enumerator Service · ×1
+- Previous Versions · ×1
+- Printer Extensions and Notifications · ×1
+- Privacy · ×1
+- ProfSvc · ×1
+- ProtectedStorage · ×1
+- QWAVE · ×1
+- Quality Windows Audio Video Experience · ×1
+- Radio Management Service · ×1
+- RasAuto · ×1
+- Recommended Troubleshooting Service · ×1
+- Remote Procedure Call Locator · ×1
+- RemoteAccess · ×1
+- Retail Demo Service · ×1
+- RpcEptMapper · ×1
+- RpcLocator · ×1
+- SCPolicySvc · ×1
+- SCardSvr · ×1
+- SDRSVC · ×1
+- SNMP Trap · ×1
+- SamSs · ×1
+- Sensor Data Service · ×1
+- Sensor Monitoring Service · ×1
+- SensrSvc · ×1
+- Service Host based Services · ×1
+- Service Name · ×1
+- SessionEnv · ×1
+- Share things with nearby devices in Windows · ×1
+- Shared PC Account Manager · ×1
+- Smart Card Device Enumeration Service · ×1
+- Smart Card Removal Policy · ×1
+- Spatial Data Service · ×1
+- Spot Verifier · ×1
+- SstpSvc · ×1
+- State Repository Service · ×1
+- Still Image Acquisition Events · ×1
+- StorSvc · ×1
+- Storage Tiers Management · ×1
+- Sync Host · ×1
+- System Guard Runtime Monitor Broker · ×1
+- TabletInputService · ×1
+- TapiSrv · ×1
+- Terms of Use · ×1
+- Trademarks · ×1
+- TrkWks · ×1
+- TrustedInstaller · ×1
+- UI0Detect · ×1
+- Udk User Service · ×1
+- UmRdpService · ×1
+- Update Orchestrator Service for Windows Update · ×1
+- User Data Access · ×1
+- User Data Storage · ×1
+- User Experience Virtualization Service · ×1
+- User Manager · ×1
+- Using PowerShell to Manage Services · ×1
+- UxSms · ×1
+- VaultSvc · ×1
+- Volumetric Audio Compositor Service · ×1
+- WMI Performance Adapter · ×1
+- WMPNetworkSvc · ×1
+- WPCSvc · ×1
+- WPDBusEnum · ×1
+- WWAN AutoConfig · ×1
+- WalletService · ×1
+- WarpJITSvc · ×1
+- WatAdminSvc · ×1
+- WbioSrvc · ×1
+- WcsPlugInService · ×1
+- WdiServiceHost · ×1
+- WdiSystemHost · ×1
+- Web Account Manager · ×1
+- Web Client · ×1
+- WebClient · ×1
+- Wecsvc · ×1
+- Wi-Fi Direct Services Connection Manager · ×1
+- WinHttpAutoProxySvc · ×1
+- Windows Connect Now · ×1
+- Windows Encryption Provider Host Service · ×1
+- Windows License Manager Service · ×1
+- Windows Perception Service · ×1
+- Windows Perception Simulation Service · ×1
+- Windows Push Notifications User Service · ×1
+- Windows PushToInstall Service · ×1
+- Windows Subsystem for Linux · ×1
+- Wired AutoConfig · ×1
+- Work Folders · ×1
+- WwanSvc · ×1
+- bthserv · ×1
+- defragsvc · ×1
+- dot3svc · ×1
+- eTSrv · ×1
+- ehRecvr · ×1
+- ehSched · ×1
+- fdPHost · ×1
+- hidserv · ×1
+- hkmsvc · ×1
+- idsvc · ×1
+- iphlpsvc · ×1
+- lmhosts · ×1
+- napagent · ×1
+- nsi · ×1
+- ose · ×1
+- osppsvc · ×1
+- p2pimsvc · ×1
+- p2psvc · ×1
+- pla · ×1
+- sppsvc · ×1
+- sppuinotify · ×1
+- swprv · ×1
+- ufad-ws60 · ×1
+- upnphost · ×1
+- wbengine · ×1
+- wcncsvc · ×1
+- wercplsupport · ×1
+- wmiApSrv · ×1
+- wscsvc · ×1
+- wudfsvc · ×1
+- © Microsoft 2026 · ×1

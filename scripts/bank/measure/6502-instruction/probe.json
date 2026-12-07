@@ -1,0 +1,702 @@
+[
+ {
+  "name": "LDA",
+  "aliases": [
+   "load accumulator"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "STA",
+  "aliases": [
+   "store accumulator"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "LDX",
+  "aliases": [
+   "load x register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "LDY",
+  "aliases": [
+   "load y register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "common"
+ },
+ {
+  "name": "STX",
+  "aliases": [
+   "store x register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "STY",
+  "aliases": [
+   "store y register"
+  ],
+  "sub_kind": "load and store",
+  "depth": "mid"
+ },
+ {
+  "name": "TAX",
+  "aliases": [
+   "transfer a to x"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "common"
+ },
+ {
+  "name": "TXS",
+  "aliases": [
+   "transfer x to stack pointer"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "common"
+ },
+ {
+  "name": "PHA",
+  "aliases": [
+   "push accumulator"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "common"
+ },
+ {
+  "name": "PLA",
+  "aliases": [
+   "pull accumulator",
+   "pop accumulator"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "common"
+ },
+ {
+  "name": "TXA",
+  "aliases": [
+   "transfer x to a"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "TAY",
+  "aliases": [
+   "transfer a to y"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "PHP",
+  "aliases": [
+   "push processor status"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "PLP",
+  "aliases": [
+   "pull processor status"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "mid"
+ },
+ {
+  "name": "TYA",
+  "aliases": [
+   "transfer y to a"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "TSX",
+  "aliases": [
+   "transfer stack pointer to x"
+  ],
+  "sub_kind": "register transfers and stack",
+  "depth": "deep"
+ },
+ {
+  "name": "INX",
+  "aliases": [
+   "increment x"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "ADC",
+  "aliases": [
+   "add with carry"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "SBC",
+  "aliases": [
+   "subtract with carry"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "logical and"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "EOR",
+  "aliases": [
+   "exclusive or"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "INC",
+  "aliases": [
+   "increment memory"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "DEC",
+  "aliases": [
+   "decrement memory"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "CMP",
+  "aliases": [
+   "compare accumulator"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "common"
+ },
+ {
+  "name": "INY",
+  "aliases": [
+   "increment y"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "DEX",
+  "aliases": [
+   "decrement x"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "ORA",
+  "aliases": [
+   "inclusive or"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "BIT",
+  "aliases": [
+   "bit test"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "DEY",
+  "aliases": [
+   "decrement y"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "CPX",
+  "aliases": [
+   "compare x"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "mid"
+ },
+ {
+  "name": "CPY",
+  "aliases": [
+   "compare y"
+  ],
+  "sub_kind": "arithmetic and logic",
+  "depth": "deep"
+ },
+ {
+  "name": "ASL",
+  "aliases": [
+   "arithmetic shift left"
+  ],
+  "sub_kind": "shifts and rotates",
+  "depth": "common"
+ },
+ {
+  "name": "LSR",
+  "aliases": [
+   "logical shift right"
+  ],
+  "sub_kind": "shifts and rotates",
+  "depth": "common"
+ },
+ {
+  "name": "ROL",
+  "aliases": [
+   "rotate left"
+  ],
+  "sub_kind": "shifts and rotates",
+  "depth": "mid"
+ },
+ {
+  "name": "ROR",
+  "aliases": [
+   "rotate right"
+  ],
+  "sub_kind": "shifts and rotates",
+  "depth": "mid"
+ },
+ {
+  "name": "JMP",
+  "aliases": [
+   "jump"
+  ],
+  "sub_kind": "jumps, calls and returns",
+  "depth": "common"
+ },
+ {
+  "name": "JSR",
+  "aliases": [
+   "jump to subroutine"
+  ],
+  "sub_kind": "jumps, calls and returns",
+  "depth": "common"
+ },
+ {
+  "name": "RTS",
+  "aliases": [
+   "return from subroutine"
+  ],
+  "sub_kind": "jumps, calls and returns",
+  "depth": "common"
+ },
+ {
+  "name": "RTI",
+  "aliases": [
+   "return from interrupt"
+  ],
+  "sub_kind": "jumps, calls and returns",
+  "depth": "common"
+ },
+ {
+  "name": "BRK",
+  "aliases": [
+   "break"
+  ],
+  "sub_kind": "jumps, calls and returns",
+  "depth": "common"
+ },
+ {
+  "name": "BNE",
+  "aliases": [
+   "branch if not equal"
+  ],
+  "sub_kind": "branches",
+  "depth": "common"
+ },
+ {
+  "name": "BEQ",
+  "aliases": [
+   "branch if equal"
+  ],
+  "sub_kind": "branches",
+  "depth": "common"
+ },
+ {
+  "name": "BCC",
+  "aliases": [
+   "branch if carry clear"
+  ],
+  "sub_kind": "branches",
+  "depth": "mid"
+ },
+ {
+  "name": "BCS",
+  "aliases": [
+   "branch if carry set"
+  ],
+  "sub_kind": "branches",
+  "depth": "mid"
+ },
+ {
+  "name": "BMI",
+  "aliases": [
+   "branch if minus"
+  ],
+  "sub_kind": "branches",
+  "depth": "deep"
+ },
+ {
+  "name": "BPL",
+  "aliases": [
+   "branch if plus"
+  ],
+  "sub_kind": "branches",
+  "depth": "deep"
+ },
+ {
+  "name": "BVC",
+  "aliases": [
+   "branch if overflow clear"
+  ],
+  "sub_kind": "branches",
+  "depth": "deep"
+ },
+ {
+  "name": "BVS",
+  "aliases": [
+   "branch if overflow set"
+  ],
+  "sub_kind": "branches",
+  "depth": "deep"
+ },
+ {
+  "name": "NOP",
+  "aliases": [
+   "no operation"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "common"
+ },
+ {
+  "name": "CLC",
+  "aliases": [
+   "clear carry"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "common"
+ },
+ {
+  "name": "SEC",
+  "aliases": [
+   "set carry"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "common"
+ },
+ {
+  "name": "SEI",
+  "aliases": [
+   "set interrupt disable"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "common"
+ },
+ {
+  "name": "CLD",
+  "aliases": [
+   "clear decimal"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "mid"
+ },
+ {
+  "name": "SED",
+  "aliases": [
+   "set decimal"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "deep"
+ },
+ {
+  "name": "CLI",
+  "aliases": [
+   "clear interrupt disable"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "deep"
+ },
+ {
+  "name": "CLV",
+  "aliases": [
+   "clear overflow"
+  ],
+  "sub_kind": "flag and misc",
+  "depth": "deep"
+ },
+ {
+  "name": "LAX",
+  "aliases": [
+   "load a and x"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "mid"
+ },
+ {
+  "name": "SAX",
+  "aliases": [
+   "AXS",
+   "AAX"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "mid"
+ },
+ {
+  "name": "DCP",
+  "aliases": [
+   "DCM"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "ISC",
+  "aliases": [
+   "ISB",
+   "INS"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "SLO",
+  "aliases": [
+   "ASO"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "RLA",
+  "aliases": [],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "SRE",
+  "aliases": [
+   "LSE"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "RRA",
+  "aliases": [],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "XAA",
+  "aliases": [
+   "ANE"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "ANC",
+  "aliases": [
+   "AAC"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "ALR",
+  "aliases": [
+   "ASR"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "ARR",
+  "aliases": [],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "SBX",
+  "aliases": [
+   "CBX"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "AHX",
+  "aliases": [
+   "AXA",
+   "SHA"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "SHX",
+  "aliases": [
+   "SXA",
+   "XAS"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "SHY",
+  "aliases": [
+   "SYA",
+   "SAY"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "TAS",
+  "aliases": [
+   "SHS"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "LAS",
+  "aliases": [
+   "LAR",
+   "LAE"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "KIL",
+  "aliases": [
+   "JAM",
+   "HLT"
+  ],
+  "sub_kind": "undocumented NMOS",
+  "depth": "deep"
+ },
+ {
+  "name": "BRA",
+  "aliases": [
+   "branch always"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "mid"
+ },
+ {
+  "name": "STZ",
+  "aliases": [
+   "store zero"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "mid"
+ },
+ {
+  "name": "PHX",
+  "aliases": [
+   "push x"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "PHY",
+  "aliases": [
+   "push y"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "PLX",
+  "aliases": [
+   "pull x",
+   "pop x"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "PLY",
+  "aliases": [
+   "pull y",
+   "pop y"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "TRB",
+  "aliases": [
+   "test and reset bits"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "TSB",
+  "aliases": [
+   "test and set bits"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "BBR",
+  "aliases": [
+   "branch on bit reset"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "BBS",
+  "aliases": [
+   "branch on bit set"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "RMB",
+  "aliases": [
+   "reset memory bit"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ },
+ {
+  "name": "SMB",
+  "aliases": [
+   "set memory bit"
+  ],
+  "sub_kind": "65C02 additions",
+  "depth": "deep"
+ }
+]

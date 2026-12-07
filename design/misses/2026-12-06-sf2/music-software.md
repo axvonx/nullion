@@ -1,0 +1,658 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## music-software · Name a music-making program
+- AAC · ×1
+- AAF · ×1
+- ABC notation · ×1
+- AIFF · ×1
+- AIMP · ×1
+- API · ×1
+- ASIO · ×1
+- AU · ×1
+- Acoustica Mixcraft · ×1
+- Acoustica [ 9 ] · ×1
+- Active organizations · ×1
+- Adobe Premiere Elements · ×1
+- Adobe Premiere Pro · ×1
+- Adobe Soundbooth · ×1
+- Adobe Systems · ×1
+- Advanced Visualization Studio · ×1
+- Airtime · ×1
+- Algorithmic composition · ×1
+- Amarok · ×1
+- Ambient · ×1
+- Ambient music · ×1
+- Amiga · ×1
+- AmigaOS · ×1
+- Amsynth · ×1
+- Android · ×1
+- Antescofo · ×1
+- Apache-2.0 · ×1
+- Apple · ×1
+- ArcSoft · ×1
+- ArcSoft TotalMedia Theatre · ×1
+- Arduinome · ×1
+- Artificial intelligence · ×1
+- Asian · ×1
+- Atari Jaguar · ×1
+- Atari ST · ×1
+- Audacious · ×1
+- Audicom · ×1
+- Audio Units · ×1
+- Audio editing software · ×1
+- Audio electronics · ×1
+- Audio players · ×1
+- Audio plug-in · ×1
+- Audio plug-ins · ×1
+- AudioDesk · ×1
+- Avid · ×1
+- Avid Technology · ×1
+- A–F · ×1
+- BBC Radiophonic Workshop · ×1
+- BIAS Peak · ×1
+- BMP · ×1
+- BSD · ×1
+- BWF · ×1
+- BandLab Technologies · ×1
+- Bank Street Music Writer · ×1
+- Barry Vercoe · ×1
+- Baudline · ×1
+- Beat Saber · ×1
+- BeatRoot · ×1
+- Bell Labs · ×1
+- Blackmagic Design · ×1
+- Blues · ×1
+- Bol Processor · ×1
+- Boris FX · ×1
+- Brasero · ×1
+- Breakbeat · ×1
+- By country · ×1
+- CCRMA · ×1
+- CD Player · ×1
+- CDex · ×1
+- CEMAMu · ×1
+- CPU Sim · ×1
+- Campcaster · ×1
+- Canorus · ×1
+- CapCut · ×1
+- Caribbean · ×1
+- Category · ×1
+- Category:MIDI standards · ×1
+- Category:Music software plugin architectures · ×1
+- Center for New Music and Audio Technologies · ×1
+- Central · ×1
+- Charles Dodge · ×1
+- Chile · ×1
+- Chiptune · ×1
+- Choir · ×1
+- Chordify · ×1
+- Circuit bending · ×1
+- Classical and art music traditions · ×1
+- Clementine · ×1
+- Clickradio · ×1
+- Cmajor · ×1
+- Cockos · ×1
+- Commercial · ×1
+- Comparison · ×1
+- Comparison Category · ×1
+- Comparison of MIDI editors and sequencers · ×1
+- Comparison of audio player software · ×1
+- Comparison of audio synthesis environments · ×1
+- Comparison of digital audio editors · ×1
+- Comparison of feed aggregators · ×1
+- Comparison of free software for audio · ×1
+- Comparison of music education software · ×1
+- Comparison of on-demand streaming music services · ×1
+- Comparison of online music lockers · ×1
+- Comparison of scorewriters · ×1
+- Compositions · ×1
+- Computer Music Center · ×1
+- Computer Music Center at Columbia · ×1
+- Computer music · ×1
+- Connect Player · ×1
+- Content delivery network · ×1
+- Core Pocket Media Player · ×1
+- Country · ×1
+- Cross-platform · ×1
+- Cross/CrossDJ · ×1
+- Crypt of the NecroDancer · ×1
+- Cthugha · ×1
+- Cubase Score · ×1
+- Cubase Score versions 1–2 · ×1
+- Cubasic · ×1
+- Cultural and regional genres · ×1
+- Curtis Roads · ×1
+- DARMS · ×1
+- DJ § Software · ×1
+- DSSI · ×1
+- DVD Player · ×1
+- Dancehall · ×1
+- David Cope · ×1
+- DeaDBeeF · ×1
+- Defunct · ×1
+- Dell MediaDirect · ×1
+- Diamond Cut ART · ×1
+- Diamond Cut Productions · ×1
+- Digital audio editor · ×1
+- Digital audio workstation · ×1
+- Digital synthesis · ×1
+- DirectMusic · ×1
+- DirectMusic Producer · ×1
+- Director Musices · ×1
+- Disco · ×1
+- DivX Player · ×1
+- Downtempo · ×1
+- Drum and bass · ×1
+- Dub · ×1
+- Dubstep · ×1
+- Dynamic music · ×1
+- EDM · ×1
+- EMF · ×1
+- ENT · ×1
+- EPS · ×1
+- EarMaster · ×1
+- EarSketch · ×1
+- Early Notation Typesetter · ×1
+- Electribe · ×1
+- Electric VLSI Design System · ×1
+- Electro · ×1
+- Electroacoustic music · ×1
+- Electroacoustic music Musique concrète · ×1
+- Electronic · ×1
+- Electronic Ambient · ×1
+- Electronic Arts · ×1
+- Electronic Music Foundation · ×1
+- Electronic music · ×1
+- Emagic · ×1
+- European · ×1
+- Eventide · ×1
+- Exact Audio Copy · ×1
+- Exaile · ×1
+- Experimental Music Studios · ×1
+- Experimental forms · ×1
+- Experimental music · ×1
+- Experiments in Musical Intelligence · ×1
+- Extension:Score · ×1
+- FFmpeg · ×1
+- FLAC · ×1
+- Fender · ×1
+- File format · ×1
+- File formats · ×1
+- Final Scratch · ×1
+- Flat · ×1
+- Folk traditions · ×1
+- Folk traditions American Central · ×1
+- Forth · ×1
+- France · ×1
+- Free Studio · ×1
+- Free and open-source · ×1
+- Free software · ×1
+- Free software audio players · ×1
+- FreeBSD · ×1
+- Freemake Audio Converter · ×1
+- Freemium · ×1
+- Freemium software · ×1
+- Freeware · ×1
+- Frescobaldi · ×1
+- GIF · ×1
+- GLICOL · ×1
+- GNOME Videos · ×1
+- GNU Circuit Analysis Package · ×1
+- GNU GPLv2 · ×1
+- GNU Solfege · ×1
+- GOM Player · ×1
+- GPL-2.0-only · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-only · ×1
+- GPL-3.0-or-later · ×1
+- Gamelan · ×1
+- General lists · ×1
+- Generative music software · ×1
+- Genres · ×1
+- Germany · ×1
+- GibsonApp · ×1
+- Giuseppe di Giugno · ×1
+- Glitch · ×1
+- Gottfried Michael Koenig · ×1
+- Grime · ×1
+- Groove Music · ×1
+- Groupe de Recherches Musicales · ×1
+- Guayadeque · ×1
+- Guitar Rig · ×1
+- Gérard Pape · ×1
+- G–M · ×1
+- HTML · ×1
+- Hardcore · ×1
+- Hardcore punk · ×1
+- Hardstyle · ×1
+- Harmony Assistant · ×1
+- Harrison Consoles · ×1
+- Heavy metal · ×1
+- Helix · ×1
+- Hip-hop · ×1
+- Historically informed performance · ×1
+- Hobnox · ×1
+- House · ×1
+- Hyperinstrument · ×1
+- ICEM · ×1
+- ICMA · ×1
+- IDM · ×1
+- IEM · ×1
+- IINA · ×1
+- IRCAM · ×1
+- IT · ×1
+- Iannis Xenakis · ×1
+- Illiac Suite · ×1
+- Image-Line · ×1
+- Import · ×1
+- In folk music · ×1
+- In rock music · ×1
+- Inactive organizations · ×1
+- Indaba Music · ×1
+- Index of music articles · ×1
+- Industrial · ×1
+- Industrial music · ×1
+- Institute of Sonology · ×1
+- InterActual Player · ×1
+- Internet portal · ×1
+- Ixi lang · ×1
+- JACK · ×1
+- JPEG · ×1
+- JRiver Media Center · ×1
+- Jamulus · ×1
+- Java · ×1
+- Jazz · ×1
+- Jean-Claude Risset · ×1
+- Jeff Minter · ×1
+- John Chowning · ×1
+- Jokosher · ×1
+- JuK · ×1
+- Juice · ×1
+- Julia · ×1
+- Justin Frankel · ×1
+- KMPlayer · ×1
+- KTH · ×1
+- KTechLab · ×1
+- Kaffeine · ×1
+- Kodi · ×1
+- Kurzweil Digital Piano · ×1
+- LADSPA · ×1
+- LGPL · ×1
+- LGPL-2.1-only · ×1
+- LGPL-2.1-or-later · ×1
+- LTspice · ×1
+- LUNA · ×1
+- LV2 · ×1
+- Laptop orchestra · ×1
+- Laurie Spiegel · ×1
+- Leland Smith · ×1
+- Lexicon · ×1
+- License · ×1
+- LilyPond Denemo · ×1
+- Line 6 · ×1
+- Linear Technology · ×1
+- Linux · ×1
+- List · ×1
+- List Comparison · ×1
+- List of Linux audio software · ×1
+- List of audio conversion software · ×1
+- List of audio programming languages · ×1
+- List of free electronics circuit simulators · ×1
+- List of genres · ×1
+- List of guitar tablature software · ×1
+- List of music software · ×1
+- List of scorewriters · ×1
+- List of vocoders § Software vocoder models · ×1
+- Lists · ×1
+- Logic Express · ×1
+- Logic Express / Studio · ×1
+- Loop · ×1
+- Loudspeaker · ×1
+- MAGIX Samplitude · ×1
+- MAS · ×1
+- MID · ×1
+- MIDI · ×1
+- MIDI Converter Studio · ×1
+- MIDI Show Control · ×1
+- MIDI Show Control software · ×1
+- MIDI controller · ×1
+- MIDIbox · ×1
+- MOD · ×1
+- MP3 · ×1
+- MPEG-4 Structured Audio · ×1
+- MPlayer · ×1
+- MPlayer / mpv · ×1
+- Mac OS X · ×1
+- MacOS · ×1
+- MachFive · ×1
+- Mackie · ×1
+- Magic Music Visuals · ×1
+- MagicScore · ×1
+- Magix · ×1
+- Magix Samplitude · ×1
+- Main article · ×1
+- Marc Battier · ×1
+- Mark of the Unicorn · ×1
+- Martial · ×1
+- Mathematical software · ×1
+- Max Mathews · ×1
+- Media Go · ×1
+- Media Player Classic · ×1
+- Media player software · ×1
+- MediaCoder · ×1
+- MediaHuman Audio Converter · ×1
+- MediaMonkey · ×1
+- MediaPortal · ×1
+- Meludia · ×1
+- Mercury · ×1
+- MetaSynth · ×1
+- Micro-Cap · ×1
+- Microgenres · ×1
+- Microsoft · ×1
+- Microsoft Movies & TV · ×1
+- Microsoft Windows · ×1
+- Microsound · ×1
+- Middle Eastern and North African · ×1
+- MidiEditor · ×1
+- MilkDrop · ×1
+- Miller Puckette · ×1
+- Minimoog · ×1
+- Miro · ×1
+- Mobile · ×1
+- Mod4Win · ×1
+- Module · ×1
+- Monkey's Audio · ×1
+- Monome · ×1
+- Moodagent · ×1
+- Mortuos Plango · ×1
+- Mpg123 · ×1
+- Muine · ×1
+- Multitrack recording · ×1
+- MuseScore developer community · ×1
+- Music OCR · ×1
+- Music Player Daemon · ×1
+- Music Tech · ×1
+- Music and artificial intelligence · ×1
+- Music and mathematics · ×1
+- Music genre lists · ×1
+- Music genres · ×1
+- Music genres and styles · ×1
+- Music information retrieval · ×1
+- Music on Console · ×1
+- Music portal · ×1
+- Music sequencer · ×1
+- Music technology · ×1
+- Music tracker · ×1
+- Music visualization · ×1
+- MusicBee · ×1
+- MusicXML · ×1
+- Musical analysis · ×1
+- Musicolet · ×1
+- MusikCube · ×1
+- Musink · ×1
+- Musique concrète · ×1
+- NCH Software · ×1
+- NHK · ×1
+- NIME · ×1
+- NU-Tech · ×1
+- Name · ×1
+- Native Instruments · ×1
+- Neon · ×1
+- Netlabel · ×1
+- Neumes · ×1
+- Ngspice · ×1
+- No cost for most tools · ×1
+- No longer developed · ×1
+- Nodal · ×1
+- Noise · ×1
+- Noise Station · ×1
+- Noise music · ×1
+- North · ×1
+- N–R · ×1
+- OMF · ×1
+- OS · ×1
+- Oberlin TIMARA Labs · ×1
+- Ocarina · ×1
+- Oceanic and Australian · ×1
+- Octophonic sound · ×1
+- Ogg · ×1
+- Ogle DVD Player · ×1
+- Online · ×1
+- OpenBSD · ×1
+- OpenBroadcaster · ×1
+- OpenTL · ×1
+- Opusmodus · ×1
+- OrangeVocoder · ×1
+- Orchestration · ×1
+- Oregano · ×1
+- Orion Studio · ×1
+- Other topics · ×1
+- Outline of music · ×1
+- PBM · ×1
+- PCM · ×1
+- PCM Native · ×1
+- PCX · ×1
+- PDF · ×1
+- PICT · ×1
+- PLUM · ×1
+- PNG · ×1
+- PS · ×1
+- Pagan · ×1
+- Pandora · ×1
+- Panopto · ×1
+- Parole · ×1
+- Passport Designs · ×1
+- Paul Lansky · ×1
+- Pay-what-you-want · ×1
+- Peel · ×1
+- People · ×1
+- Personal video recorders · ×1
+- PetSynth · ×1
+- Philip Hazel · ×1
+- Philips Natuurkundig Laboratorium · ×1
+- Photos · ×1
+- Places · ×1
+- Platinum Blue Music Intelligence · ×1
+- Plex · ×1
+- Pop · ×1
+- Popular · ×1
+- Popular Blues · ×1
+- Popular styles · ×1
+- PotPlayer · ×1
+- Power Tab Editor · ×1
+- PowerDVD · ×1
+- PreSonus · ×1
+- Princeton Sound Lab · ×1
+- Programs · ×1
+- Progressive · ×1
+- Propellerhead · ×1
+- Propellerhead Software · ×1
+- Proprietary · ×1
+- Prosoniq · ×1
+- Psychedelia · ×1
+- Psychedelic · ×1
+- Punk rock · ×1
+- Punk rock Hardcore punk · ×1
+- Pyramix · ×1
+- Qt framework · ×1
+- QuickTime · ×1
+- Quite Universal Circuit Simulator · ×1
+- Quod Libet · ×1
+- REX2 · ×1
+- RF64 · ×1
+- RSE · ×1
+- RTAS · ×1
+- Radio software · ×1
+- Radiodrum · ×1
+- Raspberry Pi · ×1
+- ReWire · ×1
+- RealPlayer · ×1
+- Reggae · ×1
+- Rekordbox · ×1
+- Rhyme Genie · ×1
+- Rhythm game · ×1
+- Rhythmbox · ×1
+- Richard Boulanger · ×1
+- RiffWorks · ×1
+- Riffusion · ×1
+- Robotic art · ×1
+- Rock · ×1
+- Rock Heavy metal · ×1
+- Rocksmith · ×1
+- Roger Reynolds · ×1
+- Rubato Composer · ×1
+- S3M · ×1
+- SDII · ×1
+- SEAMUS · ×1
+- SFZ · ×1
+- SGX-1 Premium Piano · ×1
+- SMPlayer · ×1
+- SPICE · ×1
+- STEIM · ×1
+- SVG · ×1
+- Sampling · ×1
+- Samplitude / Sequoia · ×1
+- San Francisco Tape Music Center · ×1
+- SapWin · ×1
+- Scala · ×1
+- Scheme · ×1
+- ScoreCloud Express · ×1
+- ScoreCloud Studio · ×1
+- Scorewriter · ×1
+- Scorewriters · ×1
+- Scorewriters Free and open-source Gregorio · ×1
+- Sequoia · ×1
+- Serato · ×1
+- Shareware · ×1
+- Signal · ×1
+- SingingCoach · ×1
+- SmartScore 64 NE · ×1
+- SoX · ×1
+- Society for Mathematics and Computation in Music · ×1
+- Software · ×1
+- Software effect processor · ×1
+- Software license · ×1
+- Software synthesizer · ×1
+- Software synthesizers · ×1
+- Songbird · ×1
+- Sonic Visualiser · ×1
+- Sony Acid Pro · ×1
+- Sony Sound Forge · ×1
+- Sony Vegas · ×1
+- Sound Recorder · ×1
+- Sound and music computing · ×1
+- Sound recording and reproduction · ×1
+- Sound synthesis · ×1
+- Sound synthesis Digital synthesis · ×1
+- Sound system · ×1
+- SoundCloud · ×1
+- SoundEdit · ×1
+- SoundFont · ×1
+- SoundFonts · ×1
+- SoundMonitor · ×1
+- Soundbooth · ×1
+- Soundscape 32 · ×1
+- Soundtrack · ×1
+- Soundtrack Pro · ×1
+- Soundtrack creation software · ×1
+- South · ×1
+- SpectraLayers [ 10 ] · ×1
+- Spectrum analyzer · ×1
+- Spotify · ×1
+- Steinberg · ×1
+- Steinberg WaveLab · ×1
+- Studio · ×1
+- Studio as compositional tool · ×1
+- Studio d'Essai · ×1
+- Studio di fonologia musicale di Radio Milano · ×1
+- Studio for Electronic Music · ×1
+- Stutter Edit · ×1
+- Sub-Saharan African · ×1
+- Suno AI · ×1
+- Synapse Orion · ×1
+- Synth-pop · ×1
+- Synthesia · ×1
+- S–Z · ×1
+- TC Works Spark · ×1
+- TIFF · ×1
+- Tape loop · ×1
+- TeX · ×1
+- Techniques · ×1
+- Techno · ×1
+- Tenori-on · ×1
+- The Hub · ×1
+- Themes and movements · ×1
+- TineFune · ×1
+- Toonzaal · ×1
+- Toonzaal Studio · ×1
+- Total Recorder · ×1
+- Total Recorder [ 11 ] · ×1
+- Tracker · ×1
+- Trance · ×1
+- Trimpin · ×1
+- Truevision TGA · ×1
+- Turntablism · ×1
+- Turntablism Hip-hop · ×1
+- UK garage · ×1
+- UPIC · ×1
+- Udio · ×1
+- Uses accordion · ×1
+- VLC · ×1
+- VLC Media Player · ×1
+- VST · ×1
+- VST3 · ×1
+- Vaporwave · ×1
+- Vegas Pro · ×1
+- Video game music · ×1
+- Video players · ×1
+- Virtual Light Machine · ×1
+- Virtual Studio Technology · ×1
+- Virtual piano · ×1
+- Visual Music Tone Painter · ×1
+- Vocal coach · ×1
+- WAV · ×1
+- WMA · ×1
+- WMA Convert · ×1
+- WMF · ×1
+- WORM studio · ×1
+- WYSIWYG · ×1
+- WYSIWYM · ×1
+- WaveLab [ 12 ] · ×1
+- WavePad · ×1
+- WavePad Audio Editor · ×1
+- WaveSurfer · ×1
+- WinDVD · ×1
+- WinScore · ×1
+- Winamp · ×1
+- Windows · ×1
+- Windows Media Player · ×1
+- Windows Media Player Legacy · ×1
+- Wine · ×1
+- Wolfram Language · ×1
+- XM · ×1
+- XMMS · ×1
+- XMMS2 · ×1
+- XPS · ×1
+- Xine · ×1
+- Yousician · ×1
+- active · ×1
+- cloud · ×1
+- doubleTwist · ×1
+- ffplay · ×1
+- fre:ac · ×1
+- gLogic · ×1
+- iHeartRadio · ×1
+- iOS · ×1
+- iTunes · ×1
+- iZotope · ×1
+- jEdit plugin · ×1
+- jamming · ×1
+- jetAudio · ×1
+- k3b · ×1
+- macOS · ×1
+- mp3DirectCut · ×1
+- mpv · ×1
+- n-Track Studio [ 4 ] · ×1
+- osu! · ×1
+- qmmp · ×1
+- § Choir and Learn to Sing Software · ×1

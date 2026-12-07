@@ -1,0 +1,546 @@
+# Missed-guess triage: arcade-system-board.md (2026-12-06)
+
+## arcade-system-board · Name an arcade system board
+
+- 2D (×1): not an answer: A graphics dimensionality term, not an arcade system board.
+- 32X (×1): not an answer: A home console add-on for the Mega Drive, not an arcade board.
+- 3D (×1): not an answer: A graphics dimensionality term, not an arcade system board.
+- 3D polygon graphics (×1): not an answer: A rendering technique, not an arcade system board.
+- 4X (×1): not an answer: A game genre, not an arcade system board.
+- A.B. Cop (×1): not an answer: A single arcade game, not a system board.
+- AAA (×1): not an answer: A game-industry budget term, not an arcade system board.
+- AI (×1): not an answer: A general computing field, not an arcade system board.
+- ALBEGASll (×1): not an answer: Not a recognised arcade system board.
+- ALLS (×1): not an answer: Not a recognised arcade system board.
+- AS-1 (×1): not an answer: Not a recognised arcade system board.
+- Accessories (×1): not an answer: A generic term, not an arcade system board.
+- Ace Combat (×1): not an answer: A flight game series, not an arcade system board.
+- Adaptations (×1): not an answer: A generic term, not an arcade system board.
+- Adventure (×1): not an answer: A game genre, not an arcade system board.
+- Advergame (×1): not an answer: A promotional game type, not an arcade system board.
+- After Burner (×1): not an answer: A single Sega arcade game, not a system board.
+- After Burner Climax (×1): not an answer: A single Sega arcade game, not a system board.
+- Air Trix (×1): not an answer: A single arcade game, not a system board.
+- Alien Storm (×1): not an answer: A single Sega arcade game, not a system board.
+- Alien Syndrome (×1): not an answer: A single Sega arcade game, not a system board.
+- Allan Alcorn (×1): not an answer: A person (Pong's designer), not an arcade system board.
+- Altered Beast (×1): not an answer: A single Sega arcade game, not a system board.
+- Altered Beast [ 66 ] (×1): not an answer: A single arcade game entry with a stray annotation, not a system board.
+- Amstrad Mega PC (×1): not an answer: A personal computer, not an arcade system board.
+- Amusement venues (×1): not an answer: A place where arcade machines are installed, not a board or platform.
+- Answer X Answer (×1): not an answer: Not a recognised arcade system board or platform.
+- Apple Bandai Pippin (×1): not an answer: A home console, not an arcade system board.
+- Arcade History (×1): not an answer: A topic or subject, not a named board.
+- Arcade board (×1): not an answer: A generic term, not a named system board.
+- Arcade cabinet (×1): not an answer: A cabinet, which the prompt excludes.
+- Arcade game (×1): not an answer: A generic term for a game, not a system board.
+- Arcade games (×1): not an answer: A generic term for games, not a system board.
+- Arcade system board (×1): not an answer: The generic category restated, not a named instance.
+- Arcade system boards (×1): not an answer: The generic category restated, not a named instance.
+- Arcade systems (×1): not an answer: The generic category restated, not a named instance.
+- Arcade1Up (×1): not an answer: A maker of arcade cabinets, which the prompt excludes.
+- Artillery (×1): not an answer: A game title, not a system board.
+- Asteroids (×1): not an answer: A game title, not a system board.
+- Astron Belt (×1): not an answer: A game title, not a system board.
+- Atari Football (×1): not an answer: A game title, not a system board.
+- Atari VCS (×1): not an answer: A home console, not an arcade system board.
+- Audio game (×1): not an answer: A genre of game, not a system board.
+- Auto battler (×1): not an answer: A game genre, not a system board.
+- Avalon no Kagi (×1): not an answer: A game title, not a system board.
+- Bagatelle (×1): not an answer: A tabletop game, not a system board.
+- Bally Midway (×1): not an answer: A company, not a named system board.
+- Bandai Namco Holdings (×1): not an answer: A company, not a system board.
+- Bandai RX-78 (×1): not an answer: A model kit product, not an arcade system board.
+- Battle royale (×1): not an answer: A game genre, not a system board.
+- Battlezone (×1): not an answer: A game title, not an arcade system board or platform.
+- Bayonetta (×1): not an answer: A game title, not an arcade system board or platform.
+- Beat 'em up (×1): not an answer: A game genre, not an arcade system board or platform.
+- Beatmania (×1): not an answer: A game series, not an arcade system board or platform.
+- Best games (×1): not an answer: Not a named arcade system board or platform.
+- Big Buck (×1): not an answer: A game title, not an arcade system board or platform.
+- Block breaker (×1): not an answer: A game genre, not an arcade system board or platform.
+- Bonanza Bros (×1): not an answer: A game title, not an arcade system board or platform.
+- Border Break (×1): not an answer: A game title, not an arcade system board or platform.
+- Brave Fire Fighters (×1): not an answer: A game title, not an arcade system board or platform.
+- Breakout (×1): not an answer: A game title, not an arcade system board or platform.
+- Brick People (×1): not an answer: Not a recognised arcade system board or platform.
+- Browser game (×1): not an answer: A game category, not an arcade system board or platform.
+- Buck Rogers (×1): not an answer: A game title, not an arcade system board or platform.
+- Bullet hell (×1): not an answer: A game genre, not an arcade system board or platform.
+- Burning Rival (×1): not an answer: A game title, not an arcade system board or platform.
+- Business (×1): not an answer: Not an arcade system board or platform.
+- By platform (×1): not an answer: A phrase, not a named arcade system board or platform.
+- CD (×1): not an answer: A storage medium, not an arcade system board or platform.
+- CMS (×1): not an answer: A content management system, not an arcade system board.
+- Cancelled games (×1): not an answer: A category of games, not an arcade system board or platform.
+- Capcom Bowling (×1): not an answer: A game title, not an arcade system board or platform.
+- Category (×1): not an answer: Not an arcade system board or platform.
+- Centipede (×1): not an answer: A game title, not an arcade system board or platform.
+- Chaos Code (×1): not an answer: A game title, not an arcade system board or platform.
+- Choplifter (×1): not an answer: A game title, not an arcade system board or platform.
+- Christian (×1): not an answer: Not a computing term or arcade board.
+- Chunithm (×1): not an answer: A rhythm game series, not a system board that ran multiple games.
+- Chunithm SUPERSTAR (×1): not an answer: A game version, not a system board.
+- Cinematronics (×1): not an answer: A company name, not a named system board.
+- City-building (×1): not an answer: A game genre, not a system board.
+- Claw crane (×1): not an answer: A type of cabinet game, not a system board.
+- Claw machine (×1): not an answer: A cabinet type, not a system board.
+- Climate change (×1): not an answer: Not an arcade system board.
+- Co-developed by Namco (×1): not an answer: A phrase describing development, not a system board.
+- Code of Joker (×1): not an answer: A game title, not a system board.
+- Coin-operated (×1): not an answer: A descriptive term, not a named system board.
+- ColecoVision (×1): not an answer: A home console, not an arcade system board.
+- Color display [ 13 ] (×1): not an answer: Not an arcade system board.
+- CompactFlash (×1): not an answer: A storage card format, not an arcade system board.
+- Computer Space (×1): not an answer: The first coin-operated video game, a single game rather than a multi-game system board.
+- Crazy Taxi (×1): not an answer: A game title, not a system board.
+- Crazy Taxi 3 (×1): not an answer: A game title, not a system board.
+- Crimson Skies (×1): not an answer: A game title, not a system board.
+- D. D. Crew (×1): not an answer: A game title, not a system board.
+- Dark Edge (×1): not an answer: A game title, not a system board.
+- Darkstalkers (×1): not an answer: A fighting game series, not a system board.
+- Data East (×1): not an answer: A company name, not a named system board.
+- Daytona USA (×1): not an answer: A game title, not a system board, though it ran on the Sega Model 2.
+- Daytona USA 2 (×1): not an answer: A game title, not a system board.
+- Dead or Alive (×1): not an answer: A fighting game series, not an arcade system board.
+- Dead or Alive 2 (×1): not an answer: A fighting game, not an arcade system board.
+- Dead or Alive 6 (×1): not an answer: A fighting game, not an arcade system board.
+- Deck-building (×1): not an answer: A game genre, not an arcade system board.
+- Defender (×1): not an answer: A single arcade game by Williams, not a system board.
+- Derby Owners Club (×1): not an answer: A horse racing game, not an arcade system board.
+- Designer (×1): not an answer: A job role, not an arcade system board.
+- Developer (×1): not an answer: A job role, not an arcade system board.
+- Development (×1): not an answer: A process, not an arcade system board.
+- Development studios (×1): not an answer: Companies that make games, not an arcade system board.
+- Devil May Cry (×1): not an answer: A action game series, not an arcade system board.
+- Die Hard Arcade (×1): not an answer: A single arcade game, not a system board.
+- Dig Dug (×1): not an answer: A single arcade game by Namco, not a system board.
+- Digi Casse (×1): not an answer: Not a recognised arcade system board.
+- Digimon Virtual Pet (×1): not an answer: A handheld toy, not an arcade system board.
+- Dinosaur King (×1): not an answer: A game franchise, not an arcade system board.
+- DirectX 11 (×1): not an answer: A Microsoft graphics API, not an arcade system board.
+- Donkey Kong (×1): not an answer: A single arcade game by Nintendo, not a named system board.
+- Donkey Kong Jr (×1): not an answer: A single arcade game, not a system board.
+- Double Dragon (×1): not an answer: A game series, not an arcade system board.
+- Doujin soft (×1): not an answer: Independent Japanese software, not an arcade system board.
+- Dragon Quest (×1): not an answer: A role-playing game series, not an arcade system board.
+- Dragon's Lair (×1): not an answer: A single laserdisc arcade game, not a system board.
+- Dreamcast (×1): not an answer: A home console, not an arcade system board.
+- Dreamcast Gun (×1): not an answer: A light gun peripheral, not an arcade system board.
+- Dreamcast VGA (×1): not an answer: A video output accessory for the Dreamcast console, not an arcade system board.
+- Dreamcast services (×1): not an answer: Online services for a home console, not an arcade board.
+- Dreameye (×1): not an answer: A camera peripheral for the Dreamcast, not an arcade board.
+- Dual [ 8 ] [ 9 ] (×1): not an answer: Not a recognizable named system board.
+- Dual systems (×1): not an answer: A generic phrase, not a named system board.
+- Dungeon crawl (×1): not an answer: A game genre, not a system board.
+- Dynamite Cop (×1): not an answer: A single arcade game title, not a system board.
+- E-DEL Sand (×1): not an answer: Not a recognizable named arcade system board.
+- Educational (×1): not an answer: A generic adjective, not a system board.
+- Electronic game (×1): not an answer: A generic category, not a named system board.
+- Eliminator (×1): not an answer: A game title, not a system board.
+- Emergent (×1): not an answer: A generic word, not a system board.
+- Emulator (×1): not an answer: A software category, not a named arcade board.
+- Endless runner (×1): not an answer: A game genre, not a system board.
+- Escape room (×1): not an answer: A game format, not a system board.
+- Europa-R (×1): not an answer: An arcade racing game title, not a system board.
+- Extraction (×1): not an answer: A generic word or game mechanic, not a system board.
+- F-Zero AX (×1): not an answer: An arcade game title, not a system board.
+- F1 Exhaust Note (×1): not an answer: An arcade game title, not a system board.
+- F355 Challenge (×1): not an answer: An arcade game title, not a system board.
+- FMV (×1): not an answer: Full-motion video, a technique rather than a system board.
+- FPS (×1): not an answer: A game genre abbreviation, not a system board.
+- Falling-sand (×1): not an answer: A game genre, not a system board.
+- Fan game (×1): not an answer: A generic category, not a system board.
+- Fantasy Zone (×1): not an answer: An arcade game title, not a system board.
+- Farm life (×1): not an answer: A generic phrase, not an arcade system board.
+- Fatal Fury (×1): not an answer: A fighting game series, not a system board.
+- Fighting (×1): not an answer: A generic genre term, not a named system board.
+- Fighting Vipers (×1): not an answer: A single game that ran on the Sega Model 2 board, not a board itself.
+- Fighting Vipers 2 (×1): not an answer: A single game that ran on the Sega Model 2 board, not a board itself.
+- Final Fight (×1): not an answer: A single game originally run on Capcom's CPS-1 board, not a board.
+- Final Lap (×1): not an answer: A racing game, not a system board.
+- Flight Combat (×1): not an answer: A flight game title, not a system board.
+- Franchise (×1): not an answer: A generic term, not a named system board.
+- Friendslop (×1): not an answer: A slang term for a genre of games, not a system board.
+- Funky Head Boxers (×1): not an answer: A single fighting game, not a system board.
+- GD-ROM (×1): not an answer: A disc media format, not a named arcade system board.
+- GE Aerospace (×1): not an answer: An aerospace company, not an arcade system board.
+- GP Rider (×1): not an answer: A single motorcycle racing game, not a system board.
+- GP World (×1): not an answer: A single racing game, not a system board.
+- GPU (×1): not an answer: A generic hardware component, not a named arcade system board.
+- GTA clone (×1): not an answer: A genre description, not a system board.
+- Gain Ground (×1): not an answer: A single game, not a system board.
+- Galaxian (×1): not an answer: A single game, though its hardware family is sometimes called Galaxian, the bare name is unclear.
+- Galaxy Force (×1): not an answer: A single game, not a system board.
+- Galaxy Force II (×1): not an answer: A single game, not a system board.
+- Galaxy Game (×1): not an answer: A single early coin-op game, not a system board.
+- Game Gear (×1): not an answer: A Sega handheld console, not an arcade system board.
+- Game console (×1): not an answer: A generic term, not a named system board.
+- Game of chance (×1): not an answer: A generic term, not a named system board.
+- Game of skill (×1): not an answer: A generic category of games, not a named arcade system board.
+- GameCube (×1): not an answer: A home console, not an arcade system board.
+- GameWorks (×1): not an answer: An arcade entertainment chain and brand, not a system board.
+- Games of skill (×1): not an answer: A generic category of games, not a named arcade system board.
+- Gauntlet (×1): not an answer: A single arcade game, not a system board.
+- Gee Bee (×1): not an answer: A single pinball/game title, not a system board.
+- General terms (×1): not an answer: Not a named arcade system board.
+- Ghost Squad (×1): not an answer: A single game, not a system board.
+- Golden Axe (×1): not an answer: A single arcade game, not a system board.
+- Golden Tee Golf (×1): not an answer: A single game series, not a system board.
+- Gottlieb (×1): not an answer: A manufacturer, not a system board.
+- Government (×1): not an answer: Not a named arcade system board.
+- Grand strategy (×1): not an answer: A game genre, not a system board.
+- Graphics (×1): not an answer: Not a named arcade system board.
+- Gremlin Industries (×1): not an answer: A manufacturer, not a system board.
+- Guinness World Records (×1): not an answer: A reference book, not an arcade system board.
+- Gun Fight (×1): not an answer: A single arcade game, not a system board.
+- Hack and slash (×1): not an answer: A game genre, not a system board.
+- Hang-On Jr (×1): not an answer: A single arcade game, not a system board.
+- Hard Drivin (×1): not an answer: A single arcade game, not a system board.
+- Hatsune Miku (×1): not an answer: A virtual singer character, not a system board.
+- Head On (×1): not an answer: A single arcade game, not a system board.
+- Head On 2 (×1): not an answer: A single arcade game, not a system board.
+- Hidden object (×1): not an answer: A game genre, not a system board.
+- Hideki Kamiya (×1): not an answer: A person (game designer), not a system board.
+- Hisashi Suzuki (×1): not an answer: A person's name, not an arcade system board or platform.
+- Hitachi SH-2 (×1): not an answer: A CPU, not a system board.
+- Hitachi SH-4 (×1): not an answer: A CPU, not a system board.
+- Home console (×1): not an answer: A generic category, not a named arcade system board.
+- Horror Survival (×1): not an answer: A game genre, not a system board.
+- House of the Dead (×1): not an answer: A game, not a system board.
+- Hyper Olympic (×1): not an answer: A game, not a system board.
+- Hypercasual (×1): not an answer: A game genre, not a system board.
+- Immersive sim (×1): not an answer: A game genre, not a system board.
+- Incremental (×1): not an answer: A game genre, not a system board.
+- Initial D (×1): not an answer: A game franchise, not a system board.
+- Initial D Arcade Stage (×1): not an answer: A single game, not a system board.
+- Intel Core i3 (×1): not an answer: A CPU, not a system board.
+- Intel Core i5 (×1): not an answer: A CPU, not a system board.
+- Intel Core i5 -6500 CPU (×1): not an answer: A CPU, not a system board.
+- Intel i960 (×1): not an answer: A CPU, not a system board.
+- Intellivision (×1): not an answer: A home console, not an arcade system board.
+- JAMMA (×1): not an answer: A wiring standard, which the prompt explicitly excludes.
+- Joypolis (×1): not an answer: An arcade brand or venue chain, not a system board.
+- Jungle Hunt (×1): not an answer: A game, not a system board.
+- Jurassic Park (×1): not an answer: A film franchise and game title, not a system board.
+- Kangaroo (×1): not an answer: A game, not a system board.
+- Karate Champ (×1): not an answer: A game, not a system board.
+- Kart racing (×1): not an answer: A game genre, not a system board.
+- Killer Instinct (×1): not an answer: A game, not a system board.
+- Kung-Fu Master (×1): not an answer: A game, not an arcade system board.
+- LCD Solarpower (×1): not an answer: A solar-powered calculator, not an arcade system board.
+- LaserActive (×1): not an answer: A Pioneer home console using LaserDisc modules, not an arcade system board.
+- LaserDisc (×1): not an answer: An optical media format, not an arcade system board.
+- Let's Go Island 3D (×1): not an answer: A game title, not an arcade system board.
+- Let's Go Jungle (×1): not an answer: A game title, not an arcade system board.
+- Level design (×1): not an answer: A game development discipline, not an arcade system board.
+- Licensed (×1): not an answer: Not a named arcade system board.
+- Licensed consoles (×1): not an answer: A category of consoles, not a named arcade system board.
+- Light gun (×1): not an answer: A peripheral type, not an arcade system board.
+- Lightspeed (×1): not an answer: Not a named arcade system board.
+- Lindbergh (×1): the model's name 'Sega Lindbergh' is **in the Inbox only: still rejected in play**: Sega's PC-based arcade system board that ran multiple titles.
+- List of games (×1): not an answer: A generic phrase, not an arcade system board.
+- Lockheed Martin (×1): not an answer: An aerospace company, not an arcade system board.
+- Love & Berry (×1): not an answer: A game title, not an arcade system board.
+- Love and Berry (×1): not an answer: A game title, not an arcade system board.
+- Lunar Lander (×1): not an answer: A game, not an arcade system board.
+- MAME (×1): not an answer: An emulator software project, not an arcade system board.
+- MMORPG (×1): not an answer: A game genre, not an arcade system board.
+- MOBA (×1): not an answer: A game genre, not an arcade system board.
+- MUD (×1): not an answer: A text-based game genre, not an arcade system board.
+- Macintosh (×1): not an answer: A personal computer line, not an arcade system board.
+- Maimai DX (×1): not an answer: A game title that runs on Sega hardware, not a board itself.
+- Marble Madness (×1): not an answer: A game, not an arcade system board.
+- Mario Kart Arcade GP (×1): not an answer: A game title, not an arcade system board.
+- Mario Kart Arcade GP 2 (×1): not an answer: A game, not an arcade system board or platform.
+- Marvel vs. Capcom 2 (×1): not an answer: A game, not an arcade system board or platform.
+- Masocore (×1): not an answer: A game genre, not an arcade system board or platform.
+- Masocore Kaizo (×1): not an answer: A game genre, not an arcade system board or platform.
+- Master System (×1): not an answer: A home console, not an arcade system board.
+- Match-three (×1): not an answer: A game genre, not an arcade system board or platform.
+- Medal game (×1): not an answer: A category of arcade game, not a system board or platform.
+- Mega Drive / Genesis (×1): not an answer: A home console, not an arcade system board.
+- Mega Drive / Genesis CD (×1): not an answer: A home console add-on, not an arcade system board.
+- Mega Drive/Genesis (×1): not an answer: A home console, not an arcade system board.
+- Mega Play [ 65 ] (×1): **to the Inbox** as Sega MegaPlay (race): Sega MegaPlay was a Mega Drive-based arcade board that ran multiple games; the bracketed number is likely a model designation.
+- Mega System 1 (×1): **to the Inbox** as Jaleco Mega System 1 (race): Jaleco's Mega System 1 was a named arcade board that ran multiple games.
+- Mega System 32 (×1): **to the Inbox** as Jaleco Mega System 32 (race): Jaleco's Mega System 32 was a named arcade board that ran multiple games.
+- Mega-Tech Arcade System (×1): **to the Inbox** as Sega Mega-Tech (race): Sega Mega-Tech was a named arcade platform running Mega Drive games on cabinets.
+- Mega-Tech Mega Play (×1): not an answer: Blends two separate names (Mega-Tech and MegaPlay) into one that is not a real named platform.
+- MegaPlay (×1): the model's name 'Sega MegaPlay' is **in the Inbox only: still rejected in play**: Sega MegaPlay was a named arcade platform that ran multiple Mega Drive-based games.
+- Merchandiser (×1): not an answer: Not an arcade system board or platform.
+- Metroidvania (×1): not an answer: A game genre, not an arcade system board or platform.
+- Microsoft (×1): not an answer: A company, not an arcade system board or platform.
+- Midway Games (×1): not an answer: A company, not a named arcade system board or platform.
+- Millipede (×1): not an answer: A game, not an arcade system board or platform.
+- Minigame (×1): not an answer: A generic term, not an arcade system board or platform.
+- Missile Command (×1): not an answer: A game, not an arcade system board or platform.
+- Mobile game (×1): not an answer: A generic category, not an arcade system board or platform.
+- Model 1 (×1): the model's name 'Sega Model 1' is **in the Inbox only: still rejected in play**: Sega Model 1 was a named arcade system board that ran multiple 3D games.
+- Model 3 (×1): the model's name 'Sega Model 3' is **in the Inbox only: still rejected in play**: Sega's Model 3 arcade board ran many titles such as Virtua Fighter 3 and Daytona USA 2.
+- Monaco GP (×1): not an answer: A Sega racing game, not a system board.
+- Money booth (×1): not an answer: A prize or redemption machine, not a system board.
+- Monkey Ball (×1): not an answer: A game series, not a system board.
+- Monster-taming (×1): not an answer: A game genre, not a system board.
+- Montavista Linux (×1): not an answer: An embedded Linux distribution, not an arcade board.
+- Mortal Kombat (×1): not an answer: A game, not a system board.
+- Motorola 68000 (×1): not an answer: A CPU, not a system board.
+- Mr. Do! (×1): not an answer: A game, not a system board.
+- Ms. Pac-Man (×1): not an answer: A game, not a system board.
+- Multiplayer (×1): not an answer: A game mode, not a system board.
+- Mushiking (×1): not an answer: A game title, not a system board.
+- Music Rhythm (×1): not an answer: A game genre, not a system board.
+- Mutoscope (×1): not an answer: A single-viewer peep-show machine, not a multi-game board.
+- NA-1 (×1): not an answer: Unsure whether this is a recognised Namco board; not confidently verifiable.
+- NASCAR Arcade (×1): not an answer: A game title, not a system board.
+- NB-1 (×1): not an answer: Unsure whether this is a recognised Namco board; not confidently verifiable.
+- NBA Jam (×1): not an answer: A game, not a system board.
+- ND-1 (×1): not an answer: Not a recognised arcade system board that I can confirm.
+- NEC V60 (×1): not an answer: A CPU, not a system board.
+- NFL Football (×1): not an answer: A game title, not a system board.
+- Namco Arcade Stick (×1): not an answer: A controller peripheral, not a system board.
+- Naomi Campbell (×1): not an answer: A person, not a system board.
+- Nintendo (×1): not an answer: A company, not a specific system board.
+- Nintendo Wii (×1): not an answer: A home console, not an arcade system board.
+- Nolan Bushnell (×1): not an answer: A person (Atari co-founder), not an arcade system board or platform.
+- Non-game (×1): not an answer: A generic phrase, not a named arcade system board.
+- Nonlinear (×1): not an answer: A generic game-design term, not an arcade system board.
+- Nonviolent (×1): not an answer: An adjective, not an arcade system board.
+- Nu Nu 1.1 Nu 2 (×1): not an answer: Not a recognised arcade system board.
+- Nvidia GeForce (×1): not an answer: A GPU line for PCs, not an arcade system board.
+- Ollie King (×1): not an answer: A single game (Atari 1989), not a multi-game arcade board.
+- Online game (×1): not an answer: A generic category, not a named arcade system board.
+- Online gaming services (×1): not an answer: A generic category of services, not an arcade system board.
+- Open world (×1): not an answer: A game-design term, not an arcade system board.
+- Operation G.H.O.S.T (×1): not an answer: A single game, not an arcade system board.
+- Oshare Majo (×1): not an answer: A single game (Sega Dreamcast-era title), not an arcade system board.
+- Other genres (×1): not an answer: A generic category, not an arcade system board.
+- Out Run (×1): not an answer: A single Sega game, not a multi-game arcade system board.
+- OutRun 2 (×1): not an answer: A single Sega game, not a multi-game arcade system board.
+- PC (×1): not an answer: A general-purpose computing platform, not an arcade system board.
+- PC game (×1): not an answer: A generic category, not an arcade system board.
+- PC game Linux (×1): not an answer: Not a named arcade system board.
+- PVP (×1): not an answer: A game-mode acronym, not an arcade system board.
+- Pac-Man clones (×1): not an answer: A generic category of games, not a named arcade system board.
+- Pachinko (×1): not an answer: A pachinko machine type, not a named arcade system board.
+- Paperboy (×1): not an answer: A single Atari game, not a multi-game arcade system board.
+- Pentium 4 (×1): not an answer: A CPU, not an arcade system board.
+- Pentium Dual-Core (×1): not an answer: A CPU, not an arcade system board.
+- Periscope (×1): not an answer: A single submarine-themed game and cabinet, not a multi-game arcade system board.
+- Personalized (×1): not an answer: Adjective, not an arcade system board.
+- Persuasive (×1): not an answer: Adjective, not an arcade system board.
+- Phong shading (×1): not an answer: A rendering technique, not an arcade system board.
+- Photo booth (×1): not an answer: Generic term for a photo kiosk, not a named arcade board.
+- Photography (×1): not an answer: A general subject, not an arcade system board.
+- Pinball machines (×1): not an answer: A generic category of cabinet, not a named system board.
+- Planet Harriers (×1): not an answer: A single game (Sega), not a system board.
+- Platform (×1): not an answer: Generic term, not a named arcade system board.
+- Platformer (×1): not an answer: A game genre, not an arcade system board.
+- Platforms (×1): not an answer: Generic plural term, not a named arcade system board.
+- PlayStation (×1): not an answer: A home console; it is not an arcade system board.
+- PlayStation 2 (×1): not an answer: A home console; it is not an arcade system board.
+- Player modes (×1): not an answer: A game design concept, not an arcade system board.
+- Pokémon Battrio (×1): not an answer: An arcade game, not a system board.
+- Pokémon Ga-Olé (×1): not an answer: An arcade game, not a system board.
+- Pokémon Tretta (×1): not an answer: An arcade game, not a system board.
+- Pole Position (×1): not an answer: A single racing game, not a system board.
+- Pong-Tron (×1): not an answer: A single game, not a system board.
+- Portable devices (×1): not an answer: Generic category, not a named arcade system board.
+- Power Drift (×1): not an answer: A single racing game, not a system board.
+- Power Pad (×1): not an answer: A Nintendo controller accessory, not an arcade system board.
+- Power Stone (×1): not an answer: A single fighting game, not a system board.
+- Print Club (×1): not an answer: A purikura photo-sticker service, not an arcade system board.
+- Producer (×1): not an answer: A job role, not an arcade system board.
+- Production (×1): not an answer: A general term, not an arcade system board.
+- Programmer (×1): not an answer: A job title, not an arcade system board.
+- Programming (×1): not an answer: An activity, not an arcade system board.
+- Pronto System 16 (×1): not an answer: No known arcade board by this name; System 16 is Sega's board, not Pronto's.
+- Pump It Up (×1): not an answer: A rhythm game series, not a system board.
+- Quest of D (×1): not an answer: A single game title, not a system board.
+- R360 (×1): not an answer: A rotating motion cabinet, not a system board.
+- RAMBO (×1): not an answer: A game title, not a system board.
+- RISC (×1): not an answer: A processor architecture, not an arcade system board.
+- ROM hack (×1): not an answer: A modified game image, not a system board.
+- RTS (×1): not an answer: A game genre, not a system board.
+- RTT (×1): not an answer: Not a known arcade system board.
+- Race Driver (×1): not an answer: A game title, not a system board.
+- Race Drivin (×1): not an answer: A game title, not a system board.
+- Rad Mobile (×1): not an answer: A game title, not a system board.
+- Rad Mobile [ 69 ] (×1): not an answer: Not a recognised system board; it is a game title with stray notation.
+- Raw Thrills (×1): not an answer: A company that makes games, not a system board.
+- Real-time (×1): not an answer: A processing term, not an arcade system board.
+- Redemption game (×1): not an answer: A game category, not a system board.
+- Renegade (×1): not an answer: A game title, not a system board.
+- Rhythm Tengoku (×1): not an answer: A game title, not a system board.
+- Robotron (×1): not an answer: A game title (Robotron: 2084), not a system board.
+- Roguelike (×1): not an answer: A game genre, not a system board.
+- Role-playing (×1): not an answer: A game genre, not a system board.
+- Rolling Thunder (×1): not an answer: A game title, not a system board.
+- SCSK Corporation (×1): not an answer: A company, not an arcade system board.
+- SG-1000 (×1): not an answer: A home console, not an arcade system board.
+- SNK (×1): not an answer: A company, not a system board or platform.
+- STV (×1): **to the Inbox** as ST-V (leak): Sega ST-V (Sega Titan Video) is a real arcade system board that ran many games.
+- Samba de Amigo (×1): not an answer: A game, not a system board.
+- Sangokushi Taisen (×1): not an answer: A game, not a system board.
+- Scramble (×1): not an answer: A Konami game, not a system board.
+- Scud Race (×1): not an answer: A game, not a system board.
+- Sea Wolf (×1): not an answer: A game, not a system board.
+- Sega Account (×1): not an answer: A online account service, not an arcade board.
+- Sega Card (×1): not an answer: A cartridge-style media format, not an arcade board.
+- Sega Channel (×1): not an answer: A cable download service, not an arcade board.
+- Sega Forever (×1): not an answer: A mobile game publishing label, not an arcade board.
+- Sega Golf Club (×1): not an answer: A game, not a system board.
+- Sega Meganet (×1): not an answer: A Mega Drive modem service, not an arcade board.
+- Sega Net Link (×1): not an answer: A network service, not an arcade board.
+- Sega Ninja (×1): not an answer: A game, not a system board.
+- Sega R360 (×1): not an answer: A cabinet, not a system board.
+- Sega Race TV (×1): not an answer: A cabinet/game, not a system board.
+- Sega Rally (×1): not an answer: A game, not a system board.
+- Sega Rally 2 (×1): not an answer: A game, not a system board.
+- Sega Rally 3 (×1): not an answer: A game, not a system board.
+- Sega Rally Championship (×1): not an answer: A game, not a system board.
+- Sega Sammy Holdings (×1): not an answer: A corporation, not a system board.
+- Sega Saturn (×1): not an answer: A home console, not an arcade system board.
+- Sega Titan ‑ Video (×1): **to the Inbox** as Sega Titan Video (race): The full name of the Sega ST-V arcade system board.
+- Sega VR (×1): not an answer: A VR headset and motion-simulator product line, not an arcade system board.
+- Sega World (×1): not an answer: An arcade and amusement venue brand, not a system board.
+- Sega World Sydney (×1): not an answer: A single entertainment venue, not a system board.
+- Sega Zone (×1): not an answer: An arcade venue or chain, not a system board.
+- Sega v. Accolade (×1): not an answer: A 1990s US legal case about reverse engineering, not a system board.
+- SegaSonic the Hedgehog (×1): not an answer: A single arcade game, not a system board.
+- SegaWorld London (×1): not an answer: A venue, not a system board.
+- Sengoku Taisen (×1): not an answer: A game title, not a system board.
+- Serious Art (×1): not an answer: Not a recognised arcade system board.
+- Sexual Eroge (×1): not an answer: A joke or non-answer, not a system board.
+- Shadow Dancer (×1): not an answer: A single game title, not a system board.
+- Shin Mushiking (×1): not an answer: A single game title, not a system board.
+- Shining Force Cross (×1): not an answer: A single game title, not a system board.
+- Shinobi [ 66 ] (×1): not an answer: Not a recognised arcade system board.
+- Shoot 'em up (×1): not an answer: A game genre, not a system board.
+- Shooting Master (×1): not an answer: A game title, not a recognised system board.
+- Side-scrolling (×1): not an answer: A game design term, not a system board.
+- Sim racing (×1): not an answer: A genre or hobby, not a system board.
+- Simulation (×1): not an answer: A game genre, not a system board.
+- Single-player (×1): not an answer: A play mode, not a system board.
+- Skee-ball (×1): not an answer: An arcade game type, not a system board.
+- Slot machine (×1): not an answer: A gambling device, not an arcade system board.
+- Social network (×1): not an answer: A web service type, not an arcade system board.
+- Sokoban-like (×1): not an answer: A puzzle genre, not a system board.
+- Sonic Team (×1): not an answer: A game developer studio, not a system board.
+- Sonic the Fighters (×1): not an answer: A game, not an arcade system board or platform.
+- Soul Surfer (×1): not an answer: A film, not an arcade system board or platform.
+- Soulslike (×1): not an answer: A game genre, not an arcade system board or platform.
+- Space Ace (×1): not an answer: A laserdisc game, not an arcade system board or platform.
+- Space Duel (×1): not an answer: A game, not an arcade system board or platform.
+- Space Fury (×1): not an answer: A game, not an arcade system board or platform.
+- Space Harrier (×1): not an answer: A game, not an arcade system board or platform.
+- Space Invaders (×1): not an answer: A game, not an arcade system board or platform.
+- Space Odyssey (×1): not an answer: A film or game title, not an arcade system board or platform.
+- Spacewar! (×1): not an answer: A game, not an arcade system board or platform.
+- SpikeOut (×1): not an answer: A game, not an arcade system board or platform.
+- Sprint 2 (×1): not an answer: A game, not an arcade system board or platform.
+- Square Enix (×1): not an answer: A company, not an arcade system board or platform.
+- Star Trek (×1): not an answer: A franchise, not an arcade system board or platform.
+- Star Wars (×1): not an answer: A franchise, not an arcade system board or platform.
+- Star Wars Arcade (×1): not an answer: A game, not an arcade system board or platform.
+- Stargate (×1): not an answer: A game, not an arcade system board or platform.
+- Starhorse (×1): not an answer: A game, not an arcade system board or platform.
+- Starhorse 2 (×1): not an answer: A game, not an arcade system board or platform.
+- Strategy (×1): not an answer: A generic genre term, not an arcade system board or platform.
+- Street Fighter (×1): not an answer: A game franchise, not an arcade system board or platform.
+- SuFami Turbo (×1): not an answer: A Super Famicom-based console, not an arcade system board.
+- Submarine (×1): not an answer: A generic term or game, not an arcade system board or platform.
+- Super Cobra (×1): not an answer: A game, not an arcade system board or platform.
+- Super Hang-On (×1): not an answer: A game, not an arcade system board or platform.
+- Super Hang-On [ 66 ] (×1): not an answer: Super Hang-On is a game, not a system board.
+- Super Monaco GP (×1): not an answer: This is a racing game, not a system board.
+- Super Scaler (×1): **to the Inbox** as Sega Super Scaler (race): Sega's Super Scaler hardware family was a named arcade platform that ran multiple games.
+- Super Sprint (×1): not an answer: This is a game, not a system board.
+- Survival (×1): not an answer: This is a generic word, not a system board.
+- Survival horror (×1): not an answer: This is a game genre, not a system board.
+- System 1 System 2 (×1): **to the Inbox** as Sega System 1 / Sega System 2 (leak): Sega System 1 and System 2 are both named arcade boards; the guess lists two.
+- System 11 (×1): the model's name 'Namco System 11' is **in the Inbox only: still rejected in play**: Namco System 11 is a named arcade board that ran multiple games.
+- System 12 (×1): the model's name 'Namco System 12' is **in the Inbox only: still rejected in play**: Namco System 12 is a named arcade board that ran multiple games.
+- System 16 System 18 (×1): **to the Inbox** as Sega System 16 / Sega System 18 (leak): Sega System 16 and System 18 are both named arcade boards; the guess lists two.
+- System 21 (×1): the model's name 'Namco System 21' is **in the Inbox only: still rejected in play**: Namco System 21 is a named arcade board that ran multiple games.
+- System 22 (×1): the model's name 'Namco System 22' is **in the Inbox only: still rejected in play**: Namco System 22 is a named arcade board that ran multiple games.
+- System 23 (×1): the model's name 'Namco System 23' is **in the Inbox only: still rejected in play**: Namco System 23 is a named arcade board that ran multiple games.
+- System 24 (×1): **to the Inbox** as Namco System 24 (race): Namco System 24 is a named arcade board that ran multiple games.
+- System 32 (×1): **to the Inbox** as Namco System 32 (race): Namco System 32 is a named arcade board that ran multiple games.
+- System E (×1): **to the Inbox** as Sega System E (race): Sega System E is a named arcade board that ran multiple games.
+- System N2 (×1): **to the Inbox** as Namco System N2 (race): Namco System N2 is a named arcade board that ran multiple games.
+- SystemSP (×1): not an answer: I am unsure this is a documented arcade board, so I cannot confirm it.
+- TBS (×1): not an answer: I know of no arcade system board by this name.
+- TBT (×1): not an answer: I know of no arcade system board by this name.
+- TBT Artillery (×1): not an answer: This is not a system board and I know of no such board.
+- TPS (×1): not an answer: I know of no arcade system board by this name.
+- TV JACK (×1): not an answer: I know of no arcade system board by this name.
+- TV JACK [ ja ] (×1): not an answer: I know of no arcade system board by this name.
+- Tactical (×1): not an answer: This is a generic word, not a system board.
+- Tactical RPG (×1): not an answer: A game genre, not an arcade system board.
+- Takara Tomy (×1): not an answer: A toy company, not an arcade system board.
+- Tamagotchi (×1): not an answer: A handheld virtual pet toy, not an arcade system board.
+- Ted Dabney (×1): not an answer: A person (Atari co-founder), not an arcade system board.
+- Tekken 2 (×1): not an answer: A fighting game, not an arcade system board.
+- Tekken 3 (×1): not an answer: A fighting game, not an arcade system board.
+- TeraDrive (×1): not an answer: A Sharp X68000 and Mega Drive hybrid home computer, not an arcade system board.
+- Terebikko (×1): not an answer: A Japanese children's educational toy, not an arcade system board.
+- Text-based (×1): not an answer: A game style, not an arcade system board.
+- The House of the Dead (×1): not an answer: A single arcade game, not a system board.
+- The House of the Dead 2 (×1): not an answer: A single arcade game, not a system board.
+- The House of the Dead 4 (×1): not an answer: A single arcade game, not a system board.
+- Thunder Blade (×1): not an answer: A single arcade game, not a system board.
+- Tile-matching (×1): not an answer: A game genre, not an arcade system board.
+- Time Traveler (×1): not an answer: A single arcade game, not a system board.
+- Time management (×1): not an answer: A game genre, not an arcade system board.
+- Too Spicy (×1): not an answer: A single arcade game, not a system board.
+- Top Skater (×1): not an answer: A single arcade game, not a system board.
+- Tower defense (×1): not an answer: A game genre, not an arcade system board.
+- Toys-to-life (×1): not an answer: A game category, not an arcade system board.
+- Transformers (×1): not an answer: A franchise, not an arcade system board.
+- Turbo Outrun (×1): not an answer: A single arcade game, not a system board.
+- Turn-based (×1): not an answer: A game design term, not an arcade system board.
+- Twin-stick (×1): not an answer: A control scheme, not an arcade system board.
+- US$ (×1): not an answer: A currency, not an arcade system board.
+- Universal (×1): not an answer: A company name, not a named arcade system board.
+- Unreal Engine 4 (×1): not an answer: A game engine, not an arcade board.
+- VCO Object (×1): not an answer: Not a recognised arcade system board.
+- VMU (×1): not an answer: The Sega Visual Memory Unit, a controller peripheral rather than an arcade board.
+- VR-1 (×1): not an answer: A Sega motion-simulator attraction, not a system board that ran multiple games.
+- Video game consoles (×1): not an answer: A category of products, not a named board.
+- Video game franchises (×1): not an answer: A category of series, not a named board.
+- Video games (×1): not an answer: A general category, not a named board.
+- Virtua Cop (×1): not an answer: A game title, not an arcade system board.
+- Virtua Cop 2 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Cop 3 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter 2 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter 3 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter 4 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter 5 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Fighter Remix (×1): not an answer: A game title, not an arcade system board.
+- Virtua Racing (×1): not an answer: A game title, not an arcade system board.
+- Virtua Striker 3 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Striker 4 (×1): not an answer: A game title, not an arcade system board.
+- Virtua Tennis 3 (×1): not an answer: A game title, not an arcade system board.
+- Virtual Console (×1): not an answer: A Nintendo digital storefront service, not an arcade board.
+- Virtual pet (×1): not an answer: A category of handheld toy, not an arcade board.
+- Virtual reality (×1): not an answer: A technology concept, not an arcade board.
+- Virtual-On (×1): not an answer: A game title, not an arcade system board.
+- Visual novel (×1): not an answer: A game genre, not an arcade system board or platform.
+- WMS Industries (×1): not an answer: A company name, not a named system board.
+- Walking sim (×1): not an answer: A game genre, not an arcade system board or platform.
+- Western world (×1): not an answer: Not a recognised arcade system board or platform.
+- Wild Riders (×1): not an answer: A game title, not a system board or platform.
+- Williams (×1): not an answer: A company name; its boards are named individually (e.g. System 11), so the bare name is not a specific board.
+- Wing War (×1): not an answer: A game title, not a system board or platform.
+- Wonder Boy (×1): not an answer: A game series, not a system board or platform.
+- WonderSwan (×1): not an answer: A handheld console, not an arcade system board.
+- Wonderland Wars (×1): not an answer: A game title, not a system board or platform.
+- X Board (×1): the model's name 'Sega X Board' is **in the Inbox only: still rejected in play**: Sega's X Board is a named arcade board that ran several Sega games, though it is very obscure.
+- X-Y (×1): not an answer: Too ambiguous to identify as a specific arcade system board.
+- Y Board (×1): the model's name 'Sega Y Board' is **in the Inbox only: still rejected in play**: Sega's Y Board is a named arcade board that ran several Sega games, though it is very obscure.
+- Yu Suzuki (×1): not an answer: A game designer, not a system board.
+- Zilog Z80 (×1): not an answer: A CPU, not an arcade system board or platform.
+- e-Amusement (×1): not an answer: Konami's network service for arcades, not a system board.
+- pseudo-3D (×1): not an answer: A rendering technique, not a system board or platform.

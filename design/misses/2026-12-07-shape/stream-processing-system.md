@@ -1,0 +1,363 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## stream-processing-system · Name a stream processing system
+- API · ×1
+- APIs · ×1
+- AT&T · ×1
+- Action · ×1
+- Actions CI/CD and automation · ×1
+- Actor-based · ×1
+- Aeron · ×1
+- Agent · ×1
+- Algorithms · ×1
+- AltiVec · ×1
+- Amazon Kinesis Data Streams · ×1
+- Analysis of parallel algorithms · ×1
+- Application checkpointing · ×1
+- Applicative · ×1
+- Array · ×1
+- Aspects · ×1
+- Attribute-oriented · ×1
+- Automata-based · ×1
+- Automatic · ×1
+- Automatic mutual exclusion · ×1
+- Automatic parallelization · ×1
+- Barrier · ×1
+- Bayesian · ×1
+- Bit · ×1
+- Block-structured · ×1
+- Boost · ×1
+- Brooklin · ×1
+- Browse · ×1
+- Bruin · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Businesses By Stage Enterprises · ×1
+- C++ · ×1
+- C++ AMP · ×1
+- COMA · ×1
+- CPUs · ×1
+- CUDA · ×1
+- Camus · ×1
+- Category · ×1
+- Chapel · ×1
+- Charm++ · ×1
+- Choreographic programming · ×1
+- Cilk · ×1
+- Class-based · ×1
+- CocoIndex · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Command · ×1
+- Comparison · ×1
+- Comparisons/Lists · ×1
+- Components · ×1
+- Computer cluster Beowulf cluster · ×1
+- Concatenative · ×1
+- Concord · ×1
+- Concurrency · ×1
+- Concurrent · ×1
+- Concurrent constraint logic · ×1
+- Constraint · ×1
+- Cooperative · ×1
+- Coordination · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- DARPA · ×1
+- DUP programming language · ×1
+- Data · ×1
+- Data Integration and Pipelines · ×1
+- Data Pipelines with Apache Airflow · ×1
+- Data Stream Management System · ×1
+- Data-driven · ×1
+- Data-oriented · ×1
+- Databus · ×1
+- Dataflow · ×1
+- Deadlock · ×1
+- Declarative · ×1
+- Developers Learn Documentation · ×1
+- Differentiable · ×1
+- Do not share my personal information · ×1
+- Domain- specific language · ×1
+- Dryad · ×1
+- Dynamic · ×1
+- Elements · ×1
+- Embiot · ×1
+- End-user · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Event-driven · ×1
+- Eventum · ×1
+- Expression-oriented · ×1
+- Extensible · ×1
+- FPGAs · ×1
+- Features · ×1
+- Fiber · ×1
+- Flotilla · ×1
+- Flow-based · ×1
+- Fork 1 · ×1
+- Function-level · ×1
+- Functional · ×1
+- GADTs · ×1
+- GPGPU · ×1
+- GPUOpen · ×1
+- General · ×1
+- Generic · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- Grammar-oriented · ×1
+- Grokking Streaming Systems · ×1
+- Grokking Streaming Systems by Josh Fischer & Ning Wang · ×1
+- HPX · ×1
+- Hardware · ×1
+- High-performance computing · ×1
+- Higher-order · ×1
+- Higher-order higher-order function · ×1
+- Homoiconicity · ×1
+- Hygienic · ×1
+- Imperative · ×1
+- In-Stream Big Data Processing · ×1
+- Inductive · ×1
+- Install · ×1
+- Installation instructions → · ×1
+- Instruction · ×1
+- Intel · ×1
+- Interactive · ×1
+- Invariant-based · ×1
+- JOIN · ×1
+- Jacket · ×1
+- Java · ×1
+- Language-oriented · ×1
+- Levels · ×1
+- List · ×1
+- Literate · ×1
+- Logic · ×1
+- Loop · ×1
+- Low-code · ×1
+- MATLAB · ×1
+- MIMD · ×1
+- MISD · ×1
+- MPI · ×1
+- Macro · ×1
+- Macroprogramming · ×1
+- Managed and Closed Source · ×1
+- MapReduce · ×1
+- Massachusetts Institute of Technology · ×1
+- Massively parallel computer · ×1
+- Memory · ×1
+- Metalinguistic abstraction · ×1
+- Metaprogramming · ×1
+- Microsoft Azure Stream Analytics · ×1
+- Modeling · ×1
+- Models · ×1
+- Models Implicit parallelism · ×1
+- Modular · ×1
+- Molecular modeling on GPU · ×1
+- Monad · ×1
+- MongoDB · ×1
+- Multi-stage · ×1
+- Multiprocessing · ×1
+- Multiprocessor · ×1
+- Multiprocessor symmetric · ×1
+- Multithreading · ×1
+- NUMA · ×1
+- Non-English-based · ×1
+- Non-structured · ×1
+- Nondeterministic · ×1
+- Nussknacker · ×1
+- Nvidia's · ×1
+- OO · ×1
+- Object-based · ×1
+- Object-oriented · ×1
+- Ontology · ×1
+- OpenACC · ×1
+- OpenCL · ×1
+- OpenHMPP · ×1
+- OpenMP · ×1
+- PVM · ×1
+- Parallel programming models · ×1
+- Partitioned global address space · ×1
+- Pattern · ×1
+- PeakStream · ×1
+- Persistent · ×1
+- Pipeline · ×1
+- Pipes · ×1
+- Polytechnic University of Catalonia · ×1
+- Pontifical Catholic University of Rio Grande do Sul · ×1
+- Preemptive · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Probabilistic · ×1
+- Problems · ×1
+- Procedural · ×1
+- Process · ×1
+- Process-oriented · ×1
+- Production · ×1
+- Programming · ×1
+- Programming in the large and in the small · ×1
+- Prototype-based · ×1
+- Quantum · ×1
+- Query · ×1
+- ROCm · ×1
+- RaftLib · ×1
+- RapidMind · ×1
+- Reactive · ×1
+- Real Time Streaming Protocol · ×1
+- Recursive · ×1
+- Reflective · ×1
+- Relativistic programming · ×1
+- Resources Learn & Connect Documentation · ×1
+- Roles · ×1
+- SIMD · ×1
+- SIMT · ×1
+- SISAL · ×1
+- SISD · ×1
+- SPL · ×1
+- SQL · ×1
+- Scalability · ×1
+- Scientific · ×1
+- Scripting · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Service-oriented · ×1
+- Set-theoretic · ×1
+- Sign up · ×1
+- Signals · ×1
+- Simulation · ×1
+- Simultaneous · ×1
+- Simultaneous and heterogenous · ×1
+- Single-source shortest path · ×1
+- Slowdown · ×1
+- Spacecraft · ×1
+- Speculative · ×1
+- Speedup · ×1
+- Stack-based · ×1
+- Stanford Brook language framework · ×1
+- Star 1 · ×1
+- Star 3k · ×1
+- Starvation · ×1
+- StreamSets Data Collector · ×1
+- Streaming SIMD Extensions · ×1
+- Streamiz.Kafka.Net · ×1
+- Streams · ×1
+- Strict · ×1
+- Structured · ×1
+- Subjects · ×1
+- Support Customer support · ×1
+- Symbolic · ×1
+- Synchronization · ×1
+- Synchronous · ×1
+- System · ×1
+- TBB · ×1
+- Tactile · ×1
+- Task · ×1
+- Technical University of Munich · ×1
+- Template · ×1
+- Templating · ×1
+- Temporal · ×1
+- Theory · ×1
+- Thread · ×1
+- Total · ×1
+- Transformation · ×1
+- UMA · ×1
+- UPC · ×1
+- Uniform function call syntax · ×1
+- University of Hertfordshire · ×1
+- Université du Québec à Chicoutimi · ×1
+- VLIW · ×1
+- Value-level · ×1
+- Vector_processor § Vector_reduction_example · ×1
+- Verilog/VHDL · ×1
+- View the full list on GitHub → · ×1
+- Visual · ×1
+- Washington University in St. Louis · ×1
+- ZPL · ×1
+- acceleration · ×1
+- arithmetic logic units · ×1
+- array of structures · ×1
+- array-of-structures · ×1
+- asymmetric · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-streaming · ×1
+- beava · ×1
+- bus · ×1
+- by demonstration · ×1
+- by example · ×1
+- by type · ×1
+- cdclint · ×1
+- coast · ×1
+- computation · ×1
+- compute kernel · ×1
+- computer science · ×1
+- data processing · ×1
+- dataflow models · ×1
+- dataflow programming · ×1
+- digital signal processing · ×1
+- direct memory access · ×1
+- distributed · ×1
+- distributed shared · ×1
+- faucet-stream · ×1
+- field-programmable gate arrays · ×1
+- filters · ×1
+- floating-point units · ×1
+- functional · ×1
+- github.com/ manuzhang/awesome-streaming ↗ · ×1
+- github/ workflows · ×1
+- graphics processing units · ×1
+- hailstorm · ×1
+- higher-order function · ×1
+- https://manuzhang.github.io/awesome-streaming/ · ×1
+- instruction intrinsics · ×1
+- javactrl-kafka · ×1
+- kernel functions · ×1
+- list · ×1
+- loop unrolling · ×1
+- manuzhang · ×1
+- manuzhang / awesome-streaming · ×1
+- manuzhang.github.io/awesome-streaming · ×1
+- many-core accelerators · ×1
+- memory bandwidth · ×1
+- models of computation · ×1
+- mq-bridge · ×1
+- multi-paradigm · ×1
+- multiple instruction · ×1
+- mupd8 · ×1
+- object-oriented · ×1
+- other awesome projects · ×1
+- parallel · ×1
+- parallel processing · ×1
+- pipelined · ×1
+- procedural programming · ×1
+- processor · ×1
+- programming models · ×1
+- programming paradigm · ×1
+- pthreads · ×1
+- query languages · ×1
+- reactive programming · ×1
+- rekuiper · ×1
+- samza-luwak · ×1
+- scheduling · ×1
+- scoreboarding · ×1
+- scripts · ×1
+- shared · ×1
+- single instruction · ×1
+- software stack · ×1
+- storm-perf-test · ×1
+- storm-perf-test Apache Storm performance and stress test · ×1
+- straw · ×1
+- straw Platform for real-time streaming search · ×1
+- stream management systems · ×1
+- stream-fraud · ×1
+- stream-processing · ×1
+- streaming · ×1
+- streaming algorithms · ×1
+- streaming-benchmarks · ×1
+- streams · ×1
+- structure of arrays · ×1
+- symmetric · ×1
+- trident-ml · ×1
+- vectors · ×1
+- vibe coding · ×1
+- virtual memory · ×1
+- yasdb · ×1
+

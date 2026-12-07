@@ -1,0 +1,165 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## build-tool · Name a build tool
+- ASDF · ×1
+- Admin · ×1
+- Adobe · ×1
+- AnthillPro · ×1
+- Apache 2.0 · ×1
+- Apache Ivy · ×1
+- Apple · ×1
+- Atlassian · ×1
+- Audio · ×1
+- Autodesk · ×1
+- BOSGAME M4 Plus · ×1
+- BSD · ×1
+- BSD 2-clause · ×1
+- BSD 3-clause · ×1
+- Bamboo · ×1
+- Beelink EQi 304 · ×1
+- BitBake · ×1
+- BitBoxApp · ×1
+- Bitbucket · ×1
+- Books · ×1
+- Boost · ×1
+- Build Systems · ×1
+- Build system · ×1
+- Buildbot · ×1
+- Buildout · ×1
+- Buildroot · ×1
+- C++ · ×1
+- CFLAGS · ×1
+- CI pipelines · ×1
+- CPack · ×1
+- Capistrano · ×1
+- Cisco · ×1
+- Citrix · ×1
+- Clojure · ×1
+- Coding · ×1
+- Comment FAQ · ×1
+- Comment Policy · ×1
+- Continuum · ×1
+- Corel · ×1
+- CruiseControl · ×1
+- Desktop · ×1
+- Documents · ×1
+- Dub · ×1
+- Eclipse Public · ×1
+- Education · ×1
+- FASTBuild · ×1
+- Fidus Writer · ×1
+- Finance · ×1
+- Flang · ×1
+- Flowtracer · ×1
+- Freeware · ×1
+- GNOME Builder · ×1
+- GNU Autotools · ×1
+- Games · ×1
+- Gated commit · ×1
+- GitHub · ×1
+- GitLab · ×1
+- GitLab Runner · ×1
+- Google · ×1
+- Graphics · ×1
+- Groovy · ×1
+- Hardware · ×1
+- Homebrew · ×1
+- Hudson · ×1
+- IDE roundup · ×1
+- IncrediBuild · ×1
+- Internet · ×1
+- Intuit · ×1
+- Java · ×1
+- JavaScript · ×1
+- Jenkins · ×1
+- KDevelop · ×1
+- Kotlin · ×1
+- LXQt Archiver · ×1
+- LibreCMC · ×1
+- License · ×1
+- Linux resources · ×1
+- LinuxLinks · ×1
+- Login · ×1
+- Lua · ×1
+- MIT · ×1
+- MPW Make · ×1
+- Maak · ×1
+- Make variants · ×1
+- Mario · ×1
+- Menuconfig · ×1
+- Microsoft · ×1
+- Minisforum M2 · ×1
+- Name · ×1
+- Next Post · ×1
+- Nico · ×1
+- OpenEmbedded · ×1
+- Oracle · ×1
+- Other · ×1
+- Overleaf · ×1
+- PHing · ×1
+- Perforce · ×1
+- Previous Post · ×1
+- Productivity · ×1
+- Programming · ×1
+- Progress · ×1
+- Python · ×1
+- Qt Build System · ×1
+- Qt Creator · ×1
+- R using ggplot2 · ×1
+- Reply · ×1
+- Reviews · ×1
+- Roundup · ×1
+- Rust · ×1
+- Salesforce · ×1
+- Science · ×1
+- Scratchbox 2 · ×1
+- Search · ×1
+- Security · ×1
+- Series · ×1
+- Skip to content · ×1
+- Skribisto · ×1
+- Software · ×1
+- Spinnaker · ×1
+- Starlark · ×1
+- Steve Emms · ×1
+- TeamCity · ×1
+- Tool · ×1
+- Travis CI · ×1
+- Trialware · ×1
+- Unity build · ×1
+- Utilities · ×1
+- Video · ×1
+- Web Apps · ×1
+- XML · ×1
+- Xbuild · ×1
+- YAML · ×1
+- Yocto Project · ×1
+- autoconf-dickey · ×1
+- b2 · ×1
+- bazelisk · ×1
+- boost-m4 · ×1
+- build · ×1
+- build2 · ×1
+- corrosion · ×1
+- cython-cmake · ×1
+- dagger · ×1
+- ebuilds · ×1
+- eix · ×1
+- fork · ×1
+- form · ×1
+- free · ×1
+- gentoo.org · ×1
+- gtk-doc-am · ×1
+- guide · ×1
+- guildmaster · ×1
+- kumaOS · ×1
+- melange · ×1
+- parmasan · ×1
+- parmasan-remake · ×1
+- rocm-cmake · ×1
+- slibtool · ×1
+- steve · ×1
+- systems · ×1
+- tinycmmc · ×1
+- tools · ×1
+- xfce4-dev-tools · ×1

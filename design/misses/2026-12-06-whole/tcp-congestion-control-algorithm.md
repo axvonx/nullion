@@ -1,0 +1,78 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+- Approaches to Congestion Control in Packet Networks · ×1
+- BBR [ 15 ] · ×1
+- BSCLU13 · ×1
+- BSD UNIX · ×1
+- CCI Power 6/32 "Tahoe" minicomputer · ×1
+- CEHRX09 · ×1
+- Copa [ 54 ] · ×1
+- D-TCP [ 52 ] · ×1
+- Explicit Control Protocol · ×1
+- FHP00 · ×1
+- Fast Retransmit/Fast Recovery · ×1
+- GV02 · ×1
+- Generalized FAST TCP [ 44 ] · ×1
+- H16 · ×1
+- HLRX07 · ×1
+- HR11 · ×1
+- HRX08 · ×1
+- HSTCP-LP [ 45 ] · ×1
+- HTML · ×1
+- High Speed · ×1
+- IETF · ×1
+- Jersey · ×1
+- K03 · ×1
+- L4S · ×1
+- LBEWK16 · ×1
+- LIU16 · ×1
+- NATCP [ 14 ] · ×1
+- PDF · ×1
+- Prague [ 16 ] · ×1
+- RFC2119 · ×1
+- RFC2883 · ×1
+- RFC2914 · ×1
+- RFC3168 · ×1
+- RFC3522 · ×1
+- RFC3649 · ×1
+- RFC3708 · ×1
+- RFC3742 · ×1
+- RFC4015 · ×1
+- RFC5033 · ×1
+- RFC5348 · ×1
+- RFC5681 · ×1
+- RFC5682 · ×1
+- RFC6298 · ×1
+- RFC6582 · ×1
+- RFC6675 · ×1
+- RFC6937 · ×1
+- RFC7567 · ×1
+- RFC7661 · ×1
+- RFC8174 · ×1
+- RFC8312 · ×1
+- RFC8511 · ×1
+- RFC8985 · ×1
+- RFC9000 · ×1
+- RFC9002 · ×1
+- RFC9260 · ×1
+- RFC9406 · ×1
+- SXEZ19 · ×1
+- TCP Congestion Handling and Congestion Avoidance Algorithms · ×1
+- TCP SACK · ×1
+- TCP Veno [ 46 ] · ×1
+- TCP-FIT [ 49 ] · ×1
+- TCP-LP [ 45 ] · ×1
+- TFRC [ 63 ] · ×1
+- TXT · ×1
+- XCP [ 47 ] · ×1
+- XHR04 · ×1
+- XML · ×1
+- YeAH-TCP [ 48 ] · ×1
+- adding citations to reliable sources · ×1
+- closed-loop control algorithm · ×1
+- counter scripts of web analytics · ×1
+- multi-access edge computing · ×1
+- social networking services · ×1
+- the fairness criterion it uses · ×1
+- vehicular communication systems · ×1

@@ -1,0 +1,494 @@
+# Missed-guess triage: map-projection.md (2026-12-06)
+
+## map-projection · Name a map projection
+
+- 18,342 Entries (×1): not an answer: A count of website entries, not a map projection.
+- About GISS (×1): not an answer: A website page title, not a map projection.
+- About GISS About GISS (×1): not an answer: A repeated website page title, not a map projection.
+- About MathWorld (×1): not an answer: A website page title, not a map projection.
+- Abridged Molodensky (×1): not an answer: A datum transformation method, not a map projection.
+- Accepted & In Press (×1): not an answer: A journal status label, not a map projection.
+- Accessibility (×1): not an answer: A general term, not a map projection.
+- Adams Orthembadic (×1): not an answer: Unable to confirm this as a recognised named projection.
+- Adams World in a Square I (×1): **to the Inbox** as Adams World in a Square I (leak): Oscar Adams's 1925 world projection, listed in standard projection references.
+- Adams World in a Square II (×1): **to the Inbox** as Adams World in a Square II (leak): Oscar Adams's 1925 world projection, listed in standard projection references.
+- Adams square II (×1): the model's name 'Adams World in a Square II' is **in the Inbox only: still rejected in play**: Informal shorthand for Adams World in a Square II, a standard projection.
+- Affine parametric transformation (×1): not an answer: A general coordinate transformation, not a named map projection.
+- Aitoff Equal-Area (×1): not an answer: Not a recognised name; Aitoff is not equal-area and the hybrid label is unsupported.
+- Aitoff Stereographic (×1): not an answer: Not a recognised named projection.
+- Aitoff-Wagner (×1): not an answer: Not a recognised named projection.
+- Albers Equal Area (×1): **to the Inbox** as Albers Equal Area (npe): Albers equal-area conic projection, a standard named projection.
+- Aliases: (×1): not an answer: A page label, not a map projection.
+- Alphabetical Index (×1): not an answer: A website navigation label, not a map projection.
+- Alphons J. van der Grinten (×1): not an answer: The name of the projection's inventor, not a projection.
+- American (×1): not an answer: Too vague to name a specific map projection.
+- An Album of Map Projections (×1): not an answer: A publication title, not a map projection.
+- Annual Best (×1): not an answer: A generic phrase, not a map projection.
+- Aphylactic Projection (×1): **to the Inbox** as Aphylactic Map Projection (race): A named map projection documented in cartographic references.
+- Apian II (×1): **to the Inbox** as Apian II (race): One of Petrus Apianus's named map projections, listed in standard references.
+- Applied Mathematics (×1): not an answer: A field of study, not a map projection.
+- Arago (×1): **to the Inbox** as Arago (race): Arago's projection is a named 19th-century projection listed in cartography references.
+- ArcGIS Pro (×1): not an answer: This is Esri GIS software, not a map projection.
+- Arden-Close (×1): **to the Inbox** as Arden-Close (leak): The Arden-Close projection is a named method in cartographic literature.
+- Armadillo (×1): **to the Inbox** as Armadillo (race): The Armadillo projection is a named compromise projection in cartographic references.
+- Arthur H. Robinson (×1): not an answer: This is a cartographer's name, not a projection.
+- Aspect-adaptive cylindrical (×1): not an answer: This describes a general property, not a named projection.
+- Astrobiology & ROCKE-3D (×1): not an answer: This is a climate modelling project, not a map projection.
+- Athelstan Spilhaus (×1): not an answer: This is a person's name; the Spilhaus projection is named after him but the guess is not the projection name.
+- Atlantis (×1): not an answer: Atlantis is a mythical place and not a recognised map projection.
+- August Epicycloidal (×1): **to the Inbox** as August epicycloidal (race): The August epicycloidal projection is a named conformal-like method by Franz August.
+- Authalic Latitude (×1): not an answer: Authalic latitude is a latitude type used in projection maths, not a projection.
+- Authalic Projection (×1): not an answer: This is a generic term for equal-area projections, not a named method.
+- Author Bibliographies (×1): not an answer: This refers to literature lists, not a projection.
+- Auxiliary Latitude (×1): not an answer: Auxiliary latitudes are mathematical quantities, not projections.
+- Axis Order Reversal (×1): not an answer: This is a coordinate-ordering concept, not a projection.
+- Azimuth of initial line: (×1): not an answer: This is a geodetic formula label, not a projection.
+- Azimuthal Equal-Area (×1): the model's name 'Lambert azimuthal equal-area' is already in the bank: The Lambert azimuthal equal-area projection is a named equal-area method.
+- Azimuthal Far-Side Perspective (×1): not an answer: This is not a recognised named projection.
+- Azimuthal Projection (×1): not an answer: This is a broad family of projections, not a specific named method.
+- BSAM Cylindical (×1): not an answer: I am unsure this is a recognised named projection.
+- BSE Modified Polyconic (×1): not an answer: I am unsure this is a recognised named projection.
+- Baar Sine Series (×1): not an answer: I am unsure this is a recognised named projection.
+- Babinet (×1): **to the Inbox** as Babinet (race): The Babinet projection is a named 19th-century method listed in cartographic references.
+- Bacon Globular (×1): **to the Inbox** as Bacon globular (race): The Bacon globular projection is a named method in cartographic references.
+- Baker Dinomic (×1): **to the Inbox** as Baker Dinomic (race): The Baker Dinomic projection is a named method in cartographic references.
+- Balthasart Projection (×1): the model's name 'Balthasart' is **in the Inbox only: still rejected in play**: Balthasart is a named cylindrical map projection from 1935, documented in cartography references.
+- Baranyi I (×1): not an answer: Not confident this is a real named projection.
+- Baranyi II (×1): not an answer: Not confident this is a real named projection.
+- Baranyi III (×1): not an answer: Not confident this is a real named projection.
+- Baranyi IV (×1): not an answer: Not confident this is a real named projection.
+- Baranyi V (×1): not an answer: Not confident this is a real named projection.
+- Baranyi VI (×1): not an answer: Not confident this is a real named projection.
+- Baranyi VII (×1): not an answer: Not confident this is a real named projection.
+- Bartholomew (×1): not an answer: Not confident a projection is named simply Bartholomew.
+- Bartholomew Nordic (×1): not an answer: Not confident this is a real named projection.
+- Bartholomew Tetrahedral (×1): not an answer: Not confident this is a real named projection.
+- Behrmann Cylindrical Equal-Area Projection (×1): the model's name 'Behrmann' is already in the bank: The Behrmann cylindrical equal-area projection (1910, standard parallel 30°) is a standard named projection.
+- Berghaus Star (×1): **to the Inbox** as Berghaus Star (race): Berghaus's star projection is a named azimuthal map projection from the 19th century.
+- Berghaus star (×1): already added to the Inbox earlier in this run: Berghaus's star projection is a named azimuthal map projection from the 19th century.
+- Bertin-Rivière (×1): not an answer: Not confident this is a real named projection.
+- Bomford Modified Gall (×1): not an answer: Not confident this combined name refers to a real projection.
+- Bonne Bonne Regional (×1): not an answer: Duplicated word; not a distinct named projection, though Bonne itself is one.
+- Braun Perspective (×1): **to the Inbox** as Braun Perspective (race): Braun's perspective cylindrical projection (1867) is a named map projection.
+- Braun Stereographic (×1): **to the Inbox** as Braun Stereographic (race): Braun's stereographic cylindrical projection (1867) is a named map projection.
+- Breusing Geometric (×1): **to the Inbox** as Breusing Geometric (race): Breusing geometric projections are named map projections from cartographic literature.
+- Breusing Harmonic (×1): **to the Inbox** as Breusing Harmonic (race): Breusing harmonic projections are named map projections from cartographic literature.
+- Bromley (×1): **to the Inbox** as Bromley (race): The Bromley equal-area pseudocylindrical projection (1934) is a named map projection.
+- Brooks-Roberts (×1): not an answer: Not confident this is a real named projection.
+- Cabot (×1): not an answer: Not confident this is a real named projection.
+- Calculus and Analysis (×1): not an answer: A joke answer, not a map projection.
+- Canters (×1): not an answer: A surname, not a named projection method on its own, and it is not clearly identified as one.
+- Canters Polyconic W07 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W08 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W09 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W12 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W13 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W14 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W20 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W21 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W31 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Polyconic W32 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W01 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W02 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W06 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W15 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W16 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W17 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W19 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W33 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Canters Pseudocylindric W34 (×1): not an answer: Not a recognized named projection in cartography references, so unsure.
+- Cauchy's Projection Formula (×1): not an answer: Cauchy's formula is a mathematical result about projected areas, not a map projection.
+- Cauchy's Surface Area Formula (×1): not an answer: Cauchy's formula is a mathematical result about surface area, not a map projection.
+- Central Meridian: (×1): not an answer: The central meridian is a parameter of a projection, not a projection method.
+- Clarke Twilight (×1): not an answer: Not a map projection; it does not match any known projection name.
+- Climate Impacts (×1): not an answer: Not a map projection; it is a general topic.
+- Climate Modeling (×1): not an answer: A modeling discipline, not a map projection.
+- Compact Miller (×1): **to the Inbox** as Compact Miller (race): A real pseudocylindrical projection, a compacted variant of Miller's projection.
+- Conformal Latitude (×1): not an answer: A latitude transformation used within projections, not a projection itself.
+- Conformal Projection (×1): not an answer: A property class of projections, not a named method.
+- Conic Equidistant Projection (×1): the model's name 'Equidistant conic' is **in the Inbox only: still rejected in play**: A real, commonly used conic projection that preserves distances along meridians.
+- Conic Projection (×1): not an answer: A general family of projections, not a specific named method.
+- Contact GISS (×1): not an answer: Not a map projection.
+- Coordinate Frame rotation (×1): not an answer: A coordinate operation, not a named projection.
+- Cordiform (×1): **to the Inbox** as Cordiform (heisenbug): A real heart-shaped projection listed in projection references.
+- Craster Cylindric (×1): not an answer: No such projection; the Craster projections are the rectangular and parabolic forms.
+- Craster Parabolic (×1): **to the Inbox** as Craster parabolic (race): A real pseudocylindrical projection by John Craster.
+- Craster parabolic (×1): already added to the Inbox earlier in this run: A real pseudocylindrical projection by John Craster.
+- Cube (×1): not an answer: Not an established named cartographic projection; 'cube' refers to a graphics or tiling scheme.
+- Cylindrical Equal-Area (×1): the model's name 'Lambert cylindrical equal-area' is **in the Inbox only: still rejected in play**: A real, commonly cited equal-area cylindrical projection.
+- Cylindrical Equidistant (×1): **to the Inbox** as Equidistant cylindrical (npe): A real projection, also known as equirectangular or plate carrée.
+- Cylindrical Equidistant Projection (×1): the model's name 'Equidistant cylindrical' is **in the Inbox only: still rejected in play**: A real projection, also known as equirectangular or plate carrée.
+- Cylindrical Projection (×1): not an answer: A general family of projections, not a specific named method.
+- Cylindrical Stereographic (×1): the model's name 'Gall stereographic' is **in the Inbox only: still rejected in play**: A real cylindrical projection, also called cylindrical stereographic.
+- Cylindrical equal area (×1): the model's name 'Lambert cylindrical equal-area' is **in the Inbox only: still rejected in play**: A real, commonly cited equal-area cylindrical projection.
+- Datasets (×1): not an answer: Not a map projection.
+- Datasets Datasets Overview (×1): not an answer: Not a map projection.
+- Datasets Overview (×1): not an answer: Not a map projection.
+- David A. Aitoff (×1): not an answer: A person's name; the projection is the Aitoff projection, so this names something of a different kind.
+- Deakin Minimum-Error (×1): not an answer: Unable to confirm this as an established named projection.
+- Delisle Conic (×1): **to the Inbox** as Delisle conic (race): A real conic projection devised by Joseph-Nicolas Delisle.
+- Denoyer Semi-Elliptical (×1): **to the Inbox** as Denoyer Semi-Elliptical (race): A real semi-elliptical world-map projection devised by Denoyer, a named cartographic method.
+- Discrete Mathematics (×1): not an answer: A branch of mathematics, not a map projection.
+- Dissertations (×1): not an answer: Academic documents, not a map projection.
+- Double Cordiform (×1): **to the Inbox** as Double Cordiform (heisenbug): A cordiform-family world projection listed in cartographic references; I am not fully certain of the name.
+- Double stereographic (×1): **to the Inbox** as Double Stereographic (race): A conformal projection built from two stereographic projections, used for regional mapping.
+- EPSG code for "standard" CT: (×1): not an answer: A geodetic code fragment, not a named projection.
+- Earth Sciences Division (×1): not an answer: An organisational unit, not a projection.
+- Eckert I (×1): **to the Inbox** as Eckert I (heisenbug): One of Max Eckert's named pseudocylindrical equal-area projections.
+- Eckert III (×1): **to the Inbox** as Eckert III (race): A named pseudocylindrical projection by Max Eckert.
+- Eckert V (×1): **to the Inbox** as Eckert V (race): A named pseudocylindrical projection by Max Eckert.
+- Eckert VI Projection (×1): the model's name 'Eckert VI' is **in the Inbox only: still rejected in play**: A named equal-area pseudocylindrical projection by Max Eckert, better known than I, III and V.
+- Eckert-Greifendorff (×1): **to the Inbox** as Eckert-Greifendorff (heisenbug): A named pseudocylindrical projection from 1929 by Eckert and Greifendorff.
+- Education (×1): not an answer: A subject area, not a map projection.
+- Education Education Overview (×1): not an answer: Not a map projection.
+- Education Overview (×1): not an answer: Not a map projection.
+- Employment (×1): not an answer: Not a map projection.
+- Equal-Area Projection (×1): not an answer: A generic property class of projections, not a single named method.
+- Equidistant Cylindrical (×1): already added to the Inbox earlier in this run: The cylindrical projection also called equirectangular or plate carrée, a common named method.
+- Equidistant Projection (×1): not an answer: Too generic; equidistant is a property, not a single named method.
+- Equidistant cylindrical (×1): already added to the Inbox earlier in this run: The cylindrical projection also called equirectangular or plate carrée, a common named method.
+- Equirectangular Regional (×1): not an answer: Not a recognised named projection; I am unsure it exists.
+- Ernst Hammer (×1): the model's name 'Hammer' is already in the bank: Names the Hammer projection by its creator, Ernst Hammer, a common equal-area world projection.
+- Erwin Raisz (×1): **to the Inbox** as Raisz (heisenbug): Names the Raisz landform projection by its creator, Erwin Raisz; I am not fully certain of the usage.
+- Euler (×1): **to the Inbox** as Euler (race): Leonhard Euler's named conic projection of 1777.
+- Events (×1): not an answer: Not a map projection.
+- Events Events Overview (×1): not an answer: Website page title, not a map projection.
+- Events Overview (×1): not an answer: Website page title, not a map projection.
+- Fairgrieve (×1): **to the Inbox** as Fairgrieve (race): Fairgrieve projection is a named pseudocylindrical world map projection.
+- Fisher Icosahedron (×1): **to the Inbox** as Fisher icosahedral projection (race): Fisher's projection of the globe onto an icosahedron is a named polyhedral map projection.
+- Foucaut Sinusoidal (×1): **to the Inbox** as Foucaut sinusoidal (leak): Foucaut sinusoidal is a named variant of the sinusoidal projection, devised by Foucault.
+- Foucaut Stereographic (×1): **to the Inbox** as Foucaut stereographic (race): Foucaut's stereographic projection is a named map projection from Foucault's work.
+- Foundations of Mathematics (×1): not an answer: A mathematics topic, not a map projection.
+- Fournier I Globular (×1): **to the Inbox** as Fournier I globular (race): Fournier's globular projection is a named projection from Georges Fournier's 17th-century work.
+- Fournier II (×1): **to the Inbox** as Fournier II (race): Fournier II is a named variant in the Fournier family of map projections.
+- Frančula II (×1): **to the Inbox** as Frančula II (heisenbug): Frančula II is a numbered pseudocylindrical projection in the Frančula series.
+- Frančula IV (×1): **to the Inbox** as Frančula IV (heisenbug): Frančula IV is a numbered projection in the Frančula series.
+- Frančula V (×1): **to the Inbox** as Frančula V (heisenbug): Frančula V is a numbered projection in the Frančula series.
+- Frančula VII (×1): **to the Inbox** as Frančula VII (heisenbug): Frančula VII is a numbered projection in the Frančula series.
+- Frančula XI (×1): **to the Inbox** as Frančula XI (heisenbug): Frančula XI is a numbered projection in the Frančula series.
+- Frančula XIII (×1): **to the Inbox** as Frančula XIII (heisenbug): Frančula XIII is a numbered projection in the Frančula series.
+- Frančula XIV (×1): **to the Inbox** as Frančula XIV (heisenbug): Frančula XIV is a numbered projection in the Frančula series.
+- G.Projector (×1): not an answer: Software product name, not a map projection.
+- G.Projector help (×1): not an answer: Software help page, not a map projection.
+- G.Projector homepage (×1): not an answer: Software homepage, not a map projection.
+- GACP Data Products (×1): not an answer: Data product listing, not a map projection.
+- GCM Model E (×1): not an answer: Climate model, not a map projection.
+- GISS Home (×1): not an answer: Website page title, not a map projection.
+- GISTEMP Surface Temperature (×1): not an answer: Temperature dataset, not a map projection.
+- Gall Orthographic (×1): **to the Inbox** as Gall orthographic (leak): Gall orthographic is a named cylindrical map projection devised by James Gall.
+- Gall Orthographic Projection (×1): the model's name 'Gall orthographic' is **in the Inbox only: still rejected in play**: Gall orthographic is a named cylindrical map projection devised by James Gall.
+- Gall-Bomford Pseudocylindrical (×1): not an answer: Not a recognised named projection; 'pseudocylindrical' is a class of projections, not a name.
+- Gavin A. Schmidt (×1): not an answer: A climate scientist, not a map projection.
+- GeoTIFF: (×1): not an answer: A raster file format, not a projection.
+- Geocentric Latitude (×1): not an answer: A latitude definition, not a projection method.
+- Geocentric translations (×1): not an answer: A datum transformation method, not a map projection.
+- Geocentric/topocentric conversions (×1): not an answer: A coordinate conversion operation, not a map projection.
+- Geocentric_To_Ellipsoid (×1): not an answer: A coordinate conversion method in geodesy software, not a projection.
+- Geographic/geocentric conversions (×1): not an answer: A coordinate conversion operation, not a map projection.
+- Geographic/topocentric conversions (×1): not an answer: A coordinate conversion operation, not a map projection.
+- Geographic2D offsets (×1): not an answer: A coordinate operation method, not a map projection.
+- Geographic2D to 3D conversion (×1): not an answer: A coordinate dimension conversion, not a map projection.
+- Geographic2D with Height Offsets (×1): not an answer: A coordinate operation method, not a map projection.
+- Geographic3D offsets (×1): not an answer: A coordinate operation method, not a map projection.
+- Geographic3D to 2D conversion (×1): not an answer: A coordinate dimension conversion, not a map projection.
+- Geoid undulation: (×1): not an answer: A geodetic quantity, not a projection.
+- Geostationary satellite (×1): **to the Inbox** as Geostationary Satellite (race): A perspective projection of the Earth as seen from geostationary orbit, named 'geos' in PROJ.
+- Gilbert Two-World (×1): **to the Inbox** as Gilbert Two-World (heisenbug): Gilbert's two-world perspective projection, a named projection from the 1850s.
+- Ginzburg 1966 (×1): not an answer: A citation year for Ginzburg's work, not a specific named projection.
+- Ginzburg I (×1): **to the Inbox** as Ginzburg I (heisenbug): One of Ginzburg's numbered pseudocylindrical projections.
+- Ginzburg II (×1): **to the Inbox** as Ginzburg II (heisenbug): One of Ginzburg's numbered pseudocylindrical projections.
+- Ginzburg IV (×1): **to the Inbox** as Ginzburg IV (race): One of Ginzburg's numbered pseudocylindrical projections, better known than most of the series.
+- Ginzburg IX (×1): **to the Inbox** as Ginzburg IX (heisenbug): One of Ginzburg's numbered pseudocylindrical projections.
+- Ginzburg V (×1): **to the Inbox** as Ginzburg V (heisenbug): One of Ginzburg's numbered pseudocylindrical projections.
+- Ginzburg VI (×1): **to the Inbox** as Ginzburg VI (heisenbug): One of Ginzburg's numbered pseudocylindrical projections.
+- Ginzburg VIII (×1): **to the Inbox** as Ginzburg VIII (race): One of Ginzburg's numbered pseudocylindrical projections, referenced in cartography software.
+- Gnomonic Cubed Sphere (×1): **to the Inbox** as Gnomonic cubed sphere (race): A gnomonic cube-face projection used for cubed-sphere grids in climate and weather models.
+- Gnomonic Icosahedron (×1): **to the Inbox** as Gnomonic icosahedral (heisenbug): An icosahedral gnomonic projection described in cartographic literature such as Snyder's work.
+- Go to Main Content (×1): not an answer: This is a web accessibility link label, not a map projection.
+- Go to Site Menu (×1): not an answer: This is a web navigation link label, not a map projection.
+- Goddard Institute for Space Studies (×1): not an answer: This is a NASA research institute, not a map projection.
+- Goddard Space Flight Center (×1): not an answer: This is a NASA facility, not a map projection.
+- Gott Equal-Area Elliptical (×1): not an answer: I cannot confirm this as a standard named projection.
+- Gott-Mugnolo Azimuthal (×1): **to the Inbox** as Gott-Mugnolo azimuthal (heisenbug): The Gott-Mugnolo projection is an azimuthal projection from the cartography literature.
+- Gott-Mugnolo Elliptical (×1): not an answer: I cannot confirm an elliptical Gott-Mugnolo projection as a standard named projection.
+- Gott-Wagner (×1): not an answer: I cannot confirm this as a standard named projection.
+- Graduate Study (×1): not an answer: This is not a map projection.
+- Grieger Triptychial (×1): not an answer: I cannot confirm this as a standard named projection.
+- Gringorten (×1): **to the Inbox** as Gringorten (race): The Gringorten quincuncial projection is a named square-based map projection.
+- Guyou (×1): **to the Inbox** as Guyou (race): The Guyou projection is a conformal quincuncial projection by Émile Guyou.
+- Györffy A (×1): not an answer: I cannot confirm this as a standard named projection.
+- Györffy B (×1): not an answer: I cannot confirm this as a standard named projection.
+- Györffy D (×1): not an answer: I cannot confirm this as a standard named projection.
+- Györffy E (×1): not an answer: I cannot confirm this as a standard named projection.
+- Györffy F (×1): not an answer: I cannot confirm this as a standard named projection.
+- Hammer Azimuthal (×1): **to the Inbox** as Hammer azimuthal (race): Hammer's azimuthal equal-area projection is a named azimuthal map projection.
+- Hammer-Aitoff (×1): **to the Inbox** as Hammer-Aitoff (npe): The Hammer-Aitoff equal-area projection is a widely known named map projection.
+- Hammer-Aitoff Equal-Area Projection (×1): the model's name 'Hammer-Aitoff' is **in the Inbox only: still rejected in play**: This is the widely known Hammer-Aitoff equal-area map projection, with the descriptive suffix included.
+- Hammer-Wagner (×1): not an answer: I cannot confirm this as a standard named projection.
+- Hao (×1): not an answer: I cannot identify this as a named map projection.
+- Hatano Asymmetric (×1): **to the Inbox** as Hatano asymmetric equal-area (race): The Hatano asymmetric equal-area projection is a named pseudocylindrical map projection.
+- Hatano Symmetric (×1): not an answer: Hatano's known projection is the asymmetrical equal-area one; no symmetric variant is known to me.
+- Heinrich C. Albers (×1): not an answer: This is the namesake's personal name, not the name of a projection (the Albers projection is the actual method).
+- Hexafoliate Equal-Area (×1): not an answer: I cannot identify a cartographic projection by this name.
+- Hexafoliate Equidistant (×1): not an answer: I cannot identify a cartographic projection by this name.
+- Hill Eucyclic (×1): **to the Inbox** as Hill Eucyclic (race): Hill's eucyclic is a real pseudocylindrical equal-area-style projection devised by Hill in the early twentieth century.
+- History and Terminology (×1): not an answer: This is a section heading, not a projection.
+- Homalographic (×1): not an answer: It is a general descriptive term for equal-area projections, not a specific named projection.
+- Homolographic (×1): not an answer: It is a variant of a general descriptive term, not a specific named projection.
+- Hotine Oblique Mercator (×1): **to the Inbox** as Hotine Oblique Mercator (leak): The Hotine Oblique Mercator is a real projection used in geodesy and mapping, named after Martin Hotine.
+- Hotine oblique Mercator (×1): already added to the Inbox earlier in this run: The Hotine Oblique Mercator is a real projection used in geodesy and mapping, named after Martin Hotine.
+- Hufnagel (×1): **to the Inbox** as Hufnagel (race): The Hufnagel projection is a real pseudocylindrical projection from the mid-twentieth century.
+- Hufnagel I (×1): not an answer: I cannot confirm a numbered Hufnagel I projection.
+- Hufnagel II (×1): not an answer: I cannot confirm a numbered Hufnagel II projection.
+- Hufnagel III (×1): not an answer: I cannot confirm a numbered Hufnagel III projection.
+- Hufnagel IV (×1): not an answer: I cannot confirm a numbered Hufnagel IV projection.
+- Hufnagel IX (×1): not an answer: I cannot confirm a numbered Hufnagel IX projection.
+- Hufnagel V (×1): not an answer: I cannot confirm a numbered Hufnagel V projection.
+- Hufnagel VI (×1): not an answer: I cannot confirm a numbered Hufnagel VI projection.
+- Hufnagel VII (×1): not an answer: I cannot confirm a numbered Hufnagel VII projection.
+- Hufnagel VIII (×1): not an answer: I cannot confirm a numbered Hufnagel VIII projection.
+- Hufnagel X (×1): not an answer: I cannot confirm a numbered Hufnagel X projection.
+- Hufnagel XI (×1): not an answer: I cannot confirm a numbered Hufnagel XI projection.
+- Hufnagel XII (×1): not an answer: I cannot confirm a numbered Hufnagel XII projection.
+- Hyperbolic Cassini-Soldner (×1): **to the Inbox** as Hyperbolic Cassini-Soldner (race): The hyperbolic Cassini-Soldner is a real variant of the Cassini-Soldner projection used in geodesy.
+- Hölzel (×1): not an answer: I cannot confidently identify a projection by this name.
+- IGAC plano cartesiano (×1): not an answer: A Spanish phrase meaning Cartesian plane, not a named projection.
+- IRI Forecasts (×1): not an answer: Climate forecast product from the IRI, not a map projection.
+- ISCCP Data Products (×1): not an answer: Satellite cloud dataset, not a projection.
+- Internships (×1): not an answer: Not a map projection.
+- Interpolation 1D (×1): not an answer: Numerical method, not a map projection.
+- James Azimuthal (×1): not an answer: No known projection by this name.
+- James-Clarke (×1): not an answer: No known projection by this name.
+- John P. Snyder (×1): not an answer: A cartographer who wrote about projections, not a projection.
+- Joseph Johann Littrow (×1): **to the Inbox** as Littrow projection (race): Person whose name is given to the Littrow conformal azimuthal projection.
+- Kamenetskiy I (×1): **to the Inbox** as Kamenetskiy I (race): A named pseudocylindrical projection in the Kamenetskiy series.
+- Kamenetskiy II (×1): **to the Inbox** as Kamenetskiy II (race): A named projection in the Kamenetskiy series.
+- Kavraisky II (×1): **to the Inbox** as Kavrayskiy II (heisenbug): A named pseudocylindrical projection in Kavrayskiy's series.
+- Kavraisky V (×1): **to the Inbox** as Kavrayskiy V (heisenbug): A named projection in Kavrayskiy's series.
+- Kavraisky VI (×1): **to the Inbox** as Kavrayskiy VI (heisenbug): A named projection in Kavrayskiy's series.
+- Kavraisky VII (×1): the model's name 'Kavrayskiy VII' is already in the bank: A named projection in Kavrayskiy's series, one of the better known.
+- Kharchenko-Shabanova (×1): **to the Inbox** as Kharchenko-Shabanova (heisenbug): A named equal-area-style pseudocylindrical projection.
+- Laborde oblique Mercator (×1): **to the Inbox** as Laborde oblique Mercator (race): A named oblique Mercator variant used for Madagascar.
+- Lagrange (×1): the model's name 'Lagrange projection' is already in the bank: A named conformal projection after Joseph-Louis Lagrange.
+- Lambert Conic Conformal (×1): the model's name 'Lambert conformal conic' is already in the bank: A widely used named projection.
+- Lambert Cylindrical Equal-Area Projection (×1): the model's name 'Lambert cylindrical equal-area' is **in the Inbox only: still rejected in play**: A named equal-area cylindrical projection.
+- Lambert conformal (×1): the model's name 'Lambert conformal conic' is already in the bank: Shortened form of the widely used Lambert conformal conic.
+- Lambert equal-area (×1): the model's name 'Lambert azimuthal equal-area' is already in the bank: A widely used named projection.
+- Lambert-Lagrange (×1): not an answer: No known projection by this combined name.
+- Larrivée (×1): **to the Inbox** as Larrivée (heisenbug): A named pseudocylindrical projection by Larrivée.
+- Last Updated (×1): not an answer: A web page label, not a projection.
+- Local (×1): not an answer: Not a named map projection.
+- Logarithmic Azimuthal (×1): **to the Inbox** as Logarithmic azimuthal projection (race): A named azimuthal projection that is less commonly recalled than the standard ones.
+- Longitude rotation (×1): not an answer: A coordinate transformation technique, not a named projection.
+- Longitude rotation: (×1): not an answer: A coordinate transformation technique, not a named projection.
+- Lowry (×1): not an answer: Unsure whether this is a named projection.
+- Lunch Seminars (×1): not an answer: Not a map projection.
+- Management Staff (×1): not an answer: Not a map projection.
+- Map Projection (×1): not an answer: Generic term, not a named projection.
+- Map projection (×1): not an answer: Generic term, not a named projection.
+- Map projections (×1): not an answer: Generic term, not a named projection.
+- Marinus (×1): not an answer: Unsure whether this is a named projection.
+- Mars24 Sunclock (×1): not an answer: A Mars time clock application, not a projection.
+- MathWorld Book (×1): not an answer: Not a map projection.
+- MathWorld Classroom (×1): not an answer: Not a map projection.
+- Maurer SNo. 159 Full Globular (×1): not an answer: Unsure whether this is a named projection.
+- Maurer SNo. 160 Apparent Globular (×1): not an answer: Unsure whether this is a named projection.
+- Maurer SNo. 187 All-Globular (×1): not an answer: Unsure whether this is a named projection.
+- Maurer SNo. 231 (×1): not an answer: Unsure whether this is a named projection.
+- Maurer SNo. 73 (×1): not an answer: Unsure whether this is a named projection.
+- Mayr (×1): not an answer: Unsure whether this is a named projection.
+- McBryde P3 (×1): not an answer: Unsure whether this is a named projection.
+- McBryde Q3 (×1): **to the Inbox** as McBryde–Thomas Flat-Polar Quartic (race): Q3 is a designation for the McBryde–Thomas flat-polar quartic projection.
+- McBryde S2 (×1): not an answer: Unsure whether this is a named projection.
+- McBryde S3 (×1): not an answer: Unsure whether this is a named projection.
+- McBryde-Thomas Flat-Polar Parabolic (×1): **to the Inbox** as McBryde–Thomas Flat-Polar Parabolic (leak): A real McBryde–Thomas flat-polar projection, known to cartographers but not widely recalled.
+- McBryde-Thomas Flat-Polar Quartic (×1): already added to the Inbox earlier in this run: A real 1949 equal-area pseudocylindrical projection by McBryde and Thomas.
+- McBryde-Thomas Flat-Polar Sinusoidal (×1): **to the Inbox** as McBryde-Thomas Flat-Polar Sinusoidal (race): A real McBryde-Thomas equal-area projection, a variant of the sinusoidal family.
+- McBryde-Thomas I (×1): not an answer: Not a recognised named projection; the McBryde-Thomas names are descriptive, not numbered.
+- McBryde-Thomas II (×1): not an answer: Not a recognised named projection; the McBryde-Thomas names are descriptive, not numbered.
+- McBryde-Thomas III (×1): not an answer: Not a recognised named projection; the McBryde-Thomas names are descriptive, not numbered.
+- McBryde-Thomas IV (×1): not an answer: Not a recognised named projection; the McBryde-Thomas names are descriptive, not numbered.
+- McBryde-Thomas V (×1): not an answer: Not a recognised named projection; the McBryde-Thomas names are descriptive, not numbered.
+- McBryde-Thomas flat-polar quartic (×1): already added to the Inbox earlier in this run: Same real projection as the capitalised form, differing only in case.
+- Mercator -conformal (×1): the model's name 'Mercator' is already in the bank: Refers to the Mercator projection, which is conformal; the stray hyphen is a typo.
+- Mercator Orbis Imago (×1): not an answer: Orbis Imago is a Mercator map title, not a named projection method.
+- Mercator Regional (×1): not an answer: Not a recognised named projection; regional variants are transverse or oblique Mercator.
+- Miller Cylindrical I (×1): not an answer: Miller cylindrical is real, but the numbered form is not a recognised name.
+- Miller Cylindrical II (×1): not an answer: Miller cylindrical is real, but the numbered form is not a recognised name.
+- Miller Equidistant Projection (×1): not an answer: No recognised projection by this name; Miller's known projections are cylindrical and oblated stereographic.
+- Miller Modified Mercator (×1): not an answer: Not a recognised named projection.
+- Miller Oblated Stereographic (×1): **to the Inbox** as Miller Oblated Stereographic (heisenbug): A real projection devised by Osborn Maitland Miller in 1942.
+- Miller Perspective Compromise (×1): not an answer: Not a recognised named projection.
+- Model E Simulations (×1): not an answer: A climate model name, not a map projection.
+- Model Forcings (×1): not an answer: A climate modelling term, not a map projection.
+- Modified Azimuthal Equidistant (×1): not an answer: Not a clearly recognised named projection; the plain azimuthal equidistant is the standard name.
+- Moir (×1): **to the Inbox** as Moir (heisenbug): The Moir projection is a real named map projection.
+- Mollweide Equidistant (×1): not an answer: Mollweide is a real equal-area projection, so the 'equidistant' qualifier makes this a contradictory non-name.
+- Molodensky (×1): not an answer: Molodensky is a geodetic datum transformation method, not a map projection.
+- Most Cited (×1): not an answer: Not a map projection; it is a phrase unrelated to cartography.
+- Murdoch I (×1): **to the Inbox** as Murdoch I (heisenbug): A real minimum-error conic projection devised by John Murdoch.
+- Murdoch III (×1): **to the Inbox** as Murdoch III (race): Real conic equal-area projection devised by John Murdoch, one of the Murdoch projection family.
+- NASA Privacy Policy (×1): not an answer: A web page title, not a map projection.
+- National Aeronautics and Space Administration (×1): not an answer: An agency name, not a map projection.
+- Natural Earth I (×1): **to the Inbox** as Natural Earth I (leak): Pseudocylindrical projection designed by Tom Patterson for the Natural Earth map set.
+- Natural Earth II (×1): **to the Inbox** as Natural Earth II (leak): Pseudocylindrical projection by Tom Patterson, successor to Natural Earth I.
+- Nell-Hammer (×1): **to the Inbox** as Nell-Hammer (race): Equal-area pseudocylindrical projection by Nell and Hammer.
+- New Zealand National Grid (×1): not an answer: A coordinate grid system built on a transverse Mercator projection, not a distinct named projection method; unsure.
+- New in MathWorld (×1): not an answer: A website section label, not a map projection.
+- News & Features (×1): not an answer: A website section label, not a map projection.
+- News & Features News & Features Overview (×1): not an answer: A website section label, not a map projection.
+- News & Features Overview (×1): not an answer: A website section label, not a map projection.
+- Ney modified (×1): not an answer: Ney's projections exist, but this variant name is not confidently a recognised projection; unsure.
+- Nordic (×1): not an answer: Too vague; refers to regional grids rather than a named projection method.
+- North pole rotation (×1): not an answer: A phrase about a globe or grid orientation, not a named projection.
+- Number Theory (×1): not an answer: A branch of mathematics, not a map projection.
+- Oblique Stereographic (×1): **to the Inbox** as Oblique stereographic (npe): Stereographic projection centred on an oblique point, widely used in cartography.
+- Ordinary Polyconic (×1): the model's name 'Polyconic' is already in the bank: The ordinary polyconic is the standard American polyconic projection.
+- Orthogonal Projection (×1): not an answer: A generic geometry term; the named map projection is orthographic.
+- Orthophanic (×1): **to the Inbox** as Orthophanic (race): A named pseudocylindrical projection in the cartographic literature.
+- Oscar S. Adams (×1): **to the Inbox** as Oscar S. Adams (race): Adams projections, such as the hemisphere-in-a-square, are named after Oscar S. Adams.
+- Oswald Winkel (×1): **to the Inbox** as Winkel (leak): Winkel projections, including the Winkel tripel, are named after Oswald Winkel.
+- Oxford Atlas (×1): not an answer: A book title, not a map projection.
+- Panoply Data Viewer (×1): not an answer: A software tool for viewing data, not a map projection.
+- Parabolic (×1): the model's name 'Craster Parabolic' is **in the Inbox only: still rejected in play**: The Craster parabolic is a named pseudocylindrical equal-area projection.
+- Parent I (×1): not an answer: No recognised projection by this name; unsure.
+- Parent II (×1): not an answer: Not a map projection; it is not a named cartographic method.
+- Parent III (×1): not an answer: Not a map projection; it is not a named cartographic method.
+- Past Special Events (×1): not an answer: Not a map projection; it is not a cartographic term.
+- Patterson Cylindrical (×1): **to the Inbox** as Patterson Cylindrical (race): Patterson cylindrical is a real cylindrical projection, a modified Miller projection from 2019.
+- Pavlov (×1): not an answer: Refers to a person, not a map projection.
+- People's Liberation Army (×1): not an answer: A military organisation, not a map projection.
+- Personnel Directory (×1): not an answer: Not a map projection; it is an unrelated administrative term.
+- Perspective cylindrical (×1): **to the Inbox** as Perspective cylindrical (race): Perspective cylindrical is a real family of projections in cartography, projecting from a point onto a cylinder.
+- Petermann Star (×1): not an answer: Unsure whether this is a recognised named projection, so not counted.
+- Philbrick Sinu-Mollweide (×1): not an answer: Unsure this is a recognised named projection, so not counted.
+- Polar Stereographic (×1): **to the Inbox** as Polar stereographic (npe): Polar stereographic is the polar aspect of the stereographic projection, a standard named method.
+- Polyconic American (×1): the model's name 'American polyconic' is already in the bank: The American polyconic is a real projection, a variant of the polyconic.
+- Popular Visualisation Pseudo Mercator (×1): the model's name 'Web Mercator' is already in the bank: This is the EPSG name for Web Mercator, a widely used pseudo-Mercator projection in GIS.
+- Position Vector transformation (×1): not an answer: A coordinate-transformation concept in geodesy, not a map projection.
+- Postdoc Research (×1): not an answer: Not a map projection; it is an academic term.
+- Postel (×1): **to the Inbox** as Postel (race): The Postel projection is a real azimuthal equidistant-type projection in cartography.
+- Probability and Statistics (×1): not an answer: A mathematical field, not a map projection.
+- Projection Name (×1): not an answer: A generic phrase, not a named projection.
+- Projective Geometry (×1): not an answer: A branch of mathematics, not a named method of projecting the Earth.
+- Projects & Groups (×1): not an answer: Not a map projection; it is an unrelated term.
+- Projects & Groups Projects Overview (×1): not an answer: Not a map projection; it is an unrelated term.
+- Projects Overview (×1): not an answer: Not a map projection; it is an unrelated term.
+- Pseudo Plate Carree (×1): not an answer: Not a recognised named projection; the standard name is plate carrée.
+- Pseudo sinusoidal (×1): not an answer: Not a recognised named projection; sinusoidal is a pseudocylindrical projection, but this phrase is not a distinct name.
+- Pseudo-Orthographic (×1): not an answer: Not a recognised named projection.
+- Pseudo-Stereographic (×1): not an answer: No standard named projection by this name is known; the closest real forms are the stereographic and pseudo-azimuthal families.
+- Pseudoconic Projection (×1): not an answer: This is a broad class of projections, not a single named method.
+- Pseudocylindrical Projection (×1): not an answer: This is a broad class of projections, not a single named method.
+- Publications (×1): not an answer: A generic word, not a projection.
+- Publications Overview (×1): not an answer: Not a projection.
+- Publications Publications Overview (×1): not an answer: Not a projection.
+- Putniņš P 1 (×1): **to the Inbox** as Putniņš P1 (heisenbug): Putniņš P1 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Putniņš P 2 (×1): **to the Inbox** as Putniņš P2 (heisenbug): Putniņš P2 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Putniņš P 3 (×1): **to the Inbox** as Putniņš P3 (heisenbug): Putniņš P3 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Putniņš P 4 (×1): **to the Inbox** as Putniņš P4 (heisenbug): Putniņš P4 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Putniņš P 5 (×1): **to the Inbox** as Putniņš P5 (heisenbug): Putniņš P5 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Putniņš P 6 (×1): **to the Inbox** as Putniņš P6 (heisenbug): Putniņš P6 is one of the six pseudocylindrical projections devised by Pēteris Putniņš in 1946.
+- Quartic authalic map (×1): the model's name 'Quartic authalic' is **in the Inbox only: still rejected in play**: The quartic authalic projection is a named equal-area world projection in cartography.
+- ROCKE-3D Simulations (×1): not an answer: This is a climate modelling project, not a projection.
+- Raisz Armadillo (×1): **to the Inbox** as Raisz Armadillo (race): The Armadillo projection was devised by Erwin Raisz as a physiographic world map projection.
+- Raisz Half Ellipsoidal (×1): not an answer: I am unsure this is an established named projection.
+- Random Entry (×1): not an answer: Not a projection.
+- Recreational Mathematics (×1): not an answer: A field of mathematics, not a projection.
+- Rectified skewed orthomorphic (×1): **to the Inbox** as Rectified skew orthomorphic (heisenbug): The rectified skew orthomorphic is a named oblique conformal projection used in GIS and national mapping.
+- Rectifying Latitude (×1): not an answer: This is a latitude concept used in projection formulas, not a projection.
+- Renner-Apian (×1): not an answer: I cannot identify a projection by this name; Apian is a real projection name but not combined this way.
+- Robert B. Schmunk (×1): not an answer: A person's name, not a projection.
+- STEM Curriculum Modules (×1): not an answer: Educational material, not a projection.
+- Satellite-Tracking (×1): not an answer: A satellite activity, not a projection (the satellite projection is a different thing).
+- Scale factor on initial line: (×1): not an answer: A parameter of oblique projections, not a projection itself.
+- Sciences and Exploration Directorate (×1): not an answer: This is an organisation name, not a map projection.
+- Siemon I (×1): not an answer: I cannot confirm a named projection called Siemon I, so I am not sure it is real.
+- Siemon II (×1): not an answer: I cannot confirm a named projection called Siemon II, so I am not sure it is real.
+- Siemon III (×1): not an answer: I cannot confirm a named projection called Siemon III, so I am not sure it is real.
+- Siemon IV (×1): not an answer: I cannot confirm a named projection called Siemon IV, so I am not sure it is real.
+- Sinucyli (×1): not an answer: I cannot identify this as a named projection, so I am not sure it is real.
+- Skip to main content (×1): not an answer: This is website navigation text, not a projection.
+- Snyder (×1): not an answer: This is a surname; John Snyder designed many projections, but no single projection is named just Snyder.
+- Snyder GS50 (×1): **to the Inbox** as Snyder GS50 (heisenbug): A polyhedral projection devised by John P. Snyder.
+- Snyder Minimum-Error Flat Pole (×1): **to the Inbox** as Snyder Minimum-Error Flat-Pole (heisenbug): A minimum-error polyconic projection with a flat-pole variant by John P. Snyder.
+- Snyder Minimum-Error Pointed Pole (×1): **to the Inbox** as Snyder Minimum-Error Pointed-Pole (heisenbug): A minimum-error polyconic projection with a pointed-pole variant by John P. Snyder.
+- Software (×1): not an answer: This is a general term, not a map projection.
+- Software Overview (×1): not an answer: This is a documentation heading, not a map projection.
+- Software Software Overview (×1): not an answer: This is a garbled documentation heading, not a map projection.
+- Solov'ev Modified Bonne (×1): **to the Inbox** as Solov'ev Modified Bonne (heisenbug): A modified Bonne-type projection attributed to the Soviet cartographer Solov'ev.
+- Solov'ev Perspective Cylindrical (×1): **to the Inbox** as Solov'ev Perspective Cylindrical (heisenbug): A perspective cylindrical projection attributed to the Soviet cartographer Solov'ev.
+- South Pole (×1): not an answer: This is a geographic location, not a projection method.
+- South pole rotation (×1): not an answer: This describes a rotation of the globe, not a named projection.
+- Spherical2D to 3D conversion (×1): not an answer: This describes a conversion process, not a named projection.
+- Spherical3D to 2D conversion (×1): not an answer: This describes a conversion process, not a named projection.
+- Spilhaus Oceanic (×1): **to the Inbox** as Spilhaus Oceanic (race): An ocean-centred projection devised by Athelstan Spilhaus.
+- Spilhaus World Ocean Map (×1): **to the Inbox** as Spilhaus World Ocean Map (race): Athelstan Spilhaus's 1942 world ocean map projection.
+- Spilhaus World Ocean in a Circle (×1): **to the Inbox** as Spilhaus World Ocean in a Circle (heisenbug): A named variant of Spilhaus's world ocean projection, shown within a circle.
+- Spilhaus World Ocean in a Square (×1): **to the Inbox** as Spilhaus World Ocean in a Square (heisenbug): A named variant of Spilhaus's world ocean projection, shown within a square.
+- Spilhaus World Ocean in an Ellipse (×1): **to the Inbox** as Spilhaus World Ocean in an Ellipse (heisenbug): A named variant of Spilhaus's world ocean projection, shown within an ellipse.
+- Spilhaus World Ocean in an Epicycloid (×1): **to the Inbox** as Spilhaus World Ocean in an Epicycloid (heisenbug): A real epicycloidal world-ocean projection devised by Athelstan Spilhaus.
+- Stabius-Werner (×1): **to the Inbox** as Stabius-Werner (race): A named Stabius-Werner projection in the cartographic literature.
+- Stabius-Werner I (×1): not an answer: Numbered variant not recognised as a named projection.
+- Stabius-Werner II (×1): not an answer: Numbered variant not recognised as a named projection.
+- Stabius-Werner III (×1): not an answer: Numbered variant not recognised as a named projection.
+- Strebe Equal-Area (×1): **to the Inbox** as Strebe Equal-Area (race): Strebe's 1995 equal-area projection is a named method.
+- Table of content Abridged Molodensky (×1): not an answer: Not a projection; it is a fragment of document text.
+- Terms of Use (×1): not an answer: Not a projection; it is a phrase from a website or licence.
+- Tilted Perspective (×1): **to the Inbox** as Tilted Perspective (race): The tilted perspective projection is a named azimuthal perspective method.
+- Times (×1): **to the Inbox** as Times (race): The Times projection, designed by Moir for The Times atlas, is a named method.
+- Times Atlas (×1): not an answer: An atlas, not a projection method.
+- Tobler Cylindrical I (×1): **to the Inbox** as Tobler Cylindrical I (race): Tobler's cylindrical projections are named methods in the literature.
+- Tobler Cylindrical II (×1): **to the Inbox** as Tobler Cylindrical II (race): Tobler's cylindrical projections are named methods in the literature.
+- Tobler Foucaut (×1): not an answer: Not a recognised projection; the Foucaut projection has no Tobler variant.
+- Tobler G1 (×1): not an answer: Not a recognised named projection.
+- Tobler World in a Square (×1): **to the Inbox** as Tobler World in a Square (race): Tobler's world-in-a-square projection is a named method.
+- Tobler cylindrical I (×1): already added to the Inbox earlier in this run: Tobler's cylindrical projections are named methods in the literature.
+- Tobler cylindrical II (×1): already added to the Inbox earlier in this run: Tobler's cylindrical projections are named methods in the literature.
+- Tom Patterson (×1): the model's name 'Patterson Cylindrical' is **in the Inbox only: still rejected in play**: Tom Patterson's cylindrical projection is named after him as Patterson Cylindrical.
+- Transverse Mercator Zoned Grid System (×1): not an answer: A grid system built on Transverse Mercator, not a distinct projection method.
+- Transverse cylindrical equal-area (×1): **to the Inbox** as Transverse Cylindrical Equal-Area (race): The transverse cylindrical equal-area projection is a named method.
+- Tristan Edwards Projection (×1): **to the Inbox** as Tristan Edwards (heisenbug): The Tristan Edwards projection is a named equal-area cylindrical method.
+- TsNIIGAiK 1944 Pseudocylindrical (×1): **to the Inbox** as TsNIIGAiK 1944 Pseudocylindrical (heisenbug): A named Soviet pseudocylindrical projection from TsNIIGAiK.
+- TsNIIGAiK 1950 Modified Polyconic (×1): **to the Inbox** as TsNIIGAiK 1950 Modified Polyconic (heisenbug): A named TsNIIGAiK modified polyconic projection.
+- TsNIIGAiK 1959-1949 Modified Polyconic (×1): not an answer: Date range is inconsistent and no such named projection is recognised.
+- TsNIIGAiK BSE Modified Polyconic (×1): not an answer: Not confident this is a recognised named projection.
+- U.S. states (×1): not an answer: Political divisions, not a projection.
+- USGS Daisy (×1): **to the Inbox** as USGS Daisy (heisenbug): A polyhedral projection devised by the USGS (John Snyder) and documented in Flattening the Earth.
+- Universal Transverse Mercator coordinate system (×1): the model's name 'Universal Transverse Mercator' is already in the bank: A named zoned grid built on the Transverse Mercator projection.
+- Urmayev Cylindrical II (×1): **to the Inbox** as Urmaev Cylindrical II (race): One of Urmaev's Soviet-era cylindrical projections.
+- Urmayev Cylindrical III (×1): **to the Inbox** as Urmaev Cylindrical III (race): One of Urmaev's Soviet-era cylindrical projections.
+- Urmayev Sinusoidal (×1): **to the Inbox** as Urmaev Flat-Polar Sinusoidal (race): Urmaev's sinusoidal-family projection, usually called flat-polar sinusoidal.
+- Van der Grinten I (×1): **to the Inbox** as Van der Grinten I (leak): A circular world projection devised by Alphonse van der Grinten.
+- Van der Grinten II (×1): **to the Inbox** as Van der Grinten II (race): A later variant in van der Grinten's series of circular projections.
+- Van der Grinten III (×1): **to the Inbox** as Van der Grinten III (race): A later variant in van der Grinten's series of circular projections.
+- Van der Grinten IV (×1): **to the Inbox** as Van der Grinten IV (race): A later variant in van der Grinten's series of circular projections.
+- Vertical Perspective Projection (×1): the model's name 'Vertical perspective' is **in the Inbox only: still rejected in play**: An azimuthal projection from a point above the globe, used in satellite imagery.
+- Vertical near-side perspective (×1): **to the Inbox** as Vertical near-side perspective (race): The same azimuthal perspective projection, as named in PROJ (nsper).
+- Vitkovsky I (×1): **to the Inbox** as Vitkovsky I (race): A Russian pseudocylindrical projection by Vitkovsky.
+- Wagner I (×1): **to the Inbox** as Wagner I (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner II (×1): **to the Inbox** as Wagner II (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner III (×1): **to the Inbox** as Wagner III (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner IV (×1): **to the Inbox** as Wagner IV (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner IX (×1): **to the Inbox** as Wagner IX (heisenbug): A less common member of Karl Wagner's named projection series.
+- Wagner V (×1): **to the Inbox** as Wagner V (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner VII (×1): **to the Inbox** as Wagner VII (race): One of Karl Wagner's named pseudocylindrical projections.
+- Wagner VII RC (×1): not an answer: Not a recognised named projection.
+- Wagner VIII (×1): **to the Inbox** as Wagner VIII (heisenbug): A less common member of Karl Wagner's named projection series.
+- War Office (×1): not an answer: Not confident this is a recognised named projection.
+- Werenskiold I (×1): **to the Inbox** as Werenskiold I (race): A Norwegian pseudocylindrical projection by Werenskiold.
+- Werenskiold II (×1): **to the Inbox** as Werenskiöld II (race): Werenskiöld II is a pseudocylindrical equal-area projection devised by Dagfinn Werenskiöld.
+- Werenskiold III (×1): not an answer: No Werenskiöld III projection is known; only I and II exist.
+- Werner Projection (×1): **to the Inbox** as Werner projection (leak): Johannes Werner's 1514 cordiform projection is a named equal-area-style projection.
+- Wiechel projection (×1): **to the Inbox** as Wiechel projection (race): Herman Wiechel's 1879 pseudoazimuthal equal-area projection is a named projection.
+- William-Olsson (×1): not an answer: No projection by this name is known to cartography references.
+- Winkel I (×1): **to the Inbox** as Winkel I (leak): Oswald Winkel's Winkel I is a named pseudocylindrical compromise projection.
+- Winkel II (×1): **to the Inbox** as Winkel II (race): Oswald Winkel's Winkel II is a named pseudocylindrical projection.
+- Winkel-Snyder (×1): not an answer: No projection by this combined name is established; Winkel and Snyder projections exist separately.
+- Wolfram for Education (×1): not an answer: A software/education product name, not a map projection.
+- Wraparound (×1): not an answer: A generic term, not a named projection.
+- poster that compares all the map projections (×1): not an answer: A poster, not a projection method.
+- ©1999– Wolfram Research (×1): not an answer: A copyright notice, not a projection.
+- ©1999–2026 Wolfram Research (×1): not an answer: A copyright notice, not a projection.
+- Édouard Collignon (×1): the model's name 'Collignon' is **in the Inbox only: still rejected in play**: Édouard Collignon's pseudocylindrical equal-area Collignon projection is a named projection.
+- Érdi-Krausz (×1): **to the Inbox** as Érdi-Krausz (heisenbug): The Érdi-Krausz projection is a named, though very rarely cited, map projection.

@@ -102,6 +102,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - setpriority (auto)
 - signal (auto)
 - readdir (auto)
+- syscall (auto)
 
 ## Memory leak
 - seccomp (auto)
@@ -130,6 +131,7 @@ id: linux-system-call · domain: os-systems · status: approved
 - signalfd (auto)
 - swapon (auto)
 - rseq (auto)
+- old_getrlimit (auto)
 
 ## Heisenbug
 - afs_syscall (auto)
@@ -513,23 +515,28 @@ id: linux-system-call · domain: os-systems · status: approved
 - breakpoint (auto)
 - subpage_prot (auto)
   note: PowerPC-specific syscall that sets per-4KiB page permissions inside a 64KiB base page.
+- set_tls (auto)
+- bfin_spinlock (auto)
+- dma_memcpy (auto)
+- sram_alloc (auto)
+- sram_free (auto)
+- metag_get_tls (auto)
+- metag_set_fpu_flags (auto)
+- metag_set_tls (auto)
+- metag_setglobalbit (auto)
+- oldumount (auto)
+- osf_getdtablesize (auto)
+- ARM_breakpoint (auto)
+- ARM_cacheflush (auto)
+- ARM_get_tls (auto)
+- ARM_set_tls (auto)
+- ARM_usr26 (auto)
+- ARM_usr32 (auto)
+- sched_rr_get_interval_time64 (auto)
 
 ## Bit Flip
 - tuxcall
   note: tuxcall's x86-64 syscall slot was reserved for TUX, Ingo Molnar's in-kernel web server that Red Hat shipped but that was never merged into mainline Linux, so the number points at nothing.
 
 ## Inbox
-- syscall (suggested: npe)
-- old_getrlimit (suggested: race)
-- oldumount (suggested: heisenbug)
-- set_tls (suggested: heisenbug)
-- osf_getdtablesize (suggested: heisenbug)
-- bfin_spinlock (suggested: heisenbug)
-- dma_memcpy (suggested: heisenbug)
-- sram_alloc (suggested: heisenbug)
-- sram_free (suggested: heisenbug)
-- metag_get_tls (suggested: heisenbug)
-- metag_set_fpu_flags (suggested: heisenbug)
-- metag_set_tls (suggested: heisenbug)
-- metag_setglobalbit (suggested: heisenbug)
 - wait3 (suggested: leak)

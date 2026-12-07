@@ -1,0 +1,151 @@
+# Missed-guess triage: defunct-computer-company.md (2026-12-07)
+
+## defunct-computer-company · Name a computer hardware company that no longer exists
+
+- 3M (×1): not an answer: 3M is an active multinational conglomerate, not a defunct computer hardware company.
+- 3ware (×1): **to the Inbox** as 3ware (heisenbug): 3ware was a RAID controller hardware maker acquired by AMCC and later absorbed into LSI and Broadcom.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: This is an alphabetical index header rather than a company.
+- Arctic GmbH "Liquid Freezer Series (×1): not an answer: Arctic GmbH still exists, and this is a malformed product series string.
+- Arm Ltd (×1): not an answer: Arm Ltd is an active semiconductor and software design company.
+- Astronomical instruments (×1): not an answer: This is a product category, not a company.
+- BASF (×1): not an answer: BASF is an active chemical company, not a defunct computer hardware maker.
+- C. Itoh (×1): not an answer: C. Itoh was renamed Itochu and still operates as a major trading company.
+- CIGS (×1): not an answer: CIGS refers to copper indium gallium selenide solar technology, not a computer hardware company.
+- CII-Honeywell-Bull (×1): **to the Inbox** as CII-Honeywell-Bull (heisenbug): CII-Honeywell-Bull was a French computer hardware manufacturer that was later renamed Groupe Bull and absorbed into Atos.
+- CTI Electronics Corporation (×1): not an answer: CTI Electronics Corporation is an active industrial input-device manufacturer.
+- ChangXin Memory Technologies (×1): not an answer: ChangXin Memory Technologies is an active Chinese DRAM manufacturer.
+- ChangXin Memory Technologies [ 8 ] [ 9 ] (×1): not an answer: This is an active DRAM manufacturer with scraped citation brackets.
+- Children's book publishers (×1): not an answer: This is a category description, not a company.
+- Computer systems laptops (×1): not an answer: This is a product category, not a company.
+- Cooler Master "Seidon Series (×1): not an answer: Cooler Master is an active hardware company, and this is a product series string.
+- DZU AD (×1): **to the Inbox** as DZU AD (heisenbug): DZU AD was a Bulgarian disk drive and computer hardware manufacturer that ceased operations.
+- Deepcool "CAPTAIN Series" "MAELSTROM Series (×1): not an answer: DeepCool is an active hardware company, and this is a product series string.
+- Ecol. 2 (×1): not an answer: This is a bibliographic or journal abbreviation, not a company.
+- Electric vehicle batteries (×1): not an answer: This is a product category, not a company.
+- Electronic design automation (×1): not an answer: This is an industry category, not a company.
+- FKI (×1): not an answer: FKI was a British engineering conglomerate rather than a computer hardware company.
+- First International Computer (×1): not an answer: First International Computer (FIC) is an active Taiwanese hardware manufacturer.
+- Flash memory controllers (×1): not an answer: This is a hardware component category, not a company.
+- Fractal Design "Kelvin Series (×1): not an answer: Fractal Design is an active hardware company, and this is a product series string.
+- Graphics chips and cards (×1): not an answer: This is a hardware category rather than a company.
+- HGST (×1): **to the Inbox** as HGST (leak): HGST (Hitachi Global Storage Technologies) was acquired by Western Digital and absorbed into its parent brand.
+- Harman International Industries (×1): not an answer: Harman International Industries still exists and operates as a subsidiary of Samsung.
+- Hauppauge Computer Works (×1): not an answer: Hauppauge Computer Works is still an active company.
+- Hewlett Packard Enterprise (×1): not an answer: Hewlett Packard Enterprise still exists and operates independently.
+- Hygon Information Technology (×1): not an answer: Hygon Information Technology is still an active company.
+- IBM (×1): not an answer: IBM still exists and operates.
+- IP core (×1): not an answer: An IP core is a reusable block of semiconductor logic, not a company.
+- Imagination Technologies (×1): not an answer: Imagination Technologies still exists and operates.
+- IoSafe -Hard drive safes (×1): not an answer: ioSafe still operates as a brand/company, and this entry includes a descriptive suffix.
+- JVC (×1): not an answer: JVC still operates as part of JVCKenwood.
+- Kensington Computer Products Group (×1): not an answer: Kensington Computer Products Group still exists and operates.
+- Klipsch Audio Technologies (×1): not an answer: Klipsch Audio Technologies still exists and operates.
+- LGBT (×1): not an answer: This is not a computer hardware company.
+- LSI [ 3 ] (×1): the model's name 'LSI Corporation' is already in the bank: LSI Corporation (formerly LSI Logic) was acquired by Avago Technologies in 2014 and absorbed into Broadcom.
+- Lian Li (×1): not an answer: Lian Li still exists and operates independently.
+- List of DRAM manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of computer hardware manufacturers in the Soviet Union (×1): not an answer: This is a list title rather than a company.
+- List of computer system manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of flash memory controller manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of hard disk manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of laptop brands and manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of printer companies (×1): not an answer: This is a list title rather than a company.
+- List of semiconductor companies by country (×1): not an answer: This is a list title rather than a company.
+- List of solid-state drive manufacturers (×1): not an answer: This is a list title rather than a company.
+- List of virtual reality headsets (×1): not an answer: This is a Wikipedia list article title, not a company.
+- M/A-COM (×1): not an answer: M/A-COM still operates as MACOM Technology Solutions and primarily makes RF and microwave semiconductors.
+- Market share of personal computer vendors (×1): not an answer: This is a Wikipedia article title, not a company.
+- Marvell Technology Group (×1): not an answer: Marvell Technology still exists and operates independently.
+- Micro-Star International (×1): not an answer: Micro-Star International (MSI) still exists and operates independently.
+- NCR (×1): not an answer: NCR split into NCR Voyix and NCR Atleos in 2023 and continues to operate.
+- NEC (×1): not an answer: NEC Corporation still exists and operates independently.
+- Oil exploration and production (×1): not an answer: This is an industry sector, not a company.
+- PC Card (×1): not an answer: PC Card is a peripheral interface standard, not a company.
+- Philips & Lite-on Digital Solutions Corporation (×1): not an answer: Unsure whether this optical drive joint venture has been fully dissolved.
+- Radio-controlled model aircraft kits (×1): not an answer: This is a product category, not a company.
+- Razer Inc. "Hanbo Chroma Series (×1): not an answer: This is a product line from Razer, which still exists.
+- SAGEM (×1): **to the Inbox** as SAGEM (heisenbug): SAGEM was a French electronics and computer hardware maker that merged with Snecma in 2005 to form Safran.
+- ST-506 (×1): not an answer: ST-506 is a Seagate hard disk drive model and interface, not a company.
+- Sandisk and Kioxia thru Flash Forward [ 4 ] (×1): not an answer: This is a Wikipedia table/citation fragment, not a single defunct company.
+- Silicon Integrated Systems (×1): not an answer: Silicon Integrated Systems (SiS) still exists as an active company.
+- Sony Interactive Entertainment (×1): not an answer: Sony Interactive Entertainment still exists and operates.
+- TDK (×1): not an answer: TDK Corporation still exists and operates independently.
+- TEAC (×1): not an answer: TEAC Corporation still exists and operates independently.
+- Telecommunications (×1): not an answer: This is an industry sector, not a company.
+- Thermaltake "Water2.0 Series (×1): not an answer: This is a product line from Thermaltake, which still exists.
+- Toshiba Samsung Storage Technology (×1): **to the Inbox** as Toshiba Samsung Storage Technology (heisenbug): TSST was an optical disc drive joint venture between Toshiba and Samsung that ceased operations in 2016.
+- adding missing items (×1): not an answer: This is a generic phrase, not a company.
+- all-in-ones (×1): not an answer: This is a computer form factor, not a company.
+- anime (×1): not an answer: This is a media genre, not a company.
+- automobile (×1): not an answer: Generic noun for a vehicle, not a computer hardware company.
+- bankruptcy (×1): not an answer: Legal/financial term, not a computer hardware company.
+- be quiet! (×1): not an answer: German PC hardware brand (Listan GmbH) that still operates.
+- category (×1): not an answer: Generic noun, not a computer hardware company.
+- chains (×1): not an answer: Generic noun, not a computer hardware company.
+- charter (×1): not an answer: Generic noun or telecom company, not a defunct computer hardware maker.
+- computer (×1): not an answer: Generic noun, not a computer hardware company.
+- computer case (×1): not an answer: A type of hardware component, not a company.
+- computer companies (×1): not an answer: Generic plural phrase, not a specific company.
+- computer cooling (×1): not an answer: Generic hardware category, not a company.
+- computer hardware (×1): not an answer: Generic category, not a company.
+- computer monitors (×1): not an answer: Generic hardware category, not a company.
+- computer speaker (×1): not an answer: Generic hardware component, not a company.
+- computer system (×1): not an answer: Generic phrase, not a company.
+- defunct (×1): not an answer: Adjective describing status, not a company.
+- desktop computers (×1): not an answer: Generic product category, not a company.
+- dynamic list (×1): not an answer: Generic/wiki phrase, not a company.
+- ebm-papst (×1): not an answer: German fan and motor manufacturer that still operates independently.
+- editing the page (×1): not an answer: Generic phrase, not a company.
+- fabless (×1): not an answer: Semiconductor manufacturing model, not a company.
+- flag (×1): not an answer: Generic noun, not a computer hardware company.
+- freight (×1): not an answer: Generic noun, not a computer hardware company.
+- glass (×1): not an answer: Generic material/noun, not a computer hardware company.
+- graphics card (×1): not an answer: A type of hardware component, not a company.
+- hard disk drive (×1): not an answer: A type of storage hardware, not a company.
+- hard disk drives (×1): not an answer: A generic storage device category, not a company.
+- hardcard (×1): not an answer: A product name for an expansion-card hard drive, not a company.
+- hardware (×1): not an answer: A generic term, not a company.
+- headphone (×1): not an answer: A generic audio peripheral, not a company.
+- holding (×1): not an answer: A generic business term, not a specific defunct hardware company.
+- image scanner (×1): not an answer: A generic peripheral device, not a company.
+- incomplete (×1): not an answer: A generic word, not a company.
+- independent (×1): not an answer: A generic word, not a company.
+- individual hardware components (×1): not an answer: A generic phrase, not a company.
+- internal HDD manufacturers (×1): not an answer: A generic category of companies, not a specific company.
+- international (×1): not an answer: A generic word, not a specific defunct hardware company.
+- intex (×1): not an answer: Intex Technologies is still active, and the bare name is not a clearly defunct hardware maker.
+- investment (×1): not an answer: A generic word, not a company.
+- keyboard (×1): not an answer: A generic input device, not a company.
+- laptops (×1): not an answer: A generic computer category, not a company.
+- low-cost (×1): not an answer: A generic adjective, not a company.
+- mainframe computers (×1): not an answer: A generic computer category, not a company.
+- memory module (×1): not an answer: A generic hardware component, not a company.
+- mergers and acquisitions (×1): not an answer: A generic business term, not a company.
+- minicomputers (×1): not an answer: A generic computer category, not a company.
+- modem (×1): not an answer: A generic networking device, not a company.
+- motherboard (×1): not an answer: A generic hardware component, not a company.
+- mouse (×1): not an answer: A generic input device, not a company.
+- network card (×1): not an answer: A generic hardware component, not a company.
+- next page (×1): not an answer: A navigation phrase, not a company.
+- notable (×1): not an answer: An adjective, not a computer hardware company.
+- operating system (×1): not an answer: A category of system software, not a hardware company.
+- optical disc drive (×1): not an answer: A type of hardware component, not a company.
+- passenger (×1): not an answer: A common noun, not a computer hardware company.
+- peripheral (×1): not an answer: A generic term for an external hardware device, not a company.
+- personal computers (×1): not an answer: A product category, not a hardware company.
+- platters (×1): not an answer: Hard drive components, not a hardware company.
+- portable computers (×1): not an answer: A product category, not a hardware company.
+- power supply unit (×1): not an answer: A type of hardware component, not a company.
+- regional (×1): not an answer: An adjective, not a computer hardware company.
+- reliable sources (×1): not an answer: A generic phrase, not a computer hardware company.
+- ru (×1): not an answer: Not a recognized defunct computer hardware company.
+- second-source (×1): not an answer: A semiconductor licensing/manufacturing practice, not a company.
+- servers (×1): not an answer: A category of computer hardware, not a company.
+- software (×1): not an answer: A general computing term, not a hardware company.
+- sound card (×1): not an answer: A type of hardware expansion card, not a company.
+- the original (×1): not an answer: A generic phrase, not a computer hardware company.
+- video card (×1): not an answer: A type of hardware component, not a company.
+- voice-coil actuators (×1): not an answer: A type of hardware component used in hard drives, not a company.
+- water block (×1): not an answer: A liquid-cooling hardware component, not a company.
+- webcam (×1): not an answer: A type of peripheral device, not a company.
+- workstations (×1): not an answer: A category of computer hardware, not a company.

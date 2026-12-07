@@ -320,3 +320,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): FastAudio, BMV audio, DSICIN audio, Audible AA, Audible AAX, MusicDNA, LPCNet, DXD, MPEG Multichannel, DV Audio, DFF (DSDIFF).
+- Folded into an existing answer as an alias (1): WSD -> DSD.
+- Rejected to design/inbox-rejected/audio-format.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

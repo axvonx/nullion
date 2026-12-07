@@ -1,0 +1,168 @@
+# Missed-guess triage: web-server.md (2026-12-06)
+
+## web-server · Name a web server
+
+- Acme-client (×1): not an answer: It is an ACME certificate client, not a server that answers HTTP requests.
+- Adobe Atmosphere (×1): not an answer: It was a 3D virtual-environment platform, not a web server.
+- Alibaba (×1): not an answer: It is a company; its web server software (Tengine) is not named by this guess.
+- Alibaba Group (×1): not an answer: It is a company, not software.
+- Apache OJB (×1): not an answer: It is a Java object-relational mapping library, not a web server.
+- Apache Software Foundation (×1): not an answer: It is an organization, not software.
+- Apache Traffic Server (×1): **to the Inbox** as Apache Traffic Server (leak): A real caching proxy and HTTP server, though fairly few players would think of it.
+- Application Request Routing (×1): not an answer: It is an IIS reverse-proxy add-on module, not a standalone web server.
+- Archived (×1): not an answer: It is not a named piece of software.
+- Ari Luotonen (×1): not an answer: He is a person, the co-author of CERN httpd, not software.
+- BEA Systems (×1): not an answer: It is a company; its server product WebLogic is not named by this guess.
+- BSD (×1): not an answer: It is an operating system family, not a named web server.
+- BSD 3 clause (×1): not an answer: It is a software license.
+- Basic access authenti- cation (×1): not an answer: It is an HTTP authentication scheme, not software.
+- BusyBox httpd (×1): **to the Inbox** as BusyBox httpd (race): A real HTTP server applet built into the BusyBox toolset, and rarely recalled.
+- C10k problem (×1): not an answer: It is a scalability concept, not software.
+- CERN (×1): the model's name 'CERN httpd' is already in the bank: CERN httpd was the first web server, and the guess clearly refers to it, though few players would type just CERN.
+- CGI (×1): not an answer: It is a gateway interface specification, not a server.
+- Caucho Resin Server (×1): the model's name 'Resin' is already in the bank: Resin is a real Java application server that handles HTTP requests, though it is fairly obscure.
+- Caucho Technology (×1): not an answer: It is a company, not software.
+- Caudium (×1): **to the Inbox** as Caudium (heisenbug): A real Pike-based web server, and very few players would know it.
+- Caudium [ 48 ] (×1): the model's name 'Caudium' is **in the Inbox only: still rejected in play**: The bracketed citation is a reference artifact; the underlying name is the real Caudium web server, which very few players would know.
+- Certificate server (×1): not an answer: It is a certificate authority product, not a server that answers HTTP requests.
+- Cherokee HTTP Server (×1): the model's name 'Cherokee' is already in the bank: A real, named open-source web server, though fairly few players would think of it.
+- Comparison of application servers (×1): not an answer: It is a Wikipedia list article, not software.
+- Comparison of web server software (×1): not an answer: A Wikipedia article title, not a named web server.
+- Comparisons (×1): not an answer: A generic word, not a named web server.
+- Cygwin (×1): not an answer: A POSIX compatibility environment for Windows, not a web server.
+- DAMP (×1): not an answer: A generic stack acronym, not a named web server.
+- Digest access authenti- cation (×1): not an answer: An HTTP authentication scheme, not software.
+- Discontinued (×1): not an answer: A status word, not a web server.
+- Eagle (×1): not an answer: Not a clearly identifiable named web server.
+- Eclipse Foundation (×1): not an answer: An organisation, not web server software.
+- Eclipse Public License (×1): not an answer: A software license, not software.
+- Embedded HTTP server (×1): not an answer: A generic category, not a named instance.
+- FCGI (×1): not an answer: FastCGI is an interface protocol, not a server.
+- FlyEnv (×1): not an answer: A local environment manager, not clearly a named web server.
+- Free web server software (×1): not an answer: A generic category, not a named instance.
+- GNU GPLv2 (×1): not an answer: A software license, not software.
+- GNU GPLv3 (×1): not an answer: A software license, not software.
+- GNU General Public License (×1): not an answer: A software license, not software.
+- GlassFish (×1): **to the Inbox** as GlassFish (race): Eclipse GlassFish is a Java EE application server that serves HTTP requests.
+- GoServe (×1): not an answer: Not a clearly identifiable named web server.
+- Granian (×1): **to the Inbox** as Granian (heisenbug): Granian is a Rust-based HTTP server for Python applications.
+- HAProxy (×1): **to the Inbox** as HAProxy (leak): HAProxy is a widely used HTTP load balancer and reverse proxy that handles web requests.
+- HFS (×1): **to the Inbox** as HFS (race): HFS (HTTP File Server) by Rejetto is a named HTTP server for file sharing.
+- HTML (×1): not an answer: A markup language, not a server.
+- HTTP (×1): not an answer: A protocol, not software.
+- HTTP/2 (×1): not an answer: A protocol version, not software.
+- HTTP/3 (×1): not an answer: A protocol version, not software.
+- Helicon Ape (×1): **to the Inbox** as Helicon Ape (race): Helicon Ape was a lightweight Apache-compatible web server from Helicon Tech.
+- Henrik Frystyk Nielsen (×1): not an answer: A person (HTTP protocol researcher), not a server.
+- Hiawatha HTTP Server (×1): the model's name 'Hiawatha' is already in the bank: Hiawatha is a security-focused open-source HTTP server for Unix-like systems.
+- IBM (×1): not an answer: A company, not a named web server.
+- IBM Lotus Foundations (×1): not an answer: A bundled small-business server appliance; unsure it is itself a named web server.
+- IBM WebSphere Application Server (×1): **to the Inbox** as IBM WebSphere Application Server (leak): A Java application server whose web container serves HTTP requests.
+- IBM WebSphere Application Server Community Edition (×1): **to the Inbox** as IBM WebSphere Application Server Community Edition (race): Community Edition of WebSphere Application Server, based on Apache Geronimo, serving HTTP.
+- IIS Express (×1): **to the Inbox** as IIS Express (leak): Microsoft's lightweight development web server based on IIS.
+- IIS IIS Express (×1): the model's name 'IIS Express' is **in the Inbox only: still rejected in play**: Garbled duplicate of IIS Express.
+- ISAPI (×1): not an answer: An extension API used by IIS, not a server itself.
+- ISC (×1): not an answer: An organisation (Internet Systems Consortium), not a web server.
+- In-kernel web server (×1): not an answer: A generic category, not a named instance.
+- Ingo Molnár (×1): not an answer: A person (Linux kernel developer), not a server.
+- JEUS (×1): **to the Inbox** as JEUS (heisenbug): Tmax Soft's Java application server with a built-in web server component.
+- JOnAS (×1): **to the Inbox** as JOnAS (heisenbug): OW2's Java EE application server, serving HTTP requests.
+- Java Servlets (×1): not an answer: A specification/API, not a server.
+- Jef Poskanzer (×1): not an answer: A person (author of thttpd), not a server.
+- Jexus (×1): **to the Inbox** as Jexus (heisenbug): Jexus Web Server, a Mono/.NET-based HTTP server for Linux.
+- Jungle (×1): not an answer: Not a recognisable named web server.
+- Kiwix (×1): **to the Inbox** as Kiwix (heisenbug): Its kiwix-serve component is an HTTP server for offline content.
+- LAMP (×1): not an answer: A software stack acronym, not a single named server.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a server.
+- MAMP (×1): not an answer: A bundled software stack, not a single named server.
+- Microsoft (×1): not an answer: A company, not a named web server.
+- Mobile Web Server (×1): not an answer: Generic term; unsure of a specific named product.
+- Mod deflate (×1): not an answer: mod_deflate is an Apache module, not a web server.
+- Mod gzip (×1): not an answer: mod_gzip is an Apache module, not a web server.
+- Mod proxy (×1): not an answer: mod_proxy is an Apache module, not a web server.
+- Mod wsgi (×1): not an answer: mod_wsgi is an Apache module, not a web server.
+- ModSecurity (×1): not an answer: ModSecurity is a web application firewall module, not a web server.
+- Most popular (×1): not an answer: This is a phrase, not named software.
+- Mozilla (×1): not an answer: Mozilla is a browser and organization, not a web server.
+- NaviSoft (×1): **to the Inbox** as Navisoft (race): Navisoft's Navigator was an early historical web server.
+- NetDynamics Application Server (×1): **to the Inbox** as NetDynamics Application Server (race): An application server that accepts and answers HTTP requests, historically sold by NetDynamics.
+- NetWeaver (×1): **to the Inbox** as SAP NetWeaver (race): SAP NetWeaver Application Server includes an ICM component that serves HTTP.
+- Netcraft Web Server Survey (×1): not an answer: This is a survey, not software.
+- Netscape Application Server (×1): **to the Inbox** as Netscape Application Server (race): A historical application server from Netscape that handled HTTP requests.
+- OpenBSD (×1): not an answer: OpenBSD is an operating system, not a web server.
+- OpenBSD httpd (×1): **to the Inbox** as OpenBSD httpd (race): OpenBSD's httpd is a real web server shipped with OpenBSD.
+- OpenLink Virtuoso (×1): **to the Inbox** as OpenLink Virtuoso (race): Virtuoso is a universal server that includes an HTTP server.
+- Oracle Corporation (×1): not an answer: This is a company, not software.
+- Oracle HTTP Server [ 46 ] (×1): the model's name 'Oracle HTTP Server' is already in the bank: Oracle HTTP Server is a real web server; the bracketed number is a citation artifact.
+- Oracle WebLogic Server (×1): **to the Inbox** as Oracle WebLogic Server (leak): WebLogic Server is a real application server that serves HTTP requests.
+- Orion Application Server (×1): **to the Inbox** as Orion Application Server (race): Orion is a real Java application server that handles HTTP requests.
+- Other (×1): not an answer: This is a placeholder, not named software.
+- PHP (×1): not an answer: PHP is a programming language, not a web server.
+- POCO (×1): not an answer: POCO is a C++ library, not a server, so this is unsure and treated as a non-member.
+- POCO C++ Libraries (×1): not an answer: These are a C++ library collection, not a server, so this is unsure and treated as a non-member.
+- Perlbal (×1): **to the Inbox** as Perlbal (heisenbug): Perlbal is a real Perl reverse proxy and web server from Danga.
+- Plack (×1): not an answer: Plack is a Perl web interface framework, not a web server, so this is unsure and treated as a non-member.
+- Plexus (×1): not an answer: Unsure it is a real named HTTP server; it is mainly known as a Clojure library.
+- ProBiS (×1): not an answer: A bioinformatics web service for binding-site prediction, not HTTP server software.
+- Protein Structure Evaluation Suite & Server (×1): not an answer: A bioinformatics web service, not HTTP server software.
+- QUIC (×1): not an answer: A transport protocol, not named server software.
+- Resin Open Source (×1): the model's name 'Resin' is already in the bank: Caucho Resin is a Java application and web server that answers HTTP requests.
+- Resin Professional (×1): the model's name 'Resin' is already in the bank: The commercial edition of Caucho Resin, a Java web server.
+- Robert McCool (×1): not an answer: A person, the original author of NCSA HTTPd, not software.
+- SAP NetWeaver Application Server (×1): **to the Inbox** as SAP NetWeaver Application Server (race): SAP's application server, which includes an HTTP server component (ICM).
+- SCGI (×1): not an answer: A gateway protocol specification, not a web server.
+- SSI (×1): not an answer: Server Side Includes is a server feature, not named server software.
+- SSJS (×1): not an answer: Server-side JavaScript is a concept, not named server software.
+- SSL/TLS (×1): not an answer: Cryptographic protocols, not web server software.
+- SerWeb (×1): not an answer: Not a recognised named HTTP server.
+- Server (×1): not an answer: A generic term, not a named instance.
+- Software license (×1): not an answer: Not software that serves HTTP.
+- Sphinx (×1): not an answer: A documentation generator, not an HTTP web server.
+- Spinner (×1): not an answer: Not a named web server.
+- Sun Microsystems (×1): not an answer: A company, not named server software.
+- Taobao (×1): not an answer: A shopping website and company, not server software.
+- Tengine (×1): **to the Inbox** as Tengine (race): An nginx-based HTTP server developed by Taobao/Alibaba.
+- This list may not reflect recent changes (×1): not an answer: A sentence, not a server name.
+- Tim Berners-Lee (×1): not an answer: A person, not software.
+- Traffic Server (×1): the model's name 'Apache Traffic Server' is **in the Inbox only: still rejected in play**: An HTTP proxy and cache server that answers HTTP requests.
+- Twisted (×1): **to the Inbox** as Twisted (race): A Python networking framework that includes the twisted.web HTTP server.
+- Vinyl Cache (×1): **to the Inbox** as Vinyl Cache (leak): The renamed Varnish Cache, an HTTP accelerator that answers HTTP requests.
+- Virtual hosting (×1): not an answer: A hosting technique, not named server software.
+- W3C (×1): not an answer: A standards organization, not software.
+- WSGI (×1): not an answer: A Python interface specification, not a server.
+- WSGI.org (×1): not an answer: A website about the WSGI specification, not software.
+- WampServer (×1): **to the Inbox** as WampServer (leak): A Windows bundle that includes the Apache HTTP server.
+- Wayback Machine (×1): not an answer: An web archive service, not a web server.
+- Web server (×1): not an answer: A generic category, not a named instance.
+- Web server management software (×1): not an answer: A generic category, not a named instance.
+- Web server software (×1): not an answer: A generic category, not a named instance.
+- Web server software for Linux (×1): not an answer: A generic category, not a named instance.
+- WebLogic (×1): **to the Inbox** as WebLogic Server (npe): Oracle's Java application server that serves HTTP requests.
+- WebSphere (×1): **to the Inbox** as WebSphere Application Server (npe): IBM's application server that serves HTTP requests.
+- WildFly (×1): **to the Inbox** as WildFly (leak): The JBoss application server, which serves HTTP.
+- Wt (×1): **to the Inbox** as Wt (heisenbug): A C++ web toolkit with a built-in HTTP server connector.
+- XAMPP (×1): **to the Inbox** as XAMPP (npe): A bundle that includes the Apache HTTP server.
+- Zeus Technology (×1): not an answer: A company name, not the named web server product.
+- Zope (×1): **to the Inbox** as Zope (leak): A Python application server with a built-in HTTP server.
+- adsf (×1): not an answer: Keyboard mash, not a real server.
+- featuritis (×1): not an answer: A joke word, not a server.
+- gatling (×1): not an answer: A load-testing tool, not a web server.
+- gentoo.org (×1): not an answer: A website for a Linux distribution, not a server.
+- https (×1): not an answer: A protocol, not named server software.
+- iMatix Corporation (×1): not an answer: A company name, not a named server product.
+- iPlanet (×1): the model's name 'iPlanet Web Server' is already in the bank: A historical Netscape/Sun web server product.
+- kore (×1): **to the Inbox** as Kore (heisenbug): A C web framework with a built-in HTTP server.
+- moonbridge (×1): not an answer: No web server by this name is known to me.
+- pound (×1): **to the Inbox** as Pound (race): Pound is a reverse proxy and load balancer that accepts and answers HTTP requests.
+- proprietary (×1): not an answer: This is a licensing adjective, not named software.
+- pshs (×1): not an answer: I cannot confirm a web server by this name.
+- relate (×1): not an answer: This is an English verb, not named software.
+- servefile (×1): not an answer: This is a generic description, not a known named web server.
+- sniproxy (×1): not an answer: It forwards TLS and HTTP connections by SNI or Host header but does not itself answer requests.
+- spawn-fcgi (×1): not an answer: It is a FastCGI process spawner, not a web server.
+- stunnel (×1): not an answer: It is a TLS wrapper that does not speak HTTP.
+- synthesis (×1): not an answer: This is a general noun, not named software.
+- the Django framework (×1): not an answer: Django is a web framework; it needs a separate server such as runserver or a WSGI server to answer requests.
+- user (×1): not an answer: This is a general noun, not named software.
+- verifying (×1): not an answer: This is a verb, not named software.
+- vinyl-cache (×1): already added to the Inbox earlier in this run: Vinyl Cache is the renamed Varnish Cache, an HTTP accelerator that answers HTTP requests.

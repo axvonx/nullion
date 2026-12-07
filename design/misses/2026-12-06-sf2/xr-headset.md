@@ -1,0 +1,577 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## xr-headset · Name a VR or AR headset
+- 3D interaction · ×1
+- 3DoF · ×1
+- 3Glasses Blubur S2 · ×1
+- 3Glasses X1 · ×1
+- 3S · ×1
+- 6DoF · ×1
+- A-Frame · ×1
+- AI-retrieved source · ×1
+- AMOLED · ×1
+- ANTVR Cyclop · ×1
+- AR technology · ×1
+- ARCore · ×1
+- ARKit · ×1
+- ARToolKit · ×1
+- About review dates · ×1
+- Additional features · ×1
+- AjnaLens AjnaXR · ×1
+- Alcatel Vision · ×1
+- All-in-one · ×1
+- All-in-one Panel · ×1
+- AltspaceVR · ×1
+- Amazon Echo Frames · ×1
+- Android XR · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Apple M2 · ×1
+- Apple Vision Pro M5 · ×1
+- Appliances · ×1
+- Arcade cabinet · ×1
+- Arpara AIO 5K · ×1
+- Arpara Tethered 5K · ×1
+- Ashish Sharma · ×1
+- Asus HC102 [ 62 ] · ×1
+- Audio technology · ×1
+- Augmented reality · ×1
+- Australia · ×1
+- Avatar · ×1
+- Avegant Glyph · ×1
+- Aviator · ×1
+- Ballistic · ×1
+- Beijing · ×1
+- Belay · ×1
+- Bifocals · ×1
+- Bigscreen Beyond 2 · ×1
+- Bigscreen Beyond 2e · ×1
+- Bionic contact lens · ×1
+- Blade PC · ×1
+- Blade server · ×1
+- Blinder · ×1
+- Blindfold · ×1
+- Blindfold Blinder · ×1
+- Blinker · ×1
+- Bluetooth · ×1
+- Boom · ×1
+- Brilliant Labs · ×1
+- Brother Industries · ×1
+- Browline · ×1
+- Bug-eye · ×1
+- Business Insider · ×1
+- By size · ×1
+- By use · ×1
+- ByteDance · ×1
+- CV1 · ×1
+- Calculator · ×1
+- Calculator watch · ×1
+- California · ×1
+- Camera · ×1
+- Camera filter · ×1
+- Canon · ×1
+- Cat eye · ×1
+- Category · ×1
+- Category:VR Headsets · ×1
+- Chicken · ×1
+- Cloudbook · ×1
+- Collabora · ×1
+- Columbus · ×1
+- Commons · ×1
+- Companies · ×1
+- Compare VR headsets · ×1
+- Computer sizes · ×1
+- Computers · ×1
+- Concepts · ×1
+- Constellation · ×1
+- Contact · ×1
+- Crescent Bay · ×1
+- CrowdOptic · ×1
+- CryEngine · ×1
+- Crystal Cove · ×1
+- Curiosity Rover · ×1
+- Current · ×1
+- Cyberith Virtualizer · ×1
+- D11 Conference · ×1
+- DPVR P1 Pro · ×1
+- DPVR P1 Pro 4K · ×1
+- DPVR P1 Pro Light · ×1
+- DPVR P1 Ultra 4K · ×1
+- Dark adaptor · ×1
+- David Datuna · ×1
+- DecaGear 1 · ×1
+- Deepoon VR E3 [ 50 ] · ×1
+- Deskside · ×1
+- Desktop · ×1
+- Desktop Deskside · ×1
+- Deutsche Telekom · ×1
+- Device · ×1
+- Devices · ×1
+- Digital wristwatch · ×1
+- Directional tracking · ×1
+- Diskless node · ×1
+- Display · ×1
+- Display elements · ×1
+- Display technology · ×1
+- Doggles · ×1
+- Douglas Engelbart · ×1
+- E-reader · ×1
+- Electronic organizer · ×1
+- Embedded system · ×1
+- Epiphany Eyewear · ×1
+- Epson · ×1
+- Evernote · ×1
+- Everysight · ×1
+- Everysight Raptor · ×1
+- Extended reality · ×1
+- Eye tracking · ×1
+- EyeTaps · ×1
+- Eyepatch · ×1
+- FS5i · ×1
+- FaceTime · ×1
+- FaceTime for visionOS · ×1
+- Facebook · ×1
+- Facebook Reality Labs · ×1
+- Facial motion capture · ×1
+- Fatal Vision · ×1
+- Feature · ×1
+- Field of view [ 2 ] · ×1
+- Figment VR · ×1
+- Finger/hand tracking · ×1
+- Fitness tracker · ×1
+- Foggles · ×1
+- Foldable · ×1
+- Former · ×1
+- Forrester Research · ×1
+- Fove 0 [ 41 ] · ×1
+- Foveated rendering · ×1
+- Frame interpolation · ×1
+- Fujitsu FMVHDS1 · ×1
+- GI · ×1
+- GPS · ×1
+- GPS navigation devices · ×1
+- GPS tracking unit · ×1
+- GPS watches · ×1
+- Games · ×1
+- Gaming · ×1
+- Gary G. Howell · ×1
+- General · ×1
+- Gentle Monster · ×1
+- Gesture recognition · ×1
+- Godot · ×1
+- Godot Engine · ×1
+- Goggles · ×1
+- Golden-i Infinity · ×1
+- Golden-i headsets · ×1
+- Google · ×1
+- Google Daydream View · ×1
+- Google Glasses · ×1
+- Graphing · ×1
+- Grid · ×1
+- Groucho · ×1
+- HP Reverb G1 · ×1
+- HP WMR headset [ 56 ] · ×1
+- HTC · ×1
+- HTC Vive Flow [ 151 ] · ×1
+- HTC Vive Focus 3 · ×1
+- HTC Vive Focus Plus · ×1
+- HTC Vive Focus Vision · ×1
+- HTC Vive Focus [ 134 ] · ×1
+- HTC Vive Pro Eye · ×1
+- HTC Vive Pro [ 65 ] · ×1
+- HTC Vive [ 19 ] · ×1
+- Handheld · ×1
+- Handheld computer · ×1
+- Handheld game console · ×1
+- Haptic suit · ×1
+- Head tracking · ×1
+- Head-mounted display · ×1
+- Head-up display · ×1
+- Headset · ×1
+- Hikky · ×1
+- Home · ×1
+- Home console · ×1
+- Home server · ×1
+- Horizon Worlds · ×1
+- Horn-rimmed · ×1
+- Huawei VR 2 · ×1
+- Huawei VR Glass 6DoF · ×1
+- IQIYI Qiyu 3 · ×1
+- IQIYI Qiyu MIX · ×1
+- Immersion · ×1
+- Impression Pi · ×1
+- Included input device · ×1
+- Industrial · ×1
+- Information appliance · ×1
+- Input Devices · ×1
+- Inside-out tracking · ×1
+- Intel · ×1
+- Intelligent terminal · ×1
+- Interactive art · ×1
+- Interactive kiosk · ×1
+- Internet appliance · ×1
+- IonVR · ×1
+- Ivan Sutherland · ×1
+- JSTOR · ×1
+- Jaipur · ×1
+- Jetpack Compose XR · ×1
+- Kaiser · ×1
+- Khronos Group · ×1
+- Konica Minolta · ×1
+- Kopin · ×1
+- LCD · ×1
+- LEDs · ×1
+- Laptop · ×1
+- Large · ×1
+- Las Vegas · ×1
+- Leap Motion · ×1
+- Lenovo Explorer [ 57 ] · ×1
+- Lenovo Legion VR700 · ×1
+- Lenovo Mirage VR S3 · ×1
+- Lenovo ThinkReality VRX · ×1
+- Lensless · ×1
+- LiDAR · ×1
+- Liquid Image · ×1
+- List of HTC Vive games · ×1
+- List of virtual reality headsets · ×1
+- Looxcie · ×1
+- Lorgnette · ×1
+- Lorgnette Opera · ×1
+- Lucien Engelen · ×1
+- MRG2.2 · ×1
+- MWC · ×1
+- Magic Leap [ 53 ] · ×1
+- Main · ×1
+- Mainframe · ×1
+- Maker Faire · ×1
+- Medion Erazer X1000 · ×1
+- Meganesuper Co · ×1
+- Melbourne · ×1
+- Meta · ×1
+- Meta 1 · ×1
+- Meta Horizon OS · ×1
+- Meta Platforms · ×1
+- Meta Quest 2 · ×1
+- Meta Quest 3 3S · ×1
+- Meta Quest Pro [ 154 ] · ×1
+- Meta Spatial SDK · ×1
+- Meta VR Glasses · ×1
+- Metaverse · ×1
+- Metaverse Avatar · ×1
+- Micro · ×1
+- Microconsole · ×1
+- Microcontroller · ×1
+- Microserver · ×1
+- Microsoft · ×1
+- Microsoft Corporation · ×1
+- Microsoft HoloLens 2 · ×1
+- Midrange · ×1
+- Mini · ×1
+- Mini PC · ×1
+- Minisuper · ×1
+- Mirrored · ×1
+- Mixed reality · ×1
+- Mobile · ×1
+- Mobile data terminal · ×1
+- Mobile phone · ×1
+- Mobile phone Camera · ×1
+- Mobile workstation · ×1
+- Modal VR [ 120 ] · ×1
+- Monocle · ×1
+- Move · ×1
+- NBA · ×1
+- NVIS nVisor SX [ 4 ] · ×1
+- NVIS nVisor SX111 [ 5 ] · ×1
+- NVIS nVisor SX60 · ×1
+- Name · ×1
+- Nano · ×1
+- NeosVR · ×1
+- Netbook · ×1
+- Niantic · ×1
+- Niantic Spatial · ×1
+- Night-vision · ×1
+- Nokia · ×1
+- Nokia OZO · ×1
+- Nolo Sonic · ×1
+- Nolo Sonic 2 · ×1
+- Nolo X1 · ×1
+- Notebook · ×1
+- Nvidia Jetson TX2 · ×1
+- OLED · ×1
+- Oakley · ×1
+- Objective-C · ×1
+- Oculus · ×1
+- Oculus Go [ 136 ] · ×1
+- Oculus Mobile · ×1
+- Oculus Mobile SDK · ×1
+- Oculus PC · ×1
+- Oculus PC SDK · ×1
+- Oculus Quest 2 · ×1
+- Oculus Rift CV1 [ 19 ] · ×1
+- Oculus Santa Cruz · ×1
+- Oculus Touch · ×1
+- Oculus/Meta Quest 2 · ×1
+- Olympus · ×1
+- Omnidirectional camera · ×1
+- Open Source Virtual Reality · ×1
+- OpenVR · ×1
+- OpenXR · ×1
+- Opera · ×1
+- Optical design · ×1
+- Optical see-through head-mounted display · ×1
+- Orion · ×1
+- Other · ×1
+- Others · ×1
+- PC · ×1
+- PC-Powered VR · ×1
+- PS4 · ×1
+- PS5 · ×1
+- Palmtop PC · ×1
+- Pancake lens · ×1
+- Panel · ×1
+- Peripherals · ×1
+- Personal · ×1
+- Personal Personal super · ×1
+- Personal super · ×1
+- Pervasive game · ×1
+- Phablet · ×1
+- Philips Scuba · ×1
+- Photography · ×1
+- Pico 4 Pro · ×1
+- Pico 4 Ultra · ×1
+- Pico 4 Ultra Enterprise · ×1
+- Pico G2 · ×1
+- Pico G2 4K · ×1
+- Pico G2 4K Enterprise · ×1
+- Pico G3 · ×1
+- Pico Neo 3 Pro · ×1
+- Pico Neo CV · ×1
+- Pico Space Pro · ×1
+- Pimax 4K · ×1
+- Pimax 4K [ 44 ] [ 45 ] · ×1
+- Pimax 5K Plus · ×1
+- Pimax 5K Plus [ 78 ] · ×1
+- Pimax 5K Super · ×1
+- Pimax 8K X · ×1
+- Pimax 8K [ 87 ] · ×1
+- Pimax Crystal Light · ×1
+- Pimax Crystal Pro · ×1
+- Pimax Crystal Super · ×1
+- Pimax Dream Air · ×1
+- Pimax Dream Air SE · ×1
+- Pimax Portal QLED View · ×1
+- Pimax Portal View · ×1
+- Pince-nez · ×1
+- Pinhole · ×1
+- Pizza box · ×1
+- Platform · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- PlayStation Camera · ×1
+- PlayStation Move · ×1
+- PlayStation VR [ 36 ] · ×1
+- PlayStation VR2 [ 118 ] · ×1
+- Plug · ×1
+- Pocket · ×1
+- Portable · ×1
+- Portable data terminal · ×1
+- Portable media player · ×1
+- Portals Technology · ×1
+- Pose tracking · ×1
+- Product · ×1
+- Programmable · ×1
+- Project Haean glasses · ×1
+- Public · ×1
+- QWR VRone · ×1
+- QWR VRone 4K · ×1
+- QWR VRone PC · ×1
+- QWR VRone Pro · ×1
+- Qualcomm Snapdragon · ×1
+- Quantified self · ×1
+- Rack · ×1
+- Rack Blade server · ×1
+- Ray-Ban · ×1
+- Ray-Ban Stories · ×1
+- Razer Hydra · ×1
+- Razer OSVR · ×1
+- Razer OSVR HDK 1.4 · ×1
+- Razer OSVR HDK 2 [ 29 ] · ×1
+- Reality Labs · ×1
+- RealityKit · ×1
+- Rec Room · ×1
+- Resolution · ×1
+- Resonite · ×1
+- Rich client · ×1
+- Rimless · ×1
+- Rokoko · ×1
+- Room-scale · ×1
+- Rugged · ×1
+- Rugged smartphone · ×1
+- S&box · ×1
+- Safety features · ×1
+- Samsung · ×1
+- Samsung Electronics · ×1
+- Samsung Odyssey [ 58 ] · ×1
+- Samsung Odyssey+ [ 76 ] · ×1
+- Sansar · ×1
+- Scientific · ×1
+- Scissors · ×1
+- Screen-door effect · ×1
+- Sensorium · ×1
+- Server · ×1
+- Server Home server · ×1
+- Shooting · ×1
+- Shutter · ×1
+- Shutter system · ×1
+- Siftable · ×1
+- Simula One · ×1
+- Simulation hypothesis · ×1
+- Simulator · ×1
+- Sinespace · ×1
+- Single-board · ×1
+- Singularity University · ×1
+- Six degrees of freedom · ×1
+- SixthSense · ×1
+- Skyworth Pancake 1 · ×1
+- Skyworth Pancake 1Pro · ×1
+- Skyworth W1 · ×1
+- Skyworth W1 Pro · ×1
+- Small World Social · ×1
+- Small form factor · ×1
+- Smart · ×1
+- Smart TV · ×1
+- Smart band · ×1
+- Smart glass · ×1
+- Smart ring · ×1
+- Smart speaker · ×1
+- Smartbook · ×1
+- Smartdust · ×1
+- Smartglasses · ×1
+- Smartphone · ×1
+- Smartphone Foldable · ×1
+- Smartwatch · ×1
+- Snap Inc · ×1
+- Snapdragon XR2 Gen 2 · ×1
+- Snooker · ×1
+- Snow · ×1
+- Software · ×1
+- Solar viewer · ×1
+- Somnium VR1 · ×1
+- Sony · ×1
+- Sony PUD-J5A · ×1
+- Sony SRH-S1 · ×1
+- Source 2 · ×1
+- Spatial audio · ×1
+- Spatial computing · ×1
+- Speech recognition · ×1
+- Sportwatch · ×1
+- Standalone VR · ×1
+- StarBreeze StarVR · ×1
+- Static · ×1
+- Steam · ×1
+- SteamOS · ×1
+- SteamVR · ×1
+- SteamVR Tracking · ×1
+- Steve Mann · ×1
+- Stick PC · ×1
+- Subnotebook · ×1
+- Subnotebook Netbook · ×1
+- Sulon Q · ×1
+- Sunglasses · ×1
+- Super · ×1
+- Super AMOLED · ×1
+- Supermini · ×1
+- Surface · ×1
+- Swedish · ×1
+- Synesthesia · ×1
+- Tablet · ×1
+- Tabletop · ×1
+- TabletopKit · ×1
+- Takara HMD Dynovisor · ×1
+- Technical Illusions · ×1
+- Technologies · ×1
+- Technology · ×1
+- Telepresence · ×1
+- The Sword of Damocles · ×1
+- Thin client · ×1
+- This list may not reflect recent changes · ×1
+- Time Magazine · ×1
+- Total resolution · ×1
+- Touchpad · ×1
+- Tower · ×1
+- Tracking device · ×1
+- Tracking technology · ×1
+- Transhumanism · ×1
+- Trifocals · ×1
+- Type · ×1
+- Ultra-mobile PC · ×1
+- Ultraleap · ×1
+- Unity · ×1
+- Unreal Engine · ×1
+- Unreleased · ×1
+- Upside down · ×1
+- VIVED · ×1
+- VR headset · ×1
+- VR photography · ×1
+- VR-1 · ×1
+- VR2 · ×1
+- VRChat · ×1
+- VRgineers VRHero 5K · ×1
+- VRgineers XTAL · ×1
+- VRgineers XTAL 3 · ×1
+- VTime XR · ×1
+- VTuber · ×1
+- Valve · ×1
+- Valve Corporation · ×1
+- Varjo Aero [ 85 ] · ×1
+- Varjo VR-1 [ 83 ] · ×1
+- Varjo VR-2 · ×1
+- Varjo VR-3 [ 117 ] · ×1
+- Vergence Labs · ×1
+- Video game console · ×1
+- Virtual Reality · ×1
+- Virtual Research V8 · ×1
+- Virtual fixture · ×1
+- Virtual graffiti · ×1
+- Virtual i-O i-glasses! · ×1
+- Virtual reality · ×1
+- Virtual reality game · ×1
+- Virtual reality headset · ×1
+- Virtual reality headset companies · ×1
+- Virtual reality headsets · ×1
+- Virtual retinal display · ×1
+- Virtual world · ×1
+- VirtualLink · ×1
+- Virtuality 1000CS · ×1
+- Virtuix Omni · ×1
+- Visette · ×1
+- Vivo Vision · ×1
+- Vuzix [ 54 ] · ×1
+- Wayfarer · ×1
+- Wearable · ×1
+- Wearable computer · ×1
+- Wearable technology · ×1
+- Wearality Sky · ×1
+- WebXR · ×1
+- Welding · ×1
+- West Virginia · ×1
+- Wi-Fi · ×1
+- Windows 11 · ×1
+- Windows Holographic · ×1
+- Windows Mixed Reality · ×1
+- Windsor · ×1
+- Wired glove · ×1
+- Wireless sensor network · ×1
+- Wizdish ROVR · ×1
+- Workstation · ×1
+- Woxter Neo VR100 · ×1
+- X-ray · ×1
+- Xbox SmartGlass · ×1
+- Xiaomi · ×1
+- Xiaomi Mi VR · ×1
+- Z800 3DVisor · ×1
+- Zeiss · ×1
+- Zhengzhou · ×1
+- eMagin · ×1
+- tooz technologies GmbH · ×1
+- visionOS · ×1

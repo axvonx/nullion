@@ -1,0 +1,1535 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## windows-version · Name a Windows version
+- 1st Half · ×1
+- 2nd Half · ×1
+- 3GSM World Congress 2007 · ×1
+- A Brief History of Windows CE · ×1
+- ACLs · ×1
+- ARMv4 · ×1
+- ARMv5 · ×1
+- ARMv7 · ×1
+- Access Software · ×1
+- Acer · ×1
+- Acompli · ×1
+- Acropolis · ×1
+- Active · ×1
+- Active Directory · ×1
+- Active Directory Domain · ×1
+- Active Directory Federation Services · ×1
+- ActiveX · ×1
+- Activision Blizzard · ×1
+- Activision Blizzard acquisition · ×1
+- Adam Dunkels · ×1
+- Adaptation kit upgrade · ×1
+- Added Japanese language support · ×1
+- Added automatic reporting for manufacturers [ 45 ] · ×1
+- Advanced touch and gesture input · ×1
+- Aero · ×1
+- Aero Diamond · ×1
+- Albany · ×1
+- Alcatel-Lucent v. Microsoft · ×1
+- Aldus PageMaker · ×1
+- Alexandria · ×1
+- Alpha · ×1
+- Alt · ×1
+- Altamira Software · ×1
+- Amazfit OS Zepp OS · ×1
+- Amy Hood · ×1
+- An IrDa transceiver · ×1
+- Anaconda · ×1
+- Anaheim · ×1
+- Analysis Services · ×1
+- Android · ×1
+- Android Go · ×1
+- Andromeda · ×1
+- Anniversary Update · ×1
+- Anvil · ×1
+- Apollo · ×1
+- Apple · ×1
+- Apple Computer · ×1
+- Apple v. Microsoft · ×1
+- April 2018 Update · ×1
+- April Test Release · ×1
+- Architecture of Windows NT · ×1
+- Argo · ×1
+- Aris · ×1
+- Ashton-Tate · ×1
+- Aspen · ×1
+- Assistant · ×1
+- Asteroid · ×1
+- Astoria · ×1
+- Athena · ×1
+- Atlanta · ×1
+- Atlas · ×1
+- Aurora · ×1
+- Aurora OS · ×1
+- Austria · ×1
+- AutoPC · ×1
+- Avalon · ×1
+- Axim x30 · ×1
+- Azure · ×1
+- Azure Kinect · ×1
+- Azure Linux · ×1
+- Azure RTOS ThreadX · ×1
+- Azure Sphere · ×1
+- Azyxxi · ×1
+- Bada · ×1
+- Bandit · ×1
+- Baraboo · ×1
+- Barcelona · ×1
+- Barney · ×1
+- Base for Windows Mobile 2003 [ 38 ] · ×1
+- Base releases · ×1
+- Bash shell · ×1
+- Basic Computing Using Windows · ×1
+- BeRTOS · ×1
+- BeRTOS ^° · ×1
+- Beam · ×1
+- Beihai · ×1
+- Benchmarking Real-time Determinism in Microsoft Windows CE · ×1
+- Beta 1/Milestone 6 · ×1
+- Beta 2/Milestone 7 · ×1
+- Beta 3/Milestone 8 · ×1
+- Bethesda Softworks · ×1
+- Betty · ×1
+- Bill Gates · ×1
+- Binary Runtime Environment for Wireless · ×1
+- Bing · ×1
+- Bing Maps · ×1
+- Bing Mobile · ×1
+- Bing Mobile Bing Maps · ×1
+- Birch · ×1
+- BitLocker · ×1
+- BlackBerry 10 · ×1
+- BlackBerry OS · ×1
+- BlackBerry Tablet OS · ×1
+- BlackJack II · ×1
+- Blackbird · ×1
+- Blu-ray · ×1
+- Blue · ×1
+- Blue Screen of Death · ×1
+- Bluetooth 3.0 + HS support · ×1
+- Bluetooth Low Energy · ×1
+- Board of directors · ×1
+- Bobcat · ×1
+- Bodie · ×1
+- Bodie Island Lighthouse · ×1
+- Boston · ×1
+- Brad Smith · ×1
+- Brazil · ×1
+- Bromine [ 80 ] · ×1
+- Brooklin · ×1
+- Budapest · ×1
+- Build · ×1
+- Built-in speaker · ×1
+- Bullet · ×1
+- Bundling of Microsoft Windows · ×1
+- Bungie · ×1
+- Business · ×1
+- C/AL a.k.a. Navision Attain · ×1
+- CD-ROM drive · ×1
+- CDs · ×1
+- Camano · ×1
+- Camano Island · ×1
+- Cancelled · ×1
+- Canonical · ×1
+- Cape Hatteras Lighthouse · ×1
+- Carlos A. Rodriguez · ×1
+- Carolina Dybeck Happe · ×1
+- Cascades · ×1
+- Cascadia · ×1
+- Cassini Web Server · ×1
+- Catapult · ×1
+- Category · ×1
+- Category List · ×1
+- Catherine MacGregor · ×1
+- CeGCC · ×1
+- Cedar · ×1
+- Centro · ×1
+- Champagne · ×1
+- Channel 9 · ×1
+- Charles Scharf · ×1
+- Chelan · ×1
+- Chess · ×1
+- ChibiOS/RT ^° · ×1
+- Chorus/Jazz ^ · ×1
+- ChorusOS ^ · ×1
+- Christopher Wren · ×1
+- ChromeOS ChromeOS Flex · ×1
+- ChromeOS Flex · ×1
+- Chromium · ×1
+- Cider · ×1
+- Cirrus · ×1
+- Citrix · ×1
+- Clarity · ×1
+- Classic · ×1
+- Clipboard · ×1
+- Clippy · ×1
+- Cobalt · ×1
+- Code Integrity Rooting · ×1
+- Codename · ×1
+- ColorOS · ×1
+- Command Prompt · ×1
+- Command-line interpreter · ×1
+- Company · ×1
+- Comparison · ×1
+- Comparison of DOS operating systems · ×1
+- Comparison of Microsoft Windows versions · ×1
+- Comparison of Windows Vista and Windows XP · ×1
+- Comparison of operating system kernels · ×1
+- Comparison of operating systems · ×1
+- Components · ×1
+- Components Versions History Comparison Criticism · ×1
+- Compulsion Games · ×1
+- Computer Dealers' Exhibition · ×1
+- Computex Taipei · ×1
+- Concur · ×1
+- Concurrent DOS · ×1
+- Consumers Software · ×1
+- Contiki · ×1
+- Contiki ° · ×1
+- Continuum · ×1
+- Copilot · ×1
+- Copper · ×1
+- Core · ×1
+- Core LTSC · ×1
+- Cornerstone · ×1
+- Corolla · ×1
+- Corporate VPs · ×1
+- Cortana · ×1
+- Cougar · ×1
+- Count · ×1
+- Creative Labs · ×1
+- Creators Update · ×1
+- Crescent · ×1
+- Criticism · ×1
+- Criticism XP · ×1
+- Crossbow · ×1
+- Cruise · ×1
+- Ctrl · ×1
+- Cuervo · ×1
+- Currituck · ×1
+- Currituck Beach Lighthouse · ×1
+- CwHV · ×1
+- César Cernuda · ×1
+- DEC Alpha · ×1
+- DESQview · ×1
+- DHCPv6 · ×1
+- DRM technology · ×1
+- DVDs · ×1
+- Dallas · ×1
+- Dan Dodge · ×1
+- Danger · ×1
+- Danube Phase I · ×1
+- Danube Phase II · ×1
+- Darbat · ×1
+- Darbat ^° · ×1
+- Darwin · ×1
+- Dash · ×1
+- Data Execution Prevention · ×1
+- Datacenter Edition · ×1
+- Dave Cutler · ×1
+- David Cheriton · ×1
+- Daytona · ×1
+- Daytona Beach · ×1
+- Daytona International Speedway · ×1
+- Deco · ×1
+- Default user interface · ×1
+- Defunct · ×1
+- Dell · ×1
+- Delphi Prism · ×1
+- Denali · ×1
+- Desktop / Server · ×1
+- Desktop Window Manager · ×1
+- Desktop synchronization · ×1
+- Detroit · ×1
+- Developer Network · ×1
+- Development 95 · ×1
+- Device Emulator · ×1
+- Device software · ×1
+- Devices named " Palm-size PC · ×1
+- Devices named "handheld PC · ×1
+- Diamond · ×1
+- Diamond 2 · ×1
+- Digital Crimes Unit · ×1
+- Digital Living Network Alliance · ×1
+- Digital rights management · ×1
+- Dilithium [ citation needed ] · ×1
+- Dino · ×1
+- DioneOS · ×1
+- Direct Push · ×1
+- Direct3D Mobile · ×1
+- DirectX · ×1
+- DirectX Box · ×1
+- Disk Defragmenter · ×1
+- Dolby Atmos · ×1
+- Dolphin · ×1
+- Dorado · ×1
+- Double Fine · ×1
+- Driver structure changed greatly · ×1
+- Dual · ×1
+- Duo · ×1
+- Durango · ×1
+- Dynamics 365 · ×1
+- ECC memory · ×1
+- EKA2 ^° kernel → Symbian OS ^° · ×1
+- ERIKA Enterprise · ×1
+- ERIKA Enterprise ° · ×1
+- Eaglestone · ×1
+- Ed Esber · ×1
+- EdgeHTML · ×1
+- Edinburgh · ×1
+- Editions XP · ×1
+- Edmonton · ×1
+- Eiger · ×1
+- Eldorado · ×1
+- Electronic Entertainment Expo · ×1
+- Ellewood · ×1
+- Embedded / IoT · ×1
+- Embedded Automotive · ×1
+- Embedded CE 6.0 · ×1
+- Embedded Compact · ×1
+- Embedded Compact 7 · ×1
+- Embedded Industry · ×1
+- Embedded Visual Basic · ×1
+- Embedded kernel · ×1
+- Emerald · ×1
+- Emma Walmsley · ×1
+- Employee groups · ×1
+- Engineering groups · ×1
+- Engineering groups Mobile · ×1
+- Enterprise · ×1
+- Enterprise Edition · ×1
+- Enterprise LTSB · ×1
+- Enterprise LTSC · ×1
+- Escher · ×1
+- Estates · ×1
+- European Union · ×1
+- Everett · ×1
+- Excel · ×1
+- Excel Mobile · ×1
+- Exchange 2007 · ×1
+- Exchange Server · ×1
+- FASA Studio · ×1
+- FTC v. Microsoft · ×1
+- Falcon · ×1
+- Fall Creators Update · ×1
+- Fast Search & Transfer · ×1
+- Fedora Mobility · ×1
+- Fiji · ×1
+- File Allocation Table · ×1
+- Final release · ×1
+- Find My iPhone · ×1
+- Firefly · ×1
+- Firefox OS · ×1
+- Firefox OS B2G OS · ×1
+- Flash memory · ×1
+- Flash memory and Bluetooth support [ 38 ] [ 44 ] · ×1
+- FlexOS · ×1
+- Fluent Design · ×1
+- Fluent Design System · ×1
+- Ford Territory · ×1
+- Free Pascal · ×1
+- FreeBSD · ×1
+- FreeRTOS ^° · ×1
+- Freedows OS · ×1
+- Freedows OS –Windows clone · ×1
+- Freestyle · ×1
+- Frosting · ×1
+- Fuchsia · ×1
+- Fundamentals for Legacy PCs · ×1
+- FunkOS° · ×1
+- Fusion · ×1
+- GHz · ×1
+- GIANT Company Software · ×1
+- GLBasic · ×1
+- GNU / Linux · ×1
+- Gallium [ citation needed ] · ×1
+- Garage · ×1
+- GarageBand · ×1
+- Gartner · ×1
+- Geneva · ×1
+- Germanium · ×1
+- GitHub · ×1
+- Global LGBTQIA+ Employee & Allies at Microsoft · ×1
+- Global Positioning System · ×1
+- Go · ×1
+- Godot · ×1
+- Google Android · ×1
+- Gordon Bell · ×1
+- Gottfried Leibniz · ×1
+- Great Plains Software · ×1
+- Greece · ×1
+- Greenwich · ×1
+- Groove Networks · ×1
+- H/PC Explorer · ×1
+- HID devices · ×1
+- HID devices and standardized keyboards support · ×1
+- HPC Server 2008 · ×1
+- HTML email · ×1
+- HTML help · ×1
+- HTML help viewer added. [ 52 ] · ×1
+- HailStorm · ×1
+- Hailstorm · ×1
+- Halo · ×1
+- Handheld PC · ×1
+- Handheld PC Explorer · ×1
+- Harmony · ×1
+- HarmonyOS HarmonyOS NEXT · ×1
+- HarmonyOS NEXT · ×1
+- Harry Shum · ×1
+- Hatteras · ×1
+- Havok · ×1
+- Havok Group · ×1
+- Hekaton · ×1
+- Helix · ×1
+- Help and Support Center · ×1
+- Helsinki · ×1
+- Hermes · ×1
+- High Heat Major League Baseball · ×1
+- High Memory Area · ×1
+- High Performance File System · ×1
+- History Outline · ×1
+- History of Microsoft · ×1
+- Hitachi · ×1
+- HoloLens · ×1
+- Home Basic · ×1
+- Home Premium · ×1
+- Home Server · ×1
+- Home Server 2011 · ×1
+- HomeOS · ×1
+- HongMeng Kernel · ×1
+- Honolulu · ×1
+- Hotmail · ×1
+- Huawei Band OS · ×1
+- Hub · ×1
+- Hudson Valley · ×1
+- Hugh Johnston · ×1
+- Hybrid · ×1
+- Hybrid kernel · ×1
+- Hydra · ×1
+- Hyper-V · ×1
+- Hyper-V Server 2012 · ×1
+- HyperOS · ×1
+- I'm a PC · ×1
+- IPSec · ×1
+- IPsec · ×1
+- IT Classes · ×1
+- ITRON project · ×1
+- Ibiza · ×1
+- Ignite · ×1
+- Impala · ×1
+- In-memory database · ×1
+- Incite · ×1
+- Indigo · ×1
+- Initial release · ×1
+- Inspire · ×1
+- Installation 04 · ×1
+- Integrated with .NET Compact Framework · ×1
+- Integrity ^ · ×1
+- Intel · ×1
+- Intel 80286 · ×1
+- Intel 80386 · ×1
+- Intel Management Engine · ×1
+- Intelligent character recognition · ×1
+- Interface Manager · ×1
+- Internet Connection Sharing · ×1
+- Internet Explorer · ×1
+- Internet Explorer 1 · ×1
+- Internet Explorer 10 · ×1
+- Internet Explorer 11 · ×1
+- Internet Explorer 2 · ×1
+- Internet Explorer 3 · ×1
+- Internet Explorer 4 · ×1
+- Internet Explorer 4.0 · ×1
+- Internet Explorer 5 · ×1
+- Internet Explorer 6 · ×1
+- Internet Explorer 7 · ×1
+- Internet Explorer 8 · ×1
+- Internet Explorer Mobile · ×1
+- Internet connection · ×1
+- IrDa · ×1
+- Iron · ×1
+- Istanbul · ×1
+- Italics = discontinued · ×1
+- Itanium · ×1
+- JScript · ×1
+- Jack · ×1
+- Jaguar · ×1
+- Jakarta · ×1
+- Jameson · ×1
+- Janus · ×1
+- Japanese language · ×1
+- Jastro · ×1
+- Java virtual machine · ×1
+- JavaOS · ×1
+- Jim Manzi · ×1
+- Joe Belfiore · ×1
+- John W. Stanton · ×1
+- Jolt · ×1
+- June Test Release · ×1
+- Juneau · ×1
+- Junos OS · ×1
+- Jupiter · ×1
+- KaiOS · ×1
+- KaiOS Smart Feature OS · ×1
+- Kathleen Hogan · ×1
+- Katmai · ×1
+- Ken Sakamura · ×1
+- Kerberos · ×1
+- Kernel · ×1
+- Kernel type · ×1
+- Kevin Scott · ×1
+- Kilimanjaro · ×1
+- Kindle firmware · ×1
+- Kinect · ×1
+- KittyHawk · ×1
+- Kratos · ×1
+- Krypton [ citation needed ] · ×1
+- Kumo · ×1
+- L 4 Linux · ×1
+- L 4 Linux ^° · ×1
+- L2TP / IPsec over IPv6 for VPN connectivity. [ 52 ] · ×1
+- L4 kernel · ×1
+- LAN Manager · ×1
+- LG Electronics · ×1
+- LIM-standard EMS · ×1
+- LabVIEW · ×1
+- Labs · ×1
+- Language Integrated Query · ×1
+- Laptop · ×1
+- Laptop Go · ×1
+- Lazarus · ×1
+- Learn · ×1
+- Learn Channel 9 · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Libraries · ×1
+- License · ×1
+- LifeCam · ×1
+- Lightning · ×1
+- LineageOS /e/ · ×1
+- LinkedIn Learning · ×1
+- LinkedIn LinkedIn Learning · ×1
+- Linux · ×1
+- Lionhead Studios · ×1
+- List · ×1
+- List of Microsoft Windows versions · ×1
+- List of Microsoft codenames · ×1
+- List of Microsoft operating systems · ×1
+- List of Windows CE Devices · ×1
+- List of Windows Mobile devices · ×1
+- List of defunct consumer brands · ×1
+- List of operating systems · ×1
+- List of video games · ×1
+- Lite · ×1
+- LiteOS · ×1
+- LiteOS ° · ×1
+- Live Search · ×1
+- Lockhart · ×1
+- Lonestar · ×1
+- Long filename · ×1
+- Longhorn Server · ×1
+- Lotus Development · ×1
+- Low resource · ×1
+- Luna · ×1
+- LuneOS · ×1
+- LynxOS · ×1
+- MHz · ×1
+- MIPS architecture · ×1
+- MIUI Band OS · ×1
+- MS-DOS -based · ×1
+- MS-DOS Executive · ×1
+- MS-DOS executive · ×1
+- MS-Net · ×1
+- MSN Messenger · ×1
+- MSN Mobile · ×1
+- MVP Reconnect · ×1
+- Macallan · ×1
+- Mach microkernel · ×1
+- Macintosh · ×1
+- Maemo · ×1
+- Maemo Leste · ×1
+- Maestro · ×1
+- Magic Cap · ×1
+- MagicOS · ×1
+- Magneto · ×1
+- Mahjong · ×1
+- Mainstream support · ×1
+- Maldives · ×1
+- Maluuba · ×1
+- Managed C++ · ×1
+- Manganese · ×1
+- Mango · ×1
+- Manjaro · ×1
+- Manjaro ARM · ×1
+- Mantis · ×1
+- Mantis shrimp · ×1
+- Mark Mason · ×1
+- Marketing target · ×1
+- Marvel · ×1
+- Marvel Comics · ×1
+- Massive Incorporated · ×1
+- Maximum PC · ×1
+- May 2019 Update · ×1
+- May 2020 Update · ×1
+- May 2021 Update · ×1
+- May Test Release · ×1
+- McKendric · ×1
+- Me · ×1
+- Media Center · ×1
+- Media Player · ×1
+- Media Player Mobile · ×1
+- Media Transfer Protocol · ×1
+- Media2Go · ×1
+- MeeGo · ×1
+- Mer · ×1
+- Merlin · ×1
+- Metro · ×1
+- Micro T-Kernel · ×1
+- Microsoft · ×1
+- Microsoft .NET · ×1
+- Microsoft 365 · ×1
+- Microsoft 365 Office · ×1
+- Microsoft Access · ×1
+- Microsoft Analysis Services · ×1
+- Microsoft Azure · ×1
+- Microsoft Bob · ×1
+- Microsoft Build · ×1
+- Microsoft CRM · ×1
+- Microsoft Cluster Server · ×1
+- Microsoft Codenames List · ×1
+- Microsoft Copilot · ×1
+- Microsoft Edge · ×1
+- Microsoft Edge [Legacy] · ×1
+- Microsoft Equipt · ×1
+- Microsoft Excel · ×1
+- Microsoft Exchange Server · ×1
+- Microsoft Forefront Protection Suite · ×1
+- Microsoft HoloLens · ×1
+- Microsoft Ignite · ×1
+- Microsoft India · ×1
+- Microsoft Japan · ×1
+- Microsoft Kin · ×1
+- Microsoft Mail · ×1
+- Microsoft Message Queue Server · ×1
+- Microsoft Money · ×1
+- Microsoft Office · ×1
+- Microsoft Office Communicator 2005 · ×1
+- Microsoft Office Communicator Web Access 2005 · ×1
+- Microsoft Office Live Communications Server · ×1
+- Microsoft Office Mobile · ×1
+- Microsoft Office OneNote · ×1
+- Microsoft OneNote · ×1
+- Microsoft Outlook · ×1
+- Microsoft Paint · ×1
+- Microsoft PhotoDraw · ×1
+- Microsoft PixelSense · ×1
+- Microsoft Plus! · ×1
+- Microsoft Plus! for Windows 95 · ×1
+- Microsoft Popfly · ×1
+- Microsoft PowerToys · ×1
+- Microsoft Proxy Server · ×1
+- Microsoft Reader · ×1
+- Microsoft Research · ×1
+- Microsoft SQL Server · ×1
+- Microsoft Security Essentials · ×1
+- Microsoft Servers · ×1
+- Microsoft Store · ×1
+- Microsoft System Management Server · ×1
+- Microsoft Transaction Server · ×1
+- Microsoft Visual Basic · ×1
+- Microsoft Visual C++ · ×1
+- Microsoft Visual C++ 2.0 · ×1
+- Microsoft Visual Studio 6.0 · ×1
+- Microsoft Visual Studio 97 · ×1
+- Microsoft Windows · ×1
+- Microsoft Windows 1.0 · ×1
+- Microsoft Windows version history · ×1
+- Microsoft and unions · ×1
+- Microsoft campus · ×1
+- Microsoft v. Commission · ×1
+- Microsoft v. Lindows · ×1
+- Microsoft v. MikeRoweSoft · ×1
+- Microsoft v. Shah · ×1
+- Microsoft v. United States · ×1
+- Microsoft's Commercial Internet System · ×1
+- Midori · ×1
+- Mike Hall's Windows Embedded Blog · ×1
+- Milan · ×1
+- Milestone 4 · ×1
+- Milestone 5 · ×1
+- Millennium · ×1
+- MinGW · ×1
+- Minecraft · ×1
+- Minimum · ×1
+- Minimum of 4 MB of ROM · ×1
+- Mira · ×1
+- Mobian · ×1
+- Mobile · ×1
+- Mobile 2003 · ×1
+- Mobile 5.0 · ×1
+- Mobile 6.0 · ×1
+- Mobile 6.1 · ×1
+- Mobile 6.5 · ×1
+- Mobile Data Labs · ×1
+- Mobile Device Center · ×1
+- Mobile app development · ×1
+- Mobile app distributions · ×1
+- Mobile applications · ×1
+- Mobile devices · ×1
+- Mobile operating systems · ×1
+- Moblin · ×1
+- Models · ×1
+- Modernized graphics based on OpenGL ES 2.0 · ×1
+- Modular Windows · ×1
+- Mojang Studios · ×1
+- Mojave Experiment · ×1
+- Monaco · ×1
+- Monad · ×1
+- Mono · ×1
+- MontaVista MotoMagx · ×1
+- Morro · ×1
+- Morro de São Paulo · ×1
+- Mount Rainier · ×1
+- Multi-Environment Real-Time · ×1
+- Multi-Environment Real-Time ^ · ×1
+- Multi-core CPU support · ×1
+- MultiPoint Server · ×1
+- Multimedia Extensions · ×1
+- Multimedia PC · ×1
+- Multitasking MS-DOS 4.0/4.1 · ×1
+- Multiuser DOS · ×1
+- Multiuser DOS Concurrent DOS · ×1
+- My Phone · ×1
+- Mynewt · ×1
+- Mynewt ° · ×1
+- N/a June 10 · ×1
+- N/a November 22 · ×1
+- N/a November 8 · ×1
+- N/a Windows 3.1 Janus April 6 · ×1
+- NDIS 6.1 support · ×1
+- NET Compact Framework · ×1
+- NET Compiler Platform · ×1
+- NET Foundation · ×1
+- NET Framework · ×1
+- NET My Services · ×1
+- NS Basic · ×1
+- NT kernel · ×1
+- Name · ×1
+- Nano-RK · ×1
+- Nano-RK ° · ×1
+- Nashville · ×1
+- Nashville [ m ] · ×1
+- Natal · ×1
+- Neo · ×1
+- Neon · ×1
+- NetBSD · ×1
+- Netscape · ×1
+- Network · ×1
+- New features XP · ×1
+- Next-Generation Secure Computing Base · ×1
+- Nickel · ×1
+- Ninja Theory · ×1
+- Nintendo 3DS system software · ×1
+- Nintendo DSi system software · ×1
+- Nintendo Switch system software · ×1
+- Nintendo system software · ×1
+- Nokia Asha platform · ×1
+- Nokia Devices and Services · ×1
+- Nokia X platform · ×1
+- Normandy · ×1
+- North Carolina · ×1
+- Not supported · ×1
+- Notepad · ×1
+- Nothing OS · ×1
+- November 2019 Update · ×1
+- November 2021 Update · ×1
+- November Update · ×1
+- Nuance Communications · ×1
+- Nucleus RTOS · ×1
+- Nucleus RTOS ^ · ×1
+- Nura · ×1
+- NuttX · ×1
+- NuttX ^° · ×1
+- O'Hare · ×1
+- O'Hare International Airport · ×1
+- OData · ×1
+- OEMs · ×1
+- OLAP Services · ×1
+- OOM Model improvements from 7. [ 52 ] · ×1
+- OS family · ×1
+- Object Linking and Embedding · ×1
+- Obsidian Entertainment · ×1
+- Ocracoke · ×1
+- Ocracoke Island · ×1
+- Ocracoke Island Lighthouse · ×1
+- October 2018 Update · ×1
+- October 2020 Update · ×1
+- Odyssey · ×1
+- Office · ×1
+- Office Mobile · ×1
+- Office software · ×1
+- Official website · ×1
+- Omnia · ×1
+- Omnia II · ×1
+- On extended support · ×1
+- Onfolio · ×1
+- Open Handset Alliance · ×1
+- Open Mobile Alliance · ×1
+- Open XML Paper Specification · ×1
+- Open source software · ×1
+- Open-source mobile phones · ×1
+- Open-source software · ×1
+- OpenComRTOS ^ · ×1
+- OpenEZX · ×1
+- OpenEmbedded Ångström · ×1
+- OpenGL ES 2.0 · ×1
+- Openmoko Linux · ×1
+- Operating System Embedded · ×1
+- Operating System Embedded ^ · ×1
+- Operating system · ×1
+- Operating systems · ×1
+- Opus · ×1
+- Orcas · ×1
+- Orcas Island · ×1
+- Origami · ×1
+- Original Release · ×1
+- Oslo · ×1
+- Other · ×1
+- Others · ×1
+- Outer Banks · ×1
+- Outercurve Foundation · ×1
+- Outline · ×1
+- Outlook · ×1
+- Outlook Express · ×1
+- Oxygene · ×1
+- Ozone · ×1
+- PC Card socket · ×1
+- PC Magazine · ×1
+- POSIX support · ×1
+- Package management · ×1
+- Paint 3D · ×1
+- Palladium · ×1
+- Palm · ×1
+- Palm-size PC · ×1
+- Palm-size PCs · ×1
+- PalmDOS · ×1
+- Pando Networks · ×1
+- Panther · ×1
+- Partial · ×1
+- Paul Allen · ×1
+- Pegasus · ×1
+- Penny Pritzker · ×1
+- Pentium · ×1
+- People · ×1
+- Perceptive Pixel · ×1
+- Personal Information Manager · ×1
+- Phantom OS · ×1
+- Phantom OS ^° · ×1
+- Phil Spencer · ×1
+- Phoenix · ×1
+- Phone · ×1
+- Phone 8.1 · ×1
+- Photon · ×1
+- Picasso · ×1
+- PikeOS · ×1
+- PikeOS ^ · ×1
+- Pinball · ×1
+- Pink · ×1
+- Piton · ×1
+- Platform Builder · ×1
+- Plato · ×1
+- PlayStation Portable system software · ×1
+- PlayStation Vita system software · ×1
+- Playground Games · ×1
+- Pocket Internet Explorer · ×1
+- Pocket Office · ×1
+- Pocket Office was reduced to WordPad · ×1
+- Pocket Outlook · ×1
+- Pocket PC 2000 · ×1
+- Pocket PC 2002 · ×1
+- Pocket PCs · ×1
+- Pocket Word · ×1
+- Portable Media Center · ×1
+- Portable Media Centers · ×1
+- Portmanteau · ×1
+- Power Fx · ×1
+- Power Platform · ×1
+- PowerPC · ×1
+- PowerShell · ×1
+- Powered by two AA batteries · ×1
+- Pre-RTM · ×1
+- Preinstallation Environment · ×1
+- Presentation Manager · ×1
+- Press · ×1
+- Press Play · ×1
+- Priority levels were increased from 8 to 256 [ 38 ] · ×1
+- Pro · ×1
+- Pro B7330 · ×1
+- Pro B7610 · ×1
+- Professional · ×1
+- Professional Developers Conference · ×1
+- Program Manager · ×1
+- Programming languages · ×1
+- Project 7 · ×1
+- Project Centennial · ×1
+- Propel Pro · ×1
+- Proprietary software · ×1
+- Protogon · ×1
+- Psion · ×1
+- Purble Place · ×1
+- PureOS · ×1
+- Python · ×1
+- QWERTY keyboard · ×1
+- QtMoko · ×1
+- Quebec · ×1
+- RT-Thread ° Nano · ×1
+- RT-Thread ° Standard · ×1
+- RTLinux · ×1
+- RTLinux ° · ×1
+- Radio Interface Layer · ×1
+- Rainier · ×1
+- Rapier · ×1
+- Rare · ×1
+- Razzle · ×1
+- ReFS · ×1
+- ReactOS · ×1
+- ReadyDrive · ×1
+- Real Mode · ×1
+- Real-Time Linux · ×1
+- Real-Time Linux ° · ×1
+- Real-time deterministic task scheduling · ×1
+- Real-time operating systems · ×1
+- Realme UI · ×1
+- Redstone · ×1
+- Registry Editor · ×1
+- Reid Hoffman · ×1
+- Related · ×1
+- Release · ×1
+- Release Candidate 1 · ×1
+- Release name · ×1
+- Released to manufacturing · ×1
+- RemObjects Software · ×1
+- Remote Desktop · ×1
+- Remote Desktop Protocol · ×1
+- Removed features XP · ×1
+- Ren · ×1
+- Ren and Stimpy · ×1
+- Reporting Services · ×1
+- Resco · ×1
+- Retail stores · ×1
+- Reversi · ×1
+- Revolution Analytics · ×1
+- Rich Internet Application · ×1
+- Richard Rashid · ×1
+- Rigel · ×1
+- Rincon · ×1
+- RiskIQ · ×1
+- Robot Operating System · ×1
+- Robot Operating System ° 2 · ×1
+- Rosario · ×1
+- Rosetta · ×1
+- Roslyn · ×1
+- Rowland Hanson · ×1
+- Rubidium [ citation needed ] · ×1
+- SGI Visual Workstation · ×1
+- SONiC · ×1
+- SQL Server · ×1
+- SQL Server Compact · ×1
+- SSL 2.0 and SSL 3.0 · ×1
+- Sailfish OS · ×1
+- Samsung · ×1
+- San Francisco · ×1
+- Sandi Peterson · ×1
+- Santorini · ×1
+- Satya Nadella · ×1
+- Scarlett · ×1
+- Scorpio · ×1
+- Scott Guthrie · ×1
+- Scroogled · ×1
+- Seattle · ×1
+- Secure Boot · ×1
+- Sega · ×1
+- Selenium [ citation needed ] · ×1
+- Sendo Z100 · ×1
+- Senior leadership team · ×1
+- Serial port · ×1
+- Server · ×1
+- Server 2003 · ×1
+- Server 2003 Home Server · ×1
+- Server 2008 · ×1
+- Server 2008 EBS 2008 · ×1
+- Server 2008 R2 · ×1
+- Server 2008 R2 Home Server 2011 · ×1
+- Server 2012 · ×1
+- Server 2012 R2 · ×1
+- Server 2016 · ×1
+- Server 2019 · ×1
+- Server 2022 · ×1
+- Server 2025 · ×1
+- Server Core · ×1
+- Server utilization · ×1
+- Servers · ×1
+- Service Pack · ×1
+- Service Packs · ×1
+- Service-oriented architecture · ×1
+- SetKMode and set process permissions no longer possible · ×1
+- Shadow · ×1
+- Shared Source Initiative · ×1
+- Shell Update Release · ×1
+- Shiloh · ×1
+- Silverlight · ×1
+- Simplified Chinese · ×1
+- Singularity · ×1
+- Sintran III · ×1
+- Site hosted by Windows CE · ×1
+- Skype · ×1
+- Skype unit · ×1
+- Slalom · ×1
+- Small Business Server · ×1
+- Small Business Server 2000 · ×1
+- Smart Feature OS · ×1
+- Smartphone 2002 · ×1
+- Smartphone 2003 · ×1
+- Snapshot boot. [ 52 ] · ×1
+- Snowball · ×1
+- SoC · ×1
+- Softsled · ×1
+- Software Assurance · ×1
+- Solitaire · ×1
+- Solution Server · ×1
+- Sony Ericsson Java Platform · ×1
+- Sound Blaster Pro · ×1
+- Source model · ×1
+- Sparta · ×1
+- Sparta [ a ] · ×1
+- Spartan · ×1
+- Spartans · ×1
+- Specialized · ×1
+- Sphinx · ×1
+- Springboard · ×1
+- Springfield · ×1
+- St Paul's Cathedral · ×1
+- Standard Edition · ×1
+- Star Trek · ×1
+- Start · ×1
+- Start menu · ×1
+- SteamOS · ×1
+- Stimpy · ×1
+- Stirling · ×1
+- Storage Server · ×1
+- Store · ×1
+- Studio · ×1
+- Succeeded by · ×1
+- Sun Valley · ×1
+- Sunrise Atelier · ×1
+- Super VGA · ×1
+- SuperH · ×1
+- Support for x86 · ×1
+- Support status · ×1
+- Supported platforms · ×1
+- Surface · ×1
+- Surface Duo · ×1
+- Surface Hub · ×1
+- Surface Pro 4 · ×1
+- Sydney · ×1
+- Symbian · ×1
+- Symphony · ×1
+- System Center Mobile Device Manager · ×1
+- System Restore · ×1
+- System call performance improved [ 51 ] · ×1
+- T-Engine Forum · ×1
+- T-Kernel Micro T-Kernel · ×1
+- TI-RTOS Kernel · ×1
+- TI-RTOS Kernel ^° · ×1
+- TRON support · ×1
+- Tablet PC · ×1
+- Tahiti · ×1
+- Tahoe · ×1
+- Takeshi Numoto · ×1
+- Talisker · ×1
+- Task Manager · ×1
+- Tay · ×1
+- Tcl · ×1
+- Teams · ×1
+- TechNet · ×1
+- Telephones portal · ×1
+- Tellme Networks · ×1
+- Teri List · ×1
+- Terminal Services · ×1
+- Test Professional · ×1
+- Texas Instruments · ×1
+- The Blue Ribbon SoundWorks · ×1
+- The Game Awards 2019 · ×1
+- The Microsoft Network · ×1
+- The Microsoft Sound · ×1
+- The previously default desktop shell has been eliminated · ×1
+- Thoth · ×1
+- Thoth ^ → Harmony ^ · ×1
+- ThreadX · ×1
+- ThreadX ^ · ×1
+- Threshold · ×1
+- Thunder · ×1
+- Thunderbolt 3 · ×1
+- Time line from Microsoft · ×1
+- Timeline of Microsoft · ×1
+- Timeline of Microsoft Windows · ×1
+- Titanium · ×1
+- Tizen · ×1
+- Tokyo · ×1
+- Touch · ×1
+- Transaction Processing Facility · ×1
+- Treo Pro · ×1
+- Triton · ×1
+- TrueType · ×1
+- Trusted Platform Module · ×1
+- Tuscany · ×1
+- Twisted Pixel Games · ×1
+- TyTN · ×1
+- UBports · ×1
+- UMDFv · ×1
+- USB flash drives · ×1
+- Ubuntu · ×1
+- Ubuntu Touch · ×1
+- Ubuntu Touch UBports · ×1
+- Ultimate · ×1
+- Ultra-Mobile PC · ×1
+- Undead Labs · ×1
+- Unicode · ×1
+- United States v. Microsoft · ×1
+- Universal Windows Platform · ×1
+- Update method · ×1
+- User Account Control · ×1
+- User mode and kernel mode device drivers are possible · ×1
+- Utopia · ×1
+- VXtreme · ×1
+- Vail · ×1
+- Vanadium · ×1
+- Variable Fonts · ×1
+- Venus · ×1
+- Vermeer Technologies · ×1
+- Version · ×1
+- Version comparison · ×1
+- Version comparison Vista and XP · ×1
+- Version history · ×1
+- Version history Phone · ×1
+- Versions · ×1
+- Versions History · ×1
+- Verve · ×1
+- Vibranium · ×1
+- Viper · ×1
+- Viridian · ×1
+- Virtual private networking · ×1
+- Virtualization · ×1
+- Visio Corporation · ×1
+- Vista · ×1
+- Vista and XP · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual C++ · ×1
+- Visual InterDev · ×1
+- Visual J# · ×1
+- Visual J++ · ×1
+- Visual Studio · ×1
+- Visual Studio .NET · ×1
+- Visual Studio .NET 2003 · ×1
+- Visual Studio 2005 · ×1
+- Visual Studio 2008 · ×1
+- Visual Studio 2010 · ×1
+- Visual Studio Code · ×1
+- Visual Studio LightSwitch · ×1
+- Visual Studio Ultimate 2010 · ×1
+- Visual styles · ×1
+- Viva · ×1
+- Vivaty · ×1
+- Voice Command · ×1
+- Volta · ×1
+- Vox · ×1
+- VxD · ×1
+- VxWorks · ×1
+- WCF Data Services · ×1
+- Waiting for Godot · ×1
+- Wayback Machine · ×1
+- Web browser · ×1
+- Web properties · ×1
+- WebOS · ×1
+- WebTV Networks · ×1
+- Where do you want to go today? · ×1
+- Whidbey Island · ×1
+- Whidbey [ 172 ] · ×1
+- Whistler · ×1
+- Whistler Blackcomb · ×1
+- Whistler Server · ×1
+- Wi-Fi Positioning System · ×1
+- Wi-Fi Protected Access · ×1
+- Wide VGA · ×1
+- Win16 · ×1
+- Win32 · ×1
+- Win32c · ×1
+- Win32s · ×1
+- WinFS · ×1
+- WinHEC · ×1
+- WinRT · ×1
+- WinRT XAML · ×1
+- Windows · ×1
+- Windows 1.01 · ×1
+- Windows 1.02 · ×1
+- Windows 1.03 · ×1
+- Windows 1.04 · ×1
+- Windows 10 April 2018 Update · ×1
+- Windows 10 Creators Update · ×1
+- Windows 10 Education · ×1
+- Windows 10 Enterprise · ×1
+- Windows 10 Enterprise LTSC · ×1
+- Windows 10 Fall Creators Update · ×1
+- Windows 10 Holographic · ×1
+- Windows 10 Home · ×1
+- Windows 10 IoT · ×1
+- Windows 10 IoT Enterprise · ×1
+- Windows 10 Mobile version history · ×1
+- Windows 10 PE · ×1
+- Windows 10 Pro · ×1
+- Windows 10 Pro Education · ×1
+- Windows 10 Pro for Workstations · ×1
+- Windows 10 S · ×1
+- Windows 10 Team · ×1
+- Windows 10 version 1507 · ×1
+- Windows 10 version 1511 · ×1
+- Windows 10 version 1607 · ×1
+- Windows 10 version 1703 · ×1
+- Windows 10 version 1709 · ×1
+- Windows 10 version 1803 · ×1
+- Windows 10 version 1809 · ×1
+- Windows 10 version 1903 · ×1
+- Windows 10 version 1909 · ×1
+- Windows 10 version 2004 · ×1
+- Windows 10 version 20H2 · ×1
+- Windows 10 version 21H1 · ×1
+- Windows 10 version 21H2 · ×1
+- Windows 10 version 22H2 · ×1
+- Windows 10 version history · ×1
+- Windows 11 Education · ×1
+- Windows 11 Enterprise · ×1
+- Windows 11 Home · ×1
+- Windows 11 IoT · ×1
+- Windows 11 IoT Enterprise · ×1
+- Windows 11 PE · ×1
+- Windows 11 Pro · ×1
+- Windows 11 Pro Education · ×1
+- Windows 11 Pro N · ×1
+- Windows 11 Pro for Workstations · ×1
+- Windows 11 SE · ×1
+- Windows 11 version 21H2 · ×1
+- Windows 11 version 22H2 · ×1
+- Windows 11 version 23H2 · ×1
+- Windows 11 version 24H2 · ×1
+- Windows 11 version 25H2 · ×1
+- Windows 11 version 26H1 · ×1
+- Windows 11 version 26H2 · ×1
+- Windows 11 version history · ×1
+- Windows 2.01 · ×1
+- Windows 2.03 · ×1
+- Windows 2.0x · ×1
+- Windows 2.1 · ×1
+- Windows 2.11 · ×1
+- Windows 2.1x · ×1
+- Windows 2000 64-bit · ×1
+- Windows 2000 Advanced Server · ×1
+- Windows 2000 Datacenter · ×1
+- Windows 2000 Datacenter Server · ×1
+- Windows 2000 Professional · ×1
+- Windows 2000 Professional/Server · ×1
+- Windows 2000 Server · ×1
+- Windows 3.0 with Multimedia Extensions · ×1
+- Windows 3.0x · ×1
+- Windows 3.11 · ×1
+- Windows 3.1x · ×1
+- Windows 7 Enterprise · ×1
+- Windows 7 Home Basic · ×1
+- Windows 7 Home Premium · ×1
+- Windows 7 Professional · ×1
+- Windows 7 Professional/Enterprise/Ultimate · ×1
+- Windows 7 Starter · ×1
+- Windows 7 Ultimate · ×1
+- Windows 8 Enterprise · ×1
+- Windows 8 Pro · ×1
+- Windows 8 Pro/Enterprise · ×1
+- Windows 8 Windows 8.1 · ×1
+- Windows 8.1 Enterprise · ×1
+- Windows 8.1 Pro · ×1
+- Windows 8.1 Pro/Enterprise · ×1
+- Windows 8.1 with Bing · ×1
+- Windows 95 B USB · ×1
+- Windows 98 SE · ×1
+- Windows 9x · ×1
+- Windows 9x 95 · ×1
+- Windows API · ×1
+- Windows Admin Center · ×1
+- Windows Aero · ×1
+- Windows CE 1.0 · ×1
+- Windows CE 2.0 · ×1
+- Windows CE 2.1 · ×1
+- Windows CE 2.11 · ×1
+- Windows CE 2.12 · ×1
+- Windows CE 3.0 · ×1
+- Windows CE 4.0 · ×1
+- Windows CE 4.1 · ×1
+- Windows CE 4.2 · ×1
+- Windows CE 5.0 · ×1
+- Windows CE 5.x · ×1
+- Windows Calendar · ×1
+- Windows Communication Foundation · ×1
+- Windows Components · ×1
+- Windows Compute Cluster Server 2003 · ×1
+- Windows Desktop Update · ×1
+- Windows Driver Frameworks · ×1
+- Windows Driver Model · ×1
+- Windows Embedded · ×1
+- Windows Embedded 8 · ×1
+- Windows Embedded 8.1 · ×1
+- Windows Embedded CE 6.0 · ×1
+- Windows Embedded Compact 7 · ×1
+- Windows Embedded Standard 2009 · ×1
+- Windows Embedded Standard 7 · ×1
+- Windows Error Reporting · ×1
+- Windows Essential Business Server · ×1
+- Windows Essential Business Server 2008 · ×1
+- Windows Explorer · ×1
+- Windows Firewall · ×1
+- Windows For Embedded Systems · ×1
+- Windows Fundamentals for Legacy PCs · ×1
+- Windows HPC Server 2008 · ×1
+- Windows HPC Server 2008 R2 · ×1
+- Windows Holographic · ×1
+- Windows Home Server 2011 · ×1
+- Windows Insider · ×1
+- Windows Installer · ×1
+- Windows IoT · ×1
+- Windows IoT § Embedded Handheld · ×1
+- Windows Live · ×1
+- Windows Live Essentials · ×1
+- Windows Live for Mobile · ×1
+- Windows Mail · ×1
+- Windows Marketplace · ×1
+- Windows Marketplace for Mobile · ×1
+- Windows Media Center · ×1
+- Windows Media Center Extender · ×1
+- Windows Media Player · ×1
+- Windows Media Player 7 · ×1
+- Windows Mixed Reality · ×1
+- Windows Mobile 2003 SE · ×1
+- Windows Mobile 5 · ×1
+- Windows Mobile 6 · ×1
+- Windows Mobile 6.1.4 · ×1
+- Windows Mobile 6.5 screenshot · ×1
+- Windows Mobile Device Center · ×1
+- Windows Mobile Team Blog · ×1
+- Windows Mobile for Automotive · ×1
+- Windows Mobile website · ×1
+- Windows Movie Maker · ×1
+- Windows MultiPoint Server · ×1
+- Windows MultiPoint Server "2 · ×1
+- Windows MultiPoint Server 2010 · ×1
+- Windows MultiPoint Server 2011 · ×1
+- Windows MultiPoint Server 2012 · ×1
+- Windows NT · ×1
+- Windows NT 3.5 Server · ×1
+- Windows NT 3.5 Workstation · ×1
+- Windows NT 3.51 Server · ×1
+- Windows NT 3.51 Workstation · ×1
+- Windows NT 4.0 Embedded · ×1
+- Windows NT 4.0 Server · ×1
+- Windows NT 4.0 Server Enterprise · ×1
+- Windows NT 4.0 Terminal Server Edition · ×1
+- Windows NT 4.0 Workstation · ×1
+- Windows NT Embedded 4.0 · ×1
+- Windows NT kernel · ×1
+- Windows Paint · ×1
+- Windows Phone 7 IE with Flash 10.1 support · ×1
+- Windows Phone 7 [ k ] · ×1
+- Windows Phone 7.8 · ×1
+- Windows Phone Store · ×1
+- Windows Phone version history · ×1
+- Windows Photo Gallery · ×1
+- Windows Pocket PC 2000 · ×1
+- Windows Pocket PC 2002 · ×1
+- Windows Polaris · ×1
+- Windows PowerShell · ×1
+- Windows Presentation Foundation · ×1
+- Windows RT 8.1 · ×1
+- Windows Sandbox · ×1
+- Windows Server · ×1
+- Windows Server "8 · ×1
+- Windows Server 2003 R1/SP1 Enterprise/Datacenter · ×1
+- Windows Server 2003 R1/SP1 Standard · ×1
+- Windows Server 2003 R1/SP2 Enterprise/Datacenter · ×1
+- Windows Server 2003 R1/SP2 Standard · ×1
+- Windows Server 2003 R2/SP1 Enterprise/Datacenter · ×1
+- Windows Server 2003 R2/SP1 Standard · ×1
+- Windows Server 2003 RTM Enterprise/Datacenter · ×1
+- Windows Server 2003 RTM Standard/Small Business · ×1
+- Windows Server 2003 RTM Web · ×1
+- Windows Server 2008 Enterprise/Datacenter · ×1
+- Windows Server 2008 R2 Enterprise/Datacenter · ×1
+- Windows Server 2008 R2 Foundation · ×1
+- Windows Server 2008 R2 Web Server/Standard · ×1
+- Windows Server 2008 R2 for Itanium–Based Systems · ×1
+- Windows Server 2008 Web Server/Standard/Small Business · ×1
+- Windows Server 2008 for Itanium–Based Systems · ×1
+- Windows Server 2012 Standard/Datacenter · ×1
+- Windows Server 2016 Datacenter · ×1
+- Windows Server 2016 Essentials · ×1
+- Windows Server 2016 Standard · ×1
+- Windows Server 2019 Datacenter · ×1
+- Windows Server 2019 Essentials · ×1
+- Windows Server 2019 Standard · ×1
+- Windows Server 2019 [ 10 ] · ×1
+- Windows Server 2022 Datacenter · ×1
+- Windows Server 2022 Essentials · ×1
+- Windows Server 2022 Standard · ×1
+- Windows Server 7 · ×1
+- Windows Server Blue · ×1
+- Windows Server Datacenter · ×1
+- Windows Server Enterprise · ×1
+- Windows Server Essentials · ×1
+- Windows Server Essentials [ l ] · ×1
+- Windows Server Foundation · ×1
+- Windows Server IoT 2019 · ×1
+- Windows Server IoT 2022 · ×1
+- Windows Server IoT 2025 · ×1
+- Windows Server Standard · ×1
+- Windows Server Web · ×1
+- Windows Server domain · ×1
+- Windows Server for Itanium-based Systems · ×1
+- Windows Shell · ×1
+- Windows Small Business Server 2003 · ×1
+- Windows Small Business Server 2008 · ×1
+- Windows Small Business Server 2011 Essentials · ×1
+- Windows Small Business Server 2011 Standard · ×1
+- Windows Storage Server · ×1
+- Windows Storage Server 2012 Standard · ×1
+- Windows Storage Server 2012 Workgroup · ×1
+- Windows Store · ×1
+- Windows Terminal · ×1
+- Windows Thin PC · ×1
+- Windows To Go · ×1
+- Windows Unified Data Storage Server · ×1
+- Windows Update · ×1
+- Windows Update site · ×1
+- Windows Vista Business · ×1
+- Windows Vista Business/Enterprise/Ultimate · ×1
+- Windows Vista Enterprise · ×1
+- Windows Vista Home Basic · ×1
+- Windows Vista Home Premium · ×1
+- Windows Vista Media Center Feature Pack 2008 · ×1
+- Windows Vista Starter · ×1
+- Windows Vista Ultimate · ×1
+- Windows Web Server · ×1
+- Windows Web Server 2008 · ×1
+- Windows Write · ×1
+- Windows XP 64-Bit Edition · ×1
+- Windows XP 64-bit Edition · ×1
+- Windows XP Embedded on MSDN · ×1
+- Windows XP Home · ×1
+- Windows XP Home Edition · ×1
+- Windows XP Media Center Edition · ×1
+- Windows XP Media Center Edition 2004 · ×1
+- Windows XP Media Center Edition 2005 · ×1
+- Windows XP Media Center Edition 2005 Update Rollup 2 · ×1
+- Windows XP Professional · ×1
+- Windows XP Professional x64 Edition · ×1
+- Windows XP Service Pack 2 · ×1
+- Windows XP Starter · ×1
+- Windows XP Tablet PC Edition · ×1
+- Windows XP Tablet PC Edition 2005 · ×1
+- Windows for Pen Computing · ×1
+- Windows server core · ×1
+- Windows service · ×1
+- Windows shell · ×1
+- Wine · ×1
+- Wing · ×1
+- Wings · ×1
+- Winternals Software · ×1
+- Wolfpack · ×1
+- Wolverine · ×1
+- Wombat · ×1
+- Wombat ^° · ×1
+- Word for Windows · ×1
+- WordPad · ×1
+- Wordmark of Windows CE · ×1
+- Working state · ×1
+- Written in · ×1
+- XP Pro x64 · ×1
+- Xamarin · ×1
+- Xandr · ×1
+- Xandr AppNexus · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox Activision Blizzard · ×1
+- Xbox Game Studios · ×1
+- Xbox One · ×1
+- Xbox One S · ×1
+- Xbox One X · ×1
+- Xbox Series S · ×1
+- Xbox Series X · ×1
+- Xbox Series X | S · ×1
+- Xbox system software · ×1
+- Xda · ×1
+- Xenix · ×1
+- Xenomai · ×1
+- Xenomai ° · ×1
+- Xenon · ×1
+- Xperia X1 · ×1
+- Xperia X2 · ×1
+- Yamazaki · ×1
+- Yammer · ×1
+- Year · ×1
+- Yukon · ×1
+- Yupi · ×1
+- Zamboni · ×1
+- ZeniMax Media · ×1
+- Zephyr · ×1
+- Zephyr ° · ×1
+- Ziff Davis · ×1
+- Zinc · ×1
+- Zircon · ×1
+- Zune · ×1
+- Zune Marketplace · ×1
+- Zune PC Client · ×1
+- Zurich · ×1
+- ^ = Microkernel · ×1
+- ^Core · ×1
+- ^CwHV · ×1
+- ^wHV · ×1
+- a new shell was provided with Internet Explorer integration · ×1
+- development of Windows Vista · ×1
+- eCos · ×1
+- eXpo · ×1
+- embOS · ×1
+- exFAT · ×1
+- iLoo · ×1
+- iOS · ×1
+- iOS iPadOS · ×1
+- iPadOS · ×1
+- iPhone · ×1
+- iPhone OS · ×1
+- inXile Entertainment · ×1
+- nüvifone M10 · ×1
+- nüvifone M20 · ×1
+- original Pentium · ×1
+- pSOS · ×1
+- seL4 · ×1
+- tablet PCs · ×1
+- threaded SMS · ×1
+- vCard · ×1
+- wHV · ×1
+- watchOS · ×1
+- watchOS bridgeOS · ×1
+- § OS components · ×1
+- § Releases · ×1
+- ° = Open-source software Comparison Category · ×1
+- µ-velOSity ^ · ×1
+- µC/OS · ×1
+- µC/OS ^° · ×1

@@ -1,0 +1,34 @@
+389 items in 1 categories to design/misses/2026-12-07-shape/approximate-nearest-neighbor-index.md; no new items: 0
+npm run bank:index failed:
+
+> nullion@0.14.0-alpha bank:index
+> UPDATE_BANK_INDEX=1 vitest run src/data/bank-index.test.ts
+
+
+ RUN  v5.1.2 /Users/axvon/nullion
+
+ ❯ src/data/bank-index.test.ts (1 test | 1 failed) 9579ms
+   ❯ bank index (1)
+     × bank/index.md is up to date (run `npm run bank:index` after editing a category) 9564ms
+
+ Test Files  1 failed (1)
+      Tests  1 failed (1)
+   Start at  01:36:22
+   Duration  36.52s (transform 61%, tests 29%, import 9%)
+
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./src/data/writing-format" without a file extension (vite.config.ts:5:34). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/data/bank-index.test.ts > bank index > bank/index.md is up to date (run `npm run bank:index` after editing a category)
+TestTimeoutError: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ src/data/bank-index.test.ts:10:3
+
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+

@@ -19,7 +19,7 @@ id: barcode-symbology · domain: everyday-computing · status: draft
 
 ## Race condition
 - High Capacity Color Barcode | HCCB | Microsoft Tag (auto)
-- GS1 DataBar | RSS | Reduced Space Symbology | DataBar14 | DataBar Limited | DataBar Expanded | GS1 DataBar Coupon | RSS-14 | DataBar | GS1 DataBar Omnidirectional | DataBar Omnidirectional (auto)
+- GS1 DataBar | RSS | Reduced Space Symbology | DataBar14 | DataBar Limited | DataBar Expanded | GS1 DataBar Coupon | RSS-14 | DataBar | GS1 DataBar Omnidirectional | DataBar Omnidirectional | GS1 DataBar Stacked (auto)
 
 ## Heisenbug
 - Codablock F | Codablock (auto)
@@ -65,18 +65,17 @@ id: barcode-symbology · domain: everyday-computing · status: draft
 - DataGlyph | Glyphs | DataGlyphs (auto)
 - Patch Code (auto)
 - Facing Identification Mark | FIM (auto)
+- Nintendo e-Reader dot code (auto)
+- Boxing barcode | Boxing (auto)
+- Trioptic Code (auto)
+- SuperCode (auto)
+- VeriCode | Veritec VeriCode (auto)
+- Deutsche Post Leitcode (auto)
+- Deutsche Post Identcode (auto)
+- CPC Binary (auto)
 
 ## Bit Flip
 - KarTrak ACI
 
 ## Inbox
-- Nintendo e-Reader dot code (suggested: heisenbug)
-- Boxing barcode | Boxing (suggested: heisenbug)
-- Trioptic Code (suggested: heisenbug)
-- SuperCode (suggested: heisenbug)
-- VeriCode (suggested: heisenbug)
 - Intacta Code (suggested: heisenbug)
-- Deutsche Post Leitcode (suggested: heisenbug)
-- Deutsche Post Identcode (suggested: heisenbug)
-- CPC Binary (suggested: heisenbug)
-- GS1 DataBar Stacked (suggested: race)

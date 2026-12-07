@@ -1,0 +1,428 @@
+# Missed-guess triage: single-board-computer.md (2026-12-07)
+
+## single-board-computer · Name a single-board computer
+
+- 1000Pads Luigino [ 105 ] (×1): **to the Inbox** (judge unsure) as 1000Pads Luigino [ 105 ] (race): I don't recognise this as a named single-board computer, so it needs review.
+- 24RA (×1): **to the Inbox** (judge unsure) as 24RA (heisenbug): I don't recognise this name, so it needs review.
+- 2AA53-LIFX01 (×1): not an answer: This is an FCC ID for a LIFX smart light, not a single-board computer.
+- 2AC4RVOCOREV1 (×1): **to the Inbox** (judge unsure) as 2AC4RVOCOREV1 (heisenbug): This looks like an FCC ID or model string, and I can't tell which board it refers to.
+- 2AC4RVOCOREV2 (×1): **to the Inbox** (judge unsure) as 2AC4RVOCOREV2 (heisenbug): This looks like an FCC ID or model string, and I can't tell which board it refers to.
+- 2ADVNBPRO-A20 (×1): **to the Inbox** (judge unsure) as 2ADVNBPRO-A20 (heisenbug): This looks like an FCC ID for an A20-based device, and I can't tell whether it is a board.
+- 2AFQA-DB410C (×1): not an answer: This is an FCC ID string, not the board's name.
+- 2AL6KBL-M8821CU1 (×1): not an answer: This is an FCC ID for a Realtek wireless module, not a single-board computer.
+- 2x push buttons, (×1): not an answer: This is a joke or a part description, not a computer.
+- 8devices Carambola 3 FCC ID (×1): **to the Inbox** as 8devices Carambola 3 (leak): Carambola is a real 8devices single-board computer line; the trailing 'FCC ID' is noise.
+- 8devices Kiwi DVK has external images (×1): **to the Inbox** as 8devices Kiwi DVK (race): The 8devices Kiwi is a real development board; the trailing text is page noise.
+- 96Boards Avenger96 has internal images has external images (×1): **to the Inbox** as 96Boards Avenger96 (leak): The Avenger96 is a real 96Boards single-board computer; the trailing text is page noise.
+- 96Boards DragonBoard 410C (×1): **to the Inbox** as 96Boards DragonBoard 410C (leak): The DragonBoard 410C is a real 96Boards single-board computer.
+- 96Boards MediaTek X20 has external images (×1): **to the Inbox** as 96Boards MediaTek X20 (race): The MediaTek X20 is a real 96Boards development board; the trailing text is page noise.
+- 96Boards Stinger96 has internal images has external images (×1): **to the Inbox** as 96Boards Stinger96 (race): The Stinger96 is a real 96Boards single-board computer; the trailing text is page noise.
+- ADI Engineering Coyote has external images (×1): **to the Inbox** as ADI Engineering Coyote (race): The Coyote is a real ADI Engineering single-board computer; the trailing text is page noise.
+- ADI Engineering Pronghorn SBC210 (×1): **to the Inbox** as ADI Engineering Pronghorn SBC210 (race): The Pronghorn SBC210 is a real ADI Engineering single-board computer.
+- ADICUP3028 (×1): **to the Inbox** (judge unsure) as ADICUP3028 (race): This is an Arduino-style evaluation board for a microcontroller, which is borderline under the rules, so it needs review.
+- ADICUP360 (×1): **to the Inbox** (judge unsure) as ADICUP360 (race): This is an Arduino-style evaluation board for a microcontroller, which is borderline under the rules, so it needs review.
+- ADuCM3029 (×1): not an answer: This is a bare microcontroller chip, which the rules exclude.
+- ADuCM360 (×1): not an answer: This is a bare microcontroller chip, which the rules exclude.
+- ALFA Network Pi-WiFi4 has external images (×1): **to the Inbox** (judge unsure) as ALFA Network Pi-WiFi4 has external images (race): I'm not sure whether this is a board or a Wi-Fi add-on, so it needs review.
+- ALFA Network Quad-E4G has external images (×1): not an answer: This is an ALFA 4G LTE router or modem, not a single-board computer.
+- ALFA Network R36M-E4G has external images (×1): not an answer: This is an ALFA 4G LTE router or modem, not a single-board computer.
+- AMD Alchemy DBAu1000 Development Board (×1): **to the Inbox** as AMD Alchemy DBAu1000 (heisenbug): The DBAu1000 is a real Alchemy Au1000 development board, a single-board computer.
+- AMPAK AP6181 (×1): not an answer: A Wi-Fi/Bluetooth module chip, not a single-board computer.
+- AMPAK AP6203BM (×1): not an answer: A Wi-Fi/Bluetooth module chip, not a single-board computer.
+- AMPAK AP6212 (×1): not an answer: A Wi-Fi/Bluetooth module chip, not a single-board computer.
+- ARDBOX [ 155 ] (×1): not an answer: Citation-style page text, not a board name.
+- ARM (×1): not an answer: A processor architecture, not a board.
+- ARM7 (×1): not an answer: A CPU core design, not a board.
+- ARM9 (×1): not an answer: A CPU core design, not a board.
+- ASUS Tinker Board 2S has internal images has external images (×1): **to the Inbox** as ASUS Tinker Board 2S (race): A real ASUS single-board computer; the trailing text is scraped page debris.
+- ASUS Tinker Board FCC ID (×1): the model's name 'ASUS Tinker Board' is already in the bank: A real ASUS single-board computer; the FCC ID suffix is scraped page debris.
+- ASUS Tinker Edge R has internal images has external images (×1): **to the Inbox** as ASUS Tinker Edge R (race): A real ASUS AI single-board computer; the trailing text is scraped page debris.
+- ASUS Tinker Edge T has external images (×1): **to the Inbox** as ASUS Tinker Edge T (race): A real ASUS AI single-board computer; the trailing text is scraped page debris.
+- ATmega328 (×1): not an answer: A bare microcontroller chip, which the prompt excludes.
+- ATmega328P-PU with UNO bootloader (×1): not an answer: A bare microcontroller chip, even with a bootloader, which the prompt excludes.
+- ATmega328PB (×1): not an answer: A bare microcontroller chip, which the prompt excludes.
+- ATmega32U4 (×1): not an answer: A bare microcontroller chip, which the prompt excludes.
+- Abicom Scorpion SC1750 has external images (×1): **to the Inbox** (judge unsure) as Abicom Scorpion SC1750 (heisenbug): I do not recognise this as a specific board, so it needs review.
+- Abicom Scorpion SC300M has external images (×1): **to the Inbox** (judge unsure) as Abicom Scorpion SC300M (heisenbug): I do not recognise this as a specific board, so it needs review.
+- Acme Systems Arietta G25 (×1): **to the Inbox** as Acme Systems Arietta G25 (heisenbug): A real Acme Systems single-board computer built around an Atmel AT91SAM9G25.
+- Acme Systems Arietta G25 has external images (×1): the model's name 'Acme Systems Arietta G25' is **in the Inbox only: still rejected in play**: A real Acme Systems single-board computer; the trailing text is scraped page debris.
+- Acme Systems Fox Board G20 (×1): **to the Inbox** as Acme Systems Fox Board G20 (heisenbug): A real Acme Systems single-board computer built around an Atmel AT91SAM9G20.
+- Adafruit (×1): not an answer: A company name, not a board.
+- Allnet ALL5002 has external images (×1): **to the Inbox** (judge unsure) as Allnet ALL5002 (heisenbug): I do not recognise this as a specific board, so it needs review.
+- Allo Sparky has external images (×1): **to the Inbox** as Allo Sparky (heisenbug): A real Allo single-board computer; the trailing text is scraped page debris.
+- Alpha Networks WMC-AC15 FCC ID (×1): **to the Inbox** (judge unsure) as Alpha Networks WMC-AC15 (heisenbug): I do not recognise this as a single-board computer, so it needs review.
+- Alternator Regulator [ 144 ] (×1): not an answer: Citation-style page text, not a board name.
+- Anaptyx OMW has external images (×1): **to the Inbox** (judge unsure) as Anaptyx OMW (heisenbug): Wiki image-caption residue around a name I cannot place as a single-board computer.
+- Announced (×1): not an answer: A product-status word, not a board name.
+- Arada MaxR-7100 has internal images has external images (×1): **to the Inbox** (judge unsure) as Arada MaxR-7100 (heisenbug): Wiki image-caption residue around a name I cannot confirm as a single-board computer.
+- Arada MaxR-7300 has external images (×1): **to the Inbox** (judge unsure) as Arada MaxR-7300 (heisenbug): Wiki image-caption residue around a name I cannot confirm as a single-board computer.
+- Archived (×1): not an answer: Citation status text, not a board name.
+- Arduino "shield" compatible (×1): not an answer: A descriptive phrase, not a named board.
+- Arduino / Genuino MKR1000 (×1): **to the Inbox** as Arduino MKR1000 (leak): A real Arduino board, sold as Genuino in some markets.
+- Arduino Diecimila [ 59 ] (×1): the model's name 'Arduino Diecimila' is already in the bank: A real Arduino board; the bracketed number is a citation marker.
+- Arduino Due [ 15 ] [ 16 ] (×1): the model's name 'Arduino Due' is already in the bank: A real Arduino board; the bracketed numbers are citation markers.
+- Arduino Microcontroller Processing for Everyone! (×1): not an answer: A book title, not a board.
+- Arduino Projects to Save the World (×1): not an answer: A book title, not a board.
+- Arduino Shield Compatible Propeller Board [ 272 ] (×1): **to the Inbox** (judge unsure) as Arduino Shield Compatible Propeller Board (heisenbug): Likely a Parallax Propeller-based board, but I cannot confirm it as a named board rather than a chip.
+- Arduino Uno WiFi rev 2 [ 3 ] (×1): **to the Inbox** as Arduino Uno WiFi Rev2 (leak): A real Arduino board; the bracketed number is a citation marker.
+- Arduino Uno*Pro Archived 2017-06-23 at the Wayback Machine (×1): not an answer: Wayback Machine citation text, not a board name.
+- Arduino Yún Rev 2 has external images (×1): **to the Inbox** as Arduino Yún Rev 2 (leak): A real Arduino board; the image-caption residue is ignored.
+- Arduino and Kinect Projects (×1): not an answer: A book title, not a board.
+- ArmSoM Sige1 has internal images has external images (×1): **to the Inbox** as ArmSoM Sige1 (heisenbug): A real ArmSoM single-board computer; the image-caption residue is ignored.
+- ArmSoM Sige5 has internal images has external images (×1): **to the Inbox** as ArmSoM Sige5 (heisenbug): A real ArmSoM single-board computer; the image-caption residue is ignored.
+- ArmSoM Sige7 has external images (×1): **to the Inbox** as ArmSoM Sige7 (heisenbug): A real ArmSoM single-board computer; the image-caption residue is ignored.
+- Arndale Board has external images (×1): the model's name 'Arndale Board' is already in the bank: A real Samsung Exynos development board; the image-caption residue is ignored.
+- AsiaRF AP7621-004 Rev. 3 (×1): **to the Inbox** (judge unsure) as AsiaRF AP7621-004 Rev. 3 (heisenbug): A MediaTek-based access-point board that I cannot confirm as a single-board computer.
+- AsiaRF AP7621-004 Rev. 3 has external images (×1): the model's name 'AsiaRF AP7621-004 Rev. 3' is **in the Inbox only: still rejected in play**: A MediaTek-based access-point board that I cannot confirm as a single-board computer.
+- Atmel AT91SAM9G15-EK has external images (×1): **to the Inbox** as Atmel AT91SAM9G15-EK (heisenbug): A real Atmel evaluation board; the image-caption residue is ignored.
+- Atmel AT91SAM9G20-EK has external images (×1): **to the Inbox** as Atmel AT91SAM9G20-EK (heisenbug): A real Atmel evaluation board; the image-caption residue is ignored.
+- Atmel AT91SAM9G35-EK has external images (×1): **to the Inbox** as Atmel AT91SAM9G35-EK (heisenbug): A real Atmel evaluation board; the image-caption residue is ignored.
+- Atmel AT91SAM9M10-G45-EK (×1): **to the Inbox** as Atmel AT91SAM9M10-G45-EK (race): Atmel's AT91SAM9M10-G45 ARM9 evaluation board, a named development board.
+- Atmel AT91SAM9M10-G45-EK has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Atmel AT91SAM9X25-EK has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Atmel AT91SAM9X35-EK has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Auto power source selection circuit (×1): not an answer: A generic circuit description, not a named board.
+- Avnet ZedBoard has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- BASIC (×1): not an answer: A programming language, not a board.
+- BBFUINO (×1): **to the Inbox** (judge unsure) as BBFuino (heisenbug): Possibly a BeagleBone-based Arduino-compatible board, but I cannot confirm it.
+- Banana Pi BPI CanMV-K230D-Zero (×1): **to the Inbox** as Banana Pi BPI-CanMV-K230D-Zero (race): Banana Pi's board based on the Canaan K230 chip, sold with CanMV firmware.
+- Banana Pi BPI F3 has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M1 has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2 Berry has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2 Ultra has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2 Zero has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2 has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2+ has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M2S has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M3 has internal images has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M4 2G has internal images has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M5 has internal images has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M6 has internal images has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI M64 has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI P2 Pro has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI Pro FCC ID (×1): not an answer: A regulatory ID string, not a board name.
+- Banana Pi BPI R1 has external images (×1): not an answer: Page-scrape text appended to a board name, not a name itself.
+- Banana Pi BPI R2 Pro has internal images has external images (×1): **to the Inbox** as Banana Pi BPI-R2 Pro (race): Real Banana Pi router-class single-board computer (Rockchip RK3568); the trailing page text is ignored.
+- Banana Pi BPI R2 has external images (×1): **to the Inbox** as Banana Pi BPI-R2 (race): Real Banana Pi router-class single-board computer (MediaTek MT7623).
+- Banana Pi BPI R3 Mini has external images (×1): **to the Inbox** as Banana Pi BPI-R3 Mini (race): Real Banana Pi router-class single-board computer (MediaTek MT7986).
+- Banana Pi BPI R3 has internal images has external images (×1): **to the Inbox** as Banana Pi BPI-R3 (race): Real Banana Pi router-class single-board computer (MediaTek MT7986).
+- Banana Pi BPI R4 Pro 4E has external images (×1): **to the Inbox** as Banana Pi BPI-R4 Pro 4E (heisenbug): Variant of the real Banana Pi BPI-R4 Pro router board (MediaTek MT7988A).
+- Banana Pi BPI R4 Pro 8X has external images (×1): **to the Inbox** as Banana Pi BPI-R4 Pro 8X (heisenbug): Variant of the real Banana Pi BPI-R4 Pro router board (MediaTek MT7988A).
+- Banana Pi BPI R4 Pro has external images (×1): **to the Inbox** as Banana Pi BPI-R4 Pro (race): Real Banana Pi router-class single-board computer (MediaTek MT7988A).
+- Banana Pi BPI R64 has internal images has external images (×1): **to the Inbox** as Banana Pi BPI-R64 (race): Real Banana Pi router-class single-board computer (MediaTek MT7622).
+- Banana Pi BPI RT2 has external images (×1): **to the Inbox** (judge unsure) as Banana Pi BPI RT2 (heisenbug): Possibly a real Banana Pi board, but I cannot confirm it from memory.
+- Banana Pi BPI RV2 has external images (×1): **to the Inbox** (judge unsure) as Banana Pi BPI RV2 (heisenbug): Possibly a real Banana Pi RISC-V board, but I cannot confirm it from memory.
+- Banana Pi BPI S64 has external images (×1): **to the Inbox** (judge unsure) as Banana Pi BPI S64 (heisenbug): Possibly a real Banana Pi board, but I cannot confirm it from memory.
+- Banana Pi BPI WiFi 6 Mini (×1): **to the Inbox** (judge unsure) as Banana Pi BPI WiFi 6 Mini (heisenbug): Possibly a real Banana Pi board, but I cannot confirm it from memory.
+- Banana Pi BPI WiFi 6 Mini has external images (×1): the model's name 'Banana Pi BPI WiFi 6 Mini' is **in the Inbox only: still rejected in play**: Possibly a real Banana Pi board, but I cannot confirm it from memory; the trailing page text is ignored.
+- Banana Pi BPI-6204 has internal images has external images (×1): **to the Inbox** (judge unsure) as Banana Pi BPI-6204 (heisenbug): Possibly a real Banana Pi board, but I cannot confirm it from memory.
+- Banana Pi BPI-R4-NIC-BE14 (×1): not an answer: A network interface add-on module for the BPI-R4, not a single-board computer.
+- Banana Pi BPI-R4-NIC-iPA-BE19 (×1): not an answer: A network interface add-on module for the BPI-R4, not a single-board computer.
+- Based on non- Atmel processors (×1): not an answer: A descriptive phrase, not a named board.
+- BeagleBoard BeagleV-Fire (×1): **to the Inbox** as BeagleBoard BeagleV-Fire (race): Real RISC-V single-board computer built on the Microchip PolarFire SoC FPGA.
+- BeagleBoard X15 has external images (×1): **to the Inbox** as BeagleBoard X15 (leak): Real TI AM57x-based BeagleBoard single-board computer.
+- BeagleBoard xM has external images (×1): **to the Inbox** as BeagleBoard xM (leak): Real TI OMAP3530-based BeagleBoard single-board computer.
+- BeagleBone AI has internal images has external images (×1): **to the Inbox** as BeagleBone AI (leak): Real TI AM57x-based BeagleBone single-board computer.
+- BeagleBone AI-64 has internal images has external images (×1): **to the Inbox** as BeagleBone AI-64 (race): Real TI AM6442-based BeagleBone single-board computer.
+- BeagleBone Black Wireless (×1): **to the Inbox** as BeagleBone Black Wireless (leak): Real wireless variant of the BeagleBone Black single-board computer.
+- BeagleV-Ahead has internal images has external images (×1): **to the Inbox** as BeagleV-Ahead (race): Real RISC-V single-board computer (T-Head TH1520).
+- Beginning Android ADK with Arduino (×1): not an answer: A book title, not a board.
+- Beginning Arduino Programming (×1): not an answer: This is a book title, not a board.
+- Bluetooth (×1): not an answer: This is a wireless protocol, not a board.
+- Boundary Devices Hydrogen (×1): **to the Inbox** (judge unsure) as Boundary Devices Hydrogen (heisenbug): Boundary Devices makes embedded boards, but I cannot confirm a product line called Hydrogen.
+- Boundary Devices Nitrogen6 VM (×1): **to the Inbox** as Boundary Devices Nitrogen6 VM (heisenbug): The Nitrogen6_VM is a real i.MX6 single-board development board from Boundary Devices.
+- CAN (×1): not an answer: This is a bus protocol, not a board.
+- CAT5 (×1): not an answer: This is a network cable standard, not a board.
+- CC&C CT-9000 (×1): **to the Inbox** (judge unsure) as CC&C CT-9000 (heisenbug): I do not recognise this board, so it goes to a reviewer.
+- CH55xduino (×1): **to the Inbox** (judge unsure) as CH55xduino (heisenbug): This is an Arduino-compatible core for WCH CH55x chips, so it is unclear whether it counts as a board line.
+- CIKU (×1): **to the Inbox** (judge unsure) as CIKU (heisenbug): I do not recognise this name, so it goes to a reviewer.
+- CT ARM (×1): **to the Inbox** (judge unsure) as CT ARM (heisenbug): I do not recognise this name, so it goes to a reviewer.
+- CT UNO (×1): **to the Inbox** (judge unsure) as CT UNO (heisenbug): This may be an Arduino Uno clone, but I cannot confirm it.
+- Calao Systems USB-A9260 has external images (×1): **to the Inbox** as Calao Systems USB-A9260 (heisenbug): The USB-A9260 is a real Calao Systems single-board computer; the trailing text is page debris.
+- Can source 2 A at 5 V and 800 mA at 3.3 V (×1): not an answer: This is a power specification, not a board.
+- Canaduino Uno Bone [ permanent dead link ] (×1): **to the Inbox** (judge unsure) as Canaduino Uno Bone (heisenbug): The bracketed text is page debris, and I cannot verify this board's existence.
+- CodeWarrior (×1): not an answer: This is an IDE, not a board.
+- Coldfire (×1): not an answer: This is a processor family, not a board.
+- Comes with pre-programmed PIC18F4550 with USB bootloader (×1): not an answer: This is page text, not a board name.
+- Comparison of Single-board computers (×1): not an answer: This is an article title, not a board.
+- Compatible with Arduino IDE (×1): not an answer: This is page text, not a board name.
+- Compatible with Arduino Shields (×1): not an answer: This is page text, not a board name.
+- Compex AP-DK03 has external images (×1): **to the Inbox** as Compex AP-DK03 (heisenbug): This is a Compex embedded development kit board; the trailing text is page debris.
+- Compex AP148 has external images (×1): **to the Inbox** as Compex AP148 (heisenbug): The Compex AP148 is a real embedded development board; the trailing text is page debris.
+- Compex AP161 has external images (×1): **to the Inbox** as Compex AP161 (heisenbug): The Compex AP161 is a real embedded development board; the trailing text is page debris.
+- Compex CP01 has internal images has external images (×1): **to the Inbox** (judge unsure) as Compex CP01 (heisenbug): The trailing text is page debris, and I cannot confirm this board.
+- Compex CP03 has internal images has external images (×1): **to the Inbox** (judge unsure) as Compex CP03 (heisenbug): The trailing text is page debris, and I cannot confirm this board.
+- Compex HK01 has external images (×1): **to the Inbox** (judge unsure) as Compex HK01 has external images (heisenbug): I don't recognise a Compex HK01 single-board computer, and the trailing text is page residue.
+- Compex HK01.2 has internal images has external images (×1): **to the Inbox** (judge unsure) as Compex HK01.2 has internal images has external images (heisenbug): I don't recognise a Compex HK01.2 board, and the trailing text is page residue.
+- Compex WP54-6E v6E has external images (×1): not an answer: Compex WP54 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WPJ419 has external images (×1): not an answer: Compex WPJ419 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WPJ563 has external images (×1): not an answer: Compex WPJ563 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WPQ864 has external images (×1): not an answer: Compex WPQ864 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WPQ865 has external images (×1): not an answer: Compex WPQ865 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WPQ873 has external images (×1): not an answer: Compex WPQ873 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Compex WSB419 has internal images has external images (×1): not an answer: Compex WSB419 is a wireless network module, not a single-board computer, and the trailing text is page residue.
+- Controllino (×1): **to the Inbox** as Controllino (leak): CONTROLLINO is an Arduino Mega-based programmable controller board line, which counts as an Arduino board.
+- Cortex-M0+ (×1): not an answer: This is an ARM processor core, a bare microcontroller core rather than a board.
+- Cortex-M3 (×1): not an answer: This is an ARM processor core, a bare microcontroller core rather than a board.
+- CreateSpace (×1): not an answer: CreateSpace is Amazon's self-publishing service, not a computer.
+- Cubietech Cubieboard 2 has external images (×1): **to the Inbox** as Cubieboard2 (race): Cubieboard2 is a real single-board computer by Cubietech, and the trailing text is page residue.
+- Cubietech Cubieboard has external images (×1): the model's name 'Cubieboard' is already in the bank: The original Cubieboard is a real single-board computer by Cubietech, and the trailing text is page residue.
+- Cuteduino (×1): **to the Inbox** (judge unsure) as Cuteduino (heisenbug): I think this may be an Arduino-compatible board, but I can't confirm it.
+- Cypress PSoC 4 Pioneer Kit (×1): **to the Inbox** as CY8CKIT-042 PSoC 4 Pioneer Kit (heisenbug): It is a named development board line for the PSoC 4 microcontroller, comparable to the Arduino boards the prompt accepts.
+- DAC (×1): not an answer: DAC is a digital-to-analog converter, a component rather than a computer board.
+- DAQduino (×1): **to the Inbox** (judge unsure) as DAQduino (heisenbug): I think this may be an Arduino-based data acquisition board, but I can't confirm it.
+- DCC (×1): not an answer: DCC is Digital Command Control, a model railway protocol.
+- DE-9 (×1): not an answer: DE-9 is a D-subminiature connector type.
+- DFRobotShop Rover [ 137 ] (×1): not an answer: This is a robot rover kit with page residue, not a single-board computer.
+- DIP (×1): not an answer: DIP is the dual in-line package form factor for chips.
+- DataFlash (×1): not an answer: DataFlash is Atmel's serial flash memory family.
+- Deciso DEC740 has external images (×1): not an answer: The Deciso DEC740 is a firewall appliance, not a single-board computer, and the trailing text is page residue.
+- Development-environment compatible (×1): not an answer: Table-header fragment, not a board name.
+- Digilent Zybo Z7-10 has external images (×1): **to the Inbox** as Digilent Zybo Z7-10 (race): Real Digilent Zynq development board; the trailing text is scraped page text.
+- Digilent Zybo Z7-20 has external images (×1): **to the Inbox** as Digilent Zybo Z7-20 (race): Real Digilent Zynq development board; the trailing text is scraped page text.
+- Digilent Zybo has external images (×1): **to the Inbox** as Digilent Zybo (race): Real Digilent Zynq development board; the trailing text is scraped page text.
+- Digispark compatible SW/HW (×1): **to the Inbox** as Digispark (race): Real ATtiny85-based Arduino-compatible USB board; the rest is table text.
+- Dimensions 3.56" x 2.24 (×1): not an answer: Board dimensions from page text, not a board name.
+- Dimitech (×1): **to the Inbox** (judge unsure) as Dimitech (heisenbug): Not recognised as a board or product name.
+- EEPROM (×1): not an answer: A memory chip type, not a board.
+- Elektor Platino [ 95 ] universal AVR board (×1): **to the Inbox** as Elektor Platino (heisenbug): Elektor's universal AVR development board; the bracketed reference is page text.
+- Embest SBC-EC9100 has external images (×1): **to the Inbox** (judge unsure) as Embest SBC-EC9100 (heisenbug): Embest makes SBCs, but I cannot confirm this model.
+- Ethernet (×1): not an answer: A networking standard, not a board.
+- Evaluation boards / unbranded boards EASY80920 (×1): **to the Inbox** (judge unsure) as EASY80920 (heisenbug): Cannot confirm this evaluation board name.
+- Evaluation boards / unbranded boards MediaTek MT7622 RFB1 (×1): **to the Inbox** as MediaTek MT7622 RFB1 (heisenbug): MediaTek MT7622 reference development board; the category header is page text.
+- Evaluation boards / unbranded boards MediaTek MT7629 RFB (×1): **to the Inbox** as MediaTek MT7629 RFB (heisenbug): MediaTek MT7629 reference development board; the category header is page text.
+- Evaluation boards / unbranded boards Qualcomm AP161 (×1): **to the Inbox** as Qualcomm AP161 (heisenbug): Qualcomm/Atheros AP161 reference board; the category header is page text.
+- Evaluation boards / unbranded boards Qualcomm DB149 (×1): **to the Inbox** (judge unsure) as Qualcomm DB149 (heisenbug): Cannot confirm this reference board name.
+- Evaluation boards / unbranded boards Ralink V11ST-FE (×1): **to the Inbox** as Ralink V11ST-FE (heisenbug): Ralink V11ST-FE reference board; the category header is page text.
+- Extra pads with standard 0.1 (×1): not an answer: Board-layout fragment from page text, not a board name.
+- FA-DUINO [ 154 ] (×1): **to the Inbox** (judge unsure) as FA-DUINO (heisenbug): Arduino-style board name I cannot confirm.
+- FTDI (×1): not an answer: A USB interface chip company, not a board.
+- Femtoduino [ 180 ] [ dead link ] (×1): **to the Inbox** as Femtoduino (race): Small Arduino-compatible board; the bracketed text is page text.
+- Firefly ROC-RK3328-CC has external images (×1): **to the Inbox** as Firefly ROC-RK3328-CC (leak): Real Rockchip RK3328 single-board computer; the trailing text is page text.
+- Firefly ROC-RK3399-PC has internal images (×1): **to the Inbox** as Firefly ROC-RK3399-PC (leak): Real Rockchip RK3399 single-board computer; the trailing text is page text.
+- Freaduino MEGA2560 [ 80 ] (×1): **to the Inbox** as Freeduino MEGA2560 (leak): Misspelling of the Freeduino Arduino Mega 2560 clone; the bracketed reference is page text.
+- Freeduino Lite v2 [ 184 ] (×1): **to the Inbox** as Freeduino Lite v2 (race): Arduino-compatible Freeduino board; the bracketed reference is page text.
+- Freeduino MaxSerial [ 96 ] (×1): **to the Inbox** as Freeduino MaxSerial (heisenbug): Arduino-compatible board from the Freeduino line; the bracketed number is index noise.
+- Freeduino Serial [ 185 ] (×1): **to the Inbox** as Freeduino Serial (leak): Arduino-compatible board from the Freeduino line; the bracketed number is index noise.
+- Freeduino Through-Hole [ 100 ] (×1): **to the Inbox** as Freeduino Through-Hole (race): Arduino-compatible board from the Freeduino line; the bracketed number is index noise.
+- Freeduino USB Mega 2560 [ 182 ] (×1): **to the Inbox** as Freeduino USB Mega 2560 (race): Arduino Mega 2560-compatible board from the Freeduino line; the bracketed number is index noise.
+- Freescale (×1): not an answer: A semiconductor company, not a board.
+- Freescale Freedom [ 258 ] (×1): **to the Inbox** as Freescale Freedom (race): Freescale's FRDM development board line; the bracketed number is index noise.
+- GLONASS (×1): not an answer: A satellite navigation system, not a board.
+- GNSS (×1): not an answer: A generic term for satellite navigation systems, not a board.
+- GPS (×1): not an answer: A satellite navigation system, not a board.
+- GSTduino (×1): **to the Inbox** (judge unsure) as GSTduino (heisenbug): Possibly an Arduino-compatible board, but I cannot confirm it.
+- Gateworks Ventana GW5100 (×1): **to the Inbox** as Gateworks Ventana GW5100 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5100 has external images (×1): not an answer: Page text artifact, not a board name.
+- Gateworks Ventana GW5200 (×1): **to the Inbox** as Gateworks Ventana GW5200 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5200 has external images (×1): not an answer: Page text artifact, not a board name.
+- Gateworks Ventana GW5300 (×1): **to the Inbox** as Gateworks Ventana GW5300 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5300 has external images (×1): not an answer: Page text artifact, not a board name.
+- Gateworks Ventana GW5310 (×1): **to the Inbox** as Gateworks Ventana GW5310 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5310 has external images (×1): not an answer: Page text artifact, not a board name.
+- Gateworks Ventana GW5400 (×1): **to the Inbox** as Gateworks Ventana GW5400 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5400 has external images (×1): not an answer: Page text artifact, not a board name.
+- Gateworks Ventana GW5410 (×1): **to the Inbox** as Gateworks Ventana GW5410 (heisenbug): Real single-board computer model from the Gateworks Ventana line.
+- Gateworks Ventana GW5410 has external images (×1): not an answer: Page text artifact, not a board name.
+- Getting Started with Arduino (×1): not an answer: A tutorial or document title, not a board.
+- GlobalScale ESPRESSObin v5 (×1): **to the Inbox** as GlobalScale ESPRESSObin v5 (race): Real single-board computer from GlobalScale Technologies, revision 5.
+- GlobalScale ESPRESSObin v5 has external images (×1): not an answer: Page text artifact, not a board name.
+- GlobalScale ESPRESSObin v7 (×1): **to the Inbox** as GlobalScale ESPRESSOBin v7 (race): A named single-board computer by GlobalScale, based on the Marvell Armada 3720.
+- GlobalScale OpenRD Client (×1): **to the Inbox** as GlobalScale OpenRD Client (heisenbug): A named development board from the GlobalScale OpenRD line.
+- GlobalScale OpenRD Ultimate (×1): **to the Inbox** as GlobalScale OpenRD Ultimate (heisenbug): A named development board from the GlobalScale OpenRD line.
+- HAOYU MarsBoard A10 has external images (×1): not an answer: Pasted page text ('has external images') is appended to the board name.
+- IMU (×1): not an answer: An inertial measurement unit is a sensor type, not a board.
+- ISBN (×1): not an answer: An International Standard Book Number, not a computer.
+- Illuminato Genesis [ 101 ] (×1): **to the Inbox** (judge unsure) as Illuminato Genesis [ 101 ] (heisenbug): I don't recognise this name, and the bracketed '[ 101 ]' looks like a citation marker.
+- Integrated 5 V to 3.3 V level shifter (×1): not an answer: A voltage-level circuit description, not a named board.
+- Intel Galileo Board has internal images has external images (×1): not an answer: Pasted page text ('has internal/external images') is appended to the board name.
+- Intel Galileo Gen 2 Board (×1): **to the Inbox** as Intel Galileo Gen 2 (leak): A named Arduino-compatible development board from Intel.
+- Internal oscillator runs at 16 MHz (×1): not an answer: A clock-circuit specification, not a named board.
+- Internet connection via ESP8266 module (×1): not an answer: A description of a connection method, not a named board.
+- Intrinsyc CerfBoard 255 has external images (×1): not an answer: Pasted page text ('has external images') is appended to a real board name.
+- I²C (×1): not an answer: A serial bus protocol, not a board.
+- Kickstarter (×1): not an answer: A crowdfunding platform, not a computer.
+- Kinetis-L (×1): not an answer: A microcontroller chip family, which the prompt excludes.
+- Kontron OSM-S/BL has external images (×1): not an answer: Pasted page text is appended, and the OSM-S is a computer-on-module, not a single-board computer.
+- LB-LINK BL-M8821CU1 (×1): not an answer: A Wi-Fi module part, not a single-board computer.
+- LCPI RV1103 (×1): **to the Inbox** (judge unsure) as LCPI RV1103 (race): RV1103 is a Rockchip chip, which the prompt excludes, and I don't recognise the LCPI name.
+- LCPI RV1103 has internal images has external images (×1): not an answer: Pasted page text is appended to the name.
+- LCPI RV1106 (×1): **to the Inbox** (judge unsure) as LCPI RV1106 (race): RV1106 is a Rockchip chip, which the prompt excludes, and I don't recognise the LCPI name.
+- LCPI RV1106 has internal images has external images (×1): not an answer: Pasted page text is appended to the name.
+- LED indicators for motors directions (×1): not an answer: A description of a feature, not a board.
+- LIFX Module Board FCC ID (×1): not an answer: A regulatory ID phrase, not a single-board computer.
+- Learn Electronics with Arduino (×1): not an answer: A book title, not a board.
+- List of Official Arduino Boards in wikidata (×1): not an answer: A list page or data source, not a board.
+- List of Single-board computers (×1): not an answer: Wikipedia list page title, not a named board.
+- List of Single-board computers/Computers (×1): not an answer: Wikipedia subpage title, not a named board.
+- List of Single-board computers/Development boards (×1): not an answer: Wikipedia subpage title, not a named board.
+- List of Single-board computers/SoM (×1): not an answer: Wikipedia subpage title, not a named board.
+- List of Single-board computers/Wired SBCs (×1): not an answer: Wikipedia subpage title, not a named board.
+- List of Single-board microcontrollers (×1): not an answer: Wikipedia list page title, not a named board.
+- List_of_IoT_devices#Modules_ (×1): not an answer: Wikipedia page anchor, not a named board.
+- List_of_Single-board_computers/Computers (×1): not an answer: Wikipedia page title, not a named board.
+- M82-FWA1012VC (×1): **to the Inbox** (judge unsure) as M82-FWA1012VC (heisenbug): Unrecognised part-number-style name; cannot verify it is a board.
+- MCQ-CCIMX6UL (×1): **to the Inbox** (judge unsure) as MCQ-CCIMX6UL (heisenbug): Looks like a ConnectCore i.MX6UL module code; cannot confirm it is a named board.
+- MCS51 (×1): not an answer: Intel 8051 microcontroller architecture, not a single-board computer.
+- MIPS (×1): not an answer: Processor architecture, not a board.
+- MIPS-M4K (×1): not an answer: MIPS processor core, not a board.
+- MQmaker WiTi Board v2.0 512MB (×1): **to the Inbox** (judge unsure) as MQmaker WiTi Board v2.0 512MB (race): Possibly a real MQmaker development board, but I cannot confirm this variant.
+- MSP430 (×1): not an answer: Texas Instruments microcontroller family, a bare chip.
+- MaxBlitz (×1): **to the Inbox** (judge unsure) as MaxBlitz (heisenbug): Unrecognised name; cannot tell whether it is a board.
+- McGraw-Hill (×1): not an answer: Publisher, not a board.
+- Media related to Arduino compatibles at Wikimedia Commons (×1): not an answer: Wikimedia page text, not a board.
+- Micro-B USB jack for power and/or USB uploading (×1): not an answer: Hardware description of a connector, not a board.
+- Microchip (×1): not an answer: Company name, not a board.
+- Microchip chipKIT Wi-Fire (×1): **to the Inbox** as chipKIT Wi-Fire (race): Real Arduino-compatible PIC32 development board from Digilent and Microchip's chipKIT line.
+- Microcontroller (×1): not an answer: Generic device category, not a named board.
+- Microduino [ 234 ] [ 235 ] (×1): **to the Inbox** as Microduino (race): Real Arduino-compatible development board line; the bracketed numbers are citation markers.
+- More efficient switching power supply with 7-23 V input (×1): not an answer: Circuit description, not a board name.
+- NB1A [ 198 ] (×1): **to the Inbox** (judge unsure) as NB1A [ 198 ] (heisenbug): I don't recognise this as a named single-board computer, so it goes to review.
+- NB2A [ 199 ] (×1): **to the Inbox** (judge unsure) as NB2A [ 199 ] (heisenbug): I don't recognise this as a named single-board computer, so it goes to review.
+- NMEA 0183 (×1): not an answer: It is a GPS/marine data communication standard, not a board.
+- Nano RP2040 Connect [ 51 ] (×1): **to the Inbox** as Arduino Nano RP2040 Connect (leak): It is a real Arduino development board built around the RP2040 chip.
+- Oak Micros om328p [ 201 ] (×1): **to the Inbox** (judge unsure) as Oak Micros om328p [ 201 ] (heisenbug): I'm unsure whether this is a named board from Oak Micros or just the ATmega328P chip name.
+- Omnima MiniEMBWiFi has external images (×1): not an answer: The trailing text is page text, not a board name.
+- On board test with button/LED/trimmer (×1): not an answer: This is a description of a board feature, not a board name.
+- OpenEnergyMonitor emonTx [ 230 ] (×1): **to the Inbox** as OpenEnergyMonitor emonTx (race): It is a real Arduino-based energy monitoring development board.
+- PIC (×1): not an answer: It is a microcontroller family name, not a board.
+- PIC18 (×1): not an answer: It is a bare microcontroller chip family.
+- PIC18F2550 or PIC18F4550 (×1): not an answer: These are bare microcontroller chips, which the prompt excludes.
+- PIC18F4550 (×1): not an answer: This is a bare microcontroller chip, which the prompt excludes.
+- PIC32 (×1): not an answer: It is a microcontroller family, not a board.
+- PIC32MZ (×1): not an answer: This is a bare microcontroller chip family, which the prompt excludes.
+- PICO [ 241 ] (×1): the model's name 'Raspberry Pi Pico' is already in the bank: It is a well-known Raspberry Pi development board, which falls under the accepted line.
+- PJRC (×1): not an answer: It is the company that makes Teensy boards, not a board itself.
+- PWM (×1): not an answer: It is a signalling technique, not a board.
+- Pandauino? (×1): **to the Inbox** (judge unsure) as Pandauino? (heisenbug): I don't recognise this as a named board, so it goes to review.
+- Parallax (×1): not an answer: It is a company name, not a specific board line.
+- Portenta Machine Control [ 160 ] (×1): **to the Inbox** as Arduino Portenta Machine Control (race): It is a real Arduino industrial controller board in the Portenta line.
+- Practical Arduino Engineering (×1): not an answer: It is a book title, not a board.
+- Program loading via USB HID (×1): not an answer: This is a description of a feature, not a board name.
+- Programming Interactivity (×1): not an answer: It is a book title, not a board.
+- Prototyping area to solder components and modules (×1): not an answer: This is a description of a board feature, not a board name.
+- Qualcomm (×1): not an answer: It is a chipmaker name, not a specific board.
+- Qualcomm#Snapdragon (×1): not an answer: Snapdragon is a system-on-chip family rather than a board, and the text contains a page anchor.
+- R. 1.1 (×1): not an answer: Not a recognisable board name.
+- RGB Led (×1): not an answer: A discrete LED component, not a computer board.
+- RGB led (×1): not an answer: A discrete LED component, not a computer board.
+- RISC-V (×1): not an answer: An instruction set architecture, not a board.
+- RP2040 (×1): not an answer: A bare microcontroller chip, which the prompt excludes.
+- RPSMA (×1): not an answer: An RP-SMA connector type, not a board.
+- RRK-WMCAC15 (×1): **to the Inbox** (judge unsure) as RRK-WMCAC15 (heisenbug): Unrecognised product code that may or may not be a board.
+- RainbowBit (×1): **to the Inbox** (judge unsure) as RainbowBit (heisenbug): Unrecognised name that may be an obscure development board.
+- Realtek RTL8723BS Combo Module (×1): not an answer: A Wi-Fi and Bluetooth chip module, not a single-board computer.
+- Redwave RW2458N has external images (×1): not an answer: Page text rather than a board name.
+- Resources in other libraries (×1): not an answer: Page text, not a board name.
+- Resources in your library (×1): not an answer: Page text, not a board name.
+- Reverse polarity and short circuit protection (×1): not an answer: A description of a circuit feature, not a board name.
+- Rhino Mini 328PB [ 243 ] (×1): **to the Inbox** (judge unsure) as Rhino Mini 328PB (heisenbug): Unrecognised Arduino-style board name with a trailing citation marker.
+- RobotDyn (×1): not an answer: A company name, not a specific board line.
+- SAM15x15 (×1): **to the Inbox** (judge unsure) as SAM15x15 (heisenbug): Unrecognised name that could be a module or a bare chip.
+- SD card (×1): not an answer: A storage medium, not a board.
+- SIP (×1): not an answer: A chip packaging style, not a board.
+- SPARC (×1): not an answer: A processor architecture, not a board.
+- SPI (×1): not an answer: A serial bus protocol, not a board.
+- SRAM (×1): not an answer: A memory type, not a board.
+- ST (×1): not an answer: Too ambiguous; it refers to the chipmaker STMicroelectronics, not a board.
+- ST Freeduino Robotics Board (×1): **to the Inbox** (judge unsure) as ST Freeduino Robotics Board (leak): Possibly a real Arduino-compatible robotics controller, but I cannot confirm it.
+- ST1 (×1): not an answer: Not a recognisable board name.
+- STEMpedia (×1): **to the Inbox** (judge unsure) as STEMpedia (heisenbug): I don't recognise this as a named single-board computer or development board line.
+- STM32 (×1): not an answer: This is a microcontroller chip family, which the prompt excludes.
+- SainSmart Mega 2560 [ 79 ] (×1): **to the Inbox** as SainSmart Mega 2560 (race): An Arduino Mega 2560-compatible development board sold by SainSmart, and Arduino boards are accepted.
+- Seeeduino Lotus Cortex-M0+ (×1): **to the Inbox** as Seeeduino Lotus (heisenbug): An Arduino-compatible development board from Seeed Studio, built around a Cortex-M0+ chip.
+- ShieldBuddy TC275 [ 133 ] (×1): **to the Inbox** (judge unsure) as ShieldBuddy TC275 (heisenbug): I'm not certain this is a named board line, though it may be an Infineon TC275-based development board.
+- Single sided with SMD and TH components (×1): not an answer: This is page text describing a board, not the name of one.
+- Single-board computer on Wikipedia (×1): not an answer: This is page text, not the name of a board.
+- Spider Controller [ 213 ] (×1): **to the Inbox** (judge unsure) as Spider Controller (heisenbug): I don't recognise this as a named single-board computer; it may be a 3D-printer controller.
+- TAIJIUINO Due Pro [ 132 ] (×1): **to the Inbox** (judge unsure) as TAIJIUINO Due Pro (heisenbug): I don't recognise this board; it may be an Arduino Due-compatible clone.
+- TFB-1003 (×1): **to the Inbox** (judge unsure) as TFB-1003 (heisenbug): This looks like a model code, and I can't tell whether it names a board.
+- TK4WPJ342 (×1): **to the Inbox** (judge unsure) as TK4WPJ342 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPJ344 (×1): **to the Inbox** (judge unsure) as TK4WPJ344 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPJ428 (×1): **to the Inbox** (judge unsure) as TK4WPJ428 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPJ531 (×1): **to the Inbox** (judge unsure) as TK4WPJ531 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPJ558 (×1): **to the Inbox** (judge unsure) as TK4WPJ558 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPQ618 (×1): **to the Inbox** (judge unsure) as TK4WPQ618 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPQ618HV (×1): **to the Inbox** (judge unsure) as TK4WPQ618HV (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TK4WPQ872 (×1): **to the Inbox** (judge unsure) as TK4WPQ872 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TKZWS2977 (×1): **to the Inbox** (judge unsure) as TKZWS2977 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TLZ-XM9098 (×1): **to the Inbox** (judge unsure) as TLZ-XM9098 (heisenbug): This looks like a part or model code, and I can't tell whether it names a board.
+- TX (×1): not an answer: This is too short and ambiguous to be a named board.
+- TX2-RTL8723BS (×1): not an answer: This names a Realtek Wi-Fi chip, not a single-board computer.
+- Technologic Systems TS-8150-4600 (×1): **to the Inbox** as Technologic Systems TS-8150-4600 (heisenbug): Technologic Systems is a real embedded single-board computer maker, and this is one of its TS-8xxx boards.
+- Technologic Systems TS-8150-4600 has external images (×1): not an answer: This is page text, not the name of a board.
+- Texas Instruments WL18MODGB (×1): not an answer: This is a Wi-Fi and Bluetooth module, not a single-board computer.
+- Texas Instruments WL18MODGI (×1): not an answer: This is a Wi-Fi/Bluetooth module chip, not a single-board computer.
+- UART (×1): not an answer: UART is a serial interface protocol, not a board.
+- UDOO (×1): **to the Inbox** as UDOO (race): UDOO is a named single-board computer line (UDOO Neo, UDOO x86, UDOO Bolt).
+- USB (×1): not an answer: USB is a bus standard, not a board.
+- USB to serial PL2303 instead of Atmega16U2 (×1): not an answer: This is descriptive page text about a chip swap, not a named board.
+- Ultra small board 22 mm x 12 mm (×1): not an answer: This is a generic size description, not a named board.
+- UniElec U7621-06 256M/16M (×1): **to the Inbox** as UniElec U7621-06 (heisenbug): UniElec U7621-06 is a MediaTek MT7621 single-board computer; the memory sizes are variant details.
+- UniElec U7621-06 256M/32M (×1): the model's name 'UniElec U7621-06' is **in the Inbox only: still rejected in play**: UniElec U7621-06 is a MediaTek MT7621 single-board computer; the memory sizes are variant details.
+- UniElec U7621-06 512M/64M (×1): the model's name 'UniElec U7621-06' is **in the Inbox only: still rejected in play**: UniElec U7621-06 is a MediaTek MT7621 single-board computer; the memory sizes are variant details.
+- UniElec U7623-02 has external images (×1): **to the Inbox** as UniElec U7623-02 (heisenbug): UniElec U7623-02 is a real MT7623 single-board computer; the trailing text is scraped page text.
+- Utilize USB Micro-B socket (×1): not an answer: This is a hardware description fragment, not a named board.
+- VIA APC (×1): **to the Inbox** (judge unsure) as VIA APC (heisenbug): VIA APC is a small VIA-platform PC I recognise only vaguely, so I cannot confirm it is a single-board computer.
+- VOB-P3310 (×1): **to the Inbox** (judge unsure) as VOB-P3310 (heisenbug): I do not recognise this model name, so I cannot confirm it.
+- Vonger Electronics VoCore 1 (×1): **to the Inbox** as VoCore 1 (heisenbug): The VoCore 1 is a real tiny Linux single-board computer from Vonger Electronics.
+- Vonger Electronics VoCore 2 Lite (×1): **to the Inbox** as VoCore 2 Lite (heisenbug): The VoCore 2 Lite is a real tiny Linux single-board computer from Vonger Electronics.
+- Vonger Electronics VoCore 2 Lite has external images (×1): the model's name 'VoCore 2 Lite' is **in the Inbox only: still rejected in play**: The VoCore 2 Lite is a real board; the trailing text is scraped page text.
+- Vonger Electronics VoCore 2 Ultimate (×1): **to the Inbox** (judge unsure) as VoCore 2 Ultimate (heisenbug): I am not sure a VoCore 2 Ultimate exists, so I cannot confirm it.
+- WIOT (×1): **to the Inbox** (judge unsure) as WIOT (heisenbug): I do not recognise WIOT as a single-board computer, so I cannot confirm it.
+- WIOT Archived 2014-01-11 at the Wayback Machine (×1): not an answer: The trailing text is a Wayback Machine page artifact, not a board name.
+- WTFDUINO [ 150 ] (×1): **to the Inbox** as WTFduino (heisenbug): WTFduino is an Arduino-compatible board; the bracketed number is a citation artifact.
+- Wandboard PICO-IMX6UL-KIT (×1): **to the Inbox** as Wandboard Pico (race): The Wandboard Pico i.MX6UL kit is a real single-board computer from Wandboard.
+- Wandboard PICO-IMX6UL-KIT has external images (×1): the model's name 'Wandboard Pico' is **in the Inbox only: still rejected in play**: The Wandboard Pico is a real board; the trailing text is scraped page text.
+- Wattuino Nanite [ 238 ] [ 239 ] (×1): **to the Inbox** as Wattuino Nanite (heisenbug): Wattuino Nanite is an Arduino-compatible board; the bracketed numbers are citation artifacts.
+- Wattuino Pro Mini PB [ 240 ] (×1): **to the Inbox** as Wattuino Pro Mini PB (heisenbug): Wattuino Pro Mini PB is an Arduino-compatible board; the bracketed number is a citation artifact.
+- Whisper Node AVR [ 227 ] (×1): **to the Inbox** as Whisper Node AVR (heisenbug): Whisper Node AVR is an Arduino-compatible board; the bracketed number is a citation artifact.
+- Whisper Node LoRa [ 228 ] (×1): **to the Inbox** (judge unsure) as Whisper Node LoRa (heisenbug): I can't confirm this LoRa board's identity; the bracketed citation is page residue.
+- With optional 0.49" OLED (×1): not an answer: Spec-sheet text describing an option, not a board name.
+- XLR8 (×1): **to the Inbox** as XLR8 (heisenbug): An Arduino-compatible board built around the Atmel XMEGA.
+- YCJ-ESPRESSOBIN (×1): **to the Inbox** as ESPRESSObin (leak): A real Globalscale single-board computer; the YCJ prefix is a vendor or listing code.
+- YCJ-MOCHABIN (×1): **to the Inbox** as MOCHAbin (race): A real Globalscale single-board router platform; the YCJ prefix is a vendor or listing code.
+- YourDuinoRoboRED (×1): **to the Inbox** as YourDuino RoboRED (race): An Arduino-compatible board sold by YourDuino.
+- Z64-WL18SBMOD (×1): **to the Inbox** (judge unsure) as Z64-WL18SBMOD (heisenbug): I don't recognise this as a named board; it may be a module or part number.
+- ZB1 [ 229 ] (×1): **to the Inbox** (judge unsure) as ZB1 (heisenbug): I can't confirm ZB1 as a named board; the bracket is citation residue.
+- auto-piloting (×1): not an answer: A generic term, not a board.
+- autonomous (×1): not an answer: A generic adjective, not a board.
+- bootloader (×1): not an answer: A firmware concept, not a board.
+- building automation (×1): not an answer: A field of application, not a board.
+- cite book (×1): not an answer: Wiki citation template text, not a board.
+- copyleft (×1): not an answer: A licensing concept, not a board.
+- dead link (×1): not an answer: Page text, not a board.
+- eDOTcore (×1): **to the Inbox** (judge unsure) as eDOTcore (heisenbug): I can't confirm this as a named board.
+- egnite Ethernut 5 has external images (×1): **to the Inbox** as Ethernut 5 (race): Ethernut 5 is a real Egnite development board; the trailing text is page residue.
+- evive (×1): **to the Inbox** (judge unsure) as evive (heisenbug): I can't confirm evive as a named board.
+- exclusive to the official product (×1): not an answer: Page text, not a board.
+- flash (×1): not an answer: A memory type, not a board.
+- hackerspace (×1): not an answer: A community space, not a board.
+- https://arduinoalternatorregulator.blogspot.com/ (×1): not an answer: A URL, not a board.
+- https://github.com/thomasonw/ATmegaxxM1-C1 (×1): not an answer: A URL to a repository for a bare microcontroller project, not a board.
+- iDuino [ 180 ] [ dead link ] (×1): **to the Inbox** as iDuino (race): iDuino is a real Arduino-compatible board; the bracketed text is page residue.
+- industrial automation (×1): not an answer: A field of application, not a board.
+- industrial controller (×1): not an answer: A generic device category, not a named single-board computer.
+- inertial measurement (×1): not an answer: A sensing concept, not a board.
+- inertial navigation (×1): not an answer: A navigation technique, not a board.
+- link (×1): not an answer: A generic word, not a named board.
+- lithium-ion battery (×1): not an answer: A power component, not a computer.
+- metaboard [ 107 ] (×1): not an answer: Contains a citation marker, so it is page text rather than a name.
+- nVIDIA Jetson TX2 Module (×1): **to the Inbox** as NVIDIA Jetson TX2 module (leak): A named NVIDIA single-board module in the Jetson line.
+- open source (×1): not an answer: A licensing concept, not a board.
+- panStamp (×1): **to the Inbox** as panStamp (race): A named open-source small development board for wireless sensing.
+- permanent dead link (×1): not an answer: Describes a broken web link, not a board.
+- pulse per second (×1): not an answer: A timing signal concept, not a board.
+- screw terminal block for power supply (×1): not an answer: A connector part, not a computer.
+- sdcc (×1): not an answer: The Small Device C Compiler, a software tool rather than a board.
+- solderless breadboard (×1): not an answer: A prototyping tool, not a computer.
+- surface-mount (×1): not an answer: A soldering technique, not a board.
+- surface-mounted (×1): not an answer: A soldering technique, not a board.
+- system on a chip (×1): not an answer: A chip category, not a named board.
+- the original (×1): not an answer: A phrase with no referent.
+- thermopile (×1): not an answer: A thermal sensor, not a computer.
+- ubld.it (×1): **to the Inbox** (judge unsure) as ubld.it (heisenbug): A website domain I do not recognise as a named board line.
+- universal-solder.com (×1): **to the Inbox** (judge unsure) as universal-solder.com (heisenbug): A website domain I do not recognise as a named board line.
+- wearable applications (×1): not an answer: A use case, not a board.
+- x86 (×1): not an answer: An instruction set architecture, not a single-board computer.
+- … further results (×1): not an answer: Not a guess; it is a truncation marker in the list.

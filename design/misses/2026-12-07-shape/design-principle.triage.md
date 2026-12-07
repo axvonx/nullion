@@ -1,0 +1,139 @@
+# Missed-guess triage: design-principle.md (2026-12-07)
+
+## design-principle · Name a software design principle
+
+- Cohesion (×1): **in the Inbox only: still rejected in play until promoted**
+- Coupling (×1): **in the Inbox only: still rejected in play until promoted**
+- About (×1): not an answer: Site navigation text, not a design principle.
+- Actions (×1): not an answer: GitHub feature name, not a design principle.
+- Agile (×1): not an answer: A development methodology, not a software design principle.
+- Anti-Patterns (×1): not an answer: A category of bad practices, not a named design principle.
+- Anti-Patterns * (×1): not an answer: Page text with a stray symbol, not a design principle.
+- Back to top (×1): not an answer: Page navigation text.
+- Backlinks (×1): not an answer: Wiki feature name, not a design principle.
+- Blame (×1): not an answer: Version-control feature name, not a design principle.
+- Blog (×1): not an answer: Site navigation text.
+- Book (×1): not an answer: Generic word, not a design principle.
+- Broken Window Theorem (×1): **to the Inbox** as Broken Windows (race): The Pragmatic Programmer's maxim 'Don't Live with Broken Windows' on code quality, borrowed from criminology.
+- Build with Copilot (×1): not an answer: GitHub marketing text.
+- Business insights (×1): not an answer: Marketing page text.
+- By Industry Healthcare (×1): not an answer: Website navigation text.
+- CC Attribution 4.0 International (×1): not an answer: A software licence, not a design principle.
+- Certifications (×1): not an answer: Website navigation text.
+- Changelog (×1): not an answer: A release-notes document, not a design principle.
+- Code (×1): not an answer: Generic word, not a design principle.
+- Collections (×1): not an answer: GitHub feature name or a data structure, not a design principle.
+- Commons (×1): not an answer: Not a software design principle.
+- Community (×1): not an answer: Website navigation text.
+- Contact (×1): not an answer: Website navigation text.
+- Contexts (×1): not an answer: A fragment of 'Bounded Context', not a named principle on its own.
+- Contribute (×1): not an answer: Website navigation text.
+- Customer Stories (×1): not an answer: Marketing page text.
+- Customer support (×1): not an answer: A business function, not a software design principle.
+- Customize Copilot (×1): not an answer: A GitHub Copilot UI label, not a design principle.
+- Design (×1): not an answer: A generic word, not a named principle.
+- DevOps (×1): not an answer: A culture and practice movement, not a software design principle.
+- Developer articles (×1): not an answer: Page navigation text, not a principle.
+- Discoverability (×1): not an answer: A usability goal from UX literature, not a named guideline for structuring software.
+- Docs (×1): not an answer: Page navigation text, not a principle.
+- Documentation (×1): not an answer: A artifact category, not a design principle.
+- Encapsulation (×1): **to the Inbox** as Encapsulation (npe): A standard object-oriented design principle of hiding internal state behind an interface.
+- English (×1): not an answer: A language name, not a principle.
+- Enterprises (×1): not an answer: Page navigation text, not a principle.
+- Español (×1): not an answer: A language name, not a principle.
+- Events & webinars (×1): not an answer: Page navigation text, not a principle.
+- Everything is a file (×1): **to the Inbox** as Everything is a file (leak): A named Unix design tenet that treats devices and resources as files.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a principle.
+- Fields (×1): not an answer: A generic data term, not a named design principle.
+- Financial services (×1): not an answer: Page navigation text, not a principle.
+- Glossary Terms (×1): not an answer: Page navigation text, not a principle.
+- Glossary Terms * (×1): not an answer: Page navigation text, not a principle.
+- Government (×1): not an answer: Page navigation text, not a principle.
+- Handle text streams (×1): **to the Inbox** (judge unsure) as Handle text streams (heisenbug): Resembles Unix philosophy advice, but I cannot match it to a recognised named principle.
+- Healthcare (×1): not an answer: Page navigation text, not a principle.
+- ISO 9001 (×1): not an answer: A quality management standard, not a software design principle.
+- Imprint (×1): not an answer: Page footer text, not a principle.
+- Insights (×1): not an answer: Page navigation text, not a principle.
+- Integrations (×1): not an answer: A generic term for connecting systems, not a named design principle.
+- Introduction to the Idea (×1): not an answer: Page text or a heading, not a principle.
+- Issues (×1): not an answer: A generic word for bug or issue tracker entries, not a design principle.
+- Java (×1): not an answer: A programming language, not a design principle.
+- Kanban (×1): not an answer: A workflow method for managing work, not a software design principle.
+- LeSS (×1): not an answer: Large-Scale Scrum, an organisational framework rather than a software design principle.
+- Lean SD (×1): not an answer: Lean Software Development is a process philosophy about waste and flow, not a principle for structuring software.
+- Manufacturing (×1): not an answer: A generic industry term, not a design principle.
+- Media Manager (×1): not an answer: A generic software product name, not a design principle.
+- Models (×1): not an answer: A generic term, not a named design principle.
+- Name (×1): not an answer: A generic word, not a design principle.
+- Non-Principles (×1): not an answer: A joke or negation of principles, not a real principle.
+- Non-Principles * (×1): not an answer: A joke or negation of principles, not a real principle.
+- Nonprofits (×1): not an answer: An organisation type, not a design principle.
+- Old revisions (×1): not an answer: Version control history, not a design principle.
+- Other (×1): not an answer: A generic catch-all word, not a design principle.
+- Partners (×1): not an answer: A generic word, not a design principle.
+- Patterns (×1): not an answer: Too generic; design patterns are a related concept, but this is not a named principle.
+- Patterns * (×1): not an answer: Too generic; design patterns are a related concept, but this is not a named principle.
+- Perl (×1): not an answer: A programming language, not a design principle.
+- Playground (×1): not an answer: A generic term for a sandbox environment, not a design principle.
+- Preview (×1): not an answer: A generic word, not a design principle.
+- Pricing (×1): not an answer: A business term, not a design principle.
+- Principles (×1): not an answer: A generic word, not a named design principle.
+- Principles Wiki (×1): not an answer: A website or page name, not a design principle.
+- Privacy (×1): **to the Inbox** (judge unsure) as Privacy (race): Likely a shortened form of Privacy by Design (Cavoukian), but the bare word is not a named principle, so a reviewer should check.
+- Projects (×1): not an answer: A generic word for work units, not a named software design principle.
+- Python (×1): not an answer: A programming language, not a design principle.
+- README (×1): not an answer: A documentation file convention, not a design principle.
+- Raw (×1): not an answer: Not a design principle.
+- Readme (×1): not an answer: A documentation file convention, not a design principle.
+- Refactorings (×1): not an answer: Refactoring is a practice from Fowler's book, not a named design principle.
+- Refactorings * (×1): not an answer: Looks like page text or a markup artifact, not a design principle.
+- Register (×1): not an answer: A generic term or page action, not a design principle.
+- Reload (×1): not an answer: A browser or UI action, not a design principle.
+- Rust (×1): not an answer: A programming language, not a design principle.
+- SAFe (×1): not an answer: Scaled Agile Framework is a process framework, not a software design principle.
+- Scrum (×1): not an answer: An agile process framework, not a software design principle.
+- Security (×1): not an answer: A broad concern, not a named design principle.
+- Security and quality (×1): not an answer: A generic phrase, not a named design principle.
+- See all industries (×1): not an answer: Page navigation text, not a design principle.
+- Show pagesource (×1): not an answer: Page text, not a design principle.
+- Sign up (×1): not an answer: Page text, not a design principle.
+- Sitemap (×1): not an answer: A website page or file, not a design principle.
+- Small and medium teams (×1): not an answer: Page text about team size, not a design principle.
+- Spiral (×1): not an answer: The Spiral model is a software process model, not a design principle.
+- Startups (×1): not an answer: Page text, not a design principle.
+- Status (×1): not an answer: Not a design principle.
+- SysML (×1): not an answer: A systems modelling language, not a design principle.
+- Tags (×1): not an answer: A generic markup or labelling term, not a design principle.
+- Terms (×1): not an answer: A generic word, not a named software design principle.
+- Testing (×1): not an answer: A development practice or activity, not a named design principle.
+- Tools (×1): not an answer: A generic category of software, not a design principle.
+- Training (×1): not an answer: Not a software design principle.
+- V model (×1): not an answer: A software development lifecycle model, not a design principle.
+- V-model (×1): not an answer: A software development lifecycle model, not a design principle.
+- WET (×1): not an answer: A jokey inverse of DRY ('Write Everything Twice'), not a recognised design principle.
+- Wiki (×1): not an answer: A type of website or software, not a design principle.
+- Wish List (×1): not an answer: Not a software design principle.
+- and many more (×1): not an answer: Page text, not an answer.
+- cheatsheets (×1): not an answer: A type of reference resource, not a design principle.
+- description (×1): not an answer: A generic word, not a design principle.
+- event management and coordination (×1): not an answer: A descriptive phrase, not a named design principle.
+- github (×1): not an answer: A code hosting platform, not a design principle.
+- gitignore (×1): not an answer: A Git configuration file, not a design principle.
+- hacktoberfest (×1): not an answer: An open-source event, not a design principle.
+- https://en.wikipedia.org/wiki/Software_development_process (×1): not an answer: A URL to a web page, not a design principle.
+- human computer interaction (×1): not an answer: A research field, not a named software design principle.
+- iluwatar (×1): not an answer: A GitHub username, not a design principle.
+- java-design-patterns.com (×1): not an answer: A website about design patterns, not a principle itself.
+- joeytwiddle (×1): not an answer: A personal name or username, not a design principle.
+- language (×1): not an answer: A generic word, not a design principle.
+- principles (×1): not an answer: A generic plural, not a specific named principle.
+- programming paradigms (×1): not an answer: A category of programming styles, not a design principle.
+- programming-paradigms (×1): not an answer: A category of programming styles, not a design principle.
+- programming-principles (×1): not an answer: A generic category phrase, not a specific named design principle.
+- skip to content (×1): not an answer: Accessibility link text from web pages, not a software design principle.
+- software development methodologies (×1): not an answer: A broad category of process methods, not a named design principle.
+- software development processes (×1): not an answer: A broad category of processes, not a named design principle.
+- software engineering (×1): not an answer: The name of a discipline, not a design principle.
+- title (×1): not an answer: An HTML element or page text, not a design principle.
+- web usability (×1): not an answer: A field of study about user experience, not a named software design principle.
+- webpro / programming-principles (×1): not an answer: A combined path-like string, not a named design principle.

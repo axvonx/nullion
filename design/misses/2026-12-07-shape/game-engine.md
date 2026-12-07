@@ -1,0 +1,337 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## game-engine · Name a game engine
+- 1970s · ×1
+- 1980s · ×1
+- 1990s · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 2D Pixel Perfect Shadows · ×1
+- 3D Game Engine Programming · ×1
+- 3D Game Shaders For Beginners · ×1
+- 3D Math Primer for Graphics and Game Development · ×1
+- A Simple Entity Component System · ×1
+- Actions CI/CD and automation · ×1
+- Activision/Blizzard · ×1
+- Adding Languages to Game Engines · ×1
+- Allegro/SDL-based · ×1
+- Asset / Service / Tool 🆓 · ×1
+- Asset Pipeline / Formats · ×1
+- Awesome Graphics Libraries · ×1
+- Bare Mettle Entertainment · ×1
+- Basic 2D Platformer Physics · ×1
+- Beginner's Guide to Game AI · ×1
+- Bitsquid Development Blog · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C++ Cheat Sheets and Beginner's Guide · ×1
+- CHASM · ×1
+- ChessMax / awesome-game-engines · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Company/Developer · ×1
+- Comparison of Modern Graphics APIs · ×1
+- Complete Guide to Flexbox · ×1
+- Constructive Solid Geometry · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Curse of the Dead the Gods · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- DirectXTutorial.com · ×1
+- Do not share my personal information · ×1
+- Draw SVG rope using JavaScript · ×1
+- EXAPUNKS · ×1
+- Efficient Soft-Edged Shadows · ×1
+- Embedded Scripting Languages · ×1
+- Entity Component Systems · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Every Programmer Should Know · ×1
+- Explore Trending repos · ×1
+- FEZ · ×1
+- FTL · ×1
+- Facepunch.Steamworks · ×1
+- Falling Everything Engine · ×1
+- Fast 2D shadows in Unity · ×1
+- Financial services · ×1
+- Flat and Wireframe Shading · ×1
+- Fluid Simulation on the GPU · ×1
+- Fork 0 · ×1
+- Fork 16 · ×1
+- Fork 31 · ×1
+- Forward Rendering vs. Deferred Rendering · ×1
+- Forward+ Rendering / Tiled Forward Shading · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- GPU Performance for Game Artists · ×1
+- Game Engine Architecture · ×1
+- Game Engine Tracker · ×1
+- Game Engines Awesome Collections · ×1
+- Game Engines with Source · ×1
+- Game Physics from Scratch · ×1
+- Game Programming Patterns · ×1
+- GameDev-Resources · ×1
+- GameFromScratch.com · ×1
+- GameNetworkingSockets · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- Glide Open Source Project · ×1
+- Graphic Engine & Game Engine open source list · ×1
+- Graphical User Interface · ×1
+- Gratuitous Space Battles · ×1
+- HARFANG 3D · ×1
+- How do I perform an xBR or hqx filter in XNA? · ×1
+- How to Become a Game Engine Developer · ×1
+- How to Choose Colors Procedurally · ×1
+- IBM PC · ×1
+- IW 7.0 · ×1
+- IconFontCppHeaders · ×1
+- Imgui-Filebrowser · ×1
+- Implementing a Scripting Engine · ×1
+- Interactive Computer Graphics · ×1
+- Intermediate Graphics Library · ×1
+- Intro to Component-Based Architecture in Games · ×1
+- Intro to Order-Independent Transparency · ×1
+- Jochum Skoglund and Niklas Myrberg · ×1
+- Just a C++ library with a couple of tools; · ×1
+- Justin Ma and Matthew Davis · ×1
+- LGPL-2.0-or-later · ×1
+- LGPL-2.1-or-later · ×1
+- LICENSE · ×1
+- LWJGL · ×1
+- Learning Computer Graphics · ×1
+- Lighthouse3d.com · ×1
+- Limitless Engine · ×1
+- List of C++ UI Libraries · ×1
+- List of Embedded Scripting Languages · ×1
+- List of Eucliden Uniform Tilings · ×1
+- List of Open Source C++ Libraries · ×1
+- MOLEK-SYNTEZ · ×1
+- Making a Verlet Physics Engine · ×1
+- Marc Flury and Brian Gibson · ×1
+- Microsoft MakeCode Arcade · ×1
+- Moderately lightweight and modular; · ×1
+- Monogame.Extended · ×1
+- OGRE · ×1
+- Open 3D · ×1
+- Open Source Games Awesome Collections · ×1
+- Open Source Physics Engines · ×1
+- Our Machinery Blog Archive · ×1
+- Paradox Development Studio · ×1
+- Physically-Based Rendering · ×1
+- Polygon Mesh Processing Library · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- README · ×1
+- RamerDouglasPeucker · ×1
+- Rebel Fork Framework · ×1
+- Refactoring and Design Patterns · ×1
+- Report repository · ×1
+- Resources Learn & Connect Documentation · ×1
+- Retro3DGraphicsCollection · ×1
+- Review of Shader Languages · ×1
+- Riemer's MonoGame Tutorials · ×1
+- Ropes in Contraption Maker · ×1
+- SBcode Three.js Tutorials · ×1
+- SDL · ×1
+- SHENZHEN I/O · ×1
+- SOMA · ×1
+- SWAT 4 · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Signed Distance Field Resources · ×1
+- Small and medium teams · ×1
+- Source Multiplayer Networking · ×1
+- Space-Filling Polyhedron · ×1
+- Specialty Topics Asset Pipeline / Formats · ×1
+- Star 0 · ×1
+- Stemkoski Three.js Examples · ×1
+- Subdivision at Matt's Webcorner · ×1
+- Suitable for 3D games and applications; · ×1
+- Support Customer support · ×1
+- TES 2 · ×1
+- TaleWorlds Entertainment · ×1
+- The Dwarves of Glistenveld · ×1
+- Three.js Discourse Examples · ×1
+- Threex Volumetric Spotlight · ×1
+- Tiny-Process-Library · ×1
+- Tools / Software Awesome Collections · ×1
+- Understanding Perlin Noise · ×1
+- Video Game Assets Audio Assets · ×1
+- WebAR.rocks.faceDepth · ×1
+- WebGL / WebGPU Frameworks · ×1
+- What Every Coder Should Know About Gamma · ×1
+- accelerated graphics hardware · ×1
+- adventure games · ×1
+- aged-title.png · ×1
+- articles · ×1
+- assets · ×1
+- awesome · ×1
+- awesome-game-engine-dev · ×1
+- awesome-game-engines · ×1
+- awesome-list · ×1
+- blah · ×1
+- boraty14 · ×1
+- box3d-wasm · ×1
+- catalog · ×1
+- cgltf · ×1
+- commercial · ×1
+- computer-graphics · ×1
+- cppreference.com · ×1
+- csg.js · ×1
+- ct.js · ×1
+- cubacadabra · ×1
+- custom engine · ×1
+- custom_game_engines · ×1
+- custom_game_engines_small_study · ×1
+- cybereality · ×1
+- dr_libs · ×1
+- drei · ×1
+- egui · ×1
+- egui_dock · ×1
+- egui_tiles · ×1
+- emscripten · ×1
+- engine · ×1
+- engine-list · ×1
+- entity component system · ×1
+- faker-cxx · ×1
+- flexbox · ×1
+- fmod · ×1
+- freeglut · ×1
+- game · ×1
+- game-design · ×1
+- game-development · ×1
+- game-engine-development · ×1
+- game-engine-programming · ×1
+- game-engines · ×1
+- game-frameworks · ×1
+- gamedev-framework · ×1
+- gamedev-tool · ×1
+- gameengine · ×1
+- games · ×1
+- gitattributes · ×1
+- github.com/raysan5/custom_game_engines · ×1
+- github/ workflows · ×1
+- gitignore · ×1
+- glfw · ×1
+- gltfjsx · ×1
+- graphic adventure games · ×1
+- graphics-libraries · ×1
+- h5 · ×1
+- hqx · ×1
+- i18next · ×1
+- image · ×1
+- ioquake3 · ×1
+- irregular-grid · ×1
+- itch.io · ×1
+- jle · ×1
+- jngl · ×1
+- libraries · ×1
+- librg · ×1
+- list · ×1
+- ln · ×1
+- lvgl · ×1
+- mlc_config.json · ×1
+- msdfgen · ×1
+- netcode · ×1
+- nme · ×1
+- nx.js · ×1
+- osu! · ×1
+- osu!framework · ×1
+- osu!lazer · ×1
+- p2.js · ×1
+- p5.js · ×1
+- physically-based rendering · ×1
+- platform · ×1
+- ppy · ×1
+- pre-rendered · ×1
+- programming language · ×1
+- raysan5 · ×1
+- react-three-fiber · ×1
+- remake · ×1
+- resources · ×1
+- screen-space-reflections · ×1
+- sebagamesdev · ×1
+- sfxia · ×1
+- sfxr · ×1
+- shaders · ×1
+- slughorn · ×1
+- smartphones · ×1
+- stb · ×1
+- stb_truetype · ×1
+- stb_vorbis · ×1
+- stevinz · ×1
+- three-billboard-reflection · ×1
+- three-bvh-csg · ×1
+- three-csgmesh · ×1
+- three-d · ×1
+- three-mesh-bvh · ×1
+- three-mesh-ui · ×1
+- three-nebula · ×1
+- three-projected-material · ×1
+- three.ik · ×1
+- tkinter · ×1
+- tools · ×1
+- trinity · ×1
+- tuna · ×1
+- uil · ×1
+- ursina · ×1
+- use-gesture · ×1
+- v8 · ×1
+- vg-renderer · ×1
+- video games · ×1
+- visual novels · ×1
+- vkvg · ×1
+- voxel · ×1
+- voxelizer · ×1
+- w2ui · ×1
+- web browsers · ×1
+- wgpu · ×1
+- wgpu-native · ×1
+- x3dom · ×1
+- yojimbo · ×1
+- zlib · ×1
+- ⭐ dr_libs · ×1
+- ⭐ stb_vorbis · ×1
+- 🆓 sfxr · ×1
+- 🌎 Glide Open Source Project · ×1
+- 🎉 INSTEAD · ×1
+- 🎉 blah · ×1
+- 🎉 box3d-wasm · ×1
+- 🎉 cgltf · ×1
+- 🎉 csg.js · ×1
+- 🎉 ct.js · ×1
+- 🎉 egui_tiles · ×1
+- 🎉 gltfjsx · ×1
+- 🎉 h5 · ×1
+- 🎉 i18next · ×1
+- 🎉 msdfgen · ×1
+- 🎉 nme · ×1
+- 🎉 p5.js · ×1
+- 🎉 react-three-fiber · ×1
+- 🎉 three-mesh-ui · ×1
+- 🎉 three-nebula · ×1
+- 🎉 three-projected-material · ×1
+- 🎉 three.ik · ×1
+- 🎉 trinity · ×1
+- 🎉 tuna · ×1
+- 🎉 uil · ×1
+- 🎉 ursina · ×1
+- 🎉 voxelizer · ×1
+- 🎉 w2ui · ×1
+- 🎉 x3dom · ×1
+- 🎉 yojimbo · ×1
+- 💸 sfxia · ×1
+- 📚 Complete Guide to Grid · ×1
+

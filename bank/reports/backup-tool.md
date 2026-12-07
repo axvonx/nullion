@@ -6,244 +6,70 @@ Counts only rows that also mention: backup, restore, snapshot, disk image, cloni
 
 ## backup-tool
 
-131 candidates; 118 with no evidence.
+15 candidates; 15 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Duplicity ⚠ counts said off-by-one | 6 | 19 | 112 | 1.00 | leak | judge (override) | leak | — |
-| EMC NetWorker ⚠ counts said off-by-one | 23 | 2298 | 4622 | 1.00 | leak | judge (override) | leak | — |
-| System Restore ⚠ counts said off-by-one | 5 | 108 | 44 | 0.96 | leak | judge (override) | leak | — |
-| star ⚠ counts said npe | 1 | 18 | 59 | 0.86 | heisenbug | judge (override) | heisenbug | — |
-| dump | 24 | 5 | 17 | 0.72 | npe | counts | off-by-one | — |
-| Windows Backup and Restore | 2 | 15 | 8 | 0.70 | npe | counts | leak | — |
-| Retrospect ⚠ counts said npe | 0 | 9 | 40 | 0.67 | race | judge (override) | race | — |
-| Cohesity | 0 | 3 | 24 | 0.50 | leak | counts | leak | — |
-| dd | 2 | 0 | 11 | 0.36 | leak | counts | npe | — |
-| tar | 0 | 1 | 7 | 0.30 | off-by-one | judge | off-by-one | — |
-| Backup Manager | 0 | 3 | 1 | 0.25 | heisenbug | judge | heisenbug | — |
-| Back In Time | 0 | 1 | 4 | 0.25 | race | judge | race | — |
-| dar | 1 | 0 | 2 | 0.18 | race | judge | race | — |
-| Time Machine | 0 | 0 | 2 | 0.11 | off-by-one | judge | off-by-one | — |
-| FlyBack | 0 | 1 | 0 | 0.09 | heisenbug | judge | heisenbug | — |
-| Veritas NetBackup | 0 | 0 | 1 | 0.07 | leak | judge | leak | — |
-| mysqldump | 0 | 0 | 1 | 0.07 | leak | judge | leak | — |
-| rsync ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| Clonezilla ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| cpio ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Borg ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Attic | 0 | 0 | 0 | 0.00 | bitflip | pin | race | — |
-| restic ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Bacula ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Veeam ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Acronis True Image ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| duply ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rsnapshot ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Amanda ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Norton Ghost ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Backblaze ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| BackupPC ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Timeshift ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Macrium Reflect ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| pgBackRest ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Partimage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FSArchiver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| AFIO ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kopia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bareos ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Déjà Dup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Vorta ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Pika Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| borgmatic ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| btrbk ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Snapper ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| bup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| rdiff-backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Duplicati ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| backupninja ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| luckyBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Dirvish ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Burp ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tarsnap ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Relax-and-Recover ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mondo Rescue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Partclone ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Redo Rescue ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FOG Project ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Apple Software Restore ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Carbon Copy Cloner ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| CrashPlan ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Carbonite ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Mozy ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Backup Exec ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Commvault ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Rubrik ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| IBM Spectrum Protect ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Arcserve ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| NTBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| WBAdmin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| File History ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Volume Shadow Copy Service ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Proxmox Backup Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Percona XtraBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Barman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Velero ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| mylvmbackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Areca Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Box Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Cobian Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bvckup 2 ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| BackupAssist ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Genie Backup Manager ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SpiderOak ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jungle Disk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| IDrive ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Livedrive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ElephantDrive ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| MSP360 ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| NetVault Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| OpenText Data Protector ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Yosemite Server Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Image for Windows ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Catalogic DPX ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Novabackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| System Center Data Protection Manager ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Kleo Bare Metal Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FastBack ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| KeepVault ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| UrBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| storeBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| FSVS ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| hdup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rdup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| pdumpfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rdumpfs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| rdedup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ccollect ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| reoback ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| KBackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kup Backup System ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Argentum Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Comodo Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Attix5 Online Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Backup Express ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mydumper ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| UDPCast ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SuperDuper! ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| pg_basebackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Casync ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| InMage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| btar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| dds2tar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tonido Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Windows Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| btrfs-backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| SnapRAID ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| consul-backinator ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| zpaq ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dmailer Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| cpdup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dropsuite ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Infinite Disk ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Synology Cloud Station Backup ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Syncovery ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| cdbackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| grsync ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Diino ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| ghbackup ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| pax ⚠ no evidence | 0 | 0 | 1 | 0.00 | heisenbug | judge | heisenbug | — |
+| sarab ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| GoodSync ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Remastersys ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| backuponcd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Windows Home Server ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 
-Counts vs judgement disagreed by more than 1 tier (judgement used, please review): Duplicity (counts said off-by-one, now leak), EMC NetWorker (counts said off-by-one, now leak), Retrospect (counts said npe, now race), System Restore (counts said off-by-one, now leak), star (counts said npe, now heisenbug)
+Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: acronis true image, afio, amanda, apple software restore, arcserve, areca backup, argentum backup, attic, attix5 online backup, back in time, backblaze, backup exec, backup express, backup manager, backupassist, backupninja, backuppc, bacula, bareos, barman, borg, borgmatic, box backup, btar, btrbk, btrfs-backup, bup, burp, bvckup 2, carbon copy cloner, carbonite, casync, catalogic dpx, ccollect, clonezilla, cobian backup, cohesity, commvault, comodo backup, consul-backinator, cpio, crashplan, dar, dd, dds2tar, dirvish, dmailer backup, dump, duplicati, duplicity, duply, déjà dup, elephantdrive, emc networker, fastback, file history, flyback, fog project, fsarchiver, fsvs, genie backup manager, hdup, ibm spectrum protect, icloud backup, idrive, image for windows, inmage, jungle disk, kbackup, keepvault, kleo bare metal backup, kopia, kup backup system, livedrive, luckybackup, macrium reflect, mondo rescue, mozy, msp360, mydumper, mylvmbackup, mysqldump, netvault backup, norton ghost, novabackup, ntbackup, opentext data protector, partclone, partimage, pdumpfs, percona xtrabackup, pg_basebackup, pgbackrest, pika backup, proxmox backup server, rdedup, rdiff-backup, rdumpfs, rdup, redo rescue, relax-and-recover, reoback, rescuezilla, restic, retrospect, rsnapshot, rsync, rubrik, snapper, snapraid, spideroak, star, storebackup, superduper!, system center data protection manager, system restore, tar, tarsnap, time machine, timeshift, tonido backup, udpcast, urbackup, veeam, velero, veritas netbackup, volume shadow copy service, vorta, wbadmin, windows backup, windows backup and restore, yosemite server backup, zpaq
 
-## backup-tool
-_Name a backup tool_
+## Re-source report
 
-Works on my machine:
-- [ ] Bacula
-- [ ] Duplicity
-- [ ] Norton Ghost
-- [ ] Amanda
-- [ ] NTBackup
-- [ ] Tarsnap
-- [ ] other: 
+2026-12-06 23:58 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
 
-Bit Flip:
-- [ ] AFIO
-- [ ] pdumpfs
-- [ ] Casync
-- [ ] Attic
-- [ ] consul-backinator
-- [ ] other: 
+- Answers: 133 -> 148 (15 added). Scope: existing.
+- Head recall (probe of 60): 57 -> 57 playable. Still missed (no source names them; add by hand if they belong): Obnam, VMware Data Protection, ufsdump.
+- Precision on added answers: 10/10 members; tier questionable: grsync.
+- Sources added to the plan: repology:liguros_develop/app-backup, repology:opensuse_leap_15_6/Productivity/Archiving/Backup, repology:rosa_13/Archiving/Backup; scope Main sources written: Backup, Backup software, Online backup services, Unix archivers and compression-related utilities, Free backup software. Note: hand-added plan sources not harvested before: repology:liguros_develop/app-backup, repology:opensuse_leap_15_6/Productivity/Archiving/Backup, repology:rosa_13/Archiving/Backup.
+- Cost: 7 calls, 44,914 tokens in, 39,352 out; 147 s wall (memory 42s, pipeline 71s, names 20s, precision 12s).
 
-```
+### Added, by tier
 
-### Stage timings
+- **Race condition** (7): Dropsuite, Infinite Disk, Synology Cloud Station Backup, Syncovery, GoodSync, Remastersys, Windows Home Server
+- **Heisenbug** (8): pax, cpdup, cdbackup, grsync, Diino, ghbackup, sarab, backuponcd
 
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 7 |
-| harvest | done | 11 |
-| filter | done | 41 |
-| compare | done | 0 |
-| escalate | done | 13 |
-| merge | done | 34 |
-| aliases | done | 43 |
-| recall | failed | 71 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+## Precision sample
 
-## backup-tool
-_Name a backup tool_
-
-Works on my machine:
-- [ ] Bacula
-- [ ] Duplicity
-- [ ] Norton Ghost
-- [ ] Amanda
-- [ ] NTBackup
-- [ ] Tarsnap
-- [ ] other: 
-
-Bit Flip:
-- [ ] AFIO
-- [ ] pdumpfs
-- [ ] Casync
-- [ ] Attic
-- [ ] consul-backinator
-- [ ] other: 
-
-```
-
-### Stage timings
-
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 7 |
-| harvest | done | 11 |
-| filter | done | 41 |
-| compare | done | 0 |
-| escalate | done | 13 |
-| merge | done | 34 |
-| aliases | done | 43 |
-| recall | failed | 26 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+20/20 sampled answers are members (100%); 11/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-06 19:18 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 14/18 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 83/127 (65%); 43 Inbox-only, 1 added to the Inbox; misses: Duplicacy, Obnam, ZBackup, AWS Backup, Azure Backup, Dell EMC Avamar, Druva, Unitrends, Nakivo, AOMEI Backupper, EaseUS T**
+Generated 2026-12-07 00:02 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/backup-tool.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine are PRELIMINARY (Attic; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 126, pass B kept 121 of 836 harvested lines |
+| filter kept | PASS | pass A kept 53, pass B kept 42 of 836 harvested lines |
+| link coverage | PASS | 67/148 answers have an article (67 found now) (45%); score.py looks up the rest itself |
+| head recall (re-source: no drop) | PASS | 57/60 -> 57/60 probe answers playable; misses: Obnam, VMware Data Protection, ufsdump |
+| precision (added answers) | PASS | 10/10 sampled additions are members |
 | obvious coverage | PASS | 33/33 obvious answers accepted; skipped: Windows Backup and Restore (its names match 2 different answers) |
-| head recall | FAIL | head 14/18 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 83/127 (65%); 43 Inbox-only, 1 added to the Inbox; misses: Duplicacy, Obnam, ZBackup, AWS Backup, Azure Backup, Dell EMC Avamar, Druva, Unitrends, Nakivo, AOMEI Backupper, EaseUS Todo Backup, ntfsclone ... (design/recall/backup-tool-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 133 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 14/16 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 77/124 (62%); 34 Inbox-only, 13 added to the Inbox; misses: Obnam, ZBackup, Duplicacy, Druva, NAKIVO Backup & Replication, EaseUS Todo Backup, Ghost for Linux, AOMEI Backupper, Paragon Hard Disk Manager, DriveImage XML, ShadowProtect, ntfsclone ... (design/recall/backup-tool-probe.md) |
+| precision | PASS | 20/20 sampled answers are members (100%), 11/20 with acceptable tier |
+| answer count | PASS | 148 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -251,29 +77,17 @@ Needs a human look:
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 4 | 4 |
+| Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 8 | 8 |
-| Memory leak | 26 | 26 |
-| Race condition | 38 | 38 |
-| Heisenbug | 56 | 56 |
+| Null pointer exception | 39 | 39 |
+| Memory leak | 9 | 9 |
+| Race condition | 17 | 17 |
+| Heisenbug | 80 | 80 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 44.
+Inbox (never accepted in play): 56.
 
-Source gaps (report only, adopting a source is the owner's call): 44 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/backup-tool.md).
-
-### Preliminary picks (confirm or swap)
-
-- **Bit Flip: Attic**: first: BorgBackup began in 2015 as a fork of Attic, Jonas Borgström's deduplicating backup program.
-- **Works on my machine: none**: The famous names (Bacula, Duplicity, Amanda, Norton Ghost, NTBackup) are answers a tech-literate player would type sincerely, and none is known as an in-joke or shibboleth.
-
-Contenders:
-
-- Bit Flip: Tarsnap: other: Colin Percival, a former FreeBSD security officer, created the scrypt key-derivation function to protect Tarsnap's key files.
-- Bit Flip: zpaq: oddity: A ZPAQ archive stores its decompression algorithm as ZPAQL bytecode inside the archive, so future versions of the compressor can still read old archives.
-- Works on my machine: Tarsnap: HN readers bring it up for Colin Percival's picodollar pricing and 'online backups for the truly paranoid', but many would also type it sincerely.
-- Works on my machine: dd: Nicknamed 'disk destroyer' in Unix lore, but most tech-literate players would type it sincerely for imaging.
+Source gaps (report only, adopting a source is the owner's call): 47 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/backup-tool.md).
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -284,20 +98,9 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a backup tool_
 
 Works on my machine:
-- [ ] Bacula
-- [ ] Duplicity
-- [ ] Norton Ghost
-- [ ] Amanda
-- [ ] NTBackup
-- [ ] Tarsnap
 - [ ] other: 
 
 Bit Flip:
-- [ ] AFIO
-- [ ] pdumpfs
-- [ ] Casync
-- [ ] Attic
-- [ ] consul-backinator
 - [ ] other: 
 
 ```
@@ -307,14 +110,25 @@ Bit Flip:
 | stage | status | seconds |
 |---|---|---|
 | plan | done | 7 |
-| harvest | done | 11 |
-| filter | done | 41 |
+| harvest | done | 12 |
+| filter | done | 38 |
 | compare | done | 0 |
-| escalate | done | 13 |
-| merge | done | 34 |
-| aliases | done | 43 |
-| recall | failed | 12 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| escalate | done | 17 |
+| merge | done | 3 |
+| aliases | done | 18 |
+| recall | done | 125 |
+| links | done | 0 |
+| precision | done | 19 |
+| search | done | 2 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:55 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (51): Duplicacy, Obnam, ZBackup, AWS Backup, Azure Backup, Dell EMC Avamar, Druva, Unitrends, NAKIVO Backup & Replication, AOMEI Backupper, EaseUS Todo Backup, ntfsclone, StorageCraft ShadowProtect, Paragon Hard Disk Manager, DriveImage XML, g4l, Windows Server Backup, Sanoid, zfs-auto-snapshot, Arq, Google One Backup, Zoolz, Get Backup Pro, pg_dump, RMAN, mongodump, Mariabackup, WAL-G, WAL-E, VMware Data Protection, vzdump, Kasten K10, MySQL Enterprise Backup, Percona Backup for MongoDB, Litestream, ufsdump, xfsdump, BRU, vdump, fbackup, HashBackup, HYCU, Dell Avamar, Barracuda Backup, Drive SnapShot, ZnapZend, Backupify, Spanning Backup, Medusa for Apache Cassandra, TrilioVault, mksysb.
+- Folded into an existing answer as an alias (2): Previous Versions -> Volume Shadow Copy Service, rdump -> dump.
+- Rejected to design/inbox-rejected/backup-tool.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

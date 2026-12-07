@@ -1,0 +1,228 @@
+{
+ "ANSSI FRP256v1": [
+  {
+   "source": "https://safecurves.cr.yp.to/",
+   "text": "ANSSI FRP256V1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BLS": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "BLS",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BN": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "BN",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Brainpool": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "Brainpool",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://dissect.crocs.fi.muni.cz/",
+   "text": "Brainpool",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Curve25519": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x1C-1D",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Curve448": [
+  {
+   "source": "https://safecurves.cr.yp.to/",
+   "text": "Ed448-Goldilocks",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x1E",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "E-222": [
+  {
+   "source": "https://safecurves.cr.yp.to/",
+   "text": "E-222",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GC256A": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x22",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC256B": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x23",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC256C": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x24",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC256D": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x25",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC512A": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x26",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC512B": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x27",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GC512C": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x28",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KSS": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "KSS",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "M-511": [
+  {
+   "source": "https://safecurves.cr.yp.to/",
+   "text": "M-511",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MNT": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "MNT",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NIST P-224": [
+  {
+   "source": "https://safecurves.cr.yp.to/",
+   "text": "NIST P-224",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NUMS": [
+  {
+   "source": "https://neuromancer.sk/std/",
+   "text": "NUMS",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://dissect.crocs.fi.muni.cz/",
+   "text": "NUMS",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SM2": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x29",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "brainpoolP256r1": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x1A",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "brainpoolP384r1": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x1B",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "secp160k1": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x0F",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "secp160r1": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x10",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "secp160r2": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x11",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "sect163r1": [
+  {
+   "source": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "text": "0x00,0x02",
+   "via": "authority-finds.py (elliptic-curve.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

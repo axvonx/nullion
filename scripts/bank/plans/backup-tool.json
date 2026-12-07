@@ -47,55 +47,73 @@
  ],
  "covers": {
   "file and directory backup tools": [
-   "Category:Free backup software",
-   "Category:Backup software for Linux",
    "Category:Backup software",
+   "Category:Backup software for Linux",
+   "Category:Free backup software",
    "Comparison of backup software",
-   "rosa_13/Archiving/Backup",
    "liguros_develop/app-backup",
-   "opensuse_leap_15_6/Productivity/Archiving/Backup"
+   "opensuse_leap_15_6/Productivity/Archiving/Backup",
+   "rosa_13/Archiving/Backup"
   ],
   "enterprise backup suites and services": [
+   "Category:Backup",
    "Category:Backup software",
    "Category:Free backup software",
    "Comparison of backup software",
-   "List of backup software",
-   "Category:Backup"
+   "List of backup software"
   ],
   "disk imaging and cloning tools": [
+   "Category:Backup software",
    "Category:Disk cloning",
    "Category:Free backup software",
-   "Category:Backup software",
    "Comparison of backup software",
    "rosa_13/Archiving/Backup"
   ],
   "OS-integrated backup and snapshot systems": [
-   "Category:Backup software",
    "Category:Backup",
+   "Category:Backup software",
    "Comparison of backup software",
    "List of backup software",
-   "src/xnu",
-   "src/freebsd"
+   "src/freebsd",
+   "src/xnu"
   ],
   "consumer and cloud backup services": [
-   "Category:Online backup services",
    "Category:Backup software",
+   "Category:Online backup services",
    "Comparison of backup software",
    "List of backup software"
   ],
   "database and VM backup tools": [
+   "Category:Backup",
    "Category:Backup software",
    "Comparison of backup software",
    "List of backup software",
-   "src/postgres",
-   "opensuse_leap_15_6/Productivity/Archiving/Backup"
+   "opensuse_leap_15_6/Productivity/Archiving/Backup",
+   "src/postgres"
   ],
   "classic Unix dump utilities": [
-   "Category:Unix archivers and compression-related utilities",
    "Category:Free backup software",
+   "Category:Unix archivers and compression-related utilities",
+   "kernel",
    "src/freebsd",
-   "src/illumos-gate",
-   "kernel"
+   "src/illumos-gate"
+  ]
+ },
+ "main": {
+  "Backup": [
+   "Category:Backup"
+  ],
+  "Backup software": [
+   "Category:Backup software"
+  ],
+  "Online backup services": [
+   "Category:Online backup services"
+  ],
+  "Unix archivers and compression-related utilities": [
+   "Category:Unix archivers and compression-related utilities"
+  ],
+  "Free backup software": [
+   "Category:Free backup software"
   ]
  }
 }

@@ -1,0 +1,135 @@
+[
+ {
+  "name": "Tinker Board",
+  "aliases": [
+   "Asus Tinker Board"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TI LaunchPad",
+  "aliases": [
+   "Texas Instruments LaunchPad"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IGEPv2",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Arduino Leonardo",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HiFive Unleashed",
+  "aliases": [
+   "SiFive HiFive Unleashed"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Milk-V",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Digilent Arty A7",
+  "aliases": [
+   "Arty A7"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NVIDIA Jetson TX1",
+  "aliases": [
+   "Jetson TX1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Arduino Zero",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Arduino Portenta H7",
+  "aliases": [
+   "Portenta H7"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Terasic DE10-Nano",
+  "aliases": [
+   "DE10-Nano"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Micro-Professor MPF-I",
+  "aliases": [
+   "MPF-1"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nascom 1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ODROID",
+  "aliases": [
+   "odroid-c2",
+   "hardkernel odroid",
+   "odroid xu4"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Tangerine Microtan 65",
+  "aliases": [
+   "Microtan 65",
+   "Microtan"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "NodeMCU",
+  "aliases": [
+   "nodemcu esp8266",
+   "nodemcu devkit"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Jetson AGX Orin",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Nascom",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Raspberry Pi",
+  "aliases": [
+   "RPi",
+   "raspi",
+   "raspberry pi board",
+   "the pi"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "Utilite",
+  "aliases": [
+   "CompuLab Utilite"
+  ],
+  "tier": "Heisenbug"
+ }
+]

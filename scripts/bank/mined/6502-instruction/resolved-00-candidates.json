@@ -1,0 +1,100 @@
+{
+ "6502-instruction": [
+  {
+   "name": "AND",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Core logic op, like EOR"
+  },
+  {
+   "name": "ASL",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Shift op, like ROL"
+  },
+  {
+   "name": "DEC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Memory decrement, like INX"
+  },
+  {
+   "name": "DEX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Register decrement, like INX"
+  },
+  {
+   "name": "DEY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Register decrement, like INX"
+  },
+  {
+   "name": "INC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Memory increment, like INX"
+  },
+  {
+   "name": "INY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Register increment, like INX"
+  },
+  {
+   "name": "ORA",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Core logic op, like EOR"
+  },
+  {
+   "name": "TAX",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Register transfer, like TXS"
+  },
+  {
+   "name": "TAY",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Register transfer, like TXS"
+  },
+  {
+   "name": "TXA",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Register transfer, like TXS"
+  },
+  {
+   "name": "TYA",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Register transfer, like TXS"
+  },
+  {
+   "name": "PHX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "65C02-only push, deep internals"
+  },
+  {
+   "name": "PHY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "65C02-only push, deep internals"
+  },
+  {
+   "name": "PLX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "65C02-only pull, deep internals"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "65C02-only pull, deep internals"
+  }
+ ]
+}

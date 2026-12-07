@@ -1,0 +1,828 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## penetration-testing-tool · Name a penetration testing tool
+- $ CAT · ×1
+- $ Crack · ×1
+- $ Crack-Reporter · ×1
+- $ UnicodeNameMappingGenerator · ×1
+- $ airodump-ng-oui-update · ×1
+- $ appid_detector_builder.sh · ×1
+- $ atk6-extract_networks6 · ×1
+- $ atk6-flood_solicitate6 · ×1
+- $ atk6-passive_discovery6 · ×1
+- $ chromium-headless-shell · ×1
+- $ clang-apply-replacements · ×1
+- $ clang-change-namespace · ×1
+- $ clang-offload-packager · ×1
+- $ closed_source_web_server_fuzz · ×1
+- $ d2j-class-version-switch · ×1
+- $ d2j-dex-recompute-checksum · ×1
+- $ dumpRSAPublicKey · ×1
+- $ firefox-developer-edition-en-us-kbx · ×1
+- $ generic_web_server_fuzz · ×1
+- $ generic_web_server_fuzz2 · ×1
+- $ hURL · ×1
+- $ impacket-DumpNTLMInfo · ×1
+- $ impacket-Get-GPPPassword · ×1
+- $ impacket-GetADComputers · ×1
+- $ impacket-GetADUsers · ×1
+- $ impacket-GetLAPSPassword · ×1
+- $ impacket-GetNPUsers · ×1
+- $ impacket-GetUserSPNs · ×1
+- $ impacket-describeTicket · ×1
+- $ impacket-findDelegation · ×1
+- $ impacket-getArch · ×1
+- $ impacket-getPac · ×1
+- $ impacket-getST · ×1
+- $ impacket-getTGT · ×1
+- $ impacket-goldenPac · ×1
+- $ impacket-karmaSMB · ×1
+- $ impacket-keylistattack · ×1
+- $ impacket-mssqlinstance · ×1
+- $ impacket-raiseChild · ×1
+- $ impacket-registry-read · ×1
+- $ impacket-sambaPipe · ×1
+- $ impacket-ticketConverter · ×1
+- $ kali-check-apt-sources · ×1
+- $ kismet_cap_antsdr_droneid · ×1
+- $ kismet_cap_bladerf_wiphy · ×1
+- $ kismet_cap_catsniffer_zigbee · ×1
+- $ kismet_cap_freaklabs_zigbee · ×1
+- $ kismet_cap_hak5_wifi_coconut · ×1
+- $ kismet_cap_linux_bluetooth · ×1
+- $ kismet_cap_mm8108_halow · ×1
+- $ kismet_cap_nrf_mousejack · ×1
+- $ kismet_cap_radiacode_usb · ×1
+- $ kismet_cap_rz_killerbee · ×1
+- $ kismet_cap_sdr_rtladsb · ×1
+- $ kismet_cap_sdr_rtlaisadsb · ×1
+- $ kismet_cap_serial_radview · ×1
+- $ kismet_cap_sniffle_ble · ×1
+- $ kismet_cap_ubertooth_one · ×1
+- $ kismet_cap_wch_ble_analyzer_pro · ×1
+- $ kismetdb_strip_packets · ×1
+- $ kismetdb_to_cellndjson · ×1
+- $ llvm-PerfectShuffle · ×1
+- $ llvm-bolt-binary-analysis · ×1
+- $ llvm-debuginfo-analyzer · ×1
+- $ llvm-install-name-tool · ×1
+- $ llvm-test-mustache-spec · ×1
+- $ merge-router-config.pl · ×1
+- $ net-snmp-create-v3-user · ×1
+- $ opentaxii-add-api-root · ×1
+- $ opentaxii-add-collection · ×1
+- $ opentaxii-create-account · ×1
+- $ opentaxii-delete-blocks · ×1
+- $ opentaxii-update-account · ×1
+- $ qemu-system-loongarch64 · ×1
+- $ qemu-system-microblaze · ×1
+- $ qemu-system-x86_64-microvm · ×1
+- $ rdesktop-rdpear-helper · ×1
+- $ responder-BrowserListener · ×1
+- $ responder-DHCP_Auto · ×1
+- $ responder-FindSQLSrv · ×1
+- $ responder-Icmp-Redirect · ×1
+- $ responder-MultiRelay · ×1
+- $ responder-RunFinger · ×1
+- $ restfulHarvest · ×1
+- $ svn-mergeinfo-normalizer · ×1
+- $ svn-populate-node-origins-index · ×1
+- $ update-command-not-found · ×1
+- $ web-cache-vulnerability-scanner · ×1
+- $ x86_64-linux-gnu-python2-config · ×1
+- $ x86_64-linux-gnu-python2-dbg-config · ×1
+- ${e.type||""} ${e.value}${e.icon||""} · ×1
+- ACSTIS · ×1
+- AQUATONE · ×1
+- ARIZONA CYBER WARFARE RANGE · ×1
+- ARM · ×1
+- Actions CI/CD and automation · ×1
+- Active Directory and Privilege Escalation · ×1
+- Advanced Penetration Testing by Wil Allsopp · ×1
+- Amazon AWS · ×1
+- Android Hacker's Handbook by Joshua J. Drake et al · ×1
+- Android Hackers Handbook by Joshua J. Drake et al · ×1
+- Anonymity Tools Tor Tools · ×1
+- Anti-virus Evasion Tools · ×1
+- Arch Linux Penetration Tester · ×1
+- Archived Releases · ×1
+- Auto Package Test · ×1
+- Basic Penetration Testing Tools · ×1
+- Blog · ×1
+- Bluesky · ×1
+- Books Malware Analysis Books · ×1
+- Books Penetration Testing Books · ×1
+- Browser Exploitation Framework · ×1
+- Bug Hunter's Diary by Tobias Klein · ×1
+- Bug Tracker · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Businesses By Stage Enterprises · ×1
+- CCC · ×1
+- CERT · ×1
+- CIA Lock Picking Field Operative Training Manual · ×1
+- CISA Known Vulnerabilities Database · ×1
+- Car Hacker's Handbook by Craig Smith · ×1
+- Categories · ×1
+- Check requested tools · ×1
+- Checker · ×1
+- China National Vulnerability Database · ×1
+- Cloud Container Attack Tool · ×1
+- Cloud Platform Attack Tools · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Common Vulnerabilities and Exposures · ×1
+- Community · ×1
+- Community Support · ×1
+- Conferences and Events Asia · ×1
+- Continuous Integration · ×1
+- Cookie Policy · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Courses · ×1
+- Creative Commons Attribution 4.0 International License · ×1
+- D · ×1
+- DEF CON · ×1
+- DEF CON Suggested Reading · ×1
+- DET · ×1
+- Damn Vulnerable Web Application · ×1
+- Data broker and search engine services · ×1
+- Developers Learn Documentation · ×1
+- Discord · ×1
+- DistroWatch.com's Security Category · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docker Bench for Security · ×1
+- Docker for Penetration Testing · ×1
+- Documentation Pages · ×1
+- DomainPasswordSpray · ×1
+- Download / Get Kali · ×1
+- Downloads · ×1
+- Edit this page · ×1
+- Email search and analysis tools · ×1
+- European Union Agency for Network and Information Security · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Exploit Development Tools · ×1
+- Exploit Writing Tutorials · ×1
+- FOCA · ×1
+- Facebook · ×1
+- Facebook Friend List Scraper · ×1
+- File Format Analysis Tools · ×1
+- Fork 44 · ×1
+- Fork 98 · ×1
+- Forums · ×1
+- Frequently Asked Questions · ×1
+- Get Involved · ×1
+- Get Kali · ×1
+- Git Repositories · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitLab · ×1
+- Guide · ×1
+- HITB · ×1
+- HITCON · ×1
+- HOIC · ×1
+- HOPE · ×1
+- HPI-VDB · ×1
+- Hackers to Hackers Conference · ×1
+- Hacking the Xbox by Andrew Huang · ×1
+- HackingThe.cloud · ×1
+- Home · ×1
+- I2P · ×1
+- IDA Pro · ×1
+- Industrial Control and SCADA Systems · ×1
+- Industrial Exploitation Framework · ×1
+- InfoSec § Hacking challenges · ×1
+- Information Security Conferences · ×1
+- Information Security Magazines · ×1
+- Infosec/hacking videos recorded by cooper · ×1
+- Instagram · ×1
+- Installing Flatpak on Kali Linux · ×1
+- Installing Tor Browser on Kali Linux · ×1
+- Installing snapd on Kali Linux · ×1
+- Intentionally Vulnerable Systems · ×1
+- Intentionally Vulnerable Systems as Docker Containers · ×1
+- Interactive Disassembler · ×1
+- Intercepting Web proxies · ×1
+- JCS · ×1
+- JS LOIC · ×1
+- Join Newsletter · ×1
+- Kali Linux Overview · ×1
+- Kali NetHunter Stats · ×1
+- Kali Swag Store · ×1
+- Kali Tools · ×1
+- Kali Tools TOP-100 · ×1
+- Keys to the Kingdom by Deviant Ollam · ×1
+- Known Issues · ×1
+- LOIC · ×1
+- LOLBAS · ×1
+- Linode · ×1
+- Mastodon · ×1
+- Meet The Kali Team · ×1
+- Metadata Anonymization Toolkit · ×1
+- Metadata harvesting and analysis · ×1
+- Microsoft Azure · ×1
+- Microsoft Security Advisories and Bulletins · ×1
+- Microsoft Store · ×1
+- Mirror Location · ×1
+- Mozilla Foundation Security Advisories · ×1
+- Multi-paradigm Frameworks · ×1
+- NST · ×1
+- NVD · ×1
+- Name · ×1
+- National Vulnerability Database · ×1
+- NetHunter · ×1
+- Netsparker Application Security Scanner · ×1
+- Network Mirror · ×1
+- Network Reconnaissance Tools · ×1
+- Network Security Toolkit · ×1
+- Network Tools DDoS Tools · ×1
+- Network Traffic Replay and Editing Tools · ×1
+- Network Vulnerability Scanners · ×1
+- Network Vulnerability Scanners Web Vulnerability Scanners · ×1
+- Network device discovery tools · ×1
+- Network-Tools.com · ×1
+- News · ×1
+- Newsletter · ×1
+- Nmap Network Scanning by Gordon Fyodor Lyon · ×1
+- No Tech Hacking by Johnny Long & Jack Wiles · ×1
+- Node.js Programming by @sindresorhus · ×1
+- Node.js Programming by @vndmtrx · ×1
+- OS Documentation · ×1
+- OSVDB · ×1
+- OWASP · ×1
+- OWASP Mutillidae II Web Pen-Test Practice Application · ×1
+- OWASP WebGoat Project 7.1 docker image · ×1
+- OWASP WebGoat Project 8.0 docker image · ×1
+- OWASP WebGoat Project docker image · ×1
+- Offensive Security Training · ×1
+- Offensive Web Testing Framework · ×1
+- Online Code Samples and Examples · ×1
+- Online Exploit Development Resources · ×1
+- Online Lock Picking Resources · ×1
+- Online Operating Systems Resources · ×1
+- Online Penetration Testing Resources · ×1
+- Online Resources Online Code Samples and Examples · ×1
+- Online Resources Penetration Testing Resources · ×1
+- Open Source Vulnerabilities · ×1
+- Open Sources Intelligence · ×1
+- Open Web Application Security Project · ×1
+- Operating System Distributions · ×1
+- PENTEST-WIKI · ×1
+- PETEP · ×1
+- PTES · ×1
+- Package · ×1
+- Package Tracker · ×1
+- Packages · ×1
+- Partnerships · ×1
+- PeerTube · ×1
+- Penetration Testing Books · ×1
+- Penetration Testing Distributions · ×1
+- Penetration Testing Execution Standard · ×1
+- Penetration Testing Framework · ×1
+- Penetration Testing Report Templates · ×1
+- Penetration Testing Resources · ×1
+- Pentest Collaboration Framework · ×1
+- Practical Lock Picking by Deviant Ollam · ×1
+- Practical Packet Analysis by Chris Sanders · ×1
+- Practical Reverse Engineering by Bruce Dang et al · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Press Pack · ×1
+- Printer Exploitation Toolkit · ×1
+- Privilege Escalation Tools · ×1
+- Privilege Escalation Tools Password Spraying Tools · ×1
+- Professional Penetration Testing by Thomas Wilhelm · ×1
+- Protocol Analyzers and Sniffers · ×1
+- Proxies and Machine-in-the-Middle · ×1
+- Public Pentesting Reports · ×1
+- Python Programming by @svaksha · ×1
+- Python Programming by @vinta · ×1
+- Python tools for penetration testers · ×1
+- README · ×1
+- RID_ENUM · ×1
+- RSS · ×1
+- RTFM · ×1
+- Rawsec's CyberSecurity Inventory · ×1
+- Resources Learn & Connect Documentation · ×1
+- Reverse Engineering Books · ×1
+- Reverse Engineering Reverse Engineering Books · ×1
+- Reverse Engineering Tools · ×1
+- Reverse Engineering for Beginners by Dennis Yurichev · ×1
+- Roppers Academy Training · ×1
+- Ruby Programming by @Sdogruyol · ×1
+- Ruby Programming by @dreikanter · ×1
+- Ruby Programming by @markets · ×1
+- SECUINSIDE · ×1
+- SET · ×1
+- SPARTA · ×1
+- SSH MITM · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security Education Courses · ×1
+- Shellcoding Guides and Tutorials · ×1
+- Sign up · ×1
+- Smart Install Exploitation Tool · ×1
+- Social Engineering Books · ×1
+- Social Engineering Framework · ×1
+- Social Engineering Online Resources · ×1
+- Social Engineering Resources · ×1
+- Social Engineering Social Engineering Books · ×1
+- Social Engineering Tools · ×1
+- Source code repository searching tools · ×1
+- Submitting tools to Kali · ×1
+- Substack · ×1
+- Support Customer support · ×1
+- Support Forum · ×1
+- System Status · ×1
+- T&VS Pentesting Report Template · ×1
+- T50 · ×1
+- The Art of Exploitation by Jon Erickson · ×1
+- The Browser Hacker's Handbook by Wade Alcorn et al · ×1
+- The Browser Hackers Handbook by Wade Alcorn et al · ×1
+- The Hacker Playbook by Peter Kim · ×1
+- The IDA Pro Book by Chris Eagle · ×1
+- The Pentesters Framework · ×1
+- The Shellcoder's Handbook by Chris Anley et al · ×1
+- The Shellcoders Handbook by Chris Anley et al · ×1
+- Toggle navigation Home · ×1
+- Tool Documentation · ×1
+- Tools · ×1
+- Tools Documentation · ×1
+- Tools Installing Flatpak on Kali Linux · ×1
+- Tools Penetration Testing Distributions · ×1
+- Top 100 · ×1
+- Trademark Policy · ×1
+- Transport Layer Security Tools · ×1
+- US-CERT Vulnerability Notes Database · ×1
+- Vagrant · ×1
+- Violent Python by TJ O'Connor · ×1
+- Virus Bulletin Conference · ×1
+- Vulnerability Laboratory · ×1
+- Vulnerability as a service · ×1
+- Vulnerable WordPress Installation · ×1
+- Wallpapers · ×1
+- Web Application Security Assessment Report Template · ×1
+- Web Exploitation Intercepting Web proxies · ×1
+- Web Vulnerability Scanners · ×1
+- Web application and resource analysis tools · ×1
+- Web file inclusion tools · ×1
+- Web path discovery and bruteforcing tools · ×1
+- Web shells and C2 frameworks · ×1
+- Web-accessible source code ripping tools · ×1
+- What Every Browser Knows About You · ×1
+- Windows Credentials Editor · ×1
+- Windows Exploit Suggester · ×1
+- Windows Internals by Mark Russinovich et al · ×1
+- Wordpress Exploit Framework · ×1
+- YARA · ×1
+- ZDI · ×1
+- adaptixc2 $ adaptixclient · ×1
+- adversarial-robustness-toolbox · ×1
+- afflib afflib-tools $ affcat · ×1
+- aflplusplus afl++ $ afl-addseeds · ×1
+- aircrack-ng aircrack-ng $ airbase-ng · ×1
+- airgraph-ng $ airgraph-ng · ×1
+- android-backup-extractor · ×1
+- android-sdk-build-tools-common · ×1
+- android-sdk-meta android-sdk · ×1
+- android-sdk-platform-tools · ×1
+- android-sdk-platform-tools-common · ×1
+- apache2 apache2 $ a2disconf · ×1
+- apt2 · ×1
+- arp-scan $ arp-fingerprint · ×1
+- atomic-operator python3-atomic-operator $ atomic-operator · ×1
+- automater · ×1
+- awesome-industrial-control-system-security · ×1
+- awesome-lockpicking · ×1
+- awesome-malware-analysis § Books · ×1
+- awesome-pcaptools · ×1
+- awesome-reversing · ×1
+- awesome-social-engineering · ×1
+- awesome-vulnerable · ×1
+- azurehound $ AzureHound · ×1
+- backdoor-factory · ×1
+- bbqsql · ×1
+- bdfproxy · ×1
+- bind9-utils $ dnssec-cds · ×1
+- binwalk binwalk $ binwalk · ×1
+- binwalk3 binwalk3 $ binwalk3 · ×1
+- blindelephant · ×1
+- bloodhound.py $ bloodhound-python · ×1
+- bluez-hcidump · ×1
+- bluez-meshd $ mesh-cfgclient · ×1
+- bluez-test-tools $ 6lowpan-tester · ×1
+- bruteforce-salted-openssl · ×1
+- bruteforce-salted-openssl $ · ×1
+- bruteshark $ brutesharkcli · ×1
+- bulk-extractor $ bulk_extractor · ×1
+- bypass-firewall-dns-history · ×1
+- calico calicoctl $ calicoctl · ×1
+- capstone capstone-tool $ cstool · ×1
+- chisel-common-binaries $ · ×1
+- chromium chromium $ chromium · ×1
+- chromium-driver $ chromedriver · ×1
+- chromium-headless-shell $ chromium-headless-shell · ×1
+- chromium-shell $ chromium-shell · ×1
+- ciphey python3-ciphey $ ciphey · ×1
+- cisco-auditing-tool $ CAT · ×1
+- cisco-global-exploiter $ cge.pl · ×1
+- clamav-daemon $ clamconf · ×1
+- clamav-freshclam $ freshclam · ×1
+- clamav-milter $ clamav-milter · ×1
+- clang-format $ clang-format · ×1
+- clang-tools $ amdgpu-arch · ×1
+- clusterd · ×1
+- command-not-found $ command-not-found · ×1
+- computer-security · ×1
+- copy-router-config $ copy-router-config.pl · ×1
+- crack crack $ Crack · ×1
+- crack-md5 $ Crack · ×1
+- creddump · ×1
+- cryptsetup cryptsetup $ cryptdisks_start · ×1
+- cryptsetup-bin $ cryptsetup · ×1
+- cryptsetup-nuke-password · ×1
+- cryptsetup-ssh $ cryptsetup-ssh · ×1
+- cuckoo · ×1
+- cupid-wpa cupid-hostapd $ cupid-hostapd · ×1
+- cupid-wpasupplicant $ cupid-wpa_cli · ×1
+- curlftpfs · ×1
+- datasploit · ×1
+- de4dot · ×1
+- deblaze · ×1
+- default-libmysqlclient-dev · ×1
+- default-mysql-client-core · ×1
+- default-mysql-server-core · ×1
+- dfdatetime python3-dfdatetime · ×1
+- dfwinreg python3-dfwinreg · ×1
+- dislocker dislocker $ dislocker · ×1
+- dnscat2-server $ dnscat2-server · ×1
+- docker pull kalilinux/kali-linux-docker official Kali Linux · ×1
+- docker pull opendns/security-ninjas · ×1
+- docker pull owasp/zap2docker-stable · ×1
+- docker pull pandrew/metasploit · ×1
+- docker pull wpscanteam/wpscan · ×1
+- docker-metasploit · ×1
+- donut-shellcode donut $ donut · ×1
+- dploot python3-dploot $ dploot · ×1
+- dumpsterdiver $ DumpsterDiver · ×1
+- edb-debugger edb-debugger $ edb · ×1
+- enaqx / awesome-pentest · ×1
+- ettercap ettercap-common · ×1
+- ettercap-graphical $ ettercap · ×1
+- ettercap-text-only $ ettercap · ×1
+- evil-winrm-py $ evil-winrm-py · ×1
+- expect expect $ autoexpect · ×1
+- exploitdb-bin-sploits $ exploitdb-bin-sploit · ×1
+- faraday-agent-dispatcher · ×1
+- faraday-agent-dispatcher $ faraday-dispatcher · ×1
+- fimap · ×1
+- findmyhash · ×1
+- firefox-developer-edition-en-us-kbx · ×1
+- firefox-developer-edition-kbx · ×1
+- firefox-security-toolkit · ×1
+- flashrom flashrom $ flashrom · ×1
+- flask-session-cookie-manager2 · ×1
+- flask-session-cookie-manager3 · ×1
+- forensic-artifacts forensic-artifacts · ×1
+- forensics-colorize $ colorize · ×1
+- freeradius freeradius $ checkrad · ×1
+- freeradius-utils $ radclient · ×1
+- freerdp-sdl $ sdl-freerdp · ×1
+- freerdp-shadow-x11 $ freerdp-shadow-cli · ×1
+- freerdp-wayland $ wlfreerdp · ×1
+- freerdp3 freerdp-proxy $ freerdp-proxy · ×1
+- freerdp3-proxy $ freerdp-proxy3 · ×1
+- freerdp3-sdl $ sdl-freerdp3 · ×1
+- freerdp3-shadow-x11 $ freerdp-shadow-cli3 · ×1
+- freerdp3-wayland $ wlfreerdp3 · ×1
+- freerdp3-x11 $ xfreerdp3 · ×1
+- fruitywifi · ×1
+- fwbuilder fwbuilder $ fwb_compile_all · ×1
+- g0tmi1k · ×1
+- gdb-multiarch $ gdb-multiarch · ×1
+- ghost-phisher · ×1
+- github.com/Muhammd/Awesome-Pentest · ×1
+- gitleaks gitleaks $ gitleaks · ×1
+- golang-github-binject-go-donut · ×1
+- golang-github-binject-go-donut-dev · ×1
+- golang-github-gitleaks-gitleaks-dev · ×1
+- golang-github-gocolly-colly-dev · ×1
+- golang-github-ne0nd0g-merlin-agent-dev · ×1
+- golang-github-ne0nd0g-merlin-dev · ×1
+- golang-github-sigstore-cosign-dev · ×1
+- golang-github-sigstore-cosign-v3-dev · ×1
+- golang-github-temoto-robotstxt-dev · ×1
+- golang-github-zonedb-zonedb-dev · ×1
+- golang-k8s-sigs-kustomize-dev · ×1
+- golismero · ×1
+- google-nexus-tools $ nexus-adb · ×1
+- gparted gparted $ gparted · ×1
+- gr-baz · ×1
+- grabber · ×1
+- grokevt $ grokevt-addlog · ×1
+- hackersh · ×1
+- hackrf hackrf $ hackrf_biast · ×1
+- hak5-wifi-coconut $ wifi_coconut · ×1
+- hashcat hashcat $ hashcat · ×1
+- hb-honeypot $ hb-honeypot · ×1
+- hexorbase · ×1
+- hexstrike-ai $ hexstrike_mcp · ×1
+- hivex libhivex-bin $ hivexget · ×1
+- hostapd-mana $ hostapd-mana · ×1
+- hostapd-wpe $ hostapd-wpe · ×1
+- https://github.com/Muhammd/Awesome-Pentest · ×1
+- httrack httrack $ httrack · ×1
+- hydra-gtk · ×1
+- i2c-tools i2c-tools $ ddcmon · ×1
+- iOS Hacker's Handbook by Charlie Miller et al · ×1
+- iOS Hackers Handbook by Charlie Miller et al · ×1
+- impacket python3-impacket $ impacket-netview · ×1
+- impacket-scripts $ impacket-DumpNTLMInfo · ×1
+- intersect · ×1
+- isr-evilgrade $ evilgrade · ×1
+- jboss-autopwn $ jboss-linux · ×1
+- john john $ SIPdump · ×1
+- john-data $ 1password2john · ×1
+- jsql jsql-injection $ jsql · ×1
+- kali-community-wallpapers · ×1
+- kali-community-wallpapers kali-community-wallpapers · ×1
+- kali-defaults kali-defaults $ kali-check-apt-sources · ×1
+- kali-linux-firmware-graphics · ×1
+- kali-meta kali-desktop-core · ×1
+- kali-tools-information-gathering · ×1
+- kali-tools-post-exploitation · ×1
+- kali-tools-reverse-engineering · ×1
+- kali-tools-sniffing-spoofing · ×1
+- kali-tools-social-engineering · ×1
+- kali-tools-vulnerability · ×1
+- kali-tools-windows-resources · ×1
+- kali-wallpapers kali-legacy-wallpapers · ×1
+- kali-wallpapers-community · ×1
+- kali-wallpapers-mobile-2023 · ×1
+- keimpx · ×1
+- killerbee · ×1
+- king-phisher · ×1
+- kismet-capture-antsdr-droneid · ×1
+- kismet-capture-antsdr-droneid $ kismet_cap_antsdr_droneid · ×1
+- kismet-capture-bladerf-wiphy · ×1
+- kismet-capture-bladerf-wiphy $ kismet_cap_bladerf_wiphy · ×1
+- kismet-capture-catsniffer-zigbee · ×1
+- kismet-capture-cell-at $ kismet_cap_cell_at · ×1
+- kismet-capture-cell-diag · ×1
+- kismet-capture-cell-diag $ kismet_cap_cell_diag · ×1
+- kismet-capture-freaklabs-zigbee · ×1
+- kismet-capture-hak5-wifi-coconut · ×1
+- kismet-capture-linux-bluetooth · ×1
+- kismet-capture-linux-bluetooth $ kismet_cap_linux_bluetooth · ×1
+- kismet-capture-linux-wifi · ×1
+- kismet-capture-linux-wifi $ kismet_cap_linux_wifi · ×1
+- kismet-capture-lorapipe $ kismet_cap_lorapipe · ×1
+- kismet-capture-mm8108-halow · ×1
+- kismet-capture-mm8108-halow $ kismet_cap_mm8108_halow · ×1
+- kismet-capture-nrf-51822 · ×1
+- kismet-capture-nrf-51822 $ kismet_cap_nrf_51822 · ×1
+- kismet-capture-nrf-52840 · ×1
+- kismet-capture-nrf-52840 $ kismet_cap_nrf_52840 · ×1
+- kismet-capture-nrf-mousejack · ×1
+- kismet-capture-nrf-mousejack $ kismet_cap_nrf_mousejack · ×1
+- kismet-capture-nxp-kw41z · ×1
+- kismet-capture-nxp-kw41z $ kismet_cap_nxp_kw41z · ×1
+- kismet-capture-radiacode-usb · ×1
+- kismet-capture-radiacode-usb $ kismet_cap_radiacode_usb · ×1
+- kismet-capture-rtl433 $ kismet_cap_sdr_rtl433 · ×1
+- kismet-capture-rtladsb $ kismet_cap_sdr_rtladsb · ×1
+- kismet-capture-rtlais $ kismet_cap_sdr_rtlais · ×1
+- kismet-capture-rtlaisadsb · ×1
+- kismet-capture-rtlaisadsb $ kismet_cap_sdr_rtlaisadsb · ×1
+- kismet-capture-rz-killerbee · ×1
+- kismet-capture-rz-killerbee $ kismet_cap_rz_killerbee · ×1
+- kismet-capture-serial-radview · ×1
+- kismet-capture-serial-radview $ kismet_cap_serial_radview · ×1
+- kismet-capture-sniffle-ble · ×1
+- kismet-capture-sniffle-ble $ kismet_cap_sniffle_ble · ×1
+- kismet-capture-ti-cc-2531 · ×1
+- kismet-capture-ti-cc-2531 $ kismet_cap_ti_cc_2531 · ×1
+- kismet-capture-ti-cc-2540 · ×1
+- kismet-capture-ti-cc-2540 $ kismet_cap_ti_cc_2540 · ×1
+- kismet-capture-ubertooth-one · ×1
+- kismet-capture-ubertooth-one $ kismet_cap_ubertooth_one · ×1
+- kismet-capture-usbwifi $ kismet_cap_usbwifi · ×1
+- kismet-capture-wch-ble-analyzer-pro · ×1
+- kismet-logtools $ kismetdb_clean · ×1
+- kismet-plugins $ kismet_discovery · ×1
+- krackattacks-scripts · ×1
+- kustomize golang-k8s-sigs-kustomize-dev · ×1
+- libc-devtools $ memusage · ×1
+- libc-gconv-modules-extra · ×1
+- libclamav-dev $ clamav-config · ×1
+- libcurl4-gnutls-dev $ curl-config · ×1
+- libcurl4-openssl-dev $ curl-config · ×1
+- libdevmapper-event1.02.1 · ×1
+- libewf ewf-tools $ ewfacquire · ×1
+- libfreefare-bin · ×1
+- libfreerdp-server-proxy3-3 · ×1
+- libfreerdp-shadow-subsystem3-3 · ×1
+- libimage-exiftool-perl $ exiftool · ×1
+- libnfc · ×1
+- libnfc-bin · ×1
+- libparted-fs-resize0-udeb · ×1
+- libpython2-dbg $ x86_64-linux-gnu-python2-dbg-config · ×1
+- libpython2-dev $ x86_64-linux-gnu-python2-config · ×1
+- libsmali-java $ baksmali · ×1
+- libwin-hivex-perl $ hivexregedit · ×1
+- ligolo-ng $ ligolo-agent · ×1
+- ligolo-ng-common-binaries $ · ×1
+- linux-exploit-suggester $ · ×1
+- linux-exploit-suggester.sh · ×1
+- llvm-defaults clang $ clang · ×1
+- llvm-tools $ FileCheck · ×1
+- local-php-security-checker · ×1
+- lvm2 dmeventd $ dmeventd · ×1
+- mana-toolkit · ×1
+- mcp-kali-server $ kali-server-mcp · ×1
+- mercurial mercurial $ chg · ×1
+- mercurial-common $ hg-ssh · ×1
+- merlin golang-github-ne0nd0g-merlin-dev · ×1
+- merlin-agent $ merlin-agent · ×1
+- merlin-agent golang-github-ne0nd0g-merlin-agent-dev · ×1
+- merlin-server $ merlinserver · ×1
+- metasploit-framework $ msf-egghunter · ×1
+- mfcuk · ×1
+- mfoc · ×1
+- mfterm · ×1
+- miranda · ×1
+- miredo-server $ miredo-server · ×1
+- mitmf · ×1
+- msitools gir1.2-libmsi-1.0 · ×1
+- multiforcer $ multiforcer · ×1
+- mysql-defaults default-libmysqlclient-dev · ×1
+- name-that-hash $ name-that-hash · ×1
+- ncurses-hexedit $ hexeditor · ×1
+- neighbor-cache-fingerprinter · ×1
+- neofetch · ×1
+- neopi · ×1
+- net-snmp libnetsnmptrapd45 · ×1
+- netcat netcat-traditional $ nc.traditional · ×1
+- netsniff-ng $ astraceroute · ×1
+- netw-ib-ox-ag netwag $ netwag · ×1
+- network-app-stress-tester · ×1
+- nfs-kernel-server $ exportfs · ×1
+- nfs-utils libnfsidmap-dev · ×1
+- nfspy · ×1
+- o-saft · ×1
+- oclgausscrack $ gausscombinator · ×1
+- offsec-courses offsec-awae · ×1
+- openssh openssh-client $ scp · ×1
+- openssh-common $ ssh-keygen · ×1
+- openssh-ssh1 openssh-client-ssh1 $ scp1 · ×1
+- opentaxii opentaxii $ opentaxii-add-api-root · ×1
+- ophcrack ophcrack $ ophcrack · ×1
+- ophcrack-cli $ ophcrack-cli · ×1
+- osrframework $ alias_generator · ×1
+- passdetective $ PassDetective · ×1
+- passing-the-hash $ pth-curl · ×1
+- passivedns-client · ×1
+- patchleaks $ PatchLeaks · ×1
+- pdgmail · ×1
+- peass-ng peass $ linpeas · ×1
+- peepdf · ×1
+- penetration-testing · ×1
+- php-cgi $ php-cgi.default · ×1
+- php-defaults libapache2-mod-php · ×1
+- php-dev $ php-config.default · ×1
+- php-phpdbg $ phpdbg.default · ×1
+- php-vulnerability-hunter · ×1
+- plecost · ×1
+- powerfuzzer · ×1
+- powershell-empire $ powershell-empire · ×1
+- proxmark3 proxmark3 $ proxmark3 · ×1
+- proxychains-ng libproxychains4 · ×1
+- proxychains4 $ proxychains4 · ×1
+- proxystrike · ×1
+- pskracker pskracker $ pskracker · ×1
+- pull request · ×1
+- pyinstaller pyinstaller $ pyi-archive_viewer · ×1
+- pyinstaller-hooks-contrib · ×1
+- pyrit · ×1
+- python-defaults libpython-all-dbg · ×1
+- python-faraday faraday $ faraday · ×1
+- python-google-streetview · ×1
+- python-is-python3 $ pydoc · ×1
+- python-pip python3-pip $ pip · ×1
+- python-search-engine-parser · ×1
+- python-virtualenv python3-virtualenv $ virtualenv · ×1
+- python2-dbg $ python2-dbg · ×1
+- python2-dev $ python2-config · ×1
+- python2-google-streetview · ×1
+- python2-minimal $ pyclean · ×1
+- python3-kismetcapturefreaklabszigbee · ×1
+- python3-kismetcapturertl433 · ×1
+- python3-kismetcapturertladsb · ×1
+- python3-plaso $ plaso-image_export · ×1
+- python3-samba $ samba-gpupdate · ×1
+- python3-wsgidav $ wsgidav · ×1
+- pyv8 · ×1
+- qemu-guest-agent $ qemu-ga · ×1
+- qemu-system-arm $ qemu-system-aarch64 · ×1
+- qemu-system-common $ qemu-pr-helper · ×1
+- qemu-system-mips $ qemu-system-mips · ×1
+- qemu-system-misc $ qemu-system-alpha · ×1
+- qemu-system-modules-opengl · ×1
+- qemu-system-modules-spice · ×1
+- qemu-system-ppc $ qemu-system-powerpc · ×1
+- qemu-system-riscv $ qemu-system-riscv32 · ×1
+- qemu-system-s390x $ qemu-system-s390x · ×1
+- qemu-system-sparc $ qemu-system-sparc · ×1
+- qemu-user $ qemu-aarch64 · ×1
+- quark-engine $ freshquark · ×1
+- radare2 libradare2-6.0.0t64 · ×1
+- recoverjpeg $ recoverjpeg · ×1
+- registry-tools $ regdiff · ×1
+- requests python-requests-doc · ×1
+- rfidiot · ×1
+- rifiuti2 $ rifiuti-vista · ×1
+- rizin-cutter librizin-cutter-dev · ×1
+- robotstxt $ robots.txt-check · ×1
+- robotstxt golang-github-temoto-robotstxt-dev · ×1
+- routerkeygenpc $ routerkeygen · ×1
+- routersploit $ routersploit · ×1
+- rtlsdr-scanner · ×1
+- ruby-pedump $ pedump-ruby · ×1
+- samba-common-bin $ dbwrap_tool · ×1
+- samba-testsuite $ gentest · ×1
+- sandi · ×1
+- sandsifter · ×1
+- scapy python3-scapy $ scapy · ×1
+- secure-socket-funneling-windows-binaries · ×1
+- sendemail $ sendEmail · ×1
+- sleuthkit libsleuthkit-java · ×1
+- slimtoolkit $ slim-sensor · ×1
+- smartphone-pentest-framework · ×1
+- sniffjoke $ sj-commit-results · ×1
+- snmpd $ net-snmp-create-v3-user · ×1
+- snort snort $ appid_detector_builder.sh · ×1
+- sparrow-wifi $ sparrow-wifi · ×1
+- sparta · ×1
+- spectools · ×1
+- sprayingtoolkit $ atomizer · ×1
+- sslcaudit · ×1
+- sslstrip · ×1
+- starkiller · ×1
+- steghide steghide $ steghide · ×1
+- stunnel stunnel $ stunnel · ×1
+- subversion libapache2-mod-svn · ×1
+- subversion-tools $ fsfs-access-map · ×1
+- tcpflow tcpflow $ tcpflow · ×1
+- tdb-tools $ tdbbackup.tdbtools · ×1
+- testdisk photorec $ fidentify · ×1
+- tftp-hpa tftp-hpa $ tftp · ×1
+- thc-ipv6 $ atk6-address6 · ×1
+- theharvester $ restfulHarvest · ×1
+- this guidance · ×1
+- tightvnc tightvncpasswd $ tightvncpasswd · ×1
+- tightvncserver $ Xtightvnc · ×1
+- tinfoleak · ×1
+- travispy · ×1
+- u3-pwn · ×1
+- ua-tester · ×1
+- ubertooth $ ubertooth-afh · ×1
+- ubertooth libubertooth-dev · ×1
+- ubertooth-firmware-source · ×1
+- uhd-host $ rfnoc_image_builder · ×1
+- ultimate-facebook-scraper · ×1
+- unix-privesc-check · ×1
+- unrar-nonfree libunrar-dev · ×1
+- util-linux bsdextrautils $ col · ×1
+- util-linux-extra $ addpart · ×1
+- vboot-kernel-utils $ futility · ×1
+- vboot-utils $ chromeos-tpm-recovery · ×1
+- vfeed · ×1
+- vim-gui-common $ gvimtutor · ×1
+- volafox · ×1
+- volatility · ×1
+- volatility / volatility3 · ×1
+- volatility3 · ×1
+- web-cache-vulnerability-scanner · ×1
+- web-cache-vulnerability-scanner $ wcvs · ×1
+- webhandler · ×1
+- what-is-python python-dev-is-python3 $ pdb · ×1
+- wifipumpkin3 $ captiveflask · ×1
+- wifitap · ×1
+- windows-binaries $ windows-binaries · ×1
+- windows-exploit-suggester · ×1
+- winpr-utils $ winpr-hash · ×1
+- winpr3-utils winpr-hash3 $ winpr-makecert3 · ×1
+- winregfs $ fsck.winregfs · ×1
+- wireshark libwireshark-data · ×1
+- wireshark-common $ capinfos · ×1
+- wol-e · ×1
+- wordpress-exploit-framework · ×1
+- wpa-sycophant $ wpa_sycophant · ×1
+- wpa2-halfhandshake-crack · ×1
+- wsgidav python-wsgidav-doc · ×1
+- xpire-crossdomain-scanner · ×1
+- xprobe · ×1
+- xtightvncviewer $ xtightvncviewer · ×1
+- yersinia · ×1
+- zonedb golang-github-zonedb-zonedb-dev · ×1
+

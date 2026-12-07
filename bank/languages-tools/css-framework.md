@@ -15,6 +15,7 @@ id: css-framework · domain: languages-tools · status: approved
 - Materialize | Materialize CSS | Materialize CSS framework (auto)
 - Bootstrap Material Design (auto)
 - Kickstart (auto)
+- daisyUI (auto)
 
 ## Memory leak
 - Semantic UI | Semantic (auto)
@@ -29,6 +30,12 @@ id: css-framework · domain: languages-tools · status: approved
 - Gumby Framework (auto)
 - Blueprint CSS (auto)
 - UIkit | UIkit 3 | UIkit CSS (auto)
+- Blueprint (auto)
+- Concise CSS (auto)
+- Material Components Web (auto)
+- U.S. Web Design System (auto)
+- XP.css (auto)
+- awsm.css (auto)
 
 ## Race condition
 - PatternFly (auto)
@@ -37,6 +44,15 @@ id: css-framework · domain: languages-tools · status: approved
 - Phonon | PhononJs (auto)
 - Tachyons (auto)
 - Pico CSS (auto)
+- 7.css (auto)
+- 98.css (auto)
+- Marx (auto)
+- Material Design for Bootstrap | Material Design for Bootstrap v5 & v4 (auto)
+- Stacks (auto)
+- System.css (auto)
+- Tufte CSS (auto)
+- W3C Core Styles (auto)
+- shadcn-classless (auto)
 
 ## Heisenbug
 - Bootcards (auto)
@@ -76,15 +92,38 @@ id: css-framework · domain: languages-tools · status: approved
 - Chota (auto)
 - Tabler | Tabler UI (auto)
 - Compass (auto)
-- YUI CSS | Yahoo UI CSS (auto)
+- YUI CSS | Yahoo UI CSS | YUI Library | YUI Grids CSS | YUI CSS grids (auto)
 - Vanilla Framework (auto)
 - Siimple (auto)
 - Golden Grid System (auto)
 - Spectre.css | Spectre (auto)
+- Bamboo CSS (auto)
+- BareCSS (auto)
+- TuiCSS (auto)
+- bullframe.css (auto)
+- Magick.css (auto)
+- Matcha.css (auto)
+- Mi.css (auto)
+- Almond.CSS (auto)
+- Bahunya (auto)
+- Barrel.css (auto)
+- Blaze UI (auto)
+- Bolt.css (auto)
+- ChimeraCSS (auto)
+- Stylize.css (auto)
+- Tiny.css (auto)
+- attriCSS (auto)
+- Markdown CSS (auto)
+- Basic.css (auto)
+- SASS-ZERO (auto)
+- SPCSS (auto)
 
 ## Bit Flip
 - Yet Another Multicolumn Layout | YAML
 
 ## Inbox
 - Material Components for the Web (suggested: race)
-- Bamboo CSS (suggested: heisenbug)
+- Open Props (suggested: race)
+- Blades (suggested: heisenbug)
+- FONG (suggested: heisenbug)
+- dummy.css (suggested: heisenbug)

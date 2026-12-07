@@ -1,0 +1,121 @@
+# Missed-guess triage: cheat-code.md (2026-12-06)
+
+## cheat-code · Name a video game cheat code
+
+- Acid Ammo (×1): not an answer: No known cheat code by this name; it is not a recognised game password or button combo.
+- Addict 2006 (×1): not an answer: No known cheat code by this name.
+- Amiga (×1): not an answer: A computer platform, not a cheat code.
+- Arcade (×1): not an answer: A generic term for a game venue or mode, not a cheat code.
+- Azure Haights (×1): not an answer: Not a known cheat code or misspelling of one.
+- B.C. Kid (×1): not an answer: A video game title, not a cheat code.
+- Batman Returns (×1): not an answer: A video game title, not a cheat code.
+- Battle Garegga (×1): not an answer: A shoot 'em up game title, not a cheat code.
+- Beatmania GB (×1): not an answer: A video game title, not a cheat code.
+- Boktai (×1): not an answer: A video game title, not a cheat code.
+- CZeke (×1): not an answer: Not confidently recognised as a documented cheat code, so not accepted when unsure.
+- Capcom (×1): not an answer: A video game company, not a cheat code.
+- Contra (×1): not an answer: A video game title; the associated code is the Konami Code, not this word.
+- Cydebot (×1): not an answer: A video game enemy/title, not a cheat code.
+- Deadly Arts (×1): not an answer: Not a known cheat code.
+- Death (×1): not an answer: A generic word, not a cheat code.
+- Electronic Arts (×1): not an answer: A video game publisher, not a cheat code.
+- Ewok (×1): not an answer: A Star Wars species, not a cheat code.
+- Famicom (×1): not an answer: A console, not a cheat code.
+- Final Fight 2 (×1): not an answer: A video game title, not a cheat code.
+- French (×1): not an answer: A language, not a cheat code.
+- Friday (×1): not an answer: A day of the week, not a cheat code.
+- Frogger (×1): not an answer: A video game title, not a cheat code.
+- Galaga (×1): not an answer: A video game title, not a cheat code.
+- Game Arts (×1): not an answer: A video game company, not a cheat code.
+- Game Boy Color (×1): not an answer: A handheld console, not a cheat code or password.
+- Gish (×1): not an answer: A video game title, not a cheat code.
+- Gradius (×1): not an answer: A video game series title, not a cheat code.
+- Gradius Gaiden (×1): not an answer: A video game title, not a cheat code.
+- Gradius II (×1): not an answer: A video game title, not a cheat code.
+- Gradius III (×1): not an answer: A video game title, not a cheat code.
+- Gradius V (×1): not an answer: A video game title, not a cheat code.
+- Grandia (×1): not an answer: A video game title, not a cheat code.
+- Gs68 (×1): not an answer: No recognised cheat code or password matches this.
+- Gyruss (×1): not an answer: A video game title, not a cheat code.
+- Half-Life 2 (×1): not an answer: A video game title, not a cheat code.
+- Heli Attack 3 (×1): not an answer: A video game title, not a cheat code.
+- Hot Coffee mod (×1): not an answer: A modification, not a cheat code, and it is not a button combo or password.
+- Hudson Soft (×1): not an answer: A video game company, not a cheat code.
+- In The Groove (×1): not an answer: A video game title, not a cheat code.
+- Jackal (×1): not an answer: A video game title, not a cheat code.
+- Jh51681 (×1): not an answer: No recognised cheat code or password matches this.
+- Kaleb.G (×1): not an answer: No recognised cheat code or password matches this.
+- Kitsune Sniper (×1): not an answer: No recognised cheat code or password matches this.
+- Koweja (×1): not an answer: No recognised cheat code or password matches this.
+- Life Force (×1): not an answer: A video game title, not a cheat code.
+- Lucas Arts (×1): not an answer: A video game company, not a cheat code.
+- Make a donation (×1): not an answer: A phrase unrelated to cheat codes or passwords.
+- Measure (×1): not an answer: A generic word, not a cheat code or password.
+- Microsoft Xbox (×1): not an answer: A company and console, not a cheat code.
+- Midway (×1): not an answer: A video game company, not a cheat code.
+- Mortal Kombat 3 (×1): not an answer: A video game title, not a cheat code.
+- Ms. Pac-Man (×1): not an answer: A video game title, not a cheat code.
+- Ned Scott (×1): not an answer: Not a recognised video game cheat code.
+- Nemesis (×1): not an answer: A game title and in-game name, not a cheat code.
+- Nintendo 64 (×1): not an answer: A video game console, not a cheat code.
+- Operation C (×1): not an answer: Unsure whether this is an established cheat code name, so not accepted.
+- Orbulon (×1): not an answer: Not a recognised video game cheat code.
+- PC Engine (×1): not an answer: A video game console, not a cheat code.
+- Pac-Man (×1): not an answer: A video game title, not a cheat code.
+- PeaceNT (×1): not an answer: Not a recognised video game cheat code.
+- Pikawil (×1): not an answer: Not a recognised video game cheat code.
+- PlayStation 2 (×1): not an answer: A video game console, not a cheat code.
+- Pop'n Twinbee (×1): not an answer: A video game title, not a cheat code.
+- PopCap (×1): not an answer: A video game company, not a cheat code.
+- Rholton (×1): not an answer: Not a recognised video game cheat code.
+- Roxor Games (×1): not an answer: A video game company, not a cheat code.
+- Ryan Roos (×1): not an answer: Not a recognised video game cheat code.
+- SEGA Saturn (×1): not an answer: A video game console, not a cheat code.
+- STBot (×1): not an answer: Not a recognised video game cheat code.
+- SYSS Mouse (×1): not an answer: Not a recognised video game cheat code.
+- Sandbox Mode (×1): not an answer: A game mode, not a cheat code.
+- Sega (×1): not an answer: A video game company, not a cheat code.
+- Sega Game Gear (×1): not an answer: A video game console, not a cheat code.
+- Sega Saturn (×1): not an answer: A video game console, not a cheat code.
+- Silent Hill 3 (×1): not an answer: It is a video game, not a cheat code or password.
+- Sonic Chaos (×1): not an answer: It is a video game title, not a cheat code.
+- Sony (×1): not an answer: It is a company, not a cheat code.
+- Spanish (×1): not an answer: It is a language, not a cheat code.
+- Square Enix (×1): not an answer: It is a company, not a cheat code.
+- Star Ocean (×1): not an answer: It is a video game franchise, not a cheat code.
+- Star Wars (×1): not an answer: It is a media franchise, not a cheat code.
+- Tengen (×1): not an answer: It is a company or game label, not a cheat code.
+- Tetris (×1): not an answer: It is a video game, not a cheat code.
+- That Guy (×1): not an answer: It is a vague phrase or internet character, not a cheat code.
+- Tom and Jerry (×1): not an answer: It is a cartoon franchise, not a cheat code.
+- TonicBH (×1): not an answer: It is not a recognised cheat code or password.
+- Trogdor (×1): not an answer: It is a fictional character from a web series, not a cheat code.
+- Twinbee (×1): not an answer: It is a video game series, not a cheat code.
+- Ubisoft (×1): not an answer: It is a company, not a cheat code.
+- Valve (×1): not an answer: It is a company, not a cheat code.
+- Wmahan (×1): not an answer: It is not a recognised cheat code or password.
+- Xbox (×1): not an answer: It is a console, not a cheat code.
+- Xbox 360 (×1): not an answer: It is a console, not a cheat code.
+- Zombie Nation (×1): not an answer: It is a video game title, not a cheat code.
+- age of empires (×1): not an answer: It is a video game franchise, not a cheat code.
+- diablo (×1): not an answer: It is a video game franchise, not a cheat code.
+- doom (×1): not an answer: It is a video game franchise, not a cheat code.
+- duke nukem (×1): not an answer: It is a video game franchise, not a cheat code.
+- gaming (×1): not an answer: It is a generic term, not a cheat code.
+- goldeneye 007 (×1): not an answer: A game title, not a cheat code or password.
+- gta (×1): not an answer: A series abbreviation; the wiki-notable GTA code is HESOYAM, not the series name.
+- id Software (×1): not an answer: A game developer, not a cheat code.
+- lara croft (×1): not an answer: A game character, not a cheat code.
+- list (×1): not an answer: Not a cheat code or a named instance of one.
+- metroid (×1): not an answer: A game series, not a cheat code.
+- mojo (×1): not an answer: Not a recognized cheat code.
+- mortal kombat (×1): not an answer: A game series; its code feature is the Kombat Kode, not the title.
+- po-BR (×1): not an answer: Not a cheat code; it does not match any known code.
+- punch out (×1): not an answer: A game title, not a cheat code.
+- sonic (×1): not an answer: A game character and series, not a cheat code.
+- star wars (×1): not an answer: A franchise name, not a cheat code.
+- the sims (×1): not an answer: A game title; its cheats are codes like motherlode, not the title.
+- tomb raider (×1): not an answer: A game series, not a cheat code.
+- tony hawk (×1): not an answer: A person and game series name, not a cheat code.
+- watch mojo (×1): not an answer: Not a recognized cheat code.
+- zelda (×1): not an answer: A game series, not a cheat code.

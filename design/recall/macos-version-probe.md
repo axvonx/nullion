@@ -1,0 +1,136 @@
+# Head-recall probe: macos-version (Name a macOS or classic Mac OS version)
+
+Head (45 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 104 of 116 real probe answers are playable (90%); 12 only in the Inbox; 0 new ones added to the Inbox; 3 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Cancelled or unshipped releases: Pink, Star Trek, Mac OS 8 Copland Developer Release, Mac OS 8.0 Tempo, Mac OS 7.7, Rhapsody Developer Release, Rhapsody Premier
+- Classic Mac OS, Mac OS 7.6 to 9: Mac OS 8.6.1, Mac OS 8.2
+- Classic Mac OS, System Software: System 2, System 7.5.4
+- Mac OS X and OS X, later named releases: Mac OS X Server 10.6, Mac OS X Server 10.4
+- Mac OS X cats: Mac OS X 10.0.4, Mac OS X 10.4.4, Mac OS X 10.4.7, Mac OS X 10.6.3
+- Server and developer editions as base release: Mac OS X Server 10.5
+
+## Inbox only (rejected in play until promoted)
+- System 2
+- System 7.5.4
+- Mac OS 8.6.1
+- Mac OS 8.2
+- Mac OS X 10.0.4
+- Mac OS X 10.4.4
+- Mac OS X 10.4.7
+- Mac OS X 10.6.3
+- Mac OS X Server 10.6
+- Mac OS X Server 10.4
+- Pink
+- Mac OS X Server 10.5
+
+## Judged
+- Star Trek (×1): not an answer: Star Trek is a media franchise, not a release of the Macintosh operating system.
+- Mac OS 8 Copland Developer Release (×1): the model's name 'Copland' is already in the bank: Copland was the cancelled Mac OS 8 successor to System 7, and developer releases of it were documented.
+- Mac OS 8.0 Tempo (×1): the model's name 'Mac OS 8' is already in the bank: Tempo was the internal codename for Mac OS 8.0, which is in scope as a version-number alias and codename.
+- Mac OS 7.7 (×1): not an answer: No Mac OS 7.7 release shipped; the point releases ran through 7.6.1 and the next named release was Mac OS 8.
+- Rhapsody Developer Release (×1): the model's name 'Rhapsody' is already in the bank: Rhapsody was the unreleased OS that led to Mac OS X Server 1.0, and its developer releases are documented.
+- Rhapsody Premier (×1): not an answer: I cannot confirm a documented Rhapsody release under this name, so I judge it not a real instance.
+
+## Covered
+- System 7
+- System 6
+- System 7.5
+- System 1
+- System 7.1
+- System 7.5.3
+- System 7.5.5
+- System 3
+- System 4
+- System 5
+- System 6.0.8
+- System 7.0.1
+- System 7.1.2
+- System 7.5.1
+- System 7.5.2
+- System 6.0.5
+- System 6.0.7
+- Mac OS 9
+- Mac OS 8
+- Mac OS 9.2
+- Mac OS 8.5
+- Mac OS 7.6
+- Mac OS 8.1
+- Mac OS 8.6
+- Mac OS 9.1
+- Mac OS 7.6.1
+- Mac OS 8.0
+- Mac OS 9.0.4
+- Mac OS 8.5.1
+- Mac OS 9.2.2
+- Snow Leopard
+- Tiger
+- Leopard
+- Cheetah
+- Puma
+- Jaguar
+- Panther
+- Mac OS X Public Beta
+- Mac OS X 10.6.8
+- Mac OS X 10.4.11
+- Mac OS X 10.5.8
+- Mac OS X 10.3.9
+- Mac OS X 10.2.8
+- Mac OS X 10.1.5
+- Mac OS X Server 1.0
+- Lion
+- Mountain Lion
+- Mavericks
+- Yosemite
+- El Capitan
+- OS X 10.7.5
+- OS X 10.8.5
+- OS X 10.9.5
+- OS X 10.10.5
+- OS X 10.11.6
+- OS X Lion Server
+- OS X Mavericks Server
+- Catalina
+- Mojave
+- Big Sur
+- Sonoma
+- Monterey
+- Ventura
+- Sequoia
+- High Sierra
+- Sierra
+- Tahoe
+- macOS 10.15.7
+- macOS 10.14.6
+- macOS 10.13.6
+- macOS 10.12.6
+- macOS Server
+- macOS 11
+- macOS 12
+- macOS 13
+- macOS 14
+- macOS 15
+- macOS 26
+- Mac OS X 10.8
+- macOS 10.13
+- macOS 10.12
+- Mac OS X 10.9
+- Mac OS X 10.7
+- macOS 10.14
+- macOS 10.15
+- Copland
+- Rhapsody
+- Gershwin
+- Allegro
+- Mac OS X Server
+- Mac OS X Server 10.3
+- Mac OS X Server 10.2
+- Mac OS X Server 10.1
+- Mac OS X Server 1.2
+- OS X Server 10.8
+- OS X Yosemite Server
+- OS X El Capitan Server
+- macOS Sierra Server
+- Mac OS X Server 10.0
+- Mac OS X Server 1.0.1
+- Mac OS X Server 1.2v3

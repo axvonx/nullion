@@ -13,9 +13,14 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
 ## Memory leak
 - Peter Thiel | Thiel | Peter Andreas Thiel (auto)
 - Sam Altman (auto)
+- Emily Gorcenski (auto)
 
 ## Race condition
 - Sophie Wilson | Roger Wilson | Wilson (auto)
+- Zoe Quinn (auto)
+- Kate Starbird (auto)
+- Pamela Zave (auto)
+- Sarah Jamie Lewis (auto)
 
 ## Heisenbug
 - Luca Trevisan (auto)
@@ -34,4 +39,26 @@ id: lgbtq-person-in-computing · domain: hardware-security-history · status: ap
   note: Rebecca Heineman won the 1980 Atari National Space Invaders Championship, widely cited as the first national video game tournament, and went on to co-found Interplay.
 
 ## Inbox
-- Zoe Quinn (suggested: race)
+- Tom Boellstorff (suggested: race)
+- Christa Muth (suggested: heisenbug)
+- Claude Schwob (suggested: heisenbug)
+- Dania Gutiérrez (suggested: heisenbug)
+- Elke Mackenzie (suggested: heisenbug)
+- Adrienne J. Smith (suggested: heisenbug)
+- André K. Isaacs (suggested: heisenbug)
+- Annemarie Grewel (suggested: heisenbug)
+- Arlene Halko (suggested: heisenbug)
+- Christopher Wylie (suggested: leak)
+- Clara Willdenow (suggested: heisenbug)
+- Edith Windsor (suggested: race)
+- Estelle Asmodelle (suggested: heisenbug)
+- J. C. C. McKinsey (suggested: race)
+- Marina Logares (suggested: heisenbug)
+- Michael Francis Fay (suggested: heisenbug)
+- Nua Fuentes (suggested: heisenbug)
+- Olive Webb (suggested: heisenbug)
+- Peter Scott-Morgan (suggested: race)
+- Robert M. Anderson (suggested: heisenbug)
+- Robyn Leigh Tanguay (suggested: heisenbug)
+- Robyn McCutcheon (suggested: heisenbug)
+- Rochelle Diamond (suggested: heisenbug)

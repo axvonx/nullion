@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://github.com/SoftSec-KAIST/Fuzzing-Survey",
+   "why": "Maintained genealogy database of fuzzers from the 'Art, Science, and Engineering of Fuzzing' survey (Man\u00e8s et al.); its data files list hundreds of named fuzzers with their papers"
+  },
+  {
+   "url": "https://fuzzing-survey.org",
+   "why": "Interactive front-end of the SoftSec-KAIST fuzzer genealogy; the repo README links to it but the site itself was not checked; enumerates named fuzzers and their lineage"
+  },
+  {
+   "url": "https://github.com/secfigo/Awesome-Fuzzing",
+   "why": "Most-starred curated awesome-list of fuzzing; has a Tools section naming many fuzzers (AFL, libFuzzer, honggfuzz, Peach, radamsa, etc.)"
+  },
+  {
+   "url": "https://github.com/cpuu/awesome-fuzzing",
+   "why": "Curated awesome-list of fuzzing tools and papers; tool names grouped by target type"
+  },
+  {
+   "url": "https://github.com/s4n7h0/Awesome-AFL",
+   "why": "Lists AFL forks and AFL-derived fuzzers (AFL++, AFLFast, AFLGo, etc.)"
+  },
+  {
+   "url": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "why": "Google FuzzBench source tree: one subdirectory per integrated fuzzer, an easy-to-scrape list of names; from prior knowledge, not seen in these searches"
+  }
+ ]
+}

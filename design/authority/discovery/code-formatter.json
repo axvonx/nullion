@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://github.com/rishirdua/awesome-code-formatters",
+   "why": "Curated awesome-list of code formatters, organised by language (e.g. Black, google-java-format, Prettier)"
+  },
+  {
+   "url": "https://github.com/hougesen/mdsf",
+   "why": "README lists the roughly 300 formatters/tools mdsf can call, by language (clang-format, csharpier, cljstyle, ruff, JuliaFormatter.jl and more); some entries are linters and need filtering"
+  },
+  {
+   "url": "https://git.numtide.com/numtide/treefmt/src/branch/main/docs/formatters.md",
+   "why": "treefmt's list of known formatters for many languages"
+  },
+  {
+   "url": "https://github.com/jwiegley/emacs-format-all-the-code",
+   "why": "format-all README lists every supported formatter for each language"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Formatter",
+   "why": "Arch Wiki table of code formatters by language (clang-format, shfmt, rustfmt and more)"
+  },
+  {
+   "url": "https://github.com/life4/awesome-python-code-formatters",
+   "why": "Full list of Python formatters (black, autopep8, yapf, ruff, isort and more); Python only"
+  }
+ ]
+}

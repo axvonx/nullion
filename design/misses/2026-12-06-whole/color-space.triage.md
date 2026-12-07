@@ -1,0 +1,47 @@
+# Missed-guess triage: color-space.md (2026-12-06)
+
+## color-space · Name a color space
+
+- AVC (×1): not an answer: AVC is a video codec, not a color space.
+- AVIF (×1): not an answer: AVIF is an image file format, not a color space.
+- Adobe RGB color space (×1): the model's name 'Adobe RGB' is already in the bank: Adobe RGB (1998) is a named RGB color space with a wider gamut than sRGB.
+- Alabaster 0.7.16 (×1): not an answer: Alabaster is a Sphinx documentation theme, not a color space.
+- BT.470/601 (×1): not an answer: The guess merges two ITU standards and is too ambiguous to match a single named color space.
+- CIECAM16 (×1): **to the Inbox** as CIECAM16 (race): CIECAM16 is a CIE color appearance model that maps colorimetric values to perceived color attributes.
+- CIELAB color space (×1): the model's name 'CIELAB' is already in the bank: CIELAB (CIE L*a*b*) is a standard perceptually uniform color space.
+- CIELUV color space (×1): the model's name 'CIELUV' is already in the bank: CIELUV (CIE L*u*v*) is a standard CIE color space.
+- CMYK color model (×1): the model's name 'CMYK' is already in the bank: CMYK is a named subtractive color model used to encode color for print.
+- CPU architectures (×1): not an answer: CPU architectures are a computing topic unrelated to color spaces.
+- Color primaries (×1): not an answer: Color primaries are a general concept, not a named color space.
+- Development process (×1): not an answer: A software development process is unrelated to color spaces.
+- Development tools (×1): not an answer: Development tools are unrelated to color spaces.
+- Firmware Control (×1): not an answer: Firmware control is unrelated to color spaces.
+- Firmware and Devicetree (×1): not an answer: Firmware and devicetree are unrelated to color spaces.
+- ICC profiles (×1): not an answer: ICC profiles are a color management file format, not a named color space.
+- ICtCp Rec. 2100 (×1): the model's name 'ICtCp' is already in the bank: ICtCp is the color encoding defined in ITU-R BT.2100 for HDR and wide-gamut video.
+- ISA Plug & Play support (×1): not an answer: ISA Plug and Play is a hardware bus feature, unrelated to color spaces.
+- ISCC–NBS (×1): not an answer: ISCC-NBS is a color naming system rather than a color space.
+- LMS color space (×1): the model's name 'LMS' is **in the Inbox only: still rejected in play**: LMS is a cone-response color space modeling human long, medium, and short wavelength cones.
+- Lab color space (×1): the model's name 'CIELAB' is already in the bank: Lab is the common name for the CIELAB perceptual color space.
+- Maintainer handbook (×1): not an answer: A maintainer handbook is a documentation type unrelated to color spaces.
+- NTSC-FCC (×1): the model's name 'NTSC' is already in the bank: NTSC is the FCC-adopted analog color television encoding system.
+- ProPhoto RGB color space (×1): the model's name 'ProPhoto RGB' is already in the bank: ProPhoto RGB is a wide-gamut RGB color space developed by Kodak.
+- RAL list (×1): the model's name 'RAL' is **in the Inbox only: still rejected in play**: RAL is a standardized named color system used for industrial and design color matching.
+- RGB color model (×1): the model's name 'RGB' is already in the bank: RGB is a named color model that is commonly treated as a color space, and it is among the most widely known.
+- RGB color spaces (×1): the model's name 'RGB' is already in the bank: Refers to the RGB family of color spaces, such as sRGB, which are well known.
+- RGBA color model (×1): **to the Inbox** as RGBA (npe): RGBA is a named encoding of RGB with an alpha channel, widely used in graphics.
+- RIMM (×1): not an answer: RIMM is a Rambus memory module standard, not a color space.
+- Reporting issues (×1): not an answer: Not a color space; it is a generic activity.
+- SMPTE 240M/"C (×1): the model's name 'SMPTE 240M' is already in the bank: SMPTE 240M is a real HDTV standard defining a YPbPr-based color encoding; the trailing "/"C" is noise.
+- Spot Matching System (×1): not an answer: Unsure whether this is a recognized name; the known system is the Pantone Matching System.
+- Submitting patches (×1): not an answer: Not a color space; it is a development process.
+- TSL color space is used in face and skin detection (×1): the model's name 'TSL' is **in the Inbox only: still rejected in play**: TSL (Tint-Saturation-Lightness) is a real color space, often used in skin detection; the extra text is noise.
+- The Linux Kernel (×1): not an answer: Not a color space; it is an operating system kernel.
+- Tristimulus values (×1): not an answer: A general concept used by color spaces, not a named color space itself.
+- Unsorted documentation (×1): not an answer: Not a color space; it is a generic phrase.
+- Writing documentation (×1): not an answer: Not a color space; it is a generic activity.
+- YIQ NTSC (×1): the model's name 'YIQ' is already in the bank: YIQ is the named color space used in the NTSC analog color TV system.
+- YPbPr MAC (×1): the model's name 'YPbPr' is already in the bank: YPbPr is a real component video color space; the "MAC" part is extraneous.
+- YUV PAL (×1): the model's name 'YUV' is already in the bank: YUV is a named color encoding, used by the PAL analog TV system.
+- adobe1998 (×1): the model's name 'Adobe RGB (1998)' is already in the bank: Adobe RGB (1998) is a named RGB color space, popular with photographers.
+- subtractive CMYK (×1): the model's name 'CMYK' is already in the bank: CMYK is a named subtractive color model used in printing.

@@ -1,0 +1,151 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## defunct-computer-company · Name a computer hardware company that no longer exists
+- 3M · ×1
+- 3ware · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- Arctic GmbH "Liquid Freezer Series · ×1
+- Arm Ltd · ×1
+- Astronomical instruments · ×1
+- BASF · ×1
+- C. Itoh · ×1
+- CIGS · ×1
+- CII-Honeywell-Bull · ×1
+- CTI Electronics Corporation · ×1
+- ChangXin Memory Technologies · ×1
+- ChangXin Memory Technologies [ 8 ] [ 9 ] · ×1
+- Children's book publishers · ×1
+- Computer systems laptops · ×1
+- Cooler Master "Seidon Series · ×1
+- DZU AD · ×1
+- Deepcool "CAPTAIN Series" "MAELSTROM Series · ×1
+- Ecol. 2 · ×1
+- Electric vehicle batteries · ×1
+- Electronic design automation · ×1
+- FKI · ×1
+- First International Computer · ×1
+- Flash memory controllers · ×1
+- Fractal Design "Kelvin Series · ×1
+- Graphics chips and cards · ×1
+- HGST · ×1
+- Harman International Industries · ×1
+- Hauppauge Computer Works · ×1
+- Hewlett Packard Enterprise · ×1
+- Hygon Information Technology · ×1
+- IBM · ×1
+- IP core · ×1
+- Imagination Technologies · ×1
+- IoSafe -Hard drive safes · ×1
+- JVC · ×1
+- Kensington Computer Products Group · ×1
+- Klipsch Audio Technologies · ×1
+- LGBT · ×1
+- LSI [ 3 ] · ×1
+- Lian Li · ×1
+- List of DRAM manufacturers · ×1
+- List of computer hardware manufacturers in the Soviet Union · ×1
+- List of computer system manufacturers · ×1
+- List of flash memory controller manufacturers · ×1
+- List of hard disk manufacturers · ×1
+- List of laptop brands and manufacturers · ×1
+- List of printer companies · ×1
+- List of semiconductor companies by country · ×1
+- List of solid-state drive manufacturers · ×1
+- List of virtual reality headsets · ×1
+- M/A-COM · ×1
+- Market share of personal computer vendors · ×1
+- Marvell Technology Group · ×1
+- Micro-Star International · ×1
+- NCR · ×1
+- NEC · ×1
+- Oil exploration and production · ×1
+- PC Card · ×1
+- Philips & Lite-on Digital Solutions Corporation · ×1
+- Radio-controlled model aircraft kits · ×1
+- Razer Inc. "Hanbo Chroma Series · ×1
+- SAGEM · ×1
+- ST-506 · ×1
+- Sandisk and Kioxia thru Flash Forward [ 4 ] · ×1
+- Silicon Integrated Systems · ×1
+- Sony Interactive Entertainment · ×1
+- TDK · ×1
+- TEAC · ×1
+- Telecommunications · ×1
+- Thermaltake "Water2.0 Series · ×1
+- Toshiba Samsung Storage Technology · ×1
+- adding missing items · ×1
+- all-in-ones · ×1
+- anime · ×1
+- automobile · ×1
+- bankruptcy · ×1
+- be quiet! · ×1
+- category · ×1
+- chains · ×1
+- charter · ×1
+- computer · ×1
+- computer case · ×1
+- computer companies · ×1
+- computer cooling · ×1
+- computer hardware · ×1
+- computer monitors · ×1
+- computer speaker · ×1
+- computer system · ×1
+- defunct · ×1
+- desktop computers · ×1
+- dynamic list · ×1
+- ebm-papst · ×1
+- editing the page · ×1
+- fabless · ×1
+- flag · ×1
+- freight · ×1
+- glass · ×1
+- graphics card · ×1
+- hard disk drive · ×1
+- hard disk drives · ×1
+- hardcard · ×1
+- hardware · ×1
+- headphone · ×1
+- holding · ×1
+- image scanner · ×1
+- incomplete · ×1
+- independent · ×1
+- individual hardware components · ×1
+- internal HDD manufacturers · ×1
+- international · ×1
+- intex · ×1
+- investment · ×1
+- keyboard · ×1
+- laptops · ×1
+- low-cost · ×1
+- mainframe computers · ×1
+- memory module · ×1
+- mergers and acquisitions · ×1
+- minicomputers · ×1
+- modem · ×1
+- motherboard · ×1
+- mouse · ×1
+- network card · ×1
+- next page · ×1
+- notable · ×1
+- operating system · ×1
+- optical disc drive · ×1
+- passenger · ×1
+- peripheral · ×1
+- personal computers · ×1
+- platters · ×1
+- portable computers · ×1
+- power supply unit · ×1
+- regional · ×1
+- reliable sources · ×1
+- ru · ×1
+- second-source · ×1
+- servers · ×1
+- software · ×1
+- sound card · ×1
+- the original · ×1
+- video card · ×1
+- voice-coil actuators · ×1
+- water block · ×1
+- webcam · ×1
+- workstations · ×1
+

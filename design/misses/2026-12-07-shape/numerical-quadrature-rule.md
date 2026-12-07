@@ -1,0 +1,265 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## numerical-quadrature-rule · Name a numerical quadrature rule
+- 10.1006/jcph.1996.0258 · ×1
+- 10.1007/BF01535429 · ×1
+- 10.1007/s11075-022-01297-9 · ×1
+- 10.1016/S0377-0427 · ×1
+- 10.1016/j.jco.2017.10.002 · ×1
+- 10.1023/A:1022318402393 · ×1
+- 10.1090/S0025-5718-1968-0228171-0 · ×1
+- 10.1090/S0025-5718-1970-0285117-6 · ×1
+- 10.1090/S0025-5718-1973-0331730-X · ×1
+- 10.1090/S0025-5718-69-99647-1 · ×1
+- 10.1090/s0025-5718-1965-0178569-1 · ×1
+- 10.24874/jsscm.2017.11.01.02 · ×1
+- 1971JEnMa...5....1P · ×1
+- 1991CoPhC..66..271S · ×1
+- 1996JCoPh.129..406Y · ×1
+- 2001JCoAM.127..201L · ×1
+- ALGLIB · ×1
+- Abramowitz · ×1
+- AccuracyWarning · ×1
+- Algebra · ×1
+- Ansatz · ×1
+- Archimedes · ×1
+- Archived · ×1
+- Arithmetica · ×1
+- Astronomy · ×1
+- Asymptotic · ×1
+- Autonomous · ×1
+- BDF · ×1
+- Bibcode · ×1
+- Biology · ×1
+- Boole · ×1
+- Boyer · ×1
+- Calculus · ×1
+- Categories · ×1
+- Cauchy · ×1
+- Chebyshev–Gauss · ×1
+- Chemistry · ×1
+- Clairaut · ×1
+- Classification · ×1
+- Contribute · ×1
+- Contributions · ×1
+- Coupled · ×1
+- Courant · ×1
+- Crank · ×1
+- Crank–Nicolson · ×1
+- Created using Sphinx 3.1.2 · ×1
+- Cubature · ×1
+- DOP853 · ×1
+- De Motu · ×1
+- Decoupled · ×1
+- Degree · ×1
+- Delay · ×1
+- DenseOutput · ×1
+- Depictions · ×1
+- Difference · ×1
+- Differential-algebraic · ×1
+- Dirichlet · ×1
+- Docs · ×1
+- Economics · ×1
+- Engineering · ×1
+- Eudoxus · ×1
+- Euler · ×1
+- Eves · ×1
+- Exact · ×1
+- Examples · ×1
+- Existence/uniqueness · ×1
+- Exponential · ×1
+- Features · ×1
+- Fluxions · ×1
+- Fourier · ×1
+- Fractional · ×1
+- GND · ×1
+- Galerkin · ×1
+- Gauss · ×1
+- Geology · ×1
+- Geometry · ×1
+- Gil · ×1
+- Golub · ×1
+- Green · ×1
+- Holonomic · ×1
+- Homogeneous · ×1
+- Hrennikoff · ×1
+- ISBN · ×1
+- Inertia · ×1
+- Inspection · ×1
+- Integral · ×1
+- Integrating functions · ×1
+- Integration · ×1
+- Integration and ODEs · ×1
+- IntegrationWarning · ×1
+- Integro-differential · ×1
+- International · ×1
+- Interpolation · ×1
+- Interval · ×1
+- JSTOR · ×1
+- Jacobi · ×1
+- Japan · ×1
+- Jeffreys · ×1
+- Jupiter · ×1
+- Kovalevskaya · ×1
+- Kutta · ×1
+- LCCN · ×1
+- LSODA · ×1
+- Lagrange · ×1
+- Laplace · ×1
+- Last updated on Dec 31 · ×1
+- Legendre · ×1
+- Leibniz · ×1
+- Lindelöf · ×1
+- Linear · ×1
+- Liouville · ×1
+- Lipschitz · ×1
+- Lyapunov · ×1
+- MATLAB · ×1
+- MR · ×1
+- MathWorld · ×1
+- Mathematicians · ×1
+- Moler · ×1
+- Namesake · ×1
+- National · ×1
+- Neumann · ×1
+- Newton · ×1
+- Newtonianism · ×1
+- Newton–Cotes · ×1
+- Nicolson · ×1
+- Non-linear · ×1
+- Nonhomogeneous · ×1
+- Notation · ×1
+- OdeSolution · ×1
+- OdeSolver · ×1
+- Old API · ×1
+- Olver · ×1
+- Operations · ×1
+- Operator · ×1
+- Opticks · ×1
+- Order · ×1
+- Ordinary · ×1
+- Other · ×1
+- Partial · ×1
+- People · ×1
+- Periodic · ×1
+- Petrov–Galerkin · ×1
+- Physics · ×1
+- Picard · ×1
+- Prentice-Hall · ×1
+- Press · ×1
+- Principia · ×1
+- Publications · ×1
+- Pythagorean · ×1
+- QUADPACK · ×1
+- Quadrature · ×1
+- Quaestiones · ×1
+- Quarteroni · ×1
+- Queries · ×1
+- RK23 · ×1
+- RK45 · ×1
+- Radau · ×1
+- Related · ×1
+- Relations · ×1
+- Robin · ×1
+- Runge · ×1
+- Runge–Kutta · ×1
+- SciPy v1.6.0 Reference Guide · ×1
+- SciPy.org · ×1
+- Scope · ×1
+- Solution · ×1
+- Solutions · ×1
+- Solving boundary value problems for ODE systems · ×1
+- Solving initial value problems for ODE systems · ×1
+- Solving initial value problems for ODE systems Old API · ×1
+- Spectrum · ×1
+- Sphinx · ×1
+- Springer · ×1
+- Springer-Verlag · ×1
+- Stegun · ×1
+- Stochastic · ×1
+- Sturm · ×1
+- Substitution · ×1
+- T-Integration · ×1
+- Table of Contents · ×1
+- Teukolsky · ×1
+- Topology · ×1
+- Weisstein · ×1
+- Wronskian · ×1
+- Wroński · ×1
+- XMM-Newton · ×1
+- affine function · ×1
+- algorithms · ×1
+- analysis · ×1
+- antiderivative · ×1
+- approximated · ×1
+- arXiv · ×1
+- area · ×1
+- brackets · ×1
+- citation needed · ×1
+- cite journal · ×1
+- compass and straightedge · ×1
+- computer proofs · ×1
+- continuous · ×1
+- cumulative_trapezoid · ×1
+- cycloid · ×1
+- d'Alembert · ×1
+- doi · ×1
+- ecliptic · ×1
+- eigenvectors · ×1
+- elementary form · ×1
+- error function · ×1
+- exp · ×1
+- fluxion · ×1
+- function · ×1
+- fundamental theorem of calculus · ×1
+- geometric mean · ×1
+- gravitational constant · ×1
+- great circle · ×1
+- hdl · ×1
+- hyperbola · ×1
+- hypotheses non fingo · ×1
+- integral · ×1
+- integrals · ×1
+- interpolating · ×1
+- introducing · ×1
+- kissing number problem · ×1
+- link · ×1
+- logarithms · ×1
+- mathematician · ×1
+- monic · ×1
+- numerical analysis · ×1
+- numerical integration · ×1
+- numerical solution of differential equations · ×1
+- ordinary differential equation · ×1
+- parabola · ×1
+- parameterized · ×1
+- piecewise · ×1
+- polynomial · ×1
+- polynomials · ×1
+- quadrature · ×1
+- quadrature of the circle · ×1
+- quadrature rule · ×1
+- real line · ×1
+- rectangle rule · ×1
+- roots · ×1
+- sampling · ×1
+- scipy.fftpack.convolve.destroy_convolve_cache · ×1
+- scipy.integrate.quad · ×1
+- singularities · ×1
+- smooth · ×1
+- sphere · ×1
+- spirals · ×1
+- square · ×1
+- standard basis · ×1
+- standing on the shoulders of giants · ×1
+- step function · ×1
+- supremum · ×1
+- symmetric · ×1
+- table · ×1
+- the original · ×1
+- w i = 1 p ' n · ×1
+- weight function · ×1
+- weighted sum · ×1
+- wolfram.com · ×1
+- © Copyright 2008-2020 · ×1
+

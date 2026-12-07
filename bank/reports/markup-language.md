@@ -371,3 +371,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/markup-language.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): SCRIPT, AmigaGuide, Aozora Bunko, BulletML, C-HTML, CFML, DrawingML, EmotionML, GestureML, GuideML, Halibut, IPF, InkML, Jira Formatting Notation, Maker Interchange Format, PresentationML, Rd, Remote Telescope Markup Language, S1000D, Scribble, SpreadsheetML, TeXmacs, Unified Office Format, WordprocessingML, XBEL, XBL, XBRL, XHTML Basic, XOXO, EtText, FHTML, GolfML, Grutatext, Skriv.
+- Folded into an existing answer as an alias (1): HTML5 -> HTML.
+- Rejected to design/inbox-rejected/markup-language.md: 0.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:15 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): MIF, RDF/XML, RTML, UOF, ReportML, Time Management Markup Language.
+- Folded into an existing answer as an alias (2): MyST Markdown -> Markdown, Markdown Extra -> Markdown.
+- Rejected to design/inbox-rejected/markup-language.md: 3.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).

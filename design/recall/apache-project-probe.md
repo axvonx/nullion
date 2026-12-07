@@ -1,0 +1,165 @@
+# Head-recall probe: apache-project (Name an Apache Software Foundation project)
+
+Head (29 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 141 of 149 real probe answers are playable (95%); 0 only in the Inbox; 8 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- big data and processing: Tez
+- databases and search: HugeGraph
+- messaging and streaming: Artemis
+- retired Attic projects: Shindig, Slider, Droids, Blur
+- web frameworks and libraries: FOP
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Tez (×1): **to the Inbox** as Tez (race): Apache Tez is a top-level ASF project, a DAG execution framework for Hadoop.
+- Artemis (×1): **to the Inbox** as ActiveMQ Artemis (race): Apache ActiveMQ Artemis is a message broker, but it is a sub-project of ActiveMQ and not a separately listed ASF project.
+- HugeGraph (×1): **to the Inbox** as HugeGraph (heisenbug): Apache HugeGraph is an ASF graph database that graduated from the Incubator.
+- FOP (×1): **to the Inbox** as FOP (heisenbug): Apache FOP is an ASF XSL-FO print formatter, listed as a project.
+- Shindig (×1): **to the Inbox** as Shindig (heisenbug): Apache Shindig is a retired Attic OpenSocial project, named in the spec examples.
+- Slider (×1): **to the Inbox** as Slider (heisenbug): Apache Slider was an incubated then retired project for YARN apps, now in the Attic.
+- Droids (×1): **to the Inbox** as Droids (heisenbug): Apache Droids was an incubating crawler framework, later retired to the Attic.
+- Blur (×1): **to the Inbox** as Blur (heisenbug): Apache Blur was a search-on-Hadoop project, retired to the Attic.
+
+## Covered
+- Apache HTTP Server
+- Tomcat
+- TomEE
+- Geronimo
+- Felix
+- Karaf
+- Traffic Server
+- Sling
+- Aries
+- Jackrabbit
+- OFBiz
+- Hadoop
+- Spark
+- Flink
+- Hive
+- Pig
+- Beam
+- Storm
+- Arrow
+- Druid
+- Impala
+- Parquet
+- Avro
+- Zeppelin
+- Drill
+- Iceberg
+- Hudi
+- Mahout
+- Kudu
+- Sqoop
+- Samza
+- Calcite
+- Gobblin
+- Flume
+- Kafka
+- ActiveMQ
+- Camel
+- NiFi
+- Pulsar
+- RocketMQ
+- Qpid
+- ServiceMix
+- Synapse
+- BookKeeper
+- Cassandra
+- CouchDB
+- HBase
+- Lucene
+- Solr
+- Ignite
+- Doris
+- Derby
+- Nutch
+- Tika
+- Pinot
+- Accumulo
+- Geode
+- Phoenix
+- Cayenne
+- TinkerPop
+- IoTDB
+- Maven
+- Ant
+- Groovy
+- Subversion
+- NetBeans
+- JMeter
+- Cordova
+- Ivy
+- Jena
+- Thrift
+- Yetus
+- Rat
+- Buildr
+- Gump
+- Continuum
+- Struts
+- Log4j
+- Commons
+- POI
+- Wicket
+- Velocity
+- Cocoon
+- Axis
+- CXF
+- Shiro
+- FreeMarker
+- PDFBox
+- MyFaces
+- Tapestry
+- Xerces
+- Batik
+- Santuario
+- Johnzon
+- MINA
+- ZooKeeper
+- Airflow
+- Superset
+- Mesos
+- CloudStack
+- Ambari
+- MXNet
+- NuttX
+- OpenWhisk
+- Libcloud
+- Ranger
+- SkyWalking
+- APISIX
+- Dubbo
+- TVM
+- SINGA
+- Mynewt
+- Ozone
+- Helix
+- YuniKorn
+- Knox
+- Atlas
+- OpenOffice
+- SpamAssassin
+- Guacamole
+- Fineract
+- James
+- OpenMeetings
+- Roller
+- Allura
+- Syncope
+- Wave
+- Harmony
+- Aurora
+- Chukwa
+- Falcon
+- Tajo
+- Apex
+- Sentry
+- Whirr
+- Stratos
+- Abdera
+- Excalibur
+- Hama
+- Twill
+- Beehive

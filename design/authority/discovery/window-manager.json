@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers",
+   "why": "Wikipedia comparison table with one row per X11 window manager (name, type, language, release dates, license), covering stacking, tiling and dynamic WMs, both current and historic"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:X_window_managers",
+   "why": "Wikipedia category that indexes every article about an X window manager, including older and obscure ones"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Window_manager",
+   "why": "Arch Wiki's maintained list of X11 window managers, grouped into stacking, tiling and dynamic, with links to each"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Wayland",
+   "why": "Arch Wiki Wayland page with lists of Wayland compositors (the Wayland equivalent of window managers): tiling, stacking and dynamic, plus compositors built into desktop environments"
+  },
+  {
+   "url": "https://packages.gentoo.org/categories/x11-wm",
+   "why": "Gentoo's x11-wm package category, a registry of every packaged X window manager with short descriptions"
+  },
+  {
+   "url": "https://xteddy.org/xwinman/others.html",
+   "why": "Mirror of the old xwinman.org 'Other Window Managers' page, which lists many historic and obscure X window managers"
+  }
+ ]
+}

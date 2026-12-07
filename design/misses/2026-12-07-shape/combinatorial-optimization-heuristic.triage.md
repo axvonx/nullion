@@ -1,0 +1,529 @@
+# Missed-guess triage: combinatorial-optimization-heuristic.md (2026-12-07)
+
+## combinatorial-optimization-heuristic · Name a combinatorial optimization heuristic
+
+- 1. UFMG (×1): not an answer: A numbered reference to a university (UFMG), not a named heuristic.
+- 10.1002/cplx.21634 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1002/int.22535 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1006/jcph.1993.1010 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00366-021-01438-z (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00366-022-01604-x (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-018-3102-4 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-019-04102-3 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-019-04410-8 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-019-04443-z (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-021-05606-7 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00500-022-06903-5 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-012-0939-9 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-015-1870-7 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-015-1920-1 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-015-1923-y (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-019-04464-7 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-020-05004-4 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00521-021-06392-x (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00707-009-0270-4 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s00707-016-1725-z (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s10115-020-01503-x (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s10462-016-9486-6 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s10462-019-09732-5 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s10462-023-10428-0 (×1): not an answer: A DOI for an academic paper, not a named heuristic.
+- 10.1007/s10489-013-0512-y (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s10489-015-0706-6 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s10489-019-01507-3 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s10489-022-03397-4 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s10586-023-04221-5 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s10951-010-0205-x (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s11047-018-9675-0 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s11063-017-9750-z (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s11432-012-4548-0 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s11721-008-0021-5 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s11721-012-0067-2 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s12065-018-0169-x (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s12065-022-00714-1 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s12065-022-00742-x (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s12293-013-0128-0 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s12351-021-00675-w (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s13748-014-0046-5 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s40313-016-0242-6 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s40996-016-0042-z (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s42044-018-0025-2 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1007/s44196-021-00030-z (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2005.04.005 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2013.03.004 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2013.12.007 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2015.01.010 (×1): not an answer: This is a DOI for a paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2015.11.004 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2016.01.008 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2017.01.004 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2017.03.014 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2017.05.014 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2017.07.002 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2018.04.007 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2020.102804 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.advengsoft.2022.103282 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.amc.2020.125535 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.apm.2015.10.040 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.applthermaleng.2019.04.038 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2009.11.032 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2011.07.020 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2012.03.068 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2012.07.010 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2014.02.006 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2014.09.034 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.03.003 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.03.035 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.04.048 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.07.028 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.07.045 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2015.10.034 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2016.02.038 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2017.09.035 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2017.11.043 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2018.03.019 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2018.07.033 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2019.105974 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2020.106339 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2021.107892 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.asoc.2023.110219 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.biosystems.2017.07.010 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.biosystems.2018.09.007 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cad.2010.12.015 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cie.2020.106559 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cie.2020.107050 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cie.2021.107250 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cie.2021.107408 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cma.2021.114194 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cma.2022.114570 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cnsns.2012.05.010 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cnsns.2013.08.027 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.cnsns.2016.06.006 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2012.03.013 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2012.07.010 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2012.09.003 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2014.03.007 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2014.04.005 (×1): not an answer: This is a DOI for an academic paper, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2016.01.008 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.compstruc.2016.03.001 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.cor.2006.12.018 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.cor.2014.04.013 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.cor.2014.10.008 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.cor.2014.10.011 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.ecoinf.2006.07.003 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eij.2023.100403 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2016.04.004 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2017.01.006 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2019.01.001 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2019.03.021 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2019.08.025 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2019.103249 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2019.103300 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2020.103541 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2020.103666 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2022.105075 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.engappai.2022.105082 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2011.04.057 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2011.04.126 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2013.05.041 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2014.05.009 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2020.113338 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2020.113377 (×1): not an answer: This is a DOI for a journal article, not a named combinatorial optimization heuristic.
+- 10.1016/j.eswa.2020.114107 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.eswa.2021.114685 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.eswa.2021.114864 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.eswa.2022.116924 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.future.2019.07.015 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2009.03.004 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2010.12.024 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2012.06.032 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2012.08.023 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2014.02.026 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2014.08.053 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.ins.2015.06.044 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.isatra.2014.03.018 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.jngse.2016.01.001 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.jocs.2016.12.010 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.jocs.2021.101483 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2011.07.001 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2014.07.025 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2015.07.006 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2018.06.001 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2018.08.030 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2018.11.024 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2022.108457 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2022.109215 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.knosys.2023.110454 (×1): not an answer: This is a DOI for a journal article, not the name of a combinatorial optimization heuristic.
+- 10.1016/j.matcom.2020.05.023 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.matcom.2021.08.013 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.neucom.2016.09.068 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.procs.2017.08.055 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.procs.2017.12.141 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.swevo.2013.01.001 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.swevo.2015.09.007 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.swevo.2017.11.006 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.swevo.2018.02.013 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1016/j.tsep.2019.100431 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1038/s41598-022-19313-2 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1038/s41598-022-25031-6 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1038/s41598-023-31876-2 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1038/s41598-023-35863-5 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1038/s41598-024-54910-3 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1049/el:20030383 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1080/0305215x.2014.994868 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1080/0305215x.2018.1463527 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1080/0305215x.2019.1565282 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1088/1757-899x/782/5/052028 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1089/big.2020.0051 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1093/comjnl/bxy133 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1098/rsos.180396 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1108/ec-03-2020-0137 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1109/access.2018.2882568 (×1): not an answer: This is a DOI for an academic paper, not a named combinatorial optimization heuristic.
+- 10.1109/access.2020.2999540 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/access.2021.3128433 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/access.2022.3147821 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/access.2022.3172789 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/aps.2010.5562213 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2001.934391 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2007.4424875 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2007.4425083 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2008.4631222 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2014.6900366 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cec.2014.6900556 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cicn.2016.76 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cinti.2010.5672231 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/cso.2009.183 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/gcis.2009.464 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iadcc.2014.6779490 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iccse.2016.7581575 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icdim.2012.6360147 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icdim.2015.7381893 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iceeot.2016.7754783 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icet48972.2019.8994757 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icicisys.2009.5357838 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iciinfs.2009.5429852 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icsmc.2008.4811695 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/icstcc.2014.6982441 (×1): not an answer: This is an IEEE DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/ipc.2007.104 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iraniancee.2010.5507009 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iraniancee.2019.8786601 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/iscbi.2015.8 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/jbhi.2020.3012487 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/la-cci.2015.7435984 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/mcs.2002.1004010 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/micai.2015.22 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/nabic.2009.5393690 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/nabic.2011.6089631 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/neurel.2006.341200 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/pacrim.2001.953683 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/sis.2008.4668295 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/sis.2008.4668317 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/sis.2013.6615185 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/smc.2015.282 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/smc.2018.00055 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/socpar.2009.21 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/tevc.2003.814902 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/tevc.2008.919004 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/tevc.2009.2011992 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/tie.2009.2031194 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/tii.2017.2779239 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1109/ycict.2010.5713097 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1111/coin.12053 (×1): not an answer: A DOI for a paper, not a named combinatorial optimization heuristic.
+- 10.1142/s021962201450031x (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1142/s1469026813500028 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1142/s1469026815500170 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1166/sl.2012.2627 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1287/ijoc.7.4.417 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.14569/ijacsa.2019.0100548 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1504/ijbic.2009.022775 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1504/ijcse.2011.041221 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1504/ijor.2017.10002079 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.1631/fitee.1500287 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.20965/jaciii.2011.p1116 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.2528/pier07082403 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.2991/ijcis.d.210301.004 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3233/AIC-140652 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3233/AIC-2012-0526 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3233/jifs-190495 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3233/jifs-210459 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.32604/csse.2023.032497 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/ai3020024 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/app121910057 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/app13095795 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/biomimetics8050386 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/biomimetics8060470 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/biomimetics8060507 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/biomimetics8080619 (×1): not an answer: This is a DOI (paper identifier), not a named heuristic.
+- 10.3390/biomimetics9020065 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.3390/e25020314 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.3390/math9070781 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.3390/s22030855 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.3390/sym9100203 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.35378/gujs.484643 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.4018/978-1-4666-2086-5.ch013 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.4018/ijsir.2011100103 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.4236/ijis.2014.41002 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 10.5923/j.eee.20120204.05 (×1): not an answer: This is a DOI identifier, not a combinatorial optimization heuristic.
+- 2. University of Tsukuba (×1): not an answer: This is a university name, not a combinatorial optimization heuristic.
+- 4OR (×1): not an answer: 4OR is an operations research journal, not a heuristic.
+- About (×1): not an answer: This is a generic webpage navigation label, not a heuristic.
+- Actions (×1): not an answer: This is a generic UI label, not a heuristic.
+- Actions CI/CD and automation (×1): not an answer: This is a GitHub UI description, not a heuristic.
+- Activity (×1): not an answer: This is a generic UI label, not a heuristic.
+- Adré Steyn (×1): not an answer: This is a person's name, not a heuristic.
+- Alberto Franzin (×1): not an answer: This is a researcher's name, not a heuristic.
+- Alexander Magazinov (×1): not an answer: This is a person's name, not a heuristic.
+- All Features (×1): not an answer: This is a generic UI label, not a heuristic.
+- Anand Subramanian (×1): not an answer: This is a researcher's name, not a heuristic.
+- Ancient-inspired (×1): not an answer: This is a broad category of metaheuristics, not a specific named heuristic.
+- André Maravilha (×1): not an answer: This is a person's name, not a heuristic.
+- Ants (×1): not an answer: Ants alone is not a specific named heuristic (unlike Ant Colony Optimization).
+- Art-inspired (×1): not an answer: This is a broad category of metaheuristics, not a specific named heuristic.
+- Bio-inspired (×1): not an answer: Broad umbrella category of algorithms rather than a specific named heuristic.
+- Blog (×1): not an answer: Website navigation label, not a combinatorial optimization heuristic.
+- Branches (×1): not an answer: Version control concept and navigation label, not a heuristic.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub product navigation text, not a heuristic.
+- Build Build with Copilot (×1): not an answer: GitHub product navigation text, not a heuristic.
+- Build with Copilot (×1): not an answer: GitHub product navigation text, not a heuristic.
+- Business insights (×1): not an answer: Generic business/navigation term, not a heuristic.
+- Businesses By Stage Enterprises (×1): not an answer: GitHub product navigation text, not a heuristic.
+- By Industry Healthcare (×1): not an answer: GitHub product navigation text, not a heuristic.
+- CERN Data Centre (×1): not an answer: Computing facility, not a combinatorial optimization heuristic.
+- Cages (×1): not an answer: Not a recognized named combinatorial optimization heuristic.
+- Carlos Fonseca (×1): not an answer: Name of a researcher, not a heuristic.
+- Certifications (×1): not an answer: Generic/navigation term, not a heuristic.
+- Changelog (×1): not an answer: Software release log, not a heuristic.
+- Christian L. Camacho Villalón (×1): not an answer: Name of a researcher, not a heuristic.
+- Ciniro Nametala (×1): not an answer: Name of a researcher, not a heuristic.
+- Claus (×1): not an answer: Person's given name, not a heuristic.
+- Claus Aranha (×1): not an answer: Name of a researcher, not a heuristic.
+- Claus Aranha 2 (×1): not an answer: Researcher name with a trailing number, not a heuristic.
+- Code (×1): not an answer: Generic/navigation term, not a heuristic.
+- Code Quality Quality analysis (×1): not an answer: GitHub product navigation text, not a heuristic.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product navigation text, not a heuristic.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product description, not a heuristic.
+- Communities (×1): not an answer: Generic/navigation term, not a heuristic.
+- Community (×1): not an answer: Generic/navigation term, not a heuristic.
+- Community Forum (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Company About (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Contact (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Cookie policy (×1): not an answer: A website footer link, not a combinatorial optimization heuristic.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Product marketing text, not a combinatorial optimization heuristic.
+- Customer Stories (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Customer support (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Customize Copilot (×1): not an answer: Product UI/marketing text, not a combinatorial optimization heuristic.
+- DOI (×1): not an answer: Digital Object Identifier, a publication identifier rather than a heuristic.
+- Daniel Palhazi Cuervo (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Data volume Total data volume (×1): not an answer: A webpage statistics label, not a combinatorial optimization heuristic.
+- Denis Pallez (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Developer articles (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Do not share my personal information (×1): not an answer: A privacy notice link, not a combinatorial optimization heuristic.
+- Docs (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Documentation (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Download (×1): not an answer: A website action label, not a combinatorial optimization heuristic.
+- Downloads Total downloads (×1): not an answer: A webpage statistics label, not a combinatorial optimization heuristic.
+- EC-Bestiary (×1): not an answer: A catalog of nature-inspired metaheuristics, not a heuristic itself.
+- EU/ME (×1): not an answer: The European Chapter on Metaheuristics working group, not a heuristic.
+- Eberhart (×1): not an answer: A researcher's surname (Russell Eberhart), not a combinatorial optimization heuristic.
+- Eduardo Hauck (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- Enterprises (×1): not an answer: A website navigation label, not a combinatorial optimization heuristic.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Events & webinars (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Explore Trending repos (×1): not an answer: GitHub UI navigation text, not a heuristic.
+- Fabio Daolio (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Federico Pagnozzi (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Felipe (×1): not an answer: A person's first name, not a combinatorial optimization heuristic.
+- Felipe Campelo (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Felipe Campelo 1 (×1): not an answer: A researcher's name with a trailing number, not a heuristic.
+- Fernanda Takahashi (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- Fernando Otero (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Fillipe Goulart (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- Financial services (×1): not an answer: An industry sector, not a combinatorial optimization heuristic.
+- Fork 73 (×1): not an answer: GitHub repository fork count UI text, not a heuristic.
+- GitHub (×1): not an answer: A code hosting platform, not a combinatorial optimization heuristic.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, not a heuristic.
+- GitHub Repository hosting (×1): not an answer: GitHub product marketing text, not a heuristic.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a heuristic.
+- GitHub Status (×1): not an answer: A GitHub service status page, not a heuristic.
+- Github repo (×1): not an answer: A code repository, not a combinatorial optimization heuristic.
+- Glover (×1): not an answer: The surname of researcher Fred Glover, not the name of a heuristic itself.
+- Government (×1): not an answer: A public sector domain, not a combinatorial optimization heuristic.
+- Healthcare (×1): not an answer: An industry sector, not a combinatorial optimization heuristic.
+- How novel is the 'novel' black hole optimization approach? (×1): not an answer: A paper title rather than the name of a heuristic.
+- Human-based (×1): not an answer: A broad metaheuristic taxonomy category, not a specific named heuristic.
+- ISBN (×1): not an answer: A book identifier standard, not a combinatorial optimization heuristic.
+- Iago A. de Carvalho (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Infrastructure (×1): not an answer: A generic term and common website navigation label, not a combinatorial optimization heuristic.
+- Insights (×1): not an answer: A generic word and common website navigation label, not a combinatorial optimization heuristic.
+- Integrations (×1): not an answer: A generic software term and website navigation label, not a combinatorial optimization heuristic.
+- InvenioRDM (×1): not an answer: InvenioRDM is an open-source research data management repository platform, not an optimization heuristic.
+- Issues 79 (×1): not an answer: A repository issue-tracker UI label, not a combinatorial optimization heuristic.
+- Iztok Fister Jr (×1): not an answer: A computer science researcher in evolutionary computation, not a heuristic.
+- JSTOR (×1): not an answer: JSTOR is an academic digital library, not a combinatorial optimization heuristic.
+- Jakub Grabski (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- James Brookhouse (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- James McDermott (×1): not an answer: A researcher in evolutionary computation, not a heuristic.
+- Joao Duro (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Juan Carlos Chacon-Hurtado (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Kennedy (×1): not an answer: A surname (such as James Kennedy, co-creator of Particle Swarm Optimization), not a named heuristic itself.
+- Kenneth Sörensen (×1): not an answer: An operations research scientist known for critiquing metaphor-based metaheuristics, not a heuristic.
+- Koen van der Blom (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Lars Magnus Hvattum (×1): not an answer: An operations research scientist, not a combinatorial optimization heuristic.
+- Leandro Santos Coelho (×1): not an answer: A researcher in optimization and swarm intelligence, not a heuristic.
+- Lessons from the Evolutionary Computation Bestiary (×1): not an answer: The title of a paper on metaphor-based metaheuristics, not a heuristic itself.
+- Luís Correia (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Machado de Assis (×1): not an answer: A Brazilian writer, not a combinatorial optimization heuristic.
+- Manage cookies (×1): not an answer: A website privacy-banner UI link, not a combinatorial optimization heuristic.
+- Manufacturing (×1): not an answer: A general industry term, not a combinatorial optimization heuristic.
+- Marc Sevaux (×1): not an answer: An operations research scientist, not a combinatorial optimization heuristic.
+- Marcelo Maia (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Marco Mollinetti (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Marco Pranzo (×1): not an answer: Marco Pranzo is an operations research academic, not a heuristic.
+- Marcus Ritt (×1): not an answer: Marcus Ritt is a computer science researcher, not a heuristic.
+- Metaheuristic (×1): not an answer: Metaheuristic is a general class of algorithms rather than a specific named heuristic.
+- Metaheuristics (×1): not an answer: Metaheuristics is a general class of algorithms rather than a specific named heuristic.
+- Michael Lones (×1): not an answer: Michael Lones is a researcher in evolutionary computation, not a heuristic.
+- Michał Okulewicz (×1): not an answer: Michał Okulewicz is a researcher, not a heuristic.
+- More info on how stats are collected (×1): not an answer: This is website UI text, not a heuristic.
+- My dashboard (×1): not an answer: This is website navigation text, not a heuristic.
+- Nadarajen Veerapen (×1): not an answer: Nadarajen Veerapen is a combinatorial optimization researcher, not a heuristic.
+- Name (×1): not an answer: Name is a generic label or table header, not a heuristic.
+- Nguyen Tri Hai (×1): not an answer: Nguyen Tri Hai is a researcher, not a heuristic.
+- Nonprofits (×1): not an answer: Nonprofits is a general category or UI label, not a heuristic.
+- Notifications (×1): not an answer: Notifications is website UI text, not a heuristic.
+- Nuno Rodrigues (×1): not an answer: Nuno Rodrigues is a researcher, not a heuristic.
+- OAI-PMH (×1): not an answer: OAI-PMH is a metadata harvesting protocol, not a heuristic.
+- OpenAIRE (×1): not an answer: OpenAIRE is an open science infrastructure, not a heuristic.
+- Other (×1): not an answer: Other is a generic UI label, not a heuristic.
+- Owein Thuillier (×1): not an answer: Owein Thuillier is a researcher, not a heuristic.
+- Paradiseo (×1): not an answer: ParadisEO is a software framework for metaheuristics, not a heuristic itself.
+- Partners (×1): not an answer: Partners is website navigation text, not a heuristic.
+- Paul Rubin (×1): not an answer: Paul Rubin is an operations research academic, not a heuristic.
+- Peter Lewis (×1): not an answer: Peter Lewis is a researcher, not a heuristic.
+- Physics/Chemistry-based (×1): not an answer: This is a broad category of metaheuristics rather than a specific named heuristic.
+- Pieter Leyman (×1): not an answer: Pieter Leyman is a researcher, not a heuristic.
+- Plant-based (×1): not an answer: This is a broad category of metaheuristics rather than a specific named heuristic.
+- Poli (×1): not an answer: Not a recognized named combinatorial optimization heuristic.
+- Policies (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Website marketing text, not a combinatorial optimization heuristic.
+- Preview (×1): not an answer: UI label, not a combinatorial optimization heuristic.
+- Pricing (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Principles (×1): not an answer: Generic term/navigation text, not a combinatorial optimization heuristic.
+- Privacy (×1): not an answer: Website footer/navigation text, not a combinatorial optimization heuristic.
+- Projects (×1): not an answer: GitHub/UI navigation label, not a combinatorial optimization heuristic.
+- Pull requests 2 (×1): not an answer: GitHub UI label with a count, not a combinatorial optimization heuristic.
+- README (×1): not an answer: Documentation filename, not a combinatorial optimization heuristic.
+- README.md (×1): not an answer: Documentation filename, not a combinatorial optimization heuristic.
+- README_maker (×1): not an answer: A tool/repository name for generating READMEs, not a combinatorial optimization heuristic.
+- REST API (×1): not an answer: An API architectural style, not a combinatorial optimization heuristic.
+- Readme (×1): not an answer: Documentation filename, not a combinatorial optimization heuristic.
+- Reload (×1): not an answer: UI action label, not a combinatorial optimization heuristic.
+- Report repository (×1): not an answer: GitHub UI action, not a combinatorial optimization heuristic.
+- Resende (×1): not an answer: A researcher's surname (Mauricio Resende), not a named heuristic itself.
+- Resource center (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a combinatorial optimization heuristic.
+- Roadmap (×1): not an answer: Planning/navigation label, not a combinatorial optimization heuristic.
+- Robin Purshouse (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Romain Billot (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Rubén Ruiz (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Ruud Koot (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- S2CID (×1): not an answer: Semantic Scholar Open Research Corpus dataset, not a combinatorial optimization heuristic.
+- Sander (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- Sara Silva (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Website navigation/product copy, not a heuristic.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Website navigation/product copy, not a heuristic.
+- Security (×1): not an answer: A general topic or website navigation label, not a heuristic.
+- Security and quality (×1): not an answer: Website navigation text, not a heuristic.
+- See all industries (×1): not an answer: Website navigation text, not a heuristic.
+- Sergio A. Rojas (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- Sign up (×1): not an answer: Website UI button text, not a heuristic.
+- Silvano Martello (×1): not an answer: An operations research professor/author, not a heuristic.
+- Skip to content (×1): not an answer: Website accessibility link text, not a heuristic.
+- Skip to main (×1): not an answer: Website accessibility link text, not a heuristic.
+- Small and medium teams (×1): not an answer: Website marketing/navigation text, not a heuristic.
+- Springer (×1): not an answer: An academic publisher, not a heuristic.
+- Star 694 (×1): not an answer: GitHub UI text showing a star count, not a heuristic.
+- Startups (×1): not an answer: Website navigation/marketing text, not a heuristic.
+- Status (×1): not an answer: Website navigation/UI text, not a heuristic.
+- Stefan Voß (×1): not an answer: An operations research researcher/author, not a heuristic.
+- Support Customer support (×1): not an answer: Website navigation/UI text, not a heuristic.
+- Tags (×1): not an answer: Website UI text, not a heuristic.
+- Terms (×1): not an answer: Website footer link text, not a heuristic.
+- Terms of Use (×1): not an answer: Website footer link text, not a heuristic.
+- The Psychiatrist (×1): not an answer: A literary work/title, not a heuristic.
+- The island of Doctor Moreau (×1): not an answer: A novel by H.G. Wells, not a heuristic.
+- Thomas Stützle (×1): not an answer: An optimization researcher/author, not a heuristic.
+- Training (×1): not an answer: A general machine learning or educational term, not a named combinatorial optimization heuristic.
+- Trajectory-based (×1): not an answer: A broad classification of metaheuristics rather than a specific named heuristic.
+- Trending repos (×1): not an answer: GitHub interface text, not an optimization heuristic.
+- Trust Center (×1): not an answer: Website navigation text, not an optimization heuristic.
+- Tushar Semwal (×1): not an answer: A person's name, not a combinatorial optimization heuristic.
+- View all files (×1): not an answer: GitHub interface text, not an optimization heuristic.
+- Views Total views (×1): not an answer: Analytics or web UI text, not an optimization heuristic.
+- Why GitHub (×1): not an answer: GitHub marketing/navigation text, not an optimization heuristic.
+- Yuri Lavinas (×1): not an answer: A researcher's name, not a combinatorial optimization heuristic.
+- _config.yml (×1): not an answer: A Jekyll configuration filename, not an optimization heuristic.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance banner text, not an optimization heuristic.
+- agents (×1): not an answer: A generic computing term, not a specific named heuristic.
+- analysis_files (×1): not an answer: A directory or file name, not an optimization heuristic.
+- annealing (×1): not an answer: A generic physical process; the named heuristic is Simulated Annealing.
+- ants (×1): not an answer: A generic noun; the named heuristic is Ant Colony Optimization.
+- arXiv (×1): not an answer: A preprint repository, not an optimization heuristic.
+- bats (×1): not an answer: A generic noun; the named heuristic is the Bat Algorithm.
+- bestiary (×1): not an answer: A generic noun or repository name, not a named optimization heuristic.
+- bestiary_references (×1): not an answer: A file or identifier name, not an optimization heuristic.
+- books (×1): not an answer: A generic noun, not an optimization heuristic.
+- category (×1): not an answer: A generic noun, not an optimization heuristic.
+- colonization by an empire (×1): not an answer: A generic phrase rather than a named heuristic such as the Imperialist Competitive Algorithm.
+- colony (×1): not an answer: A generic noun rather than a specific named colony-based heuristic.
+- combinatorial optimization (×1): not an answer: The problem domain itself, not a heuristic.
+- countries (×1): not an answer: A generic noun, not an optimization heuristic.
+- doi (×1): not an answer: Digital Object Identifier, not an optimization heuristic.
+- doi2bib.R (×1): not an answer: An R script filename, not an optimization heuristic.
+- echolocation (×1): not an answer: A biological mechanism used in the Bat Algorithm, not a named heuristic itself.
+- estimation of distribution algorithms (×1): the model's name 'Estimation of Distribution Algorithm' is already in the bank: A well-known family of probabilistic model-building metaheuristics for combinatorial optimization.
+- evolutionary computation (×1): not an answer: A broad research field rather than a specific named metaheuristic or local-search heuristic.
+- fcampelo (×1): not an answer: A GitHub username, not an optimization heuristic.
+- fcampelo/EC-Bestiary Release (×1): not an answer: A GitHub release title, not an optimization heuristic.
+- fcampelo/EC-Bestiary-v2.0.1.zip (×1): not an answer: A zip archive filename, not an optimization heuristic.
+- fireflies (×1): not an answer: A plural noun rather than the named Firefly Algorithm.
+- flies (×1): not an answer: A common noun, not a named optimization heuristic.
+- flock (×1): not an answer: A common noun, not a named optimization heuristic.
+- frogs (×1): not an answer: A plural noun rather than a named heuristic such as the Shuffled Frog-Leaping Algorithm.
+- gitignore (×1): not an answer: A Git configuration filename, not an optimization heuristic.
+- graphs (×1): not an answer: A mathematical and data-structure concept, not an optimization heuristic.
+- gravity (×1): not an answer: A physical concept rather than a named heuristic such as the Gravitational Search Algorithm.
+- guide to writing better articles (×1): not an answer: A webpage or article title, not an optimization heuristic.
+- here (×1): not an answer: A common English word, not an optimization heuristic.
+- how we use cookies (×1): not an answer: A website cookie-notice heading, not an optimization heuristic.
+- http://creativecommons.org/licenses/by-nc-sa/4.0/ (×1): not an answer: A Creative Commons license URL, not an optimization heuristic.
+- http://ijoce.iust.ac.ir/article-1-306-en.html (×1): not an answer: A journal article URL, not an optimization heuristic.
+- http://ijoce.iust.ac.ir/article-1-306-en.pdf (×1): not an answer: A journal article PDF URL, not an optimization heuristic.
+- https://github.com/fcampelo/EC-Bestiary (×1): not an answer: A GitHub repository URL, not an optimization heuristic.
+- https://github.com/fcampelo/EC-Bestiary/tree/v2.0.1 (×1): not an answer: A GitHub repository tag URL, not an optimization heuristic.
+- img (×1): not an answer: An HTML tag or image abbreviation, not an optimization heuristic.
+- incomplete (×1): not an answer: A status label or adjective, not an optimization heuristic.
+- iteratively (×1): not an answer: An adverb rather than a named combinatorial optimization heuristic.
+- leapfrogs (×1): not an answer: A common word rather than a named heuristic (e.g., Shuffled Frog Leaping Algorithm).
+- metaheuristic (×1): not an answer: The general class of algorithms rather than a specific named instance.
+- metaheuristics (×1): not an answer: The plural of the general class rather than a specific named heuristic.
+- metallurgy (×1): not an answer: The physical domain that inspired simulated annealing, not a heuristic itself.
+- microbats (×1): not an answer: The biological inspiration for the Bat Algorithm, not a named heuristic.
+- multi-objective (×1): not an answer: A problem characteristic rather than a named optimization heuristic.
+- multi-objective optimization (×1): not an answer: A problem class and subfield of optimization, not a named heuristic.
+- news (×1): not an answer: Not a combinatorial optimization heuristic.
+- newspapers (×1): not an answer: Not a combinatorial optimization heuristic.
+- optimizes (×1): not an answer: A verb rather than a named heuristic.
+- particles (×1): not an answer: A component of Particle Swarm Optimization, not a named heuristic itself.
+- position (×1): not an answer: A state variable in swarm algorithms rather than a named heuristic.
+- probabilistic (×1): not an answer: An adjective describing algorithm behavior, not a named heuristic.
+- pseudocode (×1): not an answer: A notation for describing algorithms, not a heuristic.
+- removed (×1): not an answer: Not a combinatorial optimization heuristic.
+- scholar (×1): not an answer: Not a combinatorial optimization heuristic.
+- senorramirez (×1): not an answer: Appears to be a username or noise, not a named heuristic.
+- simulating (×1): not an answer: A verb rather than a named heuristic.
+- spiral (×1): not an answer: Too ambiguous on its own to identify a specific named heuristic.
+- this paper (×1): not an answer: A phrase from academic text, not a heuristic.
+- travelling salesman problem (×1): not an answer: A classic NP-hard optimization problem, not a heuristic.
+- upgrade your browser (×1): not an answer: Webpage UI text, not a heuristic.
+- velocity (×1): not an answer: A state variable in Particle Swarm Optimization, not a named heuristic.
+- which? (×1): not an answer: Not a combinatorial optimization heuristic.

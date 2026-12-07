@@ -1,0 +1,187 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## portable-media-player · Name a portable media player
+- A released bootloader; · ×1
+- Aakash 2 · ×1
+- Acer CloudMobile S500 · ×1
+- Acer Liquid A1 · ×1
+- Acer Liquid Metal · ×1
+- Amazon Fire · ×1
+- Apacer · ×1
+- Archos 43 · ×1
+- Archos 70 · ×1
+- Archos FM Recorder · ×1
+- Archos Ondio FM · ×1
+- Archos Ondio SP · ×1
+- Archos Player/Studio · ×1
+- Archos Recorder v1 · ×1
+- Archos Recorder v2 · ×1
+- BenQ · ×1
+- BeoSound 2 · ×1
+- BlackBerry Torch · ×1
+- BlackBerry Torch 9800 · ×1
+- Boombox · ×1
+- Cassette adapter · ×1
+- Cowon A2 page · ×1
+- Cowon D2 · ×1
+- Creative ZEN Mozaic · ×1
+- Creative ZEN X-Fi 2 · ×1
+- Creative ZEN X-Fi 3 · ×1
+- Creative ZVM · ×1
+- Digital audio players · ×1
+- Empeg Car · ×1
+- EnTourage eDGe · ×1
+- FiiO M3K · ×1
+- Fire HD · ×1
+- Fire HDX · ×1
+- GCC port project · ×1
+- Gigabeat T page · ×1
+- Gigabeat V page · ×1
+- GoGear 3100 page · ×1
+- HTC Dream · ×1
+- HTC TyTN · ×1
+- HTC TyTN II · ×1
+- HTC Wizard · ×1
+- Handxom · ×1
+- Helio Ocean · ×1
+- HiBy R3 Pro II · ×1
+- HiFiMan HM-60x · ×1
+- HiFiMan HM-801 · ×1
+- Hidizs AP80 PRO MAX · ×1
+- HipZip · ×1
+- IBall · ×1
+- IBasso DX50/DX90 · ×1
+- IPad 2 · ×1
+- IPad Air · ×1
+- IPad Air 2 · ×1
+- IPad Mini · ×1
+- IPad Mini 2 · ×1
+- IPad Mini 3 · ×1
+- IPad Mini 4 · ×1
+- IPad Pro · ×1
+- IPhone · ×1
+- Kobo Arc · ×1
+- Kyocera Zio · ×1
+- LG Voyager · ×1
+- LG enV Touch · ×1
+- Lasonic · ×1
+- LeapFrog Epic · ×1
+- Login · ×1
+- M3Po · ×1
+- Main · ×1
+- Meizu · ×1
+- Meizu M6 · ×1
+- Microsoft PixelSense · ×1
+- Motorola i1 · ×1
+- Motorola i860 · ×1
+- Nexus 7 · ×1
+- Nexus One · ×1
+- Nintendo 3DS · ×1
+- Nokia 5230 · ×1
+- Nokia 5250 · ×1
+- Nokia 5800 XpressMusic · ×1
+- Nokia C5-00 · ×1
+- Nokia C5-03 · ×1
+- Nokia N1 · ×1
+- Nook HD · ×1
+- Nook Tablet · ×1
+- Oakley THUMP · ×1
+- Olympus M-Robe 100 · ×1
+- Olympus M:Robe 500 · ×1
+- Onda VX747 · ×1
+- Onda VX757 · ×1
+- Onda VX767 · ×1
+- OpenNeo · ×1
+- Oscar · ×1
+- Packard Bell Vibe 500 · ×1
+- Palm · ×1
+- Personal FM transmitter · ×1
+- Philips · ×1
+- Philips GoGear HDD16x0 · ×1
+- Philips GoGear HDD63x0 · ×1
+- Philips GoGear SA9200 · ×1
+- Pocket eDGe · ×1
+- Portable media player · ×1
+- Portable media players · ×1
+- Rio Receiver · ×1
+- Rockbox Privacy Policy · ×1
+- Rockbox Utility · ×1
+- Rockchip rk27xx · ×1
+- Samsung M800 Instinct · ×1
+- Samsung P2 · ×1
+- Samsung YH-820 · ×1
+- Samsung YH-920 · ×1
+- Samsung YH-925 · ×1
+- SanDisk Sansa Clip · ×1
+- SanDisk Sansa Clip Zip · ×1
+- SanDisk Sansa Clip+ · ×1
+- SanDisk Sansa Fuze · ×1
+- SanDisk Sansa c200 · ×1
+- SanDisk Sansa e200 · ×1
+- SanDisk Sansa e200R · ×1
+- SanDisk Sansa e200v2 · ×1
+- Sandisk · ×1
+- Sansa Connect · ×1
+- Sansa m200v4 · ×1
+- Sanyo · ×1
+- Screenless digital audio players · ×1
+- Search · ×1
+- Shanling Q1 · ×1
+- ShoqBox · ×1
+- Shuffle play · ×1
+- SoC · ×1
+- Sony · ×1
+- Sony NW-A80x page · ×1
+- Sony NWZ-E360 · ×1
+- Sony NWZ-E370 · ×1
+- Sony NWZ-E380 · ×1
+- Sony Xperia Tablet Z · ×1
+- Sony Xperia X · ×1
+- Sony Xperia X Performance · ×1
+- Sony Xperia XA · ×1
+- Sony Xperia Z · ×1
+- Sony Xperia Z1 Compact · ×1
+- Sony Xperia Z2 · ×1
+- Sony Xperia Z2 tablet · ×1
+- Sony Xperia Z3 · ×1
+- Sony Xperia Z3 Compact · ×1
+- Sony Xperia Z3 Tablet Compact · ×1
+- Sony Xperia Z4 Tablet · ×1
+- Sony Xperia Z5 · ×1
+- Sony Xperia Z5 Compact · ×1
+- Sony Xperia Z5 Premium · ×1
+- Surfans F28 · ×1
+- Tablet computers · ×1
+- Talkboy · ×1
+- Target · ×1
+- Tekpix · ×1
+- Telechips SOC · ×1
+- Tesco Hudl · ×1
+- Tesco Hudl 2 · ×1
+- The Pacemaker · ×1
+- This list may not reflect recent changes · ×1
+- Toshiba Gigabeat F & X · ×1
+- Toshiba Gigabeat S · ×1
+- Waterproof audio player · ×1
+- Wiki · ×1
+- Windows Mobile devices · ×1
+- XDuoo X20 · ×1
+- XDuoo X3 · ×1
+- XDuoo X3ii · ×1
+- Zii EGG · ×1
+- iAudio M3 · ×1
+- iAudio M5 · ×1
+- iAudio X5 · ×1
+- iPod 1st and 2nd Gen · ×1
+- iPod 3rd Gen · ×1
+- iPod 4th Gen Grayscale · ×1
+- iPod Color/Photo · ×1
+- iPod Nano 1st Gen · ×1
+- iPod Nano 2nd Gen · ×1
+- iPod Nano 3rd Gen · ×1
+- iPod Nano 4th Gen · ×1
+- iriver H10 20GB · ×1
+- iriver H10 5GB · ×1
+- iriver H100/115 · ×1
+- iriver H120/140 · ×1
+- iriver H320/340 · ×1

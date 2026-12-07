@@ -1,0 +1,164 @@
+# Missed-guess triage: cpu-socket.md (2026-12-06)
+
+## cpu-socket · Name a CPU socket
+
+- 21064A (×1): not an answer: DEC Alpha CPU model number, not a socket or slot standard.
+- 21164A (×1): not an answer: DEC Alpha CPU model number, not a socket or slot standard.
+- 21264A (×1): not an answer: DEC Alpha CPU model number, not a socket or slot standard.
+- AM4 chipsets (×1): not an answer: Chipsets are support chips; AM4 is the socket, so this names a different kind of thing.
+- AM5 chipsets (×1): not an answer: Chipsets are support chips; AM5 is the socket, so this names a different kind of thing.
+- AMD (×1): not an answer: A company, not a socket or slot standard.
+- AMD APUs (×1): not an answer: A product line of processors, not a socket.
+- AMD chipsets (×1): not an answer: Support chips, not a socket or slot standard.
+- AMD sockets (×1): not an answer: Generic plural, not a single named socket.
+- ATI chipsets (×1): not an answer: Graphics and support chips, not a socket or slot standard.
+- Alder Lake (×1): not an answer: An Intel CPU microarchitecture family, not a socket.
+- Alpha (×1): not an answer: A DEC processor architecture, not a socket or slot standard.
+- Arrow Lake (×1): not an answer: An Intel CPU family, not a socket.
+- Athlon (×1): not an answer: An AMD CPU family, not a socket.
+- Athlon 64 (×1): not an answer: An AMD CPU family, not a socket.
+- Athlon 64 FX (×1): not an answer: An AMD CPU model line, not a socket.
+- Athlon 64 X2 (×1): not an answer: An AMD CPU model line, not a socket.
+- Athlon II (×1): not an answer: An AMD CPU family, not a socket.
+- Athlon MP (×1): not an answer: An AMD CPU line, not a socket.
+- Athlon X2 (×1): not an answer: An AMD CPU line, not a socket.
+- Athlon XP (×1): not an answer: An AMD CPU line, not a socket.
+- Athlon XP-M (×1): not an answer: An AMD mobile CPU line, not a socket.
+- Bristol Ridge (×1): not an answer: An AMD APU codename, not a socket.
+- C3 (×1): not an answer: A VIA CPU line, not a socket.
+- CPU socket (×1): not an answer: Generic phrase restating the prompt, not a named socket.
+- CPU sockets (×1): not an answer: Generic plural for the category, not a named socket.
+- Celeron (×1): not an answer: Intel processor brand, not a socket.
+- Celeron D (×1): not an answer: Intel processor brand, not a socket.
+- Celeron M (×1): not an answer: Intel processor brand, not a socket.
+- Coffee Lake (×1): not an answer: Intel microarchitecture codename, not a socket name.
+- Comet Lake (×1): not an answer: Intel microarchitecture codename, not a socket name.
+- Cooper Lake (×1): not an answer: Intel Xeon codename, not a socket name.
+- Core 2 Duo (×1): not an answer: Intel processor brand, not a socket.
+- Core 2 Quad (×1): not an answer: Intel processor brand, not a socket.
+- Core Duo (×1): not an answer: Intel processor brand, not a socket.
+- Core Solo (×1): not an answer: Intel processor brand, not a socket.
+- Cyrix (×1): not an answer: CPU company name, not a socket.
+- Cyrix III (×1): not an answer: Cyrix processor brand, not a socket.
+- DIP (×1): not an answer: Dual Inline Package is a generic chip package form, not a named CPU socket standard.
+- DMI (×1): not an answer: Intel chipset link interface, not a CPU socket.
+- Daughter Card (×1): not an answer: Generic term for a daughterboard, not a named socket.
+- Desktop sockets (×1): not an answer: Generic category, not a named socket.
+- Duron (×1): not an answer: AMD processor brand, not a socket.
+- Emerald Rapids (×1): not an answer: Intel Xeon codename, not a socket name.
+- Epyc Genoa (×1): not an answer: AMD EPYC codename, not a socket name.
+- Epyc Siena (×1): not an answer: AMD EPYC codename, not a socket name.
+- FL1 (×1): **to the Inbox** as FL1 (heisenbug): AMD mobile/embedded processor socket designation (Socket FL1).
+- FP4 (×1): **to the Inbox** as FP4 (race): AMD mobile processor socket designation (Socket FP4).
+- FP5 (×1): **to the Inbox** as FP5 (race): AMD mobile processor socket designation (Socket FP5).
+- FP6 (×1): **to the Inbox** as FP6 (race): AMD mobile processor socket designation (Socket FP6).
+- FP7 (×1): **to the Inbox** as FP7 (heisenbug): AMD mobile processor socket (FP7) used for Llano/Trinity-era APUs.
+- FP8 (×1): **to the Inbox** as FP8 (heisenbug): AMD mobile processor socket (FP8) used for later Ryzen mobile APUs.
+- FT4 (×1): **to the Inbox** as FT4 (heisenbug): AMD BGA-style mobile socket designation (FT4), not a socket players commonly recall.
+- FT5 (×1): **to the Inbox** as FT5 (heisenbug): AMD BGA-style mobile socket designation (FT5), not a socket players commonly recall.
+- FX Vishera (×1): not an answer: CPU microarchitecture/family, not a socket.
+- FX Zambezi (×1): not an answer: CPU microarchitecture/family, not a socket.
+- G3 (×1): the model's name 'Socket G3' is already in the bank: Intel's rPGA988B mobile socket, also called Socket G3.
+- Granite Rapids (×1): not an answer: Intel Xeon microarchitecture, not a socket.
+- HP (×1): not an answer: Company name, not a socket.
+- Haswell (×1): not an answer: CPU microarchitecture, not a socket.
+- Haswell Refresh (×1): not an answer: CPU microarchitecture, not a socket.
+- IDT (×1): not an answer: Company name (Integrated Device Technology), not a socket.
+- ISAs (×1): not an answer: Instruction set architectures, not a socket.
+- Ice Lake-SP (×1): not an answer: Intel Xeon microarchitecture, not a socket.
+- Intel (×1): not an answer: Company name, not a socket.
+- Itanium (×1): not an answer: CPU family, not a socket.
+- Itanium 2 (×1): not an answer: CPU family, not a socket.
+- Ivy Bridge (×1): not an answer: CPU microarchitecture, not a socket.
+- Ivy Bridge-E (×1): not an answer: CPU microarchitecture, not a socket.
+- K5 (×1): not an answer: AMD CPU, not a socket.
+- K6 (×1): not an answer: AMD CPU, not a socket.
+- K6-2 (×1): not an answer: AMD CPU, not a socket.
+- K6-III (×1): not an answer: AMD CPU, not a socket.
+- Kabini (×1): not an answer: AMD CPU codename, not a socket.
+- Kaby Lake (×1): not an answer: Intel CPU microarchitecture, not a socket.
+- Kaveri (×1): not an answer: Kaveri is an AMD APU codename, not a CPU socket.
+- LGA (×1): not an answer: LGA is a generic package type (Land Grid Array), not a specific named socket.
+- Laptops (×1): not an answer: Laptops are a device category, not a socket.
+- MII (×1): not an answer: No known processor socket by this name.
+- Meteor Lake (×1): not an answer: Meteor Lake is an Intel CPU microarchitecture codename, not a socket.
+- Milan (×1): not an answer: Milan is an AMD EPYC codename, not a socket.
+- Mobile Celeron (×1): not an answer: Mobile Celeron is a CPU product line, not a socket.
+- Mobile sockets (×1): not an answer: This is a generic category, not a named socket.
+- Naples (×1): not an answer: Naples is an AMD EPYC codename, not a socket.
+- Nehalem (×1): not an answer: Nehalem is an Intel microarchitecture codename, not a socket.
+- NexGen (×1): not an answer: NexGen was a CPU company, not a socket.
+- Nx586 (×1): not an answer: Nx586 is a NexGen CPU model, not a socket.
+- Opteron (×1): not an answer: Opteron is an AMD CPU family, not a socket.
+- Other packages (×1): not an answer: This is a generic phrase, not a named socket.
+- PA-8800 (×1): not an answer: PA-8800 is an HP PA-RISC CPU, not a socket.
+- PA-8900 (×1): not an answer: PA-8900 is an HP PA-RISC CPU, not a socket.
+- PCIe (×1): not an answer: PCIe is an expansion bus slot standard, not a CPU socket.
+- PGA (×1): not an answer: PGA (Pin Grid Array) is a generic package type, not a specific named socket.
+- PGA Sockets (×1): not an answer: This is a generic category, not a named socket.
+- PGA132 (×1): not an answer: PGA132 describes a package pin count, not a named socket.
+- PGA168 (×1): not an answer: PGA168 describes a package pin count, not a named socket.
+- PGA68 (×1): not an answer: PGA68 describes a package pin count, not a named socket.
+- PGAs (×1): not an answer: This is a generic plural of a package type, not a named socket.
+- PLCC (×1): not an answer: PLCC is a chip package type, not a CPU socket.
+- Pentium (×1): not an answer: Pentium is an Intel CPU brand, not a socket.
+- Pentium 4 (×1): not an answer: Pentium 4 is a processor line, not a socket; it used Socket 423, 478, and 775.
+- Pentium 4 EE (×1): not an answer: A processor model, not a socket name.
+- Pentium 4 M (×1): not an answer: A mobile processor model, not a socket name.
+- Pentium D (×1): not an answer: A processor line, not a socket name.
+- Pentium II (×1): not an answer: A processor line; it used Slot 1, not a socket named after it.
+- Pentium II Xeon (×1): not an answer: A processor line, not a socket name.
+- Pentium III (×1): not an answer: A processor line, not a socket name.
+- Pentium M (×1): not an answer: A processor line; the related Socket M is named differently.
+- Pentium MMX (×1): not an answer: A processor model, not a socket name.
+- Pentium Pro (×1): not an answer: A processor line; it used Socket 8, not a socket named after it.
+- Pentium XE (×1): not an answer: Not a socket name; it is a processor branding.
+- Phenom (×1): not an answer: An AMD processor family, not a socket name.
+- Phenom II (×1): not an answer: An AMD processor family, not a socket name.
+- Picasso 12nm (×1): not an answer: A codename for an APU variant, not a socket.
+- Raptor Lake (×1): not an answer: A microarchitecture codename, not a socket.
+- Rise (×1): not an answer: Refers to a CPU vendor (Rise Technology), not a socket.
+- Rocket Lake (×1): not an answer: A microarchitecture codename, not a socket.
+- Rome (×1): not an answer: A server CPU codename (Zen 2 EPYC); its socket is SP3.
+- Ryzen (×1): not an answer: An AMD processor brand, not a socket name.
+- S1 (×1): the model's name 'Socket S1' is already in the bank: AMD's Socket S1 is a real mobile processor socket from 2011.
+- SP4 (×1): **to the Inbox** as Socket SP4 (heisenbug): AMD's Socket SP4 is a real socket used by certain AMD embedded processors.
+- Sandy Bridge (×1): not an answer: An Intel microarchitecture codename, not a socket.
+- Sandy Bridge-E (×1): not an answer: A processor platform codename, not a socket name.
+- Sapphire Rapids (×1): not an answer: A server microarchitecture codename, not a socket.
+- Sempron (×1): not an answer: An AMD processor line, not a socket name.
+- Server sockets (×1): not an answer: A generic category, not a named socket.
+- Sierra Forest (×1): not an answer: An Intel server CPU codename, not a socket.
+- Skylake (×1): not an answer: A CPU microarchitecture, not a socket.
+- Slot (×1): not an answer: Generic term; only specific slots like Slot 1 or Slot A are named sockets.
+- Socket 1207FX (×1): **to the Inbox** as Socket 1207FX (race): AMD server socket variant, also called Socket F+ era, used for Opteron processors.
+- Socket 288 (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket 431 (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket 499 (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket 587 (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket B2 (×1): **to the Inbox** as Socket B2 (race): A named Intel-style socket designation, though rarely recalled.
+- Socket H (×1): **to the Inbox** as Socket H (leak): Intel's name for LGA 1156.
+- Socket H2 (×1): **to the Inbox** as Socket H2 (leak): Intel's name for LGA 1155.
+- Socket H3 (×1): **to the Inbox** as Socket H3 (leak): Intel's name for LGA 1150.
+- Socket H4 (×1): **to the Inbox** as Socket H4 (leak): Intel's name for LGA 1151.
+- Socket L (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket LS (×1): **to the Inbox** as Socket LS (race): Intel's name for LGA 771 server socket.
+- Socket N (×1): not an answer: Not a socket I can confirm as a named standard.
+- Socket R (×1): **to the Inbox** as Socket R (leak): Intel's name for LGA 2011.
+- Socket R4 (×1): **to the Inbox** as Socket R4 (race): Intel's name for LGA 2066.
+- Socket name (×1): not an answer: A placeholder phrase, not a named socket.
+- TR4 chipsets (×1): not an answer: Refers to chipsets, not the TR4 socket itself.
+- Turion 64 (×1): not an answer: A mobile CPU family, not a socket.
+- Turion 64 X2 (×1): not an answer: A mobile CPU, not a socket.
+- VIA (×1): not an answer: A company name, not a socket.
+- WinChip (×1): not an answer: A CPU line and company, not a socket.
+- Xeon (×1): not an answer: Xeon is an Intel CPU product line, not a socket; its sockets (such as LGA 3647) are named separately.
+- Xeon Phi (×1): not an answer: Xeon Phi is an Intel many-core processor family, not a socket standard.
+- Xeon processors (×1): not an answer: This describes a CPU product line, not a named processor socket or slot standard.
+- mP6 (×1): **to the Inbox** as mP6 (heisenbug): Socket mP6 is an Intel mobile processor socket from the Pentium II/III era, though I am not fully certain of the details.
+- rPGA (×1): not an answer: rPGA is a family prefix for Intel reduced pin-grid-array packages, not one specific named socket.
+- rPGA 946B/947 (×1): **to the Inbox** as rPGA 946B/947 (race): This is an Intel rPGA socket designation for mobile processors, with the 946B/947 variant naming.
+- rPGA 988A (×1): **to the Inbox** as rPGA988A (leak): Intel's Socket G1 (rPGA988A) was used for mobile Sandy Bridge and Ivy Bridge processors.
+- sTR5 chipsets (×1): the model's name 'sTR5' is already in the bank: sTR5 is AMD's Socket sTR5 for Threadripper processors; "chipsets" is a wrong word but the socket is real.
+- sTRX4 chipsets (×1): the model's name 'sTRX4' is already in the bank: sTRX4 is AMD's Socket sTRX4 for Threadripper 3000-series processors; "chipsets" is a wrong word but the socket is real.
+- sWRX8 chipsets (×1): the model's name 'sWRX8' is already in the bank: sWRX8 is AMD's Socket sWRX8 for Threadripper PRO workstation processors; "chipsets" is a wrong word but the socket is real.

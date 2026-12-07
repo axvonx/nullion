@@ -1,0 +1,13 @@
+# Authority discovery: package-manager (Name a package manager)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_software_package_management_systems: head 54/75, bank 44/73, 288 list items. Wikipedia's 'List of' page for package managers. It groups them by package format (binary, source, hybrid) and then by OS family, and also includes application-
+  - new to the bank (examples): openSUSE 's ZYpp, slapt-get, Accrescent, Amazon Appstore, SlideME, App Store, Ninite, SMP/E, MacPorts for macOS ;, CRAN, CTAN, Leiningen, LuaRocks, Maven, PEAR, Jfrog Artifactory, Artifact Keeper, RepoFlow, ProGet by Inedo, Cloudsmith
+- ★ candidate https://github.com/damon-kwok/awesome-package-manager: head 50/75, bank 36/73, 646 list items. Larger awesome-list with a table of package managers by language. Last pushed May 2025.
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://github.com/nilsding/awesome-package-management: head 39/75, bank 33/73, 187 list items. Curated awesome-list of package managers grouped by programming language and operating system. Last updated around late 2023.
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Blog, Events & webinars, Partners, Changelog
+- · https://packages.ecosyste.ms/registries: head 23/75, bank 17/73, 122 list items. Maintained index of more than 80 package registries and ecosystems tracked by ecosyste.ms, covering language and system packages (Debian, Helm and others), with
+- · https://en.wikipedia.org/wiki/Category:Package_management_systems: head 3/75, bank 2/73, 30 list items. Wikipedia category of package-manager articles, with 7 subcategories (for example, free package management systems and Linux package management systems). Good f
+- · https://github.com/librariesio/package-managers: head 2/75, bank 1/73, 100 list items. Archived Libraries.io repository with metadata on the package managers and registries it supported (npm, Maven, PyPI, RubyGems, Cargo and others). Machine-reada

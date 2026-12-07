@@ -1,0 +1,183 @@
+# Missed-guess triage: basic-keyword.md (2026-12-07)
+
+## basic-keyword · Name a BASIC keyword
+
+- + c.innerHTML + (×1): not an answer: JavaScript DOM string concatenation snippet, not a BASIC keyword.
+- 206/$CE 10/$0A (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 2/$02 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 3/$03 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 4/$04 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 5/$05 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 6/$06 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 7/$07 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 8/$08 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 206/$CE 9/$09 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 10/$0A (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 11/$0B (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 12/$0C (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 13/$0D (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 14/$0E (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 15/$0F (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 16/$10 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 17/$11 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 18/$12 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 19/$13 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 2/$02 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 20/$14 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 21/$15 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 22/$16 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 23/$17 (×1): not an answer: Bytecode/token table representation rather than a BASIC keyword.
+- 254/$FE 24/$18 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 25/$19 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 26/$1A (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 27/$1B (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 28/$1C (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 29/$1D (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 3/$03 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 30/$1E (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 31/$1F (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 32/$20 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 33/$21 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 34/$22 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 35/$23 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 36/$24 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 37/$25 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 38/$26 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 4/$04 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 5/$05 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 6/$06 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 7/$07 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 8/$08 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- 254/$FE 9/$09 (×1): not an answer: This is a two-byte BASIC token encoding, not a BASIC keyword.
+- A.P.P.L.E. Legacy (×1): not an answer: This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword.
+- A.P.P.L.E. Library (×1): not an answer: This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword.
+- A.P.P.L.E. Tutorials (×1): not an answer: This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword.
+- ALS CPM Card Manuals (×1): not an answer: A hardware manual title, not a BASIC keyword.
+- APPS (×1): not an answer: A software category label, not a BASIC keyword.
+- About Advertising (×1): not an answer: A website navigation link, not a BASIC keyword.
+- Advertising (×1): not an answer: A website navigation link, not a BASIC keyword.
+- Apple Archives (×1): not an answer: An archive section title, not a BASIC keyword.
+- Apple II (×1): not an answer: A computer model, not a BASIC keyword.
+- Apple II Apple-Dayton User Group Items (×1): not an answer: An archive collection title, not a BASIC keyword.
+- Apple II DOS & Commands FAQ (×1): not an answer: A FAQ document title, not a BASIC keyword.
+- Apple II Disk Viewer (×1): not an answer: A utility program, not a BASIC keyword.
+- Apple II Programmer's Reference (×1): not an answer: A reference book title, not a BASIC keyword.
+- Apple II Textfiles (×1): not an answer: An archive collection title, not a BASIC keyword.
+- Apple IIGS (×1): not an answer: A computer model, not a BASIC keyword.
+- Apple IIGS TML Pascal (×1): not an answer: A Pascal compiler, not a BASIC keyword.
+- Apple III (×1): not an answer: A computer model, not a BASIC keyword.
+- Apple III Business BASIC Bylines (×1): not an answer: A publication or article series, not a BASIC keyword.
+- Apple Older Software Downloads (×1): not an answer: A webpage section title, not a BASIC keyword.
+- Apple Source (×1): not an answer: An archive or publication title, not a BASIC keyword.
+- Apple-Dayton User Group Items (×1): not an answer: An archive collection title, not a BASIC keyword.
+- Applesoft (×1): not an answer: A BASIC dialect name, not a BASIC keyword.
+- Applesoft BASIC Frequently Asked Questions (×1): not an answer: A FAQ document title, not a BASIC keyword.
+- Applesoft BASIC in JavaScript (×1): not an answer: An emulator project title, not a BASIC keyword.
+- Applesoft Basic Programming Reference Manual (×1): not an answer: A manual title, not a BASIC keyword.
+- Applesoft ][ Tokens (×1): not an answer: A reference document title, not a BASIC keyword.
+- Applied Engineering (×1): not an answer: A hardware company, not a BASIC keyword.
+- Applied Engineering Archives (×1): not an answer: An archive section title, not a BASIC keyword.
+- BASIC ROM (×1): not an answer: A hardware or documentation concept, not a BASIC statement or function.
+- BASIC expansions (×1): not an answer: A category or topic heading rather than a BASIC keyword.
+- BASIC functions (×1): not an answer: A category or topic heading rather than a BASIC keyword.
+- BASIC keyword abbreviations (×1): not an answer: A documentation topic rather than a BASIC keyword.
+- BASIC operators (×1): not an answer: A category or topic heading rather than a BASIC keyword.
+- BASIC system variables (×1): not an answer: A category or topic heading rather than a BASIC keyword.
+- BASIC-Command (×1): not an answer: A wiki category or template name, not a BASIC keyword.
+- Beagle Bros (×1): not an answer: An Apple II software publisher, not a BASIC keyword.
+- Beagle Bros Software Repository (×1): not an answer: A software archive, not a BASIC keyword.
+- Big Computer Games Programs (×1): not an answer: A book or program collection title, not a BASIC keyword.
+- Bill Martens (×1): not an answer: A person's name, not a BASIC keyword.
+- Books APPS (×1): not an answer: A site section or category name, not a BASIC keyword.
+- Brutal Deluxe Releases MountIt ver. 1.4 (×1): not an answer: A software release announcement, not a BASIC keyword.
+- Business BASIC Bylines (×1): not an answer: A publication or column title, not a BASIC keyword.
+- C64-Commands (×1): not an answer: A wiki category name, not a BASIC keyword.
+- C64-Wiki:Code Example (×1): not an answer: A wiki page title, not a BASIC keyword.
+- CPS (×1): not an answer: An acronym (such as characters per second), not a classic BASIC keyword.
+- Call-A.P.P.L.E (×1): not an answer: An Apple II magazine and organization, not a BASIC keyword.
+- Call-A.P.P.L.E. 1978-90 (×1): not an answer: A magazine archive title, not a BASIC keyword.
+- Call-A.P.P.L.E. 2002-11 (×1): not an answer: A magazine issue title, not a BASIC keyword.
+- Catalogs (×1): not an answer: A plural noun or category name, not a BASIC keyword.
+- Commands are in the range 128–162/$80–A2 (×1): not an answer: A descriptive sentence about token ranges, not a BASIC keyword.
+- Commodore 128 (×1): not an answer: A home computer model, not a BASIC keyword.
+- Commodore 16 (×1): not an answer: A home computer model, not a BASIC keyword.
+- Contact A.P.P.L.E (×1): not an answer: A website navigation link, not a BASIC keyword.
+- DOCS (×1): not an answer: Website navigation label, not a BASIC keyword.
+- DOCS 68000 Tiny Basic Page (×1): not an answer: Webpage title, not a BASIC keyword.
+- David Schmenk Updates Plasma SDK (×1): not an answer: News article headline, not a BASIC keyword.
+- David Schmenk’s new Virtual Machine for Apple II (×1): not an answer: News article headline, not a BASIC keyword.
+- Donations (×1): not an answer: Website navigation link, not a BASIC keyword.
+- Eamon Adventurer's Guild Online (×1): not an answer: Website/community name, not a BASIC keyword.
+- Extensions (×1): not an answer: Generic website section label, not a BASIC keyword.
+- Extras The A.P.P.L.E. List of Apple II Series Emulators (×1): not an answer: Webpage title, not a BASIC keyword.
+- Facebook (×1): not an answer: Social media platform, not a BASIC keyword.
+- Follow Us on Social Media (×1): not an answer: Website call-to-action text, not a BASIC keyword.
+- Functions are in the range 180–202/$B4–CA (×1): not an answer: Descriptive sentence about token ranges, not a BASIC keyword.
+- GAMES (×1): not an answer: Website category label, not a BASIC keyword.
+- GBBS (×1): not an answer: Apple II bulletin board system software, not a BASIC keyword.
+- GBBS Pro WordPress Theme (×1): not an answer: WordPress theme name, not a BASIC keyword.
+- GEOS (×1): not an answer: Operating system/desktop environment, not a BASIC keyword.
+- GEOS for Apple ][ File Strucures Explained (×1): not an answer: Article title, not a BASIC keyword.
+- GS OS 6.0.2 (×1): not an answer: Apple IIGS operating system version, not a BASIC keyword.
+- Gamezyte (×1): not an answer: Gaming website name, not a BASIC keyword.
+- Global Computing Events (×1): not an answer: Website section/events listing, not a BASIC keyword.
+- Have a News Tip? Share it With Us (×1): not an answer: Website call-to-action text, not a BASIC keyword.
+- Infinite Mac (×1): not an answer: Web-based classic Macintosh emulator project, not a BASIC keyword.
+- John’s Debugger (×1): not an answer: Software/article title, not a BASIC keyword.
+- Join A.P.P.L.E. : (×1): not an answer: Website call-to-action text, not a BASIC keyword.
+- Joshua Bell (×1): not an answer: Person's name, not a BASIC keyword.
+- Keyword (×1): not an answer: Generic programming term, not a BASIC keyword.
+- LISA (×1): not an answer: LISA is the Apple Lisa computer, not a BASIC keyword.
+- LISA LISA and Mac SIG of AppleSiders in Cincinnati Library (×1): not an answer: This is a user group and library reference, not a BASIC keyword.
+- LISA and Mac SIG of AppleSiders in Cincinnati Library (×1): not an answer: This is a user group and library reference, not a BASIC keyword.
+- LISTs (×1): not an answer: LIST is a BASIC keyword, but LISTs is a plural noun rather than a keyword.
+- Linkedin (×1): not an answer: LinkedIn is a social networking platform, not a BASIC keyword.
+- Lisa Documentation (×1): not an answer: This refers to Apple Lisa documentation, not a BASIC keyword.
+- Location (×1): not an answer: Location is not a classic BASIC statement or function.
+- MAGAZINES (×1): not an answer: MAGAZINES is a general category label, not a BASIC keyword.
+- MECC (×1): not an answer: MECC is the Minnesota Educational Computing Consortium, not a BASIC keyword.
+- MISCELLANEOUS (×1): not an answer: MISCELLANEOUS is a general heading, not a BASIC keyword.
+- Mac 68K (×1): not an answer: Mac 68K refers to Motorola 68000-based Macintosh computers, not a BASIC keyword.
+- Magazine Database (×1): not an answer: This is a site section or resource name, not a BASIC keyword.
+- Magazines (×1): not an answer: Magazines is a general noun, not a BASIC keyword.
+- Magazines Call-A.P.P.L.E (×1): not an answer: Call-A.P.P.L.E. is an Apple II user group magazine, not a BASIC keyword.
+- Members A.P.P.L.E. Library (×1): not an answer: This is a user group library reference, not a BASIC keyword.
+- Membership (×1): not an answer: Membership is a general term, not a BASIC keyword.
+- Membership Level (×1): not an answer: Membership Level is a site/account term, not a BASIC keyword.
+- Miscellaneous BASIC keywords (×1): not an answer: This is a descriptive phrase rather than an individual BASIC keyword.
+- Nibble Magazine (×1): not an answer: Nibble Magazine was an Apple II computing magazine, not a BASIC keyword.
+- Obelisk 6502 (×1): not an answer: Obelisk 6502 is a 6502 microprocessor reference site, not a BASIC keyword.
+- Other Magazines (×1): not an answer: Other Magazines is a navigation label, not a BASIC keyword.
+- PETs (×1): not an answer: PETs refers to Commodore PET computers, not a BASIC keyword.
+- PROGRAMMING (×1): not an answer: PROGRAMMING is a general topic heading, not a BASIC keyword.
+- PROGRAMMING TOOLS (×1): not an answer: PROGRAMMING TOOLS is a category heading, not a BASIC keyword.
+- Penguin / Polarware (×1): not an answer: Penguin Software / Polarware was a software publisher, not a BASIC keyword.
+- Plus/4 (×1): not an answer: Commodore Plus/4 is a home computer, not a BASIC keyword.
+- Read about Member Benefits (×1): not an answer: Website navigation text, not a BASIC keyword.
+- Ryan’s Apple Software (×1): not an answer: A website or software collection name, not a BASIC keyword.
+- Share it With Us (×1): not an answer: Website call-to-action text, not a BASIC keyword.
+- Skip to content (×1): not an answer: Web accessibility link text, not a BASIC keyword.
+- Software (×1): not an answer: A general computing category, not a BASIC keyword.
+- Software Apple-1 (×1): not an answer: A website section heading, not a BASIC keyword.
+- Structris for iOS (×1): not an answer: An iOS application, not a BASIC keyword.
+- System variables (×1): not an answer: A general documentation concept, not a BASIC keyword.
+- TECHNICAL REFERENCES (×1): not an answer: A website section heading, not a BASIC keyword.
+- TML Pascal (×1): not an answer: A Pascal compiler for the Apple IIgs, not a BASIC keyword.
+- The A.P.P.L.E. List of Apple II Series Emulators (×1): not an answer: A webpage title, not a BASIC keyword.
+- The Unofficial AUGC Video Library (×1): not an answer: A webpage or collection title, not a BASIC keyword.
+- Token code (×1): not an answer: A general interpreter concept, not a BASIC keyword.
+- Tools Apple II Disk Viewer (×1): not an answer: A utility or webpage title, not a BASIC keyword.
+- Trizbort Map Editor (×1): not an answer: An interactive fiction mapping tool, not a BASIC keyword.
+- UTILITIES (×1): not an answer: A website section heading, not a BASIC keyword.
+- Usborne Books (×1): not an answer: A book publisher, not a BASIC keyword.
+- VK (×1): not an answer: A social media platform, not a BASIC keyword.
+- Vectronic's Apple World DOS 3.3 and ProDOS Guide (×1): not an answer: A webpage guide title, not a BASIC keyword.
+- Virtual Apple (×1): not an answer: An Apple II emulator website, not a BASIC keyword.
+- Wordperfect 2.21a for the Apple IIgs Updated (×1): not an answer: A word processor release note or title, not a BASIC keyword.
+- Z-Machine Converter (×1): not an answer: A software tool, not a BASIC keyword.
+- Z-Machine Games (×1): not an answer: A game category or webpage heading, not a BASIC keyword.
+- edit source (×1): not an answer: Wiki interface link text, not a BASIC keyword.
+- expressions (×1): not an answer: It is a general programming concept, not a BASIC statement or function keyword.
+- most significant bit (×1): not an answer: It is a binary representation concept, not a BASIC keyword.
+- variables (×1): not an answer: It is a general programming concept, not a BASIC statement or function keyword.
+- ← Member Bulletin (×1): not an answer: It is UI navigation text, not a BASIC keyword.

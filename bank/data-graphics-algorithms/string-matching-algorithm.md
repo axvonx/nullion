@@ -4,7 +4,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Off-by-one
 - Boyer-Moore | Boyer–Moore string-search algorithm | Boyer-Moore search | Boyer-Moore string-search algorithm | Boyer-Moore algorithm (auto)
-- Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm (auto)
+- Knuth-Morris-Pratt | Knuth–Morris–Pratt algorithm | KMP | Knuth-Morris-Pratt algorithm | KMP algorithm | Morris–Pratt algorithm (auto)
 
 ## Works on my machine
 
@@ -14,6 +14,13 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Memory leak
 - Aho-Corasick | Aho–Corasick algorithm | Aho-Corasick algorithm (auto)
+
+## Race condition
+- Galil–Giancarlo algorithm (auto)
+- KMP Skip Search | KMP Skip Search algorithm (auto)
+- Maximal Shift algorithm (auto)
+- Tuned Boyer-Moore algorithm (auto)
+- Turbo-BM algorithm (auto)
 
 ## Heisenbug
 - Apostolico-Giancarlo | Apostolico–Giancarlo algorithm | Apostolico-Giancarlo algorithm (auto)
@@ -50,7 +57,7 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - Commentz-Walter | Commentz-Walter algorithm (auto)
 - Raita | Raita algorithm (auto)
 - Levenshtein automaton (auto)
-- Shift-Or (auto)
+- Shift-Or | Shift-Or algorithm (auto)
 - Myers' bit-vector algorithm (auto)
 - Landau-Vishkin (auto)
 - Wu-Manber k-errors (auto)
@@ -66,8 +73,22 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 - two-way string-matching | Two-way string-matching algorithm | Two-Way algorithm | Crochemore-Perrin (auto)
 - Bitap | Bitap algorithm | Baeza-Yates-Gonnet (auto)
 - Burrows-Wheeler search (auto)
-- Quick Search | Sunday algorithm (auto)
+- Quick Search | Sunday algorithm | Quick Search algorithm (auto)
 - Zhu-Takaoka | Zhu–Takaoka string matching algorithm | Zhu-Takaoka string matching algorithm (auto)
+- Apostolico–Crochemore algorithm (auto)
+- Backward Nondeterministic DAWG Matching algorithm (auto)
+- Backward Oracle Matching algorithm (auto)
+- Berry–Ravindran algorithm (auto)
+- Colussi algorithm (auto)
+- Forward DAWG Matching algorithm (auto)
+- Not So Naive algorithm (auto)
+- Optimal Mismatch algorithm (auto)
+- Reverse Colussi algorithm (auto)
+- Reverse Factor algorithm (auto)
+- Skip Search algorithm (auto)
+- String Matching on Ordered Alphabets | String Matching on Ordered Alphabets algorithm (auto)
+- Turbo Reverse Factor algorithm (auto)
+- Zhu-Takaoka algorithm (auto)
 
 ## Bit Flip
 - Weiner's algorithm
@@ -75,5 +96,6 @@ id: string-matching-algorithm · domain: data-graphics-algorithms · status: app
 
 ## Inbox
 - Cole-Gottlieb-Lewenstein (suggested: heisenbug)
-- Smith algorithm (suggested: heisenbug)
 - Simon algorithm | Simon's algorithm (suggested: heisenbug)
+- Suffix automaton (suggested: race)
+- Fischer–Paterson | Fischer (suggested: race)

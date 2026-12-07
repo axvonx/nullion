@@ -1,0 +1,90 @@
+# Missed-guess triage: python-stdlib-module.md (2026-12-07)
+
+## python-stdlib-module · Name a Python standard library module
+
+- 938ec030e90c5e53f1faac6fab1643f14e4f4a79 (×1): not an answer: This is a git commit hash, not a module name.
+- Audit events table (×1): not an answer: This is a section heading from the docs, not a module.
+- Binary Data Services (×1): not an answer: This is a docs section heading covering several modules, not a module itself.
+- Command-line interface libraries (×1): not an answer: This is a docs section heading, not a module.
+- Concurrent Execution (×1): not an answer: This is a docs section heading, not a module.
+- Concurrent Execution threading (×1): not an answer: This combines a section heading with a module name and is page text, not a module name.
+- Copyright (×1): not an answer: This is a docs page heading, not a module.
+- Cryptographic Services (×1): not an answer: This is a docs section heading, not a module.
+- Custom Python Interpreters (×1): not an answer: This is a docs section heading, not a module.
+- Custom Python Interpreters code (×1): not an answer: This is a docs section heading with extra text, not a module.
+- Data Compression and Archiving (×1): not an answer: This is a docs section heading, not a module.
+- Data Compression and Archiving The compression package (×1): not an answer: This is copied docs text, not a module name.
+- Data Persistence (×1): not an answer: This is a docs section heading, not a module.
+- Data Persistence pickle (×1): not an answer: This is a section heading with a module name appended, which is page text rather than a module name.
+- Data Types (×1): not an answer: This is a docs section heading, not a module.
+- Data Types datetime (×1): not an answer: This is a section heading with a module name appended, which is page text rather than a module name.
+- Debugging and Profiling (×1): not an answer: This is a docs section heading, not a module.
+- Debugging and Profiling Audit events table (×1): not an answer: This is copied docs text, not a module name.
+- Development Tools (×1): not an answer: This is a docs section heading, not a module.
+- Development Tools typing (×1): not an answer: This is a section heading with a module name appended, which is page text rather than a module name.
+- File Formats (×1): not an answer: This is a docs section heading, not a module.
+- File Formats csv (×1): not an answer: This is a section heading with a module name appended, which is page text rather than a module name.
+- File and Directory Access (×1): not an answer: This is a docs section heading, not a module.
+- Found a bug (×1): not an answer: This is page text from the docs, not a module.
+- Functional Programming Modules (×1): not an answer: This is a docs section heading covering several modules, not a module itself.
+- Generic Operating System Services (×1): not an answer: Docs section heading, not a module.
+- Gitiles (×1): not an answer: Google's Git web viewer, not part of the Python standard library.
+- Graphical user interfaces with Tk (×1): not an answer: Docs section heading, not a module.
+- History and License (×1): not an answer: Docs page title, not a module.
+- IDLE (×1): not an answer: IDLE is a bundled IDE application documented separately, not a module listed in the module index.
+- Importing Modules (×1): not an answer: Docs section heading about imports, not a module.
+- Improve this page (×1): not an answer: Docs site UI link text, not a module.
+- Internet Data Handling (×1): not an answer: Docs section heading, not a module.
+- Internet Protocols and Support (×1): not an answer: Docs section heading, not a module.
+- Introduction (×1): not an answer: Docs page title, not a module.
+- Introduction Notes on availability (×1): not an answer: Docs page text, not a module.
+- MS Windows Specific Services (×1): not an answer: Docs section heading, not a module.
+- Modules command-line interface (×1): not an answer: Docs page text, not a module.
+- Multimedia Services (×1): not an answer: Docs section heading, not a module.
+- Multimedia Services wave (×1): not an answer: Copied docs sidebar text; the only module-like word is wave, but the guess as typed is page text.
+- Networking and Interprocess Communication (×1): not an answer: Docs section heading, not a module.
+- Notes on availability (×1): not an answer: Docs page text, not a module.
+- Numeric and Mathematical Modules (×1): not an answer: Docs section heading, not a module.
+- Please donate (×1): not an answer: Docs site link text, not a module.
+- Privacy (×1): not an answer: Docs site footer link, not a module.
+- Python (×1): not an answer: Names the interpreter, not a standard library module.
+- Python Development Mode (×1): not an answer: Docs page title about a runtime mode, not a module.
+- Python Language Services (×1): not an answer: Docs section heading, not a module.
+- Python Language Services ast (×1): not an answer: Copied docs sidebar text; the module-like word is ast, but the guess as typed is page text.
+- Python Module Index (×1): not an answer: Docs index page, not a module.
+- Python Package Index (×1): not an answer: PyPI is a package repository service, not a standard library module.
+- Python Runtime Services (×1): not an answer: This is a documentation section heading, not a module.
+- Python built-ins reference (×1): not an answer: This is a documentation page title, not a module.
+- Python » (×1): not an answer: This is breadcrumb navigation text from the docs page.
+- Removed Modules (×1): not an answer: This is a documentation section heading, not a module.
+- Report a bug (×1): not an answer: This is page link text from the docs, not a module.
+- Security Considerations (×1): not an answer: This is a documentation section heading, not a module.
+- Show source (×1): not an answer: This is page link text from the docs, not a module.
+- Software Packaging and Distribution (×1): not an answer: This is a documentation chapter heading, not a module.
+- Sphinx (×1): not an answer: Sphinx is a third-party documentation generator, not a standard library module.
+- Structured Markup Processing Tools (×1): not an answer: This is a documentation chapter heading, not a module.
+- Superseded Modules (×1): not an answer: This is a documentation section heading, not a module.
+- Terms (×1): not an answer: This is page text or a heading, not a module.
+- Text Processing Services (×1): not an answer: This is a documentation chapter heading, not a module.
+- Text Processing Services string (×1): not an answer: This is a documentation heading followed by extra text, not a module.
+- The Python Language Reference (×1): not an answer: This is the name of a documentation manual, not a module.
+- The Python Profilers (×1): not an answer: This is a documentation page title, not a single module.
+- The Python standard library (×1): not an answer: This refers to the library as a whole, not a module.
+- The compression package (×1): not an answer: This is documentation heading text, not a module name.
+- The concurrent package (×1): not an answer: This is documentation heading text, not a module name.
+- The initialization of the sys.path module search path (×1): not an answer: This is a documentation section heading, not a module.
+- Theme Auto Light Dark | (×1): not an answer: This is the docs theme selector UI text, not a module.
+- Time complexity of operations on built-in types (×1): not an answer: This is a documentation page heading, not a module.
+- Tkinter dialogs (×1): not an answer: This is a tkinter documentation section heading, not a module.
+- Unix-specific services (×1): not an answer: This is a documentation chapter heading, not a module.
+- Unix-specific services shlex (×1): not an answer: Mixes a documentation section heading with a module name, so it is page text rather than a single module name.
+- XML Processing Modules (×1): not an answer: This is a documentation section heading covering several XML modules, not one named module.
+- chromium (×1): not an answer: Chromium is a browser project, not a module shipped with CPython.
+- external (×1): not an answer: No such module exists in the CPython standard library; it is a generic word.
+- github.com (×1): not an answer: This is a website domain, not a Python module.
+- modules | (×1): not an answer: Not a CPython standard library module; the pipe is leftover page formatting.
+- next | (×1): not an answer: Not a Python standard library module; it is a built-in function and the pipe is page formatting.
+- previous | (×1): not an answer: Not a Python standard library module; it is a word from page text and the pipe is page formatting.
+- refs/heads/main (×1): not an answer: This is a git reference path, not a Python module.
+- third_party (×1): not an answer: This is a common directory name for vendored dependencies, not a standard library module.
+- xml.etree.ElementInclude (×1): **to the Inbox** as xml.etree.ElementInclude (heisenbug): It is a documented CPython standard library submodule that processes XInclude directives in ElementTree trees.

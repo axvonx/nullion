@@ -29,10 +29,12 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 ## Race condition
 - Shenandoah | Shenandoah GC (auto)
 - conservative garbage collection | conservative GC | conservative collector (auto)
+- Baker's real-time copying collection (auto)
+- One-bit reference counting (auto)
 
 ## Heisenbug
 - Immix | mark-region | Immix GC | mark-region GC (auto)
-- Baker's algorithm | Baker's treadmill | incremental copying (auto)
+- Baker's algorithm | Baker's treadmill | incremental copying | Treadmill garbage collection | Treadmill collection (auto)
 - Lisp2 algorithm (auto)
 - Compressor (auto)
 - Morris algorithm (auto)
@@ -57,6 +59,9 @@ id: garbage-collection-algorithm · domain: languages-tools · status: approved
 - C4 | Pauseless GC | Continuously Concurrent Compacting Collector (auto)
 - deferred reference counting | DRC (auto)
 - LXR | Low-Latency, High-Throughput Garbage Collector (auto)
+- Appel-Ellis-Li real-time concurrent collection (auto)
+- Bartlett's mostly-copying collection | Bartlett's conservative-compacting collection (auto)
+- Goldberg's tagless garbage collection | Goldberg's tagless collection (auto)
 
 ## Bit Flip
 - train algorithm | Mature Object Space

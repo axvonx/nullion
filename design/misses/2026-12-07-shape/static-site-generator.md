@@ -1,0 +1,409 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## static-site-generator · Name a static site generator
+- 1,057 Commits · ×1
+- 2013+ Benjamin Lupton · ×1
+- Abhishek Choudhary · ×1
+- Abuse · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Adam Bien · ×1
+- Adrian Emil Grigore · ×1
+- Adrien Revel · ×1
+- Ale Muñoz · ×1
+- Alex Hoyau · ×1
+- Alex Lin · ×1
+- Alex Thompson · ×1
+- Alexander · ×1
+- Alexander Elias · ×1
+- Alexandre Chopin · ×1
+- Alexandre Grison · ×1
+- Alexey Kinev · ×1
+- All Features · ×1
+- Andrew Murray · ×1
+- Andrew Nesbitt · ×1
+- Andrew_Mallis · ×1
+- Andy Miller · ×1
+- Ankush Gupta · ×1
+- Anthonny Quérouil · ×1
+- Anton Iarchuk · ×1
+- Arjun Aditya · ×1
+- Armen Mkrtchian · ×1
+- Arnaud Ligny · ×1
+- Artem Krylysov · ×1
+- Austin Lee · ×1
+- Barry Clark · ×1
+- Basil Peace · ×1
+- Bastian Venthur · ×1
+- Benjamin Henrion · ×1
+- Benjamin Lupton · ×1
+- Bill Humphries · ×1
+- Bosco Ho · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C Brown · ×1
+- CC0-1.0 license · ×1
+- CONTRIBUTING.md · ×1
+- Canonical · ×1
+- Casey Brooks · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chris Dawson · ×1
+- Chris Warrick · ×1
+- Cindy Donohoe · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of Conduct · ×1
+- Code on GitHub · ×1
+- Codespaces Cloud development environments · ×1
+- Cody Scott · ×1
+- Colin Chan · ×1
+- Community · ×1
+- Community Forum · ×1
+- Community Survey · ×1
+- Company About · ×1
+- Complete API Documentation · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copyright © 2013 Jasper Van der Jeugt · ×1
+- Copyright © 2013+ Benjamin Lupton · ×1
+- Craig Davison · ×1
+- Cthulhux · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- D. Bohdan · ×1
+- Dario Castañé · ×1
+- Dave Glick · ×1
+- Dave Snider · ×1
+- David Caldwell · ×1
+- David Eads · ×1
+- David Herron · ×1
+- David Pennington · ×1
+- David Siaw · ×1
+- Declan Chidlow · ×1
+- Denis Bernard · ×1
+- Denis Defreyne · ×1
+- Deploy to Netlify · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discover how to contribute via the CONTRIBUTING.md file · ×1
+- Divinci ™ · ×1
+- Do not share my personal information · ×1
+- Documentation · ×1
+- Doug Bell · ×1
+- Doug Donohoe · ×1
+- Edit the listing · ×1
+- Edit the source listing · ×1
+- Elliott Ditman · ×1
+- Emerging Trends in the Jamstack Community · ×1
+- Enterprises · ×1
+- Eric Alli · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Evan Mattson · ×1
+- Evan Sonderegger · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- F. Malina · ×1
+- Financial services · ×1
+- Fork 0 · ×1
+- Fork 202 · ×1
+- Fork 285 · ×1
+- Fork the project and clone your fork · ×1
+- Francisco Presencia · ×1
+- Frontend Masters · ×1
+- GDPR/CCPA · ×1
+- Gabi Nagy · ×1
+- Gemfile.lock · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Glossary · ×1
+- Government · ×1
+- Guido Flohr · ×1
+- HISTORY.md · ×1
+- Hasnain Lakhani · ×1
+- Headless CMS · ×1
+- Healthcare · ×1
+- Home · ×1
+- How are we building? · ×1
+- Hugh Brown · ×1
+- Hunter Beast · ×1
+- Ian Sullivan · ×1
+- Insights · ×1
+- Install Node.js · ×1
+- Install local dependencies · ×1
+- Integrations · ×1
+- Issues 12 · ×1
+- Ivan Melnikov · ×1
+- Iván Ávalos · ×1
+- Jack Hill · ×1
+- Jakub Neander · ×1
+- Jamstack · ×1
+- Jamstack Generators · ×1
+- Jamstack TV · ×1
+- Jamstack on Netlify · ×1
+- Jan Pecha · ×1
+- Jasper Van der Jeugt · ×1
+- Jean-Luc Geering · ×1
+- Jeffrey Hicks · ×1
+- Jeremy Weinstein · ×1
+- Jim Campbell · ×1
+- Johannes Boyne · ×1
+- John SJ Anderson · ×1
+- John Tait · ×1
+- Jon Schlinkert · ×1
+- Jonathan Bullock · ×1
+- Jonathan Foucher · ×1
+- Jorge Epuñan · ×1
+- Joshua Lloyd · ×1
+- Juho Vepsäläinen · ×1
+- Julian.io · ×1
+- Kai Hendry · ×1
+- Karl Voit · ×1
+- Kevin Renskers · ×1
+- Klaus Mueller · ×1
+- Klaus Purer · ×1
+- Koen Bok · ×1
+- Konstantin Tarkus · ×1
+- Kushal Das · ×1
+- LICENSE · ×1
+- LICENSE.md · ×1
+- Lance R. Vick · ×1
+- Lee Driscoll · ×1
+- Leo Lamprecht · ×1
+- Leon Stafford · ×1
+- Let’s talk about the Future of Jamstack · ×1
+- Lomig Lavnek · ×1
+- Lukas Epple · ×1
+- Lutz Roeder · ×1
+- M G Berberich · ×1
+- MIT license · ×1
+- Magnar Sveen · ×1
+- Manage cookies · ×1
+- Manu Zhang · ×1
+- Manufacturing · ×1
+- Manvel Saroyan · ×1
+- Mark Benson · ×1
+- Mark Moffat · ×1
+- Markus Fisch · ×1
+- Martin Angers · ×1
+- Masayuki Matsuki · ×1
+- Mathias Wulff · ×1
+- Matt Buck · ×1
+- Matt Layman · ×1
+- Matthias Bethke · ×1
+- Matthieu Vion · ×1
+- Matthäus G. Chajdas · ×1
+- Max T · ×1
+- Michael Bleigh · ×1
+- Michael Duane Mooring · ×1
+- Michael F. Lamb · ×1
+- Michael Harry Scepaniak · ×1
+- Michał Ordon · ×1
+- Mike Kreuzer · ×1
+- Mike Mitterer · ×1
+- Mikito Takada · ×1
+- MinchinWeb · ×1
+- Mr. Henry · ×1
+- My pick · ×1
+- Netlify Support · ×1
+- Niels de Hoog · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Oben Sonne · ×1
+- Olivier DOSSMANN · ×1
+- Oz Tiram · ×1
+- Partners · ×1
+- Patrick Braune · ×1
+- Paulo Henrique Rodrigues Pinheiro · ×1
+- Pawan Dubey · ×1
+- Philippe Bruhat · ×1
+- Pierre-Yves Ritschard · ×1
+- Poonacha Medappa · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Previous list · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pull requests · ×1
+- Pull requests 7 · ×1
+- README · ×1
+- README.md · ×1
+- Rafael G. Martins · ×1
+- Rakefile · ×1
+- Ramiro Gómez · ×1
+- RawEntry type · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Revoltech · ×1
+- Rhio Kim · ×1
+- Rob Loach · ×1
+- Robert de Forest · ×1
+- Roboflow · ×1
+- Romain Guerin · ×1
+- Roman Atachiants · ×1
+- Rudy Affandi · ×1
+- Rui Wang · ×1
+- Running the tests · ×1
+- Ryan Govostes · ×1
+- Ryan Zimmerman · ×1
+- SECURITY.md · ×1
+- Sam Wilson · ×1
+- Samantha Geitz · ×1
+- Samuel Dodson · ×1
+- Scott Kempson · ×1
+- Sebastian Aigner · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- Security policy · ×1
+- See all industries · ×1
+- Sergey Bronnikov · ×1
+- Seyi Ogunyemi · ×1
+- Shlomi Fish · ×1
+- Sign up · ×1
+- Simon Dann · ×1
+- Site Generators · ×1
+- Skip to content · ×1
+- Skunk Team · ×1
+- Small and medium teams · ×1
+- StackBlitz · ×1
+- Star 0 · ×1
+- Star 229 · ×1
+- Star 3.8k · ×1
+- Startups · ×1
+- StaticGen.com · ×1
+- Stefan Göbel · ×1
+- Stefan Henzen · ×1
+- Stefan Marsiske · ×1
+- Steve Jamesson · ×1
+- Steve Moyer · ×1
+- Steve Purves · ×1
+- Stéphane Goetz · ×1
+- Stéphane Klein · ×1
+- Subhash Chandran · ×1
+- Sunaina Pai · ×1
+- Support Customer support · ×1
+- Suraj Shukla · ×1
+- Suriyaa Sundararuban · ×1
+- Sven Luijten · ×1
+- Tanky Woo · ×1
+- Taufik Nurrohman · ×1
+- Thane Thomson · ×1
+- The Unlicense · ×1
+- Thibault Charbonnier · ×1
+- Thomas Ingram · ×1
+- Thomas Vaillant · ×1
+- Tim Hartmann · ×1
+- Tobias Reich · ×1
+- Todd Lucas · ×1
+- Tom Adler · ×1
+- Tom Link · ×1
+- Toshiki Iga · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trevor Caira · ×1
+- Trust Center · ×1
+- Unlicense · ×1
+- Unlicense license · ×1
+- Verhoeckx · ×1
+- View all files · ×1
+- View the last version · ×1
+- View the listing · ×1
+- View the raw JSON listing · ×1
+- View the rendered JSON listing · ×1
+- View the source listing · ×1
+- View the source listing | Edit the source listing · ×1
+- View the website · ×1
+- View the website source · ×1
+- Viktor Varland · ×1
+- W. Caleb McDaniel · ×1
+- Want to keep it going? Fork it before 1 November 2027 · ×1
+- What is the Jamstack Community building? · ×1
+- Who’s doing the building? · ×1
+- Why GitHub · ×1
+- WriterJohnBuck · ×1
+- Yangshun Tay · ×1
+- Yavuz Ege Özcan · ×1
+- Yo! Symfony · ×1
+- Yoshiya Hinosawa · ×1
+- Zsolt Udvari · ×1
+- ahorn42 · ×1
+- anton · ×1
+- awesome-list · ×1
+- awesome-static-generators · ×1
+- bevry · ×1
+- bevry / staticsitegenerators · ×1
+- bhuztez · ×1
+- cadars · ×1
+- caixw · ×1
+- config.rb · ×1
+- description · ×1
+- dr.dimitru · ×1
+- editorconfig · ×1
+- entroniq · ×1
+- eslint.config.js · ×1
+- farvardin · ×1
+- feinstaub · ×1
+- fiatjaf · ×1
+- gitattributes · ×1
+- github · ×1
+- gitignore · ×1
+- guide · ×1
+- hydrated.json.d.ts · ×1
+- ipavl · ×1
+- isnowfy · ×1
+- jandecaluwe · ×1
+- kangulardev · ×1
+- koutsie · ×1
+- lecnim · ×1
+- license types · ×1
+- list.yaml · ×1
+- mattn · ×1
+- myles · ×1
+- myles.github.io/awesome-static-generators/ · ×1
+- name · ×1
+- netlify / staticgen · ×1
+- nodiscc · ×1
+- npmignore · ×1
+- opening a pull request · ×1
+- package-lock.json · ×1
+- package.json · ×1
+- packetrhino · ×1
+- partageit · ×1
+- prettierignore · ×1
+- raw.json.d.ts · ×1
+- shapeshed · ×1
+- source · ×1
+- source/list.ts file · ×1
+- static-site-generation · ×1
+- static-site-generator · ×1
+- static-site-generator-comparison · ×1
+- staticgen · ×1
+- staticsitegenerators · ×1
+- staticsitegenerators Public Sponsor · ×1
+- staticsitegenerators.bevry.me · ×1
+- thierrybgentile · ×1
+- travis.yml · ×1
+- tsconfig.json · ×1
+- vg · ×1
+- view contributions · ×1
+- website · ×1
+- wifiextender · ×1
+- www.staticgen.com · ×1
+- xorpd · ×1
+- xvweirong · ×1
+- Álex González · ×1
+- Ángel González · ×1
+- Átila Camurça Alves · ×1
+- Óscar Otero · ×1
+

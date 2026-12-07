@@ -1,0 +1,257 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## debugger · Name a debugger
+- ARM Development Studio 5 · ×1
+- ARM architecture · ×1
+- AddressSanitizer · ×1
+- Agile · ×1
+- Artificial intelligence · ×1
+- Automatic Reference Counting · ×1
+- Automatic memory management · ×1
+- Automatic variable · ×1
+- BEAM · ×1
+- Boehm garbage collector · ×1
+- Buffer over-read · ×1
+- Build automation · ×1
+- C dynamic memory allocation · ×1
+- CA/EZTEST · ×1
+- CPython and PyPy · ×1
+- Cheney's algorithm · ×1
+- Cleanroom · ×1
+- Common Language Runtime · ×1
+- Comparison of Free Memory Checkers · ×1
+- Comparison of debuggers · ×1
+- Compilation strategies · ×1
+- Compile and go system · ×1
+- Compiler · ×1
+- Computer programming · ×1
+- Computer programming portal · ×1
+- Computer science · ×1
+- Concurrent mark sweep collector · ×1
+- Configuration management · ×1
+- Construction · ×1
+- Crackme · ×1
+- Cray · ×1
+- Dangling pointer · ×1
+- Debugger · ×1
+- Debugger front-ends · ×1
+- Debugging · ×1
+- Debugging Tools for Windows · ×1
+- Deployment · ×1
+- Deployment management · ×1
+- Design · ×1
+- DevOps · ×1
+- Documentation · ×1
+- Dynamic debugging technique · ×1
+- DynamoRIO § Dr. Memory · ×1
+- Electrical and electronics engineering · ×1
+- Engineering · ×1
+- Execution Runtime system · ×1
+- FASTMM4 · ×1
+- FreeBSD · ×1
+- GCC · ×1
+- GNU Compiler Collection · ×1
+- GNU GPL · ×1
+- GNU LGPL · ×1
+- Garbage collection · ×1
+- Garbage-first collector · ×1
+- General concepts · ×1
+- Glasgow Haskell Compiler · ×1
+- Hunting Memory Bugs · ×1
+- Hunting Memory Bugs " by Ivan Skytte Jørgensen · ×1
+- IBM Rational Purify · ×1
+- ISBN · ×1
+- ISO 9001 · ×1
+- ISO/IEC standards · ×1
+- If not · ×1
+- In-system programming · ×1
+- Incremental · ×1
+- Infrastructure as code · ×1
+- Input–output memory management unit · ×1
+- Intel · ×1
+- Interactive Disassembler · ×1
+- Intermediate representation · ×1
+- JSTOR · ×1
+- Java · ×1
+- Java Platform Debugger Architecture · ×1
+- Java virtual machine · ×1
+- JavaScript · ×1
+- John Wiley & Sons · ×1
+- Kanban · ×1
+- LLVM · ×1
+- LeSS · ×1
+- Lean SD · ×1
+- Learn how and when to remove this message · ×1
+- License · ×1
+- Linux · ×1
+- List of debuggers · ×1
+- List of performance analysis tools · ×1
+- List of tools for static code analysis · ×1
+- MSVC · ×1
+- Maintenance · ×1
+- Managed · ×1
+- Mark–compact algorithm · ×1
+- Memory debugger · ×1
+- Memory management · ×1
+- Memory management algorithms · ×1
+- Memory management as a function of an operating system · ×1
+- Memory management software · ×1
+- Memory management unit · ×1
+- Memory protection · ×1
+- Methodologies · ×1
+- Microsoft Visual Studio · ×1
+- Name · ×1
+- NetBSD · ×1
+- Nexus · ×1
+- Notable compilers and toolchains · ×1
+- Notable runtimes · ×1
+- OLIVER · ×1
+- OS X · ×1
+- Objective-C and Swift 's · ×1
+- Octal Debugging Technique · ×1
+- OpenRCE · ×1
+- Optimizing compiler · ×1
+- Oracle Solaris Studio · ×1
+- Part of a series on · ×1
+- Perl · ×1
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP · ×1
+- Processes · ×1
+- Profiler · ×1
+- Profiling · ×1
+- Program animation · ×1
+- Program execution · ×1
+- Programming languages · ×1
+- Programming languages C · ×1
+- Project management · ×1
+- Prototyping · ×1
+- Python · ×1
+- Quality assurance · ×1
+- Record and replay debugging · ×1
+- Reference counting · ×1
+- Region-based memory management · ×1
+- Release automation · ×1
+- Requirements · ×1
+- Rubber duck debugging · ×1
+- Runtime error detection · ×1
+- Rust · ×1
+- SAFe · ×1
+- Scrum · ×1
+- Software development · ×1
+- Software engineering · ×1
+- Software testing · ×1
+- Solaris · ×1
+- Source code Object code Bytecode Machine code Microcode · ×1
+- Spiral · ×1
+- Spy-Bi-Wire · ×1
+- Stand-up · ×1
+- Static memory allocation · ×1
+- Strong reference · ×1
+- Testing · ×1
+- Time travel debugging · ×1
+- Tools · ×1
+- Tracing garbage collection · ×1
+- Tracing just-in-time · ×1
+- Transcompilation · ×1
+- Translation Compiler · ×1
+- Translation lookaside buffer · ×1
+- Undo LiveRecorder · ×1
+- Unix · ×1
+- Unreachable memory · ×1
+- V model · ×1
+- V8 · ×1
+- Valgrind § Memcheck · ×1
+- Virtual 8086 mode · ×1
+- Virtual memory compression · ×1
+- Visual Studio Debugger · ×1
+- Waterfall · ×1
+- Windows · ×1
+- adding citations to reliable sources · ×1
+- assembly language · ×1
+- books · ×1
+- breakpoint · ×1
+- breakpoints · ×1
+- buffer overflow · ×1
+- buffer overflows · ×1
+- bugs · ×1
+- category · ×1
+- citation needed · ×1
+- command line interfaces · ×1
+- computer program · ×1
+- computer programs · ×1
+- copy protection · ×1
+- crt0 · ×1
+- debugWIRE · ×1
+- debugger · ×1
+- debuggers · ×1
+- device driver · ×1
+- digital rights management · ×1
+- disassembly · ×1
+- dlmalloc · ×1
+- dmalloc · ×1
+- dynamic memory · ×1
+- embedded systems · ×1
+- exception · ×1
+- executing · ×1
+- fault coverage · ×1
+- full citation needed · ×1
+- garbage collection · ×1
+- graphical user interface · ×1
+- heisenbugs · ×1
+- iOS · ×1
+- improve it · ×1
+- improve this article · ×1
+- in-circuit debugger · ×1
+- inline citations · ×1
+- instruction path lengths · ×1
+- instruction set simulator · ×1
+- jemalloc · ×1
+- libcwd · ×1
+- libumem · ×1
+- macOS · ×1
+- machine code · ×1
+- mainframe · ×1
+- malloc · ×1
+- managed code · ×1
+- memory debugger · ×1
+- memory leaks · ×1
+- mimalloc · ×1
+- more citations · ×1
+- mtrace · ×1
+- new and delete · ×1
+- news · ×1
+- newspapers · ×1
+- original research · ×1
+- page fault · ×1
+- performance analyser · ×1
+- portability · ×1
+- profiler · ×1
+- program animation · ×1
+- programming · ×1
+- programming bug · ×1
+- ptmalloc · ×1
+- removed · ×1
+- running · ×1
+- runtimes · ×1
+- scholar · ×1
+- software · ×1
+- software aging · ×1
+- software anomalies · ×1
+- software cracking · ×1
+- source code · ×1
+- static analysis tools · ×1
+- static code analysis · ×1
+- stepping · ×1
+- storage violations · ×1
+- synthesis · ×1
+- talk page · ×1
+- time travel debugger · ×1
+- time travel debugging · ×1
+- tools · ×1
+- transaction processing · ×1
+- trap flag · ×1
+- user experience · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- x86 memory segmentation · ×1
+- z/OS · ×1
+

@@ -1,0 +1,901 @@
+# Missed-guess triage: language-designer.md (2026-12-07)
+
+## language-designer · Name a programming language designer
+
+- 15.ai (×1): not an answer: A text-to-speech web app, not a person who designed a programming language.
+- 1980s (×1): not an answer: A decade, not a language designer.
+- 1990s (×1): not an answer: A decade, not a language designer.
+- 2000s (×1): not an answer: A decade, not a language designer.
+- 2010s (×1): not an answer: A decade, not a language designer.
+- 2020s (×1): not an answer: A decade, not a language designer.
+- 386BSD (×1): not an answer: An operating system, not a person or design group.
+- 3Blue1Brown (×1): not an answer: A maths YouTube channel, not a language designer.
+- 86-DOS (×1): not an answer: An operating system, not a person or design group.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not a designer.
+- A+ (×1): not an answer: An array language (or a certification), not a designer.
+- ABC (×1): not an answer: A programming language, not a person who designed one.
+- ABCL/R (×1): not an answer: A concurrent object-oriented language, not a designer.
+- ACM Software System Award (×1): not an answer: An award, not a language designer.
+- ALGOL (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 58 (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 60 (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 68 (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 68-R (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 68C (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL 68S (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL N (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL W (×1): not an answer: A programming language, not a person who designed one.
+- ALGOL X (×1): not an answer: A programming language, not a person who designed one.
+- ALTRAN (×1): not an answer: A programming language, not a person who designed one.
+- AMOS BASIC (×1): not an answer: Names a programming language (Amiga BASIC dialect), not a designer.
+- AMPL (×1): not an answer: Names a programming language, not a designer.
+- APL (×1): not an answer: Names a programming language, not a designer.
+- APT (×1): not an answer: Debian package manager tool, not a language designer.
+- ARITH-MATIC (×1): not an answer: Not a recognised language designer or designer name.
+- ARJ (×1): not an answer: Archiver tool, not a language designer.
+- AVOS (×1): not an answer: Not a recognised language designer.
+- AWK (×1): not an answer: Names a programming language, not a designer.
+- AWK programming language (×1): not an answer: Names a programming language, not a designer.
+- Ada (×1): not an answer: Names a programming language (named after Ada Lovelace), not a designer.
+- Ada 80 (×1): not an answer: Names a programming language version, not a designer.
+- Ada 83 (×1): not an answer: Names a programming language version, not a designer.
+- Ada 95 (×1): not an answer: Names a programming language version, not a designer.
+- AdaCore (×1): not an answer: A software company, not a language designer.
+- Address programming language (×1): not an answer: Not a recognised language or designer.
+- Adjudicated Blind Collaborative Design Esolang Factory (×1): not an answer: Not a recognised design group; reads as a joke or invented phrase.
+- Ais523 (×1): **to the Inbox** as Ais523 (race): Esolang designer known from the Esolang wiki community, who designed esoteric languages.
+- Al Lowe (×1): not an answer: Known as a video game designer (Leisure Suit Larry), not a programming language designer.
+- Algol (×1): not an answer: Names a programming language family, not a designer.
+- Alikberov (×1): **to the Inbox** (judge unsure) as Alikberov (heisenbug): Unrecognised name; cannot confirm any language design link.
+- Alphabetic list of last names (×1): not an answer: Not a person or group; reads as page text or a joke.
+- Amiga E (×1): not an answer: Names a programming language, not a designer.
+- Anaconda (×1): not an answer: A Python distribution, not a language designer.
+- Andrew and Philip Oliver (×1): **to the Inbox** (judge unsure) as Andrew and Philip Oliver (heisenbug): Unrecognised pair; cannot confirm a programming language design credit.
+- Android (×1): not an answer: A mobile operating system, not a language designer.
+- Apple (×1): not an answer: A company, not a person or design group who designed a programming language.
+- AppleScript (×1): not an answer: A programming language, not a designer.
+- Archy (×1): **to the Inbox** (judge unsure) as Archy (heisenbug): I do not recognise this as a language or a designer.
+- Argo (×1): **to the Inbox** (judge unsure) as Argo (heisenbug): I do not recognise this as a language or a designer.
+- Argus (×1): **to the Inbox** (judge unsure) as Argus (heisenbug): I do not recognise this as a language or a designer.
+- Artspeak (×1): **to the Inbox** (judge unsure) as Artspeak (heisenbug): I do not recognise this as a language or a designer.
+- Assembler (×1): not an answer: A generic category of tool, not a designer.
+- Asteroids (×1): not an answer: A video game, not a designer.
+- Atom (×1): not an answer: Best known as a text editor, not a designer.
+- Autodesk (×1): not an answer: A software company, not a person or design group who designed a language.
+- Automated theorem proving (×1): not an answer: A research field, not a designer.
+- B-Method (×1): not an answer: A formal method, not a person or design group; its designer is Jean-Raymond Abrial.
+- BASIC (×1): not an answer: A programming language, not a designer.
+- BASIC FOUR (×1): not an answer: A programming language, not a designer.
+- BBC BASIC (×1): not an answer: A programming language, not a designer.
+- BBN LISP (×1): not an answer: A programming language, not a designer.
+- BCPL (×1): not an answer: A programming language, not a designer.
+- BEFLIX (×1): not an answer: A programming language, not a designer.
+- BIND (×1): not an answer: DNS server software, not a designer.
+- BIOS (×1): not an answer: Firmware, not a designer.
+- BIOSes (×1): not an answer: Plural of firmware, not a designer.
+- BLISS (×1): not an answer: A programming language, not a designer.
+- BMOW (×1): **to the Inbox** (judge unsure) as BMOW (heisenbug): I do not recognise this as a language or a designer.
+- BNF (×1): not an answer: A notation, not a person or design group; its designers are John Backus and Peter Naur.
+- BSD (×1): not an answer: An operating system family, not a designer.
+- Backbone.js (×1): not an answer: A JavaScript MVC framework, not a language designer.
+- Bash (×1): not an answer: A shell and scripting language, not a person or design group.
+- Beerware (×1): not an answer: A software licence, not a language designer.
+- Berkeley Software Distribution (×1): not an answer: An operating system family, not a language designer.
+- Bfbot (×1): **to the Inbox** (judge unsure) as Bfbot (heisenbug): Unrecognised name, so it goes to review.
+- Bigtable (×1): not an answer: A Google distributed storage system, not a language designer.
+- BitTorrent (×1): not an answer: A file-sharing protocol, not a language designer.
+- Bitblt (×1): not an answer: A bit-block graphics operation, not a language designer.
+- Bitcoin (×1): not an answer: A cryptocurrency, not a language designer.
+- Blender (×1): not an answer: A 3D graphics application, not a language designer.
+- Blinn–Phong reflection model (×1): not an answer: A shading model in computer graphics, not a language designer.
+- Bluespec (×1): not an answer: A hardware description language name, not a person or design group.
+- Braid (×1): not an answer: A puzzle video game, not a language designer.
+- Bravo (×1): not an answer: A Xerox PARC text editor, not a language designer.
+- Breakout (×1): not an answer: A video game, not a language designer.
+- Bresenham's line algorithm (×1): not an answer: A rasterisation algorithm, not a language designer.
+- Bufferbloat (×1): not an answer: A networking latency problem, not a language designer.
+- Burrows–Wheeler transform (×1): not an answer: A data-compression algorithm, not a language designer.
+- BusyBox (×1): not an answer: A multi-call Unix utilities suite, not a language designer.
+- C News (×1): not an answer: Usenet news software, not a language designer.
+- C shell (×1): not an answer: A shell language name, not a person or design group.
+- C# (×1): not an answer: A programming language name, not a person or design group.
+- C++ (×1): not an answer: A programming language name, not a person or design group.
+- C-- (×1): not an answer: A programming language name, not a person or design group.
+- CAD-3D (×1): not an answer: A computer-aided design product, not a language designer.
+- CCS (×1): not an answer: CCS is Milner's process calculus, a formal model rather than a programming language.
+- CD-ROM (×1): not an answer: CD-ROM is a storage medium, not a programming language.
+- CDC 6400 (×1): not an answer: The CDC 6400 is a mainframe computer, not a programming language.
+- CDC 6600 (×1): not an answer: The CDC 6600 is a mainframe computer, not a programming language.
+- CGOL (×1): **to the Inbox** (judge unsure) as CGOL (heisenbug): I do not recognise CGOL as a programming language or its designer.
+- CLOS (×1): not an answer: CLOS is the Common Lisp Object System, a library-level object system rather than a standalone language.
+- CLU (×1): **to the Inbox** as CLU (race): CLU was designed by Barbara Liskov and her students at MIT in the 1970s.
+- COBOL (×1): **to the Inbox** as COBOL (npe): COBOL was designed by the CODASYL committee, with Grace Hopper as a leading figure.
+- COBOL 1968 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 1974 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 1985 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 2002 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 2014 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 2023 (×1): not an answer: This is a standard revision year of COBOL, not a designer.
+- COBOL 74 (×1): not an answer: This is a standard revision of COBOL, not a designer.
+- COBOL ISO/IEC 1989:2002 (×1): not an answer: This is a standard reference for COBOL, not a designer.
+- COMIT (×1): **to the Inbox** as COMIT (race): COMIT was designed by Victor Yngve at MIT in the late 1950s.
+- COPS (×1): **to the Inbox** (judge unsure) as COPS (heisenbug): I do not recognise COPS as a programming language or its designer.
+- CORAL (×1): **to the Inbox** (judge unsure) as CORAL (heisenbug): CORAL 66 existed, but I cannot confirm the named designer or design group.
+- CORC (×1): **to the Inbox** (judge unsure) as CORC (heisenbug): I do not recognise CORC as a programming language or its designer.
+- COWSEL (×1): **to the Inbox** (judge unsure) as COWSEL (heisenbug): COWSEL is an obscure early language, but I cannot confirm its designer.
+- CP/M (×1): not an answer: CP/M is an operating system, not a programming language.
+- CPL (×1): **to the Inbox** as CPL (race): CPL was designed by Christopher Strachey and collaborators at Cambridge and London in the early 1960s.
+- CPython (×1): not an answer: CPython is the reference implementation of Python, not a language designed by a person.
+- CUPL (×1): **to the Inbox** (judge unsure) as CUPL (heisenbug): CUPL is a logic description language, but I cannot confirm a named designer or design group.
+- CWEB (×1): not an answer: A literate-programming system (a tool), not a person or design group.
+- Cardano (×1): not an answer: A blockchain platform, not a language designer.
+- Category:Programming languages (×1): not an answer: Wiki category page text, not a designer.
+- Catmull–Clark subdivision surface (×1): not an answer: A computer-graphics surface technique, not a person or language.
+- Cedar programming environment (×1): not an answer: The name of a language/environment, not a person or design group.
+- Charm++ (×1): not an answer: A parallel programming language, not a person or design group.
+- Christine Paulin-Mohring (×1): **to the Inbox** as Christine Paulin-Mohring (race): French computer scientist who co-designed the Calculus of Inductive Constructions and co-led development of Coq and its Gallina language.
+- CircuitLogix (×1): not an answer: Not a person or design group.
+- Civilization (×1): not an answer: A video game series.
+- Clang (×1): not an answer: A compiler front-end, which the prompt excludes.
+- Cobol (×1): not an answer: A programming language, not a person or design group.
+- CockroachDB (×1): not an answer: A distributed database.
+- CodeSonar (×1): not an answer: A static analysis tool.
+- Codeforces (×1): not an answer: A competitive programming website.
+- CoffeeScript (×1): not an answer: A programming language, not a person or design group.
+- Cohere (×1): not an answer: An AI company.
+- Coherent diffraction imaging (×1): not an answer: An imaging technique.
+- Communicating sequential processes (×1): not an answer: A formal concurrency model, not a person.
+- CompCert (×1): not an answer: A verified C compiler, which the prompt excludes.
+- Compatible Time-Sharing System (×1): not an answer: An operating system.
+- Compiler Description Language (×1): not an answer: A language name, not a person or design group.
+- Compilers (×1): not an answer: A generic term or book title, not a person.
+- Complex event processing (×1): not an answer: A computing concept, not a person.
+- Computational complexity theory (×1): not an answer: A field of theoretical computer science, not a person.
+- Computer Society Charles Babbage Award (×1): not an answer: An award, not a person or design group.
+- Computer-aided manufacturing (×1): not an answer: A field of engineering, not a person or design group.
+- Contiki (×1): not an answer: An operating system for small devices, not a programming language designer.
+- Cron (×1): not an answer: A Unix job scheduler, not a person or language designer.
+- Crypto Anarchist Manifesto (×1): not an answer: A 1988 essay by Timothy May, not a language designer.
+- Crypto++ (×1): not an answer: A cryptography library, not a person or language designer.
+- Cypherpunks (×1): not an answer: A movement and mailing list, not a language designer.
+- D (×1): not an answer: A programming language name, not a person or design group.
+- DC++ (×1): not an answer: A peer-to-peer file-sharing client, not a language designer.
+- DEC MICA (×1): **to the Inbox** (judge unsure) as DEC MICA (heisenbug): I do not recognise this as a named language designer, so it goes to review.
+- DEGAS (×1): not an answer: An Atari paint program, not a language designer.
+- DMOZ (×1): not an answer: A web directory project, not a language designer.
+- DOS-C (×1): not an answer: A DOS implementation, not a language designer.
+- DTrace (×1): not an answer: A system tracing tool, not a person or language designer.
+- DYNAMO (×1): not an answer: A simulation language name, not a person or design group.
+- David Heinemeier Hansson (×1): not an answer: Creator of Ruby on Rails, a framework, not a programming language.
+- Delphi (×1): not an answer: A language and IDE name, not a person or design group.
+- Dining cryptographers protocol (×1): not an answer: A cryptographic protocol by David Chaum, not a language designer.
+- Disqus (×1): not an answer: A commenting service company, not a language designer.
+- Dizzy (×1): not an answer: A video game series, not a language designer.
+- Django (×1): not an answer: A Python web framework, not a language designer.
+- Doom (×1): not an answer: A video game, not a language designer.
+- DragonflyBSD (×1): not an answer: An operating system, not a language designer.
+- Drupal (×1): not an answer: A content management system, not a language designer.
+- Dynabook (×1): not an answer: A concept for a personal computer, not a language designer.
+- EISPACK (×1): not an answer: A numerical linear algebra library, not a language designer.
+- ELIZA (×1): not an answer: ELIZA is a chatbot program by Joseph Weizenbaum, not a programming language designer.
+- ESC/Java (×1): not an answer: ESC/Java is a static checker for Java, not a person or group who designed a language.
+- Eazel (×1): not an answer: Eazel was a software company that made the Nautilus file manager, not a language designer.
+- Ed Boon (×1): not an answer: Ed Boon is a video game designer known for Mortal Kombat, not a programming language designer.
+- Ed Logg (×1): not an answer: Ed Logg is an Atari video game designer, not a programming language designer.
+- EgoBot (×1): **to the Inbox** (judge unsure) as EgoBot (heisenbug): I cannot identify EgoBot with confidence, so it goes to a reviewer.
+- Eiffel (×1): not an answer: Eiffel is a programming language, not a person; its designer is Bertrand Meyer.
+- Emacs (×1): not an answer: Emacs is a text editor, not a person or group who designed a language.
+- Emacspeak (×1): not an answer: Emacspeak is a speech interface for Emacs, not a language designer.
+- Engrade (×1): not an answer: Engrade is an online gradebook service, not a language designer.
+- Epigram (×1): not an answer: Epigram is a functional programming language, not a person; its designer is Conor McBride.
+- Esolangs (×1): not an answer: Esolangs is a wiki about esoteric languages, not a designer.
+- Essentials of Programming Languages (×1): not an answer: It is a textbook by Friedman, Wand and Haynes, not a person who designed a language.
+- Ethereum (×1): not an answer: Ethereum is a blockchain platform, not a language designer.
+- Ethernet (×1): not an answer: Ethernet is a networking technology, not a language designer.
+- Eumel (×1): not an answer: EUMEL is a programming system and OS, not a person who designed a language.
+- F# (×1): not an answer: F# is a programming language, not a person; its designer is Don Syme.
+- FFS (×1): not an answer: FFS is an exclamation, not a language designer.
+- FFmpeg (×1): not an answer: FFmpeg is a multimedia framework, not a language designer.
+- FL (×1): not an answer: FL is a programming language (John Backus's group at IBM), not a person.
+- FLOW-MATIC (×1): not an answer: FLOW-MATIC is a programming language, not a person; its designer is Grace Hopper.
+- FORMAC (×1): not an answer: FORMAC is a programming language, not a person or design group.
+- FORTRAN (×1): not an answer: FORTRAN is a programming language, not a person; its designer is John Backus's team.
+- FORTRAN 66 (×1): not an answer: FORTRAN 66 is a language standard, not a person or design group.
+- FORTRAN I (×1): not an answer: FORTRAN I is a language version, not a person or design group.
+- FORTRAN II (×1): not an answer: A version of the Fortran language, not a person or design group.
+- FORTRAN IV (×1): not an answer: A version of the Fortran language, not a person or design group.
+- Facebook (×1): not an answer: A company, not a named design group; its languages such as Hack were designed by specific engineers.
+- FindBugs (×1): not an answer: A static analysis tool for Java, not a language or its designer.
+- Finger (×1): not an answer: A user-information protocol and program, not a programming language designer.
+- Firebug (×1): not an answer: A Firefox debugging extension, not a language designer.
+- Firefox (×1): not an answer: A web browser, not a language designer.
+- Flask (×1): not an answer: A Python web framework, which the prompt excludes.
+- FlexFAX (×1): not an answer: Fax server software, not a language designer.
+- Forth (×1): not an answer: A programming language, not a person; its designer is Charles H. Moore.
+- Fortran (×1): not an answer: A programming language, not a person or design group.
+- Fortress (×1): not an answer: A programming language, not a person or design group.
+- France (×1): not an answer: A country, not a language designer.
+- FreeBSD (×1): not an answer: An operating system, not a language designer.
+- FreeBSD Wireless Device Drivers (×1): not an answer: Operating system driver code, not a language designer.
+- FreeDOS (×1): not an answer: An operating system, not a language designer.
+- Frédéric van der Plancke (×1): **to the Inbox** (judge unsure) as Frédéric van der Plancke (heisenbug): I do not recognise this name as a programming language designer, so it needs review.
+- Fungot (×1): not an answer: An IRC bot, not a language designer.
+- G++ (×1): not an answer: The GNU C++ compiler driver, which the prompt excludes.
+- GBDE (×1): not an answer: A FreeBSD disk encryption subsystem, not a language designer.
+- GDB (×1): not an answer: A debugger, not a language designer.
+- GENtle (×1): not an answer: A DNA sequence tool, not a language designer.
+- GEOM (×1): not an answer: A FreeBSD disk management framework, not a language designer.
+- GFA BASIC (×1): not an answer: A BASIC dialect, which is a language rather than a person or design group.
+- GIMP (×1): not an answer: An image editor, not a language designer.
+- GNOME (×1): not an answer: A desktop environment, not a programming language designer.
+- GNU (×1): not an answer: A free-software project, not a person or design group behind a language.
+- GNU E (×1): not an answer: The name of a language, not a designer.
+- GRASP (×1): not an answer: A set of object-design principles, not a designer of a language.
+- GTK (×1): not an answer: A GUI toolkit, not a language designer.
+- GW-BASIC (×1): not an answer: A BASIC dialect product, not a designer.
+- Ghostscript (×1): not an answer: A PostScript and PDF interpreter, not a language designer.
+- Git (×1): not an answer: A version control system, not a language designer.
+- GitHub (×1): not an answer: A code hosting service, not a language designer.
+- Glasgow Haskell Compiler (×1): not an answer: A compiler, which the prompt excludes.
+- Gmail (×1): not an answer: An email service, not a language designer.
+- Go (×1): not an answer: Names the Go language itself rather than a designer.
+- Go To Statement Considered Harmful (×1): not an answer: The title of Dijkstra's letter, not a designer.
+- Google (×1): **to the Inbox** (judge unsure) as Google (npe): A company that led design of Go and Dart, which may or may not count as a named design group.
+- Grace Murray Hopper Award (×1): not an answer: An award named after Hopper, not a language designer.
+- GrammaTech (×1): not an answer: A software analysis company, not a language designer.
+- Greenfoot (×1): not an answer: A teaching IDE, not a language designer.
+- Grok (×1): not an answer: An AI system, not a language designer.
+- Gypsy (×1): not an answer: A verification language, not a designer.
+- Gödel (×1): not an answer: Kurt Gödel was a logician who did not design a programming language; the Gödel language was designed by Hill and Lloyd.
+- HADES (×1): not an answer: Not a recognised language designer.
+- HTML (×1): not an answer: A markup language, not a designer.
+- HTTP (×1): not an answer: A network protocol, not a designer.
+- Hack (×1): not an answer: Names Facebook's language rather than a designer.
+- HackEso (×1): **to the Inbox** (judge unsure) as HackEso (heisenbug): Unrecognised name; cannot tell whether it is a language designer.
+- Hashcash (×1): not an answer: Proof-of-work anti-spam scheme by Adam Back, not a language designer.
+- Haskell (×1): not an answer: A programming language, not a person or design group.
+- Haven (×1): **to the Inbox** (judge unsure) as Haven (heisenbug): Unrecognised as a language designer; needs review.
+- High Performance File System (×1): not an answer: A file system, not a language designer.
+- Hoard C/C++ Memory Allocator (×1): not an answer: A memory allocator, not a language designer.
+- Holland's schema theorem (×1): not an answer: A theorem in genetic algorithms, not a language designer.
+- Hope (×1): not an answer: A functional programming language from Edinburgh, not a designer.
+- HubSpot (×1): not an answer: A software company, not a language designer.
+- Hydra (×1): **to the Inbox** (judge unsure) as Hydra (heisenbug): Unclear whether this names a language designer; needs review.
+- HyperAnimator (×1): **to the Inbox** (judge unsure) as HyperAnimator (heisenbug): Unrecognised name; needs review.
+- HyperCard (×1): not an answer: An Apple hypermedia application, not a language designer.
+- IBM (×1): **to the Inbox** (judge unsure) as IBM (off-by-one): A company whose teams designed languages like FORTRAN and RPG; unclear if a company counts as a named design group.
+- IBM 650 (×1): not an answer: A computer, not a language designer.
+- IBM BASICA (×1): not an answer: A BASIC interpreter, not a designer.
+- IBM Db2 (×1): not an answer: A database product, not a language designer.
+- IBM PC (×1): not an answer: A personal computer, not a language designer.
+- IBM RPG (×1): not an answer: A programming language, not a person or design group.
+- IDE (×1): not an answer: A development environment category, not a language designer.
+- IEEE John von Neumann Medal (×1): not an answer: An award, not a language designer.
+- IFIP WG 2.1 (×1): **to the Inbox** as IFIP WG 2.1 (race): IFIP Working Group 2.1 is the design group that produced ALGOL 68.
+- IMAP (×1): not an answer: A mail protocol, not a language designer.
+- IMAP4 (×1): not an answer: A mail protocol, not a language designer.
+- INTERCAL (×1): not an answer: A programming language, not a person or design group.
+- IPL I (×1): not an answer: An early language, not a person or design group.
+- IPL II (×1): not an answer: An early language, not a person or design group.
+- IPL V (×1): not an answer: A language name, not a person or design group who created a language.
+- IPSANET (×1): not an answer: A network system, not a person or design group.
+- ISBN (×1): not an answer: A book identifier standard, not a language designer.
+- ISO/IEC 1989:1985 (×1): not an answer: A standard document (COBOL), not a person or design group.
+- ISWIM (×1): not an answer: A language name (proposed by Peter Landin), not a designer.
+- Icon (×1): not an answer: A programming language name, not a designer.
+- Illustra (×1): not an answer: A database product, not a language designer.
+- Incompatible Timesharing System (×1): not an answer: An operating system, not a designer.
+- Inferno (×1): not an answer: An operating system, not a designer.
+- Inform (×1): not an answer: A language name for interactive fiction, not a designer.
+- Information Processing Language (×1): not an answer: A language name (IPL), not a designer.
+- Ingres (×1): not an answer: A database system, not a language designer.
+- Interlisp (×1): not an answer: A language/environment name, not a designer.
+- International Association for Cryptologic Research (×1): not an answer: A research organisation, not a designer.
+- Internet (×1): not an answer: A computer network, not a designer.
+- Isabelle (×1): not an answer: A proof assistant, not a language designer.
+- J-bot (×1): **to the Inbox** (judge unsure) as J-bot (heisenbug): Not recognised as a language designer; sent to review.
+- J. H. Wilkinson Prize for Numerical Software (×1): not an answer: An award, not a designer.
+- JOSS II (×1): not an answer: A language name, not a designer.
+- JSTOR (×1): not an answer: A digital journal archive, not a designer.
+- JUnit (×1): not an answer: A testing framework, not a language designer.
+- Japanese Industrial Standards (×1): not an answer: A standards body/set, not a designer.
+- Java (×1): not an answer: A language name, not a designer.
+- Java collections framework (×1): not an answer: A library framework, not a designer.
+- JavaScript (×1): not an answer: A language name, not a designer.
+- Jini (×1): not an answer: Jini is a Sun distributed-services architecture, not a programming language or a language designer.
+- Jomy10 (×1): **to the Inbox** (judge unsure) as Jomy10 (heisenbug): Unrecognised name, possibly a developer handle; cannot verify it as a language designer.
+- Jon Stephenson von Tetzchner (×1): not an answer: He co-founded Opera Software, not a programming language.
+- Julia (×1): not an answer: Julia is a language, not a designer; its designers are Bezanson, Karpinski, Shah and Edelman.
+- Julia programming language (×1): not an answer: This names a language, not a person or design group.
+- Just another Perl hacker (×1): not an answer: It is Larry Wall's signature-line joke, not a designer.
+- KRC (×1): not an answer: KRC is David Turner's language, so the guess names a language rather than its designer.
+- Kent Recursive Calculator (×1): not an answer: This is the expansion of KRC, a language name rather than a designer.
+- Klammerausdrücke (×1): not an answer: It is German for 'bracketed expressions', not a person or designer.
+- L3 (×1): not an answer: L3 is a microkernel from Liedtke's group, not a programming language designer.
+- L4 (×1): not an answer: L4 is a microkernel family, not a programming language designer.
+- LGP-30 (×1): not an answer: LGP-30 is a 1956 computer, not a person or design group.
+- LINPACK (×1): not an answer: LINPACK is a numerical linear algebra library.
+- LIS (×1): **to the Inbox** (judge unsure) as LIS (race): LIS is a obscure language whose designer I cannot confirm, so it goes to review.
+- LLVM (×1): not an answer: LLVM is a compiler infrastructure, not a person or design group.
+- LLVM IR (×1): not an answer: LLVM IR is an intermediate representation, not a designer.
+- LPMud (×1): not an answer: LPMud is a MUD driver, not a programming language designer.
+- LaTeX (×1): not an answer: LaTeX is a document system by Leslie Lamport, so the guess names a system rather than a designer.
+- Lambdabot (×1): not an answer: Lambdabot is an IRC bot written in Haskell.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance template text.
+- Learning Classifier Systems (×1): not an answer: It is a machine learning technique, not a person or language designer.
+- Lex (×1): not an answer: Lex is a lexical analyser generator tool, not a language designer.
+- LibTIFF (×1): not an answer: LibTIFF is an image library.
+- Lilith (×1): not an answer: Lilith is a Wirth-designed workstation, so the guess names a machine rather than a designer.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a programming language designer.
+- Liskov substitution principle (×1): not an answer: This is a software design principle, not a person or design group who designed a programming language.
+- Lisp (×1): not an answer: Lisp is a programming language, not a person or design group.
+- Lisp family of programming languages (×1): not an answer: This names a family of languages, not a person or design group.
+- List of Russian programmers (×1): not an answer: This is a list page title, not a named person or design group.
+- List of Turing Award laureates (×1): not an answer: This is a list page title, not a named person or design group.
+- List of artificial intelligence people (×1): not an answer: This is a list page title, not a named person or design group.
+- List of computer magazines (×1): not an answer: This is a list page title, not a named person or design group.
+- List of computer magazines and List of computer books (×1): not an answer: This is page text naming two list pages, not a named person or design group.
+- List of computer science journals (×1): not an answer: This is a list page title, not a named person or design group.
+- List of computer scientists (×1): not an answer: This is a list page title, not a named person or design group.
+- List of computing people (×1): not an answer: This is a list page title, not a named person or design group.
+- List of pioneers in computer science (×1): not an answer: This is a list page title, not a named person or design group.
+- List of programming language researchers (×1): not an answer: This is a list page title, not a named person or design group.
+- List of software programming journals (×1): not an answer: This is a list page title, not a named person or design group.
+- List of video game industry people (×1): not an answer: This is a list page title, not a named person or design group.
+- Livejournal (×1): not an answer: LiveJournal is a blogging platform, not a person or design group who designed a language.
+- Logo (×1): not an answer: Logo is a programming language; its designers (Feurzeig, Papert, Solomon) are the valid answers, not the language itself.
+- Lokigames (×1): not an answer: Lokigames was a Linux game porting company, not a language designer.
+- Lotus Development Corporation (×1): not an answer: Lotus was a software company known for spreadsheets and Notes, not a design group for a programming language.
+- Lua (×1): not an answer: Lua is a programming language, not a person or design group.
+- Lynx (×1): not an answer: Lynx is a text-mode web browser, not a person or design group.
+- M.U.L.E (×1): not an answer: M.U.L.E is a video game, not a person or design group.
+- MAD (×1): not an answer: MAD (Michigan Algorithm Decoder) is a programming language, not a person or design group.
+- MANIAC I (×1): not an answer: MANIAC I was an early computer, not a person or design group.
+- MATH-MATIC (×1): not an answer: MATH-MATIC is a programming language for UNIVAC, not a person or design group.
+- MATLAB (×1): not an answer: A language name, not a person or design group; its designer was Cleve Moler.
+- MATRIX MATH (×1): not an answer: Not a known programming language designer or design group.
+- MD5 (×1): not an answer: A hash function, not a programming language designer.
+- MIT Instrumentation Laboratory (×1): not an answer: Built the Apollo Guidance Computer and its software, but is not known for designing a programming language.
+- ML (×1): not an answer: A language name, not a designer; its designer was Robin Milner.
+- MLIR (×1): not an answer: A compiler infrastructure, not a language designer.
+- MOP (×1): not an answer: The Meta-Object Protocol, a design concept rather than a designer.
+- MP/M (×1): not an answer: A multiuser operating system, not a language designer.
+- MUD (×1): not an answer: A type of multiplayer text game, not a designer.
+- MacHack (×1): not an answer: A chess program and conference, not a language designer.
+- Macintosh (×1): not an answer: A computer product, not a language designer.
+- Maclisp (×1): not an answer: A Lisp dialect, i.e. a language name rather than a designer.
+- Macsyma (×1): not an answer: A computer algebra system, not a language designer.
+- Manim (×1): not an answer: A Python animation library, not a language designer.
+- MapReduce (×1): not an answer: A distributed programming model, not a language designer.
+- Marlowe (×1): **to the Inbox** (judge unsure) as Marlowe (race): Marlowe is a financial contract language, but I cannot confirm its designers with confidence, so it goes to review.
+- Mathematica (×1): not an answer: A product of Wolfram Research, not a designer; the Wolfram Language was designed by Stephen Wolfram.
+- MediaWiki (×1): not an answer: Wiki software, not a language designer.
+- Merkle–Damgård construction (×1): not an answer: A hash construction, not a language designer.
+- Merkle–Hellman knapsack cryptosystem (×1): not an answer: A cryptosystem, not a language designer.
+- Mesa (×1): not an answer: A language name from Xerox PARC, not a designer; its designers were Butler Lampson and Charles Simonyi.
+- Meta (×1): not an answer: Ambiguous and not a designer name on its own.
+- Metafont (×1): not an answer: A font description language, i.e. a language name rather than a designer.
+- MicroProse (×1): not an answer: A video game company, not a language designer.
+- Microsoft (×1): **to the Inbox** (judge unsure) as Microsoft (npe): Microsoft led design of C#, TypeScript and Visual Basic, but whether a company counts as a named design group is a policy question for review.
+- Microsoft Flight Simulator (×1): not an answer: A flight simulation game, not a programming language or a designer.
+- Minix (×1): not an answer: An operating system, not a designer of a programming language.
+- Miranda (×1): not an answer: A programming language, not a person or design group who designed one.
+- Modula-2 (×1): not an answer: A programming language, not a designer.
+- Modula-3 (×1): not an answer: A programming language, not a designer.
+- Mojo (×1): not an answer: A programming language, not a designer.
+- Mono (×1): not an answer: A .NET implementation and runtime, not a language designer.
+- Moodle (×1): not an answer: A learning management system, not a designer.
+- Mosaic (×1): not an answer: A web browser, not a language designer.
+- Mozilla (×1): **to the Inbox** (judge unsure) as Mozilla (leak): An organisation that sponsored Rust, but it is unclear whether it counts as a design group.
+- Multics (×1): not an answer: An operating system, not a designer.
+- Mustache template system (×1): not an answer: A template system, not a programming language designer.
+- Myndzi (×1): **to the Inbox** (judge unsure) as Myndzi (heisenbug): I do not recognise this name as a language designer.
+- NAE (×1): **to the Inbox** (judge unsure) as NAE (heisenbug): I do not recognise this name or whether it is a language or designer.
+- NCP (×1): not an answer: The Network Control Program, an early ARPANET protocol, not a language designer.
+- NLS (×1): not an answer: The oN-Line System, a hypertext system, not a language designer.
+- NPL (×1): **to the Inbox** as NPL (race): NPL was IBM's New Programming Language of 1964, designed by an IBM team and later renamed PL/I.
+- NSA (×1): not an answer: A government agency, not a programming language designer.
+- NeWS (×1): not an answer: A windowing system, not a designer.
+- NeXTSTEP (×1): not an answer: An operating system, not a designer.
+- NetBSD (×1): not an answer: An operating system, not a designer.
+- Netscape (×1): **to the Inbox** as Netscape (leak): Netscape's team, including Brendan Eich, led the design of JavaScript at Netscape.
+- Newspeak (×1): not an answer: A programming language, not a designer.
+- Newsqueak (×1): not an answer: A programming language, not a designer.
+- Newton (×1): not an answer: Apple's Newton platform, not a language designer.
+- Nmap (×1): not an answer: Network scanner tool, not a person or design group.
+- Node.js (×1): not an answer: JavaScript runtime, not a person or design group.
+- Non-English-based (×1): not an answer: Descriptive phrase, not a person or design group.
+- Note G (×1): not an answer: Ada Lovelace's notes, not a language designer.
+- NumPy (×1): not an answer: Python numerical library, not a language designer.
+- OCaml (×1): not an answer: A programming language, not a person or design group.
+- OKL4 (×1): not an answer: Microkernel operating system, not a person or design group.
+- OS/2 (×1): not an answer: Operating system, not a person or design group.
+- Oberon (×1): not an answer: A programming language, not a designer; its designer is Niklaus Wirth.
+- Object-oriented Software Construction (×1): not an answer: Bertrand Meyer's book, not a designer.
+- Object-oriented programming (×1): not an answer: Programming paradigm, not a person or design group.
+- Objective-C (×1): not an answer: A programming language, not a person or design group.
+- Off-the-record messaging (×1): not an answer: Encryption protocol, not a person or design group.
+- On Lisp (×1): not an answer: Paul Graham's book, not a designer.
+- OpenAI (×1): not an answer: AI company, not a language design group.
+- OpenBSD (×1): not an answer: Operating system, not a person or design group.
+- OpenBSM (×1): not an answer: Audit format and library, not a person or design group.
+- OpenID (×1): not an answer: Authentication protocol, not a person or design group.
+- OpenSSH (×1): not an answer: SSH software suite, not a person or design group.
+- OpenTTD (×1): not an answer: Transport simulation game, not a person or design group.
+- OpenVMS (×1): not an answer: Operating system, not a person or design group.
+- Opera (×1): not an answer: Web browser, not a person or design group.
+- Operational Aspects of Type Systems (×1): not an answer: Paper title, not a person or design group.
+- Opsware (×1): not an answer: Data center automation software, not a person or design group.
+- PACT I (×1): **to the Inbox** (judge unsure) as PACT I (heisenbug): Possibly a 1960s language from the PACT design project, but I cannot confirm it.
+- PC-File (×1): not an answer: A PC database/file program, not a person or design group who created a programming language.
+- PC-Talk (×1): not an answer: A PC communications program, not a programming language designer.
+- PC-Write (×1): not an answer: A word processor, not a programming language designer.
+- PDP-1 (×1): not an answer: A DEC minicomputer, not a person or design group.
+- PGP (×1): not an answer: An encryption program; its creator designed no programming language.
+- PHP (×1): not an answer: A programming language itself, not a person or design group who designed one.
+- PKZIP (×1): not an answer: A file archiving utility, not a language designer.
+- PL/C (×1): not an answer: A programming language, not a person or design group.
+- PL/I (×1): not an answer: A programming language, not a person or design group.
+- PL/M (×1): not an answer: A programming language, not a person or design group.
+- POP-11 (×1): not an answer: A programming language, not a person or design group.
+- POP-2 (×1): not an answer: A programming language, not a person or design group.
+- POPFile (×1): not an answer: An email classification program, not a language designer.
+- POPL 2000 Most Influential Paper Award (×1): not an answer: A conference award, not a person or design group who designed a language.
+- Pac-Man (×1): not an answer: A video game, not a language designer.
+- Paradigms of AI Programming (×1): not an answer: A book, not a person or design group.
+- Paradroid (×1): not an answer: A video game, not a language designer.
+- Pascal (×1): not an answer: A programming language; its designer is Niklaus Wirth, and Blaise Pascal designed no language.
+- PayPal (×1): not an answer: A payments company, not a language designer.
+- Perl (×1): not an answer: A programming language, not a person or design group.
+- Phoenix (×1): not an answer: A web framework or company name, not a person or design group who designed a language.
+- Pixar (×1): not an answer: An animation studio, not a language designer.
+- Plan 9 (×1): not an answer: An operating system, not a person or design group who designed a language.
+- PokerStars (×1): not an answer: An online poker company, not a language designer.
+- Pong (×1): not an answer: An early video game, not a language designer.
+- Poplog (×1): not an answer: Poplog is a multi-language programming environment, not a person or design group who designed a language.
+- PostScript (×1): not an answer: PostScript is a page-description language, not a designer.
+- Postfix (×1): not an answer: Postfix is a mail transfer agent, not a designer.
+- PostgreSQL (×1): not an answer: PostgreSQL is a database system, not a designer.
+- Postgres (×1): not an answer: Postgres is a database system, not a designer.
+- Probabilistic programming (×1): not an answer: Probabilistic programming is a paradigm, not a person or design group.
+- Program dependence graph (×1): not an answer: A program dependence graph is a program representation, not a designer.
+- Programming Languages Software Award (×1): not an answer: This is an award, not a designer.
+- Programming from Specifications (×1): not an answer: This is a book title, not a designer.
+- Programming languages (×1): not an answer: This is a generic category, not a named designer.
+- Prolog (×1): not an answer: Prolog is a programming language, not a designer.
+- PuTTY (×1): not an answer: PuTTY is an SSH client, not a designer.
+- Pugs (×1): not an answer: Pugs is a Perl 6 implementation, not a designer.
+- Python (×1): not an answer: Python is a programming language, not a designer.
+- Python mathematical library (×1): not an answer: This is a library, not a designer.
+- QED (×1): not an answer: QED is an early text editor, not a designer.
+- QEMU (×1): not an answer: QEMU is an emulator, not a designer.
+- Quake (×1): not an answer: Quake is a video game, not a designer.
+- Quepasa (×1): not an answer: Quepasa is a website or social network, not a designer.
+- QuickCheck (×1): not an answer: QuickCheck is a testing library, not a designer.
+- QuickDraw (×1): not an answer: QuickDraw is a graphics API, not a designer.
+- R (×1): not an answer: R is a programming language, not a designer.
+- R.e.s (×1): **to the Inbox** (judge unsure) as R.e.s (heisenbug): I do not recognise this name as a language designer, so it goes to review.
+- RC 4000 multiprogramming system (×1): not an answer: This is an operating system, not a designer.
+- RDBMSs (×1): not an answer: RDBMSs are a class of database systems, not a designer.
+- READ/PRINT (×1): not an answer: Two BASIC-style statements, not a person or group who designed a language.
+- REPL (×1): not an answer: A read-eval-print loop is a concept, not a designer.
+- RETRIEVE (×1): not an answer: An ordinary word or command, not a designer.
+- RPC-4000 (×1): not an answer: A hardware model designation, not a designer.
+- RPG II (×1): not an answer: A version of the RPG language, not a designer; RPG's design team was led by Bob Nash.
+- RPG III (×1): not an answer: A version of the RPG language, not a designer.
+- RSA (×1): not an answer: A public-key cryptosystem, not a language designer.
+- RSX-11M (×1): not an answer: A DEC operating system, not a designer.
+- Raise specification language (×1): not an answer: A specification language name, not a designer.
+- Raku (×1): not an answer: A programming language name (formerly Perl 6), not a designer.
+- Rapira (×1): not an answer: A programming language name, not a designer.
+- Readline (×1): not an answer: A line-editing library, not a designer.
+- Red Hat (×1): not an answer: A company, not a person or design group for a language.
+- Regex (×1): not an answer: A pattern-matching concept, not a designer.
+- ReiserFS (×1): not an answer: A filesystem, not a designer.
+- Revcompgeek (×1): **to the Inbox** (judge unsure) as Revcompgeek (heisenbug): Unrecognised handle; cannot tell whether it names a language designer.
+- Roberta (×1): not an answer: A first name and an educational robotics kit, not a language designer.
+- Ron.hudson (×1): **to the Inbox** (judge unsure) as Ron.hudson (heisenbug): Unrecognised name; cannot tell whether it names a language designer.
+- Rotoshop (×1): not an answer: A joke on Photoshop, not a designer.
+- Rsync (×1): not an answer: A file-sync tool, not a designer.
+- Rubberhose (×1): not an answer: A deniable-encryption filesystem, not a designer.
+- Ruby (×1): not an answer: A language name; its designer is Yukihiro Matsumoto, so the guess is not a designer.
+- RubyGems (×1): not an answer: A package manager, not a designer.
+- S/SL (×1): not an answer: A simulation language name, not a designer.
+- SAP AG (×1): not an answer: A company, not a person or design group for a language.
+- SASL (×1): **to the Inbox** as SASL (race): SASL (Single Assignment Language) was designed by David Turner, documented in the literature on functional languages.
+- SETL (×1): **to the Inbox** as SETL (heisenbug): SETL was designed by Jacob T. Schwartz at NYU in the late 1960s.
+- SIGPLAN (×1): not an answer: SIGPLAN is ACM's special interest group on programming languages, not a person or design group behind a language.
+- SNOBOL (×1): **to the Inbox** as SNOBOL (race): SNOBOL was designed at Bell Labs in the early 1960s by Farber, Griswold and Polonsky.
+- SQL (×1): **to the Inbox** as SQL (race): SQL (originally SEQUEL) was designed at IBM by Donald Chamberlin and Raymond Boyce.
+- SQLite (×1): not an answer: SQLite is a database engine and library, not a programming language.
+- STOS BASIC (×1): not an answer: STOS BASIC is a BASIC dialect (a language), not a designer.
+- Safalra (×1): **to the Inbox** (judge unsure) as Safalra (heisenbug): I do not recognise this name as a language designer, so a reviewer should check.
+- Samba (×1): not an answer: Samba is a file and print server suite, not a programming language designer.
+- Scala (×1): not an answer: Scala is a programming language; its designer is Martin Odersky, so the name itself is not a designer.
+- Scheme (×1): not an answer: Scheme is a programming language, not a person or design group.
+- SciDB (×1): not an answer: SciDB is an array database management system, not a language designer.
+- SciPy (×1): not an answer: SciPy is a scientific computing library for Python, not a language designer.
+- Scientific Time Sharing Corporation (×1): not an answer: This is a company, and it did not design a programming language as a named person or design group.
+- ScummVM (×1): not an answer: ScummVM is a game engine emulator, not a programming language designer.
+- Security Administrator Tool for Analyzing Networks (×1): not an answer: SATAN is a network security scanning tool, not a language designer.
+- Simple DirectMedia Layer (×1): not an answer: SDL is a multimedia library, not a programming language designer.
+- Simula (×1): not an answer: Simula is a programming language, not a person or design group.
+- Sketchpad (×1): not an answer: Sketchpad is Ivan Sutherland's graphics program, not a programming language designer.
+- Slackware (×1): not an answer: Slackware is a Linux distribution, not a programming language designer.
+- Smalltalk (×1): not an answer: Smalltalk is a programming language, not a person or design group.
+- Spacewar! (×1): not an answer: Spacewar! is an early video game, not a programming language designer.
+- Spanner (×1): not an answer: Spanner is Google's distributed database, not a programming language designer.
+- SpinRite (×1): not an answer: SpinRite is a disk maintenance utility, not a programming language designer.
+- Spotify (×1): not an answer: Spotify is a music streaming company, not a programming language designer.
+- Spring (×1): not an answer: Spring is a Java framework, not a programming language or a language designer.
+- SpringSource (×1): not an answer: SpringSource was a company behind the Spring framework, not a language design group.
+- Squeak (×1): not an answer: Squeak is a Smalltalk environment and language name, not a designer.
+- Stack (×1): not an answer: Stack is a generic data structure, not a person or design group.
+- Standard Template Library (×1): not an answer: The STL is a C++ library, which the rules exclude.
+- Streambase (×1): not an answer: StreamBase is a company with a streaming product, not a language design group.
+- Strongtalk (×1): not an answer: Strongtalk is a Smalltalk implementation name, not a designer.
+- SuperBASIC (×1): not an answer: SuperBASIC is the name of a BASIC dialect, not a designer.
+- Swift (×1): not an answer: Swift is a language name; its designers, such as Chris Lattner, are the expected answers.
+- SystemVerilog (×1): not an answer: SystemVerilog is a hardware description language standard, not a designer.
+- TCP/IP (×1): not an answer: TCP/IP is a network protocol suite, not a language or designer.
+- TI BASIC (×1): not an answer: TI BASIC is a language name, not a designer.
+- TLA+ (×1): not an answer: TLA+ is a specification language name, not a designer; its designer is Leslie Lamport.
+- TMG (×1): not an answer: TMG is a language name, not a designer.
+- TRAC (×1): not an answer: TRAC is a language name, not a designer.
+- TXL (×1): not an answer: TXL is a language name, not a designer.
+- Taiwan (×1): not an answer: Taiwan is a country, not a language designer.
+- Tcl (×1): not an answer: Tcl is a language name, not a designer; its designer is John Ousterhout.
+- TeX (×1): not an answer: TeX is a typesetting system and language name, not a designer; its designer is Donald Knuth.
+- Telegram (×1): not an answer: Telegram is a messaging app, not a language designer.
+- TempleOS (×1): not an answer: TempleOS is an operating system name; its creator Terry A. Davis is the expected answer.
+- TensorFlow (×1): not an answer: TensorFlow is a machine-learning framework, not a language designer.
+- Tesla (×1): not an answer: Tesla is a car company and a surname, not a programming language designer.
+- Tetris (×1): not an answer: Tetris is a video game, not a language designer.
+- The Apache Software Foundation (×1): not an answer: The Apache Software Foundation is an organisation that hosts projects, not a language design group.
+- The Art of Computer Programming (×1): not an answer: It is Knuth's multi-volume book, not a person or group who designed a language.
+- The Design of an Optimizing Compiler (×1): not an answer: It is a book about compiler design, not a language designer.
+- The Devil's DP Dictionary (×1): not an answer: It is a humorous reference book, not a person who designed a language.
+- Theoretical Computer Science (×1): not an answer: It is an academic field, not a person or design group.
+- ThingLab (×1): not an answer: It is a simulation system built by Alan Borning, so the system is not a designer.
+- This list may not reflect recent changes (×1): not an answer: It is page text, not a designer.
+- Timsort (×1): not an answer: It is a sorting algorithm, not a person who designed a language.
+- Tiny Encryption Algorithm (×1): not an answer: It is a cipher, not a person who designed a language.
+- Tk (×1): not an answer: It is a GUI toolkit, which the rules exclude, and not a person.
+- TrustedBSD (×1): not an answer: It is a security extension project, not a person who designed a language.
+- Turing programming language (×1): not an answer: It is a language, not a person or group who designed one.
+- Twitter (×1): not an answer: It is a social media company, not a language designer.
+- TypeScript (×1): not an answer: It is a language, not a person or group who designed one.
+- Types and Programming Languages (×1): not an answer: It is Benjamin Pierce's textbook, not a language designer.
+- UFS2 (×1): not an answer: It is a filesystem, not a person who designed a language.
+- UNISURF (×1): not an answer: It is a CAD surface-modelling system, not a person or language designer.
+- UNITY (×1): not an answer: It is a parallel programming notation, not a person or group who designed one.
+- UTF-8 (×1): not an answer: It is a character encoding, not a person who designed a language.
+- Unified Modeling Language (×1): not an answer: It is a modelling standard, not a person or group who designed a programming language.
+- Unix (×1): not an answer: It is an operating system, not a person who designed a language.
+- UnrealScript (×1): not an answer: It is a language, not a person or group who designed one.
+- Uparrow (×1): not an answer: It is not a person or group who designed a language.
+- Uridium (×1): not an answer: It is a video game, not a language designer.
+- User:5anz (×1): not an answer: It is a wiki username, not a language designer.
+- User:A (×1): not an answer: It is a wiki username or page label, not a language designer.
+- User:Aadenboy (×1): **to the Inbox** (judge unsure) as User:Aadenboy (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Camto (×1): **to the Inbox** (judge unsure) as User:Camto (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Ch44d (×1): **to the Inbox** (judge unsure) as User:Ch44d (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Deltayelta (×1): **to the Inbox** (judge unsure) as User:Deltayelta (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:DifferentDance8 (×1): **to the Inbox** (judge unsure) as User:DifferentDance8 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Europe2048 (×1): **to the Inbox** (judge unsure) as User:Europe2048 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Faian36 (×1): **to the Inbox** (judge unsure) as User:Faian36 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Flandre-chan (×1): **to the Inbox** (judge unsure) as User:Flandre-chan (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:GDavid (×1): **to the Inbox** (judge unsure) as User:GDavid (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:GiratronKode (×1): **to the Inbox** (judge unsure) as User:GiratronKode (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:HeckYeah100 (×1): **to the Inbox** (judge unsure) as User:HeckYeah100 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Iddi01 (×1): **to the Inbox** (judge unsure) as User:Iddi01 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:KatrinaKitten (×1): **to the Inbox** (judge unsure) as User:KatrinaKitten (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Malbranche (×1): **to the Inbox** (judge unsure) as User:Malbranche (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:MaowImpl (×1): **to the Inbox** (judge unsure) as User:MaowImpl (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:McChuck (×1): **to the Inbox** (judge unsure) as User:McChuck (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:MihaiEso (×1): **to the Inbox** (judge unsure) as User:MihaiEso (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:None1 (×1): **to the Inbox** (judge unsure) as User:None1 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:PIIton345 (×1): **to the Inbox** (judge unsure) as User:PIIton345 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Palaiologos (×1): **to the Inbox** (judge unsure) as User:Palaiologos (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:PrySigneToFry (×1): **to the Inbox** (judge unsure) as User:PrySigneToFry (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:PythonshellDebugwindow (×1): **to the Inbox** (judge unsure) as User:PythonshellDebugwindow (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Quito0567 (×1): **to the Inbox** (judge unsure) as User:Quito0567 (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:Ractangle (×1): **to the Inbox** (judge unsure) as User:Ractangle (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:RainbowDash (×1): **to the Inbox** (judge unsure) as User:RainbowDash (heisenbug): Wiki user-page link, and I can't identify a language designer by this name.
+- User:ReplayShells (×1): not an answer: A wiki user page, not a person who designed a language.
+- User:SunnyMoon (×1): not an answer: A wiki user page, not a person who designed a language.
+- User:TenBillionPlusOne (×1): not an answer: A wiki user page, not a person who designed a language.
+- User:TheCanon2 (×1): not an answer: A wiki user page, not a person who designed a language.
+- User:Tommyaweosme/old userpage (×1): not an answer: A wiki user page, not a person who designed a language.
+- User:Yamaserif (×1): not an answer: A wiki user page, not a person who designed a language.
+- VAXELN (×1): not an answer: A real-time operating system from DEC, not a language or a designer.
+- VK (×1): **to the Inbox** (judge unsure) as VK (heisenbug): An unclear abbreviation that could be a person, but I cannot match it to a known language designer.
+- VMAC (×1): not an answer: A macro facility or tool name, not a person or design group.
+- VNC (×1): not an answer: A remote desktop protocol, not a language or a designer.
+- Velik (×1): **to the Inbox** (judge unsure) as Velik (heisenbug): I do not recognise this name as a programming language designer.
+- Vertica (×1): not an answer: A database product, not a language designer.
+- Vidmeter (×1): **to the Inbox** (judge unsure) as Vidmeter (heisenbug): I do not recognise this name as a programming language designer.
+- Vienna Development Method (×1): not an answer: A formal specification method, not a person or design group.
+- Vim (×1): not an answer: A text editor, not a language designer.
+- ViolaWWW (×1): not an answer: A web browser, not a language designer.
+- Virtual Reality Modeling Language (×1): not an answer: A 3D scene description format, not a person or design group.
+- VisiCalc (×1): not an answer: A spreadsheet program, not a language designer.
+- VoltDB (×1): not an answer: A database product, not a language designer.
+- W3C (×1): not an answer: A standards consortium that designed web markup standards, not a programming language design group.
+- WAKE (×1): **to the Inbox** (judge unsure) as WAKE (heisenbug): I do not recognise this as a language designer, and it may be a tool name.
+- WATFOR (×1): not an answer: A FORTRAN compiler, not a person or design group.
+- WYSIWYG (×1): not an answer: A design concept, not a person or design group.
+- Warlords (×1): not an answer: A video game, not a language designer.
+- Web3 Is Going Just Great (×1): not an answer: A meme website, not a language designer.
+- Webflow (×1): not an answer: Webflow is a website builder, not a programming language designer.
+- Wei Dai (×1): not an answer: Wei Dai is a cryptographer known for b-money and Crypto++, not a language designer.
+- Why's (×1): not an answer: Why's is a Ruby tutorial by _why the lucky stiff, not a language designer.
+- Wiki (×1): not an answer: Wiki refers to a type of website software (WikiWikiWeb), not a language designer.
+- WordPress (×1): not an answer: WordPress is a content management system.
+- X.com (×1): not an answer: X.com is a social media website.
+- XDS-940 (×1): not an answer: XDS-940 is a time-sharing operating system, not a language designer.
+- XLNet (×1): not an answer: XLNet is a machine learning model.
+- XML-RPC (×1): not an answer: XML-RPC is a remote procedure call protocol.
+- XScreenSaver (×1): not an answer: XScreenSaver is a screensaver program for X.
+- XTEA (×1): not an answer: XTEA is a block cipher, not a language designer.
+- Yahoo! (×1): not an answer: Yahoo! is an internet company.
+- YouTube (×1): not an answer: YouTube is a video platform.
+- Yukihiro Matsumoto "Matz (×1): the model's name 'Yukihiro Matsumoto' is already in the bank: Matz is the creator and lead designer of the Ruby programming language.
+- Z shell (×1): not an answer: Z shell is a Unix command interpreter, not a language designer.
+- ZRTP (×1): not an answer: ZRTP is a key agreement protocol for VoIP encryption.
+- ZZT (×1): not an answer: ZZT is a 1991 game by Tim Sweeney, not a language designer.
+- Zcash (×1): not an answer: Zcash is a cryptocurrency.
+- ZetaLisp (×1): not an answer: ZetaLisp is a Lisp dialect, i.e. a language, not a designer.
+- Zfone (×1): not an answer: Zfone is VoIP encryption software.
+- Zip (×1): not an answer: Zip is an archive file format.
+- Zip2 (×1): not an answer: Zip2 was an internet company, not a language designer.
+- Zonnon (×1): not an answer: Zonnon is a programming language, not a designer.
+- Zork (×1): not an answer: Zork is a text adventure game.
+- abstract data types (×1): not an answer: Abstract data types are a programming concept, not a person or group.
+- abstract family of languages (×1): not an answer: A formal-language concept, not a person or design group.
+- abstract interpretation (×1): not an answer: A program-analysis technique, not a person or design group.
+- acme (×1): not an answer: Acme is Rob Pike's Plan 9 editor and window system, not a programming language designer.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a designer.
+- adding missing items (×1): not an answer: Wikipedia maintenance text, not a designer.
+- affix grammars (×1): not an answer: A grammar formalism, not a person or design group.
+- algorithmic (×1): not an answer: An adjective, not a person or design group.
+- algorithms (×1): not an answer: A general computing concept, not a person or design group.
+- ambient calculus (×1): not an answer: A process calculus, not a person or design group.
+- assembly language (×1): not an answer: A category of low-level language, not a person.
+- b-money (×1): not an answer: Wei Dai's cryptocurrency proposal, not a programming language designer.
+- bisimulation (×1): not an answer: A concept from concurrency theory, not a person or design group.
+- blockchain (×1): not an answer: A data structure, not a person or design group.
+- boids (×1): not an answer: Craig Reynolds's flocking simulation, not a programming language designer.
+- books (×1): not an answer: Not a person or design group.
+- bunched logic (×1): not an answer: A logic formalism, not a person or design group.
+- call by name (×1): not an answer: An evaluation strategy, not a person or design group.
+- cancer research (×1): not an answer: Not a person or design group.
+- category (×1): not an answer: A general concept, not a person or design group.
+- classic (×1): not an answer: An adjective, not a person or design group.
+- client (×1): not an answer: A general computing role, not a person or design group.
+- comb operator (×1): not an answer: Not a recognised person or design group.
+- communicating sequential processes (×1): not an answer: Hoare's process calculus, not a person or design group.
+- compiler (×1): not an answer: A tool, not a person or design group.
+- compilers (×1): not an answer: A tool category, not a person or design group.
+- computer architecture (×1): not an answer: A field of study, not a person or design group.
+- computer music (×1): not an answer: A field of study, not a person or design group.
+- computer programs (×1): not an answer: A generic term for software, not a named designer.
+- computer science (×1): not an answer: A discipline, not a person or design group.
+- computer-assisted translation (×1): not an answer: A translation practice, not a designer.
+- concurrency theory (×1): not an answer: A theory area, not a person or design group.
+- concurrent (×1): not an answer: An adjective, not a designer.
+- concurrent computing (×1): not an answer: A computing paradigm, not a designer.
+- context aware (×1): not an answer: A software property, not a designer.
+- continuations (×1): not an answer: A programming concept, not a designer.
+- cookies (×1): not an answer: Web data, not a designer.
+- cryptanalyst (×1): not an answer: A job title, not a named designer.
+- cs (×1): not an answer: An abbreviation with no designer attached.
+- csh (×1): not an answer: The C shell is a language, not a designer; its designer is Bill Joy.
+- data processing (×1): not an answer: A general activity, not a designer.
+- deadlock (×1): not an answer: A concurrency problem, not a designer.
+- debug (×1): not an answer: A verb, not a designer.
+- debugger (×1): not an answer: A tool, not a designer.
+- decimal (×1): not an answer: A number system, not a designer.
+- defunctionalization (×1): not an answer: A program transformation technique, not a designer.
+- denotational semantics (×1): not an answer: A formal semantics approach, not a designer.
+- dependability (×1): not an answer: A system quality, not a designer.
+- design (×1): not an answer: A generic word, not a named designer.
+- design by contract (×1): not an answer: A methodology, not a person; Bertrand Meyer coined it but the guess names the method.
+- device drivers (×1): not an answer: Software components, not a designer.
+- digital systems (×1): not an answer: A general field, not a person or design group.
+- ditroff (×1): not an answer: A troff output format, not a language designer.
+- djbdns (×1): not an answer: A DNS software suite by Dan Bernstein, not a language or a designer answer.
+- domain-specific language (×1): not an answer: A concept, not a person or design group.
+- domain-specific languages (×1): not an answer: A concept, not a person or design group.
+- dynamic list (×1): not an answer: A data structure concept, not a person.
+- dynamic logic (×1): not an answer: A formal logic concept, not a person.
+- eBPF (×1): not an answer: A kernel technology, not a person or design group.
+- ed (×1): not an answer: A Unix line editor, not a language designer answer.
+- editing the page (×1): not an answer: Page text, not a name.
+- electronic design automation (×1): not an answer: An engineering field, not a person.
+- esolang:authors (×1): not an answer: A wiki page title, not a person.
+- esoteric programming languages (×1): not an answer: A category of languages, not a person.
+- every program compiled (×1): not an answer: Not a name; a phrase with no referent.
+- existential types (×1): not an answer: A type-theory concept, not a person.
+- extended static checking (×1): not an answer: A verification technique, not a person.
+- extensibility (×1): not an answer: A general property, not a person.
+- f77 (×1): not an answer: A Fortran standard version, not a designer.
+- fault tolerance (×1): not an answer: A general concept, not a person.
+- fetchmail (×1): not an answer: A mail retrieval tool, not a language or designer.
+- file-sharing (×1): not an answer: A general concept, not a person.
+- finger (×1): not an answer: A network lookup protocol and tool, not a language designer.
+- fingerprint (×1): not an answer: A general concept, not a person.
+- first webcam (×1): not an answer: A device description, not a person.
+- fish (×1): not an answer: The Fish shell, not a person; its designer is not named by this guess.
+- formal languages (×1): not an answer: A field of theoretical computer science, not a person who designed a programming language.
+- formal methods (×1): not an answer: A family of mathematical techniques for specification and verification, not a person.
+- formal specification (×1): not an answer: A practice of writing precise specifications, not a person.
+- formal verification (×1): not an answer: A technique for proving program correctness, not a person.
+- free and open-source software (×1): not an answer: A software licensing and development movement, not a person.
+- functional programming (×1): not an answer: A programming paradigm, not a person.
+- garbage collection (×1): not an answer: A memory management technique, not a person.
+- garbage collector (×1): not an answer: A runtime component, not a person.
+- generic (×1): not an answer: An adjective, not a person.
+- generic programming (×1): not an answer: A programming paradigm, not a person.
+- graphical user interface (×1): not an answer: A type of user interface, not a person.
+- hashlife (×1): not an answer: An algorithm for simulating cellular automata, not a person or a language designer.
+- history of computing hardware (×1): not an answer: A subject area, not a person.
+- human–computer interaction (×1): not an answer: A research field, not a person.
+- iOS (×1): not an answer: An operating system, not a person.
+- iPad (×1): not an answer: A device, not a person.
+- iPhone (×1): not an answer: A device, not a person.
+- implementation (×1): not an answer: A generic noun for a concrete realisation, not a person.
+- improve it (×1): not an answer: Wikipedia page text, not a person.
+- improve this article (×1): not an answer: Wikipedia page text, not a person.
+- incomplete (×1): not an answer: An adjective, not a person.
+- information hiding (×1): not an answer: A design principle, not a person.
+- inter-process communication (×1): not an answer: A mechanism for exchanging data between processes, not a person.
+- interface icons (×1): not an answer: UI graphics, not a person.
+- interference freedom (×1): not an answer: A concurrency correctness property, not a person.
+- interpreter (×1): not an answer: A generic program-execution concept, not a named person or design group.
+- ioquake3 (×1): not an answer: A game engine fork, not a programming language.
+- iptables (×1): not an answer: A Linux firewall utility, not a programming language.
+- it (×1): not an answer: An English pronoun, not a designer.
+- jQuery (×1): not an answer: A JavaScript library, not a programming language.
+- javac (×1): not an answer: The Java compiler, which the prompt excludes.
+- kernel (×1): not an answer: A core operating system component, not a designer.
+- kernels (×1): not an answer: A plural generic term for OS or compute kernels, not a designer.
+- lambda calculus (×1): not an answer: A formal mathematical system, not a person or design group.
+- lazy evaluation (×1): not an answer: An evaluation strategy, not a person or design group.
+- lazy programming (×1): not an answer: A generic phrase, not a named designer.
+- libjpeg (×1): not an answer: An image codec library, not a programming language.
+- library (×1): not an answer: A generic software term, not a designer.
+- linux (×1): not an answer: An operating system kernel, not a programming language designer.
+- liveness (×1): not an answer: A concurrency property, not a person or design group.
+- llama (×1): not an answer: A family of large language models, not a programming language designer.
+- logic as a programming language (×1): not an answer: A descriptive phrase, not a named person or design group.
+- logic programming (×1): not an answer: A programming paradigm, not a person or design group.
+- lwIP (×1): not an answer: A lightweight TCP/IP stack, not a programming language.
+- macro processors (×1): not an answer: A generic tool category, not a designer.
+- macros (×1): not an answer: A language feature, not a person or design group.
+- make (×1): not an answer: A build tool created by Stuart Feldman, not a programming language.
+- malloc (×1): not an answer: A memory allocation function, not a designer.
+- man pager (×1): not an answer: A terminal pager utility, not a programming language designer.
+- mathematical visualizations (×1): not an answer: A generic phrase, not a named designer.
+- memcached (×1): not an answer: A caching daemon, not a programming language or a language designer.
+- meta-circular evaluator (×1): not an answer: A programming concept, not a person or design group.
+- microkernel (×1): not an answer: An operating-system design concept, not a designer.
+- microkernels (×1): not an answer: Plural of an operating-system design concept, not a designer.
+- mix-net (×1): not an answer: A cryptographic anonymity protocol, not a designer.
+- mixins (×1): not an answer: A language feature concept, not a person or design group.
+- mobile code (×1): not an answer: A general computing concept, not a designer.
+- modal logic (×1): not an answer: A branch of logic, not a person or design group.
+- monitors (×1): not an answer: A synchronization concept or display hardware, not a designer.
+- more citations (×1): not an answer: Page text, not a designer.
+- multiprocessing (×1): not an answer: A computing concept, not a designer.
+- multiprocessor (×1): not an answer: A hardware concept, not a designer.
+- news (×1): not an answer: Usenet or a generic word, not a designer.
+- newspapers (×1): not an answer: Not a designer or a programming term.
+- non-diffusing subcategory (×1): not an answer: Page text or jargon, not a designer.
+- number theory (×1): not an answer: A branch of mathematics, not a designer.
+- numerical control (×1): not an answer: A machine-control concept, not a designer.
+- nvi (×1): not an answer: A text editor, not a programming language designer.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a person or design group.
+- occam (×1): not an answer: The name of a language, not a designer; its designers are not named here.
+- occam 2 (×1): not an answer: The name of a language version, not a designer.
+- off-side rule (×1): not an answer: A syntax concept, not a person or design group.
+- open-source (×1): not an answer: A licensing and development concept, not a designer.
+- operational semantics (×1): not an answer: A formal-semantics concept, not a designer.
+- optimizing compiler (×1): not an answer: A tool category, and compiler writers are excluded anyway.
+- parametricity (×1): not an answer: A property of type systems, not a person or design group.
+- parsing (×1): not an answer: A general compiler-stage activity, not a named designer.
+- partial evaluation (×1): not an answer: A program-transformation technique, not a person or design group.
+- partitioned global address space (×1): not an answer: A parallel programming model, not a person or design group.
+- patch (×1): not an answer: A code change artifact, not a designer.
+- peer-to-peer (×1): not an answer: A network architecture, not a designer.
+- ping (×1): not an answer: A network utility, not a language designer.
+- polyhedra (×1): not an answer: A geometric concept, not a designer.
+- polymorphic lambda calculus (×1): not an answer: A formal calculus (System F), not a person or design group.
+- port scanner (×1): not an answer: A security tool, not a designer.
+- predicative programming (×1): not an answer: A programming method, not a person or language designer.
+- primary sources (×1): not an answer: A research-citation concept, not a designer.
+- privacy-enhancing technologies (×1): not an answer: A category of privacy techniques, not a designer.
+- program analysis (×1): not an answer: A field of study, not a designer.
+- program optimization (×1): not an answer: A general compiler activity, not a designer.
+- program verifier (×1): not an answer: A type of tool, not a designer.
+- programmers (×1): not an answer: A generic group of people, not a named designer.
+- programming by demonstration (×1): not an answer: A programming paradigm, not a person or design group.
+- programming by example (×1): not an answer: A programming paradigm, not a person or design group.
+- programming language (×1): not an answer: A generic category, not a named designer.
+- programming language design (×1): not an answer: A field of study, not a designer.
+- programming language theory (×1): not an answer: A field of study, not a designer.
+- programming languages (×1): not an answer: A generic category, not a named designer.
+- programming methodology (×1): not an answer: A general practice, not a designer.
+- proof-carrying code (×1): not an answer: A verification technique, not a person or language designer.
+- protothreads (×1): not an answer: A C coroutine library and technique by Adam Dunkels, not a person who designed a programming language.
+- provably secure (×1): not an answer: A security property phrase, not a person.
+- push-pop stack (×1): not an answer: A data-structure operation pattern, not a person.
+- qmail (×1): not an answer: A mail transfer agent by Dan Bernstein, not a programming language.
+- quicksort (×1): not an answer: A sorting algorithm, not a person.
+- quote notation (×1): not an answer: A notational convention, not a person.
+- refinement (×1): not an answer: A formal-methods concept, not a person.
+- refinement calculus (×1): not an answer: A formal-methods framework, not a person.
+- reflective (×1): not an answer: An adjective describing a language feature, not a person.
+- reflective programming (×1): not an answer: A programming technique, not a person.
+- region inference (×1): not an answer: A memory-management technique, not a person.
+- reliable sources (×1): not an answer: A general term for trustworthy references, not a person.
+- remote procedure call (×1): not an answer: A communication mechanism, not a person.
+- removed (×1): not an answer: A generic word, not a person.
+- rn (×1): not an answer: A Usenet newsreader, not a person or a language.
+- rotoscope (×1): not an answer: An animation technique, not a person.
+- safety (×1): not an answer: A generic concept, not a person.
+- sam (×1): not an answer: Rob Pike's text editor, not a programming language designer.
+- satisfiability modulo theories (×1): not an answer: A logic and automated reasoning field, not a person.
+- scholar (×1): not an answer: A generic word for a learned person, not a specific designer.
+- secondary or tertiary sources (×1): not an answer: A research-methodology phrase, not a person.
+- sed (×1): not an answer: A stream editor by Lee McMahon, not a programming language designer.
+- semantic (×1): not an answer: An adjective, not a person.
+- semantics (×1): not an answer: A field of language theory, not a person.
+- sendmail (×1): not an answer: A mail transfer agent by Eric Allman, not a programming language.
+- separation logic (×1): not an answer: A program-verification logic, not a person who designed a programming language.
+- shareware (×1): not an answer: A software distribution model, not a person.
+- sinc function (×1): not an answer: A mathematical function, not a person.
+- soft updates (×1): not an answer: A file-system consistency technique, not a person.
+- software (×1): not an answer: A general term, not a person.
+- software design patterns (×1): not an answer: A design concept, not a person.
+- software engineering (×1): not an answer: A discipline, not a person.
+- specification (×1): not an answer: A general term, not a person.
+- specification languages (×1): not an answer: A category of languages, not a person.
+- spreadsheet (×1): not an answer: A software application type, not a person.
+- stack method (×1): not an answer: A generic technique, not a person who designed a language.
+- static analysis (×1): not an answer: A program-analysis technique, not a person.
+- static code analysis (×1): not an answer: A program-analysis technique, not a person.
+- static program analysis (×1): not an answer: A program-analysis technique, not a person.
+- static single-assignment form (×1): not an answer: A compiler intermediate representation, not a person.
+- static typing (×1): not an answer: A type-system concept, not a person.
+- structured analysis and design technique (×1): not an answer: A systems-analysis methodology, not a person who designed a language.
+- structured program theorem (×1): not an answer: A theorem, not a person.
+- structured programming (×1): not an answer: A programming paradigm, not a person.
+- subroutine (×1): not an answer: A programming construct, not a person.
+- synchronization (×1): not an answer: A concurrency concept, not a person.
+- syntactic sugar (×1): not an answer: A language-design concept, not a person.
+- syslog (×1): not an answer: A logging protocol and software, not a person.
+- system programming language (×1): not an answer: A generic category, not a named person.
+- talk page (×1): not an answer: Wiki page text, not a person.
+- test-driven development (×1): not an answer: A software development practice, not a person or design group.
+- texture mapping (×1): not an answer: A computer graphics technique, not a person or design group.
+- theoretical computer science (×1): not an answer: An academic field, not a person or design group.
+- time-sharing (×1): not an answer: An operating-system concept, not a person or design group.
+- timesharing (×1): not an answer: An operating-system concept, not a person or design group.
+- toolchain (×1): not an answer: A generic term for a set of development tools, not a person or design group.
+- transactional memory (×1): not an answer: A concurrency technique, not a person or design group.
+- type systems (×1): not an answer: A category of language features, not a person or design group.
+- type theory (×1): not an answer: A branch of logic and mathematics, not a person or design group.
+- uIP (×1): not an answer: A lightweight TCP/IP stack, which is software and not a programming language.
+- vi (×1): not an answer: A text editor, not a programming language or a language designer's work.
+- vibe coding (×1): not an answer: A informal term for AI-assisted coding, not a person or design group.
+- video games (×1): not an answer: A software category, not a person or design group.
+- virtual machine (×1): not an answer: A software abstraction, not a person or design group.
+- visual programming language (×1): not an answer: A category of languages, not a named person or design group.
+- visual programming languages (×1): not an answer: A category of languages, not a named person or design group.
+- weakest preconditions (×1): not an answer: A program-verification concept, not a person or design group.
+- women in technology (×1): not an answer: A topic or movement, not a person or design group.
+- workstation (×1): not an answer: A type of computer hardware, not a person or design group.
+- x86 (×1): not an answer: An instruction set architecture, not a person or design group.
+- yacc (×1): not an answer: A parser generator tool, not a programming language designed by a person.
+- μTorrent (×1): not an answer: A BitTorrent client, which is software and not a programming language.

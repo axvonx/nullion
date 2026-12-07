@@ -1,0 +1,142 @@
+{
+ "3WISE": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "3WISE by Daniel Smith-Tone [ 90 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AIMer": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "AIMer [ 101 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DRS": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Enhanced pqsigRM": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "Enhanced pqsigRM",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HFE": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HuFu": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "HuFu by Markku-Juhani O. Saarinen [ 123 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HuFu [ 75 ]": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "HuFu [ 75 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LMS (Leighton-Micali Signature)": [
+  {
+   "source": "https://github.com/open-quantum-safe/liboqs",
+   "text": "cisco/hash-sigs",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Limbo": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MIRITH": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "MiRitH [ 85 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PRISM": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PROV": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "PROV [ 94 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UOV": [
+  {
+   "source": "https://github.com/open-quantum-safe/liboqs",
+   "text": "pqov/pqov@fac2ec1",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VOX": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "VOX [ 99 ]",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WalnutDSA": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xifrat1-Sign.I": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "eMLE-Sig 2.0": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "eMLE-Sig 2.0",
+   "via": "authority-finds.py (post-quantum-signature-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "pqNTRUSign": [
+  {
+   "source": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization",
+   "text": "pqNTRUSign",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

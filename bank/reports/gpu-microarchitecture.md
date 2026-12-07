@@ -184,3 +184,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): GCN 5 -> Graphics Core Next, GCN 3 -> Graphics Core Next.
 - Rejected to design/inbox-rejected/gpu-microarchitecture.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Reality Coprocessor (N64 GPU/RCP is a specific console chip (SGI-designed) rather than a named architecture generation; no list source, memory-only. Borderline, but it's a single chip.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): RDNA 3.5, Flipper, Gen4, Gen5, Gen6, Gen8, Hollywood, InfiniteReality, Mali, PowerVR, R400, R700, VideoCore, Xe.
+- Folded into an existing answer as an alias (8): CDNA 1 -> CDNA, CDNA 2 -> CDNA, CDNA 3 -> CDNA, CDNA 4 -> CDNA, GCN 1 -> Graphics Core Next, TeraScale 1 -> TeraScale, TeraScale 2 -> TeraScale, TeraScale 3 -> TeraScale.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 26.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:04 UTC (Sonnet; precision check 8/10, second sample 1/2; flagged (stayed in the Inbox): Reality Coprocessor (The Nintendo 64 GPU/chip (SGI-designed RCP); a specific chip, not a named architecture generation; no source evidence, only a namesake article.); Arm Mali (Mali is a GPU product line/brand; the scope names the families (Midgard, Bifrost, Valhall) as architectures, and the generic brand alone is an alias. Found on an Nvidia list, which is weak evidence.); Riva TNT2 (RIVA TNT2 is a product line/chip (card family), not a named architecture generation; the architecture would be the TNT/Riva family. Evidence shows only a product listing.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): Intel Graphics Technology Gen11 -> Gen11, Intel Larrabee -> Larrabee, RSX Reality Synthesizer -> RSX.
+- Rejected to design/inbox-rejected/gpu-microarchitecture.md: 58.
+- Left for you in the Inbox: 43 (42 unsure, 1 titles to name, 0 clash with a tiered name).

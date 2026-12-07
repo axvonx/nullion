@@ -1,0 +1,21 @@
+# Rejected from the emulator Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- BlueStacks (suggested: npe) — Android app player; not a hardware emulator in this scope.
+- Genymotion (suggested: race) — Android virtualiser running x86 guests natively, not hardware emulator.
+- SPIM (suggested: race) — SPIM simulates the MIPS ISA for teaching; an architectural simulator, not hardware emulator.
+- Simics (suggested: race) — Simics is a full-system simulator for research/development, not a hardware emulator in scope.
+
+## 2026-12-07
+
+- Acorn Atom emulator (suggested: race) — Generic description, not a project name.
+- Arthur OS emulator (suggested: heisenbug) — Generic description, not a project name.
+- BBC 6502 Emulator (suggested: race) — Generic description, not a project name.
+- BBC Environment Emulator (suggested: heisenbug) — Generic description, not a project name.
+- CPU Sim (suggested: race) — CPU Sim is an educational CPU simulator, not hardware emulator.
+- Dartmouth Time-Sharing System Emulator (suggested: heisenbug) — Generic description, not a project name.
+- IBM 7094 Emulator (suggested: heisenbug) — Generic description, not a project name.
+- Virtual DOS machine (suggested: race) — Virtual DOS machine is a generic technique, not a named emulator.

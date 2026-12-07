@@ -1,0 +1,327 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## code-formatter · Name a code formatter
+- 1,537 Commits · ×1
+- API · ×1
+- ATS · ×1
+- AUR · ×1
+- AWK · ×1
+- About · ×1
+- Acknowledgement · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Alternatives to mdsf · ×1
+- Angular · ×1
+- Ansible · ×1
+- Arduino · ×1
+- Assembly · ×1
+- Astrojs · ×1
+- BCPP · ×1
+- Bahasa Indonesia · ×1
+- Bash · ×1
+- Bazel · ×1
+- Bazel Starlark · ×1
+- Bicep · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C · ×1
+- C# · ×1
+- C/C++ · ×1
+- C/C++/Objective-C · ×1
+- C3 · ×1
+- CHANGELOG.md · ×1
+- CITATION.cff · ×1
+- CMake · ×1
+- CODE_OF_CONDUCT.md · ×1
+- CONTRIBUTING.md · ×1
+- CSS · ×1
+- CSS/Less/SCSS · ×1
+- CSSTidy · ×1
+- Cabal · ×1
+- Caching formatting results · ×1
+- Caddyfile · ×1
+- Cargo · ×1
+- Cargo.lock · ×1
+- Cargo.toml · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clojure · ×1
+- Clojure/ClojureScript · ×1
+- Cobol · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Commands · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Conda · ×1
+- Configuration · ×1
+- Configuration Language aliases · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Crystal · ×1
+- Custom properties · ×1
+- Custom tools and commands · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- D · ×1
+- DOT · ×1
+- Dansk · ×1
+- Dart · ×1
+- Debug adapter protocol · ×1
+- Deutsch · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Dhall · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Dockerfile · ×1
+- Docs · ×1
+- Documentation · ×1
+- Elixir · ×1
+- Elm · ×1
+- Elvish · ×1
+- Emacs Lisp · ×1
+- English · ×1
+- Enterprises · ×1
+- Erlang · ×1
+- Español · ×1
+- Esperanto · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore · ×1
+- Explore Trending repos · ×1
+- F# · ×1
+- Fennel · ×1
+- Filipino · ×1
+- Financial services · ×1
+- Fish · ×1
+- Fish Shell · ×1
+- Flow · ×1
+- Forgot password? · ×1
+- Fork 0 · ×1
+- Fork 22 · ×1
+- Fork 27 · ×1
+- Fork 6 · ×1
+- Formatting code · ×1
+- Fortran · ×1
+- Fortran Free Form · ×1
+- Français · ×1
+- GLSL · ×1
+- GOlang · ×1
+- General purpose · ×1
+- GitHub Action · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitHub issues · ×1
+- Gleam · ×1
+- Government · ×1
+- GraphQL · ×1
+- Groovy · ×1
+- HTB · ×1
+- HTML · ×1
+- HTML/XHTML/XML · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Healthcare · ×1
+- Homebrew · ×1
+- Insights · ×1
+- Installation · ×1
+- Installation Linux & MacOS · ×1
+- Integrations · ×1
+- Issues · ×1
+- Issues 19 · ×1
+- Italiano · ×1
+- JALOPY · ×1
+- JSON · ×1
+- JSP · ×1
+- JSPPP · ×1
+- Janet · ×1
+- Java · ×1
+- Jindent · ×1
+- Julia · ×1
+- Just · ×1
+- KDL · ×1
+- Kotlin · ×1
+- LICENSE · ×1
+- Language Server Protocol · ×1
+- Language aliases · ×1
+- Latviešu · ×1
+- Lean · ×1
+- Licenses · ×1
+- Lint · ×1
+- Linux & MacOS · ×1
+- Lua · ×1
+- MELPA · ×1
+- MIT license · ×1
+- Magyar nyelv · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Markdown · ×1
+- Meson · ×1
+- Mojo · ×1
+- NET · ×1
+- Name · ×1
+- Nederlands · ×1
+- Newlines · ×1
+- Nginx · ×1
+- Nickel · ×1
+- Nim · ×1
+- Nix · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nushell · ×1
+- OCaml · ×1
+- Odin · ×1
+- PHP · ×1
+- PL/SQL · ×1
+- PSScriptAnalyzer · ×1
+- Partners · ×1
+- Perl · ×1
+- Pkl · ×1
+- Plattdüütsch · ×1
+- Polski · ×1
+- Pony · ×1
+- Poor Man's T-SQL Formatter · ×1
+- Português de Portugal · ×1
+- Português do Brasil · ×1
+- PowerShell · ×1
+- Powered by Forgejo · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Protocol Buffers · ×1
+- Pull requests · ×1
+- Pull requests 1 · ×1
+- Pull requests 23 · ×1
+- PureScript · ×1
+- Python · ×1
+- QML · ×1
+- R · ×1
+- README · ×1
+- README.md · ×1
+- RST · ×1
+- Racket · ×1
+- ReScript · ×1
+- Readme · ×1
+- Reload · ×1
+- Removing old caches · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Roc · ×1
+- Ruby · ×1
+- Rust · ×1
+- Rust MSRV · ×1
+- SQL · ×1
+- Scala · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shell · ×1
+- Shell completions · ×1
+- Shell completions Bash · ×1
+- Shell script · ×1
+- Sign in with auth.numtide.com · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Slovenščina · ×1
+- Small and medium teams · ×1
+- Snakemake · ×1
+- Solidity · ×1
+- Standard ML · ×1
+- Star 0 · ×1
+- Star 112 · ×1
+- Star 387 · ×1
+- Startups · ×1
+- Status · ×1
+- Suomi · ×1
+- Support Customer support · ×1
+- Svelte · ×1
+- Svenska · ×1
+- Swift · ×1
+- Systemd · ×1
+- TOML · ×1
+- Table of contents · ×1
+- Tags · ×1
+- Tcl · ×1
+- Terms · ×1
+- Terraform · ×1
+- Tidy · ×1
+- Tools · ×1
+- Tornado Async Transformer · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- TypeScript/TSX · ×1
+- Typst · ×1
+- Türkçe · ×1
+- Unibeautify · ×1
+- Usage · ×1
+- V · ×1
+- VBS · ×1
+- Vala · ×1
+- Verifying code · ×1
+- View all files · ×1
+- View on Marketplace · ×1
+- Vim / NeoVim · ×1
+- Vim / NeoVim conform.nvim · ×1
+- Visual Studio Code · ×1
+- Vue · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- Windows · ×1
+- XML · ×1
+- YAML · ×1
+- Zig · ×1
+- Zsh · ×1
+- add-trailing-comma · ×1
+- ansible-lint --fix · ×1
+- awesome-awesomeness · ×1
+- awesome-code-formatters · ×1
+- awesome-python-code-formatters · ×1
+- awesome-python-testing · ×1
+- awesome-python-typing · ×1
+- conform.nvim using injected mode · ×1
+- crystal tool format · ×1
+- emacs-format-all-the-code · ×1
+- exec-path-from-shell · ×1
+- formatR · ×1
+- fortitude:check:fix:unsafe · ×1
+- github.com/hougesen/mdsf/releases · ×1
+- https://anaconda.org/conda-forge/mdsf · ×1
+- install it first · ×1
+- jupyterlab-code-formatter · ×1
+- kwonly-transformer · ×1
+- lassik / emacs-format-all-the-code · ×1
+- list-archived.sh · ×1
+- melpa.org/#/format-all · ×1
+- nbQA · ×1
+- npm-groovy-lint --format · ×1
+- official repositories · ×1
+- phpCB · ×1
+- published crate · ×1
+- pydocstringformatter · ×1
+- reorder-python-imports · ×1
+- update-plugin-description.ts · ×1
+- v fmt · ×1
+- Čeština · ×1
+

@@ -1,0 +1,13 @@
+# Authority discovery: sigint-codename (Name a leaked NSA or GCHQ program codename)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://Www.Wikipedia.org/wiki/ANT_catalog: head 22/29, bank 76/96, 312 list items. Wikipedia's article on the leaked NSA TAO ANT catalog. It includes a table of every tool codename (COTTONMOUTH, DEITYBOUNCE, IRONCHEF, etc.).
+  - new to the bank (examples): MINARET, SHAMROCK, PROMIS, Upstream collection BLARNEY, Genoa, Genoa II, Total Information Awareness, Tailored Access Operations, Main Core, Safe Streets Act, Privacy Act of 1974, FISA, ECPA, Patriot Act, Homeland Security Act, Protect America Act of 2007, FISA Amendments Act of 2008, FISC, Senate Intelligence Committee, National Security Council
+- ★ candidate https://christopher-parsons.com/nsa-codenames-covernames-and-suggested-use-implementation/: head 21/29, bank 37/96, 55 list items. A table of NSA codenames and covernames from the Snowden documents, each with its use. It also covers the 2016 Shadow Brokers tool names (e.g. EternalBlue-era e
+- ★ candidate https://www.electrospaces.net/p/nicknames-and-codewords.html: head 20/29, bank 56/96, 332 list items. A long, regularly updated alphabetical glossary of NSA nicknames and codewords, many of them from the Snowden documents. It also includes facility and classific
+  - new to the bank (examples): Links, Books, About, GCHQ, CSE, BND, ARGON, AQUACADE, BATON, BIGOT, BLACKBOOK, BUCKSHOT YANKEE, BYEMAN, CANYON, CATALYST, CROSSHAIR, DORIAN, DRTBOX, DRYAD, EASYCHAIR
+- ★ candidate https://projects.propublica.org/nsa-grid: head 15/29, bank 17/96, 88 list items. ProPublica's grid of leaked surveillance programs, with each program's codename, description and agency (NSA or GCHQ).
+  - new to the bank (examples): About Us, Staff, Contact, Jobs, Subscribe, Follow us, VictoryDance, ANT catalog, Gilgamesh, Buddy List, Hacking OPEC, Wellspring, Honey Traps, Angry Birds, LinkedIn Hack, Shotgiant, WillowVixen, Phone Metadata, ProPublica, Home
+- ★ candidate https://christopher-parsons.com/writings/cse-summaries/gchq-covernames-programs-and-suggested-use-implementation/: head 14/29, bank 14/96, 53 list items. A table of GCHQ covernames and programs from the leaked documents, each with its use (e.g. Tempora, Optic Nerve, Muscular).
+- ✗ https://snowden.glendon.yorku.ca/exhibits/show/glossary/important-terms-and-keywords: URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>

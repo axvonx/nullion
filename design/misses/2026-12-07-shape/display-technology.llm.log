@@ -1,0 +1,74 @@
+--- gemini call, 18s, exit 0, prompt 1388 chars, stdout 4231 chars
+flap boards, form images mechanically."},
+  {"guess": "Example", "member": false, "name": "Example", "tier": "off-by-one", "why": "Example is not a display technology."},
+  {"guess": "Gu", "member": false, "name": "Gu", "tier": "off-by-one", "why": "Gu is not a recognized display technology."},
+  {"guess": "ISO 13406-2", "member": false, "name": "ISO 13406-2", "tier": "off-by-one", "why": "ISO 13406-2 is an ergonomic standard for flat-panel displays, not a display technology."},
+  {"guess": "ITU-R BT.1886", "member": false, "name": "ITU-R BT.1886", "tier": "off-by-one", "why": "ITU-R BT.1886 is a reference gamma/EOTF standard, not a display technology."},
+  {"guess": "Ink", "member": false, "name": "Ink", "tier": "off-by-one", "why": "Plain ink is a printing medium rather than a screen or display technology."},
+  {"guess": "PEDOT:PSS", "member": false, "name": "PEDOT:PSS", "tier": "off-by-one", "why": "PEDOT:PSS is a conductive polymer material used in electronics, not a display technology itself."},
+  {"guess": "Paper", "member": false, "name": "Paper", "tier": "off-by-one", "why": "Paper is a physical writing and printing medium, not a display technology."},
+  {"guess": "Papyrus", "member": false, "name": "Papyrus", "tier": "off-by-one", "why": "Papyrus is an ancient writing material, not a display technology."},
+  {"guess": "PenTile", "member": true, "name": "PenTile", "tier": "race", "why": "PenTile is a subpixel matrix layout technology used in OLED and LCD screens."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1401 chars, stdout 3770 chars
+r than a display technology on its own."},
+  {"guess": "books", "member": false, "name": "books", "tier": "", "why": "A physical print medium, not a display technology."},
+  {"guess": "cathode ray tubes", "member": true, "name": "CRT", "tier": "off-by-one", "why": "Cathode-ray tubes are a classic, widely known display technology."},
+  {"guess": "computer monitor", "member": false, "name": "computer monitor", "tier": "", "why": "A hardware device category rather than a display technology."},
+  {"guess": "computer monitors", "member": false, "name": "computer monitors", "tier": "", "why": "A hardware device category rather than a display technology."},
+  {"guess": "create", "member": false, "name": "create", "tier": "", "why": "A verb, not a display technology."},
+  {"guess": "curved display", "member": false, "name": "curved display", "tier": "", "why": "A screen form factor rather than an underlying display technology."},
+  {"guess": "digital signage", "member": false, "name": "digital signage", "tier": "", "why": "An application of displays rather than a display technology itself."},
+  {"guess": "digital watches", "member": false, "name": "digital watches", "tier": "", "why": "Consumer devices rather than a display technology."},
+  {"guess": "digits", "member": false, "name": "digits", "tier": "", "why": "Numerical characters, not a display technology."},
+  {"guess": "discuss", "member": false, "name": "discuss", "tier": "", "why": "A verb, not a display technology."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1515 chars, stdout 4371 chars
+gy."},
+  {"guess": "improve it", "member": false, "name": "improve it", "tier": "off-by-one", "why": "Wiki maintenance text, not a display technology."},
+  {"guess": "improve this article", "member": false, "name": "improve this article", "tier": "off-by-one", "why": "Wiki maintenance text, not a display technology."},
+  {"guess": "information", "member": false, "name": "information", "tier": "off-by-one", "why": "A generic noun, not a display technology."},
+  {"guess": "information appliances", "member": false, "name": "information appliances", "tier": "off-by-one", "why": "A category of computing devices, not a display technology."},
+  {"guess": "inline citations", "member": false, "name": "inline citations", "tier": "off-by-one", "why": "Wiki citation boilerplate, not a display technology."},
+  {"guess": "introducing", "member": false, "name": "introducing", "tier": "off-by-one", "why": "A common verb, not a display technology."},
+  {"guess": "lenticular", "member": true, "name": "Lenticular display", "tier": "race", "why": "A display technology using lenticular lenses to produce autostereoscopic 3D or animated images."},
+  {"guess": "liquid crystals", "member": false, "name": "liquid crystals", "tier": "off-by-one", "why": "The underlying material used in LCDs rather than the display technology itself."},
+  {"guess": "list of references", "member": false, "name": "list of references", "tier": "off-by-one", "why": "A document section heading, not a display technology."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1487 chars, stdout 3885 chars
+tier": null, "why": "A projection device rather than a screen or display technology."},
+  {"guess": "parameter", "member": false, "name": "parameter", "tier": null, "why": "Not a display technology."},
+  {"guess": "pocket calculators", "member": false, "name": "pocket calculators", "tier": null, "why": "A device category rather than a display technology."},
+  {"guess": "polycrystalline silicon", "member": false, "name": "polycrystalline silicon", "tier": null, "why": "A semiconductor material used in backplanes rather than a display technology itself."},
+  {"guess": "primary colors", "member": false, "name": "primary colors", "tier": null, "why": "A color theory concept rather than a display technology."},
+  {"guess": "prose", "member": false, "name": "prose", "tier": null, "why": "Wikipedia style/template text, not a display technology."},
+  {"guess": "pulse-width modulation", "member": false, "name": "pulse-width modulation", "tier": null, "why": "A dimming and control technique rather than a display technology."},
+  {"guess": "radar display", "member": false, "name": "radar display", "tier": null, "why": "A specialized display system/application rather than an underlying display technology."},
+  {"guess": "rectangle", "member": false, "name": "rectangle", "tier": null, "why": "A geometric shape, not a display technology."},
+  {"guess": "reflection", "member": false, "name": "reflection", "tier": null, "why": "An optical phenomenon rather than a display technology."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1493 chars, stdout 3988 chars
+category rather than a display technology."},
+  {"guess": "text", "member": false, "name": "text", "tier": "off-by-one", "why": "A content type rather than a display technology."},
+  {"guess": "thin-film transistors", "member": true, "name": "Thin-film transistor", "tier": "npe", "why": "The active-matrix semiconductor technology used to drive TFT-LCD panels."},
+  {"guess": "touchscreens", "member": false, "name": "touchscreens", "tier": "off-by-one", "why": "An input-sensing technology rather than a technology used to form an image."},
+  {"guess": "verifying", "member": false, "name": "verifying", "tier": "off-by-one", "why": "A generic verb rather than a display technology."},
+  {"guess": "video", "member": false, "name": "video", "tier": "off-by-one", "why": "A media format or signal, not a display technology."},
+  {"guess": "video projector", "member": true, "name": "Video projector", "tier": "npe", "why": "An optical display technology that projects video images onto a surface."},
+  {"guess": "virtual reality", "member": false, "name": "virtual reality", "tier": "off-by-one", "why": "An immersive computing medium rather than a specific display technology."},
+  {"guess": "visual", "member": false, "name": "visual", "tier": "off-by-one", "why": "A generic adjective rather than a display technology."},
+  {"guess": "writing material", "member": false, "name": "writing material", "tier": "off-by-one", "why": "Physical stationery, not an electronic display technology."}
+]
+```
+
+

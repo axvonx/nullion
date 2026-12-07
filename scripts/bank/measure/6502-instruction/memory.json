@@ -1,0 +1,788 @@
+{
+ "subkinds": [
+  {
+   "name": "load and store",
+   "answers": [
+    {
+     "name": "LDA",
+     "aliases": [
+      "load accumulator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "STA",
+     "aliases": [
+      "store accumulator"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LDX",
+     "aliases": [
+      "load x register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LDY",
+     "aliases": [
+      "load y register"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "STX",
+     "aliases": [
+      "store x register"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STY",
+     "aliases": [
+      "store y register"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table with all mnemonics"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/cpu/m6502",
+     "why": "6502 family CPU cores with opcode lists"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "full documented instruction reference"
+    }
+   ]
+  },
+  {
+   "name": "register transfers and stack",
+   "answers": [
+    {
+     "name": "TAX",
+     "aliases": [
+      "transfer a to x"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TXS",
+     "aliases": [
+      "transfer x to stack pointer"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PHA",
+     "aliases": [
+      "push accumulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "PLA",
+     "aliases": [
+      "pull accumulator",
+      "pop accumulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TXA",
+     "aliases": [
+      "transfer x to a"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TAY",
+     "aliases": [
+      "transfer a to y"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PHP",
+     "aliases": [
+      "push processor status"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PLP",
+     "aliases": [
+      "pull processor status"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TYA",
+     "aliases": [
+      "transfer y to a"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TSX",
+     "aliases": [
+      "transfer stack pointer to x"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "lists transfer and stack ops"
+    }
+   ]
+  },
+  {
+   "name": "arithmetic and logic",
+   "answers": [
+    {
+     "name": "INX",
+     "aliases": [
+      "increment x"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "ADC",
+     "aliases": [
+      "add with carry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SBC",
+     "aliases": [
+      "subtract with carry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AND",
+     "aliases": [
+      "logical and"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "EOR",
+     "aliases": [
+      "exclusive or"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "INC",
+     "aliases": [
+      "increment memory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DEC",
+     "aliases": [
+      "decrement memory"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CMP",
+     "aliases": [
+      "compare accumulator"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "INY",
+     "aliases": [
+      "increment y"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEX",
+     "aliases": [
+      "decrement x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ORA",
+     "aliases": [
+      "inclusive or"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BIT",
+     "aliases": [
+      "bit test"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DEY",
+     "aliases": [
+      "decrement y"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CPX",
+     "aliases": [
+      "compare x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "CPY",
+     "aliases": [
+      "compare y"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "arithmetic and logic ops"
+    }
+   ]
+  },
+  {
+   "name": "shifts and rotates",
+   "answers": [
+    {
+     "name": "ASL",
+     "aliases": [
+      "arithmetic shift left"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LSR",
+     "aliases": [
+      "logical shift right"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ROL",
+     "aliases": [
+      "rotate left"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROR",
+     "aliases": [
+      "rotate right"
+     ],
+     "depth": "mid"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "shift and rotate ops"
+    }
+   ]
+  },
+  {
+   "name": "jumps, calls and returns",
+   "answers": [
+    {
+     "name": "JMP",
+     "aliases": [
+      "jump"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "JSR",
+     "aliases": [
+      "jump to subroutine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RTS",
+     "aliases": [
+      "return from subroutine"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "RTI",
+     "aliases": [
+      "return from interrupt"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BRK",
+     "aliases": [
+      "break"
+     ],
+     "depth": "npe"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "jump and return ops"
+    }
+   ]
+  },
+  {
+   "name": "branches",
+   "answers": [
+    {
+     "name": "BNE",
+     "aliases": [
+      "branch if not equal"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BEQ",
+     "aliases": [
+      "branch if equal"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BCC",
+     "aliases": [
+      "branch if carry clear"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BCS",
+     "aliases": [
+      "branch if carry set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BMI",
+     "aliases": [
+      "branch if minus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BPL",
+     "aliases": [
+      "branch if plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BVC",
+     "aliases": [
+      "branch if overflow clear"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BVS",
+     "aliases": [
+      "branch if overflow set"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "branch ops"
+    }
+   ]
+  },
+  {
+   "name": "flag and misc",
+   "answers": [
+    {
+     "name": "NOP",
+     "aliases": [
+      "no operation"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "CLC",
+     "aliases": [
+      "clear carry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SEC",
+     "aliases": [
+      "set carry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "SEI",
+     "aliases": [
+      "set interrupt disable"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CLD",
+     "aliases": [
+      "clear decimal"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SED",
+     "aliases": [
+      "set decimal"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLI",
+     "aliases": [
+      "clear interrupt disable"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CLV",
+     "aliases": [
+      "clear overflow"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 instruction table"
+    },
+    {
+     "kind": "url",
+     "ref": "https://www.masswerk.at/6502/6502_instruction_set.html",
+     "why": "flag ops"
+    }
+   ]
+  },
+  {
+   "name": "undocumented NMOS",
+   "answers": [
+    {
+     "name": "LAX",
+     "aliases": [
+      "load a and x"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SAX",
+     "aliases": [
+      "AXS",
+      "AAX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "DCP",
+     "aliases": [
+      "DCM"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ISC",
+     "aliases": [
+      "ISB",
+      "INS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SLO",
+     "aliases": [
+      "ASO"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RLA",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SRE",
+     "aliases": [
+      "LSE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RRA",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "XAA",
+     "aliases": [
+      "ANE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ANC",
+     "aliases": [
+      "AAC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ALR",
+     "aliases": [
+      "ASR"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ARR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SBX",
+     "aliases": [
+      "CBX"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AHX",
+     "aliases": [
+      "AXA",
+      "SHA"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHX",
+     "aliases": [
+      "SXA",
+      "XAS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SHY",
+     "aliases": [
+      "SYA",
+      "SAY"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TAS",
+     "aliases": [
+      "SHS"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LAS",
+     "aliases": [
+      "LAR",
+      "LAE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "KIL",
+     "aliases": [
+      "JAM",
+      "HLT"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 table includes illegal opcode sets"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/cpu/m6502",
+     "why": "NMOS core with undocumented opcodes"
+    }
+   ]
+  },
+  {
+   "name": "65C02 additions",
+   "answers": [
+    {
+     "name": "BRA",
+     "aliases": [
+      "branch always"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STZ",
+     "aliases": [
+      "store zero"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PHX",
+     "aliases": [
+      "push x"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PHY",
+     "aliases": [
+      "push y"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PLX",
+     "aliases": [
+      "pull x",
+      "pop x"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PLY",
+     "aliases": [
+      "pull y",
+      "pop y"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TRB",
+     "aliases": [
+      "test and reset bits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TSB",
+     "aliases": [
+      "test and set bits"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BBR",
+     "aliases": [
+      "branch on bit reset"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BBS",
+     "aliases": [
+      "branch on bit set"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RMB",
+     "aliases": [
+      "reset memory bit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SMB",
+     "aliases": [
+      "set memory bit"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cc65/src/ca65",
+     "path": "instr.c",
+     "why": "ca65 table includes 65C02 rows"
+    },
+    {
+     "kind": "github",
+     "ref": "mamedev/mame",
+     "path": "src/devices/cpu/m6502",
+     "why": "m65c02 core"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -586,3 +586,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:55 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): unicode-emoji (Real gem (dependency of rubocop/unicode-display_width) but only in package lists; very low direct fame. Actually downloads are high as a transitive dep of rubocop, but unsure it is in the top ~600; judged out.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): git, geocoder, hanami, mongoid, cancancan, aws-sdk-core, aws-sdk-s3, whenever, brakeman.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/ruby-gem.md: 0.
+- Left for you in the Inbox: 58 (58 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://man7.org/linux/man-pages/man3/errno.3.html",
+   "why": "The canonical errno(3) man page. It lists every symbolic E* error name on Linux with a description and the standard that defines it. It gives no numeric values."
+  },
+  {
+   "url": "https://android.googlesource.com/kernel/common/+/19bb609b45fb/include/uapi/asm-generic/errno-base.h",
+   "why": "Kernel source copy of errno-base.h. It has #define lines for the base error codes 1 to 34, EPERM through ERANGE."
+  },
+  {
+   "url": "https://android.googlesource.com/kernel/common/+/19bb609b45fb/include/uapi/asm-generic/errno.h",
+   "why": "Kernel source copy of asm-generic/errno.h. It has #define lines for the higher error codes from 35 on, such as EDEADLK and ENOSYS."
+  },
+  {
+   "url": "https://sources.debian.org/src/linux/6.17.9-1/include/uapi/asm-generic/errno-base.h",
+   "why": "Debian's mirror of errno-base.h from a recent kernel (6.17.9). Use it as an up-to-date cross-check of the base errno constants."
+  },
+  {
+   "url": "https://android.googlesource.com/platform/bionic/+/master/libc/kernel/uapi/asm-generic/errno-base.h",
+   "why": "Android bionic libc's auto-generated copy of the kernel errno-base.h. It holds the same E* definitions that userspace programs see."
+  },
+  {
+   "url": "https://android.googlesource.com/platform/bionic/+/nougat-release/libc/kernel/uapi/asm-generic/errno.h",
+   "why": "Bionic's auto-generated copy of asm-generic/errno.h. It holds the full set of extended E* constants from 35 on, but comes from an older (Nougat) branch."
+  }
+ ]
+}

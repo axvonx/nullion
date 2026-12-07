@@ -1,0 +1,244 @@
+{
+ "ALL(*)": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "basis of ANTLR 4",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Augmented transition network": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "simulates augmented recursive transition networks",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Backtracking parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "backtracking",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bounded-context parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "Bounded-context parser",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Canonical LR(1) parser": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "Canonical LR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLL": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "GGLL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Generalized LR parsing": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "Generalised LR parsing algorithms",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Graph-structured stack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "Graph-structured stack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "graph-structured stack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LL parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "text": "LL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "LL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "LL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "text": "LR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "LR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "LR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Left-corner chart parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "text": "Chart Left corner",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "Chart Left corner",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "Chart Left corner",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PEG (parsing expression grammar)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "text": "PEG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "PEG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "PEG",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Predictive parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "text": "Predictive parser",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SGLR": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "SDF /SGLR",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SLL": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "sLL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SPPF-Style Parsing from Earley Recognisers": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "SPPF-Style Parsing From Earley Recognisers",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scannerless Boolean Parser": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "Scannerless Boolean Parser",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scannerless GLR": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "Scannerless GLR",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Scannerless generalized LR parsing": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "Scannerless generalized-LR parsing",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simple precedence parser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Parsing_algorithms",
+   "text": "Simple precedence parser",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "text": "Simple precedence parser",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "text": "Precedence Simple",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tomita parser": [
+  {
+   "source": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "text": "Masaru Tomita",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YAEP": [
+  {
+   "source": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "text": "yaep",
+   "via": "authority-finds.py (parsing-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

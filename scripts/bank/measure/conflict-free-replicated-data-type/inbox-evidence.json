@@ -1,0 +1,84 @@
+{
+ "2P-Set": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Continuous Sequence": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "G-Set": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LWW-Register": [
+  {
+   "source": "https://hackage.haskell.org/package/crdt-10.2/docs/doc-index.html",
+   "text": "LWW",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Max-register": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OR-Set": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Op-based counter": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RGA": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Replayable Event Graph": [
+  {
+   "source": "https://crdt.tech/implementations",
+   "text": "Replayable Event Graph",
+   "via": "authority-finds.py (conflict-free-replicated-data-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Replicated Object Notation": [
+  {
+   "source": "https://crdt.tech/implementations",
+   "text": "Replicated Object Notation",
+   "via": "authority-finds.py (conflict-free-replicated-data-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rich-CRDTs": [
+  {
+   "source": "https://crdt.tech/implementations",
+   "text": "Rich-CRDTs",
+   "via": "authority-finds.py (conflict-free-replicated-data-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

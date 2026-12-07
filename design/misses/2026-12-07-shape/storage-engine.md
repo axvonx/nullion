@@ -1,0 +1,238 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## storage-engine · Name a storage engine
+- ACID · ×1
+- AI Tools · ×1
+- About MariaDB · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Administration · ×1
+- All Features · ×1
+- Alphabetical List · ×1
+- Analytical Engine · ×1
+- ArangoDB · ×1
+- Armstrong's axioms · ×1
+- Backup & Restore · ×1
+- Blockchain-based database · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CRUD · ×1
+- Category · ×1
+- Category Outline · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Choosing the Right Storage Engine · ×1
+- Clients & Utilities · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Column-oriented · ×1
+- Column-oriented list · ×1
+- Community · ×1
+- Community Forum · ×1
+- Community Server · ×1
+- Company About · ×1
+- Components · ×1
+- Compression / Archive · ×1
+- Concepts · ×1
+- Concurrency control · ×1
+- Connecting to Other Data Sources · ×1
+- Converting Tables from MyISAM to InnoDB · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Login · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data orientation · ×1
+- Database · ×1
+- Database management systems · ×1
+- Database normalization · ×1
+- Database storage · ×1
+- Deductive · ×1
+- Developer Hub · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Dimensional · ×1
+- Distributed database · ×1
+- Do not share my personal information · ×1
+- Document-oriented · ×1
+- Document-oriented database · ×1
+- Documentation · ×1
+- Download MariaDB · ×1
+- Editions & Compatibility · ×1
+- Enhanced · ×1
+- Enterprise Platform · ×1
+- Enterprises · ×1
+- Entity–attribute–value · ×1
+- Entity–relationship · ×1
+- Entity–relationship Enhanced · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FEDERATED Storage Engine · ×1
+- Federated database system · ×1
+- Financial services · ×1
+- Fork 1 · ×1
+- Functions · ×1
+- General Purpose · ×1
+- Get Started · ×1
+- GitBook's documentation · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- H2 · ×1
+- HA & Performance · ×1
+- Healthcare · ×1
+- Hierarchical · ×1
+- Implementations · ×1
+- In-memory · ×1
+- InfluxDB · ×1
+- Insights · ×1
+- Integrations · ×1
+- JDBC · ×1
+- Key–value · ×1
+- List of SQL software and tools · ×1
+- Litestream · ×1
+- Machine Learning with MindsDB · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- MariaDB Blog · ×1
+- MariaDB Careers · ×1
+- MariaDB Events · ×1
+- MariaDB Platform · ×1
+- MariaDB Server Documentation · ×1
+- Memcached · ×1
+- Multi-dimensional · ×1
+- Multi-model · ×1
+- Multi-model comparison · ×1
+- Multi-model database · ×1
+- Next ARCHIVE · ×1
+- Next Storage Engines Overview · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- ODBC · ×1
+- Object-oriented · ×1
+- Object-oriented comparison · ×1
+- Object–relational · ×1
+- Object–relational database · ×1
+- Ordered Key-Value Store · ×1
+- Ordered key–value store · ×1
+- Other Specialized Storage Engines · ×1
+- PACELC design principle · ×1
+- PERFORMANCE_SCHEMA · ×1
+- Partition · ×1
+- Partitioning Tables · ×1
+- Partners · ×1
+- Powered by GitBook · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Previous DBMS_OUTPUT · ×1
+- Previous Storage Engines Overview · ×1
+- Professional Services · ×1
+- Projects · ×1
+- Pull requests · ×1
+- Query optimization · ×1
+- Query rewriting system · ×1
+- Quickstart Guides · ×1
+- README · ×1
+- README.md · ×1
+- Referential integrity · ×1
+- Relation · ×1
+- Relational · ×1
+- Relational algebra · ×1
+- Relational calculus · ×1
+- Relational model · ×1
+- Release Notes · ×1
+- Remote DBA · ×1
+- Replication · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- S3 Storage Engine · ×1
+- SEQUENCE Storage Engine · ×1
+- Search Optimized · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Semantic · ×1
+- Server Management · ×1
+- Server Usage · ×1
+- Server Usage Basics · ×1
+- Sharding · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 18 · ×1
+- Startups · ×1
+- Storage Engines · ×1
+- Storage Engines Overview · ×1
+- Storage Engines Storage Engines Overview · ×1
+- Stored Routines · ×1
+- Stored procedure · ×1
+- Superkey · ×1
+- Support Customer support · ×1
+- Technical Support · ×1
+- Temporal · ×1
+- Temporal Valid time · ×1
+- TimescaleDB · ×1
+- Topic List · ×1
+- Training · ×1
+- Transaction · ×1
+- Transaction processing · ×1
+- Transaction time · ×1
+- Trending repos · ×1
+- Triggers & Events · ×1
+- Triplestore · ×1
+- Trust Center · ×1
+- User-Defined Functions · ×1
+- VIDEX Storage Engine · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- Wide-column store · ×1
+- XQJ · ×1
+- associative arrays · ×1
+- awesome-db · ×1
+- big data · ×1
+- cloud computing · ×1
+- collection · ×1
+- column · ×1
+- comparison · ×1
+- consistency spectrum · ×1
+- data structure · ×1
+- data types · ×1
+- database · ×1
+- dbm · ×1
+- distributed · ×1
+- document databases · ×1
+- eventually consistent · ×1
+- fields · ×1
+- graph databases · ×1
+- hash · ×1
+- in memory · ×1
+- list · ×1
+- lists · ×1
+- llms.txt · ×1
+- lmdbjava · ×1
+- objects · ×1
+- pditommaso · ×1
+- pointers · ×1
+- records · ×1
+- referential integrity · ×1
+- relational databases · ×1
+- replication · ×1
+- rotating disks · ×1
+- row · ×1
+- serializable · ×1
+- solid-state drives · ×1
+- table · ×1
+- verneuil · ×1
+- whippet-db · ×1
+

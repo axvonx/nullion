@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Hardware_description_language",
+   "why": "Wikipedia article with sections listing HDLs for digital circuit design, including HDLs embedded in Haskell, Scala and Python (Chisel, Clash, MyHDL, SpinalHDL and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Hardware_description_languages",
+   "why": "Wikipedia category that indexes about 41 articles, one for each named HDL"
+  },
+  {
+   "url": "https://github.com/drom/awesome-hdl",
+   "why": "Maintained list of HDL projects grouped by host language, including embedded HDLs such as Chisel, MyHDL, Bluespec, Clash and Handel-C"
+  },
+  {
+   "url": "https://hdl.github.io/awesome/items",
+   "why": "Combined index of HDL design and verification items, merged from drom/awesome-hdl, fukatani/awesome-hdl and other lists"
+  },
+  {
+   "url": "https://github.com/fukatani/awesome-hdl",
+   "why": "List of HDLs and HDL libraries sorted by host language"
+  },
+  {
+   "url": "https://github.com/emanueledelsozzo/awesome-fpga-programming",
+   "why": "List of languages for programming FPGAs, including HDLs, high-level synthesis tools and DSLs, with SpinalHDL among them"
+  }
+ ]
+}

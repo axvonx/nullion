@@ -1,0 +1,1884 @@
+# Missed-guess triage: 3d-model-file-format.md (2026-12-06)
+
+## 3d-model-file-format · Name a 3D model file format
+
+- !UT (×1): not an answer: Not a 3D model file format; it does not match any known format.
+- 16SVX (×1): not an answer: A 16-bit Amiga audio sample format, not 3D geometry or scene data.
+- 32X (×1): not an answer: A Sega console add-on, not a file format.
+- 3D (×1): not an answer: A generic term, not a named file format.
+- 3D Studio Max (×1): not an answer: The name of a 3D modelling application, not a file format (its native format is .max).
+- 3D Topicscape (×1): not an answer: A mind-mapping and file-organisation program, not a 3D model format.
+- 3D file format (×1): not an answer: A generic phrase, not a named format.
+- 3D graphics (×1): not an answer: A general field of computing, not a file format.
+- 3DML (×1): not an answer: Uncertain whether this is a real 3D format, so judged not a member.
+- 3DON (×1): not an answer: Uncertain whether this is a real 3D format, so judged not a member.
+- 3DV (×1): not an answer: Refers to 3D video or stereo formats, not 3D model geometry or scenes.
+- 3DV file (×1): not an answer: Refers to 3D video or stereo formats, not 3D model geometry or scenes.
+- 3DW (×1): not an answer: No known 3D model format by this name.
+- 3GP (×1): not an answer: A mobile multimedia container for video and audio, not 3D data.
+- 4D (×1): not an answer: A generic term, not a named 3D model file format.
+- 8BF (×1): not an answer: A Photoshop plug-in file extension, not 3D data.
+- 8SVX (×1): not an answer: An Amiga 8-bit audio sample format, not 3D data.
+- A (×1): not an answer: Not a named file format.
+- A26 (×1): not an answer: An Atari 2600 ROM image extension, not 3D data.
+- A52 (×1): not an answer: An Atari 5200 ROM image extension, not 3D data.
+- A78 (×1): not an answer: An Atari 7800 ROM image extension, not 3D data.
+- AAC (×1): not an answer: An audio coding format, not 3D data.
+- AAF (×1): not an answer: The Advanced Authoring Format for media post-production, not a 3D model format.
+- AB2 (×1): not an answer: No known 3D model format by this name.
+- AB3 (×1): not an answer: No known 3D model format by this name.
+- ABC Notation (×1): not an answer: It is a text notation for music, not a 3D format.
+- AC (×1): the model's name 'AC3D' is already in the bank: AC is the native file extension of the AC3D 3D modelling format, though few players would recall it.
+- AC3 (×1): not an answer: AC3 is not a known 3D format; it is a shortened form of the AC3D name, or a reference to Dolby's audio codec.
+- ACQ (×1): not an answer: ACQ is not a recognised 3D format.
+- ADB (×1): not an answer: ADB is the Android Debug Bridge, not a 3D format.
+- ADICHT (×1): not an answer: ADICHT is a biomedical data file from ADInstruments, not a 3D format.
+- ADInstruments (×1): not an answer: ADInstruments is a company, not a file format.
+- ADOFAI (×1): not an answer: ADOFAI is a rhythm game, not a 3D format.
+- ADP (×1): not an answer: ADP is not a recognised 3D model format.
+- ADS (×1): not an answer: ADS is not a recognised 3D model format.
+- AEP (×1): not an answer: AEP is an After Effects project file, not a 3D format.
+- AFNI (×1): not an answer: AFNI is a neuroimaging software suite, not a 3D model format.
+- AHK (×1): not an answer: AHK is an AutoHotkey script extension, not a 3D format.
+- AIFF (×1): not an answer: AIFF is an audio format, not a 3D format.
+- AIMPPL (×1): not an answer: AIMPPL is an AIMP playlist format, not a 3D format.
+- AIX (×1): not an answer: AIX is not a recognised 3D model format.
+- ALC (×1): not an answer: ALC is an Ableton Live clip file, not a 3D format.
+- ALP (×1): not an answer: ALP is an Ableton Live pack file, not a 3D format.
+- ALS (×1): not an answer: ALS is an Ableton Live set file, not a 3D format.
+- ALZip (×1): not an answer: ALZip is an archiving utility, not a 3D format.
+- AMR (×1): not an answer: AMR is an audio codec format, not a 3D format.
+- ANI (×1): not an answer: ANI is an animated cursor format, not a 3D model format.
+- APE (×1): not an answer: APE is Monkey's Audio, an audio format, not a 3D format.
+- APIs (×1): not an answer: APIs are interfaces, not a file format.
+- APK (×1): not an answer: APK is the Android application package format, not a 3D format.
+- APP (×1): not an answer: Generic abbreviation for an application file type, not a 3D model format.
+- ARPROJ (×1): not an answer: Not a recognised 3D model format; unsure of any such format.
+- AS (×1): not an answer: Two-letter abbreviation with no known 3D model format meaning.
+- ASAT (×1): not an answer: Not a recognised 3D model format.
+- ASCII (×1): not an answer: A character encoding, not a named 3D model format, though some formats have ASCII variants.
+- ASCII Drawing Interchange file format (×1): not an answer: Unsure this is a recognised named 3D format; the closest known CAD exchange format is DXF, which is not this name.
+- ASCII armored (×1): not an answer: ASCII armor is a text encoding for binary data, not a 3D model format.
+- ASF (×1): not an answer: Advanced Systems Format is a Microsoft media container, not a 3D format.
+- ASN.1 (×1): not an answer: Abstract Syntax Notation for data structures, not a 3D model format.
+- ASP (×1): not an answer: Active Server Pages is a web scripting technology, not a 3D format.
+- ASPX (×1): not an answer: ASP.NET web page extension, not a 3D format.
+- ASS (×1): not an answer: Advanced SubStation Alpha is a subtitle format, not a 3D format.
+- AST (×1): not an answer: Abstract syntax tree is a compiler concept, not a 3D model format.
+- ASX (×1): not an answer: Windows Media playlist format, not a 3D format.
+- AT3 (×1): not an answer: Sony ATRAC3 audio format, not a 3D format.
+- ATOM (×1): not an answer: Atom is a web feed format, not a 3D model format.
+- AU (×1): not an answer: Sun audio format, not a 3D format.
+- AU3 (×1): not an answer: AutoIt script file extension, not a 3D format.
+- AUP (×1): not an answer: Audacity project file, not a 3D format.
+- AUP3 (×1): not an answer: Audacity 3 project file, not a 3D format.
+- AV1 Image File Format (×1): not an answer: This is AVIF, an image format, not a 3D model format.
+- AVC (×1): not an answer: Advanced Video Coding is a video codec, not a 3D format.
+- AVCHD (×1): not an answer: Advanced Video Codec High Definition is a video format, not a 3D format.
+- AVEVA (×1): not an answer: A software company name, not a named 3D model file format.
+- AVI (×1): not an answer: Audio Video Interleave is a video container, not a 3D format.
+- AVIF (×1): not an answer: AVIF is an image format, not a 3D geometry, scene, or animation format.
+- AW (×1): not an answer: No recognised 3D file format goes by this name.
+- AWG (×1): not an answer: No recognised 3D file format goes by this name.
+- AWK (×1): not an answer: AWK is a text-processing programming language, not a file format.
+- AWS (×1): not an answer: AWS is a cloud platform, not a 3D file format.
+- AXD (×1): not an answer: No recognised 3D file format goes by this name.
+- AXX (×1): not an answer: No recognised 3D file format goes by this name.
+- AbiWord (×1): not an answer: AbiWord is a word processor, and its documents are not 3D formats.
+- Ability (×1): not an answer: Not a file format or a 3D format.
+- Ableton Live (×1): not an answer: Ableton Live is a digital audio workstation, not a 3D format.
+- Abstract Syntax Notation One (×1): not an answer: ASN.1 is a data description notation, not a 3D geometry or scene format.
+- Abykus (×1): not an answer: No recognised 3D file format goes by this name.
+- Acronis True Image (×1): not an answer: Acronis True Image is backup software, not a 3D format.
+- ActionScript (×1): not an answer: ActionScript is a programming language, not a 3D file format.
+- Ada (×1): not an answer: Ada is a programming language, not a 3D file format.
+- Adjacency matrices (×1): not an answer: Adjacency matrices are a graph data structure, not a file format.
+- Adobe Acrobat (×1): not an answer: Adobe Acrobat is document software, not a 3D format.
+- Adobe After Effects (×1): not an answer: After Effects is motion graphics software, not a 3D file format.
+- Adobe Audition (×1): not an answer: Adobe Audition is audio editing software, not a 3D format.
+- Adobe Dimension (×1): not an answer: Adobe Dimension is a 3D application; its project files are not a named 3D format.
+- Adobe Director (×1): not an answer: Adobe Director is multimedia authoring software, not a 3D format.
+- Adobe Flash (×1): not an answer: Adobe Flash is software, and its SWF format is not a 3D format.
+- Adobe FrameMaker (×1): not an answer: FrameMaker is desktop publishing software, not a 3D format.
+- Adobe InDesign (×1): not an answer: InDesign is page layout software, not a 3D format.
+- Adobe JavaScript (×1): not an answer: Adobe JavaScript is a scripting language, not a 3D file format.
+- Adobe PhotoDeluxe (×1): not an answer: A 2D photo-editing program, not a 3D file format.
+- Adobe Photoshop (×1): not an answer: A 2D image editor; its native PSD format stores raster layers, not 3D geometry.
+- Adobe Photoshop files (×1): not an answer: PSD is a 2D raster layered-image format, not a 3D model format.
+- Adobe Premiere Pro (×1): not an answer: A video editing application, not a 3D file format.
+- Adobe Shockwave (×1): not an answer: A multimedia runtime; its Shockwave 3D asset format (W3D) is the only 3D-related item and this guess names the player, not that format.
+- Adobe Substance (×1): not an answer: A family of texturing and material software; its files cover materials, not 3D geometry or scenes.
+- Advanced Systems Format (×1): not an answer: ASF is a Microsoft container for audio and video, not 3D data.
+- Advantage Database Server (×1): not an answer: A database engine, not a file format.
+- Aegisub (×1): not an answer: A subtitle editor.
+- Affinity (×1): not an answer: A 2D design and photo software suite, not a 3D format.
+- Akai MPC (×1): not an answer: A hardware music sampler and sequencer.
+- Aldus/Adobe PageMaker (×1): not an answer: A desktop publishing program, not a 3D format.
+- Algodoo (×1): not an answer: A 2D physics sandbox program.
+- Alias (×1): not an answer: Ambiguous; it names a company and software line rather than a clearly identifiable 3D file format.
+- Alien Swarm (×1): not an answer: A video game.
+- Alpine Linux (×1): not an answer: A Linux distribution.
+- America Online (×1): not an answer: An internet service provider and online service.
+- American National Standards Institute (×1): not an answer: A standards organization, not a file format.
+- American Truck Simulator (×1): not an answer: A video game.
+- Amiga (×1): not an answer: A computer platform, not a file format.
+- AmigaGuide (×1): not an answer: A hypertext documentation format, not 3D data.
+- Amstrad CPC (×1): not an answer: A home computer line.
+- Analog (×1): not an answer: Too generic; it is not a 3D file format.
+- Analog waveform (×1): not an answer: A signal concept, not a file format.
+- Analyze (×1): not an answer: Analyze is a volumetric medical imaging format, not geometry, scene, or animation data; unsure it qualifies.
+- Android (×1): not an answer: Android is a mobile operating system, not a 3D model file format.
+- Android App Bundle (×1): not an answer: The AAB is an app distribution package, not a 3D geometry or scene format.
+- Android Package (×1): not an answer: An Android Package (APK) is an app installer, not a 3D model format.
+- Android TV (×1): not an answer: Android TV is a television platform, not a file format.
+- Android package (×1): not an answer: An Android package is an app installer, not a 3D model format.
+- Anim8or (×1): not an answer: Anim8or is a 3D modelling program, not a file format.
+- Ansys Electronic Desktop (×1): not an answer: This is an engineering simulation software product, not a 3D file format.
+- AppGallery (×1): not an answer: AppGallery is Huawei's app store, not a file format.
+- Apple (×1): not an answer: Apple is a company, not a 3D file format.
+- Apple Inc (×1): not an answer: Apple Inc. is a company, not a 3D file format.
+- Apple Keynote (×1): not an answer: Keynote is a presentation application, not a 3D format.
+- Apple Numbers (×1): not an answer: Numbers is a spreadsheet application, not a 3D format.
+- Apple Safari (×1): not an answer: Safari is a web browser, not a 3D file format.
+- AppleScript (×1): not an answer: AppleScript is a scripting language, not a 3D file format.
+- AppleWorks (×1): not an answer: AppleWorks is an office productivity suite, not a 3D format.
+- Applied Biosystems (×1): not an answer: Applied Biosystems is a life-sciences company, not a file format.
+- Aquafadas (×1): not an answer: Aquafadas is a digital publishing company, not a 3D format.
+- Arduino (×1): not an answer: Arduino is a microcontroller platform, not a file format.
+- AsciiDoc (×1): not an answer: AsciiDoc is a text markup format for documents, not for 3D data.
+- Aseprite (×1): not an answer: Aseprite is a pixel-art editor whose format stores 2D sprites, not 3D data.
+- Ashlar-Vellum (×1): not an answer: Ashlar-Vellum is a CAD software suite, not a named 3D file format.
+- Assembly language (×1): not an answer: Assembly language is a low-level programming language, not a 3D file format.
+- Atari 2600 (×1): not an answer: The Atari 2600 is a video game console, not a file format.
+- Atari 5200 (×1): not an answer: The Atari 5200 is a video game console, not a file format.
+- Atari 7800 (×1): not an answer: The Atari 7800 is a video game console, not a file format.
+- Atari Jaguar (×1): not an answer: A games console, not a file format.
+- Atari Lynx (×1): not an answer: A handheld games console, not a file format.
+- Atom (×1): not an answer: A text editor, or the Atom syndication feed format, neither of which stores 3D data.
+- Audacity (×1): not an answer: An audio editor, not a 3D file format.
+- AutoCAD (×1): not an answer: CAD software; its native formats (DWG, DXF) are the file formats, not the product name.
+- AutoHotkey (×1): not an answer: A scripting language for automation, not a file format.
+- AutoIt (×1): not an answer: A scripting language for Windows automation, not a file format.
+- Autodesk (×1): not an answer: A software company, not a file format.
+- Autodesk Inventor (×1): not an answer: CAD software, not a file format.
+- Autodesk Revit (×1): not an answer: BIM software, not a file format (its RVT files are the format).
+- Automatic Test Equipment (×1): not an answer: A hardware testing concept, unrelated to 3D data.
+- Automation (×1): not an answer: A general concept, not a named file format.
+- Avro (×1): not an answer: Apache Avro is a data serialization format, not one for 3D geometry or animation.
+- B (×1): not an answer: A programming language letter, not a file format.
+- BAC (×1): not an answer: Not a recognised 3D file format.
+- BAM (×1): not an answer: The BAM format is for bioinformatics sequence alignments, not 3D data.
+- BAND (×1): not an answer: Not a recognised 3D file format.
+- BAS (×1): not an answer: Not a recognised 3D file format.
+- BASIC (×1): not an answer: A programming language, not a file format.
+- BAT (×1): not an answer: A batch script file type, not a 3D format.
+- BB (×1): not an answer: Not a recognised 3D file format.
+- BBSCENE (×1): not an answer: BBS scene refers to ANSI text art, not 3D data.
+- BBTHEME (×1): not an answer: A Blackbox window theme file, not a 3D format.
+- BCF (×1): not an answer: BIM Collaboration Format stores issues and viewpoints, not the 3D geometry itself, so it is unsure.
+- BCI2000 (×1): not an answer: A brain-computer interface research framework, not a file format.
+- BCRES (×1): not an answer: Not a recognised 3D model format; unsure it exists.
+- BCSV (×1): not an answer: Nintendo binary table format for game data, not 3D geometry.
+- BCWAV (×1): not an answer: Nintendo audio format, not 3D.
+- BIK (×1): not an answer: Bink is a video codec, not a 3D format.
+- BLOCK (×1): not an answer: Generic word, not a named file format.
+- BLP (×1): not an answer: Warcraft III texture/image format, not 3D geometry or animation.
+- BME (×1): not an answer: No recognised 3D file format by this name.
+- BML (×1): not an answer: No recognised 3D file format by this name.
+- BMP (×1): not an answer: Bitmap raster image format, not 3D.
+- BMS (×1): not an answer: Rhythm-game chart format, not 3D.
+- BMX (×1): not an answer: Not a recognised 3D file format.
+- BPL (×1): not an answer: Not a recognised 3D file format.
+- BRAW (×1): not an answer: Blackmagic RAW is a video format, not 3D.
+- BRIK (×1): not an answer: Not a recognised 3D file format.
+- BRL-CAD (×1): **to the Inbox** as BRL-CAD (race): BRL-CAD is a solid-modelling CAD system with its own geometry database format (.g).
+- BRRES (×1): **to the Inbox** as BRRES (heisenbug): Nintendo's Revolution resource container, used in Wii games to store 3D models and animations.
+- BRSTM (×1): not an answer: Nintendo audio stream format, not 3D.
+- BSD (×1): not an answer: An operating system family, not a file format.
+- BTI (×1): not an answer: Nintendo texture image format, not 3D geometry.
+- BTM (×1): not an answer: Not a recognised 3D file format.
+- BTO (×1): not an answer: Not a recognised 3D file format.
+- BUFR (×1): not an answer: WMO meteorological data format, not 3D.
+- BWF (×1): not an answer: Broadcast Wave Format audio, not 3D.
+- BXM (×1): not an answer: Not a recognised 3D file format.
+- Backup (×1): not an answer: A generic term, not a file format.
+- Bak file (×1): not an answer: A generic backup-file extension, not a 3D model format.
+- Balatro (×1): not an answer: A video game, not a file format.
+- Base64 (×1): not an answer: A binary-to-text encoding scheme, not a 3D format.
+- Batch file (×1): not an answer: A script file type, not a 3D format.
+- Bayonetta (×1): not an answer: A video game franchise, not a file format.
+- Bayonetta 1 (×1): not an answer: A video game, not a file format.
+- Bedrock Edition (×1): not an answer: A Minecraft edition, not a file format.
+- BibTeX (×1): not an answer: A bibliography format, not a 3D format.
+- Binary Alignment/Map (×1): not an answer: A genomic sequence alignment format, not a 3D format.
+- Binary file (×1): not an answer: Too generic to be a named 3D model format.
+- Binary file / text file (×1): not an answer: A generic file-type distinction, not a named 3D format.
+- Bink Video (×1): not an answer: A video codec, not a 3D format.
+- Bitmap Distribution Format (×1): not an answer: A font file format, not a 3D format.
+- Bitmapped Font (×1): not an answer: A font type, not a 3D format.
+- Bittorrent (×1): not an answer: A peer-to-peer protocol, not a file format.
+- Black 2 and White 2 (×1): not an answer: A video game, not a file format.
+- Blackmagic Design (×1): not an answer: A company, not a file format.
+- BlindWrite (×1): not an answer: Disc-burning software, not a 3D format.
+- Blitz Basic (×1): not an answer: A programming language, not a file format.
+- Blizzard Entertainment (×1): not an answer: A company, not a file format.
+- Blockbench (×1): the model's name 'Blockbench (.bbmodel)' is **in the Inbox only: still rejected in play**: Blockbench's native .bbmodel format stores 3D models, though few players would name it.
+- Blu-ray (×1): not an answer: An optical disc format, not a 3D format.
+- Bohemia Interactive (×1): not an answer: A company, not a file format.
+- Bundle (×1): not an answer: Too generic to be a named 3D model format.
+- Bungie (×1): not an answer: A game studio, not a file format.
+- Burst Cutting Area (×1): not an answer: Not a file format; it is a term from a different domain.
+- C (×1): not an answer: A programming language, not a 3D file format.
+- C# (×1): not an answer: A programming language, not a 3D file format.
+- C++ (×1): not an answer: A programming language, not a 3D file format.
+- C++Builder (×1): not an answer: An IDE, not a 3D file format.
+- C3 (×1): not an answer: Not a recognised 3D model file format.
+- C3D Toolkit (×1): not an answer: A software toolkit; the C3D format itself is for motion-capture data, not this name.
+- C3L (×1): not an answer: Not a recognised 3D model file format.
+- C4 (×1): not an answer: Not a recognised 3D model file format.
+- CAB (×1): not an answer: Microsoft cabinet archive format, not for 3D geometry.
+- CAF (×1): not an answer: Apple Core Audio Format, an audio container.
+- CAG (×1): not an answer: Not a recognised 3D model file format.
+- CALS (×1): not an answer: A US government standard for raster image files, not 3D models.
+- CAM (×1): not an answer: Denotes computer-aided manufacturing toolpath data, not a 3D model format.
+- CAR (×1): not an answer: Not a recognised 3D model file format.
+- CASIO (×1): not an answer: A calculator and electronics brand, not a file format.
+- CATDrawing (×1): not an answer: CATIA document type for 2D drawings, not 3D geometry.
+- CATIA (×1): not an answer: A CAD software suite; its files are named by document type, not CATIA itself.
+- CATProcess (×1): not an answer: CATIA manufacturing-process document type, not a 3D model format.
+- CATProduct (×1): **to the Inbox** as CATProduct (leak): CATIA V5 assembly document format that stores 3D product structure and geometry.
+- CAU (×1): not an answer: Not a recognised 3D model file format.
+- CBF (×1): not an answer: Crystallographic binary image format, not 3D geometry.
+- CBFX (×1): not an answer: Not a recognised 3D model file format.
+- CCP4 (×1): not an answer: Crystallography density-map format, not 3D geometry, scenes, or animation.
+- CD-ROM (×1): not an answer: An optical storage medium, not a file format.
+- CD5 (×1): not an answer: Not a 3D model format; CD5 is not a recognised geometry, scene, or animation format.
+- CDDA (×1): not an answer: Compact Disc Digital Audio is an audio format, not a 3D format.
+- CDF (×1): not an answer: Common Data Format (NASA) stores scientific data arrays, not 3D geometry or animation.
+- CEL (×1): not an answer: CEL is a 2D sprite or cel image format, not a 3D model format.
+- CELL (×1): not an answer: Not a 3D model format; CELL is not a recognised geometry or scene format.
+- CEX (×1): not an answer: Not a recognised 3D model format.
+- CFL (×1): not an answer: Not a recognised 3D model format.
+- CFM (×1): not an answer: ColdFusion Markup is a web template format, not a 3D format.
+- CFWB (×1): not an answer: Not a recognised 3D model format.
+- CGA (×1): not an answer: Colour Graphics Adapter is a display standard, not a 3D file format.
+- CGI (×1): not an answer: Common Gateway Interface is a web protocol, and computer-generated imagery is a technique, not a file format.
+- CGM (×1): not an answer: Computer Graphics Metafile is a 2D vector graphics format, not a 3D model format.
+- CGNS (×1): **to the Inbox** as CGNS (heisenbug): CFD General Notation System is a file format storing 3D computational mesh and geometry data.
+- CHM (×1): not an answer: Compiled HTML Help is a documentation format, not a 3D format.
+- CIT (×1): not an answer: Not a recognised 3D model format.
+- CJS (×1): not an answer: CommonJS is a JavaScript module format, not a 3D format.
+- CLASS (×1): not an answer: Java class files store compiled bytecode, not 3D data.
+- CLF (×1): not an answer: Not a recognised 3D model format.
+- CLIP (×1): not an answer: Clip Studio Paint is an image editing format, not a 3D format.
+- CLJ (×1): not an answer: Clojure source files are programming language code, not 3D data.
+- CLJS (×1): not an answer: ClojureScript source files are programming language code, not 3D data.
+- CLS (×1): not an answer: Not a recognised 3D model format.
+- CMD (×1): not an answer: CMD is a Windows command script, not a 3D format.
+- CMX (×1): not an answer: Corel Metafile Exchange is a 2D vector graphics format, not a 3D format.
+- COBOL (×1): not an answer: COBOL is a programming language, not a 3D file format.
+- COFF (×1): not an answer: COFF is an object-file format for compiled code, not a 3D model format.
+- COFFEE (×1): not an answer: A joke or non-technical word, not a file format.
+- COL (×1): not an answer: Collision-data files are not a recognised named 3D model format, so I'm unsure.
+- COLLAB (×1): not an answer: A truncated spelling of COLLADA, which is not itself the name typed.
+- COM (×1): not an answer: DOS executable extension, not a 3D model format.
+- CORE3D (×1): not an answer: Not a recognised named 3D model file format.
+- COW (×1): not an answer: Not a recognised named 3D model file format.
+- CP/M (×1): not an answer: An operating system, not a file format.
+- CPF (×1): not an answer: Not a recognised named 3D model file format.
+- CPL (×1): not an answer: Windows control panel file, not a 3D model format.
+- CPP (×1): not an answer: C++ source file extension, not a 3D model format.
+- CPR (×1): not an answer: Not a recognised named 3D model file format.
+- CPS (×1): not an answer: Not a recognised named 3D model file format.
+- CRAM (×1): not an answer: Not a recognised named 3D model file format.
+- CREDX (×1): not an answer: Not a recognised named 3D model file format.
+- CRT (×1): not an answer: Certificate file extension, not a 3D model format.
+- CS (×1): not an answer: C# source file extension, not a 3D model format.
+- CSF (×1): not an answer: Not a recognised named 3D model file format.
+- CSPROJ (×1): not an answer: Visual Studio C# project file, not a 3D model format.
+- CSS (×1): not an answer: Stylesheet language, not a 3D model format.
+- CSV (×1): not an answer: Comma-separated values text format, not a 3D model format.
+- CTM (×1): **to the Inbox** as OpenCTM (heisenbug): OpenCTM (.ctm) is a real compressed 3D triangle-mesh format, but few players would know it.
+- CUR (×1): not an answer: Windows cursor image format, not a 3D model format.
+- CUST (×1): not an answer: Not a recognised named 3D model file format.
+- CWP (×1): not an answer: Not a recognised named 3D model file format.
+- Caddie (×1): not an answer: Not a 3D model file format; it is not a 3D format at all.
+- Cakewalk by BandLab (×1): not an answer: A digital audio workstation, not a 3D file format.
+- Cal3D (×1): **to the Inbox** as Cal3D (heisenbug): Cal3D is a character animation library with its own skeletal and mesh file formats.
+- Caligari Object (×1): **to the Inbox** as Caligari Object (race): Caligari Object (.COB) is a 3D geometry format used by Caligari trueSpace.
+- Canon (×1): not an answer: A camera and printer manufacturer, not a file format.
+- Chasys Draw IES (×1): not an answer: Unsure whether this is a recognised 3D file format; treated as non-member.
+- CheckFree (×1): not an answer: An online bill payment service, not a 3D format.
+- Cheetah 3D (×1): not an answer: The name of a 3D modelling application, not a file format.
+- Chemical Markup Language (×1): not an answer: An XML language for chemistry data, not a 3D model format.
+- Chemical table file (×1): not an answer: A molecular structure format for chemistry, not a 3D model format.
+- ChickenScheme (×1): not an answer: A Scheme programming language implementation.
+- Chromebook (×1): not an answer: A laptop category, not a file format.
+- Chromium (×1): not an answer: A web browser project, not a file format.
+- CinePaint (×1): not an answer: An image editing application, not a 3D format.
+- ClickOnce (×1): not an answer: A Microsoft application deployment technology, not a file format.
+- Clojure (×1): not an answer: A programming language.
+- ClojureScript (×1): not an answer: A programming language that compiles to JavaScript.
+- Close (×1): not an answer: A generic word, not a 3D format.
+- CodeWarrior (×1): not an answer: An integrated development environment, not a file format.
+- CoffeeScript (×1): not an answer: A programming language that compiles to JavaScript.
+- Comma-separated values (×1): not an answer: CSV is a tabular text format, not a 3D format.
+- Commodore 64 (×1): not an answer: A home computer, not a file format.
+- Common Data Format (×1): not an answer: A scientific data format (NASA CDF) that is not for 3D models.
+- Common Lisp (×1): not an answer: A programming language.
+- Compact Pro (×1): not an answer: A file archiving format, not a 3D format.
+- Comparison of file managers (×1): not an answer: This is a Wikipedia-style article title, not a 3D file format.
+- Comparison of graphics file formats (×1): not an answer: This is an article title about 2D graphics formats, not a named 3D format.
+- Compressed File Library (×1): not an answer: No known 3D model format goes by this name.
+- CompuServe (×1): not an answer: CompuServe is a company, not a file format.
+- Computer files (×1): not an answer: This is a generic term, not a named format.
+- Computer-aided (×1): not an answer: This is an incomplete phrase, not a named format.
+- Computer-aided design (×1): not an answer: This is a general discipline, not a named file format.
+- Comtrade (×1): not an answer: COMTRADE is an IEEE format for power-system waveform data, not 3D geometry.
+- Configuration file (×1): not an answer: This is a generic category of file, not a named format.
+- Copy-on-write (×1): not an answer: This is a memory and filesystem technique, not a file format.
+- Corel PHOTO-PAINT (×1): not an answer: This is a raster image editor, not a 3D model format.
+- Corel Paradox (×1): not an answer: Paradox is a database application, not a 3D file format.
+- Corel Photo-Paint (×1): not an answer: This is a raster image editor, not a 3D model format.
+- Corel Presentations (×1): not an answer: This is a presentation application, not a 3D file format.
+- CorelDRAW (×1): not an answer: CorelDRAW is a 2D vector graphics editor, not a 3D model format.
+- Counter-Strike (×1): not an answer: Counter-Strike is a video game, not a file format.
+- Crash Bandicoot (×1): not an answer: Crash Bandicoot is a video game franchise, not a file format.
+- Creation Engine (×1): not an answer: Creation Engine is a game engine, not a file format.
+- Creative Labs (×1): not an answer: Creative Labs is a company, not a file format.
+- Creatures (×1): not an answer: Creatures is a video game series, not a file format.
+- Crostini (×1): not an answer: Crostini is ChromeOS's Linux environment, not a file format.
+- Crystal Reports (×1): not an answer: Crystal Reports is a reporting application, not a 3D file format.
+- Cubase (×1): not an answer: Cubase is a digital audio workstation, not a 3D file format.
+- Cyberlink PowerDirector (×1): not an answer: PowerDirector is a video editing application, not a 3D file format.
+- Cython (×1): not an answer: Cython is a programming language, not a file format.
+- D (×1): not an answer: A single letter, not a file format.
+- DARMS File Format (×1): not an answer: DARMS is a music notation encoding, not a 3D format.
+- DART (×1): not an answer: No 3D model file format by this name is known.
+- DBA (×1): not an answer: No 3D model file format by this name is known.
+- DBL (×1): not an answer: No 3D model file format by this name is known.
+- DBPF (×1): not an answer: A general package container from The Sims, not a 3D geometry or animation format.
+- DBPro123 (×1): not an answer: DarkBASIC Professional's name, not a 3D file format.
+- DCM (×1): not an answer: The DICOM medical imaging extension, not a 3D model format.
+- DCU (×1): not an answer: Delphi compiled unit, not a 3D format.
+- DDB (×1): not an answer: No 3D model file format by this name is known.
+- DDBJ (×1): not an answer: The DNA Data Bank of Japan, not a 3D format.
+- DDS (×1): not an answer: DirectDraw Surface is a texture format, not a geometry or scene format.
+- DEM (×1): not an answer: Digital elevation data, not a 3D model format.
+- DESKTOP (×1): not an answer: Not a file format.
+- DIB (×1): not an answer: Device Independent Bitmap, a 2D image format.
+- DICOM (×1): not an answer: A medical imaging standard, not a 3D model format.
+- DIF (×1): not an answer: Data Interchange Format for spreadsheets, not 3D.
+- DIFF (×1): not an answer: A text comparison output, not a 3D format.
+- DLL (×1): not an answer: Dynamic link library, not a 3D format.
+- DMKIT (×1): not an answer: No 3D model file format by this name is known.
+- DMO (×1): not an answer: DirectX Media Object, not a 3D format.
+- DNA (×1): not an answer: A molecule, not a file format.
+- DNA sequencing (×1): not an answer: A laboratory technique, not a file format.
+- DNG (×1): not an answer: Digital Negative, a raw photo format, not 3D.
+- DNS zone (×1): not an answer: A DNS configuration concept, not a 3D format.
+- DOS (×1): not an answer: DOS is an operating system, not a 3D model file format.
+- DOS executable (×1): not an answer: DOS executables are program binaries, not 3D model formats.
+- DP (×1): not an answer: DP is not a recognised 3D model file format.
+- DPM (×1): not an answer: DPM is not a recognised 3D model file format.
+- DRAWIO (×1): not an answer: draw.io files store 2D diagrams, not 3D geometry.
+- DRM (×1): not an answer: DRM is digital rights management, not a file format for 3D data.
+- DRP (×1): not an answer: DRP is not a recognised 3D model file format.
+- DSD (×1): not an answer: DSD is a one-bit audio format, not a 3D model format.
+- DSG (×1): not an answer: DSG is not a recognised 3D model file format.
+- DSK (×1): not an answer: DSK denotes disk images, not 3D model data.
+- DSO (×1): not an answer: DSO is not a recognised 3D model file format.
+- DSiWare (×1): not an answer: DSiWare is a Nintendo DSi software distribution channel, not a 3D format.
+- DTD (×1): not an answer: A DTD defines XML document structure, not 3D data.
+- DTED (×1): not an answer: DTED is a terrain elevation grid format, not a 3D model format.
+- DTS (×1): not an answer: DTS is a surround-sound audio format, not a 3D model format.
+- DUPX (×1): not an answer: DUPX is not a recognised 3D model file format.
+- DVD-ROM (×1): not an answer: DVD-ROM is an optical disc standard, not a 3D model format.
+- DVI (×1): not an answer: DVI is a page description format for documents, not 3D data.
+- DVR-MS (×1): not an answer: DVR-MS is a Windows video recording container, not a 3D format.
+- Daemon Tools (×1): not an answer: Daemon Tools is disc-imaging software, not a 3D file format.
+- DarkBASIC (×1): not an answer: DarkBASIC is a programming language, not a 3D file format.
+- DarkBASIC Professional (×1): not an answer: DarkBASIC Professional is a programming language, not a 3D file format.
+- Dart (×1): not an answer: Dart is a programming language, not a 3D file format.
+- Darwin Information Typing Architecture (×1): not an answer: DITA is an XML documentation architecture, not a 3D file format.
+- Dassault Systèmes (×1): not an answer: Dassault Systèmes is a software company, not a file format.
+- Data compression (×1): not an answer: A general technique, not a 3D file format.
+- Data file (×1): not an answer: A generic term, not a named 3D format.
+- DataCAD (×1): not an answer: CAD software, not a recognised named 3D model format.
+- Davinci Resolve 17 (×1): not an answer: Video editing software, not a 3D format.
+- Davka (×1): not an answer: A software publisher, not a 3D format.
+- Day of Defeat (×1): not an answer: A video game.
+- Day of Infamy (×1): not an answer: A video game.
+- DeHackEd (×1): not an answer: A patch format for Doom, not a 3D model format.
+- Debian (×1): not an answer: A Linux distribution.
+- Degas (×1): not an answer: A 2D bitmap image format for the Atari ST.
+- Delcam (×1): not an answer: A CAD/CAM company, not a file format.
+- Delphi (×1): not an answer: A programming language and IDE.
+- Deluxe Paint (×1): not an answer: A 2D paint program, not a 3D format.
+- Desktop environments (×1): not an answer: A category of GUI software, not a file format.
+- Destiny 2 (×1): not an answer: A video game.
+- Diagrams.net (×1): not an answer: A diagramming tool, not a 3D format.
+- Dialogic ADPCM (×1): not an answer: An audio codec.
+- Digital Geometric Kernel (×1): not an answer: A geometry library, not a file format.
+- Digital Imaging and Communications in Medicine (×1): not an answer: The DICOM medical imaging standard, not a 3D model format.
+- Direct Stream Digital (×1): not an answer: An audio encoding format.
+- DirectX (×1): not an answer: A Microsoft API suite, not a file format.
+- DirectX 3D Model (×1): the model's name 'DirectX .X' is already in the bank: The DirectX .x format is a real Microsoft 3D model file format, known mainly to game developers.
+- Directory structure (×1): not an answer: A filesystem concept, not a 3D format.
+- Directory/folder NTFS links (×1): not an answer: An NTFS filesystem feature, not a 3D format.
+- DiscJuggler (×1): not an answer: CD/DVD burning software.
+- Discuss (×1): not an answer: Discuss is a discussion platform, not a 3D file format.
+- Distinguished Encoding Rules (×1): not an answer: DER is an ASN.1 encoding for data structures, not 3D geometry.
+- DocBook (×1): not an answer: DocBook is an XML markup schema for documentation.
+- Doki Doki Literature Club! (×1): not an answer: This is a visual novel game.
+- Dolby Atmos (×1): not an answer: Dolby Atmos is an audio format.
+- Dolby Digital (×1): not an answer: Dolby Digital is an audio codec.
+- Dolby TrueHD (×1): not an answer: Dolby TrueHD is a lossless audio codec.
+- Doom (×1): not an answer: Doom is a video game, not a 3D model format.
+- Doom engine (×1): not an answer: The Doom engine is game software, not a file format.
+- Drumaxx (×1): not an answer: Drumaxx is a drum machine plugin, not a 3D format.
+- DuckDuckGo Private Browser (×1): not an answer: This is a web browser product.
+- Duke Nukem 3D (×1): not an answer: Duke Nukem 3D is a video game.
+- E (×1): not an answer: E is a programming language, not a 3D format and too ambiguous to accept.
+- E00 (×1): not an answer: E00 is an Esri GIS vector interchange format, not a 3D model format.
+- EAGLE Layout Editor (×1): not an answer: EAGLE is a PCB design program, not a 3D format.
+- EAR (×1): not an answer: EAR is a Java enterprise archive packaging format, not 3D data.
+- EAS3 (×1): not an answer: I am unsure this is a named 3D format.
+- EBF (×1): not an answer: I am unsure this is a named 3D format.
+- EBFX (×1): not an answer: I am unsure this is a named 3D format.
+- EBUILD (×1): not an answer: EBUILD is a Gentoo package build script, not a 3D format.
+- ECMAScript (×1): not an answer: ECMAScript is a scripting language specification, not a 3D format.
+- EDF (×1): not an answer: EDF is a scheduling algorithm or a data format unrelated to 3D models.
+- EEA (×1): not an answer: EEA is not a recognized 3D model format.
+- EEsof (×1): not an answer: EEsof is a circuit simulation software suite, not a 3D format.
+- EFS (×1): not an answer: EFS is a filesystem, not a 3D model format.
+- EGF (×1): not an answer: Not a recognized 3D model format; I'm unsure what it refers to.
+- EGM (×1): not an answer: EGM is the Earth Gravitational Model format, not a 3D model format.
+- EL (×1): not an answer: Not a recognized 3D model format.
+- ELF (×1): not an answer: Executable and Linkable Format is a binary executable format, not a 3D model format.
+- EMBL (×1): not an answer: EMBL is a biological sequence format.
+- EMF (×1): not an answer: Enhanced Metafile is a 2D vector graphics format.
+- EML (×1): not an answer: EML is an email message format.
+- ENGINE (×1): not an answer: Not a file format; it is a generic word.
+- ENL (×1): not an answer: Not a recognized 3D model format.
+- ENS (×1): not an answer: Not a recognized 3D model format.
+- EOSSA (×1): not an answer: Not a recognized 3D model format.
+- EPS (×1): not an answer: Encapsulated PostScript is a 2D page description format.
+- ERB (×1): not an answer: Embedded Ruby templates are text templates, not 3D models.
+- ESD (×1): not an answer: Not a recognized 3D model format.
+- ESRI (×1): not an answer: ESRI is a company, not a file format; its GIS formats are not 3D model formats by name.
+- EXE (×1): not an answer: EXE is a program executable extension, not a 3D model format.
+- Easy CD Creator (×1): not an answer: It is CD-burning software, not a 3D model format.
+- Eiffel (×1): not an answer: Eiffel is a programming language.
+- Electric Image (×1): not an answer: Electric Image is 3D animation software, not a named file format.
+- Electronic design automation (×1): not an answer: This is a category of software tools, not a file format.
+- Emacs Lisp (×1): not an answer: Emacs Lisp is a programming language.
+- Embedded Ruby (×1): not an answer: Embedded Ruby is a templating system, not a 3D model format.
+- EndNote (×1): not an answer: EndNote is reference management software.
+- Enigma Transportation Format (×1): not an answer: I am unsure this is a real 3D model format.
+- Enterprise Architect (×1): not an answer: Enterprise Architect is modeling software, not a file format.
+- Euro Truck Simulator 2 (×1): not an answer: A video game, not a file format.
+- European Data Format (×1): not an answer: EDF is a biomedical signal format (e.g. EEG), not a 3D format.
+- Every Type Of File Explained in 16 Minutes (×1): not an answer: A video title, not a format.
+- Exchangeable image file format (×1): not an answer: EXIF is image metadata, not a 3D format.
+- Executable (×1): not an answer: A generic term, not a named 3D format.
+- Executables (×1): not an answer: A generic term, not a named 3D format.
+- Explaining Audio File Formats (×1): not an answer: A video title, not a format.
+- Explaining File Compression Formats (×1): not an answer: A video title, not a format.
+- Explaining Image File Formats (×1): not an answer: A video title, not a format.
+- Extended file attributes (×1): not an answer: A filesystem feature, not a 3D format.
+- Extensible 3D (×1): the model's name 'X3D' is already in the bank: X3D (Extensible 3D) is the ISO standard format for 3D scenes and geometry.
+- F# (×1): not an answer: A programming language.
+- FACT (×1): not an answer: Not a known 3D file format.
+- FAI's (×1): not an answer: Not a recognizable file format.
+- FASTA format (×1): not an answer: A bioinformatics sequence format, not 3D.
+- FASTQ format (×1): not an answer: A bioinformatics sequence format, not 3D.
+- FBM (×1): not an answer: Not a recognized 3D file format.
+- FCEUX (×1): not an answer: An NES emulator, not a file format.
+- FDS (×1): not an answer: Famicom Disk System format, not 3D.
+- FEF (×1): not an answer: Not a recognized 3D file format.
+- FITS (×1): not an answer: An astronomy data format, not 3D.
+- FL Studio (×1): not an answer: A digital audio workstation, not a file format.
+- FL Studio Mobile (×1): not an answer: A mobile audio app, not a file format.
+- FLA (×1): not an answer: Adobe Flash authoring format, not 3D.
+- FLAC (×1): not an answer: A lossless audio format, not 3D.
+- FLARE (×1): not an answer: No known 3D model file format by this name.
+- FLB (×1): not an answer: No known 3D model file format by this name.
+- FLIF (×1): not an answer: Free Lossless Image Format, a 2D image format rather than a 3D model format.
+- FLM (×1): not an answer: No known 3D model file format by this name.
+- FLP (×1): not an answer: FL Studio project file, an audio format rather than a 3D model format.
+- FLV (×1): not an answer: Flash Video, a video container rather than a 3D model format.
+- FMF (×1): not an answer: No known 3D model file format by this name.
+- FMRIB Software Library (×1): not an answer: A neuroimaging analysis software package, not a file format.
+- FMVs (×1): not an answer: Full-motion videos, a general term rather than a named 3D file format.
+- FNFC (×1): not an answer: No known 3D model file format by this name.
+- FOND (×1): not an answer: Mac font suitcase resource format, not a 3D model format.
+- FOR (×1): not an answer: Fortran source file extension, a programming language file rather than a 3D model format.
+- FPE (×1): not an answer: No known 3D model file format by this name.
+- FRX (×1): not an answer: No known 3D model file format by this name.
+- FRZ (×1): not an answer: No known 3D model file format by this name.
+- FS (×1): not an answer: No known 3D model file format by this name.
+- FSQ (×1): not an answer: No known 3D model file format by this name.
+- FTH (×1): not an answer: Forth source file extension, a programming language file rather than a 3D model format.
+- FTMB (×1): not an answer: No known 3D model file format by this name.
+- FUK (×1): not an answer: No known 3D model file format by this name.
+- FUR (×1): not an answer: No known 3D model file format by this name.
+- FUSE (×1): not an answer: A ZX Spectrum emulator, not a 3D model format.
+- Facebook 3D Posts (×1): not an answer: A Facebook social feature for 3D content, not a named file format.
+- Famicom Disk System (×1): not an answer: A Nintendo console peripheral, not a 3D model format.
+- Fast Tracker (×1): not an answer: A music tracker program for audio modules, not a 3D model format.
+- File Allocation Table (×1): not an answer: FAT is a disk filesystem, not a 3D model file format.
+- File Extension Database (×1): not an answer: A reference site about file extensions, not a 3D model format.
+- File Extension Database at FileExpert.Net (×1): not an answer: A website name, not a 3D model format.
+- File attribute (×1): not an answer: A generic filesystem concept, not a named 3D format.
+- File attribute Extended file attributes (×1): not an answer: A filesystem concept, not a 3D model format.
+- File comparison (×1): not an answer: A generic operation, not a 3D format.
+- File copying (×1): not an answer: A generic operation, not a 3D format.
+- File descriptor (×1): not an answer: An OS handle concept, not a 3D format.
+- File format (×1): not an answer: A generic term, not a named 3D model format.
+- File format List of file formats (×1): not an answer: A Wikipedia-style list title, not a 3D model format.
+- File formats (×1): not an answer: A generic plural term, not a named 3D model format.
+- File formats at FileInfo.com (×1): not an answer: A website name, not a 3D model format.
+- File manager (×1): not an answer: A type of software, not a 3D model format.
+- File manager Comparison of file managers (×1): not an answer: A comparison article title, not a 3D model format.
+- File sharing (×1): not an answer: A generic activity, not a 3D model format.
+- File shortcut (×1): not an answer: A filesystem link concept, not a 3D model format.
+- File size (×1): not an answer: A generic property, not a 3D model format.
+- File synchronization (×1): not an answer: A generic operation, not a 3D model format.
+- File system (×1): not an answer: A generic concept for storing files, not a 3D model format.
+- File system Filesystem Hierarchy Standard (×1): not an answer: The FHS is a directory layout standard, not a 3D model format.
+- File system fragmentation (×1): not an answer: A disk phenomenon, not a 3D model format.
+- File transfer (×1): not an answer: A generic operation, not a 3D model format.
+- File transfer File sharing (×1): not an answer: Generic file operations, not a 3D model format.
+- File verification (×1): not an answer: A generic operation, not a 3D model format.
+- File-system permissions (×1): not an answer: An access control concept, not a 3D model format.
+- FileMaker Pro (×1): not an answer: A database application, not a 3D model file format.
+- Filename (×1): not an answer: A generic term for a file's name, not a 3D model format.
+- Filename 8.3 filename (×1): not an answer: Refers to the old DOS naming convention, not a 3D model format.
+- Filename extension (×1): not an answer: A generic concept for the suffix of a file name, not a 3D model format.
+- Filename extension Lists of filename extensions (×1): not an answer: A generic concept about file name suffixes, not a 3D model format.
+- Filename mangling (×1): not an answer: A naming-transformation technique, not a 3D model format.
+- Filesystem Hierarchy Standard (×1): not an answer: A directory layout standard for Unix-like systems, not a 3D model format.
+- Filmora (×1): not an answer: A video editing application, not a 3D model format.
+- Final Cut Pro (×1): not an answer: A video editing application, not a 3D model format.
+- Final Draft (×1): not an answer: Screenplay-writing software, not a 3D model format.
+- Finale (×1): not an answer: Music notation software, not a 3D model format.
+- Firebird (×1): not an answer: A relational database system, not a 3D model format.
+- Flash cookie (×1): not an answer: A browser-storage mechanism, not a 3D model format.
+- Flatspace (×1): not an answer: Not a recognised 3D model file format.
+- FontForge (×1): not an answer: A font editor, not a 3D model format.
+- Forth (×1): not an answer: A programming language, not a 3D model format.
+- Fortran (×1): not an answer: A programming language, not a 3D model format.
+- FotoInsight (×1): not an answer: Not a recognised 3D model file format.
+- Free (×1): not an answer: Not a named file format.
+- FreeBASIC (×1): not an answer: A BASIC compiler, not a 3D model format.
+- FreeCAD (×1): not an answer: A CAD application; its native FCStd format is not a named 3D model format in the prompt's sense.
+- FreeMind (×1): not an answer: A mind-mapping application, not a 3D model format.
+- FreeSurfer (×1): not an answer: Neuroimaging software, not a 3D model format.
+- Friday Night Funkin (×1): not an answer: A rhythm video game, not a 3D model format.
+- Full Rate (×1): not an answer: Refers to the GSM full-rate speech codec, which is audio, not 3D geometry.
+- Fusion Table (×1): not an answer: Google Fusion Tables is a data-table service, not a 3D geometry or scene format.
+- G-code (×1): not an answer: G-code is CNC machine toolpath instructions, not a 3D model format.
+- GA3 (×1): not an answer: Not a recognised 3D model format.
+- GBA (×1): not an answer: Game Boy Advance ROM format, not 3D model data.
+- GBC (×1): not an answer: Game Boy Color ROM format, not 3D model data.
+- GBS (×1): not an answer: Game Boy sound-music format, not 3D model data.
+- GCM (×1): not an answer: GameCube disc image format, not 3D model data.
+- GDC (×1): not an answer: Not a recognised 3D model format.
+- GDF (×1): not an answer: Not confidently a recognised 3D model format.
+- GDKB (×1): not an answer: Not a recognised 3D model format.
+- GDLVL (×1): not an answer: Not a recognised 3D model format.
+- GDR (×1): not an answer: Not a recognised 3D model format.
+- GDScript (×1): not an answer: GDScript is Godot's scripting language, not a 3D file format.
+- GED (×1): not an answer: Not a recognised 3D model format.
+- GEDCOM (×1): not an answer: GEDCOM is a genealogy data format, not 3D.
+- GG (×1): not an answer: Not a recognised 3D model format.
+- GIF (×1): not an answer: GIF is a raster image format, not a 3D model format.
+- GIFV (×1): not an answer: Video wrapper for GIF-style clips, not a 3D model format.
+- GIMP (×1): not an answer: GIMP is an image editor, not a 3D file format.
+- GIS file formats (×1): not an answer: A generic category of geographic data formats, not a named 3D model format.
+- GITF (×1): the model's name 'glTF' is already in the bank: Misspelling of glTF, a widely used 3D scene and model format.
+- GLSLESF (×1): not an answer: Not a recognised 3D model format; GLSL is a shader language.
+- GM6 (×1): not an answer: Not a recognised 3D model format.
+- GMD (×1): not an answer: Not confidently a recognised 3D model format.
+- GMK (×1): not an answer: Not a recognised 3D model format.
+- GML (×1): not an answer: GameMaker Language is a scripting language, not a 3D model format.
+- GMS (×1): not an answer: GMS is a GameMaker Studio project or resource file, not a 3D model format.
+- GMV (×1): not an answer: No recognised 3D model format uses this name.
+- GNU Privacy Guard (×1): not an answer: GnuPG is an encryption tool, not a 3D model format.
+- GO (×1): not an answer: GO is a programming language or board game, not a 3D model format.
+- GODOT (×1): not an answer: Godot is a game engine; its scene files are not a named 3D model format.
+- GOOL (×1): not an answer: GOOL is a Crash Bandicoot scripting language, not a 3D model format.
+- GP (×1): not an answer: GP is a guitar tablature format or a general-purpose label, not a 3D model format.
+- GPX (×1): not an answer: GPX is the GPS Exchange format for tracks and routes, not 3D models.
+- GRF (×1): not an answer: No recognised 3D model format is named GRF.
+- GRIB (×1): not an answer: GRIB is a meteorological data format, not a 3D model format.
+- GRP (×1): not an answer: GRP is a Build engine resource archive, not a 3D model format.
+- GSHEET (×1): not an answer: Google Sheets is a spreadsheet, not a 3D model format.
+- GSLIDES (×1): not an answer: Google Slides is a presentation, not a 3D model format.
+- GSM (×1): not an answer: GSM is an audio codec, not a 3D model format.
+- GYM (×1): not an answer: GYM is a Genesis/Mega Drive music log format, not a 3D model format.
+- GZip (×1): not an answer: GZip is a compression format, not a 3D model format.
+- Game Boy (×1): not an answer: Game Boy is a handheld console, not a file format.
+- Game Boy Advance (×1): not an answer: Game Boy Advance is a handheld console, not a file format.
+- Game Boy Color (×1): not an answer: Game Boy Color is a handheld console, not a file format.
+- Game Gear (×1): not an answer: Game Gear is a handheld console, not a file format.
+- Game Maker (×1): not an answer: GameMaker is a game engine, not a 3D model file format.
+- GameCube (×1): not an answer: GameCube is a console, not a file format.
+- Gamebryo (×1): not an answer: Gamebryo is a game engine; its NIF format is the model format, not Gamebryo itself.
+- GarageBand (×1): not an answer: GarageBand is a music production app, not a 3D model format.
+- Gate (×1): not an answer: Gate is a logic circuit or a generic word, not a 3D model file format.
+- GenBank (×1): not an answer: GenBank is a biological sequence data format, not a 3D format.
+- Gene transfer format (×1): not an answer: Gene transfer format (GTF) is a bioinformatics annotation format, not a 3D format.
+- General feature format (×1): not an answer: General feature format (GFF) is a bioinformatics annotation format, not a 3D format.
+- Generative Modelling Language (×1): not an answer: Unsure whether this is an established 3D file format, so it is not counted.
+- Genesis (×1): not an answer: Genesis is a console, engine, or project name, not a 3D file format.
+- Genome Compiler (×1): not an answer: Genome Compiler is a software tool, not a 3D file format.
+- Gentoo Linux (×1): not an answer: Gentoo Linux is an operating system distribution, not a file format.
+- GeoJSON (×1): not an answer: GeoJSON is a geospatial data format that is not primarily a 3D model format.
+- GeoTIFF (×1): not an answer: GeoTIFF is a raster geospatial image format, not a 3D model format.
+- Geography Markup Language (×1): not an answer: Geography Markup Language (GML) is a geospatial XML schema, not a 3D model format.
+- Geometry Dash (×1): not an answer: Geometry Dash is a video game, not a file format.
+- Gerber file (×1): not an answer: Gerber is a 2D PCB manufacturing format, not a 3D model format.
+- Gnumeric (×1): not an answer: Gnumeric is a spreadsheet application, not a 3D format.
+- Go (×1): not an answer: Go is a programming language, not a 3D file format.
+- Godot (×1): not an answer: Godot is a game engine, not a 3D file format.
+- Godot Engine's built-in scripting language (×1): not an answer: This is GDScript, a scripting language, not a file format.
+- Google Drive (×1): not an answer: Google Drive is a cloud storage service, not a 3D file format.
+- Google Play (×1): not an answer: Google Play is an app distribution platform, not a file format.
+- Grand Theft Auto (×1): not an answer: Grand Theft Auto is a video game series, not a file format.
+- Grand Theft Auto III (×1): not an answer: Grand Theft Auto III is a video game, not a file format.
+- Graphics Environment Manager (×1): not an answer: Graphics Environment Manager (GEM) is a GUI environment, not a 3D file format.
+- Greenstreet (×1): not an answer: Greenstreet is not a known 3D file format.
+- Grid file system (×1): not an answer: Grid file system is a generic term, not a 3D file format.
+- Groove Music (×1): not an answer: Groove Music is a music app, not a file format.
+- GtkRadiant (×1): not an answer: It is a level editor for map files, not a 3D model file format.
+- Guitar Pro (×1): not an answer: It is a music tablature file format, not 3D data.
+- H (×1): not an answer: It is a single letter that names no file format.
+- HC (×1): not an answer: It names no 3D model file format.
+- HD2 (×1): not an answer: It refers to the game Helldivers 2, not a file format.
+- HDD (×1): not an answer: It means hard disk drive, not a file format.
+- HDR (×1): not an answer: It is a high dynamic range image format, not 3D geometry or animation.
+- HDi (×1): not an answer: It names no 3D model file format.
+- HE0 (×1): not an answer: It names no 3D model file format.
+- HEC (×1): not an answer: It names no 3D model file format.
+- HEIF (×1): not an answer: It is an image container format, not 3D data.
+- HITRAN (×1): not an answer: It is a spectroscopic database format, not 3D data.
+- HL2 (×1): not an answer: It is an abbreviation for the game Half-Life 2, not a file format.
+- HL7aECG (×1): not an answer: It is an HL7 standard for annotated ECG data, not 3D data.
+- HLP (×1): not an answer: It is a help file format, not 3D data.
+- HPP (×1): not an answer: It names no 3D model file format.
+- HS (×1): not an answer: It names no 3D model file format.
+- HTA (×1): not an answer: It is a Windows HTML Application, not a 3D format.
+- HTML Application (×1): not an answer: It is a Windows HTML-based program type, not a 3D format.
+- HX (×1): not an answer: It names no 3D model file format.
+- HXML (×1): not an answer: It is not a recognized 3D model file format.
+- Haansoft (×1): not an answer: It is a Korean office software company, not a file format.
+- Haiku (×1): not an answer: It is an operating system, not a file format.
+- Half-Life 2 (×1): not an answer: It is a video game, not a file format.
+- Halo (×1): not an answer: It is a video game series, not a file format.
+- Hard link (×1): not an answer: A file-system directory entry concept, not a file format.
+- HarmonyOS (×1): not an answer: An operating system, not a 3D file format.
+- HarmonyOS APP Packs (×1): not an answer: An application packaging format for HarmonyOS, not a 3D format.
+- Harwell-Boeing (×1): not an answer: A sparse matrix storage format, not a 3D model format.
+- Haskell (×1): not an answer: A programming language.
+- Haxe (×1): not an answer: A programming language.
+- Health Level 7 (×1): not an answer: A healthcare messaging standard.
+- Helicon Filter (×1): not an answer: An industrial air filtration device, not a file format.
+- Hidden file and hidden directory (×1): not an answer: A file-system attribute, not a file format.
+- Hierarchical Data Format (×1): not an answer: A general scientific data format (HDF), not a dedicated 3D model format.
+- High Efficiency Image File Format (×1): not an answer: A still-image format, not a 3D format.
+- Hitachi Vantara (×1): not an answer: A company, not a file format.
+- HolyC (×1): not an answer: A programming language used in TempleOS.
+- Hyper-V (×1): not an answer: A hypervisor, not a file format.
+- Hyperlinks (×1): not an answer: A document navigation concept, not a file format.
+- I (×1): not an answer: Not a recognisable named format.
+- I-DEAS (×1): not an answer: A CAD software suite, not a named 3D file format.
+- IBI (×1): not an answer: Not a recognisable 3D model format.
+- IC (×1): not an answer: Not a recognisable 3D model format; an abbreviation for integrated circuit.
+- ICC (×1): not an answer: A colour profile format, not a 3D format.
+- ICI (×1): not an answer: Not a recognisable 3D model format.
+- ICNS (×1): not an answer: An Apple icon image format, not a 3D format.
+- ICO (×1): not an answer: A Windows icon image format, not a 3D format.
+- IDL (×1): not an answer: An interface definition language, not a 3D format.
+- IFF (×1): not an answer: A generic container format; 3D formats built on it are named separately.
+- IGM (×1): not an answer: No well-known 3D geometry or scene format by this name, and I am unsure of it.
+- IGMESH (×1): not an answer: No well-known 3D format by this name that I can confirm.
+- IHTML (×1): not an answer: An HTML-related term, not a 3D model format.
+- IJS (×1): not an answer: Not a 3D model format; not a recognised format at all.
+- ILBM (×1): not an answer: Interleaved bitmap, an image format from the IFF family, not a 3D format.
+- IMG (×1): not an answer: A generic image or disk-image extension, not a 3D model format.
+- INC (×1): not an answer: A generic include-file extension, not a 3D format.
+- INI (×1): not an answer: A configuration file format, not a 3D format.
+- INI file (×1): not an answer: A configuration file, not a 3D format.
+- INO (×1): not an answer: Arduino source file extension, not a 3D format.
+- INT (×1): not an answer: Not a 3D model format; a generic type or keyword.
+- IOB (×1): not an answer: Not a 3D model format that I can confirm.
+- IPA (×1): not an answer: Not a 3D model format; an unrelated term such as a beer style or phonetic alphabet.
+- IPython (×1): not an answer: An interactive Python shell, not a 3D format.
+- IROCK (×1): not an answer: Not a 3D model format that I can confirm.
+- ISO (×1): not an answer: A disc image format, not a 3D model format.
+- IT (×1): not an answer: Impulse Tracker, a music module format, not a 3D format.
+- ITCL (×1): not an answer: Itcl is a Tcl object extension, not a 3D format.
+- ITM (×1): not an answer: Not a 3D model format that I can confirm.
+- ITN (×1): not an answer: Not a 3D model format that I can confirm.
+- IaC (×1): not an answer: Infrastructure as Code, a practice rather than a 3D format.
+- Image Line (×1): not an answer: The software company behind FL Studio, not a 3D format.
+- Image file formats (×1): not an answer: A generic category of 2D image formats, not a named 3D format.
+- Image-Line (×1): not an answer: The software company behind FL Studio, not a 3D format.
+- ImageMagick (×1): not an answer: An image-processing software suite, not a 3D model format.
+- Imagine (×1): not an answer: Imagine is a 3D package, but I can't confirm a named file format by that name.
+- Impulse Tracker (×1): not an answer: Impulse Tracker is a music tracker, not a 3D format.
+- Infinite Craft (×1): not an answer: Infinite Craft is a browser game.
+- Inkscape (×1): not an answer: Inkscape is a 2D vector graphics editor.
+- Insurgency (×1): not an answer: Insurgency is a video game.
+- Intelligence (×1): not an answer: Intelligence is not a named file format.
+- Intellivision (×1): not an answer: Intellivision is a video game console.
+- InterBase (×1): not an answer: InterBase is a relational database system.
+- Intergraph (×1): not an answer: Intergraph is a company name, not a file format.
+- Intergraph Standard File Formats (×1): **to the Inbox** as Intergraph Standard File Formats (race): ISFF is a named family of Intergraph formats for exchanging 3D plant design geometry.
+- Internet Explorer (×1): not an answer: Internet Explorer is a web browser.
+- Intersystems Caché (×1): not an answer: Caché is a database and application platform.
+- Intuit (×1): not an answer: Intuit is a software company.
+- Itcl (×1): not an answer: Itcl is an object system extension for Tcl.
+- JAG (×1): not an answer: I don't know of a 3D file format by this name.
+- JAI (×1): not an answer: JAI is a Java image-processing API, not a 3D format.
+- JAIC (×1): not an answer: I don't know of a 3D file format by this name.
+- JAM (×1): not an answer: JAM is a build tool, not a 3D format.
+- JAVA (×1): not an answer: Java is a programming language, not a 3D file format.
+- JBIG (×1): not an answer: JBIG is a bilevel image compression standard.
+- JD (×1): not an answer: JD is not a recognized 3D file format.
+- JEDMICS (×1): not an answer: JEDMICS is a US Navy document imaging system.
+- JEFF (×1): not an answer: JEFF is a nuclear data library format, not a 3D format.
+- JFM (×1): not an answer: I don't know of a 3D file format by this name.
+- JFire (×1): not an answer: JFire is an open-source ERP system.
+- JKR (×1): not an answer: No known 3D geometry or scene format by this name.
+- JLS (×1): not an answer: JPEG-LS is a lossless image codec, not a 3D format.
+- JMESH (×1): not an answer: Not a recognised 3D file format.
+- JMesh (×1): not an answer: Not a recognised 3D file format.
+- JNFT (×1): not an answer: Not a recognised 3D file format.
+- JNG (×1): not an answer: JPEG Network Graphics is a raster image format, not 3D.
+- JNLP (×1): not an answer: Java Network Launch Protocol is for launching applications, not 3D data.
+- JP2 (×1): not an answer: JPEG 2000 is a raster image format, not 3D.
+- JPEG (×1): not an answer: JPEG is a raster image format, not 3D.
+- JPEG Systems (×1): not an answer: JPEG Systems is a metadata/file-packaging standard for images, not 3D.
+- JPP (×1): not an answer: Not a recognised 3D file format.
+- JPS (×1): not an answer: JPEG Stereo is a stereo image format, not 3D geometry.
+- JRF (×1): not an answer: Not a recognised 3D file format.
+- JS (×1): not an answer: JavaScript is a programming language, not a 3D format.
+- JSFL (×1): not an answer: JSFL is Flash authoring scripting, not a 3D format.
+- JSON (×1): not an answer: JSON is a generic data format, not a named 3D format.
+- JSON-LD (×1): not an answer: JSON-LD is a linked-data format, not 3D.
+- JSP (×1): not an answer: JavaServer Pages is a web templating technology, not 3D.
+- JST (×1): not an answer: Not a recognised 3D file format.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, not a file format.
+- JSX (×1): not an answer: JSX is a JavaScript syntax extension, not 3D.
+- JSY (×1): not an answer: Not a recognised 3D file format.
+- JScript (×1): not an answer: JScript is a scripting language, not a 3D format.
+- JTAG (×1): not an answer: JTAG is a hardware debugging interface, not a 3D format.
+- JXR (×1): not an answer: JPEG XR is a raster image format, not 3D.
+- JXS (×1): not an answer: Not a known 3D model file format.
+- JXT (×1): not an answer: Not a known 3D model file format.
+- Jam music format (×1): not an answer: A music format, not a 3D model format.
+- Java (×1): not an answer: A programming language, not a 3D model file format.
+- Java Web Start (×1): not an answer: A software deployment technology, not a 3D file format.
+- JavaScript (×1): not an answer: A programming language, not a 3D model file format.
+- JavaScript XML (×1): not an answer: Not a 3D model file format.
+- Jigsaw ransomware (×1): not an answer: Malware, not a file format.
+- Joint Committee on Atomic and Molecular Physical Data (×1): not an answer: A scientific body, not a file format.
+- Joint Photographic Experts Group (×1): not an answer: The JPEG image standards group, not a 3D format.
+- Jupyter (×1): not an answer: A notebook environment, not a 3D model file format.
+- KDB (×1): not an answer: A database format, not a 3D model format.
+- KDBX (×1): not an answer: The KeePass password database format, not a 3D format.
+- KERN (×1): not an answer: A music notation format, not a 3D format.
+- KEY (×1): not an answer: The Apple Keynote presentation format, not a 3D format.
+- KML (×1): not an answer: Keyhole Markup Language for geographic data, not a 3D model format.
+- KO (×1): not an answer: Not a known 3D model file format.
+- KODE (×1): not an answer: Not a known 3D model file format.
+- KPRX (×1): not an answer: Not a known 3D model file format.
+- KRA (×1): not an answer: The Krita image document format, not a 3D format.
+- KT (×1): not an answer: Not a known 3D model file format.
+- Kdenlive (×1): not an answer: A video editor, not a 3D model file format.
+- KeePass (×1): not an answer: A password manager, not a 3D model file format.
+- Kern File Format (×1): not an answer: A music notation format, not a 3D format.
+- KernelCAD (×1): not an answer: Not a recognised 3D model file format.
+- KeyCreator (×1): not an answer: KeyCreator is a CAD software product, not a file format.
+- Keyhole Markup Language (×1): not an answer: KML is a geographic visualization format that can reference 3D models but is not itself a 3D model format.
+- Khronos Group (×1): not an answer: Khronos Group is a standards consortium, not a file format.
+- Kobo (×1): not an answer: Kobo is an e-reader brand.
+- KolourPaint (×1): not an answer: KolourPaint is a paint program.
+- Korg (×1): not an answer: Korg is a music equipment company.
+- Kotlin (×1): not an answer: Kotlin is a programming language.
+- Krita (×1): not an answer: Krita is a painting application.
+- L (×1): not an answer: A single letter is not a named file format.
+- LA (×1): not an answer: LA is not a recognized 3D model file format.
+- LBM (×1): not an answer: LBM (IFF ILBM) is a bitmap image format, not 3D geometry.
+- LCW (×1): not an answer: LCW is a compression scheme used in Westwood game assets, not a 3D model format.
+- LDR (×1): **to the Inbox** as LDR (race): LDR is the native file extension of the LDraw 3D brick model format.
+- LDraw (×1): **to the Inbox** as LDraw (leak): LDraw is a text-based open file format for describing 3D LEGO-style brick models.
+- LEF (×1): not an answer: LEF (Library Exchange Format) is an EDA chip layout format, not 3D model data.
+- LEGO Digital Designer (×1): not an answer: LEGO Digital Designer is a software application, not a file format.
+- LGT (×1): not an answer: LGT is not a recognized 3D model file format.
+- LHA (×1): not an answer: LHA is a file archive compression format, not 3D data.
+- LIB (×1): not an answer: LIB is a generic library file extension, not a 3D model format.
+- LISP (×1): not an answer: LISP is a programming language.
+- LIST (×1): not an answer: LIST is a generic data structure or word, not a 3D file format.
+- LLSP3 (×1): not an answer: LLSP3 is a LEGO education program file format, not 3D geometry.
+- LMMS (×1): not an answer: LMMS is a music production application.
+- LMP (×1): not an answer: LMP is a Doom-era level or demo format, not a 3D model format.
+- LNK (×1): not an answer: LNK is the Windows shortcut file format, not 3D data.
+- LNX (×1): not an answer: Not a 3D model format.
+- LOGIC (×1): not an answer: Not a 3D model format.
+- LOVE (×1): not an answer: LÖVE is a game framework, not a 3D model format.
+- LOVE2D (×1): not an answer: LÖVE is a game framework, not a 3D model format.
+- LPAC (×1): not an answer: Not a recognised 3D model format.
+- LPS (×1): not an answer: Not a recognised 3D model format.
+- LT2 (×1): not an answer: Not a recognised 3D model format.
+- LUA (×1): not an answer: Lua is a programming language, not a 3D model format.
+- LVL (×1): not an answer: Unsure whether this is a recognised 3D model format.
+- LY (×1): not an answer: Not a recognised 3D model format.
+- LZW (×1): not an answer: LZW is a compression algorithm, not a 3D model format.
+- LabVIEW (×1): not an answer: LabVIEW is a programming environment, not a 3D model format.
+- Lasso (×1): not an answer: Not a 3D model format.
+- Lawrence Livermore National Laboratory (×1): not an answer: A research laboratory, not a file format.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia boilerplate, not a file format.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia boilerplate, not a file format.
+- Left 4 Dead (×1): not an answer: A video game, not a file format.
+- Left 4 Dead 2 (×1): not an answer: A video game, not a file format.
+- Lego (×1): not an answer: A toy brand; LEGO's .lxf is not a standard 3D model format, and I'm unsure.
+- Library (×1): not an answer: Not a named file format.
+- LibreOffice Base (×1): not an answer: A database component, not a 3D model format.
+- Lightwave (×1): **to the Inbox** as LightWave (leak): LightWave 3D's native formats are LWO (object) and LWS (scene).
+- LilyPond (×1): not an answer: A music notation engraving program, not a 3D model format.
+- Linear Reference System (×1): not an answer: A GIS concept, not a 3D model format.
+- Linking (×1): not an answer: A process, not a file format.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a 3D model file format.
+- List of archive formats (×1): not an answer: This is a Wikipedia list article, not a named 3D model file format.
+- List of audio file formats (×1): not an answer: This is a Wikipedia list article about audio formats, not a 3D model format.
+- List of file formats (×1): not an answer: This is a Wikipedia list article, not a named 3D model file format.
+- List of file signatures (×1): not an answer: This is a Wikipedia list article about file signatures, not a 3D model format.
+- List of filename extensions (×1): not an answer: This is a Wikipedia list article, not a named 3D model file format.
+- List of motion and gesture file formats (×1): not an answer: This is a Wikipedia list article about motion and gesture data, not a 3D model format.
+- List of open-source file formats (×1): not an answer: This is a Wikipedia list article, not a named 3D model file format.
+- List of page description languages (×1): not an answer: This is a Wikipedia list article about page description languages, not a 3D model format.
+- Lists of filename extensions (×1): not an answer: This is a Wikipedia list article, not a named 3D model file format.
+- Loadable kernel module (×1): not an answer: A loadable kernel module is operating system code, not a 3D model file format.
+- Lockbit (×1): not an answer: LockBit is ransomware, not a 3D model file format.
+- Logic Pro X (×1): not an answer: Logic Pro X is a digital audio workstation, not a 3D model file format.
+- Logtalk (×1): not an answer: Logtalk is a logic programming language, not a 3D model file format.
+- Long filename (×1): not an answer: A long filename is a naming concept, not a 3D model file format.
+- Lossless (×1): not an answer: Lossless describes a compression property, not a named 3D model file format.
+- Lossless audio (×1): not an answer: Lossless audio is a general category of audio compression, not a 3D model file format.
+- Lossy (×1): not an answer: Lossy describes a compression property, not a named 3D model file format.
+- Lotus 1-2-3 (×1): not an answer: Lotus 1-2-3 is a spreadsheet program, not a 3D model file format.
+- Lotus Approach (×1): not an answer: Lotus Approach is a database program, not a 3D model file format.
+- Lotus Freelance Graphics (×1): not an answer: Lotus Freelance Graphics is a presentation program with 2D formats, not a 3D model format.
+- Lotus Notes (×1): not an answer: Lotus Notes is a groupware application, not a 3D model file format.
+- Lotus Organizer (×1): not an answer: Lotus Organizer is a personal information manager, not a 3D model file format.
+- Lotus Word Pro (×1): not an answer: Lotus Word Pro is a word processor, not a 3D model file format.
+- Lua (×1): not an answer: Lua is a scripting language, not a 3D model file format.
+- Lucid 3-D (×1): not an answer: Not a recognized 3D geometry, scene, or animation file format; it names a company or product.
+- M (×1): not an answer: A single letter, not a named file format.
+- M3U (×1): not an answer: A playlist format for audio and video, not 3D data.
+- M4 (×1): not an answer: Not a recognized named file format.
+- M4V (×1): not an answer: An Apple video container format, not 3D data.
+- MAF (×1): not an answer: Not a recognized 3D file format.
+- MAGIX Music Maker (×1): not an answer: A music production software product, not a file format.
+- MAP (×1): **to the Inbox** as MAP (leak): The Quake/Hammer .map format stores brush-based 3D level geometry.
+- MATLAB (×1): not an answer: A numerical computing environment, not a 3D file format.
+- MBX (×1): not an answer: Not a recognized 3D file format.
+- MCADDON (×1): not an answer: A Minecraft add-on package, not a 3D geometry format.
+- MCMETA (×1): not an answer: A Minecraft resource metadata file, not a 3D format.
+- MCR (×1): not an answer: A Minecraft region file, not a 3D format.
+- MCWORLD (×1): not an answer: A Minecraft world package, not a 3D format.
+- MDS (×1): not an answer: A disc image format, not 3D data.
+- MELMAP (×1): not an answer: Not a recognized named file format.
+- MELMOD (×1): not an answer: Not a recognized named file format.
+- MELROPE (×1): not an answer: Not a recognized named file format.
+- MELSAVE (×1): not an answer: Not a recognized named file format.
+- MEM (×1): not an answer: A generic memory-dump or memory-related term, not a 3D format.
+- MFER (×1): not an answer: A medical waveform data format, not 3D data.
+- MGMF (×1): not an answer: Not a recognized 3D file format.
+- MHTML (×1): not an answer: A web archive format for pages, not 3D data.
+- MIDATA (×1): not an answer: Not a recognized 3D file format.
+- MIDI (×1): not an answer: A music performance data format, not 3D data.
+- MIFF (×1): not an answer: MIFF is the Magick Image File Format for raster images, not 3D geometry.
+- MIMODEL (×1): not an answer: I cannot identify a 3D model format by this name.
+- MIN (×1): not an answer: MIN is not a recognised 3D model file format.
+- MINC (×1): not an answer: MINC is a medical volumetric imaging format, not a general 3D geometry or scene format.
+- MJS (×1): not an answer: MJS is a JavaScript module extension, not a 3D format.
+- ML (×1): not an answer: ML is an abbreviation for machine learning or markup languages, not a 3D file format.
+- MLOG (×1): not an answer: I cannot identify a 3D file format by this name.
+- MM (×1): not an answer: MM is too generic to name a specific 3D file format.
+- MM3D (×1): not an answer: MM3D is a 3D modelling tool, and I cannot confirm it as a named 3D file format.
+- MML (×1): not an answer: MML is a music or mathematical markup language, not a 3D format.
+- MMP (×1): not an answer: MMP is a Max/MSP patch or project file, not a 3D format.
+- MMPP (×1): not an answer: I cannot identify a 3D file format by this name.
+- MMR (×1): not an answer: MMR is a fax compression scheme, not a 3D format.
+- MNG (×1): not an answer: MNG is a multi-image animated raster format, not 3D geometry or scene data.
+- MOD (×1): not an answer: MOD is a tracker music module format, not a 3D format.
+- MOL (×1): not an answer: MOL is a chemical molecule structure format, not a general 3D model format.
+- MOT (×1): not an answer: I cannot identify a 3D file format by this name.
+- MOTN (×1): not an answer: I cannot identify a 3D file format by this name.
+- MP1 (×1): not an answer: MP1 is an MPEG audio layer, not a 3D format.
+- MP2 (×1): not an answer: MP2 is an MPEG audio layer, not a 3D format.
+- MP3 (×1): not an answer: MP3 is an audio format, not a 3D format.
+- MP4 (×1): not an answer: MP4 is a video and multimedia container, not a 3D format.
+- MPC (×1): not an answer: MPC is the Musepack audio format, not a 3D format.
+- MPD (×1): not an answer: MPD is a streaming manifest or music daemon, not a 3D format.
+- MPEG (×1): not an answer: MPEG is a standards group and a family of audio and video codecs, not a 3D file format.
+- MPEG-1 (×1): not an answer: A video and audio codec standard, not a 3D format.
+- MPEG-2 (×1): not an answer: A video and audio codec standard, not a 3D format.
+- MPEG-4 (×1): not an answer: Primarily a video container and codec standard; its 3D scene parts are not what the name usually refers to.
+- MPEG-4 Part 14 (×1): not an answer: This is the MP4 container format for video and audio.
+- MPQ (×1): not an answer: Blizzard's game asset archive format, which holds game data rather than 3D geometry or scenes.
+- MRC (×1): not an answer: A volumetric imaging format for microscopy density maps, not geometry, scenes, or animation.
+- MS-DOS (×1): not an answer: An operating system.
+- MSCX (×1): not an answer: The MuseScore score file format for music notation.
+- MSG (×1): not an answer: An email message format used by Outlook, not 3D data.
+- MSWMM (×1): not an answer: A Windows Movie Maker project file, not 3D data.
+- MT2 (×1): not an answer: Not a recognised 3D model format.
+- MUP (×1): not an answer: Not a recognised 3D model format.
+- MUS (×1): not an answer: A music data format, not 3D data.
+- MX6HS (×1): not an answer: Not a recognised 3D model format.
+- MXD (×1): not an answer: The ArcGIS map document format, which is GIS data rather than 3D models.
+- MXL (×1): not an answer: Compressed MusicXML, a music notation format.
+- MYOB Limited (×1): not an answer: A company, not a file format.
+- MacBinary (×1): not an answer: A file encoding for classic Mac files, not 3D data.
+- Mach (×1): not an answer: A kernel, not a file format.
+- Mach-O (×1): not an answer: An executable and object file format for macOS, not 3D data.
+- Macintosh (×1): not an answer: A family of computers, not a file format.
+- Magic number (×1): not an answer: A general concept for file identification bytes, not a named format.
+- Magnavox Odyssey 2 (×1): not an answer: A video game console.
+- Management (×1): not an answer: A general term, not a file format.
+- MapInfo TAB format (×1): not an answer: A GIS vector data format, not 3D model data.
+- Markdown (×1): not an answer: Lightweight markup language for text, not a 3D format.
+- Massachusetts General Hospital (×1): not an answer: A hospital, not a file format.
+- Master System (×1): not an answer: A Sega video game console.
+- Material Exchange Format (×1): not an answer: MXF is a professional video container format, not a 3D format.
+- MathML (×1): not an answer: An XML markup language for mathematical notation.
+- Mathematica (×1): not an answer: A Wolfram software product, not a 3D file format.
+- Matroska (×1): not an answer: A media container format for audio and video.
+- Maya (×1): **to the Inbox** as Maya (leak): Autodesk Maya's native .ma and .mb files store 3D scenes, though the name usually refers to the software.
+- Medical Imaging NetCDF (×1): not an answer: A volumetric medical imaging format, not 3D geometry, scenes, or animation.
+- Mega Drive/Genesis (×1): not an answer: A Sega video game console.
+- Metafile (×1): not an answer: A generic term for 2D vector graphics formats such as WMF and EMF.
+- Metal Gear Rising (×1): not an answer: A video game title.
+- Metalink (×1): not an answer: A download metadata format, not a 3D format.
+- MicroStation (×1): not an answer: A CAD software product; its DGN format is the file format, not MicroStation itself.
+- Microsoft (×1): not an answer: A company, not a file format.
+- Microsoft Access (×1): not an answer: A database application, not a 3D format.
+- Microsoft DirectX (×1): not an answer: A graphics API; its .x model format is not what this name refers to.
+- Microsoft Edge Legacy (×1): not an answer: A discontinued web browser.
+- Microsoft Excel (×1): not an answer: A spreadsheet application, not a 3D format.
+- Microsoft Office Access 2007 (×1): not an answer: A database application version, not a 3D format.
+- Microsoft Office theme template (×1): not an answer: An Office styling file, not a 3D format.
+- Microsoft Outlook (×1): not an answer: An email client, not a 3D format.
+- Microsoft PowerPoint (×1): not an answer: A presentation application, not a 3D format.
+- Microsoft Project (×1): not an answer: A project management application, not a 3D format.
+- Microsoft Publisher (×1): not an answer: A desktop publishing application, not a 3D format.
+- Microsoft Schedule+ (×1): not an answer: A discontinued calendar and scheduling application, not a 3D file format.
+- Microsoft Virtual PC (×1): not an answer: A virtualization program, not a 3D file format.
+- Microsoft Visio (×1): not an answer: A diagramming application, not a 3D file format.
+- Microsoft Windows (×1): not an answer: An operating system, not a 3D file format.
+- Microsoft Word (×1): not an answer: A word processor, not a 3D file format.
+- Microsoft Works (×1): not an answer: An office suite, not a 3D file format.
+- Microsoft Write (×1): not an answer: A simple word processor, not a 3D file format.
+- MidiSoft (×1): not an answer: MIDI sequencing software, not a 3D file format.
+- Mind Manager (×1): not an answer: A mind-mapping application, not a 3D file format.
+- Mindustry (×1): not an answer: A factory-building video game, not a 3D file format.
+- Minecraft (×1): not an answer: A video game, not a 3D file format.
+- Mixcraft 6 Home Studio (×1): not an answer: Audio recording software, not a 3D file format.
+- Mobile 3D Graphics API (×1): not an answer: This is an API specification (M3G), not a file format.
+- Mobipocket (×1): not an answer: An e-book format, not a 3D file format.
+- Modo (×1): not an answer: A 3D modelling application, not a file format.
+- Monkey's Audio (×1): not an answer: A lossless audio codec, not a 3D file format.
+- Mozilla (×1): not an answer: An organization and project name, not a 3D file format.
+- Mozilla Firefox (×1): not an answer: A web browser, not a 3D file format.
+- Multiple Alignment Format (×1): not an answer: A bioinformatics sequence alignment format, not a 3D file format.
+- Multiple-image Network Graphics (×1): not an answer: MNG is a 2D animated raster image format, not a 3D geometry or animation format.
+- MuseScore (×1): not an answer: Music notation software, not a 3D file format.
+- Music Encoding Initiative (×1): not an answer: A standard for encoding music notation, not a 3D file format.
+- MusicXML (×1): not an answer: A music notation interchange format, not a 3D file format.
+- MyInfo (×1): not an answer: Not a recognized 3D file format.
+- MyPaint (×1): not an answer: A 2D painting application, not a 3D file format.
+- MySQL (×1): not an answer: A relational database system, not a 3D file format.
+- N (×1): not an answer: A single letter, not a named file format.
+- N-Quads (×1): not an answer: An RDF serialization format for linked data, not 3D.
+- N-Triples (×1): not an answer: An RDF serialization format for linked data, not 3D.
+- N64 (×1): not an answer: The Nintendo 64 console, not a file format.
+- NARC (×1): not an answer: A generic Nintendo DS archive container, not a 3D format.
+- NCBI (×1): not an answer: The National Center for Biotechnology Information, an organization.
+- NDS (×1): not an answer: A Nintendo DS ROM format, not a 3D format.
+- NES (×1): not an answer: The Nintendo Entertainment System console, not a 3D format.
+- NET (×1): not an answer: The .NET framework, not a 3D file format.
+- NGC (×1): not an answer: The Nintendo GameCube console, not a 3D format.
+- NI Multisim (×1): not an answer: A circuit simulation software product, not a 3D format.
+- NIFF (×1): not an answer: Notation Interchange File Format for music scores, not 3D.
+- NII (×1): not an answer: A neuroimaging volume format for voxel data, not 3D geometry or scenes.
+- NITF (×1): not an answer: National Imagery Transmission Format for imagery, not 3D models.
+- NIfTI (×1): not an answer: A neuroimaging volume format for voxel data, not 3D geometry or scenes.
+- NL2PKG (×1): not an answer: A natural-language-to-package tool, not a file format.
+- NPC (×1): not an answer: A non-player character in games, not a file format.
+- NPR (×1): not an answer: Non-photorealistic rendering, a technique rather than a file format.
+- NRG (×1): not an answer: A Nero disc image format, not 3D.
+- NSV (×1): not an answer: Nullsoft Streaming Video, a video format, not 3D.
+- NTFS links (×1): not an answer: Filesystem links on NTFS, not a 3D file format.
+- NTH (×1): not an answer: Not a recognized named 3D file format.
+- NUC (×1): not an answer: Not a recognized named 3D file format.
+- NUD (×1): **to the Inbox** as NUD (race): The model format used by Super Smash Bros. Brawl, documented in fan modding tools.
+- NUT (×1): not an answer: No known 3D model format by this name.
+- NVRAM (×1): not an answer: Non-volatile memory, not a file format.
+- NWD (×1): **to the Inbox** as NWD (leak): Navisworks Document, a container format for 3D model scenes.
+- NWF (×1): **to the Inbox** as NWF (race): Navisworks project file that stores 3D scene references and settings.
+- National Center for Biotechnology Information (×1): not an answer: An organization, not a file format.
+- National Transfer Format (×1): not an answer: A UK mapping data format for vector geographic data, not 3D models.
+- Native Instruments Komplete (×1): not an answer: A music software suite.
+- Native Instruments Reaktor (×1): not an answer: A music software product.
+- Naughty Dog (×1): not an answer: A video game developer.
+- Navision (×1): not an answer: An ERP software product.
+- Navisworks (×1): not an answer: Software, not a file format; its formats are NWD and NWF.
+- NeXML (×1): not an answer: An XML format for phylogenetic data, not 3D.
+- Need for Speed (×1): not an answer: A racing video game franchise.
+- Nemerle (×1): not an answer: A programming language.
+- Neo Geo Pocket (×1): not an answer: A handheld game console.
+- Neo Geo Pocket Color (×1): not an answer: A handheld game console.
+- Nero (×1): not an answer: Disc-burning software.
+- NetCDF (×1): not an answer: A format for scientific array data, not 3D geometry, scenes, or animation.
+- NetWare (×1): not an answer: A network operating system.
+- NetWare Loadable Module (×1): not an answer: A program module for NetWare, not a 3D format.
+- Neuroimaging Informatics Technology Initiative (×1): not an answer: The name of an initiative behind NIfTI, not a format name; NIfTI holds brain volumes, not 3D models.
+- New Executable (×1): not an answer: A Windows executable format, not 3D data.
+- NewViews (×1): not an answer: No known 3D file format by this name.
+- Newick tree format (×1): not an answer: A text format for phylogenetic trees, not 3D.
+- Nexus file (×1): not an answer: A phylogenetics data format, not 3D.
+- Nier (×1): not an answer: Nier is a video game series, not a 3D file format.
+- Nikon (×1): not an answer: Nikon is a camera manufacturer, not a file format.
+- Nintendo (×1): not an answer: Nintendo is a game company, not a file format.
+- Nintendo 3DS (×1): not an answer: The Nintendo 3DS is a handheld console, not a file format.
+- Nintendo 64 (×1): not an answer: The Nintendo 64 is a console, not a file format.
+- Nintendo DS (×1): not an answer: The Nintendo DS is a handheld console, not a file format.
+- Nintendo Entertainment System (×1): not an answer: The NES is a console, not a file format.
+- Nintendo Switch (×1): not an answer: The Nintendo Switch is a console, not a file format.
+- Nintendo eShop (×1): not an answer: The Nintendo eShop is a digital storefront, not a file format.
+- NoLimits 2 (×1): not an answer: NoLimits 2 is a roller coaster simulation game, not a file format.
+- Nokia (×1): not an answer: Nokia is a telecom company, not a file format.
+- Norton Ghost (×1): not an answer: Norton Ghost is disk imaging software, not a 3D file format.
+- Nota Bene (×1): not an answer: Nota Bene is a word processor, not a 3D file format.
+- Notation Interchange File Format (×1): not an answer: NIFF is a music notation format, not a 3D format.
+- NovaDesk Writer (×1): not an answer: Not a recognised 3D file format, so unsure and not a member.
+- Nuendo (×1): not an answer: Nuendo is a digital audio workstation, not a 3D file format.
+- O (×1): not an answer: A single letter is not a named file format.
+- OCX (×1): not an answer: OCX is an ActiveX control binary, not a 3D file format.
+- OCaml (×1): not an answer: OCaml is a programming language, not a file format.
+- ODF (×1): not an answer: ODF is an office document format, not a 3D format.
+- ODG (×1): not an answer: ODG is a 2D vector drawing format, not a 3D format.
+- ODP (×1): not an answer: ODP is a presentation format, not a 3D format.
+- ODS (×1): not an answer: ODS is a spreadsheet format, not a 3D format.
+- OE-Cake! (×1): not an answer: Not a recognised 3D file format, so unsure and not a member.
+- OEC (×1): not an answer: Not a recognised 3D file format, so unsure and not a member.
+- OEM (×1): not an answer: OEM is a business term for original equipment manufacturers, not a 3D file format.
+- OER (×1): not an answer: OER is not a recognised 3D model file format.
+- OFR (×1): not an answer: OFR is not a recognised 3D model file format.
+- OGG (×1): not an answer: Ogg is an audio and video container format, not a 3D geometry or scene format.
+- ORC (×1): not an answer: ORC is an audio-related or columnar data format, not a 3D model format.
+- ORG (×1): not an answer: ORG is a domain suffix, not a 3D model file format.
+- OS/2 (×1): not an answer: OS/2 is an operating system, not a file format.
+- OSF2 (×1): not an answer: OSF2 is not a recognised 3D model file format.
+- OSZ2 (×1): not an answer: OSZ2 is not a recognised 3D model file format.
+- OTB (×1): not an answer: OTB is a chess opening book or tablebase format, not a 3D format.
+- OTP (×1): not an answer: OTP is the Erlang/OTP platform, not a 3D model file format.
+- OTS (×1): not an answer: OTS is not a recognised 3D model file format.
+- OV2 (×1): not an answer: OV2 is an overlay file format for a DOS-era program, not a 3D format.
+- Object REXX (×1): not an answer: Object REXX is a programming language, not a file format.
+- Objective-C (×1): not an answer: Objective-C is a programming language, not a file format.
+- Objective-C++ (×1): not an answer: Objective-C++ is a programming language, not a file format.
+- Office Open XML (×1): not an answer: Office Open XML is a document format for office files, not 3D models.
+- Ogg (×1): not an answer: Ogg is an audio and video container format, not a 3D geometry or scene format.
+- Open (×1): not an answer: Open is not a named file format.
+- Open Artwork System Interchange Standard (×1): not an answer: OASIS is a semiconductor chip layout format, not a 3D model format.
+- Open CASCADE (×1): not an answer: Open CASCADE is a CAD geometry kernel library, not a file format.
+- Open Financial Exchange (×1): not an answer: Open Financial Exchange (OFX) is a financial data format, not a 3D format.
+- Open Media Framework Interchange (×1): not an answer: OMFI is a media editing interchange format, not a 3D model format.
+- Open file formats (×1): not an answer: This is a generic category, not a single named file format.
+- OpenAccess (×1): not an answer: OpenAccess is a chip design database format, not a 3D model format.
+- OpenCTM (×1): already added to the Inbox earlier in this run: OpenCTM is a compressed triangle-mesh 3D geometry format.
+- OpenDocument (×1): not an answer: OpenDocument is an office document format, not a 3D format.
+- OpenHarmony (×1): not an answer: OpenHarmony is an operating system.
+- OpenNURBS Initiative (×1): not an answer: This is an organization and toolkit, not a file format; the format it handles is 3DM.
+- OpenOffice Base (×1): not an answer: OpenOffice Base is a database application component.
+- OpenOffice.org XML (×1): not an answer: This is a document format for office suites, not 3D data.
+- OpenPGP (×1): not an answer: OpenPGP is an encryption standard.
+- OpenSSH (×1): not an answer: OpenSSH is a remote-access software suite.
+- OpenType (×1): not an answer: OpenType is a font format.
+- OpenUtau (×1): not an answer: OpenUtau is vocal synthesis software.
+- Opera (×1): not an answer: Opera is a web browser.
+- Opera GX (×1): not an answer: Opera GX is a web browser.
+- Operations (×1): not an answer: This is a generic word, not a file format.
+- OptimFROG (×1): not an answer: OptimFROG is an audio compression format.
+- Oracle (×1): not an answer: Oracle is a company and database vendor.
+- Organisation (×1): not an answer: This is a generic word, not a file format.
+- Orienteering (×1): not an answer: Orienteering is a sport.
+- OtsAV (×1): not an answer: No recognized 3D file format by this name.
+- OtsLabs (×1): not an answer: No recognized 3D file format by this name.
+- P (×1): not an answer: A single letter does not name a file format.
+- P21 (×1): **to the Inbox** as ISO 10303-21 (heisenbug): P21 refers to ISO 10303-21, the physical file encoding used by STEP 3D CAD geometry files.
+- PA (×1): not an answer: No recognized 3D file format by this name.
+- PAC (×1): not an answer: PAC is not a 3D geometry format.
+- PACK (×1): not an answer: This is a generic word, not a 3D format.
+- PAL (×1): not an answer: PAL is a color palette or video standard, not a 3D format.
+- PAS (×1): not an answer: Not a 3D geometry, scene, or animation format.
+- PAT (×1): not an answer: Not a recognised 3D file format.
+- PBM (×1): not an answer: Portable Bitmap is a 2D image format.
+- PBO (×1): not an answer: Bohemia Interactive's PBO is a packed asset archive, not a 3D geometry format.
+- PC Engine SuperGrafx (×1): not an answer: A games console, not a file format.
+- PC2 (×1): **to the Inbox** as PC2 (race): PointCache2 (PC2) is a Maya format storing per-vertex animation data.
+- PC3 (×1): not an answer: Not a recognised 3D file format.
+- PCB (×1): not an answer: PCB refers to circuit boards, not a 3D file format.
+- PCE (×1): not an answer: PC Engine is a games console, not a file format.
+- PCL (×1): not an answer: Printer Command Language is a printing language, not a 3D format.
+- PCX (×1): not an answer: PCX is a 2D raster image format.
+- PDD (×1): not an answer: Not a recognised 3D file format.
+- PDE (×1): not an answer: Processing source file extension, not a 3D format.
+- PDMS (×1): not an answer: A plant design CAD system, not a named 3D model file format.
+- PDN (×1): not an answer: Paint.NET image format, which is 2D.
+- PDS (×1): not an answer: Not a 3D file format.
+- PERQ (×1): not an answer: A historical workstation, not a file format.
+- PEZ (×1): not an answer: Unsure of a 3D format by this name.
+- PFM (×1): not an answer: Portable Float Map is a 2D image format.
+- PFX (×1): not an answer: PFX is a certificate exchange format, not 3D.
+- PGF (×1): not an answer: Progressive Graphics File is a 2D image format.
+- PGM (×1): not an answer: Portable Graymap is a 2D image format.
+- PHD (×1): not an answer: Not a recognised 3D file format.
+- PHP (×1): not an answer: PHP is a scripting language, not a 3D format.
+- PI2 (×1): not an answer: A 2D Amiga/Degas image format, not 3D.
+- PI3 (×1): not an answer: Not a known 3D model format.
+- PICAXE (×1): not an answer: A microcontroller programming system, not a 3D file format.
+- PICT (×1): not an answer: A 2D Macintosh picture format, not 3D geometry or scenes.
+- PIGM (×1): not an answer: Not a known 3D model format.
+- PIV (×1): not an answer: Not a known 3D model format.
+- PJ (×1): not an answer: Not a known 3D model format.
+- PK3 (×1): not an answer: A ZIP-based archive container used by Quake, not a 3D format itself.
+- PK4 (×1): not an answer: A ZIP-based archive container used by Doom 3, not a 3D format itself.
+- PKCS#12 (×1): not an answer: A cryptographic key and certificate store format.
+- PKCS#7 (×1): not an answer: A cryptographic message syntax standard.
+- PKZIP (×1): not an answer: A compression archive utility, not a 3D format.
+- PL (×1): not an answer: Not a named 3D format; the polygon format is PLY.
+- PL/I (×1): not an answer: A programming language.
+- PLD (×1): not an answer: Not a known 3D model format.
+- PLI (×1): not an answer: Not a known 3D model format; PL/I is a programming language.
+- PLS (×1): not an answer: A playlist file format, not 3D.
+- PM (×1): not an answer: Not a known 3D model format.
+- PMDX (×1): not an answer: Not a known 3D model format.
+- PNG (×1): not an answer: A 2D raster image format, not 3D.
+- PNM (×1): not an answer: A 2D image format family, not 3D.
+- PNS (×1): not an answer: Not a known 3D model format.
+- POD (×1): not an answer: Not confidently a known 3D model format.
+- POL (×1): not an answer: Not a known 3D model format.
+- POR (×1): not an answer: Not a known 3D model format.
+- POT (×1): not an answer: A PowerPoint template format, not 3D.
+- POV (×1): **to the Inbox** as POV (race): POV is the .pov scene-description file used by the POV-Ray renderer, storing 3D scene data.
+- POV-Ray (×1): **to the Inbox** as POV-Ray (leak): POV-Ray's SDL scene files store 3D scene descriptions, so it names a scene format.
+- PP (×1): not an answer: No known 3D model file format uses this name.
+- PPJ (×1): not an answer: No known 3D model file format uses this name.
+- PPM (×1): not an answer: Portable Pixmap is a 2D image format, not a 3D model format.
+- PPS (×1): not an answer: PowerPoint slideshow, not a 3D model format.
+- PPT (×1): not an answer: PowerPoint presentation, not a 3D model format.
+- PRDX (×1): not an answer: No known 3D model file format uses this name.
+- PRISON (×1): not an answer: Not a file format.
+- PRT (×1): **to the Inbox** as PRT (race): PRT is the native Pro/ENGINEER (now PTC Creo) part file format storing 3D solid geometry.
+- PRZ (×1): not an answer: No known 3D model file format uses this name.
+- PS (×1): not an answer: PostScript is a page-description format, not a 3D model format.
+- PS1 (×1): not an answer: Refers to the PlayStation console, not a 3D file format.
+- PS1XML (×1): not an answer: PowerShell XML format file, not a 3D model format.
+- PSC1 (×1): not an answer: No known 3D model file format uses this name.
+- PSD1 (×1): not an answer: PowerShell data file, not a 3D model format.
+- PSM1 (×1): not an answer: PowerShell module file, not a 3D model format.
+- PSP (×1): not an answer: Paint Shop Pro image format, not a 3D model format.
+- PSPP (×1): not an answer: A statistics software package, not a 3D model format.
+- PST (×1): not an answer: Outlook data file, not a 3D model format.
+- PTB (×1): not an answer: No known 3D model file format uses this name.
+- PTC Creo (×1): not an answer: Creo is a CAD software suite, not a file format.
+- PTF (×1): not an answer: Pro Tools session file, not a 3D model format.
+- PTS (×1): **to the Inbox** as PTS (heisenbug): PTS is a simple ASCII point-cloud format storing 3D point coordinates.
+- PTX (×1): **to the Inbox** as PTX (heisenbug): PTX is the Leica Cyclone point-cloud format storing 3D scan geometry.
+- PVS (×1): not an answer: Potentially Visible Set is a rendering visibility technique, not a file format.
+- PX (×1): not an answer: Not a recognised 3D model file format.
+- PXM (×1): not an answer: Not a recognised 3D model file format.
+- PXR (×1): not an answer: Not a recognised 3D model file format.
+- PXZ (×1): not an answer: Not a recognised 3D model file format.
+- PY (×1): not an answer: Python source file extension, not a 3D format.
+- PYC (×1): not an answer: Python bytecode format, not a 3D format.
+- PYO (×1): not an answer: Old Python optimised bytecode extension, not a 3D format.
+- PYX (×1): not an answer: Cython source file extension, not a 3D format.
+- PagePlus (×1): not an answer: Desktop publishing software, not a 3D format.
+- Paint Shop Pro (×1): not an answer: Raster image editor, not a 3D format.
+- Paint.NET (×1): not an answer: Raster image editor, not a 3D format.
+- Palm OS Database (×1): not an answer: Palm OS data storage, not a 3D format.
+- Palm OS resource database (×1): not an answer: Palm OS data storage, not a 3D format.
+- Panda3D (×1): not an answer: Game engine name; its model formats are EGG and BAM, but Panda3D itself is not a format.
+- PaperPort (×1): not an answer: Document scanning software, not a 3D format.
+- Paradox (×1): not an answer: Database software and file format, not a 3D format.
+- Parallax Propeller (×1): not an answer: Microcontroller chip, not a 3D format.
+- Parallels Workstation (×1): not an answer: Virtualisation software, not a 3D format.
+- Parasolids (×1): **to the Inbox** as Parasolid (race): Parasolid is a 3D geometric modelling kernel with its own transmit format (.x_t/.x_b) for CAD geometry.
+- Parchive (×1): not an answer: Parity archive format for error correction, not a 3D format.
+- Parquet (×1): not an answer: Columnar data storage format, not a 3D format.
+- Parser (×1): not an answer: Generic programming term, not a 3D format.
+- Pascal (×1): not an answer: Programming language, not a 3D format.
+- Password (×1): not an answer: Authentication secret, not a 3D format.
+- Path (×1): not an answer: A file-system or path concept, not a 3D file format.
+- Perl (×1): not an answer: A programming language, not a 3D file format.
+- Perl module (×1): not an answer: A Perl code unit, not a 3D file format.
+- Personal information manager (×1): not an answer: A category of productivity software, not a 3D file format.
+- Phred (×1): not an answer: A DNA sequence base-calling tool, not a 3D file format.
+- Pinned Site (×1): not an answer: A browser feature, not a 3D file format.
+- Pixar Image Computer (×1): not an answer: A hardware workstation, not a 3D file format.
+- Pixelmator (×1): not an answer: A raster image editing application, not a 3D file format.
+- Pixlr (×1): not an answer: A web-based image editor, not a 3D file format.
+- Plague Inc (×1): not an answer: A video game, not a 3D file format.
+- Platinum Games (×1): not an answer: A video game developer, not a 3D file format.
+- PlayStation 2 (×1): not an answer: A video game console, not a 3D file format.
+- PlayStation Portable (×1): not an answer: A handheld video game console, not a 3D file format.
+- Player (×1): not an answer: Too generic and not a named 3D file format.
+- Pokémon Black and White (×1): not an answer: A video game, not a 3D file format.
+- Pokémon Mini (×1): not an answer: A handheld video game console, not a 3D file format.
+- Portable Compiled Format (×1): not an answer: Not a recognised named 3D model format; PCF is a Valve particle-system format, not a model format.
+- Portable Executable (×1): not an answer: The Windows executable file format, not a 3D file format.
+- Portable Pixmap (×1): not an answer: The PPM 2D image format, not a 3D file format.
+- Portable Sound Format (×1): not an answer: An audio file format, not a 3D file format.
+- Portable anymap (×1): not an answer: The PNM 2D image format family, not a 3D file format.
+- Portable graymap (×1): not an answer: The PGM 2D image format, not a 3D file format.
+- Portal (×1): not an answer: A video game, not a 3D file format.
+- Portal 2 (×1): not an answer: A video game, not a 3D file format.
+- PostScript (×1): not an answer: A page description language for 2D graphics and printing, not a 3D file format.
+- Postal 2 (×1): not an answer: A video game, not a file format.
+- Power Tab Editor (×1): not an answer: Guitar tablature software, not a file format.
+- Pretty Good Privacy (×1): not an answer: An encryption program, not a 3D file format.
+- Prezi (×1): not an answer: A presentation software product, not a 3D format.
+- Prison Architect (×1): not an answer: A video game, not a file format.
+- Privacy-enhanced Electronic Mail (×1): not an answer: An email security standard, not a 3D format.
+- Pro Tools (×1): not an answer: Digital audio workstation software, not a 3D format.
+- Processing (×1): not an answer: A programming language, not a 3D file format.
+- Procreate (×1): not an answer: A digital painting app, not a 3D format.
+- Progressive Graphics File (×1): not an answer: A 2D wavelet image format, not a 3D format.
+- Progressive Web App (×1): not an answer: A web application type, not a file format.
+- Project DIVA (×1): not an answer: A rhythm video game series, not a file format.
+- Project management software (×1): not an answer: A generic software category, not a named format.
+- Project64 (×1): not an answer: A Nintendo 64 emulator, not a file format.
+- Promethean (×1): not an answer: An interactive whiteboard vendor, not a file format.
+- Properties (×1): not an answer: A generic term, not a named file format.
+- Property list (×1): not an answer: Apple's settings/serialization format, not a 3D format.
+- Proprietary file formats (×1): not an answer: A generic category, not a named format.
+- Protein Data Bank (×1): not an answer: A molecular structure database and format, not a 3D model format; unsure.
+- Proton (×1): not an answer: Valve's Windows compatibility layer, not a file format.
+- PuTTY (×1): not an answer: An SSH and telnet client, not a file format.
+- PuTTYgen (×1): not an answer: A key generation tool, not a 3D format.
+- Python (×1): not an answer: A programming language, not a file format.
+- QBasic (×1): not an answer: A programming language, not a file format.
+- QCOW (×1): not an answer: A QEMU disk image format, not a 3D format.
+- QCOW2 (×1): not an answer: QCOW2 is a disk image format for virtual machines, not 3D geometry or scene data.
+- QED (×1): not an answer: QED (QEMU Enhanced Disk) is a disk image format, not a 3D format.
+- QEMU (×1): not an answer: QEMU is an emulator and virtualization tool, not a file format.
+- QMG (×1): not an answer: I cannot identify a known 3D model file format by this name.
+- QOI (×1): not an answer: QOI (Quite OK Image) is a 2D image format.
+- QPW (×1): not an answer: QPW is the Quattro Pro for Windows spreadsheet format, not a 3D format.
+- QTCH (×1): not an answer: I cannot identify a known file format by this name.
+- QuArK (×1): not an answer: QuArK (Quake Army Knife) is a map and model editor, not a file format.
+- Quake (×1): not an answer: Quake is a game, though its MDL model format is a separate named format.
+- Quake II (×1): not an answer: Quake II is a game, not a file format.
+- Quake III (×1): not an answer: Quake III is a game, not a file format.
+- Quake III Arena (×1): not an answer: Quake III Arena is a game, not a file format.
+- Quake engine (×1): not an answer: The Quake engine is a game engine, not a named file format.
+- QuarkXPress (×1): not an answer: QuarkXPress is desktop publishing software, not a 3D format.
+- Quattro Pro (×1): not an answer: Quattro Pro is a spreadsheet program, not a 3D format.
+- QuickBASIC (×1): not an answer: QuickBASIC is a programming language and IDE, not a file format.
+- QuickDraw 3D Metafile (×1): **to the Inbox** as QuickDraw 3D Metafile (race): Apple's QuickDraw 3D Metafile (.3DMF) format stores 3D scenes and geometry.
+- QuickTime (×1): not an answer: QuickTime is a multimedia framework and video container, not a 3D model format.
+- Quicken Interchange Format (×1): not an answer: Quicken Interchange Format is for financial data, not 3D.
+- Quite OK Image (×1): not an answer: Quite OK Image is a 2D image format.
+- R (×1): not an answer: R is a programming language, not a 3D format.
+- R3D (×1): not an answer: R3D is RED Digital Cinema's raw video format, not a 3D model format.
+- RA (×1): not an answer: RA is RealAudio, an audio format.
+- RAKU (×1): not an answer: Raku is a programming language, not a file format.
+- RAM (×1): not an answer: RAM is RealAudio metafile or computer memory, neither a 3D format.
+- RAR (×1): not an answer: RAR is a compressed archive format, not a 3D geometry, scene, or animation format.
+- RAY (×1): not an answer: I am not confident that RAY is a named 3D file format, so I am ruling it out.
+- RB (×1): not an answer: RB is the Ruby source file extension, which is not a 3D format.
+- RBXL (×1): **to the Inbox** as RBXL (race): RBXL is Roblox's binary place file, which stores 3D world and scene data.
+- RBXLX (×1): **to the Inbox** as RBXLX (heisenbug): RBXLX is the XML variant of Roblox's place file format, storing 3D scene data.
+- RBXM (×1): **to the Inbox** as RBXM (race): RBXM is Roblox's binary model file format, which stores 3D model instances.
+- RBXMX (×1): **to the Inbox** as RBXMX (heisenbug): RBXMX is the XML variant of Roblox's model file format, storing 3D model instances.
+- RDF container (×1): not an answer: RDF is a semantic web data model, not a 3D file format.
+- RDLEVEL (×1): not an answer: I do not recognise RDLEVEL as a named 3D file format.
+- RDP (×1): not an answer: RDP is the Remote Desktop Protocol, not a 3D file format.
+- RDS (×1): not an answer: RDS usually refers to a database service, not a 3D file format.
+- README (×1): not an answer: README is a plain-text documentation convention, not a 3D file format.
+- REAPER (×1): not an answer: REAPER is a digital audio workstation, not a 3D file format.
+- RED (×1): not an answer: RED refers to a camera or video format, not a 3D model format.
+- REDS (×1): not an answer: REDS is not a recognised 3D file format.
+- RES (×1): not an answer: RES is a generic resource or file extension, not a named 3D format.
+- RESX (×1): not an answer: RESX is the .NET XML resource file format, not a 3D format.
+- REX (×1): not an answer: REX is an audio loop format, not a 3D format.
+- RHEL (×1): not an answer: RHEL is Red Hat Enterprise Linux, an operating system.
+- RIFF (×1): not an answer: RIFF is a generic multimedia container format used for audio and video, not 3D geometry.
+- RIG (×1): not an answer: RIG is a generic term for a skeleton setup, not a named 3D file format.
+- RIS (×1): not an answer: RIS is a bibliographic citation format, not a 3D format.
+- RKA (×1): not an answer: I do not recognise RKA as a named 3D file format.
+- RKT (×1): not an answer: I do not recognise RKT as a named 3D file format.
+- RLE (×1): not an answer: RLE is run-length encoding, a compression method, not a 3D file format.
+- RLL (×1): not an answer: RLL is run-length limited encoding, a data encoding scheme rather than a 3D format.
+- RM (×1): not an answer: RM is a RealMedia audio/video file extension, not a 3D format.
+- RMJ (×1): not an answer: RMJ is a RealJukebox media file, not a 3D format.
+- RNA (×1): not an answer: RNA is a biological molecule, not a 3D model file format.
+- ROM cartridge (×1): not an answer: A ROM cartridge is a hardware medium, not a file format.
+- ROM image (×1): not an answer: A ROM image is a copy of read-only memory contents, not a 3D format.
+- ROOT (×1): not an answer: ROOT is CERN's data analysis framework and file format, not a 3D format.
+- ROQ (×1): not an answer: ROQ is an id Software video format, not a 3D format.
+- RPP (×1): not an answer: RPP is a REAPER project file, not a 3D format.
+- RS (×1): not an answer: RS is not a recognised named 3D format.
+- RSS (×1): not an answer: RSS is a web feed format, not a 3D format.
+- RSTS/E (×1): not an answer: RSTS/E is a DEC operating system, not a file format.
+- RWX (×1): **to the Inbox** as RWX (race): RWX is a named 3D model file format used for rendering geometry and scenes.
+- Racket (×1): not an answer: Racket is a programming language, not a 3D format.
+- Raku (×1): not an answer: Raku is a programming language, not a 3D format.
+- Raku Language (×1): not an answer: Raku Language is a programming language, not a 3D format.
+- Raster or bitmap (×1): not an answer: Raster or bitmap describes an image category, not a named file format.
+- Real Audio Metafile (×1): not an answer: Real Audio Metafile is an audio playlist format, not a 3D format.
+- Real Virtuality (×1): not an answer: Real Virtuality is a game engine, not a file format.
+- RealAudio (×1): not an answer: RealAudio is an audio streaming format, not a 3D format.
+- RealMedia (×1): not an answer: RealMedia is an audio/video container format, not a 3D format.
+- RealPlayer (×1): not an answer: RealPlayer is a media player application, not a file format.
+- Realsoft 3D (×1): not an answer: Realsoft 3D is a 3D modelling application, not a file format.
+- Rebol (×1): not an answer: Rebol is a programming language, not a 3D format.
+- Recovery Partition (×1): not an answer: A recovery partition is a disk region, not a file format.
+- Red (×1): not an answer: Red is a programming language, not a 3D model file format.
+- Red/System (×1): not an answer: Red/System is a systems programming language, not a 3D file format.
+- RefSeq (×1): not an answer: RefSeq is an NCBI nucleotide sequence database, not a 3D file format.
+- Reference management software (×1): not an answer: This is a category of software for citations, not a 3D file format.
+- Reflection seismology (×1): not an answer: This is a geophysical survey method, not a 3D file format.
+- Remote Desktop Protocol (×1): not an answer: RDP is a network protocol, not a 3D file format.
+- RenderMan (×1): not an answer: RenderMan is a rendering interface and renderer, not clearly a named 3D file format, so unsure.
+- RenderWare (×1): not an answer: RenderWare is game engine middleware, not a 3D file format.
+- Renderware (×1): not an answer: RenderWare is game engine middleware, not a 3D file format.
+- Retrieve 4GL (×1): not an answer: Retrieve 4GL is a fourth-generation programming language, not a 3D file format.
+- Revit (×1): not an answer: Revit is Autodesk BIM software, not a named 3D file format.
+- Revizto (×1): not an answer: Revizto is BIM collaboration software, not a 3D file format.
+- Rexx (×1): not an answer: Rexx is a scripting programming language, not a 3D file format.
+- Rhythm Doctor (×1): not an answer: Rhythm Doctor is a video game, not a 3D file format.
+- Roblox Studio (×1): not an answer: Roblox Studio is a game development tool, not a 3D file format.
+- RollerCoaster Tycoon (×1): not an answer: RollerCoaster Tycoon is a video game, not a 3D file format.
+- Ruby (×1): not an answer: Ruby is a programming language, not a 3D file format.
+- Ruby on Rails (×1): not an answer: Ruby on Rails is a web framework, not a 3D file format.
+- Rust (×1): not an answer: Rust is a programming language, not a 3D file format.
+- S/MIME (×1): not an answer: S/MIME is an email security standard, not a 3D file format.
+- S1ES (×1): not an answer: S1ES is not a recognised 3D file format.
+- S3M (×1): not an answer: S3M is ScreamTracker's music module format, not a 3D format.
+- SAM (×1): not an answer: SAM is not a recognised 3D model file format.
+- SAV (×1): not an answer: SAV is a data or save file extension for SPSS and games, not a 3D format.
+- SB (×1): not an answer: SB is not a recognised 3D model file format.
+- SBFRES (×1): **to the Inbox** as SBFRES (heisenbug): Nintendo's Switch binary FRES container, used for 3D models and animations in Switch and Wii U games.
+- SC2 (×1): not an answer: Not a known 3D model format; it is associated with StarCraft II data.
+- SCALA (×1): not an answer: A music tuning format, not a 3D model format.
+- SCI (×1): not an answer: Sierra's game script interpreter, not a 3D model format.
+- SCM (×1): not an answer: A StarCraft map format, not a 3D model format.
+- SCN (×1): not an answer: Not a named 3D model format; the extension is generic and ambiguous.
+- SCP-ECG (×1): not an answer: A medical ECG data format, not a 3D model format.
+- SCPT (×1): not an answer: Not a recognised 3D model format.
+- SCPTD (×1): not an answer: Not a recognised 3D model format.
+- SCR (×1): not an answer: A generic screen or screensaver file, not a 3D model format.
+- SCSKIN (×1): not an answer: Not a recognised 3D model format.
+- SCT (×1): not an answer: Not a recognised 3D model format.
+- SCW (×1): not an answer: Not a recognised 3D model format.
+- SD7 (×1): not an answer: Not a recognised 3D model format.
+- SDC (×1): not an answer: Not a recognised 3D model format.
+- SDD (×1): not an answer: Not a recognised 3D model format.
+- SDL (×1): not an answer: A multimedia library, not a 3D model file format.
+- SDXF (×1): **to the Inbox** as SDXF (heisenbug): Standard Data Exchange Format, a CAD interchange format for geometry data.
+- SEGY (×1): not an answer: A seismic data format, not a 3D model format.
+- SES (×1): not an answer: Not a recognised 3D model format.
+- SF2 (×1): not an answer: SoundFont audio format, not a 3D model format.
+- SF3 (×1): not an answer: Not a recognised 3D model format.
+- SF4 (×1): not an answer: Not a recognised 3D model format.
+- SFD (×1): not an answer: Not a recognised 3D model format.
+- SFF (×1): not an answer: Not a recognised 3D model format.
+- SFK (×1): not an answer: Not a known 3D model file format.
+- SFL (×1): not an answer: Not a known 3D model file format.
+- SG (×1): not an answer: Not a named 3D model file format; 'scene graph' is a data structure, not a file format.
+- SG-1000 (×1): not an answer: A Sega video game console, not a file format.
+- SGI (×1): not an answer: Ambiguous: it names a vendor and an image format (.sgi/.rgb), not a 3D model file format.
+- SGM (×1): not an answer: Not a known 3D model file format.
+- SGML (×1): not an answer: A markup language standard, not a 3D model file format.
+- SGX (×1): not an answer: Not a known 3D model file format.
+- SH (×1): not an answer: A shell script extension, not a 3D model file format.
+- SHF (×1): not an answer: Not a known 3D model file format.
+- SHN (×1): not an answer: A compressed audio format (Shorten), not a 3D model file format.
+- SHOW (×1): not an answer: Not a known 3D model file format.
+- SHTML (×1): not an answer: A server-parsed HTML web page format, not a 3D model file format.
+- SHW (×1): not an answer: Not a known 3D model file format.
+- SIA (×1): not an answer: Not a known 3D model file format.
+- SIGIF (×1): not an answer: Not a known 3D model file format.
+- SISX (×1): not an answer: Not a known 3D model file format.
+- SIT (×1): not an answer: The StuffIt archive format, not a 3D model file format.
+- SKD (×1): not an answer: Not a known 3D model file format; SketchUp uses .skp.
+- SKI (×1): not an answer: Not a known 3D model file format.
+- SKK (×1): not an answer: Not a known 3D model file format.
+- SKM (×1): not an answer: Not a known 3D model file format.
+- SKO (×1): not an answer: Not a known 3D model file format.
+- SKZ (×1): not an answer: Not a known 3D model file format.
+- SLK (×1): not an answer: The SYLK spreadsheet format or a symbolic link, not a 3D model file format.
+- SLN (×1): not an answer: SLN is a Visual Studio solution file, not a 3D model format.
+- SLOP (×1): not an answer: SLOP is not a recognised 3D model format.
+- SLP (×1): not an answer: SLP is not a recognised 3D model format.
+- SMDL (×1): not an answer: SMDL is a music/sequence data format, not 3D geometry.
+- SMI (×1): not an answer: SMI is a subtitle format (SAMI), not a 3D model format.
+- SMK (×1): not an answer: SMK is the Smacker video format, not 3D.
+- SMP (×1): not an answer: SMP is not a recognised 3D model format.
+- SMPTE (×1): not an answer: SMPTE is a timecode standards body, not a file format.
+- SMS (×1): not an answer: SMS is a text messaging or Sega Master System ROM term, not 3D.
+- SND (×1): not an answer: SND is a generic sound file extension, not 3D.
+- SNF (×1): not an answer: SNF is not a recognised 3D model format.
+- SNG (×1): not an answer: SNG is not a recognised 3D model format.
+- SNP (×1): not an answer: SNP is not a recognised 3D model format.
+- SO (×1): not an answer: SO is a shared object library, not a 3D model format.
+- SOL (×1): not an answer: SOL is not a recognised 3D model format.
+- SPC (×1): not an answer: SPC is an SNES audio format, not 3D.
+- SPEF (×1): not an answer: SPEF is not a recognised 3D model format.
+- SPICE (×1): not an answer: SPICE is a circuit simulation netlist format, not 3D.
+- SPIN (×1): not an answer: SPIN is the Parallax Spin programming language, not 3D.
+- SPRITE3 (×1): not an answer: SPRITE3 is not a recognised 3D model format.
+- SPWN (×1): not an answer: SPWN is not a recognised 3D model format.
+- SQ program (×1): not an answer: SQ program is not a recognised 3D model format.
+- SQF (×1): not an answer: SQF is Arma's scripting language, not 3D.
+- SQM (×1): not an answer: SQM is an Arma mission file, not a 3D model format.
+- SRM (×1): not an answer: SRM is not a recognised 3D model format.
+- SSI (×1): not an answer: Server Side Includes is a web scripting mechanism, not a 3D file format.
+- SSPSS (×1): not an answer: Not a recognised file format; it looks like a garbled SPSS reference.
+- STC (×1): not an answer: Not a recognised 3D file format.
+- STI (×1): not an answer: Not a recognised 3D file format.
+- STK (×1): not an answer: Systems Tool Kit is an aerospace simulation software suite, not a 3D file format.
+- STM (×1): not an answer: STM is a tracker music module format, not a 3D file format.
+- STR (×1): not an answer: Not a recognised 3D file format.
+- SVELTE (×1): not an answer: Svelte is a JavaScript UI framework, not a file format.
+- SVG (×1): not an answer: Scalable Vector Graphics is a 2D vector format, not for 3D geometry or scenes.
+- SVI (×1): not an answer: Not a recognised 3D file format.
+- SVP (×1): not an answer: SVP is a video frame-interpolation tool, not a 3D file format.
+- SWF (×1): not an answer: Flash SWF is a 2D vector and animation format, not a 3D format.
+- SWIG (×1): not an answer: SWIG is an interface wrapper generator, not a file format.
+- SXC (×1): not an answer: OpenOffice Calc spreadsheet format, not a 3D format.
+- SXD (×1): not an answer: OpenOffice Draw format, a 2D drawing format, not a 3D format.
+- SXI (×1): not an answer: OpenOffice Impress presentation format, not a 3D format.
+- SXM (×1): not an answer: OpenOffice Math formula format, not a 3D format.
+- SYJS (×1): not an answer: Not a recognised 3D file format.
+- SYLK (×1): not an answer: Symbolic Link is a spreadsheet interchange format, not a 3D format.
+- SYM (×1): not an answer: Not a recognised 3D file format.
+- SYPY (×1): not an answer: Not a recognised 3D file format.
+- SZS (×1): not an answer: SZS is a compressed archive format for Nintendo game data, not a 3D format.
+- Sage Sterling (×1): not an answer: Sage Sterling is an accounting software product, not a file format.
+- Samsung (×1): not an answer: Samsung is a company, not a file format.
+- Scala (×1): not an answer: Scala is a programming language, not a file format.
+- Scheme (×1): not an answer: A programming language, not a 3D file format.
+- Scilab (×1): not an answer: A numerical computing environment, not a 3D file format.
+- Scitex (×1): not an answer: A prepress and imaging company, not a 3D file format.
+- Scratch (×1): not an answer: A visual programming language, not a 3D file format.
+- Scream Tracker (×1): not an answer: A music tracker whose S3M format is for audio modules, not 3D geometry.
+- Scribus (×1): not an answer: Desktop publishing software, not a 3D file format.
+- Secure Shell (×1): not an answer: A network protocol, not a 3D file format.
+- Seed7 (×1): not an answer: A programming language, not a 3D file format.
+- Sega 32X (×1): not an answer: A games console add-on, not a 3D file format.
+- Sega Genesis (×1): not an answer: A games console, not a 3D file format.
+- Semantic file system (×1): not an answer: A file organisation concept, not a named 3D file format.
+- Series 40 (×1): not an answer: A Nokia mobile phone platform, not a 3D file format.
+- Server Normal Format (×1): not an answer: No such 3D file format is known.
+- Shadow (×1): not an answer: Not a named 3D file format.
+- Shapr3D (×1): not an answer: A CAD application, not a named 3D file format.
+- Shell script (×1): not an answer: A script type, not a 3D file format.
+- Shortcut (×1): not an answer: A generic term, not a named 3D file format.
+- Shortcut Alias (×1): not an answer: A macOS file reference, not a 3D file format.
+- Shorten (×1): not an answer: A lossless audio compression format, not 3D geometry.
+- Sibelius (×1): not an answer: Music notation software, not a 3D file format.
+- Sidecar file (×1): not an answer: A general metadata-file pattern, not a named 3D file format.
+- Silicon Graphics (×1): not an answer: A company name, not a 3D file format.
+- Sim City 4 (×1): not an answer: A video game, not a 3D file format.
+- Simplified molecular input line entry specification (×1): not an answer: A chemical notation (SMILES), not 3D geometry or scene data.
+- SketchUp (×1): **to the Inbox** as SketchUp (npe): Its native SKP format stores 3D models and scenes.
+- Sketchup (×1): already added to the Inbox earlier in this run: SketchUp's native .skp files store 3D models and scenes.
+- Smes (×1): not an answer: SMES is a superconducting energy storage concept, not a 3D file format.
+- Snes9x (×1): not an answer: Snes9x is a Super Nintendo emulator, not a file format.
+- SoC (×1): not an answer: SoC means system on chip, a hardware design category.
+- SoftMaker (×1): not an answer: SoftMaker is an office software company.
+- Softimage (×1): not an answer: Softimage is a 3D software product; its XSI format name is not the guess.
+- Solaris (×1): not an answer: Solaris is an operating system.
+- SolidWorks (×1): not an answer: SolidWorks is CAD software, not a named 3D model file format.
+- Solidedge (×1): not an answer: Solid Edge is CAD software, not a named 3D model file format.
+- Sony PlayStation (×1): not an answer: PlayStation is a game console.
+- Sony PlayStation 2 (×1): not an answer: PlayStation 2 is a game console.
+- Sorenson codec (×1): not an answer: Sorenson is a video codec, not a 3D format.
+- Sound Forge (×1): not an answer: Sound Forge is an audio editor.
+- Sound Interface Device (×1): not an answer: Sound Interface Device refers to a sound chip, not a 3D format.
+- Soundblaster (×1): not an answer: Sound Blaster is a sound card line.
+- Source (×1): not an answer: Source is a game engine, and its model files are not a single named format.
+- SpaceClaim (×1): not an answer: SpaceClaim is CAD software.
+- Sparse file (×1): not an answer: A sparse file is a filesystem concept.
+- Speex (×1): not an answer: Speex is an audio codec.
+- Spin (×1): not an answer: Spin is not a 3D model file format.
+- Squirrel (×1): not an answer: Squirrel is a scripting language.
+- Standard Flowgram Format (×1): not an answer: SFF is a sequencing data format, not a 3D format.
+- Standard ML (×1): not an answer: Standard ML is a programming language.
+- Standard Music Description Language (×1): not an answer: SMDL is a music notation format, not a 3D format.
+- Star Wars (×1): not an answer: Star Wars is a media franchise.
+- StarCraft (×1): not an answer: A video game franchise, not a 3D model file format.
+- StarOffice (×1): not an answer: An office productivity suite, not a 3D file format.
+- State Description Language (×1): not an answer: No known 3D model format by this name.
+- Static (×1): not an answer: A generic term, not a named file format.
+- Steam (×1): not an answer: A game distribution platform, not a 3D model format.
+- Steinberg (×1): not an answer: A music software company, not a 3D file format.
+- StepMania (×1): not an answer: A rhythm game engine whose chart files are not 3D model formats.
+- Stockholm format (×1): not an answer: No recognized 3D model format by this name.
+- Stud.io (×1): not an answer: LEGO modeling software; it is a program name, not a clearly named 3D model format.
+- StudioFactory (×1): not an answer: No recognized 3D model format by this name.
+- Sun Microsystems (×1): not an answer: A computer company, not a file format.
+- Super Audio CD (×1): not an answer: An audio disc format, not a 3D model format.
+- Super Famicom (×1): not an answer: A game console, not a file format.
+- Super NES (×1): not an answer: A game console, not a file format.
+- Super Nintendo Entertainment System (×1): not an answer: A game console, not a file format.
+- Survivalcraft (×1): not an answer: A video game, not a file format.
+- Svelte (×1): not an answer: A JavaScript framework, not a 3D file format.
+- Swap file (×1): not an answer: An operating system memory concept, not a 3D file format.
+- Swiss-Prot (×1): not an answer: A protein sequence database, not a 3D file format.
+- Switch (×1): not an answer: A Nintendo console or generic networking device, not a 3D file format.
+- Symbian (×1): not an answer: A mobile operating system, not a 3D file format.
+- Symbolic link (×1): not an answer: A filesystem concept, not a 3D file format.
+- SynFactory (×1): not an answer: An audio synthesizer plugin, not a 3D file format.
+- Synthesizer V Studio (×1): not an answer: Vocal synthesis software, not a 3D file format.
+- System V Release 4 (×1): not an answer: A Unix operating system release, not a 3D file format.
+- System file (×1): not an answer: Generic term for an operating-system file, not a 3D model format.
+- SystemVerilog (×1): not an answer: A hardware description and verification language, not a 3D model format.
+- TAB (×1): not an answer: Not a recognised 3D model file format.
+- TAK (×1): not an answer: A lossless audio compression format, not a 3D model format.
+- TAP (×1): not an answer: A tape or test-result file type, not a 3D model format.
+- TC (×1): not an answer: Not a recognised 3D model file format.
+- TCL (×1): not an answer: A scripting language, not a 3D model format.
+- TDDD (×1): not an answer: Not a recognised file format.
+- TDF (×1): not an answer: Not a recognised 3D model file format.
+- TFM (×1): not an answer: A TeX font metric file, not a 3D model format.
+- TGA (×1): not an answer: Truevision TGA is a raster image format, not a 3D model format.
+- TGAX (×1): not an answer: Not a recognised 3D model file format.
+- TGO (×1): not an answer: Not a recognised 3D model file format.
+- THD (×1): not an answer: Not a recognised 3D model file format.
+- THMX (×1): not an answer: A Microsoft Office theme file, not a 3D model format.
+- TIFF (×1): not an answer: A raster image format, not a 3D model format.
+- TIFF/EP (×1): not an answer: A raster image profile of TIFF, not a 3D model format.
+- TLB (×1): not an answer: A type library file, not a 3D model format.
+- TLF (×1): not an answer: Not a recognised 3D model file format.
+- TMO (×1): not an answer: Not a recognised 3D model file format.
+- TNS (×1): not an answer: Not a recognised 3D model file format.
+- TORCH − CodeTorch Project File (×1): not an answer: A project file for the CodeTorch tool, not a 3D model format.
+- TPL (×1): not an answer: Not a recognised 3D model file format.
+- TRES (×1): not an answer: A Godot text resource file, not a 3D geometry or scene format.
+- TS (×1): not an answer: TypeScript source or an MPEG transport stream, not a 3D model format.
+- TSCN (×1): **to the Inbox** as TSCN (race): Godot's text scene format, which stores 3D nodes, meshes, and scenes.
+- TSV (×1): not an answer: Tab-separated values is a plain-text tabular data format, not 3D.
+- TSX (×1): not an answer: Tiled's tileset XML format is for 2D tile maps, not 3D.
+- TTA (×1): not an answer: Not a recognised 3D model file format.
+- TTF (×1): not an answer: TrueType font format, not 3D geometry or animation.
+- TXM (×1): not an answer: Not a recognised 3D model file format.
+- TZX (×1): not an answer: ZX Spectrum tape image format, not 3D.
+- Tab-Separated Values (×1): not an answer: Plain-text tabular data format, not 3D.
+- Tab-separated values (×1): not an answer: Plain-text tabular data format, not 3D.
+- Tcl (×1): not an answer: A scripting language, not a file format.
+- TeX font metric (×1): not an answer: TFM font metric files describe 2D typesetting fonts, not 3D.
+- Team Fortress 2 (×1): not an answer: A video game, not a file format.
+- Team Salvato (×1): not an answer: Not a recognised 3D model file format.
+- Temporary file (×1): not an answer: A generic concept, not a named format.
+- Temporary folder (×1): not an answer: A directory concept, not a file format.
+- Terminal Reality (×1): not an answer: A game developer company, not a file format.
+- Texinfo (×1): not an answer: GNU documentation format, not 3D.
+- The Powder Toy (×1): not an answer: A physics sandbox game, not a file format.
+- The Sims 2 (×1): not an answer: A video game, not a file format.
+- The Systems Biology Markup Language (×1): not an answer: SBML is an XML format for biological models, not 3D.
+- ThinkFree (×1): not an answer: An office software suite, not a file format.
+- This list may not reflect recent changes (×1): not an answer: A phrase, not a file format.
+- Titanfall (×1): not an answer: A video game, not a file format.
+- Titanfall 2 (×1): not an answer: A video game, not a file format.
+- TomTom (×1): not an answer: A navigation device company, not a file format.
+- TopoJSON (×1): not an answer: A JSON format for 2D geographic topology, not 3D geometry, scenes, or animation.
+- Torque Game Engine (×1): not an answer: A game engine, not a file format; its model formats (DTS, DSQ) are the actual answers.
+- Touchstone (×1): not an answer: An electronics S-parameter data file format with no 3D content.
+- TrackMania (×1): not an answer: A racing video game, not a file format.
+- TrackMania Turbo (×1): not an answer: A racing video game, not a file format.
+- Tracker (×1): not an answer: A music module tracker, which stores audio sequences, not 3D data.
+- Trackmania (×1): not an answer: A racing video game, not a file format.
+- Transistor (×1): not an answer: A hardware component, not a file format.
+- Transmission (×1): not an answer: A BitTorrent client, not a file format.
+- TrueCrypt (×1): not an answer: A disk encryption tool, not a 3D file format.
+- TrueType (×1): not an answer: A font format, not a 3D format.
+- Truevision (×1): not an answer: A company whose TGA image format is 2D raster, not 3D.
+- Turbo Pascal (×1): not an answer: A programming language and IDE, not a file format.
+- TurboCAD (×1): not an answer: A CAD software product, not a named file format.
+- TurboGrafx-16/PC Engine (×1): not an answer: A video game console, not a file format.
+- TurboTax (×1): not an answer: A tax preparation software product, not a file format.
+- TypeScript (×1): not an answer: A programming language, not a 3D file format.
+- Types (×1): not an answer: Not a named file format; a generic term.
+- U (×1): not an answer: Not a recognisable file format.
+- UASSET (×1): **to the Inbox** as UASSET (leak): Unreal Engine's asset container, which stores 3D meshes, skeletons, and animations.
+- UAX (×1): not an answer: An Unreal Engine audio package format, not 3D data.
+- UBJSON (×1): not an answer: A general binary JSON data format with no 3D purpose.
+- UMAP (×1): **to the Inbox** as UMAP (race): Unreal Engine's level file that stores scene contents, so it counts as a named scene format.
+- UMD (×1): not an answer: The PSP's optical disc image format, not 3D.
+- UMTS (×1): not an answer: A cellular telecommunications standard, not a file format.
+- UMX (×1): not an answer: Unreal Engine music package format, not a 3D geometry or scene format.
+- UNI (×1): not an answer: Not a recognised 3D model format.
+- UNR (×1): **to the Inbox** as UNR (race): Unreal Engine 1 map/level file format that stores level geometry and scene data.
+- UP − Pocket Up project (×1): not an answer: Not a named 3D file format.
+- UPF (×1): not an answer: Not a 3D model format.
+- UPK (×1): **to the Inbox** as UPK (race): Unreal Engine package format that stores assets including meshes and scene data.
+- URL (×1): not an answer: A web address format, not a 3D file format.
+- USLD (×1): not an answer: Not a recognised 3D model format.
+- UST (×1): not an answer: UTAU singing voice sequence format, not 3D.
+- USTX (×1): not an answer: OpenUtau singing project format, not 3D.
+- USX (×1): not an answer: Unsure of a named 3D format by this name, so not counted.
+- UT3 (×1): not an answer: Unreal Tournament 3 is a game, not a file format.
+- UTX (×1): not an answer: Unreal texture package format, not 3D geometry or scenes.
+- Ubisoft Montpellier (×1): not an answer: A game studio, not a file format.
+- Ubisoft Montreal (×1): not an answer: A game studio, not a file format.
+- Unicode (×1): not an answer: A text encoding standard, not a 3D file format.
+- Unified Font Object (×1): not an answer: A font format, not a 3D file format.
+- Uniform Office Format (×1): not an answer: An office document format, not 3D.
+- Universal 3D (×1): **to the Inbox** as Universal 3D (leak): U3D (ECMA-363) is a named 3D model and scene format.
+- Universal Data Link (×1): not an answer: Not a recognised 3D model format.
+- University of California (×1): not an answer: An institution, not a file format.
+- Unix (×1): not an answer: An operating system, not a 3D file format.
+- Unix-like (×1): not an answer: An operating system family, not a 3D file format.
+- Unreal (×1): not an answer: A game engine name, not a specific 3D file format.
+- Unreal Engine (×1): not an answer: A game engine, not a 3D file format.
+- Unreal Tournament (×1): not an answer: It is a video game franchise, not a 3D model file format.
+- Unreal Tournament 2003 (×1): not an answer: It is a video game, not a 3D model file format.
+- Unreal Tournament 2004 (×1): not an answer: It is a video game, not a 3D model file format.
+- Unreal Tournament 3 (×1): not an answer: It is a video game, not a 3D model file format.
+- Utah State University (×1): not an answer: It is a university, not a file format.
+- Utau (×1): not an answer: It is voice synthesis software, not a 3D file format.
+- V5BLOCKS − VEXcode V5 Project File (×1): not an answer: It is a robotics programming project file, not a 3D file format.
+- VAC (×1): not an answer: It does not name a known 3D model file format.
+- VAP (×1): not an answer: It does not name a known 3D model file format.
+- VB (×1): not an answer: It is an abbreviation for Visual Basic, a programming language, not a 3D file format.
+- VBG (×1): not an answer: It does not name a known 3D model file format.
+- VBOX (×1): not an answer: It is a GPS data logging format, not a 3D model file format.
+- VBP (×1): not an answer: It is a Visual Basic project file, not a 3D model file format.
+- VBPROJ (×1): not an answer: It is a Visual Basic project file, not a 3D model file format.
+- VBS (×1): not an answer: It is a VBScript script file, not a 3D model file format.
+- VBScript (×1): not an answer: It is a scripting language, not a 3D model file format.
+- VBX (×1): not an answer: It is a Visual Basic control file, not a 3D model file format.
+- VC (×1): not an answer: It is an abbreviation for Visual C++ or venture capital, not a 3D file format.
+- VCLS (×1): not an answer: It does not name a known 3D model file format.
+- VCPROJ (×1): not an answer: It is a Visual C++ project file, not a 3D model file format.
+- VDI (×1): not an answer: It is the VirtualBox disk image format, not a 3D model file format.
+- VDPROJ (×1): not an answer: It is a Visual Studio deployment project file, not a 3D model file format.
+- VEC (×1): not an answer: It does not name a known 3D model file format.
+- VEXcode V5 (×1): not an answer: It is a robotics programming environment, not a 3D file format.
+- VFD (×1): not an answer: It does not name a known 3D model file format.
+- VGM (×1): not an answer: Video game music audio format, not a 3D format.
+- VHDL (×1): not an answer: Hardware description language, not a 3D format.
+- VI (×1): not an answer: Text editor, not a 3D format.
+- VIM (×1): not an answer: Text editor, not a 3D format.
+- VMC (×1): not an answer: Motion-capture network protocol, not a stored 3D file format, and unsure.
+- VMDK (×1): not an answer: VMware virtual disk image format, not 3D data.
+- VMEM (×1): not an answer: VMware memory snapshot file, not 3D data.
+- VMF (×1): **to the Inbox** as VMF (race): Valve Map Format (Hammer) stores level geometry and entities, a scene-style 3D format, though it is map-oriented rather than a model format.
+- VMO (×1): not an answer: No known 3D file format by this name; unsure.
+- VMSD (×1): not an answer: VMware snapshot metadata file, not 3D data.
+- VMSN (×1): not an answer: VMware snapshot state file, not 3D data.
+- VMSS (×1): not an answer: VMware suspended state file, not 3D data.
+- VMT (×1): not an answer: Valve material definition file, not geometry, scene, or animation data.
+- VMTM (×1): not an answer: No known 3D file format by this name; unsure.
+- VMX (×1): not an answer: VMware virtual machine configuration file, not 3D data.
+- VMXF (×1): not an answer: No known 3D file format by this name; unsure.
+- VMware (×1): not an answer: Company and product name, not a file format.
+- VPJ (×1): not an answer: No known 3D file format by this name; unsure.
+- VPK (×1): not an answer: Valve package archive container, not a 3D format in itself.
+- VPR (×1): not an answer: No known 3D file format by this name; unsure.
+- VPROJ (×1): not an answer: Project file format for software tools, not 3D data.
+- VQF (×1): not an answer: Audio compression format, not 3D data.
+- VRBLOCKS − VEXcode VR Project File (×1): not an answer: VEXcode VR block-programming project file, not a 3D format.
+- VRML97 (×1): **to the Inbox** as VRML97 (leak): VRML 97 (ISO/IEC 14772-1) is a named 3D scene and geometry file format.
+- VSD (×1): not an answer: Microsoft Visio drawing format, not 3D data.
+- VSDC Free Video Editor (×1): not an answer: A video editing application, not a 3D file format.
+- VSO (×1): not an answer: Not a recognised 3D geometry, scene, or animation format.
+- VSQ (×1): not an answer: A Vocaloid singing-synthesis score format, not a 3D format.
+- VSQX (×1): not an answer: An XML Vocaloid score format, not a 3D format.
+- VSV (×1): not an answer: Not a recognised 3D format, and I am unsure of its meaning.
+- VTF (×1): not an answer: Valve Texture Format stores textures, not 3D geometry, scenes, or animation.
+- VUD (×1): not an answer: Not a recognised 3D format.
+- VVVVVV (×1): not an answer: A 2D platform video game, not a file format.
+- VWX (×1): not an answer: Vectorworks design file extension, but I am unsure it is a standard 3D format, so not counted.
+- Valve (×1): not an answer: A game company, not a file format.
+- Vanquish (×1): not an answer: A video game, not a file format.
+- VariCAD (×1): not an answer: A CAD software product, not a named file format.
+- Variant Call Format (×1): not an answer: A genomics data format, not for 3D data.
+- Vector graphics (×1): not an answer: A general concept, not a named file format.
+- Vectorworks (×1): not an answer: A design software product, not a file format.
+- Vectrex (×1): not an answer: A video game console.
+- Ventura Publisher (×1): not an answer: A desktop publishing program.
+- VeraCrypt (×1): not an answer: A disk encryption tool.
+- Verilog (×1): not an answer: A hardware description language, not a 3D format.
+- Video CD (×1): not an answer: A video disc format, not for 3D data.
+- VideoPad (×1): not an answer: A video editing application.
+- Virtual Boy (×1): not an answer: A video game console.
+- Virtual Server (×1): not an answer: A virtualisation product, not a file format.
+- VirtualBox (×1): not an answer: A virtualisation product, not a file format.
+- Visual Basic (×1): not an answer: A programming language, not a 3D format.
+- Visual C++ (×1): not an answer: An IDE and compiler, not a 3D file format.
+- Visual Studio (×1): not an answer: An IDE, not a 3D file format.
+- Visual Studio Code (×1): not an answer: A code editor, not a 3D file format.
+- Vocaloid (×1): not an answer: A singing voice synthesizer, not a file format.
+- Vue.js (×1): not an answer: A JavaScript framework, not a file format.
+- WAD (×1): not an answer: Doom's level and asset container format, not a 3D model format.
+- WAR (×1): not an answer: Java web application archive format, not a 3D format.
+- WASM (×1): not an answer: A binary code format for the web, not a 3D model format.
+- WAT (×1): not an answer: The text form of WebAssembly, not a 3D model format.
+- WATCH (×1): not an answer: Not a file format for 3D data.
+- WAV (×1): not an answer: An audio file format, not a 3D format.
+- WBFS (×1): not an answer: A Wii disc image format, not a 3D format.
+- WFDB (×1): not an answer: A waveform database format for physiological signals, not 3D.
+- WFP (×1): not an answer: Not a recognised 3D model file format.
+- WIM (×1): not an answer: Windows Imaging Format for disk images, not 3D.
+- WIN (×1): not an answer: Not a named 3D model file format.
+- WINGS (×1): **to the Inbox** as WINGS 3D (heisenbug): The WINGS 3D modeler saves its scenes in its own .wings file format.
+- WK1 (×1): not an answer: A Lotus 1-2-3 spreadsheet format, not 3D.
+- WK3 (×1): not an answer: A Lotus 1-2-3 spreadsheet format, not 3D.
+- WK4 (×1): not an answer: A Lotus 1-2-3 spreadsheet format, not 3D.
+- WKS (×1): not an answer: A spreadsheet format from Lotus and Works, not 3D.
+- WLMP (×1): not an answer: A Windows Live Movie Maker project format, not 3D.
+- WMA (×1): not an answer: An audio format, not 3D.
+- WMB (×1): not an answer: Unsure of a recognised 3D format by this name.
+- WMF (×1): not an answer: Windows Metafile, a 2D vector graphics format, not 3D.
+- WMV (×1): not an answer: Windows Media Video is a video container, not a 3D geometry, scene, or animation format.
+- WOFF (×1): not an answer: WOFF is a web font format.
+- WQ1 (×1): not an answer: Not a recognised 3D format.
+- WRAP (×1): not an answer: Not a recognised 3D format; WRAP is not a named file format for 3D data.
+- WRZ (×1): not an answer: Not a recognised 3D format.
+- WS (×1): not an answer: WordStar document format, not 3D.
+- WSC (×1): not an answer: Not a recognised 3D format.
+- WTA (×1): not an answer: Not a recognised 3D format.
+- WTP (×1): not an answer: Not a recognised 3D format.
+- WTV (×1): not an answer: Windows Recorded TV format, a video format.
+- WV (×1): not an answer: WV is the WavPack file extension, an audio format.
+- Watchout (×1): not an answer: Watchout is multimedia show-control software, not a 3D file format.
+- WavPack (×1): not an answer: WavPack is an audio compression format.
+- Waveform viewer (×1): not an answer: A waveform viewer is a debugging tool for signal traces, not a 3D file format.
+- Wavefront .obj file (×1): the model's name 'Wavefront OBJ' is already in the bank: OBJ is a widely used text-based 3D geometry format from Wavefront Technologies.
+- Web Archive (×1): not an answer: Web Archive (MHTML or .webarchive) stores web pages, not 3D data.
+- Web Open Font Format (×1): not an answer: This is the expansion of WOFF, a web font format.
+- Web application (×1): not an answer: A web application is a kind of software, not a file format.
+- Web template (×1): not an answer: A web template is a page-layout file, not a 3D format.
+- WebAssembly (×1): not an answer: WebAssembly is a binary code format for the web, not a 3D model format.
+- WebM (×1): not an answer: WebM is a video container format.
+- WebP (×1): not an answer: WebP is an image format.
+- Wii (×1): not an answer: Wii is a game console, not a file format.
+- WiiU (×1): not an answer: Wii U is a game console, not a file format.
+- WinRAR (×1): not an answer: WinRAR is an archiver tool, not a 3D file format.
+- Windows (×1): not an answer: Operating system, not a 3D model file format.
+- Windows File Explorer (×1): not an answer: File manager application, not a file format.
+- Windows Fundamentals for Legacy PC (×1): not an answer: Training course and Windows component, not a 3D file format.
+- Windows Live Movie Maker (×1): not an answer: Video editing application, not a 3D file format.
+- Windows Media (×1): not an answer: Multimedia technology family, not a 3D file format.
+- Windows Media Audio (×1): not an answer: Audio codec and format, not 3D geometry data.
+- Windows Media Center (×1): not an answer: Media center software, not a file format.
+- Windows Media Video (×1): not an answer: Video codec and format, not 3D geometry data.
+- Windows Movie Maker (×1): not an answer: Video editing application, not a 3D file format.
+- Windows Phone (×1): not an answer: Mobile operating system, not a file format.
+- Windows Phone package (×1): not an answer: App installation package, not a 3D model format.
+- Windows PowerShell (×1): not an answer: Command shell and scripting language, not a file format.
+- Windows Vista (×1): not an answer: Operating system release, not a file format.
+- Windows XP Media Center Edition (×1): not an answer: Operating system edition, not a file format.
+- Wings3D (×1): not an answer: 3D modelling application, not a file format.
+- WonderSwan (×1): not an answer: Handheld game console, not a file format.
+- WonderSwan Color (×1): not an answer: Handheld game console, not a file format.
+- WordPerfect (×1): not an answer: Word processor whose documents are not 3D data.
+- Workstation (×1): not an answer: Computer class or product, not a file format.
+- Write (×1): not an answer: Basic Windows word processor, not a 3D format.
+- X (×1): the model's name 'DirectX .x' is already in the bank: The DirectX .x format stores 3D meshes, scenes, and animation data.
+- X Window System (×1): not an answer: Windowing system for Unix-like systems, not a file format.
+- X.509 (×1): not an answer: Certificate and public key standard, not 3D data.
+- XAR (×1): not an answer: Archive file format, not used for 3D geometry or animation.
+- XBM (×1): not an answer: X BitMap is a 2D monochrome image format.
+- XCOFF (×1): not an answer: An executable and object file format for IBM AIX, not 3D data.
+- XDF (×1): not an answer: Not a 3D format; it refers to engine calibration or document-exchange files.
+- XLF (×1): not an answer: Not a 3D format; it is an IBM Fortran compiler name or a spreadsheet-related extension.
+- XLK (×1): not an answer: A spreadsheet backup file extension, not 3D.
+- XLR (×1): not an answer: A spreadsheet-related file extension, not 3D.
+- XLS (×1): not an answer: The legacy Excel spreadsheet format, not 3D.
+- XLSB (×1): not an answer: The binary Excel spreadsheet format, not 3D.
+- XLSM (×1): not an answer: The macro-enabled Excel spreadsheet format, not 3D.
+- XLT (×1): not an answer: The legacy Excel template format, not 3D.
+- XLTM (×1): not an answer: The macro-enabled Excel template format, not 3D.
+- XLW (×1): not an answer: A legacy Excel workspace format, not 3D.
+- XM (×1): not an answer: The FastTracker II music module format, not 3D.
+- XML Style Sheet (×1): not an answer: A generic term for XSL/CSS-style XML styling, not a 3D format.
+- XPI (×1): not an answer: The Firefox extension package format, not 3D.
+- XPL (×1): not an answer: Not a recognised 3D format.
+- XPM (×1): not an answer: The X PixMap 2D image format, not 3D.
+- XProc (×1): not an answer: The XML Pipeline Language, not a 3D format.
+- XQ (×1): not an answer: Not a recognised 3D format.
+- XQuery (×1): not an answer: A query language for XML data, not a 3D format.
+- XSF (×1): not an answer: Not a recognised 3D format.
+- XSL (×1): not an answer: The XML stylesheet language family, not a 3D format.
+- XSL-FO (×1): not an answer: The XSL Formatting Objects language for page layout, not 3D.
+- XSLT (×1): not an answer: The XML transformation language, not a 3D format.
+- XSPF (×1): not an answer: The XML Shareable Playlist Format for audio, not 3D.
+- XV0 (×1): not an answer: Not a recognised 3D format.
+- XVL (×1): **to the Inbox** as XVL (heisenbug): XVL is a 3D visualization format from Lattice Technology for lightweight 3D models and CAD data.
+- Xara (×1): not an answer: Xara is a vector graphics and design software family, not a 3D model format.
+- Xbox (×1): not an answer: Xbox is a video game console brand.
+- Xbox 360 (×1): not an answer: Xbox 360 is a video game console.
+- Xcode (×1): not an answer: Xcode is Apple's IDE, not a file format.
+- Y (×1): not an answer: Y is not a named 3D model format.
+- YAML (×1): not an answer: YAML is a general data serialization format, not a 3D geometry format.
+- YAODL (×1): not an answer: No recognized 3D model format by this name is known.
+- YM (×1): not an answer: YM is a chiptune music file format.
+- YM2149 (×1): not an answer: YM2149 is a sound chip, not a file format.
+- YM2612 (×1): not an answer: YM2612 is a sound chip used in the Sega Genesis, not a file format.
+- YNI (×1): not an answer: No recognized 3D model format by this name is known.
+- YUV (×1): not an answer: YUV is a color encoding scheme, not a 3D model format.
+- Yet Another Markup Language (×1): not an answer: YAML is a data serialization format, not a 3D model format.
+- You Need a Budget (×1): not an answer: You Need a Budget is personal finance software.
+- Z-machine (×1): not an answer: The Z-machine is a virtual machine for interactive fiction.
+- Z80 (×1): not an answer: Z80 is a microprocessor.
+- ZBMX (×1): not an answer: No recognized 3D model format by this name is known.
+- ZED (×1): not an answer: Zed is a code editor, not a 3D model format.
+- ZIM (×1): not an answer: ZIM is a offline web content archive format, not a 3D model format.
+- ZIP (×1): not an answer: ZIP is a general archive and compression format, not a 3D model format.
+- ZONE (×1): not an answer: ZONE is not a recognized 3D model format.
+- ZPL (×1): not an answer: ZPL is a printer command language for labels.
+- ZSNES (×1): not an answer: ZSNES is a Super Nintendo emulator.
+- ZST (×1): not an answer: ZST refers to Zstandard compression, not a 3D model format.
+- ZVF (×1): not an answer: Not a 3D model format I can identify with confidence.
+- ZX Spectrum (×1): not an answer: A home computer, not a file format.
+- Zebra Technologies (×1): not an answer: A company, not a file format.
+- Zero-byte file (×1): not an answer: A file with no contents, not a named format.
+- Zmodeler (×1): not an answer: Unsure whether it is a named 3D file format rather than a modeling tool.
+- Zone file (×1): not an answer: A DNS configuration file, not 3D geometry.
+- Zstd (×1): not an answer: A general-purpose compression format, not 3D data.
+- aMSN (×1): not an answer: An MSN Messenger client, not a file format.
+- buildingSMART (×1): not an answer: An standards organisation; it maintains IFC but is not itself a format.
+- compressed Degas picture files (×1): not an answer: Degas files are 2D bitmap images, not 3D data.
+- dBase (×1): not an answer: A database system and file format, not 3D.
+- eXperimental Computing Facility (×1): not an answer: A hacker group, not a file format.
+- iMovie (×1): not an answer: A video editing app, not a 3D format.
+- iOS (×1): not an answer: An operating system, not a file format.
+- iPadOS (×1): not an answer: An operating system, not a file format.
+- iPod (×1): not an answer: A hardware device, not a file format.
+- iPod games (×1): not an answer: Games for a device, not a file format.
+- legacy 3D Studio (×1): the model's name '3DS' is already in the bank: The 3D Studio .3DS format is a long-standing named format for 3D meshes and scenes.
+- mIRC (×1): not an answer: An IRC chat client, not a file format.
+- macOS (×1): not an answer: An operating system, not a file format.
+- n-Track Studio (×1): not an answer: A digital audio workstation, not a 3D format.
+- nSignE (×1): not an answer: Not a 3D model format I can identify.
+- qBittorrent (×1): not an answer: A BitTorrent client, not a file format.
+- tvOS (×1): not an answer: An operating system, not a file format.
+- uTorrent (×1): not an answer: A BitTorrent client, not a file format.
+- uncompressed Degas picture files (×1): not an answer: Degas is an Atari ST 2D raster image format, not a 3D geometry, scene, or animation format.
+- visionOS (×1): not an answer: visionOS is an operating system from Apple, not a 3D model file format.
+- waJournal (×1): not an answer: waJournal is not a known 3D model file format.
+- watchOS (×1): not an answer: watchOS is an operating system from Apple, not a 3D model file format.
+- xDT (×1): not an answer: xDT is not a recognised 3D model file format; the DirectX .x format is a different name.

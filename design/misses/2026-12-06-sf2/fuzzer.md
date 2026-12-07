@@ -1,0 +1,320 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## fuzzer · Name a fuzzer
+- @HexHive · ×1
+- @kuggofficial · ×1
+- @mboehme · ×1
+- @pasi_s7 · ×1
+- @strongcourage · ×1
+- @thuanpv · ×1
+- @yaohway · ×1
+- ACTOR · ×1
+- AFL Fuzzer · ×1
+- AFL-Workshop · ×1
+- AFL-abiondo · ×1
+- AHA-Fuzz · ×1
+- Abiondo · ×1
+- About · ×1
+- Actions · ×1
+- Activity · ×1
+- Ada Logics · ×1
+- All Features · ×1
+- AngoraFuzzer · ×1
+- Anti-Fuzzing · ×1
+- AntiFuzz · ×1
+- Awesome-AFL · ×1
+- Awesome-Fuzzing · ×1
+- BFF from CERT · ×1
+- BFuzz · ×1
+- Blog · ×1
+- Books · ×1
+- Branches · ×1
+- Browser Fuzzing · ×1
+- BuzzBee · ×1
+- CC0-1.0 license · ×1
+- Capstone · ×1
+- Cascade · ×1
+- Certifications · ×1
+- Changelog · ×1
+- ChatAFL · ×1
+- Choronzon · ×1
+- Cloud Fuzzers · ×1
+- Cloudfuzzer · ×1
+- ClusterFuzzer · ×1
+- Code · ×1
+- CodeAlchemist · ×1
+- CollAFL · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Contributing · ×1
+- Contributing.md · ×1
+- CorbFuzz · ×1
+- CountDown · ×1
+- Courses · ×1
+- Courses Free · ×1
+- DARWIN · ×1
+- DIFUZE · ×1
+- DIFUZZRTL · ×1
+- DR.FUZZ · ×1
+- DeepGo · ×1
+- DerbyCon 2016 · ×1
+- DifuzzRTL · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dongdongshe · ×1
+- Drifuzz · ×1
+- Driller · ×1
+- EL3XIR · ×1
+- EnFuzz · ×1
+- Enterprises · ×1
+- Essential Tools · ×1
+- Evan's Debugger · ×1
+- FANS · ×1
+- FExM · ×1
+- FREEDOM · ×1
+- FUZZUER · ×1
+- Fluffy · ×1
+- FoRTE-Research · ×1
+- Fork 843 · ×1
+- Free · ×1
+- FreeDom · ×1
+- Fuzz Theory · ×1
+- FuzzFactory · ×1
+- FuzzGen · ×1
+- FuzzJIT · ×1
+- FuzzNG · ×1
+- FuzzOrigin · ×1
+- FuzzUSB · ×1
+- Fuzzgoat · ×1
+- Fuzzification · ×1
+- Fuzzinator · ×1
+- Fuzzing · ×1
+- Fuzzing 101 · ×1
+- Fuzzing Corpus · ×1
+- Fuzzing ImageIO · ×1
+- Fuzzing Papers · ×1
+- Fuzzing sockets · ×1
+- Fuzzing-101 · ×1
+- Fuzzit · ×1
+- Fuzzle · ×1
+- Fuzzotron · ×1
+- G2FUZZ · ×1
+- GDB · ×1
+- GREYONE · ×1
+- GenHuzz · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- GraphFuzz · ×1
+- Gray Hat Python · ×1
+- Grizzly · ×1
+- HFL · ×1
+- HYPER-CUBE · ×1
+- Hawkeye · ×1
+- Healthcare · ×1
+- Hodor Fuzzer · ×1
+- Hoedur · ×1
+- Hopper · ×1
+- Hydra · ×1
+- HyperPill · ×1
+- IDA Pro · ×1
+- IDFuzz · ×1
+- IJON · ×1
+- ILF · ×1
+- IMF · ×1
+- InsTrim · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues · ×1
+- Issues 1 · ×1
+- IvySyn · ×1
+- Jackalope · ×1
+- Janus · ×1
+- KRACE · ×1
+- KernelFuzzer · ×1
+- KextFuzz · ×1
+- Krace · ×1
+- LICENSE · ×1
+- LOKI · ×1
+- Learn&Fuzz · ×1
+- MALintent · ×1
+- MC^2 · ×1
+- MEUZZ · ×1
+- MINER · ×1
+- MOCK · ×1
+- Manage cookies · ×1
+- ManuFuzzer · ×1
+- Manufacturing · ×1
+- Matryoshka · ×1
+- MiniFuzz · ×1
+- Mona.py · ×1
+- Moneta · ×1
+- MorFuzz · ×1
+- MozPeach · ×1
+- Mutiny · ×1
+- NTFuzz · ×1
+- NYU Poly · ×1
+- Name · ×1
+- Nightmare · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OSmart · ×1
+- OllyDbg · ×1
+- PANDA · ×1
+- PATA · ×1
+- PEDA · ×1
+- PGFUZZ · ×1
+- Paid · ×1
+- Papers · ×1
+- ParmeSan · ×1
+- Parmesan · ×1
+- Partners · ×1
+- PeriScope · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pulsar · ×1
+- QIRA · ×1
+- QSYM · ×1
+- QSym · ×1
+- QuickFuzz · ×1
+- README · ×1
+- README.md · ×1
+- README_ch.md · ×1
+- REST-ler · ×1
+- RGFuzz · ×1
+- RUB-SysSec · ×1
+- RVISmith · ×1
+- Radare2 · ×1
+- Razzer · ×1
+- Readme · ×1
+- Rehepapp · ×1
+- Reload · ×1
+- ResolverFuzz · ×1
+- Resource center · ×1
+- RestTestGen · ×1
+- SAGE · ×1
+- SATURN · ×1
+- SDFuzz · ×1
+- SGFuzz · ×1
+- SMT-LIB · ×1
+- SQLRight · ×1
+- Samclass.info · ×1
+- Savior · ×1
+- Security · ×1
+- SegFuzz · ×1
+- SharpFuzz · ×1
+- Sign up · ×1
+- Signal Labs · ×1
+- Skip to content · ×1
+- Skyfire · ×1
+- Sloth · ×1
+- SoK · ×1
+- SpecFuzz · ×1
+- Star 6k · ×1
+- Startups · ×1
+- StateFuzz · ×1
+- Status · ×1
+- SyzDirect · ×1
+- SyzGen · ×1
+- SyzSpec · ×1
+- SyzTrust · ×1
+- T-Fuzz · ×1
+- TEFuzz · ×1
+- Tags · ×1
+- Taint Analysis · ×1
+- Talks · ×1
+- Terms · ×1
+- Tim Strazzere · ×1
+- Titan · ×1
+- Tools · ×1
+- TrailOfBits · ×1
+- Training · ×1
+- Transynther · ×1
+- Trending repos · ×1
+- Tribble · ×1
+- Trust Center · ×1
+- Tutorial · ×1
+- UnTracer-AFL · ×1
+- Unicorefuzz · ×1
+- V-SHUTTLE · ×1
+- VIDEZZO · ×1
+- VUSEC · ×1
+- Valgrind · ×1
+- ViDeZZo · ×1
+- Videos · ×1
+- View all files · ×1
+- VirtFuzz · ×1
+- WINNIE · ×1
+- WebGL Fuzzer · ×1
+- Weizz-Fuzzer · ×1
+- Why GitHub · ×1
+- Windbg · ×1
+- Witcher · ×1
+- WuppieFuzz · ×1
+- Z3 · ×1
+- afl-dynamorio · ×1
+- afl-dyninst · ×1
+- afl-pin · ×1
+- afl-sensitive · ×1
+- afl-unicorn · ×1
+- afl_2_52_b · ×1
+- afl_qemu · ×1
+- afl_virginmap · ×1
+- aflcc · ×1
+- ansvif · ×1
+- awesome · ×1
+- awesome-fuzzing · ×1
+- awesome-list · ×1
+- binnavi · ×1
+- binspector · ×1
+- cifuzz · ×1
+- contributing.md · ×1
+- coverage · ×1
+- darwin · ×1
+- eFuzz · ×1
+- eclipser_new · ×1
+- fast-check · ×1
+- fuzz-testing · ×1
+- fuzzbench · ×1
+- fuzzing · ×1
+- gavz · ×1
+- githooks · ×1
+- gitignore · ×1
+- glibfuzzer · ×1
+- google · ×1
+- gramfuzz · ×1
+- honggfuzz_qemu · ×1
+- jksecurity · ×1
+- julieeen · ×1
+- kfetch-toolkit · ×1
+- klee · ×1
+- kleefl · ×1
+- lafintel · ×1
+- ltrace · ×1
+- mdhicks2@vt.edu · ×1
+- moflow · ×1
+- netafl · ×1
+- oss@fuzzit.dev · ×1
+- package.json · ×1
+- pnpm-lock.yaml · ×1
+- pythia_bb · ×1
+- rage_fuzzer · ×1
+- rmadair · ×1
+- s4n7h0 · ×1
+- secfigo · ×1
+- snagy2@vt.edu · ×1
+- strace · ×1
+- symcc_afl · ×1
+- symsan · ×1
+- test_fuzzers.py · ×1
+- test_utils.py · ×1
+- token_level · ×1
+- travis.yml · ×1
+- utils.py · ×1
+- vulnserver · ×1
+- weizz_qemu · ×1
+- x64dbg · ×1
+- zhunki · ×1

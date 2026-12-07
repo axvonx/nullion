@@ -66,11 +66,8 @@ id: unix-signal · domain: os-systems · status: approved
 - SIGSAK | secure attention key (auto)
 - SIGINFO (auto)
 - SIGLWP | LWP (auto)
+- SIGXRES (auto)
 
 ## Bit Flip
 - SIGDANGER
   note: On AIX, the kernel sends SIGDANGER to warn processes that paging space is running low, before it starts killing processes with SIGKILL to free memory.
-
-## Inbox
-- SIGPRIO (suggested: heisenbug)
-- SIGXRES (suggested: heisenbug)

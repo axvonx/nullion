@@ -1,0 +1,73 @@
+# Missed-guess triage: graphics-api.md (2026-12-06)
+
+## graphics-api · Name a graphics API
+
+- 3D engines (×1): not an answer: A category of software, not a named programming interface.
+- A-Frame (×1): not an answer: A declarative VR framework built on three.js, not a GPU command interface of its own.
+- APIs (×1): not an answer: A generic term, not a named interface.
+- ARToolKit (×1): not an answer: An augmented-reality tracking library, not a GPU rendering or compute API.
+- Allegro (×1): not an answer: A general cross-platform game library; unsure it qualifies as a graphics API.
+- ArkGraphics 3D (×1): not an answer: I cannot identify a real graphics API by this name.
+- BRender (×1): **to the Inbox** as BRender (race): Argonaut's 1990s real-time 3D graphics API and SDK, documented in reference works.
+- Babylon.js (×1): not an answer: A JavaScript 3D engine that wraps WebGL and WebGPU, not a graphics API itself.
+- Blend2D (×1): not an answer: A CPU-based 2D vector rendering library with no GPU command interface.
+- Blend4Web (×1): not an answer: A WebGL-based 3D engine, not a graphics API.
+- Cairo (×1): not an answer: A 2D vector graphics library that is primarily software-rendered.
+- Canvas element (×1): not an answer: An HTML DOM element, not a named programming interface for GPU commands.
+- Chromium (×1): not an answer: A web browser project, not a graphics API.
+- ClanLib (×1): not an answer: A general C++ game library; unsure it qualifies as a graphics API.
+- Construct (×1): not an answer: A 2D game engine, not a programming interface for GPU commands.
+- CopperLicht (×1): not an answer: A JavaScript 3D engine built on WebGL, not a graphics API.
+- Core (×1): not an answer: Too ambiguous to name a specific graphics API.
+- CyberGraphX (×1): **to the Inbox** as CyberGraphX (heisenbug): The Amiga retargetable graphics system and API (CyberGraphics), historically documented.
+- DevIL (×1): not an answer: An image loading library, not a GPU rendering interface.
+- DirectFB (×1): **to the Inbox** as DirectFB (race): A Linux framebuffer graphics API with hardware-accelerated drivers, historically documented.
+- Game engine (×1): not an answer: A generic category, not a named interface.
+- GraphicsMagick (×1): not an answer: An image processing tool, not a GPU API.
+- Grok (×1): not an answer: An AI chatbot, not a graphics API.
+- Horde3D (×1): not an answer: A 3D rendering engine, not a graphics API in itself.
+- ImageMagick (×1): not an answer: An image manipulation suite, not a GPU rendering interface.
+- J2K-Codec (×1): not an answer: A JPEG 2000 codec, not a graphics API.
+- JMonkey Engine (×1): not an answer: A game engine, not a programming interface for GPU commands.
+- Kakadu (×1): not an answer: A JPEG 2000 SDK, not a graphics API.
+- Khronos (×1): not an answer: The standards consortium that publishes graphics APIs, not an API itself.
+- LibGDX (×1): not an answer: A Java game framework, not a graphics API.
+- LibRaw (×1): not an answer: A raw image decoding library.
+- LibTIFF (×1): not an answer: A TIFF image file library.
+- Libart (×1): not an answer: A vector graphics library for 2D drawing, not a GPU rendering API.
+- Libjpeg (×1): not an answer: A JPEG image codec library.
+- Libpng (×1): not an answer: A PNG image library.
+- Librsvg (×1): not an answer: An SVG rendering library, not a GPU graphics API.
+- Libx (×1): not an answer: Not a recognisable named graphics API.
+- Low level (×1): not an answer: A generic phrase, not a named interface.
+- Mesa (×1): not an answer: An open-source implementation of graphics APIs rather than an API itself, so unsure.
+- MiniGL (×1): **to the Inbox** as MiniGL (race): A 3Dfx subset of OpenGL for Voodoo cards, historically used by games like Quake.
+- MiniGLX (×1): **to the Inbox** as MiniGLX (heisenbug): A Linux port of the MiniGL subset, historically shipped within Mesa.
+- MuPDF (×1): not an answer: A PDF and document rendering library.
+- Netpbm (×1): not an answer: An image file format toolkit.
+- OpenGL SC (×1): **to the Inbox** as OpenGL SC (race): Khronos's safety-critical subset of OpenGL for GPU rendering.
+- OpenImageIO (×1): not an answer: An image I/O library, not a GPU rendering API.
+- OpenJPEG (×1): not an answer: A JPEG 2000 codec library.
+- Panda3D (×1): not an answer: A game engine, not a programming interface.
+- PlayCanvas (×1): not an answer: A web game engine, not a graphics API.
+- PlayStation 2 (×1): not an answer: A console hardware platform, not a named API.
+- PlayStation 3 (×1): not an answer: A console hardware platform, not a named API.
+- PlayStation 4 (×1): not an answer: A console hardware platform, not a programming interface.
+- Plotutils (×1): not an answer: A GNU plotting utility suite with no GPU rendering or compute interface.
+- Pygame (×1): not an answer: A Python game library built on SDL, not a GPU command interface.
+- Pyxplot (×1): not an answer: A plotting program, not a graphics API.
+- Quartz 2D (×1): **to the Inbox** as Quartz 2D (leak): Apple's 2D graphics API, GPU-accelerated on macOS through the Quartz compositor.
+- QuickDraw (×1): not an answer: Apple's classic 2D drawing API, CPU-side with no GPU command interface.
+- QuickDraw 3D (×1): **to the Inbox** as QuickDraw 3D (leak): Apple's 3D graphics API that was designed to use hardware acceleration.
+- Raylib (×1): **to the Inbox** as raylib (leak): A C game library whose rendering issues GPU commands through OpenGL.
+- Redline (×1): not an answer: Not a graphics API I can confirm.
+- RenderMan (×1): not an answer: Pixar's offline scene-description rendering spec, not a GPU command interface.
+- RenderWare (×1): **to the Inbox** as RenderWare (race): Criterion's middleware graphics API used on consoles such as the PS2.
+- SVGALib (×1): not an answer: A framebuffer and video-mode library with no GPU command interface.
+- Skia (×1): **to the Inbox** as Skia (leak): Google's 2D graphics library with GPU backends that issue rendering commands.
+- Three.js (×1): **to the Inbox** as Three.js (npe): A widely used JavaScript 3D library that issues rendering commands through WebGL.
+- Verge3D (×1): not an answer: An obscure commercial web 3D engine, too uncertain to count as a graphics API.
+- Warp3D (×1): **to the Inbox** as Warp3D (heisenbug): Hyperion's 3D graphics API for hardware-accelerated Amiga PowerPC graphics cards.
+- WebCL (×1): **to the Inbox** as WebCL (race): A Khronos draft web API for OpenCL-style GPU compute, later abandoned.
+- WinG (×1): not an answer: A Windows 3.x bitmap blitting library, not a GPU command interface.
+- YaDICs (×1): not an answer: Not a graphics API I can confirm.

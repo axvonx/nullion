@@ -18,12 +18,13 @@ A named method for computing with points, lines, polygons and shapes in the plan
 - Any named method that computes something from points, segments, polygons, polyhedra or shapes, whether in textbooks, a library's documentation or a paper.
 - Methods named after their authors or after a shorter name (Graham scan, Bowyer–Watson, GJK).
 - Sub-methods and variants with their own name (Chan's algorithm, Ruppert's refinement) count as their own entries.
+- Mesh and isosurface extraction over grids and fields: marching squares, marching cubes, marching tetrahedra (owner, 2026-12-06).
 
 ## Out
 - Geometric objects named without a method: convex hull, Voronoi diagram, Delaunay triangulation, alpha shape, medial axis. The method that builds them counts.
 - Formulas and identities: shoelace formula, Heron's formula, Pick's theorem, the cross product.
 - Data structures: kd-tree, quadtree, R-tree, BSP tree, bounding volume hierarchy. Named searches over them (kd-tree nearest-neighbour search) are the only exception, and only when the search has its own name.
-- Raster and graphics algorithms: Bresenham's line, scanline fill, marching squares, Phong shading.
+- Raster and shading algorithms: Bresenham's line, scanline fill, Phong shading.
 - Library and product names: CGAL, GEOS, Clipper, Qhull, Shapely. The algorithm inside them counts only under its own name.
 - Plain API calls, function names and one-off instances of a method.
 

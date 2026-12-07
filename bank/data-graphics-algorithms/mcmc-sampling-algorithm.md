@@ -3,14 +3,31 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 > Any named Markov chain Monte Carlo algorithm or transition kernel for sampling from a target distribution.
 
 ## Off-by-one
-- Metropolis | Metropolis algorithm | Metropolis sampler | Metropolis MCMC (auto)
-- Metropolis-Hastings | Metropolis–Hastings algorithm | MH | MH sampler (auto)
+- Metropolis | Metropolis algorithm | Metropolis sampler | Metropolis MCMC | Metropolis family (auto)
+- Metropolis-Hastings | Metropolis–Hastings algorithm | MH | MH sampler | Metropolis-Hastings (MH) | pymc.smc.kernels.MH (auto)
 
 ## Null pointer exception
 - Gibbs sampling | Gibbs sampler | Gibbs (auto)
-- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC (auto)
-- No-U-Turn Sampler | NUTS | No-U-Turn (auto)
-- random-walk Metropolis | RWM (auto)
+- Hamiltonian Monte Carlo | HMC | Hybrid Monte Carlo | Hamiltonian MC | Hamiltonian Monte Carlo (HMC) | HMC family | Multinomial HMC | mhmc / multinomial_hmc (auto)
+- No-U-Turn Sampler | NUTS | No-U-Turn | No-U-Turn Sampler (NUTS) | pymc.step_methods.hmc.NUTS (auto)
+- random-walk Metropolis | RWM | Random-walk Metropolis-Hastings | rmh | Normal random walk Metropolis | additive_step_random_walk / normal_random_walk (auto)
+
+## Memory leak
+- Preconditioned Hamiltonian Monte Carlo (auto)
+- Polya-Gamma Gibbs sampler | pymc.PolyaGamma (auto)
+
+## Race condition
+- Adaptive Mixture Metropolis | AMM (auto)
+- Adaptive Metropolis-within-Gibbs | AMWG (auto)
+- Generalized Hamiltonian Monte Carlo | blackjax.mcmc.ghmc (auto)
+- Riemannian manifold Hamiltonian Monte Carlo | blackjax.mcmc.rmhmc (auto)
+- Preconditioned No-U-Turn Sampler (auto)
+- BinaryGibbsMetropolis (auto)
+- BinaryMetropolis (auto)
+- Shrinkage Slice (auto)
+- Slice Simplex (auto)
+- Stochastic Gradient MCMC (auto)
+- Independent Metropolis-Hastings (IMH) | pymc.smc.kernels.IMH (auto)
 
 ## Heisenbug
 - demon algorithm | Creutz demon (auto)
@@ -33,8 +50,8 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - jump-diffusion MCMC (auto)
 - Swendsen-Wang | SW algorithm (auto)
 - slice sampling | slice_sampler_kernel | slice sampler | slice sampler MCMC (auto)
-- elliptical slice sampling | elliptical_slice (auto)
-- parallel tempering | replica exchange | replica exchange MC | parallel tempering MCMC | parallel tempering MC (auto)
+- elliptical slice sampling | elliptical_slice | Elliptical Slice Sampler (auto)
+- parallel tempering | replica exchange | replica exchange MC | parallel tempering MCMC | parallel tempering MC | Replica Exchange Monte Carlo | class ReplicaExchangeMC (auto)
 - Metropolis-within-Gibbs | MWG (auto)
 - random-scan Gibbs (auto)
 - collapsed Gibbs (auto)
@@ -45,7 +62,7 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - heat-bath (auto)
 - independence sampler | IMH (auto)
 - unadjusted Langevin algorithm (auto)
-- differential evolution MCMC | DEMC (auto)
+- differential evolution MCMC | DEMC | DEMetropolis (auto)
 - adaptive Metropolis (auto)
 - DRAM (auto)
 - delayed-rejection Metropolis-Hastings | DRMH (auto)
@@ -73,7 +90,37 @@ id: mcmc-sampling-algorithm · domain: data-graphics-algorithms · status: appro
 - blocked Gibbs sampling (auto)
 - data augmentation | DA algorithm (auto)
 - preconditioned Crank–Nicolson algorithm | pCN (auto)
+- Binary Hamiltonian Monte Carlo (auto)
+- SNAPER Hamiltonian Monte Carlo (auto)
+- Barker proposal MCMC | blackjax.mcmc.barker (auto)
+- Contour stochastic gradient Langevin dynamics | blackjax.sgmcmc.csgld (auto)
+- DEMetropolisZ (auto)
+- CSGLD (auto)
+- IRMH (auto)
+- CategoricalGibbsMetropolis (auto)
 
 ## Bit Flip
 - coupling from the past | CFTP
   note: Propp and Wilson's 1996 coupling from the past runs coupled Markov chains backwards in time until they coalesce, giving perfectly exact samples from the stationary distribution, which they demonstrated on the Ising model at its critical temperature.
+
+## Inbox
+- UncalibratedLangevin (suggested: race)
+- adjusted_mclmc_dynamic (suggested: heisenbug)
+- Schrödinger–Föllmer sampler | schrodinger_follmer (suggested: race)
+- Adaptive persistent sampling SMC (suggested: race)
+- Dynamic Adjusted MCLMC | blackjax.mcmc.adjusted_mclmc_dynamic (suggested: heisenbug)
+- Laplace Dynamic HMC | blackjax.mcmc.laplace_dynamic_hmc (suggested: heisenbug)
+- Laplace HMC | blackjax.mcmc.laplace_hmc (suggested: heisenbug)
+- Marginal Latent Gaussian | blackjax.mcmc.marginal_latent_gaussian (suggested: heisenbug)
+- Adaptive Persistent Sampling | blackjax.smc blackjax.smc.adaptive_persistent_sampling (suggested: heisenbug)
+- Persistent Sampling | blackjax.smc.persistent_sampling (suggested: heisenbug)
+- Uncalibrated Hamiltonian Monte Carlo | class UncalibratedHamiltonianMonteCarlo (suggested: heisenbug)
+- Uncalibrated Random Walk | class UncalibratedRandomWalk (suggested: race)
+- msis (suggested: heisenbug)
+- NUTS (BlackJAX) | pymc.sampling.jax.sample_blackjax_nuts (suggested: heisenbug)
+- NUTS (NumPyro) | pymc.sampling.jax.sample_numpyro_nuts (suggested: race)
+- Differential Evolution Metropolis (DEMetropolis) | pymc.step_methods.DEMetropolis (suggested: race)
+- annealed importance sampling | sample_annealed_importance_chain (suggested: race)
+- Snaper HMC | sample_snaper_hmc (suggested: heisenbug)
+- windowed adaptive HMC (suggested: race)
+- windowed adaptive NUTS (suggested: race)

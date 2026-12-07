@@ -1,0 +1,297 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## bus-standard · Name a computer bus or peripheral interface standard
+- /doc · ×1
+- 100G AUI · ×1
+- 128b/130b · ×1
+- 56k line · ×1
+- 64b/66b · ×1
+- 64b/66b encoding · ×1
+- 802.3ah · ×1
+- 8b/10b · ×1
+- 8b/10b encoding · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ADSL2 ITU G.992.3/4 · ×1
+- ADSL2+ ITU G.992.5 · ×1
+- Acorn system bus · ×1
+- CDMA2000 1×RTT · ×1
+- Category:Storage area networks · ×1
+- Coherent Accelerator Processor Interface · ×1
+- Converged network adapter · ×1
+- DOCSIS 1.0 · ×1
+- DOCSIS 1.0 [ 13 ] · ×1
+- DOCSIS 2.0 · ×1
+- DOCSIS 2.0 [ 14 ] · ×1
+- DOCSIS 3.0 · ×1
+- DOCSIS 3.0 [ 16 ] · ×1
+- DOCSIS 3.1 · ×1
+- DOCSIS 3.1 [ 18 ] · ×1
+- DOCSIS 4.0 · ×1
+- DS1 / T1 · ×1
+- DS3 / T3 · ×1
+- Digital Storage Systems Interconnect · ×1
+- EDO DRAM · ×1
+- Enhanced Small Disk Interface · ×1
+- Eurocard · ×1
+- FPM DRAM · ×1
+- Fibre Channel over Ethernet · ×1
+- GDDR5 [ 55 ] · ×1
+- GDDR5X [ 56 ] · ×1
+- GDDR6X [ 57 ] · ×1
+- HBM [ 58 ] · ×1
+- HBM2 [ 58 ] · ×1
+- HBM3 [ 59 ] [ 60 ] · ×1
+- HBM3E [ 59 ] [ 60 ] · ×1
+- HBM4 [ 61 ] · ×1
+- HDMI 1.0 [ 64 ] · ×1
+- HDMI 1.3 [ 66 ] · ×1
+- HDMI 2.0 [ 67 ] · ×1
+- HDMI 2.1 [ 68 ] · ×1
+- HDMI 2.2 [ 70 ] · ×1
+- HP GSC-1X · ×1
+- HP GSC-2X · ×1
+- HyperTransport Infinity Fabric · ×1
+- IBM AT · ×1
+- IBM PC · ×1
+- IEEE 1901 · ×1
+- IEEE 802.11 · ×1
+- IEEE 802.16 · ×1
+- Intel QuickPath Interconnect · ×1
+- Intel Ultra Path Interconnect · ×1
+- Intelligent Peripheral Interface · ×1
+- Internet Storage Name Service · ×1
+- List of device bit rates § Computer buses · ×1
+- List of interface bit rates · ×1
+- Logical unit number masking · ×1
+- OC-12 / STM-4 · ×1
+- OC-1536 / STM-512 · ×1
+- OC-192 / STM-64 · ×1
+- OC-3 / STM-1 · ×1
+- OC-3072 / STM-1024 · ×1
+- OC-48 / STM-16 · ×1
+- OC-768 / STM-256 · ×1
+- PC-100 SDR SDRAM · ×1
+- PC-133 SDR SDRAM · ×1
+- PC-1600 DDR SDRAM · ×1
+- PC-2100 DDR SDRAM · ×1
+- PC-2700 DDR SDRAM · ×1
+- PC-3200 DDR SDRAM · ×1
+- PC-3500 DDR SDRAM · ×1
+- PC-3700 DDR SDRAM · ×1
+- PC-4000 DDR SDRAM · ×1
+- PC-4200 DDR SDRAM · ×1
+- PC-4400 DDR SDRAM · ×1
+- PC-4800 DDR SDRAM · ×1
+- PC-66 SDR SDRAM · ×1
+- PC2-10000 DDR2 SDRAM · ×1
+- PC2-3200 DDR2 SDRAM · ×1
+- PC2-4200 DDR2 SDRAM · ×1
+- PC2-5300 DDR2 SDRAM · ×1
+- PC2-6000 DDR2 SDRAM · ×1
+- PC2-6400 DDR2 SDRAM · ×1
+- PC2-7200 DDR2 SDRAM · ×1
+- PC2-8000 DDR2 SDRAM · ×1
+- PC2-8500 DDR2 SDRAM · ×1
+- PC2-8800 DDR2 SDRAM · ×1
+- PC2-9200 DDR2 SDRAM · ×1
+- PC2-9600 DDR2 SDRAM · ×1
+- PC3-10600 DDR3 SDRAM · ×1
+- PC3-11000 DDR3 SDRAM · ×1
+- PC3-12800 DDR3 SDRAM · ×1
+- PC3-13000 DDR3 SDRAM · ×1
+- PC3-14400 DDR3 SDRAM · ×1
+- PC3-14900 DDR3 SDRAM · ×1
+- PC3-16000 DDR3 SDRAM · ×1
+- PC3-17000 DDR3 SDRAM · ×1
+- PC3-17600 DDR3 SDRAM · ×1
+- PC3-19200 DDR3 SDRAM · ×1
+- PC3-21300 DDR3 SDRAM · ×1
+- PC3-24000 DDR3 SDRAM · ×1
+- PC3-6400 DDR3 SDRAM · ×1
+- PC3-8500 DDR3 SDRAM · ×1
+- PC4-17000 DDR4 SDRAM · ×1
+- PC4-19200 DDR4 SDRAM · ×1
+- PC4-21300 DDR4 SDRAM · ×1
+- PC4-24000 DDR4 SDRAM · ×1
+- PC4-25600 DDR4 SDRAM · ×1
+- PC5-41600 DDR5 SDRAM · ×1
+- PC5-44800 DDR5 SDRAM · ×1
+- PC5-51200 DDR5 SDRAM · ×1
+- PC5-57600 DDR5 SDRAM · ×1
+- PC5-64000 DDR5 SDRAM · ×1
+- PC5-70400 DDR5 SDRAM · ×1
+- PCI Express ×1 slot · ×1
+- PCI Express ×16 slot · ×1
+- PCI-32/33 · ×1
+- PCI-X 133 · ×1
+- PCI-X DDR · ×1
+- PCI-X QDR · ×1
+- RIMM-1200 RDRAM · ×1
+- RIMM-1400 RDRAM · ×1
+- RIMM-1600 RDRAM · ×1
+- RIMM-2100 RDRAM · ×1
+- RIMM-2400 RDRAM · ×1
+- SHDSL ITU G.991.2 · ×1
+- SMPTE 2110 · ×1
+- SMPTE 292M · ×1
+- SMPTE 424M · ×1
+- ST-506/ST-412 · ×1
+- STS-1 / OC-1 / STM-0 · ×1
+- Serial Storage Architecture · ×1
+- Subpages of this template · ×1
+- Template:Computer bus/doc · ×1
+- This list may not reflect recent changes · ×1
+- USB mass storage device class · ×1
+- VDSL ITU G.993.1 · ×1
+- VDSL2 ITU G.993.2 · ×1
+- access point · ×1
+- actual effective throughput · ×1
+- adding citations to reliable sources · ×1
+- address multiplexing · ×1
+- address spaces · ×1
+- aligned · ×1
+- async · ×1
+- avionic data buses · ×1
+- avionic systems · ×1
+- backplane · ×1
+- bandwidth throttling · ×1
+- baud · ×1
+- bits per second · ×1
+- books · ×1
+- bus contention · ×1
+- bus slots · ×1
+- busbar · ×1
+- busbars · ×1
+- buses · ×1
+- bytes per second · ×1
+- cable modem · ×1
+- card edge · ×1
+- category · ×1
+- channel controllers · ×1
+- channels · ×1
+- characters per second · ×1
+- circuit board · ×1
+- citation needed · ×1
+- cite · ×1
+- communication protocols · ×1
+- computer · ×1
+- computer architecture · ×1
+- computer bus · ×1
+- computer buses · ×1
+- computer memory · ×1
+- congested · ×1
+- create · ×1
+- cross-bar switches · ×1
+- crosstalk · ×1
+- daisy chain · ×1
+- daisy-chain · ×1
+- data · ×1
+- data center · ×1
+- data link layer · ×1
+- data words · ×1
+- de facto standards · ×1
+- decimal prefixes · ×1
+- differential drivers · ×1
+- digital bandwidth capacity · ×1
+- direct memory access · ×1
+- disk drive · ×1
+- documentation · ×1
+- double pump · ×1
+- downstream · ×1
+- duplex · ×1
+- embedded systems · ×1
+- error-correcting codes · ×1
+- expansion bus · ×1
+- expansion card · ×1
+- expansion cards · ×1
+- field buses · ×1
+- goodput · ×1
+- graphics processing units · ×1
+- gross bit rate · ×1
+- half duplex · ×1
+- hard drive enclosure · ×1
+- hardware · ×1
+- improve this article · ×1
+- improve this section · ×1
+- information transfer rate · ×1
+- interconnect · ×1
+- interfaces · ×1
+- interference · ×1
+- interrupted · ×1
+- interrupts · ×1
+- jumbo frames · ×1
+- jumpers · ×1
+- latency · ×1
+- line codes · ×1
+- line rate · ×1
+- main memory · ×1
+- mapped peripherals · ×1
+- media · ×1
+- memory · ×1
+- memory controller · ×1
+- memory latency · ×1
+- microcomputer · ×1
+- microcomputers · ×1
+- minicomputers · ×1
+- mirror · ×1
+- modem · ×1
+- modems · ×1
+- more citations · ×1
+- network · ×1
+- news · ×1
+- newspapers · ×1
+- noise · ×1
+- open source hardware · ×1
+- open standard · ×1
+- optical disc drive · ×1
+- optical disk drive · ×1
+- optical fiber · ×1
+- overhead · ×1
+- packets · ×1
+- parallel · ×1
+- parallel buses · ×1
+- peripheral buses · ×1
+- peripherals · ×1
+- physical address · ×1
+- physical layer · ×1
+- prefetch buffer · ×1
+- processor · ×1
+- protocols · ×1
+- purge · ×1
+- radio clock · ×1
+- rate limiting · ×1
+- removed · ×1
+- scholar · ×1
+- serial · ×1
+- serial buses · ×1
+- serial communication · ×1
+- serializer/deserializers · ×1
+- simplex · ×1
+- software · ×1
+- solid-state drive · ×1
+- sources · ×1
+- switched fabrics · ×1
+- switches · ×1
+- system bus · ×1
+- system buses · ×1
+- tape drive · ×1
+- telecommunications device for the deaf · ×1
+- telecommunications networks · ×1
+- telephone · ×1
+- throughput · ×1
+- timing skew · ×1
+- transcluded · ×1
+- video cards · ×1
+- view · ×1
+- wait state · ×1
+- waiting in a loop · ×1
+- wired · ×1
+- word · ×1
+- word machines · ×1
+- wpm · ×1
+- { { 802.11 network standards } } · ×1
+- { { Automation protocols } } · ×1
+- { { DRAM } } · ×1
+- { { Processor technologies } } · ×1
+- { { Solid-state drive } } · ×1
+

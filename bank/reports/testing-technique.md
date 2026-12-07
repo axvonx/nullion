@@ -234,3 +234,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/testing-technique.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Attack patterns (Attack patterns (CAPEC) are a security catalog of attack descriptions, not a testing technique per se; the Wikipedia article is about attack patterns generally. Not a named testing method.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Static testing, API testing, Cause–effect graph, Concurrency testing, Control flow testing, Destructive testing, Happy path testing, Test Template Framework.
+- Folded into an existing answer as an alias (1): Software fault injection -> fault injection.
+- Rejected to design/inbox-rejected/testing-technique.md: 6.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Runtime predictive analysis.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/testing-technique.md: 4.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:45 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Static program analysis, Benchmark testing, Incremental testing, Category partition testing, Object-oriented testing.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/testing-technique.md: 2.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

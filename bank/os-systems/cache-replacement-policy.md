@@ -17,12 +17,15 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - NRU | Not Recently Used (auto)
 - LFRU | Least Frequently Recently Used (auto)
 
+## Race condition
+- LFU with dynamic aging (auto)
+
 ## Heisenbug
 - GreedyDual (auto)
 - GreedyDual-Size | GDS (auto)
 - GDSF | GreedyDual-Size-Frequency (auto)
 - LHD | Least Hit Density (auto)
-- Hyperbolic caching (auto)
+- Hyperbolic caching | Hyperbolic | Hyperbolic hyperbolic (auto)
 - BRRIP | Bimodal RRIP (auto)
 - DRRIP | Dynamic RRIP (auto)
 - FBR | Frequency-Based Replacement (auto)
@@ -68,6 +71,12 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 - LIRS | Low Inter-reference Recency Set (auto)
 - ARC | Adaptive Replacement Cache | adaptive replacement (auto)
 - LeCaR (auto)
+- Clock2Q+ (auto)
+- FIFO-Merge (auto)
+- GLCache (auto)
+- QD-LP (auto)
+- S4-FIFO (auto)
+- 3LCache | 3LCache 3lcache (auto)
 
 ## Bit Flip
 - 2Q | Two-Queue | 2-queue
@@ -75,3 +84,5 @@ id: cache-replacement-policy · domain: os-systems · status: approved
 
 ## Inbox
 - LIFO (suggested: leak)
+- SizeProbabilistic (suggested: heisenbug)
+- Working Set (suggested: leak)

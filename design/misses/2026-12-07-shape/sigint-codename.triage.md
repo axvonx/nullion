@@ -1,0 +1,240 @@
+# Missed-guess triage: sigint-codename.md (2026-12-07)
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+
+- 099B 853D 487D B2E9 576F DF71 B46B 4EF8 3656 EE20 (×1): not an answer: A string of hex-style identifiers, not a codename of any program.
+- 50,000 implants (×1): not an answer: A figure describing implant counts, not a program codename.
+- A Swedish-American effort to spy on Russian leadership (×1): not an answer: A descriptive phrase, not a named codename.
+- ASD (×1): not an answer: Australian Signals Directorate's abbreviation, not an NSA or GCHQ program.
+- ASD Covernames (×1): not an answer: Page text from the ASD site, not a codename.
+- ASD Summaries (×1): not an answer: Page text from the ASD site, not a codename.
+- AT&T's very rare Security-Plus Telephone (×1): not an answer: A joke, not a program codename.
+- ATIPs (×1): **to the Inbox** (judge unsure) as ATIPs (race): Possibly an NSA internal term from leaked documents, but I cannot confirm it is a program codename.
+- Abbreviations and Acronyms (×1): not an answer: Page text, not a codename.
+- About (×1): not an answer: Website navigation text, not a codename.
+- About About (×1): not an answer: Website navigation text, not a codename.
+- About Intel (×1): not an answer: Page text, not a codename.
+- About our Services (×1): not an answer: Page text, not a codename.
+- Air Force One (×1): not an answer: The US presidential aircraft, not an NSA or GCHQ program.
+- Amicus International (×1): **to the Inbox** (judge unsure) as Amicus International (heisenbug): I do not recognise this as an NSA or GCHQ program codename, so it needs review.
+- An NSA effort to spy on targets' online sexual activity (×1): not an answer: A descriptive phrase, not a named codename.
+- Anonoymous Travel (×1): not an answer: Not a codename, and a misspelling of nothing relevant.
+- Anonymous Living (×1): not an answer: Not a codename.
+- April 14 (×1): not an answer: A date, not a codename.
+- April 15 (×1): not an answer: A date, not a codename.
+- April 2 (×1): not an answer: A date, not a codename.
+- Archives (×1): not an answer: Website navigation text, not a codename.
+- August 16 (×1): not an answer: A date, not a codename.
+- August 18 (×1): not an answer: A date, not a codename.
+- Australian Signals Directorate (×1): not an answer: An Australian agency, not an NSA or GCHQ program.
+- BND Codewords and Abbreviations (×1): not an answer: Page title about German BND intelligence, not an NSA or GCHQ program.
+- Blog (×1): not an answer: Generic word and website text, not a codename.
+- Blog at WordPress.com (×1): not an answer: Website footer text, not a codename.
+- CATSMI Project (×1): **to the Inbox** (judge unsure) as CATSMI Project (race): Possibly a Snowden-era signals program, but I cannot confirm whether it is NSA or GCHQ.
+- CIA Codewords and Abbreviations (×1): not an answer: Page title about CIA material, which is excluded.
+- CIA cryptonym (×1): not an answer: CIA naming convention, which is excluded.
+- CSE (×1): not an answer: Canadian Communications Security Establishment, an agency and not an NSA or GCHQ program.
+- CSE Codewords and Abbreviations (×1): not an answer: Page title about Canadian CSE, not NSA or GCHQ.
+- CSE Covernames (×1): not an answer: Canadian CSE material, not NSA or GCHQ.
+- CSE Summaries (×1): not an answer: Canadian CSE document category, not a codename.
+- CV (×1): not an answer: Generic abbreviation, not a codename.
+- Canadian Electronic Surveillance Reports (×1): not an answer: Canadian document title, not an NSA or GCHQ codename.
+- Cellphone Location Test (×1): not an answer: Descriptive test name, not a codename.
+- Club de Berne (×1): not an answer: European intelligence liaison forum, not an NSA or GCHQ program.
+- Co-Traveler/ FASCIA (×1): **to the Inbox** as CO-TRAVELER / FASCIA (leak): Both are NSA cell-location tracking programs revealed in Snowden documents.
+- Code Names for U.S. Military Projects and Operations (×1): not an answer: Page title about military codenames, not an NSA or GCHQ program.
+- Collapse this bar (×1): not an answer: User interface text, not a codename.
+- Communications Security (×1): not an answer: Generic term, not a program codename.
+- Communications Security Establishment (×1): not an answer: Canadian agency name, not an NSA or GCHQ program.
+- Complaints and Corrections (×1): not an answer: Website page text, not a codename.
+- Contact (×1): not an answer: Website navigation text, not a codename.
+- Copy shortlink (×1): not an answer: Website UI text, not a codename.
+- Cracking cellphone encryption (×1): not an answer: Description of an activity, not a codename.
+- Crypto Museum (×1): not an answer: Website name, not a program codename.
+- Dataflow diagrams (×1): not an answer: Generic technical term, not a codename.
+- Defense Red Switch Network (×1): not an answer: A US defence telecommunications network, not an NSA or GCHQ codename.
+- Dossier herziening Wiv 2017 (×1): not an answer: A Dutch review document about intelligence legislation, not a programme codename.
+- Download Our Data (×1): not an answer: A slogan or page text, not a programme codename.
+- Download our apps for (×1): not an answer: Page text fragment, not a programme codename.
+- EgotisticalGoat and EgotisticalGiraffe (×1): **to the Inbox** as EgotisticalGoat and EgotisticalGiraffe (leak): NSA Tor-related exploit codenames revealed in Snowden-era leaked documents.
+- Electrospaces.net (×1): not an answer: A website that publishes on Snowden documents, not a programme codename.
+- Equation Group firewall operations catalogue (×1): not an answer: A document title; Equation Group is a researcher-given name, not a codename.
+- February 16 (×1): not an answer: A date, not a codename.
+- February 18 (×1): not an answer: A date, not a codename.
+- February 27 (×1): not an answer: A date, not a codename.
+- G8 and G20 Summit Spying (×1): not an answer: A description of an operation's target, not a codename.
+- GCHQ (×1): not an answer: The name of an agency, not a programme or tool codename.
+- GCHQ Codewords and Abbreviations (×1): not an answer: A document title, not a programme codename.
+- GCHQ Covernames (×1): not an answer: A document title, not a programme codename.
+- GCHQ Summaries (×1): not an answer: A document title, not a programme codename.
+- GCSB (×1): not an answer: The name of New Zealand's signals agency, not a programme codename.
+- GCSB Codenames (×1): not an answer: A document title, not a programme codename.
+- GCSB Summaries (×1): not an answer: A document title, not a programme codename.
+- GLOWING SYMPHONY (×1): **to the Inbox** as GLOWING SYMPHONY (race): An NSA project for attacking Tor hidden services, revealed in leaked documents.
+- Geheimdienstliche Akronyme und Codenamen (×1): not an answer: A German document title, not a programme codename.
+- General Dynamics (×1): not an answer: A defence contractor, not a programme codename.
+- Get Involved @ ProPublica (×1): not an answer: Page text, not a programme codename.
+- Gold Phone (×1): **to the Inbox** (judge unsure) as Gold Phone (race): Not recognised as an NSA or GCHQ codename, so sent for review.
+- Government Communications Headquarters (×1): not an answer: The full name of GCHQ, an agency rather than a programme codename.
+- Government Communications Security Bureau (×1): not an answer: The full name of New Zealand's GCSB, an agency rather than a programme codename.
+- Hacking Al Jazeera (×1): not an answer: A page or article title about hacking, not a codename of an NSA or GCHQ program.
+- Hacking Angela Merkel (×1): not an answer: A page or article title about hacking a target, not a program codename.
+- Hacking Anonymous (×1): not an answer: A page or article title about hacking a group, not a program codename.
+- Hammerchant / Hammerstein (×1): **to the Inbox** as Hammerchant / Hammerstein (race): Both were GCHQ and NSA codenames for attack programs revealed in the Snowden documents, as reported by Der Spiegel and The Intercept.
+- Home (×1): not an answer: Generic page navigation text.
+- How Codes Names Are Assigned (×1): not an answer: A page title about naming conventions, not a program codename.
+- How Obama's BlackBerry got secured (×1): not an answer: An article title, not a program codename.
+- I 2 C (×1): not an answer: Refers to the I2C bus protocol, not a surveillance or code-breaking program.
+- IC Off the record (×1): not an answer: Page text, not a program codename.
+- IMSI Catchers in Canada Resources (×1): not an answer: A resource page title about IMSI catchers, not a codename.
+- Internet Metadata (×1): not an answer: A generic term, not a program codename.
+- Internet abbreviations (×1): not an answer: Page text about abbreviations, not a program codename.
+- Investigations Projects (×1): not an answer: Generic page text, not a program codename.
+- Investigatory Powers Act 2016 (×1): not an answer: A UK statute, not a codename.
+- January 12 (×1): not an answer: A date, not a program codename.
+- January 13 (×1): not an answer: A date, not a program codename.
+- January 5 (×1): not an answer: A date, not a program codename.
+- January 6 (×1): not an answer: A date, not a program codename.
+- July 25 (×1): not an answer: A date, not a program codename.
+- Listen to our Podcast (×1): not an answer: Page text, not a program codename.
+- Log in now (×1): not an answer: Page text, not a program codename.
+- Main Pages (×1): not an answer: Page navigation text, not a program codename.
+- Manage subscriptions (×1): not an answer: Page navigation text, not a program codename.
+- Many more links (×1): not an answer: Page navigation text, not a program codename.
+- May 29 (×1): not an answer: A date, not a program codename.
+- Monitoring Privacy Software (×1): not an answer: Descriptive phrase, not a named NSA or GCHQ program codename.
+- NSA (×1): not an answer: The agency itself, not a program or tool codename.
+- NSA ANT (×1): **to the Inbox** as ANT (leak): ANT was the NSA's leaked catalog of hacking implants and tools, published by Der Spiegel in 2013.
+- NSA Code Names Revealed (×1): not an answer: Article or page title, not a codename.
+- NSA Covernames (×1): not an answer: Refers to a list of codenames, not a single program codename.
+- NSA Glossary (×1): not an answer: Reference document title, not a program codename.
+- NSA Nicknames and Codewords (×1): not an answer: Page or article title, not a program codename.
+- NSA Partnerships (×1): not an answer: Topic phrase, not a program codename.
+- NSA Summaries (×1): not an answer: Document description, not a program codename.
+- NSA and GCHQ programs to infiltrate the OPEC oil cartel (×1): not an answer: Describes a leaked operation's target, not a named codename.
+- NSA covernames (×1): not an answer: Refers to a list of codenames, not a single program codename.
+- NSA hacked into Al Jazeera's internal communications system (×1): not an answer: Describes an event or target, not a codename.
+- NSA surveillance of the 2009 U.N. Climate Change conference (×1): not an answer: Describes an event or target, not a codename.
+- NSA's Legal Authorities (×1): not an answer: Legal topic, not a program codename.
+- NSA's TAO Division Codewords (×1): not an answer: Refers to a set of codewords, not a single program codename.
+- NSA's organizational designations (×1): not an answer: Organizational labels, excluded as not program codenames.
+- National Security Agency (×1): not an answer: The agency's full name, not a program codename.
+- Network-In-a-Box (×1): **to the Inbox** (judge unsure) as Network-In-a-Box (race): Possibly a leaked NSA or GCHQ tool name, but I cannot confirm it from memory.
+- New Identity (×1): not an answer: Not a known NSA or GCHQ program codename from leaks.
+- New Zealand (×1): not an answer: Country, not a program codename.
+- New phones aboard Air Force One (×1): not an answer: News story text, not a codename.
+- North Korea (×1): not an answer: Country, not a program codename.
+- November 14 (×1): not an answer: Date, not a codename.
+- November 15 (×1): not an answer: Date, not a codename.
+- November 21 (×1): not an answer: Date, not a codename.
+- November 27 (×1): not an answer: A date, not a codename of any NSA or GCHQ program.
+- November 28 (×1): not an answer: A date, not a codename of any NSA or GCHQ program.
+- November 5 (×1): not an answer: A date, not a codename of any NSA or GCHQ program.
+- October 4 (×1): not an answer: A date, not a codename of any NSA or GCHQ program.
+- October 6 (×1): not an answer: A date, not a codename of any NSA or GCHQ program.
+- Order Paper Responses (×1): not an answer: Generic document or page heading, not a program codename.
+- Post a Comment (×1): not an answer: Blog interface text, not a codename.
+- Pr Management (×1): not an answer: Generic page or menu text, not a codename.
+- Privacy Policy and Other Terms (×1): not an answer: Website footer text, not a codename.
+- Program to Discredit Militants (×1): not an answer: A descriptive phrase, not a codename; the related GCHQ unit JTRIG is a unit name rather than this phrase.
+- RCMP ODIT Resources (×1): not an answer: Canadian RCMP page text, not an NSA or GCHQ codename.
+- RSS (×1): not an answer: A web feed format, not a surveillance program.
+- Red Phone (×1): not an answer: A generic term for a hotline, not a codename.
+- Report this content (×1): not an answer: Website UI text, not a codename.
+- Resources (×1): not an answer: Generic page heading, not a codename.
+- Resources ATIPs (×1): not an answer: Canadian ATIP page text, not a codename.
+- Review and Redaction Guide (×1): not an answer: Document title text, not a codename.
+- SIDtoday newsletters (×1): not an answer: An internal NSA newsletter that leaked, not a surveillance program or tool.
+- SIGINT Activity Designators (×1): not an answer: A classification or designator scheme, not a program codename.
+- SIGINT Summaries (×1): not an answer: Generic report category, not a program codename.
+- SIGINT Summaries ASD Summaries (×1): not an answer: Australian ASD document text, not an NSA or GCHQ codename.
+- SIGINT and COMSEC (×1): not an answer: Generic discipline names, not a program codename.
+- Safe and Free (×1): not an answer: A phrase or slogan, not a codename.
+- Schneier on Security (×1): not an answer: Bruce Schneier's blog title, not a program.
+- Secret Service codename (×1): not an answer: A US Secret Service protectee codename concept, not an NSA or GCHQ program.
+- Section 215 (×1): not an answer: Section 215 is a legal provision of the Patriot Act, not a program codename.
+- Secure voice (×1): not an answer: A generic description, not a codename.
+- Security Clearances and Classifications (×1): not an answer: Page text, not a program codename.
+- See staff Twitter accounts (×1): not an answer: Page text, not a program codename.
+- Send Us Tips or Documents Securely (×1): not an answer: Page text from a news site, not a program codename.
+- September 28 (×1): not an answer: A date, not a codename.
+- Sign up (×1): not an answer: Website UI text, not a codename.
+- Sign up for our email list (×1): not an answer: Website UI text, not a codename.
+- Signals Intelligence (×1): not an answer: A general discipline name (SIGINT), not a specific program codename.
+- Situation Room (×1): not an answer: A White House facility, not a program codename.
+- Skip to content (×1): not an answer: Website navigation text, not a codename.
+- Social Rebranding (×1): not an answer: Not a known NSA or GCHQ program codename.
+- Spying on American Muslims (×1): not an answer: A topic description, not a codename.
+- Spying on Gamers (×1): not an answer: A news headline, not a codename.
+- Steal Our Stories (×1): not an answer: Page text from a news site, not a codename.
+- Steal Our Stories follow these rules (×1): not an answer: Page text, not a codename.
+- Subscribe (×1): not an answer: Website UI text, not a codename.
+- Subscribed (×1): not an answer: Website UI text, not a codename.
+- Surveillance of 2009 U.N. Climate Change conference (×1): not an answer: A description of a surveillance target, not a codename.
+- Swedish-American surveillance of Russia (×1): not an answer: A description of an operation, not a codename.
+- TAO codewords listing (×1): not an answer: A document title; TAO is a unit, not a program codename.
+- Tapping Underseas Cables (×1): not an answer: A description of a practice, not a codename.
+- Targeting Embassies (×1): not an answer: A description of a target, not a codename.
+- Technology (×1): not an answer: A generic word, not a codename.
+- Telephony Abbreviations (×1): not an answer: A document or slide title, not a program codename.
+- The British classification marking STRAP (×1): not an answer: STRAP is a classification marking, which the prompt excludes.
+- The Libroot collective launched a new archive cont (×1): not an answer: This is page text, not a program codename.
+- The SIGINT Summaries (×1): not an answer: This describes a document type, not a program codename.
+- The US Classification System (×1): not an answer: This is a generic classification scheme, not a program codename.
+- The US classification system (×1): not an answer: This is a generic classification scheme, not a program codename.
+- The phones in president Biden's Oval Office (×1): not an answer: This is a news topic, not a program codename.
+- Things I’m Reading (×1): not an answer: This is page text, not a program codename.
+- Things the NSA doesn't want you to know (×1): not an answer: This is a joke or headline, not a program codename.
+- Top Level Telecommunications (×1): **to the Inbox** (judge unsure) as Top Level Telecommunications (heisenbug): It reads as a descriptive phrase rather than a codename, but I cannot confirm whether it is a named NSA or GCHQ program.
+- Treaty Transfer (×1): not an answer: This is not a known program codename.
+- Trump risked a compromise of his strike against Venezuela (×1): not an answer: This is a news headline, not a program codename.
+- Trump's new gold-trimmed phones in historical perspective (×1): not an answer: This is an article title, not a program codename.
+- View post in Reader (×1): not an answer: This is UI text, not a program codename.
+- Washington-Moscow Hotline (×1): not an answer: This is a Cold War communications link, not an NSA or GCHQ program.
+- What the NSA’s Massive Org Chart (×1): not an answer: This is an article title, not a program codename.
+- White House (×1): not an answer: This is a building, not a program codename.
+- Zone d'Intérêt (×1): not an answer: This is a film title or a historical place name, not a program codename.
+- approval matrix (×1): not an answer: This is a generic management term, not a program codename.
+- back to top (×1): not an answer: This is UI text, not a program codename.
+- backdoor (×1): not an answer: This is a generic term, not a named program codename.
+- catalog (×1): not an answer: This is a generic word; the NSA catalog is a document, not a program codename.
+- chief security officer (×1): not an answer: This is a job title, not a program codename.
+- classification levels (×1): not an answer: This is a generic classification term, which the prompt excludes.
+- classified (×1): not an answer: This is a generic adjective, not a program codename.
+- commentary article (×1): not an answer: This is a generic article type, not a program codename.
+- crypto machine designators (×1): not an answer: A generic phrase for a naming scheme, not a named program or tool.
+- de (×1): not an answer: Fragment with no program name.
+- electrospaces.bsky.social (×1): not an answer: A social media handle of a researcher account, not a program.
+- emptywheel (×1): not an answer: A blog and journalist handle, not a program codename.
+- espionage (×1): not an answer: A generic activity, not a named program.
+- follow these rules (×1): not an answer: Page text, not a program.
+- global surveillance disclosures (×1): not an answer: A generic description of the leaks, not a codename.
+- internet (×1): not an answer: A general technology, not a program codename.
+- keylogger (×1): not an answer: A generic malware category, not a named program.
+- mastodon.social/@Electrospaces (×1): not an answer: A social media account URL, not a program.
+- militarization (×1): not an answer: A general concept, not a codename.
+- open-source hardware (×1): not an answer: A general category, not a program.
+- please let me know (×1): not an answer: Page text, not a program.
+- podcast (×1): not an answer: A general media format, not a codename.
+- retroreflector (×1): **to the Inbox** (judge unsure) as Retroreflector (race): Possibly a hardware item in leaked NSA ANT catalog material, but I cannot confirm it from memory.
+- retroreflectors (×1): **to the Inbox** (judge unsure) as Retroreflectors (race): Plural of the same possibly leaked hardware item; I cannot confirm it from memory.
+- software (×1): not an answer: A general term, not a program codename.
+- software-defined radio (×1): not an answer: A general radio technology, not a named program.
+- telephony (×1): not an answer: A general field, not a codename.
+- test your NSA knowledge (×1): not an answer: Page text, not a program.
+- the Netherlands (×1): not an answer: A country, not a program.
+- this URL is now only accessible using the Wayback machine (×1): not an answer: Page text, not a program.
+- this list (×1): not an answer: Page text, not a program.
+- twitter.com/electrospaces (×1): not an answer: A social media account URL, not a program.
+- wireless bridges (×1): not an answer: A generic hardware category, not a named codename.
+- ► April (×1): not an answer: April is a month name, not a leaked NSA or GCHQ program codename.
+- ► August (×1): not an answer: August is a month name, not a leaked NSA or GCHQ program codename.
+- ► February (×1): not an answer: February is a month name, not a leaked NSA or GCHQ program codename.
+- ► January (×1): not an answer: January is a month name, not a leaked NSA or GCHQ program codename.
+- ► July (×1): not an answer: July is a month name, not a leaked NSA or GCHQ program codename.
+- ► June (×1): not an answer: June is a month name, not a leaked NSA or GCHQ program codename.
+- ► March (×1): not an answer: March is a month name, not a leaked NSA or GCHQ program codename.
+- ► May (×1): not an answer: May is a month name, not a leaked NSA or GCHQ program codename.
+- ► November (×1): not an answer: November is a month name, not a leaked NSA or GCHQ program codename.
+- ► October (×1): not an answer: October is a month name, not a leaked NSA or GCHQ program codename.
+- ► September (×1): not an answer: September is a month name, not a leaked NSA or GCHQ program codename.

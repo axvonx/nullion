@@ -1,0 +1,263 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## programming-contest · Name a programming contest or online judge (not a national or regional olympiad)
+- AC 2333 · ×1
+- Actions CI/CD and automation · ×1
+- Awesome Programming Competitions · ×1
+- Awesome Programming Competitions Traditional · ×1
+- BNU OJ · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CC-BY-4.0 license · ×1
+- CONTRIBUTING · ×1
+- Category:Hackathons · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Fork 5 · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- HIT ACM/ICPC · ×1
+- Online judges · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Report repository · ×1
+- Resources Learn & Connect Documentation · ×1
+- SPOJ PL · ×1
+- SPOJ [ 17 ] · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Small and medium teams · ×1
+- Star 32 · ×1
+- Support Customer support · ×1
+- algorithm · ×1
+- algorithmic game theory · ×1
+- artificial intelligence · ×1
+- artur.laskowski@cs.put.poznan.pl · ×1
+- awesome-programming-competitions · ×1
+- combinatorics · ×1
+- computational geometry · ×1
+- computational math · ×1
+- computer programs · ×1
+- computer science · ×1
+- constraint programming · ×1
+- discrete mathematics · ×1
+- edufyme · ×1
+- http://acdream.info/ · ×1
+- http://acm.cs.nthu.edu.tw/ · ×1
+- http://acm.csie.ntu.edu.tw/ntujudge/index.php · ×1
+- http://acm.fzu.edu.cn/ · ×1
+- http://acm.hit.edu.cn/hoj · ×1
+- http://acm.hust.edu.cn/ · ×1
+- http://acm.mipt.ru/judge · ×1
+- http://acm.petrsu.ru · ×1
+- http://acm.timus.ru/ · ×1
+- http://acm.tju.edu.cn/toj/ · ×1
+- http://acm.uestc.edu.cn · ×1
+- http://codeforces.com/ · ×1
+- http://codepad.org/ · ×1
+- http://codingbat.com/ · ×1
+- http://codio.com · ×1
+- http://coj.uci.cu/index.xhtml · ×1
+- http://cpp.sh/ · ×1
+- http://dbis-group.uni-muenster.de/projects/xlx/ · ×1
+- http://dl.acm.org/citation.cfm?id=2541917.2541921 · ×1
+- http://dl.acm.org/citation.cfm?id=2600239.2600241 · ×1
+- http://dreamchallenges.org/ · ×1
+- http://dsa.cs.tsinghua.edu.cn/oj/ · ×1
+- http://e-olymp.com · ×1
+- http://en.cnki.com.cn/Article_en/CJFDTOTAL-CCYD2005S2046.htm · ×1
+- http://exercism.io · ×1
+- http://hdl.handle.net/10553/9773 · ×1
+- http://hdl.handle.net/10902/3790 · ×1
+- http://herbert.tealang.info/problems.php · ×1
+- http://ipsc.ksp.sk · ×1
+- http://judge.u-aizu.ac.jp/onlinejudge/ · ×1
+- http://leetcode.com/ · ×1
+- http://lightoj.com · ×1
+- http://main.edu.pl · ×1
+- http://mlcomp.org/ · ×1
+- http://oa.upm.es/25765/ · ×1
+- http://opc.iarcs.org.in/index.php/problems/ · ×1
+- http://pl.spoj.com/ · ×1
+- http://poj.org/ · ×1
+- http://programming.grids.cn/programming/ · ×1
+- http://research.moodle.net/51/ · ×1
+- http://szkopul.edu.pl/ · ×1
+- http://testmycode.github.io · ×1
+- http://theaigames.com/ · ×1
+- http://tunedit.org/ · ×1
+- http://usaco.org · ×1
+- http://uva.onlinejudge.org/ · ×1
+- http://wcipeg.com/ · ×1
+- http://web-cat.org/home · ×1
+- http://webcompiler.cloudapp.net/ · ×1
+- http://wrap.warwick.ac.uk/60953/ · ×1
+- http://www.azspcs.net/ · ×1
+- http://www.bnuoj.com/v3/index.php · ×1
+- http://www.checkio.org · ×1
+- http://www.codechef.com/ · ×1
+- http://www.codehunt.com · ×1
+- http://www.codeskulptor.org/ · ×1
+- http://www.codewars.com · ×1
+- http://www.codingame.com/start · ×1
+- http://www.domjudge.org · ×1
+- http://www.kaggle.com · ×1
+- http://www.lydsy.com/JudgeOnline/ · ×1
+- http://www.mii.lt/olympiads_in_informatics/files/volume2.pdf · ×1
+- http://www.olymp.krsu.edu.kg/GeneralProblemset.aspx · ×1
+- http://www.onlinecompiler.net/ · ×1
+- http://www.openml.org/ · ×1
+- http://www.optil.io/ · ×1
+- http://www.pythonchallenge.com/ · ×1
+- http://www.spoj.com/ · ×1
+- http://www.springer.com/us/book/9780387001630 · ×1
+- http://www.tutorialspoint.com/codingground.htm · ×1
+- https://a2oj.com/ · ×1
+- https://ac.2333.moe/ · ×1
+- https://adjule.pl/ · ×1
+- https://books.google.co.uk/books?id=bAWqSQAACAAJ · ×1
+- https://cloudcoder.org/ · ×1
+- https://code.google.com/codejam/ · ×1
+- https://codeanywhere.com · ×1
+- https://codeboard.io/ · ×1
+- https://codefights.com/ · ×1
+- https://codility.com · ×1
+- https://dmoj.ca/problems/ · ×1
+- https://doi.org/10.1002/asi.20281 · ×1
+- https://doi.org/10.1002/cae.21606 · ×1
+- https://doi.org/10.1002/spe.522 · ×1
+- https://doi.org/10.1007/978-1-4419-7997-1_7 · ×1
+- https://doi.org/10.1007/978-3-319-08918-8_10 · ×1
+- https://doi.org/10.1007/978-3-319-16012-2_6 · ×1
+- https://doi.org/10.1007/978-3-540-78139-4_31 · ×1
+- https://doi.org/10.1007/978-3-642-13529-3_4 · ×1
+- https://doi.org/10.1007/978-3-642-20009-0_24 · ×1
+- https://doi.org/10.1007/978-3-642-30126-1_106 · ×1
+- https://doi.org/10.1007/978-3-642-40994-3_46 · ×1
+- https://doi.org/10.1007/bf00402268 · ×1
+- https://doi.org/10.1007/s00158-003-0368-6 · ×1
+- https://doi.org/10.1007/s10951-014-0390-0 · ×1
+- https://doi.org/10.1016/0167-6377 · ×1
+- https://doi.org/10.1016/j.bushor.2016.03.008 · ×1
+- https://doi.org/10.1016/j.engappai.2007.08.006 · ×1
+- https://doi.org/10.1016/j.infsof.2008.09.009 · ×1
+- https://doi.org/10.1016/j.protcy.2013.12.207 · ×1
+- https://doi.org/10.1016/s0360-1315 · ×1
+- https://doi.org/10.1038/clpt.2013.36 · ×1
+- https://doi.org/10.1038/ng.1089 · ×1
+- https://doi.org/10.1038/nrg.2016.69 · ×1
+- https://doi.org/10.1080/08993400500150747 · ×1
+- https://doi.org/10.1093/nar/gkv557 · ×1
+- https://doi.org/10.1109/4235.585893 · ×1
+- https://doi.org/10.1109/ICALT.2013.105 · ×1
+- https://doi.org/10.1109/ITSIM.2010.5561488 · ×1
+- https://doi.org/10.1109/TALE.2015.7386010 · ×1
+- https://doi.org/10.1109/cie.2002.1186207 · ×1
+- https://doi.org/10.1109/cine.2015.31 · ×1
+- https://doi.org/10.1109/csci.2015.160 · ×1
+- https://doi.org/10.1109/emeit.2011.6024016 · ×1
+- https://doi.org/10.1109/icdmw.2010.56 · ×1
+- https://doi.org/10.1109/ispass.2015.7095802 · ×1
+- https://doi.org/10.1145/1163405.1163407 · ×1
+- https://doi.org/10.1145/1517632.1517643 · ×1
+- https://doi.org/10.1145/1597849.1384371 · ×1
+- https://doi.org/10.1145/169073.169105 · ×1
+- https://doi.org/10.1145/182107.182101 · ×1
+- https://doi.org/10.1145/1930464.1930480 · ×1
+- https://doi.org/10.1145/2157136.2157267 · ×1
+- https://doi.org/10.1145/2181037.2181040 · ×1
+- https://doi.org/10.1145/2500499 · ×1
+- https://doi.org/10.1145/2676723.2677297 · ×1
+- https://doi.org/10.1145/2729094.2742607 · ×1
+- https://doi.org/10.1145/2795403.2795416 · ×1
+- https://doi.org/10.1145/2818052.2869098 · ×1
+- https://doi.org/10.1145/2818377 · ×1
+- https://doi.org/10.1145/2839509.2844616 · ×1
+- https://doi.org/10.1145/2858796.2858798 · ×1
+- https://doi.org/10.1145/2964797.2964804 · ×1
+- https://doi.org/10.1145/305786.305904 · ×1
+- https://doi.org/10.1145/364914.364937 · ×1
+- https://doi.org/10.1145/872757.872770 · ×1
+- https://doi.org/10.1155/2013/320715 · ×1
+- https://doi.org/10.1186/1752-0509-4-s2-s1 · ×1
+- https://doi.org/10.1186/s12859-016-1237-9 · ×1
+- https://doi.org/10.1371/journal.pcbi.1004853 · ×1
+- https://doi.org/10.1371/journal.pone.0145557 · ×1
+- https://doi.org/10.1504/IJTEL.2013.059495 · ×1
+- https://doi.org/10.1504/ejie.2012.051072 · ×1
+- https://doi.org/10.1515/fcds-2016-0004 · ×1
+- https://doi.org/10.19173/irrodl.v12i3.882 · ×1
+- https://doi.org/10.19173/irrodl.v12i3.902 · ×1
+- https://doi.org/10.2174/1574893610666150928193510 · ×1
+- https://doi.org/10.4028/www.scientific.net/amm.490-491.1201 · ×1
+- https://doi.org/10.4230/OASIcs.SLATE.2013.129 · ×1
+- https://doi.org/10.5210/fm.v20i12.6143 · ×1
+- https://doi.org/10.5220/0004842801760183 · ×1
+- https://github.com/Aalto-LeTech/a-plus/ · ×1
+- https://github.com/hit-moodle/moodle-local_onlinejudge · ×1
+- https://github.com/sio2project · ×1
+- https://github.com/trampgeek/CodeRunner · ×1
+- https://icpc.baylor.edu/worldfinals/pdf/Factsheet.pdf · ×1
+- https://icpcarchive.ecs.baylor.edu · ×1
+- https://ideone.com/ · ×1
+- https://jutge.org/ · ×1
+- https://leekwars.com/ · ×1
+- https://library.iated.org/view/XAVIER2011COM · ×1
+- https://microcorruption.com · ×1
+- https://moodle.org/plugins/mod_vpl · ×1
+- https://mooshak.dcc.fc.up.pt/ · ×1
+- https://noj.io/ · ×1
+- https://projecteuler.net/ · ×1
+- https://qualified.io/ · ×1
+- https://racso.lsi.upc.edu/juez/ · ×1
+- https://sourceforge.net/projects/cobalt/ · ×1
+- https://www.ceeol.com/search/article-detail?id=151841 · ×1
+- https://www.ceeol.com/search/article-detail?id=151845 · ×1
+- https://www.ceeol.com/search/article-detail?id=151850 · ×1
+- https://www.codecademy.com/ · ×1
+- https://www.codeeval.com/ · ×1
+- https://www.crowdanalytix.com/ · ×1
+- https://www.facebook.com/hackercup · ×1
+- https://www.hackerearth.com/ · ×1
+- https://www.hackerrank.com · ×1
+- https://www.teddyonlinejudge.net/ · ×1
+- https://www.topcoder.com/community/data-science/ · ×1
+- https://www.urionlinejudge.com.br/judge/login · ×1
+- jan.badura@cs.put.poznan.pl · ×1
+- kata · ×1
+- logical · ×1
+- maciej.antczak@cs.put.poznan.pl · ×1
+- macros · ×1
+- mathematical problems · ×1
+- multi-agent system · ×1
+- online · ×1
+- program · ×1
+- programming · ×1
+- programming language · ×1
+- puzzles · ×1
+- software developers · ×1
+- software engineering · ×1
+- stipends · ×1
+- szymon.wasik@cs.put.poznan.pl · ×1
+- tomasz.m.sternal@student.put.poznan.pl · ×1
+- truell20 · ×1
+- unreliable source? · ×1
+

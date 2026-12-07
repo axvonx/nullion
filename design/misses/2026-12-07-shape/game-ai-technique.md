@@ -1,0 +1,425 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## game-ai-technique · Name a game AI technique
+- + label + · ×1
+- 1-931841-08-X · ×1
+- 1-up · ×1
+- 15.ai · ×1
+- 3D Flight Navigation Using Sparse Voxel Octrees · ×1
+- 4-directional · ×1
+- 404area · ×1
+- 8-directional · ×1
+- A Control-Based Architecture for Animal Behavior · ×1
+- A Guide to DeepMind's StarCraft AI Environment [ code ] · ×1
+- A Reusable · ×1
+- A Rubber-Banding System for Gameplay and Race Management · ×1
+- A Simple and Practical Social Dynamics System · ×1
+- A Simple and Robust Knowledge Representation System · ×1
+- A Unified Theory of Locomotion · ×1
+- AAAI Workshop on Reinforcement Learning in Games · ×1
+- AI Act · ×1
+- AI Foundations AI Fundamentals · ×1
+- AI boom · ×1
+- AI slop · ×1
+- AI-Driven Autoplay Agents for Prelaunch Game Tuning · ×1
+- API Design & Communication · ×1
+- API Design & Communication REST · ×1
+- About · ×1
+- Academic AI typically optimises · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Advanced & Computational · ×1
+- Advanced & Computational Condensed Matter · ×1
+- Advanced Branching Techniques · ×1
+- Agent Reaction Time · ×1
+- Algorithmic Optimization · ×1
+- Alibi Generation · ×1
+- All Features · ×1
+- Alpha Zero General [ code ] · ×1
+- AlphaGo · ×1
+- AlphaZero-Gomoku [ code ] · ×1
+- An Architecture Overview for AI in Racing Games · ×1
+- An Architecture for Character-Rich Social Simulation · ×1
+- An Introduction to Utility Theory · ×1
+- Analytics-Based AI Techniques for a Better Gaming Experience · ×1
+- Animation-Driven Locomotion with Locomotion Planning · ×1
+- Annual Computer Poker Competition · ×1
+- Anthropomorphism · ×1
+- Approximation Algorithms · ×1
+- Architecture · ×1
+- Architecture & Case Studies · ×1
+- Artificial Intelligence Hub · ×1
+- Asking the Environment Smart Questions · ×1
+- Asynchronous / time-sliced queries · ×1
+- Author Bios · ×1
+- Automata & Formal Languages · ×1
+- Automated AI Testing · ×1
+- Automated playtesting and QA · ×1
+- Awesome Deep Reinforcement Learning · ×1
+- Awesome StarCraft AI · ×1
+- Behavior Selection Algorithms · ×1
+- Being Where It Counts · ×1
+- Betting Games · ×1
+- Blog · ×1
+- Breathing Life into Your Background Characters · ×1
+- Bridge · ×1
+- Bridging Game Theory and Deep Learning · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Building Utility Decisions into Your Existing Behavior Tree · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CCZero · ×1
+- Category · ×1
+- Chess · ×1
+- Chess-Alpha-Zero [ code ] · ×1
+- Chinese Chess · ×1
+- Choosing Effective Utility-Based Considerations · ×1
+- Choosing a Search Space Representation · ×1
+- Classical Physics Classical Mechanics · ×1
+- Code · ×1
+- Code Optimization DevDeck · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Collision Avoidance for Pre-Planned Locomotion · ×1
+- Combat Dialogue in FEAR · ×1
+- Combat Outcome Prediction for Real-Time Strategy Games · ×1
+- Communication · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Composite · ×1
+- Computational Complexity Theory · ×1
+- Compute · ×1
+- Concern · ×1
+- Conferences and Workshops · ×1
+- Consensus & Coordination · ×1
+- Contact · ×1
+- ControlNet · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Creating the Past · ×1
+- Crowd Pathfinding and Steering using Flow Field Tiles · ×1
+- Cryptography · ×1
+- Crytek’s Target Tracks Perception System · ×1
+- Cube 3D · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cybersecurity · ×1
+- Cybersecurity Cybersecurity Overview · ×1
+- Database Design Overview · ×1
+- Databases · ×1
+- Databases Database Crash Course · ×1
+- Debugging AI with Instant In-Game Scrubbing · ×1
+- Decorator · ×1
+- Deep Pink [ code ] · ×1
+- Deep Q-learning · ×1
+- Deep mind pokerbot for pokerstars and partypoker [ code ] · ×1
+- DeepHoldem [ code ] · ×1
+- DeepStack-Leduc [ paper ] [ code ] · ×1
+- DevOps & CI/CD CI/CD Overview · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Distributed Systems Consensus & Coordination · ×1
+- Distributed Systems Theory · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docker Docker Essentials · ×1
+- Docs · ×1
+- Dota 2 · ×1
+- Dou Di Zhu with Combinational Q-Learning [ paper ] [ code ] · ×1
+- Dou Dizhu · ×1
+- DouDiZhu [ code ] · ×1
+- DouZero · ×1
+- Doudizhu AI using reinforcement learning [ code ] · ×1
+- Dual-Utility Reasoning · ×1
+- Dune II · ×1
+- Dynamic Obstacle Navigation in Fuse · ×1
+- Efficient · ×1
+- Efficient Crowd Simulation for Mobile Games · ×1
+- Ellie · ×1
+- Engine · ×1
+- Escaping the Grid · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Event-Driven Architecture · ×1
+- Event-Driven Architecture Message Brokers & Streaming · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Exploring HTN Planners through Example · ×1
+- Fast Cars · ×1
+- Faster A* with Goal Bounding · ×1
+- Faster Dijkstra Search on Uniform Cost Grids · ×1
+- Financial services · ×1
+- Flappy Bird · ×1
+- Flooding the Influence Map for Chase in Dishonored 2 · ×1
+- Flow fields / continuum crowds · ×1
+- Fork 0 · ×1
+- Formations · ×1
+- Fundamentals · ×1
+- Fundamentals Stable Diffusion · ×1
+- Game & Real-Time Unreal Engine · ×1
+- Game AI · ×1
+- Game AI Appreciation · ×1
+- Game AI Pro · ×1
+- GameDev · ×1
+- Gauge Theory & Standard Model · ×1
+- Generalisation · ×1
+- Git · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go · ×1
+- Godot 4 · ×1
+- Gomoku · ×1
+- GraphQL · ×1
+- Guide to Anticipatory Collision Avoidance · ×1
+- Guide to Effective Auto-Generated Spatial Queries · ×1
+- Gym StarCraft [ code ] · ×1
+- Halo 2 · ×1
+- Hearing · ×1
+- Hidden internal reasoning · ×1
+- Hierarchical AI for Multiplayer Bots in Killzone 3 · ×1
+- Hierarchical Architecture for Group Navigation Behaviors · ×1
+- Hierarchical Portfolio Search in Prismata · ×1
+- Hierarchical pathfinding · ×1
+- Home · ×1
+- Human Enemy AI in The Last of Us · ×1
+- IEEE Conference on Games · ×1
+- IJCAI 2018 Computer Games Workshop · ×1
+- Imitation from player data · ×1
+- Infected AI in The Last of Us · ×1
+- Information & Coding Theory · ×1
+- Informing Game AI through the Study of Neurology · ×1
+- Interest Search · ×1
+- International Computer Games Association · ×1
+- Introduction to GPGPU for AI · ×1
+- Introduction to Search for Games · ×1
+- Kubernetes · ×1
+- Kuhn Poker · ×1
+- Leaf · ×1
+- Leduc Poker · ×1
+- Logging · ×1
+- Logging Visualization in FINAL FANTASY XV · ×1
+- Looking for Trouble · ×1
+- MIT license · ×1
+- Mahjong · ×1
+- Manage cookies · ×1
+- Managing Pacing in Procedural Levels in Warframe · ×1
+- Message Brokers & Streaming · ×1
+- Method · ×1
+- Microservices & Event-Driven · ×1
+- Microtransactions · ×1
+- Modular AI · ×1
+- Modular Tactical Influence Maps · ×1
+- Monorepos · ×1
+- Monte Carlo Tree Search and Related Algorithms for Games · ×1
+- Movement · ×1
+- NAME_GOES_HERE · ×1
+- Name · ×1
+- Net · ×1
+- Network & I/O Optimization · ×1
+- Networking · ×1
+- Networking Networking Overview · ×1
+- Neural Replicator Dynamics · ×1
+- Observability · ×1
+- Observability Metrics & Monitoring · ×1
+- Open-Source Projects · ×1
+- Open-Source Projects Unified Toolkits · ×1
+- Open-world Enemy AI in Mafia III · ×1
+- Operations · ×1
+- Optimization for Smooth Paths · ×1
+- Optimizing Practical Planning for Game AI · ×1
+- Overcoming Pitfalls in Behavior Tree Design · ×1
+- Paragon Bots · ×1
+- Path caching and sharing · ×1
+- Pathfinding Architecture Optimizations · ×1
+- Patterns · ×1
+- Performance Optimization · ×1
+- Performance Optimization Algorithmic Optimization · ×1
+- Persistence · ×1
+- Personality Reinforced Search for Mobile Strategy Games · ×1
+- Petri Nets and AI Arbitration · ×1
+- Phenomenal AI Level-of-Detail Control with the LOD Trader · ×1
+- Physics-based character control · ×1
+- Planning Movement on Player-Modifiable Maps · ×1
+- Platforms & Pipeline Design · ×1
+- Plumbing the Forbidden Depths · ×1
+- Possibility Maps for Opportunistic AI and Believable Worlds · ×1
+- Preface · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Preventing Animation Twinning Using a Simple Blackboard · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Procedural Content Generation · ×1
+- Production · ×1
+- Production Output Formats · ×1
+- Production Rules Implementation in 1849 · ×1
+- Production Systems · ×1
+- Pull requests · ×1
+- Purchase Game AI Pro · ×1
+- Purchase Game AI Pro 2 · ×1
+- Purchase Game AI Pro 3 · ×1
+- PyPokerEngine [ code ] · ×1
+- Quantum & Modern Quantum Mechanics · ×1
+- Quantum Algorithms Research · ×1
+- README · ×1
+- RVO / ORCA · ×1
+- RVO and ORCA · ×1
+- Racing Vehicle Control Systems using PID Controllers · ×1
+- Reactivity and Deliberation in Decision Making Systems · ×1
+- Readme · ×1
+- Real-World Behavior Trees in Script · ×1
+- Recommendation Systems in Games · ×1
+- Related Lists · ×1
+- Relativity · ×1
+- Reload · ×1
+- Renormalization · ×1
+- Report repository · ×1
+- Research Papers · ×1
+- Research Papers Betting Games · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Review and General Papers · ×1
+- Roles · ×1
+- Rolling Your Own Finite-Domain Constraint Solver · ×1
+- Runtime Compiled C++ for Rapid AI Development · ×1
+- S.T.A.L.K.E.R · ×1
+- SAG-AFTRA · ×1
+- Search · ×1
+- Sec · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sense · ×1
+- Separation of Concerns Architecture for AI and Animation · ×1
+- Shaders · ×1
+- Shipped learned opponents · ×1
+- Should STL containers be used in game engines? · ×1
+- Sight · ×1
+- Sign up · ×1
+- Simple chess AI [ code ] · ×1
+- Simulating Character Knowledge Phenomena in Talk of the Town · ×1
+- Simulation Principles from Dwarf Fortress · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Smart Zones to Create the Ambience of Life · ×1
+- Software Testing & QA Unit & Integration · ×1
+- Solving Heads-up Limit Texas Hold’em · ×1
+- Spatial Reasoning for Strategic Decision Making · ×1
+- Squad Coordination in Days Gone · ×1
+- Star 1 · ×1
+- StarCraft II Learning Environment [ paper ] [ code ] · ×1
+- Starcraft 2 · ×1
+- StartCraft II Reinforcement Learning Examples [ code ] · ×1
+- StateTree · ×1
+- Status · ×1
+- Steve Rabin · ×1
+- Stochastic Grammars · ×1
+- Storage · ×1
+- Structural Architecture—Common Tricks of the Trade · ×1
+- Subgoal Graphs for Fast Optimal Pathfinding · ×1
+- Super Mario · ×1
+- Superhuman opponents in research · ×1
+- Support Customer support · ×1
+- Tactical Pathfinding on a NavMesh · ×1
+- Tags · ×1
+- Taming Spatial Queries · ×1
+- Technique · ×1
+- Techniques for Formation Movement using Steering Circles · ×1
+- Techniques for Robust · ×1
+- Template Tricks for Data-Driven Behavior Trees · ×1
+- Terms · ×1
+- Terraform · ×1
+- Testing Distributed Systems · ×1
+- Texas Hold'em · ×1
+- The Behavior Tree Starter Kit · ×1
+- The Illusion of Intelligence · ×1
+- Thermodynamics · ×1
+- Theta* for Any-Angle Pathfinding · ×1
+- Tips and Tricks for a Robust Third-Person Camera System · ×1
+- Topology & Geometry in Computation · ×1
+- Tracing · ×1
+- Training & Tools LoRA Training · ×1
+- Trending repos · ×1
+- Troubleshooting · ×1
+- Trust Center · ×1
+- Unbounded compute and training time · ×1
+- Unified Toolkits · ×1
+- Unity 6 · ×1
+- Unity ML-Agents Toolkit [ paper ] [ code ] · ×1
+- Use · ×1
+- Using Neural Networks to Control Agent Threat Response · ×1
+- Using Queues to Model a Merchant’s Inventory · ×1
+- Using Your Combat AI Accuracy to Balance Difficulty · ×1
+- Version Control Git Crash Course · ×1
+- View all files · ×1
+- Vintage Random Number Generators · ×1
+- Vision Zones and Object Identification Certainty · ×1
+- Weak AI · ×1
+- What is Game AI? · ×1
+- Why GitHub · ×1
+- algorithms · ×1
+- arcade · ×1
+- awesome-game-ai · ×1
+- battalion · ×1
+- board · ×1
+- bottom-up · ×1
+- browser-based · ×1
+- category · ×1
+- cheating · ×1
+- checkers · ×1
+- chess · ×1
+- code · ×1
+- concerns · ×1
+- control-flow · ×1
+- daochen.zha@tamu.edu · ×1
+- datamllab / awesome-game-ai · ×1
+- decompile · ×1
+- demo code · ×1
+- dynamic game difficulty balancing · ×1
+- fighter aircraft dogfighting simulator · ×1
+- gacha · ×1
+- gameplay · ×1
+- gamers · ×1
+- generative adversarial networks · ×1
+- ghosts · ×1
+- gobang [ code ] · ×1
+- golden age of video arcade games · ×1
+- guide to writing better articles · ×1
+- hallucinations · ×1
+- heuristics · ×1
+- idiosyncratic · ×1
+- in-game · ×1
+- intelligence · ×1
+- jump · ×1
+- khlai@tamu.edu · ×1
+- microprocessors · ×1
+- monetization · ×1
+- natural language processing · ×1
+- navigation · ×1
+- open-world · ×1
+- paper · ×1
+- pathfinding · ×1
+- playthroughs · ×1
+- positive statistical correlation · ×1
+- psychosis · ×1
+- removed · ×1
+- robotics · ×1
+- roguelike · ×1
+- run · ×1
+- sandbox · ×1
+- stealth · ×1
+- super-soldiers · ×1
+- tactical · ×1
+- tic-tac-toe · ×1
+- timeline · ×1
+- video · ×1
+- who? · ×1
+- xaitment · ×1
+- 斗地主AI设计与实现 [ code ] · ×1
+

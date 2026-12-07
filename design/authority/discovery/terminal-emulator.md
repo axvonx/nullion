@@ -1,0 +1,15 @@
+# Authority discovery: terminal-emulator (Name a terminal emulator)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://awesome.ecosyste.ms/lists/dakotac1994%2Fawesome-terminal: head 57/62, bank 45/77, 221 list items. An awesome-list of terminal emulators that reportedly has machine-readable data, which makes it easy to harvest.
+  - new to the bank (examples): Repositories, Advisories, Dependency Parser, Dependency Resolver, SBOM Parser, License Parser, Digest, Archives, Diff, Summary, Timeline, Commits, Issues, Sponsors, Docker, Open Collective, Dependabot, Funds, Dashboards, Papers
+- ★ candidate https://github.com/cdleon/awesome-terminals: head 55/62, bank 44/77, 550 list items. A curated GitHub awesome-list with its own 'Terminal Emulators' section that names many current emulators.
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://wiki.archlinux.org/title/List_of_applications/Utilities#Terminal_emulators: head 46/62, bank 48/77, 1592 list items. ArchWiki's maintained list of terminal emulators in subsections (VTE-based, KMS-based, framebuffer-based) and others, including Alacritty, kitty, GNOME Terminal
+  - new to the bank (examples): CuteCom, Liri Terminal, QMLKonsole, shellinabox, Term, Terminal, EasySSH, evilvte, GCM, Velocitty, jless, dvtm, tmux, zellij, Clex, fff, fm, joshuto, nnn, sfm
+- ★ candidate https://en.wikipedia.org/wiki/List_of_terminal_emulators: head 38/62, bank 28/77, 129 list items. Wikipedia's main 'List of' page for notable terminal emulators, grouped by platform (Unix-like, Windows, macOS, others). Older versions also list character-orie
+  - new to the bank (examples): AbsoluteTelnet, AlphaCom, GNOME Terminator, Red Ryder, MacTerminal, MacWise, Minicom, NComm, ProTERM, Qmodem, Telix, Termux, WinComm, Windows Console, Byobu, CHCP, luit, MODE, Screen, tmux
+- ★ candidate https://en.wikipedia.org/wiki/Template:Terminal_emulators: head 33/62, bank 23/77, 70 list items. Wikipedia navbox with links to each terminal emulator that has its own article (e.g. Alacritty, iTerm2, kitty, Konsole, macOS Terminal, mintty, Terminator, Warp
+  - new to the bank (examples): AbsoluteTelnet, AlphaCom, GNOME Terminator, Red Ryder, MacTerminal, MacWise, Minicom, NComm, ProTERM, Qmodem, Telix, Termux, WinComm, Windows Console, Byobu, CHCP, luit, MODE, Screen, tmux
+- · https://wiki.archlinux.org/title/Category:Terminal_emulators: head 23/62, bank 16/77, 27 list items. ArchWiki category that indexes every wiki page about a specific terminal emulator.

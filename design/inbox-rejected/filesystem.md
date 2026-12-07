@@ -27,3 +27,54 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Quobyte DCFS (suggested: heisenbug) — Quobyte DCFS is a distributed filesystem.
 - RozoFS (suggested: heisenbug) — RozoFS is a distributed filesystem.
 - Scality | Scality is a distributed fault-tolerant filesystem (suggested: race) — Scality is a distributed storage system, and the name is a sentence.
+
+## 2026-12-07
+
+- 3FS (suggested: heisenbug) — Distributed filesystem (DeepSeek Fire-Flyer).
+- AUFS (suggested: leak) — Union filesystem layer; out of scope.
+- BeeGFS (suggested: leak) — Parallel network filesystem.
+- CXFS (suggested: race) — Clustered SAN/shared filesystem; distributed, out of scope.
+- CloudStore (suggested: race) — Distributed filesystem.
+- DCE Distributed File System (suggested: race) — Distributed network filesystem.
+- Dell Fluid File System (suggested: heisenbug) — Distributed/clustered NAS filesystem.
+- EncFS (suggested: race) — FUSE stacked encryption layer.
+- Gfarm | Gfarm file system (suggested: heisenbug) — Distributed filesystem.
+- Hadoop Distributed File System (suggested: npe) — Distributed filesystem.
+- IBRIX Fusion | IBRIX (suggested: race) — Distributed parallel filesystem.
+- InterMezzo (suggested: race) — Distributed replicated filesystem.
+- InterPlanetary File System (suggested: leak) — Peer-to-peer distributed protocol.
+- MapR-FS | MapR (suggested: heisenbug) — Distributed filesystem.
+- MooseFS | Moose File System (suggested: leak) — Distributed network filesystem, out of scope.
+- ObjectiveFS (suggested: race) — Distributed object-store filesystem.
+- OneFS (suggested: leak) — Isilon distributed filesystem.
+- OpenAFS (suggested: race) — Network filesystem (AFS).
+- pNFS (suggested: race) — Network filesystem extension of NFS.
+- PUFFS (suggested: heisenbug) — Userspace filesystem framework like FUSE, not a filesystem.
+- POHMELFS | Parallel Optimized Host Message Exchange Layered File System (suggested: heisenbug) — Network filesystem.
+- Quantcast File System (suggested: race) — Distributed filesystem.
+- Quobyte DCFS | Quobyte (suggested: race) — Distributed filesystem.
+- RozoFS (suggested: race) — Distributed filesystem.
+- SAN File System (suggested: race) — IBM distributed SAN filesystem.
+- SSHFS (suggested: leak) — Network filesystem over SSH, explicitly out.
+- SeaweedFS (suggested: race) — Distributed storage system.
+- Tahoe-LAFS (suggested: race) — Distributed filesystem.
+- XtreemFS (suggested: race) — Distributed filesystem.
+
+## 2026-12-07
+
+- HAMMER / HAMMER2 (suggested: leak) — Two separate filesystems joined in one line.
+- ReiserFS / Reiser4 (suggested: npe) — Two separate filesystems joined in one line.
+- DFOUND (suggested: heisenbug) — NetBSD kernel config option, not a filesystem.
+- FAT12 / FAT16 / FAT32 (suggested: npe) — Combined phrase of three FAT variants.
+- FAT16 / FAT16B / FAT16X (suggested: leak) — Combined phrase of FAT16 variants.
+- FFS / FFS2 (suggested: leak) — Combined phrase of two filesystems.
+- FSTATE (suggested: heisenbug) — NetBSD config option, not a filesystem.
+- KEEPON (suggested: heisenbug) — NetBSD config option, not a filesystem.
+- MapR FS (suggested: leak) — Distributed filesystem, out of scope.
+- POHMELFS (suggested: race) — Network filesystem, out of scope.
+- UFS/UFS2 (suggested: leak) — Combined phrase of UFS and UFS2.
+- USTATE (suggested: heisenbug) — NetBSD config option, not a filesystem.
+- ext ext2 (suggested: off-by-one) — Scraped fragment combining ext and ext2.
+- freeino (suggested: heisenbug) — NetBSD config option, not a filesystem.
+- inot2ext2dt (suggested: heisenbug) — NetBSD config option, not a filesystem.
+- versioning file system (suggested: race) — Generic feature category, not a named filesystem implementation.

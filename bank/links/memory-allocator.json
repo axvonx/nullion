@@ -10,10 +10,13 @@
   "SLOB allocator": "https://en.wikipedia.org/wiki/SLOB",
   "SLUB allocator": "https://en.wikipedia.org/wiki/SLUB_(software)",
   "Scalloc": "https://github.com/cksystemsgroup/scalloc",
+  "Scudo": "https://en.wikipedia.org/wiki/Bionic_(software)",
   "SuperMalloc": "https://github.com/kuszmaul/SuperMalloc",
   "TLSF": "https://github.com/mattconte/tlsf",
+  "arena allocator": "https://en.wikipedia.org/wiki/Region-based_memory_management",
   "bootmem": "https://docs.kernel.org/core-api/boot-time-mm.html",
   "buddy allocator": "https://en.wikipedia.org/wiki/Buddy_memory_allocation",
+  "free list allocator": "https://en.wikipedia.org/wiki/Free_list",
   "genalloc": "https://docs.kernel.org/core-api/genalloc.html",
   "hardened_malloc": "https://github.com/GrapheneOS/hardened_malloc",
   "kmalloc": "https://docs.kernel.org/core-api/memory-allocation.html",
@@ -23,6 +26,7 @@
   "nedmalloc": "https://github.com/ned14/nedmalloc",
   "omalloc": "https://man.openbsd.org/malloc.3",
   "phkmalloc": "https://man.freebsd.org/cgi/man.cgi?query=malloc&sektion=3",
+  "pool allocator": "https://en.wikipedia.org/wiki/Memory_pool",
   "ptmalloc": "https://www.gnu.org/software/libc/manual/html_node/The-GNU-Allocator.html",
   "pymalloc": "https://docs.python.org/3/c-api/memory.html",
   "rpmalloc": "https://github.com/mjansson/rpmalloc",
@@ -30,9 +34,6 @@
   "snmalloc": "https://github.com/microsoft/snmalloc",
   "stack allocator": "https://en.wikipedia.org/wiki/Stack-based_memory_allocation",
   "vmalloc": "https://docs.kernel.org/core-api/memory-allocation.html",
-  "zsmalloc": "https://docs.kernel.org/mm/zsmalloc.html",
-  "free list allocator": "https://en.wikipedia.org/wiki/Free_list",
-  "arena allocator": "https://en.wikipedia.org/wiki/Region-based_memory_management",
-  "pool allocator": "https://en.wikipedia.org/wiki/Memory_pool"
+  "zsmalloc": "https://docs.kernel.org/mm/zsmalloc.html"
  }
 }

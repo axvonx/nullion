@@ -1,0 +1,381 @@
+{
+ "Abuse of Functionality": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Abuse of Functionality",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Blind XPath Injection": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Blind XPath Injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CRLF injection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "HTTP header injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Content Spoofing": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Content Spoofing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cross-Frame Scripting": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Cross Frame Scripting",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cross-Site Cooking": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Cross-site cooking",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cross-Site History Manipulation": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Cross Site History Manipulation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cross-Site Tracing": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Cross Site Tracing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Cross-site tracing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cross-User Defacement": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Cross-User Defacement",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Denial of Service": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Denial of Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 18",
+   "text": "Denial of Service",
+   "under": "swisskyrepo/PayloadsAllTheThings/ (dir names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Direct Dynamic Code Evaluation": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Direct Dynamic Code Evaluation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Double Encoding": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Double encoding",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Downgrade attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Downgrade attack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Email injection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+   "text": "Email injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 219",
+   "text": "Email injection",
+   "under": "Wikipedia Category:Injection exploits (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Execution After Redirect": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Execution After Redirect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FREAK": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "FREAK",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Forced browsing": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Forced browsing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Form action hijacking": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Form action hijacking",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Form grabbing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Form grabbing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Frame injection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+   "text": "Frame injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 222",
+   "text": "Frame injection",
+   "under": "Wikipedia Category:Injection exploits (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Full Path Disclosure": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Full Path Disclosure",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HTTP/2 Rapid Reset attack": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "HTTP/2 Reset Attack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "History sniffing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "History sniffing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IDN homograph attack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "IDN homograph attack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IP spoofing via HTTP headers": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "IP Spoofing via HTTP Headers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Log injection": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Log Injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Logjam": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Logjam",
+   "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Man-in-the-Browser": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Man-in-the-browser",
+   "via": "authority-finds.py (web-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Man-in-the-browser attack": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Man-in-the-browser attack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Padding oracle attack": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QRLJacking": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Qrljacking",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RSQL injection": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "RSQL Injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Reflected DOM injection": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Reflected DOM Injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Regular expression denial of service": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Regular expression Denial of Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Resource injection": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Resource Injection",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Self-XSS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Self-XSS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Server-Side Includes": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Server-Side Includes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Session prediction": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Session Prediction",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Setting Manipulation": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Setting Manipulation",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Web parameter tampering": [
+  {
+   "source": "https://owasp.org/www-community/attacks/",
+   "text": "Web Parameter Tampering",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Web shell": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Web shell",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Web skimming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Web skimming",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XML external entity injection": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "XML external entity attack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "session hijacking": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "text": "Cookiemonster attack",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ]
+}

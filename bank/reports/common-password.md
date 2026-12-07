@@ -257,3 +257,14 @@ Bit Flip:
 | precision | done | 12 |
 | search | done | 48 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:52 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (115): assass, asscock, assfuck, assword, beautifu, beelch, hotboy, hotel6, hotlegs, hotmail0, hotred, houhou, japanees, juliana, juneau, junkmail, jupiter2, just4me, lockerroom, lollol, loloxx, longdong, lookin, manhatta, manman, mann, mannn, marcius2, matteo, matthews, matthias, mattie, maxdog, maxell, maxima, maxime, maximo, maxxxx, mayfair, maynard, mazdarx7, mccabe, mdogg, mememe, met2002, metoo, mian, miao, mone, monies, montag, nacked, nang, nian, niang, niao, niceass, nicetits, star12, starligh, starstar, stayout, spank, spanker, spanking, spankme, sperm, sperma, spooge, spunk, squerting, squirt, stiffy, stroker, suck, suckcock, suckdick, sucked, sucker, sucking, suckit, suckme, teen, teenage, teenie, teensex, thighs, thong, threesom, throat, thrust, thumbnils, tickler, titfuck, titman, tits, titten, titts, titty, tosser, tranny, transexual, twat, upyours, ussy, vagina, vibrate, voyeur, vulva, wanker, wanking, weewee, weiner, wetpussy, whore.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/common-password.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

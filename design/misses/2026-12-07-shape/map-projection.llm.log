@@ -1,0 +1,39 @@
+--- gemini call, 18s, exit 0, prompt 1340 chars, stdout 4257 chars
+try", "tier": "heisenbug", "why": "A branch of mathematics, not a map projection."},
+  {"guess": "Hotine_Oblique_Mercator_Two_Point_Center", "member": true, "name": "Hotine Oblique Mercator Two Point Center", "tier": "heisenbug", "why": "A named two-point variant of the Hotine Oblique Mercator projection."},
+  {"guess": "Hotine_Oblique_Mercator_Two_Point_Natural_Origin", "member": true, "name": "Hotine Oblique Mercator Two Point Natural Origin", "tier": "heisenbug", "why": "A named two-point natural-origin variant of the Hotine Oblique Mercator projection."},
+  {"guess": "ISCCP", "member": false, "name": "ISCCP", "tier": "heisenbug", "why": "The International Satellite Cloud Climatology Project, not a map projection."},
+  {"guess": "ISEA", "member": true, "name": "Icosahedral Snyder Equal Area", "tier": "heisenbug", "why": "A named polyhedral equal-area map projection on an icosahedron."},
+  {"guess": "K:", "member": false, "name": "K:", "tier": "heisenbug", "why": "A label for the scale factor parameter, not a map projection."},
+  {"guess": "La Hire", "member": true, "name": "La Hire", "tier": "heisenbug", "why": "A 1701 perspective azimuthal map projection named after Philippe de La Hire."},
+  {"guess": "Latitude", "member": false, "name": "Latitude", "tier": "heisenbug", "why": "A geographic coordinate, not a map projection."},
+  {"guess": "Longitude", "member": false, "name": "Longitude", "tier": "heisenbug", "why": "A geographic coordinate, not a map projection."}
+]
+```
+
+
+--- gemini call, 2s, exit 3, prompt 1351 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"5f64159f-5d7b-4ed5-bb14-4be21dff54ce-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"5f64159f-5d7b-4ed5-bb14-4be21dff54ce-1-2008"}
+--- haiku call, 96s, exit 0, prompt 1687 chars, stdout 4050 chars
+ranch of mathematics, not a projection."}, {"guess": "Hotine_Oblique_Mercator_Two_Point_Center", "member": true, "unsure": false, "name": "Hotine Oblique Mercator Two Point Center", "tier": "race", "why": "A named variant of the Hotine oblique Mercator projection, as used in PROJ and ESRI software."}, {"guess": "Hotine_Oblique_Mercator_Two_Point_Natural_Origin", "member": true, "unsure": false, "name": "Hotine Oblique Mercator Two Point Natural Origin", "tier": "race", "why": "A named variant of the Hotine oblique Mercator projection, as used in PROJ and ESRI software."}, {"guess": "ISCCP", "member": false, "unsure": false, "name": "ISCCP", "tier": "", "why": "A satellite cloud climatology project, not a projection."}, {"guess": "ISEA", "member": true, "unsure": false, "name": "ISEA", "tier": "race", "why": "The Icosahedral Snyder Equal Area projection, a named discrete global grid projection."}, {"guess": "K:", "member": false, "unsure": false, "name": "K:", "tier": "", "why": "A projection parameter label, not a projection."}, {"guess": "La Hire", "member": false, "unsure": true, "name": "La Hire", "tier": "heisenbug", "why": "Possibly a projection by Philippe de La Hire, but I cannot confirm it."}, {"guess": "Latitude", "member": false, "unsure": false, "name": "Latitude", "tier": "", "why": "A coordinate concept, not a projection."}, {"guess": "Longitude", "member": false, "unsure": false, "name": "Longitude", "tier": "", "why": "A coordinate concept, not a projection."}]
+stderr: usage: 2433 in, 3214 out
+--- haiku call, 109s, exit 0, prompt 1606 chars, stdout 3077 chars
+alse, "name": "rX:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "rY:", "member": false, "unsure": false, "name": "rY:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "rZ:", "member": false, "unsure": false, "name": "rZ:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "reliable sources", "member": false, "unsure": false, "name": "reliable sources", "tier": null, "why": "This refers to information sources, not a projection."}, {"guess": "rhumb lines", "member": false, "unsure": false, "name": "rhumb lines", "tier": null, "why": "Rhumb lines are constant-bearing paths, not a projection, though the Mercator projection depicts them as straight lines."}, {"guess": "tX:", "member": false, "unsure": false, "name": "tX:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "tY:", "member": false, "unsure": false, "name": "tY:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "tZ:", "member": false, "unsure": false, "name": "tZ:", "tier": null, "why": "This is a variable-style label, not a projection."}, {"guess": "wolfram.com", "member": false, "unsure": false, "name": "wolfram.com", "tier": null, "why": "This is a website domain, not a projection."}, {"guess": "§ Key", "member": false, "unsure": false, "name": "§ Key", "tier": null, "why": "This is a legend or page-text label, not a projection."}]
+stderr: usage: 2363 in, 1995 out
+--- haiku call, 110s, exit 0, prompt 1698 chars, stdout 4137 chars
+ogy is a branch of mathematics, not a projection."},
+{"guess": "Vertical Offset", "member": false, "unsure": false, "name": "Vertical Offset", "tier": null, "why": "A vertical datum transformation method, not a projection."},
+{"guess": "cylindrical equal-area", "member": false, "unsure": false, "name": "cylindrical equal-area", "tier": null, "why": "A family of projections, not one named method; the named members are Lambert and Gall–Peters."},
+{"guess": "dS:", "member": false, "unsure": false, "name": "dS:", "tier": null, "why": "A metadata or format prefix, not a projection."},
+{"guess": "doi", "member": false, "unsure": false, "name": "doi", "tier": null, "why": "A document identifier scheme, not a projection."},
+{"guess": "dynamic list", "member": false, "unsure": false, "name": "dynamic list", "tier": null, "why": "Not a projection; generic text."},
+{"guess": "editing the page", "member": false, "unsure": false, "name": "editing the page", "tier": null, "why": "Page text, not a projection."},
+{"guess": "emblem", "member": false, "unsure": false, "name": "emblem", "tier": null, "why": "Not a projection; a symbol or badge."},
+{"guess": "grid_north_pole_latitude:", "member": false, "unsure": false, "name": "grid_north_pole_latitude:", "tier": null, "why": "A PROJ parameter name, not a projection."},
+{"guess": "grid_north_pole_longitude:", "member": false, "unsure": false, "name": "grid_north_pole_longitude:", "tier": null, "why": "A PROJ parameter name, not a projection."}]
+stderr: usage: 2426 in, 3752 out

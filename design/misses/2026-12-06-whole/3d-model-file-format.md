@@ -1,0 +1,1883 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## 3d-model-file-format · Name a 3D model file format
+- !UT · ×1
+- 16SVX · ×1
+- 32X · ×1
+- 3D · ×1
+- 3D Studio Max · ×1
+- 3D Topicscape · ×1
+- 3D file format · ×1
+- 3D graphics · ×1
+- 3DML · ×1
+- 3DON · ×1
+- 3DV · ×1
+- 3DV file · ×1
+- 3DW · ×1
+- 3GP · ×1
+- 4D · ×1
+- 8BF · ×1
+- 8SVX · ×1
+- A · ×1
+- A26 · ×1
+- A52 · ×1
+- A78 · ×1
+- AAC · ×1
+- AAF · ×1
+- AB2 · ×1
+- AB3 · ×1
+- ABC Notation · ×1
+- AC · ×1
+- AC3 · ×1
+- ACQ · ×1
+- ADB · ×1
+- ADICHT · ×1
+- ADInstruments · ×1
+- ADOFAI · ×1
+- ADP · ×1
+- ADS · ×1
+- AEP · ×1
+- AFNI · ×1
+- AHK · ×1
+- AIFF · ×1
+- AIMPPL · ×1
+- AIX · ×1
+- ALC · ×1
+- ALP · ×1
+- ALS · ×1
+- ALZip · ×1
+- AMR · ×1
+- ANI · ×1
+- APE · ×1
+- APIs · ×1
+- APK · ×1
+- APP · ×1
+- ARPROJ · ×1
+- AS · ×1
+- ASAT · ×1
+- ASCII · ×1
+- ASCII Drawing Interchange file format · ×1
+- ASCII armored · ×1
+- ASF · ×1
+- ASN.1 · ×1
+- ASP · ×1
+- ASPX · ×1
+- ASS · ×1
+- AST · ×1
+- ASX · ×1
+- AT3 · ×1
+- ATOM · ×1
+- AU · ×1
+- AU3 · ×1
+- AUP · ×1
+- AUP3 · ×1
+- AV1 Image File Format · ×1
+- AVC · ×1
+- AVCHD · ×1
+- AVEVA · ×1
+- AVI · ×1
+- AVIF · ×1
+- AW · ×1
+- AWG · ×1
+- AWK · ×1
+- AWS · ×1
+- AXD · ×1
+- AXX · ×1
+- AbiWord · ×1
+- Ability · ×1
+- Ableton Live · ×1
+- Abstract Syntax Notation One · ×1
+- Abykus · ×1
+- Acronis True Image · ×1
+- ActionScript · ×1
+- Ada · ×1
+- Adjacency matrices · ×1
+- Adobe Acrobat · ×1
+- Adobe After Effects · ×1
+- Adobe Audition · ×1
+- Adobe Dimension · ×1
+- Adobe Director · ×1
+- Adobe Flash · ×1
+- Adobe FrameMaker · ×1
+- Adobe InDesign · ×1
+- Adobe JavaScript · ×1
+- Adobe PhotoDeluxe · ×1
+- Adobe Photoshop · ×1
+- Adobe Photoshop files · ×1
+- Adobe Premiere Pro · ×1
+- Adobe Shockwave · ×1
+- Adobe Substance · ×1
+- Advanced Systems Format · ×1
+- Advantage Database Server · ×1
+- Aegisub · ×1
+- Affinity · ×1
+- Akai MPC · ×1
+- Aldus/Adobe PageMaker · ×1
+- Algodoo · ×1
+- Alias · ×1
+- Alien Swarm · ×1
+- Alpine Linux · ×1
+- America Online · ×1
+- American National Standards Institute · ×1
+- American Truck Simulator · ×1
+- Amiga · ×1
+- AmigaGuide · ×1
+- Amstrad CPC · ×1
+- Analog · ×1
+- Analog waveform · ×1
+- Analyze · ×1
+- Android · ×1
+- Android App Bundle · ×1
+- Android Package · ×1
+- Android TV · ×1
+- Android package · ×1
+- Anim8or · ×1
+- Ansys Electronic Desktop · ×1
+- AppGallery · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Apple Keynote · ×1
+- Apple Numbers · ×1
+- Apple Safari · ×1
+- AppleScript · ×1
+- AppleWorks · ×1
+- Applied Biosystems · ×1
+- Aquafadas · ×1
+- Arduino · ×1
+- AsciiDoc · ×1
+- Aseprite · ×1
+- Ashlar-Vellum · ×1
+- Assembly language · ×1
+- Atari 2600 · ×1
+- Atari 5200 · ×1
+- Atari 7800 · ×1
+- Atari Jaguar · ×1
+- Atari Lynx · ×1
+- Atom · ×1
+- Audacity · ×1
+- AutoCAD · ×1
+- AutoHotkey · ×1
+- AutoIt · ×1
+- Autodesk · ×1
+- Autodesk Inventor · ×1
+- Autodesk Revit · ×1
+- Automatic Test Equipment · ×1
+- Automation · ×1
+- Avro · ×1
+- B · ×1
+- BAC · ×1
+- BAM · ×1
+- BAND · ×1
+- BAS · ×1
+- BASIC · ×1
+- BAT · ×1
+- BB · ×1
+- BBSCENE · ×1
+- BBTHEME · ×1
+- BCF · ×1
+- BCI2000 · ×1
+- BCRES · ×1
+- BCSV · ×1
+- BCWAV · ×1
+- BIK · ×1
+- BLOCK · ×1
+- BLP · ×1
+- BME · ×1
+- BML · ×1
+- BMP · ×1
+- BMS · ×1
+- BMX · ×1
+- BPL · ×1
+- BRAW · ×1
+- BRIK · ×1
+- BRL-CAD · ×1
+- BRRES · ×1
+- BRSTM · ×1
+- BSD · ×1
+- BTI · ×1
+- BTM · ×1
+- BTO · ×1
+- BUFR · ×1
+- BWF · ×1
+- BXM · ×1
+- Backup · ×1
+- Bak file · ×1
+- Balatro · ×1
+- Base64 · ×1
+- Batch file · ×1
+- Bayonetta · ×1
+- Bayonetta 1 · ×1
+- Bedrock Edition · ×1
+- BibTeX · ×1
+- Binary Alignment/Map · ×1
+- Binary file · ×1
+- Binary file / text file · ×1
+- Bink Video · ×1
+- Bitmap Distribution Format · ×1
+- Bitmapped Font · ×1
+- Bittorrent · ×1
+- Black 2 and White 2 · ×1
+- Blackmagic Design · ×1
+- BlindWrite · ×1
+- Blitz Basic · ×1
+- Blizzard Entertainment · ×1
+- Blockbench · ×1
+- Blu-ray · ×1
+- Bohemia Interactive · ×1
+- Bundle · ×1
+- Bungie · ×1
+- Burst Cutting Area · ×1
+- C · ×1
+- C# · ×1
+- C++ · ×1
+- C++Builder · ×1
+- C3 · ×1
+- C3D Toolkit · ×1
+- C3L · ×1
+- C4 · ×1
+- CAB · ×1
+- CAF · ×1
+- CAG · ×1
+- CALS · ×1
+- CAM · ×1
+- CAR · ×1
+- CASIO · ×1
+- CATDrawing · ×1
+- CATIA · ×1
+- CATProcess · ×1
+- CATProduct · ×1
+- CAU · ×1
+- CBF · ×1
+- CBFX · ×1
+- CCP4 · ×1
+- CD-ROM · ×1
+- CD5 · ×1
+- CDDA · ×1
+- CDF · ×1
+- CEL · ×1
+- CELL · ×1
+- CEX · ×1
+- CFL · ×1
+- CFM · ×1
+- CFWB · ×1
+- CGA · ×1
+- CGI · ×1
+- CGM · ×1
+- CGNS · ×1
+- CHM · ×1
+- CIT · ×1
+- CJS · ×1
+- CLASS · ×1
+- CLF · ×1
+- CLIP · ×1
+- CLJ · ×1
+- CLJS · ×1
+- CLS · ×1
+- CMD · ×1
+- CMX · ×1
+- COBOL · ×1
+- COFF · ×1
+- COFFEE · ×1
+- COL · ×1
+- COLLAB · ×1
+- COM · ×1
+- CORE3D · ×1
+- COW · ×1
+- CP/M · ×1
+- CPF · ×1
+- CPL · ×1
+- CPP · ×1
+- CPR · ×1
+- CPS · ×1
+- CRAM · ×1
+- CREDX · ×1
+- CRT · ×1
+- CS · ×1
+- CSF · ×1
+- CSPROJ · ×1
+- CSS · ×1
+- CSV · ×1
+- CTM · ×1
+- CUR · ×1
+- CUST · ×1
+- CWP · ×1
+- Caddie · ×1
+- Cakewalk by BandLab · ×1
+- Cal3D · ×1
+- Caligari Object · ×1
+- Canon · ×1
+- Chasys Draw IES · ×1
+- CheckFree · ×1
+- Cheetah 3D · ×1
+- Chemical Markup Language · ×1
+- Chemical table file · ×1
+- ChickenScheme · ×1
+- Chromebook · ×1
+- Chromium · ×1
+- CinePaint · ×1
+- ClickOnce · ×1
+- Clojure · ×1
+- ClojureScript · ×1
+- Close · ×1
+- CodeWarrior · ×1
+- CoffeeScript · ×1
+- Comma-separated values · ×1
+- Commodore 64 · ×1
+- Common Data Format · ×1
+- Common Lisp · ×1
+- Compact Pro · ×1
+- Comparison of file managers · ×1
+- Comparison of graphics file formats · ×1
+- Compressed File Library · ×1
+- CompuServe · ×1
+- Computer files · ×1
+- Computer-aided · ×1
+- Computer-aided design · ×1
+- Comtrade · ×1
+- Configuration file · ×1
+- Copy-on-write · ×1
+- Corel PHOTO-PAINT · ×1
+- Corel Paradox · ×1
+- Corel Photo-Paint · ×1
+- Corel Presentations · ×1
+- CorelDRAW · ×1
+- Counter-Strike · ×1
+- Crash Bandicoot · ×1
+- Creation Engine · ×1
+- Creative Labs · ×1
+- Creatures · ×1
+- Crostini · ×1
+- Crystal Reports · ×1
+- Cubase · ×1
+- Cyberlink PowerDirector · ×1
+- Cython · ×1
+- D · ×1
+- DARMS File Format · ×1
+- DART · ×1
+- DBA · ×1
+- DBL · ×1
+- DBPF · ×1
+- DBPro123 · ×1
+- DCM · ×1
+- DCU · ×1
+- DDB · ×1
+- DDBJ · ×1
+- DDS · ×1
+- DEM · ×1
+- DESKTOP · ×1
+- DIB · ×1
+- DICOM · ×1
+- DIF · ×1
+- DIFF · ×1
+- DLL · ×1
+- DMKIT · ×1
+- DMO · ×1
+- DNA · ×1
+- DNA sequencing · ×1
+- DNG · ×1
+- DNS zone · ×1
+- DOS · ×1
+- DOS executable · ×1
+- DP · ×1
+- DPM · ×1
+- DRAWIO · ×1
+- DRM · ×1
+- DRP · ×1
+- DSD · ×1
+- DSG · ×1
+- DSK · ×1
+- DSO · ×1
+- DSiWare · ×1
+- DTD · ×1
+- DTED · ×1
+- DTS · ×1
+- DUPX · ×1
+- DVD-ROM · ×1
+- DVI · ×1
+- DVR-MS · ×1
+- Daemon Tools · ×1
+- DarkBASIC · ×1
+- DarkBASIC Professional · ×1
+- Dart · ×1
+- Darwin Information Typing Architecture · ×1
+- Dassault Systèmes · ×1
+- Data compression · ×1
+- Data file · ×1
+- DataCAD · ×1
+- Davinci Resolve 17 · ×1
+- Davka · ×1
+- Day of Defeat · ×1
+- Day of Infamy · ×1
+- DeHackEd · ×1
+- Debian · ×1
+- Degas · ×1
+- Delcam · ×1
+- Delphi · ×1
+- Deluxe Paint · ×1
+- Desktop environments · ×1
+- Destiny 2 · ×1
+- Diagrams.net · ×1
+- Dialogic ADPCM · ×1
+- Digital Geometric Kernel · ×1
+- Digital Imaging and Communications in Medicine · ×1
+- Direct Stream Digital · ×1
+- DirectX · ×1
+- DirectX 3D Model · ×1
+- Directory structure · ×1
+- Directory/folder NTFS links · ×1
+- DiscJuggler · ×1
+- Discuss · ×1
+- Distinguished Encoding Rules · ×1
+- DocBook · ×1
+- Doki Doki Literature Club! · ×1
+- Dolby Atmos · ×1
+- Dolby Digital · ×1
+- Dolby TrueHD · ×1
+- Doom · ×1
+- Doom engine · ×1
+- Drumaxx · ×1
+- DuckDuckGo Private Browser · ×1
+- Duke Nukem 3D · ×1
+- E · ×1
+- E00 · ×1
+- EAGLE Layout Editor · ×1
+- EAR · ×1
+- EAS3 · ×1
+- EBF · ×1
+- EBFX · ×1
+- EBUILD · ×1
+- ECMAScript · ×1
+- EDF · ×1
+- EEA · ×1
+- EEsof · ×1
+- EFS · ×1
+- EGF · ×1
+- EGM · ×1
+- EL · ×1
+- ELF · ×1
+- EMBL · ×1
+- EMF · ×1
+- EML · ×1
+- ENGINE · ×1
+- ENL · ×1
+- ENS · ×1
+- EOSSA · ×1
+- EPS · ×1
+- ERB · ×1
+- ESD · ×1
+- ESRI · ×1
+- EXE · ×1
+- Easy CD Creator · ×1
+- Eiffel · ×1
+- Electric Image · ×1
+- Electronic design automation · ×1
+- Emacs Lisp · ×1
+- Embedded Ruby · ×1
+- EndNote · ×1
+- Enigma Transportation Format · ×1
+- Enterprise Architect · ×1
+- Euro Truck Simulator 2 · ×1
+- European Data Format · ×1
+- Every Type Of File Explained in 16 Minutes · ×1
+- Exchangeable image file format · ×1
+- Executable · ×1
+- Executables · ×1
+- Explaining Audio File Formats · ×1
+- Explaining File Compression Formats · ×1
+- Explaining Image File Formats · ×1
+- Extended file attributes · ×1
+- Extensible 3D · ×1
+- F# · ×1
+- FACT · ×1
+- FAI's · ×1
+- FASTA format · ×1
+- FASTQ format · ×1
+- FBM · ×1
+- FCEUX · ×1
+- FDS · ×1
+- FEF · ×1
+- FITS · ×1
+- FL Studio · ×1
+- FL Studio Mobile · ×1
+- FLA · ×1
+- FLAC · ×1
+- FLARE · ×1
+- FLB · ×1
+- FLIF · ×1
+- FLM · ×1
+- FLP · ×1
+- FLV · ×1
+- FMF · ×1
+- FMRIB Software Library · ×1
+- FMVs · ×1
+- FNFC · ×1
+- FOND · ×1
+- FOR · ×1
+- FPE · ×1
+- FRX · ×1
+- FRZ · ×1
+- FS · ×1
+- FSQ · ×1
+- FTH · ×1
+- FTMB · ×1
+- FUK · ×1
+- FUR · ×1
+- FUSE · ×1
+- Facebook 3D Posts · ×1
+- Famicom Disk System · ×1
+- Fast Tracker · ×1
+- File Allocation Table · ×1
+- File Extension Database · ×1
+- File Extension Database at FileExpert.Net · ×1
+- File attribute · ×1
+- File attribute Extended file attributes · ×1
+- File comparison · ×1
+- File copying · ×1
+- File descriptor · ×1
+- File format · ×1
+- File format List of file formats · ×1
+- File formats · ×1
+- File formats at FileInfo.com · ×1
+- File manager · ×1
+- File manager Comparison of file managers · ×1
+- File sharing · ×1
+- File shortcut · ×1
+- File size · ×1
+- File synchronization · ×1
+- File system · ×1
+- File system Filesystem Hierarchy Standard · ×1
+- File system fragmentation · ×1
+- File transfer · ×1
+- File transfer File sharing · ×1
+- File verification · ×1
+- File-system permissions · ×1
+- FileMaker Pro · ×1
+- Filename · ×1
+- Filename 8.3 filename · ×1
+- Filename extension · ×1
+- Filename extension Lists of filename extensions · ×1
+- Filename mangling · ×1
+- Filesystem Hierarchy Standard · ×1
+- Filmora · ×1
+- Final Cut Pro · ×1
+- Final Draft · ×1
+- Finale · ×1
+- Firebird · ×1
+- Flash cookie · ×1
+- Flatspace · ×1
+- FontForge · ×1
+- Forth · ×1
+- Fortran · ×1
+- FotoInsight · ×1
+- Free · ×1
+- FreeBASIC · ×1
+- FreeCAD · ×1
+- FreeMind · ×1
+- FreeSurfer · ×1
+- Friday Night Funkin · ×1
+- Full Rate · ×1
+- Fusion Table · ×1
+- G-code · ×1
+- GA3 · ×1
+- GBA · ×1
+- GBC · ×1
+- GBS · ×1
+- GCM · ×1
+- GDC · ×1
+- GDF · ×1
+- GDKB · ×1
+- GDLVL · ×1
+- GDR · ×1
+- GDScript · ×1
+- GED · ×1
+- GEDCOM · ×1
+- GG · ×1
+- GIF · ×1
+- GIFV · ×1
+- GIMP · ×1
+- GIS file formats · ×1
+- GITF · ×1
+- GLSLESF · ×1
+- GM6 · ×1
+- GMD · ×1
+- GMK · ×1
+- GML · ×1
+- GMS · ×1
+- GMV · ×1
+- GNU Privacy Guard · ×1
+- GO · ×1
+- GODOT · ×1
+- GOOL · ×1
+- GP · ×1
+- GPX · ×1
+- GRF · ×1
+- GRIB · ×1
+- GRP · ×1
+- GSHEET · ×1
+- GSLIDES · ×1
+- GSM · ×1
+- GYM · ×1
+- GZip · ×1
+- Game Boy · ×1
+- Game Boy Advance · ×1
+- Game Boy Color · ×1
+- Game Gear · ×1
+- Game Maker · ×1
+- GameCube · ×1
+- Gamebryo · ×1
+- GarageBand · ×1
+- Gate · ×1
+- GenBank · ×1
+- Gene transfer format · ×1
+- General feature format · ×1
+- Generative Modelling Language · ×1
+- Genesis · ×1
+- Genome Compiler · ×1
+- Gentoo Linux · ×1
+- GeoJSON · ×1
+- GeoTIFF · ×1
+- Geography Markup Language · ×1
+- Geometry Dash · ×1
+- Gerber file · ×1
+- Gnumeric · ×1
+- Go · ×1
+- Godot · ×1
+- Godot Engine's built-in scripting language · ×1
+- Google Drive · ×1
+- Google Play · ×1
+- Grand Theft Auto · ×1
+- Grand Theft Auto III · ×1
+- Graphics Environment Manager · ×1
+- Greenstreet · ×1
+- Grid file system · ×1
+- Groove Music · ×1
+- GtkRadiant · ×1
+- Guitar Pro · ×1
+- H · ×1
+- HC · ×1
+- HD2 · ×1
+- HDD · ×1
+- HDR · ×1
+- HDi · ×1
+- HE0 · ×1
+- HEC · ×1
+- HEIF · ×1
+- HITRAN · ×1
+- HL2 · ×1
+- HL7aECG · ×1
+- HLP · ×1
+- HPP · ×1
+- HS · ×1
+- HTA · ×1
+- HTML Application · ×1
+- HX · ×1
+- HXML · ×1
+- Haansoft · ×1
+- Haiku · ×1
+- Half-Life 2 · ×1
+- Halo · ×1
+- Hard link · ×1
+- HarmonyOS · ×1
+- HarmonyOS APP Packs · ×1
+- Harwell-Boeing · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Health Level 7 · ×1
+- Helicon Filter · ×1
+- Hidden file and hidden directory · ×1
+- Hierarchical Data Format · ×1
+- High Efficiency Image File Format · ×1
+- Hitachi Vantara · ×1
+- HolyC · ×1
+- Hyper-V · ×1
+- Hyperlinks · ×1
+- I · ×1
+- I-DEAS · ×1
+- IBI · ×1
+- IC · ×1
+- ICC · ×1
+- ICI · ×1
+- ICNS · ×1
+- ICO · ×1
+- IDL · ×1
+- IFF · ×1
+- IGM · ×1
+- IGMESH · ×1
+- IHTML · ×1
+- IJS · ×1
+- ILBM · ×1
+- IMG · ×1
+- INC · ×1
+- INI · ×1
+- INI file · ×1
+- INO · ×1
+- INT · ×1
+- IOB · ×1
+- IPA · ×1
+- IPython · ×1
+- IROCK · ×1
+- ISO · ×1
+- IT · ×1
+- ITCL · ×1
+- ITM · ×1
+- ITN · ×1
+- IaC · ×1
+- Image Line · ×1
+- Image file formats · ×1
+- Image-Line · ×1
+- ImageMagick · ×1
+- Imagine · ×1
+- Impulse Tracker · ×1
+- Infinite Craft · ×1
+- Inkscape · ×1
+- Insurgency · ×1
+- Intelligence · ×1
+- Intellivision · ×1
+- InterBase · ×1
+- Intergraph · ×1
+- Intergraph Standard File Formats · ×1
+- Internet Explorer · ×1
+- Intersystems Caché · ×1
+- Intuit · ×1
+- Itcl · ×1
+- JAG · ×1
+- JAI · ×1
+- JAIC · ×1
+- JAM · ×1
+- JAVA · ×1
+- JBIG · ×1
+- JD · ×1
+- JEDMICS · ×1
+- JEFF · ×1
+- JFM · ×1
+- JFire · ×1
+- JKR · ×1
+- JLS · ×1
+- JMESH · ×1
+- JMesh · ×1
+- JNFT · ×1
+- JNG · ×1
+- JNLP · ×1
+- JP2 · ×1
+- JPEG · ×1
+- JPEG Systems · ×1
+- JPP · ×1
+- JPS · ×1
+- JRF · ×1
+- JS · ×1
+- JSFL · ×1
+- JSON · ×1
+- JSON-LD · ×1
+- JSP · ×1
+- JST · ×1
+- JSTOR · ×1
+- JSX · ×1
+- JSY · ×1
+- JScript · ×1
+- JTAG · ×1
+- JXR · ×1
+- JXS · ×1
+- JXT · ×1
+- Jam music format · ×1
+- Java · ×1
+- Java Web Start · ×1
+- JavaScript · ×1
+- JavaScript XML · ×1
+- Jigsaw ransomware · ×1
+- Joint Committee on Atomic and Molecular Physical Data · ×1
+- Joint Photographic Experts Group · ×1
+- Jupyter · ×1
+- KDB · ×1
+- KDBX · ×1
+- KERN · ×1
+- KEY · ×1
+- KML · ×1
+- KO · ×1
+- KODE · ×1
+- KPRX · ×1
+- KRA · ×1
+- KT · ×1
+- Kdenlive · ×1
+- KeePass · ×1
+- Kern File Format · ×1
+- KernelCAD · ×1
+- KeyCreator · ×1
+- Keyhole Markup Language · ×1
+- Khronos Group · ×1
+- Kobo · ×1
+- KolourPaint · ×1
+- Korg · ×1
+- Kotlin · ×1
+- Krita · ×1
+- L · ×1
+- LA · ×1
+- LBM · ×1
+- LCW · ×1
+- LDR · ×1
+- LDraw · ×1
+- LEF · ×1
+- LEGO Digital Designer · ×1
+- LGT · ×1
+- LHA · ×1
+- LIB · ×1
+- LISP · ×1
+- LIST · ×1
+- LLSP3 · ×1
+- LMMS · ×1
+- LMP · ×1
+- LNK · ×1
+- LNX · ×1
+- LOGIC · ×1
+- LOVE · ×1
+- LOVE2D · ×1
+- LPAC · ×1
+- LPS · ×1
+- LT2 · ×1
+- LUA · ×1
+- LVL · ×1
+- LY · ×1
+- LZW · ×1
+- LabVIEW · ×1
+- Lasso · ×1
+- Lawrence Livermore National Laboratory · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Left 4 Dead · ×1
+- Left 4 Dead 2 · ×1
+- Lego · ×1
+- Library · ×1
+- LibreOffice Base · ×1
+- Lightwave · ×1
+- LilyPond · ×1
+- Linear Reference System · ×1
+- Linking · ×1
+- Linux · ×1
+- List of archive formats · ×1
+- List of audio file formats · ×1
+- List of file formats · ×1
+- List of file signatures · ×1
+- List of filename extensions · ×1
+- List of motion and gesture file formats · ×1
+- List of open-source file formats · ×1
+- List of page description languages · ×1
+- Lists of filename extensions · ×1
+- Loadable kernel module · ×1
+- Lockbit · ×1
+- Logic Pro X · ×1
+- Logtalk · ×1
+- Long filename · ×1
+- Lossless · ×1
+- Lossless audio · ×1
+- Lossy · ×1
+- Lotus 1-2-3 · ×1
+- Lotus Approach · ×1
+- Lotus Freelance Graphics · ×1
+- Lotus Notes · ×1
+- Lotus Organizer · ×1
+- Lotus Word Pro · ×1
+- Lua · ×1
+- Lucid 3-D · ×1
+- M · ×1
+- M3U · ×1
+- M4 · ×1
+- M4V · ×1
+- MAF · ×1
+- MAGIX Music Maker · ×1
+- MAP · ×1
+- MATLAB · ×1
+- MBX · ×1
+- MCADDON · ×1
+- MCMETA · ×1
+- MCR · ×1
+- MCWORLD · ×1
+- MDS · ×1
+- MELMAP · ×1
+- MELMOD · ×1
+- MELROPE · ×1
+- MELSAVE · ×1
+- MEM · ×1
+- MFER · ×1
+- MGMF · ×1
+- MHTML · ×1
+- MIDATA · ×1
+- MIDI · ×1
+- MIFF · ×1
+- MIMODEL · ×1
+- MIN · ×1
+- MINC · ×1
+- MJS · ×1
+- ML · ×1
+- MLOG · ×1
+- MM · ×1
+- MM3D · ×1
+- MML · ×1
+- MMP · ×1
+- MMPP · ×1
+- MMR · ×1
+- MNG · ×1
+- MOD · ×1
+- MOL · ×1
+- MOT · ×1
+- MOTN · ×1
+- MP1 · ×1
+- MP2 · ×1
+- MP3 · ×1
+- MP4 · ×1
+- MPC · ×1
+- MPD · ×1
+- MPEG · ×1
+- MPEG-1 · ×1
+- MPEG-2 · ×1
+- MPEG-4 · ×1
+- MPEG-4 Part 14 · ×1
+- MPQ · ×1
+- MRC · ×1
+- MS-DOS · ×1
+- MSCX · ×1
+- MSG · ×1
+- MSWMM · ×1
+- MT2 · ×1
+- MUP · ×1
+- MUS · ×1
+- MX6HS · ×1
+- MXD · ×1
+- MXL · ×1
+- MYOB Limited · ×1
+- MacBinary · ×1
+- Mach · ×1
+- Mach-O · ×1
+- Macintosh · ×1
+- Magic number · ×1
+- Magnavox Odyssey 2 · ×1
+- Management · ×1
+- MapInfo TAB format · ×1
+- Markdown · ×1
+- Massachusetts General Hospital · ×1
+- Master System · ×1
+- Material Exchange Format · ×1
+- MathML · ×1
+- Mathematica · ×1
+- Matroska · ×1
+- Maya · ×1
+- Medical Imaging NetCDF · ×1
+- Mega Drive/Genesis · ×1
+- Metafile · ×1
+- Metal Gear Rising · ×1
+- Metalink · ×1
+- MicroStation · ×1
+- Microsoft · ×1
+- Microsoft Access · ×1
+- Microsoft DirectX · ×1
+- Microsoft Edge Legacy · ×1
+- Microsoft Excel · ×1
+- Microsoft Office Access 2007 · ×1
+- Microsoft Office theme template · ×1
+- Microsoft Outlook · ×1
+- Microsoft PowerPoint · ×1
+- Microsoft Project · ×1
+- Microsoft Publisher · ×1
+- Microsoft Schedule+ · ×1
+- Microsoft Virtual PC · ×1
+- Microsoft Visio · ×1
+- Microsoft Windows · ×1
+- Microsoft Word · ×1
+- Microsoft Works · ×1
+- Microsoft Write · ×1
+- MidiSoft · ×1
+- Mind Manager · ×1
+- Mindustry · ×1
+- Minecraft · ×1
+- Mixcraft 6 Home Studio · ×1
+- Mobile 3D Graphics API · ×1
+- Mobipocket · ×1
+- Modo · ×1
+- Monkey's Audio · ×1
+- Mozilla · ×1
+- Mozilla Firefox · ×1
+- Multiple Alignment Format · ×1
+- Multiple-image Network Graphics · ×1
+- MuseScore · ×1
+- Music Encoding Initiative · ×1
+- MusicXML · ×1
+- MyInfo · ×1
+- MyPaint · ×1
+- MySQL · ×1
+- N · ×1
+- N-Quads · ×1
+- N-Triples · ×1
+- N64 · ×1
+- NARC · ×1
+- NCBI · ×1
+- NDS · ×1
+- NES · ×1
+- NET · ×1
+- NGC · ×1
+- NI Multisim · ×1
+- NIFF · ×1
+- NII · ×1
+- NITF · ×1
+- NIfTI · ×1
+- NL2PKG · ×1
+- NPC · ×1
+- NPR · ×1
+- NRG · ×1
+- NSV · ×1
+- NTFS links · ×1
+- NTH · ×1
+- NUC · ×1
+- NUD · ×1
+- NUT · ×1
+- NVRAM · ×1
+- NWD · ×1
+- NWF · ×1
+- National Center for Biotechnology Information · ×1
+- National Transfer Format · ×1
+- Native Instruments Komplete · ×1
+- Native Instruments Reaktor · ×1
+- Naughty Dog · ×1
+- Navision · ×1
+- Navisworks · ×1
+- NeXML · ×1
+- Need for Speed · ×1
+- Nemerle · ×1
+- Neo Geo Pocket · ×1
+- Neo Geo Pocket Color · ×1
+- Nero · ×1
+- NetCDF · ×1
+- NetWare · ×1
+- NetWare Loadable Module · ×1
+- Neuroimaging Informatics Technology Initiative · ×1
+- New Executable · ×1
+- NewViews · ×1
+- Newick tree format · ×1
+- Nexus file · ×1
+- Nier · ×1
+- Nikon · ×1
+- Nintendo · ×1
+- Nintendo 3DS · ×1
+- Nintendo 64 · ×1
+- Nintendo DS · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo Switch · ×1
+- Nintendo eShop · ×1
+- NoLimits 2 · ×1
+- Nokia · ×1
+- Norton Ghost · ×1
+- Nota Bene · ×1
+- Notation Interchange File Format · ×1
+- NovaDesk Writer · ×1
+- Nuendo · ×1
+- O · ×1
+- OCX · ×1
+- OCaml · ×1
+- ODF · ×1
+- ODG · ×1
+- ODP · ×1
+- ODS · ×1
+- OE-Cake! · ×1
+- OEC · ×1
+- OEM · ×1
+- OER · ×1
+- OFR · ×1
+- OGG · ×1
+- ORC · ×1
+- ORG · ×1
+- OS/2 · ×1
+- OSF2 · ×1
+- OSZ2 · ×1
+- OTB · ×1
+- OTP · ×1
+- OTS · ×1
+- OV2 · ×1
+- Object REXX · ×1
+- Objective-C · ×1
+- Objective-C++ · ×1
+- Office Open XML · ×1
+- Ogg · ×1
+- Open · ×1
+- Open Artwork System Interchange Standard · ×1
+- Open CASCADE · ×1
+- Open Financial Exchange · ×1
+- Open Media Framework Interchange · ×1
+- Open file formats · ×1
+- OpenAccess · ×1
+- OpenCTM · ×1
+- OpenDocument · ×1
+- OpenHarmony · ×1
+- OpenNURBS Initiative · ×1
+- OpenOffice Base · ×1
+- OpenOffice.org XML · ×1
+- OpenPGP · ×1
+- OpenSSH · ×1
+- OpenType · ×1
+- OpenUtau · ×1
+- Opera · ×1
+- Opera GX · ×1
+- Operations · ×1
+- OptimFROG · ×1
+- Oracle · ×1
+- Organisation · ×1
+- Orienteering · ×1
+- OtsAV · ×1
+- OtsLabs · ×1
+- P · ×1
+- P21 · ×1
+- PA · ×1
+- PAC · ×1
+- PACK · ×1
+- PAL · ×1
+- PAS · ×1
+- PAT · ×1
+- PBM · ×1
+- PBO · ×1
+- PC Engine SuperGrafx · ×1
+- PC2 · ×1
+- PC3 · ×1
+- PCB · ×1
+- PCE · ×1
+- PCL · ×1
+- PCX · ×1
+- PDD · ×1
+- PDE · ×1
+- PDMS · ×1
+- PDN · ×1
+- PDS · ×1
+- PERQ · ×1
+- PEZ · ×1
+- PFM · ×1
+- PFX · ×1
+- PGF · ×1
+- PGM · ×1
+- PHD · ×1
+- PHP · ×1
+- PI2 · ×1
+- PI3 · ×1
+- PICAXE · ×1
+- PICT · ×1
+- PIGM · ×1
+- PIV · ×1
+- PJ · ×1
+- PK3 · ×1
+- PK4 · ×1
+- PKCS#12 · ×1
+- PKCS#7 · ×1
+- PKZIP · ×1
+- PL · ×1
+- PL/I · ×1
+- PLD · ×1
+- PLI · ×1
+- PLS · ×1
+- PM · ×1
+- PMDX · ×1
+- PNG · ×1
+- PNM · ×1
+- PNS · ×1
+- POD · ×1
+- POL · ×1
+- POR · ×1
+- POT · ×1
+- POV · ×1
+- POV-Ray · ×1
+- PP · ×1
+- PPJ · ×1
+- PPM · ×1
+- PPS · ×1
+- PPT · ×1
+- PRDX · ×1
+- PRISON · ×1
+- PRT · ×1
+- PRZ · ×1
+- PS · ×1
+- PS1 · ×1
+- PS1XML · ×1
+- PSC1 · ×1
+- PSD1 · ×1
+- PSM1 · ×1
+- PSP · ×1
+- PSPP · ×1
+- PST · ×1
+- PTB · ×1
+- PTC Creo · ×1
+- PTF · ×1
+- PTS · ×1
+- PTX · ×1
+- PVS · ×1
+- PX · ×1
+- PXM · ×1
+- PXR · ×1
+- PXZ · ×1
+- PY · ×1
+- PYC · ×1
+- PYO · ×1
+- PYX · ×1
+- PagePlus · ×1
+- Paint Shop Pro · ×1
+- Paint.NET · ×1
+- Palm OS Database · ×1
+- Palm OS resource database · ×1
+- Panda3D · ×1
+- PaperPort · ×1
+- Paradox · ×1
+- Parallax Propeller · ×1
+- Parallels Workstation · ×1
+- Parasolids · ×1
+- Parchive · ×1
+- Parquet · ×1
+- Parser · ×1
+- Pascal · ×1
+- Password · ×1
+- Path · ×1
+- Perl · ×1
+- Perl module · ×1
+- Personal information manager · ×1
+- Phred · ×1
+- Pinned Site · ×1
+- Pixar Image Computer · ×1
+- Pixelmator · ×1
+- Pixlr · ×1
+- Plague Inc · ×1
+- Platinum Games · ×1
+- PlayStation 2 · ×1
+- PlayStation Portable · ×1
+- Player · ×1
+- Pokémon Black and White · ×1
+- Pokémon Mini · ×1
+- Portable Compiled Format · ×1
+- Portable Executable · ×1
+- Portable Pixmap · ×1
+- Portable Sound Format · ×1
+- Portable anymap · ×1
+- Portable graymap · ×1
+- Portal · ×1
+- Portal 2 · ×1
+- PostScript · ×1
+- Postal 2 · ×1
+- Power Tab Editor · ×1
+- Pretty Good Privacy · ×1
+- Prezi · ×1
+- Prison Architect · ×1
+- Privacy-enhanced Electronic Mail · ×1
+- Pro Tools · ×1
+- Processing · ×1
+- Procreate · ×1
+- Progressive Graphics File · ×1
+- Progressive Web App · ×1
+- Project DIVA · ×1
+- Project management software · ×1
+- Project64 · ×1
+- Promethean · ×1
+- Properties · ×1
+- Property list · ×1
+- Proprietary file formats · ×1
+- Protein Data Bank · ×1
+- Proton · ×1
+- PuTTY · ×1
+- PuTTYgen · ×1
+- Python · ×1
+- QBasic · ×1
+- QCOW · ×1
+- QCOW2 · ×1
+- QED · ×1
+- QEMU · ×1
+- QMG · ×1
+- QOI · ×1
+- QPW · ×1
+- QTCH · ×1
+- QuArK · ×1
+- Quake · ×1
+- Quake II · ×1
+- Quake III · ×1
+- Quake III Arena · ×1
+- Quake engine · ×1
+- QuarkXPress · ×1
+- Quattro Pro · ×1
+- QuickBASIC · ×1
+- QuickDraw 3D Metafile · ×1
+- QuickTime · ×1
+- Quicken Interchange Format · ×1
+- Quite OK Image · ×1
+- R · ×1
+- R3D · ×1
+- RA · ×1
+- RAKU · ×1
+- RAM · ×1
+- RAR · ×1
+- RAY · ×1
+- RB · ×1
+- RBXL · ×1
+- RBXLX · ×1
+- RBXM · ×1
+- RBXMX · ×1
+- RDF container · ×1
+- RDLEVEL · ×1
+- RDP · ×1
+- RDS · ×1
+- README · ×1
+- REAPER · ×1
+- RED · ×1
+- REDS · ×1
+- RES · ×1
+- RESX · ×1
+- REX · ×1
+- RHEL · ×1
+- RIFF · ×1
+- RIG · ×1
+- RIS · ×1
+- RKA · ×1
+- RKT · ×1
+- RLE · ×1
+- RLL · ×1
+- RM · ×1
+- RMJ · ×1
+- RNA · ×1
+- ROM cartridge · ×1
+- ROM image · ×1
+- ROOT · ×1
+- ROQ · ×1
+- RPP · ×1
+- RS · ×1
+- RSS · ×1
+- RSTS/E · ×1
+- RWX · ×1
+- Racket · ×1
+- Raku · ×1
+- Raku Language · ×1
+- Raster or bitmap · ×1
+- Real Audio Metafile · ×1
+- Real Virtuality · ×1
+- RealAudio · ×1
+- RealMedia · ×1
+- RealPlayer · ×1
+- Realsoft 3D · ×1
+- Rebol · ×1
+- Recovery Partition · ×1
+- Red · ×1
+- Red/System · ×1
+- RefSeq · ×1
+- Reference management software · ×1
+- Reflection seismology · ×1
+- Remote Desktop Protocol · ×1
+- RenderMan · ×1
+- RenderWare · ×1
+- Renderware · ×1
+- Retrieve 4GL · ×1
+- Revit · ×1
+- Revizto · ×1
+- Rexx · ×1
+- Rhythm Doctor · ×1
+- Roblox Studio · ×1
+- RollerCoaster Tycoon · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Rust · ×1
+- S/MIME · ×1
+- S1ES · ×1
+- S3M · ×1
+- SAM · ×1
+- SAV · ×1
+- SB · ×1
+- SBFRES · ×1
+- SC2 · ×1
+- SCALA · ×1
+- SCI · ×1
+- SCM · ×1
+- SCN · ×1
+- SCP-ECG · ×1
+- SCPT · ×1
+- SCPTD · ×1
+- SCR · ×1
+- SCSKIN · ×1
+- SCT · ×1
+- SCW · ×1
+- SD7 · ×1
+- SDC · ×1
+- SDD · ×1
+- SDL · ×1
+- SDXF · ×1
+- SEGY · ×1
+- SES · ×1
+- SF2 · ×1
+- SF3 · ×1
+- SF4 · ×1
+- SFD · ×1
+- SFF · ×1
+- SFK · ×1
+- SFL · ×1
+- SG · ×1
+- SG-1000 · ×1
+- SGI · ×1
+- SGM · ×1
+- SGML · ×1
+- SGX · ×1
+- SH · ×1
+- SHF · ×1
+- SHN · ×1
+- SHOW · ×1
+- SHTML · ×1
+- SHW · ×1
+- SIA · ×1
+- SIGIF · ×1
+- SISX · ×1
+- SIT · ×1
+- SKD · ×1
+- SKI · ×1
+- SKK · ×1
+- SKM · ×1
+- SKO · ×1
+- SKZ · ×1
+- SLK · ×1
+- SLN · ×1
+- SLOP · ×1
+- SLP · ×1
+- SMDL · ×1
+- SMI · ×1
+- SMK · ×1
+- SMP · ×1
+- SMPTE · ×1
+- SMS · ×1
+- SND · ×1
+- SNF · ×1
+- SNG · ×1
+- SNP · ×1
+- SO · ×1
+- SOL · ×1
+- SPC · ×1
+- SPEF · ×1
+- SPICE · ×1
+- SPIN · ×1
+- SPRITE3 · ×1
+- SPWN · ×1
+- SQ program · ×1
+- SQF · ×1
+- SQM · ×1
+- SRM · ×1
+- SSI · ×1
+- SSPSS · ×1
+- STC · ×1
+- STI · ×1
+- STK · ×1
+- STM · ×1
+- STR · ×1
+- SVELTE · ×1
+- SVG · ×1
+- SVI · ×1
+- SVP · ×1
+- SWF · ×1
+- SWIG · ×1
+- SXC · ×1
+- SXD · ×1
+- SXI · ×1
+- SXM · ×1
+- SYJS · ×1
+- SYLK · ×1
+- SYM · ×1
+- SYPY · ×1
+- SZS · ×1
+- Sage Sterling · ×1
+- Samsung · ×1
+- Scala · ×1
+- Scheme · ×1
+- Scilab · ×1
+- Scitex · ×1
+- Scratch · ×1
+- Scream Tracker · ×1
+- Scribus · ×1
+- Secure Shell · ×1
+- Seed7 · ×1
+- Sega 32X · ×1
+- Sega Genesis · ×1
+- Semantic file system · ×1
+- Series 40 · ×1
+- Server Normal Format · ×1
+- Shadow · ×1
+- Shapr3D · ×1
+- Shell script · ×1
+- Shortcut · ×1
+- Shortcut Alias · ×1
+- Shorten · ×1
+- Sibelius · ×1
+- Sidecar file · ×1
+- Silicon Graphics · ×1
+- Sim City 4 · ×1
+- Simplified molecular input line entry specification · ×1
+- SketchUp · ×1
+- Sketchup · ×1
+- Smes · ×1
+- Snes9x · ×1
+- SoC · ×1
+- SoftMaker · ×1
+- Softimage · ×1
+- Solaris · ×1
+- SolidWorks · ×1
+- Solidedge · ×1
+- Sony PlayStation · ×1
+- Sony PlayStation 2 · ×1
+- Sorenson codec · ×1
+- Sound Forge · ×1
+- Sound Interface Device · ×1
+- Soundblaster · ×1
+- Source · ×1
+- SpaceClaim · ×1
+- Sparse file · ×1
+- Speex · ×1
+- Spin · ×1
+- Squirrel · ×1
+- Standard Flowgram Format · ×1
+- Standard ML · ×1
+- Standard Music Description Language · ×1
+- Star Wars · ×1
+- StarCraft · ×1
+- StarOffice · ×1
+- State Description Language · ×1
+- Static · ×1
+- Steam · ×1
+- Steinberg · ×1
+- StepMania · ×1
+- Stockholm format · ×1
+- Stud.io · ×1
+- StudioFactory · ×1
+- Sun Microsystems · ×1
+- Super Audio CD · ×1
+- Super Famicom · ×1
+- Super NES · ×1
+- Super Nintendo Entertainment System · ×1
+- Survivalcraft · ×1
+- Svelte · ×1
+- Swap file · ×1
+- Swiss-Prot · ×1
+- Switch · ×1
+- Symbian · ×1
+- Symbolic link · ×1
+- SynFactory · ×1
+- Synthesizer V Studio · ×1
+- System V Release 4 · ×1
+- System file · ×1
+- SystemVerilog · ×1
+- TAB · ×1
+- TAK · ×1
+- TAP · ×1
+- TC · ×1
+- TCL · ×1
+- TDDD · ×1
+- TDF · ×1
+- TFM · ×1
+- TGA · ×1
+- TGAX · ×1
+- TGO · ×1
+- THD · ×1
+- THMX · ×1
+- TIFF · ×1
+- TIFF/EP · ×1
+- TLB · ×1
+- TLF · ×1
+- TMO · ×1
+- TNS · ×1
+- TORCH − CodeTorch Project File · ×1
+- TPL · ×1
+- TRES · ×1
+- TS · ×1
+- TSCN · ×1
+- TSV · ×1
+- TSX · ×1
+- TTA · ×1
+- TTF · ×1
+- TXM · ×1
+- TZX · ×1
+- Tab-Separated Values · ×1
+- Tab-separated values · ×1
+- Tcl · ×1
+- TeX font metric · ×1
+- Team Fortress 2 · ×1
+- Team Salvato · ×1
+- Temporary file · ×1
+- Temporary folder · ×1
+- Terminal Reality · ×1
+- Texinfo · ×1
+- The Powder Toy · ×1
+- The Sims 2 · ×1
+- The Systems Biology Markup Language · ×1
+- ThinkFree · ×1
+- This list may not reflect recent changes · ×1
+- Titanfall · ×1
+- Titanfall 2 · ×1
+- TomTom · ×1
+- TopoJSON · ×1
+- Torque Game Engine · ×1
+- Touchstone · ×1
+- TrackMania · ×1
+- TrackMania Turbo · ×1
+- Tracker · ×1
+- Trackmania · ×1
+- Transistor · ×1
+- Transmission · ×1
+- TrueCrypt · ×1
+- TrueType · ×1
+- Truevision · ×1
+- Turbo Pascal · ×1
+- TurboCAD · ×1
+- TurboGrafx-16/PC Engine · ×1
+- TurboTax · ×1
+- TypeScript · ×1
+- Types · ×1
+- U · ×1
+- UASSET · ×1
+- UAX · ×1
+- UBJSON · ×1
+- UMAP · ×1
+- UMD · ×1
+- UMTS · ×1
+- UMX · ×1
+- UNI · ×1
+- UNR · ×1
+- UP − Pocket Up project · ×1
+- UPF · ×1
+- UPK · ×1
+- URL · ×1
+- USLD · ×1
+- UST · ×1
+- USTX · ×1
+- USX · ×1
+- UT3 · ×1
+- UTX · ×1
+- Ubisoft Montpellier · ×1
+- Ubisoft Montreal · ×1
+- Unicode · ×1
+- Unified Font Object · ×1
+- Uniform Office Format · ×1
+- Universal 3D · ×1
+- Universal Data Link · ×1
+- University of California · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Unreal · ×1
+- Unreal Engine · ×1
+- Unreal Tournament · ×1
+- Unreal Tournament 2003 · ×1
+- Unreal Tournament 2004 · ×1
+- Unreal Tournament 3 · ×1
+- Utah State University · ×1
+- Utau · ×1
+- V5BLOCKS − VEXcode V5 Project File · ×1
+- VAC · ×1
+- VAP · ×1
+- VB · ×1
+- VBG · ×1
+- VBOX · ×1
+- VBP · ×1
+- VBPROJ · ×1
+- VBS · ×1
+- VBScript · ×1
+- VBX · ×1
+- VC · ×1
+- VCLS · ×1
+- VCPROJ · ×1
+- VDI · ×1
+- VDPROJ · ×1
+- VEC · ×1
+- VEXcode V5 · ×1
+- VFD · ×1
+- VGM · ×1
+- VHDL · ×1
+- VI · ×1
+- VIM · ×1
+- VMC · ×1
+- VMDK · ×1
+- VMEM · ×1
+- VMF · ×1
+- VMO · ×1
+- VMSD · ×1
+- VMSN · ×1
+- VMSS · ×1
+- VMT · ×1
+- VMTM · ×1
+- VMX · ×1
+- VMXF · ×1
+- VMware · ×1
+- VPJ · ×1
+- VPK · ×1
+- VPR · ×1
+- VPROJ · ×1
+- VQF · ×1
+- VRBLOCKS − VEXcode VR Project File · ×1
+- VRML97 · ×1
+- VSD · ×1
+- VSDC Free Video Editor · ×1
+- VSO · ×1
+- VSQ · ×1
+- VSQX · ×1
+- VSV · ×1
+- VTF · ×1
+- VUD · ×1
+- VVVVVV · ×1
+- VWX · ×1
+- Valve · ×1
+- Vanquish · ×1
+- VariCAD · ×1
+- Variant Call Format · ×1
+- Vector graphics · ×1
+- Vectorworks · ×1
+- Vectrex · ×1
+- Ventura Publisher · ×1
+- VeraCrypt · ×1
+- Verilog · ×1
+- Video CD · ×1
+- VideoPad · ×1
+- Virtual Boy · ×1
+- Virtual Server · ×1
+- VirtualBox · ×1
+- Visual Basic · ×1
+- Visual C++ · ×1
+- Visual Studio · ×1
+- Visual Studio Code · ×1
+- Vocaloid · ×1
+- Vue.js · ×1
+- WAD · ×1
+- WAR · ×1
+- WASM · ×1
+- WAT · ×1
+- WATCH · ×1
+- WAV · ×1
+- WBFS · ×1
+- WFDB · ×1
+- WFP · ×1
+- WIM · ×1
+- WIN · ×1
+- WINGS · ×1
+- WK1 · ×1
+- WK3 · ×1
+- WK4 · ×1
+- WKS · ×1
+- WLMP · ×1
+- WMA · ×1
+- WMB · ×1
+- WMF · ×1
+- WMV · ×1
+- WOFF · ×1
+- WQ1 · ×1
+- WRAP · ×1
+- WRZ · ×1
+- WS · ×1
+- WSC · ×1
+- WTA · ×1
+- WTP · ×1
+- WTV · ×1
+- WV · ×1
+- Watchout · ×1
+- WavPack · ×1
+- Waveform viewer · ×1
+- Wavefront .obj file · ×1
+- Web Archive · ×1
+- Web Open Font Format · ×1
+- Web application · ×1
+- Web template · ×1
+- WebAssembly · ×1
+- WebM · ×1
+- WebP · ×1
+- Wii · ×1
+- WiiU · ×1
+- WinRAR · ×1
+- Windows · ×1
+- Windows File Explorer · ×1
+- Windows Fundamentals for Legacy PC · ×1
+- Windows Live Movie Maker · ×1
+- Windows Media · ×1
+- Windows Media Audio · ×1
+- Windows Media Center · ×1
+- Windows Media Video · ×1
+- Windows Movie Maker · ×1
+- Windows Phone · ×1
+- Windows Phone package · ×1
+- Windows PowerShell · ×1
+- Windows Vista · ×1
+- Windows XP Media Center Edition · ×1
+- Wings3D · ×1
+- WonderSwan · ×1
+- WonderSwan Color · ×1
+- WordPerfect · ×1
+- Workstation · ×1
+- Write · ×1
+- X · ×1
+- X Window System · ×1
+- X.509 · ×1
+- XAR · ×1
+- XBM · ×1
+- XCOFF · ×1
+- XDF · ×1
+- XLF · ×1
+- XLK · ×1
+- XLR · ×1
+- XLS · ×1
+- XLSB · ×1
+- XLSM · ×1
+- XLT · ×1
+- XLTM · ×1
+- XLW · ×1
+- XM · ×1
+- XML Style Sheet · ×1
+- XPI · ×1
+- XPL · ×1
+- XPM · ×1
+- XProc · ×1
+- XQ · ×1
+- XQuery · ×1
+- XSF · ×1
+- XSL · ×1
+- XSL-FO · ×1
+- XSLT · ×1
+- XSPF · ×1
+- XV0 · ×1
+- XVL · ×1
+- Xara · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xcode · ×1
+- Y · ×1
+- YAML · ×1
+- YAODL · ×1
+- YM · ×1
+- YM2149 · ×1
+- YM2612 · ×1
+- YNI · ×1
+- YUV · ×1
+- Yet Another Markup Language · ×1
+- You Need a Budget · ×1
+- Z-machine · ×1
+- Z80 · ×1
+- ZBMX · ×1
+- ZED · ×1
+- ZIM · ×1
+- ZIP · ×1
+- ZONE · ×1
+- ZPL · ×1
+- ZSNES · ×1
+- ZST · ×1
+- ZVF · ×1
+- ZX Spectrum · ×1
+- Zebra Technologies · ×1
+- Zero-byte file · ×1
+- Zmodeler · ×1
+- Zone file · ×1
+- Zstd · ×1
+- aMSN · ×1
+- buildingSMART · ×1
+- compressed Degas picture files · ×1
+- dBase · ×1
+- eXperimental Computing Facility · ×1
+- iMovie · ×1
+- iOS · ×1
+- iPadOS · ×1
+- iPod · ×1
+- iPod games · ×1
+- legacy 3D Studio · ×1
+- mIRC · ×1
+- macOS · ×1
+- n-Track Studio · ×1
+- nSignE · ×1
+- qBittorrent · ×1
+- tvOS · ×1
+- uTorrent · ×1
+- uncompressed Degas picture files · ×1
+- visionOS · ×1
+- waJournal · ×1
+- watchOS · ×1
+- xDT · ×1

@@ -222,3 +222,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): Rule of least surprise -> Principle of least astonishment, Principle of least authority -> Principle of least privilege.
 - Rejected to design/inbox-rejected/design-principle.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:17 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Secure by design, Abstraction principle, Rule of Three, Boy Scout Rule, Do The Simplest Thing That Could Possibly Work, Do One Thing and Do It Well, Encapsulate What Varies, Favor composition over inheritance, Make it work, make it right, make it fast, Separation of mechanism and policy.
+- Folded into an existing answer as an alias (2): Law of Conservation of Complexity -> Tesler's law, Once and Only Once -> DRY.
+- Rejected to design/inbox-rejected/design-principle.md: 14.
+- Left for you in the Inbox: 13 (12 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:16 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): High cohesion, Low Coupling, GRASP, Minimize the accessibility of classes and members, Deutsch limit, Everything is a file, Handle text streams.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/design-principle.md: 3.
+- Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name).

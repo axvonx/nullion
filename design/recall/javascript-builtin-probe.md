@@ -1,0 +1,128 @@
+# Head-recall probe: javascript-builtin (Name a JavaScript built-in)
+
+Head (21 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 104 of 114 real probe answers are playable (91%); 0 only in the Inbox; 10 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Annex B legacy items: __proto__, toGMTString, __defineGetter__, __lookupGetter__, setYear
+- global constructors: Float64Array
+- static methods: Number.isInteger, Array.fromAsync, String.raw, Symbol.asyncIterator
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Float64Array (×1): **to the Inbox** as Float64Array (leak): Typed array constructor defined in ECMA-262.
+- Number.isInteger (×1): **to the Inbox** as Number.isInteger (leak): Static method of Number defined in ES2015.
+- Array.fromAsync (×1): **to the Inbox** as Array.fromAsync (race): Static Array method added in ES2026 and shipped by engines.
+- String.raw (×1): **to the Inbox** as String.raw (leak): Static tag function on String defined in ES2015.
+- Symbol.asyncIterator (×1): **to the Inbox** as Symbol.asyncIterator (race): Well-known symbol property of Symbol defined in ES2018.
+- __proto__ (×1): **to the Inbox** as __proto__ (leak): Annex B accessor property on Object.prototype, listed in scope.
+- toGMTString (×1): **to the Inbox** as Date.prototype.toGMTString (heisenbug): Annex B legacy Date method, alias of toUTCString.
+- __defineGetter__ (×1): **to the Inbox** as Object.prototype.__defineGetter__ (heisenbug): Annex B legacy Object.prototype method.
+- __lookupGetter__ (×1): **to the Inbox** as Object.prototype.__lookupGetter__ (heisenbug): Annex B legacy Object.prototype method.
+- setYear (×1): **to the Inbox** as Date.prototype.setYear (heisenbug): Annex B legacy Date method.
+
+## Covered
+- Array
+- Object
+- String
+- Date
+- Promise
+- Map
+- Set
+- Number
+- Boolean
+- RegExp
+- Function
+- Symbol
+- Proxy
+- WeakMap
+- BigInt
+- Uint8Array
+- WeakSet
+- WeakRef
+- FinalizationRegistry
+- DataView
+- SharedArrayBuffer
+- ArrayBuffer
+- Math
+- JSON
+- Intl
+- Reflect
+- Atomics
+- Intl.DateTimeFormat
+- Intl.NumberFormat
+- Intl.Collator
+- Intl.Segmenter
+- Intl.PluralRules
+- Intl.RelativeTimeFormat
+- Intl.ListFormat
+- Error
+- TypeError
+- RangeError
+- SyntaxError
+- ReferenceError
+- EvalError
+- URIError
+- AggregateError
+- parseInt
+- parseFloat
+- isNaN
+- isFinite
+- eval
+- encodeURIComponent
+- decodeURIComponent
+- encodeURI
+- decodeURI
+- undefined
+- NaN
+- Infinity
+- globalThis
+- JSON.stringify
+- JSON.parse
+- Object.keys
+- Array.from
+- Promise.all
+- Math.max
+- Math.floor
+- Object.assign
+- Array.isArray
+- Object.entries
+- Math.random
+- Object.freeze
+- Promise.allSettled
+- Promise.race
+- Object.fromEntries
+- Object.groupBy
+- Atomics.waitAsync
+- Reflect.ownKeys
+- Math.clz32
+- Math.fround
+- push
+- filter
+- forEach
+- toString
+- slice
+- splice
+- reduce
+- join
+- indexOf
+- includes
+- flat
+- flatMap
+- padStart
+- findLast
+- localeCompare
+- copyWithin
+- toSpliced
+- toSorted
+- codePointAt
+- matchAll
+- toWellFormed
+- getTimezoneOffset
+- escape
+- unescape
+- substr
+- getYear
+- anchor
+- trimLeft
+- fontcolor

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "why": "Official kernel docs for /proc/sys/kernel/*. Lists every kernel.* tunable (e.g. kernel.panic, kernel.pid_max, kernel.randomize_va_space) with descriptions."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "why": "Official kernel docs for /proc/sys/vm/*. Lists every vm.* tunable (e.g. vm.swappiness, vm.overcommit_memory, vm.dirty_ratio)."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "why": "Official kernel docs for /proc/sys/fs/*. Lists the fs.* tunables (e.g. fs.file-max, fs.inotify.*, fs.protected_symlinks) and binfmt_misc."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/net.html",
+   "why": "Official kernel docs for /proc/sys/net/*. Lists the net.core.* tunables (e.g. net.core.somaxconn, net.core.rmem_max) and other non-IP net keys."
+  },
+  {
+   "url": "https://docs.kernel.org/networking/ip-sysctl.html",
+   "why": "Official IP sysctl reference. Lists every net.ipv4.* and net.ipv6.* tunable (e.g. net.ipv4.ip_forward, net.ipv4.tcp_syncookies) with types and defaults."
+  },
+  {
+   "url": "https://docs.kernel.org/admin-guide/sysctl/index.html",
+   "why": "Index of the /proc/sys docs. Links the per-subdirectory pages (abi, crypto, debug, dev, fs, kernel, net, sunrpc, user, vm, xen) so the remaining pages, such as abi.html and user.html, can be harvested too."
+  }
+ ]
+}

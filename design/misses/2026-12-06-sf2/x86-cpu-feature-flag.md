@@ -1,0 +1,423 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## x86-cpu-feature-flag · Name an x86 CPU feature flag
+- /proc/cpuinfo · ×1
+- 0=RIP · ×1
+- 0Ah · ×1
+- 0Bh · ×1
+- 0Ch · ×1
+- 0Dh · ×1
+- 0Eh · ×1
+- 0Fh · ×1
+- 0h · ×1
+- 0x · ×1
+- 10h · ×1
+- 11h · ×1
+- 12h · ×1
+- 13h · ×1
+- 14h · ×1
+- 15h · ×1
+- 16h · ×1
+- 17h · ×1
+- 180nm Athlon · ×1
+- 18h · ×1
+- 19h · ×1
+- 1=LIP · ×1
+- 1Ah · ×1
+- 1h · ×1
+- 1x · ×1
+- 2h · ×1
+- 2x · ×1
+- 3h · ×1
+- 3x · ×1
+- 4h · ×1
+- 4x · ×1
+- 5h · ×1
+- 5x · ×1
+- 5x86 · ×1
+- 6h · ×1
+- 6x · ×1
+- 7h · ×1
+- 7x · ×1
+- 8h · ×1
+- 8x · ×1
+- 9h · ×1
+- 9x · ×1
+- ACPI · ×1
+- AMD · ×1
+- AMD Fam ≥17h · ×1
+- AMD Geode GX · ×1
+- AMD Jaguar · ×1
+- AMD Jaguar [ 257 ] · ×1
+- AMD-Vi / VT-d · ×1
+- AMD64 · ×1
+- AMD64 Technology Indirect Branch Control Extension · ×1
+- APIC · ×1
+- APX · ×1
+- ARM · ×1
+- ARM architectures · ×1
+- ASCII · ×1
+- ASF · ×1
+- ASIC · ×1
+- AVX10 · ×1
+- Advanced Micro Devices · ×1
+- Advanced Performance Extensions · ×1
+- Advanced Programmable Interrupt Controller · ×1
+- Advanced Vector Extensions 2 · ×1
+- Advanced bit manipulation · ×1
+- Alder Lake · ×1
+- Alpha · ×1
+- Alpha MVI · ×1
+- Apple Rosetta 2 · ×1
+- Archived · ×1
+- Athlon · ×1
+- Athlon 64 · ×1
+- Athlon MP · ×1
+- Athlon XP · ×1
+- Atom · ×1
+- AuthenticAMD · ×1
+- Ax · ×1
+- BIOS · ×1
+- Binary · ×1
+- Bit · ×1
+- Bit Manipulation Instruction Set 1 · ×1
+- Bit Manipulation Instruction Set 2 · ×1
+- Bit manipulation · ×1
+- Bitdefender · ×1
+- Bitdefender Napoca · ×1
+- Bits · ×1
+- Bobcat · ×1
+- Bulldozer · ×1
+- Butterfly · ×1
+- Bx · ×1
+- C7 · ×1
+- CLMUL · ×1
+- CPU · ×1
+- CPU-X · ×1
+- CPU-Z · ×1
+- CR3 · ×1
+- CR4 · ×1
+- CR4.MCE · ×1
+- CR4.PGE · ×1
+- CR8 · ×1
+- Celeron · ×1
+- Centaur · ×1
+- Centaur CNS · ×1
+- Compaq · ×1
+- Compressed instructions · ×1
+- Core 2 Duo · ×1
+- Core 2 Duo 8000 series · ×1
+- Core Duo · ×1
+- Crystal · ×1
+- Crystalwell · ×1
+- Cx · ×1
+- Cyrix · ×1
+- Cyrix 5x86 · ×1
+- Cyrix 6x86 · ×1
+- DEC Alpha · ×1
+- DEI · ×1
+- DM&P Vortex86 EX2 · ×1
+- DSP · ×1
+- Duty Cycling · ×1
+- Dx · ×1
+- E · ×1
+- EAX · ×1
+- EBX · ×1
+- ECX · ×1
+- EDX · ×1
+- EFLAGS register · ×1
+- EVEX prefix · ×1
+- Earlier Intel 486 · ×1
+- Easter egg · ×1
+- Efficeon · ×1
+- Elbrus-MCST · ×1
+- Ex · ×1
+- Excavator · ×1
+- Extended 3DNow! · ×1
+- FCMOV · ×1
+- FEX-Emu · ×1
+- FFI · ×1
+- FP16 · ×1
+- FX!32 · ×1
+- Family ID + Extended Family ID · ×1
+- Fused multiply-add · ×1
+- Fx · ×1
+- General-purpose registers · ×1
+- Genuine RDC · ×1
+- GenuineAO486 · ×1
+- GenuineIntel · ×1
+- Geode · ×1
+- Geode by NSC · ×1
+- Gibibyte · ×1
+- Hygon · ×1
+- Hygon Dhyana · ×1
+- HygonGenuine · ×1
+- Hyper-V · ×1
+- Hypervisors · ×1
+- Hz · ×1
+- IA32_HWP_STATUS · ×1
+- IA32_PM_CTL1 · ×1
+- IA64 · ×1
+- IBM · ×1
+- IDT · ×1
+- IDT WinChip · ×1
+- IP core · ×1
+- Instruction Based Sampling · ×1
+- Instruction set · ×1
+- Intel · ×1
+- Intel 486 · ×1
+- Intel 64 and IA-32 Architectures Software Developer's Manual · ×1
+- Intel Atom · ×1
+- Intel Core · ×1
+- Intel HAXM · ×1
+- Intel KGT · ×1
+- Intel Overdrive Processor · ×1
+- Intel Turbo Boost · ×1
+- Intel VT-x or AMD-v virtualization · ×1
+- Intel x86 Architecture Distribution of Trusty OS · ×1
+- Itanium · ×1
+- Itanium 2 · ×1
+- Ivy Bridge · ×1
+- Ivy Bridge -based processors · ×1
+- Jaguar · ×1
+- K10 · ×1
+- K5 · ×1
+- K6 · ×1
+- K8 · ×1
+- KVM · ×1
+- Katmai · ×1
+- L · ×1
+- LZCNT · ×1
+- LaGrande · ×1
+- Later Intel 486 and Pentium · ×1
+- Learn how and when to remove this message · ×1
+- Linux KVM · ×1
+- Linux KVM Hv" [ 161 ] · ×1
+- Linux Kernel · ×1
+- Llano · ×1
+- Lockheed Martin · ×1
+- Lockheed Martin LMHS · ×1
+- Long mode · ×1
+- MAX · ×1
+- MBE8C-PC v.2 · ×1
+- MCST · ×1
+- MCST Elbrus · ×1
+- MDMX · ×1
+- MIPS · ×1
+- MIPS-3D · ×1
+- MIPS16e ASE · ×1
+- MIPS32/64 · ×1
+- MSRs · ×1
+- MSVC · ×1
+- MVI · ×1
+- MXCSR · ×1
+- MXU · ×1
+- Machine Check Exception · ×1
+- Machine check architecture · ×1
+- Machine-check exceptions · ×1
+- MediaGX · ×1
+- MediaGXm · ×1
+- Memory Type Range Registers · ×1
+- Meteor Lake · ×1
+- Meteor Lake -based processors · ×1
+- MiSTer · ×1
+- MiSTer AO486 · ×1
+- Microsoft Hyper-V · ×1
+- Model-specific registers · ×1
+- Montgomery Multiplier · ×1
+- Motorola 68000 series · ×1
+- Motorola 68010 · ×1
+- NEON · ×1
+- NET · ×1
+- NMI · ×1
+- National Semiconductor · ×1
+- Nehalem · ×1
+- Nehalem -based processors · ×1
+- Nested Paging · ×1
+- NetBSD NVMM · ×1
+- NetBurst · ×1
+- NexGen · ×1
+- NexGenDriven · ×1
+- Non-Maskable interrupt · ×1
+- Northbridge · ×1
+- OEM · ×1
+- One such implementation · ×1
+- OpenBSD · ×1
+- OpenBSD VMM · ×1
+- Original equipment manufacturer · ×1
+- P-state · ×1
+- P5 Pentium · ×1
+- PA-RISC · ×1
+- PC-98 · ×1
+- PECI · ×1
+- Parallels · ×1
+- Pentium · ×1
+- Pentium 4 · ×1
+- Pentium 4 with Hyper-Threading · ×1
+- Pentium D · ×1
+- Pentium II · ×1
+- Pentium III · ×1
+- Pentium III § Controversy about privacy issues · ×1
+- Pentium M · ×1
+- Pentium MMX · ×1
+- Pentium Pro · ×1
+- Performance States · ×1
+- Phenom · ×1
+- Piledriver · ×1
+- PlayStation 5 · ×1
+- Power ISA · ×1
+- Power ISA VMX · ×1
+- PowerPC · ×1
+- Process context identifiers · ×1
+- Processor · ×1
+- Processor Identification and the CPUID Instruction · ×1
+- Processor Serial Number · ×1
+- Processor Trace · ×1
+- Processors · ×1
+- Project ACRN · ×1
+- Puma · ×1
+- QEMU · ×1
+- QNX · ×1
+- QNX Hypervisor · ×1
+- Quark X1000 · ×1
+- REX prefix · ×1
+- RISC · ×1
+- RISC-V · ×1
+- RNG · ×1
+- RVC · ×1
+- RealPC · ×1
+- Reliability · ×1
+- Reserved · ×1
+- Reserved value · ×1
+- Rise · ×1
+- RiseRiseRise · ×1
+- Rosetta 2 · ×1
+- Ryzen 7 6800HS · ×1
+- SHA · ×1
+- SHA-1 and SHA-256 extensions · ×1
+- SHA-512 extensions · ×1
+- SIMD · ×1
+- SM2 · ×1
+- SM3 · ×1
+- SM3 hash extensions · ×1
+- SM4 · ×1
+- SM4 cipher extensions · ×1
+- SPARC · ×1
+- SSE1 · ×1
+- SSE5 · ×1
+- SVE · ×1
+- Security and cryptography · ×1
+- Sempron · ×1
+- Shanghai · ×1
+- Short · ×1
+- SiS · ×1
+- SiS SiS SiS · ×1
+- Siemens Jailhouse · ×1
+- Skylake · ×1
+- SoftWindows · ×1
+- Spectre · ×1
+- Speculative Store Bypass · ×1
+- SpeedStep · ×1
+- Steamroller · ×1
+- Supplemental SSE3 · ×1
+- Suspended extensions' dates are struck through · ×1
+- System on chip · ×1
+- System-On-Chip · ×1
+- System-On-Chip Vendor Attribute Enumeration Main Leaf · ×1
+- System/370 · ×1
+- TI · ×1
+- TLB · ×1
+- TSC · ×1
+- TensorFloat-32 · ×1
+- Texas Instruments · ×1
+- Thermal Monitor 2 · ×1
+- Thumb · ×1
+- Time Stamp Counter · ×1
+- Trace cache · ×1
+- Trailing Bit Manipulation · ×1
+- Transactional memory · ×1
+- Translation lookaside buffers · ×1
+- Transmeta · ×1
+- Transmeta Crusoe · ×1
+- Transmeta Efficeon · ×1
+- Turion X2 · ×1
+- Type · ×1
+- UMC · ×1
+- UMC Green CPU · ×1
+- UTF-8 · ×1
+- Unisys · ×1
+- Unisys s-Par · ×1
+- VIA · ×1
+- VIA Nano · ×1
+- VIA/Zhaoxin PadLock · ×1
+- VIS · ×1
+- VMware · ×1
+- Virtual 8086 mode extensions · ×1
+- Virtual PC · ×1
+- VirtualBox · ×1
+- Virtualization · ×1
+- Vortex86 · ×1
+- Vortex86 SoC · ×1
+- Vortex86DX3 · ×1
+- Watchdog timer · ×1
+- Westmere · ×1
+- Wildfire Games · ×1
+- WinChip · ×1
+- Windows NT 4.0 · ×1
+- XSAVE feature flags · ×1
+- Xen · ×1
+- Xen hypervisor · ×1
+- Xeon · ×1
+- Xeon 3000 · ×1
+- Xeon 5200 · ×1
+- Xeon Phi · ×1
+- Zen · ×1
+- Zen 1 · ×1
+- Zen 2 · ×1
+- Zen 3 · ×1
+- Zen 4 · ×1
+- Zen 5 · ×1
+- Zen 6 · ×1
+- Zhaoxin · ×1
+- archive · ×1
+- bfloat16 · ×1
+- bhyve · ×1
+- big-endian · ×1
+- cache hierarchy · ×1
+- citation needed · ×1
+- codename · ×1
+- cpuid · ×1
+- cpuid command-line program for Linux · ×1
+- cpuprint.com · ×1
+- cryptography · ×1
+- e2k · ×1
+- endianness · ×1
+- errata · ×1
+- exception level · ×1
+- extensions · ×1
+- float16 · ×1
+- half-precision · ×1
+- help improve it · ×1
+- hex · ×1
+- instlatx64 · ×1
+- late 486 · ×1
+- mP6 · ×1
+- machine code · ×1
+- motherboard · ×1
+- null-terminated · ×1
+- opcode · ×1
+- other · ×1
+- sandpile.org · ×1
+- set-associative · ×1
+- shadow stack · ×1
+- snoop · ×1
+- soft CPU cores · ×1
+- stepping · ×1
+- this page · ×1
+- transputer · ×1
+- variants · ×1
+- x86 · ×1
+- x86-64 · ×1
+- x86-cpuid.org · ×1
+- z/Architecture · ×1
+- Élan · ×1

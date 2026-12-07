@@ -1,0 +1,12 @@
+# Authority discovery: testing-technique (Name a software testing technique)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Category:Software_testing: head 72/98, bank 77/114, 229 list items. Wikipedia category with about 225 pages and 9 subcategories, mostly named testing techniques and types (A/B, mutation, smoke, stress, fuzz testing and more). It
+  - new to the bank (examples): Software testing Test levels Acceptance testing, Benchmark, Concurrent testing, Continuous testing, Destructive testing, Development testing, Dynamic program analysis, Test automation, Black-box testing All-pairs testing, White-box testing API testing, Web testing, Benchmarks, Bug and issue tracking software, Evaluation of machine translation, Software testing people, Software anomalies, Software review, Software testing tools, Software testing, Software testing tactics
+- ★ candidate https://en.wikipedia.org/wiki/Software_testing_tactics: head 62/98, bank 49/114, 604 list items. Wikipedia article that lists and describes many named testing approaches and tactics (white-box, black-box, grey-box, visual, automated testing and more).
+  - new to the bank (examples): ASD, DAD, DSDM, FDD, IID, MDE, MSF, PSP, RAD, RUP, SEMAT, TSP, UP, XP, Configuration management, Deployment management, Project management, Quality assurance, User experience, CCO
+- · https://en.wikipedia.org/wiki/Template:Software_testing: head 42/98, bank 35/114, 76 list items. Wikipedia navbox that sorts named testing techniques under black-box, white-box and grey-box headings, plus methods such as fuzz testing and model-based testing
+- · https://astqb.org/assets/documents/Glossary-of-Software-Testing-Terms-v3.pdf: head 9/98, bank 7/114, 262 list items. PDF of the ISTQB glossary (v3) that can be parsed offline. It defines many named testing techniques and types.
+- · https://glossary.istqb.org: head 0/98, bank 0/114, 0 list items. The official ISTQB glossary. Each technique entry is tagged as a 'test technique' (black-box, white-box and experience-based, including boundary value analysis,
+- · https://www.vde-verlag.de/iec-normen/preview-pdf/info_isoiecieee29119-4{ed2.0}en.pdf: head 0/98, bank 0/114, 0 list items. Free preview of ISO/IEC/IEEE 29119-4:2021 (Test techniques). The table of contents lists every technique the standard defines, grouped as specification-based, s

@@ -403,3 +403,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Red Meat, Girly, Hitlercito, Hexie Farm, Death-Day, Pixel, Rain, Wumo, Applegeeks, Mac Hall, Little Gamers, Chainsawsuit, Shortpacked!, El Goonish Shive, Rice Boy, Buttersafe, Poorly Drawn Lines, Cat and Girl, CommitStrip, Bug Martini, Penny and Aggie.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/webcomic.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

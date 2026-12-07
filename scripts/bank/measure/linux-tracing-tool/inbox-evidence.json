@@ -1,0 +1,474 @@
+{
+ "ACPICA Trace Facility": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BCC (BPF Compiler Collection)": [
+  {
+   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+   "text": "The bcc frontend for eBPF",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CoreSight": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CoreSight Embedded Cross Trigger": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "CoreSight Embedded Cross Trigger",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CoreSight System Configuration Manager": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "CoreSight System Configuration Manager",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CoreSight TPDA": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Coresight CPU Debug Module": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Coresight CPU Debug Module",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DTraceToolkit": [
+  {
+   "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+   "text": "DTraceToolkit",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dispatch Trace Log": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ETMv4": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Flame Graphs": [
+  {
+   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+   "text": "Flame Graphs",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+   "text": "Flame Graphs",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FlameScope": [
+  {
+   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+   "text": "Flame Scope",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://brendangregg.com/blog/2014-08-23/linux-perf-tools-linuxcon-na-2014.html",
+   "text": "Flame Scope",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generic Ring Buffer": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "The Generic Ring Buffer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hardware Trace Macro": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HiSilicon PCIe Tune and Trace (PTT)": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HiSilicon PCIe Tune and Trace device": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "HiSilicon PCIe Tune and Trace device",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kernel markers": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LatencyTOP": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Linux Trace Toolkit": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Perfetto trace processor": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RV wip monitor": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Monitor wip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RV wwnr monitor": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Monitor wwnr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Runtime Verification": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Runtime Verification",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "S390 Debug Feature": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Scalasca": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System Trace Module": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "System Trace Module",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "System Trace Module (STM)": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "System Trace Module stm_source",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SystemTap lwtools": [
+  {
+   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+   "text": "systemtap-lwtools",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Systrace": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trace Buffer Extension (TRBE)": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trace Performance Monitoring and Diagnostics Monitor (TPDM)": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trace performance monitoring and diagnostics monitor": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Trace performance monitoring and diagnostics monitor",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "USDT": [
+  {
+   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+   "text": "USDT",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.brendangregg.com/blog/2015-07-08/choosing-a-linux-tracer.html",
+   "text": "USDT",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "dynamic ftrace": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "dynamic ftrace",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "fatrace": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "fprobe": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Fprobe-based Event Tracing",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ftrace histogram triggers": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "2. Histogram Trigger Command",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ftrace_ops": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "The ftrace_ops structure",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "function": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Function Tracer Design Introduction",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "function_graph": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Dynamic ftrace with the function graph tracer",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "function graph tracer",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "hwlat": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Hardware Latency Detector",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "kprobes": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Kprobe-based Event Tracing",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mtrace": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "osnoise": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "perf": [
+  {
+   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+   "text": "perf ftrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "perf_event_open": [
+  {
+   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+   "text": "You call the perf_event_open system call",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ptrace": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "relayfs": [
+  {
+   "source": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems",
+   "text": "relayfs or something",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "rtla hwnoise": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "rv-mon": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "stm_console": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "stm_console",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "stm_ftrace": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "stm_ftrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "timerlat": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "trace events": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Event Tracing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "trace_printk": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Using trace_printk",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 474",
+   "text": "trace_printk",
+   "under": "torvalds/linux/kernel/trace (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "tracepoints": [
+  {
+   "source": "https://docs.kernel.org/6.15/trace/index.html",
+   "text": "Using the Linux Kernel Tracepoints",
+   "via": "authority-finds.py (linux-tracing-tool.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "usbmon": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

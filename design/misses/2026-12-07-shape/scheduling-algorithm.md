@@ -1,0 +1,54 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## scheduling-algorithm · Name a scheduling algorithm
+- Aging · ×1
+- Algorithms · ×1
+- Blocking · ×1
+- I/O scheduling · ×1
+- Idle · ×1
+- Job scheduling · ×1
+- Kernel preemption · ×1
+- Light-weight process · ×1
+- List scheduling · ×1
+- Live CD · ×1
+- MVC MVP · ×1
+- Makespan · ×1
+- Model 2 · ×1
+- Optimal scheduling · ×1
+- Resource allocation · ×1
+- Run queue · ×1
+- Schedule · ×1
+- Scheduler · ×1
+- Scheduling · ×1
+- Scheduling algorithms · ×1
+- Scheduling analysis real-time systems · ×1
+- Server hog · ×1
+- Stochastic scheduling · ×1
+- Tardiness · ×1
+- This list may not reflect recent changes · ×1
+- category · ×1
+- communications systems · ×1
+- computer · ×1
+- computing · ×1
+- context · ×1
+- flows · ×1
+- hard disk · ×1
+- latency · ×1
+- managed · ×1
+- messages · ×1
+- network packets · ×1
+- network schedulers · ×1
+- nice · ×1
+- operating system kernels · ×1
+- paging · ×1
+- process · ×1
+- process schedulers · ×1
+- quality-of-service · ×1
+- routers · ×1
+- scheduling · ×1
+- state · ×1
+- tasks · ×1
+- thread · ×1
+- threads · ×1
+- vkernel · ×1
+

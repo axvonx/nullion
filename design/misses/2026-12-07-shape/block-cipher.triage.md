@@ -1,0 +1,206 @@
+# Missed-guess triage: block-cipher.md (2026-12-07)
+
+## block-cipher · Name a block cipher
+
+- 1.1. Document History (×1): not an answer: Document section heading, not a block cipher.
+- 10. References (×1): not an answer: Document section heading, not a block cipher.
+- 128-bit Block Ciphers (×1): not an answer: Category heading rather than a named block cipher algorithm.
+- 2. Background (×1): not an answer: Document section heading, not a block cipher.
+- 2.1. Attack Models (×1): not an answer: Document section heading, not a block cipher.
+- 2.2. Security Goals (×1): not an answer: Document section heading, not a block cipher.
+- 3. Guidance (×1): not an answer: Document section heading, not a block cipher.
+- 3.1. AES Compatibility (×1): not an answer: Document section heading, not a block cipher.
+- 4.5. Camellia (×1): the model's name 'Camellia' is already in the bank: Published 128-bit symmetric block cipher developed by Mitsubishi Electric and NTT.
+- 4.8. Twofish (×1): the model's name 'Twofish' is already in the bank: Published 128-bit symmetric block cipher and AES finalist designed by Bruce Schneier et al.
+- 4.9. Serpent (×1): the model's name 'Serpent' is already in the bank: Published 128-bit symmetric block cipher and AES finalist.
+- 5. 64-bit Block Ciphers (×1): not an answer: Category heading rather than a named block cipher algorithm.
+- 5.7. GOST 28147-89 (×1): the model's name 'GOST 28147-89' is already in the bank: Standardized Soviet/Russian 64-bit symmetric block cipher (also known as Magma).
+- 6. Stream Ciphers (×1): not an answer: Category heading for stream ciphers, not a block cipher.
+- 6.1. Kcipher-2 (×1): not an answer: Kcipher-2 is a stream cipher, not a block cipher.
+- 6.2. Rabbit (×1): not an answer: Rabbit is a stream cipher, not a block cipher.
+- 64-bit Block Ciphers (×1): not an answer: Category heading rather than a named block cipher algorithm.
+- 7. Acknowledgements (×1): not an answer: Document section heading, not a block cipher.
+- 8. IANA Considerations (×1): not an answer: RFC section heading, not a block cipher.
+- AES Compatibility (×1): not an answer: Document section heading, not a block cipher.
+- AMEX (×1): not an answer: Not a known symmetric block cipher.
+- About CSRC Expand or Collapse (×1): not an answer: Website navigation element, not a block cipher.
+- Accessibility (×1): not an answer: Website/document heading, not a block cipher.
+- Acknowledgements (×1): not an answer: Document section heading, not a block cipher.
+- Activities & Products (×1): not an answer: Website navigation heading, not a block cipher.
+- All Public Drafts (×1): not an answer: Website navigation label for draft publications, not a block cipher.
+- All products (×1): not an answer: Generic website navigation label, not a block cipher.
+- Applications (×1): not an answer: Generic category or navigation label, not a block cipher.
+- Applied Cybersecurity Division (×1): not an answer: A NIST organizational division, not a block cipher.
+- Associated sites (×1): not an answer: Website navigation label, not a block cipher.
+- Attack Models (×1): not an answer: A cryptanalysis or security concept, not a block cipher.
+- Authentication for Confidentiality Modes (×1): not an answer: Refers to cipher modes of operation, not a block cipher algorithm.
+- Authors' Addresses (×1): not an answer: A standard section heading in RFCs and papers, not a block cipher.
+- Bank transfer (×1): not an answer: A payment method, not a block cipher.
+- Bestsellers (×1): not an answer: A website or store category, not a block cipher.
+- Block Cipher Modes (×1): not an answer: Refers to modes of operation for block ciphers, not a specific cipher.
+- Block Cipher Techniques (×1): not an answer: A NIST publication series topic (SP 800-38), not a block cipher.
+- Books (×1): not an answer: A generic publication category, not a block cipher.
+- CH-1211 Geneva 20 (×1): not an answer: A postal address in Geneva, Switzerland, not a block cipher.
+- CSRC MENU (×1): not an answer: A navigation menu on NIST's Computer Security Resource Center website, not a block cipher.
+- CSWP (×1): not an answer: Abbreviation for NIST Cybersecurity White Paper, not a block cipher.
+- Call for Comments (×1): not an answer: A standards-body notice, not a block cipher.
+- Commented version (×1): not an answer: A document version label, not a block cipher.
+- Commerce.gov (×1): not an answer: The U.S. Department of Commerce website domain, not a block cipher.
+- Company organization (×1): not an answer: A generic website section label, not a block cipher.
+- Computer Security Division (×1): not an answer: A NIST organizational division, not a block cipher.
+- Computer Security Resource Center (×1): not an answer: A NIST resource portal, not a block cipher.
+- Conference Papers (×1): not an answer: A publication category, not a block cipher.
+- Consolidated version (×1): not an answer: A document version label, not a block cipher.
+- Cookie policy (×1): not an answer: A website privacy notice link, not a block cipher.
+- Copyright (×1): not an answer: Legal/website footer text, not a block cipher.
+- Copyright Notice (×1): not an answer: Legal/website footer text, not a block cipher.
+- Copyrights (×1): not an answer: Legal/website footer text, not a block cipher.
+- Create an account (×1): not an answer: Website UI text, not a block cipher.
+- Cryptographic Standards and Guidelines (×1): not an answer: A standards category or webpage heading, not a block cipher.
+- Cryptographic Technology (×1): not an answer: A research group or topic heading, not a block cipher.
+- Customer service (×1): not an answer: Website navigation text, not a block cipher.
+- Cybersecurity and Privacy Applications (×1): not an answer: A program or topic heading, not a block cipher.
+- Do you need a multi-user copy? (×1): not an answer: Website licensing prompt, not a block cipher.
+- Document History (×1): not an answer: A document metadata section, not a block cipher.
+- Drafts for Public Comment (×1): not an answer: A standards publication status, not a block cipher.
+- Edition (×1): not an answer: Publication metadata, not a block cipher.
+- Electrical (×1): not an answer: A general engineering subject, not a block cipher.
+- Electronics (×1): not an answer: A general engineering subject, not a block cipher.
+- Email List (×1): not an answer: Website navigation text, not a block cipher.
+- Energy (×1): not an answer: A general topic, not a block cipher.
+- Environmental Policy (×1): not an answer: Website policy link text, not a block cipher.
+- Events (×1): not an answer: Website navigation text, not a block cipher.
+- Exhaustive Search (×1): not an answer: A cryptanalysis/brute-force attack method, not a block cipher.
+- Extended version (×1): not an answer: A generic document/product label, not a block cipher.
+- FIPS (×1): not an answer: A U.S. government standards series (Federal Information Processing Standards), not a specific block cipher.
+- FOIA (×1): not an answer: The Freedom of Information Act, not a block cipher.
+- File size (×1): not an answer: Document/download metadata, not a block cipher.
+- Final Pubs (×1): not an answer: A standards publication category, not a block cipher.
+- Forgot password (×1): not an answer: Website UI text, not a block cipher.
+- Forgot your password? (×1): not an answer: Website login link, not a block cipher.
+- Glossary (×1): not an answer: Document section, not a block cipher.
+- Guidelines for Submitting Modes (×1): not an answer: Document title about cipher modes, not a block cipher.
+- Hardware Security Group (×1): not an answer: Organization or working group, not a block cipher.
+- Health (×1): not an answer: General topic, not a block cipher.
+- IANA Considerations (×1): not an answer: Standard RFC section, not a block cipher.
+- ICS (×1): not an answer: Acronym for Industrial Control Systems or similar, not a block cipher.
+- IEC (×1): not an answer: International Electrotechnical Commission, a standards body rather than a block cipher.
+- IEC e-tech magazine (×1): not an answer: Publication name, not a block cipher.
+- IEC mapping platform (×1): not an answer: Web platform, not a block cipher.
+- IEC products and services portal (×1): not an answer: Web portal, not a block cipher.
+- IEC website (×1): not an answer: Website, not a block cipher.
+- IR (×1): not an answer: Acronym (e.g. Internal Report or Incident Response), not a block cipher.
+- IT security (×1): not an answer: General field, not a block cipher.
+- ITL Bulletins (×1): not an answer: NIST publication series, not a block cipher.
+- Information (×1): not an answer: General noun, not a block cipher.
+- Information Quality Standards (×1): not an answer: Policy or standards document, not a block cipher.
+- Information Technology Laboratory (×1): not an answer: NIST laboratory, not a block cipher.
+- Information technology (×1): not an answer: General field, not a block cipher.
+- Informative References (×1): not an answer: Document section, not a block cipher.
+- Intended status (×1): not an answer: RFC header field, not a block cipher.
+- J. Gilchrist (×1): not an answer: Person's name, not a block cipher.
+- JCB (×1): not an answer: Payment network/company name, not a block cipher.
+- Journal Articles (×1): not an answer: Publication category, not a block cipher.
+- Just Published (×1): not an answer: Website section heading, not a block cipher.
+- Just Published Just Published (×1): not an answer: This is website status or navigation text, not a block cipher.
+- Laws & Regulations (×1): not an answer: This is a website section heading, not a block cipher.
+- Manufacturing (×1): not an answer: This is an industry sector, not a block cipher.
+- Masked Circuits for Block-Ciphers (×1): not an answer: This is a research paper or topic title rather than a named block cipher algorithm.
+- Mastercard (×1): not an answer: This is a payment network company, not a block cipher.
+- Modes Development (×1): not an answer: This is a standards project or website section, not a block cipher algorithm.
+- Multilingual customer service support (×1): not an answer: This is customer support text, not a block cipher.
+- National Cybersecurity Center of Excellence (×1): not an answer: This is a NIST organization, not a block cipher.
+- National Initiative for Cybersecurity Education (×1): not an answer: This is a cybersecurity education program, not a block cipher.
+- News & Updates (×1): not an answer: This is a website section heading, not a block cipher.
+- No Fear Act Policy (×1): not an answer: This is a government policy notice, not a block cipher.
+- Normative References (×1): not an answer: This is a standard document section heading, not a block cipher.
+- Others (×1): not an answer: This is a generic category label, not a block cipher.
+- Our Other Offices (×1): not an answer: This is website navigation text, not a block cipher.
+- Overview (×1): not an answer: This is a generic section heading, not a block cipher.
+- PO Box 131 (×1): not an answer: This is a mailing address, not a block cipher.
+- Pack versions (×1): not an answer: This is a software packaging label, not a block cipher.
+- Pages (×1): not an answer: This is a generic UI label, not a block cipher.
+- Past 2 weeks (×1): not an answer: This is a date filter, not a block cipher.
+- Past day (×1): not an answer: This is a date filter, not a block cipher.
+- Past month (×1): not an answer: This is a date filter, not a block cipher.
+- Past week (×1): not an answer: This is a date filter, not a block cipher.
+- Paypal (×1): not an answer: This is a payment service, not a block cipher.
+- Pre-release version (×1): not an answer: This is a software release status label, not a block cipher.
+- Price (×1): not an answer: This is a generic commercial term, not a block cipher.
+- Privacy Program (×1): not an answer: Generic website/program heading rather than a block cipher algorithm.
+- Proceed to checkout (×1): not an answer: E-commerce UI text, not a block cipher.
+- Products (×1): not an answer: Generic website navigation label, not a block cipher.
+- Products by technical area Products by technical area (×1): not an answer: Website navigation text, not a block cipher.
+- Project Descriptions (×1): not an answer: Generic document or website heading, not a block cipher.
+- Projects (×1): not an answer: Generic website navigation label, not a block cipher.
+- Public Comments-Modes Development (×1): not an answer: NIST webpage section title, not a block cipher.
+- Publication date (×1): not an answer: Document metadata label, not a block cipher.
+- Publication type (×1): not an answer: Document metadata label, not a block cipher.
+- Publications (×1): not an answer: Generic website navigation label, not a block cipher.
+- Publications Expand or Collapse (×1): not an answer: Website UI toggle text, not a block cipher.
+- Redline version (×1): not an answer: Document revision label, not a block cipher.
+- Requirements Language (×1): not an answer: Document section heading, not a block cipher.
+- SP 800-38A (×1): not an answer: NIST publication specifying block cipher modes of operation, not a block cipher algorithm itself.
+- SP 800-38A Addendum (×1): not an answer: NIST publication addendum on block cipher modes of operation, not a block cipher algorithm.
+- SP 800-38B (×1): not an answer: NIST publication specifying the CMAC mode of operation, not a block cipher algorithm.
+- SP 800-38C (×1): not an answer: NIST publication specifying the CCM mode of operation, not a block cipher algorithm.
+- SP 800-38D (×1): not an answer: NIST publication specifying the GCM mode of operation, not a block cipher algorithm.
+- SP 800-38E (×1): not an answer: NIST publication specifying the XTS-AES mode of operation, not a block cipher algorithm.
+- SP 800-38F (×1): not an answer: NIST publication specifying key-wrapping modes, not a block cipher algorithm.
+- SP 800-38G (×1): not an answer: NIST publication specifying format-preserving encryption modes, not a block cipher algorithm.
+- Science.gov (×1): not an answer: US government science portal, not a block cipher.
+- Scientific Integrity (×1): not an answer: Policy topic rather than a block cipher algorithm.
+- Section 2.2.3 (×1): not an answer: Generic document section reference, not a block cipher.
+- Section 4.7 (×1): not an answer: Generic document section reference, not a block cipher.
+- Section 6.3 (×1): not an answer: A document section heading, not a block cipher.
+- Sectors (×1): not an answer: A general term or navigation label, not a block cipher.
+- Secured payment (×1): not an answer: A general phrase or web UI label, not a block cipher.
+- Security & Privacy (×1): not an answer: A general topic or web page link, not a block cipher.
+- Security Considerations (×1): not an answer: A standard document section heading, not a block cipher.
+- Security Engineering and Risk Management (×1): not an answer: A general discipline or organizational group, not a block cipher.
+- Security Goals (×1): not an answer: A general topic or heading, not a block cipher.
+- See all (×1): not an answer: A web UI link, not a block cipher.
+- Share by email (×1): not an answer: A web UI sharing button, not a block cipher.
+- Share ia Email (×1): not an answer: A web UI sharing button, not a block cipher.
+- Share to Facebook (×1): not an answer: A web UI sharing button, not a block cipher.
+- Share to LinkedIn (×1): not an answer: A web UI sharing button, not a block cipher.
+- Share to X (×1): not an answer: A web UI sharing button, not a block cipher.
+- Site Privacy (×1): not an answer: A web page footer link, not a block cipher.
+- Skip to content (×1): not an answer: A web accessibility link, not a block cipher.
+- Software Security Group (×1): not an answer: An organizational group name, not a block cipher.
+- Special Publications (×1): not an answer: A document series name, not a block cipher.
+- Status of This Memo (×1): not an answer: An RFC boilerplate heading, not a block cipher.
+- Stream Ciphers (×1): not an answer: A broad class of ciphers rather than a named block cipher.
+- Subscribe (×1): not an answer: A web UI action button, not a block cipher.
+- Switzerland (×1): not an answer: A country name, not a block cipher.
+- Table of Contents (×1): not an answer: A document navigation heading, not a block cipher.
+- Technologies (×1): not an answer: A general plural noun or site section, not a block cipher.
+- Telecommunications (×1): not an answer: A general industry or field, not a block cipher.
+- Terminology and metrology (×1): not an answer: A general topic or document section, not a block cipher.
+- Terms & conditions (×1): not an answer: Website footer link text, not a block cipher.
+- Test report form (×1): not an answer: Generic form label, not a block cipher.
+- Testing (×1): not an answer: Generic term, not a named block cipher.
+- Topics Expand or Collapse (×1): not an answer: Web UI navigation text, not a block cipher.
+- Transportation (×1): not an answer: Generic category name, not a block cipher.
+- USA.gov (×1): not an answer: US government web portal, not a block cipher.
+- Union Pay (×1): not an answer: Payment network, not a block cipher.
+- Value-added products Value-added products (×1): not an answer: Web catalog text, not a block cipher.
+- View or edit cart (×1): not an answer: E-commerce UI text, not a block cipher.
+- Visa (×1): not an answer: Payment network, not a block cipher.
+- Vote.gov (×1): not an answer: US government voting website, not a block cipher.
+- Vulnerability Disclosure (×1): not an answer: Security policy link text, not a block cipher.
+- X (×1): not an answer: Social media platform, not a block cipher.
+- approved block ciphers (×1): not an answer: Generic phrase rather than a specific named block cipher.
+- check Easy access to purchased standards and related invoice (×1): not an answer: Web page feature text, not a block cipher.
+- check Favorites list (×1): not an answer: Web UI text, not a block cipher.
+- check Track status of your standards library (×1): not an answer: Web page feature text, not a block cipher.
+- encryption (×1): not an answer: Generic cryptographic concept, not a named block cipher.
+- facebook (×1): not an answer: Social media platform, not a block cipher.
+- govdelivery (×1): not an answer: Government communications platform, not a block cipher.
+- https://csrc.nist.gov (×1): not an answer: URL for NIST's Computer Security Resource Center, not a block cipher.
+- instagram (×1): not an answer: Social media platform, not a block cipher.
+- linkedin (×1): not an answer: Social media platform, not a block cipher.
+- mail Share by email (×1): not an answer: Web UI share button text, not a block cipher.
+- message authentication (×1): not an answer: Generic cryptographic concept, not a named block cipher.
+- rss (×1): not an answer: RSS (Really Simple Syndication) is a web feed format, not a block cipher.
+- youtube (×1): not an answer: YouTube is a video-sharing platform, not a block cipher.

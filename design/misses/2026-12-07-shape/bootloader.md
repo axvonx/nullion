@@ -1,0 +1,177 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## bootloader · Name a bootloader
+- /boot partition · ×1
+- Acronis International GmbH · ×1
+- American Megatrends AMIBIOS · ×1
+- Arch boot process#Boot loader · ×1
+- Boot Camp · ×1
+- Boot loaders · ×1
+- Booting process of Android devices · ×1
+- Bootloader · ×1
+- Btrfs multi-device file system · ×1
+- Common Firmware Environment · ×1
+- Comparison of bootloaders · ×1
+- Compatibility Support Module · ×1
+- Do not confuse with Linux firmware · ×1
+- Démarrage sécurisé · ×1
+- EFI stub · ×1
+- EFI stub/en · ×1
+- EFI stub/es · ×1
+- EFI stub/hu · ×1
+- EFI stub/ja · ×1
+- Early Userspace in Arch Linux · ×1
+- Embedded Handbook/Bootloaders · ×1
+- Embedded Handbook/Bootloaders/Das U-Boot · ×1
+- Embedded Handbook/Bootloaders/NeTTrom · ×1
+- Embedded Handbook/Bootloaders/RedBoot · ×1
+- Embedded Handbook/Bootloaders/SH-LILO · ×1
+- FS#21733 · ×1
+- FS#38750 · ×1
+- FS#46856 · ×1
+- FS#51879 · ×1
+- FS#58137 · ×1
+- FS#59047 · ×1
+- FS#79857 · ×1
+- Flicker Free Boot · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- GPT partition automounting · ×1
+- GRUB Error Reference · ×1
+- GRUB on Open Firmware · ×1
+- GRUB/Advanced storage · ×1
+- GRUB/Chainloading · ×1
+- GRUB/Configuration variables · ×1
+- GRUB/EFI examples · ×1
+- GRUB/Tips and tricks · ×1
+- GRUB/Troubleshooting · ×1
+- GRUB2 Migration/cs · ×1
+- GRUB2 Migration/en · ×1
+- GRUB2 Migration/es · ×1
+- GRUB2 Migration/fr · ×1
+- GRUB2 Migration/hu · ×1
+- GRUB2 Migration/ja · ×1
+- GRUB2 Migration/ko · ×1
+- GRUB2 Migration/pl · ×1
+- GRUB2 Migration/pt-br · ×1
+- GRUB2 Migration/ru · ×1
+- GRUB2 Migration/zh-cn · ×1
+- GRUB2 Quick Start · ×1
+- GRUB2 Quick Start/de · ×1
+- GRUB2 Quick Start/en · ×1
+- GRUB2 Quick Start/es · ×1
+- GRUB2 Quick Start/fr · ×1
+- GRUB2 Quick Start/hu · ×1
+- GRUB2 Quick Start/ja · ×1
+- GRUB2 Quick Start/ko · ×1
+- GRUB2 Quick Start/pt-br · ×1
+- GRUB2 Quick Start/ru · ×1
+- Hybrid firmware bootloader · ×1
+- Hybrid partition table · ×1
+- IBM PC · ×1
+- ISO 9660 · ×1
+- Inside the Linux boot process · ×1
+- LGPL-2.1-or-later · ×1
+- LGPL-3.0-or-later · ×1
+- LVM or encryption can not be used for root volume · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Modern CPUs have a backstage cast · ×1
+- MultiProcessor Specification · ×1
+- OpeniBoot · ×1
+- PC Boot Process · ×1
+- Persistent block device naming · ×1
+- Preboot Execution Environment · ×1
+- Preboot Execution Environment gPXE · ×1
+- QEMU/Guest/CLI approach · ×1
+- Remote Initial Program Load · ×1
+- Run-Time Abstraction Services · ×1
+- SCSI/SATA/AHCI · ×1
+- Secure Boot · ×1
+- Secure Boot/GRUB · ×1
+- Supports loading UEFI file system drivers · ×1
+- Systemd/systemd-boot · ×1
+- The actual boot loader is launched · ×1
+- The words BIOS and UEFI are often used instead of firmware · ×1
+- This list may not reflect recent changes · ×1
+- Trimslice U-Boot · ×1
+- UEFI Dual boot with Windows 7/8 · ×1
+- UEFI file system drivers · ×1
+- UEFI specification version 2.11 · ×1
+- Unified Extensible Firmware Interface · ×1
+- Unified kernel image · ×1
+- User:Egberts/Drafts/Libvirt/QEMU guest · ×1
+- User:Pietinger/Tutorials/Boot kernel via UEFI · ×1
+- User:Vaukai/EFI stub · ×1
+- Wikipedia:Booting process of Linux · ×1
+- Wikipedia:Comparison of boot loaders · ×1
+- Wikipedia:Kernel · ×1
+- Wikipedia:initramfs · ×1
+- archlinux/packaging/packages/grub#7 · ×1
+- bashrc · ×1
+- booster · ×1
+- boot code from the Master Boot Record · ×1
+- boot loader · ×1
+- boot loaders · ×1
+- boot manager · ×1
+- bootloader · ×1
+- bootup · ×1
+- category · ×1
+- causes issues · ×1
+- chain loading · ×1
+- cpio · ×1
+- desktop environment · ×1
+- device mapper · ×1
+- display manager · ×1
+- dracut · ×1
+- español · ×1
+- français · ×1
+- fsck · ×1
+- fscrypt · ×1
+- fstab · ×1
+- getty · ×1
+- improve it · ×1
+- init · ×1
+- inline citations · ×1
+- installed to · ×1
+- instructions or advice · ×1
+- kernel · ×1
+- kernel parameter · ×1
+- kernel parameters · ×1
+- lead section · ×1
+- listed sources · ×1
+- login · ×1
+- magyar · ×1
+- mdadm · ×1
+- microcode in separate initramfs files · ×1
+- officially supported kernels · ×1
+- original research · ×1
+- pam · ×1
+- persistent block device names · ×1
+- pinning · ×1
+- polski · ×1
+- power-on self-test · ×1
+- provide an accessible overview · ×1
+- rewrite such content · ×1
+- rootfs · ×1
+- runtime configuration file · ×1
+- shell · ×1
+- startx · ×1
+- systemd · ×1
+- systemd service file · ×1
+- systemd-boot / Gummiboot · ×1
+- systemd-gpt-auto-generator · ×1
+- systemd-modules-load · ×1
+- talk page · ×1
+- the Master Boot Record bootstrap code area · ×1
+- udev · ×1
+- unified kernel images · ×1
+- verifiably mention · ×1
+- virtio · ×1
+- virtual terminal · ×1
+- vmlinux image · ×1
+- volume boot record · ×1
+- window manager · ×1
+- xinit · ×1
+- xinitrc · ×1
+

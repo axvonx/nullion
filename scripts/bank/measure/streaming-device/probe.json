@@ -9,12 +9,12 @@
   "depth": "common"
  },
  {
-  "name": "Amazon Fire TV Stick",
+  "name": "Fire TV Stick",
   "aliases": [
-   "Fire Stick",
    "Firestick",
+   "Fire Stick",
    "Amazon Fire Stick",
-   "Fire TV Stick"
+   "Amazon Fire TV Stick"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "common"
@@ -22,51 +22,70 @@
  {
   "name": "Roku Streaming Stick",
   "aliases": [
-   "Roku Stick",
-   "Roku Streaming Stick+"
+   "Roku Stick"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "common"
  },
  {
-  "name": "Roku Express",
+  "name": "Fire TV Stick 4K",
   "aliases": [
-   "Roku Express 4K"
+   "Amazon Fire TV Stick 4K",
+   "Firestick 4K"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "mid"
  },
  {
-  "name": "Roku Premiere",
+  "name": "Roku Streaming Stick+",
   "aliases": [
-   "Roku Premiere+"
+   "Roku Streaming Stick Plus",
+   "Roku Stick Plus"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "mid"
  },
  {
-  "name": "Mi TV Stick",
+  "name": "Xiaomi Mi TV Stick",
   "aliases": [
-   "Xiaomi Mi TV Stick",
-   "Mi Stick"
+   "Mi TV Stick",
+   "Mi Stick",
+   "Xiaomi Mi Stick"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "mid"
  },
  {
-  "name": "Onn Streaming Stick",
+  "name": "Chromecast Ultra",
   "aliases": [
-   "Walmart Onn stick",
-   "Onn Google TV stick"
+   "Google Chromecast Ultra"
+  ],
+  "sub_kind": "streaming sticks and dongles",
+  "depth": "mid"
+ },
+ {
+  "name": "Fire TV Stick Lite",
+  "aliases": [
+   "Amazon Fire TV Stick Lite",
+   "Firestick Lite"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "deep"
  },
  {
-  "name": "Matricom G-Stick",
+  "name": "Fire TV Stick 4K Max",
   "aliases": [
-   "G-Stick",
-   "Matricom GStick"
+   "Firestick 4K Max",
+   "Amazon Fire TV Stick 4K Max"
+  ],
+  "sub_kind": "streaming sticks and dongles",
+  "depth": "deep"
+ },
+ {
+  "name": "Now TV Smart Stick",
+  "aliases": [
+   "NOW Smart Stick",
+   "Now Smart Stick"
   ],
   "sub_kind": "streaming sticks and dongles",
   "depth": "deep"
@@ -74,8 +93,8 @@
  {
   "name": "Roku",
   "aliases": [
-   "Roku player",
-   "Roku box"
+   "Roku box",
+   "Roku player"
   ],
   "sub_kind": "streaming set-top boxes",
   "depth": "common"
@@ -83,9 +102,8 @@
  {
   "name": "Apple TV",
   "aliases": [
-   "Apple TV 4K",
-   "Apple TV HD",
-   "AppleTV"
+   "AppleTV",
+   "Apple TV box"
   ],
   "sub_kind": "streaming set-top boxes",
   "depth": "common"
@@ -94,8 +112,17 @@
   "name": "Amazon Fire TV",
   "aliases": [
    "Fire TV",
-   "Fire TV box",
-   "Amazon Fire TV box"
+   "Amazon Fire TV box",
+   "Fire TV box"
+  ],
+  "sub_kind": "streaming set-top boxes",
+  "depth": "common"
+ },
+ {
+  "name": "Fire TV Cube",
+  "aliases": [
+   "Amazon Fire TV Cube",
+   "Echo Fire TV Cube"
   ],
   "sub_kind": "streaming set-top boxes",
   "depth": "common"
@@ -109,28 +136,37 @@
   "depth": "common"
  },
  {
-  "name": "Amazon Fire TV Cube",
+  "name": "Apple TV 4K",
   "aliases": [
-   "Fire TV Cube",
-   "Fire Cube"
+   "Apple TV 4K box"
   ],
   "sub_kind": "streaming set-top boxes",
   "depth": "common"
  },
  {
-  "name": "TiVo Stream 4K",
+  "name": "Roku Express",
   "aliases": [
-   "TiVo Stream",
-   "Tivo Stream box"
+   "Roku Express 4K",
+   "Roku Express+"
   ],
   "sub_kind": "streaming set-top boxes",
-  "depth": "deep"
+  "depth": "mid"
+ },
+ {
+  "name": "Apple TV HD",
+  "aliases": [
+   "Apple TV 4th generation",
+   "Apple TV 4"
+  ],
+  "sub_kind": "streaming set-top boxes",
+  "depth": "mid"
  },
  {
   "name": "Roku Netflix Player",
   "aliases": [
    "Netflix Player by Roku",
-   "Roku DVP"
+   "Roku DVP",
+   "Roku Digital Video Player"
   ],
   "sub_kind": "streaming set-top boxes",
   "depth": "deep"
@@ -140,7 +176,7 @@
   "aliases": [
    "Nvidia Shield",
    "Shield TV",
-   "Shield Android TV",
+   "Shield Pro",
    "Nvidia Shield Pro"
   ],
   "sub_kind": "commercially sold Android TV and Google TV boxes",
@@ -159,19 +195,19 @@
   "aliases": [
    "Mi Box",
    "Mi Box S",
-   "Mi Box 4K"
+   "Xiaomi Mi Box S"
   ],
   "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Chromecast with Google TV",
   "aliases": [
-   "Google TV Chromecast",
-   "Chromecast Google TV"
+   "Chromecast Google TV",
+   "Chromecast with Google TV 4K"
   ],
   "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Nexus Player",
@@ -183,23 +219,31 @@
   "depth": "mid"
  },
  {
-  "name": "Onn Google TV Box",
+  "name": "Onn 4K Streaming Box",
   "aliases": [
-   "Onn 4K Pro",
-   "Onn 4K Plus",
-   "Walmart Onn box"
+   "Walmart onn",
+   "onn Google TV",
+   "onn 4K Pro"
   ],
   "sub_kind": "commercially sold Android TV and Google TV boxes",
   "depth": "mid"
  },
  {
-  "name": "Logitech Revue",
+  "name": "TiVo Stream 4K",
   "aliases": [
-   "Revue",
-   "Logitech Google TV"
+   "Tivo Stream"
   ],
   "sub_kind": "commercially sold Android TV and Google TV boxes",
   "depth": "mid"
+ },
+ {
+  "name": "Homatics Box R 4K Plus",
+  "aliases": [
+   "Homatics Box R",
+   "Homatics box"
+  ],
+  "sub_kind": "commercially sold Android TV and Google TV boxes",
+  "depth": "deep"
  },
  {
   "name": "Razer Forge TV",
@@ -210,112 +254,52 @@
   "depth": "deep"
  },
  {
-  "name": "Nokia Streaming Box 8000",
-  "aliases": [
-   "Nokia Streaming Box"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Sony NSZ-GS7",
-  "aliases": [
-   "Sony Internet Player with Google TV",
-   "NSZ-GS7"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Vizio Co-Star",
-  "aliases": [
-   "Vizio Costar",
-   "Co-Star"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Hisense Pulse",
-  "aliases": [
-   "Hisense Pulse Google TV"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Asus Qube",
-  "aliases": [
-   "Asus Cube",
-   "Asus Qube Google TV"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Minix Neo",
-  "aliases": [
-   "Minix Neo U1",
-   "Minix Neo Z83"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Formuler Z",
-  "aliases": [
-   "Formuler Z8",
-   "Formuler Z11",
-   "Formuler"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Mecool",
-  "aliases": [
-   "Mecool KM7",
-   "Mecool KM2",
-   "Mecool KM6"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
-  "name": "Homatics Box R 4K",
-  "aliases": [
-   "Homatics Box",
-   "Homatics"
-  ],
-  "sub_kind": "commercially sold Android TV and Google TV boxes",
-  "depth": "deep"
- },
- {
   "name": "TiVo",
   "aliases": [
    "Tivo DVR",
-   "TiVo Roamio",
-   "TiVo Bolt",
-   "TiVo Premiere"
+   "TiVo box"
   ],
   "sub_kind": "DVRs and recorder boxes",
   "depth": "common"
  },
  {
-  "name": "ReplayTV",
+  "name": "TiVo Roamio",
   "aliases": [
-   "Replay TV",
-   "ReplayTV 5000"
+   "Roamio"
   ],
   "sub_kind": "DVRs and recorder boxes",
   "depth": "mid"
  },
  {
-  "name": "Moxi",
+  "name": "TiVo Bolt",
   "aliases": [
-   "Digeo Moxi",
-   "Moxi HD DVR",
-   "Moxi Mate"
+   "Bolt"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "mid"
+ },
+ {
+  "name": "TiVo Edge",
+  "aliases": [
+   "Edge for cable",
+   "TiVo Edge for antenna"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "mid"
+ },
+ {
+  "name": "ReplayTV",
+  "aliases": [
+   "Replay TV"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "mid"
+ },
+ {
+  "name": "Fire TV Recast",
+  "aliases": [
+   "Amazon Fire TV Recast",
+   "Amazon Recast"
   ],
   "sub_kind": "DVRs and recorder boxes",
   "depth": "mid"
@@ -330,65 +314,44 @@
   "depth": "mid"
  },
  {
-  "name": "Amazon Fire TV Recast",
+  "name": "TiVo Premiere",
   "aliases": [
-   "Fire TV Recast",
-   "Amazon Recast"
+   "Premiere"
   ],
   "sub_kind": "DVRs and recorder boxes",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "TiVo Mini",
+  "aliases": [
+   "Mini"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "deep"
+ },
+ {
+  "name": "Moxi",
+  "aliases": [
+   "Moxi HD DVR",
+   "Digeo Moxi",
+   "Moxi Mate"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "deep"
+ },
+ {
+  "name": "Sezmi",
+  "aliases": [
+   "Sezmi box"
+  ],
+  "sub_kind": "DVRs and recorder boxes",
+  "depth": "deep"
  },
  {
   "name": "Channel Master DVR+",
   "aliases": [
    "Channel Master DVR",
-   "DVR Plus"
-  ],
-  "sub_kind": "DVRs and recorder boxes",
-  "depth": "mid"
- },
- {
-  "name": "Sezmi",
-  "aliases": [
-   "Sezmi DVR",
-   "Sezmi box"
-  ],
-  "sub_kind": "DVRs and recorder boxes",
-  "depth": "mid"
- },
- {
-  "name": "Simple.TV",
-  "aliases": [
-   "SimpleTV",
-   "Simple TV DVR"
-  ],
-  "sub_kind": "DVRs and recorder boxes",
-  "depth": "deep"
- },
- {
-  "name": "UltimateTV",
-  "aliases": [
-   "Ultimate TV",
-   "DirecTV UltimateTV"
-  ],
-  "sub_kind": "DVRs and recorder boxes",
-  "depth": "deep"
- },
- {
-  "name": "SageTV HD Theater",
-  "aliases": [
-   "SageTV",
-   "SageTV HD200",
-   "Sage HD200"
-  ],
-  "sub_kind": "DVRs and recorder boxes",
-  "depth": "deep"
- },
- {
-  "name": "Neuros OSD",
-  "aliases": [
-   "Neuros Open Source Device",
-   "Neuros Link"
+   "DVR+"
   ],
   "sub_kind": "DVRs and recorder boxes",
   "depth": "deep"
@@ -397,8 +360,9 @@
   "name": "Slingbox",
   "aliases": [
    "Sling Box",
-   "Sling Media Slingbox",
-   "Slingbox Solo"
+   "Slingbox Pro",
+   "Slingbox M1",
+   "Slingbox 350"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "common"
@@ -406,9 +370,8 @@
  {
   "name": "Boxee Box",
   "aliases": [
-   "Boxee",
    "D-Link Boxee Box",
-   "Boxee box by D-Link"
+   "Boxee"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "mid"
@@ -419,7 +382,8 @@
    "WD TV Live",
    "Western Digital TV Live",
    "WD TV Play",
-   "Western Digital WD TV"
+   "WD TV Mini",
+   "Western Digital TV"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "mid"
@@ -431,14 +395,29 @@
    "Kaleidescape Terra"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "WD TV Live Hub",
+  "aliases": [
+   "Western Digital TV Live Hub"
+  ],
+  "sub_kind": "place-shifting and home media-server appliances",
+  "depth": "deep"
+ },
+ {
+  "name": "Slingcatcher",
+  "aliases": [
+   "Sling Catcher"
+  ],
+  "sub_kind": "place-shifting and home media-server appliances",
+  "depth": "deep"
  },
  {
   "name": "Popcorn Hour",
   "aliases": [
    "Syabas Popcorn Hour",
-   "Popcorn Hour A-110",
-   "Popcorn Hour C-200"
+   "Popcorn Hour A-200"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "deep"
@@ -446,17 +425,7 @@
  {
   "name": "Dune HD",
   "aliases": [
-   "Dune HD Max",
-   "Dune HD Pro",
-   "Dune HD Smart"
-  ],
-  "sub_kind": "place-shifting and home media-server appliances",
-  "depth": "deep"
- },
- {
-  "name": "Mede8er",
-  "aliases": [
-   "Mede8er MED500X"
+   "Dune HD Max"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "deep"
@@ -464,129 +433,100 @@
  {
   "name": "Asus O!Play",
   "aliases": [
-   "Asus OPlay",
-   "O!Play"
+   "O!Play",
+   "Asus OPlay"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "deep"
  },
  {
-  "name": "Iomega ScreenPlay",
+  "name": "Hauppauge MediaMVP",
   "aliases": [
-   "ScreenPlay",
-   "Iomega ScreenPlay HD"
+   "MediaMVP"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "deep"
  },
  {
-  "name": "Seagate FreeAgent Theater",
+  "name": "SageTV HD200",
   "aliases": [
-   "FreeAgent Theater",
-   "Seagate FreeAgent Theater+"
+   "SageTV Media Extender",
+   "Sage HD200"
   ],
   "sub_kind": "place-shifting and home media-server appliances",
   "depth": "deep"
  },
  {
-  "name": "LocationFree",
+  "name": "Logitech Revue",
   "aliases": [
-   "Sony LocationFree",
-   "LocationFree TV",
-   "Sony LocationFree Base Station"
+   "Revue",
+   "Logitech Google TV"
   ],
-  "sub_kind": "place-shifting and home media-server appliances",
-  "depth": "deep"
- },
- {
-  "name": "Zappiti",
-  "aliases": [
-   "Zappiti Pro",
-   "Zappiti Neo"
-  ],
-  "sub_kind": "place-shifting and home media-server appliances",
-  "depth": "deep"
+  "sub_kind": "early and defunct network media players",
+  "depth": "mid"
  },
  {
   "name": "Netgear NeoTV",
   "aliases": [
    "NeoTV",
-   "Netgear NeoTV Prime",
-   "NeoTV Max"
+   "NeoTV Prime",
+   "NTV300"
   ],
   "sub_kind": "early and defunct network media players",
   "depth": "mid"
+ },
+ {
+  "name": "Nexus Q",
+  "aliases": [
+   "Google Nexus Q"
+  ],
+  "sub_kind": "early and defunct network media players",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple TV (1st generation)",
+  "aliases": [
+   "Apple TV 1st gen",
+   "Apple TV 1",
+   "Apple TV Take Two",
+   "Apple TV original"
+  ],
+  "sub_kind": "early and defunct network media players",
+  "depth": "deep"
  },
  {
   "name": "Vudu Box",
   "aliases": [
    "Vudu",
-   "Vudu set-top box",
-   "Vudu HD box"
-  ],
-  "sub_kind": "early and defunct network media players",
-  "depth": "mid"
- },
- {
-  "name": "Hauppauge MediaMVP",
-  "aliases": [
-   "MediaMVP",
-   "Hauppauge MVP"
+   "Vudu Set Top Box",
+   "Vudu XL"
   ],
   "sub_kind": "early and defunct network media players",
   "depth": "deep"
  },
  {
-  "name": "Netgear Digital Entertainer Elite",
+  "name": "Sony Internet Player with Google TV",
   "aliases": [
-   "Digital Entertainer Elite",
-   "Netgear EVA9150",
-   "EVA9150"
+   "Sony NSZ-GT1",
+   "NSZ-GT1",
+   "Sony Google TV box"
   ],
   "sub_kind": "early and defunct network media players",
   "depth": "deep"
  },
  {
-  "name": "Philips Streamium",
+  "name": "Vizio Co-Star",
   "aliases": [
-   "Streamium"
+   "Co-Star",
+   "Vizio Costar"
   ],
   "sub_kind": "early and defunct network media players",
   "depth": "deep"
  },
  {
-  "name": "Sony Bravia Internet Video Link",
+  "name": "Akimbo",
   "aliases": [
-   "Bravia Internet Video Link",
-   "Sony BRAVIA Internet Link",
-   "DMX-NV1"
-  ],
-  "sub_kind": "early and defunct network media players",
-  "depth": "deep"
- },
- {
-  "name": "Linksys DMA2100",
-  "aliases": [
-   "Linksys Media Center Extender",
-   "DMA2100"
-  ],
-  "sub_kind": "early and defunct network media players",
-  "depth": "deep"
- },
- {
-  "name": "Pinnacle ShowCenter",
-  "aliases": [
-   "ShowCenter",
-   "Pinnacle ShowCenter 200"
-  ],
-  "sub_kind": "early and defunct network media players",
-  "depth": "deep"
- },
- {
-  "name": "Buffalo LinkTheater",
-  "aliases": [
-   "LinkTheater",
-   "Buffalo Link Theater"
+   "Akimbo Player"
   ],
   "sub_kind": "early and defunct network media players",
   "depth": "deep"

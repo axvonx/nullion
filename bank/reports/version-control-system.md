@@ -181,3 +181,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/version-control-system.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Autodesk Vault, CA Software Change Manager, CMVC, DSEE, DVC, Diversion, MKS Integrity, QVCS Enterprise, SourceAnywhere, Synergy.
+- Folded into an existing answer as an alias (3): Perforce Helix Core -> Perforce, Perforce P4 -> Perforce, Baz -> Bazaar.
+- Rejected to design/inbox-rejected/version-control-system.md: 15.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Dat, lakeFS.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/version-control-system.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

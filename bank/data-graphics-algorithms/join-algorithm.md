@@ -19,6 +19,9 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
 - Simple hash join (auto)
 - hash-merge join (auto)
 
+## Race condition
+- Partition-wise join (auto)
+
 ## Heisenbug
 - piecewise merge join (auto)
 - double pipelined hash join (auto)
@@ -65,6 +68,6 @@ id: join-algorithm · domain: data-graphics-algorithms · status: approved
   note: NPRR (Ngo, Porat, Ré and Rudra, PODS 2012) was the first join algorithm proven worst-case optimal, running in time matching the AGM output-size bound, which every traditional pairwise join plan can miss by a polynomial factor.
 
 ## Inbox
-- Partition-wise join (suggested: race)
 - Parallel hash join (suggested: race)
 - Colocated join | Colocate join (suggested: race)
+- Worst-case optimal join | Worst-case Optimal Join Algorithms (suggested: race)
